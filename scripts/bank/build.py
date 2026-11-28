@@ -10,7 +10,8 @@
                                               a new category from a proposed prompt: draft bank file and scope spec,
                                               harvest pipeline (coverage-checked plan, recall gate), then score
   npm run bank:build -- drafts [--jobs J] [--limit N] [<id>...]
-                                              every draft with no answers yet (design/triage/ranked.md order; cut and
+                                              every draft with no answers yet, or stopped partway by anything but a
+                                              quality gate (design/triage/ranked.md order; cut and
                                               merge verdicts skipped): scope spec, pipeline, recall promote, then
                                               score them all and check; one category's failure never stops the others,
                                               and the run exits non-zero listing every failure
@@ -142,6 +143,38 @@ players saying what counts. Reply with only the spec and that line."""
 
 TRANSIENT = ("Throttled", "URLError", "Connection reset", "timed out", "HTTP Error 5", "RESOURCE_EXHAUSTED", "rate limit")
 QUOTA_MARKERS = ("usage limit", "Usage limit", "limit reached", "credits balance is too low", "out of extra usage")
+# The machine lost the network (not a source or a model problem): wait for it and rerun, without spending a recovery.
+OFFLINE = ("Can't reach the API server", "ENOTFOUND", "Throttled", "URLError", "Connection reset", "Network is unreachable",
+           "nodename nor servname", "Temporary failure in name resolution", "timed out")
+OFFLINE_WAIT_S = 3 * 3600
+
+
+def online() -> bool:
+    import urllib.request
+    for url in ("https://api.anthropic.com/", "https://en.wikipedia.org/"):
+        try:
+            urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=10)
+        except urllib.error.HTTPError:
+            pass  # any HTTP answer means the host is reachable
+        except Exception:
+            return False
+    return True
+
+
+def wait_online(log: pathlib.Path | None, cid: str) -> None:
+    import time
+    t0 = time.time()
+    if online():
+        time.sleep(60)  # a blip that already passed, or a host-side throttle: a minute's grace
+        return
+    _note(log, f"!! {cid}: offline; waiting for the network (up to {OFFLINE_WAIT_S // 3600} h)")
+    while not online():
+        if time.time() - t0 > OFFLINE_WAIT_S:
+            raise StepFailed(f"{cid}: still offline after {OFFLINE_WAIT_S // 3600} h")
+        time.sleep(30)
+    _note(log, f"!! {cid}: back online after {time.time() - t0:.0f} s; rerunning")
+
+
 SOURCE_STAGES = ("plan", "harvest", "filter", "compare", "escalate", "merge")
 
 
@@ -162,6 +195,7 @@ def harvest(cid: str, log: pathlib.Path | None = None) -> None:
     Anything else, or a second failure of the same kind, stops this category loudly."""
     rdir = REPO / "scripts" / "bank" / "runs" / cid
     used: set[str] = set()
+    offline_waits = 0
     cmd = [*PY, "scripts/bank/pipeline.py", cid]
     name = f"pipeline {cid}"
     while True:
@@ -173,6 +207,10 @@ def harvest(cid: str, log: pathlib.Path | None = None) -> None:
             failed = [(k, v.get("error", "")) for k, v in st.get("stages", {}).items() if v.get("status") == "failed"]
             stage, err = failed[-1] if failed else ("", "")
             logs = (rdir / "logs" / f"{stage}.log").read_text(errors="replace")[-4000:] if stage and (rdir / "logs" / f"{stage}.log").exists() else ""
+            if any(m in err or m in logs[-1500:] for m in OFFLINE) and offline_waits < 5:
+                offline_waits += 1
+                wait_online(log, cid)
+                continue  # same command again: done stages are kept
             if st.get("gates", {}).get("head recall", {}).get("level") == "fail" and "recall" not in used:
                 used.add("recall")
                 _note(log, f"!! {cid}: head recall below the gate; promoting its Inbox and rechecking once")
@@ -224,8 +262,15 @@ def empty_drafts() -> list[str]:
         if p.parent.name in ("reports", "links") or p.name == "index.md":
             continue
         b = pipeline.parse_bank(p)
-        if b["status"] == "draft" and not any(lst for h, lst in b["tiers"].items() if h != "Inbox"):
-            out.append(p.stem)
+        if b["status"] != "draft":
+            continue
+        st = REPO / "scripts" / "bank" / "runs" / p.stem / "state.json"
+        stages = json.loads(st.read_text()).get("stages", {}) if st.exists() else {}
+        errs = [v.get("error", "") for v in stages.values() if v.get("status") == "failed"]
+        if not any(lst for h, lst in b["tiers"].items() if h != "Inbox"):
+            out.append(p.stem)  # nothing built yet
+        elif errs and not any("GATE FAILED" in e for e in errs):
+            out.append(p.stem)  # stopped partway by a failure a rerun can get past (a quality gate stays stopped)
     return out
 
 
@@ -254,7 +299,17 @@ def do_drafts(ids: list[str], jobs: int, limit: int | None) -> None:
             return
         try:
             prompt = pipeline.parse_bank(pipeline.bank_path(cid))["prompt"]
-            if draft_scope(prompt, cid) is not None:
+            for _ in range(5):
+                try:
+                    drafted = draft_scope(prompt, cid)
+                    break
+                except Exception as e:  # the scope draft's LLM call: an outage waits, anything else is raised
+                    if not any(m in str(e) for m in OFFLINE):
+                        raise
+                    wait_online(log, cid)
+            else:
+                raise StepFailed(f"{cid}: scope draft kept failing offline")
+            if drafted is not None:
                 with log.open("a") as f:
                     f.write(f"drafted scripts/bank/scopes/{cid}.md (LLM draft: the owner vetoes)\n")
             harvest(cid, log)
