@@ -1,0 +1,232 @@
+[
+ {
+  "name": "lix",
+  "a": {
+   "name": "lix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lix (NixOS/nixpkgs/pkgs/tools/package-management, dir names)",
+   "why": "CppNix fork that is its own named Nix implementation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "vcpkg",
+  "a": {
+   "name": "vcpkg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "vcpkg (NixOS/nixpkgs/pkgs/tools/package-management and Repology altsisyphus)",
+   "why": "C and C++ package manager"
+  },
+  "b": {
+   "name": "vcpkg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vcpkg (nixpkgs and Repology altsisyphus lists)",
+   "why": "C/C++ package manager, specialist-known"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "stplr",
+  "a": null,
+  "b": {
+   "name": "stplr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stplr (Repology altsisyphus package list)",
+   "why": "obscure Linux package manager, deep cut"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Allmyapps",
+  "a": {
+   "name": "Allmyapps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Allmyapps (batch line 549, source: Wikipedia Category:Windows software)",
+   "why": "Windows web service that installs and updates applications; borderline on the scope's dependency and tracking test, owner may veto"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "vcpkg",
+  "a": {
+   "name": "vcpkg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vcpkg",
+   "why": "Microsoft's C/C++ package manager; named in the scope's C and C++ sub-kind (Conan, vcpkg)."
+  },
+  "b": {
+   "name": "vcpkg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Vcpkg (article title)",
+   "why": "C/C++ package manager, Microsoft"
+  },
+  "batch": "batch-11.txt"
+ },
+ {
+  "name": "npm",
+  "a": null,
+  "b": {
+   "name": "npm",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Node default; scope off-by-one example"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "pip",
+  "a": null,
+  "b": {
+   "name": "pip",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Python default; scope off-by-one example"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Cargo",
+  "a": null,
+  "b": {
+   "name": "Cargo",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Rust default; scope off-by-one example"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "apt",
+  "a": null,
+  "b": {
+   "name": "apt",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Debian manager; scope off-by-one example"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Homebrew",
+  "a": null,
+  "b": {
+   "name": "Homebrew",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "macOS manager; scope off-by-one example"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Spack",
+  "a": null,
+  "b": {
+   "name": "Spack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "HPC source manager; scope leak example"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Portage",
+  "a": null,
+  "b": {
+   "name": "Portage",
+   "aliases": [
+    "Gentoo Portage"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Gentoo manager; scope leak example"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "opam",
+  "a": null,
+  "b": {
+   "name": "opam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "OCaml manager; scope heisenbug example"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Guix",
+  "a": null,
+  "b": {
+   "name": "Guix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Functional GNU manager; scope sub-kind"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "Nix",
+  "a": null,
+  "b": {
+   "name": "Nix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Functional manager; scope sub-kind"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "installp",
+  "a": null,
+  "b": {
+   "name": "installp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "AIX manager; scope heisenbug example"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "IPS",
+  "a": null,
+  "b": {
+   "name": "IPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Solaris pkg system; scope heisenbug example"
+  },
+  "batch": "batch-12.txt"
+ },
+ {
+  "name": "pkgin",
+  "a": null,
+  "b": {
+   "name": "pkgin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "NetBSD front end; scope heisenbug example"
+  },
+  "batch": "batch-12.txt"
+ }
+]

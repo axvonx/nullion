@@ -1,0 +1,10 @@
+drafted scripts/bank/scopes/design-principle.md (LLM draft: the owner vetoes)
+
+== pipeline design-principle: scripts/bank/pipeline.py design-principle
+[design-principle] plan: done (skipped)
+[design-principle] harvest: done (skipped)
+[design-principle] filter: running...
+  design-principle: batch-00.a: reused
+  design-principle: batch-00.b: reused
+
+PIPELINE FAILED: GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 161 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest

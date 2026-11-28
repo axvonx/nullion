@@ -1,0 +1,157 @@
+{
+ "package-manager": [
+  {
+   "name": "akku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "nix",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "PackageKit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "apt",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "aptitude",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Composer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dnf",
+   "aliases": [
+    "dnf5"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "dpkg",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "eepm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rpm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Synaptic",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Emdebian Grip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Installer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "vcpkg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "stplr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "npm",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "pip",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cargo",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Homebrew",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Spack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Portage",
+   "aliases": [
+    "Gentoo Portage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "opam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Guix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "installp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IPS",
+   "aliases": [
+    "Image Packaging System"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pkgin",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "package-manager": [
+   "package manager",
+   "packages"
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "package-manager": [
+    {
+      "name": "Emdebian Grip",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Emdebian Grip (batch-03.txt line 1165)",
+      "why": "named package-management front end for Emdebian (Debian-based embedded) systems; deep internals only"
+    }
+  ],
+  "womm_candidates": [],
+  "bitflip_candidates": []
+}

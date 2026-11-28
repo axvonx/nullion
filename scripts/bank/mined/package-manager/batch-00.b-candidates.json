@@ -1,0 +1,143 @@
+{
+ "package-manager": [
+  {
+   "name": "Akku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "akku (nixpkgs package-management dir names)",
+   "why": "Scheme package manager, deep cut"
+  },
+  {
+   "name": "Nix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nix (nixpkgs package-management dir names)",
+   "why": "functional, source-based manager"
+  },
+  {
+   "name": "PackageKit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "packagekit (nixpkgs package-management dir names)",
+   "why": "distro-neutral install abstraction layer"
+  },
+  {
+   "name": "apt",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "apt (Repology altsisyphus package list)",
+   "why": "Debian/Ubuntu front end, universally known"
+  },
+  {
+   "name": "aptitude",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "aptitude (Repology altsisyphus package list)",
+   "why": "apt front end, many know it"
+  },
+  {
+   "name": "Composer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "composer (Repology altsisyphus package list)",
+   "why": "PHP dependency manager, ecosystem known"
+  },
+  {
+   "name": "dnf",
+   "aliases": [
+    "dnf5"
+   ],
+   "judge": "npe",
+   "evidence": "dnf (Repology altsisyphus); dnf5 is its successor",
+   "why": "Fedora/RHEL manager, widely known"
+  },
+  {
+   "name": "dpkg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dpkg (Repology altsisyphus package list)",
+   "why": "low-level Debian install tool"
+  },
+  {
+   "name": "eepm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eepm (Repology altsisyphus package list)",
+   "why": "Etersoft unified front end, niche"
+  },
+  {
+   "name": "rpm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rpm (Repology altsisyphus package list)",
+   "why": "low-level RPM install tool"
+  },
+  {
+   "name": "stplr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stplr (Repology altsisyphus package list)",
+   "why": "obscure Linux package manager, deep cut"
+  },
+  {
+   "name": "Synaptic",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "synaptic (Repology altsisyphus package list)",
+   "why": "GUI front end to apt"
+  },
+  {
+   "name": "vcpkg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vcpkg (nixpkgs and Repology altsisyphus lists)",
+   "why": "C/C++ package manager, specialist-known"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Akku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "akku (nixpkgs package-management dir names)",
+   "why": "obscure Scheme manager, the clever pick"
+  },
+  {
+   "name": "stplr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stplr (Repology altsisyphus package list)",
+   "why": "obscure Linux manager, the clever pick"
+  },
+  {
+   "name": "eepm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eepm (Repology altsisyphus package list)",
+   "why": "niche unified front end, the clever pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Akku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "akku (nixpkgs package-management dir names)",
+   "why": "delightful obscure Scheme manager"
+  },
+  {
+   "name": "stplr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stplr (Repology altsisyphus package list)",
+   "why": "delightfully obscure Linux manager"
+  },
+  {
+   "name": "eepm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eepm (Repology altsisyphus package list)",
+   "why": "delightfully niche unified front end"
+  }
+ ]
+}

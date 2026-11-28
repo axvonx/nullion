@@ -1,0 +1,371 @@
+{
+ "microprocessor": [
+  {
+   "name": "6502",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "m6502 dir",
+   "why": "iconic 8-bit microprocessor"
+  },
+  {
+   "name": "8086",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "i86 dir",
+   "why": "iconic 16-bit x86 chip"
+  },
+  {
+   "name": "Zen",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "zen based processor (kernel)",
+   "why": "named AMD microarchitecture"
+  },
+  {
+   "name": "Z80",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "z80 dir",
+   "why": "famous 8-bit microprocessor"
+  },
+  {
+   "name": "68000",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "m68000 dir",
+   "why": "famous 16/32-bit microprocessor"
+  },
+  {
+   "name": "80386",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "i386 dir",
+   "why": "named 32-bit x86 processor"
+  },
+  {
+   "name": "Signetics 2650",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "s2650 dir",
+   "why": "named 8-bit design, specialist-known"
+  },
+  {
+   "name": "National SC/MP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "scmp dir",
+   "why": "named 8-bit design, specialist-known"
+  },
+  {
+   "name": "TMS9900",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tms9900 dir",
+   "why": "named TI 16-bit design"
+  },
+  {
+   "name": "8085",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "i8085 dir",
+   "why": "named Intel 8-bit microprocessor"
+  },
+  {
+   "name": "8008",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "i8008 dir",
+   "why": "early Intel microprocessor"
+  },
+  {
+   "name": "6800",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "m6800 dir",
+   "why": "named Motorola 8-bit microprocessor"
+  },
+  {
+   "name": "6809",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "m6809 dir",
+   "why": "named Motorola 8-bit microprocessor"
+  },
+  {
+   "name": "ARM7",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "arm7 dir",
+   "why": "named ARM processor core"
+  },
+  {
+   "name": "Clipper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "clipper dir",
+   "why": "named Fairchild RISC microprocessor"
+  },
+  {
+   "name": "Nios II",
+   "aliases": [
+    "Nios2"
+   ],
+   "judge": "leak",
+   "evidence": "nios2 dir; nios ii processor (kernel)",
+   "why": "named soft core"
+  },
+  {
+   "name": "MicroBlaze",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "microblaze arch dir",
+   "why": "named soft core"
+  },
+  {
+   "name": "Xtensa",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "xtensa dir",
+   "why": "named configurable processor core"
+  },
+  {
+   "name": "POWER9",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "power9 processor (kernel)",
+   "why": "named IBM processor design"
+  },
+  {
+   "name": "Am29000",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "am29000 dir",
+   "why": "named AMD RISC microprocessor"
+  },
+  {
+   "name": "i860",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "i860 dir",
+   "why": "named Intel RISC microprocessor"
+  },
+  {
+   "name": "i960",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "i960 dir",
+   "why": "named Intel embedded RISC chip"
+  },
+  {
+   "name": "88000",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "m88000 dir",
+   "why": "named Motorola RISC microprocessor"
+  },
+  {
+   "name": "65816",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "g65816 dir",
+   "why": "named 16-bit 6502 successor"
+  },
+  {
+   "name": "NS32000",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ns32000 dir",
+   "why": "named National 32-bit family"
+  },
+  {
+   "name": "Z8000",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "z8000 dir",
+   "why": "named Zilog 16-bit microprocessor"
+  },
+  {
+   "name": "Z180",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "z180 dir",
+   "why": "named Zilog Z80 successor"
+  },
+  {
+   "name": "CP1610",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cp1610 dir",
+   "why": "named General Instrument microprocessor"
+  },
+  {
+   "name": "V30MZ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "v30mz dir",
+   "why": "named NEC x86-compatible chip"
+  },
+  {
+   "name": "HuC6280",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "h6280 dir",
+   "why": "named Hudson CPU chip"
+  },
+  {
+   "name": "RCA 1802",
+   "aliases": [
+    "COSMAC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cosmac dir",
+   "why": "named RCA CMOS microprocessor"
+  },
+  {
+   "name": "Fairchild F8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "f8 dir",
+   "why": "named Fairchild 8-bit microprocessor"
+  },
+  {
+   "name": "Rockwell PPS-4",
+   "aliases": [
+    "PPS-4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pps4 dir",
+   "why": "named Rockwell 4-bit microprocessor"
+  },
+  {
+   "name": "PACE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pace dir",
+   "why": "named National 16-bit microprocessor"
+  },
+  {
+   "name": "MIPS-X",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mipsx dir",
+   "why": "named Stanford research processor"
+  },
+  {
+   "name": "ROMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "romp dir",
+   "why": "named IBM RISC research chip"
+  },
+  {
+   "name": "T-11",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t11 dir",
+   "why": "single-chip PDP-11 processor"
+  },
+  {
+   "name": "V60",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "v60 dir",
+   "why": "named NEC 32-bit microprocessor"
+  },
+  {
+   "name": "V810",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "v810 dir",
+   "why": "named NEC RISC microprocessor"
+  },
+  {
+   "name": "WE 32000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "we32000 dir",
+   "why": "named AT&T 32-bit microprocessor"
+  },
+  {
+   "name": "LR35902",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lr35902 dir",
+   "why": "named Game Boy CPU design"
+  },
+  {
+   "name": "TLCS-900",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tlcs900 dir",
+   "why": "named Toshiba microprocessor family"
+  },
+  {
+   "name": "MN10300",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mn10300 dir",
+   "why": "named Matsushita 32-bit microprocessor"
+  },
+  {
+   "name": "H16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "h16 dir",
+   "why": "named Hitachi 16-bit microprocessor"
+  },
+  {
+   "name": "National 8x300",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "8x300 dir",
+   "why": "named National single-chip processor"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "ROMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "romp dir",
+   "why": "obscure-sounding IBM research chip"
+  },
+  {
+   "name": "T-11",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t11 dir",
+   "why": "single-chip PDP-11, looks clever"
+  },
+  {
+   "name": "Signetics 2650",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "s2650 dir",
+   "why": "retro chip players think is obscure"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "National 8x300",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "8x300 dir",
+   "why": "rarely-named National single-chip processor"
+  },
+  {
+   "name": "LR35902",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lr35902 dir",
+   "why": "Game Boy's custom CPU, deep cut"
+  },
+  {
+   "name": "WE 32000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "we32000 dir",
+   "why": "forgotten AT&T 32-bit microprocessor"
+  }
+ ]
+}

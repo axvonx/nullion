@@ -1,0 +1,20 @@
+{
+  "package-manager": [
+    {
+      "name": "vcpkg",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "Vcpkg",
+      "why": "Microsoft's C/C++ package manager; named in the scope's C and C++ sub-kind (Conan, vcpkg)."
+    },
+    {
+      "name": "Windows Installer",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "Windows Installer",
+      "why": "Windows' own install, upgrade, removal and tracking service for MSI packages, a low-level system installer like dpkg; borderline on dependency handling, owner may veto."
+    }
+  ],
+  "womm_candidates": [],
+  "bitflip_candidates": []
+}

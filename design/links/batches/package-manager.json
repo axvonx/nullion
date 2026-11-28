@@ -1,0 +1,392 @@
+{
+ "id": "package-manager",
+ "prompt": "Name a package manager",
+ "accepts": "Any named software that installs, updates, or removes software packages and their dependencies, for any language or operating system.",
+ "answers": [
+  {
+   "name": "apt",
+   "aliases": [
+    "Advanced Package Tool"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Homebrew",
+   "aliases": [
+    "brew",
+    "Linuxbrew"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "nix",
+   "aliases": [
+    "Nix package manager"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "aptitude",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Synaptic",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Composer",
+   "aliases": [
+    "PHP Composer"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "dnf",
+   "aliases": [
+    "dnf5",
+    "Dandified Yum"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "dpkg",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "npm",
+   "aliases": [
+    "Node Package Manager"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "pip",
+   "aliases": [
+    "pip3"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cargo",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "yum",
+   "aliases": [
+    "Yellowdog Updater Modified"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "pacman",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Chocolatey",
+   "aliases": [
+    "choco"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "winget",
+   "aliases": [
+    "Windows Package Manager"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Zypper",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Yarn",
+   "aliases": [
+    "Yarn package manager"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "pnpm",
+   "aliases": [
+    "Performant npm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Poetry",
+   "aliases": [
+    "Python Poetry"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Conda",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Flatpak",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Snap",
+   "aliases": [
+    "snapd"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "MacPorts",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Bundler",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "RubyGems",
+   "aliases": [
+    "gem"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "NuGet",
+   "aliases": [
+    "NuGet Package Manager"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Pipenv",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "CocoaPods",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SwiftPM",
+   "aliases": [
+    "Swift Package Manager"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Pub",
+   "aliases": [
+    "Dart pub"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "CPAN",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "PackageKit",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Windows Installer",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Spack",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Portage",
+   "aliases": [
+    "Gentoo Portage"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "FreeBSD Ports",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "FreeBSD pkg",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "apk",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Carthage",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "rpm",
+   "aliases": [
+    "RPM Package Manager",
+    "Red Hat Package Manager"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "vcpkg",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Guix",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "mamba",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Conan",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "XBPS",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "pkgsrc",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "pkg_add",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Hex",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Nimble",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Julia Pkg",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "OpenBSD ports",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "DUB",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Scoop",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Fink",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "eepm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Emdebian Grip",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "opam",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "installp",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "IPS",
+   "aliases": [
+    "Image Packaging System"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "pkgin",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "lix",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "stplr",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "slackpkg",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "eopkg",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "swupd",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "urpmi",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Entropy",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "akku",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

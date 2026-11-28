@@ -1,0 +1,111 @@
+[
+ {
+  "name": "Cargo",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "pkgsrc",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "NuGet",
+  "aliases": [
+   "NuGet Package Manager"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Carthage",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DUB",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Fink",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "FreeBSD pkg",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "RubyGems",
+  "aliases": [
+   "gem"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "rpm",
+  "aliases": [
+   "RPM Package Manager",
+   "Red Hat Package Manager"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Flatpak",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "MacPorts",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "slackpkg",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Spack",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Guix",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Emdebian Grip",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Entropy",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Pub",
+  "aliases": [
+   "Dart pub"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Hex",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "pkgin",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Julia Pkg",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

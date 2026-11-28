@@ -1,0 +1,354 @@
+{
+ "6502": {
+  "score": 2.83,
+  "confidence": 0.56
+ },
+ "8086": {
+  "score": 3.38,
+  "confidence": 0.52
+ },
+ "Zen": {
+  "score": 2.55,
+  "confidence": 0.43
+ },
+ "4004": {
+  "score": 2.16,
+  "confidence": 0.55
+ },
+ "80386": {
+  "score": 3.95,
+  "confidence": 0.38
+ },
+ "Z80": {
+  "score": 2.94,
+  "confidence": 0.58
+ },
+ "8085": {
+  "score": 2.29,
+  "confidence": 0.55
+ },
+ "ARM7": {
+  "score": 2.24,
+  "confidence": 0.59
+ },
+ "8080": {
+  "score": 2.39,
+  "confidence": 0.52
+ },
+ "8088": {
+  "score": 2.95,
+  "confidence": 0.52
+ },
+ "80286": {
+  "score": 3.05,
+  "confidence": 0.52
+ },
+ "80486": {
+  "score": 3.24,
+  "confidence": 0.45
+ },
+ "Itanium": {
+  "score": 2.08,
+  "confidence": 0.62
+ },
+ "68040": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ "Skylake": {
+  "score": 2.46,
+  "confidence": 0.52
+ },
+ "Haswell": {
+  "score": 2.58,
+  "confidence": 0.55
+ },
+ "Cortex-A53": {
+  "score": 1.81,
+  "confidence": 0.52
+ },
+ "Cortex-M3": {
+  "score": 2.11,
+  "confidence": 0.48
+ },
+ "R4000": {
+  "score": 1.25,
+  "confidence": 0.68
+ },
+ "Alpha 21064": {
+  "score": 1.18,
+  "confidence": 0.72
+ },
+ "Transputer": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "UltraSPARC": {
+  "score": 1.36,
+  "confidence": 0.72
+ },
+ "Crusoe": {
+  "score": 1.21,
+  "confidence": 0.73
+ },
+ "SH-4": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "PowerPC 601": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "NS32032": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "68000": {
+  "score": 2.8,
+  "confidence": 0.56
+ },
+ "6809": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "8008": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "Clipper": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Nios II": {
+  "score": 0.8,
+  "confidence": 0.75
+ },
+ "POWER9": {
+  "score": 1.18,
+  "confidence": 0.72
+ },
+ "i960": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "6800": {
+  "score": 1.68,
+  "confidence": 0.59
+ },
+ "Motorola 68020": {
+  "score": 1.92,
+  "confidence": 0.49
+ },
+ "PA-RISC 7100": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Elbrus": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "Z180": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "65816": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "H6280": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "M88000": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "i860": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "CP1610": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "RCA 1802": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "TMS9900": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "Z8000": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "Am29000": {
+  "score": 0.87,
+  "confidence": 0.7
+ },
+ "National SC/MP": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "V30MZ": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "V810": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "NS32000": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "LEON": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "CP1600": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "SuperSPARC": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "TILE64": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Motorola 88110": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "Fairchild F8": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "PACE": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "ROMP": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "PPS-4": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "T11": {
+  "score": 0.97,
+  "confidence": 0.66
+ },
+ "V60": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "WE32000": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "PPS-41": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "LH5801": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "MCS-40": {
+  "score": 0.44,
+  "confidence": 0.77
+ },
+ "UltraSPARC IIIi": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "MIPS-X": {
+  "score": 1.34,
+  "confidence": 0.52
+ },
+ "TLCS-900": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "MN10300": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "National 8x300": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "H16": {
+  "score": 0.72,
+  "confidence": 0.67
+ },
+ "Rocket": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "BOOM": {
+  "score": 0.97,
+  "confidence": 0.5
+ },
+ "PicoRV32": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Ibex": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "RISC-I": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Stanford MIPS": {
+  "score": 1.47,
+  "confidence": 0.5
+ },
+ "Intersil 6100": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "MCP-1600": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "National IMP-16": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "WD16": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "VexRiscv": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "CVA6": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "SweRV": {
+  "score": 0.81,
+  "confidence": 0.69
+ },
+ "NEORV32": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "SOAR": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "RISC-II": {
+  "score": 0.76,
+  "confidence": 0.63
+ }
+}

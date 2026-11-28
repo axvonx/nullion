@@ -1,0 +1,20 @@
+{
+ "package-manager": [
+  {
+   "name": "vcpkg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Vcpkg (article title)",
+   "why": "C/C++ package manager, Microsoft"
+  },
+  {
+   "name": "Windows Installer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Installer (article title)",
+   "why": "Windows MSI install, upgrade and removal service"
+  }
+ ],
+ "womm_candidates": [],
+ "bitflip_candidates": []
+}

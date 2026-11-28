@@ -1,0 +1,143 @@
+{
+ "package-manager": [
+  {
+   "name": "npm",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Node default; scope off-by-one example"
+  },
+  {
+   "name": "pip",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Python default; scope off-by-one example"
+  },
+  {
+   "name": "Cargo",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Rust default; scope off-by-one example"
+  },
+  {
+   "name": "apt",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Debian manager; scope off-by-one example"
+  },
+  {
+   "name": "Homebrew",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "macOS manager; scope off-by-one example"
+  },
+  {
+   "name": "Spack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "HPC source manager; scope leak example"
+  },
+  {
+   "name": "Portage",
+   "aliases": [
+    "Gentoo Portage"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Gentoo manager; scope leak example"
+  },
+  {
+   "name": "opam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "OCaml manager; scope heisenbug example"
+  },
+  {
+   "name": "Guix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Functional GNU manager; scope sub-kind"
+  },
+  {
+   "name": "Nix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Functional manager; scope sub-kind"
+  },
+  {
+   "name": "installp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "AIX manager; scope heisenbug example"
+  },
+  {
+   "name": "IPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Solaris pkg system; scope heisenbug example"
+  },
+  {
+   "name": "pkgin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "NetBSD front end; scope heisenbug example"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Nix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Clever-pick functional manager; scope sub-kind"
+  },
+  {
+   "name": "Guix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Clever-pick GNU functional manager; scope sub-kind"
+  },
+  {
+   "name": "Spack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Clever-pick HPC manager; scope example"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "installp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Obscure AIX deep cut; scope example"
+  },
+  {
+   "name": "IPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Obscure Solaris deep cut; scope example"
+  },
+  {
+   "name": "pkgin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Obscure NetBSD deep cut; scope example"
+  }
+ ]
+}

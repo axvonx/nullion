@@ -1,0 +1,208 @@
+[
+ {
+  "name": "apt",
+  "aliases": [
+   "APT",
+   "Advanced Package Tool"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "npm",
+  "aliases": [
+   "Node Package Manager"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Homebrew",
+  "aliases": [
+   "brew",
+   "Linuxbrew"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "pip",
+  "aliases": [
+   "pip3"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Cargo",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "dpkg",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "dnf",
+  "aliases": [
+   "DNF",
+   "Dandified Yum"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Composer",
+  "aliases": [
+   "PHP Composer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "yum",
+  "aliases": [
+   "YUM",
+   "Yellowdog Updater Modified"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "rpm",
+  "aliases": [
+   "RPM",
+   "RPM Package Manager",
+   "Red Hat Package Manager"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pacman",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Chocolatey",
+  "aliases": [
+   "choco"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "winget",
+  "aliases": [
+   "Windows Package Manager"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zypper",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Yarn",
+  "aliases": [
+   "Yarn package manager"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pnpm",
+  "aliases": [
+   "Performant npm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Poetry",
+  "aliases": [
+   "Python Poetry"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Conda",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Nix",
+  "aliases": [
+   "Nix package manager"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gentoo Portage",
+  "aliases": [
+   "Portage"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Flatpak",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Snap",
+  "aliases": [
+   "snapd"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MacPorts",
+  "aliases": [
+   "Mac Ports"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bundler",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "RubyGems",
+  "aliases": [
+   "gem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NuGet",
+  "aliases": [
+   "NuGet Package Manager"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Pipenv",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "CocoaPods",
+  "aliases": [
+   "Cocoa Pods"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SwiftPM",
+  "aliases": [
+   "Swift Package Manager",
+   "Swift PM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Pub",
+  "aliases": [
+   "Dart pub"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "vcpkg",
+  "aliases": [],
+  "tier": "npe"
+ }
+]

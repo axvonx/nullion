@@ -1,0 +1,102 @@
+{
+ "Skylake": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real Intel microarchitecture, in scope. Scope examples put it at off-by-one, not NPE."
+ },
+ "RCA 1802": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real RCA CDP1802 (COSMAC), in scope. Specialist-level recall fits Race condition."
+ },
+ "ARM7": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real ARM7/ARM7TDMI core, widely used in embedded systems. NPE is reasonable for people who know ARM."
+ },
+ "H16": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Hitachi H16 16-bit microprocessor. Deep-cut Heisenbug fits."
+ },
+ "PPS-4": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Rockwell PPS-4 microprocessor, listed in scope examples as Heisenbug."
+ },
+ "WE32000": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real AT&T WE 32000 32-bit microprocessor. Deep-cut Heisenbug fits."
+ },
+ "i960": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Intel i960 32-bit processor. Memory leak fits systems and embedded people."
+ },
+ "4004": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel 4004, the first commercial microprocessor. Off-by-one fits."
+ },
+ "ROMP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real IBM ROMP RISC microprocessor. Deep-cut Heisenbug fits."
+ },
+ "TILE64": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Tilera TILE64 single-chip many-core processor. Specialist Race condition fits."
+ },
+ "Intersil 6100": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real single-chip PDP-8 implementation, listed in scope examples as Heisenbug."
+ },
+ "Elbrus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Elbrus family of Russian microprocessors. Memory leak matches scope examples."
+ },
+ "PACE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real National Semiconductor PACE 16-bit microprocessor (1975). Deep-cut Heisenbug fits."
+ },
+ "Crusoe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Transmeta Crusoe processor family. Moderately known to tech audiences, so NPE is plausible."
+ },
+ "LH5801": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Sharp LH5801 8-bit CMOS microprocessor. Deep-cut Heisenbug fits."
+ },
+ "8008": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Intel 8008. Memory leak matches scope examples."
+ },
+ "MN10300": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Panasonic MN10300 (AM33) microprocessor. Deep-cut Heisenbug fits."
+ },
+ "V60": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real NEC V60 32-bit microprocessor. Deep-cut Heisenbug fits."
+ },
+ "8080": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Intel 8080. NPE matches scope examples."
+ },
+ "Motorola 88110": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Motorola 88110 (88000 family) microprocessor. Specialist Race condition fits."
+ }
+}

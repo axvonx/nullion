@@ -1,0 +1,258 @@
+{
+ "apt": {
+  "score": 4.38,
+  "confidence": 0.62
+ },
+ "Homebrew": {
+  "score": 3.65,
+  "confidence": 0.54
+ },
+ "Composer": {
+  "score": 2.69,
+  "confidence": 0.58
+ },
+ "dnf": {
+  "score": 2.61,
+  "confidence": 0.69
+ },
+ "dpkg": {
+  "score": 2.92,
+  "confidence": 0.74
+ },
+ "npm": {
+  "score": 5.32,
+  "confidence": 0.73
+ },
+ "pip": {
+  "score": 4.88,
+  "confidence": 0.78
+ },
+ "Cargo": {
+  "score": 3.18,
+  "confidence": 0.62
+ },
+ "yum": {
+  "score": 3.08,
+  "confidence": 0.72
+ },
+ "pacman": {
+  "score": 3.75,
+  "confidence": 0.51
+ },
+ "Chocolatey": {
+  "score": 2.36,
+  "confidence": 0.68
+ },
+ "winget": {
+  "score": 2.38,
+  "confidence": 0.68
+ },
+ "Zypper": {
+  "score": 1.84,
+  "confidence": 0.56
+ },
+ "Yarn": {
+  "score": 4.1,
+  "confidence": 0.5
+ },
+ "pnpm": {
+  "score": 2.34,
+  "confidence": 0.71
+ },
+ "Poetry": {
+  "score": 2.3,
+  "confidence": 0.68
+ },
+ "Conda": {
+  "score": 3.06,
+  "confidence": 0.64
+ },
+ "Flatpak": {
+  "score": 2.44,
+  "confidence": 0.66
+ },
+ "Snap": {
+  "score": 3.02,
+  "confidence": 0.7
+ },
+ "MacPorts": {
+  "score": 1.77,
+  "confidence": 0.61
+ },
+ "Bundler": {
+  "score": 3.05,
+  "confidence": 0.57
+ },
+ "RubyGems": {
+  "score": 2.85,
+  "confidence": 0.52
+ },
+ "NuGet": {
+  "score": 2.96,
+  "confidence": 0.6
+ },
+ "Pipenv": {
+  "score": 2.38,
+  "confidence": 0.68
+ },
+ "CocoaPods": {
+  "score": 1.98,
+  "confidence": 0.72
+ },
+ "SwiftPM": {
+  "score": 1.73,
+  "confidence": 0.64
+ },
+ "Pub": {
+  "score": 1.49,
+  "confidence": 0.73
+ },
+ "CPAN": {
+  "score": 2.29,
+  "confidence": 0.63
+ },
+ "PackageKit": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ "Windows Installer": {
+  "score": 2.05,
+  "confidence": 0.44
+ },
+ "Spack": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ "Portage": {
+  "score": 1.7,
+  "confidence": 0.61
+ },
+ "FreeBSD Ports": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "FreeBSD pkg": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "apk": {
+  "score": 2.54,
+  "confidence": 0.58
+ },
+ "Carthage": {
+  "score": 1.61,
+  "confidence": 0.67
+ },
+ "rpm": {
+  "score": 3.36,
+  "confidence": 0.64
+ },
+ "vcpkg": {
+  "score": 1.62,
+  "confidence": 0.64
+ },
+ "Guix": {
+  "score": 1.13,
+  "confidence": 0.78
+ },
+ "mamba": {
+  "score": 2.11,
+  "confidence": 0.66
+ },
+ "Conan": {
+  "score": 2.08,
+  "confidence": 0.61
+ },
+ "XBPS": {
+  "score": 1.25,
+  "confidence": 0.72
+ },
+ "pkgsrc": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "pkg_add": {
+  "score": 1.72,
+  "confidence": 0.59
+ },
+ "Hex": {
+  "score": 2.09,
+  "confidence": 0.36
+ },
+ "Nimble": {
+  "score": 1.05,
+  "confidence": 0.64
+ },
+ "Julia Pkg": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "OpenBSD ports": {
+  "score": 1.11,
+  "confidence": 0.72
+ },
+ "DUB": {
+  "score": 1.32,
+  "confidence": 0.73
+ },
+ "Scoop": {
+  "score": 1.91,
+  "confidence": 0.74
+ },
+ "Fink": {
+  "score": 0.65,
+  "confidence": 0.75
+ },
+ "eepm": {
+  "score": 1.42,
+  "confidence": 0.31
+ },
+ "Emdebian Grip": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "opam": {
+  "score": 1.5,
+  "confidence": 0.7
+ },
+ "installp": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "IPS": {
+  "score": 1.07,
+  "confidence": 0.7
+ },
+ "pkgin": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "lix": {
+  "score": 0.98,
+  "confidence": 0.51
+ },
+ "stplr": {
+  "score": 1.92,
+  "confidence": 0.02
+ },
+ "slackpkg": {
+  "score": 1.05,
+  "confidence": 0.8
+ },
+ "eopkg": {
+  "score": 0.92,
+  "confidence": 0.8
+ },
+ "swupd": {
+  "score": 0.81,
+  "confidence": 0.78
+ },
+ "urpmi": {
+  "score": 1.01,
+  "confidence": 0.78
+ },
+ "Entropy": {
+  "score": 1.63,
+  "confidence": 0.42
+ }
+}

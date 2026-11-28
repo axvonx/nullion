@@ -1,0 +1,77 @@
+{
+ "listings": [
+  {
+   "repo": "NixOS/nixpkgs",
+   "path": "pkgs/tools/package-management",
+   "type": "dir"
+  }
+ ],
+ "repology": [
+  {
+   "repo": "altsisyphus",
+   "category": "System/Configuration/Packaging"
+  },
+  {
+   "repo": "opensuse_leap_15_6",
+   "category": "System/Management"
+  }
+ ],
+ "wiki": [
+  "Category:MacOS programming tools",
+  "Category:Windows software",
+  "Category:Packaging"
+ ],
+ "heads": [
+  "package manager",
+  "package installer"
+ ],
+ "trees": [
+  "src/freebsd",
+  "src/win32",
+  "src/cpython",
+  "src/rust",
+  "src/openjdk",
+  "kernel"
+ ],
+ "covers": {
+  "Distro and system managers": [
+   "altsisyphus/System/Configuration/Packaging",
+   "opensuse_leap_15_6/System/Management",
+   "kernel"
+  ],
+  "BSD and ports systems": [
+   "src/freebsd"
+  ],
+  "macOS": [
+   "Category:MacOS programming tools"
+  ],
+  "Source-based and functional": [
+   "NixOS/nixpkgs/pkgs/tools/package-management",
+   "src/freebsd"
+  ],
+  "Language ecosystems": [
+   "src/cpython",
+   "src/rust",
+   "src/openjdk"
+  ],
+  "C and C++ packages": [
+   "Category:Packaging"
+  ],
+  "Environment managers": [
+   "Category:Packaging",
+   "src/cpython"
+  ],
+  "Universal app packages": [
+   "Category:Packaging",
+   "kernel"
+  ],
+  "Windows": [
+   "Category:Windows software",
+   "src/win32"
+  ]
+ },
+ "context": [
+  "package manager",
+  "packages"
+ ]
+}

@@ -9,7 +9,7 @@ id: terminal-emulator · domain: languages-tools · status: draft
 ## Works on my machine
 - st | suckless st | simple terminal
 - cool-retro-term | Cool Retro Term app
-- rxvt-unicode | urxvt
+- Ghostty | Ghostty terminal
 
 ## Null pointer exception
 - Guake | Guake terminal (auto)
@@ -35,8 +35,8 @@ id: terminal-emulator · domain: languages-tools · status: draft
 - SecureCRT (auto)
 - Xshell (auto)
 - Cmder (auto)
-- Ghostty | Ghostty terminal (auto)
 - Tabby | Terminus | Tabby terminal (auto)
+- rxvt-unicode | urxvt (auto)
 
 ## Memory leak
 - Console2 (auto)

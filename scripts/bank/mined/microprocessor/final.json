@@ -1,0 +1,343 @@
+{
+ "microprocessor": [
+  {
+   "name": "6502",
+   "aliases": [
+    "MOS 6502"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "8086",
+   "aliases": [
+    "Intel 8086"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Zen",
+   "aliases": [
+    "AMD Zen"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "80386",
+   "aliases": [
+    "Intel 80386"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Z80",
+   "aliases": [
+    "Zilog Z80"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "68000",
+   "aliases": [
+    "Motorola 68000"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "8085",
+   "aliases": [
+    "Intel 8085"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ARM7",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "6809",
+   "aliases": [
+    "Motorola 6809"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "8008",
+   "aliases": [
+    "Intel 8008"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Xtensa",
+   "aliases": [
+    "Tensilica Xtensa"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Clipper",
+   "aliases": [
+    "Fairchild Clipper"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MicroBlaze",
+   "aliases": [
+    "Xilinx MicroBlaze"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Nios II",
+   "aliases": [
+    "Nios2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "POWER9",
+   "aliases": [
+    "IBM POWER9"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "i960",
+   "aliases": [
+    "Intel i960"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Z180",
+   "aliases": [
+    "Zilog Z180"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "65816",
+   "aliases": [
+    "65C816"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "H6280",
+   "aliases": [
+    "HuC6280"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "6800",
+   "aliases": [
+    "Motorola 6800"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "M88000",
+   "aliases": [
+    "Motorola 88000",
+    "88000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "i860",
+   "aliases": [
+    "Intel i860"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CP1610",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RCA 1802",
+   "aliases": [
+    "COSMAC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Signetics 2650",
+   "aliases": [
+    "2650"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "TMS9900",
+   "aliases": [
+    "TI TMS9900"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LR35902",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Z8000",
+   "aliases": [
+    "Zilog Z8000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Am29000",
+   "aliases": [
+    "AMD Am29000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fairchild F8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "National SC/MP",
+   "aliases": [
+    "SC/MP",
+    "SCMP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PACE",
+   "aliases": [
+    "National PACE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ROMP",
+   "aliases": [
+    "IBM ROMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PPS-4",
+   "aliases": [
+    "Rockwell PPS-4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "T11",
+   "aliases": [
+    "DEC T-11"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "V30MZ",
+   "aliases": [
+    "NEC V30"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "V60",
+   "aliases": [
+    "NEC V60"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "V810",
+   "aliases": [
+    "NEC V810"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WE32000",
+   "aliases": [
+    "AT&T WE32000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NS32000",
+   "aliases": [
+    "National NS32000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PPS-41",
+   "aliases": [
+    "PPS-4/1",
+    "Rockwell PPS-4/1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LH5801",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MCS-40",
+   "aliases": [
+    "Intel MCS-40"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UltraSPARC IIIi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MIPS-X",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TLCS-900",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MN10300",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "H16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "National 8x300",
+   "aliases": [
+    "8x300"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "microprocessor": [
+   "processor",
+   "microprocessor",
+   "CPU",
+   "chip"
+  ]
+ }
+}

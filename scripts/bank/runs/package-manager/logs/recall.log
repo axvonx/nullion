@@ -1,0 +1,39 @@
+--- haiku call, 51s, exit 0, prompt 3340 chars, stdout 6127 chars
+", "depth": "deep"},
+  {"name": "Julia Pkg", "aliases": ["Pkg.jl"], "sub_kind": "Language ecosystems", "depth": "deep"},
+  {"name": "OpenBSD ports", "aliases": ["OpenBSD ports tree"], "sub_kind": "BSD and ports systems", "depth": "deep"},
+  {"name": "DUB", "aliases": ["D dub"], "sub_kind": "Language ecosystems", "depth": "deep"},
+  {"name": "rpm", "aliases": ["RPM Package Manager"], "sub_kind": "Distro and system managers", "depth": "deep"},
+  {"name": "dpkg", "aliases": ["Debian dpkg"], "sub_kind": "Distro and system managers", "depth": "deep"},
+  {"name": "Gentoo Portage", "aliases": ["Portage"], "sub_kind": "Source-based and functional", "depth": "deep"},
+  {"name": "Nix", "aliases": ["Nix package manager"], "sub_kind": "Source-based and functional", "depth": "deep"},
+  {"name": "Guix", "aliases": ["GNU Guix"], "sub_kind": "Source-based and functional", "depth": "deep"},
+  {"name": "Scoop", "aliases": [], "sub_kind": "Windows", "depth": "deep"},
+  {"name": "eopkg", "aliases": ["Solus eopkg"], "sub_kind": "Distro and system managers", "depth": "deep"},
+  {"name": "swupd", "aliases": ["Clear Linux swupd"], "sub_kind": "Distro and system managers", "depth": "deep"},
+  {"name": "urpmi", "aliases": ["Mageia urpmi"], "sub_kind": "Distro and system managers", "depth": "deep"},
+  {"name": "Entropy", "aliases": ["Sabayon Entropy"], "sub_kind": "Distro and system managers", "depth": "deep"},
+  {"name": "Fink", "aliases": ["Fink Project"], "sub_kind": "macOS", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 28s, exit 0, prompt 3652 chars, stdout 3468 chars
+, "name": "Nimble", "tier": "race", "why": "Package manager for the Nim language."},
+{"guess": "Carthage", "member": true, "name": "Carthage", "tier": "leak", "why": "Dependency manager for Swift and Objective-C projects on Apple platforms."},
+{"guess": "Julia Pkg", "member": true, "name": "Julia Pkg", "tier": "race", "why": "Built-in package manager for the Julia language."},
+{"guess": "OpenBSD ports", "member": true, "name": "OpenBSD ports", "tier": "race", "why": "OpenBSD's ports system, the same kind as FreeBSD Ports."},
+{"guess": "DUB", "member": true, "name": "DUB", "tier": "race", "why": "Package and build manager for the D language."},
+{"guess": "Scoop", "member": true, "name": "Scoop", "tier": "race", "why": "Command-line package manager for Windows, listed in the scope's Windows sub-kinds."},
+{"guess": "eopkg", "member": true, "name": "eopkg", "tier": "heisenbug", "why": "Package manager for Solus Linux."},
+{"guess": "swupd", "member": true, "name": "swupd", "tier": "heisenbug", "why": "Software updater for Clear Linux that installs and updates OS bundles."},
+{"guess": "urpmi", "member": true, "name": "urpmi", "tier": "heisenbug", "why": "Package installer from the URPM tools of Mandriva and Mageia."},
+{"guess": "Entropy", "member": true, "name": "Entropy", "tier": "heisenbug", "why": "Package manager of Sabayon Linux, with its Equo front end."},
+{"guess": "Fink", "member": true, "name": "Fink", "tier": "race", "why": "Debian-style package manager for macOS."}]
+```
+
+
+--- haiku call, 7s, exit 0, prompt 3447 chars, stdout 266 chars
+[11:01:37] [{"guess": "Cabal", "member": true, "name": "Cabal", "tier": "race", "why": "Cabal (cabal-install) is Haskell's package manager, resolving and installing packages from Hackage, so it fits the language-ecosystem sub-kind; it is obscure outside Haskell."}]
+
+

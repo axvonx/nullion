@@ -91,7 +91,7 @@
 | logic-gate | Name a logic gate | hardware-security-history | draft | 0 | 0 | 7 |
 | malware-family | Name a malware family | hardware-security-history | draft | 0 | 0 | 7 |
 | memory-technology | Name a computer memory technology | hardware-security-history | draft | 42 | 39 | 5 |
-| microprocessor | Name a microprocessor | hardware-security-history | draft | 0 | 0 | 7 |
+| microprocessor | Name a microprocessor | hardware-security-history | draft | 92 | 88 | 0 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | draft | 0 | 0 | 7 |
 | post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 46 | 44 | 0 |
 | public-key-encryption-scheme | Name a public-key encryption scheme | hardware-security-history | draft | 0 | 0 | 7 |
@@ -134,7 +134,7 @@
 | logging-library | Name a logging library | languages-tools | draft | 0 | 0 | 7 |
 | markup-language | Name a markup language | languages-tools | draft | 0 | 0 | 7 |
 | orm | Name an ORM | languages-tools | draft | 0 | 0 | 7 |
-| package-manager | Name a package manager | languages-tools | draft | 0 | 0 | 7 |
+| package-manager | Name a package manager | languages-tools | draft | 68 | 64 | 1 |
 | parser-generator | Name a parser generator | languages-tools | draft | 0 | 0 | 7 |
 | profiler | Name a profiler | languages-tools | draft | 0 | 0 | 7 |
 | programming-language | Name a programming language | languages-tools | approved | 1875 | 1854 | 0 |

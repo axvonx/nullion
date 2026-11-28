@@ -1,0 +1,365 @@
+## source: mamedev/mame/src/devices/cpu (dir names)
+8x300
+adsp2100
+alpha
+alto2
+am29000
+amis2000
+apexc
+arc
+arcompact
+arm7
+asap
+avr8
+axc51
+bcp
+c33
+cadr
+capricorn
+ccpu
+cdc160
+cdc1700
+clipper
+cop400
+cops1
+cosmac
+cp1610
+cr16b
+cr16c
+cubeqcpu
+ddp516
+diablo
+dsp16
+dsp32
+dsp56000
+dsp56156
+dsp563xx
+dspp
+e0c6200
+e132xs
+edsp
+es5510
+esrip
+f2mc16
+f8
+fr
+g65816
+gigatron
+h16
+h6280
+h8
+h8500
+hcd62121
+hd61700
+hmcs40
+hmcs400
+hp2100
+hpc
+hphybrid
+ht1130
+i386
+i750
+i8008
+i8085
+i8089
+i86
+i860
+i960
+ibm1800
+ie15
+interdata16
+jaguar
+jalfpu
+k056734
+ks0164
+lc57
+lc58
+lc6500
+lc8670
+lh5801
+lr35902
+m16c
+m32c
+m37710
+m6502
+m6800
+m68000
+m6805
+m6809
+m68hc16
+m88000
+mb86233
+mb86235
+mb88xx
+mb88xxx
+mc68hc11
+mcs40
+mcs48
+mcs51
+mcs96
+melps4
+minx
+mips
+mipsx
+mk1
+mn10200
+mn10300
+mn1400
+mn1610
+mn1880
+mpk1839
+msm65x2
+nanoprocessor
+nec
+nios2
+nova
+ns32000
+nuon
+olms66k
+pace
+palm
+patinhofeio
+pdp1
+pdp8
+pic16
+pic1670
+pic16_mid
+pic16c5x
+pic17
+pmx1
+powerpc
+pps4
+pps41
+psx
+rii
+romp
+rsp
+rw5000
+rx01
+s2650
+saturn
+sc61860
+scmp
+score
+scudsp
+se3208
+sh
+sharc
+sigma2
+sm510
+sm8500
+sonix16
+sparc
+spc700
+ssem
+ssp1601
+st62xx
+st9
+superfx
+t11
+t6m53
+tlcs870
+tlcs90
+tlcs900
+tms1000
+tms320c1x
+tms320c2x
+tms320c3x
+tms320c5x
+tms320c82
+tms34010
+tms57002
+tms7000
+tms9900
+tx0
+ucom4
+unsp
+upd177x
+upd7725
+upd777
+upd7810
+upd78k
+v30mz
+v60
+v620
+v810
+v850
+vax
+vt50
+vt61
+we32000
+xa
+xavix2
+xtensa
+z180
+z8
+z80
+z8000
+## source: torvalds/linux/arch (dir names)
+alpha
+arc
+arm
+arm64
+csky
+hexagon
+loongarch
+m68k
+microblaze
+mips
+nios2
+openrisc
+parisc
+powerpc
+riscv
+s390
+sh
+sparc
+um
+x86
+xtensa
+## source: kernel (head nouns: microprocessor, processor, processor core, microarchitecture)
+    26  intel processor
+    19  signal processor
+    15  affected processor
+    13  amd processor
+    13  image signal processor
+    12  host processor
+    11  remote processor
+    10  application processor
+    10  current processor
+     9  main processor
+     9  logical processor
+     9  different processor
+     7  based processor
+     6  work processor
+     6  virtual processor
+     6  control processor
+     6  security processor
+     6  modern processor
+     6  system processor
+     6  digital signal processor
+     6  vulnerable processor
+     6  arm processor
+     5  platform security processor
+     5  gpu system processor
+     5  level processor
+     5  physical processor
+     5  audio processor
+     5  power9 processor
+     4  boot processor
+     4  management processor
+     4  amd secure processor
+     4  secure processor
+     4  local processor
+     4  another processor
+     4  command processor
+     4  later processor
+     4  allows processor
+     4  server processor
+     4  xeon processor
+     4  whether processor
+     4  older processor
+     4  newer processor
+     4  graphics processor
+     4  system-on-chip processor
+     3  word processor
+     3  risc processor
+     3  collaborative processor
+     3  bit processor
+     3  display processor
+     3  enable processor
+     3  atom processor
+     3  generation processor
+     3  set processor
+     3  are processor
+     3  class processor
+     3  power processor
+     3  family processor
+     3  ii processor
+     3  coherent accelerator processor
+     3  accelerator processor
+     2  omap processor
+     2  ti omap processor
+     2  disabled processor
+     2  smp processor
+     2  acpi processor
+     2  protected processor
+     2  multi-node processor
+     2  currently executing processor
+     2  executing processor
+     2  since processor
+     2  bootstrapping processor
+     2  being processor
+     2  possible processor
+     2  calling processor
+     2  where processor
+     2  ultrasparc iiii processor
+     2  iiii processor
+     2  o processor
+     2  heterogeneous remote processor
+     2  system control processor
+     2  proprietary word processor
+     2  intel atom processor
+     2  supported processor
+     2  careful processor
+     2  zen based processor
+     2  detected processor
+     2  multicore processor
+     2  single-core processor
+     2  types processor
+     2  entire processor
+     2  cause processor
+     2  allow processor
+     2  asking processor
+     2  ask processor
+     2  multi-core processor
+     2  even processor
+     2  hygon processor
+     2  guest processor
+     2  microcode processor
+     2  virtual guest processor
+     2  memory processor
+     2  existing affected processor
+     2  affected intel processor
+     2  many processor
+     2  video processor
+     2  fine display processor
+     2  pentium processor
+     2  v4 server processor
+     2  via processor
+     2  v3 server processor
+     2  scalable server processor
+     2  monitor microprocessor
+     2  scsi processor
+     2  scripts processor
+     2  embedded management processor
+     2  x86 processor
+     2  heterogeneous processor
+     2  series processor
+     2  ensure processor
+     2  capabilities processor
+     2  describes processor
+     2  separate processor
+     2  generic processor
+     2  shared processor
+     2  adjunct processor
+     2  network processor
+     2  structure processor
+     2  packed-data structure processor
+     2  nios ii processor
+     2  generations processor
+     2  between processor
+     2  dsp processor
+     2  access synergistic processor
+     2  synergistic processor
+## source: src/llvm (head nouns: microprocessor, processor, processor core, microarchitecture)
+     2  modern processor
+     2  embedded processor
+     2  generation processor
+     2  supported processor
+     2  chip microarchitecture
+## source: src/nasm (head nouns: microprocessor, processor, processor core, microarchitecture)
+## source: src/freebsd (head nouns: microprocessor, processor, processor core, microarchitecture)
+     2  relinquish processor
+     2  yielding processor
+     2  yield processor

@@ -5,12 +5,12 @@
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 2 (3%) | 2 | 0 |
-| npe | 25 (34%) | 25 | 0 |
+| npe | 25 (34%) | 24 | 0 |
 | leak | 1 (1%) | 1 | 0 |
-| race | 14 (19%) | 14 | 0 |
+| race | 14 (19%) | 15 | 0 |
 | heisenbug | 31 (42%) | 31 | 0 |
 
-Same tier as today: 73/73 (100%).
+Same tier as today: 72/73 (99%).
 
 ## Off-by-one (2)
 
@@ -18,7 +18,7 @@ PuTTY 4.7 [12216c 0q 42f 0s], xterm 4.5 [1391c 1022q 41f 0s]
 
 ## Null pointer exception (25)
 
-Windows Terminal 4.3 [1992c 622q 1f 105548s], GNOME Terminal 4.1 [1101c 1375q 34f 0s], iTerm2 3.8 [1803c 1272q 3f 0s], Terminal.app 3.7 [1985c 444q 0f 0s], kitty 3.3 [1608c 0q 31f 35900s], Alacritty 3.0 [1003c 76q 40f 66348s], xterm.js 2.9 [0c 140q 0f 0s], Warp 2.8 [1549c 4q 9f 66161s], Konsole 2.8 [519c 363q 40f 0s], Hyper 2.8 [0c 145q 7f 44739s], WezTerm 2.8 [0c 4q 21f 29723s], MobaXterm 2.6 [0c 404q 4f 0s], ConEmu 2.4 [114c 652q 4f 9297s], SecureCRT 2.3 [424c 73q 0f 0s], Xshell 2.2 [0c 16q 0f 0s], Cmder 2.2 [0c 353q 3f 27014s], Guake 2.1 [0c 27q 19f 4665s], LXTerminal 2.1 [0c 25q 26f 195s], Xfce Terminal 2.1 [0c 121q 36f 0s], mintty 2.1 [227c 232q 3f 1803s], Tera Term 2.1 [1314c 88q 2f 0s], rxvt 2.1 [419c 258q 15f 0s], Tilix 2.0 [0c 9q 14f 5744s], Tabby 1.8 [0c 0q 8f 75623s]^, Ghostty 1.7 [0c 1q 20f 64563s]^
+Windows Terminal 4.3 [1992c 622q 1f 105548s], GNOME Terminal 4.1 [1101c 1375q 34f 0s], iTerm2 3.8 [1803c 1272q 3f 0s], Terminal.app 3.7 [1985c 444q 0f 0s], kitty 3.3 [1608c 0q 31f 35900s], Alacritty 3.0 [1003c 76q 40f 66348s], xterm.js 2.9 [0c 140q 0f 0s], Warp 2.8 [1549c 4q 9f 66161s], Konsole 2.8 [519c 363q 40f 0s], Hyper 2.8 [0c 145q 7f 44739s], WezTerm 2.8 [0c 4q 21f 29723s], MobaXterm 2.6 [0c 404q 4f 0s], ConEmu 2.4 [114c 652q 4f 9297s], SecureCRT 2.3 [424c 73q 0f 0s], Xshell 2.2 [0c 16q 0f 0s], Cmder 2.2 [0c 353q 3f 27014s], Guake 2.1 [0c 27q 19f 4665s], LXTerminal 2.1 [0c 25q 26f 195s], rxvt-unicode 2.1 [0c 329q 37f 0s], Xfce Terminal 2.1 [0c 121q 36f 0s], mintty 2.1 [227c 232q 3f 1803s], Tera Term 2.1 [1314c 88q 2f 0s], rxvt 2.1 [419c 258q 15f 0s], Tilix 2.0 [0c 9q 14f 5744s], Tabby 1.8 [0c 0q 8f 75623s]^
 
 ## Memory leak (1)
 

@@ -1,0 +1,231 @@
+[
+ {
+  "name": "4004",
+  "aliases": [
+   "Intel 4004"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "8086",
+  "aliases": [
+   "Intel 8086"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "8080",
+  "aliases": [
+   "Intel 8080"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "8088",
+  "aliases": [
+   "Intel 8088"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "8008",
+  "aliases": [
+   "Intel 8008"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "8085",
+  "aliases": [
+   "Intel 8085"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "80286",
+  "aliases": [
+   "Intel 80286",
+   "286"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "80386",
+  "aliases": [
+   "Intel 80386",
+   "386"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "80486",
+  "aliases": [
+   "Intel 80486",
+   "486"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Itanium",
+  "aliases": [
+   "Intel Itanium"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "6502",
+  "aliases": [
+   "MOS 6502",
+   "MOS Technology 6502"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "6800",
+  "aliases": [
+   "Motorola 6800",
+   "MC6800"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "6809",
+  "aliases": [
+   "Motorola 6809",
+   "MC6809"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Z80",
+  "aliases": [
+   "Zilog Z80"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Z8000",
+  "aliases": [
+   "Zilog Z8000"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "68000",
+  "aliases": [
+   "Motorola 68000",
+   "MC68000",
+   "68k",
+   "m68k"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "68040",
+  "aliases": [
+   "Motorola 68040",
+   "MC68040"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zen",
+  "aliases": [
+   "AMD Zen"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Skylake",
+  "aliases": [
+   "Intel Skylake"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Haswell",
+  "aliases": [
+   "Intel Haswell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cortex-A53",
+  "aliases": [
+   "ARM Cortex-A53"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cortex-M3",
+  "aliases": [
+   "ARM Cortex-M3"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ARM7",
+  "aliases": [
+   "ARM7TDMI"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "R4000",
+  "aliases": [
+   "MIPS R4000"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Alpha 21064",
+  "aliases": [
+   "DEC Alpha 21064",
+   "21064"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Transputer",
+  "aliases": [
+   "INMOS Transputer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UltraSPARC",
+  "aliases": [
+   "Sun UltraSPARC"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Crusoe",
+  "aliases": [
+   "Transmeta Crusoe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SH-4",
+  "aliases": [
+   "Hitachi SH-4",
+   "SuperH SH-4"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MicroBlaze",
+  "aliases": [
+   "Xilinx MicroBlaze"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nios II",
+  "aliases": [
+   "Altera Nios II"
+  ],
+  "tier": "npe"
+ }
+]

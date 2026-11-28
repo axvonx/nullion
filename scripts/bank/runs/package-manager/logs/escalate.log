@@ -1,0 +1,13 @@
+--- gemini via claude:claude-haiku-5-5 call, 53s, exit 0, prompt 3730 chars, stdout 2058 chars
+*Kept, `confidence: "low"` (2):** `lix`, a CppNix fork whose only evidence is a nixpkgs directory name, so whether a fork gets its own entry is for a person to decide. `stplr`, which has only a Repology package name as evidence and whose nature I could not confirm.
+- **Dropped (1):** `Allmyapps`. It is a web installer and updater with no dependency resolution, so it fails the scope's dependency-and-tracking test and sits close to the scope's app-store exclusion.
+- **vcpkg:** the disputes list it twice, from batch-00 and batch-11. Both records resolve to one entry, judged race.
+- **`resolved-aliases.json`:** `{}`.
+
+Problems to look at before the merge:
+
+- **Thirteen of the eighteen disputes are memory-only.** The `batch` field for them says `batch-12.txt`, but that file is a Wikipedia "Packaging" article-title list with no package managers in it. Pass b seems to have worked from the scope spec's example lists, which are the owner's own examples and not mined evidence. The rule allows "memory (no source)" for certain-real names, so I kept them. The batch field is still wrong, and the pipeline's mining did not surface these names.
+- **The scope examples set the tiers** for the memory-only names (for example, opam as heisenbug, Spack as leak). I used them, since the scope is binding.
+- **`npm`, `pip`, `Cargo` and the rest** are not in any mined source for this category, so they rest on memory only. They are well known, but the category has no source-backed evidence for them yet.
+
+

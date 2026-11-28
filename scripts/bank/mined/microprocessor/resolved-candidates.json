@@ -1,0 +1,59 @@
+{
+  "microprocessor": [
+    {
+      "name": "PPS-41",
+      "aliases": ["PPS-4/1", "Rockwell PPS-4/1"],
+      "judge": "heisenbug",
+      "why": "named Rockwell successor to the PPS-4; MAME cpu dir pps41 names the chip"
+    },
+    {
+      "name": "LH5801",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named Sharp 8-bit CMOS microprocessor; MAME cpu dir lh5801"
+    },
+    {
+      "name": "MCS-40",
+      "aliases": ["Intel MCS-40"],
+      "judge": "heisenbug",
+      "why": "named Intel processor family of the 4004 era; MAME cpu dir mcs40"
+    },
+    {
+      "name": "UltraSPARC IIIi",
+      "aliases": ["UltraSPARC IIII"],
+      "judge": "heisenbug",
+      "why": "named Sun 64-bit processor; kernel source says 'ultrasparc iiii processor'"
+    },
+    {
+      "name": "MIPS-X",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named Stanford research processor; MAME cpu dir mipsx"
+    },
+    {
+      "name": "TLCS-900",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named Toshiba microprocessor family; MAME cpu dir tlcs900"
+    },
+    {
+      "name": "MN10300",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named Matsushita 32-bit microprocessor; MAME cpu dir mn10300"
+    },
+    {
+      "name": "H16",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "named Hitachi 16-bit microprocessor (MAME cpu dir h16), but three characters and a possible part-number prefix; a person should confirm it is the processor"
+    },
+    {
+      "name": "National 8x300",
+      "aliases": ["8x300"],
+      "judge": "heisenbug",
+      "why": "named National single-chip processor; MAME cpu dir 8x300"
+    }
+  ]
+}

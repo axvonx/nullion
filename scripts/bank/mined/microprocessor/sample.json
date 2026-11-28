@@ -1,0 +1,128 @@
+[
+ {
+  "name": "Skylake",
+  "aliases": [
+   "Intel Skylake"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "RCA 1802",
+  "aliases": [
+   "COSMAC"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ARM7",
+  "aliases": [
+   "ARM7TDMI"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "H16",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PPS-4",
+  "aliases": [
+   "Rockwell PPS-4"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WE32000",
+  "aliases": [
+   "AT&T WE32000"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "i960",
+  "aliases": [
+   "Intel i960"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "4004",
+  "aliases": [
+   "Intel 4004"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "ROMP",
+  "aliases": [
+   "IBM ROMP"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TILE64",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Intersil 6100",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Elbrus",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PACE",
+  "aliases": [
+   "National PACE"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Crusoe",
+  "aliases": [
+   "Transmeta Crusoe"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "LH5801",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "8008",
+  "aliases": [
+   "Intel 8008"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MN10300",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "V60",
+  "aliases": [
+   "NEC V60"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "8080",
+  "aliases": [
+   "Intel 8080"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Motorola 88110",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

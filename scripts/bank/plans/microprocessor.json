@@ -1,0 +1,66 @@
+{
+ "listings": [
+  {
+   "repo": "mamedev/mame",
+   "path": "src/devices/cpu",
+   "type": "dir"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "microprocessor",
+  "processor",
+  "processor core",
+  "microarchitecture"
+ ],
+ "trees": [
+  "kernel",
+  "src/llvm",
+  "src/nasm",
+  "src/freebsd"
+ ],
+ "covers": {
+  "Historical 8-bit microprocessors": [
+   "mamedev/mame src/devices/cpu",
+   "src/freebsd"
+  ],
+  "16- and 32-bit microprocessors": [
+   "mamedev/mame src/devices/cpu",
+   "src/nasm"
+  ],
+  "Commercial RISC and 64-bit chips": [
+   "mamedev/mame src/devices/cpu",
+   "torvalds/linux arch"
+  ],
+  "Single-chip versions of older machines": [
+   "mamedev/mame src/devices/cpu",
+   "src/freebsd"
+  ],
+  "Modern named designs and microarchitectures": [
+   "src/llvm",
+   "kernel"
+  ],
+  "Research and academic designs": [
+   "src/llvm",
+   "kernel"
+  ],
+  "Open-source and soft cores": [
+   "src/llvm",
+   "src/nasm"
+  ],
+  "Named processor families and brands used as chip names": [
+   "mamedev/mame src/devices/cpu",
+   "src/freebsd"
+  ]
+ },
+ "context": [
+  "processor",
+  "microprocessor",
+  "CPU",
+  "chip"
+ ]
+}

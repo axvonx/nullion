@@ -1,0 +1,102 @@
+{
+  "package-manager": [
+    {
+      "name": "lix",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Named CppNix fork and Nix implementation that installs packages; evidence is only a nixpkgs directory name, and whether a fork earns its own entry is for a person to decide"
+    },
+    {
+      "name": "vcpkg",
+      "aliases": [],
+      "judge": "race",
+      "why": "Microsoft's C/C++ package manager; both passes kept it (batch-00 Repology line 86, batch-11 'Vcpkg' article title); merged the two dispute records into one entry"
+    },
+    {
+      "name": "stplr",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Linux package manager by its name, but the only evidence is a Repology package name (batch-00 line 81) and its nature is not confirmed"
+    },
+    {
+      "name": "npm",
+      "aliases": [],
+      "judge": "off-by-one",
+      "why": "Node package manager, a scope off-by-one example; not in any batch file, kept on memory (no source) as the rule allows for certain-real names"
+    },
+    {
+      "name": "pip",
+      "aliases": [],
+      "judge": "off-by-one",
+      "why": "Python package installer, a scope off-by-one example; memory (no source)"
+    },
+    {
+      "name": "Cargo",
+      "aliases": [],
+      "judge": "off-by-one",
+      "why": "Rust package manager, a scope off-by-one example; memory (no source)"
+    },
+    {
+      "name": "apt",
+      "aliases": [],
+      "judge": "off-by-one",
+      "why": "Debian's package manager front end, a scope off-by-one example; batch-00 line 26 also names it as a Repology package"
+    },
+    {
+      "name": "Homebrew",
+      "aliases": [],
+      "judge": "off-by-one",
+      "why": "macOS package manager, a scope off-by-one example; memory (no source)"
+    },
+    {
+      "name": "Spack",
+      "aliases": [],
+      "judge": "leak",
+      "why": "HPC source package manager, a scope leak example; memory (no source)"
+    },
+    {
+      "name": "Portage",
+      "aliases": ["Gentoo Portage"],
+      "judge": "leak",
+      "why": "Gentoo's package manager, a scope leak example; memory (no source)"
+    },
+    {
+      "name": "opam",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "OCaml package manager, a scope heisenbug example; memory (no source)"
+    },
+    {
+      "name": "Guix",
+      "aliases": [],
+      "judge": "race",
+      "why": "GNU Guix, a functional package manager in the scope's sub-kinds; memory (no source)"
+    },
+    {
+      "name": "Nix",
+      "aliases": [],
+      "judge": "race",
+      "why": "Functional package manager; batch-00 line 7 names the nix directory in nixpkgs package-management"
+    },
+    {
+      "name": "installp",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "AIX package manager, a scope heisenbug example; memory (no source)"
+    },
+    {
+      "name": "IPS",
+      "aliases": ["Image Packaging System"],
+      "judge": "heisenbug",
+      "why": "Solaris Image Packaging System, a scope heisenbug example; memory (no source)"
+    },
+    {
+      "name": "pkgin",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "NetBSD pkgsrc binary package manager, a scope sub-kind and heisenbug example; memory (no source)"
+    }
+  ]
+}

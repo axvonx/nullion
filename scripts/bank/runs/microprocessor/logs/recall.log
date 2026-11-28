@@ -1,0 +1,22 @@
+--- haiku call, 53s, exit 0, prompt 3693 chars, stdout 7799 chars
+l RISC and 64-bit chips", "depth": "deep"}, {"name": "TILE64", "aliases": ["Tilera TILE64", "Tile64"], "sub_kind": "Modern named designs and microarchitectures", "depth": "deep"}, {"name": "VexRiscv", "aliases": ["Vex RISC-V"], "sub_kind": "Open-source and soft cores", "depth": "deep"}, {"name": "CVA6", "aliases": ["Ariane", "CV32A6"], "sub_kind": "Open-source and soft cores", "depth": "deep"}, {"name": "SweRV", "aliases": ["SweRV core", "Western Digital SweRV"], "sub_kind": "Open-source and soft cores", "depth": "deep"}, {"name": "NEORV32", "aliases": ["NEORV32 core"], "sub_kind": "Open-source and soft cores", "depth": "deep"}, {"name": "SOAR", "aliases": ["Berkeley SOAR", "Smalltalk On A RISC"], "sub_kind": "Research and academic designs", "depth": "deep"}, {"name": "IBM ROMP", "aliases": ["ROMP", "IBM RT PC ROMP"], "sub_kind": "Commercial RISC and 64-bit chips", "depth": "deep"}, {"name": "Motorola 88110", "aliases": ["MC88110", "88110"], "sub_kind": "Commercial RISC and 64-bit chips", "depth": "deep"}, {"name": "Intel 8085", "aliases": ["i8085"], "sub_kind": "Historical 8-bit microprocessors", "depth": "deep"}, {"name": "Intel 80486", "aliases": ["i486", "486"], "sub_kind": "16- and 32-bit microprocessors", "depth": "deep"}, {"name": "Motorola 68040", "aliases": ["MC68040", "68040"], "sub_kind": "16- and 32-bit microprocessors", "depth": "deep"}, {"name": "RISC-II", "aliases": ["Berkeley RISC-II", "RISC II"], "sub_kind": "Research and academic designs", "depth": "deep"}]
+
+
+--- haiku call, 22s, exit 0, prompt 4057 chars, stdout 4587 chars
+in 1970s-80s processor references."},
+{"guess": "SuperSPARC", "member": true, "name": "SuperSPARC", "tier": "race", "why": "Texas Instruments and Sun's superscalar SPARC microprocessor, named in its datasheets and in SPARCstation documentation."},
+{"guess": "TILE64", "member": true, "name": "TILE64", "tier": "race", "why": "Tilera's 64-core single-chip processor, named in Tilera's product docs and papers."},
+{"guess": "VexRiscv", "member": true, "name": "VexRiscv", "tier": "heisenbug", "why": "Open-source RISC-V CPU core written in SpinalHDL, named in its repository and papers."},
+{"guess": "CVA6", "member": true, "name": "CVA6", "tier": "heisenbug", "why": "OpenHW Group's open-source 64-bit RISC-V core, formerly Ariane, named in its repository and papers."},
+{"guess": "SweRV", "member": true, "name": "SweRV", "tier": "heisenbug", "why": "Western Digital's open-source RISC-V core, named in its repository and documentation."},
+{"guess": "NEORV32", "member": true, "name": "NEORV32", "tier": "heisenbug", "why": "Open-source RISC-V processor by Stephan Nolting, named in its repository and documentation."},
+{"guess": "SOAR", "member": true, "name": "SOAR", "tier": "heisenbug", "why": "Berkeley's Smalltalk On A RISC research processor, named in the Ungar et al. papers."},
+{"guess": "Motorola 88110", "member": true, "name": "Motorola 88110", "tier": "race", "why": "Motorola's superscalar 88000-family microprocessor, named in its datasheets and in Motorola and NeXT documentation."}]
+
+
+--- haiku call, 6s, exit 0, prompt 3802 chars, stdout 225 chars
+[10:53:44] ```json
+[{"guess": "RISC-II", "member": true, "name": "RISC-II", "tier": "heisenbug", "why": "Berkeley's 1983 research microprocessor, the follow-on to RISC-I, documented in its own papers and chip reports."}]
+```
+
+

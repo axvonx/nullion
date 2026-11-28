@@ -9,6 +9,11 @@
   npm run bank:build -- new "<prompt>" --domain <domain> [--id <id>]
                                               a new category from a proposed prompt: draft bank file and scope spec,
                                               harvest pipeline (coverage-checked plan, recall gate), then score
+  npm run bank:build -- drafts [--jobs J] [--limit N] [<id>...]
+                                              every draft with no answers yet (design/triage/ranked.md order; cut and
+                                              merge verdicts skipped): scope spec, pipeline, recall promote, then
+                                              score them all and check; one category's failure never stops the others,
+                                              and the run exits non-zero listing every failure
   npm run bank:build -- status                one row per category: scope, builder, scored, (auto) share, gates
 
 Every step runs the existing script for it and stops at the first failure, loudly (non-zero exit, the step named).
@@ -23,6 +28,8 @@ import pathlib
 import re
 import subprocess
 import sys
+import threading
+from concurrent.futures import ThreadPoolExecutor
 
 HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
@@ -38,12 +45,19 @@ class StepFailed(RuntimeError):
     pass
 
 
-def step(name: str, cmd: list[str]) -> None:
-    print(f"\n== {name}: {' '.join(c if ' ' not in c else repr(c) for c in cmd[1:] if not c.startswith('-I'))}", flush=True)
+def step(name: str, cmd: list[str], log: pathlib.Path | None = None) -> None:
+    head = f"\n== {name}: {' '.join(c if ' ' not in c else repr(c) for c in cmd[1:] if not c.startswith('-I'))}"
     env = {**ENV, **os.environ}
-    r = subprocess.run(cmd, cwd=REPO, env=env)
+    if log is None:
+        print(head, flush=True)
+        r = subprocess.run(cmd, cwd=REPO, env=env)
+    else:
+        with log.open("a") as f:
+            f.write(head + "\n")
+            f.flush()
+            r = subprocess.run(cmd, cwd=REPO, env=env, stdout=f, stderr=subprocess.STDOUT)
     if r.returncode != 0:
-        raise StepFailed(f"step '{name}' failed (exit {r.returncode})")
+        raise StepFailed(f"step '{name}' failed (exit {r.returncode})" + (f", see {log.relative_to(REPO)}" if log else ""))
 
 
 def builders() -> dict[str, pathlib.Path]:
@@ -91,17 +105,16 @@ def slug(prompt: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", m.group(1).lower()).strip("-")
 
 
-def do_new(prompt: str, domain: str, cid: str | None) -> None:
+def draft_scope(prompt: str, cid: str) -> str | None:
+    """Draft scripts/bank/scopes/<cid>.md with Haiku if missing; returns the drafted Accepts sentence (None if the
+    scope already existed)."""
     import llm  # noqa: E402
     os.environ.update({k: v for k, v in ENV.items() if k not in os.environ})
-    cid = cid or slug(prompt)
-    path = REPO / "bank" / domain / f"{cid}.md"
     scope = REPO / "scripts" / "bank" / "scopes" / f"{cid}.md"
-    if any((REPO / "bank").glob(f"*/{cid}.md")) and not path.exists():
-        raise SystemExit(f"{cid} already exists in another domain")
+    if scope.exists():
+        return None
     example = (REPO / "scripts" / "bank" / "scopes" / "unix-daemon.md").read_text()
-    if not scope.exists():
-        ask = f"""You write scope specs for nullion, a computing-trivia game: a prompt like "{prompt}" accepts every named
+    ask = f"""You write scope specs for nullion, a computing-trivia game: a prompt like "{prompt}" accepts every named
 instance or kind that experts name in a real codebase, its docs or a paper (designs, systems, named primitives;
 never API calls, config symbols or one-off instances). A scope spec fixes what the prompt means BEFORE answers are
 harvested, so sources are chosen to cover all of it and every judge rules the same way. Here is one (another prompt):
@@ -114,39 +127,114 @@ owner may veto any line)`; one paragraph; `## Sub-kinds` (5-10 lines `- <name>: 
 race, heisenbug (real names, shallowest first). Then, on a last line starting `ACCEPTS: `, one plain sentence for
 players saying what counts. Reply with only the spec and that line."""
 
-        def check(text):
-            t = text.strip() if isinstance(text, str) else ""
-            for need in ("# Scope:", "## Sub-kinds", "## In", "## Out", "## Examples", "ACCEPTS: "):
-                if need not in t:
-                    raise ValueError(f"missing {need!r}")
-            pipeline.scope_subkinds(t.split("ACCEPTS: ")[0])
-            return t
-        text = llm.call_text("haiku", ask, check)
-        spec, accepts = text.rsplit("ACCEPTS: ", 1)
-        scope.write_text(spec.strip() + "\n")
-        print(f"drafted {scope.relative_to(REPO)} (LLM draft: the owner vetoes)")
-    else:
-        accepts = None
-    if not path.exists():
-        if accepts is None:
-            raise SystemExit(f"{scope.relative_to(REPO)} exists but {path.relative_to(REPO)} does not: write its Accepts line by hand")
-        path.write_text(f"# {prompt.strip()}\nid: {cid} · domain: {domain} · status: draft\n> {accepts.strip()}\n\n## Inbox\n")
-        print(f"created {path.relative_to(REPO)} (status: draft)")
-        step("bank index", ["npm", "run", "-s", "bank:index"])
+    def check(text):
+        t = text.strip() if isinstance(text, str) else ""
+        for need in ("# Scope:", "## Sub-kinds", "## In", "## Out", "## Examples", "ACCEPTS: "):
+            if need not in t:
+                raise ValueError(f"missing {need!r}")
+        pipeline.scope_subkinds(t.split("ACCEPTS: ")[0])
+        return t
+    text = llm.call_text("haiku", ask, check)
+    spec, accepts = text.rsplit("ACCEPTS: ", 1)
+    scope.write_text(spec.strip() + "\n")
+    return accepts.strip()
+
+
+def harvest(cid: str, log: pathlib.Path | None = None) -> None:
+    """The pipeline for one category; on a head-recall failure, promote its Inbox and recheck recall once."""
     try:
-        step(f"pipeline {cid}", [*PY, "scripts/bank/pipeline.py", cid])
+        step(f"pipeline {cid}", [*PY, "scripts/bank/pipeline.py", cid], log)
     except StepFailed:
         # The recall gate puts the real misses in the Inbox and fails; the owner approved promoting Inbox lines
         # (2026-11-28), so promote them and recheck recall once. Any other failure, or a second recall failure, stops.
         st = json.loads((REPO / "scripts" / "bank" / "runs" / cid / "state.json").read_text())
         if st.get("gates", {}).get("head recall", {}).get("level") != "fail":
             raise
-        print(f"\n!! {cid}: head recall below the gate; promoting its Inbox and rechecking once")
-        step(f"promote inbox {cid}", [*PY, "scripts/bank/promote-inbox.py", cid])
-        step(f"pipeline {cid} (from recall)", [*PY, "scripts/bank/pipeline.py", cid, "--from", "recall"])
+        msg = f"!! {cid}: head recall below the gate; promoting its Inbox and rechecking once"
+        if log is None:
+            print("\n" + msg)
+        else:
+            with log.open("a") as f:
+                f.write(msg + "\n")
+        step(f"promote inbox {cid}", [*PY, "scripts/bank/promote-inbox.py", cid], log)
+        step(f"pipeline {cid} (from recall)", [*PY, "scripts/bank/pipeline.py", cid, "--from", "recall"], log)
+
+
+def do_new(prompt: str, domain: str, cid: str | None) -> None:
+    cid = cid or slug(prompt)
+    path = REPO / "bank" / domain / f"{cid}.md"
+    scope = REPO / "scripts" / "bank" / "scopes" / f"{cid}.md"
+    if any((REPO / "bank").glob(f"*/{cid}.md")) and not path.exists():
+        raise SystemExit(f"{cid} already exists in another domain")
+    accepts = draft_scope(prompt, cid)
+    if accepts is not None:
+        print(f"drafted {scope.relative_to(REPO)} (LLM draft: the owner vetoes)")
+    if not path.exists():
+        if accepts is None:
+            raise SystemExit(f"{scope.relative_to(REPO)} exists but {path.relative_to(REPO)} does not: write its Accepts line by hand")
+        path.write_text(f"# {prompt.strip()}\nid: {cid} · domain: {domain} · status: draft\n> {accepts}\n\n## Inbox\n")
+        print(f"created {path.relative_to(REPO)} (status: draft)")
+        step("bank index", ["npm", "run", "-s", "bank:index"])
+    harvest(cid)
     do_score([cid])
     do_check()
     print(f"\n{cid}: done. Still the owner's: veto the scope spec and plan, pick Bit Flip and Works on my machine, approve.")
+
+
+def empty_drafts() -> list[str]:
+    out = []
+    for p in sorted((REPO / "bank").glob("*/*.md")):
+        if p.parent.name in ("reports", "links") or p.name == "index.md":
+            continue
+        b = pipeline.parse_bank(p)
+        if b["status"] == "draft" and not any(lst for h, lst in b["tiers"].items() if h != "Inbox"):
+            out.append(p.stem)
+    return out
+
+
+def do_drafts(ids: list[str], jobs: int, limit: int | None) -> None:
+    if not ids:
+        empty = set(empty_drafts())
+        order = [(cid, verdict) for _, cid, verdict in pipeline.ranked()]
+        ranked_ids = {cid for cid, _ in order}
+        skipped = [f"{cid} ({v})" for cid, v in order if cid in empty and v in ("cut", "merge")]
+        ids = [cid for cid, v in order if cid in empty and v not in ("cut", "merge")]
+        ids += sorted(empty - ranked_ids)
+        if skipped:
+            print(f"skipped by triage verdict: {', '.join(skipped)}")
+    ids = ids[:limit] if limit else ids
+    print(f"drafts: {len(ids)} categories, {jobs} at a time; per-category logs in scripts/bank/runs/<id>/build.log", flush=True)
+    results: dict[str, str] = {}
+    lock = threading.Lock()
+
+    def one(cid: str) -> None:
+        log = REPO / "scripts" / "bank" / "runs" / cid / "build.log"
+        log.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            prompt = pipeline.parse_bank(pipeline.bank_path(cid))["prompt"]
+            if draft_scope(prompt, cid) is not None:
+                with log.open("a") as f:
+                    f.write(f"drafted scripts/bank/scopes/{cid}.md (LLM draft: the owner vetoes)\n")
+            harvest(cid, log)
+            res = "ok"
+        except (StepFailed, RuntimeError, ValueError, SystemExit) as e:
+            res = f"FAILED: {e}"
+        with lock:
+            results[cid] = res
+            print(f"[{len(results)}/{len(ids)}] {cid}: {res}", flush=True)
+
+    with ThreadPoolExecutor(max_workers=jobs) as ex:
+        list(ex.map(one, ids))
+    good = [c for c in ids if results[c] == "ok"]
+    if good:
+        do_score(good)
+        do_check()
+    bad = {c: r for c, r in results.items() if r != "ok"}
+    print(f"\ndrafts: {len(good)} built, {len(bad)} failed")
+    if bad:
+        for c, r in bad.items():
+            print(f"  {c}: {r}")
+        raise StepFailed(f"{len(bad)} of {len(ids)} categories failed (listed above)")
 
 
 def do_status() -> None:
@@ -171,11 +259,13 @@ def do_status() -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=(__doc__ or "").split("\n")[0])
-    ap.add_argument("cmd", choices=["all", "fetch", "derive", "score", "check", "new", "status"])
+    ap.add_argument("cmd", choices=["all", "fetch", "derive", "score", "check", "new", "drafts", "status"])
     ap.add_argument("args", nargs="*")
     ap.add_argument("--no-backup", action="store_true")
     ap.add_argument("--domain", choices=DOMAINS)
     ap.add_argument("--id")
+    ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--limit", type=int)
     a = ap.parse_args()
     try:
         if a.cmd == "all":
@@ -195,6 +285,8 @@ def main() -> int:
             if len(a.args) != 1 or not a.domain:
                 ap.error('new takes one quoted prompt and --domain')
             do_new(a.args[0], a.domain, a.id)
+        elif a.cmd == "drafts":
+            do_drafts(a.args, a.jobs, a.limit)
         elif a.cmd == "status":
             do_status()
     except StepFailed as e:

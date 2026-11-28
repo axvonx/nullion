@@ -1,0 +1,102 @@
+{
+ "Cargo": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Rust's package manager. The scope's examples put Cargo at off-by-one, and nearly every Rust developer names it first."
+ },
+ "pkgsrc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NetBSD's named package system, in scope. Specialist knowledge fits Race condition."
+ },
+ "NuGet": {
+  "member": true,
+  "tier_ok": true,
+  "why": ".NET's package manager. Many .NET developers know it, which fits Null pointer exception. The 'NuGet Package Manager' alias is a fair expansion."
+ },
+ "Carthage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dependency manager for Apple-platform frameworks that installs into Carthage/Build. It is a named tool with a clear install role. Leak suits domain people."
+ },
+ "DUB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The D language's package manager, named DUB in its docs. Specialists know it, which fits Race condition."
+ },
+ "Fink": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Debian-style package manager for macOS, historical and named in its project. Specialist knowledge fits Race condition."
+ },
+ "FreeBSD pkg": {
+  "member": true,
+  "tier_ok": true,
+  "why": "FreeBSD's binary package manager, in scope. Systems people know it, which fits Memory leak."
+ },
+ "RubyGems": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ruby's package manager. Ruby developers know it, which fits Null pointer exception. The 'gem' alias is a common English word and should be dropped."
+ },
+ "rpm": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named in scope. The scope's examples put rpm at Memory leak, and most Linux users know it, so Race condition is too deep."
+ },
+ "Flatpak": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Universal app packaging, in scope. The scope's examples put Flatpak at Race condition, but many Linux users know it, so Null pointer exception is defensible. Flagged as a mismatch with the owner's example."
+ },
+ "MacPorts": {
+  "member": true,
+  "tier_ok": false,
+  "why": "macOS package manager, in scope. Few macOS users know it beside Homebrew, so Race condition or Memory leak fits better than Null pointer exception."
+ },
+ "slackpkg": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Slackware's package tool, in scope. It matches the scope's Heisenbug example."
+ },
+ "Spack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "HPC package manager, in scope. It matches the scope's Memory leak example."
+ },
+ "Guix": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GNU Guix's functional package manager, in scope. Specialists know it, which fits Race condition."
+ },
+ "Emdebian Grip": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A historical Emdebian (embedded Debian) package-management tool, in scope as historical. The name is real but I did not check it against the batch file. Heisenbug suits deep internals."
+ },
+ "Entropy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sabayon Linux's package management system, named as such in its project. Deep-internals knowledge fits Heisenbug."
+ },
+ "Pub": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dart's package manager. Dart and Flutter developers know it, which fits Null pointer exception. The 'Dart pub' alias is a plain binding."
+ },
+ "Hex": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Package manager for Erlang and Elixir, in scope. Specialists know it, which fits Race condition."
+ },
+ "pkgin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NetBSD's binary package manager front end, in scope. It matches the scope's Heisenbug example."
+ },
+ "Julia Pkg": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Julia's built-in package manager (the Pkg module). Julia developers know it, which fits Race condition."
+ }
+}

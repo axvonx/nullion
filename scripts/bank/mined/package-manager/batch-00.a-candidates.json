@@ -1,0 +1,19 @@
+{
+  "package-manager": [
+    {"name": "akku", "aliases": [], "judge": "heisenbug", "evidence": "akku (NixOS/nixpkgs/pkgs/tools/package-management, dir names)", "why": "Scheme package manager; deep cut"},
+    {"name": "lix", "aliases": [], "judge": "heisenbug", "evidence": "lix (NixOS/nixpkgs/pkgs/tools/package-management, dir names)", "why": "CppNix fork that is its own named Nix implementation"},
+    {"name": "nix", "aliases": [], "judge": "leak", "evidence": "nix (NixOS/nixpkgs/pkgs/tools/package-management, dir names)", "why": "Nix package manager, known to systems people"},
+    {"name": "PackageKit", "aliases": ["packagekit"], "judge": "race", "evidence": "packagekit (NixOS/nixpkgs/pkgs/tools/package-management, dir names)", "why": "D-Bus abstraction over distro package managers; specialists know it"},
+    {"name": "apt", "aliases": [], "judge": "off-by-one", "evidence": "apt (Repology altsisyphus, System/Configuration/Packaging)", "why": "Debian/Ubuntu package manager front end"},
+    {"name": "aptitude", "aliases": [], "judge": "leak", "evidence": "aptitude (Repology altsisyphus, System/Configuration/Packaging)", "why": "Debian apt/dpkg front end"},
+    {"name": "Composer", "aliases": ["composer"], "judge": "leak", "evidence": "composer (Repology altsisyphus, System/Configuration/Packaging)", "why": "PHP dependency manager; scope example leak"},
+    {"name": "dnf", "aliases": ["dnf5"], "judge": "npe", "evidence": "dnf (Repology altsisyphus); dnf5 (same list, the C++ rewrite of dnf, same manager)", "why": "Fedora/RHEL package manager; scope example npe"},
+    {"name": "dpkg", "aliases": [], "judge": "npe", "evidence": "dpkg (Repology altsisyphus, System/Configuration/Packaging)", "why": "Debian low-level package installer"},
+    {"name": "eepm", "aliases": [], "judge": "heisenbug", "evidence": "eepm (Repology altsisyphus, System/Configuration/Packaging)", "why": "Etersoft EPM, a universal front end across distro package managers"},
+    {"name": "rpm", "aliases": [], "judge": "leak", "evidence": "rpm (Repology altsisyphus, System/Configuration/Packaging)", "why": "RPM low-level package manager; scope example leak"},
+    {"name": "Synaptic", "aliases": ["synaptic"], "judge": "npe", "evidence": "synaptic (Repology altsisyphus, System/Configuration/Packaging)", "why": "GUI front end for apt"},
+    {"name": "vcpkg", "aliases": [], "judge": "npe", "evidence": "vcpkg (NixOS/nixpkgs/pkgs/tools/package-management and Repology altsisyphus)", "why": "C and C++ package manager"}
+  ],
+  "womm_candidates": ["PackageKit", "aptitude", "Synaptic"],
+  "bitflip_candidates": ["akku", "eepm", "lix"]
+}

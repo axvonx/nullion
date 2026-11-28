@@ -1,0 +1,71 @@
+{
+ "package-manager": [
+  {
+   "name": "akku",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PackageKit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "apt",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "aptitude",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Composer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dnf",
+   "aliases": [
+    "dnf5"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "dpkg",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "eepm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rpm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Synaptic",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Emdebian Grip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Installer",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ]
+}
