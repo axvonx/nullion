@@ -531,10 +531,7 @@ export class Tutorial {
 
     // Softly dim the outer screen, float the prompt-rule message above the console, and highlight the prompt.
     this.setDim('soft');
-    this.showCallout(text('title.rule.answer'), {
-      aboveConsole: true,
-      highlights: [{ phrase: 'One answer per prompt', color: 'var(--tut-accent)' }],
-    });
+    this.showCallout(text('title.rule.answer'), { aboveConsole: true });
     this.setSpotlights(this.host.consoleEl);
     this.host.input.focus({ preventScroll: true });
   }
@@ -652,20 +649,21 @@ export class Tutorial {
     );
 
     const tierColor = TIER_COLOR[entry.tier];
+    const framesColor = 'var(--ink)';
     const allFrames = TIER_IDS.map((id) => TIERS[id].frames);
     this.showCallout(text('title.rule.frames', { min: Math.min(...allFrames), max: Math.max(...allFrames) }), {
       highlights: [
         { phrase: 'rarer', color: tierColor },
-        { phrase: 'stack frames', color: 'var(--signal)' },
+        { phrase: 'stack frames', color: framesColor },
       ],
     });
 
-    // Outline the tier name (in its tier color, matching "rarer") and exact frame count (in amber, matching "stack frames").
+    // Outline the tier name (matching "rarer") and exact frame count (matching "stack frames" in its own --ink color).
     const rvName = this.host.root.querySelector<HTMLElement>('[data-el="rvName"]');
     const rvFrames = this.host.root.querySelector<HTMLElement>('[data-el="rvFrames"]');
     const targets: { el: HTMLElement; color?: string }[] = [];
     if (rvName) targets.push({ el: rvName, color: tierColor });
-    if (rvFrames) targets.push({ el: rvFrames, color: 'var(--signal)' });
+    if (rvFrames) targets.push({ el: rvFrames, color: framesColor });
     if (targets.length) this.setSpotlightsColored(targets);
   }
 
@@ -720,12 +718,7 @@ export class Tutorial {
       );
     }
     this.setSpotlights(this.tiersCardEl);
-    this.showCallout(text('title.rule.bugs'), {
-      highlights: [
-        { phrase: 'bug types', color: 'var(--tut-accent)' },
-        { phrase: 'harder-to-reproduce kinds', color: ownColor },
-      ],
-    });
+    this.showCallout(text('title.rule.bugs'));
     this.showNextDock(`${text('title.tutorial.next')} ▾`);
   }
 
@@ -743,16 +736,8 @@ export class Tutorial {
       reduced: reducedMotion(),
       forceAnimate: true,
     });
-    this.setSpotlightsColored([
-      { el: this.host.depthEl, color: 'var(--signal)' },
-      { el: this.host.layerStack.el, color: 'var(--tut-accent)' },
-    ]);
-    this.showCallout(text('title.rule.depth'), {
-      highlights: [
-        { phrase: 'stack frames', color: 'var(--signal)' },
-        { phrase: 'deeper in the machine', color: 'var(--tut-accent)' },
-      ],
-    });
+    this.setSpotlights(this.host.depthEl, this.host.layerStack.el);
+    this.showCallout(text('title.rule.depth'));
     this.showNextDock(`${text('title.tutorial.next')} ▾`);
   }
 
@@ -767,9 +752,7 @@ export class Tutorial {
     this.host.card.show(rows, frames, 0, { tutorial: true, stackDepth: visualDepth, answerSet: this.set });
     this.setDim('soft');
     this.setSpotlights(this.host.consoleEl);
-    this.showCallout(text('title.rule.same'), {
-      highlights: [{ phrase: 'same stack and questions', color: 'var(--tut-accent)' }],
-    });
+    this.showCallout(text('title.rule.same'));
     this.showNextDock(`${text('title.tutorial.next')} ▾`);
   }
 
