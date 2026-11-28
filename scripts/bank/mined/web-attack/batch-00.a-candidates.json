@@ -1,113 +1,53 @@
 {
   "web-attack": [
-    {
-      "name": "SQL injection",
-      "aliases": ["SQLi"],
-      "judge": "off-by-one",
-      "evidence": "Wikipedia Category:Injection exploits: \"SQL injection\"",
-      "why": "named injection class; scope example"
-    },
-    {
-      "name": "Cross-site scripting",
-      "aliases": ["XSS"],
-      "judge": "off-by-one",
-      "evidence": "Wikipedia Category:Injection exploits: \"Cross-site scripting\"",
-      "why": "named class with reflected, stored and DOM variants; scope example"
-    },
-    {
-      "name": "Path traversal",
-      "aliases": [],
-      "judge": "off-by-one",
-      "evidence": "src/cpython: \"2  path traversal\"",
-      "why": "named traversal attack on web file paths; scope example"
-    },
-    {
-      "name": "LDAP injection",
-      "aliases": [],
-      "judge": "leak",
-      "evidence": "Wikipedia Category:Injection exploits: \"LDAP injection\"",
-      "why": "named injection sub-kind; scope example"
-    },
-    {
-      "name": "File inclusion",
-      "aliases": ["file inclusion vulnerability"],
-      "judge": "npe",
-      "evidence": "Wikipedia Category:Injection exploits: \"File inclusion vulnerability\"",
-      "why": "named inclusion attack (local and remote) in the scope's inclusion sub-kind"
-    },
-    {
-      "name": "Shell injection",
-      "aliases": [],
-      "judge": "leak",
-      "evidence": "src/cpython: \"3  shell injection\"; \"3  Shell_injection\" (same name, case and underscore only)",
-      "why": "named command-injection kind; scope sub-kind injection"
-    },
-    {
-      "name": "DOM clobbering",
-      "aliases": [],
-      "judge": "race",
-      "evidence": "Wikipedia Category:Injection exploits: \"DOM clobbering\"",
-      "why": "named browser-side technique (PortSwigger name) that specialists know"
-    },
-    {
-      "name": "Null byte injection",
-      "aliases": [],
-      "judge": "race",
-      "evidence": "Wikipedia Category:Injection exploits: \"Null byte injection\"",
-      "why": "named web injection technique used on path and file parameters (CWE NUL-character class)"
-    },
-    {
-      "name": "Frame injection",
-      "aliases": [],
-      "judge": "heisenbug",
-      "evidence": "Wikipedia Category:Injection exploits: \"Frame injection\"",
-      "why": "named HTML frame-level injection; deep internals only"
-    }
+    {"name": "cross-site scripting", "aliases": ["XSS", "XSS injection"], "judge": "off-by-one", "evidence": "XSS Injection (PayloadsAllTheThings dir); Cross-site scripting (Wikipedia Category:Injection exploits)", "why": "named class, everyone knows it"},
+    {"name": "SQL injection", "aliases": ["SQLi"], "judge": "off-by-one", "evidence": "SQL Injection (PayloadsAllTheThings dir); SQL injection (Wikipedia Category:Injection exploits)", "why": "the canonical injection attack"},
+    {"name": "cross-site request forgery", "aliases": ["CSRF", "XSRF"], "judge": "off-by-one", "evidence": "Cross-Site Request Forgery (PayloadsAllTheThings dir)", "why": "named request-forgery class"},
+    {"name": "clickjacking", "aliases": [], "judge": "off-by-one", "evidence": "Clickjacking (PayloadsAllTheThings dir); Clickjacking_Defense_Cheat_Sheet (OWASP)", "why": "named UI-redress attack on the browser"},
+    {"name": "path traversal", "aliases": ["directory traversal"], "judge": "off-by-one", "evidence": "Directory Traversal (PayloadsAllTheThings dir); Path_Traversal_Prevention_Cheat_Sheet (OWASP)", "why": "directory traversal is the same attack under another name"},
+    {"name": "command injection", "aliases": ["OS command injection", "shell injection"], "judge": "npe", "evidence": "Command Injection (PayloadsAllTheThings dir); OS_Command_Injection_Defense_Cheat_Sheet (OWASP); Shell_injection (cpython, alias)", "why": "well-known injection class"},
+    {"name": "open redirect", "aliases": ["unvalidated redirect"], "judge": "npe", "evidence": "Open Redirect (PayloadsAllTheThings dir); Unvalidated_Redirects_and_Forwards_Cheat_Sheet (OWASP, alias)", "why": "common named redirect attack"},
+    {"name": "XML external entity injection", "aliases": ["XXE"], "judge": "npe", "evidence": "XXE Injection (PayloadsAllTheThings dir)", "why": "named XML attack many devs know"},
+    {"name": "server-side request forgery", "aliases": ["SSRF"], "judge": "npe", "evidence": "Server Side Request Forgery (PayloadsAllTheThings dir)", "why": "named request-forgery class"},
+    {"name": "local file inclusion", "aliases": ["LFI", "file inclusion", "file inclusion vulnerability"], "judge": "npe", "evidence": "File Inclusion (PayloadsAllTheThings dir); File inclusion vulnerability (Wikipedia, alias)", "why": "named inclusion attack"},
+    {"name": "insecure deserialization", "aliases": [], "judge": "npe", "evidence": "Insecure Deserialization (PayloadsAllTheThings dir); Deserialization_Cheat_Sheet (OWASP)", "why": "named OWASP class"},
+    {"name": "insecure direct object reference", "aliases": ["IDOR", "insecure direct object references"], "judge": "npe", "evidence": "Insecure Direct Object References (PayloadsAllTheThings dir)", "why": "CWE-named access flaw class, bug-bounty staple"},
+    {"name": "CRLF injection", "aliases": [], "judge": "leak", "evidence": "CRLF Injection (PayloadsAllTheThings dir)", "why": "named header-splitting injection"},
+    {"name": "server-side include injection", "aliases": [], "judge": "leak", "evidence": "Server Side Include Injection (PayloadsAllTheThings dir)", "why": "named legacy server-side injection"},
+    {"name": "server-side template injection", "aliases": ["SSTI"], "judge": "leak", "evidence": "Server Side Template Injection (PayloadsAllTheThings dir); Server_Side_Template_Injection_Prevention_Cheat_Sheet (OWASP)", "why": "named injection class"},
+    {"name": "LDAP injection", "aliases": [], "judge": "leak", "evidence": "LDAP Injection (PayloadsAllTheThings dir); LDAP injection (Wikipedia Category:Injection exploits)", "why": "named injection class"},
+    {"name": "NoSQL injection", "aliases": [], "judge": "leak", "evidence": "NoSQL Injection (PayloadsAllTheThings dir); NoSQL_Security_Cheat_Sheet (OWASP)", "why": "named injection class for document stores"},
+    {"name": "XPath injection", "aliases": [], "judge": "race", "evidence": "XPATH Injection (PayloadsAllTheThings dir); XPath_Injection_Prevention_Cheat_Sheet (OWASP)", "why": "named XML query injection"},
+    {"name": "XSLT injection", "aliases": [], "judge": "heisenbug", "evidence": "XSLT Injection (PayloadsAllTheThings dir)", "why": "named XML transform injection"},
+    {"name": "LaTeX injection", "aliases": [], "judge": "heisenbug", "evidence": "LaTeX Injection (PayloadsAllTheThings dir)", "why": "named injection in document rendering"},
+    {"name": "GraphQL injection", "aliases": [], "judge": "race", "evidence": "GraphQL Injection (PayloadsAllTheThings dir); GraphQL_Cheat_Sheet (OWASP)", "why": "named injection for GraphQL APIs"},
+    {"name": "HTTP parameter pollution", "aliases": [], "judge": "race", "evidence": "HTTP Parameter Pollution (PayloadsAllTheThings dir)", "why": "named HTTP-level attack"},
+    {"name": "prototype pollution", "aliases": [], "judge": "leak", "evidence": "Prototype Pollution (PayloadsAllTheThings dir); Prototype_Pollution_Prevention_Cheat_Sheet (OWASP)", "why": "named JavaScript injection class"},
+    {"name": "mass assignment", "aliases": [], "judge": "race", "evidence": "Mass Assignment (PayloadsAllTheThings dir); Mass_Assignment_Cheat_Sheet (OWASP)", "why": "named OWASP binding flaw"},
+    {"name": "HTTP request smuggling", "aliases": ["request smuggling"], "judge": "race", "evidence": "Request Smuggling (PayloadsAllTheThings dir)", "why": "named front-end/back-end desync attack"},
+    {"name": "DNS rebinding", "aliases": [], "judge": "race", "evidence": "DNS Rebinding (PayloadsAllTheThings dir)", "why": "named browser-to-internal-network attack"},
+    {"name": "web cache deception", "aliases": [], "judge": "race", "evidence": "Web Cache Deception (PayloadsAllTheThings dir)", "why": "named cache attack"},
+    {"name": "XS-Leaks", "aliases": ["XS-Leak"], "judge": "race", "evidence": "XS-Leak (PayloadsAllTheThings dir); XS_Leaks_Cheat_Sheet (OWASP)", "why": "named cross-site side-channel family"},
+    {"name": "credential stuffing", "aliases": [], "judge": "race", "evidence": "Credential_Stuffing_Prevention_Cheat_Sheet (OWASP)", "why": "named login attack"},
+    {"name": "DOM-based XSS", "aliases": ["DOM XSS"], "judge": "race", "evidence": "DOM_based_XSS_Prevention_Cheat_Sheet (OWASP)", "why": "named variant of cross-site scripting"},
+    {"name": "DOM clobbering", "aliases": [], "judge": "race", "evidence": "DOM Clobbering (PayloadsAllTheThings dir); DOM_Clobbering_Prevention_Cheat_Sheet (OWASP)", "why": "named HTML-injection attack on JavaScript"},
+    {"name": "client-side path traversal", "aliases": [], "judge": "heisenbug", "evidence": "Client Side Path Traversal (PayloadsAllTheThings dir)", "why": "named browser-side variant of path traversal"},
+    {"name": "tabnabbing", "aliases": [], "judge": "race", "evidence": "Tabnabbing (PayloadsAllTheThings dir)", "why": "named attack that rewrites an opener tab"},
+    {"name": "CSS injection", "aliases": [], "judge": "race", "evidence": "CSS Injection (PayloadsAllTheThings dir)", "why": "named injection that exfiltrates via stylesheets"},
+    {"name": "CSV injection", "aliases": ["formula injection"], "judge": "race", "evidence": "CSV Injection (PayloadsAllTheThings dir)", "why": "named export-to-spreadsheet attack"},
+    {"name": "subdomain takeover", "aliases": [], "judge": "race", "evidence": "Subdomain_Takeover_Prevention_Cheat_Sheet (OWASP)", "why": "named dangling-DNS attack on web hosts"},
+    {"name": "ORM leak", "aliases": [], "judge": "heisenbug", "evidence": "ORM Leak (PayloadsAllTheThings dir)", "why": "named attack through ORM query operators"},
+    {"name": "Zip slip", "aliases": [], "judge": "heisenbug", "evidence": "Zip Slip (PayloadsAllTheThings dir)", "why": "named archive path traversal"},
+    {"name": "XSS worm", "aliases": [], "judge": "heisenbug", "evidence": "XSS worm (Wikipedia Category:Injection exploits)", "why": "named self-propagating XSS"}
   ],
   "womm_candidates": [
-    {
-      "name": "DOM clobbering",
-      "aliases": [],
-      "judge": "race",
-      "evidence": "Wikipedia Category:Injection exploits: \"DOM clobbering\"",
-      "why": "the obscure-sounding pick players reach for on a web attack question"
-    },
-    {
-      "name": "Null byte injection",
-      "aliases": [],
-      "judge": "race",
-      "evidence": "Wikipedia Category:Injection exploits: \"Null byte injection\"",
-      "why": "sounds like low-level trivia, reached for as the clever web answer"
-    },
-    {
-      "name": "Frame injection",
-      "aliases": [],
-      "judge": "heisenbug",
-      "evidence": "Wikipedia Category:Injection exploits: \"Frame injection\"",
-      "why": "a plausible-sounding clever pick that most players would not know"
-    }
+    {"name": "XS-Leaks", "aliases": ["XS-Leak"], "judge": "race", "evidence": "XS-Leak (PayloadsAllTheThings dir)", "why": "sounds obscure, everyone reaches for it"},
+    {"name": "web cache deception", "aliases": [], "judge": "race", "evidence": "Web Cache Deception (PayloadsAllTheThings dir)", "why": "sounds specialist, widely cited"},
+    {"name": "tabnabbing", "aliases": [], "judge": "race", "evidence": "Tabnabbing (PayloadsAllTheThings dir)", "why": "a memorable name that feels clever to pick"}
   ],
   "bitflip_candidates": [
-    {
-      "name": "DOM clobbering",
-      "aliases": [],
-      "judge": "race",
-      "evidence": "Wikipedia Category:Injection exploits: \"DOM clobbering\"",
-      "why": "a delightful deep cut: HTML ids and names overwrite JavaScript globals"
-    },
-    {
-      "name": "Frame injection",
-      "aliases": [],
-      "judge": "heisenbug",
-      "evidence": "Wikipedia Category:Injection exploits: \"Frame injection\"",
-      "why": "a delightful deep cut about injecting content through frames"
-    },
-    {
-      "name": "Null byte injection",
-      "aliases": [],
-      "judge": "race",
-      "evidence": "Wikipedia Category:Injection exploits: \"Null byte injection\"",
-      "why": "a delightful deep cut: a NUL byte truncates the string the server checks"
-    }
+    {"name": "XSS worm", "aliases": [], "judge": "heisenbug", "evidence": "XSS worm (Wikipedia Category:Injection exploits)", "why": "a self-propagating attack few would name"},
+    {"name": "Zip slip", "aliases": [], "judge": "heisenbug", "evidence": "Zip Slip (PayloadsAllTheThings dir)", "why": "delightfully odd name for an archive traversal"},
+    {"name": "ORM leak", "aliases": [], "judge": "heisenbug", "evidence": "ORM Leak (PayloadsAllTheThings dir)", "why": "deep, specific and rarely named"}
   ]
 }

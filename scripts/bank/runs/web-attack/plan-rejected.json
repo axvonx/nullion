@@ -1,0 +1,83 @@
+{
+ "error": "scripts/bank/mined/web-attack already holds hand-run outputs (['batch-00.a-candidates.json', 'batch-00.a-aliases.json', 'batch-00.b-aliases.json']...): rerun with --force to discard them and start this category over",
+ "plan": {
+  "listings": [
+   {
+    "repo": "swisskyrepo/PayloadsAllTheThings",
+    "path": "",
+    "type": "dir"
+   }
+  ],
+  "wiki": [
+   "Category:Injection exploits"
+  ],
+  "heads": [
+   "injection",
+   "scripting",
+   "forgery",
+   "smuggling",
+   "splitting",
+   "poisoning",
+   "traversal",
+   "redirect",
+   "deserialization",
+   "pollution"
+  ],
+  "trees": [
+   "src/cpython",
+   "src/openjdk",
+   "src/postgres",
+   "src/redis",
+   "src/rust",
+   "src/llvm"
+  ],
+  "covers": {
+   "Injection": [
+    "swisskyrepo/PayloadsAllTheThings",
+    "Category:Injection exploits"
+   ],
+   "Cross-site scripting": [
+    "swisskyrepo/PayloadsAllTheThings",
+    "src/rust"
+   ],
+   "Request forgery": [
+    "swisskyrepo/PayloadsAllTheThings",
+    "src/cpython"
+   ],
+   "Request and response splitting": [
+    "swisskyrepo/PayloadsAllTheThings",
+    "src/llvm"
+   ],
+   "Cache attacks": [
+    "swisskyrepo/PayloadsAllTheThings",
+    "src/redis"
+   ],
+   "Session and login": [
+    "swisskyrepo/PayloadsAllTheThings",
+    "src/openjdk"
+   ],
+   "Client-side and redirect": [
+    "swisskyrepo/PayloadsAllTheThings",
+    "src/rust"
+   ],
+   "Traversal, inclusion and XML": [
+    "swisskyrepo/PayloadsAllTheThings",
+    "src/openjdk"
+   ],
+   "Deserialization and pollution": [
+    "swisskyrepo/PayloadsAllTheThings",
+    "src/openjdk"
+   ],
+   "Compression and TLS side channels": [
+    "swisskyrepo/PayloadsAllTheThings",
+    "src/cpython"
+   ]
+  },
+  "context": [
+   "web",
+   "HTTP",
+   "browser",
+   "cookie"
+  ]
+ }
+}

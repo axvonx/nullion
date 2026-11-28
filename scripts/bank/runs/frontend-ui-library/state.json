@@ -2,12 +2,160 @@
  "id": "frontend-ui-library",
  "stages": {
   "plan": {
-   "status": "failed",
-   "started": "2026-11-28T17:40:35+00:00",
-   "seconds": 49,
-   "error": "<urlopen error [Errno 54] Connection reset by peer>"
+   "status": "done",
+   "started": "2026-11-28T20:12:08+00:00",
+   "seconds": 29,
+   "finished": "2026-11-28T20:12:37+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T20:12:37+00:00",
+   "seconds": 1,
+   "finished": "2026-11-28T20:12:38+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T20:12:38+00:00",
+   "seconds": 82,
+   "finished": "2026-11-28T20:14:00+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T20:14:00+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T20:14:00+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T20:14:00+00:00",
+   "seconds": 30,
+   "finished": "2026-11-28T20:14:30+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T20:14:30+00:00",
+   "seconds": 10,
+   "finished": "2026-11-28T20:14:40+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T20:14:40+00:00",
+   "seconds": 10,
+   "finished": "2026-11-28T20:14:50+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T20:15:50+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T20:15:50+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T20:15:50+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T20:15:50+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T20:15:50+00:00",
+   "seconds": 29,
+   "finished": "2026-11-28T20:16:19+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T20:16:19+00:00",
+   "seconds": 37,
+   "finished": "2026-11-28T20:16:56+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T20:16:56+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T20:16:56+00:00"
   }
  },
- "gates": {},
- "warnings": []
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 22, pass B kept 15 of 1001 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "9/9 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/frontend-ui-library-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "23/78 answers have a verified link (29%); prompt link no"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/frontend-ui-library.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (ChocolateChip-JS; Alpine.js, Backbone.Marionette, Atlaskit): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/frontend-ui-library.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 1001,
+  "summary": "frontend-ui-library: 1000 mined lines from 1 sources -> 1 batches in scripts/bank/mined/frontend-ui-library"
+ },
+ "filter": [
+  "batch-00.a: 22 kept",
+  "batch-00.b: 15 kept"
+ ],
+ "compare": "frontend-ui-library: 14 agreed, 9 disputed (39%) across 1 batches",
+ "escalate": "9 disputes -> 9 kept (0 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "ChocolateChip-JS",
+  "womm": [
+   "Alpine.js",
+   "Backbone.Marionette",
+   "Atlaskit"
+  ]
+ },
+ "merge": "23 tiered answers, 7 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "frontend-ui-library: 5 aliases, 5 new answers, 3 promoted from the Inbox",
+ "recall": {
+  "playable": 60,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/frontend-ui-library-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "23/78 answers linked across 1 categories",
+  "dropped as broken: {}",
+  "50 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/frontend-ui-library.md"
 }

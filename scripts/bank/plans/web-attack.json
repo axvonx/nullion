@@ -1,4 +1,16 @@
 {
+ "listings": [
+  {
+   "repo": "swisskyrepo/PayloadsAllTheThings",
+   "path": "",
+   "type": "dir"
+  },
+  {
+   "repo": "OWASP/CheatSheetSeries",
+   "path": "cheatsheets",
+   "type": "file"
+  }
+ ],
  "wiki": [
   "Category:Injection exploits"
  ],
@@ -10,68 +22,63 @@
   "splitting",
   "poisoning",
   "deception",
-  "pollution",
-  "traversal",
-  "inclusion",
-  "redirect",
   "hijacking",
   "fixation",
   "stuffing",
   "spraying",
-  "rebinding",
-  "clickjacking",
   "tossing",
-  "deserialization"
+  "traversal",
+  "inclusion",
+  "redirect",
+  "clickjacking",
+  "pollution",
+  "deserialization",
+  "rebinding"
  ],
  "trees": [
-  "src/cpython",
   "src/openjdk",
-  "src/postgres",
-  "src/redis",
-  "src/rust",
-  "src/llvm"
+  "src/cpython",
+  "src/postgres"
  ],
  "covers": {
   "Injection": [
-   "Category:Injection exploits",
-   "src/postgres",
-   "src/cpython"
+   "swisskyrepo/PayloadsAllTheThings",
+   "Category:Injection exploits"
   ],
   "Cross-site scripting": [
-   "src/openjdk",
-   "src/rust"
+   "swisskyrepo/PayloadsAllTheThings",
+   "OWASP/CheatSheetSeries"
   ],
   "Request forgery": [
-   "src/cpython",
-   "src/openjdk"
+   "swisskyrepo/PayloadsAllTheThings",
+   "OWASP/CheatSheetSeries"
   ],
   "Request and response splitting": [
-   "src/cpython",
-   "src/llvm"
+   "swisskyrepo/PayloadsAllTheThings",
+   "src/openjdk"
   ],
   "Cache attacks": [
-   "src/redis",
-   "src/rust"
+   "swisskyrepo/PayloadsAllTheThings"
   ],
   "Session and login": [
-   "src/openjdk",
-   "src/cpython"
+   "swisskyrepo/PayloadsAllTheThings",
+   "OWASP/CheatSheetSeries"
   ],
   "Client-side and redirect": [
-   "src/cpython",
-   "src/rust"
+   "swisskyrepo/PayloadsAllTheThings",
+   "OWASP/CheatSheetSeries"
   ],
   "Traversal, inclusion and XML": [
-   "src/openjdk",
-   "src/llvm"
+   "swisskyrepo/PayloadsAllTheThings",
+   "src/openjdk"
   ],
   "Deserialization and pollution": [
-   "src/openjdk",
-   "src/cpython"
+   "swisskyrepo/PayloadsAllTheThings",
+   "src/openjdk"
   ],
   "Compression and TLS side channels": [
-   "src/cpython",
-   "src/openjdk"
+   "swisskyrepo/PayloadsAllTheThings",
+   "src/cpython"
   ]
  },
  "context": [

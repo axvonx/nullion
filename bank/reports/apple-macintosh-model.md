@@ -84,11 +84,130 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## apple-macintosh-model
+_Name an Apple Macintosh model_
+
+Works on my machine:
+- [ ] Macintosh SE/30
+- [ ] iMac G3
+- [ ] Macintosh Color Classic
+- [ ] Macintosh Portable
+- [ ] Macintosh 512Ke
+- [ ] Macintosh Color Classic II
+- [ ] other: 
+
+Bit Flip:
+- [ ] Macintosh XL
+- [ ] Macintosh Portable
+- [ ] Macintosh LC III
+- [ ] Macintosh IIvx
+- [ ] Quadra 605
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 750 |
+| harvest | done | 126 |
+| filter | done | 70 |
+| compare | done | 0 |
+| escalate | done | 31 |
+| merge | done | 16 |
+| obvious | done | 40 |
+| recall | done | 11 |
+| dupes | done | 0 |
+| links | failed | 15 |
+| precision | pending |  |
+| report | pending |  |
+
+## apple-macintosh-model
+_Name an Apple Macintosh model_
+
+Works on my machine:
+- [ ] Macintosh SE/30
+- [ ] iMac G3
+- [ ] Macintosh Color Classic
+- [ ] Macintosh Portable
+- [ ] Macintosh 512Ke
+- [ ] Macintosh Color Classic II
+- [ ] other: 
+
+Bit Flip:
+- [ ] Macintosh XL
+- [ ] Macintosh Portable
+- [ ] Macintosh LC III
+- [ ] Macintosh IIvx
+- [ ] Quadra 605
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 750 |
+| harvest | done | 126 |
+| filter | done | 70 |
+| compare | done | 0 |
+| escalate | done | 31 |
+| merge | done | 16 |
+| obvious | done | 40 |
+| recall | done | 11 |
+| dupes | done | 0 |
+| links | done | 79 |
+| precision | failed | 459 |
+| report | pending |  |
+
+## apple-macintosh-model
+_Name an Apple Macintosh model_
+
+Works on my machine:
+- [ ] Macintosh SE/30
+- [ ] iMac G3
+- [ ] Macintosh Color Classic
+- [ ] Macintosh Portable
+- [ ] Macintosh 512Ke
+- [ ] Macintosh Color Classic II
+- [ ] other: 
+
+Bit Flip:
+- [ ] Macintosh XL
+- [ ] Macintosh Portable
+- [ ] Macintosh LC III
+- [ ] Macintosh IIvx
+- [ ] Quadra 605
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 750 |
+| harvest | done | 126 |
+| filter | done | 70 |
+| compare | done | 0 |
+| escalate | done | 31 |
+| merge | done | 16 |
+| obvious | done | 40 |
+| recall | done | 11 |
+| dupes | done | 0 |
+| links | done | 79 |
+| precision | failed | 376 |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+
 ## Pipeline report
 
-Generated 2026-11-28 17:42 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage links failed: design/links/proposed/apple-macintosh-model.json is missing or invalid after two tries (see logs/links.log)**
+Generated 2026-11-28 19:08 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/apple-macintosh-model.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -103,6 +222,8 @@ Needs a human look:
 | obvious coverage | PASS | 28/28 obvious answers accepted |
 | head recall | PASS | 59/60 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: Power Mac G4 (design/recall/apple-macintosh-model-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | PASS | 66/66 answers have a verified link (100%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
 | answer count | PASS | 66 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
@@ -160,6 +281,6 @@ Bit Flip:
 | obvious | done | 40 |
 | recall | done | 11 |
 | dupes | done | 0 |
-| links | failed | 15 |
-| precision | pending |  |
-| report | pending |  |
+| links | done | 79 |
+| precision | done | 20 |
+| report | running |  |

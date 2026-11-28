@@ -1,0 +1,56 @@
+{
+ "error": "scripts/bank/mined/monitoring-system already holds hand-run outputs (['batch-00.a-candidates.json', 'batch-00.a-aliases.json', 'batch-00.b-aliases.json']...): rerun with --force to discard them and start this category over",
+ "plan": {
+  "repology": [
+   {
+    "repo": "altsisyphus",
+    "category": "Monitoring"
+   },
+   {
+    "repo": "opensuse_leap_15_5",
+    "category": "System/Monitoring"
+   }
+  ],
+  "wiki": [
+   "Category:System monitors"
+  ],
+  "heads": [
+   "monitoring system",
+   "monitoring tool"
+  ],
+  "trees": [
+   "kernel",
+   "src/freebsd",
+   "src/illumos-gate"
+  ],
+  "covers": {
+   "check and alerting systems": [
+    "Category:System monitors"
+   ],
+   "metrics and time-series systems": [
+    "Category:System monitors"
+   ],
+   "network monitors": [
+    "Category:System monitors"
+   ],
+   "log and event analysis": [
+    "Category:System monitors"
+   ],
+   "tracing and observability platforms": [
+    "Category:System monitors"
+   ],
+   "application performance monitoring": [
+    "Category:System monitors"
+   ],
+   "host and service watchers": [
+    "Category:System monitors"
+   ],
+   "dashboards": [
+    "Category:System monitors"
+   ]
+  },
+  "context": [
+   "monitoring"
+  ]
+ }
+}

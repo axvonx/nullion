@@ -8,3 +8,13 @@
 I could not run the `json.load` validation: the Bash tool is disabled in this session. I checked the two files by eye, and both are plain JSON with no trailing commas.
 
 
+--- haiku call, 50s, exit 0, prompt 16692 chars, stdout 7128 chars
+, "judge": "heisenbug", "evidence": "XSLT Injection (PayloadsAllTheThings)", "why": "named injection class, deep internals"}, {"name": "CSS injection", "aliases": [], "judge": "race", "evidence": "CSS Injection (PayloadsAllTheThings)", "why": "named injection class, specialists"}, {"name": "CSV injection", "aliases": ["formula injection"], "judge": "race", "evidence": "CSV Injection (PayloadsAllTheThings)", "why": "named spreadsheet injection, specialists"}, {"name": "GraphQL injection", "aliases": [], "judge": "race", "evidence": "GraphQL Injection (PayloadsAllTheThings)", "why": "named API injection, specialists"}, {"name": "local file inclusion", "aliases": ["file inclusion"], "judge": "npe", "evidence": "File Inclusion; File inclusion vulnerability (Wikipedia)", "why": "named class, many know it"}, {"name": "subdomain takeover", "aliases": [], "judge": "race", "evidence": "Subdomain_Takeover_Prevention_Cheat_Sheet", "why": "named web attack, specialists"}, {"name": "dangling markup injection", "aliases": ["dangling markup"], "judge": "leak", "evidence": "Inbox entry; Dangling markup (PayloadsAllTheThings)", "why": "named browser exfiltration class"}, {"name": "Slowloris", "aliases": [], "judge": "race", "evidence": "Inbox entry: Slowloris", "why": "named HTTP slow-request attack, specialists"}], "womm_candidates": ["Tabnabbing", "DOM clobbering", "Prototype pollution"], "bitflip_candidates": ["ORM leak", "XSLT injection", "server-side include injection"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 84s, exit 0, prompt 7246 chars, stdout 224 chars
+[13:37:28] 39
+
+I could not run the JSON validation step: this session has no shell tool, so `python3 -I -c "import json; json.load(...)"` did not run on either file. I wrote both files by hand and they have not been parsed.
+
+

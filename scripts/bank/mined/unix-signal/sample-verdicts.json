@@ -1,0 +1,102 @@
+{
+ "SIGCONT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core job-control signal in signal(7). Systems people know it; Memory leak fits. Its alias CONT is a fine abbreviation."
+ },
+ "SIGTTOU": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Job-control signal in signal(7). Memory leak fits for systems people. Alias TTOU is fine."
+ },
+ "SIGDANGER": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AIX system signal (signal.h) for low-memory warnings. Named in the scope as AIX. Race condition suits specialists."
+ },
+ "SIGTHR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "FreeBSD thread signal, in its signal(3) and signal.h. Scope's own heisenbug example. Alias THR is fine."
+ },
+ "SIGMIGRATE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Solaris signal for lgroup process migration in its signal.h. Obscure, so Heisenbug fits."
+ },
+ "SIGMSG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SVR4/Solaris-family signal for HFT input-buffer notices. Real but specialist. Race condition fits."
+ },
+ "SIGUSR1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "POSIX user-defined signal in signal(7). Many developers know it, so NPE fits. Alias USR1 is fine."
+ },
+ "SIGCANCEL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Solaris threads-library cancellation signal in its signal.h. Internals-only, so Heisenbug fits."
+ },
+ "SIGTSTP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Job-control signal in signal(7), sent by Ctrl-Z. Widely known, so NPE fits. Alias TSTP is fine."
+ },
+ "SIGALRM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "POSIX timer signal in signal(7), named in the scope's npe examples. Alias ALRM is fine."
+ },
+ "SIGQUIT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "POSIX signal in signal(7), sent by Ctrl-\\. NPE fits. The alias QUIT is a common English word and should be dropped."
+ },
+ "SIGUSR2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "POSIX user-defined signal in signal(7). NPE fits, same as SIGUSR1. Alias USR2 is fine."
+ },
+ "SIGGRANT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "HP-UX signal from its HFT/hardware-grant family in signal.h. Real but niche, so Heisenbug fits. Source quoted in batch line; I'm confident from memory of HP-UX headers, not from a corpus."
+ },
+ "SIGINT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "POSIX signal in signal(7), sent by Ctrl-C. Everyone names it first, so Off-by-one fits. Alias INT is fine."
+ },
+ "SIGWINCH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Terminal window-size signal in signal(7). Named in the scope's npe examples. Alias WINCH is fine."
+ },
+ "SIGXCPU": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Resource-limit signal in signal(7), named in the scope's leak examples. Alias XCPU is fine."
+ },
+ "SIGKAP": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Not confident it is defined in any Unix signal header or man page, and the rule says to reject when unsure. Cannot confirm from the batch file."
+ },
+ "SIGLIBRT": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Not confident a signal of this name is defined in illumos/Solaris signal.h or signal(7). Rejected under the strict-when-unsure rule."
+ },
+ "SIGTRAP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Trap signal in signal(7), used by debuggers. Leak is deep but fair for systems and debugging people. The alias TRAP is a common English word and should be dropped."
+ },
+ "SIGTTIN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Job-control signal in signal(7). Memory leak fits for systems people. Alias TTIN is fine."
+ }
+}

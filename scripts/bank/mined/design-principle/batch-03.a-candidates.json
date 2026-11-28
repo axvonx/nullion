@@ -1,0 +1,13 @@
+{
+  "design-principle": [
+    {
+      "name": "Defense in depth",
+      "aliases": ["defence in depth"],
+      "judge": "leak",
+      "evidence": "Defense in depth (computing)",
+      "why": "named security principle (Saltzer and Schroeder) listed in the scope's Security sub-kind"
+    }
+  ],
+  "womm_candidates": [],
+  "bitflip_candidates": []
+}

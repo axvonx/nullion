@@ -16,3 +16,98 @@ drafted scripts/bank/scopes/web-attack.md (LLM draft: the owner vetoes)
 [web-attack] merge: running...
 
 PIPELINE FAILED: web-attack: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+
+== pipeline web-attack: scripts/bank/pipeline.py web-attack
+[web-attack] plan: done (skipped)
+[web-attack] harvest: done (skipped)
+[web-attack] filter: done (skipped)
+[web-attack] compare: done (skipped)
+[web-attack] escalate: done (skipped)
+[web-attack] merge: running...
+
+PIPELINE FAILED: web-attack: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+!! web-attack: its plan's sources failed at merge (web-attack: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from); redrafting the plan once
+
+== pipeline web-attack (new plan): scripts/bank/pipeline.py web-attack --from plan --force
+[web-attack] plan: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1228, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1221, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1098, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1073, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1069, in <lambda>
+    fn = {"plan": lambda: stage_plan(run), "harvest": lambda: stage_harvest(run, force), "filter": lambda: stage_filter(run),
+                          ~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 458, in stage_plan
+    {wiki_suggestions(run.cid, b['prompt'])}
+     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 369, in wiki_suggestions
+    r = recall_mod.api({"action": "query", "list": "search", "srsearch": q, "srnamespace": "14", "srlimit": "6"})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Request+and+response+splitting+web+attack&srnamespace=14&srlimit=6&format=json&formatversion=2
+
+== pipeline web-attack: scripts/bank/pipeline.py web-attack
+[web-attack] plan: running...
+[web-attack] plan: done in 722s
+[web-attack] harvest: running...
+
+PIPELINE FAILED: scripts/bank/mined/web-attack already holds hand-run outputs (['batch-00.a-candidates.json', 'batch-00.a-aliases.json', 'batch-00.b-aliases.json']...): rerun with --force to discard them and start this category over
+!! web-attack: its plan's sources failed at harvest (scripts/bank/mined/web-attack already holds hand-run outputs (['batch-00.a-candidates.json', 'batch-00.a-aliases.json', 'batch-00.b-aliases.json']...): rerun wi); redrafting the plan once
+
+== pipeline web-attack (new plan): scripts/bank/pipeline.py web-attack --from plan --force
+[web-attack] plan: running...
+[web-attack] plan: done in 902s
+[web-attack] harvest: running...
+[web-attack] harvest: done in 61s
+[web-attack] filter: running...
+  web-attack: batch-00.b: 38 kept
+  web-attack: batch-00.a: 39 kept
+[web-attack] filter: done in 84s
+[web-attack] compare: running...
+[web-attack] compare: done in 0s
+[web-attack] escalate: running...
+[web-attack] escalate: done in 34s
+[web-attack] merge: running...
+[web-attack] merge: done in 12s
+[web-attack] obvious: running...
+[web-attack] obvious: done in 23s
+[web-attack] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 26/60 real probe answers playable (43%); 1 Inbox-only, 33 added to the Inbox; misses: Dangling markup, Reflected XSS, Stored XSS, Blind XSS, Blind SQL injection, Time-based blind SQL injection, UNION-based SQL injection, Error-based SQL injection, Second-order SQL injection, Host header injection, HTTP response splitting, Web cache poisoning ... (design/recall/web-attack-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! web-attack: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox web-attack: scripts/bank/promote-inbox.py web-attack
+web-attack: 36 promoted
+36 Inbox lines promoted
+
+== pipeline web-attack (from recall): scripts/bank/pipeline.py web-attack --from recall
+[web-attack] plan: done (skipped)
+[web-attack] harvest: done (skipped)
+[web-attack] filter: done (skipped)
+[web-attack] compare: done (skipped)
+[web-attack] escalate: done (skipped)
+[web-attack] merge: done (skipped)
+[web-attack] obvious: done (skipped)
+[web-attack] recall: running...
+[web-attack] recall: done in 0s
+[web-attack] dupes: running...
+[web-attack] dupes: done in 0s
+[web-attack] links: running...
+[web-attack] links: done in 64s
+[web-attack] precision: running...
+[web-attack] precision: done in 33s
+[web-attack] report: running...
+[web-attack] report: done in 0s
+[web-attack] COMPLETE (still status: draft). Report: bank/reports/web-attack.md
+[web-attack] NEEDS A LOOK: link coverage: 27/76 answers have a verified link (36%); prompt link yes
+[web-attack] NEEDS A LOOK: scripts/bank/plans/web-attack.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[web-attack] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (ORM leak; DOM clobbering, tabnabbing, prototype pollution): the owner vets them
+[web-attack] NEEDS A LOOK: scripts/bank/obvious-draft/web-attack.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

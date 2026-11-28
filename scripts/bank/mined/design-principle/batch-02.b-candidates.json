@@ -1,0 +1,55 @@
+{
+ "design-principle": [
+  {
+   "name": "Principle of least privilege",
+   "aliases": [
+    "least privilege"
+   ],
+   "judge": "leak",
+   "evidence": "Principle of least privilege",
+   "why": "Saltzer and Schroeder security principle"
+  },
+  {
+   "name": "Defense in depth",
+   "aliases": [
+    "defence in depth"
+   ],
+   "judge": "npe",
+   "evidence": "Defense in depth (computing)",
+   "why": "Named security principle, widely taught"
+  },
+  {
+   "name": "Privacy by design",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Privacy by design",
+   "why": "Cavoukian's named design principle"
+  },
+  {
+   "name": "Separation of duties",
+   "aliases": [
+    "segregation of duties"
+   ],
+   "judge": "leak",
+   "evidence": "Separation of duties",
+   "why": "Named security principle, access control"
+  },
+  {
+   "name": "Data minimization",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Data minimization",
+   "why": "Named data-protection principle, design guidance"
+  }
+ ],
+ "womm_candidates": [
+  "Privacy by design",
+  "Data minimization",
+  "Separation of duties"
+ ],
+ "bitflip_candidates": [
+  "Principle of least privilege",
+  "Defense in depth",
+  "Data minimization"
+ ]
+}

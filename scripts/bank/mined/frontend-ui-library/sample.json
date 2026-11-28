@@ -1,0 +1,106 @@
+[
+ {
+  "name": "Angular Formly",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Foundation",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Stimulus",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Angular Material",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Shoelace",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "htmx",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SolidJS",
+  "aliases": [
+   "Solid"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AG Grid",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Prototype.js",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Svelte",
+  "aliases": [
+   "Svelte.js"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Blazor",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Marko",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MooTools",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Pinia",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Backgrid",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Zepto",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AngularStrap",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mithril",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Backbone.LayoutManager",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kendo UI",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

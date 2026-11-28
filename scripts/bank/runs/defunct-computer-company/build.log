@@ -89,3 +89,116 @@ Traceback (most recent call last):
   File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1338, in do_open
     raise URLError(err)
 urllib.error.URLError: <urlopen error [Errno 54] Connection reset by peer>
+
+== pipeline defunct-computer-company: scripts/bank/pipeline.py defunct-computer-company
+[defunct-computer-company] plan: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1228, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1221, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1098, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1073, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1069, in <lambda>
+    fn = {"plan": lambda: stage_plan(run), "harvest": lambda: stage_harvest(run, force), "filter": lambda: stage_filter(run),
+                          ~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 458, in stage_plan
+    {wiki_suggestions(run.cid, b['prompt'])}
+     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 369, in wiki_suggestions
+    r = recall_mod.api({"action": "query", "list": "search", "srsearch": q, "srnamespace": "14", "srlimit": "6"})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Home+and+personal+computers+computer+hardware+company+that+no+longer+exists&srnamespace=14&srlimit=6&format=json&formatversion=2
+!! defunct-computer-company: its plan's sources failed at plan (https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Home+and+personal+computers+computer+hardware+company+that+no+longer+exists&srnamespace=14&); redrafting the plan once
+
+== pipeline defunct-computer-company (new plan): scripts/bank/pipeline.py defunct-computer-company --from plan --force
+[defunct-computer-company] plan: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1228, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1221, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1098, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1073, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1069, in <lambda>
+    fn = {"plan": lambda: stage_plan(run), "harvest": lambda: stage_harvest(run, force), "filter": lambda: stage_filter(run),
+                          ~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 458, in stage_plan
+    {wiki_suggestions(run.cid, b['prompt'])}
+     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 369, in wiki_suggestions
+    r = recall_mod.api({"action": "query", "list": "search", "srsearch": q, "srnamespace": "14", "srlimit": "6"})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Home+and+personal+computers+computer+hardware+company+that+no+longer+exists&srnamespace=14&srlimit=6&format=json&formatversion=2
+
+== pipeline defunct-computer-company: scripts/bank/pipeline.py defunct-computer-company
+[defunct-computer-company] plan: running...
+[defunct-computer-company] plan: done in 1301s
+[defunct-computer-company] harvest: running...
+
+== pipeline defunct-computer-company: scripts/bank/pipeline.py defunct-computer-company
+[defunct-computer-company] plan: done (skipped)
+[defunct-computer-company] harvest: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py defunct-computer-company` exited 1: Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/harvest.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 140, in main
+    raise RuntimeError(f"wiki source {cat!r} has only {len(names)} articles: not a useful source")
+RuntimeError: wiki source 'Category:ICL minicomputers' has only 1 articles: not a useful source
+!! defunct-computer-company: its plan's sources failed at harvest (`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py defunct-computer-company` exited 1: Traceback (most recent call last):
+); redrafting the plan once
+
+== pipeline defunct-computer-company (new plan): scripts/bank/pipeline.py defunct-computer-company --from plan --force
+[defunct-computer-company] plan: running...
+[defunct-computer-company] plan: done in 15s
+[defunct-computer-company] harvest: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py defunct-computer-company` exited 1: Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/harvest.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 140, in main
+    raise RuntimeError(f"wiki source {cat!r} has only {len(names)} articles: not a useful source")
+RuntimeError: wiki source 'Category:ICL workstations' has only 4 articles: not a useful source
+
+== pipeline defunct-computer-company: scripts/bank/pipeline.py defunct-computer-company
+[defunct-computer-company] plan: done (skipped)
+[defunct-computer-company] harvest: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py defunct-computer-company` exited 1: Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/harvest.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 140, in main
+    raise RuntimeError(f"wiki source {cat!r} has only {len(names)} articles: not a useful source")
+RuntimeError: wiki source 'Category:ICL workstations' has only 4 articles: not a useful source
+!! defunct-computer-company: its plan's sources failed at harvest (`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py defunct-computer-company` exited 1: Traceback (most recent call last):
+); redrafting the plan once
+
+== pipeline defunct-computer-company (new plan): scripts/bank/pipeline.py defunct-computer-company --from plan --force
+[defunct-computer-company] plan: running...
+[defunct-computer-company] plan: done in 33s
+[defunct-computer-company] harvest: running...
+[defunct-computer-company] harvest: done in 10s
+[defunct-computer-company] filter: running...
+  defunct-computer-company: batch-00.b: 31 kept
+  defunct-computer-company: batch-00.a: 30 kept
+  defunct-computer-company: batch-02.b: 65 kept
+  defunct-computer-company: batch-02.a: 68 kept
+  defunct-computer-company: batch-01.b: 281 kept
+
+PIPELINE FAILED: filter pass failed: batch-01.a: gemini failed after 2 attempts: gemini exited 1: [14:36:45] You've hit your 5-hour limit · resets 3:10pm (America/Chicago) · out of usage credits

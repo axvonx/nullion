@@ -1,0 +1,102 @@
+{
+ "POODLE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SSL 3.0 downgrade attack on padding, a named protocol attack; Race fits the scope's Lucky Thirteen and Logjam examples."
+ },
+ "chosen-plaintext attack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named cryptanalysis attack model in the literature, matching the known-plaintext sub-kind; Null pointer is a fair tier for a widely known term."
+ },
+ "frequency analysis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classical cryptanalysis named in the scope's sub-kinds; Off-by-one matches the scope example."
+ },
+ "Pollard's kangaroo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named discrete-log method in the scope's public-key sub-kinds; Heisenbug matches the scope example."
+ },
+ "ciphertext-only attack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named attack model in cryptanalysis texts; Memory leak fits domain-specialist knowledge."
+ },
+ "DROWN attack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named cross-protocol attack on SSLv2 export ciphers, covered by the downgrade and weak-cipher rulings; Race fits."
+ },
+ "biclique attack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named block-cipher cryptanalysis method from the literature; Heisenbug fits the deep-internals tier."
+ },
+ "Common modulus attack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named RSA attack from the literature (Simmons); Heisenbug is plausible for a specialist attack."
+ },
+ "acoustic cryptanalysis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named side-channel attack (Shamir and Tromer) in the side-channel sub-kinds; Race fits."
+ },
+ "Terrapin attack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named SSH protocol attack (prefix truncation), an attack on a protocol's cryptography; Race fits."
+ },
+ "partitioning cryptanalysis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named cryptanalytic technique from Biham and colleagues in the literature; Heisenbug fits."
+ },
+ "related-key attack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named sub-kind in the scope and listed as Heisenbug in its examples."
+ },
+ "integral cryptanalysis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named block-cipher cryptanalysis method (Knudsen) in the literature; Heisenbug fits."
+ },
+ "TAA attack": {
+  "member": false,
+  "tier_ok": false,
+  "why": "I cannot confirm a named cryptanalysis method called TAA attack exists in any source; the rule says to reject when unsure."
+ },
+ "Hellman time-memory tradeoff": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named precomputation method in the scope's search sub-kinds; Heisenbug matches the scope example."
+ },
+ "man-in-the-middle": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Scope Out rules a generic MITM threat out unless it has a crypto-specific name. The scope's example list puts it at Off-by-one, which conflicts with its own Out ruling; the Out ruling decides membership, so it is rejected and the conflict should be flagged to the owner. Tier is plausible for a widely known term."
+ },
+ "Rowhammer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named hardware fault attack used to break keys, matching the scope's In ruling and sub-kind list; Race matches the scope example."
+ },
+ "rainbow table": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named precomputation attack (rainbow tables) in the scope's search sub-kinds; Off-by-one matches the scope example."
+ },
+ "linear cryptanalysis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named block and stream cipher cryptanalysis method (Matsui); Null pointer matches the scope example."
+ },
+ "Boneh-Durfee attack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named lattice attack on small RSA private exponents, in the same family as Wiener's attack; Heisenbug is plausible for a deep lattice method."
+ }
+}

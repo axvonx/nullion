@@ -1,0 +1,396 @@
+{
+ "cryptographic-attack": [
+  {
+   "name": "brute force",
+   "aliases": [
+    "brute-force attack"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "dictionary attack",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "frequency analysis",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "birthday attack",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "rainbow table",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "known-plaintext attack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ciphertext-only attack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Kasiski examination",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "length extension attack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "meet-in-the-middle attack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "3-subset meet-in-the-middle attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "partial-matching meet-in-the-middle attack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "collision attack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "side-channel attack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "padding oracle attack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "oracle attack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "linear cryptanalysis",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "differential cryptanalysis",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "power analysis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "chosen-ciphertext attack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BREACH",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CRIME",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bar mitzvah attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Coppersmith's attack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cold boot attack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "black-bag cryptanalysis",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "downgrade attack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FREAK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DROWN attack",
+   "aliases": [
+    "DROWN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Terrapin attack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lucky Thirteen attack",
+   "aliases": [
+    "Lucky Thirteen"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fluhrer, Mantin and Shamir attack",
+   "aliases": [
+    "FMS attack"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "interpolation attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "slide attack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "small subgroup confinement attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "related-key attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rotational cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rebound attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "boomerang attack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "biclique attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "impossible differential cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "integral cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "higher-order differential cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "differential-linear attack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "partitioning cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mod n cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "known-key distinguishing attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "preimage attack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "random number generator attack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "acoustic cryptanalysis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "differential fault analysis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cube attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "correlation attack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Time/memory/data tradeoff attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Truncated differential cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wiener's attack",
+   "aliases": [
+    "Wiener attack"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Unknown key-share attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XSL attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turingery",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Timing attack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cache attack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spectre",
+   "aliases": [
+    "Spectre attack"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "rubber-hose cryptanalysis",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "pin": "womm"
+  },
+  {
+   "name": "Davies attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pre-play attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "bit-flipping attack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "POODLE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gardening (cryptanalysis)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meltdown",
+   "aliases": [
+    "Meltdown attack"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MDS attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TAA attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BHI attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VMSCAPE attack",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "cryptographic-attack": [
+   "attack",
+   "cryptanalysis",
+   "cipher"
+  ]
+ }
+}

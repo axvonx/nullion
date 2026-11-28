@@ -1,26 +1,84 @@
 [
  {
-  "name": "Null byte injection",
+  "name": "server-side include injection",
   "a": {
-   "name": "Null byte injection",
+   "name": "server-side include injection",
    "aliases": [],
-   "judge": "race",
-   "evidence": "Wikipedia Category:Injection exploits: \"Null byte injection\"",
-   "why": "named web injection technique used on path and file parameters (CWE NUL-character class)"
+   "judge": "leak",
+   "evidence": "Server Side Include Injection (PayloadsAllTheThings dir)",
+   "why": "named legacy server-side injection"
+  },
+  "b": {
+   "name": "server-side include injection",
+   "aliases": [
+    "SSI injection"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Server Side Include Injection (PayloadsAllTheThings)",
+   "why": "named legacy injection, deep internals"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LaTeX injection",
+  "a": {
+   "name": "LaTeX injection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LaTeX Injection (PayloadsAllTheThings dir)",
+   "why": "named injection in document rendering"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Frame injection",
+  "name": "Zip slip",
   "a": {
-   "name": "Frame injection",
+   "name": "Zip slip",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Wikipedia Category:Injection exploits: \"Frame injection\"",
-   "why": "named HTML frame-level injection; deep internals only"
+   "evidence": "Zip Slip (PayloadsAllTheThings dir)",
+   "why": "named archive path traversal"
   },
   "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XSS worm",
+  "a": {
+   "name": "XSS worm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XSS worm (Wikipedia Category:Injection exploits)",
+   "why": "named self-propagating XSS"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dangling markup injection",
+  "a": null,
+  "b": {
+   "name": "dangling markup injection",
+   "aliases": [
+    "dangling markup"
+   ],
+   "judge": "leak",
+   "evidence": "Inbox entry; Dangling markup (PayloadsAllTheThings)",
+   "why": "named browser exfiltration class"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Slowloris",
+  "a": null,
+  "b": {
+   "name": "Slowloris",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inbox entry: Slowloris",
+   "why": "named HTTP slow-request attack, specialists"
+  },
   "batch": "batch-00.txt"
  }
 ]

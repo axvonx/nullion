@@ -1,0 +1,254 @@
+{
+ "Nagios": {
+  "score": 3.87,
+  "confidence": 0.68
+ },
+ "Zabbix": {
+  "score": 3.16,
+  "confidence": 0.73
+ },
+ "Splunk": {
+  "score": 3.54,
+  "confidence": 0.6
+ },
+ "Icinga": {
+  "score": 2.56,
+  "confidence": 0.7
+ },
+ "Checkmk": {
+  "score": 1.92,
+  "confidence": 0.69
+ },
+ "Prometheus": {
+  "score": 4.21,
+  "confidence": 0.72
+ },
+ "Grafana": {
+  "score": 4.24,
+  "confidence": 0.68
+ },
+ "Glances": {
+  "score": 2.09,
+  "confidence": 0.69
+ },
+ "Datadog": {
+  "score": 4.17,
+  "confidence": 0.67
+ },
+ "Sensu": {
+  "score": 2.43,
+  "confidence": 0.68
+ },
+ "Graphite": {
+  "score": 2.83,
+  "confidence": 0.72
+ },
+ "Dynatrace": {
+  "score": 2.69,
+  "confidence": 0.72
+ },
+ "New Relic": {
+  "score": 3.78,
+  "confidence": 0.51
+ },
+ "Pingdom": {
+  "score": 3.23,
+  "confidence": 0.66
+ },
+ "CloudWatch": {
+  "score": 4.16,
+  "confidence": 0.54
+ },
+ "Kibana": {
+  "score": 3.08,
+  "confidence": 0.71
+ },
+ "Sentry": {
+  "score": 3.35,
+  "confidence": 0.53
+ },
+ "Ganglia": {
+  "score": 2.28,
+  "confidence": 0.61
+ },
+ "MRTG": {
+  "score": 2.5,
+  "confidence": 0.66
+ },
+ "Cacti": {
+  "score": 2.35,
+  "confidence": 0.68
+ },
+ "SmokePing": {
+  "score": 2.0,
+  "confidence": 0.68
+ },
+ "Xymon": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "Pandora FMS": {
+  "score": 1.22,
+  "confidence": 0.76
+ },
+ "Stackdriver": {
+  "score": 2.59,
+  "confidence": 0.64
+ },
+ "Graylog": {
+  "score": 2.44,
+  "confidence": 0.66
+ },
+ "AppDynamics": {
+  "score": 2.64,
+  "confidence": 0.71
+ },
+ "ELK stack": {
+  "score": 3.52,
+  "confidence": 0.61
+ },
+ "Scrutiny": {
+  "score": 1.15,
+  "confidence": 0.45
+ },
+ "Netdata": {
+  "score": 2.4,
+  "confidence": 0.64
+ },
+ "Observium": {
+  "score": 1.91,
+  "confidence": 0.69
+ },
+ "Grafana Loki": {
+  "score": 2.81,
+  "confidence": 0.73
+ },
+ "Alerta": {
+  "score": 1.37,
+  "confidence": 0.64
+ },
+ "Gatus": {
+  "score": 1.76,
+  "confidence": 0.67
+ },
+ "Shinken": {
+  "score": 1.07,
+  "confidence": 0.72
+ },
+ "Uptime Kuma": {
+  "score": 2.76,
+  "confidence": 0.71
+ },
+ "LibreNMS": {
+  "score": 2.33,
+  "confidence": 0.68
+ },
+ "OpenNMS": {
+  "score": 1.89,
+  "confidence": 0.66
+ },
+ "Zenoss": {
+  "score": 1.56,
+  "confidence": 0.66
+ },
+ "Hyperic": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "Jaeger": {
+  "score": 2.38,
+  "confidence": 0.6
+ },
+ "Zipkin": {
+  "score": 2.22,
+  "confidence": 0.64
+ },
+ "Honeycomb": {
+  "score": 1.49,
+  "confidence": 0.47
+ },
+ "GKrellM": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "Healthchecks.io": {
+  "score": 1.95,
+  "confidence": 0.68
+ },
+ "SkyWalking": {
+  "score": 2.17,
+  "confidence": 0.7
+ },
+ "IBM Tivoli Monitoring": {
+  "score": 1.69,
+  "confidence": 0.59
+ },
+ "HP OpenView": {
+  "score": 1.55,
+  "confidence": 0.64
+ },
+ "Nimsoft": {
+  "score": 1.35,
+  "confidence": 0.71
+ },
+ "Wavefront": {
+  "score": 1.48,
+  "confidence": 0.24
+ },
+ "Instana": {
+  "score": 1.83,
+  "confidence": 0.68
+ },
+ "collectd": {
+  "score": 2.23,
+  "confidence": 0.58
+ },
+ "Octopussy": {
+  "score": 0.94,
+  "confidence": 0.5
+ },
+ "Big Brother": {
+  "score": 2.11,
+  "confidence": 0.29
+ },
+ "Big Sister": {
+  "score": 1.65,
+  "confidence": 0.38
+ },
+ "Monitorix": {
+  "score": 1.4,
+  "confidence": 0.7
+ },
+ "Naemon": {
+  "score": 0.88,
+  "confidence": 0.71
+ },
+ "Cabot": {
+  "score": 0.97,
+  "confidence": 0.5
+ },
+ "NagVis": {
+  "score": 1.77,
+  "confidence": 0.68
+ },
+ "Lightstep": {
+  "score": 1.75,
+  "confidence": 0.59
+ },
+ "Pinpoint": {
+  "score": 0.91,
+  "confidence": 0.53
+ },
+ "Scout APM": {
+  "score": 1.71,
+  "confidence": 0.68
+ },
+ "Opsview": {
+  "score": 1.77,
+  "confidence": 0.58
+ },
+ "Hawkular": {
+  "score": 1.28,
+  "confidence": 0.72
+ }
+}

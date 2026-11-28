@@ -99,21 +99,10 @@ def api(params: dict) -> dict:
 
 
 def members(category: str) -> tuple[list[str], list[str]]:
-    """Articles in a category and in its direct subcategories; and the subcategory titles."""
-    def one(cat: str, kinds: str) -> list[dict]:
-        out, cont = [], {}
-        while True:
-            r = api({"action": "query", "list": "categorymembers", "cmtitle": cat, "cmtype": kinds, "cmlimit": "500", **cont})
-            out += r.get("query", {}).get("categorymembers", [])
-            if "continue" not in r:
-                return out
-            cont = {"cmcontinue": r["continue"]["cmcontinue"]}
-    top = one(category, "page|subcat")
-    subs = [m["title"] for m in top if m.get("ns") == 14]
-    pages = [m["title"] for m in top if m.get("ns") == 0]
-    for s in subs:
-        pages += [m["title"] for m in one(s, "page") if m.get("ns") == 0]
-    return sorted(set(p for p in pages if not re.match(r"^(List|Lists|Comparison|Timeline|History|Outline) of\b", p))), subs
+    """Articles in a category and in its direct subcategories; and the subcategory titles. From the local category
+    index (wikilocal.py): the API throttles this machine to ~1 request per 10 s."""
+    import wikilocal  # noqa: E402  # pyright: ignore[reportMissingImports]
+    return wikilocal.members(category)
 
 
 def bank_file(cid: str) -> pathlib.Path:

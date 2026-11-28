@@ -1,0 +1,48 @@
+{
+  "build-tool": [
+    {
+      "name": "Rebar",
+      "aliases": [],
+      "judge": "race",
+      "why": "the original Erlang build tool (rebar3's predecessor); the field's specialists know it, the general programmer rarely does. Evidence: erlang-rebar, opensuse Development/Tools/Building"
+    },
+    {
+      "name": "kbuild",
+      "aliases": [],
+      "judge": "race",
+      "why": "the Linux kernel's build system, a named kind that kernel developers call by name. Evidence: dev-build/kbuild, opensuse build-tools list"
+    },
+    {
+      "name": "EasyBuild",
+      "aliases": [],
+      "judge": "race",
+      "confidence": "low",
+      "why": "HPC software build and installation framework; sits near the package-manager/installer Out rule, so a person should decide. Evidence: spack dir easybuild"
+    },
+    {
+      "name": "Libtool",
+      "aliases": [],
+      "judge": "npe",
+      "why": "autotools member, listed in the scope's generators sub-kind. Evidence: libtool, dev-build/libtool"
+    },
+    {
+      "name": "kas",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "a setup and build tool that drives bitbake for Yocto projects. Evidence: dev-build/kas"
+    },
+    {
+      "name": "Just",
+      "aliases": [],
+      "judge": "race",
+      "confidence": "low",
+      "why": "a command runner that is commonly used for build tasks; in scope only as a build-oriented task runner, so a person should decide. Evidence: just, dev-build/just"
+    },
+    {
+      "name": "node-gyp",
+      "aliases": [],
+      "judge": "npe",
+      "why": "builds native Node addons by driving GYP, so it runs the compiler on a project's sources. Evidence: node-gyp (altsisyphus Development/Tools)"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+ "Parcel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real JavaScript bundler; the scope counts bundlers that build artifacts from source. Race fits a specialist's tool."
+ },
+ "OMake": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Make-family tool named in the sub-kinds; the scope's examples put it at Heisenbug."
+ },
+ "Bazel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hermetic monorepo builder named in the scope; the examples put it at Null pointer exception."
+ },
+ "samurai": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Ninja-compatible low-level builder in C. Named by its project, not just a Ninja alias; Heisenbug fits."
+ },
+ "esbuild": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named bundler in the scope; the examples put it at Null pointer exception."
+ },
+ "muon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Meson-compatible build tool, a named implementation of a generator's toolchain. Race fits."
+ },
+ "Turborepo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Build-oriented monorepo task runner that caches and runs build pipelines; the scope admits these. Race fits."
+ },
+ "kas": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Yocto build-orchestration tool that drives builds from config files. It is build-oriented, and Heisenbug fits a specialist tool."
+ },
+ "Premake": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named generator in the scope; the examples put it at Race condition. The premake4/premake5 aliases are version names of the same tool."
+ },
+ "dmake": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real make implementation (Sun/Solaris dmake), in the make family. Heisenbug fits."
+ },
+ "mk": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Plan 9 mk, named in the make family sub-kinds; the examples put it at Heisenbug."
+ },
+ "MSBuild": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named in the JVM/.NET sub-kinds and real. The scope's examples place it at Race condition, not Null pointer exception. 'Microsoft Build Engine' is its formal name, so it is an alias."
+ },
+ "Just": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Command runner for recipes, not a dependency-driven build tool; the scope asks for build-oriented task runners. It is also a common English word, so it is too generic as a name."
+ },
+ "pdpmake": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real portable make implementation in the make family (memory, no source). Heisenbug fits."
+ },
+ "GN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Google's meta-build generator for Ninja, used in Chromium. A named generator in scope; Race fits."
+ },
+ "EasyBuild": {
+  "member": true,
+  "tier_ok": true,
+  "why": "HPC build framework that drives source builds from easyconfig files. It runs the build rather than only installing packages; Race fits a specialist tool."
+ },
+ "Buildr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Ruby build system in the task-runner/build family. Heisenbug fits."
+ },
+ "Jam": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Perforce's Jam, named in the graph and low-level builders sub-kinds; the examples put it at Heisenbug."
+ },
+ "mk-configure": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real make-based build and configure tool for BSD-style systems (memory, no source). Heisenbug fits."
+ },
+ "xcodebuild": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Command-line Apple build driver, named in the Apple/X11 legacy sub-kinds (the Xcode IDE is out, but this CLI is in). The examples put it at Memory leak."
+ }
+}

@@ -1,0 +1,83 @@
+[
+ {
+  "name": "Charles Bennett",
+  "a": {
+   "name": "Charles Bennett",
+   "aliases": [
+    "Charles H. Bennett",
+    "Bennett"
+   ],
+   "judge": "leak",
+   "evidence": "Charles H. Bennett (physicist)",
+   "why": "quantum cryptography (BB84); 2018 Turing Award with Brassard"
+  },
+  "b": {
+   "name": "Charles Bennett",
+   "aliases": [
+    "Charles H. Bennett"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Charles H. Bennett (physicist)",
+   "why": "quantum teleportation, BB84"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Edgar Codd",
+  "a": {
+   "name": "Edgar Codd",
+   "aliases": [
+    "Edgar F. Codd",
+    "E. F. Codd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Edgar F. Codd; Inbox: Edgar Codd (suggested: heisenbug)",
+   "why": "relational model; 1981 Turing Award"
+  },
+  "b": {
+   "name": "Edgar Codd",
+   "aliases": [
+    "Edgar F. Codd"
+   ],
+   "judge": "leak",
+   "evidence": "Edgar F. Codd",
+   "why": "relational model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Robert Metcalfe",
+  "a": {
+   "name": "Robert Metcalfe",
+   "aliases": [
+    "Metcalfe",
+    "Bob Metcalfe"
+   ],
+   "judge": "npe",
+   "evidence": "Robert Metcalfe",
+   "why": "Ethernet; 2022 Turing Award"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stephen Cook",
+  "a": {
+   "name": "Stephen Cook",
+   "aliases": [
+    "Stephen A. Cook"
+   ],
+   "judge": "npe",
+   "evidence": "Stephen Cook",
+   "why": "NP-completeness and Cook's theorem; 1982 Turing Award"
+  },
+  "b": {
+   "name": "Stephen Cook",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stephen Cook",
+   "why": "Cook-Levin theorem"
+  },
+  "batch": "batch-00.txt"
+ }
+]

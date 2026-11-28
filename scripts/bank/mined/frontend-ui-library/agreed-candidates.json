@@ -1,0 +1,92 @@
+{
+ "frontend-ui-library": [
+  {
+   "name": "AngularJS",
+   "aliases": [
+    "Angular.js",
+    "Angular"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Angular Material",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Angular UI Bootstrap",
+   "aliases": [
+    "UI Bootstrap"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Angular Formly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AngularStrap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Backbone",
+   "aliases": [
+    "Backbone.js"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Backbone.Marionette",
+   "aliases": [
+    "Marionette.js",
+    "Marionette"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Backbone.LayoutManager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Backgrid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bootstrap",
+   "aliases": [
+    "Twitter Bootstrap"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Alpine.js",
+   "aliases": [
+    "Alpine"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Carbon",
+   "aliases": [
+    "carbon-components",
+    "Carbon Design System",
+    "Carbon Components"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Atlaskit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "App Framework",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

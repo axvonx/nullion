@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Spectre",
+  "a": null,
+  "b": {
+   "name": "Spectre",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "spectre (hw-vuln file name)",
+   "why": "transient-execution side channel that leaks keys"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rubber-hose cryptanalysis",
+  "a": {
+   "name": "rubber-hose cryptanalysis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rubber-hose cryptanalysis",
+   "why": "named coercion attack, widely known in security"
+  },
+  "b": {
+   "name": "rubber-hose cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rubber-hose cryptanalysis",
+   "why": "named coercion method"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Davies attack",
+  "a": {
+   "name": "Davies attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Davies attack",
+   "why": "named DES attack from the literature"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "pre-play attack",
+  "a": {
+   "name": "pre-play attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pre-play attack",
+   "why": "named attack on non-interactive protocols"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "bit-flipping attack",
+  "a": {
+   "name": "bit-flipping attack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bit-flipping attack",
+   "why": "named malleability attack on CBC and stream ciphers"
+  },
+  "b": {
+   "name": "bit-flipping attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bit-flipping attack",
+   "why": "named CBC malleability attack"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "POODLE",
+  "a": null,
+  "b": {
+   "name": "POODLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "POODLE",
+   "why": "named downgrade attack in scope"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "gardening (cryptanalysis)",
+  "a": null,
+  "b": {
+   "name": "gardening (cryptanalysis)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gardening (cryptanalysis)",
+   "why": "named cryptanalysis method, deep"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "reconstruction attack",
+  "a": null,
+  "b": {
+   "name": "reconstruction attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reconstruction attack",
+   "why": "named attack family, deep"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Spectre",
+  "a": null,
+  "b": {
+   "name": "Spectre",
+   "aliases": [
+    "Spectre attack"
+   ],
+   "judge": "race",
+   "evidence": "kernel: \"spectre attack\"",
+   "why": "speculative-execution side channel"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Meltdown",
+  "a": null,
+  "b": {
+   "name": "Meltdown",
+   "aliases": [
+    "Meltdown attack"
+   ],
+   "judge": "race",
+   "evidence": "kernel: \"meltdown attack\"",
+   "why": "out-of-order execution memory leak"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "MDS attack",
+  "a": null,
+  "b": {
+   "name": "MDS attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"mds attack\"",
+   "why": "microarchitectural buffer sampling family"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TAA attack",
+  "a": null,
+  "b": {
+   "name": "TAA attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"taa attack\"",
+   "why": "TSX asynchronous abort leak"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "BHI attack",
+  "a": null,
+  "b": {
+   "name": "BHI attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"bhi attack\"",
+   "why": "branch history injection side channel"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "VMSCAPE attack",
+  "a": null,
+  "b": {
+   "name": "VMSCAPE attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"vmscape attack\"",
+   "why": "cross-VM branch predictor leak"
+  },
+  "batch": "batch-02.txt"
+ }
+]

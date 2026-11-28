@@ -79,11 +79,121 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## dynamic-programming-problem
+_Name a dynamic programming problem_
+
+Works on my machine:
+- [ ] Smith–Waterman
+- [ ] Viterbi algorithm
+- [ ] Needleman–Wunsch
+- [ ] egg dropping problem
+- [ ] other: 
+
+Bit Flip:
+- [ ] longest repeating subsequence
+- [ ] shortest common supersequence
+- [ ] integer partition
+- [ ] palindrome partitioning
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 540 |
+| harvest | done | 9 |
+| filter | done | 72 |
+| compare | done | 0 |
+| escalate | done | 23 |
+| merge | done | 13 |
+| obvious | done | 50 |
+| recall | done | 17 |
+| dupes | done | 0 |
+| links | failed | 9 |
+| precision | pending |  |
+| report | pending |  |
+
+## dynamic-programming-problem
+_Name a dynamic programming problem_
+
+Works on my machine:
+- [ ] Smith–Waterman
+- [ ] Viterbi algorithm
+- [ ] Needleman–Wunsch
+- [ ] egg dropping problem
+- [ ] other: 
+
+Bit Flip:
+- [ ] longest repeating subsequence
+- [ ] shortest common supersequence
+- [ ] integer partition
+- [ ] palindrome partitioning
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 540 |
+| harvest | done | 9 |
+| filter | done | 72 |
+| compare | done | 0 |
+| escalate | done | 23 |
+| merge | done | 13 |
+| obvious | done | 50 |
+| recall | done | 17 |
+| dupes | done | 0 |
+| links | failed | 564 |
+| precision | pending |  |
+| report | pending |  |
+
+## dynamic-programming-problem
+_Name a dynamic programming problem_
+
+Works on my machine:
+- [ ] Smith–Waterman
+- [ ] Viterbi algorithm
+- [ ] Needleman–Wunsch
+- [ ] egg dropping problem
+- [ ] other: 
+
+Bit Flip:
+- [ ] longest repeating subsequence
+- [ ] shortest common supersequence
+- [ ] integer partition
+- [ ] palindrome partitioning
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 540 |
+| harvest | done | 9 |
+| filter | done | 72 |
+| compare | done | 0 |
+| escalate | done | 23 |
+| merge | done | 13 |
+| obvious | done | 50 |
+| recall | done | 17 |
+| dupes | done | 0 |
+| links | failed | 556 |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+18/20 sampled answers are members (90%); 18/20 also have an acceptable tier. Not members: Hirschberg's algorithm (It is a linear-space technique (divide and conquer over a DP) for an existing answer, LCS or alignment. The scope's Out rule excludes techniques; this is not a separate problem kind.), regex matching (Generic name for a broad task, not a named DP problem kind. Its standard solution is automata (NFA simulation), not DP. The alias 'regex match' is only a phrasing of it.).
+
 ## Pipeline report
 
-Generated 2026-11-28 17:54 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage links failed: design/links/proposed/dynamic-programming-problem.json is missing or invalid after two tries (see logs/links.log)**
+Generated 2026-11-28 19:39 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/dynamic-programming-problem.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -98,6 +208,8 @@ Needs a human look:
 | obvious coverage | PASS | 27/27 obvious answers accepted |
 | head recall | PASS | 56/58 real probe answers playable (97%); 0 Inbox-only, 2 added to the Inbox; misses: Weighted edit distance, Multiple sequence alignment (design/recall/dynamic-programming-problem-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | PASS | 36/60 answers have a verified link (60%); prompt link yes |
+| precision | PASS | 18/20 sampled answers are members (90%), 18/20 with acceptable tier |
 | answer count | PASS | 60 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
@@ -152,6 +264,6 @@ Bit Flip:
 | obvious | done | 50 |
 | recall | done | 17 |
 | dupes | done | 0 |
-| links | failed | 9 |
-| precision | pending |  |
-| report | pending |  |
+| links | done | 75 |
+| precision | done | 33 |
+| report | running |  |

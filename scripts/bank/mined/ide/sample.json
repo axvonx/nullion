@@ -1,0 +1,113 @@
+[
+ {
+  "name": "DrJava",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CodeWarrior",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "WebStorm",
+  "aliases": [
+   "JetBrains WebStorm"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Symantec C++",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Processing",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Squeak",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Dolphin Smalltalk",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "QBasic",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RubyMine",
+  "aliases": [
+   "JetBrains RubyMine"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Forte for Java",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Oracle JDeveloper",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Turbo C",
+  "aliases": [
+   "Borland Turbo C"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "EiffelStudio",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "NetBeans",
+  "aliases": [
+   "Apache NetBeans"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Kylix",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Borland C++ Builder",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "JBuilder",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PyCharm",
+  "aliases": [
+   "PyCharm IDE",
+   "JetBrains PyCharm"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Ninja-IDE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lightspeed C",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

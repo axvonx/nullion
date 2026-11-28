@@ -1,0 +1,85 @@
+{
+  "design-principle": [
+    {
+      "name": "Principle of orthogonal design",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "Principle of orthogonal design (source: Wikipedia Category:Data management (article titles))",
+      "why": "named software design principle; orthogonality as a design rule, known mainly to design specialists"
+    },
+    {
+      "name": "PACELC",
+      "aliases": ["PACELC design principle"],
+      "judge": "race",
+      "evidence": "PACELC design principle (source: Wikipedia Category:Data management (article titles))",
+      "why": "named distributed-systems design principle for latency/consistency trade-offs; specialists know it"
+    },
+    {
+      "name": "Single source of truth",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "Single source of truth (source: Wikipedia Category:Data management (article titles))",
+      "why": "named data design principle, cited in data-modelling and systems work"
+    },
+    {
+      "name": "Privacy by design",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "Privacy by design (source: Wikipedia Category:Data management (article titles))",
+      "why": "named privacy engineering principle (Cavoukian, GDPR Article 25); systems people know it"
+    },
+    {
+      "name": "Separation of duties",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "Separation of duties (source: Wikipedia Category:Data management (article titles))",
+      "why": "named security design principle, standard in security texts and audits"
+    }
+  ],
+  "womm_candidates": [
+    {
+      "name": "Principle of orthogonal design",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "Principle of orthogonal design (source: Wikipedia Category:Data management (article titles))",
+      "why": "sounds like insider design lore that players reach for to look clever"
+    },
+    {
+      "name": "PACELC",
+      "aliases": ["PACELC design principle"],
+      "judge": "race",
+      "evidence": "PACELC design principle (source: Wikipedia Category:Data management (article titles))",
+      "why": "an obscure-sounding acronym that feels like expert knowledge to guess"
+    },
+    {
+      "name": "Single source of truth",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "Single source of truth (source: Wikipedia Category:Data management (article titles))",
+      "why": "weakest fit: a common phrase many players would think is clever; only three kept names available"
+    }
+  ],
+  "bitflip_candidates": [
+    {
+      "name": "PACELC",
+      "aliases": ["PACELC design principle"],
+      "judge": "heisenbug",
+      "evidence": "PACELC design principle (source: Wikipedia Category:Data management (article titles))",
+      "why": "a delightful deep cut: an extension of CAP that most engineers have never met"
+    },
+    {
+      "name": "Principle of orthogonal design",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Principle of orthogonal design (source: Wikipedia Category:Data management (article titles))",
+      "why": "a real design rule under a name almost nobody uses in practice"
+    },
+    {
+      "name": "Separation of duties",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Separation of duties (source: Wikipedia Category:Data management (article titles))",
+      "why": "a security principle that sounds like a generic phrase, so the name lands as a surprise"
+    }
+  ]
+}

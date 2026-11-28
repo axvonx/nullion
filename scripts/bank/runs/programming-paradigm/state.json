@@ -2,10 +2,10 @@
  "id": "programming-paradigm",
  "stages": {
   "plan": {
-   "status": "interrupted",
-   "started": "2026-11-28T17:53:47+00:00",
-   "seconds": 510,
-   "error": "143"
+   "status": "failed",
+   "started": "2026-11-28T18:56:14+00:00",
+   "seconds": 127,
+   "error": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=imperative+and+procedural+programming+paradigm&srnamespace=14&srlimit=6&format=json&formatversion=2"
   }
  },
  "gates": {},

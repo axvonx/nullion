@@ -1,37 +1,139 @@
 # Scoring report
 
-No scoring report was written for web-attack.
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: web, HTTP, browser, cookie.
+
+## web-attack
+
+39 candidates; 8 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| cross-site scripting | 0 | 43 | 52 | 0.80 | npe | counts | off-by-one | — |
+| SQL injection | 0 | 63 | 54 | 0.80 | npe | counts | off-by-one | — |
+| path traversal | 0 | 7 | 11 | 0.80 | npe | counts | off-by-one | — |
+| cross-site request forgery | 0 | 5 | 8 | 0.70 | off-by-one | judge | off-by-one | — |
+| command injection | 0 | 3 | 6 | 0.58 | npe | judge | npe | — |
+| clickjacking | 0 | 4 | 3 | 0.53 | off-by-one | judge | off-by-one | — |
+| web cache deception | 0 | 4 | 3 | 0.53 | race | judge | race | — |
+| HTTP request smuggling | 0 | 3 | 4 | 0.53 | race | judge | race | — |
+| XS-Leaks | 0 | 3 | 2 | 0.44 | race | judge | race | — |
+| DNS rebinding | 0 | 4 | 1 | 0.42 | race | judge | race | — |
+| open redirect | 0 | 2 | 2 | 0.39 | npe | judge | npe | — |
+| DOM-based XSS | 0 | 3 | 1 | 0.38 | race | judge | race | — |
+| XPath injection | 0 | 3 | 0 | 0.27 | leak | judge | leak | — |
+| mass assignment | 0 | 0 | 4 | 0.26 | leak | judge | leak | — |
+| CRLF injection | 0 | 1 | 1 | 0.24 | npe | judge | npe | — |
+| server-side template injection | 0 | 0 | 3 | 0.22 | leak | judge | leak | — |
+| credential stuffing | 0 | 0 | 3 | 0.22 | race | judge | race | — |
+| NoSQL injection | 0 | 2 | 0 | 0.21 | leak | judge | leak | — |
+| XML external entity injection | 0 | 0 | 2 | 0.18 | npe | judge | npe | — |
+| server-side request forgery | 0 | 0 | 2 | 0.18 | npe | judge | npe | — |
+| insecure direct object reference | 0 | 0 | 2 | 0.18 | npe | judge | npe | — |
+| local file inclusion | 0 | 1 | 0 | 0.13 | npe | judge | npe | — |
+| HTTP parameter pollution | 0 | 1 | 0 | 0.13 | race | judge | race | — |
+| XSS worm | 0 | 1 | 0 | 0.13 | race | judge | race | — |
+| insecure deserialization | 0 | 0 | 1 | 0.11 | npe | judge | npe | — |
+| prototype pollution | 0 | 0 | 1 | 0.11 | womm | pin | leak | — |
+| CSV injection | 0 | 0 | 1 | 0.11 | race | judge | race | — |
+| subdomain takeover | 0 | 0 | 1 | 0.11 | race | judge | race | — |
+| LDAP injection ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| XSLT injection ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GraphQL injection ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DOM clobbering | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
+| client-side path traversal ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tabnabbing | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
+| CSS injection ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ORM leak | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| server-side include injection ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| LaTeX injection ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Zip slip ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## web-attack
+_Name a web attack_
+
+Works on my machine:
+- [ ] XS-Leaks
+- [ ] web cache deception
+- [ ] tabnabbing
+- [ ] Tabnabbing
+- [ ] DOM clobbering
+- [ ] Prototype pollution
+- [ ] other: 
+
+Bit Flip:
+- [ ] XSS worm
+- [ ] Zip slip
+- [ ] ORM leak
+- [ ] XSLT injection
+- [ ] server-side include injection
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 902 |
+| harvest | done | 61 |
+| filter | done | 84 |
+| compare | done | 0 |
+| escalate | done | 34 |
+| merge | done | 12 |
+| obvious | done | 23 |
+| recall | failed | 79 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+18/20 sampled answers are members (90%); 15/20 also have an acceptable tier. Not members: Session puzzling (I could not confirm this is a named kind in OWASP, PortSwigger, CWE or a paper, and the strict rule says to reject when unsure. The batch file was not provided, so this needs a source check. Heisenbug would fit if it is real.), LaTeX injection (I could not confirm this is a named attack kind in OWASP, PortSwigger, CWE or a paper; it reads like a niche descriptive name, and the strict rule says to reject when unsure. Heisenbug would be a plausible tier if it is real.).
 
 ## Pipeline report
 
-Generated 2026-11-28 17:23 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage merge failed: web-attack: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest**
+Generated 2026-11-28 19:41 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/web-attack.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (ORM leak; DOM clobbering, tabnabbing, prototype pollution): the owner vets them
+- scripts/bank/obvious-draft/web-attack.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
 
 ### Gates
 
 | gate | result | detail |
 |---|---|---|
-| filter kept | PASS | pass A kept 9, pass B kept 7 of 70 harvested lines |
-| answer count | WARN | 0 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | WARN | 0 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+| filter kept | PASS | pass A kept 39, pass B kept 38 of 268 harvested lines |
+| obvious coverage | PASS | 12/12 obvious answers accepted; skipped: cross-site scripting (its names match 2 different answers) |
+| head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/web-attack-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 27/76 answers have a verified link (36%); prompt link yes |
+| precision | PASS | 18/20 sampled answers are members (90%), 15/20 with acceptable tier |
+| answer count | PASS | 76 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 0 | 0 |
-| Works on my machine | 0 | 0 |
-| Null pointer exception | 0 | 0 |
-| Memory leak | 0 | 0 |
-| Race condition | 0 | 0 |
-| Heisenbug | 0 | 0 |
-| Bit Flip | 0 | 0 |
+| Off-by-one | 2 | 2 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 18 | 18 |
+| Memory leak | 9 | 9 |
+| Race condition | 28 | 28 |
+| Heisenbug | 15 | 15 |
+| Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 7.
+Inbox (never accepted in play): 0.
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -42,20 +144,20 @@ Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose
 _Name a web attack_
 
 Works on my machine:
+- [ ] XS-Leaks
+- [ ] web cache deception
+- [ ] tabnabbing
+- [ ] Tabnabbing
 - [ ] DOM clobbering
-- [ ] Null byte injection
-- [ ] Frame injection
-- [ ] local file inclusion
-- [ ] LDAP injection
-- [ ] path traversal
+- [ ] Prototype pollution
 - [ ] other: 
 
 Bit Flip:
-- [ ] DOM clobbering
-- [ ] Frame injection
-- [ ] Null byte injection
-- [ ] command injection
-- [ ] LDAP injection
+- [ ] XSS worm
+- [ ] Zip slip
+- [ ] ORM leak
+- [ ] XSLT injection
+- [ ] server-side include injection
 - [ ] other: 
 
 ```
@@ -64,15 +166,15 @@ Bit Flip:
 
 | stage | status | seconds |
 |---|---|---|
-| plan | done | 645 |
-| harvest | done | 7 |
-| filter | done | 42 |
+| plan | done | 902 |
+| harvest | done | 61 |
+| filter | done | 84 |
 | compare | done | 0 |
-| escalate | done | 24 |
-| merge | failed | 0 |
-| obvious | pending |  |
-| recall | pending |  |
-| dupes | pending |  |
-| links | pending |  |
-| precision | pending |  |
-| report | pending |  |
+| escalate | done | 34 |
+| merge | done | 12 |
+| obvious | done | 23 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | done | 64 |
+| precision | done | 33 |
+| report | running |  |

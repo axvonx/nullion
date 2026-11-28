@@ -1,0 +1,42 @@
+{
+  "design-principle": [
+    {
+      "name": "Package principles",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Martin's named set of package cohesion and coupling principles (REP, CCP, CRP, ADP, SDP, SAP); a design source names the set"
+    },
+    {
+      "name": "Natural mapping (interface design)",
+      "aliases": [],
+      "judge": "race",
+      "why": "Norman's named UI design principle; known to HCI and UX specialists, so race rather than pass b's heisenbug. The parenthetical is a disambiguator, not a variant, so no alias"
+    },
+    {
+      "name": "Form follows function",
+      "aliases": [],
+      "judge": "npe",
+      "confidence": "low",
+      "why": "Named design dictum from architecture and industrial design; it is named, not an unnamed maxim, but it is not software-specific, so a person should decide membership"
+    },
+    {
+      "name": "Waterbed theory",
+      "aliases": [],
+      "judge": "race",
+      "why": "Named complexity-conservation law for software, the same idea as Tesler's law (scope spec lists Tesler's law as conservation of complexity). Tesler's law is not in the bank yet; if the owner wants it as the primary name, merge these two"
+    },
+    {
+      "name": "Twelve-Factor App methodology",
+      "aliases": ["Twelve-Factor App"],
+      "judge": "race",
+      "why": "Named set of app design principles from a project's own docs (Heroku); it is architecture guidance, not a process method, so the scope's process-method exclusion does not apply"
+    },
+    {
+      "name": "Data minimization",
+      "aliases": ["Data minimisation"],
+      "judge": "leak",
+      "confidence": "low",
+      "why": "Named principle in GDPR and privacy-by-design guidance; it is a legal and privacy principle more than a software design source, so a person should decide membership. Spelling variant kept as alias"
+    }
+  ]
+}

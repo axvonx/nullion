@@ -1,0 +1,80 @@
+{
+ "listings": [
+  {
+   "repo": "torvalds/linux",
+   "path": "drivers/net/ethernet",
+   "type": "dir"
+  }
+ ],
+ "wiki": [
+  "Category:Defunct computer hardware companies",
+  "Category:Home computer hardware companies"
+ ],
+ "heads": [
+  "Computer Corporation",
+  "Computer Company",
+  "Computer Systems",
+  "Microsystems",
+  "Microdevices",
+  "Semiconductor",
+  "Data Systems"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/illumos-gate",
+  "src/win32",
+  "src/windows-driver-docs"
+ ],
+ "covers": {
+  "Home and personal computers": [
+   "Category:Home computer hardware companies",
+   "Category:Defunct computer hardware companies",
+   "kernel"
+  ],
+  "Mainframes and minicomputers": [
+   "Category:Defunct computer hardware companies",
+   "src/illumos-gate",
+   "src/linux"
+  ],
+  "Workstations": [
+   "Category:Defunct computer hardware companies",
+   "src/xnu",
+   "src/illumos-gate"
+  ],
+  "Supercomputers and parallel machines": [
+   "Category:Defunct computer hardware companies",
+   "src/linux"
+  ],
+  "PC makers and clone builders": [
+   "Category:Home computer hardware companies",
+   "Category:Defunct computer hardware companies",
+   "kernel"
+  ],
+  "Processors and chips": [
+   "Category:Defunct computer hardware companies",
+   "torvalds/linux/drivers/net/ethernet",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "Graphics and game hardware": [
+   "Category:Defunct computer hardware companies",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "Storage and peripherals": [
+   "Category:Defunct computer hardware companies",
+   "torvalds/linux/drivers/net/ethernet",
+   "src/freebsd",
+   "src/windows-driver-docs"
+  ]
+ },
+ "context": [
+  "computer",
+  "processor",
+  "disk drive",
+  "graphics"
+ ]
+}

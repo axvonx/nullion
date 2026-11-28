@@ -1,0 +1,10 @@
+--- haiku call, 68s, exit 0, prompt 9762 chars, stdout 11313 chars
+":"Vint Cerf","why":"TCP/IP, named in examples"},{"name":"Whitfield Diffie","aliases":["Diffie"],"judge":"leak","evidence":"Whitfield Diffie","why":"Diffie-Hellman key exchange"},{"name":"William Kahan","aliases":["Kahan"],"judge":"race","evidence":"William Kahan","why":"IEEE 754 floating point"},{"name":"Yann LeCun","aliases":["LeCun"],"judge":"npe","evidence":"Yann LeCun","why":"convolutional neural networks"},{"name":"Yoshua Bengio","aliases":["Bengio"],"judge":"leak","evidence":"Yoshua Bengio","why":"deep learning"}], "womm_candidates": [{"name":"Fernando Corbató","aliases":["Fernando J. Corbató"],"judge":"heisenbug","evidence":"Fernando J. Corbató","why":"Multics, the clever-looking pick"},{"name":"Kenneth Iverson","aliases":["Kenneth E. Iverson"],"judge":"heisenbug","evidence":"Kenneth E. Iverson","why":"APL, the clever-looking pick"},{"name":"Charles Bachman","aliases":["Bachman"],"judge":"heisenbug","evidence":"Charles Bachman","why":"network model, feels obscure"}], "bitflip_candidates": [{"name":"Charles P. Thacker","aliases":["Chuck Thacker"],"judge":"heisenbug","evidence":"Charles P. Thacker","why":"Alto hardware, a delightful deep cut"},{"name":"Joseph Sifakis","aliases":["Sifakis"],"judge":"heisenbug","evidence":"Joseph Sifakis","why":"model checking, a delightful deep cut"},{"name":"Richard Stearns","aliases":["Richard E. Stearns","Stearns"],"judge":"heisenbug","evidence":"Richard E. Stearns","why":"complexity classes, a delightful deep cut"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 69s, exit 0, prompt 7274 chars, stdout 177 chars
+[14:13:27] 81
+
+I could not run the `json.load` validation: the Bash tool is disabled in this session. I checked both files by hand for structure, but they have not been parsed.
+
+

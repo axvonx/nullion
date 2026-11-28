@@ -1,0 +1,475 @@
+[
+ {
+  "name": "make",
+  "aliases": [
+   "GNU make",
+   "gmake"
+  ],
+  "sub_kind": "make family",
+  "depth": "common"
+ },
+ {
+  "name": "CMake",
+  "aliases": [
+   "cmake"
+  ],
+  "sub_kind": "generators",
+  "depth": "common"
+ },
+ {
+  "name": "Maven",
+  "aliases": [
+   "Apache Maven",
+   "mvn"
+  ],
+  "sub_kind": "JVM and .NET",
+  "depth": "common"
+ },
+ {
+  "name": "Gradle",
+  "aliases": [
+   "Gradle build"
+  ],
+  "sub_kind": "JVM and .NET",
+  "depth": "common"
+ },
+ {
+  "name": "Ant",
+  "aliases": [
+   "Apache Ant"
+  ],
+  "sub_kind": "JVM and .NET",
+  "depth": "common"
+ },
+ {
+  "name": "Ninja",
+  "aliases": [
+   "ninja-build"
+  ],
+  "sub_kind": "graph and low-level builders",
+  "depth": "common"
+ },
+ {
+  "name": "Bazel",
+  "aliases": [
+   "Google Bazel"
+  ],
+  "sub_kind": "hermetic and monorepo builders",
+  "depth": "common"
+ },
+ {
+  "name": "webpack",
+  "aliases": [
+   "webpack.js"
+  ],
+  "sub_kind": "task runners and bundlers",
+  "depth": "common"
+ },
+ {
+  "name": "Gulp",
+  "aliases": [
+   "gulp.js"
+  ],
+  "sub_kind": "task runners and bundlers",
+  "depth": "common"
+ },
+ {
+  "name": "Grunt",
+  "aliases": [
+   "grunt.js"
+  ],
+  "sub_kind": "task runners and bundlers",
+  "depth": "common"
+ },
+ {
+  "name": "Rake",
+  "aliases": [
+   "Ruby Rake"
+  ],
+  "sub_kind": "task runners and bundlers",
+  "depth": "common"
+ },
+ {
+  "name": "Meson",
+  "aliases": [
+   "meson build"
+  ],
+  "sub_kind": "generators",
+  "depth": "common"
+ },
+ {
+  "name": "Cargo",
+  "aliases": [
+   "Rust Cargo",
+   "cargo build"
+  ],
+  "sub_kind": "language-native",
+  "depth": "common"
+ },
+ {
+  "name": "MSBuild",
+  "aliases": [
+   "Microsoft Build Engine"
+  ],
+  "sub_kind": "JVM and .NET",
+  "depth": "common"
+ },
+ {
+  "name": "Vite",
+  "aliases": [
+   "vitejs"
+  ],
+  "sub_kind": "task runners and bundlers",
+  "depth": "common"
+ },
+ {
+  "name": "Autoconf",
+  "aliases": [
+   "GNU Autoconf"
+  ],
+  "sub_kind": "generators",
+  "depth": "mid"
+ },
+ {
+  "name": "Automake",
+  "aliases": [
+   "GNU Automake"
+  ],
+  "sub_kind": "generators",
+  "depth": "mid"
+ },
+ {
+  "name": "SCons",
+  "aliases": [
+   "Software Construction Tool"
+  ],
+  "sub_kind": "hermetic and monorepo builders",
+  "depth": "mid"
+ },
+ {
+  "name": "Premake",
+  "aliases": [
+   "premake5"
+  ],
+  "sub_kind": "generators",
+  "depth": "mid"
+ },
+ {
+  "name": "qmake",
+  "aliases": [
+   "Qt qmake"
+  ],
+  "sub_kind": "generators",
+  "depth": "mid"
+ },
+ {
+  "name": "xcodebuild",
+  "aliases": [
+   "xcode build"
+  ],
+  "sub_kind": "Apple and X11 legacy",
+  "depth": "mid"
+ },
+ {
+  "name": "sbt",
+  "aliases": [
+   "Scala Build Tool"
+  ],
+  "sub_kind": "JVM and .NET",
+  "depth": "mid"
+ },
+ {
+  "name": "Leiningen",
+  "aliases": [
+   "lein"
+  ],
+  "sub_kind": "JVM and .NET",
+  "depth": "mid"
+ },
+ {
+  "name": "Stack",
+  "aliases": [
+   "haskell stack"
+  ],
+  "sub_kind": "language-native",
+  "depth": "mid"
+ },
+ {
+  "name": "Dune",
+  "aliases": [
+   "jbuilder",
+   "dune build"
+  ],
+  "sub_kind": "language-native",
+  "depth": "mid"
+ },
+ {
+  "name": "Mix",
+  "aliases": [
+   "Elixir Mix"
+  ],
+  "sub_kind": "language-native",
+  "depth": "mid"
+ },
+ {
+  "name": "rebar3",
+  "aliases": [
+   "rebar"
+  ],
+  "sub_kind": "language-native",
+  "depth": "mid"
+ },
+ {
+  "name": "NAnt",
+  "aliases": [],
+  "sub_kind": "JVM and .NET",
+  "depth": "mid"
+ },
+ {
+  "name": "Rollup",
+  "aliases": [
+   "rollup.js"
+  ],
+  "sub_kind": "task runners and bundlers",
+  "depth": "mid"
+ },
+ {
+  "name": "esbuild",
+  "aliases": [
+   "es build"
+  ],
+  "sub_kind": "task runners and bundlers",
+  "depth": "mid"
+ },
+ {
+  "name": "Parcel",
+  "aliases": [
+   "parcel.js"
+  ],
+  "sub_kind": "task runners and bundlers",
+  "depth": "mid"
+ },
+ {
+  "name": "Turborepo",
+  "aliases": [
+   "turbo"
+  ],
+  "sub_kind": "task runners and bundlers",
+  "depth": "mid"
+ },
+ {
+  "name": "Nx",
+  "aliases": [],
+  "sub_kind": "task runners and bundlers",
+  "depth": "mid"
+ },
+ {
+  "name": "Buck",
+  "aliases": [
+   "buck build"
+  ],
+  "sub_kind": "hermetic and monorepo builders",
+  "depth": "mid"
+ },
+ {
+  "name": "BSD make",
+  "aliases": [
+   "bmake",
+   "pmake"
+  ],
+  "sub_kind": "make family",
+  "depth": "mid"
+ },
+ {
+  "name": "Libtool",
+  "aliases": [
+   "GNU Libtool"
+  ],
+  "sub_kind": "generators",
+  "depth": "deep"
+ },
+ {
+  "name": "GYP",
+  "aliases": [
+   "Generate Your Projects"
+  ],
+  "sub_kind": "generators",
+  "depth": "deep"
+ },
+ {
+  "name": "GN",
+  "aliases": [
+   "Generate Ninja"
+  ],
+  "sub_kind": "generators",
+  "depth": "deep"
+ },
+ {
+  "name": "Qbs",
+  "aliases": [
+   "Qt Build Suite"
+  ],
+  "sub_kind": "generators",
+  "depth": "deep"
+ },
+ {
+  "name": "xmake",
+  "aliases": [],
+  "sub_kind": "generators",
+  "depth": "deep"
+ },
+ {
+  "name": "Tup",
+  "aliases": [],
+  "sub_kind": "graph and low-level builders",
+  "depth": "deep"
+ },
+ {
+  "name": "redo",
+  "aliases": [
+   "apenwarr redo"
+  ],
+  "sub_kind": "graph and low-level builders",
+  "depth": "deep"
+ },
+ {
+  "name": "Jam",
+  "aliases": [
+   "Perforce Jam",
+   "FT Jam"
+  ],
+  "sub_kind": "graph and low-level builders",
+  "depth": "deep"
+ },
+ {
+  "name": "Boost Build",
+  "aliases": [
+   "b2",
+   "Boost.Build"
+  ],
+  "sub_kind": "graph and low-level builders",
+  "depth": "deep"
+ },
+ {
+  "name": "Samurai",
+  "aliases": [],
+  "sub_kind": "graph and low-level builders",
+  "depth": "deep"
+ },
+ {
+  "name": "Waf",
+  "aliases": [],
+  "sub_kind": "hermetic and monorepo builders",
+  "depth": "deep"
+ },
+ {
+  "name": "Pants",
+  "aliases": [
+   "Pants build"
+  ],
+  "sub_kind": "hermetic and monorepo builders",
+  "depth": "deep"
+ },
+ {
+  "name": "Buck2",
+  "aliases": [
+   "buck2 build"
+  ],
+  "sub_kind": "hermetic and monorepo builders",
+  "depth": "deep"
+ },
+ {
+  "name": "Please",
+  "aliases": [
+   "Please build"
+  ],
+  "sub_kind": "hermetic and monorepo builders",
+  "depth": "deep"
+ },
+ {
+  "name": "Buildr",
+  "aliases": [],
+  "sub_kind": "JVM and .NET",
+  "depth": "deep"
+ },
+ {
+  "name": "Mill",
+  "aliases": [
+   "Mill build tool"
+  ],
+  "sub_kind": "JVM and .NET",
+  "depth": "deep"
+ },
+ {
+  "name": "Boot",
+  "aliases": [
+   "Clojure Boot"
+  ],
+  "sub_kind": "JVM and .NET",
+  "depth": "deep"
+ },
+ {
+  "name": "Cabal",
+  "aliases": [
+   "Haskell Cabal"
+  ],
+  "sub_kind": "language-native",
+  "depth": "deep"
+ },
+ {
+  "name": "Shake",
+  "aliases": [
+   "Haskell Shake"
+  ],
+  "sub_kind": "language-native",
+  "depth": "deep"
+ },
+ {
+  "name": "Cons",
+  "aliases": [
+   "Perl Cons"
+  ],
+  "sub_kind": "Apple and X11 legacy",
+  "depth": "deep"
+ },
+ {
+  "name": "imake",
+  "aliases": [
+   "X imake"
+  ],
+  "sub_kind": "Apple and X11 legacy",
+  "depth": "deep"
+ },
+ {
+  "name": "mk",
+  "aliases": [
+   "Plan 9 mk"
+  ],
+  "sub_kind": "make family",
+  "depth": "deep"
+ },
+ {
+  "name": "omake",
+  "aliases": [
+   "OMake"
+  ],
+  "sub_kind": "make family",
+  "depth": "deep"
+ },
+ {
+  "name": "nmake",
+  "aliases": [
+   "Microsoft nmake"
+  ],
+  "sub_kind": "make family",
+  "depth": "deep"
+ },
+ {
+  "name": "dmake",
+  "aliases": [
+   "Dmake"
+  ],
+  "sub_kind": "make family",
+  "depth": "deep"
+ }
+]

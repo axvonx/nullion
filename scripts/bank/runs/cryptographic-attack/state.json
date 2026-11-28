@@ -3,23 +3,163 @@
  "stages": {
   "plan": {
    "status": "done",
-   "started": "2026-11-28T17:23:48+00:00",
-   "seconds": 494,
-   "finished": "2026-11-28T17:32:02+00:00"
+   "started": "2026-11-28T19:08:20+00:00",
+   "seconds": 761,
+   "finished": "2026-11-28T19:21:01+00:00"
   },
   "harvest": {
-   "status": "failed",
-   "started": "2026-11-28T17:32:02+00:00",
-   "seconds": 490,
-   "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py cryptographic-attack` exited 1: e \"/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py\", line 1383, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        context=self._context)\n                        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py\", line 1338, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [Errno 54] Connection reset by peer>"
+   "status": "done",
+   "started": "2026-11-28T19:21:01+00:00",
+   "seconds": 1031,
+   "finished": "2026-11-28T19:38:12+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T19:38:12+00:00",
+   "seconds": 91,
+   "finished": "2026-11-28T19:39:43+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T19:39:43+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T19:39:43+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T19:39:43+00:00",
+   "seconds": 50,
+   "finished": "2026-11-28T19:40:33+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T19:40:33+00:00",
+   "seconds": 10,
+   "finished": "2026-11-28T19:40:43+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T19:40:43+00:00",
+   "seconds": 25,
+   "finished": "2026-11-28T19:41:08+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T19:42:16+00:00",
+   "seconds": 8,
+   "finished": "2026-11-28T19:42:25+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T19:42:25+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T19:42:25+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T19:42:25+00:00",
+   "seconds": 36,
+   "finished": "2026-11-28T19:43:01+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T19:43:01+00:00",
+   "seconds": 48,
+   "finished": "2026-11-28T19:43:49+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T19:43:49+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T19:43:49+00:00"
   }
  },
- "gates": {},
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 67, pass B kept 75 of 1668 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "24/24 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "59/60 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: Sandwich attack (design/recall/cryptographic-attack-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "62/102 answers have a verified link (61%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "18/20 sampled answers are members (90%), 18/20 with acceptable tier"
+  }
+ },
  "warnings": [
   {
    "stage": "plan",
    "text": "scripts/bank/plans/cryptographic-attack.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Bar mitzvah attack; Kasiski examination, rubber-hose cryptanalysis, black-bag cryptanalysis): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/cryptographic-attack.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
   }
  ],
- "plan_origin": "llm-drafted"
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 3,
+  "lines": 1668,
+  "summary": "cryptographic-attack: 1663 mined lines from 4 sources -> 3 batches in scripts/bank/mined/cryptographic-attack"
+ },
+ "filter": [
+  "batch-00.a: 0 kept",
+  "batch-00.b: 1 kept",
+  "batch-01.a: 57 kept",
+  "batch-01.b: 58 kept",
+  "batch-02.a: 10 kept",
+  "batch-02.b: 16 kept"
+ ],
+ "compare": "cryptographic-attack: 63 agreed, 14 disputed (18%) across 3 batches",
+ "escalate": "14 disputes -> 12 kept (2 low-confidence -> Inbox), 2 dropped",
+ "pins": {
+  "bitflip": "Bar mitzvah attack",
+  "womm": [
+   "Kasiski examination",
+   "rubber-hose cryptanalysis",
+   "black-bag cryptanalysis"
+  ]
+ },
+ "merge": "72 tiered answers, 3 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "cryptographic-attack: 33 aliases, 3 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 59,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 1,
+  "not_members": 0,
+  "report": "design/recall/cryptographic-attack-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "62/102 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 3}",
+  "4 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/cryptographic-attack.md"
 }

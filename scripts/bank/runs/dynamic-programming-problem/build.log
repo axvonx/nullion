@@ -41,3 +41,53 @@ dynamic-programming-problem: 29 promoted
 [dynamic-programming-problem] links: running...
 
 PIPELINE FAILED: design/links/proposed/dynamic-programming-problem.json is missing or invalid after two tries (see logs/links.log)
+
+== pipeline dynamic-programming-problem: scripts/bank/pipeline.py dynamic-programming-problem
+[dynamic-programming-problem] plan: done (skipped)
+[dynamic-programming-problem] harvest: done (skipped)
+[dynamic-programming-problem] filter: done (skipped)
+[dynamic-programming-problem] compare: done (skipped)
+[dynamic-programming-problem] escalate: done (skipped)
+[dynamic-programming-problem] merge: done (skipped)
+[dynamic-programming-problem] obvious: done (skipped)
+[dynamic-programming-problem] recall: done (skipped)
+[dynamic-programming-problem] dupes: done (skipped)
+[dynamic-programming-problem] links: running...
+
+PIPELINE FAILED: links: gemini failed after 3 attempts: gemini exited 1: [12:48:48] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND) (see logs/links.log)
+!! dynamic-programming-problem: links failed (links: gemini failed after 3 attempts: gemini exited 1: [12:48:48] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND) (see logs/link); rerunning once as is
+
+== pipeline dynamic-programming-problem (retry): scripts/bank/pipeline.py dynamic-programming-problem
+[dynamic-programming-problem] plan: done (skipped)
+[dynamic-programming-problem] harvest: done (skipped)
+[dynamic-programming-problem] filter: done (skipped)
+[dynamic-programming-problem] compare: done (skipped)
+[dynamic-programming-problem] escalate: done (skipped)
+[dynamic-programming-problem] merge: done (skipped)
+[dynamic-programming-problem] obvious: done (skipped)
+[dynamic-programming-problem] recall: done (skipped)
+[dynamic-programming-problem] dupes: done (skipped)
+[dynamic-programming-problem] links: running...
+
+PIPELINE FAILED: links: gemini failed after 3 attempts: gemini exited 1: [12:58:04] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND) (see logs/links.log)
+
+== pipeline dynamic-programming-problem: scripts/bank/pipeline.py dynamic-programming-problem
+[dynamic-programming-problem] plan: done (skipped)
+[dynamic-programming-problem] harvest: done (skipped)
+[dynamic-programming-problem] filter: done (skipped)
+[dynamic-programming-problem] compare: done (skipped)
+[dynamic-programming-problem] escalate: done (skipped)
+[dynamic-programming-problem] merge: done (skipped)
+[dynamic-programming-problem] obvious: done (skipped)
+[dynamic-programming-problem] recall: done (skipped)
+[dynamic-programming-problem] dupes: done (skipped)
+[dynamic-programming-problem] links: running...
+[dynamic-programming-problem] links: done in 75s
+[dynamic-programming-problem] precision: running...
+[dynamic-programming-problem] precision: done in 33s
+[dynamic-programming-problem] report: running...
+[dynamic-programming-problem] report: done in 0s
+[dynamic-programming-problem] COMPLETE (still status: draft). Report: bank/reports/dynamic-programming-problem.md
+[dynamic-programming-problem] NEEDS A LOOK: scripts/bank/plans/dynamic-programming-problem.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[dynamic-programming-problem] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (longest repeating subsequence; Smith–Waterman, Viterbi algorithm, Needleman–Wunsch): the owner vets them
+[dynamic-programming-problem] NEEDS A LOOK: scripts/bank/obvious-draft/dynamic-programming-problem.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

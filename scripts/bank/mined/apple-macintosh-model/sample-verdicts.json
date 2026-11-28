@@ -1,0 +1,102 @@
+{
+ "Macintosh IIsi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 1990 Apple model; obscure enough for race condition."
+ },
+ "iMac G3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 1998 Apple model; widely known to systems people, so memory leak fits."
+ },
+ "Mac Studio": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real current Apple desktop; everyone names it, so off-by-one fits."
+ },
+ "Macintosh Classic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 1990 compact Mac; many people know it, so null pointer exception fits."
+ },
+ "Workgroup Server 95": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 1995 Apple server model; deep-cut heisenbug fits."
+ },
+ "Macintosh IIfx": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 1990 Apple model; the lowercase alias is a case variant of the same name."
+ },
+ "PowerBook 170": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 1993 Apple portable; specialist knowledge, so heisenbug fits."
+ },
+ "PowerBook 2400c": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 1997 Apple portable; niche, so heisenbug fits."
+ },
+ "Power Macintosh 8600": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 1996 high-end Power Mac; systems people know it, so memory leak fits."
+ },
+ "Mac Pro (Late 2013)": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple's support docs name this Mac Pro revision, so it counts. It is a generation of the Mac Pro line and would be a configuration-level duplicate of Mac Pro if the owner reads it that way."
+ },
+ "Power Mac G3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Apple model; 'Power Macintosh G3' is Apple's own spelling variant. Memory leak fits."
+ },
+ "MacBook Pro": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real current Apple laptop line used as a model name; off-by-one fits."
+ },
+ "Power Mac G4 Cube": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 2000 Apple model; many people know it, so null pointer exception fits."
+ },
+ "Performa 6400": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Apple model name (a specific 6400, not the Performa series); memory leak fits."
+ },
+ "PowerBook Duo 230": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 1992 Apple portable; niche, so heisenbug fits."
+ },
+ "Macintosh 128K": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 1984 Apple model; the best-known Mac, so off-by-one fits. 'mac128' is an abbreviation alias."
+ },
+ "Quadra 605": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 1993 Apple model (Macintosh Quadra 605); deep cut, so heisenbug fits."
+ },
+ "PowerBook G4 Titanium": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 2001 Apple laptop; systems people know it, so memory leak fits."
+ },
+ "Power Mac G5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Apple model. The scope example labels it leak, but many people know it, so null pointer exception is also plausible."
+ },
+ "Macintosh IIci": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 1989 Apple model; specialists know it, so race condition fits."
+ }
+}

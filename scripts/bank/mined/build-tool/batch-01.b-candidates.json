@@ -1,0 +1,277 @@
+{
+ "build-tool": [
+  {
+   "name": "make",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "dev-build/make",
+   "why": "the make program"
+  },
+  {
+   "name": "CMake",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "cmake",
+   "why": "famous generator"
+  },
+  {
+   "name": "Meson",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dev-build/meson",
+   "why": "generator for Ninja"
+  },
+  {
+   "name": "Ninja",
+   "aliases": [
+    "ninja-build"
+   ],
+   "judge": "npe",
+   "evidence": "ninja-build",
+   "why": "low-level graph builder"
+  },
+  {
+   "name": "SCons",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dev-build/scons",
+   "why": "Python build system"
+  },
+  {
+   "name": "Bazel",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "bazelisk",
+   "why": "hermetic monorepo builder"
+  },
+  {
+   "name": "Premake",
+   "aliases": [
+    "premake5"
+   ],
+   "judge": "race",
+   "evidence": "premake",
+   "why": "Lua-based generator"
+  },
+  {
+   "name": "GN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-build/gn",
+   "why": "Chromium build generator"
+  },
+  {
+   "name": "GYP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-build/gyp",
+   "why": "Chromium-era generator"
+  },
+  {
+   "name": "Autoconf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-build/autoconf",
+   "why": "autotools configure generator"
+  },
+  {
+   "name": "Automake",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-build/automake",
+   "why": "autotools Makefile generator"
+  },
+  {
+   "name": "Libtool",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-build/libtool",
+   "why": "autotools library helper"
+  },
+  {
+   "name": "Qbs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "qbs",
+   "why": "Qt Build Suite"
+  },
+  {
+   "name": "xmake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-build/xmake",
+   "why": "cross-platform Lua build tool"
+  },
+  {
+   "name": "Mage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-build/mage",
+   "why": "Go-based build tool"
+  },
+  {
+   "name": "icmake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-build/icmake",
+   "why": "small make-like builder"
+  },
+  {
+   "name": "Samurai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "samurai",
+   "why": "Ninja-compatible builder"
+  },
+  {
+   "name": "muon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-build/muon",
+   "why": "Meson-compatible build tool"
+  },
+  {
+   "name": "BSD make",
+   "aliases": [
+    "bmake"
+   ],
+   "judge": "leak",
+   "evidence": "dev-build/bmake",
+   "why": "BSD make implementation"
+  },
+  {
+   "name": "pmake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-build/pmake",
+   "why": "parallel make implementation"
+  },
+  {
+   "name": "pdpmake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-build/pdpmake",
+   "why": "portable POSIX make"
+  },
+  {
+   "name": "remake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-build/remake",
+   "why": "GNU make with debugger"
+  },
+  {
+   "name": "mk-configure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mk-configure",
+   "why": "make-based build system"
+  },
+  {
+   "name": "Boost.Build",
+   "aliases": [
+    "b2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dev-build/b2",
+   "why": "Boost build system"
+  },
+  {
+   "name": "BuildStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-build/buildstream",
+   "why": "integration build orchestrator"
+  },
+  {
+   "name": "fobis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-build/fobis",
+   "why": "Fortran build tool"
+  },
+  {
+   "name": "Kbuild",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-build/kbuild",
+   "why": "Linux kernel build system"
+  },
+  {
+   "name": "cargo-make",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cargo-make",
+   "why": "Rust task runner"
+  },
+  {
+   "name": "Rolldown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rolldown",
+   "why": "Rust JavaScript bundler"
+  },
+  {
+   "name": "redo",
+   "aliases": [
+    "goredo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "goredo",
+   "why": "djb-style build system"
+  },
+  {
+   "name": "node-gyp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "node-gyp",
+   "why": "native addon build driver"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Samurai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "samurai",
+   "why": "Ninja-compatible builder"
+  },
+  {
+   "name": "muon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-build/muon",
+   "why": "Meson-compatible build tool"
+  },
+  {
+   "name": "Mage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-build/mage",
+   "why": "Go-based build tool"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "icmake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-build/icmake",
+   "why": "small make-like builder"
+  },
+  {
+   "name": "pdpmake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-build/pdpmake",
+   "why": "portable POSIX make"
+  },
+  {
+   "name": "fobis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-build/fobis",
+   "why": "Fortran build tool"
+  }
+ ]
+}

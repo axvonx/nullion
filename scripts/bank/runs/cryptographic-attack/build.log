@@ -13,3 +13,112 @@ PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/n
   File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1338, in do_open
     raise URLError(err)
 urllib.error.URLError: <urlopen error [Errno 54] Connection reset by peer>
+
+== pipeline cryptographic-attack: scripts/bank/pipeline.py cryptographic-attack
+[cryptographic-attack] plan: done (skipped)
+[cryptographic-attack] harvest: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py cryptographic-attack` exited 1: ~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 111, in members
+    top = one(category, "page|subcat")
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 106, in one
+    r = api({"action": "query", "list": "categorymembers", "cmtitle": cat, "cmtype": kinds, "cmlimit": "500", **cont})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category%3ACryptography&cmtype=page%7Csubcat&cmlimit=500&format=json&formatversion=2
+!! cryptographic-attack: harvest failed (`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py cryptographic-attack` exited 1: ~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ax); rerunning once as is
+
+== pipeline cryptographic-attack (retry): scripts/bank/pipeline.py cryptographic-attack
+[cryptographic-attack] plan: done (skipped)
+[cryptographic-attack] harvest: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py cryptographic-attack` exited 1: ~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 111, in members
+    top = one(category, "page|subcat")
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 106, in one
+    r = api({"action": "query", "list": "categorymembers", "cmtitle": cat, "cmtype": kinds, "cmlimit": "500", **cont})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category%3ACryptography&cmtype=page%7Csubcat&cmlimit=500&format=json&formatversion=2
+!! cryptographic-attack: its plan's sources failed at harvest (`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py cryptographic-attack` exited 1: ~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ax); redrafting the plan once
+
+== pipeline cryptographic-attack (new plan): scripts/bank/pipeline.py cryptographic-attack --from plan --force
+[cryptographic-attack] plan: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1228, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1221, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1098, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1073, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1069, in <lambda>
+    fn = {"plan": lambda: stage_plan(run), "harvest": lambda: stage_harvest(run, force), "filter": lambda: stage_filter(run),
+                          ~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 458, in stage_plan
+    {wiki_suggestions(run.cid, b['prompt'])}
+     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 369, in wiki_suggestions
+    r = recall_mod.api({"action": "query", "list": "search", "srsearch": q, "srnamespace": "14", "srlimit": "6"})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Search+and+precomputation+cryptographic+attack&srnamespace=14&srlimit=6&format=json&formatversion=2
+
+== pipeline cryptographic-attack: scripts/bank/pipeline.py cryptographic-attack
+[cryptographic-attack] plan: running...
+[cryptographic-attack] plan: done in 761s
+[cryptographic-attack] harvest: running...
+[cryptographic-attack] harvest: done in 1031s
+[cryptographic-attack] filter: running...
+  cryptographic-attack: batch-00.b: 1 kept
+  cryptographic-attack: batch-00.a: 0 kept
+  cryptographic-attack: batch-02.b: 16 kept
+  cryptographic-attack: batch-01.b: 58 kept
+  cryptographic-attack: batch-02.a: 10 kept
+  cryptographic-attack: batch-01.a: 57 kept
+[cryptographic-attack] filter: done in 91s
+[cryptographic-attack] compare: running...
+[cryptographic-attack] compare: done in 0s
+[cryptographic-attack] escalate: running...
+[cryptographic-attack] escalate: done in 50s
+[cryptographic-attack] merge: running...
+[cryptographic-attack] merge: done in 10s
+[cryptographic-attack] obvious: running...
+[cryptographic-attack] obvious: done in 25s
+[cryptographic-attack] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 34/59 real probe answers playable (58%); 1 Inbox-only, 24 added to the Inbox; misses: Bleichenbacher's attack, Rowhammer, BEAST, Sweet32, Chosen-prefix collision attack, Pollard's rho, Index calculus, Logjam, Flush+Reload, Prime+Probe, Invalid curve attack, Hellman time-memory tradeoff ... (design/recall/cryptographic-attack-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! cryptographic-attack: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox cryptographic-attack: scripts/bank/promote-inbox.py cryptographic-attack
+cryptographic-attack: 27 promoted
+27 Inbox lines promoted
+
+== pipeline cryptographic-attack (from recall): scripts/bank/pipeline.py cryptographic-attack --from recall
+[cryptographic-attack] plan: done (skipped)
+[cryptographic-attack] harvest: done (skipped)
+[cryptographic-attack] filter: done (skipped)
+[cryptographic-attack] compare: done (skipped)
+[cryptographic-attack] escalate: done (skipped)
+[cryptographic-attack] merge: done (skipped)
+[cryptographic-attack] obvious: done (skipped)
+[cryptographic-attack] recall: running...
+[cryptographic-attack] recall: done in 8s
+[cryptographic-attack] dupes: running...
+[cryptographic-attack] dupes: done in 0s
+[cryptographic-attack] links: running...
+[cryptographic-attack] links: done in 36s
+[cryptographic-attack] precision: running...
+[cryptographic-attack] precision: done in 48s
+[cryptographic-attack] report: running...
+[cryptographic-attack] report: done in 0s
+[cryptographic-attack] COMPLETE (still status: draft). Report: bank/reports/cryptographic-attack.md
+[cryptographic-attack] NEEDS A LOOK: scripts/bank/plans/cryptographic-attack.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[cryptographic-attack] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Bar mitzvah attack; Kasiski examination, rubber-hose cryptanalysis, black-bag cryptanalysis): the owner vets them
+[cryptographic-attack] NEEDS A LOOK: scripts/bank/obvious-draft/cryptographic-attack.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

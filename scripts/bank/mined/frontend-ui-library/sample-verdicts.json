@@ -1,0 +1,102 @@
+{
+ "Angular Formly": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Angular form-building library for UI; niche, so Heisenbug fits."
+ },
+ "Foundation": {
+  "member": true,
+  "tier_ok": false,
+  "why": "ZURB's CSS/UI framework is widely known among web developers, so Memory leak is too deep; Null pointer exception fits better."
+ },
+ "Stimulus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Hotwire JavaScript UI library; specialist knowledge fits Race condition."
+ },
+ "Angular Material": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Angular component library from Google, widely known; Null pointer exception fits."
+ },
+ "Shoelace": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named web components library; niche, so Heisenbug fits."
+ },
+ "htmx": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named browser-side library for HTML-driven UI; Race condition fits."
+ },
+ "SolidJS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named UI framework; Race condition fits. The alias 'Solid' is a common English word and should be dropped."
+ },
+ "AG Grid": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named JavaScript grid/widget library for UI; Race condition fits."
+ },
+ "Prototype.js": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named historical browser DOM/UI library; Heisenbug fits for a legacy kit."
+ },
+ "Svelte": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named UI component framework; Null pointer exception fits given wide familiarity. Alias 'Svelte.js' is a plain binding of the name, kept as an alias."
+ },
+ "Blazor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named browser UI framework from Microsoft (WebAssembly/SignalR); known mainly to .NET developers, so Memory leak is plausible."
+ },
+ "Marko": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named UI view framework from eBay; niche, so Heisenbug fits."
+ },
+ "MooTools": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named historical JavaScript framework; Memory leak fits the older-kit tier."
+ },
+ "Pinia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Vue state-management library used for UI; Race condition fits specialists."
+ },
+ "Backgrid": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Backbone grid library for UI; niche, so Heisenbug fits."
+ },
+ "Zepto": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named jQuery-compatible DOM library for browser UI; Race condition fits."
+ },
+ "AngularStrap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Bootstrap directives library for Angular; niche, so Heisenbug fits."
+ },
+ "Mithril": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named JavaScript view library, but the scope examples place it at Race condition, not Heisenbug."
+ },
+ "Backbone.LayoutManager": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Backbone plugin library for UI layouts; very niche, so Heisenbug fits."
+ },
+ "Kendo UI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named commercial widget library for web UI; Race condition fits per scope examples."
+ }
+}

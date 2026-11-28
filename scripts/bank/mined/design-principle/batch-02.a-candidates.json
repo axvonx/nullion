@@ -1,0 +1,49 @@
+{
+  "design-principle": [
+    {
+      "name": "Principle of least privilege",
+      "aliases": ["least privilege"],
+      "judge": "leak",
+      "evidence": "Principle of least privilege (batch line 962)",
+      "why": "Saltzer and Schroeder security principle, named in the scope's Security sub-kind"
+    },
+    {
+      "name": "Defence in depth",
+      "aliases": ["Defense in depth"],
+      "judge": "npe",
+      "evidence": "Defense in depth (computing) (batch line 364)",
+      "why": "Named security principle (Saltzer and Schroeder), in the scope's Security sub-kind"
+    },
+    {
+      "name": "Separation of duties",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "Separation of duties (batch line 1112)",
+      "why": "Named internal-control and security design principle with its own entry in security literature"
+    },
+    {
+      "name": "Privacy by design",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "Privacy by design (batch line 965)",
+      "why": "Named design principle (Cavoukian), in any field of software design"
+    },
+    {
+      "name": "Data minimization",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "Data minimization (batch line 345)",
+      "why": "Named data-protection principle (GDPR Article 5), a design rule for data shapes"
+    }
+  ],
+  "womm_candidates": [
+    "Separation of duties",
+    "Data minimization",
+    "Principle of least privilege"
+  ],
+  "bitflip_candidates": [
+    "Privacy by design",
+    "Defence in depth",
+    "Separation of duties"
+  ]
+}

@@ -1,0 +1,193 @@
+[
+ {
+  "name": "brute force",
+  "aliases": [
+   "brute-force attack",
+   "brute force attack",
+   "exhaustive key search"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "dictionary attack",
+  "aliases": [
+   "wordlist attack",
+   "password dictionary attack"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "rainbow table",
+  "aliases": [
+   "rainbow tables",
+   "rainbow table attack"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "birthday attack",
+  "aliases": [
+   "birthday paradox attack",
+   "birthday paradox"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "frequency analysis",
+  "aliases": [
+   "letter frequency analysis",
+   "frequency attack"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "collision attack",
+  "aliases": [
+   "hash collision attack",
+   "collision attacks"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "side-channel attack",
+  "aliases": [
+   "side channel attack",
+   "side-channel analysis"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "timing attack",
+  "aliases": [
+   "timing side-channel attack",
+   "timing side channel attack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "padding oracle attack",
+  "aliases": [
+   "padding oracle",
+   "padding oracle attacks"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "length extension attack",
+  "aliases": [
+   "hash length extension attack",
+   "length extension"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "meet-in-the-middle attack",
+  "aliases": [
+   "meet in the middle attack",
+   "meet-in-the-middle"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "differential cryptanalysis",
+  "aliases": [
+   "differential attack",
+   "differential cryptanalysis attack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "linear cryptanalysis",
+  "aliases": [
+   "linear attack",
+   "linear cryptanalysis attack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "known-plaintext attack",
+  "aliases": [
+   "known plaintext attack",
+   "known plaintext"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "chosen-plaintext attack",
+  "aliases": [
+   "chosen plaintext attack",
+   "chosen plaintext"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "chosen-ciphertext attack",
+  "aliases": [
+   "chosen ciphertext attack",
+   "chosen ciphertext"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BREACH",
+  "aliases": [
+   "BREACH attack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "cold boot attack",
+  "aliases": [
+   "cold boot",
+   "cold-boot attack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "power analysis",
+  "aliases": [
+   "differential power analysis",
+   "simple power analysis",
+   "DPA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ciphertext-only attack",
+  "aliases": [
+   "ciphertext only attack",
+   "ciphertext-only"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "downgrade attack",
+  "aliases": [
+   "protocol downgrade attack",
+   "protocol downgrade"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "fault attack",
+  "aliases": [
+   "fault injection attack",
+   "fault injection"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "evil maid attack",
+  "aliases": [
+   "evil maid"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "POODLE",
+  "aliases": [
+   "POODLE attack"
+  ],
+  "tier": "npe"
+ }
+]

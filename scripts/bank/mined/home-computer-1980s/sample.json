@@ -1,0 +1,136 @@
+[
+ {
+  "name": "Sony HB-F1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Osborne 1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MSX",
+  "aliases": [
+   "MSX2",
+   "MSX computer"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Sharp MZ-2000",
+  "aliases": [
+   "mz2000"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Commodore Plus/4",
+  "aliases": [
+   "plus4"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "KIM-1",
+  "aliases": [
+   "Commodore KIM-1"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tandy 1000",
+  "aliases": [
+   "Tandy 1000 EX",
+   "Tandy 1000 HX"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "TRS-80 Color Computer",
+  "aliases": [
+   "CoCo",
+   "Color Computer",
+   "TRS-80 CoCo",
+   "Tandy CoCo"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Altair 8800",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Sharp X1",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Amstrad CPC",
+  "aliases": [
+   "CPC 464",
+   "CPC 6128",
+   "Amstrad CPC464"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Acorn Atom",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Amiga",
+  "aliases": [
+   "Commodore Amiga"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Commodore PET",
+  "aliases": [
+   "CBM PET",
+   "PET 2001"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Acorn Electron",
+  "aliases": [
+   "Electron"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TRS-80 Model III",
+  "aliases": [
+   "TRS-80 Model 3",
+   "Model III",
+   "TRS-80 III"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Philips VG-8020",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Yamaha CX5M",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NEC PC-6001",
+  "aliases": [
+   "pc6001"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BBC Master",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

@@ -3,11 +3,12 @@
   {
    "name": "cross-site scripting",
    "aliases": [
-    "XSS"
+    "XSS",
+    "XSS injection"
    ],
    "judge": "off-by-one",
-   "evidence": "Wikipedia Category:Injection exploits: Cross-site scripting",
-   "why": "core web injection class"
+   "evidence": "Wikipedia Injection exploits: Cross-site scripting; XSS Injection",
+   "why": "named class, universally known"
   },
   {
    "name": "SQL injection",
@@ -15,57 +16,306 @@
     "SQLi"
    ],
    "judge": "off-by-one",
-   "evidence": "Wikipedia Category:Injection exploits: SQL injection",
-   "why": "core injection class in scope"
+   "evidence": "SQL Injection (PayloadsAllTheThings, Wikipedia)",
+   "why": "named class, universally known"
+  },
+  {
+   "name": "cross-site request forgery",
+   "aliases": [
+    "CSRF"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Cross-Site Request Forgery (PayloadsAllTheThings, CheatSheetSeries)",
+   "why": "named class, widely known"
+  },
+  {
+   "name": "clickjacking",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Clickjacking (PayloadsAllTheThings, CheatSheetSeries)",
+   "why": "named class, widely known"
   },
   {
    "name": "path traversal",
-   "aliases": [],
+   "aliases": [
+    "directory traversal"
+   ],
    "judge": "off-by-one",
-   "evidence": "src/cpython: 2 path traversal",
-   "why": "named traversal class in scope"
+   "evidence": "Directory Traversal; Path_Traversal_Prevention_Cheat_Sheet",
+   "why": "named class, widely known"
+  },
+  {
+   "name": "client-side path traversal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Client Side Path Traversal (PayloadsAllTheThings)",
+   "why": "named variant, specialist knowledge"
   },
   {
    "name": "command injection",
    "aliases": [
-    "shell injection"
+    "shell injection",
+    "OS command injection"
    ],
    "judge": "npe",
-   "evidence": "src/cpython: 3 shell injection",
-   "why": "OS command injection, shell form"
+   "evidence": "Command Injection; shell injection (src/cpython)",
+   "why": "named class, many know it"
   },
   {
-   "name": "local file inclusion",
+   "name": "open redirect",
    "aliases": [
-    "file inclusion vulnerability"
+    "unvalidated redirect"
+   ],
+   "judge": "npe",
+   "evidence": "Open Redirect; Unvalidated_Redirects_and_Forwards",
+   "why": "named class, many know it"
+  },
+  {
+   "name": "XML external entity injection",
+   "aliases": [
+    "XXE",
+    "XXE injection"
+   ],
+   "judge": "npe",
+   "evidence": "XXE Injection; XML_External_Entity_Prevention",
+   "why": "named class, many know it"
+  },
+  {
+   "name": "CRLF injection",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CRLF Injection (PayloadsAllTheThings)",
+   "why": "named HTTP splitting class"
+  },
+  {
+   "name": "DNS rebinding",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DNS Rebinding (PayloadsAllTheThings, CheatSheetSeries)",
+   "why": "named attack, specialists know it"
+  },
+  {
+   "name": "HTTP request smuggling",
+   "aliases": [
+    "request smuggling"
+   ],
+   "judge": "race",
+   "evidence": "Request Smuggling (PayloadsAllTheThings); Inbox entry",
+   "why": "named HTTP attack, specialists"
+  },
+  {
+   "name": "HTTP parameter pollution",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HTTP Parameter Pollution (PayloadsAllTheThings)",
+   "why": "named HTTP attack, specialists"
+  },
+  {
+   "name": "insecure deserialization",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Insecure Deserialization; Deserialization_Cheat_Sheet",
+   "why": "named OWASP class, systems people"
+  },
+  {
+   "name": "prototype pollution",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Prototype Pollution (PayloadsAllTheThings, CheatSheetSeries)",
+   "why": "named class, domain people know it"
+  },
+  {
+   "name": "server-side template injection",
+   "aliases": [
+    "SSTI"
    ],
    "judge": "leak",
-   "evidence": "Wikipedia Category:Injection exploits: File inclusion vulnerability",
-   "why": "named inclusion sub-kind in scope"
+   "evidence": "Server Side Template Injection (PayloadsAllTheThings)",
+   "why": "named injection class, domain people"
+  },
+  {
+   "name": "server-side request forgery",
+   "aliases": [
+    "SSRF"
+   ],
+   "judge": "npe",
+   "evidence": "Server Side Request Forgery (PayloadsAllTheThings, CheatSheetSeries)",
+   "why": "named class, many know it"
   },
   {
    "name": "LDAP injection",
    "aliases": [],
    "judge": "leak",
-   "evidence": "Wikipedia Category:Injection exploits: LDAP injection",
-   "why": "named injection sub-kind in scope"
+   "evidence": "LDAP Injection; LDAP_Injection_Prevention_Cheat_Sheet",
+   "why": "named injection class, domain people"
+  },
+  {
+   "name": "NoSQL injection",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NoSQL Injection (PayloadsAllTheThings, CheatSheetSeries)",
+   "why": "named injection class, domain people"
+  },
+  {
+   "name": "XPath injection",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "XPATH Injection; XPath_Injection_Prevention_Cheat_Sheet",
+   "why": "named injection class, domain people"
+  },
+  {
+   "name": "web cache deception",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Web Cache Deception (PayloadsAllTheThings)",
+   "why": "named cache attack, specialists"
+  },
+  {
+   "name": "XS-Leaks",
+   "aliases": [
+    "XS-Leak"
+   ],
+   "judge": "race",
+   "evidence": "XS-Leak (PayloadsAllTheThings); Inbox XS-Leaks",
+   "why": "named browser side channel, specialists"
+  },
+  {
+   "name": "tabnabbing",
+   "aliases": [
+    "reverse tabnabbing"
+   ],
+   "judge": "race",
+   "evidence": "Tabnabbing (PayloadsAllTheThings)",
+   "why": "named browser attack, specialists"
   },
   {
    "name": "DOM clobbering",
    "aliases": [],
+   "judge": "race",
+   "evidence": "DOM Clobbering (PayloadsAllTheThings); Wikipedia DOM clobbering",
+   "why": "named browser attack, specialists"
+  },
+  {
+   "name": "DOM-based XSS",
+   "aliases": [
+    "DOM XSS",
+    "DOM-based cross-site scripting"
+   ],
+   "judge": "race",
+   "evidence": "DOM_based_XSS_Prevention_Cheat_Sheet",
+   "why": "named XSS variant, specialists"
+  },
+  {
+   "name": "insecure direct object reference",
+   "aliases": [
+    "IDOR",
+    "insecure direct object references"
+   ],
+   "judge": "leak",
+   "evidence": "Insecure Direct Object References (PayloadsAllTheThings)",
+   "why": "named OWASP class, domain people"
+  },
+  {
+   "name": "credential stuffing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Credential_Stuffing_Prevention_Cheat_Sheet",
+   "why": "named login attack, specialists"
+  },
+  {
+   "name": "mass assignment",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mass Assignment (PayloadsAllTheThings, CheatSheetSeries)",
+   "why": "named OWASP class, domain people"
+  },
+  {
+   "name": "ORM leak",
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Wikipedia Category:Injection exploits: DOM clobbering",
-   "why": "named browser-side HTML attack class"
+   "evidence": "ORM Leak (PayloadsAllTheThings)",
+   "why": "named web-app leak class, deep internals"
+  },
+  {
+   "name": "server-side include injection",
+   "aliases": [
+    "SSI injection"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Server Side Include Injection (PayloadsAllTheThings)",
+   "why": "named legacy injection, deep internals"
+  },
+  {
+   "name": "XSLT injection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XSLT Injection (PayloadsAllTheThings)",
+   "why": "named injection class, deep internals"
+  },
+  {
+   "name": "CSS injection",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CSS Injection (PayloadsAllTheThings)",
+   "why": "named injection class, specialists"
+  },
+  {
+   "name": "CSV injection",
+   "aliases": [
+    "formula injection"
+   ],
+   "judge": "race",
+   "evidence": "CSV Injection (PayloadsAllTheThings)",
+   "why": "named spreadsheet injection, specialists"
+  },
+  {
+   "name": "GraphQL injection",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GraphQL Injection (PayloadsAllTheThings)",
+   "why": "named API injection, specialists"
+  },
+  {
+   "name": "local file inclusion",
+   "aliases": [
+    "file inclusion"
+   ],
+   "judge": "npe",
+   "evidence": "File Inclusion; File inclusion vulnerability (Wikipedia)",
+   "why": "named class, many know it"
+  },
+  {
+   "name": "subdomain takeover",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Subdomain_Takeover_Prevention_Cheat_Sheet",
+   "why": "named web attack, specialists"
+  },
+  {
+   "name": "dangling markup injection",
+   "aliases": [
+    "dangling markup"
+   ],
+   "judge": "leak",
+   "evidence": "Inbox entry; Dangling markup (PayloadsAllTheThings)",
+   "why": "named browser exfiltration class"
+  },
+  {
+   "name": "Slowloris",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inbox entry: Slowloris",
+   "why": "named HTTP slow-request attack, specialists"
   }
  ],
  "womm_candidates": [
-  "local file inclusion",
-  "LDAP injection",
-  "path traversal"
+  "Tabnabbing",
+  "DOM clobbering",
+  "Prototype pollution"
  ],
  "bitflip_candidates": [
-  "DOM clobbering",
-  "command injection",
-  "LDAP injection"
+  "ORM leak",
+  "XSLT injection",
+  "server-side include injection"
  ]
 }

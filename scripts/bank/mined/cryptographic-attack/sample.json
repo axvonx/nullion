@@ -1,0 +1,119 @@
+[
+ {
+  "name": "POODLE",
+  "aliases": [
+   "POODLE attack"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "chosen-plaintext attack",
+  "aliases": [
+   "chosen plaintext"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "frequency analysis",
+  "aliases": [
+   "letter frequency analysis",
+   "frequency attack"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Pollard's kangaroo",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ciphertext-only attack",
+  "aliases": [
+   "ciphertext-only"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DROWN attack",
+  "aliases": [
+   "DROWN"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "biclique attack",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Common modulus attack",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "acoustic cryptanalysis",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Terrapin attack",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "partitioning cryptanalysis",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "related-key attack",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "integral cryptanalysis",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TAA attack",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hellman time-memory tradeoff",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "man-in-the-middle",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Rowhammer",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "rainbow table",
+  "aliases": [
+   "rainbow tables",
+   "rainbow table attack"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "linear cryptanalysis",
+  "aliases": [
+   "linear attack",
+   "linear cryptanalysis attack"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Boneh-Durfee attack",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

@@ -1,0 +1,16 @@
+{
+  "design-principle": [
+    {"name": "SOLID", "aliases": ["Single-responsibility principle", "Open–closed principle", "Interface segregation principle"], "judge": "off-by-one", "evidence": "SOLID", "why": "the best-known OO design principles; the batch's own SOLID line, with its named parts (lines 879, 1145, 1397) as aliases"},
+    {"name": "KISS", "aliases": ["KISS principle"], "judge": "off-by-one", "evidence": "KISS principle", "why": "the simplicity principle, named in the batch as KISS principle"},
+    {"name": "Convention over configuration", "aliases": [], "judge": "npe", "evidence": "Convention over configuration", "why": "named design principle from Ruby on Rails; many working programmers know it"},
+    {"name": "Conway's law", "aliases": [], "judge": "race", "evidence": "Conway's law", "why": "organisational design law that engineers cite by name"},
+    {"name": "Acyclic dependencies principle", "aliases": [], "judge": "race", "evidence": "Acyclic dependencies principle", "why": "Martin's package-design principle, known to specialists in modular design"},
+    {"name": "Package principles", "aliases": [], "judge": "heisenbug", "evidence": "Package principles", "why": "the named set of Martin's package-cohesion and coupling principles"},
+    {"name": "Rule of least power", "aliases": [], "judge": "race", "evidence": "Rule of least power", "why": "W3C TAG web design principle, known to web-standards specialists"},
+    {"name": "Separation of content and presentation", "aliases": [], "judge": "leak", "evidence": "Separation of content and presentation", "why": "named web design principle that systems and web people cite"},
+    {"name": "Progressive enhancement", "aliases": [], "judge": "npe", "evidence": "Progressive enhancement", "why": "named web design principle widely taught to web developers"},
+    {"name": "Privacy by design", "aliases": [], "judge": "leak", "evidence": "Privacy by design", "why": "Cavoukian's named design principle for privacy, cited in engineering and policy"}
+  ],
+  "womm_candidates": ["Conway's law", "Progressive enhancement", "Convention over configuration"],
+  "bitflip_candidates": ["Acyclic dependencies principle", "Package principles", "Rule of least power"]
+}

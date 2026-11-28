@@ -16,3 +16,13 @@
 I couldn't run the `python3 -I -c "import json..."` check because this session has no shell tool. I read both files back and they are well-formed JSON by eye. The aliases file is `{}`, since the bank has no tiered answers yet.
 
 
+--- haiku call, 43s, exit 0, prompt 14667 chars, stdout 7926 chars
+ct"}, {"name": "Sentry", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "error tracking platform"}, {"name": "Performance Co-Pilot", "aliases": ["pcp"], "judge": "race", "evidence": "pcp (Repology both sources)", "why": "system performance monitoring framework"}, {"name": "Scrutiny", "aliases": [], "judge": "race", "evidence": "scrutiny (Repology altsisyphus)", "why": "disk SMART monitoring dashboard"}, {"name": "GKrellM", "aliases": [], "judge": "race", "evidence": "gkrellm (Repology; Wikipedia)", "why": "desktop system monitor, named project"}], "womm_candidates": [{"name": "Riemann", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "clever-looking event stream pick"}, {"name": "Monit", "aliases": [], "judge": "leak", "evidence": "monit (Repology both sources)", "why": "pick that feels obscure but is known"}, {"name": "Glances", "aliases": [], "judge": "race", "evidence": "glances (Repology altsisyphus)", "why": "popular-looking terminal monitor pick"}], "bitflip_candidates": [{"name": "Big Sister", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "delightful historical deep cut"}, {"name": "Monitorix", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "obscure lightweight host monitor"}, {"name": "Octopussy", "aliases": [], "judge": "heisenbug", "evidence": "Octopussy (software) (Wikipedia System monitors)", "why": "rare named monitoring tool"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 63s, exit 0, prompt 7138 chars, stdout 224 chars
+[14:15:33] 50
+
+I did not run the JSON validation step because this session has no shell tool. Both files were written by hand, so please run `python3 -I -c "import json;json.load(open(...))"` on each before relying on them.
+
+

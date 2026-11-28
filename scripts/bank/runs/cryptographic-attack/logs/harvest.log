@@ -81,3 +81,43 @@ Traceback (most recent call last):
     raise URLError(err)
 urllib.error.URLError: <urlopen error [Errno 54] Connection reset by peer>
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py cryptographic-attack  [128s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/harvest.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 138, in main
+    names = wiki_members(cat)
+  File "/Users/axvon/nullion/scripts/harvest.py", line 73, in wiki_members
+    return recall.members(category)[0]
+           ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 111, in members
+    top = one(category, "page|subcat")
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 106, in one
+    r = api({"action": "query", "list": "categorymembers", "cmtitle": cat, "cmtype": kinds, "cmlimit": "500", **cont})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category%3ACryptography&cmtype=page%7Csubcat&cmlimit=500&format=json&formatversion=2
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py cryptographic-attack  [128s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/harvest.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 138, in main
+    names = wiki_members(cat)
+  File "/Users/axvon/nullion/scripts/harvest.py", line 73, in wiki_members
+    return recall.members(category)[0]
+           ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 111, in members
+    top = one(category, "page|subcat")
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 106, in one
+    r = api({"action": "query", "list": "categorymembers", "cmtitle": cat, "cmtype": kinds, "cmlimit": "500", **cont})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category%3ACryptography&cmtype=page%7Csubcat&cmlimit=500&format=json&formatversion=2
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py cryptographic-attack  [1031s, exit 0]
+cryptographic-attack: 1663 mined lines from 4 sources -> 3 batches in scripts/bank/mined/cryptographic-attack
+next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
+

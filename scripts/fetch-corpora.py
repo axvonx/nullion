@@ -479,7 +479,22 @@ def repology_github(dump: pathlib.Path, d: pathlib.Path) -> None:
     print(f"  got  {out.relative_to(CORPORA)} ({n:,} projects)")
 
 
-SOURCES = {"debian": fetch_debian, "homebrew": fetch_homebrew, "stackexchange": fetch_stackexchange,
+WIKI_TABLES = ["category", "redirect", "linktarget", "page", "categorylinks"]  # smallest first
+
+
+def fetch_wikipedia() -> None:
+    """English Wikipedia's category graph as SQL dumps from dumps.wikimedia.org (separate from the API, which throttles
+    this machine to ~1 request per 10 s): page (titles), categorylinks (page -> category, via cl_target_id),
+    linktarget (those ids -> titles), category (member counts), redirect. ~6.7 GB, kept as downloaded; indexed into
+    SQLite by scripts/wiki-index.py. CC BY-SA. Two downloads at a time (the dumps site's per-IP limit)."""
+    from concurrent.futures import ThreadPoolExecutor
+    d = CORPORA / "wikipedia"
+    base = "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-{}.sql.gz"
+    with ThreadPoolExecutor(2) as ex:
+        list(ex.map(lambda t: download(base.format(t), d / f"enwiki-latest-{t}.sql.gz"), WIKI_TABLES))
+
+
+SOURCES = {"wikipedia": fetch_wikipedia, "debian": fetch_debian, "homebrew": fetch_homebrew, "stackexchange": fetch_stackexchange,
            "repology": fetch_repology, "wikidata": fetch_wikidata, "kernel-src": fetch_kernel_src,
            "freebsd-daemons": fetch_freebsd_daemons, "macos": fetch_macos}
 

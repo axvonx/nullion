@@ -1,0 +1,102 @@
+{
+ "Prometheus": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Metrics system in scope In list. Scope example puts it at off-by-one; Null pointer exception is too deep for a project nearly every ops person names first."
+ },
+ "GKrellM": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Desktop panel that watches only the local machine, close to the top/htop Out ruling. Membership is unsure; batch line not checked. Race condition is plausible for a niche tool."
+ },
+ "SmokePing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Network latency monitor (scope sub-kind). Memory leak matches the scope example and suits systems people."
+ },
+ "Nagios": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Check and alerting system named in scope. Off-by-one matches the scope example and is the most common answer."
+ },
+ "Xymon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Host and service monitor, the Hobbit/Big Brother lineage that experts still name. Memory leak suits domain people."
+ },
+ "Naemon": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named Nagios-core fork that ops people use, so a real named system. Heisenbug is for deep internals only; Race condition fits better."
+ },
+ "Icinga": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Check and alerting system named in scope. Null pointer exception matches the scope example."
+ },
+ "Ganglia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Metrics system in scope In list. Memory leak matches the scope example and suits HPC and systems people."
+ },
+ "HP OpenView": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical network and systems management product that experts still name (In list). Race condition suits specialists."
+ },
+ "Cabot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Service health and alerting system used with Graphite. Heisenbug suits a niche tool."
+ },
+ "Hawkular": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Red Hat metrics, alerting and APM platform, a named monitoring system. Heisenbug suits a deep-cut answer."
+ },
+ "Zabbix": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Check and alerting system named in scope. Off-by-one matches the scope example."
+ },
+ "Big Sister": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical host and service watcher named in scope In list. Heisenbug matches the scope example."
+ },
+ "Pingdom": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Commercial uptime monitoring product named in scope In list. Null pointer exception suits developers who know it."
+ },
+ "LibreNMS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Network monitor in scope. Race condition matches the scope example."
+ },
+ "Jaeger": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tracing and observability platform in scope. Race condition is plausible for specialists."
+ },
+ "Scrutiny": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Disk S.M.A.R.T. health dashboard with alerts, so a host watcher. Memory leak is too common for a niche homelab tool; Heisenbug fits better."
+ },
+ "Graylog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Log analysis system in scope. Memory leak suits ops and systems people."
+ },
+ "Graphite": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Metrics storage and graphing system in scope (the project, not Whisper). Null pointer exception matches the scope example."
+ },
+ "CloudWatch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Commercial cloud monitoring service named in scope In list. Null pointer exception suits cloud developers."
+ }
+}

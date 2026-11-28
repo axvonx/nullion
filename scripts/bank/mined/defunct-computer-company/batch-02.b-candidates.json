@@ -1,0 +1,511 @@
+{
+ "defunct-computer-company": [
+  {
+   "name": "Commodore",
+   "aliases": [
+    "Commodore International"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Commodore International (home computer hardware list)",
+   "why": "famous home computer maker, defunct"
+  },
+  {
+   "name": "Sun Microsystems",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "sun microsystems (kernel source, 2 hits)",
+   "why": "famous workstation maker, absorbed by Oracle"
+  },
+  {
+   "name": "Wang Laboratories",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wang Laboratories (defunct hardware list)",
+   "why": "minicomputer and word-processor maker, defunct"
+  },
+  {
+   "name": "Zenith Data Systems",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zenith Data Systems (defunct hardware list)",
+   "why": "PC maker absorbed into Groupe Bull"
+  },
+  {
+   "name": "National Semiconductor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "national semiconductor (kernel source, 24 hits)",
+   "why": "chip maker absorbed by Texas Instruments"
+  },
+  {
+   "name": "Freescale Semiconductor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "freescale semiconductor (kernel source, 10 hits)",
+   "why": "chip maker merged into NXP"
+  },
+  {
+   "name": "Virident Systems",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Virident Systems (defunct hardware list)",
+   "why": "flash storage maker acquired by WD"
+  },
+  {
+   "name": "Whiptail Technologies",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Whiptail Technologies (defunct hardware list)",
+   "why": "flash storage array maker, acquired"
+  },
+  {
+   "name": "Acorn Computers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Acorn Computers (home computer hardware list)",
+   "why": "BBC Micro and Archimedes maker, dissolved"
+  },
+  {
+   "name": "Amiga Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Amiga Corporation (home computer hardware list)",
+   "why": "Amiga maker, absorbed by Commodore"
+  },
+  {
+   "name": "Escom AG",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Escom AG (home computer hardware list)",
+   "why": "German PC maker, bankrupt 1998"
+  },
+  {
+   "name": "Dallas Semiconductor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dallas semiconductor (kernel source, 8 hits)",
+   "why": "chip maker acquired by Maxim"
+  },
+  {
+   "name": "Philips Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "philips semiconductor (kernel source, 4 hits)",
+   "why": "chip arm spun off as NXP"
+  },
+  {
+   "name": "Standard Microsystems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "standard microsystems (kernel source, 4 hits)",
+   "why": "chip maker acquired by Microchip"
+  },
+  {
+   "name": "Cypress Semiconductor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cypress semiconductor (kernel source, 2 hits)",
+   "why": "chip maker absorbed into Infineon"
+  },
+  {
+   "name": "Oxford Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "oxford semiconductor (kernel source, 2 hits)",
+   "why": "chip maker absorbed by PLX"
+  },
+  {
+   "name": "PowerVenture Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "powerventure semiconductor (kernel source, 3 hits)",
+   "why": "obscure chip maker, defunct"
+  },
+  {
+   "name": "Vitesse Semiconductor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vitesse Semiconductor (defunct hardware list)",
+   "why": "chip maker acquired by Microsemi"
+  },
+  {
+   "name": "Vivante Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vivante Corporation (defunct hardware list)",
+   "why": "GPU IP firm acquired by VeriSilicon"
+  },
+  {
+   "name": "Volterra Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Volterra Semiconductor (defunct hardware list)",
+   "why": "power chip maker acquired by Maxim"
+  },
+  {
+   "name": "Virage Logic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Virage Logic (defunct hardware list)",
+   "why": "chip IP and memory compiler firm, acquired"
+  },
+  {
+   "name": "VoodooPC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VoodooPC (defunct hardware list)",
+   "why": "boutique PC builder acquired by HP"
+  },
+  {
+   "name": "Votrax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Votrax (defunct hardware list)",
+   "why": "speech synthesis chip maker, defunct"
+  },
+  {
+   "name": "Visual Technology",
+   "aliases": [
+    "Visual Technology, Inc."
+   ],
+   "judge": "heisenbug",
+   "evidence": "Visual Technology, Inc. (defunct hardware list)",
+   "why": "terminal maker, defunct"
+  },
+  {
+   "name": "Wangco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wangco (defunct hardware list)",
+   "why": "disk drive maker, defunct"
+  },
+  {
+   "name": "Weitek",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Weitek (defunct hardware list)",
+   "why": "math coprocessor maker, defunct"
+  },
+  {
+   "name": "Wellfleet Communications",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wellfleet Communications (defunct hardware list)",
+   "why": "router maker merged into Bay Networks"
+  },
+  {
+   "name": "Whitechapel Computer Works",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Whitechapel Computer Works (defunct hardware list)",
+   "why": "small 1980s computer maker, defunct"
+  },
+  {
+   "name": "WiQuest Communications",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WiQuest Communications (defunct hardware list)",
+   "why": "UWB chip maker, defunct"
+  },
+  {
+   "name": "Wicat Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wicat Systems (defunct hardware list)",
+   "why": "educational computer maker, defunct"
+  },
+  {
+   "name": "Wilocity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wilocity (defunct hardware list)",
+   "why": "wireless chip maker acquired by Qualcomm"
+  },
+  {
+   "name": "Wizcom Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wizcom Technologies (defunct hardware list)",
+   "why": "handheld scanner maker, defunct"
+  },
+  {
+   "name": "Willow Peripherals",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Willow Peripherals (defunct hardware list)",
+   "why": "peripheral maker, defunct"
+  },
+  {
+   "name": "Xebec Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xebec Corporation (defunct hardware list)",
+   "why": "disk controller maker, defunct"
+  },
+  {
+   "name": "Xedex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xedex (defunct hardware list)",
+   "why": "obscure hardware maker, defunct"
+  },
+  {
+   "name": "Xetec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xetec (home computer hardware list)",
+   "why": "Amiga and Apple accessory maker, defunct"
+  },
+  {
+   "name": "Xircom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xircom (defunct hardware list)",
+   "why": "PC card maker acquired by Intel"
+  },
+  {
+   "name": "Xsigo Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xsigo Systems (defunct hardware list)",
+   "why": "I/O virtualization hardware, acquired by Oracle"
+  },
+  {
+   "name": "Xybernaut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xybernaut (defunct hardware list)",
+   "why": "wearable computer maker, bankrupt"
+  },
+  {
+   "name": "Xylogics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xylogics (defunct hardware list)",
+   "why": "terminal server maker, acquired"
+  },
+  {
+   "name": "Xyplex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xyplex (defunct hardware list)",
+   "why": "terminal server maker, acquired"
+  },
+  {
+   "name": "Z Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Z Corporation (defunct hardware list)",
+   "why": "3D printer maker, acquired by 3D Systems"
+  },
+  {
+   "name": "Zebra Imaging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zebra Imaging (defunct hardware list)",
+   "why": "holographic display maker, defunct"
+  },
+  {
+   "name": "Zeda Computers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zeda Computers (defunct hardware list)",
+   "why": "obscure computer maker, defunct"
+  },
+  {
+   "name": "Zeos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zeos (defunct hardware list)",
+   "why": "PC clone maker acquired by Micron"
+  },
+  {
+   "name": "Zonbu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zonbu (defunct hardware list)",
+   "why": "thin client PC maker, defunct"
+  },
+  {
+   "name": "ZyMOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZyMOS (defunct hardware list)",
+   "why": "chip maker, defunct"
+  },
+  {
+   "name": "Zoran Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zoran Corporation (defunct hardware list)",
+   "why": "chip maker acquired by CSR"
+  },
+  {
+   "name": "APF Electronics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "APF Electronics (home computer hardware list)",
+   "why": "APF Imagination Machine maker, defunct"
+  },
+  {
+   "name": "Creative Micro Designs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Creative Micro Designs (home computer hardware list)",
+   "why": "Apple II card maker, defunct"
+  },
+  {
+   "name": "Currah",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Currah (home computer hardware list)",
+   "why": "obscure peripheral maker, defunct"
+  },
+  {
+   "name": "Dragon Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dragon Data (home computer hardware list)",
+   "why": "Dragon 32 and 64 maker, defunct"
+  },
+  {
+   "name": "Element 14",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Element 14 Ltd. (home computer hardware list)",
+   "why": "UK chip firm acquired by Broadcom"
+  },
+  {
+   "name": "Individual Computers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Individual Computers (home computer hardware list)",
+   "why": "Commodore-era clone maker, defunct"
+  },
+  {
+   "name": "Jupiter Cantab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jupiter Cantab (home computer hardware list)",
+   "why": "Jupiter Ace maker, defunct"
+  },
+  {
+   "name": "Kempston Micro Electronics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kempston Micro Electronics (home computer list)",
+   "why": "Spectrum peripheral maker, defunct"
+  },
+  {
+   "name": "Kombinat Mikroelektronik Erfurt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kombinat Mikroelektronik Erfurt (home computer list)",
+   "why": "East German chip combine, defunct"
+  },
+  {
+   "name": "Memotech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Memotech (home computer hardware list)",
+   "why": "MTX computer maker, defunct"
+  },
+  {
+   "name": "Miles Gordon Technology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Miles Gordon Technology (home computer list)",
+   "why": "UK peripheral maker, defunct"
+  },
+  {
+   "name": "MITS",
+   "aliases": [
+    "Micro Instrumentation and Telemetry Systems"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Micro Instrumentation and Telemetry Systems (home computer list)",
+   "why": "Altair 8800 maker, defunct"
+  },
+  {
+   "name": "Regnecentralen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Regnecentralen (home computer hardware list)",
+   "why": "Danish computer maker, defunct"
+  },
+  {
+   "name": "Spectravideo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spectravideo (home computer hardware list)",
+   "why": "MSX and SVI maker, defunct"
+  },
+  {
+   "name": "Tulip Computers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tulip Computers (home computer hardware list)",
+   "why": "Dutch PC maker, defunct"
+  },
+  {
+   "name": "VEB Robotron",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VEB Robotron (home computer hardware list)",
+   "why": "East German computer combine, defunct"
+  },
+  {
+   "name": "Vector Graphic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vector Graphic (home computer hardware list)",
+   "why": "early S-100 microcomputer maker, defunct"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Votrax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Votrax (defunct hardware list)",
+   "why": "speech chip maker, clever-sounding pick"
+  },
+  {
+   "name": "Zonbu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zonbu (defunct hardware list)",
+   "why": "thin client maker, clever-sounding pick"
+  },
+  {
+   "name": "Dragon Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dragon Data (home computer hardware list)",
+   "why": "retro maker, clever-sounding pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Kombinat Mikroelektronik Erfurt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kombinat Mikroelektronik Erfurt (home computer list)",
+   "why": "East German chip combine, delightful deep cut"
+  },
+  {
+   "name": "Whitechapel Computer Works",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Whitechapel Computer Works (defunct hardware list)",
+   "why": "tiny 1980s maker, delightful deep cut"
+  },
+  {
+   "name": "Zebra Imaging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zebra Imaging (defunct hardware list)",
+   "why": "holographic display maker, delightful deep cut"
+  }
+ ]
+}

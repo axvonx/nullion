@@ -1,0 +1,102 @@
+{
+ "Tesler's law": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named conservation-of-complexity law, listed in the scope's Race examples."
+ },
+ "Conceptual integrity": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Brooks's named principle from The Mythical Man-Month; specialist knowledge."
+ },
+ "Convention over configuration": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named design principle popularised by Rails; many developers know it. The alias 'Convention over code' is not a recognised variant, so it should be dropped."
+ },
+ "Rule of separation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "One of Raymond's named Unix design rules in The Art of Unix Programming."
+ },
+ "Open design principle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Saltzer and Schroeder's named security design principle; deep-internals tier fits."
+ },
+ "Common closure principle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named package-design principle from Robert C. Martin; specialist tier fits."
+ },
+ "Separation of duties": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named security and access-control principle cited in design guidance; 'segregation of duties' is a plain synonym alias."
+ },
+ "Gall's law": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named systems-evolution law and scope example for Heisenbug."
+ },
+ "Orthogonality": {
+  "member": true,
+  "tier_ok": false,
+  "why": "A named principle in The Pragmatic Programmer, but well known to working developers, so Heisenbug (deep internals) overstates it; Race or Memory leak fits better."
+ },
+ "Fail-safe defaults": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Saltzer and Schroeder principle; specialist tier plausible."
+ },
+ "Reuse/release equivalence principle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named package principle from Robert C. Martin; deep-internals tier fits."
+ },
+ "Waterbed theory": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named conservation-of-complexity idea in design writing; the source is thin, so membership is low-confidence."
+ },
+ "Complete mediation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Saltzer and Schroeder principle; scope example for Heisenbug."
+ },
+ "Defence in depth": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named security principle; 'Defense in depth' is a spelling alias. Memory-leak tier fits security-minded developers."
+ },
+ "DRY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named principle from The Pragmatic Programmer and a scope example for Off-by-one."
+ },
+ "Amdahl's law": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named performance law that the scope lists as applied to design choices; known to systems people."
+ },
+ "Shannon's maxim": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named cryptographic design maxim (the enemy knows the system) cited in security literature; deep-internals tier fits."
+ },
+ "Separation of concerns": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named principle from Dijkstra; 'SoC' is a three-letter abbreviation of a kept entry. Off-by-one fits."
+ },
+ "KISS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named simplicity principle; scope example for Off-by-one. The aliases are spellings of the same name."
+ },
+ "Law of leaky abstractions": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Spolsky's named law, but a common developer touchpoint rather than a specialist one; Null pointer or Memory leak fits better than Race."
+ }
+}

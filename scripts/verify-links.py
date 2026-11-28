@@ -83,28 +83,17 @@ def check(url: str) -> str:
 
 
 def check_wikipedia_batch(urls: list[str]) -> dict[str, str]:
-    """Up to 50 article URLs in one action=query request: missing, disambiguation or a real article."""
-    titles = {u: urllib.parse.unquote(urllib.parse.urlsplit(u).path[len("/wiki/"):]).replace("_", " ") for u in urls}
-    q = urllib.parse.urlencode({"action": "query", "format": "json", "formatversion": "2", "redirects": "1",
-                                "prop": "pageprops", "ppprop": "disambiguation", "titles": "|".join(titles.values())})
-    code, body = fetch(f"https://en.wikipedia.org/w/api.php?{q}")
-    if code != 200:
-        raise Throttled(f"wikipedia batch {code}")
-    d = json.loads(body)["query"]
-    hop = {}
-    for key in ("normalized", "redirects"):
-        for m in d.get(key, []):
-            hop[m["from"]] = m["to"]
-    pages = {pg["title"]: pg for pg in d["pages"]}
+    """Article URLs against the local Wikipedia index (scripts/wiki-index.py; the API throttles this machine):
+    missing, disambiguation or a real article. A #section is checked as its article."""
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "bank"))
+    import wikilocal  # noqa: E402  # pyright: ignore[reportMissingImports]
     out = {}
-    for u, t in titles.items():
-        seen = 0
-        while t in hop and seen < 5:
-            t, seen = hop[t], seen + 1
-        pg = pages.get(t)
-        if pg is None or pg.get("missing") or pg.get("invalid"):
+    for u in urls:
+        t = urllib.parse.unquote(urllib.parse.urlsplit(u).path[len("/wiki/"):]).replace("_", " ")
+        canon = wikilocal.resolve(t)
+        if canon is None:
             out[u] = "wikipedia missing"
-        elif "disambiguation" in pg.get("pageprops", {}):
+        elif wikilocal.is_disambiguation(canon):
             out[u] = "wikipedia disambiguation"
         else:
             out[u] = "ok"

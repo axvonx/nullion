@@ -51,6 +51,7 @@ from datetime import datetime, timezone
 HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))  # python -I drops the script dir from sys.path
+import wikilocal  # noqa: E402  # pyright: ignore[reportMissingImports]  (local Wikipedia category index)
 import llm  # noqa: E402
 
 CORPORA = pathlib.Path("~/nullion-corpora").expanduser()
@@ -312,12 +313,9 @@ def check_plan(plan, run: Run) -> None:
             raise ValueError(f"wiki entries are Wikipedia category titles starting with 'Category:', got {cat!r}")
         if WIKI_MAINTENANCE.search(cat):
             raise ValueError(f"wiki category {cat!r} is a Wikipedia maintenance category, not a kind of thing")
-        recall_mod = load_module("recall", HERE / "recall.py")
-        # One categoryinfo call (its direct article count), not a member listing: listing a category and its
-        # subcategories took minutes per plan check under Wikimedia's rate limits. Harvest lists the members.
-        info = recall_mod.api({"action": "query", "prop": "categoryinfo", "titles": cat})
-        pages = info.get("query", {}).get("pages", [{}])
-        n = (pages[0].get("categoryinfo") or {}).get("pages", 0) if pages else 0
+        # Exactly what harvest will list (articles here and in direct subcategories, no redirects or lists), from
+        # the local index: the raw category count includes redirects, and let "ICL workstations" (4) pass as 8+.
+        n = len(wikilocal.members(cat)[0])
         if n < 8:
             raise ValueError(f"wiki category {cat!r} has {n} articles (needs 8; check the exact title on Wikipedia)")
         if n > MAX_WIKI_ARTICLES:
@@ -357,26 +355,25 @@ MAX_WIKI_ARTICLES = 1500
 
 
 def wiki_suggestions(cid: str, prompt: str) -> str:
-    """Real Wikipedia categories per scope sub-kind (a category-namespace search, each checked for >= 8 articles), for
-    the plan prompt: models guess category titles that do not exist ("Category:Init systems"), so we give them real ones."""
-    recall_mod = load_module("recall", HERE / "recall.py")
+    """Real Wikipedia categories for the prompt's subject and per scope sub-kind (the local category index: a title
+    search, each with its article count), for the plan prompt: models guess category titles that do not exist
+    ("Category:Init systems"), so we give them real ones."""
     subject = re.sub(r"^name (?:an?|the)\s+(?:(?:type|kind|sort|form) of\s+)?", "", prompt, flags=re.I).rstrip(".?!")
     lines, seen = [], set()
-    for kind in scope_subkinds(scope_text(cid) or ""):
-        found = []
-        for q in (f"{kind} {subject}", kind):
-            # One search plus one categoryinfo call per query (page counts, no member listing): Wikimedia rate-limits.
-            r = recall_mod.api({"action": "query", "list": "search", "srsearch": q, "srnamespace": "14", "srlimit": "6"})
-            titles = [h["title"] for h in r.get("query", {}).get("search", []) if h["title"] not in seen]
-            seen.update(titles)
-            if not titles:
+
+    def found(q: str, any_word: bool = False) -> list[str]:
+        out = []
+        for title, n in wikilocal.search_categories(q, 8, any_word):
+            if title in seen or not 8 <= n <= MAX_WIKI_ARTICLES or WIKI_MAINTENANCE.search(title):
                 continue
-            info = recall_mod.api({"action": "query", "prop": "categoryinfo", "titles": "|".join(titles)})
-            for page in info.get("query", {}).get("pages", []):
-                n = page.get("categoryinfo", {}).get("pages", 0)
-                if 8 <= n <= MAX_WIKI_ARTICLES and not WIKI_MAINTENANCE.search(page["title"]):
-                    found.append(f"{page['title']} ({n} articles)")
-        lines.append(f"- {kind}: {'; '.join(found[:5]) or 'none found: use a listing or head nouns'}")
+            seen.add(title)
+            out.append(f"{title} ({n} articles)")
+        return out[:5]
+    # The subject itself first: a named set ("Turing Award winner") usually has the one category that lists exactly it.
+    lines.append(f"- the whole subject ({subject}): {'; '.join(found(subject, True)) or 'none found'}")
+    for kind in scope_subkinds(scope_text(cid) or ""):
+        hits = found(f"{kind} {subject}") + found(kind)
+        lines.append(f"- {kind}: {'; '.join(hits[:5]) or 'none found: use a listing or head nouns'}")
     return "\n".join(lines)
 
 
@@ -456,6 +453,8 @@ list leaves the rest of the category out), so use as many sources as the scope's
 every sub-kind of the scope spec mapped to the sources that name its members. Wikipedia categories ("wiki") are good for
 kinds no single repo lists, but use ONLY titles from this verified list (searched just now; any other title fails):
 {wiki_suggestions(run.cid, b['prompt'])}
+When the prompt names a closed set (award winners, a company's products, a decade's machines), the category that lists
+exactly that set ("Category:Turing Award laureates") is the source; broad topic categories around it are not.
 Category membership is noisy (people, companies, concepts): the filter passes remove those, so a broad category is fine,
 up to {MAX_WIKI_ARTICLES} articles (bigger ones, like every program for a platform, are rejected).
 For SOFTWARE kinds prefer local Repology package categories ("repology"): distros already list them, nothing is guessed.

@@ -1,0 +1,122 @@
+[
+ {
+  "name": "cross-site scripting",
+  "aliases": [
+   "XSS",
+   "XSS injection"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "XS-Search",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "insecure deserialization",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "client-side path traversal",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Stored XSS",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Web cache poisoning denial of service",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LDAP injection",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Client-side desync",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "insecure direct object reference",
+  "aliases": [
+   "IDOR",
+   "insecure direct object references"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CSS injection",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "cross-site request forgery",
+  "aliases": [
+   "CSRF",
+   "XSRF"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Web cache poisoning",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "HTTP response splitting",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Response queue poisoning",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NoSQL injection",
+  "aliases": [
+   "NoSQLi",
+   "NoSQL inject"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Session puzzling",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "local file inclusion",
+  "aliases": [
+   "LFI",
+   "file inclusion",
+   "file inclusion vulnerability"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Password spraying",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SQL injection",
+  "aliases": [
+   "SQLi",
+   "SQL inject",
+   "SQL injection attack"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "LaTeX injection",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

@@ -1,0 +1,245 @@
+{
+ "monitoring-system": [
+  {
+   "name": "Nagios",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Icinga",
+   "aliases": [
+    "icinga2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Checkmk",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Zabbix",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Prometheus",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Grafana",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Splunk",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ganglia",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Munin",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Netdata",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MRTG",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cacti",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SmokePing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Monit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "collectd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Glances",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Xymon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Observium",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grafana Loki",
+   "aliases": [
+    "Loki"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Alerta",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gatus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Performance Co-Pilot",
+   "aliases": [
+    "pcp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pandora FMS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Octopussy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stackdriver",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Datadog",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Big Brother",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Big Sister",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monitorix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Riemann",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shinken",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sensu",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Graphite",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Uptime Kuma",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LibreNMS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenNMS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zenoss",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hyperic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Graylog",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Jaeger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zipkin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Honeycomb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dynatrace",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "New Relic",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AppDynamics",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pingdom",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CloudWatch",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "cryptographic-attack": [
+  {
+   "name": "Spectre",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "spectre (hw-vuln file name)",
+   "why": "transient-execution side channel that leaks keys"
+  }
+ ],
+ "womm_candidates": [],
+ "bitflip_candidates": []
+}

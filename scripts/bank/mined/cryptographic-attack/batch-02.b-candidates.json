@@ -1,0 +1,134 @@
+{
+ "cryptographic-attack": [
+  {
+   "name": "Wiener's attack",
+   "aliases": [
+    "Wiener attack"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Cryptography: \"Wiener's attack\"",
+   "why": "small private exponent RSA attack"
+  },
+  {
+   "name": "Cold boot attack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "kernel: \"cold boot attack\"",
+   "why": "key recovery from DRAM remanence"
+  },
+  {
+   "name": "Timing attack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "kernel: \"timing attack\"",
+   "why": "key recovery from execution-time differences"
+  },
+  {
+   "name": "Side-channel attack",
+   "aliases": [
+    "side channel attack"
+   ],
+   "judge": "leak",
+   "evidence": "kernel: \"side-channel attack\", \"side channel attack\"",
+   "why": "family of physical-leak attacks"
+  },
+  {
+   "name": "Cache attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "kernel: \"cache attack\"",
+   "why": "shared-cache key leakage family"
+  },
+  {
+   "name": "Spectre",
+   "aliases": [
+    "Spectre attack"
+   ],
+   "judge": "race",
+   "evidence": "kernel: \"spectre attack\"",
+   "why": "speculative-execution side channel"
+  },
+  {
+   "name": "Meltdown",
+   "aliases": [
+    "Meltdown attack"
+   ],
+   "judge": "race",
+   "evidence": "kernel: \"meltdown attack\"",
+   "why": "out-of-order execution memory leak"
+  },
+  {
+   "name": "MDS attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"mds attack\"",
+   "why": "microarchitectural buffer sampling family"
+  },
+  {
+   "name": "TAA attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"taa attack\"",
+   "why": "TSX asynchronous abort leak"
+  },
+  {
+   "name": "BHI attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"bhi attack\"",
+   "why": "branch history injection side channel"
+  },
+  {
+   "name": "VMSCAPE attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"vmscape attack\"",
+   "why": "cross-VM branch predictor leak"
+  },
+  {
+   "name": "Time/memory/data tradeoff attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"Time/memory/data tradeoff attack\"",
+   "why": "generalised precomputation tradeoff attack"
+  },
+  {
+   "name": "Truncated differential cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"Truncated differential cryptanalysis\"",
+   "why": "differential variant on truncated differences"
+  },
+  {
+   "name": "Unknown key-share attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"Unknown key-share attack\"",
+   "why": "protocol attack on key attribution"
+  },
+  {
+   "name": "XSL attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"XSL attack\"",
+   "why": "algebraic block cipher attack"
+  },
+  {
+   "name": "Turingery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"Turingery\"",
+   "why": "Bletchley Park Enigma cryptanalytic method"
+  }
+ ],
+ "womm_candidates": [
+  "Wiener's attack",
+  "Cold boot attack",
+  "Truncated differential cryptanalysis"
+ ],
+ "bitflip_candidates": [
+  "Turingery",
+  "Unknown key-share attack",
+  "Time/memory/data tradeoff attack"
+ ]
+}

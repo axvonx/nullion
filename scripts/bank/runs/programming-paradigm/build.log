@@ -2,3 +2,56 @@ drafted scripts/bank/scopes/programming-paradigm.md (LLM draft: the owner vetoes
 
 == pipeline programming-paradigm: scripts/bank/pipeline.py programming-paradigm
 [programming-paradigm] plan: running...
+
+== pipeline programming-paradigm: scripts/bank/pipeline.py programming-paradigm
+[programming-paradigm] plan: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1228, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1221, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1098, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1073, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1069, in <lambda>
+    fn = {"plan": lambda: stage_plan(run), "harvest": lambda: stage_harvest(run, force), "filter": lambda: stage_filter(run),
+                          ~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 458, in stage_plan
+    {wiki_suggestions(run.cid, b['prompt'])}
+     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 369, in wiki_suggestions
+    r = recall_mod.api({"action": "query", "list": "search", "srsearch": q, "srnamespace": "14", "srlimit": "6"})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=imperative+and+procedural+programming+paradigm&srnamespace=14&srlimit=6&format=json&formatversion=2
+!! programming-paradigm: its plan's sources failed at plan (https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=imperative+and+procedural+programming+paradigm&srnamespace=14&srlimit=6&format=json&formatv); redrafting the plan once
+
+== pipeline programming-paradigm (new plan): scripts/bank/pipeline.py programming-paradigm --from plan --force
+[programming-paradigm] plan: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1228, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1221, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1098, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1073, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1069, in <lambda>
+    fn = {"plan": lambda: stage_plan(run), "harvest": lambda: stage_harvest(run, force), "filter": lambda: stage_filter(run),
+                          ~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 458, in stage_plan
+    {wiki_suggestions(run.cid, b['prompt'])}
+     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 369, in wiki_suggestions
+    r = recall_mod.api({"action": "query", "list": "search", "srsearch": q, "srnamespace": "14", "srlimit": "6"})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=imperative+and+procedural+programming+paradigm&srnamespace=14&srlimit=6&format=json&formatversion=2

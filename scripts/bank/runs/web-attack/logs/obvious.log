@@ -1,0 +1,22 @@
+--- haiku call, 23s, exit 0, prompt 5171 chars, stdout 1260 chars
+[13:38:37] ```json
+[
+  {"name": "SQL injection", "aliases": ["SQLi", "SQL inject", "SQL injection attack"], "tier": "off-by-one"},
+  {"name": "cross-site scripting", "aliases": ["XSS", "reflected XSS", "stored XSS", "DOM XSS", "DOM-based XSS"], "tier": "off-by-one"},
+  {"name": "cross-site request forgery", "aliases": ["CSRF", "XSRF"], "tier": "off-by-one"},
+  {"name": "path traversal", "aliases": ["directory traversal", "dot-dot-slash"], "tier": "off-by-one"},
+  {"name": "command injection", "aliases": ["OS command injection", "shell injection"], "tier": "npe"},
+  {"name": "server-side request forgery", "aliases": ["SSRF"], "tier": "npe"},
+  {"name": "session hijacking", "aliases": ["session hijack", "session hijacking attack"], "tier": "npe"},
+  {"name": "credential stuffing", "aliases": ["cred stuffing", "credential stuffing attack"], "tier": "npe"},
+  {"name": "HTTP request smuggling", "aliases": ["request smuggling", "HTTP smuggling"], "tier": "npe"},
+  {"name": "prototype pollution", "aliases": ["proto pollution", "prototype pollution attack"], "tier": "npe"},
+  {"name": "NoSQL injection", "aliases": ["NoSQLi", "NoSQL inject"], "tier": "npe"},
+  {"name": "session fixation", "aliases": ["session fixation attack"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py web-attack  [0s, exit 0]
+web-attack: 10 aliases, 2 new answers, 0 promoted from the Inbox; skipped: cross-site scripting (its names match 2 different answers)
+

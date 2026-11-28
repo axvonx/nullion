@@ -1,0 +1,51 @@
+{
+ "design-principle": [
+  {
+   "name": "Single source of truth",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Data management: \"Single source of truth\"",
+   "why": "named data principle, widely known"
+  },
+  {
+   "name": "Separation of duties",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Data management: \"Separation of duties\"",
+   "why": "named security principle"
+  },
+  {
+   "name": "Privacy by design",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Data management: \"Privacy by design\"",
+   "why": "named design principle, privacy engineering"
+  },
+  {
+   "name": "Principle of orthogonal design",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Data management: \"Principle of orthogonal design\"",
+   "why": "named design principle, deep cut"
+  },
+  {
+   "name": "PACELC design principle",
+   "aliases": [
+    "PACELC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Data management: \"PACELC design principle\"",
+   "why": "named distributed-systems design principle"
+  }
+ ],
+ "womm_candidates": [
+  "Principle of orthogonal design",
+  "Separation of duties",
+  "Privacy by design"
+ ],
+ "bitflip_candidates": [
+  "PACELC design principle",
+  "Principle of orthogonal design",
+  "Separation of duties"
+ ]
+}

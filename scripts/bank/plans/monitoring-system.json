@@ -9,50 +9,53 @@
    "category": "System/Monitoring"
   }
  ],
+ "wiki": [
+  "Category:System monitors"
+ ],
  "heads": [
   "monitoring system",
-  "alerting system",
-  "monitor"
+  "monitoring tool"
  ],
  "trees": [
   "kernel",
-  "src/freebsd"
- ],
- "wiki": [
-  "Category:Network management"
+  "src/freebsd",
+  "src/illumos-gate"
  ],
  "covers": {
   "check and alerting systems": [
-   "altsisyphus/Monitoring",
-   "opensuse_leap_15_5/System/Monitoring"
+   "Category:System monitors",
+   "altsisyphus/Monitoring"
   ],
   "metrics and time-series systems": [
+   "Category:System monitors",
    "altsisyphus/Monitoring"
   ],
   "network monitors": [
-   "Category:Network management",
-   "altsisyphus/Monitoring"
+   "Category:System monitors",
+   "opensuse_leap_15_5/System/Monitoring"
   ],
   "log and event analysis": [
+   "Category:System monitors",
    "altsisyphus/Monitoring"
   ],
   "tracing and observability platforms": [
+   "Category:System monitors",
    "altsisyphus/Monitoring"
   ],
   "application performance monitoring": [
+   "Category:System monitors",
    "altsisyphus/Monitoring"
   ],
   "host and service watchers": [
-   "opensuse_leap_15_5/System/Monitoring",
-   "altsisyphus/Monitoring"
+   "Category:System monitors",
+   "opensuse_leap_15_5/System/Monitoring"
   ],
   "dashboards": [
+   "Category:System monitors",
    "altsisyphus/Monitoring"
   ]
  },
  "context": [
-  "monitoring",
-  "metrics",
-  "alerting"
+  "monitoring"
  ]
 }

@@ -1,0 +1,102 @@
+{
+ "cross-site scripting": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named class in the spec's XSS sub-kind. The scope's examples place cross-site scripting at off-by-one, so NPE is one tier too deep."
+ },
+ "XS-Search": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named XS-Leak technique (cross-site search attack). The scope places XS-Leaks at race, and a named XS-Leak variant is a specialist technique, not deep internals."
+ },
+ "insecure deserialization": {
+  "member": true,
+  "tier_ok": true,
+  "why": "OWASP-named kind in the spec's deserialization sub-kind. Many developers know it, so NPE fits."
+ },
+ "client-side path traversal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named variant of path traversal used by PortSwigger. Specialist knowledge, so race fits."
+ },
+ "Stored XSS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named XSS variant in the spec's In list. NPE is plausible. The spec doesn't list it, but if plain XSS moves up to off-by-one, stored XSS should be reviewed with it."
+ },
+ "Web cache poisoning denial of service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named cache-poisoning variant (CPDoS, from a published paper). Specialist, so heisenbug fits."
+ },
+ "LDAP injection": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named injection kind in the spec's injection sub-kind. The scope's examples place it at memory leak."
+ },
+ "Client-side desync": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named desync variant from published PortSwigger research, in the HTTP desync family. Deep internals, so heisenbug fits."
+ },
+ "insecure direct object reference": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named kind in OWASP and CWE-639 (a class of access-control flaw, not a single bug). NPE fits; IDOR and the plural alias are aliases only."
+ },
+ "CSS injection": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named kind documented by OWASP. Specialist knowledge, so race fits."
+ },
+ "cross-site request forgery": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named kind in the spec's request-forgery sub-kind and the scope's off-by-one example. Off-by-one fits."
+ },
+ "Web cache poisoning": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named kind in the spec's cache sub-kind. The scope's example places it at NPE."
+ },
+ "HTTP response splitting": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named kind in the spec's splitting sub-kind. The scope's example places it at NPE."
+ },
+ "Response queue poisoning": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named request-smuggling variant from published PortSwigger research. Deep internals, so heisenbug fits."
+ },
+ "NoSQL injection": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named kind in the spec's injection sub-kind. Known to web developers, and memory leak is a plausible tier for it."
+ },
+ "Session puzzling": {
+  "member": false,
+  "tier_ok": true,
+  "why": "I could not confirm this is a named kind in OWASP, PortSwigger, CWE or a paper, and the strict rule says to reject when unsure. The batch file was not provided, so this needs a source check. Heisenbug would fit if it is real."
+ },
+ "local file inclusion": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named kind in the spec's traversal and inclusion sub-kind. NPE fits. The 'file inclusion' alias is a generic form of the same kind, so it is acceptable."
+ },
+ "Password spraying": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named login attack in the spec's session and login sub-kind. Memory leak is a plausible tier."
+ },
+ "SQL injection": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named kind in the spec's injection sub-kind. The scope's examples place SQL injection at off-by-one, so NPE is one tier too deep."
+ },
+ "LaTeX injection": {
+  "member": false,
+  "tier_ok": true,
+  "why": "I could not confirm this is a named attack kind in OWASP, PortSwigger, CWE or a paper; it reads like a niche descriptive name, and the strict rule says to reject when unsure. Heisenbug would be a plausible tier if it is real."
+ }
+}

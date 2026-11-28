@@ -1,0 +1,786 @@
+{
+ "turing-award-winner": [
+  {
+   "name": "Adi Shamir",
+   "aliases": [
+    "Shamir"
+   ],
+   "judge": "leak",
+   "evidence": "Adi Shamir",
+   "why": "RSA co-inventor"
+  },
+  {
+   "name": "Alan Kay",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Alan Kay",
+   "why": "Smalltalk, named in examples"
+  },
+  {
+   "name": "Alan Perlis",
+   "aliases": [
+    "Perlis"
+   ],
+   "judge": "leak",
+   "evidence": "Alan Perlis",
+   "why": "first laureate, ALGOL"
+  },
+  {
+   "name": "Alfred Aho",
+   "aliases": [
+    "Aho"
+   ],
+   "judge": "leak",
+   "evidence": "Alfred Aho",
+   "why": "compilers, Dragon book"
+  },
+  {
+   "name": "Allen Newell",
+   "aliases": [
+    "Newell"
+   ],
+   "judge": "race",
+   "evidence": "Allen Newell",
+   "why": "Soar, cognitive architectures"
+  },
+  {
+   "name": "Amir Pnueli",
+   "aliases": [
+    "Pnueli"
+   ],
+   "judge": "race",
+   "evidence": "Amir Pnueli",
+   "why": "temporal logic verification"
+  },
+  {
+   "name": "Andrew Barto",
+   "aliases": [
+    "Barto"
+   ],
+   "judge": "race",
+   "evidence": "Andrew Barto",
+   "why": "reinforcement learning specialist"
+  },
+  {
+   "name": "Andrew Yao",
+   "aliases": [
+    "Andrew C. Yao"
+   ],
+   "judge": "race",
+   "evidence": "Andrew Yao",
+   "why": "complexity theory, Yao's principle"
+  },
+  {
+   "name": "Avi Wigderson",
+   "aliases": [
+    "Wigderson"
+   ],
+   "judge": "race",
+   "evidence": "Avi Wigderson",
+   "why": "randomness and complexity theory"
+  },
+  {
+   "name": "Barbara Liskov",
+   "aliases": [
+    "Liskov"
+   ],
+   "judge": "npe",
+   "evidence": "Barbara Liskov",
+   "why": "Liskov substitution principle"
+  },
+  {
+   "name": "Butler Lampson",
+   "aliases": [
+    "Lampson"
+   ],
+   "judge": "race",
+   "evidence": "Butler Lampson",
+   "why": "systems, named in sub-kinds"
+  },
+  {
+   "name": "Charles Bachman",
+   "aliases": [
+    "Bachman"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Charles Bachman",
+   "why": "network database model"
+  },
+  {
+   "name": "Charles Bennett",
+   "aliases": [
+    "Charles H. Bennett"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Charles H. Bennett (physicist)",
+   "why": "quantum teleportation, BB84"
+  },
+  {
+   "name": "Charles P. Thacker",
+   "aliases": [
+    "Chuck Thacker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Charles P. Thacker",
+   "why": "Xerox Alto hardware"
+  },
+  {
+   "name": "Dana Scott",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dana Scott",
+   "why": "denotational semantics, Rabin-Scott"
+  },
+  {
+   "name": "David Patterson",
+   "aliases": [
+    "Dave Patterson"
+   ],
+   "judge": "leak",
+   "evidence": "David Patterson (computer scientist)",
+   "why": "RISC, RAID"
+  },
+  {
+   "name": "Dennis Ritchie",
+   "aliases": [
+    "Ritchie"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Dennis Ritchie",
+   "why": "C, named in examples"
+  },
+  {
+   "name": "Donald Knuth",
+   "aliases": [
+    "Knuth"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Donald Knuth",
+   "why": "TAOCP, named in examples"
+  },
+  {
+   "name": "Douglas Engelbart",
+   "aliases": [
+    "Engelbart"
+   ],
+   "judge": "leak",
+   "evidence": "Douglas Engelbart",
+   "why": "mouse, the demo"
+  },
+  {
+   "name": "E. Allen Emerson",
+   "aliases": [
+    "Allen Emerson"
+   ],
+   "judge": "race",
+   "evidence": "E. Allen Emerson",
+   "why": "model checking, CTL"
+  },
+  {
+   "name": "Edgar Codd",
+   "aliases": [
+    "Edgar F. Codd"
+   ],
+   "judge": "leak",
+   "evidence": "Edgar F. Codd",
+   "why": "relational model"
+  },
+  {
+   "name": "Edmund Clarke",
+   "aliases": [
+    "Edmund M. Clarke"
+   ],
+   "judge": "race",
+   "evidence": "Edmund M. Clarke",
+   "why": "model checking pioneer"
+  },
+  {
+   "name": "Edsger Dijkstra",
+   "aliases": [
+    "Dijkstra",
+    "Edsger W. Dijkstra"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Edsger W. Dijkstra",
+   "why": "structured programming, named in examples"
+  },
+  {
+   "name": "Edward Feigenbaum",
+   "aliases": [
+    "Feigenbaum"
+   ],
+   "judge": "race",
+   "evidence": "Edward Feigenbaum",
+   "why": "expert systems, DENDRAL"
+  },
+  {
+   "name": "Edwin Catmull",
+   "aliases": [
+    "Catmull"
+   ],
+   "judge": "leak",
+   "evidence": "Edwin Catmull",
+   "why": "Pixar, subdivision surfaces"
+  },
+  {
+   "name": "Fernando Corbató",
+   "aliases": [
+    "Fernando J. Corbató"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fernando J. Corbató",
+   "why": "Multics, time-sharing"
+  },
+  {
+   "name": "Frances Allen",
+   "aliases": [
+    "Fran Allen"
+   ],
+   "judge": "race",
+   "evidence": "Frances Allen",
+   "why": "optimizing compilers, named in examples"
+  },
+  {
+   "name": "Fred Brooks",
+   "aliases": [
+    "Frederick Brooks",
+    "Frederick P. Brooks"
+   ],
+   "judge": "npe",
+   "evidence": "Fred Brooks",
+   "why": "Mythical Man-Month"
+  },
+  {
+   "name": "Geoffrey Hinton",
+   "aliases": [
+    "Hinton"
+   ],
+   "judge": "npe",
+   "evidence": "Geoffrey Hinton",
+   "why": "deep learning"
+  },
+  {
+   "name": "Gilles Brassard",
+   "aliases": [
+    "Brassard"
+   ],
+   "judge": "race",
+   "evidence": "Gilles Brassard",
+   "why": "quantum cryptography"
+  },
+  {
+   "name": "Herbert Simon",
+   "aliases": [
+    "Herbert A. Simon"
+   ],
+   "judge": "race",
+   "evidence": "Herbert A. Simon",
+   "why": "Logic Theorist, Soar line"
+  },
+  {
+   "name": "Ivan Sutherland",
+   "aliases": [
+    "Sutherland"
+   ],
+   "judge": "leak",
+   "evidence": "Ivan Sutherland",
+   "why": "Sketchpad, named in examples"
+  },
+  {
+   "name": "Jack Dongarra",
+   "aliases": [
+    "Dongarra"
+   ],
+   "judge": "race",
+   "evidence": "Jack Dongarra",
+   "why": "LINPACK, BLAS"
+  },
+  {
+   "name": "James Wilkinson",
+   "aliases": [
+    "James H. Wilkinson",
+    "Wilkinson"
+   ],
+   "judge": "race",
+   "evidence": "James H. Wilkinson",
+   "why": "numerical analysis"
+  },
+  {
+   "name": "Jeffrey Ullman",
+   "aliases": [
+    "Ullman"
+   ],
+   "judge": "leak",
+   "evidence": "Jeffrey Ullman",
+   "why": "compilers textbook"
+  },
+  {
+   "name": "Jim Gray",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jim Gray (computer scientist)",
+   "why": "transaction processing"
+  },
+  {
+   "name": "John Backus",
+   "aliases": [
+    "Backus"
+   ],
+   "judge": "npe",
+   "evidence": "John Backus",
+   "why": "Fortran, Backus-Naur form"
+  },
+  {
+   "name": "John Cocke",
+   "aliases": [
+    "Cocke"
+   ],
+   "judge": "race",
+   "evidence": "John Cocke (computer scientist)",
+   "why": "RISC, CYK parsing"
+  },
+  {
+   "name": "John Hopcroft",
+   "aliases": [
+    "Hopcroft"
+   ],
+   "judge": "leak",
+   "evidence": "John Hopcroft",
+   "why": "automata textbook"
+  },
+  {
+   "name": "John Hennessy",
+   "aliases": [
+    "John L. Hennessy",
+    "Hennessy"
+   ],
+   "judge": "leak",
+   "evidence": "John L. Hennessy",
+   "why": "MIPS, RISC"
+  },
+  {
+   "name": "John McCarthy",
+   "aliases": [
+    "McCarthy"
+   ],
+   "judge": "npe",
+   "evidence": "John McCarthy (computer scientist)",
+   "why": "Lisp, named in examples"
+  },
+  {
+   "name": "Joseph Sifakis",
+   "aliases": [
+    "Sifakis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joseph Sifakis",
+   "why": "model checking, obscure"
+  },
+  {
+   "name": "Judea Pearl",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Judea Pearl",
+   "why": "Bayesian networks, named in examples"
+  },
+  {
+   "name": "Juris Hartmanis",
+   "aliases": [
+    "Hartmanis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Juris Hartmanis",
+   "why": "computational complexity classes"
+  },
+  {
+   "name": "Ken Thompson",
+   "aliases": [
+    "Thompson",
+    "Kenneth Thompson"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ken Thompson",
+   "why": "Unix, named in examples"
+  },
+  {
+   "name": "Kenneth Iverson",
+   "aliases": [
+    "Kenneth E. Iverson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kenneth E. Iverson",
+   "why": "APL, named in examples"
+  },
+  {
+   "name": "Kristen Nygaard",
+   "aliases": [
+    "Nygaard"
+   ],
+   "judge": "race",
+   "evidence": "Kristen Nygaard",
+   "why": "Simula, co-created with Dahl"
+  },
+  {
+   "name": "Leonard Adleman",
+   "aliases": [
+    "Adleman"
+   ],
+   "judge": "leak",
+   "evidence": "Leonard Adleman",
+   "why": "RSA, DNA computing"
+  },
+  {
+   "name": "Leslie Lamport",
+   "aliases": [
+    "Lamport"
+   ],
+   "judge": "npe",
+   "evidence": "Leslie Lamport",
+   "why": "LaTeX, Paxos, named in examples"
+  },
+  {
+   "name": "Leslie Valiant",
+   "aliases": [
+    "Valiant"
+   ],
+   "judge": "race",
+   "evidence": "Leslie Valiant",
+   "why": "PAC learning"
+  },
+  {
+   "name": "Manuel Blum",
+   "aliases": [
+    "Blum"
+   ],
+   "judge": "race",
+   "evidence": "Manuel Blum",
+   "why": "named in examples, complexity and crypto"
+  },
+  {
+   "name": "Martin Hellman",
+   "aliases": [
+    "Hellman"
+   ],
+   "judge": "leak",
+   "evidence": "Martin Hellman",
+   "why": "Diffie-Hellman key exchange"
+  },
+  {
+   "name": "Marvin Minsky",
+   "aliases": [
+    "Minsky"
+   ],
+   "judge": "leak",
+   "evidence": "Marvin Minsky",
+   "why": "perceptrons, AI"
+  },
+  {
+   "name": "Maurice Wilkes",
+   "aliases": [
+    "Wilkes"
+   ],
+   "judge": "race",
+   "evidence": "Maurice Wilkes",
+   "why": "EDSAC, microprogramming"
+  },
+  {
+   "name": "Michael Rabin",
+   "aliases": [
+    "Michael O. Rabin",
+    "Rabin"
+   ],
+   "judge": "leak",
+   "evidence": "Michael O. Rabin",
+   "why": "Rabin-Karp, nondeterministic automata"
+  },
+  {
+   "name": "Michael Stonebraker",
+   "aliases": [
+    "Stonebraker"
+   ],
+   "judge": "leak",
+   "evidence": "Michael Stonebraker",
+   "why": "Ingres, Postgres, named in examples"
+  },
+  {
+   "name": "Niklaus Wirth",
+   "aliases": [
+    "Wirth"
+   ],
+   "judge": "npe",
+   "evidence": "Niklaus Wirth",
+   "why": "Pascal, named in examples"
+  },
+  {
+   "name": "Ole-Johan Dahl",
+   "aliases": [
+    "Dahl",
+    "Ole Johan Dahl"
+   ],
+   "judge": "race",
+   "evidence": "Ole-Johan Dahl",
+   "why": "Simula, object-oriented roots"
+  },
+  {
+   "name": "Pat Hanrahan",
+   "aliases": [
+    "Hanrahan"
+   ],
+   "judge": "race",
+   "evidence": "Pat Hanrahan",
+   "why": "RenderMan, graphics"
+  },
+  {
+   "name": "Peter Naur",
+   "aliases": [
+    "Naur"
+   ],
+   "judge": "race",
+   "evidence": "Peter Naur",
+   "why": "ALGOL 60 report, BNF"
+  },
+  {
+   "name": "Raj Reddy",
+   "aliases": [
+    "Reddy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Raj Reddy",
+   "why": "speech recognition, named in examples"
+  },
+  {
+   "name": "Richard Stearns",
+   "aliases": [
+    "Richard E. Stearns",
+    "Stearns"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Richard E. Stearns",
+   "why": "complexity theory, Hartmanis-Stearns"
+  },
+  {
+   "name": "Richard Hamming",
+   "aliases": [
+    "Hamming"
+   ],
+   "judge": "leak",
+   "evidence": "Richard Hamming",
+   "why": "Hamming codes, named in examples"
+  },
+  {
+   "name": "Richard Karp",
+   "aliases": [
+    "Richard M. Karp",
+    "Karp"
+   ],
+   "judge": "race",
+   "evidence": "Richard M. Karp",
+   "why": "NP-completeness reductions"
+  },
+  {
+   "name": "Richard Sutton",
+   "aliases": [
+    "Richard S. Sutton",
+    "Sutton"
+   ],
+   "judge": "race",
+   "evidence": "Richard S. Sutton",
+   "why": "reinforcement learning"
+  },
+  {
+   "name": "Robert Kahn",
+   "aliases": [
+    "Bob Kahn",
+    "Kahn"
+   ],
+   "judge": "leak",
+   "evidence": "Robert Kahn (computer scientist)",
+   "why": "TCP/IP, named in examples"
+  },
+  {
+   "name": "Robert Tarjan",
+   "aliases": [
+    "Tarjan"
+   ],
+   "judge": "race",
+   "evidence": "Robert Tarjan",
+   "why": "union-find, named in examples"
+  },
+  {
+   "name": "Robert Floyd",
+   "aliases": [
+    "Robert W. Floyd",
+    "Floyd"
+   ],
+   "judge": "race",
+   "evidence": "Robert W. Floyd",
+   "why": "Floyd-Warshall, program verification"
+  },
+  {
+   "name": "Robin Milner",
+   "aliases": [
+    "Milner"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Robin Milner",
+   "why": "CCS, ML, named in examples"
+  },
+  {
+   "name": "Ron Rivest",
+   "aliases": [
+    "Rivest"
+   ],
+   "judge": "leak",
+   "evidence": "Ron Rivest",
+   "why": "RSA co-inventor"
+  },
+  {
+   "name": "Shafi Goldwasser",
+   "aliases": [
+    "Goldwasser"
+   ],
+   "judge": "race",
+   "evidence": "Shafi Goldwasser",
+   "why": "zero-knowledge proofs"
+  },
+  {
+   "name": "Silvio Micali",
+   "aliases": [
+    "Micali"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Silvio Micali",
+   "why": "probabilistic encryption"
+  },
+  {
+   "name": "Stephen Cook",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stephen Cook",
+   "why": "Cook-Levin theorem"
+  },
+  {
+   "name": "Tim Berners-Lee",
+   "aliases": [
+    "Berners-Lee"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Tim Berners-Lee",
+   "why": "World Wide Web"
+  },
+  {
+   "name": "Tony Hoare",
+   "aliases": [
+    "Hoare",
+    "C. A. R. Hoare"
+   ],
+   "judge": "npe",
+   "evidence": "Tony Hoare",
+   "why": "Quicksort, Hoare logic"
+  },
+  {
+   "name": "Vint Cerf",
+   "aliases": [
+    "Cerf"
+   ],
+   "judge": "npe",
+   "evidence": "Vint Cerf",
+   "why": "TCP/IP, named in examples"
+  },
+  {
+   "name": "Whitfield Diffie",
+   "aliases": [
+    "Diffie"
+   ],
+   "judge": "leak",
+   "evidence": "Whitfield Diffie",
+   "why": "Diffie-Hellman key exchange"
+  },
+  {
+   "name": "William Kahan",
+   "aliases": [
+    "Kahan"
+   ],
+   "judge": "race",
+   "evidence": "William Kahan",
+   "why": "IEEE 754 floating point"
+  },
+  {
+   "name": "Yann LeCun",
+   "aliases": [
+    "LeCun"
+   ],
+   "judge": "npe",
+   "evidence": "Yann LeCun",
+   "why": "convolutional neural networks"
+  },
+  {
+   "name": "Yoshua Bengio",
+   "aliases": [
+    "Bengio"
+   ],
+   "judge": "leak",
+   "evidence": "Yoshua Bengio",
+   "why": "deep learning"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Fernando Corbató",
+   "aliases": [
+    "Fernando J. Corbató"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fernando J. Corbató",
+   "why": "Multics, the clever-looking pick"
+  },
+  {
+   "name": "Kenneth Iverson",
+   "aliases": [
+    "Kenneth E. Iverson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kenneth E. Iverson",
+   "why": "APL, the clever-looking pick"
+  },
+  {
+   "name": "Charles Bachman",
+   "aliases": [
+    "Bachman"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Charles Bachman",
+   "why": "network model, feels obscure"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Charles P. Thacker",
+   "aliases": [
+    "Chuck Thacker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Charles P. Thacker",
+   "why": "Alto hardware, a delightful deep cut"
+  },
+  {
+   "name": "Joseph Sifakis",
+   "aliases": [
+    "Sifakis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joseph Sifakis",
+   "why": "model checking, a delightful deep cut"
+  },
+  {
+   "name": "Richard Stearns",
+   "aliases": [
+    "Richard E. Stearns",
+    "Stearns"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Richard E. Stearns",
+   "why": "complexity classes, a delightful deep cut"
+  }
+ ]
+}

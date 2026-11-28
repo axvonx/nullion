@@ -1,0 +1,102 @@
+{
+ "Frances Allen": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2006 laureate (compiler optimization). Race fits a specialist name, and the scope lists her under race."
+ },
+ "Robert Kahn": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2004 laureate with Cerf for TCP/IP. Memory leak fits networking people, and the scope lists him under leak."
+ },
+ "Barbara Liskov": {
+  "member": true,
+  "tier_ok": false,
+  "why": "2008 laureate. The scope's example puts her at null pointer exception, which fits how widely she is known. Memory leak is one tier too deep."
+ },
+ "Maurice Wilkes": {
+  "member": true,
+  "tier_ok": true,
+  "why": "1967 laureate, the first, for EDSAC. Race fits a hardware and systems specialist."
+ },
+ "Douglas Engelbart": {
+  "member": true,
+  "tier_ok": true,
+  "why": "1997 laureate. He is known for the mouse and hypertext, so null pointer exception fits."
+ },
+ "Andrew Yao": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2000 laureate in theory of computation. Memory leak is a reasonable tier for a theory specialist."
+ },
+ "Robert Tarjan": {
+  "member": true,
+  "tier_ok": false,
+  "why": "1986 laureate. The scope's example puts him at race. Memory leak is one tier too shallow for a name that algorithms specialists know well."
+ },
+ "Donald Knuth": {
+  "member": true,
+  "tier_ok": true,
+  "why": "1974 laureate. Off-by-one is right for one of the most widely known CS names."
+ },
+ "Richard Stearns": {
+  "member": true,
+  "tier_ok": true,
+  "why": "1993 co-laureate with Hartmanis. Known mainly to theory specialists, so heisenbug fits."
+ },
+ "Edsger Dijkstra": {
+  "member": true,
+  "tier_ok": false,
+  "why": "1972 laureate. Scope example puts him at off-by-one. Null pointer exception is one tier too deep for a name this widely known."
+ },
+ "Adi Shamir": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2002 laureate (RSA). Null pointer exception fits how widely the RSA names are known."
+ },
+ "William Kahan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "1989 laureate for floating-point work (IEEE 754). Race fits a numerics specialist."
+ },
+ "Jim Gray": {
+  "member": true,
+  "tier_ok": true,
+  "why": "1998 laureate for transaction processing. Race fits a database specialist."
+ },
+ "Edmund Clarke": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2007 co-laureate for model checking. Race fits a formal-methods specialist."
+ },
+ "Juris Hartmanis": {
+  "member": true,
+  "tier_ok": false,
+  "why": "1993 co-laureate, founder of computational complexity. Heisenbug means deep internals only, but complexity theorists know him by name, so race fits better."
+ },
+ "Herbert Simon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "1975 laureate (AI, with Newell). Known well outside CS too, so memory leak is a reasonable tier."
+ },
+ "Ron Rivest": {
+  "member": true,
+  "tier_ok": false,
+  "why": "2002 laureate (RSA). Adi Shamir, a co-author on the same award, is sampled at null pointer exception, and Rivest is at least as widely known. Memory leak is inconsistent with that."
+ },
+ "Andrew Barto": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Co-laureate with Sutton for reinforcement learning (announced 2025). Memory leak fits AI and ML people who know the name."
+ },
+ "Yann LeCun": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2018 co-laureate for deep learning. Null pointer exception fits a name many people in the field know."
+ },
+ "Yoshua Bengio": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2018 co-laureate for deep learning. Null pointer exception fits a name many people in the field know."
+ }
+}

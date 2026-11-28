@@ -1,0 +1,34 @@
+{
+  "monitoring-system": [
+    {
+      "name": "ELK stack",
+      "aliases": ["ELK"],
+      "judge": "leak",
+      "why": "Named in the scope's log and event analysis sub-kind (Elasticsearch, Logstash, Kibana as one stack); systems people know it"
+    },
+    {
+      "name": "Kibana",
+      "aliases": [],
+      "judge": "npe",
+      "why": "Named in the scope's dashboards sub-kind; a widely known product"
+    },
+    {
+      "name": "Sentry",
+      "aliases": [],
+      "judge": "npe",
+      "why": "Named in the scope's application performance monitoring sub-kind (error tracking); many programmers know it"
+    },
+    {
+      "name": "Scrutiny",
+      "aliases": [],
+      "judge": "race",
+      "why": "Disk SMART monitoring dashboard (batch-00.txt line 210, Repology altsisyphus); a host watcher with a dashboard, known to specialists"
+    },
+    {
+      "name": "GKrellM",
+      "aliases": [],
+      "judge": "race",
+      "why": "Desktop system monitor and named project (batch-00.txt line 68; Wikipedia System monitors); same class as Glances, which the scope lists as In"
+    }
+  ]
+}

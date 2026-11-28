@@ -4,3 +4,44 @@ drafted scripts/bank/scopes/penetration-testing-tool.md (LLM draft: the owner ve
 [penetration-testing-tool] plan: running...
 [penetration-testing-tool] plan: done in 638s
 [penetration-testing-tool] harvest: running...
+
+== pipeline penetration-testing-tool: scripts/bank/pipeline.py penetration-testing-tool
+[penetration-testing-tool] plan: done (skipped)
+[penetration-testing-tool] harvest: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py penetration-testing-tool` exited 1:       ~~~~~~~^^^^^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 106, in listing
+    out = run("gh", "api", f"repos/{spec['repo']}/contents/{spec['path']}", "--jq",
+              f'.[] | select(.type=="{kind}") | .name')
+  File "/Users/axvon/nullion/scripts/harvest.py", line 79, in run
+    raise RuntimeError(f"{' '.join(cmd)} failed ({r.returncode}): {r.stderr.strip()[:400]}")
+RuntimeError: gh api repos/BlackArch/blackarch/contents/packages --jq .[] | select(.type=="dir") | .name failed (1): error connecting to api.github.com
+check your internet connection or https://githubstatus.com
+!! penetration-testing-tool: its plan's sources failed at harvest (`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py penetration-testing-tool` exited 1:       ~~~~~~~^^^^^^
+  File "/Users/); redrafting the plan once
+
+== pipeline penetration-testing-tool (new plan): scripts/bank/pipeline.py penetration-testing-tool --from plan --force
+[penetration-testing-tool] plan: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1228, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1221, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1098, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1073, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1069, in <lambda>
+    fn = {"plan": lambda: stage_plan(run), "harvest": lambda: stage_harvest(run, force), "filter": lambda: stage_filter(run),
+                          ~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 458, in stage_plan
+    {wiki_suggestions(run.cid, b['prompt'])}
+     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 369, in wiki_suggestions
+    r = recall_mod.api({"action": "query", "list": "search", "srsearch": q, "srnamespace": "14", "srlimit": "6"})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=network+scanning+and+recon+penetration+testing+tool&srnamespace=14&srlimit=6&format=json&formatversion=2

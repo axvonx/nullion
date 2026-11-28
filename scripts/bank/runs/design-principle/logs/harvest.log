@@ -2,3 +2,44 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/h
 design-principle: 155 mined lines from 6 sources -> 1 batches in scripts/bank/mined/design-principle
 next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py design-principle  [242s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/harvest.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 138, in main
+    names = wiki_members(cat)
+  File "/Users/axvon/nullion/scripts/harvest.py", line 73, in wiki_members
+    return recall.members(category)[0]
+           ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 115, in members
+    pages += [m["title"] for m in one(s, "page") if m.get("ns") == 0]
+                                  ~~~^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 106, in one
+    r = api({"action": "query", "list": "categorymembers", "cmtitle": cat, "cmtype": kinds, "cmlimit": "500", **cont})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category%3ADesign+awards&cmtype=page&cmlimit=500&format=json&formatversion=2
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py design-principle  [128s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/harvest.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 138, in main
+    names = wiki_members(cat)
+  File "/Users/axvon/nullion/scripts/harvest.py", line 73, in wiki_members
+    return recall.members(category)[0]
+           ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 111, in members
+    top = one(category, "page|subcat")
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 106, in one
+    r = api({"action": "query", "list": "categorymembers", "cmtitle": cat, "cmtype": kinds, "cmlimit": "500", **cont})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category%3ADesign&cmtype=page%7Csubcat&cmlimit=500&format=json&formatversion=2
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py design-principle  [14s, exit 0]
+design-principle: 5591 mined lines from 16 sources -> 5 batches in scripts/bank/mined/design-principle
+next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
+

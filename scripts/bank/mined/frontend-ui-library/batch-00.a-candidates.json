@@ -1,0 +1,36 @@
+{
+  "frontend-ui-library": [
+    {"name": "AngularJS", "aliases": ["Angular.js"], "judge": "npe", "evidence": "angular", "why": "AngularJS 1.x view framework (DefinitelyTyped 'angular' package)"},
+    {"name": "Angular Material", "aliases": [], "judge": "leak", "evidence": "angular-material", "why": "Google's component kit for AngularJS"},
+    {"name": "Angular UI Bootstrap", "aliases": [], "judge": "race", "evidence": "angular-ui-bootstrap", "why": "Bootstrap components rebuilt as AngularJS directives"},
+    {"name": "Angular Gridster", "aliases": [], "judge": "heisenbug", "evidence": "angular-gridster", "why": "draggable dashboard grid widget for AngularJS"},
+    {"name": "Angular Formly", "aliases": [], "judge": "heisenbug", "evidence": "angular-formly", "why": "schema-driven form-building library for AngularJS"},
+    {"name": "AngularStrap", "aliases": [], "judge": "heisenbug", "evidence": "angular-strap", "why": "Bootstrap widgets as AngularJS directives"},
+    {"name": "Backbone", "aliases": ["Backbone.js"], "judge": "npe", "evidence": "backbone", "why": "models, views and routers for browser apps"},
+    {"name": "Backbone.Marionette", "aliases": ["Marionette.js"], "judge": "race", "evidence": "backbone.marionette", "why": "composite-view framework built on Backbone"},
+    {"name": "Backbone.LayoutManager", "aliases": [], "judge": "heisenbug", "evidence": "backbone.layoutmanager", "why": "nested view layout plugin for Backbone"},
+    {"name": "Backgrid", "aliases": [], "judge": "heisenbug", "evidence": "backgrid", "why": "Backbone-based editable grid widget"},
+    {"name": "Bootstrap", "aliases": [], "judge": "off-by-one", "evidence": "bootstrap", "why": "the CSS and component kit from Twitter"},
+    {"name": "Bootstrap Select", "aliases": [], "judge": "race", "evidence": "bootstrap-select", "why": "select-box widget styled for Bootstrap"},
+    {"name": "Bootbox", "aliases": [], "judge": "race", "evidence": "bootbox", "why": "Bootstrap modal dialogs as a JavaScript API"},
+    {"name": "Chosen", "aliases": ["Chosen.js"], "judge": "heisenbug", "evidence": "chosen-js", "why": "enhanced select-box widget for jQuery"},
+    {"name": "Alpine.js", "aliases": [], "judge": "race", "evidence": "alpinejs", "why": "minimal reactive framework written in HTML attributes"},
+    {"name": "AlertifyJS", "aliases": [], "judge": "race", "evidence": "alertify", "why": "dialog and notification widget library"},
+    {"name": "Awesomplete", "aliases": [], "judge": "heisenbug", "evidence": "awesomplete", "why": "lightweight autocomplete widget"},
+    {"name": "Carbon", "aliases": ["carbon-components"], "judge": "leak", "evidence": "carbon-components", "why": "IBM's Carbon Design System component library"},
+    {"name": "Atlaskit", "aliases": [], "judge": "race", "evidence": "atlaskit__layer", "why": "Atlassian's React design-system component packages"},
+    {"name": "App Framework", "aliases": [], "judge": "heisenbug", "evidence": "appframework", "why": "early mobile web UI framework (Intel's App Framework)"},
+    {"name": "CHUI", "aliases": [], "judge": "heisenbug", "evidence": "chui", "why": "mobile web UI framework from the early smartphone era"},
+    {"name": "ChocolateChip-JS", "aliases": [], "judge": "heisenbug", "evidence": "chocolatechipjs", "why": "small DOM library from the early 2010s"}
+  ],
+  "womm_candidates": [
+    {"name": "Alpine.js", "aliases": [], "judge": "race", "evidence": "alpinejs", "why": "the 'I went vanilla but still reactive' pick everyone reaches for"},
+    {"name": "Backbone.Marionette", "aliases": ["Marionette.js"], "judge": "race", "evidence": "backbone.marionette", "why": "the old-school 'I know the real MVC' pick"},
+    {"name": "AngularStrap", "aliases": [], "judge": "heisenbug", "evidence": "angular-strap", "why": "the 'Bootstrap but I don't use Bootstrap' pick"}
+  ],
+  "bitflip_candidates": [
+    {"name": "ChocolateChip-JS", "aliases": [], "judge": "heisenbug", "evidence": "chocolatechipjs", "why": "a DOM library whose name is a cookie joke"},
+    {"name": "CHUI", "aliases": [], "judge": "heisenbug", "evidence": "chui", "why": "a mobile UI kit nobody remembers, from the first smartphone wave"},
+    {"name": "App Framework", "aliases": [], "judge": "heisenbug", "evidence": "appframework", "why": "a vendor's mobile framework that shipped under a generic name"}
+  ]
+}

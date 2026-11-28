@@ -56,10 +56,22 @@
    "finished": "2026-11-28T17:49:48+00:00"
   },
   "links": {
-   "status": "failed",
-   "started": "2026-11-28T17:49:48+00:00",
-   "seconds": 8,
-   "error": "design/links/proposed/home-computer-1980s.json is missing or invalid after two tries (see logs/links.log)"
+   "status": "done",
+   "started": "2026-11-28T19:41:34+00:00",
+   "seconds": 29,
+   "finished": "2026-11-28T19:42:04+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T19:42:04+00:00",
+   "seconds": 35,
+   "finished": "2026-11-28T19:42:39+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T19:42:39+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T19:42:39+00:00"
   }
  },
  "gates": {
@@ -82,6 +94,16 @@
    "stage": "dupes",
    "level": "pass",
    "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "63/69 answers have a verified link (91%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 20/20 with acceptable tier"
   }
  },
  "warnings": [
@@ -128,5 +150,11 @@
   "not_members": 0,
   "report": "design/recall/home-computer-1980s-probe.md"
  },
- "dupes": []
+ "dupes": [],
+ "links": [
+  "63/69 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 5}",
+  "0 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/home-computer-1980s.md"
 }

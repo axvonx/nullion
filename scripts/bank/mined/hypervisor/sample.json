@@ -1,0 +1,108 @@
+[
+ {
+  "name": "PikeOS",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Wind River Helix",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hafnium",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Bareflank",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Parallels Workstation",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "VMware GSX Server",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gunyah",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cloud Hypervisor",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "QNX Hypervisor",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Muen",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "z/VM",
+  "aliases": [
+   "IBM z/VM"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "XenExpress",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Logical Domains",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Nutanix AHV",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HP Integrity VM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OKL4",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "KVM",
+  "aliases": [
+   "Kernel-based Virtual Machine",
+   "Kernel Virtual Machine",
+   "Linux KVM"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "VM/370",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HAXM",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "vmm(4)",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

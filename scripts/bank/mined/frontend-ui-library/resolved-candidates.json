@@ -1,0 +1,62 @@
+{
+  "frontend-ui-library": [
+    {
+      "name": "Angular Gridster",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named draggable dashboard grid library for AngularJS (widget and grid library sub-kind)"
+    },
+    {
+      "name": "Bootstrap Select",
+      "aliases": [],
+      "judge": "race",
+      "why": "named select-box widget library built for Bootstrap, called by its project name"
+    },
+    {
+      "name": "Bootbox",
+      "aliases": [],
+      "judge": "race",
+      "why": "named JavaScript library for Bootstrap modal dialogs, called by its project name"
+    },
+    {
+      "name": "Chosen",
+      "aliases": [
+        "Chosen.js"
+      ],
+      "judge": "race",
+      "why": "named enhanced select-box library for jQuery; Chosen.js is the same name with punctuation"
+    },
+    {
+      "name": "AlertifyJS",
+      "aliases": [
+        "Alertify"
+      ],
+      "judge": "heisenbug",
+      "why": "named dialog and notification widget library for the browser"
+    },
+    {
+      "name": "Awesomplete",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named lightweight autocomplete widget library for the browser"
+    },
+    {
+      "name": "CHUI",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named mobile web UI framework from the early smartphone era"
+    },
+    {
+      "name": "ChocolateChip-JS",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named small DOM library from the early 2010s"
+    },
+    {
+      "name": "Blazor",
+      "aliases": [],
+      "judge": "leak",
+      "why": "named browser UI framework (Microsoft, on WebAssembly); the batch line is its JavaScript interop package"
+    }
+  ]
+}

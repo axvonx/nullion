@@ -1,6 +1,14 @@
 {
  "web-attack": [
   {
+   "name": "cross-site scripting",
+   "aliases": [
+    "XSS",
+    "XSS injection"
+   ],
+   "judge": "off-by-one"
+  },
+  {
    "name": "SQL injection",
    "aliases": [
     "SQLi"
@@ -8,16 +16,88 @@
    "judge": "off-by-one"
   },
   {
-   "name": "Cross-site scripting",
+   "name": "cross-site request forgery",
    "aliases": [
-    "XSS"
+    "CSRF",
+    "XSRF"
    ],
    "judge": "off-by-one"
   },
   {
-   "name": "Path traversal",
+   "name": "clickjacking",
    "aliases": [],
    "judge": "off-by-one"
+  },
+  {
+   "name": "path traversal",
+   "aliases": [
+    "directory traversal"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "command injection",
+   "aliases": [
+    "OS command injection",
+    "shell injection"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "open redirect",
+   "aliases": [
+    "unvalidated redirect"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "XML external entity injection",
+   "aliases": [
+    "XXE",
+    "XXE injection"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "server-side request forgery",
+   "aliases": [
+    "SSRF"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "local file inclusion",
+   "aliases": [
+    "LFI",
+    "file inclusion",
+    "file inclusion vulnerability"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "insecure deserialization",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "insecure direct object reference",
+   "aliases": [
+    "IDOR",
+    "insecure direct object references"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CRLF injection",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "server-side template injection",
+   "aliases": [
+    "SSTI"
+   ],
+   "judge": "leak"
   },
   {
    "name": "LDAP injection",
@@ -25,36 +105,142 @@
    "judge": "leak"
   },
   {
-   "name": "File inclusion",
-   "aliases": [
-    "file inclusion vulnerability",
-    "local file inclusion"
-   ],
-   "judge": "npe"
+   "name": "NoSQL injection",
+   "aliases": [],
+   "judge": "leak"
   },
   {
-   "name": "Shell injection",
-   "aliases": [
-    "command injection"
-   ],
-   "judge": "npe"
+   "name": "XPath injection",
+   "aliases": [],
+   "judge": "leak"
   },
   {
-   "name": "DOM clobbering",
+   "name": "XSLT injection",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GraphQL injection",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Null byte injection",
+   "name": "HTTP parameter pollution",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "prototype pollution",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "mass assignment",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HTTP request smuggling",
+   "aliases": [
+    "request smuggling"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DNS rebinding",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "web cache deception",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XS-Leaks",
+   "aliases": [
+    "XS-Leak"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "credential stuffing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DOM-based XSS",
+   "aliases": [
+    "DOM XSS",
+    "DOM-based cross-site scripting"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DOM clobbering",
    "aliases": [],
    "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "client-side path traversal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tabnabbing",
+   "aliases": [
+    "reverse tabnabbing"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "CSS injection",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CSV injection",
+   "aliases": [
+    "formula injection"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "subdomain takeover",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ORM leak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "server-side include injection",
+   "aliases": [
+    "SSI injection"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LaTeX injection",
+   "aliases": [],
+   "judge": "heisenbug",
    "confidence": "low"
   },
   {
-   "name": "Frame injection",
+   "name": "Zip slip",
    "aliases": [],
-   "judge": "race",
-   "confidence": "low"
+   "judge": "race"
+  },
+  {
+   "name": "XSS worm",
+   "aliases": [],
+   "judge": "race"
   }
  ],
  "_context": {

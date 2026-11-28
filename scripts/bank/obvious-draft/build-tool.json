@@ -1,0 +1,103 @@
+[
+ {
+  "name": "make",
+  "aliases": [
+   "GNU make",
+   "gmake",
+   "nmake",
+   "bmake"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CMake",
+  "aliases": [
+   "Kitware CMake"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Maven",
+  "aliases": [
+   "Apache Maven",
+   "mvn"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Ant",
+  "aliases": [
+   "Apache Ant"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Gradle",
+  "aliases": [
+   "Gradle build"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Rake",
+  "aliases": [
+   "Ruby Rake"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gulp",
+  "aliases": [
+   "gulp.js"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Grunt",
+  "aliases": [
+   "GruntJS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "webpack",
+  "aliases": [
+   "webpack.js"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Rollup",
+  "aliases": [
+   "Rollup.js"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "esbuild",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "sbt",
+  "aliases": [
+   "Scala Build Tool",
+   "simple build tool"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MSBuild",
+  "aliases": [
+   "Microsoft Build Engine"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cargo",
+  "aliases": [
+   "Rust Cargo"
+  ],
+  "tier": "npe"
+ }
+]

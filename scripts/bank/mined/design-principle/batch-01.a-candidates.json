@@ -1,0 +1,26 @@
+{
+  "design-principle": [
+    {"name": "SOLID", "aliases": [], "judge": "off-by-one", "evidence": "SOLID", "why": "named set of five OO design principles, in every textbook"},
+    {"name": "Law of Demeter", "aliases": [], "judge": "npe", "evidence": "Law of Demeter", "why": "named OO coupling principle, widely cited"},
+    {"name": "Open–closed principle", "aliases": [], "judge": "npe", "evidence": "Open–closed principle", "why": "the O in SOLID, named by Meyer"},
+    {"name": "Liskov substitution principle", "aliases": ["Liskov substitution"], "judge": "npe", "evidence": "Liskov substitution principle", "why": "the L in SOLID, named by Liskov"},
+    {"name": "Interface segregation principle", "aliases": ["Interface segregation"], "judge": "leak", "evidence": "Interface segregation principle", "why": "the I in SOLID, named principle"},
+    {"name": "Command–query separation", "aliases": [], "judge": "leak", "evidence": "Command–query separation", "why": "Meyer's named principle for method design"},
+    {"name": "Information hiding", "aliases": [], "judge": "leak", "evidence": "Information hiding", "why": "Parnas's named modularity principle"},
+    {"name": "Convention over configuration", "aliases": ["Convention over code"], "judge": "leak", "evidence": "Convention over configuration (and Convention over Code, same idea, alias)", "why": "named framework design principle from Rails"},
+    {"name": "Three-click rule", "aliases": [], "judge": "leak", "evidence": "Three-click rule", "why": "named web navigation rule of thumb"},
+    {"name": "Worse is better", "aliases": [], "judge": "race", "evidence": "Worse is better", "why": "Gabriel's named design philosophy for software"},
+    {"name": "Package principles", "aliases": [], "judge": "race", "evidence": "Package principles", "why": "Martin's named set of package-design principles"},
+    {"name": "Uniform access principle", "aliases": [], "judge": "heisenbug", "evidence": "Uniform access principle", "why": "Meyer's named principle for uniform attribute and method access"}
+  ],
+  "womm_candidates": [
+    {"name": "Worse is better", "aliases": [], "judge": "race", "evidence": "Worse is better", "why": "the clever-sounding pick everyone reaches for"},
+    {"name": "Information hiding", "aliases": [], "judge": "leak", "evidence": "Information hiding", "why": "sounds deep, everyone reaches for it"},
+    {"name": "Convention over configuration", "aliases": ["Convention over code"], "judge": "leak", "evidence": "Convention over configuration", "why": "a familiar framework slogan dressed up as a principle"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Uniform access principle", "aliases": [], "judge": "heisenbug", "evidence": "Uniform access principle", "why": "Meyer's principle, rarely named outside OO design circles"},
+    {"name": "Package principles", "aliases": [], "judge": "race", "evidence": "Package principles", "why": "Martin's package-cohesion and dependency principles, a delightful deep cut"},
+    {"name": "Worse is better", "aliases": [], "judge": "race", "evidence": "Worse is better", "why": "Gabriel's essay-born design philosophy, a surprising deep cut for a design prompt"}
+  ]
+}

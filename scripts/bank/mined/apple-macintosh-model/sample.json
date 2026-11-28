@@ -1,0 +1,131 @@
+[
+ {
+  "name": "Macintosh IIsi",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "iMac G3",
+  "aliases": [
+   "Apple iMac G3"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Mac Studio",
+  "aliases": [
+   "Apple Mac Studio"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Macintosh Classic",
+  "aliases": [
+   "Mac Classic"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Workgroup Server 95",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Macintosh IIfx",
+  "aliases": [
+   "maciifx"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PowerBook 170",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PowerBook 2400c",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Power Macintosh 8600",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Mac Pro (Late 2013)",
+  "aliases": [
+   "Mac Pro (2013)"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Power Mac G3",
+  "aliases": [
+   "Power Macintosh G3"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MacBook Pro",
+  "aliases": [
+   "Apple MacBook Pro",
+   "MBP"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Power Mac G4 Cube",
+  "aliases": [
+   "Power Macintosh G4 Cube",
+   "G4 Cube"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Performa 6400",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PowerBook Duo 230",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Macintosh 128K",
+  "aliases": [
+   "mac128",
+   "Mac 128K",
+   "128K Mac"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Quadra 605",
+  "aliases": [
+   "Macintosh Quadra 605",
+   "macquadra605"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PowerBook G4 Titanium",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Power Mac G5",
+  "aliases": [
+   "Power Macintosh G5"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Macintosh IIci",
+  "aliases": [
+   "maciici"
+  ],
+  "tier": "Race condition"
+ }
+]

@@ -1,71 +1,55 @@
 {
+ "listings": [
+  {
+   "repo": "torvalds/linux",
+   "path": "Documentation/admin-guide/hw-vuln",
+   "type": "file"
+  },
+  {
+   "repo": "nabla-c0d3/sslyze",
+   "path": "sslyze/plugins",
+   "type": "file"
+  }
+ ],
  "heads": [
   "attack",
-  "cryptanalysis"
+  "cryptanalysis",
+  "oracle"
  ],
  "trees": [
-  "kernel",
-  "src/linux",
-  "src/freebsd",
-  "src/illumos-gate",
-  "src/openjdk",
-  "src/cpython",
-  "src/postgres",
-  "src/win32"
+  "kernel"
  ],
  "wiki": [
   "Category:Cryptography"
  ],
  "covers": {
   "Search and precomputation": [
-   "Category:Cryptography",
-   "kernel",
-   "src/cpython",
-   "src/openjdk"
+   "Category:Cryptography"
   ],
   "Classical cryptanalysis": [
-   "Category:Cryptography",
-   "src/cpython",
-   "src/openjdk"
+   "Category:Cryptography"
   ],
   "Block and stream cipher cryptanalysis": [
-   "Category:Cryptography",
-   "src/cpython",
-   "src/openjdk",
-   "src/illumos-gate"
+   "Category:Cryptography"
   ],
   "Hash and collision attacks": [
-   "Category:Cryptography",
-   "src/cpython",
-   "src/openjdk",
-   "src/illumos-gate",
-   "src/freebsd"
+   "Category:Cryptography"
   ],
   "Public-key attacks": [
-   "Category:Cryptography",
-   "src/cpython",
-   "src/openjdk"
+   "Category:Cryptography"
   ],
   "Oracle and protocol attacks": [
-   "Category:Cryptography",
-   "src/cpython",
-   "src/openjdk",
-   "src/win32",
-   "src/illumos-gate"
+   "nabla-c0d3/sslyze/sslyze/plugins",
+   "Category:Cryptography"
   ],
   "Side-channel and fault attacks": [
-   "Category:Cryptography",
-   "kernel",
-   "src/linux",
-   "src/freebsd",
-   "src/win32"
+   "torvalds/linux/Documentation/admin-guide/hw-vuln",
+   "kernel"
   ]
  },
  "context": [
+  "attack",
   "cryptanalysis",
-  "cipher",
-  "encryption",
-  "crypto",
-  "key"
+  "cipher"
  ]
 }

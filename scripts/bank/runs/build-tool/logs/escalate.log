@@ -1,0 +1,36 @@
+--- gemini via claude:claude-haiku-5-5 call, 38s, exit 0, prompt 3715 chars, stdout 1030 chars
+[13:19:35] Resolved all 11 disputes. Counts: **kept 9, low 2, dropped 0.**
+
+Both files are written: `scripts/bank/mined/build-tool/resolved-candidates.json` and `scripts/bank/mined/build-tool/resolved-aliases.json` (`{}`). I don't have a shell tool here, so I did not run the `python3 -I -c "import json..."` check. I re-read the candidates file and its JSON looks well-formed, but it is unvalidated.
+
+- **Kept (9):** Kbuild, gradle, mk-configure, cbp2make, kas, redo, Tup, Shake, Jam.
+  - `redo` carries `goredo` as a candidate alias, since goredo is one of redo's implementations.
+  - gradle and Tup are named in the scope examples but have no source line. They are marked "memory (no source)" in their evidence, as the rules allow.
+- **Low (2), for a person to decide:**
+  - `slibtool` is a libtool replacement. Libtool is in scope, but slibtool is a wrapper that make invokes rather than a build driver.
+  - `just` is a general command runner, close to Grunt and Gulp. The bare word is also common English.
+- **Dropped (0).**
+
+
+--- gemini via claude:claude-haiku-5-5 call, 31s, exit 0, prompt 3714 chars, stdout 1423 chars
+[13:34:09] Resolved all 7 disputes for `build-tool`: **kept 5, low 2, dropped 0.**
+
+- **Kept:** Rebar, kbuild, Libtool, kas, node-gyp.
+- **Low (to the Inbox for a person):** EasyBuild, Just.
+- **Dropped:** none.
+
+Files written:
+- `scripts/bank/mined/build-tool/resolved-candidates.json`
+- `scripts/bank/mined/build-tool/resolved-aliases.json` (`{}`, no aliases)
+
+Judgement calls:
+- **Libtool** is kept because the scope's generators sub-kind names the autotools explicitly. Judge is npe, from pass a.
+- **EasyBuild** is low. It is an HPC build and install framework, which sits near the scope's "package managers and dependency installers" rule.
+- **Just** is low. It is a general command runner that is often used for builds, so it only fits the scope's "build-oriented task runner" wording.
+- **node-gyp** judge is npe, taken from pass b. Pass a said race.
+- **Rebar** judge is race, not pass a's heisenbug. It is known mainly to Erlang specialists.
+- **kbuild** is kept on pass b's verdict. Pass a dropped it. Its evidence is in `batch-01.txt` (`dev-build/kbuild`, and the opensuse list), so it is not invented.
+
+I did not run the `python3 -I -c "import json..."` check on the two files, because this session has no shell tool. Both files are plain JSON I wrote by hand, and I read the candidates file back to confirm it. The `why` fields include evidence text, since the resolved schema has no separate evidence field.
+
+

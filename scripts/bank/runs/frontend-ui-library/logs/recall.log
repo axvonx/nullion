@@ -1,0 +1,36 @@
+--- haiku call, 30s, exit 0, prompt 3734 chars, stdout 7720 chars
+liases": ["Riot", "RiotJS"], "sub_kind": "view and component libraries", "depth": "deep"},
+{"name": "Solid", "aliases": ["SolidJS", "Solid.js"], "sub_kind": "view and component libraries", "depth": "deep"},
+{"name": "Inferno", "aliases": ["InfernoJS", "Inferno.js"], "sub_kind": "view and component libraries", "depth": "deep"},
+{"name": "Marko", "aliases": ["MarkoJS", "Marko.js"], "sub_kind": "view and component libraries", "depth": "deep"},
+{"name": "Hyperapp", "aliases": ["hyperapp.js", "Hyperapp JS"], "sub_kind": "view and component libraries", "depth": "deep"},
+{"name": "Pure.css", "aliases": ["Pure CSS", "purecss"], "sub_kind": "CSS and styling libraries", "depth": "deep"},
+{"name": "Recoil", "aliases": ["Recoil.js", "RecoilJS"], "sub_kind": "state and data-binding libraries used for UI", "depth": "deep"},
+{"name": "Pinia", "aliases": ["pinia.js", "Vue Pinia"], "sub_kind": "state and data-binding libraries used for UI", "depth": "deep"},
+{"name": "Vuex", "aliases": ["Vuex.js", "Vue Vuex"], "sub_kind": "state and data-binding libraries used for UI", "depth": "deep"},
+{"name": "Sencha Touch", "aliases": ["Touch framework", "Sencha Touch 2"], "sub_kind": "historical and browser-era kits", "depth": "deep"},
+{"name": "Ractive", "aliases": ["Ractive.js", "RactiveJS"], "sub_kind": "view and component libraries", "depth": "deep"},
+{"name": "Shoelace", "aliases": ["Shoelace.style", "Shoelace web components"], "sub_kind": "component kits and design systems", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 16s, exit 0, prompt 4089 chars, stdout 4204 chars
+S styling library, listed among CSS styling libraries."},
+  {"guess": "MobX", "member": true, "name": "MobX", "tier": "leak", "why": "A named state and data-binding library used for UI, given as a leak example in scope."},
+  {"guess": "Zustand", "member": true, "name": "Zustand", "tier": "race", "why": "A named state-management library used for UI state, listed in scope."},
+  {"guess": "Remix", "member": true, "name": "Remix", "tier": "leak", "why": "A named React meta-framework for building web interfaces, listed in scope."},
+  {"guess": "SvelteKit", "member": true, "name": "SvelteKit", "tier": "race", "why": "A named Svelte meta-framework for building web interfaces, listed in scope."},
+  {"guess": "Gatsby", "member": true, "name": "Gatsby", "tier": "leak", "why": "A named React-based meta-framework for building web sites, listed in scope."},
+  {"guess": "Astro", "member": true, "name": "Astro", "tier": "race", "why": "A named meta-framework for building web interfaces, listed in scope."},
+  {"guess": "Semantic UI", "member": true, "name": "Semantic UI", "tier": "heisenbug", "why": "A named CSS and component framework, given as a heisenbug example in scope."},
+  {"guess": "AG Grid", "member": true, "name": "AG Grid", "tier": "race", "why": "A named widget and data-grid library for browser UIs, listed in scope."},
+  {"guess": "Kendo UI", "member": true, "name": "Kendo UI", "tier": "race", "why": "A named widget and component library for browser UIs, listed in scope."}
+]
+```
+
+
+--- haiku call, 13s, exit 0, prompt 4056 chars, stdout 3701 chars
+ true, "name": "SolidJS", "tier": "race", "why": "SolidJS is a named reactive view library for building browser interfaces, and 'Solid' is its usual short name."},{"guess": "Marko", "member": true, "name": "Marko", "tier": "heisenbug", "why": "Marko is a named view library and rendering framework for building web UIs, originally from eBay."},{"guess": "Pure.css", "member": true, "name": "Pure.css", "tier": "heisenbug", "why": "Pure.css is a named small CSS styling library from Yahoo for web interfaces."},{"guess": "Recoil", "member": true, "name": "Recoil", "tier": "race", "why": "Recoil is a named Meta state-management library for React UIs."},{"guess": "Pinia", "member": true, "name": "Pinia", "tier": "race", "why": "Pinia is the named state-management library for Vue, used to drive UI state."},{"guess": "Vuex", "member": true, "name": "Vuex", "tier": "race", "why": "Vuex is the named historical state-management library for Vue front ends."},{"guess": "Sencha Touch", "member": true, "name": "Sencha Touch", "tier": "heisenbug", "why": "Sencha Touch is a named mobile-web JavaScript UI framework from Sencha, now retired."},{"guess": "Ractive", "member": true, "name": "Ractive.js", "tier": "heisenbug", "why": "Ractive.js is a named JavaScript UI library for templating and data-binding in browsers."},{"guess": "Shoelace", "member": true, "name": "Shoelace", "tier": "heisenbug", "why": "Shoelace is a named web component library of UI components built on standard browser APIs."}]
+
+

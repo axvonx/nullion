@@ -4,3 +4,46 @@ FileNotFoundError: [Errno 2] No such file or directory: 'design/links/proposed/i
 $ bash /Users/axvon/nullion/design/links/run.sh ide  [5s, exit 0]
 FileNotFoundError: [Errno 2] No such file or directory: 'design/links/proposed/ide.json'
 
+--- gemini via claude:claude-haiku-5-5 call, 184s, exit 1, prompt 1866 chars, stdout 90 chars
+[12:46:42] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 1 failed: gemini exited 1: [12:46:42] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+--- gemini via claude:claude-haiku-5-5 call, 189s, exit 1, prompt 2063 chars, stdout 90 chars
+[12:49:52] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 2 failed: gemini exited 1: [12:49:52] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+--- gemini via claude:claude-haiku-5-5 call, 184s, exit 1, prompt 2063 chars, stdout 90 chars
+[12:52:55] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 3 failed: gemini exited 1: [12:52:55] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+--- gemini via claude:claude-haiku-5-5 call, 182s, exit 1, prompt 1866 chars, stdout 90 chars
+[12:55:57] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 1 failed: gemini exited 1: [12:55:57] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+--- gemini via claude:claude-haiku-5-5 call, 181s, exit 1, prompt 2063 chars, stdout 90 chars
+[12:58:58] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 2 failed: gemini exited 1: [12:58:58] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+--- gemini via claude:claude-haiku-5-5 call, 181s, exit 1, prompt 2063 chars, stdout 90 chars
+[13:02:00] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 3 failed: gemini exited 1: [13:02:00] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+--- gemini via claude:claude-haiku-5-5 call, 25s, exit 0, prompt 1866 chars, stdout 199 chars
+[13:43:52] 70
+
+I couldn't run the validation command because this session has no shell tool. The count is from my own tally of the 70 answers in the batch, and I checked the file by reading it back.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py ide  [9s, exit 0]
+wikipedia 50/54
+wikipedia 54/54
+53/70 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 4, 'wikipedia disambiguation': 1}
+2 links on other hosts left out → design/links/review.txt
+

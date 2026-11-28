@@ -1,0 +1,24 @@
+{
+ "design-principle": [
+  {
+   "name": "Defence in depth",
+   "aliases": [
+    "Defense in depth"
+   ],
+   "judge": "leak",
+   "evidence": "Defense in depth (computing)",
+   "why": "Saltzer and Schroeder security principle"
+  },
+  {
+   "name": "Data minimization",
+   "aliases": [
+    "Data minimisation"
+   ],
+   "judge": "leak",
+   "evidence": "Data minimization",
+   "why": "GDPR principle; privacy-by-design guidance"
+  }
+ ],
+ "womm_candidates": [],
+ "bitflip_candidates": []
+}

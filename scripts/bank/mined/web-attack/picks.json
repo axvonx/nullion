@@ -1,17 +1,17 @@
 {
  "womm_candidates": [
+  "XS-Leaks",
+  "web cache deception",
+  "tabnabbing",
+  "Tabnabbing",
   "DOM clobbering",
-  "Null byte injection",
-  "Frame injection",
-  "local file inclusion",
-  "LDAP injection",
-  "path traversal"
+  "Prototype pollution"
  ],
  "bitflip_candidates": [
-  "DOM clobbering",
-  "Frame injection",
-  "Null byte injection",
-  "command injection",
-  "LDAP injection"
+  "XSS worm",
+  "Zip slip",
+  "ORM leak",
+  "XSLT injection",
+  "server-side include injection"
  ]
 }

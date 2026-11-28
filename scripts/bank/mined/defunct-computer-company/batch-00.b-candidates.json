@@ -1,0 +1,301 @@
+{
+ "defunct-computer-company": [
+  {
+   "name": "3Com",
+   "aliases": [
+    "3Com Corporation"
+   ],
+   "judge": "npe",
+   "evidence": "3com (drivers/net/ethernet dir name)",
+   "why": "networking maker, absorbed by HP 2010"
+  },
+  {
+   "name": "Adaptec",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "adaptec (drivers/net/ethernet dir name)",
+   "why": "controller maker, absorbed by PMC-Sierra"
+  },
+  {
+   "name": "Agere Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "agere (drivers/net/ethernet dir name)",
+   "why": "chip maker, merged into LSI then Broadcom"
+  },
+  {
+   "name": "Altera",
+   "aliases": [
+    "Altera Corporation"
+   ],
+   "judge": "race",
+   "evidence": "altera (drivers/net/ethernet dir name)",
+   "why": "FPGA maker, acquired by Intel 2015"
+  },
+  {
+   "name": "Aquantia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "aquantia (drivers/net/ethernet dir name)",
+   "why": "network chip maker, acquired by Marvell"
+  },
+  {
+   "name": "Atheros Communications",
+   "aliases": [
+    "Atheros"
+   ],
+   "judge": "race",
+   "evidence": "atheros (drivers/net/ethernet dir name)",
+   "why": "wireless chip maker, acquired by Qualcomm"
+  },
+  {
+   "name": "Brocade Communications Systems",
+   "aliases": [
+    "Brocade"
+   ],
+   "judge": "leak",
+   "evidence": "brocade (drivers/net/ethernet dir name)",
+   "why": "SAN switch maker, acquired by Broadcom"
+  },
+  {
+   "name": "Calxeda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "calxeda (drivers/net/ethernet dir name)",
+   "why": "ARM server chip startup, shut down 2013"
+  },
+  {
+   "name": "Cavium",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cavium (drivers/net/ethernet dir name)",
+   "why": "network chip maker, acquired by Marvell"
+  },
+  {
+   "name": "Cortina Systems",
+   "aliases": [
+    "Cortina"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cortina (drivers/net/ethernet dir name)",
+   "why": "networking chip maker, acquired by Inphi"
+  },
+  {
+   "name": "Digital Equipment Corporation",
+   "aliases": [
+    "DEC"
+   ],
+   "judge": "off-by-one",
+   "evidence": "dec (drivers/net/ethernet dir name)",
+   "why": "minicomputer maker, acquired by Compaq 1998"
+  },
+  {
+   "name": "Emulex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "emulex (drivers/net/ethernet dir name)",
+   "why": "HBA maker, acquired by Broadcom 2016"
+  },
+  {
+   "name": "EZchip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ezchip (drivers/net/ethernet dir name)",
+   "why": "network processor maker, acquired by Mellanox"
+  },
+  {
+   "name": "Freescale Semiconductor",
+   "aliases": [
+    "Freescale"
+   ],
+   "judge": "race",
+   "evidence": "freescale (drivers/net/ethernet dir name)",
+   "why": "chip maker, merged into NXP 2015"
+  },
+  {
+   "name": "Mellanox Technologies",
+   "aliases": [
+    "Mellanox"
+   ],
+   "judge": "leak",
+   "evidence": "mellanox (drivers/net/ethernet dir name)",
+   "why": "InfiniBand maker, acquired by Nvidia"
+  },
+  {
+   "name": "Micrel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "micrel (drivers/net/ethernet dir name)",
+   "why": "analog chip maker, acquired by Microchip"
+  },
+  {
+   "name": "Microsemi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mscc (drivers/net/ethernet dir name)",
+   "why": "chip maker, acquired by Microchip 2018"
+  },
+  {
+   "name": "Myricom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "myricom (drivers/net/ethernet dir name)",
+   "why": "Myrinet network maker, merged into CSPI"
+  },
+  {
+   "name": "National Semiconductor",
+   "aliases": [
+    "NatSemi"
+   ],
+   "judge": "npe",
+   "evidence": "natsemi (drivers/net/ethernet dir name)",
+   "why": "chip maker, acquired by Texas Instruments"
+  },
+  {
+   "name": "P.A. Semi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pasemi (drivers/net/ethernet dir name)",
+   "why": "PA Semi, acquired by Apple 2008"
+  },
+  {
+   "name": "Pensando Systems",
+   "aliases": [
+    "Pensando"
+   ],
+   "judge": "race",
+   "evidence": "pensando (drivers/net/ethernet dir name)",
+   "why": "DPU maker, acquired by AMD"
+  },
+  {
+   "name": "QLogic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "qlogic (drivers/net/ethernet dir name)",
+   "why": "HBA maker, merged into Cavium"
+  },
+  {
+   "name": "Seeq Technology",
+   "aliases": [
+    "SEEQ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "seeq (drivers/net/ethernet dir name)",
+   "why": "Ethernet chip maker, acquired by Lattice"
+  },
+  {
+   "name": "Silicon Graphics",
+   "aliases": [
+    "SGI"
+   ],
+   "judge": "race",
+   "evidence": "sgi (drivers/net/ethernet dir name)",
+   "why": "workstation maker, bankrupt 2009, absorbed"
+  },
+  {
+   "name": "Standard Microsystems Corporation",
+   "aliases": [
+    "SMSC"
+   ],
+   "judge": "leak",
+   "evidence": "smsc (drivers/net/ethernet dir name)",
+   "why": "chip maker, acquired by Microchip 2012"
+  },
+  {
+   "name": "Sun Microsystems",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "sun (drivers/net/ethernet dir name)",
+   "why": "workstation maker, acquired by Oracle 2010"
+  },
+  {
+   "name": "Tundra Semiconductor",
+   "aliases": [
+    "Tundra"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tundra (drivers/net/ethernet dir name)",
+   "why": "bridge chip maker, acquired by IDT"
+  },
+  {
+   "name": "Xilinx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "xilinx (drivers/net/ethernet dir name)",
+   "why": "FPGA maker, acquired by AMD 2022"
+  },
+  {
+   "name": "Xircom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xircom (drivers/net/ethernet dir name)",
+   "why": "PC card NIC maker, acquired by Intel"
+  },
+  {
+   "name": "Solarflare Communications",
+   "aliases": [
+    "Solarflare"
+   ],
+   "judge": "race",
+   "evidence": "sfc (drivers/net/ethernet dir name)",
+   "why": "NIC maker, acquired by Xilinx 2019"
+  },
+  {
+   "name": "Applied Micro Circuits",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "apm (drivers/net/ethernet dir name)",
+   "why": "X-Gene maker, acquired by MACOM"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Calxeda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "calxeda (drivers/net/ethernet dir name)",
+   "why": "ARM server chip startup, shut down 2013"
+  },
+  {
+   "name": "Tundra Semiconductor",
+   "aliases": [
+    "Tundra"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tundra (drivers/net/ethernet dir name)",
+   "why": "bridge chip maker, acquired by IDT"
+  },
+  {
+   "name": "P.A. Semi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pasemi (drivers/net/ethernet dir name)",
+   "why": "PA Semi, acquired by Apple 2008"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Seeq Technology",
+   "aliases": [
+    "SEEQ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "seeq (drivers/net/ethernet dir name)",
+   "why": "Ethernet chip maker, acquired by Lattice"
+  },
+  {
+   "name": "Myricom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "myricom (drivers/net/ethernet dir name)",
+   "why": "Myrinet network maker, merged into CSPI"
+  },
+  {
+   "name": "Xircom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xircom (drivers/net/ethernet dir name)",
+   "why": "PC card NIC maker, acquired by Intel"
+  }
+ ]
+}

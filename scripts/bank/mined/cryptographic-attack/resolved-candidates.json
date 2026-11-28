@@ -1,0 +1,90 @@
+{
+ "cryptographic-attack": [
+  {
+   "name": "Spectre",
+   "aliases": ["Spectre attack"],
+   "judge": "race",
+   "evidence": "spectre (hw-vuln file name); kernel: \"spectre attack\"",
+   "why": "transient-execution side channel that leaks keys; named attack family in the kernel's hw-vuln docs"
+  },
+  {
+   "name": "rubber-hose cryptanalysis",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "evidence": "Rubber-hose cryptanalysis",
+   "why": "named key-extraction method by coercion; sits close to the out-of-scope social engineering, so a person should rule on it"
+  },
+  {
+   "name": "Davies attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Davies attack",
+   "why": "named DES attack from the literature (Davies and Price)"
+  },
+  {
+   "name": "pre-play attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "evidence": "Pre-play attack",
+   "why": "crypto-specific named attack on non-interactive protocols; niche term, so a person should confirm it"
+  },
+  {
+   "name": "bit-flipping attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bit-flipping attack",
+   "why": "named malleability attack on CBC and stream ciphers"
+  },
+  {
+   "name": "POODLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "POODLE",
+   "why": "named SSL 3.0 downgrade/oracle attack; the scope lists it under downgrade attacks"
+  },
+  {
+   "name": "gardening (cryptanalysis)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gardening (cryptanalysis)",
+   "why": "named cryptanalysis method from the codebreaking literature"
+  },
+  {
+   "name": "Meltdown",
+   "aliases": ["Meltdown attack"],
+   "judge": "race",
+   "evidence": "kernel: \"meltdown attack\"",
+   "why": "out-of-order execution memory leak; named attack, not a CVE"
+  },
+  {
+   "name": "MDS attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"mds attack\"",
+   "why": "microarchitectural data sampling family, named attack in the kernel docs"
+  },
+  {
+   "name": "TAA attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"taa attack\"",
+   "why": "TSX asynchronous abort leak, named attack in the kernel docs"
+  },
+  {
+   "name": "BHI attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"bhi attack\"",
+   "why": "branch history injection side channel, named attack in the kernel docs"
+  },
+  {
+   "name": "VMSCAPE attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"vmscape attack\"",
+   "why": "cross-VM branch predictor leak, named attack in the kernel docs"
+  }
+ ]
+}

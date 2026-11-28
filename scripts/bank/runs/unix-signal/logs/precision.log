@@ -1,0 +1,36 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-signal sample  [0s, exit 0]
+unix-signal: sampled 20 of 52 unconfirmed answers -> scripts/bank/mined/unix-signal/sample.json
+
+--- haiku call, 231s, exit 1, prompt 6484 chars, stdout 90 chars
+[12:35:56] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 1 failed: haiku exited 1: [12:35:56] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+--- haiku call, 189s, exit 1, prompt 6680 chars, stdout 90 chars
+[12:39:05] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 2 failed: haiku exited 1: [12:39:05] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-signal sample  [0s, exit 0]
+unix-signal: sampled 20 of 52 unconfirmed answers -> scripts/bank/mined/unix-signal/sample.json
+
+--- haiku call, 190s, exit 1, prompt 6484 chars, stdout 90 chars
+[12:42:15] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 1 failed: haiku exited 1: [12:42:15] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+--- haiku call, 190s, exit 1, prompt 6680 chars, stdout 90 chars
+[12:45:25] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 2 failed: haiku exited 1: [12:45:25] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-signal sample  [0s, exit 0]
+unix-signal: sampled 20 of 52 unconfirmed answers -> scripts/bank/mined/unix-signal/sample.json
+
+--- haiku call, 25s, exit 0, prompt 6484 chars, stdout 3335 chars
+ same as SIGUSR1. Alias USR2 is fine."},"SIGGRANT": {"member": true, "tier_ok": true, "why": "HP-UX signal from its HFT/hardware-grant family in signal.h. Real but niche, so Heisenbug fits. Source quoted in batch line; I'm confident from memory of HP-UX headers, not from a corpus."},"SIGKAP": {"member": false, "tier_ok": true, "why": "Not confident it is defined in any Unix signal header or man page, and the rule says to reject when unsure. Cannot confirm from the batch file."},"SIGLIBRT": {"member": false, "tier_ok": true, "why": "Not confident a signal of this name is defined in illumos/Solaris signal.h or signal(7). Rejected under the strict-when-unsure rule."},"SIGINT": {"member": true, "tier_ok": true, "why": "POSIX signal in signal(7), sent by Ctrl-C. Everyone names it first, so Off-by-one fits. Alias INT is fine."},"SIGWINCH": {"member": true, "tier_ok": true, "why": "Terminal window-size signal in signal(7). Named in the scope's npe examples. Alias WINCH is fine."},"SIGXCPU": {"member": true, "tier_ok": true, "why": "Resource-limit signal in signal(7), named in the scope's leak examples. Alias XCPU is fine."},"SIGTRAP": {"member": true, "tier_ok": true, "why": "Trap signal in signal(7), used by debuggers. Leak is deep but fair for systems and debugging people. The alias TRAP is a common English word and should be dropped."},"SIGTTIN": {"member": true, "tier_ok": true, "why": "Job-control signal in signal(7). Memory leak fits for systems people. Alias TTIN is fine."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-signal score  [0s, exit 0]
+unix-signal: precision 90% (18/20), tier ok 18/20
+

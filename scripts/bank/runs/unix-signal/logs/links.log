@@ -4,3 +4,15 @@ FileNotFoundError: [Errno 2] No such file or directory: 'design/links/proposed/u
 $ bash /Users/axvon/nullion/design/links/run.sh unix-signal  [8s, exit 0]
 FileNotFoundError: [Errno 2] No such file or directory: 'design/links/proposed/unix-signal.json'
 
+--- gemini via claude:claude-haiku-5-5 call, 28s, exit 0, prompt 1898 chars, stdout 187 chars
+[12:31:14] 56
+
+I couldn't run the validation command because this session has no shell tool. The 56 is my count of the answer keys in the file, which matches the 56 answers in the batch.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py unix-signal  [50s, exit 0]
+wikipedia 2/2
+34/56 answers linked across 1 categories
+dropped as broken: {'wikipedia disambiguation': 1}
+0 links on other hosts left out → design/links/review.txt
+

@@ -88,11 +88,115 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## unix-signal
+_Name a Unix signal_
+
+Works on my machine:
+- [ ] SIGSTKFLT
+- [ ] SIGEMT
+- [ ] SIGINFO
+- [ ] other: 
+
+Bit Flip:
+- [ ] SIGLIBRT
+- [ ] SIGTHR
+- [ ] SIGLWP
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 672 |
+| harvest | done | 136 |
+| filter | done | 58 |
+| compare | done | 0 |
+| escalate | done | 31 |
+| merge | done | 12 |
+| obvious | done | 21 |
+| recall | done | 15 |
+| dupes | done | 0 |
+| links | failed | 16 |
+| precision | pending |  |
+| report | pending |  |
+
+## unix-signal
+_Name a Unix signal_
+
+Works on my machine:
+- [ ] SIGSTKFLT
+- [ ] SIGEMT
+- [ ] SIGINFO
+- [ ] other: 
+
+Bit Flip:
+- [ ] SIGLIBRT
+- [ ] SIGTHR
+- [ ] SIGLWP
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 672 |
+| harvest | done | 136 |
+| filter | done | 58 |
+| compare | done | 0 |
+| escalate | done | 31 |
+| merge | done | 12 |
+| obvious | done | 21 |
+| recall | done | 15 |
+| dupes | done | 0 |
+| links | done | 79 |
+| precision | failed | 420 |
+| report | pending |  |
+
+## unix-signal
+_Name a Unix signal_
+
+Works on my machine:
+- [ ] SIGSTKFLT
+- [ ] SIGEMT
+- [ ] SIGINFO
+- [ ] other: 
+
+Bit Flip:
+- [ ] SIGLIBRT
+- [ ] SIGTHR
+- [ ] SIGLWP
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 672 |
+| harvest | done | 136 |
+| filter | done | 58 |
+| compare | done | 0 |
+| escalate | done | 31 |
+| merge | done | 12 |
+| obvious | done | 21 |
+| recall | done | 15 |
+| dupes | done | 0 |
+| links | done | 79 |
+| precision | failed | 380 |
+| report | pending |  |
+
+## Precision sample
+
+18/20 sampled answers are members (90%); 18/20 also have an acceptable tier. Not members: SIGKAP (Not confident it is defined in any Unix signal header or man page, and the rule says to reject when unsure. Cannot confirm from the batch file.), SIGLIBRT (Not confident a signal of this name is defined in illumos/Solaris signal.h or signal(7). Rejected under the strict-when-unsure rule.).
+
 ## Pipeline report
 
-Generated 2026-11-28 17:22 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage links failed: design/links/proposed/unix-signal.json is missing or invalid after two tries (see logs/links.log)**
+Generated 2026-11-28 19:08 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/unix-signal.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -107,6 +211,8 @@ Needs a human look:
 | obvious coverage | PASS | 31/31 obvious answers accepted |
 | head recall | PASS | 57/59 real probe answers playable (97%); 0 Inbox-only, 2 added to the Inbox; misses: SIGPRIO, SIGXRES (design/recall/unix-signal-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | PASS | 34/56 answers have a verified link (61%); prompt link yes |
+| precision | PASS | 18/20 sampled answers are members (90%), 18/20 with acceptable tier |
 | answer count | PASS | 56 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
@@ -159,6 +265,6 @@ Bit Flip:
 | obvious | done | 21 |
 | recall | done | 15 |
 | dupes | done | 0 |
-| links | failed | 16 |
-| precision | pending |  |
-| report | pending |  |
+| links | done | 79 |
+| precision | done | 25 |
+| report | running |  |

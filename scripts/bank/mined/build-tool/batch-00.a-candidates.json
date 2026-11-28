@@ -1,0 +1,40 @@
+{
+  "build-tool": [
+    {"name": "make", "aliases": ["GNU make", "gmake"], "judge": "off-by-one", "evidence": "make (line 1152, opensuse Development/Tools/Building); gmake (line 1017, Repology build-tools)", "why": "the make family's name; everyone knows it"},
+    {"name": "CMake", "aliases": [], "judge": "off-by-one", "evidence": "cmake (line 1008, Repology build-tools; line 530, spack packages)", "why": "generator that most C and C++ projects use"},
+    {"name": "Maven", "aliases": [], "judge": "off-by-one", "evidence": "maven (line 1155, opensuse Development/Tools/Building)", "why": "standard JVM build tool"},
+    {"name": "Ant", "aliases": [], "judge": "off-by-one", "evidence": "ant (line 1057, opensuse Development/Tools/Building; line 101, spack packages)", "why": "Apache Ant, the classic Java build tool"},
+    {"name": "Autoconf", "aliases": [], "judge": "npe", "evidence": "autoconf (line 1002, Repology build-tools; line 208, spack packages)", "why": "writes the configure scripts that autotools projects ship"},
+    {"name": "Automake", "aliases": [], "judge": "leak", "evidence": "automake (line 1003, Repology build-tools; line 215, spack packages)", "why": "generates Makefile.in for the autotools chain"},
+    {"name": "Libtool", "aliases": [], "judge": "leak", "evidence": "libtool (line 1024, Repology build-tools; line 1150, opensuse)", "why": "autotools library-building generator"},
+    {"name": "Bazel", "aliases": [], "judge": "npe", "evidence": "bazel (line 1004, Repology build-tools; line 255, spack packages)", "why": "Google's hermetic monorepo builder"},
+    {"name": "Ninja", "aliases": [], "judge": "npe", "evidence": "ninja (line 1029, Repology build-tools; line 1165, opensuse)", "why": "low-level builder that CMake and Meson drive"},
+    {"name": "Meson", "aliases": [], "judge": "npe", "evidence": "meson (line 1028, Repology build-tools; line 1157, opensuse)", "why": "Python-based build system generator"},
+    {"name": "SCons", "aliases": [], "judge": "npe", "evidence": "scons (line 1050, Repology build-tools; line 1204, opensuse)", "why": "Python-based build tool with its own build description language"},
+    {"name": "Waf", "aliases": [], "judge": "heisenbug", "evidence": "waf (line 1216, opensuse Development/Tools/Building)", "why": "Python build system from the Samba and Ardour world"},
+    {"name": "BuildStream", "aliases": [], "judge": "race", "evidence": "buildstream (line 1091, opensuse Development/Tools/Building)", "why": "GNOME-adjacent build orchestrator for element graphs"},
+    {"name": "bmake", "aliases": ["BSD make"], "judge": "race", "evidence": "bmake (line 1085, opensuse Development/Tools/Building; line 323, spack packages)", "why": "NetBSD and FreeBSD make, portable make from the BSD line"},
+    {"name": "remake", "aliases": [], "judge": "heisenbug", "evidence": "remake (line 1203, opensuse Development/Tools/Building)", "why": "GNU make fork with a debugger"},
+    {"name": "GYP", "aliases": ["Generate Your Projects"], "judge": "race", "evidence": "gyp (line 1141, opensuse Development/Tools/Building)", "why": "Chromium and Node.js project generator"},
+    {"name": "Premake", "aliases": ["premake4"], "judge": "race", "evidence": "premake4 (line 1195, opensuse Development/Tools/Building)", "why": "Lua-scripted project generator"},
+    {"name": "Rebar", "aliases": [], "judge": "heisenbug", "evidence": "erlang-rebar (line 1132, opensuse Development/Tools/Building)", "why": "the original Erlang build tool"},
+    {"name": "Rebar3", "aliases": [], "judge": "race", "evidence": "erlang-rebar3 (line 1133, opensuse Development/Tools/Building)", "why": "the Erlang build tool most Erlang projects use now"},
+    {"name": "Leiningen", "aliases": [], "judge": "race", "evidence": "leiningen (line 1149, opensuse Development/Tools/Building)", "why": "Clojure build tool"},
+    {"name": "NAnt", "aliases": [], "judge": "race", "evidence": "nant (line 1164, opensuse Development/Tools/Building)", "why": "XML-driven .NET build tool"},
+    {"name": "Bam", "aliases": [], "judge": "heisenbug", "evidence": "bam (line 1068, opensuse Development/Tools/Building)", "why": "Lua-based build tool"},
+    {"name": "Imake", "aliases": [], "judge": "heisenbug", "evidence": "imake (line 1146, opensuse Development/Tools/Building)", "why": "X11 tool that generates Makefiles from templates"},
+    {"name": "icmake", "aliases": [], "judge": "heisenbug", "evidence": "icmake (line 1145, opensuse Development/Tools/Building)", "why": "make replacement with its own C-like build language"},
+    {"name": "Justbuild", "aliases": [], "judge": "heisenbug", "evidence": "justbuild (line 1023, Repology build-tools)", "why": "hermetic build system from the Just-based family"},
+    {"name": "mk-configure", "aliases": [], "judge": "heisenbug", "evidence": "mk-configure (line 1161, opensuse Development/Tools/Building)", "why": "make-based build framework"}
+  ],
+  "womm_candidates": [
+    {"name": "Waf", "aliases": [], "judge": "heisenbug", "evidence": "waf (line 1216, opensuse Development/Tools/Building)", "why": "quirky Python build system that people name to look clever"},
+    {"name": "Premake", "aliases": ["premake4"], "judge": "race", "evidence": "premake4 (line 1195, opensuse Development/Tools/Building)", "why": "Lua-scripted generator that reads as a deliberate pick"},
+    {"name": "BuildStream", "aliases": [], "judge": "race", "evidence": "buildstream (line 1091, opensuse Development/Tools/Building)", "why": "sounds niche but is well documented, so it looks clever"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Imake", "aliases": [], "judge": "heisenbug", "evidence": "imake (line 1146, opensuse Development/Tools/Building)", "why": "an X11 template-to-Makefile generator nobody remembers"},
+    {"name": "icmake", "aliases": [], "judge": "heisenbug", "evidence": "icmake (line 1145, opensuse Development/Tools/Building)", "why": "a make replacement with a C-like build language"},
+    {"name": "mk-configure", "aliases": [], "judge": "heisenbug", "evidence": "mk-configure (line 1161, opensuse Development/Tools/Building)", "why": "a make-based framework most build people have never heard of"}
+  ]
+}

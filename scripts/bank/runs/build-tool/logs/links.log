@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 29s, exit 0, prompt 1894 chars, stdout 249 chars
+[13:36:16] 79
+
+I could not run the validation command because this session has no shell tool. The count is from my own read of the batch file: 79 answers, and I wrote 79 keys to `design/links/proposed/build-tool.json`. The JSON has not been parsed.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py build-tool  [46s, exit 0]
+wikipedia 11/11
+26/79 answers linked across 1 categories
+dropped as broken: {'wikipedia disambiguation': 1}
+47 links on other hosts left out → design/links/review.txt
+

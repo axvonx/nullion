@@ -1,0 +1,187 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: monitoring.
+
+## monitoring-system
+
+52 candidates; 29 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Hyperic ⚠ counts said npe | 0 | 15 | 86 | 0.80 | race | judge (override) | race | — |
+| Grafana | 0 | 6 | 20 | 0.78 | npe | counts | off-by-one | — |
+| Prometheus | 0 | 4 | 23 | 0.73 | npe | counts | off-by-one | — |
+| Glances | 0 | 4 | 19 | 0.71 | npe | counts | leak | — |
+| Nagios | 0 | 6 | 4 | 0.60 | off-by-one | judge | off-by-one | — |
+| Ganglia | 0 | 6 | 3 | 0.57 | leak | judge | leak | — |
+| Graphite | 0 | 6 | 3 | 0.57 | npe | judge | npe | — |
+| Scrutiny | 0 | 1 | 37 | 0.54 | leak | counts | race | — |
+| Monit | 0 | 8 | 1 | 0.49 | womm | pin | leak | — |
+| Riemann | 0 | 2 | 4 | 0.43 | womm | pin | heisenbug | — |
+| Splunk | 0 | 1 | 5 | 0.37 | off-by-one | judge | off-by-one | — |
+| CloudWatch | 0 | 2 | 1 | 0.31 | npe | judge | npe | — |
+| Honeycomb | 0 | 1 | 2 | 0.28 | race | judge | race | — |
+| Zabbix | 0 | 1 | 1 | 0.23 | off-by-one | judge | off-by-one | — |
+| Big Brother | 0 | 1 | 1 | 0.23 | heisenbug | judge | heisenbug | — |
+| Dynatrace | 0 | 2 | 0 | 0.23 | npe | judge | npe | — |
+| Kibana | 0 | 0 | 4 | 0.20 | npe | judge | npe | — |
+| Grafana Loki | 0 | 1 | 0 | 0.14 | race | judge | race | — |
+| Datadog | 0 | 0 | 2 | 0.14 | npe | judge | npe | — |
+| Sentry | 0 | 0 | 2 | 0.14 | npe | judge | npe | — |
+| New Relic | 0 | 0 | 1 | 0.09 | npe | judge | npe | — |
+| ELK stack | 0 | 0 | 1 | 0.09 | leak | judge | leak | — |
+| Icinga ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Checkmk ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Munin | 0 | 0 | 0 | 0.00 | womm | pin | npe | — |
+| Netdata ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| MRTG ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Cacti ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SmokePing ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| collectd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Xymon ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Observium ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Alerta ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Gatus ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Performance Co-Pilot | 0 | 0 | 0 | 0.00 | bitflip | pin | race | — |
+| Pandora FMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Octopussy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Stackdriver ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Big Sister ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Monitorix ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Shinken ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Sensu ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Uptime Kuma ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| LibreNMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| OpenNMS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Zenoss ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Graylog ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Jaeger ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Zipkin ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| AppDynamics ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Pingdom ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| GKrellM ⚠ no evidence | 1 | 0 | 0 | 0.00 | race | judge | race | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Hyperic (counts said npe, now race)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## monitoring-system
+_Name a monitoring system_
+
+Works on my machine:
+- [ ] Monit
+- [ ] Glances
+- [ ] Munin
+- [ ] Riemann
+- [ ] other: 
+
+Bit Flip:
+- [ ] Big Sister
+- [ ] Octopussy
+- [ ] Performance Co-Pilot
+- [ ] Monitorix
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 55 |
+| harvest | done | 9 |
+| filter | done | 63 |
+| compare | done | 0 |
+| escalate | done | 21 |
+| merge | done | 11 |
+| obvious | done | 17 |
+| recall | failed | 47 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 16/20 also have an acceptable tier. Not members: GKrellM (Desktop panel that watches only the local machine, close to the top/htop Out ruling. Membership is unsure; batch line not checked. Race condition is plausible for a niche tool.).
+
+## Pipeline report
+
+Generated 2026-11-28 20:18 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/monitoring-system.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Performance Co-Pilot; Monit, Munin, Riemann): the owner vets them
+- scripts/bank/obvious-draft/monitoring-system.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 50, pass B kept 50 of 481 harvested lines |
+| obvious coverage | PASS | 17/17 obvious answers accepted |
+| head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/monitoring-system-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 28/67 answers have a verified link (42%); prompt link yes |
+| precision | PASS | 19/20 sampled answers are members (95%), 16/20 with acceptable tier |
+| answer count | PASS | 67 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 3 | 3 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 14 | 14 |
+| Memory leak | 11 | 11 |
+| Race condition | 22 | 22 |
+| Heisenbug | 13 | 13 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 0.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## monitoring-system
+_Name a monitoring system_
+
+Works on my machine:
+- [ ] Monit
+- [ ] Glances
+- [ ] Munin
+- [ ] Riemann
+- [ ] other: 
+
+Bit Flip:
+- [ ] Big Sister
+- [ ] Octopussy
+- [ ] Performance Co-Pilot
+- [ ] Monitorix
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 55 |
+| harvest | done | 9 |
+| filter | done | 63 |
+| compare | done | 0 |
+| escalate | done | 21 |
+| merge | done | 11 |
+| obvious | done | 17 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | done | 27 |
+| precision | done | 25 |
+| report | running |  |

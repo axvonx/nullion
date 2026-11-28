@@ -1,0 +1,117 @@
+[
+ {
+  "name": "Prometheus",
+  "aliases": [
+   "Prometheus Monitoring"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "GKrellM",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SmokePing",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Nagios",
+  "aliases": [
+   "Nagios Core",
+   "Nagios XI"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Xymon",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Naemon",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Icinga",
+  "aliases": [
+   "icinga2",
+   "Icinga Web 2"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Ganglia",
+  "aliases": [
+   "Ganglia Monitoring"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "HP OpenView",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cabot",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hawkular",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Zabbix",
+  "aliases": [
+   "Zabbix Server"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Big Sister",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Pingdom",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "LibreNMS",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Jaeger",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Scrutiny",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Graylog",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Graphite",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CloudWatch",
+  "aliases": [
+   "Amazon CloudWatch",
+   "AWS CloudWatch"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

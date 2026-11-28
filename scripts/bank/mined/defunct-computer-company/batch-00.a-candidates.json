@@ -1,0 +1,44 @@
+{
+  "defunct-computer-company": [
+    {"name": "3Com", "aliases": [], "judge": "npe", "evidence": "source torvalds/linux/drivers/net/ethernet dir: 3com", "why": "NIC maker absorbed by HP in 2010; brand since retired"},
+    {"name": "Adaptec", "aliases": [], "judge": "leak", "evidence": "source torvalds/linux/drivers/net/ethernet dir: adaptec", "why": "SCSI and RAID maker; storage business sold to PMC-Sierra, name only survives under Microchip"},
+    {"name": "Agere Systems", "aliases": [], "judge": "race", "evidence": "source torvalds/linux/drivers/net/ethernet dir: agere", "why": "Lucent spin-off chip maker, acquired by LSI in 2007"},
+    {"name": "Altera", "aliases": [], "judge": "leak", "evidence": "source torvalds/linux/drivers/net/ethernet dir: altera", "why": "FPGA maker acquired by Intel in 2015; name kept only as a division"},
+    {"name": "Applied Micro Circuits", "aliases": [], "judge": "race", "evidence": "source torvalds/linux/drivers/net/ethernet dir: apm", "why": "ARM server chip maker (X-Gene), acquired by MACOM in 2017"},
+    {"name": "Aquantia", "aliases": [], "judge": "race", "evidence": "source torvalds/linux/drivers/net/ethernet dir: aquantia", "why": "multi-gigabit Ethernet PHY maker, acquired by Marvell in 2019"},
+    {"name": "Atheros Communications", "aliases": [], "judge": "leak", "evidence": "source torvalds/linux/drivers/net/ethernet dir: atheros", "why": "WiFi chipset maker acquired by Qualcomm in 2011"},
+    {"name": "Brocade Communications Systems", "aliases": [], "judge": "leak", "evidence": "source torvalds/linux/drivers/net/ethernet dir: brocade", "why": "storage networking maker acquired by Broadcom in 2017"},
+    {"name": "Calxeda", "aliases": [], "judge": "race", "evidence": "source torvalds/linux/drivers/net/ethernet dir: calxeda", "why": "ARM server SoC startup that shut down in 2013"},
+    {"name": "Cavium", "aliases": [], "judge": "race", "evidence": "source torvalds/linux/drivers/net/ethernet dir: cavium", "why": "ThunderX ARM server chip maker, merged into Marvell in 2018"},
+    {"name": "Cortina Systems", "aliases": [], "judge": "heisenbug", "evidence": "source torvalds/linux/drivers/net/ethernet dir: cortina", "why": "networking chip maker absorbed by Inphi, later Marvell"},
+    {"name": "Digital Equipment Corporation", "aliases": ["DEC"], "judge": "off-by-one", "evidence": "source torvalds/linux/drivers/net/ethernet dir: dec", "why": "minicomputer maker absorbed by Compaq in 1998"},
+    {"name": "Emulex", "aliases": [], "judge": "leak", "evidence": "source torvalds/linux/drivers/net/ethernet dir: emulex", "why": "HBA and network adapter maker acquired by Broadcom in 2016"},
+    {"name": "EZchip Semiconductor", "aliases": [], "judge": "race", "evidence": "source torvalds/linux/drivers/net/ethernet dir: ezchip", "why": "network processor maker acquired by Mellanox in 2016"},
+    {"name": "Freescale Semiconductor", "aliases": [], "judge": "leak", "evidence": "source torvalds/linux/drivers/net/ethernet dir: freescale", "why": "spun off from Motorola; merged into NXP in 2015"},
+    {"name": "Mellanox Technologies", "aliases": [], "judge": "leak", "evidence": "source torvalds/linux/drivers/net/ethernet dir: mellanox", "why": "InfiniBand and Ethernet maker acquired by Nvidia in 2020"},
+    {"name": "Micrel", "aliases": [], "judge": "race", "evidence": "source torvalds/linux/drivers/net/ethernet dir: micrel", "why": "analog and Ethernet chip maker acquired by Microchip in 2015"},
+    {"name": "Microsemi", "aliases": ["mscc"], "judge": "race", "evidence": "source torvalds/linux/drivers/net/ethernet dir: mscc", "why": "chip maker acquired by Microchip in 2018"},
+    {"name": "Myricom", "aliases": [], "judge": "heisenbug", "evidence": "source torvalds/linux/drivers/net/ethernet dir: myricom", "why": "Myrinet and Myri-10G maker absorbed into CSP Inc."},
+    {"name": "National Semiconductor", "aliases": ["natsemi"], "judge": "npe", "evidence": "source torvalds/linux/drivers/net/ethernet dir: natsemi", "why": "chip maker acquired by Texas Instruments in 2011"},
+    {"name": "P.A. Semi", "aliases": [], "judge": "heisenbug", "evidence": "source torvalds/linux/drivers/net/ethernet dir: pasemi", "why": "PowerPC chip startup acquired by Apple in 2008"},
+    {"name": "Pensando Systems", "aliases": [], "judge": "race", "evidence": "source torvalds/linux/drivers/net/ethernet dir: pensando", "why": "DPU maker acquired by AMD in 2022"},
+    {"name": "QLogic", "aliases": [], "judge": "leak", "evidence": "source torvalds/linux/drivers/net/ethernet dir: qlogic", "why": "Fibre Channel and Ethernet adapter maker merged into Cavium in 2016"},
+    {"name": "Solarflare Communications", "aliases": ["Solarflare", "sfc"], "judge": "heisenbug", "evidence": "source torvalds/linux/drivers/net/ethernet dir: sfc", "why": "low-latency NIC maker acquired by Xilinx in 2019"},
+    {"name": "Silicon Graphics", "aliases": ["sgi"], "judge": "npe", "evidence": "source torvalds/linux/drivers/net/ethernet dir: sgi", "why": "workstation and supercomputer maker; the company was sold and then absorbed by HPE"},
+    {"name": "Standard Microsystems", "aliases": ["SMSC"], "judge": "race", "evidence": "source torvalds/linux/drivers/net/ethernet dir: smsc", "why": "USB and Ethernet chip maker acquired by Microchip in 2012"},
+    {"name": "Sun Microsystems", "aliases": [], "judge": "off-by-one", "evidence": "source torvalds/linux/drivers/net/ethernet dir: sun", "why": "workstation and server maker acquired by Oracle in 2010"},
+    {"name": "Tundra Semiconductor", "aliases": [], "judge": "heisenbug", "evidence": "source torvalds/linux/drivers/net/ethernet dir: tundra", "why": "PCI bridge chip maker acquired by IDT in 2007"},
+    {"name": "Xilinx", "aliases": [], "judge": "leak", "evidence": "source torvalds/linux/drivers/net/ethernet dir: xilinx", "why": "FPGA maker acquired by AMD in 2022; brand kept as a subsidiary"},
+    {"name": "Xircom", "aliases": [], "judge": "leak", "evidence": "source torvalds/linux/drivers/net/ethernet dir: xircom", "why": "PC card network adapter maker acquired by Intel in 2001"}
+  ],
+  "womm_candidates": [
+    {"name": "Xircom", "aliases": [], "judge": "leak", "evidence": "source torvalds/linux/drivers/net/ethernet dir: xircom", "why": "a PC card brand people name as the obscure pick"},
+    {"name": "Tundra Semiconductor", "aliases": [], "judge": "heisenbug", "evidence": "source torvalds/linux/drivers/net/ethernet dir: tundra", "why": "a PCI bridge chip name reached for as clever"},
+    {"name": "Cortina Systems", "aliases": [], "judge": "heisenbug", "evidence": "source torvalds/linux/drivers/net/ethernet dir: cortina", "why": "a networking chip name reached for as clever"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Myricom", "aliases": [], "judge": "heisenbug", "evidence": "source torvalds/linux/drivers/net/ethernet dir: myricom", "why": "Myrinet made supercomputer interconnects; a delightful deep cut"},
+    {"name": "EZchip Semiconductor", "aliases": [], "judge": "race", "evidence": "source torvalds/linux/drivers/net/ethernet dir: ezchip", "why": "a network processor firm few remember"},
+    {"name": "Calxeda", "aliases": [], "judge": "race", "evidence": "source torvalds/linux/drivers/net/ethernet dir: calxeda", "why": "an ARM server startup that vanished in 2013"}
+  ]
+}

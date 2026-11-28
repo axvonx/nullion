@@ -1,0 +1,122 @@
+[
+ {
+  "name": "Tesler's law",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Conceptual integrity",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Convention over configuration",
+  "aliases": [
+   "Convention over code"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Rule of separation",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Open design principle",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Common closure principle",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Separation of duties",
+  "aliases": [
+   "segregation of duties"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Gall's law",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Orthogonality",
+  "aliases": [
+   "Orthogonality principle"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Fail-safe defaults",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Reuse/release equivalence principle",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Waterbed theory",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Complete mediation",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Defence in depth",
+  "aliases": [
+   "Defense in depth"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DRY",
+  "aliases": [
+   "Don't repeat yourself",
+   "DRY principle"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Amdahl's law",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Shannon's maxim",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Separation of concerns",
+  "aliases": [
+   "SoC",
+   "Separation of concern",
+   "Separation of concerns principle"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "KISS",
+  "aliases": [
+   "KISS principle",
+   "Keep it simple",
+   "Keep it simple stupid",
+   "Keep it stupid simple"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Law of leaky abstractions",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

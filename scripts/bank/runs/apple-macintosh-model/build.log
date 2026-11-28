@@ -41,3 +41,55 @@ apple-macintosh-model: 24 promoted
 [apple-macintosh-model] links: running...
 
 PIPELINE FAILED: design/links/proposed/apple-macintosh-model.json is missing or invalid after two tries (see logs/links.log)
+
+== pipeline apple-macintosh-model: scripts/bank/pipeline.py apple-macintosh-model
+[apple-macintosh-model] plan: done (skipped)
+[apple-macintosh-model] harvest: done (skipped)
+[apple-macintosh-model] filter: done (skipped)
+[apple-macintosh-model] compare: done (skipped)
+[apple-macintosh-model] escalate: done (skipped)
+[apple-macintosh-model] merge: done (skipped)
+[apple-macintosh-model] obvious: done (skipped)
+[apple-macintosh-model] recall: done (skipped)
+[apple-macintosh-model] dupes: done (skipped)
+[apple-macintosh-model] links: running...
+[apple-macintosh-model] links: done in 79s
+[apple-macintosh-model] precision: running...
+
+PIPELINE FAILED: haiku failed after 2 attempts: haiku exited 1: [12:39:44] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+!! apple-macintosh-model: precision failed (haiku failed after 2 attempts: haiku exited 1: [12:39:44] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)); rerunning once as is
+
+== pipeline apple-macintosh-model (retry): scripts/bank/pipeline.py apple-macintosh-model
+[apple-macintosh-model] plan: done (skipped)
+[apple-macintosh-model] harvest: done (skipped)
+[apple-macintosh-model] filter: done (skipped)
+[apple-macintosh-model] compare: done (skipped)
+[apple-macintosh-model] escalate: done (skipped)
+[apple-macintosh-model] merge: done (skipped)
+[apple-macintosh-model] obvious: done (skipped)
+[apple-macintosh-model] recall: done (skipped)
+[apple-macintosh-model] dupes: done (skipped)
+[apple-macintosh-model] links: done (skipped)
+[apple-macintosh-model] precision: running...
+
+PIPELINE FAILED: haiku failed after 2 attempts: haiku exited 1: [12:46:00] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+== pipeline apple-macintosh-model: scripts/bank/pipeline.py apple-macintosh-model
+[apple-macintosh-model] plan: done (skipped)
+[apple-macintosh-model] harvest: done (skipped)
+[apple-macintosh-model] filter: done (skipped)
+[apple-macintosh-model] compare: done (skipped)
+[apple-macintosh-model] escalate: done (skipped)
+[apple-macintosh-model] merge: done (skipped)
+[apple-macintosh-model] obvious: done (skipped)
+[apple-macintosh-model] recall: done (skipped)
+[apple-macintosh-model] dupes: done (skipped)
+[apple-macintosh-model] links: done (skipped)
+[apple-macintosh-model] precision: running...
+[apple-macintosh-model] precision: done in 20s
+[apple-macintosh-model] report: running...
+[apple-macintosh-model] report: done in 0s
+[apple-macintosh-model] COMPLETE (still status: draft). Report: bank/reports/apple-macintosh-model.md
+[apple-macintosh-model] NEEDS A LOOK: scripts/bank/plans/apple-macintosh-model.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[apple-macintosh-model] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Macintosh XL; Macintosh SE/30, Macintosh 512Ke, Macintosh Color Classic): the owner vets them
+[apple-macintosh-model] NEEDS A LOOK: scripts/bank/obvious-draft/apple-macintosh-model.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

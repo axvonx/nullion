@@ -2,12 +2,35 @@
  "id": "defunct-computer-company",
  "stages": {
   "plan": {
+   "status": "done",
+   "started": "2026-11-28T20:29:32+00:00",
+   "seconds": 33,
+   "finished": "2026-11-28T20:30:05+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T20:30:05+00:00",
+   "seconds": 10,
+   "finished": "2026-11-28T20:30:15+00:00"
+  },
+  "filter": {
    "status": "failed",
-   "started": "2026-11-28T17:34:37+00:00",
-   "seconds": 406,
-   "error": "<urlopen error [Errno 54] Connection reset by peer>"
+   "started": "2026-11-28T20:30:15+00:00",
+   "seconds": 390,
+   "error": "filter pass failed: batch-01.a: gemini failed after 2 attempts: gemini exited 1: [14:36:45] You've hit your 5-hour limit · resets 3:10pm (America/Chicago) · out of usage credits"
   }
  },
  "gates": {},
- "warnings": []
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/defunct-computer-company.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 3,
+  "lines": 1712,
+  "summary": "defunct-computer-company: 1706 mined lines from 10 sources -> 3 batches in scripts/bank/mined/defunct-computer-company"
+ }
 }

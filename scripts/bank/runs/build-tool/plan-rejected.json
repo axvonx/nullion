@@ -1,0 +1,86 @@
+{
+ "error": "haiku failed after 2 attempts: ValueError: need {bitflip: <candidate name>, womm: [1-3 other candidate names]}",
+ "plan": {
+  "repology": [
+   {
+    "repo": "spack",
+    "category": "build-tools"
+   },
+   {
+    "repo": "opensuse_leap_15_6",
+    "category": "Development/Tools/Building"
+   },
+   {
+    "repo": "altsisyphus",
+    "category": "Development/Tools"
+   },
+   {
+    "repo": "liguros_develop",
+    "category": "dev-build"
+   }
+  ],
+  "heads": [
+   "build system",
+   "build tool"
+  ],
+  "trees": [
+   "kernel",
+   "src/llvm",
+   "src/cpython",
+   "src/openjdk",
+   "src/rust",
+   "src/freebsd",
+   "src/postgres",
+   "src/abseil",
+   "src/folly",
+   "src/xnu",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "covers": {
+   "make family": [
+    "src/freebsd",
+    "src/xnu",
+    "kernel",
+    "src/postgres"
+   ],
+   "generators": [
+    "src/llvm",
+    "src/abseil",
+    "src/folly",
+    "src/postgres"
+   ],
+   "graph and low-level builders": [
+    "src/llvm",
+    "src/rust",
+    "src/folly"
+   ],
+   "hermetic and monorepo builders": [
+    "src/abseil",
+    "src/rust",
+    "src/cpython"
+   ],
+   "JVM and .NET": [
+    "src/openjdk",
+    "src/win32",
+    "src/windows-driver-docs"
+   ],
+   "language-native": [
+    "src/rust",
+    "src/cpython",
+    "src/openjdk"
+   ],
+   "task runners and bundlers": [
+    "src/rust",
+    "src/cpython"
+   ],
+   "Apple and X11 legacy": [
+    "src/xnu",
+    "src/freebsd"
+   ]
+  },
+  "context": [
+   "build"
+  ]
+ }
+}

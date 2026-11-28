@@ -1,0 +1,16 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py penetration-testing-tool  [0s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/harvest.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 131, in main
+    sections.append((f"{spec['repo']}/{spec['path']} ({spec.get('type', 'dir')} names)", listing(spec)))
+                                                                                         ~~~~~~~^^^^^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 106, in listing
+    out = run("gh", "api", f"repos/{spec['repo']}/contents/{spec['path']}", "--jq",
+              f'.[] | select(.type=="{kind}") | .name')
+  File "/Users/axvon/nullion/scripts/harvest.py", line 79, in run
+    raise RuntimeError(f"{' '.join(cmd)} failed ({r.returncode}): {r.stderr.strip()[:400]}")
+RuntimeError: gh api repos/BlackArch/blackarch/contents/packages --jq .[] | select(.type=="dir") | .name failed (1): error connecting to api.github.com
+check your internet connection or https://githubstatus.com
+

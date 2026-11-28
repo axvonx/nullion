@@ -1,0 +1,30 @@
+--- haiku call, 21s, exit 0, prompt 9437 chars, stdout 272 chars
+[13:38:33] {"candidates": {"cryptographic-attack": [{"name": "Spectre", "aliases": [], "judge": "npe", "evidence": "spectre (hw-vuln file name)", "why": "transient-execution side channel that leaks keys"}], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 22s, exit 0, prompt 7601 chars, stdout 159 chars
+[13:38:33] 0
+
+I could not run the JSON validation step because Bash is disabled in this session. Both files are plain JSON as written, but they are unchecked.
+
+
+--- haiku call, 33s, exit 0, prompt 13590 chars, stdout 2878 chars
+es": [], "judge": "heisenbug", "evidence": "kernel: \"taa attack\"", "why": "TSX asynchronous abort leak"}, {"name": "BHI attack", "aliases": [], "judge": "heisenbug", "evidence": "kernel: \"bhi attack\"", "why": "branch history injection side channel"}, {"name": "VMSCAPE attack", "aliases": [], "judge": "heisenbug", "evidence": "kernel: \"vmscape attack\"", "why": "cross-VM branch predictor leak"}, {"name": "Time/memory/data tradeoff attack", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: \"Time/memory/data tradeoff attack\"", "why": "generalised precomputation tradeoff attack"}, {"name": "Truncated differential cryptanalysis", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: \"Truncated differential cryptanalysis\"", "why": "differential variant on truncated differences"}, {"name": "Unknown key-share attack", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: \"Unknown key-share attack\"", "why": "protocol attack on key attribution"}, {"name": "XSL attack", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: \"XSL attack\"", "why": "algebraic block cipher attack"}, {"name": "Turingery", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: \"Turingery\"", "why": "Bletchley Park Enigma cryptanalytic method"}], "womm_candidates": ["Wiener's attack", "Cold boot attack", "Truncated differential cryptanalysis"], "bitflip_candidates": ["Turingery", "Unknown key-share attack", "Time/memory/data tradeoff attack"]}, "aliases": {}}
+
+
+--- haiku call, 57s, exit 0, prompt 35663 chars, stdout 9493 chars
+, "judge": "race", "evidence": "Correlation attack", "why": "named stream cipher attack"}, {"name": "Fluhrer, Mantin and Shamir attack", "aliases": [], "judge": "race", "evidence": "Fluhrer, Mantin and Shamir attack", "why": "named RC4 key-scheduling attack"}, {"name": "random number generator attack", "aliases": [], "judge": "race", "evidence": "Random number generator attack", "why": "named RNG attack family"}, {"name": "reconstruction attack", "aliases": [], "judge": "heisenbug", "evidence": "Reconstruction attack", "why": "named attack family, deep"}], "womm_candidates": [{"name": "rubber-hose cryptanalysis", "aliases": [], "judge": "heisenbug", "evidence": "Rubber-hose cryptanalysis", "why": "clever-sounding coercion pick"}, {"name": "black-bag cryptanalysis", "aliases": [], "judge": "heisenbug", "evidence": "Black-bag cryptanalysis", "why": "clever-sounding covert-entry pick"}, {"name": "gardening (cryptanalysis)", "aliases": [], "judge": "heisenbug", "evidence": "Gardening (cryptanalysis)", "why": "clever-sounding deep-cut pick"}], "bitflip_candidates": [{"name": "Bar mitzvah attack", "aliases": [], "judge": "heisenbug", "evidence": "Bar mitzvah attack", "why": "delightful name, real TLS attack"}, {"name": "Terrapin attack", "aliases": [], "judge": "race", "evidence": "Terrapin attack", "why": "memorable SSH attack name"}, {"name": "cube attack", "aliases": [], "judge": "heisenbug", "evidence": "Cube attack", "why": "memorable algebraic attack name"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 43s, exit 0, prompt 7601 chars, stdout 206 chars
+[13:39:16] 10
+
+Note: I could not run the `python3 -I -c "import json;…"` validation. This session has no shell tool. I read both files back and they look like well-formed JSON, but nothing has been parsed.
+
+
+--- gemini via claude:claude-haiku-5-5 call, 91s, exit 0, prompt 7601 chars, stdout 203 chars
+[13:39:42] 57
+
+I could not run the `python3 -I -c` validation: this session has no shell tool. I checked the two JSON files by reading them, and the structure looks valid, but they have not been parsed.
+
+

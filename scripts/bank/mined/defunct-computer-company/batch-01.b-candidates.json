@@ -1,0 +1,1993 @@
+{
+ "defunct-computer-company": [
+  {
+   "name": "Commodore",
+   "aliases": [
+    "Commodore International"
+   ],
+   "judge": "off-by-one",
+   "evidence": "defunct list: Commodore International",
+   "why": "home computer maker everyone names"
+  },
+  {
+   "name": "Sun Microsystems",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "defunct list: Sun Microsystems",
+   "why": "workstation maker absorbed by Oracle"
+  },
+  {
+   "name": "NeXT",
+   "aliases": [
+    "NeXT Computer"
+   ],
+   "judge": "off-by-one",
+   "evidence": "defunct list: NeXT Computer",
+   "why": "Jobs's workstation company, absorbed by Apple"
+  },
+  {
+   "name": "Compaq",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "defunct list: Compaq",
+   "why": "PC maker absorbed into HP"
+  },
+  {
+   "name": "Digital Equipment Corporation",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "defunct list: Digital Equipment Corporation",
+   "why": "DEC minicomputers, absorbed by Compaq"
+  },
+  {
+   "name": "Osborne Computer Corporation",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "defunct list: Osborne Computer Corporation",
+   "why": "early portable PC maker, bankrupt"
+  },
+  {
+   "name": "Atari Corporation",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "defunct list: Atari Corporation",
+   "why": "1984-96 maker absorbed into JTS"
+  },
+  {
+   "name": "Apollo Computer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "defunct list: Apollo Computer",
+   "why": "workstations absorbed by HP"
+  },
+  {
+   "name": "Prime Computer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "defunct list: Prime Computer",
+   "why": "minicomputers merged into Computervision"
+  },
+  {
+   "name": "Mostek",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "defunct list: Mostek",
+   "why": "chipmaker absorbed by ST"
+  },
+  {
+   "name": "Cyrix",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "defunct list: Cyrix",
+   "why": "x86 chips, absorbed by National"
+  },
+  {
+   "name": "AST Research",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "defunct list: AST Research",
+   "why": "PC maker bought by Samsung"
+  },
+  {
+   "name": "Tandem Computers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "defunct list: Tandem Computers",
+   "why": "fault-tolerant servers, bought by Compaq"
+  },
+  {
+   "name": "Burroughs Corporation",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "defunct list: Burroughs Corporation",
+   "why": "merged into Unisys"
+  },
+  {
+   "name": "Acorn Computers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "defunct list: Acorn Computers",
+   "why": "BBC Micro maker, absorbed"
+  },
+  {
+   "name": "Fairchild Semiconductor",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "defunct list: Fairchild Semiconductor",
+   "why": "chipmaker absorbed by ON Semi"
+  },
+  {
+   "name": "3Com",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "defunct list: 3Com",
+   "why": "networking maker absorbed by HP"
+  },
+  {
+   "name": "Sinclair Research",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Sinclair Research",
+   "why": "ZX Spectrum maker sold to Amstrad"
+  },
+  {
+   "name": "Data General",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Data General",
+   "why": "minicomputers, absorbed by EMC"
+  },
+  {
+   "name": "Everex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Everex",
+   "why": "PC clone builder, bankrupt"
+  },
+  {
+   "name": "Micropolis",
+   "aliases": [
+    "Micropolis Corporation"
+   ],
+   "judge": "leak",
+   "evidence": "defunct list: Micropolis Corporation",
+   "why": "disk drives, sold off"
+  },
+  {
+   "name": "MiniScribe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: MiniScribe",
+   "why": "disk drives, fraud-ridden collapse"
+  },
+  {
+   "name": "Priam",
+   "aliases": [
+    "Priam Corporation"
+   ],
+   "judge": "leak",
+   "evidence": "defunct list: Priam Corporation",
+   "why": "hard disks, bankrupt 1980s"
+  },
+  {
+   "name": "Conner Peripherals",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Conner Peripherals",
+   "why": "drives, absorbed by Seagate"
+  },
+  {
+   "name": "SyQuest Technology",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: SyQuest Technology",
+   "why": "removable cartridge drives, bankrupt"
+  },
+  {
+   "name": "Maxtor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Maxtor",
+   "why": "drives, absorbed by Seagate"
+  },
+  {
+   "name": "Exabyte Corporation",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Exabyte Corporation",
+   "why": "tape drives, absorbed by Tandberg"
+  },
+  {
+   "name": "Iomega",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Iomega",
+   "why": "Zip drives, absorbed by EMC"
+  },
+  {
+   "name": "Kaypro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Kaypro",
+   "why": "CP/M portables, defunct"
+  },
+  {
+   "name": "CompuAdd",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: CompuAdd",
+   "why": "PC clone maker, bankrupt"
+  },
+  {
+   "name": "Leading Edge Products",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Leading Edge Products",
+   "why": "PC clone maker, collapsed"
+  },
+  {
+   "name": "Northgate Computer Systems",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Northgate Computer Systems",
+   "why": "PC clone maker, closed"
+  },
+  {
+   "name": "Advanced Logic Research",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Advanced Logic Research",
+   "why": "PC maker bought by Gateway"
+  },
+  {
+   "name": "Cabletron Systems",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Cabletron Systems",
+   "why": "networking, renamed Enterasys"
+  },
+  {
+   "name": "Bay Networks",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Bay Networks",
+   "why": "networking, merged into Nortel"
+  },
+  {
+   "name": "Nortel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Nortel",
+   "why": "networking gear, bankrupt"
+  },
+  {
+   "name": "Amdahl Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Amdahl Corporation",
+   "why": "mainframes absorbed by Fujitsu"
+  },
+  {
+   "name": "Timex Sinclair",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Timex Sinclair",
+   "why": "Sinclair-line PCs made by Timex"
+  },
+  {
+   "name": "Remington Rand",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Remington Rand",
+   "why": "UNIVAC maker, merged into Sperry"
+  },
+  {
+   "name": "3dfx Interactive",
+   "aliases": [
+    "3dfx"
+   ],
+   "judge": "race",
+   "evidence": "defunct list: 3dfx",
+   "why": "3D graphics chips, bought by Nvidia"
+  },
+  {
+   "name": "3Dlabs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: 3Dlabs",
+   "why": "graphics chips, brand absorbed"
+  },
+  {
+   "name": "Inmos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Inmos",
+   "why": "transputer maker, absorbed by ST"
+  },
+  {
+   "name": "Rendition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Rendition, Inc.",
+   "why": "3D graphics chips, absorbed"
+  },
+  {
+   "name": "Transmeta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Transmeta",
+   "why": "Crusoe CPUs, company wound down"
+  },
+  {
+   "name": "Tandon Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Tandon Corporation",
+   "why": "PC maker, bankrupt"
+  },
+  {
+   "name": "Alliant Computer Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Alliant Computer Systems",
+   "why": "parallel supercomputers, defunct"
+  },
+  {
+   "name": "Pyramid Technology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Pyramid Technology",
+   "why": "Unix servers, absorbed by Siemens"
+  },
+  {
+   "name": "Floating Point Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Floating Point Systems",
+   "why": "array processors, absorbed by Cray"
+  },
+  {
+   "name": "Symbolics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Symbolics",
+   "why": "Lisp machines, defunct"
+  },
+  {
+   "name": "Scientific Data Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Scientific Data Systems",
+   "why": "SDS computers, absorbed by Xerox"
+  },
+  {
+   "name": "Nixdorf Computer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Nixdorf Computer",
+   "why": "German computers, absorbed by Siemens"
+  },
+  {
+   "name": "Seattle Computer Products",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Seattle Computer Products",
+   "why": "S-100 boards, defunct"
+  },
+  {
+   "name": "Shugart Associates",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Shugart Associates",
+   "why": "floppy drives, absorbed"
+  },
+  {
+   "name": "North Star Computers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: North Star Computers",
+   "why": "early microcomputers, defunct"
+  },
+  {
+   "name": "Processor Technology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Processor Technology",
+   "why": "S-100 boards, defunct"
+  },
+  {
+   "name": "Ohio Scientific",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Ohio Scientific",
+   "why": "early microcomputers, defunct"
+  },
+  {
+   "name": "Vector Graphic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Vector Graphic",
+   "why": "CP/M micros, defunct"
+  },
+  {
+   "name": "TeleVideo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: TeleVideo",
+   "why": "terminals and PCs, defunct"
+  },
+  {
+   "name": "Eagle Computer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Eagle Computer",
+   "why": "early PC maker, defunct"
+  },
+  {
+   "name": "Bondwell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Bondwell",
+   "why": "portable PC maker, defunct"
+  },
+  {
+   "name": "Dragon Data",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Dragon Data",
+   "why": "UK Dragon micros, defunct"
+  },
+  {
+   "name": "Apricot Computers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Apricot Computers",
+   "why": "UK PCs, absorbed by Fujitsu"
+  },
+  {
+   "name": "Radius Inc.",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Radius Inc.",
+   "why": "Mac monitors and accelerators, defunct"
+  },
+  {
+   "name": "Power Computing Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Power Computing Corporation",
+   "why": "Mac clone maker, defunct"
+  },
+  {
+   "name": "Psystar Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Psystar Corporation",
+   "why": "Mac clone maker, defunct"
+  },
+  {
+   "name": "Hayes Microcomputer Products",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Hayes Microcomputer Products",
+   "why": "modems, bankrupt"
+  },
+  {
+   "name": "Boca Research",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Boca Research",
+   "why": "modems and PC boards, defunct"
+  },
+  {
+   "name": "BFG Technologies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: BFG Technologies",
+   "why": "graphics cards, defunct"
+  },
+  {
+   "name": "Hercules Computer Technology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Hercules Computer Technology",
+   "why": "graphics cards, defunct"
+  },
+  {
+   "name": "Orchid Technology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Orchid Technology",
+   "why": "graphics cards, absorbed"
+  },
+  {
+   "name": "Number Nine Visual Technology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Number Nine Visual Technology",
+   "why": "graphics cards, defunct"
+  },
+  {
+   "name": "Oak Technology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Oak Technology",
+   "why": "optical and graphics chips, absorbed"
+  },
+  {
+   "name": "OPTi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: OPTi",
+   "why": "chipset maker, defunct"
+  },
+  {
+   "name": "Genoa Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Genoa Systems",
+   "why": "graphics boards, defunct"
+  },
+  {
+   "name": "STB Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: STB Systems",
+   "why": "graphics cards, absorbed by 3dfx"
+  },
+  {
+   "name": "Media Vision",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Media Vision",
+   "why": "sound cards, defunct"
+  },
+  {
+   "name": "Ensoniq",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Ensoniq",
+   "why": "sound cards, bought by Creative"
+  },
+  {
+   "name": "E-mu Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: E-mu Systems",
+   "why": "synths and sound cards, absorbed"
+  },
+  {
+   "name": "Ad Lib",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Ad Lib, Inc.",
+   "why": "early sound cards, defunct"
+  },
+  {
+   "name": "Spectravideo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Spectravideo",
+   "why": "home computers, defunct"
+  },
+  {
+   "name": "Chips and Technologies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Chips and Technologies",
+   "why": "PC chipsets, bought by Intel"
+  },
+  {
+   "name": "Tseng Labs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Tseng Labs",
+   "why": "graphics chips, absorbed"
+  },
+  {
+   "name": "Trident Microsystems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Trident Microsystems",
+   "why": "graphics chips, absorbed"
+  },
+  {
+   "name": "Actel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Actel",
+   "why": "FPGAs, absorbed by Microsemi"
+  },
+  {
+   "name": "Atmel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Atmel",
+   "why": "AVR chips, absorbed by Microchip"
+  },
+  {
+   "name": "American Microsystems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: American Microsystems",
+   "why": "ASICs, merged into ON Semi"
+  },
+  {
+   "name": "Atheros",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Atheros",
+   "why": "Wi-Fi chips, absorbed by Qualcomm"
+  },
+  {
+   "name": "Dallas Semiconductor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Dallas Semiconductor",
+   "why": "chips, absorbed by Maxim"
+  },
+  {
+   "name": "Crystal Semiconductor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Crystal Semiconductor",
+   "why": "audio chips, absorbed by Cirrus"
+  },
+  {
+   "name": "Exar Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Exar Corporation",
+   "why": "analog chips, absorbed"
+  },
+  {
+   "name": "Integrated Device Technology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Integrated Device Technology",
+   "why": "SRAM and CPUs, absorbed by Renesas"
+  },
+  {
+   "name": "LSI Logic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: LSI Logic",
+   "why": "ASICs, absorbed by Broadcom"
+  },
+  {
+   "name": "Linear Technology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Linear Technology",
+   "why": "analog chips, absorbed by ADI"
+  },
+  {
+   "name": "MOS Technology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: MOS Technology",
+   "why": "6502 maker, absorbed by Commodore"
+  },
+  {
+   "name": "National Semiconductor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: National Semiconductor",
+   "why": "chips, absorbed by TI"
+  },
+  {
+   "name": "NexGen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: NexGen",
+   "why": "x86 CPUs, absorbed by AMD"
+  },
+  {
+   "name": "Qimonda",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Qimonda",
+   "why": "DRAM maker, bankrupt"
+  },
+  {
+   "name": "QLogic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: QLogic",
+   "why": "Fibre Channel HBAs, absorbed by Marvell"
+  },
+  {
+   "name": "Synertek",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Synertek",
+   "why": "6502 chips, absorbed by Honeywell"
+  },
+  {
+   "name": "VLSI Technology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: VLSI Technology",
+   "why": "ASICs, absorbed by NXP"
+  },
+  {
+   "name": "Mylex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Mylex",
+   "why": "RAID controllers, absorbed by IBM"
+  },
+  {
+   "name": "BusLogic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: BusLogic",
+   "why": "SCSI adapters, absorbed"
+  },
+  {
+   "name": "Emulex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Emulex",
+   "why": "HBAs, absorbed by Broadcom"
+  },
+  {
+   "name": "StorageTek",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: StorageTek",
+   "why": "tape libraries, absorbed by Sun"
+  },
+  {
+   "name": "Violin Memory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Violin Memory",
+   "why": "flash arrays, defunct"
+  },
+  {
+   "name": "Fusion-io",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Fusion-io",
+   "why": "flash cards, absorbed by SanDisk"
+  },
+  {
+   "name": "Auspex Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Auspex Systems",
+   "why": "NFS file servers, bankrupt"
+  },
+  {
+   "name": "Chipcom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Chipcom",
+   "why": "Ethernet hubs, absorbed by IBM"
+  },
+  {
+   "name": "Enterasys Networks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Enterasys Networks",
+   "why": "switches, absorbed by Extreme"
+  },
+  {
+   "name": "FORE Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: FORE Systems",
+   "why": "ATM switches, absorbed by Marconi"
+  },
+  {
+   "name": "Cascade Communications",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Cascade Communications",
+   "why": "frame relay switches, absorbed"
+  },
+  {
+   "name": "Ascend Communications",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Ascend Communications",
+   "why": "remote access gear, absorbed"
+  },
+  {
+   "name": "Shiva Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Shiva Corporation",
+   "why": "remote access servers, absorbed"
+  },
+  {
+   "name": "Network Computing Devices",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Network Computing Devices",
+   "why": "X terminals, defunct"
+  },
+  {
+   "name": "Digital Communications Associates",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Digital Communications Associates",
+   "why": "PC comms hardware, absorbed"
+  },
+  {
+   "name": "Cobalt Networks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Cobalt Networks",
+   "why": "Qube servers, absorbed by Sun"
+  },
+  {
+   "name": "NetLogic Microsystems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: NetLogic Microsystems",
+   "why": "network chips, absorbed by Broadcom"
+  },
+  {
+   "name": "Convergent Technologies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Convergent Technologies",
+   "why": "Workslate PCs, absorbed by Unisys"
+  },
+  {
+   "name": "Computervision",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Computervision",
+   "why": "CAD workstations, absorbed by PTC"
+  },
+  {
+   "name": "Heathkit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Heathkit",
+   "why": "kit computers, defunct"
+  },
+  {
+   "name": "Datapoint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Datapoint",
+   "why": "terminals and early PCs, defunct"
+  },
+  {
+   "name": "RCA Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: RCA Corporation",
+   "why": "mainframes, absorbed by GE"
+  },
+  {
+   "name": "Sperry Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Sperry Corporation",
+   "why": "UNIVAC parent, merged into Unisys"
+  },
+  {
+   "name": "Ferranti",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Ferranti",
+   "why": "British computers, defunct"
+  },
+  {
+   "name": "International Computers Limited",
+   "aliases": [
+    "International Computers and Tabulators"
+   ],
+   "judge": "race",
+   "evidence": "defunct list: International Computers and Tabulators",
+   "why": "UK mainframes, absorbed by Fujitsu"
+  },
+  {
+   "name": "Microdata Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Microdata Corporation",
+   "why": "minicomputers, merged into McDonnell Douglas"
+  },
+  {
+   "name": "Ramtek Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Ramtek Corporation",
+   "why": "graphics displays, defunct"
+  },
+  {
+   "name": "Kendall Square Research",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Kendall Square Research",
+   "why": "KSR supercomputers, bankrupt"
+  },
+  {
+   "name": "Thinking Machines Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Thinking Machines Corporation",
+   "why": "Connection Machine maker, defunct"
+  },
+  {
+   "name": "Convex Computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Convex Computer",
+   "why": "minisupercomputers, absorbed by HP"
+  },
+  {
+   "name": "MasPar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: MasPar",
+   "why": "SIMD parallel machines, defunct"
+  },
+  {
+   "name": "Sequent Computer Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Sequent Computer Systems",
+   "why": "SMP Unix servers, absorbed by IBM"
+  },
+  {
+   "name": "Control Data Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Control Data Corporation",
+   "why": "supercomputers, split up"
+  },
+  {
+   "name": "Chromatic Research",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Chromatic Research",
+   "why": "media processors, absorbed by ATI"
+  },
+  {
+   "name": "3PAR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: 3PAR",
+   "why": "storage arrays, absorbed by HP"
+  },
+  {
+   "name": "Cydrome",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Cydrome",
+   "why": "VLIW minisupercomputers, defunct"
+  },
+  {
+   "name": "Multiflow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Multiflow",
+   "why": "VLIW machines, defunct"
+  },
+  {
+   "name": "Stardent Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Stardent Inc.",
+   "why": "graphics supercomputers, defunct"
+  },
+  {
+   "name": "Encore Computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Encore Computer",
+   "why": "multiprocessor systems, defunct"
+  },
+  {
+   "name": "Elxsi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Elxsi",
+   "why": "multiprocessor systems, defunct"
+  },
+  {
+   "name": "Tera Computer Company",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Tera Computer Company",
+   "why": "MTA supercomputers, renamed Cray"
+  },
+  {
+   "name": "Meiko Scientific",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Meiko Scientific",
+   "why": "transputer machines, defunct"
+  },
+  {
+   "name": "NCUBE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: NCUBE",
+   "why": "hypercube machines, defunct"
+  },
+  {
+   "name": "Supertek Computers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Supertek Computers",
+   "why": "Cray-compatible machines, defunct"
+  },
+  {
+   "name": "Ridge Computers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Ridge Computers",
+   "why": "Unix minis, defunct"
+  },
+  {
+   "name": "Plexus Computers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Plexus Computers",
+   "why": "Unix minis, defunct"
+  },
+  {
+   "name": "Metaphor Computer Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Metaphor Computer Systems",
+   "why": "graphical workstations, defunct"
+  },
+  {
+   "name": "Sage Computer Technology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Sage Computer Technology",
+   "why": "68k workstations, defunct"
+  },
+  {
+   "name": "Celerity Computing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Celerity Computing",
+   "why": "Unix workstations, defunct"
+  },
+  {
+   "name": "MASSCOMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: MASSCOMP",
+   "why": "real-time Unix systems, absorbed"
+  },
+  {
+   "name": "Stream Processors",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Stream Processors, Inc.",
+   "why": "stream processor chips, defunct"
+  },
+  {
+   "name": "Foonly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Foonly",
+   "why": "PDP-10 clones, defunct"
+  },
+  {
+   "name": "Fortune Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Fortune Systems",
+   "why": "Unix desktops, defunct"
+  },
+  {
+   "name": "Four-Phase Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Four-Phase Systems",
+   "why": "terminals and minis, absorbed"
+  },
+  {
+   "name": "Modcomp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Modcomp",
+   "why": "real-time minis, absorbed by Gould"
+  },
+  {
+   "name": "Magnuson Computer Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Magnuson Computer Systems",
+   "why": "IBM-compatible mainframes, defunct"
+  },
+  {
+   "name": "Systime Computers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Systime Computers",
+   "why": "Unix minis, defunct"
+  },
+  {
+   "name": "Systems Engineering Laboratories",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Systems Engineering Laboratories",
+   "why": "Unix minis, absorbed"
+  },
+  {
+   "name": "Harris Computer Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Harris Computer Systems",
+   "why": "Unix minis, absorbed"
+  },
+  {
+   "name": "Interdata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Interdata",
+   "why": "16-bit minis, absorbed"
+  },
+  {
+   "name": "Computer Automation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Computer Automation",
+   "why": "minicomputers, defunct"
+  },
+  {
+   "name": "Computer Consoles, Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Computer Consoles, Inc.",
+   "why": "real-time minis, defunct"
+  },
+  {
+   "name": "Alpha Microsystems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Alpha Microsystems",
+   "why": "business minis, renamed"
+  },
+  {
+   "name": "Altos Computer Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Altos Computer Systems",
+   "why": "multiuser micros, defunct"
+  },
+  {
+   "name": "Librascope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Librascope",
+   "why": "military computers, defunct"
+  },
+  {
+   "name": "Intertec Data Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Intertec Data Systems",
+   "why": "CP/M micros, defunct"
+  },
+  {
+   "name": "Mohawk Data Sciences",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Mohawk Data Sciences",
+   "why": "terminals and disks, renamed"
+  },
+  {
+   "name": "Dataproducts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Dataproducts",
+   "why": "line printers, absorbed"
+  },
+  {
+   "name": "Diablo Data Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Diablo Data Systems",
+   "why": "daisy-wheel printers, absorbed"
+  },
+  {
+   "name": "Qume",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Qume",
+   "why": "terminals and printers, absorbed"
+  },
+  {
+   "name": "NBI Incorporated",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: NBI Incorporated",
+   "why": "word processors, defunct"
+  },
+  {
+   "name": "Hazeltine Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Hazeltine Corporation",
+   "why": "terminals, defunct"
+  },
+  {
+   "name": "Terak Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Terak Corporation",
+   "why": "LSI-11 graphics systems, absorbed"
+  },
+  {
+   "name": "Syntrex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Syntrex",
+   "why": "office systems, defunct"
+  },
+  {
+   "name": "Sycor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Sycor",
+   "why": "terminals and minis, absorbed"
+  },
+  {
+   "name": "Onyx Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Onyx Systems",
+   "why": "Z8000 micros, defunct"
+  },
+  {
+   "name": "Otrona",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Otrona",
+   "why": "CP/M micros, defunct"
+  },
+  {
+   "name": "Tangerine Computer Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Tangerine Computer Systems",
+   "why": "6502 micros, defunct"
+  },
+  {
+   "name": "Technical Design Labs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Technical Design Labs",
+   "why": "Z80 boards, defunct"
+  },
+  {
+   "name": "Tecmar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Tecmar",
+   "why": "PC add-on cards, defunct"
+  },
+  {
+   "name": "Heurikon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Heurikon",
+   "why": "VME single-board computers, defunct"
+  },
+  {
+   "name": "Hybricon Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Hybricon Corporation",
+   "why": "rack hardware, defunct"
+  },
+  {
+   "name": "Metheus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Metheus",
+   "why": "graphics boards, defunct"
+  },
+  {
+   "name": "Trilogy Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Trilogy Systems",
+   "why": "wafer-scale chip and mainframe, defunct"
+  },
+  {
+   "name": "Solbourne Computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Solbourne Computer",
+   "why": "SPARC workstations, defunct"
+  },
+  {
+   "name": "Varian Data Machines",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Varian Data Machines",
+   "why": "minicomputers, absorbed"
+  },
+  {
+   "name": "Vector General",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Vector General",
+   "why": "vector graphics displays, defunct"
+  },
+  {
+   "name": "Viatron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Viatron",
+   "why": "early computer terminals, defunct"
+  },
+  {
+   "name": "IMLAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: IMLAC",
+   "why": "vector display systems, defunct"
+  },
+  {
+   "name": "Comtal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Comtal",
+   "why": "image processing systems, defunct"
+  },
+  {
+   "name": "Daisy Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Daisy Systems",
+   "why": "CAD workstations, defunct"
+  },
+  {
+   "name": "Cumana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Cumana (company)",
+   "why": "floppy drives, defunct"
+  },
+  {
+   "name": "Reveal Computer Products",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Reveal Computer Products",
+   "why": "PC graphics and multimedia, defunct"
+  },
+  {
+   "name": "Rexon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Rexon",
+   "why": "tape drives, defunct"
+  },
+  {
+   "name": "Cipher Data Products",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Cipher Data Products",
+   "why": "tape drives, absorbed"
+  },
+  {
+   "name": "Colorado Memory Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Colorado Memory Systems",
+   "why": "tape backup drives, absorbed by HP"
+  },
+  {
+   "name": "Archive Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Archive Corporation",
+   "why": "tape drives, absorbed"
+  },
+  {
+   "name": "Areal Technology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Areal Technology",
+   "why": "hard disks, defunct"
+  },
+  {
+   "name": "Rodime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Rodime",
+   "why": "3.5-inch hard disks, defunct"
+  },
+  {
+   "name": "MiniStor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: MiniStor",
+   "why": "hard disks, defunct"
+  },
+  {
+   "name": "Pertec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Pertec",
+   "why": "peripherals, absorbed"
+  },
+  {
+   "name": "Dysan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Dysan",
+   "why": "floppy disks, defunct"
+  },
+  {
+   "name": "Corvus Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Corvus Systems",
+   "why": "early hard disks for micros, defunct"
+  },
+  {
+   "name": "Memotech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Memotech",
+   "why": "UK Z80 micros, defunct"
+  },
+  {
+   "name": "Cromemco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Cromemco",
+   "why": "S-100 systems, defunct"
+  },
+  {
+   "name": "Atasi Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Atasi Corporation",
+   "why": "early PCs, defunct"
+  },
+  {
+   "name": "Amdek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Amdek",
+   "why": "PC monitors, defunct"
+  },
+  {
+   "name": "Eckert-Mauchly Computer Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Eckert–Mauchly Computer Corporation",
+   "why": "UNIVAC's original maker, absorbed"
+  },
+  {
+   "name": "Engineering Research Associates",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Engineering Research Associates",
+   "why": "early computers, absorbed"
+  },
+  {
+   "name": "Elliott Brothers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Elliott Brothers (computer company)",
+   "why": "British computers, absorbed"
+  },
+  {
+   "name": "Electrologica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Electrologica",
+   "why": "Dutch computers, absorbed"
+  },
+  {
+   "name": "GEC Computers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: GEC Computers",
+   "why": "UK minis, absorbed by ICL"
+  },
+  {
+   "name": "Tulip Computers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Tulip Computers",
+   "why": "Dutch PCs, absorbed by Fujitsu"
+  },
+  {
+   "name": "VEB Robotron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: VEB Robotron",
+   "why": "East German computers, defunct"
+  },
+  {
+   "name": "Datasaab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Datasaab",
+   "why": "Swedish computers, absorbed"
+  },
+  {
+   "name": "ArtX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: ArtX",
+   "why": "GameCube GPU designer, absorbed by ATI"
+  },
+  {
+   "name": "ARK Logic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: ARK Logic",
+   "why": "graphics chips, defunct"
+  },
+  {
+   "name": "Aureal Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Aureal Semiconductor",
+   "why": "A3D audio chips, defunct"
+  },
+  {
+   "name": "Brooktree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Brooktree",
+   "why": "video chips, absorbed by Rockwell"
+  },
+  {
+   "name": "Burr-Brown Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Burr-Brown Corporation",
+   "why": "data converters, absorbed by TI"
+  },
+  {
+   "name": "C-Cube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: C-Cube",
+   "why": "MPEG chips, absorbed by LSI"
+  },
+  {
+   "name": "Caustic Graphics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Caustic Graphics",
+   "why": "ray tracing chips, absorbed"
+  },
+  {
+   "name": "Calxeda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Calxeda",
+   "why": "ARM server chips, defunct"
+  },
+  {
+   "name": "Excelan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Excelan",
+   "why": "TCP/IP boards, absorbed by Novell"
+  },
+  {
+   "name": "Intrinsity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Intrinsity",
+   "why": "fast CPU design, absorbed by Apple"
+  },
+  {
+   "name": "Icera",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Icera",
+   "why": "modem chips, absorbed by Nvidia"
+  },
+  {
+   "name": "Lantiq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Lantiq",
+   "why": "DSL chips, absorbed by Intel"
+  },
+  {
+   "name": "Monolithic Memories",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Monolithic Memories",
+   "why": "PROM chips, absorbed by AMD"
+  },
+  {
+   "name": "PMC-Sierra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: PMC-Sierra",
+   "why": "telecom chips, absorbed by Microsemi"
+  },
+  {
+   "name": "Quantum Effect Devices",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Quantum Effect Devices",
+   "why": "MIPS CPUs, absorbed by PMC-Sierra"
+  },
+  {
+   "name": "RMI Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: RMI Corporation",
+   "why": "MIPS multicore chips, absorbed"
+  },
+  {
+   "name": "Rise Technology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Rise Technology",
+   "why": "x86 clone CPUs, defunct"
+  },
+  {
+   "name": "Ross Technology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Ross Technology",
+   "why": "SPARC chips, defunct"
+  },
+  {
+   "name": "SandCraft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: SandCraft",
+   "why": "MIPS CPUs, defunct"
+  },
+  {
+   "name": "Signetics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Signetics",
+   "why": "early logic chips, absorbed"
+  },
+  {
+   "name": "Tundra Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Tundra Semiconductor",
+   "why": "bridge chips, absorbed by IDT"
+  },
+  {
+   "name": "Real3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Real3D",
+   "why": "flight-sim graphics, defunct"
+  },
+  {
+   "name": "Paradise Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Paradise Systems",
+   "why": "PC display cards, absorbed"
+  },
+  {
+   "name": "Appian Graphics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Appian Graphics",
+   "why": "graphics boards, defunct"
+  },
+  {
+   "name": "Truevision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Truevision",
+   "why": "video capture cards, absorbed"
+  },
+  {
+   "name": "Ageia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Ageia",
+   "why": "physics accelerator cards, absorbed"
+  },
+  {
+   "name": "Advanced Gravis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Advanced Gravis",
+   "why": "joysticks and sound cards, absorbed"
+  },
+  {
+   "name": "Slim Devices",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Slim Devices",
+   "why": "Squeezebox audio players, absorbed"
+  },
+  {
+   "name": "Cybiko",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Cybiko",
+   "why": "messaging handhelds, defunct"
+  },
+  {
+   "name": "Dolch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Dolch",
+   "why": "rugged laptops, defunct"
+  },
+  {
+   "name": "PictureTel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: PictureTel",
+   "why": "videoconferencing hardware, absorbed"
+  },
+  {
+   "name": "Mouse Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Mouse Systems",
+   "why": "optical mice, defunct"
+  },
+  {
+   "name": "Kalpana, Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Kalpana, Inc.",
+   "why": "Ethernet switches, absorbed by Cisco"
+  },
+  {
+   "name": "Madge Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Madge Networks",
+   "why": "token ring hardware, absorbed"
+  },
+  {
+   "name": "Gandalf Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Gandalf Technologies",
+   "why": "networking hardware, defunct"
+  },
+  {
+   "name": "Penril",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Penril",
+   "why": "modems, absorbed"
+  },
+  {
+   "name": "Telebit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Telebit",
+   "why": "modems, absorbed"
+  },
+  {
+   "name": "Proteon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Proteon",
+   "why": "token ring routers, defunct"
+  },
+  {
+   "name": "Ungermann-Bass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Ungermann-Bass",
+   "why": "LAN hardware, absorbed by Tandem"
+  },
+  {
+   "name": "SynOptics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: SynOptics",
+   "why": "Ethernet hubs, merged into Bay"
+  },
+  {
+   "name": "Newbridge Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Newbridge Networks",
+   "why": "WAN switches, absorbed by Alcatel"
+  },
+  {
+   "name": "Netezza",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Netezza",
+   "why": "data warehouse appliances, absorbed by IBM"
+  },
+  {
+   "name": "Foundry Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Foundry Networks",
+   "why": "network switches, absorbed by Brocade"
+  },
+  {
+   "name": "Redback Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Redback Networks",
+   "why": "edge routers, absorbed by Ericsson"
+  },
+  {
+   "name": "Riverstone Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Riverstone Networks",
+   "why": "routers and switches, absorbed"
+  },
+  {
+   "name": "Force10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Force10",
+   "why": "data center switches, absorbed by Dell"
+  },
+  {
+   "name": "Alteon WebSystems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Alteon WebSystems",
+   "why": "load balancers, absorbed by Nortel"
+  },
+  {
+   "name": "Silver Peak Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Silver Peak Systems",
+   "why": "WAN optimizers, absorbed by HPE"
+  },
+  {
+   "name": "Starent Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Starent Networks",
+   "why": "mobile gateways, absorbed by Cisco"
+  },
+  {
+   "name": "Barefoot Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Barefoot Networks",
+   "why": "programmable switch chips, absorbed"
+  },
+  {
+   "name": "Avocent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Avocent",
+   "why": "KVM switches, absorbed by Vertiv"
+  },
+  {
+   "name": "Nimble Storage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Nimble Storage",
+   "why": "hybrid flash arrays, absorbed by HPE"
+  },
+  {
+   "name": "Compellent Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Compellent Technologies",
+   "why": "SAN arrays, absorbed by Dell"
+  },
+  {
+   "name": "EqualLogic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: EqualLogic",
+   "why": "iSCSI arrays, absorbed by Dell"
+  },
+  {
+   "name": "NextIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: NextIO",
+   "why": "I/O virtualization hardware, absorbed"
+  },
+  {
+   "name": "Newisys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Newisys",
+   "why": "Opteron servers, absorbed by Sanmina"
+  },
+  {
+   "name": "SeaMicro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: SeaMicro",
+   "why": "microserver systems, absorbed by AMD"
+  },
+  {
+   "name": "Pillar Data Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Pillar Data Systems",
+   "why": "storage arrays, defunct"
+  },
+  {
+   "name": "Texas Memory Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Texas Memory Systems",
+   "why": "RAM SAN appliances, absorbed by IBM"
+  },
+  {
+   "name": "Storage Dimensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Storage Dimensions",
+   "why": "storage subsystems, defunct"
+  },
+  {
+   "name": "Practical Peripherals",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Practical Peripherals",
+   "why": "modems, absorbed"
+  },
+  {
+   "name": "Quantex Microsystems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Quantex Microsystems",
+   "why": "PCs and boards, defunct"
+  },
+  {
+   "name": "Advanced Digital Information Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Advanced Digital Information Corporation",
+   "why": "tape libraries, absorbed by Quantum"
+  },
+  {
+   "name": "Kombinat Mikroelektronik Erfurt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Kombinat Mikroelektronik Erfurt",
+   "why": "East German chips, defunct"
+  },
+  {
+   "name": "Elektronorgtechnica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Elektronorgtechnica",
+   "why": "Soviet-bloc computers, defunct"
+  },
+  {
+   "name": "Regnecentralen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Regnecentralen",
+   "why": "Danish computers, absorbed"
+  }
+ ],
+ "womm_candidates": [
+  "Inmos",
+  "Cyrix",
+  "Acorn Computers"
+ ],
+ "bitflip_candidates": [
+  "Foonly",
+  "Electrologica",
+  "Multiflow"
+ ]
+}

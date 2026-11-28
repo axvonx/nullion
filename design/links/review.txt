@@ -2,6 +2,53 @@
 3d-model-file-format · MDL · https://developer.valvesoftware.com/wiki/MDL
 3d-model-file-format · OpenGEX · https://opengex.org/
 3d-model-file-format · SMD · https://developer.valvesoftware.com/wiki/Studiomdl_Data
+build-tool · Bazel · https://bazel.build/
+build-tool · Boost.Build · https://boostorg.github.io/build/
+build-tool · Boot · https://boot-clj.com/
+build-tool · Buck · https://buck.build/
+build-tool · Buck2 · https://buck2.build/
+build-tool · BuildStream · https://buildstream.build/
+build-tool · Buildr · https://buildr.apache.org/
+build-tool · Cabal · https://www.haskell.org/cabal/
+build-tool · Cons · https://www.dsmit.com/cons/
+build-tool · Dune · https://dune.build/
+build-tool · EasyBuild · https://easybuild.io/
+build-tool · GN · https://gn.googlesource.com/gn/
+build-tool · Grunt · https://gruntjs.com/
+build-tool · Gulp · https://gulpjs.com/
+build-tool · Just · https://just.systems/
+build-tool · Leiningen · https://leiningen.org/
+build-tool · Mage · https://magefile.org/
+build-tool · Meson · https://mesonbuild.com/
+build-tool · Mill · https://mill-build.org/
+build-tool · Mix · https://hexdocs.pm/mix/Mix.html
+build-tool · Ninja · https://ninja-build.org/
+build-tool · Nx · https://nx.dev/
+build-tool · OMake · https://omake.metaprl.org/
+build-tool · Pants · https://www.pantsbuild.org/
+build-tool · Parcel · https://parceljs.org/
+build-tool · Please · https://please.build/
+build-tool · Premake · https://premake.github.io/
+build-tool · Qbs · https://wiki.qt.io/Qbs
+build-tool · Rake · https://ruby.github.io/rake/
+build-tool · Rebar3 · https://rebar3.org/
+build-tool · Rolldown · https://rolldown.rs/
+build-tool · Rollup · https://rollupjs.org/
+build-tool · Shake · https://shakebuild.com/
+build-tool · Stack · https://docs.haskellstack.org/
+build-tool · Tup · https://gittup.org/tup/
+build-tool · Turborepo · https://turbo.build/repo
+build-tool · Vite · https://vite.dev/
+build-tool · esbuild · https://esbuild.github.io/
+build-tool · icmake · https://fbb-git.gitlab.io/icmake/
+build-tool · kas · https://kas.readthedocs.io/
+build-tool · muon · https://muon.build/
+build-tool · qmake · https://doc.qt.io/qt-6/qmake-manual.html
+build-tool · redo · https://cr.yp.to/redo.html
+build-tool · sbt · https://www.scala-sbt.org/
+build-tool · webpack · https://webpack.js.org/
+build-tool · xcodebuild · https://keith.github.io/xcode-man-pages/xcodebuild.1.html
+build-tool · xmake · https://xmake.io/
 clustering-algorithm · HDBSCAN · https://hdbscan.readthedocs.io/
 clustering-algorithm · Markov clustering · https://micans.org/mcl/
 clustering-algorithm · mini-batch k-means · https://scikit-learn.org/stable/modules/clustering.html#mini-batch-k-means
@@ -14,6 +61,10 @@ consensus-protocol · Nakamoto consensus · https://bitcoin.org/bitcoin.pdf
 consensus-protocol · Ouroboros · https://eprint.iacr.org/2016/889
 consensus-protocol · Ripple Protocol Consensus Algorithm · https://xrpl.org/docs/concepts/consensus-protocol/
 consensus-protocol · Stellar Consensus Protocol · https://developers.stellar.org/docs/learn/fundamentals/stellar-consensus-protocol
+cryptographic-attack · Hertzbleed · https://www.hertzbleed.info/
+cryptographic-attack · Logjam · https://weakdh.org/
+cryptographic-attack · Sweet32 · https://sweet32.info/
+cryptographic-attack · Terrapin attack · https://terrapin-attack.com/
 cryptographic-hash-function · Ascon-Hash · https://ascon.iaik.tugraz.at/
 cryptographic-hash-function · Gimli · https://gimli.cr.yp.to/
 cryptographic-hash-function · KangarooTwelve · https://keccak.team/kangarootwelve.html
@@ -80,9 +131,60 @@ design-pattern · Transactional Outbox · https://microservices.io/patterns/data
 design-pattern · Type Object · https://gameprogrammingpatterns.com/type-object.html
 design-pattern · Unit of Work · https://martinfowler.com/eaaCatalog/unitOfWork.html
 design-pattern · Update Method · https://gameprogrammingpatterns.com/update-method.html
+design-principle · Twelve-Factor App methodology · https://12factor.net/
 filesystem · CephFS · https://docs.ceph.com/en/latest/cephfs/
 filesystem · bindfs · https://bindfs.org/
 filesystem · virtiofs · https://virtio-fs.gitlab.io/
+frontend-ui-library · AG Grid · https://www.ag-grid.com/
+frontend-ui-library · AlertifyJS · https://alertifyjs.com/
+frontend-ui-library · Alpine.js · https://alpinejs.dev/
+frontend-ui-library · Angular Formly · https://formly.dev/
+frontend-ui-library · Angular Material · https://material.angular.dev/
+frontend-ui-library · Angular UI Bootstrap · https://angular-ui.github.io/bootstrap/
+frontend-ui-library · AngularStrap · https://mgcrea.github.io/angular-strap/
+frontend-ui-library · Ant Design · https://ant.design/
+frontend-ui-library · Astro · https://astro.build/
+frontend-ui-library · Atlaskit · https://atlaskit.atlassian.com/
+frontend-ui-library · Awesomplete · https://leaverou.github.io/awesomplete/
+frontend-ui-library · Bootbox · https://bootboxjs.com/
+frontend-ui-library · Bootstrap Select · https://developer.snapappointments.com/bootstrap-select/
+frontend-ui-library · Bulma · https://bulma.io/
+frontend-ui-library · Carbon · https://carbondesignsystem.com/
+frontend-ui-library · Chakra UI · https://chakra-ui.com/
+frontend-ui-library · Chosen · https://harvesthq.github.io/chosen/
+frontend-ui-library · Emotion · https://emotion.sh/
+frontend-ui-library · Foundation · https://get.foundation/
+frontend-ui-library · Gatsby · https://www.gatsbyjs.com/
+frontend-ui-library · Inferno · https://infernojs.org/
+frontend-ui-library · Lit · https://lit.dev/
+frontend-ui-library · Marko · https://markojs.com/
+frontend-ui-library · Material UI · https://mui.com/material-ui/
+frontend-ui-library · Mithril · https://mithril.js.org/
+frontend-ui-library · MobX · https://mobx.js.org/
+frontend-ui-library · Nuxt · https://nuxt.com/
+frontend-ui-library · Pinia · https://pinia.vuejs.org/
+frontend-ui-library · Polymer · https://www.polymer-project.org/
+frontend-ui-library · Preact · https://preactjs.com/
+frontend-ui-library · Pure.css · https://purecss.io/
+frontend-ui-library · Ractive.js · https://ractive.js.org/
+frontend-ui-library · Radix UI · https://www.radix-ui.com/
+frontend-ui-library · Recoil · https://recoiljs.org/
+frontend-ui-library · Redux · https://redux.js.org/
+frontend-ui-library · Remix · https://remix.run/
+frontend-ui-library · Riot · https://riot.js.org/
+frontend-ui-library · Semantic UI · https://semantic-ui.com/
+frontend-ui-library · Shoelace · https://shoelace.style/
+frontend-ui-library · SolidJS · https://www.solidjs.com/
+frontend-ui-library · Stencil · https://stenciljs.com/
+frontend-ui-library · Stimulus · https://stimulus.hotwired.dev/
+frontend-ui-library · Svelte · https://svelte.dev/
+frontend-ui-library · SvelteKit · https://svelte.dev/docs/kit
+frontend-ui-library · Vuex · https://vuex.vuejs.org/
+frontend-ui-library · Zepto · https://zeptojs.com/
+frontend-ui-library · Zustand · https://zustand.docs.pmnd.rs/
+frontend-ui-library · htmx · https://htmx.org/
+frontend-ui-library · shadcn/ui · https://ui.shadcn.com/
+frontend-ui-library · styled-components · https://styled-components.com/
 game-engine · Bevy · https://bevyengine.org/
 game-engine · LÖVE · https://love2d.org/
 garbage-collection-algorithm · Epsilon GC · https://openjdk.org/jeps/318
@@ -102,6 +204,11 @@ gradient-based-optimizer · RAdam · https://pytorch.org/docs/stable/generated/t
 gradient-based-optimizer · SparseAdam · https://pytorch.org/docs/stable/generated/torch.optim.SparseAdam.html
 graphics-api · SDL_Renderer · https://wiki.libsdl.org/SDL3/CategoryRender
 graphics-api · SDL_gpu · https://wiki.libsdl.org/SDL3/CategoryGPU
+hypervisor · AWS Nitro hypervisor · https://aws.amazon.com/ec2/nitro/
+hypervisor · Cloud Hypervisor · https://www.cloudhypervisor.org/
+hypervisor · Muen · https://muen.sk/
+ide · STM32CubeIDE · https://www.st.com/en/development-tools/stm32cubeide.html
+ide · juCi++ · https://gitlab.com/cppit/jucipp
 language-feature · function-like macro · https://gcc.gnu.org/onlinedocs/cpp/Function-like-Macros.html
 linux-tracing-tool · KernelShark · https://kernelshark.org/
 linux-tracing-tool · Perfetto · https://perfetto.dev/
@@ -171,6 +278,36 @@ memory-allocator · dlmalloc · https://gee.cs.oswego.edu/dl/html/malloc.html
 memory-allocator · jemalloc · https://jemalloc.net/
 memory-allocator · mallocng · https://musl.libc.org/
 memory-allocator · tcmalloc · https://google.github.io/tcmalloc/
+monitoring-system · Alerta · https://alerta.io/
+monitoring-system · ELK stack · https://www.elastic.co/elastic-stack
+monitoring-system · GKrellM · https://gkrellm.srcbox.net/
+monitoring-system · Grafana Loki · https://grafana.com/oss/loki/
+monitoring-system · Hawkular · https://www.hawkular.org/
+monitoring-system · Healthchecks.io · https://healthchecks.io/
+monitoring-system · Honeycomb · https://www.honeycomb.io/
+monitoring-system · Instana · https://www.ibm.com/products/instana
+monitoring-system · Jaeger · https://www.jaegertracing.io/
+monitoring-system · LibreNMS · https://www.librenms.org/
+monitoring-system · Monit · https://mmonit.com/monit/
+monitoring-system · Monitorix · https://www.monitorix.org/
+monitoring-system · Munin · https://munin-monitoring.org/
+monitoring-system · Naemon · https://www.naemon.io/
+monitoring-system · NagVis · https://www.nagvis.org/
+monitoring-system · Observium · https://www.observium.org/
+monitoring-system · OpenNMS · https://www.opennms.com/
+monitoring-system · Opsview · https://www.opsview.com/
+monitoring-system · Performance Co-Pilot · https://pcp.io/
+monitoring-system · Riemann · https://riemann.io/
+monitoring-system · Scout APM · https://scoutapm.com/
+monitoring-system · Sensu · https://sensu.io/
+monitoring-system · Shinken · https://www.shinken-monitoring.org/
+monitoring-system · SkyWalking · https://skywalking.apache.org/
+monitoring-system · SmokePing · https://oss.oetiker.ch/smokeping/
+monitoring-system · Stackdriver · https://cloud.google.com/stackdriver
+monitoring-system · Wavefront · https://docs.wavefront.com/
+monitoring-system · Xymon · https://xymon.sourceforge.io/
+monitoring-system · Zenoss · https://www.zenoss.com/
+monitoring-system · Zipkin · https://zipkin.io/
 package-manager · Bundler · https://bundler.io/
 package-manager · Conan · https://conan.io/
 package-manager · DUB · https://dub.pm/
@@ -295,6 +432,44 @@ unix-shell · hotwire · https://hotwire-shell.org/
 unix-shell · mksh · https://www.mirbsd.org/mksh.htm
 unix-shell · nushell · https://www.nushell.sh/
 unix-shell · ysh · https://www.oilshell.org/
+web-attack · Blind SSRF · https://portswigger.net/web-security/ssrf/blind
+web-attack · Blind XSS · https://portswigger.net/web-security/cross-site-scripting/blind
+web-attack · CRLF injection · https://owasp.org/www-community/vulnerabilities/CRLF_Injection
+web-attack · CSS injection · https://owasp.org/www-community/attacks/CSS_Injection
+web-attack · CSV injection · https://owasp.org/www-community/attacks/CSV_Injection
+web-attack · Client-side desync · https://portswigger.net/web-security/request-smuggling/browser/client-side-desync
+web-attack · Cross-site WebSocket hijacking · https://portswigger.net/web-security/websockets/cross-site-websocket-hijacking
+web-attack · DOM clobbering · https://portswigger.net/web-security/dom-based/dom-clobbering
+web-attack · DOM-based XSS · https://portswigger.net/web-security/cross-site-scripting/dom-based
+web-attack · Error-based SQL injection · https://portswigger.net/web-security/sql-injection
+web-attack · GraphQL injection · https://portswigger.net/web-security/graphql
+web-attack · HTTP parameter pollution · https://owasp.org/www-community/attacks/HTTP_Parameter_Pollution
+web-attack · HTTP request smuggling · https://portswigger.net/web-security/request-smuggling
+web-attack · HTTP response splitting · https://owasp.org/www-community/attacks/HTTP_Response_Splitting
+web-attack · HTTP/2 request smuggling · https://portswigger.net/web-security/request-smuggling
+web-attack · Host header injection · https://portswigger.net/web-security/host-header
+web-attack · LDAP injection · https://owasp.org/www-community/attacks/LDAP_Injection
+web-attack · Login CSRF · https://portswigger.net/web-security/csrf
+web-attack · NoSQL injection · https://portswigger.net/web-security/nosql-injection
+web-attack · PHP object injection · https://owasp.org/www-community/vulnerabilities/PHP_Object_Injection
+web-attack · Second-order SQL injection · https://portswigger.net/web-security/sql-injection/second-order
+web-attack · Time-based blind SQL injection · https://portswigger.net/web-security/sql-injection/blind
+web-attack · UNION-based SQL injection · https://portswigger.net/web-security/sql-injection/union-attacks
+web-attack · Web cache poisoning denial of service · https://portswigger.net/web-security/web-cache-poisoning
+web-attack · Web cache poisoning · https://portswigger.net/web-security/web-cache-poisoning
+web-attack · XPath injection · https://owasp.org/www-community/attacks/XPATH_Injection
+web-attack · XS-Leaks · https://xsleaks.dev/
+web-attack · XS-Search · https://xsleaks.dev/
+web-attack · Zip slip · https://security.snyk.io/research/zip-slip-vulnerability
+web-attack · dangling markup injection · https://portswigger.net/web-security/cross-site-scripting/dangling-markup
+web-attack · insecure deserialization · https://owasp.org/www-community/vulnerabilities/Deserialization_of_untrusted_data
+web-attack · insecure direct object reference · https://portswigger.net/web-security/access-control/idor
+web-attack · mass assignment · https://owasp.org/API-Security/editions/2023/en/0xa3-broken-object-property-level-authorization/
+web-attack · open redirect · https://owasp.org/www-community/attacks/Unvalidated_Redirects_and_Forwards
+web-attack · prototype pollution · https://portswigger.net/web-security/prototype-pollution
+web-attack · server-side include injection · https://owasp.org/www-community/attacks/Server-Side_Includes_(SSI)_Injection
+web-attack · server-side template injection · https://portswigger.net/web-security/server-side-template-injection
+web-attack · web cache deception · https://portswigger.net/web-security/web-cache-deception
 web-framework · ActiveJ · https://activej.io/
 web-framework · Actix · https://actix.rs/
 web-framework · AdonisJS · https://adonisjs.com/

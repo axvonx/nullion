@@ -1,0 +1,107 @@
+[
+ {
+  "name": "Parcel",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OMake",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Bazel",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "samurai",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "esbuild",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "muon",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Turborepo",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "kas",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Premake",
+  "aliases": [
+   "premake4",
+   "premake5"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "dmake",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "mk",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MSBuild",
+  "aliases": [
+   "Microsoft Build Engine"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Just",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "pdpmake",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GN",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "EasyBuild",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Buildr",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Jam",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "mk-configure",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "xcodebuild",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

@@ -3,64 +3,159 @@
  "stages": {
   "plan": {
    "status": "done",
-   "started": "2026-11-28T17:11:18+00:00",
-   "seconds": 645,
-   "finished": "2026-11-28T17:22:04+00:00"
+   "started": "2026-11-28T19:20:02+00:00",
+   "seconds": 902,
+   "finished": "2026-11-28T19:35:03+00:00"
   },
   "harvest": {
    "status": "done",
-   "started": "2026-11-28T17:22:04+00:00",
-   "seconds": 7,
-   "finished": "2026-11-28T17:22:10+00:00"
+   "started": "2026-11-28T19:35:03+00:00",
+   "seconds": 61,
+   "finished": "2026-11-28T19:36:05+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-11-28T17:22:10+00:00",
-   "seconds": 42,
-   "finished": "2026-11-28T17:22:53+00:00"
+   "started": "2026-11-28T19:36:05+00:00",
+   "seconds": 84,
+   "finished": "2026-11-28T19:37:28+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-11-28T17:22:53+00:00",
+   "started": "2026-11-28T19:37:28+00:00",
    "seconds": 0,
-   "finished": "2026-11-28T17:22:53+00:00"
+   "finished": "2026-11-28T19:37:28+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-11-28T17:22:53+00:00",
-   "seconds": 24,
-   "finished": "2026-11-28T17:23:17+00:00"
+   "started": "2026-11-28T19:37:28+00:00",
+   "seconds": 34,
+   "finished": "2026-11-28T19:38:02+00:00"
   },
   "merge": {
-   "status": "failed",
-   "started": "2026-11-28T17:23:17+00:00",
+   "status": "done",
+   "started": "2026-11-28T19:38:02+00:00",
+   "seconds": 12,
+   "finished": "2026-11-28T19:38:14+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T19:38:14+00:00",
+   "seconds": 23,
+   "finished": "2026-11-28T19:38:37+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T19:39:57+00:00",
    "seconds": 0,
-   "error": "web-attack: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
+   "finished": "2026-11-28T19:39:57+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T19:39:57+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T19:39:57+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T19:39:57+00:00",
+   "seconds": 64,
+   "finished": "2026-11-28T19:41:01+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T19:41:01+00:00",
+   "seconds": 33,
+   "finished": "2026-11-28T19:41:34+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T19:41:34+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T19:41:34+00:00"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
    "level": "pass",
-   "detail": "pass A kept 9, pass B kept 7 of 70 harvested lines"
+   "detail": "pass A kept 39, pass B kept 38 of 268 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "12/12 obvious answers accepted; skipped: cross-site scripting (its names match 2 different answers)"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/web-attack-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "27/76 answers have a verified link (36%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "18/20 sampled answers are members (90%), 15/20 with acceptable tier"
   }
  },
  "warnings": [
   {
    "stage": "plan",
    "text": "scripts/bank/plans/web-attack.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (ORM leak; DOM clobbering, tabnabbing, prototype pollution): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/web-attack.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
   }
  ],
  "plan_origin": "llm-drafted",
  "harvest": {
   "batches": 1,
-  "lines": 70,
-  "summary": "web-attack: 64 mined lines from 7 sources -> 1 batches in scripts/bank/mined/web-attack"
+  "lines": 268,
+  "summary": "web-attack: 262 mined lines from 6 sources -> 1 batches in scripts/bank/mined/web-attack"
  },
  "filter": [
-  "batch-00.a: 9 kept",
-  "batch-00.b: 7 kept"
+  "batch-00.a: 39 kept",
+  "batch-00.b: 38 kept"
  ],
- "compare": "web-attack: 7 agreed, 2 disputed (22%) across 1 batches",
- "escalate": "2 disputes -> 2 kept (2 low-confidence -> Inbox), 0 dropped"
+ "compare": "web-attack: 35 agreed, 6 disputed (15%) across 1 batches",
+ "escalate": "6 disputes -> 4 kept (1 low-confidence -> Inbox), 2 dropped",
+ "pins": {
+  "bitflip": "ORM leak",
+  "womm": [
+   "DOM clobbering",
+   "tabnabbing",
+   "prototype pollution"
+  ]
+ },
+ "merge": "38 tiered answers, 3 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "web-attack: 10 aliases, 2 new answers, 0 promoted from the Inbox; skipped: cross-site scripting (its names match 2 different answers)",
+ "recall": {
+  "playable": 60,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/web-attack-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "27/76 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 1}",
+  "38 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/web-attack.md"
 }

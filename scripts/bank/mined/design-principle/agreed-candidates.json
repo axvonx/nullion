@@ -1,0 +1,188 @@
+{
+ "design-principle": [
+  {
+   "name": "SOLID",
+   "aliases": [
+    "Single-responsibility principle",
+    "Open–closed principle",
+    "Interface segregation principle"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "KISS",
+   "aliases": [
+    "KISS principle"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Convention over configuration",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Conway's law",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Acyclic dependencies principle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rule of least power",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Separation of content and presentation",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Progressive enhancement",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Privacy by design",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SOLID",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Law of Demeter",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Open–closed principle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Liskov substitution principle",
+   "aliases": [
+    "Liskov substitution"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Interface segregation principle",
+   "aliases": [
+    "Interface segregation"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Command–query separation",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Information hiding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Convention over configuration",
+   "aliases": [
+    "Convention over code",
+    "Convention over Code"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Three-click rule",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Worse is better",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Package principles",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Uniform access principle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Principle of least privilege",
+   "aliases": [
+    "least privilege"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Defence in depth",
+   "aliases": [
+    "Defense in depth"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Separation of duties",
+   "aliases": [
+    "segregation of duties"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Privacy by design",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Data minimization",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Defense in depth",
+   "aliases": [
+    "defence in depth",
+    "Defence in depth"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Principle of orthogonal design",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PACELC",
+   "aliases": [
+    "PACELC design principle"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Single source of truth",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Privacy by design",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Separation of duties",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ]
+}

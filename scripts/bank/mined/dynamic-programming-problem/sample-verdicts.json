@@ -1,0 +1,102 @@
+{
+ "Warshall's algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DP-style transitive-closure algorithm used in textbooks and papers. Distinct from Floyd–Warshall (shortest paths). Race is plausible for specialists."
+ },
+ "Longest bitonic subsequence": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named LIS variant with a standard DP solution, common in textbooks and interview material. Heisenbug is consistent with LIS in the scope."
+ },
+ "subset sum": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named classic, listed in the scope. Its aliases are word-order or wording variants of one kind. Npe is plausible for a famous NP-complete problem; the scope's leak example is more conservative than my reading."
+ },
+ "Assembly-line scheduling": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named problem from CLRS with a DP solution. Textbook-only knowledge fits heisenbug."
+ },
+ "Box stacking problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DP problem in algorithm textbooks (CLRS exercise lineage). Obscure, so heisenbug fits."
+ },
+ "coin change": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named classic counting DP problem, listed in the scope. Off-by-one fits; 'change-making problem' is a standard alias."
+ },
+ "Hirschberg's algorithm": {
+  "member": false,
+  "tier_ok": true,
+  "why": "It is a linear-space technique (divide and conquer over a DP) for an existing answer, LCS or alignment. The scope's Out rule excludes techniques; this is not a separate problem kind."
+ },
+ "Sankoff algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DP algorithm for simultaneous RNA folding and alignment, used in bioinformatics papers. Heisenbug fits specialists."
+ },
+ "regex matching": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Generic name for a broad task, not a named DP problem kind. Its standard solution is automata (NFA simulation), not DP. The alias 'regex match' is only a phrasing of it."
+ },
+ "shortest common supersequence": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named problem with a standard DP solution via LCS, used in textbooks and algorithm literature. Leak is plausible for a less-known sibling of LCS."
+ },
+ "Bitonic tour": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Euclidean TSP special case (Bentley) solved by DP. Deep specialist knowledge fits heisenbug."
+ },
+ "Knuth–Plass line breaking algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named algorithm in TeX's line-breaking source, with a DP shortest-path formulation. Race fits typographers and TeX users."
+ },
+ "Forward algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope as an in-scope sequence-model algorithm. Race matches the scope's example."
+ },
+ "Segmented least squares": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DP problem from Kleinberg and Tardos. Textbook-deep, so heisenbug fits."
+ },
+ "Nussinov algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DP algorithm for RNA secondary-structure prediction in bioinformatics literature. Heisenbug fits specialists."
+ },
+ "Baum–Welch algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the scope's heisenbug examples as a DP-based variant (forward–backward). Heisenbug is consistent."
+ },
+ "palindrome partitioning": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DP problem (minimum cuts into palindromes), a common interview and textbook problem. 'palindrome partitioning problem' is a suffix alias. Race is plausible."
+ },
+ "Linear partition problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DP problem from Skiena's Algorithm Design Manual. Obscure, so heisenbug fits."
+ },
+ "Bellman–Ford": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named graph DP algorithm, listed in the scope with leak as its example. 'Bellman–Ford algorithm' is a plain alias."
+ },
+ "BCJR algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named forward–backward DP algorithm for MAP decoding, used in coding-theory papers. It is the same family as the scope's forward algorithm. Heisenbug fits."
+ }
+}

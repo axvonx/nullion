@@ -1,0 +1,93 @@
+{
+ "listings": [
+  {
+   "repo": "spack/spack-packages",
+   "path": "repos/spack_repo/builtin/packages",
+   "type": "dir"
+  }
+ ],
+ "repology": [
+  {
+   "repo": "spack",
+   "category": "build-tools"
+  },
+  {
+   "repo": "opensuse_leap_15_6",
+   "category": "Development/Tools/Building"
+  },
+  {
+   "repo": "altsisyphus",
+   "category": "Development/Tools"
+  },
+  {
+   "repo": "liguros_develop",
+   "category": "dev-build"
+  }
+ ],
+ "heads": [
+  "build system",
+  "build tool"
+ ],
+ "trees": [
+  "kernel",
+  "src/llvm",
+  "src/cpython",
+  "src/openjdk",
+  "src/rust",
+  "src/freebsd",
+  "src/postgres",
+  "src/abseil",
+  "src/folly",
+  "src/xnu",
+  "src/win32",
+  "src/windows-driver-docs"
+ ],
+ "covers": {
+  "make family": [
+   "src/freebsd",
+   "src/xnu",
+   "kernel",
+   "src/postgres"
+  ],
+  "generators": [
+   "src/llvm",
+   "src/abseil",
+   "src/folly",
+   "src/postgres",
+   "spack/spack-packages/repos/spack_repo/builtin/packages"
+  ],
+  "graph and low-level builders": [
+   "src/llvm",
+   "src/rust",
+   "src/folly",
+   "spack/spack-packages/repos/spack_repo/builtin/packages"
+  ],
+  "hermetic and monorepo builders": [
+   "src/abseil",
+   "src/rust",
+   "src/cpython",
+   "spack/spack-packages/repos/spack_repo/builtin/packages"
+  ],
+  "JVM and .NET": [
+   "src/openjdk",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "language-native": [
+   "src/rust",
+   "src/cpython",
+   "src/openjdk"
+  ],
+  "task runners and bundlers": [
+   "src/rust",
+   "src/cpython"
+  ],
+  "Apple and X11 legacy": [
+   "src/xnu",
+   "src/freebsd"
+  ]
+ },
+ "context": [
+  "build"
+ ]
+}

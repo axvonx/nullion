@@ -1,0 +1,98 @@
+[
+ {
+  "name": "Rebar",
+  "a": {
+   "name": "Rebar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "erlang-rebar (line 1132, opensuse Development/Tools/Building)",
+   "why": "the original Erlang build tool"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kbuild",
+  "a": null,
+  "b": {
+   "name": "kbuild",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse build-tools list: kbuild",
+   "why": "Linux kernel build system"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EasyBuild",
+  "a": null,
+  "b": {
+   "name": "EasyBuild",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "spack dir easybuild",
+   "why": "HPC software build framework"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Libtool",
+  "a": {
+   "name": "Libtool",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "libtool",
+   "why": "autotools member (dev-build/libtool)"
+  },
+  "b": {
+   "name": "Libtool",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-build/libtool",
+   "why": "autotools library helper"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "kas",
+  "a": {
+   "name": "kas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kas",
+   "why": "a setup and build tool for Yocto projects"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Just",
+  "a": {
+   "name": "Just",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "just (dev-build/just)",
+   "why": "a command runner used for build tasks"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "node-gyp",
+  "a": {
+   "name": "node-gyp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "node-gyp",
+   "why": "builds native Node addons by driving GYP"
+  },
+  "b": {
+   "name": "node-gyp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "node-gyp",
+   "why": "native addon build driver"
+  },
+  "batch": "batch-01.txt"
+ }
+]

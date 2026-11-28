@@ -1,0 +1,18 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py web-attack sample  [0s, exit 0]
+web-attack: sampled 20 of 72 unconfirmed answers -> scripts/bank/mined/web-attack/sample.json
+
+--- haiku call, 33s, exit 0, prompt 7106 chars, stdout 3918 chars
+member": true, "tier_ok": true, "why": "Named request-smuggling variant from published PortSwigger research. Deep internals, so heisenbug fits."},
+  "NoSQL injection": {"member": true, "tier_ok": true, "why": "Named kind in the spec's injection sub-kind. Known to web developers, and memory leak is a plausible tier for it."},
+  "Session puzzling": {"member": false, "tier_ok": true, "why": "I could not confirm this is a named kind in OWASP, PortSwigger, CWE or a paper, and the strict rule says to reject when unsure. The batch file was not provided, so this needs a source check. Heisenbug would fit if it is real."},
+  "local file inclusion": {"member": true, "tier_ok": true, "why": "Named kind in the spec's traversal and inclusion sub-kind. NPE fits. The 'file inclusion' alias is a generic form of the same kind, so it is acceptable."},
+  "Password spraying": {"member": true, "tier_ok": true, "why": "Named login attack in the spec's session and login sub-kind. Memory leak is a plausible tier."},
+  "SQL injection": {"member": true, "tier_ok": false, "why": "Named kind in the spec's injection sub-kind. The scope's examples place SQL injection at off-by-one, so NPE is one tier too deep."},
+  "LaTeX injection": {"member": false, "tier_ok": true, "why": "I could not confirm this is a named attack kind in OWASP, PortSwigger, CWE or a paper; it reads like a niche descriptive name, and the strict rule says to reject when unsure. Heisenbug would be a plausible tier if it is real."}
+}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py web-attack score  [0s, exit 0]
+web-attack: precision 90% (18/20), tier ok 15/20
+

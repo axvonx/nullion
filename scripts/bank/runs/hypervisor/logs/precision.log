@@ -1,0 +1,20 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py hypervisor sample  [0s, exit 0]
+hypervisor: sampled 20 of 58 unconfirmed answers -> scripts/bank/mined/hypervisor/sample.json
+
+--- haiku call, 21s, exit 0, prompt 6857 chars, stdout 3615 chars
+: {"member": true, "tier_ok": true, "why": "Real free Citrix/XenSource edition of Xen-based XenServer, from memory. Obscure product name, so deep-internals tier fits."},
+  "Logical Domains": {"member": true, "tier_ok": true, "why": "Real Sun/Oracle LDoms hypervisor technology for SPARC, from memory. Deep-internals tier fits."},
+  "Nutanix AHV": {"member": true, "tier_ok": true, "why": "Real Nutanix hypervisor (Acropolis Hypervisor), from memory. Specialist tier fits."},
+  "HP Integrity VM": {"member": true, "tier_ok": true, "why": "Real HP-UX hypervisor product, from memory. Deep-internals tier fits."},
+  "OKL4": {"member": true, "tier_ok": true, "why": "Real Open Kernel Labs microkernel-based hypervisor, from memory. Deep-internals tier fits."},
+  "KVM": {"member": true, "tier_ok": true, "why": "Kernel-based hypervisor named in the scope's In list and examples. Off-by-one matches its listed example. Expansions are aliases."},
+  "VM/370": {"member": true, "tier_ok": true, "why": "Named historical hypervisor (CP/CMS) in the scope's historical list. Race condition matches its listed example."},
+  "HAXM": {"member": true, "tier_ok": true, "why": "Real Intel Hardware Accelerated Execution Manager hypervisor kernel module for emulators, from memory. Specialist tier fits."},
+  "vmm(4)": {"member": true, "tier_ok": true, "why": "OpenBSD's vmm hypervisor subsystem, named explicitly in the scope's In list as a kernel module named by its project name. Deep-internals tier fits."}
+}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py hypervisor score  [0s, exit 0]
+hypervisor: precision 100% (20/20), tier ok 20/20
+

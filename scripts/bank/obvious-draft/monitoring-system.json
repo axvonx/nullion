@@ -1,0 +1,126 @@
+[
+ {
+  "name": "Nagios",
+  "aliases": [
+   "Nagios Core",
+   "Nagios XI"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Prometheus",
+  "aliases": [
+   "Prometheus Monitoring"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Zabbix",
+  "aliases": [
+   "Zabbix Server"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Grafana",
+  "aliases": [
+   "Grafana Labs"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Splunk",
+  "aliases": [
+   "Splunk Enterprise"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Datadog",
+  "aliases": [
+   "Datadog APM"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "New Relic",
+  "aliases": [
+   "NewRelic",
+   "New Relic APM"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CloudWatch",
+  "aliases": [
+   "Amazon CloudWatch",
+   "AWS CloudWatch"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Icinga",
+  "aliases": [
+   "Icinga 2",
+   "Icinga Web 2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Checkmk",
+  "aliases": [
+   "Checkmk Raw",
+   "Check MK"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Munin",
+  "aliases": [
+   "Munin Monitoring"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ganglia",
+  "aliases": [
+   "Ganglia Monitoring"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cacti",
+  "aliases": [
+   "Cacti Monitoring"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MRTG",
+  "aliases": [
+   "Multi Router Traffic Grapher"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Monit",
+  "aliases": [
+   "M/Monit"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Netdata",
+  "aliases": [
+   "Netdata Agent"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sensu",
+  "aliases": [
+   "Sensu Go"
+  ],
+  "tier": "npe"
+ }
+]

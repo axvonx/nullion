@@ -1,0 +1,102 @@
+{
+ "Sony HB-F1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named MSX machine sold in Japan in the 1980s; obscure enough for heisenbug."
+ },
+ "Osborne 1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as a home-oriented portable business machine; released 1981. Heisenbug matches the scope example."
+ },
+ "MSX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named standard that was a machine line, per scope In. Memory leak fits a systems/retro audience. The MSX2 alias names a generation, not a separate answer."
+ },
+ "Sharp MZ-2000": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Japanese home micro (1982). Deep cut, so heisenbug is plausible. The 'mz2000' alias differs only by case and punctuation."
+ },
+ "Commodore Plus/4": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Commodore home computer (1984). Race condition is plausible for specialists."
+ },
+ "KIM-1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists Commodore KIM-1 as an early household machine, which overrides the 1980–1989 release window in Accepts. Note the conflict: KIM-1 first shipped in 1975. Heisenbug suits a deep cut."
+ },
+ "Tandy 1000": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named home-oriented PC line (1984), and the scope lists it. Null pointer exception matches the scope example. The EX/HX aliases are variant names of the family, not separate answers."
+ },
+ "TRS-80 Color Computer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Tandy home computer (1980). Race condition matches the scope example. Aliases are the same machine."
+ },
+ "Altair 8800": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists Altair 8800 as an early personal computer sold to households, which overrides the 1980–1989 window in Accepts. Note the conflict: it first shipped in 1975. Memory leak is plausible for systems people."
+ },
+ "Sharp X1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Japanese home computer (1982) and in the scope list. Null pointer exception matches the scope example."
+ },
+ "Amstrad CPC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named home computer line (1984) in the scope list. Memory leak matches the scope example. CPC 464/6128 aliases are models of the same family."
+ },
+ "Acorn Atom": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named home micro (1980) from a real Acorn line. Race condition is plausible for a specialist answer."
+ },
+ "Amiga": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Family name the market used, which scope In allows (first released 1985). Null pointer exception is slightly deep for a name this widely known, but acceptable."
+ },
+ "Commodore PET": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope's US 8-bit home micro list, which overrides the Accepts release window. Note the conflict: first released 1977. Memory leak matches the scope example."
+ },
+ "Acorn Electron": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named home computer (1983) in the scope list. Race condition matches the scope example. The 'Electron' alias is a common word and may be too generic."
+ },
+ "TRS-80 Model III": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Radio Shack home/business micro (1980), inside the release window. Null pointer exception is plausible. Aliases are variant names of the same model."
+ },
+ "Philips VG-8020": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named MSX machine (1985) sold by Philips. Obscure, so heisenbug is plausible."
+ },
+ "Yamaha CX5M": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named MSX music computer (1984). Deep cut, so heisenbug is plausible."
+ },
+ "NEC PC-6001": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Japanese home computer (1981) from a real NEC line. Race condition is plausible for specialists."
+ },
+ "BBC Master": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named BBC Micro successor line (1986), a distinct machine that the scope's BBC Micro family covers. Race condition is plausible."
+ }
+}

@@ -1,0 +1,81 @@
+[
+ {
+  "name": "DRY",
+  "aliases": [
+   "Don't repeat yourself",
+   "Don't Repeat Yourself",
+   "DRY principle"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "KISS",
+  "aliases": [
+   "Keep it simple",
+   "Keep it simple stupid",
+   "Keep it stupid simple",
+   "KISS principle"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SOLID",
+  "aliases": [
+   "SOLID principles",
+   "SOLID design principles"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "YAGNI",
+  "aliases": [
+   "You aren't gonna need it",
+   "You ain't gonna need it",
+   "YAGNI principle"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Separation of concerns",
+  "aliases": [
+   "SoC",
+   "Separation of concern",
+   "Separation of concerns principle"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Open-closed principle",
+  "aliases": [
+   "Open closed principle",
+   "Open/closed principle",
+   "OCP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dependency inversion principle",
+  "aliases": [
+   "Dependency inversion",
+   "DIP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Conway's law",
+  "aliases": [
+   "Conways law",
+   "Conway law"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Postel's law",
+  "aliases": [
+   "Postels law",
+   "Robustness principle",
+   "Postel principle"
+  ],
+  "tier": "npe"
+ }
+]

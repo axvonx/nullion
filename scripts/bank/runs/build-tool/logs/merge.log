@@ -1,0 +1,39 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py build-tool /Users/axvon/nullion/scripts/bank/mined/build-tool/final.json /Users/axvon/nullion/scripts/bank/mined/build-tool/agreed /Users/axvon/nullion/scripts/bank/mined/build-tool/resolved  [0s, exit 0]
+note: goredo: batches disagree (heisenbug vs race); keeping the shallower
+build-tool: 49 new candidates -> /Users/axvon/nullion/scripts/bank/mined/build-tool/final.json; 0 aliases added to bank/languages-tools/build-tool.md
+
+--- haiku call, 7s, exit 0, prompt 3858 chars, stdout 69 chars
+[13:19:42] {"bitflip": "icmake", "womm": ["Tup", "redo", "Samurai"]}
+
+
+!!! attempt 1 rejected: ValueError: need {bitflip: <candidate name>, womm: [1-3 other candidate names]}
+--- haiku call, 7s, exit 0, prompt 4028 chars, stdout 67 chars
+[13:19:49] {"bitflip": "icmake", "womm": ["redo", "Tup", "Shake"]}
+
+
+!!! attempt 2 rejected: ValueError: need {bitflip: <candidate name>, womm: [1-3 other candidate names]}
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py build-tool /Users/axvon/nullion/scripts/bank/mined/build-tool/final.json /Users/axvon/nullion/scripts/bank/mined/build-tool/agreed /Users/axvon/nullion/scripts/bank/mined/build-tool/resolved  [0s, exit 0]
+note: bmake: batches disagree (race vs leak); keeping the shallower
+note: Kbuild: batches disagree (leak vs race); keeping the shallower
+note: Libtool: batches disagree (leak vs npe); keeping the shallower
+build-tool: 44 new candidates -> /Users/axvon/nullion/scripts/bank/mined/build-tool/final.json; 0 aliases added to bank/languages-tools/build-tool.md
+
+--- haiku call, 11s, exit 0, prompt 3871 chars, stdout 58 chars
+[13:34:20] {"bitflip": "icmake", "womm": ["redo", "Waf"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/build-tool/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+build-tool: filled 44 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  13:34:21
+   Duration  221ms (transform 70%, tests 15%, import 14%, worker 1%)
+
+

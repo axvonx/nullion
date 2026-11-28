@@ -1,0 +1,117 @@
+[
+ {
+  "name": "Warshall's algorithm",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Longest bitonic subsequence",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "subset sum",
+  "aliases": [
+   "sum of subset",
+   "subset sum dynamic",
+   "subset sum problem"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Assembly-line scheduling",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Box stacking problem",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "coin change",
+  "aliases": [
+   "minimum coin change",
+   "coin change problem",
+   "change-making problem",
+   "making change"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Hirschberg's algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sankoff algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "regex matching",
+  "aliases": [
+   "regex match"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "shortest common supersequence",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Bitonic tour",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Knuth–Plass line breaking algorithm",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Forward algorithm",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Segmented least squares",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Nussinov algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Baum–Welch algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "palindrome partitioning",
+  "aliases": [
+   "palindrome partitioning problem"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Linear partition problem",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Bellman–Ford",
+  "aliases": [
+   "Bellman–Ford algorithm"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "BCJR algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

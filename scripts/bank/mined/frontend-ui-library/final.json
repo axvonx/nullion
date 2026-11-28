@@ -1,0 +1,151 @@
+{
+ "frontend-ui-library": [
+  {
+   "name": "AngularJS",
+   "aliases": [
+    "Angular.js",
+    "Angular"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Angular Material",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Angular UI Bootstrap",
+   "aliases": [
+    "UI Bootstrap"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Angular Formly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AngularStrap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Backbone",
+   "aliases": [
+    "Backbone.js"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Backbone.Marionette",
+   "aliases": [
+    "Marionette.js",
+    "Marionette"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Backbone.LayoutManager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Backgrid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bootstrap",
+   "aliases": [
+    "Twitter Bootstrap"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Alpine.js",
+   "aliases": [
+    "Alpine"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Carbon",
+   "aliases": [
+    "carbon-components",
+    "Carbon Design System"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Atlaskit",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "App Framework",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Angular Gridster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bootstrap Select",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bootbox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chosen",
+   "aliases": [
+    "Chosen.js"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AlertifyJS",
+   "aliases": [
+    "Alertify"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Awesomplete",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CHUI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ChocolateChip-JS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Blazor",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ],
+ "_context": {
+  "frontend-ui-library": [
+   "JavaScript",
+   "front-end",
+   "component"
+  ]
+ }
+}

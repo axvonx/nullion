@@ -89,3 +89,109 @@ Traceback (most recent call last):
   File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1338, in do_open
     raise URLError(err)
 urllib.error.URLError: <urlopen error [Errno 54] Connection reset by peer>
+
+== pipeline frontend-ui-library: scripts/bank/pipeline.py frontend-ui-library
+[frontend-ui-library] plan: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1228, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1221, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1098, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1073, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1069, in <lambda>
+    fn = {"plan": lambda: stage_plan(run), "harvest": lambda: stage_harvest(run, force), "filter": lambda: stage_filter(run),
+                          ~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 458, in stage_plan
+    {wiki_suggestions(run.cid, b['prompt'])}
+     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 369, in wiki_suggestions
+    r = recall_mod.api({"action": "query", "list": "search", "srsearch": q, "srnamespace": "14", "srlimit": "6"})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=view+and+component+libraries+front-end+UI+library&srnamespace=14&srlimit=6&format=json&formatversion=2
+!! frontend-ui-library: its plan's sources failed at plan (https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=view+and+component+libraries+front-end+UI+library&srnamespace=14&srlimit=6&format=json&form); redrafting the plan once
+
+== pipeline frontend-ui-library (new plan): scripts/bank/pipeline.py frontend-ui-library --from plan --force
+[frontend-ui-library] plan: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1228, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1221, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1098, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1073, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1069, in <lambda>
+    fn = {"plan": lambda: stage_plan(run), "harvest": lambda: stage_harvest(run, force), "filter": lambda: stage_filter(run),
+                          ~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 458, in stage_plan
+    {wiki_suggestions(run.cid, b['prompt'])}
+     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 369, in wiki_suggestions
+    r = recall_mod.api({"action": "query", "list": "search", "srsearch": q, "srnamespace": "14", "srlimit": "6"})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=view+and+component+libraries+front-end+UI+library&srnamespace=14&srlimit=6&format=json&formatversion=2
+
+== pipeline frontend-ui-library: scripts/bank/pipeline.py frontend-ui-library
+[frontend-ui-library] plan: running...
+
+== pipeline frontend-ui-library: scripts/bank/pipeline.py frontend-ui-library
+[frontend-ui-library] plan: running...
+[frontend-ui-library] plan: done in 29s
+[frontend-ui-library] harvest: running...
+[frontend-ui-library] harvest: done in 1s
+[frontend-ui-library] filter: running...
+  frontend-ui-library: batch-00.b: 15 kept
+  frontend-ui-library: batch-00.a: 22 kept
+[frontend-ui-library] filter: done in 82s
+[frontend-ui-library] compare: running...
+[frontend-ui-library] compare: done in 0s
+[frontend-ui-library] escalate: running...
+[frontend-ui-library] escalate: done in 30s
+[frontend-ui-library] merge: running...
+[frontend-ui-library] merge: done in 10s
+[frontend-ui-library] obvious: running...
+[frontend-ui-library] obvious: done in 10s
+[frontend-ui-library] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 10/60 real probe answers playable (17%); 4 Inbox-only, 46 added to the Inbox; misses: Mithril, Riot.js, Inferno, Hyperapp, Next.js, Redux, Material UI, Ember, Foundation, Bulma, Nuxt, Knockout ... (design/recall/frontend-ui-library-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! frontend-ui-library: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox frontend-ui-library: scripts/bank/promote-inbox.py frontend-ui-library
+frontend-ui-library: 50 promoted
+50 Inbox lines promoted
+
+== pipeline frontend-ui-library (from recall): scripts/bank/pipeline.py frontend-ui-library --from recall
+[frontend-ui-library] plan: done (skipped)
+[frontend-ui-library] harvest: done (skipped)
+[frontend-ui-library] filter: done (skipped)
+[frontend-ui-library] compare: done (skipped)
+[frontend-ui-library] escalate: done (skipped)
+[frontend-ui-library] merge: done (skipped)
+[frontend-ui-library] obvious: done (skipped)
+[frontend-ui-library] recall: running...
+[frontend-ui-library] recall: done in 0s
+[frontend-ui-library] dupes: running...
+[frontend-ui-library] dupes: done in 0s
+[frontend-ui-library] links: running...
+[frontend-ui-library] links: done in 29s
+[frontend-ui-library] precision: running...
+[frontend-ui-library] precision: done in 37s
+[frontend-ui-library] report: running...
+[frontend-ui-library] report: done in 0s
+[frontend-ui-library] COMPLETE (still status: draft). Report: bank/reports/frontend-ui-library.md
+[frontend-ui-library] NEEDS A LOOK: link coverage: 23/78 answers have a verified link (29%); prompt link no
+[frontend-ui-library] NEEDS A LOOK: scripts/bank/plans/frontend-ui-library.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[frontend-ui-library] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (ChocolateChip-JS; Alpine.js, Backbone.Marionette, Atlaskit): the owner vets them
+[frontend-ui-library] NEEDS A LOOK: scripts/bank/obvious-draft/frontend-ui-library.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

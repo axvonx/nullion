@@ -1,18 +1,29 @@
 {
   "web-attack": [
     {
-      "name": "Null byte injection",
-      "aliases": [],
+      "name": "server-side include injection",
+      "aliases": ["SSI injection"],
       "judge": "race",
-      "confidence": "low",
-      "why": "Named web injection technique (%00 on path and file parameters, PHP-era file inclusion), listed in Wikipedia's injection-exploits category. Not in the scope's sub-kinds and only loosely a CWE weakness class, so the owner should decide membership."
+      "why": "CWE-97 and OWASP-era server-side injection class; both passes agree it is a named kind, and the tier is about specialist familiarity, so race sits between their leak and heisenbug votes"
     },
     {
-      "name": "Frame injection",
+      "name": "LaTeX injection",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "named injection kind (batch line 'LaTeX Injection'), but its web-ness is unclear: it is a document-rendering attack and the name comes from a payload repo, not OWASP, PortSwigger, CWE or an RFC"
+    },
+    {
+      "name": "Zip slip",
       "aliases": [],
       "judge": "race",
-      "confidence": "low",
-      "why": "Named browser-side injection of a frame into a page, listed in Wikipedia's injection-exploits category. Not named by OWASP, PortSwigger or CWE in the scope, and it may be a loose term for HTML or iframe injection, so membership is unclear. Judged race, not heisenbug: specialists know it, most players would not."
+      "why": "named archive path traversal (batch line 'Zip Slip'), a kind of traversal in the scope's sub-kinds; known to specialists, not to most programmers"
+    },
+    {
+      "name": "XSS worm",
+      "aliases": [],
+      "judge": "race",
+      "why": "named self-propagating variant of cross-site scripting (batch line 'XSS worm', Wikipedia Injection exploits); specialist familiarity"
     }
   ]
 }

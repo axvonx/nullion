@@ -1,0 +1,460 @@
+{
+ "cryptographic-attack": [
+  {
+   "name": "brute force",
+   "aliases": [
+    "brute-force attack"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Brute-force attack",
+   "why": "search family, named by everyone"
+  },
+  {
+   "name": "dictionary attack",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Dictionary attack",
+   "why": "scope example, password search"
+  },
+  {
+   "name": "rainbow table",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Rainbow table",
+   "why": "scope example, precomputed inversion"
+  },
+  {
+   "name": "frequency analysis",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Frequency analysis",
+   "why": "scope example, classical cryptanalysis"
+  },
+  {
+   "name": "Kasiski examination",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kasiski examination",
+   "why": "named classical method, domain-known"
+  },
+  {
+   "name": "known-plaintext attack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Known-plaintext attack",
+   "why": "named attack model, many know it"
+  },
+  {
+   "name": "differential cryptanalysis",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Differential cryptanalysis",
+   "why": "scope example, block cipher method"
+  },
+  {
+   "name": "linear cryptanalysis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Linear cryptanalysis",
+   "why": "named block cipher method, domain-known"
+  },
+  {
+   "name": "meet-in-the-middle attack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Meet-in-the-middle attack",
+   "why": "scope example, time-memory trade"
+  },
+  {
+   "name": "partial-matching meet-in-the-middle attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Partial-matching meet-in-the-middle attack",
+   "why": "named variant, specialists only"
+  },
+  {
+   "name": "3-subset meet-in-the-middle attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3-subset meet-in-the-middle attack",
+   "why": "named variant, deep internals"
+  },
+  {
+   "name": "related-key attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Related-key attack",
+   "why": "scope example, deep cipher internals"
+  },
+  {
+   "name": "birthday attack",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Birthday attack",
+   "why": "scope example, famous hash attack"
+  },
+  {
+   "name": "length extension attack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Length extension attack",
+   "why": "scope example, MAC misuse"
+  },
+  {
+   "name": "padding oracle attack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Padding oracle attack",
+   "why": "scope example, protocol oracle attack"
+  },
+  {
+   "name": "Lucky Thirteen",
+   "aliases": [
+    "Lucky Thirteen attack"
+   ],
+   "judge": "race",
+   "evidence": "Lucky Thirteen attack",
+   "why": "scope example, TLS CBC timing"
+  },
+  {
+   "name": "CRIME",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CRIME",
+   "why": "scope protocol attack, known to some"
+  },
+  {
+   "name": "BREACH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BREACH",
+   "why": "HTTP compression oracle, specialists know"
+  },
+  {
+   "name": "POODLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "POODLE",
+   "why": "named downgrade attack in scope"
+  },
+  {
+   "name": "FREAK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FREAK",
+   "why": "named downgrade attack in scope"
+  },
+  {
+   "name": "DROWN attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DROWN attack",
+   "why": "cross-protocol SSLv2 attack, deep"
+  },
+  {
+   "name": "Bar mitzvah attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bar mitzvah attack",
+   "why": "named RC4 TLS attack, deep"
+  },
+  {
+   "name": "Terrapin attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Terrapin attack",
+   "why": "named SSH protocol attack"
+  },
+  {
+   "name": "Downgrade attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Downgrade attack",
+   "why": "scope names downgrade attacks"
+  },
+  {
+   "name": "cold boot attack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cold boot attack",
+   "why": "scope example, key recovery from RAM"
+  },
+  {
+   "name": "power analysis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Power analysis",
+   "why": "scope sub-kind, SPA/DPA"
+  },
+  {
+   "name": "side-channel attack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Side-channel attack",
+   "why": "scope side-channel family, domain-known"
+  },
+  {
+   "name": "Coppersmith's attack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Coppersmith's attack",
+   "why": "scope example, RSA small roots"
+  },
+  {
+   "name": "small subgroup confinement attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Small subgroup confinement attack",
+   "why": "named public-key attack, deep"
+  },
+  {
+   "name": "differential-linear attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Differential-linear attack",
+   "why": "named combined cryptanalysis"
+  },
+  {
+   "name": "impossible differential cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Impossible differential cryptanalysis",
+   "why": "named block cipher method, deep"
+  },
+  {
+   "name": "higher-order differential cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Higher-order differential cryptanalysis",
+   "why": "named block cipher method, deep"
+  },
+  {
+   "name": "integral cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Integral cryptanalysis",
+   "why": "named block cipher method, deep"
+  },
+  {
+   "name": "rotational cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rotational cryptanalysis",
+   "why": "named ARX cipher method, deep"
+  },
+  {
+   "name": "boomerang attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Boomerang attack",
+   "why": "named related-key-style method"
+  },
+  {
+   "name": "rebound attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rebound attack",
+   "why": "named hash cryptanalysis, deep"
+  },
+  {
+   "name": "slide attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Slide attack",
+   "why": "named block cipher attack"
+  },
+  {
+   "name": "cube attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cube attack",
+   "why": "named algebraic attack, deep"
+  },
+  {
+   "name": "biclique attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Biclique attack",
+   "why": "named key-recovery method, deep"
+  },
+  {
+   "name": "differential fault analysis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Differential fault analysis",
+   "why": "scope fault attack family"
+  },
+  {
+   "name": "interpolation attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Interpolation attack",
+   "why": "named block cipher method, deep"
+  },
+  {
+   "name": "known-key distinguishing attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Known-key distinguishing attack",
+   "why": "named distinguisher, deep"
+  },
+  {
+   "name": "partitioning cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Partitioning cryptanalysis",
+   "why": "named block cipher method, deep"
+  },
+  {
+   "name": "acoustic cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acoustic cryptanalysis",
+   "why": "named side-channel, deep"
+  },
+  {
+   "name": "black-bag cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Black-bag cryptanalysis",
+   "why": "named covert-entry attack"
+  },
+  {
+   "name": "rubber-hose cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rubber-hose cryptanalysis",
+   "why": "named coercion method"
+  },
+  {
+   "name": "gardening (cryptanalysis)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gardening (cryptanalysis)",
+   "why": "named cryptanalysis method, deep"
+  },
+  {
+   "name": "mod n cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mod n cryptanalysis",
+   "why": "named modular-arithmetic attack, deep"
+  },
+  {
+   "name": "bit-flipping attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bit-flipping attack",
+   "why": "named CBC malleability attack"
+  },
+  {
+   "name": "chosen-ciphertext attack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Chosen-ciphertext attack",
+   "why": "named attack model, many know it"
+  },
+  {
+   "name": "ciphertext-only attack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ciphertext-only attack",
+   "why": "named attack model"
+  },
+  {
+   "name": "collision attack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Collision attack",
+   "why": "scope hash and collision family"
+  },
+  {
+   "name": "preimage attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Preimage attack",
+   "why": "named hash attack family"
+  },
+  {
+   "name": "oracle attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oracle attack",
+   "why": "named oracle attack family"
+  },
+  {
+   "name": "correlation attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Correlation attack",
+   "why": "named stream cipher attack"
+  },
+  {
+   "name": "Fluhrer, Mantin and Shamir attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fluhrer, Mantin and Shamir attack",
+   "why": "named RC4 key-scheduling attack"
+  },
+  {
+   "name": "random number generator attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Random number generator attack",
+   "why": "named RNG attack family"
+  },
+  {
+   "name": "reconstruction attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reconstruction attack",
+   "why": "named attack family, deep"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "rubber-hose cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rubber-hose cryptanalysis",
+   "why": "clever-sounding coercion pick"
+  },
+  {
+   "name": "black-bag cryptanalysis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Black-bag cryptanalysis",
+   "why": "clever-sounding covert-entry pick"
+  },
+  {
+   "name": "gardening (cryptanalysis)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gardening (cryptanalysis)",
+   "why": "clever-sounding deep-cut pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Bar mitzvah attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bar mitzvah attack",
+   "why": "delightful name, real TLS attack"
+  },
+  {
+   "name": "Terrapin attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Terrapin attack",
+   "why": "memorable SSH attack name"
+  },
+  {
+   "name": "cube attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cube attack",
+   "why": "memorable algebraic attack name"
+  }
+ ]
+}

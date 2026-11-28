@@ -69,7 +69,7 @@
 | computing-benchmark | Name a computing benchmark | hardware-security-history | draft | 0 | 0 | 7 |
 | cpu-side-channel-attack | Name a CPU side-channel attack | hardware-security-history | approved | 59 | 57 | 0 |
 | cpu-socket | Name a CPU socket | hardware-security-history | draft | 0 | 0 | 7 |
-| cryptographic-attack | Name a cryptographic attack | hardware-security-history | draft | 0 | 0 | 7 |
+| cryptographic-attack | Name a cryptographic attack | hardware-security-history | draft | 102 | 98 | 1 |
 | cryptographic-hash-function | Name a cryptographic hash function | hardware-security-history | approved | 53 | 51 | 0 |
 | dec-computer | Name a Digital Equipment Corporation computer | hardware-security-history | draft | 0 | 0 | 7 |
 | defunct-computer-company | Name a computer hardware company that no longer exists | hardware-security-history | draft | 0 | 0 | 7 |
@@ -89,7 +89,7 @@
 | interconnect-topology | Name an interconnect topology | hardware-security-history | draft | 0 | 0 | 7 |
 | key-derivation-function | Name a key derivation function | hardware-security-history | draft | 0 | 0 | 7 |
 | logic-gate | Name a logic gate | hardware-security-history | draft | 0 | 0 | 7 |
-| malware-family | Name a malware family | hardware-security-history | draft | 0 | 0 | 7 |
+| malware-family | Name a malware family | hardware-security-history | draft | 710 | 706 | 28 |
 | memory-technology | Name a computer memory technology | hardware-security-history | draft | 42 | 39 | 5 |
 | microprocessor | Name a microprocessor | hardware-security-history | draft | 92 | 88 | 0 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | draft | 0 | 0 | 7 |
@@ -100,10 +100,10 @@
 | stream-cipher | Name a stream cipher | hardware-security-history | approved | 56 | 54 | 0 |
 | supercomputer-pre-2000 | Name a supercomputer built before 2000 | hardware-security-history | draft | 0 | 0 | 7 |
 | tpm2-command | Name a TPM 2.0 command | hardware-security-history | draft | 0 | 0 | 7 |
-| turing-award-winner | Name a Turing Award winner | hardware-security-history | draft | 0 | 0 | 7 |
+| turing-award-winner | Name a Turing Award winner | hardware-security-history | draft | 81 | 77 | 0 |
 | uefi-protocol | Name a UEFI protocol | hardware-security-history | draft | 0 | 0 | 7 |
 | video-game-console-1990s | Name a video game console from the 1990s | hardware-security-history | draft | 28 | 24 | 3 |
-| web-attack | Name a web attack | hardware-security-history | draft | 0 | 0 | 7 |
+| web-attack | Name a web attack | hardware-security-history | draft | 76 | 72 | 0 |
 | win32-api-function | Name a Windows API function | hardware-security-history | draft | 0 | 0 | 7 |
 | x86-cpu-feature-flag | Name an x86 CPU feature flag | hardware-security-history | draft | 0 | 0 | 7 |
 | x86-instruction | Name an x86 instruction | hardware-security-history | draft | 1496 | 1492 | 153 |
@@ -111,7 +111,7 @@
 | benchmarking-tool | Name a benchmarking tool | languages-tools | draft | 0 | 0 | 7 |
 | bug | Name a type of bug | languages-tools | approved | 109 | 83 | 0 |
 | bug-tracker | Name a bug tracker | languages-tools | draft | 0 | 0 | 7 |
-| build-tool | Name a build tool | languages-tools | draft | 0 | 0 | 7 |
+| build-tool | Name a build tool | languages-tools | draft | 79 | 76 | 0 |
 | ci-service | Name a continuous integration service | languages-tools | draft | 0 | 0 | 7 |
 | code-formatter | Name a code formatter | languages-tools | draft | 0 | 0 | 7 |
 | code-smell | Name a code smell | languages-tools | draft | 0 | 0 | 7 |
@@ -121,10 +121,10 @@
 | debugger | Name a debugger | languages-tools | draft | 0 | 0 | 7 |
 | dependency-injection-framework | Name a dependency injection framework | languages-tools | draft | 0 | 0 | 7 |
 | design-pattern | Name a design pattern | languages-tools | draft | 144 | 140 | 2 |
-| design-principle | Name a software design principle | languages-tools | draft | 0 | 0 | 7 |
+| design-principle | Name a software design principle | languages-tools | draft | 70 | 66 | 0 |
 | documentation-generator | Name a documentation generator | languages-tools | draft | 0 | 0 | 7 |
 | domain-specific-language | Name a domain-specific language | languages-tools | draft | 0 | 0 | 7 |
-| frontend-ui-library | Name a front-end UI library | languages-tools | draft | 0 | 0 | 7 |
+| frontend-ui-library | Name a front-end UI library | languages-tools | draft | 78 | 74 | 0 |
 | garbage-collection-algorithm | Name a garbage collection algorithm | languages-tools | approved | 48 | 46 | 0 |
 | git-hosting-service | Name a git hosting service | languages-tools | draft | 0 | 0 | 7 |
 | git-subcommand | Name a git subcommand | languages-tools | approved | 161 | 159 | 0 |
@@ -184,7 +184,7 @@
 | macho-load-command | Name a Mach-O load command | os-systems | draft | 0 | 0 | 7 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 54 | 52 | 0 |
 | memory-consistency-model | Name a memory consistency model | os-systems | draft | 0 | 0 | 7 |
-| monitoring-system | Name a monitoring system | os-systems | draft | 0 | 0 | 7 |
+| monitoring-system | Name a monitoring system | os-systems | draft | 67 | 63 | 0 |
 | network-protocol | Name a network protocol | os-systems | approved | 156 | 152 | 0 |
 | nvme-command | Name an NVMe command | os-systems | draft | 0 | 0 | 7 |
 | operating-system | Name an operating system | os-systems | approved | 2260 | 2239 | 0 |

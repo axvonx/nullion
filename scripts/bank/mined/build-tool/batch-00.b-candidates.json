@@ -1,0 +1,210 @@
+{
+ "build-tool": [
+  {
+   "name": "make",
+   "aliases": [
+    "GNU make",
+    "gmake"
+   ],
+   "judge": "off-by-one",
+   "evidence": "opensuse build-tools list: make",
+   "why": "the classic make build tool"
+  },
+  {
+   "name": "CMake",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "spack dir cmake; Repology cmake",
+   "why": "generator driving native builds"
+  },
+  {
+   "name": "Ant",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "spack dir ant; opensuse ant",
+   "why": "Java build tool"
+  },
+  {
+   "name": "Maven",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "opensuse build-tools list: maven",
+   "why": "Java project build lifecycle tool"
+  },
+  {
+   "name": "Ninja",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "spack dir ninja; Repology ninja",
+   "why": "low-level graph build executor"
+  },
+  {
+   "name": "Meson",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "spack dir meson; Repology meson",
+   "why": "generator writing Ninja files"
+  },
+  {
+   "name": "Bazel",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "spack dir bazel; Repology bazel",
+   "why": "hermetic monorepo builder"
+  },
+  {
+   "name": "SCons",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Repology scons; opensuse scons",
+   "why": "Python-based build system"
+  },
+  {
+   "name": "Automake",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "spack dir automake; Repology automake",
+   "why": "autotools Makefile.in generator"
+  },
+  {
+   "name": "Autoconf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "spack dir autoconf; Repology autoconf",
+   "why": "autotools configure script generator"
+  },
+  {
+   "name": "Libtool",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "spack dir libtool; Repology libtool",
+   "why": "autotools library build helper"
+  },
+  {
+   "name": "BSD make",
+   "aliases": [
+    "bmake"
+   ],
+   "judge": "race",
+   "evidence": "spack dir bmake; opensuse bmake",
+   "why": "BSD make implementation"
+  },
+  {
+   "name": "Premake",
+   "aliases": [
+    "premake4"
+   ],
+   "judge": "race",
+   "evidence": "opensuse build-tools list: premake4",
+   "why": "Lua-scripted project generator"
+  },
+  {
+   "name": "Waf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opensuse build-tools list: waf",
+   "why": "Python build system"
+  },
+  {
+   "name": "Imake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opensuse build-tools list: imake",
+   "why": "X11 legacy makefile generator"
+  },
+  {
+   "name": "GYP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opensuse build-tools list: gyp",
+   "why": "Chromium-era project generator"
+  },
+  {
+   "name": "Bam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opensuse build-tools list: bam",
+   "why": "Lua-based build system"
+  },
+  {
+   "name": "justbuild",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology spack build-tools: justbuild",
+   "why": "hermetic build system"
+  },
+  {
+   "name": "BuildStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse build-tools list: buildstream",
+   "why": "integration build orchestrator"
+  },
+  {
+   "name": "remake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opensuse build-tools list: remake",
+   "why": "GNU make fork with debugger"
+  },
+  {
+   "name": "icmake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opensuse build-tools list: icmake",
+   "why": "make-like C-style build tool"
+  },
+  {
+   "name": "kbuild",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse build-tools list: kbuild",
+   "why": "Linux kernel build system"
+  },
+  {
+   "name": "mk-configure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opensuse build-tools list: mk-configure",
+   "why": "make-replacement build tool"
+  },
+  {
+   "name": "Rebar3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse build-tools list: erlang-rebar3",
+   "why": "Erlang build tool"
+  },
+  {
+   "name": "Leiningen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse build-tools list: leiningen",
+   "why": "Clojure build tool"
+  },
+  {
+   "name": "NAnt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse build-tools list: nant",
+   "why": ".NET XML build tool"
+  },
+  {
+   "name": "EasyBuild",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "spack dir easybuild",
+   "why": "HPC software build framework"
+  }
+ ],
+ "womm_candidates": [
+  "Premake",
+  "BSD make",
+  "Waf"
+ ],
+ "bitflip_candidates": [
+  "icmake",
+  "Bam",
+  "mk-configure"
+ ]
+}

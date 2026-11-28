@@ -1,0 +1,116 @@
+{
+ "design-principle": [
+  {
+   "name": "SOLID",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Object-oriented programming: SOLID",
+   "why": "five OOP principles named as one set"
+  },
+  {
+   "name": "Open–closed principle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Object-oriented programming: Open–closed principle",
+   "why": "SOLID's open-closed part, named by its own article"
+  },
+  {
+   "name": "Liskov substitution principle",
+   "aliases": [
+    "Liskov substitution"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Object-oriented programming: Liskov substitution principle",
+   "why": "SOLID's substitution part, widely cited"
+  },
+  {
+   "name": "Interface segregation principle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Object-oriented programming: Interface segregation principle",
+   "why": "SOLID's interface part, named by its own article"
+  },
+  {
+   "name": "Law of Demeter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Object-oriented programming: Law of Demeter",
+   "why": "named coupling principle; many know it"
+  },
+  {
+   "name": "Command–query separation",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Design and OOP: Command–query separation",
+   "why": "named Meyer principle for interfaces"
+  },
+  {
+   "name": "Information hiding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Object-oriented programming: Information hiding",
+   "why": "Parnas's named modularity principle"
+  },
+  {
+   "name": "Convention over configuration",
+   "aliases": [
+    "Convention over Code"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Object-oriented programming: Convention over configuration",
+   "why": "named framework design principle, widely known"
+  },
+  {
+   "name": "Worse is better",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Design: Worse is better",
+   "why": "Gabriel's named design philosophy, specialists know it"
+  },
+  {
+   "name": "Waterbed theory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Design: Waterbed theory",
+   "why": "named complexity-conservation law for software"
+  },
+  {
+   "name": "Uniform access principle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Design: Uniform access principle",
+   "why": "Meyer's named interface principle, deep internals"
+  },
+  {
+   "name": "Twelve-Factor App methodology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Design: Twelve-Factor App methodology",
+   "why": "named set of app design principles"
+  },
+  {
+   "name": "Three-click rule",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Design: Three-click rule",
+   "why": "named web usability rule of thumb"
+  },
+  {
+   "name": "Package principles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Object-oriented programming: Package principles",
+   "why": "named Martin principles for package design"
+  }
+ ],
+ "womm_candidates": [
+  "Worse is better",
+  "Package principles",
+  "Twelve-Factor App methodology"
+ ],
+ "bitflip_candidates": [
+  "Uniform access principle",
+  "Waterbed theory",
+  "Worse is better"
+ ]
+}

@@ -2,24 +2,13 @@
  "id": "penetration-testing-tool",
  "stages": {
   "plan": {
-   "status": "done",
-   "started": "2026-11-28T17:51:37+00:00",
-   "seconds": 638,
-   "finished": "2026-11-28T18:02:16+00:00"
-  },
-  "harvest": {
-   "status": "interrupted",
-   "started": "2026-11-28T18:02:16+00:00",
-   "seconds": 2,
-   "error": "143"
+   "status": "failed",
+   "started": "2026-11-28T18:53:45+00:00",
+   "seconds": 127,
+   "error": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=network+scanning+and+recon+penetration+testing+tool&srnamespace=14&srlimit=6&format=json&formatversion=2"
   }
  },
  "gates": {},
- "warnings": [
-  {
-   "stage": "plan",
-   "text": "scripts/bank/plans/penetration-testing-tool.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
-  }
- ],
+ "warnings": [],
  "plan_origin": "llm-drafted"
 }

@@ -2,10 +2,10 @@
  "id": "version-control-system",
  "stages": {
   "plan": {
-   "status": "interrupted",
-   "started": "2026-11-28T17:54:36+00:00",
-   "seconds": 461,
-   "error": "143"
+   "status": "failed",
+   "started": "2026-11-28T18:59:45+00:00",
+   "seconds": 127,
+   "error": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=centralised+version+control+system&srnamespace=14&srlimit=6&format=json&formatversion=2"
   }
  },
  "gates": {},

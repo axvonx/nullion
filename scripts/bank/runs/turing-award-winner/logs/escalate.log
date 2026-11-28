@@ -1,0 +1,15 @@
+--- gemini via claude:claude-haiku-5-5 call, 27s, exit 0, prompt 4357 chars, stdout 1286 chars
+[14:13:54] Kept 4, low 0, dropped 0. Both files are written to the paths you gave.
+
+- **Charles Bennett** (`race`): kept. 2018 Turing Award with Gilles Brassard. I dropped the bare "Bennett" alias because it is too common a surname to count as how people say this recipient.
+- **Edgar Codd** (`leak`): kept. 1981 Turing Award for the relational model. Aliases are "Edgar F. Codd", "E. F. Codd" and "Codd".
+- **Robert Metcalfe** (`leak`): kept. 2022 Turing Award for Ethernet. Aliases are "Bob Metcalfe" and "Metcalfe".
+- **Stephen Cook** (`npe`): kept. 1982 Turing Award for NP-completeness. I chose `npe` over pass b's `race` because the Cook-Levin theorem is taught in every algorithms course. I dropped the bare "Cook" alias as a common English word.
+
+`resolved-aliases.json` is `{}`.
+
+Each kept item's evidence name appears in `batch-00.txt`. Codd's evidence is "Edgar F. Codd" from the batch, and the bank's Inbox also has "Edgar Codd" (suggested heisenbug). That will be a name clash at promotion, so `promote-inbox.py` will likely leave it in the Inbox with a reason.
+
+I could not run the JSON validation step because Bash is disabled in this session. The files are hand-checked for syntax only. Please run `python3 -I -c "import json;json.load(open(PATH))"` on both to confirm.
+
+

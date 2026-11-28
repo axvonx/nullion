@@ -1,0 +1,21 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py monitoring-system sample  [0s, exit 0]
+monitoring-system: sampled 20 of 63 unconfirmed answers -> scripts/bank/mined/monitoring-system/sample.json
+
+--- haiku call, 24s, exit 0, prompt 6717 chars, stdout 3396 chars
+latform, a named monitoring system. Heisenbug suits a deep-cut answer."},
+  "Zabbix": {"member": true, "tier_ok": true, "why": "Check and alerting system named in scope. Off-by-one matches the scope example."},
+  "Big Sister": {"member": true, "tier_ok": true, "why": "Historical host and service watcher named in scope In list. Heisenbug matches the scope example."},
+  "Pingdom": {"member": true, "tier_ok": true, "why": "Commercial uptime monitoring product named in scope In list. Null pointer exception suits developers who know it."},
+  "LibreNMS": {"member": true, "tier_ok": true, "why": "Network monitor in scope. Race condition matches the scope example."},
+  "Jaeger": {"member": true, "tier_ok": true, "why": "Tracing and observability platform in scope. Race condition is plausible for specialists."},
+  "Scrutiny": {"member": true, "tier_ok": false, "why": "Disk S.M.A.R.T. health dashboard with alerts, so a host watcher. Memory leak is too common for a niche homelab tool; Heisenbug fits better."},
+  "Graylog": {"member": true, "tier_ok": true, "why": "Log analysis system in scope. Memory leak suits ops and systems people."},
+  "Graphite": {"member": true, "tier_ok": true, "why": "Metrics storage and graphing system in scope (the project, not Whisper). Null pointer exception matches the scope example."},
+  "CloudWatch": {"member": true, "tier_ok": true, "why": "Commercial cloud monitoring service named in scope In list. Null pointer exception suits cloud developers."}
+}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py monitoring-system score  [0s, exit 0]
+monitoring-system: precision 95% (19/20), tier ok 16/20
+

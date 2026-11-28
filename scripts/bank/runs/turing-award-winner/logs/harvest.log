@@ -89,3 +89,44 @@ Traceback (most recent call last):
     raise URLError(err)
 urllib.error.URLError: <urlopen error [Errno 54] Connection reset by peer>
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py turing-award-winner  [261s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/harvest.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 138, in main
+    names = wiki_members(cat)
+  File "/Users/axvon/nullion/scripts/harvest.py", line 73, in wiki_members
+    return recall.members(category)[0]
+           ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 115, in members
+    pages += [m["title"] for m in one(s, "page") if m.get("ns") == 0]
+                                  ~~~^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 106, in one
+    r = api({"action": "query", "list": "categorymembers", "cmtitle": cat, "cmtype": kinds, "cmlimit": "500", **cont})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category%3AProgramming+languages+created+by+women&cmtype=page&cmlimit=500&format=json&formatversion=2
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py turing-award-winner  [128s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/harvest.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 138, in main
+    names = wiki_members(cat)
+  File "/Users/axvon/nullion/scripts/harvest.py", line 73, in wiki_members
+    return recall.members(category)[0]
+           ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 111, in members
+    top = one(category, "page|subcat")
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 106, in one
+    r = api({"action": "query", "list": "categorymembers", "cmtitle": cat, "cmtype": kinds, "cmlimit": "500", **cont})
+  File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
+    raise Throttled(url)
+recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category%3AProgramming+languages&cmtype=page%7Csubcat&cmlimit=500&format=json&formatversion=2
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py turing-award-winner  [0s, exit 0]
+turing-award-winner: 81 mined lines from 1 sources -> 1 batches in scripts/bank/mined/turing-award-winner
+next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
+

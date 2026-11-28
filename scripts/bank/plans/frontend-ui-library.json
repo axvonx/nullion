@@ -1,0 +1,40 @@
+{
+ "listings": [
+  {
+   "repo": "DefinitelyTyped/DefinitelyTyped",
+   "path": "types",
+   "type": "dir"
+  }
+ ],
+ "covers": {
+  "view and component libraries": [
+   "DefinitelyTyped/DefinitelyTyped/types"
+  ],
+  "meta-frameworks and rendering layers built on them": [
+   "DefinitelyTyped/DefinitelyTyped/types"
+  ],
+  "component kits and design systems": [
+   "DefinitelyTyped/DefinitelyTyped/types"
+  ],
+  "CSS and styling libraries": [
+   "DefinitelyTyped/DefinitelyTyped/types"
+  ],
+  "state and data-binding libraries used for UI": [
+   "DefinitelyTyped/DefinitelyTyped/types"
+  ],
+  "DOM and utility libraries for UI work": [
+   "DefinitelyTyped/DefinitelyTyped/types"
+  ],
+  "widget and grid libraries": [
+   "DefinitelyTyped/DefinitelyTyped/types"
+  ],
+  "historical and browser-era kits": [
+   "DefinitelyTyped/DefinitelyTyped/types"
+  ]
+ },
+ "context": [
+  "JavaScript",
+  "front-end",
+  "component"
+ ]
+}

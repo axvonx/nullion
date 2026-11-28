@@ -1,0 +1,76 @@
+[
+ {
+  "name": "Package principles",
+  "a": {
+   "name": "Package principles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Package principles",
+   "why": "the named set of Martin's package-cohesion and coupling principles"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Natural mapping (interface design)",
+  "a": null,
+  "b": {
+   "name": "Natural mapping (interface design)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Natural mapping (interface design)",
+   "why": "Norman's named UI design principle"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Form follows function",
+  "a": null,
+  "b": {
+   "name": "Form follows function",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Form follows function",
+   "why": "Named design dictum, widely cited"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Waterbed theory",
+  "a": null,
+  "b": {
+   "name": "Waterbed theory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Design: Waterbed theory",
+   "why": "named complexity-conservation law for software"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Twelve-Factor App methodology",
+  "a": null,
+  "b": {
+   "name": "Twelve-Factor App methodology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Design: Twelve-Factor App methodology",
+   "why": "named set of app design principles"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Data minimization",
+  "a": null,
+  "b": {
+   "name": "Data minimization",
+   "aliases": [
+    "Data minimisation"
+   ],
+   "judge": "leak",
+   "evidence": "Data minimization",
+   "why": "GDPR principle; privacy-by-design guidance"
+  },
+  "batch": "batch-03.txt"
+ }
+]

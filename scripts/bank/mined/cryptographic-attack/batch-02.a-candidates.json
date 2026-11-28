@@ -1,0 +1,120 @@
+{
+  "cryptographic-attack": [
+    {
+      "name": "Time/memory/data tradeoff attack",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Wikipedia Category:Cryptography: \"Time/memory/data tradeoff attack\"",
+      "why": "generalises Hellman's time-memory tradeoff with a data term (Biryukov, Mukhopadhyay and Sarkar)"
+    },
+    {
+      "name": "Truncated differential cryptanalysis",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Wikipedia Category:Cryptography: \"Truncated differential cryptanalysis\"",
+      "why": "named differential variant over truncated bit differences, known to cipher specialists"
+    },
+    {
+      "name": "Wiener's attack",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "Wikipedia Category:Cryptography: \"Wiener's attack\"",
+      "why": "continued-fraction attack on RSA with small private exponent; named after its author in the literature"
+    },
+    {
+      "name": "Unknown key-share attack",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Wikipedia Category:Cryptography: \"Unknown key-share attack\"",
+      "why": "protocol attack family where a party is tricked into sharing a key with the wrong peer"
+    },
+    {
+      "name": "XSL attack",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Wikipedia Category:Cryptography: \"XSL attack\"",
+      "why": "algebraic attack family (Courtois and Pieprzyk) on block ciphers such as AES"
+    },
+    {
+      "name": "Turingery",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Wikipedia Category:Cryptography: \"Turingery\"",
+      "why": "Bletchley Park method of Turing's for Lorenz-cipher statistics; deep historical cut"
+    },
+    {
+      "name": "Side-channel attack",
+      "aliases": ["side channel attack"],
+      "judge": "leak",
+      "evidence": "kernel (head nouns: attack): \"9  side channel attack\", \"5  side-channel attack\"",
+      "why": "family of attacks that read keys from timing, power, cache or emissions"
+    },
+    {
+      "name": "Timing attack",
+      "aliases": [],
+      "judge": "npe",
+      "evidence": "kernel (head nouns: attack): \"2  timing attack\"",
+      "why": "Kocher's key recovery from operation timing; widely taught"
+    },
+    {
+      "name": "Cache attack",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "kernel (head nouns: attack): \"2  cache attack\"",
+      "why": "family of attacks that infer secrets from shared CPU cache state (Flush+Reload, Prime+Probe)"
+    },
+    {
+      "name": "Cold boot attack",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "kernel (head nouns: attack): \"2  cold boot attack\"",
+      "why": "recovers key material from DRAM after power loss; named in the scope's leak examples"
+    }
+  ],
+  "womm_candidates": [
+    {
+      "name": "Turingery",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Wikipedia Category:Cryptography: \"Turingery\"",
+      "why": "sounds obscure and clever, but is a well-known Bletchley method"
+    },
+    {
+      "name": "XSL attack",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Wikipedia Category:Cryptography: \"XSL attack\"",
+      "why": "short, technical-sounding name that players reach for as an insider pick"
+    },
+    {
+      "name": "Unknown key-share attack",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Wikipedia Category:Cryptography: \"Unknown key-share attack\"",
+      "why": "sounds like an esoteric protocol cut, a common reach for players who think they're being clever"
+    }
+  ],
+  "bitflip_candidates": [
+    {
+      "name": "Time/memory/data tradeoff attack",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Wikipedia Category:Cryptography: \"Time/memory/data tradeoff attack\"",
+      "why": "a precise, rarely named generalisation of a time-memory attack"
+    },
+    {
+      "name": "Truncated differential cryptanalysis",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Wikipedia Category:Cryptography: \"Truncated differential cryptanalysis\"",
+      "why": "a deep, specialist cipher-analysis method that rewards a player who knows it"
+    },
+    {
+      "name": "Wiener's attack",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "Wikipedia Category:Cryptography: \"Wiener's attack\"",
+      "why": "a short, named RSA attack with a satisfying one-line idea"
+    }
+  ]
+}

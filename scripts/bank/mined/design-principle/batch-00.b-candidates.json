@@ -1,0 +1,133 @@
+{
+ "design-principle": [
+  {
+   "name": "SOLID",
+   "aliases": [
+    "Single-responsibility principle",
+    "Open–closed principle",
+    "Interface segregation principle"
+   ],
+   "judge": "off-by-one",
+   "evidence": "SOLID; Single-responsibility principle; Open–closed principle",
+   "why": "Common OO design principles bundle"
+  },
+  {
+   "name": "KISS",
+   "aliases": [
+    "KISS principle"
+   ],
+   "judge": "off-by-one",
+   "evidence": "KISS principle",
+   "why": "Famous simplicity rule of thumb"
+  },
+  {
+   "name": "Acyclic dependencies principle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acyclic dependencies principle",
+   "why": "Martin's package-design principle"
+  },
+  {
+   "name": "Rule of least power",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rule of least power",
+   "why": "Berners-Lee's web design guidance"
+  },
+  {
+   "name": "Conway's law",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Conway's law",
+   "why": "Organisation structure shapes software design"
+  },
+  {
+   "name": "Convention over configuration",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Convention over configuration",
+   "why": "Rails' named defaults principle"
+  },
+  {
+   "name": "Progressive enhancement",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Progressive enhancement",
+   "why": "Layered web design strategy"
+  },
+  {
+   "name": "Privacy by design",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Privacy by design",
+   "why": "Cavoukian's named foundational principles"
+  },
+  {
+   "name": "Separation of content and presentation",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Separation of content and presentation",
+   "why": "Named web design principle"
+  },
+  {
+   "name": "Natural mapping (interface design)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Natural mapping (interface design)",
+   "why": "Norman's named UI design principle"
+  },
+  {
+   "name": "Form follows function",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Form follows function",
+   "why": "Named design dictum, widely cited"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Acyclic dependencies principle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acyclic dependencies principle",
+   "why": "Sounds obscure, widely taught"
+  },
+  {
+   "name": "Natural mapping (interface design)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Natural mapping (interface design)",
+   "why": "Sounds niche, standard UI idea"
+  },
+  {
+   "name": "Separation of content and presentation",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Separation of content and presentation",
+   "why": "Feels obscure, everyday web practice"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Rule of least power",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rule of least power",
+   "why": "Delightful Berners-Lee deep cut"
+  },
+  {
+   "name": "Acyclic dependencies principle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acyclic dependencies principle",
+   "why": "Precise, rarely-named package principle"
+  },
+  {
+   "name": "Natural mapping (interface design)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Natural mapping (interface design)",
+   "why": "Norman's quiet, specific UI principle"
+  }
+ ]
+}

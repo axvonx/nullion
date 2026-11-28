@@ -1,0 +1,102 @@
+{
+ "PikeOS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real SYSGO separation kernel and hypervisor; the scope names it as a type-1 example. Specialist tier fits."
+ },
+ "Wind River Helix": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Wind River hypervisor product, from memory; its formal name is Helix Virtualization Platform, so the shortened form may be an alias of that entry. Deep-internals tier fits."
+ },
+ "Hafnium": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Arm secure-world partition manager, named explicitly in the scope's In list. Memory leak matches its listed example."
+ },
+ "Bareflank": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real microhypervisor project and a named example in the scope. Race condition matches its listed example."
+ },
+ "Parallels Workstation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Parallels hosted hypervisor product (Workstation for Linux and Extreme), from memory. It is a sibling of Parallels Desktop, which the scope lists at npe; Memory leak is a defensible step down for a less-used product."
+ },
+ "VMware GSX Server": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real hosted VMware VMM (about 2001–2006), from memory. Obscure legacy product, so deep-internals tier fits."
+ },
+ "Gunyah": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Qualcomm-originated hypervisor, open-sourced later, from memory. Specialist tier fits."
+ },
+ "Cloud Hypervisor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real microVM VMM and a named example in the scope. Memory leak matches its listed example."
+ },
+ "QNX Hypervisor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real BlackBerry QNX hypervisor product, from memory. Specialist tier fits."
+ },
+ "Muen": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real separation kernel and a named example in the scope. Heisenbug matches its listed example."
+ },
+ "z/VM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real IBM mainframe hypervisor, the successor to VM/370. The IBM z/VM alias is a plain binding. Null pointer tier is high for a mainframe product, but defensible since it is widely known in computing history."
+ },
+ "XenExpress": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real free Citrix/XenSource edition of Xen-based XenServer, from memory. Obscure product name, so deep-internals tier fits."
+ },
+ "Logical Domains": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Sun/Oracle LDoms hypervisor technology for SPARC, from memory. Deep-internals tier fits."
+ },
+ "Nutanix AHV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Nutanix hypervisor (Acropolis Hypervisor), from memory. Specialist tier fits."
+ },
+ "HP Integrity VM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real HP-UX hypervisor product, from memory. Deep-internals tier fits."
+ },
+ "OKL4": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Open Kernel Labs microkernel-based hypervisor, from memory. Deep-internals tier fits."
+ },
+ "KVM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kernel-based hypervisor named in the scope's In list and examples. Off-by-one matches its listed example. Expansions are aliases."
+ },
+ "VM/370": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named historical hypervisor (CP/CMS) in the scope's historical list. Race condition matches its listed example."
+ },
+ "HAXM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Intel Hardware Accelerated Execution Manager hypervisor kernel module for emulators, from memory. Specialist tier fits."
+ },
+ "vmm(4)": {
+  "member": true,
+  "tier_ok": true,
+  "why": "OpenBSD's vmm hypervisor subsystem, named explicitly in the scope's In list as a kernel module named by its project name. Deep-internals tier fits."
+ }
+}

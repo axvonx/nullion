@@ -1,0 +1,83 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py defunct-computer-company` exited 1: Traceback (most recent call last):\n  File \"/Users/axvon/nullion/scripts/harvest.py\", line 182, in <module>\n    main()\n    ~~~~^^\n  File \"/Users/axvon/nullion/scripts/harvest.py\", line 140, in main\n    raise RuntimeError(f\"wiki source {cat!r} has only {len(names)} articles: not a useful source\")\nRuntimeError: wiki source 'Category:ICL workstations' has only 4 articles: not a useful source",
+ "plan": {
+  "wiki": [
+   "Category:Defunct computer hardware companies",
+   "Category:Home computer hardware companies",
+   "Category:Sun workstations",
+   "Category:SGI workstations",
+   "Category:DEC workstations",
+   "Category:ICL workstations"
+  ],
+  "heads": [
+   "Computer Corporation",
+   "Computer Company",
+   "Computer Systems",
+   "Microsystems",
+   "Microdevices",
+   "Semiconductor",
+   "Data Systems"
+  ],
+  "trees": [
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/xnu",
+   "src/illumos-gate",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "covers": {
+   "Home and personal computers": [
+    "Category:Home computer hardware companies",
+    "Category:Defunct computer hardware companies",
+    "kernel"
+   ],
+   "Mainframes and minicomputers": [
+    "Category:Defunct computer hardware companies",
+    "src/illumos-gate",
+    "src/linux"
+   ],
+   "Workstations": [
+    "Category:Sun workstations",
+    "Category:SGI workstations",
+    "Category:DEC workstations",
+    "Category:ICL workstations",
+    "src/illumos-gate"
+   ],
+   "Supercomputers and parallel machines": [
+    "Category:Defunct computer hardware companies",
+    "src/linux"
+   ],
+   "PC makers and clone builders": [
+    "Category:Home computer hardware companies",
+    "Category:Defunct computer hardware companies",
+    "src/linux",
+    "kernel"
+   ],
+   "Processors and chips": [
+    "Category:Defunct computer hardware companies",
+    "src/linux",
+    "src/freebsd",
+    "src/xnu",
+    "kernel"
+   ],
+   "Graphics and game hardware": [
+    "Category:Defunct computer hardware companies",
+    "src/win32",
+    "src/windows-driver-docs"
+   ],
+   "Storage and peripherals": [
+    "Category:Defunct computer hardware companies",
+    "src/freebsd",
+    "src/windows-driver-docs"
+   ]
+  },
+  "context": [
+   "computer",
+   "processor",
+   "disk drive",
+   "graphics"
+  ]
+ }
+}

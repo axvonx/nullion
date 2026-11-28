@@ -1,0 +1,112 @@
+[
+ {
+  "name": "Angular Gridster",
+  "a": {
+   "name": "Angular Gridster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "angular-gridster",
+   "why": "draggable dashboard grid widget for AngularJS"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bootstrap Select",
+  "a": {
+   "name": "Bootstrap Select",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bootstrap-select",
+   "why": "select-box widget styled for Bootstrap"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bootbox",
+  "a": {
+   "name": "Bootbox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bootbox",
+   "why": "Bootstrap modal dialogs as a JavaScript API"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chosen",
+  "a": {
+   "name": "Chosen",
+   "aliases": [
+    "Chosen.js"
+   ],
+   "judge": "heisenbug",
+   "evidence": "chosen-js",
+   "why": "enhanced select-box widget for jQuery"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AlertifyJS",
+  "a": {
+   "name": "AlertifyJS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "alertify",
+   "why": "dialog and notification widget library"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Awesomplete",
+  "a": {
+   "name": "Awesomplete",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "awesomplete",
+   "why": "lightweight autocomplete widget"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CHUI",
+  "a": {
+   "name": "CHUI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chui",
+   "why": "mobile web UI framework from the early smartphone era"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ChocolateChip-JS",
+  "a": {
+   "name": "ChocolateChip-JS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chocolatechipjs",
+   "why": "small DOM library from the early 2010s"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Blazor",
+  "a": null,
+  "b": {
+   "name": "Blazor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "blazor__javascript-interop",
+   "why": "browser UI framework on WebAssembly"
+  },
+  "batch": "batch-00.txt"
+ }
+]

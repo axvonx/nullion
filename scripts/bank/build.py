@@ -142,7 +142,30 @@ players saying what counts. Reply with only the spec and that line."""
 
 
 TRANSIENT = ("Throttled", "URLError", "Connection reset", "timed out", "HTTP Error 5", "RESOURCE_EXHAUSTED", "rate limit")
-QUOTA_MARKERS = ("usage limit", "Usage limit", "limit reached", "credits balance is too low", "out of extra usage")
+QUOTA_MARKERS = ("usage limit", "Usage limit", "limit reached", "credits balance is too low", "out of extra usage",
+                 "hit your 5-hour limit", "hit your weekly limit", "out of usage credits")
+QUOTA_RESET = re.compile(r"resets (\d{1,2})(?::(\d\d))?\s*(am|pm)", re.I)
+
+
+def wait_quota(text: str, log: pathlib.Path | None, cid: str) -> bool:
+    """The Claude plan's limit ran out: sleep until the reset time the CLI printed (+2 min), then True. False when no
+    reset time is given (the batch then stops instead)."""
+    import datetime
+    import time
+    m = None
+    for m in QUOTA_RESET.finditer(text):
+        pass
+    if not m:
+        return False
+    h, mi, ap = int(m.group(1)) % 12, int(m.group(2) or 0), m.group(3).lower()
+    now = datetime.datetime.now()
+    at = now.replace(hour=h + (12 if ap == "pm" else 0), minute=mi, second=0, microsecond=0)
+    if at < now - datetime.timedelta(minutes=5):
+        at += datetime.timedelta(days=1)
+    secs = max(0, (at - now).total_seconds()) + 120
+    _note(log, f"!! {cid}: Claude usage limit; waiting until {at:%H:%M} (+2 min) for the reset")
+    time.sleep(secs)
+    return True
 # The machine lost the network (not a source or a model problem): wait for it and rerun, without spending a recovery.
 OFFLINE = ("Can't reach the API server", "ENOTFOUND", "Throttled", "URLError", "Connection reset", "Network is unreachable",
            "nodename nor servname", "Temporary failure in name resolution", "timed out")
@@ -195,7 +218,7 @@ def harvest(cid: str, log: pathlib.Path | None = None) -> None:
     Anything else, or a second failure of the same kind, stops this category loudly."""
     rdir = REPO / "scripts" / "bank" / "runs" / cid
     used: set[str] = set()
-    offline_waits = 0
+    offline_waits = quota_waits = 0
     cmd = [*PY, "scripts/bank/pipeline.py", cid]
     name = f"pipeline {cid}"
     while True:
@@ -207,6 +230,12 @@ def harvest(cid: str, log: pathlib.Path | None = None) -> None:
             failed = [(k, v.get("error", "")) for k, v in st.get("stages", {}).items() if v.get("status") == "failed"]
             stage, err = failed[-1] if failed else ("", "")
             logs = (rdir / "logs" / f"{stage}.log").read_text(errors="replace")[-4000:] if stage and (rdir / "logs" / f"{stage}.log").exists() else ""
+            tail = err + logs[-3000:]
+            if any(m in tail for m in QUOTA_MARKERS) and quota_waits < 3:
+                quota_waits += 1
+                if not wait_quota(tail, log, cid):
+                    raise
+                continue  # same command again: done stages are kept
             if any(m in err or m in logs[-1500:] for m in OFFLINE) and offline_waits < 5:
                 offline_waits += 1
                 wait_online(log, cid)
@@ -303,7 +332,11 @@ def do_drafts(ids: list[str], jobs: int, limit: int | None) -> None:
                 try:
                     drafted = draft_scope(prompt, cid)
                     break
-                except Exception as e:  # the scope draft's LLM call: an outage waits, anything else is raised
+                except Exception as e:  # the scope draft's LLM call: an outage or the usage limit waits
+                    if any(m in str(e) for m in QUOTA_MARKERS):
+                        if not wait_quota(str(e), log, cid):
+                            raise
+                        continue
                     if not any(m in str(e) for m in OFFLINE):
                         raise
                     wait_online(log, cid)

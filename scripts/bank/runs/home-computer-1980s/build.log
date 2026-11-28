@@ -41,3 +41,53 @@ home-computer-1980s: 14 promoted
 [home-computer-1980s] links: running...
 
 PIPELINE FAILED: design/links/proposed/home-computer-1980s.json is missing or invalid after two tries (see logs/links.log)
+
+== pipeline home-computer-1980s: scripts/bank/pipeline.py home-computer-1980s
+[home-computer-1980s] plan: done (skipped)
+[home-computer-1980s] harvest: done (skipped)
+[home-computer-1980s] filter: done (skipped)
+[home-computer-1980s] compare: done (skipped)
+[home-computer-1980s] escalate: done (skipped)
+[home-computer-1980s] merge: done (skipped)
+[home-computer-1980s] obvious: done (skipped)
+[home-computer-1980s] recall: done (skipped)
+[home-computer-1980s] dupes: done (skipped)
+[home-computer-1980s] links: running...
+
+PIPELINE FAILED: links: gemini failed after 3 attempts: gemini exited 1: [12:48:30] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND) (see logs/links.log)
+!! home-computer-1980s: links failed (links: gemini failed after 3 attempts: gemini exited 1: [12:48:30] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND) (see logs/link); rerunning once as is
+
+== pipeline home-computer-1980s (retry): scripts/bank/pipeline.py home-computer-1980s
+[home-computer-1980s] plan: done (skipped)
+[home-computer-1980s] harvest: done (skipped)
+[home-computer-1980s] filter: done (skipped)
+[home-computer-1980s] compare: done (skipped)
+[home-computer-1980s] escalate: done (skipped)
+[home-computer-1980s] merge: done (skipped)
+[home-computer-1980s] obvious: done (skipped)
+[home-computer-1980s] recall: done (skipped)
+[home-computer-1980s] dupes: done (skipped)
+[home-computer-1980s] links: running...
+
+PIPELINE FAILED: links: gemini failed after 3 attempts: gemini exited 1: [12:57:37] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND) (see logs/links.log)
+
+== pipeline home-computer-1980s: scripts/bank/pipeline.py home-computer-1980s
+[home-computer-1980s] plan: done (skipped)
+[home-computer-1980s] harvest: done (skipped)
+[home-computer-1980s] filter: done (skipped)
+[home-computer-1980s] compare: done (skipped)
+[home-computer-1980s] escalate: done (skipped)
+[home-computer-1980s] merge: done (skipped)
+[home-computer-1980s] obvious: done (skipped)
+[home-computer-1980s] recall: done (skipped)
+[home-computer-1980s] dupes: done (skipped)
+[home-computer-1980s] links: running...
+[home-computer-1980s] links: done in 29s
+[home-computer-1980s] precision: running...
+[home-computer-1980s] precision: done in 35s
+[home-computer-1980s] report: running...
+[home-computer-1980s] report: done in 0s
+[home-computer-1980s] COMPLETE (still status: draft). Report: bank/reports/home-computer-1980s.md
+[home-computer-1980s] NEEDS A LOOK: scripts/bank/plans/home-computer-1980s.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[home-computer-1980s] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Elwro 800 Junior; Jupiter Ace, Enterprise 64): the owner vets them
+[home-computer-1980s] NEEDS A LOOK: scripts/bank/obvious-draft/home-computer-1980s.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

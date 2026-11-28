@@ -1,0 +1,34 @@
+--- haiku call, 42s, exit 0, prompt 3347 chars, stdout 6017 chars
+vel builders", "depth": "deep"},
+  {"name": "Waf", "aliases": [], "sub_kind": "hermetic and monorepo builders", "depth": "deep"},
+  {"name": "Pants", "aliases": ["Pants build"], "sub_kind": "hermetic and monorepo builders", "depth": "deep"},
+  {"name": "Buck2", "aliases": ["buck2 build"], "sub_kind": "hermetic and monorepo builders", "depth": "deep"},
+  {"name": "Please", "aliases": ["Please build"], "sub_kind": "hermetic and monorepo builders", "depth": "deep"},
+  {"name": "Buildr", "aliases": [], "sub_kind": "JVM and .NET", "depth": "deep"},
+  {"name": "Mill", "aliases": ["Mill build tool"], "sub_kind": "JVM and .NET", "depth": "deep"},
+  {"name": "Boot", "aliases": ["Clojure Boot"], "sub_kind": "JVM and .NET", "depth": "deep"},
+  {"name": "Cabal", "aliases": ["Haskell Cabal"], "sub_kind": "language-native", "depth": "deep"},
+  {"name": "Shake", "aliases": ["Haskell Shake"], "sub_kind": "language-native", "depth": "deep"},
+  {"name": "Cons", "aliases": ["Perl Cons"], "sub_kind": "Apple and X11 legacy", "depth": "deep"},
+  {"name": "imake", "aliases": ["X imake"], "sub_kind": "Apple and X11 legacy", "depth": "deep"},
+  {"name": "mk", "aliases": ["Plan 9 mk"], "sub_kind": "make family", "depth": "deep"},
+  {"name": "omake", "aliases": ["OMake"], "sub_kind": "make family", "depth": "deep"},
+  {"name": "nmake", "aliases": ["Microsoft nmake"], "sub_kind": "make family", "depth": "deep"},
+  {"name": "dmake", "aliases": ["Dmake"], "sub_kind": "make family", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 21s, exit 0, prompt 3620 chars, stdout 4342 chars
+ true, "name": "Mill", "tier": "heisenbug", "why": "Mill is a Scala build tool created by Li Haoyi, a build system that drives compilation from build.sc files."},
+  {"guess": "Boot", "member": true, "name": "Boot", "tier": "heisenbug", "why": "Boot is a Clojure build tool that runs tasks and builds projects from build.boot descriptions."},
+  {"guess": "Cabal", "member": true, "name": "Cabal", "tier": "heisenbug", "why": "Cabal is the Haskell build system that builds packages from .cabal descriptions, though it also overlaps with package management."},
+  {"guess": "Cons", "member": true, "name": "Cons", "tier": "heisenbug", "why": "Cons is a Perl-based make replacement that builds software from Construct files, named in scope as a legacy builder."},
+  {"guess": "mk", "member": true, "name": "mk", "tier": "heisenbug", "why": "mk is the Plan 9 make replacement that rebuilds targets from mkfile descriptions, named in scope under the make family."},
+  {"guess": "omake", "member": true, "name": "OMake", "tier": "heisenbug", "why": "OMake is a make-family build system for OCaml projects, named in scope as a make descendant."},
+  {"guess": "nmake", "member": true, "name": "NMAKE", "tier": "race", "why": "NMAKE is Microsoft's make program that reads makefiles, listed in scope under the make family."},
+  {"guess": "dmake", "member": true, "name": "dmake", "tier": "heisenbug", "why": "dmake is Sun Microsystems' distributed make program, a real make variant that reads makefiles."}
+]
+```
+
+

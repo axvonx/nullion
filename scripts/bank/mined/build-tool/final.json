@@ -1,0 +1,248 @@
+{
+ "build-tool": [
+  {
+   "name": "make",
+   "aliases": [
+    "GNU make",
+    "gmake"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CMake",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Maven",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ant",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Autoconf",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Automake",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Libtool",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bazel",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ninja",
+   "aliases": [
+    "ninja-build"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Meson",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SCons",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Waf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "BuildStream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bmake",
+   "aliases": [
+    "BSD make"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "remake",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GYP",
+   "aliases": [
+    "Generate Your Projects"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Premake",
+   "aliases": [
+    "premake4",
+    "premake5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rebar3",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Leiningen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NAnt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Imake",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "icmake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Justbuild",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mk-configure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "redo",
+   "aliases": [
+    "goredo"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "GN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "samurai",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "muon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kbuild",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "xmake",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pmake",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pdpmake",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boost.Build",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FoBiS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qbs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rolldown",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cargo-make",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rebar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EasyBuild",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "kas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Just",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "node-gyp",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ],
+ "_context": {
+  "build-tool": [
+   "build"
+  ]
+ }
+}

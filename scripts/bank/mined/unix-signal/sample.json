@@ -1,0 +1,130 @@
+[
+ {
+  "name": "SIGCONT",
+  "aliases": [
+   "CONT"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SIGTTOU",
+  "aliases": [
+   "TTOU"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SIGDANGER",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SIGTHR",
+  "aliases": [
+   "THR"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SIGMIGRATE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SIGMSG",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SIGUSR1",
+  "aliases": [
+   "USR1"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SIGCANCEL",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SIGTSTP",
+  "aliases": [
+   "TSTP"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SIGALRM",
+  "aliases": [
+   "ALRM"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SIGQUIT",
+  "aliases": [
+   "QUIT"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SIGUSR2",
+  "aliases": [
+   "USR2"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SIGGRANT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SIGINT",
+  "aliases": [
+   "INT"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "SIGWINCH",
+  "aliases": [
+   "WINCH"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SIGXCPU",
+  "aliases": [
+   "XCPU"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SIGKAP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SIGLIBRT",
+  "aliases": [
+   "LIBRT"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SIGTRAP",
+  "aliases": [
+   "TRAP"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SIGTTIN",
+  "aliases": [
+   "TTIN"
+  ],
+  "tier": "Memory leak"
+ }
+]

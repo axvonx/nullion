@@ -99,11 +99,184 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## ide
+_Name an IDE_
+
+Works on my machine:
+- [ ] Geany
+- [ ] DrJava
+- [ ] GNOME Builder
+- [ ] Lazarus
+- [ ] Code::Blocks
+- [ ] Anjuta
+- [ ] Xwpe
+- [ ] Pyzo
+- [ ] Think C
+- [ ] Squeak
+- [ ] Processing
+- [ ] EiffelStudio
+- [ ] Spyder
+- [ ] Visual Studio
+- [ ] other: 
+
+Bit Flip:
+- [ ] EiffelStudio
+- [ ] juCi++
+- [ ] CPEditor
+- [ ] GNOME Builder
+- [ ] DrJava
+- [ ] Geany
+- [ ] Lazarus
+- [ ] Anjuta
+- [ ] Xwpe
+- [ ] Pyzo
+- [ ] Symbolics Genera
+- [ ] Pharo
+- [ ] Squeak
+- [ ] Processing
+- [ ] Spyder
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 454 |
+| harvest | done | 8 |
+| filter | done | 116 |
+| compare | done | 0 |
+| escalate | done | 41 |
+| merge | done | 9 |
+| obvious | done | 27 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | failed | 9 |
+| precision | pending |  |
+| report | pending |  |
+
+## ide
+_Name an IDE_
+
+Works on my machine:
+- [ ] Geany
+- [ ] DrJava
+- [ ] GNOME Builder
+- [ ] Lazarus
+- [ ] Code::Blocks
+- [ ] Anjuta
+- [ ] Xwpe
+- [ ] Pyzo
+- [ ] Think C
+- [ ] Squeak
+- [ ] Processing
+- [ ] EiffelStudio
+- [ ] Spyder
+- [ ] Visual Studio
+- [ ] other: 
+
+Bit Flip:
+- [ ] EiffelStudio
+- [ ] juCi++
+- [ ] CPEditor
+- [ ] GNOME Builder
+- [ ] DrJava
+- [ ] Geany
+- [ ] Lazarus
+- [ ] Anjuta
+- [ ] Xwpe
+- [ ] Pyzo
+- [ ] Symbolics Genera
+- [ ] Pharo
+- [ ] Squeak
+- [ ] Processing
+- [ ] Spyder
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 454 |
+| harvest | done | 8 |
+| filter | done | 116 |
+| compare | done | 0 |
+| escalate | done | 41 |
+| merge | done | 9 |
+| obvious | done | 27 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | failed | 557 |
+| precision | pending |  |
+| report | pending |  |
+
+## ide
+_Name an IDE_
+
+Works on my machine:
+- [ ] Geany
+- [ ] DrJava
+- [ ] GNOME Builder
+- [ ] Lazarus
+- [ ] Code::Blocks
+- [ ] Anjuta
+- [ ] Xwpe
+- [ ] Pyzo
+- [ ] Think C
+- [ ] Squeak
+- [ ] Processing
+- [ ] EiffelStudio
+- [ ] Spyder
+- [ ] Visual Studio
+- [ ] other: 
+
+Bit Flip:
+- [ ] EiffelStudio
+- [ ] juCi++
+- [ ] CPEditor
+- [ ] GNOME Builder
+- [ ] DrJava
+- [ ] Geany
+- [ ] Lazarus
+- [ ] Anjuta
+- [ ] Xwpe
+- [ ] Pyzo
+- [ ] Symbolics Genera
+- [ ] Pharo
+- [ ] Squeak
+- [ ] Processing
+- [ ] Spyder
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 454 |
+| harvest | done | 8 |
+| filter | done | 116 |
+| compare | done | 0 |
+| escalate | done | 41 |
+| merge | done | 9 |
+| obvious | done | 27 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | failed | 544 |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.
+
 ## Pipeline report
 
-Generated 2026-11-28 17:54 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage links failed: design/links/proposed/ide.json is missing or invalid after two tries (see logs/links.log)**
+Generated 2026-11-28 19:44 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/ide.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -118,6 +291,8 @@ Needs a human look:
 | obvious coverage | PASS | 31/31 obvious answers accepted |
 | head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/ide-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | PASS | 53/70 answers have a verified link (76%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 19/20 with acceptable tier |
 | answer count | PASS | 70 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
@@ -193,6 +368,6 @@ Bit Flip:
 | obvious | done | 27 |
 | recall | done | 0 |
 | dupes | done | 0 |
-| links | failed | 9 |
-| precision | pending |  |
-| report | pending |  |
+| links | done | 35 |
+| precision | done | 17 |
+| report | running |  |

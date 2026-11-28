@@ -41,3 +41,55 @@ unix-signal: 17 promoted
 [unix-signal] links: running...
 
 PIPELINE FAILED: design/links/proposed/unix-signal.json is missing or invalid after two tries (see logs/links.log)
+
+== pipeline unix-signal: scripts/bank/pipeline.py unix-signal
+[unix-signal] plan: done (skipped)
+[unix-signal] harvest: done (skipped)
+[unix-signal] filter: done (skipped)
+[unix-signal] compare: done (skipped)
+[unix-signal] escalate: done (skipped)
+[unix-signal] merge: done (skipped)
+[unix-signal] obvious: done (skipped)
+[unix-signal] recall: done (skipped)
+[unix-signal] dupes: done (skipped)
+[unix-signal] links: running...
+[unix-signal] links: done in 79s
+[unix-signal] precision: running...
+
+PIPELINE FAILED: haiku failed after 2 attempts: haiku exited 1: [12:39:05] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+!! unix-signal: precision failed (haiku failed after 2 attempts: haiku exited 1: [12:39:05] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)); rerunning once as is
+
+== pipeline unix-signal (retry): scripts/bank/pipeline.py unix-signal
+[unix-signal] plan: done (skipped)
+[unix-signal] harvest: done (skipped)
+[unix-signal] filter: done (skipped)
+[unix-signal] compare: done (skipped)
+[unix-signal] escalate: done (skipped)
+[unix-signal] merge: done (skipped)
+[unix-signal] obvious: done (skipped)
+[unix-signal] recall: done (skipped)
+[unix-signal] dupes: done (skipped)
+[unix-signal] links: done (skipped)
+[unix-signal] precision: running...
+
+PIPELINE FAILED: haiku failed after 2 attempts: haiku exited 1: [12:45:25] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+== pipeline unix-signal: scripts/bank/pipeline.py unix-signal
+[unix-signal] plan: done (skipped)
+[unix-signal] harvest: done (skipped)
+[unix-signal] filter: done (skipped)
+[unix-signal] compare: done (skipped)
+[unix-signal] escalate: done (skipped)
+[unix-signal] merge: done (skipped)
+[unix-signal] obvious: done (skipped)
+[unix-signal] recall: done (skipped)
+[unix-signal] dupes: done (skipped)
+[unix-signal] links: done (skipped)
+[unix-signal] precision: running...
+[unix-signal] precision: done in 25s
+[unix-signal] report: running...
+[unix-signal] report: done in 0s
+[unix-signal] COMPLETE (still status: draft). Report: bank/reports/unix-signal.md
+[unix-signal] NEEDS A LOOK: scripts/bank/plans/unix-signal.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[unix-signal] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (SIGLWP; SIGSTKFLT, SIGEMT, SIGINFO): the owner vets them
+[unix-signal] NEEDS A LOOK: scripts/bank/obvious-draft/unix-signal.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

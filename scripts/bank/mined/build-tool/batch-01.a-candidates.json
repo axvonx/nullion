@@ -1,0 +1,47 @@
+{
+  "build-tool": [
+    {"name": "make", "aliases": [], "judge": "off-by-one", "evidence": "dev-build/make", "why": "the make family's namesake; every programmer knows it"},
+    {"name": "CMake", "aliases": [], "judge": "off-by-one", "evidence": "cmake", "why": "generator that drives the build (also dev-build/cmake)"},
+    {"name": "redo", "aliases": [], "judge": "heisenbug", "evidence": "goredo (line 168, a Go implementation of redo)", "why": "Bernstein's redo design; the batch names an implementation of it"},
+    {"name": "Ninja", "aliases": [], "judge": "npe", "evidence": "ninja-build", "why": "low-level graph builder used under CMake and Meson (also dev-build/ninja)"},
+    {"name": "Meson", "aliases": [], "judge": "npe", "evidence": "meson", "why": "generator for Ninja; dev-build/meson"},
+    {"name": "Bazel", "aliases": [], "judge": "npe", "evidence": "bazel-rules-cc (a Bazel rule set; the tool itself is named in the line)", "why": "hermetic monorepo builder"},
+    {"name": "SCons", "aliases": [], "judge": "npe", "evidence": "scons", "why": "Python build tool (dev-build/scons)"},
+    {"name": "Premake", "aliases": ["premake5"], "judge": "race", "evidence": "premake, premake5", "why": "generator for project files; scope example race"},
+    {"name": "GYP", "aliases": [], "judge": "race", "evidence": "gyp", "why": "Generate Your Projects, Chromium and Node's generator"},
+    {"name": "GN", "aliases": [], "judge": "race", "evidence": "gn", "why": "Chromium's generator for Ninja files"},
+    {"name": "samurai", "aliases": [], "judge": "heisenbug", "evidence": "samurai", "why": "a Ninja-compatible builder (dev-build/samurai)"},
+    {"name": "muon", "aliases": [], "judge": "heisenbug", "evidence": "dev-build/muon", "why": "a Meson-compatible build tool"},
+    {"name": "Kbuild", "aliases": [], "judge": "leak", "evidence": "kbuild", "why": "the Linux kernel's build system (kernel build system header)"},
+    {"name": "Libtool", "aliases": [], "judge": "npe", "evidence": "libtool", "why": "autotools member (dev-build/libtool)"},
+    {"name": "Automake", "aliases": [], "judge": "leak", "evidence": "automake", "why": "autotools member; scope example leak"},
+    {"name": "Autoconf", "aliases": [], "judge": "npe", "evidence": "autoconf", "why": "autotools member that writes configure scripts"},
+    {"name": "xmake", "aliases": [], "judge": "race", "evidence": "xmake", "why": "Lua-based build tool (dev-build/xmake)"},
+    {"name": "bmake", "aliases": [], "judge": "race", "evidence": "bmake", "why": "BSD make"},
+    {"name": "mk-configure", "aliases": [], "judge": "heisenbug", "evidence": "mk-configure", "why": "a build system layered on make"},
+    {"name": "remake", "aliases": [], "judge": "heisenbug", "evidence": "remake", "why": "a GNU make variant (dev-build/remake)"},
+    {"name": "pmake", "aliases": [], "judge": "heisenbug", "evidence": "pmake", "why": "a make variant (dev-build/pmake)"},
+    {"name": "pdpmake", "aliases": [], "judge": "heisenbug", "evidence": "pdpmake", "why": "a portable make (dev-build/pdpmake)"},
+    {"name": "icmake", "aliases": [], "judge": "heisenbug", "evidence": "icmake", "why": "a C-like build tool that replaces make"},
+    {"name": "Boost.Build", "aliases": [], "judge": "race", "evidence": "b2 (dev-build/b2)", "why": "Boost's build system, run as b2"},
+    {"name": "BuildStream", "aliases": [], "judge": "race", "evidence": "buildstream", "why": "integration build tool (dev-build/buildstream)"},
+    {"name": "kas", "aliases": [], "judge": "heisenbug", "evidence": "kas", "why": "a setup and build tool for Yocto projects"},
+    {"name": "FoBiS", "aliases": [], "judge": "heisenbug", "evidence": "fobis", "why": "Fortran Building System (dev-build/fobis)"},
+    {"name": "Qbs", "aliases": [], "judge": "heisenbug", "evidence": "qbs", "why": "Qt Build Suite"},
+    {"name": "Rolldown", "aliases": [], "judge": "race", "evidence": "rolldown", "why": "a bundler that builds artifacts from source"},
+    {"name": "Mage", "aliases": [], "judge": "heisenbug", "evidence": "mage (dev-build/mage)", "why": "a Go build tool driven by magefiles"},
+    {"name": "Just", "aliases": [], "judge": "race", "evidence": "just (dev-build/just)", "why": "a command runner used for build tasks"},
+    {"name": "cargo-make", "aliases": [], "judge": "heisenbug", "evidence": "cargo-make", "why": "a Rust task runner and build tool"},
+    {"name": "node-gyp", "aliases": [], "judge": "race", "evidence": "node-gyp", "why": "builds native Node addons by driving GYP"}
+  ],
+  "womm_candidates": [
+    {"name": "redo", "judge": "heisenbug", "evidence": "goredo (line 168)", "why": "the clever-sounding recursive-make alternative most people reach for"},
+    {"name": "samurai", "judge": "heisenbug", "evidence": "samurai", "why": "sounds obscure and clever, but is a small Ninja clone"},
+    {"name": "muon", "judge": "heisenbug", "evidence": "dev-build/muon", "why": "a Meson clone picked to look like an insider's answer"}
+  ],
+  "bitflip_candidates": [
+    {"name": "icmake", "judge": "heisenbug", "evidence": "icmake", "why": "a C-like make replacement few have heard of"},
+    {"name": "FoBiS", "judge": "heisenbug", "evidence": "fobis", "why": "a Fortran-only build system with a delightful name"},
+    {"name": "pdpmake", "judge": "heisenbug", "evidence": "pdpmake", "why": "a portable make with a PDP-era name"}
+  ]
+}

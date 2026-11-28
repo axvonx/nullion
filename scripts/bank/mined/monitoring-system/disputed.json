@@ -1,0 +1,70 @@
+[
+ {
+  "name": "ELK stack",
+  "a": {
+   "name": "ELK stack",
+   "aliases": [
+    "ELK"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Elasticsearch, Logstash and Kibana stack named in the scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kibana",
+  "a": {
+   "name": "Kibana",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "dashboard named in the scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sentry",
+  "a": {
+   "name": "Sentry",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "error tracking product named in the scope"
+  },
+  "b": {
+   "name": "Sentry",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "error tracking platform"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Scrutiny",
+  "a": null,
+  "b": {
+   "name": "Scrutiny",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "scrutiny (Repology altsisyphus)",
+   "why": "disk SMART monitoring dashboard"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GKrellM",
+  "a": null,
+  "b": {
+   "name": "GKrellM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gkrellm (Repology; Wikipedia)",
+   "why": "desktop system monitor, named project"
+  },
+  "batch": "batch-00.txt"
+ }
+]

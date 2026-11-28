@@ -4,43 +4,43 @@
    "name": "Nagios",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "nagios (Repology altsisyphus Monitoring)",
-   "why": "classic check and alerting system"
+   "evidence": "nagios (Repology openSUSE, altsisyphus)",
+   "why": "classic check-and-alert system"
   },
   {
    "name": "Prometheus",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "Prometheus (software) (Wikipedia Network management)",
-   "why": "metrics time-series system"
+   "evidence": "golang-github-prometheus-prometheus (Repology openSUSE)",
+   "why": "named metrics system"
   },
   {
    "name": "Zabbix",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "zabbix (Repology altsisyphus Monitoring)",
-   "why": "widely used check and alerting system"
+   "evidence": "zabbix (Repology both sources)",
+   "why": "widely used monitoring product"
   },
   {
    "name": "Grafana",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "grafana (Repology opensuse System/Monitoring)",
-   "why": "dashboard system"
+   "evidence": "grafana (Repology openSUSE; Wikipedia)",
+   "why": "dashboard system, named product"
   },
   {
    "name": "Splunk",
    "aliases": [],
    "judge": "off-by-one",
    "evidence": "memory (no source)",
-   "why": "log and event analysis platform"
+   "why": "well-known log analysis platform"
   },
   {
    "name": "Datadog",
    "aliases": [],
    "judge": "npe",
-   "evidence": "memory (no source)",
-   "why": "commercial infrastructure monitoring platform"
+   "evidence": "Datadog (Wikipedia System monitors)",
+   "why": "commercial monitoring platform"
   },
   {
    "name": "Icinga",
@@ -48,115 +48,232 @@
     "icinga2"
    ],
    "judge": "npe",
-   "evidence": "Icinga (Wikipedia Network management)",
-   "why": "Nagios-derived check system"
+   "evidence": "icinga2 (Repology); Icinga (Wikipedia)",
+   "why": "Nagios fork, named system"
   },
   {
    "name": "Munin",
    "aliases": [],
    "judge": "npe",
-   "evidence": "munin (Repology opensuse System/Monitoring)",
-   "why": "metrics graphing system"
+   "evidence": "munin (Repology openSUSE)",
+   "why": "long-running metrics and graphing system"
+  },
+  {
+   "name": "Sensu",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "check and event monitoring system"
   },
   {
    "name": "Checkmk",
    "aliases": [],
    "judge": "npe",
-   "evidence": "Checkmk (Wikipedia Network management)",
-   "why": "check monitoring system"
+   "evidence": "Checkmk (Wikipedia System monitors)",
+   "why": "Nagios-family monitoring product"
   },
   {
    "name": "Graphite",
    "aliases": [],
    "judge": "npe",
-   "evidence": "Graphite (software) (Wikipedia Network management)",
-   "why": "time-series metrics system"
+   "evidence": "memory (no source)",
+   "why": "metrics system, not the storage engine"
   },
   {
-   "name": "Cacti",
+   "name": "Pingdom",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "cacti (Repology altsisyphus Monitoring)",
-   "why": "RRDtool-based network graphing system"
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "commercial uptime monitoring service"
   },
   {
-   "name": "MRTG",
-   "aliases": [
-    "Multi Router Traffic Grapher"
-   ],
-   "judge": "leak",
-   "evidence": "mrtg (Repology altsisyphus Monitoring)",
-   "why": "historic traffic grapher"
-  },
-  {
-   "name": "Ganglia",
+   "name": "CloudWatch",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "ganglia (Repology opensuse System/Monitoring)",
-   "why": "cluster metrics monitor"
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "AWS monitoring service"
   },
   {
-   "name": "Monit",
+   "name": "New Relic",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "monit (Repology altsisyphus Monitoring)",
-   "why": "host and service watcher"
-  },
-  {
-   "name": "SmokePing",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "smokeping (Repology altsisyphus Monitoring)",
-   "why": "latency monitoring system"
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "commercial APM platform"
   },
   {
    "name": "Netdata",
    "aliases": [],
    "judge": "race",
-   "evidence": "netdata (Repology altsisyphus Monitoring)",
-   "why": "real-time metrics dashboard"
+   "evidence": "netdata (Repology both sources)",
+   "why": "real-time host monitoring system"
   },
   {
    "name": "OpenNMS",
    "aliases": [],
    "judge": "race",
-   "evidence": "OpenNMS (Wikipedia Network management)",
-   "why": "network management and monitoring platform"
+   "evidence": "memory (no source)",
+   "why": "network management and monitoring"
   },
   {
    "name": "Zenoss",
    "aliases": [],
    "judge": "race",
-   "evidence": "Zenoss (Wikipedia Network management)",
+   "evidence": "memory (no source)",
    "why": "IT monitoring platform"
+  },
+  {
+   "name": "Hyperic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "historical infrastructure monitoring system"
+  },
+  {
+   "name": "Uptime Kuma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "self-hosted uptime monitor"
+  },
+  {
+   "name": "Gatus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gatus (Repology altsisyphus)",
+   "why": "health check and status monitor"
+  },
+  {
+   "name": "Shinken",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Nagios-compatible monitoring system"
+  },
+  {
+   "name": "LibreNMS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "network monitoring system"
+  },
+  {
+   "name": "Observium",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "observium-ce (Repology altsisyphus)",
+   "why": "network monitoring and graphing"
+  },
+  {
+   "name": "Glances",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "glances (Repology altsisyphus)",
+   "why": "host monitor with web interface"
+  },
+  {
+   "name": "Monit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "monit (Repology both sources)",
+   "why": "process and service monitoring system"
+  },
+  {
+   "name": "Cacti",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cacti (Repology both sources)",
+   "why": "network graphing and monitoring"
+  },
+  {
+   "name": "MRTG",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mrtg (Repology altsisyphus)",
+   "why": "historical traffic graphing system"
+  },
+  {
+   "name": "SmokePing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "smokeping (Repology altsisyphus)",
+   "why": "latency monitoring system"
+  },
+  {
+   "name": "Ganglia",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ganglia (Repology openSUSE; Wikipedia)",
+   "why": "historical cluster monitoring system"
+  },
+  {
+   "name": "Pandora FMS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pandora FMS (Wikipedia System monitors)",
+   "why": "monitoring and management product"
+  },
+  {
+   "name": "Xymon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "xymon (Repology; Wikipedia)",
+   "why": "Big Brother successor, named system"
+  },
+  {
+   "name": "Stackdriver",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Stackdriver (Wikipedia System monitors)",
+   "why": "historical Google monitoring product"
+  },
+  {
+   "name": "Graylog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "log management and analysis system"
+  },
+  {
+   "name": "Loki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "loki (Repology openSUSE)",
+   "why": "log aggregation system"
+  },
+  {
+   "name": "Alerta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "alerta-webui (Repology altsisyphus)",
+   "why": "alert management console"
+  },
+  {
+   "name": "Collectd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "collectd (Repology both sources)",
+   "why": "daemon collecting system statistics"
+  },
+  {
+   "name": "Monitorix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "lightweight host monitoring system"
   },
   {
    "name": "Big Brother",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Big Brother (software) (Wikipedia Network management)",
-   "why": "early web-based service monitor"
+   "evidence": "memory (no source)",
+   "why": "historical network monitoring system"
   },
   {
    "name": "Big Sister",
    "aliases": [],
    "judge": "heisenbug",
    "evidence": "memory (no source)",
-   "why": "Big Brother successor-era service monitor"
-  },
-  {
-   "name": "Monitorix",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Monitorix (Wikipedia Network management)",
-   "why": "lightweight host metrics monitor"
-  },
-  {
-   "name": "Collectd",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "collectd (Repology altsisyphus Monitoring)",
-   "why": "system statistics collection daemon"
+   "why": "historical Big Brother sibling"
   },
   {
    "name": "Riemann",
@@ -166,217 +283,122 @@
    "why": "event stream monitoring system"
   },
   {
-   "name": "Shinken",
+   "name": "Octopussy",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Shinken (software) (Wikipedia Network management)",
-   "why": "Nagios-compatible monitoring system"
+   "evidence": "Octopussy (software) (Wikipedia System monitors)",
+   "why": "obscure monitoring and graphing tool"
   },
   {
-   "name": "Naemon",
+   "name": "Jaeger",
    "aliases": [],
    "judge": "race",
-   "evidence": "Naemon (Wikipedia Network management)",
-   "why": "Nagios-derived monitoring core"
+   "evidence": "memory (no source)",
+   "why": "distributed tracing platform"
   },
   {
-   "name": "Glances",
+   "name": "Zipkin",
    "aliases": [],
    "judge": "race",
-   "evidence": "glances (Repology altsisyphus Monitoring)",
-   "why": "host monitoring tool"
+   "evidence": "memory (no source)",
+   "why": "distributed tracing system"
   },
   {
-   "name": "Gatus",
+   "name": "Honeycomb",
    "aliases": [],
    "judge": "race",
-   "evidence": "gatus (Repology altsisyphus Monitoring)",
-   "why": "health check and status monitor"
+   "evidence": "memory (no source)",
+   "why": "observability platform"
   },
   {
-   "name": "Xymon",
+   "name": "Dynatrace",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "xymon (Repology altsisyphus Monitoring)",
-   "why": "Big Brother descendant monitoring system"
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "commercial observability platform"
   },
   {
-   "name": "Pandora FMS",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Pandora FMS (Wikipedia Network management)",
-   "why": "network and service monitoring platform"
-  },
-  {
-   "name": "NetXMS",
+   "name": "AppDynamics",
    "aliases": [],
    "judge": "race",
-   "evidence": "NetXMS (Wikipedia Network management)",
-   "why": "network management and monitoring system"
+   "evidence": "memory (no source)",
+   "why": "commercial APM product"
   },
   {
-   "name": "Nimsoft",
+   "name": "Sentry",
    "aliases": [],
    "judge": "race",
-   "evidence": "Nimsoft (Wikipedia Network management)",
-   "why": "enterprise monitoring product"
-  },
-  {
-   "name": "HP OpenView",
-   "aliases": [
-    "OpenView"
-   ],
-   "judge": "race",
-   "evidence": "HP OpenView (Wikipedia Network management)",
-   "why": "historic network management system"
-  },
-  {
-   "name": "Paessler PRTG",
-   "aliases": [
-    "PRTG"
-   ],
-   "judge": "leak",
-   "evidence": "Paessler PRTG (Wikipedia Network management)",
-   "why": "commercial network monitor"
-  },
-  {
-   "name": "Observium",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "observium-ce (Repology altsisyphus Monitoring)",
-   "why": "network device monitoring system"
-  },
-  {
-   "name": "Logwatch",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "logwatch (Repology opensuse System/Monitoring)",
-   "why": "log summary and alerting tool"
-  },
-  {
-   "name": "Loki",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "loki (Repology opensuse System/Monitoring)",
-   "why": "log aggregation system"
-  },
-  {
-   "name": "Alerta",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "alerta-webui (Repology altsisyphus Monitoring)",
-   "why": "alert management system"
-  },
-  {
-   "name": "Argus",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Argus (monitoring software) (Wikipedia Network management)",
-   "why": "early network monitoring system"
-  },
-  {
-   "name": "Op5 Monitor",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Op5 Monitor (Wikipedia Network management)",
-   "why": "Nagios-based monitoring product"
+   "evidence": "memory (no source)",
+   "why": "error tracking platform"
   },
   {
    "name": "Performance Co-Pilot",
    "aliases": [
-    "PCP"
+    "pcp"
    ],
    "judge": "race",
-   "evidence": "pcp (Repology opensuse System/Monitoring)",
+   "evidence": "pcp (Repology both sources)",
    "why": "system performance monitoring framework"
   },
   {
-   "name": "Octopussy",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Octopussy (software) (Wikipedia Network management)",
-   "why": "network monitoring and management tool"
-  },
-  {
-   "name": "vnStat",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "VnStat (Wikipedia Network management)",
-   "why": "network traffic monitor"
-  },
-  {
-   "name": "EtherApe",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "EtherApe (Wikipedia Network management)",
-   "why": "graphical network traffic monitor"
-  },
-  {
-   "name": "Arpwatch",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Arpwatch (Wikipedia Network management)",
-   "why": "ARP activity monitor"
-  },
-  {
-   "name": "gkrellm",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "gkrellm (Repology altsisyphus Monitoring)",
-   "why": "desktop system monitor"
-  },
-  {
-   "name": "Goldpinger",
+   "name": "Scrutiny",
    "aliases": [],
    "judge": "race",
-   "evidence": "goldpinger (Repology altsisyphus Monitoring)",
-   "why": "Kubernetes network health monitor"
+   "evidence": "scrutiny (Repology altsisyphus)",
+   "why": "disk SMART monitoring dashboard"
+  },
+  {
+   "name": "GKrellM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gkrellm (Repology; Wikipedia)",
+   "why": "desktop system monitor, named project"
   }
  ],
  "womm_candidates": [
   {
-   "name": "SmokePing",
+   "name": "Riemann",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "smokeping (Repology altsisyphus Monitoring)",
-   "why": "latency monitoring system"
-  },
-  {
-   "name": "Glances",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "glances (Repology altsisyphus Monitoring)",
-   "why": "host monitoring tool"
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "clever-looking event stream pick"
   },
   {
    "name": "Monit",
    "aliases": [],
    "judge": "leak",
-   "evidence": "monit (Repology altsisyphus Monitoring)",
-   "why": "host and service watcher"
+   "evidence": "monit (Repology both sources)",
+   "why": "pick that feels obscure but is known"
+  },
+  {
+   "name": "Glances",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "glances (Repology altsisyphus)",
+   "why": "popular-looking terminal monitor pick"
   }
  ],
  "bitflip_candidates": [
   {
+   "name": "Big Sister",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "delightful historical deep cut"
+  },
+  {
+   "name": "Monitorix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "obscure lightweight host monitor"
+  },
+  {
    "name": "Octopussy",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Octopussy (software) (Wikipedia Network management)",
-   "why": "network monitoring and management tool"
-  },
-  {
-   "name": "Arpwatch",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Arpwatch (Wikipedia Network management)",
-   "why": "ARP activity monitor"
-  },
-  {
-   "name": "Argus",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Argus (monitoring software) (Wikipedia Network management)",
-   "why": "early network monitoring system"
+   "evidence": "Octopussy (software) (Wikipedia System monitors)",
+   "why": "rare named monitoring tool"
   }
  ]
 }

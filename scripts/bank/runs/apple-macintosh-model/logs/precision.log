@@ -1,0 +1,47 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py apple-macintosh-model sample  [0s, exit 0]
+apple-macintosh-model: sampled 20 of 62 unconfirmed answers -> scripts/bank/mined/apple-macintosh-model/sample.json
+
+--- haiku call, 277s, exit 1, prompt 6733 chars, stdout 90 chars
+[12:36:42] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 1 failed: haiku exited 1: [12:36:42] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+--- haiku call, 182s, exit 1, prompt 6929 chars, stdout 90 chars
+[12:39:44] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 2 failed: haiku exited 1: [12:39:44] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py apple-macintosh-model sample  [0s, exit 0]
+apple-macintosh-model: sampled 20 of 62 unconfirmed answers -> scripts/bank/mined/apple-macintosh-model/sample.json
+
+--- haiku call, 192s, exit 1, prompt 6733 chars, stdout 90 chars
+[12:42:57] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 1 failed: haiku exited 1: [12:42:57] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+--- haiku call, 184s, exit 1, prompt 6929 chars, stdout 90 chars
+[12:46:00] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+
+
+!!! attempt 2 failed: haiku exited 1: [12:46:00] API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py apple-macintosh-model sample  [0s, exit 0]
+apple-macintosh-model: sampled 20 of 62 unconfirmed answers -> scripts/bank/mined/apple-macintosh-model/sample.json
+
+--- haiku call, 20s, exit 0, prompt 6733 chars, stdout 2892 chars
+evel duplicate of Mac Pro if the owner reads it that way."},
+"Power Mac G3": {"member": true, "tier_ok": true, "why": "Real Apple model; 'Power Macintosh G3' is Apple's own spelling variant. Memory leak fits."},
+"MacBook Pro": {"member": true, "tier_ok": true, "why": "Real current Apple laptop line used as a model name; off-by-one fits."},
+"Power Mac G4 Cube": {"member": true, "tier_ok": true, "why": "Real 2000 Apple model; many people know it, so null pointer exception fits."},
+"Performa 6400": {"member": true, "tier_ok": true, "why": "Real Apple model name (a specific 6400, not the Performa series); memory leak fits."},
+"PowerBook Duo 230": {"member": true, "tier_ok": true, "why": "Real 1992 Apple portable; niche, so heisenbug fits."},
+"Macintosh 128K": {"member": true, "tier_ok": true, "why": "Real 1984 Apple model; the best-known Mac, so off-by-one fits. 'mac128' is an abbreviation alias."},
+"Quadra 605": {"member": true, "tier_ok": true, "why": "Real 1993 Apple model (Macintosh Quadra 605); deep cut, so heisenbug fits."},
+"PowerBook G4 Titanium": {"member": true, "tier_ok": true, "why": "Real 2001 Apple laptop; systems people know it, so memory leak fits."},
+"Power Mac G5": {"member": true, "tier_ok": true, "why": "Real Apple model. The scope example labels it leak, but many people know it, so null pointer exception is also plausible."},
+"Macintosh IIci": {"member": true, "tier_ok": true, "why": "Real 1989 Apple model; specialists know it, so race condition fits."}}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py apple-macintosh-model score  [0s, exit 0]
+apple-macintosh-model: precision 100% (20/20), tier ok 20/20
+

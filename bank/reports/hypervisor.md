@@ -84,11 +84,127 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## hypervisor
+_Name a hypervisor_
+
+Works on my machine:
+- [ ] bhyve
+- [ ] Firecracker
+- [ ] Xvisor
+- [ ] QEMU
+- [ ] other: 
+
+Bit Flip:
+- [ ] Denali
+- [ ] CP-67
+- [ ] Muen
+- [ ] HAXM
+- [ ] ACRN
+- [ ] pKVM
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 443 |
+| harvest | done | 10 |
+| filter | done | 63 |
+| compare | done | 0 |
+| escalate | done | 44 |
+| merge | done | 11 |
+| obvious | done | 40 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | failed | 9 |
+| precision | pending |  |
+| report | pending |  |
+
+## hypervisor
+_Name a hypervisor_
+
+Works on my machine:
+- [ ] bhyve
+- [ ] Firecracker
+- [ ] Xvisor
+- [ ] QEMU
+- [ ] other: 
+
+Bit Flip:
+- [ ] Denali
+- [ ] CP-67
+- [ ] Muen
+- [ ] HAXM
+- [ ] ACRN
+- [ ] pKVM
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 443 |
+| harvest | done | 10 |
+| filter | done | 63 |
+| compare | done | 0 |
+| escalate | done | 44 |
+| merge | done | 11 |
+| obvious | done | 40 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | failed | 557 |
+| precision | pending |  |
+| report | pending |  |
+
+## hypervisor
+_Name a hypervisor_
+
+Works on my machine:
+- [ ] bhyve
+- [ ] Firecracker
+- [ ] Xvisor
+- [ ] QEMU
+- [ ] other: 
+
+Bit Flip:
+- [ ] Denali
+- [ ] CP-67
+- [ ] Muen
+- [ ] HAXM
+- [ ] ACRN
+- [ ] pKVM
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 443 |
+| harvest | done | 10 |
+| filter | done | 63 |
+| compare | done | 0 |
+| escalate | done | 44 |
+| merge | done | 11 |
+| obvious | done | 40 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | failed | 553 |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+
 ## Pipeline report
 
-Generated 2026-11-28 17:53 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage links failed: design/links/proposed/hypervisor.json is missing or invalid after two tries (see logs/links.log)**
+Generated 2026-11-28 19:43 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/hypervisor.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -103,6 +219,8 @@ Needs a human look:
 | obvious coverage | PASS | 19/19 obvious answers accepted |
 | head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/hypervisor-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | PASS | 41/61 answers have a verified link (67%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
 | answer count | PASS | 61 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 2 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
@@ -159,6 +277,6 @@ Bit Flip:
 | obvious | done | 40 |
 | recall | done | 0 |
 | dupes | done | 0 |
-| links | failed | 9 |
-| precision | pending |  |
-| report | pending |  |
+| links | done | 27 |
+| precision | done | 21 |
+| report | running |  |

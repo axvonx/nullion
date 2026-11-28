@@ -1,0 +1,568 @@
+[
+ {
+  "name": "Ken Thompson",
+  "aliases": [
+   "Thompson",
+   "Kenneth Thompson",
+   "Ken Thomson"
+  ],
+  "sub_kind": "Operating systems and systems",
+  "depth": "common"
+ },
+ {
+  "name": "Dennis Ritchie",
+  "aliases": [
+   "Ritchie",
+   "Dennis M. Ritchie",
+   "Dennis MacAlistair Ritchie"
+  ],
+  "sub_kind": "Operating systems and systems",
+  "depth": "common"
+ },
+ {
+  "name": "Donald Knuth",
+  "aliases": [
+   "Knuth",
+   "Donald E. Knuth",
+   "Don Knuth"
+  ],
+  "sub_kind": "Theory and algorithms",
+  "depth": "common"
+ },
+ {
+  "name": "Edsger Dijkstra",
+  "aliases": [
+   "Dijkstra",
+   "E. W. Dijkstra",
+   "Edsger W. Dijkstra"
+  ],
+  "sub_kind": "Theory and algorithms",
+  "depth": "common"
+ },
+ {
+  "name": "Alan Kay",
+  "aliases": [
+   "Kay",
+   "Alan C. Kay"
+  ],
+  "sub_kind": "Hardware, graphics and interaction",
+  "depth": "common"
+ },
+ {
+  "name": "Tim Berners-Lee",
+  "aliases": [
+   "Berners-Lee",
+   "Tim Berners Lee",
+   "Sir Tim Berners-Lee",
+   "TBL"
+  ],
+  "sub_kind": "Networking and the web",
+  "depth": "common"
+ },
+ {
+  "name": "John McCarthy",
+  "aliases": [
+   "McCarthy",
+   "John McCarthy Lisp"
+  ],
+  "sub_kind": "Programming languages",
+  "depth": "common"
+ },
+ {
+  "name": "Vint Cerf",
+  "aliases": [
+   "Cerf",
+   "Vinton Cerf",
+   "Vinton Gray Cerf"
+  ],
+  "sub_kind": "Networking and the web",
+  "depth": "common"
+ },
+ {
+  "name": "Niklaus Wirth",
+  "aliases": [
+   "Wirth",
+   "Nikolaus Wirth",
+   "Niklaus E. Wirth"
+  ],
+  "sub_kind": "Programming languages",
+  "depth": "common"
+ },
+ {
+  "name": "Tony Hoare",
+  "aliases": [
+   "Hoare",
+   "C. A. R. Hoare",
+   "C.A.R. Hoare",
+   "Sir Tony Hoare",
+   "Tony Hoare Sir"
+  ],
+  "sub_kind": "Formal methods and concurrency",
+  "depth": "common"
+ },
+ {
+  "name": "Marvin Minsky",
+  "aliases": [
+   "Minsky"
+  ],
+  "sub_kind": "AI and cognition",
+  "depth": "common"
+ },
+ {
+  "name": "Edgar Codd",
+  "aliases": [
+   "Codd",
+   "E. F. Codd",
+   "Ted Codd",
+   "Edgar F. Codd"
+  ],
+  "sub_kind": "Databases",
+  "depth": "common"
+ },
+ {
+  "name": "Adi Shamir",
+  "aliases": [
+   "Shamir",
+   "Adi Shamir"
+  ],
+  "sub_kind": "Cryptography and security",
+  "depth": "common"
+ },
+ {
+  "name": "Leonard Adleman",
+  "aliases": [
+   "Adleman",
+   "Len Adleman"
+  ],
+  "sub_kind": "Cryptography and security",
+  "depth": "common"
+ },
+ {
+  "name": "Ron Rivest",
+  "aliases": [
+   "Rivest",
+   "Ronald Rivest",
+   "R. L. Rivest"
+  ],
+  "sub_kind": "Cryptography and security",
+  "depth": "common"
+ },
+ {
+  "name": "Barbara Liskov",
+  "aliases": [
+   "Liskov",
+   "Barbara H. Liskov"
+  ],
+  "sub_kind": "Programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "John Backus",
+  "aliases": [
+   "Backus",
+   "John W. Backus"
+  ],
+  "sub_kind": "Programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Kenneth Iverson",
+  "aliases": [
+   "Iverson",
+   "Ken Iverson",
+   "Kenneth E. Iverson"
+  ],
+  "sub_kind": "Programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Peter Naur",
+  "aliases": [
+   "Naur"
+  ],
+  "sub_kind": "Programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Ole-Johan Dahl",
+  "aliases": [
+   "Dahl",
+   "Ole Johan Dahl",
+   "Ole-Johan Dahl"
+  ],
+  "sub_kind": "Programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Kristen Nygaard",
+  "aliases": [
+   "Nygaard"
+  ],
+  "sub_kind": "Programming languages",
+  "depth": "mid"
+ },
+ {
+  "name": "Fernando Corbató",
+  "aliases": [
+   "Corbato",
+   "Corbató",
+   "Fernando J. Corbató",
+   "Corbato Fernando"
+  ],
+  "sub_kind": "Operating systems and systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Butler Lampson",
+  "aliases": [
+   "Lampson",
+   "Butler W. Lampson"
+  ],
+  "sub_kind": "Operating systems and systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Richard Karp",
+  "aliases": [
+   "Karp",
+   "Richard M. Karp"
+  ],
+  "sub_kind": "Theory and algorithms",
+  "depth": "mid"
+ },
+ {
+  "name": "Stephen Cook",
+  "aliases": [
+   "Cook",
+   "Steve Cook",
+   "Stephen A. Cook"
+  ],
+  "sub_kind": "Theory and algorithms",
+  "depth": "mid"
+ },
+ {
+  "name": "Robert Tarjan",
+  "aliases": [
+   "Tarjan",
+   "Bob Tarjan",
+   "Robert E. Tarjan"
+  ],
+  "sub_kind": "Theory and algorithms",
+  "depth": "mid"
+ },
+ {
+  "name": "Jim Gray",
+  "aliases": [
+   "Gray",
+   "James Gray",
+   "Jim N. Gray"
+  ],
+  "sub_kind": "Databases",
+  "depth": "mid"
+ },
+ {
+  "name": "Michael Stonebraker",
+  "aliases": [
+   "Stonebraker",
+   "Mike Stonebraker"
+  ],
+  "sub_kind": "Databases",
+  "depth": "mid"
+ },
+ {
+  "name": "Charles Bachman",
+  "aliases": [
+   "Bachman",
+   "Charles W. Bachman",
+   "Charlie Bachman"
+  ],
+  "sub_kind": "Databases",
+  "depth": "mid"
+ },
+ {
+  "name": "Bob Kahn",
+  "aliases": [
+   "Kahn",
+   "Robert Kahn",
+   "Robert E. Kahn"
+  ],
+  "sub_kind": "Networking and the web",
+  "depth": "mid"
+ },
+ {
+  "name": "Robin Milner",
+  "aliases": [
+   "Milner",
+   "Arthur John Robin Gorell Milner"
+  ],
+  "sub_kind": "Formal methods and concurrency",
+  "depth": "mid"
+ },
+ {
+  "name": "Leslie Lamport",
+  "aliases": [
+   "Lamport",
+   "Leslie B. Lamport"
+  ],
+  "sub_kind": "Formal methods and concurrency",
+  "depth": "mid"
+ },
+ {
+  "name": "Judea Pearl",
+  "aliases": [
+   "Pearl"
+  ],
+  "sub_kind": "AI and cognition",
+  "depth": "mid"
+ },
+ {
+  "name": "Edward Feigenbaum",
+  "aliases": [
+   "Feigenbaum",
+   "Ed Feigenbaum",
+   "Edward A. Feigenbaum"
+  ],
+  "sub_kind": "AI and cognition",
+  "depth": "mid"
+ },
+ {
+  "name": "Whitfield Diffie",
+  "aliases": [
+   "Diffie",
+   "Whit Diffie"
+  ],
+  "sub_kind": "Cryptography and security",
+  "depth": "mid"
+ },
+ {
+  "name": "Richard Hamming",
+  "aliases": [
+   "Hamming",
+   "Dick Hamming",
+   "Richard W. Hamming"
+  ],
+  "sub_kind": "Hardware, graphics and interaction",
+  "depth": "deep"
+ },
+ {
+  "name": "Ivan Sutherland",
+  "aliases": [
+   "Sutherland",
+   "Ivan E. Sutherland"
+  ],
+  "sub_kind": "Hardware, graphics and interaction",
+  "depth": "deep"
+ },
+ {
+  "name": "Maurice Wilkes",
+  "aliases": [
+   "Wilkes",
+   "Maurice V. Wilkes",
+   "Maurice Vincent Wilkes"
+  ],
+  "sub_kind": "Hardware, graphics and interaction",
+  "depth": "deep"
+ },
+ {
+  "name": "Martin Hellman",
+  "aliases": [
+   "Hellman",
+   "Marty Hellman",
+   "Martin E. Hellman"
+  ],
+  "sub_kind": "Cryptography and security",
+  "depth": "deep"
+ },
+ {
+  "name": "Frances Allen",
+  "aliases": [
+   "Allen",
+   "Fran Allen",
+   "Frances E. Allen"
+  ],
+  "sub_kind": "Programming languages",
+  "depth": "deep"
+ },
+ {
+  "name": "Amir Pnueli",
+  "aliases": [
+   "Pnueli"
+  ],
+  "sub_kind": "Formal methods and concurrency",
+  "depth": "deep"
+ },
+ {
+  "name": "Raj Reddy",
+  "aliases": [
+   "Reddy",
+   "D. Raj Reddy"
+  ],
+  "sub_kind": "AI and cognition",
+  "depth": "deep"
+ },
+ {
+  "name": "Manuel Blum",
+  "aliases": [
+   "Blum",
+   "Manuel Blum Jr"
+  ],
+  "sub_kind": "Theory and algorithms",
+  "depth": "deep"
+ },
+ {
+  "name": "Chuck Thacker",
+  "aliases": [
+   "Thacker",
+   "Charles Thacker",
+   "Charles P. Thacker"
+  ],
+  "sub_kind": "Hardware, graphics and interaction",
+  "depth": "deep"
+ },
+ {
+  "name": "David Patterson",
+  "aliases": [
+   "Patterson",
+   "Dave Patterson"
+  ],
+  "sub_kind": "Hardware, graphics and interaction",
+  "depth": "deep"
+ },
+ {
+  "name": "John Hennessy",
+  "aliases": [
+   "Hennessy",
+   "John L. Hennessy"
+  ],
+  "sub_kind": "Hardware, graphics and interaction",
+  "depth": "deep"
+ },
+ {
+  "name": "Shafi Goldwasser",
+  "aliases": [
+   "Goldwasser"
+  ],
+  "sub_kind": "Cryptography and security",
+  "depth": "deep"
+ },
+ {
+  "name": "Silvio Micali",
+  "aliases": [
+   "Micali"
+  ],
+  "sub_kind": "Cryptography and security",
+  "depth": "deep"
+ },
+ {
+  "name": "Andrew Yao",
+  "aliases": [
+   "Yao",
+   "Andrew Chi-Chih Yao",
+   "Andrew C. Yao"
+  ],
+  "sub_kind": "Theory and algorithms",
+  "depth": "deep"
+ },
+ {
+  "name": "Dana Scott",
+  "aliases": [
+   "Scott",
+   "Dana S. Scott"
+  ],
+  "sub_kind": "Programming languages",
+  "depth": "deep"
+ },
+ {
+  "name": "Robert Floyd",
+  "aliases": [
+   "Floyd",
+   "Bob Floyd",
+   "Robert W. Floyd"
+  ],
+  "sub_kind": "Formal methods and concurrency",
+  "depth": "deep"
+ },
+ {
+  "name": "Juris Hartmanis",
+  "aliases": [
+   "Hartmanis"
+  ],
+  "sub_kind": "Theory and algorithms",
+  "depth": "deep"
+ },
+ {
+  "name": "Richard Stearns",
+  "aliases": [
+   "Stearns",
+   "Richard E. Stearns"
+  ],
+  "sub_kind": "Theory and algorithms",
+  "depth": "deep"
+ },
+ {
+  "name": "Edmund Clarke",
+  "aliases": [
+   "Clarke",
+   "Edmund M. Clarke",
+   "Ed Clarke"
+  ],
+  "sub_kind": "Formal methods and concurrency",
+  "depth": "deep"
+ },
+ {
+  "name": "E. Allen Emerson",
+  "aliases": [
+   "Emerson",
+   "Allen Emerson",
+   "E. A. Emerson"
+  ],
+  "sub_kind": "Formal methods and concurrency",
+  "depth": "deep"
+ },
+ {
+  "name": "Ed Catmull",
+  "aliases": [
+   "Catmull",
+   "Edwin Catmull",
+   "Edwin E. Catmull"
+  ],
+  "sub_kind": "Hardware, graphics and interaction",
+  "depth": "deep"
+ },
+ {
+  "name": "Pat Hanrahan",
+  "aliases": [
+   "Hanrahan",
+   "Patrick Hanrahan"
+  ],
+  "sub_kind": "Hardware, graphics and interaction",
+  "depth": "deep"
+ },
+ {
+  "name": "Michael Rabin",
+  "aliases": [
+   "Rabin",
+   "Michael O. Rabin"
+  ],
+  "sub_kind": "Theory and algorithms",
+  "depth": "deep"
+ },
+ {
+  "name": "Allen Newell",
+  "aliases": [
+   "Newell"
+  ],
+  "sub_kind": "AI and cognition",
+  "depth": "deep"
+ },
+ {
+  "name": "Herbert Simon",
+  "aliases": [
+   "Simon",
+   "Herb Simon",
+   "Herbert A. Simon"
+  ],
+  "sub_kind": "AI and cognition",
+  "depth": "deep"
+ }
+]
