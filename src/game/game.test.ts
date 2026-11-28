@@ -152,10 +152,17 @@ describe('game loop', () => {
       });
     }
 
-    it('the canonical name submits at once, ignoring case and punctuation', () => {
+    it('the canonical name submits at once, ignoring only case', () => {
       const { g, now, r } = atLockRound('confirm');
-      expect(g.submit('Read Write Lock', now).kind).toBe('accepted');
+      expect(g.submit('READ-WRITE LOCK', now).kind).toBe('accepted');
       expect(r.locked!.entry.name).toBe('read-write lock');
+    });
+
+    it('the name spelled another way ("Read Write Lock") is corrected to it and asks, even on auto', () => {
+      const { g, now, r } = atLockRound('auto');
+      const res = g.submit('Read Write Lock', now);
+      expect(res.kind === 'suggestion' && res.entry.name).toBe('read-write lock');
+      expect(r.locked).toBeFalsy();
     });
 
     it('a pending alias at timeout still scores', () => {
