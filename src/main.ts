@@ -214,6 +214,12 @@ async function boot() {
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') flushSave();
   });
+  // All sound stops while the tab is hidden or the window unfocused, and comes back with it (fixed, no setting).
+  const syncBackground = () => sound.setBackground(document.visibilityState === 'hidden' || !document.hasFocus());
+  document.addEventListener('visibilitychange', syncBackground);
+  window.addEventListener('blur', syncBackground);
+  window.addEventListener('focus', syncBackground);
+  syncBackground();
   window.addEventListener('pagehide', flushSave);
   await startDay();
 

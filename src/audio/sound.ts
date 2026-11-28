@@ -242,14 +242,33 @@ export class SoundEngine {
   private duckTimer = 0;
   private lastEventAt = 0;
   private unlocked = false;
+  /** The tab is hidden or the window unfocused: everything is silent (not configurable, owner 2026-11-28). */
+  private backgrounded = false;
   private volume: VolumeLevel = 3;
   mode: SoundMode = 'full';
   enabled = true;
 
+  /**
+   * Silence everything while the page is in the background (tab hidden or window unfocused), so a tab left open
+   * never makes a mystery noise: the AudioContext is suspended, which stops every sound at once (ambience, drones,
+   * reactions), and nothing new plays (ensureCtx returns null) until the page is back. Fixed behaviour, no setting.
+   */
+  setBackground(background: boolean) {
+    if (background === this.backgrounded) return;
+    this.backgrounded = background;
+    const ctx = this.ctx as AudioContext | null;
+    if (!ctx || !('state' in ctx)) return;
+    if (background) {
+      if (ctx.state === 'running') void ctx.suspend();
+    } else if (this.unlocked && this.enabled && ctx.state === 'suspended') {
+      void ctx.resume();
+    }
+  }
+
   /** Lazily create and unlock the AudioContext on a user gesture. */
   unlock() {
     this.unlocked = true;
-    if (!this.enabled) return;
+    if (!this.enabled || this.backgrounded) return;
     const ctx = this.ensureCtx();
     if (ctx && 'state' in ctx && (ctx as AudioContext).state === 'suspended') {
       void (ctx as AudioContext).resume();
@@ -562,7 +581,7 @@ export class SoundEngine {
   }
 
   private ensureCtx(): BaseAudioContext | null {
-    if (!this.enabled) return null;
+    if (!this.enabled || this.backgrounded) return null;
     if (this.ctx) {
       if (this.unlocked && 'state' in this.ctx && (this.ctx as AudioContext).state === 'suspended') {
         void (this.ctx as AudioContext).resume();

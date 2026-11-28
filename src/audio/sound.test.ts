@@ -23,6 +23,11 @@ function makeMockAudioContext() {
     state = 'running';
     destination = {};
     resume() {
+      this.state = 'running';
+      return Promise.resolve();
+    }
+    suspend() {
+      this.state = 'suspended';
       return Promise.resolve();
     }
     createGain() {
@@ -99,6 +104,33 @@ describe('sound engine', () => {
     expect(LAYER_ART.kernel.sound.timbre.wave).toBe('pulse12');
     expect(LAYER_ART['ring-3'].sound.timbre.short).toBe(true);
     expect(LAYER_ART.landauer.sound.timbre.wave).toBe('sine');
+  });
+
+  it('goes fully silent in the background (tab hidden or window unfocused) and comes back with the page', () => {
+    const { MockAudioContext, counts } = makeMockAudioContext();
+    const prevWin = globalThis.window;
+    (globalThis as unknown as { window: { AudioContext: unknown } }).window = { AudioContext: MockAudioContext };
+    try {
+      const engine = new SoundEngine();
+      engine.unlock();
+      engine.playTier('bitflip', 'kernel');
+      const before = counts().oscCount;
+      expect(before).toBeGreaterThan(0);
+      const ctx = (engine as unknown as { ctx: { state: string } }).ctx;
+      engine.setBackground(true);
+      expect(ctx.state).toBe('suspended');
+      engine.unlock(); // a stray gesture or timer while away never wakes it
+      engine.playTier('bitflip', 'kernel');
+      engine.roundOpen('kernel');
+      expect(ctx.state).toBe('suspended');
+      expect(counts().oscCount).toBe(before);
+      engine.setBackground(false);
+      expect(ctx.state).toBe('running');
+      engine.playTier('bitflip', 'kernel');
+      expect(counts().oscCount).toBeGreaterThan(before);
+    } finally {
+      (globalThis as unknown as { window: unknown }).window = prevWin;
+    }
   });
 
   it('safely no-ops when AudioContext is unavailable', () => {
