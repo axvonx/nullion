@@ -46,7 +46,7 @@ status: draft
 
 ## console.suggestion
 where: the feedback line under the entry box
-when: a typo was corrected in place and waits for Enter (the “Ask first” setting)
+when: a typo (the “Ask first” setting), or an alias or other non-canonical form (always), was corrected in place to the answer name and waits for Enter
 max: 80
 vars: {name}
 status: draft

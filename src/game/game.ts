@@ -3,7 +3,7 @@ import { pickForDay, rng } from '../core/day';
 import { enforce } from '../core/enforce';
 import { PROMPTS_PER_DAY, type StackMode } from '../core/layers';
 import { rulesFor, type ModeRules } from '../core/modes';
-import { normalize, type CategoryEntry } from '../core/match';
+import { isNonCanonical, normalize, type CategoryEntry } from '../core/match';
 import type { TierId } from '../core/tiers';
 import { text } from '../text';
 import type { Question } from '../core/answers';
@@ -292,8 +292,9 @@ export class Game {
       return { kind: 'rejected', guess: trimmed };
     }
     if (r.locked?.entry === res.entry || r.extra.includes(res.entry)) return { kind: 'duplicate', entry: res.entry };
-    // Ask first only when the correction is a real judgement call: one typo on a long name needs no confirming.
-    if (res.corrected && !res.sure && this.opts.autocorrect === 'confirm') return { kind: 'suggestion', entry: res.entry, guess: trimmed };
+    // Ask first when the guess is not the answer's canonical name (an alias, phrasing or short form: always, whatever
+    // the preference), or a typo that is a real judgement call (one typo on a long name needs no confirming).
+    if (isNonCanonical(trimmed, res) || (res.corrected && !res.sure && this.opts.autocorrect === 'confirm')) return { kind: 'suggestion', entry: res.entry, guess: trimmed };
     if (!r.locked) {
       const pushed = this.lock(r, res.entry, res.corrected, trimmed);
       if (!this.opts.unlimited) this.toBetween(p.round, now);

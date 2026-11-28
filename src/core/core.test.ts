@@ -4,7 +4,7 @@ import { layerAt } from './modes';
 import { LAYER_ART } from '../layers';
 import { snapColor } from '../render/palettes';
 import { TIERS } from './tiers';
-import { CategoryIndex, normalize } from './match';
+import { CategoryIndex, isNonCanonical, normalize } from './match';
 import { bankTestSet } from '../test-support/bank-set';
 import { pickForDay, puzzleNumber, parseLocalDate, msUntilNextDay, formatCountdown } from './day';
 
@@ -61,6 +61,23 @@ describe('matching', () => {
 
   it('normalizes case, spacing, punctuation and diacritics', () => {
     expect(normalize('  Schrödin-Bug! ')).toBe('schrodinbug');
+  });
+
+  it('isNonCanonical: only the entry name (or a typo of it) is canonical', () => {
+    const accepted = (g: string) => {
+      const r = idx.check(g);
+      if (r.kind !== 'accepted') throw new Error(`${g} rejected`);
+      return r;
+    };
+    expect(isNonCanonical('Spin Lock', accepted('Spin Lock'))).toBe(false);
+    expect(isNonCanonical('spin-lock', accepted('spin-lock'))).toBe(false);
+    const aliased = new CategoryIndex([{ name: 'read-write lock', tier: 'off-by-one', keys: ['readwritelock', 'rwlock'] }]);
+    const rw = aliased.check('rwlock');
+    if (rw.kind !== 'accepted') throw new Error('rwlock rejected');
+    expect(isNonCanonical('rwlock', rw)).toBe(true);
+    const typo = aliased.check('read-write lok');
+    if (typo.kind !== 'accepted') throw new Error('typo rejected');
+    expect(isNonCanonical('read-write lok', typo)).toBe(false);
   });
 
   it('accepts exact and alias keys', () => {

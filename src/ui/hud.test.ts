@@ -340,6 +340,26 @@ describe('typo correction', () => {
     expect(h.game.current()!.locked!.entry.name).toBe(name);
   });
 
+  it('an alias is corrected to the canonical name and waits for Enter, even on AUTO', () => {
+    const h = setup({ autocorrect: 'auto' });
+    h.toAnswering();
+    while (h.game.current()!.question.id !== 'lock') {
+      h.submit(h.answerFor());
+      h.unwind();
+      h.toAnswering();
+    }
+    h.submit('rwlock');
+    const input = h.$<HTMLInputElement>('#guess');
+    expect(h.game.phase.kind).toBe('answering');
+    expect(input.value).toBe('read-write lock');
+    expect(input.classList.contains('corrected')).toBe(true);
+    expect(h.$('[data-el="feedback"]').textContent).toBe("Corrected to 'read-write lock'. Press Enter to submit.");
+    h.$<HTMLFormElement>('form').dispatchEvent(new Event('submit', { cancelable: true }));
+    h.step();
+    expect(h.game.phase.kind).toBe('between');
+    expect(h.game.current()!.locked!.entry.name).toBe('read-write lock');
+  });
+
   it('ask first: editing the correction makes it a new guess', () => {
     const h = setup();
     h.toAnswering();

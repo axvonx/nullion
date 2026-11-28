@@ -50,6 +50,18 @@ function isAdjacentSwap(a: string, b: string): boolean {
 /** A one-typo correction of a name this long is accepted without asking, even when the player asked to confirm. */
 export const SURE_CORRECTION_LEN = 7;
 
+/**
+ * Every answer has one canonical form, its entry's name. True when `guess`, accepted as `res`, is some other form of
+ * it (an alias, another phrasing, a short form, or a typo of an alias): the player is shown the name and confirms it.
+ * A guess that is the name after normalizing, or a typo of the name itself, is not.
+ */
+export function isNonCanonical(guess: string, res: Extract<CheckResult, { kind: 'accepted' }>): boolean {
+  const n = normalize(guess);
+  const name = normalize(res.entry.name);
+  if (n === name) return false;
+  return !(res.corrected && editDistance(n, name) <= Math.max(1, typoBudget(n.length)));
+}
+
 /** "Name a type of lock" → "lock": what kind of thing the prompt asks for. Other phrasings are kept whole. */
 export function promptSubject(prompt: string): string {
   const m = /^name (?:an?|the)\s+(?:(?:type|kind|sort|form) of\s+)?(.+?)[.?!]?$/i.exec(prompt.trim());

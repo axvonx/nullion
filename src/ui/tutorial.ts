@@ -1,6 +1,6 @@
 import { buildAnswerSet, type AnswerSet, type Question } from '../core/answers';
 import { PROMPTS_PER_DAY } from '../core/layers';
-import type { CategoryEntry } from '../core/match';
+import { isNonCanonical, type CategoryEntry } from '../core/match';
 import { ANSWER_MS } from '../core/modes';
 import { TIER_IDS, TIERS, type TierId } from '../core/tiers';
 import { categoryTerms, loadBankCategory } from '../data/bank';
@@ -395,7 +395,7 @@ export class Tutorial {
     }
 
     // Typo correction: respect the player's autocorrect preference.
-    if (res.corrected && !res.sure && prefs.get().autocorrect === 'confirm') {
+    if (isNonCanonical(trimmed, res) || (res.corrected && !res.sure && prefs.get().autocorrect === 'confirm')) {
       this.pendingCorrection = res.entry;
       input.value = res.entry.name;
       input.classList.add('corrected');

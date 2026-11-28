@@ -121,6 +121,52 @@ describe('game loop', () => {
     expect(g.phase).toMatchObject({ kind: 'reading', round: 1 });
   });
 
+  describe('canonical names', () => {
+    // "rwlock" is an alias of the lock answer "read-write lock".
+    function atLockRound(mode: 'confirm' | 'auto') {
+      const g = new Game(set, 1, { timer: true, unlimited: false, autocorrect: mode });
+      const target = g.rounds.findIndex((r) => r.question.id === 'lock');
+      let now = 0;
+      g.start(now);
+      for (let i = 0; i < target; i++) {
+        now += READ_MS;
+        g.tick(now);
+        g.advance(now);
+        g.advance(now);
+      }
+      now += READ_MS;
+      g.tick(now);
+      return { g, now, r: g.rounds[target]! };
+    }
+
+    for (const mode of ['confirm', 'auto'] as const) {
+      it(`an alias is shown as a suggestion, not submitted, then the canonical name submits (${mode})`, () => {
+        const { g, now, r } = atLockRound(mode);
+        const res = g.submit('rwlock', now);
+        expect(res).toMatchObject({ kind: 'suggestion', guess: 'rwlock' });
+        expect(res.kind === 'suggestion' && res.entry.name).toBe('read-write lock');
+        expect(r.locked).toBeUndefined();
+        expect(g.phase.kind).toBe('answering');
+        expect(g.submit('read-write lock', now)).toMatchObject({ kind: 'accepted', corrected: false });
+        expect(r.locked!.entry.name).toBe('read-write lock');
+      });
+    }
+
+    it('the canonical name submits at once, ignoring case and punctuation', () => {
+      const { g, now, r } = atLockRound('confirm');
+      expect(g.submit('Read Write Lock', now).kind).toBe('accepted');
+      expect(r.locked!.entry.name).toBe('read-write lock');
+    });
+
+    it('a pending alias at timeout still scores', () => {
+      const { g, now, r } = atLockRound('confirm');
+      g.draft = () => 'rwlock';
+      g.tick(now + ANSWER_MS);
+      expect(r.timedOut).toBe(false);
+      expect(r.locked!.entry.name).toBe('read-write lock');
+    });
+  });
+
   describe('autocorrect', () => {
     // "Fissile lock" is the lock Bit Flip; a one-letter typo is within the typo budget.
     const lockRound = (g: Game) => g.rounds.findIndex((r) => r.question.id === 'lock');
