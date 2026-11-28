@@ -63,30 +63,24 @@ describe('matching', () => {
     expect(normalize('  Schrödin-Bug! ')).toBe('schrodinbug');
   });
 
-  it('isNonCanonical: only the entry name as written (case and spacing aside), or a typo of it, is canonical', () => {
-    const accepted = (g: string) => {
-      const r = idx.check(g);
+  it('isNonCanonical: only the entry name exactly as written (trailing spaces aside) is canonical', () => {
+    const accepted = (i: CategoryIndex, g: string) => {
+      const r = i.check(g);
       if (r.kind !== 'accepted') throw new Error(`${g} rejected`);
       return r;
     };
-    expect(isNonCanonical('SpinLock', accepted('SpinLock'))).toBe(false);
-    expect(isNonCanonical('  spinlock ', accepted('  spinlock '))).toBe(false);
-    // Same normalized key, different spelling: converted with a message, never submitted silently.
-    expect(isNonCanonical('Spin Lock', accepted('Spin Lock'))).toBe(true);
-    expect(isNonCanonical('spin-lock', accepted('spin-lock'))).toBe(true);
-    const reno = new CategoryIndex([{ name: 'NewReno', tier: 'npe', keys: ['newreno'] }]);
-    const nr = reno.check('new reno');
-    if (nr.kind !== 'accepted') throw new Error('new reno rejected');
-    expect(isNonCanonical('new reno', nr)).toBe(true);
-    expect(isNonCanonical('newreno', nr)).toBe(false);
-    const aliased = new CategoryIndex([{ name: 'read-write lock', tier: 'off-by-one', keys: ['readwritelock', 'rwlock'] }]);
-    const rw = aliased.check('rwlock');
-    if (rw.kind !== 'accepted') throw new Error('rwlock rejected');
-    expect(isNonCanonical('rwlock', rw)).toBe(true);
-    const typo = aliased.check('read-write lok');
-    if (typo.kind !== 'accepted') throw new Error('typo rejected');
-    expect(isNonCanonical('read-write lok', typo)).toBe(false);
+    expect(isNonCanonical('spinlock', accepted(idx, 'spinlock'))).toBe(false);
+    expect(isNonCanonical('spinlock  ', accepted(idx, 'spinlock  '))).toBe(false);
+    for (const g of ['SpinLock', ' spinlock', 'Spin Lock', 'spin-lock', 'spinlok']) {
+      expect(isNonCanonical(g, accepted(idx, g)), g).toBe(true);
+    }
+    const reno = new CategoryIndex([{ name: 'NewReno', tier: 'npe', keys: ['newreno', 'reno'] }]);
+    expect(isNonCanonical('new reno', accepted(reno, 'new reno'))).toBe(true);
+    expect(isNonCanonical('newreno', accepted(reno, 'newreno'))).toBe(true);
+    expect(isNonCanonical('reno', accepted(reno, 'reno'))).toBe(true);
+    expect(isNonCanonical('NewReno', accepted(reno, 'NewReno'))).toBe(false);
   });
+
 
   it('accepts exact and alias keys', () => {
     const r = idx.check('Spin Lock');

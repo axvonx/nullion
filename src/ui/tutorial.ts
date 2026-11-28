@@ -5,7 +5,6 @@ import { ANSWER_MS } from '../core/modes';
 import { TIER_IDS, TIERS, type TierId } from '../core/tiers';
 import { categoryTerms, loadBankCategory } from '../data/bank';
 import { reducedMotion } from '../looks';
-import { prefs } from '../prefs';
 import { sound } from '../audio/sound';
 import type { Scene } from '../render/scene';
 import { text } from '../text';
@@ -394,8 +393,8 @@ export class Tutorial {
       return true;
     }
 
-    // Typo correction: respect the player's autocorrect preference.
-    if (isNonCanonical(trimmed, res) || (res.corrected && !res.sure && prefs.get().autocorrect === 'confirm')) {
+    // Anything but the canonical name exactly as written is shown corrected and waits for Enter (as in the game).
+    if (isNonCanonical(guess, res)) {
       this.pendingCorrection = res.entry;
       input.value = res.entry.name;
       input.classList.add('corrected');

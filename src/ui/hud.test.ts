@@ -375,13 +375,16 @@ describe('typo correction', () => {
     expect(h.game.current()!.rejected).toContain('definitely not an answer');
   });
 
-  it('auto: accepts the correction straight away with a "read as" note', () => {
+  it('auto: a typo is still shown corrected and waits for Enter (anything but the canonical name asks)', () => {
     const h = setup({ autocorrect: 'auto' });
     h.toAnswering();
     const { typo, name } = typoFor(h);
     h.submit(typo);
+    expect(h.game.phase.kind).toBe('answering');
+    const input = h.$<HTMLInputElement>('#guess');
+    expect(input.value).toBe(name);
+    h.submit(input.value);
     expect(h.game.phase.kind).toBe('between');
-    expect(h.$('[data-el="feedback"]').textContent).toBe(`read as '${name}'`);
   });
 
   it('the Settings modal opens from the top-right gear key, updates switches and 4-bar volume, and closes on Escape or backdrop click', () => {

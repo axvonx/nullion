@@ -152,9 +152,11 @@ describe('game loop', () => {
       });
     }
 
-    it('the canonical name submits at once, ignoring only case', () => {
+    it('only the canonical name exactly as written submits at once (trailing spaces aside)', () => {
       const { g, now, r } = atLockRound('confirm');
-      expect(g.submit('READ-WRITE LOCK', now).kind).toBe('accepted');
+      expect(g.submit('READ-WRITE LOCK', now).kind).toBe('suggestion');
+      expect(g.submit(' read-write lock', now).kind).toBe('suggestion');
+      expect(g.submit('read-write lock  ', now).kind).toBe('accepted');
       expect(r.locked!.entry.name).toBe('read-write lock');
     });
 
@@ -209,23 +211,17 @@ describe('game loop', () => {
       expect(g.submit('fissile lock', now)).toMatchObject({ kind: 'accepted', corrected: false });
     });
 
-    it('confirm mode takes one typo on a long name without asking (a sure correction)', () => {
-      const { g, now } = atLockRound('confirm');
-      expect(g.submit('fisile lock', now)).toMatchObject({ kind: 'accepted', corrected: true });
-      expect(g.phase.kind).toBe('between');
-    });
-
-    it('auto mode accepts the corrected answer straight away', () => {
-      const { g, now } = atLockRound('auto');
-      expect(g.submit('fisile lock', now)).toMatchObject({ kind: 'accepted', corrected: true });
-      expect(g.phase.kind).toBe('between');
-    });
-
-    it('a preference change applies mid-game', () => {
-      const { g, now } = atLockRound('confirm');
-      g.opts.autocorrect = 'auto';
-      expect(g.submit('fisile lock', now)).toMatchObject({ kind: 'accepted', corrected: true });
-    });
+    // Owner, 2026-11-28: anything but the canonical name asks, a one-typo fix on a long name included, in either mode.
+    for (const mode of ['confirm', 'auto'] as const) {
+      it(`${mode}: even one typo on a long name is shown corrected and waits for Enter`, () => {
+        const { g, now } = atLockRound(mode);
+        const res = g.submit('fisile lock', now);
+        expect(res.kind === 'suggestion' && res.entry.name).toBe('fissile lock');
+        expect(g.phase.kind).toBe('answering');
+        expect(g.submit('fissile lock', now)).toMatchObject({ kind: 'accepted' });
+        expect(g.phase.kind).toBe('between');
+      });
+    }
   });
 
   describe('endless mode (hearts)', () => {

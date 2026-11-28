@@ -56,13 +56,10 @@ export const SURE_CORRECTION_LEN = 7;
  * A guess that is the name after normalizing, or a typo of the name itself, is not.
  */
 export function isNonCanonical(guess: string, res: Extract<CheckResult, { kind: 'accepted' }>): boolean {
-  // Canonical means the entry's name as written, ignoring only case and runs of whitespace: "new reno" is not
-  // "NewReno" and "Spin Lock" is not "spinlock" (the matcher's normalize() drops spaces and punctuation, so it
-  // cannot decide this). A typo of the name is left to the typo-correction rules.
-  const loose = (s: string) => s.normalize('NFC').trim().replace(/\s+/g, ' ').toLowerCase();
-  if (loose(guess) === loose(res.entry.name)) return false;
-  const n = normalize(guess);
-  return !(res.corrected && editDistance(n, normalize(res.entry.name)) <= Math.max(1, typoBudget(n.length)));
+  // Canonical means the entry's name exactly as written: same case, no leading spaces (trailing ones are fine).
+  // Anything else the matcher accepts (an alias, another spelling, a typo) is shown corrected and waits for Enter.
+  void res.corrected;
+  return guess.replace(/\s+$/, '') !== res.entry.name;
 }
 
 /** "Name a type of lock" → "lock": what kind of thing the prompt asks for. Other phrasings are kept whole. */
