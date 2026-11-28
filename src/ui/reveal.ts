@@ -8,7 +8,7 @@ import { sound } from '../audio/sound';
 import { reducedMotion } from '../looks';
 import { text, variants } from '../text';
 import type { Scene } from '../render/scene';
-import { $, framesLabel, renderGlitchLine, replay, setSqText, setText } from './dom';
+import { $, framesLabel, renderGlitchLine, replay, setText, sqSep } from './dom';
 import { LayerStack, createLayerBadge } from './layer-stack';
 import { revealLayout } from './reveal-layout';
 import { toCss } from './ui-scale';
@@ -100,6 +100,8 @@ export class Reveal {
   private committedLayerIdx = 0;
   /** Newly reached layer badges waiting in the reveal to fly into the RHS stack when "Unwind further" is pressed. */
   private pendingReached: { badge: HTMLElement; layer: Layer }[] = [];
+  /** Optional simulated target depth for tutorial demos so "Reached" badges appear and fly into the RHS stack. */
+  private demoReachedDepth: number | undefined;
 
   constructor(
     private readonly root: HTMLElement,
@@ -151,7 +153,11 @@ export class Reveal {
     const line = note ?? quips[this.quipTurn++ % quips.length]!;
     setText(this.name, t.name);
     this.name.dataset.text = t.name;
-    setSqText(this.answer, `${name} ▪ +${framesLabel(frames)}`);
+    const framesEl = document.createElement('span');
+    framesEl.className = 'rv-frames';
+    framesEl.dataset.el = 'rvFrames';
+    framesEl.textContent = `+${framesLabel(frames)}`;
+    this.answer.replaceChildren(name, sqSep(), framesEl);
     this.cancelGlitch?.();
     this.cancelGlitch = renderGlitchLine(this.line, line, { force: glitchForce, reduced: reducedMotion() });
     this.openFor(tier);
@@ -173,7 +179,15 @@ export class Reveal {
    * The rail's demo: show a reveal, then press "Unwind further" for the demo after `autoMs`; `then` runs on that press.
    * Pass `autoMs = 0` to keep the reveal open until the user or caller advances it.
    */
-  demo(tier: TierId, name: string, frames: number, autoMs: number, then?: () => void, opts?: { note?: string; glitchForce?: boolean }) {
+  demo(
+    tier: TierId,
+    name: string,
+    frames: number,
+    autoMs: number,
+    then?: () => void,
+    opts?: { note?: string; glitchForce?: boolean; reachedDepth?: number },
+  ) {
+    this.demoReachedDepth = opts?.reachedDepth;
     this.onUnwind = () => {
       this.onUnwind = undefined;
       then?.();
@@ -182,10 +196,22 @@ export class Reveal {
     if (autoMs > 0) this.fadeTimer = window.setTimeout(() => this.unwind(this.host.clock()), autoMs);
   }
 
+  /** Override the console's primary reveal button text (e.g. "Next ▾" during the interactive tutorial). */
+  setNextLabel(label: string) {
+    setText(this.nextBtn, label);
+  }
+
+  /** Close any open reveal immediately without advancing the game (used by the interactive tutorial). */
+  close(unstickZLayers = true) {
+    this.onUnwind = undefined;
+    this.hide(unstickZLayers);
+  }
+
   /** A new game: close any reveal, forget the shown round and any demo, and start the reached layers at its depth. */
   reset(g: Game) {
     this.shown = -1;
     this.onUnwind = undefined;
+    this.setNextLabel('Unwind further ▾');
     this.hide();
     this.clearReached();
     this.committedLayerIdx = layerIndexAt(g.depth, g.mode);
@@ -261,16 +287,22 @@ export class Reveal {
   /** Show any newly crossed layer badge(s) stacked vertically under the reveal; they fly into the RHS stack when "Unwind further" is pressed. */
   private showReachedLayers(kind: TierId | 'timeout') {
     this.clearReached();
-    const g = this.host.game();
-    if (kind === 'timeout' || !g || this.host.isDemo() || this.host.isScrollMode()) return;
-    const mode = g.mode;
-    const targetIdx = layerIndexAt(g.depth, mode);
-    if (targetIdx <= this.committedLayerIdx) return;
-
-    const stack = layersFor(mode);
-    const crossed = stack.slice(this.committedLayerIdx + 1, targetIdx + 1);
-    this.committedLayerIdx = targetIdx;
-    for (const l of crossed) manualStore.noteReached(l.id); // unseals their Field Manual chapters
+    if (kind === 'timeout') return;
+    let crossed: Layer[];
+    if (this.demoReachedDepth !== undefined) {
+      const targetIdx = layerIndexAt(this.demoReachedDepth, 'daily');
+      if (targetIdx <= 0) return;
+      crossed = layersFor('daily').slice(1, targetIdx + 1);
+    } else {
+      const g = this.host.game();
+      if (!g || this.host.isDemo() || this.host.isScrollMode()) return;
+      const mode = g.mode;
+      const targetIdx = layerIndexAt(g.depth, mode);
+      if (targetIdx <= this.committedLayerIdx) return;
+      crossed = layersFor(mode).slice(this.committedLayerIdx + 1, targetIdx + 1);
+      this.committedLayerIdx = targetIdx;
+      for (const l of crossed) manualStore.noteReached(l.id); // unseals their Field Manual chapters
+    }
 
     this.reachedList.replaceChildren();
     this.pendingReached = crossed.map((layer) => {
@@ -286,11 +318,16 @@ export class Reveal {
   private launchReachedFlight(direct: boolean) {
     const items = this.pendingReached;
     this.pendingReached = [];
+    const demoDepth = this.demoReachedDepth;
+    this.demoReachedDepth = undefined;
+    if (!items.length) return;
+    const isTutorialFlight = demoDepth !== undefined;
     const g = this.host.game();
-    if (!items.length || !g || this.host.isDemo() || this.host.isScrollMode()) return;
-    const mode = g.mode;
-    if (direct) {
-      this.host.layerStack.flushTo(g.depth, mode);
+    if (!isTutorialFlight && (!g || this.host.isDemo() || this.host.isScrollMode())) return;
+    const mode = isTutorialFlight ? 'daily' : g!.mode;
+    const targetDepth = isTutorialFlight ? demoDepth : g!.depth;
+    if (direct && !isTutorialFlight) {
+      this.host.layerStack.flushTo(targetDepth, mode);
       return;
     }
     const reduced = reducedMotion();
@@ -350,6 +387,7 @@ export class Reveal {
   private hide(unstickZLayers = true) {
     if (!this.open) return;
     this.open = false;
+    this.demoReachedDepth = undefined;
     clearTimeout(this.fadeTimer);
     this.cancelGlitch?.();
     this.cancelGlitch = undefined;

@@ -306,6 +306,8 @@ export interface StackSyncOptions {
   animate: boolean;
   /** Honors reduced motion (no fly-in, no sparks, no recoil). */
   reduced: boolean;
+  /** Animate even when more than 4 layers are added in a single jump (used by the interactive tutorial). */
+  forceAnimate?: boolean;
 }
 
 export class LayerStack {
@@ -407,7 +409,7 @@ export class LayerStack {
     }
 
     // If a single jump added many layers (e.g. ?depth=42 deep link), don't spam crunch timers.
-    if (doAnim && addedCount > 4) {
+    if (doAnim && addedCount > 4 && !opts.forceAnimate) {
       this.clearTimers();
       for (const child of this.list.children) {
         child.classList.remove('ls-enter');

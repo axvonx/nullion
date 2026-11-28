@@ -61,9 +61,10 @@ class FakeScene {
   markCss() {
     return { top: 250, bottom: 320 };
   }
-  diveTo(to: number, tier: string, frames: number) {
+  diveTo(to: number, tier: string, frames: number, _react?: boolean, onLand?: () => void) {
     this.dives.push({ to, tier, frames });
     this.displayDepth = to;
+    onLand?.();
   }
   react() {}
   setTarget(d: number) {
@@ -505,7 +506,7 @@ describe('end card', () => {
   it('the title rules quote the game constants', () => {
     const h = setup();
     const text = h.mount.querySelector('[data-el="titleRules"]')!.textContent!;
-    expect(text).toContain(`${PROMPTS_PER_DAY} prompts a day, with ${ANSWER_MS / 1000} seconds each`);
+    expect(text).toContain(`${PROMPTS_PER_DAY} prompts a day, ${ANSWER_MS / 1000} seconds each`);
     expect(text).toContain('midnight');
   });
 
@@ -720,7 +721,7 @@ describe('console layout', () => {
 });
 
 describe('title screen', () => {
-  it('shows while the game is ready and dives into round 1 on "Unwind the stack"', () => {
+  it('shows while the game is ready and dives into round 1 on "Unwind the stack"', async () => {
     document.body.innerHTML = '<div id="app"></div>';
     const mount = document.getElementById('app')!;
     const hud = new Hud(mount);
@@ -739,19 +740,143 @@ describe('title screen', () => {
     expect(startBtn.textContent).toContain('Unwind the stack');
     expect(mount.querySelector('.title-logo')).not.toBeNull();
 
-    // Toggling the tier guide opens and closes it.
+    // Clicking "How to play" on the title screen launches the interactive tutorial; Escape exits back to the title.
     const howBtn = mount.querySelector<HTMLButtonElement>('[data-el="titleHowBtn"]')!;
-    const how = mount.querySelector<HTMLElement>('[data-el="titleHow"]')!;
-    expect(how.hidden).toBe(true);
     howBtn.click();
-    expect(how.hidden).toBe(false);
-    expect(mount.querySelectorAll('.title-tiers li')).toHaveLength(7);
+    await vi.waitFor(() => expect(mount.querySelector<HTMLElement>('[data-el="tutIntro"]')!.hidden).toBe(false));
+    expect(mount.classList.contains('in-tutorial')).toBe(true);
+    expect(mount.querySelector('[data-el="tutIntro"]')!.textContent).toContain('There are 7 prompts a day, 25 seconds each');
+    document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+    expect(mount.classList.contains('in-tutorial')).toBe(false);
+    expect(mount.classList.contains('on-title')).toBe(true);
 
     // Clicking "Unwind the stack" triggers the intro dive and starts round 1.
     startBtn.click();
     expect(game.phase.kind).toBe('reading');
     expect(scene.introDives).toBe(1);
     expect(mount.classList.contains('on-title')).toBe(false);
+  });
+
+  it('runs the full interactive How-to-Play tutorial without mutating live game state', async () => {
+    document.body.innerHTML = '<div id="app"></div>';
+    const mount = document.getElementById('app')!;
+    const hud = new Hud(mount);
+    const scene = new FakeScene();
+    let now = 0;
+    hud.bind(scene as unknown as Scene, () => now);
+    const game = new Game(SET, 1, { timer: true, unlimited: false, autocorrect: 'confirm' });
+    hud.setGame(game, '2026-11-26');
+    hud.update(now, 0);
+
+    await hud.startTutorial(true);
+    expect(mount.querySelector<HTMLElement>('[data-el="tutIntro"]')!.hidden).toBe(false);
+
+    // Step 1: Question with real programming-language bank + highlighted console + floating terminal callout.
+    mount.querySelector<HTMLButtonElement>('[data-el="tutStart"]')!.click();
+    expect(mount.querySelector('[data-el="plain"]')!.textContent).toBe('Name a programming language');
+    expect(mount.querySelector('[data-el="console"]')!.classList.contains('tut-spot')).toBe(true);
+    expect(mount.querySelector<HTMLElement>('[data-el="tutCallout"]')!.hidden).toBe(false);
+    expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain("whatever's accepted first");
+
+    // Submit a real language (Python -> +1 frame, visually pushed deeper than 1); RHS stack holds at Application until Depth step.
+    const input = mount.querySelector<HTMLInputElement>('#guess')!;
+    input.value = 'Python';
+    mount.querySelector<HTMLFormElement>('[data-el="form"]')!.dispatchEvent(new Event('submit', { cancelable: true }));
+    hud.update(now, scene.displayDepth);
+    expect(scene.dives.at(-1)!.frames).toBe(1);
+    expect(scene.dives.at(-1)!.to).toBeGreaterThan(1);
+    expect(mount.querySelector<HTMLElement>('[data-el="reveal"]')!.hidden).toBe(false);
+    expect(mount.querySelector('[data-el="rvName"]')!.classList.contains('tut-spot')).toBe(true);
+    expect(mount.querySelector('[data-el="rvFrames"]')!.classList.contains('tut-spot')).toBe(true);
+    expect(mount.querySelectorAll('.layer-stack .ls-block')).toHaveLength(1);
+    expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain('unwind more stack frames');
+
+    // Step 3: Illuminated 7-tier bug ladder (BEFORE depth; RHS stack still holds at Application).
+    mount.querySelector<HTMLButtonElement>('[data-el="rvNext"]')!.click();
+    expect(mount.querySelector<HTMLElement>('[data-el="tutDim"]')!.hidden).toBe(false);
+    expect(mount.querySelector<HTMLElement>('[data-el="tutTiersCard"]')!.hidden).toBe(false);
+    expect(mount.querySelectorAll('.tut-tiers-list li')).toHaveLength(7);
+    expect(mount.querySelectorAll('.tut-tiers-list li.is-own')).toHaveLength(1);
+    expect(mount.querySelectorAll('.layer-stack .ls-block')).toHaveLength(1);
+
+    // Step 4: Depth + RHS layer stack spotlight (hitting NEXT on bugs flies the new pieces into the RHS stack).
+    mount.querySelector<HTMLButtonElement>('[data-el="tutNext"]')!.click();
+    expect(mount.querySelector<HTMLElement>('[data-el="tutTiersCard"]')!.hidden).toBe(true);
+    expect(mount.querySelector('[data-el="depth"]')!.classList.contains('tut-spot')).toBe(true);
+    expect(mount.querySelector('.layer-stack')!.classList.contains('tut-spot')).toBe(true);
+    expect(mount.querySelectorAll('.layer-stack .ls-block').length).toBeGreaterThan(1);
+    expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain('deeper in the machine');
+
+    // Step 5: Compact tutorial end-card (1 backtrace row, is-tutorial hides Share/stats/links).
+    mount.querySelector<HTMLButtonElement>('[data-el="tutNext"]')!.click();
+    const result = mount.querySelector<HTMLElement>('[data-el="result"]')!;
+    expect(result.hidden).toBe(false);
+    expect(result.classList.contains('is-tutorial')).toBe(true);
+    expect(mount.querySelectorAll('.bt-row')).toHaveLength(1);
+    expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain('Everyone gets the same stack');
+
+    // Step 6: Midnight line.
+    mount.querySelector<HTMLButtonElement>('[data-el="tutNext"]')!.click();
+    expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain('Unwind the next one at midnight.');
+
+    // Step 7: Final "Ready to play?" stage with "Unwind today’s stack" CTA and "Return to menu" below it.
+    mount.querySelector<HTMLButtonElement>('[data-el="tutNext"]')!.click();
+    expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain('Ready to play?');
+    expect(mount.querySelector('[data-el="tutNext"]')!.textContent).toContain('Unwind today’s stack');
+    expect(mount.querySelector('[data-el="tutSkip"]')!.textContent).toBe('Return to menu');
+    expect(game.phase.kind).toBe('ready');
+    mount.querySelector<HTMLButtonElement>('[data-el="tutNext"]')!.click();
+    expect(mount.classList.contains('in-tutorial')).toBe(false);
+    expect(game.phase.kind).toBe('reading');
+  });
+
+  it('tutorial timeout shows standalone vignette + Okay step in the same bottom slot, then types APL and dives', async () => {
+    vi.useFakeTimers();
+    try {
+      document.body.innerHTML = '<div id="app"></div>';
+      const mount = document.getElementById('app')!;
+      const hud = new Hud(mount);
+      const scene = new FakeScene();
+      let now = 0;
+      hud.bind(scene as unknown as Scene, () => now);
+      const game = new Game(SET, 1, { timer: true, unlimited: false, autocorrect: 'confirm' });
+      hud.setGame(game, '2026-11-26');
+      hud.update(now, 0);
+
+      await hud.startTutorial(true);
+      mount.querySelector<HTMLButtonElement>('[data-el="tutStart"]')!.click();
+
+      // Let the 25s timer expire.
+      now += ANSWER_MS + 10;
+      hud.update(now, 0);
+      expect(mount.querySelector<HTMLElement>('[data-el="tutCallout"]')!.hidden).toBe(false);
+      expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain('You timed out. This time I’ll save you, next time I won’t.');
+      expect(mount.querySelector('[data-el="tutCallout"]')!.classList.contains('tut-spot')).toBe(true);
+      expect(mount.querySelector<HTMLElement>('[data-el="tutDim"]')!.hidden).toBe(false);
+      expect(mount.querySelector('[data-el="tutNext"]')!.textContent).toBe('Okay');
+      expect(scene.vignette.at(-1)).not.toBe(true);
+
+      // Acknowledge with "Okay" -> types APL and dives into the reveal without repeating the timeout text.
+      mount.querySelector<HTMLButtonElement>('[data-el="tutNext"]')!.click();
+      expect(mount.querySelector<HTMLElement>('[data-el="tutCallout"]')!.hidden).toBe(true);
+      vi.advanceTimersByTime(1500);
+      expect(scene.dives.length).toBe(1);
+      expect(mount.querySelector<HTMLElement>('[data-el="reveal"]')!.hidden).toBe(false);
+      expect(mount.querySelector('[data-el="rvAnswer"]')!.textContent).toContain('APL');
+      expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).not.toContain('You timed out');
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it('mid-game ? opens the static modal with the mid-game note without pausing', () => {
+    const h = setup();
+    h.toAnswering();
+    h.$<HTMLButtonElement>('[data-el="helpBtn"]').click();
+    expect(h.$<HTMLElement>('[data-el="titleHow"]').hidden).toBe(false);
+    expect(h.$('[data-el="titleHowNote"]').textContent).toContain('Finish unwinding your current stack');
+    expect(h.mount.classList.contains('in-tutorial')).toBe(false);
+    expect(h.game.phase.kind).toBe('answering');
   });
 
   it('hides in scroll mode', () => {

@@ -284,20 +284,30 @@ export class EndCard {
     this.els.eodStack?.classList.remove('is-flying');
     this.unstow();
     this.shownNow = false;
+    this.els.result!.classList.remove('is-tutorial');
     this.els.result!.hidden = true;
-    this.els.result!.closest('.console')?.classList.remove('has-result');
+    this.els.result!.closest('.console')?.classList.remove('has-result', 'has-tutorial-result');
   }
 
   /** End of day: the result card, straight away (no replay): the day's backtrace, most recent frame first. */
-  show(rows: RecordRow[], depth: number, puzzle: number) {
+  show(
+    rows: RecordRow[],
+    depth: number,
+    puzzle: number,
+    opts?: { tutorial?: boolean; stackDepth?: number; answerSet?: import('../core/answers').AnswerSet },
+  ) {
+    const tutorial = Boolean(opts?.tutorial);
     this.shownNow = true;
     this.unstow();
-    this.build(rows, depth, puzzle);
-    this.buildEndless();
+    this.els.result!.classList.toggle('is-tutorial', tutorial);
+    this.build(rows, depth, puzzle, opts);
+    if (!tutorial) this.buildEndless();
     this.els.result!.hidden = false;
-    this.els.result!.closest('.console')?.classList.add('has-result');
+    const consoleEl = this.els.result!.closest('.console');
+    consoleEl?.classList.add('has-result');
+    consoleEl?.classList.toggle('has-tutorial-result', tutorial);
     replay(this.els.result!, 'settle-in');
-    this.els.copy!.focus({ preventScroll: true });
+    if (!tutorial) this.els.copy!.focus({ preventScroll: true });
   }
 
   /**
@@ -334,8 +344,14 @@ export class EndCard {
    * shift) to the tier, the answer and a larger icon. Every row's accessible name says all of it. Each row keeps
    * a trailing slot with a dropdown arrow: the prompt's answer sheet from the loaded set (see answer-sheet.ts).
    */
-  private build(rows: RecordRow[], depth: number, puzzle: number) {
+  private build(
+    rows: RecordRow[],
+    depth: number,
+    puzzle: number,
+    opts?: { tutorial?: boolean; stackDepth?: number; answerSet?: import('../core/answers').AnswerSet },
+  ) {
     const ol = this.els.record!;
+    const answerSet = opts?.answerSet ?? this.host.game()?.set;
     ol.replaceChildren();
     let d = 0;
     const frames = rows.map((r) => {
@@ -350,7 +366,7 @@ export class EndCard {
       row.type = 'button';
       row.className = 'bt-row';
       row.setAttribute('aria-expanded', 'false');
-      const prompt = r.prompt ?? this.host.game()?.set.questions.find((q) => q.id === r.question)?.prompt;
+      const prompt = r.prompt ?? answerSet?.questions.find((q) => q.id === r.question)?.prompt;
       const num = document.createElement('span');
       num.className = 'bt-n';
       num.textContent = `#${i}`;
@@ -401,21 +417,22 @@ export class EndCard {
       head.append(row);
       const ref = prompt && r.question ? this.questionLink(i, prompt, r.question) : undefined;
       if (ref) head.append(ref);
-      const sheetBtn = this.answerSheetFor(li, i, r, puzzle);
+      const sheetBtn = this.answerSheetFor(li, i, r, puzzle, answerSet);
       if (sheetBtn) head.append(sheetBtn.toggle);
       li.append(head);
       if (sheetBtn) li.append(sheetBtn.panel);
       ol.append(li);
     });
     // The share text is emoji glyphs only (oldest first), so it pastes cleanly anywhere. Frame scores stay out of it.
-    const mode = this.host.game()?.mode ?? 'daily';
-    const layerName = layerAt(depth, mode).name;
+    const mode = opts?.tutorial ? 'daily' : this.host.game()?.mode ?? 'daily';
+    const stackDepth = opts?.stackDepth ?? depth;
+    const layerName = layerAt(stackDepth, mode).name;
     const rules = rulesFor(mode);
     const glyphs = glyphLine(rows.map((r) => r.tier ?? null), rules.shareGlyphs);
     this.els.backtraceHeading!.textContent = rules.backtraceHeading();
     this.els.record!.setAttribute('aria-label', `${rules.backtraceHeading()}, most recent first`);
     const headline = rules.headline(framesLabel(depth), layerName);
-    this.setPuzzleNo(rules.puzzleChip(puzzle));
+    this.setPuzzleNo(opts?.tutorial ? 'DEMO' : rules.puzzleChip(puzzle));
     setLineWithStackFrames(this.els.headline!, rules.cardLine(framesLabel(depth)));
     this.shareText = buildShareText({
       mode,
@@ -424,8 +441,13 @@ export class EndCard {
       glyphs,
       url: siteUrl(location),
     });
-    this.buildReached(depth, mode);
-    this.buildStats();
+    this.buildReached(stackDepth, mode);
+    if (opts?.tutorial) {
+      this.els.stats!.hidden = true;
+      this.els.stats!.replaceChildren();
+    } else {
+      this.buildStats();
+    }
     // Prefilled GitHub Issue links for missed answers and question ideas.
     const rejected = this.host.game() ? this.host.game()!.rounds.flatMap((r) => r.rejected) : [];
     const missLink = document.createElement('a');
@@ -540,8 +562,14 @@ export class EndCard {
    * The row's dropdown: an arrow button over the row's last slot that opens the prompt's other answers in place.
    * The sheet is built on first open. Needs the loaded answer set (the day is over, so showing it spoils nothing).
    */
-  private answerSheetFor(li: HTMLElement, i: number, r: RecordRow, puzzle: number): { toggle: HTMLButtonElement; panel: HTMLElement } | undefined {
-    const set = this.host.game()?.set;
+  private answerSheetFor(
+    li: HTMLElement,
+    i: number,
+    r: RecordRow,
+    puzzle: number,
+    overrideSet?: import('../core/answers').AnswerSet,
+  ): { toggle: HTMLButtonElement; panel: HTMLElement } | undefined {
+    const set = overrideSet ?? this.host.game()?.set;
     if (!set || !r.question) return undefined;
     const qid = r.question;
     const toggle = document.createElement('button');

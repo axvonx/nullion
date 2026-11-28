@@ -109,6 +109,11 @@ export function mountDebugMenu(h: DebugHooks) {
     actions.append(
       button('Restart day', () => h.restart()),
       button('Next round', () => h.game().advance(Date.now())),
+      button('How to play tutorial', () => {
+        panel.hidden = true;
+        btn.setAttribute('aria-expanded', 'false');
+        void h.hud.startTutorial(h.game().phase.kind === 'ready');
+      }),
     );
     play.append(actions);
 

@@ -1426,7 +1426,7 @@ html.kb-open .still .console.low { animation: none; }
 
 .title-how-btn { min-width: 156px; }
 
-/* How-to-Play content inside the unified Windowed Modal (.ui-modal-body) */
+/* How-to-Play content inside the unified Windowed Modal (.ui-modal-body) — used mid-game without pausing */
 .title-how-title {
   font-family: var(--display);
   font-size: 11px;
@@ -1434,10 +1434,32 @@ html.kb-open .still .console.low { animation: none; }
   text-transform: uppercase;
   color: var(--signal);
 }
-.title-rules { margin: 0 0 12px; padding-left: 18px; font-size: 19px; line-height: 1.18; }
-.title-rules li { margin-bottom: 4px; }
-.title-how-sub { margin: 12px 0 8px; padding-top: 10px; border-top: 1px solid var(--rule); }
-.title-tiers { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; }
+.title-rules {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 20px;
+  line-height: 1.24;
+}
+.title-rules li {
+  position: relative;
+  padding-left: 16px;
+}
+.title-rules li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 0.52em;
+  width: 5px;
+  height: 5px;
+  background: var(--signal);
+  box-shadow: 1px 1px 0 #000;
+}
+.title-how-sub { margin: 14px 0 8px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.title-tiers { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .title-tiers li {
   display: grid;
   grid-template-columns: 24px 1fr auto;
@@ -1447,6 +1469,289 @@ html.kb-open .still .console.low { animation: none; }
 }
 .title-tiers .tt-name { font-family: var(--display); font-size: 11px; }
 .title-tiers .tt-frames { color: var(--dim); white-space: nowrap; }
+.title-how-note {
+  margin: 14px 0 0;
+  padding: 8px 10px;
+  font-size: 17px;
+  line-height: 1.2;
+  color: var(--dim);
+  background: rgba(255, 255, 255, 0.035);
+  border-left: 2px solid var(--signal);
+}
+
+/* ---------------------------------------------------------------------------------------------
+ * Interactive How-to-Play Tutorial (playable single-question walkthrough)
+ * Standalone floating terminal-style guide console: distinct phosphor-cyan bezel, left-aligned
+ * enlarged terminal text, no colored left bar, and shrinking full-viewport focus rings.
+ */
+#app.in-tutorial {
+  --tut-accent: #5ee7ff;
+  --tut-accent-dim: #2b8ea3;
+  --tut-ink: #e4fbff;
+  --tut-bg: rgba(5, 16, 22, 0.97);
+  --tut-bar-bg: #0c2633;
+  --tut-slice: #174959;
+}
+#app.in-tutorial .slots,
+#app.in-tutorial .hearts { display: none; }
+#app.in-tutorial .console:not(.has-tutorial-result) { bottom: calc(44px + var(--kb, 0px)); }
+#app.tut-step-intro .console { display: none; }
+#app.tut-has-dock .console:not(.has-tutorial-result) { display: none; }
+
+.tut-dim {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: rgba(4, 8, 14, 0.72);
+  pointer-events: auto;
+}
+.tut-dim.is-soft {
+  background: rgba(4, 8, 14, 0.54);
+  pointer-events: none;
+}
+.tut-dim[hidden] { display: none; }
+
+/* Full-screen glow that rapidly shrinks onto the spotlighted spot so the eye follows it */
+.tut-focus-ring {
+  position: fixed;
+  z-index: 28;
+  pointer-events: none;
+  border: 3px solid var(--tut-accent, #5ee7ff);
+  box-shadow:
+    0 0 0 2px #000,
+    0 0 28px rgba(94, 231, 255, 0.9),
+    inset 0 0 36px rgba(94, 231, 255, 0.4);
+  opacity: 1;
+}
+.tut-focus-ring[hidden] { display: none; }
+.tut-focus-ring.is-shrinking {
+  transition:
+    left 380ms cubic-bezier(0.16, 1, 0.3, 1),
+    top 380ms cubic-bezier(0.16, 1, 0.3, 1),
+    width 380ms cubic-bezier(0.16, 1, 0.3, 1),
+    height 380ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 200ms ease-out;
+}
+.tut-focus-ring.is-settled {
+  opacity: 0;
+}
+.still .tut-focus-ring { display: none; }
+
+/* Elevate spotlighted chrome above .tut-dim (including .chip.depth inside .bar's stacking context). */
+.bar:has(.tut-spot) { z-index: 20; }
+.bar:has(.tut-spot) .bar-left,
+.bar:has(.tut-spot) .bar-mid,
+.bar:has(.tut-spot) .bar-right > :not(.tut-spot) {
+  opacity: 0.25;
+  pointer-events: none;
+}
+.tut-spot {
+  z-index: 20 !important;
+  outline: 2px solid var(--spot-c, var(--tut-accent, #5ee7ff));
+  outline-offset: 4px;
+  box-shadow: 0 0 0 2px #000, 0 0 22px color-mix(in srgb, var(--spot-c, var(--tut-accent, #5ee7ff)) 68%, transparent) !important;
+}
+.rv-name.tut-spot {
+  width: fit-content;
+  padding: 2px 10px;
+}
+.rv-frames.tut-spot {
+  display: inline-block;
+  padding: 0 6px;
+}
+
+.tut-skip {
+  position: fixed;
+  left: 50%;
+  bottom: calc(8px + var(--kb, 0px));
+  transform: translateX(-50%);
+  z-index: 26;
+  min-height: 22px;
+  padding: 3px 11px;
+  border: 1px solid var(--rule-hi);
+  background: #23202c;
+  box-shadow: 0 2px 0 #000;
+  font-family: var(--display);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #b5afc4;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 80ms, color 80ms, border-color 80ms;
+}
+.tut-skip:hover,
+.tut-skip:focus-visible {
+  background: #2e2a3a;
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.tut-skip[hidden] { display: none; }
+
+/* Unified standalone tutorial message box: consistent width, centered enlarged text, no window controls */
+.tut-term {
+  width: min(520px, calc(calc(100vw / var(--ui, 1)) - 32px));
+  background: var(--tut-bg);
+  border: 2px solid #000;
+  text-align: center;
+  padding: 0;
+  overflow: hidden;
+  box-shadow:
+    inset 0 0 0 1px var(--tut-accent),
+    0 3px 0 0 #000,
+    0 6px 0 0 var(--tut-slice),
+    0 8px 0 0 #000,
+    0 0 18px rgba(94, 231, 255, 0.24);
+}
+.tut-term-msg {
+  margin: 0;
+  padding: 13px 16px 14px;
+  font-family: var(--body);
+  font-size: clamp(24px, calc(4.2vw / var(--ui, 1)), 28px);
+  line-height: 1.24;
+  color: var(--tut-ink);
+  text-shadow: 0 0 10px rgba(94, 231, 255, 0.22);
+}
+.tut-hl {
+  display: inline-block;
+  padding: 0 5px;
+  margin: 0 1px;
+  color: var(--hl-c, var(--tut-accent));
+  background: color-mix(in srgb, var(--hl-c, var(--tut-accent)) 20%, transparent);
+  border: 1px solid var(--hl-c, var(--tut-accent));
+  box-shadow: 0 0 8px color-mix(in srgb, var(--hl-c, var(--tut-accent)) 40%, transparent);
+  line-height: 1.06;
+}
+.tut-box-btn {
+  align-self: center;
+  margin: 0 16px 16px;
+}
+
+.tut-intro {
+  position: fixed;
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  top: calc(50vh / var(--ui, 1));
+  z-index: 22;
+  display: flex;
+  flex-direction: column;
+}
+.tut-intro[hidden] { display: none; }
+
+/* Clear visual cue while the tutorial auto-types APL into the prompt box */
+.console.is-tut-typing .prompt-line input:disabled {
+  opacity: 1;
+  color: var(--signal);
+  font-weight: bold;
+}
+.console.is-tut-typing:not(.has-result)[data-form='gui'] .prompt-line input:disabled {
+  color: #16141c;
+}
+
+/* Standalone floating callout above the NEXT/OKAY CTA (or above .console on Step 1 & timeout) */
+.tut-callout {
+  position: fixed;
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  bottom: calc(124px + var(--kb, 0px));
+  z-index: 24;
+}
+.tut-callout.above-console {
+  bottom: calc(212px + var(--kb, 0px));
+}
+.tut-callout[hidden] { display: none; }
+
+/* Step 4: Illuminated 7-tier bug ladder card (floats above the callout + NEXT dock) */
+.tut-tiers-card {
+  position: fixed;
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  top: calc(50% - 88px);
+  transform: translateY(-50%);
+  width: min(440px, calc(calc(100vw / var(--ui, 1)) - 32px));
+  z-index: 24;
+  padding: 14px 18px 14px;
+  background: var(--panel-fill);
+}
+.tut-tiers-card[hidden] { display: none; }
+.tut-tiers-card.tut-fade-in { animation: fade-in 180ms ease-out; }
+.still .tut-tiers-card.tut-fade-in { animation: none; }
+.tut-tiers-list { margin-top: 10px; }
+.tut-tiers-list li {
+  padding: 3px 6px;
+  border: 1px solid transparent;
+  transition: background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+.tut-tiers-list li.tut-tier-pop {
+  animation: tut-tier-pop 180ms steps(4, end) var(--pop-delay, 0ms) both;
+}
+@keyframes tut-tier-pop {
+  0% { opacity: 0; transform: scale(0.88) translateY(4px); }
+  70% { opacity: 1; transform: scale(1.03) translateY(-1px); }
+  100% { opacity: 1; transform: none; }
+}
+.still .tut-tiers-list li.tut-tier-pop { animation: none; opacity: 1; transform: none; }
+.tut-tiers-list li.is-own.is-own-lit {
+  background: color-mix(in srgb, var(--own-c, var(--tut-accent)) 18%, transparent);
+  border-color: var(--own-c, var(--tut-accent));
+  box-shadow: 0 0 12px color-mix(in srgb, var(--own-c, var(--tut-accent)) 42%, transparent);
+}
+.tut-tiers-list li.is-own.is-own-lit .tt-frames {
+  color: var(--own-c, var(--tut-accent));
+}
+
+/* Keep the single tutorial progression button lit above .tut-dim in both reveal (.rv-next) and dock (.tut-next-dock) */
+#app.in-tutorial.unwinding .console { z-index: 25; }
+.tut-next-dock {
+  position: fixed;
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  bottom: calc(44px + var(--kb, 0px));
+  width: min(360px, calc(calc(100vw / var(--ui, 1)) - 32px));
+  z-index: 25;
+  display: flex;
+}
+.tut-next-dock[hidden] { display: none; }
+.tut-next-btn {
+  display: inline-flex;
+  flex: 1;
+  min-height: 48px;
+  font-size: 14px;
+}
+
+/* Compact tutorial End Card: cut cleanly after the 1-row backtrace (no Share, stats, manual, links, hide, build tag) */
+.result.is-tutorial :is(.result-share, .stats, .result-manual, .result-links, .eod-hide, .build-tag) {
+  display: none !important;
+}
+.result.is-tutorial .eod-summary {
+  margin-bottom: 10px;
+  padding: 12px 12px 10px;
+}
+.result.is-tutorial .headline {
+  font-size: 22px;
+  margin: 6px 0 8px;
+}
+.result.is-tutorial .record {
+  margin-bottom: 2px;
+}
+#app.in-tutorial .console.has-tutorial-result {
+  bottom: calc(236px + var(--kb, 0px));
+  max-height: calc(var(--vvh, calc(100dvh / var(--ui, 1))) - 292px);
+}
+
+@media (max-width: 480px) {
+  .tut-skip { bottom: calc(6px + var(--kb, 0px)); font-size: 8.5px; }
+  .tut-term-msg { padding: 10px 12px 12px; font-size: 22px; }
+  #app.in-tutorial .console:not(.has-tutorial-result) { bottom: calc(34px + var(--kb, 0px)); }
+  .tut-callout { bottom: calc(112px + var(--kb, 0px)); }
+  .tut-callout.above-console { bottom: calc(196px + var(--kb, 0px)); }
+  .tut-next-dock { bottom: calc(34px + var(--kb, 0px)); }
+  #app.in-tutorial .console.has-tutorial-result { bottom: calc(216px + var(--kb, 0px)); max-height: calc(var(--vvh, calc(100dvh / var(--ui, 1))) - 266px); }
+}
 
 /* Notice toast bar: Debugger Chrome bezel + L1 stack shadow + stacked icon close (docs/ui-style.md §9.2). */
 .notice {

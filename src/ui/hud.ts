@@ -16,6 +16,7 @@ import { $, elementsOf, framesLabel, refLink, replay, setSqText, setText, sqSep 
 import { END_CARD_HTML, EndCard, rowsOf, type RecordRow , type EndlessHook } from './end-card';
 import { REVEAL_HTML, REVEAL_MS, Reveal } from './reveal';
 import { TableCheck, type TableCheckOpts } from './table-check';
+import { Tutorial } from './tutorial';
 import { mountPrefsMenu } from './prefs-menu';
 import { createModal, type ModalHandle } from './modal';
 import { mountTactileChrome } from './tactile';
@@ -126,6 +127,7 @@ export class Hud {
   private readonly card: EndCard;
   private readonly tableCheck: TableCheck;
   private readonly howModal: ModalHandle;
+  private readonly tutorial: Tutorial;
 
   /**
    * Debug hooks. `watchdogOverride` shows this share of time left instead of the game's (the rail's timer demo);
@@ -195,7 +197,8 @@ ${REVEAL_HTML}`;
     this.howModal.body.innerHTML = `
       <ul class="title-rules" data-el="titleRules"></ul>
       <div class="title-how-title title-how-sub" data-el="titleTiersHeading"></div>
-      <ol class="title-tiers" data-el="titleTiers"></ol>`;
+      <ol class="title-tiers" data-el="titleTiers"></ol>
+      <p class="title-how-note" data-el="titleHowNote"></p>`;
     this.els = elementsOf(mount);
     this.titleLogo = new TitleLogo();
     this.els.titleHead!.append(this.titleLogo.canvas);
@@ -216,6 +219,38 @@ ${REVEAL_HTML}`;
       openManual: () => this.openManual(),
       endless: () => this.endless(),
     });
+    this.tutorial = new Tutorial({
+      root: mount,
+      consoleEl: this.els.console!,
+      plainEl: this.els.plain!,
+      input: this.input,
+      feedbackEl: this.els.feedback!,
+      depthEl: this.els.depth!,
+      scene: () => this.scene,
+      reveal: this.reveal,
+      card: this.card,
+      layerStack: this.layerStack,
+      clock: () => this.clock(),
+      isTitleReady: () => this.game?.phase.kind === 'ready' && !this.scrollMode,
+      startLiveFromTitle: () => this.startFromTitle(this.clock()),
+      showPrompt: (prompt, elapsed) => this.showPrompt(prompt, elapsed),
+      setWatchdog: (left, durationMs, timed) => this.setWatchdog(left, durationMs, timed),
+      onStart: () => {
+        this.demo = true;
+        this.root.classList.add('demo');
+        this.howModal.setOpen(false);
+        this.syncTitle();
+      },
+      onExit: () => {
+        this.endDemo();
+        const g = this.game;
+        if (g) {
+          this.layerStack.flushTo(g.depth, g.mode);
+          if (g.phase.kind === 'done') this.card.show(rowsOf(g), g.depth, g.puzzle);
+        }
+        this.syncTitle();
+      },
+    });
     this.tableCheck = new TableCheck(mount, () => this.scene);
     this.binder = new FieldManualBinder(document.body); // above the HUD's stacking context (and the debug rail)
     this.els.hudBook!.prepend(hudBookSvg(32));
@@ -232,6 +267,7 @@ ${REVEAL_HTML}`;
     this.els.titleTag!.textContent = text('title.tag');
     this.els.titleStartText!.textContent = text('title.start');
     setSqText(this.els.titleTiersHeading!, text('title.tiers.heading'));
+    this.els.titleHowNote!.textContent = text('title.how.midgame');
     this.buildTitleRules();
     this.buildTitleTiers();
     mountPrefsMenu(mount, this.els.barRight!);
@@ -294,6 +330,7 @@ ${REVEAL_HTML}`;
     // Entering a layer (on a dive, in the replay, at boot) shows its name card.
     this.els.form!.addEventListener('submit', (ev) => {
       ev.preventDefault();
+      if (this.tutorial.handleSubmit(this.input.value, now())) return;
       // Enter while the reveal is up means "Unwind further", once; never a submit behind the reveal.
       if (this.reveal.isOpen) {
         this.reveal.unwind(now());
@@ -323,8 +360,8 @@ ${REVEAL_HTML}`;
     this.els.titleStart!.addEventListener('click', () => this.startFromTitle(now()));
     this.els.titleStart!.addEventListener('pointerenter', () => this.titleLogo.pulse('bitflip'));
     this.titleLogo.canvas.addEventListener('click', () => this.titleLogo.pulse());
-    this.els.titleHowBtn!.addEventListener('click', () => this.howModal.toggle(this.els.titleHowBtn!));
-    this.els.helpBtn!.addEventListener('click', () => this.howModal.toggle(this.els.helpBtn!));
+    this.els.titleHowBtn!.addEventListener('click', () => this.openHowToPlay(this.els.titleHowBtn!));
+    this.els.helpBtn!.addEventListener('click', () => this.openHowToPlay(this.els.helpBtn!));
 
     // Smart-Context prop-snap loop (docs/ui-style.md §7.3): fly photos directly to the top-left Book icon.
     scene.snapTarget = () => {
@@ -454,6 +491,7 @@ ${REVEAL_HTML}`;
   }
 
   setGame(g: Game, _dateLabel: string, statsSource?: () => StatsOutcome) {
+    if (this.tutorial.isActive) this.tutorial.exit(false);
     this.game = g;
     this.historyPage = 'latest';
     // The watchdog submits whatever is typed when it fires (Game.tick).
@@ -787,8 +825,8 @@ ${REVEAL_HTML}`;
     const barBottom = Math.ceil(toCss(this.els.bar!.getBoundingClientRect().bottom));
     this.layerStack.setTopOffset(barBottom > 0 ? Math.max(50, barBottom + 6) : 52);
     this.layerStack.setVisible(!this.titleOpen && look('layerStack') === 'on');
-    // In active play, hold the RHS stack during dives so newly reached layers appear in the reveal first, then fly over.
-    if (this.scrollMode || this.demo || !this.game || this.game.phase.kind === 'ready') {
+    // In active play (and the interactive tutorial), hold the RHS stack during dives so newly reached layers appear only when triggered.
+    if (!this.tutorial.isActive && (this.scrollMode || this.demo || !this.game || this.game.phase.kind === 'ready')) {
       this.layerStack.sync(depthShown, activeMode, { animate: !this.scrollMode, reduced: reducedMotion() });
     }
     if (rulesFor(activeMode).realmNav && this.els.teNav && !this.els.teNav.hidden) {
@@ -797,7 +835,9 @@ ${REVEAL_HTML}`;
         btn.classList.toggle('active', btn.dataset.layer === curId);
       }
     }
-    const frames = Math.round(depthShown);
+    this.tutorial.update(wall);
+    const tutFrames = this.tutorial.displayedFrames();
+    const frames = tutFrames !== undefined ? tutFrames : Math.round(depthShown);
     if (frames !== this.shownFrames) {
       this.shownFrames = frames;
       this.els.depth!.textContent = framesLabel(frames);
@@ -1184,6 +1224,27 @@ ${REVEAL_HTML}`;
 
   demoTableCheck(opts: TableCheckOpts) {
     this.tableCheck.run(opts);
+  }
+
+  /** Open How to Play: interactive tutorial when idle (title / end card / scroll), or the static cheat-sheet mid-stack. */
+  private openHowToPlay(opener: HTMLElement) {
+    if (this.tutorial.isActive) {
+      this.tutorial.exit(false);
+      return;
+    }
+    const phase = this.game?.phase.kind;
+    const midGame = phase === 'reading' || phase === 'answering' || phase === 'between';
+    if (midGame) {
+      this.howModal.toggle(opener);
+      return;
+    }
+    void this.startTutorial(phase === 'ready' && !this.scrollMode);
+  }
+
+  /** Launch the interactive How-to-Play tutorial directly (used by Title/End-Card ? and the debug menu). */
+  startTutorial(fromTitle = false) {
+    const savedDepth = this.scene?.displayDepth ?? this.game?.depth ?? 0;
+    return this.tutorial.start({ fromTitle, savedDepth, savedScroll: this.scrollMode });
   }
 
   private endDemo() {

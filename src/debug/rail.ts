@@ -97,6 +97,7 @@ const ICONS: Record<string, string[]> = {
   bitflip: ['    ###  ', '   ###   ', '  ###    ', ' ####### ', '    ###  ', '   ###   ', '  ##     ', ' #       ', '         '],
   glitch: ['  ###### ', ' #      #', ' #  ++   ', ' #   ++  ', ' #  ++++ ', ' #      #', '  ###### ', '   +   + ', '         '],
   tableCheck: ['  #####  ', ' #  +  # ', ' # +++ # ', '  #####  ', '    #    ', '   ###   ', '    #    ', '  #####  ', '         '],
+  tutorial: ['  #####  ', ' #     # ', ' #  ++ # ', '    ++ # ', '    +    ', '         ', '    +    ', '         ', '         '],
 };
 
 function icon(rows: string[], accent: string): SVGSVGElement {
@@ -171,6 +172,11 @@ export function mountRail(h: DebugHooks) {
     rail.append(b);
     return b;
   }
+
+  add('tutorial', 'Interactive How-to-Play tutorial (playable single-question walkthrough)', 'var(--signal)', () => {
+    cancel();
+    void h.hud.startTutorial(h.game().phase.kind === 'ready');
+  });
 
   add('timer', 'Timer demo: full watchdog countdown into the low-time state', 'var(--fault)', () => {
     cancel();
