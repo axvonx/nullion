@@ -1,0 +1,22 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py unix-shell /Users/axvon/nullion/scripts/bank/mined/unix-shell/final.json /Users/axvon/nullion/scripts/bank/mined/unix-shell/agreed /Users/axvon/nullion/scripts/bank/mined/unix-shell/resolved  [0s, exit 0]
+unix-shell: 41 new candidates -> /Users/axvon/nullion/scripts/bank/mined/unix-shell/final.json; 0 aliases added to bank/os-systems/unix-shell.md
+
+--- haiku call, 12s, exit 0, prompt 3391 chars, stdout 66 chars
+[11:20:06] {"bitflip": "schemesh", "womm": ["rc", "es", "xonsh"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/unix-shell/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+unix-shell: filled 41 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  11:20:07
+   Duration  224ms (transform 64%, import 18%, tests 17%, worker 1%)
+
+

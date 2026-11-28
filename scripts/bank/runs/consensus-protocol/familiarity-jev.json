@@ -1,0 +1,258 @@
+{
+ "PBFT": {
+  "score": 2.43,
+  "confidence": 0.55
+ },
+ "Nakamoto consensus": {
+  "score": 2.65,
+  "confidence": 0.52
+ },
+ "Tendermint": {
+  "score": 2.57,
+  "confidence": 0.63
+ },
+ "Paxos": {
+  "score": 3.3,
+  "confidence": 0.67
+ },
+ "Multi-Paxos": {
+  "score": 2.18,
+  "confidence": 0.53
+ },
+ "Raft": {
+  "score": 3.4,
+  "confidence": 0.68
+ },
+ "Zab": {
+  "score": 1.84,
+  "confidence": 0.52
+ },
+ "Viewstamped Replication": {
+  "score": 1.87,
+  "confidence": 0.49
+ },
+ "HotStuff": {
+  "score": 1.78,
+  "confidence": 0.56
+ },
+ "Sync HotStuff": {
+  "score": 0.97,
+  "confidence": 0.68
+ },
+ "Ouroboros": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "Casper FFG": {
+  "score": 1.8,
+  "confidence": 0.64
+ },
+ "Algorand": {
+  "score": 2.29,
+  "confidence": 0.64
+ },
+ "Avalanche": {
+  "score": 2.18,
+  "confidence": 0.68
+ },
+ "Hashgraph": {
+  "score": 1.7,
+  "confidence": 0.62
+ },
+ "Synod": {
+  "score": 1.19,
+  "confidence": 0.68
+ },
+ "Oral Messages": {
+  "score": 1.1,
+  "confidence": 0.64
+ },
+ "Mencius": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "DiemBFT": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "HoneyBadgerBFT": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "Ripple Protocol Consensus Algorithm": {
+  "score": 1.56,
+  "confidence": 0.68
+ },
+ "Stellar Consensus Protocol": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "dBFT": {
+  "score": 1.49,
+  "confidence": 0.68
+ },
+ "Istanbul BFT": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "Ben-Or": {
+  "score": 1.04,
+  "confidence": 0.66
+ },
+ "Dolev-Strong": {
+  "score": 1.13,
+  "confidence": 0.67
+ },
+ "Fast Paxos": {
+  "score": 1.75,
+  "confidence": 0.54
+ },
+ "EPaxos": {
+  "score": 1.11,
+  "confidence": 0.72
+ },
+ "ParallelRaft": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Cheap Paxos": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "Byzantine Paxos": {
+  "score": 1.85,
+  "confidence": 0.52
+ },
+ "Chandra-Toueg": {
+  "score": 1.19,
+  "confidence": 0.62
+ },
+ "ABA": {
+  "score": 1.47,
+  "confidence": 0.6
+ },
+ "Zyzzyva": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Snowball": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "Generalized Paxos": {
+  "score": 1.33,
+  "confidence": 0.64
+ },
+ "Bullshark": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Streamlet": {
+  "score": 0.79,
+  "confidence": 0.71
+ },
+ "Snowflake": {
+  "score": 1.35,
+  "confidence": 0.64
+ },
+ "Snowman": {
+  "score": 0.99,
+  "confidence": 0.66
+ },
+ "Gasper": {
+  "score": 2.09,
+  "confidence": 0.48
+ },
+ "Bitcoin-NG": {
+  "score": 0.91,
+  "confidence": 0.73
+ },
+ "M2Paxos": {
+  "score": 1.18,
+  "confidence": 0.59
+ },
+ "Slush": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "Caesar": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "Phase King": {
+  "score": 0.72,
+  "confidence": 0.62
+ },
+ "Vertical Paxos": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "Phase Queen": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Ouroboros Crypsinous": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "XFT": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "Aardvark": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "AlephBFT": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "Tenderbake": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "Ouroboros Genesis": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "Tusk": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "Jolteon": {
+  "score": 0.82,
+  "confidence": 0.56
+ },
+ "Simplex": {
+  "score": 1.08,
+  "confidence": 0.44
+ },
+ "Mir-BFT": {
+  "score": 0.81,
+  "confidence": 0.61
+ },
+ "Kauri": {
+  "score": 0.52,
+  "confidence": 0.73
+ },
+ "SBFT": {
+  "score": 1.32,
+  "confidence": 0.68
+ },
+ "Cordial Miners": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "DumBo": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "Mysticeti": {
+  "score": 0.38,
+  "confidence": 0.79
+ },
+ "Tangaroa": {
+  "score": 0.3,
+  "confidence": 0.87
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "apple-macintosh-model": [
+  {
+   "name": "Macintosh 128K",
+   "aliases": [
+    "mac128"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh 128K; mame: mac128",
+   "why": "original 1984 Macintosh"
+  },
+  {
+   "name": "Macintosh 512K",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh 512K",
+   "why": "first 512K-RAM Mac"
+  },
+  {
+   "name": "Macintosh 512Ke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh 512Ke",
+   "why": "enhanced 512K, rarely named"
+  },
+  {
+   "name": "Macintosh Plus",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh Plus",
+   "why": "famous compact model"
+  },
+  {
+   "name": "Macintosh SE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh SE",
+   "why": "known 1987 compact with slot"
+  },
+  {
+   "name": "Macintosh SE/30",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh SE/30",
+   "why": "enthusiast-known SE variant"
+  },
+  {
+   "name": "Macintosh Classic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh Classic",
+   "why": "widely known budget compact"
+  },
+  {
+   "name": "Macintosh Classic II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh Classic II",
+   "why": "specialist-known Classic successor"
+  },
+  {
+   "name": "Macintosh Color Classic",
+   "aliases": [
+    "Color Classic"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh Color Classic",
+   "why": "colour compact, specialists know it"
+  },
+  {
+   "name": "Macintosh Color Classic II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh Color Classic II",
+   "why": "deep compact variant"
+  },
+  {
+   "name": "Macintosh XL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh XL",
+   "why": "Lisa-based Mac, deep history"
+  },
+  {
+   "name": "Macintosh Portable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Portable computers: Macintosh Portable",
+   "why": "1989 battery-heavy portable"
+  },
+  {
+   "name": "Macintosh II",
+   "aliases": [
+    "maciid"
+   ],
+   "judge": "leak",
+   "evidence": "mame apple file: macii",
+   "why": "first modular 68020 Mac"
+  },
+  {
+   "name": "Macintosh IIci",
+   "aliases": [
+    "maciici"
+   ],
+   "judge": "race",
+   "evidence": "mame apple file: maciici",
+   "why": "modular Mac, specialists know it"
+  },
+  {
+   "name": "Macintosh IIfx",
+   "aliases": [
+    "maciifx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame apple file: maciifx",
+   "why": "high-end modular, deep cut"
+  },
+  {
+   "name": "Macintosh IIvx",
+   "aliases": [
+    "maciivx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame apple file: maciivx",
+   "why": "obscure IIvx modular"
+  },
+  {
+   "name": "Macintosh LC",
+   "aliases": [
+    "maclc"
+   ],
+   "judge": "leak",
+   "evidence": "mame apple file: maclc",
+   "why": "low-cost colour Mac line"
+  },
+  {
+   "name": "Macintosh LC III",
+   "aliases": [
+    "maclc3"
+   ],
+   "judge": "race",
+   "evidence": "mame apple file: maclc3",
+   "why": "LC successor, specialist-known"
+  },
+  {
+   "name": "Quadra 605",
+   "aliases": [
+    "macquadra605"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame apple file: macquadra605",
+   "why": "low-end Quadra, deep"
+  },
+  {
+   "name": "Quadra 630",
+   "aliases": [
+    "macquadra630"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame apple file: macquadra630",
+   "why": "Quadra with AV-era internals"
+  },
+  {
+   "name": "Quadra 700",
+   "aliases": [
+    "macquadra700"
+   ],
+   "judge": "race",
+   "evidence": "mame apple file: macquadra700",
+   "why": "Quadra desktop, specialists know it"
+  },
+  {
+   "name": "Quadra 800",
+   "aliases": [
+    "macquadra800"
+   ],
+   "judge": "race",
+   "evidence": "mame apple file: macquadra800",
+   "why": "high-end Quadra, specialist-known"
+  },
+  {
+   "name": "Power Mac G3",
+   "aliases": [
+    "Power Macintosh G3",
+    "powermacg3"
+   ],
+   "judge": "leak",
+   "evidence": "mame apple file: powermacg3",
+   "why": "PowerPC G3 desktop, systems people know"
+  },
+  {
+   "name": "iMac G3",
+   "aliases": [
+    "imacg3"
+   ],
+   "judge": "leak",
+   "evidence": "mame apple file: imacg3",
+   "why": "1998 iMac, domain people know"
+  },
+  {
+   "name": "Power Mac G4 Cube",
+   "aliases": [
+    "Power Macintosh G4 Cube"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "famous cube, many know it"
+  },
+  {
+   "name": "iMac",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Apple's best-known desktop line"
+  },
+  {
+   "name": "MacBook Air",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "famous Apple laptop line"
+  },
+  {
+   "name": "Performa 6400",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "consumer 68040 Performa model"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Macintosh Portable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Portable computers: Macintosh Portable",
+   "why": "feels obscure, everyone reaches for it"
+  },
+  {
+   "name": "Macintosh 512Ke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh 512Ke",
+   "why": "sounds clever, widely picked"
+  },
+  {
+   "name": "Macintosh Color Classic II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh Color Classic II",
+   "why": "niche-sounding, feels like insider pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Macintosh XL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Compact Macintosh: Macintosh XL",
+   "why": "Lisa in a Mac case, delightful"
+  },
+  {
+   "name": "Macintosh IIvx",
+   "aliases": [
+    "maciivx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame apple file: maciivx",
+   "why": "forgotten modular, perfect deep cut"
+  },
+  {
+   "name": "Quadra 605",
+   "aliases": [
+    "macquadra605"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame apple file: macquadra605",
+   "why": "odd low-end Quadra, delightful"
+  }
+ ]
+}

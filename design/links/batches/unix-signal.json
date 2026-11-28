@@ -1,0 +1,371 @@
+{
+ "id": "unix-signal",
+ "prompt": "Name a Unix signal",
+ "accepts": "Any signal name defined in signal.h or signal(7) on a Unix-like system, including platform-specific and real-time signals.",
+ "answers": [
+  {
+   "name": "SIGHUP",
+   "aliases": [
+    "HUP",
+    "hangup"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "SIGINT",
+   "aliases": [
+    "INT"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "SIGSEGV",
+   "aliases": [
+    "SEGV",
+    "segmentation fault"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "SIGTERM",
+   "aliases": [
+    "TERM"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "SIGILL",
+   "aliases": [
+    "ILL",
+    "illegal instruction"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "SIGEMT",
+   "aliases": [
+    "EMT"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "SIGINFO",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "SIGSTKFLT",
+   "aliases": [
+    "STKFLT"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "SIGKILL",
+   "aliases": [
+    "KILL"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SIGABRT",
+   "aliases": [
+    "ABRT",
+    "SIGIOT"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SIGALRM",
+   "aliases": [
+    "ALRM"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SIGCHLD",
+   "aliases": [
+    "CHLD",
+    "SIGCLD"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SIGFPE",
+   "aliases": [
+    "FPE",
+    "floating point exception"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SIGTSTP",
+   "aliases": [
+    "TSTP"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SIGWINCH",
+   "aliases": [
+    "WINCH"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SIGQUIT",
+   "aliases": [
+    "QUIT"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SIGUSR1",
+   "aliases": [
+    "USR1"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SIGUSR2",
+   "aliases": [
+    "USR2"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SIGPIPE",
+   "aliases": [
+    "broken pipe",
+    "PIPE"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SIGBUS",
+   "aliases": [
+    "BUS",
+    "bus error"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SIGCONT",
+   "aliases": [
+    "CONT"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SIGIO",
+   "aliases": [
+    "SIGPOLL"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SIGPROF",
+   "aliases": [
+    "PROF"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SIGSTOP",
+   "aliases": [
+    "STOP"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SIGSYS",
+   "aliases": [
+    "SIGUNUSED",
+    "SYS",
+    "bad system call"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SIGTRAP",
+   "aliases": [
+    "TRAP"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SIGURG",
+   "aliases": [
+    "URG"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SIGVTALRM",
+   "aliases": [
+    "VTALRM"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SIGXCPU",
+   "aliases": [
+    "XCPU"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SIGXFSZ",
+   "aliases": [
+    "XFSZ"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SIGTTIN",
+   "aliases": [
+    "TTIN"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SIGTTOU",
+   "aliases": [
+    "TTOU"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SIGLOST",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SIGPWR",
+   "aliases": [
+    "PWR"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SIGRTMAX",
+   "aliases": [
+    "RTMAX"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SIGRTMIN",
+   "aliases": [
+    "RTMIN"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SIGDANGER",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SIGVIRT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SIGMSG",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SIGSAK",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SIGLIBRT",
+   "aliases": [
+    "LIBRT"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGTHR",
+   "aliases": [
+    "THR"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGWAITING",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGCANCEL",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGJVM1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGJVM2",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGFREEZE",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGTHAW",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGMIGRATE",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGPRE",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGSOUND",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGRETRACT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGCPUFAIL",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGKAP",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGGRANT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIGLWP",
+   "aliases": [
+    "LWP"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

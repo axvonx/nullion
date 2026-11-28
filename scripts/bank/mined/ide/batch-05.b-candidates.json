@@ -1,0 +1,15 @@
+{
+ "ide": [
+  {
+   "name": "Ninja-IDE",
+   "aliases": [
+    "Ninja IDE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "line \"ninja-ide\" in openSUSE Python package list",
+   "why": "named Python IDE, niche"
+  }
+ ],
+ "womm_candidates": [],
+ "bitflip_candidates": []
+}

@@ -1,0 +1,218 @@
+[
+ {
+  "name": "Jailhouse",
+  "a": {
+   "name": "Jailhouse",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "separation partitioning hypervisor for Linux"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NVMM",
+  "a": {
+   "name": "NVMM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "NetBSD's kernel virtualisation module"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hafnium",
+  "a": {
+   "name": "Hafnium",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Arm secure-world partition manager"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cloud Hypervisor",
+  "a": {
+   "name": "Cloud Hypervisor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Rust VMM on KVM; the libvirt ch driver is its abbreviation but is not named in the batch"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xvisor",
+  "a": {
+   "name": "Xvisor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "open-source embedded type 1 hypervisor"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Parallels Desktop",
+  "a": {
+   "name": "Parallels Desktop",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "type 2 hypervisor for macOS"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows Virtual PC",
+  "a": {
+   "name": "Windows Virtual PC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Microsoft type 2 hypervisor for desktop Windows"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bareflank",
+  "a": {
+   "name": "Bareflank",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "C++ microhypervisor framework"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VM/370",
+  "a": {
+   "name": "VM/370",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "IBM CP/CMS hypervisor for System/370"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CP-67",
+  "a": {
+   "name": "CP-67",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "IBM CP/CMS hypervisor for System/360-67, VM/370's predecessor"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PikeOS",
+  "a": {
+   "name": "PikeOS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "SYSGO separation kernel hypervisor for safety-critical systems"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Denali",
+  "a": {
+   "name": "Denali",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "early paravirtualising VMM from a 2002 paper"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lguest",
+  "a": {
+   "name": "lguest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Linux's teaching hypervisor"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NOVA microhypervisor",
+  "a": {
+   "name": "NOVA microhypervisor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "small microhypervisor from TU Dresden"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Muen",
+  "a": {
+   "name": "Muen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "verified separation kernel for x86"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VMware Workstation",
+  "a": {
+   "name": "VMware Workstation",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "type 2 hosted hypervisor for desktops"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AWS Nitro hypervisor",
+  "a": {
+   "name": "AWS Nitro hypervisor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "AWS's cloud hypervisor"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "crosvm",
+  "a": {
+   "name": "crosvm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Google's Rust VMM for ChromeOS and Android"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

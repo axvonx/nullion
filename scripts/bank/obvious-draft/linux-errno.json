@@ -1,0 +1,173 @@
+[
+ {
+  "name": "ENOENT",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EACCES",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EEXIST",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EPERM",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EINTR",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EAGAIN",
+  "aliases": [
+   "EWOULDBLOCK"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EINVAL",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EIO",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ENOMEM",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EBADF",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ETIMEDOUT",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ECONNREFUSED",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EPIPE",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "ENOSPC",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "ENOTEMPTY",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "ENOSYS",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "EOPNOTSUPP",
+  "aliases": [
+   "ENOTSUP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ENOTCONN",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "ERANGE",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "EOVERFLOW",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "EILSEQ",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "EFBIG",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "ENXIO",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "ENOEXEC",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "ETXTBSY",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "ESPIPE",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "ENOTTY",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "EDEADLK",
+  "aliases": [
+   "EDEADLOCK"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ENOLCK",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "EADDRNOTAVAIL",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "ENETUNREACH",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "EMSGSIZE",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "EMLINK",
+  "aliases": [],
+  "tier": "npe"
+ }
+]

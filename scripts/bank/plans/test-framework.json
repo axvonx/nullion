@@ -1,0 +1,88 @@
+{
+ "repology": [
+  {
+   "repo": "hackage",
+   "category": "Testing"
+  },
+  {
+   "repo": "hackage",
+   "category": "Test"
+  }
+ ],
+ "wiki": [
+  "Category:Design",
+  "Category:Software development",
+  "Category:Formal methods",
+  "Category:Systems theory"
+ ],
+ "heads": [
+  "test framework",
+  "testing framework",
+  "test harness",
+  "test runner"
+ ],
+ "trees": [
+  "kernel",
+  "src/freebsd",
+  "src/cpython",
+  "src/llvm",
+  "src/rust",
+  "src/openjdk",
+  "src/postgres",
+  "src/redis",
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/folly",
+  "src/abseil"
+ ],
+ "covers": {
+  "xUnit family and language unit frameworks": [
+   "hackage/Testing",
+   "hackage/Test",
+   "Category:Software development",
+   "src/cpython",
+   "src/openjdk",
+   "src/rust"
+  ],
+  "C and C++ frameworks": [
+   "Category:Design",
+   "Category:Software development",
+   "src/llvm",
+   "src/abseil",
+   "src/folly"
+  ],
+  "behaviour-driven": [
+   "hackage/Test",
+   "Category:Software development"
+  ],
+  "property-based frameworks": [
+   "hackage/Testing",
+   "Category:Formal methods"
+  ],
+  "integration and end-to-end": [
+   "Category:Software development",
+   "Category:Systems theory"
+  ],
+  "kernel and OS suites": [
+   "kernel",
+   "src/freebsd"
+  ],
+  "shell and script harnesses": [
+   "Category:Software development",
+   "src/freebsd"
+  ],
+  "system and toolchain harnesses": [
+   "src/llvm",
+   "src/cpython",
+   "src/openjdk",
+   "kernel"
+  ]
+ },
+ "context": [
+  "test framework",
+  "testing framework",
+  "test harness",
+  "test runner",
+  "unit test"
+ ]
+}

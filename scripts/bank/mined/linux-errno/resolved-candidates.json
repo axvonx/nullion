@@ -1,0 +1,34 @@
+{
+  "linux-errno": [
+    {
+      "name": "ENOTBLK",
+      "aliases": [],
+      "judge": "leak",
+      "why": "errno 15, block device required (asm-generic/errno-base.h); systems people know it from mount and block-device paths"
+    },
+    {
+      "name": "EPFNOSUPPORT",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "errno 96, protocol family not supported (asm-generic/errno.h); seen only by socket() callers in deep networking code"
+    },
+    {
+      "name": "ERFKILL",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "errno 132, operation not possible due to RF-kill (asm-generic/errno.h); wireless driver internals"
+    },
+    {
+      "name": "ETOOMANYREFS",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "errno 109, too many references: cannot splice (asm-generic/errno.h); splice internals"
+    },
+    {
+      "name": "EUSERS",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "errno 87, too many users (asm-generic/errno.h); rarely met outside quota and mount code"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+## unix-signal
+
+39 candidates; 19 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| SIGINT | 14 | 13 | 4 | 1.00 | off-by-one | counts | off-by-one | — |
+| SIGILL | 7 | 5 | 11 | 0.95 | off-by-one | counts | npe | — |
+| SIGINFO | 15 | 2 | 0 | 0.60 | womm | pin | race | — |
+| SIGKILL | 12 | 0 | 3 | 0.59 | npe | counts | off-by-one | — |
+| SIGBUS | 27 | 1 | 0 | 0.45 | leak | counts | npe | — |
+| SIGTERM | 4 | 0 | 1 | 0.32 | off-by-one | judge | off-by-one | — |
+| SIGSEGV ⚠ counts said heisenbug | 30 | 0 | 0 | 0.20 | off-by-one | judge (override) | off-by-one | — |
+| SIGPIPE | 0 | 0 | 1 | 0.20 | npe | judge | npe | — |
+| SIGSYS ⚠ counts said heisenbug | 13 | 0 | 0 | 0.19 | leak | judge (override) | leak | — |
+| SIGALRM | 7 | 0 | 0 | 0.15 | npe | judge | npe | — |
+| SIGIO | 7 | 0 | 0 | 0.15 | leak | judge | leak | — |
+| SIGSTOP | 6 | 0 | 0 | 0.14 | leak | judge | leak | — |
+| SIGCONT | 4 | 0 | 0 | 0.12 | leak | judge | leak | — |
+| SIGRTMIN | 3 | 0 | 0 | 0.10 | race | judge | race | — |
+| SIGTRAP | 2 | 0 | 0 | 0.08 | leak | judge | leak | — |
+| SIGCHLD | 1 | 0 | 0 | 0.05 | npe | judge | npe | — |
+| SIGFPE | 1 | 0 | 0 | 0.05 | npe | judge | npe | — |
+| SIGXCPU | 1 | 0 | 0 | 0.05 | leak | judge | leak | — |
+| SIGRTMAX | 1 | 0 | 0 | 0.05 | race | judge | race | — |
+| SIGHUP ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| SIGABRT ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| SIGTSTP ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| SIGWINCH ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| SIGPROF ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SIGQUIT ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| SIGURG ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SIGUSR1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| SIGUSR2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| SIGVTALRM ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SIGXFSZ ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SIGTTIN ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SIGTTOU ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SIGLOST ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| SIGPWR ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| SIGEMT | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
+| SIGSTKFLT | 0 | 0 | 0 | 0.00 | womm | pin | heisenbug | — |
+| SIGLIBRT ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SIGLWP | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| SIGTHR ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): SIGSEGV (counts said heisenbug, now off-by-one), SIGSYS (counts said heisenbug, now leak)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## unix-signal
+_Name a Unix signal_
+
+Works on my machine:
+- [ ] SIGSTKFLT
+- [ ] SIGEMT
+- [ ] SIGINFO
+- [ ] other: 
+
+Bit Flip:
+- [ ] SIGLIBRT
+- [ ] SIGTHR
+- [ ] SIGLWP
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 672 |
+| harvest | done | 136 |
+| filter | done | 58 |
+| compare | done | 0 |
+| escalate | done | 31 |
+| merge | done | 12 |
+| obvious | done | 21 |
+| recall | failed | 79 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Pipeline report
+
+Generated 2026-11-28 17:22 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage links failed: design/links/proposed/unix-signal.json is missing or invalid after two tries (see logs/links.log)**
+
+Needs a human look:
+- scripts/bank/plans/unix-signal.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (SIGLWP; SIGSTKFLT, SIGEMT, SIGINFO): the owner vets them
+- scripts/bank/obvious-draft/unix-signal.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 40, pass B kept 38 of 444 harvested lines |
+| obvious coverage | PASS | 31/31 obvious answers accepted |
+| head recall | PASS | 57/59 real probe answers playable (97%); 0 Inbox-only, 2 added to the Inbox; misses: SIGPRIO, SIGXRES (design/recall/unix-signal-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| answer count | PASS | 56 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 5 | 5 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 11 | 11 |
+| Memory leak | 13 | 13 |
+| Race condition | 8 | 8 |
+| Heisenbug | 15 | 15 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 2.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## unix-signal
+_Name a Unix signal_
+
+Works on my machine:
+- [ ] SIGSTKFLT
+- [ ] SIGEMT
+- [ ] SIGINFO
+- [ ] other: 
+
+Bit Flip:
+- [ ] SIGLIBRT
+- [ ] SIGTHR
+- [ ] SIGLWP
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 672 |
+| harvest | done | 136 |
+| filter | done | 58 |
+| compare | done | 0 |
+| escalate | done | 31 |
+| merge | done | 12 |
+| obvious | done | 21 |
+| recall | done | 15 |
+| dupes | done | 0 |
+| links | failed | 16 |
+| precision | pending |  |
+| report | pending |  |

@@ -1,0 +1,302 @@
+{
+ "pytest": {
+  "score": 4.32,
+  "confidence": 0.62
+ },
+ "unittest": {
+  "score": 3.54,
+  "confidence": 0.25
+ },
+ "JUnit": {
+  "score": 4.75,
+  "confidence": 0.71
+ },
+ "NUnit": {
+  "score": 3.5,
+  "confidence": 0.54
+ },
+ "xUnit": {
+  "score": 3.75,
+  "confidence": 0.34
+ },
+ "PHPUnit": {
+  "score": 3.66,
+  "confidence": 0.49
+ },
+ "Jest": {
+  "score": 4.47,
+  "confidence": 0.68
+ },
+ "Mocha": {
+  "score": 3.89,
+  "confidence": 0.44
+ },
+ "Jasmine": {
+  "score": 3.04,
+  "confidence": 0.62
+ },
+ "RSpec": {
+  "score": 2.96,
+  "confidence": 0.64
+ },
+ "HUnit": {
+  "score": 0.95,
+  "confidence": 0.84
+ },
+ "QuickCheck": {
+  "score": 1.53,
+  "confidence": 0.7
+ },
+ "MSTest": {
+  "score": 2.48,
+  "confidence": 0.65
+ },
+ "Vitest": {
+  "score": 2.27,
+  "confidence": 0.68
+ },
+ "QUnit": {
+  "score": 2.33,
+  "confidence": 0.68
+ },
+ "Minitest": {
+  "score": 2.37,
+  "confidence": 0.68
+ },
+ "Cucumber": {
+  "score": 2.88,
+  "confidence": 0.65
+ },
+ "Robot Framework": {
+  "score": 2.1,
+  "confidence": 0.68
+ },
+ "Cypress": {
+  "score": 3.28,
+  "confidence": 0.57
+ },
+ "Playwright Test": {
+  "score": 2.45,
+  "confidence": 0.66
+ },
+ "TestNG": {
+  "score": 2.77,
+  "confidence": 0.57
+ },
+ "Hypothesis": {
+  "score": 1.68,
+  "confidence": 0.7
+ },
+ "ScalaTest": {
+  "score": 1.9,
+  "confidence": 0.72
+ },
+ "googletest": {
+  "score": 3.47,
+  "confidence": 0.57
+ },
+ "Catch2": {
+  "score": 2.33,
+  "confidence": 0.69
+ },
+ "Ginkgo": {
+  "score": 2.26,
+  "confidence": 0.68
+ },
+ "ExUnit": {
+  "score": 1.56,
+  "confidence": 0.7
+ },
+ "CUnit": {
+  "score": 1.36,
+  "confidence": 0.72
+ },
+ "Bats": {
+  "score": 1.55,
+  "confidence": 0.63
+ },
+ "Go testing": {
+  "score": 2.84,
+  "confidence": 0.48
+ },
+ "shunit2": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "Behave": {
+  "score": 1.85,
+  "confidence": 0.7
+ },
+ "doctest": {
+  "score": 2.22,
+  "confidence": 0.68
+ },
+ "Hspec": {
+  "score": 1.08,
+  "confidence": 0.78
+ },
+ "Tasty": {
+  "score": 1.09,
+  "confidence": 0.48
+ },
+ "CppUTest": {
+  "score": 1.45,
+  "confidence": 0.7
+ },
+ "Unity": {
+  "score": 1.68,
+  "confidence": 0.57
+ },
+ "cmocka": {
+  "score": 1.54,
+  "confidence": 0.66
+ },
+ "Greatest": {
+  "score": 2.27,
+  "confidence": 0.25
+ },
+ "Boost.Test": {
+  "score": 1.61,
+  "confidence": 0.67
+ },
+ "nose": {
+  "score": 2.29,
+  "confidence": 0.62
+ },
+ "SmallCheck": {
+  "score": 0.79,
+  "confidence": 0.78
+ },
+ "KUnit": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "Check": {
+  "score": 2.28,
+  "confidence": 0.24
+ },
+ "Criterion": {
+  "score": 1.32,
+  "confidence": 0.69
+ },
+ "fast-check": {
+  "score": 1.32,
+  "confidence": 0.74
+ },
+ "kselftest": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "Linux Test Project": {
+  "score": 1.12,
+  "confidence": 0.66
+ },
+ "ATF": {
+  "score": 1.68,
+  "confidence": 0.55
+ },
+ "SpecFlow": {
+  "score": 1.85,
+  "confidence": 0.72
+ },
+ "Nightwatch.js": {
+  "score": 1.84,
+  "confidence": 0.75
+ },
+ "Protractor": {
+  "score": 1.76,
+  "confidence": 0.72
+ },
+ "testthat": {
+  "score": 2.16,
+  "confidence": 0.7
+ },
+ "Pester": {
+  "score": 1.72,
+  "confidence": 0.61
+ },
+ "LeanCheck": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "falsify": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "sydtest": {
+  "score": 0.97,
+  "confidence": 0.65
+ },
+ "Sandwich": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "Chell": {
+  "score": 1.16,
+  "confidence": 0.41
+ },
+ "shelltestrunner": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "AC-MiniTest": {
+  "score": 1.87,
+  "confidence": 0.38
+ },
+ "tasty-bdd": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "polysemy-test": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "skeletest": {
+  "score": 1.26,
+  "confidence": 0.35
+ },
+ "Busted": {
+  "score": 1.67,
+  "confidence": 0.58
+ },
+ "Kyua": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "illumos ctests": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Sharness": {
+  "score": 1.64,
+  "confidence": 0.57
+ },
+ "ShellSpec": {
+  "score": 1.07,
+  "confidence": 0.75
+ },
+ "DejaGnu": {
+  "score": 1.2,
+  "confidence": 0.68
+ },
+ "GCC testsuite": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Autotest": {
+  "score": 1.59,
+  "confidence": 0.58
+ },
+ "CxxTest": {
+  "score": 1.26,
+  "confidence": 0.76
+ },
+ "ERT": {
+  "score": 1.65,
+  "confidence": 0.56
+ },
+ "tcltest": {
+  "score": 0.84,
+  "confidence": 0.76
+ }
+}

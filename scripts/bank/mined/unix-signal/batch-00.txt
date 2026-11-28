@@ -1,0 +1,444 @@
+## source: src/linux/include/uapi/asm-generic/signal.h (registry lines)
+SIGABRT
+SIGALRM
+SIGBUS
+SIGCHLD
+SIGCONT
+SIGFPE
+SIGHUP
+SIGILL
+SIGINT
+SIGIO
+SIGIOT
+SIGKILL
+SIGLOST
+SIGPIPE
+SIGPOLL
+SIGPROF
+SIGPWR
+SIGQUIT
+SIGRTMAX
+SIGRTMIN
+SIGSEGV
+SIGSTKFLT
+SIGSTKSZ
+SIGSTOP
+SIGSYS
+SIGTERM
+SIGTRAP
+SIGTSTP
+SIGTTIN
+SIGTTOU
+SIGUNUSED
+SIGURG
+SIGUSR1
+SIGUSR2
+SIGVTALRM
+SIGWINCH
+SIGXCPU
+SIGXFSZ
+## source: src/freebsd-signal/sys/sys/signal.h (registry lines)
+SIGABRT
+SIGALRM
+SIGBUS
+SIGCHLD
+SIGCONT
+SIGEMT
+SIGFPE
+SIGHUP
+SIGILL
+SIGINFO
+SIGINT
+SIGIO
+SIGIOT
+SIGKILL
+SIGLIBRT
+SIGLWP
+SIGPIPE
+SIGPROF
+SIGQUIT
+SIGRTMAX
+SIGRTMIN
+SIGSEGV
+SIGSTOP
+SIGSYS
+SIGTERM
+SIGTHR
+SIGTRAP
+SIGTSTP
+SIGTTIN
+SIGTTOU
+SIGURG
+SIGUSR1
+SIGUSR2
+SIGVTALRM
+SIGWINCH
+SIGXCPU
+SIGXFSZ
+## source: src/xnu/bsd/sys/signal.h (registry lines)
+SIGABRT
+SIGALRM
+SIGBUS
+SIGCHLD
+SIGCONT
+SIGEMT
+SIGFPE
+SIGHUP
+SIGILL
+SIGINFO
+SIGINT
+SIGIO
+SIGIOT
+SIGKILL
+SIGPIPE
+SIGPOLL
+SIGPROF
+SIGQUIT
+SIGSEGV
+SIGSTKSZ
+SIGSTOP
+SIGSYS
+SIGTERM
+SIGTRAP
+SIGTSTP
+SIGTTIN
+SIGTTOU
+SIGURG
+SIGUSR1
+SIGUSR2
+SIGVTALRM
+SIGWINCH
+SIGXCPU
+SIGXFSZ
+## source: src/illumos-gate/usr/src/uts/common/sys/signal.h (registry lines)
+SIGSTKSZ
+## source: kernel (head nouns: signal)
+    44  fatal signal
+    30  video signal
+    18  audio signal
+    17  reset signal
+    14  image signal
+    13  output signal
+    13  clock signal
+    12  send signal
+    12  sending signal
+    12  used signal
+     9  we signal
+     9  input signal
+     9  digital signal
+     8  received signal
+     8  set signal
+     8  pending signal
+     8  exit_signal
+     7  __exit_signal
+     7  also signal
+     7  valid_signal
+     7  interrupt signal
+     7  pwm signal
+     6  flag signal
+     6  delivering signal
+     6  receive signal
+     6  data signal
+     6  deliver signal
+     5  handle signal
+     5  timeout signal
+     5  case signal
+     5  kernel signal
+     5  control signal
+     5  pending fatal signal
+     5  interrupted signal
+     5  pdeath_signal
+     5  allow signal
+     5  gpio signal
+     5  analog video signal
+     4  bit signal
+     4  both signal
+     4  zero signal
+     4  chain_signal
+     4  NL80211_STA_INFO_SIGNAL
+     4  via signal
+     4  analog signal
+     4  tv signal
+     4  but signal
+     4  blocked signal
+     4  driver signal
+     4  linux signal
+     4  kill signal
+     4  check signal
+     4  non-fatal signal
+     4  process signal
+     4  than signal
+     4  shared signal
+     4  sends signal
+     4  fake signal
+     4  pelt signal
+     4  irq signal
+     4  contains signal
+     4  hardware signal
+     4  wakeup signal
+     4  device signal
+     4  sync signal
+     4  vsync signal
+     4  level signal
+     4  enable signal
+     4  loss signal
+     4  ready signal
+     3  invalid signal
+     3  MPTCP_PM_ADDR_FLAG_SIGNAL
+     3  congestion signal
+     3  always signal
+     3  available signal
+     3  ack_signal
+     3  NL80211_STA_INFO_CHAIN_SIGNAL
+     3  avg_ack_signal
+     3  error signal
+     3  internal signal
+     3  SIGEV_SIGNAL
+     3  default signal
+     3  ignore signal
+     3  return signal
+     3  generate signal
+     3  AUDIT_CLASS_SIGNAL
+     3  size signal
+     3  sigbus signal
+     3  valid signal
+     3  V4L2_IN_ST_NO_SIGNAL
+     3  eventfd signal
+     3  receiving signal
+     3  external signal
+     3  pps signal
+     3  LANDLOCK_SCOPE_SIGNAL
+     3  due signal
+     3  standard signal
+     3  eventfd_signal
+     3  real signal
+     3  no_notify_signal
+     3  dequeue_signal
+     3  enoent signal
+     3  code signal
+     3  allow_signal
+     3  up signal
+     3  TIF_NOTIFY_SIGNAL
+     3  delivered signal
+     3  timer signal
+     3  returns signal
+     3  unblocked signal
+     3  queued signal
+     3  since signal
+     3  completion signal
+     3  like signal
+     3  posix_timer_queue_signal
+     3  whether signal
+     3  bpf_task_work_schedule_signal
+     3  busy signal
+     3  devices signal
+     3  request signal
+     3  trigger signal
+     3  sigsegv signal
+     3  low signal
+     3  teletext signal
+     3  rds signal
+     3  vid signal
+     3  bus signal
+     3  ir signal
+     3  utilization signal
+     3  chip enable signal
+     3  select signal
+     3  received audio signal
+     3  also contains signal
+     3  pure signal
+     3  leaving signal
+     3  subwoofer signal
+     3  out reset signal
+     2  into signal
+     2  mptcp_pm_rm_addr_signal
+     2  mptcp_pm_should_add_signal
+     2  MPTCP_ADD_ADDR_SIGNAL
+     2  addr_signal
+     2  clear signal
+     2  mptcp_pm_add_addr_signal
+     2  mptcp_pm_should_rm_signal
+     2  mptcpi_add_addr_signal
+     2  call signal
+     2  thread signal
+     2  update signal
+     2  NL80211_BSS_CHAIN_SIGNAL
+     2  is_valid_ack_signal
+     2  NL80211_ATTR_ACK_SIGNAL
+     2  int signal
+     2  last_signal
+     2  T_SIGNAL
+     2  ave_beacon_signal
+     2  last_cqm_event_signal
+     2  NL80211_STA_INFO_ACK_SIGNAL
+     2  last_ack_signal
+     2  count_beacon_signal
+     2  max_signal
+     2  frame signal
+     2  average signal
+     2  indicate signal
+     2  sys_pidfd_send_signal
+     2  blocking signal
+     2  current signal
+     2  setting signal
+     2  DPLL_PIN_OPERSTATE_NO_SIGNAL
+     2  pin signal
+     2  bpf_send_signal
+     2  CODA_SIGNAL
+     2  rfkill signal
+     2  interlaced signal
+     2  coredump_signal
+     2  PIDFD_INFO_COREDUMP_SIGNAL
+     2  pidfd_send_signal
+     2  generated signal
+     2  periodic signal
+     2  catch signal
+     2  needed signal
+     2  audit_signal
+     2  stopped signal
+     2  common signal
+     2  certain signal
+     2  file signal
+     2  share signal
+     2  prepare_signal
+     2  next_signal
+     2  sigio signal
+     2  real-time signal
+     2  eagain signal
+     2  either signal
+     2  operation also signal
+     2  fence signal
+     2  would signal
+     2  got signal
+     2  stack signal
+     2  caught signal
+     2  unshare signal
+     2  unsharing signal
+     2  force signal
+     2  stop signal
+     2  record signal
+     2  putting signal
+     2  let signal
+     2  get_signal
+     2  least signal
+     2  synchronous signal
+     2  continue signal
+     2  queue signal
+     2  posixtimer_deliver_signal
+     2  called signal
+     2  value signal
+     2  active signal
+     2  see signal
+     2  uprobe_deny_signal
+     2  ignored signal
+     2  TWA_SIGNAL
+     2  set_notify_signal
+     2  pthread_cond_signal
+     2  _TIF_NOTIFY_SIGNAL
+     2  pressure signal
+     2  psi signal
+     2  prevent signal
+     2  actual signal
+     2  sigtrap signal
+     2  state signal
+     2  syscall signal
+     2  special signal
+     2  handling signal
+     2  required signal
+     2  complete signal
+     2  various signal
+     2  many signal
+     2  unless signal
+     2  whose signal
+     2  hpd signal
+     2  pi image signal
+     2  memory-to-memory image signal
+     2  test signal
+     2  rockchip image signal
+     2  hsync signal
+     2  receiver signal
+     2  screen signal
+     2  wide screen signal
+     2  beeping signal
+     2  handler signal
+     2  calibrate signal
+     2  channel signal
+     2  gated clock signal
+     2  four signal
+     2  PHYE_LOSS_OF_SIGNAL
+     2  scsi signal
+     2  line signal
+     2  bad signal
+     2  external clock signal
+     2  dma_fence_signal
+     2  eintr signal
+     2  mechanism signal
+     2  bandwidth signal
+     2  counter signal
+     2  interrupts signal
+     2  system signal
+     2  controls signal
+     2  high signal
+     2  measures signal
+     2  carrier signal
+     2  posix signal
+     2  example signal
+     2  course signal
+     2  aarch64 linux signal
+     2  changed via signal
+     2  configures signal
+     2  pal signal
+     2  problems like signal
+     2  outgoing video signal
+     2  stereo audio signal
+     2  bilingual audio signal
+     2  rf signal
+     2  provided signal
+     2  mixed signal
+     2  combines signal
+     2  phy reset signal
+     2  correspond signal
+## source: src/freebsd (head nouns: signal)
+     7  pthread_cond_signal
+     4  xr signal
+     3  set signal
+     3  but signal
+     2  synchronous signal
+     2  catching signal
+     2  pp synchronous signal
+     2  ta signal
+     2  queue signal
+     2  are signal
+     2  value signal
+     2  asynchronous signal
+     2  non-async signal
+     2  send signal
+     2  unsupported signal
+     2  sends signal
+     2  pp signal
+     2  pending signal
+     2  stop signal
+     2  used signal
+     2  erestart signal
+     2  eintr signal
+     2  receive signal
+## source: src/cpython (head nouns: signal)
+     4  set signal
+     4  user signal
+     4  send_signal
+     4  send signal
+     4  raised signal
+     3  interrupted signal
+     3  sends signal
+     3  terminated signal
+     3  python signal
+     2  unix signal
+     2  import signal
+     2  handling signal
+     2  called signal
+     2  map signal
+     2  exceptions signal
+     2  raise_signal
+     2  current signal
+     2  receives signal
+     2  used signal

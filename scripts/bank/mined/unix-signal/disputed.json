@@ -1,0 +1,26 @@
+[
+ {
+  "name": "SIGPIPE",
+  "a": {
+   "name": "SIGPIPE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/linux/include/uapi/asm-generic/signal.h: SIGPIPE",
+   "why": "write to a closed pipe, widely known"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SIGPOLL",
+  "a": {
+   "name": "SIGPOLL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/linux/include/uapi/asm-generic/signal.h: SIGPOLL",
+   "why": "listed separately by scope; on Linux it is a define of SIGIO, so the owner may merge it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

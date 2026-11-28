@@ -1,0 +1,40 @@
+[
+ {
+  "name": "longest repeating subsequence",
+  "a": {
+   "name": "longest repeating subsequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "longest_repeating_subsequence (TheAlgorithms Python)",
+   "why": "named LCS variant, deep internals"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "wildcard matching",
+  "a": null,
+  "b": {
+   "name": "wildcard matching",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wildcard_matching (Python)",
+   "why": "named string DP problem"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "regex matching",
+  "a": null,
+  "b": {
+   "name": "regex matching",
+   "aliases": [
+    "regex match"
+   ],
+   "judge": "race",
+   "evidence": "regex_match (Python)",
+   "why": "named string DP problem"
+  },
+  "batch": "batch-00.txt"
+ }
+]

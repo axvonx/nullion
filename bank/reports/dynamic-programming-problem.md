@@ -1,0 +1,157 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: algorithm, problem.
+
+## dynamic-programming-problem
+
+26 candidates; 4 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| knapsack problem | 0 | 2155 | 1044 | 0.80 | npe | counts | off-by-one | — |
+| partition problem ⚠ counts said npe | 0 | 770 | 507 | 0.80 | race | judge (override) | race | — |
+| edit distance | 0 | 206 | 483 | 0.77 | npe | counts | off-by-one | — |
+| subset sum | 0 | 265 | 275 | 0.75 | npe | counts | leak | — |
+| Viterbi algorithm | 0 | 305 | 140 | 0.72 | womm | pin | npe | — |
+| longest common subsequence | 0 | 182 | 148 | 0.69 | npe | counts | off-by-one | — |
+| Bellman–Ford | 0 | 39 | 79 | 0.54 | leak | counts | leak | — |
+| Smith–Waterman | 0 | 59 | 19 | 0.48 | womm | pin | race | — |
+| longest increasing subsequence ⚠ counts said leak | 0 | 24 | 42 | 0.47 | heisenbug | judge (override) | heisenbug | — |
+| Floyd–Warshall | 0 | 24 | 35 | 0.46 | leak | counts | npe | — |
+| integer partition ⚠ counts said leak | 0 | 25 | 28 | 0.45 | heisenbug | judge (override) | heisenbug | — |
+| Needleman–Wunsch | 0 | 22 | 23 | 0.42 | womm | pin | npe | — |
+| unbounded knapsack | 0 | 27 | 17 | 0.42 | leak | counts | race | — |
+| longest common substring | 0 | 18 | 23 | 0.41 | leak | counts | leak | — |
+| shortest common supersequence | 0 | 26 | 8 | 0.37 | leak | counts | race | — |
+| optimal binary search tree | 0 | 12 | 16 | 0.36 | leak | counts | leak | — |
+| matrix chain multiplication | 0 | 7 | 9 | 0.29 | race | judge | race | — |
+| coin change | 0 | 3 | 3 | 0.19 | off-by-one | judge | off-by-one | — |
+| word break | 0 | 0 | 8 | 0.14 | leak | judge | leak | — |
+| regex matching | 0 | 0 | 8 | 0.14 | race | judge | race | — |
+| egg dropping problem | 0 | 1 | 1 | 0.09 | npe | judge | npe | — |
+| wildcard matching | 0 | 0 | 3 | 0.09 | race | judge | race | — |
+| longest palindromic subsequence | 0 | 0 | 2 | 0.07 | leak | judge | leak | — |
+| rod cutting | 0 | 0 | 1 | 0.04 | off-by-one | judge | off-by-one | — |
+| palindrome partitioning ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| longest repeating subsequence | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): partition problem (counts said npe, now race), longest increasing subsequence (counts said leak, now heisenbug), integer partition (counts said leak, now heisenbug)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## dynamic-programming-problem
+_Name a dynamic programming problem_
+
+Works on my machine:
+- [ ] Smith–Waterman
+- [ ] Viterbi algorithm
+- [ ] Needleman–Wunsch
+- [ ] egg dropping problem
+- [ ] other: 
+
+Bit Flip:
+- [ ] longest repeating subsequence
+- [ ] shortest common supersequence
+- [ ] integer partition
+- [ ] palindrome partitioning
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 540 |
+| harvest | done | 9 |
+| filter | done | 72 |
+| compare | done | 0 |
+| escalate | done | 23 |
+| merge | done | 13 |
+| obvious | done | 50 |
+| recall | failed | 210 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Pipeline report
+
+Generated 2026-11-28 17:54 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage links failed: design/links/proposed/dynamic-programming-problem.json is missing or invalid after two tries (see logs/links.log)**
+
+Needs a human look:
+- scripts/bank/plans/dynamic-programming-problem.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (longest repeating subsequence; Smith–Waterman, Viterbi algorithm, Needleman–Wunsch): the owner vets them
+- scripts/bank/obvious-draft/dynamic-programming-problem.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 24, pass B kept 25 of 369 harvested lines |
+| obvious coverage | PASS | 27/27 obvious answers accepted |
+| head recall | PASS | 56/58 real probe answers playable (97%); 0 Inbox-only, 2 added to the Inbox; misses: Weighted edit distance, Multiple sequence alignment (design/recall/dynamic-programming-problem-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| answer count | PASS | 60 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 2 | 2 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 10 | 10 |
+| Memory leak | 8 | 8 |
+| Race condition | 14 | 14 |
+| Heisenbug | 22 | 22 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 2.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## dynamic-programming-problem
+_Name a dynamic programming problem_
+
+Works on my machine:
+- [ ] Smith–Waterman
+- [ ] Viterbi algorithm
+- [ ] Needleman–Wunsch
+- [ ] egg dropping problem
+- [ ] other: 
+
+Bit Flip:
+- [ ] longest repeating subsequence
+- [ ] shortest common supersequence
+- [ ] integer partition
+- [ ] palindrome partitioning
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 540 |
+| harvest | done | 9 |
+| filter | done | 72 |
+| compare | done | 0 |
+| escalate | done | 23 |
+| merge | done | 13 |
+| obvious | done | 50 |
+| recall | done | 17 |
+| dupes | done | 0 |
+| links | failed | 9 |
+| precision | pending |  |
+| report | pending |  |

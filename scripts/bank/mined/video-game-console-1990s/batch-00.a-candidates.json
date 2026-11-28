@@ -1,0 +1,40 @@
+{
+  "video-game-console-1990s": [
+    {"name": "Nintendo 64", "aliases": ["N64"], "judge": "off-by-one", "evidence": "n64 (file name, mamedev/mame nintendo)", "why": "Nintendo's 1996 home console; the abbreviation is a plain alias"},
+    {"name": "Super Nintendo Entertainment System", "aliases": ["SNES", "Super NES", "Super Famicom"], "judge": "off-by-one", "evidence": "Nintendo - Super Nintendo Entertainment System (libretro dat file name); snes (file name, mamedev/mame nintendo)", "why": "Nintendo's 1990 home console; Super Famicom is its Japanese name and the scope lists it as an alias"},
+    {"name": "PlayStation", "aliases": ["PS1"], "judge": "off-by-one", "evidence": "ps1 (file name, libretro-database/dat)", "why": "Sony's 1994 home console; the file name is its common abbreviation"},
+    {"name": "Sega Saturn", "aliases": ["Saturn"], "judge": "npe", "evidence": "Sega - Saturn (file name, libretro-database/dat)", "why": "Sega's 1994 home console; many know it by name"},
+    {"name": "Virtual Boy", "aliases": ["vboy"], "judge": "npe", "evidence": "vboy (file name, mamedev/mame nintendo)", "why": "Nintendo's 1995 tabletop console; the file name is an abbreviation of it"},
+    {"name": "Amiga CD32", "aliases": ["CD32", "Commodore CD32"], "judge": "leak", "evidence": "Commodore - CD32 (file name, libretro-database/dat)", "why": "Commodore's 1993 CD console; the listing's CD32 name is a binding of the same console"},
+    {"name": "Neo Geo AES", "aliases": [], "judge": "npe", "evidence": "SNK - Neo Geo (file name, libretro-database/dat; the AES is the home console of that system)", "why": "SNK's 1990 home console, the home side of the Neo Geo platform"},
+    {"name": "Neo Geo CD", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "SNK's 1994 CD-based home console"},
+    {"name": "Dreamcast", "aliases": [], "judge": "off-by-one", "evidence": "memory (no source)", "why": "Sega's 1998 home console; scope example"},
+    {"name": "Game Gear", "aliases": [], "judge": "off-by-one", "evidence": "memory (no source)", "why": "Sega's 1990 handheld console; scope example"},
+    {"name": "Atari Jaguar", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "Atari's 1993 home console and commercial failure; scope example"},
+    {"name": "3DO", "aliases": ["3DO Interactive Multiplayer"], "judge": "npe", "evidence": "memory (no source)", "why": "Panasonic's 1993 CD console licensed by 3DO Company; scope example"},
+    {"name": "Philips CD-i", "aliases": ["CD-i"], "judge": "leak", "evidence": "memory (no source)", "why": "Philips's 1991 multimedia console; scope example"},
+    {"name": "Pioneer LaserActive", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "Pioneer's 1994 laserdisc-based console; scope example"},
+    {"name": "Sega Nomad", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "Sega's 1995 handheld Genesis; scope example"},
+    {"name": "Bandai Pippin", "aliases": ["Apple Pippin"], "judge": "race", "evidence": "memory (no source)", "why": "Bandai's 1995 multimedia console, licensed from Apple; scope example"},
+    {"name": "FM Towns Marty", "aliases": ["Marty"], "judge": "race", "evidence": "memory (no source)", "why": "Fujitsu's 1993 PC-based console; scope example"},
+    {"name": "Tiger Game.com", "aliases": ["Game.com"], "judge": "race", "evidence": "memory (no source)", "why": "Tiger Electronics's 1997 handheld; scope example"},
+    {"name": "Sega Pico", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "Sega's 1993 educational console; scope example"},
+    {"name": "Amstrad GX4000", "aliases": ["GX4000"], "judge": "race", "evidence": "memory (no source)", "why": "Amstrad's 1990 console, a commercial failure; scope example"},
+    {"name": "PC-FX", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "NEC's 1994 Japanese PC-based console; scope example"},
+    {"name": "Casio Loopy", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "Casio's 1995 Japanese console with a printer; scope example"},
+    {"name": "Bandai Playdia", "aliases": ["Playdia"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "Bandai's 1996 Japanese interactive console; scope example"},
+    {"name": "Super A'Can", "aliases": ["Super Acan"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "Hartung's 1994 Super NES clone console; scope example"},
+    {"name": "WonderSwan", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "Bandai's 1999 Japanese handheld console; in scope by release date and handheld kind"},
+    {"name": "Neo Geo Pocket", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "SNK's 1998 handheld console; in scope by release date and handheld kind"}
+  ],
+  "womm_candidates": [
+    {"name": "Atari Jaguar", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "the failed 64-bit console players reach for as obscure; the cliché pick"},
+    {"name": "Philips CD-i", "aliases": ["CD-i"], "judge": "leak", "evidence": "memory (no source)", "why": "the CD multimedia console everyone thinks is a clever hidden answer"},
+    {"name": "Sega Pico", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "the educational Sega console players name to seem deep"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Casio Loopy", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "a printer console for girls in Japan, a delightful surprise"},
+    {"name": "Bandai Playdia", "aliases": ["Playdia"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "a CD-ROM interactive console most people have never heard of"},
+    {"name": "Super A'Can", "aliases": ["Super Acan"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "a Super NES clone from Hartung, a delightful deep cut"}
+  ]
+}

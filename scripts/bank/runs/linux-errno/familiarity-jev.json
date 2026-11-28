@@ -1,0 +1,594 @@
+{
+ "EACCES": {
+  "score": 4.0,
+  "confidence": 0.43
+ },
+ "EAGAIN": {
+  "score": 3.47,
+  "confidence": 0.57
+ },
+ "EEXIST": {
+  "score": 3.74,
+  "confidence": 0.49
+ },
+ "EINTR": {
+  "score": 3.37,
+  "confidence": 0.62
+ },
+ "EINVAL": {
+  "score": 4.07,
+  "confidence": 0.46
+ },
+ "EIO": {
+  "score": 3.35,
+  "confidence": 0.56
+ },
+ "ENOENT": {
+  "score": 4.39,
+  "confidence": 0.56
+ },
+ "ENOMEM": {
+  "score": 4.25,
+  "confidence": 0.54
+ },
+ "EPERM": {
+  "score": 4.01,
+  "confidence": 0.43
+ },
+ "E2BIG": {
+  "score": 2.11,
+  "confidence": 0.58
+ },
+ "EBADF": {
+  "score": 3.4,
+  "confidence": 0.6
+ },
+ "EBUSY": {
+  "score": 3.47,
+  "confidence": 0.54
+ },
+ "ECHILD": {
+  "score": 2.84,
+  "confidence": 0.62
+ },
+ "EDOM": {
+  "score": 2.74,
+  "confidence": 0.5
+ },
+ "EFAULT": {
+  "score": 3.32,
+  "confidence": 0.6
+ },
+ "EISDIR": {
+  "score": 2.4,
+  "confidence": 0.59
+ },
+ "EMFILE": {
+  "score": 2.78,
+  "confidence": 0.65
+ },
+ "ENODEV": {
+  "score": 2.9,
+  "confidence": 0.65
+ },
+ "ENOSPC": {
+  "score": 3.53,
+  "confidence": 0.54
+ },
+ "ENOTDIR": {
+  "score": 3.01,
+  "confidence": 0.59
+ },
+ "EPIPE": {
+  "score": 3.6,
+  "confidence": 0.54
+ },
+ "EROFS": {
+  "score": 2.28,
+  "confidence": 0.5
+ },
+ "ESRCH": {
+  "score": 3.42,
+  "confidence": 0.56
+ },
+ "EXDEV": {
+  "score": 2.12,
+  "confidence": 0.6
+ },
+ "EADDRINUSE": {
+  "score": 3.64,
+  "confidence": 0.52
+ },
+ "ECANCELED": {
+  "score": 2.31,
+  "confidence": 0.6
+ },
+ "ECONNABORTED": {
+  "score": 2.56,
+  "confidence": 0.57
+ },
+ "ECONNREFUSED": {
+  "score": 4.26,
+  "confidence": 0.56
+ },
+ "ECONNRESET": {
+  "score": 4.04,
+  "confidence": 0.48
+ },
+ "EDQUOT": {
+  "score": 1.3,
+  "confidence": 0.69
+ },
+ "EHOSTUNREACH": {
+  "score": 3.68,
+  "confidence": 0.52
+ },
+ "EINPROGRESS": {
+  "score": 2.61,
+  "confidence": 0.64
+ },
+ "ELOOP": {
+  "score": 1.97,
+  "confidence": 0.48
+ },
+ "ENAMETOOLONG": {
+  "score": 2.58,
+  "confidence": 0.55
+ },
+ "ENETUNREACH": {
+  "score": 2.72,
+  "confidence": 0.68
+ },
+ "ENOSYS": {
+  "score": 2.32,
+  "confidence": 0.6
+ },
+ "ENOTEMPTY": {
+  "score": 2.68,
+  "confidence": 0.52
+ },
+ "EOPNOTSUPP": {
+  "score": 2.04,
+  "confidence": 0.63
+ },
+ "ETIMEDOUT": {
+  "score": 3.75,
+  "confidence": 0.48
+ },
+ "EFBIG": {
+  "score": 2.68,
+  "confidence": 0.55
+ },
+ "EMLINK": {
+  "score": 1.09,
+  "confidence": 0.7
+ },
+ "ENFILE": {
+  "score": 1.29,
+  "confidence": 0.68
+ },
+ "ENOEXEC": {
+  "score": 1.61,
+  "confidence": 0.6
+ },
+ "ENOTTY": {
+  "score": 1.93,
+  "confidence": 0.47
+ },
+ "ENXIO": {
+  "score": 1.88,
+  "confidence": 0.5
+ },
+ "ERANGE": {
+  "score": 3.05,
+  "confidence": 0.54
+ },
+ "ESPIPE": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "ETXTBSY": {
+  "score": 1.23,
+  "confidence": 0.69
+ },
+ "EADDRNOTAVAIL": {
+  "score": 2.67,
+  "confidence": 0.65
+ },
+ "EAFNOSUPPORT": {
+  "score": 1.58,
+  "confidence": 0.6
+ },
+ "EALREADY": {
+  "score": 2.3,
+  "confidence": 0.61
+ },
+ "EBADFD": {
+  "score": 1.5,
+  "confidence": 0.6
+ },
+ "EBADMSG": {
+  "score": 1.62,
+  "confidence": 0.58
+ },
+ "EDEADLK": {
+  "score": 1.85,
+  "confidence": 0.52
+ },
+ "EDESTADDRREQ": {
+  "score": 1.15,
+  "confidence": 0.68
+ },
+ "EFSCORRUPTED": {
+  "score": 1.32,
+  "confidence": 0.64
+ },
+ "EHOSTDOWN": {
+  "score": 2.42,
+  "confidence": 0.57
+ },
+ "EHWPOISON": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "EIDRM": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ "EISCONN": {
+  "score": 1.95,
+  "confidence": 0.45
+ },
+ "EKEYEXPIRED": {
+  "score": 1.2,
+  "confidence": 0.64
+ },
+ "EKEYREVOKED": {
+  "score": 0.93,
+  "confidence": 0.69
+ },
+ "EMSGSIZE": {
+  "score": 2.18,
+  "confidence": 0.62
+ },
+ "ENETDOWN": {
+  "score": 2.24,
+  "confidence": 0.54
+ },
+ "ENETRESET": {
+  "score": 1.61,
+  "confidence": 0.63
+ },
+ "ENOBUFS": {
+  "score": 2.14,
+  "confidence": 0.62
+ },
+ "ENODATA": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "ENOKEY": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "ENOLCK": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "ENOMEDIUM": {
+  "score": 0.75,
+  "confidence": 0.61
+ },
+ "ENOPROTOOPT": {
+  "score": 1.65,
+  "confidence": 0.58
+ },
+ "ENOTCONN": {
+  "score": 2.34,
+  "confidence": 0.6
+ },
+ "ENOTSOCK": {
+  "score": 1.94,
+  "confidence": 0.6
+ },
+ "EOWNERDEAD": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "EPROTO": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "EPROTONOSUPPORT": {
+  "score": 1.79,
+  "confidence": 0.52
+ },
+ "EPROTOTYPE": {
+  "score": 1.37,
+  "confidence": 0.64
+ },
+ "ESHUTDOWN": {
+  "score": 1.63,
+  "confidence": 0.57
+ },
+ "ESOCKTNOSUPPORT": {
+  "score": 2.08,
+  "confidence": 0.41
+ },
+ "ESTALE": {
+  "score": 1.68,
+  "confidence": 0.57
+ },
+ "ETIME": {
+  "score": 1.58,
+  "confidence": 0.58
+ },
+ "ENOTSUPP": {
+  "score": 1.99,
+  "confidence": 0.43
+ },
+ "ENOTBLK": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "ERESTART": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "EIOCBQUEUED": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "EJUKEBOX": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "ENOGRACE": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "ENOIOCTLCMD": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "ENOPARAM": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "ENOTSYNC": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "EOPENSTALE": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "EPROBE_DEFER": {
+  "score": 1.05,
+  "confidence": 0.68
+ },
+ "ERESTARTNOHAND": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "ERESTARTNOINTR": {
+  "score": 0.81,
+  "confidence": 0.59
+ },
+ "ERESTARTSYS": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "ESERVERFAULT": {
+  "score": 3.55,
+  "confidence": 0.09
+ },
+ "ETOOSMALL": {
+  "score": 2.01,
+  "confidence": 0.38
+ },
+ "EADV": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "EBADE": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "EBADR": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "EBADRQC": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "EBADSLT": {
+  "score": 1.16,
+  "confidence": 0.6
+ },
+ "EBFONT": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "ECHRNG": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "ECOMM": {
+  "score": 1.13,
+  "confidence": 0.69
+ },
+ "EDOTDOT": {
+  "score": 1.41,
+  "confidence": 0.48
+ },
+ "EFSBADCRC": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "EISNAM": {
+  "score": 1.08,
+  "confidence": 0.48
+ },
+ "EKEYREJECTED": {
+  "score": 0.97,
+  "confidence": 0.66
+ },
+ "EL2HLT": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "EL2NSYNC": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "EL3HLT": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "EL3RST": {
+  "score": 0.85,
+  "confidence": 0.55
+ },
+ "ELIBACC": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "ELIBBAD": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "ELIBEXEC": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "ELIBMAX": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "ELIBSCN": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "ELNRNG": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "EMEDIUMTYPE": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "EMULTIHOP": {
+  "score": 0.85,
+  "confidence": 0.68
+ },
+ "ENAVAIL": {
+  "score": 1.09,
+  "confidence": 0.66
+ },
+ "ENOANO": {
+  "score": 1.37,
+  "confidence": 0.29
+ },
+ "ENOCSI": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "ENOLINK": {
+  "score": 0.76,
+  "confidence": 0.73
+ },
+ "ENOMSG": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "ENONET": {
+  "score": 1.37,
+  "confidence": 0.66
+ },
+ "ENOPKG": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "ENOSR": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "ENOSTR": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "ENOTNAM": {
+  "score": 1.1,
+  "confidence": 0.44
+ },
+ "ENOTUNIQ": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "EREMCHG": {
+  "score": 1.2,
+  "confidence": 0.6
+ },
+ "EREMOTE": {
+  "score": 1.6,
+  "confidence": 0.49
+ },
+ "EREMOTEIO": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "ESRMNT": {
+  "score": 1.1,
+  "confidence": 0.46
+ },
+ "ESTRPIPE": {
+  "score": 1.28,
+  "confidence": 0.36
+ },
+ "EUCLEAN": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "EUNATCH": {
+  "score": 1.96,
+  "confidence": 0.01
+ },
+ "EXFULL": {
+  "score": 1.77,
+  "confidence": 0.36
+ },
+ "EBADCOOKIE": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "EBADHANDLE": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "EBADTYPE": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "ERESTART_RESTARTBLOCK": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "EPFNOSUPPORT": {
+  "score": 1.72,
+  "confidence": 0.5
+ },
+ "ERFKILL": {
+  "score": 3.37,
+  "confidence": 0.33
+ },
+ "ETOOMANYREFS": {
+  "score": 1.32,
+  "confidence": 0.65
+ },
+ "EUSERS": {
+  "score": 2.21,
+  "confidence": 0.26
+ }
+}

@@ -1,0 +1,16 @@
+--- gemini via claude:claude-haiku-5-5 call, 41s, exit 0, prompt 3971 chars, stdout 981 chars
+[11:52:29] Kept 13, low 0, dropped 0. Every dispute is a member, so none went to the Inbox for a person.
+
+Anjuta appeared in both batch-01 and batch-02, so the file has 12 unique entries.
+
+Files written:
+- `scripts/bank/mined/ide/resolved-candidates.json`: 12 entries. juCi++ carries the alias `jucipp`.
+- `scripts/bank/mined/ide/resolved-aliases.json`: `{}`.
+
+Where the evidence came from:
+- **Source-backed:** juCi++ (`jucipp`), CPEditor (`cpeditor`), DrJava (`drjava`), Lazarus (`lazarus`).
+- **No source line, kept under the rule's "memory (no source)" allowance:** IntelliJ IDEA, Visual Studio, KDevelop, Anjuta, Think C, Symbolics Genera, Pharo and Squeak. Each one is named in the scope spec's own examples, which is why I kept it.
+
+I didn't check the bank file for existing ide entries, so the merge step should still catch any duplicate. I also couldn't validate the JSON with `python3`, since this session has no shell. Both files are plain objects I checked by reading.
+
+

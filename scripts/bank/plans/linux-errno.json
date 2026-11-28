@@ -1,0 +1,62 @@
+{
+ "sparse": [
+  {
+   "repo": "torvalds/linux",
+   "dir": "linux",
+   "paths": [
+    "include/uapi/asm-generic/errno-base.h",
+    "include/uapi/asm-generic/errno.h",
+    "include/linux/errno.h"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/linux",
+   "file": "include/uapi/asm-generic/errno-base.h",
+   "regex": "^#define\\s+(E[A-Z0-9_]+)\\b"
+  },
+  {
+   "tree": "src/linux",
+   "file": "include/uapi/asm-generic/errno.h",
+   "regex": "^#define\\s+(E[A-Z0-9_]+)\\b"
+  },
+  {
+   "tree": "src/linux",
+   "file": "include/linux/errno.h",
+   "regex": "^#define\\s+(E[A-Z0-9_]+)\\b"
+  }
+ ],
+ "covers": {
+  "POSIX base": [
+   "src/linux/include/uapi/asm-generic/errno-base.h",
+   "src/linux/include/uapi/asm-generic/errno.h"
+  ],
+  "Filesystem and storage": [
+   "src/linux/include/uapi/asm-generic/errno.h"
+  ],
+  "Networking": [
+   "src/linux/include/uapi/asm-generic/errno.h"
+  ],
+  "Processes and signals": [
+   "src/linux/include/uapi/asm-generic/errno.h",
+   "src/linux/include/linux/errno.h"
+  ],
+  "Keys and security": [
+   "src/linux/include/uapi/asm-generic/errno.h"
+  ],
+  "Hardware and memory": [
+   "src/linux/include/uapi/asm-generic/errno.h"
+  ],
+  "Driver and kernel-internal": [
+   "src/linux/include/linux/errno.h"
+  ],
+  "NFS and protocol-internal": [
+   "src/linux/include/linux/errno.h",
+   "src/linux/include/uapi/asm-generic/errno.h"
+  ]
+ },
+ "context": [
+  "errno"
+ ]
+}

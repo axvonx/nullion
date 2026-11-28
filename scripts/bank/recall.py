@@ -54,17 +54,47 @@ class Throttled(Exception):
     pass
 
 
+# One request at a time, at most one per API_GAP seconds, across every process on this machine (a batch runs several
+# pipelines at once, and Wikimedia throttles, then resets connections, when they all query together).
+API_GAP = 0.5
+API_LOCK = pathlib.Path("~/nullion-corpora/derived/.wikipedia-api.lock").expanduser()
+
+
+def _paced(req: urllib.request.Request) -> bytes:
+    import fcntl
+    API_LOCK.parent.mkdir(parents=True, exist_ok=True)
+    with API_LOCK.open("a+") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        try:
+            lk.seek(0)
+            last = float(lk.read().strip() or 0)
+            wait = last + API_GAP - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    return r.read()
+            finally:
+                lk.seek(0)
+                lk.truncate()
+                lk.write(str(time.time()))
+                lk.flush()
+        finally:
+            fcntl.flock(lk, fcntl.LOCK_UN)
+
+
 def api(params: dict) -> dict:
     url = f"{API}?{urllib.parse.urlencode({**params, 'format': 'json', 'formatversion': '2'})}"
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     for attempt in range(7):
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return json.loads(r.read())
+            return json.loads(_paced(req))
         except urllib.error.HTTPError as e:
             if e.code != 429 and e.code < 500:
                 raise
             time.sleep(2 ** attempt + float(e.headers.get("Retry-After") or 0))
+        except (urllib.error.URLError, ConnectionError, TimeoutError):  # reset or timed out: transient, retried
+            time.sleep(2 ** attempt)
     raise Throttled(url)
 
 

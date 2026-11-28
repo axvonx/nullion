@@ -1,0 +1,66 @@
+{
+ "id": "web-attack",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T17:11:18+00:00",
+   "seconds": 645,
+   "finished": "2026-11-28T17:22:04+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T17:22:04+00:00",
+   "seconds": 7,
+   "finished": "2026-11-28T17:22:10+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T17:22:10+00:00",
+   "seconds": 42,
+   "finished": "2026-11-28T17:22:53+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T17:22:53+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:22:53+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T17:22:53+00:00",
+   "seconds": 24,
+   "finished": "2026-11-28T17:23:17+00:00"
+  },
+  "merge": {
+   "status": "failed",
+   "started": "2026-11-28T17:23:17+00:00",
+   "seconds": 0,
+   "error": "web-attack: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 9, pass B kept 7 of 70 harvested lines"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/web-attack.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 70,
+  "summary": "web-attack: 64 mined lines from 7 sources -> 1 batches in scripts/bank/mined/web-attack"
+ },
+ "filter": [
+  "batch-00.a: 9 kept",
+  "batch-00.b: 7 kept"
+ ],
+ "compare": "web-attack: 7 agreed, 2 disputed (22%) across 1 batches",
+ "escalate": "2 disputes -> 2 kept (2 low-confidence -> Inbox), 0 dropped"
+}

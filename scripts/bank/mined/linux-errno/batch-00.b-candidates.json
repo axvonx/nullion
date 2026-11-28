@@ -1,0 +1,1125 @@
+{
+ "linux-errno": [
+  {
+   "name": "E2BIG",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: E2BIG",
+   "why": "exec argument list too long"
+  },
+  {
+   "name": "EACCES",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "errno-base.h: EACCES",
+   "why": "POSIX base permission error"
+  },
+  {
+   "name": "EAGAIN",
+   "aliases": [
+    "EWOULDBLOCK"
+   ],
+   "judge": "off-by-one",
+   "evidence": "errno-base.h: EAGAIN",
+   "why": "POSIX base; EWOULDBLOCK alias"
+  },
+  {
+   "name": "EBADF",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: EBADF",
+   "why": "POSIX bad file descriptor"
+  },
+  {
+   "name": "EBUSY",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: EBUSY",
+   "why": "POSIX resource busy"
+  },
+  {
+   "name": "ECHILD",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: ECHILD",
+   "why": "POSIX no child process"
+  },
+  {
+   "name": "EDOM",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: EDOM",
+   "why": "POSIX math domain error"
+  },
+  {
+   "name": "EEXIST",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "errno-base.h: EEXIST",
+   "why": "POSIX base file exists"
+  },
+  {
+   "name": "EFAULT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: EFAULT",
+   "why": "POSIX bad address"
+  },
+  {
+   "name": "EFBIG",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno-base.h: EFBIG",
+   "why": "POSIX file too large"
+  },
+  {
+   "name": "EINTR",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "errno-base.h: EINTR",
+   "why": "POSIX interrupted system call"
+  },
+  {
+   "name": "EINVAL",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "errno-base.h: EINVAL",
+   "why": "POSIX invalid argument"
+  },
+  {
+   "name": "EIO",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "errno-base.h: EIO",
+   "why": "POSIX input/output error"
+  },
+  {
+   "name": "EISDIR",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: EISDIR",
+   "why": "POSIX is a directory"
+  },
+  {
+   "name": "EMFILE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: EMFILE",
+   "why": "POSIX too many open files"
+  },
+  {
+   "name": "EMLINK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno-base.h: EMLINK",
+   "why": "POSIX too many links"
+  },
+  {
+   "name": "ENFILE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno-base.h: ENFILE",
+   "why": "POSIX system file table full"
+  },
+  {
+   "name": "ENODEV",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: ENODEV",
+   "why": "POSIX no such device"
+  },
+  {
+   "name": "ENOENT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "errno-base.h: ENOENT",
+   "why": "POSIX no such file"
+  },
+  {
+   "name": "ENOEXEC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno-base.h: ENOEXEC",
+   "why": "POSIX exec format error"
+  },
+  {
+   "name": "ENOMEM",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "errno-base.h: ENOMEM",
+   "why": "POSIX out of memory"
+  },
+  {
+   "name": "ENOSPC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: ENOSPC",
+   "why": "POSIX no space left"
+  },
+  {
+   "name": "ENOTBLK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno-base.h: ENOTBLK",
+   "why": "block device required"
+  },
+  {
+   "name": "ENOTDIR",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: ENOTDIR",
+   "why": "POSIX not a directory"
+  },
+  {
+   "name": "ENOTTY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno-base.h: ENOTTY",
+   "why": "POSIX inappropriate ioctl"
+  },
+  {
+   "name": "ENXIO",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno-base.h: ENXIO",
+   "why": "POSIX no such device or address"
+  },
+  {
+   "name": "EPERM",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "errno-base.h: EPERM",
+   "why": "POSIX operation not permitted"
+  },
+  {
+   "name": "EPIPE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: EPIPE",
+   "why": "POSIX broken pipe"
+  },
+  {
+   "name": "ERANGE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno-base.h: ERANGE",
+   "why": "POSIX result too large"
+  },
+  {
+   "name": "EROFS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: EROFS",
+   "why": "POSIX read-only filesystem"
+  },
+  {
+   "name": "ESPIPE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno-base.h: ESPIPE",
+   "why": "POSIX illegal seek"
+  },
+  {
+   "name": "ESRCH",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: ESRCH",
+   "why": "POSIX no such process"
+  },
+  {
+   "name": "ETXTBSY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno-base.h: ETXTBSY",
+   "why": "POSIX text file busy"
+  },
+  {
+   "name": "EXDEV",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno-base.h: EXDEV",
+   "why": "POSIX cross-device link"
+  },
+  {
+   "name": "EADDRINUSE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno.h: EADDRINUSE",
+   "why": "networking address in use"
+  },
+  {
+   "name": "EADDRNOTAVAIL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EADDRNOTAVAIL",
+   "why": "networking address unavailable"
+  },
+  {
+   "name": "EADV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EADV",
+   "why": "STREAMS advertise error"
+  },
+  {
+   "name": "EAFNOSUPPORT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EAFNOSUPPORT",
+   "why": "address family unsupported"
+  },
+  {
+   "name": "EALREADY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EALREADY",
+   "why": "connection already in progress"
+  },
+  {
+   "name": "EBADE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EBADE",
+   "why": "invalid exchange"
+  },
+  {
+   "name": "EBADFD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EBADFD",
+   "why": "file descriptor wrong state"
+  },
+  {
+   "name": "EBADMSG",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EBADMSG",
+   "why": "bad message"
+  },
+  {
+   "name": "EBADR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EBADR",
+   "why": "invalid request descriptor"
+  },
+  {
+   "name": "EBADRQC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EBADRQC",
+   "why": "invalid request code"
+  },
+  {
+   "name": "EBADSLT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EBADSLT",
+   "why": "invalid slot"
+  },
+  {
+   "name": "EBFONT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EBFONT",
+   "why": "bad font file format"
+  },
+  {
+   "name": "ECANCELED",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ECANCELED",
+   "why": "operation canceled"
+  },
+  {
+   "name": "ECHRNG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ECHRNG",
+   "why": "channel number out of range"
+  },
+  {
+   "name": "ECOMM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ECOMM",
+   "why": "send error on communication"
+  },
+  {
+   "name": "ECONNABORTED",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ECONNABORTED",
+   "why": "connection aborted"
+  },
+  {
+   "name": "ECONNREFUSED",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno.h: ECONNREFUSED",
+   "why": "networking connection refused"
+  },
+  {
+   "name": "ECONNRESET",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno.h: ECONNRESET",
+   "why": "networking connection reset"
+  },
+  {
+   "name": "EDEADLK",
+   "aliases": [
+    "EDEADLOCK"
+   ],
+   "judge": "leak",
+   "evidence": "errno.h: EDEADLK",
+   "why": "resource deadlock avoided"
+  },
+  {
+   "name": "EDESTADDRREQ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EDESTADDRREQ",
+   "why": "destination address required"
+  },
+  {
+   "name": "EDOTDOT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EDOTDOT",
+   "why": "RFS specific error"
+  },
+  {
+   "name": "EDQUOT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno.h: EDQUOT",
+   "why": "disk quota exceeded"
+  },
+  {
+   "name": "EFSBADCRC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EFSBADCRC",
+   "why": "filesystem bad CRC"
+  },
+  {
+   "name": "EFSCORRUPTED",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EFSCORRUPTED",
+   "why": "filesystem structure corrupted"
+  },
+  {
+   "name": "EFTYPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EFTYPE",
+   "why": "inappropriate file type"
+  },
+  {
+   "name": "EHOSTDOWN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EHOSTDOWN",
+   "why": "host is down"
+  },
+  {
+   "name": "EHOSTUNREACH",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno.h: EHOSTUNREACH",
+   "why": "no route to host"
+  },
+  {
+   "name": "EHWPOISON",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EHWPOISON",
+   "why": "memory page hardware-poisoned"
+  },
+  {
+   "name": "EIDRM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EIDRM",
+   "why": "identifier removed"
+  },
+  {
+   "name": "EILSEQ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EILSEQ",
+   "why": "illegal byte sequence"
+  },
+  {
+   "name": "EINPROGRESS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno.h: EINPROGRESS",
+   "why": "operation now in progress"
+  },
+  {
+   "name": "EISCONN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EISCONN",
+   "why": "socket already connected"
+  },
+  {
+   "name": "EISNAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EISNAM",
+   "why": "is a named type file"
+  },
+  {
+   "name": "EKEYEXPIRED",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EKEYEXPIRED",
+   "why": "kernel key has expired"
+  },
+  {
+   "name": "EKEYREJECTED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EKEYREJECTED",
+   "why": "key rejected by service"
+  },
+  {
+   "name": "EKEYREVOKED",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EKEYREVOKED",
+   "why": "kernel key was revoked"
+  },
+  {
+   "name": "EL2HLT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EL2HLT",
+   "why": "level 2 halted"
+  },
+  {
+   "name": "EL2NSYNC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EL2NSYNC",
+   "why": "level 2 not synchronized"
+  },
+  {
+   "name": "EL3HLT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EL3HLT",
+   "why": "level 3 halted"
+  },
+  {
+   "name": "EL3RST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EL3RST",
+   "why": "level 3 reset"
+  },
+  {
+   "name": "ELIBACC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ELIBACC",
+   "why": "cannot access shared library"
+  },
+  {
+   "name": "ELIBBAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ELIBBAD",
+   "why": "corrupted shared library"
+  },
+  {
+   "name": "ELIBEXEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ELIBEXEC",
+   "why": "cannot exec shared library"
+  },
+  {
+   "name": "ELIBMAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ELIBMAX",
+   "why": "too many shared libraries"
+  },
+  {
+   "name": "ELIBSCN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ELIBSCN",
+   "why": ".lib section corrupted"
+  },
+  {
+   "name": "ELNRNG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ELNRNG",
+   "why": "link number out of range"
+  },
+  {
+   "name": "ELOOP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno.h: ELOOP",
+   "why": "too many symbolic links"
+  },
+  {
+   "name": "EMEDIUMTYPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EMEDIUMTYPE",
+   "why": "wrong medium type"
+  },
+  {
+   "name": "EMSGSIZE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EMSGSIZE",
+   "why": "message too long"
+  },
+  {
+   "name": "EMULTIHOP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EMULTIHOP",
+   "why": "multihop attempted"
+  },
+  {
+   "name": "ENAMETOOLONG",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno.h: ENAMETOOLONG",
+   "why": "filename too long"
+  },
+  {
+   "name": "ENAVAIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ENAVAIL",
+   "why": "no XENIX semaphores available"
+  },
+  {
+   "name": "ENETDOWN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ENETDOWN",
+   "why": "network is down"
+  },
+  {
+   "name": "ENETRESET",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ENETRESET",
+   "why": "connection reset by network"
+  },
+  {
+   "name": "ENETUNREACH",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno.h: ENETUNREACH",
+   "why": "network unreachable"
+  },
+  {
+   "name": "ENOANO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ENOANO",
+   "why": "no anode"
+  },
+  {
+   "name": "ENOBUFS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ENOBUFS",
+   "why": "no buffer space available"
+  },
+  {
+   "name": "ENOCSI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ENOCSI",
+   "why": "no CSI structure available"
+  },
+  {
+   "name": "ENODATA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ENODATA",
+   "why": "no data available"
+  },
+  {
+   "name": "ENOKEY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ENOKEY",
+   "why": "required key not available"
+  },
+  {
+   "name": "ENOLCK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ENOLCK",
+   "why": "no locks available"
+  },
+  {
+   "name": "ENOLINK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ENOLINK",
+   "why": "link severed"
+  },
+  {
+   "name": "ENOMEDIUM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ENOMEDIUM",
+   "why": "no medium found"
+  },
+  {
+   "name": "ENOMSG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ENOMSG",
+   "why": "no message of desired type"
+  },
+  {
+   "name": "ENONET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ENONET",
+   "why": "machine not on network"
+  },
+  {
+   "name": "ENOPKG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ENOPKG",
+   "why": "package not installed"
+  },
+  {
+   "name": "ENOPROTOOPT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ENOPROTOOPT",
+   "why": "protocol option unavailable"
+  },
+  {
+   "name": "ENOSR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ENOSR",
+   "why": "out of STREAMS resources"
+  },
+  {
+   "name": "ENOSTR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ENOSTR",
+   "why": "not a STREAM"
+  },
+  {
+   "name": "ENOSYS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno.h: ENOSYS",
+   "why": "function not implemented"
+  },
+  {
+   "name": "ENOTCONN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ENOTCONN",
+   "why": "socket not connected"
+  },
+  {
+   "name": "ENOTEMPTY",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno.h: ENOTEMPTY",
+   "why": "directory not empty"
+  },
+  {
+   "name": "ENOTNAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ENOTNAM",
+   "why": "not a XENIX named type file"
+  },
+  {
+   "name": "ENOTRECOVERABLE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ENOTRECOVERABLE",
+   "why": "mutex state unrecoverable"
+  },
+  {
+   "name": "ENOTSOCK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ENOTSOCK",
+   "why": "not a socket"
+  },
+  {
+   "name": "ENOTUNIQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ENOTUNIQ",
+   "why": "name not unique on network"
+  },
+  {
+   "name": "EOPNOTSUPP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno.h: EOPNOTSUPP",
+   "why": "operation not supported on socket"
+  },
+  {
+   "name": "EOVERFLOW",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EOVERFLOW",
+   "why": "value too large for type"
+  },
+  {
+   "name": "EOWNERDEAD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EOWNERDEAD",
+   "why": "robust mutex owner died"
+  },
+  {
+   "name": "EPFNOSUPPORT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EPFNOSUPPORT",
+   "why": "protocol family unsupported"
+  },
+  {
+   "name": "EPROTO",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EPROTO",
+   "why": "protocol error"
+  },
+  {
+   "name": "EPROTONOSUPPORT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EPROTONOSUPPORT",
+   "why": "protocol not supported"
+  },
+  {
+   "name": "EPROTOTYPE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EPROTOTYPE",
+   "why": "wrong protocol type for socket"
+  },
+  {
+   "name": "EREMCHG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EREMCHG",
+   "why": "remote address changed"
+  },
+  {
+   "name": "EREMOTE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EREMOTE",
+   "why": "object is remote"
+  },
+  {
+   "name": "EREMOTEIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EREMOTEIO",
+   "why": "remote I/O error"
+  },
+  {
+   "name": "ERESTART",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "errno.h: ERESTART",
+   "why": "kernel-internal restart code"
+  },
+  {
+   "name": "ERFKILL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ERFKILL",
+   "why": "radio blocked by rfkill"
+  },
+  {
+   "name": "ESHUTDOWN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ESHUTDOWN",
+   "why": "endpoint shut down"
+  },
+  {
+   "name": "ESOCKTNOSUPPORT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ESOCKTNOSUPPORT",
+   "why": "socket type unsupported"
+  },
+  {
+   "name": "ESRMNT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ESRMNT",
+   "why": "srmount error"
+  },
+  {
+   "name": "ESTALE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ESTALE",
+   "why": "NFS stale file handle"
+  },
+  {
+   "name": "ESTRPIPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: ESTRPIPE",
+   "why": "streams pipe error"
+  },
+  {
+   "name": "ETIME",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ETIME",
+   "why": "timer expired"
+  },
+  {
+   "name": "ETIMEDOUT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "errno.h: ETIMEDOUT",
+   "why": "connection timed out"
+  },
+  {
+   "name": "ETOOMANYREFS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ETOOMANYREFS",
+   "why": "too many references to splice"
+  },
+  {
+   "name": "EUCLEAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EUCLEAN",
+   "why": "structure needs cleaning"
+  },
+  {
+   "name": "EUNATCH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EUNATCH",
+   "why": "protocol driver not attached"
+  },
+  {
+   "name": "EUSERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EUSERS",
+   "why": "too many users"
+  },
+  {
+   "name": "EXFULL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EXFULL",
+   "why": "exchange full"
+  },
+  {
+   "name": "EBADCOOKIE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "linux/errno.h: EBADCOOKIE",
+   "why": "NFS protocol-internal code"
+  },
+  {
+   "name": "EBADHANDLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "linux/errno.h: EBADHANDLE",
+   "why": "NFS protocol-internal code"
+  },
+  {
+   "name": "EBADTYPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "linux/errno.h: EBADTYPE",
+   "why": "bad type for operation"
+  },
+  {
+   "name": "EIOCBQUEUED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: EIOCBQUEUED",
+   "why": "kernel-internal async I/O queued"
+  },
+  {
+   "name": "EJUKEBOX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: EJUKEBOX",
+   "why": "kernel-internal jukebox delay"
+  },
+  {
+   "name": "ENOGRACE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: ENOGRACE",
+   "why": "NFS grace period code"
+  },
+  {
+   "name": "ENOIOCTLCMD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: ENOIOCTLCMD",
+   "why": "kernel-internal ioctl not handled"
+  },
+  {
+   "name": "ENOPARAM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: ENOPARAM",
+   "why": "kernel-internal unknown parameter"
+  },
+  {
+   "name": "ENOTSUPP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "linux/errno.h: ENOTSUPP",
+   "why": "kernel-only, distinct from ENOTSUP"
+  },
+  {
+   "name": "ENOTSYNC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: ENOTSYNC",
+   "why": "kernel-internal sync code"
+  },
+  {
+   "name": "EOPENSTALE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: EOPENSTALE",
+   "why": "NFS open state stale code"
+  },
+  {
+   "name": "EPROBE_DEFER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: EPROBE_DEFER",
+   "why": "driver probe deferred"
+  },
+  {
+   "name": "ERECALLCONFLICT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: ERECALLCONFLICT",
+   "why": "NFS recall conflict code"
+  },
+  {
+   "name": "ERESTARTNOHAND",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: ERESTARTNOHAND",
+   "why": "kernel-internal restart code"
+  },
+  {
+   "name": "ERESTARTNOINTR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: ERESTARTNOINTR",
+   "why": "kernel-internal restart code"
+  },
+  {
+   "name": "ERESTARTSYS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: ERESTARTSYS",
+   "why": "kernel-internal restart code"
+  },
+  {
+   "name": "ERESTART_RESTARTBLOCK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "linux/errno.h: ERESTART_RESTARTBLOCK",
+   "why": "kernel-internal restart-block code"
+  },
+  {
+   "name": "ESERVERFAULT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: ESERVERFAULT",
+   "why": "NFS server fault code"
+  },
+  {
+   "name": "ETOOSMALL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: ETOOSMALL",
+   "why": "kernel-internal buffer too small"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "ESTALE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ESTALE",
+   "why": "NFS stale handle, a clever-sounding pick"
+  },
+  {
+   "name": "ENOTRECOVERABLE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ENOTRECOVERABLE",
+   "why": "mutex state unrecoverable, sounds obscure"
+  },
+  {
+   "name": "ERESTARTSYS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: ERESTARTSYS",
+   "why": "kernel restart code, a showy pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "ERESTART_RESTARTBLOCK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "linux/errno.h: ERESTART_RESTARTBLOCK",
+   "why": "kernel restart-block code, a delightful cut"
+  },
+  {
+   "name": "EBADCOOKIE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "linux/errno.h: EBADCOOKIE",
+   "why": "NFS protocol-internal code, a delightful cut"
+  },
+  {
+   "name": "EIOCBQUEUED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux/errno.h: EIOCBQUEUED",
+   "why": "kernel async I/O queued, a delightful cut"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "ide": [
+    {
+      "name": "Visual Studio",
+      "aliases": ["Microsoft Visual Studio"],
+      "judge": "off-by-one",
+      "evidence": "microsoft visual studio (src/win32, 4 hits); also microsoft visual studio (src/llvm, 2 hits)",
+      "why": "Microsoft's general-purpose suite; the batch's 'microsoft visual studio' is the same product under its vendor prefix, so it is an alias. Other batch lines (install visual studio, within visual studio) are prose fragments and do not count."
+    },
+    {
+      "name": "Spyder",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "spyder3 (Repology opensuse_leap_15_5, package name for the Spyder scientific Python IDE)",
+      "why": "Named data and science IDE for Python (sub-kind: data and science IDEs). The batch's python-spyder-* plugin packages (memory-profiler, notebook, terminal, unittest) are plugins and are excluded."
+    }
+  ],
+  "womm_candidates": [
+    {
+      "name": "Spyder",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "spyder3 (Repology opensuse_leap_15_5)",
+      "why": "Only kept name in this batch that fits the 'obscure but well-known enough' cliché pick. Batch yields only 2 kept names, so the list is short of 3."
+    }
+  ],
+  "bitflip_candidates": []
+}

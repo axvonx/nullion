@@ -1,0 +1,141 @@
+{
+ "ide": [
+  {
+   "name": "Visual Studio Code",
+   "aliases": [
+    "VS Code",
+    "vscode"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lazarus",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Code::Blocks",
+   "aliases": [
+    "codeblocks"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Geany",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Arduino IDE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GNOME Builder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EiffelStudio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DrJava",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Visual Studio Code",
+   "aliases": [
+    "VS Code",
+    "vscode"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Eclipse",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Android Studio",
+   "aliases": [
+    "Android Studio for Platform"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Code::Blocks",
+   "aliases": [
+    "codeblocks"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Arduino IDE",
+   "aliases": [
+    "Arduino"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Lazarus",
+   "aliases": [
+    "lazarus-qt5",
+    "lazarus-qt6",
+    "lazarus-gtk3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Geany",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pyzo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xwpe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Squeak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EiffelStudio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Processing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ninja-IDE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visual Studio",
+   "aliases": [
+    "Microsoft Visual Studio"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Spyder",
+   "aliases": [
+    "spyder3"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

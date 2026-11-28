@@ -1,0 +1,133 @@
+{
+ "id": "unix-signal",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T17:04:45+00:00",
+   "seconds": 672,
+   "finished": "2026-11-28T17:15:57+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T17:15:57+00:00",
+   "seconds": 136,
+   "finished": "2026-11-28T17:18:13+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T17:18:13+00:00",
+   "seconds": 58,
+   "finished": "2026-11-28T17:19:12+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T17:19:12+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:19:12+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T17:19:12+00:00",
+   "seconds": 31,
+   "finished": "2026-11-28T17:19:43+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T17:19:43+00:00",
+   "seconds": 12,
+   "finished": "2026-11-28T17:19:55+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T17:19:55+00:00",
+   "seconds": 21,
+   "finished": "2026-11-28T17:20:15+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T17:21:35+00:00",
+   "seconds": 15,
+   "finished": "2026-11-28T17:21:50+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T17:21:50+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:21:50+00:00"
+  },
+  "links": {
+   "status": "failed",
+   "started": "2026-11-28T17:21:50+00:00",
+   "seconds": 16,
+   "error": "design/links/proposed/unix-signal.json is missing or invalid after two tries (see logs/links.log)"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 40, pass B kept 38 of 444 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "31/31 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "57/59 real probe answers playable (97%); 0 Inbox-only, 2 added to the Inbox; misses: SIGPRIO, SIGXRES (design/recall/unix-signal-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/unix-signal.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (SIGLWP; SIGSTKFLT, SIGEMT, SIGINFO): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/unix-signal.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 444,
+  "summary": "unix-signal: 437 mined lines from 7 sources -> 1 batches in scripts/bank/mined/unix-signal"
+ },
+ "filter": [
+  "batch-00.a: 40 kept",
+  "batch-00.b: 38 kept"
+ ],
+ "compare": "unix-signal: 38 agreed, 2 disputed (5%) across 1 batches",
+ "escalate": "2 disputes -> 2 kept (0 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "SIGLWP",
+  "womm": [
+   "SIGSTKFLT",
+   "SIGEMT",
+   "SIGINFO"
+  ]
+ },
+ "merge": "39 tiered answers, 0 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "unix-signal: 17 aliases, 0 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 57,
+  "real": 59,
+  "inbox_only": 0,
+  "added": 2,
+  "not_members": 1,
+  "report": "design/recall/unix-signal-probe.md"
+ },
+ "dupes": []
+}

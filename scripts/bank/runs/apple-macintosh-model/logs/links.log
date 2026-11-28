@@ -1,0 +1,6 @@
+$ bash /Users/axvon/nullion/design/links/run.sh apple-macintosh-model  [9s, exit 0]
+FileNotFoundError: [Errno 2] No such file or directory: 'design/links/proposed/apple-macintosh-model.json'
+
+$ bash /Users/axvon/nullion/design/links/run.sh apple-macintosh-model  [6s, exit 0]
+FileNotFoundError: [Errno 2] No such file or directory: 'design/links/proposed/apple-macintosh-model.json'
+

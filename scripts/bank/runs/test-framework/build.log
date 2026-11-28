@@ -1,0 +1,117 @@
+drafted scripts/bank/scopes/test-framework.md (LLM draft: the owner vetoes)
+
+== pipeline test-framework: scripts/bank/pipeline.py test-framework
+[test-framework] plan: running...
+[test-framework] plan: done in 981s
+[test-framework] harvest: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py test-framework` exited 1: e "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1383, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 1338, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 54] Connection reset by peer>
+
+== pipeline test-framework: scripts/bank/pipeline.py test-framework
+[test-framework] plan: done (skipped)
+[test-framework] harvest: running...
+[test-framework] harvest: done in 797s
+[test-framework] filter: running...
+  test-framework: batch-01.b: 0 kept
+  test-framework: batch-01.a: 0 kept
+  test-framework: batch-02.a: 0 kept
+  test-framework: batch-00.b: 17 kept
+  test-framework: batch-02.b: 0 kept
+  test-framework: batch-03.b: 0 kept
+  test-framework: batch-03.a: 0 kept
+  test-framework: batch-04.a: 1 kept
+  test-framework: batch-00.a: 19 kept
+  test-framework: batch-04.b: 2 kept
+[test-framework] filter: done in 75s
+[test-framework] compare: running...
+[test-framework] compare: done in 0s
+[test-framework] escalate: running...
+[test-framework] escalate: done in 54s
+[test-framework] merge: running...
+[test-framework] merge: done in 11s
+[test-framework] obvious: running...
+[test-framework] obvious: done in 25s
+[test-framework] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 31/60 real probe answers playable (52%); 1 Inbox-only, 28 added to the Inbox; misses: busted, CppUTest, Unity, Check, Criterion, fast-check, Behave, kselftest, Linux Test Project, ATF, Kyua, illumos ctests ... (design/recall/test-framework-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! test-framework: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox test-framework: scripts/bank/promote-inbox.py test-framework
+test-framework: 29 promoted
+29 Inbox lines promoted
+
+== pipeline test-framework (from recall): scripts/bank/pipeline.py test-framework --from recall
+[test-framework] plan: done (skipped)
+[test-framework] harvest: done (skipped)
+[test-framework] filter: done (skipped)
+[test-framework] compare: done (skipped)
+[test-framework] escalate: done (skipped)
+[test-framework] merge: done (skipped)
+[test-framework] obvious: done (skipped)
+[test-framework] recall: running...
+[test-framework] recall: done in 0s
+[test-framework] dupes: running...
+[test-framework] dupes: done in 0s
+[test-framework] links: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py test-framework` exited 1: ullion/scripts/verify-links.py", line 48, in fetch
+    return r.status, r.read(2_000_000)
+                     ~~~~~~^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 497, in read
+    return self._read_chunked(amt)
+           ~~~~~~~~~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 644, in _read_chunked
+    raise IncompleteRead(b''.join(value)) from exc
+http.client.IncompleteRead: IncompleteRead(393216 bytes read)
+!! test-framework: links failed (`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py test-framework` exited 1: ullion/scripts/verify-links.py", line 48); rerunning once as is
+
+== pipeline test-framework (retry): scripts/bank/pipeline.py test-framework
+[test-framework] plan: done (skipped)
+[test-framework] harvest: done (skipped)
+[test-framework] filter: done (skipped)
+[test-framework] compare: done (skipped)
+[test-framework] escalate: done (skipped)
+[test-framework] merge: done (skipped)
+[test-framework] obvious: done (skipped)
+[test-framework] recall: done (skipped)
+[test-framework] dupes: done (skipped)
+[test-framework] links: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py test-framework` exited 1: ullion/scripts/verify-links.py", line 48, in fetch
+    return r.status, r.read(2_000_000)
+                     ~~~~~~^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 497, in read
+    return self._read_chunked(amt)
+           ~~~~~~~~~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/client.py", line 644, in _read_chunked
+    raise IncompleteRead(b''.join(value)) from exc
+http.client.IncompleteRead: IncompleteRead(360448 bytes read)
+
+== pipeline test-framework: scripts/bank/pipeline.py test-framework
+[test-framework] plan: done (skipped)
+[test-framework] harvest: done (skipped)
+[test-framework] filter: done (skipped)
+[test-framework] compare: done (skipped)
+[test-framework] escalate: done (skipped)
+[test-framework] merge: done (skipped)
+[test-framework] obvious: done (skipped)
+[test-framework] recall: done (skipped)
+[test-framework] dupes: done (skipped)
+[test-framework] links: running...
+[test-framework] links: done in 11s
+[test-framework] precision: running...
+[test-framework] precision: done in 25s
+[test-framework] report: running...
+[test-framework] report: done in 0s
+[test-framework] COMPLETE (still status: draft). Report: bank/reports/test-framework.md
+[test-framework] NEEDS A LOOK: link coverage: 26/79 answers have a verified link (33%); prompt link yes
+[test-framework] NEEDS A LOOK: scripts/bank/plans/test-framework.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[test-framework] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (HTF; Hedgehog, easytest, nanospec): the owner vets them
+[test-framework] NEEDS A LOOK: scripts/bank/obvious-draft/test-framework.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

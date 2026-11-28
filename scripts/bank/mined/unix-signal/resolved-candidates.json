@@ -1,0 +1,16 @@
+{
+  "unix-signal": [
+    {
+      "name": "SIGPIPE",
+      "aliases": ["broken pipe"],
+      "judge": "npe",
+      "why": "Named in the scope's pipe and I/O sub-kind and its npe examples; the header defines it on Linux, FreeBSD and xnu. Pass a's evidence is valid; pass b dropped a scope member."
+    },
+    {
+      "name": "SIGPOLL",
+      "aliases": [],
+      "judge": "leak",
+      "why": "Named in the scope's child, pipe and I/O sub-kind and its leak examples; xnu defines it separately from SIGIO, so it is not only a Linux alias. On Linux it equals SIGIO, so the owner may merge it in the dupes step; the scope rules it its own answer."
+    }
+  ]
+}

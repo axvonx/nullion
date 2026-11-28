@@ -8,3 +8,10 @@ drafted scripts/bank/scopes/design-principle.md (LLM draft: the owner vetoes)
   design-principle: batch-00.b: reused
 
 PIPELINE FAILED: GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 161 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest
+
+== pipeline design-principle: scripts/bank/pipeline.py design-principle
+[design-principle] plan: running...
+[design-principle] plan: done in 396s
+[design-principle] harvest: running...
+
+PIPELINE FAILED: scripts/bank/mined/design-principle already holds hand-run outputs (['batch-00.a-candidates.json', 'batch-00.a-aliases.json', 'batch-00.b-aliases.json']...): rerun with --force to discard them and start this category over

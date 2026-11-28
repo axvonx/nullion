@@ -1,0 +1,149 @@
+[
+ {
+  "name": "Neo Geo AES",
+  "aliases": [
+   "Neo Geo Advanced Entertainment System"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Game Gear",
+  "aliases": [
+   "Sega Game Gear"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Tiger Game.com",
+  "aliases": [
+   "Game.com"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Neo Geo CD",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Neo Geo Pocket",
+  "aliases": [
+   "Neo Geo Pocket Color",
+   "NGPC"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Sega Nomad",
+  "aliases": [
+   "Nomad"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Super Nintendo Entertainment System",
+  "aliases": [
+   "SNES",
+   "Super NES",
+   "Super Famicom",
+   "Super Nintendo"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Bandai Playdia",
+  "aliases": [
+   "Playdia"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Dreamcast",
+  "aliases": [
+   "Sega Dreamcast"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Sega Saturn",
+  "aliases": [
+   "Saturn"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "3DO",
+  "aliases": [
+   "3DO Interactive Multiplayer",
+   "3DO Multiplayer",
+   "3DO Interactive"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Sega Pico",
+  "aliases": [
+   "Pico"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pioneer LaserActive",
+  "aliases": [
+   "LaserActive"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "FM Towns Marty",
+  "aliases": [
+   "Marty",
+   "FM Towns"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PlayStation",
+  "aliases": [
+   "PS1",
+   "PSX",
+   "Sony PlayStation",
+   "Sony PlayStation 1"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Amstrad GX4000",
+  "aliases": [
+   "GX4000"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Virtual Boy",
+  "aliases": [
+   "vboy",
+   "Nintendo Virtual Boy"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Super A'Can",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PC-FX",
+  "aliases": [
+   "NEC PC-FX"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WonderSwan",
+  "aliases": [
+   "Bandai WonderSwan"
+  ],
+  "tier": "Race condition"
+ }
+]

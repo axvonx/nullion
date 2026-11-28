@@ -1,0 +1,22 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py dynamic-programming-problem /Users/axvon/nullion/scripts/bank/mined/dynamic-programming-problem/final.json /Users/axvon/nullion/scripts/bank/mined/dynamic-programming-problem/agreed /Users/axvon/nullion/scripts/bank/mined/dynamic-programming-problem/resolved  [0s, exit 0]
+dynamic-programming-problem: 26 new candidates -> /Users/axvon/nullion/scripts/bank/mined/dynamic-programming-problem/final.json; 0 aliases added to bank/data-graphics-algorithms/dynamic-programming-problem.md
+
+--- haiku call, 12s, exit 0, prompt 4645 chars, stdout 125 chars
+[11:49:23] {"bitflip": "longest repeating subsequence", "womm": ["Smith–Waterman", "Viterbi algorithm", "Needleman–Wunsch"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/dynamic-programming-problem/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+dynamic-programming-problem: filled 26 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  11:49:25
+   Duration  211ms (transform 67%, tests 17%, import 15%, worker 1%)
+
+

@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Null byte injection",
+  "a": {
+   "name": "Null byte injection",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Injection exploits: \"Null byte injection\"",
+   "why": "named web injection technique used on path and file parameters (CWE NUL-character class)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Frame injection",
+  "a": {
+   "name": "Frame injection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Injection exploits: \"Frame injection\"",
+   "why": "named HTML frame-level injection; deep internals only"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

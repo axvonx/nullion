@@ -1,0 +1,160 @@
+{
+ "ide": [
+  {
+   "name": "Visual Studio Code",
+   "aliases": [
+    "VS Code"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lazarus",
+   "aliases": [
+    "lazarus-qt5",
+    "lazarus-qt6",
+    "lazarus-gtk3"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Code::Blocks",
+   "aliases": [
+    "codeblocks"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Geany",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Arduino IDE",
+   "aliases": [
+    "Arduino"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GNOME Builder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EiffelStudio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DrJava",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Eclipse",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Android Studio",
+   "aliases": [
+    "Android Studio for Platform"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pyzo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xwpe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Squeak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Processing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ninja-IDE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visual Studio",
+   "aliases": [
+    "Microsoft Visual Studio"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Spyder",
+   "aliases": [
+    "spyder3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "juCi++",
+   "aliases": [
+    "jucipp"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "CPEditor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IntelliJ IDEA",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "KDevelop",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Anjuta",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Think C",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Symbolics Genera",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pharo",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "ide": [
+   "IDE",
+   "integrated development environment",
+   "Studio",
+   "Builder",
+   "Creator"
+  ]
+ }
+}

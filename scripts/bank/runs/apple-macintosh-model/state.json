@@ -1,0 +1,133 @@
+{
+ "id": "apple-macintosh-model",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T17:22:35+00:00",
+   "seconds": 750,
+   "finished": "2026-11-28T17:35:05+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T17:35:05+00:00",
+   "seconds": 126,
+   "finished": "2026-11-28T17:37:11+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T17:37:11+00:00",
+   "seconds": 70,
+   "finished": "2026-11-28T17:38:21+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T17:38:21+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:38:21+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T17:38:21+00:00",
+   "seconds": 31,
+   "finished": "2026-11-28T17:38:52+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T17:38:52+00:00",
+   "seconds": 16,
+   "finished": "2026-11-28T17:39:08+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T17:39:08+00:00",
+   "seconds": 40,
+   "finished": "2026-11-28T17:39:49+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T17:41:53+00:00",
+   "seconds": 11,
+   "finished": "2026-11-28T17:42:03+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T17:42:03+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:42:03+00:00"
+  },
+  "links": {
+   "status": "failed",
+   "started": "2026-11-28T17:42:03+00:00",
+   "seconds": 15,
+   "error": "design/links/proposed/apple-macintosh-model.json is missing or invalid after two tries (see logs/links.log)"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 24, pass B kept 28 of 410 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "28/28 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "59/60 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: Power Mac G4 (design/recall/apple-macintosh-model-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/apple-macintosh-model.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Macintosh XL; Macintosh SE/30, Macintosh 512Ke, Macintosh Color Classic): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/apple-macintosh-model.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 410,
+  "summary": "apple-macintosh-model: 405 mined lines from 8 sources -> 1 batches in scripts/bank/mined/apple-macintosh-model"
+ },
+ "filter": [
+  "batch-00.a: 24 kept",
+  "batch-00.b: 28 kept"
+ ],
+ "compare": "apple-macintosh-model: 23 agreed, 5 disputed (18%) across 1 batches",
+ "escalate": "5 disputes -> 5 kept (0 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "Macintosh XL",
+  "womm": [
+   "Macintosh SE/30",
+   "Macintosh 512Ke",
+   "Macintosh Color Classic"
+  ]
+ },
+ "merge": "28 tiered answers, 0 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "apple-macintosh-model: 13 aliases, 14 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 59,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 1,
+  "not_members": 0,
+  "report": "design/recall/apple-macintosh-model-probe.md"
+ },
+ "dupes": []
+}

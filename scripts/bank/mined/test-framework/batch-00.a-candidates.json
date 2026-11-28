@@ -1,0 +1,33 @@
+{
+  "test-framework": [
+    {"name": "AC-MiniTest", "aliases": [], "judge": "heisenbug", "evidence": "AC-MiniTest (Repology hackage category Testing, line 2)", "why": "minimal Haskell test library that runs and reports tests"},
+    {"name": "HUnit", "aliases": [], "judge": "leak", "evidence": "HUnit (Repology hackage category Testing, line 12)", "why": "the Haskell unit test framework, xUnit-style"},
+    {"name": "QuickCheck", "aliases": [], "judge": "npe", "evidence": "QuickCheck (Repology hackage category Testing, line 23)", "why": "the original property-based test framework, Haskell"},
+    {"name": "doctest", "aliases": [], "judge": "race", "evidence": "doctest (Repology hackage category Testing, line 62); DocTest (line 8)", "why": "runs the examples in documentation as pass/fail tests"},
+    {"name": "HTF", "aliases": [], "judge": "heisenbug", "evidence": "HTF (Repology hackage category Testing, line 11)", "why": "the Haskell Test Framework: discovery, runner and reporting"},
+    {"name": "Hedgehog", "aliases": [], "judge": "race", "evidence": "hedgehog (Repology hackage category Testing, line 124)", "why": "property-based test framework for Haskell with integrated shrinking"},
+    {"name": "Hspec", "aliases": [], "judge": "race", "evidence": "hspec (Repology hackage category Testing, line 142)", "why": "BDD-style test framework for Haskell"},
+    {"name": "SmallCheck", "aliases": [], "judge": "race", "evidence": "smallcheck (Repology hackage category Testing, line 292)", "why": "exhaustive property-based test framework for Haskell"},
+    {"name": "LeanCheck", "aliases": [], "judge": "heisenbug", "evidence": "leancheck (Repology hackage category Testing, line 213)", "why": "lightweight property-based test framework for Haskell"},
+    {"name": "falsify", "aliases": [], "judge": "heisenbug", "evidence": "falsify (Repology hackage category Testing, line 82)", "why": "property-based test framework with internal shrinking, Haskell"},
+    {"name": "Tasty", "aliases": [], "judge": "race", "evidence": "tasty (Repology hackage category Testing, line 337)", "why": "Haskell test framework that composes unit, property and golden tests"},
+    {"name": "sydtest", "aliases": [], "judge": "heisenbug", "evidence": "sydtest (Repology hackage category Testing, line 303)", "why": "Haskell test framework with its own runner and discovery"},
+    {"name": "Sandwich", "aliases": [], "judge": "heisenbug", "evidence": "sandwich (Repology hackage category Testing, line 278)", "why": "Haskell integration and end-to-end test framework"},
+    {"name": "Chell", "aliases": [], "judge": "heisenbug", "evidence": "chell (Repology hackage category Testing, line 53)", "why": "small Haskell test framework with its own runner"},
+    {"name": "easytest", "aliases": [], "judge": "heisenbug", "evidence": "easytest (Repology hackage category Testing, line 75)", "why": "Haskell test framework with its own runner"},
+    {"name": "nanospec", "aliases": [], "judge": "heisenbug", "evidence": "nanospec (Repology hackage category Testing, line 227)", "why": "minimal Haskell test framework, a lightweight alternative to hspec"},
+    {"name": "shelltestrunner", "aliases": [], "judge": "heisenbug", "evidence": "shelltestrunner (Repology hackage category Testing, line 288)", "why": "command-line harness that runs shell command tests"},
+    {"name": "tasty-bdd", "aliases": [], "judge": "heisenbug", "evidence": "tasty-bdd (Repology hackage category Test, line 463)", "why": "behaviour-driven test framework for Haskell, built on tasty"},
+    {"name": "polysemy-test", "aliases": [], "judge": "heisenbug", "evidence": "polysemy-test (Repology hackage category Test, line 450)", "why": "test framework for Polysemy-based Haskell code"}
+  ],
+  "womm_candidates": [
+    {"name": "nanospec", "aliases": [], "judge": "heisenbug", "evidence": "nanospec (Repology hackage category Testing, line 227)", "why": "the obscure minimal Haskell pick players reach for to look clever"},
+    {"name": "easytest", "aliases": [], "judge": "heisenbug", "evidence": "easytest (Repology hackage category Testing, line 75)", "why": "a niche Haskell runner that sounds clever to pick"},
+    {"name": "Hedgehog", "aliases": [], "judge": "race", "evidence": "hedgehog (Repology hackage category Testing, line 124)", "why": "a cute-named property tester that players pick to look like specialists"}
+  ],
+  "bitflip_candidates": [
+    {"name": "HTF", "aliases": [], "judge": "heisenbug", "evidence": "HTF (Repology hackage category Testing, line 11)", "why": "an obscure Haskell framework whose three letters few players would ever guess"},
+    {"name": "shelltestrunner", "aliases": [], "judge": "heisenbug", "evidence": "shelltestrunner (Repology hackage category Testing, line 288)", "why": "a shell-command test harness nobody names in a trivia game"},
+    {"name": "Chell", "aliases": [], "judge": "heisenbug", "evidence": "chell (Repology hackage category Testing, line 53)", "why": "a small Haskell test framework with a delightful name"}
+  ]
+}

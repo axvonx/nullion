@@ -1,0 +1,102 @@
+{
+ "Fast Paxos": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Paxos variant (Lamport 2006). In scope as a Paxos-family variant. Leak fits the scope examples."
+ },
+ "Phase King": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named synchronous round-based Byzantine agreement (Berman, Garay, Perry). In scope. Heisenbug fits."
+ },
+ "Mencius": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real rotating-leader protocol (Mao, Junqueira, Marzullo, OSDI 2008). The scope puts it at race, not Null pointer exception. 'Mencius protocol' is only an alias of the same entry."
+ },
+ "M2Paxos": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named generic Paxos-based protocol from a paper (Peluso et al., 2016). Not in the scope list but covered by 'any level of obscurity'. Heisenbug fits."
+ },
+ "Avalanche": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named protocol in the Snowball family (Rocket et al., 2018). The project is the protocol, which the scope allows. Null pointer exception is plausible for a widely known chain. 'Avalanche consensus' and 'Avalanche protocol' are aliases."
+ },
+ "Snowman": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named linear-chain variant of Avalanche consensus, called by that name in the Avalanche docs. Race fits a specialist name."
+ },
+ "dBFT": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real NEO consensus algorithm, named in NEO's docs. Known mainly within one blockchain ecosystem, so Null pointer exception overrates it; race fits better."
+ },
+ "Jolteon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named BFT protocol from Gelashvili et al. (2021), used in Diem/Aptos. Heisenbug fits deep-internals knowledge."
+ },
+ "Ouroboros Crypsinous": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named privacy-preserving variant in the Ouroboros family (Kerber et al., IEEE S&P 2019). Scope allows named variants. Heisenbug fits."
+ },
+ "Snowflake": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named protocol in the Avalanche paper's Snowball family (Rocket 2018). Race fits. The name collides with a data warehouse product, but the protocol sense is real."
+ },
+ "Chandra-Toueg": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named failure-detector-based consensus (Chandra and Toueg, 1996). In scope. Race matches the scope examples."
+ },
+ "Tusk": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DAG-based consensus protocol from Narwhal and Tusk (Danezis et al., 2021). Not in the scope list but a named protocol. Heisenbug fits."
+ },
+ "Gasper": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Ethereum protocol combining Casper FFG and GHOST (Buterin et al., 2020). Blockchain protocol in scope. Race is a reasonable specialist tier."
+ },
+ "Istanbul BFT": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real BFT protocol (Quorum/Besu). Named in those projects' docs and in scope's sense. Known within enterprise Ethereum, so Null pointer exception overrates it; race fits better. IBFT and the expansion are aliases."
+ },
+ "Generalized Paxos": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named generalized-consensus variant (Lamport 2005). In the Paxos family. Race fits."
+ },
+ "Viewstamped Replication": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope's Paxos-family list (Oki and Liskov, 1988). Null pointer exception matches the scope example."
+ },
+ "Zab": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope's leader-based list (ZooKeeper Atomic Broadcast). Null pointer exception matches the scope example. The expansion is an alias."
+ },
+ "Vertical Paxos": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named reconfiguration variant of Paxos (Lamport, Malkhi, Zhou, 2009). Heisenbug fits the scope's deep-variant tier."
+ },
+ "Stellar Consensus Protocol": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named protocol from Mazières (2015), the SCP of Stellar. Null pointer exception is plausible for a widely known network. SCP and 'Federated Byzantine Agreement' are aliases; the latter is the family name in that paper, so it is a fair alias."
+ },
+ "ParallelRaft": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Raft variant from Alibaba's PolarFS (Cao et al., 2021), in scope as a named Raft variant. Leak fits domain-specialist knowledge. 'ParalleRaft' is a misspelling, which the typo correction already covers, so it should be dropped as an alias."
+ }
+}

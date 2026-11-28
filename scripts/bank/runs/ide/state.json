@@ -1,0 +1,145 @@
+{
+ "id": "ide",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T17:42:10+00:00",
+   "seconds": 454,
+   "finished": "2026-11-28T17:49:44+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T17:49:44+00:00",
+   "seconds": 8,
+   "finished": "2026-11-28T17:49:52+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T17:49:52+00:00",
+   "seconds": 116,
+   "finished": "2026-11-28T17:51:49+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T17:51:49+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:51:49+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T17:51:49+00:00",
+   "seconds": 41,
+   "finished": "2026-11-28T17:52:30+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T17:52:30+00:00",
+   "seconds": 9,
+   "finished": "2026-11-28T17:52:39+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T17:52:39+00:00",
+   "seconds": 27,
+   "finished": "2026-11-28T17:53:06+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T17:54:05+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:54:05+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T17:54:05+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:54:05+00:00"
+  },
+  "links": {
+   "status": "failed",
+   "started": "2026-11-28T17:54:05+00:00",
+   "seconds": 9,
+   "error": "design/links/proposed/ide.json is missing or invalid after two tries (see logs/links.log)"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 26, pass B kept 33 of 8176 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "31/31 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/ide-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/ide.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (juCi++; Geany, Lazarus, Code::Blocks): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/ide.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 7,
+  "lines": 8176,
+  "summary": "ide: 8158 mined lines from 17 sources -> 7 batches in scripts/bank/mined/ide"
+ },
+ "filter": [
+  "batch-00.a: 10 kept",
+  "batch-00.b: 8 kept",
+  "batch-01.a: 8 kept",
+  "batch-01.b: 11 kept",
+  "batch-02.a: 2 kept",
+  "batch-02.b: 8 kept",
+  "batch-03.a: 3 kept",
+  "batch-03.b: 3 kept",
+  "batch-04.a: 0 kept",
+  "batch-04.b: 0 kept",
+  "batch-05.a: 1 kept",
+  "batch-05.b: 1 kept",
+  "batch-06.a: 2 kept",
+  "batch-06.b: 2 kept"
+ ],
+ "compare": "ide: 23 agreed, 13 disputed (36%) across 7 batches",
+ "escalate": "13 disputes -> 12 kept (0 low-confidence -> Inbox), 1 dropped",
+ "pins": {
+  "bitflip": "juCi++",
+  "womm": [
+   "Geany",
+   "Lazarus",
+   "Code::Blocks"
+  ]
+ },
+ "merge": "25 tiered answers, 0 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "ide: 11 aliases, 20 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 60,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/ide-probe.md"
+ },
+ "dupes": []
+}

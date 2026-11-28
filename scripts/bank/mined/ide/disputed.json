@@ -1,0 +1,160 @@
+[
+ {
+  "name": "juCi++",
+  "a": {
+   "name": "juCi++",
+   "aliases": [
+    "jucipp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "freebsd/freebsd-ports/editors: jucipp",
+   "why": "small C++ IDE; the port name is an alias"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CPEditor",
+  "a": {
+   "name": "CPEditor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "freebsd/freebsd-ports/editors: cpeditor",
+   "why": "IDE aimed at competitive programming"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DrJava",
+  "a": {
+   "name": "DrJava",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "editors/drjava (Repology freebsd editors)",
+   "why": "a named lightweight Java development environment; no scope example, so judged on specialist familiarity"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IntelliJ IDEA",
+  "a": null,
+  "b": {
+   "name": "IntelliJ IDEA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Widely known language IDE"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Visual Studio",
+  "a": null,
+  "b": {
+   "name": "Visual Studio",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Microsoft general-purpose IDE"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "KDevelop",
+  "a": null,
+  "b": {
+   "name": "KDevelop",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "KDE IDE; known to Linux developers"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Anjuta",
+  "a": null,
+  "b": {
+   "name": "Anjuta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "GNOME C/C++ IDE, niche"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Think C",
+  "a": null,
+  "b": {
+   "name": "Think C",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Classic Mac C IDE"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Anjuta",
+  "a": null,
+  "b": {
+   "name": "Anjuta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "GNOME C and C++ IDE"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Lazarus",
+  "a": null,
+  "b": {
+   "name": "Lazarus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Delphi-style Free Pascal IDE"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Symbolics Genera",
+  "a": null,
+  "b": {
+   "name": "Symbolics Genera",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Lisp Machine environment, IDE-like"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Pharo",
+  "a": null,
+  "b": {
+   "name": "Pharo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Smalltalk environment experts call IDE"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Squeak",
+  "a": null,
+  "b": {
+   "name": "Squeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Smalltalk environment, IDE-like"
+  },
+  "batch": "batch-02.txt"
+ }
+]

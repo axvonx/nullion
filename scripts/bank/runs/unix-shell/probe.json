@@ -1,0 +1,304 @@
+[
+ {
+  "name": "bash",
+  "aliases": [
+   "Bourne Again shell",
+   "GNU Bash",
+   "Bourne Again SHell"
+  ],
+  "sub_kind": "Bourne family",
+  "depth": "common"
+ },
+ {
+  "name": "zsh",
+  "aliases": [
+   "Z shell",
+   "Zshell"
+  ],
+  "sub_kind": "Modern interactive",
+  "depth": "common"
+ },
+ {
+  "name": "sh",
+  "aliases": [
+   "POSIX sh",
+   "Bourne sh"
+  ],
+  "sub_kind": "Bourne family",
+  "depth": "common"
+ },
+ {
+  "name": "fish",
+  "aliases": [
+   "fish shell",
+   "Friendly Interactive Shell"
+  ],
+  "sub_kind": "Modern interactive",
+  "depth": "common"
+ },
+ {
+  "name": "csh",
+  "aliases": [
+   "C shell",
+   "Berkeley csh"
+  ],
+  "sub_kind": "C family",
+  "depth": "common"
+ },
+ {
+  "name": "tcsh",
+  "aliases": [
+   "TENEX C shell",
+   "T C shell"
+  ],
+  "sub_kind": "C family",
+  "depth": "common"
+ },
+ {
+  "name": "ksh",
+  "aliases": [
+   "Korn shell",
+   "KornShell"
+  ],
+  "sub_kind": "Korn family",
+  "depth": "common"
+ },
+ {
+  "name": "dash",
+  "aliases": [
+   "Debian Almquist Shell",
+   "Debian sh"
+  ],
+  "sub_kind": "Bourne family",
+  "depth": "common"
+ },
+ {
+  "name": "ash",
+  "aliases": [
+   "Almquist shell",
+   "BusyBox ash"
+  ],
+  "sub_kind": "Embedded and minimal",
+  "depth": "common"
+ },
+ {
+  "name": "Bourne shell",
+  "aliases": [
+   "Bourne sh",
+   "sh v7",
+   "Bourne's sh"
+  ],
+  "sub_kind": "Historical Unix",
+  "depth": "common"
+ },
+ {
+  "name": "nushell",
+  "aliases": [
+   "nu",
+   "Nu shell"
+  ],
+  "sub_kind": "Modern interactive",
+  "depth": "common"
+ },
+ {
+  "name": "ksh93",
+  "aliases": [
+   "ksh 93",
+   "AT&T ksh93"
+  ],
+  "sub_kind": "Korn family",
+  "depth": "mid"
+ },
+ {
+  "name": "mksh",
+  "aliases": [
+   "MirBSD Korn Shell",
+   "MKSH"
+  ],
+  "sub_kind": "Korn family",
+  "depth": "mid"
+ },
+ {
+  "name": "pdksh",
+  "aliases": [
+   "Public Domain Korn Shell",
+   "PD ksh"
+  ],
+  "sub_kind": "Korn family",
+  "depth": "mid"
+ },
+ {
+  "name": "oksh",
+  "aliases": [
+   "OpenBSD ksh",
+   "OpenBSD Korn Shell"
+  ],
+  "sub_kind": "Korn family",
+  "depth": "mid"
+ },
+ {
+  "name": "ksh88",
+  "aliases": [
+   "ksh 88",
+   "AT&T ksh88"
+  ],
+  "sub_kind": "Korn family",
+  "depth": "mid"
+ },
+ {
+  "name": "yash",
+  "aliases": [
+   "Yet Another SHell"
+  ],
+  "sub_kind": "Bourne family",
+  "depth": "mid"
+ },
+ {
+  "name": "posh",
+  "aliases": [
+   "Policy-compliant Ordinary SHell",
+   "Debian Policy shell"
+  ],
+  "sub_kind": "Bourne family",
+  "depth": "mid"
+ },
+ {
+  "name": "elvish",
+  "aliases": [
+   "Elvish shell"
+  ],
+  "sub_kind": "Modern interactive",
+  "depth": "mid"
+ },
+ {
+  "name": "xonsh",
+  "aliases": [
+   "xonsh shell",
+   "Xonsh"
+  ],
+  "sub_kind": "Shells built on another language",
+  "depth": "mid"
+ },
+ {
+  "name": "osh",
+  "aliases": [
+   "Oil shell",
+   "Oil"
+  ],
+  "sub_kind": "Modern interactive",
+  "depth": "mid"
+ },
+ {
+  "name": "ysh",
+  "aliases": [
+   "YSH",
+   "Oil YSH"
+  ],
+  "sub_kind": "Modern interactive",
+  "depth": "mid"
+ },
+ {
+  "name": "es",
+  "aliases": [
+   "es shell",
+   "Extensible Shell"
+  ],
+  "sub_kind": "Plan 9 and rc family",
+  "depth": "mid"
+ },
+ {
+  "name": "rc",
+  "aliases": [
+   "Plan 9 rc",
+   "rc shell"
+  ],
+  "sub_kind": "Plan 9 and rc family",
+  "depth": "mid"
+ },
+ {
+  "name": "hush",
+  "aliases": [
+   "BusyBox hush",
+   "hush shell"
+  ],
+  "sub_kind": "Embedded and minimal",
+  "depth": "mid"
+ },
+ {
+  "name": "ion",
+  "aliases": [
+   "Ion shell"
+  ],
+  "sub_kind": "Modern interactive",
+  "depth": "mid"
+ },
+ {
+  "name": "scsh",
+  "aliases": [
+   "Scheme shell"
+  ],
+  "sub_kind": "Shells built on another language",
+  "depth": "deep"
+ },
+ {
+  "name": "Thompson shell",
+  "aliases": [
+   "sh v1",
+   "Ken Thompson's shell",
+   "V1 shell"
+  ],
+  "sub_kind": "Historical Unix",
+  "depth": "deep"
+ },
+ {
+  "name": "Mashey shell",
+  "aliases": [
+   "PWB shell",
+   "Programmer's Workbench shell"
+  ],
+  "sub_kind": "Historical Unix",
+  "depth": "deep"
+ },
+ {
+  "name": "Heirloom sh",
+  "aliases": [
+   "Heirloom Bourne shell",
+   "Heirloom Toolchest sh"
+  ],
+  "sub_kind": "Bourne family",
+  "depth": "deep"
+ },
+ {
+  "name": "sash",
+  "aliases": [
+   "Stand-alone shell",
+   "Stand-alone SHell"
+  ],
+  "sub_kind": "Embedded and minimal",
+  "depth": "deep"
+ },
+ {
+  "name": "loksh",
+  "aliases": [
+   "Loksh"
+  ],
+  "sub_kind": "Korn family",
+  "depth": "deep"
+ },
+ {
+  "name": "murex",
+  "aliases": [
+   "murex shell"
+  ],
+  "sub_kind": "Modern interactive",
+  "depth": "deep"
+ },
+ {
+  "name": "Hilbish",
+  "aliases": [
+   "Hilbish shell"
+  ],
+  "sub_kind": "Shells built on another language",
+  "depth": "deep"
+ }
+]

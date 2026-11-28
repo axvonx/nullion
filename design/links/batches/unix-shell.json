@@ -1,0 +1,322 @@
+{
+ "id": "unix-shell",
+ "prompt": "Name a Unix shell",
+ "accepts": "Any named command interpreter that runs scripts or interactive sessions on a Unix-like system, including historic and niche shells.",
+ "answers": [
+  {
+   "name": "bash",
+   "aliases": [
+    "Bourne Again shell",
+    "GNU bash"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "zsh",
+   "aliases": [
+    "Z shell"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "fish",
+   "aliases": [
+    "fish shell",
+    "Friendly Interactive Shell"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "csh",
+   "aliases": [
+    "44bsd-csh",
+    "C shell"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "sh",
+   "aliases": [
+    "Bourne shell",
+    "Bourne",
+    "POSIX sh"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "rc",
+   "aliases": [
+    "Plan 9 rc",
+    "Plan 9 shell",
+    "rc shell"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "es",
+   "aliases": [
+    "es shell",
+    "extensible shell"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "xonsh",
+   "aliases": [
+    "xonsh shell"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "tcsh",
+   "aliases": [
+    "TENEX C shell",
+    "Tenex csh"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "dash",
+   "aliases": [
+    "Debian Almquist shell",
+    "Debian shell"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "ash",
+   "aliases": [
+    "Almquist shell",
+    "Almquist"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "ksh",
+   "aliases": [
+    "Korn shell",
+    "Korn"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "ysh",
+   "aliases": [
+    "Oil shell YSH",
+    "Yorick shell"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "hush",
+   "aliases": [
+    "BusyBox hush",
+    "hush shell"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "busybox ash",
+   "aliases": [
+    "busybox sh"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "powershell",
+   "aliases": [
+    "PowerShell on Linux"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "lksh",
+   "aliases": [
+    "Legacy Korn shell",
+    "legacy ksh"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "pwsh",
+   "aliases": [
+    "PowerShell Core"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "tcl",
+   "aliases": [
+    "Tcl shell",
+    "tclsh"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "elvish",
+   "aliases": [
+    "elvish shell"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "nushell",
+   "aliases": [
+    "Nu"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "scsh",
+   "aliases": [
+    "Scheme shell"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "mksh",
+   "aliases": [
+    "MirBSD Korn shell",
+    "MirOS Korn shell"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "pdksh",
+   "aliases": [
+    "Public domain Korn shell",
+    "public domain ksh"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "oksh",
+   "aliases": [
+    "OpenBSD Korn shell",
+    "OpenBSD ksh"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "posh",
+   "aliases": [
+    "Policy-compliant Ordinary SHell",
+    "Debian Policy shell"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "yash",
+   "aliases": [
+    "yet another shell"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Oils",
+   "aliases": [
+    "osh",
+    "Oil shell",
+    "oil"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "loksh",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ksh93",
+   "aliases": [
+    "ast-ksh",
+    "Korn shell 93"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "heirloom-sh",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "sash",
+   "aliases": [
+    "Stand-alone shell"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ion",
+   "aliases": [
+    "Ion shell"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "murex",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "rush",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "hotwire",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "brush",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "v7sh",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "nsh",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "lshell",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "bosh",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "etsh",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "mpibash",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "mrsh",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "fizsh",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "schemesh",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+--- haiku call, 31s, exit 0, prompt 4944 chars, stdout 1152 chars
+[11:22:18] [
+  {"name": "Super Nintendo Entertainment System", "aliases": ["SNES", "Super NES", "Super Nintendo", "Super Famicom"], "tier": "off-by-one"},
+  {"name": "Nintendo 64", "aliases": ["N64", "Nintendo64", "Ultra 64"], "tier": "off-by-one"},
+  {"name": "PlayStation", "aliases": ["PS1", "PSX", "Sony PlayStation"], "tier": "off-by-one"},
+  {"name": "Dreamcast", "aliases": ["Sega Dreamcast"], "tier": "off-by-one"},
+  {"name": "Game Gear", "aliases": ["Sega Game Gear"], "tier": "npe"},
+  {"name": "Sega Saturn", "aliases": ["Saturn"], "tier": "npe"},
+  {"name": "Virtual Boy", "aliases": ["Nintendo Virtual Boy"], "tier": "npe"},
+  {"name": "3DO", "aliases": ["3DO Interactive Multiplayer", "Panasonic 3DO"], "tier": "npe"},
+  {"name": "Neo Geo AES", "aliases": ["Neo-Geo AES", "Neo-Geo", "Neogeo AES"], "tier": "npe"},
+  {"name": "Game Boy Color", "aliases": ["GBC", "Game Boy Colour"], "tier": "npe"},
+  {"name": "Atari Jaguar", "aliases": ["Jaguar"], "tier": "npe"},
+  {"name": "Neo Geo Pocket Color", "aliases": ["Neo Geo Pocket", "NGPC", "NGP"], "tier": "npe"},
+  {"name": "WonderSwan", "aliases": ["Bandai WonderSwan"], "tier": "npe"}
+]
+
+
+!!! attempt 1 rejected: ValueError: expected a JSON list of 15 to 60 answer groups
+--- haiku call, 23s, exit 0, prompt 5093 chars, stdout 2321 chars
+ed Entertainment System"], "tier": "npe"},
+  {"name": "Game Boy Color", "aliases": ["GBC", "Nintendo Game Boy Color"], "tier": "npe"},
+  {"name": "Atari Jaguar", "aliases": ["Jaguar"], "tier": "npe"},
+  {"name": "Neo Geo Pocket Color", "aliases": ["NGPC", "Neo Geo Pocket"], "tier": "npe"},
+  {"name": "WonderSwan", "aliases": ["Bandai WonderSwan", "Wonder Swan"], "tier": "npe"},
+  {"name": "Philips CD-i", "aliases": ["CD-i", "CDi", "Philips CDi"], "tier": "npe"},
+  {"name": "Amiga CD32", "aliases": ["CD32", "Amiga CD 32"], "tier": "npe"},
+  {"name": "Neo Geo CD", "aliases": ["Neo-Geo CD", "NeoGeo CD"], "tier": "npe"},
+  {"name": "Sega Nomad", "aliases": ["Nomad"], "tier": "npe"},
+  {"name": "PC-FX", "aliases": ["NEC PC-FX", "PCFX"], "tier": "npe"},
+  {"name": "Tiger Game.com", "aliases": ["Game.com", "Tiger game.com"], "tier": "npe"},
+  {"name": "Pioneer LaserActive", "aliases": ["LaserActive"], "tier": "npe"},
+  {"name": "Bandai Pippin", "aliases": ["Pippin"], "tier": "npe"},
+  {"name": "FM Towns Marty", "aliases": ["FM Towns", "Marty"], "tier": "npe"},
+  {"name": "Sega Pico", "aliases": ["Pico"], "tier": "npe"},
+  {"name": "Amstrad GX4000", "aliases": ["GX4000"], "tier": "npe"},
+  {"name": "Super Acan", "aliases": ["Super A'Can"], "tier": "npe"},
+  {"name": "Casio Loopy", "aliases": ["Loopy"], "tier": "npe"},
+  {"name": "Bandai Playdia", "aliases": ["Playdia"], "tier": "npe"},
+  {"name": "TurboDuo", "aliases": ["Turbo Duo", "PC Engine Duo", "NEC TurboDuo"], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py video-game-console-1990s  [0s, exit 0]
+video-game-console-1990s: 19 aliases, 2 new answers, 0 promoted from the Inbox
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py video-game-console-1990s  [0s, exit 0]
+video-game-console-1990s: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 13s, exit 0, prompt 3399 chars, stdout 36 chars
+[12:06:16] {"bitflip": "Mega Duck"}
+
+
+!!! attempt 1 rejected: ValueError: need {bitflip: <one of the candidate names>}
+--- haiku call, 13s, exit 0, prompt 3546 chars, stdout 33 chars
+[12:06:29] {"bitflip": "Gamate"}
+
+
+!!! attempt 2 rejected: ValueError: need {bitflip: <one of the candidate names>}
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py video-game-console-1990s  [0s, exit 0]
+video-game-console-1990s: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 10s, exit 0, prompt 3399 chars, stdout 36 chars
+[12:06:39] {"bitflip": "Mega Duck"}
+
+
+!!! attempt 1 rejected: ValueError: need {bitflip: <one of the candidate names>}
+--- haiku call, 19s, exit 0, prompt 3546 chars, stdout 45 chars
+[12:06:58] {"bitflip": "Watara Supervision"}
+
+
+!!! attempt 2 rejected: ValueError: need {bitflip: <one of the candidate names>}
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py video-game-console-1990s  [0s, exit 0]
+video-game-console-1990s: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py video-game-console-1990s  [0s, exit 0]
+video-game-console-1990s: 0 aliases, 0 new answers, 0 promoted from the Inbox
+
+--- haiku call, 20s, exit 0, prompt 4969 chars, stdout 813 chars
+[12:28:05] [
+  {"name": "Super Nintendo Entertainment System", "aliases": ["SNES", "Super NES", "Super Nintendo", "Super Famicom"], "tier": "off-by-one"},
+  {"name": "Nintendo 64", "aliases": ["N64", "Nintendo64"], "tier": "off-by-one"},
+  {"name": "PlayStation", "aliases": ["PS1", "PSX", "Sony PlayStation"], "tier": "off-by-one"},
+  {"name": "Sega Saturn", "aliases": ["Saturn"], "tier": "off-by-one"},
+  {"name": "Dreamcast", "aliases": ["Sega Dreamcast"], "tier": "off-by-one"},
+  {"name": "Game Gear", "aliases": ["Sega Game Gear", "GameGear"], "tier": "npe"},
+  {"name": "Game Boy Color", "aliases": ["GBC", "Gameboy Color"], "tier": "npe"},
+  {"name": "Atari Jaguar", "aliases": ["Jaguar"], "tier": "npe"},
+  {"name": "3DO", "aliases": ["3DO Interactive Multiplayer", "3DO Interactive"], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py video-game-console-1990s  [0s, exit 0]
+video-game-console-1990s: 1 aliases, 0 new answers, 0 promoted from the Inbox
+

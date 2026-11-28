@@ -1,0 +1,261 @@
+{
+ "unix-signal": [
+  {
+   "name": "SIGHUP",
+   "aliases": [
+    "HUP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SIGINT",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SIGKILL",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SIGSEGV",
+   "aliases": [
+    "SEGV"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SIGTERM",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SIGABRT",
+   "aliases": [
+    "ABRT",
+    "SIGIOT"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SIGALRM",
+   "aliases": [
+    "ALRM"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SIGBUS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SIGCHLD",
+   "aliases": [
+    "CHLD"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SIGFPE",
+   "aliases": [
+    "FPE"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SIGTSTP",
+   "aliases": [
+    "TSTP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SIGWINCH",
+   "aliases": [
+    "WINCH"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SIGCONT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGILL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SIGIO",
+   "aliases": [
+    "SIGPOLL"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGPROF",
+   "aliases": [
+    "PROF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGQUIT",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SIGSTOP",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGSYS",
+   "aliases": [
+    "SIGUNUSED",
+    "SYS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGTRAP",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGURG",
+   "aliases": [
+    "URG"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGUSR1",
+   "aliases": [
+    "USR1"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SIGUSR2",
+   "aliases": [
+    "USR2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SIGVTALRM",
+   "aliases": [
+    "VTALRM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGXCPU",
+   "aliases": [
+    "XCPU"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGXFSZ",
+   "aliases": [
+    "XFSZ"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGTTIN",
+   "aliases": [
+    "TTIN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGTTOU",
+   "aliases": [
+    "TTOU"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SIGLOST",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SIGPWR",
+   "aliases": [
+    "PWR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SIGRTMAX",
+   "aliases": [
+    "RTMAX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SIGRTMIN",
+   "aliases": [
+    "RTMIN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SIGEMT",
+   "aliases": [
+    "EMT"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "SIGINFO",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "SIGSTKFLT",
+   "aliases": [
+    "STKFLT"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "SIGLIBRT",
+   "aliases": [
+    "LIBRT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIGLWP",
+   "aliases": [
+    "LWP"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "SIGTHR",
+   "aliases": [
+    "THR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIGPIPE",
+   "aliases": [
+    "broken pipe"
+   ],
+   "judge": "npe"
+  }
+ ]
+}

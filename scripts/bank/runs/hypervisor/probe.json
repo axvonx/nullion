@@ -1,0 +1,500 @@
+[
+ {
+  "name": "Xen",
+  "aliases": [
+   "Xen Project",
+   "Xen Hypervisor"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "common"
+ },
+ {
+  "name": "KVM",
+  "aliases": [
+   "Kernel-based Virtual Machine",
+   "Linux KVM"
+  ],
+  "sub_kind": "kernel-integrated",
+  "depth": "common"
+ },
+ {
+  "name": "VirtualBox",
+  "aliases": [
+   "Oracle VirtualBox",
+   "VBox",
+   "Sun VirtualBox"
+  ],
+  "sub_kind": "type 2 (hosted)",
+  "depth": "common"
+ },
+ {
+  "name": "VMware ESXi",
+  "aliases": [
+   "ESXi",
+   "vSphere Hypervisor"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "common"
+ },
+ {
+  "name": "Hyper-V",
+  "aliases": [
+   "HyperV",
+   "Microsoft Hyper-V"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "common"
+ },
+ {
+  "name": "VMware Workstation",
+  "aliases": [
+   "VMware Workstation Pro"
+  ],
+  "sub_kind": "type 2 (hosted)",
+  "depth": "common"
+ },
+ {
+  "name": "VMware Fusion",
+  "aliases": [
+   "Fusion",
+   "VMware Fusion Pro"
+  ],
+  "sub_kind": "type 2 (hosted)",
+  "depth": "common"
+ },
+ {
+  "name": "VMware Player",
+  "aliases": [
+   "VMware Workstation Player"
+  ],
+  "sub_kind": "type 2 (hosted)",
+  "depth": "common"
+ },
+ {
+  "name": "Parallels Desktop",
+  "aliases": [
+   "Parallels"
+  ],
+  "sub_kind": "type 2 (hosted)",
+  "depth": "common"
+ },
+ {
+  "name": "QEMU",
+  "aliases": [
+   "Quick EMUlator"
+  ],
+  "sub_kind": "emulator-hypervisors",
+  "depth": "common"
+ },
+ {
+  "name": "Firecracker",
+  "aliases": [
+   "AWS Firecracker"
+  ],
+  "sub_kind": "microVM and device monitors",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Virtual PC",
+  "aliases": [],
+  "sub_kind": "type 2 (hosted)",
+  "depth": "common"
+ },
+ {
+  "name": "Citrix XenServer",
+  "aliases": [
+   "XenServer",
+   "Citrix Hypervisor"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "common"
+ },
+ {
+  "name": "bhyve",
+  "aliases": [
+   "BHyVe",
+   "FreeBSD bhyve"
+  ],
+  "sub_kind": "kernel-integrated",
+  "depth": "mid"
+ },
+ {
+  "name": "Cloud Hypervisor",
+  "aliases": [
+   "cloud-hypervisor"
+  ],
+  "sub_kind": "microVM and device monitors",
+  "depth": "mid"
+ },
+ {
+  "name": "AWS Nitro hypervisor",
+  "aliases": [
+   "Nitro",
+   "AWS Nitro"
+  ],
+  "sub_kind": "cloud-vendor hypervisors",
+  "depth": "mid"
+ },
+ {
+  "name": "Oracle VM Server",
+  "aliases": [
+   "OVM",
+   "Oracle VM"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "mid"
+ },
+ {
+  "name": "Nutanix AHV",
+  "aliases": [
+   "AHV",
+   "Acropolis Hypervisor"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "mid"
+ },
+ {
+  "name": "Microsoft Virtual PC",
+  "aliases": [
+   "Connectix Virtual PC",
+   "Virtual PC"
+  ],
+  "sub_kind": "type 2 (hosted)",
+  "depth": "mid"
+ },
+ {
+  "name": "Microsoft Virtual Server",
+  "aliases": [
+   "MS Virtual Server"
+  ],
+  "sub_kind": "historical",
+  "depth": "mid"
+ },
+ {
+  "name": "VMware GSX Server",
+  "aliases": [
+   "GSX Server",
+   "GSX"
+  ],
+  "sub_kind": "historical",
+  "depth": "mid"
+ },
+ {
+  "name": "VMware ESX Server",
+  "aliases": [
+   "ESX Server"
+  ],
+  "sub_kind": "historical",
+  "depth": "mid"
+ },
+ {
+  "name": "z/VM",
+  "aliases": [
+   "zVM",
+   "IBM z/VM"
+  ],
+  "sub_kind": "historical",
+  "depth": "mid"
+ },
+ {
+  "name": "PowerVM",
+  "aliases": [
+   "IBM PowerVM",
+   "POWER Hypervisor"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "mid"
+ },
+ {
+  "name": "VMware Server",
+  "aliases": [
+   "VMware Server 2"
+  ],
+  "sub_kind": "historical",
+  "depth": "mid"
+ },
+ {
+  "name": "crosvm",
+  "aliases": [
+   "CrosVM"
+  ],
+  "sub_kind": "microVM and device monitors",
+  "depth": "mid"
+ },
+ {
+  "name": "XCP-ng",
+  "aliases": [],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "mid"
+ },
+ {
+  "name": "Virtual Iron",
+  "aliases": [
+   "Virtual Iron Software"
+  ],
+  "sub_kind": "historical",
+  "depth": "mid"
+ },
+ {
+  "name": "Parallels Workstation",
+  "aliases": [
+   "Parallels Workstation Extreme"
+  ],
+  "sub_kind": "type 2 (hosted)",
+  "depth": "mid"
+ },
+ {
+  "name": "IBM PowerKVM",
+  "aliases": [
+   "PowerKVM"
+  ],
+  "sub_kind": "kernel-integrated",
+  "depth": "mid"
+ },
+ {
+  "name": "Sun xVM Server",
+  "aliases": [
+   "xVM Server"
+  ],
+  "sub_kind": "historical",
+  "depth": "mid"
+ },
+ {
+  "name": "Xen Cloud Platform",
+  "aliases": [
+   "XCP"
+  ],
+  "sub_kind": "historical",
+  "depth": "mid"
+ },
+ {
+  "name": "XenExpress",
+  "aliases": [
+   "Citrix XenExpress"
+  ],
+  "sub_kind": "historical",
+  "depth": "mid"
+ },
+ {
+  "name": "xhyve",
+  "aliases": [],
+  "sub_kind": "kernel-integrated",
+  "depth": "mid"
+ },
+ {
+  "name": "ACRN",
+  "aliases": [
+   "Project ACRN"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "deep"
+ },
+ {
+  "name": "PikeOS",
+  "aliases": [
+   "SYSGO PikeOS"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "deep"
+ },
+ {
+  "name": "Wind River Helix",
+  "aliases": [
+   "Helix Virtualization Platform"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "deep"
+ },
+ {
+  "name": "INTEGRITY Multivisor",
+  "aliases": [
+   "Green Hills Multivisor",
+   "Multivisor"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "deep"
+ },
+ {
+  "name": "QNX Hypervisor",
+  "aliases": [],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "deep"
+ },
+ {
+  "name": "Xvisor",
+  "aliases": [
+   "xvisor"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "deep"
+ },
+ {
+  "name": "NVMM",
+  "aliases": [
+   "NetBSD NVMM",
+   "NVMM hypervisor"
+  ],
+  "sub_kind": "kernel-integrated",
+  "depth": "deep"
+ },
+ {
+  "name": "vmm(4)",
+  "aliases": [
+   "OpenBSD vmm",
+   "vmm"
+  ],
+  "sub_kind": "kernel-integrated",
+  "depth": "deep"
+ },
+ {
+  "name": "pKVM",
+  "aliases": [
+   "protected KVM",
+   "Protected KVM"
+  ],
+  "sub_kind": "kernel-integrated",
+  "depth": "deep"
+ },
+ {
+  "name": "Jailhouse",
+  "aliases": [
+   "Siemens Jailhouse"
+  ],
+  "sub_kind": "separation kernels and microhypervisors",
+  "depth": "deep"
+ },
+ {
+  "name": "Muen",
+  "aliases": [
+   "Muen SK",
+   "Muen separation kernel"
+  ],
+  "sub_kind": "separation kernels and microhypervisors",
+  "depth": "deep"
+ },
+ {
+  "name": "NOVA",
+  "aliases": [
+   "NOVA microhypervisor",
+   "NOVA OS Virtualization Architecture"
+  ],
+  "sub_kind": "separation kernels and microhypervisors",
+  "depth": "deep"
+ },
+ {
+  "name": "Bareflank",
+  "aliases": [
+   "Bareflank Hypervisor"
+  ],
+  "sub_kind": "separation kernels and microhypervisors",
+  "depth": "deep"
+ },
+ {
+  "name": "Hafnium",
+  "aliases": [
+   "Project Hafnium"
+  ],
+  "sub_kind": "separation kernels and microhypervisors",
+  "depth": "deep"
+ },
+ {
+  "name": "Gunyah",
+  "aliases": [
+   "Qualcomm Gunyah"
+  ],
+  "sub_kind": "separation kernels and microhypervisors",
+  "depth": "deep"
+ },
+ {
+  "name": "OKL4",
+  "aliases": [
+   "OKL4 Microvisor"
+  ],
+  "sub_kind": "separation kernels and microhypervisors",
+  "depth": "deep"
+ },
+ {
+  "name": "XtratuM",
+  "aliases": [
+   "XtratuM hypervisor"
+  ],
+  "sub_kind": "separation kernels and microhypervisors",
+  "depth": "deep"
+ },
+ {
+  "name": "LynxSecure",
+  "aliases": [
+   "Lynx Secure"
+  ],
+  "sub_kind": "separation kernels and microhypervisors",
+  "depth": "deep"
+ },
+ {
+  "name": "CP-40",
+  "aliases": [
+   "CP/40"
+  ],
+  "sub_kind": "historical",
+  "depth": "deep"
+ },
+ {
+  "name": "CP-67",
+  "aliases": [
+   "CP/67",
+   "CP-67/CMS"
+  ],
+  "sub_kind": "historical",
+  "depth": "deep"
+ },
+ {
+  "name": "VM/370",
+  "aliases": [
+   "CP/CMS",
+   "VM/370 CP"
+  ],
+  "sub_kind": "historical",
+  "depth": "deep"
+ },
+ {
+  "name": "lguest",
+  "aliases": [
+   "Lguest hypervisor"
+  ],
+  "sub_kind": "historical",
+  "depth": "deep"
+ },
+ {
+  "name": "Denali",
+  "aliases": [
+   "Denali VMM"
+  ],
+  "sub_kind": "historical",
+  "depth": "deep"
+ },
+ {
+  "name": "VM/ESA",
+  "aliases": [
+   "IBM VM/ESA"
+  ],
+  "sub_kind": "historical",
+  "depth": "deep"
+ },
+ {
+  "name": "Logical Domains",
+  "aliases": [
+   "LDoms",
+   "Oracle VM Server for SPARC"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "deep"
+ },
+ {
+  "name": "HP Integrity VM",
+  "aliases": [
+   "Integrity Virtual Machines",
+   "IVM"
+  ],
+  "sub_kind": "type 1 (bare metal)",
+  "depth": "deep"
+ }
+]

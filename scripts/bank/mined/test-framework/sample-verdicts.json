@@ -1,0 +1,102 @@
+{
+ "MSTest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft's .NET unit test framework; widely used, so npe is plausible."
+ },
+ "Minitest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ruby's bundled test framework; well known to Ruby developers, so npe fits."
+ },
+ "testthat": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Standard R package testing framework, used by most R package authors. Race condition is too deep; npe or off-by-one fits better."
+ },
+ "SmallCheck": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Haskell property-based testing library, a niche specialist tool, so race is plausible."
+ },
+ "ShellSpec": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Shell BDD framework listed in scope; the scope example places it at heisenbug."
+ },
+ "shelltestrunner": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Runs input/output test cases for command-line programs; niche, so heisenbug fits."
+ },
+ "PHPUnit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The default PHP unit testing framework; off-by-one is right."
+ },
+ "illumos ctests": {
+  "member": true,
+  "tier_ok": true,
+  "why": "illumos's own test suite, named in scope; deep internals, so heisenbug fits."
+ },
+ "Jest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dominant JavaScript test runner; off-by-one fits. The alias jest.js is a name for the same project, not a new entry."
+ },
+ "CppUTest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "C/C++ framework; the scope example places it at memory leak."
+ },
+ "ScalaTest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scala test framework named in scope; the scope example places it at npe."
+ },
+ "Ginkgo": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Go BDD framework. The scope example places it at race, not npe; it is a Go-specialist tool."
+ },
+ "Bats": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bash Automated Testing System, well known to shell developers; npe is plausible. The alias is the project's expansion of its name."
+ },
+ "NUnit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Major .NET xUnit-family framework; off-by-one for .NET developers is plausible."
+ },
+ "shunit2": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Shell unit testing framework; the scope example places it at heisenbug, not npe."
+ },
+ "Mocha": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Widely used JavaScript test framework; off-by-one fits. The alias mochajs is the npm package name for the same project."
+ },
+ "Greatest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Single-header C test framework; the scope example places it at memory leak."
+ },
+ "Robot Framework": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Keyword-driven acceptance test framework named in scope; npe fits."
+ },
+ "xUnit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kind name for the xUnit family, named in scope; the scope example places it at off-by-one. xUnit.net is the same project under a different name."
+ },
+ "TestNG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Java test framework named in scope; the scope example places it at npe."
+ }
+}

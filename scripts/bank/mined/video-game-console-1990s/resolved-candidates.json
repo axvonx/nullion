@@ -1,0 +1,21 @@
+{
+ "video-game-console-1990s": [
+  {"name": "Neo Geo AES", "aliases": [], "judge": "npe", "why": "SNK's 1990 home console, named in the scope's In list; the batch line 'SNK - Neo Geo' is the platform, not the console name"},
+  {"name": "Neo Geo CD", "aliases": [], "judge": "leak", "why": "SNK's 1994 CD-based home console; scope Arcade-based home systems"},
+  {"name": "Dreamcast", "aliases": [], "judge": "off-by-one", "why": "Sega's 1998 home console; scope example"},
+  {"name": "Game Gear", "aliases": [], "judge": "off-by-one", "why": "Sega's 1990 handheld console; scope example"},
+  {"name": "Philips CD-i", "aliases": ["CD-i"], "judge": "leak", "why": "Philips's 1991 multimedia console; scope example"},
+  {"name": "Sega Nomad", "aliases": [], "judge": "leak", "why": "Sega's 1995 handheld Genesis; a console that plays its own cartridges, scope example"},
+  {"name": "Bandai Pippin", "aliases": ["Apple Pippin"], "judge": "race", "why": "Bandai's 1996 multimedia console (announced 1995), licensed from Apple; scope example"},
+  {"name": "FM Towns Marty", "aliases": ["Marty"], "judge": "race", "why": "Fujitsu's 1993 PC-based console; scope example"},
+  {"name": "Tiger Game.com", "aliases": ["Game.com"], "judge": "race", "why": "Tiger Electronics's 1997 handheld; scope example"},
+  {"name": "Sega Pico", "aliases": [], "judge": "race", "why": "Sega's 1993 educational console; scope example"},
+  {"name": "Amstrad GX4000", "aliases": ["GX4000"], "judge": "race", "why": "Amstrad's 1990 console, a commercial failure; scope example"},
+  {"name": "PC-FX", "aliases": [], "judge": "heisenbug", "why": "NEC's 1994 Japanese PC-based console; scope example"},
+  {"name": "Casio Loopy", "aliases": [], "judge": "heisenbug", "why": "Casio's 1995 Japanese console with a printer; scope example"},
+  {"name": "Bandai Playdia", "aliases": ["Playdia"], "judge": "heisenbug", "why": "Bandai's 1996 Japanese interactive console; scope example"},
+  {"name": "Super A'Can", "aliases": [], "judge": "heisenbug", "why": "Hartung's 1994 Super NES clone console; scope example. The batch has no source line; the alias 'Super Acan' was dropped because it normalizes to the same name"},
+  {"name": "WonderSwan", "aliases": [], "judge": "race", "why": "Bandai's 1999 Japanese handheld console; in scope by release date and handheld kind"},
+  {"name": "Neo Geo Pocket", "aliases": [], "judge": "race", "why": "SNK's 1998 handheld console; in scope by release date and handheld kind"}
+ ]
+}

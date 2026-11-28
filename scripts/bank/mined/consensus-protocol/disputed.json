@@ -1,0 +1,40 @@
+[
+ {
+  "name": "Caesar",
+  "a": null,
+  "b": {
+   "name": "Caesar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tlaplus Examples dir \"Caesar\"",
+   "why": "leaderless consensus protocol"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chandra-Toueg",
+  "a": null,
+  "b": {
+   "name": "Chandra-Toueg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tlaplus Examples dir \"detector_chan96\"",
+   "why": "failure-detector based consensus"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ABA",
+  "a": null,
+  "b": {
+   "name": "ABA",
+   "aliases": [
+    "Asynchronous Binary Agreement"
+   ],
+   "judge": "race",
+   "evidence": "tlaplus Examples dir \"aba-asyn-byz\"",
+   "why": "asynchronous Byzantine binary agreement"
+  },
+  "batch": "batch-00.txt"
+ }
+]

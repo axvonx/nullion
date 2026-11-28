@@ -1,0 +1,20 @@
+--- gemini via claude:claude-haiku-5-5 call, 31s, exit 0, prompt 4148 chars, stdout 1387 chars
+[11:38:52] Resolved all 5 disputes. Kept 5, low 0, dropped 0.
+
+Both files are written:
+- `scripts/bank/mined/apple-macintosh-model/resolved-candidates.json`
+- `scripts/bank/mined/apple-macintosh-model/resolved-aliases.json` (`{}`, since no new aliases attach to existing answers)
+
+| Name | Judge | Decision and reason |
+|---|---|---|
+| Macintosh 512Ke | leak | Keep. It's in the batch's Compact Macintosh category (line 337) and is a shipped model that history names. I took pass a's leak over pass b's heisenbug, since Mac historians know it. |
+| Power Mac G4 Cube | npe | Keep, with alias "Power Macintosh G4 Cube". Memory-only evidence, but the scope names it as an npe example. |
+| iMac | off-by-one | Keep. The scope's In rule covers line names used as model names, and the scope lists it as an off-by-one example. |
+| MacBook Air | off-by-one | Keep, same reasoning as iMac. |
+| Performa 6400 | leak | Keep. It's a specific model, not the bare "Performa" series name the scope excludes. |
+
+I couldn't run the `python3 -I -c "import json..."` validation because this session has no shell tool. I checked both files by reading them, and they look like valid JSON, but please run the validation before the pipeline picks them up.
+
+I also made one stray `mcp__claude_ai_Claude_Docs__batch` call that had nothing to do with this task. It was refused on permissions and changed nothing.
+
+

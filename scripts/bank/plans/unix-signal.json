@@ -1,0 +1,118 @@
+{
+ "sparse": [
+  {
+   "repo": "torvalds/linux",
+   "dir": "linux",
+   "paths": [
+    "include/uapi/asm-generic/signal.h"
+   ]
+  },
+  {
+   "repo": "freebsd/freebsd-src",
+   "dir": "freebsd-signal",
+   "paths": [
+    "sys/sys/signal.h"
+   ]
+  },
+  {
+   "repo": "apple-oss-distributions/xnu",
+   "dir": "xnu",
+   "paths": [
+    "bsd/sys/signal.h"
+   ]
+  },
+  {
+   "repo": "illumos/illumos-gate",
+   "dir": "illumos-gate",
+   "paths": [
+    "usr/src/uts/common/sys/signal.h"
+   ]
+  }
+ ],
+ "heads": [
+  "signal"
+ ],
+ "trees": [
+  "kernel",
+  "src/freebsd",
+  "src/cpython"
+ ],
+ "extract": [
+  {
+   "tree": "src/linux",
+   "file": "include/uapi/asm-generic/signal.h",
+   "regex": "^\\s*#\\s*define\\s+(SIG[A-Z0-9]+)\\b"
+  },
+  {
+   "tree": "src/freebsd-signal",
+   "file": "sys/sys/signal.h",
+   "regex": "^\\s*#\\s*define\\s+(SIG[A-Z0-9]+)\\b"
+  },
+  {
+   "tree": "src/xnu",
+   "file": "bsd/sys/signal.h",
+   "regex": "^\\s*#\\s*define\\s+(SIG[A-Z0-9]+)\\b"
+  },
+  {
+   "tree": "src/illumos-gate",
+   "file": "usr/src/uts/common/sys/signal.h",
+   "regex": "^\\s*#\\s*define\\s+(SIG[A-Z0-9]+)\\b"
+  }
+ ],
+ "covers": {
+  "Termination and interrupt": [
+   "src/linux/include/uapi/asm-generic/signal.h",
+   "src/freebsd-signal/sys/sys/signal.h",
+   "src/xnu/bsd/sys/signal.h",
+   "src/illumos-gate/usr/src/uts/common/sys/signal.h"
+  ],
+  "Faults and traps": [
+   "src/linux/include/uapi/asm-generic/signal.h",
+   "src/freebsd-signal/sys/sys/signal.h",
+   "src/xnu/bsd/sys/signal.h",
+   "src/illumos-gate/usr/src/uts/common/sys/signal.h"
+  ],
+  "Abnormal exit": [
+   "src/linux/include/uapi/asm-generic/signal.h",
+   "src/freebsd-signal/sys/sys/signal.h",
+   "src/xnu/bsd/sys/signal.h",
+   "src/illumos-gate/usr/src/uts/common/sys/signal.h"
+  ],
+  "Job control": [
+   "src/linux/include/uapi/asm-generic/signal.h",
+   "src/freebsd-signal/sys/sys/signal.h",
+   "src/xnu/bsd/sys/signal.h",
+   "src/illumos-gate/usr/src/uts/common/sys/signal.h"
+  ],
+  "Timers and profiling": [
+   "src/linux/include/uapi/asm-generic/signal.h",
+   "src/freebsd-signal/sys/sys/signal.h",
+   "src/xnu/bsd/sys/signal.h",
+   "src/illumos-gate/usr/src/uts/common/sys/signal.h"
+  ],
+  "Child, pipe and I/O notices": [
+   "src/linux/include/uapi/asm-generic/signal.h",
+   "src/freebsd-signal/sys/sys/signal.h",
+   "src/xnu/bsd/sys/signal.h",
+   "src/illumos-gate/usr/src/uts/common/sys/signal.h"
+  ],
+  "User-defined": [
+   "src/linux/include/uapi/asm-generic/signal.h",
+   "src/freebsd-signal/sys/sys/signal.h",
+   "src/xnu/bsd/sys/signal.h",
+   "src/illumos-gate/usr/src/uts/common/sys/signal.h"
+  ],
+  "Real-time range": [
+   "src/linux/include/uapi/asm-generic/signal.h",
+   "src/freebsd-signal/sys/sys/signal.h",
+   "src/xnu/bsd/sys/signal.h",
+   "src/illumos-gate/usr/src/uts/common/sys/signal.h"
+  ],
+  "Historical and platform-specific": [
+   "src/linux/include/uapi/asm-generic/signal.h",
+   "src/freebsd-signal/sys/sys/signal.h",
+   "src/xnu/bsd/sys/signal.h",
+   "src/illumos-gate/usr/src/uts/common/sys/signal.h"
+  ]
+ }
+}

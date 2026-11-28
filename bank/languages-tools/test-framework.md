@@ -2,11 +2,95 @@
 id: test-framework · domain: languages-tools · status: draft
 > Any named library or tool for writing and running automated tests in a programming language, current or historical.
 
-## Inbox
-- JUnit (suggested: off-by-one)
-- pytest (suggested: off-by-one)
-- Jest (suggested: off-by-one)
-- Hspec (suggested: heisenbug)
-- Busted (suggested: heisenbug)
-- ExUnit (suggested: heisenbug)
-- Catch2 (suggested: heisenbug)
+## Off-by-one
+- JUnit | JUnit 5 | JUnit 4 (auto)
+- Jest | jest.js (auto)
+
+## Works on my machine
+- Hedgehog
+- easytest
+- nanospec
+
+## Null pointer exception
+- MSTest | Visual Studio Unit Testing (auto)
+- Vitest | vitest.js (auto)
+- QUnit | qunit.js (auto)
+- Minitest (auto)
+- Cucumber | Cucumber.js | Cucumber BDD (auto)
+- Robot Framework (auto)
+- Cypress | Cypress.io (auto)
+- Playwright Test | Playwright (auto)
+- TestNG (auto)
+- googletest | gtest (auto)
+- Catch2 | Catch | Catch2 C++ (auto)
+- Ginkgo | Ginkgo Go (auto)
+- Go testing | go testing package (auto)
+- pytest (auto)
+- unittest | PyUnit | Python unittest (auto)
+- NUnit (auto)
+- xUnit | xUnit.net (auto)
+- PHPUnit (auto)
+- Mocha | mochajs (auto)
+- Jasmine | jasmine.js (auto)
+- RSpec | rspec-core (auto)
+- doctest (auto)
+- nose (auto)
+- testthat (auto)
+
+## Memory leak
+- Hspec | hspec-core (auto)
+- CppUTest (auto)
+- cmocka (auto)
+- Boost.Test (auto)
+- HUnit | Haskell HUnit (auto)
+- QuickCheck | Haskell QuickCheck (auto)
+- Hypothesis | Python Hypothesis (auto)
+- ScalaTest (auto)
+- ExUnit | Elixir ExUnit (auto)
+- CUnit (auto)
+- Bats | Bash Automated Testing System (auto)
+- SpecFlow (auto)
+- Nightwatch.js (auto)
+- Autotest (auto)
+- CxxTest (auto)
+
+## Race condition
+- SmallCheck (auto)
+- Check (auto)
+- Criterion (auto)
+- Pester (auto)
+- shunit2 (auto)
+- Behave (auto)
+- Greatest (auto)
+- Kyua (auto)
+- ShellSpec (auto)
+- DejaGnu (auto)
+
+## Heisenbug
+- LeanCheck (auto)
+- falsify (auto)
+- sydtest (auto)
+- Sandwich (auto)
+- Chell (auto)
+- shelltestrunner (auto)
+- AC-MiniTest (auto)
+- tasty-bdd (auto)
+- polysemy-test (auto)
+- skeletest (auto)
+- Busted (auto)
+- illumos ctests (auto)
+- Sharness (auto)
+- GCC testsuite (auto)
+- ERT (auto)
+- tcltest (auto)
+- Tasty (auto)
+- Unity (auto)
+- KUnit | Kernel Unit Testing Framework | Linux KUnit (auto)
+- fast-check (auto)
+- kselftest (auto)
+- Linux Test Project (auto)
+- ATF (auto)
+- Protractor (auto)
+
+## Bit Flip
+- HTF

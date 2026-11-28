@@ -1,0 +1,473 @@
+{
+ "id": "home-computer-1980s",
+ "prompt": "Name a home computer from the 1980s",
+ "accepts": "a microcomputer marketed for home use and first released between 1980 and 1989.",
+ "answers": [
+  {
+   "name": "Commodore 64",
+   "aliases": [
+    "c64",
+    "CBM 64"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "ZX Spectrum",
+   "aliases": [
+    "Sinclair ZX Spectrum",
+    "Sinclair Spectrum",
+    "Spectrum",
+    "Speccy",
+    "ZX Spectrum 48K"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Apple II",
+   "aliases": [
+    "apple2",
+    "Apple ][",
+    "Apple IIe",
+    "Apple II Plus"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "BBC Micro",
+   "aliases": [
+    "bbc",
+    "bbcb",
+    "BBC Model B",
+    "Acorn BBC",
+    "Acorn BBC Micro"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Atari 800",
+   "aliases": [
+    "Atari 800XL"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Amiga 500",
+   "aliases": [
+    "A500",
+    "Amiga A500"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Enterprise 64",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Jupiter Ace",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "VIC-20",
+   "aliases": [
+    "vic10",
+    "Commodore VIC-20"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Sharp X1",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Apple Macintosh 128K",
+   "aliases": [
+    "mac128",
+    "Mac 128K",
+    "Macintosh 128K",
+    "Macintosh",
+    "Apple Macintosh"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Commodore 128",
+   "aliases": [
+    "C128",
+    "CBM 128"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Dragon 32",
+   "aliases": [
+    "Dragon 32K",
+    "Dragon Data 32"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Oric-1",
+   "aliases": [
+    "Oric"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Sinclair ZX81",
+   "aliases": [
+    "ZX81"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Tandy 1000",
+   "aliases": [
+    "Tandy 1000 EX",
+    "Tandy 1000 HX"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Amiga",
+   "aliases": [
+    "Commodore Amiga"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "TRS-80 Model III",
+   "aliases": [
+    "TRS-80 Model 3",
+    "Model III",
+    "TRS-80 III"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Commodore PET",
+   "aliases": [
+    "CBM PET",
+    "PET 2001"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Atari ST",
+   "aliases": [
+    "Atari 520ST",
+    "Atari 1040ST",
+    "Atari STe",
+    "520ST"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Apple I",
+   "aliases": [
+    "apple1"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Atari 400",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Sinclair ZX80",
+   "aliases": [
+    "ZX80"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Amstrad CPC",
+   "aliases": [
+    "CPC 464",
+    "CPC 6128",
+    "Amstrad CPC464"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Sord M5",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Mattel Aquarius",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Kaypro II",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "TRS-80 Model I",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "IBM PCjr",
+   "aliases": [
+    "PCjr"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "TI-99/4A",
+   "aliases": [
+    "Texas Instruments TI-99/4A",
+    "TI-99"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "MSX",
+   "aliases": [
+    "MSX2",
+    "MSX computer"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Altair 8800",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Commodore Plus/4",
+   "aliases": [
+    "plus4"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Acorn Electron",
+   "aliases": [
+    "Electron"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Acorn Atom",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Timex Sinclair 1000",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "NEC PC-6001",
+   "aliases": [
+    "pc6001"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "NEC PC-8801",
+   "aliases": [
+    "pc8801"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Apple IIgs",
+   "aliases": [
+    "apple2gs",
+    "IIgs",
+    "2GS"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "TRS-80 Color Computer",
+   "aliases": [
+    "CoCo",
+    "Color Computer",
+    "TRS-80 CoCo",
+    "Tandy CoCo"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Commodore 16",
+   "aliases": [
+    "C16",
+    "Commodore 16 computer"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Fujitsu FM-7",
+   "aliases": [
+    "FM7"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Coleco Adam",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "BBC Master",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Acorn Archimedes",
+   "aliases": [
+    "aa310",
+    "A310"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sinclair QL",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sharp MZ-700",
+   "aliases": [
+    "mz700"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sharp MZ-2500",
+   "aliases": [
+    "mz2500"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sharp X68000",
+   "aliases": [
+    "x68k",
+    "X68000"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Pravetz 8",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cambridge Z88",
+   "aliases": [
+    "z88"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "NEC PC-88VA",
+   "aliases": [
+    "pc88va"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sharp MZ-2000",
+   "aliases": [
+    "mz2000"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Osborne 1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sega SC-3000",
+   "aliases": [
+    "SC3000"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Amiga 1000",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "TK-2000",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "KIM-1",
+   "aliases": [
+    "Commodore KIM-1"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Agat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Spectravideo SV-318",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Timex Sinclair 2068",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Tandy MC-10",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Camputers Lynx",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Memotech MTX",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Tatung Einstein",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sony HB-F1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Philips VG-8020",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Yamaha CX5M",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Elwro 800 Junior",
+   "aliases": [
+    "elwro800"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

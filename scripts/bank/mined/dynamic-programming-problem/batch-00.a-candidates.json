@@ -1,0 +1,38 @@
+{
+  "dynamic-programming-problem": [
+    {"name": "longest common subsequence", "aliases": ["LCS"], "judge": "off-by-one", "evidence": "longest_common_subsequence (TheAlgorithms Python, C++, Rust dynamic_programming)", "why": "textbook DP classic everyone names first"},
+    {"name": "knapsack problem", "aliases": ["knapsack", "0/1 knapsack"], "judge": "off-by-one", "evidence": "knapsack (TheAlgorithms Python, Rust); 0_1_knapsack (TheAlgorithms C++)", "why": "the canonical DP problem; 0/1 knapsack is its textbook name"},
+    {"name": "unbounded knapsack", "aliases": [], "judge": "race", "evidence": "unbounded_0_1_knapsack (TheAlgorithms C++)", "why": "named knapsack variant, known to specialists"},
+    {"name": "subset sum", "aliases": ["sum of subset"], "judge": "leak", "evidence": "subset_sum (TheAlgorithms Rust); sum_of_subset (TheAlgorithms Python); subset_sum_dynamic (TheAlgorithms C++)", "why": "named NP-complete problem with a standard DP solution"},
+    {"name": "partition problem", "aliases": ["minimum partition"], "judge": "race", "evidence": "partition_problem (TheAlgorithms C++); minimum_partition (TheAlgorithms Python)", "why": "named set-partition problem solved by DP"},
+    {"name": "coin change", "aliases": ["minimum coin change"], "judge": "off-by-one", "evidence": "coin_change (TheAlgorithms C++, Rust); minimum_coin_change (TheAlgorithms Python)", "why": "textbook DP problem"},
+    {"name": "rod cutting", "aliases": ["cut rod"], "judge": "off-by-one", "evidence": "rod_cutting (TheAlgorithms Python, Rust); cut_rod (TheAlgorithms C++)", "why": "CLRS textbook DP problem"},
+    {"name": "edit distance", "aliases": ["minimum edit distance"], "judge": "off-by-one", "evidence": "edit_distance (TheAlgorithms Python, C++); minimum_edit_distance (TheAlgorithms C++)", "why": "standard string DP problem everyone names first"},
+    {"name": "Needleman–Wunsch", "aliases": [], "judge": "npe", "evidence": "needleman_wunsch (TheAlgorithms Python)", "why": "named global sequence alignment algorithm"},
+    {"name": "Smith–Waterman", "aliases": [], "judge": "race", "evidence": "smith_waterman (TheAlgorithms Python, Rust)", "why": "named local sequence alignment algorithm"},
+    {"name": "Viterbi algorithm", "aliases": [], "judge": "npe", "evidence": "viterbi (TheAlgorithms Python)", "why": "named HMM decoding algorithm"},
+    {"name": "Floyd–Warshall", "aliases": [], "judge": "npe", "evidence": "floyd_warshall (TheAlgorithms Python, C++)", "why": "named all-pairs shortest path DP"},
+    {"name": "Bellman–Ford", "aliases": [], "judge": "leak", "evidence": "bellman_ford (TheAlgorithms C++ dynamic_programming, Python graphs)", "why": "named shortest path algorithm with a DP recurrence"},
+    {"name": "egg dropping problem", "aliases": ["egg dropping puzzle"], "judge": "npe", "evidence": "egg_dropping (TheAlgorithms Python, Rust); egg_dropping_puzzle (TheAlgorithms C++)", "why": "named DP puzzle many programmers know"},
+    {"name": "word break", "aliases": [], "judge": "leak", "evidence": "word_break (TheAlgorithms Python, C++, Rust)", "why": "named string segmentation DP problem"},
+    {"name": "longest palindromic subsequence", "aliases": [], "judge": "leak", "evidence": "longest_palindromic_subsequence (TheAlgorithms Python, C++)", "why": "named interval DP problem"},
+    {"name": "optimal binary search tree", "aliases": ["optimal BST"], "judge": "leak", "evidence": "optimal_binary_search_tree (TheAlgorithms Python); optimal_bst (TheAlgorithms Rust)", "why": "named CLRS DP problem"},
+    {"name": "matrix chain multiplication", "aliases": ["matrix chain order", "matrix chain multiply"], "judge": "race", "evidence": "matrix_chain_multiplication (TheAlgorithms Python, C++); matrix_chain_order (TheAlgorithms Python); matrix_chain_multiply (TheAlgorithms Rust)", "why": "named CLRS interval DP problem"},
+    {"name": "longest increasing subsequence", "aliases": ["LIS"], "judge": "heisenbug", "evidence": "longest_increasing_subsequence (TheAlgorithms Python, C++, Rust)", "why": "named LIS problem; specialists know the O(n log n) form"},
+    {"name": "longest common substring", "aliases": ["longest common string"], "judge": "race", "evidence": "longest_common_substring (TheAlgorithms Python, Rust); longest_common_string (TheAlgorithms C++)", "why": "named string DP problem, distinct from subsequence"},
+    {"name": "longest repeating subsequence", "aliases": [], "judge": "heisenbug", "evidence": "longest_repeating_subsequence (TheAlgorithms Python)", "why": "named LCS variant, deep internals"},
+    {"name": "shortest common supersequence", "aliases": [], "judge": "race", "evidence": "shortest_common_supersequence (TheAlgorithms C++)", "why": "named LCS-dual problem"},
+    {"name": "palindrome partitioning", "aliases": [], "judge": "race", "evidence": "palindrome_partitioning (TheAlgorithms Python, C++, Rust)", "why": "named minimum-cut DP problem"},
+    {"name": "integer partition", "aliases": [], "judge": "heisenbug", "evidence": "integer_partition (TheAlgorithms Python, Rust)", "why": "named counting-partitions DP problem"}
+  ],
+  "womm_candidates": [
+    {"name": "Smith–Waterman", "aliases": [], "judge": "race", "evidence": "smith_waterman (TheAlgorithms Python, Rust)", "why": "the bioinformatics pick people reach for to sound clever"},
+    {"name": "Viterbi algorithm", "aliases": [], "judge": "npe", "evidence": "viterbi (TheAlgorithms Python)", "why": "the speech and HMM pick that sounds obscure but is widely taught"},
+    {"name": "Needleman–Wunsch", "aliases": [], "judge": "npe", "evidence": "needleman_wunsch (TheAlgorithms Python)", "why": "the sequence-alignment pick that sounds like insider knowledge"}
+  ],
+  "bitflip_candidates": [
+    {"name": "longest repeating subsequence", "aliases": [], "judge": "heisenbug", "evidence": "longest_repeating_subsequence (TheAlgorithms Python)", "why": "a delightful LCS-of-itself deep cut"},
+    {"name": "shortest common supersequence", "aliases": [], "judge": "race", "evidence": "shortest_common_supersequence (TheAlgorithms C++)", "why": "a dual of LCS that few have named"},
+    {"name": "integer partition", "aliases": [], "judge": "heisenbug", "evidence": "integer_partition (TheAlgorithms Python, Rust)", "why": "a counting classic that sounds like number theory"}
+  ]
+}

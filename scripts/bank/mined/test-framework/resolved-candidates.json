@@ -1,0 +1,34 @@
+{
+  "test-framework": [
+    {
+      "name": "AC-MiniTest",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "minimal Haskell test library that runs and reports tests (batch-00 line 2)"
+    },
+    {
+      "name": "HTF",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "the Haskell Test Framework: discovery, runner and reporting (batch-00 line 11)"
+    },
+    {
+      "name": "tasty-bdd",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "behaviour-driven test framework for Haskell, built on tasty (batch-00 line 463)"
+    },
+    {
+      "name": "polysemy-test",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "test framework for Polysemy-based Haskell code (batch-00 line 450)"
+    },
+    {
+      "name": "skeletest",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Haskell test framework with its own runner (batch-00 line 290)"
+    }
+  ]
+}

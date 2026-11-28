@@ -1,0 +1,423 @@
+{
+ "id": "apple-macintosh-model",
+ "prompt": "Name an Apple Macintosh model",
+ "accepts": "a specific named Apple Macintosh computer model (a product name, not a chip or OS).",
+ "answers": [
+  {
+   "name": "Macintosh 128K",
+   "aliases": [
+    "mac128",
+    "Mac 128K",
+    "128K Mac"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Macintosh Plus",
+   "aliases": [
+    "Mac Plus"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "iMac",
+   "aliases": [
+    "Apple iMac"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "MacBook Air",
+   "aliases": [
+    "Apple MacBook Air",
+    "MBA"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "MacBook Pro",
+   "aliases": [
+    "Apple MacBook Pro",
+    "MBP"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Mac mini",
+   "aliases": [
+    "Apple Mac mini"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Mac Pro",
+   "aliases": [
+    "Apple Mac Pro"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Mac Studio",
+   "aliases": [
+    "Apple Mac Studio"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Macintosh SE/30",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Macintosh Color Classic",
+   "aliases": [
+    "Color Classic",
+    "Mac Color Classic"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Macintosh 512Ke",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Macintosh 512K",
+   "aliases": [
+    "Mac 512K",
+    "512K Mac"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Macintosh SE",
+   "aliases": [
+    "Mac SE"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Macintosh Classic",
+   "aliases": [
+    "Mac Classic"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Power Mac G4 Cube",
+   "aliases": [
+    "Power Macintosh G4 Cube",
+    "G4 Cube"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Macintosh Centris 660AV",
+   "aliases": [
+    "Centris 660AV"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Macintosh Quadra 950",
+   "aliases": [
+    "Quadra 950"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Power Mac G5",
+   "aliases": [
+    "Power Macintosh G5"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "iMac G4",
+   "aliases": [
+    "Apple iMac G4"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "iMac G5",
+   "aliases": [
+    "Apple iMac G5"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "iMac Pro",
+   "aliases": [
+    "Apple iMac Pro"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "iBook G3",
+   "aliases": [
+    "Apple iBook G3"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "iBook G4",
+   "aliases": [
+    "Apple iBook G4"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "PowerBook 100",
+   "aliases": [
+    "Apple PowerBook 100"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "eMac",
+   "aliases": [
+    "Apple eMac"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Macintosh Classic II",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Macintosh II",
+   "aliases": [
+    "macii",
+    "maciid"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Macintosh LC",
+   "aliases": [
+    "maclc"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "iMac G3",
+   "aliases": [
+    "Apple iMac G3"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Power Mac G3",
+   "aliases": [
+    "Power Macintosh G3"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Performa 6400",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Xserve",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "PowerBook G4 Titanium",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Quadra 660AV",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Power Macintosh 8600",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "PowerBook 5300",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Mac Pro (Late 2013)",
+   "aliases": [
+    "Mac Pro (2013)"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Macintosh IIci",
+   "aliases": [
+    "maciici"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Macintosh LC III",
+   "aliases": [
+    "maclc3"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Quadra 700",
+   "aliases": [
+    "Macintosh Quadra 700",
+    "macquadra700"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Quadra 800",
+   "aliases": [
+    "Macintosh Quadra 800",
+    "macquadra800"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Power Macintosh 6100",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Power Macintosh 7500",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PowerBook Duo 280c",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PowerBook 1400",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Macintosh IIsi",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Power Macintosh 7100",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Power Macintosh 8100",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Power Macintosh 9500",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Macintosh LC II",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Macintosh Color Classic II",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Macintosh IIfx",
+   "aliases": [
+    "maciifx"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Macintosh IIvx",
+   "aliases": [
+    "maciivx"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Quadra 605",
+   "aliases": [
+    "Macintosh Quadra 605",
+    "macquadra605"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Quadra 630",
+   "aliases": [
+    "Macintosh Quadra 630",
+    "macquadra630"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Macintosh Portable",
+   "aliases": [
+    "macprtb"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Macintosh TV",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Macintosh Server G4",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Workgroup Server 95",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PowerBook 170",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PowerBook 2400c",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PowerBook Duo 230",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Macintosh LC 475",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Performa 475",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Workgroup Server 80",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Macintosh XL",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

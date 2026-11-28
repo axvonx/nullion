@@ -1,0 +1,132 @@
+{
+ "id": "home-computer-1980s",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T17:40:53+00:00",
+   "seconds": 175,
+   "finished": "2026-11-28T17:43:48+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T17:43:48+00:00",
+   "seconds": 31,
+   "finished": "2026-11-28T17:44:19+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T17:44:19+00:00",
+   "seconds": 112,
+   "finished": "2026-11-28T17:46:11+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T17:46:11+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:46:11+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T17:46:11+00:00",
+   "seconds": 67,
+   "finished": "2026-11-28T17:47:18+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T17:47:18+00:00",
+   "seconds": 12,
+   "finished": "2026-11-28T17:47:30+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T17:47:30+00:00",
+   "seconds": 49,
+   "finished": "2026-11-28T17:48:19+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T17:49:48+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:49:48+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T17:49:48+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:49:48+00:00"
+  },
+  "links": {
+   "status": "failed",
+   "started": "2026-11-28T17:49:48+00:00",
+   "seconds": 8,
+   "error": "design/links/proposed/home-computer-1980s.json is missing or invalid after two tries (see logs/links.log)"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 54, pass B kept 28 of 627 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "28/28 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/home-computer-1980s-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/home-computer-1980s.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Elwro 800 Junior; Jupiter Ace, Enterprise 64): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/home-computer-1980s.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 627,
+  "summary": "home-computer-1980s: 617 mined lines from 11 sources -> 1 batches in scripts/bank/mined/home-computer-1980s"
+ },
+ "filter": [
+  "batch-00.a: 54 kept",
+  "batch-00.b: 28 kept"
+ ],
+ "compare": "home-computer-1980s: 24 agreed, 32 disputed (57%) across 1 batches",
+ "escalate": "32 disputes -> 31 kept (2 low-confidence -> Inbox), 1 dropped",
+ "pins": {
+  "bitflip": "Elwro 800 Junior",
+  "womm": [
+   "Jupiter Ace",
+   "Enterprise 64"
+  ]
+ },
+ "merge": "53 tiered answers, 2 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "home-computer-1980s: 43 aliases, 2 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 60,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/home-computer-1980s-probe.md"
+ },
+ "dupes": []
+}

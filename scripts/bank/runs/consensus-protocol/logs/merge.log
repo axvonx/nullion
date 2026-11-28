@@ -1,0 +1,22 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py consensus-protocol /Users/axvon/nullion/scripts/bank/mined/consensus-protocol/final.json /Users/axvon/nullion/scripts/bank/mined/consensus-protocol/agreed /Users/axvon/nullion/scripts/bank/mined/consensus-protocol/resolved  [0s, exit 0]
+consensus-protocol: 16 new candidates -> /Users/axvon/nullion/scripts/bank/mined/consensus-protocol/final.json; 0 aliases added to bank/data-graphics-algorithms/consensus-protocol.md
+
+--- haiku call, 9s, exit 0, prompt 4058 chars, stdout 86 chars
+[12:16:00] {"bitflip": "Bosco", "womm": ["Disk Paxos", "CASPaxos", "Flexible Paxos"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/consensus-protocol/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+consensus-protocol: filled 16 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  12:16:01
+   Duration  217ms (transform 67%, tests 17%, import 15%, worker 1%)
+
+

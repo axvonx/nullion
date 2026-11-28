@@ -1,0 +1,512 @@
+[
+ {
+  "name": "Paxos",
+  "aliases": [
+   "Paxos algorithm",
+   "Lamport Paxos"
+  ],
+  "sub_kind": "Crash-fault (Paxos family)",
+  "depth": "common"
+ },
+ {
+  "name": "Raft",
+  "aliases": [
+   "Raft consensus",
+   "Raft algorithm"
+  ],
+  "sub_kind": "Crash-fault (leader-based)",
+  "depth": "common"
+ },
+ {
+  "name": "PBFT",
+  "aliases": [
+   "Practical Byzantine Fault Tolerance",
+   "Practical BFT"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "common"
+ },
+ {
+  "name": "Nakamoto consensus",
+  "aliases": [
+   "Nakamoto",
+   "Nakamoto protocol"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "common"
+ },
+ {
+  "name": "Tendermint",
+  "aliases": [
+   "Tendermint BFT",
+   "Tendermint consensus"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "common"
+ },
+ {
+  "name": "Multi-Paxos",
+  "aliases": [
+   "Multi Paxos",
+   "MultiPaxos"
+  ],
+  "sub_kind": "Crash-fault (Paxos family)",
+  "depth": "common"
+ },
+ {
+  "name": "Zab",
+  "aliases": [
+   "ZAB",
+   "ZooKeeper Atomic Broadcast"
+  ],
+  "sub_kind": "Crash-fault (leader-based)",
+  "depth": "common"
+ },
+ {
+  "name": "Ouroboros",
+  "aliases": [
+   "Ouroboros protocol",
+   "Cardano Ouroboros"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "common"
+ },
+ {
+  "name": "Casper FFG",
+  "aliases": [
+   "Casper",
+   "Casper the Friendly Finality Gadget"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "common"
+ },
+ {
+  "name": "HotStuff",
+  "aliases": [
+   "Hot Stuff",
+   "HotStuff BFT"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "common"
+ },
+ {
+  "name": "Algorand",
+  "aliases": [
+   "Algorand consensus",
+   "Algorand BA"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "common"
+ },
+ {
+  "name": "Viewstamped Replication",
+  "aliases": [
+   "VR",
+   "Viewstamped replication"
+  ],
+  "sub_kind": "Crash-fault (Paxos family)",
+  "depth": "common"
+ },
+ {
+  "name": "Fast Paxos",
+  "aliases": [
+   "Fast Paxos algorithm"
+  ],
+  "sub_kind": "Crash-fault (Paxos family)",
+  "depth": "common"
+ },
+ {
+  "name": "Avalanche",
+  "aliases": [
+   "Avalanche consensus",
+   "Avalanche protocol"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "common"
+ },
+ {
+  "name": "Hashgraph",
+  "aliases": [
+   "Swirlds Hashgraph",
+   "Hashgraph consensus"
+  ],
+  "sub_kind": "Graph-based",
+  "depth": "common"
+ },
+ {
+  "name": "Synod",
+  "aliases": [
+   "Synod protocol",
+   "Single-decree Paxos"
+  ],
+  "sub_kind": "Crash-fault (Paxos family)",
+  "depth": "mid"
+ },
+ {
+  "name": "EPaxos",
+  "aliases": [
+   "Egalitarian Paxos",
+   "Egalitarian PAXOS"
+  ],
+  "sub_kind": "Leaderless and rotating-leader",
+  "depth": "mid"
+ },
+ {
+  "name": "Ben-Or",
+  "aliases": [
+   "Ben Or",
+   "Ben-Or consensus"
+  ],
+  "sub_kind": "Asynchronous and randomized",
+  "depth": "mid"
+ },
+ {
+  "name": "Chandra-Toueg",
+  "aliases": [
+   "Chandra Toueg",
+   "Chandra-Toueg consensus"
+  ],
+  "sub_kind": "Asynchronous and randomized",
+  "depth": "mid"
+ },
+ {
+  "name": "Oral Messages",
+  "aliases": [
+   "OM algorithm",
+   "Byzantine generals algorithm"
+  ],
+  "sub_kind": "Synchronous and round-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Sync HotStuff",
+  "aliases": [
+   "SyncHotStuff"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "mid"
+ },
+ {
+  "name": "DiemBFT",
+  "aliases": [
+   "LibraBFT",
+   "Diem BFT"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "mid"
+ },
+ {
+  "name": "Istanbul BFT",
+  "aliases": [
+   "IBFT",
+   "Istanbul Byzantine Fault Tolerance"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "mid"
+ },
+ {
+  "name": "Zyzzyva",
+  "aliases": [
+   "Zyzzyva protocol"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "mid"
+ },
+ {
+  "name": "Ouroboros Praos",
+  "aliases": [
+   "Praos"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "mid"
+ },
+ {
+  "name": "Snowball",
+  "aliases": [
+   "Snowball protocol"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "mid"
+ },
+ {
+  "name": "Flexible Paxos",
+  "aliases": [
+   "FPaxos"
+  ],
+  "sub_kind": "Crash-fault (Paxos family)",
+  "depth": "mid"
+ },
+ {
+  "name": "Cheap Paxos",
+  "aliases": [
+   "Cheap PAXOS"
+  ],
+  "sub_kind": "Crash-fault (Paxos family)",
+  "depth": "mid"
+ },
+ {
+  "name": "Stellar Consensus Protocol",
+  "aliases": [
+   "SCP",
+   "Stellar consensus"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "mid"
+ },
+ {
+  "name": "Mencius",
+  "aliases": [
+   "Mencius protocol"
+  ],
+  "sub_kind": "Leaderless and rotating-leader",
+  "depth": "mid"
+ },
+ {
+  "name": "Dolev-Strong",
+  "aliases": [
+   "Dolev Strong",
+   "Dolev-Strong broadcast"
+  ],
+  "sub_kind": "Synchronous and round-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Phase King",
+  "aliases": [
+   "Phase King algorithm",
+   "Berman-Garay-Perry Phase King"
+  ],
+  "sub_kind": "Synchronous and round-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Generalized Paxos",
+  "aliases": [
+   "Generalised Paxos"
+  ],
+  "sub_kind": "Crash-fault (Paxos family)",
+  "depth": "mid"
+ },
+ {
+  "name": "Bullshark",
+  "aliases": [
+   "Bullshark consensus"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "mid"
+ },
+ {
+  "name": "Streamlet",
+  "aliases": [
+   "Streamlet consensus"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "mid"
+ },
+ {
+  "name": "Vertical Paxos",
+  "aliases": [
+   "Vertical PAXOS"
+  ],
+  "sub_kind": "Crash-fault (Paxos family)",
+  "depth": "deep"
+ },
+ {
+  "name": "HoneyBadgerBFT",
+  "aliases": [
+   "HoneyBadger BFT",
+   "HoneyBadger"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "deep"
+ },
+ {
+  "name": "Snowflake",
+  "aliases": [
+   "Snowflake consensus"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "deep"
+ },
+ {
+  "name": "Snowman",
+  "aliases": [
+   "Snowman consensus"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "deep"
+ },
+ {
+  "name": "Phase Queen",
+  "aliases": [
+   "Phase Queen algorithm"
+  ],
+  "sub_kind": "Synchronous and round-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Ouroboros Crypsinous",
+  "aliases": [
+   "Crypsinous"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "deep"
+ },
+ {
+  "name": "Upright",
+  "aliases": [
+   "UpRight"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "deep"
+ },
+ {
+  "name": "XFT",
+  "aliases": [
+   "XFT consensus",
+   "Cross Fault Tolerance"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "deep"
+ },
+ {
+  "name": "Aardvark",
+  "aliases": [
+   "Aardvark BFT"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "deep"
+ },
+ {
+  "name": "Aleph BFT",
+  "aliases": [
+   "AlephBFT",
+   "Aleph"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "deep"
+ },
+ {
+  "name": "Tenderbake",
+  "aliases": [
+   "Tezos Tenderbake"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "deep"
+ },
+ {
+  "name": "Ouroboros Genesis",
+  "aliases": [
+   "Genesis"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "deep"
+ },
+ {
+  "name": "Tusk",
+  "aliases": [
+   "Tusk consensus"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "deep"
+ },
+ {
+  "name": "Jolteon",
+  "aliases": [
+   "Jolteon consensus"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "deep"
+ },
+ {
+  "name": "Simplex",
+  "aliases": [
+   "Simplex consensus"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "deep"
+ },
+ {
+  "name": "Mir-BFT",
+  "aliases": [
+   "Mir BFT",
+   "MirBFT"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "deep"
+ },
+ {
+  "name": "Kauri",
+  "aliases": [
+   "Kauri BFT"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "deep"
+ },
+ {
+  "name": "SBFT",
+  "aliases": [
+   "Scalable BFT"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "deep"
+ },
+ {
+  "name": "Cordial Miners",
+  "aliases": [
+   "Cordial Miners consensus"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "deep"
+ },
+ {
+  "name": "Gasper",
+  "aliases": [
+   "Ethereum Gasper"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "deep"
+ },
+ {
+  "name": "Ditto",
+  "aliases": [
+   "Ditto protocol"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "deep"
+ },
+ {
+  "name": "Dumbo",
+  "aliases": [
+   "Dumbo-BFT",
+   "DumboBFT"
+  ],
+  "sub_kind": "Asynchronous and randomized",
+  "depth": "deep"
+ },
+ {
+  "name": "Mysticeti",
+  "aliases": [
+   "Mysticeti consensus"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "deep"
+ },
+ {
+  "name": "Bitcoin-NG",
+  "aliases": [
+   "Bitcoin NG",
+   "Bitcoin Next Generation"
+  ],
+  "sub_kind": "Blockchain and finality",
+  "depth": "deep"
+ },
+ {
+  "name": "Tangaroa",
+  "aliases": [
+   "Tangaroa BFT"
+  ],
+  "sub_kind": "Byzantine fault tolerant",
+  "depth": "deep"
+ }
+]

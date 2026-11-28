@@ -1,0 +1,537 @@
+[
+ {
+  "name": "Commodore 64",
+  "aliases": [
+   "C64",
+   "C-64",
+   "Commodore C64"
+  ],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "common"
+ },
+ {
+  "name": "ZX Spectrum",
+  "aliases": [
+   "Spectrum",
+   "Sinclair ZX Spectrum",
+   "ZX Spectrum 48K"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "common"
+ },
+ {
+  "name": "Amiga 500",
+  "aliases": [
+   "A500",
+   "Commodore Amiga 500"
+  ],
+  "sub_kind": "16-bit home machines",
+  "depth": "common"
+ },
+ {
+  "name": "BBC Micro",
+  "aliases": [
+   "BBC Model B",
+   "BBC B",
+   "Beeb"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "common"
+ },
+ {
+  "name": "Apple II",
+  "aliases": [
+   "Apple ][",
+   "Apple 2",
+   "Apple ii"
+  ],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "common"
+ },
+ {
+  "name": "Atari ST",
+  "aliases": [
+   "ST",
+   "Atari 1040ST"
+  ],
+  "sub_kind": "16-bit home machines",
+  "depth": "common"
+ },
+ {
+  "name": "VIC-20",
+  "aliases": [
+   "VIC20",
+   "Vic 20",
+   "Commodore VIC-20"
+  ],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "common"
+ },
+ {
+  "name": "Atari 800",
+  "aliases": [
+   "Atari 800XL"
+  ],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "common"
+ },
+ {
+  "name": "Amstrad CPC",
+  "aliases": [
+   "CPC 464",
+   "Amstrad CPC464",
+   "CPC"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "common"
+ },
+ {
+  "name": "Apple Macintosh 128K",
+  "aliases": [
+   "Mac 128K",
+   "Macintosh 128K",
+   "original Mac"
+  ],
+  "sub_kind": "Home-oriented business machines",
+  "depth": "common"
+ },
+ {
+  "name": "IBM PCjr",
+  "aliases": [
+   "PCjr",
+   "PC Jr",
+   "Peanut"
+  ],
+  "sub_kind": "Home-oriented business machines",
+  "depth": "common"
+ },
+ {
+  "name": "MSX",
+  "aliases": [
+   "MSX standard",
+   "MSX2"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "common"
+ },
+ {
+  "name": "Atari 400",
+  "aliases": [],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "common"
+ },
+ {
+  "name": "TRS-80 Color Computer",
+  "aliases": [
+   "CoCo",
+   "Tandy CoCo",
+   "Color Computer"
+  ],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "common"
+ },
+ {
+  "name": "ZX81",
+  "aliases": [
+   "Sinclair ZX81",
+   "ZX-81"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "common"
+ },
+ {
+  "name": "Commodore PET",
+  "aliases": [
+   "PET",
+   "PET 2001",
+   "Commodore PET 2001"
+  ],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "mid"
+ },
+ {
+  "name": "TI-99/4A",
+  "aliases": [
+   "TI 99/4A",
+   "TI99/4A",
+   "TI-99"
+  ],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "mid"
+ },
+ {
+  "name": "Timex Sinclair 1000",
+  "aliases": [
+   "TS1000",
+   "Sinclair TS1000"
+  ],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "mid"
+ },
+ {
+  "name": "Acorn Electron",
+  "aliases": [
+   "Electron"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "mid"
+ },
+ {
+  "name": "Oric-1",
+  "aliases": [
+   "Oric 1",
+   "Oric"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "mid"
+ },
+ {
+  "name": "Dragon 32",
+  "aliases": [
+   "Dragon",
+   "Dragon 32K"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "mid"
+ },
+ {
+  "name": "Commodore 16",
+  "aliases": [
+   "C16"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "mid"
+ },
+ {
+  "name": "Sharp X1",
+  "aliases": [
+   "X1"
+  ],
+  "sub_kind": "8-bit home micros (Japan and Eastern bloc)",
+  "depth": "mid"
+ },
+ {
+  "name": "NEC PC-8801",
+  "aliases": [
+   "PC-8801",
+   "PC8801",
+   "PC88"
+  ],
+  "sub_kind": "8-bit home micros (Japan and Eastern bloc)",
+  "depth": "mid"
+ },
+ {
+  "name": "Fujitsu FM-7",
+  "aliases": [
+   "FM7",
+   "FM-7"
+  ],
+  "sub_kind": "8-bit home micros (Japan and Eastern bloc)",
+  "depth": "mid"
+ },
+ {
+  "name": "Sega SC-3000",
+  "aliases": [
+   "SC-3000",
+   "SC3000"
+  ],
+  "sub_kind": "Games and home systems marketed as computers",
+  "depth": "mid"
+ },
+ {
+  "name": "Mattel Aquarius",
+  "aliases": [
+   "Aquarius"
+  ],
+  "sub_kind": "Games and home systems marketed as computers",
+  "depth": "mid"
+ },
+ {
+  "name": "Amiga 1000",
+  "aliases": [
+   "A1000"
+  ],
+  "sub_kind": "16-bit home machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Atari 520ST",
+  "aliases": [
+   "520ST",
+   "520 ST",
+   "ST 520"
+  ],
+  "sub_kind": "16-bit home machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Sinclair QL",
+  "aliases": [
+   "QL"
+  ],
+  "sub_kind": "16-bit home machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple IIgs",
+  "aliases": [
+   "IIgs",
+   "Apple 2GS",
+   "Apple 2gs"
+  ],
+  "sub_kind": "16-bit home machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Acorn Archimedes",
+  "aliases": [
+   "Archimedes",
+   "Arc"
+  ],
+  "sub_kind": "16-bit home machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Tandy 1000",
+  "aliases": [
+   "Tandy 1000 RX"
+  ],
+  "sub_kind": "Home-oriented business machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Osborne 1",
+  "aliases": [
+   "Osborne",
+   "Osborne I"
+  ],
+  "sub_kind": "Home-oriented business machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Kaypro II",
+  "aliases": [
+   "Kaypro",
+   "Kaypro 2"
+  ],
+  "sub_kind": "Home-oriented business machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Sinclair ZX80",
+  "aliases": [
+   "ZX80"
+  ],
+  "sub_kind": "Early personal and hobby computers sold to households",
+  "depth": "deep"
+ },
+ {
+  "name": "Altair 8800",
+  "aliases": [
+   "Altair",
+   "MITS Altair 8800"
+  ],
+  "sub_kind": "Early personal and hobby computers sold to households",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple I",
+  "aliases": [
+   "Apple-1",
+   "Apple 1"
+  ],
+  "sub_kind": "Early personal and hobby computers sold to households",
+  "depth": "deep"
+ },
+ {
+  "name": "Commodore KIM-1",
+  "aliases": [
+   "KIM-1",
+   "KIM 1"
+  ],
+  "sub_kind": "Early personal and hobby computers sold to households",
+  "depth": "deep"
+ },
+ {
+  "name": "TRS-80 Model I",
+  "aliases": [
+   "TRS-80 Model 1",
+   "Model I",
+   "Model 1"
+  ],
+  "sub_kind": "Early personal and hobby computers sold to households",
+  "depth": "deep"
+ },
+ {
+  "name": "Sord M5",
+  "aliases": [
+   "M5"
+  ],
+  "sub_kind": "8-bit home micros (Japan and Eastern bloc)",
+  "depth": "deep"
+ },
+ {
+  "name": "Agat",
+  "aliases": [
+   "Агат"
+  ],
+  "sub_kind": "8-bit home micros (Japan and Eastern bloc)",
+  "depth": "deep"
+ },
+ {
+  "name": "Pravetz 8",
+  "aliases": [
+   "Pravetz-8",
+   "Правец 8"
+  ],
+  "sub_kind": "8-bit home micros (Japan and Eastern bloc)",
+  "depth": "deep"
+ },
+ {
+  "name": "Sharp MZ-700",
+  "aliases": [
+   "MZ-700",
+   "MZ700"
+  ],
+  "sub_kind": "8-bit home micros (Japan and Eastern bloc)",
+  "depth": "deep"
+ },
+ {
+  "name": "NEC PC-6001",
+  "aliases": [
+   "PC-6001",
+   "PC6001"
+  ],
+  "sub_kind": "8-bit home micros (Japan and Eastern bloc)",
+  "depth": "deep"
+ },
+ {
+  "name": "Coleco Adam",
+  "aliases": [
+   "ColecoAdam",
+   "Adam"
+  ],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "deep"
+ },
+ {
+  "name": "Spectravideo SV-318",
+  "aliases": [
+   "SV-318",
+   "SV318"
+  ],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "deep"
+ },
+ {
+  "name": "Timex Sinclair 2068",
+  "aliases": [
+   "TS2068",
+   "TS-2068"
+  ],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "deep"
+ },
+ {
+  "name": "Tandy MC-10",
+  "aliases": [
+   "MC-10",
+   "MC10"
+  ],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "deep"
+ },
+ {
+  "name": "Commodore 128",
+  "aliases": [
+   "C128",
+   "C-128"
+  ],
+  "sub_kind": "8-bit home micros (US)",
+  "depth": "deep"
+ },
+ {
+  "name": "Enterprise 64",
+  "aliases": [
+   "Enterprise"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "deep"
+ },
+ {
+  "name": "Jupiter Ace",
+  "aliases": [
+   "Ace"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "deep"
+ },
+ {
+  "name": "Camputers Lynx",
+  "aliases": [
+   "Lynx"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "deep"
+ },
+ {
+  "name": "Memotech MTX",
+  "aliases": [
+   "MTX"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "deep"
+ },
+ {
+  "name": "Tatung Einstein",
+  "aliases": [
+   "Einstein"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "deep"
+ },
+ {
+  "name": "BBC Master",
+  "aliases": [
+   "Master 128",
+   "BBC Master 128"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "deep"
+ },
+ {
+  "name": "Sony HB-F1",
+  "aliases": [
+   "HB-F1",
+   "HBF1"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "deep"
+ },
+ {
+  "name": "Philips VG-8020",
+  "aliases": [
+   "VG8020",
+   "VG-8020"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "deep"
+ },
+ {
+  "name": "Yamaha CX5M",
+  "aliases": [
+   "CX5M"
+  ],
+  "sub_kind": "8-bit home micros (Europe)",
+  "depth": "deep"
+ },
+ {
+  "name": "Sharp X68000",
+  "aliases": [
+   "X68000",
+   "X68K"
+  ],
+  "sub_kind": "16-bit home machines",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,26 @@
+{
+  "ide": [
+    {
+      "name": "Pyzo",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "pyzo (Repology pureos_landing, category science)",
+      "why": "Python IDE aimed at scientific computing; a named product, niche outside its community"
+    },
+    {
+      "name": "Xwpe",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "xwpe (Repology ubuntu_14_04, category universe/editors)",
+      "why": "X11 Turbo-style text IDE for C; a named historical-style IDE, deep cut"
+    }
+  ],
+  "womm_candidates": [
+    "Xwpe",
+    "Pyzo"
+  ],
+  "bitflip_candidates": [
+    "Xwpe",
+    "Pyzo"
+  ]
+}

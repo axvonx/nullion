@@ -1,0 +1,76 @@
+{
+  "ide": [
+    {
+      "name": "juCi++",
+      "aliases": ["jucipp"],
+      "judge": "heisenbug",
+      "why": "small C++ IDE with its own name; the FreeBSD port jucipp (editors) is the same product, so it is an alias"
+    },
+    {
+      "name": "CPEditor",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "IDE for competitive programming (editors/cpeditor); an editor-based IDE in scope"
+    },
+    {
+      "name": "DrJava",
+      "aliases": [],
+      "judge": "race",
+      "why": "named lightweight Java development environment (editors/drjava); a language-specific IDE in scope"
+    },
+    {
+      "name": "IntelliJ IDEA",
+      "aliases": [],
+      "judge": "off-by-one",
+      "why": "general-purpose IDE named in the scope's own examples; no source line, so memory (no source)"
+    },
+    {
+      "name": "Visual Studio",
+      "aliases": [],
+      "judge": "npe",
+      "why": "Microsoft general-purpose IDE, a named suite in the scope's own examples; separate from Visual Studio Code"
+    },
+    {
+      "name": "KDevelop",
+      "aliases": [],
+      "judge": "npe",
+      "why": "KDE IDE, an editor-based IDE in the scope's own examples; no source line, so memory (no source)"
+    },
+    {
+      "name": "Anjuta",
+      "aliases": [],
+      "judge": "race",
+      "why": "GNOME C and C++ IDE, in the scope's own examples; no source line, so memory (no source). Appears in batch-01 and batch-02, resolved once"
+    },
+    {
+      "name": "Think C",
+      "aliases": [],
+      "judge": "race",
+      "why": "historical classic Mac C IDE, in the scope's own examples; memory (no source)"
+    },
+    {
+      "name": "Lazarus",
+      "aliases": [],
+      "judge": "leak",
+      "why": "Delphi-style Free Pascal IDE (editors/lazarus); language-specific IDE in the scope's own examples"
+    },
+    {
+      "name": "Symbolics Genera",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Lisp Machine environment that experts call an IDE; in the scope's own examples; memory (no source)"
+    },
+    {
+      "name": "Pharo",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Smalltalk environment that experts call an IDE; in the scope's own examples; memory (no source)"
+    },
+    {
+      "name": "Squeak",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Smalltalk environment, IDE-like; in the scope's own examples; memory (no source)"
+    }
+  ]
+}

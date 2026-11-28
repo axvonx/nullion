@@ -1,0 +1,23 @@
+--- gemini via claude:claude-haiku-5-5 call, 28s, exit 0, prompt 10647 chars, stdout 16 chars
+[11:33:29] done
+
+
+!!! attempt 1 rejected: ValueError: listing {'repo': 'ava-labs/avalanchego', 'path': 'snow/consensus', 'type': 'dir'} has only 5 entries: not a useful source
+--- gemini via claude:claude-haiku-5-5 call, 20s, exit 0, prompt 10871 chars, stdout 16 chars
+[11:33:51] done
+
+
+--- gemini via claude:claude-haiku-5-5 call, 56s, exit 0, prompt 13021 chars, stdout 16 chars
+[12:12:57] done
+
+
+!!! attempt 1 rejected: ValueError: covers names no source for these scope sub-kinds: ['Crash-fault (leader-based)', 'Leaderless and rotating-leader', 'Blockchain and finality', 'Asynchronous and randomized', 'Synchronous and round-based', 'Graph-based']. Add a source that lists them (a listing, a Wikipedia category, head nouns over a tree) and map it in covers
+--- gemini via claude:claude-haiku-5-5 call, 34s, exit 0, prompt 13451 chars, stdout 16 chars
+[12:13:31] done
+
+
+!!! attempt 2 rejected: ValueError: listing {'repo': 'hyperledger/fabric', 'path': 'orderer/consensus', 'type': 'dir'} has only 3 entries: not a useful source
+--- gemini via claude:claude-haiku-5-5 call, 31s, exit 0, prompt 13246 chars, stdout 16 chars
+[12:14:35] done
+
+

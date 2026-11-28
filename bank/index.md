@@ -18,12 +18,12 @@
 | computational-model | Name a computational model | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | concurrency-control-protocol | Name a concurrency control protocol | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | conflict-free-replicated-data-type | Name a conflict-free replicated data type | data-graphics-algorithms | draft | 0 | 0 | 7 |
-| consensus-protocol | Name a consensus protocol | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| consensus-protocol | Name a consensus protocol | data-graphics-algorithms | draft | 68 | 64 | 0 |
 | cryptographic-hardness-assumption | Name a cryptographic hardness assumption | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | data-structure | Name a data structure | data-graphics-algorithms | approved | 181 | 2 | 0 |
 | database | Name a database | data-graphics-algorithms | approved | 84 | 79 | 0 |
 | distributed-hash-table | Name a distributed hash table | data-graphics-algorithms | draft | 0 | 0 | 7 |
-| dynamic-programming-problem | Name a dynamic programming problem | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| dynamic-programming-problem | Name a dynamic programming problem | data-graphics-algorithms | draft | 60 | 56 | 2 |
 | fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | game-ai-technique | Name a game AI technique | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | game-engine | Name a game engine | data-graphics-algorithms | approved | 64 | 60 | 0 |
@@ -60,7 +60,7 @@
 | time-series-database | Name a time-series database | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | video-codec | Name a video codec | data-graphics-algorithms | draft | 110 | 106 | 0 |
 | acpi-table | Name an ACPI table | hardware-security-history | draft | 0 | 0 | 7 |
-| apple-macintosh-model | Name an Apple Macintosh model | hardware-security-history | draft | 0 | 0 | 7 |
+| apple-macintosh-model | Name an Apple Macintosh model | hardware-security-history | draft | 66 | 62 | 1 |
 | arm-core | Name an ARM core | hardware-security-history | draft | 0 | 0 | 7 |
 | block-cipher | Name a block cipher | hardware-security-history | approved | 56 | 54 | 0 |
 | bluetooth-profile | Name a Bluetooth profile | hardware-security-history | draft | 0 | 0 | 7 |
@@ -82,8 +82,8 @@
 | gpu-microarchitecture | Name a GPU microarchitecture | hardware-security-history | draft | 0 | 0 | 7 |
 | hardware-description-language | Name a hardware description language | hardware-security-history | draft | 0 | 0 | 7 |
 | historical-cipher | Name a historical cipher | hardware-security-history | approved | 37 | 33 | 0 |
-| home-computer-1980s | Name a home computer from the 1980s | hardware-security-history | draft | 0 | 0 | 7 |
-| hypervisor | Name a hypervisor | hardware-security-history | draft | 0 | 0 | 7 |
+| home-computer-1980s | Name a home computer from the 1980s | hardware-security-history | draft | 69 | 66 | 0 |
+| hypervisor | Name a hypervisor | hardware-security-history | draft | 61 | 58 | 0 |
 | instruction-set-architecture | Name an instruction set architecture | hardware-security-history | approved | 61 | 59 | 0 |
 | intel-microarchitecture | Name an Intel microarchitecture | hardware-security-history | draft | 0 | 0 | 7 |
 | interconnect-topology | Name an interconnect topology | hardware-security-history | draft | 0 | 0 | 7 |
@@ -102,7 +102,7 @@
 | tpm2-command | Name a TPM 2.0 command | hardware-security-history | draft | 0 | 0 | 7 |
 | turing-award-winner | Name a Turing Award winner | hardware-security-history | draft | 0 | 0 | 7 |
 | uefi-protocol | Name a UEFI protocol | hardware-security-history | draft | 0 | 0 | 7 |
-| video-game-console-1990s | Name a video game console from the 1990s | hardware-security-history | draft | 0 | 0 | 7 |
+| video-game-console-1990s | Name a video game console from the 1990s | hardware-security-history | draft | 28 | 24 | 3 |
 | web-attack | Name a web attack | hardware-security-history | draft | 0 | 0 | 7 |
 | win32-api-function | Name a Windows API function | hardware-security-history | draft | 0 | 0 | 7 |
 | x86-cpu-feature-flag | Name an x86 CPU feature flag | hardware-security-history | draft | 0 | 0 | 7 |
@@ -128,7 +128,7 @@
 | garbage-collection-algorithm | Name a garbage collection algorithm | languages-tools | approved | 48 | 46 | 0 |
 | git-hosting-service | Name a git hosting service | languages-tools | draft | 0 | 0 | 7 |
 | git-subcommand | Name a git subcommand | languages-tools | approved | 161 | 159 | 0 |
-| ide | Name an IDE | languages-tools | draft | 0 | 0 | 7 |
+| ide | Name an IDE | languages-tools | draft | 70 | 66 | 0 |
 | javascript-engine | Name a JavaScript engine | languages-tools | draft | 0 | 0 | 7 |
 | language-feature | Name a programming language feature | languages-tools | draft | 54 | 51 | 4 |
 | logging-library | Name a logging library | languages-tools | draft | 0 | 0 | 7 |
@@ -149,7 +149,7 @@
 | static-site-generator | Name a static site generator | languages-tools | draft | 368 | 366 | 3 |
 | template-engine | Name a template engine | languages-tools | draft | 0 | 0 | 7 |
 | terminal-emulator | Name a terminal emulator | languages-tools | draft | 77 | 73 | 0 |
-| test-framework | Name a test framework | languages-tools | draft | 0 | 0 | 7 |
+| test-framework | Name a test framework | languages-tools | draft | 79 | 75 | 0 |
 | testing-technique | Name a software testing technique | languages-tools | draft | 0 | 0 | 7 |
 | text-editor | Name a text editor | languages-tools | approved | 150 | 147 | 0 |
 | version-control-system | Name a version control system | languages-tools | draft | 0 | 0 | 7 |
@@ -171,7 +171,7 @@
 | linux-boot-parameter | Name a Linux kernel boot parameter | os-systems | draft | 0 | 0 | 7 |
 | linux-capability | Name a Linux capability | os-systems | draft | 0 | 0 | 7 |
 | linux-device-node | Name a Linux device node | os-systems | approved | 114 | 109 | 0 |
-| linux-errno | Name a Linux errno value | os-systems | draft | 0 | 0 | 7 |
+| linux-errno | Name a Linux errno value | os-systems | draft | 152 | 148 | 0 |
 | linux-ioctl-request | Name a Linux ioctl request | os-systems | draft | 0 | 0 | 7 |
 | linux-kernel-config-option | Name a Linux kernel config option | os-systems | draft | 0 | 0 | 7 |
 | linux-kernel-thread | Name a Linux kernel thread | os-systems | draft | 0 | 0 | 7 |
@@ -196,7 +196,7 @@
 | tls-extension | Name a TLS extension | os-systems | draft | 0 | 0 | 7 |
 | unix-command | Name a Unix command | os-systems | approved | 419 | 417 | 0 |
 | unix-daemon | Name a Unix daemon | os-systems | approved | 1208 | 1204 | 0 |
-| unix-shell | Name a Unix shell | os-systems | draft | 0 | 0 | 7 |
-| unix-signal | Name a Unix signal | os-systems | draft | 0 | 0 | 7 |
+| unix-shell | Name a Unix shell | os-systems | draft | 46 | 42 | 7 |
+| unix-signal | Name a Unix signal | os-systems | draft | 56 | 52 | 2 |
 | window-manager | Name a window manager | os-systems | draft | 0 | 0 | 7 |
 | windows-kernel-object-type | Name a Windows kernel object type | os-systems | draft | 0 | 0 | 7 |

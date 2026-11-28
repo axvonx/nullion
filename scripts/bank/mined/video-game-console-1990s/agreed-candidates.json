@@ -1,0 +1,72 @@
+{
+ "video-game-console-1990s": [
+  {
+   "name": "Nintendo 64",
+   "aliases": [
+    "N64"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Super Nintendo Entertainment System",
+   "aliases": [
+    "SNES",
+    "Super NES",
+    "Super Famicom",
+    "Super Nintendo"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PlayStation",
+   "aliases": [
+    "PS1"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sega Saturn",
+   "aliases": [
+    "Saturn"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Virtual Boy",
+   "aliases": [
+    "vboy"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Amiga CD32",
+   "aliases": [
+    "CD32",
+    "Commodore CD32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Atari Jaguar",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "3DO",
+   "aliases": [
+    "3DO Interactive Multiplayer"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pioneer LaserActive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PlayStation",
+   "aliases": [],
+   "judge": "off-by-one"
+  }
+ ]
+}

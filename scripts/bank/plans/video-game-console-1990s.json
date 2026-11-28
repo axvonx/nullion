@@ -1,0 +1,46 @@
+{
+ "listings": [
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/nintendo",
+   "type": "file"
+  },
+  {
+   "repo": "libretro/libretro-database",
+   "path": "dat",
+   "type": "file"
+  }
+ ],
+ "wiki": [
+  "Category:PlayStation (console)"
+ ],
+ "covers": {
+  "Nintendo home and handheld": [
+   "mamedev/mame:src/mame/nintendo",
+   "libretro/libretro-database:dat"
+  ],
+  "Sony and Sega home consoles": [
+   "Category:PlayStation (console)",
+   "libretro/libretro-database:dat"
+  ],
+  "Sega and other handhelds": [
+   "libretro/libretro-database:dat"
+  ],
+  "CD and multimedia consoles": [
+   "libretro/libretro-database:dat"
+  ],
+  "Arcade-based home systems": [
+   "libretro/libretro-database:dat"
+  ],
+  "Japanese-market and PC-hybrid consoles": [
+   "libretro/libretro-database:dat"
+  ],
+  "Commercial failures and niche machines": [
+   "libretro/libretro-database:dat"
+  ]
+ },
+ "context": [
+  "game console",
+  "console"
+ ]
+}

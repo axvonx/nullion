@@ -1,0 +1,36 @@
+{
+ "id": "monitoring-system",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T17:50:26+00:00",
+   "seconds": 455,
+   "finished": "2026-11-28T17:58:01+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T17:58:01+00:00",
+   "seconds": 249,
+   "finished": "2026-11-28T18:02:10+00:00"
+  },
+  "filter": {
+   "status": "interrupted",
+   "started": "2026-11-28T18:02:10+00:00",
+   "seconds": 14,
+   "error": "143"
+  }
+ },
+ "gates": {},
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/monitoring-system.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 1177,
+  "summary": "monitoring-system: 1173 mined lines from 5 sources -> 1 batches in scripts/bank/mined/monitoring-system"
+ }
+}

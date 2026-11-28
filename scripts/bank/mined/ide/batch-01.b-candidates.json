@@ -1,0 +1,126 @@
+{
+ "ide": [
+  {
+   "name": "Visual Studio Code",
+   "aliases": [
+    "VS Code",
+    "vscode"
+   ],
+   "judge": "off-by-one",
+   "evidence": "vscode (NixOS editors; Repology editors/vscode)",
+   "why": "Editor-based IDE, nearly universal"
+  },
+  {
+   "name": "Eclipse",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "eclipse (NixOS editors/eclipse)",
+   "why": "Widely known general-purpose IDE"
+  },
+  {
+   "name": "IntelliJ IDEA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Widely known language IDE"
+  },
+  {
+   "name": "Visual Studio",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Microsoft general-purpose IDE"
+  },
+  {
+   "name": "Android Studio",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "android-studio (NixOS editors/android-studio)",
+   "why": "Platform IDE, many developers know it"
+  },
+  {
+   "name": "Code::Blocks",
+   "aliases": [
+    "codeblocks"
+   ],
+   "judge": "npe",
+   "evidence": "codeblocks, codeblocks-devel (MacPorts devel)",
+   "why": "Open-source C/C++ IDE, known by many"
+  },
+  {
+   "name": "KDevelop",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "KDE IDE; known to Linux developers"
+  },
+  {
+   "name": "Arduino IDE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Arduino (MacPorts devel dir)",
+   "why": "Platform IDE; bare 'Arduino' ambiguous"
+  },
+  {
+   "name": "Lazarus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lazarus (MacPorts devel; Repology editors/lazarus)",
+   "why": "Free Delphi-style IDE, Free Pascal"
+  },
+  {
+   "name": "Geany",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "geany (MacPorts devel)",
+   "why": "Lightweight editor-based IDE"
+  },
+  {
+   "name": "Anjuta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "GNOME C/C++ IDE, niche"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Geany",
+   "aliases": [],
+   "evidence": "geany (MacPorts devel)",
+   "why": "Feels clever, widely used"
+  },
+  {
+   "name": "Lazarus",
+   "aliases": [],
+   "evidence": "lazarus (MacPorts devel)",
+   "why": "Pascal IDE pick looks obscure"
+  },
+  {
+   "name": "Anjuta",
+   "aliases": [],
+   "evidence": "memory (no source)",
+   "why": "Obscure-sounding GNOME IDE"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Anjuta",
+   "aliases": [],
+   "evidence": "memory (no source)",
+   "why": "Deep GNOME IDE cut"
+  },
+  {
+   "name": "Geany",
+   "aliases": [],
+   "evidence": "geany (MacPorts devel)",
+   "why": "Delightful small-editor IDE cut"
+  },
+  {
+   "name": "Lazarus",
+   "aliases": [],
+   "evidence": "lazarus (MacPorts devel)",
+   "why": "Delightful Free Pascal IDE cut"
+  }
+ ]
+}

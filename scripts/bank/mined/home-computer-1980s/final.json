@@ -1,0 +1,352 @@
+{
+ "home-computer-1980s": [
+  {
+   "name": "Commodore 64",
+   "aliases": [
+    "c64"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ZX Spectrum",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple II",
+   "aliases": [
+    "apple2"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Commodore PET",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "VIC-20",
+   "aliases": [
+    "vic10"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Commodore Plus/4",
+   "aliases": [
+    "plus4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Atari ST",
+   "aliases": [
+    "Atari 520ST"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Acorn Electron",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BBC Micro",
+   "aliases": [
+    "bbc",
+    "bbcb",
+    "BBC Model B"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Acorn Archimedes",
+   "aliases": [
+    "aa310",
+    "A310"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Acorn Atom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sinclair QL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Timex Sinclair 1000",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Elwro 800 Junior",
+   "aliases": [
+    "elwro800"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "NEC PC-6001",
+   "aliases": [
+    "pc6001"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NEC PC-8801",
+   "aliases": [
+    "pc8801"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sharp MZ-700",
+   "aliases": [
+    "mz700"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp MZ-2500",
+   "aliases": [
+    "mz2500"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp X1",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sharp X68000",
+   "aliases": [
+    "x68k",
+    "X68000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple IIgs",
+   "aliases": [
+    "apple2gs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Macintosh 128K",
+   "aliases": [
+    "mac128",
+    "Mac 128K"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pravetz 8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple I",
+   "aliases": [
+    "apple1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Commodore 128",
+   "aliases": [
+    "C128"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Atari 400",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Atari 800",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Amiga 500",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cambridge Z88",
+   "aliases": [
+    "z88"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NEC PC-88VA",
+   "aliases": [
+    "pc88va"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp MZ-2000",
+   "aliases": [
+    "mz2000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dragon 32",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Oric-1",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Enterprise 64",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "Jupiter Ace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "Sinclair ZX81",
+   "aliases": [
+    "ZX81"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sinclair ZX80",
+   "aliases": [
+    "ZX80"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amstrad CPC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sord M5",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mattel Aquarius",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kaypro II",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tandy 1000",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TRS-80 Color Computer",
+   "aliases": [
+    "CoCo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TRS-80 Model I",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM PCjr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Osborne 1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sega SC-3000",
+   "aliases": [
+    "SC3000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Commodore 16",
+   "aliases": [
+    "C16"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI-99/4A",
+   "aliases": [
+    "Texas Instruments TI-99/4A"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MSX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Amiga 1000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fujitsu FM-7",
+   "aliases": [
+    "FM7"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TK-2000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KIM-1",
+   "aliases": [
+    "Commodore KIM-1"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Altair 8800",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "home-computer-1980s": [
+   "computer",
+   "microcomputer",
+   "home computer"
+  ]
+ }
+}

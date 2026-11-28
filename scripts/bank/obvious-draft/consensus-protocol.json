@@ -1,0 +1,230 @@
+[
+ {
+  "name": "Paxos",
+  "aliases": [
+   "Paxos algorithm",
+   "The Part-Time Parliament"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Raft",
+  "aliases": [
+   "Raft consensus",
+   "Raft algorithm"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Multi-Paxos",
+  "aliases": [
+   "Multi Paxos",
+   "MultiPaxos"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PBFT",
+  "aliases": [
+   "Practical Byzantine Fault Tolerance",
+   "Practical BFT"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Nakamoto consensus",
+  "aliases": [
+   "Nakamoto consensus protocol",
+   "Bitcoin consensus protocol"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Tendermint",
+  "aliases": [
+   "Tendermint consensus",
+   "Tendermint BFT"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Zab",
+  "aliases": [
+   "ZAB",
+   "ZooKeeper Atomic Broadcast"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Viewstamped Replication",
+  "aliases": [
+   "Viewstamped replication protocol"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HotStuff",
+  "aliases": [
+   "Hot Stuff",
+   "HotStuff BFT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sync HotStuff",
+  "aliases": [
+   "SyncHotStuff"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ouroboros",
+  "aliases": [
+   "Ouroboros Praos",
+   "Ouroboros protocol"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Casper FFG",
+  "aliases": [
+   "Casper",
+   "Casper the Friendly Finality Gadget"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Algorand",
+  "aliases": [
+   "Algorand consensus",
+   "Algorand protocol"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Avalanche",
+  "aliases": [
+   "Avalanche consensus",
+   "Avalanche protocol"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Hashgraph",
+  "aliases": [
+   "Hashgraph consensus",
+   "Swirlds Hashgraph"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EPaxos",
+  "aliases": [
+   "Egalitarian Paxos",
+   "Egalitarian PAXOS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Fast Paxos",
+  "aliases": [
+   "FastPaxos"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Synod",
+  "aliases": [
+   "Synod protocol",
+   "Lamport Synod"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Oral Messages",
+  "aliases": [
+   "Oral Messages algorithm",
+   "Lamport Oral Messages"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mencius",
+  "aliases": [
+   "Mencius protocol"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DiemBFT",
+  "aliases": [
+   "LibraBFT",
+   "Diem BFT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HoneyBadgerBFT",
+  "aliases": [
+   "HoneyBadger BFT",
+   "Honey Badger BFT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ripple Protocol Consensus Algorithm",
+  "aliases": [
+   "RPCA",
+   "Ripple consensus"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Stellar Consensus Protocol",
+  "aliases": [
+   "SCP",
+   "Federated Byzantine Agreement"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "dBFT",
+  "aliases": [
+   "Delegated Byzantine fault tolerance",
+   "Delegated BFT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Istanbul BFT",
+  "aliases": [
+   "IBFT",
+   "Istanbul Byzantine Fault Tolerance"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Chandra-Toueg",
+  "aliases": [
+   "Chandra Toueg",
+   "Chandra-Toueg consensus"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ben-Or",
+  "aliases": [
+   "Ben Or",
+   "Ben-Or consensus"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dolev-Strong",
+  "aliases": [
+   "Dolev Strong",
+   "Dolev-Strong protocol"
+  ],
+  "tier": "npe"
+ }
+]

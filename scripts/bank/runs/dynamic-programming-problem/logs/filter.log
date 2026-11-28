@@ -1,0 +1,8 @@
+--- gemini via claude:claude-haiku-5-5 call, 58s, exit 0, prompt 7339 chars, stdout 14 chars
+[11:48:34] 24
+
+
+--- haiku call, 72s, exit 0, prompt 17395 chars, stdout 5537 chars
+blem, deep"}, {"name": "wildcard matching", "aliases": [], "judge": "race", "evidence": "wildcard_matching (Python)", "why": "named string DP problem"}, {"name": "regex matching", "aliases": ["regex match"], "judge": "race", "evidence": "regex_match (Python)", "why": "named string DP problem"}, {"name": "integer partition", "aliases": [], "judge": "heisenbug", "evidence": "integer_partition (Python, Rust)", "why": "counting problem, deep internals"}], "womm_candidates": [{"name": "Viterbi algorithm", "aliases": [], "judge": "npe", "evidence": "viterbi (Python)", "why": "feels obscure, widely used in NLP"}, {"name": "Needleman–Wunsch", "aliases": [], "judge": "npe", "evidence": "needleman_wunsch (Python)", "why": "bioinformatics name players reach for"}, {"name": "egg dropping problem", "aliases": ["egg dropping puzzle"], "judge": "npe", "evidence": "egg_dropping (Python, Rust); egg_dropping_puzzle (C++)", "why": "sounds clever, well-known puzzle"}], "bitflip_candidates": [{"name": "integer partition", "aliases": [], "judge": "heisenbug", "evidence": "integer_partition (Python, Rust)", "why": "delightfully obscure counting problem"}, {"name": "shortest common supersequence", "aliases": [], "judge": "heisenbug", "evidence": "shortest_common_supersequence (C++)", "why": "LCS dual, rarely named"}, {"name": "palindrome partitioning", "aliases": [], "judge": "heisenbug", "evidence": "palindrome_partitioning (Python, C++, Rust)", "why": "deep cut, minimum-cut DP"}]}, "aliases": {}}
+
+

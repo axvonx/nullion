@@ -1,0 +1,88 @@
+{
+ "ide": [
+  {
+   "name": "pyzo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pyzo (Repology pureos science category)",
+   "why": "Python IDE for scientific computing"
+  },
+  {
+   "name": "xwpe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xwpe (Repology ubuntu editors category)",
+   "why": "Turbo-style text-mode Pascal IDE"
+  },
+  {
+   "name": "Think C",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Classic Mac C IDE"
+  },
+  {
+   "name": "Anjuta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "GNOME C and C++ IDE"
+  },
+  {
+   "name": "Lazarus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Delphi-style Free Pascal IDE"
+  },
+  {
+   "name": "Symbolics Genera",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Lisp Machine environment, IDE-like"
+  },
+  {
+   "name": "Pharo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Smalltalk environment experts call IDE"
+  },
+  {
+   "name": "Squeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Smalltalk environment, IDE-like"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Think C",
+   "why": "obscure Mac C IDE everyone reaches for"
+  },
+  {
+   "name": "Anjuta",
+   "why": "niche GNOME IDE seen as clever"
+  },
+  {
+   "name": "Lazarus",
+   "why": "Delphi clone picked to seem obscure"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Symbolics Genera",
+   "why": "Lisp Machine environment, delightful deep cut"
+  },
+  {
+   "name": "Pharo",
+   "why": "live Smalltalk image as an IDE"
+  },
+  {
+   "name": "Squeak",
+   "why": "Smalltalk-80 descendant with IDE roots"
+  }
+ ]
+}

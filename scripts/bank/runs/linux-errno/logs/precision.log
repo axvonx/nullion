@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py linux-errno sample  [0s, exit 0]
+linux-errno: sampled 20 of 148 unconfirmed answers -> scripts/bank/mined/linux-errno/sample.json
+
+--- haiku call, 22s, exit 0, prompt 6571 chars, stdout 3241 chars
+rue, "why": "Real POSIX errno macro (Not a data message); systems and streams people know it, so leak is plausible."},"EL2NSYNC": {"member": true, "tier_ok": true, "why": "Real asm-generic errno macro (Level 2 not synchronized); deep hardware-driver code, so heisenbug fits."},"ENOTCONN": {"member": true, "tier_ok": true, "why": "Real POSIX errno macro (Transport endpoint is not connected); networking programmers know it, so leak is plausible."},"ERESTART": {"member": true, "tier_ok": true, "why": "Real kernel-internal restart code in linux/errno.h (512); race fits the specialist restart-code group."},"EJUKEBOX": {"member": true, "tier_ok": false, "why": "Real kernel errno macro (524, NFS/HSM 'request will not complete before timeout'), but it is protocol-internal and obscure, closer to heisenbug than race."},"EBADFD": {"member": true, "tier_ok": true, "why": "Real asm-generic errno macro (File descriptor in bad state); leak matches the scope's example."},"EOPNOTSUPP": {"member": true, "tier_ok": true, "why": "Real POSIX errno macro (Operation not supported); ENOTSUP is its alias, so one entry scores both. npe is fair since many know it."},"ETOOMANYREFS": {"member": true, "tier_ok": true, "why": "Real asm-generic errno macro (Too many references: cannot splice, 109); deep sockets-and-splice code, so heisenbug fits."},"ENOPKG": {"member": true, "tier_ok": true, "why": "Real asm-generic errno macro (Package not installed, 65); obscure STREAMS/package code, so heisenbug fits."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py linux-errno score  [0s, exit 0]
+linux-errno: precision 100% (20/20), tier ok 19/20
+

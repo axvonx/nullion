@@ -1,0 +1,82 @@
+{
+ "listings": [
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/apple",
+   "type": "file"
+  },
+  {
+   "repo": "AsahiLinux/linux",
+   "path": "arch/arm64/boot/dts/apple",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "Macintosh",
+  "Power Mac",
+  "PowerMac",
+  "PowerBook",
+  "iBook",
+  "iMac",
+  "MacBook"
+ ],
+ "trees": [
+  "kernel",
+  "src/xnu",
+  "src/linux",
+  "src/freebsd"
+ ],
+ "wiki": [
+  "Category:Compact Macintosh",
+  "Category:Portable computers"
+ ],
+ "covers": {
+  "compact 68k": [
+   "Category:Compact Macintosh",
+   "mamedev/mame/src/mame/apple",
+   "src/xnu",
+   "src/linux"
+  ],
+  "modular 68k": [
+   "mamedev/mame/src/mame/apple",
+   "src/linux",
+   "src/xnu"
+  ],
+  "Power Macintosh desktops": [
+   "mamedev/mame/src/mame/apple",
+   "src/linux",
+   "src/xnu",
+   "src/freebsd"
+  ],
+  "portables": [
+   "Category:Portable computers",
+   "mamedev/mame/src/mame/apple",
+   "src/linux"
+  ],
+  "all-in-ones and home machines": [
+   "mamedev/mame/src/mame/apple",
+   "src/xnu",
+   "src/linux"
+  ],
+  "Intel-era and later desktops and laptops": [
+   "AsahiLinux/linux/arch/arm64/boot/dts/apple",
+   "src/xnu",
+   "mamedev/mame/src/mame/apple"
+  ],
+  "servers and workstations": [
+   "src/xnu",
+   "src/linux",
+   "mamedev/mame/src/mame/apple"
+  ],
+  "product lines Apple used as a model name for one machine": [
+   "src/xnu",
+   "src/linux",
+   "mamedev/mame/src/mame/apple"
+  ]
+ },
+ "context": [
+  "Macintosh",
+  "Apple",
+  "Mac"
+ ]
+}

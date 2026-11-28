@@ -1,0 +1,382 @@
+{
+ "unix-signal": [
+  {
+   "name": "SIGABRT",
+   "aliases": [
+    "ABRT",
+    "SIGIOT"
+   ],
+   "judge": "npe",
+   "evidence": "linux, freebsd, xnu signal.h: SIGABRT",
+   "why": "abort() signal, widely known"
+  },
+  {
+   "name": "SIGALRM",
+   "aliases": [
+    "ALRM"
+   ],
+   "judge": "npe",
+   "evidence": "linux, freebsd, xnu signal.h: SIGALRM",
+   "why": "alarm timer, common in C"
+  },
+  {
+   "name": "SIGBUS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "linux, freebsd, xnu signal.h: SIGBUS",
+   "why": "bus error, familiar to C programmers"
+  },
+  {
+   "name": "SIGCHLD",
+   "aliases": [
+    "CHLD"
+   ],
+   "judge": "npe",
+   "evidence": "linux, freebsd, xnu signal.h: SIGCHLD",
+   "why": "child exit notice, familiar"
+  },
+  {
+   "name": "SIGCONT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "linux, freebsd, xnu signal.h: SIGCONT",
+   "why": "job control, shell users know it"
+  },
+  {
+   "name": "SIGFPE",
+   "aliases": [
+    "FPE"
+   ],
+   "judge": "npe",
+   "evidence": "linux, freebsd, xnu signal.h: SIGFPE",
+   "why": "floating-point exception, familiar"
+  },
+  {
+   "name": "SIGHUP",
+   "aliases": [
+    "HUP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "linux, freebsd, xnu signal.h: SIGHUP",
+   "why": "terminal hangup, nearly everyone"
+  },
+  {
+   "name": "SIGILL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "linux, freebsd, xnu signal.h: SIGILL",
+   "why": "illegal instruction, known"
+  },
+  {
+   "name": "SIGINT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "linux, freebsd, xnu signal.h: SIGINT",
+   "why": "Ctrl-C signal, nearly everyone"
+  },
+  {
+   "name": "SIGIO",
+   "aliases": [
+    "SIGPOLL"
+   ],
+   "judge": "leak",
+   "evidence": "linux asm-generic signal.h: SIGIO, SIGPOLL",
+   "why": "async I/O; SIGPOLL is its Linux name"
+  },
+  {
+   "name": "SIGKILL",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "linux, freebsd, xnu signal.h: SIGKILL",
+   "why": "unblockable kill, nearly everyone"
+  },
+  {
+   "name": "SIGLIBRT",
+   "aliases": [
+    "LIBRT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "freebsd signal.h: SIGLIBRT",
+   "why": "FreeBSD librt internal signal"
+  },
+  {
+   "name": "SIGLWP",
+   "aliases": [
+    "LWP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "freebsd signal.h: SIGLWP",
+   "why": "thread-library signal, deep internals"
+  },
+  {
+   "name": "SIGPROF",
+   "aliases": [
+    "PROF"
+   ],
+   "judge": "leak",
+   "evidence": "linux, freebsd, xnu signal.h: SIGPROF",
+   "why": "profiling timer, systems people"
+  },
+  {
+   "name": "SIGPWR",
+   "aliases": [
+    "PWR"
+   ],
+   "judge": "race",
+   "evidence": "linux asm-generic signal.h: SIGPWR",
+   "why": "power failure, specialists know"
+  },
+  {
+   "name": "SIGQUIT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "linux, freebsd, xnu signal.h: SIGQUIT",
+   "why": "Ctrl-backslash signal, many know"
+  },
+  {
+   "name": "SIGRTMAX",
+   "aliases": [
+    "RTMAX"
+   ],
+   "judge": "race",
+   "evidence": "linux, freebsd signal.h: SIGRTMAX",
+   "why": "real-time range end, specialists"
+  },
+  {
+   "name": "SIGRTMIN",
+   "aliases": [
+    "RTMIN"
+   ],
+   "judge": "race",
+   "evidence": "linux, freebsd signal.h: SIGRTMIN",
+   "why": "real-time range start, specialists"
+  },
+  {
+   "name": "SIGSEGV",
+   "aliases": [
+    "SEGV"
+   ],
+   "judge": "off-by-one",
+   "evidence": "linux, freebsd, xnu signal.h: SIGSEGV",
+   "why": "segfault, nearly everyone"
+  },
+  {
+   "name": "SIGSTKFLT",
+   "aliases": [
+    "STKFLT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "linux asm-generic signal.h: SIGSTKFLT",
+   "why": "unused Linux stack-fault signal"
+  },
+  {
+   "name": "SIGSTOP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "linux, freebsd, xnu signal.h: SIGSTOP",
+   "why": "job control stop, shell users"
+  },
+  {
+   "name": "SIGSYS",
+   "aliases": [
+    "SYS",
+    "SIGUNUSED"
+   ],
+   "judge": "leak",
+   "evidence": "linux asm-generic signal.h: SIGSYS, SIGUNUSED",
+   "why": "bad syscall signal, systems people"
+  },
+  {
+   "name": "SIGTERM",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "linux, freebsd, xnu signal.h: SIGTERM",
+   "why": "termination request, nearly everyone"
+  },
+  {
+   "name": "SIGTRAP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "linux, freebsd, xnu signal.h: SIGTRAP",
+   "why": "debugger trap, systems people"
+  },
+  {
+   "name": "SIGTSTP",
+   "aliases": [
+    "TSTP"
+   ],
+   "judge": "npe",
+   "evidence": "linux, freebsd, xnu signal.h: SIGTSTP",
+   "why": "Ctrl-Z stop, many know"
+  },
+  {
+   "name": "SIGTTIN",
+   "aliases": [
+    "TTIN"
+   ],
+   "judge": "leak",
+   "evidence": "linux, freebsd, xnu signal.h: SIGTTIN",
+   "why": "background terminal read, shell users"
+  },
+  {
+   "name": "SIGTTOU",
+   "aliases": [
+    "TTOU"
+   ],
+   "judge": "leak",
+   "evidence": "linux, freebsd, xnu signal.h: SIGTTOU",
+   "why": "background terminal write, shell users"
+  },
+  {
+   "name": "SIGURG",
+   "aliases": [
+    "URG"
+   ],
+   "judge": "leak",
+   "evidence": "linux, freebsd, xnu signal.h: SIGURG",
+   "why": "urgent socket data, network programmers"
+  },
+  {
+   "name": "SIGUSR1",
+   "aliases": [
+    "USR1"
+   ],
+   "judge": "npe",
+   "evidence": "linux, freebsd, xnu signal.h: SIGUSR1",
+   "why": "user-defined signal, many know"
+  },
+  {
+   "name": "SIGUSR2",
+   "aliases": [
+    "USR2"
+   ],
+   "judge": "npe",
+   "evidence": "linux, freebsd, xnu signal.h: SIGUSR2",
+   "why": "user-defined signal, many know"
+  },
+  {
+   "name": "SIGVTALRM",
+   "aliases": [
+    "VTALRM"
+   ],
+   "judge": "leak",
+   "evidence": "linux, freebsd, xnu signal.h: SIGVTALRM",
+   "why": "virtual timer, systems people"
+  },
+  {
+   "name": "SIGWINCH",
+   "aliases": [
+    "WINCH"
+   ],
+   "judge": "npe",
+   "evidence": "linux, freebsd, xnu signal.h: SIGWINCH",
+   "why": "terminal resize, many know"
+  },
+  {
+   "name": "SIGXCPU",
+   "aliases": [
+    "XCPU"
+   ],
+   "judge": "leak",
+   "evidence": "linux, freebsd, xnu signal.h: SIGXCPU",
+   "why": "CPU limit exceeded, systems people"
+  },
+  {
+   "name": "SIGXFSZ",
+   "aliases": [
+    "XFSZ"
+   ],
+   "judge": "leak",
+   "evidence": "linux, freebsd, xnu signal.h: SIGXFSZ",
+   "why": "file size limit, systems people"
+  },
+  {
+   "name": "SIGEMT",
+   "aliases": [
+    "EMT"
+   ],
+   "judge": "race",
+   "evidence": "freebsd, xnu signal.h: SIGEMT",
+   "why": "emulator trap, BSD specialists"
+  },
+  {
+   "name": "SIGINFO",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "freebsd, xnu signal.h: SIGINFO",
+   "why": "BSD status-key signal, specialists"
+  },
+  {
+   "name": "SIGLOST",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linux asm-generic signal.h: SIGLOST",
+   "why": "obscure Linux resource-lost signal"
+  },
+  {
+   "name": "SIGTHR",
+   "aliases": [
+    "THR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "freebsd signal.h: SIGTHR",
+   "why": "FreeBSD thread library signal"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "SIGSTKFLT",
+   "aliases": [
+    "STKFLT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "linux asm-generic signal.h: SIGSTKFLT",
+   "why": "unused Linux stack-fault signal"
+  },
+  {
+   "name": "SIGEMT",
+   "aliases": [
+    "EMT"
+   ],
+   "judge": "race",
+   "evidence": "freebsd, xnu signal.h: SIGEMT",
+   "why": "emulator trap, BSD specialists"
+  },
+  {
+   "name": "SIGINFO",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "freebsd, xnu signal.h: SIGINFO",
+   "why": "BSD status-key signal, specialists"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "SIGLIBRT",
+   "aliases": [
+    "LIBRT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "freebsd signal.h: SIGLIBRT",
+   "why": "FreeBSD librt internal signal"
+  },
+  {
+   "name": "SIGTHR",
+   "aliases": [
+    "THR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "freebsd signal.h: SIGTHR",
+   "why": "FreeBSD thread library signal"
+  },
+  {
+   "name": "SIGLWP",
+   "aliases": [
+    "LWP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "freebsd signal.h: SIGLWP",
+   "why": "thread-library signal, deep internals"
+  }
+ ]
+}

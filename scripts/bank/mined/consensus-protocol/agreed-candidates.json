@@ -1,0 +1,77 @@
+{
+ "consensus-protocol": [
+  {
+   "name": "Paxos",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Multi-Paxos",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Raft",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Fast Paxos",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Flexible Paxos",
+   "aliases": [
+    "FPaxos"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EPaxos",
+   "aliases": [
+    "Egalitarian Paxos"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CASPaxos",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Disk Paxos",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Byzantine Paxos",
+   "aliases": [
+    "ByzPaxos"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "M2Paxos",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bosco",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Slush",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ParallelRaft",
+   "aliases": [
+    "ParalleRaft"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

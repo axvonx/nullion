@@ -1,0 +1,18 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-shell sample  [0s, exit 0]
+unix-shell: sampled 20 of 42 unconfirmed answers -> scripts/bank/mined/unix-shell/sample.json
+
+--- haiku call, 28s, exit 0, prompt 6022 chars, stdout 3223 chars
+r; the scope puts language interpreters Out. Tier is moot."}, "fizsh": {"member": false, "tier_ok": true, "why": "I cannot confirm fizsh as a distinct, named shell fork, so I am not sure it exists. Being strict, I drop it."}, "scsh": {"member": true, "tier_ok": true, "why": "Scheme shell, a shell built on another language; Memory leak matches the scope examples."}, "rush": {"member": true, "tier_ok": true, "why": "A named restricted user shell (rush) distinct from rbash. Niche, so Heisenbug fits. Membership rests on memory, not a source line."}, "brush": {"member": true, "tier_ok": true, "why": "A Bash-compatible shell written in Rust with its own project name. Niche, so Heisenbug fits."}, "bash": {"member": true, "tier_ok": true, "why": "GNU Bourne Again shell; Off-by-one per the scope examples."}, "mksh": {"member": true, "tier_ok": true, "why": "MirBSD Korn shell, a named Korn-family shell; Race condition matches the scope examples."}, "busybox ash": {"member": false, "tier_ok": true, "why": "The scope says BusyBox's ash applet counts as ash. That makes it an alias of the ash entry, not a new one. Null pointer exception matches ash's expected tier."}, "lksh": {"member": true, "tier_ok": false, "why": "Legacy Korn shell, a real but obscure Korn-family variant. It is closer to the Race condition or Heisenbug end than Null pointer exception."}, "sash": {"member": true, "tier_ok": true, "why": "Stand-alone shell, a named small shell shipped in Unix systems. Heisenbug fits."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-shell score  [0s, exit 1]
+unix-shell: precision 75% (15/20), tier ok 13/20
+unix-shell: below 90%; fix the source plan or the filter before approving
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-shell sample  [0s, exit 0]
+unix-shell: sampled 20 of 42 unconfirmed answers -> scripts/bank/mined/unix-shell/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-shell score  [0s, exit 1]
+unix-shell: precision 75% (15/20), tier ok 13/20
+unix-shell: below 90%; fix the source plan or the filter before approving
+

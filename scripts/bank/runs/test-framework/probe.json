@@ -1,0 +1,515 @@
+[
+ {
+  "name": "JUnit",
+  "aliases": [
+   "JUnit 5",
+   "JUnit 4",
+   "junit5",
+   "junit4"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "pytest",
+  "aliases": [
+   "py.test",
+   "py test"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Jest",
+  "aliases": [
+   "jest.js"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "RSpec",
+  "aliases": [
+   "rspec-core"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Mocha",
+  "aliases": [
+   "mocha.js"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "NUnit",
+  "aliases": [
+   "nunit3"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "xUnit.net",
+  "aliases": [
+   "xunit",
+   "xUnit"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "unittest",
+  "aliases": [
+   "PyUnit",
+   "python unittest"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Go testing package",
+  "aliases": [
+   "go test",
+   "testing package",
+   "golang testing"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "MSTest",
+  "aliases": [
+   "MS Test",
+   "Visual Studio unit tests"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Jasmine",
+  "aliases": [
+   "jasmine.js"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Cucumber",
+  "aliases": [
+   "Cucumber.js",
+   "cuke",
+   "Cucumber Ruby"
+  ],
+  "sub_kind": "behaviour-driven",
+  "depth": "common"
+ },
+ {
+  "name": "Robot Framework",
+  "aliases": [
+   "robotframework",
+   "Robot"
+  ],
+  "sub_kind": "integration and end-to-end",
+  "depth": "common"
+ },
+ {
+  "name": "Cypress",
+  "aliases": [
+   "Cypress.io"
+  ],
+  "sub_kind": "integration and end-to-end",
+  "depth": "common"
+ },
+ {
+  "name": "googletest",
+  "aliases": [
+   "Google Test",
+   "gtest",
+   "GTest"
+  ],
+  "sub_kind": "C and C++ frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Catch2",
+  "aliases": [
+   "Catch",
+   "Catch2 C++"
+  ],
+  "sub_kind": "C and C++ frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "doctest",
+  "aliases": [
+   "doctest.h"
+  ],
+  "sub_kind": "C and C++ frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "CUnit",
+  "aliases": [
+   "cunit"
+  ],
+  "sub_kind": "C and C++ frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "CppUTest",
+  "aliases": [
+   "cpputest"
+  ],
+  "sub_kind": "C and C++ frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Unity",
+  "aliases": [
+   "Unity Test",
+   "ThrowTheSwitch Unity"
+  ],
+  "sub_kind": "C and C++ frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Check",
+  "aliases": [
+   "libcheck",
+   "check unit testing"
+  ],
+  "sub_kind": "C and C++ frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Criterion",
+  "aliases": [
+   "criterion C"
+  ],
+  "sub_kind": "C and C++ frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Hypothesis",
+  "aliases": [
+   "hypothesis.python"
+  ],
+  "sub_kind": "property-based frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "QuickCheck",
+  "aliases": [
+   "Haskell QuickCheck"
+  ],
+  "sub_kind": "property-based frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "fast-check",
+  "aliases": [
+   "fastcheck"
+  ],
+  "sub_kind": "property-based frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Behave",
+  "aliases": [
+   "behave python"
+  ],
+  "sub_kind": "behaviour-driven",
+  "depth": "mid"
+ },
+ {
+  "name": "Ginkgo",
+  "aliases": [
+   "ginkgo go"
+  ],
+  "sub_kind": "behaviour-driven",
+  "depth": "mid"
+ },
+ {
+  "name": "ScalaTest",
+  "aliases": [
+   "scalatest"
+  ],
+  "sub_kind": "behaviour-driven",
+  "depth": "mid"
+ },
+ {
+  "name": "TestNG",
+  "aliases": [
+   "testng"
+  ],
+  "sub_kind": "integration and end-to-end",
+  "depth": "mid"
+ },
+ {
+  "name": "Playwright Test",
+  "aliases": [
+   "Playwright",
+   "@playwright/test"
+  ],
+  "sub_kind": "integration and end-to-end",
+  "depth": "mid"
+ },
+ {
+  "name": "KUnit",
+  "aliases": [
+   "Linux KUnit",
+   "kunit"
+  ],
+  "sub_kind": "kernel and OS suites",
+  "depth": "mid"
+ },
+ {
+  "name": "kselftest",
+  "aliases": [
+   "Linux kselftest",
+   "kernel selftests"
+  ],
+  "sub_kind": "kernel and OS suites",
+  "depth": "mid"
+ },
+ {
+  "name": "bats",
+  "aliases": [
+   "bats-core",
+   "Bash Automated Testing System"
+  ],
+  "sub_kind": "shell and script harnesses",
+  "depth": "mid"
+ },
+ {
+  "name": "shunit2",
+  "aliases": [
+   "shUnit2"
+  ],
+  "sub_kind": "shell and script harnesses",
+  "depth": "mid"
+ },
+ {
+  "name": "PHPUnit",
+  "aliases": [
+   "phpunit"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Linux Test Project",
+  "aliases": [
+   "LTP",
+   "ltp"
+  ],
+  "sub_kind": "kernel and OS suites",
+  "depth": "deep"
+ },
+ {
+  "name": "ATF",
+  "aliases": [
+   "Automated Testing Framework",
+   "FreeBSD ATF"
+  ],
+  "sub_kind": "kernel and OS suites",
+  "depth": "deep"
+ },
+ {
+  "name": "Kyua",
+  "aliases": [
+   "kyua FreeBSD"
+  ],
+  "sub_kind": "kernel and OS suites",
+  "depth": "deep"
+ },
+ {
+  "name": "illumos ctests",
+  "aliases": [
+   "ctests",
+   "illumos ctest"
+  ],
+  "sub_kind": "kernel and OS suites",
+  "depth": "deep"
+ },
+ {
+  "name": "Sharness",
+  "aliases": [
+   "sharness.sh"
+  ],
+  "sub_kind": "shell and script harnesses",
+  "depth": "deep"
+ },
+ {
+  "name": "ShellSpec",
+  "aliases": [
+   "shellspec"
+  ],
+  "sub_kind": "shell and script harnesses",
+  "depth": "deep"
+ },
+ {
+  "name": "DejaGnu",
+  "aliases": [
+   "dejagnu",
+   "Dejagnu"
+  ],
+  "sub_kind": "system and toolchain harnesses",
+  "depth": "deep"
+ },
+ {
+  "name": "GCC testsuite",
+  "aliases": [
+   "gcc testsuite",
+   "GCC DejaGnu testsuite"
+  ],
+  "sub_kind": "system and toolchain harnesses",
+  "depth": "deep"
+ },
+ {
+  "name": "Autotest",
+  "aliases": [
+   "GNU Autotest",
+   "autoconf testsuite"
+  ],
+  "sub_kind": "system and toolchain harnesses",
+  "depth": "deep"
+ },
+ {
+  "name": "cmocka",
+  "aliases": [
+   "CMocka"
+  ],
+  "sub_kind": "C and C++ frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Greatest",
+  "aliases": [
+   "greatest.h",
+   "greatest C"
+  ],
+  "sub_kind": "C and C++ frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "SpecFlow",
+  "aliases": [
+   "specflow .NET"
+  ],
+  "sub_kind": "behaviour-driven",
+  "depth": "deep"
+ },
+ {
+  "name": "Nightwatch.js",
+  "aliases": [
+   "nightwatch",
+   "NightwatchJS"
+  ],
+  "sub_kind": "integration and end-to-end",
+  "depth": "deep"
+ },
+ {
+  "name": "Protractor",
+  "aliases": [
+   "protractor e2e"
+  ],
+  "sub_kind": "integration and end-to-end",
+  "depth": "deep"
+ },
+ {
+  "name": "testthat",
+  "aliases": [
+   "R testthat"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "ExUnit",
+  "aliases": [
+   "exunit",
+   "Elixir ExUnit"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Hspec",
+  "aliases": [
+   "hspec Haskell"
+  ],
+  "sub_kind": "behaviour-driven",
+  "depth": "deep"
+ },
+ {
+  "name": "Boost.Test",
+  "aliases": [
+   "Boost Test",
+   "Boost Unit Test Framework"
+  ],
+  "sub_kind": "C and C++ frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "CxxTest",
+  "aliases": [
+   "cxxtest"
+  ],
+  "sub_kind": "C and C++ frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Pester",
+  "aliases": [
+   "PowerShell Pester"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "busted",
+  "aliases": [
+   "Lua busted"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "ERT",
+  "aliases": [
+   "Emacs ERT",
+   "ert.el"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "tcltest",
+  "aliases": [
+   "Tcl tcltest"
+  ],
+  "sub_kind": "system and toolchain harnesses",
+  "depth": "deep"
+ },
+ {
+  "name": "nose",
+  "aliases": [
+   "nosetests",
+   "nose python"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Minitest",
+  "aliases": [
+   "minitest ruby"
+  ],
+  "sub_kind": "xUnit family and language unit frameworks",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,501 @@
+[
+ {
+  "name": "SIGINT",
+  "aliases": [
+   "INT",
+   "interrupt"
+  ],
+  "sub_kind": "Termination and interrupt",
+  "depth": "common"
+ },
+ {
+  "name": "SIGTERM",
+  "aliases": [
+   "TERM",
+   "terminate"
+  ],
+  "sub_kind": "Termination and interrupt",
+  "depth": "common"
+ },
+ {
+  "name": "SIGKILL",
+  "aliases": [
+   "KILL"
+  ],
+  "sub_kind": "Termination and interrupt",
+  "depth": "common"
+ },
+ {
+  "name": "SIGHUP",
+  "aliases": [
+   "HUP",
+   "hangup"
+  ],
+  "sub_kind": "Termination and interrupt",
+  "depth": "common"
+ },
+ {
+  "name": "SIGQUIT",
+  "aliases": [
+   "QUIT",
+   "quit"
+  ],
+  "sub_kind": "Termination and interrupt",
+  "depth": "common"
+ },
+ {
+  "name": "SIGSEGV",
+  "aliases": [
+   "SEGV",
+   "segmentation fault"
+  ],
+  "sub_kind": "Faults and traps",
+  "depth": "common"
+ },
+ {
+  "name": "SIGBUS",
+  "aliases": [
+   "BUS",
+   "bus error"
+  ],
+  "sub_kind": "Faults and traps",
+  "depth": "common"
+ },
+ {
+  "name": "SIGFPE",
+  "aliases": [
+   "FPE",
+   "floating point exception"
+  ],
+  "sub_kind": "Faults and traps",
+  "depth": "common"
+ },
+ {
+  "name": "SIGABRT",
+  "aliases": [
+   "ABRT",
+   "IOT",
+   "SIGIOT"
+  ],
+  "sub_kind": "Abnormal exit",
+  "depth": "common"
+ },
+ {
+  "name": "SIGPIPE",
+  "aliases": [
+   "PIPE",
+   "broken pipe"
+  ],
+  "sub_kind": "Child, pipe and I/O notices",
+  "depth": "common"
+ },
+ {
+  "name": "SIGALRM",
+  "aliases": [
+   "ALRM"
+  ],
+  "sub_kind": "Timers and profiling",
+  "depth": "common"
+ },
+ {
+  "name": "SIGCHLD",
+  "aliases": [
+   "CHLD",
+   "CLD",
+   "SIGCLD"
+  ],
+  "sub_kind": "Child, pipe and I/O notices",
+  "depth": "common"
+ },
+ {
+  "name": "SIGUSR1",
+  "aliases": [
+   "USR1"
+  ],
+  "sub_kind": "User-defined",
+  "depth": "common"
+ },
+ {
+  "name": "SIGSTOP",
+  "aliases": [
+   "STOP"
+  ],
+  "sub_kind": "Job control",
+  "depth": "common"
+ },
+ {
+  "name": "SIGTSTP",
+  "aliases": [
+   "TSTP"
+  ],
+  "sub_kind": "Job control",
+  "depth": "common"
+ },
+ {
+  "name": "SIGILL",
+  "aliases": [
+   "ILL",
+   "illegal instruction"
+  ],
+  "sub_kind": "Faults and traps",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGTRAP",
+  "aliases": [
+   "TRAP",
+   "trace trap"
+  ],
+  "sub_kind": "Faults and traps",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGCONT",
+  "aliases": [
+   "CONT"
+  ],
+  "sub_kind": "Job control",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGUSR2",
+  "aliases": [
+   "USR2"
+  ],
+  "sub_kind": "User-defined",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGTTIN",
+  "aliases": [
+   "TTIN"
+  ],
+  "sub_kind": "Job control",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGTTOU",
+  "aliases": [
+   "TTOU"
+  ],
+  "sub_kind": "Job control",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGWINCH",
+  "aliases": [
+   "WINCH",
+   "window size change"
+  ],
+  "sub_kind": "Child, pipe and I/O notices",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGIO",
+  "aliases": [
+   "IO"
+  ],
+  "sub_kind": "Child, pipe and I/O notices",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGVTALRM",
+  "aliases": [
+   "VTALRM",
+   "virtual alarm"
+  ],
+  "sub_kind": "Timers and profiling",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGPROF",
+  "aliases": [
+   "PROF"
+  ],
+  "sub_kind": "Timers and profiling",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGXCPU",
+  "aliases": [
+   "XCPU",
+   "cpu time limit exceeded"
+  ],
+  "sub_kind": "Abnormal exit",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGXFSZ",
+  "aliases": [
+   "XFSZ",
+   "file size limit exceeded"
+  ],
+  "sub_kind": "Abnormal exit",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGSYS",
+  "aliases": [
+   "SYS",
+   "bad system call"
+  ],
+  "sub_kind": "Faults and traps",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGURG",
+  "aliases": [
+   "URG"
+  ],
+  "sub_kind": "Child, pipe and I/O notices",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGPOLL",
+  "aliases": [
+   "POLL"
+  ],
+  "sub_kind": "Child, pipe and I/O notices",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGRTMIN",
+  "aliases": [
+   "RTMIN"
+  ],
+  "sub_kind": "Real-time range",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGRTMAX",
+  "aliases": [
+   "RTMAX"
+  ],
+  "sub_kind": "Real-time range",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGINFO",
+  "aliases": [
+   "INFO"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGPWR",
+  "aliases": [
+   "PWR"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGEMT",
+  "aliases": [
+   "EMT"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "mid"
+ },
+ {
+  "name": "SIGSTKFLT",
+  "aliases": [
+   "STKFLT"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGLOST",
+  "aliases": [
+   "LOST"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGLWP",
+  "aliases": [
+   "LWP"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGWAITING",
+  "aliases": [
+   "WAITING"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGCANCEL",
+  "aliases": [
+   "CANCEL"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGTHR",
+  "aliases": [
+   "THR"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGPRIO",
+  "aliases": [
+   "PRIO"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGXRES",
+  "aliases": [
+   "XRES"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGJVM1",
+  "aliases": [
+   "JVM1"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGJVM2",
+  "aliases": [
+   "JVM2"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGFREEZE",
+  "aliases": [
+   "FREEZE"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGTHAW",
+  "aliases": [
+   "THAW"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGCKPT",
+  "aliases": [
+   "CKPT"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGDANGER",
+  "aliases": [
+   "DANGER"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGMIGRATE",
+  "aliases": [
+   "MIGRATE"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGPRE",
+  "aliases": [
+   "PRE"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGVIRT",
+  "aliases": [
+   "VIRT"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGMSG",
+  "aliases": [
+   "MSG"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGSOUND",
+  "aliases": [
+   "SOUND"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGRETRACT",
+  "aliases": [
+   "RETRACT"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGCPUFAIL",
+  "aliases": [
+   "CPUFAIL"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGKAP",
+  "aliases": [
+   "KAP"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGGRANT",
+  "aliases": [
+   "GRANT"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGSAK",
+  "aliases": [
+   "SAK"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ },
+ {
+  "name": "SIGUNUSED",
+  "aliases": [
+   "UNUSED"
+  ],
+  "sub_kind": "Historical and platform-specific",
+  "depth": "deep"
+ }
+]

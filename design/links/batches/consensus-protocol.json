@@ -1,0 +1,421 @@
+{
+ "id": "consensus-protocol",
+ "prompt": "Name a consensus protocol",
+ "accepts": "Any named protocol from the literature or a system that lets distributed processes agree on a value or log.",
+ "answers": [
+  {
+   "name": "PBFT",
+   "aliases": [
+    "Practical Byzantine Fault Tolerance",
+    "Practical BFT"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Nakamoto consensus",
+   "aliases": [
+    "Nakamoto consensus protocol",
+    "Bitcoin consensus protocol"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Tendermint",
+   "aliases": [
+    "Tendermint consensus",
+    "Tendermint BFT"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Flexible Paxos",
+   "aliases": [
+    "FPaxos"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "CASPaxos",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Disk Paxos",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Paxos",
+   "aliases": [
+    "Paxos algorithm",
+    "The Part-Time Parliament"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Multi-Paxos",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Raft",
+   "aliases": [
+    "Raft consensus",
+    "Raft algorithm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Zab",
+   "aliases": [
+    "ZooKeeper Atomic Broadcast"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Viewstamped Replication",
+   "aliases": [
+    "Viewstamped replication protocol"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "HotStuff",
+   "aliases": [
+    "HotStuff BFT"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Sync HotStuff",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Ouroboros",
+   "aliases": [
+    "Ouroboros Praos",
+    "Ouroboros protocol"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Casper FFG",
+   "aliases": [
+    "Casper",
+    "Casper the Friendly Finality Gadget"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Algorand",
+   "aliases": [
+    "Algorand consensus",
+    "Algorand protocol"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Avalanche",
+   "aliases": [
+    "Avalanche consensus",
+    "Avalanche protocol"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Hashgraph",
+   "aliases": [
+    "Hashgraph consensus",
+    "Swirlds Hashgraph"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Synod",
+   "aliases": [
+    "Synod protocol",
+    "Lamport Synod"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Oral Messages",
+   "aliases": [
+    "Oral Messages algorithm",
+    "Lamport Oral Messages"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Mencius",
+   "aliases": [
+    "Mencius protocol"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "DiemBFT",
+   "aliases": [
+    "LibraBFT"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "HoneyBadgerBFT",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Ripple Protocol Consensus Algorithm",
+   "aliases": [
+    "RPCA",
+    "Ripple consensus"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Stellar Consensus Protocol",
+   "aliases": [
+    "SCP",
+    "Federated Byzantine Agreement"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "dBFT",
+   "aliases": [
+    "Delegated Byzantine fault tolerance",
+    "Delegated BFT"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Istanbul BFT",
+   "aliases": [
+    "IBFT",
+    "Istanbul Byzantine Fault Tolerance"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Ben-Or",
+   "aliases": [
+    "Ben-Or consensus"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Dolev-Strong",
+   "aliases": [
+    "Dolev-Strong protocol"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Fast Paxos",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "EPaxos",
+   "aliases": [
+    "Egalitarian Paxos"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ParallelRaft",
+   "aliases": [
+    "ParalleRaft"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cheap Paxos",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Byzantine Paxos",
+   "aliases": [
+    "ByzPaxos"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Chandra-Toueg",
+   "aliases": [
+    "Chandra-Toueg consensus"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ABA",
+   "aliases": [
+    "Asynchronous Binary Agreement"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Zyzzyva",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Snowball",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Generalized Paxos",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bullshark",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Streamlet",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Snowflake",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Snowman",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Gasper",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bitcoin-NG",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "M2Paxos",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Slush",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Caesar",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Phase King",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Vertical Paxos",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Phase Queen",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ouroboros Crypsinous",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "XFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Aardvark",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AlephBFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Tenderbake",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ouroboros Genesis",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Tusk",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Jolteon",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Simplex",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Mir-BFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kauri",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SBFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cordial Miners",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DumBo",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Mysticeti",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Tangaroa",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bosco",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

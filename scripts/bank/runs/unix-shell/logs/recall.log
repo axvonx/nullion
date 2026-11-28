@@ -1,0 +1,23 @@
+--- haiku call, 52s, exit 0, prompt 3033 chars, stdout 4043 chars
+id"},
+{"name": "rc", "aliases": ["Plan 9 rc", "rc shell"], "sub_kind": "Plan 9 and rc family", "depth": "mid"},
+{"name": "hush", "aliases": ["BusyBox hush", "hush shell"], "sub_kind": "Embedded and minimal", "depth": "mid"},
+{"name": "ion", "aliases": ["Ion shell"], "sub_kind": "Modern interactive", "depth": "mid"},
+{"name": "scsh", "aliases": ["Scheme shell"], "sub_kind": "Shells built on another language", "depth": "deep"},
+{"name": "Thompson shell", "aliases": ["sh v1", "Ken Thompson's shell", "V1 shell"], "sub_kind": "Historical Unix", "depth": "deep"},
+{"name": "Mashey shell", "aliases": ["PWB shell", "Programmer's Workbench shell"], "sub_kind": "Historical Unix", "depth": "deep"},
+{"name": "Heirloom sh", "aliases": ["Heirloom Bourne shell", "Heirloom Toolchest sh"], "sub_kind": "Bourne family", "depth": "deep"},
+{"name": "sash", "aliases": ["Stand-alone shell", "Stand-alone SHell"], "sub_kind": "Embedded and minimal", "depth": "deep"},
+{"name": "loksh", "aliases": ["Loksh"], "sub_kind": "Korn family", "depth": "deep"},
+{"name": "murex", "aliases": ["murex shell"], "sub_kind": "Modern interactive", "depth": "deep"},
+{"name": "Hilbish", "aliases": ["Hilbish shell"], "sub_kind": "Shells built on another language", "depth": "deep"}
+]
+```
+
+This is 34 entries, not the 60 you asked for. I could only name 34 real shells I'm confident fit the scope's In rules, so I left the rest out rather than pad the list with guesses. The sub-kinds are all covered, but the deep tier is thin.
+
+
+--- haiku call, 11s, exit 0, prompt 3182 chars, stdout 812 chars
+[11:21:45] [{"guess": "ksh88", "member": true, "name": "ksh88", "tier": "heisenbug", "why": "The 1988 AT&T Korn shell release, a named Korn-family version listed in the scope, but few players would name it specifically."}, {"guess": "Thompson shell", "member": true, "name": "Thompson shell", "tier": "heisenbug", "why": "Ken Thompson's original Unix shell (sh v1), a historical Unix shell named in the scope's examples."}, {"guess": "Mashey shell", "member": true, "name": "Mashey shell", "tier": "heisenbug", "why": "The PWB shell by John Mashey, a historical Unix shell named in the scope's examples."}, {"guess": "Hilbish", "member": true, "name": "Hilbish", "tier": "heisenbug", "why": "A Go-based interactive shell with Lua scripting, named by its project and not excluded by any Out ruling, but niche."}]
+
+

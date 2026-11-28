@@ -1,0 +1,368 @@
+{
+ "id": "hypervisor",
+ "prompt": "Name a hypervisor",
+ "accepts": "a named hypervisor or virtual machine monitor software.",
+ "answers": [
+  {
+   "name": "KVM",
+   "aliases": [
+    "Kernel-based Virtual Machine",
+    "Kernel Virtual Machine",
+    "Linux KVM"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Xen",
+   "aliases": [
+    "Xen Project",
+    "Xen hypervisor"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "VirtualBox",
+   "aliases": [
+    "vbox",
+    "Oracle VirtualBox",
+    "Oracle VM VirtualBox"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "VMware ESXi",
+   "aliases": [
+    "ESX",
+    "ESXi",
+    "VMware ESX",
+    "vSphere ESXi"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Hyper-V",
+   "aliases": [
+    "Microsoft Hyper-V"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "QEMU",
+   "aliases": [
+    "Quick Emulator"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "bhyve",
+   "aliases": [
+    "FreeBSD bhyve"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Xvisor",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Firecracker",
+   "aliases": [
+    "AWS Firecracker",
+    "Firecracker VMM"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Parallels Desktop",
+   "aliases": [
+    "Parallels",
+    "Parallels Desktop for Mac"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Windows Virtual PC",
+   "aliases": [
+    "Virtual PC",
+    "Microsoft Virtual PC"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "VMware Workstation",
+   "aliases": [
+    "VMware Workstation Pro",
+    "Workstation Pro"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "VMware Player",
+   "aliases": [
+    "Workstation Player",
+    "VMware Workstation Player"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "VMware Fusion",
+   "aliases": [
+    "Fusion",
+    "VMware Fusion Pro"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Microsoft Virtual Server",
+   "aliases": [
+    "Virtual Server",
+    "MS Virtual Server"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Citrix XenServer",
+   "aliases": [
+    "XenServer",
+    "Citrix Hypervisor"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "XCP-ng",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Oracle VM Server",
+   "aliases": [
+    "Oracle VM",
+    "OVM Server",
+    "OVM"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "z/VM",
+   "aliases": [
+    "IBM z/VM"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "ACRN",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Jailhouse",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "NVMM",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Hafnium",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cloud Hypervisor",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "AWS Nitro hypervisor",
+   "aliases": [
+    "AWS Nitro",
+    "Nitro",
+    "Nitro Hypervisor"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "VMware ESX Server",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "PowerVM",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Parallels Workstation",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "pKVM",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "HAXM",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bareflank",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "VM/370",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PikeOS",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "crosvm",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Nutanix AHV",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "VMware Server",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Virtual Iron",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "xhyve",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "QNX Hypervisor",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "VM/ESA",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "CP-67",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "lguest",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "NOVA microhypervisor",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Muen",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "NOVA",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "VMware GSX Server",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "IBM PowerKVM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sun xVM Server",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Xen Cloud Platform",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "XenExpress",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Wind River Helix",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "INTEGRITY Multivisor",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "vmm(4)",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gunyah",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "OKL4",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "XtratuM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "LynxSecure",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CP-40",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Logical Domains",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "HP Integrity VM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Denali",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

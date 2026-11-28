@@ -1,0 +1,25 @@
+{
+  "consensus-protocol": [
+    {
+      "name": "Caesar",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "leaderless generalized consensus protocol (Arun et al.); tlaplus spec directory named for it"
+    },
+    {
+      "name": "Chandra-Toueg",
+      "aliases": [],
+      "judge": "race",
+      "why": "failure-detector based consensus, named in scope; tlaplus detector_chan96 spec"
+    },
+    {
+      "name": "ABA",
+      "aliases": [
+        "Asynchronous Binary Agreement"
+      ],
+      "judge": "race",
+      "confidence": "low",
+      "why": "asynchronous Byzantine binary agreement; a subprotocol of HoneyBadgerBFT and the acronym collides with the ABA problem, so a person decides"
+    }
+  ]
+}

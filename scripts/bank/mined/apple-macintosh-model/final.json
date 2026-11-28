@@ -1,0 +1,190 @@
+{
+ "apple-macintosh-model": [
+  {
+   "name": "Macintosh 128K",
+   "aliases": [
+    "mac128"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Macintosh 512K",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Macintosh Plus",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Macintosh SE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Macintosh SE/30",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Macintosh Classic",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Macintosh Classic II",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Macintosh Color Classic",
+   "aliases": [
+    "Color Classic"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Macintosh Color Classic II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macintosh XL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Macintosh II",
+   "aliases": [
+    "macii",
+    "maciid"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Macintosh IIci",
+   "aliases": [
+    "maciici"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Macintosh IIfx",
+   "aliases": [
+    "maciifx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macintosh IIvx",
+   "aliases": [
+    "maciivx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macintosh LC",
+   "aliases": [
+    "maclc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Macintosh LC III",
+   "aliases": [
+    "maclc3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Quadra 605",
+   "aliases": [
+    "Macintosh Quadra 605",
+    "macquadra605"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quadra 630",
+   "aliases": [
+    "Macintosh Quadra 630",
+    "macquadra630"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quadra 700",
+   "aliases": [
+    "Macintosh Quadra 700",
+    "macquadra700"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Quadra 800",
+   "aliases": [
+    "Macintosh Quadra 800",
+    "macquadra800"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Macintosh Portable",
+   "aliases": [
+    "macprtb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iMac G3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Power Mac G3",
+   "aliases": [
+    "Power Macintosh G3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Macintosh 512Ke",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Power Mac G4 Cube",
+   "aliases": [
+    "Power Macintosh G4 Cube"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "iMac",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MacBook Air",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Performa 6400",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ],
+ "_context": {
+  "apple-macintosh-model": [
+   "Macintosh",
+   "Apple",
+   "Mac"
+  ]
+ }
+}

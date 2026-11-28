@@ -1,0 +1,22 @@
+{
+  "hypervisor": [
+    {"name": "Jailhouse", "aliases": [], "judge": "leak", "why": "memory, not in batch: separation partitioning hypervisor for Linux (scope: separation kernels)"},
+    {"name": "NVMM", "aliases": [], "judge": "leak", "why": "memory, not in batch: NetBSD kernel virtualisation module (scope: kernel-integrated)"},
+    {"name": "Hafnium", "aliases": [], "judge": "leak", "why": "memory, not in batch: Arm secure-world partition manager (scope example)"},
+    {"name": "Cloud Hypervisor", "aliases": [], "judge": "leak", "why": "memory, not in batch: Rust VMM on KVM (scope: microVM and device monitors)"},
+    {"name": "Xvisor", "aliases": [], "judge": "leak", "why": "memory, not in batch: open-source embedded type 1 hypervisor"},
+    {"name": "Parallels Desktop", "aliases": [], "judge": "npe", "why": "memory, not in batch: closed-source type 2 hypervisor for macOS (scope example)"},
+    {"name": "Windows Virtual PC", "aliases": [], "judge": "npe", "why": "memory, not in batch: closed-source Microsoft type 2 hypervisor (scope example)"},
+    {"name": "Bareflank", "aliases": [], "judge": "race", "why": "memory, not in batch: C++ microhypervisor framework (scope example)"},
+    {"name": "VM/370", "aliases": [], "judge": "race", "why": "memory, not in batch: IBM CP/CMS hypervisor for System/370 (scope: historical)"},
+    {"name": "CP-67", "aliases": [], "judge": "heisenbug", "why": "memory, not in batch: IBM hypervisor for System/360-67, VM/370's predecessor (scope: historical)"},
+    {"name": "PikeOS", "aliases": [], "judge": "race", "why": "memory, not in batch: SYSGO separation kernel hypervisor (scope: type 1)"},
+    {"name": "Denali", "aliases": [], "judge": "heisenbug", "why": "memory, not in batch: early paravirtualising VMM from a 2002 paper (scope: historical)"},
+    {"name": "lguest", "aliases": [], "judge": "heisenbug", "why": "memory, not in batch: Linux's teaching hypervisor (scope: historical)"},
+    {"name": "NOVA microhypervisor", "aliases": [], "judge": "heisenbug", "why": "memory, not in batch: TU Dresden microhypervisor (scope: separation kernels and microhypervisors)"},
+    {"name": "Muen", "aliases": [], "judge": "heisenbug", "why": "memory, not in batch: verified x86 separation kernel (scope: separation kernels)"},
+    {"name": "VMware Workstation", "aliases": ["VMware Workstation Pro"], "judge": "npe", "why": "memory, not in batch: closed-source type 2 hosted hypervisor (scope: type 2)"},
+    {"name": "AWS Nitro hypervisor", "aliases": [], "judge": "leak", "why": "memory, not in batch: closed-source AWS cloud-vendor hypervisor (scope: cloud-vendor)"},
+    {"name": "crosvm", "aliases": [], "judge": "race", "why": "memory, not in batch: Google's Rust VMM for ChromeOS and Android (scope: microVM and device monitors)"}
+  ]
+}

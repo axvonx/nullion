@@ -1,0 +1,366 @@
+[
+ {
+  "name": "EPERM",
+  "aliases": [],
+  "sub_kind": "POSIX base",
+  "depth": "common"
+ },
+ {
+  "name": "ENOENT",
+  "aliases": [],
+  "sub_kind": "POSIX base",
+  "depth": "common"
+ },
+ {
+  "name": "EINTR",
+  "aliases": [],
+  "sub_kind": "POSIX base",
+  "depth": "common"
+ },
+ {
+  "name": "EIO",
+  "aliases": [],
+  "sub_kind": "POSIX base",
+  "depth": "common"
+ },
+ {
+  "name": "EACCES",
+  "aliases": [],
+  "sub_kind": "POSIX base",
+  "depth": "common"
+ },
+ {
+  "name": "EEXIST",
+  "aliases": [],
+  "sub_kind": "POSIX base",
+  "depth": "common"
+ },
+ {
+  "name": "EINVAL",
+  "aliases": [],
+  "sub_kind": "POSIX base",
+  "depth": "common"
+ },
+ {
+  "name": "EPIPE",
+  "aliases": [],
+  "sub_kind": "POSIX base",
+  "depth": "common"
+ },
+ {
+  "name": "ENOMEM",
+  "aliases": [],
+  "sub_kind": "POSIX base",
+  "depth": "common"
+ },
+ {
+  "name": "EBADF",
+  "aliases": [],
+  "sub_kind": "POSIX base",
+  "depth": "common"
+ },
+ {
+  "name": "ENOSPC",
+  "aliases": [],
+  "sub_kind": "Filesystem and storage",
+  "depth": "common"
+ },
+ {
+  "name": "EAGAIN",
+  "aliases": [
+   "EWOULDBLOCK"
+  ],
+  "sub_kind": "Processes and signals",
+  "depth": "common"
+ },
+ {
+  "name": "ECONNREFUSED",
+  "aliases": [],
+  "sub_kind": "Networking",
+  "depth": "common"
+ },
+ {
+  "name": "ETIMEDOUT",
+  "aliases": [],
+  "sub_kind": "Networking",
+  "depth": "common"
+ },
+ {
+  "name": "EADDRINUSE",
+  "aliases": [],
+  "sub_kind": "Networking",
+  "depth": "common"
+ },
+ {
+  "name": "EROFS",
+  "aliases": [],
+  "sub_kind": "Filesystem and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "EISDIR",
+  "aliases": [],
+  "sub_kind": "Filesystem and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "ENOTDIR",
+  "aliases": [],
+  "sub_kind": "Filesystem and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "ENOTEMPTY",
+  "aliases": [],
+  "sub_kind": "Filesystem and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "ELOOP",
+  "aliases": [],
+  "sub_kind": "Filesystem and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "ENAMETOOLONG",
+  "aliases": [],
+  "sub_kind": "Filesystem and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "EXDEV",
+  "aliases": [],
+  "sub_kind": "Filesystem and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "EDQUOT",
+  "aliases": [],
+  "sub_kind": "Filesystem and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "ETXTBSY",
+  "aliases": [],
+  "sub_kind": "Filesystem and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "ECONNRESET",
+  "aliases": [],
+  "sub_kind": "Networking",
+  "depth": "mid"
+ },
+ {
+  "name": "EHOSTUNREACH",
+  "aliases": [],
+  "sub_kind": "Networking",
+  "depth": "mid"
+ },
+ {
+  "name": "ENETUNREACH",
+  "aliases": [],
+  "sub_kind": "Networking",
+  "depth": "mid"
+ },
+ {
+  "name": "EINPROGRESS",
+  "aliases": [],
+  "sub_kind": "Networking",
+  "depth": "mid"
+ },
+ {
+  "name": "ECHILD",
+  "aliases": [],
+  "sub_kind": "Processes and signals",
+  "depth": "mid"
+ },
+ {
+  "name": "ESRCH",
+  "aliases": [],
+  "sub_kind": "Processes and signals",
+  "depth": "mid"
+ },
+ {
+  "name": "ENODEV",
+  "aliases": [],
+  "sub_kind": "Hardware and memory",
+  "depth": "mid"
+ },
+ {
+  "name": "ENXIO",
+  "aliases": [],
+  "sub_kind": "Hardware and memory",
+  "depth": "mid"
+ },
+ {
+  "name": "ENOKEY",
+  "aliases": [],
+  "sub_kind": "Keys and security",
+  "depth": "mid"
+ },
+ {
+  "name": "EKEYEXPIRED",
+  "aliases": [],
+  "sub_kind": "Keys and security",
+  "depth": "mid"
+ },
+ {
+  "name": "EKEYREVOKED",
+  "aliases": [],
+  "sub_kind": "Keys and security",
+  "depth": "mid"
+ },
+ {
+  "name": "ERESTARTSYS",
+  "aliases": [],
+  "sub_kind": "Processes and signals",
+  "depth": "deep"
+ },
+ {
+  "name": "ERESTARTNOHAND",
+  "aliases": [],
+  "sub_kind": "Processes and signals",
+  "depth": "deep"
+ },
+ {
+  "name": "ERESTARTNOINTR",
+  "aliases": [],
+  "sub_kind": "Processes and signals",
+  "depth": "deep"
+ },
+ {
+  "name": "ERESTART_RESTARTBLOCK",
+  "aliases": [],
+  "sub_kind": "Driver and kernel-internal",
+  "depth": "deep"
+ },
+ {
+  "name": "EPROBE_DEFER",
+  "aliases": [],
+  "sub_kind": "Driver and kernel-internal",
+  "depth": "deep"
+ },
+ {
+  "name": "EIOCBQUEUED",
+  "aliases": [],
+  "sub_kind": "Driver and kernel-internal",
+  "depth": "deep"
+ },
+ {
+  "name": "ENOIOCTLCMD",
+  "aliases": [],
+  "sub_kind": "Driver and kernel-internal",
+  "depth": "deep"
+ },
+ {
+  "name": "ENOTSUPP",
+  "aliases": [],
+  "sub_kind": "Driver and kernel-internal",
+  "depth": "deep"
+ },
+ {
+  "name": "EHWPOISON",
+  "aliases": [],
+  "sub_kind": "Hardware and memory",
+  "depth": "deep"
+ },
+ {
+  "name": "EMEDIUMTYPE",
+  "aliases": [],
+  "sub_kind": "Hardware and memory",
+  "depth": "deep"
+ },
+ {
+  "name": "ENOMEDIUM",
+  "aliases": [],
+  "sub_kind": "Hardware and memory",
+  "depth": "deep"
+ },
+ {
+  "name": "EBADFD",
+  "aliases": [],
+  "sub_kind": "Hardware and memory",
+  "depth": "deep"
+ },
+ {
+  "name": "EBADHANDLE",
+  "aliases": [],
+  "sub_kind": "NFS and protocol-internal",
+  "depth": "deep"
+ },
+ {
+  "name": "EBADCOOKIE",
+  "aliases": [],
+  "sub_kind": "NFS and protocol-internal",
+  "depth": "deep"
+ },
+ {
+  "name": "ESTALE",
+  "aliases": [],
+  "sub_kind": "NFS and protocol-internal",
+  "depth": "deep"
+ },
+ {
+  "name": "EKEYREJECTED",
+  "aliases": [],
+  "sub_kind": "Keys and security",
+  "depth": "deep"
+ },
+ {
+  "name": "ECANCELED",
+  "aliases": [],
+  "sub_kind": "Processes and signals",
+  "depth": "deep"
+ },
+ {
+  "name": "EOWNERDEAD",
+  "aliases": [],
+  "sub_kind": "Processes and signals",
+  "depth": "deep"
+ },
+ {
+  "name": "EILSEQ",
+  "aliases": [],
+  "sub_kind": "POSIX base",
+  "depth": "deep"
+ },
+ {
+  "name": "EOVERFLOW",
+  "aliases": [],
+  "sub_kind": "POSIX base",
+  "depth": "deep"
+ },
+ {
+  "name": "EUCLEAN",
+  "aliases": [],
+  "sub_kind": "Filesystem and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "EREMOTEIO",
+  "aliases": [],
+  "sub_kind": "Hardware and memory",
+  "depth": "deep"
+ },
+ {
+  "name": "EDEADLK",
+  "aliases": [
+   "EDEADLOCK"
+  ],
+  "sub_kind": "Processes and signals",
+  "depth": "deep"
+ },
+ {
+  "name": "ENOTRECOVERABLE",
+  "aliases": [],
+  "sub_kind": "Processes and signals",
+  "depth": "deep"
+ },
+ {
+  "name": "ENOLINK",
+  "aliases": [],
+  "sub_kind": "Networking",
+  "depth": "deep"
+ }
+]

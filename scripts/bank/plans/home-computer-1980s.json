@@ -1,0 +1,104 @@
+{
+ "listings": [
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/commodore",
+   "type": "file"
+  },
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/apple",
+   "type": "file"
+  },
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/atari",
+   "type": "file"
+  },
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/acorn",
+   "type": "file"
+  },
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/sinclair",
+   "type": "file"
+  },
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/nec",
+   "type": "file"
+  },
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/sharp",
+   "type": "file"
+  },
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/sega",
+   "type": "file"
+  },
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/ibm",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "Amiga",
+  "Atari ST",
+  "Spectrum",
+  "Macintosh",
+  "Commodore",
+  "Acorn",
+  "Sinclair",
+  "Amstrad",
+  "MSX"
+ ],
+ "trees": [
+  "src/linux",
+  "kernel"
+ ],
+ "covers": {
+  "8-bit home micros (US)": [
+   "mamedev/mame/src/mame/commodore",
+   "mamedev/mame/src/mame/apple",
+   "mamedev/mame/src/mame/atari"
+  ],
+  "8-bit home micros (Europe)": [
+   "mamedev/mame/src/mame/sinclair",
+   "mamedev/mame/src/mame/acorn",
+   "mamedev/mame/src/mame/commodore"
+  ],
+  "8-bit home micros (Japan and Eastern bloc)": [
+   "mamedev/mame/src/mame/nec",
+   "mamedev/mame/src/mame/sharp",
+   "mamedev/mame/src/mame/sinclair"
+  ],
+  "16-bit home machines": [
+   "mamedev/mame/src/mame/commodore",
+   "mamedev/mame/src/mame/atari",
+   "mamedev/mame/src/mame/apple",
+   "mamedev/mame/src/mame/acorn"
+  ],
+  "Home-oriented business machines": [
+   "mamedev/mame/src/mame/ibm",
+   "mamedev/mame/src/mame/apple"
+  ],
+  "Early personal and hobby computers sold to households": [
+   "mamedev/mame/src/mame/apple",
+   "mamedev/mame/src/mame/commodore"
+  ],
+  "Games and home systems marketed as computers": [
+   "mamedev/mame/src/mame/sega",
+   "mamedev/mame/src/mame/atari"
+  ]
+ },
+ "context": [
+  "computer",
+  "microcomputer",
+  "home computer"
+ ]
+}

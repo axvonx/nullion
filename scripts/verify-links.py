@@ -14,6 +14,7 @@ design/links/check-cache.json so re-runs only fetch new URLs.
 """
 import concurrent.futures
 import glob
+import http.client
 import json
 import pathlib
 import sys
@@ -50,6 +51,10 @@ def fetch(url: str) -> tuple[int, bytes]:
             if e.code != 429 and e.code < 500:
                 return e.code, b""
             time.sleep(2 ** attempt + (float(e.headers.get("Retry-After") or 0)))
+        except (urllib.error.URLError, http.client.HTTPException, ConnectionError, TimeoutError, ValueError):
+            # A reset, a timeout or a garbled reply (bad chunked encoding raises ValueError): the host misbehaved,
+            # which says nothing about the link. Retried, then left unchecked like a throttle.
+            time.sleep(2 ** attempt)
     raise Throttled(url)
 
 

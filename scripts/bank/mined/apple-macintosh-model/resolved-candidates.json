@@ -1,0 +1,36 @@
+{
+  "apple-macintosh-model": [
+    {
+      "name": "Macintosh 512Ke",
+      "aliases": [],
+      "judge": "leak",
+      "why": "Apple's enhanced 512K (1986), with its own Wikipedia article in Category:Compact Macintosh (batch-00.txt line 337); the scope's In rule covers it as a shipped model that history names, and Mac historians know it"
+    },
+    {
+      "name": "Power Mac G4 Cube",
+      "aliases": [
+        "Power Macintosh G4 Cube"
+      ],
+      "judge": "npe",
+      "why": "a real Apple model that appears in no mined source, so the memory-only evidence stands; the scope lists it as an npe example, and the spelled-out Power Macintosh form is Apple's own spelling variant"
+    },
+    {
+      "name": "iMac",
+      "aliases": [],
+      "judge": "off-by-one",
+      "why": "a line name Apple used as the model name (scope In rule; scope lists it as an off-by-one example); no mined source, memory-only evidence stands"
+    },
+    {
+      "name": "MacBook Air",
+      "aliases": [],
+      "judge": "off-by-one",
+      "why": "a line name Apple used as the model name (scope In rule; scope lists it as an off-by-one example); no mined source, memory-only evidence stands"
+    },
+    {
+      "name": "Performa 6400",
+      "aliases": [],
+      "judge": "leak",
+      "why": "a specific modular 68k model, not the bare Performa series name (scope Out excludes only the bare series); the scope lists it as a leak example"
+    }
+  ]
+}

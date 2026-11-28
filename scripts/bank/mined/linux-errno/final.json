@@ -1,0 +1,777 @@
+{
+ "linux-errno": [
+  {
+   "name": "E2BIG",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EACCES",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EAGAIN",
+   "aliases": [
+    "EWOULDBLOCK"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EBADF",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EBUSY",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ECHILD",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EDOM",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EEXIST",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EFAULT",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EFBIG",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EINTR",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EINVAL",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EIO",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EISDIR",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EMFILE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EMLINK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENFILE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENODEV",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ENOENT",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ENOEXEC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENOMEM",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ENOSPC",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ENOTDIR",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ENOTTY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENXIO",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EPERM",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EPIPE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ERANGE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EROFS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ESPIPE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ESRCH",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ETXTBSY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EXDEV",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EADDRINUSE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EADDRNOTAVAIL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EADV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EAFNOSUPPORT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EALREADY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EBADE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBADFD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EBADMSG",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EBADR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBADRQC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBADSLT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBFONT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECANCELED",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ECHRNG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECOMM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECONNABORTED",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ECONNREFUSED",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ECONNRESET",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EDEADLK",
+   "aliases": [
+    "EDEADLOCK"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EDESTADDRREQ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EDOTDOT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EDQUOT",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EFSBADCRC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EFSCORRUPTED",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EHOSTDOWN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EHOSTUNREACH",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EHWPOISON",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EIDRM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EILSEQ",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "EINPROGRESS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EISCONN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EISNAM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EKEYEXPIRED",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EKEYREJECTED",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EKEYREVOKED",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EL2HLT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EL2NSYNC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EL3HLT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EL3RST",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELIBACC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELIBBAD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELIBEXEC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELIBMAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELIBSCN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELNRNG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELOOP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EMEDIUMTYPE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EMSGSIZE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EMULTIHOP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENAMETOOLONG",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ENAVAIL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENETDOWN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENETRESET",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENETUNREACH",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ENOANO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENOBUFS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENOCSI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENODATA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENOKEY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENOLCK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENOLINK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENOMEDIUM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENOMSG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENONET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENOPKG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENOPROTOOPT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENOSR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENOSTR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENOSYS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ENOTCONN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENOTEMPTY",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ENOTNAM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENOTRECOVERABLE",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "ENOTSOCK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENOTUNIQ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EOPNOTSUPP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EOVERFLOW",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "EOWNERDEAD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EPROTO",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EPROTONOSUPPORT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EPROTOTYPE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EREMCHG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EREMOTE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EREMOTEIO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ERESTART",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ESHUTDOWN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ESOCKTNOSUPPORT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ESRMNT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ESTALE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ESTRPIPE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ETIME",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ETIMEDOUT",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EUCLEAN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EUNATCH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EXFULL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBADCOOKIE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBADHANDLE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EBADTYPE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EIOCBQUEUED",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EJUKEBOX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ENOGRACE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ENOIOCTLCMD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ENOPARAM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ENOTSUPP",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ENOTSYNC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EOPENSTALE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EPROBE_DEFER",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ERECALLCONFLICT",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "ERESTARTNOHAND",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ERESTARTNOINTR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ERESTARTSYS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ERESTART_RESTARTBLOCK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ESERVERFAULT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ETOOSMALL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ENOTBLK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EPFNOSUPPORT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ERFKILL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ETOOMANYREFS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EUSERS",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "linux-errno": [
+   "errno"
+  ]
+ }
+}

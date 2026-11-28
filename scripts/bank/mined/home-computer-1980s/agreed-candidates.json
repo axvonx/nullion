@@ -1,0 +1,166 @@
+{
+ "home-computer-1980s": [
+  {
+   "name": "Commodore 64",
+   "aliases": [
+    "c64",
+    "C64"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ZX Spectrum",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple II",
+   "aliases": [
+    "apple2"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Commodore PET",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "VIC-20",
+   "aliases": [
+    "vic10"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Commodore Plus/4",
+   "aliases": [
+    "plus4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Atari ST",
+   "aliases": [
+    "Atari 520ST"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Acorn Electron",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BBC Micro",
+   "aliases": [
+    "bbc",
+    "bbcb",
+    "BBC",
+    "BBC Model B"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Acorn Archimedes",
+   "aliases": [
+    "aa310",
+    "A310"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Acorn Atom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sinclair QL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Timex Sinclair 1000",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Elwro 800 Junior",
+   "aliases": [
+    "elwro800",
+    "Elwro 800"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NEC PC-6001",
+   "aliases": [
+    "pc6001"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NEC PC-8801",
+   "aliases": [
+    "pc8801"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sharp MZ-700",
+   "aliases": [
+    "mz700"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp MZ-2500",
+   "aliases": [
+    "mz2500"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp X1",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sharp X68000",
+   "aliases": [
+    "x68k",
+    "X68000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple IIgs",
+   "aliases": [
+    "apple2gs",
+    "Apple 2GS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Macintosh 128K",
+   "aliases": [
+    "mac128",
+    "Mac 128K"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pravetz 8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple I",
+   "aliases": [
+    "apple1",
+    "Apple 1"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

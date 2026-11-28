@@ -1,0 +1,86 @@
+[
+ {
+  "name": "AC-MiniTest",
+  "a": {
+   "name": "AC-MiniTest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AC-MiniTest (Repology hackage category Testing, line 2)",
+   "why": "minimal Haskell test library that runs and reports tests"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HTF",
+  "a": {
+   "name": "HTF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTF (Repology hackage category Testing, line 11)",
+   "why": "the Haskell Test Framework: discovery, runner and reporting"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tasty-bdd",
+  "a": {
+   "name": "tasty-bdd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tasty-bdd (Repology hackage category Test, line 463)",
+   "why": "behaviour-driven test framework for Haskell, built on tasty"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "polysemy-test",
+  "a": {
+   "name": "polysemy-test",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "polysemy-test (Repology hackage category Test, line 450)",
+   "why": "test framework for Polysemy-based Haskell code"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "test-framework",
+  "a": null,
+  "b": {
+   "name": "test-framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "test-framework (Repology hackage Testing)",
+   "why": "Haskell runner combining HUnit and QuickCheck"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "skeletest",
+  "a": null,
+  "b": {
+   "name": "skeletest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "skeletest (Repology hackage Testing)",
+   "why": "Haskell test framework with its own runner"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Test Template Framework",
+  "a": null,
+  "b": {
+   "name": "Test Template Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Test Template Framework (Wikipedia article title)",
+   "why": "formal-methods test framework, deep internals"
+  },
+  "batch": "batch-04.txt"
+ }
+]

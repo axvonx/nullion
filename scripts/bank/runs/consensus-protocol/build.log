@@ -1,0 +1,65 @@
+drafted scripts/bank/scopes/consensus-protocol.md (LLM draft: the owner vetoes)
+
+== pipeline consensus-protocol: scripts/bank/pipeline.py consensus-protocol
+[consensus-protocol] plan: running...
+[consensus-protocol] plan: done in 645s
+[consensus-protocol] harvest: running...
+
+PIPELINE FAILED: harvest produced 3 lines in 1 batches: the plan's sources are too thin
+
+== pipeline consensus-protocol: scripts/bank/pipeline.py consensus-protocol
+[consensus-protocol] plan: done (skipped)
+[consensus-protocol] harvest: running...
+
+PIPELINE FAILED: harvest produced 3 lines in 1 batches: the plan's sources are too thin
+!! consensus-protocol: its plan's sources failed at harvest (harvest produced 3 lines in 1 batches: the plan's sources are too thin); redrafting the plan once
+
+== pipeline consensus-protocol (new plan): scripts/bank/pipeline.py consensus-protocol --from plan --force
+[consensus-protocol] plan: running...
+[consensus-protocol] plan: done in 503s
+[consensus-protocol] harvest: running...
+[consensus-protocol] harvest: done in 2s
+[consensus-protocol] filter: running...
+  consensus-protocol: batch-00.a: 13 kept
+  consensus-protocol: batch-00.b: 16 kept
+[consensus-protocol] filter: done in 51s
+[consensus-protocol] compare: running...
+[consensus-protocol] compare: done in 0s
+[consensus-protocol] escalate: running...
+[consensus-protocol] escalate: done in 23s
+[consensus-protocol] merge: running...
+[consensus-protocol] merge: done in 9s
+[consensus-protocol] obvious: running...
+[consensus-protocol] obvious: done in 29s
+[consensus-protocol] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 29/58 real probe answers playable (50%); 0 Inbox-only, 29 added to the Inbox; misses: Zyzzyva, Snowball, Cheap Paxos, Phase King, Generalized Paxos, Bullshark, Streamlet, Vertical Paxos, Snowflake, Snowman, Phase Queen, Ouroboros Crypsinous ... (design/recall/consensus-protocol-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! consensus-protocol: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox consensus-protocol: scripts/bank/promote-inbox.py consensus-protocol
+consensus-protocol: 30 promoted
+30 Inbox lines promoted
+
+== pipeline consensus-protocol (from recall): scripts/bank/pipeline.py consensus-protocol --from recall
+[consensus-protocol] plan: done (skipped)
+[consensus-protocol] harvest: done (skipped)
+[consensus-protocol] filter: done (skipped)
+[consensus-protocol] compare: done (skipped)
+[consensus-protocol] escalate: done (skipped)
+[consensus-protocol] merge: done (skipped)
+[consensus-protocol] obvious: done (skipped)
+[consensus-protocol] recall: running...
+[consensus-protocol] recall: done in 7s
+[consensus-protocol] dupes: running...
+[consensus-protocol] dupes: done in 0s
+[consensus-protocol] links: running...
+[consensus-protocol] links: done in 62s
+[consensus-protocol] precision: running...
+[consensus-protocol] precision: done in 36s
+[consensus-protocol] report: running...
+[consensus-protocol] report: done in 0s
+[consensus-protocol] COMPLETE (still status: draft). Report: bank/reports/consensus-protocol.md
+[consensus-protocol] NEEDS A LOOK: link coverage: 15/68 answers have a verified link (22%); prompt link yes
+[consensus-protocol] NEEDS A LOOK: scripts/bank/plans/consensus-protocol.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[consensus-protocol] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Bosco; Disk Paxos, CASPaxos, Flexible Paxos): the owner vets them
+[consensus-protocol] NEEDS A LOOK: scripts/bank/obvious-draft/consensus-protocol.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

@@ -1,0 +1,25 @@
+{
+ "id": "cryptographic-attack",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T17:23:48+00:00",
+   "seconds": 494,
+   "finished": "2026-11-28T17:32:02+00:00"
+  },
+  "harvest": {
+   "status": "failed",
+   "started": "2026-11-28T17:32:02+00:00",
+   "seconds": 490,
+   "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py cryptographic-attack` exited 1: e \"/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py\", line 1383, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        context=self._context)\n                        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py\", line 1338, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [Errno 54] Connection reset by peer>"
+  }
+ },
+ "gates": {},
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/cryptographic-attack.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted"
+}

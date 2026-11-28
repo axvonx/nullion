@@ -1,0 +1,86 @@
+{
+ "listings": [
+  {
+   "repo": "libvirt/libvirt",
+   "path": "src",
+   "type": "dir"
+  }
+ ],
+ "repology": [
+  {
+   "repo": "pkgsrc_current",
+   "category": "emulators"
+  },
+  {
+   "repo": "liguros_develop",
+   "category": "app-emulation"
+  },
+  {
+   "repo": "opensuse_tumbleweed",
+   "category": "System/Emulators/PC"
+  }
+ ],
+ "heads": [
+  "hypervisor",
+  "virtual machine monitor"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/illumos-gate",
+  "src/xnu",
+  "src/windows-driver-docs"
+ ],
+ "covers": {
+  "type 1 (bare metal)": [
+   "kernel",
+   "src/windows-driver-docs",
+   "libvirt/libvirt/src"
+  ],
+  "type 2 (hosted)": [
+   "libvirt/libvirt/src",
+   "pkgsrc_current/emulators",
+   "opensuse_tumbleweed/System/Emulators/PC"
+  ],
+  "kernel-integrated": [
+   "src/linux",
+   "src/freebsd",
+   "src/illumos-gate",
+   "src/xnu",
+   "libvirt/libvirt/src"
+  ],
+  "separation kernels and microhypervisors": [
+   "kernel",
+   "src/linux",
+   "src/windows-driver-docs"
+  ],
+  "microVM and device monitors": [
+   "libvirt/libvirt/src",
+   "src/linux",
+   "kernel"
+  ],
+  "emulator-hypervisors": [
+   "libvirt/libvirt/src",
+   "pkgsrc_current/emulators",
+   "liguros_develop/app-emulation"
+  ],
+  "cloud-vendor hypervisors": [
+   "libvirt/libvirt/src",
+   "kernel",
+   "src/windows-driver-docs"
+  ],
+  "historical": [
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ]
+ },
+ "context": [
+  "hypervisor",
+  "virtual machine monitor",
+  "virtualization",
+  "virtual machine",
+  "VMM"
+ ]
+}

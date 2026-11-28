@@ -1,0 +1,61 @@
+{
+ "unix-shell": [
+  {
+   "name": "klish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "a CLI shell framework for embedded gear; it reads and runs commands, but it is closer to a framework than a shell in its own right, and the evidence is one package name"
+  },
+  {
+   "name": "lshell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Limited Shell, a standalone restricted login shell with its own project name (not rbash's restricted mode)"
+  },
+  {
+   "name": "bosh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "a Bourne-style shell with its own name in the FreeBSD shells category"
+  },
+  {
+   "name": "psh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "in the shells category on two systems, but the evidence is package names only and I cannot confirm what it is; a person should check it"
+  },
+  {
+   "name": "ibsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "in the FreeBSD shells category, but the evidence is a package name only and its nature as a shell is unconfirmed"
+  },
+  {
+   "name": "etsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "an enhanced tcsh fork with its own name, which the scope counts"
+  },
+  {
+   "name": "mpibash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "a bash variant with its own name (built for MPI), which the scope counts as a fork"
+  },
+  {
+   "name": "mrsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "a minimal Bourne-style shell with its own name, in the liguros app-shells category"
+  },
+  {
+   "name": "fizsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "a zsh fork with its own name, which the scope counts"
+  }
+ ]
+}

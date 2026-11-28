@@ -1,0 +1,254 @@
+{
+ "dynamic-programming-problem": [
+  {
+   "name": "edit distance",
+   "aliases": [
+    "minimum edit distance"
+   ],
+   "judge": "off-by-one",
+   "evidence": "edit_distance (Python, C++, llvm); minimum_edit_distance (C++)",
+   "why": "scope example, everyone names it"
+  },
+  {
+   "name": "longest common subsequence",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "longest_common_subsequence (Python, C++, Rust)",
+   "why": "scope example, textbook classic"
+  },
+  {
+   "name": "0/1 knapsack",
+   "aliases": [
+    "0-1 knapsack",
+    "knapsack"
+   ],
+   "judge": "off-by-one",
+   "evidence": "0_1_knapsack (C++); knapsack (Python, Rust)",
+   "why": "scope knapsack classic"
+  },
+  {
+   "name": "unbounded knapsack",
+   "aliases": [
+    "unbounded 0-1 knapsack"
+   ],
+   "judge": "race",
+   "evidence": "unbounded_0_1_knapsack (C++)",
+   "why": "scope example, distinct variant"
+  },
+  {
+   "name": "subset sum",
+   "aliases": [
+    "sum of subset",
+    "subset sum dynamic"
+   ],
+   "judge": "leak",
+   "evidence": "subset_sum (Rust); subset_sum_dynamic (C++); sum_of_subset (Python)",
+   "why": "scope example, systems people know"
+  },
+  {
+   "name": "partition problem",
+   "aliases": [
+    "minimum partition"
+   ],
+   "judge": "race",
+   "evidence": "partition_problem (C++); minimum_partition (Python)",
+   "why": "scope example, specialist recognition"
+  },
+  {
+   "name": "coin change",
+   "aliases": [
+    "minimum coin change"
+   ],
+   "judge": "off-by-one",
+   "evidence": "coin_change (C++, Rust); minimum_coin_change (Python)",
+   "why": "scope example, very common"
+  },
+  {
+   "name": "rod cutting",
+   "aliases": [
+    "cut rod"
+   ],
+   "judge": "off-by-one",
+   "evidence": "rod_cutting (Python, Rust); cut_rod (C++)",
+   "why": "scope example, CLRS classic"
+  },
+  {
+   "name": "egg dropping problem",
+   "aliases": [
+    "egg dropping puzzle"
+   ],
+   "judge": "npe",
+   "evidence": "egg_dropping (Python, Rust); egg_dropping_puzzle (C++)",
+   "why": "scope example, interview-known"
+  },
+  {
+   "name": "word break",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "word_break (Python, C++, Rust)",
+   "why": "scope example, moderately known"
+  },
+  {
+   "name": "matrix chain multiplication",
+   "aliases": [
+    "matrix chain multiply",
+    "matrix chain order"
+   ],
+   "judge": "race",
+   "evidence": "matrix_chain_multiplication (C++); matrix_chain_multiply (Rust)",
+   "why": "scope example, CLRS named"
+  },
+  {
+   "name": "optimal binary search tree",
+   "aliases": [
+    "optimal bst"
+   ],
+   "judge": "leak",
+   "evidence": "optimal_binary_search_tree (Python); optimal_bst (Rust)",
+   "why": "scope example, domain people know"
+  },
+  {
+   "name": "Floyd–Warshall",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "floyd_warshall (Python, C++); graphs_floyd_warshall (Python)",
+   "why": "scope example, widely taught"
+  },
+  {
+   "name": "Bellman–Ford",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bellman_ford (C++, Python graphs)",
+   "why": "scope example, graph systems people know"
+  },
+  {
+   "name": "Viterbi algorithm",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "viterbi (Python)",
+   "why": "scope example, NLP and speech known"
+  },
+  {
+   "name": "Smith–Waterman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "smith_waterman (Python, Rust)",
+   "why": "scope example, bioinformatics specialists"
+  },
+  {
+   "name": "Needleman–Wunsch",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "needleman_wunsch (Python)",
+   "why": "scope example, bioinformatics known"
+  },
+  {
+   "name": "longest palindromic subsequence",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "longest_palindromic_subsequence (Python, C++)",
+   "why": "scope sub-kind, moderately known"
+  },
+  {
+   "name": "longest increasing subsequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "longest_increasing_subsequence (Python, C++, Rust)",
+   "why": "scope example, deep internals"
+  },
+  {
+   "name": "longest common substring",
+   "aliases": [
+    "longest common string"
+   ],
+   "judge": "leak",
+   "evidence": "longest_common_substring (Python, Rust); longest_common_string (C++)",
+   "why": "distinct named DP problem"
+  },
+  {
+   "name": "shortest common supersequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shortest_common_supersequence (C++)",
+   "why": "LCS-family named problem, deep"
+  },
+  {
+   "name": "palindrome partitioning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "palindrome_partitioning (Python, C++, Rust)",
+   "why": "named DP problem, deep"
+  },
+  {
+   "name": "wildcard matching",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wildcard_matching (Python)",
+   "why": "named string DP problem"
+  },
+  {
+   "name": "regex matching",
+   "aliases": [
+    "regex match"
+   ],
+   "judge": "race",
+   "evidence": "regex_match (Python)",
+   "why": "named string DP problem"
+  },
+  {
+   "name": "integer partition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "integer_partition (Python, Rust)",
+   "why": "counting problem, deep internals"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Viterbi algorithm",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "viterbi (Python)",
+   "why": "feels obscure, widely used in NLP"
+  },
+  {
+   "name": "Needleman–Wunsch",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "needleman_wunsch (Python)",
+   "why": "bioinformatics name players reach for"
+  },
+  {
+   "name": "egg dropping problem",
+   "aliases": [
+    "egg dropping puzzle"
+   ],
+   "judge": "npe",
+   "evidence": "egg_dropping (Python, Rust); egg_dropping_puzzle (C++)",
+   "why": "sounds clever, well-known puzzle"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "integer partition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "integer_partition (Python, Rust)",
+   "why": "delightfully obscure counting problem"
+  },
+  {
+   "name": "shortest common supersequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shortest_common_supersequence (C++)",
+   "why": "LCS dual, rarely named"
+  },
+  {
+   "name": "palindrome partitioning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "palindrome_partitioning (Python, C++, Rust)",
+   "why": "deep cut, minimum-cut DP"
+  }
+ ]
+}

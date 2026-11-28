@@ -1,0 +1,151 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: consensus, agreement.
+
+## consensus-protocol
+
+16 candidates; 2 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Paxos | 0 | 29 | 83 | 0.80 | npe | counts | off-by-one | — |
+| Multi-Paxos | 0 | 3 | 15 | 0.80 | npe | counts | leak | — |
+| Raft | 0 | 67 | 87 | 0.80 | npe | counts | off-by-one | — |
+| ABA | 0 | 3 | 5 | 0.66 | race | judge | race | — |
+| Fast Paxos | 0 | 1 | 6 | 0.48 | leak | judge | leak | — |
+| Bosco | 0 | 1 | 2 | 0.36 | bitflip | pin | heisenbug | — |
+| Chandra-Toueg | 0 | 2 | 0 | 0.32 | race | judge | race | — |
+| EPaxos | 0 | 0 | 7 | 0.30 | leak | judge | leak | — |
+| Flexible Paxos | 0 | 0 | 4 | 0.23 | womm | pin | race | — |
+| Byzantine Paxos | 0 | 0 | 2 | 0.16 | race | judge | race | — |
+| Caesar | 0 | 0 | 2 | 0.16 | heisenbug | judge | heisenbug | — |
+| ParallelRaft | 0 | 0 | 1 | 0.10 | leak | judge | leak | — |
+| CASPaxos | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
+| Disk Paxos | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
+| M2Paxos ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Slush ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## consensus-protocol
+_Name a consensus protocol_
+
+Works on my machine:
+- [ ] Disk Paxos
+- [ ] Byzantine Paxos
+- [ ] CASPaxos
+- [ ] Flexible Paxos
+- [ ] other: 
+
+Bit Flip:
+- [ ] Bosco
+- [ ] Slush
+- [ ] ParallelRaft
+- [ ] Caesar
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 503 |
+| harvest | done | 2 |
+| filter | done | 51 |
+| compare | done | 0 |
+| escalate | done | 23 |
+| merge | done | 9 |
+| obvious | done | 29 |
+| recall | failed | 92 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 17/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-28 18:19 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/consensus-protocol.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Bosco; Disk Paxos, CASPaxos, Flexible Paxos): the owner vets them
+- scripts/bank/obvious-draft/consensus-protocol.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 13, pass B kept 16 of 111 harvested lines |
+| obvious coverage | PASS | 29/29 obvious answers accepted |
+| head recall | PASS | 58/58 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/consensus-protocol-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 15/68 answers have a verified link (22%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 17/20 with acceptable tier |
+| answer count | PASS | 68 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 3 | 3 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 23 | 23 |
+| Memory leak | 4 | 4 |
+| Race condition | 12 | 12 |
+| Heisenbug | 22 | 22 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 0.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## consensus-protocol
+_Name a consensus protocol_
+
+Works on my machine:
+- [ ] Disk Paxos
+- [ ] Byzantine Paxos
+- [ ] CASPaxos
+- [ ] Flexible Paxos
+- [ ] other: 
+
+Bit Flip:
+- [ ] Bosco
+- [ ] Slush
+- [ ] ParallelRaft
+- [ ] Caesar
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 503 |
+| harvest | done | 2 |
+| filter | done | 51 |
+| compare | done | 0 |
+| escalate | done | 23 |
+| merge | done | 9 |
+| obvious | done | 29 |
+| recall | done | 7 |
+| dupes | done | 0 |
+| links | done | 62 |
+| precision | done | 36 |
+| report | running |  |

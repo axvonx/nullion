@@ -1,0 +1,17 @@
+{
+ "womm_candidates": [
+  "DOM clobbering",
+  "Null byte injection",
+  "Frame injection",
+  "local file inclusion",
+  "LDAP injection",
+  "path traversal"
+ ],
+ "bitflip_candidates": [
+  "DOM clobbering",
+  "Frame injection",
+  "Null byte injection",
+  "command injection",
+  "LDAP injection"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "apple-macintosh-model": [
+    {"name": "Macintosh 128K", "aliases": ["mac128"], "judge": "off-by-one", "evidence": "Macintosh 128K (Wikipedia Category:Compact Macintosh); mac128 (mamedev/mame/src/mame/apple file names)", "why": "the original Macintosh, known to nearly everyone"},
+    {"name": "Macintosh 512K", "aliases": [], "judge": "npe", "evidence": "Macintosh 512K (Wikipedia Category:Compact Macintosh)", "why": "the first Mac with more memory, widely recalled"},
+    {"name": "Macintosh 512Ke", "aliases": [], "judge": "leak", "evidence": "Macintosh 512Ke (Wikipedia Category:Compact Macintosh)", "why": "the enhanced 512K, known to Mac historians"},
+    {"name": "Macintosh Plus", "aliases": [], "judge": "off-by-one", "evidence": "Macintosh Plus (Wikipedia Category:Compact Macintosh)", "why": "the classic 1986 compact Mac"},
+    {"name": "Macintosh SE", "aliases": [], "judge": "npe", "evidence": "Macintosh SE (Wikipedia Category:Compact Macintosh)", "why": "the expandable compact Mac, widely known"},
+    {"name": "Macintosh SE/30", "aliases": [], "judge": "leak", "evidence": "Macintosh SE/30 (Wikipedia Category:Compact Macintosh)", "why": "the 68030 SE, known to systems people and collectors"},
+    {"name": "Macintosh Classic", "aliases": [], "judge": "npe", "evidence": "Macintosh Classic (Wikipedia Category:Compact Macintosh)", "why": "the budget compact Mac, widely known"},
+    {"name": "Macintosh Classic II", "aliases": [], "judge": "leak", "evidence": "Macintosh Classic II (Wikipedia Category:Compact Macintosh)", "why": "the 68030 Classic, known to Mac people"},
+    {"name": "Macintosh Color Classic", "aliases": ["Color Classic"], "judge": "race", "evidence": "Macintosh Color Classic (Wikipedia Category:Compact Macintosh); Color Classic (Inbox)", "why": "the colour compact that specialists name first"},
+    {"name": "Macintosh Color Classic II", "aliases": [], "judge": "heisenbug", "evidence": "Macintosh Color Classic II (Wikipedia Category:Compact Macintosh)", "why": "a short-lived colour compact, deep internals only"},
+    {"name": "Macintosh XL", "aliases": [], "judge": "heisenbug", "evidence": "Macintosh XL (Wikipedia Category:Compact Macintosh)", "why": "the Lisa rebadged as a Mac, obscure"},
+    {"name": "Macintosh II", "aliases": ["macii"], "judge": "leak", "evidence": "macii (mamedev/mame/src/mame/apple file names)", "why": "the first modular Mac, known to systems people"},
+    {"name": "Macintosh IIci", "aliases": ["maciici"], "judge": "race", "evidence": "maciici (mamedev/mame/src/mame/apple file names)", "why": "the IIci, a specialist's first pick among the II line"},
+    {"name": "Macintosh IIfx", "aliases": ["maciifx"], "judge": "heisenbug", "evidence": "maciifx (mamedev/mame/src/mame/apple file names)", "why": "the fast II, deep internals only"},
+    {"name": "Macintosh IIvx", "aliases": ["maciivx"], "judge": "heisenbug", "evidence": "maciivx (mamedev/mame/src/mame/apple file names)", "why": "a late II-series model, deep internals only"},
+    {"name": "Macintosh LC", "aliases": ["maclc"], "judge": "race", "evidence": "maclc (mamedev/mame/src/mame/apple file names)", "why": "the low-cost colour Mac, specialists know it"},
+    {"name": "Macintosh LC III", "aliases": ["maclc3"], "judge": "heisenbug", "evidence": "maclc3 (mamedev/mame/src/mame/apple file names)", "why": "a late LC, deep internals only"},
+    {"name": "Quadra 605", "aliases": ["Macintosh Quadra 605"], "judge": "heisenbug", "evidence": "macquadra605 (mamedev/mame/src/mame/apple file names)", "why": "a low-end Quadra, deep internals only"},
+    {"name": "Quadra 630", "aliases": ["Macintosh Quadra 630"], "judge": "heisenbug", "evidence": "macquadra630 (mamedev/mame/src/mame/apple file names)", "why": "a mid-range Quadra, deep internals only"},
+    {"name": "Quadra 700", "aliases": ["Macintosh Quadra 700"], "judge": "race", "evidence": "macquadra700 (mamedev/mame/src/mame/apple file names)", "why": "a Quadra that specialists name"},
+    {"name": "Quadra 800", "aliases": ["Macintosh Quadra 800"], "judge": "race", "evidence": "macquadra800 (mamedev/mame/src/mame/apple file names)", "why": "a high-end Quadra that specialists name"},
+    {"name": "Macintosh Portable", "aliases": ["macprtb"], "judge": "heisenbug", "evidence": "Macintosh Portable (Wikipedia Category:Portable computers); macprtb (mamedev/mame/src/mame/apple file names); Macintosh Portable (Inbox)", "why": "the first Mac laptop, deep internals only"},
+    {"name": "iMac G3", "aliases": [], "judge": "leak", "evidence": "imacg3 (mamedev/mame/src/mame/apple file names)", "why": "the translucent iMac, known to many systems people"},
+    {"name": "Power Mac G3", "aliases": ["Power Macintosh G3"], "judge": "leak", "evidence": "powermacg3 (mamedev/mame/src/mame/apple file names)", "why": "the G3 tower, known to systems people"}
+  ],
+  "womm_candidates": ["Macintosh SE/30", "iMac G3", "Macintosh Color Classic"],
+  "bitflip_candidates": ["Macintosh XL", "Macintosh Portable", "Macintosh LC III"]
+}

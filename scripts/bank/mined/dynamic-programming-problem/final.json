@@ -1,0 +1,176 @@
+{
+ "dynamic-programming-problem": [
+  {
+   "name": "longest common subsequence",
+   "aliases": [
+    "LCS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "knapsack problem",
+   "aliases": [
+    "knapsack",
+    "0/1 knapsack",
+    "0-1 knapsack"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "unbounded knapsack",
+   "aliases": [
+    "unbounded 0-1 knapsack"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "subset sum",
+   "aliases": [
+    "sum of subset",
+    "subset sum dynamic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "partition problem",
+   "aliases": [
+    "minimum partition"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "coin change",
+   "aliases": [
+    "minimum coin change"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "rod cutting",
+   "aliases": [
+    "cut rod"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "edit distance",
+   "aliases": [
+    "minimum edit distance"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Needleman–Wunsch",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Smith–Waterman",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Viterbi algorithm",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Floyd–Warshall",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bellman–Ford",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "egg dropping problem",
+   "aliases": [
+    "egg dropping puzzle"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "word break",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "longest palindromic subsequence",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "optimal binary search tree",
+   "aliases": [
+    "optimal BST"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "matrix chain multiplication",
+   "aliases": [
+    "matrix chain order",
+    "matrix chain multiply"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "longest increasing subsequence",
+   "aliases": [
+    "LIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "longest common substring",
+   "aliases": [
+    "longest common string"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "shortest common supersequence",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "palindrome partitioning",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "integer partition",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "longest repeating subsequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "wildcard matching",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "regex matching",
+   "aliases": [
+    "regex match"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_context": {
+  "dynamic-programming-problem": [
+   "algorithm",
+   "problem"
+  ]
+ }
+}

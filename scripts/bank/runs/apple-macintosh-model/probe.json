@@ -1,0 +1,507 @@
+[
+ {
+  "name": "Macintosh 128K",
+  "aliases": [
+   "Mac 128K",
+   "128K Mac",
+   "Mac 128"
+  ],
+  "sub_kind": "compact 68k",
+  "depth": "common"
+ },
+ {
+  "name": "Macintosh Plus",
+  "aliases": [
+   "Mac Plus",
+   "Plus"
+  ],
+  "sub_kind": "compact 68k",
+  "depth": "common"
+ },
+ {
+  "name": "Macintosh SE",
+  "aliases": [
+   "Mac SE",
+   "SE"
+  ],
+  "sub_kind": "compact 68k",
+  "depth": "common"
+ },
+ {
+  "name": "Macintosh Classic",
+  "aliases": [
+   "Mac Classic",
+   "Classic"
+  ],
+  "sub_kind": "compact 68k",
+  "depth": "common"
+ },
+ {
+  "name": "Macintosh II",
+  "aliases": [
+   "Mac II"
+  ],
+  "sub_kind": "modular 68k",
+  "depth": "common"
+ },
+ {
+  "name": "Power Mac G4 Cube",
+  "aliases": [
+   "G4 Cube",
+   "Cube",
+   "Power Macintosh G4 Cube"
+  ],
+  "sub_kind": "Power Macintosh desktops",
+  "depth": "common"
+ },
+ {
+  "name": "Power Mac G5",
+  "aliases": [
+   "G5",
+   "Power Macintosh G5"
+  ],
+  "sub_kind": "Power Macintosh desktops",
+  "depth": "common"
+ },
+ {
+  "name": "iBook G3",
+  "aliases": [
+   "iBook"
+  ],
+  "sub_kind": "portables",
+  "depth": "common"
+ },
+ {
+  "name": "iMac G3",
+  "aliases": [
+   "G3 iMac"
+  ],
+  "sub_kind": "all-in-ones and home machines",
+  "depth": "common"
+ },
+ {
+  "name": "iMac",
+  "aliases": [],
+  "sub_kind": "product lines Apple used as a model name for one machine",
+  "depth": "common"
+ },
+ {
+  "name": "Mac mini",
+  "aliases": [
+   "Mac Mini",
+   "mini"
+  ],
+  "sub_kind": "product lines Apple used as a model name for one machine",
+  "depth": "common"
+ },
+ {
+  "name": "MacBook Air",
+  "aliases": [
+   "Air",
+   "MBA"
+  ],
+  "sub_kind": "product lines Apple used as a model name for one machine",
+  "depth": "common"
+ },
+ {
+  "name": "MacBook Pro",
+  "aliases": [
+   "MBP"
+  ],
+  "sub_kind": "Intel-era and later desktops and laptops",
+  "depth": "common"
+ },
+ {
+  "name": "Xserve",
+  "aliases": [],
+  "sub_kind": "servers and workstations",
+  "depth": "common"
+ },
+ {
+  "name": "Mac Studio",
+  "aliases": [],
+  "sub_kind": "product lines Apple used as a model name for one machine",
+  "depth": "common"
+ },
+ {
+  "name": "Macintosh 512K",
+  "aliases": [
+   "Mac 512K",
+   "512K"
+  ],
+  "sub_kind": "compact 68k",
+  "depth": "mid"
+ },
+ {
+  "name": "Macintosh SE/30",
+  "aliases": [
+   "SE/30",
+   "Mac SE/30"
+  ],
+  "sub_kind": "compact 68k",
+  "depth": "mid"
+ },
+ {
+  "name": "Macintosh IIci",
+  "aliases": [
+   "IIci",
+   "Mac IIci"
+  ],
+  "sub_kind": "modular 68k",
+  "depth": "mid"
+ },
+ {
+  "name": "Quadra 950",
+  "aliases": [
+   "Macintosh Quadra 950"
+  ],
+  "sub_kind": "modular 68k",
+  "depth": "mid"
+ },
+ {
+  "name": "Centris 660AV",
+  "aliases": [
+   "Macintosh Centris 660AV"
+  ],
+  "sub_kind": "modular 68k",
+  "depth": "mid"
+ },
+ {
+  "name": "Performa 6400",
+  "aliases": [
+   "Macintosh Performa 6400"
+  ],
+  "sub_kind": "modular 68k",
+  "depth": "mid"
+ },
+ {
+  "name": "Power Macintosh 6100",
+  "aliases": [
+   "Power Mac 6100",
+   "PowerMac 6100"
+  ],
+  "sub_kind": "Power Macintosh desktops",
+  "depth": "mid"
+ },
+ {
+  "name": "Power Macintosh 7500",
+  "aliases": [
+   "Power Mac 7500",
+   "PowerMac 7500"
+  ],
+  "sub_kind": "Power Macintosh desktops",
+  "depth": "mid"
+ },
+ {
+  "name": "Power Mac G4",
+  "aliases": [
+   "Power Macintosh G4"
+  ],
+  "sub_kind": "Power Macintosh desktops",
+  "depth": "mid"
+ },
+ {
+  "name": "PowerBook G4 Titanium",
+  "aliases": [
+   "Titanium PowerBook",
+   "Ti PowerBook"
+  ],
+  "sub_kind": "portables",
+  "depth": "mid"
+ },
+ {
+  "name": "PowerBook Duo 280c",
+  "aliases": [
+   "Duo 280c"
+  ],
+  "sub_kind": "portables",
+  "depth": "mid"
+ },
+ {
+  "name": "PowerBook 100",
+  "aliases": [
+   "PB100"
+  ],
+  "sub_kind": "portables",
+  "depth": "mid"
+ },
+ {
+  "name": "PowerBook 1400",
+  "aliases": [
+   "PB 1400"
+  ],
+  "sub_kind": "portables",
+  "depth": "mid"
+ },
+ {
+  "name": "Macintosh TV",
+  "aliases": [
+   "Mac TV"
+  ],
+  "sub_kind": "all-in-ones and home machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Color Classic",
+  "aliases": [
+   "Macintosh Color Classic"
+  ],
+  "sub_kind": "all-in-ones and home machines",
+  "depth": "mid"
+ },
+ {
+  "name": "eMac",
+  "aliases": [
+   "eMac G4"
+  ],
+  "sub_kind": "all-in-ones and home machines",
+  "depth": "mid"
+ },
+ {
+  "name": "iMac Pro",
+  "aliases": [],
+  "sub_kind": "Intel-era and later desktops and laptops",
+  "depth": "mid"
+ },
+ {
+  "name": "Mac Pro",
+  "aliases": [
+   "Mac Pro (Intel)"
+  ],
+  "sub_kind": "Intel-era and later desktops and laptops",
+  "depth": "mid"
+ },
+ {
+  "name": "Macintosh Server G4",
+  "aliases": [
+   "Mac Server G4",
+   "Server G4"
+  ],
+  "sub_kind": "servers and workstations",
+  "depth": "mid"
+ },
+ {
+  "name": "Workgroup Server 95",
+  "aliases": [
+   "WGS 95"
+  ],
+  "sub_kind": "servers and workstations",
+  "depth": "mid"
+ },
+ {
+  "name": "Macintosh 512Ke",
+  "aliases": [
+   "512Ke",
+   "Mac 512Ke"
+  ],
+  "sub_kind": "compact 68k",
+  "depth": "deep"
+ },
+ {
+  "name": "Macintosh Classic II",
+  "aliases": [
+   "Classic II",
+   "Mac Classic II"
+  ],
+  "sub_kind": "compact 68k",
+  "depth": "deep"
+ },
+ {
+  "name": "Macintosh IIfx",
+  "aliases": [
+   "IIfx",
+   "Mac IIfx"
+  ],
+  "sub_kind": "modular 68k",
+  "depth": "deep"
+ },
+ {
+  "name": "Macintosh IIsi",
+  "aliases": [
+   "IIsi",
+   "Mac IIsi"
+  ],
+  "sub_kind": "modular 68k",
+  "depth": "deep"
+ },
+ {
+  "name": "Quadra 800",
+  "aliases": [
+   "Macintosh Quadra 800"
+  ],
+  "sub_kind": "modular 68k",
+  "depth": "deep"
+ },
+ {
+  "name": "Quadra 660AV",
+  "aliases": [
+   "Macintosh Quadra 660AV"
+  ],
+  "sub_kind": "modular 68k",
+  "depth": "deep"
+ },
+ {
+  "name": "Quadra 605",
+  "aliases": [
+   "Macintosh Quadra 605"
+  ],
+  "sub_kind": "modular 68k",
+  "depth": "deep"
+ },
+ {
+  "name": "Power Macintosh 7100",
+  "aliases": [
+   "Power Mac 7100",
+   "PowerMac 7100"
+  ],
+  "sub_kind": "Power Macintosh desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Power Macintosh 8100",
+  "aliases": [
+   "Power Mac 8100",
+   "PowerMac 8100"
+  ],
+  "sub_kind": "Power Macintosh desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Power Macintosh 8600",
+  "aliases": [
+   "Power Mac 8600",
+   "PowerMac 8600"
+  ],
+  "sub_kind": "Power Macintosh desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Power Macintosh 9500",
+  "aliases": [
+   "Power Mac 9500",
+   "PowerMac 9500"
+  ],
+  "sub_kind": "Power Macintosh desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "Power Mac G3",
+  "aliases": [
+   "Power Macintosh G3",
+   "Blue and White G3"
+  ],
+  "sub_kind": "Power Macintosh desktops",
+  "depth": "deep"
+ },
+ {
+  "name": "PowerBook 170",
+  "aliases": [
+   "PB170"
+  ],
+  "sub_kind": "portables",
+  "depth": "deep"
+ },
+ {
+  "name": "PowerBook 2400c",
+  "aliases": [
+   "PB 2400c",
+   "2400c"
+  ],
+  "sub_kind": "portables",
+  "depth": "deep"
+ },
+ {
+  "name": "PowerBook 5300",
+  "aliases": [
+   "PB 5300",
+   "5300"
+  ],
+  "sub_kind": "portables",
+  "depth": "deep"
+ },
+ {
+  "name": "PowerBook Duo 230",
+  "aliases": [
+   "Duo 230"
+  ],
+  "sub_kind": "portables",
+  "depth": "deep"
+ },
+ {
+  "name": "Macintosh Portable",
+  "aliases": [
+   "Mac Portable",
+   "Portable"
+  ],
+  "sub_kind": "portables",
+  "depth": "deep"
+ },
+ {
+  "name": "iBook G4",
+  "aliases": [
+   "iBook G4 Graphite"
+  ],
+  "sub_kind": "portables",
+  "depth": "deep"
+ },
+ {
+  "name": "Macintosh LC II",
+  "aliases": [
+   "LC II",
+   "Mac LC II"
+  ],
+  "sub_kind": "all-in-ones and home machines",
+  "depth": "deep"
+ },
+ {
+  "name": "Macintosh LC 475",
+  "aliases": [
+   "LC 475",
+   "Mac LC 475"
+  ],
+  "sub_kind": "all-in-ones and home machines",
+  "depth": "deep"
+ },
+ {
+  "name": "Performa 475",
+  "aliases": [
+   "Macintosh Performa 475"
+  ],
+  "sub_kind": "all-in-ones and home machines",
+  "depth": "deep"
+ },
+ {
+  "name": "iMac G4",
+  "aliases": [
+   "G4 iMac"
+  ],
+  "sub_kind": "all-in-ones and home machines",
+  "depth": "deep"
+ },
+ {
+  "name": "iMac G5",
+  "aliases": [
+   "G5 iMac"
+  ],
+  "sub_kind": "all-in-ones and home machines",
+  "depth": "deep"
+ },
+ {
+  "name": "Mac Pro (2013)",
+  "aliases": [
+   "Mac Pro (Late 2013)",
+   "trash can Mac Pro",
+   "cylinder Mac Pro"
+  ],
+  "sub_kind": "Intel-era and later desktops and laptops",
+  "depth": "deep"
+ },
+ {
+  "name": "Workgroup Server 80",
+  "aliases": [
+   "WGS 80"
+  ],
+  "sub_kind": "servers and workstations",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,71 @@
+{
+  "ide": [
+    {
+      "name": "Squeak",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "squeak (Repology macports lang: Smalltalk environment package)",
+      "why": "Smalltalk environment that is itself an IDE: editor, browser and debugger in one image; named in scope examples"
+    },
+    {
+      "name": "EiffelStudio",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "eiffelstudio (Repology macports lang)",
+      "why": "Eiffel's own integrated development environment, a language-specific IDE in the same niche as Lazarus and Delphi"
+    },
+    {
+      "name": "Processing",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "processing (Repology macports lang)",
+      "why": "language and IDE for sketching; makers call it the Processing Development Environment; judgment call, owner may veto since the scope does not list it"
+    }
+  ],
+  "womm_candidates": [
+    {
+      "name": "Squeak",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "squeak (Repology macports lang: Smalltalk environment package)",
+      "why": "the Smalltalk image players reach for to sound obscure"
+    },
+    {
+      "name": "Processing",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "processing (Repology macports lang)",
+      "why": "the sketchbook IDE that looks like a toy, so it reads as clever to pick"
+    },
+    {
+      "name": "EiffelStudio",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "eiffelstudio (Repology macports lang)",
+      "why": "a niche language IDE that sounds deliberately obscure"
+    }
+  ],
+  "bitflip_candidates": [
+    {
+      "name": "Squeak",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "squeak (Repology macports lang: Smalltalk environment package)",
+      "why": "a whole live Smalltalk world inside one image, a delightful deep cut"
+    },
+    {
+      "name": "EiffelStudio",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "eiffelstudio (Repology macports lang)",
+      "why": "the real IDE for Bertrand Meyer's Eiffel language, a lovely niche find"
+    },
+    {
+      "name": "Processing",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "processing (Repology macports lang)",
+      "why": "a sketchbook IDE that many have used without knowing its name"
+    }
+  ]
+}

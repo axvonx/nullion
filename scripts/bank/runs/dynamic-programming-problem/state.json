@@ -1,0 +1,133 @@
+{
+ "id": "dynamic-programming-problem",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T17:38:28+00:00",
+   "seconds": 540,
+   "finished": "2026-11-28T17:47:28+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T17:47:28+00:00",
+   "seconds": 9,
+   "finished": "2026-11-28T17:47:37+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T17:47:37+00:00",
+   "seconds": 72,
+   "finished": "2026-11-28T17:48:49+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T17:48:49+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:48:49+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T17:48:49+00:00",
+   "seconds": 23,
+   "finished": "2026-11-28T17:49:12+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T17:49:12+00:00",
+   "seconds": 13,
+   "finished": "2026-11-28T17:49:25+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T17:49:25+00:00",
+   "seconds": 50,
+   "finished": "2026-11-28T17:50:15+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T17:53:46+00:00",
+   "seconds": 17,
+   "finished": "2026-11-28T17:54:03+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T17:54:03+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:54:03+00:00"
+  },
+  "links": {
+   "status": "failed",
+   "started": "2026-11-28T17:54:03+00:00",
+   "seconds": 9,
+   "error": "design/links/proposed/dynamic-programming-problem.json is missing or invalid after two tries (see logs/links.log)"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 24, pass B kept 25 of 369 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "27/27 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "56/58 real probe answers playable (97%); 0 Inbox-only, 2 added to the Inbox; misses: Weighted edit distance, Multiple sequence alignment (design/recall/dynamic-programming-problem-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/dynamic-programming-problem.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (longest repeating subsequence; Smith–Waterman, Viterbi algorithm, Needleman–Wunsch): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/dynamic-programming-problem.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 369,
+  "summary": "dynamic-programming-problem: 360 mined lines from 9 sources -> 1 batches in scripts/bank/mined/dynamic-programming-problem"
+ },
+ "filter": [
+  "batch-00.a: 24 kept",
+  "batch-00.b: 25 kept"
+ ],
+ "compare": "dynamic-programming-problem: 23 agreed, 3 disputed (12%) across 1 batches",
+ "escalate": "3 disputes -> 3 kept (0 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "longest repeating subsequence",
+  "womm": [
+   "Smith–Waterman",
+   "Viterbi algorithm",
+   "Needleman–Wunsch"
+  ]
+ },
+ "merge": "26 tiered answers, 1 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "dynamic-programming-problem: 21 aliases, 5 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 56,
+  "real": 58,
+  "inbox_only": 0,
+  "added": 2,
+  "not_members": 2,
+  "report": "design/recall/dynamic-programming-problem-probe.md"
+ },
+ "dupes": []
+}

@@ -1,0 +1,133 @@
+{
+ "video-game-console-1990s": [
+  {
+   "name": "Super Nintendo Entertainment System",
+   "aliases": [
+    "Super Nintendo",
+    "SNES",
+    "Super Famicom"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Nintendo - Super Nintendo Entertainment System (libretro dat)",
+   "why": "Nintendo's 16-bit console, known to all"
+  },
+  {
+   "name": "Nintendo 64",
+   "aliases": [
+    "N64"
+   ],
+   "judge": "off-by-one",
+   "evidence": "n64 (MAME nintendo driver files)",
+   "why": "Famous 1996 Nintendo console"
+  },
+  {
+   "name": "PlayStation",
+   "aliases": [
+    "PS1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ps1 (libretro database names)",
+   "why": "Sony's 1994 console"
+  },
+  {
+   "name": "Sega Saturn",
+   "aliases": [
+    "Saturn"
+   ],
+   "judge": "npe",
+   "evidence": "Sega - Saturn (libretro dat)",
+   "why": "Sega's 1994 console"
+  },
+  {
+   "name": "Virtual Boy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "vboy (MAME nintendo driver)",
+   "why": "Nintendo's 1995 tabletop console"
+  },
+  {
+   "name": "Amiga CD32",
+   "aliases": [
+    "CD32"
+   ],
+   "judge": "leak",
+   "evidence": "Commodore - CD32 (libretro dat)",
+   "why": "Commodore's 1993 CD console"
+  },
+  {
+   "name": "Atari Jaguar",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Atari's 1993 console, in Inbox"
+  },
+  {
+   "name": "3DO",
+   "aliases": [
+    "3DO Interactive Multiplayer"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "1993 licensed CD console, in Inbox"
+  },
+  {
+   "name": "Pioneer LaserActive",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "1993 laserdisc console, in Inbox"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Amiga CD32",
+   "aliases": [
+    "CD32"
+   ],
+   "judge": "leak",
+   "evidence": "Commodore - CD32 (libretro dat)",
+   "why": "Feels obscure, widely recognised"
+  },
+  {
+   "name": "Virtual Boy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "vboy (MAME nintendo driver)",
+   "why": "Famous failure, clever-feeling pick"
+  },
+  {
+   "name": "Sega Saturn",
+   "aliases": [
+    "Saturn"
+   ],
+   "judge": "npe",
+   "evidence": "Sega - Saturn (libretro dat)",
+   "why": "Familiar yet feels niche"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Pioneer LaserActive",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Laserdisc hybrid, rarely remembered"
+  },
+  {
+   "name": "3DO",
+   "aliases": [
+    "3DO Interactive Multiplayer"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Licensed multi-maker CD console"
+  },
+  {
+   "name": "Virtual Boy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "vboy (MAME nintendo driver)",
+   "why": "Red 1995 tabletop oddity"
+  }
+ ]
+}

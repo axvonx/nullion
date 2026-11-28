@@ -1,0 +1,58 @@
+{
+ "repology": [
+  {
+   "repo": "altsisyphus",
+   "category": "Monitoring"
+  },
+  {
+   "repo": "opensuse_leap_15_5",
+   "category": "System/Monitoring"
+  }
+ ],
+ "heads": [
+  "monitoring system",
+  "alerting system",
+  "monitor"
+ ],
+ "trees": [
+  "kernel",
+  "src/freebsd"
+ ],
+ "wiki": [
+  "Category:Network management"
+ ],
+ "covers": {
+  "check and alerting systems": [
+   "altsisyphus/Monitoring",
+   "opensuse_leap_15_5/System/Monitoring"
+  ],
+  "metrics and time-series systems": [
+   "altsisyphus/Monitoring"
+  ],
+  "network monitors": [
+   "Category:Network management",
+   "altsisyphus/Monitoring"
+  ],
+  "log and event analysis": [
+   "altsisyphus/Monitoring"
+  ],
+  "tracing and observability platforms": [
+   "altsisyphus/Monitoring"
+  ],
+  "application performance monitoring": [
+   "altsisyphus/Monitoring"
+  ],
+  "host and service watchers": [
+   "opensuse_leap_15_5/System/Monitoring",
+   "altsisyphus/Monitoring"
+  ],
+  "dashboards": [
+   "altsisyphus/Monitoring"
+  ]
+ },
+ "context": [
+  "monitoring",
+  "metrics",
+  "alerting"
+ ]
+}

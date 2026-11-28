@@ -1,0 +1,88 @@
+{
+ "test-framework": [
+  {
+   "name": "HUnit",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "QuickCheck",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "doctest",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hedgehog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hspec",
+   "aliases": [
+    "hspec-core"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SmallCheck",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LeanCheck",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "falsify",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tasty",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sydtest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sandwich",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "easytest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nanospec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shelltestrunner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KUnit",
+   "aliases": [
+    "Kernel Unit Testing Framework"
+   ],
+   "judge": "race"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "prompt": "https://en.wikipedia.org/wiki/Test_automation",
+ "answers": {
+  "Autotest": "https://www.gnu.org/software/autoconf/",
+  "Bats": "https://github.com/bats-core/bats-core",
+  "Catch2": "https://github.com/catchorg/Catch2",
+  "Criterion": "https://github.com/Snaipe/Criterion",
+  "DejaGnu": "https://www.gnu.org/software/dejagnu/",
+  "ERT": "https://www.gnu.org/software/emacs/manual/html_node/ert/index.html",
+  "Go testing": "https://pkg.go.dev/testing",
+  "Greatest": "https://github.com/silentbicycle/greatest",
+  "JUnit": "https://en.wikipedia.org/wiki/JUnit",
+  "KUnit": "https://docs.kernel.org/dev-tools/kunit/index.html",
+  "Kyua": "https://github.com/jmmv/kyua",
+  "MSTest": "https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-mstest",
+  "Minitest": "https://github.com/minitest/minitest",
+  "NUnit": "https://en.wikipedia.org/wiki/NUnit",
+  "PHPUnit": "https://en.wikipedia.org/wiki/PHPUnit",
+  "QuickCheck": "https://en.wikipedia.org/wiki/QuickCheck",
+  "RSpec": "https://en.wikipedia.org/wiki/RSpec",
+  "Sharness": "https://github.com/mlafeldt/sharness",
+  "Unity": "https://github.com/ThrowTheSwitch/Unity",
+  "doctest": "https://github.com/doctest/doctest",
+  "googletest": "https://github.com/google/googletest",
+  "kselftest": "https://docs.kernel.org/dev-tools/kselftest.html",
+  "pytest": "https://en.wikipedia.org/wiki/Pytest",
+  "shunit2": "https://github.com/kward/shunit2",
+  "unittest": "https://docs.python.org/3/library/unittest.html",
+  "xUnit": "https://en.wikipedia.org/wiki/XUnit"
+ }
+}

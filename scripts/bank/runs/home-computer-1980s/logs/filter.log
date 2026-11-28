@@ -1,0 +1,10 @@
+--- haiku call, 70s, exit 0, prompt 14659 chars, stdout 4814 chars
+ro"}, {"name": "Sharp MZ-2500", "aliases": [], "judge": "heisenbug", "evidence": "mame/sharp: mz2500", "why": "named 1985 Japanese home machine"}, {"name": "NEC PC-6001", "aliases": [], "judge": "heisenbug", "evidence": "mame/nec: pc6001", "why": "named Japanese 1981 home micro"}, {"name": "NEC PC-8801", "aliases": [], "judge": "race", "evidence": "mame/nec: pc8801", "why": "named Japanese 8-bit line"}, {"name": "Timex Sinclair 1000", "aliases": [], "judge": "race", "evidence": "mame/sinclair: timex", "why": "named US Sinclair-derived home computer"}], "womm_candidates": [{"name": "Apple I", "aliases": ["Apple 1"], "judge": "race", "evidence": "mame/apple: apple1", "why": "famous enough to be a cliché"}, {"name": "Sinclair QL", "aliases": [], "judge": "heisenbug", "evidence": "mame/sinclair: ql", "why": "players reach for it as obscure"}, {"name": "Acorn Archimedes", "aliases": ["A310"], "judge": "heisenbug", "evidence": "mame/acorn: aa310", "why": "feels obscure but is widely known"}], "bitflip_candidates": [{"name": "Pravetz 8", "aliases": [], "judge": "heisenbug", "evidence": "mame/apple: prav8ckb", "why": "Soviet Apple II clone, delightful surprise"}, {"name": "Elwro 800 Junior", "aliases": ["Elwro 800"], "judge": "heisenbug", "evidence": "mame/sinclair: elwro800", "why": "Polish home micro, rare and specific"}, {"name": "TK-2000", "aliases": ["TK2000"], "judge": "heisenbug", "evidence": "mame/apple: tk2000", "why": "Brazilian Apple II clone, deep cut"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 112s, exit 0, prompt 7498 chars, stdout 349 chars
+[11:46:10] 54
+
+The validation step did not run. This session has no shell tool, so I could not run the `json.load` check on either file. Both files were written by hand, so run `python3 -I -c "import json;json.load(open('scripts/bank/mined/home-computer-1980s/batch-00.a-candidates.json'))"` and the same for the aliases file to confirm they parse.
+
+

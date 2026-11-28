@@ -1,0 +1,131 @@
+{
+ "hypervisor": [
+  {
+   "name": "VMware ESXi",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "libvirt src dir: esx",
+   "why": "major product, widely named"
+  },
+  {
+   "name": "VirtualBox",
+   "aliases": [
+    "vbox"
+   ],
+   "judge": "off-by-one",
+   "evidence": "app-emulation/virtualbox; libvirt dir vbox",
+   "why": "well-known hosted hypervisor"
+  },
+  {
+   "name": "KVM",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "kernel: 'kvm hypervisor' (6 hits)",
+   "why": "Linux kernel hypervisor"
+  },
+  {
+   "name": "Xen",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "kernel: 'xen hypervisor'; app-emulation/xen",
+   "why": "well-known type 1 hypervisor"
+  },
+  {
+   "name": "Hyper-V",
+   "aliases": [
+    "hyperv"
+   ],
+   "judge": "off-by-one",
+   "evidence": "kernel: 'hyper-v hypervisor'; libvirt dir hyperv",
+   "why": "Microsoft hypervisor, widely known"
+  },
+  {
+   "name": "QEMU",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "emulators/qemu; app-emulation/qemu; libvirt dir qemu",
+   "why": "emulator-hypervisor many know"
+  },
+  {
+   "name": "bhyve",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "libvirt src dir: bhyve",
+   "why": "FreeBSD kernel hypervisor"
+  },
+  {
+   "name": "Firecracker",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "app-emulation/firecracker-bin",
+   "why": "AWS microVM monitor"
+  },
+  {
+   "name": "ACRN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "kernel: 'acrn hypervisor' (6 hits)",
+   "why": "automotive/IoT hypervisor, specialists"
+  },
+  {
+   "name": "pKVM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "kernel: 'pkvm hypervisor' (2 hits)",
+   "why": "Android protected KVM, specialists"
+  },
+  {
+   "name": "HAXM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "emulators/haxm (Repology package)",
+   "why": "Intel accelerator kernel module, niche"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "bhyve",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "libvirt src dir: bhyve",
+   "why": "cute name people reach for"
+  },
+  {
+   "name": "Firecracker",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "app-emulation/firecracker-bin",
+   "why": "sounds obscure, widely used"
+  },
+  {
+   "name": "QEMU",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "emulators/qemu; app-emulation/qemu",
+   "why": "'clever' pick that is common"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "HAXM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "emulators/haxm (Repology package)",
+   "why": "obscure Intel accelerator module"
+  },
+  {
+   "name": "ACRN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "kernel: 'acrn hypervisor' (6 hits)",
+   "why": "delightful automotive hypervisor cut"
+  },
+  {
+   "name": "pKVM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "kernel: 'pkvm hypervisor' (2 hits)",
+   "why": "Android-internal hypervisor, deep cut"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+--- haiku call, 55s, exit 0, prompt 16869 chars, stdout 6799 chars
+["EMT"], "judge": "race", "evidence": "freebsd, xnu signal.h: SIGEMT", "why": "emulator trap, BSD specialists"}, {"name": "SIGINFO", "aliases": [], "judge": "race", "evidence": "freebsd, xnu signal.h: SIGINFO", "why": "BSD status-key signal, specialists"}, {"name": "SIGLOST", "aliases": [], "judge": "race", "evidence": "linux asm-generic signal.h: SIGLOST", "why": "obscure Linux resource-lost signal"}, {"name": "SIGTHR", "aliases": ["THR"], "judge": "heisenbug", "evidence": "freebsd signal.h: SIGTHR", "why": "FreeBSD thread library signal"}], "womm_candidates": [{"name": "SIGSTKFLT", "aliases": ["STKFLT"], "judge": "heisenbug", "evidence": "linux asm-generic signal.h: SIGSTKFLT", "why": "unused Linux stack-fault signal"}, {"name": "SIGEMT", "aliases": ["EMT"], "judge": "race", "evidence": "freebsd, xnu signal.h: SIGEMT", "why": "emulator trap, BSD specialists"}, {"name": "SIGINFO", "aliases": [], "judge": "race", "evidence": "freebsd, xnu signal.h: SIGINFO", "why": "BSD status-key signal, specialists"}], "bitflip_candidates": [{"name": "SIGLIBRT", "aliases": ["LIBRT"], "judge": "heisenbug", "evidence": "freebsd signal.h: SIGLIBRT", "why": "FreeBSD librt internal signal"}, {"name": "SIGTHR", "aliases": ["THR"], "judge": "heisenbug", "evidence": "freebsd signal.h: SIGTHR", "why": "FreeBSD thread library signal"}, {"name": "SIGLWP", "aliases": ["LWP"], "judge": "heisenbug", "evidence": "freebsd signal.h: SIGLWP", "why": "thread-library signal, deep internals"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 58s, exit 0, prompt 6988 chars, stdout 483 chars
+[11:19:11] Kept **40** candidates from the batch (`unix-signal`), with 2 aliases (SIGIOT → SIGABRT, SIGUNUSED → SIGSYS).
+
+I could not run the `json.load` validation: this session has no shell tool, and the call I made to the Docs tool by mistake was not a validation step. I checked the structure by hand, but it is unverified until you run `python3 -I -c "import json;json.load(open('scripts/bank/mined/unix-signal/batch-00.a-candidates.json'))"` and the same for the aliases file.
+
+

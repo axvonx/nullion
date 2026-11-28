@@ -1,0 +1,71 @@
+# Head-recall probe: linux-errno (Name a Linux errno value)
+
+60 of 60 real probe answers are playable (100%); 0 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+
+## Covered
+- EPERM
+- ENOENT
+- EINTR
+- EIO
+- EACCES
+- EEXIST
+- EINVAL
+- EPIPE
+- ENOMEM
+- EBADF
+- ENOSPC
+- EAGAIN
+- ECONNREFUSED
+- ETIMEDOUT
+- EADDRINUSE
+- EROFS
+- EISDIR
+- ENOTDIR
+- ENOTEMPTY
+- ELOOP
+- ENAMETOOLONG
+- EXDEV
+- EDQUOT
+- ETXTBSY
+- ECONNRESET
+- EHOSTUNREACH
+- ENETUNREACH
+- EINPROGRESS
+- ECHILD
+- ESRCH
+- ENODEV
+- ENXIO
+- ENOKEY
+- EKEYEXPIRED
+- EKEYREVOKED
+- ERESTARTSYS
+- ERESTARTNOHAND
+- ERESTARTNOINTR
+- ERESTART_RESTARTBLOCK
+- EPROBE_DEFER
+- EIOCBQUEUED
+- ENOIOCTLCMD
+- ENOTSUPP
+- EHWPOISON
+- EMEDIUMTYPE
+- ENOMEDIUM
+- EBADFD
+- EBADHANDLE
+- EBADCOOKIE
+- ESTALE
+- EKEYREJECTED
+- ECANCELED
+- EOWNERDEAD
+- EILSEQ
+- EOVERFLOW
+- EUCLEAN
+- EREMOTEIO
+- EDEADLK
+- ENOTRECOVERABLE
+- ENOLINK

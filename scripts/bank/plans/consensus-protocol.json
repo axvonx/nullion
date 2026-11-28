@@ -1,0 +1,48 @@
+{
+ "listings": [
+  {
+   "repo": "tlaplus/Examples",
+   "path": "specifications",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "consensus protocol",
+  "consensus algorithm",
+  "atomic broadcast"
+ ],
+ "trees": [
+  "src/postgres",
+  "src/redis"
+ ],
+ "context": [
+  "consensus",
+  "agreement"
+ ],
+ "covers": {
+  "Crash-fault (Paxos family)": [
+   "tlaplus/Examples/specifications"
+  ],
+  "Crash-fault (leader-based)": [
+   "tlaplus/Examples/specifications"
+  ],
+  "Leaderless and rotating-leader": [
+   "tlaplus/Examples/specifications"
+  ],
+  "Byzantine fault tolerant": [
+   "tlaplus/Examples/specifications"
+  ],
+  "Blockchain and finality": [
+   "tlaplus/Examples/specifications"
+  ],
+  "Asynchronous and randomized": [
+   "tlaplus/Examples/specifications"
+  ],
+  "Synchronous and round-based": [
+   "tlaplus/Examples/specifications"
+  ],
+  "Graph-based": [
+   "tlaplus/Examples/specifications"
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "hypervisor": [
+  {
+   "name": "KVM",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Xen",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VirtualBox",
+   "aliases": [
+    "vbox",
+    "Oracle VirtualBox"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VMware ESXi",
+   "aliases": [
+    "ESX"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Hyper-V",
+   "aliases": [
+    "Microsoft Hyper-V"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ACRN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pKVM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bhyve",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "QEMU",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Firecracker",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "HAXM",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

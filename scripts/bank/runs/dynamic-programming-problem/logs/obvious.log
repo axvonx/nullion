@@ -1,0 +1,24 @@
+--- haiku call, 50s, exit 0, prompt 5023 chars, stdout 2555 chars
+order", "MCM"], "tier": "npe"},
+  {"name": "word break", "aliases": ["word break problem"], "tier": "npe"},
+  {"name": "palindrome partitioning", "aliases": ["palindrome partitioning problem"], "tier": "npe"},
+  {"name": "shortest common supersequence", "aliases": [], "tier": "npe"},
+  {"name": "partition problem", "aliases": ["number partitioning"], "tier": "npe"},
+  {"name": "unbounded knapsack", "aliases": ["unbounded knapsack problem"], "tier": "npe"},
+  {"name": "Needleman–Wunsch", "aliases": ["Needleman-Wunsch algorithm"], "tier": "npe"},
+  {"name": "Smith–Waterman", "aliases": ["Smith-Waterman algorithm"], "tier": "npe"},
+  {"name": "sequence alignment", "aliases": ["sequence alignment problem"], "tier": "npe"},
+  {"name": "Viterbi algorithm", "aliases": ["Viterbi"], "tier": "npe"},
+  {"name": "Held–Karp", "aliases": ["Held-Karp algorithm", "Bellman-Held-Karp algorithm"], "tier": "npe"},
+  {"name": "traveling salesman problem", "aliases": ["travelling salesman problem", "TSP", "traveling salesman"], "tier": "npe"},
+  {"name": "Floyd–Warshall algorithm", "aliases": ["Floyd-Warshall"], "tier": "npe"},
+  {"name": "Bellman–Ford algorithm", "aliases": ["Bellman-Ford"], "tier": "npe"},
+  {"name": "maximum subarray problem", "aliases": ["Kadane's algorithm", "maximum subarray"], "tier": "npe"},
+  {"name": "optimal binary search tree", "aliases": ["optimal BST"], "tier": "npe"},
+  {"name": "Cocke–Younger–Kasami algorithm", "aliases": ["CYK algorithm", "CYK"], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py dynamic-programming-problem  [0s, exit 0]
+dynamic-programming-problem: 21 aliases, 5 new answers, 0 promoted from the Inbox
+

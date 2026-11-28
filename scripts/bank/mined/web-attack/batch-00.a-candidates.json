@@ -1,0 +1,113 @@
+{
+  "web-attack": [
+    {
+      "name": "SQL injection",
+      "aliases": ["SQLi"],
+      "judge": "off-by-one",
+      "evidence": "Wikipedia Category:Injection exploits: \"SQL injection\"",
+      "why": "named injection class; scope example"
+    },
+    {
+      "name": "Cross-site scripting",
+      "aliases": ["XSS"],
+      "judge": "off-by-one",
+      "evidence": "Wikipedia Category:Injection exploits: \"Cross-site scripting\"",
+      "why": "named class with reflected, stored and DOM variants; scope example"
+    },
+    {
+      "name": "Path traversal",
+      "aliases": [],
+      "judge": "off-by-one",
+      "evidence": "src/cpython: \"2  path traversal\"",
+      "why": "named traversal attack on web file paths; scope example"
+    },
+    {
+      "name": "LDAP injection",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "Wikipedia Category:Injection exploits: \"LDAP injection\"",
+      "why": "named injection sub-kind; scope example"
+    },
+    {
+      "name": "File inclusion",
+      "aliases": ["file inclusion vulnerability"],
+      "judge": "npe",
+      "evidence": "Wikipedia Category:Injection exploits: \"File inclusion vulnerability\"",
+      "why": "named inclusion attack (local and remote) in the scope's inclusion sub-kind"
+    },
+    {
+      "name": "Shell injection",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "src/cpython: \"3  shell injection\"; \"3  Shell_injection\" (same name, case and underscore only)",
+      "why": "named command-injection kind; scope sub-kind injection"
+    },
+    {
+      "name": "DOM clobbering",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "Wikipedia Category:Injection exploits: \"DOM clobbering\"",
+      "why": "named browser-side technique (PortSwigger name) that specialists know"
+    },
+    {
+      "name": "Null byte injection",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "Wikipedia Category:Injection exploits: \"Null byte injection\"",
+      "why": "named web injection technique used on path and file parameters (CWE NUL-character class)"
+    },
+    {
+      "name": "Frame injection",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Wikipedia Category:Injection exploits: \"Frame injection\"",
+      "why": "named HTML frame-level injection; deep internals only"
+    }
+  ],
+  "womm_candidates": [
+    {
+      "name": "DOM clobbering",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "Wikipedia Category:Injection exploits: \"DOM clobbering\"",
+      "why": "the obscure-sounding pick players reach for on a web attack question"
+    },
+    {
+      "name": "Null byte injection",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "Wikipedia Category:Injection exploits: \"Null byte injection\"",
+      "why": "sounds like low-level trivia, reached for as the clever web answer"
+    },
+    {
+      "name": "Frame injection",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Wikipedia Category:Injection exploits: \"Frame injection\"",
+      "why": "a plausible-sounding clever pick that most players would not know"
+    }
+  ],
+  "bitflip_candidates": [
+    {
+      "name": "DOM clobbering",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "Wikipedia Category:Injection exploits: \"DOM clobbering\"",
+      "why": "a delightful deep cut: HTML ids and names overwrite JavaScript globals"
+    },
+    {
+      "name": "Frame injection",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Wikipedia Category:Injection exploits: \"Frame injection\"",
+      "why": "a delightful deep cut about injecting content through frames"
+    },
+    {
+      "name": "Null byte injection",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "Wikipedia Category:Injection exploits: \"Null byte injection\"",
+      "why": "a delightful deep cut: a NUL byte truncates the string the server checks"
+    }
+  ]
+}

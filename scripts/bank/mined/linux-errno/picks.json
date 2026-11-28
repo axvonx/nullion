@@ -1,0 +1,15 @@
+{
+ "womm_candidates": [
+  "EILSEQ",
+  "EOVERFLOW",
+  "ESTALE",
+  "ENOTRECOVERABLE",
+  "ERESTARTSYS"
+ ],
+ "bitflip_candidates": [
+  "EIOCBQUEUED",
+  "ERESTART_RESTARTBLOCK",
+  "ERECALLCONFLICT",
+  "EBADCOOKIE"
+ ]
+}

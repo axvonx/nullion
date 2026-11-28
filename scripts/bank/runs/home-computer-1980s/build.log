@@ -1,0 +1,43 @@
+drafted scripts/bank/scopes/home-computer-1980s.md (LLM draft: the owner vetoes)
+
+== pipeline home-computer-1980s: scripts/bank/pipeline.py home-computer-1980s
+[home-computer-1980s] plan: running...
+[home-computer-1980s] plan: done in 175s
+[home-computer-1980s] harvest: running...
+[home-computer-1980s] harvest: done in 31s
+[home-computer-1980s] filter: running...
+  home-computer-1980s: batch-00.b: 28 kept
+  home-computer-1980s: batch-00.a: 54 kept
+[home-computer-1980s] filter: done in 112s
+[home-computer-1980s] compare: running...
+[home-computer-1980s] compare: done in 0s
+[home-computer-1980s] escalate: running...
+[home-computer-1980s] escalate: done in 67s
+[home-computer-1980s] merge: running...
+[home-computer-1980s] merge: done in 12s
+[home-computer-1980s] obvious: running...
+[home-computer-1980s] obvious: done in 49s
+[home-computer-1980s] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 46/60 real probe answers playable (77%); 2 Inbox-only, 12 added to the Inbox; misses: Altair 8800, Commodore KIM-1, Agat, Coleco Adam, Spectravideo SV-318, Timex Sinclair 2068, Tandy MC-10, Camputers Lynx, Memotech MTX, Tatung Einstein, BBC Master, Sony HB-F1 ... (design/recall/home-computer-1980s-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! home-computer-1980s: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox home-computer-1980s: scripts/bank/promote-inbox.py home-computer-1980s
+home-computer-1980s: 14 promoted
+14 Inbox lines promoted
+
+== pipeline home-computer-1980s (from recall): scripts/bank/pipeline.py home-computer-1980s --from recall
+[home-computer-1980s] plan: done (skipped)
+[home-computer-1980s] harvest: done (skipped)
+[home-computer-1980s] filter: done (skipped)
+[home-computer-1980s] compare: done (skipped)
+[home-computer-1980s] escalate: done (skipped)
+[home-computer-1980s] merge: done (skipped)
+[home-computer-1980s] obvious: done (skipped)
+[home-computer-1980s] recall: running...
+[home-computer-1980s] recall: done in 0s
+[home-computer-1980s] dupes: running...
+[home-computer-1980s] dupes: done in 0s
+[home-computer-1980s] links: running...
+
+PIPELINE FAILED: design/links/proposed/home-computer-1980s.json is missing or invalid after two tries (see logs/links.log)

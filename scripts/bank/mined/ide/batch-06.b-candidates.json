@@ -1,0 +1,29 @@
+{
+ "ide": [
+  {
+   "name": "Spyder",
+   "aliases": [
+    "spyder3"
+   ],
+   "judge": "leak",
+   "evidence": "spyder3 and python-spyder-unittest in Repology Python lists",
+   "why": "data-science IDE named in scope"
+  },
+  {
+   "name": "Visual Studio",
+   "aliases": [
+    "Microsoft Visual Studio"
+   ],
+   "judge": "npe",
+   "evidence": "microsoft visual studio in src/win32 mined phrases",
+   "why": "general-purpose suite named in scope"
+  }
+ ],
+ "womm_candidates": [
+  "Spyder",
+  "Visual Studio"
+ ],
+ "bitflip_candidates": [
+  "Spyder"
+ ]
+}

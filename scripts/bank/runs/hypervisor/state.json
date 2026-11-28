@@ -1,0 +1,132 @@
+{
+ "id": "hypervisor",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T17:41:23+00:00",
+   "seconds": 443,
+   "finished": "2026-11-28T17:48:47+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T17:48:47+00:00",
+   "seconds": 10,
+   "finished": "2026-11-28T17:48:57+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T17:48:57+00:00",
+   "seconds": 63,
+   "finished": "2026-11-28T17:50:00+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T17:50:00+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:50:00+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T17:50:00+00:00",
+   "seconds": 44,
+   "finished": "2026-11-28T17:50:45+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T17:50:45+00:00",
+   "seconds": 11,
+   "finished": "2026-11-28T17:50:55+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T17:50:55+00:00",
+   "seconds": 40,
+   "finished": "2026-11-28T17:51:35+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T17:53:17+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:53:17+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T17:53:17+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T17:53:17+00:00"
+  },
+  "links": {
+   "status": "failed",
+   "started": "2026-11-28T17:53:17+00:00",
+   "seconds": 9,
+   "error": "design/links/proposed/hypervisor.json is missing or invalid after two tries (see logs/links.log)"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 29, pass B kept 11 of 664 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "19/19 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/hypervisor-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/hypervisor.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Denali; bhyve, Xvisor): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/hypervisor.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 664,
+  "summary": "hypervisor: 659 mined lines from 10 sources -> 1 batches in scripts/bank/mined/hypervisor"
+ },
+ "filter": [
+  "batch-00.a: 29 kept",
+  "batch-00.b: 11 kept"
+ ],
+ "compare": "hypervisor: 11 agreed, 18 disputed (62%) across 1 batches",
+ "escalate": "18 disputes -> 18 kept (0 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "Denali",
+  "womm": [
+   "bhyve",
+   "Xvisor"
+  ]
+ },
+ "merge": "29 tiered answers, 1 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "hypervisor: 21 aliases, 7 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 60,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/hypervisor-probe.md"
+ },
+ "dupes": []
+}

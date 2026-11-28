@@ -1,0 +1,15 @@
+--- gemini via claude:claude-haiku-5-5 call, 44s, exit 0, prompt 4451 chars, stdout 1416 chars
+[11:50:44] Kept 18, low 0, dropped 0. Both files are written: `scripts/bank/mined/hypervisor/resolved-candidates.json` and `scripts/bank/mined/hypervisor/resolved-aliases.json` (`{}`).
+
+**The evidence problem:** none of the 18 disputed names appear in `batch-00.txt`. Pass a kept them all on "memory (no source)", and pass b dropped them all. I kept them because the filter rule allows memory evidence for a name that is certain to be real, and every one is a real hypervisor that the scope spec names or places In. Each `why` says "memory, not in batch". Those are the real facts here:
+
+- The batch yielded zero of these candidates. Its libvirt, Repology and kernel lists contain none of them.
+- So this category's candidates are not source-derived. That cuts against the source-first direction in CLAUDE.md.
+- If you want strict sourcing, the alternative is to mark the open-source ones `confidence: low` for the Inbox, or drop them and re-mine. I didn't, because membership is not in doubt. Only the sourcing is.
+
+**Other notes:**
+- Judges match the scope spec's examples wherever it gives one.
+- I added one alias, "VMware Workstation Pro". The rest are empty, because the matcher already handles prompt-noun drops such as "AWS Nitro".
+- I could not run the `python3 -I -c` JSON validation because this session has no shell. Both files are hand-written JSON and should be checked before the pipeline reads them.
+
+

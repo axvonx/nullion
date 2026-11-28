@@ -1,0 +1,170 @@
+{
+ "hypervisor": [
+  {
+   "name": "KVM",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Xen",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VirtualBox",
+   "aliases": [
+    "vbox",
+    "Oracle VirtualBox"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VMware ESXi",
+   "aliases": [
+    "ESX"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Hyper-V",
+   "aliases": [
+    "Microsoft Hyper-V"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ACRN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pKVM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bhyve",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "QEMU",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Firecracker",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "HAXM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jailhouse",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NVMM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hafnium",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cloud Hypervisor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Xvisor",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Parallels Desktop",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Virtual PC",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bareflank",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VM/370",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CP-67",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PikeOS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Denali",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "lguest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NOVA microhypervisor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Muen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VMware Workstation",
+   "aliases": [
+    "VMware Workstation Pro"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AWS Nitro hypervisor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "crosvm",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_context": {
+  "hypervisor": [
+   "hypervisor",
+   "virtual machine monitor",
+   "virtualization",
+   "virtual machine",
+   "VMM"
+  ]
+ }
+}

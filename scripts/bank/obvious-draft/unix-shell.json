@@ -1,0 +1,262 @@
+[
+ {
+  "name": "bash",
+  "aliases": [
+   "Bourne Again shell",
+   "Bourne-Again shell",
+   "GNU bash"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "zsh",
+  "aliases": [
+   "Z shell",
+   "Z-shell"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "fish",
+  "aliases": [
+   "fish shell",
+   "Friendly Interactive Shell"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "sh",
+  "aliases": [
+   "Bourne shell",
+   "Bourne",
+   "POSIX sh"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "csh",
+  "aliases": [
+   "C shell",
+   "C-shell"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "tcsh",
+  "aliases": [
+   "TENEX C shell",
+   "Tenex csh"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ksh",
+  "aliases": [
+   "Korn shell",
+   "Korn",
+   "KornShell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "dash",
+  "aliases": [
+   "Debian Almquist shell",
+   "Debian shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ash",
+  "aliases": [
+   "Almquist shell",
+   "Almquist"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ksh93",
+  "aliases": [
+   "Korn shell 93",
+   "ksh 93"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mksh",
+  "aliases": [
+   "MirBSD Korn shell",
+   "MirOS Korn shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pdksh",
+  "aliases": [
+   "Public domain Korn shell",
+   "public domain ksh"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "oksh",
+  "aliases": [
+   "OpenBSD Korn shell",
+   "OpenBSD ksh"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "yash",
+  "aliases": [
+   "yet another shell",
+   "Yet Another Shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "posh",
+  "aliases": [
+   "Policy-compliant Ordinary SHell",
+   "Debian Policy shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "rc",
+  "aliases": [
+   "Plan 9 rc",
+   "Plan 9 shell",
+   "rc shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "es",
+  "aliases": [
+   "es shell",
+   "extensible shell",
+   "Extensible shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "elvish",
+  "aliases": [
+   "elvish shell",
+   "Elvish shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nushell",
+  "aliases": [
+   "nu shell",
+   "Nu shell",
+   "Nu"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "xonsh",
+  "aliases": [
+   "xonsh shell",
+   "Xonsh shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "osh",
+  "aliases": [
+   "Oil shell",
+   "oil shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ysh",
+  "aliases": [
+   "Oil shell YSH",
+   "Yorick shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "scsh",
+  "aliases": [
+   "Scheme shell",
+   "scheme shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "hush",
+  "aliases": [
+   "BusyBox hush",
+   "hush shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "busybox ash",
+  "aliases": [
+   "BusyBox ash",
+   "busybox sh"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ion",
+  "aliases": [
+   "Ion shell",
+   "ion shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "powershell",
+  "aliases": [
+   "PowerShell on Linux"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "oil",
+  "aliases": [
+   "Oil shell",
+   "oil shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sash",
+  "aliases": [
+   "Stand-alone shell",
+   "standalone shell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "lksh",
+  "aliases": [
+   "Legacy Korn shell",
+   "legacy ksh"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pwsh",
+  "aliases": [
+   "PowerShell Core"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tcl",
+  "aliases": [
+   "Tcl shell",
+   "tclsh"
+  ],
+  "tier": "npe"
+ }
+]

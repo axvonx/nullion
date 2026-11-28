@@ -1,0 +1,114 @@
+[
+ {
+  "name": "MSTest",
+  "aliases": [
+   "Visual Studio Unit Testing"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Minitest",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "testthat",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SmallCheck",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ShellSpec",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "shelltestrunner",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PHPUnit",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "illumos ctests",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Jest",
+  "aliases": [
+   "jest.js"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "CppUTest",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ScalaTest",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Ginkgo",
+  "aliases": [
+   "Ginkgo Go"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Bats",
+  "aliases": [
+   "Bash Automated Testing System"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "NUnit",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "shunit2",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Mocha",
+  "aliases": [
+   "mochajs"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Greatest",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Robot Framework",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "xUnit",
+  "aliases": [
+   "xUnit.net"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "TestNG",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ }
+]

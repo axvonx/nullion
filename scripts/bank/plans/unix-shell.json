@@ -1,0 +1,126 @@
+{
+ "heads": [
+  "shell"
+ ],
+ "trees": [
+  "src/freebsd",
+  "kernel"
+ ],
+ "wiki": [
+  "Category:Lightweight Unix-like systems"
+ ],
+ "repology": [
+  {
+   "repo": "freebsd",
+   "category": "shells"
+  },
+  {
+   "repo": "ubuntu_16_04",
+   "category": "universe/shells"
+  },
+  {
+   "repo": "liguros_stable",
+   "category": "app-shells"
+  },
+  {
+   "repo": "nix_stable_25_11",
+   "category": "unixtools"
+  },
+  {
+   "repo": "opensuse_shells_tumbleweed",
+   "category": "System/Shells"
+  },
+  {
+   "repo": "os4depot",
+   "category": "utility/shell"
+  },
+  {
+   "repo": "t2",
+   "category": "extra/shell"
+  },
+  {
+   "repo": "openmamba",
+   "category": "Applications/Shells"
+  },
+  {
+   "repo": "t2",
+   "category": "extra/shell extra/desktop/gnome"
+  }
+ ],
+ "covers": {
+  "Bourne family": [
+   "repology:freebsd/shells",
+   "repology:ubuntu_16_04/universe/shells",
+   "repology:liguros_stable/app-shells",
+   "repology:nix_stable_25_11/unixtools",
+   "repology:opensuse_shells_tumbleweed/System/Shells",
+   "repology:os4depot/utility/shell",
+   "repology:t2/extra/shell",
+   "repology:openmamba/Applications/Shells",
+   "repology:t2/extra/shell extra/desktop/gnome"
+  ],
+  "C family": [
+   "repology:freebsd/shells",
+   "repology:ubuntu_16_04/universe/shells",
+   "repology:liguros_stable/app-shells",
+   "repology:nix_stable_25_11/unixtools",
+   "repology:opensuse_shells_tumbleweed/System/Shells",
+   "repology:os4depot/utility/shell",
+   "repology:t2/extra/shell",
+   "repology:openmamba/Applications/Shells",
+   "repology:t2/extra/shell extra/desktop/gnome"
+  ],
+  "Korn family": [
+   "repology:freebsd/shells",
+   "repology:ubuntu_16_04/universe/shells",
+   "repology:liguros_stable/app-shells",
+   "repology:nix_stable_25_11/unixtools",
+   "repology:opensuse_shells_tumbleweed/System/Shells",
+   "repology:os4depot/utility/shell",
+   "repology:t2/extra/shell",
+   "repology:openmamba/Applications/Shells",
+   "repology:t2/extra/shell extra/desktop/gnome"
+  ],
+  "Modern interactive": [
+   "repology:freebsd/shells",
+   "repology:ubuntu_16_04/universe/shells",
+   "repology:liguros_stable/app-shells",
+   "repology:nix_stable_25_11/unixtools",
+   "repology:opensuse_shells_tumbleweed/System/Shells",
+   "repology:os4depot/utility/shell",
+   "repology:t2/extra/shell",
+   "repology:openmamba/Applications/Shells",
+   "repology:t2/extra/shell extra/desktop/gnome"
+  ],
+  "Plan 9 and rc family": [
+   "repology:freebsd/shells",
+   "repology:liguros_stable/app-shells",
+   "repology:opensuse_shells_tumbleweed/System/Shells",
+   "src/freebsd"
+  ],
+  "Historical Unix": [
+   "src/freebsd"
+  ],
+  "Embedded and minimal": [
+   "repology:freebsd/shells",
+   "repology:ubuntu_16_04/universe/shells",
+   "repology:liguros_stable/app-shells",
+   "repology:opensuse_shells_tumbleweed/System/Shells",
+   "Category:Lightweight Unix-like systems"
+  ],
+  "Shells built on another language": [
+   "repology:freebsd/shells",
+   "repology:ubuntu_16_04/universe/shells",
+   "repology:liguros_stable/app-shells",
+   "repology:nix_stable_25_11/unixtools",
+   "repology:opensuse_shells_tumbleweed/System/Shells",
+   "repology:os4depot/utility/shell",
+   "repology:t2/extra/shell",
+   "repology:openmamba/Applications/Shells",
+   "repology:t2/extra/shell extra/desktop/gnome"
+  ]
+ },
+ "context": [
+  "shell"
+ ]
+}

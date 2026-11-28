@@ -1,0 +1,220 @@
+[
+ {
+  "name": "Neo Geo AES",
+  "a": {
+   "name": "Neo Geo AES",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SNK - Neo Geo (file name, libretro-database/dat; the AES is the home console of that system)",
+   "why": "SNK's 1990 home console, the home side of the Neo Geo platform"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Neo Geo CD",
+  "a": {
+   "name": "Neo Geo CD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "SNK's 1994 CD-based home console"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dreamcast",
+  "a": {
+   "name": "Dreamcast",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Sega's 1998 home console; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Game Gear",
+  "a": {
+   "name": "Game Gear",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Sega's 1990 handheld console; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Philips CD-i",
+  "a": {
+   "name": "Philips CD-i",
+   "aliases": [
+    "CD-i"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Philips's 1991 multimedia console; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sega Nomad",
+  "a": {
+   "name": "Sega Nomad",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Sega's 1995 handheld Genesis; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bandai Pippin",
+  "a": {
+   "name": "Bandai Pippin",
+   "aliases": [
+    "Apple Pippin"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Bandai's 1995 multimedia console, licensed from Apple; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FM Towns Marty",
+  "a": {
+   "name": "FM Towns Marty",
+   "aliases": [
+    "Marty"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Fujitsu's 1993 PC-based console; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tiger Game.com",
+  "a": {
+   "name": "Tiger Game.com",
+   "aliases": [
+    "Game.com"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Tiger Electronics's 1997 handheld; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sega Pico",
+  "a": {
+   "name": "Sega Pico",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Sega's 1993 educational console; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amstrad GX4000",
+  "a": {
+   "name": "Amstrad GX4000",
+   "aliases": [
+    "GX4000"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Amstrad's 1990 console, a commercial failure; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PC-FX",
+  "a": {
+   "name": "PC-FX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "NEC's 1994 Japanese PC-based console; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Casio Loopy",
+  "a": {
+   "name": "Casio Loopy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Casio's 1995 Japanese console with a printer; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bandai Playdia",
+  "a": {
+   "name": "Bandai Playdia",
+   "aliases": [
+    "Playdia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Bandai's 1996 Japanese interactive console; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Super A'Can",
+  "a": {
+   "name": "Super A'Can",
+   "aliases": [
+    "Super Acan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Hartung's 1994 Super NES clone console; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WonderSwan",
+  "a": {
+   "name": "WonderSwan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Bandai's 1999 Japanese handheld console; in scope by release date and handheld kind"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Neo Geo Pocket",
+  "a": {
+   "name": "Neo Geo Pocket",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "SNK's 1998 handheld console; in scope by release date and handheld kind"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

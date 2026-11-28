@@ -1,0 +1,138 @@
+{
+ "consensus-protocol": [
+  {
+   "name": "Paxos",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "tlaplus Examples dir \"Paxos\"",
+   "why": "canonical crash-fault consensus"
+  },
+  {
+   "name": "Multi-Paxos",
+   "aliases": [
+    "MultiPaxos"
+   ],
+   "judge": "leak",
+   "evidence": "tlaplus Examples dir \"MultiPaxos\"",
+   "why": "named Paxos variant"
+  },
+  {
+   "name": "Fast Paxos",
+   "aliases": [
+    "FastPaxos"
+   ],
+   "judge": "leak",
+   "evidence": "tlaplus Examples dir \"fastpaxos\"",
+   "why": "named Paxos variant"
+  },
+  {
+   "name": "Flexible Paxos",
+   "aliases": [
+    "FPaxos"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tlaplus Examples dir \"fpaxos\"",
+   "why": "named quorum variant"
+  },
+  {
+   "name": "Disk Paxos",
+   "aliases": [
+    "DiskPaxos"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tlaplus Examples dir \"diskpaxos\"",
+   "why": "named Paxos variant"
+  },
+  {
+   "name": "Byzantine Paxos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tlaplus Examples dir \"byzpaxos\"",
+   "why": "Lamport's Byzantine Paxos"
+  },
+  {
+   "name": "EPaxos",
+   "aliases": [
+    "Egalitarian Paxos"
+   ],
+   "judge": "leak",
+   "evidence": "tlaplus Examples dir \"egalitarian-paxos\"",
+   "why": "leaderless Paxos variant"
+  },
+  {
+   "name": "Raft",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "tlaplus Examples dir \"raft\"",
+   "why": "leader-based crash-fault protocol"
+  },
+  {
+   "name": "Caesar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tlaplus Examples dir \"Caesar\"",
+   "why": "leaderless consensus protocol"
+  },
+  {
+   "name": "ParallelRaft",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "tlaplus Examples dir \"ParalleRaft\"",
+   "why": "named Raft variant"
+  },
+  {
+   "name": "M2Paxos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tlaplus Examples dir \"m2paxos\"",
+   "why": "named ownership-based Paxos variant"
+  },
+  {
+   "name": "CASPaxos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tlaplus Examples dir \"CASPaxos\"",
+   "why": "named Paxos variant"
+  },
+  {
+   "name": "Slush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tlaplus Examples dir \"SlushProtocol\"",
+   "why": "Avalanche family's first protocol"
+  },
+  {
+   "name": "Chandra-Toueg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tlaplus Examples dir \"detector_chan96\"",
+   "why": "failure-detector based consensus"
+  },
+  {
+   "name": "Bosco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tlaplus Examples dir \"bosco\"",
+   "why": "one-step Byzantine consensus"
+  },
+  {
+   "name": "ABA",
+   "aliases": [
+    "Asynchronous Binary Agreement"
+   ],
+   "judge": "race",
+   "evidence": "tlaplus Examples dir \"aba-asyn-byz\"",
+   "why": "asynchronous Byzantine binary agreement"
+  }
+ ],
+ "womm_candidates": [
+  "Flexible Paxos",
+  "Byzantine Paxos",
+  "Disk Paxos"
+ ],
+ "bitflip_candidates": [
+  "Caesar",
+  "Bosco",
+  "Slush"
+ ]
+}

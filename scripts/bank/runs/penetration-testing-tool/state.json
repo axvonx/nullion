@@ -1,0 +1,25 @@
+{
+ "id": "penetration-testing-tool",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T17:51:37+00:00",
+   "seconds": 638,
+   "finished": "2026-11-28T18:02:16+00:00"
+  },
+  "harvest": {
+   "status": "interrupted",
+   "started": "2026-11-28T18:02:16+00:00",
+   "seconds": 2,
+   "error": "143"
+  }
+ },
+ "gates": {},
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/penetration-testing-tool.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted"
+}

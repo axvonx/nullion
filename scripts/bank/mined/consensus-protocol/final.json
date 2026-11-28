@@ -1,0 +1,105 @@
+{
+ "consensus-protocol": [
+  {
+   "name": "Paxos",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Multi-Paxos",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Raft",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Fast Paxos",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Flexible Paxos",
+   "aliases": [
+    "FPaxos"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "EPaxos",
+   "aliases": [
+    "Egalitarian Paxos"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CASPaxos",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Disk Paxos",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Byzantine Paxos",
+   "aliases": [
+    "ByzPaxos"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "M2Paxos",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bosco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Slush",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ParallelRaft",
+   "aliases": [
+    "ParalleRaft"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Caesar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chandra-Toueg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ABA",
+   "aliases": [
+    "Asynchronous Binary Agreement"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "consensus-protocol": [
+   "consensus",
+   "agreement"
+  ]
+ }
+}

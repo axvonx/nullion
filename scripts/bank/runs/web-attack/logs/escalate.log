@@ -1,0 +1,11 @@
+--- gemini via claude:claude-haiku-5-5 call, 24s, exit 0, prompt 4320 chars, stdout 1093 chars
+[11:23:17] Both disputes are resolved, and I kept both as low-confidence candidates for the Inbox. Counts: **kept 0, low 2, dropped 0.**
+
+- **Null byte injection** (low, judge `race`): a named web technique (`%00` on path and file parameters). It's listed in Wikipedia's injection-exploits category, but the scope doesn't name it, and it's only loosely a CWE weakness class, so membership is unclear.
+- **Frame injection** (low, judge `race`): a named browser-side injection of a frame into a page. It may just be a loose term for HTML or iframe injection, which the scope doesn't cover. I judged it `race` rather than the filter's `heisenbug`, because specialists know it but most players wouldn't.
+
+Both files are written to the requested paths. `resolved-aliases.json` is `{}`, because neither entry has an alias in the batch file and I didn't invent one.
+
+I couldn't run the JSON validation step, since Bash is disabled in this session. I re-read `resolved-candidates.json` and it is well-formed. `resolved-aliases.json` is a single `{}`, so it's trivially valid, but I haven't parsed it.
+
+

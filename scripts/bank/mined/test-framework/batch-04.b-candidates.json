@@ -1,0 +1,20 @@
+{
+ "test-framework": [
+  {
+   "name": "KUnit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "kunit test framework (kernel source)",
+   "why": "kernel unit test framework, specialists know it"
+  },
+  {
+   "name": "Test Template Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Test Template Framework (Wikipedia article title)",
+   "why": "formal-methods test framework, deep internals"
+  }
+ ],
+ "womm_candidates": [],
+ "bitflip_candidates": []
+}

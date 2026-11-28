@@ -1,0 +1,226 @@
+[
+ {
+  "name": "SIGINT",
+  "aliases": [
+   "INT"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SIGTERM",
+  "aliases": [
+   "TERM"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SIGKILL",
+  "aliases": [
+   "KILL"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SIGHUP",
+  "aliases": [
+   "HUP",
+   "hangup"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SIGSEGV",
+  "aliases": [
+   "SEGV",
+   "segmentation fault"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SIGQUIT",
+  "aliases": [
+   "QUIT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGSTOP",
+  "aliases": [
+   "STOP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGCONT",
+  "aliases": [
+   "CONT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGABRT",
+  "aliases": [
+   "ABRT",
+   "SIGIOT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGPIPE",
+  "aliases": [
+   "PIPE",
+   "broken pipe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGALRM",
+  "aliases": [
+   "ALRM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGCHLD",
+  "aliases": [
+   "CHLD",
+   "SIGCLD"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGFPE",
+  "aliases": [
+   "FPE",
+   "floating point exception"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGBUS",
+  "aliases": [
+   "BUS",
+   "bus error"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGILL",
+  "aliases": [
+   "ILL",
+   "illegal instruction"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGTRAP",
+  "aliases": [
+   "TRAP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGTSTP",
+  "aliases": [
+   "TSTP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGTTIN",
+  "aliases": [
+   "TTIN"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGTTOU",
+  "aliases": [
+   "TTOU"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGWINCH",
+  "aliases": [
+   "WINCH"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGUSR1",
+  "aliases": [
+   "USR1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGUSR2",
+  "aliases": [
+   "USR2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGIO",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGURG",
+  "aliases": [
+   "URG"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGVTALRM",
+  "aliases": [
+   "VTALRM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGPROF",
+  "aliases": [
+   "PROF"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGSYS",
+  "aliases": [
+   "SYS",
+   "bad system call"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGXCPU",
+  "aliases": [
+   "XCPU"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGXFSZ",
+  "aliases": [
+   "XFSZ"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGRTMIN",
+  "aliases": [
+   "RTMIN"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIGRTMAX",
+  "aliases": [
+   "RTMAX"
+  ],
+  "tier": "npe"
+ }
+]

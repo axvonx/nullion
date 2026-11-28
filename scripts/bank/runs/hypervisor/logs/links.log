@@ -1,0 +1,6 @@
+$ bash /Users/axvon/nullion/design/links/run.sh hypervisor  [5s, exit 0]
+FileNotFoundError: [Errno 2] No such file or directory: 'design/links/proposed/hypervisor.json'
+
+$ bash /Users/axvon/nullion/design/links/run.sh hypervisor  [4s, exit 0]
+FileNotFoundError: [Errno 2] No such file or directory: 'design/links/proposed/hypervisor.json'
+

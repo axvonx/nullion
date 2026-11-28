@@ -1,0 +1,83 @@
+{
+ "wiki": [
+  "Category:Injection exploits"
+ ],
+ "heads": [
+  "injection",
+  "scripting",
+  "forgery",
+  "smuggling",
+  "splitting",
+  "poisoning",
+  "deception",
+  "pollution",
+  "traversal",
+  "inclusion",
+  "redirect",
+  "hijacking",
+  "fixation",
+  "stuffing",
+  "spraying",
+  "rebinding",
+  "clickjacking",
+  "tossing",
+  "deserialization"
+ ],
+ "trees": [
+  "src/cpython",
+  "src/openjdk",
+  "src/postgres",
+  "src/redis",
+  "src/rust",
+  "src/llvm"
+ ],
+ "covers": {
+  "Injection": [
+   "Category:Injection exploits",
+   "src/postgres",
+   "src/cpython"
+  ],
+  "Cross-site scripting": [
+   "src/openjdk",
+   "src/rust"
+  ],
+  "Request forgery": [
+   "src/cpython",
+   "src/openjdk"
+  ],
+  "Request and response splitting": [
+   "src/cpython",
+   "src/llvm"
+  ],
+  "Cache attacks": [
+   "src/redis",
+   "src/rust"
+  ],
+  "Session and login": [
+   "src/openjdk",
+   "src/cpython"
+  ],
+  "Client-side and redirect": [
+   "src/cpython",
+   "src/rust"
+  ],
+  "Traversal, inclusion and XML": [
+   "src/openjdk",
+   "src/llvm"
+  ],
+  "Deserialization and pollution": [
+   "src/openjdk",
+   "src/cpython"
+  ],
+  "Compression and TLS side channels": [
+   "src/cpython",
+   "src/openjdk"
+  ]
+ },
+ "context": [
+  "web",
+  "HTTP",
+  "browser",
+  "cookie"
+ ]
+}

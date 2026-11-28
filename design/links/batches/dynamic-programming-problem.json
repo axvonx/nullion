@@ -1,0 +1,384 @@
+{
+ "id": "dynamic-programming-problem",
+ "prompt": "Name a dynamic programming problem",
+ "accepts": "Any named optimization or counting problem with a standard dynamic programming solution.",
+ "answers": [
+  {
+   "name": "coin change",
+   "aliases": [
+    "minimum coin change",
+    "coin change problem",
+    "change-making problem",
+    "making change"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "rod cutting",
+   "aliases": [
+    "cut rod",
+    "rod cutting problem"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Needleman–Wunsch",
+   "aliases": [
+    "Needleman-Wunsch algorithm"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Smith–Waterman",
+   "aliases": [
+    "Smith-Waterman algorithm"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Viterbi algorithm",
+   "aliases": [
+    "Viterbi"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "longest common subsequence",
+   "aliases": [
+    "LCS"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "knapsack problem",
+   "aliases": [
+    "knapsack",
+    "0/1 knapsack",
+    "0-1 knapsack"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "subset sum",
+   "aliases": [
+    "sum of subset",
+    "subset sum dynamic",
+    "subset sum problem"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "edit distance",
+   "aliases": [
+    "minimum edit distance",
+    "Levenshtein distance",
+    "Levenshtein",
+    "Wagner-Fischer algorithm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "egg dropping problem",
+   "aliases": [
+    "egg dropping puzzle",
+    "egg drop problem",
+    "egg drop"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "sequence alignment",
+   "aliases": [
+    "sequence alignment problem"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Held–Karp",
+   "aliases": [
+    "Held-Karp algorithm",
+    "Bellman-Held-Karp algorithm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "traveling salesman problem",
+   "aliases": [
+    "travelling salesman problem",
+    "TSP",
+    "traveling salesman"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "maximum subarray problem",
+   "aliases": [
+    "Kadane's algorithm",
+    "maximum subarray"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cocke–Younger–Kasami algorithm",
+   "aliases": [
+    "CYK algorithm",
+    "CYK"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "unbounded knapsack",
+   "aliases": [
+    "unbounded 0-1 knapsack",
+    "unbounded knapsack problem"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Floyd–Warshall",
+   "aliases": [
+    "Floyd–Warshall algorithm"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bellman–Ford",
+   "aliases": [
+    "Bellman–Ford algorithm"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "word break",
+   "aliases": [
+    "word break problem"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "longest palindromic subsequence",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "optimal binary search tree",
+   "aliases": [
+    "optimal BST"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "longest common substring",
+   "aliases": [
+    "longest common string",
+    "longest common substring problem"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "shortest common supersequence",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "partition problem",
+   "aliases": [
+    "minimum partition",
+    "number partitioning"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "matrix chain multiplication",
+   "aliases": [
+    "matrix chain order",
+    "matrix chain multiply",
+    "MCM"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "palindrome partitioning",
+   "aliases": [
+    "palindrome partitioning problem"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "wildcard matching",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "regex matching",
+   "aliases": [
+    "regex match"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Damerau–Levenshtein distance",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bounded knapsack problem",
+   "aliases": [
+    "Bounded knapsack"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Weighted interval scheduling",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Forward algorithm",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Forward–backward algorithm",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Dynamic time warping",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Warshall's algorithm",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Word wrap problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Knuth–Plass line breaking algorithm",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "longest increasing subsequence",
+   "aliases": [
+    "LIS"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "integer partition",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "optimal polygon triangulation",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Optimal string alignment",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Linear partition problem",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Backward algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Multiple-choice knapsack problem",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Tree edit distance",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gotoh's algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sankoff algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bitonic tour",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Segmented least squares",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BCJR algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Box stacking problem",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Nussinov algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Baum–Welch algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Assembly-line scheduling",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hirschberg's algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sellers algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Longest bitonic subsequence",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Myers–Miller algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Maximum sum increasing subsequence",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "longest repeating subsequence",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

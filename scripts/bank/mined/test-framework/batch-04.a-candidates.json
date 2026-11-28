@@ -1,0 +1,13 @@
+{
+  "test-framework": [
+    {
+      "name": "KUnit",
+      "aliases": ["Kernel Unit Testing Framework"],
+      "judge": "race",
+      "evidence": "3  kunit test framework (src/kernel, head noun: test framework); 6  unit testing framework and 3  kernel unit testing framework also in the kernel listing",
+      "why": "the Linux kernel's own in-kernel unit test framework, named by its docs; in scope as a kernel suite framework"
+    }
+  ],
+  "womm_candidates": [],
+  "bitflip_candidates": []
+}

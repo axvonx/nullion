@@ -1,0 +1,27 @@
+{
+  "consensus-protocol": [
+    {"name": "Paxos", "aliases": [], "judge": "off-by-one", "evidence": "Paxos (tlaplus/Examples/specifications dir)", "why": "the canonical crash-fault consensus protocol"},
+    {"name": "Multi-Paxos", "aliases": ["MultiPaxos"], "judge": "leak", "evidence": "MultiPaxos (tlaplus/Examples/specifications dir)", "why": "named Paxos variant running a replicated log"},
+    {"name": "Raft", "aliases": [], "judge": "off-by-one", "evidence": "raft (tlaplus/Examples/specifications dir)", "why": "leader-based crash-fault log replication protocol"},
+    {"name": "Fast Paxos", "aliases": ["FastPaxos"], "judge": "leak", "evidence": "fastpaxos (tlaplus/Examples/specifications dir)", "why": "named Paxos variant with a fast path"},
+    {"name": "Flexible Paxos", "aliases": ["FPaxos"], "judge": "race", "evidence": "fpaxos (tlaplus/Examples/specifications dir)", "why": "Paxos with relaxed quorum intersection; already in the Inbox"},
+    {"name": "EPaxos", "aliases": ["Egalitarian Paxos"], "judge": "leak", "evidence": "egalitarian-paxos (tlaplus/Examples/specifications dir)", "why": "leaderless Paxos variant; already in the Inbox"},
+    {"name": "CASPaxos", "aliases": [], "judge": "race", "evidence": "CASPaxos (tlaplus/Examples/specifications dir)", "why": "Paxos built as a compare-and-swap register"},
+    {"name": "Disk Paxos", "aliases": ["DiskPaxos"], "judge": "race", "evidence": "diskpaxos (tlaplus/Examples/specifications dir)", "why": "Paxos over shared disks instead of processes"},
+    {"name": "Byzantine Paxos", "aliases": ["ByzPaxos"], "judge": "race", "evidence": "byzpaxos (tlaplus/Examples/specifications dir)", "why": "Paxos tolerating Byzantine nodes"},
+    {"name": "M2Paxos", "aliases": ["M2-Paxos"], "judge": "heisenbug", "evidence": "m2paxos (tlaplus/Examples/specifications dir)", "why": "object-partitioned Paxos variant"},
+    {"name": "Bosco", "aliases": [], "judge": "heisenbug", "evidence": "bosco (tlaplus/Examples/specifications dir)", "why": "one-step Byzantine consensus protocol"},
+    {"name": "Slush", "aliases": [], "judge": "heisenbug", "evidence": "SlushProtocol (tlaplus/Examples/specifications dir)", "why": "the base protocol of the Avalanche family"},
+    {"name": "ParallelRaft", "aliases": ["ParalleRaft"], "judge": "race", "evidence": "ParalleRaft (tlaplus/Examples/specifications dir)", "why": "out-of-order Raft variant for storage logs"}
+  ],
+  "womm_candidates": [
+    {"name": "Disk Paxos", "aliases": ["DiskPaxos"], "judge": "race", "evidence": "diskpaxos (tlaplus/Examples/specifications dir)", "why": "sounds obscure but is only Paxos on disks"},
+    {"name": "Byzantine Paxos", "aliases": ["ByzPaxos"], "judge": "race", "evidence": "byzpaxos (tlaplus/Examples/specifications dir)", "why": "reads as the clever pick, a Paxos everyone already knows by name"},
+    {"name": "CASPaxos", "aliases": [], "judge": "race", "evidence": "CASPaxos (tlaplus/Examples/specifications dir)", "why": "a clever-sounding Paxos reduction many reach for"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Bosco", "aliases": [], "judge": "heisenbug", "evidence": "bosco (tlaplus/Examples/specifications dir)", "why": "a one-step Byzantine protocol with a delightfully odd name"},
+    {"name": "Slush", "aliases": [], "judge": "heisenbug", "evidence": "SlushProtocol (tlaplus/Examples/specifications dir)", "why": "a protocol named after a drink that anchors a whole family"},
+    {"name": "ParallelRaft", "aliases": ["ParalleRaft"], "judge": "race", "evidence": "ParalleRaft (tlaplus/Examples/specifications dir)", "why": "a Raft variant most players will not have met"}
+  ]
+}

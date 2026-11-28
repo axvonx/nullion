@@ -1,0 +1,49 @@
+--- haiku call, 57s, exit 0, prompt 3826 chars, stdout 7372 chars
+and finality", "depth": "deep"},
+{"name": "Tusk", "aliases": ["Tusk consensus"], "sub_kind": "Byzantine fault tolerant", "depth": "deep"},
+{"name": "Jolteon", "aliases": ["Jolteon consensus"], "sub_kind": "Byzantine fault tolerant", "depth": "deep"},
+{"name": "Simplex", "aliases": ["Simplex consensus"], "sub_kind": "Blockchain and finality", "depth": "deep"},
+{"name": "Mir-BFT", "aliases": ["Mir BFT", "MirBFT"], "sub_kind": "Byzantine fault tolerant", "depth": "deep"},
+{"name": "Kauri", "aliases": ["Kauri BFT"], "sub_kind": "Byzantine fault tolerant", "depth": "deep"},
+{"name": "SBFT", "aliases": ["Scalable BFT"], "sub_kind": "Byzantine fault tolerant", "depth": "deep"},
+{"name": "Cordial Miners", "aliases": ["Cordial Miners consensus"], "sub_kind": "Byzantine fault tolerant", "depth": "deep"},
+{"name": "Gasper", "aliases": ["Ethereum Gasper"], "sub_kind": "Blockchain and finality", "depth": "deep"},
+{"name": "Ditto", "aliases": ["Ditto protocol"], "sub_kind": "Byzantine fault tolerant", "depth": "deep"},
+{"name": "Dumbo", "aliases": ["Dumbo-BFT", "DumboBFT"], "sub_kind": "Asynchronous and randomized", "depth": "deep"},
+{"name": "Mysticeti", "aliases": ["Mysticeti consensus"], "sub_kind": "Blockchain and finality", "depth": "deep"},
+{"name": "Bitcoin-NG", "aliases": ["Bitcoin NG", "Bitcoin Next Generation"], "sub_kind": "Blockchain and finality", "depth": "deep"},
+{"name": "Tangaroa", "aliases": ["Tangaroa BFT"], "sub_kind": "Byzantine fault tolerant", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 24s, exit 0, prompt 4234 chars, stdout 4379 chars
+ue, "name": "Tenderbake", "tier": "heisenbug", "why": "Tezos's BFT consensus protocol from Nomadic Labs (2021), named in its docs and papers."},
+{"guess": "Ouroboros Genesis", "member": true, "name": "Ouroboros Genesis", "tier": "heisenbug", "why": "Named Ouroboros variant from Badertscher et al. (2018) for bootstrapping from genesis."},
+{"guess": "Tusk", "member": true, "name": "Tusk", "tier": "heisenbug", "why": "Consensus protocol built on the Narwhal DAG, from Danezis et al. (2022)."},
+{"guess": "Jolteon", "member": true, "name": "Jolteon", "tier": "heisenbug", "why": "Network-adaptive BFT protocol from Gelashvili et al. (Jolteon and Ditto), used by Diem and Aptos."},
+{"guess": "Simplex", "member": true, "name": "Simplex", "tier": "heisenbug", "why": "Named partially synchronous BFT consensus protocol from Chan and Pass (2023)."},
+{"guess": "Mir-BFT", "member": true, "name": "Mir-BFT", "tier": "heisenbug", "why": "Scalable BFT protocol with parallel leaders from Stathakopoulou et al. (2019)."},
+{"guess": "Kauri", "member": true, "name": "Kauri", "tier": "heisenbug", "why": "Tree-based pipelined BFT consensus protocol from Neiheiser et al. (2021)."},
+{"guess": "SBFT", "member": true, "name": "SBFT", "tier": "heisenbug", "why": "Scalable BFT consensus protocol from Golan Gueta et al. (2019)."},
+{"guess": "Cordial Miners", "member": true, "name": "Cordial Miners", "tier": "heisenbug", "why": "DAG-based consensus protocol from Keidar et al. (2022), named in the paper."}]
+```
+
+
+--- haiku call, 10s, exit 0, prompt 3986 chars, stdout 1137 chars
+[12:18:01] ```json
+[{"guess": "Gasper", "member": true, "name": "Gasper", "tier": "race", "why": "Ethereum's proof-of-stake protocol combining Casper FFG finality with LMD-GHOST fork choice, named in Buterin and Griffith's 2019 paper."},
+{"guess": "Ditto", "member": false, "name": "Ditto", "tier": "", "why": "Not a named consensus protocol I can cite; it is better known as a Pokémon or a Nix-style tool."},
+{"guess": "Dumbo", "member": true, "name": "DumBo", "tier": "heisenbug", "why": "DumBo (and DumBo-NG) is an asynchronous Byzantine fault-tolerant protocol from Guo et al., 2020."},
+{"guess": "Mysticeti", "member": true, "name": "Mysticeti", "tier": "heisenbug", "why": "Uncertified-DAG consensus protocol used by Sui, described in a 2024 paper by Babel et al."},
+{"guess": "Bitcoin-NG", "member": true, "name": "Bitcoin-NG", "tier": "race", "why": "Scalable blockchain consensus protocol with leader election and microblocks, from Eyal et al., 2016."},
+{"guess": "Tangaroa", "member": true, "name": "Tangaroa", "tier": "heisenbug", "why": "A Byzantine-fault-tolerant variant of Raft from Copeland and Zhong's 2016 work."}]
+```
+
+
+--- haiku call, 7s, exit 0, prompt 3943 chars, stdout 382 chars
+[12:18:09] ```json
+[{"guess": "Upright", "member": false, "name": "Upright", "tier": null, "why": "I know of no consensus protocol by this name in the literature, specifications or project docs."}, {"guess": "Ditto", "member": false, "name": "Ditto", "tier": null, "why": "Ditto is a Pokémon move, and also a mobile sync database product, but not a named consensus protocol."}]
+```
+
+

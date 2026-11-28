@@ -1,0 +1,90 @@
+{
+ "listings": [
+  {
+   "repo": "TheAlgorithms/Python",
+   "path": "dynamic_programming",
+   "type": "file"
+  },
+  {
+   "repo": "TheAlgorithms/C-Plus-Plus",
+   "path": "dynamic_programming",
+   "type": "file"
+  },
+  {
+   "repo": "TheAlgorithms/Rust",
+   "path": "src/dynamic_programming",
+   "type": "file"
+  },
+  {
+   "repo": "TheAlgorithms/Python",
+   "path": "graphs",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "algorithm",
+  "problem",
+  "distance",
+  "subsequence",
+  "knapsack",
+  "split",
+  "triangulation"
+ ],
+ "trees": [
+  "src/llvm",
+  "src/cpython",
+  "src/freebsd",
+  "src/postgres",
+  "src/openjdk"
+ ],
+ "context": [
+  "algorithm",
+  "problem"
+ ],
+ "covers": {
+  "sequence alignment and distance": [
+   "TheAlgorithms/Python/dynamic_programming",
+   "TheAlgorithms/C-Plus-Plus/dynamic_programming",
+   "TheAlgorithms/Rust/src/dynamic_programming",
+   "src/postgres",
+   "src/cpython"
+  ],
+  "longest-subsequence problems": [
+   "TheAlgorithms/Python/dynamic_programming",
+   "TheAlgorithms/C-Plus-Plus/dynamic_programming",
+   "TheAlgorithms/Rust/src/dynamic_programming",
+   "src/postgres",
+   "src/cpython"
+  ],
+  "knapsack and subset problems": [
+   "TheAlgorithms/Python/dynamic_programming",
+   "TheAlgorithms/C-Plus-Plus/dynamic_programming",
+   "TheAlgorithms/Rust/src/dynamic_programming",
+   "src/llvm",
+   "src/openjdk"
+  ],
+  "counting and change": [
+   "TheAlgorithms/Python/dynamic_programming",
+   "TheAlgorithms/C-Plus-Plus/dynamic_programming",
+   "TheAlgorithms/Rust/src/dynamic_programming",
+   "src/freebsd"
+  ],
+  "interval and tree splits": [
+   "TheAlgorithms/Python/dynamic_programming",
+   "TheAlgorithms/C-Plus-Plus/dynamic_programming",
+   "TheAlgorithms/Rust/src/dynamic_programming",
+   "src/llvm"
+  ],
+  "graph DP": [
+   "TheAlgorithms/Python/graphs",
+   "TheAlgorithms/Python/dynamic_programming",
+   "src/llvm",
+   "src/postgres"
+  ],
+  "sequence models": [
+   "TheAlgorithms/Python/dynamic_programming",
+   "src/cpython",
+   "src/openjdk"
+  ]
+ }
+}

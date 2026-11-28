@@ -1,0 +1,418 @@
+[
+ {
+  "name": "Commodore 128",
+  "a": {
+   "name": "Commodore 128",
+   "aliases": [
+    "c128"
+   ],
+   "judge": "race",
+   "evidence": "c128 (mame commodore file names)",
+   "why": "8-bit home line, 1985"
+  },
+  "b": {
+   "name": "Commodore 128",
+   "aliases": [
+    "C128"
+   ],
+   "judge": "npe",
+   "evidence": "mame/commodore: c128",
+   "why": "separate 1985 machine, not a revision"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "KIM-1",
+  "a": {
+   "name": "KIM-1",
+   "aliases": [
+    "kim1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kim1 (mame commodore file names)",
+   "why": "scope lists it (MOS-designed, not Commodore). Released 1975, outside Accepts date range: flag"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Atari 400",
+  "a": {
+   "name": "Atari 400",
+   "aliases": [
+    "atari400"
+   ],
+   "judge": "race",
+   "evidence": "atari400 (mame atari file names)",
+   "why": "scope; released 1979, outside Accepts date range: flag"
+  },
+  "b": {
+   "name": "Atari 400",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mame/atari: atari400",
+   "why": "named 8-bit Atari home micro"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Atari 800",
+  "a": {
+   "name": "Atari 800",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "scope off-by-one; not in batch"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amiga 500",
+  "a": {
+   "name": "Amiga 500",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "scope off-by-one; the batch has only the kernel fragment 'modified amiga', which is not evidence"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cambridge Z88",
+  "a": {
+   "name": "Cambridge Z88",
+   "aliases": [
+    "z88"
+   ],
+   "judge": "heisenbug",
+   "evidence": "z88 (mame sinclair file names)",
+   "why": "portable, 1987; fits home-oriented scope, not a listed example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NEC PC-88VA",
+  "a": {
+   "name": "NEC PC-88VA",
+   "aliases": [
+    "pc88va"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pc88va (mame nec file names)",
+   "why": "Japanese home line, released 1989"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sharp MZ-2000",
+  "a": {
+   "name": "Sharp MZ-2000",
+   "aliases": [
+    "mz2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mz2000 (mame sharp file names)",
+   "why": "Japanese home micro, 1982"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dragon 32",
+  "a": {
+   "name": "Dragon 32",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope npe; Inbox"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Oric-1",
+  "a": {
+   "name": "Oric-1",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope npe; Inbox suggested heisenbug, scope overrides"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Enterprise 64",
+  "a": {
+   "name": "Enterprise 64",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Inbox; womm candidate"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jupiter Ace",
+  "a": {
+   "name": "Jupiter Ace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Inbox; womm candidate"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sinclair ZX81",
+  "a": {
+   "name": "Sinclair ZX81",
+   "aliases": [
+    "ZX81"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope npe"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sinclair ZX80",
+  "a": {
+   "name": "Sinclair ZX80",
+   "aliases": [
+    "ZX80"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope lists it under early hobby computers; 1980"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amstrad CPC",
+  "a": {
+   "name": "Amstrad CPC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope leak"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sord M5",
+  "a": {
+   "name": "Sord M5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope leak"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mattel Aquarius",
+  "a": {
+   "name": "Mattel Aquarius",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope leak"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kaypro II",
+  "a": {
+   "name": "Kaypro II",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope leak; a portable, so it sits in home-oriented business"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tandy 1000",
+  "a": {
+   "name": "Tandy 1000",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope npe"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TRS-80 Color Computer",
+  "a": {
+   "name": "TRS-80 Color Computer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope lists the TRS-80 Color Computer; no alias added"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TRS-80 Model I",
+  "a": {
+   "name": "TRS-80 Model I",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope early hobby computer; released 1977, outside Accepts date range: flag"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Altair 8800",
+  "a": {
+   "name": "Altair 8800",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope early hobby computer; released 1975, outside Accepts date range: flag"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM PCjr",
+  "a": {
+   "name": "IBM PCjr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope home-oriented business machine"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Osborne 1",
+  "a": {
+   "name": "Osborne 1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope heisenbug; portable"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sega SC-3000",
+  "a": {
+   "name": "Sega SC-3000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope heisenbug; computer, not the SG-1000 console"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Commodore 16",
+  "a": {
+   "name": "Commodore 16",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TI-99/4A",
+  "a": {
+   "name": "TI-99/4A",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope US home micro"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MSX",
+  "a": {
+   "name": "MSX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope: named standard that was machines in their own right"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amiga 1000",
+  "a": {
+   "name": "Amiga 1000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind; Amiga line"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fujitsu FM-7",
+  "a": {
+   "name": "Fujitsu FM-7",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope race"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Commodore KIM-1",
+  "a": null,
+  "b": {
+   "name": "Commodore KIM-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mame/commodore: kim1",
+   "why": "early hobby kit scope names"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TK-2000",
+  "a": null,
+  "b": {
+   "name": "TK-2000",
+   "aliases": [
+    "TK2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame/apple: tk2000",
+   "why": "named Brazilian Apple II-compatible"
+  },
+  "batch": "batch-00.txt"
+ }
+]

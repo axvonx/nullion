@@ -1,0 +1,124 @@
+[
+ {
+  "name": "Fast Paxos",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Phase King",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mencius",
+  "aliases": [
+   "Mencius protocol"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "M2Paxos",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Avalanche",
+  "aliases": [
+   "Avalanche consensus",
+   "Avalanche protocol"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Snowman",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "dBFT",
+  "aliases": [
+   "Delegated Byzantine fault tolerance",
+   "Delegated BFT"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Jolteon",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ouroboros Crypsinous",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Snowflake",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Chandra-Toueg",
+  "aliases": [
+   "Chandra-Toueg consensus"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Tusk",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gasper",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Istanbul BFT",
+  "aliases": [
+   "IBFT",
+   "Istanbul Byzantine Fault Tolerance"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Generalized Paxos",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Viewstamped Replication",
+  "aliases": [
+   "Viewstamped replication protocol"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Zab",
+  "aliases": [
+   "ZooKeeper Atomic Broadcast"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Vertical Paxos",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Stellar Consensus Protocol",
+  "aliases": [
+   "SCP",
+   "Federated Byzantine Agreement"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ParallelRaft",
+  "aliases": [
+   "ParalleRaft"
+  ],
+  "tier": "Memory leak"
+ }
+]

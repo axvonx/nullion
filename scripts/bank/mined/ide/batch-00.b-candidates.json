@@ -1,0 +1,113 @@
+{
+ "ide": [
+  {
+   "name": "Visual Studio Code",
+   "aliases": [
+    "VS Code",
+    "vscode"
+   ],
+   "judge": "off-by-one",
+   "evidence": "vscode (editors dir names)",
+   "why": "major editor-based IDE"
+  },
+  {
+   "name": "Arduino IDE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "arduino (devel dir), arduino-builder, arduino-core",
+   "why": "vendor IDE for Arduino boards"
+  },
+  {
+   "name": "Code::Blocks",
+   "aliases": [
+    "codeblocks"
+   ],
+   "judge": "npe",
+   "evidence": "codeblocks (devel dir names)",
+   "why": "open-source C/C++ IDE"
+  },
+  {
+   "name": "Geany",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "geany (devel and editors dir names)",
+   "why": "lightweight editor-based IDE"
+  },
+  {
+   "name": "Lazarus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lazarus (editors dir names)",
+   "why": "Free Pascal IDE, Delphi-like"
+  },
+  {
+   "name": "DrJava",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "drjava (editors dir names)",
+   "why": "lightweight Java IDE, niche"
+  },
+  {
+   "name": "GNOME Builder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gnome-builder (devel dir names)",
+   "why": "GNOME's own IDE, specialist"
+  },
+  {
+   "name": "EiffelStudio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eiffelstudio (devel dir names)",
+   "why": "Eiffel language environment, deep internals"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Geany",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "geany (devel and editors dir names)",
+   "why": "feels obscure, is well known"
+  },
+  {
+   "name": "Lazarus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lazarus (editors dir names)",
+   "why": "feels obscure, is well known"
+  },
+  {
+   "name": "Code::Blocks",
+   "aliases": [
+    "codeblocks"
+   ],
+   "judge": "npe",
+   "evidence": "codeblocks (devel dir names)",
+   "why": "feels obscure, is widely used"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "EiffelStudio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eiffelstudio (devel dir names)",
+   "why": "Eiffel environment, delightful deep cut"
+  },
+  {
+   "name": "GNOME Builder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gnome-builder (devel dir names)",
+   "why": "GNOME's own IDE, delightful deep cut"
+  },
+  {
+   "name": "DrJava",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "drjava (editors dir names)",
+   "why": "Java teaching IDE, delightful deep cut"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+[
+ {
+  "name": "klish",
+  "a": {
+   "name": "klish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/klish (Repology freebsd)",
+   "why": "a CLI shell framework used on embedded gear"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lshell",
+  "a": {
+   "name": "lshell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "universe/shells lshell (Repology ubuntu_16_04)",
+   "why": "a restricted interactive shell, deep cut"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bosh",
+  "a": {
+   "name": "bosh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/bosh (Repology freebsd)",
+   "why": "a Bourne-style shell, deep cut"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "psh",
+  "a": {
+   "name": "psh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/psh (Repology freebsd); app-shells/psh (liguros)",
+   "why": "a small shell, deep cut"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ibsh",
+  "a": {
+   "name": "ibsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/ibsh (Repology freebsd)",
+   "why": "a small shell, deep cut"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "etsh",
+  "a": {
+   "name": "etsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/etsh (Repology freebsd)",
+   "why": "an enhanced tcsh variant with its own name"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mpibash",
+  "a": {
+   "name": "mpibash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-shells/mpibash (liguros)",
+   "why": "a bash variant for MPI, deep cut"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mrsh",
+  "a": {
+   "name": "mrsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-shells/mrsh (liguros)",
+   "why": "a minimal Bourne-style shell, deep cut"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "fizsh",
+  "a": {
+   "name": "fizsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "universe/shells fizsh (Repology ubuntu_16_04)",
+   "why": "a zsh fork with its own name, deep cut"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

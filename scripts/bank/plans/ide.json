@@ -1,0 +1,126 @@
+{
+ "listings": [
+  {
+   "repo": "freebsd/freebsd-ports",
+   "path": "devel",
+   "type": "dir"
+  },
+  {
+   "repo": "freebsd/freebsd-ports",
+   "path": "editors",
+   "type": "dir"
+  },
+  {
+   "repo": "macports/macports-ports",
+   "path": "devel",
+   "type": "dir"
+  },
+  {
+   "repo": "NixOS/nixpkgs",
+   "path": "pkgs/applications/editors",
+   "type": "dir"
+  }
+ ],
+ "repology": [
+  {
+   "repo": "freebsd",
+   "category": "editors"
+  },
+  {
+   "repo": "ubuntu_14_04",
+   "category": "universe/editors"
+  },
+  {
+   "repo": "pureos_landing",
+   "category": "science"
+  },
+  {
+   "repo": "macports",
+   "category": "lang"
+  },
+  {
+   "repo": "epel_7",
+   "category": "Development/Languages"
+  },
+  {
+   "repo": "opensuse_leap_15_5",
+   "category": "Development/Languages/Python"
+  },
+  {
+   "repo": "pureos_byzantium",
+   "category": "lisp"
+  },
+  {
+   "repo": "ubuntu_27_04",
+   "category": "universe/lisp"
+  }
+ ],
+ "heads": [
+  "IDE",
+  "Studio",
+  "Builder",
+  "Creator"
+ ],
+ "trees": [
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/openjdk",
+  "src/llvm",
+  "src/cpython"
+ ],
+ "covers": {
+  "general-purpose suites": [
+   "src/win32",
+   "freebsd/freebsd-ports/devel",
+   "freebsd/freebsd-ports/editors",
+   "NixOS/nixpkgs/pkgs/applications/editors",
+   "ubuntu_14_04 universe/editors"
+  ],
+  "language-specific IDEs": [
+   "macports/lang",
+   "epel_7 Development/Languages",
+   "freebsd/freebsd-ports/devel",
+   "macports/macports-ports/devel",
+   "src/openjdk"
+  ],
+  "editor-based IDEs": [
+   "freebsd/editors",
+   "ubuntu_14_04 universe/editors",
+   "NixOS/nixpkgs/pkgs/applications/editors",
+   "freebsd/freebsd-ports/editors"
+  ],
+  "platform and vendor IDEs": [
+   "src/llvm",
+   "src/windows-driver-docs",
+   "epel_7 Development/Languages",
+   "macports/macports-ports/devel"
+  ],
+  "historical IDEs": [
+   "src/win32",
+   "freebsd/freebsd-ports/devel",
+   "src/cpython"
+  ],
+  "Smalltalk and Lisp environments": [
+   "pureos_byzantium lisp",
+   "ubuntu_27_04 universe/lisp",
+   "src/openjdk"
+  ],
+  "data and science IDEs": [
+   "pureos_landing science",
+   "opensuse_leap_15_5 Development/Languages/Python",
+   "freebsd/freebsd-ports/devel"
+  ],
+  "browser and cloud IDEs": [
+   "src/cpython",
+   "src/llvm",
+   "freebsd/freebsd-ports/devel"
+  ]
+ },
+ "context": [
+  "IDE",
+  "integrated development environment",
+  "Studio",
+  "Builder",
+  "Creator"
+ ]
+}

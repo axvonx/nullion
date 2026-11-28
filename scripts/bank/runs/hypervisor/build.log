@@ -1,0 +1,43 @@
+drafted scripts/bank/scopes/hypervisor.md (LLM draft: the owner vetoes)
+
+== pipeline hypervisor: scripts/bank/pipeline.py hypervisor
+[hypervisor] plan: running...
+[hypervisor] plan: done in 443s
+[hypervisor] harvest: running...
+[hypervisor] harvest: done in 10s
+[hypervisor] filter: running...
+  hypervisor: batch-00.b: 11 kept
+  hypervisor: batch-00.a: 29 kept
+[hypervisor] filter: done in 63s
+[hypervisor] compare: running...
+[hypervisor] compare: done in 0s
+[hypervisor] escalate: running...
+[hypervisor] escalate: done in 44s
+[hypervisor] merge: running...
+[hypervisor] merge: done in 11s
+[hypervisor] obvious: running...
+[hypervisor] obvious: done in 40s
+[hypervisor] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 36/60 real probe answers playable (60%); 0 Inbox-only, 24 added to the Inbox; misses: Nutanix AHV, VMware GSX Server, VMware ESX Server, PowerVM, VMware Server, Virtual Iron, Parallels Workstation, IBM PowerKVM, Sun xVM Server, Xen Cloud Platform, XenExpress, xhyve ... (design/recall/hypervisor-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! hypervisor: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox hypervisor: scripts/bank/promote-inbox.py hypervisor
+hypervisor: 25 promoted
+25 Inbox lines promoted
+
+== pipeline hypervisor (from recall): scripts/bank/pipeline.py hypervisor --from recall
+[hypervisor] plan: done (skipped)
+[hypervisor] harvest: done (skipped)
+[hypervisor] filter: done (skipped)
+[hypervisor] compare: done (skipped)
+[hypervisor] escalate: done (skipped)
+[hypervisor] merge: done (skipped)
+[hypervisor] obvious: done (skipped)
+[hypervisor] recall: running...
+[hypervisor] recall: done in 0s
+[hypervisor] dupes: running...
+[hypervisor] dupes: done in 0s
+[hypervisor] links: running...
+
+PIPELINE FAILED: design/links/proposed/hypervisor.json is missing or invalid after two tries (see logs/links.log)

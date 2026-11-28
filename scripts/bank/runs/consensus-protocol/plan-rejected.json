@@ -1,0 +1,61 @@
+{
+ "error": "harvest produced 3 lines in 1 batches: the plan's sources are too thin",
+ "plan": {
+  "heads": [
+   "consensus protocol",
+   "consensus algorithm",
+   "atomic broadcast"
+  ],
+  "trees": [
+   "kernel",
+   "src/redis",
+   "src/postgres"
+  ],
+  "context": [
+   "consensus",
+   "agreement"
+  ],
+  "covers": {
+   "Crash-fault (Paxos family)": [
+    "kernel",
+    "src/redis",
+    "src/postgres"
+   ],
+   "Crash-fault (leader-based)": [
+    "kernel",
+    "src/redis",
+    "src/postgres"
+   ],
+   "Leaderless and rotating-leader": [
+    "kernel",
+    "src/redis",
+    "src/postgres"
+   ],
+   "Byzantine fault tolerant": [
+    "kernel",
+    "src/redis",
+    "src/postgres"
+   ],
+   "Blockchain and finality": [
+    "kernel",
+    "src/redis",
+    "src/postgres"
+   ],
+   "Asynchronous and randomized": [
+    "kernel",
+    "src/redis",
+    "src/postgres"
+   ],
+   "Synchronous and round-based": [
+    "kernel",
+    "src/redis",
+    "src/postgres"
+   ],
+   "Graph-based": [
+    "kernel",
+    "src/redis",
+    "src/postgres"
+   ]
+  }
+ }
+}

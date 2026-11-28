@@ -1,0 +1,126 @@
+{
+ "test-framework": [
+  {
+   "name": "HUnit",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "QuickCheck",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "doctest",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hedgehog",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Hspec",
+   "aliases": [
+    "hspec-core"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SmallCheck",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LeanCheck",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "falsify",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tasty",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sydtest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sandwich",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "easytest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "nanospec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "shelltestrunner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KUnit",
+   "aliases": [
+    "Kernel Unit Testing Framework"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AC-MiniTest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "tasty-bdd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "polysemy-test",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "skeletest",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "test-framework": [
+   "test framework",
+   "testing framework",
+   "test harness",
+   "test runner",
+   "unit test"
+  ]
+ }
+}

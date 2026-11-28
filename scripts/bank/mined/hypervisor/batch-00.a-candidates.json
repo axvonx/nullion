@@ -1,0 +1,43 @@
+{
+  "hypervisor": [
+    {"name": "KVM", "aliases": [], "judge": "off-by-one", "evidence": "kvm hypervisor (kernel)", "why": "kernel-integrated hypervisor named by its project name"},
+    {"name": "Xen", "aliases": [], "judge": "off-by-one", "evidence": "xen hypervisor (kernel); app-emulation/xen (Repology)", "why": "type 1 hypervisor, well known"},
+    {"name": "VirtualBox", "aliases": ["vbox", "Oracle VirtualBox"], "judge": "off-by-one", "evidence": "virtualbox (Repology opensuse); app-emulation/virtualbox (Repology); vbox (libvirt/src dir)", "why": "type 2 hosted hypervisor, the product name"},
+    {"name": "VMware ESXi", "aliases": ["ESX"], "judge": "off-by-one", "evidence": "esx (libvirt/src dir)", "why": "type 1 hypervisor; ESX is its directory and older name"},
+    {"name": "Hyper-V", "aliases": ["hyperv", "Microsoft Hyper-V"], "judge": "off-by-one", "evidence": "hyper-v hypervisor (kernel); hyperv (libvirt/src dir)", "why": "Microsoft type 1 hypervisor"},
+    {"name": "ACRN", "aliases": [], "judge": "race", "evidence": "acrn hypervisor (kernel)", "why": "embedded real-time type 1 hypervisor"},
+    {"name": "pKVM", "aliases": [], "judge": "race", "evidence": "pkvm hypervisor (kernel)", "why": "protected KVM, Android's arm64 hypervisor"},
+    {"name": "bhyve", "aliases": [], "judge": "npe", "evidence": "bhyve (libvirt/src dir)", "why": "FreeBSD kernel hypervisor"},
+    {"name": "QEMU", "aliases": [], "judge": "npe", "evidence": "qemu (libvirt/src dir); emulators/qemu (Repology pkgsrc)", "why": "emulator-hypervisor that runs as the VMM under KVM or Xen"},
+    {"name": "Firecracker", "aliases": [], "judge": "npe", "evidence": "app-emulation/firecracker-bin (Repology liguros)", "why": "microVM monitor built on KVM"},
+    {"name": "HAXM", "aliases": [], "judge": "race", "evidence": "emulators/haxm (Repology pkgsrc)", "why": "Intel hardware-accelerated execution hypervisor module"},
+    {"name": "Jailhouse", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "separation partitioning hypervisor for Linux"},
+    {"name": "NVMM", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "NetBSD's kernel virtualisation module"},
+    {"name": "Hafnium", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "Arm secure-world partition manager"},
+    {"name": "Cloud Hypervisor", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "Rust VMM on KVM; the libvirt ch driver is its abbreviation but is not named in the batch"},
+    {"name": "Xvisor", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "open-source embedded type 1 hypervisor"},
+    {"name": "Parallels Desktop", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "type 2 hypervisor for macOS"},
+    {"name": "Windows Virtual PC", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "Microsoft type 2 hypervisor for desktop Windows"},
+    {"name": "Bareflank", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "C++ microhypervisor framework"},
+    {"name": "VM/370", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "IBM CP/CMS hypervisor for System/370"},
+    {"name": "CP-67", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "IBM CP/CMS hypervisor for System/360-67, VM/370's predecessor"},
+    {"name": "PikeOS", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "SYSGO separation kernel hypervisor for safety-critical systems"},
+    {"name": "Denali", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "early paravirtualising VMM from a 2002 paper"},
+    {"name": "lguest", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "Linux's teaching hypervisor"},
+    {"name": "NOVA microhypervisor", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "small microhypervisor from TU Dresden"},
+    {"name": "Muen", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "verified separation kernel for x86"},
+    {"name": "VMware Workstation", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "type 2 hosted hypervisor for desktops"},
+    {"name": "AWS Nitro hypervisor", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "AWS's cloud hypervisor"},
+    {"name": "crosvm", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "Google's Rust VMM for ChromeOS and Android"}
+  ],
+  "womm_candidates": [
+    {"name": "bhyve", "aliases": [], "judge": "npe", "evidence": "bhyve (libvirt/src dir)", "why": "sounds obscure and reads as clever, yet is FreeBSD's standard hypervisor"},
+    {"name": "Firecracker", "aliases": [], "judge": "npe", "evidence": "app-emulation/firecracker-bin (Repology liguros)", "why": "a catchy name that players reach for as obscure, though it runs AWS Lambda"},
+    {"name": "Xvisor", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "looks like an obscure embedded pick, yet is an ordinary open-source hypervisor"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Denali", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "a 2002 paper's VMM that almost nobody can name"},
+    {"name": "CP-67", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "the 1960s ancestor of every mainframe hypervisor"},
+    {"name": "Muen", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "a verified separation kernel with a single-digit community"}
+  ]
+}

@@ -1,0 +1,275 @@
+{
+ "home-computer-1980s": [
+  {
+   "name": "Commodore 64",
+   "aliases": [
+    "C64"
+   ],
+   "judge": "off-by-one",
+   "evidence": "mame/commodore: c64",
+   "why": "named home micro"
+  },
+  {
+   "name": "ZX Spectrum",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "mame/sinclair: spectrum",
+   "why": "named home micro line"
+  },
+  {
+   "name": "Apple II",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "mame/apple: apple2",
+   "why": "named home micro line"
+  },
+  {
+   "name": "Commodore 128",
+   "aliases": [
+    "C128"
+   ],
+   "judge": "npe",
+   "evidence": "mame/commodore: c128",
+   "why": "separate 1985 machine, not a revision"
+  },
+  {
+   "name": "Commodore PET",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mame/commodore: pet",
+   "why": "named 1977 line sold to households"
+  },
+  {
+   "name": "VIC-20",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mame/commodore: vic20",
+   "why": "named home micro"
+  },
+  {
+   "name": "Commodore Plus/4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mame/commodore: plus4",
+   "why": "named 1984 home machine"
+  },
+  {
+   "name": "Commodore KIM-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mame/commodore: kim1",
+   "why": "early hobby kit scope names"
+  },
+  {
+   "name": "Apple I",
+   "aliases": [
+    "Apple 1"
+   ],
+   "judge": "race",
+   "evidence": "mame/apple: apple1",
+   "why": "named early Apple machine"
+  },
+  {
+   "name": "Apple IIgs",
+   "aliases": [
+    "Apple 2GS"
+   ],
+   "judge": "race",
+   "evidence": "mame/apple: apple2gs",
+   "why": "named 16-bit Apple II line"
+  },
+  {
+   "name": "Apple Macintosh 128K",
+   "aliases": [
+    "Mac 128K"
+   ],
+   "judge": "npe",
+   "evidence": "mame/apple: mac128",
+   "why": "named 1984 home-oriented machine"
+  },
+  {
+   "name": "Atari 400",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mame/atari: atari400",
+   "why": "named 8-bit Atari home micro"
+  },
+  {
+   "name": "Atari ST",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mame/atari: atarist",
+   "why": "named 16-bit home line"
+  },
+  {
+   "name": "Acorn Electron",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mame/acorn: electron",
+   "why": "named Acorn home micro"
+  },
+  {
+   "name": "BBC Micro",
+   "aliases": [
+    "BBC",
+    "BBC Model B"
+   ],
+   "judge": "off-by-one",
+   "evidence": "mame/acorn: bbc, bbcb",
+   "why": "named home micro line"
+  },
+  {
+   "name": "Acorn Archimedes",
+   "aliases": [
+    "A310"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame/acorn: aa310",
+   "why": "named home line model"
+  },
+  {
+   "name": "Acorn Atom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mame/acorn: atom",
+   "why": "named 1980 UK home micro"
+  },
+  {
+   "name": "Sinclair QL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mame/sinclair: ql",
+   "why": "named 16-bit Sinclair machine"
+  },
+  {
+   "name": "Elwro 800 Junior",
+   "aliases": [
+    "Elwro 800"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame/sinclair: elwro800",
+   "why": "named Polish Eastern bloc home micro"
+  },
+  {
+   "name": "Pravetz 8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mame/apple: prav8ckb",
+   "why": "named Soviet Apple II clone"
+  },
+  {
+   "name": "TK-2000",
+   "aliases": [
+    "TK2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame/apple: tk2000",
+   "why": "named Brazilian Apple II-compatible"
+  },
+  {
+   "name": "Sharp X1",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mame/sharp: x1",
+   "why": "named Japanese home micro"
+  },
+  {
+   "name": "Sharp X68000",
+   "aliases": [
+    "X68000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame/sharp: x68k",
+   "why": "named Japanese 16-bit home machine"
+  },
+  {
+   "name": "Sharp MZ-700",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mame/sharp: mz700",
+   "why": "named 1982 Japanese home micro"
+  },
+  {
+   "name": "Sharp MZ-2500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mame/sharp: mz2500",
+   "why": "named 1985 Japanese home machine"
+  },
+  {
+   "name": "NEC PC-6001",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mame/nec: pc6001",
+   "why": "named Japanese 1981 home micro"
+  },
+  {
+   "name": "NEC PC-8801",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mame/nec: pc8801",
+   "why": "named Japanese 8-bit line"
+  },
+  {
+   "name": "Timex Sinclair 1000",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mame/sinclair: timex",
+   "why": "named US Sinclair-derived home computer"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Apple I",
+   "aliases": [
+    "Apple 1"
+   ],
+   "judge": "race",
+   "evidence": "mame/apple: apple1",
+   "why": "famous enough to be a cliché"
+  },
+  {
+   "name": "Sinclair QL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mame/sinclair: ql",
+   "why": "players reach for it as obscure"
+  },
+  {
+   "name": "Acorn Archimedes",
+   "aliases": [
+    "A310"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame/acorn: aa310",
+   "why": "feels obscure but is widely known"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Pravetz 8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mame/apple: prav8ckb",
+   "why": "Soviet Apple II clone, delightful surprise"
+  },
+  {
+   "name": "Elwro 800 Junior",
+   "aliases": [
+    "Elwro 800"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame/sinclair: elwro800",
+   "why": "Polish home micro, rare and specific"
+  },
+  {
+   "name": "TK-2000",
+   "aliases": [
+    "TK2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame/apple: tk2000",
+   "why": "Brazilian Apple II clone, deep cut"
+  }
+ ]
+}

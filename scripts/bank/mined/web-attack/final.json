@@ -1,0 +1,68 @@
+{
+ "web-attack": [
+  {
+   "name": "SQL injection",
+   "aliases": [
+    "SQLi"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cross-site scripting",
+   "aliases": [
+    "XSS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Path traversal",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LDAP injection",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "File inclusion",
+   "aliases": [
+    "file inclusion vulnerability",
+    "local file inclusion"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Shell injection",
+   "aliases": [
+    "command injection"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DOM clobbering",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Null byte injection",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Frame injection",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "web-attack": [
+   "web",
+   "HTTP",
+   "browser",
+   "cookie"
+  ]
+ }
+}

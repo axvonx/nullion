@@ -1,0 +1,214 @@
+{
+ "id": "video-game-console-1990s",
+ "prompt": "Name a video game console from the 1990s",
+ "accepts": "a home or handheld video game console first released between 1990 and 1999.",
+ "answers": [
+  {
+   "name": "Nintendo 64",
+   "aliases": [
+    "N64"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Super Nintendo Entertainment System",
+   "aliases": [
+    "SNES",
+    "Super NES",
+    "Super Famicom",
+    "Super Nintendo"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "PlayStation",
+   "aliases": [
+    "PS1",
+    "PSX",
+    "Sony PlayStation",
+    "Sony PlayStation 1"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Dreamcast",
+   "aliases": [
+    "Sega Dreamcast"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Game Gear",
+   "aliases": [
+    "Sega Game Gear"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Amiga CD32",
+   "aliases": [
+    "CD32",
+    "Commodore CD32"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Atari Jaguar",
+   "aliases": [
+    "Jaguar"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Philips CD-i",
+   "aliases": [
+    "CD-i"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Sega Saturn",
+   "aliases": [
+    "Saturn"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Virtual Boy",
+   "aliases": [
+    "vboy",
+    "Nintendo Virtual Boy"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "3DO",
+   "aliases": [
+    "3DO Interactive Multiplayer",
+    "3DO Multiplayer",
+    "3DO Interactive"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Neo Geo AES",
+   "aliases": [
+    "Neo Geo Advanced Entertainment System"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Game Boy Color",
+   "aliases": [
+    "GBC",
+    "Nintendo Game Boy Color"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "TurboDuo",
+   "aliases": [
+    "PC Engine Duo",
+    "NEC TurboDuo"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Pioneer LaserActive",
+   "aliases": [
+    "LaserActive"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Neo Geo CD",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Sega Nomad",
+   "aliases": [
+    "Nomad"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bandai Pippin",
+   "aliases": [
+    "Apple Pippin",
+    "Pippin"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "FM Towns Marty",
+   "aliases": [
+    "Marty",
+    "FM Towns"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Tiger Game.com",
+   "aliases": [
+    "Game.com"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Sega Pico",
+   "aliases": [
+    "Pico"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Amstrad GX4000",
+   "aliases": [
+    "GX4000"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "WonderSwan",
+   "aliases": [
+    "Bandai WonderSwan"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Neo Geo Pocket",
+   "aliases": [
+    "Neo Geo Pocket Color",
+    "NGPC"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PC-FX",
+   "aliases": [
+    "NEC PC-FX"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bandai Playdia",
+   "aliases": [
+    "Playdia"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Super A'Can",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Casio Loopy",
+   "aliases": [
+    "Loopy"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

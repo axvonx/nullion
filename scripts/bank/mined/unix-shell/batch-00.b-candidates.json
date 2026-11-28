@@ -1,0 +1,278 @@
+{
+ "unix-shell": [
+  {
+   "name": "bash",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "shells/bash (FreeBSD); Inbox bash",
+   "why": "default Linux shell"
+  },
+  {
+   "name": "zsh",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "shells/zsh (FreeBSD); Inbox zsh",
+   "why": "default macOS shell"
+  },
+  {
+   "name": "fish",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "shells/fish (FreeBSD); Inbox fish",
+   "why": "popular modern interactive shell"
+  },
+  {
+   "name": "csh",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "universe/shells csh (Ubuntu)",
+   "why": "classic C shell"
+  },
+  {
+   "name": "ksh",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "universe/shells ksh (Ubuntu)",
+   "why": "Korn shell, widely known"
+  },
+  {
+   "name": "tcsh",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "universe/shells tcsh (Ubuntu)",
+   "why": "enhanced C shell"
+  },
+  {
+   "name": "dash",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "shells/dash (FreeBSD)",
+   "why": "Debian /bin/sh"
+  },
+  {
+   "name": "ash",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "System/Shells ash (openSUSE)",
+   "why": "Almquist shell, BusyBox"
+  },
+  {
+   "name": "rc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "shells/rc (FreeBSD); Inbox rc",
+   "why": "Plan 9 rc family"
+  },
+  {
+   "name": "es",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "shells/es (FreeBSD); Inbox es",
+   "why": "rc-family shell with functions"
+  },
+  {
+   "name": "elvish",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "app-shells/elvish (Liguros); Inbox elvish",
+   "why": "modern Go shell"
+  },
+  {
+   "name": "nushell",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "shells/nushell (FreeBSD)",
+   "why": "structured-data modern shell"
+  },
+  {
+   "name": "xonsh",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "shells/xonsh (FreeBSD)",
+   "why": "Python-based shell"
+  },
+  {
+   "name": "scsh",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "System/Shells scsh (openSUSE)",
+   "why": "Scheme shell"
+  },
+  {
+   "name": "pdksh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "shells/pdksh (FreeBSD)",
+   "why": "public-domain Korn shell"
+  },
+  {
+   "name": "oksh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "shells/oksh (FreeBSD)",
+   "why": "OpenBSD Korn shell"
+  },
+  {
+   "name": "yash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "universe/shells yash (Ubuntu); Inbox yash",
+   "why": "POSIX-focused shell"
+  },
+  {
+   "name": "osh",
+   "aliases": [
+    "oils"
+   ],
+   "judge": "race",
+   "evidence": "shells/oils (FreeBSD), Oils project",
+   "why": "Oils POSIX-compatible shell"
+  },
+  {
+   "name": "posh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "universe/shells posh (Ubuntu)",
+   "why": "Debian Policy shell"
+  },
+  {
+   "name": "mksh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "shells/mksh (FreeBSD)",
+   "why": "MirBSD Korn shell"
+  },
+  {
+   "name": "loksh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "app-shells/loksh (Liguros)",
+   "why": "Linux port of OpenBSD ksh"
+  },
+  {
+   "name": "ksh93",
+   "aliases": [
+    "ast-ksh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "shells/ksh93, shells/ast-ksh (FreeBSD)",
+   "why": "AT&T ksh93 implementation"
+  },
+  {
+   "name": "v7sh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/v7sh (FreeBSD)",
+   "why": "Version 7 Unix Bourne shell"
+  },
+  {
+   "name": "ion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/ion (FreeBSD)",
+   "why": "Redox OS shell"
+  },
+  {
+   "name": "Heirloom sh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/heirloom-sh (FreeBSD)",
+   "why": "Heirloom Bourne sh build"
+  },
+  {
+   "name": "sash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/sash (FreeBSD); Inbox none",
+   "why": "standalone shell with builtins"
+  },
+  {
+   "name": "nsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/nsh (FreeBSD)",
+   "why": "NuttX embedded shell"
+  },
+  {
+   "name": "rush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/rush (FreeBSD)",
+   "why": "restricted user shell"
+  },
+  {
+   "name": "brush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t2 extra/shell brush",
+   "why": "Rust bash-compatible shell"
+  },
+  {
+   "name": "murex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/murex (FreeBSD)",
+   "why": "typed modern shell"
+  },
+  {
+   "name": "hotwire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t2 extra/shell hotwire",
+   "why": "object-oriented modern shell"
+  },
+  {
+   "name": "schemesh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/schemesh (FreeBSD)",
+   "why": "Scheme-based shell"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "es",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "shells/es (FreeBSD)",
+   "why": "obscure-feeling rc descendant"
+  },
+  {
+   "name": "xonsh",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "shells/xonsh (FreeBSD)",
+   "why": "nerdy Python shell pick"
+  },
+  {
+   "name": "oksh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "shells/oksh (FreeBSD)",
+   "why": "OpenBSD ksh, feels clever"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "v7sh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/v7sh (FreeBSD)",
+   "why": "Version 7 Bourne shell"
+  },
+  {
+   "name": "schemesh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/schemesh (FreeBSD)",
+   "why": "Scheme-based shell"
+  },
+  {
+   "name": "Heirloom sh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shells/heirloom-sh (FreeBSD)",
+   "why": "Heirloom Bourne sh build"
+  }
+ ]
+}

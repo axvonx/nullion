@@ -1,0 +1,13 @@
+{
+ "id": "build-tool",
+ "stages": {
+  "plan": {
+   "status": "failed",
+   "started": "2026-11-28T17:22:30+00:00",
+   "seconds": 934,
+   "error": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=language-native&srnamespace=14&srlimit=6&format=json&formatversion=2"
+  }
+ },
+ "gates": {},
+ "warnings": []
+}

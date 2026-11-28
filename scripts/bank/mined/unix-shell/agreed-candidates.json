@@ -1,0 +1,170 @@
+{
+ "unix-shell": [
+  {
+   "name": "bash",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "zsh",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "fish",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "csh",
+   "aliases": [
+    "44bsd-csh"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "tcsh",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dash",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ash",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ksh",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ksh93",
+   "aliases": [
+    "ast-ksh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mksh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pdksh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oksh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "posh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "yash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rc",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "es",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "elvish",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nushell",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "xonsh",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "scsh",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Oils",
+   "aliases": [
+    "osh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "loksh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "heirloom-sh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "murex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rush",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hotwire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "brush",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "v7sh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nsh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "schemesh",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

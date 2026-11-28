@@ -1,0 +1,35 @@
+{
+ "ide": [
+  {
+   "name": "Squeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "squeak (Repology macports package name)",
+   "why": "Smalltalk environment named in scope"
+  },
+  {
+   "name": "EiffelStudio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "eiffelstudio (Repology macports package name)",
+   "why": "Eiffel's own IDE product"
+  },
+  {
+   "name": "Processing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "processing (Repology macports package name)",
+   "why": "Processing IDE, a named creative-coding IDE"
+  }
+ ],
+ "womm_candidates": [
+  "Squeak",
+  "EiffelStudio",
+  "Processing"
+ ],
+ "bitflip_candidates": [
+  "Squeak",
+  "EiffelStudio",
+  "Processing"
+ ]
+}

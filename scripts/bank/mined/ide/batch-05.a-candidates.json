@@ -1,0 +1,13 @@
+{
+  "ide": [
+    {
+      "name": "Ninja-IDE",
+      "aliases": ["Ninja IDE"],
+      "judge": "heisenbug",
+      "evidence": "ninja-ide (batch line 22, Repology opensuse_leap_15_5 Development/Languages/Python package names)",
+      "why": "named Python IDE packaged under its own name; niche, so deep-cut tier"
+    }
+  ],
+  "womm_candidates": [],
+  "bitflip_candidates": []
+}

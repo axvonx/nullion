@@ -1,0 +1,35 @@
+--- haiku call, 24s, exit 0, prompt 5095 chars, stdout 1888 chars
+{"name": "EINVAL", "aliases": [], "tier": "off-by-one"},
+  {"name": "EIO", "aliases": [], "tier": "off-by-one"},
+  {"name": "ENOMEM", "aliases": [], "tier": "off-by-one"},
+  {"name": "EBADF", "aliases": [], "tier": "off-by-one"},
+  {"name": "ETIMEDOUT", "aliases": [], "tier": "off-by-one"},
+  {"name": "ECONNREFUSED", "aliases": [], "tier": "off-by-one"},
+  {"name": "EPIPE", "aliases": [], "tier": "npe"},
+  {"name": "ENOSPC", "aliases": [], "tier": "npe"},
+  {"name": "ENOTEMPTY", "aliases": [], "tier": "npe"},
+  {"name": "ENOSYS", "aliases": [], "tier": "npe"},
+  {"name": "EOPNOTSUPP", "aliases": ["ENOTSUP"], "tier": "npe"},
+  {"name": "ENOTCONN", "aliases": [], "tier": "npe"},
+  {"name": "ERANGE", "aliases": [], "tier": "npe"},
+  {"name": "EOVERFLOW", "aliases": [], "tier": "npe"},
+  {"name": "EILSEQ", "aliases": [], "tier": "npe"},
+  {"name": "EFBIG", "aliases": [], "tier": "npe"},
+  {"name": "ENXIO", "aliases": [], "tier": "npe"},
+  {"name": "ENOEXEC", "aliases": [], "tier": "npe"},
+  {"name": "ETXTBSY", "aliases": [], "tier": "npe"},
+  {"name": "ESPIPE", "aliases": [], "tier": "npe"},
+  {"name": "ENOTTY", "aliases": [], "tier": "npe"},
+  {"name": "EDEADLK", "aliases": ["EDEADLOCK"], "tier": "npe"},
+  {"name": "ENOLCK", "aliases": [], "tier": "npe"},
+  {"name": "EADDRNOTAVAIL", "aliases": [], "tier": "npe"},
+  {"name": "ENETUNREACH", "aliases": [], "tier": "npe"},
+  {"name": "EMSGSIZE", "aliases": [], "tier": "npe"},
+  {"name": "EMLINK", "aliases": [], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py linux-errno  [0s, exit 0]
+linux-errno: 1 aliases, 0 new answers, 0 promoted from the Inbox
+

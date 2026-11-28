@@ -1,0 +1,24 @@
+{
+  "ide": [
+    {"name": "Visual Studio Code", "aliases": ["VS Code", "vscode"], "judge": "off-by-one", "evidence": "freebsd/freebsd-ports/editors: vscode", "why": "editor-based IDE; the directory name is an alias"},
+    {"name": "Lazarus", "aliases": [], "judge": "leak", "evidence": "freebsd/freebsd-ports/editors: lazarus", "why": "Free Pascal IDE; the qt5/qt6/gtk3 port variants are not separate answers"},
+    {"name": "Code::Blocks", "aliases": [], "judge": "npe", "evidence": "freebsd/freebsd-ports/devel: codeblocks", "why": "open-source C/C++ IDE"},
+    {"name": "Geany", "aliases": [], "judge": "leak", "evidence": "freebsd/freebsd-ports/editors: geany (also devel: geany)", "why": "lightweight IDE built on GTK"},
+    {"name": "Arduino IDE", "aliases": [], "judge": "npe", "evidence": "freebsd/freebsd-ports/devel: arduino", "why": "vendor IDE for Arduino boards"},
+    {"name": "GNOME Builder", "aliases": [], "judge": "leak", "evidence": "freebsd/freebsd-ports/editors: gnome-builder", "why": "GNOME's IDE for GTK and other projects"},
+    {"name": "EiffelStudio", "aliases": [], "judge": "race", "evidence": "freebsd/freebsd-ports/devel: eiffelstudio", "why": "IDE for the Eiffel language"},
+    {"name": "DrJava", "aliases": [], "judge": "race", "evidence": "freebsd/freebsd-ports/editors: drjava", "why": "lightweight Java IDE used for teaching"},
+    {"name": "juCi++", "aliases": ["jucipp"], "judge": "heisenbug", "evidence": "freebsd/freebsd-ports/editors: jucipp", "why": "small C++ IDE; the port name is an alias"},
+    {"name": "CPEditor", "aliases": [], "judge": "heisenbug", "evidence": "freebsd/freebsd-ports/editors: cpeditor", "why": "IDE aimed at competitive programming"}
+  ],
+  "womm_candidates": [
+    {"name": "Geany", "aliases": [], "judge": "leak", "evidence": "freebsd/freebsd-ports/editors: geany (also devel: geany)", "why": "the small GTK editor players reach for to seem clever"},
+    {"name": "DrJava", "aliases": [], "judge": "race", "evidence": "freebsd/freebsd-ports/editors: drjava", "why": "a teaching-IDE pick that feels niche"},
+    {"name": "GNOME Builder", "aliases": [], "judge": "leak", "evidence": "freebsd/freebsd-ports/editors: gnome-builder", "why": "a desktop-project IDE that sounds obscure but is known"}
+  ],
+  "bitflip_candidates": [
+    {"name": "EiffelStudio", "aliases": [], "judge": "race", "evidence": "freebsd/freebsd-ports/devel: eiffelstudio", "why": "a full IDE for a language few players have written"},
+    {"name": "juCi++", "aliases": ["jucipp"], "judge": "heisenbug", "evidence": "freebsd/freebsd-ports/editors: jucipp", "why": "a tiny C++ IDE nobody names first"},
+    {"name": "CPEditor", "aliases": [], "judge": "heisenbug", "evidence": "freebsd/freebsd-ports/editors: cpeditor", "why": "a contest-programming IDE, delightfully specific"}
+  ]
+}

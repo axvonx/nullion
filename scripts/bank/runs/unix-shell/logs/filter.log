@@ -1,0 +1,10 @@
+--- haiku call, 63s, exit 0, prompt 15916 chars, stdout 4986 chars
+, "why": "NuttX embedded shell"}, {"name": "rush", "aliases": [], "judge": "heisenbug", "evidence": "shells/rush (FreeBSD)", "why": "restricted user shell"}, {"name": "brush", "aliases": [], "judge": "heisenbug", "evidence": "t2 extra/shell brush", "why": "Rust bash-compatible shell"}, {"name": "murex", "aliases": [], "judge": "heisenbug", "evidence": "shells/murex (FreeBSD)", "why": "typed modern shell"}, {"name": "hotwire", "aliases": [], "judge": "heisenbug", "evidence": "t2 extra/shell hotwire", "why": "object-oriented modern shell"}, {"name": "schemesh", "aliases": [], "judge": "heisenbug", "evidence": "shells/schemesh (FreeBSD)", "why": "Scheme-based shell"}], "womm_candidates": [{"name": "es", "aliases": [], "judge": "leak", "evidence": "shells/es (FreeBSD)", "why": "obscure-feeling rc descendant"}, {"name": "xonsh", "aliases": [], "judge": "leak", "evidence": "shells/xonsh (FreeBSD)", "why": "nerdy Python shell pick"}, {"name": "oksh", "aliases": [], "judge": "race", "evidence": "shells/oksh (FreeBSD)", "why": "OpenBSD ksh, feels clever"}], "bitflip_candidates": [{"name": "v7sh", "aliases": [], "judge": "heisenbug", "evidence": "shells/v7sh (FreeBSD)", "why": "Version 7 Bourne shell"}, {"name": "schemesh", "aliases": [], "judge": "heisenbug", "evidence": "shells/schemesh (FreeBSD)", "why": "Scheme-based shell"}, {"name": "Heirloom sh", "aliases": [], "judge": "heisenbug", "evidence": "shells/heirloom-sh (FreeBSD)", "why": "Heirloom Bourne sh build"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 74s, exit 0, prompt 6305 chars, stdout 228 chars
+[11:19:26] 41
+
+I could not run the `python3 -I -c "import json..."` validation because this session has no shell tool. I re-read both files and their syntax looks correct, but they are unvalidated until someone runs that check.
+
+

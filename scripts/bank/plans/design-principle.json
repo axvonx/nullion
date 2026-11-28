@@ -1,0 +1,81 @@
+{
+ "heads": [
+  "principle",
+  "law",
+  "rule of thumb"
+ ],
+ "trees": [
+  "kernel",
+  "src/abseil",
+  "src/cpython",
+  "src/folly",
+  "src/freebsd",
+  "src/llvm",
+  "src/openjdk",
+  "src/postgres",
+  "src/redis",
+  "src/rust",
+  "src/win32",
+  "src/windows-driver-docs"
+ ],
+ "wiki": [
+  "Category:Design",
+  "Category:Object-oriented programming",
+  "Category:Computer security",
+  "Category:Data management",
+  "Category:Network performance"
+ ],
+ "covers": {
+  "Object-oriented": [
+   "src/rust",
+   "src/openjdk",
+   "src/cpython",
+   "Category:Object-oriented programming"
+  ],
+  "Simplicity": [
+   "kernel",
+   "src/cpython",
+   "src/rust",
+   "Category:Design"
+  ],
+  "Modularity and coupling": [
+   "src/postgres",
+   "src/llvm",
+   "kernel",
+   "Category:Design"
+  ],
+  "Robustness and interfaces": [
+   "src/cpython",
+   "src/win32",
+   "src/abseil",
+   "Category:Design"
+  ],
+  "Security": [
+   "src/freebsd",
+   "src/win32",
+   "src/windows-driver-docs",
+   "Category:Computer security"
+  ],
+  "Organisations and evolution": [
+   "kernel",
+   "src/postgres",
+   "Category:Design"
+  ],
+  "Performance": [
+   "src/redis",
+   "src/abseil",
+   "src/folly",
+   "src/llvm"
+  ],
+  "Data": [
+   "src/postgres",
+   "src/redis",
+   "kernel",
+   "Category:Data management"
+  ]
+ },
+ "context": [
+  "principle",
+  "design"
+ ]
+}

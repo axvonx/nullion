@@ -1,0 +1,10 @@
+--- gemini via claude:claude-haiku-5-5 call, 48s, exit 0, prompt 7176 chars, stdout 210 chars
+[12:15:26] 13
+
+I could not run the `json.load` validation because Bash is disabled in this session. I checked both files by reading them; they should parse, but please run the validator before relying on them.
+
+
+--- haiku call, 51s, exit 0, prompt 9844 chars, stdout 2429 chars
+s"],"judge":"leak","evidence":"tlaplus Examples dir \"egalitarian-paxos\"","why":"leaderless Paxos variant"},{"name":"Raft","aliases":[],"judge":"off-by-one","evidence":"tlaplus Examples dir \"raft\"","why":"leader-based crash-fault protocol"},{"name":"Caesar","aliases":[],"judge":"heisenbug","evidence":"tlaplus Examples dir \"Caesar\"","why":"leaderless consensus protocol"},{"name":"ParallelRaft","aliases":[],"judge":"leak","evidence":"tlaplus Examples dir \"ParalleRaft\"","why":"named Raft variant"},{"name":"M2Paxos","aliases":[],"judge":"heisenbug","evidence":"tlaplus Examples dir \"m2paxos\"","why":"named ownership-based Paxos variant"},{"name":"CASPaxos","aliases":[],"judge":"race","evidence":"tlaplus Examples dir \"CASPaxos\"","why":"named Paxos variant"},{"name":"Slush","aliases":[],"judge":"heisenbug","evidence":"tlaplus Examples dir \"SlushProtocol\"","why":"Avalanche family's first protocol"},{"name":"Chandra-Toueg","aliases":[],"judge":"race","evidence":"tlaplus Examples dir \"detector_chan96\"","why":"failure-detector based consensus"},{"name":"Bosco","aliases":[],"judge":"heisenbug","evidence":"tlaplus Examples dir \"bosco\"","why":"one-step Byzantine consensus"},{"name":"ABA","aliases":["Asynchronous Binary Agreement"],"judge":"race","evidence":"tlaplus Examples dir \"aba-asyn-byz\"","why":"asynchronous Byzantine binary agreement"}],"womm_candidates":["Flexible Paxos","Byzantine Paxos","Disk Paxos"],"bitflip_candidates":["Caesar","Bosco","Slush"]},"aliases":{}}
+
+

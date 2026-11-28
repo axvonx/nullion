@@ -1,0 +1,71 @@
+{
+ "heads": [
+  "attack",
+  "cryptanalysis"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/illumos-gate",
+  "src/openjdk",
+  "src/cpython",
+  "src/postgres",
+  "src/win32"
+ ],
+ "wiki": [
+  "Category:Cryptography"
+ ],
+ "covers": {
+  "Search and precomputation": [
+   "Category:Cryptography",
+   "kernel",
+   "src/cpython",
+   "src/openjdk"
+  ],
+  "Classical cryptanalysis": [
+   "Category:Cryptography",
+   "src/cpython",
+   "src/openjdk"
+  ],
+  "Block and stream cipher cryptanalysis": [
+   "Category:Cryptography",
+   "src/cpython",
+   "src/openjdk",
+   "src/illumos-gate"
+  ],
+  "Hash and collision attacks": [
+   "Category:Cryptography",
+   "src/cpython",
+   "src/openjdk",
+   "src/illumos-gate",
+   "src/freebsd"
+  ],
+  "Public-key attacks": [
+   "Category:Cryptography",
+   "src/cpython",
+   "src/openjdk"
+  ],
+  "Oracle and protocol attacks": [
+   "Category:Cryptography",
+   "src/cpython",
+   "src/openjdk",
+   "src/win32",
+   "src/illumos-gate"
+  ],
+  "Side-channel and fault attacks": [
+   "Category:Cryptography",
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/win32"
+  ]
+ },
+ "context": [
+  "cryptanalysis",
+  "cipher",
+  "encryption",
+  "crypto",
+  "key"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "ide": [
+    {"name": "Visual Studio Code", "aliases": ["VS Code"], "judge": "off-by-one", "evidence": "vscode (NixOS editors dir names); editors/vscode (Repology freebsd editors)", "why": "editor-based IDE named in scope"},
+    {"name": "Eclipse", "aliases": [], "judge": "off-by-one", "evidence": "eclipse (NixOS editors dir names)", "why": "general-purpose suite named in scope"},
+    {"name": "Android Studio", "aliases": ["Android Studio for Platform"], "judge": "npe", "evidence": "android-studio (NixOS editors dir names); android-studio-for-platform (same list, a platform-development build of the same IDE)", "why": "platform and vendor IDE named in scope"},
+    {"name": "Code::Blocks", "aliases": [], "judge": "npe", "evidence": "codeblocks (Repology freebsd, editors ports: codeblocks, codeblocks-devel)", "why": "historical IDE named in scope"},
+    {"name": "Arduino IDE", "aliases": ["Arduino"], "judge": "npe", "evidence": "Arduino (macports devel dir names)", "why": "platform IDE named in scope; arduino-cli is a separate tool and not an alias"},
+    {"name": "Lazarus", "aliases": ["lazarus-qt5", "lazarus-qt6", "lazarus-gtk3"], "judge": "leak", "evidence": "lazarus (NixOS editors/Repology editors/lazarus); lazarus-qt5, lazarus-qt6, lazarus-gtk3 (Repology editors: widget-set builds of the same IDE)", "why": "language-specific Pascal IDE named in scope"},
+    {"name": "Geany", "aliases": [], "judge": "leak", "evidence": "geany (macports devel); editors/geany (not separate; Repology lists geany-plugins as a plugin, out)", "why": "editor-based IDE named in scope"},
+    {"name": "DrJava", "aliases": [], "judge": "race", "evidence": "editors/drjava (Repology freebsd editors)", "why": "a named lightweight Java development environment; no scope example, so judged on specialist familiarity"}
+  ],
+  "womm_candidates": ["Geany", "Lazarus", "Code::Blocks"],
+  "bitflip_candidates": ["DrJava", "Geany", "Lazarus"]
+}

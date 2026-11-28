@@ -1,0 +1,60 @@
+drafted scripts/bank/scopes/linux-errno.md (LLM draft: the owner vetoes)
+
+== pipeline linux-errno: scripts/bank/pipeline.py linux-errno
+[linux-errno] plan: running...
+[linux-errno] plan: done in 544s
+[linux-errno] harvest: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py linux-errno` exited 1: Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/harvest.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 145, in main
+    raise RuntimeError(f"extract file {f} does not exist (add the repo to sparse, or fix the path)")
+RuntimeError: extract file /Users/axvon/nullion-corpora/src/linux/include/uapi/asm-generic/errno-base.h does not exist (add the repo to sparse, or fix the path)
+
+== pipeline linux-errno: scripts/bank/pipeline.py linux-errno
+[linux-errno] plan: done (skipped)
+[linux-errno] harvest: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py linux-errno` exited 1: Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/harvest.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 145, in main
+    raise RuntimeError(f"extract file {f} does not exist (add the repo to sparse, or fix the path)")
+RuntimeError: extract file /Users/axvon/nullion-corpora/src/linux/include/uapi/asm-generic/errno-base.h does not exist (add the repo to sparse, or fix the path)
+!! linux-errno: its plan's sources failed at harvest (`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py linux-errno` exited 1: Traceback (most recent call last):
+  File "/User); redrafting the plan once
+
+== pipeline linux-errno (new plan): scripts/bank/pipeline.py linux-errno --from plan --force
+[linux-errno] plan: running...
+[linux-errno] plan: done in 326s
+[linux-errno] harvest: running...
+[linux-errno] harvest: done in 1s
+[linux-errno] filter: running...
+  linux-errno: batch-00.b: 153 kept
+  linux-errno: batch-00.a: 152 kept
+[linux-errno] filter: done in 73s
+[linux-errno] compare: running...
+[linux-errno] compare: done in 0s
+[linux-errno] escalate: running...
+[linux-errno] escalate: done in 28s
+[linux-errno] merge: running...
+[linux-errno] merge: done in 11s
+[linux-errno] obvious: running...
+[linux-errno] obvious: done in 24s
+[linux-errno] recall: running...
+[linux-errno] recall: done in 36s
+[linux-errno] dupes: running...
+[linux-errno] dupes: done in 0s
+[linux-errno] links: running...
+[linux-errno] links: done in 95s
+[linux-errno] precision: running...
+[linux-errno] precision: done in 22s
+[linux-errno] report: running...
+[linux-errno] report: done in 0s
+[linux-errno] COMPLETE (still status: draft). Report: bank/reports/linux-errno.md
+[linux-errno] NEEDS A LOOK: scripts/bank/plans/linux-errno.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[linux-errno] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (ERECALLCONFLICT; EILSEQ, EOVERFLOW, ENOTRECOVERABLE): the owner vets them
+[linux-errno] NEEDS A LOOK: scripts/bank/obvious-draft/linux-errno.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

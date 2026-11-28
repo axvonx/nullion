@@ -1,0 +1,10 @@
+--- haiku call, 44s, exit 0, prompt 13458 chars, stdout 5531 chars
+ny know it"}, {"name": "iMac", "aliases": [], "judge": "off-by-one", "evidence": "memory (no source)", "why": "Apple's best-known desktop line"}, {"name": "MacBook Air", "aliases": [], "judge": "off-by-one", "evidence": "memory (no source)", "why": "famous Apple laptop line"}, {"name": "Performa 6400", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "consumer 68040 Performa model"}], "womm_candidates": [{"name": "Macintosh Portable", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Portable computers: Macintosh Portable", "why": "feels obscure, everyone reaches for it"}, {"name": "Macintosh 512Ke", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Compact Macintosh: Macintosh 512Ke", "why": "sounds clever, widely picked"}, {"name": "Macintosh Color Classic II", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Compact Macintosh: Macintosh Color Classic II", "why": "niche-sounding, feels like insider pick"}], "bitflip_candidates": [{"name": "Macintosh XL", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Compact Macintosh: Macintosh XL", "why": "Lisa in a Mac case, delightful"}, {"name": "Macintosh IIvx", "aliases": ["maciivx"], "judge": "heisenbug", "evidence": "mame apple file: maciivx", "why": "forgotten modular, perfect deep cut"}, {"name": "Quadra 605", "aliases": ["macquadra605"], "judge": "heisenbug", "evidence": "mame apple file: macquadra605", "why": "odd low-end Quadra, delightful"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 70s, exit 0, prompt 7063 chars, stdout 205 chars
+[11:38:20] 24
+
+Not validated: I have no shell tool in this session, so I could not run the `json.load` check on either file. Both were written by hand and should be checked before the pipeline reads them.
+
+

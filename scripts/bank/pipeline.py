@@ -304,9 +304,14 @@ def check_plan(plan, run: Run) -> None:
             n = len(idx.get(f"{spec['repo']}\t{spec['category']}", []))
             if n < 8:
                 raise ValueError(f"Repology {spec} has {n} projects (needs 8): use one from the suggested list")
+    if plan.get("wiki"):
+        # Models copy the suggestion's count into the title ("Category:X (40 articles)"): keep the title only.
+        plan["wiki"] = [re.sub(r"\s*\(\d+ articles\)$", "", c) if isinstance(c, str) else c for c in plan["wiki"]]
     for cat in plan.get("wiki", []):
         if not (isinstance(cat, str) and cat.startswith("Category:")):
             raise ValueError(f"wiki entries are Wikipedia category titles starting with 'Category:', got {cat!r}")
+        if WIKI_MAINTENANCE.search(cat):
+            raise ValueError(f"wiki category {cat!r} is a Wikipedia maintenance category, not a kind of thing")
         recall_mod = load_module("recall", HERE / "recall.py")
         # One categoryinfo call (its direct article count), not a member listing: listing a category and its
         # subcategories took minutes per plan check under Wikimedia's rate limits. Harvest lists the members.
@@ -315,10 +320,19 @@ def check_plan(plan, run: Run) -> None:
         n = (pages[0].get("categoryinfo") or {}).get("pages", 0) if pages else 0
         if n < 8:
             raise ValueError(f"wiki category {cat!r} has {n} articles (needs 8; check the exact title on Wikipedia)")
+        if n > MAX_WIKI_ARTICLES:
+            raise ValueError(f"wiki category {cat!r} has {n} articles: too broad (at most {MAX_WIKI_ARTICLES}; "
+                             "\"Windows software\" lists every program for Windows): pick a narrower one")
     for l in plan.get("listings", []):
         if not (isinstance(l, dict) and {"repo", "path"} <= set(l) and l.get("type", "dir") in ("dir", "file")):
             raise ValueError(f"bad listing {l!r}: need repo, path, type dir|file")
     sparse_dirs = {f"src/{s['dir']}" for s in plan.get("sparse", [])}
+    for e in plan.get("extract", []):
+        if not (isinstance(e, dict) and {"tree", "file", "regex"} <= set(e)):
+            raise ValueError(f"extract entries are {{tree, file, regex}}, got {e!r}")
+        if not (CORPORA / e["tree"] / e["file"]).is_file() and e["tree"] not in sparse_dirs:
+            raise ValueError(f"extract file {e['tree']}/{e['file']} does not exist under ~/nullion-corpora (and no sparse "
+                             f"entry creates {e['tree']}): use a file that exists, or add a sparse entry for it")
     for t in plan.get("trees", []):
         if not (CORPORA / t).exists() and t not in sparse_dirs:
             raise ValueError(f"tree {t!r} is neither in ~/nullion-corpora nor created by a sparse entry")
@@ -332,6 +346,14 @@ def check_plan(plan, run: Run) -> None:
             raise ValueError(f"listing {l} does not resolve on GitHub: {e}") from e
         if len(names) < 8:
             raise ValueError(f"listing {l} has only {len(names)} entries: not a useful source")
+
+
+# Wikipedia's own bookkeeping categories (found by the category search, never a kind of anything).
+WIKI_MAINTENANCE = re.compile(r"\b(Wikipedia|WikiProject|[Aa]rticles|[Pp]ages|[Ss]tubs?|CS1|Webarchive|[Tt]emplates?|"
+                              r"[Rr]edirects|[Uu]ser|[Uu]se (dmy|mdy)|[Hh]idden categories|[Ee]dit requests|[Cc]leanup)\b")
+# A category this big ("Windows software", 20k titles) is every program on a platform, not a kind: listing it took
+# minutes and its titles filled 11 of package-manager's 13 filter batches with noise.
+MAX_WIKI_ARTICLES = 1500
 
 
 def wiki_suggestions(cid: str, prompt: str) -> str:
@@ -352,7 +374,7 @@ def wiki_suggestions(cid: str, prompt: str) -> str:
             info = recall_mod.api({"action": "query", "prop": "categoryinfo", "titles": "|".join(titles)})
             for page in info.get("query", {}).get("pages", []):
                 n = page.get("categoryinfo", {}).get("pages", 0)
-                if n >= 8:
+                if 8 <= n <= MAX_WIKI_ARTICLES and not WIKI_MAINTENANCE.search(page["title"]):
                     found.append(f"{page['title']} ({n} articles)")
         lines.append(f"- {kind}: {'; '.join(found[:5]) or 'none found: use a listing or head nouns'}")
     return "\n".join(lines)
@@ -387,7 +409,10 @@ def repology_suggestions(cid: str, prompt: str) -> str:
 def stage_plan(run: Run) -> None:
     path = PLANS / f"{run.cid}.json"
     if path.exists():
-        check_plan(json.loads(path.read_text()), run)
+        try:
+            check_plan(json.loads(path.read_text()), run)
+        except ValueError as e:
+            raise PipelineError(f"{path.relative_to(REPO)} fails the plan check: {e}") from e
         run.state["plan_origin"] = "existing"
         return
     examples = []
@@ -403,6 +428,13 @@ def stage_plan(run: Run) -> None:
                             f"examples per tier; see scheduling-algorithm.md) before drafting a plan: the plan is chosen to cover it")
     run.dir.mkdir(parents=True, exist_ok=True)
     out = run.dir / "plan.draft.json"
+    rejected = run.dir / "plan-rejected.json"
+    feedback = ""
+    if rejected.exists():
+        r = json.loads(rejected.read_text())
+        feedback = (f"\n\nA PREVIOUS PLAN FOR THIS CATEGORY FAILED: {r['error']}\nThat plan was:\n{json.dumps(r['plan'], indent=1)}\n"
+                    "Choose sources that list this kind of thing directly (Wikipedia categories from the verified list, a "
+                    "registry or listing), not ones that only mention it in passing.")
     prompt = f"""You are drafting a harvesting source plan for nullion, a computing-trivia game. Each category is a prompt that
 accepts every NAMED KIND of something ("Name a type of lock"); we harvest a long deep tail of real names from public
 source trees and registries, then filter with LLMs.
@@ -424,10 +456,12 @@ list leaves the rest of the category out), so use as many sources as the scope's
 every sub-kind of the scope spec mapped to the sources that name its members. Wikipedia categories ("wiki") are good for
 kinds no single repo lists, but use ONLY titles from this verified list (searched just now; any other title fails):
 {wiki_suggestions(run.cid, b['prompt'])}
-Category membership is noisy (people, companies, concepts): the filter passes remove those, so a broad category is fine.
+Category membership is noisy (people, companies, concepts): the filter passes remove those, so a broad category is fine,
+up to {MAX_WIKI_ARTICLES} articles (bigger ones, like every program for a platform, are rejected).
 For SOFTWARE kinds prefer local Repology package categories ("repology"): distros already list them, nothing is guessed.
 Use ONLY entries from this verified local list (any other fails):
 {repology_suggestions(run.cid, b['prompt'])}{scope_block(run.cid)}
+{feedback}
 Write ONLY the plan JSON to the file {out.relative_to(REPO)}. Reply with only "done"."""
 
     def validate(obj):
@@ -656,9 +690,19 @@ def stage_merge(run: Run) -> None:
 
 # ---------------------------------------------------------------- stage: obvious
 
-def check_obvious(d) -> list[dict]:
-    if not isinstance(d, list) or not 15 <= len(d) <= 60:
-        raise ValueError("expected a JSON list of 15 to 60 answer groups")
+def obvious_bounds(n_answers: int | None) -> tuple[int, int, int]:
+    """(min, target, max) size of an obvious list. 15-60 (about 30) for a big category; a small one (28 consoles of
+    the 1990s) is held to about a third of its answers, or "obvious" swallows its whole tail, Bit Flip included."""
+    if n_answers is None or n_answers >= 90:
+        return 15, 30, 60
+    lo = max(5, min(15, n_answers // 4))
+    return lo, max(lo, n_answers // 3), max(lo, n_answers // 2)
+
+
+def check_obvious(d, n_answers: int | None = None) -> list[dict]:
+    lo, _, hi = obvious_bounds(n_answers)
+    if not isinstance(d, list) or not lo <= len(d) <= hi:
+        raise ValueError(f"expected a JSON list of {lo} to {hi} answer groups")
     for g in d:
         if not (isinstance(g, dict) and isinstance(g.get("name"), str) and g["name"].strip()):
             raise ValueError(f"every group needs a name, got {g!r}")
@@ -679,18 +723,20 @@ def stage_obvious(run: Run) -> None:
         run.state["obvious_origin"] = "existing"
     else:
         b = parse_bank(run.bank)
+        n_answers = sum(len(v) for h, v in b["tiers"].items() if h != "Inbox")
+        _, target, _ = obvious_bounds(n_answers)
         example = (OBVIOUS / "git-subcommand.json").read_text()[:900]
         have = ", ".join(a["name"] for t in ("Off-by-one", "Null pointer exception") for a in b["tiers"].get(t, [])[:25])
         prompt = f"""For nullion, a computing-trivia game, list the OBVIOUS answers for the prompt "{b['prompt']}" (accepts: {b['accepts'] or 'any named kind of it'}).
 These are the answers ordinary programmers type FIRST, within ten seconds, including bare generic names ("list", "tree")
-where the prompt takes them. Give about 30 groups, each {{"name": ..., "aliases": [common spellings, abbreviations, full names;
+where the prompt takes them. Give about {target} groups, each {{"name": ..., "aliases": [common spellings, abbreviations, full names;
 each at least 3 characters], "tier": "off-by-one" (nearly everyone names it first) or "npe" (many know it)}}. Only real members under the
 accepts rule; no functions or API calls; no duplicates; never use "|" in a name. Today's bank already tiers these as obvious: {have or '(none yet)'}.
 Cover what is missing from that list, but include the true top answers even if listed.
 Format example (another category):
 {example}{scope_block(run.cid)}
 Reply with ONLY the JSON list."""
-        groups = llm.call("haiku", prompt, check_obvious, log=run.log("obvious"))
+        groups = llm.call("haiku", prompt, lambda d: check_obvious(d, n_answers), log=run.log("obvious"))
         OBVIOUS_DRAFT.mkdir(parents=True, exist_ok=True)
         write_json(path, groups)
         run.state["obvious_origin"] = "llm-drafted"
@@ -709,11 +755,68 @@ Reply with ONLY the JSON list."""
     # a bad pin, whoever chose it.
     obvious_keys = {wm.key(n) for g in groups for n in [g["name"], *g.get("aliases", [])]}
     flips = [a for a in b["tiers"].get("Bit Flip", []) if any(wm.key(n) in obvious_keys for n in [a["name"], *a["aliases"]])]
+    if flips and run.state.get("pins", {}).get("bitflip") == flips[0]["name"] and not run.state.get("repinned"):
+        # An LLM pin this run chose, contradicted by the (also LLM-drafted) obvious list: pick again once among the
+        # non-obvious answers instead of stopping a batch; both stay flagged for the owner.
+        repin_bitflip(run, flips[0]["name"], obvious_keys, wm.key)
+        b = parse_bank(run.bank)
+        flips = [a for a in b["tiers"].get("Bit Flip", []) if any(wm.key(n) in obvious_keys for n in [a["name"], *a["aliases"]])]
     if flips:
         run.gate("obvious", "Bit Flip pin", "fail", f"the Bit Flip '{flips[0]['name']}' is an obvious answer: pick a deep cut "
                  f"(edit the bank file's ## Bit Flip, then rerun with --from merge)")
     run.gate("obvious", "obvious coverage", "pass", f"{len(groups) - len(missing)}/{len(groups)} obvious answers accepted"
              + (f"; {run.state['obvious'].split('; ', 1)[1]}" if "; skipped" in run.state["obvious"] else ""))
+
+
+def repin_bitflip(run: Run, old: str, obvious_keys: set[str], key) -> None:
+    """Replace an LLM-chosen Bit Flip that turned out obvious: Haiku picks another among the tiered, non-obvious answers;
+    that line moves to ## Bit Flip (its `(auto)` dropped: pins are never auto) and the old pin goes to Null pointer
+    exception as `(auto)`, for score.py to place."""
+    b = parse_bank(run.bank)
+    pool = [a["name"] for h, lst in b["tiers"].items() if h not in ("Bit Flip", "Works on my machine", "Inbox")
+            for a in lst if not any(key(n) in obvious_keys for n in [a["name"], *a["aliases"]])]
+    pool = sorted(pool)
+    if not pool:
+        raise PipelineError(f"repin: {run.bank.name} has no non-obvious tiered answer to pin as Bit Flip")
+    # Numbered: asked for a name, Haiku answered with names from its own memory (or the scope's examples) that the
+    # bank does not have.
+    numbered = "\n".join(f"{i}. {n}" for i, n in enumerate(pool, 1))
+    prompt = f"""Prompt of a computing-trivia category: "{b['prompt']}". Its Bit Flip pin, "{old}", turned out to be an
+answer players commonly give. Choose a new Bit Flip FROM THIS NUMBERED LIST ONLY: the one answer that is truly exotic
+yet real and verifiable, that nearly nobody would type.
+{numbered}
+Reply with ONLY JSON: {{"pick": <its number>}}"""
+
+    def validate(o):
+        if not (isinstance(o, dict) and isinstance(o.get("pick"), int) and 1 <= o["pick"] <= len(pool)):
+            raise ValueError(f"need {{pick: <a number from 1 to {len(pool)}>}}")
+    new = pool[llm.call("haiku", prompt, validate, log=run.log("obvious"))["pick"] - 1]
+    lines = run.bank.read_text().split("\n")
+
+    def take(name: str) -> list[str]:
+        for i, l in enumerate(lines):
+            if l.startswith("- ") and l[2:].split(" | ")[0].removesuffix(" (auto)") == name:
+                j = i + 1
+                while j < len(lines) and lines[j].startswith("  "):
+                    j += 1
+                block = lines[i:j]
+                del lines[i:j]
+                return block
+        raise PipelineError(f"repin: no line for {name!r} in {run.bank.name}")
+    old_block, new_block = take(old), take(new)
+    new_block[0] = new_block[0].removesuffix(" (auto)")
+    old_block[0] = old_block[0].removesuffix(" (auto)") + " (auto)"
+    lines.insert(lines.index("## Bit Flip") + 1, new_block[0])
+    for extra in reversed(new_block[1:]):
+        lines.insert(lines.index("## Bit Flip") + 2, extra)
+    if "## Null pointer exception" not in lines:
+        raise PipelineError(f"repin: {run.bank.name} has no ## Null pointer exception section for the old pin")
+    at = lines.index("## Null pointer exception") + 1
+    lines[at:at] = old_block
+    run.bank.write_text("\n".join(lines))
+    run.state["repinned"] = {"from": old, "to": new}
+    run.state.setdefault("pins", {})["bitflip"] = new
+    run.warn("obvious", f"Bit Flip '{old}' was obvious: RE-PINNED BY AN LLM to '{new}' (the owner vets it)")
 
 
 # ---------------------------------------------------------------- stage: recall (head-recall probe)
@@ -839,14 +942,26 @@ def stage_links(run: Run) -> None:
                 raise ValueError(f"missing answers {sorted(names - set(d['answers']))[:3]}")
         return valid_file(proposed, check)
 
-    for attempt in range(2):
-        if ok():
-            break
+    if not ok():
+        # Through the pass-A backend (llm.py), not design/links/run.sh's hard-wired agy: with the Gemini quota gone
+        # every links stage failed, and NULLION_A_BACKEND=claude never reached it.
         proposed.unlink(missing_ok=True)
-        sh(run, "links", ["bash", str(links / "run.sh"), run.cid], timeout=3600)
-    else:
+        prompt = ((links / "prompt.md").read_text().replace("BATCH", str((links / "batches" / f"{run.cid}.json").relative_to(REPO)))
+                  .replace("OUT", str(proposed.relative_to(REPO))))
+
+        def check(d):
+            if not (isinstance(d, dict) and isinstance(d.get("answers"), dict)):
+                raise ValueError("no answers object")
+            if set(d["answers"]) - names:
+                raise ValueError(f"unknown answers {sorted(set(d['answers']) - names)[:3]}")
+            if names - set(d["answers"]):
+                raise ValueError(f"missing answers {sorted(names - set(d['answers']))[:5]}: one key per answer in the batch")
+        try:
+            llm.call("gemini", prompt, check, out_path=proposed, log=run.log("links"), retries=2)
+        except llm.LLMError as e:
+            raise PipelineError(f"links: {e} (see logs/links.log)") from e
         if not ok():
-            raise PipelineError(f"{proposed.relative_to(REPO)} is missing or invalid after two tries (see logs/links.log)")
+            raise PipelineError(f"{proposed.relative_to(REPO)} is missing or invalid (see logs/links.log)")
     with global_lock("links"):
         out = py(run, "links", "verify-links.py", run.cid)
     got = json.loads((REPO / "bank" / "links" / f"{run.cid}.json").read_text())

@@ -140,24 +140,61 @@ players saying what counts. Reply with only the spec and that line."""
     return accepts.strip()
 
 
+TRANSIENT = ("Throttled", "URLError", "Connection reset", "timed out", "HTTP Error 5", "RESOURCE_EXHAUSTED", "rate limit")
+QUOTA_MARKERS = ("usage limit", "Usage limit", "limit reached", "credits balance is too low", "out of extra usage")
+SOURCE_STAGES = ("plan", "harvest", "filter", "compare", "escalate", "merge")
+
+
+def _note(log: pathlib.Path | None, msg: str) -> None:
+    if log is None:
+        print("\n" + msg)
+    else:
+        with log.open("a") as f:
+            f.write(msg + "\n")
+
+
 def harvest(cid: str, log: pathlib.Path | None = None) -> None:
-    """The pipeline for one category; on a head-recall failure, promote its Inbox and recheck recall once."""
-    try:
-        step(f"pipeline {cid}", [*PY, "scripts/bank/pipeline.py", cid], log)
-    except StepFailed:
-        # The recall gate puts the real misses in the Inbox and fails; the owner approved promoting Inbox lines
-        # (2026-11-28), so promote them and recheck recall once. Any other failure, or a second recall failure, stops.
-        st = json.loads((REPO / "scripts" / "bank" / "runs" / cid / "state.json").read_text())
-        if st.get("gates", {}).get("head recall", {}).get("level") != "fail":
-            raise
-        msg = f"!! {cid}: head recall below the gate; promoting its Inbox and rechecking once"
-        if log is None:
-            print("\n" + msg)
-        else:
-            with log.open("a") as f:
-                f.write(msg + "\n")
-        step(f"promote inbox {cid}", [*PY, "scripts/bank/promote-inbox.py", cid], log)
-        step(f"pipeline {cid} (from recall)", [*PY, "scripts/bank/pipeline.py", cid, "--from", "recall"], log)
+    """The pipeline for one category, with one try at each recovery the failure calls for:
+      head recall below the gate -> promote the Inbox (owner-approved 2026-11-28), recheck from recall;
+      a network or LLM hiccup, or a late stage (links, precision...) -> rerun as is (done stages are kept);
+      the plan's sources fail (too thin, a missing file, a source that names nothing) -> redraft the plan with the
+      failure shown to the model (runs/<id>/plan-rejected.json), then harvest again.
+    Anything else, or a second failure of the same kind, stops this category loudly."""
+    rdir = REPO / "scripts" / "bank" / "runs" / cid
+    used: set[str] = set()
+    cmd = [*PY, "scripts/bank/pipeline.py", cid]
+    name = f"pipeline {cid}"
+    while True:
+        try:
+            step(name, cmd, log)
+            return
+        except StepFailed:
+            st = json.loads((rdir / "state.json").read_text())
+            failed = [(k, v.get("error", "")) for k, v in st.get("stages", {}).items() if v.get("status") == "failed"]
+            stage, err = failed[-1] if failed else ("", "")
+            logs = (rdir / "logs" / f"{stage}.log").read_text(errors="replace")[-4000:] if stage and (rdir / "logs" / f"{stage}.log").exists() else ""
+            if st.get("gates", {}).get("head recall", {}).get("level") == "fail" and "recall" not in used:
+                used.add("recall")
+                _note(log, f"!! {cid}: head recall below the gate; promoting its Inbox and rechecking once")
+                step(f"promote inbox {cid}", [*PY, "scripts/bank/promote-inbox.py", cid], log)
+                cmd, name = [*PY, "scripts/bank/pipeline.py", cid, "--from", "recall"], f"pipeline {cid} (from recall)"
+            elif "GATE FAILED" in err:
+                raise  # a quality gate (precision, ...) measured a real problem: rerunning would only remeasure it
+            elif (any(t in err or t in logs for t in TRANSIENT) or stage not in SOURCE_STAGES) and "retry" not in used:
+                used.add("retry")
+                _note(log, f"!! {cid}: {stage} failed ({err[:160]}); rerunning once as is")
+                cmd, name = [*PY, "scripts/bank/pipeline.py", cid], f"pipeline {cid} (retry)"
+            elif stage in SOURCE_STAGES and "replan" not in used:
+                used.add("replan")
+                plan = REPO / "scripts" / "bank" / "plans" / f"{cid}.json"
+                if plan.exists():
+                    (rdir / "plan-rejected.json").write_text(json.dumps(
+                        {"error": err, "plan": json.loads(plan.read_text())}, indent=1) + "\n")
+                    plan.unlink()
+                _note(log, f"!! {cid}: its plan's sources failed at {stage} ({err[:160]}); redrafting the plan once")
+                cmd, name = [*PY, "scripts/bank/pipeline.py", cid, "--from", "plan", "--force"], f"pipeline {cid} (new plan)"
+            else:
+                raise
 
 
 def do_new(prompt: str, domain: str, cid: str | None) -> None:
@@ -206,10 +243,15 @@ def do_drafts(ids: list[str], jobs: int, limit: int | None) -> None:
     print(f"drafts: {len(ids)} categories, {jobs} at a time; per-category logs in scripts/bank/runs/<id>/build.log", flush=True)
     results: dict[str, str] = {}
     lock = threading.Lock()
+    quota = threading.Event()
 
     def one(cid: str) -> None:
         log = REPO / "scripts" / "bank" / "runs" / cid / "build.log"
         log.parent.mkdir(parents=True, exist_ok=True)
+        if quota.is_set():
+            with lock:
+                results[cid] = "NOT RUN: the LLM quota ran out earlier in this batch"
+            return
         try:
             prompt = pipeline.parse_bank(pipeline.bank_path(cid))["prompt"]
             if draft_scope(prompt, cid) is not None:
@@ -219,6 +261,10 @@ def do_drafts(ids: list[str], jobs: int, limit: int | None) -> None:
             res = "ok"
         except (StepFailed, RuntimeError, ValueError, SystemExit) as e:
             res = f"FAILED: {e}"
+            tail = "".join(f.read_text(errors="replace")[-20000:] for f in (log.parent / "logs").glob("*.log")) if (log.parent / "logs").exists() else ""
+            if any(m in tail for m in QUOTA_MARKERS):
+                quota.set()
+                res += " (LLM QUOTA EXHAUSTED: the rest of the batch is not run)"
         with lock:
             results[cid] = res
             print(f"[{len(results)}/{len(ids)}] {cid}: {res}", flush=True)

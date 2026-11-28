@@ -1,0 +1,56 @@
+--- haiku call, 14s, exit 0, prompt 35476 chars, stdout 114 chars
+[12:19:34] {"candidates": {"test-framework": [], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 27s, exit 0, prompt 7071 chars, stdout 957 chars
+[12:19:47] Kept: 0.
+
+The batch file is the wrong input. `scripts/bank/mined/test-framework/batch-01.txt` holds 1,401 lines from a Wikipedia "Design" category dump (for example "Design pattern", "Flexbox", "Dark pattern"). None of them is a test framework, and the file has no other sections. Mining probably ran against the wrong category list, so this batch needs re-mining.
+
+I wrote both files with nothing kept:
+- `scripts/bank/mined/test-framework/batch-01.a-candidates.json`: empty `test-framework` list, and empty `womm_candidates` and `bitflip_candidates`. The bank has no tiered answers yet, so those two lists are needed, but I could not fill them without inventing names outside the batch.
+- `scripts/bank/mined/test-framework/batch-01.a-aliases.json`: `{}`.
+
+I could not run the `python3 -I -c "import json..."` check because this session has no shell tool. I re-read the candidates file and it is valid JSON by inspection; please run the check.
+
+
+--- gemini via claude:claude-haiku-5-5 call, 19s, exit 0, prompt 7071 chars, stdout 173 chars
+[12:19:53] 0
+
+Note: I had no shell tool here, so I couldn't run the `python3 -I -c "import json…"` check. Both files are hand-written, simple, and valid JSON by inspection.
+
+
+--- haiku call, 34s, exit 0, prompt 15463 chars, stdout 2931 chars
+", "why": "runs examples embedded in Haskell docs"}, {"name": "chell", "aliases": [], "judge": "heisenbug", "evidence": "chell (Repology hackage Testing)", "why": "small Haskell test framework with runner"}, {"name": "easytest", "aliases": [], "judge": "heisenbug", "evidence": "easytest (Repology hackage Testing)", "why": "Haskell test framework with its own runner"}, {"name": "nanospec", "aliases": [], "judge": "heisenbug", "evidence": "nanospec (Repology hackage Testing)", "why": "minimal hspec-style Haskell test framework"}, {"name": "sydtest", "aliases": [], "judge": "heisenbug", "evidence": "sydtest (Repology hackage Testing)", "why": "Haskell test framework with its own runner"}, {"name": "sandwich", "aliases": [], "judge": "heisenbug", "evidence": "sandwich (Repology hackage Testing)", "why": "Haskell end-to-end test framework"}, {"name": "skeletest", "aliases": [], "judge": "heisenbug", "evidence": "skeletest (Repology hackage Testing)", "why": "Haskell test framework with its own runner"}, {"name": "shelltestrunner", "aliases": [], "judge": "heisenbug", "evidence": "shelltestrunner (Repology hackage Testing)", "why": "runs shell-based test files and reports"}, {"name": "falsify", "aliases": [], "judge": "heisenbug", "evidence": "falsify (Repology hackage Testing)", "why": "property-based framework with hypothesis-style shrinking"}], "womm_candidates": ["easytest", "chell", "nanospec"], "bitflip_candidates": ["shelltestrunner", "falsify", "sandwich"]}, "aliases": {}}
+
+
+--- haiku call, 12s, exit 0, prompt 15813 chars, stdout 114 chars
+[12:19:58] {"candidates": {"test-framework": [], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+
+
+--- haiku call, 18s, exit 0, prompt 28488 chars, stdout 114 chars
+[12:20:12] {"candidates": {"test-framework": [], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 23s, exit 0, prompt 7071 chars, stdout 197 chars
+[12:20:16] 0
+
+(Validation note: Bash is disabled in this session, so I could not run the `json.load` check. Both files are one-line literals that I wrote directly and can read back as valid JSON.)
+
+
+--- gemini via claude:claude-haiku-5-5 call, 25s, exit 0, prompt 7071 chars, stdout 308 chars
+[12:20:23] 1
+
+I could not run the JSON validation because Bash is disabled in this session. I checked the two files by eye instead; they are plain JSON. Only KUnit qualified from this batch, so `womm_candidates` and `bitflip_candidates` are empty rather than padded with names that aren't in the batch file.
+
+
+--- gemini via claude:claude-haiku-5-5 call, 69s, exit 0, prompt 7071 chars, stdout 217 chars
+[12:20:29] 19
+
+Note: I couldn't run the `python3 -I -c "import json;..."` validation because this session has no shell tool. I checked the JSON by reading it back, and it looks well-formed, but it hasn't been parsed.
+
+
+--- haiku call, 23s, exit 0, prompt 34212 chars, stdout 468 chars
+[12:20:35] {"candidates": {"test-framework": [{"name": "KUnit", "aliases": [], "judge": "race", "evidence": "kunit test framework (kernel source)", "why": "kernel unit test framework, specialists know it"}, {"name": "Test Template Framework", "aliases": [], "judge": "heisenbug", "evidence": "Test Template Framework (Wikipedia article title)", "why": "formal-methods test framework, deep internals"}], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+
+

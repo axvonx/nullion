@@ -1,0 +1,104 @@
+[
+ {
+  "name": "ENOTBLK",
+  "a": {
+   "name": "ENOTBLK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "asm-generic/errno-base.h: ENOTBLK",
+   "why": "block device required"
+  },
+  "b": {
+   "name": "ENOTBLK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno-base.h: ENOTBLK",
+   "why": "block device required"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EPFNOSUPPORT",
+  "a": {
+   "name": "EPFNOSUPPORT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "asm-generic/errno.h: EPFNOSUPPORT",
+   "why": "protocol family unsupported"
+  },
+  "b": {
+   "name": "EPFNOSUPPORT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: EPFNOSUPPORT",
+   "why": "protocol family unsupported"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ERFKILL",
+  "a": {
+   "name": "ERFKILL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "asm-generic/errno.h: ERFKILL",
+   "why": "radio switched off"
+  },
+  "b": {
+   "name": "ERFKILL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ERFKILL",
+   "why": "radio blocked by rfkill"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ETOOMANYREFS",
+  "a": {
+   "name": "ETOOMANYREFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "asm-generic/errno.h: ETOOMANYREFS",
+   "why": "too many references"
+  },
+  "b": {
+   "name": "ETOOMANYREFS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "errno.h: ETOOMANYREFS",
+   "why": "too many references to splice"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EUSERS",
+  "a": {
+   "name": "EUSERS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "asm-generic/errno.h: EUSERS",
+   "why": "too many users"
+  },
+  "b": {
+   "name": "EUSERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EUSERS",
+   "why": "too many users"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EFTYPE",
+  "a": null,
+  "b": {
+   "name": "EFTYPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "errno.h: EFTYPE",
+   "why": "inappropriate file type"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "name": "EHWPOISON",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "EDOTDOT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EBADCOOKIE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ERESTARTNOHAND",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ENOSTR",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ENXIO",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "EMULTIHOP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EBADTYPE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EBFONT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ENOTEMPTY",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "EIO",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "EBADMSG",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "EL2NSYNC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ENOTCONN",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ERESTART",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "EJUKEBOX",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "EBADFD",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "EOPNOTSUPP",
+  "aliases": [
+   "ENOTSUP"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ETOOMANYREFS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ENOPKG",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

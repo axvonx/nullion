@@ -1,0 +1,369 @@
+## source: TheAlgorithms/Python/dynamic_programming (file names)
+__init__
+abbreviation
+all_construct
+bitmask
+catalan_numbers
+climbing_stairs
+combination_sum_iv
+edit_distance
+egg_dropping
+factorial
+fast_fibonacci
+fibonacci
+fizz_buzz
+floyd_warshall
+integer_partition
+iterating_through_submasks
+knapsack
+largest_divisible_subset
+longest_common_subsequence
+longest_common_substring
+longest_increasing_subsequence
+longest_increasing_subsequence_iterative
+longest_increasing_subsequence_o_nlogn
+longest_palindromic_subsequence
+longest_repeating_subsequence
+matrix_chain_multiplication
+matrix_chain_order
+max_non_adjacent_sum
+max_product_subarray
+max_subarray_sum
+min_distance_up_bottom
+minimum_coin_change
+minimum_cost_path
+minimum_partition
+minimum_size_subarray_sum
+minimum_squares_to_represent_a_number
+minimum_steps_to_one
+minimum_tickets_cost
+narcissistic_number
+needleman_wunsch
+optimal_binary_search_tree
+palindrome_partitioning
+range_sum_query
+regex_match
+rod_cutting
+smith_waterman
+subset_generation
+sum_of_subset
+trapped_water
+tribonacci
+viterbi
+wildcard_matching
+word_break
+## source: TheAlgorithms/C-Plus-Plus/dynamic_programming (file names)
+0_1_knapsack
+CMakeLists
+abbreviation
+armstrong_number_templated
+bellman_ford
+catalan_numbers
+coin_change
+coin_change_topdown
+cut_rod
+edit_distance
+egg_dropping_puzzle
+fibonacci_bottom_up
+floyd_warshall
+house_robber
+kadane
+longest_common_string
+longest_common_subsequence
+longest_increasing_subsequence
+longest_increasing_subsequence_nlogn
+longest_palindromic_subsequence
+matrix_chain_multiplication
+maximum_circular_subarray
+minimum_edit_distance
+palindrome_partitioning
+partition_problem
+searching_of_element_in_dynamic_array
+shortest_common_supersequence
+subset_sum_dynamic
+trapped_rainwater
+trapped_rainwater2
+tree_height
+unbounded_0_1_knapsack
+word_break
+## source: TheAlgorithms/Rust/src/dynamic_programming (file names)
+catalan_numbers
+coin_change
+egg_dropping
+fibonacci
+fractional_knapsack
+integer_partition
+is_subsequence
+knapsack
+longest_common_subsequence
+longest_common_substring
+longest_continuous_increasing_subsequence
+longest_increasing_subsequence
+matrix_chain_multiply
+maximal_square
+maximum_subarray
+minimum_cost_path
+mod
+optimal_bst
+palindrome_partitioning
+rod_cutting
+smith_waterman
+snail
+subset_generation
+subset_sum
+task_assignment
+trapped_rainwater
+word_break
+## source: TheAlgorithms/Python/graphs (file names)
+__init__
+a_star
+ant_colony_optimization_algorithms
+articulation_points
+basic_graphs
+bellman_ford
+bi_directional_dijkstra
+bidirectional_a_star
+bidirectional_breadth_first_search
+bidirectional_search
+boruvka
+breadth_first_search
+breadth_first_search_2
+breadth_first_search_shortest_path
+breadth_first_search_shortest_path_2
+breadth_first_search_zero_one_shortest_path
+check_bipatrite
+check_cycle
+connected_components
+deep_clone_graph
+depth_first_search
+depth_first_search_2
+dijkstra
+dijkstra_2
+dijkstra_algorithm
+dijkstra_alternate
+dijkstra_binary_grid
+dinic
+directed_and_undirected_weighted_graph
+edmonds_blossom_algorithm
+edmonds_karp_multiple_source_and_sink
+eulerian_path_and_circuit_for_undirected_graph
+even_tree
+finding_bridges
+frequent_pattern_graph_miner
+g_topological_sort
+gale_shapley_bigraph
+graph_adjacency_list
+graph_adjacency_matrix
+graph_centrality
+graph_list
+graph_peripherality
+graphs_floyd_warshall
+greedy_best_first
+greedy_min_vertex_cover
+hopcroft_karp
+johnson
+kahns_algorithm_long
+kahns_algorithm_topo
+karger
+lanczos_eigenvectors
+markov_chain
+matching_min_vertex_cover
+minimum_path_sum
+minimum_spanning_tree_boruvka
+minimum_spanning_tree_kruskal
+minimum_spanning_tree_kruskal2
+minimum_spanning_tree_prims
+minimum_spanning_tree_prims2
+multi_heuristic_astar
+page_rank
+prim
+random_graph_generator
+scc_kosaraju
+strongly_connected_components
+tarjans_scc
+travelling_salesman_problem
+## source: src/llvm (head nouns: algorithm, problem, distance, subsequence, knapsack, split, triangulation)
+     6  solve problem
+     3  hashing algorithm
+     3  void split
+     3  avoids problem
+     3  reproduce problem
+     3  avoid problem
+     3  CoroSplit
+     3  cause problem
+     3  major problem
+     2  index split
+     2  MaxEditDistance
+     2  edit_distance
+     2  maximum edit distance
+     2  we split
+     2  hash algorithm
+     2  dfs algorithm
+     2  useful algorithm
+     2  DeltaAlgorithm
+     2  minimization algorithm
+     2  name helpful algorithm
+     2  helpful algorithm
+     2  union-find algorithm
+     2  file split
+     2  are problem
+     2  line split
+     2  similar problem
+     2  serious problem
+     2  are having problem
+     2  having problem
+     2  possible problem
+     2  are split
+     2  ssa construction algorithm
+     2  construction algorithm
+     2  fix problem
+     2  common problem
+     2  generation algorithm
+     2  code generation algorithm
+     2  ir2vec algorithm
+     2  mir2vec algorithm
+     2  demonstrate problem
+     2  indicate problem
+     2  addressing problem
+     2  understand problem
+     2  explain problem
+     2  main problem
+     2  gc algorithm
+     2  collection algorithm
+     2  garbage collection algorithm
+     2  allocation algorithm
+     2  particular problem
+     2  performance problem
+     2  hard problem
+     2  argument split
+     2  selection algorithm
+     2  instruction selection algorithm
+## source: src/cpython (head nouns: algorithm, problem, distance, subsequence, knapsack, split, triangulation)
+     7  cause problem
+     7  compression algorithm
+     6  hash algorithm
+     4  solves problem
+     3  search algorithm
+     2  secure hash algorithm
+     2  digest algorithm
+     2  test_split
+     2  avoid problem
+     2  diagnose problem
+     2  solve problem
+     2  used split
+     2  implement various algorithm
+     2  various algorithm
+     2  format algorithm
+     2  general hash algorithm
+     2  checksum algorithm
+     2  since algorithm
+     2  around problem
+     2  into problem
+     2  caused problem
+     2  serious problem
+     2  but problem
+     2  avoids problem
+## source: src/freebsd (head nouns: algorithm, problem, distance, subsequence, knapsack, split, triangulation)
+     3  control algorithm
+     3  authentication algorithm
+     3  pp algorithm
+     2  compression algorithm
+     2  encryption algorithm
+     2  supported algorithm
+     2  functionality split
+     2  acl evaluation algorithm
+     2  evaluation algorithm
+     2  radio architecture split
+     2  architecture split
+     2  congestion control algorithm
+## source: src/postgres (head nouns: algorithm, problem, distance, subsequence, knapsack, split, triangulation)
+    11  potential problem
+     9  avoid problem
+     8  cause problem
+     5  around problem
+     4  common problem
+     4  page split
+     4  resolve problem
+     4  checksum algorithm
+     4  diagnosing problem
+     3  standard algorithm
+     3  resolution algorithm
+     3  avoids problem
+     3  encryption algorithm
+     3  available algorithm
+     3  serious problem
+     3  solve problem
+     3  report problem
+     3  are split
+     3  indicate problem
+     3  compression algorithm
+     3  fix problem
+     3  mentioning algorithm
+     2  join problem
+     2  determine distance
+     2  performance problem
+     2  returned distance
+     2  index page split
+     2  actual distance
+     2  obvious problem
+     2  about problem
+     2  been split
+     2  handle problem
+     2  different algorithm
+     2  supported algorithm
+     2  computes distance
+     2  compatibility problem
+     2  similar problem
+     2  installation problem
+     2  existing problem
+     2  diagnose problem
+     2  another problem
+     2  different problem
+     2  describing problem
+     2  hash algorithm
+     2  prevent problem
+     2  fundamental problem
+     2  might cause problem
+     2  you problem
+     2  avoiding problem
+## source: src/openjdk (head nouns: algorithm, problem, distance, subsequence, knapsack, split, triangulation)
+    34  trySplit
+     7  size split
+     5  cannot split
+     4  int distance
+     4  leftSplit
+     3  left split
+     3  discrete algorithm
+     3  basic algorithm
+     3  search algorithm
+     3  return split
+     3  specified distance
+     3  further split
+     3  generic algorithm
+     3  rightSplit
+     3  cause problem
+     3  old algorithm
+     3  generator algorithm
+     2  helper method split
+     2  method split
+     2  index-based split
+     2  code split
+     2  creates problem
+     2  circular distance
+     2  classic algorithm
+     2  param distance
+     2  binary search algorithm
+     2  main algorithm
+     2  returns distance
+     2  right split
+     2  produce subsequence
+     2  input subsequence
+     2  compression algorithm
+     2  ziggurat algorithm
+     2  aba problem
+     2  queue algorithm
+     2  pseudorandom algorithm
+     2  implspec since algorithm
+     2  named algorithm
+     2  older algorithm
+     2  since algorithm

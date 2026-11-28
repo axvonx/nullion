@@ -1,0 +1,24 @@
+{
+  "dynamic-programming-problem": [
+    {
+      "name": "longest repeating subsequence",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named longest-subsequence variant (an LCS of a string with itself, with index constraints), a distinct problem from LCS, so not an alias; deep internals"
+    },
+    {
+      "name": "wildcard matching",
+      "aliases": [],
+      "judge": "race",
+      "why": "named string-matching DP problem (? and * patterns), used as a problem name in TheAlgorithms and LeetCode"
+    },
+    {
+      "name": "regex matching",
+      "aliases": [
+        "regex match"
+      ],
+      "judge": "race",
+      "why": "named string-matching DP problem (. and * patterns), used as a problem name in TheAlgorithms; the alias is the singular form"
+    }
+  ]
+}

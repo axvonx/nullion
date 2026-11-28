@@ -1,0 +1,410 @@
+## source: mamedev/mame/src/mame/apple (file names)
+adbmodem
+amic_enet
+apple1
+apple2
+apple2common
+apple2e
+apple2gs
+apple2video
+apple3
+apple3_m
+apple3_v
+athensprime
+awacs_macrisc
+bandit
+burgundy
+capella
+civic
+csc
+cuda
+dafb
+dbdma
+dfac
+dfac2
+djmemc
+egret
+f108
+gsc
+heathrow
+imacg3
+iosb
+iphone2g
+lisa
+lisafdc
+lisammu
+lisavideo
+lwriter
+mac128
+macadb
+macalchemy
+maccatalyst
+maccordyceps
+macgazelle
+macii
+maciici
+maciifx
+maciivx
+maclc
+maclc3
+macpdm
+macprtb
+macpwrbk030
+macpwrbkmsc
+macquadra605
+macquadra630
+macquadra700
+macquadra800
+macquadraav
+macrtc
+macscsi
+mactanzania
+mactoolbox
+mesh
+mpf3kbd
+msc
+newton
+omega
+pippin
+platinum
+powermacg3
+prav8ckb
+psc
+rbv
+scsidma
+sonora
+spectred_kbd
+superga2
+taos
+tk2000
+v8
+valkyrie
+vasp
+ymca
+## source: AsahiLinux/linux/arch/arm64/boot/dts/apple (file names)
+Makefile
+hwmon-common
+hwmon-fan
+hwmon-fan-dual
+hwmon-laptop
+hwmon-mini
+isp-common
+isp-imx248
+isp-imx364
+isp-imx558
+isp-imx558-cfg0
+multi-die-cpp
+s5l8960x
+s5l8960x-5s
+s5l8960x-air1
+s5l8960x-common
+s5l8960x-j71
+s5l8960x-j72
+s5l8960x-j73
+s5l8960x-j85
+s5l8960x-j85m
+s5l8960x-j86
+s5l8960x-j86m
+s5l8960x-j87
+s5l8960x-j87m
+s5l8960x-mini2
+s5l8960x-mini3
+s5l8960x-n51
+s5l8960x-n53
+s5l8960x-opp
+s5l8960x-pmgr
+s5l8965x-opp
+s800-0-3
+s800-0-3-common
+s800-0-3-pmgr
+s8000
+s8000-j71s
+s8000-j72s
+s8000-n66
+s8000-n69u
+s8000-n71
+s8001
+s8001-common
+s8001-j127
+s8001-j128
+s8001-j98a
+s8001-j98a-j99a
+s8001-j99a
+s8001-pmgr
+s8001-pro
+s8003
+s8003-j71t
+s8003-j72t
+s8003-n66m
+s8003-n69
+s8003-n71m
+s800x-6s
+s800x-ipad5
+s800x-se
+spi1-nvram
+t6000
+t6000-j314s
+t6000-j316s
+t6001
+t6001-j314c
+t6001-j316c
+t6001-j375c
+t6002
+t6002-j375d
+t600x-common
+t600x-die0
+t600x-dieX
+t600x-gpio-pins
+t600x-j314-j316
+t600x-j375
+t600x-nvme
+t600x-pmgr
+t6020
+t6020-j414s
+t6020-j416s
+t6020-j474s
+t6021
+t6021-j414c
+t6021-j416c
+t6021-j475c
+t6022
+t6022-j180d
+t6022-j475d
+t6022-jxxxd
+t6022-pcie-ge
+t602x-common
+t602x-die0
+t602x-dieX
+t602x-gpio-pins
+t602x-j414-j416
+t602x-j474-j475
+t602x-nvme
+t602x-pcie-ge
+t602x-pmgr
+t6030
+t6030-j514s
+t6030-j516s
+t6030-pmgr
+t6031
+t6031-base
+t6031-die0
+t6031-dieX
+t6031-gpio-pins
+t6031-j514c
+t6031-j516c
+t6031-nvme
+t6031-pmgr
+t6031-usb-atc
+t6032
+t6032-j575d
+t6034
+t6034-j514m
+t6034-j516m
+t603x-j514-j516
+t6040
+t6040-j614s
+t6040-j616s
+t6040-j773s
+t6041
+t6041-j575c
+t6041-j614c
+t6041-j616c
+t6041-pmgr
+t604x-j575-j773
+t604x-j614-j616
+t7000
+t7000-6
+t7000-common
+t7000-handheld
+t7000-j42d
+t7000-j96
+t7000-j97
+t7000-mini4
+t7000-n102
+t7000-n56
+t7000-n61
+t7000-pmgr
+t7001
+t7001-air2
+t7001-j81
+t7001-j82
+t7001-pmgr
+t8010
+t8010-7
+t8010-common
+t8010-d10
+t8010-d101
+t8010-d11
+t8010-d111
+t8010-ipad6
+t8010-ipad7
+t8010-j171
+t8010-j172
+t8010-j71b
+t8010-j72b
+t8010-n112
+t8010-pmgr
+t8011
+t8011-common
+t8011-j105a
+t8011-j120
+t8011-j121
+t8011-j207
+t8011-j208
+t8011-pmgr
+t8011-pro2
+t8012
+t8012-j132
+t8012-j137
+t8012-j140a
+t8012-j140k
+t8012-j152f
+t8012-j160
+t8012-j174
+t8012-j185
+t8012-j185f
+t8012-j213
+t8012-j214k
+t8012-j215
+t8012-j223
+t8012-j230k
+t8012-j680
+t8012-j780
+t8012-jxxx
+t8012-pmgr
+t8012-touchbar
+t8015
+t8015-8
+t8015-8plus
+t8015-common
+t8015-d20
+t8015-d201
+t8015-d21
+t8015-d211
+t8015-d22
+t8015-d221
+t8015-pmgr
+t8015-x
+t8103
+t8103-j274
+t8103-j293
+t8103-j313
+t8103-j456
+t8103-j457
+t8103-jxxx
+t8103-pmgr
+t8112
+t8112-j413
+t8112-j415
+t8112-j473
+t8112-j493
+t8112-jxxx
+t8112-pmgr
+t8122
+t8122-j433
+t8122-j434
+t8122-j504
+t8122-j613
+t8122-j615
+t8122-jxxx
+t8122-pmgr
+t8122-usbpd-i2c
+t8122-usbpd-spmi
+t8132
+t8132-j604
+t8132-j623
+t8132-j624
+t8132-j713
+t8132-j715
+t8132-j773g
+t8132-jxxx
+t8132-pmgr
+t8140
+t8140-j700
+t8140-pmgr
+t8142
+t8142-j704
+t8142-j813
+t8142-j815
+t8142-jxxx
+t8142-pmgr
+## source: Wikipedia Category:Compact Macintosh (article titles)
+Big Mac (computer)
+Compact Macintosh
+Macintosh 128K
+Macintosh 128K/512K technical details
+Macintosh 512K
+Macintosh 512Ke
+Macintosh Classic
+Macintosh Classic II
+Macintosh Color Classic
+Macintosh Color Classic II
+Macintosh Plus
+Macintosh SE
+Macintosh SE/30
+Macintosh XL
+## source: Wikipedia Category:Portable computers (article titles)
+Actrix (computer)
+AlphaSmart
+Amstrad PPC
+Apricot Portable
+Atari STacy
+BlackDog
+Commodore SX-64
+Compaq Portable
+Compaq Portable 286
+Compaq Portable 386
+Compaq Portable 486
+Compaq Portable 486c
+Compaq Portable II
+Compaq Portable III
+Compaq Portable Plus
+Compaq Portable series
+Corona PPC-400
+Cyberdeck
+DYSEAC
+Dock connector
+Docking station
+Dolch
+Ferranti MRT
+Flipper Zero
+Fujitsu iPAD
+Grundy NewBrain
+HP xb3000
+HTC Shift
+Hyperion (computer)
+IBM 5100
+IBM PS/2 portable computers
+IBM Portable Personal Computer
+Jonos
+Kaypro
+LPA512
+Lapdock
+MCM/70
+Macintosh Portable
+Microsoft Display Dock
+Morrow Pivot
+Osborne Computer Corporation
+Panasonic Executive Partner
+Panasonic Senior Partner
+Philips Nino
+Philips Velo
+Portable computer
+Portal (computer)
+Rabbit 286
+Samsung DeX
+Samsung Q1
+Scrib
+Seequa Chameleon
+Sharp PC-7000
+Sord M23P
+Table computer
+Teleram
+Texas Instruments Professional Portable Computer
+Xerox NoteTaker
+Zorba (computer)
+## source: kernel (head nouns: Macintosh, Power Mac, PowerMac, PowerBook, iBook, iMac, MacBook)
+     2  PowerMacintosh
+## source: src/xnu (head nouns: Macintosh, Power Mac, PowerMac, PowerBook, iBook, iMac, MacBook)
+## source: src/linux (head nouns: Macintosh, Power Mac, PowerMac, PowerBook, iBook, iMac, MacBook)
+## source: src/freebsd (head nouns: Macintosh, Power Mac, PowerMac, PowerBook, iBook, iMac, MacBook)

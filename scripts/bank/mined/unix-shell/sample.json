@@ -1,0 +1,136 @@
+[
+ {
+  "name": "heirloom-sh",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "v7sh",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "fish",
+  "aliases": [
+   "fish shell",
+   "Friendly Interactive Shell"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "pwsh",
+  "aliases": [
+   "PowerShell Core"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "hush",
+  "aliases": [
+   "BusyBox hush",
+   "hush shell"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "oksh",
+  "aliases": [
+   "OpenBSD Korn shell",
+   "OpenBSD ksh"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "nsh",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "posh",
+  "aliases": [
+   "Policy-compliant Ordinary SHell",
+   "Debian Policy shell"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "elvish",
+  "aliases": [
+   "elvish shell"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "mpibash",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "tcl",
+  "aliases": [
+   "Tcl shell",
+   "tclsh"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "fizsh",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "scsh",
+  "aliases": [
+   "Scheme shell"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "rush",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "brush",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "bash",
+  "aliases": [
+   "Bourne Again shell",
+   "GNU bash"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "mksh",
+  "aliases": [
+   "MirBSD Korn shell",
+   "MirOS Korn shell"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "busybox ash",
+  "aliases": [
+   "busybox sh"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "lksh",
+  "aliases": [
+   "Legacy Korn shell",
+   "legacy ksh"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "sash",
+  "aliases": [
+   "Stand-alone shell"
+  ],
+  "tier": "Heisenbug"
+ }
+]

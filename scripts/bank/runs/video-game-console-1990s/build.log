@@ -1,0 +1,95 @@
+drafted scripts/bank/scopes/video-game-console-1990s.md (LLM draft: the owner vetoes)
+
+== pipeline video-game-console-1990s: scripts/bank/pipeline.py video-game-console-1990s
+[video-game-console-1990s] plan: running...
+[video-game-console-1990s] plan: done in 671s
+[video-game-console-1990s] harvest: running...
+[video-game-console-1990s] harvest: done in 238s
+[video-game-console-1990s] filter: running...
+  video-game-console-1990s: batch-01.b: 1 kept
+  video-game-console-1990s: batch-01.a: 1 kept
+  video-game-console-1990s: batch-02.a: 0 kept
+  video-game-console-1990s: batch-00.b: 9 kept
+  video-game-console-1990s: batch-02.b: 0 kept
+  video-game-console-1990s: batch-00.a: 26 kept
+[video-game-console-1990s] filter: done in 56s
+[video-game-console-1990s] compare: running...
+[video-game-console-1990s] compare: done in 0s
+[video-game-console-1990s] escalate: running...
+[video-game-console-1990s] escalate: done in 38s
+[video-game-console-1990s] merge: running...
+[video-game-console-1990s] merge: done in 12s
+[video-game-console-1990s] obvious: running...
+
+PIPELINE FAILED: GATE FAILED: Bit Flip pin: the Bit Flip 'Casio Loopy' is an obvious answer: pick a deep cut (edit the bank file's ## Bit Flip, then rerun with --from merge)
+
+== pipeline video-game-console-1990s: scripts/bank/pipeline.py video-game-console-1990s
+[video-game-console-1990s] plan: done (skipped)
+[video-game-console-1990s] harvest: done (skipped)
+[video-game-console-1990s] filter: done (skipped)
+[video-game-console-1990s] compare: done (skipped)
+[video-game-console-1990s] escalate: done (skipped)
+[video-game-console-1990s] merge: done (skipped)
+[video-game-console-1990s] obvious: running...
+
+PIPELINE FAILED: haiku failed after 2 attempts: ValueError: need {bitflip: <one of the candidate names>}
+!! video-game-console-1990s: obvious failed (haiku failed after 2 attempts: ValueError: need {bitflip: <one of the candidate names>}); rerunning once as is
+
+== pipeline video-game-console-1990s (retry): scripts/bank/pipeline.py video-game-console-1990s
+[video-game-console-1990s] plan: done (skipped)
+[video-game-console-1990s] harvest: done (skipped)
+[video-game-console-1990s] filter: done (skipped)
+[video-game-console-1990s] compare: done (skipped)
+[video-game-console-1990s] escalate: done (skipped)
+[video-game-console-1990s] merge: done (skipped)
+[video-game-console-1990s] obvious: running...
+
+PIPELINE FAILED: haiku failed after 2 attempts: ValueError: need {bitflip: <one of the candidate names>}
+
+== pipeline video-game-console-1990s: scripts/bank/pipeline.py video-game-console-1990s
+[video-game-console-1990s] plan: done (skipped)
+[video-game-console-1990s] harvest: done (skipped)
+[video-game-console-1990s] filter: done (skipped)
+[video-game-console-1990s] compare: done (skipped)
+[video-game-console-1990s] escalate: done (skipped)
+[video-game-console-1990s] merge: done (skipped)
+[video-game-console-1990s] obvious: running...
+
+PIPELINE FAILED: repin: video-game-console-1990s.md has no non-obvious tiered answer to pin as Bit Flip
+!! video-game-console-1990s: obvious failed (repin: video-game-console-1990s.md has no non-obvious tiered answer to pin as Bit Flip); rerunning once as is
+
+== pipeline video-game-console-1990s (retry): scripts/bank/pipeline.py video-game-console-1990s
+[video-game-console-1990s] plan: done (skipped)
+[video-game-console-1990s] harvest: done (skipped)
+[video-game-console-1990s] filter: done (skipped)
+[video-game-console-1990s] compare: done (skipped)
+[video-game-console-1990s] escalate: done (skipped)
+[video-game-console-1990s] merge: done (skipped)
+[video-game-console-1990s] obvious: running...
+
+PIPELINE FAILED: repin: video-game-console-1990s.md has no non-obvious tiered answer to pin as Bit Flip
+
+== pipeline video-game-console-1990s: scripts/bank/pipeline.py video-game-console-1990s
+[video-game-console-1990s] plan: done (skipped)
+[video-game-console-1990s] harvest: done (skipped)
+[video-game-console-1990s] filter: done (skipped)
+[video-game-console-1990s] compare: done (skipped)
+[video-game-console-1990s] escalate: done (skipped)
+[video-game-console-1990s] merge: done (skipped)
+[video-game-console-1990s] obvious: running...
+[video-game-console-1990s] obvious: done in 20s
+[video-game-console-1990s] recall: running...
+[video-game-console-1990s] recall: done in 72s
+[video-game-console-1990s] dupes: running...
+[video-game-console-1990s] dupes: done in 0s
+[video-game-console-1990s] links: running...
+[video-game-console-1990s] links: done in 19s
+[video-game-console-1990s] precision: running...
+[video-game-console-1990s] precision: done in 12s
+[video-game-console-1990s] report: running...
+[video-game-console-1990s] report: done in 0s
+[video-game-console-1990s] COMPLETE (still status: draft). Report: bank/reports/video-game-console-1990s.md
+[video-game-console-1990s] NEEDS A LOOK: scripts/bank/plans/video-game-console-1990s.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[video-game-console-1990s] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Casio Loopy; Atari Jaguar, Philips CD-i, Amiga CD32): the owner vets them
+[video-game-console-1990s] NEEDS A LOOK: scripts/bank/obvious-draft/video-game-console-1990s.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+[video-game-console-1990s] NEEDS A LOOK: scripts/bank/obvious-draft/video-game-console-1990s.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

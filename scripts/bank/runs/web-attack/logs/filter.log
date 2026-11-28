@@ -1,0 +1,10 @@
+--- haiku call, 30s, exit 0, prompt 11387 chars, stdout 1484 chars
+[11:22:39] {"candidates": {"web-attack": [{"name": "cross-site scripting", "aliases": ["XSS"], "judge": "off-by-one", "evidence": "Wikipedia Category:Injection exploits: Cross-site scripting", "why": "core web injection class"}, {"name": "SQL injection", "aliases": ["SQLi"], "judge": "off-by-one", "evidence": "Wikipedia Category:Injection exploits: SQL injection", "why": "core injection class in scope"}, {"name": "path traversal", "aliases": [], "judge": "off-by-one", "evidence": "src/cpython: 2 path traversal", "why": "named traversal class in scope"}, {"name": "command injection", "aliases": ["shell injection"], "judge": "npe", "evidence": "src/cpython: 3 shell injection", "why": "OS command injection, shell form"}, {"name": "local file inclusion", "aliases": ["file inclusion vulnerability"], "judge": "leak", "evidence": "Wikipedia Category:Injection exploits: File inclusion vulnerability", "why": "named inclusion sub-kind in scope"}, {"name": "LDAP injection", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Injection exploits: LDAP injection", "why": "named injection sub-kind in scope"}, {"name": "DOM clobbering", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Injection exploits: DOM clobbering", "why": "named browser-side HTML attack class"}], "womm_candidates": ["local file inclusion", "LDAP injection", "path traversal"], "bitflip_candidates": ["DOM clobbering", "command injection", "LDAP injection"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 42s, exit 0, prompt 7246 chars, stdout 182 chars
+[11:22:52] 9
+
+I could not run the `json.load` validation: the Bash tool is disabled in this session. I checked the two files by eye, and both are plain JSON with no trailing commas.
+
+

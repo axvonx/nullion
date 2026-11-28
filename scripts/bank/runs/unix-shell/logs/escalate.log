@@ -1,0 +1,13 @@
+--- gemini via claude:claude-haiku-5-5 call, 28s, exit 0, prompt 3394 chars, stdout 844 chars
+[11:19:54] Wrote both files. Counts: **kept 6, low 3, dropped 0** (9 disputes decided).
+
+- **Kept:** lshell, bosh, etsh, mpibash, mrsh, fizsh. Each is a shell by its own project or package name, or a fork with its own name. All are judged `heisenbug`.
+- **Low (Inbox for a person):** klish, psh, ibsh.
+  - klish is a CLI shell framework for embedded gear, which sits near the scope's framework exclusion.
+  - psh and ibsh have only a package name as evidence, and I could not confirm what they are.
+- **Dropped:** none.
+- **Aliases:** `resolved-aliases.json` is `{}`, since no dispute maps to an existing answer.
+
+I could not validate the JSON with `python3 -I -c "import json;…"`. The Bash tool is disabled in this session, so the files are checked by inspection only. Please run that check, or the test suite, before the pipeline reads them.
+
+

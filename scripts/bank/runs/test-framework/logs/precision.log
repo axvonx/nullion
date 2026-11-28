@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py test-framework sample  [0s, exit 0]
+test-framework: sampled 20 of 75 unconfirmed answers -> scripts/bank/mined/test-framework/sample.json
+
+--- haiku call, 25s, exit 0, prompt 6640 chars, stdout 2931 chars
+ "ScalaTest": {"member": true, "tier_ok": true, "why": "Scala test framework named in scope; the scope example places it at npe."}, "Ginkgo": {"member": true, "tier_ok": false, "why": "Go BDD framework. The scope example places it at race, not npe; it is a Go-specialist tool."}, "Bats": {"member": true, "tier_ok": true, "why": "Bash Automated Testing System, well known to shell developers; npe is plausible. The alias is the project's expansion of its name."}, "NUnit": {"member": true, "tier_ok": true, "why": "Major .NET xUnit-family framework; off-by-one for .NET developers is plausible."}, "shunit2": {"member": true, "tier_ok": false, "why": "Shell unit testing framework; the scope example places it at heisenbug, not npe."}, "Mocha": {"member": true, "tier_ok": true, "why": "Widely used JavaScript test framework; off-by-one fits. The alias mochajs is the npm package name for the same project."}, "Greatest": {"member": true, "tier_ok": true, "why": "Single-header C test framework; the scope example places it at memory leak."}, "Robot Framework": {"member": true, "tier_ok": true, "why": "Keyword-driven acceptance test framework named in scope; npe fits."}, "xUnit": {"member": true, "tier_ok": true, "why": "Kind name for the xUnit family, named in scope; the scope example places it at off-by-one. xUnit.net is the same project under a different name."}, "TestNG": {"member": true, "tier_ok": true, "why": "Java test framework named in scope; the scope example places it at npe."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py test-framework score  [0s, exit 0]
+test-framework: precision 100% (20/20), tier ok 17/20
+

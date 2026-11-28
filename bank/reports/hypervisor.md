@@ -1,0 +1,164 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: hypervisor, virtual machine monitor, virtualization, virtual machine, VMM.
+
+## hypervisor
+
+29 candidates; 10 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| KVM | 215 | 52 | 33 | 1.00 | off-by-one | counts | off-by-one | — |
+| Xen | 46 | 145 | 27 | 1.00 | off-by-one | counts | off-by-one | — |
+| QEMU | 23 | 16 | 30 | 0.97 | off-by-one | counts | npe | — |
+| ACRN | 14 | 3 | 4 | 0.53 | leak | counts | race | — |
+| Firecracker | 0 | 5 | 8 | 0.52 | npe | judge | npe | — |
+| Hyper-V ⚠ counts said leak | 41 | 2 | 2 | 0.49 | off-by-one | judge (override) | off-by-one | — |
+| Cloud Hypervisor | 0 | 3 | 4 | 0.39 | leak | judge | leak | — |
+| VirtualBox | 0 | 2 | 5 | 0.37 | off-by-one | judge | off-by-one | — |
+| Jailhouse | 1 | 1 | 4 | 0.33 | leak | judge | leak | — |
+| VMware Workstation | 0 | 4 | 1 | 0.31 | npe | judge | npe | — |
+| VMware ESXi | 0 | 1 | 3 | 0.26 | off-by-one | judge | off-by-one | — |
+| pKVM | 7 | 0 | 2 | 0.24 | race | judge | race | — |
+| Xvisor | 0 | 2 | 1 | 0.24 | womm | pin | leak | — |
+| VM/370 | 0 | 3 | 0 | 0.20 | race | judge | race | — |
+| Hafnium | 0 | 0 | 1 | 0.08 | leak | judge | leak | — |
+| lguest | 0 | 0 | 1 | 0.08 | heisenbug | judge | heisenbug | — |
+| Muen | 0 | 0 | 1 | 0.08 | heisenbug | judge | heisenbug | — |
+| crosvm | 1 | 0 | 0 | 0.04 | race | judge | race | — |
+| bhyve | 0 | 0 | 0 | 0.00 | womm | pin | npe | — |
+| HAXM ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| NVMM ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Parallels Desktop ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Windows Virtual PC ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Bareflank ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| CP-67 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PikeOS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Denali | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| NOVA microhypervisor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AWS Nitro hypervisor ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Hyper-V (counts said leak, now off-by-one)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## hypervisor
+_Name a hypervisor_
+
+Works on my machine:
+- [ ] bhyve
+- [ ] Firecracker
+- [ ] Xvisor
+- [ ] QEMU
+- [ ] other: 
+
+Bit Flip:
+- [ ] Denali
+- [ ] CP-67
+- [ ] Muen
+- [ ] HAXM
+- [ ] ACRN
+- [ ] pKVM
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 443 |
+| harvest | done | 10 |
+| filter | done | 63 |
+| compare | done | 0 |
+| escalate | done | 44 |
+| merge | done | 11 |
+| obvious | done | 40 |
+| recall | failed | 100 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Pipeline report
+
+Generated 2026-11-28 17:53 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage links failed: design/links/proposed/hypervisor.json is missing or invalid after two tries (see logs/links.log)**
+
+Needs a human look:
+- scripts/bank/plans/hypervisor.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Denali; bhyve, Xvisor): the owner vets them
+- scripts/bank/obvious-draft/hypervisor.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 29, pass B kept 11 of 664 harvested lines |
+| obvious coverage | PASS | 19/19 obvious answers accepted |
+| head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/hypervisor-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| answer count | PASS | 61 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 2 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 6 | 6 |
+| Works on my machine | 2 | 0 |
+| Null pointer exception | 11 | 11 |
+| Memory leak | 9 | 9 |
+| Race condition | 12 | 12 |
+| Heisenbug | 20 | 20 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 0.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## hypervisor
+_Name a hypervisor_
+
+Works on my machine:
+- [ ] bhyve
+- [ ] Firecracker
+- [ ] Xvisor
+- [ ] QEMU
+- [ ] other: 
+
+Bit Flip:
+- [ ] Denali
+- [ ] CP-67
+- [ ] Muen
+- [ ] HAXM
+- [ ] ACRN
+- [ ] pKVM
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 443 |
+| harvest | done | 10 |
+| filter | done | 63 |
+| compare | done | 0 |
+| escalate | done | 44 |
+| merge | done | 11 |
+| obvious | done | 40 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | failed | 9 |
+| precision | pending |  |
+| report | pending |  |

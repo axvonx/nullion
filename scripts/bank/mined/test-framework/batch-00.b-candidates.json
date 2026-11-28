@@ -1,0 +1,137 @@
+{
+ "test-framework": [
+  {
+   "name": "QuickCheck",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "QuickCheck (Repology hackage Testing)",
+   "why": "property-based framework, widely known"
+  },
+  {
+   "name": "HUnit",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "HUnit (Repology hackage Testing)",
+   "why": "xUnit-style Haskell unit framework"
+  },
+  {
+   "name": "Hspec",
+   "aliases": [
+    "hspec-core"
+   ],
+   "judge": "leak",
+   "evidence": "hspec (Repology hackage Testing)",
+   "why": "Haskell BDD framework with its own runner"
+  },
+  {
+   "name": "Hedgehog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "hedgehog (Repology hackage Testing)",
+   "why": "property-based framework with integrated shrinking"
+  },
+  {
+   "name": "SmallCheck",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "smallcheck (Repology hackage Testing)",
+   "why": "exhaustive property-based framework"
+  },
+  {
+   "name": "LeanCheck",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "leancheck (Repology hackage Testing)",
+   "why": "lightweight enumerative property testing"
+  },
+  {
+   "name": "tasty",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "tasty (Repology hackage Testing)",
+   "why": "Haskell test framework with its own runner"
+  },
+  {
+   "name": "test-framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "test-framework (Repology hackage Testing)",
+   "why": "Haskell runner combining HUnit and QuickCheck"
+  },
+  {
+   "name": "doctest",
+   "aliases": [
+    "DocTest"
+   ],
+   "judge": "leak",
+   "evidence": "doctest (Repology hackage Testing)",
+   "why": "runs examples embedded in Haskell docs"
+  },
+  {
+   "name": "chell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chell (Repology hackage Testing)",
+   "why": "small Haskell test framework with runner"
+  },
+  {
+   "name": "easytest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "easytest (Repology hackage Testing)",
+   "why": "Haskell test framework with its own runner"
+  },
+  {
+   "name": "nanospec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nanospec (Repology hackage Testing)",
+   "why": "minimal hspec-style Haskell test framework"
+  },
+  {
+   "name": "sydtest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sydtest (Repology hackage Testing)",
+   "why": "Haskell test framework with its own runner"
+  },
+  {
+   "name": "sandwich",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sandwich (Repology hackage Testing)",
+   "why": "Haskell end-to-end test framework"
+  },
+  {
+   "name": "skeletest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "skeletest (Repology hackage Testing)",
+   "why": "Haskell test framework with its own runner"
+  },
+  {
+   "name": "shelltestrunner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shelltestrunner (Repology hackage Testing)",
+   "why": "runs shell-based test files and reports"
+  },
+  {
+   "name": "falsify",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "falsify (Repology hackage Testing)",
+   "why": "property-based framework with hypothesis-style shrinking"
+  }
+ ],
+ "womm_candidates": [
+  "easytest",
+  "chell",
+  "nanospec"
+ ],
+ "bitflip_candidates": [
+  "shelltestrunner",
+  "falsify",
+  "sandwich"
+ ]
+}

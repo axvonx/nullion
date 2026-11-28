@@ -1,0 +1,200 @@
+[
+ {
+  "name": "knapsack problem",
+  "aliases": [
+   "knapsack",
+   "0/1 knapsack"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "longest common subsequence",
+  "aliases": [
+   "LCS"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "edit distance",
+  "aliases": [
+   "Levenshtein distance",
+   "Levenshtein",
+   "minimum edit distance",
+   "Wagner-Fischer algorithm"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "coin change",
+  "aliases": [
+   "coin change problem",
+   "change-making problem",
+   "making change"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "rod cutting",
+  "aliases": [
+   "rod cutting problem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "subset sum",
+  "aliases": [
+   "subset sum problem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "egg dropping problem",
+  "aliases": [
+   "egg drop problem",
+   "egg drop"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "longest increasing subsequence",
+  "aliases": [
+   "LIS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "longest palindromic subsequence",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "longest common substring",
+  "aliases": [
+   "longest common substring problem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "matrix chain multiplication",
+  "aliases": [
+   "matrix chain order",
+   "MCM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "word break",
+  "aliases": [
+   "word break problem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "palindrome partitioning",
+  "aliases": [
+   "palindrome partitioning problem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "shortest common supersequence",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "partition problem",
+  "aliases": [
+   "number partitioning"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "unbounded knapsack",
+  "aliases": [
+   "unbounded knapsack problem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Needleman–Wunsch",
+  "aliases": [
+   "Needleman-Wunsch algorithm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Smith–Waterman",
+  "aliases": [
+   "Smith-Waterman algorithm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sequence alignment",
+  "aliases": [
+   "sequence alignment problem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Viterbi algorithm",
+  "aliases": [
+   "Viterbi"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Held–Karp",
+  "aliases": [
+   "Held-Karp algorithm",
+   "Bellman-Held-Karp algorithm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "traveling salesman problem",
+  "aliases": [
+   "travelling salesman problem",
+   "TSP",
+   "traveling salesman"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Floyd–Warshall algorithm",
+  "aliases": [
+   "Floyd-Warshall"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bellman–Ford algorithm",
+  "aliases": [
+   "Bellman-Ford"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "maximum subarray problem",
+  "aliases": [
+   "Kadane's algorithm",
+   "maximum subarray"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "optimal binary search tree",
+  "aliases": [
+   "optimal BST"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cocke–Younger–Kasami algorithm",
+  "aliases": [
+   "CYK algorithm",
+   "CYK"
+  ],
+  "tier": "npe"
+ }
+]
