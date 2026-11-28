@@ -116,7 +116,6 @@ body {
   animation: bob 7s ease-in-out infinite;
 }
 .bar .hud-book { animation-duration: 8.5s; animation-delay: -2s; }
-.bar .chip.depth { animation-duration: 6.4s; animation-delay: -4s; }
 .bar .ui-key--icon { animation-duration: 7.4s; animation-delay: -1.5s; }
 @keyframes bob {
   0%, 100% { transform: translate(0, 0); }
@@ -152,7 +151,6 @@ body {
 .bar-left { display: inline-flex; gap: 8px; align-items: flex-start; pointer-events: none; }
 .bar-right { display: inline-flex; gap: 6px; align-items: flex-start; flex-wrap: nowrap; justify-content: flex-end; pointer-events: none; }
 .bar-right > * { pointer-events: auto; }
-.bar .chip.depth { min-height: 32px; display: inline-flex; align-items: center; padding: 0 9px; }
 
 /* Standalone Top-Left Pixel Field Manual Book (docs/ui-style.md §7.2) */
 .hud-book {
@@ -1085,7 +1083,6 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 @media (max-width: 480px) {
   .bar { top: 8px; left: 10px; right: 10px; gap: 6px; }
   .bar .chip { padding: 2px 6px 3px; }
-  .bar .chip.depth { min-height: 28px; padding: 0 7px; font-size: 15px; }
   .bar .ui-key--icon { width: 30px; height: 28px; }
   .hud-book { width: 34px; height: 32px; }
   .hud-book-svg { width: 28px; height: 28px; }
@@ -1818,6 +1815,36 @@ html.kb-open .still .console.low { animation: none; }
   gap: 2px;
 }
 
+.ls-depth {
+  margin-top: 5px;
+  text-align: center;
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.1;
+  color: rgba(235, 230, 214, 0.72);
+  white-space: nowrap;
+  text-shadow: 2px 2px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
+  pointer-events: none;
+}
+.ls-depth:empty { display: none; }
+
+.ls-depth-flyer {
+  position: fixed;
+  z-index: 20;
+  margin: 0;
+  pointer-events: none;
+  text-align: center;
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.1;
+  color: var(--signal);
+  white-space: nowrap;
+  text-shadow: 2px 2px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
+  will-change: transform;
+}
+.headline.ls-crunch { animation: ls-crunch 240ms steps(4) 1; }
+.still .headline.ls-crunch { animation: none; }
+
 .ls-block {
   position: relative;
   background: rgba(14, 12, 20, 0.9);
@@ -2145,6 +2172,13 @@ html.kb-open .still .console.low { animation: none; }
 @media (max-width: 640px) {
   .layer-stack {
     width: auto;
+  }
+  .layer-stack .ls-list {
+    align-items: flex-end;
+  }
+  .layer-stack .ls-depth {
+    font-size: 13px;
+    text-align: right;
   }
   .layer-stack .ls-inner {
     padding: 4px 5px 4px 6px;

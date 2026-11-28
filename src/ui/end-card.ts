@@ -18,7 +18,7 @@ import { bankLink } from '../data/bank';
 import { missedAnswerUrl, suggestQuestionUrl } from './issues';
 import { manualBookIcon } from './manual-icon';
 import { tierIcon } from './tier-icons';
-import { createLayerBadge, flyBadges, type BadgeFlight } from './layer-stack';
+import { createLayerBadge, flyBadges, flyLabel, type BadgeFlight } from './layer-stack';
 import { sound } from '../audio/sound';
 import { wordmarkCanvas } from './wordmark';
 import { toCss } from './ui-scale';
@@ -311,11 +311,11 @@ export class EndCard {
   }
 
   /**
-   * The summary card's stack flies in: each RHS block (`from`, where it was on screen when the day ended) travels to
-   * its badge in the card, top-down, with a crunch where it lands. Reduced motion, or a stack that was not on
-   * screen, just shows the badges. Call right after `show`.
+   * The summary card's stack flies in: the RHS stack-frame counter flies into the headline at the top first,
+   * followed top-down by each RHS block (`from`, where it was on screen when the day ended) with a crunch where it
+   * lands. Reduced motion, or a stack that was not on screen, just shows the headline and badges. Call right after `show`.
    */
-  flyStackIn(from: ReadonlyMap<LayerId, DOMRect>, reduced: boolean) {
+  flyStackIn(from: ReadonlyMap<LayerId, DOMRect>, reduced: boolean, depthFrom?: DOMRect, depthLabel?: string) {
     this.cancelFlight?.();
     const flights: BadgeFlight[] = [];
     for (const b of this.reachedBadges) {
@@ -325,7 +325,10 @@ export class EndCard {
     }
     const ol = this.els.eodStack!;
     ol.classList.add('is-flying');
-    const stop = flyBadges(flights, {
+    const stopLabel = depthFrom
+      ? flyLabel(depthFrom, this.els.headline!, depthLabel ?? this.els.headline!.textContent ?? '', { reduced, delayMs: 220 })
+      : () => {};
+    const stopBadges = flyBadges(flights, {
       reduced,
       delayMs: 320,
       staggerMs: Math.min(110, Math.floor(1200 / Math.max(1, flights.length))),
@@ -333,7 +336,8 @@ export class EndCard {
       onDone: () => ol.classList.remove('is-flying'),
     });
     this.cancelFlight = () => {
-      stop();
+      stopLabel();
+      stopBadges();
       ol.classList.remove('is-flying');
     };
   }

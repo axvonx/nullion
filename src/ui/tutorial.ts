@@ -736,7 +736,7 @@ export class Tutorial {
       reduced: reducedMotion(),
       forceAnimate: true,
     });
-    this.setSpotlights(this.host.depthEl, this.host.layerStack.el);
+    this.setSpotlights(this.host.layerStack.el);
     this.showCallout(text('title.rule.depth'));
     this.showNextDock(`${text('title.tutorial.next')} ▾`);
   }

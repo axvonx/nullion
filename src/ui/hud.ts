@@ -144,7 +144,7 @@ export class Hud {
       <header class="bar" data-el="bar">
         <span class="bar-left" data-el="barLeft"><button type="button" class="hud-book float" data-el="hudBook" aria-label="Field Manual"><span class="hud-book-badge" data-el="hudBookBadge" hidden></span></button></span>
         <span class="bar-mid"><span class="chip slots float" data-el="slots" aria-label="Round scores"></span><span class="chip hearts float" data-el="hearts" hidden></span></span>
-        <span class="bar-right" data-el="barRight"><select class="chip endless-select float" data-el="endlessSelect" hidden aria-label="Endless mode" title="Switch Daily / Endless / True Endless (debug)"><option value="off">Endless: Off</option><option value="endless">Endless: On</option><option value="true-endless">True Endless</option></select><span class="chip depth float" data-el="depth"></span><button type="button" class="ui-key ui-key--icon help-btn float" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
+        <span class="bar-right" data-el="barRight"><select class="chip endless-select float" data-el="endlessSelect" hidden aria-label="Endless mode" title="Switch Daily / Endless / True Endless (debug)"><option value="off">Endless: Off</option><option value="endless">Endless: On</option><option value="true-endless">True Endless</option></select><button type="button" class="ui-key ui-key--icon help-btn float" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
       </header>
       <div class="notice" data-el="notice" role="alert" hidden><span data-el="noticeText"></span><button type="button" class="ui-key ui-key--icon notice-close" data-el="noticeClose" aria-label="Dismiss">×</button></div>
       <nav class="chip te-nav float" data-el="teNav" hidden aria-label="True Endless realms"></nav>
@@ -225,7 +225,7 @@ ${REVEAL_HTML}`;
       plainEl: this.els.plain!,
       input: this.input,
       feedbackEl: this.els.feedback!,
-      depthEl: this.els.depth!,
+      depthEl: this.layerStack.depthEl,
       scene: () => this.scene,
       reveal: this.reveal,
       card: this.card,
@@ -840,7 +840,7 @@ ${REVEAL_HTML}`;
     const frames = tutFrames !== undefined ? tutFrames : Math.round(depthShown);
     if (frames !== this.shownFrames) {
       this.shownFrames = frames;
-      this.els.depth!.textContent = framesLabel(frames);
+      this.layerStack.setFrames(framesLabel(frames));
     }
     const form = this.formOverride ?? LAYER_ART[layerAt(depthShown, activeMode).id].form;
     if (form !== this.form) this.applyForm(form);
@@ -1046,7 +1046,7 @@ ${REVEAL_HTML}`;
     } else if (this.root.style.transform) {
       this.root.style.transform = '';
     }
-    const panels = [this.els.console!, this.els.hudBook!, this.els.depth!];
+    const panels = [this.els.console!, this.els.hudBook!, this.layerStack.el];
     panels.forEach((el, i) => {
       if (fx.jiggle <= 0) {
         if (el.style.translate) el.style.translate = '';
@@ -1179,9 +1179,12 @@ ${REVEAL_HTML}`;
     // The right-hand stack folds into the summary card: note where its blocks are before the card hides it.
     const mode = this.game?.mode ?? 'daily';
     this.layerStack.flushTo(depth, mode);
+    const label = framesLabel(depth);
+    this.layerStack.setFrames(label);
     const from = this.layerStack.blockRects();
+    const depthFrom = this.layerStack.depthRect();
     this.card.show(rows, depth, puzzle);
-    this.card.flyStackIn(from, reducedMotion());
+    this.card.flyStackIn(from, reducedMotion(), depthFrom, label);
   }
 
   // ---------------------------------------------------------------------------------------------

@@ -254,6 +254,87 @@ export function flyBadges(flights: readonly BadgeFlight[], opts: BadgeFlightOpti
   return cancel;
 }
 
+/**
+ * Fly the RHS stack-frame counter text from its resting position below the stack directly into the End Card's
+ * headline slot at the top, interpolating position and font size smoothly. Hides the destination until the flyer
+ * lands. Returns a cancel function that drops the flyer and restores the headline.
+ */
+export function flyLabel(
+  from: DOMRect,
+  to: HTMLElement,
+  label: string,
+  opts: { reduced: boolean; delayMs: number; onDone?: () => void },
+): () => void {
+  if (opts.reduced || !label || from.width <= 0 || from.height <= 0 || typeof document === 'undefined') {
+    opts.onDone?.();
+    return () => {};
+  }
+  to.classList.add('ls-badge-gone');
+  const flyer = document.createElement('div');
+  flyer.className = 'ls-depth-flyer';
+  flyer.textContent = label;
+  flyer.style.left = `${Math.round(toCss(from.left))}px`;
+  flyer.style.top = `${Math.round(toCss(from.top))}px`;
+  flyer.style.width = `${Math.round(toCss(from.width))}px`;
+  document.body.append(flyer);
+
+  const fromSize = 16;
+  const toSize = 26;
+  let startAt = 0;
+  let rafId = 0;
+  let done = false;
+  const timers: number[] = [];
+
+  const stopRaf = () => {
+    if (rafId) {
+      cancelAnimationFrame(rafId);
+      rafId = 0;
+    }
+  };
+
+  const step = () => {
+    rafId = 0;
+    if (done) return;
+    const now = performance.now();
+    const dst = to.getBoundingClientRect();
+    const raw = Math.min(1, Math.max(0, (now - startAt) / FLIGHT_MS));
+    const p = 1 - (1 - raw) ** 3;
+    const dx = toCss((dst.left - from.left) * p);
+    const dy = toCss((dst.top - from.top) * p);
+    const w = toCss(from.width + (dst.width - from.width) * p);
+    flyer.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0)`;
+    flyer.style.fontSize = `${(fromSize + (toSize - fromSize) * p).toFixed(1)}px`;
+    if (w > 0) flyer.style.width = `${w.toFixed(1)}px`;
+    if (raw < 1) rafId = requestAnimationFrame(step);
+  };
+
+  const cancel = () => {
+    done = true;
+    stopRaf();
+    for (const t of timers) clearTimeout(t);
+    timers.length = 0;
+    flyer.remove();
+    to.classList.remove('ls-badge-gone');
+  };
+
+  timers.push(
+    window.setTimeout(() => {
+      startAt = performance.now();
+      rafId = requestAnimationFrame(step);
+    }, opts.delayMs),
+    window.setTimeout(() => {
+      done = true;
+      stopRaf();
+      flyer.remove();
+      to.classList.remove('ls-badge-gone');
+      to.classList.add('ls-crunch');
+      timers.push(window.setTimeout(() => to.classList.remove('ls-crunch'), 260));
+      opts.onDone?.();
+    }, opts.delayMs + FLIGHT_MS),
+  );
+  return cancel;
+}
+
 function makeBlock(layer: Layer, blurb?: string): HTMLLIElement {
   const theme = LAYER_ART[layer.id].stackTheme;
   const li = document.createElement('li');
@@ -312,6 +393,7 @@ export interface StackSyncOptions {
 
 export class LayerStack {
   readonly el: HTMLElement;
+  readonly depthEl: HTMLElement;
   private list: HTMLOListElement;
   private mode: StackMode | undefined;
   private currentIdx = -1;
@@ -329,8 +411,12 @@ export class LayerStack {
     nav.setAttribute('aria-label', 'Application stack');
     const ol = document.createElement('ol');
     ol.className = 'ls-list';
-    nav.append(ol);
+    const depth = document.createElement('div');
+    depth.className = 'ls-depth';
+    depth.dataset.el = 'depth';
+    nav.append(ol, depth);
     this.el = nav;
+    this.depthEl = depth;
     this.list = ol;
 
     // Click / tap any layer block to pin its plain-English tooltip open; click again or outside to dismiss.
@@ -431,6 +517,16 @@ export class LayerStack {
 
     this.currentIdx = idx;
     this.refreshStates(idx);
+  }
+
+  /** Update the soft stack-frame counter sitting below the RHS stack layers. */
+  setFrames(label: string) {
+    if (this.depthEl.textContent !== label) this.depthEl.textContent = label;
+  }
+
+  /** Where the RHS stack-frame counter sits on screen right now. */
+  depthRect(): DOMRect {
+    return this.depthEl.getBoundingClientRect();
   }
 
   /** Where each layer's block is on screen right now (empty widths when the stack is hidden or off). */

@@ -822,8 +822,9 @@ describe('title screen', () => {
     // Step 4: Depth + RHS layer stack spotlight (hitting NEXT on bugs flies the new pieces into the RHS stack).
     mount.querySelector<HTMLButtonElement>('[data-el="tutNext"]')!.click();
     expect(mount.querySelector<HTMLElement>('[data-el="tutTiersCard"]')!.hidden).toBe(true);
-    expect(mount.querySelector('[data-el="depth"]')!.classList.contains('tut-spot')).toBe(true);
     expect(mount.querySelector('.layer-stack')!.classList.contains('tut-spot')).toBe(true);
+    expect(mount.querySelector('.layer-stack [data-el="depth"]')).not.toBeNull();
+    expect(mount.querySelector('.bar-right .depth')).toBeNull();
     expect(mount.querySelectorAll('.layer-stack .ls-block').length).toBeGreaterThan(1);
     expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain('deeper in the machine');
 
