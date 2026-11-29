@@ -23,8 +23,9 @@ export const MAX_PER_DOMAIN = 3;
 /**
  * WIP (2026-11-29, NOT LIVE): curation for a broader audience. Both flags are off, and while they are off
  * extendSchedule ignores themes and entry levels, so the generated schedule is exactly what it was.
- *  - themes: bank/themes.md pins categories onto dates (New Year: timekeeping bugs; Halloween: daemons), placed
- *    before the normal fill. Its `theme` key is meant for later day-specific effects (fireworks) too.
+ *  - themes: bank/themes.md pins categories onto days (New Year: timekeeping bugs; Ada Lovelace Day: women in
+ *    computing) before the normal fill, and observance months boost theirs (MONTH_BOOST times as often). Its
+ *    `theme` text is meant for later day-specific effects (fireworks) too.
  *  - opener: bank/entry.md rates each category's ENTRY 1-5 (can a computer-literate player name 3 in 30 s?). Each
  *    day then gets at least one prompt at entry <= OPENER_MAX and runs broad to deep, which also matches the
  *    descent down the stack. The ratings are a lenient Haiku first pass: the owner vets them before this goes on.
@@ -35,22 +36,72 @@ export const OPENER_MAX = 2;
 
 export type Themes = ReadonlyMap<string, { theme: string; ids: readonly string[] }>;
 
-/** WIP. bank/themes.md: `| date | theme | prompts |`, date `MM-DD` (every year) or `YYYY-MM-DD` (that day only);
- * prompts may be empty while a theme's categories are not built yet. */
+/** WIP: how many times more often a boosted (observance-month) category comes up. */
+export const MONTH_BOOST = 3;
+
+const WHEN_RULES = [
+  /^(\d{4}-)?\d{2}-\d{2}$/, // a date: every year, or that year only            (pins)
+  /^(1st|2nd|3rd|4th|last)-(mon|tue|wed|thu|fri|sat|sun)-\d{2}(\+\d+)?$/, // nth weekday of a month, + days  (pins)
+  /^day-\d{1,3}$/, // day of the year (Programmers' Day: day-256)           (pins)
+  /^\d{2}$/, // a whole month                                               (boosts)
+  /^\d{2}-\d{2}\.\.\d{2}-\d{2}$/, // a date range, may wrap the year      (boosts)
+];
+
+/** WIP. bank/themes.md: `| when | theme | prompts |`. `when` is one of WHEN_RULES; day rules pin their prompts onto
+ * the day, month and range rules boost them (MONTH_BOOST). Prompts may be `—` while a theme's categories are unbuilt. */
 export function parseThemes(text: string): Themes {
   const out = new Map<string, { theme: string; ids: string[] }>();
   for (const [n, line] of text.split('\n').entries()) {
-    if (!line.startsWith('| ') || line.startsWith('| date ') || line.startsWith('|---')) continue;
+    if (!line.startsWith('| ') || line.startsWith('| when ') || line.startsWith('|---')) continue;
     const cells = line.slice(2, -2).split(' | ').map((c) => c.trim());
-    enforce(cells.length === 3, `bank/themes.md:${n + 1}: expected 3 cells (date, theme, prompts), got ${cells.length}`);
-    const [date, theme, prompts] = cells as [string, string, string];
-    enforce(/^(\d{4}-)?\d{2}-\d{2}$/.test(date), `bank/themes.md:${n + 1}: date must be MM-DD or YYYY-MM-DD, got ${date}`);
-    enforce(!out.has(date), `bank/themes.md:${n + 1}: ${date} appears twice`);
+    enforce(cells.length === 3, `bank/themes.md:${n + 1}: expected 3 cells (when, theme, prompts), got ${cells.length}`);
+    const [when, theme, prompts] = cells as [string, string, string];
+    enforce(WHEN_RULES.some((r) => r.test(when)), `bank/themes.md:${n + 1}: unknown date rule ${when} (MM-DD, YYYY-MM-DD, 2nd-tue-10, 4th-thu-11+4, day-256, MM, MM-DD..MM-DD)`);
+    enforce(!out.has(when), `bank/themes.md:${n + 1}: ${when} appears twice`);
     const ids = prompts === '' || prompts === '—' ? [] : prompts.split(', ').map((s) => s.trim());
     enforce(ids.length <= PROMPTS_PER_DAY, `bank/themes.md:${n + 1}: more than ${PROMPTS_PER_DAY} prompts`);
-    out.set(date, { theme, ids });
+    out.set(when, { theme, ids });
   }
   return out;
+}
+
+const DOW = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
+const md = (d: Date) => `${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+/** Does a day rule (pin) fall on this local date? */
+function onDay(when: string, d: Date): boolean {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(when)) return `${d.getFullYear()}-${md(d)}` === when;
+  if (/^\d{2}-\d{2}$/.test(when)) return md(d) === when;
+  const doy = when.match(/^day-(\d+)$/);
+  if (doy) return Math.round((d.getTime() - new Date(d.getFullYear(), 0, 1).getTime()) / 86400000) + 1 === Number(doy[1]);
+  const m = when.match(/^(1st|2nd|3rd|4th|last)-(\w{3})-(\d{2})(?:\+(\d+))?$/);
+  if (!m) return false;
+  const [, nth, dow, mon, plus] = m as unknown as [string, string, string, string, string | undefined];
+  const back = new Date(d.getFullYear(), d.getMonth(), d.getDate() - Number(plus ?? 0)); // the anchor weekday
+  if (back.getMonth() + 1 !== Number(mon) || DOW[back.getDay()] !== dow) return false;
+  const week = Math.floor((back.getDate() - 1) / 7) + 1;
+  if (nth === 'last') return new Date(back.getFullYear(), back.getMonth(), back.getDate() + 7).getMonth() !== back.getMonth();
+  return week === Number(nth[0]);
+}
+
+/** Does a month or range rule (boost) cover this local date? */
+function inPeriod(when: string, d: Date): boolean {
+  if (/^\d{2}$/.test(when)) return d.getMonth() + 1 === Number(when);
+  const r = when.match(/^(\d{2}-\d{2})\.\.(\d{2}-\d{2})$/);
+  if (!r) return false;
+  const [from, to, x] = [r[1]!, r[2]!, md(d)];
+  return from <= to ? x >= from && x <= to : x >= from || x <= to;
+}
+
+/** WIP: the categories a date pins and boosts under bank/themes.md. */
+export function themesOn(themes: Themes, d: Date): { pins: string[]; boosts: string[] } {
+  const pins: string[] = [];
+  const boosts: string[] = [];
+  for (const [when, { ids }] of themes) {
+    if (inPeriod(when, d)) boosts.push(...ids);
+    else if (onDay(when, d)) pins.push(...ids.filter((id) => !pins.includes(id)));
+  }
+  return { pins: pins.slice(0, PROMPTS_PER_DAY), boosts };
 }
 
 /** WIP. bank/entry.md: `| id | entry |`, entry 1 (anyone) to 5 (deep internals only). */
@@ -69,8 +120,10 @@ export function parseEntry(text: string): ReadonlyMap<string, number> {
 
 /** WIP options for extendSchedule; ignored unless the matching SCHEDULE_WIP flag is on. */
 export interface CurationOptions {
-  /** Themed categories for a puzzle (from bank/themes.md and the puzzle's date). */
+  /** Themed categories for a puzzle (from bank/themes.md and the puzzle's date: themesOn). */
   pins?: (puzzle: number) => readonly string[];
+  /** Categories an observance month boosts on a puzzle (themesOn): they come up MONTH_BOOST times as often. */
+  boosts?: (puzzle: number) => readonly string[];
   /** Entry level per category id (bank/entry.md); a category without one counts as 3. */
   entry?: ReadonlyMap<string, number>;
   /** Override SCHEDULE_WIP (tests exercise the WIP paths with this; the live schedule never sets it). */
@@ -139,9 +192,12 @@ export function extendSchedule(
   const cooldown = Math.max(0, Math.floor(pool.length / PROMPTS_PER_DAY) - 1);
   for (let p = out.size + 1; p <= through; p++) {
     const r = rng(p * 7919 + 17);
+    // A boosted category looks older than it is and has a shorter cooldown, so it comes up MONTH_BOOST times as often.
+    const boosted = new Set(on.themes ? (curation.boosts?.(p) ?? []) : []);
+    const shift = (id: string) => (boosted.has(id) ? cooldown * (MONTH_BOOST - 1) / MONTH_BOOST : 0);
     // Oldest-asked first; never-asked first of all; ties broken by a seeded shuffle.
     const order = pool
-      .map((c) => ({ id: c.id, last: lastAsked.get(c.id) ?? -Infinity, tie: r() }))
+      .map((c) => ({ id: c.id, last: (lastAsked.get(c.id) ?? -Infinity) - shift(c.id), tie: r() }))
       .sort((a, b) => a.last - b.last || a.tie - b.tie);
     const day: string[] = [];
     const perDomain = new Map<string, number>();

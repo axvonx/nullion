@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { formatLocalDate, puzzleNumber, EPOCH } from '../core/day';
 import { parseIndex } from './bank-format';
 import {
-  MIN_DAYS_AHEAD, OPENER_MAX, SCHEDULE_DAYS_AHEAD, SCHEDULE_WIP, extendSchedule, formatSchedule, parseEntry, parseSchedule, parseThemes,
+  MIN_DAYS_AHEAD, OPENER_MAX, SCHEDULE_DAYS_AHEAD, SCHEDULE_WIP, extendSchedule, formatSchedule, parseEntry, parseSchedule, parseThemes, themesOn,
 } from './schedule';
 
 const indexPath = new URL('../../bank/index.md', import.meta.url);
@@ -93,8 +93,34 @@ describe('daily schedule', () => {
       expect(extendSchedule(new Map(), pool, 0, 20, { pins: () => ['c27'], entry })).toEqual(extendSchedule(new Map(), pool, 0, 20));
     });
 
+    it('resolves day rules to pins and month rules to boosts', () => {
+      const t = parseThemes(
+        ['| 2nd-tue-10 | Ada | a |', '| 4th-thu-11+4 | Cyber Monday | b |', '| day-256 | Programmers | c |',
+         '| last-fri-07 | Sysadmin | d |', '| 10 | October | e |', '| 12-20..01-05 | Holidays | f |', '| 2026-11-30 | once | g |'].join('\n'),
+      );
+      const on = (y: number, m: number, d: number) => themesOn(t, new Date(y, m - 1, d));
+      expect(on(2026, 10, 13).pins).toEqual(['a']); // Ada Lovelace Day 2026: 2nd Tuesday of October
+      expect(on(2026, 10, 6).pins).toEqual([]);
+      expect(on(2026, 10, 13).boosts).toEqual(['e']);
+      expect(on(2026, 11, 30).pins).toEqual(['b', 'g']); // Cyber Monday 2026: Monday after Thanksgiving (Nov 26)
+      expect(on(2027, 11, 29).pins).toEqual(['b']); // 2027: Thanksgiving Nov 25
+      expect(on(2026, 9, 13).pins).toEqual(['c']); // day 256 of a common year
+      expect(on(2028, 9, 12).pins).toEqual(['c']); // and of a leap year
+      expect(on(2026, 7, 31).pins).toEqual(['d']); // last Friday of July 2026
+      expect(on(2026, 7, 24).pins).toEqual([]);
+      expect(on(2027, 1, 2).boosts).toEqual(['f']); // a range wrapping the year
+    });
+
+    it('boosted categories come up noticeably more often', () => {
+      const pool = Array.from({ length: 70 }, (_, i) => ({ id: `c${i}`, domain: `d${i % 5}` }));
+      const count = (s: Map<number, readonly string[]>) => [...s.values()].filter((d) => d.includes('c0')).length;
+      const base = extendSchedule(new Map(), pool, 0, 60);
+      const boosted = extendSchedule(new Map(), pool, 0, 60, { boosts: () => ['c0'], enabled: { themes: true } });
+      expect(count(boosted)).toBeGreaterThanOrEqual(2 * count(base));
+    });
+
     it('rejects malformed theme and entry tables loudly', () => {
-      expect(() => parseThemes('| 1-1 | x | a |\n')).toThrow(/MM-DD/);
+      expect(() => parseThemes('| 1-1 | x | a |\n')).toThrow(/date rule/);
       expect(() => parseEntry('| a | 7 |\n')).toThrow(/1-5/);
     });
   });

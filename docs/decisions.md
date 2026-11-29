@@ -21,6 +21,6 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   `everyday-computing` (devices and ports, the web, everyday software, games, AI; empty yet), an entry level per
   category (`bank/entry.md`, a lenient Haiku first pass to vet), and two scheduler rules behind
   `SCHEDULE_WIP` in `src/data/schedule.ts` (off): every day gets an opener at entry <= 2 and runs broad to deep, and
-  `bank/themes.md` pins themed categories onto dates (New Year: timekeeping bugs). Endless should use the same entry
+  `bank/themes.md` pins themed categories onto days (fixed dates, nth weekdays like Ada Lovelace Day's `2nd-tue-10`, Cyber Monday's `4th-thu-11+4`, `day-256`) and boosts observance months (`MM` or `MM-DD..MM-DD`, MONTH_BOOST = 3; regional months like Black History Month Feb US / Oct UK are boosted in both, since one global schedule cannot follow a player's country). Endless should use the same entry
   levels, deeper as the player descends (ROADMAP's schedule item). Open: how many broad categories make chance alone
   balance well, and whether krillion-style qualifiers ("released before 2000") should mint extra prompts from one bank.
