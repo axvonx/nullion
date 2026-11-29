@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { formatLocalDate, puzzleNumber, EPOCH } from '../core/day';
 import { parseIndex } from './bank-format';
 import {
-  MIN_DAYS_AHEAD, OPENER_MAX, SCHEDULE_DAYS_AHEAD, SCHEDULE_WIP, extendSchedule, formatSchedule, parseEntry, parseSchedule, parseThemes, themesOn,
+  MIN_DAYS_AHEAD, OPENER_MAX, SCHEDULE_DAYS_AHEAD, SCHEDULE_WIP, extendSchedule, formatSchedule, parseEntry, parseSchedule, parseThemes, themesOn, eventsOn,
 } from './schedule';
 
 const indexPath = new URL('../../bank/index.md', import.meta.url);
@@ -95,8 +95,9 @@ describe('daily schedule', () => {
 
     it('resolves day rules to pins and month rules to boosts', () => {
       const t = parseThemes(
-        ['| 2nd-tue-10 | Ada | a |', '| 4th-thu-11+4 | Cyber Monday | b |', '| day-256 | Programmers | c |',
-         '| last-fri-07 | Sysadmin | d |', '| 10 | October | e |', '| 12-20..01-05 | Holidays | f |', '| 2026-11-30 | once | g |'].join('\n'),
+        ['| 2nd-tue-10 | ada | Ada | a |', '| 4th-thu-11+4 | cyber-monday | Cyber Monday | b |', '| day-256 | prog | Programmers | c |',
+         '| last-fri-07 | sysadmin | Sysadmin | d |', '| 10 | october | October | e |', '| 12-20..01-05 | holidays | Holidays | f |',
+         '| 2026-11-30 | once | once | g |'].join('\n'),
       );
       const on = (y: number, m: number, d: number) => themesOn(t, new Date(y, m - 1, d));
       expect(on(2026, 10, 13).pins).toEqual(['a']); // Ada Lovelace Day 2026: 2nd Tuesday of October
@@ -109,6 +110,7 @@ describe('daily schedule', () => {
       expect(on(2026, 7, 31).pins).toEqual(['d']); // last Friday of July 2026
       expect(on(2026, 7, 24).pins).toEqual([]);
       expect(on(2027, 1, 2).boosts).toEqual(['f']); // a range wrapping the year
+      expect(eventsOn(t, new Date(2026, 10, 30)).map((e) => e.event)).toEqual(['cyber-monday', 'once']);
     });
 
     it('boosted categories come up noticeably more often', () => {
@@ -120,7 +122,8 @@ describe('daily schedule', () => {
     });
 
     it('rejects malformed theme and entry tables loudly', () => {
-      expect(() => parseThemes('| 1-1 | x | a |\n')).toThrow(/date rule/);
+      expect(() => parseThemes('| 1-1 | x | x | a |\n')).toThrow(/date rule/);
+      expect(() => parseThemes('| 10-31 | Halloween! | x | a |\n')).toThrow(/kebab-case/);
       expect(() => parseEntry('| a | 7 |\n')).toThrow(/1-5/);
     });
   });

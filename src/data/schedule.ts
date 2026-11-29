@@ -34,7 +34,7 @@ export const SCHEDULE_WIP = { themes: false, opener: false } as const;
 /** WIP: the opener rule's "everyone can enter" bound. */
 export const OPENER_MAX = 2;
 
-export type Themes = ReadonlyMap<string, { theme: string; ids: readonly string[] }>;
+export type Themes = ReadonlyMap<string, { event: string; theme: string; ids: readonly string[] }>;
 
 /** WIP: how many times more often a boosted (observance-month) category comes up. */
 export const MONTH_BOOST = 3;
@@ -47,20 +47,22 @@ const WHEN_RULES = [
   /^\d{2}-\d{2}\.\.\d{2}-\d{2}$/, // a date range, may wrap the year      (boosts)
 ];
 
-/** WIP. bank/themes.md: `| when | theme | prompts |`. `when` is one of WHEN_RULES; day rules pin their prompts onto
- * the day, month and range rules boost them (MONTH_BOOST). Prompts may be `—` while a theme's categories are unbuilt. */
+/** WIP. bank/themes.md: `| when | event | theme | prompts |`. `when` is one of WHEN_RULES; day rules pin their prompts
+ * onto the day, month and range rules boost them (MONTH_BOOST). `event` is a stable kebab-case key for the visual side
+ * (sky banners, event entities, screen effects: eventsOn). Prompts may be `—` while a theme's categories are unbuilt. */
 export function parseThemes(text: string): Themes {
-  const out = new Map<string, { theme: string; ids: string[] }>();
+  const out = new Map<string, { event: string; theme: string; ids: string[] }>();
   for (const [n, line] of text.split('\n').entries()) {
     if (!line.startsWith('| ') || line.startsWith('| when ') || line.startsWith('|---')) continue;
     const cells = line.slice(2, -2).split(' | ').map((c) => c.trim());
-    enforce(cells.length === 3, `bank/themes.md:${n + 1}: expected 3 cells (when, theme, prompts), got ${cells.length}`);
-    const [when, theme, prompts] = cells as [string, string, string];
+    enforce(cells.length === 4, `bank/themes.md:${n + 1}: expected 4 cells (when, event, theme, prompts), got ${cells.length}`);
+    const [when, event, theme, prompts] = cells as [string, string, string, string];
+    enforce(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(event), `bank/themes.md:${n + 1}: event must be a kebab-case key, got ${event}`);
     enforce(WHEN_RULES.some((r) => r.test(when)), `bank/themes.md:${n + 1}: unknown date rule ${when} (MM-DD, YYYY-MM-DD, 2nd-tue-10, 4th-thu-11+4, day-256, MM, MM-DD..MM-DD)`);
     enforce(!out.has(when), `bank/themes.md:${n + 1}: ${when} appears twice`);
     const ids = prompts === '' || prompts === '—' ? [] : prompts.split(', ').map((s) => s.trim());
     enforce(ids.length <= PROMPTS_PER_DAY, `bank/themes.md:${n + 1}: more than ${PROMPTS_PER_DAY} prompts`);
-    out.set(when, { theme, ids });
+    out.set(when, { event, theme, ids });
   }
   return out;
 }
@@ -91,6 +93,18 @@ function inPeriod(when: string, d: Date): boolean {
   if (!r) return false;
   const [from, to, x] = [r[1]!, r[2]!, md(d)];
   return from <= to ? x >= from && x <= to : x >= from || x <= to;
+}
+
+/** The events on a local date (day observances and the months or ranges covering it), for the visual side: sky
+ * banners at Application, event entities further down, screen effects. Not behind SCHEDULE_WIP: showing an event
+ * changes no saved state, so the render layer may use it as soon as it has art. */
+export function eventsOn(themes: Themes, d: Date): { event: string; theme: string; kind: 'day' | 'period' }[] {
+  const out: { event: string; theme: string; kind: 'day' | 'period' }[] = [];
+  for (const [when, { event, theme }] of themes) {
+    if (inPeriod(when, d)) out.push({ event, theme, kind: 'period' });
+    else if (onDay(when, d)) out.push({ event, theme, kind: 'day' });
+  }
+  return out;
 }
 
 /** WIP: the categories a date pins and boosts under bank/themes.md. */

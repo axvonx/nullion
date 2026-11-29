@@ -40,6 +40,8 @@ Git sources are shallow clones (depth 1), kept up to date by `git pull` only whe
   awesome-di    the dependency-injection sections of awesome-java, -dotnet, -go and -php, and awesome-cpp lines
                 that mention it, as awesome-dependency-injection.txt: "<list>\t<project>" per line.  ~0.6 MB
   xunit-smells  xunitpatterns.com's Test Smells index (Meszaros, xUnit Test Patterns) + xunit-test-smells.txt.
+  postmortems   danluu/post-mortems README + postmortems.txt: one public incident write-up per line,
+                "<company> (<year from the link, or ?>): <what happened>".
   gh-topic-di   the 300 most-starred GitHub repos tagged dependency-injection (any language), via `gh api`, as
                 github-topic-dependency-injection.txt: "<owner/repo>\t<stars>\t<description>" per line.
   blender-noise Blender's rna_texture.cc + blender-noise.txt: the display names of its noise bases
@@ -256,6 +258,20 @@ def blender_noise() -> None:
     write_derived(REFS / "blender-noise.txt", "\n".join(names) + "\n", url, f"{len(names)} noise bases and Musgrave types")
 
 
+def postmortems() -> None:
+    url = "https://raw.githubusercontent.com/danluu/post-mortems/master/README.md"
+    src = REFS / "post-mortems-README.md"
+    fc.download(url, src)
+    rows = []
+    for m in re.finditer(r"^\[([^\]]+)\]\(([^)]+)\)\.?\s*(.*)$", src.read_text(errors="replace"), re.M):
+        who, link, what = m.group(1).strip(), m.group(2), m.group(3).strip()
+        year = re.search(r"(?<!\d)(19[89]\d|20[0-3]\d)(?!\d)", link.split("web.archive.org/web/")[-1])
+        rows.append(f"{who} ({year.group(1) if year else '?'}): {what[:200]}")
+    if len(rows) < 150:
+        raise RuntimeError(f"postmortems: only {len(rows)} entries parsed from {url} (layout changed?)")
+    write_derived(REFS / "postmortems.txt", "\n".join(rows) + "\n", url, f"{len(rows)} incident write-ups")
+
+
 def man_pages() -> None:
     git("man-pages", "https://git.kernel.org/pub/scm/docs/man-pages/man-pages.git")
     root = REFS / "git" / "man-pages"
@@ -399,6 +415,7 @@ SOURCES = {
     "fowler": fowler,
     "awesome-di": awesome_di,
     "xunit-smells": xunit_smells,
+    "postmortems": postmortems,
     "gh-topic-di": lambda: gh_topic("dependency-injection"),
     "blender-noise": blender_noise,
     "fastnoiselite": lambda: fc.download("https://raw.githubusercontent.com/Auburn/FastNoiseLite/master/C/FastNoiseLite.h",
