@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "name": "Voronoi crackle",
+  "a": {
+   "name": "Voronoi crackle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "refs/blender-noise.txt (registry lines): Voronoi Crackle",
+   "why": "named crackle pattern mode of Voronoi/cellular noise in Blender"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Blender Original",
+  "a": null,
+  "b": {
+   "name": "Blender Original",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "refs/blender-noise.txt: Blender Original",
+   "why": "Blender's own named noise basis"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Multifractal",
+  "a": null,
+  "b": {
+   "name": "Multifractal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "refs/blender-noise.txt: Multifractal",
+   "why": "generic multifractal basis in Blender"
+  },
+  "batch": "batch-00.txt"
+ }
+]

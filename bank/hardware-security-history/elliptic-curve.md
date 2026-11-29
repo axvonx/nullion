@@ -12,10 +12,10 @@ id: elliptic-curve · domain: hardware-security-history · status: draft
 - Stark curve
 
 ## Null pointer exception
-- secp256k1 (auto)
+- secp256k1 | K-256 (auto)
 - P-521 | secp521r1 | NIST P521 (auto)
-- P-192 (auto)
-- P-224 (auto)
+- P-192 | secp192r1 | prime192v1 (auto)
+- P-224 | secp224r1 (auto)
 - P-384 | secp384r1 | NIST P384 (auto)
 - Curve41417 (auto)
 
@@ -27,7 +27,7 @@ id: elliptic-curve · domain: hardware-security-history · status: draft
 - BLS24-317 (auto)
 - BW6-761 (auto)
 - FRP256v1 (auto)
-- SM2 (auto)
+- SM2 | sm2p256v1 (auto)
 - Ed448 (auto)
 - c2pnb163v1 (auto)
 - sect193r1 (auto)
@@ -51,7 +51,7 @@ id: elliptic-curve · domain: hardware-security-history · status: draft
 - Curve448 (auto)
 - brainpoolP256r1 (auto)
 - Jubjub (auto)
-- BN254 (auto)
+- BN254 | alt_bn128 | bn128 (auto)
 - BLS12-377 (auto)
 - sect163k1 (auto)
 - Curve1174 (auto)

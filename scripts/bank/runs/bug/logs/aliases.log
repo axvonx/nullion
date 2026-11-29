@@ -1,0 +1,3 @@
+--- haiku call, 35s, exit 0, prompt 7672 chars, stdout 461 chars
+{"aliases": {"segfault": ["SIGSEGV", "access violation"], "Y2K": ["Year 2000 problem", "Year 2000 bug"], "race condition": ["race hazard"], "buffer overflow": ["BOF"], "deadlock": ["deadly embrace"], "Divide by zero": ["DIV/0"], "Uncaught exception": ["unhandled exception"], "Out-of-bounds write": ["OOB write"], "Log forging": ["log injection"], "Deserialization of untrusted data": ["insecure deserialization"], "XXE": ["XML external entity"]}, "merges": []}
+stderr: usage: 4323 in, 8858 out

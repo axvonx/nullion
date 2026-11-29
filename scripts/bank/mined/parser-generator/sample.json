@@ -1,16 +1,16 @@
 [
  {
-  "name": "Waxeye",
+  "name": "Dypgen",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "SYNTAX",
+  "name": "Parse::Yapp",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "yecc",
+  "name": "FsYacc",
   "aliases": [],
   "tier": "Race condition"
  },
@@ -20,18 +20,22 @@
   "tier": "Memory leak"
  },
  {
-  "name": "Jay",
+  "name": "BNFC",
+  "aliases": [
+   "BNF Converter"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ayacc",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Eli",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "ocamlyacc",
-  "aliases": [],
+  "name": "CUP",
+  "aliases": [
+   "Java CUP"
+  ],
   "tier": "Race condition"
  },
  {
@@ -55,32 +59,7 @@
   "tier": "Race condition"
  },
  {
-  "name": "Rascal",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Spirit Parser Framework",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "PLY",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Grammar-Kit",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Pegen",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "pigeon",
+  "name": "JetPAG",
   "aliases": [],
   "tier": "Heisenbug"
  },
@@ -90,8 +69,32 @@
   "tier": "Race condition"
  },
  {
-  "name": "TWS",
+  "name": "PLY",
+  "aliases": [
+   "Python Lex-Yacc"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Jay",
   "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Rascal",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Jison",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "gocc",
+  "aliases": [
+   "Go Compiler Compiler"
+  ],
   "tier": "Heisenbug"
  },
  {
@@ -103,7 +106,12 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "Scannerless Boolean Parser",
+  "name": "Menhir",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LLgen",
   "aliases": [],
   "tier": "Heisenbug"
  }

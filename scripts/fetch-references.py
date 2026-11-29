@@ -42,9 +42,12 @@ Git sources are shallow clones (depth 1), kept up to date by `git pull` only whe
   xunit-smells  xunitpatterns.com's Test Smells index (Meszaros, xUnit Test Patterns) + xunit-test-smells.txt.
   gh-topic-di   the 300 most-starred GitHub repos tagged dependency-injection (any language), via `gh api`, as
                 github-topic-dependency-injection.txt: "<owner/repo>\t<stars>\t<description>" per line.
+  blender-noise Blender's rna_texture.cc + blender-noise.txt: the display names of its noise bases
+                (prop_noise_basis_items: Original Perlin, Voronoi F1, Cell Noise...) and Musgrave types (fBM,
+                Hybrid Multifractal, Hetero Terrain...).
   fastnoiselite Auburn/FastNoiseLite's C header (its noise, fractal and cellular enums name the functions).
   wikipedia-lists  MediaWiki action=parse (links + wikitext) for the List of / Comparison of pages in WP_LISTS,
-                saved as wikipedia-lists/<title>.json. Sequential, 1 req/s, maxlag=5.            ~15 MB
+                saved as wikipedia-lists/<title>.json (+ <title>.links.txt, one link per line). Sequential, 1 req/s, maxlag=5.            ~15 MB
 Wikidata classes live in fetch-corpora.py's `wikidata` source, not here.
 Not here: Linux kernel registries (syscalls, errno, capabilities, cpufeatures, Kconfig, nvme.h, ACPI tables) come
 from the kernel sparse clone in fetch-corpora.py. IEEE 802 and UEFI have no clean downloadable list.
@@ -238,6 +241,21 @@ def xunit_smells() -> None:
                   f"{len(names)} test smells")
 
 
+def blender_noise() -> None:
+    url = "https://raw.githubusercontent.com/blender/blender/main/source/blender/makesrna/intern/rna_texture.cc"
+    src = REFS / "blender-rna_texture.cc"
+    fc.download(url, src)
+    text, names = src.read_text(errors="replace"), []
+    for arr in ("prop_noise_basis_items", "prop_musgrave_type"):
+        m = re.search(arr + r"\[\] = \{(.*?)\n\s*\{0, nullptr", text, re.S)
+        if not m:
+            raise RuntimeError(f"blender-noise: no {arr} in {url} (layout changed?)")
+        names += re.findall(r'\{TEX_\w+,\s*"[^"]*",\s*\w+,\s*"([^"]+)"', m.group(1))
+    if len(names) < 12:
+        raise RuntimeError(f"blender-noise: only {len(names)} names parsed")
+    write_derived(REFS / "blender-noise.txt", "\n".join(names) + "\n", url, f"{len(names)} noise bases and Musgrave types")
+
+
 def man_pages() -> None:
     git("man-pages", "https://git.kernel.org/pub/scm/docs/man-pages/man-pages.git")
     root = REFS / "git" / "man-pages"
@@ -302,7 +320,7 @@ WP_LISTS = [
     "Lists of network protocols", "Comparison of free and open-source software licenses",
     "Comparison of instruction set architectures", "Comparison of data-serialization formats",
     "Transient execution CPU vulnerability", "TCP congestion control", "Timeline of cryptography", "Block cipher",
-    "Stream cipher", "Sorting algorithm", "Post-quantum cryptography", "RISC-V", "Lock (computer science)",
+    "Stream cipher", "Scheduling (computing)", "I/O scheduling", "Network scheduler", "Sorting algorithm", "Post-quantum cryptography", "RISC-V", "Lock (computer science)",
 ]
 
 
@@ -312,6 +330,7 @@ def wikipedia_lists() -> None:
         dest = REFS / "wikipedia-lists" / (title.replace(" ", "_").replace("/", "_") + ".json")
         if dest.exists():
             print(f"  have {dest.relative_to(fc.CORPORA)}")
+            write_links(dest)
             continue
         url = api + "?" + urllib.parse.urlencode({"action": "parse", "page": title, "prop": "links|wikitext", "redirects": 1,
                                                  "format": "json", "formatversion": 2, "maxlag": 5})
@@ -345,6 +364,14 @@ def wikipedia_lists() -> None:
             raise
         fc.stamp(dest, url, f"{len(out['links'])} article links")
         print(f"  got  {dest.relative_to(fc.CORPORA)} ({len(out['links'])} links)")
+        write_links(dest)
+
+
+def write_links(dest: pathlib.Path) -> None:
+    """<page>.links.txt: the page's article links, one per line, for a plan's `extract` (regex "^(.+)$")."""
+    links = dest.with_name(dest.name.removesuffix(".json") + ".links.txt")
+    if not links.exists():
+        links.write_text("\n".join(json.loads(dest.read_text())["links"]) + "\n")
 
 
 SOURCES = {
@@ -373,6 +400,7 @@ SOURCES = {
     "awesome-di": awesome_di,
     "xunit-smells": xunit_smells,
     "gh-topic-di": lambda: gh_topic("dependency-injection"),
+    "blender-noise": blender_noise,
     "fastnoiselite": lambda: fc.download("https://raw.githubusercontent.com/Auburn/FastNoiseLite/master/C/FastNoiseLite.h",
                                          REFS / "fastnoiselite.h"),
     "riscv-opcodes": lambda: git("riscv-opcodes", "https://github.com/riscv/riscv-opcodes"),

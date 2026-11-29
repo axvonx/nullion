@@ -1,0 +1,6 @@
+--- haiku call, 18s, exit 0, prompt 9022 chars, stdout 390 chars
+{"aliases": {"gc": ["garbage collection"], "rerere": ["reuse recorded resolution"], "reflog": ["reference log"]}, "merges": [{"keep": "add", "fold": ["stage"], "why": "git stage is a built-in alias of git add"}, {"keep": "fsck", "fold": ["fsck-objects"], "why": "fsck-objects is the former name of fsck"}, {"keep": "init", "fold": ["init-db"], "why": "init-db is the former name of init"}]}
+stderr: usage: 5309 in, 3456 out
+--- haiku call, 8s, exit 0, prompt 7413 chars, stdout 200 chars
+{"aliases": {}, "merges": [{"keep": "init", "fold": ["init-db"], "why": "deprecated former name of git init"}, {"keep": "fsck", "fold": ["fsck-objects"], "why": "deprecated former name of git fsck"}]}
+stderr: usage: 4520 in, 1601 out

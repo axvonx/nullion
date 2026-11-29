@@ -3,7 +3,7 @@ id: video-codec · domain: data-graphics-algorithms · status: draft
 > Any named video compression codec, standardized, open-source, proprietary or historical.
 
 ## Off-by-one
-- H.264 | AVC | MPEG-4 AVC | h264 | libx264 | x264 | libopenh264 (auto)
+- H.264 | AVC | MPEG-4 AVC | h264 | libx264 | x264 | libopenh264 | MPEG-4 Part 10 | ITU-T H.264 | OpenH264 (auto)
 
 ## Works on my machine
 - Cinepak | CVID
@@ -11,20 +11,20 @@ id: video-codec · domain: data-graphics-algorithms · status: draft
 - Dirac | Dirac Pro
 
 ## Null pointer exception
-- AV1 | AOMedia Video 1 | libaom | libdav1d | dav1d | librav1e | libsvtav1 | AV01 (auto)
-- Motion JPEG | MJPEG (auto)
-- MPEG-2 | H.262 | MPEG-2 Video (auto)
-- VP9 | VP09 (auto)
-- Xvid (auto)
+- AV1 | AOMedia Video 1 | libaom | libdav1d | dav1d | librav1e | libsvtav1 | AV01 | libaom-av1 | SVT-AV1 | rav1e (auto)
+- Motion JPEG | MJPEG | MJPG (auto)
+- MPEG-2 | H.262 | MPEG-2 Video | MPEG-2 Part 2 (auto)
+- VP9 | VP09 | libvpx-vp9 (auto)
+- Xvid | libxvid (auto)
 - DivX | DivX Video (auto)
-- MPEG-4 Part 2 | MPEG-4 Visual | MP4V (auto)
-- MPEG-1 | MPEG-1 Video (auto)
+- MPEG-4 Part 2 | MPEG-4 Visual | MP4V | ISO/IEC 14496-2 (auto)
+- MPEG-1 | MPEG-1 Video | MPEG-1 Part 2 (auto)
 - WMV | Windows Media Video (auto)
-- HEVC | H.265 | h265 | x265 | libx265 | libkvazaar (auto)
-- VP8 | VP08 (auto)
+- HEVC | H.265 | h265 | x265 | libx265 | libkvazaar | MPEG-H Part 2 | ITU-T H.265 | libde265 | Kvazaar (auto)
+- VP8 | VP08 | libvpx-vp8 (auto)
 
 ## Memory leak
-- VVC | H.266 | Versatile Video Coding | h266 | libvvenc (auto)
+- VVC | H.266 | Versatile Video Coding | h266 | libvvenc | MPEG-I Part 3 | ITU-T H.266 | vvdec | VVenC (auto)
 - DFA (auto)
 - AGM | AmuseGraphics Movie (auto)
 
@@ -33,8 +33,8 @@ id: video-codec · domain: data-graphics-algorithms · status: draft
 - Bink Video | Bink (auto)
 - ProRes | Apple ProRes (auto)
 - Fraps (auto)
-- AVS | Audio Video Standard | cavs | Chinese AVS (auto)
-- EVC | Essential Video Coding | MPEG-5 Part 1 | MPEG-5 EVC | MPEG-5 (auto)
+- AVS | Audio Video Standard | cavs | Chinese AVS | AVS1 (auto)
+- EVC | Essential Video Coding | MPEG-5 Part 1 | MPEG-5 EVC | MPEG-5 | ISO/IEC 23094-1 (auto)
 
 ## Heisenbug
 - 4X Movie | 4XM (auto)
@@ -58,7 +58,7 @@ id: video-codec · domain: data-graphics-algorithms · status: draft
 - FMVC | FM Screen Capture Codec (auto)
 - LOCO (auto)
 - IVI (auto)
-- HQA (auto)
+- HQA | Canopus HQA (auto)
 - Canopus HQ (auto)
 - ARBC (auto)
 - AVUI (auto)
@@ -80,7 +80,7 @@ id: video-codec · domain: data-graphics-algorithms · status: draft
 - LCL (auto)
 - LSCR (auto)
 - M101 (auto)
-- MDEC (auto)
+- MDEC | PlayStation Motion Decoder (auto)
 - MidiVid (auto)
 - EA MAD (auto)
 - EA TGV (auto)
@@ -92,10 +92,10 @@ id: video-codec · domain: data-graphics-algorithms · status: draft
 - Sorenson Video | Sorenson | SVQ1 (auto)
 - Ut Video (auto)
 - DNxHD | Avid DNxHD (auto)
-- FFV1 (auto)
-- H.263 | intelh263 | ituh263 (auto)
-- Huffyuv (auto)
-- Lagarith (auto)
+- FFV1 | FFmpeg Video 1 | FF Video 1 (auto)
+- H.263 | intelh263 | ituh263 | ITU-T H.263 (auto)
+- Huffyuv | HFYU (auto)
+- Lagarith | LAGS (auto)
 - CineForm | CineForm HD | CFHD (auto)
 - Daala (auto)
 - Apple Intermediate Codec | AIC (auto)
@@ -104,13 +104,13 @@ id: video-codec · domain: data-graphics-algorithms · status: draft
 - DXV | Resolume DXV (auto)
 - Flash Screen Video | FlashSV (auto)
 - FLIC | Autodesk FLIC | FLI | FLC (auto)
-- H.261 (auto)
-- Hap (auto)
+- H.261 | ITU-T H.261 (auto)
+- Hap | Hap Video (auto)
 - Indeo 2 (auto)
 - Indeo 3 (auto)
 - Indeo 4 (auto)
 - Indeo 5 (auto)
-- LCEVC | MPEG-5 Part 2 | MPEG-5 LCEVC (auto)
+- LCEVC | MPEG-5 Part 2 | MPEG-5 LCEVC | ISO/IEC 23094-2 (auto)
 - MagicYUV (auto)
 - APV | Advanced Professional Video (auto)
 - DNxUC | Avid DNxUncompressed (auto)

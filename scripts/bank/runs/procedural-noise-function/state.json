@@ -9,52 +9,52 @@
   },
   "harvest": {
    "status": "done",
-   "started": "2026-11-29T15:53:32+00:00",
+   "started": "2026-11-29T16:27:33+00:00",
    "seconds": 1,
-   "finished": "2026-11-29T15:53:33+00:00"
+   "finished": "2026-11-29T16:27:34+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-11-29T15:53:33+00:00",
-   "seconds": 17,
-   "finished": "2026-11-29T15:53:50+00:00"
+   "started": "2026-11-29T16:27:34+00:00",
+   "seconds": 41,
+   "finished": "2026-11-29T16:28:15+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-11-29T15:53:50+00:00",
+   "started": "2026-11-29T16:28:15+00:00",
    "seconds": 0,
-   "finished": "2026-11-29T15:53:50+00:00"
+   "finished": "2026-11-29T16:28:15+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-11-29T15:53:50+00:00",
-   "seconds": 0,
-   "finished": "2026-11-29T15:53:50+00:00"
+   "started": "2026-11-29T16:28:15+00:00",
+   "seconds": 10,
+   "finished": "2026-11-29T16:28:24+00:00"
   },
   "merge": {
    "status": "done",
-   "started": "2026-11-29T15:54:16+00:00",
+   "started": "2026-11-29T16:28:24+00:00",
    "seconds": 1,
-   "finished": "2026-11-29T15:54:16+00:00"
+   "finished": "2026-11-29T16:28:25+00:00"
   },
   "obvious": {
    "status": "done",
-   "started": "2026-11-29T15:54:16+00:00",
+   "started": "2026-11-29T16:28:25+00:00",
    "seconds": 0,
-   "finished": "2026-11-29T15:54:16+00:00"
+   "finished": "2026-11-29T16:28:25+00:00"
   },
   "recall": {
    "status": "failed",
-   "started": "2026-11-29T16:07:08+00:00",
-   "seconds": 5,
-   "error": "GATE FAILED: head recall: 17/42 real probe answers playable (40%); 25 Inbox-only, 0 added to the Inbox; misses: Domain warping, Gabor noise, Worley F1 noise, Worley F2 noise, Worley F2-F1 noise, Spot noise, Sparse convolution noise, Hybrid multifractal, Jenkins hash noise, PCG hash noise, Permutation-table hash noise, Curl noise ... (design/recall/procedural-noise-function-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+   "started": "2026-11-29T16:33:20+00:00",
+   "seconds": 0,
+   "error": "GATE FAILED: head recall: 17/23 real probe answers playable (74%); 6 Inbox-only, 0 added to the Inbox; misses: Domain warping, Spot noise, Sparse convolution noise, Curl noise, Flow noise, Heterogeneous multifractal (design/recall/procedural-noise-function-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
-   "level": "warn",
-   "detail": "pass A kept 0, pass B kept 0 of 79 harvested lines: nothing new beyond the 19 answers already in the bank"
+   "level": "pass",
+   "detail": "pass A kept 6, pass B kept 7 of 95 harvested lines"
   },
   "obvious coverage": {
    "stage": "obvious",
@@ -64,31 +64,27 @@
   "head recall": {
    "stage": "recall",
    "level": "fail",
-   "detail": "17/42 real probe answers playable (40%); 25 Inbox-only, 0 added to the Inbox; misses: Domain warping, Gabor noise, Worley F1 noise, Worley F2 noise, Worley F2-F1 noise, Spot noise, Sparse convolution noise, Hybrid multifractal, Jenkins hash noise, PCG hash noise, Permutation-table hash noise, Curl noise ... (design/recall/procedural-noise-function-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
+   "detail": "17/23 real probe answers playable (74%); 6 Inbox-only, 0 added to the Inbox; misses: Domain warping, Spot noise, Sparse convolution noise, Curl noise, Flow noise, Heterogeneous multifractal (design/recall/procedural-noise-function-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
   }
  },
  "warnings": [
   {
    "stage": "plan",
    "text": "scripts/bank/plans/procedural-noise-function.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
-  },
-  {
-   "stage": "merge",
-   "text": "no new candidates to merge: later stages check the answers already in the bank"
   }
  ],
  "plan_origin": "llm-drafted",
  "harvest": {
   "batches": 1,
-  "lines": 79,
-  "summary": "procedural-noise-function: 75 mined lines from 4 sources -> 1 batches in scripts/bank/mined/procedural-noise-function"
+  "lines": 95,
+  "summary": "procedural-noise-function: 90 mined lines from 5 sources -> 1 batches in scripts/bank/mined/procedural-noise-function"
  },
  "filter": [
-  "batch-00.a: 0 kept",
-  "batch-00.b: 0 kept"
+  "batch-00.a: 6 kept",
+  "batch-00.b: 7 kept"
  ],
- "compare": "procedural-noise-function: 0 agreed, 0 disputed (0%) across 1 batches",
- "escalate": "no disputes",
+ "compare": "procedural-noise-function: 5 agreed, 3 disputed (38%) across 1 batches",
+ "escalate": "3 disputes -> 2 kept (2 low-confidence -> Inbox), 1 dropped",
  "pins": {
   "bitflip": "psrdnoise",
   "womm": [
@@ -97,15 +93,15 @@
    "Value noise"
   ]
  },
- "merge": "19 tiered answers, 3 in the Inbox",
+ "merge": "19 tiered answers, 26 in the Inbox",
  "obvious_origin": "existing",
- "obvious": "procedural-noise-function: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "obvious": "procedural-noise-function: 0 aliases, 1 new answers, 1 promoted from the Inbox",
  "recall": {
   "playable": 17,
-  "real": 42,
-  "inbox_only": 25,
+  "real": 23,
+  "inbox_only": 6,
   "added": 0,
-  "not_members": 1,
+  "not_members": 0,
   "report": "design/recall/procedural-noise-function-probe.md"
  },
  "dupes": [
@@ -116,5 +112,8 @@
   "dropped as broken: {'wikipedia disambiguation': 1}",
   "4 links on other hosts left out → design/links/review.txt"
  ],
- "report": "bank/reports/procedural-noise-function.md"
+ "report": "bank/reports/procedural-noise-function.md",
+ "inbox_dropped": [
+  "Ashima simplex noise (suggested: race)"
+ ]
 }

@@ -1,0 +1,9 @@
+--- haiku call, 21s, exit 0, prompt 8439 chars, stdout 44 chars
+{"aliases": {"bpf": ["eBPF"]}, "merges": []}
+stderr: usage: 5481 in, 4909 out
+--- haiku call, 17s, exit 0, prompt 8785 chars, stdout 29 chars
+{"aliases": {}, "merges": []}
+stderr: usage: 5664 in, 3822 out
+--- haiku call, 17s, exit 0, prompt 8637 chars, stdout 250 chars
+{"aliases": {}, "merges": [{"keep": "lseek", "fold": ["_llseek"], "why": "_llseek is the 32-bit kernel-table name for lseek"}, {"keep": "select", "fold": ["_newselect"], "why": "_newselect is the kernel-table name for select on some architectures"}]}
+stderr: usage: 5578 in, 3395 out

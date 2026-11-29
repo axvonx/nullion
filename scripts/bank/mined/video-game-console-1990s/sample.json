@@ -1,17 +1,41 @@
 [
  {
-  "name": "Neo Geo AES",
+  "name": "Virtual Boy",
   "aliases": [
-   "Neo Geo Advanced Entertainment System"
+   "vboy",
+   "Nintendo Virtual Boy"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Game Boy Color",
+  "aliases": [
+   "GBC",
+   "Nintendo Game Boy Color"
   ],
   "tier": "Null pointer exception"
  },
  {
-  "name": "Game Gear",
+  "name": "PC-FX",
   "aliases": [
-   "Sega Game Gear"
+   "NEC PC-FX"
   ],
-  "tier": "Off-by-one"
+  "tier": "Race condition"
+ },
+ {
+  "name": "FM Towns Marty",
+  "aliases": [
+   "Marty",
+   "FM Towns"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pioneer LaserActive",
+  "aliases": [
+   "LaserActive"
+  ],
+  "tier": "Heisenbug"
  },
  {
   "name": "Tiger Game.com",
@@ -21,48 +45,22 @@
   "tier": "Race condition"
  },
  {
-  "name": "Neo Geo CD",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Neo Geo Pocket",
+  "name": "Super Nintendo Entertainment System",
   "aliases": [
-   "Neo Geo Pocket Color",
-   "NGPC"
+   "SNES",
+   "Super NES",
+   "Super Famicom",
+   "Super Nintendo",
+   "SFC"
   ],
-  "tier": "Race condition"
+  "tier": "Off-by-one"
  },
  {
   "name": "Sega Nomad",
   "aliases": [
    "Nomad"
   ],
-  "tier": "Memory leak"
- },
- {
-  "name": "Super Nintendo Entertainment System",
-  "aliases": [
-   "SNES",
-   "Super NES",
-   "Super Famicom",
-   "Super Nintendo"
-  ],
-  "tier": "Off-by-one"
- },
- {
-  "name": "Bandai Playdia",
-  "aliases": [
-   "Playdia"
-  ],
   "tier": "Heisenbug"
- },
- {
-  "name": "Dreamcast",
-  "aliases": [
-   "Sega Dreamcast"
-  ],
-  "tier": "Off-by-one"
  },
  {
   "name": "Sega Saturn",
@@ -72,33 +70,39 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "3DO",
+  "name": "Dreamcast",
   "aliases": [
-   "3DO Interactive Multiplayer",
-   "3DO Multiplayer",
-   "3DO Interactive"
+   "Sega Dreamcast"
   ],
   "tier": "Null pointer exception"
  },
  {
-  "name": "Sega Pico",
+  "name": "Casio Loopy",
   "aliases": [
-   "Pico"
+   "Loopy"
   ],
-  "tier": "Race condition"
+  "tier": "Null pointer exception"
  },
  {
-  "name": "Pioneer LaserActive",
+  "name": "Bandai Playdia",
   "aliases": [
-   "LaserActive"
+   "Playdia"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WonderSwan",
+  "aliases": [
+   "Bandai WonderSwan"
   ],
   "tier": "Memory leak"
  },
  {
-  "name": "FM Towns Marty",
+  "name": "Neo Geo Pocket",
   "aliases": [
-   "Marty",
-   "FM Towns"
+   "Neo Geo Pocket Color",
+   "NGPC",
+   "NGP"
   ],
   "tier": "Race condition"
  },
@@ -113,37 +117,38 @@
   "tier": "Off-by-one"
  },
  {
-  "name": "Amstrad GX4000",
+  "name": "3DO",
   "aliases": [
-   "GX4000"
+   "3DO Interactive Multiplayer",
+   "3DO Multiplayer",
+   "3DO Interactive"
   ],
-  "tier": "Race condition"
+  "tier": "Heisenbug"
  },
  {
-  "name": "Virtual Boy",
+  "name": "Game Gear",
   "aliases": [
-   "vboy",
-   "Nintendo Virtual Boy"
+   "Sega Game Gear"
   ],
   "tier": "Null pointer exception"
  },
  {
-  "name": "Super A'Can",
+  "name": "Amstrad GX4000",
+  "aliases": [
+   "GX4000"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Neo Geo CD",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "PC-FX",
+  "name": "Neo Geo AES",
   "aliases": [
-   "NEC PC-FX"
+   "Neo Geo Advanced Entertainment System"
   ],
   "tier": "Heisenbug"
- },
- {
-  "name": "WonderSwan",
-  "aliases": [
-   "Bandai WonderSwan"
-  ],
-  "tier": "Race condition"
  }
 ]

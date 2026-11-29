@@ -19,3 +19,12 @@ video-game-console-1990s: sampled 20 of 24 unconfirmed answers -> scripts/bank/m
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py video-game-console-1990s score  [0s, exit 0]
 video-game-console-1990s: precision 100% (20/20), tier ok 20/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py video-game-console-1990s sample  [0s, exit 0]
+video-game-console-1990s: sampled 20 of 24 unconfirmed answers -> scripts/bank/mined/video-game-console-1990s/sample.json
+
+--- haiku call, 14s, exit 0, prompt 11369 chars, stdout 4075 chars
+e."}, "Neo Geo Pocket": {"member": true, "tier_ok": true, "why": "1998 handheld with its own name; the Wikipedia article confirms it. The 'Neo Geo Pocket Color' alias is a revision name, so the entry stands. Race condition is plausible for specialists."}, "PlayStation": {"member": true, "tier_ok": true, "why": "1994 console; the Wikipedia article confirms it. The libretro lines cited name PlayStation 3 and Minis, not this console, so the article is the real evidence. Off-by-one matches the spec's example."}, "3DO": {"member": true, "tier_ok": false, "why": "1993 console under its maker's brand, named in scope; the Wikipedia article confirms it. The spec's example tier is null pointer exception, not heisenbug."}, "Game Gear": {"member": true, "tier_ok": false, "why": "1990 Sega handheld named in scope; the Wikipedia article confirms it. The spec's example tier is off-by-one, not null pointer exception."}, "Amstrad GX4000": {"member": true, "tier_ok": false, "why": "1990 console named in scope; the Wikipedia article confirms it. The spec's example tier is race condition, not heisenbug."}, "Neo Geo CD": {"member": true, "tier_ok": false, "why": "1994 home console named in scope; the Wikipedia article confirms it. The spec's example tier is leak, not heisenbug."}, "Neo Geo AES": {"member": true, "tier_ok": false, "why": "1990 home console named in scope; the Neo Geo article and the SNK file-name line confirm it. The spec's example tier is null pointer exception, not heisenbug."}}
+stderr: usage: 5631 in, 3343 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py video-game-console-1990s score  [0s, exit 0]
+video-game-console-1990s: precision 100% (20/20), tier ok 9/20
+

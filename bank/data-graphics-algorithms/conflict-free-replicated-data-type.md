@@ -31,15 +31,15 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - YATA | Yet Another Transformation Approach (auto)
 - Peritext (auto)
 - JSON CRDT (auto)
-- CmRDT | op-based CRDT (auto)
-- CvRDT | state-based CRDT (auto)
+- CmRDT | op-based CRDT | commutative replicated data type | operation-based CRDT (auto)
+- CvRDT | state-based CRDT | convergent replicated data type (auto)
 - ORSWOT (auto)
 - RW-Set (auto)
 - Fugue (auto)
 - PN-Set (auto)
 
 ## Heisenbug
-- Riak DT map (auto)
+- Riak DT map | Riak data type map (auto)
 - Bounded counter (auto)
 - Chronofold (auto)
 - Logoot-Undo (auto)

@@ -1,0 +1,3 @@
+--- haiku call, 28s, exit 0, prompt 6220 chars, stdout 538 chars
+{"aliases": {"Front coding": ["incremental encoding"], "Variable-byte encoding": ["VByte"], "RLE/bit-packing hybrid": ["RLE/BP"], "ALP": ["Adaptive Lossless floating-Point"], "Pco": ["pcodec"], "Rice coding": ["Golomb-Rice"], "SIMD-BP128": ["BP128"]}, "merges": [{"keep": "double delta encoding", "fold": ["Delta-of-delta encoding"], "why": "same second-order delta scheme under two names"}, {"keep": "Front coding", "fold": ["Delta byte array"], "why": "Parquet DELTA_BYTE_ARRAY is incremental prefix/suffix coding, i.e. front coding"}]}
+stderr: usage: 3803 in, 6322 out

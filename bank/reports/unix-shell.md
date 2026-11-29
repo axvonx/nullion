@@ -243,15 +243,50 @@ Bit Flip:
 | precision | failed | 17 |
 | report | pending |  |
 
+## unix-shell
+_Name a Unix shell_
+
+Works on my machine:
+- [ ] rc
+- [ ] es
+- [ ] elvish
+- [ ] xonsh
+- [ ] oksh
+- [ ] other: 
+
+Bit Flip:
+- [ ] v7sh
+- [ ] scsh
+- [ ] schemesh
+- [ ] Heirloom sh
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 681 |
+| harvest | done | 131 |
+| filter | done | 74 |
+| compare | done | 0 |
+| escalate | done | 28 |
+| merge | done | 13 |
+| obvious | done | 36 |
+| recall | done | 65 |
+| dupes | done | 0 |
+| links | done | 79 |
+| precision | failed | 18 |
+| report | pending |  |
+
 ## Precision sample
 
-17/20 sampled answers are members (85%); 15/20 also have an acceptable tier. Not members: pwsh (PowerShell is explicitly Out as a Windows command interpreter. Repology app-shells/pwsh and Wikipedia 'PowerShell' do not bring it in scope.), tcl (Tcl/tclsh is a language interpreter and REPL, which scope puts Out. No source line names it as a shell.), busybox ash (Scope says BusyBox's ash applet counts as ash, so this is a variant of the ash answer rather than a new entry. Tier npe matches ash.).
+20/20 sampled answers are members (100%); 15/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-11-29 15:36 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 75% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-shell` exited 1: unix-shell: below 90%; fix the source plan or the filter before approving**
+Generated 2026-11-29 16:34 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/unix-shell.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -267,8 +302,8 @@ Needs a human look:
 | head recall | PASS | 30/34 real probe answers playable (88%); 0 Inbox-only, 4 added to the Inbox; misses: ksh88, Thompson shell, Mashey shell, Hilbish (design/recall/unix-shell-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
 | link coverage | WARN | 22/46 answers have a verified link (48%); prompt link yes |
-| precision | FAIL | precision 75% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-shell` exited 1: unix-shell: below 90%; fix the source plan or the filter before approving |
-| answer count | PASS | 46 tiered answers (roadmap admission test: at least 40) |
+| precision | PASS | 20/20 sampled answers are members (100%), 15/20 with acceptable tier |
+| answer count | PASS | 41 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
 ### Tiers
@@ -277,13 +312,13 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 5 | 5 |
 | Works on my machine | 3 | 0 |
-| Null pointer exception | 11 | 11 |
+| Null pointer exception | 6 | 6 |
 | Memory leak | 3 | 3 |
 | Race condition | 7 | 7 |
 | Heisenbug | 16 | 16 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 7.
+Inbox (never accepted in play): 12.
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -324,5 +359,5 @@ Bit Flip:
 | recall | done | 65 |
 | dupes | done | 0 |
 | links | done | 79 |
-| precision | failed | 18 |
-| report | pending |  |
+| precision | done | 19 |
+| report | running |  |

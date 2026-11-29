@@ -21,11 +21,6 @@ id: unix-shell · domain: os-systems · status: draft
 - ksh | Korn shell | Korn (auto)
 - ysh | Oil shell YSH | Yorick shell (auto)
 - hush | BusyBox hush | hush shell (auto)
-- busybox ash | busybox sh (auto)
-- powershell | PowerShell on Linux (auto)
-- lksh | Legacy Korn shell | legacy ksh (auto)
-- pwsh | PowerShell Core (auto)
-- tcl | Tcl shell | tclsh (auto)
 
 ## Memory leak
 - elvish | elvish shell (auto)
@@ -38,7 +33,7 @@ id: unix-shell · domain: os-systems · status: draft
 - oksh | OpenBSD Korn shell | OpenBSD ksh (auto)
 - posh | Policy-compliant Ordinary SHell | Debian Policy shell (auto)
 - yash | yet another shell (auto)
-- Oils | osh | Oil shell | oil (auto)
+- Oils | osh | Oil shell | oil | Oils for Unix (auto)
 - loksh (auto)
 
 ## Heisenbug
@@ -48,10 +43,10 @@ id: unix-shell · domain: os-systems · status: draft
 - ion | Ion shell (auto)
 - murex (auto)
 - rush (auto)
-- hotwire (auto)
+- hotwire | Hotwire shell (auto)
 - brush (auto)
 - v7sh (auto)
-- nsh (auto)
+- nsh | NuttX shell (auto)
 - lshell (auto)
 - bosh (auto)
 - etsh (auto)
@@ -70,3 +65,8 @@ id: unix-shell · domain: os-systems · status: draft
 - Thompson shell (suggested: heisenbug)
 - Mashey shell (suggested: heisenbug)
 - Hilbish (suggested: heisenbug)
+- busybox ash | busybox sh (suggested: npe)
+- powershell | PowerShell on Linux (suggested: npe)
+- lksh | Legacy Korn shell | legacy ksh (suggested: npe)
+- pwsh | PowerShell Core (suggested: npe)
+- tcl | Tcl shell | tclsh (suggested: npe)

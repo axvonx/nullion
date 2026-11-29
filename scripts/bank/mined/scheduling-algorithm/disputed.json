@@ -1,232 +1,194 @@
 [
  {
-  "name": "Least laxity first",
+  "name": "Top-nodes algorithm",
   "a": {
-   "name": "Least laxity first",
+   "name": "Top-nodes algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Top-nodes algorithm (Wikipedia Category:Scheduling algorithms)",
+   "why": "DAG task-scheduling algorithm for multiprocessors"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rotating Staircase Deadline",
+  "a": {
+   "name": "Rotating Staircase Deadline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rotating Staircase Deadline (refs/wikipedia-lists/Scheduling_(computing).links.txt)",
+   "why": "Con Kolivas's Linux CPU scheduler, a named kernel implementation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LIFO",
+  "a": {
+   "name": "LIFO",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "LIFO (computing) (refs/wikipedia-lists/I_O_scheduling.links.txt)",
+   "why": "named last-in-first-out ordering used as an I/O scheduling policy"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WF2Q+",
+  "a": {
+   "name": "WF2Q+",
    "aliases": [
-    "Least slack time",
-    "LLF"
+    "bfq-wf2q"
    ],
    "judge": "heisenbug",
-   "evidence": "line 233: Least slack time scheduling (Wikipedia Category:Scheduling algorithms)",
-   "why": "real-time policy, the same algorithm as least slack time"
+   "evidence": "bfq-wf2q (torvalds/linux/block file names)",
+   "why": "worst-case fair weighted fair queueing, implemented inside BFQ"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Generalized foreground-background",
+  "name": "mqprio",
   "a": {
-   "name": "Generalized foreground-background",
+   "name": "mqprio",
+   "aliases": [
+    "sch_mqprio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sch_mqprio (torvalds/linux/net/sched file names)",
+   "why": "Linux multi-queue priority packet queueing discipline"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "multiq",
+  "a": {
+   "name": "multiq",
+   "aliases": [
+    "sch_multiq"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sch_multiq (torvalds/linux/net/sched file names)",
+   "why": "Linux multiqueue packet scheduler over hardware queues"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "skbprio",
+  "a": {
+   "name": "skbprio",
+   "aliases": [
+    "sch_skbprio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sch_skbprio (torvalds/linux/net/sched file names)",
+   "why": "Linux packet queueing discipline ordering by skb priority"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WF2Q",
+  "a": null,
+  "b": {
+   "name": "WF2Q",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "line 219: Generalized foreground-background (Wikipedia Category:Scheduling algorithms)",
-   "why": "distinct generalisation of foreground-background"
+   "evidence": "block/bfq-wf2q (file name)",
+   "why": "BFQ's internal fair-queueing core"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "mq-deadline",
-  "a": {
-   "name": "mq-deadline",
-   "aliases": [],
+  "name": "Max-min fairness",
+  "a": null,
+  "b": {
+   "name": "Max-min fairness",
+   "aliases": [
+    "Max-min fair"
+   ],
    "judge": "heisenbug",
-   "evidence": "line 144: mq-deadline (torvalds/linux/block file names)",
-   "why": "named blk-mq I/O scheduler"
+   "evidence": "Wikipedia Category:Scheduling algorithms: Max-min fairness",
+   "why": "fairness policy used in packet schedulers"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "SCHED_FIFO",
-  "a": {
-   "name": "SCHED_FIFO",
+  "name": "Leaky bucket",
+  "a": null,
+  "b": {
+   "name": "Leaky bucket",
    "aliases": [],
    "judge": "leak",
-   "evidence": "line 523: sched_fifo scheduling (kernel, 2 hits)",
-   "why": "documented Linux scheduling policy"
+   "evidence": "Wikipedia Category:Scheduling algorithms: Leaky bucket",
+   "why": "traffic shaping queue, sibling of token bucket"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "FIFO",
-  "a": {
-   "name": "FIFO",
+  "name": "Longest-processing-time-first scheduling",
+  "a": null,
+  "b": {
+   "name": "Longest-processing-time-first scheduling",
    "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "line 210: FIFO (computing and electronics) (Wikipedia Category:Scheduling algorithms)",
-   "why": "first-in first-out service order, the textbook FCFS"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Token bucket",
-  "a": {
-   "name": "Token bucket",
-   "aliases": [
-    "TBF"
-   ],
    "judge": "leak",
-   "evidence": "line 271: Token bucket (Wikipedia Category:Scheduling algorithms); line 82: sch_tbf",
-   "why": "rate-control queueing discipline"
+   "evidence": "Wikipedia Category:Scheduling algorithms: Longest-processing-time-first scheduling",
+   "why": "named multiprocessor scheduling heuristic"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Stochastic Fair Blue",
-  "a": {
-   "name": "Stochastic Fair Blue",
-   "aliases": [
-    "SFB"
-   ],
-   "judge": "heisenbug",
-   "evidence": "line 78: sch_sfb (torvalds/linux/net/sched file names)",
-   "why": "named Linux queueing discipline"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Heavy-Hitter Filter",
-  "a": {
-   "name": "Heavy-Hitter Filter",
-   "aliases": [
-    "HHF"
-   ],
-   "judge": "heisenbug",
-   "evidence": "line 65: sch_hhf (torvalds/linux/net/sched file names)",
-   "why": "named Linux queueing discipline"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Generalized RED",
-  "a": {
-   "name": "Generalized RED",
-   "aliases": [
-    "GRED"
-   ],
-   "judge": "heisenbug",
-   "evidence": "line 63: sch_gred (torvalds/linux/net/sched file names)",
-   "why": "named Linux queueing discipline"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "CHOKe",
-  "a": {
-   "name": "CHOKe",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "line 51: sch_choke (torvalds/linux/net/sched file names)",
-   "why": "named AQM queueing discipline"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "ALTQ",
-  "a": {
-   "name": "ALTQ",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "line 182: ALTQ (Wikipedia Category:Scheduling algorithms)",
-   "why": "named BSD packet-scheduling framework"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "MULTIFIT",
-  "a": {
-   "name": "MULTIFIT",
-   "aliases": [
-    "Multifit algorithm"
-   ],
-   "judge": "heisenbug",
-   "evidence": "line 241: Multifit algorithm (Wikipedia Category:Scheduling algorithms)",
-   "why": "multiprocessor makespan heuristic"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "scx_cpu0",
-  "a": {
-   "name": "scx_cpu0",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "line 154: scx_cpu0 (torvalds/linux/tools/sched_ext)",
-   "why": "sched_ext example scheduler in the kernel tree"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "scx_sdt",
-  "a": {
-   "name": "scx_sdt",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "line 162: scx_sdt (torvalds/linux/tools/sched_ext)",
-   "why": "sched_ext example scheduler in the kernel tree"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Least slack time scheduling",
+  "name": "SCHED_IDLE",
   "a": null,
   "b": {
-   "name": "Least slack time scheduling",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Wikipedia scheduling category: Least slack time scheduling",
-   "why": "real-time deadline policy"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Fair-share scheduling",
-  "a": null,
-  "b": {
-   "name": "Fair-share scheduling",
+   "name": "SCHED_IDLE",
    "aliases": [],
    "judge": "race",
-   "evidence": "Wikipedia scheduling category: Fair-share scheduling",
-   "why": "named fair-share policy"
+   "evidence": "kernel head noun: idle scheduling (SCHED_IDLE)",
+   "why": "documented Linux idle-priority policy"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Priority queueing",
+  "name": "Least connection scheduling",
   "a": null,
   "b": {
-   "name": "Priority queueing",
+   "name": "Least connection scheduling",
    "aliases": [
-    "sch_prio"
+    "Least-connection scheduling",
+    "least connection scheduler"
    ],
    "judge": "race",
-   "evidence": "net/sched: sch_prio",
-   "why": "named packet scheduler"
+   "evidence": "kernel head noun: least connection scheduling",
+   "why": "named IPVS load-balancing policy"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Core scheduling",
+  "name": "Expected delay scheduling",
   "a": null,
   "b": {
-   "name": "Core scheduling",
+   "name": "Expected delay scheduling",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "kernel: core scheduling",
-   "why": "named Linux SMT scheduling feature"
+   "evidence": "kernel head noun: expected delay scheduling",
+   "why": "named IPVS shortest-expected-delay policy"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DRM scheduler",
+  "a": null,
+  "b": {
+   "name": "DRM scheduler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel head noun: drm scheduler",
+   "why": "named kernel GPU job scheduler"
   },
   "batch": "batch-00.txt"
  }

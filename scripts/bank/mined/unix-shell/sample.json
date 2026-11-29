@@ -1,11 +1,13 @@
 [
  {
-  "name": "heirloom-sh",
-  "aliases": [],
+  "name": "hotwire",
+  "aliases": [
+   "Hotwire shell"
+  ],
   "tier": "Heisenbug"
  },
  {
-  "name": "v7sh",
+  "name": "mpibash",
   "aliases": [],
   "tier": "Heisenbug"
  },
@@ -18,11 +20,12 @@
   "tier": "Off-by-one"
  },
  {
-  "name": "pwsh",
+  "name": "mksh",
   "aliases": [
-   "PowerShell Core"
+   "MirBSD Korn shell",
+   "MirOS Korn shell"
   ],
-  "tier": "Null pointer exception"
+  "tier": "Race condition"
  },
  {
   "name": "hush",
@@ -33,16 +36,11 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "oksh",
+  "name": "ksh93",
   "aliases": [
-   "OpenBSD Korn shell",
-   "OpenBSD ksh"
+   "ast-ksh",
+   "Korn shell 93"
   ],
-  "tier": "Race condition"
- },
- {
-  "name": "nsh",
-  "aliases": [],
   "tier": "Heisenbug"
  },
  {
@@ -61,29 +59,39 @@
   "tier": "Memory leak"
  },
  {
-  "name": "mpibash",
+  "name": "brush",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "tcl",
+  "name": "ksh",
   "aliases": [
-   "Tcl shell",
-   "tclsh"
+   "Korn shell",
+   "Korn"
   ],
   "tier": "Null pointer exception"
  },
  {
-  "name": "fizsh",
-  "aliases": [],
-  "tier": "Heisenbug"
+  "name": "yash",
+  "aliases": [
+   "yet another shell"
+  ],
+  "tier": "Race condition"
  },
  {
-  "name": "scsh",
+  "name": "zsh",
   "aliases": [
-   "Scheme shell"
+   "Z shell"
   ],
-  "tier": "Memory leak"
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "ash",
+  "aliases": [
+   "Almquist shell",
+   "Almquist"
+  ],
+  "tier": "Null pointer exception"
  },
  {
   "name": "rush",
@@ -91,9 +99,20 @@
   "tier": "Heisenbug"
  },
  {
-  "name": "brush",
-  "aliases": [],
-  "tier": "Heisenbug"
+  "name": "pdksh",
+  "aliases": [
+   "Public domain Korn shell",
+   "public domain ksh"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "oksh",
+  "aliases": [
+   "OpenBSD Korn shell",
+   "OpenBSD ksh"
+  ],
+  "tier": "Race condition"
  },
  {
   "name": "bash",
@@ -104,33 +123,25 @@
   "tier": "Off-by-one"
  },
  {
-  "name": "mksh",
+  "name": "Oils",
   "aliases": [
-   "MirBSD Korn shell",
-   "MirOS Korn shell"
+   "osh",
+   "Oil shell",
+   "oil",
+   "Oils for Unix"
   ],
   "tier": "Race condition"
  },
  {
-  "name": "busybox ash",
-  "aliases": [
-   "busybox sh"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "lksh",
-  "aliases": [
-   "Legacy Korn shell",
-   "legacy ksh"
-  ],
-  "tier": "Null pointer exception"
- },
- {
-  "name": "sash",
-  "aliases": [
-   "Stand-alone shell"
-  ],
+  "name": "v7sh",
+  "aliases": [],
   "tier": "Heisenbug"
+ },
+ {
+  "name": "scsh",
+  "aliases": [
+   "Scheme shell"
+  ],
+  "tier": "Memory leak"
  }
 ]

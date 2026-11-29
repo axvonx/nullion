@@ -3,7 +3,7 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 > Any named protocol from the database or transaction literature for serializing concurrent transactions.
 
 ## Off-by-one
-- Basic timestamp ordering (auto)
+- Basic timestamp ordering | BTO (auto)
 
 ## Works on my machine
 - Thomas write rule
@@ -24,42 +24,42 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 ## Memory leak
 - predicate locking (auto)
 - Next-key locking (auto)
-- Lock coupling (auto)
-- TL2 (auto)
-- NOrec (auto)
+- Lock coupling | latch coupling (auto)
+- TL2 | Transactional Locking II (auto)
+- NOrec | No Ownership Records (auto)
 
 ## Race condition
 - multiple granularity locking (auto)
 - Rigorous two-phase locking (auto)
-- Conservative two-phase locking (auto)
-- Multiversion timestamp ordering (auto)
+- Conservative two-phase locking | C2PL (auto)
+- Multiversion timestamp ordering | MVTO (auto)
 - Hekaton (auto)
-- Multiversion two-phase locking (auto)
+- Multiversion two-phase locking | MV2PL (auto)
 - Lehman-Yao B-link protocol (auto)
 - TinySTM (auto)
 - SwissTM (auto)
-- generalized snapshot isolation (auto)
+- generalized snapshot isolation | GSI (auto)
 - conservative timestamp ordering (auto)
 - key-range locking (auto)
-- DSTM (auto)
+- DSTM | Dynamic Software Transactional Memory (auto)
 
 ## Heisenbug
 - TicToc (auto)
 - locks with ordered sharing (auto)
 - ERMIA (auto)
-- Strong strict two-phase locking (auto)
-- Mostly-optimistic concurrency control (auto)
+- Strong strict two-phase locking | SS2PL (auto)
+- Mostly-optimistic concurrency control | MOCC (auto)
 - Bayer-Schkolnick B-tree locking (auto)
-- Optimistic lock coupling (auto)
+- Optimistic lock coupling | OLC (auto)
 - Silberschatz-Kedem tree locking (auto)
-- Write snapshot isolation (auto)
-- Two-version two-phase locking (auto)
+- Write snapshot isolation | WSI (auto)
+- Two-version two-phase locking | 2V2PL (auto)
 - Cicada (auto)
 - BOHM (auto)
 - Aria (auto)
 - QueCC (auto)
 - Sundial (auto)
-- Serial Safety Net (auto)
+- Serial Safety Net | SSN (auto)
 - parallel snapshot isolation (auto)
 - strong snapshot isolation (auto)
 - strict timestamp ordering (auto)
@@ -69,9 +69,9 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - McRT-STM (auto)
 - Bartok-STM (auto)
 - TLRW (auto)
-- transactional mutex lock (auto)
+- transactional mutex lock | TML (auto)
 - Hybrid NOrec (auto)
-- TCC (auto)
+- TCC | Transactional Coherence and Consistency (auto)
 - LogTM (auto)
 
 ## Bit Flip

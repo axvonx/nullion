@@ -1,5 +1,5 @@
 # Name an interconnect topology
-id: interconnect-topology · domain: hardware-security-history · status: draft
+id: interconnect-topology · domain: hardware-security-history · status: retired
 > a named network topology used to connect processors, memory or switches.
 
 ## Off-by-one
@@ -13,27 +13,27 @@ id: interconnect-topology · domain: hardware-security-history · status: draft
 - token ring
 
 ## Null pointer exception
-- crossbar | CrossbarGarnet (auto)
+- crossbar | CrossbarGarnet | crossbar switch | xbar (auto)
 - butterfly | butterfly network (auto)
 - hypercube | hypercube internetwork topology | n-cube (auto)
-- point-to-point | Pt2Pt (auto)
+- point-to-point | Pt2Pt | p2p (auto)
 - mesh | mesh network | mesh networking | 2D mesh | mesh topology (auto)
 - grid | grid network (auto)
 - tree | tree network | tree topology (auto)
 - fat tree | fat tree topology (auto)
-- point-to-multipoint (auto)
+- point-to-multipoint | P2MP (auto)
 - switched fabric (auto)
 - Switched mesh (auto)
 
 ## Race condition
-- arbitrated loop (auto)
+- arbitrated loop | FC-AL | Fibre Channel Arbitrated Loop (auto)
 
 ## Heisenbug
 - Cambridge Ring (auto)
 - Dragonfly+ (auto)
 - qtree (auto)
-- flattened butterfly | flatfly | flatfly_onchip (auto)
-- cube-connected cycles (auto)
+- flattened butterfly | flatfly | flatfly_onchip | FBfly (auto)
+- cube-connected cycles | CCC (auto)
 - Fibonacci cube (auto)
 - concentrated mesh | cmesh (auto)
 - k-ary n-cube | kncube (auto)

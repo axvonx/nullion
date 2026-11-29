@@ -1,0 +1,3 @@
+--- haiku call, 14s, exit 0, prompt 3628 chars, stdout 408 chars
+{"aliases": {"quicksort": ["partition-exchange sort"], "bubble sort": ["sinking sort"], "tree sort": ["binary tree sort"], "Batcher odd–even mergesort": ["Batcher sort"]}, "merges": [{"keep": "selection sort", "fold": ["straight selection sort"], "why": "Same algorithm under a different name"}, {"keep": "bitonic sort", "fold": ["bitonic sorter"], "why": "Same bitonic network sort under different names"}]}
+stderr: usage: 2702 in, 3146 out

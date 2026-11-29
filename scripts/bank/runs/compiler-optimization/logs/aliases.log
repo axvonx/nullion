@@ -1,0 +1,3 @@
+--- haiku call, 29s, exit 0, prompt 7284 chars, stdout 498 chars
+{"aliases": {"loop-invariant code motion": ["loop hoisting"], "profile-guided optimization": ["feedback-directed optimization", "FDO"], "Loop tiling": ["cache blocking"], "Register allocation": ["regalloc"], "link-time optimization": ["LTCG", "link-time code generation"], "lazy code motion": ["LCM"], "loop rotation": ["LoopRotate"], "CFG flattening": ["control-flow flattening"], "instruction simplification": ["InstSimplify"], "library call simplification": ["LibCallSimplifier"]}, "merges": []}
+stderr: usage: 4000 in, 6972 out

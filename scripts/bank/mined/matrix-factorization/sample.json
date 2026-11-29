@@ -1,19 +1,14 @@
 [
  {
-  "name": "rank-revealing QR",
+  "name": "generalized singular value decomposition",
   "aliases": [
-   "RRQR",
-   "RRQR factorization",
-   "rank-revealing QR decomposition"
+   "GSVD"
   ],
   "tier": "Memory leak"
  },
  {
-  "name": "two-dimensional singular-value decomposition",
-  "aliases": [
-   "2DSVD",
-   "two-dimensional SVD"
-  ],
+  "name": "UTV decomposition",
+  "aliases": [],
   "tier": "Heisenbug"
  },
  {
@@ -24,26 +19,17 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "Weyr canonical form",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Sparse NMF",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
   "name": "Orthogonal NMF",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Incomplete LU factorization (ILU)",
+  "name": "two-dimensional singular-value decomposition",
   "aliases": [
-   "Incomplete LU factorization"
+   "2DSVD",
+   "two-dimensional SVD"
   ],
-  "tier": "Race condition"
+  "tier": "Heisenbug"
  },
  {
   "name": "Rank-revealing LU factorization",
@@ -51,31 +37,22 @@
   "tier": "Heisenbug"
  },
  {
-  "name": "Bunch–Parlett factorization",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Parlett–Reid factorization",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Hierarchical alternating least squares (HALS)",
+  "name": "Bayesian probabilistic matrix factorization",
   "aliases": [
-   "Hierarchical alternating least squares"
+   "BPMF"
   ],
   "tier": "Heisenbug"
  },
  {
-  "name": "polar decomposition",
+  "name": "Schur decomposition",
   "aliases": [
-   "polar factorization"
+   "Schur factorization",
+   "Schur form"
   ],
   "tier": "Memory leak"
  },
  {
-  "name": "interpolative decomposition",
+  "name": "rank factorization",
   "aliases": [],
   "tier": "Memory leak"
  },
@@ -92,28 +69,25 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "alternating least squares",
-  "aliases": [
-   "ALS"
-  ],
+  "name": "BiasSVD",
+  "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "rank factorization",
-  "aliases": [],
+  "name": "dynamic mode decomposition",
+  "aliases": [
+   "DMD"
+  ],
   "tier": "Memory leak"
  },
  {
-  "name": "Aasen factorization",
+  "name": "Weyr canonical form",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "CUR decomposition",
-  "aliases": [
-   "CUR matrix approximation",
-   "CUR factorization"
-  ],
+  "name": "interpolative decomposition",
+  "aliases": [],
   "tier": "Memory leak"
  },
  {
@@ -122,5 +96,36 @@
    "PMF"
   ],
   "tier": "Null pointer exception"
+ },
+ {
+  "name": "eigendecomposition",
+  "aliases": [
+   "Eigendecomposition of a matrix",
+   "eigenvalue decomposition",
+   "diagonalization",
+   "spectral decomposition"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "RQ decomposition",
+  "aliases": [
+   "RQ factorization"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "polar decomposition",
+  "aliases": [
+   "polar factorization"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "bidiagonal reduction",
+  "aliases": [
+   "bidiagonalization"
+  ],
+  "tier": "Race condition"
  }
 ]

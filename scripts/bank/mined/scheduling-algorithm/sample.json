@@ -1,0 +1,147 @@
+[
+ {
+  "name": "Highest response ratio next",
+  "aliases": [
+   "HRRN",
+   "highest response ratio"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "scx_cake",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Stack resource policy",
+  "aliases": [
+   "SRP"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "scx_cpu0",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FQ-CoDel",
+  "aliases": [
+   "sch_fq_codel"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "scx_p2dq",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Proportional share scheduling",
+  "aliases": [
+   "Fair-share scheduling",
+   "fair share"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "scx_cosmos",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Quick Fair Queueing",
+  "aliases": [
+   "QFQ",
+   "sch_qfq"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Multilevel feedback queue",
+  "aliases": [
+   "MLFQ"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "scx_layered",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Completely fair queueing",
+  "aliases": [
+   "CFQ",
+   "completely fair queuing"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Class-based queueing",
+  "aliases": [
+   "CBQ"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LOOK",
+  "aliases": [
+   "LOOK algorithm",
+   "LOOK scheduling"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Credit-based shaper",
+  "aliases": [
+   "CBS",
+   "sch_cbs"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Shortest remaining time first",
+  "aliases": [
+   "Shortest remaining time",
+   "SRTF",
+   "shortest remaining time next",
+   "preemptive SJF"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Completely Fair Scheduler",
+  "aliases": [
+   "CFS",
+   "cfs scheduler",
+   "Linux CFS"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Shortest job first",
+  "aliases": [
+   "Shortest job next",
+   "SJF",
+   "SJN"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Round robin",
+  "aliases": [
+   "Round-robin scheduling",
+   "RR scheduling",
+   "round-robin scheduler"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "FQ-PIE",
+  "aliases": [
+   "sch_fq_pie"
+  ],
+  "tier": "Heisenbug"
+ }
+]

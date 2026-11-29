@@ -15,7 +15,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: dra
 - Rabin-Karp | Rabin–Karp algorithm | Rabin-Karp algorithm | Karp-Rabin (auto)
 
 ## Memory leak
-- Quick Search (auto)
+- Quick Search | Sunday algorithm (auto)
 - Aho-Corasick | Aho–Corasick algorithm | Aho-Corasick algorithm (auto)
 
 ## Race condition
@@ -25,19 +25,19 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: dra
 - Apostolico-Giancarlo | Apostolico–Giancarlo algorithm | Apostolico-Giancarlo algorithm (auto)
 - FM-index (auto)
 - Ukkonen | Ukkonen's algorithm | Ukkonen algorithm (auto)
-- BNDM (auto)
+- BNDM | Backward Nondeterministic DAWG Matching (auto)
 - Galil-Seiferas algorithm (auto)
-- Backward DAWG Matching (auto)
+- Backward DAWG Matching | BDM (auto)
 - McCreight (auto)
-- Failure function (auto)
+- Failure function | prefix function (auto)
 - Turbo-BM (auto)
 - Multiple Shift-And (auto)
-- Franek-Jennings-Smyth (auto)
+- Franek-Jennings-Smyth | FJS (auto)
 - Backward Oracle Matching (auto)
 - Chang-Lawler (auto)
 - Berry-Ravindran (auto)
 - Set Horspool (auto)
-- Set Backward Oracle Matching (auto)
+- Set Backward Oracle Matching | SBOM (auto)
 - Forward DAWG Matching (auto)
 - SBNDM (auto)
 - BNDMq (auto)
@@ -52,7 +52,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: dra
 - Turbo Reverse Colussi (auto)
 - Hancart (auto)
 - Shift-And (auto)
-- Z-algorithm (auto)
+- Z-algorithm | Z-function (auto)
 - Wu-Manber (auto)
 - Galil-Seiferas (auto)
 - Commentz-Walter | Commentz-Walter algorithm (auto)
@@ -69,8 +69,8 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: dra
 - Alpha-skip search (auto)
 - Hash-q (auto)
 - Reverse Factor (auto)
-- DC3 (auto)
-- SA-IS (auto)
+- DC3 | skew algorithm (auto)
+- SA-IS | Nong-Zhang-Chan (auto)
 
 ## Bit Flip
 - Zhu-Takaoka | Zhu–Takaoka string matching algorithm | Zhu-Takaoka string matching algorithm

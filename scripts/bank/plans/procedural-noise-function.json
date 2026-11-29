@@ -16,6 +16,11 @@
    "tree": "refs",
    "file": "fastnoiselite.h",
    "regex": "^\\s+FNL_(?:NOISE|FRACTAL|CELLULAR_DISTANCE)_(\\w+),?$"
+  },
+  {
+   "tree": "refs",
+   "file": "blender-noise.txt",
+   "regex": "^(.+)$"
   }
  ],
  "wiki": [
@@ -26,55 +31,64 @@
    "Category:Noise (graphics)",
    "qknight/libnoise/src/noise/module",
    "refs/fastnoiselite.h",
-   "ashima/webgl-noise/src"
+   "ashima/webgl-noise/src",
+   "refs/blender-noise.txt"
   ],
   "value noise": [
    "Category:Noise (graphics)",
    "qknight/libnoise/src/noise/module",
    "refs/fastnoiselite.h",
-   "ashima/webgl-noise/src"
+   "ashima/webgl-noise/src",
+   "refs/blender-noise.txt"
   ],
   "cellular noise": [
    "Category:Noise (graphics)",
    "qknight/libnoise/src/noise/module",
    "refs/fastnoiselite.h",
-   "ashima/webgl-noise/src"
+   "ashima/webgl-noise/src",
+   "refs/blender-noise.txt"
   ],
   "wavelet and sparse-convolution noise": [
    "Category:Noise (graphics)",
    "qknight/libnoise/src/noise/module",
    "refs/fastnoiselite.h",
-   "ashima/webgl-noise/src"
+   "ashima/webgl-noise/src",
+   "refs/blender-noise.txt"
   ],
   "fractal and sum variants": [
    "Category:Noise (graphics)",
    "qknight/libnoise/src/noise/module",
    "refs/fastnoiselite.h",
-   "ashima/webgl-noise/src"
+   "ashima/webgl-noise/src",
+   "refs/blender-noise.txt"
   ],
   "hash and lattice primitives": [
    "Category:Noise (graphics)",
    "qknight/libnoise/src/noise/module",
    "refs/fastnoiselite.h",
-   "ashima/webgl-noise/src"
+   "ashima/webgl-noise/src",
+   "refs/blender-noise.txt"
   ],
   "gradient-based alternatives": [
    "Category:Noise (graphics)",
    "qknight/libnoise/src/noise/module",
    "refs/fastnoiselite.h",
-   "ashima/webgl-noise/src"
+   "ashima/webgl-noise/src",
+   "refs/blender-noise.txt"
   ],
   "procedural texture noise in shading": [
    "Category:Noise (graphics)",
    "qknight/libnoise/src/noise/module",
    "refs/fastnoiselite.h",
-   "ashima/webgl-noise/src"
+   "ashima/webgl-noise/src",
+   "refs/blender-noise.txt"
   ],
   "spectral and random-field noise": [
    "Category:Noise (graphics)",
    "qknight/libnoise/src/noise/module",
    "refs/fastnoiselite.h",
-   "ashima/webgl-noise/src"
+   "ashima/webgl-noise/src",
+   "refs/blender-noise.txt"
   ]
  }
 }

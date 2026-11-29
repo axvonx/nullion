@@ -27,7 +27,7 @@ id: linux-perf-event · domain: os-systems · status: draft
 - L1-dcache-loads (auto)
 - stalled-cycles-frontend | idle-cycles-frontend (auto)
 - sched:sched_wakeup | sched_wakeup (auto)
-- LLC-loads (auto)
+- LLC-loads | last level cache loads (auto)
 - IPC (auto)
 
 ## Memory leak
@@ -38,17 +38,17 @@ id: linux-perf-event · domain: os-systems · status: draft
 - syscalls:sys_enter_openat (auto)
 
 ## Race condition
-- dTLB-load-misses (auto)
-- LLC-load-misses (auto)
+- dTLB-load-misses | data TLB load misses (auto)
+- LLC-load-misses | last level cache load misses (auto)
 - node-store-misses (auto)
 - mem-loads (auto)
 - sched:sched_migrate_task (auto)
-- iTLB-load-misses (auto)
-- LLC-stores (auto)
+- iTLB-load-misses | instruction TLB load misses (auto)
+- LLC-stores | last level cache stores (auto)
 - node-loads (auto)
 - node-load-misses (auto)
-- LLC-store-misses (auto)
-- dTLB-store-misses (auto)
+- LLC-store-misses | last level cache store misses (auto)
+- dTLB-store-misses | data TLB store misses (auto)
 
 ## Heisenbug
 - sched:sched_waking | sched_waking (auto)
@@ -70,8 +70,8 @@ id: linux-perf-event · domain: os-systems · status: draft
 - MEM_INST_RETIRED.ALL_LOADS (auto)
 - ex_ret_instr (auto)
 - ex_ret_brn_misp (auto)
-- armv8_pmuv3/inst_retired/ (auto)
-- armv8_pmuv3/l1d_cache_refill/ (auto)
+- armv8_pmuv3/inst_retired/ | INST_RETIRED (auto)
+- armv8_pmuv3/l1d_cache_refill/ | L1D_CACHE_REFILL (auto)
 - LONGEST_LAT_CACHE.MISS (auto)
 - tlb:tlb_flush (auto)
 

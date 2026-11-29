@@ -1,0 +1,9 @@
+--- haiku call, 16s, exit 0, prompt 12510 chars, stdout 194 chars
+{"aliases": {"MemoryMax": ["MemoryLimit"], "CPUWeight": ["CPUShares"]}, "merges": [{"keep": "BindsTo", "fold": ["BindTo"], "why": "BindTo is not a systemd key; it is a misspelling of BindsTo"}]}
+stderr: usage: 7411 in, 3945 out
+--- haiku call, 20s, exit 0, prompt 13040 chars, stdout 29 chars
+{"aliases": {}, "merges": []}
+stderr: usage: 7687 in, 4631 out
+--- haiku call, 9s, exit 0, prompt 10343 chars, stdout 29 chars
+{"aliases": {}, "merges": []}
+stderr: usage: 6201 in, 1515 out

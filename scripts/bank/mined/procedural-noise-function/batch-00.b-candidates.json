@@ -1,3 +1,64 @@
 {
- "procedural-noise-function": []
+ "procedural-noise-function": [
+  {
+   "name": "Worley noise (F1)",
+   "aliases": [
+    "Worley F1 noise",
+    "Voronoi F1"
+   ],
+   "judge": "npe",
+   "evidence": "refs/blender-noise.txt: Voronoi F1",
+   "why": "Worley distance variant, named in Blender"
+  },
+  {
+   "name": "Worley noise (F2)",
+   "aliases": [
+    "Worley F2 noise",
+    "Voronoi F2"
+   ],
+   "judge": "race",
+   "evidence": "refs/blender-noise.txt: Voronoi F2",
+   "why": "Worley second-distance variant"
+  },
+  {
+   "name": "Worley noise (F2-F1)",
+   "aliases": [
+    "Worley F2-F1 noise",
+    "Voronoi F2-F1"
+   ],
+   "judge": "race",
+   "evidence": "refs/blender-noise.txt: Voronoi F2-F1",
+   "why": "Worley F2-F1 distance variant"
+  },
+  {
+   "name": "Hybrid multifractal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "refs/blender-noise.txt: Hybrid Multifractal",
+   "why": "Musgrave multifractal basis in Blender"
+  },
+  {
+   "name": "Heterogeneous multifractal",
+   "aliases": [
+    "Hetero Terrain"
+   ],
+   "judge": "heisenbug",
+   "evidence": "refs/blender-noise.txt: Hetero Terrain",
+   "why": "Musgrave terrain multifractal, Blender basis"
+  },
+  {
+   "name": "Blender Original",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "refs/blender-noise.txt: Blender Original",
+   "why": "Blender's own named noise basis"
+  },
+  {
+   "name": "Multifractal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "refs/blender-noise.txt: Multifractal",
+   "why": "generic multifractal basis in Blender"
+  }
+ ]
 }

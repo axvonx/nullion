@@ -1,0 +1,3 @@
+--- haiku call, 29s, exit 0, prompt 4156 chars, stdout 646 chars
+{"aliases": {"ROCK": ["Robust Clustering using links"], "density peaks clustering": ["DPC", "CFSFDP"], "PROCLUS": ["Projected Clustering"], "Leader algorithm": ["Leader clustering"], "UPGMA": ["Unweighted Pair Group Method with Arithmetic Mean"], "growing neural gas": ["GNG"], "fuzzy c-means": ["fuzzy k-means"]}, "merges": [{"keep": "single-linkage clustering", "fold": ["SLINK"], "why": "SLINK is the efficient algorithm for single-linkage clustering and gives the same result."}, {"keep": "complete-linkage clustering", "fold": ["CLINK"], "why": "CLINK is the efficient algorithm for complete-linkage clustering and gives the same result."}]}
+stderr: usage: 2963 in, 6587 out

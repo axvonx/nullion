@@ -4,7 +4,7 @@ id: web-framework · domain: languages-tools · status: draft
 
 ## Off-by-one
 - Django (auto)
-- React | react-redux | typescript-react (auto)
+- React | react-redux | typescript-react | ReactJS (auto)
 - Ruby on Rails | Rails | RoR | Ruby Rails (auto)
 - Laravel | Laravel PHP (auto)
 
@@ -48,7 +48,7 @@ id: web-framework · domain: languages-tools · status: draft
 - web2py (auto)
 - Helidon (auto)
 - Eclipse Vert.x | vertx | vertx-web | Vert.x (auto)
-- Dojo (auto)
+- Dojo | Dojo Toolkit (auto)
 - Google Web Toolkit | gwt (auto)
 - Knockout | knockoutjs | knockoutjs_require (auto)
 - Dropwizard (auto)
@@ -131,8 +131,8 @@ id: web-framework · domain: languages-tools · status: draft
 - Quart (auto)
 - Aurelia (auto)
 - Polymer (auto)
-- Jersey (auto)
-- Lit (auto)
+- Jersey | Eclipse Jersey (auto)
+- Lit | LitElement (auto)
 - Tornado (auto)
 - Eve (auto)
 - Blade (auto)

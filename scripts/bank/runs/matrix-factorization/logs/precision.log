@@ -9,3 +9,12 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 matrix-factorization: precision 75% (15/20), tier ok 12/20
 matrix-factorization: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py matrix-factorization sample  [0s, exit 0]
+matrix-factorization: sampled 20 of 50 unconfirmed answers -> scripts/bank/mined/matrix-factorization/sample.json
+
+--- haiku call, 25s, exit 0, prompt 12290 chars, stdout 4022 chars
+tion": {"member": true, "tier_ok": true, "why": "Wikipedia matrix-decomposition category line names it, and the Wikipedia article confirms it. Its users are dynamics and domain people, which fits leak."}, "Weyr canonical form": {"member": true, "tier_ok": true, "why": "Named canonical form in the Jordan family, with Wikipedia category lines. Heisenbug fits the depth of the form."}, "interpolative decomposition": {"member": true, "tier_ok": true, "why": "Named column/row-subset factorization with Wikipedia category lines. Leak fits its niche, similar to rank-revealing QR."}, "probabilistic matrix factorization": {"member": true, "tier_ok": false, "why": "Learned low-rank factorization in the scope spec. The spec's example places it at leak, not npe."}, "eigendecomposition": {"member": true, "tier_ok": false, "why": "Spectral decomposition in the scope spec with Wikipedia category lines. The spec's example places it at off-by-one, not npe."}, "RQ decomposition": {"member": true, "tier_ok": true, "why": "Orthogonal form in the scope spec. The spec's example places it at heisenbug, matching this tier."}, "polar decomposition": {"member": true, "tier_ok": false, "why": "Polar form in the scope spec with Wikipedia category lines. The spec's example places it at npe, not leak."}, "bidiagonal reduction": {"member": true, "tier_ok": true, "why": "Reduction form in the scope spec, with the Wikipedia Bidiagonalization article and category line. Race fits a specialist step of the SVD."}}
+stderr: usage: 5704 in, 5677 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py matrix-factorization score  [0s, exit 0]
+matrix-factorization: precision 90% (18/20), tier ok 12/20
+

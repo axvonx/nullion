@@ -1,0 +1,102 @@
+{
+ "Highest response ratio next": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named textbook CPU policy; Wikipedia Category:Scheduling algorithms lists it. Null pointer exception is a fair tier for a textbook algorithm."
+ },
+ "scx_cake": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named sched_ext scheduler; sched-ext/scx/scheds/rust directory name. Deep kernel-internals tier fits."
+ },
+ "Stack resource policy": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named real-time protocol in Wikipedia Category:Real-time computing. It is known to real-time specialists, which matches race condition more than heisenbug."
+ },
+ "scx_cpu0": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named sched_ext example scheduler; torvalds/linux/tools/sched_ext file name. Heisenbug fits."
+ },
+ "FQ-CoDel": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named packet scheduler; sch_fq_codel in net/sched and FQ-CoDel in Network_scheduler list. It is mainly networking-specialist knowledge, closer to race condition than heisenbug."
+ },
+ "scx_p2dq": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named sched_ext scheduler; sched-ext/scx/scheds/rust directory name. Heisenbug fits."
+ },
+ "Proportional share scheduling": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named fair-share policy family; Wikipedia Category:Scheduling algorithms lists it. It is a common OS term, far too easy for heisenbug."
+ },
+ "scx_cosmos": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named sched_ext scheduler; sched-ext/scx/scheds/rust directory name. Heisenbug fits."
+ },
+ "Quick Fair Queueing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named packet scheduler; sch_qfq in torvalds/linux/net/sched. Specialist depth fits heisenbug."
+ },
+ "Multilevel feedback queue": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named textbook CPU policy; Wikipedia category and Scheduling_(computing) list. Matches the npe example tier."
+ },
+ "scx_layered": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named sched_ext scheduler; sched-ext/scx/scheds/rust directory name. Race condition is acceptable for a specialist scheduler."
+ },
+ "Completely fair queueing": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named Linux disk I/O scheduler (CFQ); Wikipedia disk and general scheduling categories. The scope's examples place CFQ at leak, not heisenbug."
+ },
+ "Class-based queueing": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named network queueing discipline; Wikipedia category and Network_scheduler list. Known mainly to networking specialists, which points to race condition rather than heisenbug."
+ },
+ "LOOK": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named disk-arm scheduler; Wikipedia Category:Disk scheduling algorithms lists LOOK algorithm. It is taught alongside SCAN, which the scope places at leak, so leak fits better than npe."
+ },
+ "Credit-based shaper": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named network shaper/scheduler; sch_cbs in torvalds/linux/net/sched. Specialist (TSN) depth fits heisenbug."
+ },
+ "Shortest remaining time first": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named textbook CPU policy; Wikipedia category and Scheduling_(computing) list. Matches the npe example tier."
+ },
+ "Completely Fair Scheduler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Linux kernel CPU scheduler; Scheduling_(computing) list and Wikipedia article. Matches the npe example tier."
+ },
+ "Shortest job first": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named textbook CPU policy; Wikipedia category and Scheduling_(computing) list. The scope places SJF at off-by-one, so the npe tier is too deep."
+ },
+ "Round robin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named textbook CPU policy; Wikipedia Category:Scheduling algorithms lists Round-robin scheduling. Off-by-one matches the scope example."
+ },
+ "FQ-PIE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named packet queueing discipline; sch_fq_pie in torvalds/linux/net/sched. Heisenbug fits."
+ }
+}

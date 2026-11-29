@@ -24,7 +24,8 @@ Stages (see STAGES below for the code):
   escalate   disputes via escalate.md (Gemini); "confidence": "low" goes to the Inbox
   merge      merge-mined.py, score-candidates.py, npm run bank:index
   obvious    scripts/bank/obvious-draft/<id>.json (Haiku drafts it when missing; approval moves it to obvious/), apply-obvious.py; gate: all covered
-  recall     head-recall probe: Haiku lists answers players would type across the scope's sub-kinds (runs/<id>/probe.json);
+  recall     head-recall probe: Haiku lists answers players would type across the scope's sub-kinds (runs/<id>/probe.json;
+             an owner-curated scripts/bank/probes/<id>.json replaces it);
              the ones no tier accepts are judged (misses.triage, scope-aware), real ones go to the Inbox;
              gate: >= MIN_HEAD_RECALL of the real ones are playable (an Inbox-only answer is a miss)
   dupes      bank-dupes.py --include-draft (advisory)
@@ -725,6 +726,11 @@ def stage_merge(run: Run) -> None:
                                         f"fix the plan, then rerun with --from harvest")
                 choose_pins(run, data)
                 write_json(final, data)
+        if parse_bank(run.bank)["tiers"] and any(e.get("pin") for e in data.get(run.cid, [])):
+            # The bank file's picks win once it has tiers (the owner may have re-pinned by hand): drop stale pins.
+            for e in data[run.cid]:
+                e.pop("pin", None)
+            write_json(final, data)
         if data.get(run.cid):
             py(run, "merge", "score-candidates.py", str(final), str(CORPORA))
         else:  # a rerun that found nothing beyond what the bank holds (the filter-kept gate warned): nothing to score
@@ -816,7 +822,7 @@ Reply with ONLY the JSON list."""
         flips = [a for a in b["tiers"].get("Bit Flip", []) if any(wm.key(n) in obvious_keys for n in [a["name"], *a["aliases"]])]
     if flips:
         run.gate("obvious", "Bit Flip pin", "fail", f"the Bit Flip '{flips[0]['name']}' is an obvious answer: pick a deep cut "
-                 f"(edit the bank file's ## Bit Flip, then rerun with --from merge)")
+                 f"(edit the bank file's ## Bit Flip, then rerun with --from obvious)")
     run.gate("obvious", "obvious coverage", "pass", f"{len(groups) - len(missing)}/{len(groups)} obvious answers accepted"
              + (f"; {run.state['obvious'].split('; ', 1)[1]}" if "; skipped" in run.state["obvious"] else ""))
 
@@ -874,9 +880,9 @@ Reply with ONLY JSON: {{"pick": <its number>}}"""
 
 # ---------------------------------------------------------------- stage: recall (head-recall probe)
 
-def check_probe(d) -> list[dict]:
-    if not isinstance(d, list) or len(d) < PROBE_SIZE // 2:
-        raise ValueError(f"need a JSON list of about {PROBE_SIZE} objects")
+def check_probe(d, minimum: int = PROBE_SIZE // 2) -> list[dict]:
+    if not isinstance(d, list) or len(d) < minimum:
+        raise ValueError(f"need a JSON list of about {PROBE_SIZE} objects (at least {minimum})")
     seen = set()
     for x in d:
         if not (isinstance(x, dict) and isinstance(x.get("name"), str) and x["name"].strip() and "|" not in x["name"]):
@@ -914,7 +920,16 @@ def stage_recall(run: Run) -> None:
     misses = load_module("misses", HERE / "misses.py")
     b = parse_bank(run.bank)
     probe_path = run.dir / "probe.json"
-    if not valid_file(probe_path, check_probe):
+    owner_probe = HERE / "probes" / f"{run.cid}.json"
+    if owner_probe.exists():
+        # An owner-curated probe (the generated one overreached: procedural-noise-function's "PCG hash noise"): it wins,
+        # is never regenerated, and an invalid one is an error, not a silent redraft.
+        try:
+            check_probe(json.loads(owner_probe.read_text()), minimum=10)
+        except ValueError as e:
+            raise PipelineError(f"{owner_probe.relative_to(REPO)}: {e}") from e
+        probe_path = owner_probe
+    elif not valid_file(probe_path, check_probe):
         prompt = f"""For nullion, a computing-trivia game, list {PROBE_SIZE} answers that real players would type for the prompt
 "{b['prompt']}" (accepts: {b['accepts'] or 'any named kind of it'}).{scope_block(run.cid)}
 Spread them: about 15 "common" (nearly everyone types these first), 20 "mid" (people with some systems background),
@@ -1107,6 +1122,49 @@ def precision_evidence(run: Run, sample: list[dict]) -> dict[str, list[str]]:
     return out
 
 
+def review_answers(run: Run, sample: list[dict], log_name: str = "precision") -> dict[str, dict]:
+    """The evidence-aware precision reviewer over answers [{name, aliases, tier}]: {name: {member, tier_ok, why}}.
+    Used on the 20-answer sample (stage_precision) and on every (auto) line (precision-sweep.py)."""
+    names = [x["name"] for x in sample]
+
+    def check(d):
+        if not isinstance(d, dict):
+            raise ValueError("expected an object {answer: {member, tier_ok, why}}")
+        for n in names:
+            v = d.get(n)
+            if not (isinstance(v, dict) and isinstance(v.get("member"), bool) and isinstance(v.get("tier_ok"), bool)
+                    and isinstance(v.get("why"), str)):
+                raise ValueError(f"{n!r}: needs {{member: bool, tier_ok: bool, why: str}}")
+        return {n: d[n] for n in names}
+
+    b = parse_bank(run.bank)
+    rule = (PROMPTS / "filter.md").read_text()
+    rule = rule[rule.index("MEMBERSHIP RULE"):rule.index("Familiarity tier")]
+    ev = precision_evidence(run, sample)
+    listing = "\n".join(f"- {s['name']} (aliases: {', '.join(s['aliases']) or 'none'}) tier: {s['tier']}\n"
+                         + "".join(f"    evidence: {e}\n" for e in ev[s['name']]) for s in sample)
+    prompt = f"""You are the precision reviewer for nullion, a computing-trivia game. Category prompt: "{b['prompt']}"; accepts: {b['accepts'] or 'any named kind of it'}.
+Judge each answer. "member": is it a real, correct answer to the prompt under the rule below (true/false)? "tier_ok": is
+its tier plausible (off-by-one = nearly everyone names it first; npe = many know it; leak = systems/domain people;
+race = specialists; heisenbug = deep internals only)?
+
+Existence comes from the evidence under each answer, not from memory: a source line naming it in a source that lists
+this category, or a Wikipedia article about it, shows it exists, so never answer false only because you cannot recall it.
+Still say false when it is out of scope, an alias, version or spelling variant of another answer, a duplicate, not a
+kind of what the prompt asks for, a generic description rather than a name, or a prose fragment. The scope spec's
+examples are illustrations, not bank entries: an answer that is one of them (in any letter case) is a member, not a
+duplicate. An answer kept
+from memory with no article about it: judge from what you know, and say false when unsure it exists. Mention the
+evidence you relied on in "why".
+
+{rule}{scope_block(run.cid)}
+ANSWERS:
+{listing}
+
+Reply with ONLY a JSON object {{"<answer name exactly as listed>": {{"member": true|false, "tier_ok": true|false, "why": "short reason"}}, ...}} with one key per answer."""
+    return llm.call("haiku", prompt, check, log=run.log(log_name))
+
+
 def stage_precision(run: Run) -> None:
     report = REPO / "bank" / "reports" / f"{run.cid}.md"
     if report.exists():  # `score` appends a section on every run: drop a previous one first
@@ -1128,32 +1186,7 @@ def stage_precision(run: Run) -> None:
         return {n: d[n] for n in names}
 
     if not valid_file(verdict_path, check):
-        b = parse_bank(run.bank)
-        rule = (PROMPTS / "filter.md").read_text()
-        rule = rule[rule.index("MEMBERSHIP RULE"):rule.index("Familiarity tier")]
-        ev = precision_evidence(run, sample)
-        listing = "\n".join(f"- {s['name']} (aliases: {', '.join(s['aliases']) or 'none'}) tier: {s['tier']}\n"
-                             + "".join(f"    evidence: {e}\n" for e in ev[s['name']]) for s in sample)
-        prompt = f"""You are the precision reviewer for nullion, a computing-trivia game. Category prompt: "{b['prompt']}"; accepts: {b['accepts'] or 'any named kind of it'}.
-Judge each sampled answer. "member": is it a real, correct answer to the prompt under the rule below (true/false)? "tier_ok": is
-its tier plausible (off-by-one = nearly everyone names it first; npe = many know it; leak = systems/domain people;
-race = specialists; heisenbug = deep internals only)?
-
-Existence comes from the evidence under each answer, not from memory: a source line naming it in a source that lists
-this category, or a Wikipedia article about it, shows it exists, so never answer false only because you cannot recall it.
-Still say false when it is out of scope, an alias, version or spelling variant of another answer, a duplicate, not a
-kind of what the prompt asks for, a generic description rather than a name, or a prose fragment. The scope spec's
-examples are illustrations, not bank entries: an answer that is one of them (in any letter case) is a member, not a
-duplicate. An answer kept
-from memory with no article about it: judge from what you know, and say false when unsure it exists. Mention the
-evidence you relied on in "why".
-
-{rule}{scope_block(run.cid)}
-SAMPLE:
-{listing}
-
-Reply with ONLY a JSON object {{"<answer name exactly as listed>": {{"member": true|false, "tier_ok": true|false, "why": "short reason"}}, ...}} with one key per sampled answer."""
-        write_json(verdict_path, llm.call("haiku", prompt, check, log=run.log("precision")))
+        write_json(verdict_path, review_answers(run, sample))
     try:
         out = py(run, "precision", "sample-precision.py", run.cid, "score")
     except PipelineError as e:

@@ -28,3 +28,13 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 texture-compression-format: precision 65% (13/20), tier ok 12/20
 texture-compression-format: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py texture-compression-format sample  [0s, exit 0]
+texture-compression-format: sampled 20 of 33 unconfirmed answers -> scripts/bank/mined/texture-compression-format/sample.json
+
+--- haiku call, 35s, exit 0, prompt 10323 chars, stdout 3696 chars
+rs the DXTn variants."}, "ASTC": {"member": true, "tier_ok": true, "why": "Named in the scope spec's mobile sub-kind and as an off-by-one example. 'Adaptive scalable texture compression' is its expansion, so it is an alias of this entry."}, "S2TC": {"member": true, "tier_ok": true, "why": "Listed in the Wikipedia Category:Texture compression article titles. It is an S3TC-variant name in the scope's research sub-kind, so heisenbug fits."}, "RGTC": {"member": false, "tier_ok": true, "why": "The OpenGL extension name for the BC4/BC5 pair. It is a different name for formats already in the bank, so it counts as a duplicate alias."}, "ATC": {"member": true, "tier_ok": true, "why": "Named in the scope spec's PowerVR/Adreno legacy sub-kind and as an npe example. Its listed aliases are bindings of the same format."}, "RGBM": {"member": true, "tier_ok": true, "why": "An HDR texture encoding used by engines (lightmaps) and parallel to RGBE, which the scope covers under Lossless and HDR texture formats. Evidence is memory only."}, "RGBE": {"member": true, "tier_ok": true, "why": "Named in the scope spec's HDR sub-kind and as a race example."}, "GNF": {"member": true, "tier_ok": true, "why": "PS4 console texture format, named in the scope spec's console sub-kind and as a race example."}, "DXN": {"member": false, "tier_ok": true, "why": "An older NVIDIA/id Tech name for the two-channel BC5 format. It names the same format as BC5, which is already in the bank, so it is a duplicate alias."}}
+stderr: usage: 5112 in, 7897 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py texture-compression-format score  [0s, exit 1]
+texture-compression-format: precision 85% (17/20), tier ok 17/20
+texture-compression-format: below 90%; fix the source plan or the filter before approving
+

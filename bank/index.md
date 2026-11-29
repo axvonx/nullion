@@ -2,7 +2,7 @@
 
 <!-- Generated from the category files by `npm run bank:index`; CI fails if it is stale. Edit the category files, not this. -->
 
-194 categories: 148 draft, 45 approved, 1 retired.
+194 categories: 147 draft, 45 approved, 2 retired.
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
@@ -34,7 +34,7 @@
 | join-algorithm | Name a join algorithm | data-graphics-algorithms | draft | 53 | 50 | 3 |
 | lossless-compression-algorithm | Name a lossless compression algorithm | data-graphics-algorithms | approved | 49 | 47 | 0 |
 | map-projection | Name a map projection | data-graphics-algorithms | approved | 126 | 124 | 0 |
-| matrix-factorization | Name a matrix factorization | data-graphics-algorithms | draft | 61 | 57 | 3 |
+| matrix-factorization | Name a matrix factorization | data-graphics-algorithms | draft | 54 | 50 | 10 |
 | mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | draft | 66 | 62 | 0 |
 | mesh-simplification-algorithm | Name a mesh simplification algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | multiplication-algorithm | Name a multiplication algorithm | data-graphics-algorithms | draft | 61 | 57 | 1 |
@@ -44,7 +44,7 @@
 | ode-solver | Name an ODE solver | data-graphics-algorithms | draft | 73 | 69 | 0 |
 | parsing-algorithm | Name a parsing algorithm | data-graphics-algorithms | draft | 39 | 35 | 0 |
 | physics-engine | Name a physics engine | data-graphics-algorithms | draft | 62 | 58 | 3 |
-| procedural-noise-function | Name a procedural noise function | data-graphics-algorithms | draft | 19 | 15 | 25 |
+| procedural-noise-function | Name a procedural noise function | data-graphics-algorithms | draft | 23 | 19 | 31 |
 | proof-system | Name a proof system | data-graphics-algorithms | draft | 83 | 80 | 0 |
 | pseudorandom-number-generator | Name a pseudorandom number generator | data-graphics-algorithms | draft | 76 | 73 | 0 |
 | quantum-algorithm | Name a quantum algorithm | data-graphics-algorithms | draft | 60 | 56 | 1 |
@@ -56,7 +56,7 @@
 | stream-processing-system | Name a stream processing system | data-graphics-algorithms | draft | 63 | 59 | 0 |
 | string-matching-algorithm | Name a string matching algorithm | data-graphics-algorithms | draft | 59 | 55 | 1 |
 | string-similarity-measure | Name a string similarity measure | data-graphics-algorithms | draft | 59 | 55 | 2 |
-| texture-compression-format | Name a texture compression format | data-graphics-algorithms | draft | 40 | 36 | 6 |
+| texture-compression-format | Name a texture compression format | data-graphics-algorithms | draft | 37 | 33 | 9 |
 | time-series-database | Name a time-series database | data-graphics-algorithms | draft | 58 | 54 | 1 |
 | video-codec | Name a video codec | data-graphics-algorithms | draft | 110 | 106 | 0 |
 | acpi-table | Name an ACPI table | hardware-security-history | draft | 61 | 57 | 1 |
@@ -86,7 +86,7 @@
 | hypervisor | Name a hypervisor | hardware-security-history | draft | 61 | 58 | 0 |
 | instruction-set-architecture | Name an instruction set architecture | hardware-security-history | approved | 61 | 59 | 0 |
 | intel-microarchitecture | Name an Intel microarchitecture | hardware-security-history | draft | 65 | 61 | 0 |
-| interconnect-topology | Name an interconnect topology | hardware-security-history | draft | 28 | 24 | 42 |
+| interconnect-topology | Name an interconnect topology | hardware-security-history | retired | 28 | 24 | 42 |
 | key-derivation-function | Name a key derivation function | hardware-security-history | draft | 0 | 0 | 7 |
 | logic-gate | Name a logic gate | hardware-security-history | draft | 0 | 0 | 7 |
 | malware-family | Name a malware family | hardware-security-history | draft | 710 | 706 | 28 |
@@ -132,10 +132,10 @@
 | javascript-engine | Name a JavaScript engine | languages-tools | draft | 44 | 41 | 0 |
 | language-feature | Name a programming language feature | languages-tools | draft | 54 | 51 | 4 |
 | logging-library | Name a logging library | languages-tools | draft | 72 | 68 | 1 |
-| markup-language | Name a markup language | languages-tools | draft | 192 | 189 | 0 |
+| markup-language | Name a markup language | languages-tools | draft | 191 | 188 | 1 |
 | orm | Name an ORM | languages-tools | draft | 63 | 59 | 1 |
 | package-manager | Name a package manager | languages-tools | draft | 68 | 64 | 1 |
-| parser-generator | Name a parser generator | languages-tools | draft | 66 | 62 | 1 |
+| parser-generator | Name a parser generator | languages-tools | draft | 62 | 58 | 5 |
 | profiler | Name a profiler | languages-tools | draft | 78 | 74 | 0 |
 | programming-language | Name a programming language | languages-tools | approved | 1875 | 1854 | 0 |
 | programming-paradigm | Name a programming paradigm | languages-tools | draft | 83 | 79 | 0 |
@@ -189,14 +189,14 @@
 | nvme-command | Name an NVMe command | os-systems | draft | 0 | 0 | 7 |
 | operating-system | Name an operating system | os-systems | approved | 2260 | 2239 | 0 |
 | routing-protocol | Name a routing protocol | os-systems | draft | 76 | 72 | 1 |
-| scheduling-algorithm | Name a scheduling algorithm | os-systems | draft | 113 | 109 | 0 |
+| scheduling-algorithm | Name a scheduling algorithm | os-systems | draft | 100 | 96 | 33 |
 | socket-address-family | Name a socket address family | os-systems | draft | 61 | 57 | 0 |
 | systemd-directive | Name a systemd unit directive | os-systems | draft | 312 | 308 | 0 |
 | tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 31 | 29 | 0 |
 | tls-extension | Name a TLS extension | os-systems | draft | 0 | 0 | 7 |
 | unix-command | Name a Unix command | os-systems | approved | 419 | 417 | 0 |
 | unix-daemon | Name a Unix daemon | os-systems | approved | 1208 | 1204 | 0 |
-| unix-shell | Name a Unix shell | os-systems | draft | 46 | 42 | 7 |
+| unix-shell | Name a Unix shell | os-systems | draft | 41 | 37 | 12 |
 | unix-signal | Name a Unix signal | os-systems | draft | 56 | 52 | 2 |
 | window-manager | Name a window manager | os-systems | draft | 80 | 76 | 1 |
 | windows-kernel-object-type | Name a Windows kernel object type | os-systems | draft | 0 | 0 | 7 |

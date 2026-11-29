@@ -1,0 +1,6 @@
+--- haiku call, 31s, exit 0, prompt 5986 chars, stdout 452 chars
+{"aliases": {"json": ["JavaScript Object Notation"], "bz2": ["bzip2"], "hmac": ["Hash-based Message Authentication Code"], "ssl": ["Secure Sockets Layer"], "csv": ["Comma-Separated Values"], "ast": ["Abstract Syntax Tree"], "sqlite3": ["SQLite"], "unittest": ["PyUnit"], "unittest.mock": ["mock"], "xml.etree.ElementTree": ["ElementTree", "etree"], "http.client": ["httplib"], "urllib.request": ["urllib2"], "urllib.parse": ["urlparse"]}, "merges": []}
+stderr: usage: 3989 in, 7447 out
+--- haiku call, 15s, exit 0, prompt 5971 chars, stdout 277 chars
+{"aliases": {"tkinter.ttk": ["ttk"], "urllib.robotparser": ["robotparser"], "xml.dom.minidom": ["minidom"], "xml.sax": ["SAX", "Simple API for XML"], "abc": ["ABC", "Abstract Base Classes"], "gc": ["garbage collector"], "compression.zstd": ["zstd", "zstandard"]}, "merges": []}
+stderr: usage: 3983 in, 3699 out

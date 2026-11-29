@@ -1,0 +1,198 @@
+# Precision sweep: markup-language
+
+189 unconfirmed answers judged; 1 moved to the Inbox. Put one back by moving its line to its tier and dropping `(suggested: ...)` (or run promote-inbox.py --any-source).
+
+## Moved to the Inbox
+
+- SCRIPT (Memory leak): The cited lines name ECMAScript for XML and Encapsulated PostScript, not SCRIPT. The 'Script' disambiguation page is a namesake and a generic word. Nothing in the evidence names SCRIPT as a markup language, and the tier is too deep for a name with no cited support.
+
+## Kept
+
+- HTML
+- XML
+- SVG
+- Markdown
+- LaTeX (tier doubted: Typesetting language named in scope; the scope's own example puts LaTeX at Off-by-one, not Null pointer exception.)
+- SGML (tier doubted: Document standard named in scope; the scope's example puts SGML at Memory leak tier, not Null pointer exception.)
+- TeX
+- BBCode
+- reStructuredText
+- AsciiDoc
+- Textile
+- Typst
+- Atom
+- RTF
+- RSS
+- wikitext (tier doubted: MediaWiki wikitext is wiki markup named in scope, and its alias 'MediaWiki markup' is the scope's Memory leak example. The entry is kept from memory with no source line, but the kind is real. Tier should be Memory leak, not Null pointer exception.)
+- Gemtext (tier doubted: Gemtext is the lightweight markup of the Gemini protocol, a real named kind; it appears in no source line, so evidence is memory (no source) with only a related Wikipedia protocol article. Niche enough that race fits better than Null pointer exception.)
+- DocBook
+- Creole
+- Org-mode
+- MediaWiki
+- DokuWiki
+- Geography Markup Language
+- KML
+- Roff
+- Confluence wiki markup
+- POD
+- Texinfo
+- ConTeXt
+- nroff (tier doubted: Named separately in the in-scope roff family (troff, nroff). Wikipedia category and article list it. Unix users who read man pages know nroff, so race is too deep.)
+- MathML
+- MusicXML
+- Djot
+- Txt2tags
+- OpenMath
+- AsciiMath
+- X3D
+- XForms
+- XUL
+- VRML
+- SSML
+- VoiceXML
+- DITA
+- TWiki
+- TikiWiki
+- Fountain
+- JATS
+- HyTime
+- IBM Generalized Markup Language
+- AIML
+- WML
+- OPML
+- Haddock
+- GraphML
+- OOXML
+- OpenDocument
+- Akoma Ntoso
+- XAML
+- News Industry Text Format
+- Doxygen markup
+- RDoc markup
+- GML
+- JSPWiki markup
+- PukiWiki markup
+- UBBCode
+- Vimwiki
+- XWiki
+- ZimWiki
+- Muse
+- Texy
+- MakeDoc
+- SiSU
+- UDO
+- Ruby Document format
+- RUNOFF
+- Scribe
+- mdoc (tier doubted: A named roff macro package (BSD man-page markup), shown by the pandoc Readers source line. Its audience is broader than heisenbug, closer to race.)
+- PIC
+- TEI
+- Mallard
+- LinuxDoc
+- DTBook
+- SMIL
+- Graffiti Markup Language
+- HDML
+- VML
+- FB2
+- ICML
+- SBML
+- CellML
+- Chemical Markup Language
+- Continuous Media Markup Language
+- Simple Outline XML
+- Enriched text
+- Xdime
+- Vimdoc
+- 3DXML
+- AIXM
+- ANPA-1312
+- ATML
+- AecXML
+- Analyzed Layout and Text Object
+- Attention Profiling Mark-up Language
+- Augmented Reality Markup Language
+- AutomationML
+- Binary Application Markup Language
+- Biological Dynamics Markup Language
+- Broadcast Markup Language
+- Business Intelligence Markup Language
+- Business Process Modeling Language
+- Channel Definition Format
+- CityGML
+- Collaborative Application Markup Language
+- Common Compiler Feedback Format
+- DARPA Agent Markup Language (tier doubted: Source line in Wikipedia Category:Markup languages plus an article. Named semantic-web markup (DAML). Known to semantic-web specialists, so race fits better than heisenbug.)
+- DGML
+- Document Definition Markup Language
+- Directory Services Markup Language (tier doubted: Source line in Wikipedia Category:Markup languages plus an article. Named LDAP-related XML format (DSML) that directory and sysadmin people know, so leak fits better than heisenbug.)
+- EDXL
+- Encoded Archival Description
+- Enterprise Mashup Markup Language
+- Extensible Forms Description Language
+- Extensible MPEG-4 Textual Format
+- FIXatdl
+- FXG
+- FXML (tier doubted: Listed in both Category:Markup languages and Category:XML markup languages; a genuine XML vocabulary, but widely known to JavaFX developers, so npe-level rather than heisenbug.)
+- FpML
+- GeoSciML
+- Hypertext Application Language
+- International Development Markup Language
+- Internationalization Tag Set
+- LandXML
+- Legal XML
+- LexML
+- MSML
+- Microsoft Assistance Markup Language
+- Music Encoding Initiative
+- Music Markup Language
+- Nested Context Language
+- OAXAL
+- OMDoc
+- Open Scripture Information Standard
+- OpenDRIVE
+- PPML
+- Precision Graphics Markup Language
+- Predictive Model Markup Language (tier doubted: Listed in both Markup languages and XML markup languages categories, so it is a member. Data-mining practitioners know PMML widely, so Heisenbug is too deep; npe/leak fits better.)
+- Provenance Markup Language
+- QuakeML
+- R2ML
+- RIF-CS
+- RailML
+- RoadXML
+- RuleML
+- SAMI
+- SED-ML
+- Speech Application Language Tags
+- SrcML
+- SensorML
+- SyncML
+- Theological Markup Language
+- TimeML
+- TransducerML
+- Universal Business Language (tier doubted: Named XML markup language in both category lists with an article. Used by e-invoicing and business specialists, so it is more widely known than heisenbug and fits race better.)
+- UIML
+- UsiXML
+- Virtual Human Markup Language
+- XGMML
+- XSL Formatting Objects
+- XDXF
+- 3DML
+- 3DMLW
+- ADDML
+- AES31
+- AdsML
+- AgcXML
+- Classification Markup Language
+- DCML
+- DisplayML
+- HHCode
+- LOGML
+- Trac wiki markup (tier doubted: Named wiki markup dialect of Trac, a documented wiki format (memory, no source line). Well known among wiki users, so leak or race fits better than heisenbug.)
+- Lout
+- Wakka markup
+- BookMaster
+- SCRIPT/VS
+- Tiki wiki syntax (tier doubted: Named wiki markup of the TikiWiki platform, documented (memory, no source line). Recognised by wiki users, so leak is more plausible than heisenbug.)
+- Wikidot markup (tier doubted: Named wiki markup of the Wikidot platform, documented (memory, no source line). Known to wiki users, closer to race than heisenbug.)
+- Zim wiki markup

@@ -187,15 +187,50 @@ Bit Flip:
 | precision | failed | 39 |
 | report | pending |  |
 
+## parser-generator
+_Name a parser generator_
+
+Works on my machine:
+- [ ] META II
+- [ ] OMeta
+- [ ] TREE-META
+- [ ] other: 
+
+Bit Flip:
+- [ ] S/SL
+- [ ] Scannerless Boolean Parser
+- [ ] JetPAG
+- [ ] Compiler Description Language
+- [ ] SDF
+- [ ] GOLD
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 18 |
+| harvest | done | 11 |
+| filter | done | 50 |
+| compare | done | 0 |
+| escalate | done | 37 |
+| merge | done | 19 |
+| obvious | done | 10 |
+| recall | done | 11 |
+| dupes | done | 0 |
+| links | done | 23 |
+| precision | failed | 28 |
+| report | pending |  |
+
 ## Precision sample
 
-17/20 sampled answers are members (85%); 16/20 also have an acceptable tier. Not members: Eli (Eli is a whole compiler-construction system, not a tool named as a parser generator. The only evidence is a disambiguation page for a namesake.), Spirit Parser Framework (Boost.Spirit is a C++ parser-combinator library. The Out rule excludes parser combinators, even though the scope's sub-kind mentions Spirit's grammar tools.), TWS (No parser generator called TWS is known to me, and no source names it. The only evidence is a disambiguation page for a namesake, so it is not kept.).
+20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-11-29 15:36 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py parser-generator` exited 1: parser-generator: below 90%; fix the source plan or the filter before approving**
+Generated 2026-11-29 16:34 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/parser-generator.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -211,8 +246,8 @@ Needs a human look:
 | head recall | PASS | 59/60 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: XPL (design/recall/parser-generator-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
 | link coverage | WARN | 24/66 answers have a verified link (36%); prompt link yes |
-| precision | FAIL | precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py parser-generator` exited 1: parser-generator: below 90%; fix the source plan or the filter before approving |
-| answer count | PASS | 66 tiered answers (roadmap admission test: at least 40) |
+| precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
+| answer count | PASS | 62 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
 ### Tiers
@@ -223,11 +258,11 @@ Needs a human look:
 | Works on my machine | 3 | 0 |
 | Null pointer exception | 5 | 5 |
 | Memory leak | 4 | 4 |
-| Race condition | 21 | 21 |
-| Heisenbug | 30 | 30 |
+| Race condition | 20 | 20 |
+| Heisenbug | 27 | 27 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 1.
+Inbox (never accepted in play): 5.
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -268,5 +303,5 @@ Bit Flip:
 | recall | done | 11 |
 | dupes | done | 0 |
 | links | done | 23 |
-| precision | failed | 28 |
-| report | pending |  |
+| precision | done | 23 |
+| report | running |  |

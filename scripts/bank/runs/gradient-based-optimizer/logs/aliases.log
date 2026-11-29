@@ -1,0 +1,3 @@
+--- haiku call, 18s, exit 0, prompt 3967 chars, stdout 551 chars
+{"aliases": {"Adan": ["Adaptive Nesterov Momentum"], "QHAdam": ["Quasi-Hyperbolic Adam"], "Madgrad": ["Momentumized, Adaptive, Dual averaged GRADient"], "Fromage": ["Frobenius Matching Gradient descent"], "K-FAC": ["Kronecker-factored Approximate Curvature"], "Hessian-free optimization": ["HF"], "Muon": ["MomentUm Orthogonalized by Newton-Schulz"], "SOAP": ["ShampoO with Adam in the Preconditioner's eigenbasis"]}, "merges": [{"keep": "Momentum", "fold": ["momentum SGD"], "why": "momentum SGD is SGD with momentum, already an alias of Momentum"}]}
+stderr: usage: 3048 in, 4034 out

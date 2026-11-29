@@ -142,6 +142,10 @@ def main() -> None:
     for cid in ids:
         f = misses.bank_file(cid)
         n, notes = demote(f, dry) if do_demote else promote(f, dry, any_source)
+        if n and not dry:  # the bank changed outside the pipeline: its checks from recall on must rerun
+            run = pipeline.Run(cid)
+            run.reset_from("recall")
+            run.save()
         total += n
         if n or notes:
             print(f"{cid}: {n} {'demoted' if do_demote else 'promoted'}")

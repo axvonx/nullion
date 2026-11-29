@@ -138,13 +138,50 @@ Bit Flip:
 | precision | failed | 38 |
 | report | pending |  |
 
+## texture-compression-format
+_Name a texture compression format_
+
+Works on my machine:
+- [ ] PVRTC
+- [ ] S3TC
+- [ ] ETC1
+- [ ] Basis Universal
+- [ ] 3Dc
+- [ ] other: 
+
+Bit Flip:
+- [ ] 3Dc
+- [ ] FXT1
+- [ ] S2TC
+- [ ] ATC
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 28 |
+| harvest | done | 2 |
+| filter | done | 23 |
+| compare | done | 0 |
+| escalate | done | 6 |
+| merge | done | 4 |
+| obvious | done | 10 |
+| recall | done | 17 |
+| dupes | done | 0 |
+| links | done | 12 |
+| precision | failed | 31 |
+| report | pending |  |
+
 ## Precision sample
 
-13/20 sampled answers are members (65%); 12/20 also have an acceptable tier. Not members: VQ texture (Generic description (vector quantization) rather than a named format; no source names it.), PVRTC2 (Version variant of PVRTC, which the scope excludes; no source line names it.), DXN (Alias of BC5 (two-channel normal format), a duplicate of an existing answer; Wikipedia hit is a disambiguation page.), XMD (Scope mentions only Xbox XMD-era formats as an era; XMD itself is not clearly a named texture compression format, and I am not sure it exists as one. Wikipedia hit is a namesake.), RGTC (Alias of the BC4/BC5 family under the OpenGL ARB_texture_compression_rgtc name, so a duplicate of an existing answer.), Morton-ordered block schemes (Generic description of a family of layouts rather than a single name, so it fails the name test despite being mentioned in the scope examples.), DXT4 (Premultiplied-alpha variant of DXT5/BC3 (S3TC family), so it is a variant of an existing answer; Wikipedia hit is the S3 Texture Compression article.).
+17/20 sampled answers are members (85%); 17/20 also have an acceptable tier. Not members: DXT4 (A premultiplied-alpha variant/FourCC of DXT5 (BC3), not a separate format. The scope counts formats by name, not variant. Wikipedia S3 Texture Compression covers the DXTn variants.), RGTC (The OpenGL extension name for the BC4/BC5 pair. It is a different name for formats already in the bank, so it counts as a duplicate alias.), DXN (An older NVIDIA/id Tech name for the two-channel BC5 format. It names the same format as BC5, which is already in the bank, so it is a duplicate alias.).
 
 ## Pipeline report
 
-Generated 2026-11-29 15:36 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+Generated 2026-11-29 16:34 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 **INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py texture-compression-format` exited 1: texture-compression-format: below 90%; fix the source plan or the filter before approving**
 
@@ -163,7 +200,7 @@ Needs a human look:
 | duplicates | WARN | 1 likely duplicate pairs: 'ETC1S' duplicates 'ETC1' |
 | link coverage | PASS | 20/40 answers have a verified link (50%); prompt link yes |
 | precision | FAIL | precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py texture-compression-format` exited 1: texture-compression-format: below 90%; fix the source plan or the filter before approving |
-| answer count | PASS | 40 tiered answers (roadmap admission test: at least 40) |
+| answer count | WARN | 37 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
 ### Tiers
@@ -174,11 +211,11 @@ Needs a human look:
 | Works on my machine | 3 | 0 |
 | Null pointer exception | 6 | 6 |
 | Memory leak | 5 | 5 |
-| Race condition | 14 | 14 |
+| Race condition | 11 | 11 |
 | Heisenbug | 8 | 8 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 6.
+Inbox (never accepted in play): 9.
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -219,5 +256,5 @@ Bit Flip:
 | recall | done | 17 |
 | dupes | done | 0 |
 | links | done | 12 |
-| precision | failed | 31 |
+| precision | failed | 35 |
 | report | pending |  |

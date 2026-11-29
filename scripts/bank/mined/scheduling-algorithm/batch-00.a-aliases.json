@@ -1,1 +1,30 @@
-{}
+{
+ "Longest job first": [
+  "LPT",
+  "Longest-processing-time-first scheduling"
+ ],
+ "Token bucket": [
+  "Token Bucket Filter"
+ ],
+ "Round robin": [
+  "round-robin scheduler"
+ ],
+ "Priority scheduling": [
+  "priority scheduler"
+ ],
+ "First come first served": [
+  "FIFO scheduling"
+ ],
+ "Earliest deadline first": [
+  "EDF scheduler"
+ ],
+ "Deficit round robin": [
+  "DRR scheduler"
+ ],
+ "BFQ": [
+  "BFQ scheduling"
+ ],
+ "Core scheduling": [
+  "core scheduler"
+ ]
+}

@@ -14,33 +14,30 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: dr
 
 ## Null pointer exception
 - ATC | ATITC | Adreno Texture Compression | ATI Texture Compression (auto)
-- DXT3 (auto)
+- DXT3 | BC2 (auto)
 - DXT5 (auto)
 - BC3 (auto)
 - BC7 (auto)
 - EAC (auto)
 
 ## Memory leak
-- BC4 (auto)
-- BC5 (auto)
+- BC4 | ATI1N | LATC1 (auto)
+- BC5 | ATI2N (auto)
 - BC6H (auto)
 - QTC (auto)
 - UASTC (auto)
 
 ## Race condition
 - 3Dc (auto)
-- Basis Universal (auto)
+- Basis Universal | BasisU (auto)
 - RGTC (auto)
 - LATC (auto)
-- PVRTC2 (auto)
 - Crunch (auto)
 - RGBE (auto)
 - GNF (auto)
 - DXT2 (auto)
 - DXT4 (auto)
 - DXN (auto)
-- ASTC HDR (auto)
-- VQ texture (auto)
 - CMPR (auto)
 
 ## Heisenbug
@@ -50,7 +47,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: dr
 - XMD (auto)
 - RGBM (auto)
 - ETC1S (auto)
-- Neural Texture Compression (auto)
+- Neural Texture Compression | NTC (auto)
 - Morton-ordered block schemes (auto)
 
 ## Bit Flip
@@ -63,3 +60,6 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: dr
 - Swizzled texture layout (suggested: heisenbug)
 - EAC RG11 (suggested: race)
 - DXT5 YCoCg (suggested: race)
+- PVRTC2 (suggested: race)
+- ASTC HDR (suggested: race)
+- VQ texture (suggested: race)

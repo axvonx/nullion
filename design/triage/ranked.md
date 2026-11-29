@@ -125,7 +125,7 @@ Gemini hydrogen-low over the 159 draft categories (`design/triage/run.sh`). Its 
 | 119 | disassembler (hardware) | keep | 3 | 3 | 4 | 40 |  | Focused reverse-engineering toolset with obvious picks (IDA, Ghidra, objdump) and bytecode/academic decompilers. |
 | 120 | elliptic-curve (hardware) | keep | 3 | 4 | 3 | 45 |  | Exact, unambiguous mathematical/cryptographic names (secp256k1, Curve25519, P-256) with a strong standardized and pairing-friendly tail. |
 | 121 | ieee-802-standard (os) | keep | 3 | 4 | 3 | 80 |  | Well-bounded standard series with recognizable networking numbers and a deep amendment tail. |
-| 122 | interconnect-topology (hardware) | keep | 3 | 4 | 3 | 35 |  | Cleanly defined set of named network/NoC topologies with decent depth from mesh and torus to fat-tree, Clos, and Kautz. |
+| 122 | interconnect-topology (hardware) | cut (owner, 2026-11-29: too academic past mesh, torus and fat tree) | 3 | 4 | 3 | 35 |  | Cleanly defined set of named network/NoC topologies with decent depth from mesh and torus to fat-tree, Clos, and Kautz. |
 | 123 | linux-capability (os) | keep | 3 | 3 | 4 | 41 |  | Exact finite set from capabilities(7) with recognizable container/admin flags and a neat deep tail. |
 | 124 | numerical-quadrature-rule (data) | keep | 3 | 4 | 3 | 40 | yes | Clear mathematical membership with familiar calculus rules upfront and a rich tail of named quadrature methods. |
 | 125 | ode-solver (data) | keep | 3 | 4 | 3 | 40 | yes | Well-defined numerical methods category with classic Euler/Runge-Kutta entries and many named adaptive and stiff solvers. |

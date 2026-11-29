@@ -1,3 +1,40 @@
 {
- "procedural-noise-function": []
+ "procedural-noise-function": [
+  {
+   "name": "Worley noise (F1)",
+   "aliases": [
+    "Worley F1 noise",
+    "Voronoi F1"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Worley noise (F2)",
+   "aliases": [
+    "Worley F2 noise",
+    "Voronoi F2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Worley noise (F2-F1)",
+   "aliases": [
+    "Worley F2-F1 noise",
+    "Voronoi F2-F1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hybrid multifractal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Heterogeneous multifractal",
+   "aliases": [
+    "Hetero Terrain"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
 }

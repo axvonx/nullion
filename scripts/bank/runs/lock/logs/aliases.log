@@ -1,0 +1,3 @@
+--- haiku call, 34s, exit 0, prompt 7942 chars, stdout 549 chars
+{"aliases": {"mutex": ["pthread_mutex_t"], "spinlock": ["pthread_spinlock_t"], "semaphore": ["sem_t"], "read-write lock": ["pthread_rwlock_t"], "seqlock": ["seqlock_t"], "raw spinlock": ["raw_spinlock_t"]}, "merges": [{"keep": "big kernel lock", "fold": ["Giant"], "why": "FreeBSD's Giant lock is the same global kernel lock as the big kernel lock"}, {"keep": "spinlock", "fold": ["spin mutex"], "why": "FreeBSD spin mutex is a spinlock"}, {"keep": "semaphore", "fold": ["counting semaphore"], "why": "counting semaphore is the general semaphore"}]}
+stderr: usage: 4847 in, 8728 out

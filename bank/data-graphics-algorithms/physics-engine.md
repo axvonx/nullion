@@ -4,7 +4,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: draft
 
 ## Off-by-one
 - Box2D (auto)
-- PhysX | NVIDIA PhysX (auto)
+- PhysX | NVIDIA PhysX | AGEIA PhysX | PhysX SDK (auto)
 
 ## Works on my machine
 - Chipmunk | Chipmunk2D | Chipmunk Physics
@@ -12,7 +12,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: draft
 - Newton Game Dynamics
 
 ## Null pointer exception
-- Bullet | Bullet Physics | Bullet3 | Bullet Physics SDK (auto)
+- Bullet | Bullet Physics | Bullet3 | Bullet Physics SDK | Bullet Physics Library (auto)
 - Havok | Havok Physics | Havok Engine (auto)
 - Matter.js (auto)
 - Obi (auto)
@@ -22,7 +22,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: draft
 ## Memory leak
 - Cannon.js | cannon-es (auto)
 - Jolt Physics | Jolt (auto)
-- MuJoCo | MuJoCo Physics (auto)
+- MuJoCo | MuJoCo Physics | Multi-Joint dynamics with Contact (auto)
 - Box3D (auto)
 - LiquidFun (auto)
 - Ammo.js (auto)
@@ -30,7 +30,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: draft
 - PhysicsJS (auto)
 
 ## Race condition
-- Euphoria (auto)
+- Euphoria | NaturalMotion Euphoria (auto)
 - NVIDIA Flex (auto)
 - Simbody (auto)
 - JBullet (auto)
@@ -47,27 +47,27 @@ id: physics-engine · domain: data-graphics-algorithms · status: draft
 - Physac (auto)
 - NovodeX (auto)
 - JigLib (auto)
-- Tokamak (auto)
+- Tokamak | Tokamak Physics Engine (auto)
 - Nape (auto)
 - MBDyn (auto)
 - ode4j (auto)
 - Rapier (auto)
-- Chaos (auto)
-- Planck.js (auto)
-- DART (auto)
-- Karma (auto)
-- AGX Dynamics (auto)
-- Project Chrono (auto)
-- Vortex (auto)
+- Chaos | Chaos Physics (auto)
+- Planck.js | Planck (auto)
+- DART | Dynamic Animation and Robotics Toolkit (auto)
+- Karma | Karma Physics (auto)
+- AGX Dynamics | AGX | Algoryx AGX (auto)
+- Project Chrono | Chrono (auto)
+- Vortex | CM Labs Vortex (auto)
 - Simulation Open Framework Architecture (auto)
-- Endorphin (auto)
-- RealFlow (auto)
+- Endorphin | NaturalMotion Endorphin (auto)
+- RealFlow | Next Limit RealFlow (auto)
 - Brax (auto)
 - ReactPhysics3D (auto)
-- BEPUphysics (auto)
-- Tiny Differentiable Simulator (auto)
+- BEPUphysics | BEPU (auto)
+- Tiny Differentiable Simulator | TinyDiffSim (auto)
 - SPlisHSPlasH (auto)
-- PhysBAM (auto)
+- PhysBAM | Physics-Based Animation and Modeling (auto)
 - Havok Cloth (auto)
 - Chaos Cloth (auto)
 - Mantaflow (auto)

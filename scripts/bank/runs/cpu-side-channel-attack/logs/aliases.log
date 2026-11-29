@@ -1,0 +1,3 @@
+--- haiku call, 27s, exit 0, prompt 4157 chars, stdout 652 chars
+{"aliases": {"ZombieLoad": ["Microarchitectural Load Port Data Sampling", "MLPDS"], "Spectre v1": ["Spectre variant 1"], "Spectre v2": ["Spectre variant 2", "Spectre-BTB"], "Spectre v4": ["Spectre variant 4"], "Electromagnetic attack": ["Electromagnetic analysis", "EMA"], "CacheOut": ["L1D Eviction Sampling", "L1DES"], "Branch History Injection": ["BHI", "Spectre-BHB"]}, "merges": [{"keep": "Spectre v1", "fold": ["Spectre-PHT", "Bounds check bypass"], "why": "Same bounds-check-bypass attack (CVE-2017-5753) under different names"}, {"keep": "Spectre v2", "fold": ["Branch target injection"], "why": "Intel's name for Spectre v2 (CVE-2017-5715)"}]}
+stderr: usage: 3098 in, 6399 out

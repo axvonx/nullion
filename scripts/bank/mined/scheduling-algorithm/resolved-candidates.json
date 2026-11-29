@@ -1,19 +1,101 @@
-{"scheduling-algorithm": [
-  {"name": "First come first served", "aliases": ["FIFO", "FCFS"], "judge": "off-by-one", "why": "textbook FCFS (in bank Inbox); FIFO (batch line 210) is the same service order, so it is an alias"},
-  {"name": "Least slack time scheduling", "aliases": ["Least laxity first", "LLF", "Least slack time"], "judge": "heisenbug", "why": "real-time deadline policy (batch line 233); disputes 'Least laxity first' and 'Least slack time scheduling' are one algorithm, merged"},
-  {"name": "Generalized foreground-background", "aliases": [], "judge": "heisenbug", "why": "named generalisation of foreground-background, Wikipedia scheduling category (batch line 219)"},
-  {"name": "mq-deadline", "aliases": [], "judge": "heisenbug", "why": "named blk-mq I/O scheduler in the block tree (batch line 144), in the disk and I/O sub-kind"},
-  {"name": "SCHED_FIFO", "aliases": [], "judge": "leak", "why": "documented Linux scheduling policy, listed in the scope's In rule (batch line 523)"},
-  {"name": "Token bucket", "aliases": ["TBF"], "judge": "leak", "why": "named rate-control queueing discipline, sch_tbf (batch lines 271, 82)"},
-  {"name": "Stochastic Fair Blue", "aliases": ["SFB"], "judge": "heisenbug", "why": "named Linux queueing discipline, sch_sfb (batch line 78)"},
-  {"name": "Heavy-Hitter Filter", "aliases": ["HHF"], "judge": "heisenbug", "why": "named Linux queueing discipline, sch_hhf (batch line 65)"},
-  {"name": "Generalized RED", "aliases": ["GRED"], "judge": "heisenbug", "why": "named Linux queueing discipline, sch_gred (batch line 63)"},
-  {"name": "CHOKe", "aliases": [], "judge": "heisenbug", "why": "named AQM queueing discipline, sch_choke (batch line 51)"},
-  {"name": "ALTQ", "aliases": [], "judge": "heisenbug", "why": "named BSD packet-scheduling framework (batch line 182); a system's own named implementation"},
-  {"name": "Multifit algorithm", "aliases": ["MULTIFIT", "Multifit"], "judge": "heisenbug", "why": "named multiprocessor makespan heuristic, Wikipedia scheduling category (batch line 241)"},
-  {"name": "scx_cpu0", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "sched_ext scheduler in the kernel tree (batch line 154), but it is a small example rather than a production policy; a person should decide"},
-  {"name": "scx_sdt", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "sched_ext scheduler in the kernel tree (batch line 162), again an example-tree scheduler; a person should decide"},
-  {"name": "Fair-share scheduling", "aliases": [], "judge": "race", "why": "named proportional-share policy, listed in the scope's sub-kinds (batch line 214)"},
-  {"name": "Priority queueing", "aliases": ["sch_prio"], "judge": "race", "why": "named packet scheduler, sch_prio (batch line 75); distinct from CPU priority scheduling in the packet sub-kind"},
-  {"name": "Core scheduling", "aliases": [], "judge": "heisenbug", "why": "named Linux SMT co-scheduling mode in the kernel (batch line 485); a kernel scheduling policy"}
-]}
+{
+ "scheduling-algorithm": [
+  {
+   "name": "Top-nodes algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named DAG task-scheduling algorithm for multiprocessors"
+  },
+  {
+   "name": "Rotating Staircase Deadline",
+   "aliases": [
+    "RSDL"
+   ],
+   "judge": "heisenbug",
+   "why": "Con Kolivas's named Linux CPU scheduler, a kernel implementation"
+  },
+  {
+   "name": "WF2Q+",
+   "aliases": [
+    "WF2Q"
+   ],
+   "judge": "heisenbug",
+   "why": "worst-case fair weighted fair queueing, implemented inside BFQ; WF2Q differs only by punctuation"
+  },
+  {
+   "name": "mqprio",
+   "aliases": [
+    "sch_mqprio"
+   ],
+   "judge": "heisenbug",
+   "why": "Linux multi-queue priority packet queueing discipline"
+  },
+  {
+   "name": "multiq",
+   "aliases": [
+    "sch_multiq"
+   ],
+   "judge": "heisenbug",
+   "why": "Linux multiqueue packet scheduler over hardware queues"
+  },
+  {
+   "name": "skbprio",
+   "aliases": [
+    "sch_skbprio"
+   ],
+   "judge": "heisenbug",
+   "why": "Linux packet queueing discipline ordering by skb priority"
+  },
+  {
+   "name": "Max-min fairness",
+   "aliases": [
+    "Max-min fair"
+   ],
+   "judge": "heisenbug",
+   "why": "named fair-share allocation policy used in packet schedulers"
+  },
+  {
+   "name": "Leaky bucket",
+   "aliases": [],
+   "confidence": "low",
+   "judge": "leak",
+   "why": "named traffic-shaping queue in the scheduling category; it shapes rather than schedules, so membership is doubtful"
+  },
+  {
+   "name": "Longest-processing-time-first scheduling",
+   "aliases": [
+    "LPT"
+   ],
+   "judge": "race",
+   "why": "named multiprocessor scheduling heuristic with computing use"
+  },
+  {
+   "name": "SCHED_IDLE",
+   "aliases": [],
+   "judge": "race",
+   "why": "documented Linux idle-priority scheduling policy"
+  },
+  {
+   "name": "Least connection scheduling",
+   "aliases": [
+    "Least-connection scheduling"
+   ],
+   "confidence": "low",
+   "judge": "race",
+   "why": "named IPVS load-balancing policy; it chooses a server rather than the next task, so membership is doubtful"
+  },
+  {
+   "name": "Expected delay scheduling",
+   "aliases": [],
+   "confidence": "low",
+   "judge": "heisenbug",
+   "why": "named IPVS shortest-expected-delay policy; it is load balancing, so membership is doubtful"
+  },
+  {
+   "name": "DRM scheduler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named Linux kernel GPU job scheduler"
+  }
+ ]
+}

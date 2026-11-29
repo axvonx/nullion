@@ -1,0 +1,14 @@
+--- gemini via claude:claude-haiku-5-5 call, 25s, exit 0, prompt 1934 chars, stdout 6045 chars
+cheduling": "https://en.wikipedia.org/wiki/Fair-share_scheduling", "Completely fair queueing": null, "ULE": null, "Random early detection": "https://en.wikipedia.org/wiki/Random_early_detection", "CoDel": "https://en.wikipedia.org/wiki/CoDel", "Fair queuing": "https://en.wikipedia.org/wiki/Fair_queuing", "Weighted fair queueing": "https://en.wikipedia.org/wiki/Weighted_fair_queueing", "Token bucket": "https://en.wikipedia.org/wiki/Token_bucket", "EEVDF": "https://docs.kernel.org/scheduler/sched-eevdf.html", "Stride scheduling": "https://en.wikipedia.org/wiki/Stride_scheduling", "Foreground-background": null, "Anticipatory scheduling": "https://en.wikipedia.org/wiki/Anticipatory_scheduling", "Noop scheduler": null, "BFQ": "https://docs.kernel.org/block/bfq-iosched.html", "Windows NT processor scheduling": null, "FQ-CoDel": "https://www.rfc-editor.org/rfc/rfc8290", "Stochastic Fair Queueing": "https://en.wikipedia.org/wiki/Stochastic_fairness_queueing", "Credit-based shaper": null, "Multifit algorithm": null, "GMP scheduler": null, "Global EDF": null, "CAKE": "https://www.bufferbloat.net/projects/codel/wiki/Cake/", "Deadline-monotonic scheduling": null, "Dominant resource fairness": null, "Stack resource policy": null, "Energy aware scheduling": "https://docs.kernel.org/scheduler/sched-energy.html", "Enhanced Transmission Selection": null, "Hierarchical token bucket": "https://man7.org/linux/man-pages/man8/tc-htb.8.html", "Interleaved polling with adaptive cycle time": null}}}}
+stderr: usage: 8443 in, 7157 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py scheduling-algorithm  [2s, exit 0]
+wikipedia 30/30
+65/113 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 1}
+2 links on other hosts left out → design/links/review.txt
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py scheduling-algorithm  [0s, exit 0]
+65/113 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 1}
+2 links on other hosts left out → design/links/review.txt
+

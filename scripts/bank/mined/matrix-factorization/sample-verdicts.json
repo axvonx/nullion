@@ -1,102 +1,102 @@
 {
- "rank-revealing QR": {
+ "generalized singular value decomposition": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Singular value family in the scope spec; the wiki category line confirms the name. The spec's example puts it at race, not leak."
+ },
+ "UTV decomposition": {
   "member": true,
   "tier_ok": true,
-  "why": "Listed as an Orthogonal sub-kind in the scope; the scope's own example puts it at Memory leak."
- },
- "two-dimensional singular-value decomposition": {
-  "member": false,
-  "tier_ok": true,
-  "why": "2DSVD (Ye 2004/2005) is a projection-based image-matrix approximation, a PCA-like dimensionality reduction. The scope excludes methods that use a factorization but are not one. Close call, but it is not a named decomposition in the scope's sense."
+  "why": "Named rank-revealing factorization (Stewart's UTV) from numerical linear algebra, known from memory with no source line. Heisenbug fits a niche specialist form."
  },
  "Hessenberg reduction": {
   "member": true,
   "tier_ok": true,
-  "why": "Listed under polar and reduction forms; the scope's example puts it at Null pointer exception."
- },
- "Weyr canonical form": {
-  "member": false,
-  "tier_ok": true,
-  "why": "A similarity canonical form, not a named factorization. It is not in the scope's spectral sub-kinds, and experts do not usually call it a decomposition."
- },
- "Sparse NMF": {
-  "member": false,
-  "tier_ok": true,
-  "why": "NMF with a sparsity constraint (Hoyer 2004), a constrained variant of NMF rather than a distinct named factorization. The scope lists NMF only, not its constrained variants."
+  "why": "Listed under polar and reduction forms in the scope spec. The spec's example places Hessenberg decomposition at npe, matching this tier."
  },
  "Orthogonal NMF": {
   "member": false,
   "tier_ok": true,
-  "why": "NMF with an orthogonality constraint (Ding et al. 2006), a constrained variant of NMF rather than a distinct named factorization. Same reasoning as Sparse NMF."
+  "why": "A constrained variant of NMF, which is already in the bank, so it counts as a version of another answer."
  },
- "Incomplete LU factorization (ILU)": {
+ "two-dimensional singular-value decomposition": {
   "member": true,
   "tier_ok": true,
-  "why": "A named incomplete factorization (Saad) that textbooks and libraries call a factorization (A ≈ LU with a sparsity pattern). Race condition fits a specialist-known term."
+  "why": "Wikipedia matrix-decomposition category line names it. It is a named SVD variant, and heisenbug fits a niche form."
  },
  "Rank-revealing LU factorization": {
   "member": true,
-  "tier_ok": true,
-  "why": "A named family from the rank-revealing literature (Pan 2000 and others), parallel to the listed rank-revealing QR. Heisenbug fits a specialist-only term."
+  "tier_ok": false,
+  "why": "Named rank-revealing LU form from the literature, known from memory. It is comparable to rank-revealing QR, which the spec places at leak, so heisenbug is too deep."
  },
- "Bunch–Parlett factorization": {
-  "member": true,
-  "tier_ok": true,
-  "why": "A named diagonal-pivoting factorization of symmetric matrices (Bunch and Parlett 1971), distinct from Bunch–Kaufman. Heisenbug fits."
- },
- "Parlett–Reid factorization": {
-  "member": true,
-  "tier_ok": true,
-  "why": "A named symmetric LTLᵀ factorization with pivoting (Parlett and Reid 1970), in LAPACK-era texts. Heisenbug fits."
- },
- "Hierarchical alternating least squares (HALS)": {
+ "Bayesian probabilistic matrix factorization": {
   "member": false,
   "tier_ok": true,
-  "why": "A coordinate-descent solver for NMF (Cichocki et al.), not a distinct factorization: the object is still NMF. Close call, since ALS is a scope kind, but ALS is named there as a learned model and HALS is a solver for it."
+  "why": "A Bayesian version of probabilistic matrix factorization, which is already in the bank, so it is a version variant of that answer."
  },
- "polar decomposition": {
+ "Schur decomposition": {
   "member": true,
   "tier_ok": false,
-  "why": "Listed in the scope and a real kind. The scope's example tier is Null pointer exception, not Memory leak; this is a classical textbook decomposition."
+  "why": "Spectral form in the scope spec and in both wiki category lines. The spec's example places it at npe, not leak."
  },
- "interpolative decomposition": {
+ "rank factorization": {
   "member": true,
   "tier_ok": true,
-  "why": "A named kind in the randomized-linear-algebra literature (Cheng et al. 2005; Martinsson), A ≈ A[:,J]X. Memory leak fits domain specialists."
+  "why": "Wikipedia matrix-decomposition and matrix-theory category lines name it. Leak is defensible for a less-known textbook factorization."
  },
  "Modified Cholesky decomposition": {
   "member": true,
   "tier_ok": true,
-  "why": "A named variant (Gill and Murray 1974) for factorizing matrices that are not positive definite, a kind in its own right in numerical texts. Heisenbug fits deep internals."
+  "why": "Named Cholesky variant for non-positive-definite matrices (Gill–Murray, Cheng–Higham), known from memory. Heisenbug fits a specialist variant."
  },
  "non-negative matrix factorization": {
   "member": true,
   "tier_ok": true,
-  "why": "Listed in the scope as the learned NMF kind; the scope's example tier is Null pointer exception."
+  "why": "In scope as learned factorization, with scikit-learn and mlpack source lines. The spec's example places it at npe, matching this tier."
  },
- "alternating least squares": {
+ "BiasSVD": {
   "member": true,
   "tier_ok": true,
-  "why": "Listed in the scope as a learned factorization; the scope's example tier is Race condition."
+  "why": "Named recommender factorization with its own mlpack method directory (bias_svd). Race fits a recommender specialist name."
  },
- "rank factorization": {
-  "member": true,
-  "tier_ok": false,
-  "why": "A standard textbook factorization A = FG (Meyer, Strang). It is taught in linear algebra courses, so Memory leak is too deep. Null pointer exception fits better."
- },
- "Aasen factorization": {
+ "dynamic mode decomposition": {
   "member": true,
   "tier_ok": true,
-  "why": "A named symmetric LTLᵀ factorization (Aasen 1971), with its own LAPACK routine family. Heisenbug fits specialists."
+  "why": "Wikipedia matrix-decomposition category line names it, and the Wikipedia article confirms it. Its users are dynamics and domain people, which fits leak."
  },
- "CUR decomposition": {
+ "Weyr canonical form": {
   "member": true,
   "tier_ok": true,
-  "why": "A named kind in the randomized and data-analysis literature (Mahoney and Drineas 2009). Memory leak fits domain people."
+  "why": "Named canonical form in the Jordan family, with Wikipedia category lines. Heisenbug fits the depth of the form."
+ },
+ "interpolative decomposition": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named column/row-subset factorization with Wikipedia category lines. Leak fits its niche, similar to rank-revealing QR."
  },
  "probabilistic matrix factorization": {
   "member": true,
   "tier_ok": false,
-  "why": "Listed in the scope as a learned factorization (Salakhutdinov and Mnih). The scope's example tier is Memory leak, not Null pointer exception."
+  "why": "Learned low-rank factorization in the scope spec. The spec's example places it at leak, not npe."
+ },
+ "eigendecomposition": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Spectral decomposition in the scope spec with Wikipedia category lines. The spec's example places it at off-by-one, not npe."
+ },
+ "RQ decomposition": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Orthogonal form in the scope spec. The spec's example places it at heisenbug, matching this tier."
+ },
+ "polar decomposition": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Polar form in the scope spec with Wikipedia category lines. The spec's example places it at npe, not leak."
+ },
+ "bidiagonal reduction": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Reduction form in the scope spec, with the Wikipedia Bidiagonalization article and category line. Race fits a specialist step of the SVD."
  }
 }

@@ -1,0 +1,778 @@
+{
+ "id": "scheduling-algorithm",
+ "prompt": "Name a scheduling algorithm",
+ "accepts": "Any named algorithm, policy or kernel scheduler that decides which task, I/O request, packet or job is served next, from textbooks, papers or real OS and runtime source.",
+ "answers": [
+  {
+   "name": "Round robin",
+   "aliases": [
+    "Round-robin scheduling",
+    "RR scheduling",
+    "round-robin scheduler"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Priority scheduling",
+   "aliases": [
+    "priority-based scheduling",
+    "priority",
+    "priority scheduler"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "First come first served",
+   "aliases": [
+    "FIFO",
+    "FCFS",
+    "first in first out",
+    "FIFO scheduling"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Lottery scheduling",
+   "aliases": [
+    "lottery",
+    "ticket scheduling"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Work stealing",
+   "aliases": [
+    "work-stealing scheduler"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Elevator algorithm",
+   "aliases": [
+    "SCAN",
+    "elevator"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Shortest remaining time first",
+   "aliases": [
+    "Shortest remaining time",
+    "SRTF",
+    "shortest remaining time next",
+    "preemptive SJF"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Earliest deadline first",
+   "aliases": [
+    "EDF",
+    "Earliest deadline first scheduling",
+    "earliest deadline",
+    "EDF scheduler"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Multilevel feedback queue",
+   "aliases": [
+    "MLFQ"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "O(1) scheduler",
+   "aliases": [
+    "O(1)"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "C-SCAN",
+   "aliases": [
+    "circular SCAN"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "BFS",
+   "aliases": [
+    "Brain Fuck Scheduler"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Longest job first",
+   "aliases": [
+    "LJF",
+    "longest job next",
+    "LPT",
+    "Longest-processing-time-first scheduling"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Shortest job first",
+   "aliases": [
+    "Shortest job next",
+    "SJF",
+    "SJN"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Multilevel queue",
+   "aliases": [
+    "MLQ",
+    "Multilevel queue scheduling"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Completely Fair Scheduler",
+   "aliases": [
+    "CFS",
+    "cfs scheduler",
+    "Linux CFS"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Rate-monotonic scheduling",
+   "aliases": [
+    "RMS",
+    "rate monotonic"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Weighted round robin",
+   "aliases": [
+    "WRR"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Shortest seek first",
+   "aliases": [
+    "SSTF",
+    "Shortest seek time first"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SCHED_FIFO",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "C-LOOK",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Highest response ratio next",
+   "aliases": [
+    "HRRN",
+    "highest response ratio"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "LOOK",
+   "aliases": [
+    "LOOK algorithm",
+    "LOOK scheduling"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Deadline scheduler",
+   "aliases": [
+    "mq-deadline",
+    "deadline-iosched"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Priority queueing",
+   "aliases": [
+    "sch_prio",
+    "prio"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Backfilling",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Tetris",
+   "aliases": [
+    "Tetris scheduler"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cilk",
+   "aliases": [
+    "Cilk scheduler"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "scx_rusty",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "scx_bpfland",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "scx_lavd",
+   "aliases": [
+    "LAVD"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "scx_layered",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SCHED_DEADLINE",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Token bucket",
+   "aliases": [
+    "TBF",
+    "Token Bucket Filter"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Proportional-fair scheduling",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Generalized processor sharing",
+   "aliases": [
+    "GPS"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Adaptive partition scheduler",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Pinwheel scheduling",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "N-Step-SCAN",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FSCAN",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kyber",
+   "aliases": [
+    "kyber-iosched",
+    "Kyber scheduler"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FQ-PIE",
+   "aliases": [
+    "sch_fq_pie"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PIE",
+   "aliases": [
+    "sch_pie",
+    "Proportional Integral controller Enhanced"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DualPI2",
+   "aliases": [
+    "sch_dualpi2"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Credit-based fair queuing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Class-based queueing",
+   "aliases": [
+    "CBQ"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hierarchical fair-service curve",
+   "aliases": [
+    "HFSC"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Quick Fair Queueing",
+   "aliases": [
+    "QFQ",
+    "sch_qfq"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Earliest TxTime First",
+   "aliases": [
+    "ETF",
+    "sch_etf"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "TAPRIO",
+   "aliases": [
+    "sch_taprio"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Heterogeneous earliest finish time",
+   "aliases": [
+    "HEFT"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "YDS algorithm",
+   "aliases": [
+    "YDS"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_cake",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_chaos",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_cosmos",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_mitosis",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_p2dq",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_pandemonium",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_central",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_flatcg",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_pair",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_qmap",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_simple",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_userland",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Least slack time scheduling",
+   "aliases": [
+    "Least laxity first",
+    "LLF",
+    "Least slack time"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Generalized foreground-background",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Stochastic Fair Blue",
+   "aliases": [
+    "SFB"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Heavy-Hitter Filter",
+   "aliases": [
+    "HHF"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Generalized RED",
+   "aliases": [
+    "GRED"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CHOKe",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ALTQ",
+   "aliases": [
+    "Alternate Queueing"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Core scheduling",
+   "aliases": [
+    "core scheduler"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Borrowed virtual time",
+   "aliases": [
+    "BVT"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_cpu0",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "scx_sdt",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MuQSS",
+   "aliases": [
+    "Multiple Queue Skiplist Scheduler"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Anticipatory scheduler",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Pfair scheduling",
+   "aliases": [
+    "Proportionate fair scheduling"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Virtual Clock",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Least Attained Service",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Self-Clocked Fair Queueing",
+   "aliases": [
+    "SCFQ"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Deficit Weighted Round Robin",
+   "aliases": [
+    "DWRR"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Credit Scheduler",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gang scheduling",
+   "aliases": [
+    "Coscheduling",
+    "gang"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Deficit round robin",
+   "aliases": [
+    "DRR",
+    "DRR scheduler"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Proportional share scheduling",
+   "aliases": [
+    "Fair-share scheduling",
+    "fair share"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Completely fair queueing",
+   "aliases": [
+    "CFQ",
+    "completely fair queuing"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ULE",
+   "aliases": [
+    "ULE scheduler"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Random early detection",
+   "aliases": [
+    "RED",
+    "sch_red"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CoDel",
+   "aliases": [
+    "sch_codel",
+    "Controlled Delay"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Fair queuing",
+   "aliases": [
+    "sch_fq"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Weighted fair queueing",
+   "aliases": [
+    "WFQ",
+    "weighted fair queuing"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "EEVDF",
+   "aliases": [
+    "Earliest eligible virtual deadline first",
+    "scx_eevdf",
+    "Earliest eligible virtual deadline first scheduling"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Stride scheduling",
+   "aliases": [
+    "stride"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Foreground-background",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Anticipatory scheduling",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Noop scheduler",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BFQ",
+   "aliases": [
+    "bfq-iosched",
+    "Budget Fair Queueing",
+    "BFQ scheduling"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Windows NT processor scheduling",
+   "aliases": [
+    "Windows NT scheduler"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FQ-CoDel",
+   "aliases": [
+    "sch_fq_codel"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Stochastic Fair Queueing",
+   "aliases": [
+    "SFQ"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Credit-based shaper",
+   "aliases": [
+    "CBS",
+    "sch_cbs"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Multifit algorithm",
+   "aliases": [
+    "MULTIFIT"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "GMP scheduler",
+   "aliases": [
+    "Go scheduler"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Global EDF",
+   "aliases": [
+    "G-EDF"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CAKE",
+   "aliases": [
+    "sch_cake",
+    "Common Applications Kept Enhanced"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Deadline-monotonic scheduling",
+   "aliases": [
+    "DMS",
+    "deadline monotonic"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Dominant resource fairness",
+   "aliases": [
+    "DRF"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Stack resource policy",
+   "aliases": [
+    "SRP"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Energy aware scheduling",
+   "aliases": [
+    "EAS"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Enhanced Transmission Selection",
+   "aliases": [
+    "ETS",
+    "sch_ets"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hierarchical token bucket",
+   "aliases": [
+    "HTB",
+    "sch_htb"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Interleaved polling with adaptive cycle time",
+   "aliases": [
+    "IPACT"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

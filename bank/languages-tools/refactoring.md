@@ -55,7 +55,7 @@ id: refactoring · domain: languages-tools · status: draft
 - Combine Functions into Class (auto)
 - Combine Functions into Transform (auto)
 - Remove Subclass | Replace Subclass with Fields (auto)
-- Remove Setting Method (auto)
+- Remove Setting Method | Remove Setter (auto)
 - Remove Flag Argument | Replace Parameter with Explicit Methods (auto)
 - Replace Parameter with Query (auto)
 - Replace Query with Parameter (auto)

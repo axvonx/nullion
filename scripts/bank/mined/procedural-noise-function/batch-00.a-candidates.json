@@ -1,3 +1,57 @@
 {
- "procedural-noise-function": []
+ "procedural-noise-function": [
+  {
+   "name": "Worley noise (F1)",
+   "aliases": [
+    "Worley F1 noise",
+    "Voronoi F1"
+   ],
+   "judge": "npe",
+   "evidence": "refs/blender-noise.txt (registry lines): Voronoi F1",
+   "why": "F1 distance mode of Worley cellular noise, named in Blender's noise registry"
+  },
+  {
+   "name": "Worley noise (F2)",
+   "aliases": [
+    "Worley F2 noise",
+    "Voronoi F2"
+   ],
+   "judge": "race",
+   "evidence": "refs/blender-noise.txt (registry lines): Voronoi F2",
+   "why": "F2 distance mode of Worley cellular noise, named in Blender's noise registry"
+  },
+  {
+   "name": "Worley noise (F2-F1)",
+   "aliases": [
+    "Worley F2-F1 noise",
+    "Voronoi F2-F1"
+   ],
+   "judge": "race",
+   "evidence": "refs/blender-noise.txt (registry lines): Voronoi F2-F1",
+   "why": "F2-F1 distance mode of Worley cellular noise, named in Blender's noise registry"
+  },
+  {
+   "name": "Hybrid multifractal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "refs/blender-noise.txt (registry lines): Hybrid Multifractal",
+   "why": "named multifractal sum variant from Musgrave's fractal techniques, shipped as a Blender noise type"
+  },
+  {
+   "name": "Heterogeneous multifractal",
+   "aliases": [
+    "Hetero Terrain"
+   ],
+   "judge": "heisenbug",
+   "evidence": "refs/blender-noise.txt (registry lines): Hetero Terrain",
+   "why": "Musgrave's hetero terrain multifractal, named as a noise type in Blender"
+  },
+  {
+   "name": "Voronoi crackle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "refs/blender-noise.txt (registry lines): Voronoi Crackle",
+   "why": "named crackle pattern mode of Voronoi/cellular noise in Blender"
+  }
+ ]
 }

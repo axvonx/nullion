@@ -1,0 +1,3 @@
+--- haiku call, 14s, exit 0, prompt 6879 chars, stdout 539 chars
+{"aliases": {"IPC": ["instructions per cycle"], "ref-cycles": ["reference cycles"], "LLC-loads": ["last level cache loads"], "LLC-stores": ["last level cache stores"], "LLC-load-misses": ["last level cache load misses"], "LLC-store-misses": ["last level cache store misses"], "dTLB-load-misses": ["data TLB load misses"], "dTLB-store-misses": ["data TLB store misses"], "iTLB-load-misses": ["instruction TLB load misses"], "armv8_pmuv3/inst_retired/": ["INST_RETIRED"], "armv8_pmuv3/l1d_cache_refill/": ["L1D_CACHE_REFILL"]}, "merges": []}
+stderr: usage: 4304 in, 3261 out

@@ -44,14 +44,12 @@
     "CD32",
     "Commodore CD32"
    ],
-   "judge": "leak",
-   "pin": "womm"
+   "judge": "leak"
   },
   {
    "name": "Atari Jaguar",
    "aliases": [],
-   "judge": "npe",
-   "pin": "womm"
+   "judge": "npe"
   },
   {
    "name": "3DO",
@@ -90,8 +88,7 @@
    "aliases": [
     "CD-i"
    ],
-   "judge": "leak",
-   "pin": "womm"
+   "judge": "leak"
   },
   {
    "name": "Sega Nomad",
@@ -139,8 +136,7 @@
   {
    "name": "Casio Loopy",
    "aliases": [],
-   "judge": "heisenbug",
-   "pin": "bitflip"
+   "judge": "heisenbug"
   },
   {
    "name": "Bandai Playdia",

@@ -1,0 +1,9 @@
+--- haiku call, 22s, exit 0, prompt 6214 chars, stdout 768 chars
+{"aliases": {"cat": ["concatenate"], "pwd": ["print working directory"], "sh": ["bourne shell"], "csh": ["c shell"], "ssh": ["secure shell"], "grep": ["global regular expression print"], "nohup": ["no hang up"], "od": ["octal dump"], "stty": ["set tty"], "tty": ["teletypewriter", "teletype"], "curl": ["client url"], "ldd": ["list dynamic dependencies"], "nc": ["netcat"], "vmstat": ["virtual memory statistics"], "df": ["disk free"], "du": ["disk usage"], "dmesg": ["display message", "diagnostic message"], "ftp": ["file transfer protocol"], "ps": ["process status"], "sed": ["stream editor"], "su": ["substitute user", "switch user"], "tar": ["tape archive"], "vi": ["visual editor"], "wc": ["word count"], "yacc": ["yet another compiler compiler"]}, "merges": []}
+stderr: usage: 4446 in, 4820 out
+--- haiku call, 26s, exit 0, prompt 6439 chars, stdout 98 chars
+{"aliases": {"zstd": ["zstandard"], "wg": ["wireguard"], "pkgconf": ["pkg-config"]}, "merges": []}
+stderr: usage: 4627 in, 5823 out
+--- haiku call, 14s, exit 0, prompt 6066 chars, stdout 29 chars
+{"aliases": {}, "merges": []}
+stderr: usage: 4423 in, 3118 out

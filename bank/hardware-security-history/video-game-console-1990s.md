@@ -4,7 +4,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: dra
 
 ## Off-by-one
 - Nintendo 64 | N64 (auto)
-- Super Nintendo Entertainment System | SNES | Super NES | Super Famicom | Super Nintendo (auto)
+- Super Nintendo Entertainment System | SNES | Super NES | Super Famicom | Super Nintendo | SFC (auto)
 - PlayStation | PS1 | PSX | Sony PlayStation | Sony PlayStation 1 (auto)
 
 ## Works on my machine
@@ -17,6 +17,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: dra
 - Game Boy Color | GBC | Nintendo Game Boy Color (auto)
 - Dreamcast | Sega Dreamcast (auto)
 - Game Gear | Sega Game Gear (auto)
+- Casio Loopy | Loopy (auto)
 
 ## Memory leak
 - Virtual Boy | vboy | Nintendo Virtual Boy (auto)
@@ -28,12 +29,11 @@ id: video-game-console-1990s · domain: hardware-security-history · status: dra
 - FM Towns Marty | Marty | FM Towns (auto)
 - Tiger Game.com | Game.com (auto)
 - Sega Pico | Pico (auto)
-- Neo Geo Pocket | Neo Geo Pocket Color | NGPC (auto)
+- Neo Geo Pocket | Neo Geo Pocket Color | NGPC | NGP (auto)
 - PC-FX | NEC PC-FX (auto)
 
 ## Heisenbug
 - Bandai Playdia | Playdia (auto)
-- Super A'Can (auto)
 - 3DO | 3DO Interactive Multiplayer | 3DO Multiplayer | 3DO Interactive (auto)
 - Neo Geo AES | Neo Geo Advanced Entertainment System (auto)
 - Pioneer LaserActive | LaserActive (auto)
@@ -42,7 +42,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: dra
 - Amstrad GX4000 | GX4000 (auto)
 
 ## Bit Flip
-- Casio Loopy | Loopy
+- Super A'Can | Funtech Super A'Can
 
 ## Inbox
 - Watara Supervision (suggested: race)

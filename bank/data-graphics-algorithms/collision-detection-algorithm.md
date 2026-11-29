@@ -17,7 +17,7 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - AABB tree | dynamic AABB tree | BB tree | bounding volume hierarchy | BVH | bounding box tree | bvh tree | bounding volume tree (auto)
 - quadtree (auto)
 - Möller triangle–triangle intersection test | Moller triangle-triangle test | Möller triangle-triangle intersection test (auto)
-- Binary space partitioning (auto)
+- Binary space partitioning | BSP | BSP tree (auto)
 
 ## Memory leak
 - Minkowski portal refinement | MPR (auto)
@@ -28,11 +28,11 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - Sphere tree (auto)
 
 ## Race condition
-- Bounding interval hierarchy (auto)
-- k-DOP tree (auto)
-- Cell list (auto)
+- Bounding interval hierarchy | BIH (auto)
+- k-DOP tree | DOP tree (auto)
+- Cell list | linked cell method (auto)
 - Shamos–Hoey (auto)
-- Linear BVH (auto)
+- Linear BVH | LBVH (auto)
 - Bentley–Ottmann (auto)
 - Tight-Inclusion CCD (auto)
 - Loose quadtree (auto)
@@ -55,7 +55,7 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - V-COLLIDE (auto)
 - DEEP (auto)
 - Linear octree (auto)
-- MX-CIF quadtree (auto)
+- MX-CIF quadtree | MX-CIF (auto)
 - Chipmunk BBTree (auto)
 - Chazelle–Dobkin (auto)
 

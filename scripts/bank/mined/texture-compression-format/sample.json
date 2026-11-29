@@ -1,28 +1,38 @@
 [
  {
   "name": "BC4",
-  "aliases": [],
+  "aliases": [
+   "ATI1N",
+   "LATC1"
+  ],
   "tier": "Memory leak"
  },
  {
-  "name": "VQ texture",
+  "name": "BasisLZ",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Crunch",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "PVRTC2",
+  "name": "Morton-ordered block schemes",
   "aliases": [],
-  "tier": "Race condition"
+  "tier": "Heisenbug"
  },
  {
-  "name": "RGBE",
-  "aliases": [],
-  "tier": "Race condition"
+  "name": "BC5",
+  "aliases": [
+   "ATI2N"
+  ],
+  "tier": "Memory leak"
  },
  {
-  "name": "DXN",
+  "name": "QTC",
   "aliases": [],
-  "tier": "Race condition"
+  "tier": "Memory leak"
  },
  {
   "name": "EAC",
@@ -30,14 +40,16 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "RGB9E5",
-  "aliases": [],
+  "name": "Neural Texture Compression",
+  "aliases": [
+   "NTC"
+  ],
   "tier": "Heisenbug"
  },
  {
-  "name": "XMD",
+  "name": "CMPR",
   "aliases": [],
-  "tier": "Heisenbug"
+  "tier": "Race condition"
  },
  {
   "name": "BC3",
@@ -45,14 +57,14 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "BC5",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Neural Texture Compression",
+  "name": "XMD",
   "aliases": [],
   "tier": "Heisenbug"
+ },
+ {
+  "name": "DXT4",
+  "aliases": [],
+  "tier": "Race condition"
  },
  {
   "name": "ASTC",
@@ -62,7 +74,7 @@
   "tier": "Off-by-one"
  },
  {
-  "name": "BasisLZ",
+  "name": "S2TC",
   "aliases": [],
   "tier": "Heisenbug"
  },
@@ -81,32 +93,23 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "Crunch",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "Morton-ordered block schemes",
+  "name": "RGBM",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "DXT4",
+  "name": "RGBE",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "DXT1",
-  "aliases": [
-   "BC1",
-   "S3TC DXT1",
-   "DXT"
-  ],
-  "tier": "Off-by-one"
+  "name": "GNF",
+  "aliases": [],
+  "tier": "Race condition"
  },
  {
-  "name": "UASTC",
+  "name": "DXN",
   "aliases": [],
-  "tier": "Memory leak"
+  "tier": "Race condition"
  }
 ]

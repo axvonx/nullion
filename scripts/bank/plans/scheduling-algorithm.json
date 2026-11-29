@@ -42,7 +42,10 @@
  ],
  "covers": {
   "textbook CPU": [
-   "Category:Scheduling algorithms"
+   "Category:Scheduling algorithms",
+   "refs/wikipedia-lists/Scheduling_(computing).links.txt",
+   "refs/wikipedia-lists/I_O_scheduling.links.txt",
+   "refs/wikipedia-lists/Network_scheduler.links.txt"
   ],
   "kernel CPU": [
    "torvalds/linux/tools/sched_ext",
@@ -50,35 +53,73 @@
    "src/freebsd",
    "src/windows-driver-docs",
    "kernel",
-   "Category:Scheduling algorithms"
+   "Category:Scheduling algorithms",
+   "refs/wikipedia-lists/Scheduling_(computing).links.txt",
+   "refs/wikipedia-lists/I_O_scheduling.links.txt",
+   "refs/wikipedia-lists/Network_scheduler.links.txt"
   ],
   "real-time": [
    "Category:Real-time computing",
    "Category:Scheduling algorithms",
-   "kernel"
+   "kernel",
+   "refs/wikipedia-lists/Scheduling_(computing).links.txt",
+   "refs/wikipedia-lists/I_O_scheduling.links.txt",
+   "refs/wikipedia-lists/Network_scheduler.links.txt"
   ],
   "proportional share": [
    "Category:Scheduling algorithms",
-   "torvalds/linux/net/sched"
+   "torvalds/linux/net/sched",
+   "refs/wikipedia-lists/Scheduling_(computing).links.txt",
+   "refs/wikipedia-lists/I_O_scheduling.links.txt",
+   "refs/wikipedia-lists/Network_scheduler.links.txt"
   ],
   "multiprocessor and runtime": [
    "Category:Scheduling algorithms",
-   "kernel"
+   "kernel",
+   "refs/wikipedia-lists/Scheduling_(computing).links.txt",
+   "refs/wikipedia-lists/I_O_scheduling.links.txt",
+   "refs/wikipedia-lists/Network_scheduler.links.txt"
   ],
   "disk and I/O": [
    "torvalds/linux/block",
-   "Category:Disk scheduling algorithms"
+   "Category:Disk scheduling algorithms",
+   "refs/wikipedia-lists/Scheduling_(computing).links.txt",
+   "refs/wikipedia-lists/I_O_scheduling.links.txt",
+   "refs/wikipedia-lists/Network_scheduler.links.txt"
   ],
   "packet": [
-   "torvalds/linux/net/sched"
+   "torvalds/linux/net/sched",
+   "refs/wikipedia-lists/Scheduling_(computing).links.txt",
+   "refs/wikipedia-lists/I_O_scheduling.links.txt",
+   "refs/wikipedia-lists/Network_scheduler.links.txt"
   ],
   "cluster and batch": [
-   "Category:Scheduling algorithms"
+   "Category:Scheduling algorithms",
+   "refs/wikipedia-lists/Scheduling_(computing).links.txt",
+   "refs/wikipedia-lists/I_O_scheduling.links.txt",
+   "refs/wikipedia-lists/Network_scheduler.links.txt"
   ]
  },
  "context": [
   "scheduling",
   "scheduler",
   "queue"
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Scheduling_(computing).links.txt",
+   "regex": "^(.+)$"
+  },
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/I_O_scheduling.links.txt",
+   "regex": "^(.+)$"
+  },
+  {
+   "tree": "refs",
+   "file": "wikipedia-lists/Network_scheduler.links.txt",
+   "regex": "^(.+)$"
+  }
  ]
 }

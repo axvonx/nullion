@@ -12,3 +12,6 @@ Resolved all 11 disputes in [disputed.json](file:///Users/axvon/nullion/scripts/
 - **dropped:** 0
 
 
+--- gemini via claude:claude-haiku-5-5 call, 10s, exit 0, prompt 4383 chars, stdout 566 chars
+{"files": {"scripts/bank/mined/procedural-noise-function/resolved-candidates.json": {"procedural-noise-function": [{"name": "Blender Original", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "Blender's named noise basis, a Perlin-style variant; may read as a per-engine implementation name"}, {"name": "Multifractal", "aliases": [], "judge": "race", "confidence": "low", "why": "named fractal sum noise type (Musgrave multifractal) in Blender; the bare term is generic"}]}, "scripts/bank/mined/procedural-noise-function/resolved-aliases.json": {}}}
+stderr: usage: 5139 in, 1802 out

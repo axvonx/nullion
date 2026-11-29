@@ -1,16 +1,16 @@
 # Head-recall probe: video-game-console-1990s (Name a video game console from the 1990s)
 
-28 of 31 real probe answers are playable (90%); 0 only in the Inbox; 3 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+28 of 31 real probe answers are playable (90%); 3 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
 - Sega and other handhelds: Watara Supervision, Gamate, Mega Duck
 
 ## Inbox only (rejected in play until promoted)
+- Watara Supervision
+- Gamate
+- Mega Duck
 
 ## Judged
-- Watara Supervision (×1): **to the Inbox** as Watara Supervision (race): A handheld console released in the early 1990s by Watara, sold mainly in Asia and Europe.
-- Gamate (×1): **to the Inbox** as Gamate (heisenbug): A Game Boy-style handheld console by Bit Corporation, released around 1997 in Asia.
-- Mega Duck (×1): **to the Inbox** as Mega Duck (race): A Game Boy-style handheld by Videotechnology, released in Europe in 1993.
 
 ## Covered
 - Super Nintendo Entertainment System

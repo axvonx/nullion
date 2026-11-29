@@ -45,3 +45,12 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 parser-generator: precision 85% (17/20), tier ok 16/20
 parser-generator: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py parser-generator sample  [0s, exit 0]
+parser-generator: sampled 20 of 58 unconfirmed answers -> scripts/bank/mined/parser-generator/sample.json
+
+--- haiku call, 23s, exit 0, prompt 9725 chars, stdout 3766 chars
+ Python Lex-Yacc is an expansion of the same answer. Memory leak tier is plausible for a well-known Python tool."},"Jay": {"member": true, "tier_ok": true, "why": "Known from memory as a Java yacc-style parser generator; the Wikipedia article titled Jay may be a namesake. Bare name is acceptable as a specific tool name. Heisenbug is plausible."},"Rascal": {"member": true, "tier_ok": true, "why": "Scope spec's language-workbench sub-kind names parser generation inside Rascal. Strictly it names the language, not the generator, but the spec admits it. Race condition tier fits specialists."},"Jison": {"member": true, "tier_ok": true, "why": "Known from memory as the JavaScript port of Bison, a distinct tool and not a spelling variant. Race condition tier is plausible."},"gocc": {"member": true, "tier_ok": true, "why": "Known from memory as the Go compiler-compiler, a real parser generator. The expansion Go Compiler Compiler is an alias of the same answer. Heisenbug tier fits."},"Lemon": {"member": true, "tier_ok": true, "why": "Named in the scope spec's LR sub-kinds and the Wikipedia parser-generator category. Null pointer exception matches the spec's npe example."},"Menhir": {"member": true, "tier_ok": false, "why": "Named in the scope spec's LR sub-kinds. The spec's own tier example for Menhir is npe, not heisenbug."},"LLgen": {"member": true, "tier_ok": true, "why": "Named in the scope spec's LL and recursive-descent sub-kinds. Deep-internals tier fits an obscure generator."}}
+stderr: usage: 4836 in, 5172 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py parser-generator score  [0s, exit 0]
+parser-generator: precision 100% (20/20), tier ok 18/20
+

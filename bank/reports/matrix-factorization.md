@@ -127,15 +127,51 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## matrix-factorization
+_Name a matrix factorization_
+
+Works on my machine:
+- [ ] Jordan normal form
+- [ ] interpolative decomposition
+- [ ] rank factorization
+- [ ] Crout decomposition
+- [ ] Bunch-Kaufman factorization
+- [ ] Doolittle decomposition
+- [ ] other: 
+
+Bit Flip:
+- [ ] CS decomposition
+- [ ] Takagi factorization
+- [ ] Birkhoff factorization
+- [ ] Funk SVD
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 57 |
+| harvest | done | 10 |
+| filter | done | 98 |
+| compare | done | 0 |
+| escalate | done | 35 |
+| merge | done | 9 |
+| obvious | done | 18 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | done | 28 |
+| precision | failed | 35 |
+| report | pending |  |
+
 ## Precision sample
 
-15/20 sampled answers are members (75%); 12/20 also have an acceptable tier. Not members: two-dimensional singular-value decomposition (2DSVD (Ye 2004/2005) is a projection-based image-matrix approximation, a PCA-like dimensionality reduction. The scope excludes methods that use a factorization but are not one. Close call, but it is not a named decomposition in the scope's sense.), Weyr canonical form (A similarity canonical form, not a named factorization. It is not in the scope's spectral sub-kinds, and experts do not usually call it a decomposition.), Sparse NMF (NMF with a sparsity constraint (Hoyer 2004), a constrained variant of NMF rather than a distinct named factorization. The scope lists NMF only, not its constrained variants.), Orthogonal NMF (NMF with an orthogonality constraint (Ding et al. 2006), a constrained variant of NMF rather than a distinct named factorization. Same reasoning as Sparse NMF.), Hierarchical alternating least squares (HALS) (A coordinate-descent solver for NMF (Cichocki et al.), not a distinct factorization: the object is still NMF. Close call, since ALS is a scope kind, but ALS is named there as a learned model and HALS is a solver for it.).
+18/20 sampled answers are members (90%); 12/20 also have an acceptable tier. Not members: Orthogonal NMF (A constrained variant of NMF, which is already in the bank, so it counts as a version of another answer.), Bayesian probabilistic matrix factorization (A Bayesian version of probabilistic matrix factorization, which is already in the bank, so it is a version variant of that answer.).
 
 ## Pipeline report
 
-Generated 2026-11-29 02:13 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 75% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py matrix-factorization` exited 1: matrix-factorization: below 90%; fix the source plan or the filter before approving**
+Generated 2026-11-29 16:34 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/matrix-factorization.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -151,8 +187,8 @@ Needs a human look:
 | head recall | PASS | 57/60 real probe answers playable (95%); 3 Inbox-only, 0 added to the Inbox; misses: Jordan-Chevalley decomposition, Quotient singular value decomposition, Block Cholesky decomposition (design/recall/matrix-factorization-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
 | link coverage | PASS | 31/61 answers have a verified link (51%); prompt link yes |
-| precision | FAIL | precision 75% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py matrix-factorization` exited 1: matrix-factorization: below 90%; fix the source plan or the filter before approving |
-| answer count | PASS | 61 tiered answers (roadmap admission test: at least 40) |
+| precision | PASS | 18/20 sampled answers are members (90%), 12/20 with acceptable tier |
+| answer count | PASS | 54 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
 ### Tiers
@@ -161,13 +197,13 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 0 | 0 |
 | Works on my machine | 3 | 0 |
-| Null pointer exception | 11 | 11 |
-| Memory leak | 13 | 13 |
-| Race condition | 11 | 11 |
-| Heisenbug | 22 | 22 |
+| Null pointer exception | 10 | 10 |
+| Memory leak | 10 | 10 |
+| Race condition | 9 | 9 |
+| Heisenbug | 21 | 21 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 4.
+Inbox (never accepted in play): 10.
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -209,5 +245,5 @@ Bit Flip:
 | recall | done | 0 |
 | dupes | done | 0 |
 | links | done | 28 |
-| precision | failed | 35 |
-| report | pending |  |
+| precision | done | 25 |
+| report | running |  |

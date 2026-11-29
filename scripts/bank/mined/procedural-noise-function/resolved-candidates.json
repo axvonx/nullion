@@ -1,3 +1,18 @@
 {
- "procedural-noise-function": []
+ "procedural-noise-function": [
+  {
+   "name": "Blender Original",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Blender's named noise basis, a Perlin-style variant; may read as a per-engine implementation name"
+  },
+  {
+   "name": "Multifractal",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "named fractal sum noise type (Musgrave multifractal) in Blender; the bare term is generic"
+  }
+ ]
 }

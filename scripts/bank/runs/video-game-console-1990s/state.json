@@ -33,45 +33,45 @@
   },
   "merge": {
    "status": "done",
-   "started": "2026-11-28T17:21:35+00:00",
-   "seconds": 12,
-   "finished": "2026-11-28T17:21:47+00:00"
+   "started": "2026-11-29T16:25:08+00:00",
+   "seconds": 1,
+   "finished": "2026-11-29T16:25:09+00:00"
   },
   "obvious": {
    "status": "done",
-   "started": "2026-11-28T18:27:45+00:00",
-   "seconds": 20,
-   "finished": "2026-11-28T18:28:05+00:00"
+   "started": "2026-11-29T16:25:09+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T16:25:09+00:00"
   },
   "recall": {
    "status": "done",
-   "started": "2026-11-28T18:28:05+00:00",
-   "seconds": 72,
-   "finished": "2026-11-28T18:29:17+00:00"
+   "started": "2026-11-29T16:25:09+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T16:25:09+00:00"
   },
   "dupes": {
    "status": "done",
-   "started": "2026-11-28T18:29:17+00:00",
+   "started": "2026-11-29T16:25:09+00:00",
    "seconds": 0,
-   "finished": "2026-11-28T18:29:17+00:00"
+   "finished": "2026-11-29T16:25:09+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-28T18:29:17+00:00",
-   "seconds": 19,
-   "finished": "2026-11-28T18:29:36+00:00"
+   "started": "2026-11-29T16:25:09+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T16:25:09+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-11-28T18:29:36+00:00",
-   "seconds": 12,
-   "finished": "2026-11-28T18:29:49+00:00"
+   "started": "2026-11-29T16:25:09+00:00",
+   "seconds": 14,
+   "finished": "2026-11-29T16:25:23+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-11-28T18:29:49+00:00",
+   "started": "2026-11-29T16:25:23+00:00",
    "seconds": 0,
-   "finished": "2026-11-28T18:29:49+00:00"
+   "finished": "2026-11-29T16:25:23+00:00"
   }
  },
  "gates": {
@@ -79,11 +79,6 @@
    "stage": "filter",
    "level": "pass",
    "detail": "pass A kept 27, pass B kept 10 of 1907 harvested lines"
-  },
-  "Bit Flip pin": {
-   "stage": "obvious",
-   "level": "fail",
-   "detail": "the Bit Flip 'Casio Loopy' is an obvious answer: pick a deep cut (edit the bank file's ## Bit Flip, then rerun with --from merge)"
   },
   "obvious coverage": {
    "stage": "obvious",
@@ -93,7 +88,7 @@
   "head recall": {
    "stage": "recall",
    "level": "pass",
-   "detail": "28/31 real probe answers playable (90%); 0 Inbox-only, 3 added to the Inbox; misses: Watara Supervision, Gamate, Mega Duck (design/recall/video-game-console-1990s-probe.md)"
+   "detail": "28/31 real probe answers playable (90%); 3 Inbox-only, 0 added to the Inbox; misses: Watara Supervision, Gamate, Mega Duck (design/recall/video-game-console-1990s-probe.md)"
   },
   "duplicates": {
    "stage": "dupes",
@@ -108,25 +103,13 @@
   "precision": {
    "stage": "precision",
    "level": "pass",
-   "detail": "20/20 sampled answers are members (100%), 20/20 with acceptable tier"
+   "detail": "20/20 sampled answers are members (100%), 9/20 with acceptable tier"
   }
  },
  "warnings": [
   {
    "stage": "plan",
    "text": "scripts/bank/plans/video-game-console-1990s.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
-  },
-  {
-   "stage": "merge",
-   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Casio Loopy; Atari Jaguar, Philips CD-i, Amiga CD32): the owner vets them"
-  },
-  {
-   "stage": "obvious",
-   "text": "scripts/bank/obvious-draft/video-game-console-1990s.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
-  },
-  {
-   "stage": "obvious",
-   "text": "scripts/bank/obvious-draft/video-game-console-1990s.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
   }
  ],
  "plan_origin": "llm-drafted",
@@ -153,14 +136,14 @@
    "Amiga CD32"
   ]
  },
- "merge": "26 tiered answers, 0 in the Inbox",
- "obvious_origin": "llm-drafted",
- "obvious": "video-game-console-1990s: 1 aliases, 0 new answers, 0 promoted from the Inbox",
+ "merge": "28 tiered answers, 3 in the Inbox",
+ "obvious_origin": "existing",
+ "obvious": "video-game-console-1990s: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "recall": {
   "playable": 28,
   "real": 31,
-  "inbox_only": 0,
-  "added": 3,
+  "inbox_only": 3,
+  "added": 0,
   "not_members": 0,
   "report": "design/recall/video-game-console-1990s-probe.md"
  },

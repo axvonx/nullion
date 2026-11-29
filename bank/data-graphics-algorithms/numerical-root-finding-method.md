@@ -3,7 +3,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 > Any named iterative method for finding roots of scalar equations or polynomials.
 
 ## Off-by-one
-- Newton's method | Newton-Raphson method | Newton-Raphson (auto)
+- Newton's method | Newton-Raphson method | Newton-Raphson | Newton's iteration (auto)
 
 ## Works on my machine
 - Laguerre's method
@@ -16,18 +16,18 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Fixed-point iteration | fixed-point method (auto)
 
 ## Race condition
-- Pegasus method (auto)
-- Brent's method | Brent method | Brent's algorithm | Brent's root-finding method | brent (auto)
+- Pegasus method | Pegasus algorithm (auto)
+- Brent's method | Brent method | Brent's algorithm | Brent's root-finding method | brent | Brent–Dekker method | zeroin (auto)
 
 ## Heisenbug
 - Householder's method (auto)
-- Lehmer–Schur algorithm (auto)
-- Graeffe's method (auto)
+- Lehmer–Schur algorithm | Lehmer–Schur method (auto)
+- Graeffe's method | Dandelin–Graeffe method | root-squaring method (auto)
 - Bernoulli's method (auto)
 - Sidi's generalized secant method (auto)
-- ITP method (auto)
+- ITP method | Interpolate, Truncate and Project method (auto)
 - Wilf's global bisection algorithm (auto)
-- Schröder's method (auto)
+- Schröder's method | Schroeder's method (auto)
 - rtsafe (auto)
 - Kung–Traub method (auto)
 - Jarratt's method (auto)
@@ -45,23 +45,23 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Samanskii's method (auto)
 - False position method | Regula falsi | falsepos | false position | method of false position (auto)
 - Ridders' method | Ridders' algorithm (auto)
-- Muller's method | Muller method | Muller's iteration (auto)
+- Muller's method | Muller method | Muller's iteration | Mueller's method (auto)
 - Steffensen's method | Steffenson | Steffensen method | Steffensen's iteration (auto)
 - Illinois algorithm | Illinois method | modified regula falsi (auto)
 - Halley's method | Halley method | Halley's iteration (auto)
-- Aberth method (auto)
+- Aberth method | Ehrlich–Aberth method (auto)
 - Bairstow's method (auto)
 - Quasi-Newton method | quasi-Newton (auto)
 - Newton's method for systems (auto)
 - Chandrupatla's method (auto)
 - Broyden's method | broyden (auto)
-- Powell's dogleg method | dogleg (auto)
+- Powell's dogleg method | dogleg | Powell's hybrid method (auto)
 - Newton–Krylov method (auto)
-- Inverse quadratic interpolation (auto)
-- Anderson acceleration (auto)
-- TOMS 748 (auto)
+- Inverse quadratic interpolation | IQI (auto)
+- Anderson acceleration | Anderson mixing (auto)
+- TOMS 748 | Algorithm 748 (auto)
 - Chebyshev's method (auto)
-- Aitken's delta-squared process (auto)
+- Aitken's delta-squared process | Aitken's Δ² process | Aitken acceleration (auto)
 - Ostrowski's method (auto)
 - Anderson–Björck method (auto)
 - Dekker's method (auto)

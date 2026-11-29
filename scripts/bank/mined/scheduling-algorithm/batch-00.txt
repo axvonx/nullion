@@ -230,7 +230,6 @@ Job-shop scheduling
 LOOK algorithm
 Lawler's algorithm
 Leaky bucket
-Least slack time scheduling
 Linear scheduling method
 List scheduling
 Longest-processing-time-first scheduling
@@ -257,7 +256,6 @@ Random early detection
 Rate-monotonic scheduling
 Resource starvation
 Round-robin scheduling
-Scheduling starvation
 Sequence step algorithm
 Shortest job next
 Shortest remaining time
@@ -311,13 +309,6 @@ Clinical data repository
 Cohost
 CompactDAQ
 CompactRIO
-Concurrent DOS 286
-Concurrent DOS 386
-Concurrent DOS 386/MGE
-Concurrent DOS 68K
-Concurrent DOS 86
-Concurrent DOS V60
-Concurrent DOS XM
 DEC BATCH-11/DOS-11
 DNIX
 DRYOS
@@ -332,10 +323,6 @@ Earliest deadline first scheduling
 Earliest eligible virtual deadline first scheduling
 Esterel
 FlexOS
-FlexOS 186
-FlexOS 286
-FlexOS 386
-FlexOS 68K
 FreeRTOS
 GTFS Realtime
 Gab (social network)
@@ -384,13 +371,10 @@ Priority ceiling protocol
 Priority inheritance
 QNX
 QP (framework)
-REAL/32
-REAL/NG
 REX OS
 RIOT (operating system)
 RMX (operating system)
 RSX-11
-RSX-15
 RT-11
 RT-Thread
 RTAI
@@ -398,8 +382,6 @@ RTEMS
 RTLinux
 RTX (operating system)
 RTXC Quadros
-RX116
-RX616
 Rate-monotonic scheduling
 Real Time Information Group
 Real-Time Multiprogramming Operating System
@@ -461,45 +443,744 @@ Xenomai
 YDS algorithm
 YouTube Instant
 Zephyr (operating system)
+## source: refs/wikipedia-lists/Scheduling_(computing).links.txt (registry lines)
+3.5G
+API
+Abraham Silberschatz
+Abstract factory pattern
+Action–domain–responder
+Active object
+Active record pattern
+Activity selection problem
+Adapter pattern
+Aging (scheduling)
+Alan Cox (computer programmer)
+Amiga OS
+Anti-pattern
+Architectural pattern
+Asynchronous method invocation
+Automated planning and scheduling
+Automatic control
+Balking pattern
+Batch processing
+Behavioral pattern
+Binding properties pattern
+Blackboard (design pattern)
+Booting
+Brain Fuck Scheduler
+Bridge pattern
+Broker pattern
+Builder pattern
+Bus error
+Business delegate pattern
+CPU time
+CPU-bound
+Cache thrashing
+Cambridge University Press
+Carbon (API)
+Central processing unit
+Chain-of-responsibility pattern
+Channel state information
+Christopher Alexander
+Classic Mac OS
+Command pattern
+Command-line interface
+Comparison of operating systems
+Comparison of user features of operating systems
+Completely Fair Scheduler
+Composite entity pattern
+Composite pattern
+Composition over inheritance
+Computer architecture
+Computer cluster
+Computer multitasking
+Computer network
+Computer networks
+Computer performance
+Computing
+Con Kolivas
+Concurrency pattern
+Concurrent computing
+Context (computing)
+Context switch
+Cooperative multitasking
+Cooperative scheduler
+Coscheduling
+Creational pattern
+Cyclic executive
+Data access object
+Data transfer object
+Deadline-monotonic scheduling
+Decorator pattern
+Defragmentation
+Delegation pattern
+Demand paging
+Dependency injection
+Design Patterns
+Device Management
+Device driver
+Device file
+Disk operating system
+Disk partitioning
+Distributed operating system
+Doi (identifier)
+Double-checked locking
+Douglas C. Schmidt
+Dynamic channel allocation
+Dynamic priority scheduling
+EBPF
+Earliest deadline first scheduling
+Earliest eligible virtual deadline first scheduling
+Embedded operating system
+Embedded system
+Enterprise Integration Patterns
+Entity component system
+Erich Gamma
+Execution model
+Exokernel
+Expansion card
+FIFO (computing and electronics)
+Facade pattern
+Factory method pattern
+Fair queuing
+Fair-share scheduling
+File attribute
+File system
+Fixed-priority pre-emptive scheduling
+Flow-shop scheduling
+Flyweight pattern
+Foreground-background
+Forensic software engineering
+FreeBSD
+Frequency-domain equalization
+Front controller
+Gang scheduling
+General protection fault
+Generalized foreground-background
+Grady Booch
+Guard (computer science)
+Guarded suspension
+Guowang Miao
+HSDPA
+Hard disk drive
+Hardware abstraction
+Hexagonal architecture (software)
+Highest response ratio next
+History of operating systems
+Hobbyist operating system
+Hybrid kernel
+I/O scheduling
+I/O-bound
+ISBN (identifier)
+Identity map pattern
+Ingo Molnar
+Ingo Molnár
+Inode
+Inter-process communication
+Intercepting filter pattern
+Interceptor pattern
+Interpreter pattern
+Interrupt
+Interruptible operating system
+Inversion of control
+Iterator pattern
+JSP model 2 architecture
+Jim Coplien
+Job scheduler
+Job-shop scheduling
+John Vlissides
+Join-pattern
+Journaling file system
+Just enough operating system
+Kent Beck
+Kernel (operating system)
+Kernel space
+LTE Advanced
+LWN.net
+Latency (engineering)
+Lazy loading
+Least slack time scheduling
+Linda Rising
+Linux
+Linux distributions
+Linux kernel
+Linux kernel packet scheduler
+List of operating systems
+Live CD
+Live USB
+Load balancing (computing)
+Loadable kernel module
+Lock (computer science)
+Lottery scheduling
+MS-DOS
+Mac OS 9
+MacOS
+Makespan
+Martin Fowler (software engineer)
+Max-min fair
+Maximum throughput scheduling
+Mediator pattern
+Memento pattern
+Memory management (operating systems)
+Memory paging
+Memory protection
+Method chaining
+Microkernel
+Mobile operating system
+Mock object
+Model–view–controller
+Model–view–presenter
+Model–view–viewmodel
+Monitor (synchronization)
+Monolithic kernel
+Multikernel
+Multilevel feedback queue
+Multilevel queue
+Multitier architecture
+Naked objects
+NetBSD
+Network operating system
+Network scheduler
+Nice (Unix)
+Non-volatile memory
+Nonpreemptive multitasking
+Null object pattern
+O(1) scheduler
+O(n) scheduler
+OFDMA
+OS/360
+Object pool pattern
+Object-oriented operating system
+Observer pattern
+Open-shop scheduling
+Operating system
+Packet network
+Packet-switched
+Page fault
+Paging
+Phoronix
+Portland Pattern Repository
+Preboot Execution Environment
+Preemption (computing)
+Print spooler
+Priority inversion
+Proactor pattern
+Process (computing)
+Process Contention Scope
+Process control block
+Process management (computing)
+Process scheduler
+Process states
+Processor affinity
+Proportional share scheduling
+Proportional-fair scheduling
+Protection ring
+Prototype pattern
+Proxy pattern
+Publish–subscribe pattern
+Quality of service
+Quality-of-service
+Queuing theory
+Ralph Johnson (computer scientist)
+Raphael Finkel
+Rate-monotonic scheduling
+Reactor pattern
+Readers–writer lock
+Real-time computing
+Real-time operating system
+Red–black tree
+Render farm
+Resource starvation
+Response time (technology)
+Robert C. Martin
+Robotics
+Rotating Staircase Deadline
+Round-robin scheduling
+Router (computing)
+Rump kernel
+Run queue
+S2CID (identifier)
+SCHED DEADLINE
+SCHED FIFO
+SCHED NORMAL
+SUSE Linux Enterprise Server
+Scheduled-task pattern
+Scheduler pattern
+Scheduling (disambiguation)
+Scheduling (production processes)
+Segmentation fault
+Semaphore (programming)
+Servant (design pattern)
+Service locator pattern
+Shared memory
+Shell (computing)
+Shortest job first
+Shortest job next
+Shortest remaining time
+Singleton pattern
+Software design pattern
+Solaris (operating system)
+Specification pattern
+Starvation (computer science)
+State (computer science)
+State pattern
+Statistical multiplexing
+Statistical time-division multiplexing
+Stochastic scheduling
+Strategy pattern
+Stride scheduling
+Structural pattern
+Supercomputer
+Supercomputer operating system
+Symmetric multiprocessing
+System call
+System resource
+System spectral efficiency
+Task (computing)
+Telecommunications link
+Template method pattern
+The Hillside Group
+Thread (computer science)
+Thread (computing)
+Thread control block
+Thread pool
+Thread-local storage
+Throughput
+Time Stamp Counter
+Time limit
+Time-sharing
+Time-utility function
+Timeline of operating systems
+Traffic flow (computer networking)
+Turnaround time
+Twin pattern
+Two-level scheduling
+Type Tunnel pattern
+Unikernel
+Usage share of operating systems
+User interface
+User space and kernel space
+Userspace
+Vertical slice
+Virtual file system
+Virtual memory
+Virtual tape library
+Visitor pattern
+Vkernel
+Ward Cunningham
+Wayback Machine
+Weighted fair queuing
+Windows 3.1x
+Windows 95
+Windows 98
+Windows Me
+Windows NT
+Windows NT processor scheduling
+Windows Task Scheduler
+Windows Vista
+Work-conserving scheduler
+Workload Manager
+YDS algorithm
+## source: refs/wikipedia-lists/I_O_scheduling.links.txt (registry lines)
+Access Time
+Anticipatory scheduling
+Completely Fair Queuing
+Deadline scheduler
+Disk head
+Disk seek
+Elevator algorithm
+FIFO (computing and electronics)
+FSCAN
+Hard disk drive
+ISBN (identifier)
+Input/output
+LIFO (computing)
+Linux kernel
+N-Step-SCAN
+Native Command Queuing
+Noop scheduler
+Operating system
+Process (computing)
+Process management (computing)
+Robert Love
+Scheduling (computing)
+Scheduling (production processes)
+Shortest seek first
+Tagged Command Queuing
+Volume (computing)
+## source: refs/wikipedia-lists/Network_scheduler.links.txt (registry lines)
+ACM Computing Classification System
+ALTQ
+Active queue management
+Algorithm
+Algorithm design
+Algorithmic efficiency
+Analysis of algorithms
+Application security
+Arbiter (electronics)
+Artificial intelligence
+Augmented reality
+Automata theory
+Automated planning and scheduling
+BSD
+Berkeley Packet Filter
+Buffer (telecommunication)
+Bufferbloat
+Class-based queueing
+CoDel
+Common Applications Kept Enhanced
+Communication protocol
+Compiler construction
+Computability theory
+Computational biology
+Computational chemistry
+Computational complexity
+Computational complexity theory
+Computational engineering
+Computational geometry
+Computational intelligence
+Computational mathematics
+Computational physics
+Computational problem
+Computational social science
+Computer accessibility
+Computer animation
+Computer architecture
+Computer data storage
+Computer graphics
+Computer hardware
+Computer network
+Computer science
+Computer security
+Computer vision
+Computing
+Computing platform
+Concurrency (computer science)
+Concurrent computing
+Control flow
+Control theory
+Credit-based fair queuing
+Cross-validation (statistics)
+Cryptography
+Cyber-physical system
+Cyberwarfare
+Data buffer
+Data mining
+Database
+Decision support system
+Deficit round robin
+Dependability
+Differentiated services
+Digital art
+Digital library
+Digital marketing
+Discrete mathematics
+Distributed artificial intelligence
+Distributed computing
+Document management system
+Domain-specific language
+E-commerce
+EBPF
+Educational technology
+Electronic design automation
+Electronic publishing
+Electronic voting
+Embedded system
+Enhanced Transmission Selection
+Enterprise information system
+Enterprise software
+Extended reality
+FIFO (computing and electronics)
+FQ-CoDel
+Fair queuing
+Fault tolerance
+Form factor (design)
+Formal language
+Formal methods
+Free and open-source software
+Generic cell rate algorithm
+Geographic information system
+Graphics processing unit
+Green computing
+Hardware acceleration
+Hardware security
+Health informatics
+Hierarchical Token Bucket
+Hierarchical fair-service curve
+Human-centered computing
+Human–computer interaction
+Ifconfig
+Image compression
+Industrial process control
+Information retrieval
+Information security
+Information system
+Information theory
+Integrated circuit
+Integrated development environment
+Integrated services
+Interaction design
+Interpreter (computing)
+Intrusion detection system
+Iproute2
+Kernel.org
+Knowledge representation and reasoning
+LLVM
+LWN.net
+Library (computing)
+Linux kernel
+Linux kernel module
+List of computer size categories
+Logic in computer science
+Machine learning
+Mathematical analysis
+Mathematical logic
+Mathematical optimization
+Mathematical software
+Middleware
+Mobile computing
+Model of computation
+Modeling language
+Multi-task learning
+Multimedia database
+Multiprocessing
+Multithreading (computer architecture)
+Natural language processing
+Netem
+Netfilter
+Network architecture
+Network congestion
+Network interface controller
+Network latency
+Network packet
+Network performance
+Network security
+Network service
+Network traffic control
+Networking hardware
+Nftables
+Node (networking)
+Numerical analysis
+Open source
+OpenWrt
+Operating system
+Operations research
+Outline of computer science
+Packet delay variation
+Packet loss
+Packet switching
+Parallel computing
+Peripheral
+Philosophy of artificial intelligence
+Photograph manipulation
+Printed circuit board
+Probability
+Processor (computing)
+Programming language
+Programming language theory
+Programming paradigm
+Programming team
+Programming tool
+Protocol stack
+Quality of service
+Quantum computing
+Queue (abstract data type)
+Queueing theory
+Random early detection
+Randomized algorithm
+Real-time computing
+Reinforcement learning
+Rendering (computer graphics)
+Requirements analysis
+Ring buffer
+Scheduling (computing)
+Scheduling algorithm
+Security hacker
+Security service (telecommunication)
+Semantics (computer science)
+Social computing
+Social software
+Software configuration management
+Software construction
+Software deployment
+Software design
+Software development
+Software development process
+Software engineering
+Software framework
+Software maintenance
+Software quality
+Software repository
+Solid modeling
+Statistical time-division multiplexing
+Statistics
+Stochastic computing
+Stochastic fair Blue
+Supervised learning
+System on a chip
+Systemd
+Tc (Linux)
+Theoretical computer science
+Theory of computation
+Token Bucket Filter
+Traffic classification
+Traffic flow (computer networking)
+Traffic shaping
+Type of service
+Ubiquitous computing
+Unsupervised learning
+Very-large-scale integration
+Video game
+Virtual machine
+Virtual reality
+Visualization (graphics)
+Wireless sensor network
+Word processor
+World Wide Web
 ## source: kernel (head nouns: scheduler, scheduling, scheduling algorithm, scheduling policy, queueing discipline, queue discipline)
-     8  io scheduler
-     6  aware scheduling
-     5  group scheduling
-     5  cpu scheduler
-     5  energy aware scheduling
-     5  real-time scheduling
-     4  since scheduler
-     4  o scheduler
-     4  packet scheduler
+    17  ip_vs_scheduler
+    16  unregister_ip_vs_scheduler
+    16  register_ip_vs_scheduler
+    15  io scheduler
+    12  packet scheduler
+    12  o scheduler
+     8  bpf scheduler
+     8  core scheduling
+     8  aware scheduling
+     7  group scheduling
+     7  real-time scheduling
+     6  SYSTEM_SCHEDULING
+     6  fair scheduler
+     6  cpu scheduler
+     6  extensible scheduler
+     5  connection scheduling
+     5  responsible scheduling
+     5  realtime scheduling
+     5  inside scheduler
+     5  bpf extensible scheduler
+     5  since scheduler
+     4  packet scheduling
+     4  connection scheduler
+     4  least connection scheduling
+     4  least-connection scheduling
+     4  are scheduling
+     4  within scheduler
+     4  next scheduling
+     4  further scheduler
+     4  deadline scheduling
+     4  kernel scheduler
+     4  core scheduler
+     4  task scheduling
+     4  root scheduler
+     4  cpu scheduling
+     4  through scheduler
      4  linux scheduler
-     4  fair scheduler
+     3  priority scheduler
+     3  hashing scheduling
+     3  next scheduler
+     3  o scheduling
+     3  lets scheduler
+     3  tell scheduler
+     3  enter scheduler
+     3  special scheduling
+     3  calling scheduler
+     3  notify scheduler
+     3  used scheduling
+     3  hierarchical scheduling
+     3  under scheduler
      3  access scheduler
      3  drm scheduler
      3  microengine scheduler
-     3  through scheduler
      3  capacity-aware scheduling
-     3  realtime scheduling
      3  system scheduler
-     3  cfs scheduler
-     3  deadline scheduling
-     3  core scheduling
-     3  core scheduler
-     3  kernel scheduler
-     3  task scheduling
      3  where scheduling
      3  allows scheduler
-     3  within scheduler
-     3  completely fair scheduler
-     2  enter scheduler
+     2  up scheduler
+     2  dev_init_scheduler
+     2  taken scheduling
+     2  available scheduler
+     2  mptcp_get_scheduler
+     2  priority based scheduling
+     2  based scheduling
+     2  round-robin scheduler
+     2  least connection scheduler
+     2  ipvs scheduler
+     2  expected delay scheduling
+     2  delay scheduling
+     2  queue scheduling
+     2  lookup scheduler
+     2  ip_vs_bind_scheduler
+     2  ip_vs_unbind_scheduler
+     2  hashing scheduler
+     2  wait scheduling
+     2  work scheduling
+     2  done scheduler
+     2  SCTP_STREAM_SCHEDULER
+     2  drr scheduler
+     2  setting scheduling
+     2  idle scheduling
+     2  best-effort scheduling
+     2  request scheduler
+     2  hardware scheduling
+     2  inform scheduler
+     2  sched_dl scheduling
+     2  actual scheduling
+     2  transient scheduler
+     2  keep scheduler
+     2  against scheduler
+     2  perform scheduler
+     2  stops scheduling
+     2  used scheduler
+     2  behaving bpf scheduler
+     2  sure scheduler
+     2  re scheduler
+     2  affect scheduling
+     2  avoiding further scheduler
+     2  cache aware scheduling
+     2  cache-aware scheduling
+     2  class scheduler
+     2  normal scheduling
+     2  scx scheduler
+     2  normal scheduler
+     2  adaptive scheduling
+     2  what scheduler
+     2  up scheduling
+     2  but scheduler
+     2  parent scheduler
+     2  current scheduling
+     2  sched_ext scheduler
+     2  fifo scheduling
+     2  at scheduler
+     2  selected scheduling
+     2  different scheduler
+     2  cid-form scheduler
+     2  running scheduling
+     2  loaded scheduler
+     2  including scheduler
+     2  done scheduling
+     2  underlying scheduler
+     2  force scheduling
+     2  once scheduler
+     2  in-kernel scheduling
+     2  ask scheduler
+     2  set scheduling
+     2  mode scheduler
+     2  disable scheduler
+     2  previous scheduler
+     2  bfq scheduling
+     2  clear scheduler
+     2  blk-mq scheduling
+     2  deadline io scheduler
+     2  none scheduler
+     2  internal scheduler
+     2  between scheduler
      2  index scheduler
-     2  gpu scheduler
      2  gpu_scheduler
+     2  gpu scheduler
      2  well scheduling
      2  fair-class scheduler
-     2  bpf scheduler
      2  make scheduling
      2  remote scheduler
-     2  priority scheduling
      2  enables scheduler
      2  directly scheduler
      2  energy-aware scheduling
@@ -508,37 +1189,32 @@ Zephyr (operating system)
      2  stop scheduler
      2  batch scheduler
      2  job scheduling
-     2  next scheduling
-     2  used scheduling
      2  transmit scheduler
-     2  hierarchical scheduling
      2  into scheduler
      2  capacity aware scheduling
      2  how scheduler
-     2  real-time group scheduling
      2  edf scheduler
+     2  real-time group scheduling
      2  hierarchy scheduler
-     2  under scheduler
      2  through scheduling
      2  sched_fifo scheduling
      2  otherwise scheduler
      2  example scheduler
      2  switching scheduler
-     2  excessive scheduling
      2  avoid excessive scheduling
+     2  excessive scheduling
      2  kernel scheduling
      2  allowing scheduler
      2  linux kernel scheduler
      2  Noop_scheduler
-     2  cpu scheduling
      2  kyber scheduler
 ## source: src/freebsd (head nouns: scheduler, scheduling, scheduling algorithm, scheduling policy, queueing discipline, queue discipline)
      3  thread scheduling
      3  xr scheduler
      2  set scheduling
 ## source: src/windows-driver-docs (head nouns: scheduler, scheduling, scheduling algorithm, scheduling policy, queueing discipline, queue discipline)
-     2  adjust scheduling
      2  begin scheduling
+     2  adjust scheduling
      2  started scheduling
 ## source: src/win32 (head nouns: scheduler, scheduling, scheduling algorithm, scheduling policy, queueing discipline, queue discipline)
      2  task scheduler

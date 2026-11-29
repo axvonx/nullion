@@ -14,7 +14,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: draft
 - dictionary encoding | dictionary compression | dictionary | dict encoding (auto)
 - delta encoding | delta | delta coding | delta compression (auto)
 - frame of reference | FOR (auto)
-- Front coding (auto)
+- Front coding | incremental encoding (auto)
 - Byte stream split (auto)
 - Delta-length byte array (auto)
 - Simple-8b (auto)
@@ -22,7 +22,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: draft
 ## Memory leak
 - patched frame of reference | PFOR (auto)
 - double delta encoding | DoubleDelta (auto)
-- Variable-byte encoding (auto)
+- Variable-byte encoding | VByte (auto)
 - RLE/bit-packing hybrid (auto)
 - Elias-Fano (auto)
 - Bitshuffle (auto)
@@ -30,8 +30,8 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: draft
 - Run-end encoding (auto)
 
 ## Race condition
-- ALP (auto)
-- Pco (auto)
+- ALP | Adaptive Lossless floating-Point (auto)
+- Pco | pcodec (auto)
 - FFOR | fused frame of reference (auto)
 - Delta-of-delta encoding (auto)
 - ORC RLE v2 (auto)
@@ -57,11 +57,11 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: draft
 - Group varint (auto)
 - Varint-G8IU (auto)
 - Varint-SU (auto)
-- Rice coding (auto)
+- Rice coding | Golomb-Rice (auto)
 - Simple16 (auto)
 - NewPFD (auto)
 - OptPFD (auto)
-- SIMD-BP128 (auto)
+- SIMD-BP128 | BP128 (auto)
 - BitWeaving (auto)
 
 ## Bit Flip

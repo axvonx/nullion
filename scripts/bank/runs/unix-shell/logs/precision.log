@@ -43,3 +43,12 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 unix-shell: precision 85% (17/20), tier ok 15/20
 unix-shell: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-shell sample  [0s, exit 0]
+unix-shell: sampled 20 of 37 unconfirmed answers -> scripts/bank/mined/unix-shell/sample.json
+
+--- haiku call, 19s, exit 0, prompt 11455 chars, stdout 3438 chars
+pology shells/yash confirms it."}, "zsh": {"member": true, "tier_ok": true, "why": "Named in the scope spec's Modern interactive list and off-by-one examples; the Wikipedia article 'Z shell' supports it."}, "ash": {"member": true, "tier_ok": true, "why": "Named in the scope spec's Bourne family and npe examples; Repology opensuse System/Shells confirms it."}, "rush": {"member": true, "tier_ok": false, "why": "Real restricted shell: Repology shells/rush confirms it. Niche, so heisenbug is too deep; race fits better."}, "pdksh": {"member": true, "tier_ok": true, "why": "Named in the scope spec's Korn family and race examples; Repology shells/pdksh confirms it."}, "oksh": {"member": true, "tier_ok": true, "why": "Named in the scope spec's Korn family and race examples; Repology shells/oksh confirms it."}, "bash": {"member": true, "tier_ok": true, "why": "Named in the scope spec's Bourne family and off-by-one examples; Repology shells/bash confirms it."}, "Oils": {"member": true, "tier_ok": true, "why": "The project name of the Oil shell, which the scope spec lists (osh and ysh from Oil) with race examples; Repology shells/oils confirms it."}, "v7sh": {"member": true, "tier_ok": true, "why": "A historical Unix Bourne-family shell (Version 7): Repology shells/v7sh confirms it. Deep internals, so heisenbug is plausible."}, "scsh": {"member": true, "tier_ok": true, "why": "Named in the scope spec as the Scheme shell and a leak example; Repology opensuse System/Shells confirms it."}}
+stderr: usage: 5524 in, 4344 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-shell score  [0s, exit 0]
+unix-shell: precision 100% (20/20), tier ok 15/20
+

@@ -1,102 +1,102 @@
 {
- "Neo Geo AES": {
+ "Virtual Boy": {
   "member": true,
-  "tier_ok": true,
-  "why": "1990 home console that plays game software; scope lists it as an npe example."
+  "tier_ok": false,
+  "why": "1995 tabletop console named in scope; the MAME source line 'vboy' and the Wikipedia article confirm it. The spec's example tier is npe, not memory leak."
  },
- "Game Gear": {
+ "Game Boy Color": {
   "member": true,
   "tier_ok": true,
-  "why": "1990 Sega handheld console; scope lists it as an off-by-one example."
+  "why": "1998 handheld with its own name, distinct from the Game Boy Pocket revision; the Wikipedia article confirms it exists. Null pointer exception is a plausible tier."
  },
- "Tiger Game.com": {
+ "PC-FX": {
   "member": true,
-  "tier_ok": true,
-  "why": "1997 handheld console; scope lists it as a race example."
- },
- "Neo Geo CD": {
-  "member": true,
-  "tier_ok": true,
-  "why": "1994 home console version of the Neo Geo; scope lists it as a leak example."
- },
- "Neo Geo Pocket": {
-  "member": true,
-  "tier_ok": true,
-  "why": "1998 handheld console with its own name; falls under the handheld In rule. Race is a fair tier for a niche handheld, though the scope gives no example."
- },
- "Sega Nomad": {
-  "member": true,
-  "tier_ok": true,
-  "why": "1995 portable Mega Drive console; scope lists it as a leak example."
- },
- "Super Nintendo Entertainment System": {
-  "member": true,
-  "tier_ok": true,
-  "why": "1990 home console; scope lists it as an off-by-one example."
- },
- "Bandai Playdia": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Mid-1990s Japanese CD console; scope lists it as a heisenbug example."
- },
- "Dreamcast": {
-  "member": true,
-  "tier_ok": true,
-  "why": "1998 Sega home console; scope lists it as an off-by-one example."
- },
- "Sega Saturn": {
-  "member": true,
-  "tier_ok": true,
-  "why": "1994 home console; scope lists it as an npe example."
- },
- "3DO": {
-  "member": true,
-  "tier_ok": true,
-  "why": "1993 CD-based home console; scope lists it as an npe example."
- },
- "Sega Pico": {
-  "member": true,
-  "tier_ok": true,
-  "why": "1993 educational console; scope lists it as a race example."
- },
- "Pioneer LaserActive": {
-  "member": true,
-  "tier_ok": true,
-  "why": "1993 laserdisc-based home console; scope lists it as a leak example."
+  "tier_ok": false,
+  "why": "1994 Japanese console named in scope; the Wikipedia article confirms it. The spec's example tier is heisenbug, not race condition."
  },
  "FM Towns Marty": {
   "member": true,
   "tier_ok": true,
-  "why": "1993 Japanese console; scope lists it as a race example."
+  "why": "1993 console named in scope's Japanese-market list; the Wikipedia article confirms it. Race condition matches the spec's example."
  },
- "PlayStation": {
+ "Pioneer LaserActive": {
+  "member": true,
+  "tier_ok": false,
+  "why": "1993 multimedia console named in scope; the Wikipedia article confirms it. The spec's example tier is leak, not heisenbug."
+ },
+ "Tiger Game.com": {
   "member": true,
   "tier_ok": true,
-  "why": "1994 home console; scope lists it as an off-by-one example."
+  "why": "1997 handheld named in scope; the Wikipedia article confirms it. Race condition matches the spec's example."
  },
- "Amstrad GX4000": {
+ "Super Nintendo Entertainment System": {
   "member": true,
   "tier_ok": true,
-  "why": "1990 console from a commercial failure; scope lists it as a race example."
+  "why": "1990 console; MAME 'snes' source lines and the Wikipedia article confirm it. Off-by-one matches the spec's example."
  },
- "Virtual Boy": {
+ "Sega Nomad": {
+  "member": true,
+  "tier_ok": false,
+  "why": "1995 handheld named in scope; the Wikipedia article 'Genesis Nomad' covers it. The spec's example tier is leak, not heisenbug."
+ },
+ "Sega Saturn": {
   "member": true,
   "tier_ok": true,
-  "why": "1995 tabletop console; scope lists it as an npe example."
+  "why": "1994 console; the libretro 'Sega - Saturn' line and the Wikipedia article confirm it. Null pointer exception matches the spec's example."
  },
- "Super A'Can": {
+ "Dreamcast": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Console released 1998 in Japan and 1999 elsewhere, named in scope; the Wikipedia article confirms it. The spec's example tier is off-by-one, not null pointer exception."
+ },
+ "Casio Loopy": {
+  "member": true,
+  "tier_ok": false,
+  "why": "1995 Japanese console named in scope; the Wikipedia article confirms it. The spec's example tier is heisenbug, not null pointer exception."
+ },
+ "Bandai Playdia": {
   "member": true,
   "tier_ok": true,
-  "why": "1994 niche console from Taiwan and Hong Kong; scope lists it as a heisenbug example."
- },
- "PC-FX": {
-  "member": true,
-  "tier_ok": true,
-  "why": "1994 Japanese PC-hybrid console; scope lists it as a heisenbug example."
+  "why": "1994 Japanese console named in scope; the Wikipedia article confirms it. Heisenbug matches the spec's example."
  },
  "WonderSwan": {
   "member": true,
   "tier_ok": true,
-  "why": "1999 Bandai handheld console; in scope. Race is a fair tier for a niche handheld."
+  "why": "1999 Bandai handheld, a console with its own name; the Wikipedia article confirms it. Memory leak is a plausible tier for enthusiasts and domain people."
+ },
+ "Neo Geo Pocket": {
+  "member": true,
+  "tier_ok": true,
+  "why": "1998 handheld with its own name; the Wikipedia article confirms it. The 'Neo Geo Pocket Color' alias is a revision name, so the entry stands. Race condition is plausible for specialists."
+ },
+ "PlayStation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "1994 console; the Wikipedia article confirms it. The libretro lines cited name PlayStation 3 and Minis, not this console, so the article is the real evidence. Off-by-one matches the spec's example."
+ },
+ "3DO": {
+  "member": true,
+  "tier_ok": false,
+  "why": "1993 console under its maker's brand, named in scope; the Wikipedia article confirms it. The spec's example tier is null pointer exception, not heisenbug."
+ },
+ "Game Gear": {
+  "member": true,
+  "tier_ok": false,
+  "why": "1990 Sega handheld named in scope; the Wikipedia article confirms it. The spec's example tier is off-by-one, not null pointer exception."
+ },
+ "Amstrad GX4000": {
+  "member": true,
+  "tier_ok": false,
+  "why": "1990 console named in scope; the Wikipedia article confirms it. The spec's example tier is race condition, not heisenbug."
+ },
+ "Neo Geo CD": {
+  "member": true,
+  "tier_ok": false,
+  "why": "1994 home console named in scope; the Wikipedia article confirms it. The spec's example tier is leak, not heisenbug."
+ },
+ "Neo Geo AES": {
+  "member": true,
+  "tier_ok": false,
+  "why": "1990 home console named in scope; the Neo Geo article and the SNK file-name line confirm it. The spec's example tier is null pointer exception, not heisenbug."
  }
 }

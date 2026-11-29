@@ -24,10 +24,10 @@ id: simd-extension · domain: hardware-security-history · status: draft
 - VIS | Visual Instruction Set | SPARC VIS (auto)
 
 ## Memory leak
-- SSE3 | Streaming SIMD Extensions 3 (auto)
+- SSE3 | Streaming SIMD Extensions 3 | Prescott New Instructions | PNI (auto)
 - SSE4.1 | Streaming SIMD Extensions 4.1 (auto)
 - RVV | RISC-V vector extension | V extension (auto)
-- Helium | MVE (auto)
+- Helium | MVE | M-Profile Vector Extension (auto)
 
 ## Race condition
 - SSSE3 | Supplemental SSE3 | Supplemental Streaming SIMD Extensions 3 (auto)
@@ -46,8 +46,8 @@ id: simd-extension · domain: hardware-security-history · status: draft
 - HVX | Hexagon HVX (auto)
 - SVE2 (auto)
 - AVX10.2 (auto)
-- Enhanced 3DNow! (auto)
-- SPE (auto)
+- Enhanced 3DNow! | 3DNow+ (auto)
+- SPE | Signal Processing Engine | PowerPC SPE (auto)
 
 ## Heisenbug
 - SSE5 (auto)
@@ -70,12 +70,12 @@ id: simd-extension · domain: hardware-security-history · status: draft
 - AVX-NE-CONVERT (auto)
 - XTheadVector (auto)
 - SSE4A (auto)
-- I8MM (auto)
+- I8MM | Int8 Matrix Multiplication (auto)
 - F16C (auto)
 - AVX512-BMM (auto)
-- Zvbb (auto)
+- Zvbb | Vector Basic Bit-manipulation (auto)
 - Zvfh (auto)
-- IMCI (auto)
+- IMCI | Initial Many Core Instructions (auto)
 - VIS 2.0 | VIS2 (auto)
 - VIS 3.0 | VIS3 (auto)
 - Zvkned (auto)

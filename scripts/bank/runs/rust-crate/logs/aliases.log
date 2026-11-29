@@ -1,0 +1,18 @@
+--- haiku call, 59s, exit 0, prompt 16951 chars, stdout 29 chars
+{"aliases": {}, "merges": []}
+stderr: usage: 9741 in, 13991 out
+--- haiku call, 28s, exit 0, prompt 17015 chars, stdout 48 chars
+{"aliases": {"zmq": ["rust-zmq"]}, "merges": []}
+stderr: usage: 9803 in, 6681 out
+--- haiku call, 39s, exit 0, prompt 17527 chars, stdout 71 chars
+{"aliases": {"hickory-resolver": ["trust-dns-resolver"]}, "merges": []}
+stderr: usage: 10122 in, 9640 out
+--- haiku call, 58s, exit 0, prompt 17404 chars, stdout 29 chars
+{"aliases": {}, "merges": []}
+stderr: usage: 9980 in, 14956 out
+--- haiku call, 35s, exit 0, prompt 17332 chars, stdout 151 chars
+{"aliases": {"rfd": ["rusty file dialogs"], "cpal": ["cross-platform audio library"], "gix": ["gitoxide"], "ratatui": ["tui-rs", "tui"]}, "merges": []}
+stderr: usage: 9924 in, 8074 out
+--- haiku call, 26s, exit 0, prompt 17122 chars, stdout 49 chars
+{"aliases": {"russh": ["thrussh"]}, "merges": []}
+stderr: usage: 9821 in, 5958 out

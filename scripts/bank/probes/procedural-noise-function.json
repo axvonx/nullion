@@ -1,0 +1,213 @@
+[
+ {
+  "name": "Perlin noise",
+  "aliases": [
+   "Perlin",
+   "classic Perlin noise"
+  ],
+  "sub_kind": "gradient noise",
+  "depth": "common"
+ },
+ {
+  "name": "Simplex noise",
+  "aliases": [
+   "Simplex",
+   "Perlin simplex noise"
+  ],
+  "sub_kind": "gradient noise",
+  "depth": "common"
+ },
+ {
+  "name": "Improved Perlin noise",
+  "aliases": [
+   "Perlin 2002",
+   "improved Perlin",
+   "Perlin improved noise"
+  ],
+  "sub_kind": "gradient noise",
+  "depth": "common"
+ },
+ {
+  "name": "OpenSimplex noise",
+  "aliases": [
+   "OpenSimplex",
+   "Open simplex",
+   "OS noise"
+  ],
+  "sub_kind": "gradient noise",
+  "depth": "common"
+ },
+ {
+  "name": "OpenSimplex2",
+  "aliases": [
+   "OpenSimplex 2",
+   "OS2",
+   "OpenSimplex2 noise"
+  ],
+  "sub_kind": "gradient noise",
+  "depth": "common"
+ },
+ {
+  "name": "Worley noise",
+  "aliases": [
+   "Worley",
+   "Steven Worley noise",
+   "cellular noise"
+  ],
+  "sub_kind": "cellular noise",
+  "depth": "common"
+ },
+ {
+  "name": "Voronoi noise",
+  "aliases": [
+   "Voronoi",
+   "Voronoi cellular noise"
+  ],
+  "sub_kind": "cellular noise",
+  "depth": "common"
+ },
+ {
+  "name": "Value noise",
+  "aliases": [
+   "value noise"
+  ],
+  "sub_kind": "value noise",
+  "depth": "common"
+ },
+ {
+  "name": "fBm",
+  "aliases": [
+   "fractional Brownian motion",
+   "fractal Brownian motion",
+   "fBm noise"
+  ],
+  "sub_kind": "fractal and sum variants",
+  "depth": "common"
+ },
+ {
+  "name": "Turbulence",
+  "aliases": [
+   "Perlin turbulence",
+   "turbulence noise"
+  ],
+  "sub_kind": "fractal and sum variants",
+  "depth": "common"
+ },
+ {
+  "name": "Ridged multifractal",
+  "aliases": [
+   "ridged noise",
+   "RidgedMF",
+   "Musgrave ridged multifractal"
+  ],
+  "sub_kind": "fractal and sum variants",
+  "depth": "common"
+ },
+ {
+  "name": "Domain warping",
+  "aliases": [
+   "domain warped noise",
+   "warped noise",
+   "domain warp"
+  ],
+  "sub_kind": "fractal and sum variants",
+  "depth": "common"
+ },
+ {
+  "name": "Wavelet noise",
+  "aliases": [
+   "Cook DeRose wavelet noise",
+   "wavelet noise 2005"
+  ],
+  "sub_kind": "wavelet and sparse-convolution noise",
+  "depth": "common"
+ },
+ {
+  "name": "Gabor noise",
+  "aliases": [
+   "Lagae Gabor noise",
+   "Gabor noise 2009"
+  ],
+  "sub_kind": "wavelet and sparse-convolution noise",
+  "depth": "common"
+ },
+ {
+  "name": "Gradient noise",
+  "aliases": [
+   "gradient noise",
+   "Gonzalez gradient noise"
+  ],
+  "sub_kind": "gradient-based alternatives",
+  "depth": "common"
+ },
+ {
+  "name": "OpenSimplex2S",
+  "aliases": [
+   "OS2S",
+   "OpenSimplex 2S"
+  ],
+  "sub_kind": "gradient noise",
+  "depth": "mid"
+ },
+ {
+  "name": "Spot noise",
+  "aliases": [
+   "van Wijk spot noise"
+  ],
+  "sub_kind": "wavelet and sparse-convolution noise",
+  "depth": "mid"
+ },
+ {
+  "name": "Sparse convolution noise",
+  "aliases": [
+   "sparse convolution",
+   "sparse Gabor noise"
+  ],
+  "sub_kind": "wavelet and sparse-convolution noise",
+  "depth": "mid"
+ },
+ {
+  "name": "Hybrid multifractal",
+  "aliases": [
+   "hybrid multifractal noise"
+  ],
+  "sub_kind": "fractal and sum variants",
+  "depth": "mid"
+ },
+ {
+  "name": "Billow noise",
+  "aliases": [
+   "billow",
+   "libnoise billow"
+  ],
+  "sub_kind": "fractal and sum variants",
+  "depth": "mid"
+ },
+ {
+  "name": "Curl noise",
+  "aliases": [
+   "curl noise",
+   "Bridson curl noise"
+  ],
+  "sub_kind": "gradient-based alternatives",
+  "depth": "mid"
+ },
+ {
+  "name": "Flow noise",
+  "aliases": [
+   "Perlin-Neyret flow noise",
+   "flow noise"
+  ],
+  "sub_kind": "gradient-based alternatives",
+  "depth": "mid"
+ },
+ {
+  "name": "Heterogeneous multifractal",
+  "aliases": [
+   "hetero terrain",
+   "Musgrave hetero multifractal"
+  ],
+  "sub_kind": "fractal and sum variants",
+  "depth": "deep"
+ }
+]

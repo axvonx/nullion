@@ -1,0 +1,6 @@
+--- haiku call, 30s, exit 0, prompt 8848 chars, stdout 726 chars
+{"aliases": {"set": ["std::set"], "linked list": ["SLL"], "trie": ["digital tree"], "symbol table": ["symtab"], "inverted index": ["inverted file"], "control flow graph": ["CFG"], "abstract syntax tree": ["AST"], "count-min sketch": ["CM sketch"], "HyperLogLog": ["HLL"], "socket buffer": ["sk_buff", "skb"], "interrupt descriptor table": ["IDT"], "global offset table": ["GOT"], "file descriptor table": ["fd table"], "extended page table": ["EPT"], "memory descriptor list": ["MDL"], "string table": ["strtab"], "d-ary heap": ["d-heap"], "link-cut tree": ["LCT"], "Euler tour tree": ["ETT"], "BK-tree": ["Burkhard-Keller tree"], "auxiliary vector": ["auxv"], "PRD table": ["physical region descriptor table"]}, "merges": []}
+stderr: usage: 5203 in, 7409 out
+--- haiku call, 11s, exit 0, prompt 7174 chars, stdout 161 chars
+{"aliases": {"block translation table": ["BTT"], "free space map": ["FSM"], "BRIN": ["block range index"], "SLRU": ["simple least recently used"]}, "merges": []}
+stderr: usage: 4437 in, 2301 out

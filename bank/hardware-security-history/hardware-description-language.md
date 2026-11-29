@@ -3,8 +3,8 @@ id: hardware-description-language · domain: hardware-security-history · status
 > a named language for describing digital hardware, including HDLs embedded in other languages.
 
 ## Off-by-one
-- Verilog | Verilog HDL | Verilog-2001 (auto)
-- VHDL | VHDL-2008 | VHDL-93 (auto)
+- Verilog | Verilog HDL | Verilog-2001 | Verilog-1995 | Verilog-2005 (auto)
+- VHDL | VHDL-2008 | VHDL-93 | VHSIC Hardware Description Language | VHDL-87 | VHDL-2002 | VHDL-2019 (auto)
 
 ## Works on my machine
 - SystemC
@@ -12,7 +12,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Handel-C
 
 ## Null pointer exception
-- SystemVerilog | SystemVerilog-2017 (auto)
+- SystemVerilog | SystemVerilog-2017 | SystemVerilog-2005 | SystemVerilog-2009 | SystemVerilog-2012 (auto)
 
 ## Memory leak
 - HILO | HILO HDL (auto)
@@ -25,7 +25,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Silice (auto)
 
 ## Heisenbug
-- AHPL (auto)
+- AHPL | A Hardware Programming Language (auto)
 - VerilogCSP (auto)
 - Ruby HDL | Ruby (hardware description language) (auto)
 - Lola (auto)
@@ -44,28 +44,28 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Kami (auto)
 - ForSyDe (auto)
 - Tangram (auto)
-- CHP (auto)
+- CHP | Communicating Hardware Processes (auto)
 - SpecCharts (auto)
 - Dahlia (auto)
 - Chisel | Chisel (programming language) | Chisel HDL | Chisel3 (auto)
 - Amaranth | nMigen (auto)
 - Verilog-A (auto)
-- Verilog-AMS (auto)
+- Verilog-AMS | VAMS (auto)
 - VHDL-AMS (auto)
 - AHDL | Altera Hardware Description Language (auto)
-- ABEL | Advanced Boolean Expression Language (auto)
+- ABEL | Advanced Boolean Expression Language | ABEL HDL (auto)
 - SystemC AMS (auto)
-- CUPL (auto)
+- CUPL | Common Universal Programming Language (auto)
 - Hardcaml (auto)
 - PyRTL (auto)
 - PALASM (auto)
 - SpecC (auto)
 - Superlog | Superlog HDL (auto)
-- TL-Verilog (auto)
+- TL-Verilog | TLV (auto)
 - HardwareC (auto)
-- JHDL (auto)
+- JHDL | Java Hardware Description Language (auto)
 - PyMTL (auto)
-- ISPS (auto)
+- ISPS | Instruction Set Processor Specifications (auto)
 - UDL/I (auto)
 - MAST (auto)
 - Balsa (auto)

@@ -1,102 +1,102 @@
 {
- "heirloom-sh": {
+ "hotwire": {
   "member": true,
-  "tier_ok": true,
-  "why": "Heirloom Bourne shell, a named Bourne-family port. Repology shells lines (shells/heirloom-sh, app-shells/heirloom-sh)."
+  "tier_ok": false,
+  "why": "Real shell: Repology extra/shell lists 'hotwire'. A niche modern shell, not deep internals, so heisenbug is too hard; race fits better."
  },
- "v7sh": {
+ "mpibash": {
   "member": true,
-  "tier_ok": true,
-  "why": "Historical Version 7 Unix Bourne shell, covered by the historical Unix sub-kind. Repology shells/v7sh."
+  "tier_ok": false,
+  "why": "Real bash fork with its own name: Repology app-shells lists 'app-shells/mpibash'. Specialist HPC knowledge, not deep internals; race fits better."
  },
  "fish": {
   "member": true,
   "tier_ok": true,
-  "why": "Modern interactive shell listed in scope. Repology shells/fish; Wikipedia 'Fish'."
- },
- "pwsh": {
-  "member": false,
-  "tier_ok": true,
-  "why": "PowerShell is explicitly Out as a Windows command interpreter. Repology app-shells/pwsh and Wikipedia 'PowerShell' do not bring it in scope."
- },
- "hush": {
-  "member": true,
-  "tier_ok": false,
-  "why": "BusyBox hush is a named embedded shell in the scope sub-kinds. Scope's own example tier is heisenbug, not npe."
- },
- "oksh": {
-  "member": true,
-  "tier_ok": true,
-  "why": "OpenBSD Korn shell, listed under Korn family. Repology shells/oksh; race matches scope."
- },
- "nsh": {
-  "member": true,
-  "tier_ok": true,
-  "why": "NuttX Shell, a small embedded POSIX-style shell. Repology shells/nsh. Niche, so heisenbug is plausible."
- },
- "posh": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Debian Policy shell, listed in scope. Repology ubuntu_16_04 and liguros posh lines; race matches scope."
- },
- "elvish": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Modern interactive shell listed in scope. Repology shells/elvish; leak matches scope."
- },
- "mpibash": {
-  "member": true,
-  "tier_ok": true,
-  "why": "MPI-enabled bash fork with its own project name. Repology app-shells/mpibash. Niche, so heisenbug fits."
- },
- "tcl": {
-  "member": false,
-  "tier_ok": true,
-  "why": "Tcl/tclsh is a language interpreter and REPL, which scope puts Out. No source line names it as a shell."
- },
- "fizsh": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named zsh fork, and forks with their own name count. Repology ubuntu_16_04 universe/shells/fizsh."
- },
- "scsh": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Scheme shell, listed in scope as a shell built on another language. Repology opensuse System/Shells scsh; leak matches scope."
- },
- "rush": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Restricted user shell program with its own name. Repology freebsd shells/rush and ubuntu_16_04 rush."
- },
- "brush": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Bash-compatible shell with its own project name. Repology t2 extra/shell/brush. Niche, so heisenbug fits."
- },
- "bash": {
-  "member": true,
-  "tier_ok": true,
-  "why": "GNU Bourne-Again shell, core Bourne family. Repology shells/bash; Wikipedia 'Bash'. Off-by-one matches."
+  "why": "Named in the scope spec's Modern interactive list and its off-by-one examples; Repology shells/fish confirms it."
  },
  "mksh": {
   "member": true,
   "tier_ok": true,
-  "why": "MirBSD Korn shell, listed under Korn family. Repology shells/mksh and ubuntu mksh; race matches."
+  "why": "Named in the scope spec's Korn family; Repology shells/mksh confirms it. Race is plausible for a Korn variant."
  },
- "busybox ash": {
-  "member": false,
-  "tier_ok": true,
-  "why": "Scope says BusyBox's ash applet counts as ash, so this is a variant of the ash answer rather than a new entry. Tier npe matches ash."
- },
- "lksh": {
+ "hush": {
   "member": true,
   "tier_ok": false,
-  "why": "Legacy MirBSD Korn shell, a real Korn-family fork known from memory, with no source line. Its niche suggests race rather than npe."
+  "why": "Named in the scope spec's Embedded sub-kind (BusyBox hush) and heisenbug examples. Kept from memory, but the spec names it, so it exists. Its tier is listed as heisenbug, so NPE is too shallow."
  },
- "sash": {
+ "ksh93": {
   "member": true,
   "tier_ok": true,
-  "why": "Stand-alone shell, a small static Unix shell. Repology freebsd shells/sash and ubuntu sash; Wikipedia 'Sash'. Heisenbug fits."
+  "why": "Named in the scope spec's Korn family and heisenbug examples; Repology shells/ksh93 confirms it."
+ },
+ "posh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec as the Debian Policy shell and a race example; Repology app-shells/posh confirms it."
+ },
+ "elvish": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec's Modern interactive list and leak examples; Repology shells/elvish confirms it."
+ },
+ "brush": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real Bash-compatible shell: Repology extra/shell lists 'brush'. Niche and specialist-level, so heisenbug is too deep; race fits better."
+ },
+ "ksh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The Korn shell's program name, a named family in the scope spec; Repology shells/ksh confirms it. NPE matches the scope's npe examples."
+ },
+ "yash": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec's Bourne family and race examples; Repology shells/yash confirms it."
+ },
+ "zsh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec's Modern interactive list and off-by-one examples; the Wikipedia article 'Z shell' supports it."
+ },
+ "ash": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec's Bourne family and npe examples; Repology opensuse System/Shells confirms it."
+ },
+ "rush": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real restricted shell: Repology shells/rush confirms it. Niche, so heisenbug is too deep; race fits better."
+ },
+ "pdksh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec's Korn family and race examples; Repology shells/pdksh confirms it."
+ },
+ "oksh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec's Korn family and race examples; Repology shells/oksh confirms it."
+ },
+ "bash": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec's Bourne family and off-by-one examples; Repology shells/bash confirms it."
+ },
+ "Oils": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The project name of the Oil shell, which the scope spec lists (osh and ysh from Oil) with race examples; Repology shells/oils confirms it."
+ },
+ "v7sh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A historical Unix Bourne-family shell (Version 7): Repology shells/v7sh confirms it. Deep internals, so heisenbug is plausible."
+ },
+ "scsh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec as the Scheme shell and a leak example; Repology opensuse System/Shells confirms it."
  }
 }

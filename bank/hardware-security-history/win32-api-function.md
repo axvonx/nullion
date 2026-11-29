@@ -73,7 +73,7 @@ id: win32-api-function · domain: hardware-security-history · status: draft
 - AccessCheck (auto)
 - SHGetKnownFolderPath (auto)
 - VirtualAllocEx (auto)
-- ReadProcessMemory (auto)
+- ReadProcessMemory | RPM (auto)
 - CreateRemoteThread (auto)
 - CryptAcquireContext (auto)
 - CoTaskMemFree (auto)
