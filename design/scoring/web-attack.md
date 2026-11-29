@@ -1,0 +1,35 @@
+# Scoring: web-attack (Name a web attack)
+
+74 answers (Bit Flip and Works on my machine left out); 5 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+
+| tier | new | bank today | of the new, confirmed lines that disagree |
+|---|---|---|---|
+| off-by-one | 3 (4%) | 2 | 0 |
+| npe | 26 (35%) | 20 | 0 |
+| leak | 1 (1%) | 9 | 0 |
+| race | 1 (1%) | 28 | 0 |
+| heisenbug | 43 (58%) | 15 | 0 |
+
+Same tier as today: 31/74 (42%).
+
+## Off-by-one (3)
+
+SQL injection 6.0 [0c 3814q 0f 0s], cross-site scripting 5.6 [0c 4495q 0f 0s], cross-site request forgery 4.5 [15639c 4687q 0f 0s]
+
+## Null pointer exception (26)
+
+session hijacking 4.2 [2259c 129q 0f 0s], Reflected XSS 4.2 [0c 0q 0f 0s], Stored XSS 4.1 [0c 0q 0f 0s], command injection 4.1 [0c 16q 0f 0s], credential stuffing 3.5 [2358c 0q 0f 0s], clickjacking 3.0* [0c 137q 0f 0s], path traversal 3.0* [0c 85q 0f 0s], Blind SQL injection 2.9 [0c 0q 0f 0s], server-side request forgery 2.9 [4735c 26q 0f 0s], Password spraying 2.8 [0c 0q 0f 0s], insecure direct object reference 2.7 [0c 0q 0f 0s], local file inclusion 2.7 [0c 23q 0f 0s], session fixation 2.6 [546c 61q 0f 0s], XSS worm 2.6 [1774c 0q 0f 0s], open redirect 2.6 [0c 0q 0f 0s], Web cache poisoning 2.5 [0c 0q 0f 0s], Login CSRF 2.5 [0c 0q 0f 0s], Remote file inclusion 2.5 [0c 27q 0f 0s], XML external entity injection 2.5 [1003c 0q 0f 0s], NoSQL injection 2.3 [0c 19q 2f 0s], insecure deserialization 2.3 [0c 0q 0f 0s], Slowloris 2.2 [0c 0q 4f 2851s], server-side template injection 2.2 [0c 0q 0f 0s], Error-based SQL injection 2.2 [0c 0q 0f 0s], DOM-based XSS 2.0* [0c 0q 0f 0s], Blind XSS 2.0 [0c 0q 0f 0s]
+
+## Memory leak (1)
+
+mass assignment 1.5 [0c 323q 0f 0s]
+
+## Race condition (1)
+
+DNS rebinding 1.5 [4730c 0q 0f 0s]
+
+## Heisenbug (43)
+
+Time-based blind SQL injection 1.9 [0c 0q 0f 0s], Host header injection 1.9 [0c 0q 0f 0s], subdomain takeover 1.8 [0c 0q 0f 0s], Second-order SQL injection 1.7 [0c 0q 0f 0s], Blind SSRF 1.7 [0c 0q 0f 0s], prototype pollution 1.7 [0c 0q 0f 0s], BREACH 1.6 [0c 0q 0f 0s], CRLF injection 1.6 [0c 0q 0f 0s], XPath injection 1.5 [0c 0q 0f 0s], PHP object injection 1.5 [0c 0q 0f 0s], tabnabbing 1.5 [199c 0q 0f 0s], LDAP injection 1.4 [0c 0q 0f 0s], HTTP request smuggling 1.4 [0c 0q 0f 0s], XS-Leaks 1.4 [0c 0q 0f 0s], Zip slip 1.4 [0c 0q 0f 0s], CSV injection 1.3 [0c 4q 0f 0s], GraphQL injection 1.3 [0c 0q 0f 0s], HTTP parameter pollution 1.2 [0c 0q 0f 0s], Likejacking 1.2 [0c 0q 0f 0s], XS-Search 1.2 [0c 0q 1f 6s], server-side include injection 1.2 [0c 0q 0f 0s], CSS injection 1.1 [0c 0q 0f 0s], web cache deception 1.1 [0c 0q 0f 0s], JSON hijacking 1.1 [0c 0q 0f 0s], Web cache poisoning denial of service 1.1 [0c 0q 0f 0s], BEAST 1.0 [0c 0q 5f 0s], UNION-based SQL injection 1.0* [0c 0q 0f 0s], Cross-site script inclusion 1.0 [0c 0q 0f 0s], HTTP response splitting 0.9 [0c 0q 0f 0s], Drag-and-drop clickjacking 0.9 [0c 0q 0f 0s], Cookie tossing 0.8 [0c 0q 0f 0s], Server-side JavaScript injection 0.8 [0c 0q 0f 0s], HTTP/2 request smuggling 0.7 [0c 0q 0f 0s], XSLT injection 0.7 [0c 0q 0f 0s], Mutation XSS 0.7 [0c 0q 0f 0s], dangling markup injection 0.7 [0c 0q 0f 0s], Cross-site WebSocket hijacking 0.7 [0c 0q 0f 0s], client-side path traversal 0.5 [0c 0q 0f 0s], Client-side desync 0.5 [0c 0q 0f 0s], Session puzzling 0.5 [0c 0q 0f 0s], Response queue poisoning 0.4 [0c 0q 0f 0s], LaTeX injection 0.3 [0c 0q 0f 0s], CRIME 0.0* [0c 0q 0f 0s]
+
+`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

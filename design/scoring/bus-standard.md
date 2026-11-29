@@ -1,16 +1,16 @@
 # Scoring: bus-standard (Name a computer bus or peripheral interface standard)
 
-79 answers (Bit Flip and Works on my machine left out); 4 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+81 answers (Bit Flip and Works on my machine left out); 4 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 4 (5%) | 4 | 0 |
-| npe | 21 (27%) | 21 | 0 |
-| leak | 12 (15%) | 6 | 0 |
-| race | 10 (13%) | 11 | 0 |
-| heisenbug | 32 (41%) | 37 | 0 |
+| npe | 21 (26%) | 23 | 0 |
+| leak | 12 (15%) | 12 | 0 |
+| race | 10 (12%) | 10 | 0 |
+| heisenbug | 34 (42%) | 32 | 0 |
 
-Same tier as today: 72/79 (91%).
+Same tier as today: 79/81 (98%).
 
 ## Off-by-one (4)
 
@@ -22,14 +22,14 @@ PCIe 4.3 [25520c 1441q 0f 0s], SATA 4.2 [13945c 2311q 0f 0s], PCI 4.1 [0c 1073q 
 
 ## Memory leak (12)
 
-AHCI 1.8 [944c 178q 0f 0s], RS-485 1.6 [11990c 338q 0f 0s], MMC 1.6 [3618c 310q 0f 0s], Virtio 1.5 [0c 131q 0f 0s], LPC 1.4 [677c 191q 0f 0s], SMBus 1.4 [1287c 87q 0f 0s], 1-Wire 1.2 [2540c 32q 0f 0s], UFS 1.2 [4569c 63q 0f 0s], I2S 1.2 [0c 53q 0f 0s], ADB 1.1 [1089c 7868q 0f 0s], DIO 1.1 [0c 707q 0f 0s], GPIB 0.8 [0c 122q 0f 0s]
+AHCI 1.8 [944c 178q 0f 0s], RS-485 1.6 [11990c 338q 0f 0s], MMC 1.6 [3618c 310q 0f 0s], Virtio 1.5 [0c 131q 0f 0s], LPC 1.4 [677c 191q 0f 0s], SMBus 1.4 [1287c 87q 0f 0s], 1-Wire 1.2 [2540c 32q 0f 0s], UFS 1.2 [4569c 65q 0f 0s], I2S 1.2 [0c 53q 0f 0s], ADB 1.1 [1089c 7868q 0f 0s], DIO 1.1 [0c 707q 0f 0s], GPIB 0.8 [0c 122q 0f 0s]
 
 ## Race condition (10)
 
 Centronics 2.0 [2646c 0q 0f 0s], Memory Stick 1.7 [3127c 28q 0f 0s], CXL 1.4 [2634c 0q 0f 0s], AXI 1.3 [2118c 1q 0f 0s], Micro Channel 1.2 [736c 15q 0f 0s], CEC 1.2 [2837c 0q 0f 0s], MIPI CSI-2 1.1 [1569c 0q 0f 0s], MII 0.9 [2914c 0q 0f 0s], I3C 0.8 [2706c 0q 0f 0s], MOST 0.8 [628c 0q 32f 0s]
 
-## Heisenbug (32)
+## Heisenbug (34)
 
-HyperTransport 1.7 [1118c 0q 0f 0s], CardBus 1.5 [0c 0q 0f 0s], SDIO 1.5 [0c 7q 1f 0s], MIPI 1.5 [688c 0q 0f 0s], VESA Local Bus 1.4 [1006c 0q 0f 0s], QuickPath Interconnect 1.2 [514c 0q 0f 0s], CompactPCI 1.1 [274c 0q 0f 0s], EISA 1.1 [806c 0q 0f 0s], APB 1.0 [0c 0q 0f 0s], AMBA 1.0 [0c 0q 0f 0s], AHB 0.9 [0c 0q 0f 0s], RapidIO 0.9 [200c 1q 0f 0s], PMBus 0.8 [460c 0q 0f 0s], MCB 0.8 [0c 0q 0f 0s], Multibus 0.8 [208c 0q 0f 0s], VMBus 0.7 [0c 0q 0f 0s], SSB 0.7 [0c 0q 0f 0s], MDIO 0.6 [1117c 0q 0f 0s], Unibus 0.6 [190c 0q 0f 0s], HSI 0.6 [0c 0q 0f 0s], SBus 0.6 [273c 0q 0f 0s], SoundWire 0.6 [0c 0q 2f 0s], Zorro 0.5 [0c 0q 2f 0s], CDX 0.5 [0c 0q 0f 0s], SLIMbus 0.5 [43c 0q 0f 0s], SPMI 0.4 [136c 0q 0f 0s], STBus 0.4 [0c 0q 0f 0s], AVSBus 0.3 [0c 0q 0f 0s], PECI 0.3 [141c 0q 1f 0s], BCMA 0.3 [0c 0q 0f 0s], IndustryPack 0.3 [0c 0q 0f 0s], SIOX 0.0* [0c 0q 0f 0s]
+HyperTransport 1.7 [1118c 0q 0f 0s], CardBus 1.5 [0c 0q 0f 0s], SDIO 1.5 [0c 7q 1f 0s], MIPI 1.5 [688c 0q 0f 0s], VESA Local Bus 1.4 [1006c 0q 0f 0s], QuickPath Interconnect 1.2 [514c 0q 0f 0s], VMEbus 1.1 [1075c 0q 0f 0s], CompactPCI 1.1 [274c 0q 0f 0s], EISA 1.1 [806c 0q 0f 0s], APB 1.0 [0c 0q 0f 0s], AMBA 1.0 [0c 0q 0f 0s], AHB 0.9 [0c 0q 0f 0s], RapidIO 0.9 [200c 1q 0f 0s], PMBus 0.8 [460c 0q 0f 0s], MCB 0.8 [0c 0q 0f 0s], Multibus 0.8 [208c 0q 0f 0s], VMBus 0.7 [0c 0q 0f 0s], SSB 0.7 [0c 0q 0f 0s], MDIO 0.6 [1117c 0q 0f 0s], Unibus 0.6 [190c 0q 0f 0s], HSI 0.6 [0c 0q 0f 0s], SBus 0.6 [273c 0q 0f 0s], SoundWire 0.6 [0c 0q 2f 0s], Zorro 0.5 [0c 0q 2f 0s], CDX 0.5 [0c 0q 0f 0s], SLIMbus 0.5 [43c 0q 0f 0s], Greybus 0.4 [0c 0q 0f 0s], SPMI 0.4 [136c 0q 0f 0s], STBus 0.4 [0c 0q 0f 0s], AVSBus 0.3 [0c 0q 0f 0s], PECI 0.3 [141c 0q 1f 0s], BCMA 0.3 [0c 0q 0f 0s], IndustryPack 0.3 [0c 0q 0f 0s], SIOX 0.0* [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

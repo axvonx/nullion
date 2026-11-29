@@ -1,32 +1,32 @@
 # Scoring: graphics-api (Name a graphics API)
 
-28 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+30 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 3 (11%) | 3 | 0 |
-| npe | 5 (18%) | 5 | 0 |
-| leak | 8 (29%) | 8 | 0 |
-| race | 1 (4%) | 1 | 0 |
-| heisenbug | 11 (39%) | 11 | 0 |
+| off-by-one | 3 (10%) | 3 | 0 |
+| npe | 6 (20%) | 7 | 0 |
+| leak | 8 (27%) | 8 | 0 |
+| race | 2 (7%) | 1 | 0 |
+| heisenbug | 11 (37%) | 11 | 0 |
 
-Same tier as today: 28/28 (100%).
+Same tier as today: 29/30 (97%).
 
 ## Off-by-one (3)
 
 OpenGL 5.0 [10675c 38497q 3f 0s], OpenGL ES 5.0* [1920c 14050q 0f 0s], Direct3D 4.5 [4349c 6088q 3f 0s]
 
-## Null pointer exception (5)
+## Null pointer exception (6)
 
-Vulkan 3.6 [15260c 2412q 13f 0s], WebGL 3.5 [5337c 6789q 0f 0s], Metal 3.0 [3899c 2215q 2f 0s], CUDA 2.7 [18947c 14772q 16f 0s], OpenCL 1.7 [3503c 5788q 0f 0s]^
+Vulkan 3.6 [15260c 2412q 13f 0s], WebGL 3.5 [5337c 6789q 0f 0s], Metal 3.0 [3899c 2215q 2f 0s], CUDA 2.7 [18947c 14772q 16f 0s], GDI 2.5 [821c 0q 0f 0s], OpenCL 1.7 [3503c 5788q 0f 0s]^
 
 ## Memory leak (8)
 
 Direct2D 1.9 [509c 752q 0f 0s], WebGPU 1.7 [4726c 112q 0f 0s], DirectDraw 1.5 [503c 89q 0f 0s], DirectCompute 1.5 [133c 80q 0f 0s], OptiX 1.1 [397c 44q 3f 0s], SYCL 1.1 [1068c 171q 0f 0s], RenderScript 0.7 [67c 730q 0f 0s], Stage3D 0.7 [106c 195q 0f 0s]
 
-## Race condition (1)
+## Race condition (2)
 
-SDL_gpu 0.5 [0c 0q 2f 1238s]
+SDL_gpu 0.5 [0c 0q 2f 1238s], OpenVG 0.5 [233c 29q 0f 0s]
 
 ## Heisenbug (11)
 

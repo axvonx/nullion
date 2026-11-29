@@ -1,24 +1,24 @@
 # Scoring: turing-award-winner (Name a Turing Award winner)
 
-77 answers (Bit Flip and Works on my machine left out); 7 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+80 answers (Bit Flip and Works on my machine left out); 7 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 4 (5%) | 5 | 0 |
-| npe | 40 (52%) | 12 | 0 |
-| leak | 2 (3%) | 38 | 0 |
-| race | 8 (10%) | 16 | 0 |
-| heisenbug | 23 (30%) | 6 | 0 |
+| off-by-one | 4 (5%) | 4 | 0 |
+| npe | 43 (54%) | 43 | 0 |
+| leak | 2 (2%) | 2 | 0 |
+| race | 8 (10%) | 8 | 0 |
+| heisenbug | 23 (29%) | 23 | 0 |
 
-Same tier as today: 20/77 (26%).
+Same tier as today: 80/80 (100%).
 
 ## Off-by-one (4)
 
 Geoffrey Hinton 5.0* [91490c 0q 0f 0s], Tim Berners-Lee 4.8 [46109c 0q 0f 0s], Dennis Ritchie 4.6 [18273c 0q 0f 0s], Donald Knuth 4.5 [14351c 91q 0f 0s]
 
-## Null pointer exception (40)
+## Null pointer exception (43)
 
-Edsger Dijkstra 4.2 [14183c 1921q 0f 0s], Yann LeCun 4.0* [32126c 0q 0f 0s], John McCarthy 4.0* [15269c 0q 0f 0s], Ken Thompson 4.0 [15211c 0q 0f 0s], Vint Cerf 3.7 [8886c 0q 0f 0s], John Hennessy 3.2 [10137c 0q 0f 0s], David Patterson 3.1 [1716c 0q 0f 0s], Barbara Liskov 3.1 [3271c 0q 0f 0s], Alan Kay 3.0* [5567c 0q 0f 0s], Ron Rivest 3.0* [2978c 0q 0f 0s], Robert Kahn 3.0* [0c 0q 0f 0s], Tony Hoare 3.0 [3763c 0q 0f 0s], Michael Stonebraker 3.0 [2090c 0q 0f 0s], John Backus 2.9 [2502c 0q 0f 0s], Jim Gray 2.9 [1648c 0q 0f 0s], Robert Metcalfe 2.8 [5190c 0q 0f 0s], Richard Hamming 2.8 [2904c 0q 0f 0s], Marvin Minsky 2.7 [13623c 0q 0f 0s], Fred Brooks 2.7 [1582c 0q 0f 0s], Edgar Codd 2.7 [2961c 0q 1f 0s], Robert Tarjan 2.6 [1279c 0q 0f 0s], Ivan Sutherland 2.5 [1959c 0q 0f 0s], Alfred Aho 2.5 [1363c 0q 0f 0s], Leonard Adleman 2.5 [2263c 0q 0f 0s], Butler Lampson 2.5 [407c 0q 0f 0s], Adi Shamir 2.5 [3632c 0q 0f 0s], Edwin Catmull 2.3 [5621c 0q 0f 0s], Douglas Engelbart 2.3 [4533c 0q 0f 0s], Robert Floyd 2.2 [908c 0q 0f 0s], John Hopcroft 2.2 [908c 0q 0f 0s], Richard Karp 2.2 [0c 0q 4f 0s], Jeffrey Ullman 2.2 [1057c 0q 0f 0s], Alan Perlis 2.2 [1044c 0q 0f 0s], Charles P. Thacker 2.1 [0c 0q 0f 0s], Herbert Simon 2.1 [8132c 0q 0f 0s], Fernando Corbató 2.1 [587c 0q 0f 0s], Martin Hellman 2.0 [1511c 0q 0f 0s], Judea Pearl 2.0 [5360c 0q 0f 0s], Frances Allen 2.0 [970c 0q 0f 0s], Whitfield Diffie 2.0* [1896c 0q 0f 0s]
+Edsger Dijkstra 4.2 [14183c 1921q 0f 0s], Yann LeCun 4.0* [32126c 0q 0f 0s], John McCarthy 4.0* [15269c 0q 0f 0s], Ken Thompson 4.0 [15211c 0q 0f 0s], Vint Cerf 3.7 [8886c 0q 0f 0s], John Hennessy 3.2 [10137c 0q 0f 0s], Leslie Lamport 3.1 [4986c 0q 0f 0s], David Patterson 3.1 [1716c 0q 0f 0s], Barbara Liskov 3.1 [3271c 0q 0f 0s], Alan Kay 3.0* [5567c 0q 0f 0s], Ron Rivest 3.0* [2978c 0q 0f 0s], Robert Kahn 3.0* [0c 0q 0f 0s], Tony Hoare 3.0 [3763c 0q 0f 0s], Michael Stonebraker 3.0 [2090c 0q 0f 0s], John Backus 2.9 [2502c 0q 0f 0s], Jim Gray 2.9 [1648c 0q 0f 0s], Robert Metcalfe 2.8 [5190c 0q 0f 0s], Niklaus Wirth 2.8 [2941c 0q 0f 0s], Richard Hamming 2.8 [2904c 0q 0f 0s], Marvin Minsky 2.7 [13623c 0q 0f 0s], Fred Brooks 2.7 [1582c 0q 0f 0s], Edgar Codd 2.7 [2961c 0q 1f 0s], Robert Tarjan 2.6 [1279c 0q 0f 0s], Ivan Sutherland 2.5 [1959c 0q 0f 0s], Alfred Aho 2.5 [1363c 0q 0f 0s], Leonard Adleman 2.5 [2263c 0q 0f 0s], Butler Lampson 2.5 [407c 0q 0f 0s], Adi Shamir 2.5 [3632c 0q 0f 0s], Edwin Catmull 2.3 [5621c 0q 0f 0s], Douglas Engelbart 2.3 [4533c 0q 0f 0s], Robert Floyd 2.2 [908c 0q 0f 0s], John Hopcroft 2.2 [908c 0q 0f 0s], Richard Karp 2.2 [0c 0q 4f 0s], Jeffrey Ullman 2.2 [1057c 0q 0f 0s], Alan Perlis 2.2 [1044c 0q 0f 0s], Charles P. Thacker 2.1 [0c 0q 0f 0s], Herbert Simon 2.1 [8132c 0q 0f 0s], Fernando Corbató 2.1 [587c 0q 0f 0s], Martin Hellman 2.0 [1511c 0q 0f 0s], Charles Bachman 2.0 [540c 0q 0f 0s], Judea Pearl 2.0 [5360c 0q 0f 0s], Frances Allen 2.0 [970c 0q 0f 0s], Whitfield Diffie 2.0* [1896c 0q 0f 0s]
 
 ## Memory leak (2)
 

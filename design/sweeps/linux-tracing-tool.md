@@ -1,0 +1,188 @@
+# Precision sweep: linux-tracing-tool
+
+179 unconfirmed answers judged; 11 moved to the Inbox. Put one back by moving its line to its tier and dropping `(suggested: ...)` (or run promote-inbox.py --any-source).
+
+## Moved to the Inbox
+
+- tcpdump (Off-by-one): Out of scope: packet capture and network analyser, not execution tracing. Evidence: Wikipedia article 'Tcpdump'.
+- Valgrind (Null pointer exception): Out of scope: a memory-debugging and profiling framework, not a trace recorder. Its Callgrind profiler is explicitly Out. Evidence: Wikipedia article 'Valgrind'.
+- auditd (Null pointer exception): Out of scope: auditing and logging, explicitly excluded. Evidence: memory only, no source line.
+- gprof (Null pointer exception): Out of scope: a pure sampling profiler, explicitly excluded. Evidence: Wikipedia article 'Gprof'.
+- eBPF (Null pointer exception): Out of scope: a generic technology term, not a tool name ('eBPF as a language feature without a tool name' is excluded). Evidence: Wikipedia article 'EBPF' only.
+- kprobe (Null pointer exception): Differs from the kept entry 'kprobes' only by number inflection, so it is an alias, not a new entry. Evidence: source line 'kprobe' in perf-tools/bin, plus Wikipedia 'Dprobes'.
+- trace (Null pointer exception): Generic word. Scope allows only the bcc toolkit's 'trace' under its toolkit name, not bare 'trace'. Evidence: source lines 'reset-trace' only, which do not name the tool.
+- loads (Heisenbug): Bare generic English word naming a bpftrace script (tools/loads.bt). Scope says generically named scripts count only with their toolkit, so the bare name is out. Evidence is a disambiguation page, which does not establish the tool.
+- profile (Heisenbug): bcc profile is a sampling profiler that does not record a trace, which the Out rule excludes. It is also a bare generic word, and the evidence includes a disambiguation page.
+- deadlock (Heisenbug): Generic word used as a script name. The scope says a generically named script counts only with its toolkit (as in bcc trace), and the evidence includes a disambiguation page. Common enough that heisenbug is not plausible.
+- fatrace (Heisenbug): Reports filesystem access events via fanotify, which is closer to file-access monitoring than execution tracing. It is not in the scope's sub-kinds, and the only evidence is memory. Tier is plausible for a niche tool.
+
+## Kept
+
+- strace
+- ltrace
+- execsnoop
+- iolatency (tier doubted: Named perf-tools script, in scope. Evidence: source line 'iolatency' in brendangregg/perf-tools/bin. It is an obscure script, closer to the leak tier than npe.)
+- perf (tier doubted: Toolkit explicitly listed in scope. Evidence: perf-tools file 'perf-stat-hist' and Wikipedia disambiguation 'Perf' are weak, but the scope names it. perf is widely known and the scope's example tier is off-by-one, not npe.)
+- ftrace (tier doubted: Kernel tracing facility named in scope. Evidence: source line 'ftrace' in torvalds/linux Documentation/trace. The scope's example tier is off-by-one, so npe is too deep.)
+- LTTng
+- bpftrace
+- BCC
+- trace-cmd
+- kprobes
+- sysdig
+- DTrace
+- Perfetto
+- OProfile
+- javathreads
+- javaflow
+- Tracee
+- ply
+- pwru
+- uprobe (tier doubted: Singular of the named probe mechanism 'uprobes' (a kind, not a function). Source line in brendangregg/perf-tools/bin. The spec's examples place uprobes at leak, not race.)
+- apitrace
+- blktrace (tier doubted: Real block-layer tracer, named in the scope's examples. The spec's examples place blktrace at leak, not race. No source line; kept from memory.)
+- uftrace (tier doubted: Named in the scope's user-space tracers list. The spec's examples place uftrace at leak, not race. No source line; kept from memory.)
+- biolatpcts
+- biopattern
+- cobjnew
+- compactsnoop
+- cpuunclaimed
+- cpuwalk
+- drsnoop
+- f2fsslower
+- filegone
+- funcinterval
+- hardirqs
+- javacalls
+- javagc
+- javaobjnew
+- javastat
+- kvmexit
+- mdflush
+- mysqld_qslower
+- naptime
+- netqtop
+- nodegc
+- nodestat
+- numasched
+- perf-stat-hist
+- perlcalls
+- perlflow
+- perlstat
+- phpcalls
+- phpflow
+- phpstat
+- ppchcalls
+- rdmaucma
+- readahead
+- rubycalls
+- rubyflow
+- rubygc
+- rubyobjnew
+- rubystat
+- setuids
+- shmsnoop
+- slabratetop
+- sofdsnoop
+- softirqs
+- softirqslower
+- solisten
+- tclcalls
+- tclflow
+- tclobjnew
+- tclstat
+- tcpcong
+- tcpsubnet
+- tcpsynbl
+- undump
+- virtiostat
+- wqlat
+- writeback
+- uprobes (tier doubted: Kernel probe mechanism named in torvalds/linux Documentation/trace (uprobetracer); the scope lists it as a probe mechanism. Scope examples put it at leak tier, not heisenbug.)
+- ktap
+- retsnoop
+- tracepoints (tier doubted: Kernel tracepoint mechanism named in torvalds/linux Documentation/trace; the scope lists it as a probe/event mechanism. Widely known to systems people, so heisenbug is too deep a tier.)
+- bashreadline
+- biolatency
+- biosnoop
+- biotop
+- cachestat
+- funccount
+- funcgraph
+- funclatency
+- functrace
+- iosnoop (tier doubted: Named perf-tools script (brendangregg/perf-tools/bin: iosnoop); in scope. Block I/O tracing is known to systems people, so Leak fits better than Heisenbug.)
+- killsnoop (tier doubted: Named bcc tool (iovisor/bcc/tools: killsnoop, killsnoop_example); in scope. Well known to sysadmins, so Leak fits better than Heisenbug.)
+- memleak (tier doubted: Named bcc tool (iovisor/bcc/tools: memleak, memleak_example); in scope. Memory-leak tracing is a common systems-person tool, so Leak fits better than Heisenbug.)
+- offcputime
+- oomkill (tier doubted: Named bcc tool (iovisor/bcc/tools: oomkill, oomkill_example); in scope. Out-of-memory tracing is widely known to systems people, so Leak fits better than Heisenbug.)
+- opensnoop (tier doubted: Named bcc tool (iovisor/bcc/tools: opensnoop, opensnoop_example); in scope per the spec's own example execsnoop/opensnoop. Widely known, so Leak fits better than Heisenbug.)
+- runqlat
+- sslsniff
+- stackcount
+- syscount (tier doubted: Named bcc tool (iovisor/bcc/tools: syscount, syscount_example); in scope. Syscall counting is well known to systems people, so Leak fits better than Heisenbug.)
+- tcpaccept
+- tcpconnect (tier doubted: Named bcc tool (iovisor/bcc/tools: tcpconnect, tcpconnect_example); in scope. Well-known networking tool, so Leak fits better than Heisenbug.)
+- tcpdrop
+- tcplife
+- tcpretrans
+- tcptop
+- argdist
+- bindsnoop
+- biostacks
+- bitesize
+- bpflist
+- btrfsdist
+- btrfsslower
+- cachetop
+- capable
+- cpudist
+- dbslower
+- dbstat
+- dcsnoop
+- dcstat
+- dirtop
+- exitsnoop
+- ext4dist
+- ext4slower
+- filelife
+- fileslower
+- filetop
+- funcslower
+- gethostlatency
+- klockstat
+- llcstat
+- mountsnoop
+- nfsdist
+- nfsslower
+- offwaketime
+- pidpersec
+- pythoncalls
+- pythonflow
+- pythongc
+- pythonstat
+- runqlen
+- runqslower
+- ssllatency
+- sslsnoop
+- stacksnoop
+- statsnoop
+- swapin
+- syncsnoop
+- tcpconnlat
+- tcprtt
+- tcpstates
+- tcptracer
+- threadsnoop
+- tplist
+- tpoint
+- ttysnoop
+- vfscount
+- vfsstat
+- wakeuptime
+- xfsdist
+- xfsslower
+- zfsdist
+- zfsslower
+- KernelShark (tier doubted: Trace viewer explicitly listed in scope. Tier is too deep: the scope puts it at leak (systems/domain people), not Heisenbug.)
+- rr (tier doubted: Scope In-rules explicitly count rr as a record-and-replay execution tracer. Evidence is memory plus a namesake disambiguation page. Tier is too deep: rr is known to C/C++ developers, closer to leak than Heisenbug, and its kernel-internals depth does not match the Heisenbug examples.)

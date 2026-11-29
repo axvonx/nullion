@@ -1,0 +1,3 @@
+--- gemini via claude:claude-haiku-5-5 call, 8s, exit 0, prompt 3851 chars, stdout 593 chars
+{"files": {"scripts/bank/mined/linux-tracing-tool/resolved-candidates.json": {"linux-tracing-tool": [{"name": "reset-trace", "aliases": [], "judge": "heisenbug", "why": "named bcc tool that ships with bcc and resets ftrace trace state"}, {"name": "reset-ftrace", "aliases": [], "judge": "heisenbug", "why": "named perf-tools script that ships with perf-tools and resets ftrace state"}, {"name": "trace events", "aliases": [], "judge": "leak", "why": "kernel trace event subsystem, listed under probe and event mechanisms"}]}, "scripts/bank/mined/linux-tracing-tool/resolved-aliases.json": {}}}
+stderr: usage: 5113 in, 1584 out

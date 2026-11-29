@@ -1,33 +1,40 @@
 [
  {
-  "name": "funcgraph",
-  "aliases": [],
-  "tier": "Memory leak"
+  "name": "kprobes",
+  "aliases": [
+   "kprobetrace"
+  ],
+  "tier": "Null pointer exception"
  },
  {
-  "name": "funcslower",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "phpcalls",
+  "name": "tpoint",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "mdflush",
+  "name": "rdmaucma",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "ppchcalls",
+  "name": "ext4dist",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "statsnoop",
+  "name": "btrfsdist",
   "aliases": [],
-  "tier": "Race condition"
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "fileslower",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "tcpcong",
+  "aliases": [],
+  "tier": "Heisenbug"
  },
  {
   "name": "strace",
@@ -35,68 +42,67 @@
   "tier": "Off-by-one"
  },
  {
-  "name": "sslsnoop",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "perlcalls",
+  "name": "tclobjnew",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "javastat",
+  "name": "dcstat",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "klockstat",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "runqlen",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "slabratetop",
+  "name": "bindsnoop",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "trace",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "iosnoop",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "threadsnoop",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "execsnoop",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "ssllatency",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "funccount",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "javacalls",
+  "name": "rubycalls",
   "aliases": [],
   "tier": "Heisenbug"
+ },
+ {
+  "name": "solisten",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "pidpersec",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "biolatpcts",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "kprobe",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "uprobes",
+  "aliases": [
+   "uprobetracer"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BCC",
+  "aliases": [
+   "BPF Compiler Collection"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "tclflow",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "trace-cmd",
+  "aliases": [],
+  "tier": "Null pointer exception"
  }
 ]

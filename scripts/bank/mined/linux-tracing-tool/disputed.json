@@ -1,1 +1,52 @@
-[]
+[
+ {
+  "name": "reset-trace",
+  "a": {
+   "name": "reset-trace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bcc tools (file names): reset-trace",
+   "why": "named bcc tool that resets ftrace trace state"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "reset-ftrace",
+  "a": {
+   "name": "reset-ftrace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "perf-tools bin (file names): reset-ftrace",
+   "why": "named perf-tools script that resets ftrace state"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HiSilicon PTT",
+  "a": {
+   "name": "HiSilicon PTT",
+   "aliases": [
+    "hisi-ptt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Documentation/trace (file names): hisi-ptt",
+   "why": "HiSilicon PCIe hardware trace and tuning device"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "trace events",
+  "a": null,
+  "b": {
+   "name": "trace events",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Documentation/trace/events",
+   "why": "kernel trace event subsystem"
+  },
+  "batch": "batch-00.txt"
+ }
+]

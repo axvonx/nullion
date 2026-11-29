@@ -4,6 +4,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 
 ## Off-by-one
 - strace (auto)
+- perf | perf_events (auto)
 - tcpdump (auto)
 
 ## Works on my machine
@@ -11,39 +12,41 @@ id: linux-tracing-tool · domain: os-systems · status: approved
   note: The pre-eBPF kernel scripting tool everyone remembers from the DTrace vs. Linux era.
 
 ## Null pointer exception
-- ltrace (auto)
-- Valgrind | callgrind (auto)
-- auditd | Linux Audit (auto)
-- gprof (auto)
 - eBPF | BPF (auto)
+- ltrace (auto)
 - execsnoop (auto)
 - iolatency (auto)
-- kprobe (auto)
-- trace (auto)
-- perf | perf_events (auto)
 - ftrace (auto)
 - LTTng | Linux Trace Toolkit next generation (auto)
 - bpftrace (auto)
 - BCC | BPF Compiler Collection (auto)
 - trace-cmd (auto)
-- kprobes (auto)
+- kprobes | kprobe | kprobetrace (auto)
 - sysdig (auto)
 - DTrace | DTrace for Linux | dtrace4linux (auto)
 - Perfetto (auto)
+- trace (auto)
+- eprobes | eprobetrace (auto)
+- trace events (auto)
+- perf-tools (auto)
+- Valgrind | callgrind (auto)
+- auditd | Linux Audit (auto)
+- gprof (auto)
 
 ## Memory leak
 - OProfile (auto)
 - javathreads (auto)
+- wakeup (auto)
 
 ## Race condition
 - javaflow (auto)
 - Tracee (auto)
 - ply (auto)
 - pwru | Packet, where are you? (auto)
-- uprobe (auto)
 - apitrace (auto)
 - blktrace (auto)
 - uftrace (auto)
+- LTTng-UST (auto)
 
 ## Heisenbug
 - biolatpcts (auto)
@@ -62,7 +65,6 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - javaobjnew (auto)
 - javastat (auto)
 - kvmexit (auto)
-- loads (auto)
 - mdflush (auto)
 - mysqld_qslower (auto)
 - naptime (auto)
@@ -103,8 +105,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - virtiostat (auto)
 - wqlat (auto)
 - writeback (auto)
-- uprobes (auto)
-- profile (auto)
+- uprobes | uprobe | uprobetracer (auto)
 - ktap (auto)
 - retsnoop (auto)
 - tracepoints | kernel tracepoints (auto)
@@ -113,7 +114,6 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - biosnoop (auto)
 - biotop (auto)
 - cachestat (auto)
-- deadlock (auto)
 - funccount (auto)
 - funcgraph (auto)
 - funclatency (auto)
@@ -192,9 +192,40 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - zfsdist (auto)
 - zfsslower (auto)
 - KernelShark (auto)
-- fatrace (auto)
 - rr (auto)
+- boot-time tracing | boottime-trace (auto)
+- fprobe | fprobetrace (auto)
+- user_events (auto)
+- hwlat | hwlat_detector (auto)
+- osnoise | osnoise-tracer (auto)
+- irqsoff (auto)
+- preemptoff (auto)
+- preemptirqsoff (auto)
+- wakeup_dl (auto)
+- wakeup_rt (auto)
+- branch | branch tracer (auto)
+- reset-trace (auto)
+- reset-ftrace (auto)
+- loads (auto)
+- profile (auto)
+- deadlock (auto)
+- function (auto)
+- function_graph (auto)
+- Intel Trace Hub | intel_th (auto)
+- mmiotrace (auto)
+- timerlat | timerlat-tracer (auto)
+- blk (auto)
+- Trace Compass (auto)
+- Intel PT (auto)
+- CoreSight (auto)
+- rtla (auto)
+- kretprobes (auto)
 
 ## Bit Flip
 - criticalstat
   note: An eBPF/bcc tool that tracks long preemption-off and interrupt-disabled kernel sections.
+
+## Inbox
+- CTF (Common Trace Format) | CTF (suggested: leak)
+- Perfetto trace processor (suggested: race)
+- fatrace (suggested: heisenbug)

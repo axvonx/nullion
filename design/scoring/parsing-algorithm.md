@@ -1,16 +1,16 @@
 # Scoring: parsing-algorithm (Name a parsing algorithm)
 
-35 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+37 answers (Bit Flip and Works on my machine left out); 0 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 2 (6%) | 3 | 0 |
-| npe | 10 (29%) | 6 | 0 |
-| leak | 0 (0%) | 8 | 0 |
-| race | 1 (3%) | 8 | 0 |
-| heisenbug | 22 (63%) | 10 | 0 |
+| off-by-one | 2 (5%) | 2 | 0 |
+| npe | 10 (27%) | 12 | 0 |
+| leak | 0 (0%) | 0 | 0 |
+| race | 2 (5%) | 1 | 0 |
+| heisenbug | 23 (62%) | 22 | 0 |
 
-Same tier as today: 12/35 (34%).
+Same tier as today: 35/37 (95%).
 
 ## Off-by-one (2)
 
@@ -24,12 +24,12 @@ LR parser 3.2 [0c 0q 0f 0s], LL(k) parsing 2.9 [0c 0q 0f 0s], LALR parser 2.9 [9
 
 
 
-## Race condition (1)
+## Race condition (2)
 
-Marpa 0.8 [0c 24q 0f 0s]
+Earley parser 1.9 [615c 27q 0f 0s], Marpa 0.8 [0c 24q 0f 0s]
 
-## Heisenbug (22)
+## Heisenbug (23)
 
-Chart parser 1.9 [82c 0q 0f 0s], Canonical LR parser 1.9 [0c 0q 0f 0s], Precedence climbing 1.6 [0c 0q 0f 0s], LR-regular parsing 1.6 [0c 0q 0f 0s], GLR parser 1.5 [383c 0q 0f 0s], Canonical LR(1) parsing 1.5 [0c 0q 0f 0s], Tail recursive parser 1.4 [16c 0q 0f 0s], Recursive ascent parser 1.4 [96c 0q 0f 0s], Pager's LR(1) algorithm 1.4 [0c 0q 0f 0s], Pratt parsing 1.4 [0c 5q 0f 0s], IELR(1) parsing 1.3 [0c 0q 0f 0s], Simple precedence parsing 1.2 [0c 0q 0f 0s], Valiant's algorithm 1.2 [0c 0q 0f 0s], Augmented transition network parsing 1.2 [69c 0q 0f 0s], ALL(*) parsing 1.2 [0c 0q 0f 0s], Left corner parser 1.1 [0c 0q 0f 0s], Bounded-context parsing 0.7 [0c 0q 0f 0s], Unger's parsing method 0.7 [0c 0q 0f 0s], Parsing with derivatives 0.7 [0c 0q 0f 0s], Kasami's algorithm 0.5 [0c 0q 0f 0s], Pika parsing 0.5 [0c 0q 0f 0s], Frost-Hafiz-Callaghan parsing 0.5 [0c 0q 0f 0s]
+Chart parser 1.9 [82c 0q 0f 0s], Canonical LR parser 1.9 [0c 0q 0f 0s], Precedence climbing 1.6 [0c 0q 0f 0s], LR-regular parsing 1.6 [0c 0q 0f 0s], Packrat parser 1.6 [281c 5q 0f 0s], GLR parser 1.5 [383c 0q 0f 0s], Canonical LR(1) parsing 1.5 [0c 0q 0f 0s], Tail recursive parser 1.4 [16c 0q 0f 0s], Recursive ascent parser 1.4 [96c 0q 0f 0s], Pager's LR(1) algorithm 1.4 [0c 0q 0f 0s], Pratt parsing 1.4 [0c 5q 0f 0s], IELR(1) parsing 1.3 [0c 0q 0f 0s], Simple precedence parsing 1.2 [0c 0q 0f 0s], Valiant's algorithm 1.2 [0c 0q 0f 0s], Augmented transition network parsing 1.2 [69c 0q 0f 0s], ALL(*) parsing 1.2 [0c 0q 0f 0s], Left corner parser 1.1 [0c 0q 0f 0s], Bounded-context parsing 0.7 [0c 0q 0f 0s], Unger's parsing method 0.7 [0c 0q 0f 0s], Parsing with derivatives 0.7 [0c 0q 0f 0s], Kasami's algorithm 0.5 [0c 0q 0f 0s], Pika parsing 0.5 [0c 0q 0f 0s], Frost-Hafiz-Callaghan parsing 0.5 [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]

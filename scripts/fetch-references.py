@@ -40,6 +40,8 @@ Git sources are shallow clones (depth 1), kept up to date by `git pull` only whe
   awesome-di    the dependency-injection sections of awesome-java, -dotnet, -go and -php, and awesome-cpp lines
                 that mention it, as awesome-dependency-injection.txt: "<list>\t<project>" per line.  ~0.6 MB
   xunit-smells  xunitpatterns.com's Test Smells index (Meszaros, xUnit Test Patterns) + xunit-test-smells.txt.
+  linux-tracers the ftrace tracers the kernel registers (`.name = "..."` in kernel/trace/*.c of the local kernel
+                tree, fetch-corpora.py kernel) as linux-ftrace-tracers.txt: one tracer per line.
   postmortems   danluu/post-mortems README + postmortems.txt: one public incident write-up per line,
                 "<company> (<year from the link, or ?>): <what happened>".
   gh-topic-di   the 300 most-starred GitHub repos tagged dependency-injection (any language), via `gh api`, as
@@ -272,6 +274,22 @@ def postmortems() -> None:
     write_derived(REFS / "postmortems.txt", "\n".join(rows) + "\n", url, f"{len(rows)} incident write-ups")
 
 
+def linux_tracers() -> None:
+    src = fc.CORPORA / "kernel" / "linux-src" / "kernel" / "trace"
+    if not src.is_dir():
+        raise RuntimeError(f"linux-tracers: no {src} (python3 -I scripts/fetch-corpora.py kernel)")
+    names = set()
+    for c in sorted(src.glob("*.c")):
+        text = c.read_text(errors="replace")
+        for m in re.finditer(r"^(?:static )?struct tracer \w+(?:\s+__\w+)*\s*=\s*\{(.*?)^\};", text, re.M | re.S):
+            n = re.search(r'\.name\s*=\s*"([^"]+)"', m.group(1))
+            if n:
+                names.add(n.group(1))
+    if len(names) < 10:
+        raise RuntimeError(f"linux-tracers: only {len(names)} tracers found in {src} (registration syntax changed?)")
+    write_derived(REFS / "linux-ftrace-tracers.txt", "\n".join(sorted(names)) + "\n", str(src), f"{len(names)} ftrace tracers")
+
+
 def man_pages() -> None:
     git("man-pages", "https://git.kernel.org/pub/scm/docs/man-pages/man-pages.git")
     root = REFS / "git" / "man-pages"
@@ -415,6 +433,7 @@ SOURCES = {
     "fowler": fowler,
     "awesome-di": awesome_di,
     "xunit-smells": xunit_smells,
+    "linux-tracers": linux_tracers,
     "postmortems": postmortems,
     "gh-topic-di": lambda: gh_topic("dependency-injection"),
     "blender-noise": blender_noise,

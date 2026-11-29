@@ -714,5 +714,121 @@
  "Tracee": {
   "score": 1.06,
   "confidence": 0.7
+ },
+ "function": {
+  "score": 1.69,
+  "confidence": 0.15
+ },
+ "function_graph": {
+  "score": 1.53,
+  "confidence": 0.57
+ },
+ "Intel Trace Hub": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "mmiotrace": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "timerlat": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "wakeup": {
+  "score": 1.16,
+  "confidence": 0.45
+ },
+ "blk": {
+  "score": 1.84,
+  "confidence": 0.44
+ },
+ "boot-time tracing": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "eprobes": {
+  "score": 2.02,
+  "confidence": 0.6
+ },
+ "fprobe": {
+  "score": 0.95,
+  "confidence": 0.68
+ },
+ "user_events": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "hwlat": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "osnoise": {
+  "score": 0.89,
+  "confidence": 0.71
+ },
+ "irqsoff": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "preemptoff": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "preemptirqsoff": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "wakeup_dl": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "wakeup_rt": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "branch": {
+  "score": 0.88,
+  "confidence": 0.59
+ },
+ "reset-trace": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "reset-ftrace": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "trace events": {
+  "score": 1.98,
+  "confidence": 0.36
+ },
+ "Trace Compass": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "Intel PT": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "CoreSight": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "rtla": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "perf-tools": {
+  "score": 2.78,
+  "confidence": 0.68
+ },
+ "LTTng-UST": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "kretprobes": {
+  "score": 1.71,
+  "confidence": 0.54
  }
 }

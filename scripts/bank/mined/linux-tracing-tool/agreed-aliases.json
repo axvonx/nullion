@@ -1,1 +1,8 @@
-{}
+{
+ "kprobes": [
+  "kprobetrace"
+ ],
+ "uprobes": [
+  "uprobetracer"
+ ]
+}

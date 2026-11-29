@@ -1,16 +1,16 @@
 # Scoring: color-space (Name a color space)
 
-70 answers (Bit Flip and Works on my machine left out); 6 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+71 answers (Bit Flip and Works on my machine left out); 6 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
 | off-by-one | 4 (6%) | 4 | 0 |
-| npe | 7 (10%) | 7 | 0 |
+| npe | 7 (10%) | 8 | 0 |
 | leak | 2 (3%) | 2 | 0 |
-| race | 3 (4%) | 3 | 0 |
-| heisenbug | 54 (77%) | 54 | 0 |
+| race | 4 (6%) | 3 | 0 |
+| heisenbug | 54 (76%) | 54 | 0 |
 
-Same tier as today: 70/70 (100%).
+Same tier as today: 70/71 (99%).
 
 ## Off-by-one (4)
 
@@ -24,9 +24,9 @@ HSV 4.3 [0c 0q 0f 0s], CMYK 4.1 [15072c 322q 0f 0s], YCbCr 2.6 [4450c 21q 0f 0s]
 
 PAL/SECAM 1.5 [18917c 0q 0f 0s], NTSC 1.5 [9875c 4q 0f 0s]
 
-## Race condition (3)
+## Race condition (4)
 
-Rec. 709 2.0 [3632c 0q 0f 0s], YPbPr 1.7 [2637c 0q 0f 0s], Rec. 2020 1.4 [3143c 0q 0f 0s]
+Rec. 709 2.0 [3632c 0q 0f 0s], YPbPr 1.7 [2637c 0q 0f 0s], Rec. 2020 1.4 [3143c 0q 0f 0s], CIELUV 1.2 [2332c 8q 0f 0s]
 
 ## Heisenbug (54)
 

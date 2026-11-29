@@ -9,8 +9,10 @@
    "tier": "Off-by-one"
   },
   {
-   "name": "tcpdump",
-   "aliases": [],
+   "name": "perf",
+   "aliases": [
+    "perf_events"
+   ],
    "tier": "Off-by-one"
   },
   {
@@ -21,8 +23,10 @@
    "tier": "Works on my machine"
   },
   {
-   "name": "profile",
-   "aliases": [],
+   "name": "eBPF",
+   "aliases": [
+    "BPF"
+   ],
    "tier": "Null pointer exception"
   },
   {
@@ -31,556 +35,140 @@
    "tier": "Null pointer exception"
   },
   {
-   "name": "Valgrind",
-   "aliases": [
-    "callgrind"
-   ],
-   "tier": "Null pointer exception"
-  },
-  {
-   "name": "rr",
-   "aliases": [],
-   "tier": "Null pointer exception"
-  },
-  {
-   "name": "fatrace",
-   "aliases": [],
-   "tier": "Null pointer exception"
-  },
-  {
-   "name": "auditd",
-   "aliases": [
-    "Linux Audit"
-   ],
-   "tier": "Null pointer exception"
-  },
-  {
-   "name": "OProfile",
-   "aliases": [],
-   "tier": "Null pointer exception"
-  },
-  {
-   "name": "gprof",
-   "aliases": [],
-   "tier": "Null pointer exception"
-  },
-  {
-   "name": "ply",
-   "aliases": [],
-   "tier": "Null pointer exception"
-  },
-  {
-   "name": "ktap",
-   "aliases": [],
-   "tier": "Null pointer exception"
-  },
-  {
-   "name": "pwru",
-   "aliases": [
-    "Packet, where are you?"
-   ],
-   "tier": "Null pointer exception"
-  },
-  {
-   "name": "retsnoop",
-   "aliases": [],
-   "tier": "Null pointer exception"
-  },
-  {
-   "name": "apitrace",
-   "aliases": [],
-   "tier": "Null pointer exception"
-  },
-  {
-   "name": "bashreadline",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "biolatency",
-   "aliases": [
-    "biolatency-kp"
-   ],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "biosnoop",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "biotop",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "cachestat",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "deadlock",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
    "name": "execsnoop",
    "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "funccount",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "funcgraph",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "funclatency",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "functrace",
-   "aliases": [],
-   "tier": "Memory leak"
+   "tier": "Null pointer exception"
   },
   {
    "name": "iolatency",
    "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "iosnoop",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "killsnoop",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "kprobe",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "memleak",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "offcputime",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "oomkill",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "opensnoop",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "runqlat",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "sslsniff",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "stackcount",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "syscount",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "tcpaccept",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "tcpconnect",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "tcpdrop",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "tcplife",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "tcpretrans",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "tcptop",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "trace",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "uprobe",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": "perf",
-   "aliases": [
-    "perf_events"
-   ],
-   "tier": "Memory leak"
+   "tier": "Null pointer exception"
   },
   {
    "name": "ftrace",
    "aliases": [],
-   "tier": "Memory leak"
+   "tier": "Null pointer exception"
   },
   {
    "name": "LTTng",
    "aliases": [
     "Linux Trace Toolkit next generation"
    ],
-   "tier": "Memory leak"
+   "tier": "Null pointer exception"
   },
   {
    "name": "bpftrace",
    "aliases": [],
-   "tier": "Memory leak"
+   "tier": "Null pointer exception"
   },
   {
    "name": "BCC",
    "aliases": [
     "BPF Compiler Collection"
    ],
-   "tier": "Memory leak"
+   "tier": "Null pointer exception"
   },
   {
    "name": "trace-cmd",
    "aliases": [],
-   "tier": "Memory leak"
+   "tier": "Null pointer exception"
   },
   {
    "name": "kprobes",
-   "aliases": [],
-   "tier": "Memory leak"
+   "aliases": [
+    "kprobetrace"
+   ],
+   "tier": "Null pointer exception"
   },
   {
    "name": "sysdig",
    "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "DTrace",
+   "aliases": [
+    "DTrace for Linux",
+    "dtrace4linux"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Perfetto",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "kprobe",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "trace",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "eprobes",
+   "aliases": [
+    "eprobetrace"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "trace events",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "perf-tools",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "OProfile",
+   "aliases": [],
    "tier": "Memory leak"
   },
   {
-   "name": "argdist",
+   "name": "javathreads",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "wakeup",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "javaflow",
    "aliases": [],
    "tier": "Race condition"
   },
   {
-   "name": "bindsnoop",
+   "name": "Tracee",
    "aliases": [],
    "tier": "Race condition"
   },
   {
-   "name": "biostacks",
+   "name": "ply",
    "aliases": [],
    "tier": "Race condition"
   },
   {
-   "name": "bitesize",
+   "name": "pwru",
+   "aliases": [
+    "Packet, where are you?"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "uprobe",
    "aliases": [],
    "tier": "Race condition"
   },
   {
-   "name": "bpflist",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "btrfsdist",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "btrfsslower",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "cachetop",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "capable",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "cpudist",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "dbslower",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "dbstat",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "dcsnoop",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "dcstat",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "dirtop",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "exitsnoop",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "ext4dist",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "ext4slower",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "filelife",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "fileslower",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "filetop",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "funcslower",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "gethostlatency",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "klockstat",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "llcstat",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "mountsnoop",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "nfsdist",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "nfsslower",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "offwaketime",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "pidpersec",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "pythoncalls",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "pythonflow",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "pythongc",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "pythonstat",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "runqlen",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "runqslower",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "ssllatency",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "sslsnoop",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "stacksnoop",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "statsnoop",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "swapin",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "syncsnoop",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "tcpconnlat",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "tcprtt",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "tcpstates",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "tcptracer",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "threadsnoop",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "tplist",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "tpoint",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "ttysnoop",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "vfscount",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "vfsstat",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "wakeuptime",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "xfsdist",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "xfsslower",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "zfsdist",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "zfsslower",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": "KernelShark",
+   "name": "apitrace",
    "aliases": [],
    "tier": "Race condition"
   },
@@ -595,7 +183,7 @@
    "tier": "Race condition"
   },
   {
-   "name": "Perfetto",
+   "name": "LTTng-UST",
    "aliases": [],
    "tier": "Race condition"
   },
@@ -660,11 +248,6 @@
    "tier": "Heisenbug"
   },
   {
-   "name": "javaflow",
-   "aliases": [],
-   "tier": "Heisenbug"
-  },
-  {
    "name": "javagc",
    "aliases": [],
    "tier": "Heisenbug"
@@ -680,17 +263,7 @@
    "tier": "Heisenbug"
   },
   {
-   "name": "javathreads",
-   "aliases": [],
-   "tier": "Heisenbug"
-  },
-  {
    "name": "kvmexit",
-   "aliases": [],
-   "tier": "Heisenbug"
-  },
-  {
-   "name": "loads",
    "aliases": [],
    "tier": "Heisenbug"
   },
@@ -896,11 +469,596 @@
   },
   {
    "name": "uprobes",
+   "aliases": [
+    "uprobetracer"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ktap",
    "aliases": [],
    "tier": "Heisenbug"
   },
   {
-   "name": "Tracee",
+   "name": "retsnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tracepoints",
+   "aliases": [
+    "kernel tracepoints"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "bashreadline",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "biolatency",
+   "aliases": [
+    "biolatency-kp"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "biosnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "biotop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "cachestat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "funccount",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "funcgraph",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "funclatency",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "functrace",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "iosnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "killsnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "memleak",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "offcputime",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "oomkill",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "opensnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "runqlat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "sslsniff",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "stackcount",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "syscount",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tcpaccept",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tcpconnect",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tcpdrop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tcplife",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tcpretrans",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tcptop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "argdist",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "bindsnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "biostacks",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "bitesize",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "bpflist",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "btrfsdist",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "btrfsslower",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "cachetop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "capable",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "cpudist",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "dbslower",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "dbstat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "dcsnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "dcstat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "dirtop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "exitsnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ext4dist",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ext4slower",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "filelife",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "fileslower",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "filetop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "funcslower",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "gethostlatency",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "klockstat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "llcstat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "mountsnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "nfsdist",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "nfsslower",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "offwaketime",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "pidpersec",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "pythoncalls",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "pythonflow",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "pythongc",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "pythonstat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "runqlen",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "runqslower",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ssllatency",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "sslsnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "stacksnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "statsnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "swapin",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "syncsnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tcpconnlat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tcprtt",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tcpstates",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tcptracer",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "threadsnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tplist",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tpoint",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ttysnoop",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "vfscount",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "vfsstat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "wakeuptime",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "xfsdist",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "xfsslower",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "zfsdist",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "zfsslower",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "KernelShark",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "rr",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "boot-time tracing",
+   "aliases": [
+    "boottime-trace"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "fprobe",
+   "aliases": [
+    "fprobetrace"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "user_events",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "hwlat",
+   "aliases": [
+    "hwlat_detector"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "osnoise",
+   "aliases": [
+    "osnoise-tracer"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "irqsoff",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "preemptoff",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "preemptirqsoff",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "wakeup_dl",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "wakeup_rt",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "branch",
+   "aliases": [
+    "branch tracer"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "reset-trace",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "reset-ftrace",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "loads",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "profile",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "deadlock",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "function",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "function_graph",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Intel Trace Hub",
+   "aliases": [
+    "intel_th"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "mmiotrace",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "timerlat",
+   "aliases": [
+    "timerlat-tracer"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "blk",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Trace Compass",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Intel PT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CoreSight",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "rtla",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "kretprobes",
    "aliases": [],
    "tier": "Heisenbug"
   },

@@ -1,16 +1,16 @@
 # Scoring: bootloader (Name a bootloader)
 
-58 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
+60 answers (Bit Flip and Works on my machine left out); 1 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families).
 
 | tier | new | bank today | of the new, confirmed lines that disagree |
 |---|---|---|---|
-| off-by-one | 1 (2%) | 5 | 0 |
-| npe | 9 (16%) | 4 | 0 |
-| leak | 2 (3%) | 5 | 0 |
-| race | 5 (9%) | 15 | 0 |
-| heisenbug | 41 (71%) | 29 | 0 |
+| off-by-one | 1 (2%) | 1 | 0 |
+| npe | 9 (15%) | 11 | 0 |
+| leak | 2 (3%) | 2 | 0 |
+| race | 6 (10%) | 5 | 0 |
+| heisenbug | 42 (70%) | 41 | 0 |
 
-Same tier as today: 31/58 (53%).
+Same tier as today: 58/60 (97%).
 
 ## Off-by-one (1)
 
@@ -24,12 +24,12 @@ Windows Boot Manager 3.5 [0c 86q 0f 0s], SYSLINUX 2.9 [811c 159q 30f 0s], U-Boot
 
 pxeboot 1.6 [0c 609q 0f 0s], iPXE 1.5 [0c 64q 14f 2112s]
 
-## Race condition (5)
+## Race condition (6)
 
-OpenCore 1.8 [0c 28q 0f 0s], GRUB4DOS 1.7 [0c 16q 3f 0s], m1n1 1.4 [0c 0q 7f 4330s], Limine 1.3 [1094c 0q 22f 4002s], ZFSBootMenu 0.8 [0c 0q 4f 1173s]
+OpenCore 1.8 [0c 28q 0f 0s], GRUB4DOS 1.7 [0c 16q 3f 0s], m1n1 1.4 [0c 0q 7f 4330s], Limine 1.3 [1094c 0q 22f 4002s], barebox 1.0 [146c 10q 0f 0s], ZFSBootMenu 0.8 [0c 0q 4f 1173s]
 
-## Heisenbug (41)
+## Heisenbug (42)
 
-boot.efi 1.9 [0c 0q 0f 0s], BOOTX 1.9 [0c 0q 0f 0s], aboot 1.7 [0c 0q 3f 16s], rEFInd 1.6 [1154c 0q 19f 0s], PXELINUX 1.6 [0c 0q 0f 0s], LOADLIN 1.6 [0c 0q 2f 0s], boot2 1.6 [0c 0q 0f 0s], iBoot 1.6 [754c 0q 0f 0s], Chameleon 1.5 [0c 0q 4f 0s], BootMagic 1.4 [0c 0q 0f 0s], pxegrub 1.4 [0c 0q 0f 0s], boot0 1.3 [0c 0q 1f 0s], boot1 1.3 [0c 0q 0f 0s], Etherboot 1.2 [0c 0q 1f 0s], rEFIt 1.2 [88c 0q 1f 0s], Quik 1.2 [13c 0q 0f 0s], MCUboot 1.2 [0c 0q 0f 0s], SILO 1.1 [0c 0q 0f 0s], GRUB stage 1.5 1.1 [0c 0q 0f 0s], Yaboot 1.1 [33c 0q 3f 0s], FreeLoader 1.1 [0c 0q 0f 0s], TrustedGRUB2 1.1 [0c 0q 1f 193s], efilinux 1.0* [0c 0q 2f 0s], Plop Boot Manager 0.9 [114c 0q 1f 0s], OS/2 Boot Manager 0.9 [0c 0q 0f 0s], U-Boot SPL 0.9 [0c 0q 0f 0s], pygrub 0.9 [0c 0q 0f 0s], RedBoot 0.9 [132c 0q 0f 0s], XOSL 0.8 [138c 0q 0f 0s], ELILO 0.8 [0c 3q 8f 0s], bootblk 0.8 [0c 0q 0f 0s], RouterBOOT 0.8 [0c 0q 0f 0s], Gujin 0.7 [0c 0q 0f 0s], arcboot 0.7 [0c 0q 2f 0s], Cromwell 0.7 [0c 6q 3f 0s], Depthcharge 0.7 [0c 0q 1f 0s], MILO 0.6 [10c 0q 2f 0s], gptboot 0.5 [0c 0q 0f 0s], arcload 0.5 [0c 0q 3f 0s], BeOS Boot Manager 0.3 [0c 0q 0f 0s], HP-UX ISL 0.3 [0c 0q 0f 0s]
+boot.efi 1.9 [0c 0q 0f 0s], BOOTX 1.9 [0c 0q 0f 0s], aboot 1.7 [0c 0q 3f 16s], rEFInd 1.6 [1154c 0q 19f 0s], PXELINUX 1.6 [0c 0q 0f 0s], LOADLIN 1.6 [0c 0q 2f 0s], boot2 1.6 [0c 0q 0f 0s], iBoot 1.6 [754c 0q 0f 0s], Chameleon 1.5 [0c 0q 4f 0s], BootMagic 1.4 [0c 0q 0f 0s], pxegrub 1.4 [0c 0q 0f 0s], boot0 1.3 [0c 0q 1f 0s], boot1 1.3 [0c 0q 0f 0s], Etherboot 1.2 [0c 0q 1f 0s], rEFIt 1.2 [88c 0q 1f 0s], Quik 1.2 [13c 0q 0f 0s], MCUboot 1.2 [0c 0q 0f 0s], GRUB stage 1.5 1.1 [0c 0q 0f 0s], SILO 1.1 [0c 0q 0f 0s], Yaboot 1.1 [33c 0q 3f 0s], FreeLoader 1.1 [0c 0q 0f 0s], TrustedGRUB2 1.1 [0c 0q 1f 193s], Petitboot 1.0 [0c 0q 3f 0s], efilinux 1.0* [0c 0q 2f 0s], Plop Boot Manager 0.9 [114c 0q 1f 0s], OS/2 Boot Manager 0.9 [0c 0q 0f 0s], pygrub 0.9 [0c 0q 0f 0s], U-Boot SPL 0.9 [0c 0q 0f 0s], RedBoot 0.9 [132c 0q 0f 0s], XOSL 0.8 [138c 0q 0f 0s], bootblk 0.8 [0c 0q 0f 0s], ELILO 0.8 [0c 3q 8f 0s], RouterBOOT 0.8 [0c 0q 0f 0s], Gujin 0.7 [0c 0q 0f 0s], arcboot 0.7 [0c 0q 2f 0s], Cromwell 0.7 [0c 6q 3f 0s], Depthcharge 0.7 [0c 0q 1f 0s], MILO 0.6 [10c 0q 2f 0s], gptboot 0.5 [0c 0q 0f 0s], arcload 0.5 [0c 0q 3f 0s], BeOS Boot Manager 0.3 [0c 0q 0f 0s], HP-UX ISL 0.3 [0c 0q 0f 0s]
 
 `*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars]
