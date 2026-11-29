@@ -13,6 +13,7 @@
 | [block-cipher](block-cipher.md) | 1 | https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html (28/37, 30/56) |
 | [data-structure](data-structure.md) | 1 | https://en.wikipedia.org/wiki/List_of_data_structures (79/97, 82/181) |
 | [gradient-based-optimizer](gradient-based-optimizer.md) | 1 | https://optax.readthedocs.io/en/latest/api/optimizers.html (30/44, 31/58) |
+| [linux-device-node](linux-device-node.md) | 1 | https://docs.kernel.org/admin-guide/devices.html (71/74, 111/114) |
 | [lossless-compression-algorithm](lossless-compression-algorithm.md) | 1 | https://en.wikipedia.org/wiki/Lossless_compression (36/45, 28/49) |
 | [operating-system](operating-system.md) | 1 | https://en.wikipedia.org/wiki/List_of_operating_systems (186/367, 618/2260) |
 | [programming-language](programming-language.md) | 1 | https://en.wikipedia.org/wiki/List_of_programming_languages (216/344, 659/1875) |
@@ -24,7 +25,6 @@
 | [database](database.md) | 2 | https://awesome.ecosyste.ms/projects/github.com%2Ftamnd%2Fdbdb-index (76/103, 54/84) |
 | [game-engine](game-engine.md) | 2 | https://en.wikipedia.org/wiki/List_of_game_engines (56/59, 41/64) |
 | [historical-cipher](historical-cipher.md) | 2 | https://www.wikipedia.com/wiki/Classical_cipher (34/45, 21/37) |
-| [linux-device-node](linux-device-node.md) | 2 | https://docs.kernel.org/admin-guide/devices.html (71/74, 111/114) |
 | [non-cryptographic-hash-function](non-cryptographic-hash-function.md) | 2 | https://en.wikipedia.org/wiki/List_of_hash_functions (32/42, 32/75) |
 | [post-quantum-signature-scheme](post-quantum-signature-scheme.md) | 2 | https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization (28/34, 38/46) |
 | [serialization-format](serialization-format.md) | 2 | https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats (45/54, 26/31) |

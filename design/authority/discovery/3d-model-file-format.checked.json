@@ -1,0 +1,122 @@
+[
+ {
+  "url": "https://docs.fileformat.com/3d/",
+  "ok": true,
+  "head": 39,
+  "head_total": 55,
+  "bank": 26,
+  "bank_total": 60,
+  "items": 106,
+  "new": [
+   "BHV",
+   "BIP",
+   "AC",
+   "F3D",
+   "MTL",
+   "POV",
+   "DBM",
+   "MP",
+   "DRC",
+   "E57",
+   "JT",
+   "3D2",
+   "IPT",
+   "PRC",
+   "RVM",
+   "U3D"
+  ],
+  "why": "FileFormat.com 3D section with a list of popular 3D file extensions and their associated formats.",
+  "candidate": true
+ },
+ {
+  "url": "https://docs.mcneel.com/rhino/9/help/en-us/fileio/_index_of_import_export_file_types.htm",
+  "ok": true,
+  "head": 33,
+  "head_total": 55,
+  "bank": 21,
+  "bank_total": 60,
+  "items": 67,
+  "new": [
+   "All Files",
+   "Skip To Main Content",
+   "Advanced settings",
+   "Rhino 3D Models",
+   "Rhino 3D Models Backup",
+   "Rhino Worksession",
+   "Adobe Illustrator",
+   "AutoCAD Drawing",
+   "AutoCAD Drawing Exchange",
+   "E57",
+   "Encapsulated PostScript",
+   "GHS Geometry",
+   "GTS",
+   "Geomview OFF",
+   "Portable Document Format",
+   "Raw Triangles",
+   "Scalable Vector Graphics",
+   "VDA",
+   "WAMIT",
+   "Rhino 2~8 3D Models",
+   "ACIS",
+   "Autodesk Design Web Format",
+   "Enhanced Metafile",
+   "GHS Part Maker",
+   "Google Earth",
+   "Moray UDO",
+   "Object Properties",
+   "Windows Metafile",
+   "XAML"
+  ],
+  "why": "Rhino 9 index of import and export file types, a vendor reference listing 3D geometry formats.",
+  "candidate": true
+ },
+ {
+  "url": "https://edutechwiki.unige.ch/en/3D_file_format",
+  "ok": true,
+  "head": 33,
+  "head_total": 55,
+  "bank": 23,
+  "bank_total": 60,
+  "items": 30,
+  "new": [
+   "Okino",
+   "GITF",
+   "talk"
+  ],
+  "why": "Non-exhaustive list of 3D file formats with per-format entries that cite Wikipedia (3DS, DXF, glTF, OBJ, PLY, STL, and others).",
+  "candidate": true
+ },
+ {
+  "url": "https://www.file-extensions.org/file-types/3d-graphics-cad-cam-files",
+  "ok": true,
+  "head": 30,
+  "head_total": 55,
+  "bank": 25,
+  "bank_total": 60,
+  "items": 515,
+  "new": [],
+  "why": "Directory of 3D graphics and CAD/CAM/CAE file extensions, including scene and animation formats.",
+  "candidate": true
+ },
+ {
+  "url": "https://sources.debian.org/src/assimp/6.0.4%2Bds-1/doc/Fileformats.md",
+  "ok": false,
+  "note": "HTTPError: HTTP Error 404: Not Found",
+  "why": "github.io/f3d/doc/user/SUPPORTED_FORMATS.html: HTTPError: HTTP Error 404: Not Found",
+  "candidate": false
+ },
+ {
+  "url": "https://sources.debian.org/src/assimp/6.0.4%2Bds-1/doc/Fileformats.md",
+  "ok": false,
+  "note": "HTTPError: HTTP Error 404: Not Found",
+  "why": "",
+  "candidate": false
+ },
+ {
+  "url": "https://mwestphal.github.io/f3d/doc/user/SUPPORTED_FORMATS.html",
+  "ok": false,
+  "note": "HTTPError: HTTP Error 404: Not Found",
+  "why": "",
+  "candidate": false
+ }
+]

@@ -46,6 +46,7 @@ Git sources are shallow clones (depth 1), kept up to date by `git pull` only whe
                 "<page slug>\t<mnemonic>\t<title>" per row; mnemonics sharing a slug are one SDM page (MOVS, MOVSB...).
   x86-ext       x86-extensions.tsv from the local uops.info instructions.xml (uops above): "<mnemonic>\t<extension>",
                 one row per instruction class and extension (_LOCK and operand-form suffixes dropped).
+  python-modindex  docs.python.org's Python module index + python-modindex.txt: top-level public modules, one per line.
   postmortems   danluu/post-mortems README + postmortems.txt: one public incident write-up per line,
                 "<company> (<year from the link, or ?>): <what happened>".
   gh-topic-di   the 300 most-starred GitHub repos tagged dependency-injection (any language), via `gh api`, as
@@ -321,6 +322,17 @@ def x86_ext() -> None:
     write_derived(REFS / "x86-extensions.tsv", "\n".join(f"{i}\t{e}" for i, e in sorted(rows)) + "\n", str(src), f"{len(rows)} classes")
 
 
+def python_modindex() -> None:
+    url = "https://docs.python.org/3/py-modindex.html"
+    src = REFS / "python-modindex.html"
+    fc.download(url, src)
+    mods = sorted({m for m in re.findall(r'<code class="xref">([^<]+)</code>', src.read_text(errors="replace"))
+                   if "." not in m and not m.startswith("_")})
+    if len(mods) < 150:
+        raise RuntimeError(f"python-modindex: only {len(mods)} modules parsed from {url}")
+    write_derived(REFS / "python-modindex.txt", "\n".join(mods) + "\n", url, f"{len(mods)} top-level modules")
+
+
 def man_pages() -> None:
     git("man-pages", "https://git.kernel.org/pub/scm/docs/man-pages/man-pages.git")
     root = REFS / "git" / "man-pages"
@@ -467,6 +479,7 @@ SOURCES = {
     "linux-tracers": linux_tracers,
     "x86-sdm": x86_sdm,
     "x86-ext": x86_ext,
+    "python-modindex": python_modindex,
     "postmortems": postmortems,
     "gh-topic-di": lambda: gh_topic("dependency-injection"),
     "blender-noise": blender_noise,

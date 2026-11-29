@@ -136,7 +136,7 @@ def check(url: str, head: list[list[str]], allans: list[list[str]], keys: set[st
     new = [t for t in its if misses.norm(t) and misses.norm(t) not in keys and shape(t) in known_shapes
            and not re.fullmatch(r"[\d\s.,%-]+", t)]
     return {"url": url, "ok": True, "head": names_in(norms, head), "head_total": len(head),
-            "bank": names_in(norms, allans), "bank_total": len(allans), "items": len(its), "new": new[:25]}
+            "bank": names_in(norms, allans), "bank_total": len(allans), "items": len(its), "new": new[:300]}
 
 
 def discover(cid: str) -> dict:
@@ -183,6 +183,8 @@ def write(rec: dict) -> None:
             md.append(f"  - new to the bank (examples): {', '.join(c['new'][:20])}")
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{rec['cid']}.md").write_text("\n".join(md) + "\n")
+    # The full measurement (every candidate's new items), for gap triage (scripts/bank/misses.py).
+    (OUT / f"{rec['cid']}.checked.json").write_text(json.dumps(rec["pages"], indent=1, ensure_ascii=False) + "\n")
 
 
 def main() -> int:

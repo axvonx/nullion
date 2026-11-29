@@ -1,0 +1,82 @@
+[
+ {
+  "url": "https://cdn.jsdelivr.net/npm/arch-wiki-md-repo@0.10.84/wiki/_content/english/Daemons.md",
+  "ok": true,
+  "head": 63,
+  "head_total": 180,
+  "bank": 64,
+  "bank_total": 1208,
+  "items": 0,
+  "new": [],
+  "why": "Arch Wiki 'Daemons' page (markdown copy), which has a 'List of daemons' section naming common Linux daemons and their services.",
+  "candidate": false
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/List_of_Unix_daemons",
+  "ok": true,
+  "head": 28,
+  "head_total": 180,
+  "bank": 18,
+  "bank_total": 1208,
+  "items": 65,
+  "new": [
+   "portmap /rpcbind",
+   "swapper",
+   "syncd",
+   "xfsd",
+   "vhand",
+   "improve this article",
+   "removed",
+   "news",
+   "newspapers",
+   "books",
+   "scholar",
+   "daemons",
+   "operating system",
+   "swap",
+   "pages",
+   "memory",
+   "kernel",
+   "fonts"
+  ],
+  "why": "Wikipedia 'List of Unix daemons': a general catalog of daemons commonly found on Unix-like systems (e.g., init, syslogd), though its scope is debated and it is ",
+  "candidate": false
+ },
+ {
+  "url": "https://manpages.debian.org/unstable/systemd/daemon.7.en.html",
+  "ok": true,
+  "head": 8,
+  "head_total": 180,
+  "bank": 8,
+  "bank_total": 1208,
+  "items": 49,
+  "new": [
+   "trixie",
+   "testing",
+   "open",
+   "rpm",
+   "daemon"
+  ],
+  "why": "Debian copy of the daemon(7) man page from systemd. It defines daemons and describes the conventions for them, but its scope is conventions rather than an enume",
+  "candidate": false
+ },
+ {
+  "url": "https://docs.oracle.com/cd/E19109-01/tsolaris8/816-1055/6m7gh31ku/index.html",
+  "ok": true,
+  "head": 7,
+  "head_total": 180,
+  "bank": 5,
+  "bank_total": 1208,
+  "items": 4,
+  "new": [],
+  "why": "Oracle Solaris 8 man page section 1M (Maintenance Commands) index, listing system daemons such as cron and in.tftpd from a vendor reference.",
+  "candidate": false
+ },
+ {
+  "url": "https://src.rcs.uwaterloo.ca/source/xref/openbsd-src/share/man/man8/intro.8?a=true",
+  "ok": false,
+  "note": "URLError: <urlopen error timed out>",
+  "why": "",
+  "candidate": false
+ }
+]

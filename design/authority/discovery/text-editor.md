@@ -9,5 +9,5 @@ Pages found by web search, fetched and parsed here. head = how many of the bank'
 - ★ candidate https://en.wikipedia.org/wiki/Category:Free_text_editors: head 45/77, bank 56/150, 80 list items. Wikipedia category page listing free text-editor articles (about 69 pages in the cached snapshot).
   - new to the bank (examples): Free HTML editors, ACE, Apostrophe, CKEditor, Doom Emacs, FocusWriter, Freemacs, Kupu, Lapis, LaTeX, Leo, Light Table, MarkEdit, Pe, Red, REVTeX, SETEDIT, Spacemacs, TinyMCE, WYMeditor
 - · https://sourceforge.net/software/text-editors/: head 36/77, bank 27/150, 215 list items. SourceForge software directory listing of text-editor projects, with comparison and review data; a directory rather than a curated reference.
-- · https://terminaltrove.com/categories/text-editors: head 17/77, bank 17/150, 75 list items. Terminal Trove registry category of terminal text editors, such as micro, Fresh, and Vim.
+- · https://terminaltrove.com/categories/text-editors: head 17/77, bank 18/150, 75 list items. Terminal Trove registry category of terminal text editors, such as micro, Fresh, and Vim.
 - · https://en.wikipedia.org/wiki/Category:Text_editors: head 12/77, bank 14/150, 64 list items. Wikipedia category page listing member text-editor articles (about 44 pages in the cached snapshot).

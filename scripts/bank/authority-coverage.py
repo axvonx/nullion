@@ -34,6 +34,19 @@ def load_authority(spec: dict) -> dict[str, list[str]]:
     if not f.exists():
         raise SystemExit(f"authority {f} missing: fetch it with scripts/fetch-references.py")
     groups: dict[str, list[str]] = collections.defaultdict(list)
+    if spec["format"] == "regex":  # one entry per match over the whole file: a `name` group, optionally `alias`
+        drop = re.compile(spec["drop"]) if spec.get("drop") else None
+        for m in re.finditer(spec["regex"], f.read_text(errors="replace"), re.M):
+            name = m.group("name").strip()
+            if drop and drop.search(name):
+                continue
+            alias = m.groupdict().get("alias")
+            groups[name] += [name] + ([alias.strip()] if alias else [])
+        if len(groups) < 10:
+            raise SystemExit(f"authority {f}: only {len(groups)} entries matched {spec['regex']!r}: the format changed?")
+        for x in spec.get("exclude", []):
+            groups.pop(x, None)
+        return groups
     for line in f.read_text().splitlines():
         if not line.strip():
             continue

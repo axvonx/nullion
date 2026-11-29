@@ -1,0 +1,78 @@
+[
+ {
+  "url": "https://www.cs.kent.ac.uk/people/staff/rej/gcbook/toc.html",
+  "ok": true,
+  "head": 16,
+  "head_total": 47,
+  "bank": 11,
+  "bank_total": 48,
+  "items": 1,
+  "new": [],
+  "why": "Richard Jones's 'Garbage Collection' book table of contents, listing named collectors such as copying, generational, treadmill, conservative, and distributed co",
+  "candidate": false
+ },
+ {
+  "url": "https://iecc.com/gclist/GC-algorithms.html",
+  "ok": true,
+  "head": 10,
+  "head_total": 47,
+  "bank": 8,
+  "bank_total": 48,
+  "items": 25,
+  "new": [
+   "Basic Algorithms",
+   "Variations",
+   "Conservative collection",
+   "Generational collection",
+   "One-bit reference counting",
+   "Snapshot mark-and-sweep",
+   "Baker's real time copying collection",
+   "Appel-Ellis-Li \"real time\" concurrent collection",
+   "Bartlett's conservative-compacting collection",
+   "Treadmill collection",
+   "Goldberg's tagless collection",
+   "Blacklisting in a conservative collector",
+   "GC FAQ table of contents",
+   "Techniques and algorithms",
+   "Language interfaces",
+   "Difficult topics"
+  ],
+  "why": "GC FAQ 'algorithms' page, a maintained GC reference that defines and lists collector families and terms",
+  "candidate": false
+ },
+ {
+  "url": "https://docs.oracle.com/en/java/javase/25/gctuning/available-collectors.html",
+  "ok": true,
+  "head": 9,
+  "head_total": 47,
+  "bank": 5,
+  "bank_total": 48,
+  "items": 7,
+  "new": [
+   "The Z Garbage Collector",
+   "Selecting a Collector",
+   "Previous"
+  ],
+  "why": "Oracle HotSpot GC tuning guide 'Available Collectors' for JDK 25, listing the JVM's collectors (Serial, Parallel, G1, ZGC, Shenandoah, Epsilon)",
+  "candidate": false
+ },
+ {
+  "url": "https://www.cs.tufts.edu/~nr/cs257/archive/paul-wilson/bigsurv.pdf",
+  "ok": true,
+  "head": 5,
+  "head_total": 47,
+  "bank": 3,
+  "bank_total": 48,
+  "items": 0,
+  "new": [],
+  "why": "Paul Wilson's 'Uniprocessor Garbage Collection Techniques' survey, enumerating reference counting, mark-sweep, mark-compact, copying, treadmill, and incremental",
+  "candidate": false
+ },
+ {
+  "url": "https://www2.cs.arizona.edu/~collberg/Teaching/553/2011/Resources/gc-cohen.pdf",
+  "ok": false,
+  "note": "HTTPError: HTTP Error 404: Not Found",
+  "why": "",
+  "candidate": false
+ }
+]

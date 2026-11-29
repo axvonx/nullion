@@ -1,0 +1,78 @@
+[
+ {
+  "url": "https://en.wikipedia.org/wiki/List_of_common_shading_algorithms",
+  "ok": true,
+  "head": 19,
+  "head_total": 46,
+  "bank": 12,
+  "bank_total": 81,
+  "items": 47,
+  "new": [
+   "Ward anisotropic",
+   "Hanrahan–Krueger model of subsurface scattering",
+   "Bidirectional reflectance distribution function",
+   "Unbiased rendering",
+   "Gamma correction",
+   "improve this article",
+   "\"List of common shading algorithms\"",
+   "Learn how and when to remove this message",
+   "shading algorithms",
+   "computer graphics",
+   "Fresnel equations",
+   "rendering equation",
+   "diffuse reflection",
+   "specular reflection",
+   "Non-photorealistic rendering",
+   "technical illustrations"
+  ],
+  "why": "Wikipedia 'List of common shading algorithms': interpolation techniques (flat, Gouraud, Phong) and illumination models (Lambert, Oren–Nayar, Minnaert, Blinn–Pho",
+  "candidate": false
+ },
+ {
+  "url": "https://courses.grainger.illinois.edu/cs418/fa2024/text/lighting.html",
+  "ok": true,
+  "head": 9,
+  "head_total": 46,
+  "bank": 7,
+  "bank_total": 81,
+  "items": 15,
+  "new": [
+   "MPs",
+   "Oren-Nayer",
+   "Gaussian"
+  ],
+  "why": "UIUC CS418 lighting notes, enumerating easily computed BRDF terms (ambient, diffuse, specular) and diffuse and specular models such as Lambert, Minnaert, Oren-N",
+  "candidate": false
+ },
+ {
+  "url": "https://download.autodesk.com/global/docs/softimage2014/en_us/files/surface_shaders_ShadingModels.htm",
+  "ok": true,
+  "head": 5,
+  "head_total": 46,
+  "bank": 3,
+  "bank_total": 81,
+  "items": 4,
+  "new": [],
+  "why": "Autodesk Softimage reference page on shading models, enumerating product-documented models such as Phong, Blinn, Cook-Torrance and Strauss.",
+  "candidate": false
+ },
+ {
+  "url": "https://google.github.io/filament/Filament.html",
+  "ok": true,
+  "head": 0,
+  "head_total": 46,
+  "bank": 0,
+  "bank_total": 81,
+  "items": 0,
+  "new": [],
+  "why": "Google Filament material-model documentation, listing its BRDF/BSDF components and specialised models (clear coat, anisotropic, subsurface, cloth). Covers the p",
+  "candidate": false
+ },
+ {
+  "url": "https://glasnost.itcarlow.ie/~powerk/GeneralGraphicsNotes/LightingShadingandColour/shading.html",
+  "ok": false,
+  "note": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "why": "",
+  "candidate": false
+ }
+]

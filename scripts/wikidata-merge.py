@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Add Wikidata items (or any name list) to an existing bank category as unconfirmed (auto) answers.
 
-Usage: python3 -I scripts/wikidata-merge.py <id> <source.json> [--lowercase-only] [--default-tier T]
+Usage: python3 -I scripts/wikidata-merge.py <id> <source.json> [--lowercase-only] [--default-tier T] [--allow-short]
   source.json is either a Wikidata SPARQL JSON result (?label, ?links sitelinks, ?aliases "a|b|c"),
   or a plain list: [{"name": ..., "aliases": [...], "tier": ...}].
 
@@ -66,6 +66,7 @@ def main() -> None:
         raise SystemExit(__doc__)
     cid, src = args[0], pathlib.Path(args[1])
     lowercase_only = "--lowercase-only" in args
+    allow_short = "--allow-short" in args
     default_tier = args[args.index("--default-tier") + 1] if "--default-tier" in args else None
     hits = [h for h in (REPO / "bank").glob(f"*/{cid}.md") if h.parent.name != "reports"]
     if len(hits) != 1:
@@ -84,9 +85,15 @@ def main() -> None:
         for n in [e["name"], *e["aliases"]]:
             claims[key(n)] = claims.get(key(n), 0) + 1
     added: dict[str, list[str]] = {t: [] for t in HEADINGS}
+    short: list[str] = []
     for e in items:
         # Names that normalise to nothing (the esolang "///") can't be typed into a match at all.
-        if not key(e["name"]) or key(e["name"]) in taken or len(e["name"]) < 2 or "|" in e["name"]:
+        if not key(e["name"]) or key(e["name"]) in taken or "|" in e["name"]:
+            continue
+        # One-character names are skipped unless --allow-short: in most categories they are noise, but they are real
+        # programming languages (D, J, K, Q), and skipping them silently lost those from the bank (2026-11-29).
+        if len(e["name"]) < 2 and not allow_short:
+            short.append(e["name"])
             continue
         als = []
         for a in e["aliases"]:
@@ -116,6 +123,8 @@ def main() -> None:
             j += 1
         lines[j:j] = new
     path.write_text("\n".join(lines) + "\n")
+    if short:
+        print(f"{cid}: skipped {len(short)} one-character names (--allow-short keeps them): {', '.join(sorted(short))}")
     print(f"{cid}: added {sum(map(len, added.values()))} ({', '.join(f'{t} {len(v)}' for t, v in added.items())})")
 
 

@@ -1,0 +1,75 @@
+[
+ {
+  "url": "https://awesome.ecosyste.ms/projects/github.com%2Fdaanx%2Fmimalloc-bench",
+  "ok": true,
+  "head": 18,
+  "head_total": 50,
+  "bank": 16,
+  "bank_total": 54,
+  "items": 59,
+  "new": [],
+  "why": "Catalogue entry for the mimalloc-bench harness, which names the allocators it benchmarks (glibc, musl, Hoard, mimalloc, tcmalloc, jemalloc, and others).",
+  "candidate": false
+ },
+ {
+  "url": "https://wikipedia.com/wiki/Category:Memory_management_algorithms",
+  "ok": true,
+  "head": 7,
+  "head_total": 50,
+  "bank": 4,
+  "bank_total": 54,
+  "items": 19,
+  "new": [
+   "Five-minute rule",
+   "Garbage-first collector",
+   "Least frequently used",
+   "Least Recently Used",
+   "LIRS caching algorithm",
+   "Mark–compact algorithm"
+  ],
+  "why": "Wikipedia category page listing member articles on memory management algorithms, including allocation algorithms (about 15 pages per the search snippet; verify ",
+  "candidate": false
+ },
+ {
+  "url": "https://memory-pool-system.readthedocs.io/en/latest/mmref/alloc.html",
+  "ok": true,
+  "head": 5,
+  "head_total": 50,
+  "bank": 4,
+  "bank_total": 54,
+  "items": 39,
+  "new": [
+   "Pool reference",
+   "Old design",
+   "Release notes",
+   "Buddy system",
+   "Wilson et al",
+   "worst fit",
+   "buddy system",
+   "Read the Docs"
+  ],
+  "why": "Reference page on allocation techniques, enumerating fixed-size block, slab, sequential-fit, segregated-fit and buddy allocators.",
+  "candidate": false
+ },
+ {
+  "url": "https://memtt.github.io/malt/doc/1.6.0/external/other-allocators.html",
+  "ok": false,
+  "note": "HTTPError: HTTP Error 404: Not Found",
+  "why": "uwaterloo.ca/trac/export/0c11d3c43711d544cce8ff0f5adfd685c7835de4/doc/theses/mubeen_zulfiqar_MMath/performance.tex: HTTPError: HTTP Error 404: Not Found",
+  "candidate": false
+ },
+ {
+  "url": "https://memtt.github.io/malt/doc/1.6.0/external/other-allocators.html",
+  "ok": false,
+  "note": "HTTPError: HTTP Error 404: Not Found",
+  "why": "",
+  "candidate": false
+ },
+ {
+  "url": "https://cforall.uwaterloo.ca/trac/export/0c11d3c43711d544cce8ff0f5adfd685c7835de4/doc/theses/mubeen_zulfiqar_MMath/performance.tex",
+  "ok": false,
+  "note": "HTTPError: HTTP Error 404: Not Found",
+  "why": "",
+  "candidate": false
+ }
+]
