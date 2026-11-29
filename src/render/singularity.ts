@@ -309,25 +309,32 @@ void main() {
   // so all 4 screen edges stay 100% filled with ZERO circular distortion or middle bulge.
   float stageA = smoothstep(0.0, 0.34, p);
 
-  // Stage B1 (0.34 -> 0.955, ~3.2s): DRASTICALLY EXAGGERATED anchored-edge spaghettification!
+  // Stage B1 (0.34 -> 0.93, ~3.07s): DRASTICALLY EXAGGERATED anchored-edge spaghettification!
   // All 4 rectangular screen borders are FORCED 100% anchored while the entire interior stretches violently inward.
-  float b1 = clamp((p - 0.34) / 0.615, 0.0, 1.0);
+  float b1 = clamp((p - 0.34) / 0.59, 0.0, 1.0);
   float strain = pow(b1, 1.45);
   float spag = strain * 12.5;
   // Subtle high-tension straining tremor right as the anchored fabric approaches breaking point
   float tremor = sin(b1 * 42.0) * 0.006 * pow(b1, 2.2);
 
-  // Stage B2 (0.955 -> 1.00, ~0.23s): Blisteringly rapid release off the 4 anchored edges straight into u_origin!
-  float b2 = clamp((p - 0.955) / 0.045, 0.0, 1.0);
-  float collapse = max(0.0008, 1.0 - pow(b2, 1.85));
+  // Stage B2 (0.93 -> 1.00, ~0.36s): Spring-physics pop off the 4 anchored edges with elastic squash/stretch wobble into u_origin!
+  float b2 = clamp((p - 0.93) / 0.07, 0.0, 1.0);
+  // Underdamped spring pop-out: brief outward anticipation + coupled X/Y elastic wobble as the edges detach and whip to 0
+  float baseCollapse = max(0.0008, 1.0 - pow(b2, 2.05));
+  float springEnv = step(0.001, b2) * exp(-b2 * 3.4) * (1.0 - smoothstep(0.72, 1.0, b2));
+  float springWobble = sin(b2 * 18.5) * 0.22 * springEnv;
+  float springAntic = sin(min(1.0, b2 * 3.6) * 3.14159265) * 0.12 * (1.0 - smoothstep(0.32, 0.6, b2));
+  float collapseX = max(0.0008, baseCollapse * (1.0 + springAntic + springWobble));
+  float collapseY = max(0.0008, baseCollapse * (1.0 + springAntic - springWobble * 0.92));
 
   // Compute exact ray distance to the 4 rectangular viewport borders so ALL 4 EDGES stay 100% pinned during Stage B1!
   vec2 d = v_uv - u_origin;
-  float tx = d.x > 1e-5 ? (1.0 - u_origin.x) / d.x : (d.x < -1e-5 ? -u_origin.x / d.x : 1e5);
-  float ty = d.y > 1e-5 ? (1.0 - u_origin.y) / d.y : (d.y < -1e-5 ? -u_origin.y / d.y : 1e5);
+  vec2 dSpring = vec2(d.x / collapseX, d.y / collapseY);
+  float tx = dSpring.x > 1e-5 ? (1.0 - u_origin.x) / dSpring.x : (dSpring.x < -1e-5 ? -u_origin.x / dSpring.x : 1e5);
+  float ty = dSpring.y > 1e-5 ? (1.0 - u_origin.y) / dSpring.y : (dSpring.y < -1e-5 ? -u_origin.y / dSpring.y : 1e5);
   float tEdge = max(1e-4, min(tx, ty));
-  // edgeNorm is 0.0 at u_origin and EXACTLY 1.0 along all 4 screen edges!
-  float edgeNorm = (1.0 / tEdge) / collapse;
+  // edgeNorm is 0.0 at u_origin and EXACTLY 1.0 along all 4 screen edges during Stage B1, then spring-pops inward in Stage B2!
+  float edgeNorm = 1.0 / tEdge;
 
   float edgeClamped = clamp(edgeNorm, 0.0, 1.0);
   float anchored = 1.0 - pow(1.0 - edgeClamped, 1.0 + spag);
@@ -861,11 +868,13 @@ export class SingularityFinale {
   private renderPull(ctx: CanvasRenderingContext2D, p: number) {
     const { x: cx, y: cy } = this.originPoint();
     // Stage A (0..0.34): widen & pull full stack into view.
-    // Stage B1 (0.34..0.955, ~3.2s): drastically exaggerated anchored-edge stretching.
-    // Stage B2 (0.955..1.00, ~0.23s): ultra-rapid snap off the anchored edges straight into (cx, cy) — no separate pop SFX.
-    const b1 = clamp((p - 0.34) / 0.615, 0, 1);
-    const b2 = clamp((p - 0.955) / 0.045, 0, 1);
-    const pointCollapse = Math.max(0, 1 - Math.pow(b2, 1.85));
+    // Stage B1 (0.34..0.93, ~3.07s): drastically exaggerated anchored-edge stretching.
+    // Stage B2 (0.93..1.00, ~0.36s): spring-physics pop off the anchored edges with elastic wobble into (cx, cy).
+    const b1 = clamp((p - 0.34) / 0.59, 0, 1);
+    const b2 = clamp((p - 0.93) / 0.07, 0, 1);
+    const springEnv = b2 > 0 ? Math.exp(-b2 * 3.4) * (1 - clamp((b2 - 0.72) / 0.28, 0, 1)) : 0;
+    const springWobble = Math.sin(b2 * 18.5) * 0.22 * springEnv;
+    const pointCollapse = Math.max(0, (1 - Math.pow(b2, 2.05)) * (1 + springWobble));
 
     // Pure black backdrop behind the collapsing stack & UI
     ctx.fillStyle = '#000000';

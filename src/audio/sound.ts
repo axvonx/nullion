@@ -1367,9 +1367,9 @@ export class SoundEngine {
 
   /**
    * Landauer Singularity Finale — Act 1:
-   * - Stage A (0..34%): Full-stack haul & widening rumble with cascading stack-layer shimmer.
-   * - Stage B1 (34..89%, ~2.9s): Drastically escalating anchored-edge spaghettification strain (rising FM resonance,
-   *   accelerating Landauer erasure ticks, and reverse-envelope vacuum suction building to breaking point).
+   * Progressively distorting black-hole sequence with an escalating WaveShaper overdrive/wavefold bus,
+   * accelerating LFO pitch & filter warble, opposing plunging/shrieking oscillators, bit-crushed glitch
+   * fragments, and a filtered noise roar cutting cleanly into the blackout (no pop sound on edge release).
    */
   singularityPull(durSec = 5.2) {
     this.stopReactions();
@@ -1378,150 +1378,170 @@ export class SoundEngine {
     this.duckAmbience(durSec + 5.0);
     const t = ctx.currentTime;
     const stageAEnd = durSec * 0.34;
-    const stretchDur = durSec * 0.55;
+    const endAt = t + durSec;
 
-    // Stage A: Deep gravitational lock-in + cascading stack layers rushing into view
-    this.voice(ctx, {
-      freq: 92,
-      toFreq: 38,
-      at: t,
-      dur: stageAEnd + 0.35,
-      wave: 'sine',
-      gain: 0.38,
-      attack: 0.25,
-      reverb: 0.35,
-      track: true,
+    // Shared progressive distortion bus: escalating drive -> wavefold/overdrive shaper -> resonant LP -> master
+    const drive = ctx.createGain();
+    drive.gain.setValueAtTime(0.45, t);
+    drive.gain.exponentialRampToValueAtTime(1.35, t + stageAEnd);
+    drive.gain.exponentialRampToValueAtTime(6.2, endAt - 0.12);
+
+    const lp = ctx.createBiquadFilter();
+    lp.type = 'lowpass';
+    lp.frequency.setValueAtTime(680, t);
+    lp.frequency.exponentialRampToValueAtTime(2200, t + stageAEnd);
+    lp.frequency.exponentialRampToValueAtTime(3600, endAt - 0.14);
+    lp.frequency.exponentialRampToValueAtTime(120, endAt - 0.015);
+    if (lp.Q) lp.Q.setValueAtTime(4.5, t);
+
+    const busOut = ctx.createGain();
+    busOut.gain.setValueAtTime(0.0001, t);
+    busOut.gain.linearRampToValueAtTime(0.28, t + 0.25);
+    busOut.gain.linearRampToValueAtTime(0.36, endAt - 0.1);
+    busOut.gain.exponentialRampToValueAtTime(0.0001, endAt - 0.01);
+
+    let chain: AudioNode = drive;
+    if (typeof ctx.createWaveShaper === 'function') {
+      const n = 512;
+      const curve = new Float32Array(n);
+      for (let i = 0; i < n; i++) {
+        const x = (i * 2) / n - 1;
+        const folded = Math.tanh(x * 3.4) + 0.18 * Math.sin(x * Math.PI * 3.0);
+        curve[i] = Math.max(-1, Math.min(1, folded));
+      }
+      const shaper = ctx.createWaveShaper();
+      shaper.curve = curve;
+      shaper.oversample = '2x';
+      chain.connect(shaper);
+      chain = shaper;
+    }
+    chain.connect(lp);
+    lp.connect(busOut);
+    this.routeOut(ctx, busOut, { at: t, dur: durSec, reverb: 0.4 });
+
+    // Accelerating LFO warbling both oscillator pitch and resonant filter cutoff into audio-rate flutter
+    const lfo = ctx.createOscillator();
+    lfo.type = 'sine';
+    lfo.frequency.setValueAtTime(2.4, t);
+    lfo.frequency.exponentialRampToValueAtTime(9.5, t + stageAEnd);
+    lfo.frequency.exponentialRampToValueAtTime(34, endAt - 0.05);
+
+    const lfoPitchGain = ctx.createGain();
+    lfoPitchGain.gain.setValueAtTime(14, t);
+    lfoPitchGain.gain.exponentialRampToValueAtTime(95, endAt - 0.08);
+    lfo.connect(lfoPitchGain);
+
+    const lfoFilterGain = ctx.createGain();
+    lfoFilterGain.gain.setValueAtTime(180, t);
+    lfoFilterGain.gain.exponentialRampToValueAtTime(1400, endAt - 0.12);
+    lfo.connect(lfoFilterGain);
+    lfoFilterGain.connect(lp.frequency);
+
+    // Opposing tidal oscillators: plunging sub-bass + detuned bass tear vs. upward-tearing saw/square harmonics
+    const subOsc = ctx.createOscillator();
+    subOsc.type = 'sine';
+    subOsc.frequency.setValueAtTime(96, t);
+    subOsc.frequency.exponentialRampToValueAtTime(42, t + stageAEnd);
+    subOsc.frequency.exponentialRampToValueAtTime(22, endAt - 0.03);
+    const subGain = ctx.createGain();
+    subGain.gain.setValueAtTime(0.75, t);
+    subOsc.connect(subGain);
+    subGain.connect(drive);
+
+    const lowOsc = ctx.createOscillator();
+    lowOsc.type = 'sawtooth';
+    lowOsc.frequency.setValueAtTime(110, t);
+    lowOsc.frequency.exponentialRampToValueAtTime(58, t + stageAEnd);
+    lowOsc.frequency.exponentialRampToValueAtTime(31, endAt - 0.03);
+    lfoPitchGain.connect(lowOsc.frequency);
+    const lowGain = ctx.createGain();
+    lowGain.gain.setValueAtTime(0.42, t);
+    lowOsc.connect(lowGain);
+    lowGain.connect(drive);
+
+    const highOsc = ctx.createOscillator();
+    highOsc.type = 'sawtooth';
+    highOsc.frequency.setValueAtTime(165, t);
+    highOsc.frequency.exponentialRampToValueAtTime(420, t + stageAEnd);
+    highOsc.frequency.exponentialRampToValueAtTime(1280, endAt - 0.04);
+    lfoPitchGain.connect(highOsc.frequency);
+    const highGain = ctx.createGain();
+    highGain.gain.setValueAtTime(0.08, t);
+    highGain.gain.linearRampToValueAtTime(0.46, endAt - 0.15);
+    highOsc.connect(highGain);
+    highGain.connect(drive);
+
+    const squareOsc = ctx.createOscillator();
+    squareOsc.type = 'square';
+    squareOsc.frequency.setValueAtTime(220, t);
+    squareOsc.frequency.exponentialRampToValueAtTime(520, endAt - 0.05);
+    lfoPitchGain.connect(squareOsc.frequency);
+    const squareGain = ctx.createGain();
+    squareGain.gain.setValueAtTime(0.0001, t);
+    squareGain.gain.linearRampToValueAtTime(0.05, t + stageAEnd);
+    squareGain.gain.linearRampToValueAtTime(0.36, endAt - 0.12);
+    squareOsc.connect(squareGain);
+    squareGain.connect(drive);
+
+    const oscs = [lfo, subOsc, lowOsc, highOsc, squareOsc];
+    for (const o of oscs) {
+      o.start(t);
+      o.stop(endAt + 0.02);
+    }
+    this.reactionNodes.push({
+      stop: () => {
+        const now = ctx.currentTime;
+        busOut.gain.cancelScheduledValues(now);
+        busOut.gain.setValueAtTime(0.0001, now);
+        for (const o of oscs) {
+          try {
+            o.stop(now + 0.005);
+          } catch {
+            // already stopped
+          }
+        }
+      },
     });
-    const layerSteps = 14;
-    for (let i = 0; i < layerSteps; i++) {
-      const q = i / (layerSteps - 1);
-      const at = t + q * stageAEnd * 0.92;
-      const freq = 220 * Math.pow(2.4, q);
-      const pan = (i % 2 === 0 ? -1 : 1) * (0.65 - q * 0.25);
+
+    // 24 bit-crushed, pitch-bent FM glitch fragments collapsing inward from stereo extremes toward center
+    const fragments = 24;
+    for (let i = 0; i < fragments; i++) {
+      const p = i / (fragments - 1);
+      const at = t + 0.14 + (1 - Math.pow(1 - p, 2.15)) * (durSec * 0.8);
+      const baseHz = 240 * Math.pow(3.6, p) * (i % 3 === 0 ? 0.68 : 1.0);
+      const bendHz = i % 2 === 0 ? baseHz * (0.42 - p * 0.18) : baseHz * (1.35 + p * 0.45);
+      const pan = Math.sin(i * 1.9) * (0.85 * (1 - p * 0.88));
       this.fmVoice(ctx, {
-        carrierHz: freq,
-        toCarrierHz: freq * 0.92,
-        modRatio: 1.5,
-        modIndex: 70 + q * 90,
+        carrierHz: baseHz,
+        toCarrierHz: Math.max(40, bendHz),
+        modRatio: 1.7 + p * 2.4,
+        modIndex: 120 + p * 380,
         at,
-        dur: 0.14,
-        gain: 0.08 + q * 0.06,
+        dur: Math.max(0.03, 0.16 * (1 - p * 0.72)),
+        gain: 0.09 + p * 0.16,
         pan,
-        reverb: 0.5,
+        toPan: pan * 0.2,
+        crush: true,
+        reverb: 0.45,
         track: true,
       });
     }
 
-    // Stage B1: Drastically exaggerated 2.8s+ anchored-edge stretching tension building to breaking point
+    // Filtered noise roar rising through Stage B and cutting abruptly into blackout silence
     const bStart = t + stageAEnd;
-    this.voice(ctx, {
-      freq: 52,
-      toFreq: 196,
-      at: bStart,
-      dur: stretchDur,
-      wave: 'sawtooth',
-      filterHz: 260,
-      toFilterHz: 2600,
-      q: 5.5,
-      gain: 0.32,
-      attack: 0.4,
-      crush: true,
-      track: true,
-    });
-    this.voice(ctx, {
-      freq: 36,
-      toFreq: 74,
-      at: bStart,
-      dur: stretchDur,
-      wave: 'sine',
-      gain: 0.44,
-      attack: 0.35,
-      reverb: 0.25,
-      track: true,
-    });
-    // Metallic straining FM overtone bending sharply upward under tidal stress
-    this.fmVoice(ctx, {
-      carrierHz: 180,
-      toCarrierHz: 1180,
-      modRatio: 2.71,
-      modIndex: 340,
-      at: bStart,
-      dur: stretchDur,
-      gain: 0.22,
-      swell: false,
-      reverb: 0.4,
-      track: true,
-    });
-    // Reverse-envelope suction noise building right up to the edge-pop moment
+    const noiseDur = Math.max(0.4, durSec * 0.63);
     this.noiseBurst(ctx, {
       at: bStart,
-      dur: stretchDur,
+      dur: noiseDur,
       type: 'bandpass',
-      filterHz: 260,
-      toFilterHz: 5200,
-      q: 3.2,
-      gain: 0.38,
-      attack: stretchDur * 0.9,
-      crush: true,
-      track: true,
-    });
-    // 30 accelerating Landauer bit-erasure pings compressing into a frantic blur right before the edges pop free
-    const ticks = 30;
-    for (let i = 0; i < ticks; i++) {
-      const p = i / (ticks - 1);
-      const at = bStart + (1 - Math.pow(1 - p, 2.35)) * (stretchDur * 0.98);
-      const freq = 310 * Math.pow(4.2, p);
-      const pan = Math.sin(i * 1.55) * (0.85 * (1 - p * 0.85));
-      this.fmVoice(ctx, {
-        carrierHz: freq,
-        toCarrierHz: freq * (1 + 0.12 * p),
-        modRatio: 2.0 + p * 1.8,
-        modIndex: 85 + p * 300,
-        at,
-        dur: Math.max(0.025, 0.13 * (1 - p * 0.78)),
-        gain: 0.1 + p * 0.2,
-        pan,
-        reverb: 0.4,
-        track: true,
-      });
-    }
-  }
-
-  /** Landauer Singularity Finale — Stage B2: Crisp "POP" off the anchored edges + lightning-fast inward vacuum zip. */
-  singularityPop(zipSec = 0.55) {
-    const ctx = this.ensureCtx();
-    if (!ctx) return;
-    const t = ctx.currentTime;
-    // Crisp rubber-band / vacuum-seal POP transient
-    this.noiseBurst(ctx, { at: t, dur: 0.032, type: 'highpass', filterHz: 2200, gain: 0.52, reverb: 0.2, track: true });
-    this.voice(ctx, { freq: 1480, toFreq: 110, at: t, dur: 0.085, wave: 'sine', gain: 0.46, attack: 0.002, reverb: 0.15, track: true });
-    // Fast inward zip-suction collapsing into the single point
-    this.noiseBurst(ctx, {
-      at: t + 0.02,
-      dur: zipSec * 0.92,
-      type: 'bandpass',
-      filterHz: 4200,
-      toFilterHz: 120,
-      q: 2.4,
-      gain: 0.4,
-      crush: true,
-      track: true,
-    });
-    this.voice(ctx, {
-      freq: 920,
-      toFreq: 34,
-      at: t + 0.02,
-      dur: zipSec * 0.92,
-      wave: 'sawtooth',
-      filterHz: 2400,
-      toFilterHz: 110,
-      q: 3.5,
+      filterHz: 280,
+      toFilterHz: 4800,
+      q: 3.4,
       gain: 0.34,
+      attack: noiseDur * 0.86,
       crush: true,
       track: true,
     });
-    // Final sub-thud pinch right into the blackout silence
-    this.thud(ctx, t + Math.max(0.05, zipSec - 0.06), 210, 26, 0.18, 0.62, true);
   }
 
   /** Landauer Singularity Finale — Act 2: Intentional near-silent vacuum hold with a faint sub-throb & pre-explosion ping. */
