@@ -1,0 +1,24 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lossless_compression",
+   "why": "Wikipedia article on lossless compression with sections enumerating entropy coders (Huffman, arithmetic, ANS), LZ-family dictionary methods, DEFLATE, BWT/bzip2,"
+  },
+  {
+   "url": "https://github.com/inikep/lzbench",
+   "why": "lzbench benchmark tool that runs many lossless codecs, including zlib, xz/LZMA, bzip2, lz4, and snappy, as a source-code enumeration."
+  },
+  {
+   "url": "https://go-compression.github.io/algorithms/overview",
+   "why": "Overview of lossless compression algorithms, organized as a catalogue of codecs."
+  },
+  {
+   "url": "https://www.iana.org/assignments/http-parameters/http-parameters.xhtml",
+   "why": "IANA HTTP Content Coding Registry, the official maintained registry of content codings such as gzip, deflate, br, and zstd."
+  },
+  {
+   "url": "https://quixdb.github.io/squash-benchmark/unstable",
+   "why": "Squash compression benchmark, a multi-codec comparison that enumerates many lossless compressors."
+  }
+ ]
+}

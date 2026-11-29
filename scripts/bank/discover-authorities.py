@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Discover authorities: web pages that ENUMERATE a category, found by web search rather than named from memory.
 
-Usage: python3 -I scripts/bank/discover-authorities.py <id>... | --approved | --drafts [--jobs J]
+Usage: python3 -I scripts/bank/discover-authorities.py <id>... | --approved | --drafts [--jobs J] [--recheck]
+       --recheck refetches the pages a previous run found (design/authority/discovery/<id>.json) without searching.
 
 Per category, one lean `claude -p` call (Haiku, no settings, a short system prompt, only the WebSearch tool;
 measured 2026-11-29 at ~16k input and ~2k output tokens, 14 s) proposes up to 6 pages. Every page is then fetched
@@ -31,6 +32,7 @@ import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 OUT = REPO / "design" / "authority" / "discovery"
+RECHECK = "--recheck" in sys.argv  # refetch and remeasure the pages already found; no searching
 UA = "nullion-research/1.0 (trivia answer bank; source discovery)"
 SYSTEM = "You are a careful research assistant. Use only the tools you are given. Reply with only what is asked."
 HEAD_TIERS = ("Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak")
@@ -73,8 +75,30 @@ def fetch(url: str) -> str:
         return r.read(6_000_000).decode(errors="replace")
 
 
+NAV = {"contents", "current events", "random article", "about wikipedia", "contact us", "help", "learn to edit",
+       "community portal", "recent changes", "upload file", "special pages", "donate", "create account", "log in",
+       "top", "page", "discussion", "more", "languages", "read", "view source", "view history", "history", "edit",
+       "main page", "what links here", "related changes", "permanent link", "privacy policy", "disclaimers",
+       "jump to search", "see also", "references", "external links", "index", "modules", "faq", "sign in", "article"}
+
+
+def clean_item(t: str) -> str | None:
+    """A page item as a candidate answer, or None for page furniture: navigation words, numbered headings,
+    language links (no Latin letters), citations; a man page's "(2)" section suffix is dropped."""
+    t = re.sub(r"\(\d[a-z]?\)$", "", t).strip()
+    t = re.split(r"\s+[–—-]\s+|\s*\(|,\s|:\s|;\s", t)[0].strip(" .")  # "ext3 – A journaled ext2" -> "ext3"
+    if t.lower().strip("()") in NAV or re.match(r"^\d+(\.\d+)*\s", t) or not re.search(r"[A-Za-z]", t) or t.startswith("["):
+        return None
+    return t
+
+
 def items(page: str) -> list[str]:
-    """List items, first table cells and link texts: where enumerations live."""
+    """List items, first table cells and link texts: where enumerations live. On a MediaWiki page only the article
+    body counts (its sidebar, language links and footer are furniture)."""
+    body = re.search(r'id="mw-content-text"(.*?)(?:id="catlinks"|class="printfooter"|id="footer")', page, re.S)
+    if body:
+        page = body.group(1)
+        page = re.sub(r'<div[^>]*class="[^"]*(?:navbox|reflist|mw-references)[^"]*".*?</div>', " ", page, flags=re.S)
     out = re.findall(r"<li[^>]*>(.*?)</li>", page, re.S | re.I)
     out += re.findall(r"<tr[^>]*>\s*<t[dh][^>]*>(.*?)</t[dh]>", page, re.S | re.I)
     out += re.findall(r"<a [^>]*>(.*?)</a>", page, re.S | re.I)
@@ -82,7 +106,8 @@ def items(page: str) -> list[str]:
     for x in out:
         t = html.unescape(re.sub(r"<[^>]+>", " ", x))
         t = re.sub(r"\s+", " ", t).strip()
-        if 1 < len(t) <= 60:
+        t = clean_item(t) if 1 < len(t) <= 60 else None
+        if t:
             clean.append(t)
     return list(dict.fromkeys(clean))
 
@@ -123,7 +148,18 @@ def discover(cid: str) -> dict:
     if ob.exists():
         head += [[e["name"], *e.get("aliases", [])] for e in json.loads(ob.read_text())]
     allans = [[a["name"], *a["aliases"]] for t in b["tiers"].values() for a in t]
-    pages = search(cid, b["prompt"], b["accepts"])
+    cached = OUT / f"{cid}.json"
+    if RECHECK:
+        if cached.exists():
+            pages = json.loads(cached.read_text())["pages"]
+        else:  # reports written before the cache existed: their URLs and reasons are in the markdown
+            pages = [{"url": u, "why": w} for u, w in re.findall(r"^- \S+(?: candidate)? (https?://\S+): [^.]*\. ?(.*)$",
+                                                               (OUT / f"{cid}.md").read_text(), re.M)]
+            pages += [{"url": u, "why": ""} for u in re.findall(r"^- ✗ (https?://\S+):", (OUT / f"{cid}.md").read_text(), re.M)]
+    else:
+        pages = search(cid, b["prompt"], b["accepts"])
+    OUT.mkdir(parents=True, exist_ok=True)
+    cached.write_text(json.dumps({"pages": [{"url": p["url"], "why": p.get("why", "")} for p in pages]}, indent=1) + "\n")
     checked = [dict(check(p["url"], head, allans, keys), why=p.get("why", "")) for p in pages]
     for c in checked:
         c["candidate"] = c.get("ok") and c["head"] >= max(3, c["head_total"] // 2)

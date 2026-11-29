@@ -1,0 +1,519 @@
+{
+ "3d-model-file-format": {
+  "best": {
+   "bank": 26,
+   "bank_total": 60,
+   "head": 39,
+   "head_total": 55,
+   "url": "https://docs.fileformat.com/3d/"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "block-cipher": {
+  "best": {
+   "bank": 30,
+   "bank_total": 56,
+   "head": 28,
+   "head_total": 37,
+   "url": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "bug": {
+  "best": {
+   "bank": 8,
+   "bank_total": 109,
+   "head": 13,
+   "head_total": 78,
+   "url": "https://www.nist.gov/itl/ai/ai-standards-and-guidelines-group/taxonomy-software-flaws"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "clustering-algorithm": {
+  "best": {
+   "bank": 29,
+   "bank_total": 52,
+   "head": 33,
+   "head_total": 40,
+   "url": "https://en.wikipedia.org/wiki/Data_clustering"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "compiler": {
+  "best": {
+   "bank": 33,
+   "bank_total": 70,
+   "head": 38,
+   "head_total": 71,
+   "url": "https://en.wikipedia.org/wiki/List_of_compilers"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "compiler-optimization": {
+  "best": {
+   "bank": 28,
+   "bank_total": 90,
+   "head": 42,
+   "head_total": 56,
+   "url": "https://en.wikipedia.org/wiki/Optimizing_compiler"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "complexity-class": {
+  "best": {
+   "bank": 84,
+   "bank_total": 102,
+   "head": 46,
+   "head_total": 46,
+   "url": "https://satoshihada.github.io/complexity-zoo/welcome.html"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "cpu-side-channel-attack": {
+  "best": {
+   "bank": 30,
+   "bank_total": 59,
+   "head": 29,
+   "head_total": 43,
+   "url": "https://arxiv.org/html/2505.04896v1"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "cryptographic-hash-function": {
+  "best": {
+   "bank": 41,
+   "bank_total": 53,
+   "head": 38,
+   "head_total": 41,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_cryptographic_hash_functions"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "data-structure": {
+  "best": {
+   "bank": 82,
+   "bank_total": 181,
+   "head": 79,
+   "head_total": 97,
+   "url": "https://en.wikipedia.org/wiki/List_of_data_structures"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "database": {
+  "best": {
+   "bank": 54,
+   "bank_total": 84,
+   "head": 76,
+   "head_total": 103,
+   "url": "https://awesome.ecosyste.ms/projects/github.com%2Ftamnd%2Fdbdb-index"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "dns-record-type": {
+  "best": {
+   "bank": 68,
+   "bank_total": 68,
+   "head": 53,
+   "head_total": 53,
+   "url": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml"
+  },
+  "candidates": 6,
+  "status": "approved"
+ },
+ "filesystem": {
+  "best": {
+   "bank": 63,
+   "bank_total": 101,
+   "head": 68,
+   "head_total": 69,
+   "url": "https://en.wikipedia.org/wiki/List_of_file_systems"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "game-engine": {
+  "best": {
+   "bank": 41,
+   "bank_total": 64,
+   "head": 56,
+   "head_total": 59,
+   "url": "https://en.wikipedia.org/wiki/List_of_game_engines"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "garbage-collection-algorithm": {
+  "best": {
+   "bank": 11,
+   "bank_total": 48,
+   "head": 16,
+   "head_total": 47,
+   "url": "https://www.cs.kent.ac.uk/people/staff/rej/gcbook/toc.html"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "git-subcommand": {
+  "best": {
+   "bank": 161,
+   "bank_total": 161,
+   "head": 94,
+   "head_total": 94,
+   "url": "https://man7.org/linux/man-pages/man1/git.1.html"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "gradient-based-optimizer": {
+  "best": {
+   "bank": 31,
+   "bank_total": 58,
+   "head": 30,
+   "head_total": 44,
+   "url": "https://optax.readthedocs.io/en/latest/api/optimizers.html"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "graph-algorithm": {
+  "best": {
+   "bank": 31,
+   "bank_total": 56,
+   "head": 41,
+   "head_total": 46,
+   "url": "https://en.wikipedia.org/wiki/List_of_algorithms"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "historical-cipher": {
+  "best": {
+   "bank": 21,
+   "bank_total": 37,
+   "head": 34,
+   "head_total": 45,
+   "url": "https://www.wikipedia.com/wiki/Classical_cipher"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "http-status-code": {
+  "best": {
+   "bank": 62,
+   "bank_total": 62,
+   "head": 54,
+   "head_total": 54,
+   "url": "https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "instruction-set-architecture": {
+  "best": {
+   "bank": 41,
+   "bank_total": 61,
+   "head": 48,
+   "head_total": 53,
+   "url": "https://en.everybodywiki.com/List_of_instruction_sets"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "it-outage": {
+  "best": {
+   "bank": 7,
+   "bank_total": 77,
+   "head": 14,
+   "head_total": 59,
+   "url": "https://learn.g2.com/biggest-it-outages-in-history"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "kubernetes-resource-kind": {
+  "best": {
+   "bank": 67,
+   "bank_total": 67,
+   "head": 56,
+   "head_total": 56,
+   "url": "https://kubernetes.io/docs/reference/kubernetes-api/group-versions/"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "linux-device-node": {
+  "best": {
+   "bank": 111,
+   "bank_total": 114,
+   "head": 71,
+   "head_total": 74,
+   "url": "https://docs.kernel.org/admin-guide/devices.html"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "linux-errno": {
+  "best": {
+   "bank": 131,
+   "bank_total": 152,
+   "head": 48,
+   "head_total": 48,
+   "url": "https://chromium.org/chromium-os/developer-library/reference/linux-constants/errnos"
+  },
+  "candidates": 3,
+  "status": "draft"
+ },
+ "linux-system-call": {
+  "best": {
+   "bank": 430,
+   "bank_total": 440,
+   "head": 136,
+   "head_total": 137,
+   "url": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html"
+  },
+  "candidates": 6,
+  "status": "approved"
+ },
+ "linux-tracing-tool": {
+  "best": {
+   "bank": 21,
+   "bank_total": 207,
+   "head": 27,
+   "head_total": 59,
+   "url": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "lock": {
+  "best": {
+   "bank": 15,
+   "bank_total": 108,
+   "head": 14,
+   "head_total": 66,
+   "url": "https://documentation.ubuntu.com/real-time/latest/explanation/locks"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "lossless-compression-algorithm": {
+  "best": {
+   "bank": 28,
+   "bank_total": 49,
+   "head": 36,
+   "head_total": 45,
+   "url": "https://en.wikipedia.org/wiki/Lossless_compression"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "map-projection": {
+  "best": {
+   "bank": 41,
+   "bank_total": 126,
+   "head": 41,
+   "head_total": 44,
+   "url": "https://en.wikipedia.com/wiki/List_of_Map_Projections"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "memory-allocator": {
+  "best": {
+   "bank": 16,
+   "bank_total": 54,
+   "head": 18,
+   "head_total": 50,
+   "url": "https://awesome.ecosyste.ms/projects/github.com%2Fdaanx%2Fmimalloc-bench"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "network-protocol": {
+  "best": {
+   "bank": 88,
+   "bank_total": 156,
+   "head": 82,
+   "head_total": 102,
+   "url": "https://www.ietf.org/rfc/rfc-index.txt"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "non-cryptographic-hash-function": {
+  "best": {
+   "bank": 32,
+   "bank_total": 75,
+   "head": 32,
+   "head_total": 42,
+   "url": "https://en.wikipedia.org/wiki/List_of_hash_functions"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "operating-system": {
+  "best": {
+   "bank": 618,
+   "bank_total": 2260,
+   "head": 186,
+   "head_total": 367,
+   "url": "https://en.wikipedia.org/wiki/List_of_operating_systems"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "post-quantum-signature-scheme": {
+  "best": {
+   "bank": 38,
+   "bank_total": 46,
+   "head": 28,
+   "head_total": 34,
+   "url": "https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "programming-language": {
+  "best": {
+   "bank": 659,
+   "bank_total": 1875,
+   "head": 216,
+   "head_total": 344,
+   "url": "https://en.wikipedia.org/wiki/List_of_programming_languages"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "python-stdlib-module": {
+  "best": {
+   "bank": 262,
+   "bank_total": 267,
+   "head": 180,
+   "head_total": 180,
+   "url": "https://docs.python.org/py-modindex.html"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "riscv-extension": {
+  "best": {
+   "bank": 75,
+   "bank_total": 86,
+   "head": 39,
+   "head_total": 45,
+   "url": "https://sources.debian.org/src/llvm-toolchain-19/1%3A19.1.7-3/llvm/docs/RISCVUsage.rst"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "serialization-format": {
+  "best": {
+   "bank": 26,
+   "bank_total": 31,
+   "head": 45,
+   "head_total": 54,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "shading-technique": {
+  "best": {
+   "bank": 12,
+   "bank_total": 81,
+   "head": 19,
+   "head_total": 46,
+   "url": "https://en.wikipedia.org/wiki/List_of_common_shading_algorithms"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "software-license": {
+  "best": {
+   "bank": 430,
+   "bank_total": 432,
+   "head": 91,
+   "head_total": 91,
+   "url": "https://spdx.org/licenses/"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "sorting-algorithm": {
+  "best": {
+   "bank": 42,
+   "bank_total": 51,
+   "head": 40,
+   "head_total": 43,
+   "url": "https://en.wikipedia.org/wiki/List_of_sorting_algorithms"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "stream-cipher": {
+  "best": {
+   "bank": 36,
+   "bank_total": 56,
+   "head": 25,
+   "head_total": 35,
+   "url": "https://en.wikipedia.org/wiki/ESTREAM"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "tcp-congestion-control-algorithm": {
+  "best": {
+   "bank": 24,
+   "bank_total": 31,
+   "head": 30,
+   "head_total": 36,
+   "url": "https://en.wikipedia.org/wiki/TCP_congestion_control"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "text-editor": {
+  "best": {
+   "bank": 84,
+   "bank_total": 150,
+   "head": 61,
+   "head_total": 77,
+   "url": "https://en.wikipedia.org/wiki/List_of_text_editors"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "unix-command": {
+  "best": {
+   "bank": 162,
+   "bank_total": 419,
+   "head": 139,
+   "head_total": 211,
+   "url": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "unix-daemon": {
+  "best": {
+   "bank": 64,
+   "bank_total": 1208,
+   "head": 63,
+   "head_total": 180,
+   "url": "https://cdn.jsdelivr.net/npm/arch-wiki-md-repo@0.10.84/wiki/_content/english/Daemons.md"
+  },
+  "candidates": 0,
+  "status": "approved"
+ }
+}

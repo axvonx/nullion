@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://arxiv.org/html/2505.04896v1",
+   "why": "Memory Under Siege survey of side-channel attacks on memory, naming cache (Flush+Reload, Prime+Probe), Spectre, Meltdown and Rowhammer attacks."
+  },
+  {
+   "url": "https://www.csoonline.com/article/3410046/hardware-and-firmware-vulnerabilities-a-guide-to-the-threats.html",
+   "why": "CSO Online guide to hardware vulnerabilities, a running list of named Spectre, Meltdown, Foreshadow, Retbleed, Hertzbleed and PLATYPUS style CPU attacks."
+  },
+  {
+   "url": "https://ar5iv.labs.arxiv.org/html/2103.14244",
+   "why": "Survey of microarchitectural side-channel vulnerabilities, attacks and defenses in cryptography, with named cache and timing attacks."
+  },
+  {
+   "url": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "why": "Red Hat's CPU Side Channel Attack Index, a vendor-maintained list of named CPU side-channel attacks (Spectre, Meltdown, MDS family, Rowhammer variants) with CVE"
+  },
+  {
+   "url": "https://www.usenix.org/conference/usenixsecurity19/presentation/canella",
+   "why": "Canella et al., USENIX Security 2019, a systematization of transient execution attacks with a naming scheme and named Meltdown and Spectre variants."
+  },
+  {
+   "url": "https://Www.Wikipedia.org/wiki/Cache_timing_attack",
+   "why": "Wikipedia article on cache timing attacks, a category-level overview; it names few specific attacks, so it is a supplementary source rather than a complete list"
+  }
+ ]
+}

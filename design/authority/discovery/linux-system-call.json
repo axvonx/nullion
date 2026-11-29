@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+   "why": "Canonical man-pages syscalls(2) list of Linux system calls, with the kernel version that introduced each one. Most current version found (man-pages 6.16)."
+  },
+  {
+   "url": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+   "why": "Debian mirror of the same man-pages syscalls(2) section 2 list, useful as a second copy for harvesting."
+  },
+  {
+   "url": "https://man.archlinux.org/man/syscalls.2.en",
+   "why": "Arch Linux mirror of the man-pages syscalls(2) section 2 list, also available as raw text."
+  },
+  {
+   "url": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+   "why": "Per-architecture numbered syscall tables for x86_64, arm, arm64, and x86. The x86_64 table was built from Linux 5.4.0 headers, so it may be outdated."
+  },
+  {
+   "url": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+   "why": "Kernel source table arch/arm/tools/syscall.tbl for the 32-bit ARM syscall numbers, a source-code table for one of the architectures in the category."
+  },
+  {
+   "url": "https://stuff.mit.edu/afs/sipb/contrib/linux/arch/x86/entry/syscalls/syscall_64.tbl",
+   "why": "Kernel source table arch/x86/entry/syscalls/syscall_64.tbl for x86_64, listing each syscall number and ABI type (common, 64, x32)."
+  }
+ ]
+}

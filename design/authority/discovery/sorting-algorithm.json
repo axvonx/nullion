@@ -1,0 +1,32 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_sorting_algorithms",
+   "why": "Wikipedia 'List of' page for sorting algorithms. Not returned by search, so the URL is unverified; it is the expected title for this list."
+  },
+  {
+   "url": "https://xlinux.nist.gov/dads/HTML/sort.html",
+   "why": "NIST Dictionary of Algorithms and Data Structures 'sort' entry; enumerates many named sorting algorithms (quicksort, heapsort, Shell sort, merge sort, insertion"
+  },
+  {
+   "url": "https://inst.eecs.berkeley.edu/~cs61b/sp20/docs/sorting_notes.html",
+   "why": "UC Berkeley CS61B sorting notes; table of comparison sorts with best and worst-case runtime and stability."
+  },
+  {
+   "url": "https://cs.bilkent.edu.tr/~ugur/teaching/cs202/lectures/L2_SortingAlgorithms.pdf",
+   "why": "Bilkent CS202 lecture slides; comparison table of sorting algorithms, including Timsort and Shell sort."
+  },
+  {
+   "url": "https://algorithm-wiki.csail.mit.edu/wiki/Sorting",
+   "why": "wikiwand.com/en/Sorting_algorithms: HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://algorithm-wiki.csail.mit.edu/wiki/Sorting",
+   "why": ""
+  },
+  {
+   "url": "https://www.wikiwand.com/en/Sorting_algorithms",
+   "why": ""
+  }
+ ]
+}

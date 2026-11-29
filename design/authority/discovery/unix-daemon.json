@@ -1,0 +1,24 @@
+{
+ "pages": [
+  {
+   "url": "https://cdn.jsdelivr.net/npm/arch-wiki-md-repo@0.10.84/wiki/_content/english/Daemons.md",
+   "why": "Arch Wiki 'Daemons' page (markdown copy), which has a 'List of daemons' section naming common Linux daemons and their services."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Unix_daemons",
+   "why": "Wikipedia 'List of Unix daemons': a general catalog of daemons commonly found on Unix-like systems (e.g., init, syslogd), though its scope is debated and it is "
+  },
+  {
+   "url": "https://manpages.debian.org/unstable/systemd/daemon.7.en.html",
+   "why": "Debian copy of the daemon(7) man page from systemd. It defines daemons and describes the conventions for them, but its scope is conventions rather than an enume"
+  },
+  {
+   "url": "https://docs.oracle.com/cd/E19109-01/tsolaris8/816-1055/6m7gh31ku/index.html",
+   "why": "Oracle Solaris 8 man page section 1M (Maintenance Commands) index, listing system daemons such as cron and in.tftpd from a vendor reference."
+  },
+  {
+   "url": "https://src.rcs.uwaterloo.ca/source/xref/openbsd-src/share/man/man8/intro.8?a=true",
+   "why": ""
+  }
+ ]
+}

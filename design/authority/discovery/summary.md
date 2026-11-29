@@ -1,0 +1,51 @@
+# Authority discovery summary
+
+| category | candidates | best page (head, bank answers named) |
+|---|---|---|
+| [bug](bug.md) | 0 | https://www.nist.gov/itl/ai/ai-standards-and-guidelines-group/taxonomy-software-flaws (13/78, 8/109) |
+| [garbage-collection-algorithm](garbage-collection-algorithm.md) | 0 | https://www.cs.kent.ac.uk/people/staff/rej/gcbook/toc.html (16/47, 11/48) |
+| [it-outage](it-outage.md) | 0 | https://learn.g2.com/biggest-it-outages-in-history (14/59, 7/77) |
+| [linux-tracing-tool](linux-tracing-tool.md) | 0 | https://jvns.ca/blog/2017/07/05/linux-tracing-systems (27/59, 21/207) |
+| [lock](lock.md) | 0 | https://documentation.ubuntu.com/real-time/latest/explanation/locks (14/66, 15/108) |
+| [memory-allocator](memory-allocator.md) | 0 | https://awesome.ecosyste.ms/projects/github.com%2Fdaanx%2Fmimalloc-bench (18/50, 16/54) |
+| [shading-technique](shading-technique.md) | 0 | https://en.wikipedia.org/wiki/List_of_common_shading_algorithms (19/46, 12/81) |
+| [unix-daemon](unix-daemon.md) | 0 | https://cdn.jsdelivr.net/npm/arch-wiki-md-repo@0.10.84/wiki/_content/english/Daemons.md (63/180, 64/1208) |
+| [block-cipher](block-cipher.md) | 1 | https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html (28/37, 30/56) |
+| [data-structure](data-structure.md) | 1 | https://en.wikipedia.org/wiki/List_of_data_structures (79/97, 82/181) |
+| [gradient-based-optimizer](gradient-based-optimizer.md) | 1 | https://optax.readthedocs.io/en/latest/api/optimizers.html (30/44, 31/58) |
+| [lossless-compression-algorithm](lossless-compression-algorithm.md) | 1 | https://en.wikipedia.org/wiki/Lossless_compression (36/45, 28/49) |
+| [operating-system](operating-system.md) | 1 | https://en.wikipedia.org/wiki/List_of_operating_systems (186/367, 618/2260) |
+| [programming-language](programming-language.md) | 1 | https://en.wikipedia.org/wiki/List_of_programming_languages (216/344, 659/1875) |
+| [riscv-extension](riscv-extension.md) | 1 | https://sources.debian.org/src/llvm-toolchain-19/1%3A19.1.7-3/llvm/docs/RISCVUsage.rst (39/45, 75/86) |
+| [compiler](compiler.md) | 2 | https://en.wikipedia.org/wiki/List_of_compilers (38/71, 33/70) |
+| [compiler-optimization](compiler-optimization.md) | 2 | https://en.wikipedia.org/wiki/Optimizing_compiler (42/56, 28/90) |
+| [cpu-side-channel-attack](cpu-side-channel-attack.md) | 2 | https://arxiv.org/html/2505.04896v1 (29/43, 30/59) |
+| [cryptographic-hash-function](cryptographic-hash-function.md) | 2 | https://en.wikipedia.org/wiki/Comparison_of_cryptographic_hash_functions (38/41, 41/53) |
+| [database](database.md) | 2 | https://awesome.ecosyste.ms/projects/github.com%2Ftamnd%2Fdbdb-index (76/103, 54/84) |
+| [game-engine](game-engine.md) | 2 | https://en.wikipedia.org/wiki/List_of_game_engines (56/59, 41/64) |
+| [historical-cipher](historical-cipher.md) | 2 | https://www.wikipedia.com/wiki/Classical_cipher (34/45, 21/37) |
+| [linux-device-node](linux-device-node.md) | 2 | https://docs.kernel.org/admin-guide/devices.html (71/74, 111/114) |
+| [non-cryptographic-hash-function](non-cryptographic-hash-function.md) | 2 | https://en.wikipedia.org/wiki/List_of_hash_functions (32/42, 32/75) |
+| [post-quantum-signature-scheme](post-quantum-signature-scheme.md) | 2 | https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization (28/34, 38/46) |
+| [serialization-format](serialization-format.md) | 2 | https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats (45/54, 26/31) |
+| [software-license](software-license.md) | 2 | https://spdx.org/licenses/ (91/91, 430/432) |
+| [sorting-algorithm](sorting-algorithm.md) | 2 | https://en.wikipedia.org/wiki/List_of_sorting_algorithms (40/43, 42/51) |
+| [stream-cipher](stream-cipher.md) | 2 | https://en.wikipedia.org/wiki/ESTREAM (25/35, 36/56) |
+| [tcp-congestion-control-algorithm](tcp-congestion-control-algorithm.md) | 2 | https://en.wikipedia.org/wiki/TCP_congestion_control (30/36, 24/31) |
+| [linux-errno](linux-errno.md) | 3 | https://chromium.org/chromium-os/developer-library/reference/linux-constants/errnos (48/48, 131/152) |
+| [network-protocol](network-protocol.md) | 3 | https://www.ietf.org/rfc/rfc-index.txt (82/102, 88/156) |
+| [text-editor](text-editor.md) | 3 | https://en.wikipedia.org/wiki/List_of_text_editors (61/77, 84/150) |
+| [3d-model-file-format](3d-model-file-format.md) | 4 | https://docs.fileformat.com/3d/ (39/55, 26/60) |
+| [filesystem](filesystem.md) | 4 | https://en.wikipedia.org/wiki/List_of_file_systems (68/69, 63/101) |
+| [git-subcommand](git-subcommand.md) | 4 | https://man7.org/linux/man-pages/man1/git.1.html (94/94, 161/161) |
+| [graph-algorithm](graph-algorithm.md) | 4 | https://en.wikipedia.org/wiki/List_of_algorithms (41/46, 31/56) |
+| [http-status-code](http-status-code.md) | 4 | https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml (54/54, 62/62) |
+| [instruction-set-architecture](instruction-set-architecture.md) | 4 | https://en.everybodywiki.com/List_of_instruction_sets (48/53, 41/61) |
+| [python-stdlib-module](python-stdlib-module.md) | 4 | https://docs.python.org/py-modindex.html (180/180, 262/267) |
+| [unix-command](unix-command.md) | 4 | https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands (139/211, 162/419) |
+| [clustering-algorithm](clustering-algorithm.md) | 5 | https://en.wikipedia.org/wiki/Data_clustering (33/40, 29/52) |
+| [complexity-class](complexity-class.md) | 5 | https://satoshihada.github.io/complexity-zoo/welcome.html (46/46, 84/102) |
+| [kubernetes-resource-kind](kubernetes-resource-kind.md) | 5 | https://kubernetes.io/docs/reference/kubernetes-api/group-versions/ (56/56, 67/67) |
+| [map-projection](map-projection.md) | 5 | https://en.wikipedia.com/wiki/List_of_Map_Projections (41/44, 41/126) |
+| [dns-record-type](dns-record-type.md) | 6 | https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml (53/53, 68/68) |
+| [linux-system-call](linux-system-call.md) | 6 | https://www.man7.org/linux/man-pages/man2/syscalls.2.html (136/137, 430/440) |

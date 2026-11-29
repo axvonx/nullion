@@ -1,0 +1,20 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_hash_functions",
+   "why": "Wikipedia's main list of hash functions, with a non-cryptographic section (Jenkins hash, djb2, PJW/ELF, OSDB, komihash) and CRC/checksum tables with output size"
+  },
+  {
+   "url": "https://github.com/Cyan4973/smhasher",
+   "why": "SMHasher, the hash-quality test suite by Austin Appleby's successor author Cyan4973; its README tables cover many non-cryptographic hashes with their benchmark "
+  },
+  {
+   "url": "https://github.com/bryc/code/blob/master/jshash/hashes/README.md",
+   "why": "Index README of a JavaScript hash-implementations collection, listing the non-cryptographic hash functions it implements."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Non-cryptographic_hash_function",
+   "why": "Wikipedia article on non-cryptographic hashes; names FNV-1a, Murmur3, SipHash and HighwayHash, and its See also links to a dedicated list of non-cryptographic h"
+  }
+ ]
+}

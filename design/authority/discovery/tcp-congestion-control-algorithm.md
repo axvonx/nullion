@@ -1,0 +1,10 @@
+# Authority discovery: tcp-congestion-control-algorithm (Name a TCP congestion control algorithm)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/TCP_congestion_control: head 30/36, bank 24/31, 171 list items. Wikipedia overview of TCP congestion control, with named algorithms (Tahoe, Reno, NewReno, Vegas, BIC, CUBIC, BBR and others) grouped by congestion signal. Not 
+  - new to the bank (examples): incremental deployability on the current Internet, Generalized FAST TCP [ 44 ], TCP Veno [ 46 ], YeAH-TCP [ 48 ], NexGen D-TCP [ 53 ], Copa [ 54 ], Binomial Mechanisms, SIMD Protocol, GAIMD, TCP-Real, TCP-Jersey, Explicit Congestion Notification, Network congestion § Mitigation, Approaches to Congestion Control in Packet Networks, Papers in Congestion Control, Variant, High Speed, Elastic-TCP, Agile-TCP, FAST
+- ★ candidate https://github.com/torvalds/linux/tree/master/net/ipv4: head 18/36, bank 17/31, 177 list items. Linux kernel source directory holding the pluggable tcp_*.c congestion-control modules (e.g. tcp_cubic.c, tcp_bbr.c, tcp_vegas.c, tcp_westwood.c, tcp_htcp.c). E
+- · https://pmc.ncbi.nlm.nih.gov/articles/PMC8271918/table/sensors-21-04510-t001: head 17/36, bank 12/31, 30 list items. Table from a peer-reviewed survey (Sensors, 2021) classifying named TCP congestion control algorithms by type. A research-paper source, not a registry, so it ma
+- · https://www.rfc-editor.org/rfc/rfc5681: head 9/36, bank 5/31, 154 list items. RFC 5681, the TCP congestion control specification defining slow start, congestion avoidance, fast retransmit and fast recovery, the core standard algorithms.
+- · https://www.rfc-editor.org/rfc/rfc9438: head 9/36, bank 6/31, 279 list items. RFC 9438, the CUBIC specification, which also covers the Reno-style variants (TCP-Reno, TCP-NewReno) as standards-track congestion control.

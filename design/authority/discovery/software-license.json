@@ -1,0 +1,24 @@
+{
+ "pages": [
+  {
+   "url": "https://spdx.org/licenses/",
+   "why": "Official SPDX License List: the canonical, maintained registry of standard license identifiers and names"
+  },
+  {
+   "url": "https://wikipedia.com/wiki/List_of_software_licenses",
+   "why": "Wikipedia comparison table of free and open-source software licenses, covering those approved by bodies such as the FSF, OSI, or Debian"
+  },
+  {
+   "url": "https://opensource.org/licenses",
+   "why": "OSI Approved Licenses database: an authoritative index of licenses the Open Source Initiative has approved, with status for each"
+  },
+  {
+   "url": "https://github.com/spdx/license-list-XML",
+   "why": "Maintained source repository for the SPDX License List, with the full set of license entries in machine-readable XML"
+  },
+  {
+   "url": "https://www.gnu.org/licenses/license-list.html",
+   "why": ""
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+   "why": "Oracle Multithreaded Programming Guide section on synchronization primitives, covering mutexes, semaphores, condition variables, reader-writer locks, and relate"
+  },
+  {
+   "url": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+   "why": "Ubuntu real-time docs on Linux kernel lock classes (spinlock_t, rwlock_t, raw_spinlock_t, mutex, rw_semaphore, and others), though secondary and version-specifi"
+  },
+  {
+   "url": "https://docs.kernel.org/locking/index.html",
+   "why": "Official Linux kernel locking documentation index, listing kernel lock types and locking subsystem docs (mutexes, spinlocks, sequence locks, and others)."
+  },
+  {
+   "url": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+   "why": "osdev.org/Synchronization_Primitives: HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+   "why": ""
+  },
+  {
+   "url": "https://wiki.osdev.org/Synchronization_Primitives",
+   "why": ""
+  }
+ ]
+}

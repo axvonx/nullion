@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.com/wiki/List_of_Map_Projections",
+   "why": "Wikipedia 'List of map projections': sortable list of notable named projections with inventor, year, and family. Not exhaustive, per the article's own inclusion"
+  },
+  {
+   "url": "https://www.giss.nasa.gov/tools/gprojector/help/projections/",
+   "why": "NASA GISS G.Projector 3 help: the projections its viewer supports, with alternate names and classifications."
+  },
+  {
+   "url": "https://doc.esri.com/en/arcgis-pro/latest/help/mapping/properties/list-of-supported-map-projections.html",
+   "why": "Esri ArcGIS Pro 'List of supported map projections': every projection shipped in ArcGIS Pro, each with a description and example."
+  },
+  {
+   "url": "https://mathworld.wolfram.com/topics/MapProjections.html",
+   "why": "Wolfram MathWorld 'Map Projections': alphabetical index of named map projection topics."
+  },
+  {
+   "url": "https://sis.apache.org/tables/CoordinateOperationMethods.html",
+   "why": "Apache SIS table of coordinate operation methods with EPSG codes and aliases, including the projection methods (e.g., Mercator, Lambert, Transverse Mercator) as"
+  },
+  {
+   "url": "https://www.mathworks.com/help/map/ref/maps.html",
+   "why": ""
+  }
+ ]
+}

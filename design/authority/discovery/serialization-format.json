@@ -1,0 +1,20 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
+   "why": "Wikipedia comparison article covering the main named data serialization formats (text and binary) in one table; the closest thing to a complete list in the sear"
+  },
+  {
+   "url": "https://ar5iv.labs.arxiv.org/html/2201.02089",
+   "why": "Survey of JSON-compatible binary serialization specifications; enumerates binary formats such as CBOR, MessagePack, and BSON. Limited to the JSON-compatible sub"
+  },
+  {
+   "url": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "why": "IANA Media Types registry, a maintained official registry that includes serialization-related media types such as application/protobuf. It is a general registry"
+  },
+  {
+   "url": "https://arxiv.org/html/2505.13478v1",
+   "why": "Survey of text serialization formats and methods; enumerates text-based formats such as JSON, XML, YAML, and TOML. Coverage is partial, not exhaustive."
+  }
+ ]
+}

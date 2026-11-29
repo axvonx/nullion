@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+   "why": "Wikipedia list of GNU Core Utilities commands, covering the coreutils set."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+   "why": "Wikipedia list of POSIX commands, grouped by category and marked mandatory or optional."
+  },
+  {
+   "url": "https://people.freebsd.org/~schweikh/posix-utilities.html",
+   "why": "FreeBSD comparison of POSIX utilities by name and options, useful for enumerating the standard utility set."
+  },
+  {
+   "url": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+   "why": "Open Group Base Specifications Issue 8 (IEEE Std 1003.1-2024) table of contents: the authoritative alphabetical index of every POSIX shell utility."
+  },
+  {
+   "url": "https://manpages.debian.org/unstable/util-linux/index.html",
+   "why": "Debian index of util-linux man pages (sections 1 and 8), listing the util-linux commands."
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+   "why": "man7.org coreutils(1) page, which names the commands shipped in GNU coreutils."
+  }
+ ]
+}

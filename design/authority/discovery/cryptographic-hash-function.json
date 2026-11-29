@@ -1,0 +1,20 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_cryptographic_hash_functions",
+   "why": "Wikipedia comparison table with one row per cryptographic hash function (e.g., MD5, SHA-1, SHA-2, SHA-3, BLAKE, Whirlpool), giving output size, block size and r"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_hash_functions",
+   "why": "Wikipedia 'List of hash functions', a broad enumeration that includes a section of unkeyed and keyed cryptographic hash functions alongside checksums and CRCs."
+  },
+  {
+   "url": "https://csrc.nist.gov/Projects/Hash-Functions",
+   "why": "Official NIST hash-function project page enumerating the approved algorithms: SHA-1 and SHA-2 variants in FIPS 180-4, and SHA3-224/256/384/512 plus SHAKE128/256"
+  },
+  {
+   "url": "https://www.iana.org/assignments/hash-function-text-names/hash-function-text-names.txt",
+   "why": "IANA Hash Function Textual Names registry, an official maintained registry of registered hash function names (md2, md5, sha-1, sha-224, sha-256, sha-384, sha-51"
+  }
+ ]
+}

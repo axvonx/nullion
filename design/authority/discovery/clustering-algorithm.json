@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Data_clustering",
+   "why": "Wikipedia 'Cluster analysis' article with an Algorithms section and links to named clustering methods by family"
+  },
+  {
+   "url": "https://arxiv.org/html/2401.07389v1",
+   "why": "Yin et al. (2024), 'A Rapid Review of Clustering Algorithms', which classifies mainstream named algorithms by principle, assignment, capacity, and cluster-count"
+  },
+  {
+   "url": "https://doi.org/10.1007/s40745-015-0040-1",
+   "why": "Xu & Tian (2015), 'A Comprehensive Survey of Clustering Algorithms', Annals of Data Science; its Appendix Table 22 is expected to compare named clustering algor"
+  },
+  {
+   "url": "https://scikit-learn.org/stable/api/sklearn.cluster.html",
+   "why": "Official scikit-learn API index of the sklearn.cluster module, enumerating its clustering classes (AffinityPropagation, Birch, DBSCAN, HDBSCAN, KMeans, OPTICS, "
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Cluster_analysis_algorithms",
+   "why": "Wikipedia category page listing individual cluster analysis algorithm articles (snapshot shows about 42 pages; may lag recent changes)"
+  },
+  {
+   "url": "https://www.peerj.com/articles/cs-2286",
+   "why": ""
+  }
+ ]
+}

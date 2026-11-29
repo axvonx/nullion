@@ -1,0 +1,24 @@
+{
+ "pages": [
+  {
+   "url": "https://www.cs.kent.ac.uk/people/staff/rej/gcbook/toc.html",
+   "why": "Richard Jones's 'Garbage Collection' book table of contents, listing named collectors such as copying, generational, treadmill, conservative, and distributed co"
+  },
+  {
+   "url": "https://iecc.com/gclist/GC-algorithms.html",
+   "why": "GC FAQ 'algorithms' page, a maintained GC reference that defines and lists collector families and terms"
+  },
+  {
+   "url": "https://docs.oracle.com/en/java/javase/25/gctuning/available-collectors.html",
+   "why": "Oracle HotSpot GC tuning guide 'Available Collectors' for JDK 25, listing the JVM's collectors (Serial, Parallel, G1, ZGC, Shenandoah, Epsilon)"
+  },
+  {
+   "url": "https://www.cs.tufts.edu/~nr/cs257/archive/paul-wilson/bigsurv.pdf",
+   "why": "Paul Wilson's 'Uniprocessor Garbage Collection Techniques' survey, enumerating reference counting, mark-sweep, mark-compact, copying, treadmill, and incremental"
+  },
+  {
+   "url": "https://www2.cs.arizona.edu/~collberg/Teaching/553/2011/Resources/gc-cohen.pdf",
+   "why": ""
+  }
+ ]
+}
