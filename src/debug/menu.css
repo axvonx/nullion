@@ -120,3 +120,220 @@ body:has(.dbg-panel:not([hidden])) .dbg-rail { visibility: hidden; }
 @media (hover: none) {
   .dbg-rail-btn::after { display: none; }
 }
+
+/* Hideable bottom-right Quip Inspector drawer (sits to the left of the 🐞 button & rail). */
+.dbg-quip-tab {
+  position: fixed;
+  right: 60px;
+  bottom: calc(16px + var(--kb, 0px));
+  z-index: 20;
+  height: 36px;
+  padding: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--display);
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+}
+.dbg-quip-tab:hover, .dbg-quip-tab.is-open { border-color: var(--signal); }
+.dbg-q-dot {
+  width: 7px;
+  height: 7px;
+  background: var(--dim);
+  display: inline-block;
+}
+.dbg-quip-tab.is-on .dbg-q-dot { background: var(--ok); }
+
+.dbg-quip-drawer {
+  position: fixed;
+  right: 60px;
+  bottom: calc(58px + var(--kb, 0px));
+  z-index: 21;
+  width: min(440px, calc(calc(100vw / var(--ui, 1)) - 76px));
+  max-height: min(72vh, calc(var(--vvh, calc(100dvh / var(--ui, 1))) - 96px));
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border: 1px solid var(--signal);
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.72);
+  font-family: var(--body);
+  font-size: 15px;
+  color: var(--ink);
+}
+.dbg-quip-drawer[hidden] { display: none; }
+.dbg-q-head {
+  flex: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  background: var(--bezel);
+  border-bottom: 1px solid var(--rule);
+}
+.dbg-q-title {
+  font-family: var(--display);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--signal);
+}
+.dbg-q-actions { display: flex; gap: 4px; }
+.dbg-q-actions button {
+  font-family: var(--display);
+  font-size: 9px;
+  padding: 4px 7px;
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  cursor: pointer;
+}
+.dbg-q-actions button:hover { border-color: var(--signal); }
+.dbg-q-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.dbg-q-empty { color: var(--dim); padding: 6px 2px; line-height: 1.35; }
+.dbg-q-card {
+  background: var(--bezel);
+  border: 1px solid var(--rule);
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.dbg-q-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.dbg-q-round { font-family: var(--display); font-size: 9px; color: var(--dim); text-transform: uppercase; }
+.dbg-q-answer { font-size: 15px; color: var(--ink); }
+.dbg-q-winner { font-size: 15px; color: var(--signal); }
+.dbg-q-quote {
+  margin: 2px 0;
+  padding: 4px 8px;
+  border-left: 2px solid var(--signal);
+  background: rgba(0, 0, 0, 0.25);
+  font-size: 16px;
+}
+.dbg-q-quote span { color: var(--dim); font-size: 13px; }
+.dbg-q-reason { color: var(--dim); font-size: 14px; }
+.dbg-q-pill {
+  display: inline-block;
+  font-family: var(--display);
+  font-size: 8px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 5px;
+  border: 1px solid var(--rule);
+  background: var(--panel);
+  color: var(--ink);
+}
+.dbg-q-pill--dim { border-color: var(--signal); color: var(--signal); }
+.dbg-q-pill--pair { border-color: var(--ok); color: var(--ok); }
+.dbg-q-pill--one-off { border-color: var(--t-heisenbug); color: var(--t-heisenbug); }
+.dbg-q-pill--stakes, .dbg-q-pill--milestone { border-color: var(--t-bitflip); color: var(--t-bitflip); }
+.dbg-q-sec h4 {
+  font-family: var(--display);
+  font-size: 9px;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--signal);
+  margin: 0 0 6px;
+}
+.dbg-q-dim { margin-bottom: 7px; }
+.dbg-q-dim:last-child { margin-bottom: 0; }
+.dbg-q-dim-top { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; }
+.dbg-q-status { color: var(--dim); white-space: nowrap; }
+.dbg-q-dim--winner .dbg-q-status { color: var(--ok); }
+.dbg-q-dim--eligible .dbg-q-status { color: var(--signal); }
+.dbg-q-dim--blocked .dbg-q-status, .dbg-q-dim--cooldown .dbg-q-status { color: var(--fault); }
+.dbg-q-bar {
+  position: relative;
+  height: 6px;
+  background: var(--bezel);
+  border: 1px solid var(--rule);
+  margin: 3px 0;
+}
+.dbg-q-bar-fill { height: 100%; background: var(--dim); }
+.dbg-q-dim--winner .dbg-q-bar-fill { background: var(--ok); }
+.dbg-q-dim--eligible .dbg-q-bar-fill { background: var(--signal); }
+.dbg-q-dim--blocked .dbg-q-bar-fill, .dbg-q-dim--cooldown .dbg-q-bar-fill { background: var(--fault); }
+.dbg-q-bar-floor {
+  position: absolute;
+  top: -1px;
+  bottom: -1px;
+  width: 2px;
+  background: var(--ink);
+  opacity: 0.65;
+}
+.dbg-q-dim-sub { font-size: 13px; color: var(--dim); line-height: 1.25; }
+.dbg-q-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: var(--bezel);
+}
+.dbg-q-table th, .dbg-q-table td {
+  padding: 4px 5px;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+}
+.dbg-q-table th {
+  font-family: var(--display);
+  font-size: 8px;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+.dbg-q-table tr.is-win { background: rgba(110, 231, 183, 0.1); }
+.dbg-q-tag { font-size: 12px; color: var(--dim); }
+.dbg-q-filtered {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 5px 7px;
+  background: rgba(255, 95, 122, 0.08);
+  border-left: 2px solid var(--fault);
+  font-size: 13px;
+  color: var(--dim);
+}
+.dbg-q-filtered li { margin: 2px 0; }
+.dbg-q-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px 10px;
+  margin: 0;
+  background: var(--bezel);
+  padding: 6px 8px;
+  border: 1px solid var(--rule);
+}
+.dbg-q-grid dt { font-size: 12px; color: var(--dim); }
+.dbg-q-grid dd { margin: 0; font-size: 14px; color: var(--ink); }
+.dbg-q-hist summary {
+  cursor: pointer;
+  font-family: var(--display);
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--signal);
+}
+.dbg-q-hist ul {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--dim);
+}
+body:has(.dbg-panel:not([hidden])) .dbg-quip-drawer { visibility: hidden; }

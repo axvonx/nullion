@@ -107,6 +107,63 @@ interface Candidate {
   frame: string;
 }
 
+export interface DimDebugRow {
+  dimension: string;
+  pole: string;
+  confidence: number;
+  floor: number;
+  status: 'eligible' | 'winner' | 'below-floor' | 'blocked' | 'cooldown' | 'masked';
+  detail: string;
+  reason?: string;
+}
+
+export interface CandidateDebugRow {
+  key: string;
+  kind: QuipKind;
+  confidence: number;
+  basePriority: number;
+  recentUses: number;
+  usageMultiplier: number;
+  weight: number;
+  winChance: number;
+  won: boolean;
+}
+
+export interface FilteredDebugRow {
+  key: string;
+  confidence: number;
+  reason: string;
+}
+
+export interface QuipDebugSnapshot {
+  mode: QuipMode;
+  layer: string;
+  reason: string;
+  dimensions: DimDebugRow[];
+  lottery: CandidateDebugRow[];
+  filtered: FilteredDebugRow[];
+  telemetry: {
+    answerSec: number;
+    timerSec: number;
+    timePct: number;
+    ttfkSec: number;
+    keystrokes: number;
+    semanticRejects: number;
+    hintProbe: boolean;
+    significantFuzzy: boolean;
+    totalSignificantFuzzy: number;
+    duplicateAttempts: number;
+    deletedBetterTier: boolean;
+    tabAwaySec: number;
+    pasted: boolean;
+    propClicksPrevReveal: number;
+    hideTogglesPrevReveal: number;
+    heartsBefore: number;
+    heartsAfter: number;
+    oneOffBudget: string;
+  };
+}
+
 export interface QuipDecision {
   roundIdx: number;
   tier: QuipTier;
@@ -117,6 +174,7 @@ export interface QuipDecision {
   confidence: number;
   suppressed: string[];
   topCandidates: [string, number, number][];
+  debug: QuipDebugSnapshot;
 }
 
 // ---------------------------------------------------------------------------
@@ -676,6 +734,100 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     clamp((state.idleSkip.uSlow - 0.25) / 0.4, 0, 1) *
     stability(sigSlow(state.idleSkip), 0.4);
 
+  const oneOffBudgetLabel = () =>
+    state.mode === 'daily'
+      ? `${state.midRunOneOffsCount} / 1 used`
+      : rd - state.lastOneOffRound >= p.oneOffGap
+        ? 'Ready'
+        : `Cooldown (${p.oneOffGap - (rd - state.lastOneOffRound)} rds left)`;
+
+  const buildTelemetry = () => ({
+    answerSec: Math.round(answerSec * 10) / 10,
+    timerSec: Math.round(timerSec * 10) / 10,
+    timePct: Math.round(timeFrac * 100),
+    ttfkSec: Math.round(ttfkSec * 10) / 10,
+    keystrokes,
+    semanticRejects,
+    hintProbe,
+    significantFuzzy: autocorrectSaved,
+    totalSignificantFuzzy: state.totalAutocorrects,
+    duplicateAttempts,
+    deletedBetterTier,
+    tabAwaySec: Math.round(tabAwaySec * 10) / 10,
+    pasted,
+    propClicksPrevReveal,
+    hideTogglesPrevReveal,
+    heartsBefore,
+    heartsAfter,
+    oneOffBudget: oneOffBudgetLabel(),
+  });
+
+  const buildDimRows = (winnerKey: string, blockedByKey: Map<string, string>, cooldownByKey: Map<string, number>): DimDebugRow[] => {
+    const statusFor = (key: string, conf: number, floor: number, masked = false): { status: DimDebugRow['status']; reason?: string } => {
+      if (masked) return { status: 'masked', reason: 'Timeout round (depth masked)' };
+      if (winnerKey === key || winnerKey.split('+').includes(key)) return { status: 'winner' };
+      const blk = blockedByKey.get(key);
+      if (blk) return { status: 'blocked', reason: blk };
+      const cdLeft = cooldownByKey.get(key);
+      if (cdLeft !== undefined) return { status: 'cooldown', reason: `On cooldown (${cdLeft} rd${cdLeft === 1 ? '' : 's'} left)` };
+      if (conf >= floor) return { status: 'eligible' };
+      return { status: 'below-floor', reason: `Needs ${Math.round(floor * 100)}% confidence` };
+    };
+
+    const depthKey = cDepthBrk >= 0.5 && depthBrkPole ? depthBrkPole : depthPole || 'balanced';
+    const depthConf = cDepthBrk >= 0.5 && depthBrkPole ? cDepthBrk : cDepthId * Math.pow(0.85, state.depth.consecMasked);
+    const depthFloor = cDepthBrk >= 0.5 && depthBrkPole ? 0.5 : 0.45;
+    const avgRank = (1 + state.depth.uSlow * 5).toFixed(1);
+    const fastRank = (1 + state.depth.uFast * 5).toFixed(1);
+    const depthSt = statusFor(depthKey, depthConf, depthFloor, rank === 0);
+
+    const discKey = cCleaned >= 0.5 ? 'cleaned-up' : cWomm >= cFuzz ? 'womm-habit' : 'fuzzer';
+    const discConf = cCleaned >= 0.5 ? cCleaned : Math.max(cWomm, cFuzz);
+    const discFloor = cCleaned >= 0.5 ? 0.5 : 0.45;
+    const discSt = statusFor(discKey, discConf, discFloor, rank === 0);
+
+    const tempoKey = rank === 0 ? 'idle-skipper' : tempoPole || 'moderate';
+    const tempoConf = rank === 0 ? cIdle : cTempo;
+    const tempoSt = statusFor(tempoKey, tempoConf, 0.45, false);
+
+    const oscSt = statusFor('oscillating', cOsc, 0.45, rank === 0);
+
+    return [
+      {
+        dimension: 'Depth',
+        pole: depthKey,
+        confidence: Math.round(depthConf * 100) / 100,
+        floor: depthFloor,
+        ...depthSt,
+        detail: `Avg tier ${avgRank}/6 · Recent ${fastRank}/6 · Spread ${(sigSlow(state.depth) * 100).toFixed(0)}%`,
+      },
+      {
+        dimension: 'Input Discipline',
+        pole: discKey,
+        confidence: Math.round(discConf * 100) / 100,
+        floor: discFloor,
+        ...discSt,
+        detail: `Rejects ${effRejects} · Fuzz avg ${(state.fuzzer.uSlow * 100).toFixed(0)}% · WOMM rate ${(state.womm.uSlow * 100).toFixed(0)}%`,
+      },
+      {
+        dimension: 'Clock Tempo',
+        pole: tempoKey,
+        confidence: Math.round(tempoConf * 100) / 100,
+        floor: 0.45,
+        ...tempoSt,
+        detail: rank === 0 ? `Idle skip rate ${(state.idleSkip.uSlow * 100).toFixed(0)}%` : `This rd ${Math.round(timeFrac * 100)}% of clock · Avg ${(state.tempo.uSlow * 100).toFixed(0)}%`,
+      },
+      {
+        dimension: 'Swinginess',
+        pole: 'oscillating',
+        confidence: Math.round(cOsc * 100) / 100,
+        floor: 0.45,
+        ...oscSt,
+        detail: `Avg jump ${(state.depth.ewmaJump * 100).toFixed(0)}% · ${state.depth.n} answered rds`,
+      },
+    ];
+  };
+
   // --- 2. Round 0 Special Handling ---
   if (rd === 0) {
     let opener: string | null = null;
@@ -687,12 +839,50 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
       state.usedLines.add(quip);
       state.oneOffsFired.add(opener);
       finishRound(state, tier, heartsBefore, heartsAfter);
-      return { roundIdx: rd, tier, chosenKey: opener, kind: 'one-off', quip, charLen: quip.length, confidence: 1, suppressed: [], topCandidates: [[opener, 1, 1]] };
+      return {
+        roundIdx: rd,
+        tier,
+        chosenKey: opener,
+        kind: 'one-off',
+        quip,
+        charLen: quip.length,
+        confidence: 1,
+        suppressed: [],
+        topCandidates: [[opener, 1, 1]],
+        debug: {
+          mode: state.mode,
+          layer,
+          reason: 'Round 0 cross-session opener (does not spend mid-run one-off budget)',
+          dimensions: buildDimRows(opener, new Map(), new Map()),
+          lottery: [{ key: opener, kind: 'one-off', confidence: 1, basePriority: 1, recentUses: 0, usageMultiplier: 1, weight: 1, winChance: 1, won: true }],
+          filtered: [],
+          telemetry: buildTelemetry(),
+        },
+      };
     }
     const quip = seededPick(NEUTRAL_QUIPS[tier], state.seed, rd, 'neutral', state.usedLines);
     state.usedLines.add(quip);
     finishRound(state, tier, heartsBefore, heartsAfter);
-    return { roundIdx: rd, tier, chosenKey: `neutral:${tier}`, kind: 'neutral', quip, charLen: quip.length, confidence: 0, suppressed: [], topCandidates: [['neutral', 0, 1]] };
+    return {
+      roundIdx: rd,
+      tier,
+      chosenKey: `neutral:${tier}`,
+      kind: 'neutral',
+      quip,
+      charLen: quip.length,
+      confidence: 0,
+      suppressed: [],
+      topCandidates: [['neutral', 0, 1]],
+      debug: {
+        mode: state.mode,
+        layer,
+        reason: 'Round 0 always stays neutral unless a cross-session opener fires',
+        dimensions: buildDimRows(`neutral:${tier}`, new Map(), new Map()),
+        lottery: [{ key: `neutral:${tier}`, kind: 'neutral', confidence: 0, basePriority: 1, recentUses: 0, usageMultiplier: 1, weight: 1, winChance: 1, won: true }],
+        filtered: [],
+        telemetry: buildTelemetry(),
+      },
+    };
   }
 
   // --- 3. Event Layer: Endless Stakes & Layer Milestones ---
@@ -706,7 +896,26 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
         const quip = seededPick(STAKES_QUIPS[mkey]!, state.seed, rd, mkey, state.usedLines);
         state.usedLines.add(quip);
         finishRound(state, tier, heartsBefore, heartsAfter);
-        return { roundIdx: rd, tier, chosenKey: mkey, kind: 'milestone', quip, charLen: quip.length, confidence: 1, suppressed: [], topCandidates: [[mkey, 1, 1]] };
+        return {
+          roundIdx: rd,
+          tier,
+          chosenKey: mkey,
+          kind: 'milestone',
+          quip,
+          charLen: quip.length,
+          confidence: 1,
+          suppressed: [],
+          topCandidates: [[mkey, 1, 1]],
+          debug: {
+            mode: state.mode,
+            layer,
+            reason: 'Endless layer milestone pre-empted continuous dimensions',
+            dimensions: buildDimRows(mkey, new Map(), new Map()),
+            lottery: [{ key: mkey, kind: 'milestone', confidence: 1, basePriority: 1, recentUses: 0, usageMultiplier: 1, weight: 1, winChance: 1, won: true }],
+            filtered: [],
+            telemetry: buildTelemetry(),
+          },
+        };
       }
     }
 
@@ -727,7 +936,26 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
       const quip = seededPick(STAKES_QUIPS[stakesHit]!, state.seed, rd, stakesHit, state.usedLines);
       state.usedLines.add(quip);
       finishRound(state, tier, heartsBefore, heartsAfter);
-      return { roundIdx: rd, tier, chosenKey: stakesHit, kind: 'stakes', quip, charLen: quip.length, confidence: 1, suppressed, topCandidates: [[stakesHit, 1, 1]] };
+      return {
+        roundIdx: rd,
+        tier,
+        chosenKey: stakesHit,
+        kind: 'stakes',
+        quip,
+        charLen: quip.length,
+        confidence: 1,
+        suppressed,
+        topCandidates: [[stakesHit, 1, 1]],
+        debug: {
+          mode: state.mode,
+          layer,
+          reason: 'Endless stakes event pre-empted continuous dimensions',
+          dimensions: buildDimRows(stakesHit, new Map(), new Map()),
+          lottery: [{ key: stakesHit, kind: 'stakes', confidence: 1, basePriority: 1, recentUses: 0, usageMultiplier: 1, weight: 1, winChance: 1, won: true }],
+          filtered: [],
+          telemetry: buildTelemetry(),
+        },
+      };
     }
   }
 
@@ -791,27 +1019,66 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     const quip = seededPick(ONE_OFF_QUIPS[triggeredOneOff]!, state.seed, rd, triggeredOneOff, state.usedLines);
     state.usedLines.add(quip);
     finishRound(state, tier, heartsBefore, heartsAfter);
-    return { roundIdx: rd, tier, chosenKey: triggeredOneOff, kind: 'one-off', quip, charLen: quip.length, confidence: 0.9, suppressed, topCandidates: [[triggeredOneOff, 0.9, 1]] };
+    return {
+      roundIdx: rd,
+      tier,
+      chosenKey: triggeredOneOff,
+      kind: 'one-off',
+      quip,
+      charLen: quip.length,
+      confidence: 0.9,
+      suppressed,
+      topCandidates: [[triggeredOneOff, 0.9, 1]],
+      debug: {
+        mode: state.mode,
+        layer,
+        reason: `One-off triggered (budget: ${oneOffBudgetLabel()})`,
+        dimensions: buildDimRows(triggeredOneOff, new Map(), new Map()),
+        lottery: [{ key: triggeredOneOff, kind: 'one-off', confidence: 0.9, basePriority: 1, recentUses: 0, usageMultiplier: 1, weight: 1, winChance: 1, won: true }],
+        filtered: [],
+        telemetry: buildTelemetry(),
+      },
+    };
   }
 
   // --- 5. Continuous Dimensions (with current-round coherence gates & rolling 12-round decay) ---
   const candidates: Candidate[] = [];
+  const filtered: FilteredDebugRow[] = [];
+  const blockedByKey = new Map<string, string>();
+  const cooldownByKey = new Map<string, number>();
 
-  const coherent = (key: string): boolean => {
-    if (key === 'womm-habit') return tier === 'womm';
-    if (key === 'fuzzer') return effRejects > 0;
-    if (key === 'clock-rider') return timeFrac >= 0.55;
-    if (key === 'reflexive') return timeFrac <= 0.45;
-    if (key === 'shallow') return rank <= 2;
-    if (key === 'deep') return rank >= 4;
-    if (key === 'break-up') return rank >= 3;
-    if (key === 'break-down') return rank <= 3;
-    return true;
+  const coherenceError = (key: string): string | null => {
+    if (key === 'womm-habit' && tier !== 'womm') return `Needs WOMM this round (got ${tier})`;
+    if (key === 'fuzzer' && effRejects <= 0) return 'Needs >= 1 semantic reject this round';
+    if (key === 'clock-rider' && timeFrac < 0.55) return `Answered in ${Math.round(timeFrac * 100)}% of clock (needs >= 55%)`;
+    if (key === 'reflexive' && timeFrac > 0.45) return `Answered in ${Math.round(timeFrac * 100)}% of clock (needs <= 45%)`;
+    if (key === 'shallow' && rank > 2) return `Tier too deep for shallow (${tier})`;
+    if (key === 'deep' && rank < 4) return `Needs Race+ this round (got ${tier})`;
+    if (key === 'break-up' && rank < 3) return `Needs Memory leak+ for break-up (got ${tier})`;
+    if (key === 'break-down' && rank > 3) return `Tier too deep for break-down (${tier})`;
+    return null;
   };
 
   const addCand = (key: string, dim: string, conf: number, basePri: number, floor: number, cd: number) => {
-    if (suppressed.includes(key) || conf < floor || !coherent(key)) return;
-    if (rd - (state.lastFiredRound[key] ?? -99) < cd) return;
+    if (conf < floor) return;
+    if (suppressed.includes(key)) {
+      blockedByKey.set(key, 'Suppressed by higher-priority event');
+      filtered.push({ key, confidence: Math.round(conf * 100) / 100, reason: 'Suppressed by event' });
+      return;
+    }
+    const cohErr = coherenceError(key);
+    if (cohErr) {
+      blockedByKey.set(key, cohErr);
+      filtered.push({ key, confidence: Math.round(conf * 100) / 100, reason: cohErr });
+      return;
+    }
+    const elapsed = rd - (state.lastFiredRound[key] ?? -99);
+    if (elapsed < cd) {
+      const left = cd - elapsed;
+      cooldownByKey.set(key, left);
+      filtered.push({ key, confidence: Math.round(conf * 100) / 100, reason: `On cooldown (${left} rd${left === 1 ? '' : 's'} left)` });
+      return;
+    }
     const eff = basePri * Math.pow(conf, 1.5) * usageDecay(recentUses(state, key, rd));
     candidates.push({ key, dim, kind: 'dim', confidence: conf, basePriority: basePri, effectiveWeight: eff, frame: 'single' });
   };
@@ -839,7 +1106,13 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     const c1 = activeByKey.get(k1);
     const c2 = activeByKey.get(k2);
     if (!c1 || !c2) continue;
-    if (rd - (state.lastFiredRound[pairKey] ?? -99) < p.dimCd + 1) continue;
+    const pairCd = p.dimCd + 1;
+    const elapsed = rd - (state.lastFiredRound[pairKey] ?? -99);
+    if (elapsed < pairCd) {
+      const left = pairCd - elapsed;
+      filtered.push({ key: pairKey, confidence: Math.round(Math.sqrt(c1.confidence * c2.confidence) * 100) / 100, reason: `Pair on cooldown (${left} rd${left === 1 ? '' : 's'} left)` });
+      continue;
+    }
     const legal = forms.filter((f) => f[0] !== state.lastFrame);
     const chosenForms = legal.length > 0 ? legal : forms;
     const conf = Math.sqrt(c1.confidence * c2.confidence);
@@ -865,6 +1138,29 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
       break;
     }
   }
+
+  const lottery: CandidateDebugRow[] = [...pool]
+    .sort((a, b) => b.effectiveWeight - a.effectiveWeight)
+    .map((c) => {
+      const uses = c.kind === 'neutral' ? 0 : recentUses(state, c.key, rd);
+      return {
+        key: c.key,
+        kind: c.kind,
+        confidence: Math.round(c.confidence * 100) / 100,
+        basePriority: c.basePriority,
+        recentUses: uses,
+        usageMultiplier: c.kind === 'neutral' ? 1 : Math.round(usageDecay(uses) * 100) / 100,
+        weight: Math.round(c.effectiveWeight * 100) / 100,
+        winChance: totalW > 0 ? Math.round((c.effectiveWeight / totalW) * 100) / 100 : 0,
+        won: c.key === winner.key,
+      };
+    });
+
+  const winRow = lottery.find((r) => r.won);
+  const reason =
+    allCands.length === 0
+      ? 'No dimension cleared floor, coherence, and cooldown — fell back to neutral'
+      : `Weighted draw (${Math.round((winRow?.winChance ?? 0) * 100)}% chance among ${pool.length} eligible lines)`;
 
   let rawLine: string;
   if (winner.kind === 'neutral') {
@@ -906,6 +1202,15 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     confidence: Math.round(winner.confidence * 100) / 100,
     suppressed,
     topCandidates,
+    debug: {
+      mode: state.mode,
+      layer,
+      reason,
+      dimensions: buildDimRows(winner.key, blockedByKey, cooldownByKey),
+      lottery,
+      filtered,
+      telemetry: buildTelemetry(),
+    },
   };
 }
 
@@ -919,6 +1224,8 @@ export interface DynamicQuipsController {
   isEnabled(): boolean;
   setEnabled(on: boolean): void;
   lastDecision(): QuipDecision | null;
+  history(): readonly QuipDecision[];
+  subscribe(fn: () => void): () => void;
   reset(): void;
 }
 
@@ -961,6 +1268,11 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   let runGame: Game | null = null;
   let state: QuipRunState = createRunState('daily', 42);
   let lastDec: QuipDecision | null = null;
+  let historyList: QuipDecision[] = [];
+  const listeners = new Set<() => void>();
+  const emit = () => {
+    for (const fn of listeners) fn();
+  };
   let prevGameEndedDaily = false;
   let prevBestDepth = Infinity;
   let prevHearts = 3;
@@ -1012,6 +1324,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     const mode: QuipMode = g.mode === 'daily' ? 'daily' : 'endless';
     state = createRunState(mode, g.seed || g.puzzle);
     lastDec = null;
+    historyList = [];
     prevHearts = g.hearts || 3;
     prevDepth = g.depth;
     prevRevealPropClicks = 0;
@@ -1196,12 +1509,14 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     });
 
     lastDec = dec;
+    historyList.push(dec);
     prevHearts = heartsAfter;
     prevDepth = g.depth;
     prevRevealPropClicks = 0;
     prevRevealHideToggles = 0;
     if (roundIdx === 0 && g.mode === 'endless') prevGameEndedDaily = false;
     console.info(`[quips] R${roundIdx + 1} (${kind}) [${dec.kind}] ${dec.chosenKey} c=${dec.confidence} -> "${dec.quip}"`);
+    emit();
     return dec.quip;
   };
 
@@ -1220,11 +1535,19 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
         /* ignore storage errors */
       }
       applyHook();
+      emit();
     },
     lastDecision: () => lastDec,
+    history: () => historyList,
+    subscribe(fn: () => void) {
+      listeners.add(fn);
+      return () => listeners.delete(fn);
+    },
     reset() {
       runGame = null;
       lastDec = null;
+      historyList = [];
+      emit();
     },
   };
 }

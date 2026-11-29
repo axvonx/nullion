@@ -7,6 +7,7 @@ import type { Scene } from '../render/scene';
 import type { Hud } from '../ui/hud';
 import { settings } from '../settings';
 import './menu.css';
+import { mountQuipDrawer } from './quip-drawer';
 import { mountDynamicQuips } from './quip-engine';
 import { mountRail } from './rail';
 
@@ -35,6 +36,7 @@ export function mountDebugMenu(h: DebugHooks) {
   document.body.append(btn, panel);
   mountRail(h);
   const quips = mountDynamicQuips(h);
+  mountQuipDrawer(quips, h);
 
   btn.addEventListener('click', () => {
     panel.hidden = !panel.hidden;
