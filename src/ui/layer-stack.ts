@@ -206,8 +206,7 @@ export function flyBadges(flights: readonly BadgeFlight[], opts: BadgeFlightOpti
   interface ActiveFlight {
     f: BadgeFlight;
     flyer: HTMLElement;
-    baseW: number;
-    baseH: number;
+    lastW: number;
     startAt: number;
     done: boolean;
   }
@@ -222,7 +221,8 @@ export function flyBadges(flights: readonly BadgeFlight[], opts: BadgeFlightOpti
     }
   };
 
-  // Batch all layout reads BEFORE any style writes, and animate only GPU-composited `transform` (zero per-frame reflows).
+  // Batch all layout reads BEFORE any style writes so N flying badges never cause N interleaved reflows;
+  // `.ls-flyer` uses `contain: layout style` so width interpolation stays isolated and never squashes the icon.
   const rects: DOMRect[] = [];
   const step = () => {
     rafId = 0;
@@ -247,11 +247,12 @@ export function flyBadges(flights: readonly BadgeFlight[], opts: BadgeFlightOpti
       // Rects are screen pixels; the flyer is styled in the zoomed page's CSS pixels (ui-scale.ts).
       const dx = toCss((dst.left - a.f.from.left) * p);
       const dy = toCss((dst.top - a.f.from.top) * p);
-      const curW = a.f.from.width + (dst.width - a.f.from.width) * p;
-      const curH = a.f.from.height + (dst.height - a.f.from.height) * p;
-      const sx = a.baseW > 0 && curW > 0 ? curW / a.baseW : 1;
-      const sy = a.baseH > 0 && curH > 0 ? curH / a.baseH : 1;
-      a.flyer.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) scale(${sx.toFixed(3)}, ${sy.toFixed(3)})`;
+      const w = Math.round(toCss(a.f.from.width + (dst.width - a.f.from.width) * p));
+      a.flyer.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0)`;
+      if (w > 0 && w !== a.lastW) {
+        a.lastW = w;
+        a.flyer.style.width = `${w}px`;
+      }
     }
     if (any) rafId = requestAnimationFrame(step);
   };
@@ -267,28 +268,19 @@ export function flyBadges(flights: readonly BadgeFlight[], opts: BadgeFlightOpti
     for (const f of flights) f.to.classList.remove('ls-badge-gone');
   };
 
-  // Single batched read of destination sizes before appending/mutating flyers.
-  const initDstRects = flying.map((f) => f.to.getBoundingClientRect());
-
   flying.forEach((f, i) => {
-    const dst0 = initDstRects[i]!;
-    const baseW = dst0.width > 0 ? dst0.width : f.from.width;
-    const baseH = dst0.height > 0 ? dst0.height : f.from.height;
+    const initW = Math.round(toCss(f.from.width));
     f.to.classList.add('ls-badge-gone');
     const flyer = createLayerBadge(f.layer);
     flyer.classList.add('ls-flyer');
     flyer.style.transition = 'none';
-    flyer.style.transformOrigin = '0 0';
     flyer.style.left = `${Math.round(toCss(f.from.left))}px`;
     flyer.style.top = `${Math.round(toCss(f.from.top))}px`;
-    flyer.style.width = `${Math.round(toCss(baseW))}px`;
-    const sx0 = baseW > 0 ? f.from.width / baseW : 1;
-    const sy0 = baseH > 0 ? f.from.height / baseH : 1;
-    flyer.style.transform = `translate3d(0px, 0px, 0) scale(${sx0.toFixed(3)}, ${sy0.toFixed(3)})`;
+    flyer.style.width = `${initW}px`;
     document.body.append(flyer);
     flyers.push(flyer);
     const go = opts.delayMs + i * opts.staggerMs;
-    const entry: ActiveFlight = { f, flyer, baseW, baseH, startAt: 0, done: false };
+    const entry: ActiveFlight = { f, flyer, lastW: initW, startAt: 0, done: false };
     timers.push(
       window.setTimeout(() => {
         entry.startAt = performance.now();
@@ -690,13 +682,9 @@ export class LayerStack {
 
     const flyer = createLayerBadge(layer);
     flyer.classList.add('ls-flyer', 'into-spine');
-    flyer.style.transformOrigin = '0 0';
     flyer.style.left = `${Math.round(toCss(srcRect.left))}px`;
     flyer.style.top = `${Math.round(toCss(srcRect.top))}px`;
-    flyer.style.width = `${Math.round(toCss(dstRect.width))}px`;
-    const sx0 = dstRect.width > 0 ? srcRect.width / dstRect.width : 1;
-    const sy0 = dstRect.height > 0 ? srcRect.height / dstRect.height : 1;
-    flyer.style.transform = `translate3d(0px, 0px, 0) scale(${sx0.toFixed(3)}, ${sy0.toFixed(3)})`;
+    flyer.style.width = `${Math.round(toCss(srcRect.width))}px`;
     document.body.append(flyer);
     this.flyers.push(flyer);
 
@@ -707,7 +695,8 @@ export class LayerStack {
 
     const launch = () => {
       requestAnimationFrame(() => {
-        flyer.style.transform = `translate3d(${dx}px, ${dy}px, 0) scale(1, 1)`;
+        flyer.style.transform = `translate3d(${dx}px, ${dy}px, 0)`;
+        flyer.style.width = `${Math.round(toCss(dstRect.width))}px`;
       });
     };
     if (delayMs > 0) {

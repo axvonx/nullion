@@ -2154,8 +2154,12 @@ html.kb-open .still .console.low { animation: none; }
   position: fixed;
   z-index: 20;
   margin: 0;
+  overflow: hidden;
+  contain: layout style;
   pointer-events: none;
-  transition: transform 760ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition:
+    transform 760ms cubic-bezier(0.22, 1, 0.36, 1),
+    width 760ms cubic-bezier(0.22, 1, 0.36, 1);
   will-change: transform;
 }
 .still .ls-flyer { transition: none; }
