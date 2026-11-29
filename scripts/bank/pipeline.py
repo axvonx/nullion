@@ -347,8 +347,11 @@ def check_plan(plan, run: Run) -> None:
 
 
 # Wikipedia's own bookkeeping categories (found by the category search, never a kind of anything).
-WIKI_MAINTENANCE = re.compile(r"\b(Wikipedia|WikiProject|[Aa]rticles|[Pp]ages|[Ss]tubs?|CS1|Webarchive|[Tt]emplates?|"
-                              r"[Rr]edirects|[Uu]ser|[Uu]se (dmy|mdy)|[Hh]idden categories|[Ee]dit requests|[Cc]leanup)\b")
+WIKI_MAINTENANCE = re.compile(
+    r"\b(Wikipedia|WikiProject|Webarchive|CS1)\b"          # bookkeeping by name
+    r"|^Category:(Articles|Pages|All |Use )|\b(articles|pages|stubs|redirects)\b"  # "Articles with...", "Good articles"
+    r"|[Tt]emplates$|Template-Class|[Hh]idden categories|[Ee]dit requests|[Cc]leanup"  # navbox templates, not "Template engines"
+    r"|^Category:User [a-z]{2,3}(-[0-9N])?$|Wikipedians")  # user pages ("User sl-N"), not "User interfaces"
 # A category this big ("Windows software", 20k titles) is every program on a platform, not a kind: listing it took
 # minutes and its titles filled 11 of package-manager's 13 filter batches with noise.
 MAX_WIKI_ARTICLES = 1500
