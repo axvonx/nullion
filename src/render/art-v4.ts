@@ -59,6 +59,7 @@ export function setActiveTopicV4(tags: readonly TopicTag[] | undefined, seed: nu
 
 /** Register (or keep) the current world spec. Cheap to call every frame: only clears the band cache when spec changes. */
 export function ensureWorldV4(spec: WorldSpecV4) {
+  if (spec === worldSpec) return;
   const key = specKey(spec);
   if (key === worldKey && worldSpec) return;
   worldSpec = spec;

@@ -250,12 +250,16 @@ export class Scene {
   private ctx: CanvasRenderingContext2D;
   private prev: HTMLCanvasElement;
   private prevCtx: CanvasRenderingContext2D;
+  private prevValid = false;
   private scratch: HTMLCanvasElement;
   private scratchCtx: CanvasRenderingContext2D;
-  /** Upper layer redrawn here, then dither-masked, so layers bleed into each other instead of meeting at a ruler line. */
+  /** Upper layer redrawn here (W × SEAM_H), then dither-masked, so layers bleed into each other instead of meeting at a ruler line. */
   private seam: HTMLCanvasElement;
   private seamCtx: CanvasRenderingContext2D;
   private seamMask: HTMLCanvasElement;
+  /** Cached 1×2 scanline patterns (normal & subtle 1-bit) so scanlines draw in 1 fillRect instead of H/2 calls. */
+  private scanlinePat: CanvasPattern | null = null;
+  private scanlineOneBitPat: CanvasPattern | null = null;
 
   /** Scene size in scene pixels; follows the viewport. */
   private W = 0;
@@ -351,6 +355,8 @@ export class Scene {
   private scatterSeed = 1;
   /** CSS pixels at the right edge covered by debug UI (the demo rail); v4 drops entities under it. 0 in production. */
   uiReserveRightCss = 0;
+  private cachedWorldSpec: WorldSpecV4 | undefined;
+  private cachedWorldSpecKey = '';
   /** Pointer position in scene pixels for Field Manual hover & click discovery. */
   private hoverScene: { x: number; y: number } | undefined;
   /** The player's real mouse, in scene px (mouse pointers only; touch never nudges), for the cursor's lean. */
@@ -489,10 +495,24 @@ export class Scene {
     this.W = nextW;
     this.H = nextH;
     this.cursorY = Math.round(this.H * CURSOR_FRAC);
-    for (const c of [this.canvas, this.prev, this.scratch, this.seam, this.freezeShot]) {
+    for (const c of [this.canvas, this.scratch]) {
       c.width = this.W;
       c.height = this.H;
     }
+    // Seam buffer only ever holds SEAM_H rows; prev & freezeShot are sized lazily when their effects actually run.
+    this.seam.width = this.W;
+    this.seam.height = SEAM_H;
+    this.prevValid = false;
+    if (this.prev.width > 0 || this.prev.height > 0) {
+      this.prev.width = 0;
+      this.prev.height = 0;
+    }
+    if (this.freezeShot.width > 0 || this.freezeShot.height > 0) {
+      this.freezeShot.width = 0;
+      this.freezeShot.height = 0;
+    }
+    this.scanlinePat = null;
+    this.scanlineOneBitPat = null;
     // Exact integer scale; the overshoot (under one scene pixel) hangs off the right and bottom edges.
     // The page is zoomed on big screens (ui-scale.ts): the canvas's CSS size is its screen size over that zoom.
     this.canvas.style.width = `${toCss(this.W * scale)}px`;
@@ -549,13 +569,16 @@ export class Scene {
   private worldSpec(): WorldSpecV4 {
     const W = this.W;
     const vw = window.innerWidth;
-    const scale = pixelScale(vw, window.innerHeight);
+    const vh = window.innerHeight;
+    const key = `${this.stackMode}|${this.worldSeed}|${this.scatterSeed}|${W}|${vw}|${vh}|${this.uiReserveRightCss}`;
+    if (this.cachedWorldSpec && key === this.cachedWorldSpecKey) return this.cachedWorldSpec;
+    const scale = pixelScale(vw, vh);
     const cx = Math.round(W / 2);
     // The console card is 520 CSS px wide at most, zoomed with the page on big screens.
     const consoleHalf = Math.ceil(Math.min(520 * uiZoom(), vw - 32) / 2 / scale) + 3;
     const stack = layersFor(this.stackMode);
     const last = stack.length - 1;
-    return {
+    const spec: WorldSpecV4 = {
       mode: this.stackMode,
       seed: this.worldSeed,
       scatterSeed: this.scatterSeed,
@@ -574,6 +597,9 @@ export class Scene {
       ],
       hideLane: this.uiReserveRightCss > 0 ? [W - Math.ceil(this.uiReserveRightCss / scale), W] : undefined,
     };
+    this.cachedWorldSpec = spec;
+    this.cachedWorldSpecKey = key;
+    return spec;
   }
 
   /**
@@ -734,8 +760,11 @@ export class Scene {
     if (!this.revealStill || this.revealStill.length !== d.length) this.revealStill = new Uint8ClampedArray(d);
     const still = this.revealStill;
     // The world behind the reveal updates at most 4 times a second (none under reduced motion: it stays still).
-    if (!this.revealLive || this.revealLive.length !== d.length || (!reduced && now - this.revealLiveAt >= FLICKER_FLOOR_MS)) {
+    if (!this.revealLive || this.revealLive.length !== d.length) {
       this.revealLive = new Uint8ClampedArray(d);
+      this.revealLiveAt = now;
+    } else if (!reduced && now - this.revealLiveAt >= FLICKER_FLOOR_MS) {
+      this.revealLive.set(d);
       this.revealLiveAt = now;
     }
     const live = this.revealLive;
@@ -745,45 +774,64 @@ export class Scene {
     // expanding dynamically to fit the message width in the middle and contracting back as she walks off.
     const innerW = Math.min(Math.round(W * 0.28), 118);
     const innerH = Math.round(H * 0.19);
-    const featherX = Math.max(32, Math.round(W * 0.16));
-    const featherY = Math.max(26, Math.round(H * 0.15));
+    const invFeatherX = 1 / Math.max(32, Math.round(W * 0.16));
+    const invFeatherY = 1 / Math.max(26, Math.round(H * 0.15));
     const blobX = cfg.blobCx * W;
     const bodyRx = Math.max(22, Math.round(W * cfg.blobHalfW));
     const bodyRy = Math.max(20, Math.round(H * cfg.blobHalfH));
     const cornerR = Math.min(bodyRx, bodyRy) * 0.55;
     const boxX = Math.max(0, bodyRx - cornerR);
     const boxY = Math.max(0, bodyRy - cornerR);
-    const blobFeather = Math.max(26, Math.round(Math.min(W, H) * 0.14));
+    const invBlobFeather = 1 / Math.max(26, Math.round(Math.min(W, H) * 0.14));
     const outerDim = cfg.blob ? 0.05 : 0.12;
+    const dimScale = 1 - outerDim;
+    const alpha16 = (cfg.blob ? cfg.blobAlpha * a : a) * 16;
     const quantised = look('palette') === 'per-layer';
+    const halfBs = bs >> 1;
+    let li = layerIndexAtWorldY(camY, this.stackMode);
+    let nextTop = li + 1 < stack.length ? bandTop(li + 1, this.stackMode) : Infinity;
     for (let y = 0; y < H; y++) {
-      const sy = Math.min(H - 1, y - (y % bs) + (bs >> 1));
-      const dy = Math.max(0, (Math.abs(y - cy) - innerH) / featherY);
+      const wy = camY + y;
+      while (wy >= nextTop && li + 1 < stack.length) {
+        li++;
+        nextTop = li + 1 < stack.length ? bandTop(li + 1, this.stackMode) : Infinity;
+      }
+      const sy = Math.min(H - 1, y - (y % bs) + halfBs);
+      const syOff = sy * W;
+      const yOff = y * W;
+      const dyRaw = Math.abs(y - cy) - innerH;
+      const dy = dyRaw > 0 ? dyRaw * invFeatherY : 0;
+      const dy2 = dy * dy;
       const qy = Math.abs(y - cy) - boxY;
-      const qyPos = Math.max(qy, 0);
+      const qyPos = qy > 0 ? qy : 0;
+      const qyPos2 = qyPos * qyPos;
       const bRow = (y & 3) * 4;
       for (let x = 0; x < W; x++) {
-        const sx = Math.min(W - 1, x - (x % bs) + (bs >> 1));
-        const si = (sy * W + sx) * 4;
-        const i = (y * W + x) * 4;
+        const sx = Math.min(W - 1, x - (x % bs) + halfBs);
+        const si = (syOff + sx) << 2;
+        const i = (yOff + x) << 2;
         let smooth: number;
-        let dark: number;
         if (cfg.blob) {
           const qx = Math.abs(x - blobX) - boxX;
-          const dist = Math.hypot(Math.max(qx, 0), qyPos) + Math.min(Math.max(qx, qy), 0) - cornerR;
-          const bt = Math.max(0, Math.min(1, dist / blobFeather));
+          const qxPos = qx > 0 ? qx : 0;
+          const dist = Math.sqrt(qxPos * qxPos + qyPos2) + Math.min(qx > qy ? qx : qy, 0) - cornerR;
+          const bt = dist <= 0 ? 0 : dist * invBlobFeather >= 1 ? 1 : dist * invBlobFeather;
           smooth = bt * bt * (3 - 2 * bt);
-          dark = (1 - smooth * (1 - outerDim)) * cfg.blobAlpha * a;
         } else {
-          const dx = Math.max(0, (Math.abs(x - cx) - innerW) / featherX);
-          const t = Math.min(1, Math.hypot(dx, dy));
-          smooth = t * t * (3 - 2 * t);
-          dark = (1 - smooth * (1 - outerDim)) * a;
+          const dxRaw = Math.abs(x - cx) - innerW;
+          const dx = dxRaw > 0 ? dxRaw * invFeatherX : 0;
+          if (dx === 0 && dy === 0) {
+            smooth = 0;
+          } else {
+            const t2 = dx * dx + dy2;
+            const t = t2 >= 1 ? 1 : Math.sqrt(t2);
+            smooth = t * t * (3 - 2 * t);
+          }
         }
         // The black region (core and the darker half of the feather) shows the still frame; the world flickers on
         // only outside it.
         const from = smooth < 0.5 ? still : live;
-        if (BAYER16[bRow + (x & 3)]! < dark * 16) {
+        if (BAYER16[bRow + (x & 3)]! < (1 - smooth * dimScale) * alpha16) {
           d[i] = 0;
           d[i + 1] = 0;
           d[i + 2] = 0;
@@ -794,8 +842,7 @@ export class Scene {
         }
       }
       // Full-colour rows have no palette to fall to: give them a coarse one so the degrade still reads.
-      const li = layerIndexAtWorldY(camY + y, this.stackMode);
-      if (!quantised || LAYER_ART[stack[li]!.id].palette === 'full') quantizeRow(d, y * W * 4, W, y, 'rgb4', true);
+      if (!quantised || LAYER_ART[stack[li]!.id].palette === 'full') quantizeRow(d, yOff << 2, W, y, 'rgb4', true);
     }
     ctx.putImageData(img, 0, 0);
   }
@@ -1057,7 +1104,13 @@ export class Scene {
           this.tearUntil = now + CROSS_MS.tear;
         } else {
           this.cross = { fx, start: now };
-          if (fx === 'freeze') get2d(this.freezeShot).drawImage(this.canvas, 0, 0);
+          if (fx === 'freeze') {
+            if (this.freezeShot.width !== this.W || this.freezeShot.height !== this.H) {
+              this.freezeShot.width = this.W;
+              this.freezeShot.height = this.H;
+            }
+            get2d(this.freezeShot).drawImage(this.canvas, 0, 0);
+          }
         }
       }
       this.lastLayer = layerIdx;
@@ -1226,13 +1279,31 @@ export class Scene {
     const { now, reduced, W, H, ctx, surf, stack, kernelIdx, layerIdx, layer, camY } = f;
     // 5. Color depth: quantize each row by the layer it shows, so the next layer's palette visibly approaches.
     if (look('palette') === 'per-layer') {
-      const img = ctx.getImageData(0, 0, W, H);
-      const dither = look('dither') === 'bayer';
-      for (let y = 0; y < H; y++) {
-        const li = layerIndexAtWorldY(camY + y, this.stackMode);
-        quantizeRow(img.data, y * W * 4, W, y, LAYER_ART[stack[li]!.id].palette, dither);
+      const firstLi = layerIndexAtWorldY(camY, this.stackMode);
+      const lastLi = layerIndexAtWorldY(camY + H - 1, this.stackMode);
+      let needsQuant = false;
+      for (let li = firstLi; li <= lastLi; li++) {
+        if (LAYER_ART[stack[li]!.id].palette !== 'full') {
+          needsQuant = true;
+          break;
+        }
       }
-      ctx.putImageData(img, 0, 0);
+      if (needsQuant) {
+        const img = ctx.getImageData(0, 0, W, H);
+        const dither = look('dither') === 'bayer';
+        let li = firstLi;
+        let nextTop = li + 1 < stack.length ? bandTop(li + 1, this.stackMode) : Infinity;
+        for (let y = 0; y < H; y++) {
+          const wy = camY + y;
+          while (wy >= nextTop && li + 1 < stack.length) {
+            li++;
+            nextTop = li + 1 < stack.length ? bandTop(li + 1, this.stackMode) : Infinity;
+          }
+          const pal = LAYER_ART[stack[li]!.id].palette;
+          if (pal !== 'full') quantizeRow(img.data, y * W * 4, W, y, pal, dither);
+        }
+        ctx.putImageData(img, 0, 0);
+      }
     }
 
     // 5b. "ONE IN A / NULLION" dramatic buildup (Bit Flip climax & Works on my machine fake-out).
@@ -1242,22 +1313,40 @@ export class Scene {
     this.drawManualOverlay(now, reduced);
 
     // 6. Ghosting: two VMs sharing one screen. The echo is of the clean previous frame, so it doesn't feed back
-    // into itself and smear into noise.
+    // into itself and smear into noise. Only allocate & blit `prev` while in ring-1 with ghosting on.
     const ghost = layer.id === 'ring-1' && look('ghosting') === 'on' && !reduced;
     if (ghost) {
-      this.scratchCtx.drawImage(this.prev, 0, 0);
-      this.prevCtx.drawImage(this.canvas, 0, 0);
-      ctx.globalAlpha = 0.28;
-      ctx.drawImage(this.scratch, 3, 1);
-      ctx.globalAlpha = 1;
-    } else this.prevCtx.drawImage(this.canvas, 0, 0);
+      if (this.prev.width !== W || this.prev.height !== H) {
+        this.prev.width = W;
+        this.prev.height = H;
+        this.prevValid = false;
+      }
+      if (this.prevValid) {
+        this.scratchCtx.drawImage(this.prev, 0, 0);
+        this.prevCtx.drawImage(this.canvas, 0, 0);
+        ctx.globalAlpha = 0.28;
+        ctx.drawImage(this.scratch, 3, 1);
+        ctx.globalAlpha = 1;
+      } else {
+        this.prevCtx.drawImage(this.canvas, 0, 0);
+        this.prevValid = true;
+      }
+    } else if (this.prevValid) {
+      this.prevValid = false;
+    }
 
     // 7. Scanlines (softened/skipped in 1-bit Ring −3 so crisp white verticals don't zebra-stripe).
     const sl = look('scanlines');
     const isOneBit = LAYER_ART[layer.id].palette === 'onebit';
     if (sl === 'always' || (sl === 'auto' && layerIdx >= kernelIdx && !isOneBit)) {
-      ctx.fillStyle = isOneBit ? 'rgba(0,0,0,0.08)' : 'rgba(0,0,0,0.3)';
-      for (let y = 1; y < H; y += 2) ctx.fillRect(0, y, W, 1);
+      const pat = this.getScanlinePattern(isOneBit);
+      if (pat) {
+        ctx.fillStyle = pat;
+        ctx.fillRect(0, 0, W, H);
+      } else {
+        ctx.fillStyle = isOneBit ? 'rgba(0,0,0,0.08)' : 'rgba(0,0,0,0.3)';
+        for (let y = 1; y < H; y += 2) ctx.fillRect(0, y, W, 1);
+      }
     }
 
     // 8. Tearing on layer crossings.
@@ -1382,15 +1471,25 @@ export class Scene {
     ctx.globalAlpha = 1;
   }
 
+  private getScanlinePattern(oneBit: boolean): CanvasPattern | null {
+    if (oneBit) {
+      if (!this.scanlineOneBitPat) this.scanlineOneBitPat = makeScanlinePattern(this.ctx, 'rgba(0,0,0,0.08)');
+      return this.scanlineOneBitPat;
+    }
+    if (!this.scanlinePat) this.scanlinePat = makeScanlinePattern(this.ctx, 'rgba(0,0,0,0.3)');
+    return this.scanlinePat;
+  }
+
   /** Redraw the upper band's art over the first SEAM_H rows of the lower band, through a ragged dither fade. */
   private drawSeam(art: Art, upper: Band, y: number) {
     const sc = this.seamCtx;
     const top = Math.max(0, y);
     const h = Math.min(this.H, y + SEAM_H) - top;
     if (h <= 0) return;
-    sc.clearRect(0, top, this.W, h);
+    sc.clearRect(0, 0, this.W, h);
     sc.save();
     resetCtx(sc);
+    sc.translate(0, -top);
     sc.beginPath();
     sc.rect(0, top, this.W, h);
     sc.clip();
@@ -1398,7 +1497,7 @@ export class Scene {
     sc.globalCompositeOperation = 'destination-in';
     sc.drawImage(this.seamMask, 0, y);
     sc.restore();
-    this.ctx.drawImage(this.seam, 0, top, this.W, h, 0, top, this.W, h);
+    this.ctx.drawImage(this.seam, 0, 0, this.W, h, 0, top, this.W, h);
   }
 
   private drawCursor(now: number, layerId: LayerId, reduced: boolean) {
@@ -1819,6 +1918,17 @@ function ditherFadeMask(w: number): HTMLCanvasElement {
     }
   }
   return c;
+}
+
+function makeScanlinePattern(ctx: CanvasRenderingContext2D, color: string): CanvasPattern | null {
+  const tile = document.createElement('canvas');
+  tile.width = 1;
+  tile.height = 2;
+  const tctx = tile.getContext('2d');
+  if (!tctx) return null;
+  tctx.fillStyle = color;
+  tctx.fillRect(0, 1, 1, 1);
+  return ctx.createPattern(tile, 'repeat');
 }
 
 function resetCtx(ctx: CanvasRenderingContext2D) {

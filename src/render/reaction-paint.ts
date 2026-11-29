@@ -44,11 +44,19 @@ export class ReactionPaint {
   /** Leaked prop copies, in batches: one per leak, and more, slowly, while a Memory leak is held by the reveal. */
   private leaks: { start: number; rects: [number, number, number, number][] }[] = [];
   private readonly leakShot = document.createElement('canvas');
+  private leakShotW = 0;
+  private leakShotH = 0;
 
-  /** The scene was resized: the screenshot the leaked copies are cut from follows it. */
+  /** The scene was resized: drop any stale leak buffer; it is sized lazily when a leak actually fires. */
   resize(W: number, H: number) {
-    this.leakShot.width = W;
-    this.leakShot.height = H;
+    if (this.leakShotW === W && this.leakShotH === H) return;
+    this.leakShotW = W;
+    this.leakShotH = H;
+    if (this.leakShot.width > 0 || this.leakShot.height > 0) {
+      this.leakShot.width = 0;
+      this.leakShot.height = 0;
+    }
+    this.leaks.length = 0;
   }
 
   /** A tier reaction begins. `leakNow: false` defers a leak's screen copies to the landing (mid-dive they'd smear). */
@@ -103,6 +111,10 @@ export class ReactionPaint {
     // Memory leak: a few props are copied and the copies linger, drifting off like the cursor's smear, then fade.
     if (this.leakPending) {
       this.leakPending = false;
+      if (this.leakShot.width !== W || this.leakShot.height !== H) {
+        this.leakShot.width = W;
+        this.leakShot.height = H;
+      }
       get2d(this.leakShot).drawImage(s.canvas, 0, 0);
       this.leaks = [{ start: now, rects: props.reactionTargets(Math.floor(now), 10, W, H) }];
     }

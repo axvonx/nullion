@@ -125,6 +125,8 @@ export class Hud {
   private titleOpen = false;
   private titleTimer = 0;
   private topicKey = '';
+  /** Cached bottom edge of the top HUD bar (CSS px), updated on resize/slot change to avoid 60Hz forced reflow. */
+  private barBottomCss = 52;
   private readonly reveal: Reveal;
   private readonly card: EndCard;
   private readonly tableCheck: TableCheck;
@@ -284,6 +286,16 @@ ${REVEAL_HTML}`;
     // The zoom first: the viewport tracker converts its pixels with it (and its resize listener runs after).
     mountUiScale();
     mountVisualViewport();
+    this.measureBarBottom();
+    if (typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(() => this.measureBarBottom()).observe(this.els.bar!);
+    }
+    window.addEventListener('resize', () => this.measureBarBottom());
+  }
+
+  private measureBarBottom() {
+    const b = Math.ceil(toCss(this.els.bar!.getBoundingClientRect().bottom));
+    if (b > 0) this.barBottomCss = b;
   }
 
   /** The rules, with every number read from the game's own constants. */
@@ -671,6 +683,7 @@ ${REVEAL_HTML}`;
     this.slotsSig = sig;
     const wrap = this.els.slots!;
     wrap.replaceChildren(...g.rounds.map((r, i) => this.roundSlot(r, i, state(i), active)));
+    this.measureBarBottom();
   }
 
   /**
@@ -916,8 +929,7 @@ ${REVEAL_HTML}`;
     this.mirrorReaction(now);
     this.reveal.update(now);
     this.layerStack.setRightReserve(this.scene?.uiReserveRightCss ?? 0);
-    const barBottom = Math.ceil(toCss(this.els.bar!.getBoundingClientRect().bottom));
-    this.layerStack.setTopOffset(barBottom > 0 ? Math.max(50, barBottom + 6) : 52);
+    this.layerStack.setTopOffset(this.barBottomCss > 0 ? Math.max(50, this.barBottomCss + 6) : 52);
     this.layerStack.setVisible(!this.titleOpen && look('layerStack') === 'on');
     // In active play (and the interactive tutorial), hold the RHS stack during dives so newly reached layers appear only when triggered.
     if (!this.tutorial.isActive && (this.scrollMode || this.demo || !this.game || this.game.phase.kind === 'ready')) {

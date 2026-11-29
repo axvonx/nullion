@@ -125,11 +125,30 @@ export function offscreen(key: string, w: number, h: number, draw: (c: CanvasRen
 }
 
 /** Sprite from char rows; each char maps through `pal`, space is transparent. */
+const patternCache = new WeakMap<CanvasRenderingContext2D, WeakMap<HTMLCanvasElement, CanvasPattern>>();
+const tileMatrix = typeof DOMMatrix !== 'undefined' ? new DOMMatrix() : null;
+
 /** Fill a rect with a cached tile, scrolled by (ox, oy) so it moves with its parallax plane. */
 export function tiled(ctx: CanvasRenderingContext2D, img: HTMLCanvasElement, x: number, y: number, w: number, h: number, ox: number, oy: number) {
-  const p = ctx.createPattern(img, 'repeat');
-  enforce(p, 'createPattern failed');
-  p.setTransform(new DOMMatrix([1, 0, 0, 1, R(ox), R(oy)]));
+  let byImg = patternCache.get(ctx);
+  if (!byImg) {
+    byImg = new WeakMap();
+    patternCache.set(ctx, byImg);
+  }
+  let p = byImg.get(img);
+  if (!p) {
+    const created = ctx.createPattern(img, 'repeat');
+    enforce(created, 'createPattern failed');
+    byImg.set(img, created);
+    p = created;
+  }
+  if (tileMatrix) {
+    tileMatrix.e = R(ox);
+    tileMatrix.f = R(oy);
+    p.setTransform(tileMatrix);
+  } else {
+    p.setTransform(new DOMMatrix([1, 0, 0, 1, R(ox), R(oy)]));
+  }
   ctx.fillStyle = p;
   ctx.fillRect(R(x), R(y), R(w), R(h));
 }
