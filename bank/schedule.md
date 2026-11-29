@@ -8,7 +8,7 @@
 | 2 | 2026-11-27 | garbage-collection-algorithm, memory-allocator, python-stdlib-module, filesystem, git-subcommand, 3d-model-file-format, lossless-compression-algorithm |
 | 3 | 2026-11-28 | kubernetes-resource-kind, unix-command, graph-algorithm, software-license, stream-cipher, tcp-congestion-control-algorithm, compiler-optimization |
 | 4 | 2026-11-29 | block-cipher, post-quantum-signature-scheme, map-projection, gradient-based-optimizer, cpu-side-channel-attack, linux-tracing-tool, non-cryptographic-hash-function |
-| 5 | 2026-11-30 | instruction-set-architecture, http-status-code, riscv-extension, clustering-algorithm, cryptographic-hash-function, linux-system-call, programming-language |
+| 5 | 2026-11-30 | it-outage, instruction-set-architecture, http-status-code, clustering-algorithm, cryptographic-hash-function, linux-system-call, programming-language |
 | 6 | 2026-12-01 | operating-system, shading-technique, bug, sorting-algorithm, lock, data-structure, filesystem |
 | 7 | 2026-12-02 | git-subcommand, python-stdlib-module, lossless-compression-algorithm, garbage-collection-algorithm, 3d-model-file-format, memory-allocator, kubernetes-resource-kind |
 | 8 | 2026-12-03 | software-license, tcp-congestion-control-algorithm, stream-cipher, unix-command, graph-algorithm, compiler-optimization, cpu-side-channel-attack |

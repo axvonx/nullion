@@ -1,0 +1,264 @@
+{
+ "it-outage": [
+  {
+   "name": "Facebook outage",
+   "aliases": [
+    "2021 Facebook outage"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CrowdStrike outage",
+   "aliases": [
+    "2024 CrowdStrike-related IT outages"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "2017 AWS S3 outage",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cloudflare outage (2019)",
+   "aliases": [
+    "2019 Cloudflare regex outage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fastly outage",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Healthcare.gov launch",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PlayStation Network outage",
+   "aliases": [
+    "2011 PlayStation Network outage"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Optus outage",
+   "aliases": [
+    "2023 Optus outage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GitLab database deletion",
+   "aliases": [
+    "2017 GitLab database deletion"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "2021 AWS us-east-1 outage",
+   "aliases": [
+    "AWS us-east-1 outage"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AWS DynamoDB DNS outage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Kinesis outage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Elastic Load Balancer outage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "2012 Azure leap day outage",
+   "aliases": [
+    "Azure leap day outage",
+    "Azure (2012)"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Cloudflare outage (2020)",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cloudflare outage (2022)",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dyn DDoS",
+   "aliases": [
+    "2016 Dyn DDoS",
+    "DDoS attacks on Dyn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Cloud Service Control outage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "2014 Google outage",
+   "aliases": [
+    "Google outage (2014)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "2021 Slack outage",
+   "aliases": [
+    "Slack outage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "2021 Roblox outage",
+   "aliases": [
+    "Roblox outage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2022 Rogers outage",
+   "aliases": [
+    "Rogers outage",
+    "2022 Rogers Communications outage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "2015 Stripe outage",
+   "aliases": [
+    "Stripe outage (2015)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "2014 Joyent outage",
+   "aliases": [
+    "Joyent outage (2014)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Etsy multicast outage (2012)",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atlassian outage (2022)",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GitHub outage (2018)",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "2016 Stack Exchange outage",
+   "aliases": [
+    "Stack Exchange outage (2016)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "2013 Twilio outage",
+   "aliases": [
+    "Twilio outage (2013)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Basecamp outage (2018)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Strava upload outage (2014)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Salesforce outage (2016)",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Heroku outage (2023)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "2012 RBS Group outage",
+   "aliases": [
+    "RBS outage (2012)",
+    "2012 RBS Group computer system problems"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sentry outage (2015)",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1990 AT&T long-distance crash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "2018 Allegro outage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2009 Google blacklist outage",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "ARPANET routing collapse",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "2019 Mozilla add-on outage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Steam outage",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "it-outage": [
+   "outage",
+   "down",
+   "crash",
+   "failure"
+  ]
+ }
+}

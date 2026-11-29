@@ -1,0 +1,25 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py it-outage /Users/axvon/nullion/scripts/bank/mined/it-outage/final.json /Users/axvon/nullion/scripts/bank/mined/it-outage/agreed /Users/axvon/nullion/scripts/bank/mined/it-outage/resolved  [0s, exit 0]
+it-outage: 41 new candidates -> /Users/axvon/nullion/scripts/bank/mined/it-outage/final.json; 0 aliases added to bank/everyday-computing/it-outage.md
+
+--- haiku call, 6s, exit 0, prompt 6363 chars, stdout 79 chars
+{"bitflip": "ARPANET routing collapse", "womm": ["2012 Azure leap day outage"]}
+stderr: usage: 3832 in, 984 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/it-outage/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+it-outage: filled 41 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  12:27:07
+   Duration  185ms (transform 53%, tests 28%, import 18%, worker 1%)
+
+

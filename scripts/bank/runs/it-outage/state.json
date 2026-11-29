@@ -1,0 +1,155 @@
+{
+ "id": "it-outage",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T18:25:16+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T18:25:16+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T18:25:16+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T18:25:16+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T18:25:16+00:00",
+   "seconds": 64,
+   "finished": "2026-11-29T18:26:20+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T18:26:20+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T18:26:20+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T18:26:20+00:00",
+   "seconds": 41,
+   "finished": "2026-11-29T18:27:01+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-29T18:27:01+00:00",
+   "seconds": 7,
+   "finished": "2026-11-29T18:27:08+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-29T18:27:08+00:00",
+   "seconds": 10,
+   "finished": "2026-11-29T18:27:18+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-29T18:31:27+00:00",
+   "seconds": 7,
+   "finished": "2026-11-29T18:31:34+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-29T18:31:34+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T18:31:34+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-29T18:31:34+00:00",
+   "seconds": 13,
+   "finished": "2026-11-29T18:31:47+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-29T18:31:47+00:00",
+   "seconds": 37,
+   "finished": "2026-11-29T18:32:25+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-29T18:32:25+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T18:32:25+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 35, pass B kept 26 of 485 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "12/12 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "56/60 real probe answers playable (93%); 0 Inbox-only, 4 added to the Inbox; misses: AWS us-east-1 outage 2021, Allegro outage 2018, AWS ELB outage 2012, Azure Leap Day outage 2012 (design/recall/it-outage-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "9/77 answers have a verified link (12%); prompt link no"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "19/20 sampled answers are members (95%), 10/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (ARPANET routing collapse; 2012 Azure leap day outage): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/it-outage.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "existing",
+ "harvest": {
+  "batches": 1,
+  "lines": 485,
+  "summary": "it-outage: 480 mined lines from 5 sources -> 1 batches in scripts/bank/mined/it-outage"
+ },
+ "filter": [
+  "batch-00.a: 35 kept",
+  "batch-00.b: 26 kept"
+ ],
+ "compare": "it-outage: 9 agreed, 43 disputed (83%) across 1 batches",
+ "escalate": "43 disputes -> 32 kept (5 low-confidence -> Inbox), 11 dropped",
+ "pins": {
+  "bitflip": "ARPANET routing collapse",
+  "womm": [
+   "2012 Azure leap day outage"
+  ]
+ },
+ "merge": "36 tiered answers, 5 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "it-outage: 20 aliases, 5 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 56,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 4,
+  "not_members": 0,
+  "report": "design/recall/it-outage-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "9/77 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 2}",
+  "0 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/it-outage.md"
+}

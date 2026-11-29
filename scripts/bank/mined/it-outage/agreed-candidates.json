@@ -1,0 +1,61 @@
+{
+ "it-outage": [
+  {
+   "name": "Facebook outage",
+   "aliases": [
+    "2021 Facebook outage"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CrowdStrike outage",
+   "aliases": [
+    "2024 CrowdStrike-related IT outages"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "2017 AWS S3 outage",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cloudflare outage (2019)",
+   "aliases": [
+    "2019 Cloudflare regex outage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fastly outage",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Healthcare.gov launch",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PlayStation Network outage",
+   "aliases": [
+    "2011 PlayStation Network outage"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Optus outage",
+   "aliases": [
+    "2023 Optus outage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GitLab database deletion",
+   "aliases": [
+    "2017 GitLab database deletion"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

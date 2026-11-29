@@ -1,0 +1,102 @@
+{
+ "AWS EBS outage 2011": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real April 2011 EBS outage, known from memory with no source line. It is a cloud-provider outage named by who went down and year. The tier is too shallow: it was a race in the EBS control plane, so race or leak fits better than npe."
+ },
+ "British Airways outage 2017": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real 2017 BA data-centre outage. Its scope listing is under airlines and critical systems, alongside Delta 2016, which is race. Specialist knowledge fits race better than npe."
+ },
+ "Cloudflare outage (2020)": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Evidence line quotes Cloudflare (2020) backbone-maintenance typo. It is distinct from the 2019 answer by year. The incident is known mainly to systems and network people, so leak fits better than npe."
+ },
+ "Pokémon Go launch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named launch overload listed in scope. Wikipedia article 'Pokémon Go' is cited. The aliases are case and spelling variants of this answer, not separate entries. Scope's example tier is npe."
+ },
+ "OVHcloud fire 2021": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real March 2021 Strasbourg datacenter fire that took OVHcloud services down, from memory. It is a hosting-provider outage. Its knowledge is concentrated among systems and hosting people, so leak fits better than npe."
+ },
+ "2019 Mozilla add-on outage": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Evidence line quotes Mozilla (2019) add-ons failing after certificate expiry. This is a real service outage. The cause is a simple expired certificate, not deep internals, so heisenbug is too deep. Leak fits better."
+ },
+ "Leap second outage 2012": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Named by its cause (the leap second), not by who went down, so it reads as a generic description rather than a named incident under the spec. Real incident from memory, but the name fails the spec. Tier would also be race or heisenbug, not npe."
+ },
+ "Cloudflare outage 2025": {
+  "member": true,
+  "tier_ok": true,
+  "why": "From memory, Cloudflare had a major outage in November 2025 caused by an oversized bot-management config file. It is distinct from the 2019 and 2020 answers by year. Panic-style failure with broad public coverage fits npe."
+ },
+ "2022 Rogers outage": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Evidence: Wikipedia category line and article '2022 Rogers Communications outage'. Telecom outage named by company and year. The scope lists Rogers outage as a leak example, not npe."
+ },
+ "Akamai outage 2021": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real June 2021 Akamai DNS/CDN outage that took down many major sites, from memory. It is a CDN outage in scope. Its profile matches the Fastly 2021 npe example."
+ },
+ "BlackBerry outage 2011": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 2011 BlackBerry network outage, from memory. It is a platform outage in scope. Widely reported, so npe fits."
+ },
+ "Steam outage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Evidence: postmortems registry line on Valve's BGP config severing connectivity, naming Steam's outage. Named by who went down; no year is given, but the bare name is accepted. Many gamers know Steam outages, so npe fits."
+ },
+ "2018 Allegro outage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Evidence: filter quote Allegro (2018) traffic spike and cluster config error. Scope lists it as a heisenbug example."
+ },
+ "TSB outage 2018": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real April 2018 TSB banking migration failure, from memory. It is a critical-system outage in scope. Widely known in the UK, so npe fits."
+ },
+ "AWS Kinesis outage": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Evidence: filter quote on the cache-fleet thread limit causing the Kinesis outage. Real 2020 AWS outage named by service and company. The scenario is operational, not deep internals, so race or leak fits better than heisenbug."
+ },
+ "Facebook outage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Evidence: Wikipedia '2021 Facebook outage', a postmortem registry line on backbone router config, and the scope's off-by-one example. The aliases are variants of this answer. Off-by-one is correct."
+ },
+ "AWS Elastic Load Balancer outage": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Evidence: filter quote on a maintenance process run against production ELB state data. This is a real AWS service outage. The cause is an operator mistake, which is leak-level knowledge, not heisenbug."
+ },
+ "McAfee update outage 2010": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real April 2010 McAfee update false positive that crashed Windows machines, from memory. It fits the scope's bad-update sub-kind (antivirus updates that bricked machines). npe fits."
+ },
+ "Atlassian outage (2022)": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Evidence: filter quote Atlassian (2022), 775 customers lost access in April 2022. Real outage. The cause was an operator script error, which is leak-level knowledge, not heisenbug."
+ },
+ "Lizard Squad Christmas DDoS (2014)": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The scope names 'the 2014 Xbox Live and PSN Christmas DDoS' as an in-scope attack outage. The listed aliases are variants of the same incident. Widely covered and known to gamers, so npe fits."
+ }
+}

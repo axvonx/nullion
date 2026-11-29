@@ -2,7 +2,7 @@
 
 <!-- Generated from the category files by `npm run bank:index`; CI fails if it is stale. Edit the category files, not this. -->
 
-194 categories: 147 draft, 45 approved, 2 retired.
+195 categories: 147 draft, 46 approved, 2 retired.
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
@@ -59,6 +59,7 @@
 | texture-compression-format | Name a texture compression format | data-graphics-algorithms | draft | 37 | 36 | 9 |
 | time-series-database | Name a time-series database | data-graphics-algorithms | draft | 58 | 57 | 1 |
 | video-codec | Name a video codec | data-graphics-algorithms | draft | 110 | 108 | 0 |
+| it-outage | Name a famous IT outage | everyday-computing | approved | 77 | 75 | 0 |
 | acpi-table | Name an ACPI table | hardware-security-history | draft | 61 | 59 | 1 |
 | apple-macintosh-model | Name an Apple Macintosh model | hardware-security-history | draft | 66 | 64 | 1 |
 | arm-core | Name an ARM core | hardware-security-history | draft | 87 | 85 | 7 |

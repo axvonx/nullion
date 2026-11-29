@@ -1,0 +1,223 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: outage, down, crash, failure.
+
+## it-outage
+
+41 candidates; 36 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Facebook outage | 0 | 0 | 1 | 0.40 | off-by-one | judge | off-by-one | — |
+| CrowdStrike outage | 0 | 1 | 1 | 0.40 | off-by-one | judge | off-by-one | — |
+| Dyn DDoS | 0 | 0 | 1 | 0.40 | leak | judge | leak | — |
+| 2017 AWS S3 outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Cloudflare outage (2019) ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Fastly outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Healthcare.gov launch ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| PlayStation Network outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Optus outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| GitLab database deletion ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| 2021 AWS us-east-1 outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| AWS DynamoDB DNS outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| AWS Kinesis outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| AWS Elastic Load Balancer outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| 2012 Azure leap day outage | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
+| Cloudflare outage (2020) ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cloudflare outage (2022) ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Google Cloud Service Control outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| 2014 Google outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| 2021 Slack outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| 2021 Roblox outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| 2022 Rogers outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| 2015 Stripe outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| 2014 Joyent outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Etsy multicast outage (2012) ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Atlassian outage (2022) ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| GitHub outage (2018) ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| 2016 Stack Exchange outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| 2013 Twilio outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Basecamp outage (2018) ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Strava upload outage (2014) ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Salesforce outage (2016) ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Heroku outage (2023) ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| 2012 RBS Group outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Sentry outage (2015) ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| 1990 AT&T long-distance crash ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| 2018 Allegro outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| 2009 Google blacklist outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ARPANET routing collapse | 0 | 0 | 0 | 0.00 | bitflip | pin | race | — |
+| 2019 Mozilla add-on outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Steam outage ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## it-outage
+_Name a famous IT outage_
+
+Works on my machine:
+- [ ] Joyent outage (2014)
+- [ ] Twilio outage (2013)
+- [ ] Strava upload outage (2014)
+- [ ] 2017 GitLab database deletion
+- [ ] 2016 Dyn DDoS
+- [ ] 2012 Azure leap day outage
+- [ ] other: 
+
+Bit Flip:
+- [ ] Sentry outage (2015)
+- [ ] Basecamp outage (2018)
+- [ ] AWS Kinesis outage
+- [ ] 2014 Joyent outage
+- [ ] 2009 Google blacklist outage
+- [ ] ARPANET routing collapse
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 0 |
+| harvest | done | 0 |
+| filter | done | 64 |
+| compare | done | 0 |
+| escalate | done | 41 |
+| merge | done | 7 |
+| obvious | done | 10 |
+| recall | failed | 157 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## it-outage
+_Name a famous IT outage_
+
+Works on my machine:
+- [ ] Joyent outage (2014)
+- [ ] Twilio outage (2013)
+- [ ] Strava upload outage (2014)
+- [ ] 2017 GitLab database deletion
+- [ ] 2016 Dyn DDoS
+- [ ] 2012 Azure leap day outage
+- [ ] other: 
+
+Bit Flip:
+- [ ] Sentry outage (2015)
+- [ ] Basecamp outage (2018)
+- [ ] AWS Kinesis outage
+- [ ] 2014 Joyent outage
+- [ ] 2009 Google blacklist outage
+- [ ] ARPANET routing collapse
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 0 |
+| harvest | done | 0 |
+| filter | done | 64 |
+| compare | done | 0 |
+| escalate | done | 41 |
+| merge | done | 7 |
+| obvious | done | 10 |
+| recall | failed | 0 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 10/20 also have an acceptable tier. Not members: Leap second outage 2012 (Named by its cause (the leap second), not by who went down, so it reads as a generic description rather than a named incident under the spec. Real incident from memory, but the name fails the spec. Tier would also be race or heisenbug, not npe.).
+
+## Pipeline report
+
+Generated 2026-11-29 18:32 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- Bit Flip / Works on my machine PINNED BY AN LLM (ARPANET routing collapse; 2012 Azure leap day outage): the owner vets them
+- scripts/bank/obvious-draft/it-outage.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 35, pass B kept 26 of 485 harvested lines |
+| obvious coverage | PASS | 12/12 obvious answers accepted |
+| head recall | PASS | 56/60 real probe answers playable (93%); 0 Inbox-only, 4 added to the Inbox; misses: AWS us-east-1 outage 2021, Allegro outage 2018, AWS ELB outage 2012, Azure Leap Day outage 2012 (design/recall/it-outage-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 9/77 answers have a verified link (12%); prompt link no |
+| precision | PASS | 19/20 sampled answers are members (95%), 10/20 with acceptable tier |
+| answer count | PASS | 77 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 4 | 4 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 42 | 42 |
+| Memory leak | 0 | 0 |
+| Race condition | 0 | 0 |
+| Heisenbug | 29 | 29 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 4.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## it-outage
+_Name a famous IT outage_
+
+Works on my machine:
+- [ ] Joyent outage (2014)
+- [ ] Twilio outage (2013)
+- [ ] Strava upload outage (2014)
+- [ ] 2017 GitLab database deletion
+- [ ] 2016 Dyn DDoS
+- [ ] 2012 Azure leap day outage
+- [ ] other: 
+
+Bit Flip:
+- [ ] Sentry outage (2015)
+- [ ] Basecamp outage (2018)
+- [ ] AWS Kinesis outage
+- [ ] 2014 Joyent outage
+- [ ] 2009 Google blacklist outage
+- [ ] ARPANET routing collapse
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 0 |
+| harvest | done | 0 |
+| filter | done | 64 |
+| compare | done | 0 |
+| escalate | done | 41 |
+| merge | done | 7 |
+| obvious | done | 10 |
+| recall | done | 7 |
+| dupes | done | 0 |
+| links | done | 13 |
+| precision | done | 37 |
+| report | running |  |

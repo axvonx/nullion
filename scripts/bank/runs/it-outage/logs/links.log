@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 13s, exit 0, prompt 1890 chars, stdout 3071 chars
+ull, "1990 AT&T long-distance crash": null, "Steam outage": null, "Southwest meltdown 2022": null, "Amazon Prime Day outage 2018": null, "TSB outage 2018": null, "Akamai outage 2021": null, "Amazon S3 outage 2008": null, "McAfee update outage 2010": null, "AWS DynamoDB outage 2015": null, "Google outage 2013": null, "Nasdaq halt 2013": null, "Leap second outage 2012": "https://en.wikipedia.org/wiki/Leap_second", "Cloudflare outage 2025": null, "Google Cloud outage 2025": null, "2021 Roblox outage": null, "Sentry outage (2015)": null, "2018 Allegro outage": null, "Basecamp outage (2018)": null, "Strava upload outage (2014)": null, "Heroku outage (2023)": null, "UniSuper Google Cloud outage 2024": null, "NYSE halt 2015": null, "Tokyo Stock Exchange outage 2020": null, "Optus outage": null, "2019 Mozilla add-on outage": null, "AT&T outage 2024": null, "AWS Kinesis outage": null, "AWS Elastic Load Balancer outage": null, "Google Cloud Service Control outage": null, "2015 Stripe outage": null, "2014 Joyent outage": null, "Etsy multicast outage (2012)": null, "Atlassian outage (2022)": null, "2016 Stack Exchange outage": null, "2013 Twilio outage": null, "2012 RBS Group outage": null, "2009 Google blacklist outage": null, "Delta outage 2016": null, "Diablo III Error 37": null, "Netflix outage 2008": null, "CenturyLink outage 2018": null, "United Airlines outage 2015": null, "Azure Front Door outage 2025": null, "ARPANET routing collapse": "https://en.wikipedia.org/wiki/ARPANET"}}}}
+stderr: usage: 6706 in, 3613 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py it-outage  [0s, exit 0]
+wikipedia 11/11
+9/77 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 2}
+0 links on other hosts left out → design/links/review.txt
+

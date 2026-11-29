@@ -1,0 +1,490 @@
+{
+ "id": "it-outage",
+ "prompt": "Name a famous IT outage",
+ "accepts": "A specific outage, crash or overload of a computer system or online service, named by who went down (and the year when they had several): CrowdStrike, Facebook 2021, the Healthcare.gov launch.",
+ "answers": [
+  {
+   "name": "Facebook outage",
+   "aliases": [
+    "2021 Facebook outage",
+    "Facebook",
+    "Meta outage",
+    "Facebook 2021",
+    "WhatsApp outage 2021",
+    "WhatsApp outage"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "CrowdStrike outage",
+   "aliases": [
+    "2024 CrowdStrike-related IT outages",
+    "CrowdStrike",
+    "CrowdStrike 2024",
+    "2024 CrowdStrike outage"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "2021 AWS us-east-1 outage",
+   "aliases": [
+    "AWS us-east-1 outage"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Dyn DDoS",
+   "aliases": [
+    "2016 Dyn DDoS",
+    "DDoS attacks on Dyn",
+    "Dyn",
+    "Dyn outage"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Fail Whale",
+   "aliases": [
+    "Twitter Fail Whale",
+    "Twitter outage",
+    "Twitter over capacity"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "2017 AWS S3 outage",
+   "aliases": [
+    "AWS S3 outage",
+    "S3 outage",
+    "AWS outage",
+    "Amazon S3 outage"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Fastly outage",
+   "aliases": [
+    "Fastly",
+    "Fastly 2021",
+    "2021 Fastly outage"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Healthcare.gov launch",
+   "aliases": [
+    "Healthcare.gov",
+    "healthcare.gov outage",
+    "Obamacare website launch"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "PlayStation Network outage",
+   "aliases": [
+    "2011 PlayStation Network outage",
+    "PSN outage",
+    "PSN"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cloudflare outage (2019)",
+   "aliases": [
+    "Cloudflare",
+    "Cloudflare outage",
+    "2019 Cloudflare outage",
+    "Cloudflare regex outage",
+    "2019 Cloudflare regex outage"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Pokémon Go launch",
+   "aliases": [
+    "Pokemon Go",
+    "Pokemon Go outage",
+    "Pokemon Go 2016"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "AT&T long-distance crash",
+   "aliases": [
+    "AT&T crash",
+    "1990 AT&T crash",
+    "AT&T 1990 outage"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Google Cloud outage (2019)",
+   "aliases": [
+    "Google Cloud outage",
+    "GCP outage",
+    "Google Cloud",
+    "GCP",
+    "Google Cloud outage 2019"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "2012 Azure leap day outage",
+   "aliases": [
+    "Azure leap day outage",
+    "Azure (2012)"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "GitLab database deletion",
+   "aliases": [
+    "2017 GitLab database deletion"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "2021 Slack outage",
+   "aliases": [
+    "Slack outage"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "2022 Rogers outage",
+   "aliases": [
+    "Rogers outage",
+    "2022 Rogers Communications outage"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Gmail outage 2020",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Target Cyber Monday outage 2015",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SimCity launch 2013",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Lizard Squad Christmas DDoS (2014)",
+   "aliases": [
+    "Xbox Live Christmas DDoS 2014",
+    "PlayStation Network Christmas DDoS 2014",
+    "Lizard Squad DDoS"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "British Airways outage 2017",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "BlackBerry outage 2011",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "AWS EBS outage 2011",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Ticketmaster presale crash 2022",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "MobileMe launch 2008",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "OVHcloud fire 2021",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "AWS DynamoDB DNS outage",
+   "aliases": [
+    "AWS us-east-1 outage 2025",
+    "2025 AWS outage"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cloudflare outage (2020)",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cloudflare outage (2022)",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "2014 Google outage",
+   "aliases": [
+    "Google outage (2014)"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "GitHub outage (2018)",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Salesforce outage (2016)",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "1990 AT&T long-distance crash",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Steam outage",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Southwest meltdown 2022",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Amazon Prime Day outage 2018",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "TSB outage 2018",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Akamai outage 2021",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Amazon S3 outage 2008",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "McAfee update outage 2010",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "AWS DynamoDB outage 2015",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Google outage 2013",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Nasdaq halt 2013",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Leap second outage 2012",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cloudflare outage 2025",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Google Cloud outage 2025",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "2021 Roblox outage",
+   "aliases": [
+    "Roblox outage"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sentry outage (2015)",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "2018 Allegro outage",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Basecamp outage (2018)",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Strava upload outage (2014)",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Heroku outage (2023)",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "UniSuper Google Cloud outage 2024",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "NYSE halt 2015",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Tokyo Stock Exchange outage 2020",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Optus outage",
+   "aliases": [
+    "2023 Optus outage"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "2019 Mozilla add-on outage",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AT&T outage 2024",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AWS Kinesis outage",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AWS Elastic Load Balancer outage",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Google Cloud Service Control outage",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "2015 Stripe outage",
+   "aliases": [
+    "Stripe outage (2015)"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "2014 Joyent outage",
+   "aliases": [
+    "Joyent outage (2014)"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Etsy multicast outage (2012)",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Atlassian outage (2022)",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "2016 Stack Exchange outage",
+   "aliases": [
+    "Stack Exchange outage (2016)"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "2013 Twilio outage",
+   "aliases": [
+    "Twilio outage (2013)"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "2012 RBS Group outage",
+   "aliases": [
+    "RBS outage (2012)",
+    "2012 RBS Group computer system problems"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "2009 Google blacklist outage",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Delta outage 2016",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Diablo III Error 37",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Netflix outage 2008",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CenturyLink outage 2018",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "United Airlines outage 2015",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Azure Front Door outage 2025",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARPANET routing collapse",
+   "aliases": [
+    "ARPANET collapse",
+    "ARPANET collapse 1980",
+    "1980 ARPANET collapse"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}
