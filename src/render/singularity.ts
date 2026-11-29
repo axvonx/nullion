@@ -292,56 +292,61 @@ uniform float u_stackFrac;
 
 void main() {
   float p = clamp(u_p, 0.0, 1.0);
-  // Keep the screen richly filled with vertically stretching visuals through ~72% of Act 1,
-  // then rapidly suck everything straight into the single POINT u_origin (never a shrinking circle!).
-  float tailP = smoothstep(0.72, 0.99, p);
 
-  // Vector from the exact Landauer setpiece convergence POINT
+  // Stage A (0.00 -> 0.62): Pure Cartesian pull of the WHOLE stack into view while widening horizontally
+  // so the edges stay 100% filled (no circular distortion, no middle bulge, no seam line).
+  float stageA = smoothstep(0.0, 0.62, p);
+
+  // Stage B (0.62 -> 1.00): Anchored-edge spaghettification pulling inward from ALL directions into u_origin,
+  // followed by a rapid fraction-of-a-second snap of the edges into that single point before blackout.
+  float b = clamp((p - 0.62) / 0.38, 0.0, 1.0);
+  float spag = smoothstep(0.0, 0.68, b) * 3.4;
+  float snap = smoothstep(0.58, 0.99, b);
+  float collapse = max(0.001, 1.0 - pow(snap, 1.4));
+
+  // Apply Stage B radial point-suction ONLY after Stage A has brought the whole stack into view.
+  // Using 1.0 - pow(1.0 - t, 1.0 + spag) keeps outer edges anchored while ripping the interior straight into u_origin!
   vec2 d = v_uv - u_origin;
   vec2 da = vec2(d.x * u_aspect, d.y);
   float r = length(da);
+  float maxDx = max(u_origin.x, 1.0 - u_origin.x) * u_aspect;
+  float maxDy = max(u_origin.y, 1.0 - u_origin.y);
+  float rMax = max(0.001, length(vec2(maxDx, maxDy)));
   vec2 dir = r > 1e-5 ? da / r : vec2(0.0, -1.0);
 
-  // Hold scale full during the main spaghettification rush, then rapidly collapse directly into the point u_origin
-  float collapse = max(0.001, 1.0 - pow(tailP, 1.45));
-  // Pure point-convergence spaghettification: stretchExp > 1 stretches pixels long & thin directly into r = 0 (no circular hole!)
-  float stretchExp = 1.0 + smoothstep(0.0, 0.78, p) * 1.65 + pow(tailP, 1.2) * 1.0;
-  float rNorm = r / collapse;
-  float rSrc = pow(rNorm, stretchExp);
+  float rNorm = r / (rMax * collapse);
+  float rClamped = clamp(rNorm, 0.0, 1.0);
+  float rAnchored = 1.0 - pow(1.0 - rClamped, 1.0 + spag);
+  // Preserve smooth growth past 1.0 once snap releases the anchored edges so everything vanishes into the single point
+  float rMapped = rNorm <= 1.0 ? rAnchored * rMax : (1.0 + (rNorm - 1.0) * (1.0 + spag)) * rMax;
+  vec2 daPull = mix(da, dir * rMapped, step(0.0001, b));
+  vec2 screenUV = u_origin + vec2(daPull.x / u_aspect, daPull.y);
 
-  // Asymmetric vertical pull: top of the stack pulls & stretches FAR faster into view than the sides/bottom
-  float topMask = smoothstep(0.10, -0.22, d.y);
-  float sideSlow = mix(0.76, 1.0, topMask);
-  float rWarped = mix(r, rSrc, clamp(p * 1.12 * sideSlow + pow(tailP, 1.05), 0.0, 1.0));
-  vec2 daSrc = dir * rWarped;
-  vec2 dSrc = vec2(daSrc.x / u_aspect, daSrc.y);
+  // Stage A horizontal widening (dividing by widen > 1 stretches the image wider so edges are ALWAYS 100% filled!)
+  float widen = 1.0 + stageA * 0.42;
+  float srcX = u_origin.x + (screenUV.x - u_origin.x) / widen;
 
-  // Keep screen filled with dramatic vertical streaks, then rapidly pinch "thin thin thin" into x = u_origin.x at the tail
-  float xSqueeze = 1.0 + pow(p, 1.6) * (0.42 + 0.52 * topMask) + pow(tailP, 1.25) * (3.8 + 3.2 * topMask);
-  dSrc.x *= xSqueeze;
+  // Stage A single C-infinity vertical haul: brings the ENTIRE traversed stack [0..u_stackFrac] into the upper screen
+  // while Landauer [u_stackFrac..1] still occupies a solid chunk of the middle/bottom with ZERO seam or bulge.
+  float sy = screenUV.y;
+  float linV = u_stackFrac + sy * (1.0 - u_stackFrac);
+  float clampedY = clamp(sy, 0.0, 1.0);
+  float fullStackV = pow(clampedY, 0.30);
+  float srcV = mix(linV, fullStackV, stageA);
+  // Smoothly extrapolate outside [0, 1] during the final snap so the edges fade cleanly into black
+  if (sy < 0.0) srcV = sy;
+  if (sy > 1.0) srcV = 1.0 + (sy - 1.0);
 
-  // Haul the entire traversed stack above the screen rapidly downward into the vertical spaghettified funnel
-  float stackScreens = u_stackFrac / max(0.001, 1.0 - u_stackFrac);
-  float topHaul = pow(p, 1.22) * stackScreens * 0.90 * topMask;
-  dSrc.y -= topHaul * (0.18 + 0.82 * smoothstep(0.0, 0.55, r));
+  // Fade out strictly when warped coordinates leave the texture bounds during Stage B snap (zero black edges in Stage A!)
+  float feather = 0.06 * smoothstep(0.45, 0.85, b);
+  float ex = smoothstep(0.0, feather + 0.001, srcX) * smoothstep(1.0, 1.0 - feather - 0.001, srcX);
+  float ey = smoothstep(0.0, feather + 0.001, srcV) * smoothstep(1.0, 1.0 - feather - 0.001, srcV);
+  float inBounds = step(0.0, srcX) * step(srcX, 1.0) * step(0.0, srcV) * step(srcV, 1.0);
+  float edgeFade = mix(1.0, ex * ey * inBounds, smoothstep(0.42, 0.72, b));
+  float tail = 1.0 - smoothstep(0.94, 1.0, p);
 
-  vec2 srcScreen = u_origin + dSrc;
-  vec2 texUV = vec2(srcScreen.x, u_stackFrac + srcScreen.y * (1.0 - u_stackFrac));
-
-  // Smooth edge-to-black feathering strictly on the warped image edges (NO circular mask!)
-  float ex = smoothstep(0.0, 0.08, texUV.x) * smoothstep(1.0, 0.92, texUV.x);
-  float ey = smoothstep(0.0, 0.03, texUV.y) * smoothstep(1.0, 0.95, texUV.y);
-  float edgeFade = ex * ey;
-
-  // Soft feather on the absolute outer edges of the viewport so edges never look hard-clipped
-  float borderAmt = clamp(p * 0.85, 0.0, 0.85);
-  float vx = smoothstep(0.0, 0.08 * borderAmt + 0.001, v_uv.x) * smoothstep(1.0, 1.0 - 0.08 * borderAmt - 0.001, v_uv.x);
-  float vy = smoothstep(0.0, 0.08 * borderAmt + 0.001, v_uv.y) * smoothstep(1.0, 1.0 - 0.08 * borderAmt - 0.001, v_uv.y);
-  float tail = 1.0 - smoothstep(0.93, 1.0, p);
-
-  vec4 col = texture2D(u_tex, clamp(texUV, 0.0, 1.0));
-  float vis = edgeFade * vx * vy * tail;
-  gl_FragColor = vec4(col.rgb * vis, 1.0);
+  vec4 col = texture2D(u_tex, clamp(vec2(srcX, srcV), 0.0, 1.0));
+  gl_FragColor = vec4(col.rgb * edgeFade * tail, 1.0);
 }
 `;
 
@@ -839,19 +844,18 @@ export class SingularityFinale {
    */
   private renderPull(ctx: CanvasRenderingContext2D, p: number) {
     const { x: cx, y: cy } = this.originPoint();
-    // Keep the screen richly filled with visuals through ~72% of Act 1, then rapidly collapse straight into the point (cx, cy).
-    const smoothP = p * p * (3 - 2 * p);
-    const topPull = Math.pow(p, 1.35);
-    const tailRaw = clamp((p - 0.72) / 0.27, 0, 1);
-    const tailP = tailRaw * tailRaw * (3 - 2 * tailRaw);
-    const sidePull = Math.pow(p, 2.35) * 0.42 + Math.pow(tailP, 1.2) * 0.58;
-    const pointCollapse = Math.max(0, 1 - Math.pow(tailP, 1.45));
+    // Stage A (0..0.62): widen & pull the entire stack into view. Stage B (0.62..1): rapid anchored-edge spaghettification into (cx, cy).
+    const stageB = clamp((p - 0.62) / 0.38, 0, 1);
+    const spagB = stageB * stageB * (3 - 2 * stageB);
+    const snapRaw = clamp((stageB - 0.56) / 0.43, 0, 1);
+    const snap = snapRaw * snapRaw * (3 - 2 * snapRaw);
+    const pointCollapse = Math.max(0, 1 - Math.pow(snap, 1.35));
 
     // Pure black backdrop behind the collapsing stack & UI
     ctx.fillStyle = '#000000';
     ctx.fillRect(0, 0, this.vw, this.vh);
 
-    // 1. True 2D GPU WebGL radial + vertical spaghettification of the long stack render into the Landauer setpiece center (cx, cy)
+    // 1. Two-stage GPU WebGL warp: Stage A widens & hauls the full stack into view; Stage B spaghettifies & snaps into (cx, cy)
     if (!this.reduced && this.warpGL) {
       const ox = clamp(cx / Math.max(1, this.vw), 0.1, 0.9);
       const oy = clamp(cy / Math.max(1, this.vh), 0.1, 0.9);
@@ -866,25 +870,18 @@ export class SingularityFinale {
       const strip = this.stackStrip;
       const stripW = strip.width;
       const stripH = strip.height;
-      const aspect = Math.max(0.45, Math.min(2.2, this.vh / Math.max(1, this.vw)));
-      const screenSrcH = Math.max(96, Math.round(stripW * aspect));
-      const stackSrcH = Math.max(1, stripH - screenSrcH);
-      const scaleToScreen = this.vh / screenSrcH;
-      const stackWorldH = stackSrcH * scaleToScreen;
-      const topHaul = Math.pow(topPull, 1.05) * stackWorldH * 0.9;
-      const drawW = this.vw * Math.max(0, 1 - Math.pow(p, 1.6)) * pointCollapse;
-      const drawH = this.vh * (1 + Math.sin(smoothP * Math.PI) * 1.2) * pointCollapse;
+      const drawW = this.vw * pointCollapse;
+      const drawH = this.vh * pointCollapse;
       if (drawW > 1 && drawH > 1) {
         ctx.save();
         ctx.imageSmoothingEnabled = true;
         ctx.globalAlpha = clamp(pointCollapse, 0, 1);
-        const sy = Math.max(0, stackSrcH - topHaul / scaleToScreen);
-        ctx.drawImage(strip, 0, sy, stripW, Math.min(stripH - sy, screenSrcH), cx - drawW * 0.5, cy - drawH * 0.5, drawW, drawH);
+        ctx.drawImage(strip, 0, 0, stripW, stripH, cx - drawW * 0.5, cy - drawH * 0.5, drawW, drawH);
         ctx.restore();
       }
     }
 
-    // 2. Spaghettify & pull every UI panel inward from the sides into (cx, cy) slightly slower than the top stack, thinning to a point
+    // 2. UI panels widen slightly in Stage A, then violently spaghettify & snap into (cx, cy) in Stage B
     for (const s of this.savedStyles) {
       if (s.el.tagName === 'CANVAS') continue;
       if (this.reduced) {
@@ -895,19 +892,17 @@ export class SingularityFinale {
       const dy = cy - s.cy;
       const ang = Math.atan2(dy, dx);
       const deg = (ang * 180) / Math.PI;
-      const pull = sidePull;
-      const swell = Math.sin(Math.min(1, smoothP * 1.05) * Math.PI);
-      // Long radial stretch + ultra-thin perpendicular squeeze, vanishing cleanly into (cx, cy)
-      const stretch = 1 + swell * 2.75;
-      const squeeze = Math.max(0.006, (1 - Math.pow(p, 1.8) * 0.96) * (1 - 0.78 * swell));
+      const pull = Math.pow(stageB, 1.75);
+      const swell = Math.sin(spagB * Math.PI);
+      const stretch = 1 + swell * 2.85;
+      const squeeze = Math.max(0.006, (1 - Math.pow(stageB, 1.55) * 0.94) * (1 - 0.72 * swell));
       const finalScale = pointCollapse;
       const tx = dx * pull;
       const ty = dy * pull;
-      const skew = Math.sin(smoothP * Math.PI) * 16;
-      const warp = `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) rotate(${deg.toFixed(1)}deg) skewX(${skew.toFixed(1)}deg) scale(${(stretch * finalScale).toFixed(3)}, ${(squeeze * finalScale).toFixed(3)}) rotate(${(-deg).toFixed(1)}deg)`;
+      const warp = `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) rotate(${deg.toFixed(1)}deg) scale(${(stretch * finalScale).toFixed(3)}, ${(squeeze * finalScale).toFixed(3)}) rotate(${(-deg).toFixed(1)}deg)`;
       s.el.style.transform = s.baseTransform ? `${warp} ${s.baseTransform}` : warp;
-      s.el.style.opacity = String(clamp(1 - Math.pow(p, 4.6), 0, 1));
-      s.el.style.filter = p > 0.35 ? `contrast(${(1 + (p - 0.35) * 1.4).toFixed(2)})` : '';
+      s.el.style.opacity = String(clamp(1 - Math.pow(snap, 2.4), 0, 1));
+      s.el.style.filter = stageB > 0.15 ? `contrast(${(1 + stageB * 1.35).toFixed(2)})` : '';
     }
 
     // 3. Final smooth vanish to 100% pure black right at the tail end (no circular vignette carving a circle!)
