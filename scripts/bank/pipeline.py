@@ -382,6 +382,7 @@ def wiki_suggestions(cid: str, prompt: str) -> str:
             span = words[i:i + len(acro)]
             if "".join(w[0] for w in span).upper() == acro and not any(w.isupper() for w in span):
                 queries.append(subject.replace(acro, " ".join(span)))
+                queries.append(" ".join(span))  # the expansion alone: "Category:Markov chain Monte Carlo"
                 break
     # All-words matches first, also without a generic last word (titles say "Fast Fourier transforms", not
     # "... transform algorithms"); any-word matches only after.
