@@ -712,20 +712,21 @@ describe('end card', () => {
     expect(h.$('.slots .endless-round').textContent).toBe('#21');
   });
 
-  it('shows 3 specular pixel hearts in Endless mode and KERNEL PANIC when the last is lost', () => {
+  it('shows 3 pixel RAM sticks in Endless mode and KERNEL PANIC when the last is lost', () => {
     const h = setup();
     const endless = new Game(SET, 7, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless' });
     h.hud.setGame(endless, '2026-11-26');
     let now = 0;
     endless.start(now);
     h.hud.update(now, 0);
-    const hearts = () => [...h.mount.querySelectorAll<HTMLElement>('.bar-right .hearts .heart')];
-    expect(hearts().map((f) => f.dataset.alive)).toEqual(['true', 'true', 'true']);
-    expect(hearts().every((f) => f.querySelector('svg.heart-svg') !== null)).toBe(true);
-    // Hearts chip sits in the top-right bar immediately to the left of the `?` How-to-play key.
+    const sticks = () => [...h.mount.querySelectorAll<HTMLElement>('.bar-right .hearts .heart')];
+    expect(sticks().map((f) => f.dataset.alive)).toEqual(['true', 'true', 'true']);
+    expect(sticks().every((f) => f.querySelector('svg.ram-svg') !== null)).toBe(true);
+    expect(h.$('[data-el="hearts"]').getAttribute('aria-label')).toBe('3 of 3 RAM sticks');
+    // RAM sticks chip sits in the top-right bar immediately to the left of the `?` How-to-play key.
     expect(h.$('[data-el="hearts"]').nextElementSibling).toBe(h.$('[data-el="helpBtn"]'));
 
-    // The watchdog takes every heart
+    // The watchdog blows every RAM stick
     for (let s = 1; s <= 3; s++) {
       now += READ_MS + 1;
       endless.tick(now);
@@ -733,7 +734,7 @@ describe('end card', () => {
       now += endless.answerMs + 1;
       endless.tick(now);
       h.hud.update(now, endless.depth);
-      expect(hearts().filter((f) => f.dataset.alive === 'false')).toHaveLength(s);
+      expect(sticks().filter((f) => f.dataset.alive === 'false')).toHaveLength(s);
       endless.advance(now);
       h.hud.update(now, endless.depth);
     }

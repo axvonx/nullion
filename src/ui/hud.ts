@@ -61,24 +61,33 @@ const HISTORY_PHONE = 7;
 const TELEPORT_MS = 1800;
 const TELEPORT_STILL_MS = 900;
 
-/** 9×8 Specular Pixel Heart SVG for Endless lives (alive vs empty dark socket; docs/ui-style.md §9.4). */
-export function pixelHeartSvg(alive: boolean): SVGSVGElement {
+/** 12×8 Pixel RAM Stick (DIMM) SVG for Endless lives (seated stick vs empty dark DIMM socket; docs/ui-style.md §9.4). */
+export function pixelRamSvg(alive: boolean): SVGSVGElement {
   const ns = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(ns, 'svg');
-  svg.setAttribute('viewBox', '0 0 9 8');
-  svg.setAttribute('width', '18');
+  svg.setAttribute('viewBox', '0 0 12 8');
+  svg.setAttribute('width', '24');
   svg.setAttribute('height', '16');
   svg.setAttribute('shape-rendering', 'crispEdges');
   svg.setAttribute('aria-hidden', 'true');
-  svg.classList.add('heart-svg');
+  svg.classList.add('ram-svg');
+  // 1px black outline with side DIMM retention notches (x=0,11 y=3), edge-connector seam (y=5), and off-center DDR key notch (x=6 y=6..7).
+  const outline =
+    '<path fill="#000" d="M0 0h12v1H0zM0 1h1v2H0zM1 3h1v1H1zM0 4h1v4H0zM11 1h1v2h-1zM10 3h1v1h-1zM11 4h1v4h-1zM1 5h10v1H1zM6 6h1v1H6zM1 7h5v1H1zM7 7h4v1H7z"/>';
   svg.innerHTML = alive
-    ? '<path fill="#000" d="M1 0h3v1h1V0h3v1h1v3H8v1H7v1H6v1H5v1H4V7H3V6H2V5H1V4H0V1h1z"/>' +
-      '<path fill="#ff4d6d" d="M1 1h3v1h1V1h3v3H7v1H6v1H5v1H4V6H3V5H2V4H1z"/>' +
-      '<path fill="#ffccd5" d="M2 2h1v1H2z"/>' +
-      '<path fill="#c9184a" d="M7 3h1v1H7zM6 4h1v1H6zM5 5h1v1H5z"/>'
-    : '<path fill="#000" d="M1 0h3v1h1V0h3v1h1v3H8v1H7v1H6v1H5v1H4V7H3V6H2V5H1V4H0V1h1z"/>' +
-      '<path fill="#2c2838" d="M1 1h3v1h1V1h3v3H7v1H6v1H5v1H4V6H3V5H2V4H1z"/>' +
-      '<path fill="#544e66" d="M1 1h3v1H2v2H1z"/>';
+    ? outline +
+      '<path fill="#2aa85e" d="M1 1h10v2H1zM2 3h8v1H2zM1 4h10v1H1z"/>' +
+      '<path fill="#6ee89a" d="M1 1h10v1H1z"/>' +
+      '<path fill="#1d7a46" d="M1 4h10v1H1z"/>' +
+      '<path fill="#181622" d="M2 2h2v2H2zM5 2h2v2H5zM8 2h2v2H8z"/>' +
+      '<path fill="#5c6578" d="M2 2h1v1H2zM5 2h1v1H5zM8 2h1v1H8z"/>' +
+      '<path fill="#d98a00" d="M1 6h5v1H1zM7 6h4v1H7z"/>' +
+      '<path fill="#ffd666" d="M1 6h1v1H1zM3 6h1v1H3zM5 6h1v1H5zM7 6h1v1H7zM9 6h1v1H9z"/>'
+    : outline +
+      '<path fill="#2c2838" d="M1 1h10v2H1zM2 3h8v1H2zM1 4h10v1H1z"/>' +
+      '<path fill="#544e66" d="M1 1h10v1H1z"/>' +
+      '<path fill="#1b1824" d="M2 2h2v2H2zM5 2h2v2H5zM8 2h2v2H8z"/>' +
+      '<path fill="#423c54" d="M1 6h5v1H1zM7 6h4v1H7z"/>';
   return svg;
 }
 
@@ -741,17 +750,17 @@ ${REVEAL_HTML}`;
     const wrap = this.els.slots!;
     wrap.replaceChildren();
     wrap.setAttribute('aria-label', `Rounds ${from + 1} to ${to} of ${n}`);
-    // The hearts sit in their own chip under the history (9×8 Specular Pixel Hearts).
+    // The RAM sticks sit in their own chip in the top-right bar (12×8 Pixel DIMMs).
     const heartsEl = this.els.hearts!;
     heartsEl.replaceChildren();
-    heartsEl.setAttribute('aria-label', `${left} of ${hearts.max} hearts`);
+    heartsEl.setAttribute('aria-label', `${left} of ${hearts.max} RAM sticks`);
     for (let i = 0; i < hearts.max; i++) {
       const alive = i < left;
       const f = document.createElement('span');
       f.className = alive ? 'slot heart' : 'slot heart lost';
       f.dataset.alive = String(alive);
-      f.append(pixelHeartSvg(alive));
-      f.title = alive ? 'Heart: a timeout or skip costs one' : 'Heart lost: a Bit Flip or more frames win it back';
+      f.append(pixelRamSvg(alive));
+      f.title = alive ? 'RAM stick: a timeout or skip blows one' : 'Empty DIMM slot: a Bit Flip or more frames reseat it';
       heartsEl.append(f);
     }
     if (n > per) {

@@ -237,8 +237,8 @@ body {
 .slot:hover .slot-x, .slot:focus .slot-x { opacity: 1; transform: translateX(-50%) scaleY(1); }
 .still .slot-x { transition: none; }
 .slot.heart { display: inline-flex; align-items: center; }
-.slot.heart .heart-svg { display: block; image-rendering: pixelated; filter: drop-shadow(0 0 4px rgba(255, 77, 109, 0.42)); }
-.slot.heart.lost .heart-svg { filter: none; opacity: 0.75; }
+.slot.heart .ram-svg { display: block; image-rendering: pixelated; filter: drop-shadow(0 0 4px rgba(78, 224, 138, 0.42)); }
+.slot.heart.lost .ram-svg { filter: none; opacity: 0.72; }
 .slot.endless-round { color: var(--dim); margin-left: 4px; font-size: 16px; }
 .history-pager { display: inline-flex; align-items: center; gap: 4px; margin-right: 4px; pointer-events: auto; }
 .history-pager .history-prev,
@@ -1092,6 +1092,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
   .hud-book-svg { width: 28px; height: 28px; }
   .slots { font-size: 15px; gap: 4px; }
   .slot .tier-icon { width: 16px; height: 12px; }
+  .slot.heart .ram-svg { width: 21px; height: 14px; }
   /* Phones: left book + right depth/?/gear fit cleanly on Row 1; slots sit centered on Row 2. */
   .bar-mid { top: 44px; }
   .console { bottom: calc(max(10px, env(safe-area-inset-bottom, 0px)) + var(--kb, 0px)); width: calc(calc(100vw / var(--ui, 1)) - 20px); padding: 0 10px 8px; }

@@ -413,4 +413,4 @@ when: that round timed out
 max: 12
 status: draft
 
-−1 heart
+−1 RAM

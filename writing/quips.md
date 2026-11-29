@@ -276,21 +276,21 @@ status: draft
 
 ## quips.stakes.brink
 where: the reveal line under the answer in Endless mode
-when: the player drops down to their final heart
+when: the player drops down to their final RAM stick
 max: 60
 status: draft
 
-- One heart left. Still refusing to segfault.
-- Down to the last heart. Watch the clock.
+- One RAM stick left. Still refusing to segfault.
+- Down to the last stick of RAM. Watch the clock.
 
 ## quips.stakes.healed
 where: the reveal line under the answer in Endless mode
-when: a Bit Flip restores a lost heart
+when: a Bit Flip restores a lost RAM stick
 max: 60
 status: draft
 
-- Bit Flip patched a heart back in.
-- Cosmic ray bought you another heart.
+- Bit Flip reseated a RAM stick.
+- Cosmic ray bought you another stick of RAM.
 
 ## quips.stakes.new-best
 where: the reveal line under the answer in Endless mode
@@ -394,20 +394,20 @@ status: draft
 
 ## quips.one-off.clutch-mode
 where: the reveal line under the answer in Endless mode
-when: the player pulls markedly rarer answers while down to one heart
+when: the player pulls markedly rarer answers while down to one RAM stick
 max: 60
 status: draft
 
-- Coasts on three hearts. Hunts Bit Flips on one.
-- One heart left seems to sharpen your aim.
+- Coasts on three sticks. Hunts Bit Flips on one.
+- One RAM stick left seems to sharpen your aim.
 
 ## quips.one-off.priorities
 where: the reveal line under the answer
-when: the player clicks Field Manual props during the reveal right after a timeout or heart loss
+when: the player clicks Field Manual props during the reveal right after a timeout or RAM stick loss
 max: 60
 status: draft
 
-- Lost a heart, cataloged a prop. Priorities.
+- Blew a RAM stick, cataloged a prop. Priorities.
 - Ignoring the stack trace to poke the scenery.
 
 ## quips.one-off.curtain-peeker
