@@ -29,7 +29,8 @@
 
 /* You */
 .pm-hero { display: flex; align-items: center; gap: 14px; padding-bottom: 10px; margin-bottom: 8px; border-bottom: 1px solid var(--rule); }
-.pm-big { font-family: var(--display); font-size: 18px; color: var(--ink); }
+.pm-kicker { font-family: var(--display); font-size: 8px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--dim); }
+.pm-big { font-family: var(--display); font-size: 18px; color: var(--ink); margin: 2px 0; }
 .pm-leader { display: flex; align-items: baseline; gap: 8px; padding: 1px 0; }
 .pm-leader-l { white-space: nowrap; }
 .pm-leader-dots { flex: 1; min-width: 16px; border-bottom: 2px dotted #3a3546; transform: translateY(-5px); }

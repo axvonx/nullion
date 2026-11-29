@@ -7,14 +7,15 @@ import type { DayResult, Stats } from '../game/stats';
 import { LAYER_ART } from '../layers';
 import { createModal, type ModalHandle } from './modal';
 import { drawPlayerIcon, ICON_H, ICON_W, type Cosmetics, type HatId } from './player-icon';
+import { text } from '../text';
 import { tierIcon } from './tier-icons';
 import './player-menu.css';
 
 /**
  * The player menu (debug prototype): six tabs styled after /proc/self. The style is flavour only (a dim `$ cat`
  * path per tab and a hex achievement counter); every label is plain English and every control a real button.
- * Decisions behind it: docs/decisions.md and the owner's 2026-11-29 review. Words stay in code while this is debug-only;
- * they move to writing/ when the menu ships.
+ * Decisions behind it: docs/decisions.md and the owner's 2026-11-29 review. Its words are in writing/player.md;
+ * the Real/Sample switch and tooltips are debug UI and stay here.
  */
 
 export interface Achievement {
@@ -70,8 +71,8 @@ export interface PlayerProfile {
   today: number;
   daily: DailyRecord | { kind: 'none' } | { kind: 'invalid'; reason: string };
   endlessBest: EndlessBest | null;
-  /** Set when the stored Endless best was unreadable (and removed); shown on the You tab. */
-  endlessNote?: string;
+  /** Why the stored Endless best was unreadable (it was removed); shown on the You tab. */
+  endlessInvalid?: string;
   achievements: Achievement[];
   hats: CosmeticItem<HatId | null>[];
   brackets: CosmeticItem<string>[];
@@ -91,13 +92,13 @@ export interface PlayerMenuOptions {
 }
 
 type TabId = 'you' | 'history' | 'achievements' | 'cursor' | 'consumables' | 'tapes';
-const TABS: { id: TabId; label: string; path: string }[] = [
-  { id: 'you', label: 'You', path: '/proc/self/status' },
-  { id: 'history', label: 'History', path: '/proc/self/maps' },
-  { id: 'achievements', label: 'Achievements', path: '/proc/self/capabilities' },
-  { id: 'cursor', label: 'Cursor', path: '/proc/self/personality' },
-  { id: 'consumables', label: 'Consumables', path: '/proc/self/limits' },
-  { id: 'tapes', label: 'Tapes', path: '/proc/self/fd' },
+const TABS: { id: TabId; label: () => string; path: () => string }[] = [
+  { id: 'you', label: () => text('player.tab.you'), path: () => text('player.path.you') },
+  { id: 'history', label: () => text('player.tab.history'), path: () => text('player.path.history') },
+  { id: 'achievements', label: () => text('player.tab.achievements'), path: () => text('player.path.achievements') },
+  { id: 'cursor', label: () => text('player.tab.cursor'), path: () => text('player.path.cursor') },
+  { id: 'consumables', label: () => text('player.tab.consumables'), path: () => text('player.path.consumables') },
+  { id: 'tapes', label: () => text('player.tab.tapes'), path: () => text('player.path.tapes') },
 ];
 /** Achievement slots in the capability mask (its hex width). */
 const CAP_BITS = 24;
@@ -209,12 +210,12 @@ export class PlayerMenu {
     parent: HTMLElement,
     private readonly opts: PlayerMenuOptions,
   ) {
-    this.modal = createModal(parent, { id: 'player-menu', title: '/proc/self', dialogClass: 'pm-dialog', onOpen: () => this.refresh() });
+    this.modal = createModal(parent, { id: 'player-menu', title: text('player.title'), dialogClass: 'pm-dialog', onOpen: () => this.refresh() });
     const body = this.modal.body;
     const tabs = el('div', 'pm-tabs');
     tabs.setAttribute('role', 'tablist');
     for (const t of TABS) {
-      const b = el('button', 'ui-key ui-key--secondary pm-tab', t.label);
+      const b = el('button', 'ui-key ui-key--secondary pm-tab', t.label());
       b.type = 'button';
       b.setAttribute('role', 'tab');
       b.addEventListener('click', () => this.show(t.id));
@@ -255,7 +256,7 @@ export class PlayerMenu {
     }
     const def = TABS.find((t) => t.id === tab);
     enforce(def, `player menu: unknown tab ${tab}`);
-    this.path.textContent = `$ cat ${def.path}`;
+    this.path.textContent = def.path();
     this.renderSource(tab === 'you' || tab === 'history');
     this.panel.replaceChildren(this.render(tab));
     if (tab === 'achievements') {
@@ -305,9 +306,9 @@ export class PlayerMenu {
     const d = this.profile.daily;
     if (d.kind === 'ok' && d.stats.played > 0) return undefined;
     const box = el('div', 'pm-empty');
-    if (d.kind === 'invalid') box.append(el('p', 'pm-fault', `Your stats record can't be read: ${d.reason}`));
-    else box.append(el('p', '', 'No finished days yet.'));
-    box.append(el('p', 'pm-dim', 'Finish a daily stack, or switch to sample data above.'));
+    if (d.kind === 'invalid') box.append(el('p', 'pm-fault', text('player.empty.invalid', { reason: d.reason })));
+    else box.append(el('p', '', text('player.empty.none')));
+    box.append(el('p', 'pm-dim', 'debug: finish a daily stack, or switch to sample data above'));
     return box;
   }
 
@@ -325,22 +326,28 @@ export class PlayerMenu {
     const hero = el('div', 'pm-hero');
     hero.append(iconCanvas(3, { form: LAYER_ART[deepest.id].cursor, bit: 1, breathe: 0, morph: undefined, ...(c.hat ? { hat: c.hat } : {}) }, c.bracket));
     const words = el('div');
-    words.append(el('div', 'pm-big', `${stats.played} ${stats.played === 1 ? 'day' : 'days'} down`));
-    words.append(el('div', 'pm-dim', `deepest: ${deepest.name}${rare ? ` · rarest: ${TIERS[rare].name}` : ''}`));
+    words.append(el('div', 'pm-kicker', text('player.you.kicker')));
+    words.append(el('div', 'pm-big', deepest.name));
+    if (rare) words.append(el('div', 'pm-dim', text('player.you.rarest', { tier: TIERS[rare].name })));
     hero.append(words);
     root.append(hero);
     root.append(
-      leader('Days played', fmt(stats.played)),
-      leader('Current streak', fmt(stats.streak), stats.streak === 1 ? 'day' : 'days'),
-      leader('Best streak', fmt(stats.bestStreak), stats.bestStreak === 1 ? 'day' : 'days'),
-      leader('Deepest daily', `${stats.bestDepth} frames`, deepest.name),
-      leader('Average depth', `${stats.avgDepth} frames`),
-      leader('Bit Flips', fmt(stats.tiers.bitflip)),
-      leader('Works on my machine', fmt(stats.tiers.womm)),
+      leader(text('player.you.played'), fmt(stats.played)),
+      leader(text('player.you.streak'), text('player.you.in-a-row', { n: fmt(stats.streak) })),
+      leader(text('player.you.best-streak'), text('player.you.in-a-row', { n: fmt(stats.bestStreak) })),
+      leader(text('player.you.deepest'), text('player.you.frames', { n: fmt(stats.bestDepth) }), deepest.name),
+      leader(text('player.you.average'), text('player.you.frames', { n: fmt(stats.avgDepth) })),
+      leader(text('player.you.bitflips'), fmt(stats.tiers.bitflip)),
+      leader(text('player.you.womm'), fmt(stats.tiers.womm)),
     );
     const best = this.profile.endlessBest;
-    root.append(best ? leader('Best Endless run', `${fmt(best.depth)} frames`, layerAt(best.depth, 'endless').name) : leader('Best Endless run', 'none yet'));
-    if (this.profile.endlessNote) root.append(el('p', 'pm-fault', this.profile.endlessNote));
+    root.append(
+      best
+        ? leader(text('player.you.endless'), text('player.you.frames', { n: fmt(best.depth) }), layerAt(best.depth, 'endless').name)
+        : leader(text('player.you.endless'), text('player.you.endless-none')),
+    );
+    const bad = this.profile.endlessInvalid;
+    if (bad !== undefined) root.append(el('p', 'pm-fault', text('player.you.endless-invalid', { reason: bad })));
     return root;
   }
 
@@ -354,7 +361,7 @@ export class PlayerMenu {
     const { days } = this.profile.daily as DailyRecord;
     const today = this.profile.today;
     const from = today - HISTORY_DAYS + 1;
-    root.append(el('h3', 'pm-h', 'Depth per day'));
+    root.append(el('h3', 'pm-h', text('player.history.depth')));
     const bars = el('div', 'pm-bars');
     const cal = el('div', 'pm-cal');
     const reached = new Set<string>();
@@ -385,7 +392,7 @@ export class PlayerMenu {
         s.style.setProperty('--c', LAYER_ART[l.id].stackTheme.accent);
         legend.append(s);
       }
-    root.append(legend, el('h3', 'pm-h', `Last ${HISTORY_DAYS} days`), cal);
+    root.append(legend, el('h3', 'pm-h', text('player.history.calendar', { n: HISTORY_DAYS })), cal);
     return root;
   }
 
@@ -397,7 +404,7 @@ export class PlayerMenu {
     const hex = el('span', 'pm-hex');
     hex.append('0x');
     for (const ch of capabilityHex(list)) hex.append(el('span', ch === '0' ? 'is-off' : 'is-on', ch));
-    head.append(hex, el('span', 'pm-dim', `${earned} of ${list.length} earned`));
+    head.append(hex, el('span', 'pm-dim', text('player.achievements.count', { earned, total: list.length })));
     root.append(head);
     for (const a of list) {
       const done = a.progress >= a.goal;
@@ -405,8 +412,8 @@ export class PlayerMenu {
       const row = el('div', `pm-ach-row${done ? '' : ' is-locked'}`);
       row.append(frameIcon(a.ink, done));
       const mid = el('div');
-      const name = el('div', 'pm-ach-name', secret ? '???' : a.name);
-      if (done && a.fresh) name.append(el('span', 'pm-new', 'NEW'));
+      const name = el('div', 'pm-ach-name', secret ? text('player.achievements.hidden') : a.name);
+      if (done && a.fresh) name.append(el('span', 'pm-new', text('player.achievements.new')));
       mid.append(name);
       if (!secret) mid.append(el('div', 'pm-dim', a.desc));
       if (!done && !secret && a.goal > 1) {
@@ -443,8 +450,9 @@ export class PlayerMenu {
         const sq = el('span', 'pm-item-sq');
         const look = draw(it.value);
         sq.append(iconCanvas(2, { form: 'arrow', bit: 1, breathe: 0, morph: undefined, ...(look.hat ? { hat: look.hat } : {}) }, look.bracket));
-        if (it.status === 'limited' || it.status === 'kept') sq.append(el('span', `pm-tag is-${it.status}`, it.status));
-        b.append(sq, el('span', 'pm-item-name', locked ? '???' : it.name));
+        if (it.status === 'limited') sq.append(el('span', 'pm-tag is-limited', text('player.cursor.limited')));
+        if (it.status === 'kept') sq.append(el('span', 'pm-tag is-kept', text('player.cursor.kept')));
+        b.append(sq, el('span', 'pm-item-name', locked ? text('player.achievements.hidden') : it.name));
         if (it.note) b.title = it.note;
         b.addEventListener('click', () => {
           pick(it.value);
@@ -454,24 +462,24 @@ export class PlayerMenu {
       }
       slots.append(row);
     };
-    slot('Hat', this.profile.hats, c.hat ?? null, (v) => ({ bracket: c.bracket, ...(v ? { hat: v } : {}) }), (v) =>
+    slot(text('player.cursor.hat'), this.profile.hats, c.hat ?? null, (v) => ({ bracket: c.bracket, ...(v ? { hat: v } : {}) }), (v) =>
       this.opts.equip({ bracket: c.bracket, ...(v ? { hat: v } : {}) }),
     );
-    slot('Brackets', this.profile.brackets, c.bracket, (v) => ({ bracket: v, ...(c.hat ? { hat: c.hat } : {}) }), (v) =>
+    slot(text('player.cursor.brackets'), this.profile.brackets, c.bracket, (v) => ({ bracket: v, ...(c.hat ? { hat: c.hat } : {}) }), (v) =>
       this.opts.equip({ bracket: v, ...(c.hat ? { hat: c.hat } : {}) }),
     );
-    slots.append(el('p', 'pm-dim pm-note', 'Limited items are free for everyone for a while. Kept ones were made yours by an easter egg.'));
+    slots.append(el('p', 'pm-dim pm-note', text('player.cursor.note')));
     root.append(preview, slots);
     return root;
   }
 
   private renderConsumables(): HTMLElement {
     const root = el('div', 'pm-cons');
-    root.append(el('p', 'pm-dim', 'Used in Endless and True Endless.'));
+    root.append(el('p', 'pm-dim', text('player.consumables.scope')));
     const grid = el('div', 'pm-cons-grid');
     for (const k of this.profile.consumables) {
       const card = el('div', `pm-con${k.count === 'locked' || k.count === 0 ? ' is-locked' : ''}`);
-      const n = k.count === 'unlocked' ? 'ready' : k.count === 'locked' ? '—' : `×${k.count}`;
+      const n = k.count === 'unlocked' ? text('player.consumables.ready') : k.count === 'locked' ? '—' : `×${k.count}`;
       card.append(el('div', 'pm-con-n', n), el('div', 'pm-con-name', k.name), el('div', 'pm-dim', k.desc));
       grid.append(card);
     }
@@ -482,16 +490,18 @@ export class PlayerMenu {
   private renderTapes(): HTMLElement {
     const root = el('div', 'pm-tapes');
     if (!this.profile.tapes.length) {
-      root.append(el('p', 'pm-dim', 'Every finished Endless run becomes a tape here.'));
+      root.append(el('p', 'pm-dim', text('player.tapes.empty')));
       return root;
     }
     for (const t of this.profile.tapes) {
       const row = el('div', 'pm-tape');
       const layer = layerAt(t.depth, 'endless');
       const label = el('div');
-      label.append(el('div', 'pm-tape-name', `Tape #${String(t.n).padStart(2, '0')}`));
-      label.append(el('div', 'pm-dim', `${t.outcome === 'landauer' ? 'Landauer limit' : `${layer.name} · kernel panic`} · ${t.date}`));
-      const open = el('button', 'ui-key ui-key--quiet pm-open', 'Play back');
+      label.append(el('div', 'pm-tape-name', text('player.tapes.name', { n: String(t.n).padStart(2, '0') })));
+      label.append(
+        el('div', 'pm-dim', t.outcome === 'landauer' ? text('player.tapes.landauer', { date: t.date }) : text('player.tapes.panic', { layer: layer.name, date: t.date })),
+      );
+      const open = el('button', 'ui-key ui-key--quiet pm-open', text('player.tapes.play'));
       open.type = 'button';
       const right = el('div', 'pm-tape-right');
       right.append(el('span', 'pm-sig', `${fmt(t.depth)} fr`), open);
@@ -503,19 +513,19 @@ export class PlayerMenu {
       const rows = [...t.rounds].reverse().map((r) => {
         const li = el('li');
         if (r.tier) li.append(tierIcon(r.tier), el('span', '', TIERS[r.tier].name), el('span', 'pm-sig', `+${fmt(r.pushed)}`));
-        else li.append(tierIcon('timeout'), el('span', 'pm-dim', 'timed out'), el('span', 'pm-fault', '−1 heart'));
+        else li.append(tierIcon('timeout'), el('span', 'pm-dim', text('player.tapes.timeout')), el('span', 'pm-fault', text('player.tapes.heart')));
         return li;
       });
       bt.append(...rows.slice(0, BACKTRACE_SHOWN));
       if (rows.length > BACKTRACE_SHOWN) {
-        const more = el('button', 'ui-key ui-key--quiet pm-more', `+${rows.length - BACKTRACE_SHOWN} more rounds`);
+        const more = el('button', 'ui-key ui-key--quiet pm-more', text('player.tapes.more', { n: rows.length - BACKTRACE_SHOWN }));
         more.type = 'button';
         more.addEventListener('click', () => more.replaceWith(...rows.slice(BACKTRACE_SHOWN)));
         bt.append(more);
       }
       open.addEventListener('click', () => {
         bt.hidden = !bt.hidden;
-        open.textContent = bt.hidden ? 'Play back' : 'Eject';
+        open.textContent = bt.hidden ? text('player.tapes.play') : text('player.tapes.eject');
         open.setAttribute('aria-expanded', String(!bt.hidden));
       });
       open.setAttribute('aria-expanded', 'false');

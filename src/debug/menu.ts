@@ -57,7 +57,7 @@ export function mountDebugMenu(h: DebugHooks) {
       today,
       daily: readStats(storage, today),
       endlessBest: best.kind === 'best' ? best.best : null,
-      ...(best.kind === 'invalid' ? { endlessNote: `Your Endless best couldn't be read and was removed: ${best.reason}` } : {}),
+      ...(best.kind === 'invalid' ? { endlessInvalid: best.reason } : {}),
       ...sampleExtras(today),
     };
   };

@@ -27,7 +27,7 @@ function setup(load: (src: 'real' | 'sample') => PlayerProfile = () => samplePro
 describe('player menu', () => {
   it('opens on You and renders every tab', () => {
     const { tab, panel } = setup();
-    expect(panel()).toMatch(/days down/);
+    expect(panel()).toMatch(/Deepest you've gone/);
     for (const name of ['History', 'Achievements', 'Cursor', 'Consumables', 'Tapes', 'You']) {
       tab(name).click();
       expect(tab(name).getAttribute('aria-selected')).toBe('true');
