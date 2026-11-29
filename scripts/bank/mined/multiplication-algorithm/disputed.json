@@ -1,0 +1,54 @@
+[
+ {
+  "name": "Toom-Cook multiplication",
+  "a": {
+   "name": "Toom-Cook multiplication",
+   "aliases": [
+    "Toom-Cook multiplication"
+   ],
+   "judge": "npe",
+   "evidence": "Toom–Cook multiplication",
+   "why": "generalises Karatsuba; known to bignum specialists"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FOIL method",
+  "a": null,
+  "b": {
+   "name": "FOIL method",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "FOIL method",
+   "why": "Textbook polynomial multiplication mnemonic"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Toom–Cook multiplication",
+  "a": null,
+  "b": {
+   "name": "Toom–Cook multiplication",
+   "aliases": [
+    "Toom-Cook"
+   ],
+   "judge": "npe",
+   "evidence": "Toom–Cook multiplication",
+   "why": "Named polynomial-evaluation multiplication family"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Genaille–Lucas rulers",
+  "a": null,
+  "b": {
+   "name": "Genaille–Lucas rulers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genaille–Lucas rulers",
+   "why": "Named historical multiplication aid, deep cut"
+  },
+  "batch": "batch-00.txt"
+ }
+]

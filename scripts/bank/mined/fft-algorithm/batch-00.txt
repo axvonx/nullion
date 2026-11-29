@@ -1,3 +1,75 @@
+## source: FFTW/fftw3/dft (file names)
+Makefile
+bluestein
+buffered
+codelet-dft
+conf
+ct
+dft
+dftw-direct
+dftw-directsq
+dftw-generic
+dftw-genericbuf
+direct
+generic
+indirect
+indirect-transpose
+kdft
+kdft-dif
+kdft-difsq
+kdft-dit
+nop
+plan
+problem
+rader
+rank-geq2
+solve
+vrank-geq1
+zero
+## source: FFTW/fftw3/rdft (file names)
+Makefile
+buffered
+buffered2
+codelet-rdft
+conf
+ct-hc2c
+ct-hc2c-direct
+dft-r2hc
+dht-r2hc
+dht-rader
+direct-r2c
+direct-r2r
+direct2
+generic
+hc2hc
+hc2hc-direct
+hc2hc-generic
+indirect
+khc2c
+khc2hc
+kr2c
+kr2r
+nop
+nop2
+plan
+plan2
+problem
+problem2
+rank-geq2
+rank-geq2-rdft2
+rank0
+rank0-rdft2
+rdft
+rdft-dht
+rdft2-inplace-strides
+rdft2-rdft
+rdft2-strides
+rdft2-tensor-max-index
+solve
+solve2
+vrank-geq1
+vrank-geq1-rdft2
+vrank3-transpose
 ## source: Repology hackage category Algorithms (package names)
 Adaptive
 AlanDeniseEricLauren
@@ -53,6 +125,24 @@ tsne
 twentyseven
 vector-quicksort
 wordsearch
+## source: Wikipedia Category:Fast Fourier transforms (article titles)
+Bailey's FFT algorithm
+Bit-reversal permutation
+Bruun's FFT algorithm
+Butterfly diagram
+Cooley–Tukey FFT algorithm
+Cyclotomic fast Fourier transform
+FFTPACK
+Fast Fourier transform
+Fastest Fourier Transform in the West
+Goertzel algorithm
+Irrational base discrete weighted transform
+Prime-factor FFT algorithm
+Rader's FFT algorithm
+Sliding DFT
+Split-radix FFT algorithm
+Twiddle factor
+Vector-radix FFT algorithm
 ## source: Wikipedia Category:Number theoretic algorithms (article titles)
 AKS primality test
 Adleman–Pomerance–Rumely primality test
@@ -132,10 +222,10 @@ Trial division
 Wheel factorization
 Williams's p + 1 algorithm
 Wilson's theorem
-## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)
-## source: src/cpython (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)
-## source: src/linux (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)
-## source: src/openjdk (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)
-## source: src/rust (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)
-## source: kernel (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)
+## source: src/llvm (head nouns: FFT, Goertzel, Bluestein, Winograd, Rader, Stockham, radix-2, radix-4)
+## source: src/cpython (head nouns: FFT, Goertzel, Bluestein, Winograd, Rader, Stockham, radix-2, radix-4)
+## source: src/linux (head nouns: FFT, Goertzel, Bluestein, Winograd, Rader, Stockham, radix-2, radix-4)
+## source: src/openjdk (head nouns: FFT, Goertzel, Bluestein, Winograd, Rader, Stockham, radix-2, radix-4)
+## source: src/rust (head nouns: FFT, Goertzel, Bluestein, Winograd, Rader, Stockham, radix-2, radix-4)
+## source: kernel (head nouns: FFT, Goertzel, Bluestein, Winograd, Rader, Stockham, radix-2, radix-4)
      2  correct fft

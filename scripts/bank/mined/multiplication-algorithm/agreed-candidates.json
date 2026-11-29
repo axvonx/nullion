@@ -1,0 +1,52 @@
+{
+ "multiplication-algorithm": [
+  {
+   "name": "Karatsuba",
+   "aliases": [
+    "Karatsuba algorithm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Booth's algorithm",
+   "aliases": [
+    "Booth's multiplication algorithm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Dadda multiplier",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Lattice multiplication",
+   "aliases": [
+    "Grid method multiplication"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Schönhage–Strassen algorithm",
+   "aliases": [
+    "Schönhage-Strassen algorithm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Wallace tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Napier's bones",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ancient Egyptian multiplication",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ]
+}

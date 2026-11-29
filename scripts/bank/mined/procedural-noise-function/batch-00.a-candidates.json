@@ -4,29 +4,36 @@
    "name": "Perlin noise",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "Perlin noise (source: Wikipedia Category:Noise (graphics))",
-   "why": "Canonical gradient noise family from Perlin's 1983 work and 2002 improvement."
+   "evidence": "Wikipedia Category:Noise (graphics): Perlin noise",
+   "why": "canonical gradient noise family"
   },
   {
    "name": "Simplex noise",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "Simplex noise (source: Wikipedia Category:Noise (graphics))",
-   "why": "Perlin's simplex-lattice gradient noise, widely used in shader code."
+   "evidence": "Wikipedia Category:Noise (graphics): Simplex noise",
+   "why": "named gradient noise successor to Perlin noise"
   },
   {
    "name": "Worley noise",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "Worley noise (source: Wikipedia Category:Noise (graphics))",
-   "why": "Cellular noise (F1, F2 distances), named for its author."
+   "evidence": "Wikipedia Category:Noise (graphics): Worley noise",
+   "why": "named cellular noise family"
   },
   {
    "name": "Value noise",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "Value noise (source: Wikipedia Category:Noise (graphics))",
-   "why": "Lattice value noise with smooth interpolation, the early Perlin-style texture method."
+   "evidence": "Wikipedia Category:Noise (graphics): Value noise",
+   "why": "named lattice value noise technique"
+  },
+  {
+   "name": "Wavelet noise",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Noise (graphics): Wavelet noise",
+   "why": "named wavelet noise (Cook and DeRose)"
   },
   {
    "name": "OpenSimplex noise",
@@ -34,46 +41,25 @@
     "OpenSimplex"
    ],
    "judge": "npe",
-   "evidence": "OpenSimplex noise (source: Wikipedia Category:Noise (graphics))",
-   "why": "Patent-free simplex-style gradient noise by Kurt Spencer; the Inbox name OpenSimplex is kept as its alias."
+   "evidence": "Wikipedia Category:Noise (graphics): OpenSimplex noise",
+   "why": "named gradient noise variant from the OpenSimplex project"
   },
   {
    "name": "Gradient noise",
    "aliases": [],
    "judge": "leak",
-   "evidence": "Gradient noise (source: Wikipedia Category:Noise (graphics))",
-   "why": "Named gradient-based noise family, distinct from Perlin's implementation."
-  },
-  {
-   "name": "Wavelet noise",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "Wavelet noise (source: Wikipedia Category:Noise (graphics))",
-   "why": "Cook and DeRose 2005 band-limited noise built from wavelets."
-  },
-  {
-   "name": "Gabor noise",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "memory (no source)",
-   "why": "Lagae et al. 2009 sparse-convolution noise; Inbox candidate with no batch line."
-  },
-  {
-   "name": "curl noise",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "memory (no source)",
-   "why": "Bridson et al. 2007 divergence-free noise from a curl of a potential; Inbox candidate with no batch line."
+   "evidence": "Wikipedia Category:Noise (graphics): Gradient noise",
+   "why": "named gradient noise technique, less widely known"
   }
  ],
  "womm_candidates": [
   "Worley noise",
-  "Value noise",
-  "OpenSimplex noise"
+  "Wavelet noise",
+  "Simplex noise"
  ],
  "bitflip_candidates": [
-  "Gabor noise",
-  "Wavelet noise",
-  "curl noise"
+  "Gradient noise",
+  "Value noise",
+  "OpenSimplex noise"
  ]
 }

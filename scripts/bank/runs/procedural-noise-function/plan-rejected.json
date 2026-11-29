@@ -1,6 +1,13 @@
 {
- "error": "procedural-noise-function: only 7 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "error": "procedural-noise-function: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
  "plan": {
+  "listings": [
+   {
+    "repo": "ashima/webgl-noise",
+    "path": "src",
+    "type": "file"
+   }
+  ],
   "heads": [
    "noise function",
    "noise"
@@ -8,56 +15,55 @@
   "trees": [
    "kernel",
    "src/llvm",
-   "src/rust"
+   "src/rust",
+   "src/linux"
   ],
   "wiki": [
-   "Category:Noise (graphics)"
+   "Category:Noise (graphics)",
+   "Category:Noise"
   ],
   "covers": {
    "gradient noise": [
     "Category:Noise (graphics)",
-    "kernel",
+    "ashima/webgl-noise/src",
     "src/llvm"
    ],
    "value noise": [
     "Category:Noise (graphics)",
-    "kernel",
-    "src/llvm"
+    "ashima/webgl-noise/src",
+    "kernel"
    ],
    "cellular noise": [
     "Category:Noise (graphics)",
-    "kernel",
-    "src/llvm"
+    "ashima/webgl-noise/src"
    ],
    "wavelet and sparse-convolution noise": [
     "Category:Noise (graphics)",
     "kernel",
-    "src/llvm"
+    "src/rust"
    ],
    "fractal and sum variants": [
     "Category:Noise (graphics)",
-    "kernel",
+    "ashima/webgl-noise/src",
     "src/llvm"
    ],
    "hash and lattice primitives": [
     "Category:Noise (graphics)",
-    "kernel",
-    "src/rust"
+    "src/rust",
+    "src/llvm"
    ],
    "gradient-based alternatives": [
     "Category:Noise (graphics)",
-    "kernel",
-    "src/llvm"
+    "ashima/webgl-noise/src"
    ],
    "procedural texture noise in shading": [
-    "Category:Noise (graphics)",
-    "kernel",
-    "src/llvm"
+    "ashima/webgl-noise/src",
+    "Category:Noise (graphics)"
    ],
    "spectral and random-field noise": [
-    "Category:Noise (graphics)",
-    "kernel",
-    "src/rust"
+    "Category:Noise",
+    "src/rust",
+    "kernel"
    ]
   },
   "context": [

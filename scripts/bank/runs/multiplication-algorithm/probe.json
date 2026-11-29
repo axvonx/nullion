@@ -1,0 +1,607 @@
+[
+ {
+  "name": "Long multiplication",
+  "aliases": [
+   "long multiplication",
+   "schoolbook multiplication",
+   "grade school multiplication",
+   "pen and paper multiplication"
+  ],
+  "sub_kind": "grade-school and hand",
+  "depth": "common"
+ },
+ {
+  "name": "Lattice multiplication",
+  "aliases": [
+   "lattice multiplication",
+   "gelosia",
+   "gelosia multiplication",
+   "grid method",
+   "Italian method"
+  ],
+  "sub_kind": "grade-school and hand",
+  "depth": "common"
+ },
+ {
+  "name": "Russian peasant multiplication",
+  "aliases": [
+   "Russian peasant",
+   "peasant multiplication",
+   "Russian multiplication",
+   "doubling and halving"
+  ],
+  "sub_kind": "grade-school and hand",
+  "depth": "common"
+ },
+ {
+  "name": "Ethiopian multiplication",
+  "aliases": [
+   "Ethiopian multiplication",
+   "Ethiopian method",
+   "Ethiopian peasant multiplication"
+  ],
+  "sub_kind": "grade-school and hand",
+  "depth": "common"
+ },
+ {
+  "name": "Egyptian multiplication",
+  "aliases": [
+   "Egyptian multiplication",
+   "Egyptian method",
+   "ancient Egyptian multiplication"
+  ],
+  "sub_kind": "grade-school and hand",
+  "depth": "common"
+ },
+ {
+  "name": "Napier's bones",
+  "aliases": [
+   "Napier's bones",
+   "Napier bones",
+   "Napier's rods",
+   "bones"
+  ],
+  "sub_kind": "grade-school and hand",
+  "depth": "common"
+ },
+ {
+  "name": "Karatsuba",
+  "aliases": [
+   "Karatsuba algorithm",
+   "Karatsuba multiplication",
+   "Karatsuba-Ofman"
+  ],
+  "sub_kind": "divide-and-conquer integer",
+  "depth": "common"
+ },
+ {
+  "name": "Toom-Cook",
+  "aliases": [
+   "Toom-Cook",
+   "Toom-3",
+   "Toom 3",
+   "Toom-Cook 3",
+   "Cook-Toom"
+  ],
+  "sub_kind": "divide-and-conquer integer",
+  "depth": "common"
+ },
+ {
+  "name": "Schönhage–Strassen",
+  "aliases": [
+   "Schonhage-Strassen",
+   "Schoenhage-Strassen",
+   "SSA",
+   "Schönhage–Strassen algorithm"
+  ],
+  "sub_kind": "divide-and-conquer integer",
+  "depth": "common"
+ },
+ {
+  "name": "Booth's algorithm",
+  "aliases": [
+   "Booth's algorithm",
+   "Booth multiplication",
+   "Booth algorithm",
+   "Booth recoding"
+  ],
+  "sub_kind": "signed and recoding",
+  "depth": "common"
+ },
+ {
+  "name": "Montgomery multiplication",
+  "aliases": [
+   "Montgomery multiplication",
+   "Montgomery modular multiplication",
+   "Montgomery"
+  ],
+  "sub_kind": "modular multiplication",
+  "depth": "common"
+ },
+ {
+  "name": "Barrett reduction",
+  "aliases": [
+   "Barrett reduction",
+   "Barrett modular multiplication",
+   "Barrett multiplication"
+  ],
+  "sub_kind": "modular multiplication",
+  "depth": "common"
+ },
+ {
+  "name": "Wallace tree",
+  "aliases": [
+   "Wallace tree",
+   "Wallace tree multiplier",
+   "Wallace multiplier"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "common"
+ },
+ {
+  "name": "Dadda multiplier",
+  "aliases": [
+   "Dadda multiplier",
+   "Dadda tree",
+   "Dadda"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "common"
+ },
+ {
+  "name": "Array multiplier",
+  "aliases": [
+   "array multiplier",
+   "array multiplication",
+   "ripple array multiplier"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "common"
+ },
+ {
+  "name": "Baugh–Wooley multiplication",
+  "aliases": [
+   "Baugh-Wooley",
+   "Baugh Wooley multiplier",
+   "Baugh-Wooley algorithm"
+  ],
+  "sub_kind": "signed and recoding",
+  "depth": "mid"
+ },
+ {
+  "name": "Booth-encoded Wallace tree",
+  "aliases": [
+   "Booth Wallace",
+   "Booth-Wallace multiplier",
+   "Booth Wallace tree"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "mid"
+ },
+ {
+  "name": "Modified Booth encoding",
+  "aliases": [
+   "modified Booth",
+   "radix-4 Booth",
+   "Booth radix-4"
+  ],
+  "sub_kind": "signed and recoding",
+  "depth": "mid"
+ },
+ {
+  "name": "Kronecker substitution",
+  "aliases": [
+   "Kronecker substitution",
+   "Kronecker's substitution",
+   "Kronecker-Schönhage"
+  ],
+  "sub_kind": "transform and polynomial",
+  "depth": "mid"
+ },
+ {
+  "name": "Chinese remainder theorem multiplication",
+  "aliases": [
+   "Chinese remainder theorem multiplication",
+   "CRT multiplication",
+   "CRT multiplier"
+  ],
+  "sub_kind": "transform and polynomial",
+  "depth": "mid"
+ },
+ {
+  "name": "Nussbaumer multiplication",
+  "aliases": [
+   "Nussbaumer",
+   "Nussbaumer convolution",
+   "Nussbaumer's algorithm"
+  ],
+  "sub_kind": "transform and polynomial",
+  "depth": "mid"
+ },
+ {
+  "name": "Shoup multiplication",
+  "aliases": [
+   "Shoup's modular multiplication",
+   "Shoup multiplication",
+   "Shoup's method"
+  ],
+  "sub_kind": "modular multiplication",
+  "depth": "mid"
+ },
+ {
+  "name": "Fürer's algorithm",
+  "aliases": [
+   "Furer's algorithm",
+   "Fürer algorithm",
+   "Fürer 2007"
+  ],
+  "sub_kind": "divide-and-conquer integer",
+  "depth": "mid"
+ },
+ {
+  "name": "Carry-save multiplier",
+  "aliases": [
+   "carry save multiplier",
+   "carry-save array multiplier",
+   "CSA multiplier"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "mid"
+ },
+ {
+  "name": "Vedic multiplication",
+  "aliases": [
+   "Urdhva Tiryakbhyam",
+   "Vedic multiplier",
+   "Urdhva-Tiryagbhyam"
+  ],
+  "sub_kind": "grade-school and hand",
+  "depth": "mid"
+ },
+ {
+  "name": "Quarter-square multiplication",
+  "aliases": [
+   "quarter square multiplication",
+   "quarter-squares",
+   "quarter-square method"
+  ],
+  "sub_kind": "grade-school and hand",
+  "depth": "mid"
+ },
+ {
+  "name": "Mitchell's logarithmic multiplier",
+  "aliases": [
+   "Mitchell multiplier",
+   "Mitchell logarithmic multiplication",
+   "logarithmic multiplier"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "mid"
+ },
+ {
+  "name": "Toom-4",
+  "aliases": [
+   "Toom 4",
+   "Toom-Cook 4",
+   "Toom-4 multiplication"
+  ],
+  "sub_kind": "divide-and-conquer integer",
+  "depth": "mid"
+ },
+ {
+  "name": "Sequential shift-add multiplier",
+  "aliases": [
+   "sequential multiplier",
+   "shift-add sequential multiplier",
+   "sequential shift and add"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "mid"
+ },
+ {
+  "name": "Bit-serial multiplier",
+  "aliases": [
+   "bit serial multiplier",
+   "bit-serial multiplication",
+   "serial multiplier"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "mid"
+ },
+ {
+  "name": "Booth-encoded array multiplier",
+  "aliases": [
+   "Booth array multiplier",
+   "Booth array",
+   "Booth-encoded array"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "mid"
+ },
+ {
+  "name": "RNS multiplication",
+  "aliases": [
+   "residue number system multiplication",
+   "RNS multiplier",
+   "RNS multiplication"
+  ],
+  "sub_kind": "transform and polynomial",
+  "depth": "mid"
+ },
+ {
+  "name": "Radix-8 Booth encoding",
+  "aliases": [
+   "radix-8 Booth",
+   "Booth radix-8",
+   "radix 8 Booth"
+  ],
+  "sub_kind": "signed and recoding",
+  "depth": "mid"
+ },
+ {
+  "name": "Polynomial Karatsuba",
+  "aliases": [
+   "Karatsuba polynomial multiplication",
+   "polynomial Karatsuba",
+   "Karatsuba for polynomials"
+  ],
+  "sub_kind": "divide-and-conquer integer",
+  "depth": "mid"
+ },
+ {
+  "name": "Comba multiplication",
+  "aliases": [
+   "Comba method",
+   "Comba multiplier",
+   "product scanning multiplication"
+  ],
+  "sub_kind": "transform and polynomial",
+  "depth": "mid"
+ },
+ {
+  "name": "Harvey–van der Hoeven algorithm",
+  "aliases": [
+   "Harvey-van der Hoeven",
+   "HvdH",
+   "Harvey van der Hoeven algorithm",
+   "O(n log n) integer multiplication"
+  ],
+  "sub_kind": "divide-and-conquer integer",
+  "depth": "deep"
+ },
+ {
+  "name": "Harvey–Hoeven–Lecerf algorithm",
+  "aliases": [
+   "Harvey Hoeven Lecerf",
+   "HHL",
+   "Even faster integer multiplication"
+  ],
+  "sub_kind": "divide-and-conquer integer",
+  "depth": "deep"
+ },
+ {
+  "name": "Covanov–Thomé algorithm",
+  "aliases": [
+   "Covanov Thome",
+   "Covanov-Thomé algorithm",
+   "generalized Fermat prime multiplication"
+  ],
+  "sub_kind": "divide-and-conquer integer",
+  "depth": "deep"
+ },
+ {
+  "name": "Toom-2.5",
+  "aliases": [
+   "Toom 2.5",
+   "Toom-Cook 2.5",
+   "Toom-2.5 multiplication"
+  ],
+  "sub_kind": "divide-and-conquer integer",
+  "depth": "deep"
+ },
+ {
+  "name": "Karatsuba over GF(2^m)",
+  "aliases": [
+   "Karatsuba GF(2^m)",
+   "binary field Karatsuba",
+   "Karatsuba in binary fields"
+  ],
+  "sub_kind": "divide-and-conquer integer",
+  "depth": "deep"
+ },
+ {
+  "name": "Winograd polynomial multiplication",
+  "aliases": [
+   "Winograd short convolution",
+   "Winograd minimal filtering",
+   "Winograd polynomial product"
+  ],
+  "sub_kind": "transform and polynomial",
+  "depth": "deep"
+ },
+ {
+  "name": "Number-theoretic transform multiplication",
+  "aliases": [
+   "NTT multiplication",
+   "number theoretic transform multiplication",
+   "NTT-based multiplication"
+  ],
+  "sub_kind": "transform and polynomial",
+  "depth": "deep"
+ },
+ {
+  "name": "Truncated FFT multiplication",
+  "aliases": [
+   "TFT multiplication",
+   "truncated Fourier transform multiplication",
+   "van der Hoeven truncated FFT"
+  ],
+  "sub_kind": "transform and polynomial",
+  "depth": "deep"
+ },
+ {
+  "name": "FFT-based multiplication",
+  "aliases": [
+   "FFT multiplication",
+   "FFT-based multiplication",
+   "fast Fourier transform multiplication"
+  ],
+  "sub_kind": "transform and polynomial",
+  "depth": "deep"
+ },
+ {
+  "name": "Crandall's Mersenne-prime multiplication",
+  "aliases": [
+   "Crandall multiplication",
+   "Mersenne prime multiplication",
+   "Crandall's method"
+  ],
+  "sub_kind": "modular multiplication",
+  "depth": "deep"
+ },
+ {
+  "name": "Plantard multiplication",
+  "aliases": [
+   "Plantard modular multiplication",
+   "Plantard's method"
+  ],
+  "sub_kind": "modular multiplication",
+  "depth": "deep"
+ },
+ {
+  "name": "Montgomery reduction",
+  "aliases": [
+   "Montgomery modular reduction",
+   "REDC"
+  ],
+  "sub_kind": "modular multiplication",
+  "depth": "deep"
+ },
+ {
+  "name": "Brickell's modular multiplication",
+  "aliases": [
+   "Brickell's method",
+   "Brickell modular multiplication",
+   "interleaved Brickell"
+  ],
+  "sub_kind": "modular multiplication",
+  "depth": "deep"
+ },
+ {
+  "name": "Interleaved modular multiplication",
+  "aliases": [
+   "interleaved modular multiplication",
+   "interleaved multiplier",
+   "bit-interleaved modular multiplication"
+  ],
+  "sub_kind": "modular multiplication",
+  "depth": "deep"
+ },
+ {
+  "name": "Canonical signed digit multiplication",
+  "aliases": [
+   "canonical signed digit multiplication",
+   "CSD multiplier",
+   "CSD recoding multiplication"
+  ],
+  "sub_kind": "signed and recoding",
+  "depth": "deep"
+ },
+ {
+  "name": "Modified Baugh–Wooley",
+  "aliases": [
+   "Modified Baugh-Wooley",
+   "MBW",
+   "Baugh-Wooley variant"
+  ],
+  "sub_kind": "signed and recoding",
+  "depth": "deep"
+ },
+ {
+  "name": "Systolic array multiplier",
+  "aliases": [
+   "systolic multiplier",
+   "systolic array multiplier",
+   "systolic array"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "deep"
+ },
+ {
+  "name": "Pezaris array multiplier",
+  "aliases": [
+   "Pezaris multiplier",
+   "Pezaris array",
+   "Pezaris array multiplier"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "deep"
+ },
+ {
+  "name": "4:2 compressor tree multiplier",
+  "aliases": [
+   "4:2 compressor multiplier",
+   "4-2 compressor tree",
+   "compressor-tree multiplier"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "deep"
+ },
+ {
+  "name": "Iterative logarithmic multiplier",
+  "aliases": [
+   "iterative logarithmic multiplier",
+   "ILM"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "deep"
+ },
+ {
+  "name": "Mastrovito multiplier",
+  "aliases": [
+   "Mastrovito multiplier",
+   "Mastrovito GF(2^m) multiplier"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "deep"
+ },
+ {
+  "name": "Massey–Omura multiplier",
+  "aliases": [
+   "Massey-Omura multiplier",
+   "Massey Omura"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "deep"
+ },
+ {
+  "name": "CORDIC-based multiplication",
+  "aliases": [
+   "CORDIC multiplication",
+   "CORDIC multiplier",
+   "Volder CORDIC multiplication"
+  ],
+  "sub_kind": "hardware multiplier",
+  "depth": "deep"
+ },
+ {
+  "name": "Chinese finger multiplication",
+  "aliases": [
+   "Chinese finger multiplication",
+   "finger multiplication",
+   "Chinese finger method"
+  ],
+  "sub_kind": "grade-school and hand",
+  "depth": "deep"
+ },
+ {
+  "name": "Shift-and-add multiplication",
+  "aliases": [
+   "shift and add multiplication",
+   "shift-add multiplier",
+   "shift-and-add"
+  ],
+  "sub_kind": "grade-school and hand",
+  "depth": "deep"
+ }
+]

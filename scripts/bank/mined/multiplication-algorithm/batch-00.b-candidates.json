@@ -1,5 +1,133 @@
 {
- "multiplication-algorithm": [],
- "womm_candidates": [],
- "bitflip_candidates": []
+ "multiplication-algorithm": [
+  {
+   "name": "Booth's algorithm",
+   "aliases": [
+    "Booth's multiplication algorithm"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Booth's multiplication algorithm",
+   "why": "Standard signed multiplication via recoding"
+  },
+  {
+   "name": "Karatsuba algorithm",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Karatsuba algorithm",
+   "why": "Classic divide-and-conquer integer multiplication"
+  },
+  {
+   "name": "FOIL method",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "FOIL method",
+   "why": "Textbook polynomial multiplication mnemonic"
+  },
+  {
+   "name": "Lattice multiplication",
+   "aliases": [
+    "Grid method multiplication"
+   ],
+   "judge": "npe",
+   "evidence": "Lattice multiplication",
+   "why": "Named grade-school gelosia method"
+  },
+  {
+   "name": "Dadda multiplier",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dadda multiplier",
+   "why": "Named hardware reduction-tree multiplier design"
+  },
+  {
+   "name": "Toom–Cook multiplication",
+   "aliases": [
+    "Toom-Cook"
+   ],
+   "judge": "npe",
+   "evidence": "Toom–Cook multiplication",
+   "why": "Named polynomial-evaluation multiplication family"
+  },
+  {
+   "name": "Schönhage–Strassen algorithm",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Schönhage–Strassen algorithm",
+   "why": "Named FFT-based integer multiplication"
+  },
+  {
+   "name": "Wallace tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wallace tree",
+   "why": "Named hardware partial-product reduction structure"
+  },
+  {
+   "name": "Napier's bones",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Napier's bones",
+   "why": "Named historical multiplication calculating instrument"
+  },
+  {
+   "name": "Ancient Egyptian multiplication",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ancient Egyptian multiplication",
+   "why": "Named ancient doubling-based method"
+  },
+  {
+   "name": "Genaille–Lucas rulers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genaille–Lucas rulers",
+   "why": "Named historical multiplication aid, deep cut"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Napier's bones",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Napier's bones",
+   "why": "Feels obscure, but many textbooks name it"
+  },
+  {
+   "name": "Wallace tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wallace tree",
+   "why": "Hardware name players reach for to seem clever"
+  },
+  {
+   "name": "Lattice multiplication",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lattice multiplication",
+   "why": "Sounds exotic, but schoolchildren meet it"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Genaille–Lucas rulers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genaille–Lucas rulers",
+   "why": "Obscure brass-era multiplication instrument, delightfully specific"
+  },
+  {
+   "name": "Ancient Egyptian multiplication",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ancient Egyptian multiplication",
+   "why": "Doubling method that predates modern arithmetic"
+  },
+  {
+   "name": "Dadda multiplier",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dadda multiplier",
+   "why": "Named after its inventor, odd hardware charm"
+  }
+ ]
 }

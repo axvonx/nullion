@@ -1,0 +1,102 @@
+{
+ "Broyden's method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In scope: systems of equations (Broyden's method)."
+ },
+ "Wilf's global bisection algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named bisection-type polynomial root-finder (Wilf); a bracketing variant, obscure enough for heisenbug."
+ },
+ "King's method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named by its author (R. F. King, 1973 fourth-order family); deep-internals tier fits."
+ },
+ "Inverse quadratic interpolation": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Interpolation technique used inside methods such as Brent's; not a named root-finding method on its own (scope rules out techniques)."
+ },
+ "Maehly's method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named polynomial Newton-type method (Maehly, 1954); deep-internals tier fits."
+ },
+ "TOMS 748": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In scope bracketing list (TOMS 748, ACM Algorithm 748)."
+ },
+ "Bus–Dekker method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named bracketing variant (Bus and Dekker, 1975); obscure enough for heisenbug."
+ },
+ "Hansen–Sengupta method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named interval-Newton method for systems; specialist tier fits."
+ },
+ "Lehmer–Schur algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In scope: polynomial root-finders; heisenbug per examples."
+ },
+ "Interval Newton method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Newton-type interval method (Moore); specialist tier fits."
+ },
+ "Potra–Pták method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named iterative method (Potra and Pták, 1984); deep-internals tier fits."
+ },
+ "Super-Halley method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named high-order Halley-type method in the literature; deep-internals tier fits."
+ },
+ "Jarratt's method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In scope: multipoint and high-order methods; heisenbug per examples."
+ },
+ "Anderson acceleration": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named fixed-point acceleration method (Anderson, 1965), analogous to the in-scope Aitken process; specialist tier fits."
+ },
+ "Chebyshev–Halley methods": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named method family (Chebyshev–Halley) combining in-scope Newton-type methods; heisenbug fits."
+ },
+ "Alefeld–Potra–Shi method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named enclosure method for zeros (Alefeld, Potra, Shi, 1995); heisenbug fits."
+ },
+ "Anderson–Björck method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In scope bracketing list; race per examples."
+ },
+ "Samanskii's method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Newton-type method for systems with derivative reuse (Samanskii; Ortega and Rheinboldt); heisenbug fits."
+ },
+ "Powell's dogleg method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In scope: Powell's dogleg (MINPACK hybrd); race per examples. Alias 'dogleg' dropped as a common English word."
+ },
+ "Chebyshev's method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In scope Newton-type methods (Chebyshev's method); race tier plausible."
+ }
+}

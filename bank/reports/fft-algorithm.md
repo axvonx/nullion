@@ -1,23 +1,55 @@
 # Scoring report
 
-No scoring report was written for fft-algorithm.
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: FFT, Fourier.
+
+## fft-algorithm
+
+16 candidates; 5 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Cooley-Tukey | 0 | 96 | 38 | 0.80 | npe | counts | off-by-one | — |
+| Winograd FFT | 0 | 14 | 11 | 0.71 | womm | pin | npe | — |
+| radix-4 FFT | 0 | 31 | 2 | 0.58 | npe | counts | npe | — |
+| FFTW | 0 | 2 | 27 | 0.53 | leak | counts | leak | — |
+| Bluestein's algorithm | 0 | 3 | 7 | 0.49 | off-by-one | judge | off-by-one | — |
+| Cyclotomic fast Fourier transform | 0 | 4 | 4 | 0.44 | bitflip | pin | race | — |
+| split-radix FFT ⚠ counts said leak | 0 | 33 | 0 | 0.40 | off-by-one | judge (override) | off-by-one | — |
+| Goertzel algorithm | 0 | 2 | 2 | 0.30 | womm | pin | race | — |
+| Good-Thomas algorithm | 0 | 12 | 0 | 0.30 | womm | pin | npe | — |
+| Bailey's FFT algorithm | 0 | 1 | 2 | 0.26 | heisenbug | judge | heisenbug | — |
+| Sliding DFT | 0 | 0 | 3 | 0.22 | heisenbug | judge | heisenbug | — |
+| vector-radix FFT | 0 | 2 | 0 | 0.13 | leak | judge | leak | — |
+| Rader's algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Stockham autosort FFT ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Bruun's FFT algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Irrational base discrete weighted transform ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): split-radix FFT (counts said leak, now off-by-one)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
 
 ## fft-algorithm
 _Name an FFT algorithm_
 
 Works on my machine:
-- [ ] Winograd Fourier transform algorithm
-- [ ] Rader's algorithm
-- [ ] split-radix FFT
+- [ ] Goertzel algorithm
+- [ ] Bruun's FFT algorithm
 - [ ] Winograd FFT
+- [ ] Winograd
+- [ ] Good-Thomas algorithm
 - [ ] other: 
 
 Bit Flip:
-- [ ] radix-4 FFT
-- [ ] radix-2 FFT
-- [ ] Winograd Fourier transform algorithm
-- [ ] Winograd FFT
-- [ ] Rader's algorithm
+- [ ] Irrational base discrete weighted transform
+- [ ] Cyclotomic fast Fourier transform
+- [ ] Bailey's FFT algorithm
+- [ ] Bruun's FFT algorithm
+- [ ] Sliding DFT
 - [ ] other: 
 
 ```
@@ -26,49 +58,58 @@ Bit Flip:
 
 | stage | status | seconds |
 |---|---|---|
-| plan | done | 25 |
-| harvest | done | 12 |
-| filter | done | 18 |
+| plan | done | 33 |
+| harvest | done | 15 |
+| filter | done | 42 |
 | compare | done | 0 |
-| escalate | done | 6 |
-| merge | failed | 0 |
-| obvious | pending |  |
-| recall | pending |  |
+| escalate | done | 19 |
+| merge | done | 7 |
+| obvious | done | 7 |
+| recall | failed | 129 |
 | dupes | pending |  |
 | links | pending |  |
 | precision | pending |  |
 | report | pending |  |
 
+## Precision sample
+
+20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.
+
 ## Pipeline report
 
-Generated 2026-11-29 07:52 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage merge failed: fft-algorithm: only 7 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest**
+Generated 2026-11-29 08:05 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/fft-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Cyclotomic fast Fourier transform; Goertzel algorithm, Winograd FFT, Good-Thomas algorithm): the owner vets them
+- scripts/bank/obvious-draft/fft-algorithm.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
 
 ### Gates
 
 | gate | result | detail |
 |---|---|---|
-| filter kept | PASS | pass A kept 7, pass B kept 0 of 141 harvested lines |
-| answer count | WARN | 0 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | WARN | 0 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+| filter kept | PASS | pass A kept 16, pass B kept 15 of 231 harvested lines |
+| obvious coverage | PASS | 5/5 obvious answers accepted |
+| head recall | PASS | 58/58 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses: Good's algorithm (design/recall/fft-algorithm-probe.md) |
+| duplicates | WARN | 2 likely duplicate pairs: 'Bruun's FFT algorithm' duplicates 'Bruun's FFT'; 'Bailey's FFT algorithm' duplicates 'Bailey's FFT' |
+| link coverage | WARN | 11/57 answers have a verified link (19%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 19/20 with acceptable tier |
+| answer count | PASS | 57 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 0 | 0 |
-| Works on my machine | 0 | 0 |
-| Null pointer exception | 0 | 0 |
-| Memory leak | 0 | 0 |
-| Race condition | 0 | 0 |
-| Heisenbug | 0 | 0 |
-| Bit Flip | 0 | 0 |
+| Off-by-one | 3 | 3 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 7 | 7 |
+| Memory leak | 11 | 11 |
+| Race condition | 13 | 13 |
+| Heisenbug | 19 | 19 |
+| Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 7.
+Inbox (never accepted in play): 0.
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -79,15 +120,19 @@ Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose
 _Name an FFT algorithm_
 
 Works on my machine:
+- [ ] Goertzel algorithm
+- [ ] Bruun's FFT algorithm
+- [ ] Winograd FFT
 - [ ] Winograd
-- [ ] Rader
-- [ ] Bluestein
+- [ ] Good-Thomas algorithm
 - [ ] other: 
 
 Bit Flip:
-- [ ] Goertzel
-- [ ] Stockham
-- [ ] split-radix
+- [ ] Irrational base discrete weighted transform
+- [ ] Cyclotomic fast Fourier transform
+- [ ] Bailey's FFT algorithm
+- [ ] Bruun's FFT algorithm
+- [ ] Sliding DFT
 - [ ] other: 
 
 ```
@@ -96,15 +141,15 @@ Bit Flip:
 
 | stage | status | seconds |
 |---|---|---|
-| plan | done | 32 |
-| harvest | done | 13 |
-| filter | done | 19 |
+| plan | done | 33 |
+| harvest | done | 15 |
+| filter | done | 42 |
 | compare | done | 0 |
-| escalate | done | 9 |
-| merge | failed | 0 |
-| obvious | pending |  |
-| recall | pending |  |
-| dupes | pending |  |
-| links | pending |  |
-| precision | pending |  |
-| report | pending |  |
+| escalate | done | 19 |
+| merge | done | 7 |
+| obvious | done | 7 |
+| recall | done | 6 |
+| dupes | done | 0 |
+| links | done | 15 |
+| precision | done | 26 |
+| report | running |  |

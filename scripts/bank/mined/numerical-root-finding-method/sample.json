@@ -1,0 +1,106 @@
+[
+ {
+  "name": "Broyden's method",
+  "aliases": [
+   "broyden"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Wilf's global bisection algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "King's method",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Inverse quadratic interpolation",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Maehly's method",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TOMS 748",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Bus–Dekker method",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hansen–Sengupta method",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lehmer–Schur algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Interval Newton method",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Potra–Pták method",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Super-Halley method",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Jarratt's method",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Anderson acceleration",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Chebyshev–Halley methods",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Alefeld–Potra–Shi method",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Anderson–Björck method",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Samanskii's method",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Powell's dogleg method",
+  "aliases": [
+   "dogleg"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Chebyshev's method",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

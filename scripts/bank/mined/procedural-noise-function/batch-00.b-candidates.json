@@ -5,37 +5,35 @@
    "aliases": [],
    "judge": "off-by-one",
    "evidence": "Wikipedia Category:Noise (graphics): Perlin noise",
-   "why": "canonical gradient noise"
+   "why": "Canonical gradient noise family"
   },
   {
    "name": "Simplex noise",
-   "aliases": [
-    "Ashima simplex noise"
-   ],
-   "judge": "off-by-one",
-   "evidence": "Wikipedia Category:Noise (graphics): Simplex noise; ashima/webgl-noise/src",
-   "why": "simplex gradient noise family"
-  },
-  {
-   "name": "Value noise",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "Wikipedia Category:Noise (graphics): Value noise",
-   "why": "lattice value noise"
+   "evidence": "Wikipedia Category:Noise (graphics): Simplex noise",
+   "why": "Standard gradient noise successor to Perlin"
   },
   {
    "name": "Worley noise",
    "aliases": [],
    "judge": "off-by-one",
    "evidence": "Wikipedia Category:Noise (graphics): Worley noise",
-   "why": "cellular noise family"
+   "why": "Named cellular noise family"
+  },
+  {
+   "name": "Value noise",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Noise (graphics): Value noise",
+   "why": "Lattice value noise, early Perlin-style texture code"
   },
   {
    "name": "Gradient noise",
    "aliases": [],
    "judge": "leak",
    "evidence": "Wikipedia Category:Noise (graphics): Gradient noise",
-   "why": "generic gradient noise family"
+   "why": "Named gradient noise technique, less widely known"
   },
   {
    "name": "OpenSimplex noise",
@@ -44,24 +42,62 @@
    ],
    "judge": "npe",
    "evidence": "Wikipedia Category:Noise (graphics): OpenSimplex noise",
-   "why": "open successor to simplex"
+   "why": "Patent-free successor to simplex noise"
   },
   {
    "name": "Wavelet noise",
    "aliases": [],
    "judge": "npe",
    "evidence": "Wikipedia Category:Noise (graphics): Wavelet noise",
-   "why": "Cook and DeRose wavelet noise"
+   "why": "Named wavelet noise, Cook and DeRose technique"
   }
  ],
  "womm_candidates": [
-  "Value noise",
-  "Gradient noise",
-  "Simplex noise"
+  {
+   "name": "Value noise",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Noise (graphics): Value noise",
+   "why": "Feels obscure, but is common"
+  },
+  {
+   "name": "Gradient noise",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Noise (graphics): Gradient noise",
+   "why": "Sounds clever, is generic"
+  },
+  {
+   "name": "OpenSimplex noise",
+   "aliases": [
+    "OpenSimplex"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Noise (graphics): OpenSimplex noise",
+   "why": "Popular cliché pick for noise"
+  }
  ],
  "bitflip_candidates": [
-  "OpenSimplex noise",
-  "Wavelet noise",
-  "Worley noise"
+  {
+   "name": "Wavelet noise",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Noise (graphics): Wavelet noise",
+   "why": "Delightful deep cut, Cook and DeRose"
+  },
+  {
+   "name": "Gradient noise",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Noise (graphics): Gradient noise",
+   "why": "Deep cut, rarely named precisely"
+  },
+  {
+   "name": "Worley noise",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Noise (graphics): Worley noise",
+   "why": "Cellular noise, delightfully distinctive name"
+  }
  ]
 }

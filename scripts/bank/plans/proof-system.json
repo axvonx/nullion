@@ -1,0 +1,53 @@
+{
+ "heads": [
+  "calculus"
+ ],
+ "trees": [
+  "kernel",
+  "src/complexity-zoology"
+ ],
+ "wiki": [
+  "Category:Proof theory",
+  "Category:Proof assistants",
+  "Category:Proof theorists",
+  "Category:Mathematical proofs"
+ ],
+ "context": [
+  "logic",
+  "proof"
+ ],
+ "covers": {
+  "Hilbert-style calculi": [
+   "Category:Proof theory",
+   "Category:Proof theorists"
+  ],
+  "Natural deduction": [
+   "Category:Proof theory"
+  ],
+  "Sequent calculi": [
+   "Category:Proof theory"
+  ],
+  "Resolution and refutation": [
+   "Category:Proof theory",
+   "Category:Proof assistants"
+  ],
+  "Tableaux": [
+   "Category:Proof theory"
+  ],
+  "Type-theoretic and proof-assistant systems": [
+   "Category:Proof assistants",
+   "Category:Proof theory"
+  ],
+  "Algebraic and computational proof methods": [
+   "Category:Proof theory",
+   "Category:Mathematical proofs"
+  ],
+  "Proof-theoretic calculi for specific logics": [
+   "Category:Proof theory"
+  ],
+  "Frege-style and cut-free variants named in the literature, such as LK without cut and the cut-elimination-based systems of Gentzen": [
+   "kernel",
+   "src/complexity-zoology"
+  ]
+ }
+}

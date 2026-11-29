@@ -1,16 +1,17 @@
 {
  "womm_candidates": [
   "Worley noise",
+  "Wavelet noise",
+  "Simplex noise",
   "Value noise",
-  "OpenSimplex noise",
   "Gradient noise",
-  "Simplex noise"
+  "OpenSimplex noise"
  ],
  "bitflip_candidates": [
-  "Gabor noise",
-  "Wavelet noise",
-  "curl noise",
+  "Gradient noise",
+  "Value noise",
   "OpenSimplex noise",
+  "Wavelet noise",
   "Worley noise"
  ]
 }

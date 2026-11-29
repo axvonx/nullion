@@ -1,0 +1,12 @@
+--- haiku call, 7s, exit 0, prompt 5003 chars, stdout 587 chars
+[
+  {"name": "Cooley-Tukey", "aliases": ["Cooley-Tukey FFT", "Cooley Tukey", "Cooley-Tukey algorithm"], "tier": "off-by-one"},
+  {"name": "radix-2", "aliases": ["radix-2 FFT", "radix 2", "radix2 FFT"], "tier": "off-by-one"},
+  {"name": "Bluestein", "aliases": ["Bluestein's algorithm", "Bluestein FFT", "Bluestein's FFT"], "tier": "off-by-one"},
+  {"name": "Good-Thomas", "aliases": ["Good-Thomas algorithm", "Good-Thomas FFT", "prime-factor algorithm"], "tier": "npe"},
+  {"name": "Winograd", "aliases": ["Winograd FFT", "WFTA", "Winograd Fourier transform algorithm"], "tier": "npe"}
+]
+stderr: usage: 3244 in, 1313 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py fft-algorithm  [0s, exit 0]
+fft-algorithm: 7 aliases, 0 new answers, 0 promoted from the Inbox
+

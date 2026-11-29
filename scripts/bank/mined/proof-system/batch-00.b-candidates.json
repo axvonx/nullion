@@ -1,0 +1,193 @@
+{
+ "proof-system": [
+  {
+   "name": "Hilbert system",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Hilbert system",
+   "why": "Classic axiomatic proof calculus"
+  },
+  {
+   "name": "Resolution",
+   "aliases": [
+    "Resolution (logic)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Resolution (logic)",
+   "why": "Foundational refutation calculus"
+  },
+  {
+   "name": "Natural deduction",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Natural deduction",
+   "why": "Standard intro-logic proof style"
+  },
+  {
+   "name": "Sequent calculus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sequent calculus",
+   "why": "Gentzen-style proof calculus family"
+  },
+  {
+   "name": "Separation logic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Separation logic",
+   "why": "Heap-reasoning proof calculus"
+  },
+  {
+   "name": "SLD resolution",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SLD resolution",
+   "why": "Logic programming proof procedure"
+  },
+  {
+   "name": "Agda",
+   "aliases": [
+    "Agda (programming language)"
+   ],
+   "judge": "leak",
+   "evidence": "Agda (programming language)",
+   "why": "Dependently typed proof system"
+  },
+  {
+   "name": "Principia Mathematica",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Principia Mathematica",
+   "why": "Historical formal logical system"
+  },
+  {
+   "name": "Method of analytic tableaux",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Method of analytic tableaux",
+   "why": "Refutation-based tableau proof method"
+  },
+  {
+   "name": "Linear logic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Linear logic",
+   "why": "Girard's resource-sensitive sequent calculus"
+  },
+  {
+   "name": "HOL Light",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HOL Light",
+   "why": "Minimal higher-order logic kernel"
+  },
+  {
+   "name": "KeY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KeY",
+   "why": "Dynamic logic calculus for Java"
+  },
+  {
+   "name": "Proof net",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Proof net",
+   "why": "Graph-based linear logic proofs"
+  },
+  {
+   "name": "Nested sequent calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nested sequent calculus",
+   "why": "Tree-structured sequent generalization"
+  },
+  {
+   "name": "Hypersequent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hypersequent",
+   "why": "Multi-sequent substructural calculus"
+  },
+  {
+   "name": "Cirquent calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cirquent calculus",
+   "why": "Circuit-based proof calculus"
+  },
+  {
+   "name": "Pure type system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pure type system",
+   "why": "Generalized typed lambda calculus family"
+  },
+  {
+   "name": "System U",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "System U",
+   "why": "Girard's paradoxical type system"
+  },
+  {
+   "name": "Lambda-mu calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lambda-mu calculus",
+   "why": "Classical lambda calculus with control"
+  },
+  {
+   "name": "Epsilon calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Epsilon calculus",
+   "why": "Hilbert's epsilon-operator formal system"
+  },
+  {
+   "name": "Implicational propositional calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Implicational propositional calculus",
+   "why": "Axiomatic implication-only calculus"
+  },
+  {
+   "name": "Propositional proof system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Propositional proof system",
+   "why": "Complexity-theory proof system notion"
+  },
+  {
+   "name": "Model elimination",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Model elimination",
+   "why": "Loveland's model-based refutation procedure"
+  },
+  {
+   "name": "Automath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Automath",
+   "why": "de Bruijn's historical proof language"
+  },
+  {
+   "name": "Primitive recursive functional",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Primitive recursive functional",
+   "why": "Gödel's system T for arithmetic"
+  }
+ ],
+ "womm_candidates": [
+  "Linear logic",
+  "Separation logic",
+  "System U"
+ ],
+ "bitflip_candidates": [
+  "Cirquent calculus",
+  "Epsilon calculus",
+  "Model elimination"
+ ]
+}

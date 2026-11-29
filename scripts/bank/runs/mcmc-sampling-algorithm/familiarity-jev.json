@@ -1,0 +1,250 @@
+{
+ "Metropolis": {
+  "score": 3.15,
+  "confidence": 0.6
+ },
+ "Swendsen-Wang": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Metropolis-Hastings": {
+  "score": 2.8,
+  "confidence": 0.51
+ },
+ "Gibbs sampling": {
+  "score": 2.73,
+  "confidence": 0.56
+ },
+ "Hamiltonian Monte Carlo": {
+  "score": 2.52,
+  "confidence": 0.65
+ },
+ "No-U-Turn Sampler": {
+  "score": 2.12,
+  "confidence": 0.67
+ },
+ "slice sampling": {
+  "score": 1.73,
+  "confidence": 0.7
+ },
+ "elliptical slice sampling": {
+  "score": 0.68,
+  "confidence": 0.75
+ },
+ "parallel tempering": {
+  "score": 1.59,
+  "confidence": 0.68
+ },
+ "Metropolis-within-Gibbs": {
+  "score": 1.11,
+  "confidence": 0.71
+ },
+ "Random-scan Gibbs": {
+  "score": 0.88,
+  "confidence": 0.73
+ },
+ "Collapsed Gibbs": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Stretch move": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Metropolis-adjusted Langevin algorithm": {
+  "score": 1.16,
+  "confidence": 0.78
+ },
+ "Riemannian HMC": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "dynamic HMC": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Heat-bath": {
+  "score": 1.19,
+  "confidence": 0.73
+ },
+ "Independence sampler": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "Unadjusted Langevin algorithm": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "Differential evolution MCMC": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "Adaptive Metropolis": {
+  "score": 1.24,
+  "confidence": 0.74
+ },
+ "DRAM": {
+  "score": 1.35,
+  "confidence": 0.58
+ },
+ "Delayed-rejection Metropolis-Hastings": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Adaptive Hamiltonian Monte Carlo": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "Blocked Gibbs sampler": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "Overrelaxation": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "random-walk Metropolis": {
+  "score": 2.0,
+  "confidence": 0.64
+ },
+ "MCLMC": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "coupled HMC": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "GHMC": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "multiple-try Metropolis": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "GIST": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Wolff cluster algorithm": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "Particle Gibbs": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Stochastic gradient Langevin dynamics": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "Simulated tempering": {
+  "score": 0.93,
+  "confidence": 0.78
+ },
+ "Pseudo-marginal Metropolis-Hastings": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Chromatic Gibbs sampler": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Ensemble slice sampling": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Stepping-out slice sampling": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Metropolis-coupled MCMC": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "Stochastic gradient Hamiltonian Monte Carlo": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "Robust adaptive Metropolis": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Demon algorithm": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "Barker proposal": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "periodic orbital MCMC": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "Tempered transitions": {
+  "score": 0.76,
+  "confidence": 0.73
+ },
+ "Birth-death MCMC": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "Multicanonical sampling": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Worm algorithm": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Exchange algorithm": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "Data augmentation": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "Equi-energy sampler": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Stochastic gradient Nose-Hoover thermostat": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "Bouncy particle sampler": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Zig-zag sampler": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Adaptive direction sampling": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Stochastic approximation Monte Carlo": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Transition-matrix Monte Carlo": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Houdayer cluster move": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "1/t Wang-Landau": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Jump-diffusion MCMC": {
+  "score": 0.36,
+  "confidence": 0.83
+ }
+}

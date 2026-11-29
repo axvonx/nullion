@@ -1,0 +1,559 @@
+[
+ {
+  "name": "Cooley-Tukey FFT",
+  "aliases": [
+   "Cooley-Tukey",
+   "Cooley Tukey",
+   "CT FFT",
+   "Cooley-Tukey algorithm"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "common"
+ },
+ {
+  "name": "radix-2 FFT",
+  "aliases": [
+   "radix 2 FFT",
+   "radix-2 Cooley-Tukey",
+   "binary FFT"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "common"
+ },
+ {
+  "name": "radix-4 FFT",
+  "aliases": [
+   "radix 4 FFT",
+   "radix-4 algorithm"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "common"
+ },
+ {
+  "name": "split-radix FFT",
+  "aliases": [
+   "split radix FFT",
+   "SRFFT",
+   "split-radix algorithm"
+  ],
+  "sub_kind": "split-radix",
+  "depth": "common"
+ },
+ {
+  "name": "Bluestein's algorithm",
+  "aliases": [
+   "Bluestein",
+   "Bluestein FFT",
+   "Bluestein chirp z-transform"
+  ],
+  "sub_kind": "Bluestein",
+  "depth": "common"
+ },
+ {
+  "name": "Rader's algorithm",
+  "aliases": [
+   "Rader",
+   "Rader FFT",
+   "Rader's FFT"
+  ],
+  "sub_kind": "Rader",
+  "depth": "common"
+ },
+ {
+  "name": "Good-Thomas algorithm",
+  "aliases": [
+   "Good-Thomas",
+   "Good Thomas FFT",
+   "Good's prime factor algorithm",
+   "PFA"
+  ],
+  "sub_kind": "prime-factor",
+  "depth": "common"
+ },
+ {
+  "name": "Winograd FFT",
+  "aliases": [
+   "WFTA",
+   "Winograd Fourier transform",
+   "Winograd FFT algorithm"
+  ],
+  "sub_kind": "Winograd",
+  "depth": "common"
+ },
+ {
+  "name": "mixed-radix FFT",
+  "aliases": [
+   "mixed radix FFT",
+   "mixed-radix Cooley-Tukey"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "common"
+ },
+ {
+  "name": "decimation-in-time FFT",
+  "aliases": [
+   "DIT FFT",
+   "DIT",
+   "decimation in time"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "common"
+ },
+ {
+  "name": "decimation-in-frequency FFT",
+  "aliases": [
+   "DIF FFT",
+   "DIF",
+   "decimation in frequency",
+   "Sande-Tukey"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "common"
+ },
+ {
+  "name": "radix-8 FFT",
+  "aliases": [
+   "radix 8 FFT",
+   "radix-8"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "common"
+ },
+ {
+  "name": "FFTW",
+  "aliases": [
+   "Fastest Fourier Transform in the West",
+   "FFTW3"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "common"
+ },
+ {
+  "name": "Goertzel algorithm",
+  "aliases": [
+   "Goertzel",
+   "Goertzel's algorithm",
+   "Goertzel filter"
+  ],
+  "sub_kind": "Bruun and Goertzel",
+  "depth": "common"
+ },
+ {
+  "name": "real FFT",
+  "aliases": [
+   "real-valued FFT",
+   "RFFT",
+   "real-FFT packing"
+  ],
+  "sub_kind": "pruned and real-input",
+  "depth": "common"
+ },
+ {
+  "name": "Stockham FFT",
+  "aliases": [
+   "Stockham autosort FFT",
+   "autosort FFT",
+   "Stockham"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "mid"
+ },
+ {
+  "name": "Pease FFT",
+  "aliases": [
+   "Pease algorithm",
+   "constant geometry FFT"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "mid"
+ },
+ {
+  "name": "prime-factor FFT",
+  "aliases": [
+   "PFA",
+   "prime factor algorithm",
+   "PFA FFT"
+  ],
+  "sub_kind": "prime-factor",
+  "depth": "mid"
+ },
+ {
+  "name": "Winograd Fourier transform algorithm",
+  "aliases": [
+   "WFTA",
+   "Winograd FFT"
+  ],
+  "sub_kind": "Winograd",
+  "depth": "mid"
+ },
+ {
+  "name": "radix-16 FFT",
+  "aliases": [
+   "radix 16 FFT"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "mid"
+ },
+ {
+  "name": "radix-3 FFT",
+  "aliases": [
+   "radix 3 FFT"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "mid"
+ },
+ {
+  "name": "Yavne's algorithm",
+  "aliases": [
+   "Yavne FFT",
+   "Yavne split-radix"
+  ],
+  "sub_kind": "split-radix",
+  "depth": "mid"
+ },
+ {
+  "name": "Duhamel-Hollmann algorithm",
+  "aliases": [
+   "Duhamel Hollmann",
+   "split-radix Duhamel-Hollmann"
+  ],
+  "sub_kind": "split-radix",
+  "depth": "mid"
+ },
+ {
+  "name": "Schönhage-Strassen transform",
+  "aliases": [
+   "Schonhage-Strassen",
+   "SSA",
+   "Schonhage-Strassen FFT"
+  ],
+  "sub_kind": "number-theoretic",
+  "depth": "mid"
+ },
+ {
+  "name": "number theoretic transform",
+  "aliases": [
+   "NTT",
+   "number-theoretic FFT"
+  ],
+  "sub_kind": "number-theoretic",
+  "depth": "mid"
+ },
+ {
+  "name": "Nussbaumer's transform",
+  "aliases": [
+   "Nussbaumer polynomial transform",
+   "polynomial transform"
+  ],
+  "sub_kind": "number-theoretic",
+  "depth": "mid"
+ },
+ {
+  "name": "Bruun's FFT",
+  "aliases": [
+   "Bruun algorithm",
+   "Bruun's algorithm"
+  ],
+  "sub_kind": "Bruun and Goertzel",
+  "depth": "mid"
+ },
+ {
+  "name": "pruned FFT",
+  "aliases": [
+   "pruned FFT algorithm",
+   "pruning FFT"
+  ],
+  "sub_kind": "pruned and real-input",
+  "depth": "mid"
+ },
+ {
+  "name": "real-FFT packing trick",
+  "aliases": [
+   "real FFT packing",
+   "two-for-one FFT"
+  ],
+  "sub_kind": "pruned and real-input",
+  "depth": "mid"
+ },
+ {
+  "name": "six-step FFT",
+  "aliases": [
+   "six-step algorithm",
+   "six step FFT",
+   "Bailey's six-step"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "mid"
+ },
+ {
+  "name": "four-step FFT",
+  "aliases": [
+   "four step FFT",
+   "four-step algorithm"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "mid"
+ },
+ {
+  "name": "vector-radix FFT",
+  "aliases": [
+   "vector radix FFT",
+   "multidimensional radix-2 FFT"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "mid"
+ },
+ {
+  "name": "Chirp z-transform",
+  "aliases": [
+   "CZT",
+   "chirp-z transform",
+   "chirp z transform"
+  ],
+  "sub_kind": "Bluestein",
+  "depth": "mid"
+ },
+ {
+  "name": "Gentleman-Sande FFT",
+  "aliases": [
+   "Gentleman Sande",
+   "GS FFT"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "mid"
+ },
+ {
+  "name": "Rader-Brenner algorithm",
+  "aliases": [
+   "Rader Brenner",
+   "Brenner algorithm"
+  ],
+  "sub_kind": "Rader",
+  "depth": "mid"
+ },
+ {
+  "name": "radix-5 FFT",
+  "aliases": [
+   "radix 5 FFT"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "mid"
+ },
+ {
+  "name": "radix-7 FFT",
+  "aliases": [
+   "radix 7 FFT"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "mid"
+ },
+ {
+  "name": "Good-Thomas index map",
+  "aliases": [
+   "Good index map",
+   "CRT index map",
+   "Good-Thomas mapping"
+  ],
+  "sub_kind": "prime-factor",
+  "depth": "mid"
+ },
+ {
+  "name": "Good's algorithm",
+  "aliases": [
+   "Good's FFT",
+   "I.J. Good FFT"
+  ],
+  "sub_kind": "prime-factor",
+  "depth": "deep"
+ },
+ {
+  "name": "conjugate-pair split-radix FFT",
+  "aliases": [
+   "conjugate pair FFT",
+   "CPFFT"
+  ],
+  "sub_kind": "split-radix",
+  "depth": "deep"
+ },
+ {
+  "name": "modified split-radix FFT",
+  "aliases": [
+   "MSRFFT",
+   "modified SRFFT"
+  ],
+  "sub_kind": "split-radix",
+  "depth": "deep"
+ },
+ {
+  "name": "Fermat number transform",
+  "aliases": [
+   "FNT",
+   "Fermat NTT"
+  ],
+  "sub_kind": "number-theoretic",
+  "depth": "deep"
+ },
+ {
+  "name": "Mersenne number transform",
+  "aliases": [
+   "MNT",
+   "Mersenne NTT"
+  ],
+  "sub_kind": "number-theoretic",
+  "depth": "deep"
+ },
+ {
+  "name": "Korn-Lambiotte FFT",
+  "aliases": [
+   "Korn Lambiotte",
+   "Korn-Lambiotte algorithm"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "deep"
+ },
+ {
+  "name": "Singleton FFT",
+  "aliases": [
+   "Singleton algorithm",
+   "Singleton mixed-radix FFT"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "deep"
+ },
+ {
+  "name": "Temperton FFT",
+  "aliases": [
+   "Temperton self-sorting FFT",
+   "self-sorting mixed-radix FFT"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "deep"
+ },
+ {
+  "name": "Glassman FFT",
+  "aliases": [
+   "Glassman's general N FFT",
+   "general N FFT"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "deep"
+ },
+ {
+  "name": "Sorensen real-valued FFT",
+  "aliases": [
+   "Sorensen real FFT",
+   "Sorensen-Jones-Heideman-Burrus FFT"
+  ],
+  "sub_kind": "pruned and real-input",
+  "depth": "deep"
+ },
+ {
+  "name": "Bailey's FFT",
+  "aliases": [
+   "Bailey four-step",
+   "Bailey FFT"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "deep"
+ },
+ {
+  "name": "radix-2^2 FFT",
+  "aliases": [
+   "radix-22 FFT",
+   "radix 2^2 FFT",
+   "Bi-Jones radix-2^2"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "deep"
+ },
+ {
+  "name": "Danielson-Lanczos algorithm",
+  "aliases": [
+   "Danielson-Lanczos lemma",
+   "Danielson Lanczos FFT"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "deep"
+ },
+ {
+  "name": "cyclotomic FFT",
+  "aliases": [
+   "cyclotomic FFT algorithm",
+   "Silverman cyclotomic FFT"
+  ],
+  "sub_kind": "Winograd",
+  "depth": "deep"
+ },
+ {
+  "name": "Kolba-Parks FFT",
+  "aliases": [
+   "Kolba Parks",
+   "Kolba-Parks prime factor FFT"
+  ],
+  "sub_kind": "prime-factor",
+  "depth": "deep"
+ },
+ {
+  "name": "Johnson-Burrus FFT",
+  "aliases": [
+   "Johnson-Burrus modules",
+   "Johnson Burrus DFT modules"
+  ],
+  "sub_kind": "Winograd",
+  "depth": "deep"
+ },
+ {
+  "name": "chirp transform algorithm",
+  "aliases": [
+   "CTA",
+   "Rabiner-Schafer-Rader algorithm"
+  ],
+  "sub_kind": "Bluestein",
+  "depth": "deep"
+ },
+ {
+  "name": "Gauss FFT",
+  "aliases": [
+   "Gauss's algorithm",
+   "Gauss FFT method"
+  ],
+  "sub_kind": "Cooley-Tukey",
+  "depth": "deep"
+ },
+ {
+  "name": "radix-4 Stockham FFT",
+  "aliases": [
+   "radix-4 Stockham autosort",
+   "Stockham radix-4"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "deep"
+ },
+ {
+  "name": "Nussbaumer-Quandalle polynomial transform",
+  "aliases": [
+   "Nussbaumer-Quandalle transform",
+   "fast polynomial transform"
+  ],
+  "sub_kind": "number-theoretic",
+  "depth": "deep"
+ },
+ {
+  "name": "FFTW codelets",
+  "aliases": [
+   "FFTW codelet",
+   "codelets"
+  ],
+  "sub_kind": "radix-n families",
+  "depth": "deep"
+ },
+ {
+  "name": "Pollard's finite-field FFT",
+  "aliases": [
+   "Pollard FFT",
+   "Pollard number-theoretic transform"
+  ],
+  "sub_kind": "number-theoretic",
+  "depth": "deep"
+ }
+]

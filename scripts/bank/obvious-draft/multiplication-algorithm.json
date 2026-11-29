@@ -1,0 +1,50 @@
+[
+ {
+  "name": "long multiplication",
+  "aliases": [
+   "long multiplication",
+   "column multiplication",
+   "grade-school multiplication"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Karatsuba",
+  "aliases": [
+   "Karatsuba algorithm",
+   "Karatsuba multiplication",
+   "Karatsuba method"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Booth's algorithm",
+  "aliases": [
+   "Booth algorithm",
+   "Booth multiplication",
+   "Booth's multiplication",
+   "Booth recoding"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Russian peasant multiplication",
+  "aliases": [
+   "Russian peasant",
+   "peasant multiplication",
+   "Russian multiplication",
+   "doubling and halving"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Toom-Cook",
+  "aliases": [
+   "Toom-Cook multiplication",
+   "Toom–Cook multiplication",
+   "Toom-3",
+   "Toom Cook"
+  ],
+  "tier": "npe"
+ }
+]

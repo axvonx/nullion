@@ -1,0 +1,102 @@
+{
+ "Russian peasant multiplication": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Folk doubling-and-halving method, named in the In list and the grade-school sub-kind."
+ },
+ "Mitchell's logarithmic multiplier": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named approximate logarithmic multiplication method from the arithmetic literature; specialist-level tier fits."
+ },
+ "Winograd polynomial multiplication": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Winograd's minimal-multiplication polynomial method is a named kind; deep-internals tier fits."
+ },
+ "FOIL method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Textbook hand method for multiplying binomials, covered by the grade-school sub-kind; everyone knows it, so off-by-one fits."
+ },
+ "Bit-serial multiplier": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named hardware multiplier design; specialist tier fits."
+ },
+ "Winograd's inner-product trick": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Winograd's 1968 trick reduces multiplications in matrix/inner-product computation. Matrix multiplication is Out of scope."
+ },
+ "Comba multiplication": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named product-scanning method for multiprecision multiplication (Comba); deep-internals tier fits."
+ },
+ "Iterative logarithmic multiplier": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named iterative logarithmic multiplier design from hardware literature; deep tier fits."
+ },
+ "Massey–Omura multiplier": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named finite-field (normal-basis) multiplier; the In list covers field elements, and the deep tier fits."
+ },
+ "Modified Booth encoding": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named radix-4 Booth recoding variant, a distinct name from Booth's algorithm and in scope as Booth recoding; domain-specialist leak tier fits."
+ },
+ "Montgomery reduction": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named REDC-style modular method. It is closely tied to Montgomery multiplication but is not a case, inflection or punctuation variant, so it is kept; domain-level tier fits."
+ },
+ "CORDIC-based multiplication": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Descriptive phrase for applying CORDIC to multiplication, not an established named kind. Unsure it exists as a named method, so it is rejected."
+ },
+ "Ethiopian multiplication": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named ancient/folk doubling method in the In list and the grade-school sub-kind; leak tier fits."
+ },
+ "Brickell's modular multiplication": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named modular multiplication method (Brickell); deep-internals tier fits."
+ },
+ "Shoup multiplication": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named precomputed-quotient modular multiplication (Shoup's method); deep tier fits."
+ },
+ "Carry-save multiplier": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named hardware multiplier design built on carry-save adders; specialist tier fits."
+ },
+ "Truncated FFT multiplication": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named transform-based multiplication (van der Hoeven's truncated FFT) in the transform and polynomial sub-kind; deep tier fits."
+ },
+ "Toom-4": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named member of the Toom-Cook family, parallel to Toom-3 in the scope; specialist tier fits."
+ },
+ "Shift-and-add multiplication": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named generic hardware and software method for binary multiplication; widely known, so NPE tier fits."
+ },
+ "Toom-2.5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Toom-Cook variant from the literature (Bodrato's Toom-2.5); specialist tier fits."
+ }
+}

@@ -1,14 +1,80 @@
 [
  {
-  "name": "expander walk sampling",
+  "name": "adjusted MCLMC",
   "a": {
-   "name": "expander walk sampling",
+   "name": "adjusted MCLMC",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Wikipedia Category:Sampling (statistics): Expander walk sampling",
-   "why": "random-walk-on-expanders sampler that only theory-of-computing people use"
+   "evidence": "blackjax-devs/blackjax/blackjax/mcmc: \"adjusted_mclmc\"",
+   "why": "Metropolis-adjusted MCLMC variant"
   },
   "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dynamic HMC",
+  "a": {
+   "name": "dynamic HMC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "blackjax-devs/blackjax/blackjax/mcmc: \"dynamic_hmc\"",
+   "why": "HMC with dynamic trajectory length"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GIST",
+  "a": {
+   "name": "GIST",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "blackjax-devs/blackjax/blackjax/mcmc: \"gist\"",
+   "why": "gradient-informed sampling kernel in blackjax"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Coupling from the past",
+  "a": {
+   "name": "Coupling from the past",
+   "aliases": [
+    "CFTP"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Markov chain Monte Carlo: \"Coupling from the past\"",
+   "why": "exact sampler built on coupled Markov chains"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Barker proposal",
+  "a": null,
+  "b": {
+   "name": "Barker proposal",
+   "aliases": [
+    "barker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "blackjax mcmc: barker",
+   "why": "Barker-acceptance sampler, deep internals only"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "periodic orbital MCMC",
+  "a": null,
+  "b": {
+   "name": "periodic orbital MCMC",
+   "aliases": [
+    "periodic_orbital"
+   ],
+   "judge": "heisenbug",
+   "evidence": "blackjax mcmc: periodic_orbital",
+   "why": "Periodic-orbit trajectory sampler, deep cut"
+  },
   "batch": "batch-00.txt"
  }
 ]

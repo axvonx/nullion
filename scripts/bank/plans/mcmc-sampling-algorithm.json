@@ -4,16 +4,23 @@
    "repo": "tensorflow/probability",
    "path": "tensorflow_probability/python/mcmc",
    "type": "file"
+  },
+  {
+   "repo": "blackjax-devs/blackjax",
+   "path": "blackjax/mcmc",
+   "type": "file"
   }
  ],
  "wiki": [
   "Category:Gibbs family",
   "Category:Sampling (statistics)",
-  "Category:Sampling techniques"
+  "Category:Sampling techniques",
+  "Category:Markov chain Monte Carlo"
  ],
  "covers": {
   "Metropolis family": [
    "tensorflow/probability/tensorflow_probability/python/mcmc",
+   "blackjax-devs/blackjax/blackjax/mcmc",
    "Category:Sampling (statistics)"
   ],
   "Gibbs family": [
@@ -21,24 +28,29 @@
    "tensorflow/probability/tensorflow_probability/python/mcmc"
   ],
   "Gradient-based": [
-   "tensorflow/probability/tensorflow_probability/python/mcmc"
+   "tensorflow/probability/tensorflow_probability/python/mcmc",
+   "blackjax-devs/blackjax/blackjax/mcmc"
   ],
   "Slice and auxiliary-variable": [
    "tensorflow/probability/tensorflow_probability/python/mcmc",
+   "blackjax-devs/blackjax/blackjax/mcmc",
    "Category:Sampling techniques"
   ],
   "Population and tempering": [
-   "tensorflow/probability/tensorflow_probability/python/mcmc"
+   "tensorflow/probability/tensorflow_probability/python/mcmc",
+   "blackjax-devs/blackjax/blackjax/mcmc"
   ],
   "Adaptive": [
-   "tensorflow/probability/tensorflow_probability/python/mcmc"
+   "tensorflow/probability/tensorflow_probability/python/mcmc",
+   "blackjax-devs/blackjax/blackjax/mcmc"
   ],
   "Physics and lattice": [
    "Category:Sampling techniques",
-   "Category:Sampling (statistics)"
+   "Category:Markov chain Monte Carlo"
   ],
   "Trans-dimensional": [
-   "tensorflow/probability/tensorflow_probability/python/mcmc"
+   "tensorflow/probability/tensorflow_probability/python/mcmc",
+   "Category:Markov chain Monte Carlo"
   ]
  },
  "context": [

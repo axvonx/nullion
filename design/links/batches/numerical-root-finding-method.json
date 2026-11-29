@@ -1,0 +1,337 @@
+{
+ "id": "numerical-root-finding-method",
+ "prompt": "Name a numerical root-finding method",
+ "accepts": "Any named iterative method for finding roots of scalar equations or polynomials.",
+ "answers": [
+  {
+   "name": "Brent's method",
+   "aliases": [
+    "Brent method",
+    "Brent's algorithm",
+    "Brent's root-finding method",
+    "brent"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Laguerre's method",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Durand–Kerner method",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Jenkins–Traub algorithm",
+   "aliases": [
+    "Jenkins-Traub"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Bisection method",
+   "aliases": [
+    "bisection",
+    "bisection algorithm",
+    "interval halving"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Newton's method",
+   "aliases": [
+    "Newton-Raphson method",
+    "Newton-Raphson"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Secant method",
+   "aliases": [
+    "secant",
+    "secant iteration"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "False position method",
+   "aliases": [
+    "Regula falsi",
+    "falsepos",
+    "false position",
+    "method of false position"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Ridders' method",
+   "aliases": [
+    "Ridders' algorithm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Muller's method",
+   "aliases": [
+    "Muller method",
+    "Muller's iteration"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Steffensen's method",
+   "aliases": [
+    "Steffenson",
+    "Steffensen method",
+    "Steffensen's iteration"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Fixed-point iteration",
+   "aliases": [
+    "fixed-point method"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Illinois algorithm",
+   "aliases": [
+    "Illinois method",
+    "modified regula falsi"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Halley's method",
+   "aliases": [
+    "Halley method",
+    "Halley's iteration"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Aberth method",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bairstow's method",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Quasi-Newton method",
+   "aliases": [
+    "quasi-Newton"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Newton's method for systems",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Chandrupatla's method",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Broyden's method",
+   "aliases": [
+    "broyden"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Powell's dogleg method",
+   "aliases": [
+    "dogleg"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Newton–Krylov method",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Inverse quadratic interpolation",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Anderson acceleration",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "TOMS 748",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Pegasus method",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Chebyshev's method",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Aitken's delta-squared process",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Ostrowski's method",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Anderson–Björck method",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Dekker's method",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Interval Newton method",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Halley's method for systems",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Householder's method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lehmer–Schur algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Graeffe's method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bernoulli's method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sidi's generalized secant method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ITP method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Wilf's global bisection algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Schröder's method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "rtsafe",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kung–Traub method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Jarratt's method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Alefeld–Potra–Shi method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Super-Halley method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chebyshev–Halley methods",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Wegstein's method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "King's method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Potra–Pták method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lehmer's method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Maehly's method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Krawczyk method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hansen–Sengupta method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bus–Dekker method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Samanskii's method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Splitting circle method",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

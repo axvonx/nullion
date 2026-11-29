@@ -1,0 +1,113 @@
+[
+ {
+  "name": "Hamiltonian Monte Carlo",
+  "aliases": [
+   "HMC",
+   "Hybrid Monte Carlo",
+   "Hamiltonian MC"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Random-scan Gibbs",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "random-walk Metropolis",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Wolff cluster algorithm",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Independence sampler",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "elliptical slice sampling",
+  "aliases": [
+   "elliptical_slice"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Metropolis-coupled MCMC",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Jump-diffusion MCMC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gibbs sampling",
+  "aliases": [
+   "Gibbs sampler",
+   "Gibbs"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Delayed-rejection Metropolis-Hastings",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Adaptive Metropolis",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Stochastic gradient Nose-Hoover thermostat",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Swendsen-Wang",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Stepping-out slice sampling",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Exchange algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Transition-matrix Monte Carlo",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ensemble slice sampling",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Riemannian HMC",
+  "aliases": [
+   "RMHMC"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Multicanonical sampling",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Robust adaptive Metropolis",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

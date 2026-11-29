@@ -2,13 +2,19 @@
  "mcmc-sampling-algorithm": [
   {
    "name": "Metropolis-Hastings",
+   "aliases": [
+    "Metropolis–Hastings algorithm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Gibbs sampling",
    "aliases": [],
    "judge": "off-by-one"
   },
   {
    "name": "Hamiltonian Monte Carlo",
    "aliases": [
-    "hmc",
     "HMC"
    ],
    "judge": "off-by-one"
@@ -16,8 +22,30 @@
   {
    "name": "No-U-Turn Sampler",
    "aliases": [
-    "nuts",
-    "NUTS"
+    "NUTS",
+    "nuts"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "slice sampling",
+   "aliases": [
+    "slice_sampler_kernel"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "reversible-jump MCMC",
+   "aliases": [
+    "RJMCMC",
+    "reversible-jump Markov chain Monte Carlo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "elliptical slice sampling",
+   "aliases": [
+    "elliptical_slice"
    ],
    "judge": "npe"
   },
@@ -27,21 +55,6 @@
    "judge": "leak"
   },
   {
-   "name": "replica exchange",
-   "aliases": [
-    "replica_exchange_mc",
-    "replica exchange MC"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "slice sampling",
-   "aliases": [
-    "slice sampler"
-   ],
-   "judge": "npe"
-  },
-  {
    "name": "Metropolis-adjusted Langevin algorithm",
    "aliases": [
     "MALA"
@@ -49,12 +62,59 @@
    "judge": "leak"
   },
   {
-   "name": "Preconditioned Crank–Nicolson algorithm",
+   "name": "parallel tempering",
    "aliases": [
-    "Preconditioned Crank-Nicolson algorithm",
+    "replica exchange",
+    "replica exchange MC",
+    "replica_exchange_mc"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Riemannian HMC",
+   "aliases": [
+    "RMHMC",
+    "rmhmc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MCLMC",
+   "aliases": [
+    "adjusted MCLMC",
+    "adjusted_mclmc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "coupled HMC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GHMC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "multiple-try Metropolis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "preconditioned Crank–Nicolson algorithm",
+   "aliases": [
     "pCN"
    ],
    "judge": "race"
+  },
+  {
+   "name": "Wang-Landau algorithm",
+   "aliases": [
+    "Wang and Landau algorithm",
+    "Wang-Landau"
+   ],
+   "judge": "heisenbug"
   },
   {
    "name": "Demon algorithm",

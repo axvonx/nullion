@@ -1,78 +1,154 @@
 {
  "fft-algorithm": [
   {
-   "name": "radix-2",
+   "name": "Cooley-Tukey",
    "aliases": [
-    "radix-2 FFT"
+    "Cooley–Tukey FFT algorithm"
    ],
    "judge": "off-by-one",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "radix-2 FFT family named in several source trees"
+   "evidence": "Cooley–Tukey FFT algorithm (## source: Wikipedia Category:Fast Fourier transforms)",
+   "why": "original radix-2 FFT of 1965 and its mixed-radix generalisation"
   },
   {
-   "name": "split-radix",
+   "name": "radix-2 FFT",
    "aliases": [
-    "split-radix FFT"
+    "radix-2"
    ],
    "judge": "off-by-one",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "named split-radix FFT (Yavne/Duhamel-Hollmann) appearing in source trees"
+   "evidence": "radix-2 (## source: src/llvm head nouns)",
+   "why": "the basic power-of-two decimation FFT"
   },
   {
-   "name": "Bluestein",
+   "name": "split-radix FFT",
    "aliases": [
-    "Bluestein's algorithm"
+    "Split-radix FFT algorithm"
    ],
    "judge": "off-by-one",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "chirp z-transform algorithm for arbitrary lengths"
+   "evidence": "Split-radix FFT algorithm (## source: Wikipedia Category:Fast Fourier transforms)",
+   "why": "Yavne/Duhamel-Hollmann split-radix algorithm"
   },
   {
-   "name": "Rader",
+   "name": "Bluestein's algorithm",
    "aliases": [
-    "Rader's algorithm"
+    "Bluestein FFT",
+    "chirp z-transform"
    ],
    "judge": "off-by-one",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "prime-length DFT reducing to cyclic convolution"
+   "evidence": "bluestein (## source: FFTW/fftw3/dft (file names))",
+   "why": "chirp z-transform FFT that handles arbitrary lengths"
   },
   {
-   "name": "Winograd",
+   "name": "Rader's algorithm",
+   "aliases": [
+    "Rader's FFT algorithm"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Rader's FFT algorithm (## source: Wikipedia Category:Fast Fourier transforms)",
+   "why": "prime-length DFT reduced to cyclic convolution"
+  },
+  {
+   "name": "Stockham autosort FFT",
+   "aliases": [
+    "Stockham algorithm"
+   ],
+   "judge": "npe",
+   "evidence": "Stockham (## source: src/linux head nouns)",
+   "why": "out-of-place autosorting FFT that avoids bit reversal"
+  },
+  {
+   "name": "Good-Thomas algorithm",
+   "aliases": [
+    "Prime-factor FFT algorithm",
+    "prime-factor FFT"
+   ],
+   "judge": "npe",
+   "evidence": "Prime-factor FFT algorithm (## source: Wikipedia Category:Fast Fourier transforms)",
+   "why": "CRT index-map FFT for lengths with coprime factors"
+  },
+  {
+   "name": "Winograd FFT",
    "aliases": [
     "Winograd Fourier transform algorithm"
    ],
    "judge": "npe",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "minimal-multiplication FFT and its small-n modules"
+   "evidence": "Winograd (## source: src/cpython head nouns)",
+   "why": "minimal-multiplication FFT with small-n modules"
   },
   {
-   "name": "Stockham",
+   "name": "radix-4 FFT",
    "aliases": [
-    "Stockham algorithm",
-    "Stockham autosort FFT"
+    "radix-4"
    ],
    "judge": "npe",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "autosort FFT variant named in libraries and papers"
+   "evidence": "radix-4 (## source: src/rust head nouns)",
+   "why": "radix-4 member of the radix-n family"
   },
   {
-   "name": "Goertzel",
+   "name": "Bruun's FFT algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bruun's FFT algorithm (## source: Wikipedia Category:Fast Fourier transforms)",
+   "why": "polynomial-based FFT by Bruun"
+  },
+  {
+   "name": "FFTW",
    "aliases": [
-    "Goertzel algorithm"
+    "Fastest Fourier Transform in the West"
    ],
+   "judge": "leak",
+   "evidence": "Fastest Fourier Transform in the West (## source: Wikipedia Category:Fast Fourier transforms)",
+   "why": "widely used FFT library whose codelets and solvers are named FFT forms"
+  },
+  {
+   "name": "vector-radix FFT",
+   "aliases": [
+    "Vector-radix FFT algorithm"
+   ],
+   "judge": "leak",
+   "evidence": "Vector-radix FFT algorithm (## source: Wikipedia Category:Fast Fourier transforms)",
+   "why": "multidimensional radix FFT"
+  },
+  {
+   "name": "Cyclotomic fast Fourier transform",
+   "aliases": [],
    "judge": "race",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "single-bin DFT algorithm named in its own right"
+   "evidence": "Cyclotomic fast Fourier transform (## source: Wikipedia Category:Fast Fourier transforms)",
+   "why": "number-theoretic FFT built on cyclotomic polynomials"
+  },
+  {
+   "name": "Goertzel algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Goertzel algorithm (## source: Wikipedia Category:Fast Fourier transforms)",
+   "why": "single-bin DFT evaluation via a second-order recursion"
+  },
+  {
+   "name": "Irrational base discrete weighted transform",
+   "aliases": [
+    "IBDWT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Irrational base discrete weighted transform (## source: Wikipedia Category:Fast Fourier transforms)",
+   "why": "weighted FFT-based convolution used in large-integer multiplication"
+  },
+  {
+   "name": "Bailey's FFT algorithm",
+   "aliases": [
+    "four-step FFT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bailey's FFT algorithm (## source: Wikipedia Category:Fast Fourier transforms)",
+   "why": "named four-step FFT for large out-of-cache transforms"
   }
  ],
  "womm_candidates": [
-  "Winograd",
-  "Rader",
-  "Bluestein"
+  "Goertzel algorithm",
+  "Bruun's FFT algorithm",
+  "Winograd FFT"
  ],
  "bitflip_candidates": [
-  "Goertzel",
-  "Stockham",
-  "split-radix"
+  "Irrational base discrete weighted transform",
+  "Cyclotomic fast Fourier transform",
+  "Bailey's FFT algorithm"
  ]
 }

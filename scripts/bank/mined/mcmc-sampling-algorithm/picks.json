@@ -1,17 +1,17 @@
 {
  "womm_candidates": [
-  "replica exchange",
-  "slice sampling",
-  "Metropolis-adjusted Langevin algorithm",
-  "Preconditioned Crank–Nicolson algorithm",
-  "Demon algorithm"
+  "Demon algorithm",
+  "Coupling from the past",
+  "Wang-Landau algorithm",
+  "Wang and Landau algorithm",
+  "Reversible-jump MCMC"
  ],
  "bitflip_candidates": [
   "Demon algorithm",
-  "expander walk sampling",
-  "Preconditioned Crank–Nicolson algorithm",
-  "replica exchange",
-  "random-walk Metropolis",
-  "slice sampling"
+  "Coupling from the past",
+  "preconditioned Crank–Nicolson algorithm",
+  "Barker proposal",
+  "periodic orbital MCMC",
+  "Coupled HMC"
  ]
 }

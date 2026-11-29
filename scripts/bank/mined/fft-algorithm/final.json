@@ -1,54 +1,121 @@
 {
  "fft-algorithm": [
   {
-   "name": "radix-2",
+   "name": "Cooley-Tukey",
    "aliases": [
-    "radix-2 FFT"
+    "Cooley–Tukey FFT algorithm",
+    "radix-2 FFT",
+    "radix-2"
    ],
    "judge": "off-by-one"
   },
   {
-   "name": "split-radix",
+   "name": "split-radix FFT",
    "aliases": [
-    "split-radix FFT"
+    "Split-radix FFT algorithm"
    ],
    "judge": "off-by-one"
   },
   {
-   "name": "Bluestein",
+   "name": "Bluestein's algorithm",
    "aliases": [
-    "Bluestein's algorithm"
+    "Bluestein FFT",
+    "chirp z-transform",
+    "Bluestein"
    ],
    "judge": "off-by-one"
   },
   {
-   "name": "Rader",
+   "name": "Rader's algorithm",
    "aliases": [
-    "Rader's algorithm"
+    "Rader's FFT algorithm",
+    "Rader"
    ],
    "judge": "off-by-one"
   },
   {
-   "name": "Winograd",
+   "name": "Stockham autosort FFT",
    "aliases": [
+    "Stockham algorithm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Good-Thomas algorithm",
+   "aliases": [
+    "Prime-factor FFT algorithm",
+    "prime-factor FFT"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "radix-4 FFT",
+   "aliases": [
+    "radix-4"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Bruun's FFT algorithm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FFTW",
+   "aliases": [
+    "Fastest Fourier Transform in the West"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "vector-radix FFT",
+   "aliases": [
+    "Vector-radix FFT algorithm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cyclotomic fast Fourier transform",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Goertzel algorithm",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Bailey's FFT algorithm",
+   "aliases": [
+    "four-step FFT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Winograd FFT",
+   "aliases": [
+    "Winograd",
     "Winograd Fourier transform algorithm"
    ],
-   "judge": "npe"
+   "judge": "npe",
+   "pin": "womm"
   },
   {
-   "name": "Stockham",
+   "name": "Irrational base discrete weighted transform",
    "aliases": [
-    "Stockham algorithm",
-    "Stockham autosort FFT"
+    "IBDWT"
    ],
-   "judge": "npe"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": "Goertzel",
-   "aliases": [
-    "Goertzel algorithm"
-   ],
-   "judge": "race"
+   "name": "Sliding DFT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
   }
  ],
  "_context": {

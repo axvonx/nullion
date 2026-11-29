@@ -1,55 +1,25 @@
 {
- "heads": [
-  "multiplier",
-  "reduction",
-  "recoding",
-  "multiplication"
- ],
- "trees": [
-  "kernel",
-  "src/llvm",
-  "src/cpython",
-  "src/openjdk",
-  "src/linux",
-  "src/freebsd",
-  "src/xnu"
+ "wiki": [
+  "Category:Multiplication"
  ],
  "covers": {
   "Grade-school and hand methods": [
-   "src/cpython",
-   "src/freebsd",
-   "kernel"
+   "Category:Multiplication"
   ],
   "Divide-and-conquer integer multiplication": [
-   "src/openjdk",
-   "src/cpython",
-   "src/llvm"
+   "Category:Multiplication"
   ],
   "Transform and polynomial methods": [
-   "src/llvm",
-   "kernel",
-   "src/cpython"
+   "Category:Multiplication"
   ],
   "Modular multiplication": [
-   "src/linux",
-   "src/openjdk",
-   "src/llvm",
-   "src/xnu"
+   "Category:Multiplication"
   ],
   "Signed and recoding methods": [
-   "src/llvm",
-   "src/linux",
-   "src/freebsd"
+   "Category:Multiplication"
   ],
   "Hardware multiplier designs": [
-   "kernel",
-   "src/linux",
-   "src/llvm",
-   "src/xnu"
+   "Category:Multiplication"
   ]
- },
- "context": [
-  "multiplication",
-  "multiplier"
- ]
+ }
 }

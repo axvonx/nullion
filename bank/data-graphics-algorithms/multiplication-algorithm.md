@@ -2,11 +2,80 @@
 id: multiplication-algorithm · domain: data-graphics-algorithms · status: draft
 > Any named algorithm for multiplying integers, polynomials or matrices, including asymptotic and practical variants.
 
+## Off-by-one
+- long multiplication | column multiplication | grade-school multiplication (auto)
+
+## Works on my machine
+- Lattice multiplication | Grid method multiplication
+- Napier's bones
+- Ancient Egyptian multiplication
+
+## Null pointer exception
+- Karatsuba | Karatsuba algorithm | Karatsuba multiplication | Karatsuba method (auto)
+- Shift-and-add multiplication (auto)
+- Booth's algorithm | Booth's multiplication algorithm | Booth algorithm | Booth multiplication | Booth's multiplication | Booth recoding (auto)
+- Russian peasant multiplication | Russian peasant | peasant multiplication | Russian multiplication | doubling and halving (auto)
+
+## Memory leak
+- Chinese-remainder-theorem multiplication (auto)
+
+## Race condition
+- Systolic array multiplier (auto)
+- FOIL method (auto)
+- Montgomery multiplication (auto)
+- Schönhage–Strassen algorithm | Schönhage-Strassen algorithm (auto)
+- CORDIC-based multiplication (auto)
+
+## Heisenbug
+- Comba multiplication (auto)
+- Fürer's algorithm (auto)
+- Harvey-van der Hoeven algorithm (auto)
+- Winograd's inner-product trick (auto)
+- Kronecker substitution (auto)
+- Shoup multiplication (auto)
+- Radix-8 Booth encoding (auto)
+- Covanov–Thomé algorithm (auto)
+- Winograd polynomial multiplication (auto)
+- Truncated FFT multiplication (auto)
+- Plantard multiplication (auto)
+- Brickell's modular multiplication (auto)
+- Pezaris array multiplier (auto)
+- 4:2 compressor tree multiplier (auto)
+- Iterative logarithmic multiplier (auto)
+- Mastrovito multiplier (auto)
+- Massey–Omura multiplier (auto)
+- Wallace tree (auto)
+- Toom–Cook multiplication | Toom-Cook multiplication | Toom-Cook | Toom-3 (auto)
+- Barrett reduction (auto)
+- FFT-based multiplication (auto)
+- Dadda multiplier (auto)
+- Ethiopian multiplication (auto)
+- Baugh–Wooley | Baugh–Wooley multiplication (auto)
+- Booth-encoded Wallace tree (auto)
+- Modified Booth encoding (auto)
+- Vedic multiplication (auto)
+- Sequential shift-add multiplier (auto)
+- Karatsuba over GF(2^m) (auto)
+- Montgomery reduction (auto)
+- Chinese finger multiplication (auto)
+- Array multiplier (auto)
+- Nussbaumer multiplication (auto)
+- Carry-save multiplier (auto)
+- Quarter-square multiplication (auto)
+- Mitchell's logarithmic multiplier (auto)
+- Toom-4 (auto)
+- Bit-serial multiplier (auto)
+- Booth-encoded array multiplier (auto)
+- RNS multiplication (auto)
+- Toom-2.5 (auto)
+- Number-theoretic transform multiplication (auto)
+- Crandall's Mersenne-prime multiplication (auto)
+- Interleaved modular multiplication (auto)
+- Canonical signed digit multiplication (auto)
+- Modified Baugh–Wooley (auto)
+
+## Bit Flip
+- Genaille–Lucas rulers
+
 ## Inbox
-- Karatsuba algorithm (suggested: off-by-one)
-- Toom-Cook multiplication (suggested: off-by-one)
-- Schönhage-Strassen algorithm (suggested: off-by-one)
-- Comba multiplication (suggested: heisenbug)
-- Fürer's algorithm (suggested: heisenbug)
-- Harvey-van der Hoeven algorithm (suggested: heisenbug)
-- Winograd's inner-product trick (suggested: heisenbug)
+- Polynomial Karatsuba (suggested: npe)

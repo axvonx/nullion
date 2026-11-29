@@ -1,0 +1,230 @@
+{
+ "Booth's algorithm": {
+  "score": 2.38,
+  "confidence": 0.58
+ },
+ "long multiplication": {
+  "score": 5.33,
+  "confidence": 0.42
+ },
+ "Russian peasant multiplication": {
+  "score": 2.23,
+  "confidence": 0.64
+ },
+ "FOIL method": {
+  "score": 1.77,
+  "confidence": 0.53
+ },
+ "Montgomery multiplication": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "Karatsuba": {
+  "score": 2.59,
+  "confidence": 0.59
+ },
+ "Schönhage–Strassen algorithm": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "Wallace tree": {
+  "score": 1.29,
+  "confidence": 0.66
+ },
+ "Toom–Cook multiplication": {
+  "score": 1.2,
+  "confidence": 0.73
+ },
+ "Barrett reduction": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "FFT-based multiplication": {
+  "score": 1.87,
+  "confidence": 0.64
+ },
+ "Shift-and-add multiplication": {
+  "score": 3.13,
+  "confidence": 0.6
+ },
+ "Dadda multiplier": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "Ethiopian multiplication": {
+  "score": 1.04,
+  "confidence": 0.75
+ },
+ "Baugh–Wooley": {
+  "score": 0.85,
+  "confidence": 0.68
+ },
+ "Booth-encoded Wallace tree": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Modified Booth encoding": {
+  "score": 1.22,
+  "confidence": 0.67
+ },
+ "Vedic multiplication": {
+  "score": 1.39,
+  "confidence": 0.76
+ },
+ "Sequential shift-add multiplier": {
+  "score": 1.8,
+  "confidence": 0.52
+ },
+ "Karatsuba over GF(2^m)": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Montgomery reduction": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Chinese finger multiplication": {
+  "score": 1.28,
+  "confidence": 0.77
+ },
+ "Array multiplier": {
+  "score": 1.82,
+  "confidence": 0.5
+ },
+ "Nussbaumer multiplication": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Carry-save multiplier": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "Quarter-square multiplication": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "Mitchell's logarithmic multiplier": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Toom-4": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "Bit-serial multiplier": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "Booth-encoded array multiplier": {
+  "score": 0.81,
+  "confidence": 0.68
+ },
+ "RNS multiplication": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Toom-2.5": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Number-theoretic transform multiplication": {
+  "score": 1.07,
+  "confidence": 0.75
+ },
+ "Crandall's Mersenne-prime multiplication": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Interleaved modular multiplication": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Canonical signed digit multiplication": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Modified Baugh–Wooley": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Systolic array multiplier": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "Comba multiplication": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Fürer's algorithm": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Harvey-van der Hoeven algorithm": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "Winograd's inner-product trick": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Kronecker substitution": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Chinese-remainder-theorem multiplication": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "Shoup multiplication": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Radix-8 Booth encoding": {
+  "score": 0.94,
+  "confidence": 0.67
+ },
+ "Covanov–Thomé algorithm": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Winograd polynomial multiplication": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Truncated FFT multiplication": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "Plantard multiplication": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Brickell's modular multiplication": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Pezaris array multiplier": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "4:2 compressor tree multiplier": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Iterative logarithmic multiplier": {
+  "score": 1.47,
+  "confidence": 0.53
+ },
+ "Mastrovito multiplier": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Massey–Omura multiplier": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "CORDIC-based multiplication": {
+  "score": 0.71,
+  "confidence": 0.71
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "SLD resolution": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named resolution variant in the scope's In list. Memory leak matches the scope's leak examples."
+ },
+ "Epsilon calculus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hilbert-Bernays epsilon calculus is a named formal proof system. Specialist-level, so race fits."
+ },
+ "Ordered resolution": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named refinement of resolution, a variant covered by the scope. Deep-internals tier fits."
+ },
+ "Hilbert system": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Hilbert-style calculus listed in the scope. Off-by-one is the scope's own tier for it."
+ },
+ "Spartan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named succinct zero-knowledge proof system (Setty 2020), which the Accepts line admits. Specialist tier fits."
+ },
+ "Hypersequent": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Name used for the hypersequent structure of the hypersequent calculus. Not an alias of 'Hypersequent calculus' under the rule. Specialist tier fits."
+ },
+ "Lambda-Pi calculus modulo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named type-theoretic proof system (λΠ-modulo, Dedukti). Deep-internals tier fits."
+ },
+ "Cutting planes": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named proof system in proof complexity (Chvátal). Specialist tier fits."
+ },
+ "Display calculus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Belnap's named display calculus, a proof calculus. Specialist tier fits."
+ },
+ "Gentzen's NK": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in the scope's Natural deduction sub-kind and its examples. The scope puts NK at off-by-one, not memory leak."
+ },
+ "Pure type system": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Barendregt's named type-theoretic framework used for proofs via Curry-Howard. Memory-leak tier fits."
+ },
+ "Deep inference": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named proof-theoretic paradigm in the literature (Guglielmi) for a family of calculi. Deep-internals tier fits."
+ },
+ "Incorrectness logic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "O'Hearn's named proof system for program incorrectness, analogous to the Hoare and separation logics in the scope. Niche tier fits."
+ },
+ "Connection calculus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bibel's named connection calculus for automated theorem proving. Deep-internals tier fits."
+ },
+ "Beth tableaux": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named tableau variant (Beth) covered by the analytic-tableaux In rule. Deep-internals tier fits."
+ },
+ "Calculus of structures": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Guglielmi's named proof formalism, a deep-inference calculus. Specialist tier fits."
+ },
+ "Gentzen's LJ": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named sequent calculus listed in the scope's sub-kinds beside LK. LK is the scope's npe example, so LJ should be npe, not race."
+ },
+ "Extended Frege system": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named proof system in proof complexity (Cook-Reckhow), an extension of the Frege system. Specialist tier fits."
+ },
+ "Cubical type theory": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named type theory used as a proof system (CCHM). Specialist tier fits."
+ },
+ "Hypersequent calculus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named proof calculus (Avron) in the scope's sequent-calculus family. Specialist tier fits."
+ }
+}

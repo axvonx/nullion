@@ -1,0 +1,146 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+## multiplication-algorithm
+
+11 candidates; 1 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Karatsuba | 0 | 166 | 46 | 0.80 | npe | counts | off-by-one | — |
+| Wallace tree | 0 | 39 | 9 | 0.80 | npe | counts | leak | — |
+| Toom–Cook multiplication | 0 | 36 | 17 | 0.80 | npe | counts | npe | — |
+| Dadda multiplier | 0 | 11 | 1 | 0.40 | leak | counts | npe | — |
+| Schönhage–Strassen algorithm | 0 | 2 | 2 | 0.31 | npe | judge | npe | — |
+| Booth's algorithm | 0 | 6 | 0 | 0.22 | off-by-one | judge | off-by-one | — |
+| Lattice multiplication | 0 | 0 | 1 | 0.12 | womm | pin | npe | — |
+| Napier's bones | 0 | 1 | 0 | 0.08 | womm | pin | leak | — |
+| Ancient Egyptian multiplication | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
+| FOIL method ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Genaille–Lucas rulers | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## multiplication-algorithm
+_Name a multiplication algorithm_
+
+Works on my machine:
+- [ ] Ancient Egyptian multiplication
+- [ ] Napier's bones
+- [ ] Wallace tree
+- [ ] Lattice multiplication
+- [ ] other: 
+
+Bit Flip:
+- [ ] Dadda multiplier
+- [ ] Schönhage–Strassen algorithm
+- [ ] Lattice multiplication
+- [ ] Genaille–Lucas rulers
+- [ ] Ancient Egyptian multiplication
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 19 |
+| harvest | done | 0 |
+| filter | done | 29 |
+| compare | done | 0 |
+| escalate | done | 16 |
+| merge | done | 7 |
+| obvious | done | 13 |
+| recall | failed | 119 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+18/20 sampled answers are members (90%); 18/20 also have an acceptable tier. Not members: Winograd's inner-product trick (Winograd's 1968 trick reduces multiplications in matrix/inner-product computation. Matrix multiplication is Out of scope.), CORDIC-based multiplication (Descriptive phrase for applying CORDIC to multiplication, not an established named kind. Unsure it exists as a named method, so it is rejected.).
+
+## Pipeline report
+
+Generated 2026-11-29 08:04 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/multiplication-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Genaille–Lucas rulers; Napier's bones, Ancient Egyptian multiplication, Lattice multiplication): the owner vets them
+- scripts/bank/obvious-draft/multiplication-algorithm.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 9, pass B kept 11 of 55 harvested lines |
+| obvious coverage | PASS | 5/5 obvious answers accepted |
+| head recall | PASS | 58/59 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: Polynomial Karatsuba (design/recall/multiplication-algorithm-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | PASS | 33/61 answers have a verified link (54%); prompt link yes |
+| precision | PASS | 18/20 sampled answers are members (90%), 18/20 with acceptable tier |
+| answer count | PASS | 61 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 5 | 5 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 7 | 7 |
+| Memory leak | 10 | 10 |
+| Race condition | 16 | 16 |
+| Heisenbug | 19 | 19 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 1.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## multiplication-algorithm
+_Name a multiplication algorithm_
+
+Works on my machine:
+- [ ] Ancient Egyptian multiplication
+- [ ] Napier's bones
+- [ ] Wallace tree
+- [ ] Lattice multiplication
+- [ ] other: 
+
+Bit Flip:
+- [ ] Dadda multiplier
+- [ ] Schönhage–Strassen algorithm
+- [ ] Lattice multiplication
+- [ ] Genaille–Lucas rulers
+- [ ] Ancient Egyptian multiplication
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 19 |
+| harvest | done | 0 |
+| filter | done | 29 |
+| compare | done | 0 |
+| escalate | done | 16 |
+| merge | done | 7 |
+| obvious | done | 13 |
+| recall | done | 8 |
+| dupes | done | 0 |
+| links | done | 20 |
+| precision | done | 23 |
+| report | running |  |

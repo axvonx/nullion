@@ -1,3 +1,94 @@
 {
- "fft-algorithm": []
+ "fft-algorithm": [
+  {
+   "name": "Cooley-Tukey",
+   "aliases": [
+    "Cooley–Tukey FFT algorithm",
+    "radix-2 FFT"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "split-radix FFT",
+   "aliases": [
+    "Split-radix FFT algorithm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bluestein's algorithm",
+   "aliases": [
+    "Bluestein FFT",
+    "chirp z-transform",
+    "Bluestein"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Rader's algorithm",
+   "aliases": [
+    "Rader's FFT algorithm",
+    "Rader"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Stockham autosort FFT",
+   "aliases": [
+    "Stockham algorithm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Good-Thomas algorithm",
+   "aliases": [
+    "Prime-factor FFT algorithm",
+    "prime-factor FFT"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "radix-4 FFT",
+   "aliases": [
+    "radix-4"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Bruun's FFT algorithm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FFTW",
+   "aliases": [
+    "Fastest Fourier Transform in the West"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "vector-radix FFT",
+   "aliases": [
+    "Vector-radix FFT algorithm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cyclotomic fast Fourier transform",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Goertzel algorithm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bailey's FFT algorithm",
+   "aliases": [
+    "four-step FFT"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
 }

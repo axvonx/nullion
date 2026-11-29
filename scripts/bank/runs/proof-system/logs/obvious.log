@@ -1,0 +1,14 @@
+--- haiku call, 11s, exit 0, prompt 5400 chars, stdout 797 chars
+[
+  {"name": "Calculus of Inductive Constructions", "aliases": ["CIC", "Coq", "Coq's CIC", "Coq calculus"], "tier": "off-by-one"},
+  {"name": "Lean kernel", "aliases": ["Lean's kernel", "Lean", "Lean 4 kernel"], "tier": "off-by-one"},
+  {"name": "Isabelle/HOL", "aliases": ["Isabelle", "HOL", "Isabelle HOL"], "tier": "npe"},
+  {"name": "Agda", "aliases": ["Agda type theory", "Agda's type theory"], "tier": "npe"},
+  {"name": "Martin-Löf type theory", "aliases": ["MLTT", "Martin-Lof type theory", "intuitionistic type theory"], "tier": "npe"},
+  {"name": "Hoare logic", "aliases": ["Hoare triples", "Hoare calculus", "Floyd-Hoare logic"], "tier": "npe"},
+  {"name": "Separation logic", "aliases": ["separation logic", "Reynolds separation logic", "Concurrent separation logic"], "tier": "npe"}
+]
+stderr: usage: 3338 in, 1917 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py proof-system  [0s, exit 0]
+proof-system: 4 aliases, 5 new answers, 0 promoted from the Inbox
+

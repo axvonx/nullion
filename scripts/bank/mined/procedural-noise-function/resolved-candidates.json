@@ -1,16 +1,3 @@
 {
- "procedural-noise-function": [
-  {
-   "name": "Gabor noise",
-   "aliases": [],
-   "judge": "npe",
-   "why": "Lagae et al. 2009 sparse-convolution noise named in the scope spec's In list and npe examples."
-  },
-  {
-   "name": "curl noise",
-   "aliases": [],
-   "judge": "npe",
-   "why": "Divergence-free gradient-based noise named in the scope spec's sub-kinds and npe examples."
-  }
- ]
+ "procedural-noise-function": []
 }

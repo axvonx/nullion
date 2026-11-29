@@ -1,0 +1,108 @@
+{
+ "proof-system": [
+  {
+   "name": "Hilbert system",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Resolution",
+   "aliases": [
+    "Resolution (logic)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Natural deduction",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sequent calculus",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Separation logic",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Linear logic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SLD resolution",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Agda",
+   "aliases": [
+    "Agda (programming language)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HOL Light",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Method of analytic tableaux",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pure type system",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "System U",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lambda-mu calculus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nested sequent calculus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hypersequent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cirquent calculus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Proof net",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Model elimination",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Automath",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Principia Mathematica",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ]
+}

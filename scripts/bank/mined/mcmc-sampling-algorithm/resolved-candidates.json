@@ -1,3 +1,49 @@
 {
- "mcmc-sampling-algorithm": []
+ "mcmc-sampling-algorithm": [
+  {
+   "name": "adjusted MCLMC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Metropolis-adjusted microcanonical Langevin variant; evidence is a blackjax constructor name"
+  },
+  {
+   "name": "dynamic HMC",
+   "aliases": [],
+   "judge": "leak",
+   "why": "HMC variant with dynamically chosen trajectory length, a named adaptive HMC scheme"
+  },
+  {
+   "name": "GIST",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "gradient-informed sampling kernel in blackjax; expansion and literature status not confirmed"
+  },
+  {
+   "name": "Coupling from the past",
+   "aliases": [
+    "CFTP"
+   ],
+   "judge": "race",
+   "why": "exact sampler built on coupled Markov chains, listed under Wikipedia MCMC category"
+  },
+  {
+   "name": "Barker proposal",
+   "aliases": [
+    "barker"
+   ],
+   "judge": "heisenbug",
+   "why": "Barker-acceptance MCMC proposal kernel, named method in blackjax"
+  },
+  {
+   "name": "periodic orbital MCMC",
+   "aliases": [
+    "periodic_orbital"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named periodic-orbit trajectory sampler in blackjax; literature status not confirmed"
+  }
+ ]
 }

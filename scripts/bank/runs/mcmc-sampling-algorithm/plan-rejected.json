@@ -1,11 +1,12 @@
 {
- "error": "mcmc-sampling-algorithm: only 3 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "error": "mcmc-sampling-algorithm: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
  "plan": {
-  "heads": [
-   "sampler"
-  ],
-  "trees": [
-   "src/cpython"
+  "listings": [
+   {
+    "repo": "tensorflow/probability",
+    "path": "tensorflow_probability/python/mcmc",
+    "type": "file"
+   }
   ],
   "wiki": [
    "Category:Gibbs family",
@@ -14,32 +15,32 @@
   ],
   "covers": {
    "Metropolis family": [
-    "Category:Sampling (statistics)",
-    "Category:Sampling techniques"
+    "tensorflow/probability/tensorflow_probability/python/mcmc",
+    "Category:Sampling (statistics)"
    ],
    "Gibbs family": [
     "Category:Gibbs family",
-    "Category:Sampling (statistics)"
+    "tensorflow/probability/tensorflow_probability/python/mcmc"
    ],
    "Gradient-based": [
-    "Category:Sampling (statistics)"
+    "tensorflow/probability/tensorflow_probability/python/mcmc"
    ],
    "Slice and auxiliary-variable": [
-    "Category:Sampling (statistics)",
+    "tensorflow/probability/tensorflow_probability/python/mcmc",
     "Category:Sampling techniques"
    ],
    "Population and tempering": [
-    "Category:Sampling (statistics)"
+    "tensorflow/probability/tensorflow_probability/python/mcmc"
    ],
    "Adaptive": [
-    "Category:Sampling (statistics)"
+    "tensorflow/probability/tensorflow_probability/python/mcmc"
    ],
    "Physics and lattice": [
-    "Category:Sampling (statistics)",
-    "Category:Sampling techniques"
+    "Category:Sampling techniques",
+    "Category:Sampling (statistics)"
    ],
    "Trans-dimensional": [
-    "Category:Sampling (statistics)"
+    "tensorflow/probability/tensorflow_probability/python/mcmc"
    ]
   },
   "context": [

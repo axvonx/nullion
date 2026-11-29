@@ -1,15 +1,25 @@
 {
+ "listings": [
+  {
+   "repo": "FFTW/fftw3",
+   "path": "dft",
+   "type": "file"
+  },
+  {
+   "repo": "FFTW/fftw3",
+   "path": "rdft",
+   "type": "file"
+  }
+ ],
  "heads": [
   "FFT",
-  "FFT algorithm",
-  "split-radix",
-  "radix-2",
-  "radix-4",
+  "Goertzel",
+  "Bluestein",
   "Winograd",
   "Rader",
-  "Bluestein",
-  "Goertzel",
-  "Stockham"
+  "Stockham",
+  "radix-2",
+  "radix-4"
  ],
  "trees": [
   "src/llvm",
@@ -20,6 +30,7 @@
   "kernel"
  ],
  "wiki": [
+  "Category:Fast Fourier transforms",
   "Category:Number theoretic algorithms"
  ],
  "repology": [
@@ -30,57 +41,59 @@
  ],
  "covers": {
   "Cooley-Tukey": [
+   "Category:Fast Fourier transforms",
+   "FFTW/fftw3/dft",
    "src/llvm",
-   "src/cpython",
-   "src/linux",
-   "kernel"
+   "src/cpython"
   ],
   "radix-n families": [
+   "Category:Fast Fourier transforms",
+   "FFTW/fftw3/dft",
    "src/llvm",
-   "src/cpython",
-   "src/openjdk",
    "src/rust"
   ],
   "split-radix": [
-   "src/linux",
-   "src/llvm",
-   "src/rust"
+   "Category:Fast Fourier transforms",
+   "FFTW/fftw3/dft",
+   "src/linux"
   ],
   "Bluestein": [
-   "src/llvm",
-   "src/cpython",
+   "Category:Fast Fourier transforms",
+   "FFTW/fftw3/dft",
    "src/openjdk"
   ],
   "Rader": [
-   "src/llvm",
-   "src/cpython",
+   "Category:Fast Fourier transforms",
+   "FFTW/fftw3/dft",
    "src/rust"
   ],
   "prime-factor": [
-   "src/llvm",
-   "src/linux",
-   "src/rust"
+   "Category:Fast Fourier transforms",
+   "FFTW/fftw3/dft",
+   "src/llvm"
   ],
   "Winograd": [
-   "src/llvm",
+   "Category:Fast Fourier transforms",
+   "FFTW/fftw3/dft",
    "src/linux",
-   "src/cpython",
-   "src/rust"
+   "src/cpython"
   ],
   "Bruun and Goertzel": [
+   "Category:Fast Fourier transforms",
+   "FFTW/fftw3/dft",
    "src/linux",
-   "src/llvm",
-   "src/openjdk"
+   "src/llvm"
   ],
   "number-theoretic": [
    "Category:Number theoretic algorithms",
+   "Category:Fast Fourier transforms",
    "src/llvm"
   ],
   "pruned and real-input": [
+   "Category:Fast Fourier transforms",
+   "FFTW/fftw3/rdft",
    "src/linux",
-   "src/llvm",
-   "src/cpython",
-   "src/rust"
+   "src/cpython"
   ]
  },
  "context": [

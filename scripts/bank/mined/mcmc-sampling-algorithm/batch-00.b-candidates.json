@@ -2,53 +2,13 @@
  "mcmc-sampling-algorithm": [
   {
    "name": "Metropolis-Hastings",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "TF mcmc file: metropolis_hastings",
-   "why": "Canonical Markov chain sampler."
-  },
-  {
-   "name": "Hamiltonian Monte Carlo",
    "aliases": [
-    "HMC"
+    "metropolis_hastings",
+    "Metropolis–Hastings algorithm"
    ],
    "judge": "off-by-one",
-   "evidence": "TF mcmc file: hmc",
-   "why": "Gradient-based Markov chain sampler."
-  },
-  {
-   "name": "No-U-Turn Sampler",
-   "aliases": [
-    "NUTS"
-   ],
-   "judge": "npe",
-   "evidence": "TF mcmc file: nuts",
-   "why": "Adaptive HMC variant."
-  },
-  {
-   "name": "slice sampling",
-   "aliases": [
-    "slice sampler"
-   ],
-   "judge": "npe",
-   "evidence": "TF mcmc file: slice_sampler_kernel",
-   "why": "Auxiliary-variable sampler many know."
-  },
-  {
-   "name": "random-walk Metropolis",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "TF mcmc file: random_walk_metropolis",
-   "why": "Named Metropolis variant."
-  },
-  {
-   "name": "replica exchange",
-   "aliases": [
-    "replica exchange MC"
-   ],
-   "judge": "race",
-   "evidence": "TF mcmc file: replica_exchange_mc",
-   "why": "Tempering method; specialists know it."
+   "evidence": "Wikipedia MCMC category: Metropolis–Hastings algorithm; tfp metropolis_hastings",
+   "why": "Canonical sampler, nearly everyone names it"
   },
   {
    "name": "Metropolis-adjusted Langevin algorithm",
@@ -56,8 +16,159 @@
     "MALA"
    ],
    "judge": "leak",
-   "evidence": "Wikipedia Sampling category: Metropolis-adjusted Langevin algorithm",
-   "why": "Gradient-based sampler; systems folks know."
+   "evidence": "blackjax mcmc: mala; Wikipedia MCMC: Metropolis-adjusted Langevin algorithm",
+   "why": "Gradient sampler known to MCMC practitioners"
+  },
+  {
+   "name": "Hamiltonian Monte Carlo",
+   "aliases": [
+    "HMC"
+   ],
+   "judge": "off-by-one",
+   "evidence": "tfp mcmc: hmc; Wikipedia MCMC: Hamiltonian Monte Carlo",
+   "why": "Widely known gradient sampler"
+  },
+  {
+   "name": "No-U-Turn Sampler",
+   "aliases": [
+    "NUTS",
+    "nuts"
+   ],
+   "judge": "npe",
+   "evidence": "tfp mcmc: nuts; blackjax mcmc: nuts",
+   "why": "Adaptive HMC variant, many know it"
+  },
+  {
+   "name": "Slice sampling",
+   "aliases": [
+    "slice_sampler_kernel"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia MCMC: Slice sampling; tfp slice_sampler_kernel",
+   "why": "Auxiliary-variable sampler, many know it"
+  },
+  {
+   "name": "Gibbs sampling",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia MCMC: Gibbs sampling",
+   "why": "Classic conditional sampler, first-year name"
+  },
+  {
+   "name": "Reversible-jump MCMC",
+   "aliases": [
+    "RJMCMC",
+    "reversible-jump Markov chain Monte Carlo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia MCMC: Reversible-jump Markov chain Monte Carlo",
+   "why": "Trans-dimensional sampler, deep internals only"
+  },
+  {
+   "name": "Elliptical slice sampling",
+   "aliases": [
+    "elliptical_slice"
+   ],
+   "judge": "npe",
+   "evidence": "blackjax mcmc: elliptical_slice",
+   "why": "Gaussian-prior slice variant, many know it"
+  },
+  {
+   "name": "Parallel tempering",
+   "aliases": [
+    "replica exchange",
+    "replica_exchange_mc"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia MCMC: Parallel tempering; tfp replica_exchange_mc",
+   "why": "Same method as replica exchange"
+  },
+  {
+   "name": "random-walk Metropolis",
+   "aliases": [
+    "random_walk_metropolis"
+   ],
+   "judge": "leak",
+   "evidence": "tfp mcmc: random_walk_metropolis",
+   "why": "Basic Metropolis variant, modellers' default"
+  },
+  {
+   "name": "Riemannian HMC",
+   "aliases": [
+    "RMHMC",
+    "rmhmc"
+   ],
+   "judge": "race",
+   "evidence": "blackjax mcmc: rmhmc",
+   "why": "Geometry-aware HMC variant"
+  },
+  {
+   "name": "GHMC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "blackjax mcmc: ghmc",
+   "why": "Generalized HMC, momentum-refresh variant"
+  },
+  {
+   "name": "MCLMC",
+   "aliases": [
+    "mclmc",
+    "adjusted MCLMC",
+    "adjusted_mclmc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "blackjax mcmc: mclmc, adjusted_mclmc",
+   "why": "Microcanonical Langevin variant, deep cut"
+  },
+  {
+   "name": "Barker proposal",
+   "aliases": [
+    "barker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "blackjax mcmc: barker",
+   "why": "Barker-acceptance sampler, deep internals only"
+  },
+  {
+   "name": "Coupled HMC",
+   "aliases": [
+    "coupled_hmc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "blackjax mcmc: coupled_hmc",
+   "why": "Coupled-chain HMC variant, deep internals"
+  },
+  {
+   "name": "periodic orbital MCMC",
+   "aliases": [
+    "periodic_orbital"
+   ],
+   "judge": "heisenbug",
+   "evidence": "blackjax mcmc: periodic_orbital",
+   "why": "Periodic-orbit trajectory sampler, deep cut"
+  },
+  {
+   "name": "Wang and Landau algorithm",
+   "aliases": [
+    "Wang-Landau"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia MCMC: Wang and Landau algorithm",
+   "why": "Density-of-states sampler, physics specialists"
+  },
+  {
+   "name": "Demon algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Sampling (statistics): Demon algorithm",
+   "why": "Microcanonical physics sampler, obscure"
+  },
+  {
+   "name": "Multiple-try Metropolis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia MCMC: Multiple-try Metropolis",
+   "why": "Metropolis variant, specialists know it"
   },
   {
    "name": "Preconditioned Crank–Nicolson algorithm",
@@ -65,25 +176,18 @@
     "pCN"
    ],
    "judge": "race",
-   "evidence": "Wikipedia Sampling category: Preconditioned Crank–Nicolson algorithm",
-   "why": "Infinite-dimensional sampler; specialists know."
-  },
-  {
-   "name": "Demon algorithm",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Wikipedia Sampling category: Demon algorithm",
-   "why": "Physics microcanonical Markov sampler; deep cut."
+   "evidence": "Wikipedia MCMC: Preconditioned Crank–Nicolson algorithm",
+   "why": "Function-space sampler, specialists know it"
   }
  ],
  "womm_candidates": [
-  "Preconditioned Crank–Nicolson algorithm",
-  "Metropolis-adjusted Langevin algorithm",
-  "Demon algorithm"
+  "Wang and Landau algorithm",
+  "Demon algorithm",
+  "Reversible-jump MCMC"
  ],
  "bitflip_candidates": [
-  "replica exchange",
-  "random-walk Metropolis",
-  "slice sampling"
+  "Barker proposal",
+  "periodic orbital MCMC",
+  "Coupled HMC"
  ]
 }

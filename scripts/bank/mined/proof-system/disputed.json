@@ -1,0 +1,116 @@
+[
+ {
+  "name": "Deep inference",
+  "a": {
+   "name": "Deep inference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Proof theory: Deep inference",
+   "why": "Rule-application framework for structural proof theory, deep internals only"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Logic for Computable Functions",
+  "a": {
+   "name": "Logic for Computable Functions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Proof assistants: Logic for Computable Functions",
+   "why": "Scott's logic behind the LCF kernel, known to specialists"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Epsilon calculus",
+  "a": {
+   "name": "Epsilon calculus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Proof theory: Epsilon calculus",
+   "why": "Hilbert's formal system with epsilon terms, known to systems people"
+  },
+  "b": {
+   "name": "Epsilon calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Epsilon calculus",
+   "why": "Hilbert's epsilon-operator formal system"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Logical framework",
+  "a": {
+   "name": "Logical framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Proof assistants: Logical framework",
+   "why": "Meta-level system for encoding other logics, deep internals only"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bunched logic",
+  "a": {
+   "name": "Bunched logic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Proof theory: Bunched logic",
+   "why": "Logic underlying separation logic's proof calculus, deep internals only"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "KeY",
+  "a": null,
+  "b": {
+   "name": "KeY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KeY",
+   "why": "Dynamic logic calculus for Java"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Implicational propositional calculus",
+  "a": null,
+  "b": {
+   "name": "Implicational propositional calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Implicational propositional calculus",
+   "why": "Axiomatic implication-only calculus"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Propositional proof system",
+  "a": null,
+  "b": {
+   "name": "Propositional proof system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Propositional proof system",
+   "why": "Complexity-theory proof system notion"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Primitive recursive functional",
+  "a": null,
+  "b": {
+   "name": "Primitive recursive functional",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Primitive recursive functional",
+   "why": "Gödel's system T for arithmetic"
+  },
+  "batch": "batch-00.txt"
+ }
+]

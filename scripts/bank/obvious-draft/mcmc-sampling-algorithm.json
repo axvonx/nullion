@@ -1,0 +1,63 @@
+[
+ {
+  "name": "Metropolis",
+  "aliases": [
+   "Metropolis algorithm",
+   "Metropolis sampler",
+   "Metropolis MCMC"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Metropolis-Hastings",
+  "aliases": [
+   "Metropolis Hastings",
+   "MH",
+   "M-H",
+   "MH sampler"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Gibbs sampling",
+  "aliases": [
+   "Gibbs sampler",
+   "Gibbs"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Hamiltonian Monte Carlo",
+  "aliases": [
+   "HMC",
+   "Hybrid Monte Carlo",
+   "Hamiltonian MC"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "No-U-Turn Sampler",
+  "aliases": [
+   "NUTS",
+   "No U-Turn Sampler",
+   "No-U-Turn"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "slice sampling",
+  "aliases": [
+   "slice sampler",
+   "slice sampler MCMC"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "parallel tempering",
+  "aliases": [
+   "parallel tempering MCMC",
+   "parallel tempering MC"
+  ],
+  "tier": "npe"
+ }
+]

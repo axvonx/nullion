@@ -7,9 +7,7 @@
   },
   {
    "name": "Simplex noise",
-   "aliases": [
-    "Ashima simplex noise"
-   ],
+   "aliases": [],
    "judge": "off-by-one"
   },
   {
@@ -23,6 +21,11 @@
    "judge": "off-by-one"
   },
   {
+   "name": "Wavelet noise",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
    "name": "OpenSimplex noise",
    "aliases": [
     "OpenSimplex"
@@ -33,11 +36,6 @@
    "name": "Gradient noise",
    "aliases": [],
    "judge": "leak"
-  },
-  {
-   "name": "Wavelet noise",
-   "aliases": [],
-   "judge": "npe"
   }
  ]
 }

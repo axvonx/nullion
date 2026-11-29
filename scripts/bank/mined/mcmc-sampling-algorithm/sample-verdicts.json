@@ -1,0 +1,102 @@
+{
+ "Hamiltonian Monte Carlo": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named MCMC method. The spec lists it as off-by-one, not null pointer exception."
+ },
+ "Random-scan Gibbs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Gibbs-family variant in the spec. Null pointer exception fits a variant that many Gibbs users know."
+ },
+ "random-walk Metropolis": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named Metropolis-family sampler in the spec. The spec lists it as leak, not race condition."
+ },
+ "Wolff cluster algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named cluster sampler in the spec. Race condition matches the spec's race tier."
+ },
+ "Independence sampler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Metropolis-family sampler. Memory leak suits a specialist-known variant."
+ },
+ "elliptical slice sampling": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named slice variant in the spec. The alias elliptical_slice differs only by punctuation, so it adds no entry. Null pointer exception matches the spec."
+ },
+ "Metropolis-coupled MCMC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named parallel-tempering-style method (MC3) used in phylogenetics docs. Race condition suits specialists."
+ },
+ "Jump-diffusion MCMC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named trans-dimensional variant of RJMCMC in the literature. Heisenbug suits deep internals."
+ },
+ "Gibbs sampling": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core Gibbs-family method. Null pointer exception matches the spec."
+ },
+ "Delayed-rejection Metropolis-Hastings": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named delayed-rejection MH variant in the spec. Memory leak suits a specialist-known variant."
+ },
+ "Adaptive Metropolis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named adaptive method (Haario et al.) in the spec. Memory leak matches the spec's leak example."
+ },
+ "Stochastic gradient Nose-Hoover thermostat": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named SG-MCMC sampler (SGNHT) in ML literature. Heisenbug suits deep internals."
+ },
+ "Swendsen-Wang": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named cluster algorithm in the spec. Off-by-one matches the spec's off-by-one example."
+ },
+ "Stepping-out slice sampling": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named stepping-out procedure within slice sampling (Neal 2003). Race condition suits specialists."
+ },
+ "Exchange algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named MCMC method for doubly intractable distributions (Murray et al. 2006). Heisenbug suits deep specialists."
+ },
+ "Transition-matrix Monte Carlo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Markov chain sampling method in physics (TMMC). Heisenbug suits deep internals."
+ },
+ "Ensemble slice sampling": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named slice variant (Karamanis & Beutler 2020). Race condition suits specialists."
+ },
+ "Riemannian HMC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named gradient-based sampler in the spec, with RMHMC as an abbreviation. Memory leak suits a niche method."
+ },
+ "Multicanonical sampling": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named physics sampling method in the spec. Heisenbug matches the spec's heisenbug example."
+ },
+ "Robust adaptive Metropolis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named adaptive variant (Vihola 2012). Race condition suits specialists."
+ }
+}

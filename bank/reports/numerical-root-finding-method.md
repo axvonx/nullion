@@ -103,39 +103,6 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
-## Pipeline report
-
-Generated 2026-11-29 07:38 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage obvious failed: expected a JSON list of 15 to 60 answer groups**
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| filter kept | PASS | pass A kept 2, pass B kept 0 of 360 harvested lines |
-| answer count | WARN | 28 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 1 | 1 |
-| Works on my machine | 3 | 0 |
-| Null pointer exception | 9 | 9 |
-| Memory leak | 3 | 3 |
-| Race condition | 4 | 4 |
-| Heisenbug | 7 | 7 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 2.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
 ## numerical-root-finding-method
 _Name a numerical root-finding method_
 
@@ -163,3 +130,99 @@ Bit Flip:
 | links | pending |  |
 | precision | pending |  |
 | report | pending |  |
+
+## numerical-root-finding-method
+_Name a numerical root-finding method_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 1 |
+| harvest | done | 11 |
+| filter | done | 36 |
+| compare | done | 0 |
+| escalate | done | 18 |
+| merge | done | 4 |
+| obvious | done | 0 |
+| recall | failed | 37 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 19/20 also have an acceptable tier. Not members: Inverse quadratic interpolation (Interpolation technique used inside methods such as Brent's; not a named root-finding method on its own (scope rules out techniques).).
+
+## Pipeline report
+
+Generated 2026-11-29 08:01 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 2, pass B kept 0 of 360 harvested lines |
+| obvious coverage | PASS | 11/11 obvious answers accepted |
+| head recall | PASS | 53/58 real probe answers playable (91%); 0 Inbox-only, 5 added to the Inbox; misses: Mann iteration, Ishikawa iteration, Krasnoselskii iteration, Noor iteration, Agarwal S-iteration (design/recall/numerical-root-finding-method-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | PASS | 30/57 answers have a verified link (53%); prompt link yes |
+| precision | PASS | 19/20 sampled answers are members (95%), 19/20 with acceptable tier |
+| answer count | PASS | 57 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 1 | 1 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 9 | 9 |
+| Memory leak | 6 | 6 |
+| Race condition | 14 | 14 |
+| Heisenbug | 23 | 23 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 5.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## numerical-root-finding-method
+_Name a numerical root-finding method_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 1 |
+| harvest | done | 11 |
+| filter | done | 36 |
+| compare | done | 0 |
+| escalate | done | 18 |
+| merge | done | 4 |
+| obvious | done | 0 |
+| recall | done | 9 |
+| dupes | done | 0 |
+| links | done | 18 |
+| precision | done | 27 |
+| report | running |  |

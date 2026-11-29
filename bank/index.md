@@ -24,7 +24,7 @@
 | database | Name a database | data-graphics-algorithms | approved | 84 | 79 | 0 |
 | distributed-hash-table | Name a distributed hash table | data-graphics-algorithms | draft | 59 | 56 | 1 |
 | dynamic-programming-problem | Name a dynamic programming problem | data-graphics-algorithms | draft | 60 | 56 | 2 |
-| fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | draft | 57 | 53 | 0 |
 | game-ai-technique | Name a game AI technique | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | game-engine | Name a game engine | data-graphics-algorithms | approved | 64 | 60 | 0 |
 | gradient-based-optimizer | Name a gradient-based optimizer | data-graphics-algorithms | approved | 58 | 56 | 0 |
@@ -35,17 +35,17 @@
 | lossless-compression-algorithm | Name a lossless compression algorithm | data-graphics-algorithms | approved | 49 | 47 | 0 |
 | map-projection | Name a map projection | data-graphics-algorithms | approved | 126 | 124 | 0 |
 | matrix-factorization | Name a matrix factorization | data-graphics-algorithms | draft | 61 | 57 | 3 |
-| mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | draft | 66 | 62 | 0 |
 | mesh-simplification-algorithm | Name a mesh simplification algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
-| multiplication-algorithm | Name a multiplication algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| multiplication-algorithm | Name a multiplication algorithm | data-graphics-algorithms | draft | 61 | 57 | 1 |
 | non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 75 | 73 | 0 |
 | numerical-quadrature-rule | Name a numerical quadrature rule | data-graphics-algorithms | draft | 64 | 60 | 0 |
-| numerical-root-finding-method | Name a numerical root-finding method | data-graphics-algorithms | draft | 28 | 24 | 2 |
+| numerical-root-finding-method | Name a numerical root-finding method | data-graphics-algorithms | draft | 57 | 53 | 5 |
 | ode-solver | Name an ODE solver | data-graphics-algorithms | draft | 73 | 69 | 0 |
 | parsing-algorithm | Name a parsing algorithm | data-graphics-algorithms | draft | 39 | 35 | 0 |
 | physics-engine | Name a physics engine | data-graphics-algorithms | draft | 62 | 58 | 3 |
 | procedural-noise-function | Name a procedural noise function | data-graphics-algorithms | draft | 0 | 0 | 7 |
-| proof-system | Name a proof system | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| proof-system | Name a proof system | data-graphics-algorithms | draft | 83 | 80 | 0 |
 | pseudorandom-number-generator | Name a pseudorandom number generator | data-graphics-algorithms | draft | 76 | 73 | 0 |
 | quantum-algorithm | Name a quantum algorithm | data-graphics-algorithms | draft | 60 | 56 | 1 |
 | query-optimization-technique | Name a query optimization technique | data-graphics-algorithms | draft | 0 | 0 | 7 |

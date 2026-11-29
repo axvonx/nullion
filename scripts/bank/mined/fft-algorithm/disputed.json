@@ -1,101 +1,68 @@
 [
  {
-  "name": "radix-2",
+  "name": "radix-2 FFT",
   "a": {
-   "name": "radix-2",
+   "name": "radix-2 FFT",
    "aliases": [
-    "radix-2 FFT"
+    "radix-2"
    ],
    "judge": "off-by-one",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "radix-2 FFT family named in several source trees"
+   "evidence": "radix-2 (## source: src/llvm head nouns)",
+   "why": "the basic power-of-two decimation FFT"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "split-radix",
+  "name": "Winograd FFT",
   "a": {
-   "name": "split-radix",
+   "name": "Winograd FFT",
    "aliases": [
-    "split-radix FFT"
+    "Winograd Fourier transform algorithm"
    ],
-   "judge": "off-by-one",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "named split-radix FFT (Yavne/Duhamel-Hollmann) appearing in source trees"
+   "judge": "npe",
+   "evidence": "Winograd (## source: src/cpython head nouns)",
+   "why": "minimal-multiplication FFT with small-n modules"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Bluestein",
+  "name": "Irrational base discrete weighted transform",
   "a": {
-   "name": "Bluestein",
+   "name": "Irrational base discrete weighted transform",
    "aliases": [
-    "Bluestein's algorithm"
+    "IBDWT"
    ],
-   "judge": "off-by-one",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "chirp z-transform algorithm for arbitrary lengths"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Rader",
-  "a": {
-   "name": "Rader",
-   "aliases": [
-    "Rader's algorithm"
-   ],
-   "judge": "off-by-one",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "prime-length DFT reducing to cyclic convolution"
+   "judge": "heisenbug",
+   "evidence": "Irrational base discrete weighted transform (## source: Wikipedia Category:Fast Fourier transforms)",
+   "why": "weighted FFT-based convolution used in large-integer multiplication"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
   "name": "Winograd",
-  "a": {
+  "a": null,
+  "b": {
    "name": "Winograd",
-   "aliases": [
-    "Winograd Fourier transform algorithm"
-   ],
+   "aliases": [],
    "judge": "npe",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "minimal-multiplication FFT and its small-n modules"
+   "evidence": "src/llvm head nouns: Winograd",
+   "why": "minimal-multiplication FFT family"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Stockham",
-  "a": {
-   "name": "Stockham",
-   "aliases": [
-    "Stockham algorithm",
-    "Stockham autosort FFT"
-   ],
-   "judge": "npe",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "autosort FFT variant named in libraries and papers"
+  "name": "Sliding DFT",
+  "a": null,
+  "b": {
+   "name": "Sliding DFT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sliding DFT",
+   "why": "windowed fast DFT update"
   },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Goertzel",
-  "a": {
-   "name": "Goertzel",
-   "aliases": [
-    "Goertzel algorithm"
-   ],
-   "judge": "race",
-   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
-   "why": "single-bin DFT algorithm named in its own right"
-  },
-  "b": null,
   "batch": "batch-00.txt"
  }
 ]

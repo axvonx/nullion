@@ -1,0 +1,450 @@
+{
+ "id": "proof-system",
+ "prompt": "Name a proof system",
+ "accepts": "Any named interactive or succinct argument or zero-knowledge proof system from the literature or a published implementation.",
+ "answers": [
+  {
+   "name": "Hilbert system",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Resolution",
+   "aliases": [
+    "Resolution (logic)"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Calculus of Inductive Constructions",
+   "aliases": [
+    "CIC",
+    "Coq",
+    "Coq's CIC",
+    "Coq calculus"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Lean kernel",
+   "aliases": [
+    "Lean's kernel",
+    "Lean",
+    "Lean 4 kernel"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "zk-SNARK",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "STARK",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Bulletproofs",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Separation logic",
+   "aliases": [
+    "Reynolds separation logic",
+    "Concurrent separation logic"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Principia Mathematica",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Natural deduction",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Sequent calculus",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Isabelle/HOL",
+   "aliases": [
+    "Isabelle",
+    "HOL"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Martin-Löf type theory",
+   "aliases": [
+    "MLTT",
+    "intuitionistic type theory"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Hoare logic",
+   "aliases": [
+    "Hoare triples",
+    "Hoare calculus",
+    "Floyd-Hoare logic"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Analytic tableaux",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Gentzen's LK",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Frege system",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Semantic tableaux",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SLD resolution",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Agda",
+   "aliases": [
+    "Agda (programming language)",
+    "Agda type theory",
+    "Agda's type theory"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "HOL Light",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Pure type system",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Gentzen's NK",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Frege's Begriffsschrift",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Lambek calculus",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Hyperresolution",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Superposition calculus",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Linear logic",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Method of analytic tableaux",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Nested sequent calculus",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Proof net",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Logic for Computable Functions",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Epsilon calculus",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "KeY",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Gentzen's NJ",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Gentzen's LJ",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Dynamic logic",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Hilbert-Ackermann calculus",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Girard's LL",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Calculus of Constructions",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Nullstellensatz certificates",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Display calculus",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Hypersequent calculus",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Calculus of structures",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Prefixed tableaux",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cubical type theory",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Polynomial calculus",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cutting planes",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Extensional type theory",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Rely-guarantee logic",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Extended Frege system",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "System U",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lambda-mu calculus",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hypersequent",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Model elimination",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Automath",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Spartan",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ligero",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Aurora",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sonic",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Deep inference",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Logical framework",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Implicational propositional calculus",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Primitive recursive functional",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Łukasiewicz's three-axiom calculus",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Prawitz's natural deduction",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Fitch-style natural deduction",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kleene's G3",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Robinson resolution calculus",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Beth tableaux",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Smullyan tableaux",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gröbner basis proof certificates",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Positivstellensatz refutations",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "LK without cut",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Isabelle/Pure",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Incorrectness logic",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Connection calculus",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lambda-Pi calculus modulo",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sum-of-squares proof system",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ordered resolution",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lovász-Schrijver proof system",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bunched implications sequent calculus",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cirquent calculus",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

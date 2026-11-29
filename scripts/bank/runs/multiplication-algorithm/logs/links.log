@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 20s, exit 0, prompt 1950 chars, stdout 4060 chars
+tion_algorithm", "RNS multiplication": "https://en.wikipedia.org/wiki/Residue_number_system", "Toom-2.5": "https://en.wikipedia.org/wiki/Toom%E2%80%93Cook_multiplication", "Number-theoretic transform multiplication": "https://en.wikipedia.org/wiki/Number-theoretic_transform", "Crandall's Mersenne-prime multiplication": null, "Interleaved modular multiplication": null, "Canonical signed digit multiplication": "https://en.wikipedia.org/wiki/Canonical_signed_digit", "Modified Baugh–Wooley": null, "Systolic array multiplier": "https://en.wikipedia.org/wiki/Systolic_array", "Comba multiplication": null, "Fürer's algorithm": "https://en.wikipedia.org/wiki/F%C3%BCrer%27s_algorithm", "Harvey-van der Hoeven algorithm": null, "Winograd's inner-product trick": null, "Kronecker substitution": null, "Chinese-remainder-theorem multiplication": "https://en.wikipedia.org/wiki/Chinese_remainder_theorem", "Shoup multiplication": null, "Radix-8 Booth encoding": "https://en.wikipedia.org/wiki/Booth%27s_multiplication_algorithm", "Covanov–Thomé algorithm": null, "Winograd polynomial multiplication": null, "Truncated FFT multiplication": null, "Plantard multiplication": null, "Brickell's modular multiplication": null, "Pezaris array multiplier": null, "4:2 compressor tree multiplier": null, "Iterative logarithmic multiplier": null, "Mastrovito multiplier": null, "Massey–Omura multiplier": null, "CORDIC-based multiplication": "https://en.wikipedia.org/wiki/CORDIC", "Genaille–Lucas rulers": null}}}}
+stderr: usage: 5165 in, 5669 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py multiplication-algorithm  [0s, exit 0]
+wikipedia 24/24
+33/61 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 1}
+0 links on other hosts left out → design/links/review.txt
+

@@ -10,3 +10,82 @@ PIPELINE FAILED: gemini failed after 4 attempts: ValueError: covers names no sou
 [proof-system] plan: running...
 
 PIPELINE FAILED: gemini failed after 4 attempts: ValueError: listing {'repo': 'coq/coq', 'path': 'theories', 'type': 'dir'} has only 2 entries: not a useful source
+
+== pipeline proof-system: scripts/bank/pipeline.py proof-system
+[proof-system] plan: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1271, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1264, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1141, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1116, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1112, in <lambda>
+    fn = {"plan": lambda: stage_plan(run), "harvest": lambda: stage_harvest(run, force), "filter": lambda: stage_filter(run),
+                          ~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 435, in stage_plan
+    with_heads = [p for p in sorted(PLANS.glob("*.json")) if "heads" in json.loads(p.read_text())]
+                                                                                   ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/pathlib/__init__.py", line 986, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/pathlib/__init__.py", line 970, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/axvon/nullion/scripts/bank/plans/fft-algorithm.json'
+!! proof-system: its plan's sources failed at plan ([Errno 2] No such file or directory: '/Users/axvon/nullion/scripts/bank/plans/fft-algorithm.json'); redrafting the plan once
+
+== pipeline proof-system (new plan): scripts/bank/pipeline.py proof-system --from plan --force
+[proof-system] plan: running...
+[proof-system] plan: done in 26s
+[proof-system] harvest: running...
+[proof-system] harvest: done in 8s
+[proof-system] filter: running...
+  proof-system: batch-00.b: 25 kept
+  proof-system: batch-00.a: 25 kept
+[proof-system] filter: done in 48s
+[proof-system] compare: running...
+[proof-system] compare: done in 0s
+[proof-system] escalate: running...
+[proof-system] escalate: done in 16s
+[proof-system] merge: running...
+[proof-system] merge: done in 8s
+[proof-system] obvious: running...
+[proof-system] obvious: done in 11s
+[proof-system] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 16/60 real probe answers playable (27%); 0 Inbox-only, 44 added to the Inbox; misses: Analytic tableaux, Gentzen's NK, Gentzen's NJ, Gentzen's LK, Gentzen's LJ, Frege system, Dynamic logic, Łukasiewicz's three-axiom calculus, Hilbert-Ackermann calculus, Prawitz's natural deduction, Fitch-style natural deduction, Kleene's G3 ... (design/recall/proof-system-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! proof-system: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox proof-system: scripts/bank/promote-inbox.py proof-system
+proof-system: 55 promoted
+55 Inbox lines promoted
+
+== pipeline proof-system (from recall): scripts/bank/pipeline.py proof-system --from recall
+[proof-system] plan: done (skipped)
+[proof-system] harvest: done (skipped)
+[proof-system] filter: done (skipped)
+[proof-system] compare: done (skipped)
+[proof-system] escalate: done (skipped)
+[proof-system] merge: done (skipped)
+[proof-system] obvious: done (skipped)
+[proof-system] recall: running...
+[proof-system] recall: done in 0s
+[proof-system] dupes: running...
+[proof-system] dupes: done in 0s
+[proof-system] links: running...
+[proof-system] links: done in 20s
+[proof-system] precision: running...
+[proof-system] precision: done in 22s
+[proof-system] report: running...
+[proof-system] report: done in 0s
+[proof-system] COMPLETE (still status: draft). Report: bank/reports/proof-system.md
+[proof-system] NEEDS A LOOK: link coverage: 40/83 answers have a verified link (48%); prompt link yes
+[proof-system] NEEDS A LOOK: scripts/bank/plans/proof-system.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[proof-system] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Cirquent calculus; Separation logic, Principia Mathematica): the owner vets them
+[proof-system] NEEDS A LOOK: scripts/bank/obvious-draft/proof-system.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

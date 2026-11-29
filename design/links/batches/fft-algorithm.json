@@ -1,0 +1,330 @@
+{
+ "id": "fft-algorithm",
+ "prompt": "Name an FFT algorithm",
+ "accepts": "Any named algorithm for computing the discrete Fourier transform fast, including radix, prime-factor and convolution-based variants.",
+ "answers": [
+  {
+   "name": "split-radix FFT",
+   "aliases": [
+    "Split-radix FFT algorithm"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Bluestein's algorithm",
+   "aliases": [
+    "Bluestein FFT",
+    "chirp z-transform",
+    "Bluestein",
+    "Bluestein's FFT"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Rader's algorithm",
+   "aliases": [
+    "Rader's FFT algorithm",
+    "Rader"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Good-Thomas algorithm",
+   "aliases": [
+    "Prime-factor FFT algorithm",
+    "prime-factor FFT",
+    "Good-Thomas",
+    "Good-Thomas FFT",
+    "prime-factor algorithm"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Goertzel algorithm",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Winograd FFT",
+   "aliases": [
+    "Winograd",
+    "Winograd Fourier transform algorithm",
+    "WFTA"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Cooley-Tukey",
+   "aliases": [
+    "Cooley–Tukey FFT algorithm",
+    "radix-2 FFT",
+    "radix-2",
+    "Cooley-Tukey FFT",
+    "Cooley-Tukey algorithm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Stockham autosort FFT",
+   "aliases": [
+    "Stockham algorithm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "radix-4 FFT",
+   "aliases": [
+    "radix-4"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "mixed-radix FFT",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "decimation-in-time FFT",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Pease FFT",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Schönhage-Strassen transform",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Bruun's FFT algorithm",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "FFTW",
+   "aliases": [
+    "Fastest Fourier Transform in the West"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "vector-radix FFT",
+   "aliases": [
+    "Vector-radix FFT algorithm"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "number-theoretic transform",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Nussbaumer's transform",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bruun's FFT",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "six-step FFT",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Fermat number transform",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Mersenne number transform",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bailey's FFT",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Danielson-Lanczos algorithm",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "radix-8 FFT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "real FFT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "radix-3 FFT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Yavne's algorithm",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "pruned FFT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "real-FFT packing trick",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Korn-Lambiotte FFT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Singleton FFT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Temperton FFT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Sorensen real-valued FFT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "radix-2^2 FFT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "chirp transform algorithm",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "radix-4 Stockham FFT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bailey's FFT algorithm",
+   "aliases": [
+    "four-step FFT"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Irrational base discrete weighted transform",
+   "aliases": [
+    "IBDWT"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sliding DFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "decimation-in-frequency FFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "radix-16 FFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Duhamel-Hollmann algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gentleman-Sande FFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Rader-Brenner algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "radix-5 FFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "radix-7 FFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Good-Thomas index map",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "conjugate-pair split-radix FFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "modified split-radix FFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Glassman FFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kolba-Parks FFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Johnson-Burrus FFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Nussbaumer-Quandalle polynomial transform",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FFTW codelets",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Pollard's finite-field FFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cyclotomic fast Fourier transform",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

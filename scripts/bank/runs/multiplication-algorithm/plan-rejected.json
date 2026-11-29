@@ -1,41 +1,36 @@
 {
- "error": "GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 251 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest",
+ "error": "GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 48 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest",
  "plan": {
   "heads": [
-   "multiplication",
    "multiplier",
    "reduction",
-   "algorithm",
-   "recoding"
+   "recoding",
+   "multiplication"
   ],
   "trees": [
    "kernel",
    "src/llvm",
    "src/cpython",
+   "src/openjdk",
    "src/linux",
    "src/freebsd",
-   "src/xnu",
-   "src/openjdk",
-   "src/postgres",
-   "src/redis",
-   "src/illumos-gate"
+   "src/xnu"
   ],
   "covers": {
    "Grade-school and hand methods": [
-    "kernel",
     "src/cpython",
-    "src/freebsd"
+    "src/freebsd",
+    "kernel"
    ],
    "Divide-and-conquer integer multiplication": [
     "src/openjdk",
     "src/cpython",
-    "src/postgres",
     "src/llvm"
    ],
    "Transform and polynomial methods": [
     "src/llvm",
-    "src/postgres",
-    "kernel"
+    "kernel",
+    "src/cpython"
    ],
    "Modular multiplication": [
     "src/linux",
@@ -46,8 +41,7 @@
    "Signed and recoding methods": [
     "src/llvm",
     "src/linux",
-    "src/freebsd",
-    "src/illumos-gate"
+    "src/freebsd"
    ],
    "Hardware multiplier designs": [
     "kernel",

@@ -1,5 +1,5 @@
 {
- "error": "fft-algorithm: only 5 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "error": "fft-algorithm: only 7 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
  "plan": {
   "heads": [
    "FFT",
@@ -8,54 +8,71 @@
    "radix-2",
    "radix-4",
    "Winograd",
-   "Rader"
+   "Rader",
+   "Bluestein",
+   "Goertzel",
+   "Stockham"
   ],
   "trees": [
    "src/llvm",
-   "src/linux",
    "src/cpython",
+   "src/linux",
    "src/openjdk",
+   "src/rust",
    "kernel"
   ],
   "wiki": [
    "Category:Number theoretic algorithms"
   ],
+  "repology": [
+   {
+    "repo": "hackage",
+    "category": "Algorithms"
+   }
+  ],
   "covers": {
    "Cooley-Tukey": [
     "src/llvm",
-    "src/linux",
     "src/cpython",
+    "src/linux",
     "kernel"
    ],
    "radix-n families": [
     "src/llvm",
     "src/cpython",
-    "src/openjdk"
+    "src/openjdk",
+    "src/rust"
    ],
    "split-radix": [
     "src/linux",
-    "src/llvm"
+    "src/llvm",
+    "src/rust"
    ],
    "Bluestein": [
     "src/llvm",
-    "src/cpython"
+    "src/cpython",
+    "src/openjdk"
    ],
    "Rader": [
     "src/llvm",
-    "src/cpython"
+    "src/cpython",
+    "src/rust"
    ],
    "prime-factor": [
     "src/llvm",
-    "src/linux"
+    "src/linux",
+    "src/rust"
    ],
    "Winograd": [
     "src/llvm",
     "src/linux",
-    "src/cpython"
+    "src/cpython",
+    "src/rust"
    ],
    "Bruun and Goertzel": [
     "src/linux",
-    "src/llvm"
+    "src/llvm",
+    "src/openjdk"
    ],
    "number-theoretic": [
     "Category:Number theoretic algorithms",
@@ -64,7 +81,8 @@
    "pruned and real-input": [
     "src/linux",
     "src/llvm",
-    "src/cpython"
+    "src/cpython",
+    "src/rust"
    ]
   },
   "context": [

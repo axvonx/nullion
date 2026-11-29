@@ -1,0 +1,214 @@
+{
+ "split-radix FFT": {
+  "score": 1.43,
+  "confidence": 0.69
+ },
+ "Bluestein's algorithm": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "Rader's algorithm": {
+  "score": 0.89,
+  "confidence": 0.77
+ },
+ "Cooley-Tukey": {
+  "score": 4.19,
+  "confidence": 0.48
+ },
+ "Stockham autosort FFT": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "radix-4 FFT": {
+  "score": 1.9,
+  "confidence": 0.68
+ },
+ "mixed-radix FFT": {
+  "score": 1.54,
+  "confidence": 0.67
+ },
+ "decimation-in-time FFT": {
+  "score": 2.62,
+  "confidence": 0.55
+ },
+ "Pease FFT": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "Schönhage-Strassen transform": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "Bruun's FFT algorithm": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "FFTW": {
+  "score": 2.59,
+  "confidence": 0.56
+ },
+ "vector-radix FFT": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "number-theoretic transform": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "Nussbaumer's transform": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Bruun's FFT": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "six-step FFT": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Fermat number transform": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Mersenne number transform": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Bailey's FFT": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Danielson-Lanczos algorithm": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "radix-8 FFT": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "real FFT": {
+  "score": 1.63,
+  "confidence": 0.59
+ },
+ "radix-3 FFT": {
+  "score": 1.02,
+  "confidence": 0.78
+ },
+ "Yavne's algorithm": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "pruned FFT": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "real-FFT packing trick": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Korn-Lambiotte FFT": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Singleton FFT": {
+  "score": 1.17,
+  "confidence": 0.42
+ },
+ "Temperton FFT": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Sorensen real-valued FFT": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "radix-2^2 FFT": {
+  "score": 1.21,
+  "confidence": 0.64
+ },
+ "chirp transform algorithm": {
+  "score": 0.76,
+  "confidence": 0.73
+ },
+ "radix-4 Stockham FFT": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Bailey's FFT algorithm": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Irrational base discrete weighted transform": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Sliding DFT": {
+  "score": 0.89,
+  "confidence": 0.75
+ },
+ "decimation-in-frequency FFT": {
+  "score": 1.86,
+  "confidence": 0.62
+ },
+ "radix-16 FFT": {
+  "score": 0.96,
+  "confidence": 0.75
+ },
+ "Duhamel-Hollmann algorithm": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Gentleman-Sande FFT": {
+  "score": 0.52,
+  "confidence": 0.7
+ },
+ "Rader-Brenner algorithm": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "radix-5 FFT": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "radix-7 FFT": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Good-Thomas index map": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "conjugate-pair split-radix FFT": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "modified split-radix FFT": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Glassman FFT": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Kolba-Parks FFT": {
+  "score": 0.63,
+  "confidence": 0.66
+ },
+ "Johnson-Burrus FFT": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Nussbaumer-Quandalle polynomial transform": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "FFTW codelets": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "Pollard's finite-field FFT": {
+  "score": 0.29,
+  "confidence": 0.86
+ }
+}

@@ -1,61 +1,37 @@
 {
  "fft-algorithm": [
   {
-   "name": "radix-2",
+   "name": "radix-2 FFT",
    "aliases": [
-    "radix-2 FFT"
+    "radix-2"
    ],
    "judge": "off-by-one",
-   "why": "radix-2 Cooley-Tukey family, named in source trees"
+   "why": "the basic power-of-two decimation FFT"
   },
   {
-   "name": "split-radix",
+   "name": "Winograd FFT",
    "aliases": [
-    "split-radix FFT"
-   ],
-   "judge": "off-by-one",
-   "why": "Yavne/Duhamel-Hollmann split-radix FFT, named in its own right"
-  },
-  {
-   "name": "Bluestein",
-   "aliases": [
-    "Bluestein's algorithm"
-   ],
-   "judge": "off-by-one",
-   "why": "chirp z-transform algorithm for arbitrary lengths"
-  },
-  {
-   "name": "Rader",
-   "aliases": [
-    "Rader's algorithm"
-   ],
-   "judge": "off-by-one",
-   "why": "prime-length DFT reducing to cyclic convolution"
-  },
-  {
-   "name": "Winograd",
-   "aliases": [
+    "Winograd",
     "Winograd Fourier transform algorithm"
    ],
    "judge": "npe",
-   "why": "minimal-multiplication Winograd FFT and its small-n modules"
+   "why": "minimal-multiplication FFT with small-n modules"
   },
   {
-   "name": "Stockham",
+   "name": "Irrational base discrete weighted transform",
    "aliases": [
-    "Stockham algorithm",
-    "Stockham autosort FFT"
+    "IBDWT"
    ],
-   "judge": "npe",
-   "why": "Stockham autosort FFT variant named in libraries and papers"
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "weighted FFT-based convolution used in large-integer multiplication"
   },
   {
-   "name": "Goertzel",
-   "aliases": [
-    "Goertzel algorithm"
-   ],
-   "judge": "race",
-   "why": "Goertzel single-bin DFT algorithm, in scope as a named FFT-literature algorithm"
+   "name": "Sliding DFT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "windowed fast DFT update"
   }
  ]
 }

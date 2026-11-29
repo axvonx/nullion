@@ -1,0 +1,193 @@
+{
+ "proof-system": [
+  {
+   "name": "Hilbert system",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Proof theory: Hilbert system",
+   "why": "Canonical axiomatic calculus, named in every logic course"
+  },
+  {
+   "name": "Resolution",
+   "aliases": [
+    "Resolution (logic)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Proof theory: Resolution (logic)",
+   "why": "Core refutation method in automated theorem proving"
+  },
+  {
+   "name": "Natural deduction",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Proof theory: Natural deduction",
+   "why": "Standard introductory proof system that many programmers meet"
+  },
+  {
+   "name": "Sequent calculus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Proof theory: Sequent calculus",
+   "why": "Gentzen-style system widely used in proof theory and automated reasoning"
+  },
+  {
+   "name": "Separation logic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Proof theory: Separation logic",
+   "why": "Program-logic calculus that many verification-aware developers know"
+  },
+  {
+   "name": "Linear logic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Proof theory: Linear logic",
+   "why": "Girard's resource-sensitive proof system, known mainly to specialists"
+  },
+  {
+   "name": "SLD resolution",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Proof theory: SLD resolution",
+   "why": "Resolution strategy behind Prolog execution"
+  },
+  {
+   "name": "Agda",
+   "aliases": [
+    "Agda (programming language)"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Proof assistants: Agda (programming language)",
+   "why": "Dependently typed proof system known to type theory users"
+  },
+  {
+   "name": "HOL Light",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Proof assistants: HOL Light",
+   "why": "Lightweight higher-order logic kernel known to HOL specialists"
+  },
+  {
+   "name": "Method of analytic tableaux",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Proof theory: Method of analytic tableaux",
+   "why": "Smullyan-style refutation calculus known to logicians"
+  },
+  {
+   "name": "Pure type system",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Proof theory: Pure type system",
+   "why": "Generalised type-theoretic framework known to type theorists"
+  },
+  {
+   "name": "System U",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Proof theory: System U",
+   "why": "Girard's paradoxical type system, deep internals only"
+  },
+  {
+   "name": "Lambda-mu calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Proof theory: Lambda-mu calculus",
+   "why": "Parigot's classical proof-term calculus, deep specialist knowledge"
+  },
+  {
+   "name": "Nested sequent calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Proof theory: Nested sequent calculus",
+   "why": "Generalisation of sequents for modal logics, deep internals only"
+  },
+  {
+   "name": "Hypersequent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Proof theory: Hypersequent",
+   "why": "Multi-sequent calculus for intermediate logics, deep internals only"
+  },
+  {
+   "name": "Cirquent calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Proof theory: Cirquent calculus",
+   "why": "Japaridze's graph-based proof calculus, deep internals only"
+  },
+  {
+   "name": "Deep inference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Proof theory: Deep inference",
+   "why": "Rule-application framework for structural proof theory, deep internals only"
+  },
+  {
+   "name": "Proof net",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Proof theory: Proof net",
+   "why": "Graph representation of linear logic proofs, known to specialists"
+  },
+  {
+   "name": "Model elimination",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Mathematical proofs: Model elimination",
+   "why": "Loveland's tableau-style prover calculus, deep internals only"
+  },
+  {
+   "name": "Automath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Proof assistants: Automath",
+   "why": "De Bruijn's early proof-checking system, deep history only"
+  },
+  {
+   "name": "Logic for Computable Functions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Proof assistants: Logic for Computable Functions",
+   "why": "Scott's logic behind the LCF kernel, known to specialists"
+  },
+  {
+   "name": "Principia Mathematica",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Mathematical proofs: Principia Mathematica",
+   "why": "Whitehead and Russell's calculus that many have heard of"
+  },
+  {
+   "name": "Epsilon calculus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Proof theory: Epsilon calculus",
+   "why": "Hilbert's formal system with epsilon terms, known to systems people"
+  },
+  {
+   "name": "Logical framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Proof assistants: Logical framework",
+   "why": "Meta-level system for encoding other logics, deep internals only"
+  },
+  {
+   "name": "Bunched logic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Proof theory: Bunched logic",
+   "why": "Logic underlying separation logic's proof calculus, deep internals only"
+  }
+ ],
+ "womm_candidates": [
+  "Linear logic",
+  "Principia Mathematica",
+  "Proof net"
+ ],
+ "bitflip_candidates": [
+  "Automath",
+  "Cirquent calculus",
+  "Lambda-mu calculus"
+ ]
+}

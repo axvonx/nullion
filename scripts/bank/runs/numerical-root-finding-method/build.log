@@ -180,3 +180,41 @@ Traceback (most recent call last):
   File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 731, in check_obvious
     raise ValueError(f"expected a JSON list of {lo} to {hi} answer groups")
 ValueError: expected a JSON list of 15 to 60 answer groups
+
+== pipeline numerical-root-finding-method: scripts/bank/pipeline.py numerical-root-finding-method
+[numerical-root-finding-method] plan: done (skipped)
+[numerical-root-finding-method] harvest: done (skipped)
+[numerical-root-finding-method] filter: done (skipped)
+[numerical-root-finding-method] compare: done (skipped)
+[numerical-root-finding-method] escalate: done (skipped)
+[numerical-root-finding-method] merge: done (skipped)
+[numerical-root-finding-method] obvious: running...
+[numerical-root-finding-method] obvious: done in 0s
+[numerical-root-finding-method] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 25/53 real probe answers playable (47%); 1 Inbox-only, 27 added to the Inbox; misses: Anderson acceleration, Newton's method for systems, TOMS 748, Pegasus method, Chebyshev's method, Schröder's method, Aitken's delta-squared process, rtsafe, Kung–Traub method, Ostrowski's method, Jarratt's method, Anderson–Björck method ... (design/recall/numerical-root-finding-method-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! numerical-root-finding-method: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox numerical-root-finding-method: scripts/bank/promote-inbox.py numerical-root-finding-method
+numerical-root-finding-method: 29 promoted
+29 Inbox lines promoted
+
+== pipeline numerical-root-finding-method (from recall): scripts/bank/pipeline.py numerical-root-finding-method --from recall
+[numerical-root-finding-method] plan: done (skipped)
+[numerical-root-finding-method] harvest: done (skipped)
+[numerical-root-finding-method] filter: done (skipped)
+[numerical-root-finding-method] compare: done (skipped)
+[numerical-root-finding-method] escalate: done (skipped)
+[numerical-root-finding-method] merge: done (skipped)
+[numerical-root-finding-method] obvious: done (skipped)
+[numerical-root-finding-method] recall: running...
+[numerical-root-finding-method] recall: done in 9s
+[numerical-root-finding-method] dupes: running...
+[numerical-root-finding-method] dupes: done in 0s
+[numerical-root-finding-method] links: running...
+[numerical-root-finding-method] links: done in 18s
+[numerical-root-finding-method] precision: running...
+[numerical-root-finding-method] precision: done in 27s
+[numerical-root-finding-method] report: running...
+[numerical-root-finding-method] report: done in 0s
+[numerical-root-finding-method] COMPLETE (still status: draft). Report: bank/reports/numerical-root-finding-method.md

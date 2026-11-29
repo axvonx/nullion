@@ -1,0 +1,50 @@
+{
+ "proof-system": [
+  {
+   "name": "Deep inference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Proof-theoretic rule-application framework; a named calculus family but its membership as a system is uncertain"
+  },
+  {
+   "name": "Logic for Computable Functions",
+   "aliases": [],
+   "judge": "race",
+   "why": "Scott's logic behind the Edinburgh LCF proof-assistant kernel, a named proof system"
+  },
+  {
+   "name": "Epsilon calculus",
+   "aliases": [],
+   "judge": "race",
+   "why": "Hilbert's named formal proof system with epsilon terms"
+  },
+  {
+   "name": "Logical framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Meta-level type-theoretic system for encoding other logics; generic kind name, so membership is unsure"
+  },
+  {
+   "name": "KeY",
+   "aliases": [],
+   "judge": "race",
+   "why": "Dynamic logic proof calculus for Java, listed in the scope examples"
+  },
+  {
+   "name": "Implicational propositional calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Axiomatic implication-only calculus in the Łukasiewicz style; a logic fragment name that may not count as a named system"
+  },
+  {
+   "name": "Primitive recursive functional",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Gödel's system T, a typed calculus used as a proof system for arithmetic; the name is generic"
+  }
+ ]
+}

@@ -1,12 +1,16 @@
 {
  "womm_candidates": [
+  "Goertzel algorithm",
+  "Bruun's FFT algorithm",
+  "Winograd FFT",
   "Winograd",
-  "Rader",
-  "Bluestein"
+  "Good-Thomas algorithm"
  ],
  "bitflip_candidates": [
-  "Goertzel",
-  "Stockham",
-  "split-radix"
+  "Irrational base discrete weighted transform",
+  "Cyclotomic fast Fourier transform",
+  "Bailey's FFT algorithm",
+  "Bruun's FFT algorithm",
+  "Sliding DFT"
  ]
 }

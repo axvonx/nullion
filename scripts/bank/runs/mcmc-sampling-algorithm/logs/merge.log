@@ -4,3 +4,25 @@ mcmc-sampling-algorithm: 3 new candidates -> /Users/axvon/nullion/scripts/bank/m
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py mcmc-sampling-algorithm /Users/axvon/nullion/scripts/bank/mined/mcmc-sampling-algorithm/final.json /Users/axvon/nullion/scripts/bank/mined/mcmc-sampling-algorithm/agreed /Users/axvon/nullion/scripts/bank/mined/mcmc-sampling-algorithm/resolved  [0s, exit 0]
 mcmc-sampling-algorithm: 9 new candidates -> /Users/axvon/nullion/scripts/bank/mined/mcmc-sampling-algorithm/final.json; 0 aliases added to bank/data-graphics-algorithms/mcmc-sampling-algorithm.md
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py mcmc-sampling-algorithm /Users/axvon/nullion/scripts/bank/mined/mcmc-sampling-algorithm/final.json /Users/axvon/nullion/scripts/bank/mined/mcmc-sampling-algorithm/agreed /Users/axvon/nullion/scripts/bank/mined/mcmc-sampling-algorithm/resolved  [0s, exit 0]
+note: MCLMC: batches disagree (race vs heisenbug); keeping the shallower
+mcmc-sampling-algorithm: 23 new candidates -> /Users/axvon/nullion/scripts/bank/mined/mcmc-sampling-algorithm/final.json; 0 aliases added to bank/data-graphics-algorithms/mcmc-sampling-algorithm.md
+
+--- haiku call, 6s, exit 0, prompt 4677 chars, stdout 139 chars
+{"bitflip": "preconditioned Crank–Nicolson algorithm", "womm": ["Wang-Landau algorithm", "reversible-jump MCMC", "Coupling from the past"]}
+stderr: usage: 3148 in, 948 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/mcmc-sampling-algorithm/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+mcmc-sampling-algorithm: filled 23 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  02:01:48
+   Duration  219ms (transform 61%, tests 22%, import 16%, worker 1%)
+
+

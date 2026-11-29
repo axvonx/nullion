@@ -1,5 +1,131 @@
 {
- "fft-algorithm": [],
- "womm_candidates": [],
- "bitflip_candidates": []
+ "fft-algorithm": [
+  {
+   "name": "Cooley-Tukey",
+   "aliases": [
+    "radix-2 FFT",
+    "Cooley–Tukey FFT algorithm"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Cooley–Tukey FFT algorithm",
+   "why": "original radix-2 FFT, canonical"
+  },
+  {
+   "name": "split-radix FFT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Split-radix FFT algorithm",
+   "why": "named 1968 split-radix variant"
+  },
+  {
+   "name": "Bluestein's algorithm",
+   "aliases": [
+    "Bluestein"
+   ],
+   "judge": "off-by-one",
+   "evidence": "bluestein",
+   "why": "arbitrary-length chirp convolution FFT"
+  },
+  {
+   "name": "Rader's algorithm",
+   "aliases": [
+    "Rader's FFT algorithm",
+    "Rader"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Rader's FFT algorithm",
+   "why": "prime-length DFT via convolution"
+  },
+  {
+   "name": "Stockham algorithm",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/llvm head nouns: Stockham",
+   "why": "autosort FFT, named in sources"
+  },
+  {
+   "name": "Good-Thomas algorithm",
+   "aliases": [
+    "Prime-factor FFT algorithm"
+   ],
+   "judge": "npe",
+   "evidence": "Prime-factor FFT algorithm",
+   "why": "CRT index-map prime-factor FFT"
+  },
+  {
+   "name": "Winograd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/llvm head nouns: Winograd",
+   "why": "minimal-multiplication FFT family"
+  },
+  {
+   "name": "radix-4 FFT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/llvm head nouns: radix-4",
+   "why": "named radix-4 family"
+  },
+  {
+   "name": "Goertzel algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Goertzel algorithm",
+   "why": "single-bin DFT, specialist-known"
+  },
+  {
+   "name": "Bruun's FFT algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bruun's FFT algorithm",
+   "why": "polynomial-based FFT, named in literature"
+  },
+  {
+   "name": "Bailey's FFT algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bailey's FFT algorithm",
+   "why": "four-step FFT, deep internals"
+  },
+  {
+   "name": "Cyclotomic fast Fourier transform",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyclotomic fast Fourier transform",
+   "why": "number-theoretic variant, deep internals"
+  },
+  {
+   "name": "Vector-radix FFT algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Vector-radix FFT algorithm",
+   "why": "multidimensional FFT, systems-known"
+  },
+  {
+   "name": "Sliding DFT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sliding DFT",
+   "why": "windowed fast DFT update"
+  },
+  {
+   "name": "FFTW",
+   "aliases": [
+    "Fastest Fourier Transform in the West"
+   ],
+   "judge": "leak",
+   "evidence": "Fastest Fourier Transform in the West",
+   "why": "named library implementation, widely used"
+  }
+ ],
+ "womm_candidates": [
+  "Goertzel algorithm",
+  "Winograd",
+  "Good-Thomas algorithm"
+ ],
+ "bitflip_candidates": [
+  "Bruun's FFT algorithm",
+  "Cyclotomic fast Fourier transform",
+  "Sliding DFT"
+ ]
 }

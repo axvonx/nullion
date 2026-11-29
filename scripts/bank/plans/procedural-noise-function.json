@@ -4,10 +4,14 @@
    "repo": "ashima/webgl-noise",
    "path": "src",
    "type": "file"
+  },
+  {
+   "repo": "stegu/webgl-noise",
+   "path": "src",
+   "type": "file"
   }
  ],
  "heads": [
-  "noise function",
   "noise"
  ],
  "trees": [
@@ -18,31 +22,37 @@
  ],
  "wiki": [
   "Category:Noise (graphics)",
-  "Category:Noise"
+  "Category:Noise",
+  "Category:Noise music"
  ],
  "covers": {
   "gradient noise": [
    "Category:Noise (graphics)",
    "ashima/webgl-noise/src",
+   "stegu/webgl-noise/src",
    "src/llvm"
   ],
   "value noise": [
    "Category:Noise (graphics)",
-   "ashima/webgl-noise/src",
-   "kernel"
+   "Category:Noise",
+   "kernel",
+   "src/llvm"
   ],
   "cellular noise": [
    "Category:Noise (graphics)",
-   "ashima/webgl-noise/src"
+   "stegu/webgl-noise/src",
+   "src/llvm"
   ],
   "wavelet and sparse-convolution noise": [
    "Category:Noise (graphics)",
+   "Category:Noise",
    "kernel",
    "src/rust"
   ],
   "fractal and sum variants": [
    "Category:Noise (graphics)",
    "ashima/webgl-noise/src",
+   "stegu/webgl-noise/src",
    "src/llvm"
   ],
   "hash and lattice primitives": [
@@ -52,16 +62,19 @@
   ],
   "gradient-based alternatives": [
    "Category:Noise (graphics)",
-   "ashima/webgl-noise/src"
+   "ashima/webgl-noise/src",
+   "stegu/webgl-noise/src"
   ],
   "procedural texture noise in shading": [
    "ashima/webgl-noise/src",
+   "stegu/webgl-noise/src",
    "Category:Noise (graphics)"
   ],
   "spectral and random-field noise": [
    "Category:Noise",
    "src/rust",
-   "kernel"
+   "kernel",
+   "src/linux"
   ]
  },
  "context": [

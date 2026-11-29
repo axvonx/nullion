@@ -1,0 +1,107 @@
+[
+ {
+  "name": "Russian peasant multiplication",
+  "aliases": [
+   "Russian peasant",
+   "peasant multiplication",
+   "Russian multiplication",
+   "doubling and halving"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Mitchell's logarithmic multiplier",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Winograd polynomial multiplication",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FOIL method",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Bit-serial multiplier",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Winograd's inner-product trick",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Comba multiplication",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Iterative logarithmic multiplier",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Massey–Omura multiplier",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Modified Booth encoding",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Montgomery reduction",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CORDIC-based multiplication",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ethiopian multiplication",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Brickell's modular multiplication",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Shoup multiplication",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Carry-save multiplier",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Truncated FFT multiplication",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Toom-4",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Shift-and-add multiplication",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Toom-2.5",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

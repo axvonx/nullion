@@ -1,0 +1,595 @@
+[
+ {
+  "name": "Metropolis",
+  "aliases": [
+   "Metropolis algorithm",
+   "Metropolis method",
+   "Metropolis sampler"
+  ],
+  "sub_kind": "Metropolis family",
+  "depth": "common"
+ },
+ {
+  "name": "Metropolis-Hastings",
+  "aliases": [
+   "MH",
+   "M-H",
+   "Metropolis Hastings",
+   "MH algorithm"
+  ],
+  "sub_kind": "Metropolis family",
+  "depth": "common"
+ },
+ {
+  "name": "Gibbs sampling",
+  "aliases": [
+   "Gibbs sampler",
+   "Gibbs",
+   "Gibbs MCMC"
+  ],
+  "sub_kind": "Gibbs family",
+  "depth": "common"
+ },
+ {
+  "name": "Hamiltonian Monte Carlo",
+  "aliases": [
+   "HMC",
+   "Hybrid Monte Carlo"
+  ],
+  "sub_kind": "Gradient-based",
+  "depth": "common"
+ },
+ {
+  "name": "Random-walk Metropolis",
+  "aliases": [
+   "RWM",
+   "random walk Metropolis",
+   "RW-MH"
+  ],
+  "sub_kind": "Metropolis family",
+  "depth": "common"
+ },
+ {
+  "name": "Slice sampling",
+  "aliases": [
+   "slice sampler",
+   "slice sampling MCMC"
+  ],
+  "sub_kind": "Slice and auxiliary-variable",
+  "depth": "common"
+ },
+ {
+  "name": "NUTS",
+  "aliases": [
+   "No-U-Turn Sampler",
+   "No U-Turn Sampler",
+   "no-U-turn sampler"
+  ],
+  "sub_kind": "Gradient-based",
+  "depth": "common"
+ },
+ {
+  "name": "Parallel tempering",
+  "aliases": [
+   "PT",
+   "parallel tempering MCMC"
+  ],
+  "sub_kind": "Population and tempering",
+  "depth": "common"
+ },
+ {
+  "name": "Swendsen-Wang",
+  "aliases": [
+   "SW",
+   "Swendsen-Wang algorithm",
+   "Swendsen-Wang cluster algorithm"
+  ],
+  "sub_kind": "Slice and auxiliary-variable",
+  "depth": "common"
+ },
+ {
+  "name": "Wolff cluster algorithm",
+  "aliases": [
+   "Wolff algorithm",
+   "Wolff"
+  ],
+  "sub_kind": "Slice and auxiliary-variable",
+  "depth": "common"
+ },
+ {
+  "name": "Heat-bath",
+  "aliases": [
+   "heat bath",
+   "heatbath",
+   "heat-bath algorithm"
+  ],
+  "sub_kind": "Physics and lattice",
+  "depth": "common"
+ },
+ {
+  "name": "Reversible-jump MCMC",
+  "aliases": [
+   "RJMCMC",
+   "RJ-MCMC",
+   "reversible jump MCMC",
+   "reversible jump"
+  ],
+  "sub_kind": "Trans-dimensional",
+  "depth": "common"
+ },
+ {
+  "name": "Metropolis-within-Gibbs",
+  "aliases": [
+   "Metropolis within Gibbs",
+   "MwG",
+   "Metropolis-within-Gibbs sampler"
+  ],
+  "sub_kind": "Gibbs family",
+  "depth": "common"
+ },
+ {
+  "name": "Independence sampler",
+  "aliases": [
+   "independence Metropolis",
+   "independent Metropolis-Hastings",
+   "independence Metropolis-Hastings"
+  ],
+  "sub_kind": "Metropolis family",
+  "depth": "common"
+ },
+ {
+  "name": "Unadjusted Langevin algorithm",
+  "aliases": [
+   "ULA",
+   "unadjusted Langevin",
+   "Langevin dynamics",
+   "Langevin Monte Carlo"
+  ],
+  "sub_kind": "Gradient-based",
+  "depth": "common"
+ },
+ {
+  "name": "Metropolis-adjusted Langevin algorithm",
+  "aliases": [
+   "MALA",
+   "Metropolis adjusted Langevin",
+   "MALA sampler"
+  ],
+  "sub_kind": "Gradient-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Random-scan Gibbs",
+  "aliases": [
+   "random scan Gibbs",
+   "random-scan Gibbs sampler"
+  ],
+  "sub_kind": "Gibbs family",
+  "depth": "mid"
+ },
+ {
+  "name": "Collapsed Gibbs",
+  "aliases": [
+   "collapsed Gibbs sampling",
+   "collapsed Gibbs sampler"
+  ],
+  "sub_kind": "Gibbs family",
+  "depth": "mid"
+ },
+ {
+  "name": "Particle Gibbs",
+  "aliases": [
+   "PG",
+   "particle Gibbs sampler",
+   "PGAS"
+  ],
+  "sub_kind": "Gibbs family",
+  "depth": "mid"
+ },
+ {
+  "name": "Elliptical slice sampling",
+  "aliases": [
+   "ESS",
+   "elliptical slice sampler",
+   "elliptical slice"
+  ],
+  "sub_kind": "Slice and auxiliary-variable",
+  "depth": "mid"
+ },
+ {
+  "name": "Replica exchange",
+  "aliases": [
+   "replica exchange MCMC",
+   "REMC",
+   "replica-exchange Monte Carlo",
+   "exchange Monte Carlo"
+  ],
+  "sub_kind": "Population and tempering",
+  "depth": "mid"
+ },
+ {
+  "name": "Stretch move",
+  "aliases": [
+   "emcee stretch move",
+   "affine-invariant stretch move",
+   "Goodman-Weare stretch move"
+  ],
+  "sub_kind": "Population and tempering",
+  "depth": "mid"
+ },
+ {
+  "name": "Differential evolution MCMC",
+  "aliases": [
+   "DE-MCMC",
+   "DEMC",
+   "differential evolution Markov chain Monte Carlo"
+  ],
+  "sub_kind": "Population and tempering",
+  "depth": "mid"
+ },
+ {
+  "name": "Tempered transitions",
+  "aliases": [
+   "tempered transition",
+   "Neal tempered transitions"
+  ],
+  "sub_kind": "Population and tempering",
+  "depth": "mid"
+ },
+ {
+  "name": "Adaptive Metropolis",
+  "aliases": [
+   "AM",
+   "Haario adaptive Metropolis",
+   "adaptive Metropolis algorithm"
+  ],
+  "sub_kind": "Adaptive",
+  "depth": "mid"
+ },
+ {
+  "name": "DRAM",
+  "aliases": [
+   "delayed rejection adaptive Metropolis",
+   "DRAM algorithm"
+  ],
+  "sub_kind": "Adaptive",
+  "depth": "mid"
+ },
+ {
+  "name": "Delayed-rejection Metropolis-Hastings",
+  "aliases": [
+   "DRMH",
+   "delayed rejection MH",
+   "delayed-rejection MH",
+   "delayed rejection Metropolis"
+  ],
+  "sub_kind": "Metropolis family",
+  "depth": "mid"
+ },
+ {
+  "name": "Stochastic gradient Langevin dynamics",
+  "aliases": [
+   "SGLD",
+   "stochastic gradient Langevin"
+  ],
+  "sub_kind": "Gradient-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Riemannian HMC",
+  "aliases": [
+   "RHMC",
+   "Riemannian Hamiltonian Monte Carlo",
+   "manifold HMC"
+  ],
+  "sub_kind": "Gradient-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Birth-death MCMC",
+  "aliases": [
+   "BDMCMC",
+   "birth-death Markov chain Monte Carlo",
+   "birth-death sampler"
+  ],
+  "sub_kind": "Trans-dimensional",
+  "depth": "mid"
+ },
+ {
+  "name": "Wang-Landau sampling",
+  "aliases": [
+   "Wang-Landau",
+   "Wang-Landau algorithm",
+   "WL"
+  ],
+  "sub_kind": "Physics and lattice",
+  "depth": "mid"
+ },
+ {
+  "name": "Multicanonical sampling",
+  "aliases": [
+   "multicanonical algorithm",
+   "multicanonical MC",
+   "Berg-Neuhaus multicanonical"
+  ],
+  "sub_kind": "Physics and lattice",
+  "depth": "mid"
+ },
+ {
+  "name": "Worm algorithm",
+  "aliases": [
+   "worm",
+   "Prokof'ev-Svistunov worm algorithm",
+   "worm update"
+  ],
+  "sub_kind": "Physics and lattice",
+  "depth": "mid"
+ },
+ {
+  "name": "Adaptive Hamiltonian Monte Carlo",
+  "aliases": [
+   "adaptive HMC",
+   "adaptive HMC scheme"
+  ],
+  "sub_kind": "Adaptive",
+  "depth": "mid"
+ },
+ {
+  "name": "Simulated tempering",
+  "aliases": [
+   "simulated tempering MCMC",
+   "Marinari-Parisi simulated tempering"
+  ],
+  "sub_kind": "Population and tempering",
+  "depth": "mid"
+ },
+ {
+  "name": "Multiple-try Metropolis",
+  "aliases": [
+   "MTM",
+   "multiple try Metropolis",
+   "Liu-Liang-Wong multiple-try"
+  ],
+  "sub_kind": "Metropolis family",
+  "depth": "deep"
+ },
+ {
+  "name": "Pseudo-marginal Metropolis-Hastings",
+  "aliases": [
+   "PMMH",
+   "pseudo-marginal MH",
+   "pseudo-marginal MCMC"
+  ],
+  "sub_kind": "Metropolis family",
+  "depth": "deep"
+ },
+ {
+  "name": "Exchange algorithm",
+  "aliases": [
+   "Murray exchange algorithm",
+   "exchange MCMC",
+   "doubly-intractable exchange algorithm"
+  ],
+  "sub_kind": "Metropolis family",
+  "depth": "deep"
+ },
+ {
+  "name": "Preconditioned Crank-Nicolson",
+  "aliases": [
+   "pCN",
+   "pCN MCMC",
+   "preconditioned Crank-Nicolson MCMC"
+  ],
+  "sub_kind": "Metropolis family",
+  "depth": "deep"
+ },
+ {
+  "name": "Blocked Gibbs sampler",
+  "aliases": [
+   "block Gibbs",
+   "blocked Gibbs",
+   "block Gibbs sampling"
+  ],
+  "sub_kind": "Gibbs family",
+  "depth": "deep"
+ },
+ {
+  "name": "Data augmentation",
+  "aliases": [
+   "Tanner-Wong data augmentation",
+   "DA algorithm",
+   "Tanner-Wong DA"
+  ],
+  "sub_kind": "Gibbs family",
+  "depth": "deep"
+ },
+ {
+  "name": "Chromatic Gibbs sampler",
+  "aliases": [
+   "chromatic Gibbs",
+   "parallel chromatic Gibbs",
+   "graph-colouring Gibbs"
+  ],
+  "sub_kind": "Gibbs family",
+  "depth": "deep"
+ },
+ {
+  "name": "Ensemble slice sampling",
+  "aliases": [
+   "ensemble slice sampler",
+   "affine-invariant ensemble slice sampling"
+  ],
+  "sub_kind": "Slice and auxiliary-variable",
+  "depth": "deep"
+ },
+ {
+  "name": "Stepping-out slice sampling",
+  "aliases": [
+   "stepping out slice sampler",
+   "Neal stepping-out",
+   "stepping-out slice"
+  ],
+  "sub_kind": "Slice and auxiliary-variable",
+  "depth": "deep"
+ },
+ {
+  "name": "Equi-energy sampler",
+  "aliases": [
+   "equi-energy MCMC",
+   "equi-energy sampling",
+   "Kou-Zhou-Wong equi-energy"
+  ],
+  "sub_kind": "Population and tempering",
+  "depth": "deep"
+ },
+ {
+  "name": "Metropolis-coupled MCMC",
+  "aliases": [
+   "MC3",
+   "Metropolis-coupled Markov chain Monte Carlo",
+   "Geyer MC3"
+  ],
+  "sub_kind": "Population and tempering",
+  "depth": "deep"
+ },
+ {
+  "name": "Stochastic gradient Hamiltonian Monte Carlo",
+  "aliases": [
+   "SGHMC",
+   "stochastic gradient HMC",
+   "SG-HMC"
+  ],
+  "sub_kind": "Gradient-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Stochastic gradient Nose-Hoover thermostat",
+  "aliases": [
+   "SGNHT",
+   "SG-NHT",
+   "stochastic gradient Nosé-Hoover thermostat"
+  ],
+  "sub_kind": "Gradient-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Bouncy particle sampler",
+  "aliases": [
+   "BPS",
+   "bouncy particle sampling",
+   "piecewise deterministic Monte Carlo bouncy"
+  ],
+  "sub_kind": "Gradient-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Zig-zag sampler",
+  "aliases": [
+   "zigzag sampler",
+   "zig-zag process sampler",
+   "ZZS"
+  ],
+  "sub_kind": "Gradient-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Generalised Hybrid Monte Carlo",
+  "aliases": [
+   "GHMC",
+   "generalized HMC",
+   "generalized hybrid Monte Carlo",
+   "partial momentum refresh HMC"
+  ],
+  "sub_kind": "Gradient-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Robust adaptive Metropolis",
+  "aliases": [
+   "RAM",
+   "robust adaptive Metropolis algorithm",
+   "Vihola RAM"
+  ],
+  "sub_kind": "Adaptive",
+  "depth": "deep"
+ },
+ {
+  "name": "Adaptive direction sampling",
+  "aliases": [
+   "ADS",
+   "Gilks-Roberts-George adaptive direction sampling"
+  ],
+  "sub_kind": "Adaptive",
+  "depth": "deep"
+ },
+ {
+  "name": "Stochastic approximation Monte Carlo",
+  "aliases": [
+   "SAMC",
+   "stochastic approximation MC",
+   "Liang SAMC"
+  ],
+  "sub_kind": "Physics and lattice",
+  "depth": "deep"
+ },
+ {
+  "name": "Transition-matrix Monte Carlo",
+  "aliases": [
+   "TMMC",
+   "transition matrix Monte Carlo",
+   "Fitzgerald-Picard-Silver TMMC"
+  ],
+  "sub_kind": "Physics and lattice",
+  "depth": "deep"
+ },
+ {
+  "name": "Houdayer cluster move",
+  "aliases": [
+   "Houdayer move",
+   "Houdayer cluster algorithm",
+   "Houdayer cluster update"
+  ],
+  "sub_kind": "Physics and lattice",
+  "depth": "deep"
+ },
+ {
+  "name": "Overrelaxation",
+  "aliases": [
+   "microcanonical overrelaxation",
+   "Adler overrelaxation",
+   "overrelaxation update"
+  ],
+  "sub_kind": "Physics and lattice",
+  "depth": "deep"
+ },
+ {
+  "name": "Demon algorithm",
+  "aliases": [
+   "Creutz demon",
+   "demon method",
+   "Creutz demon algorithm"
+  ],
+  "sub_kind": "Physics and lattice",
+  "depth": "deep"
+ },
+ {
+  "name": "1/t Wang-Landau",
+  "aliases": [
+   "Wang-Landau 1/t",
+   "WL 1/t",
+   "1/t Wang-Landau algorithm"
+  ],
+  "sub_kind": "Physics and lattice",
+  "depth": "deep"
+ },
+ {
+  "name": "Jump-diffusion MCMC",
+  "aliases": [
+   "jump-diffusion sampler",
+   "Grenander-Miller jump-diffusion",
+   "jump diffusion MCMC"
+  ],
+  "sub_kind": "Trans-dimensional",
+  "depth": "deep"
+ }
+]

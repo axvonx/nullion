@@ -33,6 +33,36 @@ slice_sampler_kernel
 slice_sampler_test
 transformed_kernel
 transformed_kernel_test
+## source: blackjax-devs/blackjax/blackjax/mcmc (file names)
+__init__
+adjusted_mclmc
+adjusted_mclmc_dynamic
+barker
+coupled_hmc
+diffusions
+dynamic_hmc
+elliptical_slice
+ghmc
+gist
+gist_step_size
+gist_trajectory_length
+hmc
+integrators
+laplace_dynamic_hmc
+laplace_hmc
+laplace_marginal
+mala
+marginal_latent_gaussian
+mclmc
+metrics
+nuts
+periodic_orbital
+proposal
+random_walk
+rmhmc
+slice
+termination
+trajectory
 ## source: Wikipedia Category:Gibbs family (article titles)
 Alban Gibbs, 2nd Baron Aldenham
 Antony Gibbs & Sons
@@ -201,3 +231,18 @@ Stratified randomization
 Stratified sampling
 Survey sampling
 Systematic sampling
+## source: Wikipedia Category:Markov chain Monte Carlo (article titles)
+Construction of an irreducible Markov chain in the Ising model
+Coupling from the past
+Gibbs sampling
+Hamiltonian Monte Carlo
+Markov Chains and Mixing Times
+Markov chain Monte Carlo
+Metropolis-adjusted Langevin algorithm
+Metropolis–Hastings algorithm
+Multiple-try Metropolis
+Parallel tempering
+Preconditioned Crank–Nicolson algorithm
+Reversible-jump Markov chain Monte Carlo
+Slice sampling
+Wang and Landau algorithm

@@ -1,0 +1,14 @@
+--- haiku call, 9s, exit 0, prompt 5093 chars, stdout 774 chars
+[
+  {"name": "Metropolis", "aliases": ["Metropolis algorithm", "Metropolis sampler", "Metropolis MCMC"], "tier": "off-by-one"},
+  {"name": "Metropolis-Hastings", "aliases": ["Metropolis Hastings", "MH", "M-H", "MH sampler"], "tier": "off-by-one"},
+  {"name": "Gibbs sampling", "aliases": ["Gibbs sampler", "Gibbs"], "tier": "off-by-one"},
+  {"name": "Hamiltonian Monte Carlo", "aliases": ["HMC", "Hybrid Monte Carlo", "Hamiltonian MC"], "tier": "off-by-one"},
+  {"name": "No-U-Turn Sampler", "aliases": ["NUTS", "No U-Turn Sampler", "No-U-Turn"], "tier": "npe"},
+  {"name": "slice sampling", "aliases": ["slice sampler", "slice sampler MCMC"], "tier": "npe"},
+  {"name": "parallel tempering", "aliases": ["parallel tempering MCMC", "parallel tempering MC"], "tier": "npe"}
+]
+stderr: usage: 3280 in, 1706 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py mcmc-sampling-algorithm  [0s, exit 0]
+mcmc-sampling-algorithm: 11 aliases, 1 new answers, 0 promoted from the Inbox
+
