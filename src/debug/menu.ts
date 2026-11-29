@@ -7,6 +7,7 @@ import type { Scene } from '../render/scene';
 import type { Hud } from '../ui/hud';
 import { settings } from '../settings';
 import './menu.css';
+import { mountDynamicQuips } from './quip-engine';
 import { mountRail } from './rail';
 
 export interface DebugHooks {
@@ -33,6 +34,7 @@ export function mountDebugMenu(h: DebugHooks) {
   panel.hidden = true;
   document.body.append(btn, panel);
   mountRail(h);
+  const quips = mountDynamicQuips(h);
 
   btn.addEventListener('click', () => {
     panel.hidden = !panel.hidden;
@@ -96,6 +98,14 @@ export function mountDebugMenu(h: DebugHooks) {
     row(play, 'Unlimited answers', check(st.unlimited, (v) => settings.set({ unlimited: v })));
     row(
       play,
+      'Dynamic quips',
+      check(quips.isEnabled(), (v) => {
+        quips.setEnabled(v);
+        render();
+      }),
+    );
+    row(
+      play,
       'Outside answers (Wikipedia)',
       select(
         { off: 'Off', 'off-by-one': 'Accept at Off-by-one (1)', race: 'Accept at Race condition (5)', heisenbug: 'Accept at Heisenbug (8)' },
@@ -147,6 +157,20 @@ export function mountDebugMenu(h: DebugHooks) {
       looks.set(Object.fromEntries(Object.entries(LOOK_SLOTS).map(([k, v]) => [k, v.default])) as never);
       render();
     }));
+
+    if (quips.isEnabled()) {
+      const qs = section('Dynamic quips (last reveal)');
+      const d = quips.lastDecision();
+      const qpre = document.createElement('pre');
+      qpre.textContent = d
+        ? `R${d.roundIdx + 1} · ${d.tier} · [${d.kind}] ${d.chosenKey} (c=${d.confidence})\n"${d.quip}" (${d.charLen} chars)\n` +
+          `Top: ${d.topCandidates.map(([k, c, w]) => `${k}(c=${c},w=${w})`).join(', ')}`
+        : 'No reveal yet. Play a round to inspect.';
+      qs.append(qpre, button('Reset quip memory', () => {
+        quips.reset();
+        render();
+      }));
+    }
 
     const log = section('Rejected guesses (this day)');
     const g = h.game();

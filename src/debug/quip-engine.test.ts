@@ -1,0 +1,126 @@
+import { describe, expect, it } from 'vitest';
+import { DAILY_LAYERS, ENDLESS_LAYERS, TRUE_ENDLESS_LAYERS } from '../core/layers';
+import {
+  CURATED_PAIRS,
+  DIM_QUIPS,
+  NEUTRAL_QUIPS,
+  ONE_OFF_QUIPS,
+  STAKES_QUIPS,
+  createRunState,
+  stepQuipEngine,
+  type QuipTier,
+} from './quip-engine';
+
+describe('debug dynamic quip engine', () => {
+  it('keeps every prose template <= 60 chars across all layers and free of exclamation marks', () => {
+    const allLayerNames = [
+      ...DAILY_LAYERS.map((l) => l.name),
+      ...ENDLESS_LAYERS.map((l) => l.name),
+      ...TRUE_ENDLESS_LAYERS.map((l) => l.name),
+    ];
+    const allTemplates: string[] = [
+      ...Object.values(NEUTRAL_QUIPS).flat(),
+      ...Object.values(DIM_QUIPS).flat(),
+      ...Object.values(CURATED_PAIRS)
+        .flat()
+        .map(([, line]) => line),
+      ...Object.values(STAKES_QUIPS).flat(),
+      ...Object.values(ONE_OFF_QUIPS).flat(),
+    ];
+    for (const tpl of allTemplates) {
+      expect(tpl).not.toContain('!');
+      if (tpl.includes('{layer}')) {
+        for (const layerName of allLayerNames) {
+          const rendered = tpl.replace('{layer}', layerName);
+          expect(rendered.length, `"${rendered}" (${rendered.length})`).toBeLessThanOrEqual(60);
+        }
+      } else {
+        expect(tpl.length, `"${tpl}" (${tpl.length})`).toBeLessThanOrEqual(60);
+      }
+    }
+  });
+
+  it('keeps Round 0 neutral unless a cross-session opener triggers', () => {
+    const s1 = createRunState('daily', 101);
+    const d1 = stepQuipEngine(s1, { roundIdx: 0, tier: 'heisenbug', answerSec: 1.5 });
+    expect(d1.kind).toBe('neutral');
+
+    const s2 = createRunState('daily', 102);
+    const d2 = stepQuipEngine(s2, { roundIdx: 0, tier: 'npe', dailyStreak: 6 });
+    expect(d2.chosenKey).toBe('reliable-cron');
+    expect(d2.kind).toBe('one-off');
+
+    const s3 = createRunState('endless', 103);
+    const d3 = stepQuipEngine(s3, { roundIdx: 0, tier: 'npe', revengeRun: true });
+    expect(d3.chosenKey).toBe('revenge-run');
+  });
+
+  it('enforces current-round coherence gates across dimensions', () => {
+    // Establish strong womm-habit, then submit a bitflip on round 5 -> womm-habit must NOT fire
+    for (let seed = 0; seed < 25; seed++) {
+      const st = createRunState('daily', seed);
+      for (let i = 0; i < 5; i++) {
+        stepQuipEngine(st, { roundIdx: i, tier: 'womm', answerSec: 8 });
+      }
+      const d = stepQuipEngine(st, { roundIdx: 5, tier: 'bitflip', answerSec: 8 });
+      expect(d.chosenKey).not.toBe('womm-habit');
+      expect(d.chosenKey).not.toContain('shallow');
+    }
+
+    // Establish strong clock-rider, then submit fast on round 5 -> clock-rider must NOT fire
+    for (let seed = 0; seed < 25; seed++) {
+      const st = createRunState('daily', seed);
+      for (let i = 0; i < 5; i++) {
+        stepQuipEngine(st, { roundIdx: i, tier: 'npe', answerSec: 22, timerSec: 25 });
+      }
+      const d = stepQuipEngine(st, { roundIdx: 5, tier: 'npe', answerSec: 5, timerSec: 25 });
+      expect(d.chosenKey).not.toContain('clock-rider');
+    }
+  });
+
+  it('recovers dimension weights in long Endless runs via rolling 12-round decay', () => {
+    let lateDynamic = 0;
+    for (let seed = 0; seed < 10; seed++) {
+      const st = createRunState('endless', seed);
+      for (let i = 0; i < 36; i++) {
+        const tier: QuipTier = i < 18 ? 'off-by-one' : 'heisenbug';
+        const d = stepQuipEngine(st, { roundIdx: i, tier, answerSec: 9 });
+        if (i >= 24 && d.kind !== 'neutral') lateDynamic += 1;
+      }
+    }
+    expect(lateDynamic).toBeGreaterThan(0);
+  });
+
+  it('suppresses phoning-a-friend for innocent Scratchpad Drafters and fires for rare-only tab-away', () => {
+    const innocent = createRunState('daily', 77);
+    const innocentTiers: QuipTier[] = ['npe', 'race', 'off-by-one', 'heisenbug', 'npe', 'race', 'off-by-one'];
+    const innocentKeys = innocentTiers.map((tier, i) =>
+      stepQuipEngine(innocent, { roundIdx: i, tier, tabAwaySec: 7, pasted: true }).chosenKey,
+    );
+    expect(innocentKeys).not.toContain('phoning-a-friend');
+
+    const googler = createRunState('daily', 77);
+    const googlerTiers: QuipTier[] = ['off-by-one', 'npe', 'heisenbug', 'off-by-one', 'bitflip', 'npe', 'heisenbug'];
+    const away = [0, 0, 8, 0, 9.5, 0, 7];
+    const googlerKeys = googlerTiers.map((tier, i) =>
+      stepQuipEngine(googler, { roundIdx: i, tier, tabAwaySec: away[i] }).chosenKey,
+    );
+    expect(googlerKeys).toContain('phoning-a-friend');
+  });
+
+  it('pre-empts dimensions on Endless milestones and stakes', () => {
+    const st = createRunState('endless', 55);
+    stepQuipEngine(st, { roundIdx: 0, tier: 'npe', heartsBefore: 3, heartsAfter: 3 });
+    const brink = stepQuipEngine(st, { roundIdx: 1, tier: 'timeout', heartsBefore: 2, heartsAfter: 1 });
+    expect(brink.chosenKey).toBe('brink');
+    expect(brink.kind).toBe('stakes');
+
+    const healed = stepQuipEngine(st, { roundIdx: 2, tier: 'bitflip', heartsBefore: 1, heartsAfter: 2 });
+    expect(healed.chosenKey).toBe('healed');
+    expect(healed.kind).toBe('stakes');
+
+    const mile = stepQuipEngine(st, { roundIdx: 3, tier: 'race', crossedMilestone: 'ring-2' });
+    expect(mile.chosenKey).toBe('milestone-ring-2');
+    expect(mile.kind).toBe('milestone');
+  });
+});

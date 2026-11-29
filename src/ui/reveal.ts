@@ -64,6 +64,8 @@ export interface RevealHost {
   isScrollMode(): boolean;
   /** The game clock (ms). */
   clock(): number;
+  /** Optional reveal line override for a round (returns undefined to fall back to the default tier pool). */
+  quipProvider?: (round: number, r: Round, kind: TierId | 'timeout') => string | undefined;
 }
 
 /**
@@ -142,8 +144,12 @@ export class Reveal {
   showRound(round: number, r: Round) {
     this.shown = round;
     const lk = r.locked;
-    if (lk) this.showTier(lk.entry.tier, lk.entry.name, lk.pushed, lk.entry.note);
-    else this.showTimeout();
+    if (lk) {
+      const custom = lk.entry.note ?? this.host.quipProvider?.(round, r, lk.entry.tier);
+      this.showTier(lk.entry.tier, lk.entry.name, lk.pushed, custom);
+    } else {
+      this.showTimeout(this.host.quipProvider?.(round, r, 'timeout'));
+    }
   }
 
   /** Full-screen reveal of an accepted answer's tier. Call when the dive lands. */
@@ -164,14 +170,17 @@ export class Reveal {
   }
 
   /** The watchdog's lower-key reveal: smaller, no icon pose or rarity, just that the round pushed nothing. */
-  showTimeout() {
+  showTimeout(overrideLine?: string) {
     this.cancelGlitch?.();
     this.cancelGlitch = undefined;
     setText(this.name, text('reveal.timeout.title'));
     delete this.name.dataset.text;
     setText(this.answer, '');
     const bz = this.host.game()?.current()?.buzzer;
-    setText(this.line, bz && !bz.accepted ? text('reveal.timeout.rejected', { guess: bz.guess }) : text('reveal.timeout.line'));
+    setText(
+      this.line,
+      bz && !bz.accepted ? text('reveal.timeout.rejected', { guess: bz.guess }) : (overrideLine ?? text('reveal.timeout.line')),
+    );
     this.openFor('timeout');
   }
 

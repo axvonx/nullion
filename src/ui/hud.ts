@@ -135,6 +135,7 @@ export class Hud {
    */
   watchdogOverride: ((now: number) => number) | undefined;
   formOverride: FormId | undefined;
+  quipProvider: ((round: number, r: Round, kind: TierId | 'timeout') => string | undefined) | undefined;
 
   constructor(mount: HTMLElement) {
     this.mountEl = mount;
@@ -211,6 +212,7 @@ ${REVEAL_HTML}`;
       isDemo: () => this.demo,
       isScrollMode: () => this.scrollMode,
       clock: () => this.clock(),
+      quipProvider: (round, r, kind) => this.quipProvider?.(round, r, kind),
     });
     this.card = new EndCard($(mount, '[data-el="result"]'), {
       game: () => this.game,
