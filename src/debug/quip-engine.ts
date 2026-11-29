@@ -5,7 +5,6 @@ import { browserStorage } from '../game/daily-save';
 import { loadBest } from '../game/endless-save';
 import type { Game, Round } from '../game/game';
 import { manualStore } from '../game/manual';
-import { statsKey } from '../game/stats';
 import type { Hud } from '../ui/hud';
 
 export type QuipTier = TierId | 'timeout';
@@ -49,9 +48,6 @@ export interface RoundTelemetry {
   heartsAfter?: number;
   passedPersonalBest?: boolean;
   crossedMilestone?: 'ring-2' | 'uarch' | 'landauer' | null;
-  revengeRun?: boolean;
-  dailyStreak?: number;
-  returnGapDays?: number;
 }
 
 interface DimTracker {
@@ -400,9 +396,6 @@ export const ONE_OFF_QUIPS: Record<string, readonly string[]> = {
     'External lookup returned a rare symbol.',
     'Left the tab. Came back with a rare pick.',
   ],
-  'revenge-run': ['Straight to Endless after that Daily. Noted.'],
-  'reliable-cron': ['Day after day. Reliable cron job.'],
-  'cold-boot': ['Cold boot after a few days away.'],
 };
 
 // ---------------------------------------------------------------------------
@@ -668,9 +661,6 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
   const heartsAfter = raw.heartsAfter ?? 3;
   const passedPersonalBest = raw.passedPersonalBest ?? false;
   const crossedMilestone = raw.crossedMilestone ?? null;
-  const revengeRun = raw.revengeRun ?? false;
-  const dailyStreak = raw.dailyStreak ?? 0;
-  const returnGapDays = raw.returnGapDays ?? 0;
 
   const rank = TIER_RANK[tier];
   state.roundsSeen += 1;
@@ -897,38 +887,8 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     ];
   };
 
-  // --- 2. Round 0 Special Handling ---
+  // --- 2. Round 0 Special Handling (always clean neutral) ---
   if (rd === 0) {
-    let opener: string | null = null;
-    if (revengeRun && state.mode === 'endless') opener = 'revenge-run';
-    else if (dailyStreak >= 5 && state.mode === 'daily') opener = 'reliable-cron';
-    else if (returnGapDays >= 5 && state.mode === 'daily') opener = 'cold-boot';
-    if (opener) {
-      const quip = seededPick(ONE_OFF_QUIPS[opener]!, state.seed, rd, opener, state.usedLines);
-      state.usedLines.add(quip);
-      state.oneOffsFired.add(opener);
-      finishRound(state, tier, heartsBefore, heartsAfter);
-      return {
-        roundIdx: rd,
-        tier,
-        chosenKey: opener,
-        kind: 'one-off',
-        quip,
-        charLen: quip.length,
-        confidence: 1,
-        suppressed: [],
-        topCandidates: [[opener, 1, 1]],
-        debug: {
-          mode: state.mode,
-          layer,
-          reason: 'Round 0 cross-session opener (does not spend mid-run one-off budget)',
-          dimensions: buildDimRows(opener, new Map(), new Map()),
-          lottery: [{ key: opener, kind: 'one-off', confidence: 1, basePriority: 1, recentUses: 0, usageMultiplier: 1, weight: 1, winChance: 1, won: true }],
-          filtered: [],
-          telemetry: buildTelemetry(),
-        },
-      };
-    }
     const quip = seededPick(NEUTRAL_QUIPS[tier], state.seed, rd, 'neutral', state.usedLines);
     state.usedLines.add(quip);
     finishRound(state, tier, heartsBefore, heartsAfter);
@@ -945,7 +905,7 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
       debug: {
         mode: state.mode,
         layer,
-        reason: 'Round 0 always stays neutral unless a cross-session opener fires',
+        reason: 'Round 0 always stays neutral (every run starts with a clean slate)',
         dimensions: buildDimRows(`neutral:${tier}`, new Map(), new Map()),
         lottery: [{ key: `neutral:${tier}`, kind: 'neutral', confidence: 0, basePriority: 1, recentUses: 0, usageMultiplier: 1, weight: 1, winChance: 1, won: true }],
         filtered: [],
@@ -1343,34 +1303,6 @@ export interface DynamicQuipsController {
   reset(): void;
 }
 
-function readCrossSessionMeta(puzzle: number): { dailyStreak: number; returnGapDays: number } {
-  const storage = browserStorage();
-  if (!storage) return { dailyStreak: 0, returnGapDays: 0 };
-  try {
-    const raw = storage.getItem(statsKey());
-    if (!raw) return { dailyStreak: 0, returnGapDays: 0 };
-    const parsed = JSON.parse(raw) as { days?: Record<string, unknown> };
-    const nums = Object.keys(parsed.days ?? {})
-      .map(Number)
-      .filter((n) => Number.isInteger(n) && n < puzzle)
-      .sort((a, b) => a - b);
-    if (nums.length === 0) return { dailyStreak: 0, returnGapDays: 0 };
-    const latest = nums[nums.length - 1]!;
-    const returnGapDays = Math.max(0, puzzle - latest);
-    let streak = 0;
-    let cur = latest;
-    for (let i = nums.length - 1; i >= 0; i--) {
-      if (nums[i] === cur) {
-        streak += 1;
-        cur -= 1;
-      } else break;
-    }
-    return { dailyStreak: returnGapDays <= 1 ? streak : 0, returnGapDays };
-  } catch {
-    return { dailyStreak: 0, returnGapDays: 0 };
-  }
-}
-
 export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQuipsController {
   let enabled = false;
   try {
@@ -1387,7 +1319,6 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   const emit = () => {
     for (const fn of listeners) fn();
   };
-  let prevGameEndedDaily = false;
   let prevBestDepth = Infinity;
   let prevHearts = 3;
   let prevDepth = 0;
@@ -1483,9 +1414,6 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
 
   const ensureRun = (g: Game) => {
     if (runGame === g) return;
-    if (runGame && runGame.mode === 'daily' && runGame.phase.kind === 'done') {
-      prevGameEndedDaily = true;
-    }
     runGame = g;
     prevRevealPropClicks = 0;
     prevRevealHideToggles = 0;
@@ -1647,7 +1575,6 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     }
 
     const passedPersonalBest = g.mode === 'endless' && prevBestDepth < Infinity && prevDepth <= prevBestDepth && g.depth > prevBestDepth;
-    const meta = roundIdx === 0 ? readCrossSessionMeta(g.puzzle) : { dailyStreak: 0, returnGapDays: 0 };
     const finalRank = TIER_RANK[kind];
     const buzzerSignificant = Boolean(
       r.locked?.corrected &&
@@ -1678,9 +1605,6 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
       heartsAfter,
       passedPersonalBest,
       crossedMilestone,
-      revengeRun: roundIdx === 0 && prevGameEndedDaily && g.mode === 'endless',
-      dailyStreak: meta.dailyStreak,
-      returnGapDays: meta.returnGapDays,
     });
 
     lastDec = dec;
@@ -1689,7 +1613,6 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     prevDepth = g.depth;
     prevRevealPropClicks = 0;
     prevRevealHideToggles = 0;
-    if (roundIdx === 0 && g.mode === 'endless') prevGameEndedDaily = false;
     savePersistedRun(g);
     console.info(`[quips] R${roundIdx + 1} (${kind}) [${dec.kind}] ${dec.chosenKey} c=${dec.confidence} -> "${dec.quip}"`);
     emit();

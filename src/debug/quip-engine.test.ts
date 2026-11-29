@@ -42,19 +42,14 @@ describe('debug dynamic quip engine', () => {
     }
   });
 
-  it('keeps Round 0 neutral unless a cross-session opener triggers', () => {
+  it('always keeps Round 0 neutral with no cross-session bias', () => {
     const s1 = createRunState('daily', 101);
     const d1 = stepQuipEngine(s1, { roundIdx: 0, tier: 'heisenbug', answerSec: 1.5 });
     expect(d1.kind).toBe('neutral');
 
-    const s2 = createRunState('daily', 102);
-    const d2 = stepQuipEngine(s2, { roundIdx: 0, tier: 'npe', dailyStreak: 6 });
-    expect(d2.chosenKey).toBe('reliable-cron');
-    expect(d2.kind).toBe('one-off');
-
-    const s3 = createRunState('endless', 103);
-    const d3 = stepQuipEngine(s3, { roundIdx: 0, tier: 'npe', revengeRun: true });
-    expect(d3.chosenKey).toBe('revenge-run');
+    const s2 = createRunState('endless', 103);
+    const d2 = stepQuipEngine(s2, { roundIdx: 0, tier: 'bitflip', answerSec: 1.2 });
+    expect(d2.kind).toBe('neutral');
   });
 
   it('enforces current-round coherence gates across dimensions', () => {

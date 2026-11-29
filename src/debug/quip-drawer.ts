@@ -44,9 +44,6 @@ const KEY_LABELS: Record<string, string> = {
   priorities: 'Priorities',
   'curtain-peeker': 'Curtain-Peeker',
   'phoning-a-friend': 'Phoning a Friend',
-  'revenge-run': 'Revenge Run',
-  'reliable-cron': 'Reliable Cron',
-  'cold-boot': 'Cold Boot',
 };
 
 function tierLabel(tier: QuipTier): string {
