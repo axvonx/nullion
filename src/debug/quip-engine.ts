@@ -53,6 +53,7 @@ export interface RoundTelemetry {
 interface DimTracker {
   n: number;
   history: number[];
+  outlierMask: boolean[];
   eraStart: number;
   uFast: number;
   uSlow: number;
@@ -61,9 +62,9 @@ interface DimTracker {
   uAnc: number;
   sigAnc: number;
   breakStreak: number;
+  lastBreakRound: number;
   ewmaJump: number;
-  first10Sum: number;
-  first10N: number;
+  peak6Avg: number;
   consecMasked: number;
 }
 
@@ -234,25 +235,25 @@ export const NEUTRAL_QUIPS: Record<QuipTier, readonly string[]> = {
 
 export const DIM_QUIPS: Record<string, readonly string[]> = {
   shallow: [
-    'Still sightseeing near the surface.',
+    'Holding steady near the top frames.',
     'Holding steady in the shallow end.',
     'Staying comfortably close to {layer}.',
     'One frame at a time up here.',
   ],
   deep: [
-    'Right through {layer} without blinking.',
+    'Straight through {layer}. No stalls.',
     'Living down in the deep end of the stack.',
     'Consistently pulling from the bottom shelf.',
     'Another deep cut. Not slowing down.',
   ],
   'break-up': [
-    'Quiet all stack, then you pull that.',
+    'Flat baseline, then an abrupt spike.',
     'Out of nowhere, straight into {layer}.',
     'Broke off the surface in one jump.',
     'Sharp recovery. Straight down the stack.',
   ],
   'break-down': [
-    'Peak frame early, steady decay to exit.',
+    'Early peak frame, steady decay since.',
     'Back toward the surface after all that digging.',
     'Losing depth after a strong stretch.',
     'Taking a breather after the deep end.',
@@ -273,7 +274,7 @@ export const DIM_QUIPS: Record<string, readonly string[]> = {
   ],
   reflexive: [
     'Muscle memory beat the parser.',
-    'Zero hesitation on the keyboard.',
+    'Zero-latency keyboard response.',
     'Snap-locking prompts before the clock moves.',
   ],
   'clock-rider': [
@@ -294,15 +295,15 @@ export const DIM_QUIPS: Record<string, readonly string[]> = {
 
 export const CURATED_PAIRS: Record<string, readonly (readonly [string, string])[]> = {
   'fuzzer+deep': [
-    ['parallel', 'Still spamming inputs. Still unwinding far.'],
-    ['pivot', 'Spammed the parser, yet still landed deep.'],
+    ['parallel', 'High input rate. Still unwinding deep.'],
+    ['pivot', 'Flooded the parser, still landed deep.'],
   ],
   'fuzzer+shallow': [
-    ['parallel', 'Still spamming inputs. Still dropping one frame.'],
+    ['parallel', 'High input rate. Still dropping one frame.'],
     ['pair', 'Threw guesses at it. Still took the default.'],
   ],
   'clock-rider+shallow': [
-    ['pair', 'Burned the whole clock. Still took the default.'],
+    ['pair', 'Full clock spent. Returned a surface frame.'],
     ['parallel', 'Still hugging the clock. Still dropping one frame.'],
   ],
   'clock-rider+deep': [
@@ -314,7 +315,7 @@ export const CURATED_PAIRS: Record<string, readonly (readonly [string, string])[
     ['pair', 'Instant submit. One frame down.'],
   ],
   'reflexive+deep': [
-    ['pair', 'No hesitation. Straight into {layer}.'],
+    ['pair', 'Zero-latency submit into {layer}.'],
     ['parallel', 'Still twitch-locking. Still unwinding deep.'],
   ],
   'womm-habit+break-up': [
@@ -432,6 +433,7 @@ function makeTracker(): DimTracker {
   return {
     n: 0,
     history: [],
+    outlierMask: [],
     eraStart: 0,
     uFast: 0.5,
     uSlow: 0.5,
@@ -440,9 +442,9 @@ function makeTracker(): DimTracker {
     uAnc: 0.5,
     sigAnc: 0.15,
     breakStreak: 0,
+    lastBreakRound: -99,
     ewmaJump: 0,
-    first10Sum: 0,
-    first10N: 0,
+    peak6Avg: 0,
     consecMasked: 0,
   };
 }
@@ -477,16 +479,7 @@ export function createRunState(mode: QuipMode = 'daily', seed = 42): QuipRunStat
   };
 }
 
-interface ModeParams {
-  hSlowMin: number;
-  hSlowMax: number;
-  hSlowSlope: number;
-  hFastMin: number;
-  hFastMax: number;
-  hFastSlope: number;
-  hJumpMin: number;
-  hJumpMax: number;
-  hJumpSlope: number;
+interface CurveParams {
   tau: number;
   dimCd: number;
   brkCd: number;
@@ -494,40 +487,14 @@ interface ModeParams {
   neutralW: number;
 }
 
-function modeParams(mode: QuipMode): ModeParams {
-  if (mode === 'daily') {
-    return {
-      hSlowMin: 2.5,
-      hSlowMax: 4.5,
-      hSlowSlope: 0.35,
-      hFastMin: 1.8,
-      hFastMax: 1.8,
-      hFastSlope: 0,
-      hJumpMin: 2.5,
-      hJumpMax: 4.0,
-      hJumpSlope: 0.25,
-      tau: 1.15,
-      dimCd: 2,
-      brkCd: 2,
-      oneOffGap: 99,
-      neutralW: 0.16,
-    };
-  }
+function curveParams(totalN: number): CurveParams {
+  const s = clamp((totalN - 5) / 15, 0, 1);
   return {
-    hSlowMin: 2.5,
-    hSlowMax: 11.0,
-    hSlowSlope: 0.35,
-    hFastMin: 1.8,
-    hFastMax: 3.5,
-    hFastSlope: 0.05,
-    hJumpMin: 2.5,
-    hJumpMax: 7.0,
-    hJumpSlope: 0.25,
-    tau: 1.6,
-    dimCd: 3,
-    brkCd: 4,
+    tau: 1.45 + 0.25 * s,
+    dimCd: totalN < 10 ? 2 : 3,
+    brkCd: totalN < 10 ? 2 : 4,
     oneOffGap: 5,
-    neutralW: 0.34,
+    neutralW: 0.16 + 0.18 * s,
   };
 }
 
@@ -550,7 +517,7 @@ function eraLen(tr: DimTracker): number {
   return tr.history.length - tr.eraStart;
 }
 
-function expMeanVar(vals: readonly number[], alpha: number): [number, number] {
+function expMeanVar(vals: readonly number[], alpha: number, outlierMask?: readonly boolean[]): [number, number] {
   const m = vals.length;
   if (m === 0) return [0.5, 0];
   if (m === 1) return [vals[0]!, 0];
@@ -559,31 +526,37 @@ function expMeanVar(vals: readonly number[], alpha: number): [number, number] {
   let uSum = 0;
   const ws = new Array<number>(m);
   for (let i = 0; i < m; i++) {
-    const w = Math.pow(decay, m - 1 - i);
+    let w = Math.pow(decay, m - 1 - i);
+    if (outlierMask && outlierMask[i] && i < m - 1) w *= 0.5;
     ws[i] = w;
     wSum += w;
     uSum += w * vals[i]!;
   }
   const mean = uSum / wSum;
+  let sumP2 = 0;
   let vSum = 0;
   for (let i = 0; i < m; i++) {
+    const p = ws[i]! / wSum;
+    sumP2 += p * p;
     const d = vals[i]! - mean;
-    vSum += ws[i]! * d * d;
+    vSum += p * d * d;
   }
-  return [mean, vSum / wSum];
+  return [mean, vSum / Math.max(1 - sumP2, 1e-4)];
 }
 
-function recomputeTracker(tr: DimTracker, p: ModeParams): void {
+function recomputeTracker(tr: DimTracker, totalN: number): void {
   const vals = tr.history.slice(tr.eraStart);
+  const mask = tr.outlierMask.slice(tr.eraStart);
   const m = vals.length;
   if (m === 0) return;
-  const hSlow = clamp(2.0 + p.hSlowSlope * m, p.hSlowMin, p.hSlowMax);
-  const hFast = clamp(1.8 + p.hFastSlope * m, p.hFastMin, p.hFastMax);
-  const hJump = clamp(2.0 + p.hJumpSlope * m, p.hJumpMin, p.hJumpMax);
+  const mEff = Math.max(m, Math.round(0.6 * totalN));
+  const hSlow = clamp(2.0 + 0.35 * mEff, 2.5, 11.0);
+  const hFast = clamp(1.8 + 0.05 * totalN, 1.8, 3.5);
+  const hJump = clamp(2.0 + 0.25 * mEff, 2.5, 7.0);
   const aSlow = 2 / (hSlow + 1);
   const aFast = 2 / (hFast + 1);
   const aJump = 2 / (hJump + 1);
-  [tr.uSlow, tr.vSlow] = expMeanVar(vals, aSlow);
+  [tr.uSlow, tr.vSlow] = expMeanVar(vals, aSlow, mask);
   [tr.uFast] = expMeanVar(vals, aFast);
   if (m >= 2) {
     const jumps: number[] = [];
@@ -594,32 +567,38 @@ function recomputeTracker(tr: DimTracker, p: ModeParams): void {
   }
 }
 
-function updateTracker(tr: DimTracker, x: number, p: ModeParams): [number, number] {
+function updateTracker(tr: DimTracker, x: number, totalN: number): [number, number] {
   tr.n += 1;
   tr.history.push(x);
-  recomputeTracker(tr, p);
+  tr.outlierMask.push(false);
+  recomputeTracker(tr, totalN);
 
   const deltaBrk = Math.abs(tr.uFast - tr.uAnc);
   const zBrk = deltaBrk / Math.max(tr.sigAnc, 0.1);
 
-  if (tr.first10N < 10) {
-    tr.first10Sum += x;
-    tr.first10N += 1;
+  if (tr.history.length >= 6) {
+    let sum6 = 0;
+    for (let i = tr.history.length - 6; i < tr.history.length; i++) sum6 += tr.history[i]!;
+    const avg6 = sum6 / 6;
+    if (avg6 > tr.peak6Avg) tr.peak6Avg = avg6;
   }
 
   return [deltaBrk, zBrk];
 }
 
-function usageDecay(count: number): number {
-  return Math.pow(0.42, count);
+function usageDecay(recency: number): number {
+  return Math.pow(0.55, recency);
 }
 
-function recentUses(state: QuipRunState, key: string, rd: number, window = 12): number {
+function recencyUsage(state: QuipRunState, key: string, rd: number): number {
   const hist = state.fireHistory[key];
   if (!hist) return 0;
-  let c = 0;
-  for (const r of hist) if (rd - r <= window) c += 1;
-  return c;
+  let sum = 0;
+  for (const r of hist) {
+    const age = rd - r;
+    if (age >= 1) sum += Math.pow(0.82, age - 1);
+  }
+  return sum;
 }
 
 function recordUse(state: QuipRunState, key: string, rd: number): void {
@@ -637,7 +616,6 @@ function finishRound(state: QuipRunState, tier: QuipTier, heartsBefore: number, 
 // ---------------------------------------------------------------------------
 
 export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDecision {
-  const p = modeParams(state.mode);
   const rd = raw.roundIdx;
   const tier = raw.tier;
   const layer = raw.layer ?? 'Kernel';
@@ -664,6 +642,8 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
 
   const rank = TIER_RANK[tier];
   state.roundsSeen += 1;
+  const totalN = state.roundsSeen;
+  const p = curveParams(totalN);
 
   const isAwayOrPaste = (tabAwaySec >= 2.5 && tabAwaySec <= 22 && typedBeforeAwayFrac < 0.5) || pasted;
   if (rank > 0) {
@@ -692,7 +672,7 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
   if (rank > 0) {
     state.depth.consecMasked = 0;
     const xDepth = (rank - 1) / 5;
-    const [deltaBrk, zBrk] = updateTracker(state.depth, xDepth, p);
+    const [deltaBrk, zBrk] = updateTracker(state.depth, xDepth, totalN);
 
     cDepthBrk = state.depth.cAnc * clamp((zBrk - 1.5) / 2, 0, 1) * clamp((deltaBrk - 0.15) / 0.25, 0, 1);
     if (state.prevRoundTimeout && RARE_TIERS.has(tier) && rd >= 1) {
@@ -704,9 +684,11 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
 
     if (cDepthBrk >= 0.45) {
       state.depth.breakStreak += 1;
+      state.depth.outlierMask[state.depth.outlierMask.length - 1] = true;
+      state.depth.lastBreakRound = rd;
       if (state.mode === 'endless' && state.depth.breakStreak >= 3) {
         state.depth.eraStart = Math.max(0, state.depth.history.length - 3);
-        recomputeTracker(state.depth, p);
+        recomputeTracker(state.depth, totalN);
         state.depth.cAnc = 0;
         state.depth.breakStreak = 0;
       }
@@ -722,12 +704,9 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     depthPole = extSh >= extDp ? 'shallow' : 'deep';
     cDepthId = rampD * extD * stability(sigSlow(state.depth));
 
-    if (state.mode === 'endless' && state.depth.n >= 18 && state.depth.first10N === 10) {
-      const base10 = state.depth.first10Sum / 10;
-      if (base10 - state.depth.uSlow >= 0.28) {
-        cDepthBrk = Math.max(cDepthBrk, 0.58);
-        depthBrkPole = 'break-down';
-      }
+    if (state.mode === 'endless' && state.depth.n >= 18 && state.depth.peak6Avg - state.depth.uSlow >= 0.28) {
+      cDepthBrk = Math.max(cDepthBrk, 0.58);
+      depthBrkPole = 'break-down';
     }
 
     const tightBase = dEraN >= 2 && (state.depth.uSlow <= 0.35 || state.depth.uSlow >= 0.65) && sigSlow(state.depth) <= 0.2;
@@ -739,10 +718,23 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
       state.depth.cAnc *= 0.8;
     }
 
-    if (dEraN >= 3) {
-      const eta = state.depth.ewmaJump / Math.max(Math.SQRT2 * sigSlow(state.depth), 0.15);
-      const rampOsc = weibullRamp(dEraN - 1, p.tau);
-      cOsc = rampOsc * clamp((state.depth.ewmaJump - 0.25) / 0.35, 0, 1) * clamp((eta - 0.75) / 0.45, 0, 1);
+    const reboundAfterBreak = rd - state.depth.lastBreakRound === 1 && Math.abs(xDepth - state.depth.uAnc) <= 0.2;
+    if (dEraN >= 4 && !reboundAfterBreak) {
+      const eraVals = state.depth.history.slice(state.depth.eraStart);
+      const sigDiffs: number[] = [];
+      for (let i = 1; i < eraVals.length; i++) {
+        const dx = eraVals[i]! - eraVals[i - 1]!;
+        if (Math.abs(dx) >= 0.25) sigDiffs.push(dx);
+      }
+      let signFlips = 0;
+      for (let i = 1; i < sigDiffs.length; i++) {
+        if (sigDiffs[i]! * sigDiffs[i - 1]! < 0) signFlips += 1;
+      }
+      if (signFlips >= 2) {
+        const eta = state.depth.ewmaJump / Math.max(Math.SQRT2 * sigSlow(state.depth), 0.15);
+        const rampOsc = weibullRamp(dEraN - 1, p.tau);
+        cOsc = rampOsc * clamp((state.depth.ewmaJump - 0.25) / 0.35, 0, 1) * clamp((eta - 0.75) / 0.45, 0, 1);
+      }
     }
   } else {
     state.depth.consecMasked += 1;
@@ -751,11 +743,8 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
 
   const effRejects = hintProbe ? 0 : semanticRejects;
   const xFuzz = clamp(effRejects / 3, 0, 1);
-  const [fDelta] = updateTracker(state.fuzzer, xFuzz, p);
-  const cFuzz =
-    weibullRamp(state.fuzzer.n, p.tau) *
-    clamp((state.fuzzer.uSlow - 0.3) / 0.45, 0, 1) *
-    stability(sigSlow(state.fuzzer), 0.28);
+  const [fDelta] = updateTracker(state.fuzzer, xFuzz, totalN);
+  const cFuzz = weibullRamp(state.fuzzer.n, p.tau) * clamp((state.fuzzer.uSlow - 0.22) / 0.35, 0, 1);
   let cCleaned = 0;
   if (state.fuzzer.cAnc >= 0.5 && effRejects === 0 && tier !== 'womm' && rank > 0) {
     cCleaned = state.fuzzer.cAnc * clamp((fDelta - 0.25) / 0.35, 0, 1);
@@ -767,7 +756,7 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
   }
 
   const xWomm = tier === 'womm' ? 1 : 0;
-  updateTracker(state.womm, xWomm, p);
+  updateTracker(state.womm, xWomm, totalN);
   const cWomm =
     weibullRamp(state.womm.n, p.tau) *
     clamp((state.womm.uSlow - 0.32) / 0.42, 0, 1) *
@@ -777,7 +766,7 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
   let tempoPole = '';
   const timeFrac = clamp(answerSec / Math.max(1, timerSec), 0, 1);
   if (rank > 0) {
-    updateTracker(state.tempo, timeFrac, p);
+    updateTracker(state.tempo, timeFrac, totalN);
     const rampT = weibullRamp(state.tempo.n, p.tau);
     const extFast = clamp((0.34 - state.tempo.uSlow) / 0.2, 0, 1);
     const extSlow = clamp((state.tempo.uSlow - 0.66) / 0.2, 0, 1);
@@ -787,7 +776,7 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
   }
 
   const xIdle = rank === 0 && keystrokes === 0 ? 1 : 0;
-  updateTracker(state.idleSkip, xIdle, p);
+  updateTracker(state.idleSkip, xIdle, totalN);
   const cIdle =
     weibullRamp(state.idleSkip.n, p.tau) *
     clamp((state.idleSkip.uSlow - 0.25) / 0.4, 0, 1) *
@@ -988,13 +977,16 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     }
   }
 
-  // --- 4. One-Offs ---
-  const oneOffBudgetOk =
+  // --- 4. One-Offs (Behavioral vs Mechanical Rescues) ---
+  const MECHANICAL_RESCUES = new Set(['watchdog-commit', 'autocorrect-rescue']);
+  const behavioralBudgetOk =
     (state.mode === 'daily' && state.midRunOneOffsCount < 1) ||
     (state.mode === 'endless' && rd - state.lastOneOffRound >= p.oneOffGap);
+  const mechanicalBudgetOk = rd - state.lastOneOffRound >= 2;
 
   let triggeredOneOff: string | null = null;
-  if (oneOffBudgetOk) {
+  let triggeredIsMechanical = false;
+  if (behavioralBudgetOk || mechanicalBudgetOk) {
     let phoning = false;
     if (isAwayOrPaste && RARE_TIERS.has(tier) && state.awayOrPasteRanks.length > 0) {
       const avgAway = state.awayOrPasteRanks.reduce((a, b) => a + b, 0) / state.awayOrPasteRanks.length;
@@ -1033,18 +1025,20 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     ];
 
     for (const [key, cond, sup] of checks) {
-      if (cond && !state.oneOffsFired.has(key)) {
-        triggeredOneOff = key;
-        suppressed.push(...sup);
-        break;
-      }
+      if (!cond || state.oneOffsFired.has(key)) continue;
+      const isMech = MECHANICAL_RESCUES.has(key);
+      if (isMech ? !mechanicalBudgetOk : !behavioralBudgetOk) continue;
+      triggeredOneOff = key;
+      triggeredIsMechanical = isMech;
+      suppressed.push(...sup);
+      break;
     }
   }
 
   if (triggeredOneOff) {
     state.oneOffsFired.add(triggeredOneOff);
     state.lastOneOffRound = rd;
-    state.midRunOneOffsCount += 1;
+    if (!triggeredIsMechanical) state.midRunOneOffsCount += 1;
     const quip = seededPick(ONE_OFF_QUIPS[triggeredOneOff]!, state.seed, rd, triggeredOneOff, state.usedLines);
     state.usedLines.add(quip);
     finishRound(state, tier, heartsBefore, heartsAfter);
@@ -1061,7 +1055,9 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
       debug: {
         mode: state.mode,
         layer,
-        reason: `One-off triggered (budget: ${oneOffBudgetLabel()})`,
+        reason: triggeredIsMechanical
+          ? `Mechanical rescue one-off triggered (behavioral budget: ${oneOffBudgetLabel()})`
+          : `One-off triggered (budget: ${oneOffBudgetLabel()})`,
         dimensions: buildDimRows(triggeredOneOff, new Map(), new Map()),
         lottery: [{ key: triggeredOneOff, kind: 'one-off', confidence: 0.9, basePriority: 1, recentUses: 0, usageMultiplier: 1, weight: 1, winChance: 1, won: true }],
         filtered: [],
@@ -1070,7 +1066,7 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     };
   }
 
-  // --- 5. Continuous Dimensions (with current-round coherence gates & rolling 12-round decay) ---
+  // --- 5. Continuous Dimensions (with current-round coherence gates & exponential recency decay) ---
   const candidates: Candidate[] = [];
   const filtered: FilteredDebugRow[] = [];
   const blockedByKey = new Map<string, string>();
@@ -1079,7 +1075,8 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
   const coherenceError = (key: string): string | null => {
     if (key === 'womm-habit' && tier !== 'womm') return `Needs WOMM this round (got ${tier})`;
     if (key === 'fuzzer' && effRejects <= 0) return 'Needs >= 1 semantic reject this round';
-    if (key === 'clock-rider' && timeFrac < 0.55) return `Answered in ${Math.round(timeFrac * 100)}% of clock (needs >= 55%)`;
+    if (key === 'clock-rider' && (timeFrac < 0.55 || answerSec < 11))
+      return `Answered in ${Math.round(answerSec * 10) / 10}s (${Math.round(timeFrac * 100)}% of clock; needs >= 55% and >= 11s)`;
     if (key === 'reflexive' && timeFrac > 0.45) return `Answered in ${Math.round(timeFrac * 100)}% of clock (needs <= 45%)`;
     if (key === 'shallow' && rank > 2) return `Tier too deep for shallow (${tier})`;
     if (key === 'deep' && rank < 4) return `Needs Race+ this round (got ${tier})`;
@@ -1108,7 +1105,7 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
       filtered.push({ key, confidence: Math.round(conf * 100) / 100, reason: `On cooldown (${left} rd${left === 1 ? '' : 's'} left)` });
       return;
     }
-    const eff = basePri * Math.pow(conf, 1.5) * usageDecay(recentUses(state, key, rd));
+    const eff = basePri * Math.pow(conf, 1.5) * usageDecay(recencyUsage(state, key, rd));
     candidates.push({ key, dim, kind: 'dim', confidence: conf, basePriority: basePri, effectiveWeight: eff, frame: 'single' });
   };
 
@@ -1145,7 +1142,7 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     const legal = forms.filter((f) => f[0] !== state.lastFrame);
     const chosenForms = legal.length > 0 ? legal : forms;
     const conf = Math.sqrt(c1.confidence * c2.confidence);
-    const eff = 1.15 * Math.pow(conf, 1.5) * usageDecay(recentUses(state, pairKey, rd));
+    const eff = 1.15 * Math.pow(conf, 1.5) * usageDecay(recencyUsage(state, pairKey, rd));
     pairCandidates.push({ key: pairKey, dim: 'pair', kind: 'pair', confidence: conf, basePriority: 1.15, effectiveWeight: eff, frame: chosenForms[0]![0] });
   }
 
@@ -1171,14 +1168,14 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
   const lottery: CandidateDebugRow[] = [...pool]
     .sort((a, b) => b.effectiveWeight - a.effectiveWeight)
     .map((c) => {
-      const uses = c.kind === 'neutral' ? 0 : recentUses(state, c.key, rd);
+      const recency = c.kind === 'neutral' ? 0 : recencyUsage(state, c.key, rd);
       return {
         key: c.key,
         kind: c.kind,
         confidence: Math.round(c.confidence * 100) / 100,
         basePriority: c.basePriority,
-        recentUses: uses,
-        usageMultiplier: c.kind === 'neutral' ? 1 : Math.round(usageDecay(uses) * 100) / 100,
+        recentUses: Math.round(recency * 100) / 100,
+        usageMultiplier: c.kind === 'neutral' ? 1 : Math.round(usageDecay(recency) * 100) / 100,
         weight: Math.round(c.effectiveWeight * 100) / 100,
         winChance: totalW > 0 ? Math.round((c.effectiveWeight / totalW) * 100) / 100 : 0,
         won: c.key === winner.key,
@@ -1206,7 +1203,7 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     state.lastFrame = chosenFrame;
     recordUse(state, winner.key, rd);
     recordUse(state, k1, rd);
-    recordUse(state, k2, rd);
+    recordUse(state, k2, totalN < 10 ? rd - 1 : rd);
   } else {
     rawLine = seededPick(DIM_QUIPS[winner.key]!, state.seed, rd, winner.key, state.usedLines);
     state.lastFrame = '';
@@ -1275,7 +1272,7 @@ export function deserializeRunState(raw: SerializedQuipRunState): QuipRunState {
 }
 
 interface PersistedQuipRun {
-  v: 1;
+  v: 2;
   runKey: string;
   state: SerializedQuipRunState;
   history: QuipDecision[];
@@ -1372,7 +1369,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   const savePersistedRun = (g: Game) => {
     try {
       const payload: PersistedQuipRun = {
-        v: 1,
+        v: 2,
         runKey: runKeyFor(g),
         state: serializeRunState(state),
         history: historyList,
@@ -1391,7 +1388,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
       const raw = localStorage.getItem(RUN_STATE_KEY);
       if (!raw) return false;
       const parsed = JSON.parse(raw) as Partial<PersistedQuipRun>;
-      if (parsed.v !== 1 || parsed.runKey !== runKeyFor(g) || !parsed.state || !Array.isArray(parsed.history)) {
+      if (parsed.v !== 2 || parsed.runKey !== runKeyFor(g) || !parsed.state || !Array.isArray(parsed.history)) {
         return false;
       }
       const completed = completedRoundsCount(g);

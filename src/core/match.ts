@@ -84,8 +84,7 @@ export function isSignificantFuzzyMatch(guess: string, res: Extract<CheckResult,
   if (!Number.isFinite(bestDist) || bestDist <= 0) return false;
   const baseLen = Math.max(norm.length, bestKey.length, 1);
   const ratio = bestDist / baseLen;
-  const leadingMismatch = norm[0] !== bestKey[0];
-  return bestDist >= 2 || ratio >= 0.2 || leadingMismatch;
+  return bestDist >= 2 || ratio >= 0.2;
 }
 
 /** "Name a type of lock" → "lock": what kind of thing the prompt asks for. Other phrasings are kept whole. */

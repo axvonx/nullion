@@ -170,4 +170,26 @@ describe('debug dynamic quip engine', () => {
     expect(autoSaved.chosenKey).toBe('watchdog-commit');
     expect(autoSaved.kind).toBe('one-off');
   });
+
+  it('prevents false oscillating on a single stumble-recovery or monotonic climb', () => {
+    const stumble = createRunState('daily', 5);
+    const tiers: QuipTier[] = ['heisenbug', 'bitflip', 'heisenbug', 'bitflip', 'npe', 'heisenbug', 'bitflip'];
+    const decs = tiers.map((tier, i) => stepQuipEngine(stumble, { roundIdx: i, tier, answerSec: i === 4 ? 14 : 3 }));
+    expect(decs[5]!.chosenKey).not.toBe('oscillating');
+
+    const climb = createRunState('daily', 5);
+    const climbTiers: QuipTier[] = ['off-by-one', 'npe', 'leak', 'race', 'heisenbug', 'bitflip'];
+    const climbDecs = climbTiers.map((tier, i) => stepQuipEngine(climb, { roundIdx: i, tier, answerSec: 8 }));
+    expect(climbDecs.map((d) => d.chosenKey)).not.toContain('oscillating');
+  });
+
+  it('allows mechanical rescue watchdog-commit even after a behavioral one-off fired earlier in Daily', () => {
+    const st = createRunState('daily', 21);
+    stepQuipEngine(st, { roundIdx: 0, tier: 'womm', answerSec: 5 });
+    const d1 = stepQuipEngine(st, { roundIdx: 1, tier: 'npe', answerSec: 12, deletedBetterTier: true });
+    expect(d1.chosenKey).toBe('deleted-better');
+    stepQuipEngine(st, { roundIdx: 2, tier: 'race', answerSec: 13 });
+    const d3 = stepQuipEngine(st, { roundIdx: 3, tier: 'leak', answerSec: 25, timerSec: 25, watchdogCommitted: true });
+    expect(d3.chosenKey).toBe('watchdog-commit');
+  });
 });
