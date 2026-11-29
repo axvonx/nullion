@@ -628,6 +628,10 @@ export class SingularityFinale {
     this.opts = null;
     this.columns = [];
     this.props = [];
+    this.cachedVig = null;
+    this.cachedVigKey = '';
+    this.cachedCardRect = null;
+    this.cardRectAt = -Infinity;
   }
 
   private resize() {

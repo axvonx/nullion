@@ -323,6 +323,9 @@ export function flyLabel(
   }
   const dst0 = to.getBoundingClientRect();
   const baseW = dst0.width > 0 ? dst0.width : from.width;
+  const baseH = dst0.height > 0 ? dst0.height : from.height;
+  const fromCx = from.left + from.width / 2;
+  const fromCy = from.top + from.height / 2;
   const fromSize = 16;
   const toSize = 26;
   const startScale = fromSize / toSize;
@@ -331,9 +334,9 @@ export function flyLabel(
   const flyer = document.createElement('div');
   flyer.className = 'ls-depth-flyer';
   flyer.textContent = label;
-  flyer.style.transformOrigin = '0 0';
-  flyer.style.left = `${Math.round(toCss(from.left))}px`;
-  flyer.style.top = `${Math.round(toCss(from.top))}px`;
+  flyer.style.transformOrigin = 'center center';
+  flyer.style.left = `${Math.round(toCss(fromCx - baseW / 2))}px`;
+  flyer.style.top = `${Math.round(toCss(fromCy - baseH / 2))}px`;
   flyer.style.width = `${Math.round(toCss(baseW))}px`;
   flyer.style.fontSize = `${toSize}px`;
   flyer.style.transform = `translate3d(0px, 0px, 0) scale(${startScale.toFixed(3)})`;
@@ -358,8 +361,10 @@ export function flyLabel(
     const dst = to.getBoundingClientRect();
     const raw = Math.min(1, Math.max(0, (now - startAt) / FLIGHT_MS));
     const p = 1 - (1 - raw) ** 3;
-    const dx = toCss((dst.left - from.left) * p);
-    const dy = toCss((dst.top - from.top) * p);
+    const dstCx = dst.left + dst.width / 2;
+    const dstCy = dst.top + dst.height / 2;
+    const dx = toCss((dstCx - fromCx) * p);
+    const dy = toCss((dstCy - fromCy) * p);
     const sc = startScale + (1 - startScale) * p;
     flyer.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) scale(${sc.toFixed(3)})`;
     if (raw < 1) rafId = requestAnimationFrame(step);
