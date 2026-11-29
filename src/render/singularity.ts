@@ -51,10 +51,10 @@ const TIER_ACCENT: Record<TierId, string> = {
   bitflip: '#ffe25a',
 };
 
-const PULL_MS = 4600;
-const BLACKOUT_MS = 1250;
-const EMERGE_MS = 1750;
-const SHOW_CARD_AT = PULL_MS + BLACKOUT_MS + 960;
+const PULL_MS = 5200;
+const BLACKOUT_MS = 1050;
+const EMERGE_MS = 1650;
+const SHOW_CARD_AT = PULL_MS + BLACKOUT_MS + 880;
 
 const REDUCED_PULL_MS = 700;
 const REDUCED_BLACKOUT_MS = 350;
@@ -290,63 +290,79 @@ uniform vec2 u_origin;
 uniform float u_aspect;
 uniform float u_stackFrac;
 
+vec2 mapToTex(vec2 screenUV, float stageA) {
+  float widen = 1.0 + stageA * 0.48;
+  float srcX = u_origin.x + (screenUV.x - u_origin.x) / widen;
+  float sy = screenUV.y;
+  float linV = u_stackFrac + sy * (1.0 - u_stackFrac);
+  float fullStackV = pow(clamp(sy, 0.0, 1.0), 0.30);
+  float srcV = mix(linV, fullStackV, stageA);
+  if (sy < 0.0) srcV = sy;
+  if (sy > 1.0) srcV = 1.0 + (sy - 1.0);
+  return vec2(srcX, srcV);
+}
+
 void main() {
   float p = clamp(u_p, 0.0, 1.0);
 
-  // Stage A (0.00 -> 0.62): Pure Cartesian pull of the WHOLE stack into view while widening horizontally
-  // so the edges stay 100% filled (no circular distortion, no middle bulge, no seam line).
-  float stageA = smoothstep(0.0, 0.62, p);
+  // Stage A (0.00 -> 0.34, ~1.77s): Pure Cartesian haul of the WHOLE stack into view while widening horizontally
+  // so all 4 screen edges stay 100% filled with ZERO circular distortion or middle bulge.
+  float stageA = smoothstep(0.0, 0.34, p);
 
-  // Stage B (0.62 -> 1.00): Anchored-edge spaghettification pulling inward from ALL directions into u_origin,
-  // followed by a rapid fraction-of-a-second snap of the edges into that single point before blackout.
-  float b = clamp((p - 0.62) / 0.38, 0.0, 1.0);
-  float spag = smoothstep(0.0, 0.68, b) * 3.4;
-  float snap = smoothstep(0.58, 0.99, b);
-  float collapse = max(0.001, 1.0 - pow(snap, 1.4));
+  // Stage B1 (0.34 -> 0.89, ~2.86s): DRASTICALLY EXAGGERATED anchored-edge spaghettification!
+  // All 4 rectangular screen borders are FORCED 100% anchored while the entire interior stretches violently inward.
+  float b1 = clamp((p - 0.34) / 0.55, 0.0, 1.0);
+  float strain = pow(b1, 1.45);
+  float spag = strain * 11.5;
+  // Subtle high-tension straining tremor right as the anchored fabric approaches breaking point
+  float tremor = sin(b1 * 38.0) * 0.006 * pow(b1, 2.2);
 
-  // Apply Stage B radial point-suction ONLY after Stage A has brought the whole stack into view.
-  // Using 1.0 - pow(1.0 - t, 1.0 + spag) keeps outer edges anchored while ripping the interior straight into u_origin!
+  // Stage B2 (0.89 -> 1.00, ~0.57s): POP off the anchored edges and zoom EVERYTHING straight into u_origin really quickly!
+  float b2 = clamp((p - 0.89) / 0.11, 0.0, 1.0);
+  float collapse = max(0.001, 1.0 - pow(b2, 1.55));
+
+  // Compute exact ray distance to the 4 rectangular viewport borders so ALL 4 EDGES stay 100% pinned during Stage B1!
   vec2 d = v_uv - u_origin;
-  vec2 da = vec2(d.x * u_aspect, d.y);
-  float r = length(da);
-  float maxDx = max(u_origin.x, 1.0 - u_origin.x) * u_aspect;
-  float maxDy = max(u_origin.y, 1.0 - u_origin.y);
-  float rMax = max(0.001, length(vec2(maxDx, maxDy)));
-  vec2 dir = r > 1e-5 ? da / r : vec2(0.0, -1.0);
+  float tx = d.x > 1e-5 ? (1.0 - u_origin.x) / d.x : (d.x < -1e-5 ? -u_origin.x / d.x : 1e5);
+  float ty = d.y > 1e-5 ? (1.0 - u_origin.y) / d.y : (d.y < -1e-5 ? -u_origin.y / d.y : 1e5);
+  float tEdge = max(1e-4, min(tx, ty));
+  // edgeNorm is 0.0 at u_origin and EXACTLY 1.0 along all 4 screen edges!
+  float edgeNorm = (1.0 / tEdge) / collapse;
 
-  float rNorm = r / (rMax * collapse);
-  float rClamped = clamp(rNorm, 0.0, 1.0);
-  float rAnchored = 1.0 - pow(1.0 - rClamped, 1.0 + spag);
-  // Preserve smooth growth past 1.0 once snap releases the anchored edges so everything vanishes into the single point
-  float rMapped = rNorm <= 1.0 ? rAnchored * rMax : (1.0 + (rNorm - 1.0) * (1.0 + spag)) * rMax;
-  vec2 daPull = mix(da, dir * rMapped, step(0.0001, b));
-  vec2 screenUV = u_origin + vec2(daPull.x / u_aspect, daPull.y);
+  float edgeClamped = clamp(edgeNorm, 0.0, 1.0);
+  float anchored = 1.0 - pow(1.0 - edgeClamped, 1.0 + spag);
+  float mappedNorm = edgeNorm <= 1.0 ? anchored : 1.0 + (edgeNorm - 1.0) * (1.0 + spag * 0.45);
+  // Convert mappedNorm back to screen UV along the exact ray from u_origin to the box edge
+  vec2 edgePt = u_origin + d * tEdge;
+  vec2 pulledUV = mix(u_origin, edgePt, mappedNorm + tremor * edgeClamped);
+  vec2 screenUV = mix(v_uv, pulledUV, step(0.0001, b1));
 
-  // Stage A horizontal widening (dividing by widen > 1 stretches the image wider so edges are ALWAYS 100% filled!)
-  float widen = 1.0 + stageA * 0.42;
-  float srcX = u_origin.x + (screenUV.x - u_origin.x) / widen;
+  vec2 texUV = mapToTex(screenUV, stageA);
 
-  // Stage A single C-infinity vertical haul: brings the ENTIRE traversed stack [0..u_stackFrac] into the upper screen
-  // while Landauer [u_stackFrac..1] still occupies a solid chunk of the middle/bottom with ZERO seam or bulge.
-  float sy = screenUV.y;
-  float linV = u_stackFrac + sy * (1.0 - u_stackFrac);
-  float clampedY = clamp(sy, 0.0, 1.0);
-  float fullStackV = pow(clampedY, 0.30);
-  float srcV = mix(linV, fullStackV, stageA);
-  // Smoothly extrapolate outside [0, 1] during the final snap so the edges fade cleanly into black
-  if (sy < 0.0) srcV = sy;
-  if (sy > 1.0) srcV = 1.0 + (sy - 1.0);
+  // Subtle chromatic RGB strain dispersion along the pull ray during peak spaghettification
+  float ca = strain * 0.012 * (1.0 - b2 * 0.5);
+  vec2 dirUV = length(d) > 1e-5 ? normalize(d) : vec2(0.0);
+  vec2 texR = mapToTex(screenUV + dirUV * ca, stageA);
+  vec2 texB = mapToTex(screenUV - dirUV * ca, stageA);
+  vec3 col = vec3(
+    texture2D(u_tex, clamp(texR, 0.0, 1.0)).r,
+    texture2D(u_tex, clamp(texUV, 0.0, 1.0)).g,
+    texture2D(u_tex, clamp(texB, 0.0, 1.0)).b
+  );
 
-  // Fade out strictly when warped coordinates leave the texture bounds during Stage B snap (zero black edges in Stage A!)
-  float feather = 0.06 * smoothstep(0.45, 0.85, b);
-  float ex = smoothstep(0.0, feather + 0.001, srcX) * smoothstep(1.0, 1.0 - feather - 0.001, srcX);
-  float ey = smoothstep(0.0, feather + 0.001, srcV) * smoothstep(1.0, 1.0 - feather - 0.001, srcV);
-  float inBounds = step(0.0, srcX) * step(srcX, 1.0) * step(0.0, srcV) * step(srcV, 1.0);
-  float edgeFade = mix(1.0, ex * ey * inBounds, smoothstep(0.42, 0.72, b));
-  float tail = 1.0 - smoothstep(0.94, 1.0, p);
+  // Crisp micro-flash right on the "POP" when edges snap free at b2 = 0
+  float popFlash = exp(-b2 * 18.0) * step(0.001, b2) * 0.28;
+  col += vec3(popFlash);
 
-  vec4 col = texture2D(u_tex, clamp(vec2(srcX, srcV), 0.0, 1.0));
-  gl_FragColor = vec4(col.rgb * edgeFade * tail, 1.0);
+  // During Stage B1, edges are 100% anchored so ZERO black border; once Stage B2 pops edges free, fade smoothly outside [0,1]
+  float feather = 0.05 * smoothstep(0.0, 0.35, b2);
+  float ex = smoothstep(0.0, feather + 0.001, texUV.x) * smoothstep(1.0, 1.0 - feather - 0.001, texUV.x);
+  float ey = smoothstep(0.0, feather + 0.001, texUV.y) * smoothstep(1.0, 1.0 - feather - 0.001, texUV.y);
+  float inBounds = step(0.0, texUV.x) * step(texUV.x, 1.0) * step(0.0, texUV.y) * step(texUV.y, 1.0);
+  float edgeFade = mix(1.0, ex * ey * inBounds, step(0.001, b2));
+  float tail = 1.0 - smoothstep(0.86, 1.0, b2);
+
+  gl_FragColor = vec4(col * edgeFade * tail, 1.0);
 }
 `;
 
@@ -499,6 +515,7 @@ export class SingularityFinale {
   private startedAt = 0;
   private lastAt = 0;
   private reduced = false;
+  private popPlayed = false;
   private blackoutPlayed = false;
   private explodePlayed = false;
   private cardShown = false;
@@ -527,6 +544,7 @@ export class SingularityFinale {
     this.reduced = reducedMotion();
     this.startedAt = performance.now();
     this.lastAt = this.startedAt;
+    this.popPlayed = false;
     this.blackoutPlayed = false;
     this.explodePlayed = false;
     this.cardShown = false;
@@ -844,18 +862,22 @@ export class SingularityFinale {
    */
   private renderPull(ctx: CanvasRenderingContext2D, p: number) {
     const { x: cx, y: cy } = this.originPoint();
-    // Stage A (0..0.62): widen & pull the entire stack into view. Stage B (0.62..1): rapid anchored-edge spaghettification into (cx, cy).
-    const stageB = clamp((p - 0.62) / 0.38, 0, 1);
-    const spagB = stageB * stageB * (3 - 2 * stageB);
-    const snapRaw = clamp((stageB - 0.56) / 0.43, 0, 1);
-    const snap = snapRaw * snapRaw * (3 - 2 * snapRaw);
-    const pointCollapse = Math.max(0, 1 - Math.pow(snap, 1.35));
+    // Stage A (0..0.34): widen & pull full stack into view.
+    // Stage B1 (0.34..0.89, ~2.86s): drastically exaggerated anchored-edge stretching.
+    // Stage B2 (0.89..1.00, ~0.57s): POP off the anchored edges + lightning-fast zoom straight into (cx, cy)!
+    const b1 = clamp((p - 0.34) / 0.55, 0, 1);
+    const b2 = clamp((p - 0.89) / 0.11, 0, 1);
+    if (!this.popPlayed && p >= 0.89) {
+      this.popPlayed = true;
+      sound.singularityPop((this.reduced ? REDUCED_PULL_MS : PULL_MS) * 0.11 / 1000);
+    }
+    const pointCollapse = Math.max(0, 1 - Math.pow(b2, 1.55));
 
     // Pure black backdrop behind the collapsing stack & UI
     ctx.fillStyle = '#000000';
     ctx.fillRect(0, 0, this.vw, this.vh);
 
-    // 1. Two-stage GPU WebGL warp: Stage A widens & hauls the full stack into view; Stage B spaghettifies & snaps into (cx, cy)
+    // 1. GPU WebGL warp: Stage A widens/hauls stack, Stage B1 anchors all 4 borders & stretches violently, Stage B2 pops & zooms into (cx, cy)
     if (!this.reduced && this.warpGL) {
       const ox = clamp(cx / Math.max(1, this.vw), 0.1, 0.9);
       const oy = clamp(cy / Math.max(1, this.vh), 0.1, 0.9);
@@ -881,7 +903,7 @@ export class SingularityFinale {
       }
     }
 
-    // 2. UI panels widen slightly in Stage A, then violently spaghettify & snap into (cx, cy) in Stage B
+    // 2. UI panels stretch & strain dramatically while anchored near their edges in B1, then POP & snap into (cx, cy) in B2
     for (const s of this.savedStyles) {
       if (s.el.tagName === 'CANVAS') continue;
       if (this.reduced) {
@@ -892,17 +914,17 @@ export class SingularityFinale {
       const dy = cy - s.cy;
       const ang = Math.atan2(dy, dx);
       const deg = (ang * 180) / Math.PI;
-      const pull = Math.pow(stageB, 1.75);
-      const swell = Math.sin(spagB * Math.PI);
-      const stretch = 1 + swell * 2.85;
-      const squeeze = Math.max(0.006, (1 - Math.pow(stageB, 1.55) * 0.94) * (1 - 0.72 * swell));
+      const strain = Math.pow(b1, 1.45);
+      const pull = strain * 0.28 + Math.pow(b2, 1.35) * 0.72;
+      const stretch = 1 + strain * 3.4 + b2 * 1.4;
+      const squeeze = Math.max(0.008, (1 - strain * 0.86) * (1 - b2 * 0.85));
       const finalScale = pointCollapse;
       const tx = dx * pull;
       const ty = dy * pull;
       const warp = `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) rotate(${deg.toFixed(1)}deg) scale(${(stretch * finalScale).toFixed(3)}, ${(squeeze * finalScale).toFixed(3)}) rotate(${(-deg).toFixed(1)}deg)`;
       s.el.style.transform = s.baseTransform ? `${warp} ${s.baseTransform}` : warp;
-      s.el.style.opacity = String(clamp(1 - Math.pow(snap, 2.4), 0, 1));
-      s.el.style.filter = stageB > 0.15 ? `contrast(${(1 + stageB * 1.35).toFixed(2)})` : '';
+      s.el.style.opacity = String(clamp(1 - Math.pow(b2, 2.2), 0, 1));
+      s.el.style.filter = b1 > 0.1 ? `contrast(${(1 + strain * 1.6).toFixed(2)})` : '';
     }
 
     // 3. Final smooth vanish to 100% pure black right at the tail end (no circular vignette carving a circle!)

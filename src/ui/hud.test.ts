@@ -1369,8 +1369,8 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       h.hud.playSingularity([{ prompt: 'Duplicate', tier: 'race', name: 'mutex', pushed: 5 }], 2562, 7);
       expect(h.mount.querySelectorAll('.sg-bg')).toHaveLength(1);
 
-      // Advance past Act 1 (4600ms) + Act 2 (1250ms) + Act 3 card reveal (960ms)
-      vi.advanceTimersByTime(7200);
+      // Advance past Act 1 (5200ms) + Act 2 (1050ms) + Act 3 card reveal (880ms)
+      vi.advanceTimersByTime(7600);
       expect(h.$('[data-el="result"]').hidden).toBe(false);
       expect(h.$('[data-el="result"]').classList.contains('is-bottom')).toBe(true);
       expect(h.$('[data-el="wordmark"]').getAttribute('aria-label')).toBe("You've reached the bottom");

@@ -1366,93 +1366,190 @@ export class SoundEngine {
   }
 
   /**
-   * Landauer Singularity Finale — Act 1: Gravitational Lock-In & Spaghettification.
-   * Downward-sweeping resonant sub-bass + accelerating Landauer sine bit-erasure ticks + reverse-envelope suction.
+   * Landauer Singularity Finale — Act 1:
+   * - Stage A (0..34%): Full-stack haul & widening rumble with cascading stack-layer shimmer.
+   * - Stage B1 (34..89%, ~2.9s): Drastically escalating anchored-edge spaghettification strain (rising FM resonance,
+   *   accelerating Landauer erasure ticks, and reverse-envelope vacuum suction building to breaking point).
    */
-  singularityPull(durSec = 2.6) {
+  singularityPull(durSec = 5.2) {
     this.stopReactions();
     const ctx = this.ensureCtx();
     if (!ctx) return;
-    this.duckAmbience(durSec + 4.5);
+    this.duckAmbience(durSec + 5.0);
     const t = ctx.currentTime;
-    // Deep downward gravitational well sweep
+    const stageAEnd = durSec * 0.34;
+    const stretchDur = durSec * 0.55;
+
+    // Stage A: Deep gravitational lock-in + cascading stack layers rushing into view
     this.voice(ctx, {
-      freq: 140,
-      toFreq: 32,
+      freq: 92,
+      toFreq: 38,
       at: t,
-      dur: durSec,
-      wave: 'sawtooth',
-      filterHz: 1200,
-      toFilterHz: 95,
-      q: 4.2,
-      gain: 0.34,
-      attack: 0.25,
-      crush: true,
-      track: true,
-    });
-    this.voice(ctx, {
-      freq: 70,
-      toFreq: 26,
-      at: t,
-      dur: durSec,
+      dur: stageAEnd + 0.35,
       wave: 'sine',
-      gain: 0.42,
-      attack: 0.3,
-      reverb: 0.3,
+      gain: 0.38,
+      attack: 0.25,
+      reverb: 0.35,
       track: true,
     });
-    // Reverse-envelope suction noise building into the event horizon
-    this.noiseBurst(ctx, {
-      at: t,
-      dur: durSec * 0.96,
-      type: 'bandpass',
-      filterHz: 320,
-      toFilterHz: 3800,
-      q: 2.8,
-      gain: 0.36,
-      attack: durSec * 0.88,
-      crush: true,
-      track: true,
-    });
-    // Accelerating Landauer bit-erasure sine pings (time dilation as everything stretches inward)
-    const ticks = 22;
-    for (let i = 0; i < ticks; i++) {
-      const p = i / (ticks - 1);
-      // Exponentially compressed timing near the collapse
-      const at = t + (1 - Math.pow(1 - p, 2.15)) * (durSec * 0.94);
-      const freq = 330 * Math.pow(3.6, p);
-      const pan = Math.sin(i * 1.45) * (0.85 * (1 - p));
+    const layerSteps = 14;
+    for (let i = 0; i < layerSteps; i++) {
+      const q = i / (layerSteps - 1);
+      const at = t + q * stageAEnd * 0.92;
+      const freq = 220 * Math.pow(2.4, q);
+      const pan = (i % 2 === 0 ? -1 : 1) * (0.65 - q * 0.25);
       this.fmVoice(ctx, {
         carrierHz: freq,
-        toCarrierHz: freq * (1 - 0.14 * p),
-        modRatio: 2.0 + p * 1.5,
-        modIndex: 90 + p * 260,
+        toCarrierHz: freq * 0.92,
+        modRatio: 1.5,
+        modIndex: 70 + q * 90,
         at,
-        dur: Math.max(0.03, 0.14 * (1 - p * 0.72)),
-        gain: 0.12 + p * 0.18,
+        dur: 0.14,
+        gain: 0.08 + q * 0.06,
         pan,
-        reverb: 0.45,
+        reverb: 0.5,
         track: true,
       });
     }
-    // Final pinch snap right before blackout
-    this.thud(ctx, t + durSec - 0.04, 240, 28, 0.16, 0.55, true);
+
+    // Stage B1: Drastically exaggerated 2.8s+ anchored-edge stretching tension building to breaking point
+    const bStart = t + stageAEnd;
+    this.voice(ctx, {
+      freq: 52,
+      toFreq: 196,
+      at: bStart,
+      dur: stretchDur,
+      wave: 'sawtooth',
+      filterHz: 260,
+      toFilterHz: 2600,
+      q: 5.5,
+      gain: 0.32,
+      attack: 0.4,
+      crush: true,
+      track: true,
+    });
+    this.voice(ctx, {
+      freq: 36,
+      toFreq: 74,
+      at: bStart,
+      dur: stretchDur,
+      wave: 'sine',
+      gain: 0.44,
+      attack: 0.35,
+      reverb: 0.25,
+      track: true,
+    });
+    // Metallic straining FM overtone bending sharply upward under tidal stress
+    this.fmVoice(ctx, {
+      carrierHz: 180,
+      toCarrierHz: 1180,
+      modRatio: 2.71,
+      modIndex: 340,
+      at: bStart,
+      dur: stretchDur,
+      gain: 0.22,
+      swell: false,
+      reverb: 0.4,
+      track: true,
+    });
+    // Reverse-envelope suction noise building right up to the edge-pop moment
+    this.noiseBurst(ctx, {
+      at: bStart,
+      dur: stretchDur,
+      type: 'bandpass',
+      filterHz: 260,
+      toFilterHz: 5200,
+      q: 3.2,
+      gain: 0.38,
+      attack: stretchDur * 0.9,
+      crush: true,
+      track: true,
+    });
+    // 30 accelerating Landauer bit-erasure pings compressing into a frantic blur right before the edges pop free
+    const ticks = 30;
+    for (let i = 0; i < ticks; i++) {
+      const p = i / (ticks - 1);
+      const at = bStart + (1 - Math.pow(1 - p, 2.35)) * (stretchDur * 0.98);
+      const freq = 310 * Math.pow(4.2, p);
+      const pan = Math.sin(i * 1.55) * (0.85 * (1 - p * 0.85));
+      this.fmVoice(ctx, {
+        carrierHz: freq,
+        toCarrierHz: freq * (1 + 0.12 * p),
+        modRatio: 2.0 + p * 1.8,
+        modIndex: 85 + p * 300,
+        at,
+        dur: Math.max(0.025, 0.13 * (1 - p * 0.78)),
+        gain: 0.1 + p * 0.2,
+        pan,
+        reverb: 0.4,
+        track: true,
+      });
+    }
   }
 
-  /** Landauer Singularity Finale — Act 2: Near-silent vacuum hold with a lone 45 Hz sub-throb & Hawking ping. */
-  singularityBlackout(durSec = 0.75) {
+  /** Landauer Singularity Finale — Stage B2: Crisp "POP" off the anchored edges + lightning-fast inward vacuum zip. */
+  singularityPop(zipSec = 0.55) {
     const ctx = this.ensureCtx();
     if (!ctx) return;
     const t = ctx.currentTime;
-    this.voice(ctx, { freq: 45, toFreq: 38, at: t, dur: durSec, wave: 'sine', gain: 0.14, attack: 0.08, reverb: 0.2, track: true });
+    // Crisp rubber-band / vacuum-seal POP transient
+    this.noiseBurst(ctx, { at: t, dur: 0.032, type: 'highpass', filterHz: 2200, gain: 0.52, reverb: 0.2, track: true });
+    this.voice(ctx, { freq: 1480, toFreq: 110, at: t, dur: 0.085, wave: 'sine', gain: 0.46, attack: 0.002, reverb: 0.15, track: true });
+    // Fast inward zip-suction collapsing into the single point
+    this.noiseBurst(ctx, {
+      at: t + 0.02,
+      dur: zipSec * 0.92,
+      type: 'bandpass',
+      filterHz: 4200,
+      toFilterHz: 120,
+      q: 2.4,
+      gain: 0.4,
+      crush: true,
+      track: true,
+    });
+    this.voice(ctx, {
+      freq: 920,
+      toFreq: 34,
+      at: t + 0.02,
+      dur: zipSec * 0.92,
+      wave: 'sawtooth',
+      filterHz: 2400,
+      toFilterHz: 110,
+      q: 3.5,
+      gain: 0.34,
+      crush: true,
+      track: true,
+    });
+    // Final sub-thud pinch right into the blackout silence
+    this.thud(ctx, t + Math.max(0.05, zipSec - 0.06), 210, 26, 0.18, 0.62, true);
+  }
+
+  /** Landauer Singularity Finale — Act 2: Intentional near-silent vacuum hold with a faint sub-throb & pre-explosion ping. */
+  singularityBlackout(durSec = 1.05) {
+    const ctx = this.ensureCtx();
+    if (!ctx) return;
+    const t = ctx.currentTime;
+    this.voice(ctx, { freq: 42, toFreq: 34, at: t, dur: durSec, wave: 'sine', gain: 0.14, attack: 0.08, reverb: 0.2, track: true });
     this.voice(ctx, {
       freq: 1760,
       toFreq: 1320,
       at: t + durSec * 0.62,
       dur: 0.18,
       wave: 'sine',
-      gain: 0.12,
-      reverb: 0.7,
+      gain: 0.13,
+      reverb: 0.75,
+      track: true,
+    });
+    // Tiny rising pre-detonation inhale right before Act 3 explosion
+    this.noiseBurst(ctx, {
+      at: t + durSec * 0.78,
+      dur: durSec * 0.22,
+      type: 'bandpass',
+      filterHz: 400,
+      toFilterHz: 3200,
+      q: 2.2,
+      gain: 0.2,
+      attack: durSec * 0.2,
       track: true,
     });
   }
