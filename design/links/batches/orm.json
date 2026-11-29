@@ -1,0 +1,343 @@
+{
+ "id": "orm",
+ "prompt": "Name an ORM",
+ "accepts": "Any named object-relational mapping library or framework that maps database rows to objects in a programming language.",
+ "answers": [
+  {
+   "name": "Hibernate",
+   "aliases": [
+    "hibernate orm",
+    "hibernate jpa"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "SQLAlchemy",
+   "aliases": [
+    "sqlalchemy orm"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "ActiveRecord",
+   "aliases": [
+    "rails activerecord"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Entity Framework",
+   "aliases": [
+    "entity framework core",
+    "ef core"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Sequelize",
+   "aliases": [
+    "sequelize orm"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "EclipseLink",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Diesel",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Peewee",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Prisma",
+   "aliases": [
+    "prisma orm",
+    "prisma client"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "TypeORM",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Django ORM",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Eloquent",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Core Data",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Room",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "GORM",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "NHibernate",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "MikroORM",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Ebean",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "OpenJPA",
+   "aliases": [
+    "Apache OpenJPA"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "DataNucleus",
+   "aliases": [
+    "datanucleus-core"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "TopLink",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Dapper",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Realm",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Objection.js",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cayenne",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "LLBLGen Pro",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Propel",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "DataMapper",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Yii ActiveRecord",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Morphia",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "MongoEngine",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PynamoDB",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Java Data Objects",
+   "aliases": [
+    "JDO"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Mongoose",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Persistent",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Mongoid",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Waterline",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Tortoise ORM",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Objectify",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LINQ to SQL",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Beego ORM",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bookshelf.js",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "GreenDAO",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Odoo ORM",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Ming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ecto",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Doctrine",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SeaORM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bun",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ent",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "XORM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ObjectBox",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Pony ORM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Squeal",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "OrmLite",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Castle ActiveRecord",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ormar",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "go-pg",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lucid",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Storm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "rbatis",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SQLObject",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "minidb",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

@@ -26,6 +26,15 @@ bootloader · PXELINUX · https://wiki.syslinux.org/wiki/index.php?title=PXELINU
 bootloader · barebox · https://www.barebox.org/
 bootloader · pygrub · https://wiki.xenproject.org/wiki/PyGrub
 bootloader · systemd-boot · https://www.freedesktop.org/software/systemd/man/latest/systemd-boot.html
+bug-tracker · Forgejo issues · https://forgejo.org/docs/latest/user/issue-pull-request/
+bug-tracker · Fossil ticket system · https://fossil-scm.org/home/doc/trunk/www/ticket.wiki
+bug-tracker · GitHub Issues · https://docs.github.com/en/issues
+bug-tracker · GitLab Issues · https://docs.gitlab.com/user/project/issues/
+bug-tracker · Gitea Issues · https://docs.gitea.com/usage/issue-pull-request
+bug-tracker · Pagure · https://pagure.io/
+bug-tracker · Roundup · https://www.roundup-tracker.org/
+bug-tracker · Savannah · https://savannah.gnu.org/
+bug-tracker · todo.sr.ht · https://man.sr.ht/todo.sr.ht/
 build-tool · Bazel · https://bazel.build/
 build-tool · Boost.Build · https://boostorg.github.io/build/
 build-tool · Boot · https://boot-clj.com/
@@ -126,7 +135,15 @@ code-formatter · nimpretty · https://nim-lang.org/docs/nimpretty.html
 code-formatter · perltidy · https://perltidy.sourceforge.net/
 code-formatter · qmlformat · https://doc.qt.io/qt-6/qtqml-tooling-qmlformat.html
 code-formatter · scalafmt · https://scalameta.org/scalafmt/
+collision-detection-algorithm · Chipmunk BBTree · https://chipmunk-physics.net/
+collision-detection-algorithm · Möller triangle–triangle intersection test · https://doi.org/10.1080/10867651.1997.10487468
+column-encoding-scheme · Byte stream split · https://parquet.apache.org/docs/file-format/data-pages/encodings/
+column-encoding-scheme · Delta binary packed · https://parquet.apache.org/docs/file-format/data-pages/encodings/
+column-encoding-scheme · Delta byte array · https://parquet.apache.org/docs/file-format/data-pages/encodings/
+column-encoding-scheme · Delta-length byte array · https://parquet.apache.org/docs/file-format/data-pages/encodings/
+column-encoding-scheme · RLE/bit-packing hybrid · https://parquet.apache.org/docs/file-format/data-pages/encodings/
 compiler · ABCL · https://abcl.org/
+concurrency-control-protocol · Next-key locking · https://dev.mysql.com/doc/refman/8.0/en/innodb-locking.html
 consensus-protocol · Casper FFG · https://arxiv.org/abs/1710.09437
 consensus-protocol · Flexible Paxos · https://arxiv.org/abs/1608.06696
 consensus-protocol · HoneyBadgerBFT · https://arxiv.org/abs/1610.02373
@@ -143,6 +160,37 @@ cryptographic-hash-function · Ascon-Hash · https://ascon.iaik.tugraz.at/
 cryptographic-hash-function · Gimli · https://gimli.cr.yp.to/
 cryptographic-hash-function · KangarooTwelve · https://keccak.team/kangarootwelve.html
 cryptographic-hash-function · Xoodyak · https://keccak.team/xoodyak.html
+css-framework · 960 Grid System · https://960.gs
+css-framework · BeerCSS · https://www.beercss.com
+css-framework · Bulma · https://bulma.io
+css-framework · Carbon · https://carbondesignsystem.com
+css-framework · Compass · https://compass-style.org
+css-framework · Fomantic UI · https://fomantic-ui.com
+css-framework · Foundation · https://get.foundation/
+css-framework · Kube CSS · https://imperavi.com/kube/
+css-framework · Lightning Design System · https://www.lightningdesignsystem.com
+css-framework · MVP.css · https://andybrewer.github.io/mvp/
+css-framework · Material Design Lite · https://getmdl.io
+css-framework · Materialize · https://materializecss.com/
+css-framework · Metro UI CSS · https://metroui.org.ua
+css-framework · Milligram · https://milligram.io
+css-framework · Mini.css · https://minicss.org
+css-framework · Oat · https://oat.ink
+css-framework · PatternFly · https://www.patternfly.org
+css-framework · Picnic CSS · https://picnicss.com
+css-framework · Pico CSS · https://picocss.com
+css-framework · Primer CSS · https://primer.style/css
+css-framework · Pure · https://purecss.io
+css-framework · Simple.css · https://simplecss.eu
+css-framework · Spectre.css · https://picturepan2.github.io/spectre/
+css-framework · Spectrum CSS · https://opensource.adobe.com/spectrum-css/
+css-framework · Tabler · https://tabler.io
+css-framework · Tachyons · https://tachyons.io
+css-framework · UIkit · https://getuikit.com
+css-framework · Vanilla Framework · https://vanillaframework.io
+css-framework · Windi CSS · https://windicss.org
+css-framework · Yet Another Multicolumn Layout · https://www.yaml.de
+css-framework · nes.css · https://nostalgic-css.github.io/NES.css/
 data-structure · DenseMap · https://llvm.org/docs/ProgrammersManual.html#llvm-adt-densemap-h
 data-structure · DenseSet · https://llvm.org/docs/ProgrammersManual.html#llvm-adt-denseset-h
 data-structure · FoldingSet · https://llvm.org/docs/ProgrammersManual.html#llvm-adt-foldingset-h
@@ -218,6 +266,39 @@ design-pattern · Type Object · https://gameprogrammingpatterns.com/type-object
 design-pattern · Unit of Work · https://martinfowler.com/eaaCatalog/unitOfWork.html
 design-pattern · Update Method · https://gameprogrammingpatterns.com/update-method.html
 design-principle · Twelve-Factor App methodology · https://12factor.net/
+documentation-generator · Antora · https://antora.org/
+documentation-generator · DITA Open Toolkit · https://www.dita-ot.org/
+documentation-generator · Doc-O-Matic · https://www.doc-o-matic.com/
+documentation-generator · DocC · https://www.swift.org/documentation/docc/
+documentation-generator · DocFX · https://dotnet.github.io/docfx/
+documentation-generator · Docco · https://ashkenas.com/docco/
+documentation-generator · Docsify · https://docsify.js.org/
+documentation-generator · Docusaurus · https://docusaurus.io/
+documentation-generator · EDoc · https://www.erlang.org/doc/apps/edoc/chapter.html
+documentation-generator · Epydoc · https://epydoc.sourceforge.net/
+documentation-generator · ExDoc · https://hexdocs.pm/ex_doc/
+documentation-generator · Haddock · https://haskell-haddock.readthedocs.io/
+documentation-generator · MkDocs · https://www.mkdocs.org/
+documentation-generator · Natural Docs · https://www.naturaldocs.org/
+documentation-generator · Noweb · https://www.cs.tufts.edu/~nr/noweb/
+documentation-generator · RDoc · https://ruby.github.io/rdoc/
+documentation-generator · Scaladoc · https://docs.scala-lang.org/overviews/scaladoc/overview.html
+documentation-generator · Sphinx · https://www.sphinx-doc.org/
+documentation-generator · Swagger · https://swagger.io/
+documentation-generator · TypeDoc · https://typedoc.org/
+documentation-generator · VitePress · https://vitepress.dev/
+documentation-generator · YARD · https://yardoc.org/
+documentation-generator · YUIDoc · https://yui.github.io/yuidoc/
+documentation-generator · dartdoc · https://dart.dev/tools/dart-doc
+documentation-generator · gtk-doc · https://gitlab.gnome.org/GNOME/gtk-doc
+documentation-generator · mdBook · https://rust-lang.github.io/mdBook/
+documentation-generator · odoc · https://ocaml.github.io/odoc/
+documentation-generator · pdoc · https://pdoc.dev/
+documentation-generator · phpDocumentor · https://www.phpdoc.org/
+documentation-generator · pod2html · https://perldoc.perl.org/pod2html
+documentation-generator · pod2man · https://perldoc.perl.org/pod2man
+documentation-generator · pydoctor · https://pydoctor.readthedocs.io/
+documentation-generator · scdoc · https://git.sr.ht/~sircmpwn/scdoc
 domain-specific-language · Astronomical Data Query Language · https://www.ivoa.net/documents/ADQL/
 domain-specific-language · Chisel · https://www.chisel-lang.org/
 domain-specific-language · ChordPro · https://www.chordpro.org/
@@ -323,12 +404,27 @@ frontend-ui-library · Zustand · https://zustand.docs.pmnd.rs/
 frontend-ui-library · htmx · https://htmx.org/
 frontend-ui-library · shadcn/ui · https://ui.shadcn.com/
 frontend-ui-library · styled-components · https://styled-components.com/
+fuzzer · Radamsa · https://gitlab.com/akihe/radamsa
+fuzzer · libFuzzer · https://llvm.org/docs/LibFuzzer.html
 game-engine · Bevy · https://bevyengine.org/
 game-engine · LÖVE · https://love2d.org/
 garbage-collection-algorithm · Epsilon GC · https://openjdk.org/jeps/318
 garbage-collection-algorithm · Generational ZGC · https://openjdk.org/jeps/439
 garbage-collection-algorithm · Oilpan · https://v8.dev/blog/high-performance-cpp-gc
 garbage-collection-algorithm · Orinoco · https://v8.dev/blog/trash-talk
+git-hosting-service · AWS CodeCommit · https://docs.aws.amazon.com/codecommit/latest/userguide/welcome.html
+git-hosting-service · Codebase · https://www.codebasehq.com/
+git-hosting-service · Gitolite · https://gitolite.com/gitolite/
+git-hosting-service · Google Cloud Source Repositories · https://cloud.google.com/source-repositories/docs
+git-hosting-service · JetBrains Space · https://www.jetbrains.com/space/
+git-hosting-service · Kallithea · https://kallithea-scm.org/
+git-hosting-service · Radicle · https://radicle.xyz/
+git-hosting-service · Review Board · https://www.reviewboard.org/
+git-hosting-service · RhodeCode · https://rhodecode.com/
+git-hosting-service · SCM-Manager · https://www.scm-manager.org/
+git-hosting-service · Savannah · https://savannah.gnu.org/
+git-hosting-service · Tuleap · https://www.tuleap.org/
+git-hosting-service · repo.or.cz · https://repo.or.cz/
 gradient-based-optimizer · AMSGrad · https://pytorch.org/docs/stable/generated/torch.optim.Adam.html
 gradient-based-optimizer · ASGD · https://pytorch.org/docs/stable/generated/torch.optim.ASGD.html
 gradient-based-optimizer · Adadelta · https://pytorch.org/docs/stable/generated/torch.optim.Adadelta.html
@@ -354,7 +450,16 @@ hypervisor · Cloud Hypervisor · https://www.cloudhypervisor.org/
 hypervisor · Muen · https://muen.sk/
 ide · STM32CubeIDE · https://www.st.com/en/development-tools/stm32cubeide.html
 ide · juCi++ · https://gitlab.com/cppit/jucipp
+javascript-engine · Boa · https://boajs.dev/
+javascript-engine · Duktape · https://duktape.org/
+javascript-engine · Espruino · https://www.espruino.com/
+javascript-engine · Nashorn · https://openjdk.org/projects/nashorn/
+javascript-engine · QtScript · https://doc.qt.io/archives/qt-4.8/qtscript.html
+javascript-engine · QuickJS · https://bellard.org/quickjs/
+javascript-engine · njs · https://nginx.org/en/docs/njs/
 language-feature · function-like macro · https://gcc.gnu.org/onlinedocs/cpp/Function-like-Macros.html
+linux-kernel-config-option · checkpoint/restore · https://criu.org/
+linux-kernel-config-option · mac80211 · https://wireless.wiki.kernel.org/en/developers/documentation/mac80211
 linux-tracing-tool · KernelShark · https://kernelshark.org/
 linux-tracing-tool · Perfetto · https://perfetto.dev/
 linux-tracing-tool · rr · https://rr-project.org/
@@ -363,6 +468,24 @@ lock · Redlock · https://redis.io/docs/latest/develop/use/patterns/distributed
 lock · gap lock · https://dev.mysql.com/doc/refman/8.0/en/innodb-locking.html#innodb-gap-locks
 lock · insert intention lock · https://dev.mysql.com/doc/refman/8.0/en/innodb-locking.html#innodb-insert-intention-locks
 lock · next-key lock · https://dev.mysql.com/doc/refman/8.0/en/innodb-locking.html#innodb-next-key-locks
+logging-library · Apache Commons Logging · https://commons.apache.org/proper/commons-logging/
+logging-library · Boost.Log · https://www.boost.org/doc/libs/release/libs/log/
+logging-library · Eliot · https://eliot.readthedocs.io/
+logging-library · Log4r · https://log4r.sourceforge.net/
+logging-library · Log::Any · https://metacpan.org/pod/Log::Any
+logging-library · Log::Dispatch · https://metacpan.org/pod/Log::Dispatch
+logging-library · Log::Log4perl · https://metacpan.org/pod/Log::Log4perl
+logging-library · Log::LogLite · https://metacpan.org/pod/Log::LogLite
+logging-library · Logback · https://logback.qos.ch/
+logging-library · NLog · https://nlog-project.org/
+logging-library · PEAR Log · https://pear.php.net/package/Log
+logging-library · SLF4J · https://www.slf4j.org/
+logging-library · log4cpp · https://log4cpp.sourceforge.net/
+logging-library · log4cxx · https://logging.apache.org/log4cxx/
+logging-library · log4js · https://log4js-node.github.io/log4js-node/
+logging-library · log4net · https://logging.apache.org/log4net/
+logging-library · structlog · https://www.structlog.org/
+logging-library · tinylog · https://tinylog.org/
 map-projection · Airy projection · https://proj.org/en/stable/operations/projections/airy.html
 map-projection · Bacon globular projection · https://proj.org/en/stable/operations/projections/bacon.html
 map-projection · Bertin 1953 projection · https://proj.org/en/stable/operations/projections/bertin1953.html
@@ -446,6 +569,12 @@ memory-allocator · dlmalloc · https://gee.cs.oswego.edu/dl/html/malloc.html
 memory-allocator · jemalloc · https://jemalloc.net/
 memory-allocator · mallocng · https://musl.libc.org/
 memory-allocator · tcmalloc · https://google.github.io/tcmalloc/
+memory-consistency-model · JavaScript memory model · https://tc39.es/ecma262/#sec-memory-model
+memory-consistency-model · LLVM memory model · https://llvm.org/docs/Atomics.html
+memory-consistency-model · OpenCL memory model · https://registry.khronos.org/OpenCL/
+memory-consistency-model · PTX memory model · https://docs.nvidia.com/cuda/parallel-thread-execution/
+memory-consistency-model · SPIR-V memory model · https://registry.khronos.org/SPIR-V/
+memory-consistency-model · Vulkan memory model · https://docs.vulkan.org/spec/latest/appendices/memorymodel.html
 monitoring-system · Alerta · https://alerta.io/
 monitoring-system · ELK stack · https://www.elastic.co/elastic-stack
 monitoring-system · GKrellM · https://gkrellm.srcbox.net/
@@ -476,6 +605,49 @@ monitoring-system · Wavefront · https://docs.wavefront.com/
 monitoring-system · Xymon · https://xymon.sourceforge.io/
 monitoring-system · Zenoss · https://www.zenoss.com/
 monitoring-system · Zipkin · https://zipkin.io/
+orm · Bookshelf.js · https://bookshelfjs.org/
+orm · Bun · https://bun.uptrace.dev/
+orm · Cayenne · https://cayenne.apache.org/
+orm · DataNucleus · https://datanucleus.org/
+orm · Diesel · https://diesel.rs/
+orm · Django ORM · https://docs.djangoproject.com/en/stable/topics/db/models/
+orm · Doctrine · https://www.doctrine-project.org/projects/orm.html
+orm · Ebean · https://ebean.io/
+orm · Ecto · https://hexdocs.pm/ecto/Ecto.html
+orm · Eloquent · https://laravel.com/docs/eloquent
+orm · Ent · https://entgo.io/
+orm · GORM · https://gorm.io/
+orm · GreenDAO · https://greenrobot.org/greendao/
+orm · LLBLGen Pro · https://www.llblgen.com/
+orm · Lucid · https://docs.adonisjs.com/guides/models/introduction
+orm · MikroORM · https://mikro-orm.io/
+orm · Ming · https://ming.readthedocs.io/
+orm · MongoEngine · https://docs.mongoengine.org/
+orm · Mongoid · https://mongoid.org/
+orm · Mongoose · https://mongoosejs.com/
+orm · Morphia · https://morphia.dev/
+orm · ObjectBox · https://objectbox.io/
+orm · Objection.js · https://vincit.github.io/objection.js/
+orm · OpenJPA · https://openjpa.apache.org/
+orm · Ormar · https://collerek.github.io/ormar/
+orm · Persistent · https://hackage.haskell.org/package/persistent
+orm · Pony ORM · https://docs.ponyorm.org/
+orm · Prisma · https://www.prisma.io/docs
+orm · Propel · https://www.propelorm.org/
+orm · PynamoDB · https://pynamodb.readthedocs.io/
+orm · Room · https://developer.android.com/training/data-storage/room
+orm · SQLObject · https://sqlobject.org/
+orm · SeaORM · https://www.sea-ql.org/SeaORM/
+orm · Sequelize · https://sequelize.org/
+orm · Squeal · https://hackage.haskell.org/package/squeal-postgresql
+orm · Tortoise ORM · https://tortoise.github.io/
+orm · TypeORM · https://typeorm.io/
+orm · Waterline · https://waterlinejs.org/
+orm · XORM · https://xorm.io/
+orm · Yii ActiveRecord · https://www.yiiframework.com/doc/guide/2.0/en/db-active-record
+orm · go-pg · https://pg.uptrace.dev/
+orm · minidb · https://thp.io/2010/minidb/
+orm · rbatis · https://rbatis.github.io/rbatis.io/
 package-manager · Bundler · https://bundler.io/
 package-manager · Conan · https://conan.io/
 package-manager · DUB · https://dub.pm/
@@ -496,6 +668,25 @@ package-manager · pkgin · https://pkgin.net/
 package-manager · pnpm · https://pnpm.io/
 package-manager · slackpkg · https://slackpkg.org/
 package-manager · vcpkg · https://vcpkg.io/
+parser-generator · BNFC · https://bnfc.digitalgrammars.com/
+parser-generator · Eli · https://eli-project.sourceforge.io/
+parser-generator · Eyapp · https://metacpan.org/pod/Eyapp
+parser-generator · FsYacc · https://fsprojects.github.io/FsLexYacc/
+parser-generator · Happy · https://www.haskell.org/happy/
+parser-generator · Lemon · https://sqlite.org/lemon.html
+parser-generator · Menhir · https://gallium.inria.fr/~fpottier/menhir/
+parser-generator · Nearley · https://nearley.js.org/
+parser-generator · PEG.js · https://pegjs.org/
+parser-generator · Parse::Yapp · https://metacpan.org/pod/Parse::Yapp
+parser-generator · Peggy · https://peggyjs.org/
+parser-generator · Pest · https://pest.rs/
+parser-generator · Ragel · https://www.colm.net/open-source/ragel/
+parser-generator · Rascal · https://www.rascal-mpl.org/
+parser-generator · Rats! · https://cs.nyu.edu/rgrimm/xtc/rats.html
+parser-generator · SableCC · https://sablecc.org/
+parser-generator · Spirit Parser Framework · https://www.boost.org/doc/libs/release/libs/spirit/
+parser-generator · Waxeye · https://waxeye.org/
+parser-generator · yecc · https://www.erlang.org/doc/man/yecc.html
 penetration-testing-tool · Bettercap · https://www.bettercap.org/
 penetration-testing-tool · DIRB · https://dirb.sourceforge.net/
 penetration-testing-tool · Ettercap · https://www.ettercap-project.org/
@@ -541,6 +732,40 @@ pseudorandom-number-generator · xoshiro512** · https://prng.di.unimi.it/
 serialization-format · JSON Lines · https://jsonlines.org/
 software-license · Blue Oak Model License · https://blueoakcouncil.org/license/1.0.0
 software-license · curl License · https://curl.se/docs/copyright.html
+state-management-library · @cycle/state · https://cycle.js.org/
+state-management-library · Ampersand.js · https://ampersandjs.com/
+state-management-library · Apollo Client · https://www.apollographql.com/docs/react/
+state-management-library · Cerebral · https://cerebraljs.com/
+state-management-library · Cycle.js · https://cycle.js.org/
+state-management-library · Easy Peasy · https://easy-peasy.dev/
+state-management-library · Effector · https://effector.dev/
+state-management-library · Flux · https://facebookarchive.github.io/flux/
+state-management-library · Hookstate · https://hookstate.js.org/
+state-management-library · Jotai · https://jotai.org/
+state-management-library · Kea · https://keajs.org/
+state-management-library · Legend-State · https://legendapp.com/open-source/state/
+state-management-library · MobX State Tree · https://mobx-state-tree.js.org/
+state-management-library · MobX · https://mobx.js.org/
+state-management-library · NGXS · https://www.ngxs.io/
+state-management-library · NgRx · https://ngrx.io/
+state-management-library · Overmind · https://overmindjs.org/
+state-management-library · Pinia · https://pinia.vuejs.org/
+state-management-library · Preact Signals · https://preactjs.com/guide/v10/signals/
+state-management-library · RTK Query · https://redux-toolkit.js.org/rtk-query/overview
+state-management-library · Reatom · https://www.reatom.dev/
+state-management-library · Recoil · https://recoiljs.org/
+state-management-library · Redux Toolkit · https://redux-toolkit.js.org/
+state-management-library · Redux · https://redux.js.org/
+state-management-library · Relay · https://relay.dev/
+state-management-library · Rematch · https://rematchjs.org/
+state-management-library · SWR · https://swr.vercel.app/
+state-management-library · Stencil Store · https://stenciljs.com/docs/stencil-store
+state-management-library · TanStack Query · https://tanstack.com/query
+state-management-library · The Elm Architecture · https://guide.elm-lang.org/architecture/
+state-management-library · Valtio · https://valtio.pmnd.rs/
+state-management-library · Vuex · https://vuex.vuejs.org/
+state-management-library · dva · https://dvajs.com/
+state-management-library · mobx-keystone · https://mobx-keystone.js.org/
 static-analysis-tool · Bandit · https://bandit.readthedocs.io/
 static-analysis-tool · Biome · https://biomejs.dev/
 static-analysis-tool · Brakeman · https://brakemanscanner.org/
@@ -584,6 +809,24 @@ static-analysis-tool · flawfinder · https://dwheeler.com/flawfinder/
 static-analysis-tool · golangci-lint · https://golangci-lint.run/
 static-analysis-tool · mypy · https://mypy-lang.org/
 static-analysis-tool · staticcheck · https://staticcheck.dev/
+storage-engine · Archive · https://mariadb.com/kb/en/archive/
+storage-engine · Aria · https://mariadb.com/kb/en/aria/
+storage-engine · BLACKHOLE · https://dev.mysql.com/doc/refman/8.0/en/blackhole-storage-engine.html
+storage-engine · CONNECT · https://mariadb.com/kb/en/connect/
+storage-engine · CSV · https://dev.mysql.com/doc/refman/8.0/en/csv-storage-engine.html
+storage-engine · MEMORY · https://dev.mysql.com/doc/refman/8.0/en/memory-storage-engine.html
+storage-engine · MergeTree · https://clickhouse.com/docs/en/engines/table-engines/mergetree-family/mergetree
+storage-engine · Mroonga · https://mroonga.org/
+storage-engine · Neo4j native store · https://neo4j.com/docs/operations-manual/current/database-internals/store-formats/
+storage-engine · OQGRAPH · https://mariadb.com/kb/en/oqgraph/
+storage-engine · QDBM · https://fallabs.com/qdbm/
+storage-engine · Spider · https://mariadb.com/kb/en/spider/
+storage-engine · TempTable · https://dev.mysql.com/doc/refman/8.0/en/internal-temporary-tables.html
+storage-engine · Tkrzw · https://dbmx.net/tkrzw/
+storage-engine · Tokyo Cabinet · https://fallabs.com/tokyocabinet/
+storage-engine · Vinyl · https://www.tarantool.io/en/doc/latest/concepts/engines/vinyl/
+storage-engine · hamsterdb · https://hamsterdb.com/
+storage-engine · memtx · https://www.tarantool.io/en/doc/latest/concepts/engines/memtx/
 string-matching-algorithm · Z-algorithm · https://cp-algorithms.com/string/z-function.html
 systemd-directive · Accept · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#Accept=
 systemd-directive · AcceptFileDescriptors · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#AcceptFileDescriptors=

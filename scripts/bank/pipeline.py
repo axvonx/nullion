@@ -549,7 +549,7 @@ def filter_task(run: Run, batch: pathlib.Path, side: str) -> str:
                 raise ValueError(f"{ali.relative_to(REPO)} was not written")
             check_aliases(json.loads(ali.read_text()))
 
-        llm.call("gemini", filter_prompt(run, batch, "a", "gemini"), validate, out_path=cand, log=log)
+        llm.call("gemini", filter_prompt(run, batch, "a", "gemini"), validate, out_path=cand, log=log, also_out=[ali])
     else:  # Haiku prints one object; we write both files
         def validate(obj):
             if not isinstance(obj, dict) or "candidates" not in obj or "aliases" not in obj:
@@ -623,7 +623,7 @@ def stage_escalate(run: Run) -> None:
             raise ValueError(f"{ra.relative_to(REPO)} was not written (write {{}} if there are no aliases)")
         check_aliases(json.loads(ra.read_text()))
 
-    obj = llm.call("gemini", prompt, validate, out_path=rc, log=run.log("escalate"))
+    obj = llm.call("gemini", prompt, validate, out_path=rc, log=run.log("escalate"), also_out=[ra])
     kept = obj[run.cid]
     low = sum(1 for c in kept if c.get("confidence") == "low")
     run.state["escalate"] = f"{len(disputed)} disputes -> {len(kept)} kept ({low} low-confidence -> Inbox), {len(disputed) - len(kept)} dropped"

@@ -1,0 +1,305 @@
+{
+ "id": "join-algorithm",
+ "prompt": "Name a join algorithm",
+ "accepts": "Any named algorithm for computing a relational join, including variants and worst-case-optimal joins.",
+ "answers": [
+  {
+   "name": "broadcast hash join",
+   "aliases": [
+    "BHJ"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "index nested-loop join",
+   "aliases": [
+    "INLJ",
+    "index nested loops join"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Grace hash join",
+   "aliases": [
+    "GHJ",
+    "Grace join"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "symmetric hash join",
+   "aliases": [
+    "SHJ"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "hash join",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "nested-loop join",
+   "aliases": [
+    "nested loops join",
+    "NLJ"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "sort-merge join",
+   "aliases": [
+    "merge join",
+    "SMJ"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "block nested-loop join",
+   "aliases": [
+    "blockwise nested loop join",
+    "BNL",
+    "BNLJ"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "hybrid hash join",
+   "aliases": [
+    "HHJ"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Bloom join",
+   "aliases": [
+    "Bloom filter join"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "skew join",
+   "aliases": [
+    "skewed join"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "map-side join",
+   "aliases": [
+    "map join"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "reduce-side join",
+   "aliases": [
+    "reducer-side join",
+    "repartition join"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "shuffled hash join",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "XJoin",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ripple join",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "zig-zag join",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "band join",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bucket map join",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Simple hash join",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Adaptive join",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Batched key access join",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "R-tree spatial join",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "radix hash join",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "leapfrog triejoin",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "generic join",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "NPRR",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "interval join",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "fragment-replicate join",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "broadcast nested-loop join",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Sort-merge-bucket join",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Product join",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "No-partitioning join",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Spatial hash join",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Partition-based spatial-merge join",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "piecewise merge join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "double pipelined hash join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "hash-merge join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "free join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Yannakakis algorithm",
+   "aliases": [
+    "Yannakakis"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "progressive merge join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Track join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MJoin",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Groupjoin",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Massively parallel sort-merge join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Symmetric fragment-and-replicate join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "HyperCube join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bucket shuffle join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "1-Bucket-Theta join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "M-Bucket-I join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Triton join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Shuffle replicate nested loop join",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "IEJoin",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

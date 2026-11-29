@@ -1,0 +1,284 @@
+{
+ "id": "collision-detection-algorithm",
+ "prompt": "Name a collision detection algorithm",
+ "accepts": "Any named algorithm for testing or computing intersection or distance between two convex or polygonal shapes or meshes.",
+ "answers": [
+  {
+   "name": "sweep and prune",
+   "aliases": [
+    "sort and sweep",
+    "SaP"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "separating axis theorem",
+   "aliases": [
+    "SAT"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "spatial hash",
+   "aliases": [
+    "spatial hashing",
+    "spatial hash grid",
+    "hash grid"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "octree",
+   "aliases": [
+    "oct tree",
+    "octree collision"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "conservative advancement",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "GJK",
+   "aliases": [
+    "Gilbert-Johnson-Keerthi"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "expanding polytope algorithm",
+   "aliases": [
+    "EPA"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "AABB tree",
+   "aliases": [
+    "dynamic AABB tree",
+    "BB tree",
+    "bounding volume hierarchy",
+    "BVH",
+    "bounding box tree",
+    "bvh tree",
+    "bounding volume tree"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "quadtree",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Möller triangle–triangle intersection test",
+   "aliases": [
+    "Moller triangle-triangle test",
+    "Möller triangle-triangle intersection test"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Binary space partitioning",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Minkowski portal refinement",
+   "aliases": [
+    "MPR"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "k-d tree",
+   "aliases": [
+    "k-dimensional tree"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "uniform grid",
+   "aliases": [
+    "spatial grid",
+    "grid broad phase",
+    "uniform spatial grid"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "swept AABB",
+   "aliases": [
+    "swept AABB test"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "OBB tree",
+   "aliases": [
+    "oriented bounding box tree",
+    "oriented bounding box hierarchy"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Sphere tree",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bounding interval hierarchy",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "k-DOP tree",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cell list",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Shamos–Hoey",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Linear BVH",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bentley–Ottmann",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Tight-Inclusion CCD",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Loose quadtree",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Lin–Canny",
+   "aliases": [
+    "Lin-Canny closest features",
+    "Lin-Canny"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "V-Clip",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "RAPID",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "interval tree",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Loose octree",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "I-COLLIDE",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Linear quadtree",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Johnson's distance subalgorithm",
+   "aliases": [
+    "Johnson's distance algorithm"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Guigue–Devillers triangle test",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chung–Wang",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kinetic AABB tree",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "XenoCollide",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SWIFT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CULLIDE",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "V-COLLIDE",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DEEP",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Linear octree",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MX-CIF quadtree",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chipmunk BBTree",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chazelle–Dobkin",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Dobkin–Kirkpatrick hierarchy",
+   "aliases": [
+    "Dobkin-Kirkpatrick hierarchy"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

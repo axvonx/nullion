@@ -1,53 +1,14 @@
---- haiku call, 25s, exit 0, prompt 3840 chars, stdout 7540 chars
-ame": "__ksymtab", "aliases": ["ksymtab", "kernel symbol table"], "sub_kind": "Linux kernel and module", "depth": "deep"},
-{"name": "__param", "aliases": ["param section", "kernel module parameters"], "sub_kind": "Linux kernel and module", "depth": "deep"},
-{"name": "__ex_table", "aliases": ["ex_table", "exception table kernel"], "sub_kind": "Linux kernel and module", "depth": "deep"},
-{"name": ".modinfo", "aliases": ["modinfo", "module info section"], "sub_kind": "Linux kernel and module", "depth": "deep"},
-{"name": ".init.text", "aliases": ["init.text", "kernel init text"], "sub_kind": "Linux kernel and module", "depth": "deep"},
-{"name": ".note.Linux", "aliases": ["note.Linux", "Linux note section"], "sub_kind": "Linux kernel and module", "depth": "deep"},
-{"name": ".data..percpu", "aliases": ["data..percpu", "percpu data", "percpu section"], "sub_kind": "Linux kernel and module", "depth": "deep"},
-{"name": ".gnu.linkonce.this_module", "aliases": ["gnu.linkonce.this_module", "this_module section"], "sub_kind": "Linux kernel and module", "depth": "deep"},
-{"name": ".note.ABI-tag", "aliases": ["ABI-tag", "note.ABI-tag", "ABI tag note"], "sub_kind": "toolchain and security markers", "depth": "deep"},
-{"name": ".note.stapsdt", "aliases": ["stapsdt", "SystemTap SDT notes"], "sub_kind": "toolchain and security markers", "depth": "deep"},
-{"name": ".gnu_debuglink", "aliases": ["gnu_debuglink", "debuglink section"], "sub_kind": "toolchain and security markers", "depth": "deep"}
-]
-
-
---- haiku call, 14s, exit 0, prompt 4255 chars, stdout 4392 chars
- ELF gABI and the glibc sources."},
-{"guess": ".tdata", "member": true, "name": ".tdata", "tier": "race", "why": "Initialized thread-local storage, defined in the ELF TLS specification and the glibc sources."},
-{"guess": ".tbss", "member": true, "name": ".tbss", "tier": "race", "why": "Zero-initialized thread-local storage, defined in the ELF TLS specification and the glibc sources."},
-{"guess": ".note.gnu.build-id", "member": true, "name": ".note.gnu.build-id", "tier": "leak", "why": "The build-id note, defined by GNU ld and documented in the binutils sources."},
-{"guess": ".note.GNU-stack", "member": true, "name": ".note.GNU-stack", "tier": "race", "why": "Marks whether the stack must be executable, defined in the binutils and GCC sources."},
-{"guess": ".note.gnu.property", "member": true, "name": ".note.gnu.property", "tier": "race", "why": "Carries GNU property notes such as CET markers, defined in the glibc and binutils sources."},
-{"guess": ".rodata.str1.1", "member": true, "name": ".rodata.str1.1", "tier": "heisenbug", "why": "Mergeable string literals, named in the GCC and binutils sources as a standard merged section."},
-{"guess": ".debug_str", "member": true, "name": ".debug_str", "tier": "leak", "why": "DWARF string table, a debug section named in the DWARF and binutils sources."},
-{"guess": ".rel.dyn", "member": true, "name": ".rel.dyn", "tier": "race", "why": "Dynamic relocations in REL format, defined in the ELF specification for REL-based architectures."}]
-```
-
-
---- haiku call, 16s, exit 0, prompt 4252 chars, stdout 4016 chars
-le parameter descriptors."},
-{"guess": "__ex_table", "member": true, "name": "__ex_table", "tier": "heisenbug", "why": "A Linux kernel section listed in the scope, holding the exception fixup table."},
-{"guess": ".modinfo", "member": true, "name": ".modinfo", "tier": "heisenbug", "why": "A Linux kernel module section listed in the scope, holding key=value module metadata."},
-{"guess": ".init.text", "member": true, "name": ".init.text", "tier": "race", "why": "The Linux kernel's init code section, listed in the scope's kernel and module sub-kind."},
-{"guess": ".note.Linux", "member": true, "name": ".note.Linux", "tier": "heisenbug", "why": "A Linux kernel note section listed in the scope's kernel and module sub-kind."},
-{"guess": ".note.ABI-tag", "member": true, "name": ".note.ABI-tag", "tier": "race", "why": "The GNU toolchain's ABI note section, listed in the scope's toolchain marker sub-kind."},
-{"guess": ".data..percpu", "member": true, "name": ".data..percpu", "tier": "heisenbug", "why": "The Linux kernel's per-CPU data section, named in the scope's examples and kernel sources."},
-{"guess": ".gnu.linkonce.this_module", "member": true, "name": ".gnu.linkonce.this_module", "tier": "heisenbug", "why": "A Linux kernel module section named in the scope's examples and kernel source."},
-{"guess": ".gnu_debuglink", "member": true, "name": ".gnu_debuglink", "tier": "race", "why": "A GNU extension section created by objcopy --add-gnu-debuglink to point at a separate debug file."}]
-
-
-!!! attempt 1 rejected: ValueError: object for '.data..percpu' missing or out of order
---- haiku call, 14s, exit 0, prompt 4405 chars, stdout 3833 chars
- module-parameter section named in the kernel's module source."},
-{"guess": "__ex_table", "member": true, "name": "__ex_table", "tier": "heisenbug", "why": "Linux kernel exception-fixup table section named in the kernel's source."},
-{"guess": ".modinfo", "member": true, "name": ".modinfo", "tier": "heisenbug", "why": "Linux kernel module metadata section named in the kernel's module tooling and source."},
-{"guess": ".init.text", "member": true, "name": ".init.text", "tier": "heisenbug", "why": "Linux kernel init-code section named in the kernel's linker scripts and source."},
-{"guess": ".note.Linux", "member": true, "name": ".note.Linux", "tier": "heisenbug", "why": "Linux note section listed in the scope's Linux kernel and module sub-kind."},
-{"guess": ".data..percpu", "member": true, "name": ".data..percpu", "tier": "heisenbug", "why": "Linux kernel per-CPU data section named in the kernel's percpu definitions and linker script."},
-{"guess": ".gnu.linkonce.this_module", "member": true, "name": ".gnu.linkonce.this_module", "tier": "heisenbug", "why": "Linux kernel module section named in the kernel's module source and listed in the scope."},
-{"guess": ".note.ABI-tag", "member": true, "name": ".note.ABI-tag", "tier": "race", "why": "Toolchain-emitted ABI note section named in glibc and binutils sources."},
-{"guess": ".gnu_debuglink", "member": true, "name": ".gnu_debuglink", "tier": "race", "why": "GNU debug-link section named in binutils and objcopy for split debug info."}]
-
-
+--- haiku call, 11s, exit 0, prompt 4257 chars, stdout 4149 chars
+ne", "member": true, "name": ".debug_line", "tier": "leak", "why": "DWARF line number information, a debug section named in the DWARF and binutils sources."}, {"guess": ".init_array", "member": true, "name": ".init_array", "tier": "npe", "why": "Array of constructor function pointers, defined in the System V gABI."}, {"guess": ".fini_array", "member": true, "name": ".fini_array", "tier": "npe", "why": "Array of destructor function pointers, defined in the System V gABI."}, {"guess": ".tdata", "member": true, "name": ".tdata", "tier": "race", "why": "Initialized thread-local storage template, defined in the ELF TLS specification."}, {"guess": ".tbss", "member": true, "name": ".tbss", "tier": "race", "why": "Zero-initialized thread-local storage template, defined in the ELF TLS specification."}, {"guess": ".note.gnu.build-id", "member": true, "name": ".note.gnu.build-id", "tier": "leak", "why": "Build ID note section, a GNU extension used by binutils."}, {"guess": ".note.GNU-stack", "member": true, "name": ".note.GNU-stack", "tier": "race", "why": "Marks whether the stack must be executable, a GNU extension used by binutils."}, {"guess": ".note.gnu.property", "member": true, "name": ".note.gnu.property", "tier": "race", "why": "Carries GNU property notes for CET and similar features, used by binutils and glibc."}, {"guess": ".rodata.str1.1", "member": true, "name": ".rodata.str1.1", "tier": "race", "why": "Mergeable read-only string literal section, used by GCC and binutils."}]
+stderr: usage: 2849 in, 2287 out
+--- haiku call, 11s, exit 0, prompt 4276 chars, stdout 4080 chars
+am", "member": true, "name": "__param", "tier": "heisenbug", "why": "Linux kernel module parameter section, named in kernel sources."},
+{"guess": "__ex_table", "member": true, "name": "__ex_table", "tier": "heisenbug", "why": "Linux kernel exception fixup table section, named in kernel sources."},
+{"guess": ".modinfo", "member": true, "name": ".modinfo", "tier": "heisenbug", "why": "Linux kernel module metadata section, named in kernel sources."},
+{"guess": ".init.text", "member": true, "name": ".init.text", "tier": "heisenbug", "why": "Linux kernel section for __init code, named in kernel sources."},
+{"guess": ".note.Linux", "member": true, "name": ".note.Linux", "tier": "heisenbug", "why": "Linux kernel ELF note section, named in kernel sources and listed in the scope."},
+{"guess": ".data..percpu", "member": true, "name": ".data..percpu", "tier": "heisenbug", "why": "Linux kernel per-CPU data section, named in kernel sources."},
+{"guess": ".gnu.linkonce.this_module", "member": true, "name": ".gnu.linkonce.this_module", "tier": "heisenbug", "why": "Linux kernel module struct section, named in kernel sources and listed in the scope."},
+{"guess": ".note.ABI-tag", "member": true, "name": ".note.ABI-tag", "tier": "race", "why": "ELF note section recording the target ABI, named in glibc and binutils sources."},
+{"guess": ".gnu_debuglink", "member": true, "name": ".gnu_debuglink", "tier": "race", "why": "Section holding the separate debug file link, created by binutils objcopy."}]
+stderr: usage: 2855 in, 2739 out

@@ -10,9 +10,14 @@ Every output is validated by a caller-supplied function (raises ValueError with 
 wrong). On a failure the call is retried ONCE with that message appended to the prompt, then LLMError is raised.
 Nothing about the user or their machine is added to a prompt: callers pass category data and repo-relative paths.
 
-The "gemini" role (filter pass A, plan, escalate) can run on Claude instead: NULLION_A_BACKEND=claude runs
-`claude -p --model $NULLION_A_MODEL --tools Read,Write --permission-mode acceptEdits`, so the same write-a-file
-prompts work. Both passes on one model family are no longer independent (their errors correlate): a run says so in
+The "gemini" role (filter pass A, plan, escalate, links) can run on Claude instead: NULLION_A_BACKEND=claude. It
+runs LEAN (no tools): every repo file the prompt names is pasted into the prompt, and the model replies with the JSON
+of each file it was told to write ({"files": {"<path>": <json>}}), which we write.
+
+Every Claude call is LEAN (2026-11-28): `--setting-sources ""` (no CLAUDE.md, settings, hooks or memory) and a short
+`--system-prompt` replacing Claude Code's. Measured on a one-word reply: 41,500 tokens per call with the defaults in
+this repo (CLAUDE.md alone is ~14k), 984 lean; a pass-A file read with tools 85,273 vs 12,777. Overhead, not our
+prompts (~2k tokens a call), was eating the plan's usage limit. Both passes on one model family are no longer independent (their errors correlate): a run says so in
 its log, and precision samples from such a run are optimistic.
 
 Environment overrides: NULLION_GEMINI_MODEL, NULLION_HAIKU_MODEL, NULLION_A_BACKEND (agy | claude), NULLION_A_MODEL,
@@ -35,6 +40,46 @@ A_MODEL = os.environ.get("NULLION_A_MODEL", "sonnet")
 if A_BACKEND not in ("agy", "claude"):
     raise SystemExit(f"NULLION_A_BACKEND must be agy or claude, got {A_BACKEND!r}")
 TIMEOUT = int(os.environ.get("NULLION_LLM_TIMEOUT", "1800"))
+
+
+LEAN_SYSTEM = ("You are a careful, terse expert judge of computing terminology for a trivia game's answer bank. "
+               "Follow the user's instructions and output format exactly. Reply with only what is asked: no prose, "
+               "no code fences.")
+LEAN = ["--no-session-persistence", "--disable-slash-commands", "--setting-sources", "", "--system-prompt", LEAN_SYSTEM]
+PATH_RX = re.compile(r"(?<![\w/])((?:scripts|bank|design)/[A-Za-z0-9_.\-/]+\.(?:json|md|txt))")
+
+
+def claude_text(model: str, prompt: str) -> subprocess.CompletedProcess:
+    """One lean `claude -p` call, prompt on stdin. Returns the reply text as stdout, and the call's token usage
+    (input incl. cache, output) as a `usage:` line in stderr for the call log."""
+    r = run_group(["claude", "-p", "--model", model, "--tools", "", "--output-format", "json", *LEAN], stdin=prompt)
+    try:
+        d = json.loads(r.stdout)
+    except json.JSONDecodeError:
+        return r  # not the JSON envelope (an error text): the caller reports it as is
+    u = d.get("usage") or {}
+    tin = sum(int(u.get(k) or 0) for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens"))
+    note = f"usage: {tin} in, {int(u.get('output_tokens') or 0)} out"
+    rc = r.returncode if not d.get("is_error") else (r.returncode or 1)
+    return subprocess.CompletedProcess(r.args, rc, str(d.get("result") or ""), (r.stderr + "\n" + note).strip())
+
+
+def inline_files(prompt: str, outs: list[pathlib.Path]) -> str:
+    """The prompt plus, for a model without file tools, every existing repo file it names (inputs) and the instruction
+    to return the files it would have written (outs) as JSON."""
+    out_rel = [str(o.relative_to(REPO)) for o in outs]
+    seen, parts = set(), []
+    for m in PATH_RX.finditer(prompt):
+        rel = m.group(1).rstrip(".")
+        f = REPO / rel
+        if rel in seen or rel in out_rel or not f.is_file():
+            continue
+        seen.add(rel)
+        parts.append(f"===== FILE {rel} =====\n{f.read_text(errors='replace')}")
+    return (f"{prompt}\n\nOUTPUT OVERRIDE (supersedes any instruction above to read, write or validate files): you have no "
+            f"file tools. The files the instructions name are pasted below. Do not describe writing files: reply with ONLY "
+            f"one JSON object, no prose, no code fence: {{\"files\": {{{', '.join(json.dumps(r) + ': <the JSON that file would contain>' for r in out_rel)}}}}}\n\n"
+            + "\n\n".join(parts))
 
 
 class LLMError(RuntimeError):
@@ -78,19 +123,20 @@ def _log(log: pathlib.Path | None, text: str) -> None:
             f.write(text + "\n")
 
 
-def _once(model: str, prompt: str, out_path: pathlib.Path | None, log: pathlib.Path | None) -> Any:
+def _once(model: str, prompt: str, out_path: pathlib.Path | None, log: pathlib.Path | None,
+          also_out: list[pathlib.Path] | None = None) -> Any:
     t0 = time.time()
+    outs = ([out_path] if out_path else []) + (also_out or [])
+    lean_files = model == "gemini" and A_BACKEND == "claude" and bool(outs)
     if model == "gemini":
-        if out_path:
-            out_path.unlink(missing_ok=True)
+        for o in outs:
+            o.unlink(missing_ok=True)
         if A_BACKEND == "claude":
-            r = run_group(["claude", "-p", "--model", A_MODEL, "--tools", "Read,Write", "--permission-mode", "acceptEdits",
-                           "--no-session-persistence", "--disable-slash-commands"], stdin=prompt)
+            r = claude_text(A_MODEL, inline_files(prompt, outs) if lean_files else prompt)
         else:
             r = run_group(["agy", "-p", prompt, "--model", GEMINI_MODEL, "--dangerously-skip-permissions"])
     elif model == "haiku":
-        r = run_group(["claude", "-p", "--model", HAIKU_MODEL, "--tools", "", "--no-session-persistence",
-                       "--disable-slash-commands"], stdin=prompt)
+        r = claude_text(HAIKU_MODEL, prompt)
     else:
         raise LLMError(f"unknown model backend {model!r}")
     who = f"{model} via claude:{A_MODEL}" if model == "gemini" and A_BACKEND == "claude" else model
@@ -98,13 +144,25 @@ def _once(model: str, prompt: str, out_path: pathlib.Path | None, log: pathlib.P
               f"stdout {len(r.stdout)} chars\n{r.stdout[-1500:]}\n{('stderr: ' + r.stderr[-800:]) if r.stderr.strip() else ''}")
     if r.returncode != 0:
         raise LLMError(f"{model} exited {r.returncode}: {(r.stderr or r.stdout).strip()[-400:]}")
+    if lean_files:
+        got = extract_json(r.stdout)
+        files = got.get("files") if isinstance(got, dict) else None
+        if not isinstance(files, dict):
+            raise ValueError('reply must be {"files": {"<path>": <json>, ...}}')
+        for o in outs:
+            rel = str(o.relative_to(REPO))
+            if rel not in files:
+                raise ValueError(f"reply has no file {rel!r} (keys: {sorted(files)[:4]})")
+            o.parent.mkdir(parents=True, exist_ok=True)
+            o.write_text(json.dumps(files[rel], indent=1, ensure_ascii=False) + "\n")
+        return files[str(outs[0].relative_to(REPO))]
     if out_path and out_path.exists() and out_path.stat().st_size:
         return json.loads(out_path.read_text())  # a malformed file raises ValueError (JSONDecodeError): retried
     return extract_json(r.stdout)
 
 
 def call(model: str, prompt: str, validate: Callable[[Any], Any], *, out_path: pathlib.Path | None = None,
-         log: pathlib.Path | None = None, retries: int = 1) -> Any:
+         log: pathlib.Path | None = None, retries: int = 1, also_out: list[pathlib.Path] | None = None) -> Any:
     """Ask `model`, validate, retry once with the complaint appended. Returns validate()'s return value (or the raw
     object when it returns None). For gemini, out_path is where the prompt tells the model to write its JSON."""
     err = ""
@@ -112,7 +170,7 @@ def call(model: str, prompt: str, validate: Callable[[Any], Any], *, out_path: p
         p = prompt if not err else (
             f"{prompt}\n\nYOUR PREVIOUS ANSWER WAS REJECTED: {err}\nFix exactly that and answer again in the same format.")
         try:
-            obj = _once(model, p, out_path, log)
+            obj = _once(model, p, out_path, log, also_out)
             checked = validate(obj)
             return obj if checked is None else checked
         except (ValueError, KeyError, TypeError) as e:  # bad output: expected, retried once, then loud
@@ -134,9 +192,8 @@ def call_text(model: str, prompt: str, validate: Callable[[str], Any], *, log: p
     for attempt in range(retries + 1):
         p = prompt if not err else f"{prompt}\n\nYOUR PREVIOUS ANSWER WAS REJECTED: {err}\nFix exactly that and answer again."
         t0 = time.time()
-        r = run_group(["claude", "-p", "--model", HAIKU_MODEL, "--tools", "", "--no-session-persistence",
-                       "--disable-slash-commands"], stdin=p)
-        _log(log, f"--- haiku text call, {time.time() - t0:.0f}s, exit {r.returncode}\n{r.stdout[-1500:]}")
+        r = claude_text(HAIKU_MODEL, p)
+        _log(log, f"--- haiku text call, {time.time() - t0:.0f}s, exit {r.returncode}, {r.stderr.strip()[-80:]}\n{r.stdout[-1500:]}")
         if r.returncode != 0:
             err = f"exit {r.returncode}: {(r.stderr or r.stdout).strip()[-300:]}"
             continue

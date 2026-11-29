@@ -15,43 +15,39 @@
   },
   {
    "name": ".bss",
-   "aliases": [],
-   "tier": "Off-by-one"
-  },
-  {
-   "name": ".rodata",
-   "aliases": [],
+   "aliases": [
+    "bss"
+   ],
    "tier": "Off-by-one"
   },
   {
    "name": ".dynamic",
-   "aliases": [],
+   "aliases": [
+    "dynamic"
+   ],
    "tier": "Off-by-one"
   },
   {
-   "name": ".linker-options",
-   "aliases": [],
+   "name": ".rodata",
+   "aliases": [
+    "rodata",
+    "read-only data"
+   ],
    "tier": "Works on my machine"
   },
   {
-   "name": ".deplibs",
-   "aliases": [],
+   "name": ".debug_info",
+   "aliases": [
+    "debug_info"
+   ],
    "tier": "Works on my machine"
   },
   {
-   "name": ".got",
+   "name": ".BTF",
    "aliases": [
-    "global offset table",
-    "got section"
+    "btf"
    ],
-   "tier": "Null pointer exception"
-  },
-  {
-   "name": ".plt",
-   "aliases": [
-    "procedure linkage table"
-   ],
-   "tier": "Null pointer exception"
+   "tier": "Works on my machine"
   },
   {
    "name": ".symtab",
@@ -61,20 +57,17 @@
    "tier": "Null pointer exception"
   },
   {
-   "name": ".init_array",
-   "aliases": [],
-   "tier": "Null pointer exception"
-  },
-  {
-   "name": ".eh_frame",
+   "name": ".got",
    "aliases": [
-    "exception frame"
+    "global offset table"
    ],
    "tier": "Null pointer exception"
   },
   {
-   "name": ".strtab",
-   "aliases": [],
+   "name": ".plt",
+   "aliases": [
+    "procedure linkage table"
+   ],
    "tier": "Null pointer exception"
   },
   {
@@ -93,7 +86,12 @@
    "tier": "Null pointer exception"
   },
   {
-   "name": ".dynsym",
+   "name": ".eh_frame",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".init_array",
    "aliases": [],
    "tier": "Null pointer exception"
   },
@@ -103,12 +101,22 @@
    "tier": "Null pointer exception"
   },
   {
-   "name": ".debug_info",
+   "name": ".debug_str",
    "aliases": [],
-   "tier": "Memory leak"
+   "tier": "Null pointer exception"
   },
   {
-   "name": ".shstrtab",
+   "name": ".rel.dyn",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".rela.text",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".strtab",
    "aliases": [],
    "tier": "Memory leak"
   },
@@ -118,7 +126,7 @@
    "tier": "Memory leak"
   },
   {
-   "name": ".dynstr",
+   "name": ".dynsym",
    "aliases": [],
    "tier": "Memory leak"
   },
@@ -138,16 +146,6 @@
    "tier": "Memory leak"
   },
   {
-   "name": ".hash",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
-   "name": ".eh_frame_hdr",
-   "aliases": [],
-   "tier": "Memory leak"
-  },
-  {
    "name": ".debug_line",
    "aliases": [],
    "tier": "Memory leak"
@@ -158,12 +156,17 @@
    "tier": "Memory leak"
   },
   {
-   "name": ".debug_str",
+   "name": ".rel.plt",
    "aliases": [],
    "tier": "Memory leak"
   },
   {
-   "name": ".rela.text",
+   "name": ".plt.got",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".stab",
    "aliases": [],
    "tier": "Memory leak"
   },
@@ -173,22 +176,32 @@
    "tier": "Memory leak"
   },
   {
-   "name": ".debug_ranges",
+   "name": ".debug_frame",
    "aliases": [],
    "tier": "Memory leak"
   },
   {
-   "name": ".llvm_stackmaps",
+   "name": ".ctors",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".dtors",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".shstrtab",
    "aliases": [],
    "tier": "Race condition"
   },
   {
-   "name": ".stack_sizes",
+   "name": ".dynstr",
    "aliases": [],
    "tier": "Race condition"
   },
   {
-   "name": ".ARM.attributes",
+   "name": ".hash",
    "aliases": [],
    "tier": "Race condition"
   },
@@ -199,6 +212,11 @@
   },
   {
    "name": ".gnu.version_r",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".eh_frame_hdr",
    "aliases": [],
    "tier": "Race condition"
   },
@@ -223,42 +241,22 @@
    "tier": "Race condition"
   },
   {
-   "name": ".rel.dyn",
+   "name": ".rodata.str1.1",
    "aliases": [],
    "tier": "Race condition"
   },
   {
-   "name": ".rel.plt",
+   "name": ".debug_aranges",
    "aliases": [],
    "tier": "Race condition"
   },
   {
-   "name": ".plt.got",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": ".stab",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": ".debug_frame",
+   "name": ".debug_ranges",
    "aliases": [],
    "tier": "Race condition"
   },
   {
    "name": ".gcc_except_table",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": ".ctors",
-   "aliases": [],
-   "tier": "Race condition"
-  },
-  {
-   "name": ".dtors",
    "aliases": [],
    "tier": "Race condition"
   },
@@ -271,21 +269,6 @@
    "name": ".gnu_debuglink",
    "aliases": [],
    "tier": "Race condition"
-  },
-  {
-   "name": ".BTF",
-   "aliases": [],
-   "tier": "Heisenbug"
-  },
-  {
-   "name": ".llvm_faultmaps",
-   "aliases": [],
-   "tier": "Heisenbug"
-  },
-  {
-   "name": ".llvm.callgraph",
-   "aliases": [],
-   "tier": "Heisenbug"
   },
   {
    "name": ".gnu.hash",
@@ -308,12 +291,42 @@
    "tier": "Heisenbug"
   },
   {
-   "name": ".rodata.str1.1",
+   "name": ".stack_sizes",
    "aliases": [],
    "tier": "Heisenbug"
   },
   {
-   "name": ".debug_aranges",
+   "name": ".llvm_stackmaps",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".llvm.call-graph-profile",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".llvm_faultmaps",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".ARM.attributes",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".linker-options",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".init.data",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".BTF_ids",
    "aliases": [],
    "tier": "Heisenbug"
   },
@@ -363,7 +376,7 @@
    "tier": "Heisenbug"
   },
   {
-   "name": ".BTF_ids",
+   "name": ".deplibs",
    "aliases": [],
    "tier": "Bit Flip"
   }

@@ -1,0 +1,481 @@
+{
+ "id": "routing-protocol",
+ "prompt": "Name a routing protocol",
+ "accepts": "Any named protocol that exchanges routing information to build forwarding tables, wired, wireless, mesh or historic.",
+ "answers": [
+  {
+   "name": "RIP",
+   "aliases": [
+    "Routing Information Protocol",
+    "RIPv2"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "BGP",
+   "aliases": [
+    "Border Gateway Protocol",
+    "BGP-4"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "IS-IS",
+   "aliases": [
+    "Intermediate System to Intermediate System"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "EIGRP",
+   "aliases": [
+    "Enhanced Interior Gateway Routing Protocol",
+    "Enhanced IGRP"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "OLSR",
+   "aliases": [
+    "Optimized Link State Routing Protocol",
+    "Optimized Link State Routing"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Babel",
+   "aliases": [
+    "Babel (protocol)",
+    "Babel protocol",
+    "Babel routing protocol"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "B.A.T.M.A.N.",
+   "aliases": [
+    "BATMAN",
+    "Better Approach To Mobile Adhoc Networking"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "OSPF",
+   "aliases": [
+    "Open Shortest Path First",
+    "OSPFv2"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "IGRP",
+   "aliases": [
+    "Interior Gateway Routing Protocol"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "AODV",
+   "aliases": [
+    "Ad hoc On-Demand Distance Vector Routing",
+    "Ad hoc On-demand Distance Vector"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "DSDV",
+   "aliases": [
+    "Destination-Sequenced Distance Vector routing",
+    "Destination-Sequenced Distance-Vector"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "DSR",
+   "aliases": [
+    "Dynamic Source Routing"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "RPL",
+   "aliases": [
+    "IPv6 Routing Protocol for Low-Power and Lossy Networks",
+    "Routing Protocol for Low-Power and Lossy Networks"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "PIM-SM",
+   "aliases": [
+    "PIM Sparse Mode",
+    "Protocol Independent Multicast Sparse Mode"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "PIM",
+   "aliases": [
+    "Protocol-Independent Multicast"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "RIPng",
+   "aliases": [
+    "RIP next generation",
+    "RIP for IPv6"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "MP-BGP",
+   "aliases": [
+    "Multiprotocol BGP"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "DVMRP",
+   "aliases": [
+    "Distance Vector Multicast Routing Protocol"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ZRP",
+   "aliases": [
+    "Zone Routing Protocol"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "TORA",
+   "aliases": [
+    "Temporally ordered routing algorithm"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "DYMO",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "GPSR",
+   "aliases": [
+    "Greedy Perimeter Stateless Routing",
+    "Greedy Perimeter Stateless Routing in Wireless Networks"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "EGP",
+   "aliases": [
+    "Exterior Gateway Protocol"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "MOSPF",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "IDRP",
+   "aliases": [
+    "Inter-Domain Routing Protocol"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "OSPFv3",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "PIM-DM",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "MSDP",
+   "aliases": [
+    "Multicast Source Discovery Protocol"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PNNI",
+   "aliases": [
+    "Private Network-to-Network Interface"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "NLSP",
+   "aliases": [
+    "NetWare Link Services Protocol"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LEACH",
+   "aliases": [
+    "Low-Energy Adaptive Clustering Hierarchy"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "RTMP",
+   "aliases": [
+    "Routing Table Maintenance Protocol"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Directed Diffusion",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SRv6",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SR-MPLS",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "OLSRv2",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "HSLS",
+   "aliases": [
+    "Hazy Sighted Link State Routing Protocol"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BGMP",
+   "aliases": [
+    "Border Gateway Multicast Protocol"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Abiding Geocast",
+   "aliases": [
+    "Stored Geocast"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Associativity-based routing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Augmented tree-based routing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CBRP",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DREAM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DSRFLOW",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "EraMobile",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ExOR",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Fisheye State Routing",
+   "aliases": [
+    "FSR"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Narada",
+   "aliases": [
+    "Narada multicast protocol"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ODMRP",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "On Demand Routing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Order One Network Protocol",
+   "aliases": [
+    "ONP"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Multipath On-demand Routing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Scalable Source Routing",
+   "aliases": [
+    "SSR"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "TBRPF",
+   "aliases": [
+    "Topology dissemination based on reverse-path forwarding"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Vehicular Reactive Routing",
+   "aliases": [
+    "Vehicular Reactive Routing protocol"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Wireless Routing Protocol",
+   "aliases": [
+    "WRP"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ZHLS-GF",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DECnet Phase IV routing",
+   "aliases": [
+    "DECnet Phase IV"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "IPX RIP",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "HWMP",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Etch",
+   "aliases": [
+    "Etch (protocol)"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "XNS RIP",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AOMDV",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AURP",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ISO-IGRP",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DCN Hello",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "IDPR",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CBT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BIDIR-PIM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AODVv2",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "LAR",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CGSR",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MAODV",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "GEAR",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ZHLS",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Collection Tree Protocol",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

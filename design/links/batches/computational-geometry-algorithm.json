@@ -1,0 +1,471 @@
+{
+ "id": "computational-geometry-algorithm",
+ "prompt": "Name a computational geometry algorithm",
+ "accepts": "Any named algorithm for geometric problems on points, segments, polygons or planar subdivisions, such as hulls, triangulations or intersections.",
+ "answers": [
+  {
+   "name": "Graham scan",
+   "aliases": [
+    "Graham's scan",
+    "Graham scan algorithm"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Quickhull",
+   "aliases": [
+    "QuickHull algorithm"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Ramer–Douglas–Peucker algorithm",
+   "aliases": [
+    "Douglas–Peucker",
+    "Douglas-Peucker algorithm",
+    "Ramer-Douglas-Peucker algorithm",
+    "Ramer-Douglas-Peucker"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Cohen–Sutherland algorithm",
+   "aliases": [
+    "Cohen Sutherland"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Chan's algorithm",
+   "aliases": [
+    "Chan's output-sensitive convex hull"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Visvalingam–Whyatt algorithm",
+   "aliases": [
+    "Visvalingam-Whyatt algorithm",
+    "Visvalingam algorithm"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Rotating calipers",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Andrew's monotone chain",
+   "aliases": [
+    "Andrew's algorithm",
+    "monotone chain",
+    "monotone chain algorithm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Gift wrapping algorithm",
+   "aliases": [
+    "Jarvis march",
+    "gift wrapping",
+    "Jarvis's march"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Bowyer–Watson algorithm",
+   "aliases": [
+    "Bowyer-Watson",
+    "Bowyer-Watson algorithm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Sweep line algorithm",
+   "aliases": [
+    "sweep line"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Möller–Trumbore intersection algorithm",
+   "aliases": [
+    "Moller-Trumbore intersection algorithm",
+    "Möller–Trumbore algorithm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "De Casteljau's algorithm",
+   "aliases": [
+    "de Casteljau algorithm",
+    "de Casteljau subdivision"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Even–odd rule",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Fan triangulation",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Ear clipping",
+   "aliases": [
+    "ear clipping algorithm",
+    "ear clipping method"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Liang–Barsky algorithm",
+   "aliases": [
+    "Liang Barsky"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Sutherland–Hodgman algorithm",
+   "aliases": [
+    "Sutherland–Hodgman polygon clipping"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Welzl's algorithm",
+   "aliases": [
+    "Welzl algorithm",
+    "Welzl's smallest enclosing circle"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Fortune's algorithm",
+   "aliases": [
+    "Fortune's sweepline",
+    "Fortune's sweep line algorithm"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Gilbert–Johnson–Keerthi distance algorithm",
+   "aliases": [
+    "GJK",
+    "Gilbert-Johnson-Keerthi algorithm",
+    "Gilbert-Johnson-Keerthi",
+    "GJK algorithm"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Lloyd's algorithm",
+   "aliases": [
+    "Lloyd's relaxation"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Laplacian smoothing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "De Boor's algorithm",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Slab method",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Nonzero-rule",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Lawson flip",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Kirkpatrick–Seidel algorithm",
+   "aliases": [
+    "Kirkpatrick-Seidel"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bentley–Ottmann algorithm",
+   "aliases": [
+    "Bentley-Ottmann"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Expanding polytope algorithm",
+   "aliases": [
+    "EPA"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Minkowski Portal Refinement",
+   "aliases": [
+    "MPR"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cyrus–Beck",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Weiler–Atherton",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Hertel–Mehlhorn",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Ruppert's refinement",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Seidel's trapezoidal decomposition",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Guibas–Stolfi",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Balaban's segment intersection",
+   "aliases": [
+    "Balaban's algorithm"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Winding number test",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Seidel's linear programming",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Crossing number test",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Incremental Delaunay insertion",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Greiner–Hormann",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Minkowski sum collision test",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cox–de Boor algorithm",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Melkman's algorithm",
+   "aliases": [
+    "Melkman's simple polygon hull"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Akl–Toussaint heuristic",
+   "aliases": [
+    "Akl-Toussaint heuristic"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Eddy's algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Badouel intersection algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Greedy geometric spanner",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Marching triangles",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Farthest-first traversal",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Delaunay tessellation field estimator",
+   "aliases": [
+    "DTFE"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Prune and search",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Geometric hashing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Progressive-iterative approximation method",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Shamos-Hoey",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chazelle's triangulation",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cone algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Paden–Kahan subproblems",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Vatti clipping",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lin–Canny",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chew's second algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kirkpatrick's hierarchy",
+   "aliases": [
+    "Kirkpatrick's point location"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Dobkin–Kirkpatrick hierarchy",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Preparata–Hong",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Overmars–van Leeuwen",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Dwyer's algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chew's first algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lee–Schachter",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Garey–Johnson–Preparata–Tarjan triangulation",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Nievergelt–Preparata sweep",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "V-Clip",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Reumann–Witkam",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Imai–Iri",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Martinez–Rueda",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Megiddo's prune and search",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bykat's algorithm",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

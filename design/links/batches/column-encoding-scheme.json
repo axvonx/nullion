@@ -1,0 +1,284 @@
+{
+ "id": "column-encoding-scheme",
+ "prompt": "Name a column encoding scheme",
+ "accepts": "Any named encoding scheme for column-store data, excluding general-purpose byte compressors.",
+ "answers": [
+  {
+   "name": "run-length encoding",
+   "aliases": [
+    "RLE"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "bit packing",
+   "aliases": [
+    "bit packed"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "FSST",
+   "aliases": [
+    "Fast Static Symbol Table"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Gorilla",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "dictionary encoding",
+   "aliases": [
+    "dictionary compression",
+    "dictionary",
+    "dict encoding"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "delta encoding",
+   "aliases": [
+    "delta",
+    "delta coding",
+    "delta compression"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "frame of reference",
+   "aliases": [
+    "FOR"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Front coding",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Byte stream split",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Delta-length byte array",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Simple-8b",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "patched frame of reference",
+   "aliases": [
+    "PFOR"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "double delta encoding",
+   "aliases": [
+    "DoubleDelta"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Variable-byte encoding",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "RLE/bit-packing hybrid",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Elias-Fano",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bitshuffle",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Chimp",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Run-end encoding",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ALP",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Pco",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "FFOR",
+   "aliases": [
+    "fused frame of reference"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Delta-of-delta encoding",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ORC RLE v2",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Delta binary packed",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Delta byte array",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PForDelta",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "FastLanes",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Sprintz",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "FastPFOR",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "T64",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Patas",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FPC",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ORC RLE v1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Stream VByte",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Simple-9",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ALP-RD",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chimp128",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Elf",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "TSXor",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Masked VByte",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Group varint",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Varint-G8IU",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Varint-SU",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Rice coding",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Simple16",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "NewPFD",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "OptPFD",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIMD-BP128",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BitWeaving",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "pseudodecimal encoding",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

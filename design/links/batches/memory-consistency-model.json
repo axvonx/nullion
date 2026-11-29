@@ -1,0 +1,362 @@
+{
+ "id": "memory-consistency-model",
+ "prompt": "Name a memory consistency model",
+ "accepts": "Any named model that specifies the allowed orderings of memory reads and writes across processors or replicas, from hardware, language or distributed-systems literature.",
+ "answers": [
+  {
+   "name": "Release consistency",
+   "aliases": [
+    "release consistency model",
+    "Gharachorloo release consistency"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Linearizability",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Processor consistency",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "PRAM consistency",
+   "aliases": [
+    "Pipelined RAM consistency",
+    "Pipelined RAM",
+    "PRAM"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Causal memory",
+   "aliases": [
+    "Causal consistency"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Sequential consistency",
+   "aliases": [
+    "sequential memory consistency",
+    "Lamport sequential consistency",
+    "sequential consistency model"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Java memory model",
+   "aliases": [
+    "JMM",
+    "JSR-133",
+    "Java memory model JSR-133"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "x86-TSO",
+   "aliases": [
+    "Total store order",
+    "total store ordering",
+    "x86 total store ordering"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "C++11 memory model",
+   "aliases": [
+    "C11 memory model",
+    "C++ memory model",
+    "C/C++11 memory model"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "ARMv8",
+   "aliases": [
+    "ARM memory model",
+    "ARMv8 memory model",
+    "AArch64 memory model"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "RISC-V RVWMO",
+   "aliases": [
+    "RVWMO",
+    "RISC-V memory model",
+    "RISC-V weak memory ordering"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Linux kernel memory model",
+   "aliases": [
+    "LKMM",
+    "Linux memory model",
+    "kernel memory model"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Go memory model",
+   "aliases": [
+    "Golang memory model",
+    "Go language memory model"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "PTX memory model",
+   "aliases": [
+    "PTX",
+    "NVIDIA PTX memory model",
+    "CUDA memory model"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "IBM POWER memory model",
+   "aliases": [
+    "POWER memory model",
+    "PowerPC memory model",
+    "POWER"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "OpenCL memory model",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "DRF-0",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SPARC TSO",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "C# memory model",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ARMv7 memory model",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "LLVM memory model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Vulkan memory model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SPARC-V9 memory model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ARMv9 memory model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "JavaScript memory model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Itanium memory model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Alpha memory model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SPIR-V memory model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "HRF (heterogeneous-race-free)",
+   "aliases": [
+    "HRF"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SPARC RMO",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "HSA memory model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Original Java memory model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "RISC-V RVTSO",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LoongArch memory model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "OCaml memory model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "WebAssembly memory model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AMDGPU memory model",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Weak ordering",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Slow memory",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Scope consistency",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lazy release consistency",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "RCpc",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DRF-1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SPARC PSO",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lazy caching",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Eager release consistency",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Home-based lazy release consistency",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Automatic update release consistency",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hybrid consistency",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "RCsc",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Mixed consistency",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Release-acquire model",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Strict consistency",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "HRF-direct",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "HRF-indirect",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SC-DRF",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "RC11",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "IMM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Promising semantics",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Location consistency",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Entry consistency",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

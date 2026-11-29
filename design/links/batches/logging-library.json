@@ -1,0 +1,403 @@
+{
+ "id": "logging-library",
+ "prompt": "Name a logging library",
+ "accepts": "Any named published library for writing diagnostic log messages from a program, in any programming language.",
+ "answers": [
+  {
+   "name": "log4j",
+   "aliases": [
+    "log4j12",
+    "Log4j 2",
+    "Apache Log4j"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Serilog",
+   "aliases": [
+    "Serilog for .NET"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "winston",
+   "aliases": [
+    "Winston logger",
+    "winston.js"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "logrus",
+   "aliases": [
+    "sirupsen/logrus",
+    "Logrus logger"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "PEAR Log",
+   "aliases": [
+    "PEAR::Log"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Apache Commons Logging",
+   "aliases": [
+    "commons-logging"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Logbook",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Monolog",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "spdlog",
+   "aliases": [
+    "spdlog C++"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Python logging module",
+   "aliases": [
+    "logging module",
+    "python logging",
+    "logging"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Logback",
+   "aliases": [
+    "Logback Classic"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "NLog",
+   "aliases": [
+    "NLog for .NET"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "zap",
+   "aliases": [
+    "uber zap",
+    "uber-go/zap",
+    "zap logger"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "java.util.logging",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SLF4J",
+   "aliases": [
+    "Simple Logging Facade for Java"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "log4cplus",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Log::Log4perl",
+   "aliases": [
+    "Log4perl"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Log::Any",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "pino",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "log",
+   "aliases": [
+    "log crate"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "structlog",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "slog",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "tracing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "fern",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Semantic Logger",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Microsoft.Extensions.Logging",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "JBoss LogManager",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Log::Dispatch",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Horde_Log",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "log4net",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "tinylog",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "zerolog",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "env_logger",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "log4js",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Boost.Log",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Flogger",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Eliot",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "klog",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "flexi_logger",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "log4rs",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "loglevel",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "consola",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Easylogging++",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "lager",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "scala-logging",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "log4cxx",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "log4shib",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Avalon LogKit",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "log4cpp",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Log::LogLite",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Twiggy",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "rlog",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "vanessa_logger",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "liblogging",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "loguru",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "glog",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bunyan",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "osgi-service-log",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tslog",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "plog",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Log4r",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "logr",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "go-kit/log",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "seelog",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "hclog",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "NanoLog",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "quill",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "g3log",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "zlog",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "log4c",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "LuaLogging",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "console_bridge",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

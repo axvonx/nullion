@@ -1,0 +1,379 @@
+{
+ "id": "css-framework",
+ "prompt": "Name a CSS framework",
+ "accepts": "Any named published stylesheet library or utility system for styling web pages with predefined components or classes.",
+ "answers": [
+  {
+   "name": "Bootstrap",
+   "aliases": [
+    "Twitter Bootstrap",
+    "Bootstrap CSS",
+    "Bootstrap 5"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Tailwind CSS",
+   "aliases": [
+    "Tailwind"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Bulma",
+   "aliases": [
+    "Bulma CSS"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Foundation",
+   "aliases": [
+    "Zurb Foundation",
+    "Foundation CSS"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Materialize",
+   "aliases": [
+    "Materialize CSS",
+    "Materialize CSS framework"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Blueprint CSS",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Basscss",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Halfmoon",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Semantic UI",
+   "aliases": [
+    "Semantic"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Pure",
+   "aliases": [
+    "Pure CSS"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Skeleton",
+   "aliases": [
+    "Skeleton CSS"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "UIkit",
+   "aliases": [
+    "UIkit 3",
+    "UIkit CSS"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Material Design Lite",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Primer CSS",
+   "aliases": [
+    "Primer"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Tachyons",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Lightning Design System",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Spectrum CSS",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "GOV.UK Frontend",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bootstrap Material Design",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Carbon",
+   "aliases": [
+    "Carbon Design System"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Amaze UI",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "960 Grid System",
+   "aliases": [
+    "960gs"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PatternFly",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Mini.css",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Chota",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Windi CSS",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Fomantic UI",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Metro UI CSS",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Kickstart",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Tabler",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Flexboxgrid",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Compass",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "YUI CSS",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Vanilla Framework",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Pico CSS",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "nes.css",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bootcards",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bootflat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FrozenUI",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "1140",
+   "aliases": [
+    "1140 CSS Grid"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Boosted",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Backpack.css",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Absurd",
+   "aliases": [
+    "Absurd Framework"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Phonon",
+   "aliases": [
+    "PhononJs"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Milligram",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Water.css",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Spectre.css",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Repaintless.css",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sakura",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ink",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Photon",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Simple.css",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gridlex",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Susy",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Neat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gumby Framework",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Less Framework",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Unsemantic",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MVP.css",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "new.css",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kube CSS",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Tacit",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Concrete",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Picnic CSS",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Oat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BeerCSS",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Yet Another Multicolumn Layout",
+   "aliases": [
+    "YAML"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

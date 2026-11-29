@@ -1,0 +1,412 @@
+{
+ "id": "fuzzer",
+ "prompt": "Name a fuzzer",
+ "accepts": "a named software tool that generates random or mutated inputs to find bugs.",
+ "answers": [
+  {
+   "name": "libFuzzer",
+   "aliases": [
+    "llvm fuzzer",
+    "LLVM libFuzzer"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "honggfuzz",
+   "aliases": [
+    "hongfuzz"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Grimoire",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Nautilus",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "NEUZZ",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "AFL",
+   "aliases": [
+    "afl-fuzz",
+    "American Fuzzy Lop"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "AFL++",
+   "aliases": [
+    "aflplusplus"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "syzkaller",
+   "aliases": [
+    "syzkaller fuzzer"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Radamsa",
+   "aliases": [
+    "radamsa fuzzer"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "wfuzz",
+   "aliases": [
+    "wfuzz fuzzer"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "cargo-fuzz",
+   "aliases": [
+    "cargo-fuzz tool"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Peach",
+   "aliases": [
+    "Peach Fuzzer"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "zzuf",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "smtp-fuzz",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "snmp-fuzzer",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "boofuzz",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ffuf",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Sulley",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "AFLFast",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AFLSmart",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Centipede",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Eclipser",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "FairFuzz",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LibAFL",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "MOpt",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Go native fuzzing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Trinity",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AFLGo",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Atheris",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SQLsmith",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AFLNet",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "WinAFL",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Mutiny Fuzzing Framework",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "kAFL",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "TriforceAFL",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Angora",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SPIKE",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "EcoFuzz",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FAFuzz",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gramatron",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "HasteFuzz",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "LearnPerfFuzz",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Manul",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PAStis",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Weizz",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "WingFuzz",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Pythia",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Csmith",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "bed",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Jazzer",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "go-fuzz",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Defensics",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Fuzzilli",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Grammarinator",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Domato",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kitty",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Dharma",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ruzzy",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Superion",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "jsfunfuzz",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Nyx-Net",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "JQF",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Zest",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Fuzzware",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "P2IM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FirmAFL",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ankou",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PerfFuzz",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Steelix",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "VUzzer",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DotDotPwn",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "LangFuzz",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "YARPGen",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Tlspuffin",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SQUIRREL",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Redqueen",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "TortoiseFuzz",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

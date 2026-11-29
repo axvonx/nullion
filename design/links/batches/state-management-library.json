@@ -1,0 +1,343 @@
+{
+ "id": "state-management-library",
+ "prompt": "Name a state management library",
+ "accepts": "Any named published library for holding and updating application state in a front-end framework, current or historical.",
+ "answers": [
+  {
+   "name": "Redux",
+   "aliases": [
+    "Redux.js"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "MobX",
+   "aliases": [
+    "mobx-vue-lite",
+    "mobx.js"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Zustand",
+   "aliases": [
+    "zustand.js"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Vuex",
+   "aliases": [
+    "Vuex.js"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Pinia",
+   "aliases": [
+    "Pinia.js"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Flux",
+   "aliases": [
+    "vue-flux",
+    "Facebook Flux"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Jotai",
+   "aliases": [
+    "jotai.js"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "XState",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Recoil",
+   "aliases": [
+    "Recoil.js"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Effector",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "TanStack Query",
+   "aliases": [
+    "React Query",
+    "Vue Query",
+    "Tanstack"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Apollo Client",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "NgRx",
+   "aliases": [
+    "ngrx store"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Redux Toolkit",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Valtio",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SWR",
+   "aliases": [
+    "SWRV"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Relay",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Backbone.js",
+   "aliases": [
+    "Backbone"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Nanostores",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "MobX State Tree",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Legend-State",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Hookstate",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Easy Peasy",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Akita",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Ember Data",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "RTK Query",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Unstated",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Rematch",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "NGXS",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Reflux",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Alt.js",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Preact Signals",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "The Elm Architecture",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Robot",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Overmind",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cerebral",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Redux-zero",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Unistore",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "mobx-keystone",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Storeon",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Unstated Next",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Constate",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "dva",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Kea",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Knockout.js",
+   "aliases": [
+    "KnockoutJS",
+    "Knockout"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cycle.js",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Fulcro",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Fluxxor",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Flummox",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Fluxible",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Marty.js",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Satcheljs",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Freezer.js",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ampersand.js",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "S.js",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Reatom",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Stencil Store",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Pullstate",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "@cycle/state",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Baobab",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "concent",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

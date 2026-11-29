@@ -48,8 +48,8 @@
      4  spec section
      4  free section
      4  different section
-     4  __is_large_section
      4  update section
+     4  __is_large_section
      4  last section
      4  subsequent section
      4  rfc section
@@ -60,8 +60,8 @@
      3  bss section
      3  locking section
      3  rcu read-side section
-     3  ndata section
      3  draft ndata section
+     3  ndata section
      3  note section
      3  btf string section
      3  layout section
@@ -70,16 +70,16 @@
      3  rodata section
      3  online section
      3  memmap section
-     3  __nr_to_section
      3  existing section
-     3  mark section
+     3  __nr_to_section
      3  add section
+     3  mark section
      3  within section
      3  report section
      3  rfc5661 section
      3  int section
-     3  reserved_pin_section
      3  total section
+     3  reserved_pin_section
      3  f2fs_allocate_pinning_section
      3  collection section
      3  check section
@@ -97,8 +97,8 @@
      3  see next section
      3  optional parameters section
      3  EndSection
-     3  lock-based critical section
      3  preceding section
+     3  lock-based critical section
      2  protected section
      2  private section
      2  pdf section
@@ -107,8 +107,8 @@
      2  containing section
      2  procedures section
      2  listed section
-     2  sctpimpguide-05 section
      2  ig section
+     2  sctpimpguide-05 section
      2  mentioned section
      2  based section
      2  rfc4862 section
@@ -118,39 +118,39 @@
      2  divided into section
      2  specification section
      2  doc section
+     2  size section
      2  STT_SECTION
      2  another section
-     2  size section
      2  rseq critical section
      2  copy section
      2  header section
      2  table section
      2  at section
+     2  codetag_alloc_module_section
      2  module section
      2  codetag_needs_module_section
-     2  codetag_alloc_module_section
      2  elf note section
      2  offline section
      2  actual critical section
      2  early section
-     2  sparse_init_one_section
      2  memdesc_section
-     2  early_section
+     2  sparse_init_one_section
      2  sparse_add_section
-     2  initial section
-     2  vmemmap-optimized section
      2  sparse_remove_section
+     2  early_section
+     2  vmemmap-optimized section
+     2  initial section
      2  full section
      2  per-cpu section
-     2  biggest section
      2  aligned section
+     2  biggest section
      2  susv4 section
      2  nested section
      2  read critical section
      2  implements section
      2  allocation section
-     2  see rfc5661 section
      2  rfc7530 section
+     2  see rfc5661 section
      2  rfc8881 section
      2  sattr section
      2  current section
@@ -162,8 +162,8 @@
      2  empty section
      2  inode timestamps section
      2  timestamps section
-     2  see ms-smb2 section
      2  ms-smb2 section
+     2  see ms-smb2 section
      2  cancellation section
      2  coverage collection section
      2  softirq disabled section
@@ -172,9 +172,9 @@
      2  off section
      2  monitor register section
      2  livepatch relocation section
-     2  final section
      2  shf_alloc section
      2  cache section
+     2  final section
      2  crital section
      2  initdata section
      2  also section
@@ -184,23 +184,23 @@
      2  whether section
      2  driver section
      2  interfaces section
-     2  fields section
      2  variables section
+     2  fields section
      2  monitoring section
      2  special linker section
      2  target section
-     2  history section
-     2  secondary section
-     2  delete section
-     2  forming section
-     2  front-matter section
-     2  conditions section
      2  preserve section
      2  combine section
-     2  accompanying reference section
-     2  comprehensive reference section
-     2  back section
+     2  delete section
+     2  secondary section
+     2  conditions section
+     2  forming section
+     2  history section
+     2  front-matter section
      2  non-generic section
+     2  accompanying reference section
+     2  back section
+     2  comprehensive reference section
      2  global section
      2  kernel section
      2  information section
@@ -226,8 +226,8 @@
      2  state section
      2  manuals section
      2  ext section
-     2  BTF_Ext_Section
      2  beginning section
+     2  BTF_Ext_Section
      2  see later section
 ## source: src/linux (head nouns: section)
 ## source: src/llvm (head nouns: section)
@@ -245,12 +245,12 @@
      5  operations section
      5  elf section
      4  later section
-     4  call graph section
-     4  graph section
      4  executable section
+     4  graph section
+     4  call graph section
      4  object file section
-     4  into section
      4  separate section
+     4  into section
      4  dwarf section
      4  text section
      4  code section
@@ -258,20 +258,20 @@
      4  attributes section
      4  dwarf debug section
      4  contents section
+     3  exclude section
      3  defined section
      3  conditions section
-     3  exclude section
      3  bss section
-     3  creates section
      3  passes section
+     3  creates section
      3  modify section
-     3  special section
      3  basic block section
+     3  special section
      3  block section
      3  debug_info section
+     3  metadata section
      3  name section
      3  summary section
-     3  metadata section
      3  different section
      3  discarded section
      3  information section
@@ -284,71 +284,71 @@
      2  practices section
      2  example section
      2  bitcode section
+     2  comdat section
      2  identifies section
      2  associated section
-     2  comdat section
      2  contiguous section
      2  delete section
      2  nested section
      2  details section
-     2  profile data section
      2  names section
+     2  profile data section
      2  STT_SECTION
      2  read section
      2  manual section
-     2  input debug section
      2  output debug section
-     2  respective section
-     2  pc section
-     2  binary section
-     2  encoded binary section
+     2  input debug section
      2  named section
+     2  pc section
+     2  respective section
+     2  encoded binary section
+     2  binary section
      2  contains section
      2  fault map section
      2  set section
      2  intrinsics section
      2  guide section
+     2  host section
      2  tail call section
+     2  unless section
      2  call section
+     2  between section
      2  coff section
      2  loader section
-     2  host section
-     2  unless section
-     2  between section
      2  current section
      2  switchSection
      2  model section
      2  examples section
      2  entire section
      2  libraries section
+     2  g display section
+     2  display section
+     2  sizes section
+     2  descriptor section
+     2  profile section
+     2  dependent libraries section
+     2  version section
+     2  callgraph profile section
      2  global descriptor section
      2  index section
-     2  display section
-     2  stack sizes section
-     2  descriptor section
-     2  dump decompressed section
-     2  profile section
-     2  display version section
-     2  version section
-     2  arm attributes section
-     2  dependent libraries section
-     2  sizes section
-     2  g display section
-     2  linker options section
-     2  address map section
-     2  callgraph profile section
      2  decompressed section
+     2  address map section
+     2  arm attributes section
+     2  dump decompressed section
+     2  stack sizes section
+     2  display version section
+     2  linker options section
      2  offloading section
      2  dump section
      2  attribute section
-     2  invalid section
-     2  keep section
      2  symbol section
      2  custom section
-     2  removing section
-     2  remove section
+     2  keep section
      2  object section
+     2  remove section
+     2  removing section
      2  leave invalid section
+     2  invalid section
 ## source: src/nasm (head nouns: section)
 ## source: src/freebsd (head nouns: section)
      8  critical section

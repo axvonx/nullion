@@ -1,0 +1,340 @@
+{
+ "id": "string-similarity-measure",
+ "prompt": "Name a string similarity measure",
+ "accepts": "Any named measure of similarity or distance between two strings, including alignment scores.",
+ "answers": [
+  {
+   "name": "Jaro-Winkler",
+   "aliases": [
+    "Jaro–Winkler distance",
+    "Jaro-Winkler distance"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Jaccard index",
+   "aliases": [
+    "Jaccard",
+    "Jaccard similarity",
+    "Jaccard coefficient"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Tversky index",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Ratcliff/Obershelp",
+   "aliases": [
+    "Gestalt pattern matching"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Monge-Elkan",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Levenshtein distance",
+   "aliases": [
+    "Levenshtein",
+    "Levenshtein edit distance"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Hamming distance",
+   "aliases": [
+    "Hamming"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cosine similarity",
+   "aliases": [
+    "cosine",
+    "cosine distance"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Needleman-Wunsch",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Smith-Waterman",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Damerau-Levenshtein distance",
+   "aliases": [
+    "Damerau–Levenshtein distance",
+    "DamerauLevenshtein"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Indel distance",
+   "aliases": [
+    "Indel"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Jaro",
+   "aliases": [
+    "Jaro distance",
+    "Jaro similarity"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "LCSseq",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Overlap coefficient",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Sorensen-Dice coefficient",
+   "aliases": [
+    "Dice-Sørensen coefficient",
+    "Dice coefficient",
+    "Sorensen-Dice",
+    "Sørensen-Dice",
+    "Dice's coefficient"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Editex",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "q-gram distance",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Longest common substring",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Optimal string alignment distance",
+   "aliases": [
+    "OSA",
+    "OSA distance"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Gotoh's algorithm",
+   "aliases": [
+    "Gotoh"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Soft TF-IDF",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Sift4",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bag distance",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Ochiai coefficient",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Kulczynski coefficient",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bray-Curtis dissimilarity",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Soft cosine measure",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "strcmp95",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Spectrum kernel",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "String subsequence kernel",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Greedy string tiling",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Simple matching coefficient",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Lee distance",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Normalized compression distance",
+   "aliases": [
+    "NCD"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gotoh's affine-gap alignment",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Braun-Blanquet coefficient",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ruzicka similarity",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Normalized information distance",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sokal-Sneath coefficient",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Mismatch kernel",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Local alignment kernel",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lowrance-Wagner distance",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Compression-based dissimilarity measure",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lempel-Ziv Jaccard distance",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kondrak n-gram similarity",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Shapira-Storer edit distance with moves",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Waterman-Eggert",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Profile kernel",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chapman mean length",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chapman length deviation",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Mongeau-Sankoff distance",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Weighted degree kernel",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Russell-Rao coefficient",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sokal-Michener coefficient",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hamann coefficient",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Forbes coefficient",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Waterman-Smith-Beyer",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Strike a Match",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

@@ -270,5 +270,21 @@
  ".gnu.linkonce.this_module": {
   "score": 0.32,
   "confidence": 0.85
+ },
+ ".llvm.call-graph-profile": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ ".linker-options": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ ".init.data": {
+  "score": 1.72,
+  "confidence": 0.52
+ },
+ ".BTF_ids": {
+  "score": 0.45,
+  "confidence": 0.79
  }
 }

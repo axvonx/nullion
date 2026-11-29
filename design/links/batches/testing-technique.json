@@ -1,0 +1,648 @@
+{
+ "id": "testing-technique",
+ "prompt": "Name a software testing technique",
+ "accepts": "Any named method for designing or running software tests that is described in the testing literature or a standards document.",
+ "answers": [
+  {
+   "name": "unit testing",
+   "aliases": [
+    "module testing",
+    "kernel unit testing",
+    "unit test",
+    "unit tests"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "regression testing",
+   "aliases": [
+    "regression test",
+    "regression tests"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "smoke testing",
+   "aliases": [
+    "smoke test",
+    "smoke tests"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "fuzzing",
+   "aliases": [
+    "fuzz testing",
+    "coverage-guided fuzzing",
+    "fuzzer testing"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "performance testing",
+   "aliases": [
+    "software performance testing"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "end-to-end testing",
+   "aliases": [
+    "E2E testing",
+    "E2E"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "security testing",
+   "aliases": [
+    "security test",
+    "security assessment"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "concolic testing",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "metamorphic testing",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "mutation testing",
+   "aliases": [
+    "mutation analysis",
+    "mutation test"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "integration testing",
+   "aliases": [
+    "system integration testing",
+    "integration test",
+    "integration tests"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "system testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "acceptance testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "sanity testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "black-box testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "boundary value analysis",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "equivalence partitioning",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "decision table testing",
+   "aliases": [
+    "decision table"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "A/B testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "random testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "test-driven development",
+   "aliases": [
+    "TDD",
+    "test-first development"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "model-based testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "robustness testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "conformance testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "functional testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "usability testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "load testing",
+   "aliases": [
+    "software load testing"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "scalability testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "manual testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "penetration testing",
+   "aliases": [
+    "pentest",
+    "pen testing"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "graphical user interface testing",
+   "aliases": [
+    "GUI testing"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "property-based testing",
+   "aliases": [
+    "property testing",
+    "PBT"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "statement coverage",
+   "aliases": [
+    "line coverage",
+    "statement testing"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "branch coverage",
+   "aliases": [
+    "decision coverage",
+    "branch testing"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "beta testing",
+   "aliases": [
+    "beta test",
+    "beta tests"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "accessibility testing",
+   "aliases": [
+    "a11y testing",
+    "a11y"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "snapshot testing",
+   "aliases": [
+    "golden master testing",
+    "golden testing"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "behaviour-driven development",
+   "aliases": [
+    "BDD",
+    "behavior-driven development"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "dynamic testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Path coverage",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Canary testing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "operational acceptance testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "white-box testing",
+   "aliases": [
+    "glass box testing"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "all-pairs testing",
+   "aliases": [
+    "pairwise testing"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "exploratory testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "session-based testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "monkey testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "basis path testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "classification tree method",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "keyword-driven testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "negative testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "error guessing",
+   "aliases": [
+    "fault guessing",
+    "defect guessing"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "portability testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "compatibility testing",
+   "aliases": [
+    "cross-browser testing"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "installation testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "interoperability testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "stress testing",
+   "aliases": [
+    "stress test",
+    "stress tests"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "soak testing",
+   "aliases": [
+    "endurance testing",
+    "soak test"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "shift-left testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "risk-based testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "scenario testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "characterization test",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "software reliability testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "crowdsourced testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "domain testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "pair testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "documentation testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "think aloud protocol",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "State transition testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Condition coverage",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Symbolic execution",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Contract testing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Model checking",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "acceptance test-driven development",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "gray-box testing",
+   "aliases": [
+    "grey-box testing"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "differential testing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "chaos engineering",
+   "aliases": [
+    "chaos testing",
+    "chaos experiments"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "specification by example",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "modified condition/decision coverage",
+   "aliases": [
+    "MC/DC"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "data-driven testing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "recovery testing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "volume testing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "pseudolocalization",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ad hoc testing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "torture testing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "non-functional testing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "playtest",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "loopback testing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Change impact analysis",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Spike testing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Data-flow testing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Approval testing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Fault tree analysis",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Use case testing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "fault injection",
+   "aliases": [
+    "error injection",
+    "fault injection testing"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "lazy systematic unit testing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "decision-to-decision path testing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "elementary comparison testing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "bebugging",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "augmented reality-based testing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "continuous test-driven development",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "self-testing code",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "modularity-driven testing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "hierarchical integration testing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "combinatorial testing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Adaptive random testing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ioco testing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Orthogonal array testing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cause-effect graphing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "X-machine testing",
+   "aliases": [
+    "stream X-machine testing",
+    "Stream X-Machine"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

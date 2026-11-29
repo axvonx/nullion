@@ -1,0 +1,337 @@
+{
+ "id": "linux-perf-event",
+ "prompt": "Name a Linux perf event",
+ "accepts": "Any event name listed by perf list, including generic hardware, cache, software and tracepoint events.",
+ "answers": [
+  {
+   "name": "page-faults",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "context-switches",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "cache-misses",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "alignment-faults",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "bpf-output",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "cgroup-switches",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "sched:sched_switch",
+   "aliases": [
+    "sched_switch"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "cycles",
+   "aliases": [
+    "cpu-cycles"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "instructions",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "branch-misses",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "cpu-migrations",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "task-clock",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "ref-cycles",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "stalled-cycles-backend",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "branch-instructions",
+   "aliases": [
+    "branches"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "minor-faults",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "major-faults",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "L1-dcache-loads",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "stalled-cycles-frontend",
+   "aliases": [
+    "idle-cycles-frontend"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "sched:sched_wakeup",
+   "aliases": [
+    "sched_wakeup"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "LLC-loads",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "IPC",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "cache-references",
+   "aliases": [
+    "cache refs"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "emulation-faults",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "dummy",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "L1-icache-load-misses",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "syscalls:sys_enter_openat",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "dTLB-load-misses",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LLC-load-misses",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "node-store-misses",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "mem-loads",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "sched:sched_migrate_task",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "iTLB-load-misses",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LLC-stores",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "node-loads",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "node-load-misses",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LLC-store-misses",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "dTLB-store-misses",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "sched:sched_waking",
+   "aliases": [
+    "sched_waking"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "kmem:kmalloc",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "cpu-clock",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "bus-cycles",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "L1-dcache-load-misses",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "block:block_rq_issue",
+   "aliases": [
+    "block_rq_issue"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "irq:irq_handler_entry",
+   "aliases": [
+    "irq_handler_entry"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "topdown-retiring",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "topdown-fe-bound",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "power/energy-pkg/",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MEM_LOAD_RETIRED.L3_MISS",
+   "aliases": [
+    "Intel MEM_LOAD_RETIRED.L3_MISS"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "topdown-bad-spec",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "topdown-be-bound",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "power/energy-cores/",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "power/energy-ram/",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "uncore_imc/cas_count_write/",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MEM_INST_RETIRED.ALL_LOADS",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ex_ret_instr",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ex_ret_brn_misp",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "armv8_pmuv3/inst_retired/",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "armv8_pmuv3/l1d_cache_refill/",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "LONGEST_LAT_CACHE.MISS",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tlb:tlb_flush",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "uncore_imc/cas_count_read/",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

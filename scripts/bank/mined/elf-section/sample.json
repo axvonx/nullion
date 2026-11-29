@@ -1,61 +1,61 @@
 [
  {
-  "name": ".debug_abbrev",
+  "name": ".ctors",
   "aliases": [],
   "tier": "Memory leak"
  },
  {
-  "name": ".debug_frame",
+  "name": ".gcc_except_table",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": ".debug_info",
+  "name": ".strtab",
   "aliases": [],
   "tier": "Memory leak"
+ },
+ {
+  "name": ".note.gnu.build-id",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": ".note.GNU-stack",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": ".init.data",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": ".gnu_debuglink",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": ".llvm_stackmaps",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": ".linker-options",
+  "aliases": [],
+  "tier": "Heisenbug"
  },
  {
   "name": ".hash",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": ".note.gnu.property",
   "aliases": [],
   "tier": "Race condition"
  },
  {
   "name": ".rodata.str1.1",
   "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": ".ctors",
-  "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": ".llvm.callgraph",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": ".gnu_debugaltlink",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": ".ARM.attributes",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": ".rel.plt",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": ".debug_line",
+  "name": ".plt.got",
   "aliases": [],
   "tier": "Memory leak"
  },
@@ -65,27 +65,27 @@
   "tier": "Heisenbug"
  },
  {
-  "name": ".gcc_except_table",
+  "name": ".note.ABI-tag",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": ".dynstr",
+  "name": ".rela.dyn",
   "aliases": [],
   "tier": "Memory leak"
  },
  {
-  "name": ".interp",
+  "name": ".init_array",
   "aliases": [],
   "tier": "Null pointer exception"
  },
  {
-  "name": ".rel.dyn",
+  "name": ".note.gnu.property",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": ".strtab",
+  "name": ".eh_frame",
   "aliases": [],
   "tier": "Null pointer exception"
  },
@@ -95,7 +95,7 @@
   "tier": "Heisenbug"
  },
  {
-  "name": ".rela.text",
+  "name": ".debug_frame",
   "aliases": [],
   "tier": "Memory leak"
  }

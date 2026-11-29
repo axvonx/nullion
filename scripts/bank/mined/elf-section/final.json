@@ -12,71 +12,97 @@
   },
   {
    "name": ".bss",
-   "aliases": [],
+   "aliases": [
+    "bss"
+   ],
    "judge": "off-by-one"
   },
   {
    "name": ".rodata",
-   "aliases": [],
-   "judge": "off-by-one"
+   "aliases": [
+    "rodata"
+   ],
+   "judge": "off-by-one",
+   "pin": "womm"
   },
   {
    "name": ".dynamic",
-   "aliases": [],
+   "aliases": [
+    "dynamic"
+   ],
    "judge": "off-by-one"
   },
   {
    "name": ".debug_info",
-   "aliases": [],
-   "judge": "leak"
+   "aliases": [
+    "debug_info"
+   ],
+   "judge": "leak",
+   "pin": "womm"
   },
   {
    "name": ".BTF",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": ".BTF_ids",
-   "aliases": [],
+   "aliases": [
+    "btf"
+   ],
    "judge": "heisenbug",
-   "pin": "bitflip"
-  },
-  {
-   "name": ".llvm_stackmaps",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": ".llvm_faultmaps",
-   "aliases": [],
-   "judge": "heisenbug"
+   "confidence": "low",
+   "pin": "womm"
   },
   {
    "name": ".stack_sizes",
    "aliases": [],
-   "judge": "race"
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
-   "name": ".llvm.callgraph",
+   "name": ".llvm_stackmaps",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": ".llvm.call-graph-profile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": ".llvm_faultmaps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
   },
   {
    "name": ".ARM.attributes",
    "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": ".linker-options",
-   "aliases": [],
    "judge": "heisenbug",
-   "pin": "womm"
+   "confidence": "low"
   },
   {
    "name": ".deplibs",
    "aliases": [],
    "judge": "heisenbug",
-   "pin": "womm"
+   "confidence": "low",
+   "pin": "bitflip"
+  },
+  {
+   "name": ".linker-options",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": ".init.data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": ".BTF_ids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
   }
  ],
  "_context": {

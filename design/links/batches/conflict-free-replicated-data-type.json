@@ -1,0 +1,195 @@
+{
+ "id": "conflict-free-replicated-data-type",
+ "prompt": "Name a conflict-free replicated data type",
+ "accepts": "Any named CRDT design, counter, register, set or sequence, from the literature or a published implementation.",
+ "answers": [
+  {
+   "name": "G-Counter",
+   "aliases": [
+    "grow-only counter",
+    "GCounter design"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "PN-Counter",
+   "aliases": [
+    "positive-negative counter"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "OR-Set",
+   "aliases": [
+    "Observed-remove set"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "LWW-Register",
+   "aliases": [
+    "Last-writer-wins register"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "counter",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Logoot",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Treedoc",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Causal Tree",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "G-Set",
+   "aliases": [
+    "grow-only set"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "2P-Set",
+   "aliases": [
+    "Two-phase set",
+    "2-phase set"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "LWW-Element-Set",
+   "aliases": [
+    "last-writer-wins element set"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "MV-Register",
+   "aliases": [
+    "Multi-value register"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "RGA",
+   "aliases": [
+    "Replicated Growable Array"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "set",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "LSEQ",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "LogootSplit",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "WOOT",
+   "aliases": [
+    "WithOut Operational Transformation"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "YATA",
+   "aliases": [
+    "Yet Another Transformation Approach"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Peritext",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "JSON CRDT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "CmRDT",
+   "aliases": [
+    "op-based CRDT"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "CvRDT",
+   "aliases": [
+    "state-based CRDT"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ORSWOT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "RW-Set",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Fugue",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PN-Set",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Riak DT map",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bounded counter",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chronofold",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Logoot-Undo",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "2P2P-Graph",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kleppmann's replicated tree",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

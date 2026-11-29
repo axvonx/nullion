@@ -1,13 +1,53 @@
 [
  {
+  "name": ".BTF",
+  "a": {
+   "name": ".BTF",
+   "aliases": [
+    "btf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "src/kernel: \"3 btf section\"",
+   "why": "kernel BTF type-information section; deep internals"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": ".stack_sizes",
+  "a": null,
+  "b": {
+   "name": ".stack_sizes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "llvm: \"stack sizes section\" (2)",
+   "why": "LLVM stack size metadata"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
   "name": ".llvm_stackmaps",
   "a": null,
   "b": {
    "name": ".llvm_stackmaps",
+   "aliases": [
+    "stack map"
+   ],
+   "judge": "heisenbug",
+   "evidence": "llvm: \"stackmap section\" (3)",
+   "why": "LLVM stackmap records"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": ".llvm.call-graph-profile",
+  "a": null,
+  "b": {
+   "name": ".llvm.call-graph-profile",
    "aliases": [],
-   "judge": "race",
-   "evidence": "stackmap section (llvm 3)",
-   "why": "LLVM stack map records"
+   "judge": "heisenbug",
+   "evidence": "llvm: \"callgraph profile section\" (2)",
+   "why": "LLVM call graph profile"
   },
   "batch": "batch-00.txt"
  },
@@ -18,32 +58,8 @@
    "name": ".llvm_faultmaps",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "fault map section (llvm 2)",
+   "evidence": "llvm: \"fault map section\" (2)",
    "why": "LLVM fault map records"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": ".stack_sizes",
-  "a": null,
-  "b": {
-   "name": ".stack_sizes",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "stack sizes section (llvm 2)",
-   "why": "LLVM per-function stack sizes"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": ".llvm.callgraph",
-  "a": null,
-  "b": {
-   "name": ".llvm.callgraph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "call graph section (llvm 4)",
-   "why": "LLVM call graph info"
   },
   "batch": "batch-00.txt"
  },
@@ -53,21 +69,9 @@
   "b": {
    "name": ".ARM.attributes",
    "aliases": [],
-   "judge": "race",
-   "evidence": "arm attributes section (llvm 2)",
-   "why": "ARM build attributes"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": ".linker-options",
-  "a": null,
-  "b": {
-   "name": ".linker-options",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "linker options section (llvm 2)",
-   "why": "linker option strings"
+   "judge": "heisenbug",
+   "evidence": "llvm: \"arm attributes section\" (2)",
+   "why": "ARM build attributes section"
   },
   "batch": "batch-00.txt"
  },
@@ -78,8 +82,44 @@
    "name": ".deplibs",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "dependent libraries section (llvm 2)",
-   "why": "LLVM dependent library list"
+   "evidence": "llvm: \"dependent libraries section\" (2)",
+   "why": "dependent libraries list section"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": ".linker-options",
+  "a": null,
+  "b": {
+   "name": ".linker-options",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "llvm: \"linker options section\" (2)",
+   "why": "linker option directives section"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": ".init.data",
+  "a": null,
+  "b": {
+   "name": ".init.data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"initdata section\" (2)",
+   "why": "kernel __initdata placement"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": ".BTF_ids",
+  "a": null,
+  "b": {
+   "name": ".BTF_ids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"btf_ids section\" (2)",
+   "why": "kernel BTF ID list section"
   },
   "batch": "batch-00.txt"
  }

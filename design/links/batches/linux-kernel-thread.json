@@ -1,0 +1,316 @@
+{
+ "id": "linux-kernel-thread",
+ "prompt": "Name a Linux kernel thread",
+ "accepts": "Any named kernel thread that appears as a kernel process in the Linux kernel source or in ps output.",
+ "answers": [
+  {
+   "name": "kswapd",
+   "aliases": [
+    "swap daemon"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "kthreadd",
+   "aliases": [
+    "kthread daemon"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "ksoftirqd",
+   "aliases": [
+    "soft irq daemon"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "kworker",
+   "aliases": [
+    "kernel worker"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "khugepaged",
+   "aliases": [
+    "huge page daemon"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "watchdog",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "migration",
+   "aliases": [
+    "migration thread"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "rcu_preempt",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "kcompactd",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "kblockd",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "nfsd",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "khungtaskd",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "oom_reaper",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "kauditd",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "jbd2",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "kdevtmpfs",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ksmd",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "kthrotld",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "kcryptd",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "kjournald",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "rcu_sched",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "kmemleak",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "khubd",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "xfsaild",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "rcuog",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "rcuop",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "rcu_tasks_kthread",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ext4lazyinit",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "btrfs-cleaner",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "btrfs-transaction",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "lockd",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "kcopyd",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "kdamond",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "pdflush",
+   "aliases": [
+    "pdflush daemon"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "bdflush",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "kupdated",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "kintegrityd",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "cpuhp",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "idle_inject",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "kmpath_rdacd",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ecryptfs-kthread",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "rcu_tasks_trace_kthread",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "rcu_tasks_rude_kthread",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "jfsIO",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "jfsCommit",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "gfs2_logd",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "gfs2_quotad",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "xfslogd",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "xfsdatad",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "xfsconvertd",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "kmirrord",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "kmpathd",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "aio",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "events",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "kacpid",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "khelper",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "dlm_scand",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "dlm_recoverd",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "kpsmoused",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

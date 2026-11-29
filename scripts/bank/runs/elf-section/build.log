@@ -65,3 +65,43 @@ elf-section: 51 promoted
 [elf-section] NEEDS A LOOK: scripts/bank/plans/elf-section.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
 [elf-section] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (.BTF_ids; .deplibs, .linker-options): the owner vets them
 [elf-section] NEEDS A LOOK: scripts/bank/obvious-draft/elf-section.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+== pipeline elf-section: scripts/bank/pipeline.py elf-section
+[elf-section] plan: done (skipped)
+[elf-section] harvest: done (skipped)
+[elf-section] filter: done (skipped)
+[elf-section] compare: done (skipped)
+[elf-section] escalate: done (skipped)
+[elf-section] merge: done (skipped)
+[elf-section] obvious: done (skipped)
+[elf-section] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 9/60 real probe answers playable (15%); 51 Inbox-only, 0 added to the Inbox; misses: .strtab, .shstrtab, .interp, .init, .fini, .eh_frame, .comment, .dynsym, .dynstr, .rela.dyn, .rela.plt, .got.plt ... (design/recall/elf-section-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! elf-section: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox elf-section: scripts/bank/promote-inbox.py elf-section
+elf-section: 61 promoted
+61 Inbox lines promoted
+
+== pipeline elf-section (from recall): scripts/bank/pipeline.py elf-section --from recall
+[elf-section] plan: done (skipped)
+[elf-section] harvest: done (skipped)
+[elf-section] filter: done (skipped)
+[elf-section] compare: done (skipped)
+[elf-section] escalate: done (skipped)
+[elf-section] merge: done (skipped)
+[elf-section] obvious: done (skipped)
+[elf-section] recall: running...
+[elf-section] recall: done in 0s
+[elf-section] dupes: running...
+[elf-section] dupes: done in 0s
+[elf-section] links: running...
+[elf-section] links: done in 16s
+[elf-section] precision: running...
+[elf-section] precision: done in 13s
+[elf-section] report: running...
+[elf-section] report: done in 0s
+[elf-section] COMPLETE (still status: draft). Report: bank/reports/elf-section.md
+[elf-section] NEEDS A LOOK: link coverage: 35/72 answers have a verified link (49%); prompt link yes
+[elf-section] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (.deplibs; .BTF, .debug_info, .rodata): the owner vets them
+[elf-section] NEEDS A LOOK: scripts/bank/obvious-draft/elf-section.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

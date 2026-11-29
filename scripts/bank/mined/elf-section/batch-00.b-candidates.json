@@ -4,116 +4,118 @@
    "name": ".text",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "text section (kernel 14, llvm 4)",
+   "evidence": "kernel: \"text section\" (14)",
    "why": "standard code section"
   },
   {
    "name": ".data",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "data section (kernel 31, llvm 11)",
-   "why": "standard initialised data section"
+   "evidence": "kernel: \"data section\" (31)",
+   "why": "standard data section"
   },
   {
    "name": ".bss",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "bss section (kernel 3, llvm 3)",
-   "why": "standard zero-initialised data"
+   "evidence": "kernel: \"bss section\" (3)",
+   "why": "zero-initialised data section"
   },
   {
    "name": ".rodata",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "rodata section (kernel 3)",
-   "why": "standard read-only data"
+   "evidence": "kernel: \"rodata section\" (3)",
+   "why": "read-only data section"
   },
   {
    "name": ".dynamic",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "dynamic section (kernel 4)",
-   "why": "dynamic linking table, per scope"
+   "evidence": "kernel: \"dynamic section\" (4)",
+   "why": "dynamic linking section"
   },
   {
    "name": ".debug_info",
    "aliases": [],
    "judge": "leak",
-   "evidence": "debug_info section (llvm 3)",
-   "why": "DWARF debug information"
+   "evidence": "llvm: \"debug_info section\" (3)",
+   "why": "DWARF debugging section"
   },
   {
-   "name": ".BTF",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "btf section (kernel 3)",
-   "why": "kernel BTF type data"
-  },
-  {
-   "name": ".BTF_ids",
+   "name": ".stack_sizes",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "btf_ids section (kernel 2)",
-   "why": "kernel BTF ID lists"
+   "evidence": "llvm: \"stack sizes section\" (2)",
+   "why": "LLVM stack size metadata"
   },
   {
    "name": ".llvm_stackmaps",
+   "aliases": [
+    "stack map"
+   ],
+   "judge": "heisenbug",
+   "evidence": "llvm: \"stackmap section\" (3)",
+   "why": "LLVM stackmap records"
+  },
+  {
+   "name": ".llvm.call-graph-profile",
    "aliases": [],
-   "judge": "race",
-   "evidence": "stackmap section (llvm 3)",
-   "why": "LLVM stack map records"
+   "judge": "heisenbug",
+   "evidence": "llvm: \"callgraph profile section\" (2)",
+   "why": "LLVM call graph profile"
   },
   {
    "name": ".llvm_faultmaps",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "fault map section (llvm 2)",
+   "evidence": "llvm: \"fault map section\" (2)",
    "why": "LLVM fault map records"
-  },
-  {
-   "name": ".stack_sizes",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "stack sizes section (llvm 2)",
-   "why": "LLVM per-function stack sizes"
-  },
-  {
-   "name": ".llvm.callgraph",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "call graph section (llvm 4)",
-   "why": "LLVM call graph info"
   },
   {
    "name": ".ARM.attributes",
    "aliases": [],
-   "judge": "race",
-   "evidence": "arm attributes section (llvm 2)",
-   "why": "ARM build attributes"
-  },
-  {
-   "name": ".linker-options",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "linker options section (llvm 2)",
-   "why": "linker option strings"
+   "judge": "heisenbug",
+   "evidence": "llvm: \"arm attributes section\" (2)",
+   "why": "ARM build attributes section"
   },
   {
    "name": ".deplibs",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "dependent libraries section (llvm 2)",
-   "why": "LLVM dependent library list"
+   "evidence": "llvm: \"dependent libraries section\" (2)",
+   "why": "dependent libraries list section"
+  },
+  {
+   "name": ".linker-options",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "llvm: \"linker options section\" (2)",
+   "why": "linker option directives section"
+  },
+  {
+   "name": ".init.data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"initdata section\" (2)",
+   "why": "kernel __initdata placement"
+  },
+  {
+   "name": ".BTF_ids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"btf_ids section\" (2)",
+   "why": "kernel BTF ID list section"
   }
  ],
  "womm_candidates": [
-  ".deplibs",
-  ".linker-options",
-  ".BTF_ids"
+  ".dynamic",
+  ".rodata",
+  ".debug_info"
  ],
  "bitflip_candidates": [
-  ".llvm_stackmaps",
-  ".stack_sizes",
-  ".llvm.callgraph"
+  ".llvm_faultmaps",
+  ".deplibs",
+  ".BTF_ids"
  ]
 }

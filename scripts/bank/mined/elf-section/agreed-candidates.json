@@ -12,33 +12,31 @@
   },
   {
    "name": ".bss",
-   "aliases": [],
+   "aliases": [
+    "bss"
+   ],
    "judge": "off-by-one"
   },
   {
    "name": ".rodata",
-   "aliases": [],
+   "aliases": [
+    "rodata"
+   ],
    "judge": "off-by-one"
   },
   {
    "name": ".dynamic",
-   "aliases": [],
+   "aliases": [
+    "dynamic"
+   ],
    "judge": "off-by-one"
   },
   {
    "name": ".debug_info",
-   "aliases": [],
+   "aliases": [
+    "debug_info"
+   ],
    "judge": "leak"
-  },
-  {
-   "name": ".BTF",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": ".BTF_ids",
-   "aliases": [],
-   "judge": "heisenbug"
   }
  ]
 }

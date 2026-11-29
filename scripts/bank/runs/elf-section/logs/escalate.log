@@ -1,21 +1,3 @@
---- gemini via claude:claude-haiku-5-5 call, 27s, exit 0, prompt 4215 chars, stdout 1097 chars
-[15:21:43] Kept 7, low 0, dropped 0.
-
-I wrote both files:
-- `scripts/bank/mined/elf-section/resolved-candidates.json`: all 7 disputes kept with a tier and evidence.
-- `scripts/bank/mined/elf-section/resolved-aliases.json`: `{}`.
-
-Tiers, with one change from pass b:
-- `.llvm_stackmaps`: race
-- `.llvm_faultmaps`: heisenbug
-- `.stack_sizes`: race
-- `.llvm.callgraph`: heisenbug
-- `.ARM.attributes`: race
-- `.linker-options`: heisenbug. Pass b said race, but this is an obscure LLVM section, so I went deeper.
-- `.deplibs`: heisenbug
-
-All seven fall under the scope's In rule: LLVM-emitted or ARM ABI section names, not ad hoc user names, so none hit an Out rule.
-
-Caveat on evidence: the batch file only has phrases such as "stackmap section" and "fault map section" from `src/llvm`, not the dotted section names. I quoted those phrases as evidence. The dotted names come from my knowledge of LLVM's section names. I could not check them against `~/nullion-corpora/src/llvm`, because I did not have read permission there. The owner or a corpus grep should confirm the dotted names before approval.
-
-
+--- gemini via claude:claude-haiku-5-5 call, 12s, exit 0, prompt 4216 chars, stdout 1860 chars
+size metadata section; I could not verify the batch evidence line"}, {"name": ".llvm_stackmaps", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "LLVM stackmap records section; I could not verify the batch evidence line"}, {"name": ".llvm.call-graph-profile", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "LLVM call graph profile section; I could not verify the batch evidence line"}, {"name": ".llvm_faultmaps", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "LLVM fault map records section; I could not verify the batch evidence line"}, {"name": ".ARM.attributes", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "ARM build attributes section; I could not verify the batch evidence line"}, {"name": ".deplibs", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "dependent libraries list section; I could not verify the batch evidence line"}, {"name": ".linker-options", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "linker option directives section; I could not verify the batch evidence line"}, {"name": ".init.data", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "kernel __initdata placement section; I could not verify the batch evidence line"}, {"name": ".BTF_ids", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "kernel BTF ID list section; I could not verify the batch evidence line"}]}, "scripts/bank/mined/elf-section/resolved-aliases.json": {}}}
+stderr: usage: 5910 in, 2438 out

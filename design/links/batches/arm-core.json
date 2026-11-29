@@ -1,0 +1,515 @@
+{
+ "id": "arm-core",
+ "prompt": "Name an ARM core",
+ "accepts": "a named ARM processor core design, first-party or licensed, past or present.",
+ "answers": [
+  {
+   "name": "Cortex-M4",
+   "aliases": [
+    "M4"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "ARM1176JZF-S",
+   "aliases": [
+    "ARM1176",
+    "ARM1176JZF"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "StrongARM",
+   "aliases": [
+    "SA-110",
+    "SA-1100"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "XScale",
+   "aliases": [
+    "XSC3",
+    "Intel XScale"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Cortex-A53",
+   "aliases": [
+    "A53"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-A55",
+   "aliases": [
+    "A55"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-A57",
+   "aliases": [
+    "A57"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-A72",
+   "aliases": [
+    "A72"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-A76",
+   "aliases": [
+    "Cortex-A76AE",
+    "A76"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-A78",
+   "aliases": [
+    "Cortex-A78AE",
+    "A78"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-M0",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-M0+",
+   "aliases": [
+    "M0+"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-M3",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-M7",
+   "aliases": [
+    "M7"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Neoverse N1",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "ARM7TDMI",
+   "aliases": [
+    "ARM7"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-A9",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-R52",
+   "aliases": [
+    "R52"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-A8",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-A7",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-A15",
+   "aliases": [
+    "A15"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cortex-A35",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-A65",
+   "aliases": [
+    "Cortex-A65AE"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-A720",
+   "aliases": [
+    "Cortex-A720AE"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-A73",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-A75",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-A77",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-A78C",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-M1",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-M23",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-M33",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-M55",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-M85",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ARM9TDMI",
+   "aliases": [
+    "ARM9"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ARM926EJ-S",
+   "aliases": [
+    "ARM926"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-R4",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-R5",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cortex-A715",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cortex-A725",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cortex-A510",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cortex-A520",
+   "aliases": [
+    "Cortex-A520AE"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cortex-X1",
+   "aliases": [
+    "X1"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cortex-X2",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cortex-X3",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cortex-X4",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cortex-X925",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Neoverse E1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Neoverse N2",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Neoverse N3",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Neoverse V1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Neoverse V2",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Neoverse V3",
+   "aliases": [
+    "Neoverse V3AE"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "C1-Pro",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "C1-Premium",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "C1-Ultra",
+   "aliases": [
+    "Arm C1-Ultra"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Firestorm",
+   "aliases": [
+    "Apple Firestorm"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Kryo",
+   "aliases": [
+    "Qualcomm Kryo"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Denver",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cortex-A710",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cortex-A5",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "C1-Nano",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "C2-Ultra",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM920T",
+   "aliases": [
+    "ARM920"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM946E-S",
+   "aliases": [
+    "ARM946"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM720T",
+   "aliases": [
+    "ARM720"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM740T",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM922T",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM925T",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM940T",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM1020E",
+   "aliases": [
+    "ARM1020"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM1022E",
+   "aliases": [
+    "ARM1022"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM1026EJ-S",
+   "aliases": [
+    "ARM1026"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM1136JF-S",
+   "aliases": [
+    "ARM1136"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Feroceon",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Mohawk",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Carmel",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "STAR-MC1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cortex-A320",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cortex-M35P",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SC000",
+   "aliases": [
+    "SecurCore SC000"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SC300",
+   "aliases": [
+    "SecurCore SC300"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM2",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM3",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ARM6",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Icestorm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FA526",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

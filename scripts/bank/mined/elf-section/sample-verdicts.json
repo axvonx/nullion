@@ -1,102 +1,102 @@
 {
- ".debug_abbrev": {
-  "member": true,
-  "tier_ok": true,
-  "why": "DWARF abbreviation section, named in the DWARF spec and binutils; in the .debug_* family the scope covers."
- },
- ".debug_frame": {
-  "member": true,
-  "tier_ok": true,
-  "why": "DWARF call-frame section, named in DWARF and gcc/binutils; specialist-level recognition fits race."
- },
- ".debug_info": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Core DWARF section named in the DWARF spec and every debugger; leak fits systems people."
- },
- ".hash": {
-  "member": true,
-  "tier_ok": true,
-  "why": "SysV hash section defined in the System V gABI; known to linker and loader people."
- },
- ".note.gnu.property": {
-  "member": true,
-  "tier_ok": true,
-  "why": "GNU property note in binutils and glibc; specialist knowledge fits race."
- },
- ".rodata.str1.1": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Mergeable string-literal section emitted by gcc/ld; deep internals fit heisenbug."
- },
  ".ctors": {
   "member": true,
   "tier_ok": true,
-  "why": "Legacy constructor section in the scope list and gcc/ld sources; specialists know it."
- },
- ".llvm.callgraph": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Emitted by LLVM for call-graph info (LLVM sources); deep-internals only, so heisenbug fits."
- },
- ".gnu_debugaltlink": {
-  "member": true,
-  "tier_ok": true,
-  "why": "GNU alternate debug-link section used by dwz and gdb in binutils sources; heisenbug fits."
- },
- ".ARM.attributes": {
-  "member": true,
-  "tier_ok": true,
-  "why": "ARM EABI attributes section named in the ARM ABI and binutils; specialist level fits race."
- },
- ".rel.plt": {
-  "member": true,
-  "tier_ok": true,
-  "why": "REL-form PLT relocation section in binutils and the ELF tooling; specialist level fits race."
- },
- ".debug_line": {
-  "member": true,
-  "tier_ok": true,
-  "why": "DWARF line-number section named in DWARF and every debugger; leak fits systems people."
- },
- ".init.text": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Linux kernel section for init code, named in kernel source; deep internals fit heisenbug."
+  "why": "Standard constructor-array section in the GCC/binutils ABI and in the scope's constructors sub-kind."
  },
  ".gcc_except_table": {
   "member": true,
   "tier_ok": true,
-  "why": "GCC LSDA exception table named in the Itanium ABI and gcc sources; specialists know it, race fits."
- },
- ".dynstr": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Real dynamic string table in the gABI, but it is as familiar as .strtab (npe), so memory leak is too deep."
- },
- ".interp": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Program interpreter section in the gABI, known to most systems people; npe fits."
- },
- ".rel.dyn": {
-  "member": true,
-  "tier_ok": true,
-  "why": "REL-form dynamic relocation section in binutils and the scope list; specialist level fits race."
+  "why": "Named in the scope's unwinding sub-kind and matches its race example."
  },
  ".strtab": {
   "member": true,
   "tier_ok": true,
-  "why": "Symbol string table in the gABI, widely seen by C programmers; npe fits."
+  "why": "String table listed in the scope's symbol and string table sub-kind; leak tier fits a systems-level name."
+ },
+ ".note.gnu.build-id": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Toolchain marker named in the scope and matches its leak example."
+ },
+ ".note.GNU-stack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Toolchain/security marker named in the scope; race tier fits a specialist name."
+ },
+ ".init.data": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux kernel init-data section from its linker script (INIT_DATA); heisenbug tier matches .init.text."
+ },
+ ".gnu_debuglink": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GNU debug-link section used by objcopy and gdb; race tier fits a toolchain specialist name."
+ },
+ ".llvm_stackmaps": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real LLVM stackmap section from the LLVM source; heisenbug tier fits deep internals."
+ },
+ ".linker-options": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real linker-options section named in ELF and LLVM sources; heisenbug tier fits deep internals."
+ },
+ ".hash": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dynamic-linking hash section named in the scope's dynamic linking sub-kind; race tier fits."
+ },
+ ".rodata.str1.1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mergeable string literal section named explicitly in the scope's standard code and data sub-kind."
+ },
+ ".plt.got": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Relocation section named in the scope's relocation sub-kind; leak tier fits a less common name."
+ },
+ ".init.text": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kernel init-text section named in the scope's Linux kernel sub-kind and matches its heisenbug example."
+ },
+ ".note.ABI-tag": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Note section named in the scope's toolchain markers; race tier fits."
+ },
+ ".rela.dyn": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Relocation section named in the scope and matches its leak example."
+ },
+ ".init_array": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Constructor array section named in the scope and matches its npe example."
+ },
+ ".note.gnu.property": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GNU property note named in the scope and matches its race example."
+ },
+ ".eh_frame": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Unwinding section named in the scope and matches its npe example."
  },
  ".tm_clone_table": {
   "member": true,
   "tier_ok": true,
-  "why": "GCC transactional-memory clone table emitted by gcc and used by libitm; deep internals fit heisenbug."
+  "why": "GCC transactional memory section from libitm conventions; heisenbug tier fits deep internals."
  },
- ".rela.text": {
+ ".debug_frame": {
   "member": true,
   "tier_ok": true,
-  "why": "RELA relocation section for .text, named in the gABI and binutils; leak fits systems people."
+  "why": "DWARF debug section covered by the scope's .debug_* family; leak tier fits."
  }
 }

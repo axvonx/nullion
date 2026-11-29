@@ -1,22 +1,19 @@
 [
  {
-  "name": ".got",
+  "name": ".rodata",
   "aliases": [
-   "got",
-   "GOT",
-   "global offset table",
-   "got section"
+   "rodata",
+   "read-only data"
   ],
-  "tier": "npe"
+  "tier": "off-by-one"
  },
  {
-  "name": ".plt",
+  "name": ".debug_info",
   "aliases": [
-   "plt",
-   "PLT",
-   "procedure linkage table"
+   "debug_info",
+   "debug info"
   ],
-  "tier": "npe"
+  "tier": "off-by-one"
  },
  {
   "name": ".symtab",
@@ -27,19 +24,18 @@
   "tier": "npe"
  },
  {
-  "name": ".init_array",
+  "name": ".got",
   "aliases": [
-   "init_array",
-   "init array"
+   "got",
+   "global offset table"
   ],
   "tier": "npe"
  },
  {
-  "name": ".eh_frame",
+  "name": ".plt",
   "aliases": [
-   "eh_frame",
-   "eh frame",
-   "exception frame"
+   "plt",
+   "procedure linkage table"
   ],
   "tier": "npe"
  }

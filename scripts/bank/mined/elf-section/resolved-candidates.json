@@ -1,11 +1,76 @@
 {
  "elf-section": [
-  {"name": ".llvm_stackmaps", "aliases": [], "judge": "race", "evidence": "src/llvm: \"stackmap section\" (3)", "why": "LLVM stack map records section; named kind in LLVM's StackMaps"},
-  {"name": ".llvm_faultmaps", "aliases": [], "judge": "heisenbug", "evidence": "src/llvm: \"fault map section\" (2)", "why": "LLVM fault map records section; deep LLVM internals"},
-  {"name": ".stack_sizes", "aliases": [], "judge": "race", "evidence": "src/llvm: \"stack sizes section\" (2)", "why": "LLVM per-function stack sizes, read by kernel and stack-usage tooling"},
-  {"name": ".llvm.callgraph", "aliases": [], "judge": "heisenbug", "evidence": "src/llvm: \"call graph section\" (4)", "why": "LLVM call graph section; deep internals"},
-  {"name": ".ARM.attributes", "aliases": [], "judge": "race", "evidence": "src/llvm: \"arm attributes section\" (2)", "why": "ARM build attributes section, named in the ARM ABI and LLVM"},
-  {"name": ".linker-options", "aliases": [], "judge": "heisenbug", "evidence": "src/llvm: \"linker options section\" (2)", "why": "LLVM linker option strings section; obscure, deep internals"},
-  {"name": ".deplibs", "aliases": [], "judge": "heisenbug", "evidence": "src/llvm: \"dependent libraries section\" (2)", "why": "LLVM dependent library list section; deep internals"}
+  {
+   "name": ".BTF",
+   "aliases": [
+    "btf"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "kernel BTF type-information section; I could not verify the batch evidence line"
+  },
+  {
+   "name": ".stack_sizes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "LLVM stack size metadata section; I could not verify the batch evidence line"
+  },
+  {
+   "name": ".llvm_stackmaps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "LLVM stackmap records section; I could not verify the batch evidence line"
+  },
+  {
+   "name": ".llvm.call-graph-profile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "LLVM call graph profile section; I could not verify the batch evidence line"
+  },
+  {
+   "name": ".llvm_faultmaps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "LLVM fault map records section; I could not verify the batch evidence line"
+  },
+  {
+   "name": ".ARM.attributes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ARM build attributes section; I could not verify the batch evidence line"
+  },
+  {
+   "name": ".deplibs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "dependent libraries list section; I could not verify the batch evidence line"
+  },
+  {
+   "name": ".linker-options",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "linker option directives section; I could not verify the batch evidence line"
+  },
+  {
+   "name": ".init.data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "kernel __initdata placement section; I could not verify the batch evidence line"
+  },
+  {
+   "name": ".BTF_ids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "kernel BTF ID list section; I could not verify the batch evidence line"
+  }
  ]
 }

@@ -1,0 +1,440 @@
+{
+ "id": "simd-extension",
+ "prompt": "Name a SIMD extension",
+ "accepts": "a named SIMD instruction set extension for a processor architecture.",
+ "answers": [
+  {
+   "name": "MMX",
+   "aliases": [
+    "Multimedia Acceleration eXtensions",
+    "multimedia extension",
+    "MMX instruction set",
+    "MMX technology",
+    "Intel MMX"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "AltiVec",
+   "aliases": [
+    "VMX",
+    "Velocity Engine"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "NEON",
+   "aliases": [
+    "Arm NEON",
+    "advanced simd extension",
+    "Advanced SIMD",
+    "AdvSIMD"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "SVE",
+   "aliases": [
+    "scalable vector extension",
+    "arm sve"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "3DNow!",
+   "aliases": [
+    "3DNow",
+    "3DNow technology"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "XOP",
+   "aliases": [
+    "XOP instruction set"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "MDMX",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "SSE",
+   "aliases": [
+    "Streaming SIMD Extensions",
+    "SSE1"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SSE2",
+   "aliases": [
+    "Streaming SIMD Extensions 2"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "AVX",
+   "aliases": [
+    "Advanced Vector Extensions",
+    "AVX1"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "AVX2",
+   "aliases": [
+    "Advanced Vector Extensions 2"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "AVX-512",
+   "aliases": [
+    "Advanced Vector Extensions 512"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "VSX",
+   "aliases": [
+    "Vector Scalar Extension"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "MSA",
+   "aliases": [
+    "MIPS MSA",
+    "MIPS SIMD Architecture"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "VIS",
+   "aliases": [
+    "Visual Instruction Set",
+    "SPARC VIS"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SSE3",
+   "aliases": [
+    "Streaming SIMD Extensions 3"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SSE4.1",
+   "aliases": [
+    "Streaming SIMD Extensions 4.1"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "RVV",
+   "aliases": [
+    "RISC-V vector extension",
+    "V extension"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Helium",
+   "aliases": [
+    "MVE"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SSSE3",
+   "aliases": [
+    "Supplemental SSE3",
+    "Supplemental Streaming SIMD Extensions 3"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SSE4.2",
+   "aliases": [
+    "Streaming SIMD Extensions 4.2"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AVX10",
+   "aliases": [
+    "AVX10.1"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AVX-VNNI",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AVX512BW",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AVX512DQ",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AVX512VL",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AVX512CD",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AVX512VNNI",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AVX512BF16",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AVX512FP16",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "MMI",
+   "aliases": [
+    "Loongson MMI"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LASX",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "HVX",
+   "aliases": [
+    "Hexagon HVX"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SVE2",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AVX10.2",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Enhanced 3DNow!",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SPE",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SSE5",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX-VNNI-INT8",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX-VNNI-INT16",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX-IFMA",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX512ER",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX512PF",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX512IFMA",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX512VBMI",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX512VBMI2",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX512VPOPCNTDQ",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX512BITALG",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX512VP2INTERSECT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "LSX",
+   "aliases": [
+    "loongson simd extension"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "VXE",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX512F",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX512-4FMAPS",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX512-4VNNIW",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX-NE-CONVERT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "XTheadVector",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SSE4A",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "I8MM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "F16C",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AVX512-BMM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Zvbb",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Zvfh",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "IMCI",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "VIS 2.0",
+   "aliases": [
+    "VIS2"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "VIS 3.0",
+   "aliases": [
+    "VIS3"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Zvkned",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Zvkb",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Zvksh",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Zvknha",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Zve64d",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Zve32x",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Zvbc",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Extended MMX",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

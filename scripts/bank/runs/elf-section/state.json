@@ -3,82 +3,82 @@
  "stages": {
   "plan": {
    "status": "done",
-   "started": "2026-11-28T21:20:07+00:00",
-   "seconds": 20,
-   "finished": "2026-11-28T21:20:27+00:00"
+   "started": "2026-11-29T07:34:15+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:34:15+00:00"
   },
   "harvest": {
    "status": "done",
-   "started": "2026-11-28T21:20:27+00:00",
+   "started": "2026-11-29T07:34:15+00:00",
    "seconds": 9,
-   "finished": "2026-11-28T21:20:36+00:00"
+   "finished": "2026-11-29T07:34:23+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-11-28T21:20:36+00:00",
-   "seconds": 40,
-   "finished": "2026-11-28T21:21:16+00:00"
+   "started": "2026-11-29T07:34:23+00:00",
+   "seconds": 33,
+   "finished": "2026-11-29T07:34:57+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-11-28T21:21:16+00:00",
+   "started": "2026-11-29T07:34:57+00:00",
    "seconds": 0,
-   "finished": "2026-11-28T21:21:16+00:00"
+   "finished": "2026-11-29T07:34:57+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-11-28T21:21:16+00:00",
-   "seconds": 27,
-   "finished": "2026-11-28T21:21:43+00:00"
+   "started": "2026-11-29T07:34:57+00:00",
+   "seconds": 12,
+   "finished": "2026-11-29T07:35:09+00:00"
   },
   "merge": {
    "status": "done",
-   "started": "2026-11-28T21:21:43+00:00",
-   "seconds": 23,
-   "finished": "2026-11-28T21:22:06+00:00"
+   "started": "2026-11-29T07:35:09+00:00",
+   "seconds": 8,
+   "finished": "2026-11-29T07:35:17+00:00"
   },
   "obvious": {
    "status": "done",
-   "started": "2026-11-28T21:22:06+00:00",
-   "seconds": 8,
-   "finished": "2026-11-28T21:22:15+00:00"
+   "started": "2026-11-29T07:35:17+00:00",
+   "seconds": 6,
+   "finished": "2026-11-29T07:35:23+00:00"
   },
   "recall": {
    "status": "done",
-   "started": "2026-11-28T21:23:25+00:00",
+   "started": "2026-11-29T07:36:20+00:00",
    "seconds": 0,
-   "finished": "2026-11-28T21:23:25+00:00"
+   "finished": "2026-11-29T07:36:20+00:00"
   },
   "dupes": {
    "status": "done",
-   "started": "2026-11-28T21:23:25+00:00",
+   "started": "2026-11-29T07:36:20+00:00",
    "seconds": 0,
-   "finished": "2026-11-28T21:23:25+00:00"
+   "finished": "2026-11-29T07:36:20+00:00"
   },
   "links": {
    "status": "done",
-   "started": "2026-11-28T21:23:25+00:00",
-   "seconds": 32,
-   "finished": "2026-11-28T21:23:57+00:00"
+   "started": "2026-11-29T07:36:20+00:00",
+   "seconds": 16,
+   "finished": "2026-11-29T07:36:36+00:00"
   },
   "precision": {
    "status": "done",
-   "started": "2026-11-28T21:23:57+00:00",
-   "seconds": 31,
-   "finished": "2026-11-28T21:24:29+00:00"
+   "started": "2026-11-29T07:36:36+00:00",
+   "seconds": 13,
+   "finished": "2026-11-29T07:36:50+00:00"
   },
   "report": {
    "status": "done",
-   "started": "2026-11-28T21:24:29+00:00",
+   "started": "2026-11-29T07:36:50+00:00",
    "seconds": 0,
-   "finished": "2026-11-28T21:24:29+00:00"
+   "finished": "2026-11-29T07:36:50+00:00"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
    "level": "pass",
-   "detail": "pass A kept 8, pass B kept 15 of 360 harvested lines"
+   "detail": "pass A kept 7, pass B kept 15 of 360 harvested lines"
   },
   "obvious coverage": {
    "stage": "obvious",
@@ -97,51 +97,48 @@
   },
   "link coverage": {
    "stage": "links",
-   "level": "pass",
-   "detail": "50/71 answers have a verified link (70%); prompt link yes"
+   "level": "warn",
+   "detail": "35/72 answers have a verified link (49%); prompt link yes"
   },
   "precision": {
    "stage": "precision",
    "level": "pass",
-   "detail": "20/20 sampled answers are members (100%), 19/20 with acceptable tier"
+   "detail": "20/20 sampled answers are members (100%), 20/20 with acceptable tier"
   }
  },
  "warnings": [
   {
-   "stage": "plan",
-   "text": "scripts/bank/plans/elf-section.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
-  },
-  {
    "stage": "merge",
-   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (.BTF_ids; .deplibs, .linker-options): the owner vets them"
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (.deplibs; .BTF, .debug_info, .rodata): the owner vets them"
   },
   {
    "stage": "obvious",
    "text": "scripts/bank/obvious-draft/elf-section.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
   }
  ],
- "plan_origin": "llm-drafted",
+ "plan_origin": "existing",
  "harvest": {
   "batches": 1,
   "lines": 360,
   "summary": "elf-section: 357 mined lines from 7 sources -> 1 batches in scripts/bank/mined/elf-section"
  },
  "filter": [
-  "batch-00.a: 8 kept",
+  "batch-00.a: 7 kept",
   "batch-00.b: 15 kept"
  ],
- "compare": "elf-section: 8 agreed, 7 disputed (47%) across 1 batches",
- "escalate": "7 disputes -> 7 kept (0 low-confidence -> Inbox), 0 dropped",
+ "compare": "elf-section: 6 agreed, 10 disputed (62%) across 1 batches",
+ "escalate": "10 disputes -> 10 kept (10 low-confidence -> Inbox), 0 dropped",
  "pins": {
-  "bitflip": ".BTF_ids",
+  "bitflip": ".deplibs",
   "womm": [
-   ".deplibs",
-   ".linker-options"
+   ".BTF",
+   ".debug_info",
+   ".rodata"
   ]
  },
- "merge": "15 tiered answers, 4 in the Inbox",
+ "merge": "8 tiered answers, 12 in the Inbox",
  "obvious_origin": "llm-drafted",
- "obvious": "elf-section: 0 aliases, 5 new answers, 0 promoted from the Inbox",
+ "obvious": "elf-section: 1 aliases, 3 new answers, 0 promoted from the Inbox",
  "recall": {
   "playable": 60,
   "real": 60,
@@ -152,7 +149,7 @@
  },
  "dupes": [],
  "links": [
-  "50/71 answers linked across 1 categories",
+  "35/72 answers linked across 1 categories",
   "dropped as broken: {'wikipedia missing': 1}",
   "1 links on other hosts left out → design/links/review.txt"
  ],
