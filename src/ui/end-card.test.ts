@@ -134,7 +134,10 @@ describe('EndCard', () => {
         const btn = t.q<HTMLButtonElement>('[data-el="endlessBtn"]');
         expect(btn.hidden).toBe(false);
         expect(btn.textContent).toBe('Enter endless ▾');
-        expect(btn.previousElementSibling?.classList.contains('endless-best')).toBe(true);
+        // The best sits right above the button; only the True Endless finale controls (shown on the singularity card) come between.
+        let above = btn.previousElementSibling;
+        while (above?.matches('.true-endless-btn, .true-endless-note')) above = above.previousElementSibling;
+        expect(above?.classList.contains('endless-best')).toBe(true);
         btn.click();
         expect(btn.classList.contains('lit')).toBe(true);
         expect(h.entered).toBe(0);
