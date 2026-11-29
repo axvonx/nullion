@@ -1,0 +1,290 @@
+{
+ "gpu-microarchitecture": [
+  {
+   "name": "Ada Lovelace",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Nvidia microarchitectures: Ada Lovelace",
+   "why": "NVIDIA generation name"
+  },
+  {
+   "name": "Ampere",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Nvidia microarchitectures: Ampere",
+   "why": "NVIDIA generation name"
+  },
+  {
+   "name": "Blackwell",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Nvidia microarchitectures: Blackwell",
+   "why": "NVIDIA generation name"
+  },
+  {
+   "name": "Curie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Nvidia microarchitectures: Curie",
+   "why": "early NVIDIA generation name"
+  },
+  {
+   "name": "Celsius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Nvidia microarchitectures: Celsius",
+   "why": "early NVIDIA generation name"
+  },
+  {
+   "name": "Fermi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Nvidia microarchitectures: Fermi",
+   "why": "NVIDIA generation name"
+  },
+  {
+   "name": "Feynman",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Nvidia microarchitectures: Feynman",
+   "why": "announced NVIDIA generation name"
+  },
+  {
+   "name": "Hopper",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Nvidia microarchitectures: Hopper",
+   "why": "NVIDIA generation name"
+  },
+  {
+   "name": "Kelvin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Nvidia microarchitectures: Kelvin",
+   "why": "early NVIDIA generation name"
+  },
+  {
+   "name": "Kepler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Nvidia microarchitectures: Kepler",
+   "why": "NVIDIA generation name"
+  },
+  {
+   "name": "Maxwell",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Nvidia microarchitectures: Maxwell",
+   "why": "NVIDIA generation name"
+  },
+  {
+   "name": "Pascal",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Nvidia microarchitectures: Pascal",
+   "why": "NVIDIA generation name"
+  },
+  {
+   "name": "Rankine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Nvidia microarchitectures: Rankine",
+   "why": "early NVIDIA generation name"
+  },
+  {
+   "name": "Rubin",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Nvidia microarchitectures: Rubin",
+   "why": "announced NVIDIA generation name"
+  },
+  {
+   "name": "Tesla",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Nvidia microarchitectures: Tesla",
+   "why": "NVIDIA's first unified-shader generation"
+  },
+  {
+   "name": "Turing",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Nvidia microarchitectures: Turing",
+   "why": "NVIDIA generation name"
+  },
+  {
+   "name": "Volta",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Nvidia microarchitectures: Volta",
+   "why": "NVIDIA generation name"
+  },
+  {
+   "name": "Graphics Core Next",
+   "aliases": [
+    "GCN"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia AMD microarchitectures: Graphics Core Next",
+   "why": "AMD generation name"
+  },
+  {
+   "name": "RDNA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia AMD microarchitectures: RDNA (microarchitecture)",
+   "why": "AMD generation name"
+  },
+  {
+   "name": "RDNA 2",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia AMD microarchitectures: RDNA 2",
+   "why": "AMD generation name"
+  },
+  {
+   "name": "RDNA 3",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia AMD microarchitectures: RDNA 3",
+   "why": "AMD generation name"
+  },
+  {
+   "name": "CDNA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia AMD microarchitectures: CDNA (microarchitecture)",
+   "why": "AMD compute generation name"
+  },
+  {
+   "name": "TeraScale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia AMD microarchitectures: TeraScale (microarchitecture)",
+   "why": "AMD generation name"
+  },
+  {
+   "name": "Larrabee",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Intel microarchitectures: Larrabee (microarchitecture)",
+   "why": "Intel GPU-like accelerator design"
+  },
+  {
+   "name": "Intel Xe",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Intel graphics: Intel Xe",
+   "why": "Intel graphics architecture family"
+  },
+  {
+   "name": "R100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "radeon driver file names: r100, r100d",
+   "why": "Radeon generation in driver source"
+  },
+  {
+   "name": "R200",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "radeon driver file names: r200, rv200d",
+   "why": "Radeon generation in driver source"
+  },
+  {
+   "name": "R300",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "radeon driver file names: r300, r300_reg",
+   "why": "Radeon generation in driver source"
+  },
+  {
+   "name": "R420",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "radeon driver file names: r420, r420d",
+   "why": "Radeon generation in driver source"
+  },
+  {
+   "name": "R520",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "radeon driver file names: r520, rv515",
+   "why": "Radeon generation in driver source"
+  },
+  {
+   "name": "R600",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "radeon driver file names: r600, r600_cs",
+   "why": "Radeon generation in driver source"
+  },
+  {
+   "name": "Evergreen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "radeon driver file names: evergreen_cs, evergreen_reg",
+   "why": "AMD generation in driver source"
+  },
+  {
+   "name": "Northern Islands",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "radeon driver file names: nislands_smc",
+   "why": "AMD generation in driver source"
+  },
+  {
+   "name": "Southern Islands",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "radeon driver file names: sislands_smc",
+   "why": "AMD generation in driver source"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Larrabee",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Intel microarchitectures: Larrabee (microarchitecture)",
+   "why": "feels obscure, everyone reaches for it"
+  },
+  {
+   "name": "TeraScale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia AMD microarchitectures: TeraScale (microarchitecture)",
+   "why": "feels obscure, everyone reaches for it"
+  },
+  {
+   "name": "Kelvin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Nvidia microarchitectures: Kelvin",
+   "why": "feels obscure, everyone reaches for it"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Rankine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Nvidia microarchitectures: Rankine",
+   "why": "delightful deep cut, few know it"
+  },
+  {
+   "name": "Celsius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Nvidia microarchitectures: Celsius",
+   "why": "delightful deep cut, few know it"
+  },
+  {
+   "name": "Northern Islands",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "radeon driver file names: nislands_smc",
+   "why": "delightful deep cut, few know it"
+  }
+ ]
+}

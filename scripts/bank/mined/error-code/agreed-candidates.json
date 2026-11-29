@@ -1,0 +1,305 @@
+{
+ "error-code": [
+  {
+   "name": "BCH code",
+   "aliases": [
+    "BCH"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Adler-32",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Alternant code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Berger code",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Binary Golay code",
+   "aliases": [
+    "Golay code"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "BSD checksum",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cyclic redundancy check",
+   "aliases": [
+    "CRC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Coset code",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Convolutional code",
+   "aliases": [
+    "Conv"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Constant-weight code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Damm algorithm",
+   "aliases": [
+    "Damm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Delsarte–Goethals code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Expander code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fletcher's checksum",
+   "aliases": [
+    "Fletcher checksum"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Folded Reed–Solomon code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fountain code",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hadamard code",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hagelbarger code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hamming code",
+   "aliases": [
+    "Hamming(7,4)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Internet checksum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Justesen code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lexicographic code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Locally decodable code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Locally recoverable code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Long code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Longitudinal redundancy check",
+   "aliases": [
+    "LRC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Low-density parity-check code",
+   "aliases": [
+    "LDPC",
+    "LDPC code"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Luhn algorithm",
+   "aliases": [
+    "Luhn"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Luhn mod N algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multidimensional parity-check code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parity bit",
+   "aliases": [
+    "parity",
+    "parity check"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Parvaresh–Vardy code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polar code",
+   "aliases": [
+    "Polar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Preparata code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rank error-correcting code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reed–Muller code",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Reed–Solomon error correction",
+   "aliases": [
+    "Reed-Solomon",
+    "Reed-Solomon code"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Repeat-accumulate code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Repetition code",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Srivastava code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tornado code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transverse redundancy check",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turbo code",
+   "aliases": [
+    "Turbo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turbo product code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Verhoeff algorithm",
+   "aliases": [
+    "Verhoeff",
+    "Verhoeff check"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zigzag code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parity bit",
+   "aliases": [
+    "odd parity",
+    "even parity"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CRC-32",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Internet checksum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Reed-Solomon",
+   "aliases": [
+    "Reed-Solomon code"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CRC-32C",
+   "aliases": [
+    "Castagnoli CRC-32C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Adler-32",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ]
+}

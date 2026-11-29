@@ -1,0 +1,125 @@
+[
+ {
+  "name": "Inversive congruential generator",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PCG-XSL-RR",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Linear congruential generator",
+  "aliases": [
+   "JDKRandom",
+   "LCG",
+   "linear congruential"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "ACORN",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Linear-feedback shift register",
+  "aliases": [
+   "LFSR"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Multiple recursive generator",
+  "aliases": [
+   "MRG"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "xoroshiro128++",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Combined linear congruential generator",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Philox",
+  "aliases": [
+   "Philox4x32",
+   "Philox4x64"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Combined multiple recursive generator",
+  "aliases": [
+   "CMRG"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Middle-square Weyl sequence",
+  "aliases": [
+   "MSWS"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "xorwow",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Feedback with Carry Shift Registers",
+  "aliases": [
+   "FCSR"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "xoroshiro128**",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Coveyou generator",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ARS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Subtract with carry",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RANLUX",
+  "aliases": [
+   "ranlxd",
+   "ranlxs"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Salsa20",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ChaCha20",
+  "aliases": [
+   "ChaCha",
+   "ChaCha20 CSPRNG"
+  ],
+  "tier": "Off-by-one"
+ }
+]

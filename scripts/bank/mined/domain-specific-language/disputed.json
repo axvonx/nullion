@@ -1,0 +1,3212 @@
+[
+ {
+  "name": "CSS",
+  "a": {
+   "name": "CSS",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "css",
+   "why": "styling notation, a domain of its own"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SDL",
+  "a": {
+   "name": "SDL",
+   "aliases": [
+    "Specification and Description Language"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sdl",
+   "why": "ITU telecom specification language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Property Specification Language",
+  "a": {
+   "name": "Property Specification Language",
+   "aliases": [
+    "PSL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "psl",
+   "why": "IEEE 1850 hardware property language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GDMO",
+  "a": {
+   "name": "GDMO",
+   "aliases": [
+    "Guidelines for the Definition of Managed Objects"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gdmo",
+   "why": "telecom management object notation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SINDA",
+  "a": {
+   "name": "SINDA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sinda",
+   "why": "thermal analysis input language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TRASYS",
+  "a": {
+   "name": "TRASYS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "trasys",
+   "why": "thermal radiation input language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NASTRAN",
+  "a": {
+   "name": "NASTRAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nastran",
+   "why": "finite element input notation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Abaqus",
+  "a": {
+   "name": "Abaqus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "abaqus",
+   "why": "FEM keyword input language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PARI/GP",
+  "a": {
+   "name": "PARI/GP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gp",
+   "why": "number theory calculator language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ChordPro",
+  "a": {
+   "name": "ChordPro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chordpro",
+   "why": "song lyrics and chords notation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "METAFONT",
+  "a": {
+   "name": "METAFONT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mf",
+   "why": "font description language"
+  },
+  "b": {
+   "name": "METAFONT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mf (vim syntax file names)",
+   "why": "font description language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Asymptote",
+  "a": {
+   "name": "Asymptote",
+   "aliases": [
+    "asy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "asy",
+   "why": "vector graphics language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RenderMan Interface Bytestream",
+  "a": {
+   "name": "RenderMan Interface Bytestream",
+   "aliases": [
+    "RIB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rib",
+   "why": "RenderMan scene description"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Slang shading language",
+  "a": {
+   "name": "Slang shading language",
+   "aliases": [
+    "Slang"
+   ],
+   "judge": "heisenbug",
+   "evidence": "shaderslang",
+   "why": "shading language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DOT",
+  "a": {
+   "name": "DOT",
+   "aliases": [
+    "Graphviz DOT"
+   ],
+   "judge": "leak",
+   "evidence": "dot; graphviz",
+   "why": "graph description language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Smart Game Format",
+  "a": {
+   "name": "Smart Game Format",
+   "aliases": [
+    "SGF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sgf",
+   "why": "board game record notation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Blueprint",
+  "a": {
+   "name": "Blueprint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "blueprint",
+   "why": "GNOME UI markup language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Motif UIL",
+  "a": {
+   "name": "Motif UIL",
+   "aliases": [
+    "UIL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "uil",
+   "why": "Motif user interface language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TADS",
+  "a": {
+   "name": "TADS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tads",
+   "why": "interactive fiction language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Inform",
+  "a": {
+   "name": "Inform",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "inform",
+   "why": "interactive fiction language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "G-code",
+  "a": {
+   "name": "G-code",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "gcodelexer",
+   "why": "CNC machine control language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Not Quite C",
+  "a": {
+   "name": "Not Quite C",
+   "aliases": [
+    "NQC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nqc",
+   "why": "LEGO robot programming language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RAPID",
+  "a": {
+   "name": "RAPID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rapid",
+   "why": "ABB industrial robot language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "KUKA Robot Language",
+  "a": {
+   "name": "KUKA Robot Language",
+   "aliases": [
+    "KRL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "krl",
+   "why": "KUKA industrial robot language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Boa",
+  "a": {
+   "name": "Boa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boa",
+   "why": "language for mining software repositories"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Coco/R",
+  "a": {
+   "name": "Coco/R",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "coco",
+   "why": "parser generator grammar notation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yacc",
+  "a": {
+   "name": "Yacc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "yacc",
+   "why": "parser generator grammar notation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lex",
+  "a": {
+   "name": "Lex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lex",
+   "why": "lexer generator notation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ANTLR",
+  "a": {
+   "name": "ANTLR",
+   "aliases": [
+    "ANTLR4"
+   ],
+   "judge": "race",
+   "evidence": "antlr; antlr4",
+   "why": "grammar notation of a parser generator"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Treetop",
+  "a": {
+   "name": "Treetop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "treetop",
+   "why": "PEG grammar notation for Ruby"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NGINX configuration",
+  "a": {
+   "name": "NGINX configuration",
+   "aliases": [
+    "nginx config"
+   ],
+   "judge": "leak",
+   "evidence": "nginx",
+   "why": "NGINX configuration notation"
+  },
+  "b": {
+   "name": "NGINX configuration",
+   "aliases": [
+    "nginx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nginx (vim syntax file names)",
+   "why": "server configuration notation"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GYP",
+  "a": {
+   "name": "GYP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gyp",
+   "why": "build file language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pkl",
+  "a": {
+   "name": "Pkl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pkl",
+   "why": "Apple configuration language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PRQL",
+  "a": {
+   "name": "PRQL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "prql",
+   "why": "pipeline query language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "jq",
+  "a": {
+   "name": "jq",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "jq",
+   "why": "JSON processing language"
+  },
+  "b": {
+   "name": "jq",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "jq (vim syntax file names)",
+   "why": "JSON query language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TrafficScript",
+  "a": {
+   "name": "TrafficScript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "trafficscript",
+   "why": "Riverbed traffic control language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Solidity",
+  "a": {
+   "name": "Solidity",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "solidity",
+   "why": "smart contract language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vyper",
+  "a": {
+   "name": "Vyper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vyper",
+   "why": "smart contract language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DTrace",
+  "a": {
+   "name": "DTrace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dtrace",
+   "why": "tracing script language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bpftrace",
+  "a": {
+   "name": "bpftrace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bpftrace",
+   "why": "eBPF tracing language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Structurizr DSL",
+  "a": {
+   "name": "Structurizr DSL",
+   "aliases": [
+    "Structurizr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "structurizr",
+   "why": "architecture modelling language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NSIS",
+  "a": {
+   "name": "NSIS",
+   "aliases": [
+    "NSIS script"
+   ],
+   "judge": "leak",
+   "evidence": "nsis",
+   "why": "Windows installer scripting language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "regular expressions",
+  "a": null,
+  "b": {
+   "name": "regular expressions",
+   "aliases": [
+    "regex"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "pattern notation everyone knows"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Halide",
+  "a": null,
+  "b": {
+   "name": "Halide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "image pipeline language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dhall",
+  "a": null,
+  "b": {
+   "name": "Dhall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "typed configuration language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CodeQL",
+  "a": null,
+  "b": {
+   "name": "CodeQL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "codeql (pygments lexers)",
+   "why": "code analysis query language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "YARA",
+  "a": null,
+  "b": {
+   "name": "YARA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "yara (pygments lexers)",
+   "why": "malware rule language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Robot Framework",
+  "a": null,
+  "b": {
+   "name": "Robot Framework",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "robotframework (pygments lexers)",
+   "why": "keyword-driven test language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PDDL",
+  "a": null,
+  "b": {
+   "name": "PDDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pddl (pygments lexers)",
+   "why": "planning domain language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Device Tree Source",
+  "a": null,
+  "b": {
+   "name": "Device Tree Source",
+   "aliases": [
+    "dts",
+    "devicetree"
+   ],
+   "judge": "race",
+   "evidence": "dts and devicetree (vim, pygments)",
+   "why": "hardware description notation"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Specman e",
+  "a": null,
+  "b": {
+   "name": "Specman e",
+   "aliases": [
+    "specman"
+   ],
+   "judge": "heisenbug",
+   "evidence": "specman (vim syntax file names)",
+   "why": "verification language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SAS",
+  "a": null,
+  "b": {
+   "name": "SAS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sas (vim and pygments)",
+   "why": "statistical analysis language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stata",
+  "a": null,
+  "b": {
+   "name": "Stata",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stata (vim and pygments)",
+   "why": "statistics scripting language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EViews",
+  "a": null,
+  "b": {
+   "name": "EViews",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eviews (vim syntax file names)",
+   "why": "econometrics language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Maple",
+  "a": null,
+  "b": {
+   "name": "Maple",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "maple (vim and pygments)",
+   "why": "computer algebra language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Maxima",
+  "a": null,
+  "b": {
+   "name": "Maxima",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "maxima (vim and pygments)",
+   "why": "computer algebra language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MuPAD",
+  "a": null,
+  "b": {
+   "name": "MuPAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mupad (vim syntax file names)",
+   "why": "computer algebra language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Macaulay2",
+  "a": null,
+  "b": {
+   "name": "Macaulay2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "macaulay2 (pygments lexers)",
+   "why": "algebraic geometry language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NCAR Command Language",
+  "a": null,
+  "b": {
+   "name": "NCAR Command Language",
+   "aliases": [
+    "NCL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ncl (pygments lexers)",
+   "why": "geoscience scripting language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MEL",
+  "a": null,
+  "b": {
+   "name": "MEL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mel (vim syntax file names)",
+   "why": "Maya scripting language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GDScript",
+  "a": null,
+  "b": {
+   "name": "GDScript",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gdscript (vim and pygments)",
+   "why": "Godot scripting language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Shader Slang",
+  "a": null,
+  "b": {
+   "name": "Shader Slang",
+   "aliases": [
+    "shaderslang"
+   ],
+   "judge": "race",
+   "evidence": "shaderslang (vim syntax file names)",
+   "why": "shading language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DOT language",
+  "a": null,
+  "b": {
+   "name": "DOT language",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dot (vim syntax file names)",
+   "why": "Graphviz graph notation"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "scdoc",
+  "a": null,
+  "b": {
+   "name": "scdoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "scdoc (vim and pygments)",
+   "why": "man page markup"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sisu",
+  "a": null,
+  "b": {
+   "name": "sisu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sisu (vim syntax file names)",
+   "why": "document markup"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WML",
+  "a": null,
+  "b": {
+   "name": "WML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wml (vim syntax file names)",
+   "why": "wireless markup"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "POD",
+  "a": null,
+  "b": {
+   "name": "POD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pod (vim syntax file names)",
+   "why": "Perl documentation markup"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SGML",
+  "a": null,
+  "b": {
+   "name": "SGML",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sgml (vim syntax file names)",
+   "why": "markup metalanguage"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ConTeXt",
+  "a": null,
+  "b": {
+   "name": "ConTeXt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "context (vim syntax file names)",
+   "why": "TeX macro format"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MetaPost",
+  "a": null,
+  "b": {
+   "name": "MetaPost",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mp (vim syntax file names)",
+   "why": "diagram description language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GNU poke",
+  "a": null,
+  "b": {
+   "name": "GNU poke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "poke (vim syntax file names)",
+   "why": "binary data language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Praat",
+  "a": null,
+  "b": {
+   "name": "Praat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "praat (pygments lexers)",
+   "why": "phonetics scripting language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ChucK",
+  "a": null,
+  "b": {
+   "name": "ChucK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chuck (vim syntax file names)",
+   "why": "audio programming language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OmniMark",
+  "a": null,
+  "b": {
+   "name": "OmniMark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "omnimark (vim syntax file names)",
+   "why": "SGML processing language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Natural",
+  "a": null,
+  "b": {
+   "name": "Natural",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "natural (vim syntax file names)",
+   "why": "Software AG 4GL"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenEdge ABL",
+  "a": null,
+  "b": {
+   "name": "OpenEdge ABL",
+   "aliases": [
+    "progress"
+   ],
+   "judge": "heisenbug",
+   "evidence": "progress (vim); openedge (pygments)",
+   "why": "business 4GL"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WinBatch",
+  "a": null,
+  "b": {
+   "name": "WinBatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "winbatch (vim syntax file names)",
+   "why": "Windows automation scripting"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Soong",
+  "a": null,
+  "b": {
+   "name": "Soong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "soong (pygments lexers)",
+   "why": "Android build language"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VHDL",
+  "a": {
+   "name": "VHDL",
+   "aliases": [
+    "VHDL-AMS"
+   ],
+   "judge": "npe",
+   "evidence": "VHDL (source: Hardware description languages)",
+   "why": "standard HDL; VHDL-AMS is a dialect"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SystemVerilog",
+  "a": {
+   "name": "SystemVerilog",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SystemVerilog (source: Hardware description languages)",
+   "why": "IEEE HDL and verification language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SystemC",
+  "a": {
+   "name": "SystemC",
+   "aliases": [
+    "SystemC AMS"
+   ],
+   "judge": "leak",
+   "evidence": "SystemC (source: Hardware description languages)",
+   "why": "IEEE 1666 system-level language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "E verification language",
+  "a": {
+   "name": "E verification language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "E (verification language) (source: Hardware description languages)",
+   "why": "verification language used in chip testbenches"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Advanced Boolean Expression Language",
+  "a": {
+   "name": "Advanced Boolean Expression Language",
+   "aliases": [
+    "ABEL"
+   ],
+   "judge": "race",
+   "evidence": "Advanced Boolean Expression Language (source: Hardware description languages)",
+   "why": "PLD design language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Register transfer notation",
+  "a": {
+   "name": "Register transfer notation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Register transfer notation (source: Hardware description languages)",
+   "why": "notation for register-level hardware"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SpecC",
+  "a": {
+   "name": "SpecC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SpecC (source: Hardware description languages)",
+   "why": "system-level specification language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VerilogCSP",
+  "a": {
+   "name": "VerilogCSP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VerilogCSP (source: Hardware description languages)",
+   "why": "Verilog extension with CSP"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Altera Hardware Description Language",
+  "a": {
+   "name": "Altera Hardware Description Language",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Altera Hardware Description Language (source: Hardware description languages)",
+   "why": "vendor HDL for Altera devices"
+  },
+  "b": {
+   "name": "Altera Hardware Description Language",
+   "aliases": [
+    "AHDL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Altera Hardware Description Language (HDL list)",
+   "why": "Altera PLD language"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HILO HDL",
+  "a": {
+   "name": "HILO HDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HILO HDL (source: Hardware description languages)",
+   "why": "named HDL with its own tooling"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SPARQL",
+  "a": {
+   "name": "SPARQL",
+   "aliases": [
+    "GeoSPARQL",
+    "SPARUL"
+   ],
+   "judge": "race",
+   "evidence": "SPARQL (source: Query languages)",
+   "why": "RDF query language; GeoSPARQL and SPARUL are extensions"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "JSONPath",
+  "a": {
+   "name": "JSONPath",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JSONPath (source: Query languages)",
+   "why": "JSON path query notation"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "XPointer",
+  "a": {
+   "name": "XPointer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XPointer (source: Query languages)",
+   "why": "XML fragment-addressing language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "XSL Formatting Objects",
+  "a": {
+   "name": "XSL Formatting Objects",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "XSL Formatting Objects (source: Query languages)",
+   "why": "XML page-layout vocabulary"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Sawzall",
+  "a": {
+   "name": "Sawzall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sawzall (programming language) (source: Query languages)",
+   "why": "Google log-processing language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Yahoo Query Language",
+  "a": {
+   "name": "Yahoo Query Language",
+   "aliases": [
+    "YQL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yahoo Query Language (source: Query languages)",
+   "why": "Yahoo web-data query language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Jakarta Expression Language",
+  "a": {
+   "name": "Jakarta Expression Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jakarta Expression Language (source: Query languages)",
+   "why": "embedded expression language in Java EE"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OGNL",
+  "a": {
+   "name": "OGNL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OGNL (source: Query languages)",
+   "why": "Struts/OGNL expression language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MVEL",
+  "a": {
+   "name": "MVEL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MVEL (source: Query languages)",
+   "why": "Java-embedded expression language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "QUEL",
+  "a": {
+   "name": "QUEL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QUEL query languages (source: Query languages)",
+   "why": "Ingres query language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Contextual Query Language",
+  "a": {
+   "name": "Contextual Query Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Contextual Query Language (source: Query languages)",
+   "why": "SRU search query language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Graph Query Language",
+  "a": {
+   "name": "Graph Query Language",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Graph Query Language (source: Query languages)",
+   "why": "standardised graph query language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SQLf",
+  "a": {
+   "name": "SQLf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQLf (source: Query languages)",
+   "why": "fuzzy SQL extension"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "StreamSQL",
+  "a": {
+   "name": "StreamSQL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StreamSQL (source: Query languages)",
+   "why": "SQL dialect for stream processing"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Daplex",
+  "a": {
+   "name": "Daplex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Daplex (source: Query languages)",
+   "why": "functional database query language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RAMIS",
+  "a": {
+   "name": "RAMIS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RAMIS (source: Query languages)",
+   "why": "4GL for reporting and analysis"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Work Flow Language",
+  "a": {
+   "name": "Work Flow Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Work Flow Language (source: Query languages)",
+   "why": "workflow orchestration language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ECL",
+  "a": {
+   "name": "ECL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ECL programming language (source: Query languages)",
+   "why": "LexisNexis big-data query language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CSS",
+  "a": {
+   "name": "CSS",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "CSS (source: Query languages / Wikipedia)",
+   "why": "style sheet language, nearly everyone names it"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Computable Document Format",
+  "a": {
+   "name": "Computable Document Format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Computable Document Format (source: Query languages / markup)",
+   "why": "Wolfram document notation"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Standard Generalized Markup Language",
+  "a": {
+   "name": "Standard Generalized Markup Language",
+   "aliases": [
+    "SGML"
+   ],
+   "judge": "leak",
+   "evidence": "Standard Generalized Markup Language (source: Specification languages)",
+   "why": "markup meta-language behind HTML"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Schematron",
+  "a": {
+   "name": "Schematron",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Schematron (source: Specification languages)",
+   "why": "XML rule-based validation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RELAX NG",
+  "a": {
+   "name": "RELAX NG",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RELAX NG (source: Specification languages)",
+   "why": "XML schema language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Edge Side Includes",
+  "a": {
+   "name": "Edge Side Includes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Edge Side Includes (source: Query languages)",
+   "why": "markup for edge caching"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Enterprise Mashup Markup Language",
+  "a": {
+   "name": "Enterprise Mashup Markup Language",
+   "aliases": [
+    "EMML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enterprise Mashup Markup Language (source: Query languages)",
+   "why": "mashup markup language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RTML",
+  "a": {
+   "name": "RTML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RTML (source: Query languages)",
+   "why": "remote telescope control markup"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hewlett-Packard Raster Transfer Language",
+  "a": {
+   "name": "Hewlett-Packard Raster Transfer Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hewlett-Packard Raster Transfer Language (source: Query languages)",
+   "why": "HP raster printing language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ESC/P",
+  "a": {
+   "name": "ESC/P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ESC/P (source: Query languages)",
+   "why": "Epson printer control language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Personal Printer Data Stream",
+  "a": {
+   "name": "Personal Printer Data Stream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Personal Printer Data Stream (source: Query languages)",
+   "why": "IBM printer data stream"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM Intelligent Printer Data Stream",
+  "a": {
+   "name": "IBM Intelligent Printer Data Stream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM Intelligent Printer Data Stream (source: Query languages)",
+   "why": "IBM printer data stream"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Refined Printing Command Stream",
+  "a": {
+   "name": "Refined Printing Command Stream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Refined Printing Command Stream (source: Query languages)",
+   "why": "Canon printer command language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Variable Data Intelligent Postscript Printware",
+  "a": {
+   "name": "Variable Data Intelligent Postscript Printware",
+   "aliases": [
+    "VIPP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Variable Data Intelligent Postscript Printware (source: Query languages)",
+   "why": "IBM variable-data print language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "META II",
+  "a": {
+   "name": "META II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "META II (source: Query languages / Specification)",
+   "why": "syntax-directed compiler language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TREE-META",
+  "a": {
+   "name": "TREE-META",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TREE-META (source: Query languages)",
+   "why": "tree-transforming compiler language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TMG",
+  "a": {
+   "name": "TMG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TMG (language) (source: Query languages)",
+   "why": "early compiler-writing language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Compiler Description Language",
+  "a": {
+   "name": "Compiler Description Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compiler Description Language (source: Query languages)",
+   "why": "language for describing compilers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OMeta",
+  "a": {
+   "name": "OMeta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OMeta (source: Query languages)",
+   "why": "pattern-matching parser language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PLEXIL",
+  "a": {
+   "name": "PLEXIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PLEXIL (source: Query languages)",
+   "why": "NASA plan execution language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Job Control Language",
+  "a": {
+   "name": "Job Control Language",
+   "aliases": [
+    "JCL"
+   ],
+   "judge": "leak",
+   "evidence": "Job Control Language (source: Query languages)",
+   "why": "mainframe batch job control"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DIGITAL Command Language",
+  "a": {
+   "name": "DIGITAL Command Language",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DIGITAL Command Language (source: Query languages)",
+   "why": "OpenVMS command language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CLIST",
+  "a": {
+   "name": "CLIST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLIST (source: Query languages)",
+   "why": "TSO command procedure language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CMS EXEC",
+  "a": {
+   "name": "CMS EXEC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CMS EXEC (source: Query languages)",
+   "why": "IBM VM/CMS command procedures"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "EXEC 2",
+  "a": {
+   "name": "EXEC 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EXEC 2 (source: Query languages)",
+   "why": "early job-control language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TACL",
+  "a": {
+   "name": "TACL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TACL (programming language) (source: Query languages)",
+   "why": "Tandem command language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CMS Pipelines",
+  "a": {
+   "name": "CMS Pipelines",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMS Pipelines (source: Specification languages)",
+   "why": "IBM VM pipeline language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Franca IDL",
+  "a": {
+   "name": "Franca IDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Franca IDL (source: Specification languages)",
+   "why": "automotive interface definition language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Web IDL",
+  "a": {
+   "name": "Web IDL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Web IDL (source: Specification languages)",
+   "why": "Web platform interface language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Binary Format Description language",
+  "a": {
+   "name": "Binary Format Description language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Binary Format Description language (source: Specification languages)",
+   "why": "notation for binary file layouts"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Data Format Description Language",
+  "a": {
+   "name": "Data Format Description Language",
+   "aliases": [
+    "DFDL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Data Format Description Language (source: Specification languages)",
+   "why": "data format description notation"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Extensible Forms Description Language",
+  "a": {
+   "name": "Extensible Forms Description Language",
+   "aliases": [
+    "XFDL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extensible Forms Description Language (source: Specification languages)",
+   "why": "forms description language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TOSCA",
+  "a": {
+   "name": "TOSCA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OASIS TOSCA (source: Specification languages)",
+   "why": "cloud application topology language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ChatScript",
+  "a": {
+   "name": "ChatScript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ChatScript (source: Query languages)",
+   "why": "chatbot scripting language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fuzzy Control Language",
+  "a": {
+   "name": "Fuzzy Control Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fuzzy Control Language (source: Query languages)",
+   "why": "IEC 61131-7 fuzzy control notation"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CycL",
+  "a": {
+   "name": "CycL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CycL (source: Query languages)",
+   "why": "Cyc knowledge representation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F-logic",
+  "a": {
+   "name": "F-logic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F-logic (source: Query languages)",
+   "why": "object-oriented logic language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Prova",
+  "a": {
+   "name": "Prova",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prova (source: Query languages)",
+   "why": "rule-based language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Soufflé",
+  "a": {
+   "name": "Soufflé",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Soufflé (programming language) (source: Query languages)",
+   "why": "Datalog language and compiler"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Vadalog",
+  "a": {
+   "name": "Vadalog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vadalog (source: Query languages)",
+   "why": "Datalog extension for reasoning"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CLIPS",
+  "a": {
+   "name": "CLIPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLIPS (source: Query languages)",
+   "why": "expert system language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PROSE modeling language",
+  "a": {
+   "name": "PROSE modeling language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PROSE modeling language (source: Specification languages)",
+   "why": "modelling language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Petriscript",
+  "a": {
+   "name": "Petriscript",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Petriscript (source: Specification languages)",
+   "why": "scripting for Petri nets"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Prototype Verification System",
+  "a": {
+   "name": "Prototype Verification System",
+   "aliases": [
+    "PVS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Prototype Verification System (source: Specification languages)",
+   "why": "specification and proof language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Z notation",
+  "a": {
+   "name": "Z notation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Z notation (source: Specification languages)",
+   "why": "formal specification notation"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Z++",
+  "a": {
+   "name": "Z++",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Z++ (source: Specification languages)",
+   "why": "object-oriented extension of Z"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "QVT",
+  "a": {
+   "name": "QVT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QVT (source: Specification languages)",
+   "why": "OMG model transformation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ATLAS Transformation Language",
+  "a": {
+   "name": "ATLAS Transformation Language",
+   "aliases": [
+    "ATL"
+   ],
+   "judge": "race",
+   "evidence": "ATLAS Transformation Language (source: Specification languages)",
+   "why": "model transformation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tefkat",
+  "a": {
+   "name": "Tefkat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tefkat (source: Specification languages)",
+   "why": "model transformation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Kermeta",
+  "a": {
+   "name": "Kermeta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kermeta (source: Specification languages)",
+   "why": "metamodelling language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "KM3",
+  "a": {
+   "name": "KM3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KM3 (source: Specification languages)",
+   "why": "metamodelling notation"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Umple",
+  "a": {
+   "name": "Umple",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Umple (source: Specification languages)",
+   "why": "modelling language with code generation"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VIATRA",
+  "a": {
+   "name": "VIATRA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VIATRA (source: Specification languages)",
+   "why": "model query and transformation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Business Process Model and Notation",
+  "a": {
+   "name": "Business Process Model and Notation",
+   "aliases": [
+    "BPMN"
+   ],
+   "judge": "leak",
+   "evidence": "Business Process Model and Notation (source: Specification languages)",
+   "why": "process modelling notation"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "EXPRESS",
+  "a": {
+   "name": "EXPRESS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EXPRESS (data modeling language) (source: Specification languages)",
+   "why": "STEP product-data modelling language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "EAST-ADL",
+  "a": {
+   "name": "EAST-ADL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EAST-ADL (source: Specification languages)",
+   "why": "automotive architecture language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Architecture Analysis & Design Language",
+  "a": {
+   "name": "Architecture Analysis & Design Language",
+   "aliases": [
+    "AADL"
+   ],
+   "judge": "race",
+   "evidence": "Architecture Analysis & Design Language (source: Specification languages)",
+   "why": "embedded architecture language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Interaction Flow Modeling Language",
+  "a": {
+   "name": "Interaction Flow Modeling Language",
+   "aliases": [
+    "IFML"
+   ],
+   "judge": "race",
+   "evidence": "Interaction Flow Modeling Language (source: Specification languages)",
+   "why": "UI interaction modelling language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SIMSCRIPT",
+  "a": {
+   "name": "SIMSCRIPT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SIMSCRIPT (source: Query languages)",
+   "why": "simulation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GPSS",
+  "a": {
+   "name": "GPSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GPSS (source: Query languages)",
+   "why": "simulation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GASP",
+  "a": {
+   "name": "GASP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GASP (simulation language) (source: Query languages)",
+   "why": "simulation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SIMCOS",
+  "a": {
+   "name": "SIMCOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIMCOS (source: Query languages)",
+   "why": "simulation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DYNAMO",
+  "a": {
+   "name": "DYNAMO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DYNAMO (programming language) (source: Query languages)",
+   "why": "system dynamics language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CSMP III",
+  "a": {
+   "name": "CSMP III",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CSMP III (source: Query languages)",
+   "why": "continuous simulation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Advanced Continuous Simulation Language",
+  "a": {
+   "name": "Advanced Continuous Simulation Language",
+   "aliases": [
+    "ACSL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Advanced Continuous Simulation Language (source: Query languages)",
+   "why": "continuous simulation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Stateflow",
+  "a": {
+   "name": "Stateflow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stateflow (source: Query languages)",
+   "why": "Simulink state-chart notation"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Meta-IV",
+  "a": {
+   "name": "Meta-IV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Meta-IV (specification language) (source: Specification languages)",
+   "why": "early VDM specification language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Common Algebraic Specification Language",
+  "a": {
+   "name": "Common Algebraic Specification Language",
+   "aliases": [
+    "CASL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Common Algebraic Specification Language (source: Specification languages)",
+   "why": "algebraic specification language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Extended ML",
+  "a": {
+   "name": "Extended ML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Extended ML (source: Specification languages)",
+   "why": "ML-based specification language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Larch",
+  "a": {
+   "name": "Larch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Larch family (source: Specification languages)",
+   "why": "family of specification languages"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OBJ",
+  "a": {
+   "name": "OBJ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OBJ (programming language) (source: Specification languages)",
+   "why": "algebraic specification language family"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Rigorous Approach to Industrial Software Engineering",
+  "a": {
+   "name": "Rigorous Approach to Industrial Software Engineering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rigorous Approach to Industrial Software Engineering (source: Specification languages)",
+   "why": "RAISE specification language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CO-OPN",
+  "a": {
+   "name": "CO-OPN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CO-OPN (source: Specification languages)",
+   "why": "concurrent object specification language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Metamath",
+  "a": {
+   "name": "Metamath",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Metamath (source: Query languages)",
+   "why": "proof-checking language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Spacecraft command language",
+  "a": {
+   "name": "Spacecraft command language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spacecraft command language (source: Query languages)",
+   "why": "spacecraft operations language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HAL/S",
+  "a": {
+   "name": "HAL/S",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HAL/S (source: Query languages)",
+   "why": "Space Shuttle flight software language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SPICE",
+  "a": {
+   "name": "SPICE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SPICE (source: Query languages)",
+   "why": "circuit netlist simulation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OpenSCAD",
+  "a": {
+   "name": "OpenSCAD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OpenSCAD (source: Query languages)",
+   "why": "CAD scripting language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Geometric Description Language",
+  "a": {
+   "name": "Geometric Description Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geometric Description Language (source: Query languages)",
+   "why": "geometry description language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Design By Numbers",
+  "a": {
+   "name": "Design By Numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Design By Numbers (source: Query languages)",
+   "why": "graphics teaching language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Generative Modelling Language",
+  "a": {
+   "name": "Generative Modelling Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Generative Modelling Language (source: Query languages)",
+   "why": "generative modelling notation"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MetaPost",
+  "a": {
+   "name": "MetaPost",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MetaPost (source: Query languages)",
+   "why": "Metafont-derived diagram language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cadence SKILL",
+  "a": {
+   "name": "Cadence SKILL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cadence SKILL (source: Query languages)",
+   "why": "EDA scripting language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Maya Embedded Language",
+  "a": {
+   "name": "Maya Embedded Language",
+   "aliases": [
+    "MEL"
+   ],
+   "judge": "race",
+   "evidence": "Maya Embedded Language (source: Query languages)",
+   "why": "Autodesk Maya scripting language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "COFFEE",
+  "a": {
+   "name": "COFFEE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COFFEE (Cinema 4D) (source: Query languages)",
+   "why": "Cinema 4D scripting language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Karel",
+  "a": {
+   "name": "Karel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Karel (programming language) (source: Query languages)",
+   "why": "teaching robot language"
+  },
+  "b": {
+   "name": "Karel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Karel (programming language)",
+   "why": "robot teaching language"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HyperTalk",
+  "a": {
+   "name": "HyperTalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HyperTalk (source: Query languages)",
+   "why": "HyperCard scripting language"
+  },
+  "b": {
+   "name": "HyperTalk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HyperTalk (Domain-specific list)",
+   "why": "HyperCard scripting language"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HyperFun",
+  "a": {
+   "name": "HyperFun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HyperFun (source: Query languages)",
+   "why": "hypermedia language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Text Adventure Development System",
+  "a": {
+   "name": "Text Adventure Development System",
+   "aliases": [
+    "TADS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Text Adventure Development System (source: Query languages)",
+   "why": "interactive fiction language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Inform",
+  "a": {
+   "name": "Inform",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inform (source: Query languages)",
+   "why": "interactive fiction language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "StarLogo",
+  "a": {
+   "name": "StarLogo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StarLogo (source: Query languages)",
+   "why": "agent-based modelling language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NetLogo",
+  "a": {
+   "name": "NetLogo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetLogo (source: Query languages)",
+   "why": "agent-based modelling language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ChucK",
+  "a": {
+   "name": "ChucK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ChucK (source: Specification languages)",
+   "why": "audio programming language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Music Macro Language",
+  "a": {
+   "name": "Music Macro Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Music Macro Language (source: Query languages)",
+   "why": "music notation language"
+  },
+  "b": {
+   "name": "Music Macro Language",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Music Macro Language (Domain-specific list)",
+   "why": "music notation language"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MUSIC-N",
+  "a": {
+   "name": "MUSIC-N",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MUSIC-N (source: Query languages)",
+   "why": "music synthesis language family"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nyquist",
+  "a": {
+   "name": "Nyquist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nyquist (programming language) (source: Query languages)",
+   "why": "Lisp-based sound language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BEFLIX",
+  "a": {
+   "name": "BEFLIX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BEFLIX (source: Query languages)",
+   "why": "animation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Attempto Controlled English",
+  "a": {
+   "name": "Attempto Controlled English",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Attempto Controlled English (source: Query languages)",
+   "why": "controlled natural language for specifications"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cryptol",
+  "a": {
+   "name": "Cryptol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cryptol (source: Query languages)",
+   "why": "cryptographic specification language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PILOT",
+  "a": {
+   "name": "PILOT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PILOT (source: Query languages)",
+   "why": "educational dialogue language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IMacros",
+  "a": {
+   "name": "IMacros",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IMacros (source: Query languages)",
+   "why": "browser automation macro language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nessus Attack Scripting Language",
+  "a": {
+   "name": "Nessus Attack Scripting Language",
+   "aliases": [
+    "NASL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nessus Attack Scripting Language (source: Query languages)",
+   "why": "security scanner scripting"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Abbreviated Test Language for All Systems",
+  "a": {
+   "name": "Abbreviated Test Language for All Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Abbreviated Test Language for All Systems (source: Query languages)",
+   "why": "test automation language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DOORS Extension Language",
+  "a": {
+   "name": "DOORS Extension Language",
+   "aliases": [
+    "DXL"
+   ],
+   "judge": "race",
+   "evidence": "DOORS Extension Language (source: Query languages)",
+   "why": "requirements tool scripting language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Net.Data",
+  "a": {
+   "name": "Net.Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Net.Data (source: Query languages)",
+   "why": "IBM web database macro language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ColdFusion Markup Language",
+  "a": {
+   "name": "ColdFusion Markup Language",
+   "aliases": [
+    "CFML",
+    "CFScript"
+   ],
+   "judge": "race",
+   "evidence": "ColdFusion Markup Language (source: Query languages); CFScript (source: Query languages)",
+   "why": "tag-based web language; CFScript is its script syntax"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Clipper",
+  "a": {
+   "name": "Clipper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clipper (programming language) (source: Query languages)",
+   "why": "dBase-family language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DataFlex",
+  "a": {
+   "name": "DataFlex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DataFlex (source: Query languages)",
+   "why": "database application language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Informix-4GL",
+  "a": {
+   "name": "Informix-4GL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Informix-4GL (source: Query languages)",
+   "why": "4GL for Informix"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Forté 4GL",
+  "a": {
+   "name": "Forté 4GL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forté 4GL (source: Query languages)",
+   "why": "4GL for client-server apps"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LINC 4GL",
+  "a": {
+   "name": "LINC 4GL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LINC 4GL (source: Query languages)",
+   "why": "4GL for database reports"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SheerPower4GL",
+  "a": {
+   "name": "SheerPower4GL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SheerPower4GL (source: Query languages)",
+   "why": "4GL for business applications"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "XBase",
+  "a": {
+   "name": "XBase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XBase (source: Query languages)",
+   "why": "dBase language family"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Mark IV",
+  "a": {
+   "name": "Mark IV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mark IV (software) (source: Query languages)",
+   "why": "data-processing report language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Perl Data Language",
+  "a": {
+   "name": "Perl Data Language",
+   "aliases": [
+    "PDL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Perl Data Language (source: Query languages)",
+   "why": "array language for scientific data"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AutoIt",
+  "a": {
+   "name": "AutoIt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AutoIt (source: Query languages)",
+   "why": "Windows automation scripting"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AutoLISP",
+  "a": {
+   "name": "AutoLISP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AutoLISP (source: Query languages)",
+   "why": "AutoCAD scripting language"
+  },
+  "b": {
+   "name": "AutoLISP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AutoLISP (Domain-specific list)",
+   "why": "AutoCAD-embedded Lisp dialect"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "mIRC scripting language",
+  "a": {
+   "name": "mIRC scripting language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIRC scripting language (source: Query languages)",
+   "why": "IRC client scripting"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MIVA Script",
+  "a": {
+   "name": "MIVA Script",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIVA Script (source: Query languages)",
+   "why": "web merchant scripting"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cerner CCL",
+  "a": {
+   "name": "Cerner CCL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cerner CCL (source: Query languages)",
+   "why": "healthcare reporting language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ox",
+  "a": {
+   "name": "Ox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ox (programming language) (source: Query languages)",
+   "why": "econometrics matrix language"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HTML",
+  "a": null,
+  "b": {
+   "name": "HTML",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "markup language nearly everyone names"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "regular expressions",
+  "a": null,
+  "b": {
+   "name": "regular expressions",
+   "aliases": [
+    "regex",
+    "regexp"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "pattern notation everyone meets"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Make",
+  "a": null,
+  "b": {
+   "name": "Make",
+   "aliases": [
+    "GNU Make"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "build-tool language nearly everyone names"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Markdown",
+  "a": null,
+  "b": {
+   "name": "Markdown",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "lightweight markup everyone meets"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Puppet",
+  "a": null,
+  "b": {
+   "name": "Puppet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "configuration DSL many sysadmins know"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nix",
+  "a": null,
+  "b": {
+   "name": "Nix",
+   "aliases": [
+    "Nix expression language"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "package-manager language many know"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Gherkin",
+  "a": null,
+  "b": {
+   "name": "Gherkin",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "BDD specification syntax many know"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "JSX",
+  "a": null,
+  "b": {
+   "name": "JSX",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "embedded UI markup React users know"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "sed",
+  "a": null,
+  "b": {
+   "name": "sed",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Unix stream editor language"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LaTeX",
+  "a": null,
+  "b": {
+   "name": "LaTeX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "typesetting markup specialists know"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "QuakeC",
+  "a": null,
+  "b": {
+   "name": "QuakeC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "QuakeC (Domain-specific list)",
+   "why": "Quake game-logic language"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Pig Latin",
+  "a": null,
+  "b": {
+   "name": "Pig Latin",
+   "aliases": [
+    "Apache Pig"
+   ],
+   "judge": "leak",
+   "evidence": "Apache Pig (Domain-specific list)",
+   "why": "Hadoop dataflow language, specialists"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SVG path syntax",
+  "a": null,
+  "b": {
+   "name": "SVG path syntax",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "path-data notation in SVG"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Halide",
+  "a": null,
+  "b": {
+   "name": "Halide",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "image-processing DSL in C++"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CodeQL",
+  "a": null,
+  "b": {
+   "name": "CodeQL",
+   "aliases": [
+    ".QL"
+   ],
+   "judge": "race",
+   "evidence": ".QL (Query languages list)",
+   "why": "Semmle's code-query language"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "QML",
+  "a": null,
+  "b": {
+   "name": "QML",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Qt declarative UI language"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FAUST",
+  "a": null,
+  "b": {
+   "name": "FAUST",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FAUST (programming language)",
+   "why": "functional audio DSL"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IDL",
+  "a": null,
+  "b": {
+   "name": "IDL",
+   "aliases": [
+    "Interactive Data Language"
+   ],
+   "judge": "race",
+   "evidence": "IDL (programming language)",
+   "why": "data-analysis language, astronomers"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Dhall",
+  "a": null,
+  "b": {
+   "name": "Dhall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "typed configuration language"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PEPA",
+  "a": null,
+  "b": {
+   "name": "PEPA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PEPA (Formal specification languages list)",
+   "why": "performance process algebra"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MCRL2",
+  "a": null,
+  "b": {
+   "name": "MCRL2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MCRL2 (Formal specification languages list)",
+   "why": "process algebra toolset language"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Augmented Backus-Naur Form",
+  "a": null,
+  "b": {
+   "name": "Augmented Backus-Naur Form",
+   "aliases": [
+    "ABNF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "IETF grammar metalanguage"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Jaql",
+  "a": null,
+  "b": {
+   "name": "Jaql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jaql (Query languages list)",
+   "why": "JSON query language"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "EJB QL",
+  "a": null,
+  "b": {
+   "name": "EJB QL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EJB QL (Domain-specific list)",
+   "why": "EJB query language, JPQL's predecessor"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM Business System 12",
+  "a": null,
+  "b": {
+   "name": "IBM Business System 12",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM Business System 12 (Query languages list)",
+   "why": "IBM database query language"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Industrial Variability Modeling Language",
+  "a": {
+   "name": "Industrial Variability Modeling Language",
+   "aliases": [
+    "IVML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "industrial variability modeling language (batch line 53, kernel source, 2 files)",
+   "why": "named variability-modelling language for software product lines; deep internals only"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "TreeDL",
+  "a": null,
+  "b": {
+   "name": "TreeDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TreeDL (Wikipedia DSL category list)",
+   "why": "tree description DSL, obscure"
+  },
+  "batch": "batch-02.txt"
+ }
+]

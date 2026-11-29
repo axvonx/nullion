@@ -1,0 +1,48 @@
+{
+  "x86-cpu-feature-flag": [
+    {
+      "name": "3DNow!",
+      "aliases": [],
+      "judge": "leak",
+      "why": "AMD's 3DNow! SIMD feature flag (batch-00 'X86 architecture' line '3DNow!'); a named capability the CPU reports. The '3DNow' spelling is punctuation-only, so it is not an alias."
+    },
+    {
+      "name": "x87",
+      "aliases": [],
+      "judge": "npe",
+      "confidence": "low",
+      "why": "Batch-00 'X86 architecture' line 'X87'. The x87 FPU is a reported capability (CPUID calls it 'x87 FPU on chip'), but Linux prints it as 'fpu', so it may be a second name for the FPU flag rather than its own entry. Person to decide."
+    },
+    {
+      "name": "SSBD",
+      "aliases": [],
+      "judge": "race",
+      "confidence": "low",
+      "why": "Speculation-control flag named in the scope spec (Speculative Store Bypass Disable). The only batch line is 'Speculative Store Bypass' (the vulnerability article), which is not the flag, so the sourcing is weak. Not aliased to the vulnerability."
+    },
+    {
+      "name": "Hyper-threading",
+      "aliases": [],
+      "judge": "npe",
+      "why": "Batch-00 'X86 architecture' line 'Hyper-threading'. SMT is reported through CPUID (HTT bit), so it is a named capability the CPU reports."
+    },
+    {
+      "name": "CLDEMOTE",
+      "aliases": [],
+      "judge": "race",
+      "why": "Cache-control flag named in the scope spec's paging and cache control sub-kind. Evidence: memory (no source); the batch has no line for it."
+    },
+    {
+      "name": "MOVDIRI",
+      "aliases": [],
+      "judge": "race",
+      "why": "Direct-store flag; the scope spec's race example. Evidence: memory (no source); the batch has no line for it. The instruction shares the flag's name, which the scope allows."
+    },
+    {
+      "name": "WAITPKG",
+      "aliases": [],
+      "judge": "race",
+      "why": "User-mode wait flag named in the scope spec's In list. Evidence: memory (no source); the batch has no line for it."
+    }
+  ]
+}

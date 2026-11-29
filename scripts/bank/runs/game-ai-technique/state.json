@@ -2,12 +2,65 @@
  "id": "game-ai-technique",
  "stages": {
   "plan": {
-   "status": "interrupted",
-   "started": "2026-11-28T19:06:48+00:00",
-   "seconds": 32,
-   "error": "143"
+   "status": "done",
+   "started": "2026-11-28T21:24:45+00:00",
+   "seconds": 66,
+   "finished": "2026-11-28T21:25:51+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T21:25:51+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:25:51+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T21:25:51+00:00",
+   "seconds": 29,
+   "finished": "2026-11-28T21:26:21+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T21:26:21+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:26:21+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T21:26:21+00:00",
+   "seconds": 21,
+   "finished": "2026-11-28T21:26:42+00:00"
+  },
+  "merge": {
+   "status": "failed",
+   "started": "2026-11-28T21:26:42+00:00",
+   "seconds": 0,
+   "error": "game-ai-technique: only 8 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
   }
  },
- "gates": {},
- "warnings": []
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 0, pass B kept 8 of 156 harvested lines"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/game-ai-technique.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 156,
+  "summary": "game-ai-technique: 154 mined lines from 2 sources -> 1 batches in scripts/bank/mined/game-ai-technique"
+ },
+ "filter": [
+  "batch-00.a: 0 kept",
+  "batch-00.b: 8 kept"
+ ],
+ "compare": "game-ai-technique: 0 agreed, 8 disputed (100%) across 1 batches",
+ "escalate": "8 disputes -> 8 kept (0 low-confidence -> Inbox), 0 dropped"
 }

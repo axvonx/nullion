@@ -1,0 +1,26 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py linux-network-interface-type /Users/axvon/nullion/scripts/bank/mined/linux-network-interface-type/final.json /Users/axvon/nullion/scripts/bank/mined/linux-network-interface-type/agreed /Users/axvon/nullion/scripts/bank/mined/linux-network-interface-type/resolved  [0s, exit 0]
+note: gre: batches disagree (npe vs leak); keeping the shallower
+note: batadv: batches disagree (race vs heisenbug); keeping the shallower
+note: xfrm: batches disagree (race vs heisenbug); keeping the shallower
+note: ppp: batches disagree (leak vs npe); keeping the shallower
+linux-network-interface-type: 59 new candidates -> /Users/axvon/nullion/scripts/bank/mined/linux-network-interface-type/final.json; 0 aliases added to bank/os-systems/linux-network-interface-type.md
+
+--- haiku call, 11s, exit 0, prompt 4572 chars, stdout 68 chars
+[15:48:22] {"bitflip": "eql", "womm": ["netdevsim", "plip", "amt"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/linux-network-interface-type/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+linux-network-interface-type: filled 59 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  15:48:23
+   Duration  204ms (transform 58%, tests 22%, import 20%, worker 1%)
+
+

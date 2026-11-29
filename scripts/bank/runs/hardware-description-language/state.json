@@ -1,0 +1,161 @@
+{
+ "id": "hardware-description-language",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T21:44:23+00:00",
+   "seconds": 19,
+   "finished": "2026-11-28T21:44:42+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T21:44:42+00:00",
+   "seconds": 8,
+   "finished": "2026-11-28T21:44:50+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T21:44:50+00:00",
+   "seconds": 71,
+   "finished": "2026-11-28T21:46:01+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T21:46:01+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:46:01+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T21:46:01+00:00",
+   "seconds": 16,
+   "finished": "2026-11-28T21:46:17+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T21:46:17+00:00",
+   "seconds": 15,
+   "finished": "2026-11-28T21:46:32+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T21:46:32+00:00",
+   "seconds": 11,
+   "finished": "2026-11-28T21:46:43+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T21:49:02+00:00",
+   "seconds": 20,
+   "finished": "2026-11-28T21:49:22+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T21:49:22+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:49:22+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T21:49:22+00:00",
+   "seconds": 24,
+   "finished": "2026-11-28T21:49:46+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T21:49:46+00:00",
+   "seconds": 26,
+   "finished": "2026-11-28T21:50:12+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T21:50:12+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:50:12+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 26, pass B kept 22 of 846 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "9/9 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "53/57 real probe answers playable (93%); 0 Inbox-only, 4 added to the Inbox; misses: Veriloggen, Silage, AMPLE, CONLAN (design/recall/hardware-description-language-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "24/58 answers have a verified link (41%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "19/20 sampled answers are members (95%), 17/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/hardware-description-language.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (ELLA; MyHDL, Handel-C, SystemC): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/hardware-description-language.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 846,
+  "summary": "hardware-description-language: 843 mined lines from 4 sources -> 1 batches in scripts/bank/mined/hardware-description-language"
+ },
+ "filter": [
+  "batch-00.a: 26 kept",
+  "batch-00.b: 22 kept"
+ ],
+ "compare": "hardware-description-language: 22 agreed, 4 disputed (15%) across 1 batches",
+ "escalate": "4 disputes -> 4 kept (1 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "ELLA",
+  "womm": [
+   "MyHDL",
+   "Handel-C",
+   "SystemC"
+  ]
+ },
+ "merge": "25 tiered answers, 4 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "hardware-description-language: 9 aliases, 2 new answers, 1 promoted from the Inbox",
+ "recall": {
+  "playable": 53,
+  "real": 57,
+  "inbox_only": 0,
+  "added": 4,
+  "not_members": 3,
+  "report": "design/recall/hardware-description-language-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "24/58 answers linked across 1 categories",
+  "dropped as broken: {}",
+  "7 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/hardware-description-language.md"
+}

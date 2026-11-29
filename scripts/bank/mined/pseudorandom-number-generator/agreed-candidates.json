@@ -1,0 +1,255 @@
+{
+ "pseudorandom-number-generator": [
+  {
+   "name": "Mersenne Twister",
+   "aliases": [
+    "MT19937"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "xorshift",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Linear congruential generator",
+   "aliases": [
+    "JDKRandom",
+    "LCG"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PCG",
+   "aliases": [
+    "Permuted congruential generator",
+    "PCG64"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "xoshiro256**",
+   "aliases": [
+    "xoshiro"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SplitMix",
+   "aliases": [
+    "SplitMix64"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Blum Blum Shub",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Park-Miller minimal standard",
+   "aliases": [
+    "MINSTD"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Lagged Fibonacci generator",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Yarrow",
+   "aliases": [
+    "Yarrow algorithm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Wichmann-Hill",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Threefry",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RANDU",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Philox",
+   "aliases": [
+    "Philox4x32",
+    "Philox4x64"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fortuna",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Middle-square method",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dual EC DRBG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ISAAC",
+   "aliases": [
+    "ISAACRandom"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WELL",
+   "aliases": [
+    "Well equidistributed long-period linear",
+    "Well19937a",
+    "Well512a"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "KISS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tausworthe generator",
+   "aliases": [
+    "taus",
+    "taus113",
+    "taus88"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Combined multiple recursive generator",
+   "aliases": [
+    "CMRG"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RANLUX",
+   "aliases": [
+    "ranlxd",
+    "ranlxs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Borosh-Niederreiter generator",
+   "aliases": [
+    "borosh13"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Coveyou generator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GFSR",
+   "aliases": [
+    "generalized feedback shift register"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R250",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RANMAR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inversive congruential generator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Subtract with carry",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Multiply-with-carry",
+   "aliases": [
+    "Multiply-with-carry pseudorandom number generator",
+    "MWC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MIXMAX",
+   "aliases": [
+    "MIXMAX generator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACORN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Feedback with Carry Shift Registers",
+   "aliases": [
+    "FCSR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Self-shrinking generator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shrinking generator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blum-Micali",
+   "aliases": [
+    "Blum–Micali algorithm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LXM",
+   "aliases": [
+    "L64X128Mix"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Middle-square Weyl sequence",
+   "aliases": [
+    "MSWS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xoroshiro",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

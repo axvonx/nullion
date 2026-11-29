@@ -1,0 +1,109 @@
+[
+ {
+  "name": "Bettercap",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Medusa",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PowerSploit",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Mimikatz",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Metasploit",
+  "aliases": [
+   "Metasploit Framework",
+   "msf"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Immunity Debugger",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "w3af",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Kismet",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Burp Suite",
+  "aliases": [
+   "Burp"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "CrackMapExec",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "American Fuzzy Lop",
+  "aliases": [
+   "AFL"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "tcpdump",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Hashcat",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Angry IP Scanner",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Sliver",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Wapiti",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Empire",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "masscan",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Covenant",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "commix",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

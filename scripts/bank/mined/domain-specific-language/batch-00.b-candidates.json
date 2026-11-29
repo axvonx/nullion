@@ -1,0 +1,947 @@
+{
+ "domain-specific-language": [
+  {
+   "name": "SQL",
+   "aliases": [
+    "plsql",
+    "tsql",
+    "googlesql",
+    "mysql",
+    "postgres",
+    "n1ql",
+    "msql",
+    "sqlhana",
+    "sqloracle",
+    "sqlanywhere",
+    "sqlinformix"
+   ],
+   "judge": "off-by-one",
+   "evidence": "sql (vim syntax file names); dialect names from pygments and vim",
+   "why": "standard query language"
+  },
+  {
+   "name": "regular expressions",
+   "aliases": [
+    "regex"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "pattern notation everyone knows"
+  },
+  {
+   "name": "Make",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "make (vim and pygments syntax names)",
+   "why": "build tool notation"
+  },
+  {
+   "name": "Markdown",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "markdown (vim syntax file names)",
+   "why": "markup notation"
+  },
+  {
+   "name": "HTML",
+   "aliases": [
+    "xhtml"
+   ],
+   "judge": "off-by-one",
+   "evidence": "html and xhtml (vim syntax file names)",
+   "why": "markup standard"
+  },
+  {
+   "name": "Gherkin",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cucumber (vim syntax file); memory (no source)",
+   "why": "BDD specification language"
+  },
+  {
+   "name": "Starlark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bzl (vim syntax file names)",
+   "why": "Bazel build language"
+  },
+  {
+   "name": "Halide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "image pipeline language"
+  },
+  {
+   "name": "Dhall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "typed configuration language"
+  },
+  {
+   "name": "Stan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "_stan_builtins (pygments lexers)",
+   "why": "statistical modelling language"
+  },
+  {
+   "name": "Verilog",
+   "aliases": [
+    "verilogams"
+   ],
+   "judge": "npe",
+   "evidence": "verilog and verilogams (vim syntax file names)",
+   "why": "hardware description language"
+  },
+  {
+   "name": "VHDL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "vhdl (vim syntax file names)",
+   "why": "hardware description language"
+  },
+  {
+   "name": "SystemVerilog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemverilog (vim syntax file names)",
+   "why": "hardware verification language"
+  },
+  {
+   "name": "Esterel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "esterel (vim syntax file names)",
+   "why": "synchronous reactive language"
+  },
+  {
+   "name": "Lua",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lua (vim syntax file names)",
+   "why": "embedded scripting DSL"
+  },
+  {
+   "name": "JSX",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "jsx (pygments lexers)",
+   "why": "React embedded syntax"
+  },
+  {
+   "name": "GraphQL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "graphql (vim syntax file names)",
+   "why": "API query language"
+  },
+  {
+   "name": "XQuery",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "xquery (vim syntax file names)",
+   "why": "XML query language"
+  },
+  {
+   "name": "XSLT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "xslt (vim syntax file names)",
+   "why": "XML transformation language"
+  },
+  {
+   "name": "jq",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "jq (vim syntax file names)",
+   "why": "JSON query language"
+  },
+  {
+   "name": "JMESPath",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "jmespath (pygments lexers)",
+   "why": "JSON query language"
+  },
+  {
+   "name": "JSLT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "jslt (pygments lexers)",
+   "why": "JSON transformation language"
+  },
+  {
+   "name": "PromQL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "promql (pygments lexers)",
+   "why": "Prometheus query language"
+  },
+  {
+   "name": "GSQL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gsql (pygments lexers)",
+   "why": "TigerGraph query language"
+  },
+  {
+   "name": "CodeQL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "codeql (pygments lexers)",
+   "why": "code analysis query language"
+  },
+  {
+   "name": "Kusto Query Language",
+   "aliases": [
+    "kusto"
+   ],
+   "judge": "race",
+   "evidence": "kusto (pygments lexers)",
+   "why": "Azure log query language"
+  },
+  {
+   "name": "DAX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dax (vim and pygments)",
+   "why": "Power BI formula language"
+  },
+  {
+   "name": "Common Expression Language",
+   "aliases": [
+    "CEL"
+   ],
+   "judge": "race",
+   "evidence": "cel (pygments lexers)",
+   "why": "policy expression language"
+  },
+  {
+   "name": "Rego",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rego (vim and pygments)",
+   "why": "OPA policy language"
+  },
+  {
+   "name": "YARA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "yara (pygments lexers)",
+   "why": "malware rule language"
+  },
+  {
+   "name": "Robot Framework",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "robotframework (pygments lexers)",
+   "why": "keyword-driven test language"
+  },
+  {
+   "name": "Sieve",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sieve (vim and pygments)",
+   "why": "mail filtering language"
+  },
+  {
+   "name": "PDDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pddl (pygments lexers)",
+   "why": "planning domain language"
+  },
+  {
+   "name": "Promela",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "promela (vim syntax file names)",
+   "why": "Spin model language"
+  },
+  {
+   "name": "Murphi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "murphi (vim syntax file names)",
+   "why": "model checker language"
+  },
+  {
+   "name": "LOTOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lotos (vim syntax file names)",
+   "why": "formal specification language"
+  },
+  {
+   "name": "SMV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "smv (pygments lexers)",
+   "why": "NuSMV model language"
+  },
+  {
+   "name": "Verifpal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "verifpal (pygments lexers)",
+   "why": "protocol verification language"
+  },
+  {
+   "name": "Chatito",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chatito (vim syntax file names)",
+   "why": "dataset generation DSL"
+  },
+  {
+   "name": "Expect",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "expect (vim syntax file names)",
+   "why": "Tcl-based scripting"
+  },
+  {
+   "name": "Tcl",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "tcl (vim and pygments)",
+   "why": "embedded scripting language"
+  },
+  {
+   "name": "sed",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sed (vim syntax file names)",
+   "why": "stream editing language"
+  },
+  {
+   "name": "AWK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "awk (vim syntax file names)",
+   "why": "text processing language"
+  },
+  {
+   "name": "PostScript",
+   "aliases": [
+    "postscr"
+   ],
+   "judge": "leak",
+   "evidence": "postscr (vim syntax file names)",
+   "why": "page description language"
+  },
+  {
+   "name": "LaTeX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "tex (vim syntax file names)",
+   "why": "typesetting markup"
+  },
+  {
+   "name": "Jsonnet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "jsonnet (pygments lexers)",
+   "why": "JSON templating language"
+  },
+  {
+   "name": "Nix expression language",
+   "aliases": [
+    "nix"
+   ],
+   "judge": "npe",
+   "evidence": "nix (vim and pygments)",
+   "why": "package configuration language"
+  },
+  {
+   "name": "HCL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "hcl (vim syntax file names)",
+   "why": "Terraform configuration language"
+  },
+  {
+   "name": "NGINX configuration",
+   "aliases": [
+    "nginx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nginx (vim syntax file names)",
+   "why": "server configuration notation"
+  },
+  {
+   "name": "VCL",
+   "aliases": [
+    "varnish"
+   ],
+   "judge": "race",
+   "evidence": "varnish (pygments lexers)",
+   "why": "Varnish cache configuration"
+  },
+  {
+   "name": "Meson",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "meson (vim and pygments)",
+   "why": "build system language"
+  },
+  {
+   "name": "Ninja",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ninja (vim syntax file names)",
+   "why": "build file notation"
+  },
+  {
+   "name": "CMake language",
+   "aliases": [
+    "CMake"
+   ],
+   "judge": "leak",
+   "evidence": "cmake (vim syntax file names)",
+   "why": "build system language"
+  },
+  {
+   "name": "BitBake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bitbake (vim and pygments)",
+   "why": "Yocto recipe language"
+  },
+  {
+   "name": "Kconfig",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "kconfig (vim syntax file names)",
+   "why": "Linux configuration language"
+  },
+  {
+   "name": "Device Tree Source",
+   "aliases": [
+    "dts",
+    "devicetree"
+   ],
+   "judge": "race",
+   "evidence": "dts and devicetree (vim, pygments)",
+   "why": "hardware description notation"
+  },
+  {
+   "name": "SDC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sdc (vim syntax file names)",
+   "why": "chip timing constraints"
+  },
+  {
+   "name": "BSDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bsdl (vim syntax file names)",
+   "why": "boundary scan description"
+  },
+  {
+   "name": "Vera",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vera (vim syntax file names)",
+   "why": "hardware verification language"
+  },
+  {
+   "name": "Specman e",
+   "aliases": [
+    "specman"
+   ],
+   "judge": "heisenbug",
+   "evidence": "specman (vim syntax file names)",
+   "why": "verification language"
+  },
+  {
+   "name": "SPICE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "spice (vim and pygments)",
+   "why": "circuit netlist language"
+  },
+  {
+   "name": "AHDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ahdl (vim syntax file names)",
+   "why": "Altera hardware language"
+  },
+  {
+   "name": "ABEL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "abel (vim syntax file names)",
+   "why": "PLD description language"
+  },
+  {
+   "name": "CUPL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cupl (vim syntax file names)",
+   "why": "PLD logic language"
+  },
+  {
+   "name": "AMPL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ampl (vim and pygments)",
+   "why": "mathematical programming language"
+  },
+  {
+   "name": "SAS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sas (vim and pygments)",
+   "why": "statistical analysis language"
+  },
+  {
+   "name": "Stata",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stata (vim and pygments)",
+   "why": "statistics scripting language"
+  },
+  {
+   "name": "gretl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gretl (vim syntax file names)",
+   "why": "econometrics scripting"
+  },
+  {
+   "name": "EViews",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eviews (vim syntax file names)",
+   "why": "econometrics language"
+  },
+  {
+   "name": "Wolfram Language",
+   "aliases": [
+    "mma"
+   ],
+   "judge": "leak",
+   "evidence": "mma (vim syntax file names)",
+   "why": "Mathematica's language"
+  },
+  {
+   "name": "Maple",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "maple (vim and pygments)",
+   "why": "computer algebra language"
+  },
+  {
+   "name": "Maxima",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "maxima (vim and pygments)",
+   "why": "computer algebra language"
+  },
+  {
+   "name": "MuPAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mupad (vim syntax file names)",
+   "why": "computer algebra language"
+  },
+  {
+   "name": "Macaulay2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "macaulay2 (pygments lexers)",
+   "why": "algebraic geometry language"
+  },
+  {
+   "name": "NCAR Command Language",
+   "aliases": [
+    "NCL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ncl (pygments lexers)",
+   "why": "geoscience scripting language"
+  },
+  {
+   "name": "Gnuplot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gnuplot (vim syntax file names)",
+   "why": "plotting language"
+  },
+  {
+   "name": "OpenSCAD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "openscad (vim and pygments)",
+   "why": "CAD scripting language"
+  },
+  {
+   "name": "POV-Ray",
+   "aliases": [
+    "pov"
+   ],
+   "judge": "race",
+   "evidence": "pov (vim syntax file names)",
+   "why": "scene description language"
+  },
+  {
+   "name": "ABC notation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "abc (vim syntax file names)",
+   "why": "music notation"
+  },
+  {
+   "name": "LilyPond",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lilypond (pygments lexers)",
+   "why": "music engraving notation"
+  },
+  {
+   "name": "MEL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mel (vim syntax file names)",
+   "why": "Maya scripting language"
+  },
+  {
+   "name": "GDScript",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gdscript (vim and pygments)",
+   "why": "Godot scripting language"
+  },
+  {
+   "name": "Godot shading language",
+   "aliases": [
+    "gdshader"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gdshader (vim syntax file names)",
+   "why": "game shader language"
+  },
+  {
+   "name": "GLSL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "glsl (vim syntax file names)",
+   "why": "OpenGL shading language"
+  },
+  {
+   "name": "HLSL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "hlsl (vim syntax file names)",
+   "why": "DirectX shading language"
+  },
+  {
+   "name": "WGSL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wgsl (pygments lexers)",
+   "why": "WebGPU shading language"
+  },
+  {
+   "name": "Shader Slang",
+   "aliases": [
+    "shaderslang"
+   ],
+   "judge": "race",
+   "evidence": "shaderslang (vim syntax file names)",
+   "why": "shading language"
+  },
+  {
+   "name": "QML",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "qml (vim and pygments)",
+   "why": "Qt UI language"
+  },
+  {
+   "name": "Mermaid",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mermaid (vim syntax file names)",
+   "why": "diagram notation"
+  },
+  {
+   "name": "DOT language",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dot (vim syntax file names)",
+   "why": "Graphviz graph notation"
+  },
+  {
+   "name": "reStructuredText",
+   "aliases": [
+    "rst"
+   ],
+   "judge": "leak",
+   "evidence": "rst (vim syntax file names)",
+   "why": "Python documentation markup"
+  },
+  {
+   "name": "AsciiDoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "asciidoc (vim syntax file names)",
+   "why": "documentation markup"
+  },
+  {
+   "name": "groff",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "groff (vim syntax file names)",
+   "why": "troff macro language"
+  },
+  {
+   "name": "Texinfo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "texinfo (vim syntax file names)",
+   "why": "GNU documentation markup"
+  },
+  {
+   "name": "DocBook",
+   "aliases": [
+    "docbk",
+    "docbkxml",
+    "docbksgml"
+   ],
+   "judge": "race",
+   "evidence": "docbk, docbkxml, docbksgml (vim syntax file names)",
+   "why": "technical documentation markup"
+  },
+  {
+   "name": "MediaWiki markup",
+   "aliases": [
+    "mediawiki"
+   ],
+   "judge": "race",
+   "evidence": "mediawiki (vim syntax file names)",
+   "why": "wiki markup"
+  },
+  {
+   "name": "Org mode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org (vim syntax file names)",
+   "why": "Emacs markup format"
+  },
+  {
+   "name": "Mallard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mallard (vim syntax file names)",
+   "why": "GNOME documentation markup"
+  },
+  {
+   "name": "scdoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "scdoc (vim and pygments)",
+   "why": "man page markup"
+  },
+  {
+   "name": "sisu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sisu (vim syntax file names)",
+   "why": "document markup"
+  },
+  {
+   "name": "WML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wml (vim syntax file names)",
+   "why": "wireless markup"
+  },
+  {
+   "name": "POD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pod (vim syntax file names)",
+   "why": "Perl documentation markup"
+  },
+  {
+   "name": "SGML",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sgml (vim syntax file names)",
+   "why": "markup metalanguage"
+  },
+  {
+   "name": "ConTeXt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "context (vim syntax file names)",
+   "why": "TeX macro format"
+  },
+  {
+   "name": "Lout",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lout (vim syntax file names)",
+   "why": "typesetting language"
+  },
+  {
+   "name": "METAFONT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mf (vim syntax file names)",
+   "why": "font description language"
+  },
+  {
+   "name": "MetaPost",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mp (vim syntax file names)",
+   "why": "diagram description language"
+  },
+  {
+   "name": "Pic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pic (vim syntax file names)",
+   "why": "troff diagram language"
+  },
+  {
+   "name": "GNU poke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "poke (vim syntax file names)",
+   "why": "binary data language"
+  },
+  {
+   "name": "ABNF",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "abnf (vim syntax file names)",
+   "why": "RFC grammar notation"
+  },
+  {
+   "name": "Praat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "praat (pygments lexers)",
+   "why": "phonetics scripting language"
+  },
+  {
+   "name": "ChucK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chuck (vim syntax file names)",
+   "why": "audio programming language"
+  },
+  {
+   "name": "OmniMark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "omnimark (vim syntax file names)",
+   "why": "SGML processing language"
+  },
+  {
+   "name": "ECL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ecl (pygments lexers)",
+   "why": "HPCC data language"
+  },
+  {
+   "name": "Natural",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "natural (vim syntax file names)",
+   "why": "Software AG 4GL"
+  },
+  {
+   "name": "OpenEdge ABL",
+   "aliases": [
+    "progress"
+   ],
+   "judge": "heisenbug",
+   "evidence": "progress (vim); openedge (pygments)",
+   "why": "business 4GL"
+  },
+  {
+   "name": "LSL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lsl (vim syntax file names)",
+   "why": "Second Life scripting"
+  },
+  {
+   "name": "WinBatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "winbatch (vim syntax file names)",
+   "why": "Windows automation scripting"
+  },
+  {
+   "name": "TableGen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tablegen (pygments lexers)",
+   "why": "LLVM record language"
+  },
+  {
+   "name": "Soong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "soong (pygments lexers)",
+   "why": "Android build language"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Dhall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "cliché obscure config pick"
+  },
+  {
+   "name": "Esterel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "esterel (vim syntax file names)",
+   "why": "cliché obscure reactive pick"
+  },
+  {
+   "name": "Promela",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "promela (vim syntax file names)",
+   "why": "cliché obscure model pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "GNU poke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "poke (vim syntax file names)",
+   "why": "delightful binary-editing DSL"
+  },
+  {
+   "name": "Murphi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "murphi (vim syntax file names)",
+   "why": "delightfully named model checker"
+  },
+  {
+   "name": "Chatito",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chatito (vim syntax file names)",
+   "why": "delightfully obscure chatbot DSL"
+  }
+ ]
+}

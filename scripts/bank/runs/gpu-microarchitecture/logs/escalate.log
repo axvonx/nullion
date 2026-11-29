@@ -1,0 +1,17 @@
+--- gemini via claude:claude-haiku-5-5 call, 36s, exit 0, prompt 4741 chars, stdout 1121 chars
+[15:26:17] Kept 8, low 1, dropped 1. Both files are written to the paths you gave. I could not run the JSON validation step because shell access is disabled in this session. I checked the JSON by hand, so it is worth one `python3 -I -c "import json; json.load(...)"` run on both files.
+
+- **Kept (7 with normal confidence):**
+  - Sea Islands, aliases `CIK`, heisenbug. The batch only has the `cik*` driver files; the name "Sea Islands" comes from memory and the `why` says so.
+  - R500, heisenbug.
+  - CDNA, race. Pass a said npe and pass b said race; I went with race.
+  - RDNA 4, leak.
+  - Feynman, leak. Pass a said heisenbug and pass b said npe, so I took the middle tier.
+  - R420, heisenbug.
+  - R520, heisenbug.
+- **Kept with `confidence: "low"` (1):** Adreno, leak. I'm unsure whether the bare family brand counts or only the numbered generations.
+- **Dropped (1):** Cayman. It is a chip-level codename in the same class as Tahiti, Hawaii and Pitcairn, which the scope puts Out. It is not on the scope's In list.
+
+`resolved-aliases.json` is `{}`, since none of the resolved names bind to an existing bank answer.
+
+

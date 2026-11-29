@@ -1,0 +1,200 @@
+[
+ {
+  "name": "Windows Boot Manager",
+  "a": {
+   "name": "Windows Boot Manager",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Windows Vista-and-later loader (bootmgr)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "systemd-boot",
+  "a": {
+   "name": "systemd-boot",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "formerly gummiboot; UEFI boot manager from the systemd project"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NTLDR",
+  "a": {
+   "name": "NTLDR",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Windows NT through XP loader"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "barebox",
+  "a": {
+   "name": "barebox",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "embedded boot loader, U-Boot's successor project"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Clover",
+  "a": {
+   "name": "Clover",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Hackintosh-era EFI boot manager"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenCore",
+  "a": {
+   "name": "OpenCore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Apple-hardware OpenCore boot manager"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BOOTX",
+  "a": {
+   "name": "BOOTX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "classic Mac OS loader"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Etherboot",
+  "a": {
+   "name": "Etherboot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "early network boot loader, iPXE's ancestor"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "boot0",
+  "a": {
+   "name": "boot0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "FreeBSD first-stage boot loader"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RedBoot",
+  "a": {
+   "name": "RedBoot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "eCos-based embedded boot loader"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "boot2",
+  "a": {
+   "name": "boot2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "FreeBSD second-stage loader"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PXELINUX",
+  "a": {
+   "name": "PXELINUX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "SYSLINUX family network loader"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "trustedgrub2",
+  "a": {
+   "name": "trustedgrub2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "trustedgrub2 (opensuse_leap_15_6)",
+   "why": "TPM-measuring fork of GRUB 2"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "zfsbootmenu",
+  "a": {
+   "name": "zfsbootmenu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sys-boot/zfsbootmenu (liguros_stable)",
+   "why": "boot manager that starts kernels from ZFS"
+  },
+  "b": {
+   "name": "ZFSBootMenu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sys-boot/zfsbootmenu",
+   "why": "ZFS-on-root boot loader"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cromwell",
+  "a": null,
+  "b": {
+   "name": "Cromwell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sys-boot/cromwell-bin",
+   "why": "Xbox boot loader, named project"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "arcboot",
+  "a": null,
+  "b": {
+   "name": "arcboot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t2 base/boot arcboot",
+   "why": "ARC-firmware Linux loader, historical"
+  },
+  "batch": "batch-00.txt"
+ }
+]

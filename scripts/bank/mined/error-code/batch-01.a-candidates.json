@@ -1,0 +1,12 @@
+{
+  "error-code": [
+    {"name": "Parity bit", "aliases": ["odd parity", "even parity"], "judge": "off-by-one", "evidence": "kernel: \"odd parity\" (4), \"even parity\" (3)", "why": "the single parity bit, in its odd and even modes (scope: parity)"},
+    {"name": "CRC-32", "aliases": ["CRC32"], "judge": "off-by-one", "evidence": "kernel: \"crc32 checksum\" (5), \"crc32 code\" (2)", "why": "the standard CRC-32 polynomial, a named CRC (scope examples: off-by-one)"},
+    {"name": "Internet checksum", "aliases": [], "judge": "race", "evidence": "kernel: \"internet checksum\" (2)", "why": "the RFC 1071 ones'-complement checksum, a named checksum (scope examples: race)"},
+    {"name": "Reed-Solomon", "aliases": [], "judge": "npe", "evidence": "kernel: \"reed-solomon code\" (3)", "why": "the algebraic erasure and error-correcting code (scope examples: npe)"},
+    {"name": "CRC-32C", "aliases": ["CRC32C"], "judge": "heisenbug", "evidence": "kernel: \"crc32c checksum\" (2)", "why": "the Castagnoli CRC-32C variant, a named CRC variant (scope examples: heisenbug)"},
+    {"name": "Turbo code", "aliases": [], "judge": "heisenbug", "evidence": "kernel: \"turbo code\" (2)", "why": "the named convolutional-based turbo code (scope examples: heisenbug)"}
+  ],
+  "womm_candidates": ["Turbo code", "CRC-32C", "Reed-Solomon"],
+  "bitflip_candidates": ["Internet checksum", "CRC-32C", "Turbo code"]
+}

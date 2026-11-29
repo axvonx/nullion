@@ -1,0 +1,550 @@
+[
+ {
+  "name": ".text",
+  "aliases": [
+   "text",
+   "text section",
+   ".text section"
+  ],
+  "sub_kind": "standard code and data",
+  "depth": "common"
+ },
+ {
+  "name": ".data",
+  "aliases": [
+   "data",
+   "data section",
+   ".data section"
+  ],
+  "sub_kind": "standard code and data",
+  "depth": "common"
+ },
+ {
+  "name": ".bss",
+  "aliases": [
+   "bss",
+   "bss section"
+  ],
+  "sub_kind": "standard code and data",
+  "depth": "common"
+ },
+ {
+  "name": ".rodata",
+  "aliases": [
+   "rodata",
+   "read-only data",
+   "read only data section"
+  ],
+  "sub_kind": "standard code and data",
+  "depth": "common"
+ },
+ {
+  "name": ".symtab",
+  "aliases": [
+   "symtab",
+   "symbol table",
+   "symbol table section"
+  ],
+  "sub_kind": "symbol and string tables",
+  "depth": "common"
+ },
+ {
+  "name": ".strtab",
+  "aliases": [
+   "strtab",
+   "string table"
+  ],
+  "sub_kind": "symbol and string tables",
+  "depth": "common"
+ },
+ {
+  "name": ".shstrtab",
+  "aliases": [
+   "shstrtab",
+   "section header string table"
+  ],
+  "sub_kind": "symbol and string tables",
+  "depth": "common"
+ },
+ {
+  "name": ".dynamic",
+  "aliases": [
+   "dynamic",
+   "dynamic section"
+  ],
+  "sub_kind": "dynamic linking",
+  "depth": "common"
+ },
+ {
+  "name": ".interp",
+  "aliases": [
+   "interp",
+   "interpreter section"
+  ],
+  "sub_kind": "dynamic linking",
+  "depth": "common"
+ },
+ {
+  "name": ".got",
+  "aliases": [
+   "GOT",
+   "global offset table"
+  ],
+  "sub_kind": "relocation",
+  "depth": "common"
+ },
+ {
+  "name": ".plt",
+  "aliases": [
+   "PLT",
+   "procedure linkage table"
+  ],
+  "sub_kind": "relocation",
+  "depth": "common"
+ },
+ {
+  "name": ".init",
+  "aliases": [
+   "init",
+   "init section"
+  ],
+  "sub_kind": "constructors and destructors",
+  "depth": "common"
+ },
+ {
+  "name": ".fini",
+  "aliases": [
+   "fini",
+   "fini section"
+  ],
+  "sub_kind": "constructors and destructors",
+  "depth": "common"
+ },
+ {
+  "name": ".eh_frame",
+  "aliases": [
+   "eh_frame",
+   "exception frame"
+  ],
+  "sub_kind": "unwinding and debug",
+  "depth": "common"
+ },
+ {
+  "name": ".comment",
+  "aliases": [
+   "comment",
+   "comment section"
+  ],
+  "sub_kind": "toolchain and security markers",
+  "depth": "common"
+ },
+ {
+  "name": ".dynsym",
+  "aliases": [
+   "dynsym",
+   "dynamic symbol table"
+  ],
+  "sub_kind": "symbol and string tables",
+  "depth": "mid"
+ },
+ {
+  "name": ".dynstr",
+  "aliases": [
+   "dynstr",
+   "dynamic string table"
+  ],
+  "sub_kind": "symbol and string tables",
+  "depth": "mid"
+ },
+ {
+  "name": ".rela.dyn",
+  "aliases": [
+   "rela.dyn",
+   "rela dyn"
+  ],
+  "sub_kind": "relocation",
+  "depth": "mid"
+ },
+ {
+  "name": ".rela.plt",
+  "aliases": [
+   "rela.plt",
+   "rela plt"
+  ],
+  "sub_kind": "relocation",
+  "depth": "mid"
+ },
+ {
+  "name": ".got.plt",
+  "aliases": [
+   "got.plt",
+   "GOT PLT"
+  ],
+  "sub_kind": "relocation",
+  "depth": "mid"
+ },
+ {
+  "name": ".gnu.hash",
+  "aliases": [
+   "gnu.hash",
+   "GNU hash table"
+  ],
+  "sub_kind": "dynamic linking",
+  "depth": "mid"
+ },
+ {
+  "name": ".hash",
+  "aliases": [
+   "hash table",
+   "SysV hash table"
+  ],
+  "sub_kind": "dynamic linking",
+  "depth": "mid"
+ },
+ {
+  "name": ".gnu.version",
+  "aliases": [
+   "gnu.version",
+   "symbol versioning section"
+  ],
+  "sub_kind": "dynamic linking",
+  "depth": "mid"
+ },
+ {
+  "name": ".gnu.version_r",
+  "aliases": [
+   "gnu.version_r",
+   "version needed section"
+  ],
+  "sub_kind": "dynamic linking",
+  "depth": "mid"
+ },
+ {
+  "name": ".eh_frame_hdr",
+  "aliases": [
+   "eh_frame_hdr",
+   "eh frame header"
+  ],
+  "sub_kind": "unwinding and debug",
+  "depth": "mid"
+ },
+ {
+  "name": ".debug_info",
+  "aliases": [
+   "debug_info",
+   "DWARF info"
+  ],
+  "sub_kind": "unwinding and debug",
+  "depth": "mid"
+ },
+ {
+  "name": ".debug_line",
+  "aliases": [
+   "debug_line",
+   "DWARF line table"
+  ],
+  "sub_kind": "unwinding and debug",
+  "depth": "mid"
+ },
+ {
+  "name": ".init_array",
+  "aliases": [
+   "init_array",
+   "init array"
+  ],
+  "sub_kind": "constructors and destructors",
+  "depth": "mid"
+ },
+ {
+  "name": ".fini_array",
+  "aliases": [
+   "fini_array",
+   "fini array"
+  ],
+  "sub_kind": "constructors and destructors",
+  "depth": "mid"
+ },
+ {
+  "name": ".tdata",
+  "aliases": [
+   "tdata",
+   "thread-local data"
+  ],
+  "sub_kind": "thread-local storage",
+  "depth": "mid"
+ },
+ {
+  "name": ".tbss",
+  "aliases": [
+   "tbss",
+   "thread-local bss"
+  ],
+  "sub_kind": "thread-local storage",
+  "depth": "mid"
+ },
+ {
+  "name": ".note.gnu.build-id",
+  "aliases": [
+   "build-id",
+   "gnu build id",
+   "note.gnu.build-id"
+  ],
+  "sub_kind": "toolchain and security markers",
+  "depth": "mid"
+ },
+ {
+  "name": ".note.GNU-stack",
+  "aliases": [
+   "GNU-stack",
+   "note.GNU-stack"
+  ],
+  "sub_kind": "toolchain and security markers",
+  "depth": "mid"
+ },
+ {
+  "name": ".note.gnu.property",
+  "aliases": [
+   "gnu.property",
+   "note.gnu.property"
+  ],
+  "sub_kind": "toolchain and security markers",
+  "depth": "mid"
+ },
+ {
+  "name": ".rodata.str1.1",
+  "aliases": [
+   "rodata.str1.1",
+   "mergeable strings"
+  ],
+  "sub_kind": "standard code and data",
+  "depth": "mid"
+ },
+ {
+  "name": ".debug_str",
+  "aliases": [
+   "debug_str",
+   "DWARF string table"
+  ],
+  "sub_kind": "unwinding and debug",
+  "depth": "deep"
+ },
+ {
+  "name": ".rel.dyn",
+  "aliases": [
+   "rel.dyn",
+   "rel dyn"
+  ],
+  "sub_kind": "relocation",
+  "depth": "deep"
+ },
+ {
+  "name": ".rela.text",
+  "aliases": [
+   "rela.text",
+   "relocations for text"
+  ],
+  "sub_kind": "relocation",
+  "depth": "deep"
+ },
+ {
+  "name": ".rel.plt",
+  "aliases": [
+   "rel.plt",
+   "rel plt"
+  ],
+  "sub_kind": "relocation",
+  "depth": "deep"
+ },
+ {
+  "name": ".plt.got",
+  "aliases": [
+   "plt.got",
+   "PLT GOT"
+  ],
+  "sub_kind": "relocation",
+  "depth": "deep"
+ },
+ {
+  "name": ".stab",
+  "aliases": [
+   "stab",
+   "stabs debug section"
+  ],
+  "sub_kind": "unwinding and debug",
+  "depth": "deep"
+ },
+ {
+  "name": ".debug_abbrev",
+  "aliases": [
+   "debug_abbrev",
+   "DWARF abbreviations"
+  ],
+  "sub_kind": "unwinding and debug",
+  "depth": "deep"
+ },
+ {
+  "name": ".debug_aranges",
+  "aliases": [
+   "debug_aranges",
+   "DWARF address ranges"
+  ],
+  "sub_kind": "unwinding and debug",
+  "depth": "deep"
+ },
+ {
+  "name": ".debug_ranges",
+  "aliases": [
+   "debug_ranges",
+   "DWARF ranges"
+  ],
+  "sub_kind": "unwinding and debug",
+  "depth": "deep"
+ },
+ {
+  "name": ".debug_frame",
+  "aliases": [
+   "debug_frame",
+   "DWARF call frame information"
+  ],
+  "sub_kind": "unwinding and debug",
+  "depth": "deep"
+ },
+ {
+  "name": ".gcc_except_table",
+  "aliases": [
+   "gcc_except_table",
+   "LSDA",
+   "exception table"
+  ],
+  "sub_kind": "unwinding and debug",
+  "depth": "deep"
+ },
+ {
+  "name": ".ctors",
+  "aliases": [
+   "ctors",
+   "constructor table"
+  ],
+  "sub_kind": "constructors and destructors",
+  "depth": "deep"
+ },
+ {
+  "name": ".dtors",
+  "aliases": [
+   "dtors",
+   "destructor table"
+  ],
+  "sub_kind": "constructors and destructors",
+  "depth": "deep"
+ },
+ {
+  "name": ".tm_clone_table",
+  "aliases": [
+   "tm_clone_table",
+   "transactional memory clone table"
+  ],
+  "sub_kind": "thread-local storage",
+  "depth": "deep"
+ },
+ {
+  "name": "__ksymtab",
+  "aliases": [
+   "ksymtab",
+   "kernel symbol table"
+  ],
+  "sub_kind": "Linux kernel and module",
+  "depth": "deep"
+ },
+ {
+  "name": "__param",
+  "aliases": [
+   "param section",
+   "kernel module parameters"
+  ],
+  "sub_kind": "Linux kernel and module",
+  "depth": "deep"
+ },
+ {
+  "name": "__ex_table",
+  "aliases": [
+   "ex_table",
+   "exception table kernel"
+  ],
+  "sub_kind": "Linux kernel and module",
+  "depth": "deep"
+ },
+ {
+  "name": ".modinfo",
+  "aliases": [
+   "modinfo",
+   "module info section"
+  ],
+  "sub_kind": "Linux kernel and module",
+  "depth": "deep"
+ },
+ {
+  "name": ".init.text",
+  "aliases": [
+   "init.text",
+   "kernel init text"
+  ],
+  "sub_kind": "Linux kernel and module",
+  "depth": "deep"
+ },
+ {
+  "name": ".note.Linux",
+  "aliases": [
+   "note.Linux",
+   "Linux note section"
+  ],
+  "sub_kind": "Linux kernel and module",
+  "depth": "deep"
+ },
+ {
+  "name": ".data..percpu",
+  "aliases": [
+   "data..percpu",
+   "percpu data",
+   "percpu section"
+  ],
+  "sub_kind": "Linux kernel and module",
+  "depth": "deep"
+ },
+ {
+  "name": ".gnu.linkonce.this_module",
+  "aliases": [
+   "gnu.linkonce.this_module",
+   "this_module section"
+  ],
+  "sub_kind": "Linux kernel and module",
+  "depth": "deep"
+ },
+ {
+  "name": ".note.ABI-tag",
+  "aliases": [
+   "ABI-tag",
+   "note.ABI-tag",
+   "ABI tag note"
+  ],
+  "sub_kind": "toolchain and security markers",
+  "depth": "deep"
+ },
+ {
+  "name": ".note.stapsdt",
+  "aliases": [
+   "stapsdt",
+   "SystemTap SDT notes"
+  ],
+  "sub_kind": "toolchain and security markers",
+  "depth": "deep"
+ },
+ {
+  "name": ".gnu_debuglink",
+  "aliases": [
+   "gnu_debuglink",
+   "debuglink section"
+  ],
+  "sub_kind": "toolchain and security markers",
+  "depth": "deep"
+ }
+]

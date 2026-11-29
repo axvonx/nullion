@@ -1,0 +1,25 @@
+--- haiku call, 23s, exit 0, prompt 4687 chars, stdout 2617 chars
+: "Atom", "aliases": ["Atom Syndication Format", "Atom feed format"], "tier": "npe"},
+  {"name": "RTF", "aliases": ["Rich Text Format"], "tier": "npe"},
+  {"name": "RSS", "aliases": ["Really Simple Syndication", "Rich Site Summary"], "tier": "npe"},
+  {"name": "wikitext", "aliases": ["MediaWiki markup", "MediaWiki wikitext", "Wiki markup", "wiki markup"], "tier": "npe"},
+  {"name": "Org-mode", "aliases": ["Org mode", "Org markup", "Org-mode markup"], "tier": "npe"},
+  {"name": "DocBook", "aliases": ["DocBook XML", "Docbook"], "tier": "npe"},
+  {"name": "DITA", "aliases": ["Darwin Information Typing Architecture"], "tier": "npe"},
+  {"name": "TEI", "aliases": ["Text Encoding Initiative", "TEI XML"], "tier": "npe"},
+  {"name": "troff", "aliases": ["roff", "Troff"], "tier": "npe"},
+  {"name": "nroff", "aliases": ["Nroff"], "tier": "npe"},
+  {"name": "Texinfo", "aliases": ["GNU Texinfo", "texinfo"], "tier": "npe"},
+  {"name": "MathML", "aliases": ["Mathematical Markup Language"], "tier": "npe"},
+  {"name": "XAML", "aliases": ["Extensible Application Markup Language"], "tier": "npe"},
+  {"name": "POD", "aliases": ["Plain Old Documentation", "Perl POD"], "tier": "npe"},
+  {"name": "Gemtext", "aliases": ["gemtext", "Gemini text", "Gemini markup"], "tier": "npe"},
+  {"name": "XUL", "aliases": ["XML User Interface Language"], "tier": "npe"},
+  {"name": "Creole", "aliases": ["WikiCreole", "Wiki Creole"], "tier": "npe"},
+  {"name": "MusicXML", "aliases": ["Music XML"], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py markup-language  [0s, exit 0]
+markup-language: 29 aliases, 2 new answers, 0 promoted from the Inbox; skipped: troff (its names match 2 different answers)
+

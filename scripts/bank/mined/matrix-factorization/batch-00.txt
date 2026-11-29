@@ -1,0 +1,621 @@
+## source: scikit-learn/scikit-learn/sklearn/decomposition (file names)
+__init__
+_base
+_cdnmf_fast
+_dict_learning
+_factor_analysis
+_fastica
+_incremental_pca
+_kernel_pca
+_lda
+_nmf
+_online_lda_fast
+_pca
+_sparse_pca
+_truncated_svd
+meson
+## source: mlpack/mlpack/src/mlpack/methods (dir names)
+adaboost
+amf
+ann
+approx_kfn
+bayesian_linear_regression
+bias_svd
+block_krylov_svd
+cf
+dbscan
+decision_tree
+det
+emst
+fastmks
+gmm
+hmm
+hoeffding_trees
+kde
+kernel_pca
+kmeans
+lars
+linear_regression
+linear_svm
+lmnn
+local_coordinate_coding
+logistic_regression
+lsh
+matrix_completion
+mean_shift
+naive_bayes
+nca
+neighbor_search
+nmf
+nystroem_method
+pca
+perceptron
+preprocess
+quic_svd
+radical
+random_forest
+randomized_svd
+range_search
+rann
+regularized_svd
+reinforcement_learning
+softmax_regression
+sparse_autoencoder
+sparse_coding
+svdplusplus
+xgboost
+## source: Wikipedia Category:Matrix decompositions (article titles)
+Block LU decomposition
+CUR matrix approximation
+Cholesky decomposition
+Complete orthogonal decomposition
+Crout matrix decomposition
+Dynamic mode decomposition
+Eigendecomposition of a matrix
+Eigenvalues and eigenvectors
+Ervand Kogbetliantz
+Gene H. Golub
+Generalized singular value decomposition
+Interpolative decomposition
+Jordan normal form
+Jordan–Chevalley decomposition
+LU decomposition
+Lifting scheme
+Matrix decomposition
+Modes of variation
+Moore–Penrose inverse
+Normal mode
+Orthogonal Procrustes problem
+Polar decomposition
+Polynomial matrix spectral factorization
+Principal component analysis
+QR decomposition
+RRQR factorization
+Rank factorization
+Robust principal component analysis
+Schmidt decomposition
+Schur decomposition
+Singular value
+Singular value decomposition
+Spatial Analysis of Principal Components
+Spectral theorem
+Symbolic Cholesky decomposition
+Two-dimensional singular-value decomposition
+Weyr canonical form
+## source: Wikipedia Category:Matrix theory (article titles)
+Adjacency matrix
+Adjugate matrix
+Albrecht Dürer's magic square
+Algebraic Riccati equation
+Alternant matrix
+Alternating sign matrix
+Aluthge transform
+Amitsur–Levitzki theorem
+Analytic function of a matrix
+Annihilating polynomial
+Anti-diagonal matrix
+Antieigenvalue theory
+Antisymmetrizer
+Arrowhead matrix
+Augmented matrix
+BLOSUM
+Balanced matrix
+Bareiss algorithm
+Bartels–Stewart algorithm
+Bell triangle
+Bendixson's inequality
+Berezinian
+Bernoulli's triangle
+Bicomplex number
+Bidiagonalization
+Binomial coefficient
+Birkhoff algorithm
+Birkhoff factorization
+Birkhoff polytope
+Bisymmetric matrix
+Block LU decomposition
+Block matrix
+Block matrix pseudoinverse
+Block reflector
+Bohemian matrices
+Boolean matrix
+Boustrophedon transform
+Brahmagupta polynomials
+Brandt matrix
+Brouwer's conjecture
+Butson-type Hadamard matrix
+Bézout matrix
+CUR matrix approximation
+Cabibbo–Kobayashi–Maskawa matrix
+Capelli's identity
+Cartan matrix
+Catalan's triangle
+Cauchy matrix
+Cauchy–Binet formula
+Cayley–Hamilton theorem
+Cayley–Menger determinant
+Centering matrix
+Central groupoid
+Centrosymmetric matrix
+Change of basis
+Cholesky decomposition
+Circulant matrix
+Column groups and row groups
+Community matrix
+Commutation matrix
+Commuting matrices
+Companion matrix
+Comparison matrix
+Complete orthogonal decomposition
+Completely-S matrix
+Complex Hadamard matrix
+Compound matrix
+Computational complexity of matrix multiplication
+Computing the permanent
+Condition number
+Conductance (graph theory)
+Conference matrix
+Conformable matrix
+Conjugate transpose
+Constrained generalized inverse
+Continuant (mathematics)
+Convergent matrix
+Copositive matrix
+Corner transfer matrix
+Covariance matrix
+Cracovian
+Cramer's rule
+Cross Gramian
+Cross-correlation matrix
+Cross-covariance matrix
+Crout matrix decomposition
+Crouzeix's conjecture
+Cuthill–McKee algorithm
+DE-9IM
+DFT matrix
+Decomposition matrix
+Defective matrix
+Definite matrix
+Degree matrix
+Delannoy number
+Density matrix embedding theory
+Derivative of the exponential map
+Design matrix
+Determinant
+Determinantal conjecture
+Diagonal matrix
+Diagonalizable matrix
+Diagonally dominant matrix
+Dieudonné determinant
+Discriminant
+Distance geometry
+Distance matrix
+Dodgson condensation
+Doubly stochastic matrix
+Drazin inverse
+Dudley triangle
+Duplication and elimination matrices
+Dynamic mode decomposition
+EP matrix
+Eigendecomposition of a matrix
+Eigenoperator
+Eigenvalues and eigenvectors
+Eigenvalues and eigenvectors of the second derivative
+Euclidean distance matrix
+Eulerian number
+Exchange matrix
+Faddeev–LeVerrier algorithm
+Fibonomial coefficient
+Fischer's inequality
+Floyd's triangle
+Fock matrix
+Fredholm determinant
+Freivalds' algorithm
+Frobenius covariant
+Frobenius determinant theorem
+Frobenius inner product
+Frobenius matrix
+Frobenius normal form
+Functional determinant
+Fundamental matrix (linear differential equation)
+Fuzzy associative matrix
+G-matrix
+GCD matrix
+Gamma matrices
+Gell-Mann matrices
+Generalized eigenvector
+Generalized inverse
+Generalized permutation matrix
+Gershgorin circle theorem
+Gilbreath's conjecture
+Givens rotation
+Golden–Thompson inequality
+Gram matrix
+Green's matrix
+Grothendieck trace theorem
+H-matrix (iterative method)
+Hadamard matrix
+Hadamard product (matrices)
+Hadamard variation formula
+Hadamard's inequality
+Hadamard's maximal determinant problem
+Hamiltonian matrix
+Hankel matrix
+Hasse–Witt matrix
+Haynsworth inertia additivity formula
+Hermite normal form
+Hermitian matrix
+Hessenberg matrix
+Hessian automatic differentiation
+Hessian matrix
+Hierarchical matrix
+Higher spin alternating sign matrix
+Higher-dimensional gamma matrices
+Hilbert matrix
+Hilbert–Carleman determinant
+Hollow matrix
+Hosoya's triangle
+Householder transformation
+Howell normal form
+Hurwitz determinant
+Hurwitz-stable matrix
+Hyperoctahedral group
+Idempotent matrix
+Identity matrix
+Immanant
+Incidence matrix
+Integer matrix
+International Linear Algebra Society
+Interpolative decomposition
+Invertible matrix
+Involutory matrix
+Irregular matrix
+Jabotinsky matrix
+Jacket matrix
+Jacobi's formula
+Jacobian matrix and determinant
+Jones calculus
+Jordan matrix
+Jordan normal form
+Jordan–Chevalley decomposition
+Kernel (linear algebra)
+Khatri–Rao product
+Krawtchouk matrices
+Kronecker product
+Kronecker sum of discrete Laplacians
+L-matrix
+LU decomposition
+Lah number
+Laplace expansion
+Laplacian matrix
+Lehmer matrix
+Leibniz formula for determinants
+Leibniz harmonic triangle
+Leslie matrix
+Levinson recursion
+Lie product formula
+Lifting scheme
+Linear group
+Loewner order
+Logarithm of a matrix
+Logarithmic norm
+Logical matrix
+Lozanić's triangle
+M-matrix
+Magic square
+Maillet's determinant
+Main diagonal
+Manin matrix
+Matrix (mathematics)
+Matrix analysis
+Matrix calculus
+Matrix chain multiplication
+Matrix completion
+Matrix congruence
+Matrix consimilarity
+Matrix decomposition
+Matrix determinant lemma
+Matrix difference equation
+Matrix equivalence
+Matrix exponential
+Matrix mortality problem
+Matrix multiplication
+Matrix multiplication algorithm
+Matrix of ones
+Matrix polynomial
+Matrix regularization
+Matrix representation
+Matrix ring
+Matrix sign function
+Matrix similarity
+Matrix splitting
+Methods of matrix inversion
+Metzler matrix
+Minimal polynomial (linear algebra)
+Minimum degree algorithm
+Minor (linear algebra)
+Modal matrix
+Modes of variation
+Moment matrix
+Monotone matrix
+Moore determinant of a Hermitian matrix
+Moore matrix
+Moore–Penrose inverse
+Mueller calculus
+Mutual coherence (linear algebra)
+Narayana number
+Nekrasov matrix
+Next-generation matrix
+Nilpotent matrix
+Non-negative matrix factorization
+Nonnegative matrix
+Normal matrix
+Nullity theorem
+Numerical range
+Operator monotone function
+Orbital overlap
+Orthogonal Procrustes problem
+Orthogonal matrix
+Orthostochastic matrix
+P-matrix
+Packed storage matrix
+Paley construction
+Parry–Sullivan invariant
+Partial inverse of a matrix
+Pascal matrix
+Pascal's pyramid
+Pascal's triangle
+Pauli matrices
+Perfect matrix
+Permanent (mathematics)
+Permutation matrix
+Perron–Frobenius theorem
+Persymmetric matrix
+Pfaffian
+Plücker matrix
+Poincaré separation theorem
+Polar decomposition
+Polar sine
+Polyconvex function
+Polynomial matrix
+Polynomial matrix spectral factorization
+Principal component analysis
+Productive matrix
+Projection matrix
+Pseudo-determinant
+Q-matrix
+QR decomposition
+Quasideterminant
+Quaternionic matrix
+Quincunx matrix
+R-matrix
+RRQR factorization
+Random band matrix
+Rank factorization
+Redheffer matrix
+Redheffer star product
+Reducing subspace
+Regular Hadamard matrix
+Rencontres numbers
+Resultant
+Robust principal component analysis
+Rosenbrock system matrix
+Rotation matrix
+Rouché–Capelli theorem
+Routh–Hurwitz matrix
+Row and column spaces
+Row and column vectors
+Row echelon form
+Row equivalence
+Rule of Sarrus
+Ryser's conjecture on circulant Hadamard matrices
+S-matrix
+SMAWK algorithm
+Sample mean and covariance
+Scatter matrix
+Schur decomposition
+Schur product theorem
+Schur–Horn theorem
+Seidel adjacency matrix
+Semi-orthogonal matrix
+Sherman–Morrison formula
+Shift matrix
+Signature matrix
+Singmaster's conjecture
+Singular matrix
+Singular value decomposition
+Sinkhorn's theorem
+Skew-Hamiltonian matrix
+Skew-Hermitian matrix
+Skew-symmetric matrix
+Slater determinant
+Smith normal form
+Spark (mathematics)
+Sparse graph code
+Spatial Analysis of Principal Components
+Specht's theorem
+Spectral abscissa
+Spectral theorem
+Spectrum of a matrix
+Spread of a matrix
+Square matrix
+Square root of a 2 by 2 matrix
+Square root of a matrix
+State-transition matrix
+Stieltjes matrix
+Stirling numbers of the first kind
+Stirling numbers of the second kind
+Stochastic matrix
+Substitution matrix
+Supermatrix
+Supnick matrix
+Sylvester equation
+Sylvester matrix
+Sylvester's criterion
+Sylvester's determinant identity
+Sylvester's formula
+Sylvester's law of inertia
+Symbolic Cholesky decomposition
+Symmetric matrix
+Symplectic matrix
+Szegő limit theorems
+Toeplitz matrix
+Total active reflection coefficient
+Totally positive matrix
+Trace (linear algebra)
+Trace diagram
+Trace inequality
+Transfer function matrix
+Transformation matrix
+Transition-rate matrix
+Transpose
+Transpositions matrix
+Triangle of partition numbers
+Triangular array
+Triangular matrix
+Trifocal tensor
+Trigonometric functions of matrices
+Trinomial triangle
+Tutte matrix
+UK Molecular R-matrix Codes
+Unimodular matrix
+Unimodular polynomial matrix
+Unipotent
+Unistochastic matrix
+Unitary matrix
+Vandermonde matrix
+Variation diminishing property
+Vectorization (mathematics)
+Volume form
+WAIFW matrix
+Walsh matrix
+Weakly chained diagonally dominant matrix
+Weighing matrix
+Weinstein–Aronszajn identity
+Weyl–Brauer matrices
+Weyr canonical form
+Whitehead's lemma
+Wigner D-matrix
+Wilkinson matrix
+Williamson theorem
+Wilson matrix
+Woodbury matrix identity
+Workshop on Numerical Ranges and Numerical Radii
+Wronskian
+Wythoff array
+Z-matrix (mathematics)
+Zero matrix
+## source: Wikipedia Category:Spectral theory (article titles)
+Almost Mathieu operator
+Alon–Boppana bound
+Bauer–Fike theorem
+Birman–Schwinger principle
+Bochner's theorem (orthogonal polynomials)
+Decomposition of spectrum (functional analysis)
+Dirac spectrum
+Dirichlet eigenvalue
+Discrete spectrum (mathematics)
+Essential spectrum
+Fractional Chebyshev collocation method
+Fredholm theory
+Hearing the shape of a drum
+Heat kernel
+Isospectral
+Krein–Rutman theorem
+Kreiss matrix theorem
+Kuznetsov trace formula
+Lax pair
+Limiting absorption principle
+Limiting amplitude principle
+Min-max theorem
+Multi-spectral phase coherence
+Numerical range
+Polyakov formula
+Projection-valued measure
+Proto-value function
+Pseudospectrum
+Quaternionic eigenvalue problem
+Ramanujan graph
+Rayleigh–Faber–Krahn inequality
+Riesz projector
+Rigged Hilbert space
+Schur–Horn theorem
+Selberg zeta function
+Spectral abscissa
+Spectral asymmetry
+Spectral gap
+Spectral geometry
+Spectral graph theory
+Spectral radius
+Spectral theorem
+Spectral theory
+Spectral theory of compact operators
+Spectral theory of normal C*-algebras
+Spectral theory of ordinary differential equations
+Spectrum (functional analysis)
+Spectrum of a C*-algebra
+Starlike tree
+Sturm–Liouville theory
+Superstrong approximation
+Transfer operator
+Transform theory
+Weyl law
+## source: kernel (head nouns: decomposition, factorization, factorisation, reduction)
+     8  ICMPV6_MGM_REDUCTION
+     5  noise reduction
+     5  canonical decomposition
+     4  cwnd reduction
+     3  tcp_in_cwnd_reduction
+     3  window reduction
+     3  power reduction
+     2  tcp_cwnd_reduction
+     2  algorithmic decomposition
+     2  done decomposition
+     2  empty decomposition
+     2  hangul decomposition
+     2  legacy decomposition
+     2  significant reduction
+     2  performance reduction
+     2  slight reduction
+     2  size reduction
+     2  receive interrupt reduction
+     2  interrupt reduction
+     2  transmit interrupt reduction
+     2  am reduction
+     2  thd reduction
+## source: src/llvm (head nouns: decomposition, factorization, factorisation, reduction)
+     3  strength reduction
+     2  perform reduction
+     2  vector reduction
+## source: src/cpython (head nouns: decomposition, factorization, factorisation, reduction)
+## source: src/openjdk (head nouns: decomposition, factorization, factorisation, reduction)
+     5  MutableReduction
+     4  cases reduction
+     3  recursive decomposition
+     3  concurrent reduction
+     3  mutable reduction
+     3  parallel reduction
+     2  perform reduction
+     2  performing reduction
+     2  common mutable reduction
+     2  parallel decomposition

@@ -1,0 +1,13 @@
+--- gemini via claude:claude-haiku-5-5 call, 16s, exit 0, prompt 4100 chars, stdout 968 chars
+[15:46:16] Kept 3, low 1, dropped 0. Both files are written to `scripts/bank/mined/hardware-description-language/`.
+
+- **HILO** (kept, heisenbug): a named historical HDL, listed in the Wikipedia HDL category as "HILO HDL". Alias: `HILO HDL`.
+- **Lola** (kept, heisenbug): the Wikipedia HDL category article "Lola (computing)". No alias, because the qualifier isn't a name people type.
+- **Network Definition Language** (kept, heisenbug): named as a hardware description language in the Wikipedia HDL category.
+- **SystemRDL** (kept, **confidence: low**, heisenbug): it describes hardware registers and generates RTL, and it is in the Wikipedia HDL category. The scope's In and Out lists don't cover register-description languages, so I've sent it to the Inbox for a person to rule on.
+
+`resolved-aliases.json` is `{}`.
+
+I couldn't validate the JSON with `python3 -I`, because Bash is disabled in this session. I checked the structure by reading it back as I wrote it.
+
+

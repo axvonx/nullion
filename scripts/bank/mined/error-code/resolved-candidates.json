@@ -1,0 +1,71 @@
+{
+  "error-code": [
+    {
+      "name": "AN codes",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named arithmetic error-detecting code family (batch-00: Wikipedia Category:Error detection and correction)"
+    },
+    {
+      "name": "Locally testable code",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named code class whose codewords are checked by local queries (batch-00 line 360)"
+    },
+    {
+      "name": "Permutation code",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named code family in coding theory (batch-00 line 383)"
+    },
+    {
+      "name": "PAC code",
+      "aliases": ["Polar PAC code"],
+      "judge": "heisenbug",
+      "why": "named polarization-adjusted convolutional code; aff3ct's Polar_PAC encoder directory (batch-00 line 246)"
+    },
+    {
+      "name": "Serial concatenated convolutional code",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named turbo-family code (batch-00 line 406)"
+    },
+    {
+      "name": "Sparse graph code",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named class of graph-defined codes (batch-00 line 414)"
+    },
+    {
+      "name": "SYSV checksum",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named checksum in scope; the less-known sibling of the BSD checksum, so not shallower (batch-00 lines 402, 467)"
+    },
+    {
+      "name": "ISBN check digit",
+      "aliases": [],
+      "judge": "npe",
+      "why": "ISBN-10/13 check-digit scheme named in scope's check-digit sub-kind, not one book's number (batch-00 line 452)"
+    },
+    {
+      "name": "Cksum",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "POSIX CRC variant, but the name is also a utility's name; a person should decide whether it is a kind (batch-00 line 445)"
+    },
+    {
+      "name": "Cross-interleaved Reed–Solomon coding",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named CD error-correction scheme (batch-00 line 297)"
+    },
+    {
+      "name": "Turbo code",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named turbo code, in scope's heisenbug examples (batch-00 line 424)"
+    }
+  ]
+}

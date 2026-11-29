@@ -1,0 +1,30 @@
+{
+  "rust-crate": [
+    {"name": "wasmparser", "aliases": [], "judge": "leak", "evidence": "wasmparser", "why": "the wasm binary parser crate that toolchains depend on"},
+    {"name": "wat", "aliases": [], "judge": "leak", "evidence": "wat", "why": "the WebAssembly text format parser crate"},
+    {"name": "wasm-encoder", "aliases": [], "judge": "race", "evidence": "wasm-encoder", "why": "the wasm binary encoder crate"},
+    {"name": "wasmprinter", "aliases": [], "judge": "race", "evidence": "wasmprinter", "why": "the wasm binary-to-text printer crate"},
+    {"name": "wast", "aliases": [], "judge": "race", "evidence": "wast", "why": "the wast test-script parser crate"},
+    {"name": "wasm-compose", "aliases": [], "judge": "race", "evidence": "wasm-compose", "why": "the component composition crate"},
+    {"name": "wit-parser", "aliases": [], "judge": "race", "evidence": "wit-parser", "why": "the WIT interface definition parser crate"},
+    {"name": "wit-component", "aliases": [], "judge": "heisenbug", "evidence": "wit-component", "why": "the component-model encoding crate"},
+    {"name": "wasm-smith", "aliases": [], "judge": "heisenbug", "evidence": "wasm-smith", "why": "the wasm module generator used for fuzzing"},
+    {"name": "wasm-metadata", "aliases": [], "judge": "heisenbug", "evidence": "wasm-metadata", "why": "the wasm producers and metadata section crate"},
+    {"name": "wasm-mutate", "aliases": [], "judge": "heisenbug", "evidence": "wasm-mutate", "why": "the wasm module mutation crate for fuzzing"},
+    {"name": "wasm-wave", "aliases": [], "judge": "heisenbug", "evidence": "wasm-wave", "why": "the WAVE value-encoding crate"},
+    {"name": "wasm-shrink", "aliases": [], "judge": "heisenbug", "evidence": "wasm-shrink", "why": "the wasm test-case reducer crate"},
+    {"name": "wit-encoder", "aliases": [], "judge": "heisenbug", "evidence": "wit-encoder", "why": "the WIT text encoder crate"},
+    {"name": "wit-dylib", "aliases": [], "judge": "heisenbug", "evidence": "wit-dylib", "why": "the dynamic-library WIT bindings crate"},
+    {"name": "wit-smith", "aliases": [], "judge": "heisenbug", "evidence": "wit-smith", "why": "the random WIT generator crate for testing"}
+  ],
+  "womm_candidates": [
+    {"name": "wat", "why": "the tiny text-format crate that sounds like a joke and looks like an obscure pick"},
+    {"name": "wast", "why": "a test-script crate that reads as deep internals to most people"},
+    {"name": "wasm-smith", "why": "a fuzzing generator that players reach for as the clever deep pick"}
+  ],
+  "bitflip_candidates": [
+    {"name": "wasm-wave", "why": "a value-encoding crate almost nobody has heard of, a delightful one-word deep cut"},
+    {"name": "wit-smith", "why": "a random WIT generator, a niche and surprising single answer"},
+    {"name": "wasm-shrink", "why": "a test-case reducer with a memorable name and a narrow audience"}
+  ]
+}

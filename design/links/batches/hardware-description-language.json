@@ -1,0 +1,325 @@
+{
+ "id": "hardware-description-language",
+ "prompt": "Name a hardware description language",
+ "accepts": "a named language for describing digital hardware, including HDLs embedded in other languages.",
+ "answers": [
+  {
+   "name": "Chisel",
+   "aliases": [
+    "Chisel (programming language)",
+    "Chisel HDL",
+    "Chisel3"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Bluespec",
+   "aliases": [
+    "Bluespec BH",
+    "BSV",
+    "Bluespec SV"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "SystemC",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "MyHDL",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Handel-C",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Verilog",
+   "aliases": [
+    "Verilog HDL",
+    "Verilog-2001"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "VHDL",
+   "aliases": [
+    "VHDL-2008",
+    "VHDL-93"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SystemVerilog",
+   "aliases": [
+    "SystemVerilog-2017"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Amaranth",
+   "aliases": [
+    "nMigen"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SpinalHDL",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Verilog-A",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Verilog-AMS",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "VHDL-AMS",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "AHDL",
+   "aliases": [
+    "Altera Hardware Description Language"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ABEL",
+   "aliases": [
+    "Advanced Boolean Expression Language"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SystemC AMS",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "CUPL",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Hardcaml",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "PyRTL",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Migen",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "PALASM",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SpecC",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Superlog",
+   "aliases": [
+    "Superlog HDL"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "TL-Verilog",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "HardwareC",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "JHDL",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PyMTL",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ISPS",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "UDL/I",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "MAST",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Balsa",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Pyrope",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AHPL",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "VerilogCSP",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ruby HDL",
+   "aliases": [
+    "Ruby (hardware description language)"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "HILO",
+   "aliases": [
+    "HILO HDL"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lola",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Network Definition Language",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lava",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Clash",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SystemRDL",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Spade",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Filament",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kôika",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Silice",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gezel",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Magma",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MIMOLA",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "HDL-A",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "RustHDL",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kami",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hydra",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ForSyDe",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Tangram",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CHP",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SpecCharts",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Dahlia",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ELLA",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

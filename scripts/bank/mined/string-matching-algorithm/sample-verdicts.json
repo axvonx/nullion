@@ -1,0 +1,102 @@
+{
+ "Commentz-Walter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named multi-pattern method in the scope's multi-pattern list."
+ },
+ "Turbo-BM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Boyer-Moore variant (Crochemore et al.); deep internals, so Heisenbug fits."
+ },
+ "Raita": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Boyer-Moore-style single-pattern method (Raita 1992); specialist-level, so Race condition fits."
+ },
+ "Burrows-Wheeler search": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named index-based search method listed under In; the Burrows-Wheeler transform itself is not the entry."
+ },
+ "Manber-Myers": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Suffix array search method listed under index-based In."
+ },
+ "Multiple Shift-And": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named multi-pattern bit-parallel method (Navarro and Raffinot); deep internals, so Heisenbug fits."
+ },
+ "SBNDM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named simplified bit-parallel BNDM variant; deep internals, so Heisenbug fits."
+ },
+ "Chang-Lawler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named approximate-matching method from Chang and Lawler (1994), cited in the approximate-search literature. Not in the scope examples; Heisenbug is plausible."
+ },
+ "Galil-Seiferas": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named single-pattern method in the scope's list; Memory leak matches the scope example."
+ },
+ "Wu-Manber": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named multi-pattern (exact) and k-errors method in scope; Memory leak matches the scope example."
+ },
+ "BNDM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named bit-parallel method (Backward Nondeterministic DAWG Matching); deep internals, so Heisenbug fits."
+ },
+ "Tuned Boyer-Moore": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Boyer-Moore variant with its own name; specialist-level, so Race condition fits."
+ },
+ "Reverse Factor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named factor-based method (Allauzen, Crochemore, Raffinot family); specialist-level, so Race condition fits."
+ },
+ "Backward Oracle Matching": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named factor-oracle method (Allauzen et al. 1999); deep internals, so Heisenbug fits."
+ },
+ "Morris-Pratt": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named single-pattern method (Morris and Pratt 1970), the ancestor of KMP with its own name in the literature. Race condition is a defensible tier, though it is arguably more familiar than that."
+ },
+ "Boyer-Moore": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named and core. The scope's own examples place it at off-by-one, since nearly everyone names it first for string search. Null pointer exception understates how common it is."
+ },
+ "Backward DAWG Matching": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named suffix-automaton method (Crochemore et al. 1994); deep internals, so Heisenbug fits."
+ },
+ "Myers' bit-vector algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named for approximate pattern search (Myers 1999), which the scope's In explicitly allows. Specialist-level, so Race condition fits."
+ },
+ "Apostolico-Giancarlo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Boyer-Moore variant; the scope's example places it at Heisenbug."
+ },
+ "McCreight": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists 'Ukkonen and McCreight suffix tree search' under In. Caveat: the bare surname is the construction algorithm's name, so the entry should be the search method, not a person's name alone. Deep internals, so Heisenbug fits."
+ }
+}

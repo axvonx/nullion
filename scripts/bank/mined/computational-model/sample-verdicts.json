@@ -1,0 +1,102 @@
+{
+ "read-only Turing machine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named variant of the Turing machine (read-only input head) in complexity theory; it fits the scope's 'named variants' In ruling."
+ },
+ "tree transducer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard formal model of tree-to-tree computation in automata theory; specialist tier fits."
+ },
+ "probabilistic Turing machine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named variant used throughout complexity theory (PTM, BPP). Race condition is a reasonable tier for specialists."
+ },
+ "Communicating finite-state machines": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Plural inflection of 'communicating finite-state machine', which is already a sampled answer. Per the rule, inflection duplicates are aliases, not a new entry."
+ },
+ "Lindenmayer system": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named parallel rewriting model (Lindenmayer systems) from formal language theory. Aliases 'L-system' and 'Lindenmayer systems' are abbreviation and inflection, which is fine as aliases. Null pointer exception is plausible."
+ },
+ "multitape Turing machine": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Standard textbook variant (Sipser's multitape TM), known to any CS student. Memory leak is too deep; null pointer exception fits better."
+ },
+ "rewriting system": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named abstract model (abstract rewriting system) listed in the scope's 'other formal models'. Null pointer exception fits."
+ },
+ "Turing machine": {
+  "member": true,
+  "tier_ok": false,
+  "why": "The canonical model of computation, and the scope's own example for off-by-one. It is the first name most people give, so Null pointer exception is too deep. Aliases 'Turing machines' and 'TM model' are fine."
+ },
+ "elementary cellular automaton": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named model (Wolfram's elementary CAs) and a sub-kind of cellular automaton. Memory leak is defensible given it is more niche than the CA example. Flag: 'Rule 110' and 'Rule 30' name specific instances, not the kind, so they should be dropped as aliases."
+ },
+ "pointer machine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named machine model (Knuth's and Schönhage's pointer machines) from data-structure complexity theory; specialist tier fits."
+ },
+ "signal transition graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named formal model for asynchronous circuit specification (Chu, Varshavsky), a Petri-net variant. Heisenbug fits the deep-internals tier."
+ },
+ "tree stack automaton": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named automaton model from the literature on tree-adjoining grammars (tree-stack automata, Vijay-Shanker and Weir). Heisenbug fits."
+ },
+ "combinatory logic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named calculus (Schönfinkel, Curry) listed in the scope's calculi. Heisenbug matches the scope's own example."
+ },
+ "infinite-tree automaton": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named automaton over infinite trees (Rabin's tree automata family) from formal verification theory. Heisenbug fits."
+ },
+ "oracle machine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named model (Turing oracle machine) used across complexity theory and computability. Specialist tier is acceptable."
+ },
+ "Spiking neural network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named neural model listed in the scope's examples and sub-kinds. Race condition matches the scope's example."
+ },
+ "PEPA": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named stochastic process algebra (Hillston), so it is a real model. It is known only to performance-evaluation specialists, and Heisenbug fits better than Race condition."
+ },
+ "communicating finite-state machine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named model (Brand and Zafiropulo's CFSMs) used in protocol verification. Race condition matches the specialist tier. Note: this is the singular of 'Communicating finite-state machines', so one of the two should be dropped as a duplicate."
+ },
+ "lazy linear hybrid automaton": {
+  "member": false,
+  "tier_ok": true,
+  "why": "I cannot confirm this term exists. Linear hybrid automata are real (Alur, Henzinger), but 'lazy linear hybrid automaton' is not a term I can attribute to a source, so the rule says to reject it. Tier would be Heisenbug if it were real."
+ },
+ "nondeterministic finite automaton": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named variant of the finite automaton, listed in the scope's In rulings. Null pointer exception fits, since most CS students meet it early but not first."
+ }
+}

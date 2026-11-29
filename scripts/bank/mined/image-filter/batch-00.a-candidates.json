@@ -1,0 +1,30 @@
+{
+  "image-filter": [
+    {"name": "Gaussian blur", "aliases": [], "judge": "off-by-one", "evidence": "kornia/kornia/kornia/filters: gaussian", "why": "named convolution kernel; Inbox entry supported by batch"},
+    {"name": "Sobel operator", "aliases": ["Sobel"], "judge": "off-by-one", "evidence": "kornia/kornia/kornia/filters: sobel", "why": "named edge-detection kernel"},
+    {"name": "Canny edge detector", "aliases": [], "judge": "npe", "evidence": "opencv/opencv/modules/imgproc/src: canny", "why": "named multi-stage edge detector"},
+    {"name": "Median filter", "aliases": ["median blur"], "judge": "npe", "evidence": "kornia/kornia/kornia/filters: median; opencv/opencv/modules/imgproc/src: median_blur.simd", "why": "named denoising filter; OpenCV calls it median blur"},
+    {"name": "Unsharp mask", "aliases": ["unsharp"], "judge": "npe", "evidence": "kornia/kornia/kornia/filters: unsharp", "why": "named sharpening operation"},
+    {"name": "Guided filter", "aliases": [], "judge": "leak", "evidence": "kornia/kornia/kornia/filters: guided", "why": "named edge-preserving filter (He et al.); Inbox entry supported by batch"},
+    {"name": "Bilateral filter", "aliases": [], "judge": "leak", "evidence": "opencv/opencv/modules/imgproc/src: bilateral_filter.simd; kornia/kornia/kornia/filters: bilateral", "why": "named edge-preserving smoothing filter"},
+    {"name": "Box blur", "aliases": ["box filter"], "judge": "npe", "evidence": "opencv/opencv/modules/imgproc/src: box_filter.simd", "why": "named averaging kernel"},
+    {"name": "CLAHE", "aliases": [], "judge": "race", "evidence": "opencv/opencv/modules/imgproc/src: clahe", "why": "named contrast-limited adaptive histogram equalisation"},
+    {"name": "Histogram equalization", "aliases": ["histogram equalisation", "equalize hist"], "judge": "npe", "evidence": "opencv/opencv/modules/imgproc/src: equalize_hist.simd", "why": "named tone operation"},
+    {"name": "Laplacian operator", "aliases": [], "judge": "leak", "evidence": "kornia/kornia/kornia/filters: laplacian", "why": "named second-derivative edge kernel"},
+    {"name": "Motion blur", "aliases": [], "judge": "npe", "evidence": "kornia/kornia/kornia/filters: motion", "why": "named directional blur kernel"},
+    {"name": "Gabor filter", "aliases": [], "judge": "leak", "evidence": "opencv/opencv/modules/imgproc/src: gabor", "why": "named texture and orientation filter"},
+    {"name": "StackBlur", "aliases": [], "judge": "heisenbug", "evidence": "opencv/opencv/modules/imgproc/src: stackblur", "why": "named fast approximate Gaussian blur algorithm"},
+    {"name": "BlurPool", "aliases": ["blur pool"], "judge": "heisenbug", "evidence": "kornia/kornia/kornia/filters: blur_pool", "why": "named anti-aliased downsampling blur (Zhang 2019)"},
+    {"name": "DexiNed", "aliases": [], "judge": "heisenbug", "evidence": "kornia/kornia/kornia/filters: dexined", "why": "named learned edge detector"}
+  ],
+  "womm_candidates": [
+    {"name": "Guided filter", "aliases": [], "judge": "leak", "evidence": "kornia/kornia/kornia/filters: guided", "why": "named edge-preserving filter people reach for as the clever pick"},
+    {"name": "Gabor filter", "aliases": [], "judge": "leak", "evidence": "opencv/opencv/modules/imgproc/src: gabor", "why": "sounds obscure and signal-processing-clever"},
+    {"name": "Bilateral filter", "aliases": [], "judge": "leak", "evidence": "opencv/opencv/modules/imgproc/src: bilateral_filter.simd", "why": "the edge-preserving pick people think is obscure"}
+  ],
+  "bitflip_candidates": [
+    {"name": "DexiNed", "aliases": [], "judge": "heisenbug", "evidence": "kornia/kornia/kornia/filters: dexined", "why": "a learned edge detector almost nobody names unprompted"},
+    {"name": "BlurPool", "aliases": ["blur pool"], "judge": "heisenbug", "evidence": "kornia/kornia/kornia/filters: blur_pool", "why": "a CNN anti-aliasing layer that sounds like a filter"},
+    {"name": "StackBlur", "aliases": [], "judge": "heisenbug", "evidence": "opencv/opencv/modules/imgproc/src: stackblur", "why": "a fast blur hidden in OpenCV internals"}
+  ]
+}

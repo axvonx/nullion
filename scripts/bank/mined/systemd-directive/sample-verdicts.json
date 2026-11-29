@@ -1,0 +1,102 @@
+{
+ "BusPolicy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Unit directive in systemd.exec (D-Bus policy for a unit); I can't check the exact man page from here."
+ },
+ "WatchdogSec": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real systemd.service key; widely used, so NPE is a fair tier."
+ },
+ "ConditionMemory": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Condition check in systemd.unit; uncommon, so a deep tier fits. Not verified against a source here."
+ },
+ "TriggerLimitIntervalSec": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real systemd.path key (with TriggerLimitBurst=); specialist knowledge."
+ },
+ "ActivatingConcurrencyMax": {
+  "member": false,
+  "tier_ok": false,
+  "why": "I can't confirm this key exists in any systemd.* man page. Likely invented."
+ },
+ "ConditionFraction": {
+  "member": false,
+  "tier_ok": false,
+  "why": "No such key in systemd's Condition* family. Not a real directive."
+ },
+ "ConditionKernelModuleLoaded": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Condition key in systemd.unit; systems people would know it. Not verified against a source here."
+ },
+ "StopWhenUnneeded": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real systemd.unit key; sysadmin-level knowledge fits Memory leak."
+ },
+ "ProtectKernelTunables": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real systemd.exec sandboxing key; systems-level knowledge fits Memory leak."
+ },
+ "RestartPreventExitStatus": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real systemd.service key, but it is commonly used by sysadmins, so Heisenbug is too deep. Race condition or Memory leak fits better."
+ },
+ "PassCredentials": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real systemd.socket key; specialist tier fits."
+ },
+ "AccuracySec": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real systemd.timer key; systems-level tier fits."
+ },
+ "What": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real systemd.mount key (What=). The word is common English, which is a collision risk, but as a directive name it counts."
+ },
+ "ConditionCPUFeature": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Condition* key in systemd.unit; deep tier fits."
+ },
+ "Also": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real [Install] key (Also=). Common English word, but it names a directive. NPE fits."
+ },
+ "AssertOSRelease": {
+  "member": false,
+  "tier_ok": false,
+  "why": "I can't confirm an Assert* key with this name exists in systemd.unit. Unsure, so not a member."
+ },
+ "TimeoutStopFailureMode": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real systemd.service key (added in v246); deep tier fits."
+ },
+ "Tags": {
+  "member": false,
+  "tier_ok": false,
+  "why": "I can't confirm a unit-file Tags= key in any systemd.* page. Generic word, unsure it exists."
+ },
+ "ExecStopPre": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real systemd.service key; common enough for NPE."
+ },
+ "SloppyOptions": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real systemd.mount key; deep tier fits."
+ }
+}

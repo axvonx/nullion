@@ -1,0 +1,583 @@
+[
+ {
+  "name": "Bisection method",
+  "aliases": [
+   "bisection",
+   "bisection method",
+   "binary chop",
+   "interval halving"
+  ],
+  "sub_kind": "bracketing methods",
+  "depth": "common"
+ },
+ {
+  "name": "Newton's method",
+  "aliases": [
+   "Newton-Raphson",
+   "Newton Raphson",
+   "Newton-Raphson method",
+   "Newton–Raphson method",
+   "NR method"
+  ],
+  "sub_kind": "Newton-type methods",
+  "depth": "common"
+ },
+ {
+  "name": "Secant method",
+  "aliases": [
+   "secant",
+   "secant iteration"
+  ],
+  "sub_kind": "derivative-free secant types",
+  "depth": "common"
+ },
+ {
+  "name": "False position method",
+  "aliases": [
+   "regula falsi",
+   "false position",
+   "method of false position"
+  ],
+  "sub_kind": "bracketing methods",
+  "depth": "common"
+ },
+ {
+  "name": "Brent's method",
+  "aliases": [
+   "Brent",
+   "Brent's root finder",
+   "Brent-Dekker",
+   "zeroin"
+  ],
+  "sub_kind": "bracketing methods",
+  "depth": "common"
+ },
+ {
+  "name": "Fixed-point iteration",
+  "aliases": [
+   "fixed point iteration",
+   "fixed-point method",
+   "fixed point method",
+   "successive substitution"
+  ],
+  "sub_kind": "fixed-point methods",
+  "depth": "common"
+ },
+ {
+  "name": "Jenkins–Traub algorithm",
+  "aliases": [
+   "Jenkins-Traub",
+   "Jenkins Traub",
+   "Jenkins-Traub method"
+  ],
+  "sub_kind": "polynomial root-finders",
+  "depth": "common"
+ },
+ {
+  "name": "Laguerre's method",
+  "aliases": [
+   "Laguerre",
+   "Laguerre method"
+  ],
+  "sub_kind": "polynomial root-finders",
+  "depth": "common"
+ },
+ {
+  "name": "Durand–Kerner method",
+  "aliases": [
+   "Durand-Kerner",
+   "Durand Kerner",
+   "Weierstrass method",
+   "Weierstrass-Durand-Kerner"
+  ],
+  "sub_kind": "polynomial root-finders",
+  "depth": "common"
+ },
+ {
+  "name": "Aberth method",
+  "aliases": [
+   "Aberth",
+   "Ehrlich–Aberth method",
+   "Ehrlich-Aberth",
+   "Aberth-Ehrlich"
+  ],
+  "sub_kind": "polynomial root-finders",
+  "depth": "common"
+ },
+ {
+  "name": "Bairstow's method",
+  "aliases": [
+   "Bairstow",
+   "Bairstow method",
+   "Lin-Bairstow"
+  ],
+  "sub_kind": "polynomial root-finders",
+  "depth": "common"
+ },
+ {
+  "name": "Newton's method for systems",
+  "aliases": [
+   "Newton for systems",
+   "multidimensional Newton",
+   "Newton's method for nonlinear systems",
+   "Newton-Raphson for systems"
+  ],
+  "sub_kind": "systems of equations",
+  "depth": "common"
+ },
+ {
+  "name": "Broyden's method",
+  "aliases": [
+   "Broyden",
+   "Broyden's method for systems",
+   "Broyden's good method"
+  ],
+  "sub_kind": "systems of equations",
+  "depth": "common"
+ },
+ {
+  "name": "Halley's method",
+  "aliases": [
+   "Halley",
+   "Halley's iteration",
+   "Halley method"
+  ],
+  "sub_kind": "Newton-type methods",
+  "depth": "common"
+ },
+ {
+  "name": "Muller's method",
+  "aliases": [
+   "Müller's method",
+   "Mueller's method",
+   "Muller",
+   "Mueller"
+  ],
+  "sub_kind": "derivative-free secant types",
+  "depth": "common"
+ },
+ {
+  "name": "Illinois algorithm",
+  "aliases": [
+   "Illinois method",
+   "Illinois false position"
+  ],
+  "sub_kind": "bracketing methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Ridders' method",
+  "aliases": [
+   "Ridders method",
+   "Ridders",
+   "Ridder's method"
+  ],
+  "sub_kind": "bracketing methods",
+  "depth": "mid"
+ },
+ {
+  "name": "TOMS 748",
+  "aliases": [
+   "TOMS748",
+   "TOMS 748 algorithm",
+   "ACM TOMS 748"
+  ],
+  "sub_kind": "bracketing methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Pegasus method",
+  "aliases": [
+   "Pegasus",
+   "Dowell-Jarratt method",
+   "Dowell–Jarratt"
+  ],
+  "sub_kind": "bracketing methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Chebyshev's method",
+  "aliases": [
+   "Chebyshev method",
+   "Chebyshev's root method"
+  ],
+  "sub_kind": "Newton-type methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Schröder's method",
+  "aliases": [
+   "Schroder's method",
+   "Schröder method",
+   "Schroeder's method"
+  ],
+  "sub_kind": "Newton-type methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Steffensen's method",
+  "aliases": [
+   "Steffensen",
+   "Steffensen method"
+  ],
+  "sub_kind": "derivative-free secant types",
+  "depth": "mid"
+ },
+ {
+  "name": "Aitken's delta-squared process",
+  "aliases": [
+   "Aitken's delta-squared",
+   "Aitken acceleration",
+   "Aitken extrapolation"
+  ],
+  "sub_kind": "fixed-point methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Bernoulli's method",
+  "aliases": [
+   "Bernoulli method",
+   "Bernoulli's root method"
+  ],
+  "sub_kind": "polynomial root-finders",
+  "depth": "mid"
+ },
+ {
+  "name": "Newton–Krylov method",
+  "aliases": [
+   "Newton-Krylov",
+   "JFNK",
+   "Jacobian-free Newton-Krylov"
+  ],
+  "sub_kind": "systems of equations",
+  "depth": "mid"
+ },
+ {
+  "name": "rtsafe",
+  "aliases": [
+   "rtsafe routine",
+   "Numerical Recipes rtsafe",
+   "safe Newton"
+  ],
+  "sub_kind": "safeguarded hybrids",
+  "depth": "mid"
+ },
+ {
+  "name": "Kung–Traub method",
+  "aliases": [
+   "Kung-Traub",
+   "Kung Traub",
+   "Kung-Traub multipoint method"
+  ],
+  "sub_kind": "multipoint and high-order methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Ostrowski's method",
+  "aliases": [
+   "Ostrowski",
+   "Ostrowski method"
+  ],
+  "sub_kind": "multipoint and high-order methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Jarratt's method",
+  "aliases": [
+   "Jarratt",
+   "Jarratt method"
+  ],
+  "sub_kind": "multipoint and high-order methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Anderson–Björck method",
+  "aliases": [
+   "Anderson-Bjorck",
+   "Anderson Bjorck",
+   "Anderson-Björck method"
+  ],
+  "sub_kind": "bracketing methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Dekker's method",
+  "aliases": [
+   "Dekker",
+   "Dekker method"
+  ],
+  "sub_kind": "bracketing methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Chandrupatla's method",
+  "aliases": [
+   "Chandrupatla",
+   "Chandrupatla method"
+  ],
+  "sub_kind": "bracketing methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Householder's method",
+  "aliases": [
+   "Householder",
+   "Householder's iteration"
+  ],
+  "sub_kind": "Newton-type methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Sidi's generalized secant method",
+  "aliases": [
+   "Sidi's method",
+   "Sidi secant",
+   "Sidi GSM"
+  ],
+  "sub_kind": "derivative-free secant types",
+  "depth": "mid"
+ },
+ {
+  "name": "Graeffe's method",
+  "aliases": [
+   "Graeffe",
+   "Dandelin-Graeffe method",
+   "Lobachevsky method",
+   "root squaring"
+  ],
+  "sub_kind": "polynomial root-finders",
+  "depth": "mid"
+ },
+ {
+  "name": "Alefeld–Potra–Shi method",
+  "aliases": [
+   "APS method",
+   "Alefeld-Potra-Shi",
+   "Alefeld Potra Shi"
+  ],
+  "sub_kind": "bracketing methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Interval Newton method",
+  "aliases": [
+   "interval Newton",
+   "Moore's interval Newton",
+   "interval Newton's method"
+  ],
+  "sub_kind": "Newton-type methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Super-Halley method",
+  "aliases": [
+   "super-Halley",
+   "superhalley",
+   "Gander's super-Halley"
+  ],
+  "sub_kind": "Newton-type methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Chebyshev–Halley methods",
+  "aliases": [
+   "Chebyshev-Halley",
+   "Chebyshev–Halley family"
+  ],
+  "sub_kind": "Newton-type methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Inverse quadratic interpolation",
+  "aliases": [
+   "IQI",
+   "inverse quadratic interpolation method"
+  ],
+  "sub_kind": "derivative-free secant types",
+  "depth": "deep"
+ },
+ {
+  "name": "Wegstein's method",
+  "aliases": [
+   "Wegstein",
+   "Wegstein iteration"
+  ],
+  "sub_kind": "fixed-point methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Mann iteration",
+  "aliases": [
+   "Mann's iteration",
+   "Mann iteration method"
+  ],
+  "sub_kind": "fixed-point methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Ishikawa iteration",
+  "aliases": [
+   "Ishikawa's iteration",
+   "Ishikawa method"
+  ],
+  "sub_kind": "fixed-point methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Krasnoselskii iteration",
+  "aliases": [
+   "Krasnoselskii",
+   "Krasnosel'skii iteration"
+  ],
+  "sub_kind": "fixed-point methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Anderson acceleration",
+  "aliases": [
+   "Anderson mixing",
+   "Anderson accelerated fixed-point"
+  ],
+  "sub_kind": "fixed-point methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Noor iteration",
+  "aliases": [
+   "Noor's iteration",
+   "three-step Noor iteration"
+  ],
+  "sub_kind": "fixed-point methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Agarwal S-iteration",
+  "aliases": [
+   "S-iteration",
+   "Agarwal iteration"
+  ],
+  "sub_kind": "fixed-point methods",
+  "depth": "deep"
+ },
+ {
+  "name": "King's method",
+  "aliases": [
+   "King's family",
+   "R. King method",
+   "King's fourth-order method"
+  ],
+  "sub_kind": "multipoint and high-order methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Potra–Pták method",
+  "aliases": [
+   "Potra-Ptak",
+   "Potra Ptak method"
+  ],
+  "sub_kind": "multipoint and high-order methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Lehmer's method",
+  "aliases": [
+   "Lehmer method",
+   "Lehmer 1961 method"
+  ],
+  "sub_kind": "polynomial root-finders",
+  "depth": "deep"
+ },
+ {
+  "name": "Lehmer–Schur algorithm",
+  "aliases": [
+   "Lehmer-Schur",
+   "Schur-Lehmer",
+   "Lehmer–Schur method"
+  ],
+  "sub_kind": "polynomial root-finders",
+  "depth": "deep"
+ },
+ {
+  "name": "Maehly's method",
+  "aliases": [
+   "Maehly",
+   "Maehly method"
+  ],
+  "sub_kind": "polynomial root-finders",
+  "depth": "deep"
+ },
+ {
+  "name": "Powell's dogleg method",
+  "aliases": [
+   "Powell dogleg",
+   "Powell's hybrid method",
+   "hybrd",
+   "dogleg method"
+  ],
+  "sub_kind": "systems of equations",
+  "depth": "deep"
+ },
+ {
+  "name": "Krawczyk method",
+  "aliases": [
+   "Krawczyk",
+   "Krawczyk's method"
+  ],
+  "sub_kind": "systems of equations",
+  "depth": "deep"
+ },
+ {
+  "name": "Hansen–Sengupta method",
+  "aliases": [
+   "Hansen-Sengupta",
+   "Hansen Sengupta"
+  ],
+  "sub_kind": "systems of equations",
+  "depth": "deep"
+ },
+ {
+  "name": "Brown's method",
+  "aliases": [
+   "Brown method",
+   "Brown's Newton-like method"
+  ],
+  "sub_kind": "systems of equations",
+  "depth": "deep"
+ },
+ {
+  "name": "Bus–Dekker method",
+  "aliases": [
+   "Bus-Dekker",
+   "Bus and Dekker method"
+  ],
+  "sub_kind": "bracketing methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Samanskii's method",
+  "aliases": [
+   "Samanskii",
+   "Samanskii modified Newton"
+  ],
+  "sub_kind": "systems of equations",
+  "depth": "deep"
+ },
+ {
+  "name": "Halley's method for systems",
+  "aliases": [
+   "multidimensional Halley",
+   "Halley systems"
+  ],
+  "sub_kind": "systems of equations",
+  "depth": "deep"
+ },
+ {
+  "name": "Simpson's method",
+  "aliases": [
+   "Simpson's Newton method",
+   "Simpson method"
+  ],
+  "sub_kind": "systems of equations",
+  "depth": "deep"
+ }
+]

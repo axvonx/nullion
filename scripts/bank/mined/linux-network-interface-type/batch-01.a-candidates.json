@@ -1,0 +1,33 @@
+{
+  "linux-network-interface-type": [
+    {"name": "ethernet", "aliases": [], "judge": "off-by-one", "evidence": "\"ethernet interface\" (18, kernel)", "why": "ARPHRD_ETHER device type behind eth0 and enp3s0"},
+    {"name": "loopback", "aliases": ["loopback interface"], "judge": "off-by-one", "evidence": "\"loopback interface\" (5, systemd)", "why": "the lo device type"},
+    {"name": "bridge", "aliases": ["ethernet bridge", "linux ethernet bridge", "linux bridge", "software bridge"], "judge": "off-by-one", "evidence": "\"ethernet bridge\" (18, kernel); \"linux ethernet bridge\" (17, kernel); \"linux bridge\" (5, kernel); \"software bridge\" (6, kernel)", "why": "Linux bridge type behind br0 and docker0"},
+    {"name": "bond", "aliases": ["bonding interface"], "judge": "off-by-one", "evidence": "\"bond interface\" (2, kernel); \"bonding interface\" (2, kernel)", "why": "bonding driver device type behind bond0"},
+    {"name": "vlan", "aliases": ["vlan interface"], "judge": "off-by-one", "evidence": "\"vlan interface\" (12, kernel)", "why": "802.1Q device type behind eth0.100"},
+    {"name": "team", "aliases": ["team interface"], "judge": "leak", "evidence": "\"team interface\" (2, kernel)", "why": "teamd team device type"},
+    {"name": "veth", "aliases": ["veth pair"], "judge": "npe", "evidence": "\"veth pair\" (3, kernel)", "why": "virtual Ethernet pair used by containers"},
+    {"name": "wireguard", "aliases": ["wireguard interface"], "judge": "npe", "evidence": "\"wireguard interface\" (2, systemd)", "why": "WireGuard tunnel device type behind wg0"},
+    {"name": "vxlan", "aliases": ["vxlan tunnel", "vxlan interface"], "judge": "npe", "evidence": "\"vxlan tunnel\" (3, systemd); \"vxlan interface\" (2, systemd)", "why": "VXLAN overlay device type"},
+    {"name": "gre", "aliases": ["gre tunnel"], "judge": "leak", "evidence": "\"gre tunnel\" (10, kernel)", "why": "GRE tunnel device type"},
+    {"name": "ipip", "aliases": ["ipip tunnel"], "judge": "race", "evidence": "\"ipip tunnel\" (5, kernel)", "why": "IPv4-in-IPv4 tunnel device type"},
+    {"name": "sit", "aliases": ["sit tunnel"], "judge": "race", "evidence": "\"sit tunnel\" (2, kernel); \"sit tunnel\" (2, systemd)", "why": "6in4 tunnel device type"},
+    {"name": "vrf", "aliases": ["vrf interface"], "judge": "race", "evidence": "\"vrf interface\" (2, systemd)", "why": "virtual routing and forwarding domain device type"},
+    {"name": "ipvlan", "aliases": ["ipvlan interface"], "judge": "leak", "evidence": "\"ipvlan interface\" (2, systemd)", "why": "ipvlan device type"},
+    {"name": "wifi", "aliases": ["wifi interface"], "judge": "npe", "evidence": "\"wifi interface\" (4, kernel)", "why": "802.11 wireless device type (wlan via mac80211)"},
+    {"name": "batman-adv", "aliases": ["batadv", "batman-adv interface"], "judge": "heisenbug", "evidence": "\"batman-adv interface\" (3, kernel); \"batadv mesh interface\" (2, kernel)", "why": "batadv mesh device type"},
+    {"name": "lowpan", "aliases": ["lowpan interface"], "judge": "heisenbug", "evidence": "\"lowpan interface\" (2, kernel)", "why": "6LoWPAN link device type"},
+    {"name": "xfrm", "aliases": ["xfrm interface"], "judge": "heisenbug", "evidence": "\"xfrm interface\" (2, systemd)", "why": "xfrm interface device type"},
+    {"name": "ppp", "aliases": ["ppp interface"], "judge": "npe", "evidence": "\"ppp interface\" (4, kernel)", "why": "ppp link type behind ppp0 and pppd"}
+  ],
+  "womm_candidates": [
+    {"name": "vrf", "aliases": [], "judge": "race", "evidence": "\"vrf interface\" (2, systemd)", "why": "looks like a niche pick but is a routing-domain device type"},
+    {"name": "batman-adv", "aliases": [], "judge": "heisenbug", "evidence": "\"batman-adv interface\" (3, kernel)", "why": "mesh routing protocol presented as a device, sounds obscure"},
+    {"name": "sit", "aliases": [], "judge": "race", "evidence": "\"sit tunnel\" (2, kernel)", "why": "three letters that look like an obscure acronym"}
+  ],
+  "bitflip_candidates": [
+    {"name": "lowpan", "aliases": [], "judge": "heisenbug", "evidence": "\"lowpan interface\" (2, kernel)", "why": "IPv6 over low-power radio, delightfully specific"},
+    {"name": "batman-adv", "aliases": [], "judge": "heisenbug", "evidence": "\"batman-adv interface\" (3, kernel)", "why": "a mesh network that is itself a network interface"},
+    {"name": "xfrm", "aliases": [], "judge": "heisenbug", "evidence": "\"xfrm interface\" (2, systemd)", "why": "the IPsec transform framework appearing as a plain link"}
+  ]
+}

@@ -1,0 +1,23 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py matrix-factorization /Users/axvon/nullion/scripts/bank/mined/matrix-factorization/final.json /Users/axvon/nullion/scripts/bank/mined/matrix-factorization/agreed /Users/axvon/nullion/scripts/bank/mined/matrix-factorization/resolved  [0s, exit 0]
+note: LU decomposition: batches disagree (off-by-one vs race); keeping the shallower
+matrix-factorization: 34 new candidates -> /Users/axvon/nullion/scripts/bank/mined/matrix-factorization/final.json; 0 aliases added to bank/data-graphics-algorithms/matrix-factorization.md
+
+--- haiku call, 8s, exit 0, prompt 5123 chars, stdout 129 chars
+[15:50:46] {"bitflip": "CS decomposition", "womm": ["Jordan normal form", "Bunch–Kaufman factorization", "Crout decomposition"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/matrix-factorization/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+matrix-factorization: filled 34 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  15:50:47
+   Duration  185ms (transform 55%, tests 24%, import 19%, worker 1%)
+
+

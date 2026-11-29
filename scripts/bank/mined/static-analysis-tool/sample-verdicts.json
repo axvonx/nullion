@@ -1,0 +1,102 @@
+{
+ "Clousot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft Code Contracts static checker based on abstract interpretation; a real analyser that experts cite."
+ },
+ "CppDepend": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real commercial C#/C++ code-analysis tool, but it is a specialist product, closer to race than deep-internals heisenbug."
+ },
+ "Qodana": {
+  "member": true,
+  "tier_ok": false,
+  "why": "JetBrains static-analysis platform used in CI. Many developers know it, so npe or leak fits better than heisenbug."
+ },
+ "JSHint": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Well-known JavaScript linter that many developers have used; npe is a fair tier."
+ },
+ "guarddog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Datadog's static scanner for malicious PyPI and npm packages; a niche, recent tool, so heisenbug is plausible."
+ },
+ "Cpplint": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real C++ style linter. It is style-only and widely used, so off-by-one or npe fits better than memory leak."
+ },
+ "ConQAT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Research and industrial quality-analysis toolkit from TUM that does static analysis; obscure enough for heisenbug."
+ },
+ "shellcheck": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Widely used shell-script static analyser; npe is a fair tier."
+ },
+ "Zoncolan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Facebook's static analyser, named in the scope spec's heisenbug examples."
+ },
+ "VeriFlux": {
+  "member": false,
+  "tier_ok": true,
+  "why": "I am not confident this static analyser exists under this name, so membership fails the unsure-means-false rule. The tier would fit a verifier if it were real."
+ },
+ "Infer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Facebook's static analyser, named in the scope spec's npe examples. The alias 'Infer Static Analyzer' is only a phrasing of the same answer."
+ },
+ "ESC/Java": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Extended Static Checker for Java, a verifier-style research tool cited in the literature; heisenbug fits."
+ },
+ "CodeQL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GitHub's semantic code-analysis engine, a security scanner in scope; npe is a fair tier."
+ },
+ "kondo": {
+  "member": true,
+  "tier_ok": false,
+  "why": "The real tool is clj-kondo, a Clojure linter, and 'kondo' is its short name. If clj-kondo is kept, this should merge into it as an alias. As a standalone entry, the tier is more specialist than heisenbug."
+ },
+ "FxCop": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft's .NET code analysis tool, known to .NET developers; npe fits."
+ },
+ "CodeScene": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real code-health analysis tool. Its main draw is git-history analysis, and it is a commercial product, so heisenbug is too deep."
+ },
+ "PREfast": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft's static analyser for C/C++ (the /analyze lineage), used by Windows and systems developers; leak fits."
+ },
+ "Jtest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Parasoft's Java static-analysis product, used in enterprise and domain settings; leak fits."
+ },
+ "staticcheck": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Go static analyser known to Go developers and systems people; leak is a fair tier."
+ },
+ "JArchitect": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real Java code-quality and architecture analysis tool, but a niche commercial product, so it is a specialist tier rather than heisenbug."
+ }
+}

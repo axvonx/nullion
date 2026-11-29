@@ -1,0 +1,434 @@
+{
+ "ESLint": {
+  "score": 4.53,
+  "confidence": 0.68
+ },
+ "Pylint": {
+  "score": 4.06,
+  "confidence": 0.5
+ },
+ "Checkstyle": {
+  "score": 2.72,
+  "confidence": 0.6
+ },
+ "Lint": {
+  "score": 4.69,
+  "confidence": 0.62
+ },
+ "flake8": {
+  "score": 3.12,
+  "confidence": 0.43
+ },
+ "Clang-Tidy": {
+  "score": 3.03,
+  "confidence": 0.61
+ },
+ "RuboCop": {
+  "score": 2.5,
+  "confidence": 0.66
+ },
+ "PMD": {
+  "score": 2.34,
+  "confidence": 0.68
+ },
+ "Clang Static Analyzer": {
+  "score": 2.8,
+  "confidence": 0.54
+ },
+ "Infer": {
+  "score": 2.33,
+  "confidence": 0.7
+ },
+ "FindBugs": {
+  "score": 2.91,
+  "confidence": 0.5
+ },
+ "Coverity": {
+  "score": 2.85,
+  "confidence": 0.62
+ },
+ "SonarQube": {
+  "score": 4.27,
+  "confidence": 0.6
+ },
+ "JSHint": {
+  "score": 3.36,
+  "confidence": 0.51
+ },
+ "JSLint": {
+  "score": 3.07,
+  "confidence": 0.43
+ },
+ "FxCop": {
+  "score": 2.11,
+  "confidence": 0.68
+ },
+ "PVS-Studio": {
+  "score": 1.69,
+  "confidence": 0.7
+ },
+ "shellcheck": {
+  "score": 2.97,
+  "confidence": 0.74
+ },
+ "golangci-lint": {
+  "score": 2.38,
+  "confidence": 0.68
+ },
+ "Bandit": {
+  "score": 2.15,
+  "confidence": 0.68
+ },
+ "CodeQL": {
+  "score": 2.43,
+  "confidence": 0.68
+ },
+ "mypy": {
+  "score": 3.59,
+  "confidence": 0.29
+ },
+ "Pyright": {
+  "score": 2.34,
+  "confidence": 0.66
+ },
+ "NullAway": {
+  "score": 1.64,
+  "confidence": 0.64
+ },
+ "Clippy": {
+  "score": 0.92,
+  "confidence": 0.54
+ },
+ "Cppcheck": {
+  "score": 2.28,
+  "confidence": 0.72
+ },
+ "PC-Lint": {
+  "score": 2.07,
+  "confidence": 0.67
+ },
+ "Parasoft C/C++test": {
+  "score": 1.22,
+  "confidence": 0.78
+ },
+ "Jtest": {
+  "score": 1.52,
+  "confidence": 0.66
+ },
+ "StyleCop": {
+  "score": 2.4,
+  "confidence": 0.68
+ },
+ "Cpplint": {
+  "score": 2.59,
+  "confidence": 0.62
+ },
+ "hadolint": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "staticcheck": {
+  "score": 2.62,
+  "confidence": 0.62
+ },
+ "flawfinder": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "Biome": {
+  "score": 1.71,
+  "confidence": 0.61
+ },
+ "Klocwork": {
+  "score": 1.55,
+  "confidence": 0.68
+ },
+ "Veracode": {
+  "score": 2.27,
+  "confidence": 0.69
+ },
+ "Checkmarx": {
+  "score": 2.34,
+  "confidence": 0.68
+ },
+ "Perl::Critic": {
+  "score": 1.36,
+  "confidence": 0.76
+ },
+ "RIPS": {
+  "score": 1.37,
+  "confidence": 0.67
+ },
+ "Fortify": {
+  "score": 1.95,
+  "confidence": 0.68
+ },
+ "Roslyn analyzers": {
+  "score": 2.03,
+  "confidence": 0.67
+ },
+ "Flow": {
+  "score": 2.97,
+  "confidence": 0.46
+ },
+ "Brakeman": {
+  "score": 2.06,
+  "confidence": 0.74
+ },
+ "Detekt": {
+  "score": 1.67,
+  "confidence": 0.71
+ },
+ "Gosec": {
+  "score": 1.66,
+  "confidence": 0.64
+ },
+ "Smatch": {
+  "score": 2.09,
+  "confidence": 0.6
+ },
+ "Slither": {
+  "score": 2.09,
+  "confidence": 0.39
+ },
+ "PREfast": {
+  "score": 1.7,
+  "confidence": 0.6
+ },
+ "Semgrep": {
+  "score": 2.39,
+  "confidence": 0.69
+ },
+ "ThreadSafe": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "arduino-lint": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "checkmake": {
+  "score": 1.35,
+  "confidence": 0.34
+ },
+ "clazy": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "rumdl": {
+  "score": 1.31,
+  "confidence": 0.36
+ },
+ "ryl": {
+  "score": 1.32,
+  "confidence": 0.34
+ },
+ "vala-lint": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "RacerD": {
+  "score": 1.39,
+  "confidence": 0.57
+ },
+ "Clang Thread Safety Analysis": {
+  "score": 1.53,
+  "confidence": 0.66
+ },
+ "Dialyzer": {
+  "score": 1.39,
+  "confidence": 0.73
+ },
+ "Locksmith": {
+  "score": 0.68,
+  "confidence": 0.7
+ },
+ "Chord": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "Checker Framework": {
+  "score": 1.71,
+  "confidence": 0.67
+ },
+ "Pytype": {
+  "score": 2.17,
+  "confidence": 0.72
+ },
+ "Frama-C": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "Astrée": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "C Bounded Model Checker": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "CPAchecker": {
+  "score": 0.84,
+  "confidence": 0.71
+ },
+ "Polyspace": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "BLAST": {
+  "score": 1.17,
+  "confidence": 0.69
+ },
+ "Helix QAC": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "CodePeer": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "ECLAIR": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "MALPAS": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Soot": {
+  "score": 1.65,
+  "confidence": 0.58
+ },
+ "Liquid Haskell": {
+  "score": 0.92,
+  "confidence": 0.78
+ },
+ "Yasca": {
+  "score": 1.54,
+  "confidence": 0.52
+ },
+ "Bauhaus Project": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "ConQAT": {
+  "score": 0.94,
+  "confidence": 0.8
+ },
+ "VeriFlux": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "SofCheck Inspector": {
+  "score": 1.61,
+  "confidence": 0.55
+ },
+ "zizmor": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "govulncheck": {
+  "score": 1.42,
+  "confidence": 0.72
+ },
+ "CodeSonar": {
+  "score": 1.48,
+  "confidence": 0.72
+ },
+ "ESC/Java": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "Cflow": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "coala": {
+  "score": 1.6,
+  "confidence": 0.5
+ },
+ "CodeScene": {
+  "score": 1.3,
+  "confidence": 0.77
+ },
+ "Qodana": {
+  "score": 1.93,
+  "confidence": 0.7
+ },
+ "NDepend": {
+  "score": 1.94,
+  "confidence": 0.7
+ },
+ "CppDepend": {
+  "score": 1.27,
+  "confidence": 0.78
+ },
+ "JArchitect": {
+  "score": 1.21,
+  "confidence": 0.78
+ },
+ "guarddog": {
+  "score": 1.08,
+  "confidence": 0.7
+ },
+ "EmmyLua Analyzer": {
+  "score": 0.99,
+  "confidence": 0.66
+ },
+ "kondo": {
+  "score": 2.03,
+  "confidence": 0.39
+ },
+ "deptry": {
+  "score": 1.3,
+  "confidence": 0.7
+ },
+ "ast-grep": {
+  "score": 1.51,
+  "confidence": 0.7
+ },
+ "Saturn": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "Zoncolan": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "KeY": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "Ikos": {
+  "score": 0.82,
+  "confidence": 0.61
+ },
+ "Clousot": {
+  "score": 0.98,
+  "confidence": 0.53
+ },
+ "Joern": {
+  "score": 1.35,
+  "confidence": 0.7
+ },
+ "RATS": {
+  "score": 1.59,
+  "confidence": 0.6
+ },
+ "Pixy": {
+  "score": 1.1,
+  "confidence": 0.69
+ },
+ "Pysa": {
+  "score": 0.98,
+  "confidence": 0.77
+ },
+ "Kani": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "Prusti": {
+  "score": 0.56,
+  "confidence": 0.72
+ }
+}

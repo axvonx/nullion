@@ -1,0 +1,164 @@
+{
+ "intel-microarchitecture": [
+  {
+   "name": "Alder Lake",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bonnell",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Broadwell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cannon Lake",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cascade Lake",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Coffee Lake",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Comet Lake",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cooper Lake",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Golden Cove",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Goldmont",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Goldmont Plus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gracemont",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Haswell",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ivy Bridge",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Kaby Lake",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Larrabee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lion Cove",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nehalem",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "NetBurst",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nova Lake",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "P6",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Panther Lake",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Penryn",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sandy Bridge",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Silvermont",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Skylake",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sunny Cove",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tiger Lake",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tremont",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Westmere",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Whiskey Lake",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Willow Cove",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

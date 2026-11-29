@@ -1,0 +1,350 @@
+{
+ "id": "intel-microarchitecture",
+ "prompt": "Name an Intel microarchitecture",
+ "accepts": "a named Intel CPU core microarchitecture (codename or family), past or present.",
+ "answers": [
+  {
+   "name": "Haswell",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Nehalem",
+   "aliases": [
+    "Nehalem microarchitecture"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "NetBurst",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Sandy Bridge",
+   "aliases": [
+    "SNB"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Skylake",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Goldmont Plus",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Gracemont",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Penryn",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Alder Lake",
+   "aliases": [
+    "ADL"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Bonnell",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cascade Lake",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Goldmont",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Ivy Bridge",
+   "aliases": [
+    "IVB"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Silvermont",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Tremont",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Raptor Lake",
+   "aliases": [
+    "RPL"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Knights Landing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cannon Lake",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Coffee Lake",
+   "aliases": [
+    "CFL"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Comet Lake",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Kaby Lake",
+   "aliases": [
+    "KBL"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "P6",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Westmere",
+   "aliases": [
+    "WSM"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Whiskey Lake",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Pentium Pro",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Coppermine",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Dothan",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Rocket Lake",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Broadwell",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cooper Lake",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Golden Cove",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Lion Cove",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Nova Lake",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Panther Lake",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Sunny Cove",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Tiger Lake",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Willow Cove",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Ice Lake",
+   "aliases": [
+    "ICL"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Prescott",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Banias",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "P5",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Northwood",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Knights Corner",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "McKinley",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Merom",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Conroe",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Redwood Cove",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Yonah",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Willamette",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Klamath",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Deschutes",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Tualatin",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Merced",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Poulson",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Katmai",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Tejas",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Airmont",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Knights Ferry",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Knights Mill",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Madison",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Montecito",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cypress Cove",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Crestmont",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Skymont",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Larrabee",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

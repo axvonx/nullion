@@ -1,0 +1,27 @@
+--- haiku call, 47s, exit 0, prompt 3825 chars, stdout 7878 chars
+rs", "depth": "deep"},
+{"name": "Cromemco", "aliases": ["Cromemco Inc"], "sub_kind": "Home and personal computers", "depth": "deep"},
+{"name": "Processor Technology", "aliases": ["Processor Technology Corporation"], "sub_kind": "Home and personal computers", "depth": "deep"},
+{"name": "IMSAI", "aliases": ["IMS Associates", "IMSAI Manufacturing Corporation"], "sub_kind": "Home and personal computers", "depth": "deep"},
+{"name": "Ardent Computer", "aliases": ["Ardent Computer Corporation", "Ardent"], "sub_kind": "Workstations", "depth": "deep"},
+{"name": "Alliant Computer Systems", "aliases": ["Alliant"], "sub_kind": "Supercomputers and parallel machines", "depth": "deep"},
+{"name": "Encore Computer", "aliases": ["Encore Computer Corporation", "Encore"], "sub_kind": "Supercomputers and parallel machines", "depth": "deep"},
+{"name": "MOS Technology", "aliases": ["MOS", "MOS Technology Inc"], "sub_kind": "Processors and chips", "depth": "deep"},
+{"name": "Number Nine Visual Technology", "aliases": ["Number Nine"], "sub_kind": "Graphics and game hardware", "depth": "deep"},
+{"name": "Cray Computer Corporation", "aliases": ["Cray Computer", "CCC"], "sub_kind": "Supercomputers and parallel machines", "depth": "deep"},
+{"name": "Miniscribe", "aliases": ["Miniscribe Corporation", "Miniscribe Corp"], "sub_kind": "Storage and peripherals", "depth": "deep"},
+{"name": "Stardent", "aliases": ["Stardent Computer", "Stardent Computer Inc"], "sub_kind": "Workstations", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 8s, exit 0, prompt 3992 chars, stdout 1108 chars
+[15:23:34] ```json
+[{"guess": "Univac", "member": true, "name": "UNIVAC", "tier": "npe", "why": "Remington Rand's UNIVAC computer maker was absorbed into Sperry and later Unisys, so the company no longer trades under its own name."},
+{"guess": "Silicon Valley Computer", "member": true, "name": "Silicon Valley Computer", "tier": "race", "why": "Silicon Valley Computer (SVC) was a workstation maker that was sold and dissolved, and it is listed in the scope's workstation examples."},
+{"guess": "Oric", "member": true, "name": "Oric", "tier": "race", "why": "Oric was a British home computer maker from the early 1980s that was sold and then folded."},
+{"guess": "IMSAI", "member": true, "name": "IMSAI", "tier": "race", "why": "IMSAI Manufacturing Corporation made S-100 bus microcomputers in the 1970s and went out of business in the early 1980s."},
+{"guess": "Ardent Computer", "member": true, "name": "Ardent Computer", "tier": "heisenbug", "why": "Ardent Computer was a 1980s supercomputer and graphics workstation maker that merged with Stellar to form Stardent, which later ceased operations."}]
+```
+
+

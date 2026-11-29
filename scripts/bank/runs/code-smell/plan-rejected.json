@@ -1,0 +1,75 @@
+{
+ "error": "harvest produced 9 lines in 1 batches: the plan's sources are too thin",
+ "plan": {
+  "heads": [
+   "code smell",
+   "test smell",
+   "database smell",
+   "SQL smell",
+   "CSS smell",
+   "anti-pattern",
+   "antipattern"
+  ],
+  "trees": [
+   "kernel",
+   "src/llvm",
+   "src/cpython",
+   "src/openjdk",
+   "src/rust",
+   "src/postgres",
+   "src/redis",
+   "src/folly",
+   "src/abseil"
+  ],
+  "covers": {
+   "Bloaters": [
+    "kernel",
+    "src/llvm",
+    "src/cpython",
+    "src/openjdk",
+    "src/rust"
+   ],
+   "Object-orientation abusers": [
+    "src/openjdk",
+    "src/cpython",
+    "src/llvm",
+    "src/folly"
+   ],
+   "Change preventers": [
+    "kernel",
+    "src/llvm",
+    "src/rust",
+    "src/abseil"
+   ],
+   "Dispensables": [
+    "kernel",
+    "src/cpython",
+    "src/llvm",
+    "src/postgres"
+   ],
+   "Couplers": [
+    "src/folly",
+    "src/abseil",
+    "src/rust",
+    "src/openjdk"
+   ],
+   "Folk and anti-pattern smells": [
+    "kernel",
+    "src/postgres",
+    "src/redis",
+    "src/cpython",
+    "src/openjdk"
+   ],
+   "Domain smells that experts name": [
+    "src/postgres",
+    "src/redis",
+    "src/rust",
+    "src/cpython"
+   ]
+  },
+  "context": [
+   "smell",
+   "code"
+  ]
+ }
+}

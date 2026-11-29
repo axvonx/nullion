@@ -1,0 +1,55 @@
+[
+ {
+  "name": "Recursive descent",
+  "aliases": [
+   "recursive descent parser",
+   "recursive descent parsing"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LL(1)",
+  "aliases": [
+   "LL(1) parser",
+   "LL parser",
+   "LL(1) parsing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LALR(1)",
+  "aliases": [
+   "LALR",
+   "LALR parser",
+   "LALR(1) parser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Earley",
+  "aliases": [
+   "Earley parser",
+   "Earley algorithm",
+   "Earley parsing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Shunting-yard",
+  "aliases": [
+   "shunting yard",
+   "shunting-yard algorithm",
+   "shunting yard algorithm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Pratt parsing",
+  "aliases": [
+   "Pratt parser",
+   "Pratt",
+   "TDOP"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,45 @@
+{
+  "bootloader": [
+    {"name": "GRUB", "aliases": ["grub2"], "judge": "off-by-one", "evidence": "sys-boot/grub (liguros_stable); grub2 (opensuse_leap_15_6)", "why": "multi-boot PC loader, the most common Linux loader"},
+    {"name": "LILO", "aliases": [], "judge": "off-by-one", "evidence": "sys-boot/lilo (liguros_stable); lilo (t2)", "why": "Linux Loader, classic PC loader"},
+    {"name": "U-Boot", "aliases": [], "judge": "off-by-one", "evidence": "u-boot (opensuse_leap_15_6); u-boot (t2)", "why": "Das U-Boot, embedded board loader"},
+    {"name": "SYSLINUX", "aliases": [], "judge": "off-by-one", "evidence": "sys-boot/syslinux (liguros_stable); syslinux (opensuse_leap_15_6)", "why": "lightweight PC boot family (isolinux, extlinux)"},
+    {"name": "Windows Boot Manager", "aliases": [], "judge": "off-by-one", "evidence": "memory (no source)", "why": "Windows Vista-and-later loader (bootmgr)"},
+    {"name": "Limine", "aliases": [], "judge": "npe", "evidence": "sys-boot/limine (liguros_stable)", "why": "modern multiboot loader"},
+    {"name": "systemd-boot", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "formerly gummiboot; UEFI boot manager from the systemd project"},
+    {"name": "iPXE", "aliases": [], "judge": "npe", "evidence": "ipxe (opensuse_leap_15_6)", "why": "network loader, formerly gPXE"},
+    {"name": "Petitboot", "aliases": [], "judge": "npe", "evidence": "petitboot (t2)", "why": "OpenPOWER boot loader"},
+    {"name": "NTLDR", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "Windows NT through XP loader"},
+    {"name": "ELILO", "aliases": [], "judge": "leak", "evidence": "sys-boot/elilo (liguros_stable); elilo (opensuse_leap_15_6)", "why": "EFI build of LILO"},
+    {"name": "barebox", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "embedded boot loader, U-Boot's successor project"},
+    {"name": "Clover", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "Hackintosh-era EFI boot manager"},
+    {"name": "OpenCore", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "Apple-hardware OpenCore boot manager"},
+    {"name": "BOOTX", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "classic Mac OS loader"},
+    {"name": "rEFInd", "aliases": [], "judge": "heisenbug", "evidence": "sys-boot/refind (liguros_stable); refind (mageia_cauldron)", "why": "EFI boot manager, fork of rEFIt"},
+    {"name": "Etherboot", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "early network boot loader, iPXE's ancestor"},
+    {"name": "Quik", "aliases": [], "judge": "heisenbug", "evidence": "quik (t2)", "why": "PowerPC Linux loader"},
+    {"name": "Yaboot", "aliases": [], "judge": "heisenbug", "evidence": "sys-boot/yaboot (liguros_stable); yaboot (t2)", "why": "PowerPC Open Firmware loader"},
+    {"name": "boot0", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "FreeBSD first-stage boot loader"},
+    {"name": "SILO", "aliases": [], "judge": "race", "evidence": "sys-boot/silo (liguros_stable); silo (t2)", "why": "SPARC Linux loader"},
+    {"name": "aboot", "aliases": [], "judge": "race", "evidence": "sys-boot/aboot (liguros_stable); aboot (t2)", "why": "Alpha firmware boot loader"},
+    {"name": "MILO", "aliases": [], "judge": "race", "evidence": "sys-boot/milo (liguros_stable); milo (t2)", "why": "Alpha Linux loader"},
+    {"name": "RedBoot", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "eCos-based embedded boot loader"},
+    {"name": "boot2", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "FreeBSD second-stage loader"},
+    {"name": "PXELINUX", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "SYSLINUX family network loader"},
+    {"name": "PALO", "aliases": [], "judge": "heisenbug", "evidence": "sys-boot/palo (liguros_stable); palo (t2)", "why": "PA-RISC Linux boot loader"},
+    {"name": "arcload", "aliases": [], "judge": "heisenbug", "evidence": "arcload (t2)", "why": "ARC firmware Linux loader"},
+    {"name": "trustedgrub2", "aliases": [], "judge": "heisenbug", "evidence": "trustedgrub2 (opensuse_leap_15_6)", "why": "TPM-measuring fork of GRUB 2"},
+    {"name": "zfsbootmenu", "aliases": [], "judge": "heisenbug", "evidence": "sys-boot/zfsbootmenu (liguros_stable)", "why": "boot manager that starts kernels from ZFS"},
+    {"name": "m1n1", "aliases": [], "judge": "heisenbug", "evidence": "m1n1 (t2)", "why": "Apple Silicon stage-one loader"}
+  ],
+  "womm_candidates": [
+    {"name": "barebox", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "obscure-sounding embedded loader people reach for"},
+    {"name": "Clover", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "a boot manager most players will think is niche"},
+    {"name": "Petitboot", "aliases": [], "judge": "npe", "evidence": "petitboot (t2)", "why": "sounds like an obscure OpenPOWER choice"}
+  ],
+  "bitflip_candidates": [
+    {"name": "PALO", "aliases": [], "judge": "heisenbug", "evidence": "sys-boot/palo (liguros_stable); palo (t2)", "why": "a PA-RISC loader almost nobody has heard of"},
+    {"name": "arcload", "aliases": [], "judge": "heisenbug", "evidence": "arcload (t2)", "why": "a Linux loader for ARC firmware, delightfully deep"},
+    {"name": "Etherboot", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "ancient network loader, iPXE's ancestor"}
+  ]
+}

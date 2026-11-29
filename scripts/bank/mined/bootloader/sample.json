@@ -1,0 +1,112 @@
+[
+ {
+  "name": "efilinux",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "iPXE",
+  "aliases": [
+   "gPXE",
+   "iPXE boot"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "arcboot",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NTLDR",
+  "aliases": [
+   "NT Loader",
+   "NT OS Loader"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "LILO",
+  "aliases": [
+   "Linux Loader"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "boot1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "m1n1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "pxeboot",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "aboot",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BOOTX",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "XOSL",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LOADLIN",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "gptboot",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "U-Boot",
+  "aliases": [
+   "Das U-Boot"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "GRUB Legacy",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Gujin",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MCUboot",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ZFSBootMenu",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "rEFInd",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "pygrub",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

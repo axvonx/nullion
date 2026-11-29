@@ -1,0 +1,79 @@
+{
+ "heads": [
+  "window manager",
+  "compositing window manager",
+  "tiling window manager"
+ ],
+ "trees": [
+  "kernel",
+  "src/freebsd",
+  "src/win32"
+ ],
+ "repology": [
+  {
+   "repo": "openmandriva_rolling",
+   "category": "Window Manager/Utility"
+  },
+  {
+   "repo": "pclinuxos",
+   "category": "Graphical desktop/WindowMaker"
+  },
+  {
+   "repo": "alt_p11",
+   "category": "Graphical desktop/Window Maker"
+  },
+  {
+   "repo": "t2",
+   "category": "extra/windowmanager"
+  }
+ ],
+ "wiki": [
+  "Category:Window managers",
+  "Category:X window managers",
+  "Category:Free X window managers",
+  "Category:Tiling window managers",
+  "Category:Compositing window managers"
+ ],
+ "covers": {
+  "X11 tiling": [
+   "Category:Tiling window managers",
+   "Category:X window managers",
+   "openmandriva_rolling/Window Manager/Utility",
+   "t2/extra/windowmanager"
+  ],
+  "X11 stacking and floating": [
+   "Category:Free X window managers",
+   "Category:X window managers",
+   "pclinuxos/Graphical desktop/WindowMaker",
+   "alt_p11/Graphical desktop/Window Maker"
+  ],
+  "Historical Unix": [
+   "Category:X window managers",
+   "Category:Window managers",
+   "src/freebsd",
+   "kernel"
+  ],
+  "Wayland compositors that manage windows": [
+   "Category:Window managers",
+   "t2/extra/windowmanager",
+   "openmandriva_rolling/Window Manager/Utility"
+  ],
+  "Desktop-environment managers": [
+   "Category:Window managers",
+   "Category:Compositing window managers",
+   "t2/extra/windowmanager"
+  ],
+  "Compositing managers": [
+   "Category:Compositing window managers",
+   "Category:Free X window managers"
+  ],
+  "macOS tiling tools": [
+   "Category:Tiling window managers",
+   "src/win32",
+   "window manager"
+  ]
+ },
+ "context": [
+  "window manager"
+ ]
+}

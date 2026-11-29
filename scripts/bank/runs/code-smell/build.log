@@ -1,0 +1,20 @@
+drafted scripts/bank/scopes/code-smell.md (LLM draft: the owner vetoes)
+
+== pipeline code-smell: scripts/bank/pipeline.py code-smell
+[code-smell] plan: running...
+[code-smell] plan: done in 18s
+[code-smell] harvest: running...
+
+PIPELINE FAILED: harvest produced 9 lines in 1 batches: the plan's sources are too thin
+!! code-smell: its plan's sources failed at harvest (harvest produced 9 lines in 1 batches: the plan's sources are too thin); redrafting the plan once
+
+== pipeline code-smell (new plan): scripts/bank/pipeline.py code-smell --from plan --force
+[code-smell] plan: running...
+[code-smell] plan: done in 76s
+[code-smell] harvest: running...
+[code-smell] harvest: done in 13s
+[code-smell] filter: running...
+  code-smell: batch-00.b: 0 kept
+  code-smell: batch-00.a: 0 kept
+
+PIPELINE FAILED: GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 64 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest

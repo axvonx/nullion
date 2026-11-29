@@ -1,0 +1,28 @@
+--- haiku call, 139s, exit 0, prompt 33156 chars, stdout 17170 chars
+guage (Domain-specific list)", "why": "music specification language"}, {"name": "Structured Audio Orchestra Language", "aliases": ["SAOL"], "judge": "heisenbug", "evidence": "Structured Audio Orchestra Language (Domain-specific list)", "why": "MPEG-4 audio synthesis language"}, {"name": "Game Oriented Assembly Lisp", "aliases": ["GOAL"], "judge": "heisenbug", "evidence": "Game Oriented Assembly Lisp (Domain-specific list)", "why": "Jak-era game scripting Lisp"}], "womm_candidates": [{"name": "PostScript", "aliases": [], "judge": "leak", "evidence": "PostScript (Domain-specific list)", "why": "feels obscure, everyone's printer speaks it"}, {"name": "Starlark", "aliases": ["Bazel Starlark"], "judge": "race", "evidence": "Starlark (Domain-specific list)", "why": "sounds niche, daily Bazel users know it"}, {"name": "Jsonnet", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "picked as clever, widely used config DSL"}], "bitflip_candidates": [{"name": "Averest", "aliases": [], "judge": "heisenbug", "evidence": "Averest (HDL list)", "why": "obscure synchronous language, perfect deep cut"}, {"name": "Promela", "aliases": [], "judge": "heisenbug", "evidence": "Promela (Specification languages list)", "why": "SPIN's model language, delightfully deep"}, {"name": "Syntax Definition Formalism", "aliases": ["SDF"], "judge": "heisenbug", "evidence": "Syntax Definition Formalism (Domain-specific list)", "why": "grammar formalism few have heard of"}]}, "aliases": {}}
+
+
+--- haiku call, 153s, exit 0, prompt 16259 chars, stdout 17280 chars
+ (vim); openedge (pygments)", "why": "business 4GL"}, {"name": "LSL", "aliases": [], "judge": "heisenbug", "evidence": "lsl (vim syntax file names)", "why": "Second Life scripting"}, {"name": "WinBatch", "aliases": [], "judge": "heisenbug", "evidence": "winbatch (vim syntax file names)", "why": "Windows automation scripting"}, {"name": "TableGen", "aliases": [], "judge": "heisenbug", "evidence": "tablegen (pygments lexers)", "why": "LLVM record language"}, {"name": "Soong", "aliases": [], "judge": "heisenbug", "evidence": "soong (pygments lexers)", "why": "Android build language"}], "womm_candidates": [{"name": "Dhall", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "cliché obscure config pick"}, {"name": "Esterel", "aliases": [], "judge": "heisenbug", "evidence": "esterel (vim syntax file names)", "why": "cliché obscure reactive pick"}, {"name": "Promela", "aliases": [], "judge": "heisenbug", "evidence": "promela (vim syntax file names)", "why": "cliché obscure model pick"}], "bitflip_candidates": [{"name": "GNU poke", "aliases": [], "judge": "heisenbug", "evidence": "poke (vim syntax file names)", "why": "delightful binary-editing DSL"}, {"name": "Murphi", "aliases": [], "judge": "heisenbug", "evidence": "murphi (vim syntax file names)", "why": "delightfully named model checker"}, {"name": "Chatito", "aliases": [], "judge": "heisenbug", "evidence": "chatito (vim syntax file names)", "why": "delightfully obscure chatbot DSL"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 30s, exit 0, prompt 7661 chars, stdout 163 chars
+[15:23:20] 4
+
+Not validated: I have no shell tool here, so I couldn't run the `json.load` check. I re-read both files and they are well-formed JSON by inspection.
+
+
+--- haiku call, 24s, exit 0, prompt 10514 chars, stdout 1798 chars
+evidence": "TimeML; ISO-TimeML (Wikipedia DSL category list)", "why": "markup language for temporal annotation"}, {"name": "TreeDL", "aliases": [], "judge": "heisenbug", "evidence": "TreeDL (Wikipedia DSL category list)", "why": "tree description DSL, obscure"}, {"name": "Citation Style Language", "aliases": [], "judge": "race", "evidence": "Citation Style Language (Wikipedia DSL category list)", "why": "XML language for citation formatting rules"}], "womm_candidates": [{"name": "DATR", "aliases": [], "judge": "heisenbug", "evidence": "DATR (Wikipedia DSL category list)", "why": "sounds obscure, widely unknown"}, {"name": "TreeDL", "aliases": [], "judge": "heisenbug", "evidence": "TreeDL (Wikipedia DSL category list)", "why": "sounds obscure, widely unknown"}, {"name": "TimeML", "aliases": ["ISO-TimeML"], "judge": "heisenbug", "evidence": "TimeML; ISO-TimeML (Wikipedia DSL category list)", "why": "sounds clever, niche markup"}], "bitflip_candidates": [{"name": "DATR", "aliases": [], "judge": "heisenbug", "evidence": "DATR (Wikipedia DSL category list)", "why": "a lexical-representation language few have heard of"}, {"name": "TimeML", "aliases": ["ISO-TimeML"], "judge": "heisenbug", "evidence": "TimeML; ISO-TimeML (Wikipedia DSL category list)", "why": "a temporal annotation language with an ISO standard"}, {"name": "TreeDL", "aliases": [], "judge": "heisenbug", "evidence": "TreeDL (Wikipedia DSL category list)", "why": "a tree notation almost nobody names"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 187s, exit 0, prompt 7661 chars, stdout 156 chars
+[15:23:38] 123
+
+I could not run the `json.load` validation: this session has no shell tool. Both files were written by hand and need that check before use.
+
+
+--- gemini via claude:claude-haiku-5-5 call, 252s, exit 0, prompt 7661 chars, stdout 15 chars
+[15:24:43] 224
+
+

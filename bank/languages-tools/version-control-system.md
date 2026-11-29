@@ -2,11 +2,73 @@
 id: version-control-system · domain: languages-tools · status: draft
 > Any named software that records and manages revisions of a file tree, centralized or distributed, current or historical, such as RCS or Perforce.
 
-## Inbox
-- git (suggested: off-by-one)
-- svn (suggested: off-by-one)
-- mercurial (suggested: off-by-one)
-- Darcs (suggested: heisenbug)
-- Fossil (suggested: heisenbug)
-- Pijul (suggested: heisenbug)
-- Monotone (suggested: heisenbug)
+## Off-by-one
+- git | Git SCM (auto)
+
+## Works on my machine
+- Darcs
+- Monotone | Monotone (software)
+- Pijul
+
+## Null pointer exception
+- CVS | Concurrent Versions System (auto)
+- Subversion | svn | Apache Subversion (auto)
+- Mercurial | Mercurial SCM (auto)
+
+## Memory leak
+- PVCS (auto)
+- Visual SourceSafe | Microsoft Visual SourceSafe | VSS | SourceSafe (auto)
+- StarTeam (auto)
+- ClearCase | IBM DevOps Code ClearCase | IBM ClearCase | Rational ClearCase (auto)
+- CVSNT (auto)
+- Team Foundation Version Control | TFVC (auto)
+- Unity Version Control | Plastic SCM (auto)
+- SourceGear Vault (auto)
+- AccuRev | AccuRev SCM (auto)
+- SCCS | Source Code Control System (auto)
+
+## Race condition
+- Surround SCM (auto)
+- Jujutsu (auto)
+- Perforce | Helix Core | Perforce Helix (auto)
+- Fossil | Fossil (software) | Fossil SCM (auto)
+- BitKeeper | BitKeeper SCM (auto)
+
+## Heisenbug
+- GNU arch (auto)
+- The Librarian | The Librarian (version control system) (auto)
+- Panvalet (auto)
+- QVCS (auto)
+- IC Manage (auto)
+- Microsoft Delta (auto)
+- Sun WorkShop TeamWare | TeamWare (auto)
+- CA Harvest Software Change Manager (auto)
+- Piper (auto)
+- PTC Integrity (auto)
+- Rational Synergy (auto)
+- Distributed Concurrent Versions System (auto)
+- Code Co-op (auto)
+- Veracity (auto)
+- Aegis (auto)
+- Codeville (auto)
+- Continuus (auto)
+- GNU CSSC | CSSC (auto)
+- SVK (auto)
+- Gitless (auto)
+- PRCS (auto)
+- IBM CMVC (auto)
+- Apollo DSEE (auto)
+- Source Depot (auto)
+- DEC CMS (auto)
+- CA Librarian (auto)
+- CA Endevor (auto)
+- ChangeMan (auto)
+- DesignSync (auto)
+- Bazaar | GNU Bazaar | Breezy | bzr | Bazaar VCS (auto)
+- RCS | Revision Control System | GNU RCS (auto)
+- Dimensions CM (auto)
+- Sapling (auto)
+- MKS Source Integrity (auto)
+
+## Bit Flip
+- Vesta | Vesta (software configuration management)

@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py pseudorandom-number-generator sample  [0s, exit 0]
+pseudorandom-number-generator: sampled 20 of 73 unconfirmed answers -> scripts/bank/mined/pseudorandom-number-generator/sample.json
+
+--- haiku call, 30s, exit 0, prompt 7230 chars, stdout 3999 chars
+s, used as a generator. FCSR is an abbreviation alias. Heisenbug fits."}, "xoroshiro128**": {"member": true, "tier_ok": true, "why": "Named Blackman-Vigna variant in the xoroshiro family. Memory leak tier fits."}, "Coveyou generator": {"member": false, "tier_ok": true, "why": "Not confident this name exists as a generator in a source. Coveyou's name is tied to LCG spectral analysis (Coveyou and MacPherson, 1967). Strictness says reject when unsure."}, "ARS": {"member": true, "tier_ok": true, "why": "ARS is the AES-round counter-based generator in Random123 (Salmon et al., 2011), a named kind in a library's docs. Heisenbug fits."}, "Subtract with carry": {"member": true, "tier_ok": true, "why": "Named Marsaglia and Zaman generator (1991), the base of RANLUX. A literature kind. Race tier fits specialists."}, "RANLUX": {"member": true, "tier_ok": true, "why": "Named Lüscher generator in CERN libraries. ranlxd and ranlxs are single- and double-precision function names of that generator, so they are aliases, not separate entries. Heisenbug fits HEP specialists."}, "Salsa20": {"member": true, "tier_ok": true, "why": "Named Bernstein design, used as a CSPRNG by its own name, the same way ChaCha20 is. Race tier fits; it is less known than ChaCha20."}, "ChaCha20": {"member": true, "tier_ok": true, "why": "Named design used as a CSPRNG (Linux kernel random, the scope's own example). ChaCha is the family alias, and 'ChaCha20 CSPRNG' is a descriptive alias. Off-by-one fits the scope."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py pseudorandom-number-generator score  [0s, exit 0]
+pseudorandom-number-generator: precision 95% (19/20), tier ok 18/20
+

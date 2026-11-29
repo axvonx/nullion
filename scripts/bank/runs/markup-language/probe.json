@@ -1,0 +1,522 @@
+[
+ {
+  "name": "HTML",
+  "aliases": [
+   "HyperText Markup Language"
+  ],
+  "sub_kind": "document standards",
+  "depth": "common"
+ },
+ {
+  "name": "XML",
+  "aliases": [
+   "eXtensible Markup Language"
+  ],
+  "sub_kind": "document standards",
+  "depth": "common"
+ },
+ {
+  "name": "Markdown",
+  "aliases": [
+   "md"
+  ],
+  "sub_kind": "lightweight markup",
+  "depth": "common"
+ },
+ {
+  "name": "LaTeX",
+  "aliases": [
+   "Latex",
+   "LaTEX"
+  ],
+  "sub_kind": "typesetting",
+  "depth": "common"
+ },
+ {
+  "name": "TeX",
+  "aliases": [
+   "Tex",
+   "Plain TeX"
+  ],
+  "sub_kind": "typesetting",
+  "depth": "common"
+ },
+ {
+  "name": "SVG",
+  "aliases": [
+   "Scalable Vector Graphics"
+  ],
+  "sub_kind": "XML vocabularies",
+  "depth": "common"
+ },
+ {
+  "name": "BBCode",
+  "aliases": [
+   "bulletin board code",
+   "bb code"
+  ],
+  "sub_kind": "forum markup",
+  "depth": "common"
+ },
+ {
+  "name": "MediaWiki wikitext",
+  "aliases": [
+   "wikitext",
+   "MediaWiki markup",
+   "Wikipedia markup"
+  ],
+  "sub_kind": "wiki markup",
+  "depth": "common"
+ },
+ {
+  "name": "RSS",
+  "aliases": [
+   "Really Simple Syndication",
+   "Rich Site Summary"
+  ],
+  "sub_kind": "XML vocabularies",
+  "depth": "common"
+ },
+ {
+  "name": "reStructuredText",
+  "aliases": [
+   "reST",
+   "RST",
+   "restructuredtext"
+  ],
+  "sub_kind": "lightweight markup",
+  "depth": "common"
+ },
+ {
+  "name": "AsciiDoc",
+  "aliases": [
+   "Asciidoc",
+   "ASCIIDOC"
+  ],
+  "sub_kind": "lightweight markup",
+  "depth": "common"
+ },
+ {
+  "name": "Textile",
+  "aliases": [
+   "Textile markup"
+  ],
+  "sub_kind": "lightweight markup",
+  "depth": "common"
+ },
+ {
+  "name": "Org-mode",
+  "aliases": [
+   "Org mode",
+   "org",
+   "Org markup",
+   "Org"
+  ],
+  "sub_kind": "lightweight markup",
+  "depth": "common"
+ },
+ {
+  "name": "SGML",
+  "aliases": [
+   "Standard Generalized Markup Language"
+  ],
+  "sub_kind": "document standards",
+  "depth": "common"
+ },
+ {
+  "name": "troff",
+  "aliases": [
+   "roff"
+  ],
+  "sub_kind": "roff family",
+  "depth": "common"
+ },
+ {
+  "name": "DocBook",
+  "aliases": [
+   "DocBook XML",
+   "DocBook SGML"
+  ],
+  "sub_kind": "document standards",
+  "depth": "mid"
+ },
+ {
+  "name": "nroff",
+  "aliases": [
+   "n-roff"
+  ],
+  "sub_kind": "roff family",
+  "depth": "mid"
+ },
+ {
+  "name": "Creole",
+  "aliases": [
+   "WikiCreole",
+   "Wiki Creole"
+  ],
+  "sub_kind": "lightweight markup",
+  "depth": "mid"
+ },
+ {
+  "name": "Confluence wiki markup",
+  "aliases": [
+   "Confluence markup",
+   "Jira wiki markup"
+  ],
+  "sub_kind": "wiki markup",
+  "depth": "mid"
+ },
+ {
+  "name": "DokuWiki syntax",
+  "aliases": [
+   "DokuWiki",
+   "Dokuwiki markup"
+  ],
+  "sub_kind": "wiki markup",
+  "depth": "mid"
+ },
+ {
+  "name": "MathML",
+  "aliases": [
+   "Mathematical Markup Language"
+  ],
+  "sub_kind": "XML vocabularies",
+  "depth": "mid"
+ },
+ {
+  "name": "AsciiMath",
+  "aliases": [
+   "ASCIIMath",
+   "asciimath"
+  ],
+  "sub_kind": "lightweight markup",
+  "depth": "mid"
+ },
+ {
+  "name": "XAML",
+  "aliases": [
+   "Extensible Application Markup Language"
+  ],
+  "sub_kind": "XML vocabularies",
+  "depth": "mid"
+ },
+ {
+  "name": "Atom",
+  "aliases": [
+   "Atom Syndication Format",
+   "Atom feed"
+  ],
+  "sub_kind": "XML vocabularies",
+  "depth": "mid"
+ },
+ {
+  "name": "KML",
+  "aliases": [
+   "Keyhole Markup Language"
+  ],
+  "sub_kind": "XML vocabularies",
+  "depth": "mid"
+ },
+ {
+  "name": "Doxygen markup",
+  "aliases": [
+   "Doxygen",
+   "doxygen comments"
+  ],
+  "sub_kind": "in-source documentation markup",
+  "depth": "mid"
+ },
+ {
+  "name": "POD",
+  "aliases": [
+   "Plain Old Documentation",
+   "Perl POD"
+  ],
+  "sub_kind": "in-source documentation markup",
+  "depth": "mid"
+ },
+ {
+  "name": "Typst",
+  "aliases": [
+   "typst markup"
+  ],
+  "sub_kind": "typesetting",
+  "depth": "mid"
+ },
+ {
+  "name": "ConTeXt",
+  "aliases": [
+   "Context",
+   "ConTeXt MkIV"
+  ],
+  "sub_kind": "typesetting",
+  "depth": "mid"
+ },
+ {
+  "name": "RTF",
+  "aliases": [
+   "Rich Text Format"
+  ],
+  "sub_kind": "document standards",
+  "depth": "mid"
+ },
+ {
+  "name": "Trac wiki markup",
+  "aliases": [
+   "Trac wiki syntax",
+   "Trac markup"
+  ],
+  "sub_kind": "wiki markup",
+  "depth": "mid"
+ },
+ {
+  "name": "RDoc markup",
+  "aliases": [
+   "RDoc",
+   "Ruby RDoc"
+  ],
+  "sub_kind": "in-source documentation markup",
+  "depth": "mid"
+ },
+ {
+  "name": "VoiceXML",
+  "aliases": [
+   "Voice XML",
+   "VXML"
+  ],
+  "sub_kind": "XML vocabularies",
+  "depth": "mid"
+ },
+ {
+  "name": "Djot",
+  "aliases": [
+   "djot markup"
+  ],
+  "sub_kind": "lightweight markup",
+  "depth": "mid"
+ },
+ {
+  "name": "Gemtext",
+  "aliases": [
+   "gemini markup",
+   "text/gemini"
+  ],
+  "sub_kind": "lightweight markup",
+  "depth": "mid"
+ },
+ {
+  "name": "Texinfo",
+  "aliases": [
+   "GNU Texinfo",
+   "texi"
+  ],
+  "sub_kind": "roff family",
+  "depth": "deep"
+ },
+ {
+  "name": "DITA",
+  "aliases": [
+   "Darwin Information Typing Architecture"
+  ],
+  "sub_kind": "document standards",
+  "depth": "deep"
+ },
+ {
+  "name": "TEI",
+  "aliases": [
+   "Text Encoding Initiative",
+   "TEI XML"
+  ],
+  "sub_kind": "document standards",
+  "depth": "deep"
+ },
+ {
+  "name": "GML",
+  "aliases": [
+   "Generalized Markup Language",
+   "IBM GML"
+  ],
+  "sub_kind": "document standards",
+  "depth": "deep"
+ },
+ {
+  "name": "Lout",
+  "aliases": [
+   "Lout typesetting language"
+  ],
+  "sub_kind": "typesetting",
+  "depth": "deep"
+ },
+ {
+  "name": "Scribe",
+  "aliases": [
+   "Scribe document formatter",
+   "Scribe markup"
+  ],
+  "sub_kind": "typesetting",
+  "depth": "deep"
+ },
+ {
+  "name": "RUNOFF",
+  "aliases": [
+   "runoff"
+  ],
+  "sub_kind": "roff family",
+  "depth": "deep"
+ },
+ {
+  "name": "ditroff",
+  "aliases": [
+   "device-independent troff"
+  ],
+  "sub_kind": "roff family",
+  "depth": "deep"
+ },
+ {
+  "name": "mdoc",
+  "aliases": [
+   "mdoc macros",
+   "BSD mdoc"
+  ],
+  "sub_kind": "roff family",
+  "depth": "deep"
+ },
+ {
+  "name": "Wakka markup",
+  "aliases": [
+   "WakkaWiki markup",
+   "Wakka"
+  ],
+  "sub_kind": "forum markup",
+  "depth": "deep"
+ },
+ {
+  "name": "SMIL",
+  "aliases": [
+   "Synchronized Multimedia Integration Language"
+  ],
+  "sub_kind": "XML vocabularies",
+  "depth": "deep"
+ },
+ {
+  "name": "MusicXML",
+  "aliases": [
+   "Music XML"
+  ],
+  "sub_kind": "XML vocabularies",
+  "depth": "deep"
+ },
+ {
+  "name": "XUL",
+  "aliases": [
+   "XML User Interface Language"
+  ],
+  "sub_kind": "XML vocabularies",
+  "depth": "deep"
+ },
+ {
+  "name": "XForms",
+  "aliases": [
+   "XML Forms"
+  ],
+  "sub_kind": "XML vocabularies",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenMath",
+  "aliases": [
+   "Open Math"
+  ],
+  "sub_kind": "XML vocabularies",
+  "depth": "deep"
+ },
+ {
+  "name": "IBM BookMaster",
+  "aliases": [
+   "BookMaster",
+   "BookMaster markup"
+  ],
+  "sub_kind": "document standards",
+  "depth": "deep"
+ },
+ {
+  "name": "SCRIPT/VS",
+  "aliases": [
+   "Script/VS",
+   "SCRIPT VS"
+  ],
+  "sub_kind": "typesetting",
+  "depth": "deep"
+ },
+ {
+  "name": "HyTime",
+  "aliases": [
+   "Hypermedia/Time-based Structuring Language"
+  ],
+  "sub_kind": "document standards",
+  "depth": "deep"
+ },
+ {
+  "name": "JSPWiki markup",
+  "aliases": [
+   "JSPWiki",
+   "JSPWiki syntax"
+  ],
+  "sub_kind": "wiki markup",
+  "depth": "deep"
+ },
+ {
+  "name": "PukiWiki",
+  "aliases": [
+   "PukiWiki syntax",
+   "Pukiwiki markup"
+  ],
+  "sub_kind": "wiki markup",
+  "depth": "deep"
+ },
+ {
+  "name": "Tiki wiki syntax",
+  "aliases": [
+   "TikiWiki syntax",
+   "TikiWiki markup"
+  ],
+  "sub_kind": "wiki markup",
+  "depth": "deep"
+ },
+ {
+  "name": "UBB Code",
+  "aliases": [
+   "UBB",
+   "Ultimate Bulletin Board code"
+  ],
+  "sub_kind": "forum markup",
+  "depth": "deep"
+ },
+ {
+  "name": "Wikidot markup",
+  "aliases": [
+   "Wikidot syntax",
+   "Wikidot"
+  ],
+  "sub_kind": "wiki markup",
+  "depth": "deep"
+ },
+ {
+  "name": "Zim wiki markup",
+  "aliases": [
+   "Zim wiki syntax",
+   "Zim"
+  ],
+  "sub_kind": "wiki markup",
+  "depth": "deep"
+ },
+ {
+  "name": "Haddock markup",
+  "aliases": [
+   "Haddock",
+   "Haddock comments"
+  ],
+  "sub_kind": "in-source documentation markup",
+  "depth": "deep"
+ }
+]

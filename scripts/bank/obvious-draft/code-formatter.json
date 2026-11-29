@@ -1,0 +1,201 @@
+[
+ {
+  "name": "Prettier",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Black",
+  "aliases": [
+   "black python"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "gofmt",
+  "aliases": [
+   "go fmt tool"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "rustfmt",
+  "aliases": [
+   "rust fmt"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "clang-format",
+  "aliases": [
+   "clang format",
+   "clangformat"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "astyle",
+  "aliases": [
+   "Artistic Style"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "uncrustify",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "yapf",
+  "aliases": [
+   "Yet Another Python Formatter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "autopep8",
+  "aliases": [
+   "auto pep8"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "indent",
+  "aliases": [
+   "GNU indent"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Biome",
+  "aliases": [
+   "biome formatter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "gofumpt",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "goimports",
+  "aliases": [
+   "go imports"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "google-java-format",
+  "aliases": [
+   "Google Java Format"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "scalafmt",
+  "aliases": [
+   "scala fmt"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ktlint",
+  "aliases": [
+   "Kotlin lint"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "StyLua",
+  "aliases": [
+   "stylua"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "shfmt",
+  "aliases": [
+   "shell formatter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "js-beautify",
+  "aliases": [
+   "js beautify",
+   "jsbeautify"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "elm-format",
+  "aliases": [
+   "elm format"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ocamlformat",
+  "aliases": [
+   "ocaml format"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ormolu",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "stylish-haskell",
+  "aliases": [
+   "stylish haskell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "perltidy",
+  "aliases": [
+   "perl tidy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pgFormatter",
+  "aliases": [
+   "pg_format",
+   "pg format"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sqlfluff",
+  "aliases": [
+   "SQLFluff"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "cmake-format",
+  "aliases": [
+   "cmake_format"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "buildifier",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "fantomas",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "dprint",
+  "aliases": [],
+  "tier": "npe"
+ }
+]

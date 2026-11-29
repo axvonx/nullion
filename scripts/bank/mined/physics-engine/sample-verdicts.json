@@ -1,0 +1,102 @@
+{
+ "AGX Dynamics": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named commercial rigid and soft body engine (Algoryx). Evidence: memory (no source). Specialist tier fits."
+ },
+ "Simbody": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named multibody dynamics library, in scope under robotics and multibody. Evidence: memory (no source). Race matches the scope example."
+ },
+ "Brax": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named differentiable physics engine in JAX (Google). Evidence: memory (no source). Race matches the scope example."
+ },
+ "Project Chrono": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named multiphysics simulation engine with its own project name. Evidence: memory (no source). Specialist tier fits."
+ },
+ "Havok Cloth": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Separately named Havok product for cloth simulation, like a named component of an engine. Evidence: memory (no source). Specialist tier fits. Borderline as a sub-part of Havok, so check it against the Havok entry."
+ },
+ "ode4j": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Java port of ODE, which the scope allows as a separately named port. Evidence: memory (no source). Obscure, so heisenbug fits."
+ },
+ "RealFlow": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named program (Next Limit) that steps fluid and particle simulations, which the scope allows as a program. Evidence: memory (no source). Specialist tier fits."
+ },
+ "Box3D": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 3D physics engine by Erin Catto, announced as Box2D's successor. Evidence: memory (no source). Specialist tier fits a new engine. Low confidence in the details, so verify it exists in a source."
+ },
+ "Genesis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named differentiable robotics physics simulation platform, listed in the scope under heisenbug. Evidence: memory (no source). Heisenbug fits."
+ },
+ "Mantaflow": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named fluid simulation framework, in scope under particles and fluids. Evidence: memory (no source). Specialist tier fits."
+ },
+ "Physac": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named single-file physics engine for raylib. Evidence: memory (no source). Obscure, so heisenbug fits."
+ },
+ "Box2D": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 2D rigid-body engine, the scope's off-by-one example. Evidence: memory (no source)."
+ },
+ "Havok": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named commercial physics engine, the scope's off-by-one example. Evidence: memory (no source). Aliases Havok Physics and Havok Engine are bindings of the same name."
+ },
+ "OE-Cake!": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Unsure this physics engine exists under this name, and no source is in the batch, so per the strict rule it is false. Heisenbug would fit if it is real."
+ },
+ "Simulation Open Framework Architecture": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Full name of SOFA, a named soft-body and multiphysics simulation framework. Evidence: memory (no source). Race fits. If SOFA appears as its own entry, it is an abbreviation alias and should merge."
+ },
+ "LiquidFun": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named particle and fluid extension of Box2D from Google, in scope under particles and fluids. Evidence: memory (no source). Race matches the scope example."
+ },
+ "Rapier": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Rust rigid-body physics engine (Dimforge). Evidence: memory (no source). NPE matches the scope example."
+ },
+ "p2.js": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named JavaScript 2D physics engine, in scope under web engines. Evidence: memory (no source). Heisenbug matches the scope example."
+ },
+ "Farseer Physics": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named C# port of Box2D for XNA and .NET. Evidence: memory (no source). Heisenbug fits."
+ },
+ "Cannon.js": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named JavaScript physics engine, in scope under web engines. Evidence: memory (no source). NPE matches the scope example. The alias cannon-es is a separate fork name, so decide separately whether to keep it as an alias."
+ }
+}

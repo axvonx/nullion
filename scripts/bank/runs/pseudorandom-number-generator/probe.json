@@ -1,0 +1,599 @@
+[
+ {
+  "name": "Mersenne Twister",
+  "aliases": [
+   "MT19937",
+   "MT",
+   "Mersenne twister",
+   "MT19937-32"
+  ],
+  "sub_kind": "Twisted and large-state",
+  "depth": "common"
+ },
+ {
+  "name": "Linear congruential generator",
+  "aliases": [
+   "LCG",
+   "linear congruential",
+   "linear congruential RNG"
+  ],
+  "sub_kind": "Linear congruential",
+  "depth": "common"
+ },
+ {
+  "name": "xorshift",
+  "aliases": [
+   "Xorshift",
+   "xorshift generator",
+   "Marsaglia xorshift"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "common"
+ },
+ {
+  "name": "xorshift128+",
+  "aliases": [
+   "xorshift128plus",
+   "xorshift128 plus",
+   "xs128+"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "common"
+ },
+ {
+  "name": "PCG",
+  "aliases": [
+   "PCG random",
+   "permuted congruential generator",
+   "PCG random number generator"
+  ],
+  "sub_kind": "Counter-based and splittable",
+  "depth": "common"
+ },
+ {
+  "name": "ChaCha20",
+  "aliases": [
+   "ChaCha",
+   "ChaCha20 CSPRNG",
+   "ChaCha20 stream"
+  ],
+  "sub_kind": "Cryptographic",
+  "depth": "common"
+ },
+ {
+  "name": "xoshiro256**",
+  "aliases": [
+   "xoshiro",
+   "xoshiro256starstar",
+   "xoshiro256 starstar"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "common"
+ },
+ {
+  "name": "SplitMix",
+  "aliases": [
+   "SplitMix64",
+   "splitmix",
+   "SplittableRandom"
+  ],
+  "sub_kind": "Counter-based and splittable",
+  "depth": "common"
+ },
+ {
+  "name": "Middle-square method",
+  "aliases": [
+   "middle square",
+   "middle-square",
+   "von Neumann middle-square",
+   "middle square method"
+  ],
+  "sub_kind": "Historical",
+  "depth": "common"
+ },
+ {
+  "name": "Park-Miller minimal standard",
+  "aliases": [
+   "MINSTD",
+   "Park-Miller",
+   "minimal standard",
+   "Park Miller"
+  ],
+  "sub_kind": "Linear congruential",
+  "depth": "common"
+ },
+ {
+  "name": "Blum Blum Shub",
+  "aliases": [
+   "BBS",
+   "Blum-Blum-Shub",
+   "Blum Blum Shub generator"
+  ],
+  "sub_kind": "Cryptographic",
+  "depth": "common"
+ },
+ {
+  "name": "Lehmer generator",
+  "aliases": [
+   "Lehmer RNG",
+   "Lehmer random number generator",
+   "Lehmer"
+  ],
+  "sub_kind": "Linear congruential",
+  "depth": "common"
+ },
+ {
+  "name": "Lagged Fibonacci generator",
+  "aliases": [
+   "LFG",
+   "lagged Fibonacci",
+   "additive lagged Fibonacci"
+  ],
+  "sub_kind": "Lagged and additive",
+  "depth": "common"
+ },
+ {
+  "name": "Yarrow",
+  "aliases": [
+   "Yarrow algorithm",
+   "Yarrow PRNG"
+  ],
+  "sub_kind": "Cryptographic",
+  "depth": "common"
+ },
+ {
+  "name": "xoroshiro128+",
+  "aliases": [
+   "xoroshiro",
+   "xoroshiro128plus",
+   "xoroshiro128 plus"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "common"
+ },
+ {
+  "name": "Tausworthe generator",
+  "aliases": [
+   "Tausworthe",
+   "taus88",
+   "Tausworthe-88"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "mid"
+ },
+ {
+  "name": "WELL",
+  "aliases": [
+   "WELL512",
+   "WELL1024a",
+   "Well Equidistributed Long-period Linear"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "mid"
+ },
+ {
+  "name": "xoroshiro128**",
+  "aliases": [
+   "xoroshiro128starstar",
+   "xoroshiro128 starstar"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "mid"
+ },
+ {
+  "name": "MT19937-64",
+  "aliases": [
+   "MT19937 64",
+   "64-bit Mersenne Twister",
+   "mt19937_64"
+  ],
+  "sub_kind": "Twisted and large-state",
+  "depth": "mid"
+ },
+ {
+  "name": "PCG-XSH-RR",
+  "aliases": [
+   "PCG32",
+   "pcg32",
+   "PCG XSH RR"
+  ],
+  "sub_kind": "Counter-based and splittable",
+  "depth": "mid"
+ },
+ {
+  "name": "PCG64",
+  "aliases": [
+   "pcg64",
+   "PCG-64",
+   "NumPy PCG64"
+  ],
+  "sub_kind": "Counter-based and splittable",
+  "depth": "mid"
+ },
+ {
+  "name": "Knuth's subtractive generator",
+  "aliases": [
+   "subtractive generator",
+   "Knuth subtractive",
+   "TAOCP subtractive generator"
+  ],
+  "sub_kind": "Lagged and additive",
+  "depth": "mid"
+ },
+ {
+  "name": "Wichmann-Hill",
+  "aliases": [
+   "Wichmann Hill",
+   "Wichmann-Hill generator",
+   "WH generator"
+  ],
+  "sub_kind": "Multiple recursive and combined",
+  "depth": "mid"
+ },
+ {
+  "name": "KISS",
+  "aliases": [
+   "KISS99",
+   "Keep It Simple Stupid",
+   "Marsaglia KISS"
+  ],
+  "sub_kind": "Multiple recursive and combined",
+  "depth": "mid"
+ },
+ {
+  "name": "Threefry",
+  "aliases": [
+   "Threefry-2x64",
+   "Threefry4x32",
+   "Threefry2x32"
+  ],
+  "sub_kind": "Counter-based and splittable",
+  "depth": "mid"
+ },
+ {
+  "name": "Philox",
+  "aliases": [
+   "Philox4x32",
+   "Philox4x32-10",
+   "Philox-4x32-10"
+  ],
+  "sub_kind": "Counter-based and splittable",
+  "depth": "mid"
+ },
+ {
+  "name": "Fortuna",
+  "aliases": [
+   "Fortuna CSPRNG",
+   "Fortuna PRNG"
+  ],
+  "sub_kind": "Cryptographic",
+  "depth": "mid"
+ },
+ {
+  "name": "RANDU",
+  "aliases": [
+   "IBM RANDU",
+   "RANDU LCG"
+  ],
+  "sub_kind": "Linear congruential",
+  "depth": "mid"
+ },
+ {
+  "name": "Xorshift*",
+  "aliases": [
+   "xorshift*",
+   "xorshift64*",
+   "xorshift64star",
+   "Marsaglia xorshift*"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "mid"
+ },
+ {
+  "name": "Combined multiple recursive generator",
+  "aliases": [
+   "CMRG",
+   "L'Ecuyer combined MRG",
+   "combined MRG"
+  ],
+  "sub_kind": "Multiple recursive and combined",
+  "depth": "mid"
+ },
+ {
+  "name": "Blum-Micali generator",
+  "aliases": [
+   "Blum Micali",
+   "Blum-Micali",
+   "Blum Micali generator"
+  ],
+  "sub_kind": "Cryptographic",
+  "depth": "mid"
+ },
+ {
+  "name": "TinyMT",
+  "aliases": [
+   "Tiny Mersenne Twister",
+   "TinyMT32",
+   "tinymt"
+  ],
+  "sub_kind": "Twisted and large-state",
+  "depth": "mid"
+ },
+ {
+  "name": "SFMT",
+  "aliases": [
+   "SIMD-oriented Fast Mersenne Twister",
+   "SIMD-oriented fast Mersenne Twister",
+   "Fast Mersenne Twister"
+  ],
+  "sub_kind": "Twisted and large-state",
+  "depth": "mid"
+ },
+ {
+  "name": "Multiply-with-carry",
+  "aliases": [
+   "MWC",
+   "multiply with carry",
+   "Marsaglia multiply-with-carry"
+  ],
+  "sub_kind": "Lagged and additive",
+  "depth": "mid"
+ },
+ {
+  "name": "Subtract-with-carry",
+  "aliases": [
+   "SWC",
+   "subtract with carry",
+   "Marsaglia subtract-with-carry"
+  ],
+  "sub_kind": "Lagged and additive",
+  "depth": "mid"
+ },
+ {
+  "name": "MRG32k3a",
+  "aliases": [
+   "MRG32k3a generator",
+   "L'Ecuyer MRG32k3a",
+   "MRG32k3"
+  ],
+  "sub_kind": "Multiple recursive and combined",
+  "depth": "deep"
+ },
+ {
+  "name": "Xorgens",
+  "aliases": [
+   "xorgens",
+   "Brent's xorgens",
+   "xorgens generator"
+  ],
+  "sub_kind": "Twisted and large-state",
+  "depth": "deep"
+ },
+ {
+  "name": "Dual_EC_DRBG",
+  "aliases": [
+   "Dual EC DRBG",
+   "Dual_EC",
+   "Dual EC"
+  ],
+  "sub_kind": "Cryptographic",
+  "depth": "deep"
+ },
+ {
+  "name": "CTR_DRBG",
+  "aliases": [
+   "CTR-DRBG",
+   "CTR DRBG",
+   "NIST CTR_DRBG"
+  ],
+  "sub_kind": "Cryptographic",
+  "depth": "deep"
+ },
+ {
+  "name": "Hash_DRBG",
+  "aliases": [
+   "Hash-DRBG",
+   "Hash DRBG",
+   "NIST Hash_DRBG"
+  ],
+  "sub_kind": "Cryptographic",
+  "depth": "deep"
+ },
+ {
+  "name": "HMAC_DRBG",
+  "aliases": [
+   "HMAC-DRBG",
+   "HMAC DRBG",
+   "NIST HMAC_DRBG"
+  ],
+  "sub_kind": "Cryptographic",
+  "depth": "deep"
+ },
+ {
+  "name": "xorwow",
+  "aliases": [
+   "XORWOW",
+   "Marsaglia xorwow",
+   "CURAND xorwow"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "deep"
+ },
+ {
+  "name": "dSFMT",
+  "aliases": [
+   "double SFMT",
+   "double-precision SFMT",
+   "dSFMT19937"
+  ],
+  "sub_kind": "Twisted and large-state",
+  "depth": "deep"
+ },
+ {
+  "name": "xoshiro256++",
+  "aliases": [
+   "xoshiro256plusplus",
+   "xoshiro256 plusplus",
+   "xoshiro256pp"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "deep"
+ },
+ {
+  "name": "xoshiro128**",
+  "aliases": [
+   "xoshiro128starstar",
+   "xoshiro128 starstar"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "deep"
+ },
+ {
+  "name": "Squares",
+  "aliases": [
+   "Squares RNG",
+   "Squares counter-based RNG",
+   "Widynski Squares"
+  ],
+  "sub_kind": "Counter-based and splittable",
+  "depth": "deep"
+ },
+ {
+  "name": "GFSR",
+  "aliases": [
+   "generalized feedback shift register",
+   "generalised feedback shift register",
+   "GFSR generator"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "deep"
+ },
+ {
+  "name": "Ranlux",
+  "aliases": [
+   "RANLUX",
+   "Lüscher Ranlux",
+   "Luscher RANLUX"
+  ],
+  "sub_kind": "Lagged and additive",
+  "depth": "deep"
+ },
+ {
+  "name": "Salsa20",
+  "aliases": [
+   "Salsa20 CSPRNG",
+   "Salsa20 stream",
+   "Salsa20/20"
+  ],
+  "sub_kind": "Cryptographic",
+  "depth": "deep"
+ },
+ {
+  "name": "PCG-XSL-RR",
+  "aliases": [
+   "PCG XSL RR",
+   "PCG64 XSL-RR",
+   "pcg64 xsl rr"
+  ],
+  "sub_kind": "Counter-based and splittable",
+  "depth": "deep"
+ },
+ {
+  "name": "xoroshiro128++",
+  "aliases": [
+   "xoroshiro128plusplus",
+   "xoroshiro128 plusplus",
+   "xoroshiro128pp"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "deep"
+ },
+ {
+  "name": "xoshiro512**",
+  "aliases": [
+   "xoshiro512starstar",
+   "xoshiro512 starstar"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "deep"
+ },
+ {
+  "name": "Micali-Schnorr generator",
+  "aliases": [
+   "Micali-Schnorr",
+   "Micali Schnorr",
+   "Micali-Schnorr PRG"
+  ],
+  "sub_kind": "Cryptographic",
+  "depth": "deep"
+ },
+ {
+  "name": "ChaCha12",
+  "aliases": [
+   "ChaCha-12",
+   "ChaCha12 CSPRNG",
+   "ChaCha12 stream"
+  ],
+  "sub_kind": "Cryptographic",
+  "depth": "deep"
+ },
+ {
+  "name": "sfc64",
+  "aliases": [
+   "SFC64",
+   "Small Fast Counting 64",
+   "sfc64 generator"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "deep"
+ },
+ {
+  "name": "Romu",
+  "aliases": [
+   "RomuDuoJr",
+   "Romu generator",
+   "RomuTrio"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "deep"
+ },
+ {
+  "name": "xoshiro256+",
+  "aliases": [
+   "xoshiro256plus",
+   "xoshiro256 plus"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "deep"
+ },
+ {
+  "name": "MIXMAX",
+  "aliases": [
+   "mixmax",
+   "Savvidy MIXMAX",
+   "MIXMAX generator"
+  ],
+  "sub_kind": "Multiple recursive and combined",
+  "depth": "deep"
+ },
+ {
+  "name": "Xorshift1024*",
+  "aliases": [
+   "xorshift1024star",
+   "xorshift1024*",
+   "xorshift1024"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "deep"
+ },
+ {
+  "name": "Combined Tausworthe generator",
+  "aliases": [
+   "L'Ecuyer combined Tausworthe",
+   "taus113",
+   "combined Tausworthe"
+  ],
+  "sub_kind": "Shift-register and xorshift",
+  "depth": "deep"
+ }
+]

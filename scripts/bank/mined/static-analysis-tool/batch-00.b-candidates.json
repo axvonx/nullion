@@ -1,0 +1,515 @@
+{
+ "static-analysis-tool": [
+  {
+   "name": "Astrée",
+   "aliases": [
+    "Astree"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Astrée (static analysis)",
+   "why": "abstract interpreter, deep verifier"
+  },
+  {
+   "name": "Frama-C",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Frama-C",
+   "why": "formal verification platform"
+  },
+  {
+   "name": "C Bounded Model Checker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "C Bounded Model Checker",
+   "why": "bounded model checker for C"
+  },
+  {
+   "name": "BLAST model checker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BLAST model checker",
+   "why": "research model checker"
+  },
+  {
+   "name": "CPAchecker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CPAchecker",
+   "why": "configurable program analysis research tool"
+  },
+  {
+   "name": "Polyspace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Polyspace",
+   "why": "embedded abstract interpretation verifier"
+  },
+  {
+   "name": "ECLAIR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ECLAIR",
+   "why": "static analysis platform, niche"
+  },
+  {
+   "name": "Fluctuat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fluctuat",
+   "why": "abstract interpreter for floating point"
+  },
+  {
+   "name": "Liquid Haskell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liquid Haskell",
+   "why": "refinement type checker for Haskell"
+  },
+  {
+   "name": "MALPAS",
+   "aliases": [
+    "MALPAS Software Static Analysis Toolset"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MALPAS Software Static Analysis Toolset",
+   "why": "old UK safety-critical analysis toolset"
+  },
+  {
+   "name": "SofCheck Inspector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SofCheck Inspector",
+   "why": "Ada and C static analyser"
+  },
+  {
+   "name": "CodePeer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CodePeer",
+   "why": "AdaCore static analyser, specialist"
+  },
+  {
+   "name": "Helix QAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Helix QAC",
+   "why": "commercial C/C++ analyser, specialist"
+  },
+  {
+   "name": "ConQAT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConQAT",
+   "why": "research quality analysis toolkit"
+  },
+  {
+   "name": "Bauhaus Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bauhaus Project (computing)",
+   "why": "research reverse-engineering analysis suite"
+  },
+  {
+   "name": "Semmle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Semmle",
+   "why": "predecessor of CodeQL"
+  },
+  {
+   "name": "Klocwork",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Klocwork",
+   "why": "commercial C/C++ analyser, specialist"
+  },
+  {
+   "name": "Yasca",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yasca",
+   "why": "open-source multi-language security scanner"
+  },
+  {
+   "name": "VeriFlux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VeriFlux",
+   "why": "obscure verification tool, specialist"
+  },
+  {
+   "name": "Soot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Soot (software)",
+   "why": "Java bytecode analysis framework"
+  },
+  {
+   "name": "ThreadSafe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ThreadSafe",
+   "why": "Java concurrency analyser"
+  },
+  {
+   "name": "Coccinelle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Coccinelle (software)",
+   "why": "semantic patching for C, kernel use"
+  },
+  {
+   "name": "Sparse",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sparse",
+   "why": "kernel C semantic checker"
+  },
+  {
+   "name": "Splint",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Splint (programming tool)",
+   "why": "annotation-based C checker, historic"
+  },
+  {
+   "name": "Cppcheck",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cppcheck",
+   "why": "widely used C/C++ bug finder"
+  },
+  {
+   "name": "Checkmarx",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Checkmarx",
+   "why": "commercial security scanner"
+  },
+  {
+   "name": "Parasoft C/C++test",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Parasoft C/C++test",
+   "why": "commercial C/C++ test and analysis"
+  },
+  {
+   "name": "Jtest",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jtest",
+   "why": "commercial Java static analyser"
+  },
+  {
+   "name": "PC-Lint",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PC-Lint",
+   "why": "commercial C/C++ lint"
+  },
+  {
+   "name": "Lint",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lint (software)",
+   "why": "classic C checker, familiar"
+  },
+  {
+   "name": "coala",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Coala (software)",
+   "why": "multi-language linting framework"
+  },
+  {
+   "name": "Coverity",
+   "aliases": [
+    "cov-analysis"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia list; cov-analysis package",
+   "why": "well-known commercial bug finder"
+  },
+  {
+   "name": "Infer",
+   "aliases": [
+    "Infer Static Analyzer"
+   ],
+   "judge": "npe",
+   "evidence": "Infer Static Analyzer",
+   "why": "Facebook analyser, familiar to many"
+  },
+  {
+   "name": "Clang Static Analyzer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/llvm: clang static analyzer",
+   "why": "LLVM path-sensitive analyser"
+  },
+  {
+   "name": "PVS-Studio",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PVS-Studio",
+   "why": "commercial C/C++ bug finder"
+  },
+  {
+   "name": "FindBugs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "FindBugs",
+   "why": "classic Java bug finder"
+  },
+  {
+   "name": "FxCop",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "FxCop",
+   "why": "classic .NET code analysis"
+  },
+  {
+   "name": "JSHint",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JSHint",
+   "why": "JavaScript linter, widely known"
+  },
+  {
+   "name": "JSLint",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JSLint",
+   "why": "early JavaScript linter"
+  },
+  {
+   "name": "Cpplint",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cpplint",
+   "why": "Google C++ style linter"
+  },
+  {
+   "name": "StyleCop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "StyleCop",
+   "why": "C# style analyser"
+  },
+  {
+   "name": "ESLint",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ESLint",
+   "why": "scope example, JavaScript linter"
+  },
+  {
+   "name": "Pylint",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Pylint",
+   "why": "scope example, Python linter"
+  },
+  {
+   "name": "PMD",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "PMD (software)",
+   "why": "scope example, Java linter"
+  },
+  {
+   "name": "Checkstyle",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Checkstyle",
+   "why": "scope example, Java style linter"
+  },
+  {
+   "name": "SonarQube",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SonarQube",
+   "why": "widely used code quality platform"
+  },
+  {
+   "name": "Semgrep",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Semgrep",
+   "why": "pattern-based security scanner"
+  },
+  {
+   "name": "RIPS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RIPS",
+   "why": "PHP security scanner"
+  },
+  {
+   "name": "Flawfinder",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "flawfinder",
+   "why": "C security scanner, scope-listed"
+  },
+  {
+   "name": "Qodana",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Qodana",
+   "why": "JetBrains inspection platform"
+  },
+  {
+   "name": "Clazy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "clazy",
+   "why": "Qt-aware clang checker, specialist"
+  },
+  {
+   "name": "ShellCheck",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "shellcheck",
+   "why": "shell script linter"
+  },
+  {
+   "name": "staticcheck",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "staticcheck",
+   "why": "Go static analyser"
+  },
+  {
+   "name": "golangci-lint",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "golangci-lint",
+   "why": "Go linter aggregator, familiar"
+  },
+  {
+   "name": "govulncheck",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "govulncheck",
+   "why": "Go call-graph vulnerability checker"
+  },
+  {
+   "name": "hadolint",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "hadolint",
+   "why": "Dockerfile linter"
+  },
+  {
+   "name": "checkmake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "checkmake",
+   "why": "Makefile linter, niche"
+  },
+  {
+   "name": "ast-grep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ast-grep",
+   "why": "structural linting tool, niche"
+  },
+  {
+   "name": "Biome",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "biome",
+   "why": "JavaScript linter and toolchain"
+  },
+  {
+   "name": "zizmor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "zizmor",
+   "why": "GitHub Actions security linter"
+  },
+  {
+   "name": "vala-lint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vala-lint",
+   "why": "Vala linter, niche"
+  },
+  {
+   "name": "kondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kondo",
+   "why": "Clojure linter, niche"
+  },
+  {
+   "name": "arduino-lint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "arduino-lint",
+   "why": "Arduino project linter, niche"
+  },
+  {
+   "name": "ryl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ryl",
+   "why": "YAML linter, niche"
+  },
+  {
+   "name": "rumdl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rumdl",
+   "why": "Markdown linter, niche"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Coccinelle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Coccinelle (software)",
+   "why": "semantic patching for C, kernel use"
+  },
+  {
+   "name": "Sparse",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sparse",
+   "why": "kernel C semantic checker"
+  },
+  {
+   "name": "Splint",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Splint (programming tool)",
+   "why": "annotation-based C checker, historic"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "MALPAS",
+   "aliases": [
+    "MALPAS Software Static Analysis Toolset"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MALPAS Software Static Analysis Toolset",
+   "why": "old UK safety-critical analysis toolset"
+  },
+  {
+   "name": "ECLAIR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ECLAIR",
+   "why": "static analysis platform, niche"
+  },
+  {
+   "name": "Yasca",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yasca",
+   "why": "open-source multi-language security scanner"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+[
+ {
+  "name": "read-only Turing machine",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "tree transducer",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "probabilistic Turing machine",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Communicating finite-state machines",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Lindenmayer system",
+  "aliases": [
+   "L-system",
+   "L-systems",
+   "Lindenmayer systems"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "multitape Turing machine",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "rewriting system",
+  "aliases": [
+   "term rewriting",
+   "term rewriting system",
+   "string rewriting"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Turing machine",
+  "aliases": [
+   "Turing machines",
+   "TM model"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "elementary cellular automaton",
+  "aliases": [
+   "Rule 110",
+   "Rule 30",
+   "elementary CA"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "pointer machine",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "signal transition graph",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "tree stack automaton",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "combinatory logic",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "infinite-tree automaton",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "oracle machine",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Spiking neural network",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PEPA",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "communicating finite-state machine",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "lazy linear hybrid automaton",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "nondeterministic finite automaton",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ }
+]

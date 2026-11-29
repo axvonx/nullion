@@ -1,0 +1,29 @@
+{
+  "hardware-description-language": [
+    {
+      "name": "HILO",
+      "aliases": ["HILO HDL"],
+      "judge": "heisenbug",
+      "why": "named historical HDL; the Wikipedia HDL category lists it as HILO HDL"
+    },
+    {
+      "name": "Lola",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named HDL; Wikipedia HDL category article 'Lola (computing)'"
+    },
+    {
+      "name": "Network Definition Language",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named hardware description language; Wikipedia HDL category"
+    },
+    {
+      "name": "SystemRDL",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "register description language that generates hardware RTL; in the Wikipedia HDL category, but the scope's In/Out lists are silent on register-description languages, so a person should rule on it"
+    }
+  ]
+}

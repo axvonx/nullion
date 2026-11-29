@@ -1,0 +1,375 @@
+[
+ {
+  "name": "LRU",
+  "a": null,
+  "b": {
+   "name": "LRU",
+   "aliases": [
+    "Least Recently Used",
+    "lru_cache"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "textbook recency rule every system ships"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MRU",
+  "a": null,
+  "b": {
+   "name": "MRU",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "textbook recency rule, most-recent evicted"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LFU",
+  "a": null,
+  "b": {
+   "name": "LFU",
+   "aliases": [
+    "Least Frequently Used"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "textbook frequency rule"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FIFO",
+  "a": null,
+  "b": {
+   "name": "FIFO",
+   "aliases": [
+    "First In First Out"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "textbook queue rule"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Random replacement",
+  "a": null,
+  "b": {
+   "name": "Random replacement",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "named baseline rule in textbooks"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CLOCK",
+  "a": null,
+  "b": {
+   "name": "CLOCK",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "ring-buffer second chance in OS page caches"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ARC",
+  "a": null,
+  "b": {
+   "name": "ARC",
+   "aliases": [
+    "Adaptive Replacement Cache"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named adaptive hybrid, widely taught"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SLRU",
+  "a": null,
+  "b": {
+   "name": "SLRU",
+   "aliases": [
+    "Segmented LRU"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named segmented recency policy"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tree-PLRU",
+  "a": null,
+  "b": {
+   "name": "Tree-PLRU",
+   "aliases": [
+    "Tree pseudo-LRU"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "CPU cache approximation of LRU"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NRU",
+  "a": null,
+  "b": {
+   "name": "NRU",
+   "aliases": [
+    "Not Recently Used"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named one-bit approximation of LRU"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LRU-K",
+  "a": null,
+  "b": {
+   "name": "LRU-K",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named K-reference recency policy"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CLOCK-Pro",
+  "a": null,
+  "b": {
+   "name": "CLOCK-Pro",
+   "aliases": [
+    "CLOCK Pro"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named CLOCK variant in Linux-era work"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TinyLFU",
+  "a": null,
+  "b": {
+   "name": "TinyLFU",
+   "aliases": [
+    "Tiny LFU"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named admission-gated policy"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "W-TinyLFU",
+  "a": null,
+  "b": {
+   "name": "W-TinyLFU",
+   "aliases": [
+    "Window TinyLFU"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named policy used by Caffeine"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SRRIP",
+  "a": null,
+  "b": {
+   "name": "SRRIP",
+   "aliases": [
+    "Static RRIP"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named hardware re-reference policy"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LIRS",
+  "a": null,
+  "b": {
+   "name": "LIRS",
+   "aliases": [
+    "Low Inter-reference Recency Set"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named scan-resistant policy from papers"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CAR",
+  "a": null,
+  "b": {
+   "name": "CAR",
+   "aliases": [
+    "Clock with Adaptive Replacement"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named CLOCK-based ARC variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LRFU",
+  "a": null,
+  "b": {
+   "name": "LRFU",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named recency-frequency combination"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MQ",
+  "a": null,
+  "b": {
+   "name": "MQ",
+   "aliases": [
+    "Multi-Queue"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named multi-queue policy for second-level caches"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SIEVE",
+  "a": null,
+  "b": {
+   "name": "SIEVE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named recent queue-based policy"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MGLRU",
+  "a": null,
+  "b": {
+   "name": "MGLRU",
+   "aliases": [
+    "Multi-Gen LRU"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named Linux kernel page-reclaim design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GreedyDual-Size",
+  "a": null,
+  "b": {
+   "name": "GreedyDual-Size",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named size-aware web-proxy policy"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GDSF",
+  "a": null,
+  "b": {
+   "name": "GDSF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named frequency-size web-proxy policy"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LeCaR",
+  "a": null,
+  "b": {
+   "name": "LeCaR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named learned adaptive policy"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LHD",
+  "a": null,
+  "b": {
+   "name": "LHD",
+   "aliases": [
+    "Least Hit Density"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named statistical hit-density policy"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hyperbolic caching",
+  "a": null,
+  "b": {
+   "name": "Hyperbolic caching",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named statistical sampling-based policy"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BRRIP",
+  "a": null,
+  "b": {
+   "name": "BRRIP",
+   "aliases": [
+    "Bimodal RRIP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named hardware re-reference policy"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DRRIP",
+  "a": null,
+  "b": {
+   "name": "DRRIP",
+   "aliases": [
+    "Dynamic RRIP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named set-dueling hardware policy"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,26 @@
+--- haiku call, 116s, exit 0, prompt 4496 chars, stdout 9195 chars
+hod"], "sub_kind": "polynomial root-finders", "depth": "deep"},
+{"name": "Lehmer–Schur algorithm", "aliases": ["Lehmer-Schur", "Schur-Lehmer", "Lehmer–Schur method"], "sub_kind": "polynomial root-finders", "depth": "deep"},
+{"name": "Maehly's method", "aliases": ["Maehly", "Maehly method"], "sub_kind": "polynomial root-finders", "depth": "deep"},
+{"name": "Powell's dogleg method", "aliases": ["Powell dogleg", "Powell's hybrid method", "hybrd", "dogleg method"], "sub_kind": "systems of equations", "depth": "deep"},
+{"name": "Krawczyk method", "aliases": ["Krawczyk", "Krawczyk's method"], "sub_kind": "systems of equations", "depth": "deep"},
+{"name": "Hansen–Sengupta method", "aliases": ["Hansen-Sengupta", "Hansen Sengupta"], "sub_kind": "systems of equations", "depth": "deep"},
+{"name": "Brown's method", "aliases": ["Brown method", "Brown's Newton-like method"], "sub_kind": "systems of equations", "depth": "deep"},
+{"name": "Bus–Dekker method", "aliases": ["Bus-Dekker", "Bus and Dekker method"], "sub_kind": "bracketing methods", "depth": "deep"},
+{"name": "Samanskii's method", "aliases": ["Samanskii", "Samanskii modified Newton"], "sub_kind": "systems of equations", "depth": "deep"},
+{"name": "Halley's method for systems", "aliases": ["multidimensional Halley", "Halley systems"], "sub_kind": "systems of equations", "depth": "deep"},
+{"name": "Simpson's method", "aliases": ["Simpson's Newton method", "Simpson method"], "sub_kind": "systems of equations", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 3s, exit 1, prompt 5127 chars, stdout 97 chars
+[15:55:01] You've hit your 5-hour limit · resets 8:10pm (America/Chicago) · out of usage credits
+
+
+!!! attempt 1 failed: haiku exited 1: [15:55:01] You've hit your 5-hour limit · resets 8:10pm (America/Chicago) · out of usage credits
+--- haiku call, 3s, exit 1, prompt 5330 chars, stdout 97 chars
+[15:55:04] You've hit your 5-hour limit · resets 8:10pm (America/Chicago) · out of usage credits
+
+
+!!! attempt 2 failed: haiku exited 1: [15:55:04] You've hit your 5-hour limit · resets 8:10pm (America/Chicago) · out of usage credits

@@ -1,0 +1,13 @@
+{
+ "error-code": [
+  {
+   "name": "Adler-32",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "adler-32 checksum (src/openjdk)",
+   "why": "named checksum in scope examples"
+  }
+ ],
+ "womm_candidates": [],
+ "bitflip_candidates": []
+}

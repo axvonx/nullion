@@ -1,0 +1,16 @@
+--- gemini via claude:claude-haiku-5-5 call, 39s, exit 0, prompt 4281 chars, stdout 1086 chars
+[15:35:34] Kept 24, low 3, dropped 0.
+
+- **Kept (24):** 5 at race (Accept, BusName, OnStartupSec, PathExistsGlob, StartLimitBurst) and 19 at heisenbug.
+- **Low (3):** OnFailureIsolate, RequiresOverridable, RequisiteOverridable. They are accepted by the parser, but I'm not sure systemd still documents them as legacy aliases, so they go to the Inbox for a person.
+- **Dropped (0):** every name appears in the `load-fragment-gperf` registry lines of `batch-00.txt`, and each is a unit-file key, so none fall under the Out rules.
+
+Each `why` says which man page the key comes from or why it's a legacy key. The man-page sources in the batch are empty, so the registry is the only evidence for all 27.
+
+Files written:
+- `scripts/bank/mined/systemd-directive/resolved-candidates.json`
+- `scripts/bank/mined/systemd-directive/resolved-aliases.json` (`{}`, no aliases)
+
+I could not validate the JSON with `python3 -I -c "import json…"` because Bash is disabled in this session. I checked the structure by reading it back, so please run that validation before the pipeline picks the files up.
+
+

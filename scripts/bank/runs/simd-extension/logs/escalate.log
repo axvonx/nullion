@@ -1,0 +1,31 @@
+--- gemini via claude:claude-haiku-5-5 call, 37s, exit 0, prompt 3395 chars, stdout 1778 chars
+ses by inspection. `resolved-aliases.json` is `{}`. Please run the check yourself: `python3 -I -c "import json;json.load(open('scripts/bank/mined/simd-extension/resolved-candidates.json'))"` and the same for the aliases file.
+
+**Counts: kept 6, low 0, dropped 0.**
+
+Decisions, one per dispute:
+
+- **AVX512F** (pass a only): kept as heisenbug. It is a named CPUID subset of AVX-512, which the scope's named-subset rule covers. The batch evidence is a gcc header name, so the name comes from that header and the xsimd arch file, not from prose.
+- **AVX512-4FMAPS** (pass a only): kept as heisenbug. Named Xeon Phi subset with its own feature flag.
+- **AVX512-4VNNIW** (pass a only): kept as heisenbug. Same reasoning as 4FMAPS.
+- **AVX-NE-CONVERT** (pass b only): kept as heisenbug. Named AVX conversion subset, the same kind as AVX-VNNI, which the scope lists as an In example.
+- **XTheadVector** (pass b only): kept as heisenbug. T-Head's vendor RISC-V vector extension, named in gcc's riscv extension list.
+- **Multimedia Acceleration eXtensions** (pass b only): kept as heisenbug. HP PA-RISC MAX, listed by title in the Wikipedia SIMD category. I left the bare "MAX" out as an alias because it collides with the common word "max".
+
+I kept all six at full confidence and set no aliases, so the aliases file is `{}`. The AVX512 subsets are the least certain. They rest on the named-subset rule and on header names rather than prose, so the owner may want to look at them during the precision sample.
+
+
+--- gemini via claude:claude-haiku-5-5 call, 27s, exit 0, prompt 3395 chars, stdout 844 chars
+[20:19:10] Kept 4, low 1, dropped 0. Both files are written. I could not run the JSON validation because Bash is disabled in this session, so I checked the syntax by eye; the structure is plain and should parse.
+
+- **Kept (4):** AVX10.2 (race), I8MM (heisenbug), F16C (heisenbug), AVX512-BMM (heisenbug). Each is a named vector-register extension or subset, which the scope's "named subsets" rule covers.
+- **Low, to the Inbox (1):** SSE4A (heisenbug). It is a real AMD SSE-family extension, but no batch line names it, and its bit-field moves on the low 64 bits of XMM are borderline for the packed-data test. A person should decide.
+- **Dropped (0).**
+
+No aliases were proposed, so `resolved-aliases.json` is `{}`.
+
+Files:
+- scripts/bank/mined/simd-extension/resolved-candidates.json
+- scripts/bank/mined/simd-extension/resolved-aliases.json
+
+

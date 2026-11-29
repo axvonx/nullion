@@ -1,0 +1,31 @@
+{
+ "systemd-directive": [
+  {"name": "Accept", "aliases": [], "judge": "race", "why": "socket unit key Accept= (systemd.socket), known to socket-activation specialists"},
+  {"name": "AssertCPUs", "aliases": [], "judge": "heisenbug", "why": "unit-file assertion key (systemd.unit), deep internals"},
+  {"name": "AssertFirstBoot", "aliases": [], "judge": "heisenbug", "why": "unit-file assertion key (systemd.unit), niche"},
+  {"name": "AssertGroup", "aliases": [], "judge": "heisenbug", "why": "unit-file assertion key (systemd.unit), niche"},
+  {"name": "AssertMemory", "aliases": [], "judge": "heisenbug", "why": "unit-file assertion key (systemd.unit), niche"},
+  {"name": "AssertPathExistsGlob", "aliases": [], "judge": "heisenbug", "why": "unit-file assertion key (systemd.unit), niche"},
+  {"name": "AssertPathIsMountPoint", "aliases": [], "judge": "heisenbug", "why": "unit-file assertion key (systemd.unit), niche"},
+  {"name": "AssertUser", "aliases": [], "judge": "heisenbug", "why": "unit-file assertion key (systemd.unit), niche"},
+  {"name": "BusName", "aliases": [], "judge": "race", "why": "D-Bus activation key for service and socket units, known to specialists"},
+  {"name": "ConditionCPUs", "aliases": [], "judge": "heisenbug", "why": "unit-file condition key (systemd.unit), niche"},
+  {"name": "ConditionFirstBoot", "aliases": [], "judge": "heisenbug", "why": "unit-file condition key (systemd.unit), niche"},
+  {"name": "ConditionGroup", "aliases": [], "judge": "heisenbug", "why": "unit-file condition key (systemd.unit), niche"},
+  {"name": "ConditionMemory", "aliases": [], "judge": "heisenbug", "why": "unit-file condition key (systemd.unit), niche"},
+  {"name": "ConditionPathExistsGlob", "aliases": [], "judge": "heisenbug", "why": "unit-file condition key (systemd.unit), niche"},
+  {"name": "ConditionPathIsMountPoint", "aliases": [], "judge": "heisenbug", "why": "unit-file condition key (systemd.unit), niche"},
+  {"name": "ConditionUser", "aliases": [], "judge": "heisenbug", "why": "unit-file condition key (systemd.unit), niche"},
+  {"name": "DefaultInstance", "aliases": [], "judge": "heisenbug", "why": "[Install] key for template units (systemd.unit), niche"},
+  {"name": "OnStartupSec", "aliases": [], "judge": "race", "why": "timer key (systemd.timer), known to timer authors"},
+  {"name": "PathExistsGlob", "aliases": [], "judge": "race", "why": "path unit key (systemd.path), known to path-unit specialists"},
+  {"name": "RemainAfterElapse", "aliases": [], "judge": "heisenbug", "why": "timer key (systemd.timer), niche"},
+  {"name": "RestartPreventExitStatus", "aliases": [], "judge": "heisenbug", "why": "service key (systemd.service), niche next to Restart="},
+  {"name": "SourcePath", "aliases": [], "judge": "heisenbug", "why": "unit key for generator-created units (systemd.unit), niche"},
+  {"name": "StartLimitBurst", "aliases": [], "judge": "race", "why": "unit key (systemd.unit), sibling of StartLimitInterval= which the scope names as race"},
+  {"name": "Symlinks", "aliases": [], "judge": "heisenbug", "why": "socket/device key creating symlinks (registry), niche"},
+  {"name": "OnFailureIsolate", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "accepted by the parser; unsure whether systemd still documents it as a legacy alias"},
+  {"name": "RequiresOverridable", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "accepted by the parser as a legacy dependency key; unsure it is still documented"},
+  {"name": "RequisiteOverridable", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "accepted by the parser as a legacy dependency key; unsure it is still documented"}
+ ]
+}

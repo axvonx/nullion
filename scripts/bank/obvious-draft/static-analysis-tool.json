@@ -1,0 +1,168 @@
+[
+ {
+  "name": "ESLint",
+  "aliases": [
+   "ES Lint"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Pylint",
+  "aliases": [
+   "Python Lint"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "flake8",
+  "aliases": [
+   "Flake 8"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Checkstyle",
+  "aliases": [
+   "Check Style"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PMD",
+  "aliases": [
+   "PMD Source Code Analyzer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Clang-Tidy",
+  "aliases": [
+   "clang tidy"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SonarQube",
+  "aliases": [
+   "Sonar Qube"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RuboCop",
+  "aliases": [
+   "Rubo Cop"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ShellCheck",
+  "aliases": [
+   "Shell Check"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "JSHint",
+  "aliases": [
+   "JS Hint"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SpotBugs",
+  "aliases": [
+   "FindBugs",
+   "Find Bugs"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Clang Static Analyzer",
+  "aliases": [
+   "clang analyzer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Infer",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Coverity",
+  "aliases": [
+   "Coverity Scan"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cppcheck",
+  "aliases": [
+   "cpp check"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "golangci-lint",
+  "aliases": [
+   "golangci"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bandit",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Semgrep",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "CodeQL",
+  "aliases": [
+   "Code QL"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mypy",
+  "aliases": [
+   "MyPy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Pyright",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Lint",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "FxCop",
+  "aliases": [
+   "Fx Cop"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PVS-Studio",
+  "aliases": [
+   "PVS Studio"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JSLint",
+  "aliases": [
+   "JS Lint"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,89 @@
+{
+ "repology": [
+  {
+   "repo": "altsisyphus",
+   "category": "System/Configuration/Boot and Init"
+  },
+  {
+   "repo": "liguros_stable",
+   "category": "sys-boot"
+  },
+  {
+   "repo": "opensuse_leap_15_6",
+   "category": "System/Boot"
+  },
+  {
+   "repo": "mageia_cauldron",
+   "category": "System/Boot and Init"
+  },
+  {
+   "repo": "t2",
+   "category": "base/boot"
+  },
+  {
+   "repo": "solus",
+   "category": "system.boot"
+  }
+ ],
+ "heads": [
+  "bootloader",
+  "boot loader",
+  "boot manager",
+  "boot stage"
+ ],
+ "trees": [
+  "kernel",
+  "src/freebsd",
+  "src/linux",
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/xnu",
+  "src/illumos-gate"
+ ],
+ "covers": {
+  "Multi-boot PC loaders": [
+   "altsisyphus/System/Configuration/Boot and Init",
+   "opensuse_leap_15_6/System/Boot",
+   "liguros_stable/sys-boot",
+   "src/linux"
+  ],
+  "Lightweight PC boot managers": [
+   "altsisyphus/System/Configuration/Boot and Init",
+   "t2/base/boot",
+   "solus/system.boot",
+   "src/linux"
+  ],
+  "Windows and Apple loaders": [
+   "src/win32",
+   "src/windows-driver-docs",
+   "src/xnu",
+   "solus/system.boot"
+  ],
+  "Embedded and board loaders": [
+   "liguros_stable/sys-boot",
+   "opensuse_leap_15_6/System/Boot",
+   "mageia_cauldron/System/Boot and Init",
+   "src/linux"
+  ],
+  "Network loaders": [
+   "opensuse_leap_15_6/System/Boot",
+   "mageia_cauldron/System/Boot and Init",
+   "altsisyphus/System/Configuration/Boot and Init"
+  ],
+  "Vendor and historical loaders": [
+   "liguros_stable/sys-boot",
+   "mageia_cauldron/System/Boot and Init",
+   "opensuse_leap_15_6/System/Boot",
+   "src/linux",
+   "src/illumos-gate"
+  ],
+  "Named boot stages a project calls its loader": [
+   "src/freebsd",
+   "src/xnu",
+   "kernel"
+  ]
+ },
+ "context": [
+  "boot"
+ ]
+}

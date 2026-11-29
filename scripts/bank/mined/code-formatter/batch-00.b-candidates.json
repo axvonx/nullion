@@ -1,0 +1,1049 @@
+{
+ "code-formatter": [
+  {
+   "name": "gofmt",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "conform formatters: gofmt",
+   "why": "Go's official formatter"
+  },
+  {
+   "name": "Black",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "conform formatters: black",
+   "why": "Python's default formatter"
+  },
+  {
+   "name": "Prettier",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "conform formatters: prettier",
+   "why": "widely used multi-language formatter"
+  },
+  {
+   "name": "rustfmt",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "conform formatters: rustfmt",
+   "why": "Rust's official formatter"
+  },
+  {
+   "name": "clang-format",
+   "aliases": [
+    "clang_format"
+   ],
+   "judge": "off-by-one",
+   "evidence": "conform formatters: clang-format",
+   "why": "C-family formatter everyone knows"
+  },
+  {
+   "name": "astyle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "conform formatters: astyle",
+   "why": "configurable C-family formatter"
+  },
+  {
+   "name": "uncrustify",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "conform formatters: uncrustify",
+   "why": "configurable C-family formatter"
+  },
+  {
+   "name": "indent",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "conform formatters: indent",
+   "why": "GNU indent, long-standing C formatter"
+  },
+  {
+   "name": "yapf",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "conform formatters: yapf",
+   "why": "Google's Python formatter"
+  },
+  {
+   "name": "scalafmt",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "conform formatters: scalafmt",
+   "why": "Scala formatter; known in JVM circles"
+  },
+  {
+   "name": "google-java-format",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "conform formatters: google-java-format",
+   "why": "Java formatter from Google"
+  },
+  {
+   "name": "Biome",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "conform formatters: biome",
+   "why": "JS/TS formatter in Biome toolchain"
+  },
+  {
+   "name": "Pint",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "conform formatters: pint",
+   "why": "Laravel's PHP formatter"
+  },
+  {
+   "name": "ktfmt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "conform formatters: ktfmt",
+   "why": "Kotlin formatter from Google"
+  },
+  {
+   "name": "csharpier",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "conform formatters: csharpier",
+   "why": "opinionated C# formatter"
+  },
+  {
+   "name": "shfmt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "conform formatters: shfmt",
+   "why": "shell script formatter"
+  },
+  {
+   "name": "StyLua",
+   "aliases": [
+    "stylua"
+   ],
+   "judge": "leak",
+   "evidence": "conform formatters: stylua",
+   "why": "Lua formatter in Neovim circles"
+  },
+  {
+   "name": "gofumpt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "conform formatters: gofumpt",
+   "why": "stricter gofmt for Go"
+  },
+  {
+   "name": "SwiftFormat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "conform formatters: swiftformat",
+   "why": "Swift formatter with wide use"
+  },
+  {
+   "name": "swift-format",
+   "aliases": [
+    "swift_format"
+   ],
+   "judge": "leak",
+   "evidence": "conform formatters: swift_format",
+   "why": "Apple's Swift formatter"
+  },
+  {
+   "name": "ocamlformat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "conform formatters: ocamlformat",
+   "why": "OCaml formatter used across projects"
+  },
+  {
+   "name": "elm-format",
+   "aliases": [
+    "elm_format"
+   ],
+   "judge": "leak",
+   "evidence": "conform formatters: elm_format",
+   "why": "Elm's official formatter"
+  },
+  {
+   "name": "dprint",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "conform formatters: dprint",
+   "why": "pluggable multi-language formatter"
+  },
+  {
+   "name": "sqlfluff",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "conform formatters: sqlfluff",
+   "why": "SQL formatter with dialect support"
+  },
+  {
+   "name": "fprettify",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "conform formatters: fprettify",
+   "why": "Fortran beautifier"
+  },
+  {
+   "name": "php-cs-fixer",
+   "aliases": [
+    "php_cs_fixer"
+   ],
+   "judge": "leak",
+   "evidence": "conform formatters: php_cs_fixer",
+   "why": "PHP style-fixing formatter"
+  },
+  {
+   "name": "latexindent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "conform formatters: latexindent",
+   "why": "LaTeX indenter in TeX circles"
+  },
+  {
+   "name": "js-beautify",
+   "aliases": [
+    "js_beautify"
+   ],
+   "judge": "leak",
+   "evidence": "conform formatters: js_beautify",
+   "why": "long-standing JS/HTML beautifier"
+  },
+  {
+   "name": "autopep8",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "conform formatters: autopep8",
+   "why": "PEP 8 Python formatter"
+  },
+  {
+   "name": "perltidy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "conform formatters: perltidy",
+   "why": "Perl's pretty-printer"
+  },
+  {
+   "name": "pg_format",
+   "aliases": [
+    "pgFormatter"
+   ],
+   "judge": "race",
+   "evidence": "conform formatters: pg_format",
+   "why": "PostgreSQL SQL formatter"
+  },
+  {
+   "name": "cmake-format",
+   "aliases": [
+    "cmake_format"
+   ],
+   "judge": "race",
+   "evidence": "conform formatters: cmake_format",
+   "why": "CMake file formatter"
+  },
+  {
+   "name": "buildifier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "conform formatters: buildifier",
+   "why": "Bazel file formatter"
+  },
+  {
+   "name": "stylish-haskell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "conform formatters: stylish-haskell",
+   "why": "Haskell source formatter"
+  },
+  {
+   "name": "palantir-java-format",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "conform formatters: palantir-java-format",
+   "why": "Java formatter; specialist use"
+  },
+  {
+   "name": "fantomas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: fantomas",
+   "why": "F# formatter; deep ecosystem knowledge"
+  },
+  {
+   "name": "zprint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: zprint",
+   "why": "Clojure pretty-printer"
+  },
+  {
+   "name": "nixfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: nixfmt",
+   "why": "Nix language formatter"
+  },
+  {
+   "name": "nixpkgs-fmt",
+   "aliases": [
+    "nixpkgs_fmt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: nixpkgs_fmt",
+   "why": "Nix formatter for nixpkgs"
+  },
+  {
+   "name": "alejandra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: alejandra",
+   "why": "Nix formatter, opinionated"
+  },
+  {
+   "name": "gdformat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: gdformat",
+   "why": "GDScript formatter"
+  },
+  {
+   "name": "gdscript-formatter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: gdscript-formatter",
+   "why": "GDScript formatter, separate project"
+  },
+  {
+   "name": "ocp-indent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: ocp-indent",
+   "why": "OCaml indenter; deep internals"
+  },
+  {
+   "name": "ormolu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: ormolu",
+   "why": "Haskell formatter with fixed style"
+  },
+  {
+   "name": "fourmolu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: fourmolu",
+   "why": "configurable Haskell formatter"
+  },
+  {
+   "name": "hindent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: hindent",
+   "why": "Haskell formatter, older"
+  },
+  {
+   "name": "air",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: air",
+   "why": "R formatter by Posit"
+  },
+  {
+   "name": "styler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: styler",
+   "why": "R code formatter package"
+  },
+  {
+   "name": "asmfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: asmfmt",
+   "why": "Go assembly formatter"
+  },
+  {
+   "name": "beautysh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: beautysh",
+   "why": "bash beautifier"
+  },
+  {
+   "name": "bean-format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: bean-format",
+   "why": "Beancount file formatter"
+  },
+  {
+   "name": "bibtex-tidy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: bibtex-tidy",
+   "why": "BibTeX formatter"
+  },
+  {
+   "name": "blade-formatter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: blade-formatter",
+   "why": "Laravel Blade template formatter"
+  },
+  {
+   "name": "bpfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: bpfmt",
+   "why": "Blueprint file formatter"
+  },
+  {
+   "name": "bsfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: bsfmt",
+   "why": "BrightScript formatter"
+  },
+  {
+   "name": "cabal-fmt",
+   "aliases": [
+    "cabal_fmt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: cabal_fmt",
+   "why": "Cabal file formatter"
+  },
+  {
+   "name": "caramel_fmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: caramel_fmt",
+   "why": "Caramel language formatter"
+  },
+  {
+   "name": "cbfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: cbfmt",
+   "why": "formats code blocks in Markdown"
+  },
+  {
+   "name": "cljfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: cljfmt",
+   "why": "Clojure formatter"
+  },
+  {
+   "name": "cljstyle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: cljstyle",
+   "why": "Clojure formatter"
+  },
+  {
+   "name": "crlfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: crlfmt",
+   "why": "Go formatter with line endings"
+  },
+  {
+   "name": "dfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: dfmt",
+   "why": "D language formatter"
+  },
+  {
+   "name": "djlint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: djlint",
+   "why": "HTML/Django template formatter"
+  },
+  {
+   "name": "djangofmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: djangofmt",
+   "why": "Django template formatter"
+  },
+  {
+   "name": "docformatter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: docformatter",
+   "why": "Python docstring formatter"
+  },
+  {
+   "name": "dockerfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: dockerfmt",
+   "why": "Dockerfile formatter"
+  },
+  {
+   "name": "docstrfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: docstrfmt",
+   "why": "reStructuredText formatter"
+  },
+  {
+   "name": "easy-coding-standard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: easy-coding-standard",
+   "why": "PHP code style fixer"
+  },
+  {
+   "name": "efmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: efmt",
+   "why": "Erlang formatter"
+  },
+  {
+   "name": "erb-format",
+   "aliases": [
+    "erb_format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: erb_format",
+   "why": "ERB template formatter"
+  },
+  {
+   "name": "erlfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: erlfmt",
+   "why": "Erlang formatter"
+  },
+  {
+   "name": "fish_indent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: fish_indent",
+   "why": "fish shell's indenter"
+  },
+  {
+   "name": "findent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: findent",
+   "why": "Fortran indenter"
+  },
+  {
+   "name": "fixjson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: fixjson",
+   "why": "JSON formatter"
+  },
+  {
+   "name": "fnlfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: fnlfmt",
+   "why": "Fennel formatter"
+  },
+  {
+   "name": "gersemi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: gersemi",
+   "why": "CMake formatter"
+  },
+  {
+   "name": "ghokin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: ghokin",
+   "why": "Gherkin formatter"
+  },
+  {
+   "name": "gluon_fmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: gluon_fmt",
+   "why": "Gluon language formatter"
+  },
+  {
+   "name": "golines",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: golines",
+   "why": "Go formatter that wraps long lines"
+  },
+  {
+   "name": "goimports",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "conform formatters: goimports",
+   "why": "Go formatter that also fixes imports"
+  },
+  {
+   "name": "hledger-fmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: hledger-fmt",
+   "why": "hledger journal formatter"
+  },
+  {
+   "name": "htmlbeautifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: htmlbeautifier",
+   "why": "Ruby HTML beautifier"
+  },
+  {
+   "name": "hurlfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: hurlfmt",
+   "why": "Hurl file formatter"
+  },
+  {
+   "name": "imba_fmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: imba_fmt",
+   "why": "Imba language formatter"
+  },
+  {
+   "name": "janet-format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: janet-format",
+   "why": "Janet language formatter"
+  },
+  {
+   "name": "jsonnetfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: jsonnetfmt",
+   "why": "Jsonnet formatter"
+  },
+  {
+   "name": "kdlfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: kdlfmt",
+   "why": "KDL formatter"
+  },
+  {
+   "name": "kulala-fmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: kulala-fmt",
+   "why": "HTTP file formatter"
+  },
+  {
+   "name": "leptosfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: leptosfmt",
+   "why": "Leptos view macro formatter"
+  },
+  {
+   "name": "liquidsoap-prettier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: liquidsoap-prettier",
+   "why": "Liquidsoap script formatter"
+  },
+  {
+   "name": "lua-format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: lua-format",
+   "why": "Lua beautifier"
+  },
+  {
+   "name": "luafmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: luafmt",
+   "why": "Lua formatter, separate project"
+  },
+  {
+   "name": "markdownfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: markdownfmt",
+   "why": "Markdown formatter"
+  },
+  {
+   "name": "mdformat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: mdformat",
+   "why": "CommonMark formatter"
+  },
+  {
+   "name": "mdsf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: mdsf",
+   "why": "Markdown code block formatter"
+  },
+  {
+   "name": "mdslw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: mdslw",
+   "why": "Markdown formatter"
+  },
+  {
+   "name": "nginxfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: nginxfmt",
+   "why": "nginx config formatter"
+  },
+  {
+   "name": "nimpretty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: nimpretty",
+   "why": "Nim's pretty-printer"
+  },
+  {
+   "name": "nph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: nph",
+   "why": "Nim formatter"
+  },
+  {
+   "name": "nufmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: nufmt",
+   "why": "Nushell formatter"
+  },
+  {
+   "name": "odinfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: odinfmt",
+   "why": "Odin language formatter"
+  },
+  {
+   "name": "openapi-format",
+   "aliases": [
+    "openapi_format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: openapi_format",
+   "why": "OpenAPI file formatter"
+  },
+  {
+   "name": "oxfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: oxfmt",
+   "why": "Oxc JS/TS formatter"
+  },
+  {
+   "name": "panache",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: panache",
+   "why": "Pandoc Markdown formatter"
+  },
+  {
+   "name": "pasfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: pasfmt",
+   "why": "Pascal formatter"
+  },
+  {
+   "name": "pretty-php",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: pretty-php",
+   "why": "PHP pretty-printer"
+  },
+  {
+   "name": "phpcbf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: phpcbf",
+   "why": "PHP code beautifier and fixer"
+  },
+  {
+   "name": "prettypst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: prettypst",
+   "why": "Typst formatter"
+  },
+  {
+   "name": "purs-tidy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: purs-tidy",
+   "why": "PureScript formatter"
+  },
+  {
+   "name": "pyink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: pyink",
+   "why": "Black fork from Google"
+  },
+  {
+   "name": "pyproject-fmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: pyproject-fmt",
+   "why": "pyproject.toml formatter"
+  },
+  {
+   "name": "qmlformat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: qmlformat",
+   "why": "QML formatter from Qt"
+  },
+  {
+   "name": "racketfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: racketfmt",
+   "why": "Racket formatter"
+  },
+  {
+   "name": "reformat-gherkin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: reformat-gherkin",
+   "why": "Gherkin formatter"
+  },
+  {
+   "name": "rstfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: rstfmt",
+   "why": "reStructuredText formatter"
+  },
+  {
+   "name": "rubyfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: rubyfmt",
+   "why": "Ruby formatter"
+  },
+  {
+   "name": "rufo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: rufo",
+   "why": "Ruby formatter"
+  },
+  {
+   "name": "Runic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: runic",
+   "why": "Julia code formatter"
+  },
+  {
+   "name": "sleek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: sleek",
+   "why": "SQL formatter"
+  },
+  {
+   "name": "smlfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: smlfmt",
+   "why": "Standard ML formatter"
+  },
+  {
+   "name": "snakefmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: snakefmt",
+   "why": "Snakemake file formatter"
+  },
+  {
+   "name": "sql-formatter",
+   "aliases": [
+    "sql_formatter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: sql_formatter",
+   "why": "SQL formatter on npm"
+  },
+  {
+   "name": "sqlfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: sqlfmt",
+   "why": "SQL formatter"
+  },
+  {
+   "name": "standard-clj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: standard-clj",
+   "why": "Clojure formatter"
+  },
+  {
+   "name": "syntax_tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: syntax_tree",
+   "why": "Ruby formatter (stree)"
+  },
+  {
+   "name": "taplo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: taplo",
+   "why": "TOML formatter"
+  },
+  {
+   "name": "tclfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: tclfmt",
+   "why": "Tcl formatter"
+  },
+  {
+   "name": "tex-fmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: tex-fmt",
+   "why": "LaTeX formatter"
+  },
+  {
+   "name": "tombi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: tombi",
+   "why": "TOML formatter"
+  },
+  {
+   "name": "txtpbfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: txtpbfmt",
+   "why": "protobuf text format formatter"
+  },
+  {
+   "name": "typstfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: typstfmt",
+   "why": "Typst formatter"
+  },
+  {
+   "name": "typstyle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: typstyle",
+   "why": "Typst formatter"
+  },
+  {
+   "name": "ufmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: ufmt",
+   "why": "Python formatter combining Black and usort"
+  },
+  {
+   "name": "verible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: verible",
+   "why": "Verilog and SystemVerilog formatter"
+  },
+  {
+   "name": "xmlformat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: xmlformat",
+   "why": "XML formatter"
+  },
+  {
+   "name": "xmlformatter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: xmlformatter",
+   "why": "XML formatter, separate project"
+  },
+  {
+   "name": "yamlfix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: yamlfix",
+   "why": "YAML formatter"
+  },
+  {
+   "name": "yamlfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: yamlfmt",
+   "why": "YAML formatter"
+  },
+  {
+   "name": "yew-fmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: yew-fmt",
+   "why": "Yew html! macro formatter"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "fprettify",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "conform formatters: fprettify",
+   "why": "obscure Fortran pick that sounds clever"
+  },
+  {
+   "name": "zprint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: zprint",
+   "why": "Clojure pick that sounds clever"
+  },
+  {
+   "name": "ocp-indent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: ocp-indent",
+   "why": "OCaml indenter, sounds clever"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Runic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: runic",
+   "why": "Julia formatter, delightfully odd name"
+  },
+  {
+   "name": "Verible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: verible",
+   "why": "hardware-description formatter, deep cut"
+  },
+  {
+   "name": "ghokin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: ghokin",
+   "why": "Gherkin formatter, delightfully odd name"
+  }
+ ]
+}

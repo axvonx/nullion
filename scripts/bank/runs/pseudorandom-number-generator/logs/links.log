@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 32s, exit 0, prompt 1970 chars, stdout 227 chars
+[15:18:11] 76
+
+I couldn't run the validation command because this session has no shell tool. The 76 is my own count of the batch file's answers, which I matched one-to-one in the proposed JSON. Please run the check to confirm.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py pseudorandom-number-generator  [1s, exit 0]
+wikipedia 23/23
+39/76 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 5}
+15 links on other hosts left out → design/links/review.txt
+

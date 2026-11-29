@@ -1,0 +1,31 @@
+--- haiku call, 60s, exit 0, prompt 3549 chars, stdout 6679 chars
+], "sub_kind": "Historical CI servers", "depth": "deep"},
+{"name": "Apache Continuum", "aliases": ["Continuum"], "sub_kind": "Historical CI servers", "depth": "deep"},
+{"name": "Apache Gump", "aliases": ["Gump"], "sub_kind": "Historical CI servers", "depth": "deep"},
+{"name": "Tinderbox", "aliases": ["Mozilla Tinderbox"], "sub_kind": "Historical CI servers", "depth": "deep"},
+{"name": "Bitten", "aliases": ["Trac Bitten"], "sub_kind": "Historical CI servers", "depth": "deep"},
+{"name": "Taskcluster", "aliases": ["Mozilla Taskcluster"], "sub_kind": "Gating and build-farm systems", "depth": "deep"},
+{"name": "Koji", "aliases": ["Fedora Koji"], "sub_kind": "Gating and build-farm systems", "depth": "deep"},
+{"name": "OpenBuildService", "aliases": ["Open Build Service", "OBS"], "sub_kind": "Gating and build-farm systems", "depth": "deep"},
+{"name": "Brigade", "aliases": ["Brigade.js"], "sub_kind": "Pipeline and workflow engines run for CI", "depth": "deep"},
+{"name": "Dagger", "aliases": ["Dagger CI"], "sub_kind": "Pipeline and workflow engines run for CI", "depth": "deep"},
+{"name": "Nevercode", "aliases": [], "sub_kind": "Mobile and app CI", "depth": "deep"},
+{"name": "Appcircle", "aliases": [], "sub_kind": "Mobile and app CI", "depth": "deep"},
+{"name": "buddybuild", "aliases": ["Buddybuild"], "sub_kind": "Mobile and app CI", "depth": "deep"},
+{"name": "Visual Studio App Center", "aliases": ["App Center", "MS App Center"], "sub_kind": "Mobile and app CI", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 18s, exit 0, prompt 3941 chars, stdout 4616 chars
+": "heisenbug", "why": "Kubernetes project's CI and automation system, a named self-hosted CI system though not in the scope's list."},{"guess": "builds.sr.ht", "member": true, "name": "builds.sr.ht", "tier": "heisenbug", "why": "SourceHut's hosted CI service for building and testing projects, a named CI service though not in the scope's list."},{"guess": "Snap CI", "member": true, "name": "Snap CI", "tier": "heisenbug", "why": "ThoughtWorks' hosted CI service, a real historical CI product though not in the scope's list."},{"guess": "Solano CI", "member": true, "name": "Solano CI", "tier": "heisenbug", "why": "Solano Labs' hosted CI service for testing web apps, a real named CI service though not in the scope's list."},{"guess": "Codeship", "member": true, "name": "Codeship", "tier": "leak", "why": "Hosted CI service for building and deploying apps, a real named CI service though not in the scope's list."},{"guess": "Shippable", "member": true, "name": "Shippable", "tier": "heisenbug", "why": "Hosted CI/CD service for container builds and tests, a real named CI service though not in the scope's list."},{"guess": "Buddy", "member": true, "name": "Buddy", "tier": "heisenbug", "why": "Buddy.Works hosted CI/CD service for automated builds and tests, a real named CI service though not in the scope's list."},{"guess": "Harness CI", "member": true, "name": "Harness CI", "tier": "race", "why": "Harness's CI module, a feature called by its own product name, which the scope counts."}]
+
+
+--- haiku call, 19s, exit 0, prompt 3860 chars, stdout 2760 chars
+": "Taskcluster", "tier": "race", "why": "Mozilla's CI and task-execution platform, a named system that runs Firefox builds and tests."},{"guess": "Koji", "member": false, "name": "Koji", "tier": null, "why": "Fedora's RPM package build system, which is a build system rather than a CI service."},{"guess": "OpenBuildService", "member": false, "name": "OpenBuildService", "tier": null, "why": "A package build service for distributions, closer to a build system than a CI service; unsure, so not counted."},{"guess": "Brigade", "member": true, "name": "Brigade", "tier": "heisenbug", "why": "Brigade, a Kubernetes-native event-driven CI/CD pipeline engine, a named system."},{"guess": "Dagger", "member": true, "name": "Dagger", "tier": "race", "why": "Dagger, a programmable CI/CD engine that runs pipelines in containers, a named tool."},{"guess": "Nevercode", "member": true, "name": "Nevercode", "tier": "heisenbug", "why": "Nevercode, a named mobile app CI service."},{"guess": "Appcircle", "member": true, "name": "Appcircle", "tier": "race", "why": "Appcircle, a named mobile CI/CD platform that builds and tests apps."},{"guess": "buddybuild", "member": true, "name": "buddybuild", "tier": "race", "why": "buddybuild, a named mobile CI service acquired by Apple in 2017."},{"guess": "Visual Studio App Center", "member": true, "name": "Visual Studio App Center", "tier": "race", "why": "Microsoft's named mobile DevOps service, whose Build feature automatically builds and tests app code."}]
+
+
+--- haiku call, 11s, exit 0, prompt 3674 chars, stdout 487 chars
+[15:41:35] [{"guess": "Koji", "member": false, "name": "Koji", "tier": "", "why": "Koji is the RPM build system and build farm behind Fedora, and builds are submitted by hand rather than triggered automatically by each change."}, {"guess": "OpenBuildService", "member": true, "name": "Open Build Service", "tier": "heisenbug", "why": "It is a build farm that automatically rebuilds packages when their sources change and reports build results, which matches the build-farm In ruling."}]
+
+

@@ -1,0 +1,102 @@
+{
+ "RDNA 4": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named RDNA generation in AMD docs and driver code; a recent, less-discussed generation fits memory leak (systems/domain people)."
+ },
+ "Sea Islands": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AMD's named GCN-2 family, used in amdgpu driver naming and docs; deep driver-level knowledge fits heisenbug. Its alias CIK is a 3-letter abbreviation, so it stays an alias."
+ },
+ "Navi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The scope explicitly lists Navi as an AMD family name (not a single-die codename). Enthusiast-known, comparable to Vega or Kepler at race."
+ },
+ "PowerVR Series5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Imagination PowerVR generation (SGX family), used in vendor and driver docs; niche, so heisenbug fits."
+ },
+ "Kepler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named NVIDIA generation; scope example places it at race."
+ },
+ "Adreno": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Qualcomm's named GPU family, in scope as the family name (not a SKU like Adreno 740); scope example places it at memory leak."
+ },
+ "Hopper": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named NVIDIA architecture; scope example places it at off-by-one."
+ },
+ "Gen9": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel's named Gen graphics generation, explicitly in scope; scope example places it at heisenbug."
+ },
+ "Gen11": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel's named Gen graphics generation, explicitly in scope; deep-internals tier fits."
+ },
+ "Latte": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wii U GPU architecture, named in the scope's console designs; scope example places it at heisenbug."
+ },
+ "RDNA 2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named RDNA generation; well-known to gamers and experts, so null pointer exception fits."
+ },
+ "Xe-HPG": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named Intel Xe-family microarchitecture, in scope. The scope spec's own example places it at null pointer exception, not heisenbug."
+ },
+ "R600": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named AMD/ATI TeraScale-1 generation; the r600 driver in Mesa and kernel docs use it. Outside the scope's listed R100–R500 wording, but it is the same kind of named generation, and race fits a specialist name."
+ },
+ "Gen12": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel's named Gen graphics generation, in scope; deep-internals tier fits."
+ },
+ "Polaris": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named AMD architecture in scope, and widely known from RX 400/500 cards. Heisenbug is too deep; null pointer exception or race fits better."
+ },
+ "Turing": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named NVIDIA architecture in scope. The scope spec's own example places it at off-by-one (it is one of the most widely known names), not null pointer exception."
+ },
+ "Valhall": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Arm Mali architecture family, in scope; scope example places it at null pointer exception."
+ },
+ "R300": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named ATI/AMD Radeon 9700-era generation, used in Mesa's r300 driver and docs; in the scope's R100–R500 range. Race fits a specialist name."
+ },
+ "G14": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Apple GPU family in the scope's list (G13–G16 as named in Metal feature sets); deep-internals tier fits."
+ },
+ "Tesla": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named NVIDIA GPU architecture; scope example places it at race."
+ }
+}

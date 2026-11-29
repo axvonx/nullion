@@ -1,0 +1,102 @@
+{
+ "Valiant's algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named general CFG parsing method (Valiant, matrix-multiplication CYK style); scope names Valiant's algorithm as in and gives it heisenbug."
+ },
+ "CYK algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Textbook CKY/CYK general CFG parser; scope puts CYK at off-by-one."
+ },
+ "ALL(*) parsing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ANTLR 4's named adaptive LL(*) algorithm; a top-down variant in scope. Specialist-known, so race is plausible."
+ },
+ "LR-regular parsing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named LR-family method in scope; heisenbug matches the scope example."
+ },
+ "LL(k) parsing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named top-down family variant (LL(1) and LL(*) are in scope). Memory leak is plausible for a textbook k-generalisation."
+ },
+ "Left corner parser": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Left-corner parsing is in scope; the scope example puts it at memory leak, not null pointer exception."
+ },
+ "Chart parser": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chart parsing is named in scope as a general CFG strategy; race matches the scope example."
+ },
+ "Frost-Hafiz-Callaghan parsing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named published top-down memoizing parsing algorithm (Frost, Hafiz and Callaghan). Deep-internals knowledge fits heisenbug."
+ },
+ "LR(k) parsing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Generic LR family, named in scope; memory leak is consistent with LR(0) and SLR(1) placements."
+ },
+ "Unger's parsing method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named general CFG parsing method from Unger (1968), a textbook algorithm; heisenbug fits."
+ },
+ "GLR parser": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tomita's GLR is named in scope; race matches the scope example."
+ },
+ "Recursive descent parser": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named top-down method in scope; the scope example puts recursive descent at off-by-one, not null pointer exception."
+ },
+ "Recursive ascent parser": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named design (Horspool and Whitney) in scope under memoizing and other named designs; race is plausible for specialists."
+ },
+ "LR(0) parsing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named bottom-up algorithm in scope; memory leak is plausible for the simplest LR automaton."
+ },
+ "Marpa": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Marpa's Earley-based parser is in scope; the scope example puts Marpa at race, not heisenbug."
+ },
+ "Simple precedence parsing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wirth-Weber simple precedence is a named operator-precedence family method in scope; memory leak fits."
+ },
+ "Operator-precedence parser": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Floyd's operator-precedence parsing is in scope; memory leak matches the scope example. Alias 'operator precedence parsing' is a valid phrasing."
+ },
+ "IELR(1) parsing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named LR(1)-table construction (Pager/IELR, shipped as Bison's lr.type ielr). Specialist-known, so race is plausible."
+ },
+ "Augmented transition network parsing": {
+  "member": false,
+  "tier_ok": true,
+  "why": "ATN is a grammar formalism (a network model) used in NLP, closer to a grammar notation than a named parsing algorithm. Borderline and not in the scope's sub-kinds; a strict reading excludes it. Tier is moot if excluded."
+ },
+ "Simple LR parser": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SLR(1) is named in scope as a bottom-up variant; memory leak matches the scope example. Aliases 'SLR(1)' and 'SLR parser' are valid."
+ }
+}

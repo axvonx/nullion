@@ -1,0 +1,666 @@
+[
+ {
+  "name": "Parity bit",
+  "aliases": [
+   "parity",
+   "even parity",
+   "odd parity",
+   "parity check bit",
+   "single parity bit"
+  ],
+  "sub_kind": "parity",
+  "depth": "common"
+ },
+ {
+  "name": "Two-dimensional parity",
+  "aliases": [
+   "2D parity",
+   "two-dimensional parity check",
+   "row and column parity",
+   "block parity"
+  ],
+  "sub_kind": "parity",
+  "depth": "common"
+ },
+ {
+  "name": "Luhn",
+  "aliases": [
+   "Luhn algorithm",
+   "Luhn formula",
+   "Luhn check digit",
+   "mod 10 check",
+   "modulus 10"
+  ],
+  "sub_kind": "check digits",
+  "depth": "common"
+ },
+ {
+  "name": "ISBN check digit",
+  "aliases": [
+   "ISBN-10 check digit",
+   "ISBN-13 check digit",
+   "ISBN checksum",
+   "ISBN check"
+  ],
+  "sub_kind": "check digits",
+  "depth": "common"
+ },
+ {
+  "name": "CRC-32",
+  "aliases": [
+   "CRC32",
+   "crc32",
+   "CRC 32",
+   "32-bit CRC"
+  ],
+  "sub_kind": "cyclic redundancy checks",
+  "depth": "common"
+ },
+ {
+  "name": "CRC-16",
+  "aliases": [
+   "CRC16",
+   "crc16",
+   "CRC 16",
+   "16-bit CRC"
+  ],
+  "sub_kind": "cyclic redundancy checks",
+  "depth": "common"
+ },
+ {
+  "name": "CRC-8",
+  "aliases": [
+   "CRC8",
+   "crc8",
+   "CRC 8",
+   "8-bit CRC"
+  ],
+  "sub_kind": "cyclic redundancy checks",
+  "depth": "common"
+ },
+ {
+  "name": "Hamming code",
+  "aliases": [
+   "Hamming",
+   "Hamming(7,4)",
+   "Hamming (7,4)",
+   "Hamming ECC",
+   "Hamming single error correction"
+  ],
+  "sub_kind": "block codes",
+  "depth": "common"
+ },
+ {
+  "name": "Reed-Solomon code",
+  "aliases": [
+   "Reed-Solomon",
+   "Reed Solomon",
+   "RS code",
+   "RS",
+   "Reed Solomon code"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "common"
+ },
+ {
+  "name": "Repetition code",
+  "aliases": [
+   "repetition",
+   "repeat code",
+   "triple repetition",
+   "3x repetition"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "common"
+ },
+ {
+  "name": "LDPC code",
+  "aliases": [
+   "LDPC",
+   "low-density parity-check code",
+   "low density parity check code",
+   "LDPC codes"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "common"
+ },
+ {
+  "name": "Convolutional code",
+  "aliases": [
+   "convolutional codes",
+   "convolutional coding",
+   "convolution code"
+  ],
+  "sub_kind": "convolutional and turbo codes",
+  "depth": "common"
+ },
+ {
+  "name": "Turbo code",
+  "aliases": [
+   "turbo codes",
+   "turbo coding",
+   "turbo"
+  ],
+  "sub_kind": "convolutional and turbo codes",
+  "depth": "common"
+ },
+ {
+  "name": "Internet checksum",
+  "aliases": [
+   "IP checksum",
+   "RFC 1071 checksum",
+   "ones' complement checksum",
+   "TCP checksum",
+   "one's complement checksum"
+  ],
+  "sub_kind": "checksums",
+  "depth": "common"
+ },
+ {
+  "name": "Adler-32",
+  "aliases": [
+   "Adler32",
+   "adler32",
+   "Adler checksum",
+   "Adler"
+  ],
+  "sub_kind": "checksums",
+  "depth": "common"
+ },
+ {
+  "name": "Fletcher checksum",
+  "aliases": [
+   "Fletcher",
+   "Fletcher-16",
+   "Fletcher-32",
+   "Fletcher 16",
+   "Fletcher checksums"
+  ],
+  "sub_kind": "checksums",
+  "depth": "mid"
+ },
+ {
+  "name": "BSD checksum",
+  "aliases": [
+   "BSD sum",
+   "BSD checksum algorithm",
+   "16-bit BSD checksum",
+   "UNIX checksum"
+  ],
+  "sub_kind": "checksums",
+  "depth": "mid"
+ },
+ {
+  "name": "Verhoeff",
+  "aliases": [
+   "Verhoeff algorithm",
+   "Verhoeff checksum",
+   "Verhoeff check digit",
+   "Verhoeff scheme"
+  ],
+  "sub_kind": "check digits",
+  "depth": "mid"
+ },
+ {
+  "name": "Damm algorithm",
+  "aliases": [
+   "Damm",
+   "Damm check digit",
+   "Damm checksum",
+   "Damm scheme"
+  ],
+  "sub_kind": "check digits",
+  "depth": "mid"
+ },
+ {
+  "name": "Modulus 11",
+  "aliases": [
+   "mod 11",
+   "modulus 11 check digit",
+   "mod-11 check",
+   "Modulus 11 check"
+  ],
+  "sub_kind": "check digits",
+  "depth": "mid"
+ },
+ {
+  "name": "Golay code",
+  "aliases": [
+   "Golay",
+   "binary Golay code",
+   "Golay (23,12)",
+   "Golay (24,12)",
+   "extended Golay code"
+  ],
+  "sub_kind": "block codes",
+  "depth": "mid"
+ },
+ {
+  "name": "BCH code",
+  "aliases": [
+   "BCH",
+   "BCH codes",
+   "Bose-Chaudhuri-Hocquenghem code",
+   "BCH coding"
+  ],
+  "sub_kind": "block codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Reed-Muller code",
+  "aliases": [
+   "Reed Muller code",
+   "RM code",
+   "Reed-Muller",
+   "RM(1,5)"
+  ],
+  "sub_kind": "block codes",
+  "depth": "mid"
+ },
+ {
+  "name": "SECDED Hamming",
+  "aliases": [
+   "SECDED",
+   "SEC-DED",
+   "single error correct double error detect",
+   "extended Hamming code",
+   "SECDED Hamming code"
+  ],
+  "sub_kind": "block codes",
+  "depth": "mid"
+ },
+ {
+  "name": "CRC-64",
+  "aliases": [
+   "CRC64",
+   "crc64",
+   "CRC 64",
+   "CRC-64-ECMA",
+   "CRC-64-ISO"
+  ],
+  "sub_kind": "cyclic redundancy checks",
+  "depth": "mid"
+ },
+ {
+  "name": "CRC-32C",
+  "aliases": [
+   "CRC32C",
+   "crc32c",
+   "Castagnoli CRC-32C",
+   "CRC-32 Castagnoli",
+   "Castagnoli CRC"
+  ],
+  "sub_kind": "cyclic redundancy checks",
+  "depth": "mid"
+ },
+ {
+  "name": "Polar code",
+  "aliases": [
+   "polar codes",
+   "polar coding",
+   "Arikan polar code",
+   "polar"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Hadamard code",
+  "aliases": [
+   "Hadamard codes",
+   "Hadamard",
+   "Walsh-Hadamard code",
+   "Hadamard error correcting code"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Raptor code",
+  "aliases": [
+   "Raptor",
+   "Raptor codes",
+   "RaptorQ",
+   "RaptorQ code",
+   "Raptor fountain code"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Trellis-coded modulation",
+  "aliases": [
+   "TCM",
+   "trellis coded modulation",
+   "Ungerboeck trellis code",
+   "trellis code modulation"
+  ],
+  "sub_kind": "convolutional and turbo codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Berger code",
+  "aliases": [
+   "Berger",
+   "Berger check code",
+   "Berger code check",
+   "unidirectional error detection code"
+  ],
+  "sub_kind": "constant-weight codes",
+  "depth": "mid"
+ },
+ {
+  "name": "m-of-n code",
+  "aliases": [
+   "m-out-of-n code",
+   "m out of n code",
+   "m-of-n",
+   "m-out-of-n",
+   "constant weight m-of-n code"
+  ],
+  "sub_kind": "constant-weight codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Goppa code",
+  "aliases": [
+   "Goppa codes",
+   "binary Goppa code",
+   "classical Goppa code",
+   "Goppa"
+  ],
+  "sub_kind": "block codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Nordstrom-Robinson code",
+  "aliases": [
+   "Nordstrom Robinson code",
+   "Nordstrom-Robinson",
+   "NR code",
+   "(16,256,6) code"
+  ],
+  "sub_kind": "block codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Justesen code",
+  "aliases": [
+   "Justesen codes",
+   "Justesen",
+   "Justesen concatenated code"
+  ],
+  "sub_kind": "block codes",
+  "depth": "mid"
+ },
+ {
+  "name": "LT code",
+  "aliases": [
+   "Luby transform code",
+   "LT codes",
+   "Luby transform",
+   "LT fountain code"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Tornado code",
+  "aliases": [
+   "Tornado codes",
+   "Luby tornado code",
+   "tornado"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Gabidulin code",
+  "aliases": [
+   "Gabidulin codes",
+   "rank code",
+   "Gabidulin rank code",
+   "maximum rank distance code"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Preparata code",
+  "aliases": [
+   "Preparata codes",
+   "Preparata",
+   "Preparata nonlinear code"
+  ],
+  "sub_kind": "block codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Kerdock code",
+  "aliases": [
+   "Kerdock codes",
+   "Kerdock",
+   "Kerdock nonlinear code"
+  ],
+  "sub_kind": "block codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Fire code",
+  "aliases": [
+   "Fire codes",
+   "Fire burst code",
+   "Fire burst-error code"
+  ],
+  "sub_kind": "block codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Turbo product code",
+  "aliases": [
+   "TPC",
+   "turbo product codes",
+   "product turbo code",
+   "Pyndiah product code"
+  ],
+  "sub_kind": "convolutional and turbo codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Quadratic residue code",
+  "aliases": [
+   "QR code error correction",
+   "quadratic residue codes",
+   "QR codes",
+   "quadratic residue"
+  ],
+  "sub_kind": "block codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Low-density generator matrix code",
+  "aliases": [
+   "LDGM",
+   "LDGM code",
+   "low density generator matrix",
+   "LDGM codes"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Ternary Golay code",
+  "aliases": [
+   "ternary Golay",
+   "Golay (11,6)",
+   "ternary Golay (11,6)",
+   "ternary Golay codes"
+  ],
+  "sub_kind": "block codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Interleaved Reed-Solomon code",
+  "aliases": [
+   "interleaved Reed-Solomon",
+   "interleaved RS code",
+   "IRS code",
+   "interleaved RS"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Alternant code",
+  "aliases": [
+   "alternant codes",
+   "alternant",
+   "alternant error-correcting code"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Srivastava code",
+  "aliases": [
+   "Srivastava codes",
+   "Srivastava",
+   "Srivastava alternant code"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Hermitian code",
+  "aliases": [
+   "Hermitian codes",
+   "Hermitian curve code",
+   "algebraic geometry code",
+   "AG code"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Staircase code",
+  "aliases": [
+   "staircase codes",
+   "staircase FEC",
+   "ITU-T staircase code",
+   "staircase forward error correction"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-5",
+  "aliases": [
+   "CRC5",
+   "crc5",
+   "CRC-5-USB",
+   "CRC 5",
+   "USB CRC-5"
+  ],
+  "sub_kind": "cyclic redundancy checks",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-10",
+  "aliases": [
+   "CRC10",
+   "crc10",
+   "CRC 10",
+   "10-bit CRC"
+  ],
+  "sub_kind": "cyclic redundancy checks",
+  "depth": "deep"
+ },
+ {
+  "name": "CRC-24",
+  "aliases": [
+   "CRC24",
+   "crc24",
+   "CRC 24",
+   "OpenPGP CRC-24",
+   "24-bit CRC"
+  ],
+  "sub_kind": "cyclic redundancy checks",
+  "depth": "deep"
+ },
+ {
+  "name": "Hsiao code",
+  "aliases": [
+   "Hsiao",
+   "Hsiao SECDED",
+   "Hsiao SEC-DED code",
+   "odd-weight-column SECDED code"
+  ],
+  "sub_kind": "block codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Simplex code",
+  "aliases": [
+   "simplex codes",
+   "simplex",
+   "maximal-length code",
+   "dual Hamming code"
+  ],
+  "sub_kind": "block codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Goethals code",
+  "aliases": [
+   "Goethals codes",
+   "Goethals",
+   "Goethals nonlinear code"
+  ],
+  "sub_kind": "block codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Delsarte-Goethals code",
+  "aliases": [
+   "Delsarte-Goethals",
+   "Delsarte Goethals code",
+   "DG code",
+   "Delsarte-Goethals codes"
+  ],
+  "sub_kind": "block codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Repeat-accumulate code",
+  "aliases": [
+   "repeat accumulate code",
+   "RA code",
+   "repeat-accumulate codes",
+   "RA codes"
+  ],
+  "sub_kind": "convolutional and turbo codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Tanner code",
+  "aliases": [
+   "Tanner codes",
+   "Tanner graph code",
+   "Tanner",
+   "generalized LDPC code"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Quasi-cyclic LDPC code",
+  "aliases": [
+   "QC-LDPC",
+   "QC-LDPC code",
+   "quasi-cyclic LDPC",
+   "quasi cyclic LDPC codes"
+  ],
+  "sub_kind": "algebraic and erasure codes",
+  "depth": "deep"
+ }
+]

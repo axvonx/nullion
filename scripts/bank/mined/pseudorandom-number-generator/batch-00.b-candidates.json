@@ -1,0 +1,380 @@
+{
+ "pseudorandom-number-generator": [
+  {
+   "name": "Mersenne Twister",
+   "aliases": [
+    "MT19937"
+   ],
+   "judge": "off-by-one",
+   "evidence": "boost mersenne_twister; Wikipedia Mersenne Twister",
+   "why": "default library PRNG"
+  },
+  {
+   "name": "MT19937-64",
+   "aliases": [
+    "MersenneTwister64"
+   ],
+   "judge": "npe",
+   "evidence": "commons source64 MersenneTwister64",
+   "why": "64-bit variant papers name"
+  },
+  {
+   "name": "PCG",
+   "aliases": [
+    "Permuted congruential generator",
+    "PCG64"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Inbox PCG; Wikipedia Permuted congruential generator",
+   "why": "famous modern generator"
+  },
+  {
+   "name": "PCG-XSH-RR",
+   "aliases": [
+    "PcgXshRr32"
+   ],
+   "judge": "race",
+   "evidence": "commons source32 PcgXshRr32",
+   "why": "named PCG variant"
+  },
+  {
+   "name": "xorshift",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Xorshift; Inbox xorshift",
+   "why": "simple shift-register generator"
+  },
+  {
+   "name": "xoshiro",
+   "aliases": [
+    "xoshiro256**"
+   ],
+   "judge": "npe",
+   "evidence": "boost xoshiro; commons XoShiRo256StarStar",
+   "why": "Blackman-Vigna family"
+  },
+  {
+   "name": "xoroshiro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "commons XoRoShiRo64Star",
+   "why": "Blackman-Vigna variant family"
+  },
+  {
+   "name": "SplitMix",
+   "aliases": [
+    "SplitMix64"
+   ],
+   "judge": "npe",
+   "evidence": "boost splitmix64; commons SplitMix64",
+   "why": "Java SplittableRandom core"
+  },
+  {
+   "name": "Philox",
+   "aliases": [
+    "Philox4x32",
+    "Philox4x64"
+   ],
+   "judge": "race",
+   "evidence": "Random123 philox; commons Philox4x32",
+   "why": "counter-based Random123 design"
+  },
+  {
+   "name": "Threefry",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Random123 threefry",
+   "why": "Random123 counter-based design"
+  },
+  {
+   "name": "RANLUX",
+   "aliases": [
+    "ranlxs",
+    "ranlxd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GSL rng ranlux, ranlxs, ranlxd; boost ranlux",
+   "why": "physics lattice generator"
+  },
+  {
+   "name": "Park-Miller minimal standard",
+   "aliases": [
+    "MINSTD"
+   ],
+   "judge": "npe",
+   "evidence": "GSL rng file minstd",
+   "why": "classic multiplicative LCG"
+  },
+  {
+   "name": "RANDU",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GSL rng file randu; Wikipedia RANDU",
+   "why": "infamously bad LCG"
+  },
+  {
+   "name": "Linear congruential generator",
+   "aliases": [
+    "LCG",
+    "JDKRandom"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Linear congruential generator; boost linear_congruential",
+   "why": "textbook generator"
+  },
+  {
+   "name": "Tausworthe generator",
+   "aliases": [
+    "taus",
+    "taus113",
+    "taus88"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GSL rng file taus; boost taus88",
+   "why": "shift-register family"
+  },
+  {
+   "name": "Lagged Fibonacci generator",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "boost lagged_fibonacci; Wikipedia Lagged Fibonacci generator",
+   "why": "lagged additive family"
+  },
+  {
+   "name": "Blum Blum Shub",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Blum Blum Shub; crypto category",
+   "why": "quadratic-residue CSPRNG"
+  },
+  {
+   "name": "Yarrow",
+   "aliases": [
+    "Yarrow algorithm"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Yarrow algorithm; crypto category",
+   "why": "named CSPRNG design"
+  },
+  {
+   "name": "Fortuna",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Fortuna (PRNG); crypto category",
+   "why": "Ferguson-Schneier CSPRNG"
+  },
+  {
+   "name": "Wichmann-Hill",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Wichmann–Hill",
+   "why": "older combined generator"
+  },
+  {
+   "name": "Middle-square method",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Middle-square method",
+   "why": "von Neumann historical generator"
+  },
+  {
+   "name": "KISS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia KISS (algorithm); commons KISSRandom",
+   "why": "Marsaglia combined generator"
+  },
+  {
+   "name": "combined multiple recursive generator",
+   "aliases": [
+    "CMRG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GSL rng file cmrg",
+   "why": "L'Ecuyer combined MRG"
+  },
+  {
+   "name": "WELL",
+   "aliases": [
+    "Well19937a",
+    "Well512a"
+   ],
+   "judge": "race",
+   "evidence": "commons Well19937a; Wikipedia Well equidistributed long-period",
+   "why": "long-period linear family"
+  },
+  {
+   "name": "Lehmer generator",
+   "aliases": [
+    "Lehmer random number generator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Lehmer random number generator",
+   "why": "multiplicative congruential ancestor"
+  },
+  {
+   "name": "inversive congruential generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boost inversive_congruential; Wikipedia Inversive congruential generator",
+   "why": "nonlinear congruential family"
+  },
+  {
+   "name": "multiply-with-carry",
+   "aliases": [
+    "MWC"
+   ],
+   "judge": "race",
+   "evidence": "boost mwcx; Wikipedia Multiply-with-carry pseudorandom number generator",
+   "why": "Marsaglia carry generator"
+  },
+  {
+   "name": "subtract with carry",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "boost subtract_with_carry; Wikipedia Subtract with carry",
+   "why": "lagged carry family"
+  },
+  {
+   "name": "ISAAC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "commons ISAACRandom; Wikipedia ISAAC (cipher)",
+   "why": "Jenkins fast CSPRNG-style generator"
+  },
+  {
+   "name": "MIXMAX",
+   "aliases": [
+    "MIXMAX generator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "boost mixmax; Wikipedia MIXMAX generator",
+   "why": "matrix-based physics generator"
+  },
+  {
+   "name": "ACORN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia ACORN (random number generator)",
+   "why": "additive congruential generator"
+  },
+  {
+   "name": "shrinking generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Shrinking generator",
+   "why": "Coppersmith shrinking construction"
+  },
+  {
+   "name": "self-shrinking generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Self-shrinking generator",
+   "why": "single-LFSR shrinking variant"
+  },
+  {
+   "name": "Feedback with Carry Shift Registers",
+   "aliases": [
+    "FCSR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Feedback with Carry Shift Registers",
+   "why": "carry-based shift register"
+  },
+  {
+   "name": "Blum–Micali algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Blum–Micali algorithm",
+   "why": "discrete-log CSPRNG"
+  },
+  {
+   "name": "Dual EC DRBG",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Dual EC DRBG; crypto category",
+   "why": "NIST standard, backdoor controversy"
+  },
+  {
+   "name": "ChaCha20",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "CSPRNG in TLS"
+  },
+  {
+   "name": "Jenkins small fast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "commons source32 JenkinsSmallFast32",
+   "why": "Jenkins small fast generator"
+  },
+  {
+   "name": "Middle Square Weyl Sequence",
+   "aliases": [
+    "MSWS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "commons source32 MiddleSquareWeylSequence",
+   "why": "Widynski Weyl-sequence generator"
+  },
+  {
+   "name": "LXM",
+   "aliases": [
+    "L64X128Mix"
+   ],
+   "judge": "heisenbug",
+   "evidence": "commons source64 L64X128Mix",
+   "why": "Steele-Vigna LXM family"
+  },
+  {
+   "name": "R250",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GSL rng file r250",
+   "why": "Kirkpatrick-Stoll shift register"
+  },
+  {
+   "name": "generalized feedback shift register",
+   "aliases": [
+    "GFSR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GSL rng file gfsr4",
+   "why": "Lewis-Payne shift register"
+  },
+  {
+   "name": "RANMAR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GSL rng file ranmar",
+   "why": "Marsaglia-Zaman generator"
+  },
+  {
+   "name": "Borosh-Niederreiter generator",
+   "aliases": [
+    "borosh13"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GSL rng file borosh13",
+   "why": "obscure prime-modulus LCG"
+  },
+  {
+   "name": "Coveyou generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GSL rng file coveyou",
+   "why": "delightfully obscure LCG"
+  }
+ ],
+ "womm_candidates": [
+  "Middle-square method",
+  "Blum Blum Shub",
+  "Wichmann-Hill"
+ ],
+ "bitflip_candidates": [
+  "Coveyou generator",
+  "Feedback with Carry Shift Registers",
+  "Borosh-Niederreiter generator"
+ ]
+}

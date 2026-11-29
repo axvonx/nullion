@@ -1,0 +1,70 @@
+[
+ {
+  "name": "Verilog",
+  "aliases": [
+   "Verilog HDL",
+   "Verilog-2001"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "VHDL",
+  "aliases": [
+   "VHDL-2008",
+   "VHDL-93"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SystemVerilog",
+  "aliases": [
+   "System Verilog",
+   "SystemVerilog-2017"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Chisel",
+  "aliases": [
+   "Chisel HDL",
+   "Chisel3"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Bluespec",
+  "aliases": [
+   "BSV",
+   "Bluespec SV"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SystemC",
+  "aliases": [
+   "System C"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Amaranth",
+  "aliases": [
+   "nMigen"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MyHDL",
+  "aliases": [
+   "My HDL"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SpinalHDL",
+  "aliases": [
+   "Spinal HDL"
+  ],
+  "tier": "npe"
+ }
+]

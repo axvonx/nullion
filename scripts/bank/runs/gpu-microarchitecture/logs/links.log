@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 35s, exit 0, prompt 1938 chars, stdout 218 chars
+[15:28:48] 72
+
+I couldn't run the validation command because I have no shell tool here. The 72 is my count of the answers in the batch file and of the keys I wrote, and I checked the JSON structure by reading it back.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py gpu-microarchitecture  [0s, exit 0]
+wikipedia 50/50
+62/72 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 5, 'wikipedia disambiguation': 2}
+0 links on other hosts left out → design/links/review.txt
+

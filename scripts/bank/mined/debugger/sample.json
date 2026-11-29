@@ -1,0 +1,114 @@
+[
+ {
+  "name": "Turbo Debugger",
+  "aliases": [
+   "Borland Turbo Debugger"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "kdb",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "EDB",
+  "aliases": [
+   "edb-debugger"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RenderDoc",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "pyclewn",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DDD",
+  "aliases": [
+   "Data Display Debugger"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Edebug",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Ladebug",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GUD",
+  "aliases": [
+   "Grand Unified Debugger"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Xdebug",
+  "aliases": [
+   "PHP Xdebug"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "HyperDbg",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "gdlv",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Firebug",
+  "aliases": [
+   "firefox-firebug"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Intel Debugger",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "acid",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CodeView",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Seer",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ROCgdb",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "gdb-dashboard",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ugdb",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

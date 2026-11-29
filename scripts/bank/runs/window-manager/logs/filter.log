@@ -1,0 +1,10 @@
+--- haiku call, 54s, exit 0, prompt 12406 chars, stdout 7552 chars
+ Swm", "why": "historic Unix window manager"}, {"name": "Vtwm", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:X window managers: Vtwm", "why": "virtual-desktop twm variant"}, {"name": "WindowLab", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:X window managers: WindowLab", "why": "obscure stacking WM"}, {"name": "Wm2", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:X window managers: Wm2", "why": "minimal X11 WM"}, {"name": "Window Maker", "aliases": [], "judge": "race", "evidence": "Repology alt_p11: WindowMaker; Wikipedia Category:X window managers", "why": "NeXTSTEP-style GNUstep WM"}, {"name": "cwm", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:X window managers: Cwm (window manager)", "why": "OpenBSD's minimal WM"}, {"name": "FLWM", "aliases": [], "judge": "heisenbug", "evidence": "Repology t2 extra/windowmanager: flwm; Wikipedia FLWM", "why": "Fast Light Window Manager"}, {"name": "DeskSpace", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Compositing window managers: DeskSpace", "why": "compositing desktop manager"}, {"name": "Ultrix Window Manager", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Free X window managers: Ultrix Window Manager", "why": "historic DEC Ultrix WM"}], "womm_candidates": ["ratpoison", "dwm", "Xmonad"], "bitflip_candidates": ["Project Looking Glass", "Macintosh-Like Virtual Window Manager", "Qvwm"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 57s, exit 0, prompt 7082 chars, stdout 309 chars
+[15:19:19] 48
+
+I could not run the JSON validation step because the Bash tool is disabled in this session. I checked both files by reading them, and they look well-formed, but please run `python3 -I -c "import json;json.load(open('scripts/bank/mined/window-manager/batch-00.a-candidates.json'))"` to confirm.
+
+

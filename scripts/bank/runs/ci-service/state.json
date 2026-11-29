@@ -1,0 +1,160 @@
+{
+ "id": "ci-service",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T21:38:11+00:00",
+   "seconds": 17,
+   "finished": "2026-11-28T21:38:28+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T21:38:28+00:00",
+   "seconds": 3,
+   "finished": "2026-11-28T21:38:31+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T21:38:31+00:00",
+   "seconds": 29,
+   "finished": "2026-11-28T21:39:00+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T21:39:00+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:39:00+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T21:39:00+00:00",
+   "seconds": 18,
+   "finished": "2026-11-28T21:39:18+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T21:39:18+00:00",
+   "seconds": 12,
+   "finished": "2026-11-28T21:39:30+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T21:39:30+00:00",
+   "seconds": 17,
+   "finished": "2026-11-28T21:39:47+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T21:41:24+00:00",
+   "seconds": 11,
+   "finished": "2026-11-28T21:41:36+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T21:41:36+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:41:36+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T21:41:36+00:00",
+   "seconds": 28,
+   "finished": "2026-11-28T21:42:04+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T21:42:04+00:00",
+   "seconds": 22,
+   "finished": "2026-11-28T21:42:27+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T21:42:27+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:42:27+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 14, pass B kept 14 of 31 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "7/7 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "58/59 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: OpenBuildService (design/recall/ci-service-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "13/61 answers have a verified link (21%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/ci-service.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (AnthillPro; CruiseControl, Wercker): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/ci-service.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 31,
+  "summary": "ci-service: 28 mined lines from 7 sources -> 1 batches in scripts/bank/mined/ci-service"
+ },
+ "filter": [
+  "batch-00.a: 14 kept",
+  "batch-00.b: 14 kept"
+ ],
+ "compare": "ci-service: 13 agreed, 2 disputed (13%) across 1 batches",
+ "escalate": "2 disputes -> 1 kept (0 low-confidence -> Inbox), 1 dropped",
+ "pins": {
+  "bitflip": "AnthillPro",
+  "womm": [
+   "CruiseControl",
+   "Wercker"
+  ]
+ },
+ "merge": "14 tiered answers, 5 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "ci-service: 3 aliases, 4 new answers, 1 promoted from the Inbox",
+ "recall": {
+  "playable": 58,
+  "real": 59,
+  "inbox_only": 0,
+  "added": 1,
+  "not_members": 1,
+  "report": "design/recall/ci-service-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "13/61 answers linked across 1 categories",
+  "dropped as broken: {'http 404': 1}",
+  "35 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/ci-service.md"
+}

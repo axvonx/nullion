@@ -1,0 +1,46 @@
+[
+ {
+  "name": ".got",
+  "aliases": [
+   "got",
+   "GOT",
+   "global offset table",
+   "got section"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".plt",
+  "aliases": [
+   "plt",
+   "PLT",
+   "procedure linkage table"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".symtab",
+  "aliases": [
+   "symtab",
+   "symbol table"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".init_array",
+  "aliases": [
+   "init_array",
+   "init array"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".eh_frame",
+  "aliases": [
+   "eh_frame",
+   "eh frame",
+   "exception frame"
+  ],
+  "tier": "npe"
+ }
+]

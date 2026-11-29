@@ -1,0 +1,28 @@
+{
+  "ci-service": [
+    {"name": "Jenkins", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Continuous integration: Jenkins (software)", "why": "the self-hosted CI server nearly everyone names first"},
+    {"name": "CircleCI", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Continuous integration: CircleCI", "why": "hosted CI service most web developers know"},
+    {"name": "Travis CI", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Continuous integration: Travis CI", "why": "hosted CI service for open-source projects, widely known"},
+    {"name": "TeamCity", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Continuous integration: TeamCity", "why": "JetBrains self-hosted CI server, known to many professionals"},
+    {"name": "AppVeyor", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Continuous integration: AppVeyor", "why": "hosted Windows-focused CI, known to systems and .NET people"},
+    {"name": "Semaphore CI", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Continuous integration: Semaphore (software)", "why": "hosted CI product; the name is given with CI to avoid the synchronization primitive"},
+    {"name": "Hudson", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Continuous integration: Hudson (software)", "why": "Java CI server before its fork into Jenkins, known to older Java teams"},
+    {"name": "CruiseControl", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Continuous integration: CruiseControl", "why": "historical Java CI server, known mainly to specialists"},
+    {"name": "AnthillPro", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Continuous integration: AnthillPro", "why": "commercial enterprise CI server, known mainly in that market"},
+    {"name": "Wercker", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Continuous integration: Wercker", "why": "hosted container-focused CI, now discontinued"},
+    {"name": "Buildbot", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Continuous integration: Buildbot", "why": "Python CI framework known mainly to its users"},
+    {"name": "Apache Continuum", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Continuous integration: Apache Continuum", "why": "retired Apache CI server, deep internals knowledge"},
+    {"name": "Probo", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Continuous integration: Probo", "why": "obscure listed CI tool; description not verified beyond the category listing"},
+    {"name": "Vexor", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Continuous integration: Vexor", "why": "obscure listed CI tool; description not verified beyond the category listing"}
+  ],
+  "womm_candidates": [
+    {"name": "Buildbot", "why": "Python CI framework that people reach for to seem obscure"},
+    {"name": "CruiseControl", "why": "old Java CI server that sounds deliberately retro"},
+    {"name": "Wercker", "why": "small hosted CI that many pick to seem off the beaten path"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Apache Continuum", "why": "a retired Apache CI server almost nobody remembers"},
+    {"name": "Probo", "why": "a listed CI tool with a one-word name that is hard to place"},
+    {"name": "Vexor", "why": "a listed CI tool with a one-word name; description not verified"}
+  ]
+}

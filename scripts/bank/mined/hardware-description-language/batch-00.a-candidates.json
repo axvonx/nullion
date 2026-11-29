@@ -1,0 +1,40 @@
+{
+  "hardware-description-language": [
+    {"name": "Verilog", "aliases": [], "judge": "off-by-one", "evidence": "linguist/samples (dir names): Verilog", "why": "the standard RTL HDL, named in every Verilog source tree"},
+    {"name": "VHDL", "aliases": [], "judge": "off-by-one", "evidence": "linguist/samples (dir names): VHDL", "why": "the other standard RTL HDL, from IEEE 1076"},
+    {"name": "SystemVerilog", "aliases": [], "judge": "off-by-one", "evidence": "linguist/samples (dir names): SystemVerilog", "why": "the IEEE 1800 successor to Verilog, widely named"},
+    {"name": "Chisel", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Hardware description languages (article titles): Chisel (programming language)", "why": "Scala-embedded hardware construction language, named as its own language"},
+    {"name": "Bluespec", "aliases": ["Bluespec BH"], "judge": "off-by-one", "evidence": "linguist/samples (dir names): Bluespec; Bluespec BH", "why": "Bluespec, with its Haskell-like BH syntax as a dialect of the same language"},
+    {"name": "SystemC", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Hardware description languages (article titles): SystemC", "why": "system-level modelling C++ library that engineers name as a language"},
+    {"name": "MyHDL", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Hardware description languages (article titles): MyHDL", "why": "Python-embedded hardware description language"},
+    {"name": "Verilog-A", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Hardware description languages (article titles): Verilog-A", "why": "analog Verilog dialect, named in the Wikipedia HDL category"},
+    {"name": "Verilog-AMS", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Hardware description languages (article titles): Verilog-AMS", "why": "mixed-signal Verilog extension, named in the Wikipedia HDL category"},
+    {"name": "VHDL-AMS", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Hardware description languages (article titles): VHDL-AMS", "why": "analog and mixed-signal extension of VHDL"},
+    {"name": "AHDL", "aliases": ["Altera Hardware Description Language"], "judge": "leak", "evidence": "Wikipedia Category:Hardware description languages (article titles): Altera Hardware Description Language", "why": "Altera's vendor HDL, abbreviated AHDL"},
+    {"name": "ABEL", "aliases": ["Advanced Boolean Expression Language"], "judge": "leak", "evidence": "Wikipedia Category:Hardware description languages (article titles): Advanced Boolean Expression Language", "why": "PLD language, abbreviated ABEL"},
+    {"name": "PALASM", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Hardware description languages (article titles): PALASM", "why": "PAL programming language named in the Wikipedia HDL category"},
+    {"name": "Handel-C", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Hardware description languages (article titles): Handel-C", "why": "C-based hardware language named in the Wikipedia HDL category"},
+    {"name": "SpecC", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Hardware description languages (article titles): SpecC", "why": "system-level specification language for co-design"},
+    {"name": "AHPL", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Hardware description languages (article titles): AHPL", "why": "historical hardware programming language, named in the Wikipedia HDL category"},
+    {"name": "Superlog", "aliases": ["Superlog HDL"], "judge": "race", "evidence": "Wikipedia Category:Hardware description languages (article titles): Superlog HDL", "why": "pre-SystemVerilog HDL from Co-Design Automation"},
+    {"name": "ELLA", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Hardware description languages (article titles): ELLA (programming language)", "why": "historical HDL with its own name"},
+    {"name": "HILO", "aliases": ["HILO HDL"], "judge": "heisenbug", "evidence": "Wikipedia Category:Hardware description languages (article titles): HILO HDL", "why": "named historical HDL"},
+    {"name": "Lola", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Hardware description languages (article titles): Lola (computing)", "why": "named HDL from the Wikipedia category"},
+    {"name": "Network Definition Language", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Hardware description languages (article titles): Network Definition Language", "why": "named hardware description language from the Wikipedia category"},
+    {"name": "SystemC AMS", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Hardware description languages (article titles): SystemC AMS", "why": "analog and mixed-signal extension of SystemC, a distinct library"},
+    {"name": "SystemRDL", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Hardware description languages (article titles): SystemRDL", "why": "register description language, named in the Wikipedia HDL category"},
+    {"name": "TL-Verilog", "aliases": [], "judge": "heisenbug", "evidence": "linguist/samples (dir names): TL-Verilog", "why": "transaction-level Verilog dialect with its own name"},
+    {"name": "VerilogCSP", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Hardware description languages (article titles): VerilogCSP", "why": "Verilog extension for CSP-style concurrency, named in the Wikipedia HDL category"},
+    {"name": "Ruby HDL", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Hardware description languages (article titles): Ruby (hardware description language)", "why": "Ruby-syntax hardware language, named apart from the Ruby programming language"}
+  ],
+  "womm_candidates": [
+    {"name": "Handel-C", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Hardware description languages (article titles): Handel-C", "why": "the clever-sounding C-based pick people reach for"},
+    {"name": "MyHDL", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Hardware description languages (article titles): MyHDL", "why": "the Python-hardware pick that feels obscure to programmers"},
+    {"name": "SystemRDL", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Hardware description languages (article titles): SystemRDL", "why": "a register language that sounds like an insider's answer"}
+  ],
+  "bitflip_candidates": [
+    {"name": "AHPL", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Hardware description languages (article titles): AHPL", "why": "a 1970s hardware language almost nobody remembers"},
+    {"name": "VerilogCSP", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Hardware description languages (article titles): VerilogCSP", "why": "a Verilog extension for CSP concurrency, delightfully niche"},
+    {"name": "ELLA", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Hardware description languages (article titles): ELLA (programming language)", "why": "a historical HDL that only specialists would know"}
+  ]
+}

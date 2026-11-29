@@ -1,0 +1,54 @@
+!! web-server: Claude usage limit; waiting until 15:10 (+2 min) for the reset
+drafted scripts/bank/scopes/web-server.md (LLM draft: the owner vetoes)
+
+== pipeline web-server: scripts/bank/pipeline.py web-server
+[web-server] plan: running...
+[web-server] plan: done in 23s
+[web-server] harvest: running...
+[web-server] harvest: done in 11s
+[web-server] filter: running...
+  web-server: batch-00.b: 19 kept
+  web-server: batch-01.b: 54 kept
+  web-server: batch-00.a: 40 kept
+  web-server: batch-01.a: 57 kept
+[web-server] filter: done in 111s
+[web-server] compare: running...
+[web-server] compare: done in 0s
+[web-server] escalate: running...
+[web-server] escalate: done in 100s
+[web-server] merge: running...
+[web-server] merge: done in 10s
+[web-server] obvious: running...
+[web-server] obvious: done in 29s
+[web-server] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 45/60 real probe answers playable (75%); 0 Inbox-only, 15 added to the Inbox; misses: Cowboy, Resin, O'Reilly WebSite, Jigsaw, Thin, Lwan, GoAhead WebServer, Appweb, Oracle HTTP Server, HTTP.sys, khttpd, IBM HTTP Server ... (design/recall/web-server-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! web-server: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox web-server: scripts/bank/promote-inbox.py web-server
+web-server: 16 promoted
+16 Inbox lines promoted
+
+== pipeline web-server (from recall): scripts/bank/pipeline.py web-server --from recall
+[web-server] plan: done (skipped)
+[web-server] harvest: done (skipped)
+[web-server] filter: done (skipped)
+[web-server] compare: done (skipped)
+[web-server] escalate: done (skipped)
+[web-server] merge: done (skipped)
+[web-server] obvious: done (skipped)
+[web-server] recall: running...
+[web-server] recall: done in 0s
+[web-server] dupes: running...
+[web-server] dupes: done in 0s
+[web-server] links: running...
+[web-server] links: done in 32s
+[web-server] precision: running...
+[web-server] precision: done in 20s
+[web-server] report: running...
+[web-server] report: done in 0s
+[web-server] COMPLETE (still status: draft). Report: bank/reports/web-server.md
+[web-server] NEEDS A LOOK: link coverage: 35/90 answers have a verified link (39%); prompt link yes
+[web-server] NEEDS A LOOK: scripts/bank/plans/web-server.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[web-server] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (bozohttpd; Monkey HTTP Server, Mongoose, Cherokee): the owner vets them
+[web-server] NEEDS A LOOK: scripts/bank/obvious-draft/web-server.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

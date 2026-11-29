@@ -1,0 +1,116 @@
+[
+ {
+  "name": "DATR",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Synopsys Design Constraints",
+  "aliases": [
+   "SDC"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MetaPost",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Wolfram Language",
+  "aliases": [
+   "Mathematica",
+   "mma"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Syntax Definition Formalism",
+  "aliases": [
+   "SDF"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Linden Scripting Language",
+  "aliases": [
+   "LSL"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Slang shading language",
+  "aliases": [
+   "Shader Slang"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EXPRESS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Yacc",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "FAUST",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PALASM",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Fuzzy Control Language",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Object-Z",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Praat",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Pkl",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "troff",
+  "aliases": [
+   "groff",
+   "nroff"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "YARA",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SIMSCRIPT",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "mIRC scripting language",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Stan",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

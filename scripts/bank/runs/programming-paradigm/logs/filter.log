@@ -1,0 +1,10 @@
+--- haiku call, 50s, exit 0, prompt 35484 chars, stdout 7591 chars
+", "why": "research OO variant"}, {"name": "Probabilistic logic programming", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia paradigms category: Probabilistic logic programming", "why": "ProbLog-family research model"}, {"name": "Set theoretic programming", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia paradigms category: Set theoretic programming", "why": "niche declarative model"}, {"name": "Nondeterministic programming", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia paradigms category: Nondeterministic programming", "why": "niche model"}, {"name": "Automata-based programming", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia paradigms category: Automata-based programming", "why": "Shalyto's niche model"}, {"name": "Invariant-based programming", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia paradigms category: Invariant-based programming", "why": "niche research model"}, {"name": "Quantum programming", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia paradigms category: Quantum programming", "why": "quantum computing model"}, {"name": "Macroprogramming", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia paradigms category: Macroprogramming", "why": "niche model"}], "womm_candidates": ["Literate programming", "Stack-oriented programming", "Array programming"], "bitflip_candidates": ["Nondeterministic programming", "Automata-based programming", "Set theoretic programming"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 54s, exit 0, prompt 7180 chars, stdout 231 chars
+[15:13:22] 48
+
+I couldn't run the `json.load` validation: this session has no shell tool, so both files are unvalidated. I checked the JSON by eye, but please run `python3 -I -c "import json;json.load(open('...'))"` on both files.
+
+

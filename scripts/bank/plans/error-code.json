@@ -1,0 +1,91 @@
+{
+ "listings": [
+  {
+   "repo": "torvalds/linux",
+   "path": "lib",
+   "type": "file"
+  },
+  {
+   "repo": "aff3ct/aff3ct",
+   "path": "src/Module/Encoder",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "code",
+  "checksum",
+  "CRC",
+  "parity",
+  "check digit"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/openjdk",
+  "src/postgres",
+  "src/windows-driver-docs",
+  "src/llvm"
+ ],
+ "wiki": [
+  "Category:Error detection and correction",
+  "Category:Checksum algorithms",
+  "Category:Parity (mathematics)"
+ ],
+ "covers": {
+  "parity": [
+   "Category:Parity (mathematics)",
+   "Category:Error detection and correction",
+   "src/linux",
+   "kernel"
+  ],
+  "checksums": [
+   "Category:Checksum algorithms",
+   "Category:Error detection and correction",
+   "torvalds/linux/lib",
+   "src/freebsd",
+   "src/openjdk"
+  ],
+  "cyclic redundancy checks": [
+   "torvalds/linux/lib",
+   "Category:Error detection and correction",
+   "src/openjdk",
+   "src/postgres",
+   "src/xnu"
+  ],
+  "check digits": [
+   "Category:Error detection and correction",
+   "src/freebsd",
+   "src/windows-driver-docs"
+  ],
+  "block codes": [
+   "Category:Error detection and correction",
+   "torvalds/linux/lib",
+   "aff3ct/aff3ct/src/Module/Encoder"
+  ],
+  "algebraic and erasure codes": [
+   "aff3ct/aff3ct/src/Module/Encoder",
+   "torvalds/linux/lib",
+   "Category:Error detection and correction",
+   "kernel"
+  ],
+  "convolutional and turbo codes": [
+   "aff3ct/aff3ct/src/Module/Encoder",
+   "Category:Error detection and correction"
+  ],
+  "constant-weight codes": [
+   "Category:Error detection and correction",
+   "src/xnu",
+   "src/llvm",
+   "kernel"
+  ]
+ },
+ "context": [
+  "error correction",
+  "error detection",
+  "checksum",
+  "CRC",
+  "parity"
+ ]
+}

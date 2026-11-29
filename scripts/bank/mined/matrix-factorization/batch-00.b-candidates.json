@@ -1,0 +1,351 @@
+{
+ "matrix-factorization": [
+  {
+   "name": "LU decomposition",
+   "aliases": [
+    "LU factorization"
+   ],
+   "judge": "off-by-one",
+   "evidence": "LU decomposition (Wikipedia title)",
+   "why": "classic triangular factorization"
+  },
+  {
+   "name": "QR decomposition",
+   "aliases": [
+    "QR factorization"
+   ],
+   "judge": "off-by-one",
+   "evidence": "QR decomposition (Wikipedia title)",
+   "why": "classic orthogonal factorization"
+  },
+  {
+   "name": "Cholesky decomposition",
+   "aliases": [
+    "Cholesky factorization"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Cholesky decomposition (Wikipedia title)",
+   "why": "positive-definite triangular factorization"
+  },
+  {
+   "name": "singular value decomposition",
+   "aliases": [
+    "SVD"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Singular value decomposition (Wikipedia title)",
+   "why": "ubiquitous spectral factorization"
+  },
+  {
+   "name": "eigendecomposition",
+   "aliases": [
+    "eigen decomposition",
+    "eigenvalue decomposition",
+    "Eigendecomposition of a matrix"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Eigendecomposition of a matrix (Wikipedia title)",
+   "why": "standard diagonalization"
+  },
+  {
+   "name": "non-negative matrix factorization",
+   "aliases": [
+    "NMF",
+    "nonnegative matrix factorization"
+   ],
+   "judge": "npe",
+   "evidence": "Non-negative matrix factorization (Wikipedia title)",
+   "why": "well-known learned factorization"
+  },
+  {
+   "name": "polar decomposition",
+   "aliases": [
+    "polar factorization"
+   ],
+   "judge": "npe",
+   "evidence": "Polar decomposition (Wikipedia title)",
+   "why": "named unitary-times-positive split"
+  },
+  {
+   "name": "Schur decomposition",
+   "aliases": [
+    "Schur factorization"
+   ],
+   "judge": "npe",
+   "evidence": "Schur decomposition (Wikipedia title)",
+   "why": "standard spectral form"
+  },
+  {
+   "name": "Hessenberg reduction",
+   "aliases": [
+    "Hessenberg decomposition"
+   ],
+   "judge": "npe",
+   "evidence": "Hessenberg matrix (its reduction; Inbox line)",
+   "why": "standard eigenvalue preprocessing"
+  },
+  {
+   "name": "LDL decomposition",
+   "aliases": [
+    "LDLT factorization",
+    "LDL^T factorization"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "symmetric LU variant, named form"
+  },
+  {
+   "name": "Bunch-Kaufman factorization",
+   "aliases": [
+    "Bunch–Kaufman decomposition"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "pivoted symmetric LDL form"
+  },
+  {
+   "name": "rank-revealing QR",
+   "aliases": [
+    "RRQR factorization",
+    "RRQR"
+   ],
+   "judge": "leak",
+   "evidence": "RRQR factorization (Wikipedia title)",
+   "why": "QR with rank detection"
+  },
+  {
+   "name": "truncated SVD",
+   "aliases": [
+    "truncated singular value decomposition"
+   ],
+   "judge": "leak",
+   "evidence": "_truncated_svd (sklearn decomposition file)",
+   "why": "low-rank SVD, named in libraries"
+  },
+  {
+   "name": "probabilistic matrix factorization",
+   "aliases": [
+    "PMF"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named recommender factorization"
+  },
+  {
+   "name": "SVD++",
+   "aliases": [
+    "svdplusplus"
+   ],
+   "judge": "leak",
+   "evidence": "svdplusplus (mlpack methods dir)",
+   "why": "named recommender factorization"
+  },
+  {
+   "name": "alternating least squares",
+   "aliases": [
+    "ALS"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named factorization training method"
+  },
+  {
+   "name": "generalized singular value decomposition",
+   "aliases": [
+    "GSVD"
+   ],
+   "judge": "race",
+   "evidence": "Generalized singular value decomposition (Wikipedia title)",
+   "why": "named two-matrix SVD"
+  },
+  {
+   "name": "Crout decomposition",
+   "aliases": [
+    "Crout matrix decomposition"
+   ],
+   "judge": "race",
+   "evidence": "Crout matrix decomposition (Wikipedia title)",
+   "why": "named LU variant"
+  },
+  {
+   "name": "Doolittle decomposition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named LU variant"
+  },
+  {
+   "name": "Jordan normal form",
+   "aliases": [
+    "Jordan canonical form"
+   ],
+   "judge": "race",
+   "evidence": "Jordan normal form (Wikipedia title)",
+   "why": "named spectral canonical form"
+  },
+  {
+   "name": "Block LU decomposition",
+   "aliases": [
+    "block LU factorization"
+   ],
+   "judge": "race",
+   "evidence": "Block LU decomposition (Wikipedia title)",
+   "why": "named blocked LU variant"
+  },
+  {
+   "name": "bidiagonal reduction",
+   "aliases": [
+    "bidiagonalization"
+   ],
+   "judge": "race",
+   "evidence": "Bidiagonalization (Wikipedia title)",
+   "why": "named SVD preprocessing form"
+  },
+  {
+   "name": "complete orthogonal decomposition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Complete orthogonal decomposition (Wikipedia title)",
+   "why": "named orthogonal rank form"
+  },
+  {
+   "name": "interpolative decomposition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Interpolative decomposition (Wikipedia title)",
+   "why": "named skeleton low-rank form"
+  },
+  {
+   "name": "CUR decomposition",
+   "aliases": [
+    "CUR matrix approximation"
+   ],
+   "judge": "leak",
+   "evidence": "CUR matrix approximation (Wikipedia title)",
+   "why": "named column-row low-rank form"
+  },
+  {
+   "name": "rank factorization",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rank factorization (Wikipedia title)",
+   "why": "named full-rank split"
+  },
+  {
+   "name": "two-dimensional SVD",
+   "aliases": [
+    "2DSVD",
+    "two-dimensional singular value decomposition"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Two-dimensional singular-value decomposition (Wikipedia)",
+   "why": "named image-matrix SVD variant"
+  },
+  {
+   "name": "BiasSVD",
+   "aliases": [
+    "bias SVD"
+   ],
+   "judge": "race",
+   "evidence": "bias_svd (mlpack methods dir)",
+   "why": "named recommender factorization"
+  },
+  {
+   "name": "Funk SVD",
+   "aliases": [
+    "regularized SVD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named SGD-trained recommender SVD"
+  },
+  {
+   "name": "CS decomposition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "orthogonal block form, deep internals"
+  },
+  {
+   "name": "Takagi factorization",
+   "aliases": [
+    "Takagi decomposition"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "complex symmetric singular form"
+  },
+  {
+   "name": "RQ decomposition",
+   "aliases": [
+    "RQ factorization"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "orthogonal times upper triangular"
+  },
+  {
+   "name": "QL decomposition",
+   "aliases": [
+    "QL factorization"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "orthogonal times lower triangular"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Crout decomposition",
+   "aliases": [
+    "Crout matrix decomposition"
+   ],
+   "judge": "race",
+   "evidence": "Crout matrix decomposition (Wikipedia title)",
+   "why": "sounds obscure, common LU variant"
+  },
+  {
+   "name": "Bunch-Kaufman factorization",
+   "aliases": [
+    "Bunch–Kaufman decomposition"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "players reach for it as obscure"
+  },
+  {
+   "name": "Doolittle decomposition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "sounds clever, standard LU variant"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "CS decomposition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "cosine-sine blocks, rarely named"
+  },
+  {
+   "name": "Takagi factorization",
+   "aliases": [
+    "Takagi decomposition"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named after a Japanese mathematician"
+  },
+  {
+   "name": "Funk SVD",
+   "aliases": [
+    "regularized SVD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Netflix Prize factorization, a single-name cut"
+  }
+ ]
+}

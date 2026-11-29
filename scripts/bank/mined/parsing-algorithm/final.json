@@ -1,0 +1,140 @@
+{
+ "parsing-algorithm": [
+  {
+   "name": "Recursive descent parser",
+   "aliases": [
+    "recursive descent",
+    "recursive descent parsing",
+    "descent parsing"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LL parser",
+   "aliases": [
+    "LL(1)",
+    "LL parsing"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LR parser",
+   "aliases": [
+    "LR parsing"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Canonical LR parser",
+   "aliases": [
+    "canonical LR(1)",
+    "LR(1) parser"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Simple LR parser",
+   "aliases": [
+    "SLR(1)",
+    "SLR parser"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LALR parser",
+   "aliases": [
+    "LALR(1)",
+    "LALR(1) parser",
+    "LALR parsing"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CYK algorithm",
+   "aliases": [
+    "cyk",
+    "Cocke-Younger-Kasami"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Earley parser",
+   "aliases": [
+    "Earley",
+    "Earley parsing"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "GLR parser",
+   "aliases": [
+    "GLR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GLL parser",
+   "aliases": [
+    "GLL parsing"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Chart parser",
+   "aliases": [
+    "chart parsing"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Packrat parser",
+   "aliases": [
+    "packrat parsing"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Operator-precedence parser",
+   "aliases": [
+    "operator precedence parsing"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Left corner parser",
+   "aliases": [
+    "Left corner"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Shunting yard algorithm",
+   "aliases": [
+    "shunting-yard"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Recursive ascent parser",
+   "aliases": [
+    "recursive ascent parsing"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tail recursive parser",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "parsing-algorithm": [
+   "parsing",
+   "parser"
+  ]
+ }
+}

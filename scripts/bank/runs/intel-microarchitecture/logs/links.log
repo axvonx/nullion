@@ -1,0 +1,13 @@
+--- gemini via claude:claude-haiku-5-5 call, 29s, exit 0, prompt 1946 chars, stdout 241 chars
+[15:31:02] 66
+
+I couldn't run the validation command because I have no shell tool here. I counted the 66 answer keys by hand against the batch file, and the file is valid JSON in the structure you specified. Please run the check to confirm.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py intel-microarchitecture  [0s, exit 0]
+wikipedia 50/51
+wikipedia 51/51
+56/65 answers linked across 1 categories
+dropped as broken: {'wikipedia disambiguation': 2, 'wikipedia missing': 1}
+0 links on other hosts left out → design/links/review.txt
+

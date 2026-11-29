@@ -1,0 +1,123 @@
+[
+ {
+  "name": "VRML",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Markdown",
+  "aliases": [
+   "MultiMarkdown",
+   "CommonMark",
+   "GitHub Flavored Markdown",
+   "GFM"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "DocBook",
+  "aliases": [
+   "DocBook XML"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AsciiDoc",
+  "aliases": [
+   "AsciiDoc markup"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "JSPWiki markup",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LinuxDoc",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OpenDRIVE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gemtext",
+  "aliases": [
+   "Gemini text",
+   "Gemini markup"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "DARPA Agent Markup Language",
+  "aliases": [
+   "DAML"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DokuWiki",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Analyzed Layout and Text Object",
+  "aliases": [
+   "ALTO"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LexML",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Textile",
+  "aliases": [
+   "Textile markup",
+   "Textile markup language"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "XDXF",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Djot",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VML",
+  "aliases": [
+   "Vector Markup Language"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GraphML",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OpenMath",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "QuakeML",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ruby Document format",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

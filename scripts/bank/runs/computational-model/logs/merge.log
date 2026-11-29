@@ -1,0 +1,24 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py computational-model /Users/axvon/nullion/scripts/bank/mined/computational-model/final.json /Users/axvon/nullion/scripts/bank/mined/computational-model/agreed /Users/axvon/nullion/scripts/bank/mined/computational-model/resolved  [0s, exit 0]
+note: finite automaton: batches disagree (off-by-one vs npe); keeping the shallower
+note: pushdown automaton: batches disagree (npe vs race); keeping the shallower
+computational-model: 158 new candidates -> /Users/axvon/nullion/scripts/bank/mined/computational-model/final.json; 0 aliases added to bank/data-graphics-algorithms/computational-model.md
+
+--- haiku call, 7s, exit 0, prompt 7828 chars, stdout 92 chars
+[15:23:09] {"bitflip": "Wang B-machine", "womm": ["Langton's ant", "Turmite", "Wireworld"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/computational-model/final.json /Users/axvon/nullion-corpora  [2s, exit 0]
+computational-model: filled 158 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  15:23:12
+   Duration  283ms (transform 64%, tests 21%, import 14%, worker 1%)
+
+

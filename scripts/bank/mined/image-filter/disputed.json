@@ -1,0 +1,80 @@
+[
+ {
+  "name": "Guided filter",
+  "a": {
+   "name": "Guided filter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "kornia/kornia/kornia/filters: guided",
+   "why": "named edge-preserving filter (He et al.); Inbox entry supported by batch"
+  },
+  "b": {
+   "name": "guided filter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kornia filters: guided",
+   "why": "named edge-preserving guided filter"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Laplacian operator",
+  "a": {
+   "name": "Laplacian operator",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "kornia/kornia/kornia/filters: laplacian",
+   "why": "named second-derivative edge kernel"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Motion blur",
+  "a": {
+   "name": "Motion blur",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "kornia/kornia/kornia/filters: motion",
+   "why": "named directional blur kernel"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DexiNed",
+  "a": {
+   "name": "DexiNed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kornia/kornia/kornia/filters: dexined",
+   "why": "named learned edge detector"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Laplacian filter",
+  "a": null,
+  "b": {
+   "name": "Laplacian filter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "kornia filters: laplacian",
+   "why": "named second-derivative kernel"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wiener filter",
+  "a": null,
+  "b": {
+   "name": "Wiener filter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Generalized Wiener filter (wiki title)",
+   "why": "named denoising filter"
+  },
+  "batch": "batch-00.txt"
+ }
+]

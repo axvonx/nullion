@@ -45,3 +45,58 @@ Traceback (most recent call last):
   File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
     raise Throttled(url)
 recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=network+scanning+and+recon+penetration+testing+tool&srnamespace=14&srlimit=6&format=json&formatversion=2
+
+== pipeline penetration-testing-tool: scripts/bank/pipeline.py penetration-testing-tool
+[penetration-testing-tool] plan: running...
+
+PIPELINE FAILED: gemini failed after 4 attempts: gemini exited 1: [14:37:30] You've hit your 5-hour limit · resets 3:10pm (America/Chicago) · out of usage credits
+!! penetration-testing-tool: Claude usage limit; waiting until 15:10 (+2 min) for the reset
+
+== pipeline penetration-testing-tool: scripts/bank/pipeline.py penetration-testing-tool
+[penetration-testing-tool] plan: running...
+[penetration-testing-tool] plan: done in 38s
+[penetration-testing-tool] harvest: running...
+[penetration-testing-tool] harvest: done in 8s
+[penetration-testing-tool] filter: running...
+  penetration-testing-tool: batch-00.b: 10 kept
+  penetration-testing-tool: batch-00.a: 16 kept
+[penetration-testing-tool] filter: done in 45s
+[penetration-testing-tool] compare: running...
+[penetration-testing-tool] compare: done in 0s
+[penetration-testing-tool] escalate: running...
+[penetration-testing-tool] escalate: done in 22s
+[penetration-testing-tool] merge: running...
+[penetration-testing-tool] merge: done in 15s
+[penetration-testing-tool] obvious: running...
+[penetration-testing-tool] obvious: done in 21s
+[penetration-testing-tool] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 15/60 real probe answers playable (25%); 1 Inbox-only, 44 added to the Inbox; misses: BloodHound, Hydra, Hashcat, Aircrack-ng, Ettercap, OWASP ZAP, masscan, Angry IP Scanner, ffuf, gobuster, wfuzz, Nuclei ... (design/recall/penetration-testing-tool-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! penetration-testing-tool: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox penetration-testing-tool: scripts/bank/promote-inbox.py penetration-testing-tool
+penetration-testing-tool: 46 promoted
+46 Inbox lines promoted
+
+== pipeline penetration-testing-tool (from recall): scripts/bank/pipeline.py penetration-testing-tool --from recall
+[penetration-testing-tool] plan: done (skipped)
+[penetration-testing-tool] harvest: done (skipped)
+[penetration-testing-tool] filter: done (skipped)
+[penetration-testing-tool] compare: done (skipped)
+[penetration-testing-tool] escalate: done (skipped)
+[penetration-testing-tool] merge: done (skipped)
+[penetration-testing-tool] obvious: done (skipped)
+[penetration-testing-tool] recall: running...
+[penetration-testing-tool] recall: done in 0s
+[penetration-testing-tool] dupes: running...
+[penetration-testing-tool] dupes: done in 0s
+[penetration-testing-tool] links: running...
+[penetration-testing-tool] links: done in 29s
+[penetration-testing-tool] precision: running...
+[penetration-testing-tool] precision: done in 35s
+[penetration-testing-tool] report: running...
+[penetration-testing-tool] report: done in 0s
+[penetration-testing-tool] COMPLETE (still status: draft). Report: bank/reports/penetration-testing-tool.md
+[penetration-testing-tool] NEEDS A LOOK: scripts/bank/plans/penetration-testing-tool.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[penetration-testing-tool] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Garak; Impacket, ZMap): the owner vets them
+[penetration-testing-tool] NEEDS A LOOK: scripts/bank/obvious-draft/penetration-testing-tool.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

@@ -1,0 +1,33 @@
+--- haiku call, 31s, exit 0, prompt 3624 chars, stdout 6607 chars
+ cores", "depth": "deep"},
+{"name": "Montecito", "aliases": ["IA-64 Montecito"], "sub_kind": "Itanium (IA-64) cores", "depth": "deep"},
+{"name": "Whiskey Lake", "aliases": ["Whiskeylake", "WHL"], "sub_kind": "Named refreshes of a core design", "depth": "deep"},
+{"name": "Penryn", "aliases": ["Penrin"], "sub_kind": "Core line, desktop and server", "depth": "deep"},
+{"name": "Merom", "aliases": ["Merom core"], "sub_kind": "Mobile and low-power", "depth": "deep"},
+{"name": "Conroe", "aliases": ["Conroe core"], "sub_kind": "Core line, desktop and server", "depth": "deep"},
+{"name": "Sunny Cove", "aliases": ["Sunnycove", "SNC"], "sub_kind": "Core line, desktop and server", "depth": "deep"},
+{"name": "Willow Cove", "aliases": ["Willowcove", "WLC"], "sub_kind": "Core line, desktop and server", "depth": "deep"},
+{"name": "Golden Cove", "aliases": ["Goldencove", "GLC"], "sub_kind": "Core line, desktop and server", "depth": "deep"},
+{"name": "Cypress Cove", "aliases": ["Cypresscove"], "sub_kind": "Core line, desktop and server", "depth": "deep"},
+{"name": "Crestmont", "aliases": ["Crest Mont"], "sub_kind": "Mobile and low-power", "depth": "deep"},
+{"name": "Redwood Cove", "aliases": ["Redwoodcove", "RWC"], "sub_kind": "Core line, desktop and server", "depth": "deep"},
+{"name": "Lion Cove", "aliases": ["Lioncove", "LNC"], "sub_kind": "Core line, desktop and server", "depth": "deep"},
+{"name": "Skymont", "aliases": ["Sky Mont"], "sub_kind": "Mobile and low-power", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 21s, exit 0, prompt 4009 chars, stdout 3995 chars
+m 4, named in its documentation."},{"guess": "Tejas", "member": true, "name": "Tejas", "tier": "heisenbug", "why": "A cancelled NetBurst successor that Intel publicly named, which the scope lists as In."},{"guess": "Airmont", "member": true, "name": "Airmont", "tier": "heisenbug", "why": "Intel's 14 nm Atom core, a Silvermont refresh documented as its own microarchitecture."},{"guess": "Knights Ferry", "member": true, "name": "Knights Ferry", "tier": "heisenbug", "why": "Intel's first Xeon Phi (MIC) accelerator core design."},{"guess": "Knights Corner", "member": true, "name": "Knights Corner", "tier": "race", "why": "The first production Xeon Phi (MIC) core, named in Intel's documentation."},{"guess": "Knights Mill", "member": true, "name": "Knights Mill", "tier": "heisenbug", "why": "A Xeon Phi accelerator core revision that Intel named and documented."},{"guess": "McKinley", "member": true, "name": "McKinley", "tier": "race", "why": "The Itanium 2 core design, named in Intel's documentation."},{"guess": "Madison", "member": true, "name": "Madison", "tier": "heisenbug", "why": "A 130 nm McKinley-derived Itanium 2 refresh that Intel codenamed, a named derivative."},{"guess": "Montecito", "member": true, "name": "Montecito", "tier": "heisenbug", "why": "Intel's dual-core Itanium 2 design, named and documented under its codename."},{"guess": "Merom", "member": true, "name": "Merom", "tier": "race", "why": "Intel's 65 nm mobile Core 2 core design, a named microarchitecture."}]
+
+
+--- haiku call, 13s, exit 0, prompt 3784 chars, stdout 1020 chars
+[15:30:31] ```json
+[{"guess": "Conroe", "member": true, "name": "Conroe", "tier": "race", "why": "Intel's 65 nm desktop implementation of the Core microarchitecture (Core 2 Duo), documented under its codename alongside Merom and Woodcrest."},
+{"guess": "Cypress Cove", "member": true, "name": "Cypress Cove", "tier": "heisenbug", "why": "Intel's documented 14 nm backport of the Sunny Cove core, used in Rocket Lake desktop chips."},
+{"guess": "Crestmont", "member": true, "name": "Crestmont", "tier": "heisenbug", "why": "Intel's Atom-line E-core microarchitecture (successor to Gracemont), used in Sierra Forest and Meteor Lake's low-power island."},
+{"guess": "Redwood Cove", "member": true, "name": "Redwood Cove", "tier": "race", "why": "Intel's P-core microarchitecture in Meteor Lake, succeeding Golden Cove and preceding Lion Cove."},
+{"guess": "Skymont", "member": true, "name": "Skymont", "tier": "heisenbug", "why": "Intel's E-core microarchitecture in Lunar Lake and Arrow Lake, succeeding Crestmont."}]
+```
+
+

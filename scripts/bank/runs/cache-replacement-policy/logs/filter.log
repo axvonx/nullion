@@ -1,0 +1,23 @@
+--- haiku call, 22s, exit 0, prompt 10837 chars, stdout 1558 chars
+name": "GreedyDual", "aliases": [], "judge": "heisenbug", "evidence": "greedy_dual (dir name, Caffeine simulator)", "why": "cost-aware greedy dual algorithm"}, {"name": "2Q", "aliases": ["two_queue"], "judge": "npe", "evidence": "two_queue (dir name, Caffeine simulator)", "why": "scan-resistant two-queue policy"}, {"name": "LIRS", "aliases": ["irr"], "judge": "race", "evidence": "irr (dir name, Caffeine simulator)", "why": "inter-reference recency, scan-resistant hybrid"}], "womm_candidates": [{"name": "LIRS", "aliases": ["irr"], "judge": "race", "evidence": "irr (dir name, Caffeine simulator)", "why": "inter-reference recency, scan-resistant hybrid"}, {"name": "2Q", "aliases": ["two_queue"], "judge": "npe", "evidence": "two_queue (dir name, Caffeine simulator)", "why": "scan-resistant two-queue policy"}, {"name": "GreedyDual", "aliases": [], "judge": "heisenbug", "evidence": "greedy_dual (dir name, Caffeine simulator)", "why": "cost-aware greedy dual algorithm"}], "bitflip_candidates": [{"name": "GreedyDual", "aliases": [], "judge": "heisenbug", "evidence": "greedy_dual (dir name, Caffeine simulator)", "why": "cost-aware greedy dual algorithm"}, {"name": "LIRS", "aliases": ["irr"], "judge": "race", "evidence": "irr (dir name, Caffeine simulator)", "why": "inter-reference recency, scan-resistant hybrid"}, {"name": "2Q", "aliases": ["two_queue"], "judge": "npe", "evidence": "two_queue (dir name, Caffeine simulator)", "why": "scan-resistant two-queue policy"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 26s, exit 0, prompt 7358 chars, stdout 208 chars
+[15:18:28] 3
+
+I could not run the `json.load` validation: this session has no shell tool. Both files were written by hand, so please run `python3 -I -c "import json;json.load(open(...))"` on each to confirm.
+
+
+--- haiku call, 38s, exit 0, prompt 10837 chars, stdout 4583 chars
+recent queue-based policy"}, {"name": "MGLRU", "aliases": ["Multi-Gen LRU"], "judge": "race", "evidence": "memory (no source)", "why": "named Linux kernel page-reclaim design"}, {"name": "GreedyDual", "aliases": ["Greedy Dual"], "judge": "heisenbug", "evidence": "greedy_dual (Caffeine simulator dir)", "why": "named cost-aware policy family"}, {"name": "GreedyDual-Size", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "named size-aware web-proxy policy"}, {"name": "GDSF", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "named frequency-size web-proxy policy"}, {"name": "LeCaR", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "named learned adaptive policy"}, {"name": "LHD", "aliases": ["Least Hit Density"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "named statistical hit-density policy"}, {"name": "Hyperbolic caching", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "named statistical sampling-based policy"}, {"name": "BRRIP", "aliases": ["Bimodal RRIP"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "named hardware re-reference policy"}, {"name": "DRRIP", "aliases": ["Dynamic RRIP"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "named set-dueling hardware policy"}], "womm_candidates": ["ARC", "LIRS", "W-TinyLFU"], "bitflip_candidates": ["LeCaR", "Hyperbolic caching", "GreedyDual-Size"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 41s, exit 0, prompt 7358 chars, stdout 681 chars
+[15:19:59] 2
+
+Notes, since they affect the output:
+- **Validation not run:** Bash is disabled in this session, so I couldn't run the `json.load` check. I re-read both files and they are well-formed JSON by inspection.
+- **Candidate shortfall:** `womm_candidates` and `bitflip_candidates` are empty. The spec asks for 3 each, but this batch yields only GreedyDual and 2Q, and neither is a cliché pick. The Inbox's LRU, FIFO, CLOCK, ARC, LIRS, TinyLFU and LeCaR have no support in this batch, so I didn't emit them. A batch that mines those names would fill the gap.
+- **Skipped:** `irr` (no expansion or docs in the batch to confirm the name) and `opt` (Belady's OPT is ruled out).
+
+

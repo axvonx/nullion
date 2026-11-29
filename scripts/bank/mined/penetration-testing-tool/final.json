@@ -1,0 +1,96 @@
+{
+ "penetration-testing-tool": [
+  {
+   "name": "Metasploit",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nmap",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nikto",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Mimikatz",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Impacket",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "ZMap",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "American Fuzzy Lop",
+   "aliases": [
+    "AFL"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Syzkaller",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OneFuzz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Garak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Burp Suite",
+   "aliases": [
+    "Burp"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nessus",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Core Impact",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Canvas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Immunity Debugger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nexpose",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ],
+ "_context": {
+  "penetration-testing-tool": [
+   "security"
+  ]
+ }
+}

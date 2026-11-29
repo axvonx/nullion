@@ -1,0 +1,20 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py hardware-description-language sample  [0s, exit 0]
+hardware-description-language: sampled 20 of 54 unconfirmed answers -> scripts/bank/mined/hardware-description-language/sample.json
+
+--- haiku call, 26s, exit 0, prompt 6405 chars, stdout 3444 chars
+ter known than Null pointer exception and matches the scope's off-by-one example. Tier is too deep."},
+  "Magma": {"member": true, "tier_ok": true, "why": "Berkeley hardware construction language (Python). Deep-internals knowledge, so Heisenbug fits."},
+  "Amaranth": {"member": true, "tier_ok": true, "why": "Named in the scope (Python, formerly nMigen). Known to HDL-in-Python users, so Null pointer exception fits."},
+  "CHP": {"member": true, "tier_ok": true, "why": "Communicating Hardware Processes, Martin's Caltech async-circuit language. Deep-internals knowledge, so Heisenbug fits."},
+  "CUPL": {"member": true, "tier_ok": true, "why": "Named in the scope's PLD sub-kind. Domain people know it, so Memory leak fits."},
+  "MAST": {"member": true, "tier_ok": true, "why": "Analog modelling HDL used in Saber (Analogy). Specialist knowledge, so Race condition fits."},
+  "VerilogCSP": {"member": true, "tier_ok": true, "why": "Academic Verilog extension for CSP-style concurrency. Deep-internals knowledge, so Heisenbug fits. Membership relies on memory, not a source I checked."},
+  "Verilog": {"member": true, "tier_ok": false, "why": "The canonical HDL, named in the scope. It is far better known than Null pointer exception and matches the scope's off-by-one example. Tier is too deep."},
+  "HILO": {"member": true, "tier_ok": true, "why": "Historical gate-level HDL (HILO, GenRad). Deep-internals knowledge, so Heisenbug fits. Membership relies on memory, not a source I checked."}
+}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py hardware-description-language score  [0s, exit 0]
+hardware-description-language: precision 95% (19/20), tier ok 17/20
+

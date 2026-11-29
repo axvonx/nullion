@@ -1,0 +1,19 @@
+{
+  "numerical-root-finding-method": [
+    {
+      "name": "Anderson acceleration",
+      "aliases": [],
+      "judge": "race",
+      "why": "Named acceleration of fixed-point iteration (x = g(x), so f(x) = 0 via g(x) = x - f(x)), offered as a root-finding method by SciPy's root(method='anderson'); a distinct method from Anderson–Björck, which is a bracketing method"
+    },
+    {
+      "name": "Quasi-Newton method",
+      "aliases": [
+        "quasi-Newton"
+      ],
+      "judge": "race",
+      "confidence": "low",
+      "why": "Named family name for Newton-type methods that approximate the Jacobian; Broyden's method is in scope as a member, so the family name is a named kind. Unsure: the family name is also used mainly for optimisation (BFGS, DFP), which is Out of scope, and the scope does not list the family itself, so a person should decide"
+    }
+  ]
+}

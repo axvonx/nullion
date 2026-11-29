@@ -1,0 +1,114 @@
+[
+ {
+  "name": "Commentz-Walter",
+  "aliases": [
+   "Commentz-Walter algorithm"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Turbo-BM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Raita",
+  "aliases": [
+   "Raita algorithm"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Burrows-Wheeler search",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Manber-Myers",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Multiple Shift-And",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SBNDM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Chang-Lawler",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Galil-Seiferas",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Wu-Manber",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "BNDM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tuned Boyer-Moore",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Reverse Factor",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Backward Oracle Matching",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Morris-Pratt",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Boyer-Moore",
+  "aliases": [
+   "Boyer–Moore string-search algorithm",
+   "Boyer-Moore search",
+   "Boyer-Moore string-search algorithm",
+   "Boyer-Moore algorithm"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Backward DAWG Matching",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Myers' bit-vector algorithm",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Apostolico-Giancarlo",
+  "aliases": [
+   "Apostolico–Giancarlo algorithm",
+   "Apostolico-Giancarlo algorithm"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "McCreight",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

@@ -1,0 +1,63 @@
+{
+ "listings": [
+  {
+   "repo": "ampl/gsl",
+   "path": "roots",
+   "type": "file"
+  },
+  {
+   "repo": "ampl/gsl",
+   "path": "multiroots",
+   "type": "file"
+  }
+ ],
+ "wiki": [
+  "Category:Root-finding algorithms"
+ ],
+ "heads": [
+  "method",
+  "algorithm"
+ ],
+ "trees": [
+  "kernel"
+ ],
+ "covers": {
+  "bracketing methods": [
+   "ampl/gsl/roots",
+   "Category:Root-finding algorithms"
+  ],
+  "Newton-type methods": [
+   "ampl/gsl/roots",
+   "Category:Root-finding algorithms"
+  ],
+  "derivative-free secant types": [
+   "ampl/gsl/roots",
+   "Category:Root-finding algorithms"
+  ],
+  "fixed-point methods": [
+   "Category:Root-finding algorithms",
+   "kernel"
+  ],
+  "multipoint and high-order methods": [
+   "Category:Root-finding algorithms",
+   "kernel"
+  ],
+  "polynomial root-finders": [
+   "Category:Root-finding algorithms",
+   "kernel"
+  ],
+  "systems of equations": [
+   "ampl/gsl/multiroots",
+   "Category:Root-finding algorithms"
+  ],
+  "safeguarded hybrids": [
+   "ampl/gsl/roots",
+   "ampl/gsl/multiroots",
+   "Category:Root-finding algorithms"
+  ]
+ },
+ "context": [
+  "root",
+  "roots"
+ ]
+}

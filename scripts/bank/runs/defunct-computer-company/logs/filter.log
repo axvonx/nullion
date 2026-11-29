@@ -32,3 +32,17 @@ ems", "why": "storage arrays, defunct"}, {"name": "Texas Memory Systems", "alias
 
 
 !!! attempt 2 failed: gemini exited 1: [14:36:45] You've hit your 5-hour limit · resets 3:10pm (America/Chicago) · out of usage credits
+--- gemini via claude:claude-haiku-5-5 call, 3s, exit 1, prompt 7182 chars, stdout 97 chars
+[14:37:21] You've hit your 5-hour limit · resets 3:10pm (America/Chicago) · out of usage credits
+
+
+!!! attempt 1 failed: gemini exited 1: [14:37:21] You've hit your 5-hour limit · resets 3:10pm (America/Chicago) · out of usage credits
+--- gemini via claude:claude-haiku-5-5 call, 3s, exit 1, prompt 7386 chars, stdout 97 chars
+[14:37:24] You've hit your 5-hour limit · resets 3:10pm (America/Chicago) · out of usage credits
+
+
+!!! attempt 2 failed: gemini exited 1: [14:37:24] You've hit your 5-hour limit · resets 3:10pm (America/Chicago) · out of usage credits
+--- gemini via claude:claude-haiku-5-5 call, 346s, exit 0, prompt 7182 chars, stdout 15 chars
+[15:17:45] 410
+
+

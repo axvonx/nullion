@@ -2,3 +2,53 @@ drafted scripts/bank/scopes/computational-model.md (LLM draft: the owner vetoes)
 
 == pipeline computational-model: scripts/bank/pipeline.py computational-model
 [computational-model] plan: running...
+
+== pipeline computational-model: scripts/bank/pipeline.py computational-model
+[computational-model] plan: running...
+[computational-model] plan: done in 15s
+[computational-model] harvest: running...
+[computational-model] harvest: done in 9s
+[computational-model] filter: running...
+  computational-model: batch-00.b: 125 kept
+  computational-model: batch-00.a: 147 kept
+[computational-model] filter: done in 151s
+[computational-model] compare: running...
+[computational-model] compare: done in 0s
+[computational-model] escalate: running...
+[computational-model] escalate: done in 84s
+[computational-model] merge: running...
+[computational-model] merge: done in 10s
+[computational-model] obvious: running...
+[computational-model] obvious: done in 48s
+[computational-model] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 43/60 real probe answers playable (72%); 0 Inbox-only, 17 added to the Inbox; misses: Synchronous dataflow, Sorting network, Reversible circuit, Hopfield network, Spiking neural network, Chemical reaction network, Kolmogorov-Uspensky machine, Communicating finite-state machines, Event structure, Chemical abstract machine, Cyclo-static dataflow, Boolean dataflow ... (design/recall/computational-model-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! computational-model: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox computational-model: scripts/bank/promote-inbox.py computational-model
+computational-model: 19 promoted
+19 Inbox lines promoted
+
+== pipeline computational-model (from recall): scripts/bank/pipeline.py computational-model --from recall
+[computational-model] plan: done (skipped)
+[computational-model] harvest: done (skipped)
+[computational-model] filter: done (skipped)
+[computational-model] compare: done (skipped)
+[computational-model] escalate: done (skipped)
+[computational-model] merge: done (skipped)
+[computational-model] obvious: done (skipped)
+[computational-model] recall: running...
+[computational-model] recall: done in 0s
+[computational-model] dupes: running...
+[computational-model] dupes: done in 0s
+[computational-model] links: running...
+[computational-model] links: done in 78s
+[computational-model] precision: running...
+[computational-model] precision: done in 27s
+[computational-model] report: running...
+[computational-model] report: done in 0s
+[computational-model] COMPLETE (still status: draft). Report: bank/reports/computational-model.md
+[computational-model] NEEDS A LOOK: duplicates: 1 likely duplicate pairs: 'Communicating finite-state machines' duplicates 'communicating finite-state machine'
+[computational-model] NEEDS A LOOK: scripts/bank/plans/computational-model.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[computational-model] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Wang B-machine; Langton's ant, Turmite, Wireworld): the owner vets them
+[computational-model] NEEDS A LOOK: scripts/bank/obvious-draft/computational-model.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

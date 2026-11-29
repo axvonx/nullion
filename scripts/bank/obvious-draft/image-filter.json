@@ -1,0 +1,75 @@
+[
+ {
+  "name": "Gaussian blur",
+  "aliases": [
+   "Gaussian filter",
+   "Gaussian smoothing",
+   "Gaussian blurring"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Sobel operator",
+  "aliases": [
+   "Sobel",
+   "Sobel filter",
+   "Sobel edge detection",
+   "Sobel edge detector"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Sepia",
+  "aliases": [
+   "sepia filter",
+   "sepia tone",
+   "sepia toning"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Canny edge detector",
+  "aliases": [
+   "Canny edge detection",
+   "Canny filter",
+   "Canny"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Median filter",
+  "aliases": [
+   "median blur",
+   "median filtering",
+   "median smoothing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Histogram equalization",
+  "aliases": [
+   "Histogram equalisation",
+   "histogram eq",
+   "histogram equalize"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Emboss",
+  "aliases": [
+   "emboss filter",
+   "embossing",
+   "embossing filter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gabor filter",
+  "aliases": [
+   "Gabor",
+   "Gabor filters",
+   "Gabor wavelet"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,65 @@
+{
+  "programming-paradigm": [
+    {
+      "name": "Tacit programming",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named point-free style in the paradigms list (APL/J lineage)"
+    },
+    {
+      "name": "Function-level programming",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Backus's named functional style, in the paradigms list"
+    },
+    {
+      "name": "Modular programming",
+      "aliases": [],
+      "judge": "npe",
+      "confidence": "low",
+      "why": "named style in the paradigms list, but close to a design technique (Out: techniques); a person should rule on it"
+    },
+    {
+      "name": "Value-level programming",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named paradigm in the paradigms list, niche"
+    },
+    {
+      "name": "Data-driven programming",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named paradigm in the paradigms list"
+    },
+    {
+      "name": "Extensible programming",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named style in the paradigms list, niche"
+    },
+    {
+      "name": "Total functional programming",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named functional style (Turner), in the paradigms list"
+    },
+    {
+      "name": "Stream processing",
+      "aliases": [],
+      "judge": "npe",
+      "why": "dataflow-style model named as a paradigm; industry-familiar (same family as dataflow and reactive, scope npe)"
+    },
+    {
+      "name": "Metaprogramming",
+      "aliases": [],
+      "judge": "leak",
+      "why": "named in the scope's own aspect/generic/metaprogramming sub-kind; passed by Wikipedia paradigms category"
+    },
+    {
+      "name": "Invariant-based programming",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named research model in the Wikipedia paradigms category"
+    }
+  ]
+}

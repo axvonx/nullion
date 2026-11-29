@@ -1,0 +1,17 @@
+{
+ "womm_candidates": [
+  "ReusePort",
+  "OOMPolicy",
+  "ExecCondition",
+  "PermissionsStartOnly",
+  "RootDirectoryStartOnly",
+  "SuccessExitStatus"
+ ],
+ "bitflip_candidates": [
+  "SloppyOptions",
+  "SELinuxContextFromNet",
+  "SysVStartPriority",
+  "FreeBind",
+  "SmackLabelIPOut"
+ ]
+}

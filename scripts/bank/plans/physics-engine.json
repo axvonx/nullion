@@ -1,0 +1,83 @@
+{
+ "listings": [
+  {
+   "repo": "godotengine/godot",
+   "path": "modules",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "physics engine",
+  "physics library"
+ ],
+ "trees": [
+  "src/win32",
+  "src/rust",
+  "src/cpython",
+  "src/openjdk"
+ ],
+ "repology": [
+  {
+   "repo": "liguros_stable",
+   "category": "games-engines"
+  },
+  {
+   "repo": "hackage",
+   "category": "Game Engine"
+  },
+  {
+   "repo": "hackage",
+   "category": "Physics"
+  },
+  {
+   "repo": "gentoo_ovl_science",
+   "category": "sci-physics"
+  },
+  {
+   "repo": "opensuse_science_tumbleweed",
+   "category": "Productivity/Scientific/Physics"
+  },
+  {
+   "repo": "mageia_cauldron",
+   "category": "Sciences/Physics"
+  }
+ ],
+ "wiki": [
+  "Category:Computer physics engines"
+ ],
+ "covers": {
+  "rigid-body engines for games": [
+   "Category:Computer physics engines",
+   "godotengine/godot/modules",
+   "liguros_stable/games-engines",
+   "hackage/Game Engine"
+  ],
+  "web and JavaScript engines": [
+   "Category:Computer physics engines",
+   "hackage/Game Engine"
+  ],
+  "robotics and multibody dynamics": [
+   "Category:Computer physics engines",
+   "gentoo_ovl_science/sci-physics",
+   "hackage/Physics",
+   "opensuse_science_tumbleweed/Productivity/Scientific/Physics"
+  ],
+  "particles, soft bodies and fluids": [
+   "Category:Computer physics engines",
+   "mageia_cauldron/Sciences/Physics",
+   "gentoo_ovl_science/sci-physics"
+  ],
+  "differentiable and machine-learning simulators": [
+   "Category:Computer physics engines",
+   "hackage/Physics"
+  ],
+  "historic and engine-internal physics": [
+   "Category:Computer physics engines",
+   "godotengine/godot/modules",
+   "liguros_stable/games-engines"
+  ]
+ },
+ "context": [
+  "physics"
+ ]
+}

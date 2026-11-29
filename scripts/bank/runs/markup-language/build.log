@@ -1,0 +1,45 @@
+drafted scripts/bank/scopes/markup-language.md (LLM draft: the owner vetoes)
+
+== pipeline markup-language: scripts/bank/pipeline.py markup-language
+[markup-language] plan: running...
+[markup-language] plan: done in 55s
+[markup-language] harvest: running...
+[markup-language] harvest: done in 1s
+[markup-language] filter: running...
+  markup-language: batch-00.a: 89 kept
+  markup-language: batch-00.b: 169 kept
+[markup-language] filter: done in 165s
+[markup-language] compare: running...
+[markup-language] compare: done in 0s
+[markup-language] escalate: running...
+[markup-language] escalate: done in 76s
+[markup-language] merge: running...
+[markup-language] merge: done in 11s
+[markup-language] obvious: running...
+[markup-language] obvious: done in 23s
+[markup-language] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 45/60 real probe answers playable (75%); 0 Inbox-only, 15 added to the Inbox; misses: Confluence wiki markup, Doxygen markup, Trac wiki markup, RDoc markup, GML, Lout, ditroff, Wakka markup, IBM BookMaster, SCRIPT/VS, JSPWiki markup, PukiWiki ... (design/recall/markup-language-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! markup-language: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox markup-language: scripts/bank/promote-inbox.py markup-language
+markup-language: 26 promoted
+26 Inbox lines promoted
+
+== pipeline markup-language (from recall): scripts/bank/pipeline.py markup-language --from recall
+[markup-language] plan: done (skipped)
+[markup-language] harvest: done (skipped)
+[markup-language] filter: done (skipped)
+[markup-language] compare: done (skipped)
+[markup-language] escalate: done (skipped)
+[markup-language] merge: done (skipped)
+[markup-language] obvious: done (skipped)
+[markup-language] recall: running...
+[markup-language] recall: done in 6s
+[markup-language] dupes: running...
+[markup-language] dupes: done in 0s
+[markup-language] links: running...
+[markup-language] links: done in 50s
+[markup-language] precision: running...
+
+PIPELINE FAILED: GATE FAILED: precision: precision 70% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py markup-language` exited 1: markup-language: below 90%; fix the source plan or the filter before approving

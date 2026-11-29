@@ -1,0 +1,116 @@
+[
+ {
+  "name": "RDNA 4",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Sea Islands",
+  "aliases": [
+   "CIK"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Navi",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PowerVR Series5",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kepler",
+  "aliases": [
+   "NVIDIA Kepler",
+   "Kepler architecture"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Adreno",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Hopper",
+  "aliases": [
+   "NVIDIA Hopper",
+   "Hopper architecture"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Gen9",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gen11",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Latte",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RDNA 2",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Xe-HPG",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "R600",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Gen12",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Polaris",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Turing",
+  "aliases": [
+   "NVIDIA Turing",
+   "Turing architecture"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Valhall",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "R300",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "G14",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tesla",
+  "aliases": [
+   "NVIDIA Tesla",
+   "Tesla microarchitecture"
+  ],
+  "tier": "Race condition"
+ }
+]

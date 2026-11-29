@@ -1,0 +1,522 @@
+[
+ {
+  "name": "imperative programming",
+  "aliases": [
+   "imperative",
+   "imperative paradigm"
+  ],
+  "sub_kind": "imperative and procedural",
+  "depth": "common"
+ },
+ {
+  "name": "procedural programming",
+  "aliases": [
+   "procedural",
+   "procedural paradigm"
+  ],
+  "sub_kind": "imperative and procedural",
+  "depth": "common"
+ },
+ {
+  "name": "structured programming",
+  "aliases": [
+   "structured"
+  ],
+  "sub_kind": "imperative and procedural",
+  "depth": "common"
+ },
+ {
+  "name": "object-oriented programming",
+  "aliases": [
+   "OOP",
+   "OO",
+   "object oriented"
+  ],
+  "sub_kind": "object-oriented",
+  "depth": "common"
+ },
+ {
+  "name": "functional programming",
+  "aliases": [
+   "FP",
+   "functional"
+  ],
+  "sub_kind": "functional",
+  "depth": "common"
+ },
+ {
+  "name": "logic programming",
+  "aliases": [
+   "logic",
+   "logic paradigm"
+  ],
+  "sub_kind": "logic",
+  "depth": "common"
+ },
+ {
+  "name": "declarative programming",
+  "aliases": [
+   "declarative"
+  ],
+  "sub_kind": "declarative and constraint",
+  "depth": "common"
+ },
+ {
+  "name": "constraint programming",
+  "aliases": [
+   "constraint"
+  ],
+  "sub_kind": "declarative and constraint",
+  "depth": "common"
+ },
+ {
+  "name": "actor model",
+  "aliases": [
+   "actors",
+   "actor"
+  ],
+  "sub_kind": "concurrent and message-passing",
+  "depth": "common"
+ },
+ {
+  "name": "reactive programming",
+  "aliases": [
+   "reactive"
+  ],
+  "sub_kind": "dataflow and reactive",
+  "depth": "common"
+ },
+ {
+  "name": "dataflow programming",
+  "aliases": [
+   "dataflow",
+   "data flow"
+  ],
+  "sub_kind": "dataflow and reactive",
+  "depth": "common"
+ },
+ {
+  "name": "array programming",
+  "aliases": [
+   "array-oriented programming",
+   "array"
+  ],
+  "sub_kind": "array and stack-based",
+  "depth": "common"
+ },
+ {
+  "name": "generic programming",
+  "aliases": [
+   "generics",
+   "generic"
+  ],
+  "sub_kind": "aspect-oriented, generic and metaprogramming",
+  "depth": "common"
+ },
+ {
+  "name": "metaprogramming",
+  "aliases": [
+   "meta-programming",
+   "metaprogramming paradigm"
+  ],
+  "sub_kind": "aspect-oriented, generic and metaprogramming",
+  "depth": "common"
+ },
+ {
+  "name": "aspect-oriented programming",
+  "aliases": [
+   "AOP",
+   "aspect oriented"
+  ],
+  "sub_kind": "aspect-oriented, generic and metaprogramming",
+  "depth": "common"
+ },
+ {
+  "name": "class-based programming",
+  "aliases": [
+   "class-based object-oriented programming",
+   "class-based OOP"
+  ],
+  "sub_kind": "object-oriented",
+  "depth": "mid"
+ },
+ {
+  "name": "prototype-based programming",
+  "aliases": [
+   "prototype-based",
+   "prototypes",
+   "prototype OOP"
+  ],
+  "sub_kind": "object-oriented",
+  "depth": "mid"
+ },
+ {
+  "name": "lambda calculus",
+  "aliases": [
+   "lambda-calculus",
+   "λ-calculus",
+   "untyped lambda calculus"
+  ],
+  "sub_kind": "functional",
+  "depth": "mid"
+ },
+ {
+  "name": "combinatory logic",
+  "aliases": [
+   "SKI calculus",
+   "combinators"
+  ],
+  "sub_kind": "functional",
+  "depth": "mid"
+ },
+ {
+  "name": "answer set programming",
+  "aliases": [
+   "ASP"
+  ],
+  "sub_kind": "logic",
+  "depth": "mid"
+ },
+ {
+  "name": "relational programming",
+  "aliases": [
+   "miniKanren style",
+   "relational logic programming"
+  ],
+  "sub_kind": "logic",
+  "depth": "mid"
+ },
+ {
+  "name": "constraint logic programming",
+  "aliases": [
+   "CLP",
+   "CLP(FD)"
+  ],
+  "sub_kind": "declarative and constraint",
+  "depth": "mid"
+ },
+ {
+  "name": "communicating sequential processes",
+  "aliases": [
+   "CSP"
+  ],
+  "sub_kind": "concurrent and message-passing",
+  "depth": "mid"
+ },
+ {
+  "name": "message-passing concurrency",
+  "aliases": [
+   "message passing",
+   "message-passing"
+  ],
+  "sub_kind": "concurrent and message-passing",
+  "depth": "mid"
+ },
+ {
+  "name": "process calculus",
+  "aliases": [
+   "process calculi"
+  ],
+  "sub_kind": "concurrent and message-passing",
+  "depth": "mid"
+ },
+ {
+  "name": "synchronous programming",
+  "aliases": [
+   "synchronous languages",
+   "synchronous reactive programming"
+  ],
+  "sub_kind": "dataflow and reactive",
+  "depth": "mid"
+ },
+ {
+  "name": "functional reactive programming",
+  "aliases": [
+   "FRP"
+  ],
+  "sub_kind": "dataflow and reactive",
+  "depth": "mid"
+ },
+ {
+  "name": "behavioral programming",
+  "aliases": [
+   "behavioural programming",
+   "behavioral programming model"
+  ],
+  "sub_kind": "dataflow and reactive",
+  "depth": "mid"
+ },
+ {
+  "name": "concatenative programming",
+  "aliases": [
+   "concatenative",
+   "concatenative paradigm"
+  ],
+  "sub_kind": "array and stack-based",
+  "depth": "mid"
+ },
+ {
+  "name": "generative programming",
+  "aliases": [
+   "generative"
+  ],
+  "sub_kind": "aspect-oriented, generic and metaprogramming",
+  "depth": "mid"
+ },
+ {
+  "name": "term rewriting",
+  "aliases": [
+   "term-rewriting",
+   "rewriting"
+  ],
+  "sub_kind": "aspect-oriented, generic and metaprogramming",
+  "depth": "mid"
+ },
+ {
+  "name": "multi-stage programming",
+  "aliases": [
+   "MSP",
+   "staged programming"
+  ],
+  "sub_kind": "aspect-oriented, generic and metaprogramming",
+  "depth": "mid"
+ },
+ {
+  "name": "quantum programming",
+  "aliases": [
+   "quantum programming paradigm"
+  ],
+  "sub_kind": "research and niche models",
+  "depth": "mid"
+ },
+ {
+  "name": "reversible programming",
+  "aliases": [
+   "reversible computing"
+  ],
+  "sub_kind": "research and niche models",
+  "depth": "mid"
+ },
+ {
+  "name": "probabilistic programming",
+  "aliases": [
+   "probabilistic"
+  ],
+  "sub_kind": "research and niche models",
+  "depth": "mid"
+ },
+ {
+  "name": "pi-calculus",
+  "aliases": [
+   "π-calculus",
+   "pi calculus"
+  ],
+  "sub_kind": "concurrent and message-passing",
+  "depth": "deep"
+ },
+ {
+  "name": "CCS",
+  "aliases": [
+   "Calculus of Communicating Systems"
+  ],
+  "sub_kind": "concurrent and message-passing",
+  "depth": "deep"
+ },
+ {
+  "name": "Linda coordination model",
+  "aliases": [
+   "Linda",
+   "tuple spaces",
+   "tuple space programming"
+  ],
+  "sub_kind": "concurrent and message-passing",
+  "depth": "deep"
+ },
+ {
+  "name": "concurrent constraint programming",
+  "aliases": [
+   "CCP"
+  ],
+  "sub_kind": "declarative and constraint",
+  "depth": "deep"
+ },
+ {
+  "name": "Kahn process networks",
+  "aliases": [
+   "KPN",
+   "Kahn networks"
+  ],
+  "sub_kind": "dataflow and reactive",
+  "depth": "deep"
+ },
+ {
+  "name": "synchronous dataflow",
+  "aliases": [
+   "SDF"
+  ],
+  "sub_kind": "dataflow and reactive",
+  "depth": "deep"
+ },
+ {
+  "name": "flow-based programming",
+  "aliases": [
+   "FBP"
+  ],
+  "sub_kind": "dataflow and reactive",
+  "depth": "deep"
+ },
+ {
+  "name": "data-parallel programming",
+  "aliases": [
+   "data parallel"
+  ],
+  "sub_kind": "concurrent and message-passing",
+  "depth": "deep"
+ },
+ {
+  "name": "tacit programming",
+  "aliases": [
+   "point-free programming",
+   "point-free style",
+   "tacit"
+  ],
+  "sub_kind": "array and stack-based",
+  "depth": "deep"
+ },
+ {
+  "name": "graph rewriting",
+  "aliases": [
+   "graph reduction"
+  ],
+  "sub_kind": "aspect-oriented, generic and metaprogramming",
+  "depth": "deep"
+ },
+ {
+  "name": "subject-oriented programming",
+  "aliases": [
+   "subject-oriented"
+  ],
+  "sub_kind": "aspect-oriented, generic and metaprogramming",
+  "depth": "deep"
+ },
+ {
+  "name": "reflective programming",
+  "aliases": [
+   "reflection",
+   "reflective"
+  ],
+  "sub_kind": "aspect-oriented, generic and metaprogramming",
+  "depth": "deep"
+ },
+ {
+  "name": "transformational programming",
+  "aliases": [
+   "program transformation"
+  ],
+  "sub_kind": "aspect-oriented, generic and metaprogramming",
+  "depth": "deep"
+ },
+ {
+  "name": "equational programming",
+  "aliases": [
+   "equational logic programming"
+  ],
+  "sub_kind": "aspect-oriented, generic and metaprogramming",
+  "depth": "deep"
+ },
+ {
+  "name": "inductive logic programming",
+  "aliases": [
+   "ILP"
+  ],
+  "sub_kind": "logic",
+  "depth": "deep"
+ },
+ {
+  "name": "abductive logic programming",
+  "aliases": [
+   "ALP"
+  ],
+  "sub_kind": "logic",
+  "depth": "deep"
+ },
+ {
+  "name": "concurrent logic programming",
+  "aliases": [
+   "concurrent logic"
+  ],
+  "sub_kind": "logic",
+  "depth": "deep"
+ },
+ {
+  "name": "functional logic programming",
+  "aliases": [
+   "functional-logic programming",
+   "FLP"
+  ],
+  "sub_kind": "logic",
+  "depth": "deep"
+ },
+ {
+  "name": "total functional programming",
+  "aliases": [
+   "total functional"
+  ],
+  "sub_kind": "functional",
+  "depth": "deep"
+ },
+ {
+  "name": "delegation-based programming",
+  "aliases": [
+   "delegation-based object-oriented programming",
+   "delegation"
+  ],
+  "sub_kind": "object-oriented",
+  "depth": "deep"
+ },
+ {
+  "name": "adaptive object-oriented programming",
+  "aliases": [
+   "adaptive OOP",
+   "adaptive programming"
+  ],
+  "sub_kind": "object-oriented",
+  "depth": "deep"
+ },
+ {
+  "name": "differentiable programming",
+  "aliases": [
+   "differentiable"
+  ],
+  "sub_kind": "research and niche models",
+  "depth": "deep"
+ },
+ {
+  "name": "bigraphical programming",
+  "aliases": [
+   "bigraphs",
+   "bigraphical reactive systems"
+  ],
+  "sub_kind": "research and niche models",
+  "depth": "deep"
+ },
+ {
+  "name": "membrane computing",
+  "aliases": [
+   "P systems",
+   "membrane systems"
+  ],
+  "sub_kind": "research and niche models",
+  "depth": "deep"
+ },
+ {
+  "name": "chemical programming model",
+  "aliases": [
+   "Gamma formalism",
+   "chemical reaction model",
+   "GAMMA"
+  ],
+  "sub_kind": "research and niche models",
+  "depth": "deep"
+ }
+]

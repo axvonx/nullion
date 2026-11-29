@@ -1,0 +1,259 @@
+{
+ "window-manager": [
+  {
+   "name": "i3",
+   "aliases": [
+    "I3 (window manager)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "awesome",
+   "aliases": [
+    "Awesome (window manager)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Openbox",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "KWin",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sway",
+   "aliases": [
+    "Sway (window manager)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "dwm",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Xmonad",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Mutter",
+   "aliases": [
+    "Mutter (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Window Maker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Compiz",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Enlightenment",
+   "aliases": [
+    "Enlightenment (window manager)",
+    "enlightenment16"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fluxbox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ratpoison",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sawfish",
+   "aliases": [
+    "Sawfish (window manager)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ion",
+   "aliases": [
+    "Ion (window manager)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Motif Window Manager",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Blackbox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IceWM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FVWM",
+   "aliases": [
+    "fvwm3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CTWM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Olwm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Twm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vtwm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Metacity",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AfterStep",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FLWM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PekWM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Qvwm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Scwm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Swm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WindowLab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wm2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Larswm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Metisse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Notion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amiwm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ardent",
+   "aliases": [
+    "Ardent Window Manager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DeskSpace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ultrix Window Manager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macintosh-Like Virtual Window Manager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Matchbox",
+   "aliases": [
+    "Matchbox (window manager)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cwm",
+   "aliases": [
+    "Cwm (window manager)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Project Looking Glass",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Joe's Window Manager",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Moksha",
+   "aliases": [
+    "Moksha (window manager)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wlmaker",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "wiki": [
+  "Category:Debuggers"
+ ],
+ "repology": [
+  {
+   "repo": "altsisyphus",
+   "category": "Development/Debuggers"
+  },
+  {
+   "repo": "opensuse_leap_15_5",
+   "category": "Development/Tools/Debuggers"
+  },
+  {
+   "repo": "liguros_develop",
+   "category": "dev-debug"
+  },
+  {
+   "repo": "terra_rawhide",
+   "category": "Development/Debug"
+  }
+ ],
+ "heads": [
+  "debugger",
+  "debuggers"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/illumos-gate",
+  "src/llvm",
+  "src/cpython",
+  "src/openjdk",
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/rust",
+  "src/postgres"
+ ],
+ "covers": {
+  "source-level debuggers": [
+   "Category:Debuggers",
+   "src/cpython",
+   "src/llvm",
+   "src/openjdk",
+   "src/rust",
+   "src/illumos-gate"
+  ],
+  "Windows and binary debuggers": [
+   "Category:Debuggers",
+   "src/win32",
+   "src/windows-driver-docs",
+   "src/llvm"
+  ],
+  "graphical front ends with their own name": [
+   "Category:Debuggers",
+   "src/llvm",
+   "src/freebsd"
+  ],
+  "kernel and firmware debuggers": [
+   "Category:Debuggers",
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/xnu",
+   "src/illumos-gate",
+   "src/windows-driver-docs"
+  ],
+  "web and scripting debuggers": [
+   "Category:Debuggers",
+   "src/cpython",
+   "src/openjdk",
+   "src/postgres"
+  ],
+  "record-and-replay and reverse debuggers": [
+   "Category:Debuggers",
+   "src/rust",
+   "src/llvm"
+  ],
+  "parallel and commercial debuggers": [
+   "Category:Debuggers",
+   "src/llvm",
+   "src/openjdk",
+   "src/rust"
+  ],
+  "historical and classic debuggers": [
+   "Category:Debuggers",
+   "src/freebsd",
+   "src/illumos-gate",
+   "src/xnu",
+   "src/win32"
+  ]
+ },
+ "context": [
+  "debugger",
+  "debugging"
+ ]
+}

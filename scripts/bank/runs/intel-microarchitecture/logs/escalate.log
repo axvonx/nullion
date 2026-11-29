@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 13s, exit 0, prompt 4115 chars, stdout 836 chars
+[15:28:56] Kept 1, low 0, dropped 0.
+
+The one dispute is **Ice Lake**. Pass a said `race` and pass b said `npe`. I kept it at `race`. The scope lists Ice Lake as a Core-line desktop and server design, and it sits beside Tiger Lake, which the scope's examples put at `race`. The evidence line "Ice Lake (microprocessor)" is in `batch-00.txt`. I left aliases empty, because the parenthetical is a Wikipedia disambiguator, not a name anyone would type.
+
+Files written:
+- `scripts/bank/mined/intel-microarchitecture/resolved-candidates.json`
+- `scripts/bank/mined/intel-microarchitecture/resolved-aliases.json` (`{}`)
+
+I could not run the JSON validation step because Bash is disabled in this session. Both files are short and hand-checked, but please run `python3 -I -c "import json;json.load(open(PATH))"` on each before the merge stage.
+
+

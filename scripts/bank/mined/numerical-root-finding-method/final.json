@@ -1,0 +1,23 @@
+{
+ "numerical-root-finding-method": [
+  {
+   "name": "Anderson acceleration",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quasi-Newton method",
+   "aliases": [
+    "quasi-Newton"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "numerical-root-finding-method": [
+   "root",
+   "roots"
+  ]
+ }
+}

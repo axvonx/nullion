@@ -1,0 +1,66 @@
+{
+ "listings": [
+  {
+   "repo": "jgm/pandoc",
+   "path": "src/Text/Pandoc/Readers",
+   "type": "file"
+  },
+  {
+   "repo": "jgm/pandoc",
+   "path": "src/Text/Pandoc/Writers",
+   "type": "file"
+  }
+ ],
+ "wiki": [
+  "Category:Markup languages",
+  "Category:XML markup languages",
+  "Category:Lightweight markup languages",
+  "Category:Typesetting",
+  "Category:Typesetting software",
+  "Category:Free typesetting software",
+  "Category:Document-centric XML-based standards",
+  "Category:Keyhole Markup Language"
+ ],
+ "covers": {
+  "document standards": [
+   "Category:Document-centric XML-based standards",
+   "Category:Markup languages",
+   "jgm/pandoc/src/Text/Pandoc/Readers",
+   "jgm/pandoc/src/Text/Pandoc/Writers"
+  ],
+  "lightweight markup": [
+   "Category:Lightweight markup languages",
+   "jgm/pandoc/src/Text/Pandoc/Readers",
+   "jgm/pandoc/src/Text/Pandoc/Writers"
+  ],
+  "wiki markup": [
+   "jgm/pandoc/src/Text/Pandoc/Readers",
+   "Category:Markup languages"
+  ],
+  "forum markup": [
+   "jgm/pandoc/src/Text/Pandoc/Readers",
+   "Category:Markup languages"
+  ],
+  "typesetting": [
+   "Category:Typesetting",
+   "Category:Typesetting software",
+   "Category:Free typesetting software",
+   "jgm/pandoc/src/Text/Pandoc/Readers"
+  ],
+  "roff family": [
+   "jgm/pandoc/src/Text/Pandoc/Readers",
+   "Category:Typesetting software"
+  ],
+  "XML vocabularies": [
+   "Category:XML markup languages",
+   "Category:Keyhole Markup Language"
+  ],
+  "in-source documentation markup": [
+   "jgm/pandoc/src/Text/Pandoc/Readers",
+   "Category:Markup languages"
+  ]
+ },
+ "context": [
+  "markup"
+ ]
+}

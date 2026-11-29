@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py cache-replacement-policy sample  [0s, exit 0]
+cache-replacement-policy: sampled 20 of 56 unconfirmed answers -> scripts/bank/mined/cache-replacement-policy/sample.json
+
+--- haiku call, 23s, exit 0, prompt 6818 chars, stdout 3045 chars
+eneralized CLOCK policy in the literature; deep."}, "SHiP++": {"member": true, "tier_ok": true, "why": "Named signature-based hit-predictor extension (CRC2 2017); deep hardware knowledge."}, "GD*": {"member": true, "tier_ok": true, "why": "Named GreedyDual* policy (Jin and Bestavros, web caching); deep."}, "DIP": {"member": true, "tier_ok": true, "why": "Named adaptive insertion/replacement hybrid (Qureshi, ISCA 2007); specialist knowledge. Borderline as an insertion policy, but adaptive hybrids are in scope."}, "S3-FIFO": {"member": true, "tier_ok": true, "why": "Named FIFO-queue policy from SOSP 2023; fits the queue-and-sweep sub-kinds and is specialist-level."}, "ACME": {"member": true, "tier_ok": true, "why": "Named adaptive multi-expert policy (Ari et al., 2002) in the caching literature, as I recall it; deep. Batch gives no source line, so this rests on memory."}, "CLOCK": {"member": true, "tier_ok": false, "why": "Named kind in scope's Queue and sweep group, but scope's example puts it at NPE. Off-by-one means nearly everyone names it first, and CLOCK is mainly known to OS people."}, "LFRU": {"member": true, "tier_ok": true, "why": "Named hybrid policy from the Named Data Networking caching literature; obscure."}, "SRRIP": {"member": true, "tier_ok": true, "why": "Named static RRIP from ISCA 2010; scope's example is memory leak."}, "SHiP": {"member": true, "tier_ok": true, "why": "Named signature-based hit predictor (Wu et al., MICRO 2011); deep hardware knowledge."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py cache-replacement-policy score  [0s, exit 0]
+cache-replacement-policy: precision 100% (20/20), tier ok 18/20
+

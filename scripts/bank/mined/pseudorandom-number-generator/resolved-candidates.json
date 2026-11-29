@@ -1,0 +1,71 @@
+{
+ "pseudorandom-number-generator": [
+  {
+   "name": "Linear-feedback shift register",
+   "aliases": [],
+   "judge": "npe",
+   "why": "the shift-register workhorse; a named PRNG design (boost's linear_feedback_shift engine, Wikipedia category). Pass b dropped it, but the scope's shift-register family covers it"
+  },
+  {
+   "name": "Knuth's subtractive generator",
+   "aliases": [],
+   "judge": "leak",
+   "why": "TAOCP vol. 2 lagged subtractive generator, named by Knuth and in scope's Lagged and additive list (evidence: knuthran, GSL)"
+  },
+  {
+   "name": "Multiple recursive generator",
+   "aliases": ["MRG"],
+   "judge": "heisenbug",
+   "why": "Knuth's and L'Ecuyer's linear recurrence over a prime modulus; the family MRG32k3a belongs to (evidence: mrg, GSL)"
+  },
+  {
+   "name": "Combined linear congruential generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "L'Ecuyer's two-LCG combination, a named design in the Wikipedia category and GSL (lecuyer21)"
+  },
+  {
+   "name": "Lehmer generator",
+   "aliases": ["Lehmer random number generator"],
+   "judge": "leak",
+   "why": "the multiplicative congruential generator that Park-Miller minimal standard is; the Wikipedia article title is a longer form of the same name, so it is an alias"
+  },
+  {
+   "name": "MT19937-64",
+   "aliases": ["MersenneTwister64"],
+   "judge": "race",
+   "why": "the 64-bit Mersenne Twister variant, which scope names separately; commons-rng's MersenneTwister64 class is a binding, so an alias"
+  },
+  {
+   "name": "Doty-Humphrey small fast counting generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "a named small counting generator (Commons RNG DotyHumphreySmallFastCounting32, also in PractRand's sfc). Unsure whether experts say this full name or only the class binding, so it goes to the Inbox for a person",
+   "confidence": "low"
+  },
+  {
+   "name": "Jenkins small fast generator",
+   "aliases": ["Jenkins small fast", "JenkinsSmallFast32"],
+   "judge": "heisenbug",
+   "why": "Bob Jenkins' small fast generator (JSF); pass b's 'Jenkins small fast' is the same thing, so it is an alias here, not a second entry"
+  },
+  {
+   "name": "ARS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Random123's AES-round counter-based generator (ars.h; ARS4x32), a named design in its own right"
+  },
+  {
+   "name": "PCG-XSH-RR",
+   "aliases": ["PcgXshRr32"],
+   "judge": "race",
+   "why": "a named PCG variant that scope lists as its own entry, distinct from the generic permuted congruential generator; PcgXshRr32 is a commons-rng binding, so an alias"
+  },
+  {
+   "name": "ChaCha20",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "ChaCha20 used as a CSPRNG; scope names it as a Cryptographic sub-kind and as an off-by-one example. Evidence is memory (no source): it is certainly real but appears in none of the mined listings"
+  }
+ ]
+}

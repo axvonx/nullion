@@ -1,0 +1,10 @@
+--- haiku call, 22s, exit 0, prompt 12175 chars, stdout 1933 chars
+judge": "npe", "evidence": "Wikipedia Category:Security testing tools: Nikto (vulnerability scanner)", "why": "well-known web server scanner"}, {"name": "Mimikatz", "aliases": [], "judge": "npe", "evidence": "impacket examples file name: mimikatz", "why": "widely known Windows credential tool"}, {"name": "American Fuzzy Lop", "aliases": ["AFL"], "judge": "leak", "evidence": "Wikipedia Category:Security testing tools: American Fuzzy Lop (software)", "why": "known fuzzer; abbreviation is an alias"}, {"name": "ZMap", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Security testing tools: ZMap (software)", "why": "internet-wide scanner, specialist knowledge"}, {"name": "Impacket", "aliases": [], "judge": "race", "evidence": "source header: fortra/impacket/examples", "why": "Python toolkit for Windows protocols"}, {"name": "OneFuzz", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Security testing tools: OneFuzz", "why": "Microsoft fuzzing platform, specialist knowledge"}, {"name": "Syzkaller", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Security testing tools: Syzkaller", "why": "kernel fuzzer, specialist knowledge"}, {"name": "Garak", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Security testing tools: Garak (software)", "why": "LLM vulnerability scanner, deep niche"}], "womm_candidates": ["American Fuzzy Lop", "Garak", "Syzkaller"], "bitflip_candidates": ["ZMap", "OneFuzz", "Impacket"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 45s, exit 0, prompt 7037 chars, stdout 245 chars
+[15:13:31] 16
+
+Validation was not run: this session has no shell tool, so `python3 -I -c "import json;..."` could not execute. I checked the JSON by reading it back, and it looks well-formed, but please run the validation command on both files.
+
+

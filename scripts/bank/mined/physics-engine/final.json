@@ -1,0 +1,126 @@
+{
+ "physics-engine": [
+  {
+   "name": "Box2D",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bullet",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PhysX",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Havok",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Chipmunk",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Cannon.js",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Jolt Physics",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Open Dynamics Engine",
+   "aliases": [
+    "ODE"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "AGX Dynamics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Project Chrono",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vortex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Simulation Open Framework Architecture",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Euphoria",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Endorphin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Newton Game Dynamics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "Godot Physics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Molecular Matter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Meqon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phyz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Box3D",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RealFlow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OE-Cake!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "physics-engine": [
+   "physics"
+  ]
+ }
+}

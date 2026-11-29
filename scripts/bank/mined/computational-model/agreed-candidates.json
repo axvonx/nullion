@@ -1,0 +1,546 @@
+{
+ "computational-model": [
+  {
+   "name": "Turing machine",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "finite automaton",
+   "aliases": [
+    "finite-state machine",
+    "deterministic finite automaton"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lambda calculus",
+   "aliases": [
+    "λ-calculus"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Petri net",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Game of Life",
+   "aliases": [
+    "Conway's Game of Life"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "cellular automaton",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pushdown automaton",
+   "aliases": [
+    "deterministic pushdown automaton"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "random-access machine",
+   "aliases": [
+    "RAM model"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "register machine",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Kahn process network",
+   "aliases": [
+    "Kahn process networks"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Actor model",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pi-calculus",
+   "aliases": [
+    "Π-calculus",
+    "π-calculus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bulk synchronous parallel",
+   "aliases": [
+    "BSP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "process calculus",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nondeterministic Turing machine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "universal Turing machine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "abstract state machine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "elementary cellular automaton",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CCS",
+   "aliases": [
+    "calculus of communicating systems"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "communicating sequential processes",
+   "aliases": [
+    "CSP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "alternating Turing machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "probabilistic Turing machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oracle machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "multitape Turing machine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "quantum Turing machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "multi-track Turing machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "read-only Turing machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "symmetric Turing machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unambiguous Turing machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "random-access Turing machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "linear bounded automaton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tree automaton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tree-walking automaton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tree stack automaton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "alternating tree automaton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "infinite-tree automaton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "queue automaton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nested stack automaton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "embedded pushdown automaton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "alternating finite automaton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "timed automaton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hybrid automaton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Büchi automaton",
+   "aliases": [
+    "buchi automaton"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "weighted automaton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "probabilistic automaton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "quantum finite automaton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "two-way finite automaton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pebble automaton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "communicating finite-state machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "channel system",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mealy machine",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Moore machine",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "finite-state transducer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "asynchronous cellular automaton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "stochastic cellular automaton",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "reversible cellular automaton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "quantum cellular automaton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mobile automaton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turmite",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lattice gas automaton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ambient calculus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "join-calculus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pattern calculus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "calculus of broadcasting systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "algebra of communicating processes",
+   "aliases": [
+    "ACP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "temporal process language",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PEPA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "calculus of constructions",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SKI combinator calculus",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "combinatory logic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Post tag system",
+   "aliases": [
+    "tag system"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Markov algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "interaction nets",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "graph reduction machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Krivine machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CEK machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SECD machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "categorical abstract machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Warren Abstract Machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pointer machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "counter machine",
+   "aliases": [
+    "counter-machine model",
+    "Counter-machine model"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "parallel random-access machine",
+   "aliases": [
+    "parallel RAM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LogP machine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cell-probe model",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "transdichotomous model",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "decision tree model",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "P system",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "billiard-ball computer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "adiabatic quantum computation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hamiltonian quantum computation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "one-way quantum computer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "quantum circuit model",
+   "aliases": [
+    "quantum circuit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "coloured Petri net",
+   "aliases": [
+    "colored Petri net"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "marked graph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "signal transition graph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nets within nets",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wang B-machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zeno machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Post canonical system",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vector addition system",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+--- haiku call, 25s, exit 0, prompt 8727 chars, stdout 2979 chars
+ "why": "hosted CI service"}, {"name": "TeamCity", "aliases": [], "judge": "npe", "evidence": "TeamCity (Wikipedia CI category)", "why": "JetBrains self-hosted CI server"}, {"name": "Travis CI", "aliases": [], "judge": "off-by-one", "evidence": "Travis CI (Wikipedia CI category)", "why": "hosted CI service"}, {"name": "Vexor", "aliases": [], "judge": "heisenbug", "evidence": "Vexor (Wikipedia CI category)", "why": "named CI service in category"}, {"name": "Wercker", "aliases": [], "judge": "race", "evidence": "Wercker (Wikipedia CI category)", "why": "container-based CI service"}], "womm_candidates": [{"name": "Buildbot", "aliases": [], "judge": "heisenbug", "evidence": "Buildbot (Wikipedia CI category)", "why": "clever-feeling self-hosted pick"}, {"name": "Apache Continuum", "aliases": [], "judge": "heisenbug", "evidence": "Apache Continuum (Wikipedia CI category)", "why": "clever-feeling historical pick"}, {"name": "Vexor", "aliases": [], "judge": "heisenbug", "evidence": "Vexor (Wikipedia CI category)", "why": "clever-feeling obscure pick"}], "bitflip_candidates": [{"name": "Probo", "aliases": [], "judge": "heisenbug", "evidence": "Probo (Wikipedia CI category)", "why": "delightful deep cut"}, {"name": "AnthillPro", "aliases": [], "judge": "race", "evidence": "AnthillPro (Wikipedia CI category)", "why": "delightful deep cut"}, {"name": "Vexor", "aliases": [], "judge": "heisenbug", "evidence": "Vexor (Wikipedia CI category)", "why": "delightful deep cut"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 29s, exit 0, prompt 6862 chars, stdout 200 chars
+[15:39:00] 14
+
+Validation not run: I have no shell tool in this session, so the `json.load` check on both files is still outstanding. Both files were written and reread by eye; they look well-formed.
+
+

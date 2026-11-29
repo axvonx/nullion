@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 26s, exit 0, prompt 13321 chars, stdout 16 chars
+[15:38:56] done
+
+
+!!! attempt 1 rejected: ValueError: listing {'repo': 'nvimtools/none-ls', 'path': 'lua/null-ls/builtins/formatting', 'type': 'file'} does not resolve on GitHub: gh api repos/nvimtools/none-ls/contents/lua/null-ls/builtins/formatting --jq .[] | select(.type=="file") | .name failed (1): gh: Not Found (HTTP 404)
+--- gemini via claude:claude-haiku-5-5 call, 15s, exit 0, prompt 13698 chars, stdout 16 chars
+[15:39:12] done
+
+

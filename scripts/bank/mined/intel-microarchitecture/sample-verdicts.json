@@ -1,0 +1,102 @@
+{
+ "Merced": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Itanium (IA-64) core named in scope as a publicly documented cancelled-then-shipped design; Heisenbug fits."
+ },
+ "Kaby Lake": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Intel core generation in scope's Core line; leak tier matches the scope example."
+ },
+ "Haswell": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core-line codename in scope; off-by-one is right for a widely known generation."
+ },
+ "Tejas": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cancelled NetBurst successor that Intel publicly named and documented, listed In scope; Heisenbug matches the example."
+ },
+ "Golden Cove": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel's P-core microarchitecture in Alder Lake and Sapphire Rapids, documented by Intel; not listed in sub-kinds but In by the general rule. Race is plausible for a specialist name."
+ },
+ "Tualatin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "P6-family core in scope's sub-kinds; Heisenbug matches the scope example."
+ },
+ "Alder Lake": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope's Core line as a core generation (its codename also names a platform, but scope rules the core). NPE is plausible given its wide recognition."
+ },
+ "Whiskey Lake": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named refresh Intel documents as a design, listed In scope; leak fits."
+ },
+ "Banias": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mobile core in scope's sub-kinds; race matches the scope example."
+ },
+ "Nehalem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core-line codename in scope; off-by-one is right. The alias 'Nehalem microarchitecture' is just the prompt's noun appended and adds nothing."
+ },
+ "Montecito": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel's dual-core Itanium 2 core design, named in its own documentation. It is close to a product codename, but it is a named core design. Heisenbug fits."
+ },
+ "Cascade Lake": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named refresh listed explicitly in scope's sub-kinds; NPE is plausible."
+ },
+ "Airmont": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Silvermont successor Intel names in its optimisation documentation as a core design (Cherry Trail Atom). Heisenbug fits its obscurity."
+ },
+ "Silvermont": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Atom core in scope's sub-kinds; NPE matches the scope example."
+ },
+ "Goldmont": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Atom core in scope's sub-kinds; NPE matches the scope example."
+ },
+ "Ice Lake": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core-line codename in scope; race matches the scope example."
+ },
+ "Dothan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Pentium M-era mobile core in scope's sub-kinds; leak matches the scope example."
+ },
+ "Coppermine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "P6-family core in scope's sub-kinds; leak matches the scope example."
+ },
+ "Willow Cove": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel's core in Tiger Lake, named in its documentation. Race is plausible for a specialist name."
+ },
+ "Cypress Cove": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel's backported Sunny Cove core in Rocket Lake, named in its documentation. Heisenbug is plausible for deep internals."
+ }
+}

@@ -1,0 +1,40 @@
+--- haiku call, 43s, exit 0, prompt 24326 chars, stdout 1987 chars
+heisenbug", "evidence": "sysctl_min_unmapped_ratio (kernel variable for the key)", "why": "NUMA page-cache reclaim tunable"}, {"name": "vm.min_slab_ratio", "aliases": ["/proc/sys/vm/min_slab_ratio"], "judge": "heisenbug", "evidence": "sysctl_min_slab_ratio (kernel variable for the key)", "why": "NUMA slab reclaim tunable"}, {"name": "kernel.unknown_nmi_panic", "aliases": ["/proc/sys/kernel/unknown_nmi_panic"], "judge": "heisenbug", "evidence": "unknown_nmi_panic", "why": "panic on unhandled NMI, deep internals"}, {"name": "kernel.oops_limit", "aliases": ["/proc/sys/kernel/oops_limit"], "judge": "heisenbug", "evidence": "oops_limit", "why": "oops count before forced panic"}, {"name": "kernel.core_pipe_limit", "aliases": ["/proc/sys/kernel/core_pipe_limit"], "judge": "heisenbug", "evidence": "core_pipe_limit", "why": "concurrent core-dump pipe limit"}, {"name": "kernel.core_file_note_size_limit", "aliases": ["/proc/sys/kernel/core_file_note_size_limit"], "judge": "heisenbug", "evidence": "core_file_note_size_limit", "why": "core dump note size cap"}, {"name": "kernel.kexec_load_limit_panic", "aliases": ["/proc/sys/kernel/kexec_load_limit_panic"], "judge": "heisenbug", "evidence": "kexec_load_limit_panic", "why": "kexec load limit for panic kernels"}], "womm_candidates": ["kernel.unknown_nmi_panic", "kernel.oops_limit", "kernel.core_pipe_limit"], "bitflip_candidates": ["kernel.kexec_load_limit_panic", "kernel.core_file_note_size_limit", "vm.min_unmapped_ratio"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 44s, exit 0, prompt 7274 chars, stdout 1610 chars
+n the `python3 -I -c "import json..."` check. I re-read both files and the JSON is well-formed by inspection, but please run the check before merging.
+
+Both files are written:
+- `scripts/bank/mined/linux-sysctl-key/batch-01.a-candidates.json`
+- `scripts/bank/mined/linux-sysctl-key/batch-01.a-aliases.json` (`{}`)
+
+Almost none of the batch lines are sysctl keys. Most are C macros or prose, so the kept list is thin. The 8 kept:
+- `vm.swappiness`, with `vm_swappiness` as an alias
+- `vm.min_unmapped_ratio` (from `sysctl_min_unmapped_ratio`)
+- `vm.min_slab_ratio` (from `sysctl_min_slab_ratio`)
+- `kernel.core_pipe_limit`
+- `kernel.core_file_note_size_limit`
+- `kernel.oops_limit`
+- `kernel.unknown_nmi_panic`
+- `kernel.kexec_load_limit_panic`
+
+Some judgement calls to check:
+- The `vm.min_*` and `kernel.*` mappings come from kernel variable or procname spellings in the batch, not dotted keys. I believe each is a real documented sysctl, but I did not verify against the kernel docs.
+- I dropped `sysctl_nr_open_max` and `memfd_noexec_scope` because I could not map them to a key with confidence.
+- `kernel.hung_task_panic` and `kernel.yama.ptrace_scope` from the scope examples are absent from the batch, so they are not kept.
+- The `src/linux` section of the batch is empty.
+
+Since the bank has no tiered answers yet, I also filled `womm_candidates` and `bitflip_candidates`. I read "never use womm or bitflip" as a rule on the `judge` field, so every judge is one of the five familiarity tiers.
+
+
+--- haiku call, 51s, exit 0, prompt 42328 chars, stdout 5053 chars
+ve buffer cap"}, {"name": "net.core.optmem_max", "aliases": ["/proc/sys/net/core/optmem_max"], "judge": "heisenbug", "evidence": "optmem_max", "why": "per-socket option memory cap"}, {"name": "net.netfilter.nf_conntrack_max", "aliases": ["/proc/sys/net/netfilter/nf_conntrack_max"], "judge": "race", "evidence": "nf_conntrack_max", "why": "conntrack table size"}], "womm_candidates": [{"name": "net.ipv4.tcp_syncookies", "aliases": ["/proc/sys/net/ipv4/tcp_syncookies"], "judge": "leak", "evidence": "tcp_syncookies", "why": "feels security-deep, widely known"}, {"name": "kernel.sysrq", "aliases": ["/proc/sys/kernel/sysrq"], "judge": "race", "evidence": "magic sysrq (prose)", "why": "feels arcane, sysadmins all know it"}, {"name": "net.ipv4.tcp_fastopen", "aliases": ["/proc/sys/net/ipv4/tcp_fastopen"], "judge": "race", "evidence": "tcp_fastopen", "why": "sounds niche, common in tuning guides"}], "bitflip_candidates": [{"name": "vm.lowmem_reserve_ratio", "aliases": ["/proc/sys/vm/lowmem_reserve_ratio"], "judge": "heisenbug", "evidence": "lowmem_reserve_ratio", "why": "obscure zone reserve nobody names"}, {"name": "vm.min_slab_ratio", "aliases": ["/proc/sys/vm/min_slab_ratio"], "judge": "heisenbug", "evidence": "min_slab_ratio", "why": "NUMA reclaim knob, delightfully deep"}, {"name": "net.ipv4.tcp_pacing_ca_ratio", "aliases": ["/proc/sys/net/ipv4/tcp_pacing_ca_ratio"], "judge": "heisenbug", "evidence": "tcp_pacing_ca_ratio", "why": "pacing ratio few would recall"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 69s, exit 0, prompt 7274 chars, stdout 170 chars
+[15:28:52] 24
+
+I could not run the `python3 -I -c "import json..."` validation because this session has no shell. Both files were written by hand, so they are unchecked.
+
+

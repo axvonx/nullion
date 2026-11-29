@@ -1,0 +1,426 @@
+[
+ {
+  "name": "lldb",
+  "a": {
+   "name": "lldb",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "LLVM source-level debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pdb",
+  "a": {
+   "name": "pdb",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Python's built-in debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "jdb",
+  "a": {
+   "name": "jdb",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "JDK command-line Java debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Delve",
+  "a": {
+   "name": "Delve",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Go debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dbx",
+  "a": {
+   "name": "dbx",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Unix source-level debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WinDbg",
+  "a": {
+   "name": "WinDbg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Microsoft's Windows debugger"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OllyDbg",
+  "a": {
+   "name": "OllyDbg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "x86 binary debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xdebug",
+  "a": {
+   "name": "Xdebug",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "PHP debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Turbo Debugger",
+  "a": {
+   "name": "Turbo Debugger",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "classic DOS-era Borland debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SoftICE",
+  "a": {
+   "name": "SoftICE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Windows kernel-level debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Immunity Debugger",
+  "a": {
+   "name": "Immunity Debugger",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Windows binary debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Venkman",
+  "a": {
+   "name": "Venkman",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Mozilla's JavaScript debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pernosco",
+  "a": {
+   "name": "Pernosco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "web-based record-and-replay debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TotalView",
+  "a": {
+   "name": "TotalView",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "parallel debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Allinea DDT",
+  "a": {
+   "name": "Allinea DDT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "parallel debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UndoDB",
+  "a": {
+   "name": "UndoDB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "reverse debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kdb",
+  "a": {
+   "name": "kdb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Linux kernel debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kgdb",
+  "a": {
+   "name": "kgdb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Linux kernel debugger driven through gdb, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "xmon",
+  "a": {
+   "name": "xmon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "PowerPC kernel debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MacsBug",
+  "a": {
+   "name": "MacsBug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "classic Mac OS low-level debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sourcer",
+  "a": {
+   "name": "Sourcer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "historical disassembler-debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "x64dbg",
+  "a": {
+   "name": "x64dbg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Windows x64 binary debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Insight",
+  "a": {
+   "name": "Insight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "graphical front end to gdb with its own name, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lauterbach TRACE32",
+  "a": {
+   "name": "Lauterbach TRACE32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "embedded and kernel debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mdb",
+  "a": {
+   "name": "mdb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Solaris modular debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ADB",
+  "a": {
+   "name": "ADB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Apple's 68k debugger, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gdbgui",
+  "a": {
+   "name": "gdbgui",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gdbgui (Repology liguros dev-debug/gdbgui)",
+   "why": "browser front end to gdb with its own name"
+  },
+  "b": {
+   "name": "gdbgui",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-debug/gdbgui (Repology liguros)",
+   "why": "browser front end for gdb"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pudb",
+  "a": {
+   "name": "pudb",
+   "aliases": [
+    "python-pudb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "python-pudb (Repology opensuse_leap_15_5 Development/Tools/Debuggers)",
+   "why": "console debugger for Python with its own name"
+  },
+  "b": {
+   "name": "PuDB",
+   "aliases": [
+    "python-pudb"
+   ],
+   "judge": "leak",
+   "evidence": "python-pudb (Repology opensuse_leap_15_5, Debuggers)",
+   "why": "console Python debugger, own name"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "crash",
+  "a": {
+   "name": "crash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "crash (Repology altsisyphus, opensuse_leap_15_5)",
+   "why": "Linux kernel crash and live-debugging utility"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenOCD",
+  "a": {
+   "name": "OpenOCD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "openocd (Repology opensuse_leap_15_5 Development/Tools/Debuggers)",
+   "why": "Open On-Chip Debugger for embedded targets"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lldb-mi",
+  "a": null,
+  "b": {
+   "name": "lldb-mi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-debug/lldb-mi (Repology liguros)",
+   "why": "machine-interface front end for lldb"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gf",
+  "a": {
+   "name": "gf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gf-debugsource, gf-debuginfo (batch line 'gf-debuginfo' / 'gf-debugsource', Repology Development/Debug package names)",
+   "why": "terminal front end for gdb with its own name; the batch shows only its package names, so the debugger role comes from the name, not the source"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CodeView",
+  "a": {
+   "name": "CodeView",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CodeView (Wikipedia Category:Debuggers)",
+   "why": "Microsoft's 1980s-90s debugger"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "VOGL",
+  "a": {
+   "name": "VOGL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VOGL (Wikipedia Category:Debuggers)",
+   "why": "OpenGL debugger and replayer"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

@@ -1,0 +1,71 @@
+{
+ "listings": [
+  {
+   "repo": "scikit-learn/scikit-learn",
+   "path": "sklearn/decomposition",
+   "type": "file"
+  },
+  {
+   "repo": "mlpack/mlpack",
+   "path": "src/mlpack/methods",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "decomposition",
+  "factorization",
+  "factorisation",
+  "reduction"
+ ],
+ "trees": [
+  "kernel",
+  "src/llvm",
+  "src/cpython",
+  "src/openjdk"
+ ],
+ "wiki": [
+  "Category:Matrix decompositions",
+  "Category:Matrix theory",
+  "Category:Spectral theory"
+ ],
+ "covers": {
+  "Triangular": [
+   "Category:Matrix decompositions",
+   "Category:Matrix theory",
+   "src/llvm"
+  ],
+  "Orthogonal": [
+   "Category:Matrix decompositions",
+   "Category:Matrix theory",
+   "scikit-learn/scikit-learn/sklearn/decomposition"
+  ],
+  "Spectral": [
+   "Category:Matrix decompositions",
+   "Category:Spectral theory",
+   "Category:Matrix theory"
+  ],
+  "Singular value family": [
+   "Category:Matrix decompositions",
+   "scikit-learn/scikit-learn/sklearn/decomposition",
+   "mlpack/mlpack/src/mlpack/methods"
+  ],
+  "Polar and reduction forms": [
+   "Category:Matrix decompositions",
+   "Category:Matrix theory",
+   "kernel"
+  ],
+  "Pivoted symmetric forms": [
+   "Category:Matrix decompositions",
+   "Category:Matrix theory"
+  ],
+  "Learned low-rank factorizations": [
+   "mlpack/mlpack/src/mlpack/methods",
+   "scikit-learn/scikit-learn/sklearn/decomposition",
+   "src/openjdk",
+   "src/cpython"
+  ]
+ },
+ "context": [
+  "matrix"
+ ]
+}

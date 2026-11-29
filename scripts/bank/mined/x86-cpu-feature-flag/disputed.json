@@ -1,0 +1,96 @@
+[
+ {
+  "name": "x87",
+  "a": {
+   "name": "x87",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "X87",
+   "why": "the x87 floating-point unit feature"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "3DNow!",
+  "a": {
+   "name": "3DNow!",
+   "aliases": [
+    "3DNow"
+   ],
+   "judge": "race",
+   "evidence": "3DNow!",
+   "why": "AMD's 3DNow! SIMD feature"
+  },
+  "b": {
+   "name": "3DNow!",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "3DNow!",
+   "why": "named SIMD flag, famous"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SSBD",
+  "a": null,
+  "b": {
+   "name": "SSBD",
+   "aliases": [
+    "Speculative Store Bypass"
+   ],
+   "judge": "race",
+   "evidence": "Speculative Store Bypass",
+   "why": "speculation control flag"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hyper-threading",
+  "a": null,
+  "b": {
+   "name": "Hyper-threading",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hyper-threading",
+   "why": "SMT feature flag"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cldemote",
+  "a": null,
+  "b": {
+   "name": "cldemote",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "cache line demote flag"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "movdiri",
+  "a": null,
+  "b": {
+   "name": "movdiri",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "direct store instruction flag"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "waitpkg",
+  "a": null,
+  "b": {
+   "name": "waitpkg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "user-mode wait flag"
+  },
+  "batch": "batch-00.txt"
+ }
+]

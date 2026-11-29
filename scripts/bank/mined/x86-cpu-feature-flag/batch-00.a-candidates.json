@@ -1,0 +1,47 @@
+{
+  "x86-cpu-feature-flag": [
+    {"name": "AES-NI", "aliases": ["AES instruction set", "aes"], "judge": "off-by-one", "evidence": "AES instruction set", "why": "the AES instruction set feature; aes is its cpuinfo flag (scope)"},
+    {"name": "AVX-512", "aliases": [], "judge": "leak", "evidence": "AVX-512", "why": "named AVX-512 family of flags"},
+    {"name": "AMX", "aliases": ["Advanced Matrix Extensions"], "judge": "heisenbug", "evidence": "Advanced Matrix Extensions", "why": "Intel tile-matrix extension (scope example amx_tile)"},
+    {"name": "AVX", "aliases": ["Advanced Vector Extensions"], "judge": "off-by-one", "evidence": "Advanced Vector Extensions", "why": "the AVX feature (scope example)"},
+    {"name": "PCLMULQDQ", "aliases": ["CLMUL instruction set"], "judge": "npe", "evidence": "CLMUL instruction set", "why": "carry-less multiply instruction set (scope example)"},
+    {"name": "Extended MMX", "aliases": [], "judge": "race", "evidence": "Extended MMX", "why": "AMD's MMX extension feature"},
+    {"name": "F16C", "aliases": [], "judge": "npe", "evidence": "F16C", "why": "half-precision conversion feature (scope example f16c)"},
+    {"name": "FMA", "aliases": ["FMA instruction set"], "judge": "leak", "evidence": "FMA instruction set", "why": "fused multiply-add feature set"},
+    {"name": "ADX", "aliases": ["Intel ADX"], "judge": "leak", "evidence": "Intel ADX", "why": "multi-precision add-carry extensions (scope lists ADX)"},
+    {"name": "MPX", "aliases": ["Intel MPX"], "judge": "race", "evidence": "Intel MPX", "why": "Memory Protection Extensions, bounds-checking feature"},
+    {"name": "MMX", "aliases": [], "judge": "off-by-one", "evidence": "MMX (instruction set)", "why": "the original MMX SIMD feature"},
+    {"name": "PAE", "aliases": ["Physical Address Extension"], "judge": "leak", "evidence": "Physical Address Extension", "why": "x86 36-bit physical addressing feature"},
+    {"name": "PSE", "aliases": ["Page Size Extension"], "judge": "race", "evidence": "Page Size Extension", "why": "4 MB page feature, distinct flag from PSE-36"},
+    {"name": "PSE-36", "aliases": [], "judge": "heisenbug", "evidence": "PSE-36", "why": "36-bit page-size extension (scope lists PSE-36)"},
+    {"name": "PAT", "aliases": ["Page attribute table"], "judge": "race", "evidence": "Page attribute table", "why": "page attribute table feature"},
+    {"name": "RDRAND", "aliases": [], "judge": "npe", "evidence": "RDRAND", "why": "hardware random-number instruction feature (scope example)"},
+    {"name": "SHA extensions", "aliases": ["SHA instruction set", "SHA-NI", "sha_ni"], "judge": "leak", "evidence": "SHA instruction set", "why": "SHA hashing extensions, flag sha_ni (scope)"},
+    {"name": "SSE2", "aliases": [], "judge": "off-by-one", "evidence": "SSE2", "why": "the SSE2 SIMD feature (scope example)"},
+    {"name": "SSE3", "aliases": [], "judge": "npe", "evidence": "SSE3", "why": "the SSE3 SIMD feature"},
+    {"name": "SSSE3", "aliases": [], "judge": "leak", "evidence": "SSSE3", "why": "Supplemental SSE3 feature"},
+    {"name": "SSE4", "aliases": [], "judge": "leak", "evidence": "SSE4", "why": "SSE4 family (covers SSE4.1 and SSE4.2)"},
+    {"name": "SSE", "aliases": ["Streaming SIMD Extensions"], "judge": "npe", "evidence": "Streaming SIMD Extensions", "why": "the SSE feature"},
+    {"name": "SMAP", "aliases": ["Supervisor Mode Access Prevention"], "judge": "leak", "evidence": "Supervisor Mode Access Prevention", "why": "kernel memory-access protection feature (scope)"},
+    {"name": "SGX", "aliases": ["Software Guard Extensions"], "judge": "leak", "evidence": "Software Guard Extensions", "why": "enclave feature (scope)"},
+    {"name": "TXT", "aliases": ["Trusted Execution Technology"], "judge": "race", "evidence": "Trusted Execution Technology", "why": "Intel measured-launch and isolation feature"},
+    {"name": "TDX", "aliases": ["Trust Domain Extensions"], "judge": "race", "evidence": "Trust Domain Extensions", "why": "confidential-VM isolation feature (kernel: trust domain extension)"},
+    {"name": "TSX", "aliases": ["Transactional Synchronization Extensions"], "judge": "leak", "evidence": "Transactional Synchronization Extensions", "why": "Intel transactional memory feature (scope)"},
+    {"name": "LA57", "aliases": ["Intel 5-level paging"], "judge": "race", "evidence": "Intel 5-level paging", "why": "5-level paging feature flag la57"},
+    {"name": "PadLock", "aliases": ["VIA PadLock"], "judge": "heisenbug", "evidence": "VIA PadLock", "why": "VIA's on-die crypto and RNG feature set"},
+    {"name": "XOP", "aliases": ["XOP instruction set"], "judge": "heisenbug", "evidence": "XOP instruction set", "why": "AMD XOP instruction set"},
+    {"name": "BMI", "aliases": ["X86 Bit manipulation instruction set"], "judge": "leak", "evidence": "X86 Bit manipulation instruction set", "why": "bit-manipulation feature family (BMI1, BMI2)"},
+    {"name": "x87", "aliases": [], "judge": "off-by-one", "evidence": "X87", "why": "the x87 floating-point unit feature"},
+    {"name": "3DNow!", "aliases": ["3DNow"], "judge": "race", "evidence": "3DNow!", "why": "AMD's 3DNow! SIMD feature"}
+  ],
+  "womm_candidates": [
+    {"name": "3DNow!", "aliases": ["3DNow"], "judge": "race", "evidence": "3DNow!", "why": "the AMD SIMD feature players reach for as the obscure pick"},
+    {"name": "Extended MMX", "aliases": [], "judge": "race", "evidence": "Extended MMX", "why": "sounds like the deep cut but is a plain MMX extension"},
+    {"name": "TXT", "aliases": ["Trusted Execution Technology"], "judge": "race", "evidence": "Trusted Execution Technology", "why": "a security acronym that sounds like a deep cut"}
+  ],
+  "bitflip_candidates": [
+    {"name": "PSE-36", "aliases": [], "judge": "heisenbug", "evidence": "PSE-36", "why": "a 36-bit page-size flag almost nobody names"},
+    {"name": "XOP", "aliases": ["XOP instruction set"], "judge": "heisenbug", "evidence": "XOP instruction set", "why": "a discontinued AMD instruction set"},
+    {"name": "PadLock", "aliases": ["VIA PadLock"], "judge": "heisenbug", "evidence": "VIA PadLock", "why": "VIA's crypto feature, a satisfying single deep cut"}
+  ]
+}

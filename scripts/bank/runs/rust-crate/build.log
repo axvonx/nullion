@@ -1,0 +1,85 @@
+drafted scripts/bank/scopes/rust-crate.md (LLM draft: the owner vetoes)
+
+== pipeline rust-crate: scripts/bank/pipeline.py rust-crate
+[rust-crate] plan: running...
+[rust-crate] plan: done in 42s
+[rust-crate] harvest: running...
+[rust-crate] harvest: done in 2s
+[rust-crate] filter: running...
+  rust-crate: batch-00.b: 57 kept
+  rust-crate: batch-00.a: 51 kept
+  rust-crate: batch-02.b: 308 kept
+  rust-crate: batch-01.a: 161 kept
+  rust-crate: batch-03.a: 140 kept
+  rust-crate: batch-01.b: 1353 kept
+  rust-crate: batch-03.b: 178 kept
+  rust-crate: batch-02.a: 1215 kept
+  rust-crate: batch-04.b: 263 kept
+  rust-crate: batch-05.a: 398 kept
+  rust-crate: batch-05.b: 146 kept
+  rust-crate: batch-06.b: 188 kept
+  rust-crate: batch-04.a: 1186 kept
+  rust-crate: batch-06.a: 461 kept
+[rust-crate] filter: done in 680s
+[rust-crate] compare: running...
+[rust-crate] compare: done in 0s
+[rust-crate] escalate: running...
+
+PIPELINE FAILED: gemini failed after 2 attempts: ValueError: expected an object with a 'rust-crate' list
+!! rust-crate: its plan's sources failed at escalate (gemini failed after 2 attempts: ValueError: expected an object with a 'rust-crate' list); redrafting the plan once
+
+== pipeline rust-crate (new plan): scripts/bank/pipeline.py rust-crate --from plan --force
+[rust-crate] plan: running...
+[rust-crate] plan: done in 30s
+[rust-crate] harvest: running...
+[rust-crate] harvest: done in 1s
+[rust-crate] filter: running...
+  rust-crate: batch-00.b: 16 kept
+  rust-crate: batch-00.a: 16 kept
+  rust-crate: batch-01.b: 119 kept
+  rust-crate: batch-02.b: 179 kept
+  rust-crate: batch-03.a: 145 kept
+  rust-crate: batch-03.b: 139 kept
+  rust-crate: batch-04.b: 56 kept
+  rust-crate: batch-02.a: 380 kept
+  rust-crate: batch-01.a: 1348 kept
+  rust-crate: batch-05.b: 341 kept
+  rust-crate: batch-05.a: 356 kept
+  rust-crate: batch-04.a: 1212 kept
+  rust-crate: batch-06.b: 238 kept
+
+PIPELINE FAILED: filter pass failed: batch-06.a: gemini failed after 2 attempts: gemini exited 1: [15:54:04] You've hit your 5-hour limit · resets 8:10pm (America/Chicago) · out of usage credits
+!! rust-crate: Claude usage limit; waiting until 20:10 (+2 min) for the reset
+
+== pipeline rust-crate (new plan): scripts/bank/pipeline.py rust-crate --from plan --force
+[rust-crate] plan: running...
+[rust-crate] plan: done in 1s
+[rust-crate] harvest: running...
+[rust-crate] harvest: done in 3s
+[rust-crate] filter: running...
+  rust-crate: batch-00.b: 14 kept
+  rust-crate: batch-00.a: 16 kept
+  rust-crate: batch-02.b: 173 kept
+  rust-crate: batch-01.b: 471 kept
+  rust-crate: batch-03.a: 163 kept
+  rust-crate: batch-03.b: 86 kept
+  rust-crate: batch-04.b: 268 kept
+  rust-crate: batch-01.a: 450 kept
+  rust-crate: batch-05.b: 102 kept
+  rust-crate: batch-05.a: 377 kept
+  rust-crate: batch-04.a: 1222 kept
+  rust-crate: batch-02.a: 566 kept
+  rust-crate: batch-06.b: 206 kept
+  rust-crate: batch-06.a: 342 kept
+[rust-crate] filter: done in 628s
+[rust-crate] compare: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py rust-crate` exited 1: Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/compare-passes.py", line 101, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/compare-passes.py", line 53, in main
+    pa = load(pathlib.Path(f"{stem}.a-candidates.json"), tag)
+  File "/Users/axvon/nullion/scripts/compare-passes.py", line 32, in load
+    raise RuntimeError(f"missing {path}: run both filter passes on every batch first")
+RuntimeError: missing /Users/axvon/nullion/scripts/bank/mined/rust-crate/batch-01.a-table.a-candidates.json: run both filter passes on every batch first

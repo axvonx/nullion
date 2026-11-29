@@ -1,0 +1,24 @@
+--- gemini via claude:claude-haiku-5-5 call, 56s, exit 0, prompt 4427 chars, stdout 1978 chars
+nk_gre` nearby in batch-00. Worth a glance from the owner.
+- `plip`: heisenbug. A parallel-port link protocol like slip, which the scope counts. Its drivers/net dir entry and its Documentation/networking page are in batch-00.
+- `rmnet`: race. Verified in batch-00 (`iplink_rmnet`).
+- `arcnet`: race. Its kernel docs and driver dir are in batch-00.
+- `fddi`: race. A physical link type, which the scope counts.
+- `ieee802154`: race. Alias `mac802154`, the kernel's MAC-layer directory name.
+- `atm`: race. Its net dir is in batch-00.
+- `x25`: race. Its net dir is in batch-00.
+- `ip6tnl`: race. Alias `ip6_tunnel`, the kernel module name. `link_ip6tnl` is in batch-00.
+- `phonet`: heisenbug. Its net dir and Documentation/networking page are in batch-00.
+
+**Dropped (1):**
+- `rionet`: a RapidIO driver file name. It is not a link type that `ip link` or rtnetlink names, and the scope excludes drivers. I did not mark it low, since I'm fairly sure it's a driver.
+
+**Files written:**
+- `scripts/bank/mined/linux-network-interface-type/resolved-candidates.json`
+- `scripts/bank/mined/linux-network-interface-type/resolved-aliases.json` (`{}`, because the aliases are carried on the candidates)
+
+I re-read the candidates file and it looks well-formed. I could not run the `python3 -I` JSON check because this session has no shell tool. Please run it before the pipeline consumes these.
+
+I did not open the category's bank file to check for existing answers, so an entry could duplicate one already there.
+
+

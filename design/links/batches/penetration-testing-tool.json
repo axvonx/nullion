@@ -1,0 +1,348 @@
+{
+ "id": "penetration-testing-tool",
+ "prompt": "Name a penetration testing tool",
+ "accepts": "a named software tool used in security testing or red teaming.",
+ "answers": [
+  {
+   "name": "Nmap",
+   "aliases": [
+    "Network Mapper"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Burp Suite",
+   "aliases": [
+    "Burp"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Wireshark",
+   "aliases": [
+    "Ethereal"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Impacket",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "ZMap",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Metasploit",
+   "aliases": [
+    "Metasploit Framework",
+    "msf"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Nikto",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Mimikatz",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Nessus",
+   "aliases": [
+    "Tenable Nessus"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "sqlmap",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "John the Ripper",
+   "aliases": [
+    "John",
+    "JtR"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Hydra",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Hashcat",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Aircrack-ng",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Ettercap",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "OWASP ZAP",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "tcpdump",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cobalt Strike",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "American Fuzzy Lop",
+   "aliases": [
+    "AFL"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Nexpose",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Angry IP Scanner",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "OpenVAS",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Maltego",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "theHarvester",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Kismet",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Syzkaller",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "OneFuzz",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Core Impact",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Immunity Debugger",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "masscan",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ffuf",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "gobuster",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "wfuzz",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Nuclei",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Amass",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Wifite",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bettercap",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "mitmproxy",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "CrackMapExec",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Medusa",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Ophcrack",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Fern WiFi Cracker",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PowerSploit",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Empire",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Social-Engineer Toolkit",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "DIRB",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Netsparker",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Acunetix",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "w3af",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cain & Abel",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Canvas",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BloodHound",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Responder",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Subfinder",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Reaver",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "commix",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Rubeus",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Recon-ng",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sliver",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gophish",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Arachni",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Skipfish",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Wapiti",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Covenant",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Garak",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

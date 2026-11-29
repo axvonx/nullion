@@ -1,0 +1,61 @@
+{
+ "listings": [
+  {
+   "repo": "stevearc/conform.nvim",
+   "path": "lua/conform/formatters",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "formatter",
+  "pretty-printer",
+  "beautifier",
+  "reformat"
+ ],
+ "trees": [
+  "kernel",
+  "src/llvm",
+  "src/postgres",
+  "src/cpython",
+  "src/rust",
+  "src/openjdk"
+ ],
+ "covers": {
+  "Language-official formatters": [
+   "stevearc/conform.nvim/lua/conform/formatters",
+   "src/rust",
+   "src/cpython"
+  ],
+  "Configurable C-family formatters": [
+   "stevearc/conform.nvim/lua/conform/formatters",
+   "src/llvm"
+  ],
+  "Multi-language formatters": [
+   "stevearc/conform.nvim/lua/conform/formatters",
+   "src/llvm"
+  ],
+  "JVM and other language formatters": [
+   "stevearc/conform.nvim/lua/conform/formatters",
+   "src/openjdk"
+  ],
+  "Data and query formatters": [
+   "stevearc/conform.nvim/lua/conform/formatters",
+   "src/postgres"
+  ],
+  "Build and config formatters": [
+   "stevearc/conform.nvim/lua/conform/formatters",
+   "src/rust"
+  ],
+  "Functional-language formatters": [
+   "stevearc/conform.nvim/lua/conform/formatters"
+  ],
+  "Beautifiers": [
+   "stevearc/conform.nvim/lua/conform/formatters",
+   "src/llvm"
+  ]
+ },
+ "context": [
+  "formatter",
+  "format"
+ ]
+}

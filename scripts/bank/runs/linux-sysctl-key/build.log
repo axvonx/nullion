@@ -1,0 +1,52 @@
+drafted scripts/bank/scopes/linux-sysctl-key.md (LLM draft: the owner vetoes)
+
+== pipeline linux-sysctl-key: scripts/bank/pipeline.py linux-sysctl-key
+[linux-sysctl-key] plan: running...
+[linux-sysctl-key] plan: done in 24s
+[linux-sysctl-key] harvest: running...
+[linux-sysctl-key] harvest: done in 11s
+[linux-sysctl-key] filter: running...
+  linux-sysctl-key: batch-01.b: 9 kept
+  linux-sysctl-key: batch-01.a: 8 kept
+  linux-sysctl-key: batch-00.b: 23 kept
+  linux-sysctl-key: batch-00.a: 24 kept
+[linux-sysctl-key] filter: done in 69s
+[linux-sysctl-key] compare: running...
+[linux-sysctl-key] compare: done in 0s
+[linux-sysctl-key] escalate: running...
+[linux-sysctl-key] escalate: done in 37s
+[linux-sysctl-key] merge: running...
+[linux-sysctl-key] merge: done in 13s
+[linux-sysctl-key] obvious: running...
+[linux-sysctl-key] obvious: done in 14s
+[linux-sysctl-key] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 16/60 real probe answers playable (27%); 2 Inbox-only, 42 added to the Inbox; misses: kernel.yama.ptrace_scope, kernel.perf_event_paranoid, net.core.somaxconn, vm.max_map_count, vm.nr_hugepages, vm.min_free_kbytes, vm.vfs_cache_pressure, vm.panic_on_oom, kernel.hung_task_timeout_secs, kernel.core_pattern, kernel.kptr_restrict, kernel.dmesg_restrict ... (design/recall/linux-sysctl-key-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! linux-sysctl-key: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox linux-sysctl-key: scripts/bank/promote-inbox.py linux-sysctl-key
+linux-sysctl-key: 45 promoted
+45 Inbox lines promoted
+
+== pipeline linux-sysctl-key (from recall): scripts/bank/pipeline.py linux-sysctl-key --from recall
+[linux-sysctl-key] plan: done (skipped)
+[linux-sysctl-key] harvest: done (skipped)
+[linux-sysctl-key] filter: done (skipped)
+[linux-sysctl-key] compare: done (skipped)
+[linux-sysctl-key] escalate: done (skipped)
+[linux-sysctl-key] merge: done (skipped)
+[linux-sysctl-key] obvious: done (skipped)
+[linux-sysctl-key] recall: running...
+[linux-sysctl-key] recall: done in 0s
+[linux-sysctl-key] dupes: running...
+[linux-sysctl-key] dupes: done in 0s
+[linux-sysctl-key] links: running...
+[linux-sysctl-key] links: done in 42s
+[linux-sysctl-key] precision: running...
+[linux-sysctl-key] precision: done in 15s
+[linux-sysctl-key] report: running...
+[linux-sysctl-key] report: done in 0s
+[linux-sysctl-key] COMPLETE (still status: draft). Report: bank/reports/linux-sysctl-key.md
+[linux-sysctl-key] NEEDS A LOOK: scripts/bank/plans/linux-sysctl-key.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[linux-sysctl-key] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (net.ipv4.vs.sync_qlen_max; kernel.sysrq, kernel.hardlockup_panic, kernel.unknown_nmi_panic): the owner vets them
+[linux-sysctl-key] NEEDS A LOOK: scripts/bank/obvious-draft/linux-sysctl-key.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

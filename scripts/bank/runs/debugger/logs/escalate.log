@@ -1,0 +1,16 @@
+--- gemini via claude:claude-haiku-5-5 call, 91s, exit 0, prompt 3784 chars, stdout 1742 chars
+y tool, which scope puts Out).
+- **Dropped:** `lldb-mi`. It is a machine-interface adapter that a person doesn't drive, so it is not a debugger in scope.
+- **Merged:** `Allinea DDT` with `Arm DDT` as alias, `PuDB` with `pudb`/`python-pudb` as one entry, and `Turbo Debugger` with `Borland Turbo Debugger` as alias. `Modular Debugger`, `Open On-Chip Debugger` and `python-pudb` are also aliases.
+- **Tiers:** I used the scope spec's examples as anchors; pass a's judge stood except `pudb` (leak) and `gdbgui` (heisenbug), where the two passes disagreed.
+
+Files written:
+- `scripts/bank/mined/debugger/resolved-candidates.json`
+- `scripts/bank/mined/debugger/resolved-aliases.json` is `{}`, because `debugger` is a fresh draft with no tiered answers.
+
+Things you should know:
+- **Evidence:** 15 of the kept or low names have no batch line and rest on `memory (no source)`. That is allowed for certain, in-scope names, but it runs against the source-first direction in CLAUDE.md. Those 15 are `pdb`, `jdb`, `Delve`, `dbx`, `Immunity Debugger`, `Venkman`, `Pernosco`, `TotalView`, `UndoDB`, `kdb`, `xmon`, `Sourcer`, `Lauterbach TRACE32`, `ADB` and `Insight`.
+- **Name collisions:** `pdb` will also accept "PDB", which scope lists as Out (the Windows symbol format). `ADB` is also Apple Desktop Bus. Both need a decision before approval.
+- **Not validated:** I had no shell, so I could not run the `python3 -I -c` JSON check. I checked the structure by hand, and it should be run before the merge stage.
+
+

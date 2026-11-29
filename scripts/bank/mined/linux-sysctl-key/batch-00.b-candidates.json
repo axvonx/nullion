@@ -1,0 +1,269 @@
+{
+ "linux-sysctl-key": [
+  {
+   "name": "kernel.panic",
+   "aliases": [
+    "/proc/sys/kernel/panic"
+   ],
+   "judge": "off-by-one",
+   "evidence": "kernel panic (prose only; leaf 'panic' absent)",
+   "why": "obvious sysctl key"
+  },
+  {
+   "name": "net.ipv4.ip_forward",
+   "aliases": [
+    "/proc/sys/net/ipv4/ip_forward"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ip_forward",
+   "why": "routing toggle everyone knows"
+  },
+  {
+   "name": "net.ipv4.tcp_syncookies",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_syncookies"
+   ],
+   "judge": "leak",
+   "evidence": "tcp_syncookies",
+   "why": "SYN flood defence"
+  },
+  {
+   "name": "vm.dirty_ratio",
+   "aliases": [
+    "/proc/sys/vm/dirty_ratio"
+   ],
+   "judge": "leak",
+   "evidence": "dirty_ratio",
+   "why": "writeback threshold"
+  },
+  {
+   "name": "vm.dirty_background_ratio",
+   "aliases": [
+    "/proc/sys/vm/dirty_background_ratio"
+   ],
+   "judge": "race",
+   "evidence": "dirty_background_ratio",
+   "why": "writeback threshold"
+  },
+  {
+   "name": "vm.overcommit_ratio",
+   "aliases": [
+    "/proc/sys/vm/overcommit_ratio"
+   ],
+   "judge": "race",
+   "evidence": "overcommit_ratio",
+   "why": "overcommit policy limit"
+  },
+  {
+   "name": "vm.min_slab_ratio",
+   "aliases": [
+    "/proc/sys/vm/min_slab_ratio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "min_slab_ratio",
+   "why": "NUMA reclaim threshold"
+  },
+  {
+   "name": "vm.min_unmapped_ratio",
+   "aliases": [
+    "/proc/sys/vm/min_unmapped_ratio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "min_unmapped_ratio",
+   "why": "NUMA reclaim threshold"
+  },
+  {
+   "name": "vm.lowmem_reserve_ratio",
+   "aliases": [
+    "/proc/sys/vm/lowmem_reserve_ratio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lowmem_reserve_ratio",
+   "why": "zone reserve tuning"
+  },
+  {
+   "name": "kernel.pid_max",
+   "aliases": [
+    "/proc/sys/kernel/pid_max"
+   ],
+   "judge": "npe",
+   "evidence": "pid_max",
+   "why": "PID ceiling"
+  },
+  {
+   "name": "kernel.hung_task_panic",
+   "aliases": [
+    "/proc/sys/kernel/hung_task_panic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hung_task_panic",
+   "why": "hung task panic switch"
+  },
+  {
+   "name": "kernel.softlockup_panic",
+   "aliases": [
+    "/proc/sys/kernel/softlockup_panic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "softlockup_panic",
+   "why": "lockup panic switch"
+  },
+  {
+   "name": "kernel.hardlockup_panic",
+   "aliases": [
+    "/proc/sys/kernel/hardlockup_panic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hardlockup_panic",
+   "why": "lockup panic switch"
+  },
+  {
+   "name": "kernel.sysrq",
+   "aliases": [
+    "/proc/sys/kernel/sysrq"
+   ],
+   "judge": "race",
+   "evidence": "magic sysrq (prose)",
+   "why": "magic SysRq key mask"
+  },
+  {
+   "name": "kernel.sched_util_clamp_max",
+   "aliases": [
+    "/proc/sys/kernel/sched_util_clamp_max"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sched_util_clamp_max",
+   "why": "scheduler utilisation clamp"
+  },
+  {
+   "name": "net.ipv4.tcp_fastopen",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_fastopen"
+   ],
+   "judge": "race",
+   "evidence": "tcp_fastopen",
+   "why": "TCP Fast Open mode"
+  },
+  {
+   "name": "net.ipv4.tcp_challenge_ack_limit",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_challenge_ack_limit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tcp_challenge_ack_limit",
+   "why": "challenge ACK rate limit"
+  },
+  {
+   "name": "net.ipv4.tcp_pacing_ss_ratio",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_pacing_ss_ratio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tcp_pacing_ss_ratio",
+   "why": "TCP pacing slow-start ratio"
+  },
+  {
+   "name": "net.ipv4.tcp_pacing_ca_ratio",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_pacing_ca_ratio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tcp_pacing_ca_ratio",
+   "why": "TCP pacing congestion ratio"
+  },
+  {
+   "name": "net.core.wmem_max",
+   "aliases": [
+    "/proc/sys/net/core/wmem_max"
+   ],
+   "judge": "race",
+   "evidence": "wmem_max",
+   "why": "socket send buffer cap"
+  },
+  {
+   "name": "net.core.rmem_max",
+   "aliases": [
+    "/proc/sys/net/core/rmem_max"
+   ],
+   "judge": "race",
+   "evidence": "rmem_max",
+   "why": "socket receive buffer cap"
+  },
+  {
+   "name": "net.core.optmem_max",
+   "aliases": [
+    "/proc/sys/net/core/optmem_max"
+   ],
+   "judge": "heisenbug",
+   "evidence": "optmem_max",
+   "why": "per-socket option memory cap"
+  },
+  {
+   "name": "net.netfilter.nf_conntrack_max",
+   "aliases": [
+    "/proc/sys/net/netfilter/nf_conntrack_max"
+   ],
+   "judge": "race",
+   "evidence": "nf_conntrack_max",
+   "why": "conntrack table size"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "net.ipv4.tcp_syncookies",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_syncookies"
+   ],
+   "judge": "leak",
+   "evidence": "tcp_syncookies",
+   "why": "feels security-deep, widely known"
+  },
+  {
+   "name": "kernel.sysrq",
+   "aliases": [
+    "/proc/sys/kernel/sysrq"
+   ],
+   "judge": "race",
+   "evidence": "magic sysrq (prose)",
+   "why": "feels arcane, sysadmins all know it"
+  },
+  {
+   "name": "net.ipv4.tcp_fastopen",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_fastopen"
+   ],
+   "judge": "race",
+   "evidence": "tcp_fastopen",
+   "why": "sounds niche, common in tuning guides"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "vm.lowmem_reserve_ratio",
+   "aliases": [
+    "/proc/sys/vm/lowmem_reserve_ratio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lowmem_reserve_ratio",
+   "why": "obscure zone reserve nobody names"
+  },
+  {
+   "name": "vm.min_slab_ratio",
+   "aliases": [
+    "/proc/sys/vm/min_slab_ratio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "min_slab_ratio",
+   "why": "NUMA reclaim knob, delightfully deep"
+  },
+  {
+   "name": "net.ipv4.tcp_pacing_ca_ratio",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_pacing_ca_ratio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tcp_pacing_ca_ratio",
+   "why": "pacing ratio few would recall"
+  }
+ ]
+}

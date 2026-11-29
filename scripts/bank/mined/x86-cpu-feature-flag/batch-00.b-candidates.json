@@ -1,0 +1,359 @@
+{
+ "x86-cpu-feature-flag": [
+  {
+   "name": "MMX",
+   "aliases": [
+    "MMX instruction set"
+   ],
+   "judge": "off-by-one",
+   "evidence": "MMX (instruction set)",
+   "why": "first SIMD extension, well known"
+  },
+  {
+   "name": "SSE",
+   "aliases": [
+    "Streaming SIMD Extensions"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Streaming SIMD Extensions",
+   "why": "SIMD extension flag"
+  },
+  {
+   "name": "SSE2",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "SSE2",
+   "why": "SIMD extension, x86-64 baseline"
+  },
+  {
+   "name": "SSE3",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SSE3",
+   "why": "SIMD extension flag"
+  },
+  {
+   "name": "SSSE3",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SSSE3",
+   "why": "SIMD extension flag"
+  },
+  {
+   "name": "SSE4",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SSE4",
+   "why": "SIMD extension family"
+  },
+  {
+   "name": "AVX",
+   "aliases": [
+    "Advanced Vector Extensions"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Advanced Vector Extensions",
+   "why": "vector extension flag"
+  },
+  {
+   "name": "AVX-512",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AVX-512",
+   "why": "family of AVX-512 subsets"
+  },
+  {
+   "name": "AES-NI",
+   "aliases": [
+    "AES instruction set"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AES instruction set",
+   "why": "crypto accelerator flag"
+  },
+  {
+   "name": "PCLMULQDQ",
+   "aliases": [
+    "CLMUL instruction set"
+   ],
+   "judge": "npe",
+   "evidence": "CLMUL instruction set",
+   "why": "carry-less multiply flag"
+  },
+  {
+   "name": "SHA-NI",
+   "aliases": [
+    "SHA instruction set"
+   ],
+   "judge": "leak",
+   "evidence": "SHA instruction set",
+   "why": "SHA extensions, sha_ni flag"
+  },
+  {
+   "name": "FMA",
+   "aliases": [
+    "FMA instruction set"
+   ],
+   "judge": "npe",
+   "evidence": "FMA instruction set",
+   "why": "fused multiply-add flag"
+  },
+  {
+   "name": "F16C",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F16C",
+   "why": "half-precision conversion flag"
+  },
+  {
+   "name": "XOP",
+   "aliases": [
+    "XOP instruction set"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XOP instruction set",
+   "why": "AMD SIMD extension flag"
+  },
+  {
+   "name": "Extended MMX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Extended MMX",
+   "why": "MMX extension flag"
+  },
+  {
+   "name": "3DNow!",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "3DNow!",
+   "why": "named SIMD flag, famous"
+  },
+  {
+   "name": "BMI",
+   "aliases": [
+    "X86 Bit manipulation instruction set"
+   ],
+   "judge": "npe",
+   "evidence": "X86 Bit manipulation instruction set",
+   "why": "BMI1 and BMI2 family"
+  },
+  {
+   "name": "ADX",
+   "aliases": [
+    "Intel ADX"
+   ],
+   "judge": "race",
+   "evidence": "Intel ADX",
+   "why": "multi-precision add flag"
+  },
+  {
+   "name": "RDRAND",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "RDRAND",
+   "why": "hardware random number flag"
+  },
+  {
+   "name": "SMAP",
+   "aliases": [
+    "Supervisor Mode Access Prevention"
+   ],
+   "judge": "race",
+   "evidence": "Supervisor Mode Access Prevention",
+   "why": "kernel memory protection flag"
+  },
+  {
+   "name": "SGX",
+   "aliases": [
+    "Software Guard Extensions"
+   ],
+   "judge": "leak",
+   "evidence": "Software Guard Extensions",
+   "why": "enclave isolation feature"
+  },
+  {
+   "name": "TSX",
+   "aliases": [
+    "Transactional Synchronization Extensions"
+   ],
+   "judge": "leak",
+   "evidence": "Transactional Synchronization Extensions",
+   "why": "transactional memory feature"
+  },
+  {
+   "name": "TDX",
+   "aliases": [
+    "Trust Domain Extensions"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Trust Domain Extensions",
+   "why": "confidential VM feature"
+  },
+  {
+   "name": "TXT",
+   "aliases": [
+    "Trusted Execution Technology"
+   ],
+   "judge": "race",
+   "evidence": "Trusted Execution Technology",
+   "why": "measured launch feature"
+  },
+  {
+   "name": "MPX",
+   "aliases": [
+    "Intel MPX"
+   ],
+   "judge": "race",
+   "evidence": "Intel MPX",
+   "why": "pointer bounds checking feature"
+  },
+  {
+   "name": "AMX",
+   "aliases": [
+    "Advanced Matrix Extensions"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Advanced Matrix Extensions",
+   "why": "tile matrix extension flag"
+  },
+  {
+   "name": "PAE",
+   "aliases": [
+    "Physical Address Extension"
+   ],
+   "judge": "npe",
+   "evidence": "Physical Address Extension",
+   "why": "36-bit physical addressing flag"
+  },
+  {
+   "name": "PSE-36",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PSE-36",
+   "why": "36-bit page size flag"
+  },
+  {
+   "name": "PSE",
+   "aliases": [
+    "Page Size Extension"
+   ],
+   "judge": "race",
+   "evidence": "Page Size Extension",
+   "why": "large page flag"
+  },
+  {
+   "name": "PAT",
+   "aliases": [
+    "Page attribute table"
+   ],
+   "judge": "race",
+   "evidence": "Page attribute table",
+   "why": "memory type control flag"
+  },
+  {
+   "name": "LA57",
+   "aliases": [
+    "Intel 5-level paging"
+   ],
+   "judge": "race",
+   "evidence": "Intel 5-level paging",
+   "why": "5-level paging flag"
+  },
+  {
+   "name": "SSBD",
+   "aliases": [
+    "Speculative Store Bypass"
+   ],
+   "judge": "race",
+   "evidence": "Speculative Store Bypass",
+   "why": "speculation control flag"
+  },
+  {
+   "name": "Hyper-threading",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hyper-threading",
+   "why": "SMT feature flag"
+  },
+  {
+   "name": "VIA PadLock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VIA PadLock",
+   "why": "VIA crypto and RNG feature set"
+  },
+  {
+   "name": "cldemote",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "cache line demote flag"
+  },
+  {
+   "name": "movdiri",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "direct store instruction flag"
+  },
+  {
+   "name": "waitpkg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "user-mode wait flag"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "3DNow!",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "3DNow!",
+   "why": "dead AMD flag, looks obscure"
+  },
+  {
+   "name": "VIA PadLock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VIA PadLock",
+   "why": "sounds like a lock, feels clever"
+  },
+  {
+   "name": "XOP",
+   "aliases": [
+    "XOP instruction set"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XOP instruction set",
+   "why": "short AMD flag, looks obscure"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "PSE-36",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PSE-36",
+   "why": "delightfully tiny 36-bit page flag"
+  },
+  {
+   "name": "LA57",
+   "aliases": [
+    "Intel 5-level paging"
+   ],
+   "judge": "race",
+   "evidence": "Intel 5-level paging",
+   "why": "five levels of page tables"
+  },
+  {
+   "name": "TXT",
+   "aliases": [
+    "Trusted Execution Technology"
+   ],
+   "judge": "race",
+   "evidence": "Trusted Execution Technology",
+   "why": "measured launch, delightful deep cut"
+  }
+ ]
+}

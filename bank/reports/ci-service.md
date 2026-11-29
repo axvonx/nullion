@@ -1,0 +1,151 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: continuous integration, CI, build.
+
+## ci-service
+
+14 candidates; 5 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Jenkins | 0 | 6 | 21 | 0.80 | npe | counts | off-by-one | — |
+| CircleCI | 0 | 2 | 3 | 0.80 | off-by-one | judge | off-by-one | — |
+| Travis CI | 0 | 15 | 22 | 0.80 | npe | counts | off-by-one | — |
+| CruiseControl | 0 | 2 | 1 | 0.60 | womm | pin | race | — |
+| Semaphore CI | 0 | 0 | 2 | 0.32 | leak | judge | leak | — |
+| AppVeyor | 0 | 0 | 1 | 0.20 | leak | judge | leak | — |
+| Hudson | 0 | 0 | 1 | 0.20 | npe | judge | npe | — |
+| TeamCity ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| AnthillPro | 0 | 0 | 0 | 0.00 | bitflip | pin | race | — |
+| Wercker | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
+| Buildbot ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Apache Continuum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Probo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Vexor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## ci-service
+_Name a continuous integration service_
+
+Works on my machine:
+- [ ] Buildbot
+- [ ] CruiseControl
+- [ ] Wercker
+- [ ] Apache Continuum
+- [ ] Vexor
+- [ ] other: 
+
+Bit Flip:
+- [ ] Apache Continuum
+- [ ] Probo
+- [ ] Vexor
+- [ ] AnthillPro
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 17 |
+| harvest | done | 3 |
+| filter | done | 29 |
+| compare | done | 0 |
+| escalate | done | 18 |
+| merge | done | 12 |
+| obvious | done | 17 |
+| recall | failed | 97 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-28 21:42 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/ci-service.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (AnthillPro; CruiseControl, Wercker): the owner vets them
+- scripts/bank/obvious-draft/ci-service.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 14, pass B kept 14 of 31 harvested lines |
+| obvious coverage | PASS | 7/7 obvious answers accepted |
+| head recall | PASS | 58/59 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: OpenBuildService (design/recall/ci-service-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 13/61 answers have a verified link (21%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
+| answer count | PASS | 61 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 2 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 3 | 3 |
+| Works on my machine | 2 | 0 |
+| Null pointer exception | 8 | 8 |
+| Memory leak | 8 | 8 |
+| Race condition | 13 | 13 |
+| Heisenbug | 26 | 26 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 1.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## ci-service
+_Name a continuous integration service_
+
+Works on my machine:
+- [ ] Buildbot
+- [ ] CruiseControl
+- [ ] Wercker
+- [ ] Apache Continuum
+- [ ] Vexor
+- [ ] other: 
+
+Bit Flip:
+- [ ] Apache Continuum
+- [ ] Probo
+- [ ] Vexor
+- [ ] AnthillPro
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 17 |
+| harvest | done | 3 |
+| filter | done | 29 |
+| compare | done | 0 |
+| escalate | done | 18 |
+| merge | done | 12 |
+| obvious | done | 17 |
+| recall | done | 11 |
+| dupes | done | 0 |
+| links | done | 28 |
+| precision | done | 22 |
+| report | running |  |

@@ -1,0 +1,53 @@
+{
+  "gpu-microarchitecture": [
+    {
+      "name": "Sea Islands",
+      "aliases": ["CIK"],
+      "judge": "heisenbug",
+      "why": "AMD's named GCN 2 generation; the batch's cik, cik_reg and cik_sdma lines are its driver abbreviation (the name Sea Islands itself is from memory, not in the batch)"
+    },
+    {
+      "name": "R500",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named Radeon generation in the scope's R100-R500 range (batch: r500_reg)"
+    },
+    {
+      "name": "CDNA",
+      "aliases": [],
+      "judge": "race",
+      "why": "AMD's compute GPU architecture (batch: CDNA (microarchitecture)); specialists know it, the general public does not"
+    },
+    {
+      "name": "RDNA 4",
+      "aliases": [],
+      "judge": "leak",
+      "why": "fourth RDNA generation (batch: RDNA 4); a distinct generation, not an inflection of RDNA"
+    },
+    {
+      "name": "Adreno",
+      "aliases": [],
+      "judge": "leak",
+      "confidence": "low",
+      "why": "Qualcomm's named mobile GPU family (batch: adreno_gpu, adreno_device); unsure whether the bare family brand counts or only the numbered generations do"
+    },
+    {
+      "name": "Feynman",
+      "aliases": [],
+      "judge": "leak",
+      "why": "announced NVIDIA GPU generation (batch: Feynman (microarchitecture)); pass a said heisenbug and pass b npe, so the middle tier"
+    },
+    {
+      "name": "R420",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Radeon generation in the scope's R100-R500 range (batch: r420, r420d)"
+    },
+    {
+      "name": "R520",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Radeon generation in the scope's R100-R500 range (batch: r520, r520d, rv515)"
+    }
+  ]
+}

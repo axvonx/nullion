@@ -1,0 +1,72 @@
+{
+ "wiki": [
+  "Category:CPU sockets",
+  "Category:X86 architecture",
+  "Category:X86 emulators",
+  "Category:X86 instructions",
+  "Category:X86 microarchitectures",
+  "Category:Transactional memory",
+  "Category:Virtualization"
+ ],
+ "trees": [
+  "kernel",
+  "src/llvm",
+  "src/freebsd"
+ ],
+ "heads": [
+  "feature flag",
+  "feature bit",
+  "extension"
+ ],
+ "covers": {
+  "SIMD and vector extensions": [
+   "Category:X86 instructions",
+   "Category:X86 architecture",
+   "src/llvm",
+   "kernel"
+  ],
+  "Crypto and bit-manipulation accelerators": [
+   "Category:X86 instructions",
+   "src/llvm",
+   "src/freebsd",
+   "kernel"
+  ],
+  "Virtualization": [
+   "Category:Virtualization",
+   "Category:X86 architecture",
+   "kernel",
+   "src/freebsd"
+  ],
+  "Memory protection and isolation": [
+   "Category:X86 architecture",
+   "kernel",
+   "src/freebsd"
+  ],
+  "Interrupts and timers": [
+   "Category:X86 architecture",
+   "Category:X86 microarchitectures",
+   "kernel",
+   "src/freebsd"
+  ],
+  "Transactional memory": [
+   "Category:Transactional memory",
+   "src/llvm"
+  ],
+  "Speculative-execution controls": [
+   "kernel",
+   "src/freebsd",
+   "Category:X86 microarchitectures"
+  ],
+  "Paging and cache control": [
+   "Category:X86 architecture",
+   "Category:X86 instructions",
+   "kernel",
+   "src/freebsd"
+  ]
+ },
+ "context": [
+  "x86",
+  "CPU",
+  "instruction"
+ ]
+}

@@ -1,0 +1,652 @@
+## source: CZ-NIC/bird/proto (dir names)
+aggregator
+babel
+bfd
+bgp
+bmp
+bridge
+evpn
+l3vpn
+mrt
+ospf
+perf
+pipe
+radv
+rip
+rpki
+static
+## source: Wikipedia Category:Routing protocols (article titles)
+Abiding Geocast / Stored Geocast
+Acknowledgement (data networks)
+Ad hoc On-Demand Distance Vector Routing
+Ad hoc wireless distribution service
+Associativity-based routing
+Augmented tree-based routing
+B.A.T.M.A.N.
+Babel (protocol)
+Backhaul Adaptation Protocol
+Border Gateway Multicast Protocol
+Border Gateway Protocol
+CBRP
+Cisco Compatible EXtensions
+Cisco Discovery Protocol
+Cisco Inter-Switch Link
+Collection Tree Protocol
+Constrained Shortest Path First
+DREAM (protocol)
+DSRFLOW
+DYMO
+Destination-Sequenced Distance Vector routing
+Diffusing update algorithm
+Distance Vector Multicast Routing Protocol
+Distance-vector routing protocol
+Dynamic Multipoint Virtual Private Network
+Dynamic Source Routing
+Dynamic Trunking Protocol
+Enhanced Interior Gateway Routing Protocol
+EraMobile
+Etch (protocol)
+ExOR
+Exterior Gateway Protocol
+Exterior gateway protocol
+Fisheye State Routing
+Fuzzy routing
+Gateway Load Balancing Protocol
+Geocast
+Geographic routing
+Greedy Perimeter Stateless Routing in Wireless Networks
+Hazy Sighted Link State Routing Protocol
+Holddown
+Home Network Administration Protocol
+Hot Standby Router Protocol
+IPv6 Routing Protocol for Low-Power and Lossy Networks
+IS-IS
+Interior Gateway Routing Protocol
+Interior gateway protocol
+Interlaken (networking)
+Layer 2 Forwarding Protocol
+Lightweight Extensible Authentication Protocol
+Link-state routing protocol
+Lollipop sequence numbering
+Long Reach Ethernet
+Longest prefix match
+Multicast Source Discovery Protocol
+Multipath On-demand Routing
+Narada multicast protocol
+NetFlow
+Next Hop Resolution Protocol
+ODMRP
+On Demand Routing
+Open Shortest Path First
+Optimized Link State Routing Protocol
+Order One Network Protocol
+Path-vector routing protocol
+Port Aggregation Protocol
+Private Network-to-Network Interface
+Protocol-Independent Multicast
+Resource Public Key Infrastructure
+Route poisoning
+Routing Information Protocol
+Routing protocol
+SCION (Internet architecture)
+Scalable Source Routing
+Skinny Client Control Protocol
+Spatial Reuse Protocol
+Split horizon route advertisement
+TACACS
+Temporally ordered routing algorithm
+Tinc (protocol)
+Topology dissemination based on reverse-path forwarding
+Unidirectional Link Detection
+VLAN Management Policy Server
+VLAN Trunking Protocol
+Vehicular Reactive Routing protocol
+Virtual Router Redundancy Protocol
+Virtual Switch Redundancy Protocol
+Web Cache Communication Protocol
+Wireless Routing Protocol
+ZHLS-GF
+Zone Routing Protocol
+## source: Wikipedia Category:Ad hoc routing protocols (article titles)
+Abiding Geocast / Stored Geocast
+Ad hoc On-Demand Distance Vector Routing
+Ad hoc wireless distribution service
+Associativity-based routing
+Augmented tree-based routing
+B.A.T.M.A.N.
+Babel (protocol)
+CBRP
+DREAM (protocol)
+DSRFLOW
+DYMO
+Destination-Sequenced Distance Vector routing
+Dynamic Source Routing
+EraMobile
+ExOR
+Fisheye State Routing
+Geocast
+Greedy Perimeter Stateless Routing in Wireless Networks
+Hazy Sighted Link State Routing Protocol
+Multipath On-demand Routing
+ODMRP
+Optimized Link State Routing Protocol
+Order One Network Protocol
+Scalable Source Routing
+Temporally ordered routing algorithm
+Topology dissemination based on reverse-path forwarding
+Vehicular Reactive Routing protocol
+Wireless Routing Protocol
+ZHLS-GF
+Zone Routing Protocol
+## source: Wikipedia Category:Cisco protocols (article titles)
+Cisco Compatible EXtensions
+Cisco Discovery Protocol
+Cisco Inter-Switch Link
+Dynamic Multipoint Virtual Private Network
+Dynamic Trunking Protocol
+Enhanced Interior Gateway Routing Protocol
+Etch (protocol)
+Gateway Load Balancing Protocol
+Home Network Administration Protocol
+Hot Standby Router Protocol
+Interior Gateway Routing Protocol
+Interlaken (networking)
+Layer 2 Forwarding Protocol
+Lightweight Extensible Authentication Protocol
+Long Reach Ethernet
+NetFlow
+On Demand Routing
+Port Aggregation Protocol
+Skinny Client Control Protocol
+Spatial Reuse Protocol
+TACACS
+Unidirectional Link Detection
+VLAN Management Policy Server
+VLAN Trunking Protocol
+Web Cache Communication Protocol
+## source: kernel (head nouns: Protocol)
+    72  ip protocol
+    53  int protocol
+    50  transport protocol
+    46  sk_protocol
+    27  network protocol
+    23  add protocol
+    22  skb_protocol
+    22  u8 protocol
+    21  control protocol
+    19  layer protocol
+    18  IPSET_ERR_PROTOCOL
+    18  IPSET_PROTOCOL
+    17  bluetooth protocol
+    17  i2c protocol
+    16  remove protocol
+    16  communication protocol
+    14  inet6_protocol
+    12  sdiag_protocol
+    12  inet6_del_protocol
+    12  inet6_add_protocol
+    12  nfs protocol
+    11  net_protocol
+    11  upper layer protocol
+    11  boot protocol
+    10  socket protocol
+    10  rtm_protocol
+    10  supported protocol
+    10  invalid protocol
+    10  unsupported protocol
+    10  ip_vs_protocol
+     9  set protocol
+     9  tree protocol
+     9  netlink protocol
+     9  wire protocol
+     9  locking protocol
+     8  skb_set_inner_protocol
+     8  spanning tree protocol
+     8  encapsulation protocol
+     8  sctp protocol
+     8  component transport protocol
+     8  inet_add_protocol
+     8  routing protocol
+     8  following protocol
+     8  device protocol
+     7  inner_protocol
+     7  tunnel protocol
+     7  are protocol
+     7  u32 protocol
+     7  transmission control protocol
+     7  xfrm4_protocol
+     7  internet protocol
+     7  management protocol
+     7  tcp protocol
+     7  control_port_protocol
+     7  scsi protocol
+     6  ethernet protocol
+     6  different protocol
+     6  level protocol
+     6  l3 protocol
+     6  l4 protocol
+     6  tag protocol
+     6  vlan protocol
+     6  char protocol
+     6  inet_del_protocol
+     6  xfrm6_protocol
+     6  nfc_protocol
+     6  redundancy protocol
+     6  ir protocol
+     6  kernel protocol
+     6  legacy protocol
+     6  based protocol
+     6  serial protocol
+     6  smbus protocol
+     5  check protocol
+     5  registered protocol
+     5  link protocol
+     5  port protocol
+     5  byte protocol
+     5  ipv6 protocol
+     5  datagram protocol
+     5  register protocol
+     5  udp protocol
+     5  unsigned char protocol
+     5  fc_protocol
+     5  compression protocol
+     5  nfc protocol
+     5  interface protocol
+     5  current protocol
+     5  time protocol
+     5  spi protocol
+     4  return protocol
+     4  bInterfaceProtocol
+     4  raw protocol
+     4  available protocol
+     4  support protocol
+     4  GROUP_PROTOCOL
+     4  LINK_PROTOCOL
+     4  BCAST_PROTOCOL
+     4  old protocol
+     4  perform protocol
+     4  registration protocol
+     4  arp protocol
+     4  ipv4 protocol
+     4  security protocol
+     4  tagging protocol
+     4  tunneling protocol
+     4  hw_protocol
+     4  cache protocol
+     4  generic netlink protocol
+     4  handle protocol
+     4  group management protocol
+     4  icmp protocol
+     4  const u8 protocol
+     4  u protocol
+     4  media redundancy protocol
+     4  payload protocol
+     4  message protocol
+     4  authentication protocol
+     4  nfsv4 protocol
+     4  packet protocol
+     4  nec protocol
+     4  standard protocol
+     4  binary wire protocol
+     4  nlm protocol
+     4  min_protocol
+     4  max_protocol
+     4  cifs_negotiate_protocol
+     4  hid protocol
+     4  precision time protocol
+     4  mem protocol
+     4  usb protocol
+     3  underlying protocol
+     3  access protocol
+     3  response protocol
+     3  see protocol
+     3  manager protocol
+     3  MultiProtocol
+     3  rt_protocol
+     3  TUNNEL_PROTOCOL
+     3  INET_DIAG_PROTOCOL
+     3  skb_network_protocol
+     3  useful protocol
+     3  l4_protocol
+     3  certain protocol
+     3  special protocol
+     3  parse_protocol
+     3  slow protocol
+     3  alert protocol
+     3  dsa_port_set_tag_protocol
+     3  change_tag_protocol
+     3  custom protocol
+     3  supports protocol
+     3  dsa protocol
+     3  tracking protocol
+     3  existing protocol
+     3  unknown protocol
+     3  valid protocol
+     3  connection oriented protocol
+     3  oriented protocol
+     3  rxrpc protocol
+     3  phonet_protocol
+     3  default protocol
+     3  phonet protocol
+     3  labeling protocol
+     3  netlabel protocol
+     3  xfrm protocol
+     3  igmp protocol
+     3  at protocol
+     3  payload compression protocol
+     3  payload_protocol
+     3  mode protocol
+     3  short protocol
+     3  unsigned short protocol
+     3  rdma protocol
+     3  control integrity protocol
+     3  integrity protocol
+     3  nfc digital protocol
+     3  digital protocol
+     3  link layer protocol
+     3  sa_protocol
+     3  transmission protocol
+     3  control port protocol
+     3  remote protocol
+     3  sll_protocol
+     3  controller protocol
+     3  handover protocol
+     3  type protocol
+     3  ppp protocol
+     3  address protocol
+     3  multi protocol
+     3  bDeviceProtocol
+     3  mount protocol
+     3  fuse protocol
+     3  dlm protocol
+     3  witness protocol
+     3  filesystem locking protocol
+     3  negotiated protocol
+     3  ocfs2_locking_protocol
+     3  rpc protocol
+     3  networking protocol
+     3  touchpad protocol
+     3  higher layer protocol
+     3  additional protocol
+     3  implements protocol
+     3  ingress protocol
+     3  dcbx protocol
+     3  implement protocol
+     3  test anything protocol
+     3  anything protocol
+     2  update_socket_protocol
+     2  initialize protocol
+     2  network access protocol
+     2  load protocol
+     2  encapsulated protocol
+     2  d protocol
+     2  sockets protocol
+     2  broadcast manager protocol
+     2  j1939 protocol
+     2  send protocol
+     2  tipc protocol
+     2  validate protocol
+     2  skb protocol
+     2  vlan_get_protocol
+     2  header protocol
+     2  SKF_AD_PROTOCOL
+     2  ip_protocol
+     2  inner protocol
+     2  eth_protocol
+     2  inet protocol
+     2  supporting protocol
+     2  can_checksum_protocol
+     2  stack protocol
+     2  update protocol
+     2  PPP_PROTOCOL
+     2  SO_PROTOCOL
+     2  specified protocol
+     2  entry protocol
+     2  FRA_PROTOCOL
+     2  notify protocol
+     2  NDA_PROTOCOL
+     2  vlan registration protocol
+     2  __vlan_get_protocol
+     2  arbitrary protocol
+     2  IFLA_VLAN_PROTOCOL
+     2  missing required protocol
+     2  ceph_con_v2_reset_protocol
+     2  required protocol
+     2  CEPH_OSDC_PROTOCOL
+     2  CEPH_MONC_PROTOCOL
+     2  CEPH_MDSC_PROTOCOL
+     2  ceph_con_v1_reset_protocol
+     2  IFLA_BR_VLAN_PROTOCOL
+     2  bridge protocol
+     2  vlan_protocol
+     2  completely protocol
+     2  nf_bridge_update_protocol
+     2  reject protocol
+     2  handshake protocol
+     2  switch tag protocol
+     2  connect_tag_protocol
+     2  tag_protocol
+     2  driver protocol
+     2  dsa_tag_protocol
+     2  get_tag_protocol
+     2  unknown realtek protocol
+     2  realtek protocol
+     2  remote control protocol
+     2  ndiag_protocol
+     2  TCA_VLAN_PUSH_VLAN_PROTOCOL
+     2  point tunneling protocol
+     2  routing encapsulation protocol
+     2  connection tracking protocol
+     2  NFT_CT_PROTOCOL
+     2  various protocol
+     2  NFT_META_PROTOCOL
+     2  IPSET_ATTR_PROTOCOL
+     2  IPSET_CMD_PROTOCOL
+     2  another protocol
+     2  unsigned int protocol
+     2  synchronization protocol
+     2  IPVS_SVC_ATTR_PROTOCOL
+     2  eth protocol
+     2  rxrpc network protocol
+     2  phonet pipe protocol
+     2  pipe protocol
+     2  calipso protocol
+     2  generated protocol
+     2  individual protocol
+     2  extract protocol
+     2  pim protocol
+     2  add pim protocol
+     2  current transport protocol
+     2  IP_PROTOCOL
+     2  sdiag_raw_protocol
+     2  address resolution protocol
+     2  resolution protocol
+     2  esp4_protocol
+     2  ret protocol
+     2  ah4_protocol
+     2  generic xfrm protocol
+     2  ipcomp4_protocol
+     2  skip protocol
+     2  nh_protocol
+     2  user datagram protocol
+     2  extended igmp protocol
+     2  gre_del_protocol
+     2  gre_add_protocol
+     2  gre_protocol
+     2  change protocol
+     2  INET_DIAG_REQ_PROTOCOL
+     2  violating protocol
+     2  fib_protocol
+     2  add tcp protocol
+     2  unregister permanent protocol
+     2  base protocol
+     2  wild-card protocol
+     2  lookup_protocol
+     2  override permanent protocol
+     2  permanent protocol
+     2  sets protocol
+     2  inner ip protocol
+     2  acl protocol
+     2  side protocol
+     2  selection protocol
+     2  path selection protocol
+     2  critical protocol
+     2  NL80211_MESH_SETUP_AUTH_PROTOCOL
+     2  WIPHY_FLAG_CONTROL_PORT_PROTOCOL
+     2  nfc initiator protocol
+     2  nfc transport protocol
+     2  initiator protocol
+     2  curr_protocol
+     2  desired protocol
+     2  rf_protocol
+     2  upper protocol
+     2  indicating protocol
+     2  smc protocol
+     2  l2tp protocol
+     2  o payload protocol
+     2  sctp_v6_add_protocol
+     2  sctp_v6_del_protocol
+     2  sctp_protocol
+     2  specify protocol
+     2  final protocol
+     2  ipcomp6_protocol
+     2  esp6_protocol
+     2  ah6_protocol
+     2  unregister protocol
+     2  control message protocol
+     2  ipsec protocol
+     2  added protocol
+     2  spkt_protocol
+     2  IFLA_HSR_PROTOCOL
+     2  note protocol
+     2  values protocol
+     2  arcnet protocol
+     2  rfc1051 protocol
+     2  rfc1201 protocol
+     2  indication protocol
+     2  latency indication protocol
+     2  general protocol
+     2  low-level protocol
+     2  caif protocol
+     2  l2tpv3 protocol
+     2  flow control protocol
+     2  data link protocol
+     2  rc-mm protocol
+     2  remote controller protocol
+     2  sanyo protocol
+     2  cec protocol
+     2  setting protocol
+     2  jvc protocol
+     2  rc5 protocol
+     2  discovery protocol
+     2  layer discovery protocol
+     2  aggregation protocol
+     2  dummy protocol
+     2  proprietary protocol
+     2  application protocol
+     2  tunnelling protocol
+     2  particular protocol
+     2  future protocol
+     2  indicate protocol
+     2  appletalk protocol
+     2  report protocol
+     2  compression control protocol
+     2  printer protocol
+     2  fw protocol
+     2  hw protocol
+     2  hub protocol
+     2  hsmp protocol
+     2  x86 boot protocol
+     2  request protocol
+     2  since protocol
+     2  l protocol
+     2  mountd_protocol
+     2  system protocol
+     2  coherency protocol
+     2  cache coherency protocol
+     2  find protocol
+     2  official nlm protocol
+     2  ci_protocol
+     2  ksmbd_min_protocol
+     2  ksmbd_max_protocol
+     2  bad protocol
+     2  localio protocol
+     2  ocfs2_set_locking_protocol
+     2  fs locking protocol
+     2  max_locking_protocol
+     2  requested locking protocol
+     2  just protocol
+     2  user_dlm_set_locking_protocol
+     2  established protocol
+     2  gdb remote protocol
+     2  controlled protocol
+     2  key-agreement protocol
+     2  upper-layer protocol
+     2  many protocol
+     2  display protocol
+     2  include protocol
+     2  select protocol
+     2  trace protocol
+     2  system trace protocol
+     2  public-standard network protocol
+     2  uefi protocol
+     2  cifs protocol
+     2  smb3 protocol
+     2  sdram protocol
+     2  cxl protocol
+     2  storage protocol
+     2  switch protocol
+     2  EFI_TCG2_PROTOCOL
+     2  follow protocol
+     2  mt protocol
+     2  input protocol
+     2  synchronous serial protocol
+     2  describing protocol
+     2  smbus alert protocol
+     2  can_ucan_protocol
+     2  core protocol
+     2  reliable transport protocol
+     2  independent protocol
+     2  reliable protocol
+     2  indicates protocol
+     2  provide protocol
+     2  parallel redundancy protocol
+     2  contains protocol
+     2  application layer protocol
+     2  message based protocol
+     2  transfer protocol
+     2  multi-frame protocol
+     2  programs protocol
+     2  than protocol
+     2  linux network protocol
+     2  coalesce protocol
+     2  mbim protocol
+     2  bus protocol
+     2  command protocol
+     2  soundwire protocol
+     2  addition protocol
+     2  ssh protocol
+     2  through protocol
+     2  wakeup protocol
+     2  related protocol
+     2  low level protocol
+     2  vmbus protocol
+     2  usbip_protocol
+     2  midi protocol
+     2  default midi protocol
+     2  nnc protocol
+     2  bit boot protocol
+     2  RISCV_EFI_BOOT_PROTOCOL
+     2  remote framebuffer protocol
+     2  framebuffer protocol
+     2  high-level protocol
+     2  hardware protocol
+     2  filesystem protocol
+     2  remote filesystem protocol
+## source: src/freebsd (head nouns: Protocol)
+     2  restrict protocol
+     2  int protocol
+     2  network protocol
+     2  layer protocol
+     2  ss protocol
+## source: src/linux (head nouns: Protocol)

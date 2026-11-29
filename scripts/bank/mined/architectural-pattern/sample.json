@@ -1,0 +1,112 @@
+[
+ {
+  "name": "Model-view-update",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Staged event-driven architecture",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Client-server",
+  "aliases": [
+   "client-server architecture"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Actor model",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Batch sequential",
+  "aliases": [
+   "Batch sequential architecture"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kappa architecture",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Proactor",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Microkernel architecture",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Half-Sync/Half-Async",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Modular monolith",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Model–view–adapter",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Model-View-Intent",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Reactor pattern",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Data mesh",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Microservices",
+  "aliases": [
+   "microservice architecture",
+   "microservices architecture"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Event-driven architecture",
+  "aliases": [
+   "event-driven",
+   "EDA"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Supervisor tree",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tuple space",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Clean architecture",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Implicit invocation",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

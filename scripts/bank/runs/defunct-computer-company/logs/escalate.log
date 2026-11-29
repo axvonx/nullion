@@ -1,0 +1,16 @@
+--- gemini via claude:claude-haiku-5-5 call, 235s, exit 0, prompt 4272 chars, stdout 1786 chars
+tes were the same company spelled two ways across batches (EZchip, Silicon Graphics, MITS, Timex Sinclair, Eckert–Mauchly), so they became 266 unique names. Their aliases are merged into single entries.
+
+Written to:
+- `scripts/bank/mined/defunct-computer-company/resolved-candidates.json` (264 entries, low ones marked `"confidence": "low"`)
+- `scripts/bank/mined/defunct-computer-company/resolved-aliases.json` (`{}`; this is a fresh draft with no tiered answers, so the aliases sit on the candidates)
+
+**Not verified:** I have no shell here, so I could not run `python3 -I -c "import json..."`. I checked the JSON by hand. Please run the validator before the pipeline uses it.
+
+**Decisions to check:**
+- **Networking gear.** I kept network switch, router and hub makers (about 35 entries, such as Chipcom, FORE, Madge, Redback). The scope's "any hardware maker" covers them, but none of its examples or sub-kinds mention networking. If the owner rules it out, those entries should go before approval.
+- **Judges.** Where the two passes disagreed I picked the tier myself, using the scope's examples as the calibration.
+- **Aliases.** I dropped aliases that are English words or near-duplicates: Palm, Tandem, Adage, Acorn, Maxim, Pinnacle, Humane, Phantom, Teletype, Tadpole, Sirius, FORE, Ascend, Prometheus, Information International's "III".
+- **Xilinx, Adaptec, Wyse, Cray.** I kept these under the scope's rule that a company gone into another firm, with its name surviving as a brand, is in.
+
+

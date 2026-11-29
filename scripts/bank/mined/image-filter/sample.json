@@ -1,0 +1,119 @@
+[
+ {
+  "name": "Bayer ordered dithering",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Nearest-neighbour",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "hq2x",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BlurPool",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "anisotropic diffusion",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DexiNed",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Butterworth filter",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Gaussian blur",
+  "aliases": [
+   "Gaussian filter",
+   "Gaussian smoothing",
+   "Gaussian blurring"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Dilation",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Solarise",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Mosaic",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Bilinear",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Vignette",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Kirsch operator",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CLAHE",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Histogram equalization",
+  "aliases": [
+   "histogram equalisation",
+   "equalize hist",
+   "histogram eq",
+   "histogram equalize"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Kuwahara filter",
+  "aliases": [
+   "Kuwahara"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "xBR",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Emboss",
+  "aliases": [
+   "emboss filter",
+   "embossing",
+   "embossing filter"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Laplacian operator",
+  "aliases": [
+   "Laplacian filter"
+  ],
+  "tier": "Memory leak"
+ }
+]

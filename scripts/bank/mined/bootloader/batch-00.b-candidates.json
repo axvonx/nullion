@@ -1,0 +1,192 @@
+{
+ "bootloader": [
+  {
+   "name": "GRUB",
+   "aliases": [
+    "grub2"
+   ],
+   "judge": "off-by-one",
+   "evidence": "sys-boot/grub; grub2 (opensuse, mageia)",
+   "why": "multi-boot PC loader, named product"
+  },
+  {
+   "name": "LILO",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "sys-boot/lilo",
+   "why": "classic Linux PC loader"
+  },
+  {
+   "name": "Syslinux",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "sys-boot/syslinux",
+   "why": "SYSLINUX family boot loader"
+  },
+  {
+   "name": "U-Boot",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "opensuse u-boot; solus no; t2 u-boot",
+   "why": "embedded board loader, named project"
+  },
+  {
+   "name": "Petitboot",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "t2 base/boot petitboot",
+   "why": "OpenPOWER network boot loader"
+  },
+  {
+   "name": "Limine",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "sys-boot/limine",
+   "why": "modern multiboot loader"
+  },
+  {
+   "name": "iPXE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "opensuse ipxe",
+   "why": "network boot loader, named project"
+  },
+  {
+   "name": "ELILO",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sys-boot/elilo; opensuse elilo",
+   "why": "EFI Linux loader, named product"
+  },
+  {
+   "name": "Yaboot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sys-boot/yaboot; t2 yaboot",
+   "why": "PowerPC Linux loader"
+  },
+  {
+   "name": "Quik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t2 base/boot quik",
+   "why": "PowerPC Linux loader, historical"
+  },
+  {
+   "name": "MILO",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sys-boot/milo; t2 milo",
+   "why": "Alpha boot loader, named project"
+  },
+  {
+   "name": "aboot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sys-boot/aboot; t2 aboot",
+   "why": "Alpha firmware-side loader"
+  },
+  {
+   "name": "SILO",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sys-boot/silo; t2 silo",
+   "why": "SPARC Linux loader"
+  },
+  {
+   "name": "rEFInd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sys-boot/refind; mageia refind",
+   "why": "EFI boot manager, named project"
+  },
+  {
+   "name": "PALO",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sys-boot/palo; t2 palo",
+   "why": "PA-RISC Linux loader"
+  },
+  {
+   "name": "Cromwell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sys-boot/cromwell-bin",
+   "why": "Xbox boot loader, named project"
+  },
+  {
+   "name": "ZFSBootMenu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sys-boot/zfsbootmenu",
+   "why": "ZFS-on-root boot loader"
+  },
+  {
+   "name": "m1n1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t2 base/boot m1n1",
+   "why": "Apple Silicon boot loader, niche"
+  },
+  {
+   "name": "arcboot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t2 base/boot arcboot",
+   "why": "ARC-firmware Linux loader, historical"
+  },
+  {
+   "name": "arcload",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t2 base/boot arcload",
+   "why": "ARC-firmware Linux loader, historical"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Cromwell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sys-boot/cromwell-bin",
+   "why": "Xbox loader, clever-sounding pick"
+  },
+  {
+   "name": "Quik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t2 base/boot quik",
+   "why": "PowerPC loader, obscure-feeling"
+  },
+  {
+   "name": "SILO",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sys-boot/silo; t2 silo",
+   "why": "SPARC loader, reached for to seem clever"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "aboot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sys-boot/aboot; t2 aboot",
+   "why": "Alpha loader, delightfully tiny"
+  },
+  {
+   "name": "arcload",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t2 base/boot arcload",
+   "why": "ARC loader, deep historical cut"
+  },
+  {
+   "name": "m1n1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "t2 base/boot m1n1",
+   "why": "Apple Silicon loader, delightful single pick"
+  }
+ ]
+}

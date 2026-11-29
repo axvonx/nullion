@@ -1,0 +1,160 @@
+{
+ "id": "architectural-pattern",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T21:32:32+00:00",
+   "seconds": 45,
+   "finished": "2026-11-28T21:33:17+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T21:33:17+00:00",
+   "seconds": 10,
+   "finished": "2026-11-28T21:33:28+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T21:33:28+00:00",
+   "seconds": 48,
+   "finished": "2026-11-28T21:34:15+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T21:34:15+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:34:15+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T21:34:15+00:00",
+   "seconds": 38,
+   "finished": "2026-11-28T21:34:53+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T21:34:53+00:00",
+   "seconds": 12,
+   "finished": "2026-11-28T21:35:05+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T21:35:05+00:00",
+   "seconds": 15,
+   "finished": "2026-11-28T21:35:20+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T21:37:01+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:37:01+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T21:37:01+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:37:01+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T21:37:01+00:00",
+   "seconds": 28,
+   "finished": "2026-11-28T21:37:29+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T21:37:29+00:00",
+   "seconds": 19,
+   "finished": "2026-11-28T21:37:48+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T21:37:48+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:37:48+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 16, pass B kept 17 of 425 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "8/8 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/architectural-pattern-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "28/68 answers have a verified link (41%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 16/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/architectural-pattern.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Action–domain–responder; Hexagonal architecture, Blackboard): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/architectural-pattern.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 425,
+  "summary": "architectural-pattern: 419 mined lines from 6 sources -> 1 batches in scripts/bank/mined/architectural-pattern"
+ },
+ "filter": [
+  "batch-00.a: 16 kept",
+  "batch-00.b: 17 kept"
+ ],
+ "compare": "architectural-pattern: 14 agreed, 5 disputed (26%) across 1 batches",
+ "escalate": "5 disputes -> 5 kept (2 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "Action–domain–responder",
+  "womm": [
+   "Hexagonal architecture",
+   "Blackboard"
+  ]
+ },
+ "merge": "17 tiered answers, 2 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "architectural-pattern: 7 aliases, 4 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 60,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/architectural-pattern-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "28/68 answers linked across 1 categories",
+  "dropped as broken: {}",
+  "19 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/architectural-pattern.md"
+}

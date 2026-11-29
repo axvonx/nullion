@@ -1,0 +1,40 @@
+--- haiku call, 51s, exit 0, prompt 3843 chars, stdout 8186 chars
+nd metaprogramming", "depth": "deep"},
+{"name": "inductive logic programming", "aliases": ["ILP"], "sub_kind": "logic", "depth": "deep"},
+{"name": "abductive logic programming", "aliases": ["ALP"], "sub_kind": "logic", "depth": "deep"},
+{"name": "concurrent logic programming", "aliases": ["concurrent logic"], "sub_kind": "logic", "depth": "deep"},
+{"name": "functional logic programming", "aliases": ["functional-logic programming", "FLP"], "sub_kind": "logic", "depth": "deep"},
+{"name": "total functional programming", "aliases": ["total functional"], "sub_kind": "functional", "depth": "deep"},
+{"name": "delegation-based programming", "aliases": ["delegation-based object-oriented programming", "delegation"], "sub_kind": "object-oriented", "depth": "deep"},
+{"name": "adaptive object-oriented programming", "aliases": ["adaptive OOP", "adaptive programming"], "sub_kind": "object-oriented", "depth": "deep"},
+{"name": "differentiable programming", "aliases": ["differentiable"], "sub_kind": "research and niche models", "depth": "deep"},
+{"name": "bigraphical programming", "aliases": ["bigraphs", "bigraphical reactive systems"], "sub_kind": "research and niche models", "depth": "deep"},
+{"name": "membrane computing", "aliases": ["P systems", "membrane systems"], "sub_kind": "research and niche models", "depth": "deep"},
+{"name": "chemical programming model", "aliases": ["Gamma formalism", "chemical reaction model", "GAMMA"], "sub_kind": "research and niche models", "depth": "deep"}
+]
+
+
+--- haiku call, 20s, exit 0, prompt 4565 chars, stdout 5168 chars
+ on and which the scope lists under constraint programming."},{"guess": "Kahn process networks", "member": true, "name": "Kahn process networks", "tier": "heisenbug", "why": "Kahn's 1974 named dataflow model, used in stream-processing literature."},{"guess": "synchronous dataflow", "member": true, "name": "synchronous dataflow", "tier": "heisenbug", "why": "A named dataflow model from Lee and Messerschmitt, within the scope's dataflow sub-kind."},{"guess": "data-parallel programming", "member": true, "name": "data-parallel programming", "tier": "leak", "why": "A named style from Hillis and Steele and standard in parallel computing texts."},{"guess": "graph rewriting", "member": true, "name": "graph rewriting", "tier": "heisenbug", "why": "A named model of computation, the graph counterpart of the scope's term rewriting."},{"guess": "reflective programming", "member": false, "name": "reflective programming", "tier": "", "why": "Reflection is a language feature or technique, which the scope puts Out, so it is not a named style of programming."},{"guess": "transformational programming", "member": true, "name": "transformational programming", "tier": "heisenbug", "why": "A named paradigm from Burstall and Darlington and Partsch, based on program transformation."},{"guess": "equational programming", "member": true, "name": "equational programming", "tier": "heisenbug", "why": "A named paradigm based on equational logic, as in OBJ and Maude, within the scope's rewriting family."}]
+
+
+--- haiku call, 12s, exit 0, prompt 4148 chars, stdout 1755 chars
+from examples."},
+{"guess": "abductive logic programming", "member": true, "name": "Abductive logic programming", "tier": "race", "why": "A named extension of logic programming with abduction (Kakas, Kowalski and Toni), described in the literature as its own model."},
+{"guess": "delegation-based programming", "member": false, "name": "delegation-based programming", "tier": "", "why": "Delegation is a mechanism within prototype-based object systems, and I cannot cite a standard paradigm by this name."},
+{"guess": "adaptive object-oriented programming", "member": true, "name": "Adaptive object-oriented programming", "tier": "heisenbug", "why": "Named in Lieberherr's Demeter work (Adaptive Object-Oriented Software) as a style that separates behaviour from class structure."},
+{"guess": "bigraphical programming", "member": true, "name": "Bigraphical programming", "tier": "heisenbug", "why": "Bigraphs are Milner's model of computation, and bigraphical programming languages and reactive systems are named in papers."},
+{"guess": "membrane computing", "member": true, "name": "Membrane computing", "tier": "race", "why": "The established name for Păun's P systems, a natural-computing model of computation with a literature of its own."},
+{"guess": "chemical programming model", "member": true, "name": "Chemical programming model", "tier": "heisenbug", "why": "Banâtre and Le Métayer's chemical reaction model (the Gamma language) is named in the literature as a model of computation."}]
+```
+
+
+--- haiku call, 13s, exit 0, prompt 3998 chars, stdout 552 chars
+[15:15:52] ```json
+[
+  {"guess": "reflective programming", "member": false, "name": "reflective programming", "tier": null, "why": "Reflection is a language feature (a program inspecting and modifying its own structure), which the Out list excludes, not a style of programming."},
+  {"guess": "delegation-based programming", "member": true, "name": "prototype-based programming", "tier": "heisenbug", "why": "Delegation is the mechanism of prototype-based object models (Self, JavaScript), an in-scope sub-kind, so this is a rare alias for it."}
+]
+```
+
+

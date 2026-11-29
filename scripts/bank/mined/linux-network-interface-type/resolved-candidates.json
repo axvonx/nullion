@@ -1,0 +1,70 @@
+{
+  "linux-network-interface-type": [
+    {
+      "name": "virt_wifi",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "virtual wireless device; iplink_virt_wifi in iproute2 (batch-00)"
+    },
+    {
+      "name": "gretap",
+      "aliases": [],
+      "judge": "race",
+      "why": "layer-2 GRE tunnel type named in the scope; memory (no source); link_gre nearby (batch-00)"
+    },
+    {
+      "name": "plip",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "parallel-port IP link protocol with its own interface type, like slip; drivers/net dir plip (batch-00) and Documentation/networking plip"
+    },
+    {
+      "name": "rmnet",
+      "aliases": [],
+      "judge": "race",
+      "why": "Qualcomm multiplexed modem link type; iplink_rmnet in iproute2 (batch-00)"
+    },
+    {
+      "name": "arcnet",
+      "aliases": [],
+      "judge": "race",
+      "why": "token-passing ARCnet link type with its own kernel docs; drivers/net dir arcnet and Documentation/networking arcnet (batch-00). Both disputes (batch-00 race, batch-01 heisenbug) resolved as one entry"
+    },
+    {
+      "name": "fddi",
+      "aliases": [],
+      "judge": "race",
+      "why": "physical link type (fibre ring) with its own kernel driver dir; drivers/net dir fddi and net dir fddi (batch-00)"
+    },
+    {
+      "name": "ieee802154",
+      "aliases": ["mac802154"],
+      "judge": "race",
+      "why": "802.15.4 low-power wireless link type; net dir ieee802154 (batch-00); mac802154 is the kernel's MAC-layer directory name, so an alias"
+    },
+    {
+      "name": "atm",
+      "aliases": [],
+      "judge": "race",
+      "why": "ATM link-layer device type with its own kernel stack; net dir atm (batch-00)"
+    },
+    {
+      "name": "x25",
+      "aliases": [],
+      "judge": "race",
+      "why": "X.25 packet network device type with its own kernel stack; net dir x25 (batch-00)"
+    },
+    {
+      "name": "ip6tnl",
+      "aliases": ["ip6_tunnel"],
+      "judge": "race",
+      "why": "IPv6-in-IPv6 tunnel type; link_ip6tnl in iproute2 (batch-00); ip6_tunnel is the kernel module name, so an alias (batch-01, 10 hits)"
+    },
+    {
+      "name": "phonet",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Nokia phonet link layer with its own interface type and kernel docs; net dir phonet and Documentation/networking phonet (batch-00)"
+    }
+  ]
+}

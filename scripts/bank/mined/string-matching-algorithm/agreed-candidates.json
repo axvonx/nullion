@@ -1,0 +1,113 @@
+{
+ "string-matching-algorithm": [
+  {
+   "name": "Aho-Corasick",
+   "aliases": [
+    "Aho–Corasick algorithm",
+    "Aho-Corasick algorithm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apostolico-Giancarlo",
+   "aliases": [
+    "Apostolico–Giancarlo algorithm",
+    "Apostolico-Giancarlo algorithm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bitap",
+   "aliases": [
+    "Bitap algorithm",
+    "Baeza-Yates-Gonnet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Boyer-Moore",
+   "aliases": [
+    "Boyer–Moore string-search algorithm",
+    "Boyer-Moore search",
+    "Boyer-Moore string-search algorithm",
+    "Boyer-Moore algorithm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Boyer-Moore-Horspool",
+   "aliases": [
+    "Boyer–Moore–Horspool algorithm",
+    "Horspool",
+    "Horspool algorithm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Commentz-Walter",
+   "aliases": [
+    "Commentz-Walter algorithm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Knuth-Morris-Pratt",
+   "aliases": [
+    "Knuth–Morris–Pratt algorithm",
+    "KMP",
+    "Knuth-Morris-Pratt algorithm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Rabin-Karp",
+   "aliases": [
+    "Rabin–Karp algorithm",
+    "Rabin-Karp algorithm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Raita",
+   "aliases": [
+    "Raita algorithm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Two-way string-matching",
+   "aliases": [
+    "Two-way string-matching algorithm",
+    "Two-Way algorithm",
+    "Crochemore-Perrin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zhu-Takaoka",
+   "aliases": [
+    "Zhu–Takaoka string matching algorithm",
+    "Zhu-Takaoka string matching algorithm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FM-index",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ukkonen",
+   "aliases": [
+    "Ukkonen's algorithm",
+    "Ukkonen algorithm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Levenshtein automaton",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

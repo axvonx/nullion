@@ -1,0 +1,45 @@
+drafted scripts/bank/scopes/window-manager.md (LLM draft: the owner vetoes)
+
+== pipeline window-manager: scripts/bank/pipeline.py window-manager
+[window-manager] plan: running...
+[window-manager] plan: done in 75s
+[window-manager] harvest: running...
+[window-manager] harvest: done in 8s
+[window-manager] filter: running...
+  window-manager: batch-00.b: 46 kept
+  window-manager: batch-00.a: 48 kept
+[window-manager] filter: done in 57s
+[window-manager] compare: running...
+[window-manager] compare: done in 0s
+[window-manager] escalate: running...
+[window-manager] escalate: done in 16s
+[window-manager] merge: running...
+[window-manager] merge: done in 8s
+[window-manager] obvious: running...
+[window-manager] obvious: done in 20s
+[window-manager] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 32/59 real probe answers playable (54%); 2 Inbox-only, 25 added to the Inbox; misses: Stumpwm, herbstluftwm, Rectangle, wmii, evilwm, labwc, river, Amethyst, ion3, Qtile, Gala, uwm ... (design/recall/window-manager-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! window-manager: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox window-manager: scripts/bank/promote-inbox.py window-manager
+window-manager: 29 promoted
+29 Inbox lines promoted
+
+== pipeline window-manager (from recall): scripts/bank/pipeline.py window-manager --from recall
+[window-manager] plan: done (skipped)
+[window-manager] harvest: done (skipped)
+[window-manager] filter: done (skipped)
+[window-manager] compare: done (skipped)
+[window-manager] escalate: done (skipped)
+[window-manager] merge: done (skipped)
+[window-manager] obvious: done (skipped)
+[window-manager] recall: running...
+[window-manager] recall: done in 7s
+[window-manager] dupes: running...
+[window-manager] dupes: done in 0s
+[window-manager] links: running...
+[window-manager] links: done in 36s
+[window-manager] precision: running...
+
+PIPELINE FAILED: GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py window-manager` exited 1: window-manager: below 90%; fix the source plan or the filter before approving

@@ -1,0 +1,48 @@
+--- gemini via claude:claude-haiku-5-5 call, 41s, exit 0, prompt 6317 chars, stdout 192 chars
+[20:14:19] 6
+
+I couldn't run the `python3 -I -c "import json;..."` validation because this session has no shell tool. I read the JSON back and it looks well-formed, but it hasn't been parsed.
+
+
+--- haiku call, 41s, exit 0, prompt 13673 chars, stdout 1061 chars
+[20:14:20] {"candidates": {"simd-extension": [{"name": "AVX", "aliases": [], "judge": "off-by-one", "evidence": "disabling avx (kernel)", "why": "core x86 vector extension"}, {"name": "NEON", "aliases": ["Arm NEON", "Advanced SIMD"], "judge": "off-by-one", "evidence": "arm neon (src/llvm); advanced simd extension (kernel)", "why": "Arm Advanced SIMD"}, {"name": "MMX", "aliases": [], "judge": "off-by-one", "evidence": "multimedia extension (kernel)", "why": "original x86 packed-integer extension"}, {"name": "SVE", "aliases": ["Scalable Vector Extension"], "judge": "npe", "evidence": "scalable vector extension (kernel)", "why": "Arm scalable vector extension"}, {"name": "RVV", "aliases": [], "judge": "leak", "evidence": "risc-v vector extension (llvm, kernel)", "why": "RISC-V vector extension"}, {"name": "LSX", "aliases": [], "judge": "heisenbug", "evidence": "loongson simd extension (kernel)", "why": "Loongson SIMD extension, LoongArch LSX"}], "womm_candidates": ["RVV", "SVE", "NEON"], "bitflip_candidates": ["LSX", "RVV", "SVE"]}, "aliases": {}}
+
+
+--- haiku call, 71s, exit 0, prompt 25548 chars, stdout 8136 chars
+": "LoongArch 256-bit vector extension"}, {"name": "SVE", "aliases": [], "judge": "npe", "evidence": "aarch64-sve, arm_sve (gcc aarch64 files)", "why": "Arm scalable vector extension"}, {"name": "SVE2", "aliases": [], "judge": "race", "evidence": "aarch64-sve2 (gcc aarch64 file)", "why": "SVE successor for DSP and media"}, {"name": "NEON", "aliases": [], "judge": "off-by-one", "evidence": "arm_neon, neon (gcc arm files)", "why": "Arm Advanced SIMD extension"}, {"name": "Helium", "aliases": ["MVE"], "judge": "leak", "evidence": "mve, arm_mve (gcc arm files)", "why": "Cortex-M vector extension, MVE"}, {"name": "HVX", "aliases": ["Hexagon HVX"], "judge": "race", "evidence": "HexagonISelLoweringHVX (llvm Hexagon file)", "why": "Qualcomm Hexagon vector extension"}, {"name": "RVV", "aliases": [], "judge": "leak", "evidence": "riscv_vector, riscv-v (gcc riscv files)", "why": "RISC-V V vector extension"}, {"name": "XTheadVector", "aliases": [], "judge": "heisenbug", "evidence": "thead-vector (gcc riscv file)", "why": "T-Head RISC-V vector extension"}, {"name": "Multimedia Acceleration eXtensions", "aliases": [], "judge": "heisenbug", "evidence": "Multimedia Acceleration eXtensions (title)", "why": "HP PA-RISC media extension"}, {"name": "VXE", "aliases": [], "judge": "heisenbug", "evidence": "xsimd_vxe (xsimd arch file)", "why": "IBM z/Architecture vector facility"}], "womm_candidates": ["XOP", "MDMX", "3DNow!"], "bitflip_candidates": ["SSE5", "Extended MMX", "VXE"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 98s, exit 0, prompt 6317 chars, stdout 206 chars
+[20:15:17] 52
+
+Note: I had no shell tool in this session, so I could not run the `json.load` validation on either file. Both files were written by hand and should be checked before the pipeline reads them.
+
+
+--- haiku call, 17s, exit 0, prompt 15459 chars, stdout 107 chars
+[20:17:00] {"candidates": {"simd-extension": []}, "aliases": {"RVV": ["v extension"], "SVE": ["arm sve"]}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 24s, exit 0, prompt 6317 chars, stdout 652 chars
+[20:17:07] 0
+
+Validation not run: I have no shell tool in this session, so I couldn't run the `python3 -I -c "import json..."` check. Both files are short, hand-checked JSON.
+
+- `scripts/bank/mined/simd-extension/batch-01.a-candidates.json`: `{"simd-extension": []}`. No new kinds in the batch qualify. Every SIMD name in it is already in the bank, and the rest are generic words, identifiers, or out-of-scope (SME streaming mode, "scalable matrix extension").
+- `scripts/bank/mined/simd-extension/batch-01.a-aliases.json`: `{"RVV": ["V extension"]}`. The RISC-V spec calls RVV "the V extension", and the batch has `v extension` under kernel and llvm.
+
+
+--- haiku call, 68s, exit 0, prompt 26719 chars, stdout 666 chars
+[20:17:51] {"candidates":{"simd-extension":[{"name":"AVX512-BMM","aliases":["AVX512BMM"],"judge":"heisenbug","evidence":"gcc i386 file: avx512bmmintrin","why":"Intel bit-matrix vector extension"},{"name":"F16C","aliases":[],"judge":"race","evidence":"simde x86 dir: f16c","why":"VEX half-float conversion extension"},{"name":"I8MM","aliases":[],"judge":"heisenbug","evidence":"xsimd arch: xsimd_i8mm_neon64","why":"Arm NEON int8 matrix dot product"},{"name":"Andes Vector Extension","aliases":[],"judge":"heisenbug","evidence":"gcc riscv file: andes-vector","why":"vendor RISC-V vector extension"}]}},"aliases":{"AltiVec":["VMX"],"XTheadVector":["XuanTie vector"]}}
+
+
+!!! attempt 1 rejected: ValueError: reply must be {"candidates": ..., "aliases": ...}
+--- gemini via claude:claude-haiku-5-5 call, 76s, exit 0, prompt 6317 chars, stdout 307 chars
+[20:17:59] 3
+
+I could not run the `json.load` check because this session has no shell tool. I checked both files by reading them, and they are well-formed JSON. The aliases file is `scripts/bank/mined/simd-extension/batch-00.a-aliases.json`, which adds VMX to AltiVec, AdvSIMD to NEON and AVX10.1 to AVX10.
+
+
+--- haiku call, 53s, exit 0, prompt 26871 chars, stdout 470 chars
+[20:18:43] {"candidates": {"simd-extension": [{"name": "F16C", "aliases": [], "judge": "heisenbug", "evidence": "simde x86 f16c directory; packed half-float conversion", "why": "packed half-float conversion extension"}, {"name": "AVX512-BMM", "aliases": [], "judge": "heisenbug", "evidence": "gcc i386 avx512bmmintrin and avx512bmmvlintrin headers", "why": "named AVX-512 subset, bit-matrix multiply"}]}, "aliases": {"AltiVec": ["VMX"], "MMX": ["MMX instruction set"]}}
+
+

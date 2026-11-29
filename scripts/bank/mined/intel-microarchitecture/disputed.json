@@ -1,0 +1,20 @@
+[
+ {
+  "name": "Ice Lake",
+  "a": {
+   "name": "Ice Lake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ice Lake (microprocessor)",
+   "why": "10nm Sunny Cove generation; scope list"
+  },
+  "b": {
+   "name": "Ice Lake",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Ice Lake (microprocessor)",
+   "why": "10nm Intel generation"
+  },
+  "batch": "batch-00.txt"
+ }
+]

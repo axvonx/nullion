@@ -1,0 +1,120 @@
+[
+ {
+  "name": "Long code",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Locally testable code",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Luhn algorithm",
+  "aliases": [
+   "Luhn",
+   "Luhn formula",
+   "Luhn check"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "CRC-10",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Hadamard code",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Reed–Muller code",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Folded Reed–Solomon code",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Polar code",
+  "aliases": [
+   "Polar"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Repetition code",
+  "aliases": [
+   "repetition coding",
+   "repeat code"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Quadratic residue code",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Turbo product code",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Turbo code",
+  "aliases": [
+   "Turbo",
+   "turbo codes",
+   "turbo coding"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Repeat-accumulate code",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CRC-16",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Parity bit",
+  "aliases": [
+   "parity",
+   "parity check",
+   "odd parity",
+   "even parity"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Hermitian code",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lexicographic code",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AN codes",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ternary Golay code",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Delsarte–Goethals code",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

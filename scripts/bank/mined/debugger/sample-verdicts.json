@@ -1,0 +1,102 @@
+{
+ "Turbo Debugger": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named historical source-level debugger (Borland). The scope lists it as a leak-tier example."
+ },
+ "kdb": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real Linux kernel debugger in scope. The scope's examples place kdb in Heisenbug, not Race condition."
+ },
+ "EDB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Linux binary debugger (Evan's Debugger). The edb-debugger alias is its project name. Niche, so Heisenbug fits."
+ },
+ "RenderDoc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named graphics debugger that steps through shaders and inspects GPU state. It sits at the edge of the scope's wording, but it is a debugger by its own name. Race condition suits a specialist audience."
+ },
+ "pyclewn": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Vim front end for gdb, which the scope counts as a front end with its own name. Deep niche tool, so Heisenbug fits."
+ },
+ "DDD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named graphical front end over gdb, in the scope's examples (NPE). The alias Data Display Debugger is its official expansion, not a generic name."
+ },
+ "Edebug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named source-level debugger built into Emacs for Emacs Lisp. Familiar to Emacs users, so Memory leak is plausible."
+ },
+ "Ladebug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Digital UNIX (Compaq/DEC) debugger, historical and deep. Heisenbug fits."
+ },
+ "GUD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Emacs debugger interface (Grand Unified Debugger) that drives gdb and others. Counted by its own name. NPE fits a common Emacs-user tier."
+ },
+ "Xdebug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named PHP debugger, in the scope's examples (NPE). PHP Xdebug is the same program with the language added, so it is an alias."
+ },
+ "HyperDbg": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named hypervisor-based debugger (user and kernel mode), a real project. Deep internals, so Heisenbug fits."
+ },
+ "gdlv": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named GUI front end for Delve and gdb, a real project. Niche, so Heisenbug fits."
+ },
+ "Firebug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Firefox web debugger, in the scope's examples (NPE). firefox-firebug is its package name, so it is an alias."
+ },
+ "Intel Debugger": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel's named debugger product (idb) for Linux and Itanium, documented by Intel. The name is close to generic, so this is a borderline call. Heisenbug fits."
+ },
+ "acid": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Plan 9 debugger (acid language for debugging). Deep niche, so Heisenbug fits. The name is short but it is the program's own name, not an alias."
+ },
+ "CodeView": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named historical Microsoft debugger (CV) for DOS and Windows. Known to Windows and symbol specialists, so Race condition fits."
+ },
+ "Seer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named GUI front end for gdb. Niche, so Heisenbug fits."
+ },
+ "ROCgdb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named AMD gdb fork for GPU debugging, a backend named in its own right. Domain specialists know it, so Memory leak fits."
+ },
+ "gdb-dashboard": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named gdb extension (a layout dashboard for gdb) that the scope counts. Many gdb users know it, so Race condition is too deep. Null pointer exception or Memory leak fits better."
+ },
+ "ugdb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named terminal UI front end for gdb. Niche, so Heisenbug fits."
+ }
+}

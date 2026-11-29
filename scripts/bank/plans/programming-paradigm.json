@@ -1,0 +1,76 @@
+{
+ "heads": [
+  "programming paradigm",
+  "programming model",
+  "computation model",
+  "calculus",
+  "style of programming"
+ ],
+ "trees": [
+  "kernel",
+  "src/cpython",
+  "src/openjdk",
+  "src/rust",
+  "src/postgres",
+  "src/llvm",
+  "src/freebsd"
+ ],
+ "wiki": [
+  "Category:Programming paradigms",
+  "Category:Multi-paradigm programming languages",
+  "Category:Object-oriented programming",
+  "Category:Object-oriented programming languages"
+ ],
+ "covers": {
+  "imperative and procedural": [
+   "Category:Programming paradigms",
+   "src/cpython",
+   "src/llvm"
+  ],
+  "object-oriented": [
+   "Category:Object-oriented programming",
+   "Category:Object-oriented programming languages",
+   "src/openjdk"
+  ],
+  "functional": [
+   "Category:Multi-paradigm programming languages",
+   "Category:Programming paradigms",
+   "src/rust"
+  ],
+  "logic": [
+   "Category:Programming paradigms",
+   "src/postgres"
+  ],
+  "declarative and constraint": [
+   "Category:Programming paradigms",
+   "src/postgres"
+  ],
+  "concurrent and message-passing": [
+   "src/rust",
+   "src/openjdk",
+   "src/freebsd"
+  ],
+  "dataflow and reactive": [
+   "Category:Programming paradigms",
+   "src/llvm"
+  ],
+  "array and stack-based": [
+   "Category:Programming paradigms",
+   "src/cpython"
+  ],
+  "aspect-oriented, generic and metaprogramming": [
+   "src/cpython",
+   "src/llvm",
+   "src/rust"
+  ],
+  "research and niche models": [
+   "Category:Programming paradigms",
+   "Category:Multi-paradigm programming languages",
+   "kernel"
+  ]
+ },
+ "context": [
+  "programming",
+  "computation"
+ ]
+}

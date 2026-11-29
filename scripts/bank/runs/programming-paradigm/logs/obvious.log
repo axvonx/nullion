@@ -1,0 +1,26 @@
+--- haiku call, 16s, exit 0, prompt 5093 chars, stdout 1461 chars
+[15:14:12] ```json
+[
+  {"name": "Object-oriented programming", "aliases": ["OOP", "object oriented", "OO programming"], "tier": "off-by-one"},
+  {"name": "Functional programming", "aliases": ["functional style", "functional"], "tier": "off-by-one"},
+  {"name": "Procedural programming", "aliases": ["procedural"], "tier": "off-by-one"},
+  {"name": "Imperative programming", "aliases": ["imperative"], "tier": "off-by-one"},
+  {"name": "Declarative programming", "aliases": ["declarative"], "tier": "off-by-one"},
+  {"name": "Structured programming", "aliases": ["structured"], "tier": "npe"},
+  {"name": "Logic programming", "aliases": ["logical programming", "logic"], "tier": "npe"},
+  {"name": "Event-driven programming", "aliases": ["event driven", "event driven programming"], "tier": "npe"},
+  {"name": "Reactive programming", "aliases": ["reactive"], "tier": "npe"},
+  {"name": "Stream processing", "aliases": ["stream programming"], "tier": "npe"},
+  {"name": "Dataflow programming", "aliases": ["dataflow"], "tier": "npe"},
+  {"name": "Constraint programming", "aliases": ["constraint"], "tier": "npe"},
+  {"name": "Aspect-oriented programming", "aliases": ["AOP", "aspect oriented"], "tier": "npe"},
+  {"name": "Prototype-based programming", "aliases": ["prototype based", "prototype"], "tier": "npe"},
+  {"name": "Actor model", "aliases": ["actor"], "tier": "npe"},
+  {"name": "Array programming", "aliases": ["array language"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py programming-paradigm  [0s, exit 0]
+programming-paradigm: 18 aliases, 1 new answers, 2 promoted from the Inbox
+

@@ -1,0 +1,162 @@
+{
+ "hardware-description-language": [
+  {
+   "name": "Verilog",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VHDL",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SystemVerilog",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Chisel",
+   "aliases": [
+    "Chisel (programming language)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bluespec",
+   "aliases": [
+    "Bluespec BH"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SystemC",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "MyHDL",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Verilog-A",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Verilog-AMS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "VHDL-AMS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AHDL",
+   "aliases": [
+    "Altera Hardware Description Language"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ABEL",
+   "aliases": [
+    "Advanced Boolean Expression Language"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PALASM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Handel-C",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "SpecC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AHPL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Superlog",
+   "aliases": [
+    "Superlog HDL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ELLA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "SystemC AMS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TL-Verilog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VerilogCSP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ruby HDL",
+   "aliases": [
+    "Ruby (hardware description language)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HILO",
+   "aliases": [
+    "HILO HDL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lola",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Network Definition Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SystemRDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "hardware-description-language": [
+   "hardware description",
+   "HDL",
+   "RTL",
+   "synthesis",
+   "simulation"
+  ]
+ }
+}

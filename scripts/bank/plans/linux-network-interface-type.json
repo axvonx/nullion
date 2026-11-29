@@ -1,0 +1,98 @@
+{
+ "listings": [
+  {
+   "repo": "iproute2/iproute2",
+   "path": "ip",
+   "type": "file"
+  },
+  {
+   "repo": "systemd/systemd",
+   "path": "src/network/netdev",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "drivers/net",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "drivers/net",
+   "type": "dir"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "net",
+   "type": "dir"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "Documentation/networking",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "tunnel",
+  "bridge",
+  "pair",
+  "interface"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/systemd"
+ ],
+ "wiki": [
+  "Category:Interfaces of the Linux kernel",
+  "Category:Linux network-related software"
+ ],
+ "covers": {
+  "physical and wireless": [
+   "iproute2/iproute2/ip",
+   "torvalds/linux/net",
+   "Category:Interfaces of the Linux kernel",
+   "src/linux"
+  ],
+  "loopback and dummy": [
+   "torvalds/linux/drivers/net",
+   "systemd/systemd/src/network/netdev",
+   "iproute2/iproute2/ip"
+  ],
+  "virtual switching and bonding": [
+   "torvalds/linux/net",
+   "systemd/systemd/src/network/netdev",
+   "iproute2/iproute2/ip",
+   "torvalds/linux/Documentation/networking"
+  ],
+  "virtual pairs and containers": [
+   "torvalds/linux/drivers/net",
+   "iproute2/iproute2/ip",
+   "systemd/systemd/src/network/netdev"
+  ],
+  "tunnels and encapsulation": [
+   "torvalds/linux/Documentation/networking",
+   "iproute2/iproute2/ip",
+   "systemd/systemd/src/network/netdev",
+   "torvalds/linux/drivers/net"
+  ],
+  "user-space attached": [
+   "torvalds/linux/drivers/net",
+   "systemd/systemd/src/network/netdev",
+   "kernel"
+  ],
+  "security and filtering": [
+   "iproute2/iproute2/ip",
+   "systemd/systemd/src/network/netdev",
+   "torvalds/linux/drivers/net"
+  ],
+  "routing and monitoring": [
+   "iproute2/iproute2/ip",
+   "systemd/systemd/src/network/netdev",
+   "torvalds/linux/drivers/net",
+   "Category:Linux network-related software"
+  ]
+ },
+ "context": [
+  "network"
+ ]
+}

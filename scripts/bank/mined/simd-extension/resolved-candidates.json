@@ -1,0 +1,35 @@
+{
+  "simd-extension": [
+    {
+      "name": "SSE4A",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "AMD's own SSE4a extension (EXTRQ/INSERTQ), a named member of the SSE family; no batch line names it, and its bit-field moves on the low 64 bits of XMM are borderline for the packed-data test, so a person should decide"
+    },
+    {
+      "name": "AVX10.2",
+      "aliases": [],
+      "judge": "race",
+      "why": "Versioned AVX10 ISA with its own CPUID bits and compiler flag, named separately from AVX10.1 (batch: avx10_2bf16intrin and the avx10_2 headers); the scope lists AVX10 and its named subsets"
+    },
+    {
+      "name": "I8MM",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Arm's FEAT_I8MM int8 matrix-multiply instructions on NEON vector registers (batch: xsimd_i8mm_neon64); a NEON subset like AVX-VNNI, not a separate matrix unit like SME, so it is in"
+    },
+    {
+      "name": "F16C",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Packed half-float conversion extension on XMM/YMM registers with its own CPUID feature (batch: f16cintrin, simde x86 f16c); packed data on wide registers, not scalar-only"
+    },
+    {
+      "name": "AVX512-BMM",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named AVX-512 subset, bit-matrix multiply (batch: avx512bmmintrin and avx512bmmvlintrin headers); a vector-register subset, the same kind as AVX512-VNNI, not a matrix tile unit"
+    }
+  ]
+}

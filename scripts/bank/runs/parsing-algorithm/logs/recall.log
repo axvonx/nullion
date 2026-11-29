@@ -1,0 +1,26 @@
+--- haiku call, 53s, exit 0, prompt 3687 chars, stdout 5113 chars
+name": "Valiant's algorithm", "aliases": ["Valiant parsing", "Valiant's parser"], "sub_kind": "general context-free", "depth": "deep"},
+{"name": "Frost-Hafiz-Callaghan parsing", "aliases": ["FHC parsing", "Frost-Hafiz-Callaghan parser combinators"], "sub_kind": "general context-free", "depth": "deep"},
+{"name": "Kasami's algorithm", "aliases": ["Kasami", "Kasami parsing"], "sub_kind": "other named designs", "depth": "deep"},
+{"name": "Parsing with derivatives", "aliases": ["Brzozowski derivatives", "derivative parsing"], "sub_kind": "other named designs", "depth": "deep"},
+{"name": "Bounded-context parsing", "aliases": ["bounded context", "BC parsing"], "sub_kind": "other named designs", "depth": "deep"},
+{"name": "Augmented transition network parsing", "aliases": ["ATN", "augmented transition network"], "sub_kind": "other named designs", "depth": "deep"},
+{"name": "Pager's LR(1) algorithm", "aliases": ["Pager's algorithm", "minimal LR(1)"], "sub_kind": "bottom-up (LR)", "depth": "deep"},
+{"name": "IELR(1) parsing", "aliases": ["IELR", "IELR(1)"], "sub_kind": "bottom-up (LR)", "depth": "deep"},
+{"name": "LR-regular parsing", "aliases": ["LR-regular", "LRR"], "sub_kind": "bottom-up (LR)", "depth": "deep"}
+]
+```
+
+This is 37 entries (15 common, 10 mid, 12 deep), not the 60 you asked for. I could not find 60 distinct named parsing algorithms that pass the scope's In rules; padding the list would have meant duplicate answers under other names, which the bank rejects at load time.
+
+
+--- haiku call, 17s, exit 0, prompt 4229 chars, stdout 4042 chars
+": "Kasami's algorithm", "member": true, "name": "Kasami's algorithm", "tier": "race", "why": "Kasami's CYK-style general context-free parsing algorithm (1965), per the scope."},
+{"guess": "Parsing with derivatives", "member": true, "name": "Parsing with derivatives", "tier": "race", "why": "Brzozowski-derivative-based parsing for context-free grammars (Might, Darais and Spiewak, 2011)."},
+{"guess": "Bounded-context parsing", "member": true, "name": "Bounded-context parsing", "tier": "heisenbug", "why": "Floyd's bounded-context grammars and parsing method (1964), a named LR-family technique."},
+{"guess": "Augmented transition network parsing", "member": true, "name": "Augmented transition network parsing", "tier": "heisenbug", "why": "Woods' ATN parser design (1970), a named recursive parsing method in NLP literature; it is also a formalism, so this is a borderline call."},
+{"guess": "Pager's LR(1) algorithm", "member": true, "name": "Pager's LR(1) algorithm", "tier": "heisenbug", "why": "Pager's 1977 method for building compact LR(1) tables, named after its author in the literature."},
+{"guess": "IELR(1) parsing", "member": true, "name": "IELR(1) parsing", "tier": "race", "why": "Denny and Malloy's (2010) IELR(1) table construction, used in Bison and named in its documentation."},
+{"guess": "LR-regular parsing", "member": true, "name": "LR-regular parsing", "tier": "heisenbug", "why": "Named in the scope's own list, and a standard LR-family class (Culik and Cohen, 1973)."}]
+
+

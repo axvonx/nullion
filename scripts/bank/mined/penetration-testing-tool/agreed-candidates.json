@@ -1,0 +1,56 @@
+{
+ "penetration-testing-tool": [
+  {
+   "name": "Metasploit",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nmap",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nikto",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Mimikatz",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Impacket",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ZMap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "American Fuzzy Lop",
+   "aliases": [
+    "AFL"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Syzkaller",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OneFuzz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Garak",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+## source: fortra/impacket/examples (file names)
+CheckLDAPStatus
+DumpNTLMInfo
+Get-GPPPassword
+GetADComputers
+GetADUsers
+GetLAPSPassword
+GetNPUsers
+GetUserSPNs
+addcomputer
+atexec
+attrib
+badsuccessor
+changepasswd
+checkMSSQLStatus
+dacledit
+dcomexec
+describeTicket
+dpapi
+dpapidump
+esentutl
+exchanger
+filetime
+findDelegation
+getArch
+getPac
+getST
+getTGT
+goldenPac
+karmaSMB
+keylistattack
+kintercept
+lookupsid
+machine_role
+mimikatz
+mqtt_check
+mssqlclient
+mssqlinstance
+net
+netview
+ntfs-read
+ntlmrelayx
+owneredit
+ping
+ping6
+psexec
+raiseChild
+rbcd
+rdp_check
+reg
+registry-read
+regsecrets
+rpcdump
+rpcmap
+sambaPipe
+samedit
+samrdump
+secretsdump
+services
+smbclient
+smbexec
+smbserver
+sniff
+sniffer
+split
+ticketConverter
+ticketer
+tstool
+wmiexec
+wmipersist
+wmiquery
+## source: Wikipedia Category:Security testing tools (article titles)
+American Fuzzy Lop (software)
+BlackArch
+Code sanitizer
+Garak (software)
+Jtest
+Metasploit
+Nikto (vulnerability scanner)
+Nmap
+OneFuzz
+Parasoft C/C++test
+SOAtest
+Syzkaller
+ZMap (software)
+## source: kernel (head nouns: scanner, fuzzer, cracker, sniffer, toolkit, framework)
+    11  testing framework
+    11  regulator framework
+    11  driver framework
+    10  device framework
+     8  common framework
+     8  cec framework
+     8  clock framework
+     8  core framework
+     7  provides framework
+     7  media framework
+     6  netfilter framework
+     6  management framework
+     6  unit testing framework
+     6  endpoint framework
+     6  pci endpoint framework
+     6  thermal framework
+     5  iio framework
+     4  vfio framework
+     4  common clock framework
+     4  power management framework
+     4  kernel framework
+     4  control framework
+     4  test framework
+     4  phy framework
+     4  generic phy framework
+     4  kunit framework
+     3  mediated device framework
+     3  inode scanner
+     3  decompressor framework
+     3  ftrace framework
+     3  em framework
+     3  opp framework
+     3  lsm framework
+     3  bus framework
+     3  pin framework
+     3  cec pin framework
+     3  dma engine framework
+     3  engine framework
+     3  gpio framework
+     3  v4l2 framework
+     3  alternatives framework
+     3  kunit test framework
+     2  PARPORT_CLASS_SCANNER
+     2  legacy clock framework
+     2  allocation framework
+     2  simple allocation framework
+     2  compaction scanner
+     2  free scanner
+     2  migration scanner
+     2  across scanner
+     2  accounting framework
+     2  scheduling framework
+     2  blk-mq scheduling framework
+     2  pm framework
+     2  runtime pm framework
+     2  qos framework
+     2  pm qos framework
+     2  level framework
+     2  notifier framework
+     2  multimedia framework
+     2  sharing framework
+     2  buffer sharing framework
+     2  tell framework
+     2  libraries toolkit
+     2  scanner scanner
+     2  kselftest framework
+     2  security framework
+     2  standard regulator framework
+     2  provide framework
+     2  userspace driver framework
+     2  vfio driver framework
+     2  kernel clock framework
+     2  controller framework
+     2  pwm framework
+     2  unified framework
+     2  though framework
+     2  uio framework
+     2  tells framework
+     2  hte framework
+     2  dmaengine framework
+     2  usb framework
+     2  fpga framework
+     2  media core framework
+     2  composite framework
+     2  watchdog framework
+     2  mdev framework
+     2  call interposition framework
+     2  interposition framework
+     2  o framework
+     2  um framework
+     2  un framework
+     2  fault injection framework
+     2  injection framework
+## source: src/freebsd (head nouns: scanner, fuzzer, cracker, sniffer, toolkit, framework)
+    14  nm framework
+     5  support framework
+     5  cryptographic framework
+     3  mac framework
+     3  pp framework
+     2  nd framework
+     2  new-bus framework
+     2  kernel test framework
+     2  test framework
+     2  provides framework
+     2  geom framework
+     2  trustedbsd mac framework
+## source: src/linux (head nouns: scanner, fuzzer, cracker, sniffer, toolkit, framework)

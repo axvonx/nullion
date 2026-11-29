@@ -1,0 +1,86 @@
+{
+ "ci-service": [
+  {
+   "name": "Jenkins",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CircleCI",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Travis CI",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TeamCity",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AppVeyor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hudson",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CruiseControl",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "AnthillPro",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Wercker",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Buildbot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apache Continuum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Probo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vexor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Semaphore CI",
+   "aliases": [
+    "Semaphore"
+   ],
+   "judge": "leak"
+  }
+ ],
+ "_context": {
+  "ci-service": [
+   "continuous integration",
+   "CI",
+   "build"
+  ]
+ }
+}

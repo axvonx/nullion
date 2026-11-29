@@ -1,0 +1,98 @@
+[
+ {
+  "name": "SSE2",
+  "aliases": [
+   "SSE 2"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AVX2",
+  "aliases": [
+   "AVX 2"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AVX-512",
+  "aliases": [
+   "AVX 512"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "POPCNT",
+  "aliases": [
+   "population count"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AES-NI",
+  "aliases": [
+   "AES",
+   "AES instructions"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "NX bit",
+  "aliases": [
+   "no-execute",
+   "XD bit"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SMEP",
+  "aliases": [
+   "Supervisor Mode Execution Prevention"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SMAP",
+  "aliases": [
+   "Supervisor Mode Access Prevention"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VMX",
+  "aliases": [
+   "VT-x",
+   "Intel VT-x"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SVM",
+  "aliases": [
+   "AMD-V",
+   "AMD V"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TSX",
+  "aliases": [
+   "Intel TSX",
+   "RTM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SHA-NI",
+  "aliases": [
+   "SHA extensions"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SGX",
+  "aliases": [
+   "Software Guard Extensions"
+  ],
+  "tier": "npe"
+ }
+]

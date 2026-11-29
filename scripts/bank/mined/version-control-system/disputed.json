@@ -1,0 +1,88 @@
+[
+ {
+  "name": "Vault",
+  "a": {
+   "name": "Vault",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vault (version control system) (Wikipedia Category:Proprietary version control systems)",
+   "why": "named version control system product"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PTC Integrity",
+  "a": {
+   "name": "PTC Integrity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PTC Integrity (Wikipedia Category:Version control systems)",
+   "why": "PTC's configuration-management and VCS product"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rational Synergy",
+  "a": {
+   "name": "Rational Synergy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rational Synergy (Wikipedia Category:Version control systems)",
+   "why": "IBM Rational's configuration-management VCS"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Distributed Concurrent Versions System",
+  "a": {
+   "name": "Distributed Concurrent Versions System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Distributed Concurrent Versions System (Wikipedia Category:Concurrent Versions System)",
+   "why": "distributed extension built on CVS"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Code Co-op",
+  "a": {
+   "name": "Code Co-op",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code Co-op (Wikipedia Category:Distributed version control systems)",
+   "why": "Windows distributed VCS product"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AccuRev",
+  "a": null,
+  "b": {
+   "name": "AccuRev",
+   "aliases": [
+    "AccuRev SCM"
+   ],
+   "judge": "race",
+   "evidence": "AccuRev SCM (Wikipedia Category:Proprietary version control systems)",
+   "why": "Commercial system, specialist-known"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SourceGear Vault",
+  "a": null,
+  "b": {
+   "name": "SourceGear Vault",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vault (version control system) (Wikipedia)",
+   "why": "Commercial system, specialist-known"
+  },
+  "batch": "batch-00.txt"
+ }
+]

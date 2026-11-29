@@ -1,0 +1,315 @@
+{
+ "programming-paradigm": [
+  {
+   "name": "Functional programming",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia paradigms category: Functional programming",
+   "why": "core functional style"
+  },
+  {
+   "name": "Object-oriented programming",
+   "aliases": [
+    "OOP",
+    "Object-oriented"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia paradigms category: Object-oriented programming",
+   "why": "core OO style"
+  },
+  {
+   "name": "Imperative programming",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia paradigms category: Imperative programming",
+   "why": "core imperative style"
+  },
+  {
+   "name": "Declarative programming",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia paradigms category: Declarative programming",
+   "why": "named style, widely taught"
+  },
+  {
+   "name": "Procedural programming",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia paradigms category: Procedural programming",
+   "why": "named style, widely taught"
+  },
+  {
+   "name": "Structured programming",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia paradigms category: Structured programming",
+   "why": "textbook style"
+  },
+  {
+   "name": "Reactive programming",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia paradigms category: Reactive programming",
+   "why": "named style, widely known"
+  },
+  {
+   "name": "Dataflow programming",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia paradigms category: Dataflow programming",
+   "why": "named model, known to many"
+  },
+  {
+   "name": "Event-driven programming",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia paradigms category: Event-driven programming",
+   "why": "common named style"
+  },
+  {
+   "name": "Array programming",
+   "aliases": [
+    "Array-oriented"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia paradigms category: Array programming",
+   "why": "APL and J style"
+  },
+  {
+   "name": "Literate programming",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia paradigms category: Literate programming",
+   "why": "Knuth's named style"
+  },
+  {
+   "name": "Logic programming",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia paradigms category: Logic programming",
+   "why": "Prolog-family model"
+  },
+  {
+   "name": "Constraint programming",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia paradigms category: Constraint programming",
+   "why": "named model in CP"
+  },
+  {
+   "name": "Aspect-oriented programming",
+   "aliases": [
+    "Aspect-oriented"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia paradigms category: Aspect-oriented programming",
+   "why": "named paradigm, AspectJ basis"
+  },
+  {
+   "name": "Multi-stage programming",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia paradigms category: Multi-stage programming",
+   "why": "research model"
+  },
+  {
+   "name": "Generic programming",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia paradigms category: Generic programming",
+   "why": "STL-style model"
+  },
+  {
+   "name": "Metaprogramming",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia paradigms category: Metaprogramming",
+   "why": "named style, broad"
+  },
+  {
+   "name": "Stack-oriented programming",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia paradigms category: Stack-oriented programming",
+   "why": "Forth-style model"
+  },
+  {
+   "name": "Prototype-based programming",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia OOP category: Prototype-based programming",
+   "why": "Self and JavaScript model"
+  },
+  {
+   "name": "Concurrent logic programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia paradigms category: Concurrent logic programming",
+   "why": "named concurrent model"
+  },
+  {
+   "name": "Concurrent constraint logic programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia paradigms category: Concurrent constraint logic programming",
+   "why": "named concurrent model"
+  },
+  {
+   "name": "Concurrent object-oriented programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia OOP category: Concurrent object-oriented programming",
+   "why": "named combined model"
+  },
+  {
+   "name": "Process-oriented programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia paradigms category: Process-oriented programming",
+   "why": "named concurrent model"
+  },
+  {
+   "name": "Flow-based programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia paradigms category: Flow-based programming",
+   "why": "named dataflow model"
+  },
+  {
+   "name": "Functional logic programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia paradigms category: Functional logic programming",
+   "why": "named hybrid model"
+  },
+  {
+   "name": "Probabilistic programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia paradigms category: Probabilistic programming",
+   "why": "named ML model"
+  },
+  {
+   "name": "Symbolic programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia paradigms category: Symbolic programming",
+   "why": "named Lisp-era model"
+  },
+  {
+   "name": "Inductive programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia paradigms category: Inductive programming",
+   "why": "named synthesis model"
+  },
+  {
+   "name": "Language-oriented programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia paradigms category: Language-oriented programming",
+   "why": "named model, specialist use"
+  },
+  {
+   "name": "Feature-oriented programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia paradigms category: Feature-oriented programming",
+   "why": "named product-line model"
+  },
+  {
+   "name": "Multitier programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia paradigms category: Multitier programming",
+   "why": "named distributed model"
+  },
+  {
+   "name": "Differentiable programming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia paradigms category: Differentiable programming",
+   "why": "named ML model"
+  },
+  {
+   "name": "Choreographic programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia paradigms category: Choreographic programming",
+   "why": "research process model"
+  },
+  {
+   "name": "Subject-oriented programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia OOP category: Subject-oriented programming",
+   "why": "IBM research model"
+  },
+  {
+   "name": "Role-oriented programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia paradigms category: Role-oriented programming",
+   "why": "research OO variant"
+  },
+  {
+   "name": "Probabilistic logic programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia paradigms category: Probabilistic logic programming",
+   "why": "ProbLog-family research model"
+  },
+  {
+   "name": "Set theoretic programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia paradigms category: Set theoretic programming",
+   "why": "niche declarative model"
+  },
+  {
+   "name": "Nondeterministic programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia paradigms category: Nondeterministic programming",
+   "why": "niche model"
+  },
+  {
+   "name": "Automata-based programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia paradigms category: Automata-based programming",
+   "why": "Shalyto's niche model"
+  },
+  {
+   "name": "Invariant-based programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia paradigms category: Invariant-based programming",
+   "why": "niche research model"
+  },
+  {
+   "name": "Quantum programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia paradigms category: Quantum programming",
+   "why": "quantum computing model"
+  },
+  {
+   "name": "Macroprogramming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia paradigms category: Macroprogramming",
+   "why": "niche model"
+  }
+ ],
+ "womm_candidates": [
+  "Literate programming",
+  "Stack-oriented programming",
+  "Array programming"
+ ],
+ "bitflip_candidates": [
+  "Nondeterministic programming",
+  "Automata-based programming",
+  "Set theoretic programming"
+ ]
+}

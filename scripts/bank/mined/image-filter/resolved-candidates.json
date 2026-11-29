@@ -1,0 +1,35 @@
+{
+  "image-filter": [
+    {
+      "name": "Guided filter",
+      "aliases": [],
+      "judge": "leak",
+      "why": "named edge-preserving filter (He et al.); kornia ships guided.py. Both passes name it, differing only by case, so one entry."
+    },
+    {
+      "name": "Laplacian operator",
+      "aliases": ["Laplacian filter"],
+      "judge": "leak",
+      "why": "named second-derivative edge kernel; kornia laplacian.py. Pass a's name and pass b's name are the same kernel, so the second is an alias."
+    },
+    {
+      "name": "Motion blur",
+      "aliases": [],
+      "judge": "npe",
+      "confidence": "low",
+      "why": "named directional blur effect (a standard toolkit filter, e.g. GIMP and Photoshop), but the name is two generic words and the only source is kornia motion.py. Unsure it passes the no-generic-words rule, so it goes to the Inbox."
+    },
+    {
+      "name": "DexiNed",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named learned edge detector from a paper (Soria et al.); kornia dexined.py. Deep specialist name."
+    },
+    {
+      "name": "Wiener filter",
+      "aliases": [],
+      "judge": "leak",
+      "why": "named denoising filter listed in the scope's denoising sub-kinds. The batch has only the line 'Generalized Wiener filter' (Wikipedia Category:Filters); the plain name is kept from the scope, with no alias added because the generalised form may be a distinct article."
+    }
+  ]
+}

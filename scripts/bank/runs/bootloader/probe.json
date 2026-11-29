@@ -1,0 +1,522 @@
+[
+ {
+  "name": "GRUB",
+  "aliases": [
+   "GRUB 2",
+   "grub2",
+   "GNU GRUB"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "common"
+ },
+ {
+  "name": "LILO",
+  "aliases": [
+   "Linux Loader",
+   "lilo"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Boot Manager",
+  "aliases": [
+   "bootmgr",
+   "BOOTMGR",
+   "Windows bootmgr"
+  ],
+  "sub_kind": "Windows and Apple loaders",
+  "depth": "common"
+ },
+ {
+  "name": "systemd-boot",
+  "aliases": [
+   "sd-boot",
+   "gummiboot",
+   "systemd boot"
+  ],
+  "sub_kind": "Lightweight PC boot managers",
+  "depth": "common"
+ },
+ {
+  "name": "U-Boot",
+  "aliases": [
+   "Das U-Boot",
+   "uboot",
+   "u-boot"
+  ],
+  "sub_kind": "Embedded and board loaders",
+  "depth": "common"
+ },
+ {
+  "name": "SYSLINUX",
+  "aliases": [
+   "syslinux"
+  ],
+  "sub_kind": "Lightweight PC boot managers",
+  "depth": "common"
+ },
+ {
+  "name": "extlinux",
+  "aliases": [
+   "EXTLINUX"
+  ],
+  "sub_kind": "Lightweight PC boot managers",
+  "depth": "common"
+ },
+ {
+  "name": "PXELINUX",
+  "aliases": [
+   "pxelinux"
+  ],
+  "sub_kind": "Network loaders",
+  "depth": "common"
+ },
+ {
+  "name": "iPXE",
+  "aliases": [
+   "ipxe",
+   "gPXE"
+  ],
+  "sub_kind": "Network loaders",
+  "depth": "common"
+ },
+ {
+  "name": "rEFInd",
+  "aliases": [
+   "refind"
+  ],
+  "sub_kind": "Lightweight PC boot managers",
+  "depth": "common"
+ },
+ {
+  "name": "NTLDR",
+  "aliases": [
+   "ntldr",
+   "NT loader",
+   "NT OS Loader"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "common"
+ },
+ {
+  "name": "Clover",
+  "aliases": [
+   "Clover EFI",
+   "CloverEFI"
+  ],
+  "sub_kind": "Lightweight PC boot managers",
+  "depth": "common"
+ },
+ {
+  "name": "OpenCore",
+  "aliases": [
+   "OpenCore Legacy",
+   "opencore"
+  ],
+  "sub_kind": "Lightweight PC boot managers",
+  "depth": "common"
+ },
+ {
+  "name": "Limine",
+  "aliases": [
+   "limine"
+  ],
+  "sub_kind": "Lightweight PC boot managers",
+  "depth": "common"
+ },
+ {
+  "name": "isolinux",
+  "aliases": [
+   "ISOLINUX"
+  ],
+  "sub_kind": "Lightweight PC boot managers",
+  "depth": "common"
+ },
+ {
+  "name": "GRUB Legacy",
+  "aliases": [
+   "GRUB 0.97",
+   "grub legacy"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "boot.efi",
+  "aliases": [
+   "Apple boot.efi",
+   "macOS boot.efi"
+  ],
+  "sub_kind": "Windows and Apple loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "BOOTX",
+  "aliases": [
+   "BootX",
+   "Mac OS BootX"
+  ],
+  "sub_kind": "Windows and Apple loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "barebox",
+  "aliases": [
+   "Barebox"
+  ],
+  "sub_kind": "Embedded and board loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "Chameleon",
+  "aliases": [
+   "Chameleon bootloader",
+   "Chameleon boot loader"
+  ],
+  "sub_kind": "Windows and Apple loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "Yaboot",
+  "aliases": [
+   "yaboot"
+  ],
+  "sub_kind": "Vendor and historical loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "ELILO",
+  "aliases": [
+   "elilo",
+   "EFI LILO"
+  ],
+  "sub_kind": "Vendor and historical loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "Etherboot",
+  "aliases": [
+   "etherboot"
+  ],
+  "sub_kind": "Network loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "RedBoot",
+  "aliases": [
+   "Red Boot",
+   "redboot"
+  ],
+  "sub_kind": "Embedded and board loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "rEFIt",
+  "aliases": [
+   "refit"
+  ],
+  "sub_kind": "Lightweight PC boot managers",
+  "depth": "mid"
+ },
+ {
+  "name": "boot2",
+  "aliases": [
+   "FreeBSD boot2"
+  ],
+  "sub_kind": "Named boot stages",
+  "depth": "mid"
+ },
+ {
+  "name": "Petitboot",
+  "aliases": [
+   "petitboot"
+  ],
+  "sub_kind": "Vendor and historical loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "SILO",
+  "aliases": [
+   "silo",
+   "SPARC Linux loader"
+  ],
+  "sub_kind": "Vendor and historical loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "Quik",
+  "aliases": [
+   "QUIK"
+  ],
+  "sub_kind": "Vendor and historical loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "MILO",
+  "aliases": [
+   "milo"
+  ],
+  "sub_kind": "Vendor and historical loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "aboot",
+  "aliases": [
+   "Alpha aboot"
+  ],
+  "sub_kind": "Vendor and historical loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "palo",
+  "aliases": [
+   "PALO",
+   "PA-RISC palo"
+  ],
+  "sub_kind": "Vendor and historical loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "winload",
+  "aliases": [
+   "winload.exe",
+   "Windows Boot Loader"
+  ],
+  "sub_kind": "Windows and Apple loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "boot0",
+  "aliases": [
+   "FreeBSD boot0"
+  ],
+  "sub_kind": "Named boot stages",
+  "depth": "mid"
+ },
+ {
+  "name": "LOADLIN",
+  "aliases": [
+   "loadlin"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "mid"
+ },
+ {
+  "name": "GRUB stage 1.5",
+  "aliases": [
+   "stage 1.5",
+   "stage1.5",
+   "GRUB stage1.5"
+  ],
+  "sub_kind": "Named boot stages",
+  "depth": "deep"
+ },
+ {
+  "name": "GRUB stage 1",
+  "aliases": [
+   "stage 1",
+   "GRUB stage1"
+  ],
+  "sub_kind": "Named boot stages",
+  "depth": "deep"
+ },
+ {
+  "name": "OS/2 Boot Manager",
+  "aliases": [
+   "IBM OS/2 Boot Manager",
+   "OS/2 boot manager"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "BeOS Boot Manager",
+  "aliases": [
+   "BeOS boot manager"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "Grub4DOS",
+  "aliases": [
+   "GRUB4DOS",
+   "grub4dos"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "Plop Boot Manager",
+  "aliases": [
+   "Plop",
+   "PLoP"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "XOSL",
+  "aliases": [
+   "Extended Operating System Loader"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "BootMagic",
+  "aliases": [
+   "Boot Magic",
+   "PowerQuest BootMagic"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "Gujin",
+  "aliases": [
+   "GUJIN"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "FreeLDR",
+  "aliases": [
+   "FreeLoader",
+   "ReactOS FreeLDR"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "pygrub",
+  "aliases": [
+   "PyGrub"
+  ],
+  "sub_kind": "Multi-boot PC loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "efilinux",
+  "aliases": [
+   "EFILinux",
+   "EFI Linux"
+  ],
+  "sub_kind": "Lightweight PC boot managers",
+  "depth": "deep"
+ },
+ {
+  "name": "U-Boot SPL",
+  "aliases": [
+   "SPL",
+   "Secondary Program Loader",
+   "u-boot spl"
+  ],
+  "sub_kind": "Embedded and board loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "MCUboot",
+  "aliases": [
+   "mcuboot"
+  ],
+  "sub_kind": "Embedded and board loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "RouterBOOT",
+  "aliases": [
+   "RouterBoot",
+   "routerboot"
+  ],
+  "sub_kind": "Embedded and board loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "Depthcharge",
+  "aliases": [
+   "depthcharge",
+   "ChromeOS Depthcharge"
+  ],
+  "sub_kind": "Embedded and board loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "pxegrub",
+  "aliases": [
+   "PXE GRUB",
+   "pxe grub"
+  ],
+  "sub_kind": "Network loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "pxeboot",
+  "aliases": [
+   "FreeBSD pxeboot"
+  ],
+  "sub_kind": "Network loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "iBoot",
+  "aliases": [
+   "iboot"
+  ],
+  "sub_kind": "Windows and Apple loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "Low-Level Bootloader",
+  "aliases": [
+   "LLB",
+   "Low Level Bootloader"
+  ],
+  "sub_kind": "Windows and Apple loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "pboot",
+  "aliases": [
+   "Solaris pboot"
+  ],
+  "sub_kind": "Vendor and historical loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "HP-UX ISL",
+  "aliases": [
+   "ISL",
+   "Initial System Loader"
+  ],
+  "sub_kind": "Vendor and historical loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "bootblk",
+  "aliases": [
+   "Solaris bootblk",
+   "SPARC bootblk"
+  ],
+  "sub_kind": "Vendor and historical loaders",
+  "depth": "deep"
+ },
+ {
+  "name": "boot1",
+  "aliases": [
+   "FreeBSD boot1"
+  ],
+  "sub_kind": "Named boot stages",
+  "depth": "deep"
+ },
+ {
+  "name": "gptboot",
+  "aliases": [
+   "FreeBSD gptboot"
+  ],
+  "sub_kind": "Named boot stages",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,102 @@
+{
+ "Bettercap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named MITM framework in the sniffing and man-in-the-middle sub-kind; Race condition fits a specialist tool."
+ },
+ "Medusa": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named password-attack tool in scope; Race condition matches the scope example tier."
+ },
+ "PowerSploit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Windows post-exploitation framework in the Active Directory and Windows sub-kind; specialist-level tier."
+ },
+ "Mimikatz": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named credential-extraction tool in the Active Directory and Windows sub-kind; security practitioners know it, so Null pointer exception is plausible."
+ },
+ "Metasploit": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named exploitation framework in scope; 'Metasploit Framework' and 'msf' are plain phrasings of the same tool. Its fame puts it at off-by-one, as the scope examples say, not Null pointer exception."
+ },
+ "Immunity Debugger": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope explicitly lists it under exploitation frameworks as a debugger used in exploit work; Race condition is plausible for a specialist tool."
+ },
+ "w3af": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named web application audit framework, covered by the web application testing sub-kind; specialist tier fits."
+ },
+ "Kismet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named wireless monitoring tool in scope; Memory leak matches the scope example tier."
+ },
+ "Burp Suite": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named web testing platform in scope; the 'Burp' alias is a plain short form of the same name. Off-by-one matches the scope example."
+ },
+ "CrackMapExec": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Active Directory tool in scope; Race condition matches the scope example tier."
+ },
+ "American Fuzzy Lop": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named fuzzer, not a generic category, used in security testing and vulnerability research; the AFL alias is a plain abbreviation of the same name. Memory leak fits systems and security people."
+ },
+ "tcpdump": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named packet-capture tool listed in scope under sniffing and man-in-the-middle; Null pointer exception fits a tool many practitioners know."
+ },
+ "Hashcat": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named password-cracking tool in scope under password attacks; Null pointer exception is plausible for practitioners."
+ },
+ "Angry IP Scanner": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named network scanner in scope; Memory leak matches the scope example tier."
+ },
+ "Sliver": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named command-and-control framework in scope; Heisenbug matches the scope example tier for a deep red-team tool."
+ },
+ "Wapiti": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named web vulnerability scanner, which falls under web application testing; it is less known than Burp or ZAP, so Heisenbug fits."
+ },
+ "Empire": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named post-exploitation and C2 framework (PowerShell Empire) in scope; Race condition matches the scope example tier."
+ },
+ "masscan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named network scanner in scope; Race condition matches the scope example tier."
+ },
+ "Covenant": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named .NET command-and-control framework in the C2 sub-kind; Heisenbug fits a tool known mainly to red teamers."
+ },
+ "commix": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named command-injection exploitation tool in scope under web application testing; Heisenbug matches the scope example tier."
+ }
+}

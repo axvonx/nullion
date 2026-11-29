@@ -1,0 +1,76 @@
+{
+ "listings": [
+  {
+   "repo": "torvalds/linux",
+   "path": "drivers/gpu/drm/radeon",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "drivers/gpu/drm/nouveau/nvkm/engine/gr",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "drivers/gpu/drm/msm/adreno",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "GPU architecture",
+  "GPU microarchitecture"
+ ],
+ "trees": [
+  "kernel",
+  "src/llvm"
+ ],
+ "wiki": [
+  "Category:AMD microarchitectures",
+  "Category:Graphics microarchitectures",
+  "Category:Intel microarchitectures",
+  "Category:Nvidia microarchitectures",
+  "Category:Intel graphics"
+ ],
+ "covers": {
+  "NVIDIA": [
+   "Category:Nvidia microarchitectures",
+   "torvalds/linux/drivers/gpu/drm/nouveau/nvkm/engine/gr"
+  ],
+  "AMD consumer and compute": [
+   "Category:AMD microarchitectures",
+   "torvalds/linux/drivers/gpu/drm/radeon",
+   "src/llvm"
+  ],
+  "Intel graphics": [
+   "Category:Intel graphics",
+   "Category:Intel microarchitectures",
+   "kernel"
+  ],
+  "Mobile and embedded GPUs": [
+   "Category:Graphics microarchitectures",
+   "torvalds/linux/drivers/gpu/drm/msm/adreno"
+  ],
+  "Console and legacy vendor designs": [
+   "Category:Graphics microarchitectures",
+   "Category:Nvidia microarchitectures",
+   "torvalds/linux/drivers/gpu/drm/radeon"
+  ],
+  "Historical and research parallel designs": [
+   "Category:Graphics microarchitectures",
+   "Category:Intel microarchitectures"
+  ],
+  "Vendor-named microarchitecture families for AI accelerators": [
+   "Category:Nvidia microarchitectures",
+   "Category:Graphics microarchitectures",
+   "src/llvm"
+  ],
+  "Shader or ISA-level named designs": [
+   "src/llvm",
+   "kernel",
+   "torvalds/linux/drivers/gpu/drm/nouveau/nvkm/engine/gr"
+  ]
+ },
+ "context": [
+  "GPU"
+ ]
+}

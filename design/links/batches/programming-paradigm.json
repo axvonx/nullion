@@ -1,0 +1,464 @@
+{
+ "id": "programming-paradigm",
+ "prompt": "Name a programming paradigm",
+ "accepts": "Any named style or model of computation used to classify programming languages, with a recognised name in the literature.",
+ "answers": [
+  {
+   "name": "Functional programming",
+   "aliases": [
+    "Purely functional programming",
+    "functional style",
+    "functional"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Object-oriented programming",
+   "aliases": [
+    "OOP",
+    "Object-oriented",
+    "OO programming"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Procedural programming",
+   "aliases": [
+    "procedural"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Array programming",
+   "aliases": [
+    "Array-oriented",
+    "array language"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Stack-oriented programming",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Tacit programming",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Imperative programming",
+   "aliases": [
+    "imperative"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Declarative programming",
+   "aliases": [
+    "declarative"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Structured programming",
+   "aliases": [
+    "structured"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Constraint programming",
+   "aliases": [
+    "constraint"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Reactive programming",
+   "aliases": [
+    "reactive"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Aspect-oriented programming",
+   "aliases": [
+    "Aspect-oriented",
+    "AOP"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Prototype-based programming",
+   "aliases": [
+    "prototype based",
+    "prototype"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Stream processing",
+   "aliases": [
+    "stream programming"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Actor model",
+   "aliases": [
+    "actor"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "class-based programming",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "lambda calculus",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Logic programming",
+   "aliases": [
+    "logical programming",
+    "logic"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Functional logic programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Concurrent logic programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Inductive programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Dataflow programming",
+   "aliases": [
+    "dataflow"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Generic programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Multi-stage programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Event-driven programming",
+   "aliases": [
+    "event driven"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Literate programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Symbolic programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Concurrent object-oriented programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Metaprogramming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Modular programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "relational programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "constraint logic programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "message-passing concurrency",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "functional reactive programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "data-parallel programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Inductive logic programming",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Flow-based programming",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Language-oriented programming",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Multitier programming",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Process-oriented programming",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Feature-oriented programming",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Differentiable programming",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Probabilistic programming",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Invariant-based programming",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "combinatory logic",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "answer set programming",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "communicating sequential processes",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "process calculus",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "synchronous programming",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "pi-calculus",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Linda coordination model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Abductive logic programming",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Membrane computing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Concurrent constraint logic programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Probabilistic logic programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Macroprogramming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Subject-oriented programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Role-oriented programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Automata-based programming",
+   "aliases": [
+    "Automata-based programming (Shalyto's approach)"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Set theoretic programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Nondeterministic programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Quantum programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Function-level programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Value-level programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Data-driven programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Extensible programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Total functional programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Concatenative",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Term rewriting",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "behavioral programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "generative programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "reversible programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CCS",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "concurrent constraint programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kahn process networks",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "synchronous dataflow",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "graph rewriting",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "transformational programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "equational programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Adaptive object-oriented programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bigraphical programming",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chemical programming model",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Choreographic programming",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

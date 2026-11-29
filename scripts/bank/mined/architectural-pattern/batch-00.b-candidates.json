@@ -1,0 +1,185 @@
+{
+ "architectural-pattern": [
+  {
+   "name": "Model–view–controller",
+   "aliases": [
+    "MVC"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Architectural pattern: Model–view–controller",
+   "why": "UI structure everyone names first"
+  },
+  {
+   "name": "Microservices",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Architectural pattern: Microservices",
+   "why": "distribution style nearly everyone knows"
+  },
+  {
+   "name": "Layered architecture",
+   "aliases": [
+    "Multitier architecture"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Architectural pattern: Multitier architecture",
+   "why": "layering style, n-tier alias"
+  },
+  {
+   "name": "Blackboard",
+   "aliases": [
+    "Blackboard system"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Architectural pattern: Blackboard system",
+   "why": "shared-state style known to systems people"
+  },
+  {
+   "name": "Pipe and filter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Unix pipeline style, taught widely"
+  },
+  {
+   "name": "Space-based architecture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "deep distributed-systems style"
+  },
+  {
+   "name": "Hexagonal architecture",
+   "aliases": [
+    "Ports and adapters"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Architectural pattern: Hexagonal architecture (software)",
+   "why": "layering style many know"
+  },
+  {
+   "name": "Model–view–presenter",
+   "aliases": [
+    "MVP"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Architectural pattern: Model–view–presenter",
+   "why": "UI pattern known to app developers"
+  },
+  {
+   "name": "Model–view–viewmodel",
+   "aliases": [
+    "MVVM"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Architectural pattern: Model–view–viewmodel",
+   "why": "widely used UI pattern"
+  },
+  {
+   "name": "Model–view–adapter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Architectural pattern: Model–view–adapter",
+   "why": "obscure MVP-family UI variant"
+  },
+  {
+   "name": "Micro frontend",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Architectural pattern: Micro frontend",
+   "why": "front-end counterpart of microservices"
+  },
+  {
+   "name": "Publish–subscribe",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Architectural pattern: Publish–subscribe pattern",
+   "why": "messaging pattern many know"
+  },
+  {
+   "name": "Self-contained system",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Architectural pattern: Self-contained system (software)",
+   "why": "niche named distribution style"
+  },
+  {
+   "name": "Service-oriented architecture",
+   "aliases": [
+    "SOA"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Architectural pattern: Service-oriented architecture",
+   "why": "enterprise style systems people know"
+  },
+  {
+   "name": "Entity component system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Architectural pattern: Entity component system",
+   "why": "game-engine structure, deep internals"
+  },
+  {
+   "name": "Entity–control–boundary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Architectural pattern: Entity–control–boundary",
+   "why": "obscure OO analysis pattern"
+  },
+  {
+   "name": "Action–domain–responder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Architectural pattern: Action–domain–responder",
+   "why": "obscure web structure pattern"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Entity component system",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Architectural pattern: Entity component system",
+   "why": "game devs reach for it as clever"
+  },
+  {
+   "name": "Hexagonal architecture",
+   "aliases": [
+    "Ports and adapters"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Architectural pattern: Hexagonal architecture (software)",
+   "why": "sounds obscure, widely taught"
+  },
+  {
+   "name": "Pipe and filter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "classic clever-sounding textbook pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Entity–control–boundary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Architectural pattern: Entity–control–boundary",
+   "why": "delightfully obscure OO analysis pattern"
+  },
+  {
+   "name": "Action–domain–responder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Architectural pattern: Action–domain–responder",
+   "why": "rare web pattern with a fun name"
+  },
+  {
+   "name": "Space-based architecture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "deep distributed-systems cut"
+  }
+ ]
+}

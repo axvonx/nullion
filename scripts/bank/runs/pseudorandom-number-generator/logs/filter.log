@@ -1,0 +1,10 @@
+--- haiku call, 79s, exit 0, prompt 18824 chars, stdout 7520 chars
+": "off-by-one", "evidence": "memory (no source)", "why": "CSPRNG in TLS"}, {"name": "Jenkins small fast", "aliases": [], "judge": "heisenbug", "evidence": "commons source32 JenkinsSmallFast32", "why": "Jenkins small fast generator"}, {"name": "Middle Square Weyl Sequence", "aliases": ["MSWS"], "judge": "heisenbug", "evidence": "commons source32 MiddleSquareWeylSequence", "why": "Widynski Weyl-sequence generator"}, {"name": "LXM", "aliases": ["L64X128Mix"], "judge": "heisenbug", "evidence": "commons source64 L64X128Mix", "why": "Steele-Vigna LXM family"}, {"name": "R250", "aliases": [], "judge": "heisenbug", "evidence": "GSL rng file r250", "why": "Kirkpatrick-Stoll shift register"}, {"name": "generalized feedback shift register", "aliases": ["GFSR"], "judge": "heisenbug", "evidence": "GSL rng file gfsr4", "why": "Lewis-Payne shift register"}, {"name": "RANMAR", "aliases": [], "judge": "heisenbug", "evidence": "GSL rng file ranmar", "why": "Marsaglia-Zaman generator"}, {"name": "Borosh-Niederreiter generator", "aliases": ["borosh13"], "judge": "heisenbug", "evidence": "GSL rng file borosh13", "why": "obscure prime-modulus LCG"}, {"name": "Coveyou generator", "aliases": [], "judge": "heisenbug", "evidence": "GSL rng file coveyou", "why": "delightfully obscure LCG"}], "womm_candidates": ["Middle-square method", "Blum Blum Shub", "Wichmann-Hill"], "bitflip_candidates": ["Coveyou generator", "Feedback with Carry Shift Registers", "Borosh-Niederreiter generator"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 127s, exit 0, prompt 7604 chars, stdout 220 chars
+[15:14:53] 49
+
+I couldn't run the `python3 -I -c "import json…"` validation because I have no shell tool here. I read both files back and they look like well-formed JSON, but please run the check before relying on them.
+
+

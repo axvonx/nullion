@@ -1,0 +1,102 @@
+{
+ "Logic programming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named paradigm (Prolog and logic languages); scope In/sub-kind 'logic'. Leak tier matches the scope's examples."
+ },
+ "class-based programming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named distinction within object-oriented programming, used in the literature alongside prototype-based. Npe is plausible for programmers."
+ },
+ "Flow-based programming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named paradigm (Morrison's FBP), in the dataflow family. Race condition fits a specialist term."
+ },
+ "Literate programming": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Knuth's named programming style and in the paradigm literature. It is familiar to many programmers through Org-mode and Jupyter, so memory leak is too deep."
+ },
+ "Concurrent object-oriented programming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named model in the concurrent OOP literature (Agha, Yonezawa). Leak suits domain specialists."
+ },
+ "Extensible programming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named paradigm for languages that let the programmer extend the language. Heisenbug suits its obscurity. Existence is from memory, not the batch file."
+ },
+ "Multitier programming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named research paradigm (ScalaLoci, Hop, Ur/Web) for programs spanning tiers. Race condition suits specialists."
+ },
+ "behavioral programming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named paradigm (Harel's scenario-based behavioral programming). Heisenbug suits its obscurity."
+ },
+ "Set theoretic programming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named paradigm (SETL and set-theoretic programming). Heisenbug suits its obscurity."
+ },
+ "Kahn process networks": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named model of computation in the dataflow family. Heisenbug suits deep internals."
+ },
+ "communicating sequential processes": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CSP, a named concurrency model in scope (occam, Go channels). Race condition matches the scope's examples."
+ },
+ "Concurrent logic programming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named paradigm (Concurrent Prolog and related languages). Leak suits specialists."
+ },
+ "Procedural programming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core imperative/procedural paradigm in scope. Off-by-one is right for the most common name."
+ },
+ "synchronous programming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named model for synchronous languages (Esterel, Lustre), in scope. Race condition matches the scope's examples."
+ },
+ "Dataflow programming": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named paradigm in scope under dataflow. The scope's examples place it at npe, so memory leak is one tier too deep."
+ },
+ "Term rewriting": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named in scope In ('term rewriting'). The scope's examples place it at memory leak, not heisenbug."
+ },
+ "combinatory logic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named model of computation (Schönfinkel, SKI). Race condition is a plausible specialist tier."
+ },
+ "process calculus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope In ('process calculus'). Race condition matches the scope's examples."
+ },
+ "Concurrent constraint logic programming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named paradigm (Saraswat's cc/ccp). Heisenbug suits its obscurity."
+ },
+ "reversible programming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope via reversible computing (Janus). Heisenbug matches the scope's examples."
+ }
+}

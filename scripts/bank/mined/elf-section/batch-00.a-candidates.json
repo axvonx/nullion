@@ -1,0 +1,22 @@
+{
+  "elf-section": [
+    {"name": ".text", "aliases": [], "judge": "off-by-one", "evidence": "text section (kernel 14, llvm 4)", "why": "the standard code section"},
+    {"name": ".data", "aliases": [], "judge": "off-by-one", "evidence": "data section (kernel 31, llvm 11)", "why": "the standard initialised data section"},
+    {"name": ".bss", "aliases": [], "judge": "off-by-one", "evidence": "bss section (kernel 3, llvm 3)", "why": "the standard zero-initialised data section"},
+    {"name": ".rodata", "aliases": [], "judge": "off-by-one", "evidence": "rodata section (kernel 3)", "why": "the standard read-only data section"},
+    {"name": ".dynamic", "aliases": [], "judge": "off-by-one", "evidence": "dynamic section (kernel 4)", "why": "the dynamic linking section"},
+    {"name": ".debug_info", "aliases": [], "judge": "leak", "evidence": "debug_info section (llvm 3)", "why": "the DWARF debugging information section"},
+    {"name": ".BTF", "aliases": [], "judge": "heisenbug", "evidence": "btf section (kernel 3)", "why": "the kernel's BPF Type Format section"},
+    {"name": ".BTF_ids", "aliases": [], "judge": "heisenbug", "evidence": "btf_ids section (kernel 2)", "why": "the kernel's BTF ID set section"}
+  ],
+  "womm_candidates": [
+    {"name": ".rodata", "aliases": [], "judge": "off-by-one", "evidence": "rodata section (kernel 3)", "why": "the read-only data section people reach for as the clever pick"},
+    {"name": ".dynamic", "aliases": [], "judge": "off-by-one", "evidence": "dynamic section (kernel 4)", "why": "the dynamic section people reach for to sound like linker insiders"},
+    {"name": ".bss", "aliases": [], "judge": "off-by-one", "evidence": "bss section (kernel 3, llvm 3)", "why": "the zero-initialised section people reach for to sound clever"}
+  ],
+  "bitflip_candidates": [
+    {"name": ".BTF_ids", "aliases": [], "judge": "heisenbug", "evidence": "btf_ids section (kernel 2)", "why": "a kernel-only ID set section almost nobody outside the kernel names"},
+    {"name": ".BTF", "aliases": [], "judge": "heisenbug", "evidence": "btf section (kernel 3)", "why": "a kernel-only type-information section few would name"},
+    {"name": ".debug_info", "aliases": [], "judge": "leak", "evidence": "debug_info section (llvm 3)", "why": "the DWARF section, a delightful deep cut when named as a section"}
+  ]
+}

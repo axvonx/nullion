@@ -1,0 +1,30 @@
+{
+  "penetration-testing-tool": [
+    {"name": "Metasploit", "aliases": [], "judge": "off-by-one", "evidence": "Metasploit (Wikipedia Category:Security testing tools)", "why": "best-known exploitation framework"},
+    {"name": "Nmap", "aliases": [], "judge": "off-by-one", "evidence": "Nmap (Wikipedia Category:Security testing tools)", "why": "the network scanner everyone names"},
+    {"name": "Burp Suite", "aliases": [], "judge": "off-by-one", "evidence": "memory (no source)", "why": "the web testing proxy; closed-source Pro product"},
+    {"name": "Nessus", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "widely known commercial vulnerability scanner; closed source"},
+    {"name": "Nikto", "aliases": [], "judge": "leak", "evidence": "Nikto (vulnerability scanner) (Wikipedia Category:Security testing tools)", "why": "web server scanner known to web testers"},
+    {"name": "Mimikatz", "aliases": [], "judge": "npe", "evidence": "mimikatz (fortra/impacket/examples file names)", "why": "credential extraction tool many security people know"},
+    {"name": "Impacket", "aliases": [], "judge": "race", "evidence": "fortra/impacket/examples (source header)", "why": "Python network protocol toolkit used in AD testing"},
+    {"name": "ZMap", "aliases": [], "judge": "race", "evidence": "ZMap (software) (Wikipedia Category:Security testing tools)", "why": "internet-wide scanner; specialists know it"},
+    {"name": "American Fuzzy Lop", "aliases": [], "judge": "race", "evidence": "American Fuzzy Lop (software) (Wikipedia Category:Security testing tools)", "why": "coverage-guided fuzzer known to fuzzing specialists"},
+    {"name": "Syzkaller", "aliases": [], "judge": "race", "evidence": "Syzkaller (Wikipedia Category:Security testing tools)", "why": "kernel fuzzer used by kernel security researchers"},
+    {"name": "OneFuzz", "aliases": [], "judge": "heisenbug", "evidence": "OneFuzz (Wikipedia Category:Security testing tools)", "why": "Microsoft fuzzing platform; deep internals"},
+    {"name": "Garak", "aliases": [], "judge": "heisenbug", "evidence": "Garak (software) (Wikipedia Category:Security testing tools)", "why": "LLM vulnerability scanner; niche"},
+    {"name": "Core Impact", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "commercial exploitation framework; closed source"},
+    {"name": "Canvas", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "commercial exploitation framework; closed source"},
+    {"name": "Immunity Debugger", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "exploit-development debugger; closed source"},
+    {"name": "Nexpose", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "commercial vulnerability scanner; closed source"}
+  ],
+  "womm_candidates": [
+    {"name": "Syzkaller", "aliases": [], "judge": "race", "evidence": "Syzkaller (Wikipedia Category:Security testing tools)", "why": "the kernel fuzzer that sounds like a deep pick"},
+    {"name": "ZMap", "aliases": [], "judge": "race", "evidence": "ZMap (software) (Wikipedia Category:Security testing tools)", "why": "short, technical-sounding scanner people name to look clever"},
+    {"name": "Impacket", "aliases": [], "judge": "race", "evidence": "fortra/impacket/examples (source header)", "why": "sounds like an obscure internals tool; common in AD testing"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Canvas", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "a commercial exploit kit nobody remembers by name"},
+    {"name": "Immunity Debugger", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "a debugger that is itself an exploit-dev tool"},
+    {"name": "Garak", "aliases": [], "judge": "heisenbug", "evidence": "Garak (software) (Wikipedia Category:Security testing tools)", "why": "a Star Trek name for an LLM scanner"}
+  ]
+}

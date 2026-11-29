@@ -1,0 +1,194 @@
+{
+ "physics-engine": [
+  {
+   "name": "Box2D",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia physics engine category; Repology games-engines/box2d",
+   "why": "scope example, famous 2D engine"
+  },
+  {
+   "name": "Bullet",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: Bullet (software), physics engine category",
+   "why": "scope example, widely known engine"
+  },
+  {
+   "name": "PhysX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: PhysX, physics engine category",
+   "why": "scope example, NVIDIA engine"
+  },
+  {
+   "name": "Havok",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: Havok (software), physics engine category",
+   "why": "scope example, well-known middleware"
+  },
+  {
+   "name": "Jolt Physics",
+   "aliases": [
+    "jolt_physics"
+   ],
+   "judge": "npe",
+   "evidence": "Godot modules dir jolt_physics; Inbox",
+   "why": "scope example, many game devs"
+  },
+  {
+   "name": "Chipmunk",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Chipmunk (software), physics engine category",
+   "why": "scope example, 2D game engine"
+  },
+  {
+   "name": "Newton Game Dynamics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Newton Game Dynamics, physics engine category",
+   "why": "scope example, niche engine"
+  },
+  {
+   "name": "Open Dynamics Engine",
+   "aliases": [
+    "ODE"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: Open Dynamics Engine; Inbox ODE",
+   "why": "scope example, long-running robotics engine"
+  },
+  {
+   "name": "Cannon.js",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Cannon.js, physics engine category",
+   "why": "scope example, JavaScript engine"
+  },
+  {
+   "name": "Godot Physics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Godot modules dirs godot_physics_2d, godot_physics_3d",
+   "why": "scope example, engine-internal physics"
+  },
+  {
+   "name": "AGX Dynamics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: AGX Dynamics, physics engine category",
+   "why": "industrial engine, specialist-known"
+  },
+  {
+   "name": "Endorphin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Endorphin (software), physics engine category",
+   "why": "physics animation engine, specialist-known"
+  },
+  {
+   "name": "Euphoria",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Euphoria (software), physics engine category",
+   "why": "physics-driven animation engine"
+  },
+  {
+   "name": "Digital Molecular Matter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia physics engine category",
+   "why": "deep specialist engine name"
+  },
+  {
+   "name": "Meqon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia physics engine category",
+   "why": "obscure named physics engine"
+  },
+  {
+   "name": "OE-Cake!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia physics engine category",
+   "why": "obscure named physics engine"
+  },
+  {
+   "name": "Phyz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia physics engine category",
+   "why": "obscure named physics engine"
+  },
+  {
+   "name": "Project Chrono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia physics engine category",
+   "why": "multibody engine, specialist-known"
+  },
+  {
+   "name": "Vortex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Vortex (software), physics engine category",
+   "why": "commercial engine, specialist-known"
+  },
+  {
+   "name": "Simulation Open Framework Architecture",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia physics engine category",
+   "why": "soft-body simulation framework, specialist-known"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Chipmunk",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Chipmunk (software), physics engine category",
+   "why": "feels clever, widely used"
+  },
+  {
+   "name": "Newton Game Dynamics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Newton Game Dynamics, physics engine category",
+   "why": "sounds obscure, rarely checked"
+  },
+  {
+   "name": "Godot Physics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Godot modules dirs godot_physics_2d, godot_physics_3d",
+   "why": "feels clever, reached for often"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Phyz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia physics engine category",
+   "why": "delightfully obscure, one-word name"
+  },
+  {
+   "name": "OE-Cake!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia physics engine category",
+   "why": "delightfully odd name, deep cut"
+  },
+  {
+   "name": "Meqon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia physics engine category",
+   "why": "delightfully obscure, deep cut"
+  }
+ ]
+}

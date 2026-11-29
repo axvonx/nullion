@@ -1,0 +1,244 @@
+## source: kernel (head nouns: extension, NEON, AltiVec, VSX, SSE, AVX, MMX, SVE, Helium, VIS, MSA, XOP)
+    81  future extension
+    13  posix extension
+    11  address extension
+    10  data extension
+    10  WLAN_EID_EXTENSION
+    10  unix extension
+     9  ipv6 extension
+     9  wireless extension
+     9  vector extension
+     8  api extension
+     8  domain extension
+     7  skb extension
+     7  matrix extension
+     7  slice extension
+     7  trust domain extension
+     7  protocol extension
+     6  sign extension
+     6  time slice extension
+     6  KVM_CHECK_EXTENSION
+     6  page extension
+     5  add extension
+     5  scalable vector extension
+     5  scalable matrix extension
+     5  physical address extension
+     5  file extension
+     5  sphinx extension
+     5  c extension
+     5  memory tagging extension
+     5  tagging extension
+     5  hierarchical data extension
+     4  length extension
+     4  following extension
+     4  set extension
+     4  vendor extension
+     4  are extension
+     4  but extension
+     4  NT_ARM_SVE
+     4  cifs unix extension
+     4  virtualization extension
+     4  video extension
+     4  HWCAP_SVE
+     3  buffer extension
+     3  specified extension
+     3  unsigned char extension
+     3  char extension
+     3  tcp extension
+     3  time extension
+     3  linux extension
+     3  rds_message_add_extension
+     3  zero extension
+     3  support extension
+     3  streaming sve
+     3  simd extension
+     3  PR_RSEQ_SLICE_EXTENSION
+     3  size extension
+     3  software guard extension
+     3  guard extension
+     3  multimedia extension
+     3  mode extension
+     3  kernel extension
+     3  search_for_extension
+     3  pagemap extension
+     3  rock ridge extension
+     3  ridge extension
+     3  program extension
+     3  integrity extension
+     3  data integrity extension
+     3  gnu extension
+     3  host extension
+     3  bind vis
+     3  type bind vis
+     3  transactional synchronization extension
+     3  CONFIG_PAGE_EXTENSION
+     3  synchronization extension
+     3  supports extension
+     3  device extension
+     3  vendor-specific extension
+     3  uvc extension
+     3  optional extension
+     3  elf coredump extension
+     3  ptrace extension
+     3  coredump extension
+     3  allocation sve
+     3  abi sve
+     2  bpf extension
+     2  options extension
+     2  existing extension
+     2  routing extension
+     2  hop-by-hop extension
+     2  control extension
+     2  improvements extension
+     2  modify extension
+     2  sip extension
+     2  amanda extension
+     2  iptables extension
+     2  ftp extension
+     2  conntrack extension
+     2  timeout extension
+     2  irc extension
+     2  parse extension
+     2  empty extension
+     2  private wireless extension
+     2  standard wireless extension
+     2  smc_clc_v2_extension
+     2  smc_clc_smcd_v2_extension
+     2  sockets api extension
+     2  supported extension
+     2  sctp extension
+     2  privacy extension
+     2  icmp extension
+     2  message extension
+     2  header extension
+     2  rds_message_next_extension
+     2  whether extension
+     2  VFIO_CHECK_EXTENSION
+     2  port extension
+     2  v4l2_mpeg_audio_mode_extension
+     2  coding extension
+     2  quant matrix extension
+     2  limit extension
+     2  group extension
+     2  type extension
+     2  loongson simd extension
+     2  additional extension
+     2  KVM_CAP_MIPS_MSA
+     2  kvm extension
+     2  KVM_CAP_ARM_SVE
+     2  KVM_CAP_S390_MEM_OP_EXTENSION
+     2  rds extension
+     2  name extension
+     2  base extension
+     2  DFL_FPGA_CHECK_EXTENSION
+     2  nf_tables extension
+     2  iExtension
+     2  potential future extension
+     2  debugging extension
+     2  page size extension
+     2  counter extension
+     2  topology extension
+     2  instruction extension
+     2  object extension
+     2  slab object extension
+     2  struct page extension
+     2  filename extension
+     2  cpu extension
+     2  format extension
+     2  further extension
+     2  previous extension
+     2  compress extension
+     2  nocompress extension
+     2  nocompress_extension
+     2  compress_extension
+     2  F2FS_MAX_EXTENSION
+     2  bitmap extension
+     2  KSMBD_USER_FLAG_EXTENSION
+     2  smb1 unix extension
+     2  vfat extension
+     2  acorn extension
+     2  fexit extension
+     2  kernel_mode_neon
+     2  chain extension
+     2  i915_user_extension
+     2  virtualization host extension
+     2  disabling avx
+     2  disable avx
+     2  amu extension
+     2  security extension
+     2  mac extension
+     2  smb3 posix extension
+     2  structure extension
+     2  particular extension
+     2  disable extension
+     2  possible extension
+     2  enable extension
+     2  through extension
+     2  gnu c extension
+     2  describes extension
+     2  about extension
+     2  property extension
+     2  isa extension
+     2  zicclsm extension
+     2  supm extension
+     2  standard extension
+     2  v extension
+     2  risc-v vector extension
+     2  zicfilp extension
+     2  prctl extension
+     2  streaming mode sve
+     2  mode sve
+     2  monitors extension
+## source: src/llvm (head nouns: extension, NEON, AltiVec, VSX, SSE, AVX, MMX, SVE, Helium, VIS, MSA, XOP)
+     8  zero extension
+     7  sign extension
+     7  language extension
+     6  dwarf extension
+     4  vendor extension
+     4  following extension
+     4  target extension
+     3  set extension
+     3  file extension
+     3  arm_neon
+     2  LLVM_BUILD_LLVM_DYLIB_VIS
+     2  future extension
+     2  tagging extension
+     2  memory tagging extension
+     2  experimental extension
+     2  llvm extension
+     2  since extension
+     2  llvm vendor extension
+     2  vendor-specific extension
+     2  instruction set extension
+     2  matrix extension
+     2  isa extension
+     2  load extension
+     2  describes dwarf extension
+     2  risc-v vector extension
+     2  vector extension
+     2  architecture extension
+     2  statically linked extension
+     2  linked extension
+     2  v extension
+     2  arm sve
+     2  generate arm neon
+## source: src/linux (head nouns: extension, NEON, AltiVec, VSX, SSE, AVX, MMX, SVE, Helium, VIS, MSA, XOP)
+## source: src/openjdk (head nouns: extension, NEON, AltiVec, VSX, SSE, AVX, MMX, SVE, Helium, VIS, MSA, XOP)
+     4  def_locale_extension
+     4  def_locale_extension unicode extension
+     4  unicode extension
+     2  future extension
+     2  but extension
+     2  unicode locale extension
+     2  locale extension
+     2  map extension
+     2  used extension
+     2  code extension
+     2  def_extensions extension
+     2  implements extension
+## source: src/xnu (head nouns: extension, NEON, AltiVec, VSX, SSE, AVX, MMX, SVE, Helium, VIS, MSA, XOP)
+## source: src/freebsd (head nouns: extension, NEON, AltiVec, VSX, SSE, AVX, MMX, SVE, Helium, VIS, MSA, XOP)
+     7  fx extension
+     2  are non-portable extension
+     2  non-portable extension
+     2  acl extension

@@ -1,0 +1,25 @@
+{
+  "simd-extension": [
+    {
+      "name": "SSE4A",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "memory (no source)",
+      "why": "AMD's SSE4a extension (EXTRQ/INSERTQ on XMM); ammintrin is its header, not its name"
+    },
+    {
+      "name": "AVX10.2",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "avx10_2bf16intrin",
+      "why": "versioned AVX10 ISA with its own CPUID bits and compiler flag, named separately from AVX10.1"
+    },
+    {
+      "name": "I8MM",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "xsimd_i8mm_neon64",
+      "why": "Arm's named Int8 matrix-multiply feature (FEAT_I8MM) on NEON vector registers; not a matrix unit like SME"
+    }
+  ]
+}

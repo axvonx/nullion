@@ -1,0 +1,515 @@
+[
+ {
+  "name": "Skylake",
+  "aliases": [
+   "Sky Lake",
+   "SKL"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "common"
+ },
+ {
+  "name": "Haswell",
+  "aliases": [
+   "HSW"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "common"
+ },
+ {
+  "name": "Sandy Bridge",
+  "aliases": [
+   "Sandybridge",
+   "SNB"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "common"
+ },
+ {
+  "name": "Ivy Bridge",
+  "aliases": [
+   "Ivybridge",
+   "IVB"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "common"
+ },
+ {
+  "name": "Nehalem",
+  "aliases": [
+   "NHM"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "common"
+ },
+ {
+  "name": "Broadwell",
+  "aliases": [
+   "BDW"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "common"
+ },
+ {
+  "name": "Kaby Lake",
+  "aliases": [
+   "Kabylake",
+   "KBL"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "common"
+ },
+ {
+  "name": "Coffee Lake",
+  "aliases": [
+   "Coffeelake",
+   "CFL"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "common"
+ },
+ {
+  "name": "Ice Lake",
+  "aliases": [
+   "Icelake",
+   "ICL"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "common"
+ },
+ {
+  "name": "Alder Lake",
+  "aliases": [
+   "Alderlake",
+   "ADL"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "common"
+ },
+ {
+  "name": "Raptor Lake",
+  "aliases": [
+   "Raptorlake",
+   "RPL"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "common"
+ },
+ {
+  "name": "Tiger Lake",
+  "aliases": [
+   "Tigerlake",
+   "TGL"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "common"
+ },
+ {
+  "name": "NetBurst",
+  "aliases": [
+   "Netburst",
+   "Net Burst"
+  ],
+  "sub_kind": "NetBurst",
+  "depth": "common"
+ },
+ {
+  "name": "Willamette",
+  "aliases": [
+   "WLM"
+  ],
+  "sub_kind": "NetBurst",
+  "depth": "common"
+ },
+ {
+  "name": "Prescott",
+  "aliases": [
+   "PRS"
+  ],
+  "sub_kind": "NetBurst",
+  "depth": "common"
+ },
+ {
+  "name": "Pentium Pro",
+  "aliases": [
+   "PPro",
+   "P6 Pentium Pro"
+  ],
+  "sub_kind": "P5 and P6 family",
+  "depth": "mid"
+ },
+ {
+  "name": "Klamath",
+  "aliases": [
+   "Klamath core"
+  ],
+  "sub_kind": "P5 and P6 family",
+  "depth": "mid"
+ },
+ {
+  "name": "Deschutes",
+  "aliases": [
+   "Deschutes core"
+  ],
+  "sub_kind": "P5 and P6 family",
+  "depth": "mid"
+ },
+ {
+  "name": "Coppermine",
+  "aliases": [
+   "Copermine",
+   "CPM"
+  ],
+  "sub_kind": "P5 and P6 family",
+  "depth": "mid"
+ },
+ {
+  "name": "Tualatin",
+  "aliases": [
+   "Tualatin core"
+  ],
+  "sub_kind": "P5 and P6 family",
+  "depth": "mid"
+ },
+ {
+  "name": "Banias",
+  "aliases": [
+   "Banyas"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "mid"
+ },
+ {
+  "name": "Dothan",
+  "aliases": [
+   "Dothen"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "mid"
+ },
+ {
+  "name": "Yonah",
+  "aliases": [
+   "Yonah core"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "mid"
+ },
+ {
+  "name": "Silvermont",
+  "aliases": [
+   "Silvermount",
+   "SLM"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "mid"
+ },
+ {
+  "name": "Goldmont",
+  "aliases": [
+   "Goldmount",
+   "GLM"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "mid"
+ },
+ {
+  "name": "Tremont",
+  "aliases": [
+   "Tremount",
+   "TRM"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "mid"
+ },
+ {
+  "name": "Gracemont",
+  "aliases": [
+   "Gracemount",
+   "GRT"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "mid"
+ },
+ {
+  "name": "Westmere",
+  "aliases": [
+   "Westmire",
+   "WSM"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "mid"
+ },
+ {
+  "name": "Comet Lake",
+  "aliases": [
+   "Cometlake",
+   "CML"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "mid"
+ },
+ {
+  "name": "Rocket Lake",
+  "aliases": [
+   "Rocketlake",
+   "RKL"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "mid"
+ },
+ {
+  "name": "Knights Landing",
+  "aliases": [
+   "KNL",
+   "Knights Landing core"
+  ],
+  "sub_kind": "Accelerator and many-core",
+  "depth": "mid"
+ },
+ {
+  "name": "Cannon Lake",
+  "aliases": [
+   "Cannonlake",
+   "CNL"
+  ],
+  "sub_kind": "Named refreshes of a core design",
+  "depth": "mid"
+ },
+ {
+  "name": "Cascade Lake",
+  "aliases": [
+   "Cascadelake",
+   "CSL"
+  ],
+  "sub_kind": "Named refreshes of a core design",
+  "depth": "mid"
+ },
+ {
+  "name": "Merced",
+  "aliases": [
+   "Merced core",
+   "IA-64 Merced"
+  ],
+  "sub_kind": "Itanium (IA-64) cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Poulson",
+  "aliases": [
+   "Poulson core",
+   "IA-64 Poulson"
+  ],
+  "sub_kind": "Itanium (IA-64) cores",
+  "depth": "mid"
+ },
+ {
+  "name": "P5",
+  "aliases": [
+   "P5 microarchitecture",
+   "P5 core"
+  ],
+  "sub_kind": "P5 and P6 family",
+  "depth": "deep"
+ },
+ {
+  "name": "P6",
+  "aliases": [
+   "P6 microarchitecture",
+   "P6 core"
+  ],
+  "sub_kind": "P5 and P6 family",
+  "depth": "deep"
+ },
+ {
+  "name": "Katmai",
+  "aliases": [
+   "Katmai core"
+  ],
+  "sub_kind": "P5 and P6 family",
+  "depth": "deep"
+ },
+ {
+  "name": "Northwood",
+  "aliases": [
+   "NWD"
+  ],
+  "sub_kind": "NetBurst",
+  "depth": "deep"
+ },
+ {
+  "name": "Tejas",
+  "aliases": [
+   "Tejas core"
+  ],
+  "sub_kind": "NetBurst",
+  "depth": "deep"
+ },
+ {
+  "name": "Bonnell",
+  "aliases": [
+   "Bonnel"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "deep"
+ },
+ {
+  "name": "Airmont",
+  "aliases": [
+   "Airmount"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "deep"
+ },
+ {
+  "name": "Knights Ferry",
+  "aliases": [
+   "KNF"
+  ],
+  "sub_kind": "Accelerator and many-core",
+  "depth": "deep"
+ },
+ {
+  "name": "Knights Corner",
+  "aliases": [
+   "KNC"
+  ],
+  "sub_kind": "Accelerator and many-core",
+  "depth": "deep"
+ },
+ {
+  "name": "Knights Mill",
+  "aliases": [
+   "KNM"
+  ],
+  "sub_kind": "Accelerator and many-core",
+  "depth": "deep"
+ },
+ {
+  "name": "McKinley",
+  "aliases": [
+   "Mckinley",
+   "IA-64 McKinley"
+  ],
+  "sub_kind": "Itanium (IA-64) cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Madison",
+  "aliases": [
+   "IA-64 Madison"
+  ],
+  "sub_kind": "Itanium (IA-64) cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Montecito",
+  "aliases": [
+   "IA-64 Montecito"
+  ],
+  "sub_kind": "Itanium (IA-64) cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Whiskey Lake",
+  "aliases": [
+   "Whiskeylake",
+   "WHL"
+  ],
+  "sub_kind": "Named refreshes of a core design",
+  "depth": "deep"
+ },
+ {
+  "name": "Penryn",
+  "aliases": [
+   "Penrin"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "deep"
+ },
+ {
+  "name": "Merom",
+  "aliases": [
+   "Merom core"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "deep"
+ },
+ {
+  "name": "Conroe",
+  "aliases": [
+   "Conroe core"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "deep"
+ },
+ {
+  "name": "Sunny Cove",
+  "aliases": [
+   "Sunnycove",
+   "SNC"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "deep"
+ },
+ {
+  "name": "Willow Cove",
+  "aliases": [
+   "Willowcove",
+   "WLC"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "deep"
+ },
+ {
+  "name": "Golden Cove",
+  "aliases": [
+   "Goldencove",
+   "GLC"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "deep"
+ },
+ {
+  "name": "Cypress Cove",
+  "aliases": [
+   "Cypresscove"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "deep"
+ },
+ {
+  "name": "Crestmont",
+  "aliases": [
+   "Crest Mont"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "deep"
+ },
+ {
+  "name": "Redwood Cove",
+  "aliases": [
+   "Redwoodcove",
+   "RWC"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "deep"
+ },
+ {
+  "name": "Lion Cove",
+  "aliases": [
+   "Lioncove",
+   "LNC"
+  ],
+  "sub_kind": "Core line, desktop and server",
+  "depth": "deep"
+ },
+ {
+  "name": "Skymont",
+  "aliases": [
+   "Sky Mont"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "deep"
+ }
+]

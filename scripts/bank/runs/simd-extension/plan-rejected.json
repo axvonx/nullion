@@ -1,0 +1,127 @@
+{
+ "error": "`npm run bank:index` exited 1: ns-Traub\" already appears at bank/data-graphics-algorithms/numerical-root-finding-method.md:11\n \u276f enforce src/core/enforce.ts:3:20\n      1| /** Invariant check. A violation is a bug: throw loudly, never limp on\u2026\n      2| export function enforce(cond: unknown, msg: string): asserts cond {\n      3|   if (!cond) throw new Error(`invariant violated: ${msg}`);\n       |                    ^\n      4| }\n      5|\n \u276f claim src/data/bank-format.ts:122:5\n \u276f parseBankFile src/data/bank-format.ts:152:49\n \u276f src/data/bank-index.test.ts:12:46\n \u276f src/data/bank-index.test.ts:12:27\n\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af[1/1]\u23af",
+ "plan": {
+  "listings": [
+   {
+    "repo": "gcc-mirror/gcc",
+    "path": "gcc/config/i386",
+    "type": "file"
+   },
+   {
+    "repo": "gcc-mirror/gcc",
+    "path": "gcc/config/arm",
+    "type": "file"
+   },
+   {
+    "repo": "gcc-mirror/gcc",
+    "path": "gcc/config/aarch64",
+    "type": "file"
+   },
+   {
+    "repo": "gcc-mirror/gcc",
+    "path": "gcc/config/rs6000",
+    "type": "file"
+   },
+   {
+    "repo": "gcc-mirror/gcc",
+    "path": "gcc/config/mips",
+    "type": "file"
+   },
+   {
+    "repo": "gcc-mirror/gcc",
+    "path": "gcc/config/loongarch",
+    "type": "file"
+   },
+   {
+    "repo": "gcc-mirror/gcc",
+    "path": "gcc/config/sparc",
+    "type": "file"
+   },
+   {
+    "repo": "gcc-mirror/gcc",
+    "path": "gcc/config/riscv",
+    "type": "file"
+   },
+   {
+    "repo": "simd-everywhere/simde",
+    "path": "simde/x86",
+    "type": "file"
+   },
+   {
+    "repo": "xtensor-stack/xsimd",
+    "path": "include/xsimd/arch",
+    "type": "file"
+   },
+   {
+    "repo": "llvm/llvm-project",
+    "path": "llvm/lib/Target/Hexagon",
+    "type": "file"
+   }
+  ],
+  "heads": [
+   "extension",
+   "NEON",
+   "AltiVec",
+   "VSX",
+   "SSE",
+   "AVX"
+  ],
+  "trees": [
+   "kernel",
+   "src/llvm",
+   "src/linux",
+   "src/openjdk",
+   "src/xnu"
+  ],
+  "wiki": [
+   "Category:SIMD computing",
+   "Category:MIPS architecture",
+   "Category:SPARC microprocessors",
+   "Category:RISC-V"
+  ],
+  "covers": {
+   "x86 vector extensions": [
+    "Category:SIMD computing",
+    "gcc-mirror/gcc/gcc/config/i386",
+    "simd-everywhere/simde/simde/x86",
+    "xtensor-stack/xsimd/include/xsimd/arch"
+   ],
+   "Arm": [
+    "Category:SIMD computing",
+    "gcc-mirror/gcc/gcc/config/arm",
+    "gcc-mirror/gcc/gcc/config/aarch64",
+    "src/llvm"
+   ],
+   "Power": [
+    "gcc-mirror/gcc/gcc/config/rs6000",
+    "Category:SIMD computing",
+    "src/llvm"
+   ],
+   "MIPS": [
+    "gcc-mirror/gcc/gcc/config/mips",
+    "Category:MIPS architecture"
+   ],
+   "LoongArch": [
+    "gcc-mirror/gcc/gcc/config/loongarch"
+   ],
+   "SPARC": [
+    "gcc-mirror/gcc/gcc/config/sparc",
+    "Category:SPARC microprocessors"
+   ],
+   "RISC-V": [
+    "gcc-mirror/gcc/gcc/config/riscv",
+    "Category:RISC-V"
+   ],
+   "DSP and accelerator cores": [
+    "llvm/llvm-project/llvm/lib/Target/Hexagon",
+    "gcc-mirror/gcc/gcc/config/i386",
+    "Category:SIMD computing"
+   ]
+  },
+  "context": [
+   "SIMD",
+   "vector",
+   "instruction"
+  ]
+ }
+}

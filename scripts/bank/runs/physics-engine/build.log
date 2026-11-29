@@ -1,0 +1,109 @@
+drafted scripts/bank/scopes/physics-engine.md (LLM draft: the owner vetoes)
+
+== pipeline physics-engine: scripts/bank/pipeline.py physics-engine
+[physics-engine] plan: running...
+[physics-engine] plan: done in 25s
+[physics-engine] harvest: running...
+[physics-engine] harvest: done in 3s
+[physics-engine] filter: running...
+  physics-engine: batch-00.b: 20 kept
+  physics-engine: batch-00.a: 21 kept
+[physics-engine] filter: done in 55s
+[physics-engine] compare: running...
+[physics-engine] compare: done in 0s
+[physics-engine] escalate: running...
+[physics-engine] escalate: done in 17s
+[physics-engine] merge: running...
+[physics-engine] merge: done in 10s
+[physics-engine] obvious: running...
+[physics-engine] obvious: done in 16s
+[physics-engine] recall: running...
+
+PIPELINE FAILED: haiku failed after 2 attempts: haiku exited 1: [15:54:56] You've hit your 5-hour limit · resets 8:10pm (America/Chicago) · out of usage credits
+!! physics-engine: Claude usage limit; waiting until 20:10 (+2 min) for the reset
+
+== pipeline physics-engine: scripts/bank/pipeline.py physics-engine
+[physics-engine] plan: done (skipped)
+[physics-engine] harvest: done (skipped)
+[physics-engine] filter: done (skipped)
+[physics-engine] compare: done (skipped)
+[physics-engine] escalate: done (skipped)
+[physics-engine] merge: done (skipped)
+[physics-engine] obvious: done (skipped)
+[physics-engine] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 16/54 real probe answers playable (30%); 0 Inbox-only, 38 added to the Inbox; misses: Chaos, Planck.js, NVIDIA Flex, Rapier, Ammo.js, p2.js, Oimo.js, LiquidFun, Obi, DART, Simbody, Brax ... (design/recall/physics-engine-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! physics-engine: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox physics-engine: scripts/bank/promote-inbox.py physics-engine
+physics-engine: 39 promoted
+39 Inbox lines promoted
+
+== pipeline physics-engine (from recall): scripts/bank/pipeline.py physics-engine --from recall
+[physics-engine] plan: done (skipped)
+[physics-engine] harvest: done (skipped)
+[physics-engine] filter: done (skipped)
+[physics-engine] compare: done (skipped)
+[physics-engine] escalate: done (skipped)
+[physics-engine] merge: done (skipped)
+[physics-engine] obvious: done (skipped)
+[physics-engine] recall: running...
+npm run bank:index failed:
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+ ❯ src/data/bank-index.test.ts (1 test | 1 failed) 6ms
+   ❯ bank index (1)
+     × bank/index.md is up to date (run `npm run bank:index` after editing a category) 6ms
+
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+   Start at  20:13:15
+   Duration  188ms (transform 68%, import 24%, tests 6%, worker 2%)
+
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/data/bank-index.test.ts > bank index > bank/index.md is up to date (run `npm run bank:index` after editing a category)
+Error: invariant violated: bank/data-graphics-algorithms/numerical-root-finding-method.md:48: "Jenkins-Traub" already appears at bank/data-graphics-algorithms/numerical-root-finding-method.md:11
+ ❯ enforce src/core/enforce.ts:3:20
+      1| /** Invariant check. A violation is a bug: throw loudly, never limp on…
+      2| export function enforce(cond: unknown, msg: string): asserts cond {
+      3|   if (!cond) throw new Error(`invariant violated: ${msg}`);
+       |                    ^
+      4| }
+      5|
+ ❯ claim src/data/bank-format.ts:122:5
+ ❯ parseBankFile src/data/bank-format.ts:152:49
+ ❯ src/data/bank-index.test.ts:12:46
+ ❯ src/data/bank-index.test.ts:12:27
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+!! physics-engine:  failed (); rerunning once as is
+
+== pipeline physics-engine (retry): scripts/bank/pipeline.py physics-engine
+[physics-engine] plan: done (skipped)
+[physics-engine] harvest: done (skipped)
+[physics-engine] filter: done (skipped)
+[physics-engine] compare: done (skipped)
+[physics-engine] escalate: done (skipped)
+[physics-engine] merge: done (skipped)
+[physics-engine] obvious: done (skipped)
+[physics-engine] recall: running...
+[physics-engine] recall: done in 0s
+[physics-engine] dupes: running...
+[physics-engine] dupes: done in 0s
+[physics-engine] links: running...
+[physics-engine] links: done in 28s
+[physics-engine] precision: running...
+[physics-engine] precision: done in 26s
+[physics-engine] report: running...
+[physics-engine] report: done in 0s
+[physics-engine] COMPLETE (still status: draft). Report: bank/reports/physics-engine.md
+[physics-engine] NEEDS A LOOK: link coverage: 25/62 answers have a verified link (40%); prompt link yes
+[physics-engine] NEEDS A LOOK: scripts/bank/plans/physics-engine.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[physics-engine] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Digital Molecular Matter; Chipmunk, Open Dynamics Engine, Newton Game Dynamics): the owner vets them
+[physics-engine] NEEDS A LOOK: scripts/bank/obvious-draft/physics-engine.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

@@ -1,0 +1,15 @@
+--- gemini via claude:claude-haiku-5-5 call, 70s, exit 0, prompt 1950 chars, stdout 651 chars
+[15:31:40] I couldn't run the validation command: this session has no shell tool, only file read/write. I wrote `design/links/proposed/domain-specific-language.json` by hand, with the prompt URL and one key per answer in the batch. I checked the file's opening lines by reading it, but I haven't confirmed that the answer count matches the batch, or that the JSON parses. Running the command in your terminal will settle both.
+
+I left `null` where I wasn't confident of a real page (about 110 answers), and used official project docs for the tools that don't have a Wikipedia article. Those are the URLs most likely to be dropped by the link checker.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py domain-specific-language  [1s, exit 0]
+wikipedia 50/190
+wikipedia 100/190
+wikipedia 150/190
+wikipedia 190/190
+199/335 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 12, 'wikipedia disambiguation': 5}
+45 links on other hosts left out → design/links/review.txt
+

@@ -1,0 +1,28 @@
+--- haiku call, 42s, exit 0, prompt 5454 chars, stdout 2523 chars
+ "tier": "npe"},
+  {"name": "Mermaid", "aliases": ["Mermaid diagrams", "Mermaid syntax"], "tier": "npe"},
+  {"name": "CMake", "aliases": ["CMake language"], "tier": "npe"},
+  {"name": "Gherkin", "aliases": ["Cucumber syntax"], "tier": "npe"},
+  {"name": "AWK", "aliases": ["AWK language", "gawk"], "tier": "npe"},
+  {"name": "GLSL", "aliases": ["OpenGL Shading Language"], "tier": "npe"},
+  {"name": "HLSL", "aliases": ["High Level Shading Language"], "tier": "npe"},
+  {"name": "QML", "aliases": ["Qt Modeling Language"], "tier": "npe"},
+  {"name": "LINQ", "aliases": ["Language Integrated Query"], "tier": "npe"},
+  {"name": "jq", "aliases": ["jq language"], "tier": "npe"},
+  {"name": "Expect", "aliases": ["Expect language"], "tier": "npe"},
+  {"name": "G-code", "aliases": ["G code", "Gcode", "RS-274"], "tier": "npe"},
+  {"name": "Puppet", "aliases": ["Puppet manifests", "Puppet DSL"], "tier": "npe"},
+  {"name": "Ansible", "aliases": ["Ansible playbooks", "Ansible YAML"], "tier": "npe"},
+  {"name": "HCL", "aliases": ["HashiCorp Configuration Language", "Terraform"], "tier": "npe"},
+  {"name": "VHDL", "aliases": ["VHSIC Hardware Description Language"], "tier": "npe"},
+  {"name": "sed", "aliases": ["sed language", "sed script"], "tier": "npe"},
+  {"name": "SPARQL", "aliases": ["SPARQL Protocol and RDF Query Language"], "tier": "npe"},
+  {"name": "Wolfram Language", "aliases": ["Mathematica"], "tier": "npe"},
+  {"name": "PlantUML", "aliases": ["PlantUML syntax"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py domain-specific-language  [0s, exit 0]
+domain-specific-language: 34 aliases, 2 new answers, 0 promoted from the Inbox
+

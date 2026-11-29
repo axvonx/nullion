@@ -1,0 +1,13 @@
+--- gemini via claude:claude-haiku-5-5 call, 49s, exit 0, prompt 1914 chars, stdout 521 chars
+[15:53:39] I couldn't run the validation, so I don't have a verified count. I have no shell tool in this session, and the call I tried by mistake (a Docs batch) was not a valid substitute and was never granted.
+
+The file is written to `design/links/proposed/markup-language.json`, with the prompt URL and one entry per answer name from the batch. Where I wasn't confident a page exists, I used `null` rather than guess. Please run the validation command yourself to confirm the count and the key match against the batch.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py markup-language  [1s, exit 0]
+wikipedia 50/80
+wikipedia 80/80
+95/192 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 8, 'wikipedia disambiguation': 3}
+23 links on other hosts left out → design/links/review.txt
+

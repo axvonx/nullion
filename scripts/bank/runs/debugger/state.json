@@ -1,0 +1,165 @@
+{
+ "id": "debugger",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T21:38:47+00:00",
+   "seconds": 24,
+   "finished": "2026-11-28T21:39:11+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T21:39:11+00:00",
+   "seconds": 13,
+   "finished": "2026-11-28T21:39:24+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T21:39:24+00:00",
+   "seconds": 74,
+   "finished": "2026-11-28T21:40:38+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T21:40:38+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:40:38+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T21:40:38+00:00",
+   "seconds": 91,
+   "finished": "2026-11-28T21:42:09+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T21:42:09+00:00",
+   "seconds": 14,
+   "finished": "2026-11-28T21:42:23+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T21:42:23+00:00",
+   "seconds": 21,
+   "finished": "2026-11-28T21:42:45+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T21:44:06+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:44:06+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T21:44:06+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:44:06+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T21:44:06+00:00",
+   "seconds": 32,
+   "finished": "2026-11-28T21:44:38+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T21:44:38+00:00",
+   "seconds": 27,
+   "finished": "2026-11-28T21:45:05+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T21:45:05+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:45:05+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 78, pass B kept 48 of 1675 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "20/20 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/debugger-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "35/84 answers have a verified link (42%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/debugger.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (BugStalker; SoftICE, Venkman, dbx): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/debugger.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 3,
+  "lines": 1675,
+  "summary": "debugger: 1664 mined lines from 17 sources -> 3 batches in scripts/bank/mined/debugger"
+ },
+ "filter": [
+  "batch-00.a: 49 kept",
+  "batch-00.b: 22 kept",
+  "batch-01.a: 1 kept",
+  "batch-01.b: 0 kept",
+  "batch-02.a: 28 kept",
+  "batch-02.b: 26 kept"
+ ],
+ "compare": "debugger: 45 agreed, 34 disputed (43%) across 3 batches",
+ "escalate": "34 disputes -> 33 kept (3 low-confidence -> Inbox), 1 dropped",
+ "pins": {
+  "bitflip": "BugStalker",
+  "womm": [
+   "SoftICE",
+   "Venkman",
+   "dbx"
+  ]
+ },
+ "merge": "58 tiered answers, 3 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "debugger: 9 aliases, 2 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 60,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/debugger-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "35/84 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 3, 'wikipedia disambiguation': 1, 'http 404': 3}",
+  "12 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/debugger.md"
+}

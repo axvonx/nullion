@@ -1,0 +1,1386 @@
+## source: NetBSD/pkgsrc/www (dir names)
+R-RCurl
+R-bslib
+R-curl
+R-diffviewer
+R-downlit
+R-gargle
+R-gh
+R-googledrive
+R-htmlwidgets
+R-httpuv
+R-httr
+R-httr2
+R-jquerylib
+R-mathjaxr
+R-miniUI
+R-pkgdown
+R-rvest
+R-sass
+R-shiny
+R-shinyjs
+R-urlchecker
+R-webfakes
+R-webshot
+SOGo
+SOGo5
+SpeedyCGI
+ada-aws-25
+adzap
+akregator
+album
+album_themes
+analog
+anubis
+ap-auth-kerb
+ap-auth-openidc
+ap-authnz-crowd
+ap-mono
+ap-php
+ap-rpaf
+ap2-auth-mellon
+ap2-encoding
+ap2-fcgid
+ap2-jk
+ap2-limitipconn
+ap2-mkdir
+ap2-oauth2
+ap2-passenger
+ap2-perl
+ap2-python
+ap2-qos
+ap2-subversion
+ap2-upload
+ap2-xsendfile
+ap22-auth-ofba
+ap22-authz-ldap
+ap22-dnssd
+ap24-auth-gssapi
+ap24-authnz-external
+apache-roller
+apache-tomcat10
+apache-tomcat55
+apache-tomcat6
+apache-tomcat7
+apache-tomcat8
+apache-tomcat85
+apache-tomcat9
+apache24
+apachetop
+apaste
+apisprout
+asp2php
+august
+awstats
+badwolf
+bannerfilter
+basilisk
+bins
+bkedit
+blogc
+bluefish
+blur6ex
+bozohttpd
+c-icap
+c-icap-modules
+cadaver
+caddy
+calamaris
+cgic
+cgicc
+cgilib
+cgit
+chawan
+checkbot
+chromium
+clisp-fastcgi
+cobalt
+cpp-httplib
+cppcms
+crates-io-cli
+crawl
+cronolog
+curl
+cvsweb
+dansguardian
+davical
+ddgr
+deforaos-surfer
+dillo
+dillo-cxx98
+drraw
+drupal11
+e2guardian
+edbrowse
+elinks
+eliom
+emacs-w3m
+emacs-w3m-snapshot
+epiphany
+esbuild
+fcgi
+fcgiwrap
+fengoffice
+ffproxy
+firefox
+firefox-esr
+firefox-l10n
+firefox128
+firefox128-l10n
+firefox140
+firefox140-l10n
+firefox153
+firefox153-l10n
+firefox52
+firefox52-l10n
+firefox_decrypt
+forgejo
+freenginx
+freenginx-devel
+gallery
+gallery2
+ganglia-webfrontend
+geckodriver
+geeklog
+gitea
+gitweb
+go-ffuf
+go-minify
+goaccess
+gotosocial
+grafana
+grafana-influxdb-datasource
+grafana-mysql-datasource
+grafana-postgresql-datasource
+grafana-prometheus-datasource
+gtkasp2php
+guile-haunt
+gumbo-parser
+gwt
+h2o
+hackernews-tui
+haskell-cgi
+heel
+hiawatha
+horde
+hs-HTTP
+hs-bower-json
+hs-bsb-http-chunked
+hs-clientsession
+hs-cookie
+hs-curl
+hs-dav
+hs-feed
+hs-http-api-data
+hs-http-client
+hs-http-client-restricted
+hs-http-client-tls
+hs-http-conduit
+hs-http-date
+hs-http-media
+hs-http-semantics
+hs-http-types
+hs-http2
+hs-js-chart
+hs-js-dgtable
+hs-js-flot
+hs-js-jquery
+hs-open-browser
+hs-path-pieces
+hs-servant
+hs-servant-client
+hs-servant-client-core
+hs-servant-server
+hs-snap-core
+hs-snap-server
+hs-wai
+hs-wai-app-static
+hs-wai-cors
+hs-wai-extra
+hs-wai-logger
+hs-wai-websockets
+hs-warp
+hs-warp-tls
+hs-websockets
+hs-xss-sanitize
+hs-yesod
+hs-yesod-core
+hs-yesod-form
+hs-yesod-persistent
+hs-yesod-static
+htdavlock
+htdig
+htmlcxx
+htmldoc
+htmldoc-x11
+htmllint
+http-parser
+http_load
+httpfile
+hugo
+ijb
+ikiwiki
+iocaine
+jetty7
+jetty9
+jira-cli
+kahua
+kannel
+kaput-cli
+katana
+kf6-syndication
+khtml
+kimagemapeditor
+kiwix-desktop
+kiwix-tools
+kjs
+kjsembed
+konqueror
+kore
+lhs
+libcurl-gnutls
+libecap
+libghttp
+libgtkhtml
+libhubbub
+libkiwix
+libmediawiki
+libmicrohttpd
+libmrss
+libproxy
+libpsl
+librest
+libsass
+libwebsockets
+libwww
+liferea
+lighttpd
+links
+links-gui
+litehtml
+litmus
+llgal
+logswan
+lua-curl
+lua-http
+lua-psl
+lua-resty-core
+lua-resty-lrucache
+lua-web-sanitize
+luakit
+lynx
+mailman3-web
+make_album
+mediawiki
+metabase
+micro_httpd
+midori
+mimetex
+mini_httpd
+miniflux
+mknmz-wwwoffle
+mono-xsp
+monolith
+moodle
+motyl
+mserv-php
+mycorrhiza
+nanoblogger
+nanoblogger-extra
+neon
+netscape
+netsurf
+nghttp2
+nghttp2-tools
+nghttp3
+nginx
+nginx-devel
+nostromo
+ns-plugger-common
+ns-remote
+nsm
+nspluginwrapper
+ocaml-cohttp
+ocaml-curl
+ocaml-uri
+ocsigen
+ocsigen-i18n
+ocsigen-ppx-rpc
+ocsigen-start
+ocsigen-toolkit
+osticket
+otter-browser
+p5-Alien-GvaScript
+p5-Alien-LibGumbo
+p5-Any-URI-Escape
+p5-AnyEvent-HTTP
+p5-AnyEvent-HTTPD
+p5-AnyEvent-ReverseHTTP
+p5-AnyEvent-SCGI
+p5-Apache-ASP
+p5-Apache-DBILogConfig
+p5-Apache-DBILogger
+p5-Apache-Filter
+p5-Apache-Gallery
+p5-Apache-LogFormat-Compiler
+p5-Apache-SSI
+p5-Apache-Session
+p5-Apache-Session-SharedMem
+p5-Apache-Session-Wrapper
+p5-Apache-Test
+p5-Apache2-AuthCASSimple
+p5-Apache2-AuthCookie
+p5-Apache2-AuthCookieDBI
+p5-App-Nopaste
+p5-Browser-Open
+p5-CGI
+p5-CGI-Ajax
+p5-CGI-Application
+p5-CGI-Application-PSGI
+p5-CGI-Application-Plugin-DBH
+p5-CGI-Application-Plugin-Session
+p5-CGI-Application-Plugin-ValidateRM
+p5-CGI-Compile
+p5-CGI-Cookie-Splitter
+p5-CGI-Cookie-XS
+p5-CGI-Emulate-PSGI
+p5-CGI-Fast
+p5-CGI-FastTemplate
+p5-CGI-FormBuilder
+p5-CGI-Kwiki
+p5-CGI-Lite
+p5-CGI-Minimal
+p5-CGI-PSGI
+p5-CGI-ProgressBar
+p5-CGI-Session
+p5-CGI-Session-Driver-memcached
+p5-CGI-Session-Plugin-Redirect
+p5-CGI-Session-Serialize-yaml
+p5-CGI-Simple
+p5-CGI-Struct
+p5-CSS
+p5-CSS-Minifier-XS
+p5-CSS-Squish
+p5-CSS-Tiny
+p5-Captcha-reCAPTCHA
+p5-Captcha-reCAPTCHA-Mailhide
+p5-Catalyst-Action-REST
+p5-Catalyst-Action-RenderView
+p5-Catalyst-Authentication-Credential-HTTP
+p5-Catalyst-Authentication-Credential-HTTP-Proxy
+p5-Catalyst-Authentication-Store-DBIx-Class
+p5-Catalyst-Authentication-Store-Htpasswd
+p5-Catalyst-Component-ACCEPT_CONTEXT
+p5-Catalyst-Component-InstancePerContext
+p5-Catalyst-Controller-BindLex
+p5-Catalyst-Controller-FormBuilder
+p5-Catalyst-Controller-HTML-FormFu
+p5-Catalyst-Devel
+p5-Catalyst-DispatchType-Regex
+p5-Catalyst-Engine-HTTP-Prefork
+p5-Catalyst-Engine-JobQueue-POE
+p5-Catalyst-Engine-PSGI
+p5-Catalyst-Manual
+p5-Catalyst-Model-Adaptor
+p5-Catalyst-Model-File
+p5-Catalyst-Plugin-Authentication
+p5-Catalyst-Plugin-Authentication-Store-RDBO
+p5-Catalyst-Plugin-Authorization-ACL
+p5-Catalyst-Plugin-Authorization-Roles
+p5-Catalyst-Plugin-AutoRestart
+p5-Catalyst-Plugin-ConfigLoader
+p5-Catalyst-Plugin-I18N
+p5-Catalyst-Plugin-RequireSSL
+p5-Catalyst-Plugin-Server
+p5-Catalyst-Plugin-Session
+p5-Catalyst-Plugin-Session-State-Cookie
+p5-Catalyst-Plugin-Session-Store-DBIC
+p5-Catalyst-Plugin-Session-Store-Delegate
+p5-Catalyst-Plugin-Session-Store-FastMmap
+p5-Catalyst-Plugin-Session-Store-File
+p5-Catalyst-Plugin-StackTrace
+p5-Catalyst-Plugin-Static-Simple
+p5-Catalyst-Plugin-StatusMessage
+p5-Catalyst-Runtime
+p5-Catalyst-View-Excel-Template-Plus
+p5-Catalyst-View-JSON
+p5-Catalyst-View-Jemplate
+p5-Catalyst-View-Mason
+p5-Catalyst-View-TT
+p5-CatalystX-CRUD-Controller-REST
+p5-CatalystX-CRUD-Controller-RHTMLO
+p5-CatalystX-CRUD-View-Excel
+p5-CatalystX-CRUD-YUI
+p5-CatalystX-Component-Traits
+p5-CatalystX-LeakChecker
+p5-Cookie-Baker
+p5-Cookie-XS
+p5-Dancer
+p5-Dancer-Session-Cookie
+p5-Dancer2
+p5-Data-URIEncode
+p5-FCGI
+p5-FCGI-Client
+p5-FCGI-Daemon
+p5-FCGI-ProcManager
+p5-File-Mork
+p5-HTML-CalendarMonthSimple
+p5-HTML-Clean
+p5-HTML-Display
+p5-HTML-Element-Extended
+p5-HTML-Email-Obfuscate
+p5-HTML-Entities-Interpolate
+p5-HTML-Escape
+p5-HTML-FillInForm
+p5-HTML-Form
+p5-HTML-FormFu
+p5-HTML-Format
+p5-HTML-FormatExternal
+p5-HTML-Gumbo
+p5-HTML-LinkExtractor
+p5-HTML-Lint
+p5-HTML-Mason
+p5-HTML-Mason-PSGIHandler
+p5-HTML-Parser
+p5-HTML-PrettyPrinter
+p5-HTML-Prototype
+p5-HTML-Prototype-Useful
+p5-HTML-Quoted
+p5-HTML-Restrict
+p5-HTML-RewriteAttributes
+p5-HTML-Scrubber
+p5-HTML-Selector-XPath
+p5-HTML-SimpleParse
+p5-HTML-StickyQuery
+p5-HTML-Stream
+p5-HTML-Strip
+p5-HTML-StripScripts
+p5-HTML-StripScripts-Parser
+p5-HTML-Table
+p5-HTML-TableExtract
+p5-HTML-Tagset
+p5-HTML-Template
+p5-HTML-Template-Compiled
+p5-HTML-Template-Expr
+p5-HTML-Template-Pro
+p5-HTML-Tiny
+p5-HTML-TokeParser-Simple
+p5-HTML-Tree
+p5-HTML-TreeBuilder-LibXML
+p5-HTML-TreeBuilder-XPath
+p5-HTML-WikiConverter
+p5-HTML-WikiConverter-DokuWiki
+p5-HTMLObject
+p5-HTTP-Async
+p5-HTTP-Body
+p5-HTTP-Cache-Transparent
+p5-HTTP-CookieJar
+p5-HTTP-CookieMonster
+p5-HTTP-Cookies
+p5-HTTP-DAV
+p5-HTTP-Daemon
+p5-HTTP-Daemon-SSL
+p5-HTTP-Date
+p5-HTTP-Entity-Parser
+p5-HTTP-GHTTP
+p5-HTTP-HeaderParser-XS
+p5-HTTP-Headers-ActionPack
+p5-HTTP-Headers-Fast
+p5-HTTP-Lite
+p5-HTTP-Message
+p5-HTTP-MultiPartParser
+p5-HTTP-Negotiate
+p5-HTTP-OAI
+p5-HTTP-Parser
+p5-HTTP-Parser-XS
+p5-HTTP-Proxy
+p5-HTTP-Request-AsCGI
+p5-HTTP-Request-Form
+p5-HTTP-Response-Encoding
+p5-HTTP-Server-EV
+p5-HTTP-Server-Simple
+p5-HTTP-Server-Simple-Authen
+p5-HTTP-Server-Simple-Kwiki
+p5-HTTP-Server-Simple-Mason
+p5-HTTP-Server-Simple-PSGI
+p5-HTTP-Server-Simple-Recorder
+p5-HTTP-Server-Simple-Static
+p5-HTTP-Thin
+p5-HTTP-Tiny
+p5-HTTP-Tiny-Mech
+p5-HTTP-Tiny-Multipart
+p5-HTTP-Tinyish
+p5-HTTPD-User-Manage
+p5-Handel
+p5-Hijk
+p5-I18N-AcceptLanguage
+p5-JSON-RPC
+p5-JavaScript-Minifier-XS
+p5-JavaScript-Value-Escape
+p5-Jemplate
+p5-Kwiki
+p5-Kwiki-Archive-Cvs
+p5-Kwiki-Archive-Rcs
+p5-Kwiki-BreadCrumbs
+p5-Kwiki-Edit-RequireUserName
+p5-Kwiki-Favorites
+p5-Kwiki-HtmlBlocks
+p5-Kwiki-Icons-Gnome
+p5-Kwiki-ModPerl
+p5-Kwiki-NewPage
+p5-Kwiki-Notify-Mail
+p5-Kwiki-PagePrivacy
+p5-Kwiki-ParagraphBlocks
+p5-Kwiki-PreformattedBlocks
+p5-Kwiki-RecentChanges
+p5-Kwiki-Revisions
+p5-Kwiki-Scode
+p5-Kwiki-Search
+p5-Kwiki-Simple-Server-HTTP
+p5-Kwiki-UserName
+p5-Kwiki-UserPreferences
+p5-Kwiki-Users-Remote
+p5-Kwiki-Weather
+p5-Kwiki-Wikiwyg
+p5-Kwiki-Zipcode
+p5-LWP-Authen-Negotiate
+p5-LWP-Authen-Wsse
+p5-LWP-ConsoleLogger
+p5-LWP-MediaTypes
+p5-LWP-Online
+p5-LWP-Protocol-Net-Curl
+p5-LWP-Protocol-PSGI
+p5-LWP-Protocol-http-SocketUnixAlt
+p5-LWP-Protocol-https
+p5-LWP-UserAgent-Determined
+p5-LWPx-ParanoidAgent
+p5-LWPx-TimedHTTP
+p5-MasonX-Request-WithApacheSession
+p5-Mojo-JWT
+p5-Mojolicious
+p5-Mojolicious-Plugin-CSRF
+p5-Mojolicious-Plugin-OAuth2-Server
+p5-Net-Curl
+p5-Net-FastCGI
+p5-Net-HTTP
+p5-Net-OAuth2-AuthorizationServer
+p5-POE-Component-Server-PSGI
+p5-POE-Component-Server-SOAP
+p5-POE-Component-Server-SimpleHTTP
+p5-POE-Filter-HTTP-Parser
+p5-PSGI
+p5-ParallelUserAgent
+p5-Plack
+p5-Plack-App-Proxy
+p5-Plack-Handler-AnyEvent-HTTPD
+p5-Plack-Handler-AnyEvent-ReverseHTTP
+p5-Plack-Handler-AnyEvent-SCGI
+p5-Plack-Handler-SCGI
+p5-Plack-Middleware-Auth-Digest
+p5-Plack-Middleware-ConsoleLogger
+p5-Plack-Middleware-CrossOrigin
+p5-Plack-Middleware-Debug
+p5-Plack-Middleware-Deflater
+p5-Plack-Middleware-File-Sass
+p5-Plack-Middleware-FixMissingBodyInRedirect
+p5-Plack-Middleware-Header
+p5-Plack-Middleware-JSConcat
+p5-Plack-Middleware-MethodOverride
+p5-Plack-Middleware-RemoveRedundantBody
+p5-Plack-Middleware-ReverseProxy
+p5-Plack-Middleware-Session
+p5-Plack-Middleware-Test-StashWarnings
+p5-Plack-Test-Agent
+p5-Plack-Test-ExternalServer
+p5-Playwright
+p5-Pod-POM-Web
+p5-Raisin
+p5-Reaction
+p5-Role-REST-Client
+p5-Rose-HTML-Objects
+p5-Rose-HTMLx-Form-Field-Autocomplete
+p5-Rose-HTMLx-Form-Field-Boolean
+p5-Rose-HTMLx-Form-Field-PopUpMenuNumeric
+p5-Rose-HTMLx-Form-Field-Serial
+p5-Rose-HTMLx-Form-Related
+p5-Rose-URI
+p5-Router-Simple
+p5-SCGI
+p5-SVN-Web
+p5-Session-Storage-Secure
+p5-Starlet
+p5-Starman
+p5-Task-CatInABox
+p5-Task-Catalyst-Tutorial
+p5-Tatsumaki
+p5-Template-Extract
+p5-Template-Generate
+p5-Template-Multilingual
+p5-Template-Plugin-Clickable
+p5-Template-Plugin-Clickable-Email
+p5-Template-Plugin-Subst
+p5-Template-Provider-Encoding
+p5-Template-Stash-EscapeHTML
+p5-Template-Stash-HTML-Entities
+p5-Template-Timer
+p5-Template-Toolkit
+p5-Template-Toolkit-Simple
+p5-Test-HTTP-Server-Simple
+p5-Test-LWP-UserAgent
+p5-Test-WWW-Declare
+p5-Test-WWW-Mechanize
+p5-Test-WWW-Mechanize-Catalyst
+p5-Test-WWW-Mechanize-PSGI
+p5-Test2-MojoX
+p5-Twiggy
+p5-URI
+p5-URI-Escape-XS
+p5-URI-Fetch
+p5-URI-Find
+p5-URI-FromHash
+p5-URI-Nested
+p5-URI-Query
+p5-URI-db
+p5-VRML
+p5-WWW-Amazon-Wishlist
+p5-WWW-CSRF
+p5-WWW-Facebook-API
+p5-WWW-Form-UrlEncoded
+p5-WWW-Mechanize
+p5-WWW-Mechanize-Cached
+p5-WWW-Mechanize-FormFiller
+p5-WWW-Mechanize-GZip
+p5-WWW-Mechanize-Shell
+p5-WWW-Mechanize-Timed
+p5-WWW-Pastebin-PastebinCom-Create
+p5-WWW-Pastebin-RafbNet-Create
+p5-WWW-RobotRules
+p5-WWW-Shorten
+p5-Web-Machine
+p5-Web-Scraper
+p5-WordPress-XMLRPC
+p5-libapreq2
+p5-libwww
+palemoon
+palemoon-gtk3
+paros
+passenger
+pear-HTML_Common
+pear-HTML_Select
+pear-HTML_TreeMenu
+pear-HTTP
+pear-HTTP_Request
+pear-HTTP_Request2
+php-apcu
+php-apcu4
+php-apcu_bc
+php-basercms
+php-concrete-cms
+php-contao-manager
+php-curl
+php-dotclear
+php-fpm
+php-glpi
+php-http3
+php-http4
+php-ja-wordpress
+php-matomo
+php-nextcloud
+php-owncloud
+php-phalcon
+php-phalcon4
+php-phrasea2
+php-piwigo
+php-pmwiki
+php-propro
+php-propro2
+php-soycms
+php-tidy
+php-tiki6
+php-tt-rss
+php-tt-rss-fever-plugin
+php-uploadprogress
+phraseanet
+phraseanet-indexer
+pound
+privoxy
+pup
+py-BrowserID
+py-FormEncode
+py-FxA
+py-MechanicalSoup
+py-PasteDeploy
+py-PasteScript
+py-Routes
+py-URLObject
+py-WSGIProxy2
+py-WebOb
+py-WebTest
+py-aiohttp
+py-aiohttp-cors
+py-aiohttp-oauthlib
+py-aiohttp-remotes
+py-aiohttp-socks
+py-aioquic
+py-asgiref
+py-autobahn
+py-beautifulsoup4
+py-betamax
+py-bleach
+py-bottle
+py-channels
+py-cheroot
+py-cherrypy
+py-curl
+py-daphne
+py-django
+py-django-admin-rangefilter
+py-django-admin-sortable2
+py-django-allauth
+py-django-appconf
+py-django-binary-database-files
+py-django-bootstrap5
+py-django-celery-beat
+py-django-classy-tags
+py-django-cms
+py-django-cmsplugin_gallery
+py-django-cogwheels
+py-django-compressor
+py-django-contrib-comments
+py-django-cors-headers
+py-django-countries
+py-django-debug-toolbar
+py-django-extensions
+py-django-filer
+py-django-filter
+py-django-formtools
+py-django-gravatar2
+py-django-haystack
+py-django-import-export
+py-django-inline-ordering
+py-django-js-asset
+py-django-localflavor
+py-django-mailman3
+py-django-modelcluster
+py-django-mptt
+py-django-permissionedforms
+py-django-phonenumber-field
+py-django-photologue
+py-django-picklefield
+py-django-polymorphic
+py-django-q
+py-django-q2
+py-django-registration
+py-django-reversion
+py-django-sekizai
+py-django-sortedm2m
+py-django-sql-explorer
+py-django-sslserver
+py-django-stubs-ext
+py-django-taggit
+py-django-tasks
+py-django-tastypie
+py-django-timezone-field
+py-django-treebeard
+py-django-unfold
+py-django4
+py-django5
+py-djangocms-admin-style
+py-djangocms-attributes-field
+py-djangocms-audio
+py-djangocms-column
+py-djangocms-file
+py-djangocms-flash
+py-djangocms-googlemap
+py-djangocms-icon
+py-djangocms-inherit
+py-djangocms-link
+py-djangocms-picture
+py-djangocms-style
+py-djangocms-teaser
+py-djangocms-text-ckeditor
+py-djangocms-video
+py-djangorestframework
+py-draftjs_exporter
+py-drf-nested-routers
+py-easy-thumbnails
+py-fastapi
+py-feedgen
+py-feedgenerator
+py-filebrowser_safe
+py-flasgger
+py-flask
+py-flask-admin
+py-flask-api
+py-flask-assets
+py-flask-babel
+py-flask-babelex
+py-flask-caching
+py-flask-cors
+py-flask-debugtoolbar
+py-flask-flatpages
+py-flask-frozen
+py-flask-jwt-extended
+py-flask-limiter
+py-flask-login
+py-flask-mail
+py-flask-principal
+py-flask-restful
+py-flask-script
+py-flask-security
+py-flask-session
+py-flask-sqlalchemy
+py-flask-static-digest
+py-flask-testing
+py-flask-user
+py-flask-wtf
+py-flup
+py-furl
+py-genshi
+py-google-api-python-client
+py-grappelli_safe
+py-gunicorn
+py-h11
+py-h2
+py-hishel
+py-http_ece
+py-httpbin
+py-httpcore
+py-httpcore2
+py-httpie
+py-httplib2
+py-httpretty
+py-httptools
+py-httpx
+py-httpx-socks
+py-httpx2
+py-hypercorn
+py-hyperframe
+py-hyperkitty
+py-hyperlink
+py-idna
+py-ipywidgets
+py-jupyter-lsp
+py-jupyter_server
+py-jupyterhub
+py-jupyterlab
+py-jupyterlab-server
+py-jupyterlab-widgets
+py-jwcrypto
+py-klein
+py-laces
+py-landslide
+py-legacy-cgi
+py-livereload
+py-lti1p3
+py-mdurl
+py-mechanize
+py-meinheld
+py-mezzanine
+py-mod_wsgi
+py-modelsearch
+py-moin
+py-multipart
+py-nbclassic
+py-nbclient
+py-nbconvert
+py-nbformat
+py-nh3
+py-notebook
+py-notebook_shim
+py-parsel
+py-paste
+py-pelican
+py-plaster_pastedeploy
+py-pook
+py-posting
+py-postorius
+py-priority
+py-protego
+py-publicsuffix2
+py-publicsuffixlist
+py-purl
+py-pylint-django
+py-pylsqpack
+py-pysaml2
+py-pystache
+py-python-mimeparse
+py-python-multipart
+py-quart
+py-quart-trio
+py-rcssmin
+py-requests-wsgi-adapter
+py-respx
+py-rfc3986
+py-rfc3986-validator
+py-rfc3987
+py-rjsmin
+py-robot-detection
+py-sanic
+py-sanic-routing
+py-scgi
+py-scrapy
+py-selenium
+py-sigal
+py-soupsieve
+py-sparqlwrapper
+py-starlette
+py-swiftclient
+py-sydent
+py-telepath
+py-terminado
+py-test-aiohttp
+py-test-django
+py-test-httpbin
+py-test-httpx
+py-test-jupyter
+py-test-sanic
+py-tornado
+py-trio-websocket
+py-twill
+py-uritools
+py-url-normalize
+py-urllib3
+py-uvicorn
+py-uwsgi
+py-uwsgitop
+py-vcrpy
+py-w3lib
+py-wagtail
+py-wagtailmenus
+py-wagtailnews
+py-waitress
+py-webassets
+py-webcolors
+py-webpy
+py-websocket-client
+py-websockets
+py-werkzeug
+py-werkzeug-docs
+py-whitenoise
+py-widgetsnbextension
+py-wsproto
+py-wstools
+py-wtforms
+py-wtforms-alchemy
+py-wtforms-components
+py-wtforms-sqlalchemy
+py-wtforms-test
+py-yarl
+py-zensical
+py-zope.proxy
+py27-idna
+qDecoder
+qt6-qthttpserver
+qt6-qtwebchannel
+qt6-qtwebengine
+qutebrowser
+ramaze
+reader
+redlib
+resterm
+restish
+ruby-actioncable72
+ruby-actioncable80
+ruby-actioncable81
+ruby-actionpack72
+ruby-actionpack80
+ruby-actionpack81
+ruby-actionview72
+ruby-actionview80
+ruby-actionview81
+ruby-aws-eventstream
+ruby-aws-partitions
+ruby-aws-sdk-core
+ruby-aws-sdk-kms
+ruby-aws-sdk-s3
+ruby-aws-sdk-secretsmanager
+ruby-aws-sigv4
+ruby-borges
+ruby-bullet
+## source: Repology liguros_stable category www-servers (package names)
+www-servers/adsf
+www-servers/apache
+www-servers/caddy
+www-servers/civetweb
+www-servers/fnord
+www-servers/gatling
+www-servers/gunicorn
+www-servers/h2o
+www-servers/hinsightd
+www-servers/kore
+www-servers/lighttpd
+www-servers/mongrel2
+www-servers/moonbridge
+www-servers/nginx
+www-servers/nginx-unit
+www-servers/puma
+www-servers/quark
+www-servers/servefile
+www-servers/sniproxy
+www-servers/spawn-fcgi
+www-servers/thin
+www-servers/tomcat
+www-servers/uwsgi
+www-servers/varnish
+www-servers/webfs
+## source: Repology opensuse_leap_15_5 category Productivity/Networking/Web/Servers (package names)
+MirrorCache
+apache-rpm-macros
+apache-rpm-macros-control
+apache2
+apache2-icons-oxygen
+apache2-mod_auth_kerb
+apache2-mod_auth_mellon
+apache2-mod_auth_openidc
+apache2-mod_authn_otp
+apache2-mod_dnssd
+apache2-mod_encoding
+apache2-mod_evasive
+apache2-mod_fcgid
+apache2-mod_mono
+apache2-mod_nss
+apache2-mod_perl
+apache2-mod_security2
+apache2-mod_wsgi
+apache2-mod_wsgi-python3
+civetweb
+cloud-regionsrv
+cloud-regionsrv-client
+drush
+fcgiwrap
+hiawatha
+icecast
+jetty-minimal
+libmicrohttpd
+libtcnative-1-0
+lighttpd
+mapserver
+php-pear-Auth_SASL
+php-pear-MDB2
+php-pear-MDB2_Driver_mysqli
+php-pear-Net_Socket
+php7-APCu
+php7-gmagick
+php7-imagick
+php7-lzf
+php7-maxminddb
+php7-memcached
+php7-smbclient
+php7-ssh2
+php7-uuid
+php7-xdebug
+php8-APCu
+php8-imagick
+php8-memcached
+php8-ssh2
+php8-xdebug
+php81-APCu
+php81-imagick
+php81-memcached
+php81-xdebug
+platformsh-cli
+python-PyWebDAV3-GNUHealth
+regionServiceClientConfigAzure
+regionServiceClientConfigEC2
+regionServiceClientConfigGCE
+spawn-fcgi
+tomcat
+tomcat10
+uwsgi
+xsp
+zeromq
+## source: Repology openmandriva_rolling category Servers (package names)
+aardvark-dns
+cloudmonkey
+cntb
+conmon
+crun
+docker-buildx
+docker-cli
+docker-compose
+grommunio-admin-api
+grommunio-admin-web
+grommunio-dav
+grommunio-index
+grommunio-mapi-header-php
+grommunio-sync
+grommunio-web
+gromox
+hcloud
+kea
+mailserver-config
+netavark
+onedev
+onedev-agent
+onedev-server
+packer
+pdns-recursor
+pgvector
+php-imap
+php-pspell
+podman
+podman-compose
+postsrsd
+swaks
+synapse
+traefik
+traefik-certs-dumper
+vaultwarden
+waagent
+wiredtiger
+www-user
+xmrig
+## source: Repology openindiana category Web Services/Application and Web Servers (package names)
+apache-tomcat
+apache2
+apr
+apr-util
+awstats
+commons-logging
+fastcgi
+garage
+goaccess
+gwsocket
+jenkins
+lighttpd
+memcached
+minio
+mod_auth_mellon
+mod_dtrace
+mod_fcgid
+mod_jk
+mod_perl
+mod_security2
+mod_wsgi
+nginx
+privoxy
+seaweedfs
+serf
+spawn-fcgi
+squid
+webalizer
+## source: Wikipedia Category:Web server software (article titles)
+AOLserver
+Adobe Atmosphere
+AlternC
+Apache HTTP Server
+Apache OJB
+Apache Tomcat
+Apache Traffic Server
+Application Request Routing
+Boa (web server)
+C10k problem
+CERN httpd
+CL-HTTP
+CPanel
+Caddy (web server)
+Cherokee (web server)
+Cyberpanel
+DirectAdmin
+Domain Technologie Control
+Eagle (application server)
+Embedded HTTP server
+FlyEnv
+Froxlor
+Google Web Server
+Gunicorn
+H2O (web server)
+HAProxy
+Helicon Ape
+Hiawatha (web server)
+I-MSCP
+IBM Lotus Foundations
+IBM WebSphere Application Server
+IBM WebSphere Application Server Community Edition
+ISPConfig
+In-kernel web server
+Internet Information Services
+JEUS
+Jetty (web server)
+Kiwix
+Kloxo
+LAMP (software bundle)
+Lighttpd
+LiteSpeed Web Server
+MAMP
+MacHTTP
+Microsoft Personal Web Server
+Mobile Web Server
+Mod deflate
+Mod gzip
+Mod proxy
+Mod qos
+Mod ssl
+Mod wsgi
+ModSecurity
+Mongoose (web server)
+Mongrel (web server)
+Mongrel2
+NCSA HTTPd
+NanoHTTPD
+NaviServer
+NetDynamics Application Server
+NetPresenz
+Netscape Application Server
+Nginx
+OpenResty
+Oracle iPlanet Web Server
+POCO C++ Libraries
+Perlbal
+Personal web server
+Phusion Passenger
+Plack (software)
+Plesk
+ProBiS
+Protein Structure Evaluation Suite & Server
+Protocol-based intrusion detection system
+Puma (web server)
+Roxen (web server)
+SAP NetWeaver Application Server
+Sambar Server
+ShimmerCat
+TUX web server
+Thttpd
+Tornado (web server)
+Traefik Proxy
+UWSGI
+Unicorn (web server)
+Vinyl Cache
+Virtualmin
+Virtuoso Universal Server
+WEBrick
+WampServer
+Web hosting control panel
+Web server
+WebSTAR
+Webmin
+Website monitoring
+Wt (web toolkit)
+XAMPP
+Xitami
+Yaws (web server)
+Zeus Web Server
+Zope
+## source: Wikipedia Category:Free web server software (article titles)
+AOLserver
+Apache HTTP Server
+Apache OJB
+Apache Tomcat
+Apache Traffic Server
+Boa (web server)
+CERN httpd
+Caddy (web server)
+Cherokee (web server)
+Gunicorn
+H2O (web server)
+HAProxy
+Hiawatha (web server)
+Jetty (web server)
+Kiwix
+LAMP (software bundle)
+Lighttpd
+MAMP
+Mobile Web Server
+Mod qos
+ModSecurity
+Mongrel (web server)
+Mongrel2
+NCSA HTTPd
+NanoHTTPD
+NaviServer
+Nginx
+Perlbal
+Plack (software)
+Puma (web server)
+Roxen (web server)
+TUX web server
+Thttpd
+Tornado (web server)
+Traefik Proxy
+UWSGI
+Unicorn (web server)
+Vinyl Cache
+Virtuoso Universal Server
+WEBrick
+XAMPP
+Xitami
+Yaws (web server)
+## source: Wikipedia Category:Web server software for Linux (article titles)
+Apache HTTP Server
+Apache Tomcat
+Cherokee (web server)
+GlassFish
+Google Web Server
+Gunicorn
+H2O (web server)
+Hiawatha (web server)
+IBM WebSphere Application Server
+Jetty (web server)
+Lighttpd
+LiteSpeed Web Server
+Mongoose (web server)
+Mongrel (web server)
+Mongrel2
+Nginx
+OpenResty
+Oracle iPlanet Web Server
+Phusion Passenger
+Puma (web server)
+Resin (software)
+Roxen (web server)
+SAP NetWeaver Application Server
+ShimmerCat
+Tornado (web server)
+UWSGI
+Unicorn (web server)
+WEBrick
+WildFly
+Yaws (web server)
+Zope
+## source: Wikipedia Category:Web server management software (article titles)
+AlternC
+AppDynamics
+CPanel
+Computer Associates
+CopperEgg
+Cyberpanel
+Datadog
+DirectAdmin
+Domain Technologie Control
+Dynatrace
+Froxlor
+Honeycomb (company)
+I-MSCP
+ISPConfig
+Kloxo
+Log monitor
+New Relic
+Nimsoft
+Pingdom
+Plesk
+Protocol-based intrusion detection system
+Runscope
+Splunk
+Stackify
+Verelo
+Virtualmin
+Web hosting control panel
+Webmin
+Website monitoring
+## source: Wikipedia Category:Web server software programmed in Java (article titles)
+Apache Tomcat
+GlassFish
+IBM WebSphere Application Server
+Jetty (web server)
+Oracle iPlanet Web Server
+Resin (software)
+SAP NetWeaver Application Server
+WildFly
+## source: kernel (head nouns: web server, HTTP server)
+     2  lsilogic web server
+     2  at lsilogic web server
+## source: src/freebsd (head nouns: web server, HTTP server)
+## source: src/cpython (head nouns: web server, HTTP server)
+## source: src/openjdk (head nouns: web server, HTTP server)
+## source: src/win32 (head nouns: web server, HTTP server)

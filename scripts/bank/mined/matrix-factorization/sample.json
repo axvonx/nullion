@@ -1,0 +1,126 @@
+[
+ {
+  "name": "rank-revealing QR",
+  "aliases": [
+   "RRQR",
+   "RRQR factorization",
+   "rank-revealing QR decomposition"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "two-dimensional singular-value decomposition",
+  "aliases": [
+   "2DSVD",
+   "two-dimensional SVD"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hessenberg reduction",
+  "aliases": [
+   "Hessenberg decomposition"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Weyr canonical form",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sparse NMF",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Orthogonal NMF",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Incomplete LU factorization (ILU)",
+  "aliases": [
+   "Incomplete LU factorization"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Rank-revealing LU factorization",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Bunch–Parlett factorization",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Parlett–Reid factorization",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hierarchical alternating least squares (HALS)",
+  "aliases": [
+   "Hierarchical alternating least squares"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "polar decomposition",
+  "aliases": [
+   "polar factorization"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "interpolative decomposition",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Modified Cholesky decomposition",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "non-negative matrix factorization",
+  "aliases": [
+   "NMF"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "alternating least squares",
+  "aliases": [
+   "ALS"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "rank factorization",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Aasen factorization",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CUR decomposition",
+  "aliases": [
+   "CUR matrix approximation",
+   "CUR factorization"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "probabilistic matrix factorization",
+  "aliases": [
+   "PMF"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

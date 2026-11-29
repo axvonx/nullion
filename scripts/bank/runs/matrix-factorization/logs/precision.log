@@ -1,0 +1,11 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py matrix-factorization sample  [0s, exit 0]
+matrix-factorization: sampled 20 of 57 unconfirmed answers -> scripts/bank/mined/matrix-factorization/sample.json
+
+--- haiku call, 35s, exit 0, prompt 7411 chars, stdout 4411 chars
+et al. 2005; Martinsson), A ≈ A[:,J]X. Memory leak fits domain specialists."}, "Modified Cholesky decomposition": {"member": true, "tier_ok": true, "why": "A named variant (Gill and Murray 1974) for factorizing matrices that are not positive definite, a kind in its own right in numerical texts. Heisenbug fits deep internals."}, "non-negative matrix factorization": {"member": true, "tier_ok": true, "why": "Listed in the scope as the learned NMF kind; the scope's example tier is Null pointer exception."}, "alternating least squares": {"member": true, "tier_ok": true, "why": "Listed in the scope as a learned factorization; the scope's example tier is Race condition."}, "rank factorization": {"member": true, "tier_ok": false, "why": "A standard textbook factorization A = FG (Meyer, Strang). It is taught in linear algebra courses, so Memory leak is too deep. Null pointer exception fits better."}, "Aasen factorization": {"member": true, "tier_ok": true, "why": "A named symmetric LTLᵀ factorization (Aasen 1971), with its own LAPACK routine family. Heisenbug fits specialists."}, "CUR decomposition": {"member": true, "tier_ok": true, "why": "A named kind in the randomized and data-analysis literature (Mahoney and Drineas 2009). Memory leak fits domain people."}, "probabilistic matrix factorization": {"member": true, "tier_ok": false, "why": "Listed in the scope as a learned factorization (Salakhutdinov and Mnih). The scope's example tier is Memory leak, not Null pointer exception."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py matrix-factorization score  [0s, exit 1]
+matrix-factorization: precision 75% (15/20), tier ok 12/20
+matrix-factorization: below 90%; fix the source plan or the filter before approving
+

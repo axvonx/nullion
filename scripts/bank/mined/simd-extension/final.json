@@ -1,0 +1,37 @@
+{
+ "simd-extension": [
+  {
+   "name": "SSE4A",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "AVX10.2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "I8MM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F16C",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AVX512-BMM",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "simd-extension": [
+   "SIMD",
+   "vector",
+   "instruction"
+  ]
+ }
+}

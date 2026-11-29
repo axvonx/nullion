@@ -1,0 +1,97 @@
+{
+ "error": "gemini failed after 2 attempts: ValueError: expected an object with a 'rust-crate' list",
+ "plan": {
+  "listings": [
+   {
+    "repo": "bytecodealliance/wasm-tools",
+    "path": "crates",
+    "type": "dir"
+   },
+   {
+    "repo": "bevyengine/bevy",
+    "path": "crates",
+    "type": "dir"
+   }
+  ],
+  "repology": [
+   {
+    "repo": "pureos_landing",
+    "category": "rust"
+   },
+   {
+    "repo": "mageia_cauldron",
+    "category": "Development/Rust"
+   },
+   {
+    "repo": "ubuntu_27_04",
+    "category": "universe/rust"
+   },
+   {
+    "repo": "opensuse_leap_15_6",
+    "category": "Development/Languages/Rust"
+   },
+   {
+    "repo": "exherbo",
+    "category": "dev-rust"
+   }
+  ],
+  "heads": [
+   "runtime",
+   "parser",
+   "crate"
+  ],
+  "trees": [
+   "src/rust"
+  ],
+  "covers": {
+   "async runtimes": [
+    "pureos_landing/rust",
+    "ubuntu_27_04/universe/rust",
+    "src/rust"
+   ],
+   "serialization": [
+    "pureos_landing/rust",
+    "mageia_cauldron/Development/Rust",
+    "ubuntu_27_04/universe/rust"
+   ],
+   "web frameworks and HTTP": [
+    "pureos_landing/rust",
+    "ubuntu_27_04/universe/rust",
+    "mageia_cauldron/Development/Rust"
+   ],
+   "command-line parsing": [
+    "pureos_landing/rust",
+    "opensuse_leap_15_6/Development/Languages/Rust",
+    "exherbo/dev-rust"
+   ],
+   "errors": [
+    "pureos_landing/rust",
+    "ubuntu_27_04/universe/rust"
+   ],
+   "logging and tracing": [
+    "pureos_landing/rust",
+    "ubuntu_27_04/universe/rust"
+   ],
+   "parallelism and concurrency": [
+    "pureos_landing/rust",
+    "mageia_cauldron/Development/Rust"
+   ],
+   "randomness": [
+    "pureos_landing/rust",
+    "opensuse_leap_15_6/Development/Languages/Rust"
+   ],
+   "parsing": [
+    "pureos_landing/rust",
+    "bytecodealliance/wasm-tools/crates",
+    "src/rust"
+   ],
+   "data structures and numerics": [
+    "pureos_landing/rust",
+    "bevyengine/bevy/crates"
+   ]
+  },
+  "context": [
+   "crate"
+  ]
+ }
+}

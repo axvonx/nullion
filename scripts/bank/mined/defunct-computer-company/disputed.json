@@ -1,0 +1,3488 @@
+[
+ {
+  "name": "EZchip Semiconductor",
+  "a": {
+   "name": "EZchip Semiconductor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "source torvalds/linux/drivers/net/ethernet dir: ezchip",
+   "why": "network processor maker acquired by Mellanox in 2016"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Silicon Graphics",
+  "a": {
+   "name": "Silicon Graphics",
+   "aliases": [
+    "sgi"
+   ],
+   "judge": "npe",
+   "evidence": "source torvalds/linux/drivers/net/ethernet dir: sgi",
+   "why": "workstation and supercomputer maker; the company was sold and then absorbed by HPE"
+  },
+  "b": {
+   "name": "Silicon Graphics",
+   "aliases": [
+    "SGI"
+   ],
+   "judge": "race",
+   "evidence": "sgi (drivers/net/ethernet dir name)",
+   "why": "workstation maker, bankrupt 2009, absorbed"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xircom",
+  "a": {
+   "name": "Xircom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "source torvalds/linux/drivers/net/ethernet dir: xircom",
+   "why": "PC card network adapter maker acquired by Intel in 2001"
+  },
+  "b": {
+   "name": "Xircom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xircom (drivers/net/ethernet dir name)",
+   "why": "PC card NIC maker, acquired by Intel"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EZchip",
+  "a": null,
+  "b": {
+   "name": "EZchip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ezchip (drivers/net/ethernet dir name)",
+   "why": "network processor maker, acquired by Mellanox"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Seeq Technology",
+  "a": null,
+  "b": {
+   "name": "Seeq Technology",
+   "aliases": [
+    "SEEQ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "seeq (drivers/net/ethernet dir name)",
+   "why": "Ethernet chip maker, acquired by Lattice"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amiga Corporation",
+  "a": {
+   "name": "Amiga Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Amiga Corporation",
+   "why": "scope example; original Amiga maker"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Wang Laboratories",
+  "a": {
+   "name": "Wang Laboratories",
+   "aliases": [
+    "Wang"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope example; Inbox candidate"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amdahl Corporation",
+  "a": {
+   "name": "Amdahl Corporation",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Amdahl Corporation",
+   "why": "mainframes absorbed by Fujitsu"
+  },
+  "b": {
+   "name": "Amdahl Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Amdahl Corporation",
+   "why": "mainframes absorbed by Fujitsu"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Silicon Graphics",
+  "a": {
+   "name": "Silicon Graphics",
+   "aliases": [
+    "Silicon Graphics International"
+   ],
+   "judge": "npe",
+   "evidence": "Silicon Graphics",
+   "why": "workstations; name now a HPE brand"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cray",
+  "a": {
+   "name": "Cray",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cray",
+   "why": "supercomputers; name now an HPE division"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ATI Technologies",
+  "a": {
+   "name": "ATI Technologies",
+   "aliases": [
+    "ATI"
+   ],
+   "judge": "npe",
+   "evidence": "ATI Technologies",
+   "why": "graphics chips, absorbed by AMD"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MITS",
+  "a": {
+   "name": "MITS",
+   "aliases": [
+    "Micro Instrumentation and Telemetry Systems"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Micro Instrumentation and Telemetry Systems",
+   "why": "Inbox candidate; Altair 8800 maker"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Archive Corporation",
+  "a": {
+   "name": "Archive Corporation",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Archive Corporation",
+   "why": "tape drives"
+  },
+  "b": {
+   "name": "Archive Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Archive Corporation",
+   "why": "tape drives, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Escom AG",
+  "a": {
+   "name": "Escom AG",
+   "aliases": [
+    "Escom"
+   ],
+   "judge": "leak",
+   "evidence": "Escom AG",
+   "why": "German PC maker, bankrupt"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Elonex",
+  "a": {
+   "name": "Elonex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Elonex",
+   "why": "UK PC maker"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Mouse Systems",
+  "a": {
+   "name": "Mouse Systems",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mouse Systems",
+   "why": "mouse maker"
+  },
+  "b": {
+   "name": "Mouse Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Mouse Systems",
+   "why": "optical mice, defunct"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "EMC Corporation",
+  "a": {
+   "name": "EMC Corporation",
+   "aliases": [
+    "EMC"
+   ],
+   "judge": "leak",
+   "evidence": "EMC Corporation",
+   "why": "storage, absorbed by Dell"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Palm, Inc.",
+  "a": {
+   "name": "Palm, Inc.",
+   "aliases": [
+    "Palm Inc"
+   ],
+   "judge": "leak",
+   "evidence": "Palm, Inc.",
+   "why": "PDAs, absorbed by HP"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MPC Corporation",
+  "a": {
+   "name": "MPC Corporation",
+   "aliases": [
+    "MPC"
+   ],
+   "judge": "leak",
+   "evidence": "MPC Corporation",
+   "why": "PC maker"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Drobo",
+  "a": {
+   "name": "Drobo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Drobo",
+   "why": "NAS storage"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Adaptec",
+  "a": {
+   "name": "Adaptec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Adaptec",
+   "why": "SCSI controllers, absorbed by Microsemi"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Adage, Inc.",
+  "a": {
+   "name": "Adage, Inc.",
+   "aliases": [
+    "Adage"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Adage, Inc.",
+   "why": "graphics computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Agere Systems",
+  "a": {
+   "name": "Agere Systems",
+   "aliases": [
+    "Agere"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Agere Systems",
+   "why": "chips, merged into LSI"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Agámi Systems",
+  "a": {
+   "name": "Agámi Systems",
+   "aliases": [
+    "Agami Systems"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Agámi Systems",
+   "why": "storage"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Alfaskop",
+  "a": {
+   "name": "Alfaskop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alfaskop",
+   "why": "Swedish terminals and computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ambra Computer Corporation",
+  "a": {
+   "name": "Ambra Computer Corporation",
+   "aliases": [
+    "Ambra"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ambra Computer Corporation",
+   "why": "PC maker"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ambric",
+  "a": {
+   "name": "Ambric",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ambric",
+   "why": "dataflow chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ampro",
+  "a": {
+   "name": "Ampro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ampro",
+   "why": "embedded computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Anderson Jacobson",
+  "a": {
+   "name": "Anderson Jacobson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anderson Jacobson",
+   "why": "terminals and modems"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Anelex",
+  "a": {
+   "name": "Anelex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anelex",
+   "why": "printers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Anobit",
+  "a": {
+   "name": "Anobit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anobit",
+   "why": "flash controllers, absorbed by Apple"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Applied Digital Data Systems",
+  "a": {
+   "name": "Applied Digital Data Systems",
+   "aliases": [
+    "ADDS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Applied Digital Data Systems",
+   "why": "terminals"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Applied Magnetics Corporation",
+  "a": {
+   "name": "Applied Magnetics Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Applied Magnetics Corporation",
+   "why": "disk heads"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Applied Micro Circuits Corporation",
+  "a": {
+   "name": "Applied Micro Circuits Corporation",
+   "aliases": [
+    "AMCC"
+   ],
+   "judge": "race",
+   "evidence": "Applied Micro Circuits Corporation",
+   "why": "chips, merged into MACOM"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Appro",
+  "a": {
+   "name": "Appro",
+   "aliases": [
+    "Appro International"
+   ],
+   "judge": "race",
+   "evidence": "Appro",
+   "why": "clusters, absorbed by Cray"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AuthenTec",
+  "a": {
+   "name": "AuthenTec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AuthenTec",
+   "why": "fingerprint sensors, absorbed by Apple"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Autonetics",
+  "a": {
+   "name": "Autonetics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Autonetics",
+   "why": "avionics computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Basic/Four",
+  "a": {
+   "name": "Basic/Four",
+   "aliases": [
+    "Basic Four"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Basic/Four",
+   "why": "business minicomputers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Benson-Lehner Corporation",
+  "a": {
+   "name": "Benson-Lehner Corporation",
+   "aliases": [
+    "Benson-Lehner"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Benson-Lehner Corporation",
+   "why": "plotters"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BiiN",
+  "a": {
+   "name": "BiiN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BiiN",
+   "why": "fault-tolerant computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bipolar Integrated Technology",
+  "a": {
+   "name": "Bipolar Integrated Technology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bipolar Integrated Technology",
+   "why": "bipolar chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "British Tabulating Machine Company",
+  "a": {
+   "name": "British Tabulating Machine Company",
+   "aliases": [
+    "BTM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "British Tabulating Machine Company",
+   "why": "tabulators, merged into ICT"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bunker Ramo",
+  "a": {
+   "name": "Bunker Ramo",
+   "aliases": [
+    "Bunker-Ramo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bunker Ramo",
+   "why": "computer systems"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CARDCO",
+  "a": {
+   "name": "CARDCO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CARDCO",
+   "why": "Apple II peripherals"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CPT Corporation",
+  "a": {
+   "name": "CPT Corporation",
+   "aliases": [
+    "CPT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CPT Corporation",
+   "why": "word processors"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Calcomp",
+  "a": {
+   "name": "Calcomp",
+   "aliases": [
+    "CalComp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Calcomp",
+   "why": "plotters and drives"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Canesta",
+  "a": {
+   "name": "Canesta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Canesta",
+   "why": "depth sensor chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cavium",
+  "a": {
+   "name": "Cavium",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cavium",
+   "why": "network chips, absorbed by Marvell"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Centronics",
+  "a": {
+   "name": "Centronics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Centronics",
+   "why": "printers; parallel connector"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Century Data Systems",
+  "a": {
+   "name": "Century Data Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Century Data Systems",
+   "why": "terminals and disks"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Certance",
+  "a": {
+   "name": "Certance",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Certance",
+   "why": "tape drives, absorbed by Quantum"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cherrypal",
+  "a": {
+   "name": "Cherrypal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cherrypal",
+   "why": "small PCs"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Chumby",
+  "a": {
+   "name": "Chumby",
+   "aliases": [
+    "Chumby Industries"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chumby",
+   "why": "internet devices"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Compugraphic",
+  "a": {
+   "name": "Compugraphic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compugraphic",
+   "why": "typesetters"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Computer Control Company",
+  "a": {
+   "name": "Computer Control Company",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Computer Control Company",
+   "why": "DDP minicomputers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Computer Memories, Inc.",
+  "a": {
+   "name": "Computer Memories, Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Computer Memories, Inc.",
+   "why": "disk memory"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Concurrent Computer Corporation",
+  "a": {
+   "name": "Concurrent Computer Corporation",
+   "aliases": [
+    "Concurrent Computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Concurrent Computer Corporation",
+   "why": "real-time computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Covox",
+  "a": {
+   "name": "Covox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Covox",
+   "why": "parallel-port audio"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DTK Computer",
+  "a": {
+   "name": "DTK Computer",
+   "aliases": [
+    "DTK"
+   ],
+   "judge": "race",
+   "evidence": "DTK Computer",
+   "why": "PC clones"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Datacube Inc.",
+  "a": {
+   "name": "Datacube Inc.",
+   "aliases": [
+    "Datacube"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Datacube Inc.",
+   "why": "image processing boards"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DayStar Digital",
+  "a": {
+   "name": "DayStar Digital",
+   "aliases": [
+    "DayStar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DayStar Digital",
+   "why": "Mac accelerators"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Decision Data",
+  "a": {
+   "name": "Decision Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Decision Data",
+   "why": "terminals"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Distributed Processing Technology",
+  "a": {
+   "name": "Distributed Processing Technology",
+   "aliases": [
+    "DPT"
+   ],
+   "judge": "race",
+   "evidence": "Distributed Processing Technology",
+   "why": "SCSI controllers, absorbed by Adaptec"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Dot Hill Systems",
+  "a": {
+   "name": "Dot Hill Systems",
+   "aliases": [
+    "Dot Hill"
+   ],
+   "judge": "race",
+   "evidence": "Dot Hill Systems",
+   "why": "storage, absorbed by Seagate"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ESL Incorporated",
+  "a": {
+   "name": "ESL Incorporated",
+   "aliases": [
+    "ESL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ESL Incorporated",
+   "why": "TRW computer systems"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ETA Systems",
+  "a": {
+   "name": "ETA Systems",
+   "aliases": [
+    "ETA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ETA Systems",
+   "why": "supercomputers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Eckert–Mauchly Computer Corporation",
+  "a": {
+   "name": "Eckert–Mauchly Computer Corporation",
+   "aliases": [
+    "EMCC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eckert–Mauchly Computer Corporation",
+   "why": "UNIVAC predecessor"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Eldorado Electrodata",
+  "a": {
+   "name": "Eldorado Electrodata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eldorado Electrodata",
+   "why": "Burroughs computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Electronic Associates",
+  "a": {
+   "name": "Electronic Associates",
+   "aliases": [
+    "EAI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Electronic Associates",
+   "why": "analog computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Elephant Memory Systems",
+  "a": {
+   "name": "Elephant Memory Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elephant Memory Systems",
+   "why": "memory boards"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "English Electric",
+  "a": {
+   "name": "English Electric",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "English Electric",
+   "why": "computers merged into ICL"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Equinox Systems",
+  "a": {
+   "name": "Equinox Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Equinox Systems",
+   "why": "multiport serial boards"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Exidy",
+  "a": {
+   "name": "Exidy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Exidy",
+   "why": "arcade maker and Sorcerer computer"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Exponential Technology",
+  "a": {
+   "name": "Exponential Technology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Exponential Technology",
+   "why": "CPU chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Eye-Fi",
+  "a": {
+   "name": "Eye-Fi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eye-Fi",
+   "why": "Wi-Fi SD cards"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Faroudja",
+  "a": {
+   "name": "Faroudja",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Faroudja",
+   "why": "video chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FingerWorks",
+  "a": {
+   "name": "FingerWorks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FingerWorks",
+   "why": "multitouch input, absorbed by Apple"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Freescale Semiconductor",
+  "a": {
+   "name": "Freescale Semiconductor",
+   "aliases": [
+    "Freescale"
+   ],
+   "judge": "race",
+   "evidence": "Freescale Semiconductor",
+   "why": "chips, absorbed by NXP"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fujitsu Siemens Computers",
+  "a": {
+   "name": "Fujitsu Siemens Computers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fujitsu Siemens Computers",
+   "why": "PC and server joint venture"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Future Domain",
+  "a": {
+   "name": "Future Domain",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Future Domain",
+   "why": "SCSI controllers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GENICOM",
+  "a": {
+   "name": "GENICOM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GENICOM",
+   "why": "printers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "General Automation",
+  "a": {
+   "name": "General Automation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "General Automation",
+   "why": "minicomputers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "General Instrument",
+  "a": {
+   "name": "General Instrument",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "General Instrument",
+   "why": "AY-3-8910 sound chip maker"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Genisco Technology",
+  "a": {
+   "name": "Genisco Technology",
+   "aliases": [
+    "Genisco"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Genisco Technology",
+   "why": "computers and displays"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Global Village Communication",
+  "a": {
+   "name": "Global Village Communication",
+   "aliases": [
+    "Global Village"
+   ],
+   "judge": "race",
+   "evidence": "Global Village Communication",
+   "why": "Mac modems"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Goodyear Aerospace",
+  "a": {
+   "name": "Goodyear Aerospace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Goodyear Aerospace",
+   "why": "STARAN parallel computer"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GoldStar",
+  "a": {
+   "name": "GoldStar",
+   "aliases": [
+    "Goldstar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GoldStar",
+   "why": "electronics, became LG"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Grid Systems",
+  "a": {
+   "name": "Grid Systems",
+   "aliases": [
+    "GRiD"
+   ],
+   "judge": "race",
+   "evidence": "Grid Systems",
+   "why": "GRiD Compass laptop"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Great Valley Products",
+  "a": {
+   "name": "Great Valley Products",
+   "aliases": [
+    "GVP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Great Valley Products",
+   "why": "Amiga accelerators"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HAL Computer Systems",
+  "a": {
+   "name": "HAL Computer Systems",
+   "aliases": [
+    "HAL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HAL Computer Systems",
+   "why": "SPARC64 processors"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HandEra",
+  "a": {
+   "name": "HandEra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HandEra",
+   "why": "PDAs"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Handspring, Inc.",
+  "a": {
+   "name": "Handspring, Inc.",
+   "aliases": [
+    "Handspring"
+   ],
+   "judge": "race",
+   "evidence": "Handspring, Inc.",
+   "why": "Visor PDAs, merged into Palm"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hifn",
+  "a": {
+   "name": "Hifn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hifn",
+   "why": "compression chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Humane Inc.",
+  "a": {
+   "name": "Humane Inc.",
+   "aliases": [
+    "Humane"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Humane Inc.",
+   "why": "AI Pin wearable"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IM Flash Technologies",
+  "a": {
+   "name": "IM Flash Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IM Flash Technologies",
+   "why": "Intel-Micron flash JV"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "InPhase Technologies",
+  "a": {
+   "name": "InPhase Technologies",
+   "aliases": [
+    "InPhase"
+   ],
+   "judge": "heisenbug",
+   "evidence": "InPhase Technologies",
+   "why": "holographic storage"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Indilinx",
+  "a": {
+   "name": "Indilinx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Indilinx",
+   "why": "SSD controllers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Information International, Inc.",
+  "a": {
+   "name": "Information International, Inc.",
+   "aliases": [
+    "III"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Information International, Inc.",
+   "why": "computer graphics systems"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Informer Computer Terminals",
+  "a": {
+   "name": "Informer Computer Terminals",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Informer Computer Terminals",
+   "why": "terminals"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "InteGraphics Systems",
+  "a": {
+   "name": "InteGraphics Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InteGraphics Systems",
+   "why": "graphics systems"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "International Computers and Tabulators",
+  "a": {
+   "name": "International Computers and Tabulators",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "International Computers and Tabulators",
+   "why": "predecessor of ICL"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "International Rectifier",
+  "a": {
+   "name": "International Rectifier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "International Rectifier",
+   "why": "power chips, absorbed by Infineon"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Intégral Peripherals",
+  "a": {
+   "name": "Intégral Peripherals",
+   "aliases": [
+    "Integral Peripherals"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Intégral Peripherals",
+   "why": "disk drives"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IoSafe",
+  "a": {
+   "name": "IoSafe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IoSafe",
+   "why": "rugged storage"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Kempston Micro Electronics",
+  "a": {
+   "name": "Kempston Micro Electronics",
+   "aliases": [
+    "Kempston"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kempston Micro Electronics",
+   "why": "ZX Spectrum peripherals"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Kienzle Computer",
+  "a": {
+   "name": "Kienzle Computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kienzle Computer",
+   "why": "German computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Laser Magnetic Storage International",
+  "a": {
+   "name": "Laser Magnetic Storage International",
+   "aliases": [
+    "LMSI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Laser Magnetic Storage International",
+   "why": "optical drives"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Leap Motion",
+  "a": {
+   "name": "Leap Motion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Leap Motion",
+   "why": "motion sensors, renamed Ultraleap"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Lee Data",
+  "a": {
+   "name": "Lee Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lee Data",
+   "why": "terminals"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Lexra",
+  "a": {
+   "name": "Lexra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lexra",
+   "why": "MIPS-compatible CPU cores"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LogAbax",
+  "a": {
+   "name": "LogAbax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LogAbax",
+   "why": "French computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Luxor AB",
+  "a": {
+   "name": "Luxor AB",
+   "aliases": [
+    "Luxor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Luxor AB",
+   "why": "Swedish computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "M-Systems",
+  "a": {
+   "name": "M-Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "M-Systems",
+   "why": "flash, absorbed by SanDisk"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Magnum Semiconductor",
+  "a": {
+   "name": "Magnum Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magnum Semiconductor",
+   "why": "video chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Maxim Integrated",
+  "a": {
+   "name": "Maxim Integrated",
+   "aliases": [
+    "Maxim"
+   ],
+   "judge": "race",
+   "evidence": "Maxim Integrated",
+   "why": "chips, absorbed by ADI"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Maynard Electronics",
+  "a": {
+   "name": "Maynard Electronics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Maynard Electronics",
+   "why": "tape drives"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MicroUnity",
+  "a": {
+   "name": "MicroUnity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MicroUnity",
+   "why": "media processor design"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Micronics",
+  "a": {
+   "name": "Micronics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Micronics",
+   "why": "motherboards"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Microsemi",
+  "a": {
+   "name": "Microsemi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsemi",
+   "why": "chips, absorbed by Microchip"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Mindspeed Technologies",
+  "a": {
+   "name": "Mindspeed Technologies",
+   "aliases": [
+    "Mindspeed"
+   ],
+   "judge": "race",
+   "evidence": "Mindspeed Technologies",
+   "why": "chips, absorbed by Skyworks"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Miracle Systems",
+  "a": {
+   "name": "Miracle Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Miracle Systems",
+   "why": "video capture cards"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MoSys",
+  "a": {
+   "name": "MoSys",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MoSys",
+   "why": "memory IP, renamed Peraso"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Motion Computing",
+  "a": {
+   "name": "Motion Computing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Motion Computing",
+   "why": "rugged tablets"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Mountain Computer",
+  "a": {
+   "name": "Mountain Computer",
+   "aliases": [
+    "Mountain Hardware"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mountain Computer",
+   "why": "Apple II and S-100 cards"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Movidius",
+  "a": {
+   "name": "Movidius",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Movidius",
+   "why": "vision chips, absorbed by Intel"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Neoware",
+  "a": {
+   "name": "Neoware",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Neoware",
+   "why": "thin clients, absorbed by HP"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Norsk Data",
+  "a": {
+   "name": "Norsk Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Norsk Data",
+   "why": "Norwegian computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Novint Technologies",
+  "a": {
+   "name": "Novint Technologies",
+   "aliases": [
+    "Novint"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Novint Technologies",
+   "why": "haptic Falcon controller"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OCZ",
+  "a": {
+   "name": "OCZ",
+   "aliases": [
+    "OCZ Technology"
+   ],
+   "judge": "race",
+   "evidence": "OCZ",
+   "why": "SSDs, absorbed by Toshiba"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OQO",
+  "a": {
+   "name": "OQO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OQO",
+   "why": "palmtop PCs"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OnStream",
+  "a": {
+   "name": "OnStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OnStream",
+   "why": "tape drives"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "One Per Desk",
+  "a": {
+   "name": "One Per Desk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "One Per Desk",
+   "why": "all-in-one PC"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Orange Micro",
+  "a": {
+   "name": "Orange Micro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orange Micro",
+   "why": "parallel-port hardware"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "P.A. Semi",
+  "a": {
+   "name": "P.A. Semi",
+   "aliases": [
+    "PA Semi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "P.A. Semi",
+   "why": "CPU design, absorbed by Apple"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PLX Technology",
+  "a": {
+   "name": "PLX Technology",
+   "aliases": [
+    "PLX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PLX Technology",
+   "why": "PCI bridge chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PSC Inc.",
+  "a": {
+   "name": "PSC Inc.",
+   "aliases": [
+    "PSC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PSC Inc.",
+   "why": "barcode scanners"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Pano Logic",
+  "a": {
+   "name": "Pano Logic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pano Logic",
+   "why": "zero clients"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Parallan Computer",
+  "a": {
+   "name": "Parallan Computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parallan Computer",
+   "why": "parallel computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Parallax Graphics",
+  "a": {
+   "name": "Parallax Graphics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parallax Graphics",
+   "why": "graphics systems"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Pencept",
+  "a": {
+   "name": "Pencept",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pencept",
+   "why": "pen input"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Perceptive Pixel",
+  "a": {
+   "name": "Perceptive Pixel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Perceptive Pixel",
+   "why": "multitouch displays, absorbed by Microsoft"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Percom",
+  "a": {
+   "name": "Percom",
+   "aliases": [
+    "Percom Data"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Percom",
+   "why": "disk interfaces"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Periphere Computer Systeme",
+  "a": {
+   "name": "Periphere Computer Systeme",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Periphere Computer Systeme",
+   "why": "German peripherals"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Phantom Entertainment",
+  "a": {
+   "name": "Phantom Entertainment",
+   "aliases": [
+    "Phantom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Phantom Entertainment",
+   "why": "never-shipped console maker"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Phase5",
+  "a": {
+   "name": "Phase5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phase5",
+   "why": "Amiga accelerators"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Pinnacle Systems",
+  "a": {
+   "name": "Pinnacle Systems",
+   "aliases": [
+    "Pinnacle"
+   ],
+   "judge": "race",
+   "evidence": "Pinnacle Systems",
+   "why": "video cards, absorbed by Avid"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Pixel Qi",
+  "a": {
+   "name": "Pixel Qi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pixel Qi",
+   "why": "low-power displays"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Plus Development",
+  "a": {
+   "name": "Plus Development",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Plus Development",
+   "why": "Hardcard drives"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PolyMorphic Systems",
+  "a": {
+   "name": "PolyMorphic Systems",
+   "aliases": [
+    "PolyMorphic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PolyMorphic Systems",
+   "why": "PC maker"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PortalPlayer",
+  "a": {
+   "name": "PortalPlayer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PortalPlayer",
+   "why": "media chips, absorbed by Nvidia"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Powers-Samas",
+  "a": {
+   "name": "Powers-Samas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Powers-Samas",
+   "why": "punch-card machines, merged into ICT"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PrairieTek",
+  "a": {
+   "name": "PrairieTek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PrairieTek",
+   "why": "hard disks"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Procom Technology",
+  "a": {
+   "name": "Procom Technology",
+   "aliases": [
+    "Procom"
+   ],
+   "judge": "race",
+   "evidence": "Procom Technology",
+   "why": "storage"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Prológica",
+  "a": {
+   "name": "Prológica",
+   "aliases": [
+    "Prologica"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Prológica Indústria e Comércio de Microcomputadores",
+   "why": "Brazilian micros"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Prometheus Products",
+  "a": {
+   "name": "Prometheus Products",
+   "aliases": [
+    "Prometheus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Prometheus Products",
+   "why": "modems"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Proview International Holdings",
+  "a": {
+   "name": "Proview International Holdings",
+   "aliases": [
+    "Proview"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Proview International Holdings",
+   "why": "monitors"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quadrics (company)",
+  "a": {
+   "name": "Quadrics (company)",
+   "aliases": [
+    "Quadrics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quadrics (company)",
+   "why": "supercomputer interconnects"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RLX Technologies",
+  "a": {
+   "name": "RLX Technologies",
+   "aliases": [
+    "RLX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RLX Technologies",
+   "why": "blade servers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ralink",
+  "a": {
+   "name": "Ralink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ralink",
+   "why": "Wi-Fi chips, absorbed by MediaTek"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Reeves Instrument Corporation",
+  "a": {
+   "name": "Reeves Instrument Corporation",
+   "aliases": [
+    "Reeves Instrument"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Reeves Instrument Corporation",
+   "why": "analog computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "S3 Graphics",
+  "a": {
+   "name": "S3 Graphics",
+   "aliases": [
+    "S3"
+   ],
+   "judge": "race",
+   "evidence": "S3 Graphics",
+   "why": "graphics chips, absorbed by HTC"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SMT Goupil",
+  "a": {
+   "name": "SMT Goupil",
+   "aliases": [
+    "Goupil"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SMT Goupil",
+   "why": "French portable PCs"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "STec",
+  "a": {
+   "name": "STec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STec",
+   "why": "SSDs, absorbed by Western Digital"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SWTPC",
+  "a": {
+   "name": "SWTPC",
+   "aliases": [
+    "Southwest Technical Products"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SWTPC",
+   "why": "6800 computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SandForce",
+  "a": {
+   "name": "SandForce",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SandForce",
+   "why": "SSD controllers, absorbed by LSI"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SiRF",
+  "a": {
+   "name": "SiRF",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SiRF",
+   "why": "GPS chips, absorbed by CSR"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SigmaTel",
+  "a": {
+   "name": "SigmaTel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SigmaTel",
+   "why": "audio chips, absorbed by Freescale"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Silicon Image",
+  "a": {
+   "name": "Silicon Image",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Silicon Image",
+   "why": "HDMI chips, absorbed by Lattice"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Silicon Optix",
+  "a": {
+   "name": "Silicon Optix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Silicon Optix",
+   "why": "video chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Siliconix",
+  "a": {
+   "name": "Siliconix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Siliconix",
+   "why": "power chips, absorbed by Vishay"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Simtek Corporation",
+  "a": {
+   "name": "Simtek Corporation",
+   "aliases": [
+    "Simtek"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simtek Corporation",
+   "why": "nvSRAM chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Sirius Systems Technology",
+  "a": {
+   "name": "Sirius Systems Technology",
+   "aliases": [
+    "Sirius"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sirius Systems Technology",
+   "why": "Victor 9000 computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Soyo Group",
+  "a": {
+   "name": "Soyo Group",
+   "aliases": [
+    "Soyo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Soyo Group",
+   "why": "motherboards"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Spansion",
+  "a": {
+   "name": "Spansion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spansion",
+   "why": "flash, absorbed by Cypress"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Spider Systems",
+  "a": {
+   "name": "Spider Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spider Systems",
+   "why": "Scottish computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SunRiver Data Systems",
+  "a": {
+   "name": "SunRiver Data Systems",
+   "aliases": [
+    "SunRiver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SunRiver Data Systems",
+   "why": "terminals"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Supra Corporation",
+  "a": {
+   "name": "Supra Corporation",
+   "aliases": [
+    "Supra"
+   ],
+   "judge": "race",
+   "evidence": "Supra Corporation",
+   "why": "modems"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Symbios Logic",
+  "a": {
+   "name": "Symbios Logic",
+   "aliases": [
+    "Symbios"
+   ],
+   "judge": "race",
+   "evidence": "Symbios Logic",
+   "why": "SCSI chips, absorbed by LSI"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "System Industries",
+  "a": {
+   "name": "System Industries",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "System Industries",
+   "why": "disk storage"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tabula, Inc.",
+  "a": {
+   "name": "Tabula, Inc.",
+   "aliases": [
+    "Tabula"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tabula, Inc.",
+   "why": "FPGA startup"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tadpole Computer",
+  "a": {
+   "name": "Tadpole Computer",
+   "aliases": [
+    "Tadpole"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tadpole Computer",
+   "why": "portable computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tandem Computers",
+  "a": {
+   "name": "Tandem Computers",
+   "aliases": [
+    "Tandem"
+   ],
+   "judge": "race",
+   "evidence": "Tandem Computers",
+   "why": "NonStop systems, absorbed by Compaq"
+  },
+  "b": {
+   "name": "Tandem Computers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "defunct list: Tandem Computers",
+   "why": "fault-tolerant servers, bought by Compaq"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tandy Corporation",
+  "a": {
+   "name": "Tandy Corporation",
+   "aliases": [
+    "Tandy"
+   ],
+   "judge": "race",
+   "evidence": "Tandy Corporation",
+   "why": "TRS-80 maker"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Teletype Corporation",
+  "a": {
+   "name": "Teletype Corporation",
+   "aliases": [
+    "Teletype"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Teletype Corporation",
+   "why": "teleprinters, absorbed by AT&T"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "The Digital Group",
+  "a": {
+   "name": "The Digital Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Digital Group",
+   "why": "1970s kit computers"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Three Rivers Computer Corporation",
+  "a": {
+   "name": "Three Rivers Computer Corporation",
+   "aliases": [
+    "Three Rivers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Three Rivers Computer Corporation",
+   "why": "PERQ workstations"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tilera",
+  "a": {
+   "name": "Tilera",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tilera",
+   "why": "manycore chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TriGem",
+  "a": {
+   "name": "TriGem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TriGem",
+   "why": "Korean PC maker"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ubicom",
+  "a": {
+   "name": "Ubicom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ubicom",
+   "why": "IP3000 network chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VM Labs",
+  "a": {
+   "name": "VM Labs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VM Labs",
+   "why": "Nuon media chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VPL Research",
+  "a": {
+   "name": "VPL Research",
+   "aliases": [
+    "VPL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VPL Research",
+   "why": "DataGlove VR hardware"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Vadem",
+  "a": {
+   "name": "Vadem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vadem",
+   "why": "laptop chipsets"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Video Seven",
+  "a": {
+   "name": "Video Seven",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Video Seven",
+   "why": "graphics chips"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cabletron Systems",
+  "a": null,
+  "b": {
+   "name": "Cabletron Systems",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Cabletron Systems",
+   "why": "networking, renamed Enterasys"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bay Networks",
+  "a": null,
+  "b": {
+   "name": "Bay Networks",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Bay Networks",
+   "why": "networking, merged into Nortel"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nortel",
+  "a": null,
+  "b": {
+   "name": "Nortel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defunct list: Nortel",
+   "why": "networking gear, bankrupt"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Timex Sinclair",
+  "a": null,
+  "b": {
+   "name": "Timex Sinclair",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Timex Sinclair",
+   "why": "Sinclair-line PCs made by Timex"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Inmos",
+  "a": null,
+  "b": {
+   "name": "Inmos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Inmos",
+   "why": "transputer maker, absorbed by ST"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Rendition",
+  "a": null,
+  "b": {
+   "name": "Rendition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Rendition, Inc.",
+   "why": "3D graphics chips, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Scientific Data Systems",
+  "a": null,
+  "b": {
+   "name": "Scientific Data Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Scientific Data Systems",
+   "why": "SDS computers, absorbed by Xerox"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hayes Microcomputer Products",
+  "a": null,
+  "b": {
+   "name": "Hayes Microcomputer Products",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Hayes Microcomputer Products",
+   "why": "modems, bankrupt"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hercules Computer Technology",
+  "a": null,
+  "b": {
+   "name": "Hercules Computer Technology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Hercules Computer Technology",
+   "why": "graphics cards, defunct"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Genoa Systems",
+  "a": null,
+  "b": {
+   "name": "Genoa Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Genoa Systems",
+   "why": "graphics boards, defunct"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "E-mu Systems",
+  "a": null,
+  "b": {
+   "name": "E-mu Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: E-mu Systems",
+   "why": "synths and sound cards, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Dallas Semiconductor",
+  "a": null,
+  "b": {
+   "name": "Dallas Semiconductor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Dallas Semiconductor",
+   "why": "chips, absorbed by Maxim"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Integrated Device Technology",
+  "a": null,
+  "b": {
+   "name": "Integrated Device Technology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Integrated Device Technology",
+   "why": "SRAM and CPUs, absorbed by Renesas"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Mylex",
+  "a": null,
+  "b": {
+   "name": "Mylex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Mylex",
+   "why": "RAID controllers, absorbed by IBM"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BusLogic",
+  "a": null,
+  "b": {
+   "name": "BusLogic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: BusLogic",
+   "why": "SCSI adapters, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Chipcom",
+  "a": null,
+  "b": {
+   "name": "Chipcom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Chipcom",
+   "why": "Ethernet hubs, absorbed by IBM"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Enterasys Networks",
+  "a": null,
+  "b": {
+   "name": "Enterasys Networks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Enterasys Networks",
+   "why": "switches, absorbed by Extreme"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FORE Systems",
+  "a": null,
+  "b": {
+   "name": "FORE Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: FORE Systems",
+   "why": "ATM switches, absorbed by Marconi"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cascade Communications",
+  "a": null,
+  "b": {
+   "name": "Cascade Communications",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Cascade Communications",
+   "why": "frame relay switches, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ascend Communications",
+  "a": null,
+  "b": {
+   "name": "Ascend Communications",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Ascend Communications",
+   "why": "remote access gear, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Network Computing Devices",
+  "a": null,
+  "b": {
+   "name": "Network Computing Devices",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Network Computing Devices",
+   "why": "X terminals, defunct"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Digital Communications Associates",
+  "a": null,
+  "b": {
+   "name": "Digital Communications Associates",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: Digital Communications Associates",
+   "why": "PC comms hardware, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RCA Corporation",
+  "a": null,
+  "b": {
+   "name": "RCA Corporation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "defunct list: RCA Corporation",
+   "why": "mainframes, absorbed by GE"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hybricon Corporation",
+  "a": null,
+  "b": {
+   "name": "Hybricon Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Hybricon Corporation",
+   "why": "rack hardware, defunct"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cumana",
+  "a": null,
+  "b": {
+   "name": "Cumana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Cumana (company)",
+   "why": "floppy drives, defunct"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Colorado Memory Systems",
+  "a": null,
+  "b": {
+   "name": "Colorado Memory Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Colorado Memory Systems",
+   "why": "tape backup drives, absorbed by HP"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Eckert-Mauchly Computer Corporation",
+  "a": null,
+  "b": {
+   "name": "Eckert-Mauchly Computer Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Eckert–Mauchly Computer Corporation",
+   "why": "UNIVAC's original maker, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Burr-Brown Corporation",
+  "a": null,
+  "b": {
+   "name": "Burr-Brown Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Burr-Brown Corporation",
+   "why": "data converters, absorbed by TI"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "C-Cube",
+  "a": null,
+  "b": {
+   "name": "C-Cube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: C-Cube",
+   "why": "MPEG chips, absorbed by LSI"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Lantiq",
+  "a": null,
+  "b": {
+   "name": "Lantiq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Lantiq",
+   "why": "DSL chips, absorbed by Intel"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PictureTel",
+  "a": null,
+  "b": {
+   "name": "PictureTel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: PictureTel",
+   "why": "videoconferencing hardware, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Kalpana, Inc.",
+  "a": null,
+  "b": {
+   "name": "Kalpana, Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Kalpana, Inc.",
+   "why": "Ethernet switches, absorbed by Cisco"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Madge Networks",
+  "a": null,
+  "b": {
+   "name": "Madge Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Madge Networks",
+   "why": "token ring hardware, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Gandalf Technologies",
+  "a": null,
+  "b": {
+   "name": "Gandalf Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Gandalf Technologies",
+   "why": "networking hardware, defunct"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Penril",
+  "a": null,
+  "b": {
+   "name": "Penril",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Penril",
+   "why": "modems, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Telebit",
+  "a": null,
+  "b": {
+   "name": "Telebit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Telebit",
+   "why": "modems, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Proteon",
+  "a": null,
+  "b": {
+   "name": "Proteon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Proteon",
+   "why": "token ring routers, defunct"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ungermann-Bass",
+  "a": null,
+  "b": {
+   "name": "Ungermann-Bass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Ungermann-Bass",
+   "why": "LAN hardware, absorbed by Tandem"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SynOptics",
+  "a": null,
+  "b": {
+   "name": "SynOptics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: SynOptics",
+   "why": "Ethernet hubs, merged into Bay"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Newbridge Networks",
+  "a": null,
+  "b": {
+   "name": "Newbridge Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Newbridge Networks",
+   "why": "WAN switches, absorbed by Alcatel"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Foundry Networks",
+  "a": null,
+  "b": {
+   "name": "Foundry Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Foundry Networks",
+   "why": "network switches, absorbed by Brocade"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Redback Networks",
+  "a": null,
+  "b": {
+   "name": "Redback Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Redback Networks",
+   "why": "edge routers, absorbed by Ericsson"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Riverstone Networks",
+  "a": null,
+  "b": {
+   "name": "Riverstone Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Riverstone Networks",
+   "why": "routers and switches, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Force10",
+  "a": null,
+  "b": {
+   "name": "Force10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Force10",
+   "why": "data center switches, absorbed by Dell"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Alteon WebSystems",
+  "a": null,
+  "b": {
+   "name": "Alteon WebSystems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Alteon WebSystems",
+   "why": "load balancers, absorbed by Nortel"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Silver Peak Systems",
+  "a": null,
+  "b": {
+   "name": "Silver Peak Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Silver Peak Systems",
+   "why": "WAN optimizers, absorbed by HPE"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Starent Networks",
+  "a": null,
+  "b": {
+   "name": "Starent Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Starent Networks",
+   "why": "mobile gateways, absorbed by Cisco"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Barefoot Networks",
+  "a": null,
+  "b": {
+   "name": "Barefoot Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Barefoot Networks",
+   "why": "programmable switch chips, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Avocent",
+  "a": null,
+  "b": {
+   "name": "Avocent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Avocent",
+   "why": "KVM switches, absorbed by Vertiv"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nimble Storage",
+  "a": null,
+  "b": {
+   "name": "Nimble Storage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Nimble Storage",
+   "why": "hybrid flash arrays, absorbed by HPE"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NextIO",
+  "a": null,
+  "b": {
+   "name": "NextIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: NextIO",
+   "why": "I/O virtualization hardware, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Texas Memory Systems",
+  "a": null,
+  "b": {
+   "name": "Texas Memory Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Texas Memory Systems",
+   "why": "RAM SAN appliances, absorbed by IBM"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Storage Dimensions",
+  "a": null,
+  "b": {
+   "name": "Storage Dimensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Storage Dimensions",
+   "why": "storage subsystems, defunct"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Practical Peripherals",
+  "a": null,
+  "b": {
+   "name": "Practical Peripherals",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Practical Peripherals",
+   "why": "modems, absorbed"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Advanced Digital Information Corporation",
+  "a": null,
+  "b": {
+   "name": "Advanced Digital Information Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defunct list: Advanced Digital Information Corporation",
+   "why": "tape libraries, absorbed by Quantum"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MITS",
+  "a": {
+   "name": "MITS",
+   "aliases": [
+    "Micro Instrumentation and Telemetry Systems"
+   ],
+   "judge": "leak",
+   "evidence": "Micro Instrumentation and Telemetry Systems (Home computer hardware companies)",
+   "why": "Altair 8800 maker; the batch gives its expanded name"
+  },
+  "b": {
+   "name": "MITS",
+   "aliases": [
+    "Micro Instrumentation and Telemetry Systems"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Micro Instrumentation and Telemetry Systems (home computer list)",
+   "why": "Altair 8800 maker, defunct"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Acorn Computers",
+  "a": {
+   "name": "Acorn Computers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Acorn Computers (Home computer hardware companies)",
+   "why": "maker of the BBC Micro and Archimedes; the company is gone"
+  },
+  "b": {
+   "name": "Acorn Computers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Acorn Computers (home computer hardware list)",
+   "why": "BBC Micro and Archimedes maker, dissolved"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "MOS Technology",
+  "a": {
+   "name": "MOS Technology",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MOS Technology (Home computer hardware companies)",
+   "why": "6502 chip maker, bought by Commodore"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Timex Sinclair",
+  "a": {
+   "name": "Timex Sinclair",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Timex Sinclair (Home computer hardware companies)",
+   "why": "US arm of Sinclair's home computers"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Xilinx",
+  "a": {
+   "name": "Xilinx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xilinx (Defunct computer hardware companies)",
+   "why": "FPGA maker, acquired by AMD"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Wyse",
+  "a": {
+   "name": "Wyse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wyse (Defunct computer hardware companies)",
+   "why": "terminal maker, absorbed by Dell"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Be Inc.",
+  "a": {
+   "name": "Be Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Be Inc. (Home computer hardware companies)",
+   "why": "BeOS company that sold the BeBox"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Virident Systems",
+  "a": {
+   "name": "Virident Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Virident Systems (Defunct computer hardware companies)",
+   "why": "flash storage maker, bought by Western Digital"
+  },
+  "b": {
+   "name": "Virident Systems",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Virident Systems (defunct hardware list)",
+   "why": "flash storage maker acquired by WD"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Whiptail Technologies",
+  "a": {
+   "name": "Whiptail Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Whiptail Technologies (Defunct computer hardware companies)",
+   "why": "flash storage array maker"
+  },
+  "b": {
+   "name": "Whiptail Technologies",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Whiptail Technologies (defunct hardware list)",
+   "why": "flash storage array maker, acquired"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Xplore Technologies",
+  "a": {
+   "name": "Xplore Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xplore Technologies (Defunct computer hardware companies)",
+   "why": "rugged tablet maker, bought by Zebra"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Eyetech",
+  "a": {
+   "name": "Eyetech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eyetech (Home computer hardware companies)",
+   "why": "peripheral maker"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LanSlide Gaming PCs",
+  "a": {
+   "name": "LanSlide Gaming PCs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LanSlide Gaming PCs (Home computer hardware companies)",
+   "why": "gaming PC builder"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Tiki Data",
+  "a": {
+   "name": "Tiki Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tiki Data (Home computer hardware companies)",
+   "why": "Tiki 100 maker"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "UltraCade Technologies",
+  "a": {
+   "name": "UltraCade Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UltraCade Technologies (Home computer hardware companies)",
+   "why": "arcade hardware maker"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Velocity Micro",
+  "a": {
+   "name": "Velocity Micro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Velocity Micro (Home computer hardware companies)",
+   "why": "PC builder"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Virage Logic",
+  "a": null,
+  "b": {
+   "name": "Virage Logic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Virage Logic (defunct hardware list)",
+   "why": "chip IP and memory compiler firm, acquired"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Wellfleet Communications",
+  "a": null,
+  "b": {
+   "name": "Wellfleet Communications",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wellfleet Communications (defunct hardware list)",
+   "why": "router maker merged into Bay Networks"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Xedex",
+  "a": null,
+  "b": {
+   "name": "Xedex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xedex (defunct hardware list)",
+   "why": "obscure hardware maker, defunct"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Xsigo Systems",
+  "a": null,
+  "b": {
+   "name": "Xsigo Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xsigo Systems (defunct hardware list)",
+   "why": "I/O virtualization hardware, acquired by Oracle"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Xylogics",
+  "a": null,
+  "b": {
+   "name": "Xylogics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xylogics (defunct hardware list)",
+   "why": "terminal server maker, acquired"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Xyplex",
+  "a": null,
+  "b": {
+   "name": "Xyplex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xyplex (defunct hardware list)",
+   "why": "terminal server maker, acquired"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Creative Micro Designs",
+  "a": null,
+  "b": {
+   "name": "Creative Micro Designs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Creative Micro Designs (home computer hardware list)",
+   "why": "Apple II card maker, defunct"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Element 14",
+  "a": null,
+  "b": {
+   "name": "Element 14",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Element 14 Ltd. (home computer hardware list)",
+   "why": "UK chip firm acquired by Broadcom"
+  },
+  "batch": "batch-02.txt"
+ }
+]

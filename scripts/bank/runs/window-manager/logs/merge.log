@@ -1,0 +1,22 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py window-manager /Users/axvon/nullion/scripts/bank/mined/window-manager/final.json /Users/axvon/nullion/scripts/bank/mined/window-manager/agreed /Users/axvon/nullion/scripts/bank/mined/window-manager/resolved  [0s, exit 0]
+window-manager: 48 new candidates -> /Users/axvon/nullion/scripts/bank/mined/window-manager/final.json; 0 aliases added to bank/os-systems/window-manager.md
+
+--- haiku call, 7s, exit 0, prompt 4466 chars, stdout 71 chars
+[15:19:42] {"bitflip": "Qvwm", "womm": ["ratpoison", "dwm", "Xmonad"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/window-manager/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+window-manager: filled 48 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  15:19:43
+   Duration  210ms (transform 65%, tests 18%, import 15%, worker 1%)
+
+

@@ -1,0 +1,22 @@
+--- haiku call, 15s, exit 0, prompt 5344 chars, stdout 1139 chars
+[15:26:43] ```json
+[
+  {"name": "Pascal", "aliases": ["NVIDIA Pascal", "Pascal architecture"], "tier": "off-by-one"},
+  {"name": "Turing", "aliases": ["NVIDIA Turing", "Turing architecture"], "tier": "off-by-one"},
+  {"name": "Ampere", "aliases": ["NVIDIA Ampere", "Ampere architecture"], "tier": "off-by-one"},
+  {"name": "Hopper", "aliases": ["NVIDIA Hopper", "Hopper architecture"], "tier": "off-by-one"},
+  {"name": "Blackwell", "aliases": ["NVIDIA Blackwell", "Blackwell architecture"], "tier": "off-by-one"},
+  {"name": "RDNA", "aliases": ["RDNA 1", "RDNA1", "AMD RDNA"], "tier": "off-by-one"},
+  {"name": "GCN", "aliases": ["Graphics Core Next", "AMD GCN"], "tier": "npe"},
+  {"name": "Kepler", "aliases": ["NVIDIA Kepler", "Kepler architecture"], "tier": "npe"},
+  {"name": "Maxwell", "aliases": ["NVIDIA Maxwell", "Maxwell architecture"], "tier": "npe"},
+  {"name": "Volta", "aliases": ["NVIDIA Volta", "Volta architecture"], "tier": "npe"},
+  {"name": "Tesla", "aliases": ["NVIDIA Tesla", "Tesla microarchitecture"], "tier": "npe"},
+  {"name": "Ada Lovelace", "aliases": ["Lovelace", "NVIDIA Ada Lovelace"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py gpu-microarchitecture  [0s, exit 0]
+gpu-microarchitecture: 23 aliases, 0 new answers, 0 promoted from the Inbox
+

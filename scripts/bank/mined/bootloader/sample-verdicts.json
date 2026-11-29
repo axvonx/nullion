@@ -1,0 +1,102 @@
+{
+ "efilinux": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real minimal UEFI loader. In scope (UEFI loader). No batch file was provided, so membership is from memory, not a quoted source line."
+ },
+ "iPXE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named network loader in the scope's sub-kinds (iPXE, gPXE). Alias 'iPXE boot' is a phrasing of the same name."
+ },
+ "arcboot": {
+  "member": false,
+  "tier_ok": true,
+  "why": "I cannot confirm this exists as a named loader, so the strict rule says false. Tier would be plausible if it is real."
+ },
+ "NTLDR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows NT/XP loader, named in scope. 'NT OS Loader' is its official name."
+ },
+ "LILO": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic Linux loader, named in scope. Off-by-one fits: most people name GRUB or LILO first."
+ },
+ "boot1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named FreeBSD boot-chain stage that loads the next stage, which the scope's In rule covers. It is not in the scope's example list, so this is a judgment call the owner may veto."
+ },
+ "m1n1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Asahi Linux's first-stage loader and hypervisor for Apple Silicon. Deep niche, so heisenbug fits."
+ },
+ "pxeboot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "FreeBSD's PXE network loader, a named loader by its project. Heisenbug fits."
+ },
+ "aboot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Alpha Linux loader, named in scope examples. Race condition matches."
+ },
+ "BOOTX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic Mac OS loader, named in scope. Memory leak matches the example tier."
+ },
+ "XOSL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Extensible Operating System Loader, a real PC boot manager. Heisenbug fits."
+ },
+ "LOADLIN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "DOS program that loads and starts a Linux kernel, so it is a loader by the In rule. Heisenbug fits."
+ },
+ "gptboot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "FreeBSD's GPT boot stage that loads the loader, a named stage of its boot chain. Heisenbug fits."
+ },
+ "U-Boot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Embedded boot loader, named in scope. Off-by-one fits: it is the best-known embedded loader."
+ },
+ "GRUB Legacy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named GRUB 1 loader in the scope's sub-kinds. Memory leak fits: people who ran it know it."
+ },
+ "Gujin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real open-source x86 boot loader. Heisenbug fits."
+ },
+ "MCUboot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real bootloader for microcontrollers (Zephyr and similar). Race condition fits: specialist knowledge."
+ },
+ "ZFSBootMenu": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real bootloader for ZFS root systems. Race condition fits."
+ },
+ "rEFInd": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named boot manager in the scope's sub-kinds. Heisenbug (deep internals only) is too deep for a Linux-familiar UEFI manager; race or npe would fit better. The scope's example tier conflicts with this."
+ },
+ "pygrub": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Xen's Python loader that reads a guest's GRUB config and loads its kernel. It is a loader by the In rule; the scope's config-file exclusion does not apply. Heisenbug fits."
+ }
+}

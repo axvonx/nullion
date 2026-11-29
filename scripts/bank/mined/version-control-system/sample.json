@@ -1,0 +1,117 @@
+[
+ {
+  "name": "GNU arch",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IC Manage",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ClearCase",
+  "aliases": [
+   "IBM DevOps Code ClearCase",
+   "IBM ClearCase",
+   "Rational ClearCase"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "QVCS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Continuus",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MKS Source Integrity",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CA Librarian",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PRCS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CA Endevor",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mercurial",
+  "aliases": [
+   "Mercurial SCM"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Unity Version Control",
+  "aliases": [
+   "Plastic SCM"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Sapling",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Team Foundation Version Control",
+  "aliases": [
+   "TFVC"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Source Depot",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IBM CMVC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Distributed Concurrent Versions System",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Fossil",
+  "aliases": [
+   "Fossil (software)",
+   "Fossil SCM"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Surround SCM",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CA Harvest Software Change Manager",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BitKeeper",
+  "aliases": [
+   "BitKeeper SCM"
+  ],
+  "tier": "Heisenbug"
+ }
+]

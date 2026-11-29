@@ -1,0 +1,19 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py version-control-system sample  [0s, exit 0]
+version-control-system: sampled 20 of 53 unconfirmed answers -> scripts/bank/mined/version-control-system/sample.json
+
+--- haiku call, 19s, exit 0, prompt 6439 chars, stdout 3604 chars
+ {"member": true, "tier_ok": true, "why": "Named Microsoft centralised VCS listed in the scope's historical sub-kind; many developers know it, so npe fits. Alias TFVC is its standard abbreviation."},
+  "Source Depot": {"member": true, "tier_ok": true, "why": "Microsoft's named internal VCS (Source Depot, Perforce-derived); deep-cut tier fits."},
+  "IBM CMVC": {"member": true, "tier_ok": true, "why": "IBM Configuration Management Version Control, a named commercial VCS; deep-cut tier fits."},
+  "Distributed Concurrent Versions System": {"member": false, "tier_ok": true, "why": "Could not confirm from memory that this is a named, documented VCS rather than a generic expansion of DCVS; per the strict rule, unsure means false. Needs a source check before it is kept."},
+  "Fossil": {"member": true, "tier_ok": true, "why": "Named distributed VCS with its own project (Fossil SCM) in the scope's In list; npe tier fits. Aliases are disambiguation and project-name variants."},
+  "Surround SCM": {"member": true, "tier_ok": true, "why": "Seapine's named commercial VCS (Surround SCM); race tier fits."},
+  "CA Harvest Software Change Manager": {"member": true, "tier_ok": true, "why": "CA Harvest SCM, a named change and version management system; deep-cut tier fits."},
+  "BitKeeper": {"member": true, "tier_ok": true, "why": "Named distributed VCS in the scope's distributed sub-kind and examples; Heisenbug fits per the scope examples. Alias 'BitKeeper SCM' is a product-name variant."}
+}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py version-control-system score  [0s, exit 0]
+version-control-system: precision 95% (19/20), tier ok 19/20
+

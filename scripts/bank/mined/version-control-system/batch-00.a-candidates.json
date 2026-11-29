@@ -1,0 +1,50 @@
+{
+  "version-control-system": [
+    {"name": "git", "aliases": ["Git"], "judge": "off-by-one", "evidence": "git (Repology line 12); Git (Wikipedia Category:Version control systems)", "why": "distributed VCS everyone names first"},
+    {"name": "Subversion", "aliases": ["svn", "Apache Subversion"], "judge": "off-by-one", "evidence": "Apache Subversion (Wikipedia Category:Version control systems)", "why": "centralised VCS, widely known"},
+    {"name": "Mercurial", "aliases": ["hg"], "judge": "npe", "evidence": "mercurial (Repology line 29); Mercurial (Wikipedia Category:Distributed version control systems)", "why": "distributed VCS known to many programmers"},
+    {"name": "CVS", "aliases": ["Concurrent Versions System"], "judge": "npe", "evidence": "cvs (Repology line 8); Concurrent Versions System (Wikipedia Category:Concurrent Versions System)", "why": "classic centralised VCS"},
+    {"name": "Perforce", "aliases": [], "judge": "npe", "evidence": "Perforce (Wikipedia Category:Version control systems)", "why": "commercial centralised VCS many have used"},
+    {"name": "Fossil", "aliases": ["Fossil (software)"], "judge": "npe", "evidence": "fossil (Repology line 10); Fossil (software) (Wikipedia Category:Distributed version control systems)", "why": "VCS with built-in tracker and wiki"},
+    {"name": "Darcs", "aliases": [], "judge": "leak", "evidence": "Darcs (Wikipedia Category:Version control systems)", "why": "patch-theory VCS, known to specialists"},
+    {"name": "Bazaar", "aliases": ["GNU Bazaar", "Breezy"], "judge": "leak", "evidence": "GNU Bazaar (Wikipedia Category:Distributed version control systems); Breezy (software) (Wikipedia Category:Distributed version control systems)", "why": "distributed VCS, later continued as Breezy"},
+    {"name": "Monotone", "aliases": ["Monotone (software)"], "judge": "race", "evidence": "Monotone (software) (Wikipedia Category:Distributed version control systems)", "why": "early distributed VCS with cryptographic certificates"},
+    {"name": "Pijul", "aliases": [], "judge": "race", "evidence": "pijul (Repology line 33)", "why": "patch-based VCS, specialist knowledge"},
+    {"name": "BitKeeper", "aliases": [], "judge": "heisenbug", "evidence": "BitKeeper (Wikipedia Category:Distributed version control systems)", "why": "proprietary distributed VCS that Linux used early on"},
+    {"name": "RCS", "aliases": ["Revision Control System"], "judge": "leak", "evidence": "rcs (Repology line 36); Revision Control System (Wikipedia Category:Version control systems)", "why": "file-level revision control, widely known in Unix history"},
+    {"name": "SCCS", "aliases": ["Source Code Control System"], "judge": "heisenbug", "evidence": "Source Code Control System (Wikipedia Category:Version control systems)", "why": "early Unix file-level revision control"},
+    {"name": "GNU arch", "aliases": ["GNU Arch"], "judge": "heisenbug", "evidence": "GNU arch (Wikipedia Category:Distributed version control systems)", "why": "early distributed VCS with its own naming scheme"},
+    {"name": "Vesta", "aliases": ["Vesta (software configuration management)"], "judge": "heisenbug", "evidence": "Vesta (software configuration management) (Wikipedia Category:Version control systems)", "why": "research configuration-management system with versioned trees"},
+    {"name": "PVCS", "aliases": [], "judge": "race", "evidence": "PVCS (Wikipedia Category:Version control systems)", "why": "old proprietary VCS from the Polytron era"},
+    {"name": "Visual SourceSafe", "aliases": ["Microsoft Visual SourceSafe"], "judge": "leak", "evidence": "Microsoft Visual SourceSafe (Wikipedia Category:Proprietary version control systems)", "why": "Microsoft's file-locking VCS, widely used in the 1990s and 2000s"},
+    {"name": "StarTeam", "aliases": [], "judge": "race", "evidence": "StarTeam (Wikipedia Category:Version control systems)", "why": "proprietary VCS and ALM product"},
+    {"name": "ClearCase", "aliases": ["IBM DevOps Code ClearCase"], "judge": "race", "evidence": "IBM DevOps Code ClearCase (Wikipedia Category:Version control systems)", "why": "IBM's enterprise VCS with a dynamic view filesystem"},
+    {"name": "Surround SCM", "aliases": [], "judge": "heisenbug", "evidence": "Surround SCM (Wikipedia Category:Version control systems)", "why": "commercial configuration-management VCS"},
+    {"name": "Unity Version Control", "aliases": [], "judge": "heisenbug", "evidence": "Unity Version Control (Wikipedia Category:Proprietary version control systems)", "why": "Unity's VCS, built on the Plastic SCM line"},
+    {"name": "Vault", "aliases": [], "judge": "heisenbug", "evidence": "Vault (version control system) (Wikipedia Category:Proprietary version control systems)", "why": "named version control system product"},
+    {"name": "The Librarian", "aliases": ["The Librarian (version control system)"], "judge": "heisenbug", "evidence": "The Librarian (version control system) (Wikipedia Category:Proprietary version control systems)", "why": "old source-management system"},
+    {"name": "Panvalet", "aliases": [], "judge": "heisenbug", "evidence": "Panvalet (Wikipedia Category:Version control systems)", "why": "mainframe source-library system with version history"},
+    {"name": "QVCS", "aliases": [], "judge": "heisenbug", "evidence": "QVCS (Wikipedia Category:Proprietary version control systems)", "why": "proprietary VCS for legacy environments"},
+    {"name": "Dimensions CM", "aliases": [], "judge": "race", "evidence": "Dimensions CM (Wikipedia Category:Proprietary version control systems)", "why": "configuration-management VCS named in its own docs"},
+    {"name": "IC Manage", "aliases": [], "judge": "heisenbug", "evidence": "IC Manage (Wikipedia Category:Proprietary version control systems)", "why": "chip-design VCS"},
+    {"name": "PTC Integrity", "aliases": [], "judge": "heisenbug", "evidence": "PTC Integrity (Wikipedia Category:Version control systems)", "why": "PTC's configuration-management and VCS product"},
+    {"name": "Rational Synergy", "aliases": [], "judge": "heisenbug", "evidence": "Rational Synergy (Wikipedia Category:Version control systems)", "why": "IBM Rational's configuration-management VCS"},
+    {"name": "Microsoft Delta", "aliases": [], "judge": "heisenbug", "evidence": "Microsoft Delta (Wikipedia Category:Proprietary version control systems)", "why": "Microsoft's internal delta-based VCS"},
+    {"name": "Sun WorkShop TeamWare", "aliases": ["TeamWare"], "judge": "heisenbug", "evidence": "Sun WorkShop TeamWare (Wikipedia Category:Proprietary version control systems)", "why": "Sun's SCCS-based team tool"},
+    {"name": "CA Harvest Software Change Manager", "aliases": [], "judge": "heisenbug", "evidence": "CA Harvest Software Change Manager (Wikipedia Category:Version control systems)", "why": "enterprise change-management and VCS product"},
+    {"name": "Piper", "aliases": [], "judge": "heisenbug", "evidence": "Piper (source control system) (Wikipedia Category:Version control systems)", "why": "Google's monolithic source-control system"},
+    {"name": "CVSNT", "aliases": [], "judge": "leak", "evidence": "CVSNT (Wikipedia Category:Concurrent Versions System)", "why": "Windows fork of CVS"},
+    {"name": "Distributed Concurrent Versions System", "aliases": [], "judge": "heisenbug", "evidence": "Distributed Concurrent Versions System (Wikipedia Category:Concurrent Versions System)", "why": "distributed extension built on CVS"},
+    {"name": "Code Co-op", "aliases": [], "judge": "heisenbug", "evidence": "Code Co-op (Wikipedia Category:Distributed version control systems)", "why": "Windows distributed VCS product"}
+  ],
+  "womm_candidates": [
+    {"name": "Darcs", "aliases": [], "judge": "leak", "evidence": "Darcs (Wikipedia Category:Version control systems)", "why": "patch-theory VCS that players pick as the obscure one"},
+    {"name": "Pijul", "aliases": [], "judge": "race", "evidence": "pijul (Repology line 33)", "why": "newer patch-based VCS that sounds like the clever pick"},
+    {"name": "Monotone", "aliases": ["Monotone (software)"], "judge": "race", "evidence": "Monotone (software) (Wikipedia Category:Distributed version control systems)", "why": "early distributed VCS known mostly from history threads"}
+  ],
+  "bitflip_candidates": [
+    {"name": "SCCS", "aliases": ["Source Code Control System"], "judge": "heisenbug", "evidence": "Source Code Control System (Wikipedia Category:Version control systems)", "why": "the first Unix file-level revision control, almost no one has used it"},
+    {"name": "Vesta", "aliases": ["Vesta (software configuration management)"], "judge": "heisenbug", "evidence": "Vesta (software configuration management) (Wikipedia Category:Version control systems)", "why": "a research configuration system that few have ever heard of"},
+    {"name": "Panvalet", "aliases": [], "judge": "heisenbug", "evidence": "Panvalet (Wikipedia Category:Version control systems)", "why": "a mainframe source library from the punch-card era"}
+  ]
+}

@@ -1,0 +1,8 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py code-smell  [12s, exit 0]
+code-smell: 9 mined lines from 9 sources -> 1 batches in scripts/bank/mined/code-smell
+next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py code-smell  [13s, exit 0]
+code-smell: 62 mined lines from 11 sources -> 1 batches in scripts/bank/mined/code-smell
+next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
+

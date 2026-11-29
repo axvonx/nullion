@@ -1,0 +1,109 @@
+[
+ {
+  "name": "Logic programming",
+  "aliases": [
+   "logical programming",
+   "logic"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "class-based programming",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Flow-based programming",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Literate programming",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Concurrent object-oriented programming",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Extensible programming",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Multitier programming",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "behavioral programming",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Set theoretic programming",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kahn process networks",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "communicating sequential processes",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Concurrent logic programming",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Procedural programming",
+  "aliases": [
+   "procedural"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "synchronous programming",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Dataflow programming",
+  "aliases": [
+   "dataflow"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Term rewriting",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "combinatory logic",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "process calculus",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Concurrent constraint logic programming",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "reversible programming",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

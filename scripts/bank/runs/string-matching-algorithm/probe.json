@@ -1,0 +1,540 @@
+[
+ {
+  "name": "Boyer-Moore",
+  "aliases": [
+   "Boyer Moore",
+   "BM"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "common"
+ },
+ {
+  "name": "Knuth-Morris-Pratt",
+  "aliases": [
+   "KMP",
+   "Knuth Morris Pratt"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "common"
+ },
+ {
+  "name": "Horspool",
+  "aliases": [
+   "Boyer-Moore-Horspool",
+   "BMH",
+   "Horspool algorithm"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "common"
+ },
+ {
+  "name": "Quick Search",
+  "aliases": [
+   "Sunday",
+   "Sunday algorithm",
+   "Quick search algorithm"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "common"
+ },
+ {
+  "name": "Two-way",
+  "aliases": [
+   "Crochemore-Perrin",
+   "Two-Way algorithm",
+   "Two way string matching"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "common"
+ },
+ {
+  "name": "Rabin-Karp",
+  "aliases": [
+   "Rabin Karp",
+   "RK"
+  ],
+  "sub_kind": "hashing",
+  "depth": "common"
+ },
+ {
+  "name": "Aho-Corasick",
+  "aliases": [
+   "Aho Corasick",
+   "AC algorithm"
+  ],
+  "sub_kind": "multi-pattern",
+  "depth": "common"
+ },
+ {
+  "name": "Wu-Manber",
+  "aliases": [
+   "Wu Manber",
+   "Wu-Manber algorithm"
+  ],
+  "sub_kind": "multi-pattern",
+  "depth": "common"
+ },
+ {
+  "name": "Shift-And",
+  "aliases": [
+   "Shift And",
+   "Shift-And algorithm"
+  ],
+  "sub_kind": "bit-parallel",
+  "depth": "common"
+ },
+ {
+  "name": "Shift-Or",
+  "aliases": [
+   "Shift Or",
+   "Shift-Or algorithm"
+  ],
+  "sub_kind": "bit-parallel",
+  "depth": "common"
+ },
+ {
+  "name": "Bitap",
+  "aliases": [
+   "Baeza-Yates-Gonnet",
+   "Bitap algorithm"
+  ],
+  "sub_kind": "bit-parallel",
+  "depth": "common"
+ },
+ {
+  "name": "Myers bit-vector algorithm",
+  "aliases": [
+   "Myers algorithm",
+   "Myers' bit-vector",
+   "Myers bit-parallel"
+  ],
+  "sub_kind": "bit-parallel",
+  "depth": "common"
+ },
+ {
+  "name": "Z-algorithm",
+  "aliases": [
+   "Z algorithm",
+   "Z-function"
+  ],
+  "sub_kind": "prefix-function",
+  "depth": "common"
+ },
+ {
+  "name": "Burrows-Wheeler search",
+  "aliases": [
+   "BWT search",
+   "Burrows-Wheeler transform search"
+  ],
+  "sub_kind": "index-based",
+  "depth": "common"
+ },
+ {
+  "name": "Ukkonen",
+  "aliases": [
+   "Ukkonen suffix tree search",
+   "Ukkonen's algorithm"
+  ],
+  "sub_kind": "index-based",
+  "depth": "common"
+ },
+ {
+  "name": "Commentz-Walter",
+  "aliases": [
+   "Commentz Walter",
+   "CW algorithm"
+  ],
+  "sub_kind": "multi-pattern",
+  "depth": "mid"
+ },
+ {
+  "name": "Landau-Vishkin",
+  "aliases": [
+   "Landau Vishkin",
+   "Landau Vishkin k-differences"
+  ],
+  "sub_kind": "approximate",
+  "depth": "mid"
+ },
+ {
+  "name": "Wu-Manber k-errors",
+  "aliases": [
+   "agrep",
+   "Wu-Manber k-errors form"
+  ],
+  "sub_kind": "approximate",
+  "depth": "mid"
+ },
+ {
+  "name": "Bitap with errors",
+  "aliases": [
+   "Shift-Add",
+   "Baeza-Yates-Gonnet k-errors"
+  ],
+  "sub_kind": "approximate",
+  "depth": "mid"
+ },
+ {
+  "name": "McCreight",
+  "aliases": [
+   "McCreight suffix tree",
+   "McCreight search"
+  ],
+  "sub_kind": "index-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Manber-Myers",
+  "aliases": [
+   "Manber Myers",
+   "Manber-Myers suffix array search"
+  ],
+  "sub_kind": "index-based",
+  "depth": "mid"
+ },
+ {
+  "name": "FM-index",
+  "aliases": [
+   "FM index",
+   "Ferragina-Manzini"
+  ],
+  "sub_kind": "index-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Failure function",
+  "aliases": [
+   "KMP failure function",
+   "prefix function"
+  ],
+  "sub_kind": "prefix-function",
+  "depth": "mid"
+ },
+ {
+  "name": "Galil-Seiferas",
+  "aliases": [
+   "Galil Seiferas"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "mid"
+ },
+ {
+  "name": "Morris-Pratt",
+  "aliases": [
+   "MP algorithm",
+   "Morris Pratt"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "mid"
+ },
+ {
+  "name": "Tuned Boyer-Moore",
+  "aliases": [
+   "TBM",
+   "Hume-Sunday"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "mid"
+ },
+ {
+  "name": "Raita",
+  "aliases": [
+   "Raita algorithm"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "mid"
+ },
+ {
+  "name": "Karp-Rabin fingerprint search",
+  "aliases": [
+   "Karp Rabin",
+   "fingerprint search"
+  ],
+  "sub_kind": "hashing",
+  "depth": "mid"
+ },
+ {
+  "name": "Apostolico-Giancarlo",
+  "aliases": [
+   "AG algorithm",
+   "Apostolico Giancarlo"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "mid"
+ },
+ {
+  "name": "Turbo-BM",
+  "aliases": [
+   "Turbo Boyer-Moore",
+   "Turbo BM"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "mid"
+ },
+ {
+  "name": "Multiple Shift-And",
+  "aliases": [
+   "Multi Shift-And",
+   "Multiple Shift And"
+  ],
+  "sub_kind": "multi-pattern",
+  "depth": "mid"
+ },
+ {
+  "name": "Zhu-Takaoka",
+  "aliases": [
+   "Zhu Takaoka"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "mid"
+ },
+ {
+  "name": "Franek-Jennings-Smyth",
+  "aliases": [
+   "FJS",
+   "FJS algorithm"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "mid"
+ },
+ {
+  "name": "Backward Oracle Matching",
+  "aliases": [
+   "BOM",
+   "Backward oracle matching"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "mid"
+ },
+ {
+  "name": "Chang-Lawler",
+  "aliases": [
+   "Chang Lawler",
+   "Chang-Lawler k-differences"
+  ],
+  "sub_kind": "approximate",
+  "depth": "mid"
+ },
+ {
+  "name": "Berry-Ravindran",
+  "aliases": [
+   "Berry Ravindran"
+  ],
+  "sub_kind": "multi-pattern",
+  "depth": "deep"
+ },
+ {
+  "name": "Set Horspool",
+  "aliases": [
+   "Set-Horspool",
+   "SetHorspool"
+  ],
+  "sub_kind": "multi-pattern",
+  "depth": "deep"
+ },
+ {
+  "name": "Set Backward Oracle Matching",
+  "aliases": [
+   "SBOM",
+   "Set BOM"
+  ],
+  "sub_kind": "multi-pattern",
+  "depth": "deep"
+ },
+ {
+  "name": "Forward DAWG Matching",
+  "aliases": [
+   "FDM",
+   "Forward DAWG matching"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "deep"
+ },
+ {
+  "name": "Alpha-skip search",
+  "aliases": [
+   "Alpha skip search",
+   "alpha-skip"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "deep"
+ },
+ {
+  "name": "BNDM",
+  "aliases": [
+   "Backward Nondeterministic DAWG Matching",
+   "Navarro-Raffinot"
+  ],
+  "sub_kind": "bit-parallel",
+  "depth": "deep"
+ },
+ {
+  "name": "SBNDM",
+  "aliases": [
+   "Simplified BNDM",
+   "Simplified Backward Nondeterministic DAWG Matching"
+  ],
+  "sub_kind": "bit-parallel",
+  "depth": "deep"
+ },
+ {
+  "name": "BNDMq",
+  "aliases": [
+   "BNDM with q-grams",
+   "q-gram BNDM"
+  ],
+  "sub_kind": "bit-parallel",
+  "depth": "deep"
+ },
+ {
+  "name": "Hash-q",
+  "aliases": [
+   "Hash q",
+   "Hash-q algorithm"
+  ],
+  "sub_kind": "hashing",
+  "depth": "deep"
+ },
+ {
+  "name": "Cole-Hariharan",
+  "aliases": [
+   "Cole Hariharan",
+   "Cole-Hariharan k-mismatch"
+  ],
+  "sub_kind": "approximate",
+  "depth": "deep"
+ },
+ {
+  "name": "Amir-Lewenstein-Porat",
+  "aliases": [
+   "ALP k-mismatch",
+   "Amir Lewenstein Porat"
+  ],
+  "sub_kind": "approximate",
+  "depth": "deep"
+ },
+ {
+  "name": "Cole-Gottlieb-Lewenstein",
+  "aliases": [
+   "CGL",
+   "Cole Gottlieb Lewenstein"
+  ],
+  "sub_kind": "approximate",
+  "depth": "deep"
+ },
+ {
+  "name": "Galil-Giancarlo",
+  "aliases": [
+   "Galil Giancarlo",
+   "Galil-Giancarlo k-mismatch"
+  ],
+  "sub_kind": "approximate",
+  "depth": "deep"
+ },
+ {
+  "name": "Galil-Park",
+  "aliases": [
+   "Galil Park",
+   "Galil-Park k-differences"
+  ],
+  "sub_kind": "approximate",
+  "depth": "deep"
+ },
+ {
+  "name": "Kangaroo method",
+  "aliases": [
+   "kangaroo",
+   "kangaroo jumps"
+  ],
+  "sub_kind": "approximate",
+  "depth": "deep"
+ },
+ {
+  "name": "Backward DAWG Matching",
+  "aliases": [
+   "BDM",
+   "Backward DAWG matching"
+  ],
+  "sub_kind": "index-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Reverse Factor",
+  "aliases": [
+   "RF algorithm",
+   "Reverse Factor algorithm"
+  ],
+  "sub_kind": "index-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Weiner's algorithm",
+  "aliases": [
+   "Weiner suffix tree",
+   "Weiner"
+  ],
+  "sub_kind": "index-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Farach's algorithm",
+  "aliases": [
+   "Farach suffix tree",
+   "Farach"
+  ],
+  "sub_kind": "index-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Larsson-Sadakane",
+  "aliases": [
+   "Larsson Sadakane",
+   "Larsson-Sadakane suffix array"
+  ],
+  "sub_kind": "index-based",
+  "depth": "deep"
+ },
+ {
+  "name": "DC3",
+  "aliases": [
+   "Kärkkäinen-Sanders",
+   "Kärkkäinen Sanders"
+  ],
+  "sub_kind": "index-based",
+  "depth": "deep"
+ },
+ {
+  "name": "SA-IS",
+  "aliases": [
+   "Nong-Zhang-Chan",
+   "induced sorting"
+  ],
+  "sub_kind": "index-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Colussi",
+  "aliases": [
+   "Colussi algorithm"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "deep"
+ },
+ {
+  "name": "Turbo Reverse Colussi",
+  "aliases": [
+   "Turbo-RCOL",
+   "TRC"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "deep"
+ },
+ {
+  "name": "Hancart",
+  "aliases": [
+   "Hancart algorithm"
+  ],
+  "sub_kind": "single-pattern",
+  "depth": "deep"
+ }
+]

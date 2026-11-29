@@ -1,0 +1,42 @@
+{
+  "domain-specific-language": [
+    {
+      "name": "Citation Style Language",
+      "aliases": ["CSL"],
+      "judge": "race",
+      "evidence": "Citation Style Language (batch line 8, Wikipedia Category:Domain-specific knowledge representation languages)",
+      "why": "XML-based notation for describing citation formatting rules; known to reference-management specialists"
+    },
+    {
+      "name": "TimeML",
+      "aliases": ["ISO-TimeML"],
+      "judge": "heisenbug",
+      "evidence": "TimeML (batch line 43); ISO-TimeML (batch line 24), the ISO standard form of the same markup language",
+      "why": "markup language for annotating events and temporal expressions in text; NLP specialists only"
+    },
+    {
+      "name": "DATR",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "DATR (batch line 10, Wikipedia Category:Domain-specific knowledge representation languages)",
+      "why": "academic inheritance-based lexical knowledge representation language"
+    },
+    {
+      "name": "Industrial Variability Modeling Language",
+      "aliases": ["IVML"],
+      "judge": "heisenbug",
+      "evidence": "industrial variability modeling language (batch line 53, kernel source, 2 files)",
+      "why": "named variability-modelling language for software product lines; deep internals only"
+    }
+  ],
+  "womm_candidates": [
+    "TimeML",
+    "Citation Style Language",
+    "DATR"
+  ],
+  "bitflip_candidates": [
+    "Industrial Variability Modeling Language",
+    "DATR",
+    "TimeML"
+  ]
+}

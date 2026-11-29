@@ -1,0 +1,156 @@
+{
+ "gpu-microarchitecture": [
+  {
+   "name": "Evergreen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Northern Islands",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Southern Islands",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R100",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R200",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R300",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "R600",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Graphics Core Next",
+   "aliases": [
+    "GCN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RDNA",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RDNA 2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RDNA 3",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TeraScale",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intel Xe",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Larrabee",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ada Lovelace",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ampere",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Blackwell",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Celsius",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Curie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fermi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hopper",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Kelvin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kepler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Maxwell",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Pascal",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Rankine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rubin",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tesla",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Turing",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Volta",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ]
+}

@@ -1,0 +1,403 @@
+## source: torvalds/linux/drivers/gpu/drm/radeon (file names)
+Kconfig
+Makefile
+ObjectID
+atom
+atom-bits
+atom-names
+atom-types
+atombios
+atombios_crtc
+atombios_dp
+atombios_encoders
+atombios_i2c
+avivod
+btc_dpm
+btcd
+cayman_blit_shaders
+ci_dpm
+ci_smc
+cik
+cik_blit_shaders
+cik_reg
+cik_sdma
+cikd
+clearstate_cayman
+clearstate_ci
+clearstate_defs
+clearstate_evergreen
+clearstate_si
+cypress_dpm
+dce3_1_afmt
+dce6_afmt
+evergreen
+evergreen_blit_shaders
+evergreen_cs
+evergreen_dma
+evergreen_hdmi
+evergreen_reg
+evergreen_smc
+evergreend
+kv_dpm
+kv_smc
+mkregtable
+ni
+ni_dma
+ni_dpm
+ni_reg
+nid
+nislands_smc
+ppsmc
+pptable
+r100
+r100_track
+r100d
+r200
+r300
+r300_reg
+r300d
+r420
+r420d
+r500_reg
+r520
+r520d
+r600
+r600_cs
+r600_dma
+r600_dpm
+r600_hdmi
+r600_reg
+r600d
+radeon
+radeon_acpi
+radeon_agp
+radeon_asic
+radeon_atombios
+radeon_atpx_handler
+radeon_audio
+radeon_benchmark
+radeon_bios
+radeon_clocks
+radeon_combios
+radeon_connectors
+radeon_cs
+radeon_cursor
+radeon_device
+radeon_display
+radeon_dp_auxch
+radeon_drv
+radeon_encoders
+radeon_family
+radeon_fbdev
+radeon_fence
+radeon_gart
+radeon_gem
+radeon_i2c
+radeon_ib
+radeon_irq_kms
+radeon_kms
+radeon_legacy_crtc
+radeon_legacy_encoders
+radeon_legacy_tv
+radeon_mn
+radeon_mode
+radeon_object
+radeon_pm
+radeon_prime
+radeon_reg
+radeon_ring
+radeon_sa
+radeon_semaphore
+radeon_sync
+radeon_test
+radeon_trace
+radeon_trace_points
+radeon_ttm
+radeon_ucode
+radeon_uvd
+radeon_vce
+radeon_vm
+rs100d
+rs400
+rs400d
+rs600
+rs600d
+rs690
+rs690d
+rs780_dpm
+rs780d
+rv200d
+rv250d
+rv350d
+rv515
+rv515d
+rv6xx_dpm
+rv6xxd
+rv730_dpm
+rv730d
+rv740_dpm
+rv740d
+rv770
+rv770_dma
+rv770_dpm
+rv770_smc
+rv770d
+si
+si_blit_shaders
+si_dma
+si_dpm
+si_reg
+si_smc
+sid
+sislands_smc
+smu7
+smu7_discrete
+smu7_fusion
+sumo_dpm
+sumo_smc
+sumod
+trinity_dpm
+trinity_smc
+trinityd
+uvd_v1_0
+uvd_v2_2
+uvd_v3_1
+uvd_v4_2
+vce
+vce_v1_0
+vce_v2_0
+## source: torvalds/linux/drivers/gpu/drm/nouveau/nvkm/engine/gr (file names)
+Kbuild
+base
+ctxga102
+ctxgf100
+ctxgf104
+ctxgf108
+ctxgf110
+ctxgf117
+ctxgf119
+ctxgk104
+ctxgk110
+ctxgk110b
+ctxgk208
+ctxgk20a
+ctxgm107
+ctxgm200
+ctxgm20b
+ctxgp100
+ctxgp102
+ctxgp104
+ctxgp107
+ctxgv100
+ctxnv40
+ctxnv50
+ctxtu102
+g84
+ga102
+gf100
+gf104
+gf108
+gf110
+gf117
+gf119
+gk104
+gk110
+gk110b
+gk208
+gk20a
+gm107
+gm200
+gm20b
+gp100
+gp102
+gp104
+gp107
+gp108
+gp10b
+gt200
+gt215
+gv100
+mcp79
+mcp89
+nv04
+nv10
+nv15
+nv17
+nv20
+nv25
+nv2a
+nv30
+nv34
+nv35
+nv40
+nv44
+nv50
+priv
+regs
+tu102
+## source: torvalds/linux/drivers/gpu/drm/msm/adreno (file names)
+a2xx_catalog
+a2xx_gpu
+a2xx_gpummu
+a3xx_catalog
+a3xx_gpu
+a4xx_catalog
+a4xx_gpu
+a5xx_catalog
+a5xx_debugfs
+a5xx_gpu
+a5xx_power
+a5xx_preempt
+a6xx_catalog
+a6xx_gmu
+a6xx_gpu
+a6xx_gpu_state
+a6xx_hfi
+a6xx_preempt
+a7xx_catalog
+a8xx_catalog
+a8xx_gpu
+a8xx_preempt
+adreno_device
+adreno_gen7_0_0_snapshot
+adreno_gen7_17_0_snapshot
+adreno_gen7_2_0_snapshot
+adreno_gen7_9_0_snapshot
+adreno_gpu
+## source: Wikipedia Category:AMD microarchitectures (article titles)
+AMD 10h
+AMD K12
+AMD K5
+AMD K6
+AMD K8
+AMD K9
+Athlon
+Bobcat (microarchitecture)
+Bulldozer (microarchitecture)
+CDNA (microarchitecture)
+Excavator (microarchitecture)
+Graphics Core Next
+Jaguar (microarchitecture)
+Piledriver (microarchitecture)
+Puma (microarchitecture)
+RDNA (microarchitecture)
+RDNA 2
+RDNA 3
+RDNA 4
+Steamroller (microarchitecture)
+TeraScale (microarchitecture)
+Zen (first generation)
+Zen (microarchitecture)
+Zen 2
+Zen 3
+Zen 4
+Zen 5
+Zen 6
+Zen+
+## source: Wikipedia Category:Graphics microarchitectures (article titles)
+Ada Lovelace (microarchitecture)
+Ampere (microarchitecture)
+Blackwell (microarchitecture)
+CDNA (microarchitecture)
+Celsius (microarchitecture)
+Curie (microarchitecture)
+Fermi (microarchitecture)
+Feynman (microarchitecture)
+Graphics Core Next
+Hopper (microarchitecture)
+Intel GMA
+Intel Graphics Technology
+Intel Xe
+Kelvin (microarchitecture)
+Kepler (microarchitecture)
+Maxwell (microarchitecture)
+Pascal (microarchitecture)
+RDNA (microarchitecture)
+RDNA 2
+RDNA 3
+RDNA 4
+Rankine (microarchitecture)
+Rubin (microarchitecture)
+TeraScale (microarchitecture)
+Tesla (microarchitecture)
+Turing (microarchitecture)
+Volta (microarchitecture)
+## source: Wikipedia Category:Intel microarchitectures (article titles)
+Alder Lake
+Bonnell (microarchitecture)
+Broadwell (microarchitecture)
+Cannon Lake (microprocessor)
+Cascade Lake
+Coffee Lake
+Comet Lake
+Cooper Lake (microprocessor)
+Golden Cove
+Goldmont
+Goldmont Plus
+Gracemont (microarchitecture)
+Haswell (microarchitecture)
+Intel Core (microarchitecture)
+Intel GMA
+Intel Graphics Technology
+Intel Xe
+Intel microcode
+Ivy Bridge (microarchitecture)
+Kaby Lake
+Larrabee (microarchitecture)
+Lion Cove
+Nehalem (microarchitecture)
+NetBurst
+Nova Lake (microprocessor)
+P6 (microarchitecture)
+Panther Lake (microprocessor)
+Penryn (microarchitecture)
+Pentium (original)
+Sandy Bridge
+Silvermont
+Skylake (microarchitecture)
+Sunny Cove (microarchitecture)
+Tick–tock model
+Tiger Lake
+Tremont (microarchitecture)
+Westmere (microarchitecture)
+Whiskey Lake
+Willow Cove
+## source: Wikipedia Category:Nvidia microarchitectures (article titles)
+Ada Lovelace (microarchitecture)
+Ampere (microarchitecture)
+Blackwell (microarchitecture)
+Celsius (microarchitecture)
+Curie (microarchitecture)
+Fermi (microarchitecture)
+Feynman (microarchitecture)
+Hopper (microarchitecture)
+Kelvin (microarchitecture)
+Kepler (microarchitecture)
+Maxwell (microarchitecture)
+Pascal (microarchitecture)
+Rankine (microarchitecture)
+Rubin (microarchitecture)
+Tesla (microarchitecture)
+Turing (microarchitecture)
+Volta (microarchitecture)
+## source: Wikipedia Category:Intel graphics (article titles)
+3Dlabs
+Accelerated Graphics Port
+Chips and Technologies
+Dynamic video memory technology
+Flexible Display Interface
+Intel 2700G
+Intel 810
+Intel Arc
+Intel GMA
+Intel Graphics Technology
+Intel Timna
+Intel Xe
+Intel graphics
+Intel i750
+Intel i860
+Intel740
+Larrabee (microarchitecture)
+Real3D
+## source: kernel (head nouns: GPU architecture, GPU microarchitecture)
+## source: src/llvm (head nouns: GPU architecture, GPU microarchitecture)

@@ -1,0 +1,318 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: markup.
+
+## markup-language
+
+175 candidates; 121 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| XML | 2 | 111 | 51 | 0.94 | off-by-one | counts | off-by-one | — |
+| HTML | 8 | 6 | 33 | 0.88 | off-by-one | counts | off-by-one | — |
+| ConTeXt ⚠ counts said npe | 0 | 8 | 46 | 0.72 | race | judge (override) | race | — |
+| LaTeX | 4 | 2 | 19 | 0.70 | npe | counts | off-by-one | — |
+| SGML | 2 | 15 | 1 | 0.62 | npe | counts | leak | — |
+| SBML ⚠ counts said leak | 0 | 17 | 3 | 0.56 | heisenbug | judge (override) | heisenbug | — |
+| SCRIPT | 0 | 4 | 13 | 0.53 | leak | counts | race | — |
+| MathML | 0 | 5 | 7 | 0.49 | race | judge | race | — |
+| Markdown | 1 | 1 | 9 | 0.45 | off-by-one | judge | off-by-one | — |
+| TEI | 0 | 4 | 5 | 0.44 | heisenbug | judge | heisenbug | — |
+| SSML | 0 | 4 | 3 | 0.39 | race | judge | race | — |
+| Geography Markup Language | 0 | 13 | 0 | 0.38 | leak | counts | race | — |
+| SVG | 2 | 2 | 1 | 0.37 | off-by-one | judge | off-by-one | — |
+| RuleML | 0 | 6 | 1 | 0.36 | heisenbug | judge | heisenbug | — |
+| AIML | 0 | 3 | 3 | 0.36 | race | judge | race | — |
+| TeX | 0 | 3 | 2 | 0.32 | npe | judge | npe | — |
+| Chemical Markup Language | 0 | 4 | 1 | 0.31 | heisenbug | judge | heisenbug | — |
+| ATML | 0 | 2 | 2 | 0.28 | heisenbug | judge | heisenbug | — |
+| UIML | 0 | 2 | 2 | 0.28 | heisenbug | judge | heisenbug | — |
+| SED-ML | 0 | 6 | 0 | 0.28 | heisenbug | judge | heisenbug | — |
+| Predictive Model Markup Language | 0 | 3 | 1 | 0.28 | heisenbug | judge | heisenbug | — |
+| reStructuredText | 8 | 0 | 0 | 0.20 | npe | judge | npe | — |
+| Atom | 0 | 0 | 4 | 0.18 | npe | judge | npe | — |
+| KML | 0 | 1 | 1 | 0.18 | leak | judge | leak | — |
+| OMDoc | 0 | 1 | 1 | 0.18 | heisenbug | judge | heisenbug | — |
+| DITA | 0 | 2 | 0 | 0.16 | race | judge | race | — |
+| MediaWiki | 0 | 0 | 3 | 0.16 | leak | judge | leak | — |
+| Texinfo | 2 | 0 | 0 | 0.14 | race | judge | race | — |
+| TimeML | 0 | 0 | 2 | 0.12 | heisenbug | judge | heisenbug | — |
+| OpenMath | 0 | 1 | 0 | 0.10 | race | judge | race | — |
+| VRML | 0 | 1 | 0 | 0.10 | race | judge | race | — |
+| HDML | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| RSS | 0 | 1 | 0 | 0.10 | npe | judge | npe | — |
+| GraphML | 0 | 1 | 0 | 0.10 | race | judge | race | — |
+| Akoma Ntoso | 0 | 1 | 0 | 0.10 | race | judge | race | — |
+| Augmented Reality Markup Language | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| Biological Dynamics Markup Language | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| Broadcast Markup Language | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| DCML | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| Directory Services Markup Language | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| GeoSciML | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| LOGML | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| MSML | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| Music Markup Language | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| R2ML | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| RailML | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| DocBook | 0 | 0 | 1 | 0.08 | leak | judge | leak | — |
+| AsciiDoc | 0 | 0 | 1 | 0.08 | npe | judge | npe | — |
+| Typst | 0 | 0 | 1 | 0.08 | npe | judge | npe | — |
+| MusicXML | 0 | 0 | 1 | 0.08 | race | judge | race | — |
+| VoiceXML | 0 | 0 | 1 | 0.08 | race | judge | race | — |
+| WML | 0 | 0 | 1 | 0.08 | race | judge | race | — |
+| AutomationML | 0 | 0 | 1 | 0.08 | heisenbug | judge | heisenbug | — |
+| Creole ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Org-mode ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| DokuWiki ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| BBCode ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Textile ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| troff | 0 | 0 | 0 | 0.00 | womm | pin | npe | — |
+| POD ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| nroff ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Djot ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Txt2tags ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| AsciiMath ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| X3D ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| XForms ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| XUL ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| TWiki ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| TikiWiki ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Vimwiki ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| XWiki ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ZimWiki ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Muse ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Setext | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
+| Texy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MakeDoc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SiSU ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| UDO ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Fountain ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ruby Document format ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| RTF ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| RUNOFF ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Scribe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| mdoc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PIC ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Information Presentation Facility | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| JATS ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mallard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LinuxDoc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| HyTime ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| IBM Generalized Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DTBook ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SMIL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Graffiti Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| VML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OPML ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| FB2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ICML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CellML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Continuous Media Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Haddock ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Simple Outline XML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Enriched text ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Roff ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Xdime ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OOXML ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| OpenDocument ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Vimdoc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| 3DML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| 3DMLW ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| 3DXML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ADDML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AES31 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AIXM ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ANPA-1312 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AdsML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AecXML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| AgcXML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Analyzed Layout and Text Object ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Attention Profiling Mark-up Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Binary Application Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Business Intelligence Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Business Process Modeling Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Channel Definition Format ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| CityGML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Classification Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Collaborative Application Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Common Compiler Feedback Format ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DARPA Agent Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DGML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Document Definition Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DisplayML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| EDXL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Encoded Archival Description ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Enterprise Mashup Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| XAML ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Extensible Forms Description Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Extensible MPEG-4 Textual Format ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FIXatdl ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FXG ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FXML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FpML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| HHCode ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hypertext Application Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| International Development Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Internationalization Tag Set ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LandXML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Legal XML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LexML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Microsoft Assistance Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Music Encoding Initiative ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nested Context Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| News Industry Text Format ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| OAXAL ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Open Scripture Information Standard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| OpenDRIVE ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PPML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Precision Graphics Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Provenance Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| QuakeML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| RIF-CS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| RoadXML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SAMI ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Speech Application Language Tags ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SrcML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SensorML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SyncML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Theological Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| TransducerML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Universal Business Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| UsiXML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Virtual Human Markup Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| XGMML ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| XSL Formatting Objects ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| XDXF ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): ConTeXt (counts said npe, now race), SBML (counts said leak, now heisenbug)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## markup-language
+_Name a markup language_
+
+Works on my machine:
+- [ ] Scribe
+- [ ] Setext
+- [ ] UDO
+- [ ] troff
+- [ ] Texinfo
+- [ ] other: 
+
+Bit Flip:
+- [ ] Information Presentation Facility
+- [ ] Fountain
+- [ ] Enriched text
+- [ ] RUNOFF
+- [ ] Scribe
+- [ ] mdoc
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 55 |
+| harvest | done | 1 |
+| filter | done | 165 |
+| compare | done | 0 |
+| escalate | done | 76 |
+| merge | done | 11 |
+| obvious | done | 23 |
+| recall | failed | 76 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+14/20 sampled answers are members (70%); 14/20 also have an acceptable tier. Not members: VRML (A 3D scene-description file format with its own node syntax, not markup. Not a markup language under the scope.), OpenDRIVE (An XML-based data format for road networks. It holds data rather than marking up text, so it is out under the data-format rule.), DARPA Agent Markup Language (DAML is an ontology and knowledge-representation language serialized in RDF/XML. It is not a markup language in the scope's sense; the name is misleading.), DokuWiki (The name of a wiki engine (a tool). Its markup is named DokuWiki syntax, which is the sub-kind the scope lists. Tools are out.), GraphML (An XML-based file format for graph data. It holds structured data rather than marking up text, so it is out under the data-format rule.), QuakeML (An XML data format for seismology records. It holds data, not markup, so it is out.).
+
+## Pipeline report
+
+Generated 2026-11-28 21:54 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 70% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py markup-language` exited 1: markup-language: below 90%; fix the source plan or the filter before approving**
+
+Needs a human look:
+- scripts/bank/plans/markup-language.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Information Presentation Facility; Setext, troff): the owner vets them
+- scripts/bank/obvious-draft/markup-language.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 89, pass B kept 169 of 1110 harvested lines |
+| obvious coverage | PASS | 30/30 obvious answers accepted; skipped: troff (its names match 2 different answers) |
+| head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses: ditroff (design/recall/markup-language-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 95/192 answers have a verified link (49%); prompt link yes |
+| precision | FAIL | precision 70% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py markup-language` exited 1: markup-language: below 90%; fix the source plan or the filter before approving |
+| answer count | PASS | 192 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 2 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 4 | 4 |
+| Works on my machine | 2 | 0 |
+| Null pointer exception | 13 | 13 |
+| Memory leak | 10 | 10 |
+| Race condition | 39 | 39 |
+| Heisenbug | 123 | 123 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 0.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## markup-language
+_Name a markup language_
+
+Works on my machine:
+- [ ] Scribe
+- [ ] Setext
+- [ ] UDO
+- [ ] troff
+- [ ] Texinfo
+- [ ] other: 
+
+Bit Flip:
+- [ ] Information Presentation Facility
+- [ ] Fountain
+- [ ] Enriched text
+- [ ] RUNOFF
+- [ ] Scribe
+- [ ] mdoc
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 55 |
+| harvest | done | 1 |
+| filter | done | 165 |
+| compare | done | 0 |
+| escalate | done | 76 |
+| merge | done | 11 |
+| obvious | done | 23 |
+| recall | done | 6 |
+| dupes | done | 0 |
+| links | done | 50 |
+| precision | failed | 21 |
+| report | pending |  |

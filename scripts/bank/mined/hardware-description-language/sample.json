@@ -1,0 +1,116 @@
+[
+ {
+  "name": "Hydra",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Pyrope",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Lola",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SpecC",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MIMOLA",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Dahlia",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gezel",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "UDL/I",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SystemVerilog",
+  "aliases": [
+   "SystemVerilog-2017"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "VHDL-AMS",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AHDL",
+  "aliases": [
+   "Altera Hardware Description Language"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "VHDL",
+  "aliases": [
+   "VHDL-2008",
+   "VHDL-93"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Magma",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Amaranth",
+  "aliases": [
+   "nMigen"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CHP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CUPL",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MAST",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VerilogCSP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Verilog",
+  "aliases": [
+   "Verilog HDL",
+   "Verilog-2001"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "HILO",
+  "aliases": [
+   "HILO HDL"
+  ],
+  "tier": "Heisenbug"
+ }
+]

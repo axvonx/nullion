@@ -1,0 +1,126 @@
+[
+ {
+  "name": "kernel.pid_max",
+  "aliases": [
+   "/proc/sys/kernel/pid_max",
+   "pid_max"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "net.netfilter.nf_conntrack_max",
+  "aliases": [
+   "/proc/sys/net/netfilter/nf_conntrack_max"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "vm.overcommit_ratio",
+  "aliases": [
+   "/proc/sys/vm/overcommit_ratio"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "vm.panic_on_oom",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "vm.nr_hugepages",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "kernel.oops_limit",
+  "aliases": [
+   "/proc/sys/kernel/oops_limit"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "vm.dirty_ratio",
+  "aliases": [
+   "/proc/sys/vm/dirty_ratio"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "fs.pipe-max-size",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "kernel.sched_util_clamp_max",
+  "aliases": [
+   "/proc/sys/kernel/sched_util_clamp_max"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "net.core.bpf_jit_enable",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "vm.overcommit_memory",
+  "aliases": [
+   "overcommit_memory",
+   "/proc/sys/vm/overcommit_memory"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "net.ipv4.tcp_keepalive_time",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "vm.min_unmapped_ratio",
+  "aliases": [
+   "/proc/sys/vm/min_unmapped_ratio"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "net.core.netdev_max_backlog",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "fs.nr_open",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "net.netfilter.nf_conntrack_expect_max",
+  "aliases": [
+   "/proc/sys/net/netfilter/nf_conntrack_expect_max"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "net.ipv4.tcp_mtu_probing",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "vm.lowmem_reserve_ratio",
+  "aliases": [
+   "/proc/sys/vm/lowmem_reserve_ratio"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "net.ipv4.tcp_challenge_ack_limit",
+  "aliases": [
+   "/proc/sys/net/ipv4/tcp_challenge_ack_limit"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "fs.protected_symlinks",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

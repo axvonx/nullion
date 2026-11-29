@@ -1,0 +1,57 @@
+{
+ "wiki": [
+  "Category:Architectural pattern (computer science)"
+ ],
+ "heads": [
+  "architecture",
+  "pattern"
+ ],
+ "trees": [
+  "kernel",
+  "src/postgres",
+  "src/redis",
+  "src/llvm",
+  "src/cpython"
+ ],
+ "covers": {
+  "Layering and boundaries": [
+   "Category:Architectural pattern (computer science)",
+   "src/postgres",
+   "src/cpython"
+  ],
+  "Component and UI structure": [
+   "Category:Architectural pattern (computer science)",
+   "src/llvm",
+   "src/cpython"
+  ],
+  "Distribution and deployment": [
+   "Category:Architectural pattern (computer science)",
+   "src/redis",
+   "src/postgres"
+  ],
+  "Event and messaging": [
+   "Category:Architectural pattern (computer science)",
+   "src/redis",
+   "kernel"
+  ],
+  "Data flow and storage": [
+   "Category:Architectural pattern (computer science)",
+   "src/postgres",
+   "src/redis"
+  ],
+  "Concurrency and actors": [
+   "Category:Architectural pattern (computer science)",
+   "src/redis",
+   "src/cpython",
+   "kernel"
+  ],
+  "Shared-state and coordination": [
+   "Category:Architectural pattern (computer science)",
+   "src/postgres",
+   "kernel"
+  ]
+ },
+ "context": [
+  "architecture"
+ ]
+}

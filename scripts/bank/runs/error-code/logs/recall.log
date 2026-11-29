@@ -1,0 +1,29 @@
+--- haiku call, 73s, exit 0, prompt 4037 chars, stdout 9882 chars
+ic redundancy checks", "depth": "deep"},
+{"name": "CRC-10", "aliases": ["CRC10", "crc10", "CRC 10", "10-bit CRC"], "sub_kind": "cyclic redundancy checks", "depth": "deep"},
+{"name": "CRC-24", "aliases": ["CRC24", "crc24", "CRC 24", "OpenPGP CRC-24", "24-bit CRC"], "sub_kind": "cyclic redundancy checks", "depth": "deep"},
+{"name": "Hsiao code", "aliases": ["Hsiao", "Hsiao SECDED", "Hsiao SEC-DED code", "odd-weight-column SECDED code"], "sub_kind": "block codes", "depth": "deep"},
+{"name": "Simplex code", "aliases": ["simplex codes", "simplex", "maximal-length code", "dual Hamming code"], "sub_kind": "block codes", "depth": "deep"},
+{"name": "Goethals code", "aliases": ["Goethals codes", "Goethals", "Goethals nonlinear code"], "sub_kind": "block codes", "depth": "deep"},
+{"name": "Delsarte-Goethals code", "aliases": ["Delsarte-Goethals", "Delsarte Goethals code", "DG code", "Delsarte-Goethals codes"], "sub_kind": "block codes", "depth": "deep"},
+{"name": "Repeat-accumulate code", "aliases": ["repeat accumulate code", "RA code", "repeat-accumulate codes", "RA codes"], "sub_kind": "convolutional and turbo codes", "depth": "deep"},
+{"name": "Tanner code", "aliases": ["Tanner codes", "Tanner graph code", "Tanner", "generalized LDPC code"], "sub_kind": "algebraic and erasure codes", "depth": "deep"},
+{"name": "Quasi-cyclic LDPC code", "aliases": ["QC-LDPC", "QC-LDPC code", "quasi-cyclic LDPC", "quasi cyclic LDPC codes"], "sub_kind": "algebraic and erasure codes", "depth": "deep"}
+]
+
+
+--- haiku call, 19s, exit 0, prompt 4554 chars, stdout 4754 chars
+ber": true, "name": "Ternary Golay code", "tier": "heisenbug", "why": "The ternary Golay code is a named perfect code, a variant of the Golay code in the scope."},
+{"guess": "Interleaved Reed-Solomon code", "member": true, "name": "Interleaved Reed-Solomon code", "tier": "heisenbug", "why": "Interleaved Reed-Solomon codes are a named construction in the coding literature, built from Reed-Solomon codes."},
+{"guess": "Hermitian code", "member": true, "name": "Hermitian code", "tier": "heisenbug", "why": "Hermitian codes are named algebraic-geometry codes built on the Hermitian curve in the coding literature."},
+{"guess": "Staircase code", "member": true, "name": "Staircase code", "tier": "heisenbug", "why": "Staircase codes are a named spatially coupled FEC code used in optical transport standards."},
+{"guess": "CRC-5", "member": true, "name": "CRC-5", "tier": "race", "why": "CRC-5 is a named CRC variant used in USB token packets, listed in the scope's CRC sub-kind."},
+{"guess": "CRC-10", "member": true, "name": "CRC-10", "tier": "race", "why": "CRC-10 is a named CRC variant in the scope's CRC sub-kind and in standards."},
+{"guess": "CRC-24", "member": true, "name": "CRC-24", "tier": "race", "why": "CRC-24 is a named CRC used in OpenPGP and RTCM, within the scope's CRC sub-kind."},
+{"guess": "Simplex code", "member": true, "name": "Simplex code", "tier": "heisenbug", "why": "The simplex code is a named linear block code, the dual of the Hamming code, in coding-theory texts."}]
+
+
+--- haiku call, 10s, exit 0, prompt 4191 chars, stdout 704 chars
+[15:45:57] [{"guess": "Goethals code", "member": true, "name": "Goethals code", "tier": "heisenbug", "why": "A named nonlinear error-correcting code family (Goethals codes), covered in MacWilliams and Sloane's coding theory text."}, {"guess": "Tanner code", "member": true, "name": "Tanner code", "tier": "race", "why": "A named graph-based code family from Tanner's 1981 work on recursive low-complexity codes, used in the expander-code literature."}, {"guess": "Quasi-cyclic LDPC code", "member": true, "name": "Quasi-cyclic LDPC code", "tier": "heisenbug", "why": "A named LDPC variant with its own standard usage (IEEE 802.11n/ac/ax and 802.16e), though few players would reach for this phrasing."}]
+
+

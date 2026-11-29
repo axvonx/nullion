@@ -1,0 +1,220 @@
+{
+ "hardware-description-language": [
+  {
+   "name": "Verilog",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "linguist samples: Verilog",
+   "why": "core RTL HDL"
+  },
+  {
+   "name": "VHDL",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "linguist samples: VHDL",
+   "why": "core RTL HDL"
+  },
+  {
+   "name": "SystemVerilog",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "linguist samples: SystemVerilog",
+   "why": "IEEE 1800 digital HDL"
+  },
+  {
+   "name": "Bluespec",
+   "aliases": [
+    "Bluespec BH"
+   ],
+   "judge": "off-by-one",
+   "evidence": "linguist samples: Bluespec; Bluespec BH",
+   "why": "typed high-level HDL"
+  },
+  {
+   "name": "Chisel",
+   "aliases": [
+    "Chisel (programming language)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "wiki: Chisel (programming language)",
+   "why": "Scala-embedded construction language"
+  },
+  {
+   "name": "MyHDL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "wiki: MyHDL",
+   "why": "Python-embedded construction library"
+  },
+  {
+   "name": "SystemC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "wiki: SystemC; wiki category list",
+   "why": "C++ system-level modelling library"
+  },
+  {
+   "name": "SystemC AMS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "wiki: SystemC AMS",
+   "why": "analog extension of SystemC"
+  },
+  {
+   "name": "Verilog-A",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "wiki: Verilog-A",
+   "why": "analog HDL"
+  },
+  {
+   "name": "Verilog-AMS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "wiki: Verilog-AMS",
+   "why": "mixed-signal Verilog extension"
+  },
+  {
+   "name": "VHDL-AMS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "wiki: VHDL-AMS",
+   "why": "mixed-signal VHDL extension"
+  },
+  {
+   "name": "ABEL",
+   "aliases": [
+    "Advanced Boolean Expression Language"
+   ],
+   "judge": "leak",
+   "evidence": "wiki: Advanced Boolean Expression Language",
+   "why": "PLD language"
+  },
+  {
+   "name": "AHDL",
+   "aliases": [
+    "Altera Hardware Description Language"
+   ],
+   "judge": "leak",
+   "evidence": "wiki: Altera Hardware Description Language",
+   "why": "Altera vendor HDL"
+  },
+  {
+   "name": "AHPL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wiki: AHPL",
+   "why": "historical register-transfer language"
+  },
+  {
+   "name": "Handel-C",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wiki: Handel-C",
+   "why": "C-syntax hardware language"
+  },
+  {
+   "name": "PALASM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wiki: PALASM",
+   "why": "early PLD language"
+  },
+  {
+   "name": "SpecC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wiki: SpecC",
+   "why": "system-level specification language"
+  },
+  {
+   "name": "Superlog",
+   "aliases": [
+    "Superlog HDL"
+   ],
+   "judge": "race",
+   "evidence": "wiki: Superlog HDL",
+   "why": "pre-SystemVerilog HDL"
+  },
+  {
+   "name": "ELLA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wiki: ELLA (programming language)",
+   "why": "historical HDL"
+  },
+  {
+   "name": "VerilogCSP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wiki: VerilogCSP",
+   "why": "CSP-based Verilog-like HDL"
+  },
+  {
+   "name": "TL-Verilog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linguist samples: TL-Verilog",
+   "why": "transaction-level Verilog extension"
+  },
+  {
+   "name": "Ruby HDL",
+   "aliases": [
+    "Ruby (hardware description language)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wiki: Ruby (hardware description language)",
+   "why": "Ruby-embedded HDL"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Chisel",
+   "aliases": [
+    "Chisel (programming language)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "wiki: Chisel (programming language)",
+   "why": "Scala-embedded construction language"
+  },
+  {
+   "name": "Bluespec",
+   "aliases": [
+    "Bluespec BH"
+   ],
+   "judge": "off-by-one",
+   "evidence": "linguist samples: Bluespec; Bluespec BH",
+   "why": "typed high-level HDL"
+  },
+  {
+   "name": "SystemC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "wiki: SystemC; wiki category list",
+   "why": "C++ system-level modelling library"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "AHPL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wiki: AHPL",
+   "why": "historical register-transfer language"
+  },
+  {
+   "name": "ELLA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wiki: ELLA (programming language)",
+   "why": "historical HDL"
+  },
+  {
+   "name": "VerilogCSP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wiki: VerilogCSP",
+   "why": "CSP-based Verilog-like HDL"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+--- haiku call, 47s, exit 0, prompt 4484 chars, stdout 8680 chars
+gram equalisation", "clahe filter"], "sub_kind": "colour and tone", "depth": "deep"},
+{"name": "Multi-scale Retinex", "aliases": ["MSR", "retinex", "multiscale retinex"], "sub_kind": "colour and tone", "depth": "deep"},
+{"name": "Bilateral filter", "aliases": ["bilateral", "bilateral smoothing"], "sub_kind": "denoising and smoothing", "depth": "deep"},
+{"name": "Non-local means", "aliases": ["nl means", "non local means", "NLM", "nonlocal means"], "sub_kind": "denoising and smoothing", "depth": "deep"},
+{"name": "Perona-Malik diffusion", "aliases": ["perona malik", "anisotropic diffusion", "perona-malik anisotropic diffusion"], "sub_kind": "denoising and smoothing", "depth": "deep"},
+{"name": "Guided filter", "aliases": ["guided image filter", "he guided filter"], "sub_kind": "denoising and smoothing", "depth": "deep"},
+{"name": "Kuwahara", "aliases": ["kuwahara filter", "generalized kuwahara", "kuwahara effect"], "sub_kind": "frequency-domain and photo effects", "depth": "deep"},
+{"name": "Butterworth filter", "aliases": ["butterworth", "butterworth low-pass filter", "butterworth high-pass filter"], "sub_kind": "frequency-domain and photo effects", "depth": "deep"},
+{"name": "feColorMatrix", "aliases": ["fecolormatrix", "svg color matrix", "svg feColorMatrix"], "sub_kind": "frequency-domain and photo effects", "depth": "deep"},
+{"name": "Gabor filter", "aliases": ["gabor", "gabor kernel", "gabor filters"], "sub_kind": "frequency-domain and photo effects", "depth": "deep"}
+]
+
+
+--- haiku call, 23s, exit 0, prompt 4961 chars, stdout 4884 chars
+The top-hat transform is a named morphological operator listed in the scope, used for background subtraction."},
+{"guess": "Morphological gradient", "member": true, "name": "Morphological gradient", "tier": "race", "why": "The morphological gradient is a named operator listed in the scope, defined as dilation minus erosion."},
+{"guess": "Morphological opening", "member": true, "name": "Morphological opening", "tier": "race", "why": "Morphological opening is a named operator listed in the scope, erosion followed by dilation."},
+{"guess": "Solarise", "member": true, "name": "Solarise", "tier": "leak", "why": "Solarisation is a named tone effect listed in the scope and a Photoshop and GIMP filter."},
+{"guess": "Mean filter", "member": true, "name": "Mean filter", "tier": "leak", "why": "The mean filter is a named smoothing filter (arithmetic and geometric variants) in noise-reduction textbooks."},
+{"guess": "Oil paint", "member": true, "name": "Oil paint", "tier": "leak", "why": "Oil paint is a named photo-style effect listed in the scope and shipped as a Photoshop and GIMP filter."},
+{"guess": "feGaussianBlur", "member": true, "name": "feGaussianBlur", "tier": "race", "why": "feGaussianBlur is a named SVG filter primitive, and the scope explicitly lists it as a sub-kind."},
+{"guess": "Roberts cross", "member": true, "name": "Roberts cross", "tier": "heisenbug", "why": "The Roberts cross operator is a named early edge detector listed in the scope and taught in textbooks."}]
+```
+
+
+--- haiku call, 18s, exit 0, prompt 4885 chars, stdout 3597 chars
+dered dithering method that uses Bayer threshold matrices, standard in image-processing texts."}, {"guess": "Riemersma dithering", "member": true, "name": "Riemersma dithering", "tier": "heisenbug", "why": "A named dithering method (Riemersma, 1998) that diffuses error along a Hilbert curve."}, {"guess": "Burkes dithering", "member": true, "name": "Burkes dithering", "tier": "race", "why": "A named error-diffusion dithering kernel by Burkes (1988), a simplified Stucki variant in dithering references."}, {"guess": "Morphological closing", "member": true, "name": "Morphological closing", "tier": "npe", "why": "A named morphological operator (dilation followed by erosion) listed in standard image-processing texts."}, {"guess": "Multi-scale Retinex", "member": true, "name": "Multi-scale Retinex", "tier": "heisenbug", "why": "A named image-enhancement algorithm (Jobson, Rahman and Woodell, 1997) from the Retinex family."}, {"guess": "Kuwahara", "member": true, "name": "Kuwahara filter", "tier": "leak", "why": "A named edge-preserving smoothing filter by Kuwahara et al. (1976), used in painterly effects."}, {"guess": "Butterworth filter", "member": true, "name": "Butterworth filter", "tier": "leak", "why": "A named frequency-domain filter (Butterworth, 1930) covered in image-processing textbooks."}, {"guess": "feColorMatrix", "member": true, "name": "feColorMatrix", "tier": "heisenbug", "why": "A named SVG filter primitive that the scope lists as an in-scope CSS and SVG effect."}]
+
+

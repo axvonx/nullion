@@ -1,0 +1,124 @@
+[
+ {
+  "name": "Sea Islands",
+  "a": {
+   "name": "Sea Islands",
+   "aliases": [
+    "CIK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "torvalds/linux/drivers/gpu/drm/radeon: cik_reg, cik_sdma, cik_blit_shaders",
+   "why": "AMD's named GCN 2 generation; CIK is the driver's own abbreviation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "R500",
+  "a": {
+   "name": "R500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "torvalds/linux/drivers/gpu/drm/radeon: r500_reg",
+   "why": "named Radeon GPU generation in the scope's R100-R500 range, from the driver's r500 register file"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CDNA",
+  "a": {
+   "name": "CDNA",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Graphics microarchitectures: CDNA (microarchitecture)",
+   "why": "AMD's compute-focused GPU architecture"
+  },
+  "b": {
+   "name": "CDNA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia AMD microarchitectures: CDNA (microarchitecture)",
+   "why": "AMD compute generation name"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RDNA 4",
+  "a": {
+   "name": "RDNA 4",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:AMD microarchitectures: RDNA 4",
+   "why": "fourth RDNA generation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cayman",
+  "a": {
+   "name": "Cayman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "torvalds/linux/drivers/gpu/drm/radeon: cayman_blit_shaders, clearstate_cayman",
+   "why": "AMD's VLIW4 GPU generation, from the driver's cayman files"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Adreno",
+  "a": {
+   "name": "Adreno",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "torvalds/linux/drivers/gpu/drm/msm/adreno: adreno_gpu, adreno_device",
+   "why": "Qualcomm's named mobile GPU architecture family"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Feynman",
+  "a": {
+   "name": "Feynman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Nvidia microarchitectures: Feynman (microarchitecture)",
+   "why": "NVIDIA's named GPU architecture"
+  },
+  "b": {
+   "name": "Feynman",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Nvidia microarchitectures: Feynman",
+   "why": "announced NVIDIA generation name"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "R420",
+  "a": null,
+  "b": {
+   "name": "R420",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "radeon driver file names: r420, r420d",
+   "why": "Radeon generation in driver source"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "R520",
+  "a": null,
+  "b": {
+   "name": "R520",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "radeon driver file names: r520, rv515",
+   "why": "Radeon generation in driver source"
+  },
+  "batch": "batch-00.txt"
+ }
+]

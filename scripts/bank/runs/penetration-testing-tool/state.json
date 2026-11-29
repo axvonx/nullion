@@ -2,13 +2,159 @@
  "id": "penetration-testing-tool",
  "stages": {
   "plan": {
-   "status": "failed",
-   "started": "2026-11-28T18:53:45+00:00",
-   "seconds": 127,
-   "error": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=network+scanning+and+recon+penetration+testing+tool&srnamespace=14&srlimit=6&format=json&formatversion=2"
+   "status": "done",
+   "started": "2026-11-28T21:12:00+00:00",
+   "seconds": 38,
+   "finished": "2026-11-28T21:12:38+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T21:12:38+00:00",
+   "seconds": 8,
+   "finished": "2026-11-28T21:12:46+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T21:12:46+00:00",
+   "seconds": 45,
+   "finished": "2026-11-28T21:13:31+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T21:13:31+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:13:31+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T21:13:31+00:00",
+   "seconds": 22,
+   "finished": "2026-11-28T21:13:53+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T21:13:53+00:00",
+   "seconds": 15,
+   "finished": "2026-11-28T21:14:08+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T21:14:08+00:00",
+   "seconds": 21,
+   "finished": "2026-11-28T21:14:28+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T21:15:27+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:15:27+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T21:15:27+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:15:27+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T21:15:27+00:00",
+   "seconds": 29,
+   "finished": "2026-11-28T21:15:56+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T21:15:56+00:00",
+   "seconds": 35,
+   "finished": "2026-11-28T21:16:32+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T21:16:32+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:16:32+00:00"
   }
  },
- "gates": {},
- "warnings": [],
- "plan_origin": "llm-drafted"
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 16, pass B kept 10 of 193 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "8/8 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/penetration-testing-tool-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "43/65 answers have a verified link (66%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 19/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/penetration-testing-tool.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Garak; Impacket, ZMap): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/penetration-testing-tool.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 193,
+  "summary": "penetration-testing-tool: 189 mined lines from 5 sources -> 1 batches in scripts/bank/mined/penetration-testing-tool"
+ },
+ "filter": [
+  "batch-00.a: 16 kept",
+  "batch-00.b: 10 kept"
+ ],
+ "compare": "penetration-testing-tool: 10 agreed, 6 disputed (38%) across 1 batches",
+ "escalate": "6 disputes -> 6 kept (0 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "Garak",
+  "womm": [
+   "Impacket",
+   "ZMap"
+  ]
+ },
+ "merge": "16 tiered answers, 2 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "penetration-testing-tool: 4 aliases, 3 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 60,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/penetration-testing-tool-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "43/65 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia disambiguation': 2, 'wikipedia missing': 5, 'http 404': 1}",
+  "8 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/penetration-testing-tool.md"
 }

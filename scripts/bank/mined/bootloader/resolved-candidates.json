@@ -1,0 +1,20 @@
+{
+ "bootloader": [
+  {"name": "Windows Boot Manager", "aliases": ["bootmgr"], "judge": "off-by-one", "why": "Windows Vista-and-later loader (bootmgr); scope In: Windows loaders by product name. No batch line; known real product (memory)."},
+  {"name": "systemd-boot", "aliases": ["gummiboot"], "judge": "npe", "why": "UEFI boot manager from the systemd project, formerly gummiboot; scope names it as a loader, not init. No batch line; known real (memory)."},
+  {"name": "NTLDR", "aliases": [], "judge": "npe", "why": "Windows NT through XP loader; scope sub-kind. No batch line; known real (memory)."},
+  {"name": "barebox", "aliases": [], "judge": "leak", "why": "embedded boot loader, U-Boot's successor; scope sub-kind. No batch line; known real (memory)."},
+  {"name": "Clover", "aliases": [], "judge": "leak", "why": "EFI boot manager for Hackintosh-era PCs; scope sub-kind. No batch line; known real (memory)."},
+  {"name": "OpenCore", "aliases": [], "judge": "leak", "why": "Apple-hardware OpenCore boot manager; scope sub-kind. No batch line; known real (memory)."},
+  {"name": "BOOTX", "aliases": [], "judge": "leak", "why": "classic Mac OS loader; scope sub-kind. No batch line; known real (memory)."},
+  {"name": "Etherboot", "aliases": [], "judge": "heisenbug", "why": "early network boot loader, iPXE's ancestor; scope network loader. No batch line; known real (memory)."},
+  {"name": "boot0", "aliases": [], "judge": "heisenbug", "why": "FreeBSD first-stage boot loader; scope names boot0 as a loader stage. No batch line; known real (memory)."},
+  {"name": "RedBoot", "aliases": [], "judge": "race", "why": "eCos-based embedded boot loader; scope sub-kind. No batch line; known real (memory)."},
+  {"name": "boot2", "aliases": [], "judge": "race", "why": "FreeBSD second-stage loader; scope names boot2 as a loader stage. No batch line; known real (memory)."},
+  {"name": "PXELINUX", "aliases": [], "judge": "leak", "why": "SYSLINUX-family network loader; scope sub-kind. No batch line; known real (memory)."},
+  {"name": "TrustedGRUB2", "aliases": ["trustedgrub2"], "judge": "heisenbug", "why": "TPM-measuring GRUB 2 fork, a named loader project; batch line 'trustedgrub2' (opensuse_leap_15_6)."},
+  {"name": "ZFSBootMenu", "aliases": [], "judge": "race", "why": "boot manager that starts kernels from ZFS-on-root; passes disagreed (heisenbug vs leak), race sits between. Batch: sys-boot/zfsbootmenu (liguros_stable), same name in both passes, case only."},
+  {"name": "Cromwell", "aliases": [], "judge": "heisenbug", "why": "Xbox boot loader, a named project; batch line sys-boot/cromwell-bin (liguros_stable). Pass b only."},
+  {"name": "arcboot", "aliases": [], "judge": "heisenbug", "why": "ARC-firmware Linux loader, historical; batch line 'arcboot' (t2 base/boot). Pass b only."}
+ ]
+}

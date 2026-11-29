@@ -1,0 +1,14 @@
+--- gemini via claude:claude-haiku-5-5 call, 168s, exit 0, prompt 1922 chars, stdout 489 chars
+[15:39:34] 312
+
+Notes: I couldn't run the validator because I only have file tools here. I counted the batch's 312 answers and the proposed file's 312 keys by line numbers instead. I also created a stray scratch file, `design/links/proposed/systemd-directive.json.tmp-check`, which I can't delete without a shell, so please remove it. Many anchors and page assignments are from memory and haven't been checked against the live manual pages; the link checker will drop any that are broken.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py systemd-directive  [0s, exit 0]
+wikipedia 1/1
+docs 100/290
+docs 200/290
+0/312 answers linked across 1 categories
+dropped as broken: {}
+290 links on other hosts left out → design/links/review.txt
+

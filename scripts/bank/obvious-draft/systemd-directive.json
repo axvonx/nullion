@@ -1,0 +1,221 @@
+[
+ {
+  "name": "ExecStart",
+  "aliases": [
+   "ExecStart="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Restart",
+  "aliases": [
+   "Restart="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "WantedBy",
+  "aliases": [
+   "WantedBy="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "After",
+  "aliases": [
+   "After="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Description",
+  "aliases": [
+   "Description="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Type",
+  "aliases": [
+   "Type="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "User",
+  "aliases": [
+   "User="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Environment",
+  "aliases": [
+   "Environment="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "WorkingDirectory",
+  "aliases": [
+   "WorkingDirectory="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Requires",
+  "aliases": [
+   "Requires="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "OnCalendar",
+  "aliases": [
+   "OnCalendar="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Group",
+  "aliases": [
+   "Group="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EnvironmentFile",
+  "aliases": [
+   "EnvironmentFile="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "StandardOutput",
+  "aliases": [
+   "StandardOutput="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KillMode",
+  "aliases": [
+   "KillMode="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TimeoutStopSec",
+  "aliases": [
+   "TimeoutStopSec="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ProtectSystem",
+  "aliases": [
+   "ProtectSystem="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ProtectHome",
+  "aliases": [
+   "ProtectHome="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PrivateTmp",
+  "aliases": [
+   "PrivateTmp="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NoNewPrivileges",
+  "aliases": [
+   "NoNewPrivileges="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DynamicUser",
+  "aliases": [
+   "DynamicUser="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MemoryMax",
+  "aliases": [
+   "MemoryMax=",
+   "MemoryLimit"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CPUQuota",
+  "aliases": [
+   "CPUQuota="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TasksMax",
+  "aliases": [
+   "TasksMax="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CPUWeight",
+  "aliases": [
+   "CPUWeight=",
+   "CPUShares"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SyslogIdentifier",
+  "aliases": [
+   "SyslogIdentifier="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ReadWritePaths",
+  "aliases": [
+   "ReadWritePaths="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Where",
+  "aliases": [
+   "Where="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "What",
+  "aliases": [
+   "What="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PathExists",
+  "aliases": [
+   "PathExists="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Accept",
+  "aliases": [
+   "Accept="
+  ],
+  "tier": "npe"
+ }
+]

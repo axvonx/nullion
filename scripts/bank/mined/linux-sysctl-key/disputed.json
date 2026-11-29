@@ -1,0 +1,130 @@
+[
+ {
+  "name": "net.core.rmem_max",
+  "a": {
+   "name": "net.core.rmem_max",
+   "aliases": [
+    "/proc/sys/net/core/rmem_max"
+   ],
+   "judge": "npe",
+   "evidence": "497 rmem_max",
+   "why": "max socket receive buffer; many tuning guides name it"
+  },
+  "b": {
+   "name": "net.core.rmem_max",
+   "aliases": [
+    "/proc/sys/net/core/rmem_max"
+   ],
+   "judge": "race",
+   "evidence": "rmem_max",
+   "why": "socket receive buffer cap"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "net.core.wmem_max",
+  "a": {
+   "name": "net.core.wmem_max",
+   "aliases": [
+    "/proc/sys/net/core/wmem_max"
+   ],
+   "judge": "npe",
+   "evidence": "253 wmem_max",
+   "why": "max socket send buffer; many tuning guides name it"
+  },
+  "b": {
+   "name": "net.core.wmem_max",
+   "aliases": [
+    "/proc/sys/net/core/wmem_max"
+   ],
+   "judge": "race",
+   "evidence": "wmem_max",
+   "why": "socket send buffer cap"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "net.core.skb_defer_max",
+  "a": {
+   "name": "net.core.skb_defer_max",
+   "aliases": [
+    "/proc/sys/net/core/skb_defer_max"
+   ],
+   "judge": "heisenbug",
+   "evidence": "825 skb_defer_max",
+   "why": "cap on deferred skb frees; network stack internals"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "net.netfilter.nf_conntrack_expect_max",
+  "a": {
+   "name": "net.netfilter.nf_conntrack_expect_max",
+   "aliases": [
+    "/proc/sys/net/netfilter/nf_conntrack_expect_max"
+   ],
+   "judge": "heisenbug",
+   "evidence": "1174 nf_conntrack_expect_max",
+   "why": "expectation table cap for helpers; netfilter internals"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "net.ipv4.vs.sync_qlen_max",
+  "a": {
+   "name": "net.ipv4.vs.sync_qlen_max",
+   "aliases": [
+    "/proc/sys/net/ipv4/vs/sync_qlen_max"
+   ],
+   "judge": "heisenbug",
+   "evidence": "1209 sync_qlen_max",
+   "why": "IPVS sync queue cap; load-balancer internals"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kernel.panic",
+  "a": null,
+  "b": {
+   "name": "kernel.panic",
+   "aliases": [
+    "/proc/sys/kernel/panic"
+   ],
+   "judge": "off-by-one",
+   "evidence": "kernel panic (prose only; leaf 'panic' absent)",
+   "why": "obvious sysctl key"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kernel.sysrq",
+  "a": null,
+  "b": {
+   "name": "kernel.sysrq",
+   "aliases": [
+    "/proc/sys/kernel/sysrq"
+   ],
+   "judge": "race",
+   "evidence": "magic sysrq (prose)",
+   "why": "magic SysRq key mask"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "fs.file-max",
+  "a": null,
+  "b": {
+   "name": "fs.file-max",
+   "aliases": [
+    "/proc/sys/fs/file-max"
+   ],
+   "judge": "off-by-one",
+   "evidence": "file-max limit",
+   "why": "system-wide open file limit"
+  },
+  "batch": "batch-01.txt"
+ }
+]

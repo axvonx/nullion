@@ -1,0 +1,102 @@
+{
+ "GNU arch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real distributed VCS (GNU Arch, tla); specialists know it, so Heisenbug fits."
+ },
+ "IC Manage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Commercial revision control product (ICManage) for semiconductor design data; deep-cut tier fits."
+ },
+ "ClearCase": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IBM/Rational ClearCase is a named centralised VCS in the scope's In list; systems people know it, so Memory leak fits. Aliases are product-name variants of the same product."
+ },
+ "QVCS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Quick Version Control System, a named commercial file-revision VCS; deep-cut tier fits."
+ },
+ "Continuus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Continuus Software's configuration and version management system (later Telelogic Continuus); specialist tier fits."
+ },
+ "MKS Source Integrity": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named commercial VCS (MKS Source Integrity, formerly MKS Source); specialist tier fits."
+ },
+ "CA Librarian": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CA-Librarian is a named mainframe source and version library system; deep-cut tier fits."
+ },
+ "PRCS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Project Revision Control System, a named Unix revision tool; deep-cut tier fits."
+ },
+ "CA Endevor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CA Endevor SCM stores versioned elements for mainframe change management; it is a named VCS-style system. Deep-cut tier fits."
+ },
+ "Mercurial": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named distributed VCS in the scope's In list; off-by-one tier matches the scope examples. Alias 'Mercurial SCM' is a product-name variant with a generic word added, which is acceptable as an alias."
+ },
+ "Unity Version Control": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Current name of Plastic SCM (Unity Version Control), a named VCS; specialist race tier fits."
+ },
+ "Sapling": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Meta's named VCS (Sapling SCM), in the scope's change-set sub-kind; race tier fits."
+ },
+ "Team Foundation Version Control": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Microsoft centralised VCS listed in the scope's historical sub-kind; many developers know it, so npe fits. Alias TFVC is its standard abbreviation."
+ },
+ "Source Depot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft's named internal VCS (Source Depot, Perforce-derived); deep-cut tier fits."
+ },
+ "IBM CMVC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IBM Configuration Management Version Control, a named commercial VCS; deep-cut tier fits."
+ },
+ "Distributed Concurrent Versions System": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Could not confirm from memory that this is a named, documented VCS rather than a generic expansion of DCVS; per the strict rule, unsure means false. Needs a source check before it is kept."
+ },
+ "Fossil": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named distributed VCS with its own project (Fossil SCM) in the scope's In list; npe tier fits. Aliases are disambiguation and project-name variants."
+ },
+ "Surround SCM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Seapine's named commercial VCS (Surround SCM); race tier fits."
+ },
+ "CA Harvest Software Change Manager": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CA Harvest SCM, a named change and version management system; deep-cut tier fits."
+ },
+ "BitKeeper": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named distributed VCS in the scope's distributed sub-kind and examples; Heisenbug fits per the scope examples. Alias 'BitKeeper SCM' is a product-name variant."
+ }
+}

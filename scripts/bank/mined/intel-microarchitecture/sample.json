@@ -1,0 +1,110 @@
+[
+ {
+  "name": "Merced",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kaby Lake",
+  "aliases": [
+   "KBL"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Haswell",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Tejas",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Golden Cove",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Tualatin",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Alder Lake",
+  "aliases": [
+   "ADL"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Whiskey Lake",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Banias",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Nehalem",
+  "aliases": [
+   "Nehalem microarchitecture"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Montecito",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cascade Lake",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Airmont",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Silvermont",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Goldmont",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Ice Lake",
+  "aliases": [
+   "ICL"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Dothan",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Coppermine",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Willow Cove",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cypress Cove",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

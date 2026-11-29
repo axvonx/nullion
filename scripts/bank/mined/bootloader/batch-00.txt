@@ -1,0 +1,266 @@
+## source: Repology altsisyphus category System/Configuration/Boot and Init (package names)
+acos-config
+altemu-mount
+altemu-overlayfs
+anbernic-virtual-controller
+butane
+catatonit
+chkconfig
+cloud-init
+cloud-utils
+efidrvfs
+extlinux-fdtdir-cleanup-filetrigger
+grub-customizer
+ignition
+ignition-adw
+initrddiff
+insserv
+lazyjournal
+lt11i-bluetooth
+make-initrd-bootchain
+minegrub-theme
+numlock
+os-prober
+pcr-oracle
+qbootctl
+ras1c
+retroid-led-control
+rg552-hw-control
+runit
+sbctl
+seatd
+servicectl
+shepherd
+sreadahead
+sysd-manager
+systemd
+systemd-bootchart
+systemd-presets-kdesktop
+systemd-settings
+systemd-shutdown-debug-script
+systemdgenie
+systeroid
+sysvinit
+talos
+vconsole-setup-kludge
+welcome2l
+## source: Repology liguros_stable category sys-boot (package names)
+sys-boot/aboot
+sys-boot/bootcreator
+sys-boot/cromwell-bin
+sys-boot/customrescuecd-x86_64-grub
+sys-boot/drbl
+sys-boot/dvhtool
+sys-boot/efibootmgr
+sys-boot/elilo
+sys-boot/gnu-efi
+sys-boot/grml-rescueboot
+sys-boot/grub
+sys-boot/lilo
+sys-boot/limine
+sys-boot/makebootfat
+sys-boot/mbr
+sys-boot/milo
+sys-boot/mkusb
+sys-boot/mokutil
+sys-boot/nettrom
+sys-boot/os-prober
+sys-boot/palo
+sys-boot/plymouth
+sys-boot/plymouth-openrc-plugin
+sys-boot/raspberrypi-firmware
+sys-boot/refind
+sys-boot/sgibootcd
+sys-boot/shim
+sys-boot/silo
+sys-boot/syslinux
+sys-boot/tboot
+sys-boot/uefi-mkconfig
+sys-boot/unetbootin
+sys-boot/ventoy-bin
+sys-boot/woeusb-ng
+sys-boot/yaboot
+sys-boot/yaboot-static
+sys-boot/zfsbootmenu
+## source: Repology opensuse_leap_15_6 category System/Boot (package names)
+FirmwareUpdateKit
+abootimg
+arch-install-scripts
+arm-trusted-firmware
+arm-trusted-firmware-a80x0_mcbin
+arm-trusted-firmware-imx8mm
+arm-trusted-firmware-imx8mq
+arm-trusted-firmware-poplar
+arm-trusted-firmware-qemu
+arm-trusted-firmware-qemu_sbsa
+arm-trusted-firmware-rk3328
+arm-trusted-firmware-rk3368
+arm-trusted-firmware-rpi3
+arm-trusted-firmware-rpi4
+arm-trusted-firmware-sun50i_a64
+arm-trusted-firmware-sun50i_h6
+arm-trusted-firmware-tegra186
+arm-trusted-firmware-tegra210
+arm-trusted-firmware-zynqmp
+bananapir2-firmware
+bootsplash-branding-upstream
+dracut-sshd
+dtb-aarch64
+efibootmgr
+elilo
+genromfs
+gfxboot
+grub2
+grub2-theme-breeze
+iasimage
+ipxe
+iucode-tool
+linuxrc
+master-boot-code
+memtest86+
+meson-tools
+network-autoconfig
+optee-client
+os-prober
+pcr-oracle
+perl-Bootloader
+raspberrypi-eeprom
+raspberrypi-firmware
+raspberrypi-firmware-config
+raspberrypi-firmware-config-camera
+raspberrypi-firmware-dt
+rkdeveloptool
+shim
+shim-susesigned
+syslinux
+trustedgrub2
+u-boot
+u-boot-avnetultra96rev1
+u-boot-bananapim64
+u-boot-dragonboard410c
+u-boot-dragonboard820c
+u-boot-evb-rk3399
+u-boot-firefly-rk3399
+u-boot-geekbox
+u-boot-hikey
+u-boot-khadas-vim
+u-boot-khadas-vim2
+u-boot-libretech-ac
+u-boot-libretech-cc
+u-boot-ls1012afrdmqspi
+u-boot-mvebudb-88f3720
+u-boot-mvebudbarmada8k
+u-boot-mvebuespressobin-88f3720
+u-boot-mvebumcbin-88f8040
+u-boot-nanopia64
+u-boot-odroid-c2
+u-boot-odroid-c4
+u-boot-odroid-n2
+u-boot-orangepipc2
+u-boot-p2371-2180
+u-boot-p2771-0000-500
+u-boot-p3450-0000
+u-boot-pine64plus
+u-boot-pinebook
+u-boot-pinebook-pro-rk3399
+u-boot-pineh64
+u-boot-pinephone
+u-boot-poplar
+u-boot-rock-pi-4-rk3399
+u-boot-rock-pi-n10-rk3399pro
+u-boot-rock64-rk3328
+u-boot-rock960-rk3399
+u-boot-rockpro64-rk3399
+u-boot-rpi3
+u-boot-rpi4
+u-boot-rpiarm64
+u-boot-xilinxzynqmpgeneric
+u-boot-xilinxzynqmpvirt
+u-boot-xilinxzynqmpzcu102rev10
+## source: Repology mageia_cauldron category System/Boot and Init (package names)
+biosdisk
+breeze-grub
+breeze-plymouth
+chkconfig
+e4rat
+efi-rpm-macros
+efibootmgr
+efivar
+grub
+grub-customizer
+grub2
+grub2-mageia-theme-dejavu
+lilo
+linux_logo
+mageia-gfxboot-theme
+mageia-sysrq-config
+mkefiboot
+numlock
+os-prober
+readahead
+refind
+systemd
+systemd-bootchart
+systemd-ui
+sysvinit-legacy
+vboot-utils
+## source: Repology t2 category base/boot (package names)
+aboot
+arcboot
+arcload
+colo
+dtc
+dvhtool
+efibootmgr
+efivar
+elilo
+emile
+escreen
+gnu-efi
+grub
+grub2
+libspe
+lilo
+m1n1
+milo
+opensbi
+palo
+petitboot
+plymouth
+quik
+shim
+silo
+u-boot
+yaboot
+## source: Repology solus category system.boot (package names)
+busybox
+dracut
+gnu-efi
+grub2
+intel-microcode
+libsmbios
+mokutil
+os-prober
+plymouth
+sbsigntools
+systemd-bootchart
+## source: kernel (head nouns: bootloader, boot loader, boot manager, boot stage)
+     4  early boot stage
+     3  parameters bootloader
+     3  enabled bootloader
+     3  mandatory boot loader
+     2  into bootloader
+     2  state boot loader
+     2  self-tests bootloader
+     2  update boot loader
+     2  linux boot loader
+     2  firmware bootloader
+     2  u-boot bootloader
+     2  legacy bootloader
+     2  method boot loader
+## source: src/freebsd (head nouns: bootloader, boot loader, boot manager, boot stage)
+## source: src/linux (head nouns: bootloader, boot loader, boot manager, boot stage)
+## source: src/win32 (head nouns: bootloader, boot loader, boot manager, boot stage)
+## source: src/windows-driver-docs (head nouns: bootloader, boot loader, boot manager, boot stage)
+## source: src/xnu (head nouns: bootloader, boot loader, boot manager, boot stage)
+## source: src/illumos-gate (head nouns: bootloader, boot loader, boot manager, boot stage)

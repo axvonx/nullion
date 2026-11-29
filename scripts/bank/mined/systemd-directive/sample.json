@@ -1,0 +1,102 @@
+[
+ {
+  "name": "BusPolicy",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WatchdogSec",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ConditionMemory",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TriggerLimitIntervalSec",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ActivatingConcurrencyMax",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ConditionFraction",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ConditionKernelModuleLoaded",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "StopWhenUnneeded",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ProtectKernelTunables",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "RestartPreventExitStatus",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PassCredentials",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AccuracySec",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "What",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ConditionCPUFeature",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Also",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "AssertOSRelease",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TimeoutStopFailureMode",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tags",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ExecStopPre",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SloppyOptions",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

@@ -1,0 +1,347 @@
+## source: opencv/opencv/modules/imgproc/src (file names)
+accum
+accum.dispatch
+accum.simd
+alpha_composite
+bilateral_filter.dispatch
+bilateral_filter.simd
+blend
+box_filter.dispatch
+box_filter.simd
+box_filter_2d.simd
+canny
+ccl_bolelli_forest.inc
+ccl_bolelli_forest_firstline.inc
+ccl_bolelli_forest_lastline.inc
+ccl_bolelli_forest_singleline.inc
+clahe
+color
+color.simd_helpers
+color_hsv.dispatch
+color_hsv.simd
+color_lab
+color_oklab
+color_rgb.dispatch
+color_rgb.simd
+color_yuv.dispatch
+color_yuv.simd
+colormap
+connectedcomponents
+contours_approx
+contours_blockstorage
+contours_common
+contours_link
+contours_new
+contours_truco
+corner
+corner.avx
+cornersubpix
+demosaicing
+deriv
+distortion_model
+distransform
+drawing
+drawing_text
+emd_new
+equalize_hist.dispatch
+equalize_hist.simd
+filter
+filter.dispatch
+filter.simd
+filterengine
+fisheye
+fixedpoint.inl
+floodfill
+gabor
+generalized_hough
+grabcut
+hal_replacement
+histogram
+hough
+imgwarp
+imgwarp.avx2
+imgwarp.lasx
+imgwarp.sse4_1
+lsd
+main
+median_blur.dispatch
+median_blur.simd
+morph.dispatch
+morph.simd
+phasecorr
+phasecorr_iterative
+precomp
+pyramids
+pyramids_avx512_vbmi.dispatch
+pyramids_avx512_vbmi.simd
+remap.dispatch
+remap.simd
+resize
+resize.avx2
+resize.lasx
+resize.sse4_1
+samplers
+segmentation
+smooth.dispatch
+smooth.simd
+spatialgradient
+stackblur
+sumpixels.avx512_skx
+sumpixels.dispatch
+sumpixels.simd
+tables
+templmatch
+thresh
+undistort.dispatch
+undistort.simd
+utils
+warp_common
+warp_common.scalar
+warp_common.vector
+warp_kernels.simd
+## source: kornia/kornia/kornia/filters (file names)
+__init__
+bilateral
+blur
+blur_pool
+canny
+dexined
+dissolving
+filter
+gaussian
+guided
+in_range
+kernels
+kernels_geometry
+laplacian
+median
+motion
+otsu_thresholding
+sobel
+unsharp
+## source: Repology os4depot category datatype/image (package names)
+cr2_dt.lha
+dds_dt.lha
+deepdt.lha
+drawing_dt.lha
+gemimagedt.lha
+jng_dt.lha
+jpeg2000_dtc.lha
+koala_dt.lha
+nsbmp_dt.lha
+pcx_dt.lha
+photocd_datatype.lha
+pnm_dt.lha
+rgfx_dt.lha
+scr_dt.lha
+sprite_dt.lha
+svg_dt.lha
+targa_dt.lha
+vtx_dt.lha
+warpbmpdt.lha
+warpdtprefs.lha
+warpjpegdt.lha
+warppcxdt.lha
+warppngdt.lha
+warppsddt.lha
+warptiffdt.lha
+warpwebpdt.lha
+wbmp_dt.lha
+webp_dt.lha
+webpdt.lha
+## source: Repology openindiana category Applications/Graphics and Imaging (package names)
+CalcMySky
+GraphicsMagick
+LibreCAD
+bitmap
+ccsm
+dia
+djvulibre
+drawing
+eom
+geeqie
+gexif
+gimp
+gnuplot
+gocr
+gphoto2
+gthumb
+gtkam
+inkscape
+mate-utils
+mingle
+paleta
+plplot
+potrace
+sane-frontends
+solvespace
+stellarium
+xcursorgen
+## source: Wikipedia Category:Filters (article titles)
+Absorbance
+Activated alumina
+Activated carbon
+Active power filter
+Agitated Nutsche filter
+Air filter
+Air purge system
+Air purifier
+Air shower (room)
+Air-to-cloth ratio
+Algae scrubber
+Astronomical filter
+Atomic line filter
+Baghouse
+Band-stop filter
+Bank filtration
+Berkefeld filter
+Biofilter
+Biosand filter
+Brita (company)
+Carbon filtering
+Ceramic water filter
+Chamberland filter
+Chelsea filter
+Christiansen effect
+Cigarette filter
+CityTrees
+Clean air delivery rate
+Cleanroom
+Cloth face mask
+Cloth filter
+Coffee filter
+Cokin
+Colander
+Color gel
+Color wheel (optics)
+Compressed air filters
+Copper zinc water filtration
+Corsi–Rosenthal Box
+Cross-flow filtration
+Crystal filter
+Depth filter
+Desalination
+Dialysis tubing
+Dicro
+Dielectric mirror
+Diesel particulate filter
+Diffuser (optics)
+Digital filter
+Disc filter
+Double-tuned amplifier
+Duplex strainers
+Dust collector
+Eagle Filters Group
+Electronic filter
+Electrostatic precipitator
+Electrostatic separator
+EnChroma
+Excitation filter
+FED-STD-209E
+FRAM (brand)
+Fan filter unit
+Filter cake
+Filter design
+Filter dryer
+Filter factor
+Filter funnel
+Filter paper
+Filter press
+Fouling
+Fritted glass
+Fuel filter
+Generalized Wiener filter
+Graduated neutral-density filter
+Gravity filtration
+HEPA
+Hot tub filter
+Hydrocyclone
+Hydrogen-alpha
+ISO 16610
+Impingement filter
+Information filtering system
+Infrared cut-off filter
+Interference filter
+K&N Engineering
+Kitchen hood
+Lava filter
+Leapfrog filter
+Lee Filters
+LifeSaver bottle
+LifeStraw
+Liquid crystal tunable filter
+Lyot filter
+Mann+Hummel
+Mechanical filter
+Media filter
+Mesh
+Metal-mesh optical filter
+Millbank bag
+Minimum efficiency reporting value
+Molecular sieve
+Mu-Tron III
+Nanofiltration
+Nanotechnology for water purification
+Neutral-density filter
+Nuclepore filter
+Nut shell filter
+Oil bath
+Oil filter
+Optical filter
+Perforene
+Permeable reactive barrier
+Peter Baxandall
+Petrol interceptor
+Petryanov filter
+Photographic filter
+Pile Cloth Media Filtration
+Pneumatic filter
+Pocket filter
+Polarizing filter (photography)
+Pop filter
+Portable Aqua Unit for Lifesaving
+Pur (brand)
+Purolator Filters
+Ranney collector
+Rapid sand filter
+Restricted-access barrier system
+Reverse osmosis
+Ron Rivera (public health)
+Rotary vacuum-drum filter
+Roughing filter
+Rugate filter
+Sand filter
+Sand separator
+Schneider Kreuznach
+Scotland Manufacturing
+Screen filter
+Selective surface
+Semipermeable membrane
+Sheath current filter
+Sink strainer
+Sintered polyethylene
+Slingshot (water purification system)
+Slow sand filter
+Smog tower
+Sono arsenic filter
+Staggered tuning
+Suction filtration
+Swimming pool sanitation
+Tea strainer
+Thin-film composite membrane
+Tiffen (company)
+Tilting pan filter
+Traveling screen
+Tree box filter
+Tuned amplifier
+TurboSwing
+UV filter
+Ultra-low particulate air
+Vortex filter
+Warm filter
+Water filter
+Whatman PLC
+Whittaker–Henderson smoothing
+William Horrocks
+Wood's glass
+Wratten number

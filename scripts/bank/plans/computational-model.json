@@ -1,0 +1,62 @@
+{
+ "wiki": [
+  "Category:Models of computation",
+  "Category:Automata (computation)",
+  "Category:Cellular automata",
+  "Category:Logical calculi",
+  "Category:Process calculi",
+  "Category:Actor model (computer science)"
+ ],
+ "heads": [
+  "automaton",
+  "calculus",
+  "Petri net",
+  "rewriting system",
+  "machine model"
+ ],
+ "trees": [
+  "kernel",
+  "src/llvm"
+ ],
+ "covers": {
+  "automata": [
+   "Category:Automata (computation)",
+   "Category:Cellular automata",
+   "Category:Models of computation"
+  ],
+  "machine models": [
+   "Category:Models of computation",
+   "src/llvm"
+  ],
+  "calculi": [
+   "Category:Logical calculi",
+   "Category:Process calculi",
+   "Category:Models of computation"
+  ],
+  "concurrency models": [
+   "Category:Actor model (computer science)",
+   "Category:Process calculi",
+   "Category:Models of computation"
+  ],
+  "dataflow models": [
+   "Category:Models of computation",
+   "src/llvm"
+  ],
+  "circuit models": [
+   "Category:Models of computation"
+  ],
+  "neural models": [
+   "Category:Models of computation"
+  ],
+  "other formal models": [
+   "Category:Models of computation",
+   "Category:Cellular automata",
+   "src/llvm"
+  ]
+ },
+ "context": [
+  "computation",
+  "automaton",
+  "calculus"
+ ]
+}

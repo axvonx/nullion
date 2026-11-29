@@ -1,0 +1,198 @@
+{
+ "cache-replacement-policy": [
+  {
+   "name": "GreedyDual",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2Q",
+   "aliases": [
+    "Two-Queue"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LRU",
+   "aliases": [
+    "Least Recently Used",
+    "lru_cache"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MRU",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LFU",
+   "aliases": [
+    "Least Frequently Used"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "FIFO",
+   "aliases": [
+    "First In First Out"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Random replacement",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CLOCK",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ARC",
+   "aliases": [
+    "Adaptive Replacement Cache"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "SLRU",
+   "aliases": [
+    "Segmented LRU"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Tree-PLRU",
+   "aliases": [
+    "Tree pseudo-LRU"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "NRU",
+   "aliases": [
+    "Not Recently Used"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LRU-K",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CLOCK-Pro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TinyLFU",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "W-TinyLFU",
+   "aliases": [
+    "Window TinyLFU"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "SRRIP",
+   "aliases": [
+    "Static RRIP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LIRS",
+   "aliases": [
+    "Low Inter-reference Recency Set"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "CAR",
+   "aliases": [
+    "Clock with Adaptive Replacement"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LRFU",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MQ",
+   "aliases": [
+    "Multi-Queue"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SIEVE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MGLRU",
+   "aliases": [
+    "Multi-Gen LRU"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GreedyDual-Size",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GDSF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LeCaR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "LHD",
+   "aliases": [
+    "Least Hit Density"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hyperbolic caching",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BRRIP",
+   "aliases": [
+    "Bimodal RRIP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRRIP",
+   "aliases": [
+    "Dynamic RRIP"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "cache-replacement-policy": [
+   "cache"
+  ]
+ }
+}

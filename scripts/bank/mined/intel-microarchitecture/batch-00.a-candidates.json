@@ -1,0 +1,47 @@
+{
+  "intel-microarchitecture": [
+    {"name": "Alder Lake", "aliases": [], "judge": "npe", "evidence": "Alder Lake", "why": "Core-line codename (Golden Cove P-core plus Gracemont E-core), named in the scope's Core line"},
+    {"name": "Bonnell", "aliases": [], "judge": "npe", "evidence": "Bonnell (microarchitecture)", "why": "first-generation Atom core; scope example npe"},
+    {"name": "Broadwell", "aliases": [], "judge": "race", "evidence": "Broadwell (microarchitecture)", "why": "14nm Core shrink of Haswell; scope example race"},
+    {"name": "Cannon Lake", "aliases": [], "judge": "leak", "evidence": "Cannon Lake (microprocessor)", "why": "named refresh Intel documents; scope example leak"},
+    {"name": "Cascade Lake", "aliases": [], "judge": "leak", "evidence": "Cascade Lake", "why": "named Xeon refresh of Skylake; scope list"},
+    {"name": "Coffee Lake", "aliases": [], "judge": "leak", "evidence": "Coffee Lake", "why": "named refresh of Skylake; scope list"},
+    {"name": "Comet Lake", "aliases": [], "judge": "leak", "evidence": "Comet Lake", "why": "named refresh of Skylake; scope list"},
+    {"name": "Cooper Lake", "aliases": [], "judge": "heisenbug", "evidence": "Cooper Lake (microprocessor)", "why": "server refresh of Cascade Lake; obscure, Intel-named"},
+    {"name": "Golden Cove", "aliases": [], "judge": "race", "evidence": "Golden Cove", "why": "P-core design of Alder Lake and Sapphire Rapids; specialist-known"},
+    {"name": "Goldmont", "aliases": [], "judge": "npe", "evidence": "Goldmont", "why": "Atom-line core; scope example npe"},
+    {"name": "Goldmont Plus", "aliases": [], "judge": "race", "evidence": "Goldmont Plus", "why": "named derivative of Goldmont that Intel documents as its own design"},
+    {"name": "Gracemont", "aliases": [], "judge": "race", "evidence": "Gracemont (microarchitecture)", "why": "low-power E-core design in scope mobile/low-power list"},
+    {"name": "Haswell", "aliases": [], "judge": "off-by-one", "evidence": "Haswell (microarchitecture)", "why": "well-known Intel core; scope example off-by-one (also in Inbox)"},
+    {"name": "Ivy Bridge", "aliases": [], "judge": "npe", "evidence": "Ivy Bridge (microarchitecture)", "why": "well-known 22nm Core generation; scope list"},
+    {"name": "Kaby Lake", "aliases": [], "judge": "leak", "evidence": "Kaby Lake", "why": "named refresh; scope example leak"},
+    {"name": "Larrabee", "aliases": [], "judge": "heisenbug", "evidence": "Larrabee (microarchitecture)", "why": "cancelled many-core design Intel publicly named and documented; precursor of Knights"},
+    {"name": "Lion Cove", "aliases": [], "judge": "race", "evidence": "Lion Cove", "why": "P-core of Lunar Lake and Arrow Lake; specialist-known"},
+    {"name": "Nehalem", "aliases": [], "judge": "off-by-one", "evidence": "Nehalem (microarchitecture)", "why": "scope example off-by-one"},
+    {"name": "NetBurst", "aliases": [], "judge": "off-by-one", "evidence": "NetBurst", "why": "scope example off-by-one; Inbox suggests heisenbug, overridden by the scope's example"},
+    {"name": "Nova Lake", "aliases": [], "judge": "race", "evidence": "Nova Lake (microprocessor)", "why": "announced Intel core codename; specialist-known"},
+    {"name": "P6", "aliases": [], "judge": "race", "evidence": "P6 (microarchitecture)", "why": "Pentium Pro family; scope sub-kind"},
+    {"name": "Panther Lake", "aliases": [], "judge": "race", "evidence": "Panther Lake (microprocessor)", "why": "Intel 18A mobile core line; specialist-known"},
+    {"name": "Penryn", "aliases": [], "judge": "leak", "evidence": "Penryn (microarchitecture)", "why": "45nm Core 2 refresh Intel documents as a design"},
+    {"name": "Sandy Bridge", "aliases": [], "judge": "off-by-one", "evidence": "Sandy Bridge", "why": "scope example off-by-one (also in Inbox)"},
+    {"name": "Silvermont", "aliases": [], "judge": "npe", "evidence": "Silvermont", "why": "Atom-line core; scope list. Inbox suggests heisenbug, overridden by the scope's sub-kind placement"},
+    {"name": "Skylake", "aliases": [], "judge": "off-by-one", "evidence": "Skylake (microarchitecture)", "why": "scope example off-by-one (also in Inbox)"},
+    {"name": "Sunny Cove", "aliases": [], "judge": "race", "evidence": "Sunny Cove (microarchitecture)", "why": "Ice Lake and Tiger Lake core; specialist-known"},
+    {"name": "Tiger Lake", "aliases": [], "judge": "race", "evidence": "Tiger Lake", "why": "scope example race"},
+    {"name": "Tremont", "aliases": [], "judge": "npe", "evidence": "Tremont (microarchitecture)", "why": "scope example npe"},
+    {"name": "Westmere", "aliases": [], "judge": "leak", "evidence": "Westmere (microarchitecture)", "why": "32nm Nehalem shrink; scope example leak"},
+    {"name": "Whiskey Lake", "aliases": [], "judge": "leak", "evidence": "Whiskey Lake", "why": "named refresh of Kaby Lake; scope list"},
+    {"name": "Willow Cove", "aliases": [], "judge": "heisenbug", "evidence": "Willow Cove", "why": "core of Tiger Lake and its successor line; deep internals"},
+    {"name": "Ice Lake", "aliases": [], "judge": "race", "evidence": "Ice Lake (microprocessor)", "why": "10nm Sunny Cove generation; scope list"}
+  ],
+  "womm_candidates": [
+    {"name": "Gracemont", "aliases": [], "judge": "race", "evidence": "Gracemont (microarchitecture)", "why": "sounds obscure to players reaching for a clever pick; actually a real E-core design"},
+    {"name": "Larrabee", "aliases": [], "judge": "heisenbug", "evidence": "Larrabee (microarchitecture)", "why": "the cancelled-GPU name players reach for to look clever"},
+    {"name": "Penryn", "aliases": [], "judge": "leak", "evidence": "Penryn (microarchitecture)", "why": "odd-sounding Core 2 refresh players reach for as a clever pick"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Willow Cove", "aliases": [], "judge": "heisenbug", "evidence": "Willow Cove", "why": "a Tiger Lake core almost nobody names"},
+    {"name": "Cooper Lake", "aliases": [], "judge": "heisenbug", "evidence": "Cooper Lake (microprocessor)", "why": "a server Cascade Lake refresh most people forget exists"},
+    {"name": "Goldmont Plus", "aliases": [], "judge": "race", "evidence": "Goldmont Plus", "why": "the Atom refresh hiding behind a plain plus"}
+  ]
+}

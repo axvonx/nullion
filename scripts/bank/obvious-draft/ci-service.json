@@ -1,0 +1,59 @@
+[
+ {
+  "name": "GitHub Actions",
+  "aliases": [
+   "Github Actions",
+   "GitHub Actions CI",
+   "GH Actions"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Jenkins",
+  "aliases": [
+   "Jenkins CI",
+   "Jenkins server"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Travis CI",
+  "aliases": [
+   "Travis",
+   "travis-ci"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CircleCI",
+  "aliases": [
+   "Circle CI",
+   "Circleci"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GitLab CI",
+  "aliases": [
+   "GitLab CI/CD",
+   "Gitlab CI"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Azure Pipelines",
+  "aliases": [
+   "Azure DevOps Pipelines",
+   "Azure Pipeline"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bitbucket Pipelines",
+  "aliases": [
+   "Bitbucket Pipeline",
+   "Bitbucket CI"
+  ],
+  "tier": "npe"
+ }
+]

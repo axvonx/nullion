@@ -1,0 +1,10 @@
+{
+  "ci-service": [
+    {
+      "name": "Semaphore CI",
+      "aliases": ["Semaphore"],
+      "judge": "leak",
+      "why": "Hosted CI product (scope sub-kind: hosted CI services, leak example). Both disputes were this one product: pass a kept it as 'Semaphore CI' and pass b as 'Semaphore'. Folded into one entry, with the bare name as an alias. The full name is canonical because bare 'Semaphore' is the synchronization primitive."
+    }
+  ]
+}

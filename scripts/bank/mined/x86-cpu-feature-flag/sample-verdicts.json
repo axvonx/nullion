@@ -1,0 +1,102 @@
+{
+ "MMX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named SIMD extension and cpuinfo flag 'mmx'; the alias 'MMX instruction set' is a plain expansion of the same name."
+ },
+ "AVX512VL": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope lists AVX512VL as a subset named on its own, so membership holds. Heisenbug is too deep: the scope puts AVX-512 subsets like AVX512F at leak, so this should be race or leak."
+ },
+ "IBRS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Speculative-execution control named in the scope and in cpuinfo ('ibrs'); security specialists know it, which fits race."
+ },
+ "PAT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CPUID paging feature bit ('pat' in cpuinfo). The alias 'Page attribute table' is its expansion. Systems people know it, which fits leak."
+ },
+ "EPT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope explicitly lists EPT as second-level address translation. Virtualization people know it, which fits leak."
+ },
+ "CLWB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope explicitly lists CLWB under cache control. It sits at the same level as CLFLUSHOPT (leak), so leak is consistent."
+ },
+ "MPX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Memory Protection Extensions, CPUID feature 'mpx'. The alias 'Intel MPX' is a vendor-specific name of the same feature, which the In list allows. Race fits; it is deprecated but still a named flag."
+ },
+ "PKU": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope explicitly lists PKU (protection keys) and gives it as a race example."
+ },
+ "TME": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope explicitly lists TME under memory protection and gives it as a race example."
+ },
+ "IBPB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Speculative-execution control named in the scope and in cpuinfo ('ibpb'); specialist tier fits race."
+ },
+ "WAITPKG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope explicitly lists WAITPKG as a subset named on its own and gives it as a race example."
+ },
+ "NX bit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The feature is reported as the 'nx' flag (CPUID 0x80000001). The page-table bit is how it is implemented, but the feature name is the answer. Most developers know it, which fits npe. 'no-execute' and 'XD bit' are vendor and generic names of the same feature."
+ },
+ "SERIALIZE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named feature flag 'serialize' (CPUID.7.0:EDX); the scope gives it as a heisenbug example."
+ },
+ "F16C": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named float16 conversion feature flag 'f16c'; the scope gives it as an npe example."
+ },
+ "PSE": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Page Size Extension is a real CPUID flag ('pse'), in scope under paging. Race is too deep for a long-standing paging bit that OS developers routinely know; leak fits better, consistent with PAT."
+ },
+ "SSE4": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Family name experts use for SSE4.1 and SSE4.2, which the In list allows. It is distinct from the SSE4.1 flag, but the two are close, so check for overlap with SSE4.1. npe is plausible."
+ },
+ "SSSE3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real SIMD feature flag 'ssse3' in cpuinfo and CPUID. The npe tier fits since it is a known but less common SSE extension."
+ },
+ "AES-NI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Explicitly listed in scope and the cpuinfo flag is 'aes'. Widely known, so off-by-one fits. 'aes' is 3 characters and not a common English word, so keeping it as an alias is acceptable."
+ },
+ "CLFLUSHOPT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Explicitly listed in scope under cache control and gives leak as its example tier."
+ },
+ "AVX512VNNI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Explicitly listed in scope as an AVX-512 subset and gives race as its example tier."
+ }
+}

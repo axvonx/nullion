@@ -1,0 +1,142 @@
+{
+ "LL parser": {
+  "score": 3.29,
+  "confidence": 0.58
+ },
+ "Canonical LR parser": {
+  "score": 1.93,
+  "confidence": 0.62
+ },
+ "CYK algorithm": {
+  "score": 2.31,
+  "confidence": 0.66
+ },
+ "Recursive descent parser": {
+  "score": 3.64,
+  "confidence": 0.56
+ },
+ "LR parser": {
+  "score": 3.17,
+  "confidence": 0.65
+ },
+ "Left corner parser": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "Pratt parsing": {
+  "score": 1.37,
+  "confidence": 0.73
+ },
+ "Canonical LR(1) parsing": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ "PEG parsing": {
+  "score": 2.04,
+  "confidence": 0.71
+ },
+ "Simple LR parser": {
+  "score": 2.36,
+  "confidence": 0.61
+ },
+ "LALR parser": {
+  "score": 2.89,
+  "confidence": 0.64
+ },
+ "Operator-precedence parser": {
+  "score": 2.42,
+  "confidence": 0.64
+ },
+ "LL(*) parsing": {
+  "score": 2.08,
+  "confidence": 0.65
+ },
+ "LR(0) parsing": {
+  "score": 2.24,
+  "confidence": 0.62
+ },
+ "LL(k) parsing": {
+  "score": 2.9,
+  "confidence": 0.46
+ },
+ "LR(k) parsing": {
+  "score": 2.52,
+  "confidence": 0.59
+ },
+ "Simple precedence parsing": {
+  "score": 1.25,
+  "confidence": 0.73
+ },
+ "GLR parser": {
+  "score": 1.48,
+  "confidence": 0.68
+ },
+ "Chart parser": {
+  "score": 1.94,
+  "confidence": 0.66
+ },
+ "Recursive ascent parser": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "ALL(*) parsing": {
+  "score": 1.17,
+  "confidence": 0.68
+ },
+ "Precedence climbing": {
+  "score": 1.65,
+  "confidence": 0.62
+ },
+ "Kasami's algorithm": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Parsing with derivatives": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "IELR(1) parsing": {
+  "score": 1.28,
+  "confidence": 0.65
+ },
+ "Tail recursive parser": {
+  "score": 1.44,
+  "confidence": 0.66
+ },
+ "Marpa": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "Pika parsing": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Unger's parsing method": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Valiant's algorithm": {
+  "score": 1.21,
+  "confidence": 0.54
+ },
+ "Frost-Hafiz-Callaghan parsing": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ "Bounded-context parsing": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "Augmented transition network parsing": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "Pager's LR(1) algorithm": {
+  "score": 1.38,
+  "confidence": 0.54
+ },
+ "LR-regular parsing": {
+  "score": 1.62,
+  "confidence": 0.54
+ }
+}

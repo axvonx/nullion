@@ -1,0 +1,10 @@
+--- haiku call, 37s, exit 0, prompt 17296 chars, stdout 2281 chars
+ses": [], "judge": "leak", "evidence": "debug_info section (llvm 3)", "why": "DWARF debug information"}, {"name": ".BTF", "aliases": [], "judge": "race", "evidence": "btf section (kernel 3)", "why": "kernel BTF type data"}, {"name": ".BTF_ids", "aliases": [], "judge": "heisenbug", "evidence": "btf_ids section (kernel 2)", "why": "kernel BTF ID lists"}, {"name": ".llvm_stackmaps", "aliases": [], "judge": "race", "evidence": "stackmap section (llvm 3)", "why": "LLVM stack map records"}, {"name": ".llvm_faultmaps", "aliases": [], "judge": "heisenbug", "evidence": "fault map section (llvm 2)", "why": "LLVM fault map records"}, {"name": ".stack_sizes", "aliases": [], "judge": "race", "evidence": "stack sizes section (llvm 2)", "why": "LLVM per-function stack sizes"}, {"name": ".llvm.callgraph", "aliases": [], "judge": "heisenbug", "evidence": "call graph section (llvm 4)", "why": "LLVM call graph info"}, {"name": ".ARM.attributes", "aliases": [], "judge": "race", "evidence": "arm attributes section (llvm 2)", "why": "ARM build attributes"}, {"name": ".linker-options", "aliases": [], "judge": "race", "evidence": "linker options section (llvm 2)", "why": "linker option strings"}, {"name": ".deplibs", "aliases": [], "judge": "heisenbug", "evidence": "dependent libraries section (llvm 2)", "why": "LLVM dependent library list"}], "womm_candidates": [".deplibs", ".linker-options", ".BTF_ids"], "bitflip_candidates": [".llvm_stackmaps", ".stack_sizes", ".llvm.callgraph"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 40s, exit 0, prompt 7125 chars, stdout 204 chars
+[15:21:15] 8
+
+I couldn't run the `json.load` validation: this session has no shell tool, so I checked the two files by reading them. Both are written to the paths you specified; the aliases file is `{}`.
+
+

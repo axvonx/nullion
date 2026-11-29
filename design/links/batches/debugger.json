@@ -1,0 +1,478 @@
+{
+ "id": "debugger",
+ "prompt": "Name a debugger",
+ "accepts": "Any named program that runs or inspects another program with breakpoints, stepping, or variable inspection, current or historical.",
+ "answers": [
+  {
+   "name": "lldb",
+   "aliases": [
+    "LLDB (debugger)",
+    "LLVM debugger"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "pdb",
+   "aliases": [
+    "python debugger"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "jdb",
+   "aliases": [
+    "Java Debugger"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Delve",
+   "aliases": [
+    "dlv"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "dbx",
+   "aliases": [
+    "Dbx (debugger)"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "SoftICE",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Venkman",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "gdb",
+   "aliases": [
+    "gdb-multiarch",
+    "GNU Debugger"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "DDD",
+   "aliases": [
+    "Data Display Debugger"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Firebug",
+   "aliases": [
+    "firefox-firebug"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "WinDbg",
+   "aliases": [
+    "Windows Debugger"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Xdebug",
+   "aliases": [
+    "PHP Xdebug"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "OllyDbg",
+   "aliases": [
+    "Olly"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "GUD",
+   "aliases": [
+    "Grand Unified Debugger"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "byebug",
+   "aliases": [
+    "Ruby Byebug"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "ipdb",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "cgdb",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Turbo Debugger",
+   "aliases": [
+    "Borland Turbo Debugger"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Microsoft Script Debugger",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "x64dbg",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Immunity Debugger",
+   "aliases": [
+    "Immunity"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "PuDB",
+   "aliases": [
+    "python-pudb"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "bashdb",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Edebug",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ROCgdb",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "cuda-gdb",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "sdb",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "DEBUG",
+   "aliases": [
+    "DEBUG.EXE"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "rr",
+   "aliases": [
+    "Rr (debugging)",
+    "rr debugger"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "gede",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "GEF",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "gdb-dashboard",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "pwndbg",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PEDA",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Nemiver",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "KDbg",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "RenderDoc",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "drgn",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Arm DDT",
+   "aliases": [
+    "Allinea DDT"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "gdbserver",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "mdb",
+   "aliases": [
+    "Modular Debugger"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Pernosco",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "TotalView",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "UndoDB",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "kdb",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "OpenOCD",
+   "aliases": [
+    "Open On-Chip Debugger"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "CodeView",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "KD",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Ozone",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Opera Dragonfly",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "GDBtk",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ugdb",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "pyclewn",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Seer",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "EDB",
+   "aliases": [
+    "edb-debugger"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "KGDB",
+   "aliases": [
+    "kernel gdb"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MacsBug",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Intel Debugger",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FusionDebug",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Jasik Debugger",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Jinx Debugger",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Remedy Debugger",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SIMMON",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "UPS",
+   "aliases": [
+    "Ups (debugger)"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "xmon",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sourcer",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lauterbach TRACE32",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ADB",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "gdbgui",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "gf",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Insight",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "crash",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "VOGL",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DDB",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SYMDEB",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Xpediter",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "HyperDbg",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "gdlv",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "xxgdb",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ladebug",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "acid",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "kadb",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SADE",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BugStalker",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "sparse": [
+  {
+   "repo": "systemd/systemd",
+   "dir": "systemd",
+   "paths": [
+    "man",
+    "src/core/load-fragment-gperf.gperf.in"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/systemd",
+   "file": "src/core/load-fragment-gperf.gperf.in",
+   "regex": "^[A-Za-z]+\\.([A-Za-z0-9]+),"
+  },
+  {
+   "tree": "src/systemd",
+   "file": "man/systemd.unit.xml",
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+  },
+  {
+   "tree": "src/systemd",
+   "file": "man/systemd.service.xml",
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+  },
+  {
+   "tree": "src/systemd",
+   "file": "man/systemd.exec.xml",
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+  },
+  {
+   "tree": "src/systemd",
+   "file": "man/systemd.kill.xml",
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+  },
+  {
+   "tree": "src/systemd",
+   "file": "man/systemd.resource-control.xml",
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+  },
+  {
+   "tree": "src/systemd",
+   "file": "man/systemd.socket.xml",
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+  },
+  {
+   "tree": "src/systemd",
+   "file": "man/systemd.timer.xml",
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+  },
+  {
+   "tree": "src/systemd",
+   "file": "man/systemd.path.xml",
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+  },
+  {
+   "tree": "src/systemd",
+   "file": "man/systemd.mount.xml",
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+  },
+  {
+   "tree": "src/systemd",
+   "file": "man/systemd.automount.xml",
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+  },
+  {
+   "tree": "src/systemd",
+   "file": "man/systemd.slice.xml",
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+  },
+  {
+   "tree": "src/systemd",
+   "file": "man/systemd.scope.xml",
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+  }
+ ],
+ "context": [
+  "systemd"
+ ],
+ "covers": {
+  "Unit and dependency keys": [
+   "src/systemd/man/systemd.unit.xml",
+   "src/systemd/src/core/load-fragment-gperf.gperf.in"
+  ],
+  "Service execution": [
+   "src/systemd/man/systemd.service.xml",
+   "src/systemd/man/systemd.exec.xml",
+   "src/systemd/src/core/load-fragment-gperf.gperf.in"
+  ],
+  "Restart and lifecycle": [
+   "src/systemd/man/systemd.service.xml",
+   "src/systemd/man/systemd.kill.xml",
+   "src/systemd/src/core/load-fragment-gperf.gperf.in"
+  ],
+  "Install section": [
+   "src/systemd/man/systemd.unit.xml",
+   "src/systemd/src/core/load-fragment-gperf.gperf.in"
+  ],
+  "Sandboxing (systemd.exec)": [
+   "src/systemd/man/systemd.exec.xml",
+   "src/systemd/src/core/load-fragment-gperf.gperf.in"
+  ],
+  "Resource control (systemd.resource-control)": [
+   "src/systemd/man/systemd.resource-control.xml",
+   "src/systemd/src/core/load-fragment-gperf.gperf.in"
+  ],
+  "Socket, timer, path and mount units": [
+   "src/systemd/man/systemd.socket.xml",
+   "src/systemd/man/systemd.timer.xml",
+   "src/systemd/man/systemd.path.xml",
+   "src/systemd/man/systemd.mount.xml",
+   "src/systemd/man/systemd.automount.xml",
+   "src/systemd/src/core/load-fragment-gperf.gperf.in"
+  ],
+  "Logging and output": [
+   "src/systemd/man/systemd.exec.xml",
+   "src/systemd/src/core/load-fragment-gperf.gperf.in"
+  ]
+ }
+}

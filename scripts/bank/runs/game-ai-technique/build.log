@@ -2,3 +2,26 @@ drafted scripts/bank/scopes/game-ai-technique.md (LLM draft: the owner vetoes)
 
 == pipeline game-ai-technique: scripts/bank/pipeline.py game-ai-technique
 [game-ai-technique] plan: running...
+
+== pipeline game-ai-technique: scripts/bank/pipeline.py game-ai-technique
+[game-ai-technique] plan: running...
+
+PIPELINE FAILED: gemini failed after 4 attempts: ValueError: listing {'repo': 'recastnavigation/recastnavigation', 'path': 'Detour/Source', 'type': 'file'} has only 7 entries: not a useful source
+!! game-ai-technique: its plan's sources failed at plan (gemini failed after 4 attempts: ValueError: listing {'repo': 'recastnavigation/recastnavigation', 'path': 'Detour/Source', 'type': 'file'} has only 7 entries: n); redrafting the plan once
+
+== pipeline game-ai-technique (new plan): scripts/bank/pipeline.py game-ai-technique --from plan --force
+[game-ai-technique] plan: running...
+[game-ai-technique] plan: done in 66s
+[game-ai-technique] harvest: running...
+[game-ai-technique] harvest: done in 0s
+[game-ai-technique] filter: running...
+  game-ai-technique: batch-00.a: 0 kept
+  game-ai-technique: batch-00.b: 8 kept
+[game-ai-technique] filter: done in 29s
+[game-ai-technique] compare: running...
+[game-ai-technique] compare: done in 0s
+[game-ai-technique] escalate: running...
+[game-ai-technique] escalate: done in 21s
+[game-ai-technique] merge: running...
+
+PIPELINE FAILED: game-ai-technique: only 8 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest

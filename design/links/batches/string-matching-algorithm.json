@@ -1,0 +1,344 @@
+{
+ "id": "string-matching-algorithm",
+ "prompt": "Name a string matching algorithm",
+ "accepts": "Any named algorithm for finding occurrences of a pattern string in a text.",
+ "answers": [
+  {
+   "name": "Rabin-Karp",
+   "aliases": [
+    "Rabin–Karp algorithm",
+    "Rabin-Karp algorithm",
+    "Karp-Rabin"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Bitap",
+   "aliases": [
+    "Bitap algorithm",
+    "Baeza-Yates-Gonnet"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Boyer-Moore-Horspool",
+   "aliases": [
+    "Boyer–Moore–Horspool algorithm",
+    "Horspool",
+    "Horspool algorithm",
+    "BMH"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Two-way string-matching",
+   "aliases": [
+    "Two-way string-matching algorithm",
+    "Two-Way algorithm",
+    "Crochemore-Perrin"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Aho-Corasick",
+   "aliases": [
+    "Aho–Corasick algorithm",
+    "Aho-Corasick algorithm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Boyer-Moore",
+   "aliases": [
+    "Boyer–Moore string-search algorithm",
+    "Boyer-Moore search",
+    "Boyer-Moore string-search algorithm",
+    "Boyer-Moore algorithm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Knuth-Morris-Pratt",
+   "aliases": [
+    "Knuth–Morris–Pratt algorithm",
+    "KMP",
+    "Knuth-Morris-Pratt algorithm",
+    "KMP algorithm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Shift-And",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Z-algorithm",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Quick Search",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Wu-Manber",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Galil-Seiferas",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Commentz-Walter",
+   "aliases": [
+    "Commentz-Walter algorithm"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Raita",
+   "aliases": [
+    "Raita algorithm"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Levenshtein automaton",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Shift-Or",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Myers' bit-vector algorithm",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Burrows-Wheeler search",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Landau-Vishkin",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Wu-Manber k-errors",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bitap with errors",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Manber-Myers",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Morris-Pratt",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Tuned Boyer-Moore",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Alpha-skip search",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Hash-q",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Reverse Factor",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "DC3",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SA-IS",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Apostolico-Giancarlo",
+   "aliases": [
+    "Apostolico–Giancarlo algorithm",
+    "Apostolico-Giancarlo algorithm"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FM-index",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ukkonen",
+   "aliases": [
+    "Ukkonen's algorithm",
+    "Ukkonen algorithm"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BNDM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Galil-Seiferas algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Backward DAWG Matching",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "McCreight",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Failure function",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Turbo-BM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Multiple Shift-And",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Franek-Jennings-Smyth",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Backward Oracle Matching",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chang-Lawler",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Berry-Ravindran",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Set Horspool",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Set Backward Oracle Matching",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Forward DAWG Matching",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SBNDM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BNDMq",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cole-Hariharan",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Amir-Lewenstein-Porat",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Galil-Giancarlo",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Galil-Park",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Weiner's algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Farach's algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Larsson-Sadakane",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Colussi",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Turbo Reverse Colussi",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hancart",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Zhu-Takaoka",
+   "aliases": [
+    "Zhu–Takaoka string matching algorithm",
+    "Zhu-Takaoka string matching algorithm"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

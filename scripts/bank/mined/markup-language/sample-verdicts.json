@@ -1,0 +1,102 @@
+{
+ "VRML": {
+  "member": false,
+  "tier_ok": true,
+  "why": "A 3D scene-description file format with its own node syntax, not markup. Not a markup language under the scope."
+ },
+ "Markdown": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Well-known lightweight markup language with a published spec. Off-by-one is right."
+ },
+ "DocBook": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named XML document standard used in real documentation toolchains. Domain people know it; memory leak fits."
+ },
+ "AsciiDoc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named lightweight markup with its own spec and syntax. Null pointer exception fits."
+ },
+ "JSPWiki markup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The named wiki syntax of JSPWiki, documented as JSPWiki markup. Specialist-level, so race condition is plausible."
+ },
+ "LinuxDoc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SGML-based markup used for Linux documentation (linuxdoc-tools). Deep-internals knowledge, so heisenbug fits."
+ },
+ "OpenDRIVE": {
+  "member": false,
+  "tier_ok": true,
+  "why": "An XML-based data format for road networks. It holds data rather than marking up text, so it is out under the data-format rule."
+ },
+ "Gemtext": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named line-oriented markup of the Gemini protocol, with a published spec. Null pointer exception fits."
+ },
+ "DARPA Agent Markup Language": {
+  "member": false,
+  "tier_ok": true,
+  "why": "DAML is an ontology and knowledge-representation language serialized in RDF/XML. It is not a markup language in the scope's sense; the name is misleading."
+ },
+ "DokuWiki": {
+  "member": false,
+  "tier_ok": true,
+  "why": "The name of a wiki engine (a tool). Its markup is named DokuWiki syntax, which is the sub-kind the scope lists. Tools are out."
+ },
+ "Analyzed Layout and Text Object": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ALTO is a named XML vocabulary for OCR layout, an XML vocabulary with its own name under the scope. Heisenbug fits."
+ },
+ "LexML": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named XML standard for legal documents, a document vocabulary with its own name. Heisenbug fits."
+ },
+ "Textile": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named lightweight markup with a published syntax. Null pointer exception fits."
+ },
+ "XDXF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XML Dictionary Exchange Format, a named XML vocabulary for dictionary markup. Heisenbug fits."
+ },
+ "Djot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named lightweight markup by John MacFarlane with a published spec. Race condition fits."
+ },
+ "VML": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Vector Markup Language, a named XML-based markup vocabulary for vector graphics. Heisenbug fits."
+ },
+ "GraphML": {
+  "member": false,
+  "tier_ok": true,
+  "why": "An XML-based file format for graph data. It holds structured data rather than marking up text, so it is out under the data-format rule."
+ },
+ "OpenMath": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named XML markup vocabulary for mathematical objects. The scope counts math markup with its own name. Race condition fits."
+ },
+ "QuakeML": {
+  "member": false,
+  "tier_ok": true,
+  "why": "An XML data format for seismology records. It holds data, not markup, so it is out."
+ },
+ "Ruby Document format": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The RD format, a named markup for Ruby documentation. It is a niche markup, so heisenbug fits."
+ }
+}

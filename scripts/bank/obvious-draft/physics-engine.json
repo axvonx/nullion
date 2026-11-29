@@ -1,0 +1,79 @@
+[
+ {
+  "name": "Box2D",
+  "aliases": [
+   "Box 2D",
+   "box2d",
+   "Box2d"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Bullet",
+  "aliases": [
+   "Bullet Physics",
+   "Bullet3",
+   "Bullet Physics SDK"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PhysX",
+  "aliases": [
+   "NVIDIA PhysX",
+   "Nvidia PhysX"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Havok",
+  "aliases": [
+   "Havok Physics",
+   "Havok Engine"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Matter.js",
+  "aliases": [
+   "matter.js",
+   "MatterJS",
+   "Matterjs"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Cannon.js",
+  "aliases": [
+   "cannon.js",
+   "CannonJS",
+   "cannon-es"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Jolt Physics",
+  "aliases": [
+   "JoltPhysics",
+   "Jolt"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Chipmunk",
+  "aliases": [
+   "Chipmunk2D",
+   "Chipmunk Physics",
+   "Chipmunk 2D"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MuJoCo",
+  "aliases": [
+   "Mujoco",
+   "MuJoCo Physics"
+  ],
+  "tier": "npe"
+ }
+]

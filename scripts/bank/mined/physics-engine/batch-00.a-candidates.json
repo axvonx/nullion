@@ -1,0 +1,35 @@
+{
+  "physics-engine": [
+    {"name": "Box2D", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Computer physics engines: \"Box2D\"; Repology games-engines/box2d", "why": "well-known 2D rigid-body engine"},
+    {"name": "Bullet", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Computer physics engines: \"Bullet (software)\"", "why": "rigid-body engine used in games and film"},
+    {"name": "PhysX", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Computer physics engines: \"PhysX\"", "why": "NVIDIA's game physics engine"},
+    {"name": "Havok", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Computer physics engines: \"Havok (software)\"", "why": "commercial engine shipped in many games"},
+    {"name": "Chipmunk", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Computer physics engines: \"Chipmunk (software)\"", "why": "small 2D rigid-body library; many game devs know it"},
+    {"name": "Cannon.js", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Computer physics engines: \"Cannon.js\"", "why": "JavaScript physics engine for web work"},
+    {"name": "Jolt Physics", "aliases": [], "judge": "npe", "evidence": "godotengine/godot/modules (dir names): \"jolt_physics\"", "why": "3D engine known to game programmers; Godot's optional backend"},
+    {"name": "Open Dynamics Engine", "aliases": ["ODE"], "judge": "leak", "evidence": "Wikipedia Category:Computer physics engines: \"Open Dynamics Engine\"", "why": "long-running robotics and simulation engine; ODE is its abbreviation (the Inbox line ODE is this same entry, fold it on promotion)"},
+    {"name": "Box3D", "aliases": [], "judge": "race", "evidence": "Repology hackage category Physics: \"Box3D\"", "why": "3D successor to Box2D; specialists only"},
+    {"name": "AGX Dynamics", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Computer physics engines: \"AGX Dynamics\"", "why": "industrial multibody engine for simulation specialists"},
+    {"name": "Project Chrono", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Computer physics engines: \"Project Chrono\"", "why": "multibody and vehicle simulation engine used in research"},
+    {"name": "Vortex", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Computer physics engines: \"Vortex (software)\"", "why": "CM Labs' multibody engine; the bare word also means a fluid concept, so the name needs care"},
+    {"name": "Simulation Open Framework Architecture", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Computer physics engines: \"Simulation Open Framework Architecture\"", "why": "soft-body and FEM simulation framework; known to specialists"},
+    {"name": "RealFlow", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Computer physics engines: \"RealFlow\"", "why": "fluid and particle simulation software for VFX"},
+    {"name": "Euphoria", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Computer physics engines: \"Euphoria (software)\"", "why": "NaturalMotion's physics-driven character engine"},
+    {"name": "Endorphin", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Computer physics engines: \"Endorphin (software)\"", "why": "NaturalMotion's character physics engine; deep internals"},
+    {"name": "Newton Game Dynamics", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Computer physics engines: \"Newton Game Dynamics\"", "why": "small game physics engine; deep internals only"},
+    {"name": "Godot Physics", "aliases": [], "judge": "heisenbug", "evidence": "godotengine/godot/modules (dir names): \"godot_physics_2d\", \"godot_physics_3d\"", "why": "Godot's built-in physics; in-engine, deep cut"},
+    {"name": "Digital Molecular Matter", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Computer physics engines: \"Digital Molecular Matter\"", "why": "DMM, a niche physics engine"},
+    {"name": "Meqon", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Computer physics engines: \"Meqon\"", "why": "obscure physics engine listed by Wikipedia"},
+    {"name": "Phyz", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Computer physics engines: \"Phyz\"", "why": "obscure physics engine listed by Wikipedia"}
+  ],
+  "womm_candidates": [
+    {"name": "Chipmunk", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Computer physics engines: \"Chipmunk (software)\"", "why": "sounds like a clever pick but is a real, widely used 2D engine"},
+    {"name": "Open Dynamics Engine", "aliases": ["ODE"], "judge": "leak", "evidence": "Wikipedia Category:Computer physics engines: \"Open Dynamics Engine\"", "why": "looks like an obscure acronym pick everyone reaches for"},
+    {"name": "Endorphin", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Computer physics engines: \"Endorphin (software)\"", "why": "sounds like a deep-cut pick and is real"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Digital Molecular Matter", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Computer physics engines: \"Digital Molecular Matter\"", "why": "a delightful deep cut nobody plays"},
+    {"name": "Meqon", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Computer physics engines: \"Meqon\"", "why": "a one-word obscure engine"},
+    {"name": "Phyz", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Computer physics engines: \"Phyz\"", "why": "a short, odd name for a deep cut"}
+  ]
+}

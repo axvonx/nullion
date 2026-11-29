@@ -1,0 +1,22 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py elf-section  [0s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/harvest.py", line 182, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 127, in main
+    ensure_sparse(spec)
+    ~~~~~~~~~~~~~^^^^^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 89, in ensure_sparse
+    run("git", "clone", "-q", "--depth", "1", "--filter=blob:none", "--sparse",
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        f"https://github.com/{spec['repo']}.git", str(dest))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 79, in run
+    raise RuntimeError(f"{' '.join(cmd)} failed ({r.returncode}): {r.stderr.strip()[:400]}")
+RuntimeError: git clone -q --depth 1 --filter=blob:none --sparse https://github.com/bminor/binutils-gdb.git /Users/axvon/nullion-corpora/src/binutils failed (128): remote: Repository not found.
+fatal: repository 'https://github.com/bminor/binutils-gdb.git/' not found
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py elf-section  [9s, exit 0]
+elf-section: 357 mined lines from 7 sources -> 1 batches in scripts/bank/mined/elf-section
+next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
+

@@ -1,0 +1,90 @@
+{
+ "heads": [
+  "linter",
+  "static analyzer",
+  "static checker",
+  "static analysis tool",
+  "bug finder",
+  "code checker"
+ ],
+ "trees": [
+  "kernel",
+  "src/llvm",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/cpython",
+  "src/rust",
+  "src/openjdk",
+  "src/postgres",
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/abseil",
+  "src/folly"
+ ],
+ "wiki": [
+  "Category:Static program analysis tools",
+  "Category:Static program analysis"
+ ],
+ "repology": [
+  {
+   "repo": "altsisyphus",
+   "category": "Development/Tools"
+  },
+  {
+   "repo": "opensuse_leap_15_5",
+   "category": "Development/Tools/Other"
+  }
+ ],
+ "covers": {
+  "linters": [
+   "Category:Static program analysis tools",
+   "src/llvm",
+   "src/cpython",
+   "src/rust"
+  ],
+  "bug finders": [
+   "Category:Static program analysis tools",
+   "src/win32",
+   "src/windows-driver-docs",
+   "src/postgres"
+  ],
+  "compiler-based analysers": [
+   "src/llvm",
+   "src/rust",
+   "src/freebsd"
+  ],
+  "kernel and C checkers": [
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "type checkers used as analysers": [
+   "src/cpython",
+   "src/rust",
+   "Category:Static program analysis tools"
+  ],
+  "security scanners": [
+   "Category:Static program analysis tools",
+   "src/postgres",
+   "src/openjdk",
+   "src/xnu"
+  ],
+  "concurrency analysers": [
+   "src/llvm",
+   "src/win32",
+   "kernel"
+  ],
+  "abstract interpreters and verifiers": [
+   "Category:Static program analysis",
+   "Category:Static program analysis tools",
+   "src/windows-driver-docs"
+  ]
+ },
+ "context": [
+  "static analysis",
+  "linter",
+  "static analyzer",
+  "static checker"
+ ]
+}

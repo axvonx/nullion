@@ -1,0 +1,18 @@
+{
+ "womm_candidates": [
+  ".rodata",
+  ".dynamic",
+  ".bss",
+  ".deplibs",
+  ".linker-options",
+  ".BTF_ids"
+ ],
+ "bitflip_candidates": [
+  ".BTF_ids",
+  ".BTF",
+  ".debug_info",
+  ".llvm_stackmaps",
+  ".stack_sizes",
+  ".llvm.callgraph"
+ ]
+}

@@ -1,0 +1,21 @@
+--- gemini via claude:claude-haiku-5-5 call, 27s, exit 0, prompt 4215 chars, stdout 1097 chars
+[15:21:43] Kept 7, low 0, dropped 0.
+
+I wrote both files:
+- `scripts/bank/mined/elf-section/resolved-candidates.json`: all 7 disputes kept with a tier and evidence.
+- `scripts/bank/mined/elf-section/resolved-aliases.json`: `{}`.
+
+Tiers, with one change from pass b:
+- `.llvm_stackmaps`: race
+- `.llvm_faultmaps`: heisenbug
+- `.stack_sizes`: race
+- `.llvm.callgraph`: heisenbug
+- `.ARM.attributes`: race
+- `.linker-options`: heisenbug. Pass b said race, but this is an obscure LLVM section, so I went deeper.
+- `.deplibs`: heisenbug
+
+All seven fall under the scope's In rule: LLVM-emitted or ARM ABI section names, not ad hoc user names, so none hit an Out rule.
+
+Caveat on evidence: the batch file only has phrases such as "stackmap section" and "fault map section" from `src/llvm`, not the dotted section names. I quoted those phrases as evidence. The dotted names come from my knowledge of LLVM's section names. I could not check them against `~/nullion-corpora/src/llvm`, because I did not have read permission there. The owner or a corpus grep should confirm the dotted names before approval.
+
+

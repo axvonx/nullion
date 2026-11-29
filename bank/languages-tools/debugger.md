@@ -2,11 +2,100 @@
 id: debugger · domain: languages-tools · status: draft
 > Any named program that runs or inspects another program with breakpoints, stepping, or variable inspection, current or historical.
 
-## Inbox
-- gdb (suggested: off-by-one)
-- lldb (suggested: off-by-one)
-- pdb (suggested: off-by-one)
-- rr (suggested: heisenbug)
-- WinDbg (suggested: heisenbug)
-- OllyDbg (suggested: heisenbug)
-- DDD (suggested: heisenbug)
+## Off-by-one
+- gdb | gdb-multiarch | GNU Debugger (auto)
+
+## Works on my machine
+- dbx | Dbx (debugger)
+- SoftICE
+- Venkman
+
+## Null pointer exception
+- Firebug | firefox-firebug (auto)
+- WinDbg | Windows Debugger (auto)
+- OllyDbg | Olly (auto)
+- ipdb (auto)
+- lldb | LLDB (debugger) | LLVM debugger (auto)
+- pdb | python debugger (auto)
+- Delve | dlv (auto)
+- x64dbg (auto)
+- sdb (auto)
+- DEBUG | DEBUG.EXE (auto)
+- CodeView (auto)
+- ADB (auto)
+- crash (auto)
+
+## Memory leak
+- cgdb (auto)
+- PuDB | python-pudb (auto)
+- cuda-gdb (auto)
+- Xdebug | PHP Xdebug (auto)
+- byebug | Ruby Byebug (auto)
+- GEF (auto)
+- gdb-dashboard (auto)
+- pwndbg (auto)
+- RenderDoc (auto)
+- gdbserver (auto)
+- OpenOCD | Open On-Chip Debugger (auto)
+- KGDB | kernel gdb (auto)
+- gdbgui (auto)
+
+## Race condition
+- KDbg (auto)
+- drgn (auto)
+- TotalView (auto)
+- Opera Dragonfly (auto)
+- EDB | edb-debugger (auto)
+- VOGL (auto)
+- gdlv (auto)
+
+## Heisenbug
+- ugdb (auto)
+- pyclewn (auto)
+- Seer (auto)
+- MacsBug (auto)
+- Intel Debugger (auto)
+- FusionDebug (auto)
+- Jasik Debugger (auto)
+- Jinx Debugger (auto)
+- Remedy Debugger (auto)
+- SIMMON (auto)
+- UPS | Ups (debugger) (auto)
+- xmon (auto)
+- Sourcer (auto)
+- Lauterbach TRACE32 (auto)
+- gf (auto)
+- Insight (auto)
+- DDB (auto)
+- SYMDEB (auto)
+- Xpediter (auto)
+- HyperDbg (auto)
+- xxgdb (auto)
+- Ladebug (auto)
+- acid (auto)
+- kadb (auto)
+- SADE (auto)
+- jdb | Java Debugger (auto)
+- DDD | Data Display Debugger (auto)
+- GUD | Grand Unified Debugger (auto)
+- Turbo Debugger | Borland Turbo Debugger (auto)
+- Microsoft Script Debugger (auto)
+- Immunity Debugger | Immunity (auto)
+- bashdb (auto)
+- Edebug (auto)
+- ROCgdb (auto)
+- rr | Rr (debugging) | rr debugger (auto)
+- gede (auto)
+- PEDA (auto)
+- Nemiver (auto)
+- Arm DDT | Allinea DDT (auto)
+- mdb | Modular Debugger (auto)
+- Pernosco (auto)
+- UndoDB (auto)
+- kdb (auto)
+- KD (auto)
+- Ozone (auto)
+- GDBtk (auto)
+
+## Bit Flip
+- BugStalker

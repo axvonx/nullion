@@ -1,0 +1,95 @@
+{
+ "linux-sysctl-key": [
+  {
+   "name": "vm.swappiness",
+   "aliases": [
+    "/proc/sys/vm/swappiness"
+   ],
+   "judge": "off-by-one",
+   "evidence": "vm_swappiness (kernel variable for the key)",
+   "why": "core memory tunable, widely known"
+  },
+  {
+   "name": "fs.file-max",
+   "aliases": [
+    "/proc/sys/fs/file-max"
+   ],
+   "judge": "off-by-one",
+   "evidence": "file-max limit",
+   "why": "system-wide open file limit"
+  },
+  {
+   "name": "vm.min_unmapped_ratio",
+   "aliases": [
+    "/proc/sys/vm/min_unmapped_ratio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sysctl_min_unmapped_ratio (kernel variable for the key)",
+   "why": "NUMA page-cache reclaim tunable"
+  },
+  {
+   "name": "vm.min_slab_ratio",
+   "aliases": [
+    "/proc/sys/vm/min_slab_ratio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sysctl_min_slab_ratio (kernel variable for the key)",
+   "why": "NUMA slab reclaim tunable"
+  },
+  {
+   "name": "kernel.unknown_nmi_panic",
+   "aliases": [
+    "/proc/sys/kernel/unknown_nmi_panic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unknown_nmi_panic",
+   "why": "panic on unhandled NMI, deep internals"
+  },
+  {
+   "name": "kernel.oops_limit",
+   "aliases": [
+    "/proc/sys/kernel/oops_limit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "oops_limit",
+   "why": "oops count before forced panic"
+  },
+  {
+   "name": "kernel.core_pipe_limit",
+   "aliases": [
+    "/proc/sys/kernel/core_pipe_limit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "core_pipe_limit",
+   "why": "concurrent core-dump pipe limit"
+  },
+  {
+   "name": "kernel.core_file_note_size_limit",
+   "aliases": [
+    "/proc/sys/kernel/core_file_note_size_limit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "core_file_note_size_limit",
+   "why": "core dump note size cap"
+  },
+  {
+   "name": "kernel.kexec_load_limit_panic",
+   "aliases": [
+    "/proc/sys/kernel/kexec_load_limit_panic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kexec_load_limit_panic",
+   "why": "kexec load limit for panic kernels"
+  }
+ ],
+ "womm_candidates": [
+  "kernel.unknown_nmi_panic",
+  "kernel.oops_limit",
+  "kernel.core_pipe_limit"
+ ],
+ "bitflip_candidates": [
+  "kernel.kexec_load_limit_panic",
+  "kernel.core_file_note_size_limit",
+  "vm.min_unmapped_ratio"
+ ]
+}

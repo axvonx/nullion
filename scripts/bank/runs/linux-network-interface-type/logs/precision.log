@@ -1,0 +1,20 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py linux-network-interface-type sample  [0s, exit 0]
+linux-network-interface-type: sampled 20 of 64 unconfirmed answers -> scripts/bank/mined/linux-network-interface-type/sample.json
+
+--- haiku call, 36s, exit 0, prompt 6911 chars, stdout 3116 chars
+ "why": "Kernel vxcan link type, a CAN virtual pair (drivers/net/can/vxcan.c); specialist knowledge, race fits."},
+"vti6": {"member": true, "tier_ok": true, "why": "Kernel IPv6 vti tunnel link type (net/ipv6/ip6_vti.c); specialist knowledge, race fits."},
+"lowpan": {"member": true, "tier_ok": true, "why": "6LoWPAN link-layer protocol with its own lowpan link type (net/6lowpan); deep internals, heisenbug fits."},
+"vrf": {"member": true, "tier_ok": true, "why": "Scope In list (vrf device type); race fits (scope example)."},
+"vti": {"member": true, "tier_ok": true, "why": "Kernel IPv4 vti tunnel link type; specialist knowledge, race fits."},
+"AX.25": {"member": true, "tier_ok": true, "why": "Link-layer protocol with its own interface type (ARPHRD_AX25, ax0 devices); niche, race fits."},
+"gre": {"member": true, "tier_ok": true, "why": "Scope In list (gre and gretap); tunnel people know it, leak fits."},
+"IP6GRETAP": {"member": true, "tier_ok": true, "why": "Distinct kernel link type ip6gretap (IPv6 gretap), which is the name in iproute2; the upper-case form is just case. Deep internals, heisenbug fits."},
+"slip": {"member": true, "tier_ok": true, "why": "Scope In list names SLIP as a link-layer protocol with its own type; heisenbug (scope example)."},
+"tun": {"member": true, "tier_ok": true, "why": "Scope In list (tun, layer-3 tunnel used by OpenVPN). Scope example says npe; memory leak is also defensible for a systems-level type, so flagging the difference for the owner."}}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py linux-network-interface-type score  [0s, exit 0]
+linux-network-interface-type: precision 90% (18/20), tier ok 18/20
+

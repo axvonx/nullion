@@ -1,0 +1,67 @@
+{
+ "heads": [
+  "section"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/llvm",
+  "src/nasm",
+  "src/freebsd",
+  "src/rust",
+  "src/illumos-gate"
+ ],
+ "covers": {
+  "standard code and data": [
+   "src/llvm",
+   "src/linux",
+   "src/nasm"
+  ],
+  "symbol and string tables": [
+   "src/linux",
+   "src/llvm",
+   "src/freebsd"
+  ],
+  "relocation": [
+   "src/llvm",
+   "src/linux",
+   "src/rust"
+  ],
+  "dynamic linking": [
+   "src/freebsd",
+   "src/linux",
+   "src/illumos-gate"
+  ],
+  "unwinding and debug": [
+   "src/llvm",
+   "src/rust",
+   "src/freebsd",
+   "kernel"
+  ],
+  "constructors and destructors": [
+   "src/llvm",
+   "src/linux",
+   "src/freebsd",
+   "src/rust"
+  ],
+  "thread-local storage": [
+   "src/llvm",
+   "src/rust",
+   "src/linux"
+  ],
+  "Linux kernel and module": [
+   "src/linux",
+   "kernel"
+  ],
+  "toolchain and security markers": [
+   "src/rust",
+   "src/llvm",
+   "src/linux",
+   "src/nasm"
+  ]
+ },
+ "context": [
+  "ELF",
+  "section"
+ ]
+}

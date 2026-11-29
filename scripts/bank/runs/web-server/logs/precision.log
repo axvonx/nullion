@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py web-server sample  [0s, exit 0]
+web-server: sampled 20 of 86 unconfirmed answers -> scripts/bank/mined/web-server/sample.json
+
+--- haiku call, 20s, exit 0, prompt 6596 chars, stdout 3019 chars
+ET hosting server; a platform server in its own stack, in scope."}, "Zeus Web Server": {"member": true, "tier_ok": true, "why": "Commercial web server with a long history; the scope lists it under leak. Alias 'Zeus' is a short, plain binding of the name."}, "Cowboy": {"member": true, "tier_ok": true, "why": "Erlang HTTP server, documented as a server; internals-level tier fits."}, "OpenResty": {"member": true, "tier_ok": true, "why": "Web platform built on nginx that its docs describe as a web server stack; in scope as a platform server."}, "Waitress": {"member": true, "tier_ok": true, "why": "Pure-Python WSGI server whose docs call it a server; allowed by the scope's WSGI rule."}, "freenginx": {"member": true, "tier_ok": true, "why": "Named nginx fork with its own project identity; a server by its project name."}, "miniserve": {"member": true, "tier_ok": true, "why": "Rust static-file HTTP server; answers HTTP as its core job."}, "h2o": {"member": true, "tier_ok": true, "why": "H2O HTTP server by Kazuho Oku; real and documented as a server."}, "Caddy": {"member": true, "tier_ok": true, "why": "Caddy web server, listed in scope as off-by-one. Alias 'caddy-custom' is a build or package name; the alias is weak but the entry stands."}, "Feersum": {"member": true, "tier_ok": true, "why": "Perl PSGI/AnyEvent HTTP server; real and named as a server."}, "ZServer": {"member": true, "tier_ok": true, "why": "Zope's built-in HTTP server, named in Zope docs; deep-internals tier fits."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py web-server score  [0s, exit 0]
+web-server: precision 100% (20/20), tier ok 20/20
+

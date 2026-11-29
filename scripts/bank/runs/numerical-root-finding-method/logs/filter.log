@@ -1,0 +1,20 @@
+--- gemini via claude:claude-haiku-5-5 call, 50s, exit 0, prompt 7928 chars, stdout 235 chars
+[15:52:29] 27
+
+I could not run the `python3 -I -c "import json;…"` validation: this session has no shell tool. I re-read the candidates file and it is well-formed JSON by eye, but it has not been parsed. Please run the check yourself.
+
+
+--- haiku call, 55s, exit 0, prompt 17641 chars, stdout 5788 chars
+imax guarantees"}, {"name": "Wilf's global bisection algorithm", "aliases": [], "judge": "heisenbug", "evidence": "Wilf's global bisection algorithm (Wikipedia list)", "why": "finds all real polynomial roots"}, {"name": "Splitting circle method", "aliases": [], "judge": "heisenbug", "evidence": "Splitting circle method (Wikipedia list)", "why": "polynomial roots by circle splitting"}], "womm_candidates": [{"name": "Halley's method", "aliases": [], "judge": "npe", "evidence": "Halley's method (Wikipedia list)", "why": "sounds obscure, widely known"}, {"name": "Laguerre's method", "aliases": [], "judge": "leak", "evidence": "Laguerre's method (Wikipedia list)", "why": "reached for as a clever polynomial pick"}, {"name": "Durand–Kerner method", "aliases": [], "judge": "leak", "evidence": "Durand–Kerner method (Wikipedia list)", "why": "sounds like insider lore, common in texts"}], "bitflip_candidates": [{"name": "Lehmer–Schur algorithm", "aliases": [], "judge": "heisenbug", "evidence": "Lehmer–Schur algorithm (Wikipedia list)", "why": "rarely named, precise and delightful"}, {"name": "Wilf's global bisection algorithm", "aliases": [], "judge": "heisenbug", "evidence": "Wilf's global bisection algorithm (Wikipedia list)", "why": "obscure, and a satisfying deep cut"}, {"name": "Sidi's generalized secant method", "aliases": [], "judge": "heisenbug", "evidence": "Sidi's generalized secant method (Wikipedia list)", "why": "deep numerics, a rewarding single answer"}]}, "aliases": {}}
+
+
+--- haiku call, 23s, exit 0, prompt 18783 chars, stdout 124 chars
+[20:12:35] {"candidates": {"numerical-root-finding-method": []}, "aliases": {"Jenkins–Traub algorithm": ["Jenkins-Traub"]}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 36s, exit 0, prompt 7928 chars, stdout 283 chars
+[20:12:49] 2
+
+I could not run the JSON validation: this session has no shell tool. I checked both files by reading them back; they are well-formed. I also left a stray `scripts/bank/mined/numerical-root-finding-method/validate.sh` that I can't delete from here, so please remove it.
+
+

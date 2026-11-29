@@ -1,0 +1,237 @@
+[
+ {
+  "name": "SQL",
+  "aliases": [
+   "Structured Query Language",
+   "T-SQL",
+   "PL/SQL"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "HTML",
+  "aliases": [
+   "HyperText Markup Language",
+   "HTML5"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CSS",
+  "aliases": [
+   "Cascading Style Sheets",
+   "CSS3"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Markdown",
+  "aliases": [
+   "GitHub Flavored Markdown",
+   "GFM",
+   "CommonMark"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "regex",
+  "aliases": [
+   "regular expression",
+   "regular expressions",
+   "RegExp"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Make",
+  "aliases": [
+   "GNU Make",
+   "make language"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LaTeX",
+  "aliases": [
+   "LaTeX markup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GraphQL",
+  "aliases": [
+   "GraphQL query language"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Verilog",
+  "aliases": [
+   "Verilog HDL"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "XPath",
+  "aliases": [
+   "XML Path Language"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JSX",
+  "aliases": [
+   "JavaScript XML"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nix",
+  "aliases": [
+   "Nix language",
+   "Nix expression language"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mermaid",
+  "aliases": [
+   "Mermaid diagrams",
+   "Mermaid syntax"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CMake",
+  "aliases": [
+   "CMake language"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gherkin",
+  "aliases": [
+   "Cucumber syntax"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AWK",
+  "aliases": [
+   "AWK language",
+   "gawk"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GLSL",
+  "aliases": [
+   "OpenGL Shading Language"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HLSL",
+  "aliases": [
+   "High Level Shading Language"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "QML",
+  "aliases": [
+   "Qt Modeling Language"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LINQ",
+  "aliases": [
+   "Language Integrated Query"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "jq",
+  "aliases": [
+   "jq language"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Expect",
+  "aliases": [
+   "Expect language"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "G-code",
+  "aliases": [
+   "G code",
+   "Gcode",
+   "RS-274"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Puppet",
+  "aliases": [
+   "Puppet manifests",
+   "Puppet DSL"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ansible",
+  "aliases": [
+   "Ansible playbooks",
+   "Ansible YAML"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HCL",
+  "aliases": [
+   "HashiCorp Configuration Language",
+   "Terraform"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VHDL",
+  "aliases": [
+   "VHSIC Hardware Description Language"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sed",
+  "aliases": [
+   "sed language",
+   "sed script"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SPARQL",
+  "aliases": [
+   "SPARQL Protocol and RDF Query Language"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Wolfram Language",
+  "aliases": [
+   "Mathematica"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PlantUML",
+  "aliases": [
+   "PlantUML syntax"
+  ],
+  "tier": "npe"
+ }
+]

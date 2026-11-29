@@ -1,0 +1,22 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py markup-language sample  [0s, exit 0]
+markup-language: sampled 20 of 189 unconfirmed answers -> scripts/bank/mined/markup-language/sample.json
+
+--- haiku call, 21s, exit 0, prompt 6545 chars, stdout 3385 chars
+an XML vocabulary with its own name under the scope. Heisenbug fits."},
+  "LexML": {"member": true, "tier_ok": true, "why": "A named XML standard for legal documents, a document vocabulary with its own name. Heisenbug fits."},
+  "Textile": {"member": true, "tier_ok": true, "why": "Named lightweight markup with a published syntax. Null pointer exception fits."},
+  "XDXF": {"member": true, "tier_ok": true, "why": "XML Dictionary Exchange Format, a named XML vocabulary for dictionary markup. Heisenbug fits."},
+  "Djot": {"member": true, "tier_ok": true, "why": "Named lightweight markup by John MacFarlane with a published spec. Race condition fits."},
+  "VML": {"member": true, "tier_ok": true, "why": "Vector Markup Language, a named XML-based markup vocabulary for vector graphics. Heisenbug fits."},
+  "GraphML": {"member": false, "tier_ok": true, "why": "An XML-based file format for graph data. It holds structured data rather than marking up text, so it is out under the data-format rule."},
+  "OpenMath": {"member": true, "tier_ok": true, "why": "A named XML markup vocabulary for mathematical objects. The scope counts math markup with its own name. Race condition fits."},
+  "QuakeML": {"member": false, "tier_ok": true, "why": "An XML data format for seismology records. It holds data, not markup, so it is out."},
+  "Ruby Document format": {"member": true, "tier_ok": true, "why": "The RD format, a named markup for Ruby documentation. It is a niche markup, so heisenbug fits."}
+}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py markup-language score  [0s, exit 1]
+markup-language: precision 70% (14/20), tier ok 14/20
+markup-language: below 90%; fix the source plan or the filter before approving
+

@@ -1,0 +1,1268 @@
+{
+ "markup-language": [
+  {
+   "name": "HTML",
+   "aliases": [
+    "CE-HTML",
+    "DVB-HTML",
+    "XHTML"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Pandoc writers HTML; Wikipedia markup category",
+   "why": "web markup everyone knows"
+  },
+  {
+   "name": "Markdown",
+   "aliases": [
+    "CommonMark",
+    "MultiMarkdown"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Pandoc readers Markdown; Wikipedia lightweight markup",
+   "why": "ubiquitous lightweight markup"
+  },
+  {
+   "name": "XML",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Pandoc readers XML; Wikipedia XML markup",
+   "why": "ubiquitous markup standard"
+  },
+  {
+   "name": "LaTeX",
+   "aliases": [
+    "AMS-LaTeX"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Pandoc writers LaTeX; Wikipedia typesetting",
+   "why": "famous typesetting markup"
+  },
+  {
+   "name": "SVG",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia XML markup languages: SVG",
+   "why": "web vector XML vocabulary"
+  },
+  {
+   "name": "AsciiDoc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pandoc readers AsciiDoc; Wikipedia lightweight markup",
+   "why": "common docs markup"
+  },
+  {
+   "name": "Textile",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pandoc readers Textile; Wikipedia Textile",
+   "why": "lightweight web markup"
+  },
+  {
+   "name": "BBCode",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pandoc writers BBCode; Wikipedia BBCode",
+   "why": "forum markup many know"
+  },
+  {
+   "name": "reStructuredText",
+   "aliases": [
+    "RST",
+    "ReStructuredText"
+   ],
+   "judge": "npe",
+   "evidence": "Pandoc readers RST; Wikipedia ReStructuredText",
+   "why": "Python docs markup"
+  },
+  {
+   "name": "Typst",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pandoc readers Typst; Wikipedia typesetting software",
+   "why": "modern typesetting markup"
+  },
+  {
+   "name": "Jira",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pandoc readers Jira; Jira wiki markup",
+   "why": "Atlassian wiki markup"
+  },
+  {
+   "name": "troff",
+   "aliases": [
+    "groff"
+   ],
+   "judge": "npe",
+   "evidence": "Pandoc writers Roff; Wikipedia Troff",
+   "why": "classic Unix man markup"
+  },
+  {
+   "name": "TeX",
+   "aliases": [
+    "AmigaTeX"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia typesetting software: TeX",
+   "why": "classic typesetting language"
+  },
+  {
+   "name": "MathML",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia XML markup languages: MathML",
+   "why": "math markup vocabulary"
+  },
+  {
+   "name": "AsciiMath",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia lightweight markup: AsciiMath",
+   "why": "math markup with own name"
+  },
+  {
+   "name": "Atom",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia markup category: Atom (web standard)",
+   "why": "feed XML vocabulary"
+  },
+  {
+   "name": "RTF",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pandoc readers RTF",
+   "why": "rich text format markup"
+  },
+  {
+   "name": "MediaWiki",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pandoc readers MediaWiki; Wikipedia wiki syntax",
+   "why": "wikitext used by Wikipedia"
+  },
+  {
+   "name": "Creole",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pandoc readers Creole; Wikipedia Creole (markup)",
+   "why": "wiki markup standard"
+  },
+  {
+   "name": "DokuWiki",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pandoc readers DokuWiki",
+   "why": "wiki syntax with own name"
+  },
+  {
+   "name": "DocBook",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pandoc writers DocBook; Wikipedia DocBook",
+   "why": "documentation XML standard"
+  },
+  {
+   "name": "SGML",
+   "aliases": [
+    "Standard Generalized Markup Language",
+    "CERN SGML"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: Standard Generalized Markup Language",
+   "why": "parent of HTML and XML"
+  },
+  {
+   "name": "Org-mode",
+   "aliases": [
+    "Org"
+   ],
+   "judge": "leak",
+   "evidence": "Pandoc readers Org; Wikipedia Org-mode",
+   "why": "Emacs outline markup"
+  },
+  {
+   "name": "Texinfo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pandoc writers Texinfo; Wikipedia Texinfo",
+   "why": "GNU documentation markup"
+  },
+  {
+   "name": "ConTeXt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pandoc writers ConTeXt; Wikipedia typesetting",
+   "why": "TeX macro format"
+  },
+  {
+   "name": "Plain Old Documentation",
+   "aliases": [
+    "POD"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia lightweight markup: Plain Old Documentation",
+   "why": "Perl's doc markup"
+  },
+  {
+   "name": "TEI",
+   "aliases": [
+    "Text Encoding Initiative",
+    "EpiDoc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Text Encoding Initiative; pandoc writers TEI",
+   "why": "scholarly text encoding"
+  },
+  {
+   "name": "DITA",
+   "aliases": [
+    "Darwin Information Typing Architecture"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia: Darwin Information Typing Architecture",
+   "why": "technical docs XML architecture"
+  },
+  {
+   "name": "DTBook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia document-centric XML: DTBook",
+   "why": "DAISY book XML"
+  },
+  {
+   "name": "OPML",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pandoc readers OPML; Wikipedia OPML",
+   "why": "outline XML format"
+  },
+  {
+   "name": "JATS",
+   "aliases": [
+    "Journal Article Tag Suite"
+   ],
+   "judge": "race",
+   "evidence": "Pandoc readers JATS; Wikipedia JATS",
+   "why": "journal article XML"
+  },
+  {
+   "name": "OOXML",
+   "aliases": [
+    "Office Open XML"
+   ],
+   "judge": "race",
+   "evidence": "Pandoc writers OOXML; Wikipedia Office Open XML",
+   "why": "Microsoft Office XML vocabulary"
+  },
+  {
+   "name": "OpenDocument",
+   "aliases": [
+    "ODT",
+    "OpenOffice.org XML"
+   ],
+   "judge": "race",
+   "evidence": "Pandoc readers ODT; Wikipedia OpenDocument",
+   "why": "ODF office XML standard"
+  },
+  {
+   "name": "Djot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pandoc readers Djot",
+   "why": "MacFarlane's lightweight markup"
+  },
+  {
+   "name": "Setext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia lightweight markup: Setext",
+   "why": "early lightweight markup"
+  },
+  {
+   "name": "Fountain",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia markup: Fountain (markup language)",
+   "why": "screenplay plain-text markup"
+  },
+  {
+   "name": "txt2tags",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pandoc readers Txt2Tags; Wikipedia Txt2tags",
+   "why": "plain-text markup tool language"
+  },
+  {
+   "name": "Texy",
+   "aliases": [
+    "Texy!"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia lightweight markup: Texy!",
+   "why": "Czech lightweight markup"
+  },
+  {
+   "name": "SiSU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia lightweight markup: SiSU",
+   "why": "document markup for publishing"
+  },
+  {
+   "name": "MakeDoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia lightweight markup: MakeDoc",
+   "why": "obscure lightweight markup"
+  },
+  {
+   "name": "UDO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia lightweight markup: UDO (markup language)",
+   "why": "Amiga-era doc markup"
+  },
+  {
+   "name": "Ruby Document format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia lightweight markup: Ruby Document format",
+   "why": "Ruby's doc format"
+  },
+  {
+   "name": "mdoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pandoc readers Mdoc",
+   "why": "BSD man-page macros"
+  },
+  {
+   "name": "Muse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pandoc readers Muse",
+   "why": "Emacs Muse markup"
+  },
+  {
+   "name": "Vimwiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pandoc readers Vimwiki",
+   "why": "Vim wiki syntax"
+  },
+  {
+   "name": "XWiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pandoc writers XWiki",
+   "why": "XWiki wiki syntax"
+  },
+  {
+   "name": "ZimWiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pandoc writers ZimWiki",
+   "why": "Zim desktop wiki syntax"
+  },
+  {
+   "name": "TWiki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pandoc readers TWiki",
+   "why": "TWiki wiki markup"
+  },
+  {
+   "name": "TikiWiki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pandoc readers TikiWiki",
+   "why": "Tiki wiki markup"
+  },
+  {
+   "name": "FB2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pandoc readers FB2",
+   "why": "FictionBook XML ebook format"
+  },
+  {
+   "name": "ICML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pandoc writers ICML",
+   "why": "InCopy XML markup"
+  },
+  {
+   "name": "Vimdoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pandoc writers Vimdoc",
+   "why": "Vim help markup"
+  },
+  {
+   "name": "Scribe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Scribe (markup language)",
+   "why": "historic document markup"
+  },
+  {
+   "name": "RUNOFF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: TYPSET and RUNOFF",
+   "why": "early text formatter"
+  },
+  {
+   "name": "SMIL",
+   "aliases": [
+    "Synchronized Multimedia Integration Language"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Synchronized Multimedia Integration Language",
+   "why": "multimedia timing XML"
+  },
+  {
+   "name": "nroff",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Nroff",
+   "why": "troff's terminal sibling"
+  },
+  {
+   "name": "SCRIPT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: SCRIPT (markup)",
+   "why": "IBM document markup"
+  },
+  {
+   "name": "3DML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: 3DML",
+   "why": "niche 3D XML"
+  },
+  {
+   "name": "3DMLW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: 3DMLW",
+   "why": "niche 3D XML"
+  },
+  {
+   "name": "3DXML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: 3DXML",
+   "why": "CAD XML vocabulary"
+  },
+  {
+   "name": "ADDML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: ADDML",
+   "why": "niche XML vocabulary"
+  },
+  {
+   "name": "AES31",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: AES31",
+   "why": "audio XML standard"
+  },
+  {
+   "name": "AIXM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: AIXM",
+   "why": "aviation XML vocabulary"
+  },
+  {
+   "name": "ANPA-1312",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: ANPA-1312",
+   "why": "newswire text markup"
+  },
+  {
+   "name": "ATML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: ATML",
+   "why": "test XML vocabulary"
+  },
+  {
+   "name": "AdsML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: AdsML",
+   "why": "niche XML vocabulary"
+  },
+  {
+   "name": "AecXML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: AecXML",
+   "why": "construction XML vocabulary"
+  },
+  {
+   "name": "AgcXML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: AgcXML",
+   "why": "agriculture XML vocabulary"
+  },
+  {
+   "name": "Akoma Ntoso",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia markup languages: Akoma Ntoso",
+   "why": "legislative XML standard"
+  },
+  {
+   "name": "Analyzed Layout and Text Object",
+   "aliases": [
+    "ALTO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Analyzed Layout and Text Object",
+   "why": "OCR XML format"
+  },
+  {
+   "name": "Artificial Intelligence Markup Language",
+   "aliases": [
+    "AIML"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia markup languages: Artificial Intelligence Markup Language",
+   "why": "chatbot markup language"
+  },
+  {
+   "name": "Attention Profiling Mark-up Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Attention Profiling Mark-up Language",
+   "why": "niche markup language"
+  },
+  {
+   "name": "Augmented Reality Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Augmented Reality Markup Language",
+   "why": "AR XML vocabulary"
+  },
+  {
+   "name": "AutomationML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: AutomationML",
+   "why": "plant engineering XML"
+  },
+  {
+   "name": "Binary Application Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Binary Application Markup Language",
+   "why": "niche markup language"
+  },
+  {
+   "name": "Biological Dynamics Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Biological Dynamics Markup Language",
+   "why": "biology XML vocabulary"
+  },
+  {
+   "name": "Broadcast Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Broadcast Markup Language",
+   "why": "broadcast XML vocabulary"
+  },
+  {
+   "name": "Business Intelligence Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Business Intelligence Markup Language",
+   "why": "reporting XML vocabulary"
+  },
+  {
+   "name": "Business Process Modeling Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: Business Process Modeling Language",
+   "why": "process XML vocabulary"
+  },
+  {
+   "name": "CellML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: CellML",
+   "why": "biology model XML"
+  },
+  {
+   "name": "Channel Definition Format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Channel Definition Format",
+   "why": "old push-channel XML"
+  },
+  {
+   "name": "Chemical Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Chemical Markup Language",
+   "why": "chemistry XML vocabulary"
+  },
+  {
+   "name": "CityGML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: CityGML",
+   "why": "urban modelling XML"
+  },
+  {
+   "name": "Classification Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Classification Markup Language",
+   "why": "niche XML vocabulary"
+  },
+  {
+   "name": "Collaborative Application Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Collaborative Application Markup Language",
+   "why": "niche XML vocabulary"
+  },
+  {
+   "name": "Common Compiler Feedback Format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Common Compiler Feedback Format",
+   "why": "compiler diagnostics XML"
+  },
+  {
+   "name": "Continuous Media Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Continuous Media Markup Language",
+   "why": "media XML vocabulary"
+  },
+  {
+   "name": "DARPA Agent Markup Language",
+   "aliases": [
+    "DAML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: DARPA Agent Markup Language",
+   "why": "semantic web markup"
+  },
+  {
+   "name": "DCML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: DCML (markup language)",
+   "why": "niche XML vocabulary"
+  },
+  {
+   "name": "DGML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: DGML",
+   "why": "directed graph XML"
+  },
+  {
+   "name": "Document Definition Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Document Definition Markup Language",
+   "why": "niche markup language"
+  },
+  {
+   "name": "Directory Services Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Directory Services Markup Language",
+   "why": "directory XML vocabulary"
+  },
+  {
+   "name": "DisplayML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: DisplayML",
+   "why": "niche display XML"
+  },
+  {
+   "name": "EDXL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: EDXL",
+   "why": "emergency XML standards family"
+  },
+  {
+   "name": "Encoded Archival Description",
+   "aliases": [
+    "EAD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Encoded Archival Description",
+   "why": "archival finding-aid XML"
+  },
+  {
+   "name": "Enterprise Mashup Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Enterprise Mashup Markup Language",
+   "why": "mashup XML vocabulary"
+  },
+  {
+   "name": "XAML",
+   "aliases": [
+    "Extensible Application Markup Language"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia markup languages: Extensible Application Markup Language",
+   "why": "WPF UI markup"
+  },
+  {
+   "name": "Extensible Forms Description Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: Extensible Forms Description Language",
+   "why": "forms XML vocabulary"
+  },
+  {
+   "name": "Extensible MPEG-4 Textual Format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Extensible MPEG-4 Textual Format",
+   "why": "MPEG-4 XML format"
+  },
+  {
+   "name": "FIXatdl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: FIXatdl",
+   "why": "trading XML vocabulary"
+  },
+  {
+   "name": "FXG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: FXG",
+   "why": "Flex graphics XML"
+  },
+  {
+   "name": "FXML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: FXML",
+   "why": "JavaFX UI markup"
+  },
+  {
+   "name": "FpML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: FpML",
+   "why": "financial derivatives XML"
+  },
+  {
+   "name": "GeoSciML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: GeoSciML",
+   "why": "geoscience XML vocabulary"
+  },
+  {
+   "name": "Geography Markup Language",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia XML markup: Geography Markup Language",
+   "why": "OGC geography XML"
+  },
+  {
+   "name": "Graffiti Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Graffiti Markup Language",
+   "why": "niche XML vocabulary"
+  },
+  {
+   "name": "HHCode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: HHCode",
+   "why": "forum markup"
+  },
+  {
+   "name": "Handheld Device Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Handheld Device Markup Language",
+   "why": "early mobile markup"
+  },
+  {
+   "name": "Hypertext Application Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: Hypertext Application Language",
+   "why": "hypermedia XML language"
+  },
+  {
+   "name": "HyTime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia markup languages: HyTime",
+   "why": "hypermedia SGML standard"
+  },
+  {
+   "name": "IBM Generalized Markup Language",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia markup languages: IBM Generalized Markup Language",
+   "why": "SGML precursor"
+  },
+  {
+   "name": "Information Presentation Facility",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Information Presentation Facility",
+   "why": "IBM help markup"
+  },
+  {
+   "name": "International Development Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: International Development Markup Language",
+   "why": "development XML vocabulary"
+  },
+  {
+   "name": "Internationalization Tag Set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Internationalization Tag Set",
+   "why": "W3C localization markup"
+  },
+  {
+   "name": "Keyhole Markup Language",
+   "aliases": [
+    "KML"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia XML markup: Keyhole Markup Language",
+   "why": "Google Earth XML"
+  },
+  {
+   "name": "LOGML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: LOGML",
+   "why": "niche XML vocabulary"
+  },
+  {
+   "name": "LandXML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: LandXML",
+   "why": "civil engineering XML"
+  },
+  {
+   "name": "Legal XML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Legal XML",
+   "why": "legal document XML"
+  },
+  {
+   "name": "LexML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: LexML",
+   "why": "legislative XML"
+  },
+  {
+   "name": "LinuxDoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: LinuxDoc",
+   "why": "old Linux doc SGML"
+  },
+  {
+   "name": "MSML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: MSML",
+   "why": "media server XML"
+  },
+  {
+   "name": "Mallard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Mallard (documentation)",
+   "why": "GNOME help XML"
+  },
+  {
+   "name": "Microsoft Assistance Markup Language",
+   "aliases": [
+    "MAML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Microsoft Assistance Markup Language",
+   "why": "Microsoft help XML"
+  },
+  {
+   "name": "Music Encoding Initiative",
+   "aliases": [
+    "MEI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Music Encoding Initiative",
+   "why": "music notation XML"
+  },
+  {
+   "name": "Music Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Music Markup Language",
+   "why": "music XML vocabulary"
+  },
+  {
+   "name": "MusicXML",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia markup languages: MusicXML",
+   "why": "sheet music interchange XML"
+  },
+  {
+   "name": "Nested Context Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Nested Context Language",
+   "why": "niche markup language"
+  },
+  {
+   "name": "News Industry Text Format",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia XML markup: News Industry Text Format",
+   "why": "newswire XML standard"
+  },
+  {
+   "name": "OAXAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: OAXAL",
+   "why": "niche XML vocabulary"
+  },
+  {
+   "name": "OMDoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: OMDoc",
+   "why": "math document XML"
+  },
+  {
+   "name": "OpenMath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: OpenMath",
+   "why": "math content XML"
+  },
+  {
+   "name": "Open Scripture Information Standard",
+   "aliases": [
+    "OSIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: Open Scripture Information Standard",
+   "why": "scripture XML standard"
+  },
+  {
+   "name": "OpenDRIVE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: OpenDRIVE",
+   "why": "road network XML"
+  },
+  {
+   "name": "PIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: PIC (markup language)",
+   "why": "troff graphics language"
+  },
+  {
+   "name": "PPML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: PPML",
+   "why": "print XML vocabulary"
+  },
+  {
+   "name": "Precision Graphics Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Precision Graphics Markup Language",
+   "why": "graphics XML vocabulary"
+  },
+  {
+   "name": "Predictive Model Markup Language",
+   "aliases": [
+    "PMML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: Predictive Model Markup Language",
+   "why": "model exchange XML"
+  },
+  {
+   "name": "Provenance Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Provenance Markup Language",
+   "why": "provenance XML vocabulary"
+  },
+  {
+   "name": "QuakeML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: QuakeML",
+   "why": "seismology XML"
+  },
+  {
+   "name": "R2ML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: R2ML",
+   "why": "rule markup vocabulary"
+  },
+  {
+   "name": "RIF-CS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: RIF-CS",
+   "why": "research registry XML"
+  },
+  {
+   "name": "RailML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: RailML",
+   "why": "railway XML vocabulary"
+  },
+  {
+   "name": "RoadXML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: RoadXML",
+   "why": "road data XML"
+  },
+  {
+   "name": "RuleML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: RuleML",
+   "why": "rule markup vocabulary"
+  },
+  {
+   "name": "SAMI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: SAMI",
+   "why": "caption markup"
+  },
+  {
+   "name": "SBML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: SBML",
+   "why": "systems biology XML"
+  },
+  {
+   "name": "SED-ML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: SED-ML",
+   "why": "simulation experiment XML"
+  },
+  {
+   "name": "Speech Application Language Tags",
+   "aliases": [
+    "SALT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Speech Application Language Tags",
+   "why": "speech interface XML"
+  },
+  {
+   "name": "Speech Synthesis Markup Language",
+   "aliases": [
+    "SSML"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia markup languages: Speech Synthesis Markup Language",
+   "why": "TTS markup standard"
+  },
+  {
+   "name": "SrcML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: SrcML",
+   "why": "source code XML"
+  },
+  {
+   "name": "SensorML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: SensorML",
+   "why": "sensor model XML"
+  },
+  {
+   "name": "SyncML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: SyncML",
+   "why": "sync protocol XML"
+  },
+  {
+   "name": "Theological Markup Language",
+   "aliases": [
+    "ThML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Theological Markup Language",
+   "why": "niche XML vocabulary"
+  },
+  {
+   "name": "TimeML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: TimeML",
+   "why": "temporal annotation markup"
+  },
+  {
+   "name": "TransducerML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: TransducerML",
+   "why": "sensor XML vocabulary"
+  },
+  {
+   "name": "Universal Business Language",
+   "aliases": [
+    "UBL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: Universal Business Language",
+   "why": "business document XML"
+  },
+  {
+   "name": "UIML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: UIML",
+   "why": "device-independent UI XML"
+  },
+  {
+   "name": "UsiXML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: UsiXML",
+   "why": "UI description XML"
+  },
+  {
+   "name": "Vector Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: Vector Markup Language",
+   "why": "Microsoft vector XML"
+  },
+  {
+   "name": "Virtual Human Markup Language",
+   "aliases": [
+    "VHML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: Virtual Human Markup Language",
+   "why": "avatar markup vocabulary"
+  },
+  {
+   "name": "VoiceXML",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia XML markup: VoiceXML",
+   "why": "voice dialogue XML"
+  },
+  {
+   "name": "VRML",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia markup languages: VRML",
+   "why": "early 3D web markup"
+  },
+  {
+   "name": "X3D",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia markup languages: X3D",
+   "why": "3D scene XML"
+  },
+  {
+   "name": "XForms",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia markup languages: XForms",
+   "why": "W3C XML forms"
+  },
+  {
+   "name": "XGMML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia XML markup: XGMML",
+   "why": "graph markup XML"
+  },
+  {
+   "name": "XUL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: XUL",
+   "why": "Mozilla UI markup"
+  },
+  {
+   "name": "XSL Formatting Objects",
+   "aliases": [
+    "XSL-FO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: XSL Formatting Objects",
+   "why": "XML page layout vocabulary"
+  },
+  {
+   "name": "XDXF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia markup languages: XDXF",
+   "why": "dictionary XML format"
+  },
+  {
+   "name": "Wireless Markup Language",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia XML markup: Wireless Markup Language",
+   "why": "early WAP markup"
+  }
+ ],
+ "womm_candidates": [
+  "troff",
+  "Texinfo",
+  "Setext"
+ ],
+ "bitflip_candidates": [
+  "RUNOFF",
+  "Scribe",
+  "mdoc"
+ ]
+}

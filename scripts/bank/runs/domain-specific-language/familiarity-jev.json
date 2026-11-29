@@ -1,0 +1,1326 @@
+{
+ "HTML": {
+  "score": 5.53,
+  "confidence": 0.63
+ },
+ "Markdown": {
+  "score": 4.81,
+  "confidence": 0.57
+ },
+ "Make": {
+  "score": 3.4,
+  "confidence": 0.62
+ },
+ "CSS": {
+  "score": 5.26,
+  "confidence": 0.58
+ },
+ "regular expressions": {
+  "score": 5.32,
+  "confidence": 0.61
+ },
+ "SQL": {
+  "score": 5.8,
+  "confidence": 0.78
+ },
+ "GraphQL": {
+  "score": 3.96,
+  "confidence": 0.45
+ },
+ "GLSL": {
+  "score": 1.82,
+  "confidence": 0.72
+ },
+ "HLSL": {
+  "score": 1.62,
+  "confidence": 0.66
+ },
+ "Mermaid": {
+  "score": 2.37,
+  "confidence": 0.64
+ },
+ "QML": {
+  "score": 1.34,
+  "confidence": 0.78
+ },
+ "JSX": {
+  "score": 3.27,
+  "confidence": 0.31
+ },
+ "AWK": {
+  "score": 3.13,
+  "confidence": 0.74
+ },
+ "Expect": {
+  "score": 2.01,
+  "confidence": 0.48
+ },
+ "CMake": {
+  "score": 2.72,
+  "confidence": 0.71
+ },
+ "Nix": {
+  "score": 1.77,
+  "confidence": 0.58
+ },
+ "Gherkin": {
+  "score": 2.22,
+  "confidence": 0.71
+ },
+ "LINQ": {
+  "score": 3.01,
+  "confidence": 0.45
+ },
+ "jq": {
+  "score": 2.74,
+  "confidence": 0.71
+ },
+ "XPath": {
+  "score": 3.25,
+  "confidence": 0.59
+ },
+ "G-code": {
+  "score": 1.68,
+  "confidence": 0.65
+ },
+ "Puppet": {
+  "score": 2.48,
+  "confidence": 0.71
+ },
+ "Ansible": {
+  "score": 2.81,
+  "confidence": 0.76
+ },
+ "PlantUML": {
+  "score": 2.07,
+  "confidence": 0.68
+ },
+ "PostScript": {
+  "score": 2.19,
+  "confidence": 0.64
+ },
+ "Verilog": {
+  "score": 2.05,
+  "confidence": 0.68
+ },
+ "VHDL": {
+  "score": 1.89,
+  "confidence": 0.66
+ },
+ "AHDL": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Gnuplot": {
+  "score": 2.0,
+  "confidence": 0.63
+ },
+ "LilyPond": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "troff": {
+  "score": 1.89,
+  "confidence": 0.52
+ },
+ "Texinfo": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "DocBook": {
+  "score": 1.6,
+  "confidence": 0.65
+ },
+ "MediaWiki": {
+  "score": 2.0,
+  "confidence": 0.62
+ },
+ "reStructuredText": {
+  "score": 1.87,
+  "confidence": 0.56
+ },
+ "AsciiDoc": {
+  "score": 2.08,
+  "confidence": 0.68
+ },
+ "Org mode": {
+  "score": 1.57,
+  "confidence": 0.66
+ },
+ "POV-Ray": {
+  "score": 1.19,
+  "confidence": 0.8
+ },
+ "OpenSCAD": {
+  "score": 1.34,
+  "confidence": 0.78
+ },
+ "Augmented Backus-Naur Form": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "Ninja": {
+  "score": 0.85,
+  "confidence": 0.61
+ },
+ "Meson": {
+  "score": 1.9,
+  "confidence": 0.5
+ },
+ "Jsonnet": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "HCL": {
+  "score": 2.35,
+  "confidence": 0.6
+ },
+ "DAX": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "XSLT": {
+  "score": 2.3,
+  "confidence": 0.7
+ },
+ "Datalog": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "MultiDimensional eXpressions": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "Object Constraint Language": {
+  "score": 1.01,
+  "confidence": 0.78
+ },
+ "AppleScript": {
+  "score": 2.07,
+  "confidence": 0.7
+ },
+ "SAS language": {
+  "score": 1.89,
+  "confidence": 0.53
+ },
+ "DOT": {
+  "score": 1.88,
+  "confidence": 0.7
+ },
+ "Yacc": {
+  "score": 1.99,
+  "confidence": 0.64
+ },
+ "NGINX configuration": {
+  "score": 2.65,
+  "confidence": 0.61
+ },
+ "Solidity": {
+  "score": 2.07,
+  "confidence": 0.7
+ },
+ "NSIS": {
+  "score": 1.53,
+  "confidence": 0.68
+ },
+ "GDScript": {
+  "score": 1.64,
+  "confidence": 0.72
+ },
+ "SPARQL": {
+  "score": 1.28,
+  "confidence": 0.75
+ },
+ "JSONPath": {
+  "score": 1.8,
+  "confidence": 0.68
+ },
+ "Graph Query Language": {
+  "score": 2.0,
+  "confidence": 0.62
+ },
+ "Standard Generalized Markup Language": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "Job Control Language": {
+  "score": 1.54,
+  "confidence": 0.62
+ },
+ "Business Process Model and Notation": {
+  "score": 1.56,
+  "confidence": 0.65
+ },
+ "QuakeC": {
+  "score": 0.97,
+  "confidence": 0.79
+ },
+ "Pig Latin": {
+  "score": 2.14,
+  "confidence": 0.48
+ },
+ "IDL": {
+  "score": 1.18,
+  "confidence": 0.76
+ },
+ "SystemVerilog": {
+  "score": 1.86,
+  "confidence": 0.55
+ },
+ "ABEL": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "SPICE": {
+  "score": 2.13,
+  "confidence": 0.46
+ },
+ "Vera": {
+  "score": 1.15,
+  "confidence": 0.44
+ },
+ "AMPL": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "Wolfram Language": {
+  "score": 1.92,
+  "confidence": 0.68
+ },
+ "pic": {
+  "score": 2.18,
+  "confidence": 0.36
+ },
+ "LaTeX": {
+  "score": 3.55,
+  "confidence": 0.21
+ },
+ "WGSL": {
+  "score": 1.16,
+  "confidence": 0.77
+ },
+ "Kconfig": {
+  "score": 1.76,
+  "confidence": 0.52
+ },
+ "sed": {
+  "score": 3.4,
+  "confidence": 0.62
+ },
+ "Tcl": {
+  "score": 1.86,
+  "confidence": 0.54
+ },
+ "Lua": {
+  "score": 2.48,
+  "confidence": 0.56
+ },
+ "VCL": {
+  "score": 1.25,
+  "confidence": 0.72
+ },
+ "Sieve": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "BitBake": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "Common Expression Language": {
+  "score": 1.37,
+  "confidence": 0.72
+ },
+ "Rego": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "Kusto Query Language": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "PromQL": {
+  "score": 2.0,
+  "confidence": 0.49
+ },
+ "XQuery": {
+  "score": 2.12,
+  "confidence": 0.68
+ },
+ "JMESPath": {
+  "score": 1.74,
+  "confidence": 0.6
+ },
+ "Lustre": {
+  "score": 1.18,
+  "confidence": 0.43
+ },
+ "SystemRDL": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ "Handel-C": {
+  "score": 0.83,
+  "confidence": 0.69
+ },
+ "PALASM": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "Property Specification Language": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "Cypher": {
+  "score": 2.61,
+  "confidence": 0.54
+ },
+ "XUL": {
+  "score": 1.19,
+  "confidence": 0.76
+ },
+ "Facebook Query Language": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "Jakarta Persistence Query Language": {
+  "score": 1.44,
+  "confidence": 0.72
+ },
+ "Query by Example": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "WQL": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "Ragel": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "Syntax Definition Formalism": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Modelica": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "TLA+": {
+  "score": 0.97,
+  "confidence": 0.76
+ },
+ "Java Modeling Language": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Kyma": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Csound": {
+  "score": 0.76,
+  "confidence": 0.81
+ },
+ "Game Description Language": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Citation Style Language": {
+  "score": 0.77,
+  "confidence": 0.8
+ },
+ "SDL": {
+  "score": 1.06,
+  "confidence": 0.64
+ },
+ "METAFONT": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "Lex": {
+  "score": 2.11,
+  "confidence": 0.61
+ },
+ "PRQL": {
+  "score": 0.93,
+  "confidence": 0.8
+ },
+ "DTrace": {
+  "score": 1.96,
+  "confidence": 0.48
+ },
+ "YARA": {
+  "score": 1.48,
+  "confidence": 0.66
+ },
+ "Device Tree Source": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "Stata": {
+  "score": 1.4,
+  "confidence": 0.75
+ },
+ "Maple": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "Maya Embedded Language": {
+  "score": 0.81,
+  "confidence": 0.82
+ },
+ "SystemC": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "QUEL": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "Web IDL": {
+  "score": 1.25,
+  "confidence": 0.72
+ },
+ "ATLAS Transformation Language": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Architecture Analysis & Design Language": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "SIMSCRIPT": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "HAL/S": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Cadence SKILL": {
+  "score": 1.27,
+  "confidence": 0.59
+ },
+ "COFFEE": {
+  "score": 1.0,
+  "confidence": 0.48
+ },
+ "Cryptol": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Abbreviated Test Language for All Systems": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "DOORS Extension Language": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "ColdFusion Markup Language": {
+  "score": 1.36,
+  "confidence": 0.78
+ },
+ "SVG path syntax": {
+  "score": 1.42,
+  "confidence": 0.74
+ },
+ "FAUST": {
+  "score": 1.17,
+  "confidence": 0.69
+ },
+ "CUPL": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Synopsys Design Constraints": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Murphi": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "Promela": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ "Verifpal": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Boundary Scan Description Language": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Gretl": {
+  "score": 0.85,
+  "confidence": 0.69
+ },
+ "ABC notation": {
+  "score": 0.83,
+  "confidence": 0.8
+ },
+ "Mallard": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Chatito": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Lout": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "Godot shading language": {
+  "score": 0.85,
+  "confidence": 0.82
+ },
+ "TableGen": {
+  "score": 0.83,
+  "confidence": 0.68
+ },
+ "Linden Scripting Language": {
+  "score": 0.7,
+  "confidence": 0.8
+ },
+ "GSQL": {
+  "score": 1.19,
+  "confidence": 0.68
+ },
+ "JSLT": {
+  "score": 1.35,
+  "confidence": 0.71
+ },
+ "Enterprise Control Language": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Stan": {
+  "score": 1.34,
+  "confidence": 0.6
+ },
+ "LOTOS": {
+  "score": 0.84,
+  "confidence": 0.69
+ },
+ "SMV": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Chisel": {
+  "score": 2.0,
+  "confidence": 0.64
+ },
+ "AHPL": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "ELLA": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "SIGNAL": {
+  "score": 2.15,
+  "confidence": 0.33
+ },
+ "Averest": {
+  "score": 0.4,
+  "confidence": 0.83
+ },
+ "Gremlin": {
+  "score": 2.05,
+  "confidence": 0.45
+ },
+ "HTSQL": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Chess Query Language": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Astronomical Data Query Language": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "Object Query Language": {
+  "score": 0.88,
+  "confidence": 0.77
+ },
+ "ISBL": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Data Mining Extensions": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "XProc": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Printer Command Language": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "Printer Job Language": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "HP-GL": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Interpress": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "Translational Backus-Naur form": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "GAMS": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "PlusCal": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Alloy": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "MiniZinc": {
+  "score": 1.0,
+  "confidence": 0.78
+ },
+ "Object-Z": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Perfect Developer": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "ShEx": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "RAPID": {
+  "score": 1.5,
+  "confidence": 0.54
+ },
+ "KUKA Robot Language": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Hierarchical Music Specification Language": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Structured Audio Orchestra Language": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Game Oriented Assembly Lisp": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "TimeML": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "DATR": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "GDMO": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "SINDA": {
+  "score": 0.68,
+  "confidence": 0.65
+ },
+ "TRASYS": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "NASTRAN": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "Abaqus": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "PARI/GP": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "ChordPro": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Asymptote": {
+  "score": 1.06,
+  "confidence": 0.83
+ },
+ "RenderMan Interface Bytestream": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Slang shading language": {
+  "score": 0.74,
+  "confidence": 0.78
+ },
+ "Blueprint": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "Motif UIL": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "TADS": {
+  "score": 0.64,
+  "confidence": 0.74
+ },
+ "Inform": {
+  "score": 0.74,
+  "confidence": 0.77
+ },
+ "Not Quite C": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Boa": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "Coco/R": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "ANTLR": {
+  "score": 1.63,
+  "confidence": 0.6
+ },
+ "Treetop": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Pkl": {
+  "score": 2.07,
+  "confidence": 0.3
+ },
+ "TrafficScript": {
+  "score": 0.69,
+  "confidence": 0.71
+ },
+ "Vyper": {
+  "score": 1.04,
+  "confidence": 0.82
+ },
+ "bpftrace": {
+  "score": 1.35,
+  "confidence": 0.64
+ },
+ "Structurizr DSL": {
+  "score": 0.91,
+  "confidence": 0.77
+ },
+ "Halide": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "CodeQL": {
+  "score": 1.58,
+  "confidence": 0.66
+ },
+ "Robot Framework": {
+  "score": 1.76,
+  "confidence": 0.6
+ },
+ "PDDL": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "EViews": {
+  "score": 0.8,
+  "confidence": 0.78
+ },
+ "Maxima": {
+  "score": 0.89,
+  "confidence": 0.79
+ },
+ "MuPAD": {
+  "score": 0.64,
+  "confidence": 0.75
+ },
+ "Macaulay2": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "NCAR Command Language": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "scdoc": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "sisu": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "POD": {
+  "score": 1.0,
+  "confidence": 0.53
+ },
+ "ConTeXt": {
+  "score": 1.2,
+  "confidence": 0.76
+ },
+ "MetaPost": {
+  "score": 0.99,
+  "confidence": 0.8
+ },
+ "Praat": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "ChucK": {
+  "score": 0.99,
+  "confidence": 0.82
+ },
+ "OmniMark": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "Natural": {
+  "score": 1.29,
+  "confidence": 0.56
+ },
+ "OpenEdge ABL": {
+  "score": 0.65,
+  "confidence": 0.73
+ },
+ "WinBatch": {
+  "score": 0.89,
+  "confidence": 0.68
+ },
+ "Soong": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "E verification language": {
+  "score": 1.05,
+  "confidence": 0.71
+ },
+ "Register transfer notation": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "SpecC": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "HILO HDL": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "XPointer": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "Sawzall": {
+  "score": 1.67,
+  "confidence": 0.42
+ },
+ "Yahoo Query Language": {
+  "score": 0.96,
+  "confidence": 0.78
+ },
+ "Jakarta Expression Language": {
+  "score": 1.25,
+  "confidence": 0.72
+ },
+ "OGNL": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "MVEL": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "Contextual Query Language": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "Daplex": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "RAMIS": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "Edge Side Includes": {
+  "score": 1.44,
+  "confidence": 0.65
+ },
+ "Enterprise Mashup Markup Language": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Hewlett-Packard Raster Transfer Language": {
+  "score": 1.23,
+  "confidence": 0.36
+ },
+ "ESC/P": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Personal Printer Data Stream": {
+  "score": 0.88,
+  "confidence": 0.54
+ },
+ "IBM Intelligent Printer Data Stream": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Refined Printing Command Stream": {
+  "score": 1.17,
+  "confidence": 0.42
+ },
+ "Variable Data Intelligent Postscript Printware": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "META II": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "TREE-META": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "TMG": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Compiler Description Language": {
+  "score": 1.08,
+  "confidence": 0.64
+ },
+ "OMeta": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "PLEXIL": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "Franca IDL": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Data Format Description Language": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "TOSCA": {
+  "score": 1.5,
+  "confidence": 0.62
+ },
+ "ChatScript": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "Fuzzy Control Language": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "CycL": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "F-logic": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Prova": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "Soufflé": {
+  "score": 0.79,
+  "confidence": 0.69
+ },
+ "CLIPS": {
+  "score": 1.41,
+  "confidence": 0.67
+ },
+ "PROSE modeling language": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Petriscript": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Prototype Verification System": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Z notation": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "QVT": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Tefkat": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "Kermeta": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "KM3": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Umple": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "VIATRA": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "EXPRESS": {
+  "score": 1.85,
+  "confidence": 0.45
+ },
+ "EAST-ADL": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "Interaction Flow Modeling Language": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "GPSS": {
+  "score": 1.02,
+  "confidence": 0.64
+ },
+ "GASP": {
+  "score": 0.76,
+  "confidence": 0.6
+ },
+ "SIMCOS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "DYNAMO": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "CSMP III": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Advanced Continuous Simulation Language": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Stateflow": {
+  "score": 1.74,
+  "confidence": 0.56
+ },
+ "Meta-IV": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Common Algebraic Specification Language": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Extended ML": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "Larch": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "OBJ": {
+  "score": 1.4,
+  "confidence": 0.52
+ },
+ "Rigorous Approach to Industrial Software Engineering": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "CO-OPN": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "Metamath": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "Spacecraft command language": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Geometric Description Language": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Design By Numbers": {
+  "score": 0.72,
+  "confidence": 0.75
+ },
+ "Generative Modelling Language": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Karel": {
+  "score": 1.61,
+  "confidence": 0.66
+ },
+ "HyperTalk": {
+  "score": 1.16,
+  "confidence": 0.8
+ },
+ "HyperFun": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "StarLogo": {
+  "score": 0.68,
+  "confidence": 0.77
+ },
+ "NetLogo": {
+  "score": 1.19,
+  "confidence": 0.84
+ },
+ "Music Macro Language": {
+  "score": 0.96,
+  "confidence": 0.73
+ },
+ "MUSIC-N": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "Nyquist": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "BEFLIX": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "Attempto Controlled English": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "PILOT": {
+  "score": 1.27,
+  "confidence": 0.59
+ },
+ "IMacros": {
+  "score": 1.22,
+  "confidence": 0.63
+ },
+ "Nessus Attack Scripting Language": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Net.Data": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "DataFlex": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Informix-4GL": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ "Forté 4GL": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "LINC 4GL": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "SheerPower4GL": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "XBase": {
+  "score": 1.69,
+  "confidence": 0.56
+ },
+ "Mark IV": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "AutoIt": {
+  "score": 1.57,
+  "confidence": 0.68
+ },
+ "mIRC scripting language": {
+  "score": 0.99,
+  "confidence": 0.82
+ },
+ "MIVA Script": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Cerner CCL": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Ox": {
+  "score": 1.14,
+  "confidence": 0.4
+ },
+ "PEPA": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "mCRL2": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Jaql": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "IBM Business System 12": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Industrial Variability Modeling Language": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "TreeDL": {
+  "score": 0.28,
+  "confidence": 0.88
+ }
+}

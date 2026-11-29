@@ -1,0 +1,250 @@
+{
+ "Nmap": {
+  "score": 4.49,
+  "confidence": 0.6
+ },
+ "Burp Suite": {
+  "score": 3.95,
+  "confidence": 0.6
+ },
+ "Wireshark": {
+  "score": 4.09,
+  "confidence": 0.48
+ },
+ "Metasploit": {
+  "score": 4.01,
+  "confidence": 0.62
+ },
+ "Nikto": {
+  "score": 2.76,
+  "confidence": 0.68
+ },
+ "Mimikatz": {
+  "score": 2.95,
+  "confidence": 0.64
+ },
+ "Nessus": {
+  "score": 3.15,
+  "confidence": 0.66
+ },
+ "sqlmap": {
+  "score": 3.33,
+  "confidence": 0.6
+ },
+ "John the Ripper": {
+  "score": 3.37,
+  "confidence": 0.6
+ },
+ "Hydra": {
+  "score": 3.09,
+  "confidence": 0.66
+ },
+ "Hashcat": {
+  "score": 2.61,
+  "confidence": 0.6
+ },
+ "Aircrack-ng": {
+  "score": 3.03,
+  "confidence": 0.66
+ },
+ "Ettercap": {
+  "score": 2.44,
+  "confidence": 0.64
+ },
+ "OWASP ZAP": {
+  "score": 3.19,
+  "confidence": 0.62
+ },
+ "tcpdump": {
+  "score": 3.03,
+  "confidence": 0.6
+ },
+ "Cobalt Strike": {
+  "score": 2.76,
+  "confidence": 0.64
+ },
+ "American Fuzzy Lop": {
+  "score": 1.63,
+  "confidence": 0.6
+ },
+ "Nexpose": {
+  "score": 2.31,
+  "confidence": 0.67
+ },
+ "Angry IP Scanner": {
+  "score": 2.33,
+  "confidence": 0.64
+ },
+ "OpenVAS": {
+  "score": 2.31,
+  "confidence": 0.68
+ },
+ "Maltego": {
+  "score": 2.38,
+  "confidence": 0.68
+ },
+ "theHarvester": {
+  "score": 2.06,
+  "confidence": 0.69
+ },
+ "Kismet": {
+  "score": 1.9,
+  "confidence": 0.68
+ },
+ "Syzkaller": {
+  "score": 1.03,
+  "confidence": 0.66
+ },
+ "OneFuzz": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "Core Impact": {
+  "score": 1.96,
+  "confidence": 0.7
+ },
+ "Immunity Debugger": {
+  "score": 1.52,
+  "confidence": 0.68
+ },
+ "masscan": {
+  "score": 2.63,
+  "confidence": 0.65
+ },
+ "ffuf": {
+  "score": 2.18,
+  "confidence": 0.71
+ },
+ "gobuster": {
+  "score": 2.68,
+  "confidence": 0.6
+ },
+ "wfuzz": {
+  "score": 1.75,
+  "confidence": 0.69
+ },
+ "Nuclei": {
+  "score": 2.31,
+  "confidence": 0.68
+ },
+ "Amass": {
+  "score": 1.64,
+  "confidence": 0.64
+ },
+ "Wifite": {
+  "score": 2.24,
+  "confidence": 0.7
+ },
+ "Bettercap": {
+  "score": 2.11,
+  "confidence": 0.72
+ },
+ "mitmproxy": {
+  "score": 2.65,
+  "confidence": 0.6
+ },
+ "CrackMapExec": {
+  "score": 2.06,
+  "confidence": 0.7
+ },
+ "Medusa": {
+  "score": 1.81,
+  "confidence": 0.53
+ },
+ "Ophcrack": {
+  "score": 1.57,
+  "confidence": 0.67
+ },
+ "Fern WiFi Cracker": {
+  "score": 2.0,
+  "confidence": 0.66
+ },
+ "PowerSploit": {
+  "score": 1.74,
+  "confidence": 0.6
+ },
+ "Empire": {
+  "score": 2.3,
+  "confidence": 0.66
+ },
+ "Social-Engineer Toolkit": {
+  "score": 2.59,
+  "confidence": 0.61
+ },
+ "DIRB": {
+  "score": 2.16,
+  "confidence": 0.68
+ },
+ "Netsparker": {
+  "score": 1.77,
+  "confidence": 0.7
+ },
+ "Acunetix": {
+  "score": 2.34,
+  "confidence": 0.67
+ },
+ "w3af": {
+  "score": 1.83,
+  "confidence": 0.7
+ },
+ "Cain & Abel": {
+  "score": 2.32,
+  "confidence": 0.6
+ },
+ "Canvas": {
+  "score": 1.81,
+  "confidence": 0.68
+ },
+ "BloodHound": {
+  "score": 2.59,
+  "confidence": 0.65
+ },
+ "Responder": {
+  "score": 2.33,
+  "confidence": 0.66
+ },
+ "Subfinder": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "Reaver": {
+  "score": 1.95,
+  "confidence": 0.7
+ },
+ "commix": {
+  "score": 1.18,
+  "confidence": 0.76
+ },
+ "Rubeus": {
+  "score": 1.5,
+  "confidence": 0.67
+ },
+ "Recon-ng": {
+  "score": 1.84,
+  "confidence": 0.71
+ },
+ "Sliver": {
+  "score": 1.7,
+  "confidence": 0.69
+ },
+ "Gophish": {
+  "score": 2.23,
+  "confidence": 0.72
+ },
+ "Arachni": {
+  "score": 1.58,
+  "confidence": 0.66
+ },
+ "Skipfish": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "Wapiti": {
+  "score": 1.53,
+  "confidence": 0.69
+ },
+ "Covenant": {
+  "score": 1.31,
+  "confidence": 0.71
+ }
+}

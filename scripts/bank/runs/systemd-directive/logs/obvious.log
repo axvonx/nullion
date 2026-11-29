@@ -1,0 +1,29 @@
+--- haiku call, 25s, exit 0, prompt 5240 chars, stdout 2234 chars
+e"},
+  {"name": "OnCalendar", "aliases": ["OnCalendar="], "tier": "off-by-one"},
+  {"name": "Group", "aliases": ["Group="], "tier": "npe"},
+  {"name": "EnvironmentFile", "aliases": ["EnvironmentFile="], "tier": "npe"},
+  {"name": "StandardOutput", "aliases": ["StandardOutput="], "tier": "npe"},
+  {"name": "KillMode", "aliases": ["KillMode="], "tier": "npe"},
+  {"name": "TimeoutStopSec", "aliases": ["TimeoutStopSec="], "tier": "npe"},
+  {"name": "ProtectSystem", "aliases": ["ProtectSystem="], "tier": "npe"},
+  {"name": "ProtectHome", "aliases": ["ProtectHome="], "tier": "npe"},
+  {"name": "PrivateTmp", "aliases": ["PrivateTmp="], "tier": "npe"},
+  {"name": "NoNewPrivileges", "aliases": ["NoNewPrivileges="], "tier": "npe"},
+  {"name": "DynamicUser", "aliases": ["DynamicUser="], "tier": "npe"},
+  {"name": "MemoryMax", "aliases": ["MemoryMax=", "MemoryLimit"], "tier": "npe"},
+  {"name": "CPUQuota", "aliases": ["CPUQuota="], "tier": "npe"},
+  {"name": "TasksMax", "aliases": ["TasksMax="], "tier": "npe"},
+  {"name": "CPUWeight", "aliases": ["CPUWeight=", "CPUShares"], "tier": "npe"},
+  {"name": "SyslogIdentifier", "aliases": ["SyslogIdentifier="], "tier": "npe"},
+  {"name": "ReadWritePaths", "aliases": ["ReadWritePaths="], "tier": "npe"},
+  {"name": "Where", "aliases": ["Where="], "tier": "npe"},
+  {"name": "What", "aliases": ["What="], "tier": "npe"},
+  {"name": "PathExists", "aliases": ["PathExists="], "tier": "npe"},
+  {"name": "Accept", "aliases": ["Accept="], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py systemd-directive  [0s, exit 0]
+systemd-directive: 0 aliases, 18 new answers, 1 promoted from the Inbox
+

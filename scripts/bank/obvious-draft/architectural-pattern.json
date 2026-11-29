@@ -1,0 +1,70 @@
+[
+ {
+  "name": "MVC",
+  "aliases": [
+   "model view controller",
+   "model-view-controller"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Microservices",
+  "aliases": [
+   "microservice architecture",
+   "microservices architecture"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Layered architecture",
+  "aliases": [
+   "layered",
+   "n-tier architecture",
+   "three-tier architecture"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Client-server",
+  "aliases": [
+   "client server",
+   "client/server",
+   "client-server architecture"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Event-driven architecture",
+  "aliases": [
+   "event driven architecture",
+   "event-driven",
+   "EDA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Monolith",
+  "aliases": [
+   "monolithic architecture",
+   "monolithic"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Hexagonal architecture",
+  "aliases": [
+   "hexagonal",
+   "ports and adapters",
+   "ports & adapters"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CQRS",
+  "aliases": [
+   "command query responsibility segregation",
+   "command-query responsibility segregation"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,84 @@
+{
+ "heads": [
+  "algorithm",
+  "search",
+  "matching algorithm",
+  "string search",
+  "pattern search"
+ ],
+ "trees": [
+  "src/postgres",
+  "src/cpython",
+  "src/rust",
+  "src/llvm",
+  "src/redis",
+  "src/freebsd",
+  "src/illumos-gate",
+  "src/linux",
+  "src/openjdk",
+  "src/xnu",
+  "kernel"
+ ],
+ "wiki": [
+  "Category:String matching algorithms",
+  "Category:Algorithms on strings",
+  "Category:Hashing"
+ ],
+ "covers": {
+  "single-pattern": [
+   "Category:String matching algorithms",
+   "Category:Algorithms on strings",
+   "src/postgres",
+   "src/cpython",
+   "src/rust",
+   "src/llvm",
+   "src/freebsd"
+  ],
+  "multi-pattern": [
+   "Category:String matching algorithms",
+   "src/llvm",
+   "src/rust",
+   "src/redis"
+  ],
+  "hashing": [
+   "Category:String matching algorithms",
+   "Category:Hashing",
+   "src/postgres",
+   "src/cpython",
+   "src/redis"
+  ],
+  "bit-parallel": [
+   "Category:String matching algorithms",
+   "Category:Algorithms on strings",
+   "src/freebsd",
+   "src/illumos-gate",
+   "src/linux"
+  ],
+  "approximate": [
+   "Category:Algorithms on strings",
+   "Category:String matching algorithms",
+   "src/freebsd",
+   "src/illumos-gate",
+   "src/postgres"
+  ],
+  "index-based": [
+   "Category:Algorithms on strings",
+   "Category:String matching algorithms",
+   "src/redis",
+   "src/llvm",
+   "src/rust"
+  ],
+  "prefix-function": [
+   "Category:Algorithms on strings",
+   "Category:String matching algorithms",
+   "src/cpython",
+   "src/openjdk",
+   "src/xnu"
+  ]
+ },
+ "context": [
+  "pattern",
+  "substring",
+  "string"
+ ]
+}

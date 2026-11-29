@@ -1,0 +1,254 @@
+{
+ "debugger": [
+  {
+   "name": "gdb",
+   "aliases": [
+    "GNU Debugger"
+   ],
+   "judge": "off-by-one",
+   "evidence": "4 gnu debugger (kernel); GNU Debugger (Wikipedia)",
+   "why": "GNU source-level debugger"
+  },
+  {
+   "name": "lldb",
+   "aliases": [
+    "LLDB (debugger)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "LLDB (debugger) (Wikipedia Debuggers)",
+   "why": "LLVM source-level debugger"
+  },
+  {
+   "name": "pdb",
+   "aliases": [
+    "python debugger"
+   ],
+   "judge": "off-by-one",
+   "evidence": "4 python debugger (cpython)",
+   "why": "Python's built-in debugger"
+  },
+  {
+   "name": "rr",
+   "aliases": [
+    "Rr (debugging)"
+   ],
+   "judge": "race",
+   "evidence": "Rr (debugging) (Wikipedia Debuggers)",
+   "why": "record-and-replay reverse debugger"
+  },
+  {
+   "name": "WinDbg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "WinDbg (Wikipedia Debuggers)",
+   "why": "Windows kernel and user debugger"
+  },
+  {
+   "name": "x64dbg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "X64dbg (Wikipedia Debuggers)",
+   "why": "Windows binary debugger"
+  },
+  {
+   "name": "OllyDbg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "OllyDbg (Wikipedia Debuggers)",
+   "why": "classic x86 binary debugger"
+  },
+  {
+   "name": "SoftICE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SoftICE (Wikipedia Debuggers)",
+   "why": "classic Windows kernel-level debugger"
+  },
+  {
+   "name": "Turbo Debugger",
+   "aliases": [
+    "Borland Turbo Debugger"
+   ],
+   "judge": "leak",
+   "evidence": "Borland Turbo Debugger (Wikipedia Debuggers)",
+   "why": "historical DOS debugger"
+  },
+  {
+   "name": "DDD",
+   "aliases": [
+    "Data Display Debugger"
+   ],
+   "judge": "npe",
+   "evidence": "Data Display Debugger (Wikipedia Debuggers)",
+   "why": "graphical front end over gdb"
+  },
+  {
+   "name": "kgdb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KGDB (Wikipedia Debuggers); kgdb kernel debugger",
+   "why": "Linux kernel gdb-based debugger"
+  },
+  {
+   "name": "MacsBug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MacsBug (Wikipedia Debuggers)",
+   "why": "classic Mac OS low-level debugger"
+  },
+  {
+   "name": "Xdebug",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Xdebug (Wikipedia Debuggers)",
+   "why": "PHP debugger extension"
+  },
+  {
+   "name": "Allinea DDT",
+   "aliases": [
+    "Arm DDT"
+   ],
+   "judge": "race",
+   "evidence": "Arm DDT (Wikipedia Debuggers)",
+   "why": "parallel debugger, renamed Arm DDT"
+  },
+  {
+   "name": "mdb",
+   "aliases": [
+    "Modular Debugger"
+   ],
+   "judge": "race",
+   "evidence": "Modular Debugger (Wikipedia Debuggers)",
+   "why": "Solaris modular debugger"
+  },
+  {
+   "name": "Microsoft Script Debugger",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Microsoft Script Debugger (Wikipedia Debuggers)",
+   "why": "historical VBScript and JScript debugger"
+  },
+  {
+   "name": "Gdbserver",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gdbserver (Wikipedia Debuggers)",
+   "why": "remote gdb debugging stub"
+  },
+  {
+   "name": "Intel Debugger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intel Debugger (Wikipedia Debuggers)",
+   "why": "Intel's own debugger"
+  },
+  {
+   "name": "Jasik Debugger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jasik Debugger (Wikipedia Debuggers)",
+   "why": "obscure named debugger"
+  },
+  {
+   "name": "Jinx Debugger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jinx Debugger (Wikipedia Debuggers)",
+   "why": "obscure named debugger"
+  },
+  {
+   "name": "Remedy Debugger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Remedy Debugger (Wikipedia Debuggers)",
+   "why": "BMC Remedy application debugger"
+  },
+  {
+   "name": "RenderDoc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RenderDoc (Wikipedia Debuggers)",
+   "why": "graphics frame debugger"
+  },
+  {
+   "name": "SIMMON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIMMON (Wikipedia Debuggers)",
+   "why": "obscure named debugger"
+  },
+  {
+   "name": "UPS",
+   "aliases": [
+    "Ups (debugger)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ups (debugger) (Wikipedia Debuggers)",
+   "why": "Unix debugger, named by its initials"
+  },
+  {
+   "name": "FusionDebug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FusionDebug (Wikipedia Debuggers)",
+   "why": "ColdFusion debugger"
+  },
+  {
+   "name": "dbx",
+   "aliases": [
+    "Dbx (debugger)"
+   ],
+   "judge": "leak",
+   "evidence": "Dbx (debugger) (Wikipedia Debuggers)",
+   "why": "Unix source-level debugger"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "MacsBug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MacsBug (Wikipedia Debuggers)",
+   "why": "the obscure Mac pick everyone reaches for"
+  },
+  {
+   "name": "SoftICE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SoftICE (Wikipedia Debuggers)",
+   "why": "the retro kernel-debugger pick"
+  },
+  {
+   "name": "Turbo Debugger",
+   "aliases": [
+    "Borland Turbo Debugger"
+   ],
+   "judge": "leak",
+   "evidence": "Borland Turbo Debugger (Wikipedia Debuggers)",
+   "why": "the nostalgic DOS pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "SIMMON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIMMON (Wikipedia Debuggers)",
+   "why": "an unusually obscure named debugger"
+  },
+  {
+   "name": "Jasik Debugger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jasik Debugger (Wikipedia Debuggers)",
+   "why": "a rarely named historical debugger"
+  },
+  {
+   "name": "Jinx Debugger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jinx Debugger (Wikipedia Debuggers)",
+   "why": "a delightfully odd debugger name"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+drafted scripts/bank/scopes/numerical-root-finding-method.md (LLM draft: the owner vetoes)
+
+== pipeline numerical-root-finding-method: scripts/bank/pipeline.py numerical-root-finding-method
+[numerical-root-finding-method] plan: running...
+
+PIPELINE FAILED: gemini failed after 4 attempts: ValueError: listing {'repo': 'robol/MPSolve', 'path': 'src', 'type': 'file'} has only 1 entries: not a useful source
+!! numerical-root-finding-method: its plan's sources failed at plan (gemini failed after 4 attempts: ValueError: listing {'repo': 'robol/MPSolve', 'path': 'src', 'type': 'file'} has only 1 entries: not a useful source); redrafting the plan once
+
+== pipeline numerical-root-finding-method (new plan): scripts/bank/pipeline.py numerical-root-finding-method --from plan --force
+[numerical-root-finding-method] plan: running...
+[numerical-root-finding-method] plan: done in 38s
+[numerical-root-finding-method] harvest: running...
+[numerical-root-finding-method] harvest: done in 8s
+[numerical-root-finding-method] filter: running...
+  numerical-root-finding-method: batch-00.a: 27 kept
+  numerical-root-finding-method: batch-00.b: 27 kept
+[numerical-root-finding-method] filter: done in 55s
+[numerical-root-finding-method] compare: running...
+[numerical-root-finding-method] compare: done in 0s
+[numerical-root-finding-method] escalate: running...
+[numerical-root-finding-method] escalate: done in 0s
+[numerical-root-finding-method] merge: running...
+[numerical-root-finding-method] merge: done in 10s
+[numerical-root-finding-method] obvious: running...
+[numerical-root-finding-method] obvious: done in 19s
+[numerical-root-finding-method] recall: running...
+
+PIPELINE FAILED: haiku failed after 2 attempts: haiku exited 1: [15:55:04] You've hit your 5-hour limit · resets 8:10pm (America/Chicago) · out of usage credits
+!! numerical-root-finding-method: Claude usage limit; waiting until 20:10 (+2 min) for the reset
+
+== pipeline numerical-root-finding-method (new plan): scripts/bank/pipeline.py numerical-root-finding-method --from plan --force
+[numerical-root-finding-method] plan: running...
+[numerical-root-finding-method] plan: done in 1s
+[numerical-root-finding-method] harvest: running...
+[numerical-root-finding-method] harvest: done in 11s
+[numerical-root-finding-method] filter: running...
+  numerical-root-finding-method: batch-00.b: 0 kept
+  numerical-root-finding-method: batch-00.a: 2 kept
+[numerical-root-finding-method] filter: done in 36s
+[numerical-root-finding-method] compare: running...
+[numerical-root-finding-method] compare: done in 0s
+[numerical-root-finding-method] escalate: running...
+[numerical-root-finding-method] escalate: done in 18s
+[numerical-root-finding-method] merge: running...
+
+PIPELINE FAILED: `npm run bank:index` exited 1: ns-Traub" already appears at bank/data-graphics-algorithms/numerical-root-finding-method.md:11
+ ❯ enforce src/core/enforce.ts:3:20
+      1| /** Invariant check. A violation is a bug: throw loudly, never limp on…
+      2| export function enforce(cond: unknown, msg: string): asserts cond {
+      3|   if (!cond) throw new Error(`invariant violated: ${msg}`);
+       |                    ^
+      4| }
+      5|
+ ❯ claim src/data/bank-format.ts:122:5
+ ❯ parseBankFile src/data/bank-format.ts:152:49
+ ❯ src/data/bank-index.test.ts:12:46
+ ❯ src/data/bank-index.test.ts:12:27
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯

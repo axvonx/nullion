@@ -1,0 +1,59 @@
+{
+ "error": "`npm run bank:index` exited 1: ns-Traub\" already appears at bank/data-graphics-algorithms/numerical-root-finding-method.md:11\n \u276f enforce src/core/enforce.ts:3:20\n      1| /** Invariant check. A violation is a bug: throw loudly, never limp on\u2026\n      2| export function enforce(cond: unknown, msg: string): asserts cond {\n      3|   if (!cond) throw new Error(`invariant violated: ${msg}`);\n       |                    ^\n      4| }\n      5|\n \u276f claim src/data/bank-format.ts:122:5\n \u276f parseBankFile src/data/bank-format.ts:152:49\n \u276f src/data/bank-index.test.ts:12:46\n \u276f src/data/bank-index.test.ts:12:27\n\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af\u23af[1/1]\u23af",
+ "plan": {
+  "wiki": [
+   "Category:Routing protocols",
+   "Category:Ad hoc routing protocols",
+   "Category:Cisco protocols"
+  ],
+  "listings": [
+   {
+    "repo": "CZ-NIC/bird",
+    "path": "proto",
+    "type": "dir"
+   }
+  ],
+  "heads": [
+   "Protocol"
+  ],
+  "trees": [
+   "kernel",
+   "src/freebsd",
+   "src/linux"
+  ],
+  "covers": {
+   "Interior gateway protocols": [
+    "Category:Routing protocols",
+    "CZ-NIC/bird/proto",
+    "Category:Cisco protocols"
+   ],
+   "Exterior gateway protocols": [
+    "Category:Routing protocols",
+    "CZ-NIC/bird/proto"
+   ],
+   "Multicast routing": [
+    "Category:Routing protocols",
+    "kernel"
+   ],
+   "Ad hoc and mesh (MANET)": [
+    "Category:Ad hoc routing protocols",
+    "Category:Routing protocols"
+   ],
+   "Sensor and low-power networks": [
+    "Category:Ad hoc routing protocols",
+    "Category:Routing protocols"
+   ],
+   "Legacy and vendor stacks": [
+    "Category:Cisco protocols",
+    "Category:Routing protocols",
+    "src/freebsd"
+   ],
+   "Segment routing architectures, when named as routing": [
+    "Category:Routing protocols"
+   ]
+  },
+  "context": [
+   "routing"
+  ]
+ }
+}

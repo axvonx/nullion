@@ -1,0 +1,659 @@
+## source: kernel (head nouns: ratio, panic, limit, swappiness, syncookies, fastopen, forward, scope, sysrq, max)
+     2  SCTP_EVENT_PRIMITIVE_MAX
+     2  SCTP_EVENT_TIMEOUT_MAX
+     2  broader scope
+     2  global scope
+     2  apply limit
+     2  iterator forward
+     2  ETHTOOL_A_TSINFO_MAX
+     2  SOPASS_MAX
+     2  are within limit
+     2  ETHTOOL_A_FLOW_MAX
+     2  ETHTOOL_A_TSCONFIG_MAX
+     2  conditions limit
+     2  ETHTOOL_A_MM_MAX
+     2  ETHTOOL_A_PSE_MAX
+     2  ETHTOOL_A_C33_PSE_PW_LIMIT_MAX
+     2  ETHTOOL_MSG_KERNEL_MAX
+     2  PSAMPLE_ATTR_MAX
+     2  __ipv6_addr_src_scope
+     2  smaller scope
+     2  IPSTATS_MIB_MAX
+     2  DEVCONF_ACCEPT_RA_MIN_HOP_LIMIT
+     2  DEVCONF_MAX
+     2  IFLA_INET6_MAX
+     2  SEG6_ATTR_MAX
+     2  IFAL_MAX
+     2  SEG6_IPTUNNEL_MAX
+     2  icmp6_hop_limit
+     2  interface-local scope
+     2  small encapsulation limit
+     2  small hop limit
+     2  IFLA_GRE_ENCAP_LIMIT
+     2  IFLA_IPTUN_ENCAP_LIMIT
+     2  IPV6_TLV_TNL_ENCAP_LIMIT
+     2  ICMPV6_ERRMSG_MAX
+     2  desired limit
+     2  RPL_IPTUNNEL_MAX
+     2  ICMPV6_MSG_MAX
+     2  SEG6_LOCAL_CNT_MAX
+     2  SEG6_LOCAL_MAX
+     2  SEG6_LOCAL_BPF_PROG_MAX
+     2  SEG6_LOCAL_FLV_OP_MAX
+     2  SEG6_LOCAL_FLV_MAX
+     2  IOAM6_IPTUNNEL_FREQ_MAX
+     2  IOAM6_TRACE_DATA_SIZE_MAX
+     2  IOAM6_IPTUNNEL_MAX
+     2  IOAM6_IPTUNNEL_MODE_MAX
+     2  IP6T_SO_SET_MAX
+     2  IP6T_SO_GET_MAX
+     2  IEEE80211_TPE_PSD_NO_LIMIT
+     2  _MAX
+     2  specify max
+     2  sync_offset_clockdrift_max
+     2  mode limit
+     2  rdma_mr_max
+     2  RDS_MSG_RX_DGRAM_TRACE_MAX
+     2  i_max
+     2  frame_max
+     2  frame limit
+     2  mtu_max
+     2  IFLA_HSR_MAX
+     2  HSR_A_MAX
+     2  HSR_PROTOCOL_MAX
+     2  frame forward
+     2  OVS_CT_LIMIT_ATTR_MAX
+     2  OVS_CT_LIMIT_ATTR_ZONE_LIMIT
+     2  OVS_NAT_ATTR_PROTO_MAX
+     2  ct limit
+     2  OVS_CT_ATTR_MAX
+     2  ovs_zone_limit
+     2  OVS_NAT_ATTR_IP_MAX
+     2  conntrack limit
+     2  ovs_ct_limit
+     2  OVS_NAT_ATTR_MAX
+     2  OVS_NSH_KEY_ATTR_MAX
+     2  OVS_FRAG_TYPE_MAX
+     2  OVS_DEC_TTL_ATTR_MAX
+     2  OVS_ACTION_ATTR_MAX
+     2  OVS_TUNNEL_KEY_ATTR_MAX
+     2  OVS_USERSPACE_ATTR_MAX
+     2  OVS_SAMPLE_ATTR_MAX
+     2  OVS_VXLAN_EXT_MAX
+     2  OVS_PSAMPLE_ATTR_MAX
+     2  OVS_CHECK_PKT_LEN_ATTR_MAX
+     2  OVS_DP_ATTR_MAX
+     2  __OVS_FLOW_ATTR_MAX
+     2  OVS_VPORT_ATTR_MAX
+     2  OVS_PACKET_ATTR_MAX
+     2  OVS_FLOW_ATTR_MAX
+     2  OVS_METER_ATTR_MAX
+     2  OVS_BAND_ATTR_MAX
+     2  sys_sched_get_priority_max
+     2  PERF_FORMAT_MAX
+     2  PERF_RECORD_KSYMBOL_TYPE_MAX
+     2  PERF_TYPE_MAX
+     2  PERF_SAMPLE_BRANCH_MAX
+     2  PERF_COUNT_SW_MAX
+     2  PERF_SAMPLE_MAX
+     2  AUDIT_STATUS_BACKLOG_LIMIT
+     2  AUDIT_MESSAGE_TEXT_MAX
+     2  AUDIT_NLGRP_MAX
+     2  AUDIT_FAIL_PANIC
+     2  AUDIT_STATUS_RATE_LIMIT
+     2  backlog_limit
+     2  QUOTA_NL_A_MAX
+     2  disk limit
+     2  cache scope
+     2  full forward
+     2  preferred limit
+     2  QNX4_NAME_MAX
+     2  LINK_MAX
+     2  MINIX2_LINK_MAX
+     2  MINIX_LINK_MAX
+     2  receive forward
+     2  UART_DIV_MAX
+     2  __LINUX_MIB_MAX
+     2  DPLL_A_PIN_PHASE_ADJUST_MAX
+     2  DPLL_A_PIN_FREQUENCY_MAX
+     2  FUTEX_WAITV_MAX
+     2  ROBUST_LIST_LIMIT
+     2  BTRFS_VOL_NAME_MAX
+     2  BTRFS_PATH_NAME_MAX
+     2  BTRFS_INO_LOOKUP_PATH_MAX
+     2  BTRFS_IOC_QGROUP_LIMIT
+     2  btrfs_qgroup_limit
+     2  BTRFS_INO_LOOKUP_USER_PATH_MAX
+     2  scale max
+     2  MNT_NS_INO_SPECIAL_MAX
+     2  seg_max
+     2  BTF_KIND_MAX
+     2  OPAL_KEY_MAX
+     2  MRT6_MAX
+     2  ttl limit
+     2  V4L2_AV1_NUM_PLANES_MAX
+     2  upscaling ratio
+     2  V4L2_AV1_SEG_LVL_MAX
+     2  V4L2_VP9_SEG_LVL_MAX
+     2  V4L2_HEVC_DPB_ENTRIES_NUM_MAX
+     2  V4L2_AV1_CDEF_MAX
+     2  EDD_MBR_SIG_MAX
+     2  PR_KEYS_MAX
+     2  DMA_MAP_BENCH_MODE_MAX
+     2  CUSE_INIT_INFO_MAX
+     2  set resource limit
+     2  P_max
+     2  time max
+     2  channel limit
+     2  cpu_delay_max
+     2  delay max
+     2  __TASKSTATS_CMD_MAX
+     2  blkio_delay_max
+     2  irq_delay_max
+     2  swapin_delay_max
+     2  compact_delay_max
+     2  thrashing_delay_max
+     2  freepages_delay_max
+     2  wpcopy_delay_max
+     2  qu_limit
+     2  qb_limit
+     2  command duration limit
+     2  jitter limit
+     2  stability limit
+     2  NTP_PHASE_LIMIT
+     2  time between forward
+     2  between forward
+     2  KVM_STATS_TYPE_MAX
+     2  KVM_STATS_BASE_MAX
+     2  KVM_STATS_UNIT_MAX
+     2  KVM_S390_SKEYS_MAX
+     2  retrieve current limit
+     2  adjusting limit
+     2  FB_MAX
+     2  PR_SCHED_CORE_MAX
+     2  NFSD_A_VERSION_MAX
+     2  NFSD_A_SOCK_MAX
+     2  safety limit
+     2  RDB_ALLOCATION_LIMIT
+     2  SCHED_FLAG_UTIL_CLAMP_MAX
+     2  PARPORT_MAX
+     2  NILFS_LINK_MAX
+     2  s_c_block_max
+     2  NILFS_MOUNT_ERRORS_PANIC
+     2  EV_MAX
+     2  UINT32_MAX
+     2  MPOL_MAX
+     2  backwards forward
+     2  Y_MAX
+     2  values max
+     2  disables limit
+     2  F2FS_IOPRIO_MAX
+     2  saturation limit
+     2  BTN_FORWARD
+     2  KEY_ASPECT_RATIO
+     2  KEY_FORWARD
+     2  USER_EVENT_REG_MAX
+     2  SEEK_MAX
+     2  both forward
+     2  second limit
+     2  BTRFS_FT_MAX
+     2  theoretical limit
+     2  tseg1_max
+     2  brp_max
+     2  tseg2_max
+     2  sjw_max
+     2  type forward
+     2  frequency_max
+     2  aspect_ratio
+     2  current aspect ratio
+     2  VIDEO_FAST_FORWARD
+     2  increase max
+     2  maxpacket_limit
+     2  UVC_GET_MAX
+     2  reasonable max
+     2  CIFS_GENL_ATTR_MAX
+     2  g ratio
+     2  different panic
+     2  device scope
+     2  base limit
+     2  KVM_TDX_CMD_NR_MAX
+     2  bios limit
+     2  initrd_addr_max
+     2  buf max
+     2  IO_SPACE_LIMIT
+     2  pool limit
+     2  long long limit
+     2  previous limit
+     2  __fprop_add_percpu_max
+     2  left max
+     2  right max
+     2  ZSTD_WINDOWLOG_MAX
+     2  different affinity scope
+     2  user-specified limit
+     2  XBC_KEYLEN_MAX
+     2  search scope
+     2  s_max
+     2  static int limit
+     2  searching forward
+     2  but max
+     2  node max
+     2  prev_max
+     2  r_max
+     2  folio refcount limit
+     2  PTVAL_STR_MAX
+     2  int swappiness
+     2  MIN_SWAPPINESS
+     2  memalloc scope
+     2  RES_LIMIT
+     2  hierarchical_memsw_limit
+     2  vm_swappiness
+     2  hierarchical_memory_limit
+     2  iterate forward
+     2  SHMEM_QUOTA_MAX_SPC_LIMIT
+     2  global quota limit
+     2  SHMEM_QUOTA_MAX_INO_LIMIT
+     2  vm_commit_limit
+     2  scanning forward
+     2  STACK_TOP_MAX
+     2  reserve max
+     2  where limit
+     2  sysctl_min_unmapped_ratio
+     2  defined limit
+     2  swap limit
+     2  active ratio
+     2  sysctl_min_slab_ratio
+     2  long long max
+     2  bdi_min_ratio
+     2  min_ratio
+     2  strict_limit
+     2  bdi_set_strict_limit
+     2  bdi_set_min_ratio
+     2  REFCOUNT_MAX
+     2  throttling limit
+     2  control scope
+     2  per-node dirty limit
+     2  return ratio
+     2  limits max
+     2  dirty_limit
+     2  dirty ratio
+     2  counters limit
+     2  page_limit
+     2  mem_cgroup_get_max
+     2  pageset_high_max
+     2  ignore limit
+     2  mlock limit
+     2  old limit
+     2  pidns_memfd_noexec_scope
+     2  zone ratio
+     2  auto_movable_ratio
+     2  kernel ratio
+     2  memsw limit
+     2  memory size ratio
+     2  maximum size limit
+     2  size ratio
+     2  active memory ratio
+     2  via sysrq
+     2  file-max limit
+     2  sysctl_nr_open_max
+     2  various limit
+     2  hard_limit
+     2  soft_limit
+     2  nproc limit
+     2  core_pipe_limit
+     2  core_file_note_size_limit
+     2  initial limit
+     2  standard limit
+     2  shrink request scope
+     2  SIMPLE_TRANSACTION_LIMIT
+     2  BINFMT_MISC_INTERP_NAME_MAX
+     2  lfs limit
+     2  unit_max
+     2  CHRDEV_MAJOR_MAX
+     2  file offset limit
+     2  age_limit
+     2  always move forward
+     2  seek forward
+     2  XFS_LOWSP_MAX
+     2  key max
+     2  handler limit
+     2  xfs_get_atomic_write_max
+     2  enforcement limit
+     2  XFSLABEL_MAX
+     2  XFS_ERRTAG_MAX
+     2  qi_expiry_max
+     2  past max
+     2  rolling forward
+     2  set_limit
+     2  xfs_calc_group_awu_align_max
+     2  larger than max
+     2  set default limit
+     2  log forward
+     2  log moving forward
+     2  zones limit
+     2  record forward
+     2  set forward
+     2  but forward
+     2  jumping forward
+     2  physical limit
+     2  exceed physical limit
+     2  zero limit
+     2  XFS_ATTR_SF_ENTSIZE_MAX
+     2  tail moving forward
+     2  BLKDEV_MAJOR_MAX
+     2  btrfs_workqueue_set_max
+     2  BTRFS_SPACE_INFO_SUB_GROUP_MAX
+     2  btrfs_panic
+     2  btrfs_backref_panic
+     2  kbps_limit
+     2  scrub_speed_max
+     2  up limit
+     2  bps_limit
+     2  QGROUP_LIMIT
+     2  devs_max
+     2  put limit
+     2  FLUSH_LIMIT
+     2  search_forward
+     2  artificially limit
+     2  existing limit
+     2  known max
+     2  clear limit
+     2  inherit limit
+     2  xarray index limit
+     2  index limit
+     2  hit max
+     2  strict limit
+     2  result panic
+     2  increased limit
+     2  grow max
+     2  Opt_errors_panic
+     2  p_name_max
+     2  p_link_max
+     2  EXT2_LINK_MAX
+     2  space_limit
+     2  server scope
+     2  chars max
+     2  nfs41_server_scope
+     2  time_max
+     2  UNICODE_MAX
+     2  latency_max
+     2  METRIC_MAX
+     2  caps_use_max
+     2  i_hold_caps_max
+     2  file_max
+     2  CEPH_NOHASH_NAME_MAX
+     2  FAULT_MAX
+     2  disable_roll_forward
+     2  node_limit
+     2  F2FS_LINK_MAX
+     2  dirty_nats_ratio
+     2  valid_thresh_ratio
+     2  candidate_ratio
+     2  F2FS_IPU_MAX
+     2  fuse_max_pages_limit
+     2  FUSE_NAME_MAX
+     2  EXFAT_ERRORS_PANIC
+     2  fs panic
+     2  sector limit
+     2  block tree limit
+     2  zone_max
+     2  gfs2_xattr_handlers_max
+     2  GFS2_FS_FORMAT_MAX
+     2  system scope
+     2  whether max
+     2  EXT4_EXTRA_TIMESTAMP_MAX
+     2  EXT4_NON_EXTRA_TIMESTAMP_MAX
+     2  root limit
+     2  dx_node_limit
+     2  dx_set_limit
+     2  dx_get_limit
+     2  dx_root_limit
+     2  lu max
+     2  bit_max
+     2  ext4_grpblk_t max
+     2  s_mb_prefetch_limit
+     2  EXT4_XATTR_REFCOUNT_MAX
+     2  sra_exceeded_retry_limit
+     2  EXT4_MMP_SEQ_MAX
+     2  EXT4_LABEL_MAX
+     2  total max
+     2  entry forward
+     2  pass max
+     2  llu max
+     2  ext4_fc_snap_stats_update_max
+     2  reach max
+     2  ra_max
+     2  log panic
+     2  whether panic
+     2  NLM_OFFSET_MAX
+     2  cnid exceeds limit
+     2  changes limit
+     2  count exceeds limit
+     2  redirect_max
+     2  my copy limit
+     2  ksmbd_set_fd_limit
+     2  smb_direct_receive_credit_max
+     2  receive_credit_max
+     2  smbd_receive_credit_max
+     2  off limit
+     2  out limit
+     2  read_limit
+     2  caching limit
+     2  sector_t limit
+     2  FAT_ERRORS_PANIC
+     2  places limit
+     2  idx_limit
+     2  resctrl_rmid_realloc_limit
+     2  ctrl_scope
+     2  l3 scope
+     2  io forward
+     2  us limit
+     2  travel forward
+     2  GROUP_NAME_MAX
+     2  O2NM_FENCE_PANIC
+     2  kexec_load_limit_panic
+     2  ngroups_max
+     2  set_userns_rlimit_max
+     2  tunable limit
+     2  cpu_limit
+     2  memfd_noexec_scope
+     2  oops_limit
+     2  kgdb_panic
+     2  run panic
+     2  nmi_panic
+     2  platforms panic
+     2  cpus panic
+     2  should we panic
+     2  CONFIG_BOOTPARAM_HUNG_TASK_PANIC
+     2  audit_backlog_limit
+     2  default scope
+     2  CONFIG_BOOTPARAM_WQ_STALL_PANIC
+     2  concurrency limit
+     2  triggers panic
+     2  latency qos limit
+     2  cpu_latency_qos_limit
+     2  cpu_wakeup_latency_qos_limit
+     2  function scope
+     2  used panic
+     2  TRACING_MAP_VARS_MAX
+     2  TRACING_MAP_KEYS_MAX
+     2  TRACING_MAP_FIELDS_MAX
+     2  SYNTH_FIELDS_MAX
+     2  STR_VAR_LEN_MAX
+     2  sure max
+     2  SYSCALL_FAULT_USER_MAX
+     2  shrink max
+     2  exceeds current max
+     2  head page forward
+     2  page forward
+     2  tail page forward
+     2  echo panic
+     2  hwirq_max
+     2  set up max
+     2  sched_domain_level_max
+     2  llc_max
+     2  newidle_ratio
+     2  util_max
+     2  block_max
+     2  sleep_max
+     2  wait_max
+     2  capped limit
+     2  local max
+     2  CGROUP_WEIGHT_MAX
+     2  exec_max
+     2  slice_max
+     2  task_rlimit_max
+     2  keep max
+     2  reasonable forward
+     2  whose limit
+     2  task limit
+     2  stringent limit
+     2  kmemcg limit
+     2  pid limit
+     2  TIMEKEEPERS_MAX
+     2  CPUCLOCK_MAX
+     2  them forward
+     2  timer_forward
+     2  time forward
+     2  KTIME_SEC_MAX
+     2  gp_async_max
+     2  during forward
+     2  grace-period forward
+     2  impose limit
+     2  grace period forward
+     2  gp_max
+     2  ARCH_LOW_ADDRESS_LIMIT
+     2  phys_limit
+     2  bus limit
+     2  address limit
+     2  perf_output_begin_forward
+     2  occur during panic
+     2  messages panic
+     2  respectively panic
+     2  reg_s32_max
+     2  reg_u32_max
+     2  bpf_arch_uaddress_limit
+     2  alu_limit
+     2  bpf_prog_stack_limit
+     2  segments limit
+     2  scaled_max
+     2  writeback limit
+     2  actually limit
+     2  values limit
+     2  ensuring forward
+     2  throttle limit
+     2  back_seek_max
+     2  brought forward
+     2  also forward
+     2  provide forward
+     2  charge control limit
+     2  input voltage limit
+     2  regulator_set_current_limit
+     2  where current limit
+     2  operating limit
+     2  rlimit_memlock limit
+     2  supported limit
+     2  noise max
+     2  aval max
+     2  cpu aval max
+     2  about limit
+     2  OpenMAX
+     2  event_max
+     2  state_max
+     2  subdirectory limit
+     2  per-instance limit
+     2  store panic
+     2  calling panic
+     2  performance limit
+     2  fan_max
+     2  ram limit
+     2  upon panic
+     2  generate panic
+     2  running panic
+     2  available ram limit
+     2  end panic
+     2  kfence limit
+     2  unknown_nmi_panic
+     2  default affinity scope
+     2  dumped panic
+     2  configured resource limit
+     2  mechanism limit
+     2  specifies limit
+     2  within certain limit
+     2  minnowboard max
+     2  support limit
+     2  wants limit
+     2  user namespace limit
+     2  namespace limit
+     2  immediate panic
+     2  into limit
+     2  run time limit
+     2  show limit
+     2  show max
+     2  enforces limit
+     2  filters limit
+     2  character limit
+     2  at panic
+     2  high ratio
+     2  charging ratio
+     2  bdf_max
+     2  band limit
+     2  cross-domain scope
+     2  fanX_max
+     2  practical limit
+     2  hysteresis limit
+     2  powerX_max
+     2  VIN_OV_FAULT_LIMIT
+     2  VIN_UV_FAULT_LIMIT
+     2  currX_max
+     2  implement limit
+     2  hot temperature limit
+     2  fan1_max
+     2  undervoltage warning limit
+     2  input limit
+     2  humidity1_max
+     2  built-in limit
+     2  power1_max_alarm power max
+     2  min alarm limit
+     2  bus voltage max
+     2  crit alarm limit
+     2  power max
+     2  power1_max power max
+     2  in3_max
+     2  temperature critical max
+     2  measurement limit
+     2  power1_cap_max
+     2  curr4_max
+     2  cpu max
+     2  could max
+     2  burst transfers max
+     2  transfers max
+     2  burst max
+     2  allowed limit
+     2  available power limit
+     2  switch forward
+     2  integer limit
+     2  socket limit
+     2  resources limit
+     2  verify bandwidth limit
+     2  locking scope
+     2  are panic
+     2  noise ratio
+     2  mperf frequency ratio
+     2  frequency ratio
+     2  sum_t max
+     2  task_uclamp_max
+     2  segment limit
+     2  storage limit
+     2  none scope
+     2  uframe_periodic_max
+     2  there are limit
+     2  SVE_VL_MAX
+     2  you forward
+     2  py affinity scope
+     2  lower size limit
+     2  in_voltage_oversampling_ratio
+     2  current oversampling ratio
+     2  peak current limit
+     2  hours max
+     2  guide_sysrq
+## source: src/linux (head nouns: ratio, panic, limit, swappiness, syncookies, fastopen, forward, scope, sysrq, max)

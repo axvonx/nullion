@@ -1,0 +1,161 @@
+{
+ "id": "x86-cpu-feature-flag",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T21:32:28+00:00",
+   "seconds": 49,
+   "finished": "2026-11-28T21:33:17+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T21:33:17+00:00",
+   "seconds": 9,
+   "finished": "2026-11-28T21:33:26+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T21:33:26+00:00",
+   "seconds": 91,
+   "finished": "2026-11-28T21:34:57+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T21:34:57+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:34:57+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T21:34:57+00:00",
+   "seconds": 41,
+   "finished": "2026-11-28T21:35:38+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T21:35:38+00:00",
+   "seconds": 15,
+   "finished": "2026-11-28T21:35:53+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T21:35:53+00:00",
+   "seconds": 27,
+   "finished": "2026-11-28T21:36:20+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T21:37:24+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:37:24+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T21:37:24+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:37:24+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T21:37:24+00:00",
+   "seconds": 26,
+   "finished": "2026-11-28T21:37:50+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T21:37:50+00:00",
+   "seconds": 22,
+   "finished": "2026-11-28T21:38:12+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T21:38:12+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:38:12+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 33, pass B kept 37 of 932 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "13/13 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "61/61 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/x86-cpu-feature-flag-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "57/75 answers have a verified link (76%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/x86-cpu-feature-flag.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (PSE-36; 3DNow!, XOP, TXT): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/x86-cpu-feature-flag.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 932,
+  "summary": "x86-cpu-feature-flag: 922 mined lines from 10 sources -> 1 batches in scripts/bank/mined/x86-cpu-feature-flag"
+ },
+ "filter": [
+  "batch-00.a: 33 kept",
+  "batch-00.b: 37 kept"
+ ],
+ "compare": "x86-cpu-feature-flag: 31 agreed, 7 disputed (18%) across 1 batches",
+ "escalate": "7 disputes -> 7 kept (2 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "PSE-36",
+  "womm": [
+   "3DNow!",
+   "XOP",
+   "TXT"
+  ]
+ },
+ "merge": "36 tiered answers, 3 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "x86-cpu-feature-flag: 3 aliases, 6 new answers, 1 promoted from the Inbox",
+ "recall": {
+  "playable": 61,
+  "real": 61,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/x86-cpu-feature-flag-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "57/75 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 4}",
+  "0 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/x86-cpu-feature-flag.md"
+}

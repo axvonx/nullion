@@ -1,0 +1,107 @@
+[
+ {
+  "name": "AGX Dynamics",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Simbody",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Brax",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Project Chrono",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Havok Cloth",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ode4j",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RealFlow",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Box3D",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Genesis",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mantaflow",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Physac",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Box2D",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Havok",
+  "aliases": [
+   "Havok Physics",
+   "Havok Engine"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "OE-Cake!",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Simulation Open Framework Architecture",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LiquidFun",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Rapier",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "p2.js",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Farseer Physics",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cannon.js",
+  "aliases": [
+   "cannon-es"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

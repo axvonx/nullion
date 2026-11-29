@@ -1,0 +1,52 @@
+drafted scripts/bank/scopes/string-matching-algorithm.md (LLM draft: the owner vetoes)
+
+== pipeline string-matching-algorithm: scripts/bank/pipeline.py string-matching-algorithm
+[string-matching-algorithm] plan: running...
+[string-matching-algorithm] plan: done in 20s
+[string-matching-algorithm] harvest: running...
+[string-matching-algorithm] harvest: done in 14s
+[string-matching-algorithm] filter: running...
+  string-matching-algorithm: batch-00.b: 14 kept
+  string-matching-algorithm: batch-00.a: 14 kept
+[string-matching-algorithm] filter: done in 51s
+[string-matching-algorithm] compare: running...
+[string-matching-algorithm] compare: done in 0s
+[string-matching-algorithm] escalate: running...
+[string-matching-algorithm] escalate: done in 0s
+[string-matching-algorithm] merge: running...
+[string-matching-algorithm] merge: done in 12s
+[string-matching-algorithm] obvious: running...
+[string-matching-algorithm] obvious: done in 8s
+[string-matching-algorithm] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 14/58 real probe answers playable (24%); 2 Inbox-only, 42 added to the Inbox; misses: BNDM, Backward DAWG Matching, Quick Search, Wu-Manber, Shift-And, Shift-Or, Myers bit-vector algorithm, Z-algorithm, Burrows-Wheeler search, Wu-Manber k-errors, Bitap with errors, McCreight ... (design/recall/string-matching-algorithm-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! string-matching-algorithm: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox string-matching-algorithm: scripts/bank/promote-inbox.py string-matching-algorithm
+string-matching-algorithm: 45 promoted
+45 Inbox lines promoted
+
+== pipeline string-matching-algorithm (from recall): scripts/bank/pipeline.py string-matching-algorithm --from recall
+[string-matching-algorithm] plan: done (skipped)
+[string-matching-algorithm] harvest: done (skipped)
+[string-matching-algorithm] filter: done (skipped)
+[string-matching-algorithm] compare: done (skipped)
+[string-matching-algorithm] escalate: done (skipped)
+[string-matching-algorithm] merge: done (skipped)
+[string-matching-algorithm] obvious: done (skipped)
+[string-matching-algorithm] recall: running...
+[string-matching-algorithm] recall: done in 10s
+[string-matching-algorithm] dupes: running...
+[string-matching-algorithm] dupes: done in 0s
+[string-matching-algorithm] links: running...
+[string-matching-algorithm] links: done in 22s
+[string-matching-algorithm] precision: running...
+[string-matching-algorithm] precision: done in 28s
+[string-matching-algorithm] report: running...
+[string-matching-algorithm] report: done in 0s
+[string-matching-algorithm] COMPLETE (still status: draft). Report: bank/reports/string-matching-algorithm.md
+[string-matching-algorithm] NEEDS A LOOK: duplicates: 1 likely duplicate pairs: 'Galil-Seiferas algorithm' duplicates 'Galil-Seiferas'
+[string-matching-algorithm] NEEDS A LOOK: link coverage: 21/59 answers have a verified link (36%); prompt link yes
+[string-matching-algorithm] NEEDS A LOOK: scripts/bank/plans/string-matching-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[string-matching-algorithm] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Zhu-Takaoka; Bitap, Boyer-Moore-Horspool, Two-way string-matching): the owner vets them
+[string-matching-algorithm] NEEDS A LOOK: scripts/bank/obvious-draft/string-matching-algorithm.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

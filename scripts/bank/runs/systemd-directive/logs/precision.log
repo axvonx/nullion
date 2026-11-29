@@ -1,0 +1,11 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py systemd-directive sample  [0s, exit 0]
+systemd-directive: sampled 20 of 308 unconfirmed answers -> scripts/bank/mined/systemd-directive/sample.json
+
+--- haiku call, 21s, exit 0, prompt 6777 chars, stdout 2846 chars
+eventExitStatus": {"member": true, "tier_ok": false, "why": "Real systemd.service key, but it is commonly used by sysadmins, so Heisenbug is too deep. Race condition or Memory leak fits better."}, "PassCredentials": {"member": true, "tier_ok": true, "why": "Real systemd.socket key; specialist tier fits."}, "AccuracySec": {"member": true, "tier_ok": true, "why": "Real systemd.timer key; systems-level tier fits."}, "What": {"member": true, "tier_ok": true, "why": "Real systemd.mount key (What=). The word is common English, which is a collision risk, but as a directive name it counts."}, "ConditionCPUFeature": {"member": true, "tier_ok": true, "why": "Real Condition* key in systemd.unit; deep tier fits."}, "Also": {"member": true, "tier_ok": true, "why": "Real [Install] key (Also=). Common English word, but it names a directive. NPE fits."}, "AssertOSRelease": {"member": false, "tier_ok": false, "why": "I can't confirm an Assert* key with this name exists in systemd.unit. Unsure, so not a member."}, "TimeoutStopFailureMode": {"member": true, "tier_ok": true, "why": "Real systemd.service key (added in v246); deep tier fits."}, "Tags": {"member": false, "tier_ok": false, "why": "I can't confirm a unit-file Tags= key in any systemd.* page. Generic word, unsure it exists."}, "ExecStopPre": {"member": true, "tier_ok": true, "why": "Real systemd.service key; common enough for NPE."}, "SloppyOptions": {"member": true, "tier_ok": true, "why": "Real systemd.mount key; deep tier fits."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py systemd-directive score  [0s, exit 1]
+systemd-directive: precision 80% (16/20), tier ok 15/20
+systemd-directive: below 90%; fix the source plan or the filter before approving
+

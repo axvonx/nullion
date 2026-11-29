@@ -1,0 +1,19 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py ci-service sample  [0s, exit 0]
+ci-service: sampled 20 of 58 unconfirmed answers -> scripts/bank/mined/ci-service/sample.json
+
+--- haiku call, 22s, exit 0, prompt 6453 chars, stdout 4025 chars
+e, "why": "CI feature under Gitea's own product name, which the scope counts under platform-built CI. Heisenbug is deep but plausible for a niche forge feature."},
+  "Tekton": {"member": true, "tier_ok": true, "why": "Kubernetes-native CI pipeline framework, named in the scope. Race condition matches the scope example."},
+  "Bamboo": {"member": true, "tier_ok": true, "why": "Atlassian self-hosted CI server, named in the scope. Null pointer exception matches the scope example."},
+  "Solano CI": {"member": true, "tier_ok": true, "why": "Hosted CI service, now defunct, which the scope's historical CI servers cover. Heisenbug is plausible for an obscure, discontinued service."},
+  "Heroku CI": {"member": true, "tier_ok": true, "why": "Cloud CI feature under its own product name, which the scope lists under cloud build services. Race condition is a reasonable tier for a niche feature."},
+  "Zuul": {"member": true, "tier_ok": true, "why": "OpenStack gating and CI system, named in the scope. Heisenbug matches the scope example."},
+  "Azure Pipelines": {"member": true, "tier_ok": true, "why": "Microsoft's CI and CD service under its own product name, named in the scope. Null pointer exception matches the scope example. 'Azure DevOps Pipelines' is the product's former name and is a valid alias."},
+  "AppVeyor": {"member": true, "tier_ok": true, "why": "Hosted CI service for Windows builds, named in the scope's mobile and app CI sub-kind. Memory leak matches the scope example."}
+}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py ci-service score  [0s, exit 0]
+ci-service: precision 100% (20/20), tier ok 18/20
+

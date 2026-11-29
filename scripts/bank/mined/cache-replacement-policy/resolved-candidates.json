@@ -1,0 +1,32 @@
+{
+  "cache-replacement-policy": [
+    {"name": "LRU", "aliases": ["Least Recently Used", "lru_cache"], "judge": "off-by-one", "why": "textbook recency rule; scope In (plain binding such as functools.lru_cache counts as LRU)"},
+    {"name": "MRU", "aliases": [], "judge": "off-by-one", "why": "named recency rule, most-recently-used evicted; scope Recency sub-kind"},
+    {"name": "LFU", "aliases": ["Least Frequently Used"], "judge": "off-by-one", "why": "named frequency rule; scope Frequency sub-kind"},
+    {"name": "FIFO", "aliases": ["First In First Out"], "judge": "off-by-one", "why": "named queue rule; scope Queue and sweep sub-kind"},
+    {"name": "Random replacement", "aliases": [], "judge": "off-by-one", "why": "named baseline eviction rule; scope examples place it at off-by-one"},
+    {"name": "CLOCK", "aliases": [], "judge": "npe", "why": "ring-buffer second chance in OS page caches; scope Queue and sweep, and an In kernel design with its own name"},
+    {"name": "ARC", "aliases": ["Adaptive Replacement Cache"], "judge": "npe", "why": "named adaptive hybrid; scope Scan-resistant and adaptive"},
+    {"name": "SLRU", "aliases": ["Segmented LRU"], "judge": "npe", "why": "named segmented recency policy; scope Scan-resistant and adaptive"},
+    {"name": "Tree-PLRU", "aliases": ["Tree pseudo-LRU"], "judge": "npe", "why": "CPU approximation of LRU; scope Recency names tree-PLRU explicitly"},
+    {"name": "NRU", "aliases": ["Not Recently Used"], "judge": "leak", "why": "named one-bit recency approximation; scope Recency sub-kind"},
+    {"name": "LRU-K", "aliases": [], "judge": "leak", "why": "named K-reference recency policy from the literature; scope examples place it at leak"},
+    {"name": "CLOCK-Pro", "aliases": ["CLOCK Pro"], "judge": "leak", "why": "named CLOCK variant; scope Scan-resistant and adaptive names it"},
+    {"name": "TinyLFU", "aliases": ["Tiny LFU"], "judge": "leak", "why": "named admission-gated policy; scope Admission-gated sub-kind"},
+    {"name": "W-TinyLFU", "aliases": ["Window TinyLFU"], "judge": "leak", "why": "policy used by the Caffeine library; scope names it, and the library itself does not count"},
+    {"name": "SRRIP", "aliases": ["Static RRIP"], "judge": "leak", "why": "named hardware re-reference policy; scope Hardware re-reference sub-kind"},
+    {"name": "LIRS", "aliases": ["Low Inter-reference Recency Set"], "judge": "race", "why": "named scan-resistant hybrid; scope Scan-resistant and adaptive names it"},
+    {"name": "CAR", "aliases": ["Clock with Adaptive Replacement"], "judge": "race", "why": "named CLOCK-based adaptive policy; scope Scan-resistant and adaptive names it"},
+    {"name": "LRFU", "aliases": [], "judge": "race", "why": "named recency and frequency combination; scope Frequency sub-kind names it"},
+    {"name": "MQ", "aliases": ["Multi-Queue"], "judge": "race", "why": "named multi-queue policy for second-level caches; scope names it"},
+    {"name": "SIEVE", "aliases": [], "judge": "race", "why": "named queue-based policy; scope names it"},
+    {"name": "MGLRU", "aliases": ["Multi-Gen LRU"], "judge": "race", "why": "named Linux kernel page-reclaim design; scope In names it explicitly"},
+    {"name": "GreedyDual-Size", "aliases": [], "judge": "heisenbug", "why": "named size-aware cost policy; scope Size and cost aware sub-kind"},
+    {"name": "GDSF", "aliases": [], "judge": "heisenbug", "why": "named frequency-size web-proxy policy; scope Size and cost aware names it"},
+    {"name": "LeCaR", "aliases": [], "judge": "heisenbug", "why": "named learned adaptive policy; scope Learned or statistical names it"},
+    {"name": "LHD", "aliases": ["Least Hit Density"], "judge": "heisenbug", "why": "named hit-density statistical policy; scope Learned or statistical names it"},
+    {"name": "Hyperbolic caching", "aliases": [], "judge": "heisenbug", "why": "named sampling-based statistical policy; scope Learned or statistical names it"},
+    {"name": "BRRIP", "aliases": ["Bimodal RRIP"], "judge": "heisenbug", "why": "named hardware re-reference policy; scope Hardware re-reference sub-kind"},
+    {"name": "DRRIP", "aliases": ["Dynamic RRIP"], "judge": "heisenbug", "why": "named set-dueling hardware policy; scope Hardware re-reference sub-kind"}
+  ]
+}

@@ -1,0 +1,509 @@
+[
+ {
+  "name": "Pascal",
+  "aliases": [
+   "Pascal architecture"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "common"
+ },
+ {
+  "name": "Turing",
+  "aliases": [
+   "Turing architecture"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "common"
+ },
+ {
+  "name": "Ampere",
+  "aliases": [
+   "Ampere architecture"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "common"
+ },
+ {
+  "name": "Maxwell",
+  "aliases": [
+   "Maxwell 2",
+   "Maxwell 1"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "common"
+ },
+ {
+  "name": "Kepler",
+  "aliases": [
+   "Kepler architecture"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "common"
+ },
+ {
+  "name": "Fermi",
+  "aliases": [
+   "Fermi architecture"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "common"
+ },
+ {
+  "name": "Volta",
+  "aliases": [
+   "Volta architecture"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "common"
+ },
+ {
+  "name": "Hopper",
+  "aliases": [
+   "Hopper architecture"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "common"
+ },
+ {
+  "name": "Blackwell",
+  "aliases": [
+   "Blackwell architecture"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "common"
+ },
+ {
+  "name": "Ada Lovelace",
+  "aliases": [
+   "Ada",
+   "Lovelace"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "common"
+ },
+ {
+  "name": "Tesla",
+  "aliases": [
+   "Tesla architecture"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "common"
+ },
+ {
+  "name": "GCN",
+  "aliases": [
+   "Graphics Core Next"
+  ],
+  "sub_kind": "AMD consumer and compute",
+  "depth": "common"
+ },
+ {
+  "name": "RDNA",
+  "aliases": [
+   "RDNA architecture",
+   "RDNA 2",
+   "RDNA 3",
+   "RDNA 4"
+  ],
+  "sub_kind": "AMD consumer and compute",
+  "depth": "common"
+ },
+ {
+  "name": "Vega",
+  "aliases": [
+   "Vega architecture"
+  ],
+  "sub_kind": "AMD consumer and compute",
+  "depth": "common"
+ },
+ {
+  "name": "Navi",
+  "aliases": [
+   "RDNA Navi"
+  ],
+  "sub_kind": "AMD consumer and compute",
+  "depth": "common"
+ },
+ {
+  "name": "Polaris",
+  "aliases": [
+   "Polaris architecture"
+  ],
+  "sub_kind": "AMD consumer and compute",
+  "depth": "mid"
+ },
+ {
+  "name": "CDNA",
+  "aliases": [
+   "CDNA architecture",
+   "CDNA 2",
+   "CDNA 3"
+  ],
+  "sub_kind": "AMD consumer and compute",
+  "depth": "mid"
+ },
+ {
+  "name": "Xe",
+  "aliases": [
+   "Intel Xe",
+   "Xe architecture"
+  ],
+  "sub_kind": "Intel graphics",
+  "depth": "mid"
+ },
+ {
+  "name": "Xe-HPG",
+  "aliases": [
+   "XeHPG",
+   "Xe HPG"
+  ],
+  "sub_kind": "Intel graphics",
+  "depth": "mid"
+ },
+ {
+  "name": "Xe2",
+  "aliases": [
+   "Xe 2",
+   "Xe2 architecture"
+  ],
+  "sub_kind": "Intel graphics",
+  "depth": "mid"
+ },
+ {
+  "name": "Gen11",
+  "aliases": [
+   "Intel Gen11",
+   "Gen 11"
+  ],
+  "sub_kind": "Intel graphics",
+  "depth": "mid"
+ },
+ {
+  "name": "Xe-HPC",
+  "aliases": [
+   "XeHPC",
+   "Xe HPC"
+  ],
+  "sub_kind": "Intel graphics",
+  "depth": "mid"
+ },
+ {
+  "name": "Larrabee",
+  "aliases": [
+   "Larrabee architecture"
+  ],
+  "sub_kind": "Historical and research parallel designs",
+  "depth": "mid"
+ },
+ {
+  "name": "Knights Corner",
+  "aliases": [
+   "KNC"
+  ],
+  "sub_kind": "Historical and research parallel designs",
+  "depth": "mid"
+ },
+ {
+  "name": "Knights Landing",
+  "aliases": [
+   "KNL"
+  ],
+  "sub_kind": "Historical and research parallel designs",
+  "depth": "mid"
+ },
+ {
+  "name": "Midgard",
+  "aliases": [
+   "Mali Midgard"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "mid"
+ },
+ {
+  "name": "Bifrost",
+  "aliases": [
+   "Mali Bifrost"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "mid"
+ },
+ {
+  "name": "Valhall",
+  "aliases": [
+   "Mali Valhall"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "mid"
+ },
+ {
+  "name": "Immortalis",
+  "aliases": [
+   "Immortalis-G"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "mid"
+ },
+ {
+  "name": "Rogue",
+  "aliases": [
+   "PowerVR Rogue"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "mid"
+ },
+ {
+  "name": "G13",
+  "aliases": [
+   "Apple G13"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "mid"
+ },
+ {
+  "name": "RSX",
+  "aliases": [
+   "Reality Synthesizer"
+  ],
+  "sub_kind": "Console and legacy vendor designs",
+  "depth": "mid"
+ },
+ {
+  "name": "Voodoo",
+  "aliases": [
+   "3dfx Voodoo",
+   "Voodoo Graphics"
+  ],
+  "sub_kind": "Console and legacy vendor designs",
+  "depth": "mid"
+ },
+ {
+  "name": "R300",
+  "aliases": [
+   "Radeon R300"
+  ],
+  "sub_kind": "Console and legacy vendor designs",
+  "depth": "mid"
+ },
+ {
+  "name": "Graphcore IPU",
+  "aliases": [
+   "IPU",
+   "Intelligence Processing Unit"
+  ],
+  "sub_kind": "Vendor-named microarchitecture families for AI accelerators",
+  "depth": "mid"
+ },
+ {
+  "name": "Gen9",
+  "aliases": [
+   "Intel Gen9",
+   "Gen 9"
+  ],
+  "sub_kind": "Intel graphics",
+  "depth": "deep"
+ },
+ {
+  "name": "Gen7",
+  "aliases": [
+   "Intel Gen7",
+   "Gen 7"
+  ],
+  "sub_kind": "Intel graphics",
+  "depth": "deep"
+ },
+ {
+  "name": "Gen12",
+  "aliases": [
+   "Intel Gen12",
+   "Gen 12"
+  ],
+  "sub_kind": "Intel graphics",
+  "depth": "deep"
+ },
+ {
+  "name": "Xe-LP",
+  "aliases": [
+   "XeLP",
+   "Xe LP"
+  ],
+  "sub_kind": "Intel graphics",
+  "depth": "deep"
+ },
+ {
+  "name": "PowerVR Series5",
+  "aliases": [
+   "Series5",
+   "Series 5"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "deep"
+ },
+ {
+  "name": "PowerVR Series6",
+  "aliases": [
+   "Series6",
+   "Series 6"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "deep"
+ },
+ {
+  "name": "PowerVR Series8",
+  "aliases": [
+   "Series8",
+   "Series 8"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "deep"
+ },
+ {
+  "name": "PowerVR SGX",
+  "aliases": [
+   "SGX"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "deep"
+ },
+ {
+  "name": "Adreno",
+  "aliases": [
+   "Qualcomm Adreno"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "deep"
+ },
+ {
+  "name": "G14",
+  "aliases": [
+   "Apple G14"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "deep"
+ },
+ {
+  "name": "G15",
+  "aliases": [
+   "Apple G15"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "deep"
+ },
+ {
+  "name": "G16",
+  "aliases": [
+   "Apple G16"
+  ],
+  "sub_kind": "Mobile and embedded GPUs",
+  "depth": "deep"
+ },
+ {
+  "name": "Xenos",
+  "aliases": [
+   "Xbox 360 GPU"
+  ],
+  "sub_kind": "Console and legacy vendor designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Latte",
+  "aliases": [
+   "Wii U GPU"
+  ],
+  "sub_kind": "Console and legacy vendor designs",
+  "depth": "deep"
+ },
+ {
+  "name": "R100",
+  "aliases": [
+   "Radeon R100"
+  ],
+  "sub_kind": "Console and legacy vendor designs",
+  "depth": "deep"
+ },
+ {
+  "name": "R500",
+  "aliases": [
+   "Radeon R500"
+  ],
+  "sub_kind": "Console and legacy vendor designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Rage",
+  "aliases": [
+   "ATI Rage",
+   "Rage 128"
+  ],
+  "sub_kind": "Console and legacy vendor designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Curie",
+  "aliases": [
+   "NV40 Curie"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "deep"
+ },
+ {
+  "name": "Kelvin",
+  "aliases": [
+   "NV20 Kelvin"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "deep"
+ },
+ {
+  "name": "Rankine",
+  "aliases": [
+   "NV30 Rankine"
+  ],
+  "sub_kind": "NVIDIA",
+  "depth": "deep"
+ },
+ {
+  "name": "TeraScale",
+  "aliases": [
+   "TeraScale 2",
+   "TeraScale 3",
+   "Terascale"
+  ],
+  "sub_kind": "AMD consumer and compute",
+  "depth": "deep"
+ },
+ {
+  "name": "Southern Islands",
+  "aliases": [
+   "GCN 1.0",
+   "SI"
+  ],
+  "sub_kind": "Shader or ISA-level named designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Sea Islands",
+  "aliases": [
+   "GCN 2",
+   "CI"
+  ],
+  "sub_kind": "Shader or ISA-level named designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Volcanic Islands",
+  "aliases": [
+   "GCN 3",
+   "VI"
+  ],
+  "sub_kind": "Shader or ISA-level named designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Knights Ferry",
+  "aliases": [
+   "KNF"
+  ],
+  "sub_kind": "Historical and research parallel designs",
+  "depth": "deep"
+ }
+]

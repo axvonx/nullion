@@ -1,0 +1,10 @@
+--- haiku call, 105s, exit 0, prompt 13623 chars, stdout 39299 chars
+tive"}, {"name": "WatchdogSec", "aliases": [], "judge": "npe", "evidence": "WatchdogSec (registry line)", "why": "service directive"}, {"name": "What", "aliases": [], "judge": "npe", "evidence": "What (registry line)", "why": "mount directive"}, {"name": "Where", "aliases": [], "judge": "npe", "evidence": "Where (registry line)", "why": "mount directive"}, {"name": "Writable", "aliases": [], "judge": "heisenbug", "evidence": "Writable (registry line)", "why": "mount directive"}, {"name": "XAttrAccept", "aliases": [], "judge": "heisenbug", "evidence": "XAttrAccept (registry line)", "why": "socket directive"}, {"name": "XAttrEntryPoint", "aliases": [], "judge": "heisenbug", "evidence": "XAttrEntryPoint (registry line)", "why": "socket directive"}, {"name": "XAttrListen", "aliases": [], "judge": "heisenbug", "evidence": "XAttrListen (registry line)", "why": "socket directive"}], "womm_candidates": [{"name": "PermissionsStartOnly", "judge": "race", "why": "sounds obscure, everyone reaches for it"}, {"name": "RootDirectoryStartOnly", "judge": "race", "why": "sounds obscure, everyone reaches for it"}, {"name": "SuccessExitStatus", "judge": "leak", "why": "sounds clever, common in practice"}], "bitflip_candidates": [{"name": "SloppyOptions", "judge": "heisenbug", "why": "delightful obscure mount option"}, {"name": "FreeBind", "judge": "race", "why": "delightfully odd socket option"}, {"name": "SmackLabelIPOut", "judge": "heisenbug", "why": "deep LSM socket label"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 129s, exit 0, prompt 7184 chars, stdout 180 chars
+[15:34:55] 276
+
+Not validated: Bash is disabled in this session, so I could not run the `json.load` check on either file. Both were written by hand and need that check before use.
+
+

@@ -1,0 +1,107 @@
+{
+ "listings": [
+  {
+   "repo": "ampl/gsl",
+   "path": "rng",
+   "type": "file"
+  },
+  {
+   "repo": "boostorg/random",
+   "path": "include/boost/random",
+   "type": "file"
+  },
+  {
+   "repo": "DEShawResearch/random123",
+   "path": "include/Random123",
+   "type": "file"
+  },
+  {
+   "repo": "apache/commons-rng",
+   "path": "commons-rng-core/src/main/java/org/apache/commons/rng/core/source32",
+   "type": "file"
+  },
+  {
+   "repo": "apache/commons-rng",
+   "path": "commons-rng-core/src/main/java/org/apache/commons/rng/core/source64",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "congruential generator",
+  "shift-register generator",
+  "random number generator",
+  "DRBG",
+  "PRNG"
+ ],
+ "trees": [
+  "kernel",
+  "src/freebsd",
+  "src/cpython",
+  "src/openjdk",
+  "src/postgres",
+  "src/redis",
+  "src/llvm",
+  "src/rust",
+  "src/abseil",
+  "src/folly",
+  "src/illumos-gate",
+  "src/xnu",
+  "src/linux"
+ ],
+ "wiki": [
+  "Category:Pseudorandom number generators",
+  "Category:Cryptographically secure pseudorandom number generators",
+  "Category:Random number generation",
+  "Category:Pseudorandomness"
+ ],
+ "covers": {
+  "Linear congruential": [
+   "ampl/gsl/rng",
+   "src/freebsd",
+   "kernel",
+   "Category:Pseudorandom number generators"
+  ],
+  "Shift-register and xorshift": [
+   "boostorg/random/include/boost/random",
+   "src/postgres",
+   "apache/commons-rng/commons-rng-core/src/main/java/org/apache/commons/rng/core/source64",
+   "Category:Pseudorandom number generators"
+  ],
+  "Lagged and additive": [
+   "boostorg/random/include/boost/random",
+   "ampl/gsl/rng",
+   "Category:Pseudorandom number generators"
+  ],
+  "Twisted and large-state": [
+   "boostorg/random/include/boost/random",
+   "ampl/gsl/rng",
+   "apache/commons-rng/commons-rng-core/src/main/java/org/apache/commons/rng/core/source32",
+   "src/cpython"
+  ],
+  "Multiple recursive and combined": [
+   "ampl/gsl/rng",
+   "boostorg/random/include/boost/random",
+   "Category:Pseudorandom number generators"
+  ],
+  "Counter-based and splittable": [
+   "DEShawResearch/random123/include/Random123",
+   "apache/commons-rng/commons-rng-core/src/main/java/org/apache/commons/rng/core/source64",
+   "src/openjdk",
+   "src/llvm"
+  ],
+  "Cryptographic": [
+   "Category:Cryptographically secure pseudorandom number generators",
+   "src/freebsd",
+   "src/linux",
+   "kernel"
+  ],
+  "Historical": [
+   "Category:Pseudorandom number generators",
+   "Category:Random number generation"
+  ]
+ },
+ "context": [
+  "random",
+  "generator"
+ ]
+}

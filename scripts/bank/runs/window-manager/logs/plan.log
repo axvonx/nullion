@@ -1,0 +1,14 @@
+--- gemini via claude:claude-haiku-5-5 call, 35s, exit 0, prompt 14323 chars, stdout 16 chars
+[15:17:34] done
+
+
+!!! attempt 1 rejected: ValueError: listing {'repo': 'gentoo/gentoo', 'path': 'gui-wm', 'type': 'dir'} has only 6 entries: not a useful source
+--- gemini via claude:claude-haiku-5-5 call, 20s, exit 0, prompt 14532 chars, stdout 16 chars
+[15:17:55] done
+
+
+!!! attempt 2 rejected: ValueError: listing {'repo': 'NixOS/nixpkgs', 'path': 'pkgs/applications/window-managers', 'type': 'dir'} has only 7 entries: not a useful source
+--- gemini via claude:claude-haiku-5-5 call, 18s, exit 0, prompt 14559 chars, stdout 16 chars
+[15:18:14] done
+
+

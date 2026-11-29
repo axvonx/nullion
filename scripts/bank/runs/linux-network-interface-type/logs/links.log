@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 26s, exit 0, prompt 1966 chars, stdout 305 chars
+[15:51:58] 68
+
+I could not run the validation command because Bash is disabled in this session. I counted the keys by hand instead: the batch has 68 answers and the proposed file has 68 keys, with names matching the batch exactly. The file is at `design/links/proposed/linux-network-interface-type.json`.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py linux-network-interface-type  [2s, exit 0]
+wikipedia 18/18
+46/68 answers linked across 1 categories
+dropped as broken: {'http 404': 2, 'wikipedia missing': 1}
+0 links on other hosts left out → design/links/review.txt
+

@@ -1,0 +1,439 @@
+{
+ "markup-language": [
+  {
+   "name": "HTML",
+   "aliases": [
+    "XHTML",
+    "CE-HTML",
+    "DVB-HTML"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "XML",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SVG",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LaTeX",
+   "aliases": [
+    "AMS-LaTeX"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Markdown",
+   "aliases": [
+    "MultiMarkdown",
+    "CommonMark"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SGML",
+   "aliases": [
+    "Standard Generalized Markup Language",
+    "CERN SGML"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DocBook",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Creole",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Org-mode",
+   "aliases": [
+    "Org"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MediaWiki",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DokuWiki",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TeX",
+   "aliases": [
+    "AmigaTeX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "BBCode",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "reStructuredText",
+   "aliases": [
+    "RST"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AsciiDoc",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Textile",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "troff",
+   "aliases": [
+    "groff"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Typst",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Atom",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "POD",
+   "aliases": [
+    "Plain Old Documentation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Texinfo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConTeXt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nroff",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MathML",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MusicXML",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Djot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Txt2tags",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenMath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AsciiMath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X3D",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XForms",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XUL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Geography Markup Language",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VRML",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SSML",
+   "aliases": [
+    "Speech Synthesis Markup Language"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VoiceXML",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DITA",
+   "aliases": [
+    "Darwin Information Typing Architecture"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TWiki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TikiWiki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vimwiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XWiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZimWiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Muse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Setext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Texy",
+   "aliases": [
+    "Texy!"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MakeDoc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SiSU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UDO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fountain",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ruby Document format",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RTF",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RUNOFF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scribe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCRIPT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mdoc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PIC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Information Presentation Facility",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TEI",
+   "aliases": [
+    "Text Encoding Initiative",
+    "EpiDoc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JATS",
+   "aliases": [
+    "Journal Article Tag Suite"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mallard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LinuxDoc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HyTime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Generalized Markup Language",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DTBook",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMIL",
+   "aliases": [
+    "Synchronized Multimedia Integration Language"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KML",
+   "aliases": [
+    "Keyhole Markup Language"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Graffiti Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AIML",
+   "aliases": [
+    "Artificial Intelligence Markup Language"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WML",
+   "aliases": [
+    "Wireless Markup Language"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HDML",
+   "aliases": [
+    "Handheld Device Markup Language"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VML",
+   "aliases": [
+    "Vector Markup Language"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OPML",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FB2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SBML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CellML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chemical Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Continuous Media Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

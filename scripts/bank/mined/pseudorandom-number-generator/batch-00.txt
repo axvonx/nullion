@@ -1,0 +1,437 @@
+## source: ampl/gsl/rng (file names)
+ChangeLog
+Makefile
+TODO
+borosh13
+cmrg
+coveyou
+default
+file
+fishman18
+fishman20
+fishman2x
+gfsr4
+gsl_rng
+inline
+knuthran
+knuthran2
+knuthran2002
+lecuyer21
+minstd
+mrg
+mt
+r250
+ran0
+ran1
+ran2
+ran3
+rand
+rand48
+random
+randu
+ranf
+ranlux
+ranlxd
+ranlxs
+ranmar
+rng
+schrage
+slatec
+taus
+taus113
+test
+transputer
+tt
+types
+uni
+uni32
+vax
+waterman14
+zuf
+## source: boostorg/random/include/boost/random (file names)
+additive_combine
+bernoulli_distribution
+beta_distribution
+binomial_distribution
+cauchy_distribution
+chi_squared_distribution
+discard_block
+discrete_distribution
+exponential_distribution
+extreme_value_distribution
+faure
+fisher_f_distribution
+gamma_distribution
+generalized_inverse_gaussian_distribution
+generate_canonical
+geometric_distribution
+hyperexponential_distribution
+independent_bits
+inverse_gaussian_distribution
+inversive_congruential
+lagged_fibonacci
+laplace_distribution
+linear_congruential
+linear_feedback_shift
+lognormal_distribution
+mersenne_twister
+mixmax
+mwcx
+negative_binomial_distribution
+niederreiter_base2
+non_central_chi_squared_distribution
+normal_distribution
+piecewise_constant_distribution
+piecewise_linear_distribution
+poisson_distribution
+random_device
+random_number_generator
+ranlux
+seed_seq
+shuffle_order
+shuffle_output
+sobol
+splitmix64
+student_t_distribution
+subtract_with_carry
+taus88
+traits
+triangle_distribution
+uniform_01
+uniform_int
+uniform_int_distribution
+uniform_on_sphere
+uniform_real
+uniform_real_distribution
+uniform_smallint
+variate_generator
+weibull_distribution
+xor_combine
+xoshiro
+## source: DEShawResearch/random123/include/Random123 (file names)
+MicroURNG
+ReinterpretCtr
+aes
+array
+ars
+boxmuller
+gsl_microrng
+philox
+threefry
+u01fixedpt
+uniform
+## source: apache/commons-rng/commons-rng-core/src/main/java/org/apache/commons/rng/core/source32 (file names)
+AbstractPcg6432
+AbstractPcgMcg6432
+AbstractWell
+AbstractXoRoShiRo64
+AbstractXoShiRo128
+DotyHumphreySmallFastCounting32
+ISAACRandom
+IntJumpDistances
+IntProvider
+JDKRandom
+JenkinsSmallFast32
+KISSRandom
+L32X64Mix
+LXMSupport
+MersenneTwister
+MiddleSquareWeylSequence
+MultiplyWithCarry256
+PcgMcgXshRr32
+PcgMcgXshRs32
+PcgXshRr32
+PcgXshRs32
+Philox4x32
+RandomIntSource
+Well1024a
+Well19937a
+Well19937c
+Well44497a
+Well44497b
+Well512a
+XoRoShiRo64Star
+XoRoShiRo64StarStar
+XoShiRo128Plus
+XoShiRo128PlusPlus
+XoShiRo128StarStar
+package-info
+## source: apache/commons-rng/commons-rng-core/src/main/java/org/apache/commons/rng/core/source64 (file names)
+AbstractL128
+AbstractL64
+AbstractL64X128
+AbstractXoRoShiRo1024
+AbstractXoRoShiRo128
+AbstractXoShiRo256
+AbstractXoShiRo512
+DotyHumphreySmallFastCounting64
+JenkinsSmallFast64
+L128X1024Mix
+L128X128Mix
+L128X256Mix
+L64X1024Mix
+L64X128Mix
+L64X128StarStar
+L64X256Mix
+LXMSupport
+LongJumpDistances
+LongProvider
+MersenneTwister64
+PcgRxsMXs64
+Philox4x64
+PhiloxSupport
+RandomLongSource
+SplitMix64
+TwoCmres
+XoRoShiRo1024PlusPlus
+XoRoShiRo1024Star
+XoRoShiRo1024StarStar
+XoRoShiRo128Plus
+XoRoShiRo128PlusPlus
+XoRoShiRo128StarStar
+XoShiRo256Plus
+XoShiRo256PlusPlus
+XoShiRo256StarStar
+XoShiRo512Plus
+XoShiRo512PlusPlus
+XoShiRo512StarStar
+XorShift1024Star
+XorShift1024StarPhi
+package-info
+## source: Wikipedia Category:Pseudorandom number generators (article titles)
+ACORN (random number generator)
+Alias method
+Analog feedback shift register
+Blum Blum Shub
+Blum–Micali algorithm
+Combined linear congruential generator
+Complementary sequences
+Counter-based random number generator
+CryptGenRandom
+Cryptographically secure pseudorandom number generator
+Dual EC DRBG
+Entropy (computing)
+Feedback with Carry Shift Registers
+Fortuna (PRNG)
+Full cycle
+Generalized inversive congruential pseudorandom numbers
+Gimli (cipher)
+ISAAC (cipher)
+Inversive congruential generator
+KISS (algorithm)
+Lagged Fibonacci generator
+Lehmer random number generator
+Linear congruential generator
+Linear-feedback shift register
+MIXMAX generator
+Marsaglia polar method
+Mersenne Twister
+Middle-square method
+Multiply-with-carry pseudorandom number generator
+NIST SP 800-90A
+NIST SP 800-90B
+Naor–Reingold pseudorandom function
+Next-bit test
+Non-uniform random variate generation
+Permuted congruential generator
+Pseudorandom number generator
+RANDU
+RC4
+Random number generator attack
+Random seed
+Ratio of uniforms
+Rule 30
+Salsa20
+Self-shrinking generator
+Shrinking generator
+Solitaire (cipher)
+Spectral test
+Subtract with carry
+Well equidistributed long-period linear
+Weyl sequence
+Wichmann–Hill
+Xorshift
+Yarrow algorithm
+Ziggurat algorithm
+## source: Wikipedia Category:Cryptographically secure pseudorandom number generators (article titles)
+Blum Blum Shub
+Blum–Micali algorithm
+CryptGenRandom
+Cryptographically secure pseudorandom number generator
+Fortuna (PRNG)
+Gimli (cipher)
+ISAAC (cipher)
+NIST SP 800-90A
+NIST SP 800-90B
+Salsa20
+Yarrow algorithm
+## source: Wikipedia Category:Random number generation (article titles)
+/dev/random
+A Million Random Digits with 100,000 Normal Deviates
+ACORN (random number generator)
+Alias method
+Analog feedback shift register
+Bach's algorithm
+Blum Blum Shub
+Box–Muller transform
+Clock drift
+Combined linear congruential generator
+Complementary sequences
+Convolution random number generator
+Counter-based random number generator
+CryptGenRandom
+Diceware
+Diehard tests
+Dual EC DRBG
+Entropy (computing)
+Entropy estimation
+Feedback with Carry Shift Registers
+Fortuna (PRNG)
+Full cycle
+Full entropy
+Generalized inversive congruential pseudorandom numbers
+Ghost leg
+Hardware random number generator
+Indexed search
+Inverse transform sampling
+Inversive congruential generator
+KISS (algorithm)
+Lagged Fibonacci generator
+Lavarand
+Lehmer random number generator
+Linear congruential generator
+Linear-feedback shift register
+Low-discrepancy sequence
+MIXMAX generator
+Marsaglia polar method
+Marsaglia's theorem
+Mersenne Twister
+Middle-square method
+Multiply-with-carry pseudorandom number generator
+NIST SP 800-90A
+NIST SP 800-90B
+Naor–Reingold pseudorandom function
+Next-bit test
+Noise generator
+Non-physical true random number generator
+Non-uniform random variate generation
+Nothing-up-my-sleeve number
+Permuted congruential generator
+Pseudorandom number generator
+QuintessenceLabs
+RANDU
+RC4
+RDRAND
+Random number book
+Random number generation
+Random number generator attack
+Random number table
+Random seed
+Random.org
+Randomization
+Randomness extractor
+Randomness merger
+Ratio of uniforms
+Rejection sampling
+Rule 30
+Self-shrinking generator
+Shrinking generator
+Slice sampling
+Solitaire (cipher)
+Spectral test
+Subtract with carry
+TestU01
+Trusted Platform Module
+Well equidistributed long-period linear
+Weyl sequence
+Wichmann–Hill
+Xorshift
+Yarrow algorithm
+Ziggurat algorithm
+## source: Wikipedia Category:Pseudorandomness (article titles)
+ACORN (random number generator)
+Alias method
+Analog feedback shift register
+Blum Blum Shub
+Combined linear congruential generator
+Complementary sequences
+Counter-based random number generator
+CryptGenRandom
+Dual EC DRBG
+Ehrenfeucht–Mycielski sequence
+Entropy (computing)
+Extractor (mathematics)
+Feedback with Carry Shift Registers
+Fortuna (PRNG)
+Full cycle
+Generalized inversive congruential pseudorandom numbers
+Hard-core predicate
+Inversive congruential generator
+KISS (algorithm)
+Lagged Fibonacci generator
+Lehmer random number generator
+Linear congruential generator
+Linear-feedback shift register
+MIXMAX generator
+Marsaglia polar method
+Maximum-length sequence
+Mersenne Twister
+Middle-square method
+Multiply-with-carry pseudorandom number generator
+NIST SP 800-90A
+NIST SP 800-90B
+Naor–Reingold pseudorandom function
+Next-bit test
+Non-uniform random variate generation
+Oblivious pseudorandom function
+PRF advantage
+Permuted congruential generator
+Pseudorandom binary sequence
+Pseudorandom ensemble
+Pseudorandom function family
+Pseudorandom generator
+Pseudorandom generator theorem
+Pseudorandom generators for polynomials
+Pseudorandom noise
+Pseudorandom number generator
+Pseudorandomness
+RANDU
+RC4
+Random number generator attack
+Random seed
+Ratio of uniforms
+Rule 30
+Self-shrinking generator
+Shrinking generator
+Small-bias sample space
+Solitaire (cipher)
+Spectral test
+Stochastic screening
+Subtract with carry
+Verifiable random function
+Well equidistributed long-period linear
+Weyl sequence
+Wichmann–Hill
+Xorshift
+Yarrow algorithm
+Ziggurat algorithm
+## source: kernel (head nouns: congruential generator, shift-register generator, random number generator, DRBG, PRNG)
+## source: src/freebsd (head nouns: congruential generator, shift-register generator, random number generator, DRBG, PRNG)
+     2  xr prng
+## source: src/cpython (head nouns: congruential generator, shift-register generator, random number generator, DRBG, PRNG)
+## source: src/openjdk (head nouns: congruential generator, shift-register generator, random number generator, DRBG, PRNG)
+     2  linear congruential generator
+     2  implnote random number generator
+     2  name random number generator
+     2  selecting random number generator
+## source: src/postgres (head nouns: congruential generator, shift-register generator, random number generator, DRBG, PRNG)
+## source: src/redis (head nouns: congruential generator, shift-register generator, random number generator, DRBG, PRNG)
+     3  seed random number generator
+## source: src/llvm (head nouns: congruential generator, shift-register generator, random number generator, DRBG, PRNG)
+## source: src/rust (head nouns: congruential generator, shift-register generator, random number generator, DRBG, PRNG)
+## source: src/abseil (head nouns: congruential generator, shift-register generator, random number generator, DRBG, PRNG)
+## source: src/folly (head nouns: congruential generator, shift-register generator, random number generator, DRBG, PRNG)
+     2  ThreadLocalPRNG
+## source: src/illumos-gate (head nouns: congruential generator, shift-register generator, random number generator, DRBG, PRNG)
+## source: src/xnu (head nouns: congruential generator, shift-register generator, random number generator, DRBG, PRNG)
+## source: src/linux (head nouns: congruential generator, shift-register generator, random number generator, DRBG, PRNG)

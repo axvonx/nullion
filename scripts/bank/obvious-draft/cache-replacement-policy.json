@@ -1,0 +1,92 @@
+[
+ {
+  "name": "LRU",
+  "aliases": [
+   "Least Recently Used",
+   "least recently used"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "FIFO",
+  "aliases": [
+   "first in first out",
+   "first-in first-out"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LFU",
+  "aliases": [
+   "Least Frequently Used",
+   "least frequently used"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Random replacement",
+  "aliases": [
+   "random eviction",
+   "random"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MRU",
+  "aliases": [
+   "Most Recently Used",
+   "most recently used"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CLOCK",
+  "aliases": [
+   "clock algorithm",
+   "clock replacement"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Second chance",
+  "aliases": [
+   "second-chance",
+   "second chance algorithm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "2Q",
+  "aliases": [
+   "two queue",
+   "two-queue",
+   "2-queue"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ARC",
+  "aliases": [
+   "adaptive replacement cache",
+   "adaptive replacement"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SLRU",
+  "aliases": [
+   "segmented LRU",
+   "segmented least recently used"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Tree-PLRU",
+  "aliases": [
+   "tree PLRU",
+   "pseudo-LRU",
+   "pseudo LRU"
+  ],
+  "tier": "npe"
+ }
+]

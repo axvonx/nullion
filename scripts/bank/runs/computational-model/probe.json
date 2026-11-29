@@ -1,0 +1,541 @@
+[
+ {
+  "name": "Turing machine",
+  "aliases": [
+   "TM",
+   "Turing machines"
+  ],
+  "sub_kind": "automata",
+  "depth": "common"
+ },
+ {
+  "name": "Finite automaton",
+  "aliases": [
+   "FA",
+   "DFA",
+   "NFA",
+   "deterministic finite automaton",
+   "nondeterministic finite automaton",
+   "finite state machine",
+   "FSM"
+  ],
+  "sub_kind": "automata",
+  "depth": "common"
+ },
+ {
+  "name": "Pushdown automaton",
+  "aliases": [
+   "PDA",
+   "pushdown automata"
+  ],
+  "sub_kind": "automata",
+  "depth": "common"
+ },
+ {
+  "name": "Cellular automaton",
+  "aliases": [
+   "CA",
+   "cellular automata"
+  ],
+  "sub_kind": "automata",
+  "depth": "common"
+ },
+ {
+  "name": "Game of Life",
+  "aliases": [
+   "Conway's Game of Life",
+   "Conways Game of Life",
+   "Life"
+  ],
+  "sub_kind": "automata",
+  "depth": "common"
+ },
+ {
+  "name": "Universal Turing machine",
+  "aliases": [
+   "UTM"
+  ],
+  "sub_kind": "automata",
+  "depth": "common"
+ },
+ {
+  "name": "Random access machine",
+  "aliases": [
+   "RAM",
+   "RAM model"
+  ],
+  "sub_kind": "machine models",
+  "depth": "common"
+ },
+ {
+  "name": "Lambda calculus",
+  "aliases": [
+   "λ-calculus",
+   "lambda-calculus",
+   "λ calculus",
+   "lambda calc"
+  ],
+  "sub_kind": "calculi",
+  "depth": "common"
+ },
+ {
+  "name": "Petri net",
+  "aliases": [
+   "Petri nets",
+   "place/transition net",
+   "Petri"
+  ],
+  "sub_kind": "concurrency models",
+  "depth": "common"
+ },
+ {
+  "name": "Actor model",
+  "aliases": [
+   "actors",
+   "actor"
+  ],
+  "sub_kind": "concurrency models",
+  "depth": "common"
+ },
+ {
+  "name": "Boolean circuit",
+  "aliases": [
+   "logic circuit",
+   "Boolean circuits"
+  ],
+  "sub_kind": "circuit models",
+  "depth": "common"
+ },
+ {
+  "name": "Quantum circuit model",
+  "aliases": [
+   "quantum circuit",
+   "quantum circuits"
+  ],
+  "sub_kind": "circuit models",
+  "depth": "common"
+ },
+ {
+  "name": "Perceptron",
+  "aliases": [
+   "perceptrons",
+   "single-layer perceptron"
+  ],
+  "sub_kind": "neural models",
+  "depth": "common"
+ },
+ {
+  "name": "Term rewriting system",
+  "aliases": [
+   "term rewriting",
+   "rewrite system",
+   "term rewriting systems"
+  ],
+  "sub_kind": "other formal models",
+  "depth": "common"
+ },
+ {
+  "name": "Register machine",
+  "aliases": [
+   "register machines"
+  ],
+  "sub_kind": "machine models",
+  "depth": "mid"
+ },
+ {
+  "name": "Pi-calculus",
+  "aliases": [
+   "π-calculus",
+   "pi calculus",
+   "pi-calc"
+  ],
+  "sub_kind": "calculi",
+  "depth": "mid"
+ },
+ {
+  "name": "CCS",
+  "aliases": [
+   "Calculus of Communicating Systems"
+  ],
+  "sub_kind": "calculi",
+  "depth": "mid"
+ },
+ {
+  "name": "CSP",
+  "aliases": [
+   "Communicating Sequential Processes",
+   "communicating sequential processes"
+  ],
+  "sub_kind": "calculi",
+  "depth": "mid"
+ },
+ {
+  "name": "Process calculus",
+  "aliases": [
+   "process calculi",
+   "process algebra"
+  ],
+  "sub_kind": "concurrency models",
+  "depth": "mid"
+ },
+ {
+  "name": "Bulk synchronous parallel",
+  "aliases": [
+   "BSP",
+   "BSP model"
+  ],
+  "sub_kind": "concurrency models",
+  "depth": "mid"
+ },
+ {
+  "name": "Kahn process network",
+  "aliases": [
+   "KPN",
+   "Kahn networks",
+   "Kahn process networks"
+  ],
+  "sub_kind": "dataflow models",
+  "depth": "mid"
+ },
+ {
+  "name": "Synchronous dataflow",
+  "aliases": [
+   "SDF",
+   "synchronous data flow"
+  ],
+  "sub_kind": "dataflow models",
+  "depth": "mid"
+ },
+ {
+  "name": "Dataflow model",
+  "aliases": [
+   "dataflow",
+   "data flow model"
+  ],
+  "sub_kind": "dataflow models",
+  "depth": "mid"
+ },
+ {
+  "name": "Sorting network",
+  "aliases": [
+   "sorting networks",
+   "comparator network"
+  ],
+  "sub_kind": "circuit models",
+  "depth": "mid"
+ },
+ {
+  "name": "Reversible circuit",
+  "aliases": [
+   "reversible circuits",
+   "reversible circuit model"
+  ],
+  "sub_kind": "circuit models",
+  "depth": "mid"
+ },
+ {
+  "name": "Hopfield network",
+  "aliases": [
+   "Hopfield model",
+   "Hopfield networks"
+  ],
+  "sub_kind": "neural models",
+  "depth": "mid"
+ },
+ {
+  "name": "Spiking neural network",
+  "aliases": [
+   "SNN",
+   "spiking neural networks"
+  ],
+  "sub_kind": "neural models",
+  "depth": "mid"
+ },
+ {
+  "name": "Nondeterministic Turing machine",
+  "aliases": [
+   "NTM",
+   "nondeterministic Turing machines"
+  ],
+  "sub_kind": "automata",
+  "depth": "mid"
+ },
+ {
+  "name": "Mealy machine",
+  "aliases": [
+   "Mealy automaton"
+  ],
+  "sub_kind": "automata",
+  "depth": "mid"
+ },
+ {
+  "name": "Moore machine",
+  "aliases": [
+   "Moore automaton"
+  ],
+  "sub_kind": "automata",
+  "depth": "mid"
+ },
+ {
+  "name": "Finite-state transducer",
+  "aliases": [
+   "FST",
+   "finite state transducer",
+   "finite-state transducers"
+  ],
+  "sub_kind": "automata",
+  "depth": "mid"
+ },
+ {
+  "name": "Timed automaton",
+  "aliases": [
+   "timed automata"
+  ],
+  "sub_kind": "automata",
+  "depth": "mid"
+ },
+ {
+  "name": "Chemical reaction network",
+  "aliases": [
+   "CRN",
+   "chemical reaction networks"
+  ],
+  "sub_kind": "other formal models",
+  "depth": "mid"
+ },
+ {
+  "name": "Graph rewriting",
+  "aliases": [
+   "graph rewriting system",
+   "graph rewrite system"
+  ],
+  "sub_kind": "other formal models",
+  "depth": "mid"
+ },
+ {
+  "name": "Linear bounded automaton",
+  "aliases": [
+   "LBA",
+   "linear bounded automata"
+  ],
+  "sub_kind": "automata",
+  "depth": "deep"
+ },
+ {
+  "name": "Büchi automaton",
+  "aliases": [
+   "Buchi automaton",
+   "Büchi automata",
+   "Buchi automata"
+  ],
+  "sub_kind": "automata",
+  "depth": "deep"
+ },
+ {
+  "name": "Alternating Turing machine",
+  "aliases": [
+   "alternating Turing machines"
+  ],
+  "sub_kind": "automata",
+  "depth": "deep"
+ },
+ {
+  "name": "Two-way finite automaton",
+  "aliases": [
+   "2DFA",
+   "two-way automaton"
+  ],
+  "sub_kind": "automata",
+  "depth": "deep"
+ },
+ {
+  "name": "Tree automaton",
+  "aliases": [
+   "tree automata"
+  ],
+  "sub_kind": "automata",
+  "depth": "deep"
+ },
+ {
+  "name": "Counter machine",
+  "aliases": [
+   "counter machines"
+  ],
+  "sub_kind": "machine models",
+  "depth": "deep"
+ },
+ {
+  "name": "Kolmogorov-Uspensky machine",
+  "aliases": [
+   "KUM",
+   "Kolmogorov machine"
+  ],
+  "sub_kind": "machine models",
+  "depth": "deep"
+ },
+ {
+  "name": "Pointer machine",
+  "aliases": [
+   "Knuth-Schönhage pointer machine",
+   "pointer machines"
+  ],
+  "sub_kind": "machine models",
+  "depth": "deep"
+ },
+ {
+  "name": "Combinatory logic",
+  "aliases": [
+   "SKI calculus",
+   "combinator calculus",
+   "combinators"
+  ],
+  "sub_kind": "calculi",
+  "depth": "deep"
+ },
+ {
+  "name": "Calculus of constructions",
+  "aliases": [
+   "CoC"
+  ],
+  "sub_kind": "calculi",
+  "depth": "deep"
+ },
+ {
+  "name": "Join calculus",
+  "aliases": [
+   "join-calculus"
+  ],
+  "sub_kind": "calculi",
+  "depth": "deep"
+ },
+ {
+  "name": "Ambient calculus",
+  "aliases": [
+   "ambients"
+  ],
+  "sub_kind": "calculi",
+  "depth": "deep"
+ },
+ {
+  "name": "Communicating finite-state machines",
+  "aliases": [
+   "CFSM",
+   "CFSMs",
+   "communicating automata"
+  ],
+  "sub_kind": "concurrency models",
+  "depth": "deep"
+ },
+ {
+  "name": "Event structure",
+  "aliases": [
+   "event structures"
+  ],
+  "sub_kind": "concurrency models",
+  "depth": "deep"
+ },
+ {
+  "name": "Chemical abstract machine",
+  "aliases": [
+   "CHAM"
+  ],
+  "sub_kind": "concurrency models",
+  "depth": "deep"
+ },
+ {
+  "name": "Cyclo-static dataflow",
+  "aliases": [
+   "CSDF",
+   "cyclo-static data flow"
+  ],
+  "sub_kind": "dataflow models",
+  "depth": "deep"
+ },
+ {
+  "name": "Boolean dataflow",
+  "aliases": [
+   "BDF",
+   "boolean data flow"
+  ],
+  "sub_kind": "dataflow models",
+  "depth": "deep"
+ },
+ {
+  "name": "Threshold circuit",
+  "aliases": [
+   "threshold circuits"
+  ],
+  "sub_kind": "circuit models",
+  "depth": "deep"
+ },
+ {
+  "name": "Monotone circuit",
+  "aliases": [
+   "monotone circuits"
+  ],
+  "sub_kind": "circuit models",
+  "depth": "deep"
+ },
+ {
+  "name": "McCulloch-Pitts neuron",
+  "aliases": [
+   "McCulloch-Pitts model",
+   "MCP neuron",
+   "threshold logic unit"
+  ],
+  "sub_kind": "neural models",
+  "depth": "deep"
+ },
+ {
+  "name": "Boltzmann machine",
+  "aliases": [
+   "Boltzmann machines"
+  ],
+  "sub_kind": "neural models",
+  "depth": "deep"
+ },
+ {
+  "name": "Liquid state machine",
+  "aliases": [
+   "LSM",
+   "liquid state machines"
+  ],
+  "sub_kind": "neural models",
+  "depth": "deep"
+ },
+ {
+  "name": "Post correspondence model",
+  "aliases": [
+   "Post correspondence"
+  ],
+  "sub_kind": "other formal models",
+  "depth": "deep"
+ },
+ {
+  "name": "Markov chain model of computation",
+  "aliases": [
+   "Markov chain model",
+   "Markov chains"
+  ],
+  "sub_kind": "other formal models",
+  "depth": "deep"
+ },
+ {
+  "name": "Interaction nets",
+  "aliases": [
+   "interaction net"
+  ],
+  "sub_kind": "other formal models",
+  "depth": "deep"
+ },
+ {
+  "name": "String rewriting system",
+  "aliases": [
+   "Thue system",
+   "semi-Thue system",
+   "semi-Thue"
+  ],
+  "sub_kind": "other formal models",
+  "depth": "deep"
+ }
+]

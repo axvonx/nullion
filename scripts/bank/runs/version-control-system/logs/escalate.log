@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 34s, exit 0, prompt 3894 chars, stdout 928 chars
+[15:14:00] Kept 6 entries covering all 7 disputes, low 0, dropped 0.
+
+- **Vault and SourceGear Vault are one product.** I merged them into a single entry, "SourceGear Vault", with no alias. "Vault" is a common English word, so the filter rule leaves it out.
+- **Kept:** PTC Integrity, Rational Synergy, Distributed Concurrent Versions System, Code Co-op, and AccuRev (with alias "AccuRev SCM", which pass b found in the batch).
+- **Judge tiers:** I set SourceGear Vault and AccuRev to race and the other four to heisenbug. Pass a and pass b disagreed on several of these, so the tiers are my call.
+
+Each item's evidence matches a line in `batch-00.txt`. `resolved-aliases.json` is `{}`, since no existing bank answers gained aliases.
+
+I wrote both files to `scripts/bank/mined/version-control-system/`. I have no shell in this session, so I did not run the `python3 -I -c "import json..."` check; the JSON is hand-checked only.
+
+

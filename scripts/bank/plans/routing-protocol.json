@@ -1,0 +1,55 @@
+{
+ "wiki": [
+  "Category:Routing protocols",
+  "Category:Ad hoc routing protocols",
+  "Category:Cisco protocols"
+ ],
+ "listings": [
+  {
+   "repo": "CZ-NIC/bird",
+   "path": "proto",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "Protocol"
+ ],
+ "trees": [
+  "kernel",
+  "src/freebsd",
+  "src/linux"
+ ],
+ "covers": {
+  "Interior gateway protocols": [
+   "Category:Routing protocols",
+   "CZ-NIC/bird/proto",
+   "Category:Cisco protocols"
+  ],
+  "Exterior gateway protocols": [
+   "Category:Routing protocols",
+   "CZ-NIC/bird/proto"
+  ],
+  "Multicast routing": [
+   "Category:Routing protocols"
+  ],
+  "Ad hoc and mesh (MANET)": [
+   "Category:Ad hoc routing protocols",
+   "Category:Routing protocols"
+  ],
+  "Sensor and low-power networks": [
+   "Category:Ad hoc routing protocols",
+   "Category:Routing protocols"
+  ],
+  "Legacy and vendor stacks": [
+   "Category:Cisco protocols",
+   "Category:Routing protocols",
+   "src/freebsd"
+  ],
+  "Segment routing architectures, when named as routing": [
+   "Category:Routing protocols"
+  ]
+ },
+ "context": [
+  "routing"
+ ]
+}

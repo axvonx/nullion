@@ -1,0 +1,51 @@
+drafted scripts/bank/scopes/architectural-pattern.md (LLM draft: the owner vetoes)
+
+== pipeline architectural-pattern: scripts/bank/pipeline.py architectural-pattern
+[architectural-pattern] plan: running...
+[architectural-pattern] plan: done in 45s
+[architectural-pattern] harvest: running...
+[architectural-pattern] harvest: done in 10s
+[architectural-pattern] filter: running...
+  architectural-pattern: batch-00.b: 17 kept
+  architectural-pattern: batch-00.a: 16 kept
+[architectural-pattern] filter: done in 48s
+[architectural-pattern] compare: running...
+[architectural-pattern] compare: done in 0s
+[architectural-pattern] escalate: running...
+[architectural-pattern] escalate: done in 38s
+[architectural-pattern] merge: running...
+[architectural-pattern] merge: done in 12s
+[architectural-pattern] obvious: running...
+[architectural-pattern] obvious: done in 15s
+[architectural-pattern] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 15/60 real probe answers playable (25%); 0 Inbox-only, 45 added to the Inbox; misses: Clean architecture, Peer-to-peer, Event sourcing, REST, Onion architecture, Cell-based architecture, Staged event-driven architecture, Broker topology, Lambda architecture, Kappa architecture, Actor model, Reactor pattern ... (design/recall/architectural-pattern-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! architectural-pattern: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox architectural-pattern: scripts/bank/promote-inbox.py architectural-pattern
+architectural-pattern: 47 promoted
+47 Inbox lines promoted
+
+== pipeline architectural-pattern (from recall): scripts/bank/pipeline.py architectural-pattern --from recall
+[architectural-pattern] plan: done (skipped)
+[architectural-pattern] harvest: done (skipped)
+[architectural-pattern] filter: done (skipped)
+[architectural-pattern] compare: done (skipped)
+[architectural-pattern] escalate: done (skipped)
+[architectural-pattern] merge: done (skipped)
+[architectural-pattern] obvious: done (skipped)
+[architectural-pattern] recall: running...
+[architectural-pattern] recall: done in 0s
+[architectural-pattern] dupes: running...
+[architectural-pattern] dupes: done in 0s
+[architectural-pattern] links: running...
+[architectural-pattern] links: done in 28s
+[architectural-pattern] precision: running...
+[architectural-pattern] precision: done in 19s
+[architectural-pattern] report: running...
+[architectural-pattern] report: done in 0s
+[architectural-pattern] COMPLETE (still status: draft). Report: bank/reports/architectural-pattern.md
+[architectural-pattern] NEEDS A LOOK: link coverage: 28/68 answers have a verified link (41%); prompt link yes
+[architectural-pattern] NEEDS A LOOK: scripts/bank/plans/architectural-pattern.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[architectural-pattern] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Action–domain–responder; Hexagonal architecture, Blackboard): the owner vets them
+[architectural-pattern] NEEDS A LOOK: scripts/bank/obvious-draft/architectural-pattern.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

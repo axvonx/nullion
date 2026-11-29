@@ -1,0 +1,102 @@
+{
+ "kernel.pid_max": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/kernel.rst; the scope's own NPE example."
+ },
+ "net.netfilter.nf_conntrack_max": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real net.netfilter sysctl in the nf_conntrack docs; netfilter specialists and sysadmins know it, which fits Memory leak."
+ },
+ "vm.overcommit_ratio": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/vm.rst. Known mainly through overcommit_memory, so Race condition is a plausible deep-cut tier."
+ },
+ "vm.panic_on_oom": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/vm.rst. Systems people know it, so Memory leak fits."
+ },
+ "vm.nr_hugepages": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide/mm/hugetlbpage.rst and sysctl/vm.rst. Common among sysadmins; Memory leak is a fair tier."
+ },
+ "kernel.oops_limit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/kernel.rst. Deep internals, so Heisenbug fits."
+ },
+ "vm.dirty_ratio": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/vm.rst; the scope's own Memory leak example."
+ },
+ "fs.pipe-max-size": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/fs.rst. Deep cut, so Heisenbug fits."
+ },
+ "kernel.sched_util_clamp_max": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/kernel.rst (scheduler utilization clamping). Deep internals, so Heisenbug fits."
+ },
+ "net.core.bpf_jit_enable": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/net.rst. Specialists know it, so Race condition fits."
+ },
+ "vm.overcommit_memory": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/vm.rst; the scope's own NPE example. The bare 'overcommit_memory' alias is the same key."
+ },
+ "net.ipv4.tcp_keepalive_time": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide/sysctl/net.rst and ip-sysctl. Systems and network people know it, so Memory leak fits."
+ },
+ "vm.min_unmapped_ratio": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/vm.rst (zone reclaim, NUMA). Deep internals, so Heisenbug fits."
+ },
+ "net.core.netdev_max_backlog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/net.rst. Network tuners know it, so Race condition fits."
+ },
+ "fs.nr_open": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/fs.rst (per-process fd ceiling). Deep cut, so Heisenbug fits."
+ },
+ "net.netfilter.nf_conntrack_expect_max": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in the nf_conntrack sysctl docs. Deep netfilter internals, so Heisenbug fits."
+ },
+ "net.ipv4.tcp_mtu_probing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide/sysctl/net.rst and ip-sysctl. Network specialists know it, so Race condition fits."
+ },
+ "vm.lowmem_reserve_ratio": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/vm.rst. Deep MM internals, so Heisenbug fits."
+ },
+ "net.ipv4.tcp_challenge_ack_limit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in the ip-sysctl docs (challenge ACK rate limit). Deep cut, so Heisenbug fits."
+ },
+ "fs.protected_symlinks": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in admin-guide sysctl/fs.rst; the scope's own Race condition example."
+ }
+}

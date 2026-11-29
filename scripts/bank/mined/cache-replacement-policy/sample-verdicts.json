@@ -1,0 +1,102 @@
+{
+ "RRIP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named hardware re-reference family from Intel's ISCA 2010 work; specialist-level knowledge."
+ },
+ "CACHEUS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named learned policy from a FAST 2021 paper; deep internals only."
+ },
+ "Tree-PLRU": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named CPU approximation in scope's Recency sub-kind; the 'pseudo-LRU' alias is a family term and may be too generic."
+ },
+ "Glider": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named learned LLC policy from MICRO 2019; deep."
+ },
+ "SIEVE": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named policy from NSDI 2024, but the scope's own example places it at race, not memory leak."
+ },
+ "SLRU": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named segmented policy in scope's scan-resistant group; the scope example is NPE. The alias is a plain expansion."
+ },
+ "NRU": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named recency approximation in scope's Recency sub-kind; a classic OS-textbook name, so systems people would know it."
+ },
+ "LRU-MIN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named size-aware LRU variant (Abrams et al., web caching literature); obscure."
+ },
+ "MGLRU": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Linux kernel page-replacement design, which scope explicitly includes; kernel specialists know it."
+ },
+ "SIZE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named size-based web-cache policy from the 1996 removal-policy literature; specialist knowledge."
+ },
+ "GClock": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named generalized CLOCK policy in the literature; deep."
+ },
+ "SHiP++": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named signature-based hit-predictor extension (CRC2 2017); deep hardware knowledge."
+ },
+ "GD*": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named GreedyDual* policy (Jin and Bestavros, web caching); deep."
+ },
+ "DIP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named adaptive insertion/replacement hybrid (Qureshi, ISCA 2007); specialist knowledge. Borderline as an insertion policy, but adaptive hybrids are in scope."
+ },
+ "S3-FIFO": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named FIFO-queue policy from SOSP 2023; fits the queue-and-sweep sub-kinds and is specialist-level."
+ },
+ "ACME": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named adaptive multi-expert policy (Ari et al., 2002) in the caching literature, as I recall it; deep. Batch gives no source line, so this rests on memory."
+ },
+ "CLOCK": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named kind in scope's Queue and sweep group, but scope's example puts it at NPE. Off-by-one means nearly everyone names it first, and CLOCK is mainly known to OS people."
+ },
+ "LFRU": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named hybrid policy from the Named Data Networking caching literature; obscure."
+ },
+ "SRRIP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named static RRIP from ISCA 2010; scope's example is memory leak."
+ },
+ "SHiP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named signature-based hit predictor (Wu et al., MICRO 2011); deep hardware knowledge."
+ }
+}

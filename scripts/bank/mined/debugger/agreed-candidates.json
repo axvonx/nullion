@@ -1,0 +1,255 @@
+{
+ "debugger": [
+  {
+   "name": "gdb",
+   "aliases": [
+    "gdb-multiarch"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DDD",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Firebug",
+   "aliases": [
+    "firefox-firebug"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "rr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cgdb",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gede",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GEF",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gdb-dashboard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pwndbg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PEDA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ugdb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pyclewn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nemiver",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KDbg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Seer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RenderDoc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EDB",
+   "aliases": [
+    "edb-debugger"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BugStalker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "drgn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gdb",
+   "aliases": [
+    "GNU Debugger"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "lldb",
+   "aliases": [
+    "LLDB (debugger)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "pdb",
+   "aliases": [
+    "python debugger"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "WinDbg",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Xdebug",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OllyDbg",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DDD",
+   "aliases": [
+    "Data Display Debugger"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "rr",
+   "aliases": [
+    "Rr (debugging)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "dbx",
+   "aliases": [
+    "Dbx (debugger)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Turbo Debugger",
+   "aliases": [
+    "Borland Turbo Debugger"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SoftICE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft Script Debugger",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "x64dbg",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Arm DDT",
+   "aliases": [
+    "Allinea DDT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "gdbserver",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KGDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MacsBug",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mdb",
+   "aliases": [
+    "Modular Debugger"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intel Debugger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FusionDebug",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jasik Debugger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jinx Debugger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Remedy Debugger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RenderDoc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SIMMON",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UPS",
+   "aliases": [
+    "Ups (debugger)"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

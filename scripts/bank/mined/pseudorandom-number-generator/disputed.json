@@ -1,0 +1,168 @@
+[
+ {
+  "name": "Linear-feedback shift register",
+  "a": {
+   "name": "Linear-feedback shift register",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Linear-feedback shift register (Wikipedia Category:Pseudorandom number generators); linear_feedback_shift (boost/random include file names)",
+   "why": "the shift-register workhorse"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Knuth's subtractive generator",
+  "a": {
+   "name": "Knuth's subtractive generator",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "knuthran (ampl/gsl rng file names)",
+   "why": "TAOCP vol. 2 lagged subtractive generator"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Multiple recursive generator",
+  "a": {
+   "name": "Multiple recursive generator",
+   "aliases": [
+    "MRG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mrg (ampl/gsl rng file names)",
+   "why": "Knuth's linear recurrence over a prime modulus"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Combined linear congruential generator",
+  "a": {
+   "name": "Combined linear congruential generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Combined linear congruential generator (Wikipedia Category:Pseudorandom number generators); lecuyer21 (ampl/gsl rng file names)",
+   "why": "L'Ecuyer's two-LCG combination"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lehmer generator",
+  "a": {
+   "name": "Lehmer generator",
+   "aliases": [
+    "Lehmer random number generator"
+   ],
+   "judge": "leak",
+   "evidence": "Lehmer random number generator (Wikipedia Category:Pseudorandom number generators)",
+   "why": "the multiplicative congruential generator"
+  },
+  "b": {
+   "name": "Lehmer generator",
+   "aliases": [
+    "Lehmer random number generator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Lehmer random number generator",
+   "why": "multiplicative congruential ancestor"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MT19937-64",
+  "a": {
+   "name": "MT19937-64",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MersenneTwister64 (commons-rng source64)",
+   "why": "the 64-bit Mersenne Twister variant"
+  },
+  "b": {
+   "name": "MT19937-64",
+   "aliases": [
+    "MersenneTwister64"
+   ],
+   "judge": "npe",
+   "evidence": "commons source64 MersenneTwister64",
+   "why": "64-bit variant papers name"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Doty-Humphrey small fast counting generator",
+  "a": {
+   "name": "Doty-Humphrey small fast counting generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DotyHumphreySmallFastCounting32 (commons-rng source32)",
+   "why": "a small counting generator from Commons RNG"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jenkins small fast generator",
+  "a": {
+   "name": "Jenkins small fast generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JenkinsSmallFast32 (commons-rng source32)",
+   "why": "Bob Jenkins' small fast generator"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ARS",
+  "a": {
+   "name": "ARS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ars (DEShawResearch/random123 include file names)",
+   "why": "Random123's AES-round counter-based generator"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PCG-XSH-RR",
+  "a": null,
+  "b": {
+   "name": "PCG-XSH-RR",
+   "aliases": [
+    "PcgXshRr32"
+   ],
+   "judge": "race",
+   "evidence": "commons source32 PcgXshRr32",
+   "why": "named PCG variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ChaCha20",
+  "a": null,
+  "b": {
+   "name": "ChaCha20",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "CSPRNG in TLS"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jenkins small fast",
+  "a": null,
+  "b": {
+   "name": "Jenkins small fast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "commons source32 JenkinsSmallFast32",
+   "why": "Jenkins small fast generator"
+  },
+  "batch": "batch-00.txt"
+ }
+]

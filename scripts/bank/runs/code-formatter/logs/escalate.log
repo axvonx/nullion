@@ -1,0 +1,18 @@
+--- gemini via claude:claude-haiku-5-5 call, 47s, exit 0, prompt 4158 chars, stdout 1406 chars
+[15:42:26] Resolved all 25 disputes. Counts: **20 kept** (high confidence), **3 kept with `confidence: "low"`** (to the Inbox), **2 dropped**.
+
+Files written:
+- `scripts/bank/mined/code-formatter/resolved-candidates.json`
+- `scripts/bank/mined/code-formatter/resolved-aliases.json` (`{}`, since no aliases attach to existing answers)
+
+I could not run the `python3 -I -c "import json…"` validation because this session has no shell tool. The JSON is hand-written and should parse, but run that check before the next pipeline stage.
+
+**Decisions that need your attention:**
+- **Low confidence (Inbox):**
+  - `sqruff`: a SQL linter and formatter. The Out rule excludes linters with autofix, so it's a judgement call.
+  - `terraform fmt`: the scope lists it as a sub-kind ("as a program"), but the Out rule excludes subcommands, and this is a subcommand. The scope contradicts itself here, so you should decide.
+  - `phpcbf`: the autofix companion of PHP_CodeSniffer, which the Out rule would exclude. Its own project calls it a beautifier.
+- **Duplicates dropped:** the separate `indent` item is the same program as `GNU indent`. I did not make it an alias because "indent" is a common English word. The separate `Pint` item is the same as `Laravel Pint`, dropped for the same reason.
+- **Not decided here:** `swiftformat` and `xmlformatter` are in the batch but not in the dispute set, so I left them alone.
+
+

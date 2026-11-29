@@ -1,0 +1,143 @@
+{
+ "string-matching-algorithm": [
+  {
+   "name": "Boyer-Moore",
+   "aliases": [
+    "Boyer-Moore string-search algorithm",
+    "Boyer-Moore search",
+    "Boyer-Moore algorithm"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Boyer–Moore string-search algorithm",
+   "why": "canonical single-pattern search"
+  },
+  {
+   "name": "Knuth-Morris-Pratt",
+   "aliases": [
+    "KMP",
+    "Knuth-Morris-Pratt algorithm"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Knuth–Morris–Pratt algorithm",
+   "why": "canonical single-pattern search"
+  },
+  {
+   "name": "Rabin-Karp",
+   "aliases": [
+    "Rabin-Karp algorithm"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Rabin–Karp algorithm",
+   "why": "canonical hashing search"
+  },
+  {
+   "name": "Boyer-Moore-Horspool",
+   "aliases": [
+    "Horspool",
+    "Horspool algorithm"
+   ],
+   "judge": "npe",
+   "evidence": "Boyer–Moore–Horspool algorithm",
+   "why": "named simplification of Boyer-Moore"
+  },
+  {
+   "name": "Aho-Corasick",
+   "aliases": [
+    "Aho-Corasick algorithm"
+   ],
+   "judge": "npe",
+   "evidence": "Aho–Corasick algorithm",
+   "why": "multi-pattern automaton, widely taught"
+  },
+  {
+   "name": "Commentz-Walter",
+   "aliases": [
+    "Commentz-Walter algorithm"
+   ],
+   "judge": "race",
+   "evidence": "Commentz-Walter algorithm",
+   "why": "multi-pattern Boyer-Moore generalization"
+  },
+  {
+   "name": "Two-way string-matching",
+   "aliases": [
+    "Two-Way algorithm",
+    "Crochemore-Perrin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Two-way string-matching algorithm",
+   "why": "glibc strstr method, deep internals"
+  },
+  {
+   "name": "Raita",
+   "aliases": [
+    "Raita algorithm"
+   ],
+   "judge": "race",
+   "evidence": "Raita algorithm",
+   "why": "named Boyer-Moore variant"
+  },
+  {
+   "name": "Bitap",
+   "aliases": [
+    "Bitap algorithm"
+   ],
+   "judge": "leak",
+   "evidence": "Bitap algorithm",
+   "why": "bit-parallel, basis of agrep"
+  },
+  {
+   "name": "Levenshtein automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Levenshtein automaton",
+   "why": "approximate dictionary search method"
+  },
+  {
+   "name": "Zhu-Takaoka",
+   "aliases": [
+    "Zhu-Takaoka string matching algorithm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zhu–Takaoka string matching algorithm",
+   "why": "obscure two-character Boyer-Moore variant"
+  },
+  {
+   "name": "Apostolico-Giancarlo",
+   "aliases": [
+    "Apostolico-Giancarlo algorithm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apostolico–Giancarlo algorithm",
+   "why": "obscure multi-pattern method"
+  },
+  {
+   "name": "FM-index",
+   "aliases": [
+    "FM index"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FM-index",
+   "why": "compressed text index search"
+  },
+  {
+   "name": "Ukkonen's algorithm",
+   "aliases": [
+    "Ukkonen algorithm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ukkonen's algorithm",
+   "why": "suffix tree search, deep internals"
+  }
+ ],
+ "womm_candidates": [
+  "Two-way string-matching",
+  "Bitap",
+  "Boyer-Moore-Horspool"
+ ],
+ "bitflip_candidates": [
+  "Apostolico-Giancarlo",
+  "Zhu-Takaoka",
+  "FM-index"
+ ]
+}

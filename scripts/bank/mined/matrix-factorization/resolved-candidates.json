@@ -1,0 +1,37 @@
+{
+  "matrix-factorization": [
+    {
+      "name": "Bunch–Kaufman factorization",
+      "aliases": ["Bunch-Kaufman decomposition"],
+      "judge": "leak",
+      "why": "Pivoted LDLᵀ for symmetric indefinite matrices; named as a sub-kind in the scope spec. Not in batch-00 (both pass a and pass b cited memory, no source), so the scope spec is the only support; the two disputed spellings are one entry."
+    },
+    {
+      "name": "dynamic mode decomposition",
+      "aliases": ["DMD"],
+      "judge": "race",
+      "why": "Named data-driven modal decomposition of a snapshot matrix, listed in Wikipedia Category:Matrix decompositions (batch-00, Wikipedia titles). Specialists in fluid dynamics and data science know it by name."
+    },
+    {
+      "name": "Birkhoff factorization",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Only evidence is the Wikipedia Category:Matrix theory title in batch-00; the batch has no text showing it factors a finite matrix (it may be a loop-group or Riemann–Hilbert factorization). Owner should confirm it is a matrix factorization in the scope's sense."
+    },
+    {
+      "name": "Block LU decomposition",
+      "aliases": ["block LU factorization"],
+      "judge": "race",
+      "confidence": "low",
+      "why": "Named blocked variant of LU, a Wikipedia Category:Matrix decompositions title in batch-00. It is arguably the same factorization as LU computed blockwise (cf. LAPACK's blocked dgetrf), so it may belong as an alias of LU decomposition rather than its own entry; owner's call."
+    },
+    {
+      "name": "BiasSVD",
+      "aliases": ["bias SVD"],
+      "judge": "race",
+      "confidence": "low",
+      "why": "Named bias-augmented recommender factorization in the SVD family (same family as the scope's Funk SVD and SVD++). Batch-00 support is only the mlpack directory name bias_svd, a library binding, so the name's standing as a kind rests on the literature, which was not checked here."
+    }
+  ]
+}

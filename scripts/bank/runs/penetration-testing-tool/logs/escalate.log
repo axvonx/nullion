@@ -1,0 +1,10 @@
+--- gemini via claude:claude-haiku-5-5 call, 22s, exit 0, prompt 4125 chars, stdout 924 chars
+[15:13:52] Kept 6, low 0, dropped 0. Both files are written to `scripts/bank/mined/penetration-testing-tool/`.
+
+- **Kept, all six:** Burp Suite (off-by-one, alias "Burp"), Nessus (npe), Core Impact (race), Canvas (heisenbug), Immunity Debugger (race), Nexpose (leak). The scope spec names all six as in-scope examples or sub-kinds.
+- **Evidence:** none of the six names appears in `batch-00.txt`, so each rests on "memory (no source)". The filter rule allows that for real closed-source products, which is what these are. Pass b dropped all six for lack of a source line.
+- **Aliases:** `resolved-aliases.json` is `{}`. The one alias ("Burp") is in the candidate entry, since aliases for new candidates go there, not in the existing-answers file.
+
+I could not run the `python3 -I -c` JSON check because this session has no shell tool. I read both files back by eye and they look well-formed, but the check has not been run.
+
+

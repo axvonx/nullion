@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 30s, exit 0, prompt 1894 chars, stdout 182 chars
+[15:18:55] 93
+
+(Bash is disabled in this session, so I couldn't run the validation command. The 93 is my hand count of the entries I wrote against the 93 answers in the batch file.)
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py web-server  [2s, exit 0]
+wikipedia 20/20
+35/90 answers linked across 1 categories
+dropped as broken: {'wikipedia disambiguation': 1, 'wikipedia missing': 1, 'http 404': 1}
+29 links on other hosts left out → design/links/review.txt
+

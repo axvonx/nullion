@@ -1,0 +1,393 @@
+{
+ "linux-network-interface-type": [
+  {
+   "name": "Ethernet",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "loopback",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bridge",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bond",
+   "aliases": [
+    "bonding"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VLAN",
+   "aliases": [
+    "8021q"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "tun",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "veth",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "wireguard",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "macvlan",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "vxlan",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "tap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ipvlan",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "geneve",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dummy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "team",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "wlan",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ppp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CAN",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "gre",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "macsec",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vrf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ipip",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ip6tnl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ip6gre",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "netkit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vxcan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xfrm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vti",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vti6",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gtp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "macvtap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IPoIB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "batadv",
+   "aliases": [
+    "batman-adv"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "nlmon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bareudp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hsr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ifb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "slip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vcan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eql",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vsockmon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pfcp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netdevsim",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ovpn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "amt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "phonet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "6lowpan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mctp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ethernet",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "loopback",
+   "aliases": [
+    "loopback interface"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bridge",
+   "aliases": [
+    "ethernet bridge",
+    "linux ethernet bridge",
+    "linux bridge",
+    "software bridge"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bond",
+   "aliases": [
+    "bonding interface",
+    "bonding"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "vlan",
+   "aliases": [
+    "vlan interface"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "team",
+   "aliases": [
+    "team interface"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "veth",
+   "aliases": [
+    "veth pair"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "wireguard",
+   "aliases": [
+    "wireguard interface"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "vxlan",
+   "aliases": [
+    "vxlan tunnel",
+    "vxlan interface"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "gre",
+   "aliases": [
+    "gre tunnel"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ipip",
+   "aliases": [
+    "ipip tunnel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "sit",
+   "aliases": [
+    "sit tunnel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "vrf",
+   "aliases": [
+    "vrf interface"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ipvlan",
+   "aliases": [
+    "ipvlan interface"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "wifi",
+   "aliases": [
+    "wifi interface",
+    "wlan"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "batman-adv",
+   "aliases": [
+    "batadv",
+    "batman-adv interface"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lowpan",
+   "aliases": [
+    "lowpan interface"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xfrm",
+   "aliases": [
+    "xfrm interface"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ppp",
+   "aliases": [
+    "ppp interface"
+   ],
+   "judge": "npe"
+  }
+ ]
+}

@@ -1,0 +1,521 @@
+[
+ {
+  "name": "SSE2",
+  "aliases": [
+   "sse2"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "SSE",
+  "aliases": [
+   "sse"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "MMX",
+  "aliases": [
+   "mmx"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "SSE4.1",
+  "aliases": [
+   "sse4_1",
+   "SSE4_1"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "AVX",
+  "aliases": [
+   "avx"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "AVX2",
+  "aliases": [
+   "avx2"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "AVX-512",
+  "aliases": [
+   "AVX512",
+   "avx512"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "AES-NI",
+  "aliases": [
+   "aes",
+   "aesni",
+   "AES"
+  ],
+  "sub_kind": "Crypto and bit-manipulation accelerators",
+  "depth": "common"
+ },
+ {
+  "name": "PCLMULQDQ",
+  "aliases": [
+   "pclmulqdq",
+   "pclmul"
+  ],
+  "sub_kind": "Crypto and bit-manipulation accelerators",
+  "depth": "common"
+ },
+ {
+  "name": "RDRAND",
+  "aliases": [
+   "rdrand"
+  ],
+  "sub_kind": "Crypto and bit-manipulation accelerators",
+  "depth": "common"
+ },
+ {
+  "name": "VMX",
+  "aliases": [
+   "VT-x",
+   "Intel VT-x",
+   "vmx"
+  ],
+  "sub_kind": "Virtualization",
+  "depth": "common"
+ },
+ {
+  "name": "SVM",
+  "aliases": [
+   "AMD-V",
+   "amd-v",
+   "svm"
+  ],
+  "sub_kind": "Virtualization",
+  "depth": "common"
+ },
+ {
+  "name": "SMEP",
+  "aliases": [
+   "smep"
+  ],
+  "sub_kind": "Memory protection and isolation",
+  "depth": "common"
+ },
+ {
+  "name": "SMAP",
+  "aliases": [
+   "smap"
+  ],
+  "sub_kind": "Memory protection and isolation",
+  "depth": "common"
+ },
+ {
+  "name": "TSX",
+  "aliases": [
+   "Intel TSX",
+   "tsx"
+  ],
+  "sub_kind": "Transactional memory",
+  "depth": "common"
+ },
+ {
+  "name": "SSE3",
+  "aliases": [
+   "sse3",
+   "pni"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "SSSE3",
+  "aliases": [
+   "ssse3"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "SSE4.2",
+  "aliases": [
+   "sse4_2",
+   "SSE4_2"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "F16C",
+  "aliases": [
+   "f16c"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "FMA",
+  "aliases": [
+   "fma",
+   "FMA3"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "BMI1",
+  "aliases": [
+   "bmi1"
+  ],
+  "sub_kind": "Crypto and bit-manipulation accelerators",
+  "depth": "mid"
+ },
+ {
+  "name": "BMI2",
+  "aliases": [
+   "bmi2"
+  ],
+  "sub_kind": "Crypto and bit-manipulation accelerators",
+  "depth": "mid"
+ },
+ {
+  "name": "ADX",
+  "aliases": [
+   "adx"
+  ],
+  "sub_kind": "Crypto and bit-manipulation accelerators",
+  "depth": "mid"
+ },
+ {
+  "name": "SHA extensions",
+  "aliases": [
+   "sha_ni",
+   "SHA-NI",
+   "SHA ni"
+  ],
+  "sub_kind": "Crypto and bit-manipulation accelerators",
+  "depth": "mid"
+ },
+ {
+  "name": "EPT",
+  "aliases": [
+   "ept",
+   "Extended Page Tables"
+  ],
+  "sub_kind": "Virtualization",
+  "depth": "mid"
+ },
+ {
+  "name": "NPT",
+  "aliases": [
+   "npt",
+   "RVI",
+   "Nested Page Tables"
+  ],
+  "sub_kind": "Virtualization",
+  "depth": "mid"
+ },
+ {
+  "name": "RTM",
+  "aliases": [
+   "rtm"
+  ],
+  "sub_kind": "Transactional memory",
+  "depth": "mid"
+ },
+ {
+  "name": "HLE",
+  "aliases": [
+   "hle"
+  ],
+  "sub_kind": "Transactional memory",
+  "depth": "mid"
+ },
+ {
+  "name": "IBRS",
+  "aliases": [
+   "ibrs"
+  ],
+  "sub_kind": "Speculative-execution controls",
+  "depth": "mid"
+ },
+ {
+  "name": "IBPB",
+  "aliases": [
+   "ibpb"
+  ],
+  "sub_kind": "Speculative-execution controls",
+  "depth": "mid"
+ },
+ {
+  "name": "STIBP",
+  "aliases": [
+   "stibp"
+  ],
+  "sub_kind": "Speculative-execution controls",
+  "depth": "mid"
+ },
+ {
+  "name": "PAE",
+  "aliases": [
+   "pae",
+   "Physical Address Extension"
+  ],
+  "sub_kind": "Paging and cache control",
+  "depth": "mid"
+ },
+ {
+  "name": "1 GB pages",
+  "aliases": [
+   "pdpe1gb",
+   "1GB pages",
+   "1 GB huge pages"
+  ],
+  "sub_kind": "Paging and cache control",
+  "depth": "mid"
+ },
+ {
+  "name": "CLFLUSHOPT",
+  "aliases": [
+   "clflushopt"
+  ],
+  "sub_kind": "Paging and cache control",
+  "depth": "mid"
+ },
+ {
+  "name": "TSC-deadline timer",
+  "aliases": [
+   "tsc_deadline_timer",
+   "TSC deadline"
+  ],
+  "sub_kind": "Interrupts and timers",
+  "depth": "mid"
+ },
+ {
+  "name": "x2APIC",
+  "aliases": [
+   "x2apic"
+  ],
+  "sub_kind": "Interrupts and timers",
+  "depth": "deep"
+ },
+ {
+  "name": "AVX512F",
+  "aliases": [
+   "avx512f"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "AVX512VL",
+  "aliases": [
+   "avx512vl"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "AVX512VNNI",
+  "aliases": [
+   "avx512_vnni",
+   "avx512vnni"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "AMX-TILE",
+  "aliases": [
+   "amx_tile",
+   "AMX"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "XSAVEOPT",
+  "aliases": [
+   "xsaveopt"
+  ],
+  "sub_kind": "SIMD and vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "RDSEED",
+  "aliases": [
+   "rdseed"
+  ],
+  "sub_kind": "Crypto and bit-manipulation accelerators",
+  "depth": "deep"
+ },
+ {
+  "name": "RDPID",
+  "aliases": [
+   "rdpid"
+  ],
+  "sub_kind": "Interrupts and timers",
+  "depth": "deep"
+ },
+ {
+  "name": "WAITPKG",
+  "aliases": [
+   "waitpkg"
+  ],
+  "sub_kind": "Interrupts and timers",
+  "depth": "deep"
+ },
+ {
+  "name": "UINTR",
+  "aliases": [
+   "uintr"
+  ],
+  "sub_kind": "Interrupts and timers",
+  "depth": "deep"
+ },
+ {
+  "name": "WRMSRNS",
+  "aliases": [
+   "wrmsrns"
+  ],
+  "sub_kind": "Interrupts and timers",
+  "depth": "deep"
+ },
+ {
+  "name": "constant_tsc",
+  "aliases": [
+   "constant TSC"
+  ],
+  "sub_kind": "Interrupts and timers",
+  "depth": "deep"
+ },
+ {
+  "name": "invariant TSC",
+  "aliases": [
+   "nonstop_tsc",
+   "invariant_tsc"
+  ],
+  "sub_kind": "Interrupts and timers",
+  "depth": "deep"
+ },
+ {
+  "name": "ENQCMD",
+  "aliases": [
+   "enqcmd"
+  ],
+  "sub_kind": "Virtualization",
+  "depth": "deep"
+ },
+ {
+  "name": "MOVDIRI",
+  "aliases": [
+   "movdiri"
+  ],
+  "sub_kind": "Paging and cache control",
+  "depth": "deep"
+ },
+ {
+  "name": "MOVDIR64B",
+  "aliases": [
+   "movdir64b"
+  ],
+  "sub_kind": "Paging and cache control",
+  "depth": "deep"
+ },
+ {
+  "name": "CLDEMOTE",
+  "aliases": [
+   "cldemote"
+  ],
+  "sub_kind": "Paging and cache control",
+  "depth": "deep"
+ },
+ {
+  "name": "CLWB",
+  "aliases": [
+   "clwb"
+  ],
+  "sub_kind": "Paging and cache control",
+  "depth": "deep"
+ },
+ {
+  "name": "PSE-36",
+  "aliases": [
+   "pse36",
+   "PSE36"
+  ],
+  "sub_kind": "Paging and cache control",
+  "depth": "deep"
+ },
+ {
+  "name": "LA57",
+  "aliases": [
+   "la57",
+   "5-level paging"
+  ],
+  "sub_kind": "Paging and cache control",
+  "depth": "deep"
+ },
+ {
+  "name": "PKU",
+  "aliases": [
+   "pku",
+   "protection keys"
+  ],
+  "sub_kind": "Memory protection and isolation",
+  "depth": "deep"
+ },
+ {
+  "name": "TME",
+  "aliases": [
+   "tme",
+   "Total Memory Encryption"
+  ],
+  "sub_kind": "Memory protection and isolation",
+  "depth": "deep"
+ },
+ {
+  "name": "SGX",
+  "aliases": [
+   "Intel SGX",
+   "sgx"
+  ],
+  "sub_kind": "Memory protection and isolation",
+  "depth": "deep"
+ },
+ {
+  "name": "RDCL_NO",
+  "aliases": [
+   "rdcl_no"
+  ],
+  "sub_kind": "Speculative-execution controls",
+  "depth": "deep"
+ },
+ {
+  "name": "SSBD",
+  "aliases": [
+   "ssbd",
+   "Speculative Store Bypass Disable"
+  ],
+  "sub_kind": "Speculative-execution controls",
+  "depth": "deep"
+ },
+ {
+  "name": "SERIALIZE",
+  "aliases": [
+   "serialize"
+  ],
+  "sub_kind": "Speculative-execution controls",
+  "depth": "deep"
+ }
+]

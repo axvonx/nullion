@@ -1,0 +1,24 @@
+{
+  "static-analysis-tool": [
+    {"name": "CodeSonar", "aliases": [], "judge": "heisenbug", "why": "commercial whole-program bug finder (GrammaTech); niche outside safety-critical C"},
+    {"name": "Klocwork", "aliases": [], "judge": "leak", "why": "commercial C/C++ and Java analyser that systems and embedded people know"},
+    {"name": "ESC/Java", "aliases": [], "judge": "heisenbug", "why": "extended static checker for Java, a research system named in the field"},
+    {"name": "Cflow", "aliases": [], "judge": "heisenbug", "why": "C call-graph analyser that reads source without running it"},
+    {"name": "Veracode", "aliases": [], "judge": "leak", "why": "commercial SAST service that application-security people know"},
+    {"name": "Checkmarx", "aliases": [], "judge": "leak", "why": "commercial SAST product that application-security people know"},
+    {"name": "coala", "aliases": [], "judge": "heisenbug", "why": "multi-language linting framework, niche; written lowercase by its project"},
+    {"name": "CodeScene", "aliases": [], "judge": "heisenbug", "why": "code health analyser, commercial and niche"},
+    {"name": "Qodana", "aliases": [], "judge": "heisenbug", "why": "JetBrains CI code-inspection platform, niche outside JetBrains users"},
+    {"name": "NDepend", "aliases": [], "judge": "heisenbug", "why": ".NET rule-based analyser that reads compiled assemblies"},
+    {"name": "CppDepend", "aliases": [], "judge": "heisenbug", "why": "C++ rule-based analyser; written CppDepend by its vendor"},
+    {"name": "JArchitect", "aliases": [], "judge": "heisenbug", "why": "Java rule-based analyser that reads compiled bytecode"},
+    {"name": "Perl::Critic", "aliases": [], "judge": "leak", "why": "Perl linter that Perl developers know by name"},
+    {"name": "RIPS", "aliases": [], "judge": "leak", "why": "PHP security scanner that security people know"},
+    {"name": "Fortify", "aliases": ["Fortify Software"], "judge": "leak", "why": "commercial SAST product, usually said as Fortify"},
+    {"name": "deptry", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "finds unused and missing Python dependencies by static import scan; a dependency checker, so membership is unclear"},
+    {"name": "guarddog", "aliases": [], "judge": "heisenbug", "why": "static scanner for malicious packages (Semgrep rules and heuristics)"},
+    {"name": "EmmyLua Analyzer", "aliases": [], "judge": "heisenbug", "why": "Lua static analyser"},
+    {"name": "ast-grep", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "structural search and lint tool; its lint side is in scope but search and rewrite are the main use, so membership is unclear"},
+    {"name": "kondo", "aliases": [], "judge": "heisenbug", "why": "Clojure linter that finds unused code, niche"}
+  ]
+}

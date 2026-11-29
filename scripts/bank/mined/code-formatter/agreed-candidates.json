@@ -1,0 +1,621 @@
+{
+ "code-formatter": [
+  {
+   "name": "Black",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Prettier",
+   "aliases": [
+    "prettierd"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "gofmt",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "rustfmt",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "clang-format",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "astyle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "uncrustify",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "yapf",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "scalafmt",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "autopep8",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "gofumpt",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "goimports",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "google-java-format",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Biome",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ocamlformat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fprettify",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dprint",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sqlfluff",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "elm-format",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "shfmt",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "stylua",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ktfmt",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "csharpier",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "js-beautify",
+   "aliases": [
+    "html_beautify",
+    "css_beautify"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "swift-format",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "php-cs-fixer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "perltidy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pg_format",
+   "aliases": [
+    "pgFormatter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "buildifier",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cmake-format",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "stylish-haskell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nixpkgs-fmt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "latexindent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "qmlformat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "verible",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nimpretty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oxfmt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "djlint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "docformatter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fish_indent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cabal-fmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ormolu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fourmolu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hindent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zprint",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nixfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "alejandra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gdformat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fantomas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ocp-indent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "asmfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bpfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bean-format",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "blade-formatter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cbfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "djangofmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dockerfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "docstrfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "easy-coding-standard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "efmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "erb-format",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "erlfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "findent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fixjson",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fnlfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ghokin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gluon_fmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "golines",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hledger-fmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "htmlbeautifier",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hurlfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "janet-format",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "jsonnetfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kdlfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kulala-fmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "leptosfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "liquidsoap-prettier",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "markdownfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mdsf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mdslw",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nginxfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nufmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "odinfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "openapi-format",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "palantir-java-format",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "panache",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pasfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pretty-php",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "prettypst",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "typstfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "typstyle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "purs-tidy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pyink",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pyproject-fmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "racketfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "reformat-gherkin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rstfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rubyfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rufo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sleek",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "smlfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "snakefmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sql-formatter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sqlfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "standard-clj",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "styler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "syntax_tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "taplo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tclfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tex-fmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tombi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "txtpbfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ufmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xmlformatter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yamlfix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yamlfmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yew-fmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cljstyle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gersemi",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

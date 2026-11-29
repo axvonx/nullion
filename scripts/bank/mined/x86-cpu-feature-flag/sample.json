@@ -1,0 +1,117 @@
+[
+ {
+  "name": "MMX",
+  "aliases": [
+   "MMX instruction set"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "AVX512VL",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IBRS",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PAT",
+  "aliases": [
+   "Page attribute table"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "EPT",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CLWB",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MPX",
+  "aliases": [
+   "Intel MPX"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PKU",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TME",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "IBPB",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "WAITPKG",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "NX bit",
+  "aliases": [
+   "no-execute",
+   "XD bit"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SERIALIZE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "F16C",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "PSE",
+  "aliases": [
+   "Page Size Extension"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SSE4",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SSSE3",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "AES-NI",
+  "aliases": [
+   "AES instruction set",
+   "aes",
+   "AES instructions"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "CLFLUSHOPT",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AVX512VNNI",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

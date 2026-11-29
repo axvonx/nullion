@@ -1,0 +1,91 @@
+{
+ "bootloader": [
+  {
+   "name": "GRUB",
+   "aliases": [
+    "grub2"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LILO",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "U-Boot",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SYSLINUX",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Limine",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPXE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Petitboot",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ELILO",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rEFInd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quik",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yaboot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SILO",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "aboot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MILO",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PALO",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "arcload",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "m1n1",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 39s, exit 0, prompt 16501 chars, stdout 16 chars
+[15:19:58] done
+
+
+!!! attempt 1 rejected: ValueError: listing {'repo': 'nvim-treesitter/nvim-treesitter', 'path': 'queries', 'type': 'dir'} does not resolve on GitHub: gh api repos/nvim-treesitter/nvim-treesitter/contents/queries --jq .[] | select(.type=="dir") | .name failed (1): gh: Not Found (HTTP 404)
+--- gemini via claude:claude-haiku-5-5 call, 18s, exit 0, prompt 16856 chars, stdout 16 chars
+[15:20:17] done
+
+

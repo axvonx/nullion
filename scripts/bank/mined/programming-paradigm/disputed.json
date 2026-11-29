@@ -1,0 +1,122 @@
+[
+ {
+  "name": "Tacit programming",
+  "a": {
+   "name": "Tacit programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Programming paradigms list: 'Tacit programming'",
+   "why": "named point-free style"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Function-level programming",
+  "a": {
+   "name": "Function-level programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Programming paradigms list: 'Function-level programming'",
+   "why": "named Backus-style model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Modular programming",
+  "a": {
+   "name": "Modular programming",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Programming paradigms list: 'Modular programming'",
+   "why": "named style"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Value-level programming",
+  "a": {
+   "name": "Value-level programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Programming paradigms list: 'Value-level programming'",
+   "why": "named paradigm"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Data-driven programming",
+  "a": {
+   "name": "Data-driven programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Programming paradigms list: 'Data-driven programming'",
+   "why": "named paradigm"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Extensible programming",
+  "a": {
+   "name": "Extensible programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Programming paradigms list: 'Extensible programming'",
+   "why": "named style"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Total functional programming",
+  "a": {
+   "name": "Total functional programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Programming paradigms list: 'Total functional programming'",
+   "why": "named functional style"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stream processing",
+  "a": {
+   "name": "Stream processing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Programming paradigms list: 'Stream processing'",
+   "why": "named dataflow-style model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Metaprogramming",
+  "a": null,
+  "b": {
+   "name": "Metaprogramming",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia paradigms category: Metaprogramming",
+   "why": "named style, broad"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Invariant-based programming",
+  "a": null,
+  "b": {
+   "name": "Invariant-based programming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia paradigms category: Invariant-based programming",
+   "why": "niche research model"
+  },
+  "batch": "batch-00.txt"
+ }
+]

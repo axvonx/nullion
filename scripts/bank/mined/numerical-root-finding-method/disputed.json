@@ -1,0 +1,28 @@
+[
+ {
+  "name": "Anderson acceleration",
+  "a": {
+   "name": "Anderson acceleration",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Root-finding algorithms (article titles): \"Anderson acceleration\"",
+   "why": "named acceleration of fixed-point iteration, offered as a root-finding method by SciPy's root(method='anderson'); distinct from Anderson–Björck"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Quasi-Newton method",
+  "a": {
+   "name": "Quasi-Newton method",
+   "aliases": [
+    "quasi-Newton"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Root-finding algorithms (article titles): \"Quasi-Newton method\"",
+   "why": "named family of Newton-type methods for systems of equations (Broyden's method is a member); the family name is a named kind"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,30 @@
+--- haiku call, 61s, exit 0, prompt 3742 chars, stdout 7886 chars
+ght and embedded servers", "depth": "deep"},
+{"name": "GoAhead WebServer", "aliases": ["GoAhead", "Embedthis GoAhead"], "sub_kind": "lightweight and embedded servers", "depth": "deep"},
+{"name": "Appweb", "aliases": ["Embedthis Appweb"], "sub_kind": "lightweight and embedded servers", "depth": "deep"},
+{"name": "Oracle HTTP Server", "aliases": ["OHS"], "sub_kind": "platform servers in their own stacks", "depth": "deep"},
+{"name": "Mongrel", "aliases": ["Mongrel web server"], "sub_kind": "WSGI, Rack and similar gateways that run apps behind a web server", "depth": "deep"},
+{"name": "HTTP.sys", "aliases": ["http.sys"], "sub_kind": "platform servers in their own stacks", "depth": "deep"},
+{"name": "TUX", "aliases": ["TUX web server", "Red Hat TUX"], "sub_kind": "historical servers", "depth": "deep"},
+{"name": "khttpd", "aliases": ["kHTTPd"], "sub_kind": "platform servers in their own stacks", "depth": "deep"},
+{"name": "bozohttpd", "aliases": ["bozo httpd"], "sub_kind": "lightweight and embedded servers", "depth": "deep"},
+{"name": "IBM HTTP Server", "aliases": ["IHS", "IBM Apache"], "sub_kind": "general-purpose HTTP servers", "depth": "deep"},
+{"name": "Stronghold", "aliases": ["C2Net Stronghold", "Red Hat Stronghold"], "sub_kind": "historical servers", "depth": "deep"},
+{"name": "ZServer", "aliases": ["Zope ZServer"], "sub_kind": "historical servers", "depth": "deep"},
+{"name": "Oracle Web Listener", "aliases": ["OWL"], "sub_kind": "historical servers", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 14s, exit 0, prompt 4033 chars, stdout 2820 chars
+"why": "Appweb is a named embedded HTTP web server from Embedthis."},
+{"guess": "Oracle HTTP Server", "member": true, "name": "Oracle HTTP Server", "tier": "race", "why": "Oracle HTTP Server is a named web server product, built on Apache httpd, shipped in Oracle's middleware stack."},
+{"guess": "HTTP.sys", "member": true, "name": "HTTP.sys", "tier": "heisenbug", "why": "HTTP.sys is the named Windows kernel-mode driver that accepts HTTP requests and serves them for IIS, which is a real, documented server component."},
+{"guess": "khttpd", "member": true, "name": "khttpd", "tier": "heisenbug", "why": "khttpd was a named in-kernel HTTP server for Linux, written by Ingo Molnar around 2000."},
+{"guess": "IBM HTTP Server", "member": true, "name": "IBM HTTP Server", "tier": "race", "why": "IBM HTTP Server is a named web server product, built on Apache httpd, that IBM ships with WebSphere."},
+{"guess": "Stronghold", "member": true, "name": "Stronghold", "tier": "heisenbug", "why": "Stronghold was a named commercial, security-hardened Apache-derived web server from C2Net."},
+{"guess": "ZServer", "member": true, "name": "ZServer", "tier": "heisenbug", "why": "ZServer is the named HTTP (and FTP) server component of the Zope application server."},
+{"guess": "Oracle Web Listener", "member": true, "name": "Oracle Web Listener", "tier": "heisenbug", "why": "Oracle Web Listener is a named historical Oracle web server, the predecessor of Oracle HTTP Server in Oracle Application Server."}]
+```
+
+

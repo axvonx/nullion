@@ -1,0 +1,101 @@
+{
+ "physics-engine": [
+  {
+   "name": "Box2D",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bullet",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PhysX",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Havok",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Chipmunk",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cannon.js",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Jolt Physics",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Open Dynamics Engine",
+   "aliases": [
+    "ODE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AGX Dynamics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Project Chrono",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vortex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Simulation Open Framework Architecture",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Euphoria",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Endorphin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Newton Game Dynamics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Godot Physics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Molecular Matter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meqon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phyz",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

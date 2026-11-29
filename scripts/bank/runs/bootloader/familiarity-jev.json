@@ -1,0 +1,234 @@
+{
+ "GRUB": {
+  "score": 4.71,
+  "confidence": 0.68
+ },
+ "LILO": {
+  "score": 2.64,
+  "confidence": 0.61
+ },
+ "U-Boot": {
+  "score": 2.74,
+  "confidence": 0.68
+ },
+ "SYSLINUX": {
+  "score": 2.85,
+  "confidence": 0.7
+ },
+ "Windows Boot Manager": {
+  "score": 3.52,
+  "confidence": 0.5
+ },
+ "Limine": {
+  "score": 1.27,
+  "confidence": 0.71
+ },
+ "iPXE": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "systemd-boot": {
+  "score": 2.25,
+  "confidence": 0.67
+ },
+ "NTLDR": {
+  "score": 2.58,
+  "confidence": 0.55
+ },
+ "ELILO": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "OpenCore": {
+  "score": 1.82,
+  "confidence": 0.68
+ },
+ "BOOTX": {
+  "score": 1.91,
+  "confidence": 0.4
+ },
+ "PXELINUX": {
+  "score": 1.6,
+  "confidence": 0.59
+ },
+ "GRUB Legacy": {
+  "score": 2.18,
+  "confidence": 0.54
+ },
+ "SILO": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "aboot": {
+  "score": 1.72,
+  "confidence": 0.52
+ },
+ "MILO": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "RedBoot": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "boot2": {
+  "score": 1.56,
+  "confidence": 0.57
+ },
+ "ZFSBootMenu": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "boot.efi": {
+  "score": 1.95,
+  "confidence": 0.49
+ },
+ "Chameleon": {
+  "score": 1.47,
+  "confidence": 0.5
+ },
+ "winload": {
+  "score": 2.1,
+  "confidence": 0.61
+ },
+ "OS/2 Boot Manager": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "GRUB4DOS": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "FreeLoader": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "U-Boot SPL": {
+  "score": 0.88,
+  "confidence": 0.7
+ },
+ "MCUboot": {
+  "score": 1.21,
+  "confidence": 0.73
+ },
+ "iBoot": {
+  "score": 1.55,
+  "confidence": 0.62
+ },
+ "rEFInd": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "Quik": {
+  "score": 1.22,
+  "confidence": 0.43
+ },
+ "Yaboot": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "arcload": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "m1n1": {
+  "score": 1.44,
+  "confidence": 0.59
+ },
+ "Etherboot": {
+  "score": 1.25,
+  "confidence": 0.68
+ },
+ "boot0": {
+  "score": 1.29,
+  "confidence": 0.63
+ },
+ "TrustedGRUB2": {
+  "score": 1.1,
+  "confidence": 0.6
+ },
+ "Cromwell": {
+  "score": 0.68,
+  "confidence": 0.7
+ },
+ "arcboot": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "rEFIt": {
+  "score": 1.22,
+  "confidence": 0.74
+ },
+ "LOADLIN": {
+  "score": 1.57,
+  "confidence": 0.58
+ },
+ "GRUB stage 1.5": {
+  "score": 1.15,
+  "confidence": 0.62
+ },
+ "GRUB stage 1": {
+  "score": 2.0,
+  "confidence": 0.4
+ },
+ "BeOS Boot Manager": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Plop Boot Manager": {
+  "score": 0.94,
+  "confidence": 0.73
+ },
+ "XOSL": {
+  "score": 0.85,
+  "confidence": 0.71
+ },
+ "BootMagic": {
+  "score": 1.43,
+  "confidence": 0.6
+ },
+ "Gujin": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "pygrub": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "efilinux": {
+  "score": 1.61,
+  "confidence": 0.39
+ },
+ "RouterBOOT": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "Depthcharge": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "pxegrub": {
+  "score": 1.35,
+  "confidence": 0.59
+ },
+ "pxeboot": {
+  "score": 1.64,
+  "confidence": 0.58
+ },
+ "HP-UX ISL": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "bootblk": {
+  "score": 0.83,
+  "confidence": 0.61
+ },
+ "boot1": {
+  "score": 1.28,
+  "confidence": 0.56
+ },
+ "gptboot": {
+  "score": 0.53,
+  "confidence": 0.74
+ }
+}

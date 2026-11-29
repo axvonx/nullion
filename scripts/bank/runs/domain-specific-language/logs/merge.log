@@ -1,0 +1,35 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py domain-specific-language /Users/axvon/nullion/scripts/bank/mined/domain-specific-language/final.json /Users/axvon/nullion/scripts/bank/mined/domain-specific-language/agreed /Users/axvon/nullion/scripts/bank/mined/domain-specific-language/resolved  [0s, exit 0]
+note: XQuery: batches disagree (race vs leak); keeping the shallower
+note: DAX: batches disagree (race vs leak); keeping the shallower
+note: Stan: batches disagree (heisenbug vs race); keeping the shallower
+note: Expect: batches disagree (leak vs race); keeping the shallower
+note: Property Specification Language: batches disagree (race vs heisenbug); keeping the shallower
+note: SAS language: batches disagree (leak vs race); keeping the shallower
+note: ABEL: batches disagree (heisenbug vs race); keeping the shallower
+note: AHDL: batches disagree (heisenbug vs leak); keeping the shallower
+note: Datalog: batches disagree (race vs heisenbug); keeping the shallower
+note: SPICE: batches disagree (leak vs race); keeping the shallower
+note: QML: batches disagree (npe vs race); keeping the shallower
+note: Augmented Backus-Naur Form: batches disagree (leak vs heisenbug); keeping the shallower
+note: Jakarta Persistence Query Language: batches disagree (race vs heisenbug); keeping the shallower
+domain-specific-language: 341 new candidates -> /Users/axvon/nullion/scripts/bank/mined/domain-specific-language/final.json; 0 aliases added to bank/languages-tools/domain-specific-language.md
+
+--- haiku call, 11s, exit 0, prompt 9874 chars, stdout 77 chars
+[15:28:50] {"bitflip": "GNU poke", "womm": ["Starlark", "Dhall", "Esterel"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/domain-specific-language/final.json /Users/axvon/nullion-corpora  [3s, exit 0]
+domain-specific-language: filled 341 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  15:28:53
+   Duration  404ms (transform 75%, import 14%, tests 10%, worker 1%)
+
+

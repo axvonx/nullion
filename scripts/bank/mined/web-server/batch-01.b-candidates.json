@@ -1,0 +1,461 @@
+{
+ "web-server": [
+  {
+   "name": "nginx",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Repology www-servers/nginx; Wikipedia Nginx",
+   "why": "major general-purpose server"
+  },
+  {
+   "name": "Apache httpd",
+   "aliases": [
+    "Apache HTTP Server",
+    "Apache",
+    "httpd"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Repology www-servers/apache; Wikipedia Apache HTTP Server",
+   "why": "the Apache web server"
+  },
+  {
+   "name": "IIS",
+   "aliases": [
+    "Internet Information Services",
+    "Microsoft IIS"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Internet Information Services",
+   "why": "Microsoft's web server"
+  },
+  {
+   "name": "Caddy",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Repology www-servers/caddy; Wikipedia Caddy (web server)",
+   "why": "well-known modern server"
+  },
+  {
+   "name": "lighttpd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Repology www-servers/lighttpd; Wikipedia Lighttpd",
+   "why": "popular lightweight server"
+  },
+  {
+   "name": "Cherokee",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Cherokee (web server)",
+   "why": "known lightweight server"
+  },
+  {
+   "name": "Hiawatha",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Repology www-servers/hiawatha; Wikipedia Hiawatha",
+   "why": "security-focused Unix server"
+  },
+  {
+   "name": "thttpd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Thttpd",
+   "why": "classic small server"
+  },
+  {
+   "name": "Boa",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Boa (web server)",
+   "why": "classic embedded server"
+  },
+  {
+   "name": "Mongoose",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Mongoose (web server)",
+   "why": "embedded C web server"
+  },
+  {
+   "name": "Apache Tomcat",
+   "aliases": [
+    "tomcat"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Apache Tomcat; openindiana apache-tomcat",
+   "why": "servlet container"
+  },
+  {
+   "name": "Jetty",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Jetty (web server)",
+   "why": "Java servlet container"
+  },
+  {
+   "name": "Traefik",
+   "aliases": [
+    "Traefik Proxy"
+   ],
+   "judge": "leak",
+   "evidence": "Repology openmandriva traefik; Wikipedia Traefik Proxy",
+   "why": "reverse proxy that serves"
+  },
+  {
+   "name": "Zeus Web Server",
+   "aliases": [
+    "Zeus"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Zeus Web Server",
+   "why": "historical commercial server"
+  },
+  {
+   "name": "Puma",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Puma (web server); Repology puma",
+   "why": "Ruby server named as one"
+  },
+  {
+   "name": "Gunicorn",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Gunicorn; Repology www-servers/gunicorn",
+   "why": "Python WSGI HTTP server"
+  },
+  {
+   "name": "NCSA HTTPd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia NCSA HTTPd",
+   "why": "early historic web server"
+  },
+  {
+   "name": "CERN httpd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia CERN httpd",
+   "why": "first-generation web server"
+  },
+  {
+   "name": "Roxen",
+   "aliases": [
+    "Roxen Web Server"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Roxen (web server)",
+   "why": "Pike-based historic server"
+  },
+  {
+   "name": "LiteSpeed Web Server",
+   "aliases": [
+    "LiteSpeed"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia LiteSpeed Web Server",
+   "why": "Apache-compatible commercial server"
+  },
+  {
+   "name": "H2O",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Repology www-servers/h2o; Wikipedia H2O (web server)",
+   "why": "HTTP/2-focused server"
+  },
+  {
+   "name": "Mongrel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Mongrel (web server)",
+   "why": "early Ruby web server"
+  },
+  {
+   "name": "Mongrel2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Mongrel2; Repology www-servers",
+   "why": "ZeroMQ-based Ruby server"
+  },
+  {
+   "name": "WEBrick",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia WEBrick",
+   "why": "bundled Ruby server"
+  },
+  {
+   "name": "Unicorn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Unicorn (web server)",
+   "why": "Ruby Unix-only server"
+  },
+  {
+   "name": "Yaws",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Yaws (web server)",
+   "why": "Erlang web server"
+  },
+  {
+   "name": "AOLserver",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia AOLserver",
+   "why": "historic AOL server"
+  },
+  {
+   "name": "NaviServer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia NaviServer",
+   "why": "AOLserver descendant"
+  },
+  {
+   "name": "CL-HTTP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia CL-HTTP",
+   "why": "Common Lisp web server"
+  },
+  {
+   "name": "Oracle iPlanet Web Server",
+   "aliases": [
+    "iPlanet Web Server"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Oracle iPlanet Web Server",
+   "why": "Netscape-lineage enterprise server"
+  },
+  {
+   "name": "Google Web Server",
+   "aliases": [
+    "GWS"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Google Web Server",
+   "why": "Google's own server software"
+  },
+  {
+   "name": "uWSGI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia UWSGI; Repology www-servers/uwsgi",
+   "why": "WSGI server and gateway"
+  },
+  {
+   "name": "Cheroot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Repology py-cheroot; CherryPy's HTTP server",
+   "why": "pure-Python HTTP server"
+  },
+  {
+   "name": "Waitress",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Repology py-waitress; WSGI server",
+   "why": "pure-Python WSGI server"
+  },
+  {
+   "name": "Tornado",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Tornado (web server)",
+   "why": "Python server and framework"
+  },
+  {
+   "name": "Uvicorn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Repology py-uvicorn",
+   "why": "ASGI web server"
+  },
+  {
+   "name": "Hypercorn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Repology py-hypercorn",
+   "why": "ASGI web server"
+  },
+  {
+   "name": "CivetWeb",
+   "aliases": [
+    "civetweb"
+   ],
+   "judge": "race",
+   "evidence": "Repology www-servers/civetweb",
+   "why": "embedded C web server"
+  },
+  {
+   "name": "NGINX Unit",
+   "aliases": [
+    "nginx-unit"
+   ],
+   "judge": "race",
+   "evidence": "Repology www-servers/nginx-unit",
+   "why": "nginx's app server"
+  },
+  {
+   "name": "Phusion Passenger",
+   "aliases": [
+    "Passenger"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Phusion Passenger",
+   "why": "app server for Apache/nginx"
+  },
+  {
+   "name": "Xitami",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Xitami",
+   "why": "obscure Windows-era server"
+  },
+  {
+   "name": "Sambar Server",
+   "aliases": [
+    "Sambar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Sambar Server",
+   "why": "Windows-era server"
+  },
+  {
+   "name": "MacHTTP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia MacHTTP",
+   "why": "early Mac web server"
+  },
+  {
+   "name": "NetPresenz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia NetPresenz",
+   "why": "classic Mac file and web server"
+  },
+  {
+   "name": "WebSTAR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia WebSTAR",
+   "why": "classic Mac web server"
+  },
+  {
+   "name": "Microsoft Personal Web Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Microsoft Personal Web Server",
+   "why": "Windows 9x-era server"
+  },
+  {
+   "name": "TUX web server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia TUX web server",
+   "why": "in-kernel Linux web server"
+  },
+  {
+   "name": "nostromo",
+   "aliases": [
+    "nhttpd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Repology pkgsrc www nostromo",
+   "why": "obscure Unix server"
+  },
+  {
+   "name": "bozohttpd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology pkgsrc www bozohttpd",
+   "why": "NetBSD's small server"
+  },
+  {
+   "name": "mini_httpd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology pkgsrc www mini_httpd",
+   "why": "thttpd author's small server"
+  },
+  {
+   "name": "webfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology www-servers/webfs",
+   "why": "tiny static file server"
+  },
+  {
+   "name": "Meinheld",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology py-meinheld",
+   "why": "high-performance WSGI server"
+  },
+  {
+   "name": "NanoHTTPD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia NanoHTTPD",
+   "why": "embedded Java server"
+  },
+  {
+   "name": "ShimmerCat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia ShimmerCat",
+   "why": "obscure listed server"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "nostromo",
+   "aliases": [
+    "nhttpd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Repology pkgsrc www nostromo",
+   "why": "sounds clever, widely reached for"
+  },
+  {
+   "name": "Mongrel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Mongrel (web server)",
+   "why": "pick that feels obscure"
+  },
+  {
+   "name": "thttpd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Thttpd",
+   "why": "small-server cliché"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "bozohttpd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology pkgsrc www bozohttpd",
+   "why": "delightfully odd NetBSD server"
+  },
+  {
+   "name": "CL-HTTP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia CL-HTTP",
+   "why": "Common Lisp server, deep cut"
+  },
+  {
+   "name": "Meinheld",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology py-meinheld",
+   "why": "rare fast WSGI server"
+  }
+ ]
+}

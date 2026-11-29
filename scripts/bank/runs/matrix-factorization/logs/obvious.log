@@ -1,0 +1,20 @@
+--- haiku call, 11s, exit 0, prompt 5309 chars, stdout 1323 chars
+[15:50:58] [
+  {"name": "LU decomposition", "aliases": ["LU factorization", "LU factorisation", "lower-upper decomposition"], "tier": "off-by-one"},
+  {"name": "Cholesky decomposition", "aliases": ["Cholesky factorization", "Cholesky factorisation"], "tier": "off-by-one"},
+  {"name": "QR decomposition", "aliases": ["QR factorization", "QR factorisation"], "tier": "off-by-one"},
+  {"name": "singular value decomposition", "aliases": ["SVD", "singular value factorization"], "tier": "off-by-one"},
+  {"name": "eigendecomposition", "aliases": ["eigen decomposition", "eigenvalue decomposition", "diagonalization"], "tier": "off-by-one"},
+  {"name": "non-negative matrix factorization", "aliases": ["NMF", "nonnegative matrix factorization"], "tier": "npe"},
+  {"name": "LDL decomposition", "aliases": ["LDL factorization", "LDLT decomposition", "LDLᵀ decomposition"], "tier": "npe"},
+  {"name": "Schur decomposition", "aliases": ["Schur factorization", "Schur form"], "tier": "npe"},
+  {"name": "polar decomposition", "aliases": ["polar factorization"], "tier": "npe"},
+  {"name": "Hessenberg reduction", "aliases": ["Hessenberg decomposition"], "tier": "npe"},
+  {"name": "probabilistic matrix factorization", "aliases": ["PMF"], "tier": "npe"},
+  {"name": "SVD++", "aliases": ["SVD plus plus", "SVDpp"], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py matrix-factorization  [0s, exit 0]
+matrix-factorization: 9 aliases, 0 new answers, 0 promoted from the Inbox
+

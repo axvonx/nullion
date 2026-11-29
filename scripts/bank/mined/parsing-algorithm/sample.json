@@ -1,0 +1,122 @@
+[
+ {
+  "name": "Valiant's algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CYK algorithm",
+  "aliases": [
+   "cyk",
+   "Cocke-Younger-Kasami"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "ALL(*) parsing",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LR-regular parsing",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LL(k) parsing",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Left corner parser",
+  "aliases": [
+   "Left corner"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Chart parser",
+  "aliases": [
+   "chart parsing"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Frost-Hafiz-Callaghan parsing",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LR(k) parsing",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Unger's parsing method",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GLR parser",
+  "aliases": [
+   "GLR"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Recursive descent parser",
+  "aliases": [
+   "recursive descent",
+   "recursive descent parsing",
+   "descent parsing"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Recursive ascent parser",
+  "aliases": [
+   "recursive ascent parsing"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LR(0) parsing",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Marpa",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Simple precedence parsing",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Operator-precedence parser",
+  "aliases": [
+   "operator precedence parsing"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "IELR(1) parsing",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Augmented transition network parsing",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Simple LR parser",
+  "aliases": [
+   "SLR(1)",
+   "SLR parser"
+  ],
+  "tier": "Memory leak"
+ }
+]

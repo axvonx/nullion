@@ -1,0 +1,47 @@
+{
+  "matrix-factorization": [
+    {"name": "LU decomposition", "aliases": ["LU factorization", "Block LU decomposition"], "judge": "off-by-one", "evidence": "LU decomposition (Wikipedia Category:Matrix decompositions); Block LU decomposition is the blocked form of the same factorization", "why": "named triangular factorization everyone knows"},
+    {"name": "Cholesky decomposition", "aliases": ["Cholesky factorization"], "judge": "off-by-one", "evidence": "Cholesky decomposition (Wikipedia Category:Matrix decompositions)", "why": "positive-definite triangular factorization"},
+    {"name": "QR decomposition", "aliases": ["QR factorization"], "judge": "off-by-one", "evidence": "QR decomposition (Wikipedia Category:Matrix decompositions)", "why": "orthogonal factorization taught everywhere"},
+    {"name": "singular value decomposition", "aliases": ["SVD"], "judge": "off-by-one", "evidence": "Singular value decomposition (Wikipedia Category:Matrix decompositions)", "why": "the best-known matrix factorization"},
+    {"name": "eigendecomposition", "aliases": ["eigen decomposition", "Eigendecomposition of a matrix"], "judge": "off-by-one", "evidence": "Eigendecomposition of a matrix (Wikipedia Category:Matrix decompositions)", "why": "diagonalization, taught in every linear algebra course"},
+    {"name": "non-negative matrix factorization", "aliases": ["NMF"], "judge": "npe", "evidence": "Non-negative matrix factorization (Wikipedia Category:Matrix theory); mlpack methods/nmf; scikit-learn decomposition/_nmf", "why": "popular topic-model and parts-based factorization"},
+    {"name": "polar decomposition", "aliases": [], "judge": "npe", "evidence": "Polar decomposition (Wikipedia Category:Matrix decompositions)", "why": "unitary times positive semidefinite, known to numerical folks"},
+    {"name": "Schur decomposition", "aliases": [], "judge": "npe", "evidence": "Schur decomposition (Wikipedia Category:Matrix decompositions)", "why": "unitary triangularization used by eigensolvers"},
+    {"name": "Hessenberg reduction", "aliases": ["Hessenberg decomposition"], "judge": "npe", "evidence": "Hessenberg matrix (Wikipedia Category:Matrix theory); the reduction is the factorization the form comes from", "why": "first step of most dense eigensolvers"},
+    {"name": "LDL decomposition", "aliases": ["LDL factorization", "LDL^T factorization"], "judge": "npe", "evidence": "memory (no source)", "why": "symmetric indefinite-free LDL^T form of Cholesky"},
+    {"name": "truncated SVD", "aliases": ["truncated singular value decomposition", "randomized SVD", "block Krylov SVD"], "judge": "leak", "evidence": "_truncated_svd (scikit-learn decomposition, file names); block_krylov_svd and randomized_svd (mlpack methods, dir names) compute the same truncated SVD", "why": "low-rank SVD used in dimensionality reduction"},
+    {"name": "rank-revealing QR", "aliases": ["RRQR", "RRQR factorization", "rank-revealing QR decomposition"], "judge": "leak", "evidence": "RRQR factorization (Wikipedia Category:Matrix decompositions)", "why": "pivoted QR that exposes numerical rank"},
+    {"name": "Bunch–Kaufman factorization", "aliases": ["Bunch-Kaufman decomposition"], "judge": "leak", "evidence": "memory (no source)", "why": "pivoted LDL^T for symmetric indefinite matrices"},
+    {"name": "probabilistic matrix factorization", "aliases": ["PMF"], "judge": "leak", "evidence": "memory (no source)", "why": "recommender-systems factorization with a Gaussian model"},
+    {"name": "SVD++", "aliases": ["svdplusplus"], "judge": "leak", "evidence": "svdplusplus (mlpack methods, dir names)", "why": "Koren's recommender factorization with implicit feedback"},
+    {"name": "alternating least squares", "aliases": ["ALS"], "judge": "race", "evidence": "memory (no source)", "why": "recommender factorization solved by alternating least squares"},
+    {"name": "generalized singular value decomposition", "aliases": ["GSVD"], "judge": "race", "evidence": "Generalized singular value decomposition (Wikipedia Category:Matrix decompositions)", "why": "SVD of a pair of matrices"},
+    {"name": "Crout decomposition", "aliases": ["Crout matrix decomposition", "Crout factorization"], "judge": "race", "evidence": "Crout matrix decomposition (Wikipedia Category:Matrix decompositions)", "why": "LU with unit diagonal on U"},
+    {"name": "Jordan normal form", "aliases": ["Jordan canonical form"], "judge": "race", "evidence": "Jordan normal form (Wikipedia Category:Matrix decompositions)", "why": "similarity form that reveals eigenstructure"},
+    {"name": "Doolittle decomposition", "aliases": ["Doolittle factorization"], "judge": "race", "evidence": "memory (no source)", "why": "LU with unit diagonal on L"},
+    {"name": "CS decomposition", "aliases": ["cosine-sine decomposition", "CS factorization"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "block decomposition of an orthogonal matrix"},
+    {"name": "Takagi factorization", "aliases": ["Takagi decomposition"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "unitary-diagonal-transpose form for complex symmetric matrices"},
+    {"name": "Funk SVD", "aliases": ["Funk singular value decomposition"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "gradient-trained recommender factorization from the Netflix Prize era"},
+    {"name": "RQ decomposition", "aliases": ["RQ factorization"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "orthogonal times upper triangular, the QR variant from the other end"},
+    {"name": "QL decomposition", "aliases": ["QL factorization"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "orthogonal times lower triangular"},
+    {"name": "CUR decomposition", "aliases": ["CUR matrix approximation", "CUR factorization"], "judge": "leak", "evidence": "CUR matrix approximation (Wikipedia Category:Matrix theory)", "why": "column-row sampled low-rank factorization"},
+    {"name": "interpolative decomposition", "aliases": [], "judge": "race", "evidence": "Interpolative decomposition (Wikipedia Category:Matrix decompositions)", "why": "skeleton factorization from actual columns"},
+    {"name": "complete orthogonal decomposition", "aliases": ["COD", "complete orthogonal factorization"], "judge": "race", "evidence": "Complete orthogonal decomposition (Wikipedia Category:Matrix decompositions)", "why": "rank-revealing two-sided orthogonal form"},
+    {"name": "dynamic mode decomposition", "aliases": ["DMD"], "judge": "race", "evidence": "Dynamic mode decomposition (Wikipedia Category:Matrix decompositions)", "why": "data-driven modal factorization from fluid dynamics"},
+    {"name": "rank factorization", "aliases": [], "judge": "race", "evidence": "Rank factorization (Wikipedia Category:Matrix decompositions)", "why": "full-rank product of a tall and a wide matrix"},
+    {"name": "bidiagonal reduction", "aliases": ["bidiagonalization"], "judge": "race", "evidence": "Bidiagonalization (Wikipedia Category:Matrix theory)", "why": "first step of the SVD in LAPACK-style solvers"},
+    {"name": "Birkhoff factorization", "aliases": [], "judge": "heisenbug", "evidence": "Birkhoff factorization (Wikipedia Category:Matrix theory)", "why": "LU-type factorization from Birkhoff's work on matrix products"},
+    {"name": "two-dimensional singular-value decomposition", "aliases": ["2DSVD", "two-dimensional SVD"], "judge": "heisenbug", "evidence": "Two-dimensional singular-value decomposition (Wikipedia Category:Matrix decompositions)", "why": "SVD applied directly to image matrices"}
+  ],
+  "womm_candidates": [
+    {"name": "Jordan normal form", "why": "sounds rigorous and obscure, but every algebra student has met it"},
+    {"name": "interpolative decomposition", "why": "sounds like a deep cut, though numerical folks use it routinely"},
+    {"name": "rank factorization", "why": "reads as a clever pick and is only a textbook generic"}
+  ],
+  "bitflip_candidates": [
+    {"name": "CS decomposition", "why": "a block form of orthogonal matrices that almost nobody can name"},
+    {"name": "Takagi factorization", "why": "a complex symmetric form with a delightful old name"},
+    {"name": "Birkhoff factorization", "why": "an LU-type form most players will never have seen"}
+  ]
+}

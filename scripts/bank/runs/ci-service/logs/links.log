@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 28s, exit 0, prompt 1894 chars, stdout 255 chars
+[15:42:03] 61
+
+I couldn't run the validation command because I have no shell tool here. The 61 is my hand count of the keys I wrote, which match the 61 answers in the batch file. I also made one stray call to a Docs tool that was refused and did nothing.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py ci-service  [1s, exit 0]
+wikipedia 8/8
+13/61 answers linked across 1 categories
+dropped as broken: {'http 404': 1}
+35 links on other hosts left out → design/links/review.txt
+

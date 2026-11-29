@@ -1,0 +1,62 @@
+[
+ {
+  "name": "LCHH architecture",
+  "a": {
+   "name": "LCHH architecture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"LCHH architecture\"",
+   "why": "named architecture listed in the category; expansion of the acronym not in the batch, so not verified beyond the title"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Serverless computing",
+  "a": {
+   "name": "Serverless computing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Serverless computing\"",
+   "why": "named cloud deployment style; the concept, not a vendor product"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pipe and filter",
+  "a": null,
+  "b": {
+   "name": "Pipe and filter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Unix pipeline style, taught widely"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Space-based architecture",
+  "a": null,
+  "b": {
+   "name": "Space-based architecture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "deep distributed-systems style"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Entity component system",
+  "a": null,
+  "b": {
+   "name": "Entity component system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Architectural pattern: Entity component system",
+   "why": "game-engine structure, deep internals"
+  },
+  "batch": "batch-00.txt"
+ }
+]

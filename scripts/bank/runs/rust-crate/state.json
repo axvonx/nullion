@@ -1,0 +1,60 @@
+{
+ "id": "rust-crate",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T02:12:00+00:00",
+   "seconds": 1,
+   "finished": "2026-11-29T02:12:00+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T02:12:00+00:00",
+   "seconds": 3,
+   "finished": "2026-11-29T02:12:03+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T02:12:03+00:00",
+   "seconds": 628,
+   "finished": "2026-11-29T02:22:31+00:00"
+  },
+  "compare": {
+   "status": "failed",
+   "started": "2026-11-29T02:22:31+00:00",
+   "seconds": 0,
+   "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py rust-crate` exited 1: Traceback (most recent call last):\n  File \"/Users/axvon/nullion/scripts/compare-passes.py\", line 101, in <module>\n    main()\n    ~~~~^^\n  File \"/Users/axvon/nullion/scripts/compare-passes.py\", line 53, in main\n    pa = load(pathlib.Path(f\"{stem}.a-candidates.json\"), tag)\n  File \"/Users/axvon/nullion/scripts/compare-passes.py\", line 32, in load\n    raise RuntimeError(f\"missing {path}: run both filter passes on every batch first\")\nRuntimeError: missing /Users/axvon/nullion/scripts/bank/mined/rust-crate/batch-01.a-table.a-candidates.json: run both filter passes on every batch first"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 3136, pass B kept 1320 of 6072 harvested lines"
+  }
+ },
+ "warnings": [],
+ "plan_origin": "existing",
+ "harvest": {
+  "batches": 7,
+  "lines": 6072,
+  "summary": "rust-crate: 6063 mined lines from 6 sources -> 7 batches in scripts/bank/mined/rust-crate"
+ },
+ "filter": [
+  "batch-00.a: 16 kept",
+  "batch-00.b: 14 kept",
+  "batch-01.a: 450 kept",
+  "batch-01.b: 471 kept",
+  "batch-02.a: 566 kept",
+  "batch-02.b: 173 kept",
+  "batch-03.a: 163 kept",
+  "batch-03.b: 86 kept",
+  "batch-04.a: 1222 kept",
+  "batch-04.b: 268 kept",
+  "batch-05.a: 377 kept",
+  "batch-05.b: 102 kept",
+  "batch-06.a: 342 kept",
+  "batch-06.b: 206 kept"
+ ],
+ "compare": "rust-crate: 1190 agreed, 3716 disputed (76%) across 7 batches"
+}

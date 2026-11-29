@@ -1,0 +1,102 @@
+{
+ "Bayer ordered dithering": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named dithering method (Bayer matrix) used in image-processing literature and tools; leak tier matches the scope's own example for ordered dithering."
+ },
+ "Nearest-neighbour": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard named resampling method; everyone meets it first, matching off-by-one."
+ },
+ "hq2x": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named pixel-art scaler (Maxim Stepin); deep-cut tier fits the scope example."
+ },
+ "BlurPool": {
+  "member": false,
+  "tier_ok": true,
+  "why": "A CNN downsampling layer (Zhang 2019) that works on feature maps inside a network, not a named image filter. It is neighbouring-domain and outside the In list."
+ },
+ "anisotropic diffusion": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Perona-Malik anisotropic diffusion is a named denoising method in the scope. The scope puts Perona-Malik diffusion at Memory leak, so Heisenbug is too deep for this name."
+ },
+ "DexiNed": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named edge detector (Soria et al. 2020) in papers and in its public code repository. A learned model, but it is an edge detector in the scope's sub-kinds. Deep-cut tier fits."
+ },
+ "Butterworth filter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named frequency-domain filter from the image-processing textbooks; Memory leak matches the scope example."
+ },
+ "Gaussian blur": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named kernel and a core sub-kind. The scope's own example puts Gaussian blur at off-by-one, since nearly everyone names it first, so NPE is too deep."
+ },
+ "Dilation": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named morphological operator from the scope's sub-kinds. It is taught early in image processing and widely known, so NPE fits better than Memory leak."
+ },
+ "Solarise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named tone effect (Sabattier effect; Photoshop's Solarize) in the scope's colour-and-tone sub-kinds. Known mainly to photo and editing people, so Memory leak fits."
+ },
+ "Mosaic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named photo effect with a tile-based algorithm in GIMP and Photoshop, listed in the scope's photo effects. Common enough for NPE."
+ },
+ "Bilinear": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard named resampling method; the scope's example puts it at off-by-one."
+ },
+ "Vignette": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope's photo-effect sub-kinds, so it counts despite being a fairly generic word. NPE fits how widely it is known."
+ },
+ "Kirsch operator": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named compass edge detector (Kirsch, 1971) in the image-processing literature. Deep-cut tier fits."
+ },
+ "CLAHE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named adaptive histogram method (Contrast Limited Adaptive Histogram Equalization) in the literature and OpenCV. Race condition matches the scope's example."
+ },
+ "Histogram equalization": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named tone-mapping technique in the scope's colour-and-tone sub-kinds; widely known, so NPE fits."
+ },
+ "Kuwahara filter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named edge-preserving filter (Kuwahara et al. 1976) in the literature and photo-effect tools. Memory leak matches the scope's example."
+ },
+ "xBR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named pixel-art scaler (Hyllian) in the scope's resampling sub-kinds. Race condition matches the scope's example."
+ },
+ "Emboss": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named convolution kernel (Pillow's ImageFilter.EMBOSS is the kernel itself) listed in the scope's sub-kinds. NPE fits how widely it is known."
+ },
+ "Laplacian operator": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named second-derivative edge operator and kernel in the scope's sub-kinds. Memory leak is plausible for a domain-level name, though it is slightly more familiar than that."
+ }
+}

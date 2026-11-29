@@ -2,12 +2,160 @@
  "id": "version-control-system",
  "stages": {
   "plan": {
-   "status": "failed",
-   "started": "2026-11-28T18:59:45+00:00",
-   "seconds": 127,
-   "error": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=centralised+version+control+system&srnamespace=14&srlimit=6&format=json&formatversion=2"
+   "status": "done",
+   "started": "2026-11-28T21:12:00+00:00",
+   "seconds": 24,
+   "finished": "2026-11-28T21:12:24+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T21:12:24+00:00",
+   "seconds": 9,
+   "finished": "2026-11-28T21:12:33+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T21:12:33+00:00",
+   "seconds": 54,
+   "finished": "2026-11-28T21:13:27+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T21:13:27+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:13:27+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T21:13:27+00:00",
+   "seconds": 34,
+   "finished": "2026-11-28T21:14:01+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T21:14:01+00:00",
+   "seconds": 15,
+   "finished": "2026-11-28T21:14:16+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T21:14:16+00:00",
+   "seconds": 14,
+   "finished": "2026-11-28T21:14:30+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T21:16:20+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:16:20+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T21:16:20+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:16:20+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T21:16:20+00:00",
+   "seconds": 22,
+   "finished": "2026-11-28T21:16:43+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T21:16:43+00:00",
+   "seconds": 19,
+   "finished": "2026-11-28T21:17:01+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T21:17:01+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:17:01+00:00"
   }
  },
- "gates": {},
- "warnings": []
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 36, pass B kept 33 of 277 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "12/12 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "50/50 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/version-control-system-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "25/57 answers have a verified link (44%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "19/20 sampled answers are members (95%), 19/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/version-control-system.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Vesta; Darcs, Pijul, Monotone): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/version-control-system.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 277,
+  "summary": "version-control-system: 272 mined lines from 11 sources -> 1 batches in scripts/bank/mined/version-control-system"
+ },
+ "filter": [
+  "batch-00.a: 36 kept",
+  "batch-00.b: 33 kept"
+ ],
+ "compare": "version-control-system: 31 agreed, 7 disputed (18%) across 1 batches",
+ "escalate": "7 disputes -> 6 kept (0 low-confidence -> Inbox), 1 dropped",
+ "pins": {
+  "bitflip": "Vesta",
+  "womm": [
+   "Darcs",
+   "Pijul",
+   "Monotone"
+  ]
+ },
+ "merge": "37 tiered answers, 0 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "version-control-system: 10 aliases, 1 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 50,
+  "real": 50,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/version-control-system-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "25/57 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 1, 'wikipedia disambiguation': 1}",
+  "2 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/version-control-system.md"
 }

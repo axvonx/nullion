@@ -1,0 +1,40 @@
+{
+  "penetration-testing-tool": [
+    {
+      "name": "Burp Suite",
+      "aliases": ["Burp"],
+      "judge": "off-by-one",
+      "why": "the web application testing proxy; named in the scope spec's web testing sub-kind and its off-by-one examples. Closed-source Pro product, so no source line; kept on memory as the rule allows"
+    },
+    {
+      "name": "Nessus",
+      "aliases": [],
+      "judge": "npe",
+      "why": "Tenable's vulnerability scanner; a vulnerability scanner in the scope spec and one of its npe examples. Closed-source commercial product, kept on memory"
+    },
+    {
+      "name": "Core Impact",
+      "aliases": [],
+      "judge": "race",
+      "why": "commercial exploitation framework; named in the scope spec's exploitation frameworks sub-kind. Closed-source, kept on memory"
+    },
+    {
+      "name": "Canvas",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "commercial exploitation framework (Immunity); named in the scope spec's exploitation frameworks sub-kind. Closed-source, kept on memory"
+    },
+    {
+      "name": "Immunity Debugger",
+      "aliases": [],
+      "judge": "race",
+      "why": "exploit-development debugger; the scope spec counts it as a debugger used in exploit work. Closed-source, kept on memory"
+    },
+    {
+      "name": "Nexpose",
+      "aliases": [],
+      "judge": "leak",
+      "why": "Rapid7's vulnerability scanner; a vulnerability scanner in the scope spec. Closed-source, kept on memory"
+    }
+  ]
+}

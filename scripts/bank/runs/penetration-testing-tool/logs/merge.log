@@ -1,0 +1,22 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py penetration-testing-tool /Users/axvon/nullion/scripts/bank/mined/penetration-testing-tool/final.json /Users/axvon/nullion/scripts/bank/mined/penetration-testing-tool/agreed /Users/axvon/nullion/scripts/bank/mined/penetration-testing-tool/resolved  [0s, exit 0]
+penetration-testing-tool: 16 new candidates -> /Users/axvon/nullion/scripts/bank/mined/penetration-testing-tool/final.json; 0 aliases added to bank/hardware-security-history/penetration-testing-tool.md
+
+--- haiku call, 11s, exit 0, prompt 3872 chars, stdout 62 chars
+[15:14:07] {"bitflip": "Garak", "womm": ["Impacket", "ZMap"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/penetration-testing-tool/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+penetration-testing-tool: filled 16 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  15:14:08
+   Duration  175ms (transform 58%, tests 22%, import 19%, worker 1%)
+
+

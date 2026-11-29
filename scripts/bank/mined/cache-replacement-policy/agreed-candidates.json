@@ -1,0 +1,17 @@
+{
+ "cache-replacement-policy": [
+  {
+   "name": "GreedyDual",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2Q",
+   "aliases": [
+    "Two-Queue",
+    "Two Queue"
+   ],
+   "judge": "npe"
+  }
+ ]
+}

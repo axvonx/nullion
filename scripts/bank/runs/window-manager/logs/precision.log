@@ -1,0 +1,18 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py window-manager sample  [0s, exit 0]
+window-manager: sampled 20 of 76 unconfirmed answers -> scripts/bank/mined/window-manager/sample.json
+
+--- haiku call, 20s, exit 0, prompt 6731 chars, stdout 4028 chars
+iles windows. It counts by its own name. Sample line: 'cosmic-comp (aliases: none) tier: Heisenbug'."},
+"spectrwm": {"member": true, "tier_ok": true, "why": "Small tiling window manager for X11, a spectrwm project. Sample line: 'spectrwm (aliases: none) tier: Heisenbug'."},
+"dtwm": {"member": true, "tier_ok": true, "why": "CDE's Desktop Window Manager on Unix, a window manager by name. Sample line: 'dtwm (aliases: none) tier: Heisenbug'."},
+"Sway": {"member": true, "tier_ok": true, "why": "Named in scope as a Wayland compositor that manages windows. Sample line: 'Sway (aliases: Sway (window manager), sway wm) tier: Off-by-one'."},
+"Ultrix Window Manager": {"member": true, "tier_ok": true, "why": "Expansion of uwm, the Ultrix/Berkeley window manager named in scope as historical Unix. Sample line: 'Ultrix Window Manager (aliases: none) tier: Heisenbug'. Its abbreviation would be an alias, not a new entry."},
+"Hyprland": {"member": true, "tier_ok": true, "why": "Named in scope as a Wayland compositor that manages windows. Sample line: 'Hyprland (aliases: hyprland wm, hypr) tier: Null pointer exception'."},
+"Velox": {"member": true, "tier_ok": true, "why": "Tiling window manager for X11 (Velox, from the wmii/ion lineage). Sample line: 'Velox (aliases: none) tier: Heisenbug'."},
+"Motif Window Manager": {"member": true, "tier_ok": true, "why": "The mwm window manager, named in scope under historical Unix. Sample line: 'Motif Window Manager (aliases: none) tier: Race condition'."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py window-manager score  [0s, exit 1]
+window-manager: precision 85% (17/20), tier ok 17/20
+window-manager: below 90%; fix the source plan or the filter before approving
+

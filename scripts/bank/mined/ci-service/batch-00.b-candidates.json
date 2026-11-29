@@ -1,0 +1,148 @@
+{
+ "ci-service": [
+  {
+   "name": "AnthillPro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AnthillPro (Wikipedia CI category)",
+   "why": "self-hosted CI server"
+  },
+  {
+   "name": "Apache Continuum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Continuum (Wikipedia CI category)",
+   "why": "historical Apache CI server"
+  },
+  {
+   "name": "AppVeyor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AppVeyor (Wikipedia CI category)",
+   "why": "hosted Windows-focused CI service"
+  },
+  {
+   "name": "Buildbot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Buildbot (Wikipedia CI category)",
+   "why": "self-hosted CI project"
+  },
+  {
+   "name": "CircleCI",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "CircleCI (Wikipedia CI category)",
+   "why": "hosted CI service"
+  },
+  {
+   "name": "CruiseControl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CruiseControl (Wikipedia CI category)",
+   "why": "historical self-hosted CI server"
+  },
+  {
+   "name": "Hudson",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hudson (software) (Wikipedia CI category)",
+   "why": "pre-fork Jenkins server, known to Java devs"
+  },
+  {
+   "name": "Jenkins",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Jenkins (software) (Wikipedia CI category)",
+   "why": "self-hosted CI server"
+  },
+  {
+   "name": "Probo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Probo (Wikipedia CI category)",
+   "why": "named CI tool in category"
+  },
+  {
+   "name": "Semaphore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Semaphore (software) (Wikipedia CI category)",
+   "why": "hosted CI service"
+  },
+  {
+   "name": "TeamCity",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "TeamCity (Wikipedia CI category)",
+   "why": "JetBrains self-hosted CI server"
+  },
+  {
+   "name": "Travis CI",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Travis CI (Wikipedia CI category)",
+   "why": "hosted CI service"
+  },
+  {
+   "name": "Vexor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vexor (Wikipedia CI category)",
+   "why": "named CI service in category"
+  },
+  {
+   "name": "Wercker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wercker (Wikipedia CI category)",
+   "why": "container-based CI service"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Buildbot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Buildbot (Wikipedia CI category)",
+   "why": "clever-feeling self-hosted pick"
+  },
+  {
+   "name": "Apache Continuum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Continuum (Wikipedia CI category)",
+   "why": "clever-feeling historical pick"
+  },
+  {
+   "name": "Vexor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vexor (Wikipedia CI category)",
+   "why": "clever-feeling obscure pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Probo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Probo (Wikipedia CI category)",
+   "why": "delightful deep cut"
+  },
+  {
+   "name": "AnthillPro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AnthillPro (Wikipedia CI category)",
+   "why": "delightful deep cut"
+  },
+  {
+   "name": "Vexor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vexor (Wikipedia CI category)",
+   "why": "delightful deep cut"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "parsing-algorithm": [
+    {"name": "Recursive descent parser", "aliases": ["recursive descent", "recursive descent parsing"], "judge": "off-by-one", "evidence": "Wikipedia Category:Parsing algorithms: \"Recursive descent parser\"; src/llvm: \"recursive descent parsing\"", "why": "the textbook top-down method"},
+    {"name": "LL parser", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Parsing algorithms: \"LL parser\"", "why": "the top-down family, LL(1) by default"},
+    {"name": "LR parser", "aliases": ["LR parsing"], "judge": "off-by-one", "evidence": "Wikipedia Category:Parsing algorithms: \"LR parser\"; Inbox: \"LR parsing\"", "why": "the bottom-up family Knuth named"},
+    {"name": "Canonical LR parser", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Parsing algorithms: \"Canonical LR parser\"", "why": "Knuth's full LR(1) construction"},
+    {"name": "Simple LR parser", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Parsing algorithms: \"Simple LR parser\"", "why": "SLR(1), the smallest LR table"},
+    {"name": "LALR parser", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Parsing algorithms: \"LALR parser\"; lark: lalr_parser", "why": "yacc and Bison's table construction"},
+    {"name": "CYK algorithm", "aliases": ["cyk"], "judge": "off-by-one", "evidence": "Wikipedia Category:Parsing algorithms: \"CYK algorithm\"; lark-parser: \"cyk\"", "why": "the classic dynamic-programming parser"},
+    {"name": "Earley parser", "aliases": ["Earley", "earley"], "judge": "npe", "evidence": "Wikipedia Category:Parsing algorithms: \"Earley parser\"; Repology hackage: \"Earley\"; lark-parser: \"earley\"", "why": "general context-free parser people name by inventor"},
+    {"name": "GLR parser", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Parsing algorithms: \"GLR parser\"", "why": "Tomita's generalized LR, for ambiguous grammars"},
+    {"name": "GLL parser", "aliases": ["GLL parsing"], "judge": "heisenbug", "evidence": "Wikipedia Category:Parsing algorithms: \"GLL parser\"; Inbox: \"GLL parsing\"", "why": "generalized LL from the Scott and Johnstone papers"},
+    {"name": "Chart parser", "aliases": ["chart parsing"], "judge": "race", "evidence": "Wikipedia Category:Parsing algorithms: \"Chart parser\"", "why": "the tabulating family Earley and CYK belong to"},
+    {"name": "Packrat parser", "aliases": ["packrat parsing"], "judge": "leak", "evidence": "Wikipedia Category:Parsing algorithms: \"Packrat parser\"; Inbox: \"packrat parsing\"", "why": "memoized recursive descent with unlimited lookahead"},
+    {"name": "Operator-precedence parser", "aliases": ["operator precedence parsing"], "judge": "leak", "evidence": "Wikipedia Category:Parsing algorithms: \"Operator-precedence parser\"; src/llvm: \"operator precedence parsing\"", "why": "Floyd's precedence-table method"},
+    {"name": "Left corner parser", "aliases": ["Left corner"], "judge": "leak", "evidence": "Wikipedia Category:Parsing algorithms: \"Left corner parser\"", "why": "a hybrid of top-down and bottom-up"},
+    {"name": "Shunting yard algorithm", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Parsing algorithms: \"Shunting yard algorithm\"", "why": "Dijkstra's infix-to-postfix method"},
+    {"name": "Recursive ascent parser", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Parsing algorithms: \"Recursive ascent parser\"", "why": "Horspool's LR parser coded as recursive procedures"},
+    {"name": "Tail recursive parser", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Parsing algorithms: \"Tail recursive parser\"", "why": "a named tail-call parsing design from the literature"}
+  ],
+  "womm_candidates": [
+    {"name": "Packrat parser", "aliases": ["packrat parsing"], "judge": "leak", "evidence": "Wikipedia Category:Parsing algorithms: \"Packrat parser\"", "why": "the memoizing parser everyone reaches for to sound clever"},
+    {"name": "Shunting yard algorithm", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Parsing algorithms: \"Shunting yard algorithm\"", "why": "a classic pick that sounds obscure but is in every compiler course"},
+    {"name": "Earley parser", "aliases": ["Earley"], "judge": "npe", "evidence": "Wikipedia Category:Parsing algorithms: \"Earley parser\"", "why": "the general parser that feels deep but is taught widely"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Tail recursive parser", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Parsing algorithms: \"Tail recursive parser\"", "why": "a delightfully odd design almost nobody has heard of"},
+    {"name": "GLL parser", "aliases": ["GLL parsing"], "judge": "heisenbug", "evidence": "Wikipedia Category:Parsing algorithms: \"GLL parser\"", "why": "a generalized LL parser that surprises people who know LL"},
+    {"name": "Recursive ascent parser", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Parsing algorithms: \"Recursive ascent parser\"", "why": "LR parsing written as recursion, a lovely inversion of the usual story"}
+  ]
+}

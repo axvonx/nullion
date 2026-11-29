@@ -1,0 +1,274 @@
+{
+ "RDNA": {
+  "score": 3.12,
+  "confidence": 0.6
+ },
+ "Ampere": {
+  "score": 3.97,
+  "confidence": 0.62
+ },
+ "Hopper": {
+  "score": 3.06,
+  "confidence": 0.62
+ },
+ "RDNA 2": {
+  "score": 2.99,
+  "confidence": 0.64
+ },
+ "RDNA 3": {
+  "score": 2.59,
+  "confidence": 0.59
+ },
+ "Intel Xe": {
+  "score": 1.82,
+  "confidence": 0.55
+ },
+ "Blackwell": {
+  "score": 2.99,
+  "confidence": 0.53
+ },
+ "Fermi": {
+  "score": 2.96,
+  "confidence": 0.64
+ },
+ "Maxwell": {
+  "score": 3.29,
+  "confidence": 0.62
+ },
+ "Pascal": {
+  "score": 3.67,
+  "confidence": 0.59
+ },
+ "Rubin": {
+  "score": 1.56,
+  "confidence": 0.57
+ },
+ "Turing": {
+  "score": 4.09,
+  "confidence": 0.51
+ },
+ "Volta": {
+  "score": 3.13,
+  "confidence": 0.63
+ },
+ "Valhall": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Graphics Core Next": {
+  "score": 2.69,
+  "confidence": 0.64
+ },
+ "Ada Lovelace": {
+  "score": 3.17,
+  "confidence": 0.5
+ },
+ "RDNA 4": {
+  "score": 1.69,
+  "confidence": 0.58
+ },
+ "Feynman": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Adreno": {
+  "score": 2.09,
+  "confidence": 0.42
+ },
+ "Knights Landing": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "Voodoo": {
+  "score": 1.15,
+  "confidence": 0.62
+ },
+ "R300": {
+  "score": 1.49,
+  "confidence": 0.62
+ },
+ "R600": {
+  "score": 1.32,
+  "confidence": 0.68
+ },
+ "Curie": {
+  "score": 1.48,
+  "confidence": 0.27
+ },
+ "Kepler": {
+  "score": 3.26,
+  "confidence": 0.6
+ },
+ "Tesla": {
+  "score": 2.81,
+  "confidence": 0.43
+ },
+ "CDNA": {
+  "score": 2.01,
+  "confidence": 0.65
+ },
+ "Vega": {
+  "score": 3.01,
+  "confidence": 0.66
+ },
+ "Navi": {
+  "score": 3.0,
+  "confidence": 0.65
+ },
+ "Xe2": {
+  "score": 1.35,
+  "confidence": 0.66
+ },
+ "Bifrost": {
+  "score": 1.45,
+  "confidence": 0.28
+ },
+ "PowerVR Rogue": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "RSX": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "Xenos": {
+  "score": 1.19,
+  "confidence": 0.71
+ },
+ "Volcanic Islands": {
+  "score": 1.91,
+  "confidence": 0.41
+ },
+ "Evergreen": {
+  "score": 1.15,
+  "confidence": 0.68
+ },
+ "Northern Islands": {
+  "score": 1.85,
+  "confidence": 0.4
+ },
+ "Southern Islands": {
+  "score": 1.29,
+  "confidence": 0.62
+ },
+ "R100": {
+  "score": 1.58,
+  "confidence": 0.54
+ },
+ "R200": {
+  "score": 1.44,
+  "confidence": 0.53
+ },
+ "Celsius": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Sea Islands": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "R500": {
+  "score": 1.74,
+  "confidence": 0.4
+ },
+ "R420": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "R520": {
+  "score": 1.25,
+  "confidence": 0.62
+ },
+ "Polaris": {
+  "score": 2.29,
+  "confidence": 0.62
+ },
+ "Xe-HPG": {
+  "score": 1.52,
+  "confidence": 0.64
+ },
+ "Gen11": {
+  "score": 1.6,
+  "confidence": 0.48
+ },
+ "Xe-HPC": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "Knights Corner": {
+  "score": 1.08,
+  "confidence": 0.68
+ },
+ "Midgard": {
+  "score": 1.17,
+  "confidence": 0.69
+ },
+ "Immortalis": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "G13": {
+  "score": 1.12,
+  "confidence": 0.4
+ },
+ "Graphcore IPU": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "Gen9": {
+  "score": 1.74,
+  "confidence": 0.52
+ },
+ "Gen7": {
+  "score": 1.55,
+  "confidence": 0.47
+ },
+ "Gen12": {
+  "score": 1.96,
+  "confidence": 0.38
+ },
+ "Xe-LP": {
+  "score": 1.81,
+  "confidence": 0.54
+ },
+ "PowerVR Series5": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "PowerVR Series6": {
+  "score": 0.89,
+  "confidence": 0.76
+ },
+ "PowerVR Series8": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "PowerVR SGX": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "G14": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "Apple G15": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Apple G16": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "Latte": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "ATI Rage": {
+  "score": 0.87,
+  "confidence": 0.69
+ },
+ "Knights Ferry": {
+  "score": 0.59,
+  "confidence": 0.72
+ }
+}

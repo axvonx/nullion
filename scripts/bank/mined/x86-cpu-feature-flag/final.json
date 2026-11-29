@@ -1,0 +1,253 @@
+{
+ "x86-cpu-feature-flag": [
+  {
+   "name": "AES-NI",
+   "aliases": [
+    "AES instruction set",
+    "aes"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AVX-512",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AMX",
+   "aliases": [
+    "Advanced Matrix Extensions"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AVX",
+   "aliases": [
+    "Advanced Vector Extensions"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PCLMULQDQ",
+   "aliases": [
+    "CLMUL instruction set"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Extended MMX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "F16C",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FMA",
+   "aliases": [
+    "FMA instruction set"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ADX",
+   "aliases": [
+    "Intel ADX"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MPX",
+   "aliases": [
+    "Intel MPX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MMX",
+   "aliases": [
+    "MMX instruction set"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PAE",
+   "aliases": [
+    "Physical Address Extension"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PSE",
+   "aliases": [
+    "Page Size Extension"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PSE-36",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "PAT",
+   "aliases": [
+    "Page attribute table"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RDRAND",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SHA extensions",
+   "aliases": [
+    "SHA instruction set",
+    "SHA-NI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SSE2",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SSE3",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SSSE3",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SSE4",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SSE",
+   "aliases": [
+    "Streaming SIMD Extensions"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SMAP",
+   "aliases": [
+    "Supervisor Mode Access Prevention"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SGX",
+   "aliases": [
+    "Software Guard Extensions"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TXT",
+   "aliases": [
+    "Trusted Execution Technology"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "TDX",
+   "aliases": [
+    "Trust Domain Extensions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TSX",
+   "aliases": [
+    "Transactional Synchronization Extensions"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LA57",
+   "aliases": [
+    "Intel 5-level paging"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PadLock",
+   "aliases": [
+    "VIA PadLock"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XOP",
+   "aliases": [
+    "XOP instruction set"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "BMI",
+   "aliases": [
+    "X86 Bit manipulation instruction set"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "3DNow!",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "x87",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low"
+  },
+  {
+   "name": "SSBD",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Hyper-threading",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CLDEMOTE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MOVDIRI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WAITPKG",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_context": {
+  "x86-cpu-feature-flag": [
+   "x86",
+   "CPU",
+   "instruction"
+  ]
+ }
+}

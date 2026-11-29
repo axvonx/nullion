@@ -1,0 +1,30 @@
+{
+  "architectural-pattern": [
+    {"name": "Action–domain–responder", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Action–domain–responder\"", "why": "named web-application architecture style from the literature; deep cut"},
+    {"name": "Blackboard", "aliases": ["Blackboard system"], "judge": "leak", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Blackboard system\"", "why": "named data-flow architecture (scope example: leak); plain binding 'system' kept as alias"},
+    {"name": "Entity–control–boundary", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Entity–control–boundary\"", "why": "named boundary/layering pattern from object-oriented software engineering literature"},
+    {"name": "Hexagonal architecture", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Hexagonal architecture (software)\"", "why": "named layering pattern (scope example: npe); parenthetical qualifier dropped"},
+    {"name": "LCHH architecture", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"LCHH architecture\"", "why": "named architecture listed in the category; expansion of the acronym not in the batch, so not verified beyond the title"},
+    {"name": "Layered architecture", "aliases": ["Multitier architecture"], "judge": "off-by-one", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Multitier architecture\"", "why": "layered (n-tier) architecture is a scope sub-kind; multitier is the same style under another name, so it is an alias"},
+    {"name": "Micro frontend", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Micro frontend\"", "why": "named UI-side distribution style, the front-end counterpart of microservices"},
+    {"name": "Microservices", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Microservices\"", "why": "scope example: off-by-one"},
+    {"name": "Model–view–adapter", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Model–view–adapter\"", "why": "named MVC variant with its own name in use"},
+    {"name": "MVC", "aliases": ["Model–view–controller"], "judge": "off-by-one", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Model–view–controller\"", "why": "scope example: off-by-one; expansion is the alias"},
+    {"name": "Model–view–presenter", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Model–view–presenter\"", "why": "named UI structure pattern (scope sub-kind: MVP)"},
+    {"name": "Model–view–viewmodel", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Model–view–viewmodel\"", "why": "named UI structure pattern (scope sub-kind: MVVM)"},
+    {"name": "Publish–subscribe", "aliases": ["Publish–subscribe pattern"], "judge": "npe", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Publish–subscribe pattern\"", "why": "named messaging pattern (scope sub-kind); 'pattern' suffix is a generic word, so it is an alias"},
+    {"name": "Self-contained system", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Self-contained system (software)\"", "why": "named distribution architecture style from the literature; qualifier dropped"},
+    {"name": "Serverless computing", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Serverless computing\"", "why": "named cloud deployment style; the concept, not a vendor product"},
+    {"name": "Service-oriented architecture", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Service-oriented architecture\"", "why": "scope example: leak"}
+  ],
+  "womm_candidates": [
+    {"name": "Blackboard", "aliases": ["Blackboard system"], "judge": "leak", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Blackboard system\"", "why": "players reach for it as the obscure AI-era pick"},
+    {"name": "Hexagonal architecture", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Hexagonal architecture (software)\"", "why": "sounds like a clever niche pick but is widely taught"},
+    {"name": "Entity–control–boundary", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Entity–control–boundary\"", "why": "feels like an obscure pick players think is clever, yet it is a named textbook pattern"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Action–domain–responder", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Action–domain–responder\"", "why": "a delightful deep cut that sounds made up"},
+    {"name": "Entity–control–boundary", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Entity–control–boundary\"", "why": "a delightful deep cut from object-oriented software engineering"},
+    {"name": "Self-contained system", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Architectural pattern (computer science) article title: \"Self-contained system (software)\"", "why": "a plain-English name with a real, deep architecture behind it"}
+  ]
+}

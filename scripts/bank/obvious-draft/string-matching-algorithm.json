@@ -1,0 +1,46 @@
+[
+ {
+  "name": "Boyer-Moore",
+  "aliases": [
+   "Boyer Moore",
+   "Boyer-Moore search",
+   "Boyer-Moore algorithm"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Knuth-Morris-Pratt",
+  "aliases": [
+   "KMP",
+   "Knuth Morris Pratt",
+   "KMP algorithm"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Rabin-Karp",
+  "aliases": [
+   "Rabin Karp",
+   "Karp-Rabin",
+   "Karp Rabin"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Aho-Corasick",
+  "aliases": [
+   "Aho Corasick",
+   "Aho-Corasick algorithm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Boyer-Moore-Horspool",
+  "aliases": [
+   "Horspool",
+   "BMH",
+   "Boyer Moore Horspool"
+  ],
+  "tier": "npe"
+ }
+]

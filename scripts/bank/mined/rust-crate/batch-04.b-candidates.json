@@ -1,0 +1,1914 @@
+{
+ "rust-crate": [
+  {
+   "name": "rand",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "rust-rand",
+   "why": "randomness, universally named"
+  },
+  {
+   "name": "clap",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "rust-clap",
+   "why": "command-line parsing, universally named"
+  },
+  {
+   "name": "reqwest",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "rust-reqwest",
+   "why": "HTTP client, widely known"
+  },
+  {
+   "name": "regex",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "rust-regex",
+   "why": "regular expressions, universally named"
+  },
+  {
+   "name": "rayon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rust-rayon",
+   "why": "parallel iterators, well known"
+  },
+  {
+   "name": "crossbeam",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rust-crossbeam",
+   "why": "concurrency utilities, well known"
+  },
+  {
+   "name": "bincode",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rust-bincode",
+   "why": "binary serialization, well known"
+  },
+  {
+   "name": "log",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rust-log",
+   "why": "logging facade, well known"
+  },
+  {
+   "name": "chrono",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rust-chrono",
+   "why": "date and time, well known"
+  },
+  {
+   "name": "itertools",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rust-itertools",
+   "why": "iterator extensions, well known"
+  },
+  {
+   "name": "libc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rust-libc",
+   "why": "C bindings, well known"
+  },
+  {
+   "name": "image",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rust-image",
+   "why": "image processing, well known"
+  },
+  {
+   "name": "futures",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rust-futures",
+   "why": "async primitives, well known"
+  },
+  {
+   "name": "anyhow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-anyhow",
+   "why": "error handling, familiar to many"
+  },
+  {
+   "name": "hyper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-hyper",
+   "why": "HTTP library, familiar to many"
+  },
+  {
+   "name": "bytes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-bytes",
+   "why": "byte buffers, familiar to many"
+  },
+  {
+   "name": "env_logger",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-env_logger",
+   "why": "log backend, familiar to many"
+  },
+  {
+   "name": "once_cell",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-once_cell",
+   "why": "lazy statics, familiar to many"
+  },
+  {
+   "name": "lazy_static",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-lazy_static",
+   "why": "lazy statics, older crate"
+  },
+  {
+   "name": "byteorder",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-byteorder",
+   "why": "endian-aware I/O"
+  },
+  {
+   "name": "flate2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-flate2",
+   "why": "gzip and deflate compression"
+  },
+  {
+   "name": "base64",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-base64",
+   "why": "base64 encoding"
+  },
+  {
+   "name": "bitflags",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-bitflags",
+   "why": "bit flag macros"
+  },
+  {
+   "name": "num_cpus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-num_cpus",
+   "why": "CPU count detection"
+  },
+  {
+   "name": "fnv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-fnv",
+   "why": "FNV hasher"
+  },
+  {
+   "name": "async-trait",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-async-trait",
+   "why": "async trait macro"
+  },
+  {
+   "name": "cc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-cc",
+   "why": "C build driver for build scripts"
+  },
+  {
+   "name": "cfg-if",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-cfg-if",
+   "why": "cfg macro"
+  },
+  {
+   "name": "paste",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-paste",
+   "why": "identifier pasting macro"
+  },
+  {
+   "name": "proc-macro2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-proc-macro2",
+   "why": "macro token streams"
+  },
+  {
+   "name": "quote",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-quote",
+   "why": "quasi-quoting macro"
+  },
+  {
+   "name": "http",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-http",
+   "why": "HTTP types"
+  },
+  {
+   "name": "openssl",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-openssl",
+   "why": "OpenSSL bindings"
+  },
+  {
+   "name": "libz-sys",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-libz-sys",
+   "why": "zlib bindings, -sys crate"
+  },
+  {
+   "name": "hex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-hex",
+   "why": "hex encoding"
+  },
+  {
+   "name": "md5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-md5",
+   "why": "MD5 hash"
+  },
+  {
+   "name": "async-std",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-async-std",
+   "why": "async runtime, named in scope"
+  },
+  {
+   "name": "nom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-nom",
+   "why": "parser combinators, named in scope"
+  },
+  {
+   "name": "petgraph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-petgraph",
+   "why": "graph data structures, named in scope"
+  },
+  {
+   "name": "parking_lot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-parking_lot",
+   "why": "faster locks, named in scope"
+  },
+  {
+   "name": "ndarray",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-ndarray",
+   "why": "n-dimensional arrays"
+  },
+  {
+   "name": "nalgebra",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-nalgebra",
+   "why": "linear algebra"
+  },
+  {
+   "name": "pest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-pest",
+   "why": "PEG parser generator"
+  },
+  {
+   "name": "chumsky",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-chumsky",
+   "why": "parser combinator library, in scope"
+  },
+  {
+   "name": "argh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-argh",
+   "why": "derive-based argument parsing"
+  },
+  {
+   "name": "fastrand",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-fastrand",
+   "why": "small RNG, named in scope"
+  },
+  {
+   "name": "dashmap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-dashmap",
+   "why": "concurrent hashmap"
+  },
+  {
+   "name": "crossbeam-channel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-crossbeam-channel",
+   "why": "concurrent channels"
+  },
+  {
+   "name": "async-channel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-async-channel",
+   "why": "async channels"
+  },
+  {
+   "name": "async-io",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-async-io",
+   "why": "async I/O reactor"
+  },
+  {
+   "name": "async-lock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-async-lock",
+   "why": "async locks"
+  },
+  {
+   "name": "async-executor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-async-executor",
+   "why": "async executor"
+  },
+  {
+   "name": "async-global-executor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-async-global-executor",
+   "why": "global async executor"
+  },
+  {
+   "name": "futures-lite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-futures-lite",
+   "why": "lightweight futures"
+  },
+  {
+   "name": "hashbrown",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-hashbrown",
+   "why": "Swiss-table hashmap, std backend"
+  },
+  {
+   "name": "indexmap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-indexmap",
+   "why": "insertion-ordered map"
+  },
+  {
+   "name": "memchr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-memchr",
+   "why": "byte search"
+  },
+  {
+   "name": "blake3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-blake3",
+   "why": "BLAKE3 hash"
+  },
+  {
+   "name": "ring",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-ring",
+   "why": "crypto primitives"
+  },
+  {
+   "name": "rsa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-rsa",
+   "why": "RSA implementation"
+  },
+  {
+   "name": "native-tls",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-native-tls",
+   "why": "platform TLS wrapper"
+  },
+  {
+   "name": "rusqlite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-rusqlite",
+   "why": "SQLite bindings"
+  },
+  {
+   "name": "diesel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-diesel",
+   "why": "ORM and query builder"
+  },
+  {
+   "name": "lalrpop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-lalrpop",
+   "why": "LR parser generator"
+  },
+  {
+   "name": "rustc-hash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-rustc-hash",
+   "why": "compiler's fast hasher"
+  },
+  {
+   "name": "ahash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-ahash",
+   "why": "fast hasher"
+  },
+  {
+   "name": "getrandom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-getrandom",
+   "why": "OS randomness"
+  },
+  {
+   "name": "num-traits",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-num-traits",
+   "why": "numeric traits"
+  },
+  {
+   "name": "num-bigint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-num-bigint",
+   "why": "big integers"
+  },
+  {
+   "name": "prost",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-prost",
+   "why": "protobuf, named in scope"
+  },
+  {
+   "name": "protobuf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-protobuf",
+   "why": "protobuf implementation"
+  },
+  {
+   "name": "rkyv",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-rkyv",
+   "why": "zero-copy deserialization"
+  },
+  {
+   "name": "pyo3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-pyo3",
+   "why": "Python bindings"
+  },
+  {
+   "name": "cxx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-cxx",
+   "why": "C++ interop"
+  },
+  {
+   "name": "cmake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-cmake",
+   "why": "CMake build driver"
+  },
+  {
+   "name": "bindgen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-bindgen",
+   "why": "C header binding generator"
+  },
+  {
+   "name": "cbindgen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-cbindgen",
+   "why": "Rust-to-C header generator"
+  },
+  {
+   "name": "libloading",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-libloading",
+   "why": "dynamic library loading"
+  },
+  {
+   "name": "nix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-nix",
+   "why": "Unix system bindings"
+  },
+  {
+   "name": "duct",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-duct",
+   "why": "process pipelines"
+  },
+  {
+   "name": "curl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-curl",
+   "why": "libcurl bindings"
+  },
+  {
+   "name": "dirs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-dirs",
+   "why": "platform directories"
+  },
+  {
+   "name": "globset",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-globset",
+   "why": "glob matching"
+  },
+  {
+   "name": "ignore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-ignore",
+   "why": "gitignore-aware walking"
+  },
+  {
+   "name": "notify",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-notify",
+   "why": "filesystem watching"
+  },
+  {
+   "name": "memmap2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-memmap2",
+   "why": "memory-mapped files"
+  },
+  {
+   "name": "indicatif",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-indicatif",
+   "why": "progress bars"
+  },
+  {
+   "name": "dialoguer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-dialoguer",
+   "why": "terminal prompts"
+  },
+  {
+   "name": "crossterm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-crossterm",
+   "why": "terminal manipulation"
+  },
+  {
+   "name": "ratatui",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-ratatui",
+   "why": "terminal UI widgets"
+  },
+  {
+   "name": "encoding_rs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-encoding_rs",
+   "why": "text encodings, Firefox heritage"
+  },
+  {
+   "name": "percent-encoding",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-percent-encoding",
+   "why": "URL percent-encoding"
+  },
+  {
+   "name": "idna",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-idna",
+   "why": "internationalised domain names"
+  },
+  {
+   "name": "humantime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-humantime",
+   "why": "human-readable durations"
+  },
+  {
+   "name": "jiff",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-jiff",
+   "why": "date and time"
+  },
+  {
+   "name": "chrono-tz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-chrono-tz",
+   "why": "timezone data for chrono"
+  },
+  {
+   "name": "quick-xml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-quick-xml",
+   "why": "XML reader and writer"
+  },
+  {
+   "name": "html5ever",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-html5ever",
+   "why": "HTML parser, Servo heritage"
+  },
+  {
+   "name": "pulldown-cmark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-pulldown-cmark",
+   "why": "Markdown parser"
+  },
+  {
+   "name": "csv",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-csv",
+   "why": "CSV reading and writing"
+  },
+  {
+   "name": "pin-project",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-pin-project",
+   "why": "pin projection macros"
+  },
+  {
+   "name": "pin-project-lite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-pin-project-lite",
+   "why": "lightweight pin projection"
+  },
+  {
+   "name": "pin-utils",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-pin-utils",
+   "why": "pin utility macros"
+  },
+  {
+   "name": "arc-swap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-arc-swap",
+   "why": "atomic Arc swapping"
+  },
+  {
+   "name": "phf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-phf",
+   "why": "perfect hash maps"
+  },
+  {
+   "name": "im-rc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-im-rc",
+   "why": "persistent collections"
+  },
+  {
+   "name": "darling",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-darling",
+   "why": "derive argument parsing"
+  },
+  {
+   "name": "derive_more",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-derive_more",
+   "why": "extra derive macros"
+  },
+  {
+   "name": "num_enum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-num_enum",
+   "why": "enum and integer conversion"
+  },
+  {
+   "name": "bon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-bon",
+   "why": "builder macros"
+  },
+  {
+   "name": "derive_builder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-derive_builder",
+   "why": "builder derive"
+  },
+  {
+   "name": "heck",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-heck",
+   "why": "case conversion"
+  },
+  {
+   "name": "convert_case",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-convert_case",
+   "why": "case conversion"
+  },
+  {
+   "name": "fuzzy-matcher",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-fuzzy-matcher",
+   "why": "fuzzy string matching"
+  },
+  {
+   "name": "getopts",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-getopts",
+   "why": "option parsing, older"
+  },
+  {
+   "name": "ctrlc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-ctrlc",
+   "why": "Ctrl-C handling"
+  },
+  {
+   "name": "rpassword",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-rpassword",
+   "why": "password prompts"
+  },
+  {
+   "name": "num-complex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-num-complex",
+   "why": "complex numbers"
+  },
+  {
+   "name": "num-integer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-num-integer",
+   "why": "integer utilities"
+  },
+  {
+   "name": "rust_decimal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-rust_decimal",
+   "why": "decimal arithmetic"
+  },
+  {
+   "name": "hdrhistogram",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-hdrhistogram",
+   "why": "latency histograms"
+  },
+  {
+   "name": "lru",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-lru",
+   "why": "LRU cache"
+  },
+  {
+   "name": "moka",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-moka",
+   "why": "concurrent cache"
+  },
+  {
+   "name": "cargo_metadata",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-cargo_metadata",
+   "why": "library for cargo metadata"
+  },
+  {
+   "name": "freetype-rs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-freetype-rs",
+   "why": "FreeType bindings"
+  },
+  {
+   "name": "font-kit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-font-kit",
+   "why": "font loading"
+  },
+  {
+   "name": "ab_glyph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-ab_glyph",
+   "why": "glyph rasterizing"
+  },
+  {
+   "name": "gtk4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-gtk4",
+   "why": "GTK 4 bindings"
+  },
+  {
+   "name": "glib",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-glib",
+   "why": "GLib bindings"
+  },
+  {
+   "name": "gstreamer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-gstreamer",
+   "why": "GStreamer bindings"
+  },
+  {
+   "name": "dbus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-dbus",
+   "why": "D-Bus bindings"
+  },
+  {
+   "name": "calloop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-calloop",
+   "why": "event loop, Smithay heritage"
+  },
+  {
+   "name": "raw-window-handle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-raw-window-handle",
+   "why": "window handle traits"
+  },
+  {
+   "name": "camino",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-camino",
+   "why": "UTF-8 paths"
+  },
+  {
+   "name": "rgb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-rgb",
+   "why": "RGB pixel types"
+  },
+  {
+   "name": "palette",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-palette",
+   "why": "colour spaces"
+  },
+  {
+   "name": "lcms2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-lcms2",
+   "why": "Little CMS bindings"
+  },
+  {
+   "name": "brotli",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-brotli",
+   "why": "Brotli compression"
+  },
+  {
+   "name": "bzip2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-bzip2",
+   "why": "bzip2 compression"
+  },
+  {
+   "name": "lz4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-lz4",
+   "why": "LZ4 compression"
+  },
+  {
+   "name": "liblzma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-liblzma",
+   "why": "xz/LZMA bindings"
+  },
+  {
+   "name": "miniz_oxide",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-miniz_oxide",
+   "why": "pure-Rust deflate"
+  },
+  {
+   "name": "crc32fast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-crc32fast",
+   "why": "fast CRC-32"
+  },
+  {
+   "name": "adler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-adler",
+   "why": "Adler-32 checksum"
+  },
+  {
+   "name": "blake2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-blake2",
+   "why": "BLAKE2 hash"
+  },
+  {
+   "name": "aes-gcm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-aes-gcm",
+   "why": "AES-GCM AEAD"
+  },
+  {
+   "name": "chacha20poly1305",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-chacha20poly1305",
+   "why": "ChaCha20-Poly1305 AEAD"
+  },
+  {
+   "name": "ed25519-dalek",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-ed25519-dalek",
+   "why": "Ed25519 signatures"
+  },
+  {
+   "name": "curve25519-dalek",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-curve25519-dalek",
+   "why": "Curve25519 group arithmetic"
+  },
+  {
+   "name": "argon2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-argon2",
+   "why": "Argon2 password hashing"
+  },
+  {
+   "name": "bcrypt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-bcrypt",
+   "why": "bcrypt password hashing"
+  },
+  {
+   "name": "hkdf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-hkdf",
+   "why": "HKDF key derivation"
+  },
+  {
+   "name": "pbkdf2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-pbkdf2",
+   "why": "PBKDF2 key derivation"
+  },
+  {
+   "name": "mio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-mio",
+   "why": "event loop, tokio's base"
+  },
+  {
+   "name": "arrayvec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-arrayvec",
+   "why": "fixed-capacity vectors, in scope"
+  },
+  {
+   "name": "crossbeam-epoch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-crossbeam-epoch",
+   "why": "epoch-based memory reclamation"
+  },
+  {
+   "name": "crossbeam-deque",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-crossbeam-deque",
+   "why": "work-stealing deques"
+  },
+  {
+   "name": "crossbeam-utils",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-crossbeam-utils",
+   "why": "concurrency utilities"
+  },
+  {
+   "name": "crossbeam-queue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-crossbeam-queue",
+   "why": "lock-free queues"
+  },
+  {
+   "name": "parking_lot_core",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-parking_lot_core",
+   "why": "parking_lot's parking backend"
+  },
+  {
+   "name": "lock_api",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-lock_api",
+   "why": "lock trait abstractions"
+  },
+  {
+   "name": "bumpalo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-bumpalo",
+   "why": "bump arena allocator"
+  },
+  {
+   "name": "fixedbitset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-fixedbitset",
+   "why": "fixed-size bitsets"
+  },
+  {
+   "name": "bit-set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-bit-set",
+   "why": "bit set"
+  },
+  {
+   "name": "bit-vec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-bit-vec",
+   "why": "bit vector"
+  },
+  {
+   "name": "fxhash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-fxhash",
+   "why": "Firefox hasher, deep cut"
+  },
+  {
+   "name": "hashlink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-hashlink",
+   "why": "hashmap with linked order"
+  },
+  {
+   "name": "linked-hash-map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-linked-hash-map",
+   "why": "insertion-ordered hashmap"
+  },
+  {
+   "name": "lru-cache",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-lru-cache",
+   "why": "LRU cache"
+  },
+  {
+   "name": "ordered-multimap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-ordered-multimap",
+   "why": "ordered multimap"
+  },
+  {
+   "name": "bimap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-bimap",
+   "why": "bidirectional map"
+  },
+  {
+   "name": "rangemap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-rangemap",
+   "why": "range-keyed map"
+  },
+  {
+   "name": "btree-slab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-btree-slab",
+   "why": "B-tree over slab storage"
+  },
+  {
+   "name": "btree-range-map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-btree-range-map",
+   "why": "B-tree range map"
+  },
+  {
+   "name": "cordic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-cordic",
+   "why": "CORDIC trig algorithm"
+  },
+  {
+   "name": "ecb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-ecb",
+   "why": "ECB block cipher mode"
+  },
+  {
+   "name": "rctree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-rctree",
+   "why": "reference-counted tree"
+  },
+  {
+   "name": "atomic_refcell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-atomic_refcell",
+   "why": "atomic RefCell"
+  },
+  {
+   "name": "ouroboros",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-ouroboros",
+   "why": "self-referential structs"
+  },
+  {
+   "name": "owning_ref",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-owning_ref",
+   "why": "owning reference wrapper"
+  },
+  {
+   "name": "aliasable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-aliasable",
+   "why": "aliasable boxes"
+  },
+  {
+   "name": "prefix-trie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-prefix-trie",
+   "why": "prefix trie"
+  },
+  {
+   "name": "rpds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-rpds",
+   "why": "persistent data structures"
+  },
+  {
+   "name": "inotify",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-inotify",
+   "why": "Linux inotify bindings"
+  },
+  {
+   "name": "polling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-polling",
+   "why": "portable event polling"
+  },
+  {
+   "name": "pretty_env_logger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-pretty_env_logger",
+   "why": "coloured env_logger"
+  },
+  {
+   "name": "fern",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-fern",
+   "why": "logging dispatcher"
+  },
+  {
+   "name": "nanorand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-nanorand",
+   "why": "small random generator"
+  },
+  {
+   "name": "oorandom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-oorandom",
+   "why": "tiny PRNG"
+  },
+  {
+   "name": "rand_pcg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-rand_pcg",
+   "why": "PCG generators"
+  },
+  {
+   "name": "rand_xoshiro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-rand_xoshiro",
+   "why": "xoshiro generators"
+  },
+  {
+   "name": "rand_chacha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-rand_chacha",
+   "why": "ChaCha generators"
+  },
+  {
+   "name": "rand_isaac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-rand_isaac",
+   "why": "ISAAC generator"
+  },
+  {
+   "name": "rand_xorshift",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-rand_xorshift",
+   "why": "xorshift generator"
+  },
+  {
+   "name": "primal-sieve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-primal-sieve",
+   "why": "prime sieve"
+  },
+  {
+   "name": "num-prime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-num-prime",
+   "why": "primality testing"
+  },
+  {
+   "name": "fixed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-fixed",
+   "why": "fixed-point numbers"
+  },
+  {
+   "name": "quanta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-quanta",
+   "why": "high-resolution clock"
+  },
+  {
+   "name": "qoi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-qoi",
+   "why": "QOI image format"
+  },
+  {
+   "name": "jpeg-decoder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-jpeg-decoder",
+   "why": "JPEG decoder"
+  },
+  {
+   "name": "jiter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-jiter",
+   "why": "JSON iterator parser"
+  },
+  {
+   "name": "ijson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-ijson",
+   "why": "compact JSON values"
+  },
+  {
+   "name": "basic-toml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-basic-toml",
+   "why": "minimal TOML parser"
+  },
+  {
+   "name": "ciborium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-ciborium",
+   "why": "CBOR serde"
+  },
+  {
+   "name": "rmp-serde",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-rmp-serde",
+   "why": "MessagePack serde"
+  },
+  {
+   "name": "postcard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-postcard",
+   "why": "embedded serialization"
+  },
+  {
+   "name": "ron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-ron",
+   "why": "Rusty Object Notation"
+  },
+  {
+   "name": "capnp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-capnp",
+   "why": "Cap'n Proto runtime"
+  },
+  {
+   "name": "pythonize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-pythonize",
+   "why": "serde to Python objects"
+  },
+  {
+   "name": "owo-colors",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-owo-colors",
+   "why": "terminal colour"
+  },
+  {
+   "name": "cursor-icon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-cursor-icon",
+   "why": "cursor icon enum"
+  },
+  {
+   "name": "libseccomp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-libseccomp",
+   "why": "seccomp bindings"
+  },
+  {
+   "name": "daemonize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-daemonize",
+   "why": "daemon process helper"
+  },
+  {
+   "name": "memfd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-memfd",
+   "why": "memfd_create wrapper"
+  },
+  {
+   "name": "bytecount",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-bytecount",
+   "why": "byte counting, SIMD"
+  },
+  {
+   "name": "proc-mounts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-proc-mounts",
+   "why": "/proc mount parsing"
+  },
+  {
+   "name": "dunce",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-dunce",
+   "why": "Windows path canonicalising"
+  },
+  {
+   "name": "is_executable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-is_executable",
+   "why": "executable file check"
+  },
+  {
+   "name": "relative-path",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-relative-path",
+   "why": "relative path type"
+  },
+  {
+   "name": "pathdiff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-pathdiff",
+   "why": "relative path between paths"
+  },
+  {
+   "name": "path-clean",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-path-clean",
+   "why": "lexical path cleaning"
+  },
+  {
+   "name": "normpath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-normpath",
+   "why": "path normalisation"
+  },
+  {
+   "name": "float16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-float16",
+   "why": "half-precision floats"
+  },
+  {
+   "name": "enumflags2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-enumflags2",
+   "why": "typed bitflags"
+  },
+  {
+   "name": "enum_dispatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-enum_dispatch",
+   "why": "enum dispatch macros"
+  },
+  {
+   "name": "enum-as-inner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-enum-as-inner",
+   "why": "enum variant accessors"
+  },
+  {
+   "name": "displaydoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-displaydoc",
+   "why": "Display from doc comments"
+  },
+  {
+   "name": "ident_case",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-ident_case",
+   "why": "identifier case conversion"
+  },
+  {
+   "name": "edit-distance",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-edit-distance",
+   "why": "edit distance"
+  },
+  {
+   "name": "dissimilar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-dissimilar",
+   "why": "diffing, Rust-analyzer heritage"
+  },
+  {
+   "name": "difflib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-difflib",
+   "why": "Python difflib port"
+  },
+  {
+   "name": "lexopt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-lexopt",
+   "why": "minimal argument lexer"
+  },
+  {
+   "name": "argfile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-argfile",
+   "why": "response file arguments"
+  },
+  {
+   "name": "hickory-resolver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-hickory-resolver",
+   "why": "DNS resolver"
+  },
+  {
+   "name": "resolv-conf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-resolv-conf",
+   "why": "resolv.conf parsing"
+  },
+  {
+   "name": "ipnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-ipnet",
+   "why": "IP network types"
+  },
+  {
+   "name": "pcap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-pcap",
+   "why": "libpcap bindings"
+  },
+  {
+   "name": "iso8601",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-iso8601",
+   "why": "ISO 8601 parsing"
+  },
+  {
+   "name": "deranged",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-deranged",
+   "why": "ranged integers, time crate heritage"
+  },
+  {
+   "name": "humansize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-humansize",
+   "why": "human-readable sizes"
+  },
+  {
+   "name": "bytesize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-bytesize",
+   "why": "human-readable byte sizes"
+  },
+  {
+   "name": "deunicode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-deunicode",
+   "why": "Unicode to ASCII"
+  },
+  {
+   "name": "punycode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-punycode",
+   "why": "Punycode encoding"
+  },
+  {
+   "name": "iri-string",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-iri-string",
+   "why": "IRI parsing"
+  },
+  {
+   "name": "language-tags",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-language-tags",
+   "why": "BCP 47 language tags"
+  },
+  {
+   "name": "lazycell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-lazycell",
+   "why": "lazily set cell"
+  },
+  {
+   "name": "rustc-serialize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-rustc-serialize",
+   "why": "retired serialization crate"
+  },
+  {
+   "name": "owned_ttf_parser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-owned_ttf_parser",
+   "why": "owned TrueType parsing"
+  },
+  {
+   "name": "markup5ever",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-markup5ever",
+   "why": "html5ever's shared core"
+  },
+  {
+   "name": "markup5ever_rcdom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-markup5ever_rcdom",
+   "why": "reference-counted DOM sink"
+  },
+  {
+   "name": "publicsuffix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-publicsuffix",
+   "why": "public suffix list"
+  },
+  {
+   "name": "kstring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-kstring",
+   "why": "small string type"
+  },
+  {
+   "name": "rust-stemmers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-rust-stemmers",
+   "why": "Snowball stemmers"
+  },
+  {
+   "name": "gvdb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-gvdb",
+   "why": "GResource database format"
+  },
+  {
+   "name": "pipewire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-pipewire",
+   "why": "PipeWire bindings"
+  },
+  {
+   "name": "rawzip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-rawzip",
+   "why": "zip reader"
+  },
+  {
+   "name": "astral-tokio-tar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-astral-tokio-tar",
+   "why": "async tar, uv heritage"
+  },
+  {
+   "name": "memsec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-memsec",
+   "why": "secure memory"
+  },
+  {
+   "name": "p256",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-p256",
+   "why": "NIST P-256 curve"
+  },
+  {
+   "name": "ecdsa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-ecdsa",
+   "why": "ECDSA signatures"
+  },
+  {
+   "name": "ct-codecs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-ct-codecs",
+   "why": "constant-time codecs"
+  },
+  {
+   "name": "crypto-bigint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-crypto-bigint",
+   "why": "constant-time bigints"
+  },
+  {
+   "name": "hyper-rustls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-hyper-rustls",
+   "why": "rustls connector for hyper"
+  },
+  {
+   "name": "hyper-tls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-hyper-tls",
+   "why": "native-tls connector for hyper"
+  },
+  {
+   "name": "hyper-util",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-hyper-util",
+   "why": "hyper helper utilities"
+  },
+  {
+   "name": "minreq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-minreq",
+   "why": "minimal HTTP client"
+  },
+  {
+   "name": "imara-diff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-imara-diff",
+   "why": "diff algorithm crate"
+  },
+  {
+   "name": "cssparser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-cssparser",
+   "why": "Servo CSS tokenizer"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "nom",
+   "evidence": "rust-nom",
+   "why": "parser combinators, clever-looking pick"
+  },
+  {
+   "name": "bumpalo",
+   "evidence": "rust-bumpalo",
+   "why": "bump arena, clever-looking pick"
+  },
+  {
+   "name": "mio",
+   "evidence": "rust-mio",
+   "why": "event loop, clever-looking pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "cordic",
+   "evidence": "rust-cordic",
+   "why": "CORDIC trig, delightful deep cut"
+  },
+  {
+   "name": "btree-slab",
+   "evidence": "rust-btree-slab",
+   "why": "B-tree over slab, delightful deep cut"
+  },
+  {
+   "name": "rctree",
+   "evidence": "rust-rctree",
+   "why": "reference-counted tree, delightful deep cut"
+  }
+ ]
+}

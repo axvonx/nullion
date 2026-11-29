@@ -1,0 +1,24 @@
+--- haiku call, 25s, exit 0, prompt 5373 chars, stdout 1621 chars
+er": "off-by-one"},
+  {"name": "Linear congruential generator", "aliases": ["LCG", "linear congruential"], "tier": "off-by-one"},
+  {"name": "xorshift", "aliases": ["Xorshift", "xorshift32", "xorshift128", "Marsaglia xorshift"], "tier": "off-by-one"},
+  {"name": "PCG", "aliases": ["PCG64", "PCG32", "PCG-XSH-RR", "permuted congruential generator"], "tier": "off-by-one"},
+  {"name": "ChaCha20", "aliases": ["ChaCha", "ChaCha20 CSPRNG"], "tier": "off-by-one"},
+  {"name": "Linear-feedback shift register", "aliases": ["LFSR", "linear feedback shift register"], "tier": "npe"},
+  {"name": "xoshiro256**", "aliases": ["xoshiro", "Xoshiro256", "xoshiro256"], "tier": "npe"},
+  {"name": "SplitMix", "aliases": ["SplitMix64", "SplittableRandom"], "tier": "npe"},
+  {"name": "Park-Miller minimal standard", "aliases": ["MINSTD", "Park-Miller", "Park Miller"], "tier": "npe"},
+  {"name": "Lagged Fibonacci generator", "aliases": ["LFG", "lagged Fibonacci"], "tier": "npe"},
+  {"name": "ISAAC", "aliases": ["ISAAC64", "ISAAC RNG"], "tier": "npe"},
+  {"name": "Blum Blum Shub", "aliases": ["BBS", "Blum-Blum-Shub"], "tier": "npe"},
+  {"name": "Middle-square method", "aliases": ["middle square", "von Neumann middle-square"], "tier": "npe"},
+  {"name": "RANDU", "aliases": ["RANDU generator"], "tier": "npe"},
+  {"name": "Lehmer generator", "aliases": ["Lehmer RNG", "Lehmer random number generator"], "tier": "npe"},
+  {"name": "xoroshiro128+", "aliases": ["xoroshiro", "xoroshiro128"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py pseudorandom-number-generator  [0s, exit 0]
+pseudorandom-number-generator: 21 aliases, 0 new answers, 0 promoted from the Inbox; skipped: Mersenne Twister (its names match 2 different answers); PCG (its names match 2 different answers)
+

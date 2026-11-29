@@ -1,0 +1,74 @@
+{
+ "id": "routing-protocol",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T02:14:31+00:00",
+   "seconds": 52,
+   "finished": "2026-11-29T02:15:24+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T02:15:24+00:00",
+   "seconds": 9,
+   "finished": "2026-11-29T02:15:33+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T02:15:33+00:00",
+   "seconds": 42,
+   "finished": "2026-11-29T02:16:15+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T02:16:15+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T02:16:15+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T02:16:15+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T02:16:15+00:00"
+  },
+  "merge": {
+   "status": "failed",
+   "started": "2026-11-29T02:16:15+00:00",
+   "seconds": 1,
+   "error": "`npm run bank:index` exited 1: ns-Traub\" already appears at bank/data-graphics-algorithms/numerical-root-finding-method.md:11\n ❯ enforce src/core/enforce.ts:3:20\n      1| /** Invariant check. A violation is a bug: throw loudly, never limp on…\n      2| export function enforce(cond: unknown, msg: string): asserts cond {\n      3|   if (!cond) throw new Error(`invariant violated: ${msg}`);\n       |                    ^\n      4| }\n      5|\n ❯ claim src/data/bank-format.ts:122:5\n ❯ parseBankFile src/data/bank-format.ts:152:49\n ❯ src/data/bank-index.test.ts:12:46\n ❯ src/data/bank-index.test.ts:12:27\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 1, pass B kept 1 of 652 harvested lines"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/routing-protocol.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 652,
+  "summary": "routing-protocol: 646 mined lines from 7 sources -> 1 batches in scripts/bank/mined/routing-protocol"
+ },
+ "filter": [
+  "batch-00.a: 1 kept",
+  "batch-00.b: 1 kept"
+ ],
+ "compare": "routing-protocol: 1 agreed, 0 disputed (0%) across 1 batches",
+ "escalate": "no disputes",
+ "pins": {
+  "bitflip": "Collection Tree Protocol",
+  "womm": [
+   "B.A.T.M.A.N.",
+   "Babel",
+   "OLSR"
+  ]
+ }
+}

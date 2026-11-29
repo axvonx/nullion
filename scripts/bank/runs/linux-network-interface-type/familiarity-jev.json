@@ -1,0 +1,258 @@
+{
+ "Ethernet": {
+  "score": 4.85,
+  "confidence": 0.63
+ },
+ "loopback": {
+  "score": 4.47,
+  "confidence": 0.59
+ },
+ "bridge": {
+  "score": 2.93,
+  "confidence": 0.74
+ },
+ "VLAN": {
+  "score": 2.98,
+  "confidence": 0.77
+ },
+ "CAN": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "bond": {
+  "score": 2.71,
+  "confidence": 0.76
+ },
+ "veth": {
+  "score": 2.7,
+  "confidence": 0.7
+ },
+ "wireguard": {
+  "score": 2.77,
+  "confidence": 0.7
+ },
+ "macvlan": {
+  "score": 1.63,
+  "confidence": 0.62
+ },
+ "vxlan": {
+  "score": 2.02,
+  "confidence": 0.66
+ },
+ "tap": {
+  "score": 2.39,
+  "confidence": 0.62
+ },
+ "team": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "wlan": {
+  "score": 3.96,
+  "confidence": 0.42
+ },
+ "ppp": {
+  "score": 2.31,
+  "confidence": 0.54
+ },
+ "tun": {
+  "score": 2.62,
+  "confidence": 0.7
+ },
+ "ipvlan": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "dummy": {
+  "score": 1.74,
+  "confidence": 0.56
+ },
+ "gre": {
+  "score": 1.61,
+  "confidence": 0.6
+ },
+ "sit": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "gtp": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "IPoIB": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "6lowpan": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "arcnet": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "fddi": {
+  "score": 0.92,
+  "confidence": 0.73
+ },
+ "Token Ring": {
+  "score": 0.92,
+  "confidence": 0.71
+ },
+ "geneve": {
+  "score": 1.12,
+  "confidence": 0.68
+ },
+ "macsec": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "vrf": {
+  "score": 1.25,
+  "confidence": 0.69
+ },
+ "ipip": {
+  "score": 1.36,
+  "confidence": 0.67
+ },
+ "ip6tnl": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "ip6gre": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "netkit": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "vxcan": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "xfrm": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "vti": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "vti6": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "macvtap": {
+  "score": 1.68,
+  "confidence": 0.59
+ },
+ "batadv": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "ovpn": {
+  "score": 2.29,
+  "confidence": 0.53
+ },
+ "mctp": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "gretap": {
+  "score": 0.97,
+  "confidence": 0.68
+ },
+ "rmnet": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "ieee802154": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "atm": {
+  "score": 1.12,
+  "confidence": 0.68
+ },
+ "x25": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "ERSPAN": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "AX.25": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "L2TP Ethernet": {
+  "score": 1.13,
+  "confidence": 0.66
+ },
+ "Frame relay": {
+  "score": 0.84,
+  "confidence": 0.7
+ },
+ "nlmon": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "bareudp": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "hsr": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "ifb": {
+  "score": 1.01,
+  "confidence": 0.68
+ },
+ "slip": {
+  "score": 1.06,
+  "confidence": 0.68
+ },
+ "vcan": {
+  "score": 0.71,
+  "confidence": 0.73
+ },
+ "vsockmon": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "pfcp": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "phonet": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "lowpan": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "virt_wifi": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "ipvtap": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "IP6ERSPAN": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "PIMREG": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "IP6GRETAP": {
+  "score": 0.33,
+  "confidence": 0.85
+ }
+}

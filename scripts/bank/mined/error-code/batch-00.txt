@@ -1,0 +1,493 @@
+## source: torvalds/linux/lib (file names)
+Kconfig
+Makefile
+argv_split
+ashldi3
+ashrdi3
+asn1_decoder
+asn1_encoder
+assoc_array
+atomic64
+atomic64_test
+audit
+base64
+bcd
+bch
+bitmap
+bitmap-str
+bitrev
+bootconfig
+bootconfig-data
+bsearch
+btree
+bucket_locks
+bug
+build_OID_registry
+buildid
+bust_spinlocks
+cache_maint
+check_signature
+checksum
+closure
+clz_ctz
+clz_tab
+cmdline
+cmpdi2
+cmpxchg-emu
+codetag
+compat_audit
+cpu_rmap
+cpumask
+ctype
+debug_info
+debug_locks
+debugobjects
+dec_and_lock
+decompress
+decompress_bunzip2
+decompress_inflate
+decompress_unlz4
+decompress_unlzma
+decompress_unlzo
+decompress_unxz
+decompress_unzstd
+devmem_is_allowed
+devres
+dhry
+dhry_1
+dhry_2
+dhry_run
+digsig
+dump_stack
+dynamic_debug
+dynamic_queue_limits
+earlycpio
+embedded-cmdline
+errname
+error-inject
+errseq
+extable
+fault-inject
+fault-inject-usercopy
+fdt
+fdt_addresses
+fdt_empty_tree
+fdt_ro
+fdt_rw
+fdt_strerror
+fdt_sw
+fdt_wip
+find_bit
+find_bit_benchmark
+find_bit_benchmark_rust
+flex_proportions
+fw_table
+genalloc
+generic-radix-tree
+glob
+group_cpus
+hexdump
+hweight
+idr
+inflate
+interval_tree
+interval_tree_test
+iomap
+iomap_copy
+iomem_copy
+iommu-helper
+iov_iter
+irq_poll
+irq_regs
+is_single_threaded
+kasprintf
+kfifo
+klist
+kobject
+kobject_uevent
+kstrtox
+linear_ranges
+list_debug
+list_sort
+llist
+locking-selftest
+locking-selftest-hardirq
+locking-selftest-mutex
+locking-selftest-rlock
+locking-selftest-rlock-hardirq
+locking-selftest-rlock-softirq
+locking-selftest-rsem
+locking-selftest-rtmutex
+locking-selftest-softirq
+locking-selftest-spin
+locking-selftest-spin-hardirq
+locking-selftest-spin-softirq
+locking-selftest-wlock
+locking-selftest-wlock-hardirq
+locking-selftest-wlock-softirq
+locking-selftest-wsem
+lockref
+logic_iomem
+logic_pio
+lru_cache
+lshrdi3
+lwq
+maple_tree
+memcat_p
+memory-notifier-error-inject
+memregion
+memweight
+min_heap
+muldi3
+net_utils
+netdev-notifier-error-inject
+nlattr
+nmi_backtrace
+notifier-error-inject
+objagg
+objpool
+of-reconfig-notifier-error-inject
+oid_registry
+once
+packing
+packing_test
+parman
+parser
+percpu-refcount
+percpu_counter
+percpu_test
+plist
+pm-notifier-error-inject
+radix-tree
+random32
+ratelimit
+rbtree
+rbtree_test
+rcuref
+ref_tracker
+refcount
+region_alloc_benchmark
+rhashtable
+sbitmap
+scatterlist
+seq_buf
+sg_pool
+sg_split
+smp_processor_id
+sort
+stackdepot
+stmp_device
+string
+string_helpers
+strncpy_from_user
+strnlen_user
+sys_info
+syscall
+test-kstrtox
+test_bitmap
+test_bitops
+test_context-analysis
+test_csd_lock
+test_debug_virtual
+test_dynamic_debug
+test_firmware
+test_fpu
+test_fpu_glue
+test_fpu_impl
+test_free_pages
+test_hexdump
+test_hmm
+test_hmm_uapi
+test_ida
+test_kho
+test_kmod
+test_lockup
+test_maple_tree
+test_memcat_p
+test_meminit
+test_module
+test_objagg
+test_objpool
+test_parman
+test_ref_tracker
+test_rhashtable
+test_static_key_base
+test_static_keys
+test_sysctl
+test_ubsan
+test_vmalloc
+test_workqueue
+test_xarray
+textsearch
+timerqueue
+trace_readwrite
+ts_bm
+ts_fsm
+ts_kmp
+ubsan
+ucmpdi2
+ucs2_string
+union_find
+usercopy
+uuid
+vsprintf
+win_minmax
+xarray
+xxhash
+## source: aff3ct/aff3ct/src/Module/Encoder (dir names)
+AZCW
+BCH
+Conv
+Coset
+LDPC
+NO
+Polar
+Polar_MK
+Polar_PAC
+Polar_PT
+RA
+RS
+RSC
+RSC_DB
+Repetition
+Turbo
+Turbo_DB
+Turbo_product
+User
+## source: Wikipedia Category:Error detection and correction (article titles)
+AES-GCM-SIV
+AN codes
+Acknowledgement (data networks)
+Adler-32
+Alternant code
+Authenticated encryption
+Automated quality control of meteorological observations
+Automatic repeat request
+BCH code
+BCJR algorithm
+BLAKE (hash function)
+BSD checksum
+Berger code
+Berlekamp–Massey algorithm
+Berlekamp–Welch algorithm
+Binary Golay code
+Binary Reed–Solomon encoding
+Bipolar violation
+Bitstate hashing
+Burst error-correcting code
+CBC-MAC
+Casting out nines
+Certifying algorithm
+ChaCha20-Poly1305
+Check digit
+Checksum
+Chien search
+Chipkill
+Cksum
+Coding gain
+Coding theory
+Computation of cyclic redundancy checks
+Concatenated error correction code
+Confidential incident reporting
+Constant-weight code
+Convolutional code
+Coset leader
+Cosine error
+Crew resource management
+Cross-interleaved Reed–Solomon coding
+Cyclic redundancy check
+Damm algorithm
+Data Authentication Algorithm
+Data Integrity Field
+Data scrubbing
+Delsarte–Goethals code
+Detection error tradeoff
+Drop-out compensator
+Dual modular redundancy
+EXIT chart
+Echo (computing)
+Enumerator polynomial
+Error concealment
+Error correction code
+Error correction mode
+Error correction model
+Error detection and correction
+Error floor
+Error management theory
+Error-correcting codes with feedback
+Expander code
+File verification
+Fletcher's checksum
+Folded Reed–Solomon code
+Forney algorithm
+Forward–backward algorithm
+Fountain code
+Galois/Counter Mode
+Generalized minimum-distance decoding
+Go-Back-N ARQ
+Group coded recording
+HMAC
+Hadamard code
+Hagelbarger code
+Hamming code
+Hamming(7,4)
+Hash calendar
+Hash filter
+Hash function
+Hash list
+Header check sequence
+Homomorphic signatures for network coding
+Hybrid automatic repeat request
+Hypercorrection (psychology)
+ISO 6346
+ISO/IEC 7064
+ISO/IEC 9797-1
+ISSN
+Identicon
+International Bank Account Number
+International Mobile Equipment Identity
+International Standard Music Number
+Internet checksum
+Introduction to the Theory of Error-Correcting Codes
+Iterative Viterbi decoding
+Justesen code
+K-independent hashing
+Latin square
+Lexicographic code
+List decoding
+Locally decodable code
+Locally recoverable code
+Locally testable code
+Long code (mathematics)
+Longitudinal redundancy check
+Low-density parity-check code
+Luhn algorithm
+Luhn mod N algorithm
+MMH-Badger MAC
+Majority logic decoding
+Mathematics of cyclic redundancy checks
+Maximum likelihood sequence estimation
+Memory ProteXion
+Merkle tree
+Message Authenticator Algorithm
+Message authentication
+Message authentication code
+MinHash
+Multidimensional parity-check code
+One-key MAC
+PMAC (cryptography)
+Parity bit
+Parvaresh–Vardy code
+Pearson hashing
+Perfect hash function
+Permutation code
+Polar code (coding theory)
+Poly1305
+Preparata code
+Pseudo bit error ratio
+Rank error-correcting code
+Redundant array of independent memory
+Reed–Muller code
+Reed–Solomon error correction
+Reliable Data Transfer
+Remote error indication
+Repeat-accumulate code
+Repetition code
+Residual bit error rate
+Rolling hash
+SHA-1
+SHA-2
+SM3 (hash function)
+SSS (cipher)
+SYSV checksum
+Sanity check
+Selective Repeat ARQ
+Sequential decoding
+Serial concatenated convolutional codes
+Shaping codes
+SimHash
+Simple file verification
+Slepian–Wolf coding
+Snake-in-the-box
+Soft-decision decoder
+Soft-in soft-out decoder
+Sparse graph code
+Srivastava code
+Stop-and-wait ARQ
+Summation check
+Tabulation hashing
+Time triple modular redundancy
+Toeplitz Hash Algorithm
+Tornado code
+Transverse redundancy check
+Triple modular redundancy
+Turbo code
+Two-Track-MAC
+UMAC (cryptography)
+Universal Product Code
+VEST
+VMAC
+Verhoeff algorithm
+Viterbi algorithm
+Viterbi decoder
+Water-filling algorithm
+Wozencraft ensemble
+Zemor's decoding algorithm
+Zigzag code
+Zobrist hashing
+Zyablov bound
+## source: Wikipedia Category:Checksum algorithms (article titles)
+Adler-32
+BLAKE (hash function)
+BSD checksum
+Bookland
+Checksum
+Cksum
+Computation of cyclic redundancy checks
+Cyclic redundancy check
+Damm algorithm
+David Whitaker (publisher)
+Fletcher's checksum
+Gordon Foster
+ISBN
+ISBNdb.com
+ISO 6346
+ISO/IEC 7064
+ISSN
+International Bank Account Number
+International Mobile Equipment Identity
+International Standard Music Number
+Luhn algorithm
+Luhn mod N algorithm
+Mathematics of cyclic redundancy checks
+Message Authenticator Algorithm
+SHA-1
+SHA-2
+SM3 (hash function)
+SYSV checksum
+Simple file verification
+Universal Product Code
+Verhoeff algorithm
+WHSmith
+## source: Wikipedia Category:Parity (mathematics) (article titles)
+Bipartite graph
+Division by two
+Even and odd functions
+Even and odd ordinals
+Even code
+Even–odd rule
+Grandi's series
+Half-integer
+Kolakoski sequence
+Luigi Guido Grandi
+Morra (game)
+Nitrogen rule
+Odd number theorem
+Odd–even rationing
+Parity (mathematics)
+Parity bit
+Parity of a permutation
+Parity of zero
+Singly and doubly even
+Thomson's lamp
+Thue–Morse sequence

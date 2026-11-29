@@ -1,0 +1,55 @@
+{
+ "listings": [
+  {
+   "repo": "github/linguist",
+   "path": "samples",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "HDL"
+ ],
+ "trees": [
+  "kernel"
+ ],
+ "wiki": [
+  "Category:Hardware description languages",
+  "Category:Hardware verification languages"
+ ],
+ "covers": {
+  "RTL and digital HDLs": [
+   "Category:Hardware description languages",
+   "github/linguist/samples"
+  ],
+  "Analog and mixed-signal": [
+   "Category:Hardware description languages"
+  ],
+  "Programmable-logic (PLD) languages": [
+   "Category:Hardware description languages"
+  ],
+  "System-level modelling": [
+   "Category:Hardware description languages",
+   "Category:Hardware verification languages"
+  ],
+  "Hardware construction embedded in a host language": [
+   "Category:Hardware description languages",
+   "github/linguist/samples"
+  ],
+  "Typed or high-level hardware languages": [
+   "Category:Hardware description languages"
+  ],
+  "Hardware/software co-design": [
+   "Category:Hardware description languages"
+  ],
+  "Historical": [
+   "Category:Hardware description languages"
+  ]
+ },
+ "context": [
+  "hardware description",
+  "HDL",
+  "RTL",
+  "synthesis",
+  "simulation"
+ ]
+}

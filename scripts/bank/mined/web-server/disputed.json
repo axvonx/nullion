@@ -1,0 +1,451 @@
+[
+ {
+  "name": "IIS",
+  "a": {
+   "name": "IIS",
+   "aliases": [
+    "Internet Information Services"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Microsoft's Windows web server, closed source"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cherokee",
+  "a": {
+   "name": "Cherokee",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "lightweight server with a web admin interface"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "thttpd",
+  "a": {
+   "name": "thttpd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "tiny, historically popular static server by Jef Poskanzer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Boa",
+  "a": {
+   "name": "Boa",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "small embedded-style server, once common on routers"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apache Tomcat",
+  "a": {
+   "name": "Apache Tomcat",
+   "aliases": [
+    "Tomcat"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "servlet container that answers HTTP by design"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Traefik",
+  "a": {
+   "name": "Traefik",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "reverse proxy that also serves pages, configured from containers"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Netscape Enterprise Server",
+  "a": {
+   "name": "Netscape Enterprise Server",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "historical commercial server from the Netscape era"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zeus Web Server",
+  "a": {
+   "name": "Zeus Web Server",
+   "aliases": [
+    "Zeus"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "historical high-performance commercial server"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NCSA HTTPd",
+  "a": {
+   "name": "NCSA HTTPd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "the early NCSA server that Apache forked from"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CERN httpd",
+  "a": {
+   "name": "CERN httpd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "the first widely used web server, from CERN"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Roxen",
+  "a": {
+   "name": "Roxen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "historical Pike-based server and application platform"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Monkey HTTP Server",
+  "a": {
+   "name": "Monkey HTTP Server",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "small C server, named after a monkey"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenLiteSpeed",
+  "a": {
+   "name": "OpenLiteSpeed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "lightweight open-source server from LiteSpeed"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Abyss",
+  "a": {
+   "name": "Abyss",
+   "aliases": [
+    "Abyss Web Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Windows-era shareware server"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xitami",
+  "a": {
+   "name": "Xitami",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Windows-era free web server and application server"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Savant",
+  "a": {
+   "name": "Savant",
+   "aliases": [
+    "Savant Web Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Windows-era web server"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kestrel",
+  "a": {
+   "name": "Kestrel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "ASP.NET's built-in web server"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Undertow",
+  "a": {
+   "name": "Undertow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "flexible Java web server behind WildFly"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gunicorn",
+  "a": {
+   "name": "Gunicorn",
+   "aliases": [
+    "Green Unicorn"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Python WSGI HTTP server, documented as a server"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Puma",
+  "a": {
+   "name": "Puma",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Ruby/Rack web server, documented as a server"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NGINX Unit",
+  "a": {
+   "name": "NGINX Unit",
+   "aliases": [
+    "freeunit",
+    "Unit"
+   ],
+   "judge": "race",
+   "evidence": "freeunit (line 224, freebsd www ports dirs)",
+   "why": "application server that also answers HTTP"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "miniserve",
+  "a": {
+   "name": "miniserve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "miniserve (line 434, freebsd www ports dirs)",
+   "why": "small Rust static file HTTP server"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Feersum",
+  "a": null,
+  "b": {
+   "name": "Feersum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "p5-Feersum",
+   "why": "PSGI HTTP server, deep cut"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Daphne",
+  "a": {
+   "name": "Daphne",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch: \"py-daphne\" (pkgsrc www)",
+   "why": "HTTP and WebSocket server for ASGI"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Starman",
+  "a": {
+   "name": "Starman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch: \"p5-Starman\" (pkgsrc www)",
+   "why": "preforking PSGI server for Perl"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Starlet",
+  "a": {
+   "name": "Starlet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch: \"p5-Starlet\" (pkgsrc www)",
+   "why": "PSGI server for Perl"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Twiggy",
+  "a": {
+   "name": "Twiggy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch: \"p5-Twiggy\" (pkgsrc www)",
+   "why": "AnyEvent-based PSGI server for Perl"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "freenginx",
+  "a": {
+   "name": "freenginx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch: \"freenginx\" (pkgsrc www)",
+   "why": "named fork of nginx"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "micro_httpd",
+  "a": {
+   "name": "micro_httpd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch: \"micro_httpd\" (pkgsrc www)",
+   "why": "tiny CGI-capable server by Jef Poskanzer"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "XSP",
+  "a": {
+   "name": "XSP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch: \"xsp\" (openSUSE Web Servers); \"mono-xsp\" (pkgsrc www)",
+   "why": "Mono's standalone ASP.NET server"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Warp",
+  "a": {
+   "name": "Warp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch: \"hs-warp\" (pkgsrc www)",
+   "why": "Haskell WAI web server"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NaviServer",
+  "a": null,
+  "b": {
+   "name": "NaviServer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia NaviServer",
+   "why": "AOLserver descendant"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "uWSGI",
+  "a": null,
+  "b": {
+   "name": "uWSGI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia UWSGI; Repology www-servers/uwsgi",
+   "why": "WSGI server and gateway"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NGINX Unit",
+  "a": null,
+  "b": {
+   "name": "NGINX Unit",
+   "aliases": [
+    "nginx-unit"
+   ],
+   "judge": "race",
+   "evidence": "Repology www-servers/nginx-unit",
+   "why": "nginx's app server"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NetPresenz",
+  "a": null,
+  "b": {
+   "name": "NetPresenz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia NetPresenz",
+   "why": "classic Mac file and web server"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ShimmerCat",
+  "a": null,
+  "b": {
+   "name": "ShimmerCat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia ShimmerCat",
+   "why": "obscure listed server"
+  },
+  "batch": "batch-01.txt"
+ }
+]

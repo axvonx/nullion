@@ -1,0 +1,84 @@
+{
+ "domain-specific-language": [
+  {
+   "name": "DATR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DATR (Wikipedia DSL category list)",
+   "why": "lexical knowledge representation language, deep internals"
+  },
+  {
+   "name": "TimeML",
+   "aliases": [
+    "ISO-TimeML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TimeML; ISO-TimeML (Wikipedia DSL category list)",
+   "why": "markup language for temporal annotation"
+  },
+  {
+   "name": "TreeDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TreeDL (Wikipedia DSL category list)",
+   "why": "tree description DSL, obscure"
+  },
+  {
+   "name": "Citation Style Language",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Citation Style Language (Wikipedia DSL category list)",
+   "why": "XML language for citation formatting rules"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "DATR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DATR (Wikipedia DSL category list)",
+   "why": "sounds obscure, widely unknown"
+  },
+  {
+   "name": "TreeDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TreeDL (Wikipedia DSL category list)",
+   "why": "sounds obscure, widely unknown"
+  },
+  {
+   "name": "TimeML",
+   "aliases": [
+    "ISO-TimeML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TimeML; ISO-TimeML (Wikipedia DSL category list)",
+   "why": "sounds clever, niche markup"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "DATR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DATR (Wikipedia DSL category list)",
+   "why": "a lexical-representation language few have heard of"
+  },
+  {
+   "name": "TimeML",
+   "aliases": [
+    "ISO-TimeML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TimeML; ISO-TimeML (Wikipedia DSL category list)",
+   "why": "a temporal annotation language with an ISO standard"
+  },
+  {
+   "name": "TreeDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TreeDL (Wikipedia DSL category list)",
+   "why": "a tree notation almost nobody names"
+  }
+ ]
+}

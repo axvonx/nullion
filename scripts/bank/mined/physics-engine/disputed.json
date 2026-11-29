@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Box3D",
+  "a": {
+   "name": "Box3D",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Repology hackage category Physics: \"Box3D\"",
+   "why": "3D successor to Box2D; specialists only"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RealFlow",
+  "a": {
+   "name": "RealFlow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Computer physics engines: \"RealFlow\"",
+   "why": "fluid and particle simulation software for VFX"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OE-Cake!",
+  "a": null,
+  "b": {
+   "name": "OE-Cake!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia physics engine category",
+   "why": "obscure named physics engine"
+  },
+  "batch": "batch-00.txt"
+ }
+]

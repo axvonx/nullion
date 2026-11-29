@@ -1,0 +1,22 @@
+{
+  "linux-sysctl-key": [
+    {"name": "vm.swappiness", "aliases": ["vm_swappiness"], "judge": "off-by-one", "evidence": "vm_swappiness", "why": "the dotted key; the batch line is its kernel-variable spelling"},
+    {"name": "vm.min_unmapped_ratio", "aliases": [], "judge": "heisenbug", "evidence": "sysctl_min_unmapped_ratio", "why": "vm sysctl behind the NUMA unmapped-page reclaim threshold"},
+    {"name": "vm.min_slab_ratio", "aliases": [], "judge": "heisenbug", "evidence": "sysctl_min_slab_ratio", "why": "vm sysctl behind the NUMA slab reclaim threshold"},
+    {"name": "kernel.core_pipe_limit", "aliases": [], "judge": "heisenbug", "evidence": "core_pipe_limit", "why": "kernel sysctl limiting concurrent pipe-piped core dumps"},
+    {"name": "kernel.core_file_note_size_limit", "aliases": [], "judge": "heisenbug", "evidence": "core_file_note_size_limit", "why": "kernel sysctl capping the coredump note size"},
+    {"name": "kernel.oops_limit", "aliases": [], "judge": "heisenbug", "evidence": "oops_limit", "why": "kernel sysctl capping the number of oopses before panic"},
+    {"name": "kernel.unknown_nmi_panic", "aliases": [], "judge": "race", "evidence": "unknown_nmi_panic", "why": "kernel sysctl making an unexplained NMI panic the machine"},
+    {"name": "kernel.kexec_load_limit_panic", "aliases": [], "judge": "heisenbug", "evidence": "kexec_load_limit_panic", "why": "kernel sysctl limiting kexec_load calls, with panic on excess"}
+  ],
+  "womm_candidates": [
+    {"name": "kernel.kexec_load_limit_panic", "aliases": [], "judge": "heisenbug", "evidence": "kexec_load_limit_panic", "why": "sounds obscure and clever, but it is a real kernel sysctl"},
+    {"name": "kernel.oops_limit", "aliases": [], "judge": "heisenbug", "evidence": "oops_limit", "why": "reads like an insider pick and is documented"},
+    {"name": "kernel.core_file_note_size_limit", "aliases": [], "judge": "heisenbug", "evidence": "core_file_note_size_limit", "why": "a long, clever-sounding coredump key"}
+  ],
+  "bitflip_candidates": [
+    {"name": "vm.min_unmapped_ratio", "aliases": [], "judge": "heisenbug", "evidence": "sysctl_min_unmapped_ratio", "why": "a NUMA reclaim knob almost nobody has tuned"},
+    {"name": "kernel.core_pipe_limit", "aliases": [], "judge": "heisenbug", "evidence": "core_pipe_limit", "why": "a per-dump-concurrency key few can recall"},
+    {"name": "kernel.unknown_nmi_panic", "aliases": [], "judge": "race", "evidence": "unknown_nmi_panic", "why": "a panic-on-mystery-interrupt switch"}
+  ]
+}

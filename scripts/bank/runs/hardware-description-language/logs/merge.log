@@ -1,0 +1,22 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py hardware-description-language /Users/axvon/nullion/scripts/bank/mined/hardware-description-language/final.json /Users/axvon/nullion/scripts/bank/mined/hardware-description-language/agreed /Users/axvon/nullion/scripts/bank/mined/hardware-description-language/resolved  [0s, exit 0]
+hardware-description-language: 26 new candidates -> /Users/axvon/nullion/scripts/bank/mined/hardware-description-language/final.json; 0 aliases added to bank/hardware-security-history/hardware-description-language.md
+
+--- haiku call, 14s, exit 0, prompt 3919 chars, stdout 73 chars
+[15:46:30] {"bitflip": "ELLA", "womm": ["MyHDL", "Handel-C", "SystemC"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/hardware-description-language/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+hardware-description-language: filled 26 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  15:46:31
+   Duration  215ms (transform 59%, tests 22%, import 19%, worker 1%)
+
+

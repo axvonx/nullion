@@ -1,0 +1,11 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py code-formatter sample  [0s, exit 0]
+code-formatter: sampled 20 of 138 unconfirmed answers -> scripts/bank/mined/code-formatter/sample.json
+
+--- haiku call, 23s, exit 0, prompt 6503 chars, stdout 3186 chars
+formatter. Scope lists it under beautifiers' family (fprettify). Heisenbug fits."}, "kdlfmt": {"member": true, "tier_ok": true, "why": "Formatter for KDL, the document language. Real and niche; Heisenbug fits."}, "janet-format": {"member": true, "tier_ok": true, "why": "Janet formatter, shipped in the spork project. Niche; Heisenbug fits."}, "cljfmt": {"member": true, "tier_ok": false, "why": "Well-known Clojure formatter widely used in editors and CI. Heisenbug is too deep; Null pointer exception or Memory leak fits better."}, "blade-formatter": {"member": true, "tier_ok": true, "why": "Formatter for Laravel Blade templates. Real; Heisenbug fits."}, "astyle": {"member": true, "tier_ok": true, "why": "Artistic Style, a configurable C-family formatter, listed in scope. The alias 'Artistic Style' is the full name and is fine. Null pointer exception fits."}, "air": {"member": false, "tier_ok": false, "why": "'air' is a Go live-reload tool, not a formatter. Out of scope."}, "hurlfmt": {"member": true, "tier_ok": true, "why": "Formatter for Hurl test files, shipped with Hurl. Real and niche; Heisenbug fits."}, "nph": {"member": true, "tier_ok": true, "why": "Nim code formatter. Real and niche; Heisenbug fits."}, "ktlint": {"member": true, "tier_ok": true, "why": "Listed by name in scope's JVM formatter sub-kinds, which overrides the general linter-with-autofix exclusion. Null pointer exception fits. The alias 'Kotlin lint' is a generic descriptive phrase and should be dropped."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py code-formatter score  [0s, exit 1]
+code-formatter: precision 80% (16/20), tier ok 14/20
+code-formatter: below 90%; fix the source plan or the filter before approving
+

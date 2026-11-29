@@ -1,0 +1,11 @@
+--- gemini via claude:claude-haiku-5-5 call, 37s, exit 0, prompt 4462 chars, stdout 1066 chars
+[15:20:36] Kept 28, low 0, dropped 0. Both files are written:
+
+- `scripts/bank/mined/cache-replacement-policy/resolved-candidates.json`
+- `scripts/bank/mined/cache-replacement-policy/resolved-aliases.json` (`{}`, since the bank has no tiered answers to attach aliases to)
+
+**The evidence is weak.** Pass a dropped all 28, and none of the 28 names appears in `batch-00.txt`. Its only content is ben-manes directory names, Wikipedia article titles (none of them a policy name), and a "unknown eviction policy" line. Every item carries `memory (no source)` from pass b. I kept them because each is a named policy that matches a scope sub-kind or example, and the filter prompt allows memory-only keeps for names that are certain to be real. The source-mining step for this category found nothing, so the category currently rests entirely on memory. The recall and precision gates should be read with that in mind.
+
+I could not run the `python3 -I -c "import json..."` validation because I have no shell tool here. I checked the JSON by reading it, and it should parse.
+
+

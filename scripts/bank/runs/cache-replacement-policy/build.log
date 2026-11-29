@@ -1,0 +1,69 @@
+drafted scripts/bank/scopes/cache-replacement-policy.md (LLM draft: the owner vetoes)
+
+== pipeline cache-replacement-policy: scripts/bank/pipeline.py cache-replacement-policy
+[cache-replacement-policy] plan: running...
+[cache-replacement-policy] plan: done in 40s
+[cache-replacement-policy] harvest: running...
+[cache-replacement-policy] harvest: done in 9s
+[cache-replacement-policy] filter: running...
+  cache-replacement-policy: batch-00.b: 3 kept
+  cache-replacement-policy: batch-00.a: 3 kept
+[cache-replacement-policy] filter: done in 26s
+[cache-replacement-policy] compare: running...
+[cache-replacement-policy] compare: done in 0s
+[cache-replacement-policy] escalate: running...
+[cache-replacement-policy] escalate: done in 0s
+[cache-replacement-policy] merge: running...
+
+PIPELINE FAILED: cache-replacement-policy: only 3 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+!! cache-replacement-policy: its plan's sources failed at merge (cache-replacement-policy: only 3 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rer); redrafting the plan once
+
+== pipeline cache-replacement-policy (new plan): scripts/bank/pipeline.py cache-replacement-policy --from plan --force
+[cache-replacement-policy] plan: running...
+[cache-replacement-policy] plan: done in 40s
+[cache-replacement-policy] harvest: running...
+[cache-replacement-policy] harvest: done in 10s
+[cache-replacement-policy] filter: running...
+  cache-replacement-policy: batch-00.b: 30 kept
+  cache-replacement-policy: batch-00.a: 2 kept
+[cache-replacement-policy] filter: done in 41s
+[cache-replacement-policy] compare: running...
+[cache-replacement-policy] compare: done in 0s
+[cache-replacement-policy] escalate: running...
+[cache-replacement-policy] escalate: done in 37s
+[cache-replacement-policy] merge: running...
+[cache-replacement-policy] merge: done in 9s
+[cache-replacement-policy] obvious: running...
+[cache-replacement-policy] obvious: done in 14s
+[cache-replacement-policy] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 31/60 real probe answers playable (52%); 0 Inbox-only, 29 added to the Inbox; misses: bit-PLRU, LFU-DA, FBR, LFRU, GClock, Segmented FIFO, RRIP, CACHEUS, LRB, ACME, EELRU, S3-FIFO ... (design/recall/cache-replacement-policy-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! cache-replacement-policy: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox cache-replacement-policy: scripts/bank/promote-inbox.py cache-replacement-policy
+cache-replacement-policy: 29 promoted
+29 Inbox lines promoted
+
+== pipeline cache-replacement-policy (from recall): scripts/bank/pipeline.py cache-replacement-policy --from recall
+[cache-replacement-policy] plan: done (skipped)
+[cache-replacement-policy] harvest: done (skipped)
+[cache-replacement-policy] filter: done (skipped)
+[cache-replacement-policy] compare: done (skipped)
+[cache-replacement-policy] escalate: done (skipped)
+[cache-replacement-policy] merge: done (skipped)
+[cache-replacement-policy] obvious: done (skipped)
+[cache-replacement-policy] recall: running...
+[cache-replacement-policy] recall: done in 0s
+[cache-replacement-policy] dupes: running...
+[cache-replacement-policy] dupes: done in 0s
+[cache-replacement-policy] links: running...
+[cache-replacement-policy] links: done in 25s
+[cache-replacement-policy] precision: running...
+[cache-replacement-policy] precision: done in 23s
+[cache-replacement-policy] report: running...
+[cache-replacement-policy] report: done in 0s
+[cache-replacement-policy] COMPLETE (still status: draft). Report: bank/reports/cache-replacement-policy.md
+[cache-replacement-policy] NEEDS A LOOK: link coverage: 28/60 answers have a verified link (47%); prompt link yes
+[cache-replacement-policy] NEEDS A LOOK: scripts/bank/plans/cache-replacement-policy.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[cache-replacement-policy] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (LeCaR; ARC, LIRS, W-TinyLFU): the owner vets them
+[cache-replacement-policy] NEEDS A LOOK: scripts/bank/obvious-draft/cache-replacement-policy.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

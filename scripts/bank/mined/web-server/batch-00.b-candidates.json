@@ -1,0 +1,196 @@
+{
+ "web-server": [
+  {
+   "name": "nginx",
+   "aliases": [
+    "nginx-devel",
+    "nginx-full",
+    "nginx-lite"
+   ],
+   "judge": "off-by-one",
+   "evidence": "nginx (ports dir name, with build variants)",
+   "why": "major general-purpose HTTP server"
+  },
+  {
+   "name": "freenginx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "freenginx",
+   "why": "named nginx fork, specialists know it"
+  },
+  {
+   "name": "Apache httpd",
+   "aliases": [
+    "apache24"
+   ],
+   "judge": "off-by-one",
+   "evidence": "apache24 (ports dir name for httpd 2.4)",
+   "why": "the Apache web server"
+  },
+  {
+   "name": "lighttpd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "lighttpd",
+   "why": "scope example, general-purpose server"
+  },
+  {
+   "name": "Hiawatha",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "hiawatha",
+   "why": "named lightweight server, many know it"
+  },
+  {
+   "name": "Caddy",
+   "aliases": [
+    "caddy-custom"
+   ],
+   "judge": "off-by-one",
+   "evidence": "caddy (ports dir name, with custom build)",
+   "why": "widely known automatic-HTTPS server"
+  },
+  {
+   "name": "Mongoose",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mongoose",
+   "why": "embedded server, scope example npe"
+  },
+  {
+   "name": "CivetWeb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "civetweb",
+   "why": "embedded Mongoose fork, specialists know"
+  },
+  {
+   "name": "darkhttpd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "darkhttpd",
+   "why": "tiny static-file web server"
+  },
+  {
+   "name": "mini_httpd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mini_httpd",
+   "why": "small Poskanzer web server, deep cut"
+  },
+  {
+   "name": "micro_httpd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "micro_httpd",
+   "why": "tiny Poskanzer web server, deep cut"
+  },
+  {
+   "name": "mathopd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mathopd",
+   "why": "small named web server, deep cut"
+  },
+  {
+   "name": "bozohttpd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bozohttpd",
+   "why": "NetBSD's named web server, deep cut"
+  },
+  {
+   "name": "nostromo",
+   "aliases": [
+    "nostromo nhttpd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nostromo",
+   "why": "named small HTTP server, deep cut"
+  },
+  {
+   "name": "H2O",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "h2o",
+   "why": "named HTTP/2 server, specialists know"
+  },
+  {
+   "name": "Angie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "angie",
+   "why": "named nginx fork server, deep cut"
+  },
+  {
+   "name": "Jetty",
+   "aliases": [
+    "jetty10",
+    "jetty12"
+   ],
+   "judge": "leak",
+   "evidence": "jetty10, jetty12 (ports dir names)",
+   "why": "servlet container, scope example leak"
+  },
+  {
+   "name": "OpenResty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "openresty",
+   "why": "nginx-based web platform, specialists know"
+  },
+  {
+   "name": "Feersum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "p5-Feersum",
+   "why": "PSGI HTTP server, deep cut"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "nostromo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nostromo",
+   "why": "clever Alien reference, sounds obscure"
+  },
+  {
+   "name": "darkhttpd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "darkhttpd",
+   "why": "sounds edgy, looks obscure"
+  },
+  {
+   "name": "micro_httpd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "micro_httpd",
+   "why": "tiny-server cleverness pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Feersum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "p5-Feersum",
+   "why": "obscure Perl server, delightful cut"
+  },
+  {
+   "name": "mathopd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mathopd",
+   "why": "rare name, delightful cut"
+  },
+  {
+   "name": "bozohttpd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bozohttpd",
+   "why": "NetBSD server, delightful cut"
+  }
+ ]
+}

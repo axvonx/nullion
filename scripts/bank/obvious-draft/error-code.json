@@ -1,0 +1,161 @@
+[
+ {
+  "name": "Parity bit",
+  "aliases": [
+   "parity",
+   "even parity",
+   "odd parity"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Luhn algorithm",
+  "aliases": [
+   "Luhn",
+   "Luhn formula",
+   "Luhn check"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CRC-32",
+  "aliases": [
+   "CRC32",
+   "CRC 32"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Cyclic redundancy check",
+  "aliases": [
+   "CRC",
+   "cyclic redundancy code"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Hamming code",
+  "aliases": [
+   "Hamming",
+   "Hamming(7,4)",
+   "Hamming (7,4)"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Repetition code",
+  "aliases": [
+   "repetition coding",
+   "repeat code"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Reed-Solomon",
+  "aliases": [
+   "Reed Solomon",
+   "Reed-Solomon code",
+   "RS code"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BCH code",
+  "aliases": [
+   "BCH",
+   "Bose-Chaudhuri-Hocquenghem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Binary Golay code",
+  "aliases": [
+   "Golay code",
+   "Golay"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Adler-32",
+  "aliases": [
+   "Adler32",
+   "Adler checksum"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Berger code",
+  "aliases": [
+   "Berger check",
+   "Berger"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ISBN check digit",
+  "aliases": [
+   "ISBN-10",
+   "ISBN-13"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Verhoeff algorithm",
+  "aliases": [
+   "Verhoeff",
+   "Verhoeff checksum"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Fletcher checksum",
+  "aliases": [
+   "Fletcher-16",
+   "Fletcher-32",
+   "Fletcher"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Internet checksum",
+  "aliases": [
+   "RFC 1071",
+   "IP checksum"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Convolutional code",
+  "aliases": [
+   "convolutional codes",
+   "convolutional coding"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Turbo code",
+  "aliases": [
+   "turbo codes",
+   "turbo coding"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LDPC code",
+  "aliases": [
+   "LDPC",
+   "low-density parity-check code",
+   "low-density parity-check"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CRC-32C",
+  "aliases": [
+   "CRC32C",
+   "Castagnoli CRC",
+   "CRC-32 Castagnoli"
+  ],
+  "tier": "npe"
+ }
+]

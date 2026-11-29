@@ -1,0 +1,97 @@
+{
+ "listings": [
+  {
+   "repo": "freebsd/freebsd-ports",
+   "path": "www",
+   "type": "dir"
+  },
+  {
+   "repo": "NetBSD/pkgsrc",
+   "path": "www",
+   "type": "dir"
+  }
+ ],
+ "repology": [
+  {
+   "repo": "liguros_stable",
+   "category": "www-servers"
+  },
+  {
+   "repo": "opensuse_leap_15_5",
+   "category": "Productivity/Networking/Web/Servers"
+  },
+  {
+   "repo": "openmandriva_rolling",
+   "category": "Servers"
+  },
+  {
+   "repo": "openindiana",
+   "category": "Web Services/Application and Web Servers"
+  }
+ ],
+ "heads": [
+  "web server",
+  "HTTP server"
+ ],
+ "trees": [
+  "kernel",
+  "src/freebsd",
+  "src/cpython",
+  "src/openjdk",
+  "src/win32"
+ ],
+ "wiki": [
+  "Category:Web server software",
+  "Category:Free web server software",
+  "Category:Web server software for Linux",
+  "Category:Web server management software",
+  "Category:Web server software programmed in Java"
+ ],
+ "covers": {
+  "general-purpose HTTP servers": [
+   "freebsd/freebsd-ports/www",
+   "NetBSD/pkgsrc/www",
+   "Category:Web server software",
+   "Category:Free web server software"
+  ],
+  "lightweight and embedded servers": [
+   "freebsd/freebsd-ports/www",
+   "NetBSD/pkgsrc/www",
+   "Category:Free web server software",
+   "Category:Web server software for Linux"
+  ],
+  "reverse proxies that also serve pages": [
+   "freebsd/freebsd-ports/www",
+   "Category:Web server software",
+   "Category:Web server management software"
+  ],
+  "servlet containers and app servers that answer HTTP by design": [
+   "Category:Web server software programmed in Java",
+   "Category:Web server software",
+   "freebsd/freebsd-ports/www"
+  ],
+  "platform servers in their own stacks": [
+   "Category:Web server software",
+   "Category:Web server management software",
+   "freebsd/freebsd-ports/www"
+  ],
+  "historical servers": [
+   "Category:Web server software",
+   "Category:Free web server software",
+   "NetBSD/pkgsrc/www"
+  ],
+  "Windows-era and shareware servers": [
+   "Category:Web server software",
+   "src/win32"
+  ],
+  "WSGI, Rack and similar gateways that run apps behind a web server": [
+   "src/cpython",
+   "Category:Web server software",
+   "freebsd/freebsd-ports/www"
+  ]
+ },
+ "context": [
+  "HTTP",
+  "web server"
+ ]
+}

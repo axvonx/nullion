@@ -1,0 +1,117 @@
+[
+ {
+  "name": "RRIP",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CACHEUS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tree-PLRU",
+  "aliases": [
+   "Tree pseudo-LRU",
+   "pseudo-LRU"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Glider",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SIEVE",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SLRU",
+  "aliases": [
+   "Segmented LRU",
+   "segmented least recently used"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "NRU",
+  "aliases": [
+   "Not Recently Used"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "LRU-MIN",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MGLRU",
+  "aliases": [
+   "Multi-Gen LRU"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SIZE",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GClock",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SHiP++",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GD*",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DIP",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "S3-FIFO",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ACME",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CLOCK",
+  "aliases": [
+   "clock algorithm",
+   "clock replacement"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "LFRU",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SRRIP",
+  "aliases": [
+   "Static RRIP"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SHiP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

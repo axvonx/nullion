@@ -1,0 +1,545 @@
+[
+ {
+  "name": "ExecStart",
+  "aliases": [
+   "ExecStart=",
+   "exec start"
+  ],
+  "sub_kind": "Service execution",
+  "depth": "common"
+ },
+ {
+  "name": "Restart",
+  "aliases": [
+   "Restart=",
+   "restart policy"
+  ],
+  "sub_kind": "Restart and lifecycle",
+  "depth": "common"
+ },
+ {
+  "name": "RestartSec",
+  "aliases": [
+   "RestartSec=",
+   "restart sec"
+  ],
+  "sub_kind": "Restart and lifecycle",
+  "depth": "common"
+ },
+ {
+  "name": "WantedBy",
+  "aliases": [
+   "WantedBy=",
+   "wanted by"
+  ],
+  "sub_kind": "Install section",
+  "depth": "common"
+ },
+ {
+  "name": "Description",
+  "aliases": [
+   "Description=",
+   "description"
+  ],
+  "sub_kind": "Unit and dependency keys",
+  "depth": "common"
+ },
+ {
+  "name": "After",
+  "aliases": [
+   "After=",
+   "after"
+  ],
+  "sub_kind": "Unit and dependency keys",
+  "depth": "common"
+ },
+ {
+  "name": "Before",
+  "aliases": [
+   "Before=",
+   "before"
+  ],
+  "sub_kind": "Unit and dependency keys",
+  "depth": "common"
+ },
+ {
+  "name": "Requires",
+  "aliases": [
+   "Requires=",
+   "requires"
+  ],
+  "sub_kind": "Unit and dependency keys",
+  "depth": "common"
+ },
+ {
+  "name": "Wants",
+  "aliases": [
+   "Wants=",
+   "wants"
+  ],
+  "sub_kind": "Unit and dependency keys",
+  "depth": "common"
+ },
+ {
+  "name": "User",
+  "aliases": [
+   "User=",
+   "user"
+  ],
+  "sub_kind": "Service execution",
+  "depth": "common"
+ },
+ {
+  "name": "Type",
+  "aliases": [
+   "Type=",
+   "service type"
+  ],
+  "sub_kind": "Service execution",
+  "depth": "common"
+ },
+ {
+  "name": "Environment",
+  "aliases": [
+   "Environment=",
+   "environment"
+  ],
+  "sub_kind": "Service execution",
+  "depth": "common"
+ },
+ {
+  "name": "WorkingDirectory",
+  "aliases": [
+   "WorkingDirectory=",
+   "working directory"
+  ],
+  "sub_kind": "Service execution",
+  "depth": "common"
+ },
+ {
+  "name": "OnCalendar",
+  "aliases": [
+   "OnCalendar=",
+   "on calendar"
+  ],
+  "sub_kind": "Socket, timer, path and mount units",
+  "depth": "common"
+ },
+ {
+  "name": "ExecStartPre",
+  "aliases": [
+   "ExecStartPre=",
+   "exec start pre"
+  ],
+  "sub_kind": "Service execution",
+  "depth": "common"
+ },
+ {
+  "name": "ExecReload",
+  "aliases": [
+   "ExecReload=",
+   "exec reload"
+  ],
+  "sub_kind": "Service execution",
+  "depth": "mid"
+ },
+ {
+  "name": "Group",
+  "aliases": [
+   "Group=",
+   "group"
+  ],
+  "sub_kind": "Service execution",
+  "depth": "mid"
+ },
+ {
+  "name": "EnvironmentFile",
+  "aliases": [
+   "EnvironmentFile=",
+   "environment file"
+  ],
+  "sub_kind": "Service execution",
+  "depth": "mid"
+ },
+ {
+  "name": "ConditionPathExists",
+  "aliases": [
+   "ConditionPathExists=",
+   "condition path exists"
+  ],
+  "sub_kind": "Unit and dependency keys",
+  "depth": "mid"
+ },
+ {
+  "name": "StartLimitBurst",
+  "aliases": [
+   "StartLimitBurst=",
+   "start limit burst"
+  ],
+  "sub_kind": "Unit and dependency keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Conflicts",
+  "aliases": [
+   "Conflicts=",
+   "conflicts"
+  ],
+  "sub_kind": "Unit and dependency keys",
+  "depth": "mid"
+ },
+ {
+  "name": "TimeoutStopSec",
+  "aliases": [
+   "TimeoutStopSec=",
+   "timeout stop sec"
+  ],
+  "sub_kind": "Restart and lifecycle",
+  "depth": "mid"
+ },
+ {
+  "name": "KillMode",
+  "aliases": [
+   "KillMode=",
+   "kill mode"
+  ],
+  "sub_kind": "Restart and lifecycle",
+  "depth": "mid"
+ },
+ {
+  "name": "RemainAfterExit",
+  "aliases": [
+   "RemainAfterExit=",
+   "remain after exit"
+  ],
+  "sub_kind": "Restart and lifecycle",
+  "depth": "mid"
+ },
+ {
+  "name": "RequiredBy",
+  "aliases": [
+   "RequiredBy=",
+   "required by"
+  ],
+  "sub_kind": "Install section",
+  "depth": "mid"
+ },
+ {
+  "name": "ProtectHome",
+  "aliases": [
+   "ProtectHome=",
+   "protect home"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "mid"
+ },
+ {
+  "name": "PrivateTmp",
+  "aliases": [
+   "PrivateTmp=",
+   "private tmp"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "mid"
+ },
+ {
+  "name": "NoNewPrivileges",
+  "aliases": [
+   "NoNewPrivileges=",
+   "no new privileges"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "mid"
+ },
+ {
+  "name": "DynamicUser",
+  "aliases": [
+   "DynamicUser=",
+   "dynamic user"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "mid"
+ },
+ {
+  "name": "MemoryMax",
+  "aliases": [
+   "MemoryMax=",
+   "memory max"
+  ],
+  "sub_kind": "Resource control (systemd.resource-control)",
+  "depth": "mid"
+ },
+ {
+  "name": "CPUQuota",
+  "aliases": [
+   "CPUQuota=",
+   "cpu quota"
+  ],
+  "sub_kind": "Resource control (systemd.resource-control)",
+  "depth": "mid"
+ },
+ {
+  "name": "ListenStream",
+  "aliases": [
+   "ListenStream=",
+   "listen stream"
+  ],
+  "sub_kind": "Socket, timer, path and mount units",
+  "depth": "mid"
+ },
+ {
+  "name": "Persistent",
+  "aliases": [
+   "Persistent=",
+   "persistent"
+  ],
+  "sub_kind": "Socket, timer, path and mount units",
+  "depth": "mid"
+ },
+ {
+  "name": "StandardOutput",
+  "aliases": [
+   "StandardOutput=",
+   "standard output"
+  ],
+  "sub_kind": "Logging and output",
+  "depth": "mid"
+ },
+ {
+  "name": "SyslogIdentifier",
+  "aliases": [
+   "SyslogIdentifier=",
+   "syslog identifier"
+  ],
+  "sub_kind": "Logging and output",
+  "depth": "mid"
+ },
+ {
+  "name": "Also",
+  "aliases": [
+   "Also=",
+   "also"
+  ],
+  "sub_kind": "Install section",
+  "depth": "deep"
+ },
+ {
+  "name": "Alias",
+  "aliases": [
+   "Alias=",
+   "alias"
+  ],
+  "sub_kind": "Install section",
+  "depth": "deep"
+ },
+ {
+  "name": "ProtectKernelTunables",
+  "aliases": [
+   "ProtectKernelTunables=",
+   "protect kernel tunables"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "deep"
+ },
+ {
+  "name": "MemoryDenyWriteExecute",
+  "aliases": [
+   "MemoryDenyWriteExecute=",
+   "memory deny write execute"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "deep"
+ },
+ {
+  "name": "SystemCallFilter",
+  "aliases": [
+   "SystemCallFilter=",
+   "system call filter",
+   "seccomp filter"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "deep"
+ },
+ {
+  "name": "ReadWritePaths",
+  "aliases": [
+   "ReadWritePaths=",
+   "read write paths"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "deep"
+ },
+ {
+  "name": "CapabilityBoundingSet",
+  "aliases": [
+   "CapabilityBoundingSet=",
+   "capability bounding set"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "deep"
+ },
+ {
+  "name": "AmbientCapabilities",
+  "aliases": [
+   "AmbientCapabilities=",
+   "ambient capabilities"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "deep"
+ },
+ {
+  "name": "RestrictNamespaces",
+  "aliases": [
+   "RestrictNamespaces=",
+   "restrict namespaces"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "deep"
+ },
+ {
+  "name": "ProtectProc",
+  "aliases": [
+   "ProtectProc=",
+   "protect proc"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "deep"
+ },
+ {
+  "name": "BindPaths",
+  "aliases": [
+   "BindPaths=",
+   "bind paths"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "deep"
+ },
+ {
+  "name": "IPAddressDeny",
+  "aliases": [
+   "IPAddressDeny=",
+   "ip address deny"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "deep"
+ },
+ {
+  "name": "KeyringMode",
+  "aliases": [
+   "KeyringMode=",
+   "keyring mode"
+  ],
+  "sub_kind": "Sandboxing (systemd.exec)",
+  "depth": "deep"
+ },
+ {
+  "name": "Delegate",
+  "aliases": [
+   "Delegate=",
+   "delegate"
+  ],
+  "sub_kind": "Resource control (systemd.resource-control)",
+  "depth": "deep"
+ },
+ {
+  "name": "OOMScoreAdjust",
+  "aliases": [
+   "OOMScoreAdjust=",
+   "oom score adjust",
+   "OOM score adjust"
+  ],
+  "sub_kind": "Resource control (systemd.resource-control)",
+  "depth": "deep"
+ },
+ {
+  "name": "IOWeight",
+  "aliases": [
+   "IOWeight=",
+   "io weight"
+  ],
+  "sub_kind": "Resource control (systemd.resource-control)",
+  "depth": "deep"
+ },
+ {
+  "name": "TasksMax",
+  "aliases": [
+   "TasksMax=",
+   "tasks max"
+  ],
+  "sub_kind": "Resource control (systemd.resource-control)",
+  "depth": "deep"
+ },
+ {
+  "name": "CPUWeight",
+  "aliases": [
+   "CPUWeight=",
+   "cpu weight"
+  ],
+  "sub_kind": "Resource control (systemd.resource-control)",
+  "depth": "deep"
+ },
+ {
+  "name": "StartLimitIntervalSec",
+  "aliases": [
+   "StartLimitIntervalSec=",
+   "start limit interval sec",
+   "StartLimitInterval="
+  ],
+  "sub_kind": "Unit and dependency keys",
+  "depth": "deep"
+ },
+ {
+  "name": "PathChanged",
+  "aliases": [
+   "PathChanged=",
+   "path changed"
+  ],
+  "sub_kind": "Socket, timer, path and mount units",
+  "depth": "deep"
+ },
+ {
+  "name": "Accept",
+  "aliases": [
+   "Accept=",
+   "accept"
+  ],
+  "sub_kind": "Socket, timer, path and mount units",
+  "depth": "deep"
+ },
+ {
+  "name": "OnUnitActiveSec",
+  "aliases": [
+   "OnUnitActiveSec=",
+   "on unit active sec"
+  ],
+  "sub_kind": "Socket, timer, path and mount units",
+  "depth": "deep"
+ },
+ {
+  "name": "Where",
+  "aliases": [
+   "Where=",
+   "where"
+  ],
+  "sub_kind": "Socket, timer, path and mount units",
+  "depth": "deep"
+ },
+ {
+  "name": "What",
+  "aliases": [
+   "What=",
+   "what"
+  ],
+  "sub_kind": "Socket, timer, path and mount units",
+  "depth": "deep"
+ },
+ {
+  "name": "LogLevelMax",
+  "aliases": [
+   "LogLevelMax=",
+   "log level max"
+  ],
+  "sub_kind": "Logging and output",
+  "depth": "deep"
+ }
+]

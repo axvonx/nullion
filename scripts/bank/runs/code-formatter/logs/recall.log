@@ -1,0 +1,20 @@
+--- haiku call, 61s, exit 0, prompt 3753 chars, stdout 7439 chars
+es": ["GNAT pretty printer", "gnat pp"], "sub_kind": "JVM and other language formatters", "depth": "deep"},
+{"name": "LuaFormatter", "aliases": ["lua-format", "LuaFormatter lua"], "sub_kind": "JVM and other language formatters", "depth": "deep"},
+{"name": "beautysh", "aliases": ["beauty sh", "shell beautifier"], "sub_kind": "Beautifiers", "depth": "deep"},
+{"name": "yamlfmt", "aliases": ["yaml fmt", "yaml formatter"], "sub_kind": "Build and config formatters", "depth": "deep"},
+{"name": "nimpretty", "aliases": ["nim pretty", "nim formatter"], "sub_kind": "Language-official formatters", "depth": "deep"},
+{"name": "dfmt", "aliases": ["D formatter", "dlang dfmt"], "sub_kind": "JVM and other language formatters", "depth": "deep"},
+{"name": "CSharpier", "aliases": ["csharpier", "C# formatter"], "sub_kind": "JVM and other language formatters", "depth": "deep"},
+{"name": "fourmolu", "aliases": ["fourmolu haskell"], "sub_kind": "Functional-language formatters", "depth": "deep"},
+{"name": "purs-tidy", "aliases": ["purs tidy", "purescript formatter"], "sub_kind": "Functional-language formatters", "depth": "deep"},
+{"name": "asmfmt", "aliases": ["asm fmt", "go asm formatter"], "sub_kind": "JVM and other language formatters", "depth": "deep"},
+{"name": "hackfmt", "aliases": ["hack fmt", "Hack formatter"], "sub_kind": "JVM and other language formatters", "depth": "deep"},
+{"name": "pug-beautify", "aliases": ["pug beautify", "pug beautifier"], "sub_kind": "Beautifiers", "depth": "deep"}
+]
+
+
+--- haiku call, 12s, exit 0, prompt 3958 chars, stdout 1549 chars
+member": true, "name": "Eclipse code formatter", "tier": "leak", "why": "The Eclipse IDE's built-in Java code formatter (JDT), a named multi-language formatter in the scope's sub-kinds."},{"guess": "jq", "member": false, "name": "jq", "tier": "", "why": "jq is a JSON processor; only its pretty-printing mode is a formatter, and the guess names the whole tool."},{"guess": "Scalariform", "member": true, "name": "Scalariform", "tier": "heisenbug", "why": "A named Scala source formatter, a JVM-language formatter of the same kind as scalafmt."},{"guess": "Brittany", "member": true, "name": "Brittany", "tier": "race", "why": "A named Haskell source pretty-printer and formatter from its own project, in the functional-language formatter sub-kind."},{"guess": "JuliaFormatter", "member": true, "name": "JuliaFormatter", "tier": "race", "why": "JuliaFormatter.jl is a named formatter for the Julia language with its own project and docs."},{"guess": "gnatpp", "member": true, "name": "gnatpp", "tier": "heisenbug", "why": "GNAT's pretty printer for Ada, shipped with the GNAT toolchain and documented in its user guide."},{"guess": "hackfmt", "member": true, "name": "hackfmt", "tier": "heisenbug", "why": "A named code formatter for the Hack language, part of Facebook's HHVM project."},{"guess": "pug-beautify", "member": true, "name": "pug-beautify", "tier": "heisenbug", "why": "A named beautifier for Pug templates that rewrites their indentation and layout, matching the beautifier sub-kind."}]
+
+

@@ -1,0 +1,336 @@
+[
+ {
+  "name": "GNU indent",
+  "a": {
+   "name": "GNU indent",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "indent",
+   "why": "GNU indent program; scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cljfmt",
+  "a": {
+   "name": "cljfmt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cljfmt",
+   "why": "Clojure formatter"
+  },
+  "b": {
+   "name": "cljfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: cljfmt",
+   "why": "Clojure formatter"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mdformat",
+  "a": {
+   "name": "mdformat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mdformat",
+   "why": "Markdown formatter"
+  },
+  "b": {
+   "name": "mdformat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: mdformat",
+   "why": "CommonMark formatter"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lua-format",
+  "a": {
+   "name": "lua-format",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lua-format",
+   "why": "Lua formatter"
+  },
+  "b": {
+   "name": "lua-format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: lua-format",
+   "why": "Lua beautifier"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Laravel Pint",
+  "a": {
+   "name": "Laravel Pint",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "pint",
+   "why": "PHP formatter; alias 'pint' too generic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Spotless",
+  "a": {
+   "name": "Spotless",
+   "aliases": [
+    "spotless_maven"
+   ],
+   "judge": "leak",
+   "evidence": "spotless_gradle",
+   "why": "multi-language formatting framework; maven binding is an alias"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "beautysh",
+  "a": {
+   "name": "beautysh",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "beautysh",
+   "why": "shell beautifier"
+  },
+  "b": {
+   "name": "beautysh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: beautysh",
+   "why": "bash beautifier"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bibtex-tidy",
+  "a": {
+   "name": "bibtex-tidy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bibtex-tidy",
+   "why": "BibTeX formatter"
+  },
+  "b": {
+   "name": "bibtex-tidy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: bibtex-tidy",
+   "why": "BibTeX formatter"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sqruff",
+  "a": {
+   "name": "sqruff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sqruff",
+   "why": "Rust SQL linter and formatter"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "terraform fmt",
+  "a": {
+   "name": "terraform fmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "terraform_fmt",
+   "why": "scope lists terraform's fmt as a sub-kind; flag if the owner reads it as a subcommand"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "treefmt",
+  "a": {
+   "name": "treefmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "treefmt",
+   "why": "runs formatters across a tree"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "twig-cs-fixer",
+  "a": {
+   "name": "twig-cs-fixer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "twig-cs-fixer",
+   "why": "Twig template formatter"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "darker",
+  "a": {
+   "name": "darker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "darker",
+   "why": "runs black on changed lines only"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "indent",
+  "a": null,
+  "b": {
+   "name": "indent",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "conform formatters: indent",
+   "why": "GNU indent, long-standing C formatter"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pint",
+  "a": null,
+  "b": {
+   "name": "Pint",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "conform formatters: pint",
+   "why": "Laravel's PHP formatter"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "swift-format",
+  "a": null,
+  "b": {
+   "name": "swift-format",
+   "aliases": [
+    "swift_format"
+   ],
+   "judge": "leak",
+   "evidence": "conform formatters: swift_format",
+   "why": "Apple's Swift formatter"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gdscript-formatter",
+  "a": null,
+  "b": {
+   "name": "gdscript-formatter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: gdscript-formatter",
+   "why": "GDScript formatter, separate project"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "air",
+  "a": null,
+  "b": {
+   "name": "air",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: air",
+   "why": "R formatter by Posit"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bsfmt",
+  "a": null,
+  "b": {
+   "name": "bsfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: bsfmt",
+   "why": "BrightScript formatter"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "caramel_fmt",
+  "a": null,
+  "b": {
+   "name": "caramel_fmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: caramel_fmt",
+   "why": "Caramel language formatter"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "crlfmt",
+  "a": null,
+  "b": {
+   "name": "crlfmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: crlfmt",
+   "why": "Go formatter with line endings"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "imba_fmt",
+  "a": null,
+  "b": {
+   "name": "imba_fmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: imba_fmt",
+   "why": "Imba language formatter"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "luafmt",
+  "a": null,
+  "b": {
+   "name": "luafmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: luafmt",
+   "why": "Lua formatter, separate project"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "phpcbf",
+  "a": null,
+  "b": {
+   "name": "phpcbf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: phpcbf",
+   "why": "PHP code beautifier and fixer"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "xmlformat",
+  "a": null,
+  "b": {
+   "name": "xmlformat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conform formatters: xmlformat",
+   "why": "XML formatter"
+  },
+  "batch": "batch-00.txt"
+ }
+]

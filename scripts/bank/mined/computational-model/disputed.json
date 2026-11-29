@@ -1,0 +1,808 @@
+[
+ {
+  "name": "dataflow model",
+  "a": {
+   "name": "dataflow model",
+   "aliases": [
+    "dataflow"
+   ],
+   "judge": "leak",
+   "evidence": "Dataflow",
+   "why": "named model where computation is driven by data availability"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "stack machine",
+  "a": {
+   "name": "stack machine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Stack machine",
+   "why": "named abstract machine with an operand stack"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Langton's ant",
+  "a": {
+   "name": "Langton's ant",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Langton's ant",
+   "why": "named two-dimensional Turing-complete automaton"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wireworld",
+  "a": {
+   "name": "Wireworld",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wireworld",
+   "why": "named cellular automaton for building logic circuits"
+  },
+  "b": {
+   "name": "Wireworld",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Wireworld' (Cellular automata)",
+   "why": "named CA, niche"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Post-Turing machine",
+  "a": {
+   "name": "Post-Turing machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Post–Turing machine",
+   "why": "Post's named variant of the Turing machine"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tree transducer",
+  "a": {
+   "name": "tree transducer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tree transducer",
+   "why": "named transducer model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "alternating timed automaton",
+  "a": {
+   "name": "alternating timed automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alternating timed automaton",
+   "why": "named alternating timed model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lazy linear hybrid automaton",
+  "a": {
+   "name": "lazy linear hybrid automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lazy linear hybrid automaton",
+   "why": "named hybrid automaton variant"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "extended finite-state machine",
+  "a": {
+   "name": "extended finite-state machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Extended finite-state machine",
+   "why": "FSM with variables, used in testing"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Muller automaton",
+  "a": {
+   "name": "Muller automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Muller automaton",
+   "why": "automaton on infinite words with set acceptance"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "self-verifying finite automaton",
+  "a": {
+   "name": "self-verifying finite automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Self-verifying finite automaton",
+   "why": "named finite automaton variant"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "augmented transition network",
+  "a": {
+   "name": "augmented transition network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Augmented transition network",
+   "why": "named grammar-machine model"
+  },
+  "b": {
+   "name": "augmented transition network",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Augmented transition network' (Models of computation)",
+   "why": "named parsing model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "stream X-machine",
+  "a": {
+   "name": "stream X-machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stream X-Machine",
+   "why": "named X-machine variant"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cyclic cellular automaton",
+  "a": {
+   "name": "cyclic cellular automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyclic cellular automaton",
+   "why": "named cellular automaton family"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "block cellular automaton",
+  "a": {
+   "name": "block cellular automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Block cellular automaton",
+   "why": "named cellular automaton variant"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "second-order cellular automaton",
+  "a": {
+   "name": "second-order cellular automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Second-order cellular automaton",
+   "why": "named cellular automaton variant"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "movable cellular automaton",
+  "a": {
+   "name": "movable cellular automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Movable cellular automaton",
+   "why": "named cellular automaton with moving particles"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Codd's cellular automaton",
+  "a": {
+   "name": "Codd's cellular automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Codd's cellular automaton",
+   "why": "Codd's early self-reproducing automaton"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Greenberg-Hastings cellular automaton",
+  "a": {
+   "name": "Greenberg-Hastings cellular automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Greenberg–Hastings cellular automaton",
+   "why": "named excitable-medium automaton"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ulam-Warburton automaton",
+  "a": {
+   "name": "Ulam-Warburton automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ulam–Warburton automaton",
+   "why": "named growth automaton"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lenia",
+  "a": {
+   "name": "Lenia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lenia",
+   "why": "named continuous cellular automaton"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "continuous spatial automaton",
+  "a": {
+   "name": "continuous spatial automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Continuous spatial automaton",
+   "why": "named continuous-space automaton"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "network automaton",
+  "a": {
+   "name": "network automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Network automaton",
+   "why": "named automaton on graphs"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "signal automaton",
+  "a": {
+   "name": "signal automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Signal automaton",
+   "why": "named automaton for signals"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "permutation automaton",
+  "a": {
+   "name": "permutation automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Permutation automaton",
+   "why": "named automaton whose letters act as permutations"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "System F",
+  "a": {
+   "name": "System F",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "System F",
+   "why": "polymorphic lambda calculus"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "simply typed lambda calculus",
+  "a": {
+   "name": "simply typed lambda calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simply typed lambda calculus",
+   "why": "typed lambda calculus"
+  },
+  "b": {
+   "name": "simply typed lambda calculus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Simply typed lambda calculus' (Logical calculi)",
+   "why": "named typed calculus"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lambda-mu calculus",
+  "a": {
+   "name": "lambda-mu calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lambda-mu calculus",
+   "why": "named extension of lambda calculus with control"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "call-by-push-value",
+  "a": {
+   "name": "call-by-push-value",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Call-by-push-value",
+   "why": "named evaluation calculus"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "B, C, K, W system",
+  "a": {
+   "name": "B, C, K, W system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "B, C, K, W system",
+   "why": "named combinator system"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "binary combinatory logic",
+  "a": {
+   "name": "binary combinatory logic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Binary combinatory logic",
+   "why": "named binary combinator system"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Iota and Jot",
+  "a": {
+   "name": "Iota and Jot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iota and Jot",
+   "why": "Chaitin's minimal combinator languages"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FRACTRAN",
+  "a": {
+   "name": "FRACTRAN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FRACTRAN",
+   "why": "Conway's Turing-complete fraction model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "random-access stored-program machine",
+  "a": {
+   "name": "random-access stored-program machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Random-access stored-program machine",
+   "why": "named RAM variant"
+  },
+  "b": {
+   "name": "random-access stored-program machine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Random-access stored-program machine' (Models)",
+   "why": "named RAM variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "word RAM",
+  "a": {
+   "name": "word RAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Word RAM",
+   "why": "named RAM model with word-sized operations"
+  },
+  "b": {
+   "name": "word RAM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Word RAM' (Models of computation)",
+   "why": "named algorithm-analysis model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Blum-Shub-Smale machine",
+  "a": {
+   "name": "Blum-Shub-Smale machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Blum–Shub–Smale machine",
+   "why": "named real-number machine model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "parallel external memory",
+  "a": {
+   "name": "parallel external memory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Parallel external memory",
+   "why": "named parallel I/O model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "massively parallel communication",
+  "a": {
+   "name": "massively parallel communication",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Massively parallel communication",
+   "why": "named distributed-computation model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Robertson-Webb query model",
+  "a": {
+   "name": "Robertson-Webb query model",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Robertson–Webb query model",
+   "why": "named query-complexity model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "partitioned global address space",
+  "a": {
+   "name": "partitioned global address space",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Partitioned global address space",
+   "why": "named parallel programming model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "stochastic computing",
+  "a": {
+   "name": "stochastic computing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stochastic computing",
+   "why": "named probabilistic computation model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DEVS",
+  "a": {
+   "name": "DEVS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DEVS",
+   "why": "Zeigler's named discrete-event model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "stochastic Petri net",
+  "a": {
+   "name": "stochastic Petri net",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stochastic Petri net",
+   "why": "named timed Petri net variant"
+  },
+  "b": {
+   "name": "stochastic Petri net",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Stochastic Petri net' (Models of computation)",
+   "why": "named Petri net variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Scott information system",
+  "a": {
+   "name": "Scott information system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scott information system",
+   "why": "Scott's named domain model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "applicative computing systems",
+  "a": {
+   "name": "applicative computing systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Applicative computing systems",
+   "why": "Backus's named model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nondeterministic constraint logic",
+  "a": {
+   "name": "nondeterministic constraint logic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nondeterministic constraint logic",
+   "why": "named model for hardness results"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "deterministic finite automaton",
+  "a": null,
+  "b": {
+   "name": "deterministic finite automaton",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "'Deterministic finite automaton' (src/llvm)",
+   "why": "named automaton variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nondeterministic finite automaton",
+  "a": null,
+  "b": {
+   "name": "nondeterministic finite automaton",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "'Nondeterministic finite automaton' (Automata)",
+   "why": "named automaton variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "typed lambda calculus",
+  "a": null,
+  "b": {
+   "name": "typed lambda calculus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "'Typed lambda calculus' (Logical calculi)",
+   "why": "named calculus family"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "deterministic pushdown automaton",
+  "a": null,
+  "b": {
+   "name": "deterministic pushdown automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Deterministic pushdown automaton' (Automata)",
+   "why": "named variant, specialist use"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "quantum dot cellular automaton",
+  "a": null,
+  "b": {
+   "name": "quantum dot cellular automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Quantum dot cellular automaton' (Cellular automata)",
+   "why": "named CA model, specialist field"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "von Neumann cellular automaton",
+  "a": null,
+  "b": {
+   "name": "von Neumann cellular automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Von Neumann cellular automaton' (Cellular automata)",
+   "why": "historical named CA"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Abelian sandpile model",
+  "a": null,
+  "b": {
+   "name": "Abelian sandpile model",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Abelian sandpile model' (Cellular automata)",
+   "why": "named physics-computation model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ulam–Warburton automaton",
+  "a": null,
+  "b": {
+   "name": "Ulam–Warburton automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Ulam–Warburton automaton' (Cellular automata)",
+   "why": "named CA, niche"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Post–Turing machine",
+  "a": null,
+  "b": {
+   "name": "Post–Turing machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Post–Turing machine' (Automata)",
+   "why": "named tape-machine model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Blum–Shub–Smale machine",
+  "a": null,
+  "b": {
+   "name": "Blum–Shub–Smale machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Blum–Shub–Smale machine' (Models of computation)",
+   "why": "named real-number model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "constraint automaton",
+  "a": null,
+  "b": {
+   "name": "constraint automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Constraint automaton' (Automata)",
+   "why": "named Reo model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "thread automaton",
+  "a": null,
+  "b": {
+   "name": "thread automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Thread automaton' (Automata)",
+   "why": "named concurrency automaton"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "semiautomaton",
+  "a": null,
+  "b": {
+   "name": "semiautomaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Semiautomaton' (Automata)",
+   "why": "named algebraic model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "well-formed Petri net",
+  "a": null,
+  "b": {
+   "name": "well-formed Petri net",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Well-formed Petri net' (Models of computation)",
+   "why": "named Petri net variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "algebraic Petri net",
+  "a": null,
+  "b": {
+   "name": "algebraic Petri net",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Algebraic Petri net' (Models of computation)",
+   "why": "named Petri net variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "well-structured transition system",
+  "a": null,
+  "b": {
+   "name": "well-structured transition system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Well-structured transition system' (Automata)",
+   "why": "named verification model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "API-Calculus",
+  "a": null,
+  "b": {
+   "name": "API-Calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'API-Calculus' (Process calculi)",
+   "why": "named process calculus"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "calculus of structures",
+  "a": null,
+  "b": {
+   "name": "calculus of structures",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Calculus of structures' (Logical calculi)",
+   "why": "named deep-inference calculus"
+  },
+  "batch": "batch-00.txt"
+ }
+]

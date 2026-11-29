@@ -2,3 +2,52 @@ drafted scripts/bank/scopes/gpu-microarchitecture.md (LLM draft: the owner vetoe
 
 == pipeline gpu-microarchitecture: scripts/bank/pipeline.py gpu-microarchitecture
 [gpu-microarchitecture] plan: running...
+
+== pipeline gpu-microarchitecture: scripts/bank/pipeline.py gpu-microarchitecture
+[gpu-microarchitecture] plan: running...
+[gpu-microarchitecture] plan: done in 66s
+[gpu-microarchitecture] harvest: running...
+[gpu-microarchitecture] harvest: done in 10s
+[gpu-microarchitecture] filter: running...
+  gpu-microarchitecture: batch-00.b: 34 kept
+  gpu-microarchitecture: batch-00.a: 37 kept
+[gpu-microarchitecture] filter: done in 69s
+[gpu-microarchitecture] compare: running...
+[gpu-microarchitecture] compare: done in 0s
+[gpu-microarchitecture] escalate: running...
+[gpu-microarchitecture] escalate: done in 36s
+[gpu-microarchitecture] merge: running...
+[gpu-microarchitecture] merge: done in 11s
+[gpu-microarchitecture] obvious: running...
+[gpu-microarchitecture] obvious: done in 15s
+[gpu-microarchitecture] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 25/60 real probe answers playable (42%); 3 Inbox-only, 32 added to the Inbox; misses: Polaris, Xe-HPG, Adreno, Vega, Navi, Xe2, Gen11, Xe-HPC, Knights Corner, Knights Landing, Midgard, Bifrost ... (design/recall/gpu-microarchitecture-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! gpu-microarchitecture: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox gpu-microarchitecture: scripts/bank/promote-inbox.py gpu-microarchitecture
+gpu-microarchitecture: 35 promoted
+35 Inbox lines promoted
+
+== pipeline gpu-microarchitecture (from recall): scripts/bank/pipeline.py gpu-microarchitecture --from recall
+[gpu-microarchitecture] plan: done (skipped)
+[gpu-microarchitecture] harvest: done (skipped)
+[gpu-microarchitecture] filter: done (skipped)
+[gpu-microarchitecture] compare: done (skipped)
+[gpu-microarchitecture] escalate: done (skipped)
+[gpu-microarchitecture] merge: done (skipped)
+[gpu-microarchitecture] obvious: done (skipped)
+[gpu-microarchitecture] recall: running...
+[gpu-microarchitecture] recall: done in 0s
+[gpu-microarchitecture] dupes: running...
+[gpu-microarchitecture] dupes: done in 0s
+[gpu-microarchitecture] links: running...
+[gpu-microarchitecture] links: done in 35s
+[gpu-microarchitecture] precision: running...
+[gpu-microarchitecture] precision: done in 21s
+[gpu-microarchitecture] report: running...
+[gpu-microarchitecture] report: done in 0s
+[gpu-microarchitecture] COMPLETE (still status: draft). Report: bank/reports/gpu-microarchitecture.md
+[gpu-microarchitecture] NEEDS A LOOK: scripts/bank/plans/gpu-microarchitecture.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[gpu-microarchitecture] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Rankine; Larrabee, TeraScale, Kelvin): the owner vets them
+[gpu-microarchitecture] NEEDS A LOOK: scripts/bank/obvious-draft/gpu-microarchitecture.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

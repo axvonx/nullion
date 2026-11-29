@@ -1,0 +1,28 @@
+--- haiku call, 20s, exit 0, prompt 42810 chars, stdout 108 chars
+[15:39:43] {"candidates": {"debugger": [], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 25s, exit 0, prompt 6701 chars, stdout 13 chars
+[15:39:49] 1
+
+
+--- haiku call, 35s, exit 0, prompt 9143 chars, stdout 3444 chars
+, "aliases": ["python-pudb"], "judge": "leak", "evidence": "python-pudb (Repology opensuse_leap_15_5, Debuggers)", "why": "console Python debugger, own name"}, {"name": "drgn", "aliases": [], "judge": "race", "evidence": "drgn (Repology altsisyphus, Debuggers)", "why": "programmable kernel debugger"}, {"name": "RenderDoc", "aliases": [], "judge": "race", "evidence": "renderdoc (Repology altsisyphus, Debuggers)", "why": "graphics debugger with own name"}, {"name": "BugStalker", "aliases": ["bugstalker"], "judge": "heisenbug", "evidence": "bugstalker (Repology altsisyphus, Debuggers)", "why": "Rust-based Linux debugger"}, {"name": "edb-debugger", "aliases": [], "judge": "heisenbug", "evidence": "edb-debugger (Repology altsisyphus, Debuggers)", "why": "x86 Linux debugger, own name"}, {"name": "pyclewn", "aliases": [], "judge": "heisenbug", "evidence": "pyclewn (Repology altsisyphus, Debuggers)", "why": "Vim front end for gdb"}, {"name": "seer", "aliases": [], "judge": "heisenbug", "evidence": "seer (Repology altsisyphus, Debuggers)", "why": "Python GUI front end for gdb"}, {"name": "ugdb", "aliases": [], "judge": "heisenbug", "evidence": "dev-debug/ugdb (Repology liguros)", "why": "UI front end for gdb"}, {"name": "lldb-mi", "aliases": [], "judge": "heisenbug", "evidence": "dev-debug/lldb-mi (Repology liguros)", "why": "machine-interface front end for lldb"}], "womm_candidates": ["pwndbg", "peda", "drgn"], "bitflip_candidates": ["pyclewn", "ugdb", "BugStalker"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 59s, exit 0, prompt 6701 chars, stdout 283 chars
+[15:40:22] 49
+
+I couldn't run the `python3 -I -c "import json;..."` validation because I have no shell tool in this session. I checked both files by reading them: the JSON is well-formed, with no trailing commas or unclosed brackets. Please run the validation command on both files.
+
+
+--- haiku call, 46s, exit 0, prompt 11442 chars, stdout 4994 chars
+, "why": "obscure named debugger"}, {"name": "UPS", "aliases": ["Ups (debugger)"], "judge": "heisenbug", "evidence": "Ups (debugger) (Wikipedia Debuggers)", "why": "Unix debugger, named by its initials"}, {"name": "FusionDebug", "aliases": [], "judge": "heisenbug", "evidence": "FusionDebug (Wikipedia Debuggers)", "why": "ColdFusion debugger"}, {"name": "dbx", "aliases": ["Dbx (debugger)"], "judge": "leak", "evidence": "Dbx (debugger) (Wikipedia Debuggers)", "why": "Unix source-level debugger"}], "womm_candidates": [{"name": "MacsBug", "aliases": [], "judge": "heisenbug", "evidence": "MacsBug (Wikipedia Debuggers)", "why": "the obscure Mac pick everyone reaches for"}, {"name": "SoftICE", "aliases": [], "judge": "leak", "evidence": "SoftICE (Wikipedia Debuggers)", "why": "the retro kernel-debugger pick"}, {"name": "Turbo Debugger", "aliases": ["Borland Turbo Debugger"], "judge": "leak", "evidence": "Borland Turbo Debugger (Wikipedia Debuggers)", "why": "the nostalgic DOS pick"}], "bitflip_candidates": [{"name": "SIMMON", "aliases": [], "judge": "heisenbug", "evidence": "SIMMON (Wikipedia Debuggers)", "why": "an unusually obscure named debugger"}, {"name": "Jasik Debugger", "aliases": [], "judge": "heisenbug", "evidence": "Jasik Debugger (Wikipedia Debuggers)", "why": "a rarely named historical debugger"}, {"name": "Jinx Debugger", "aliases": [], "judge": "heisenbug", "evidence": "Jinx Debugger (Wikipedia Debuggers)", "why": "a delightfully odd debugger name"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 54s, exit 0, prompt 6701 chars, stdout 226 chars
+[15:40:38] 27
+
+I couldn't run the JSON validation check because Bash is disabled in this session. Both files were written by hand, so please run `python3 -I -c "import json;json.load(open('PATH'))"` on each before using them.
+
+

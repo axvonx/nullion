@@ -1,0 +1,10 @@
+{"game-ai-technique": [
+ {"name": "navigation mesh", "aliases": ["navmesh"], "judge": "npe", "why": "scope sub-kind (navmesh); DetourNavMesh in the Detour source is the kind's implementation, so the batch line supports it"},
+ {"name": "finite state machine", "aliases": ["FSM"], "judge": "off-by-one", "why": "scope sub-kind and off-by-one example; FSM is the name, bare 'state machine' stays out"},
+ {"name": "behavior tree", "aliases": ["behaviour tree"], "judge": "npe", "why": "scope sub-kind and npe example; British spelling kept as alias"},
+ {"name": "utility AI", "aliases": [], "judge": "leak", "why": "scope sub-kind and leak example; named scoring-based decision approach"},
+ {"name": "goal-oriented action planning", "aliases": ["GOAP"], "judge": "npe", "why": "scope sub-kind and npe example; named planning architecture"},
+ {"name": "hierarchical task network", "aliases": ["HTN", "HTN planning"], "judge": "race", "why": "scope sub-kind and race example; named planning formalism"},
+ {"name": "flocking", "aliases": ["boids"], "judge": "off-by-one", "why": "scope sub-kind and off-by-one example; Reynolds' boids steering"},
+ {"name": "Monte Carlo tree search", "aliases": ["MCTS"], "judge": "npe", "why": "scope sub-kind and npe example; named search algorithm"}
+]}

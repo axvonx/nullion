@@ -1,0 +1,77 @@
+{
+ "image-filter": [
+  {
+   "name": "Gaussian blur",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sobel operator",
+   "aliases": [
+    "Sobel"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Canny edge detector",
+   "aliases": [
+    "Canny"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Median filter",
+   "aliases": [
+    "median blur"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Unsharp mask",
+   "aliases": [
+    "unsharp"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Bilateral filter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Box blur",
+   "aliases": [
+    "box filter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CLAHE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Histogram equalization",
+   "aliases": [
+    "histogram equalisation",
+    "equalize hist"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Gabor filter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "StackBlur",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BlurPool",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

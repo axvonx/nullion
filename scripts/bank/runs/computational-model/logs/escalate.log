@@ -1,0 +1,15 @@
+--- gemini via claude:claude-haiku-5-5 call, 84s, exit 0, prompt 4231 chars, stdout 1814 chars
+nk/mined/computational-model/resolved-aliases.json` (`{}`, because the bank has no tiered answers yet)
+
+I could not run the `python3 -I` JSON validation because Bash is disabled in this session. I checked the syntax by hand, so please run the validation before the next stage.
+
+Judgment calls:
+- **Dropped FRACTRAN and Iota and Jot.** The scope's Out list excludes programming languages, and both are presented as languages (FRACTRAN is called an esoteric programming language). If you'd rather keep them as combinator or rewriting calculi, they are a quick move to the Inbox.
+- **Low confidence on Abelian sandpile.** It is a physics model in the cellular-automata family, and computation is only incidental to it, so it goes to the Inbox for a person.
+- **Merged dash duplicates.** "Ulam–Warburton", "Post–Turing" and "Blum–Shub–Smale" are kept once, with the en-dash spelling as an alias.
+- **Kept the scope's named sub-kinds.** "Dataflow model" rests on the bare "Dataflow" article line, and I kept it because the scope lists it by name. "Langton's ant" is kept on the same footing as the Game of Life example.
+- **Judges.** I picked one judge per item. Where the two passes disagreed, I took the judge that fit the item's familiarity, e.g. DFA and NFA are `npe`, and Wireworld is `heisenbug`.
+
+I did not include the `evidence` field, since the spec for this step lists only name, aliases, judge, confidence and why. I checked every kept item's evidence against `batch-00.txt` before keeping it.
+
+

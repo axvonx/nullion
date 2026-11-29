@@ -1,0 +1,102 @@
+{
+ "Model-view-update": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real named architecture (the Elm architecture). Known to front-end developers, so Race condition is too deep; npe or leak fits better."
+ },
+ "Staged event-driven architecture": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SEDA, a named pattern in the literature and in scope. Race condition matches the specialist tier."
+ },
+ "Client-server": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core distribution style, in scope. 'Client-server architecture' is an acceptable alias. Off-by-one fits."
+ },
+ "Actor model": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named concurrency model in scope. Race condition fits."
+ },
+ "Batch sequential": {
+  "member": true,
+  "tier_ok": false,
+  "why": "A named style from Shaw & Garlan's taxonomy, so it counts. But it is standard in architecture courses, so Heisenbug is too deep; npe or race is closer. 'Batch sequential architecture' is a valid alias."
+ },
+ "Kappa architecture": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named data architecture in scope (a Lambda variant). Race condition fits."
+ },
+ "Proactor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "POSA concurrency pattern, in scope. Race condition fits."
+ },
+ "Microkernel architecture": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named component structure in scope (plug-in architecture). Null pointer exception fits."
+ },
+ "Half-Sync/Half-Async": {
+  "member": true,
+  "tier_ok": true,
+  "why": "POSA concurrency pattern, in scope. Race condition fits."
+ },
+ "Modular monolith": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named variant of the monolith in common use (a sub-kind of monolith). Memory leak fits systems and domain people."
+ },
+ "Model–view–adapter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named UI structure in the MVC family from the literature. I am fairly but not fully sure of its citations; a source check would settle it. Race condition fits a specialist term."
+ },
+ "Model-View-Intent": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real named UI architecture (MVI, Cycle.js and Redux-style). Front-end developers know it, so Race condition is too deep; Memory leak or npe fits better."
+ },
+ "Reactor pattern": {
+  "member": true,
+  "tier_ok": true,
+  "why": "POSA event-demultiplexing pattern, in scope. The scope's own examples put it in Race condition."
+ },
+ "Data mesh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named architecture for data platforms from Dehghani's writing, in common use. Memory leak fits data and domain people."
+ },
+ "Microservices": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Core in-scope style, but the scope's own examples put it at Off-by-one. Null pointer exception is too deep for something nearly everyone names."
+ },
+ "Event-driven architecture": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named style in scope. 'Event-driven' and 'EDA' are plain shortenings and valid aliases. Null pointer exception is a reasonable tier."
+ },
+ "Supervisor tree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named OTP process-structuring pattern from Erlang, in scope as a pattern taking its name from a system. Heisenbug fits."
+ },
+ "Tuple space": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named coordination model in scope. The scope's examples put it at Heisenbug."
+ },
+ "Clean architecture": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named layering variant in scope (Martin). The scope's examples put it at Null pointer exception."
+ },
+ "Implicit invocation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named event-based architectural style from Shaw & Garlan, in the literature. Heisenbug fits."
+ }
+}

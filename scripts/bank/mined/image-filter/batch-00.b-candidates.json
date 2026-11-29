@@ -1,0 +1,163 @@
+{
+ "image-filter": [
+  {
+   "name": "Gaussian blur",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "kornia filters: gaussian",
+   "why": "canonical smoothing kernel"
+  },
+  {
+   "name": "Sobel operator",
+   "aliases": [
+    "Sobel"
+   ],
+   "judge": "off-by-one",
+   "evidence": "kornia filters: sobel",
+   "why": "classic gradient edge kernel"
+  },
+  {
+   "name": "median filter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "kornia filters: median",
+   "why": "standard denoising filter"
+  },
+  {
+   "name": "Canny edge detector",
+   "aliases": [
+    "Canny"
+   ],
+   "judge": "npe",
+   "evidence": "kornia filters: canny",
+   "why": "famous multi-stage edge detector"
+  },
+  {
+   "name": "bilateral filter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "opencv imgproc: bilateral_filter.simd",
+   "why": "named edge-preserving smoothing"
+  },
+  {
+   "name": "CLAHE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opencv imgproc: clahe",
+   "why": "specialist contrast-limited equalisation"
+  },
+  {
+   "name": "guided filter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kornia filters: guided",
+   "why": "named edge-preserving guided filter"
+  },
+  {
+   "name": "unsharp mask",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "kornia filters: unsharp",
+   "why": "named sharpening technique"
+  },
+  {
+   "name": "Laplacian filter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "kornia filters: laplacian",
+   "why": "named second-derivative kernel"
+  },
+  {
+   "name": "Gabor filter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "opencv imgproc: gabor",
+   "why": "named texture filter"
+  },
+  {
+   "name": "box blur",
+   "aliases": [
+    "box filter"
+   ],
+   "judge": "npe",
+   "evidence": "opencv imgproc: box_filter.simd",
+   "why": "named box kernel"
+  },
+  {
+   "name": "Stack blur",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opencv imgproc: stackblur",
+   "why": "named fast blur algorithm"
+  },
+  {
+   "name": "BlurPool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kornia filters: blur_pool",
+   "why": "named blur-based pooling filter"
+  },
+  {
+   "name": "histogram equalisation",
+   "aliases": [
+    "histogram equalization"
+   ],
+   "judge": "npe",
+   "evidence": "opencv imgproc: equalize_hist.simd",
+   "why": "named tone-mapping operator"
+  },
+  {
+   "name": "Wiener filter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Generalized Wiener filter (wiki title)",
+   "why": "named denoising filter"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Gabor filter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "opencv imgproc: gabor",
+   "why": "sounds obscure, widely reached for"
+  },
+  {
+   "name": "Stack blur",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opencv imgproc: stackblur",
+   "why": "sounds obscure, widely reached for"
+  },
+  {
+   "name": "Wiener filter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Generalized Wiener filter (wiki title)",
+   "why": "sounds obscure, widely reached for"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "guided filter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kornia filters: guided",
+   "why": "deep cut, delightful to name"
+  },
+  {
+   "name": "CLAHE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opencv imgproc: clahe",
+   "why": "acronym few would guess"
+  },
+  {
+   "name": "BlurPool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kornia filters: blur_pool",
+   "why": "obscure CNN-era named filter"
+  }
+ ]
+}

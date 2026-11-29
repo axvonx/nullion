@@ -1,0 +1,218 @@
+{
+ "parsing-algorithm": [
+  {
+   "name": "CYK algorithm",
+   "aliases": [
+    "CYK",
+    "Cocke-Younger-Kasami"
+   ],
+   "judge": "off-by-one",
+   "evidence": "lark parsers: cyk; Wikipedia: CYK algorithm",
+   "why": "textbook general context-free parser"
+  },
+  {
+   "name": "Earley parser",
+   "aliases": [
+    "Earley",
+    "Earley parsing"
+   ],
+   "judge": "npe",
+   "evidence": "lark parsers: earley; Wikipedia: Earley parser",
+   "why": "named general context-free parser"
+  },
+  {
+   "name": "LALR parser",
+   "aliases": [
+    "LALR(1)",
+    "LALR(1) parser",
+    "LALR parsing"
+   ],
+   "judge": "npe",
+   "evidence": "lark parsers: lalr_parser; Wikipedia: LALR parser",
+   "why": "yacc and Bison's default"
+  },
+  {
+   "name": "LL parser",
+   "aliases": [
+    "LL(1)",
+    "LL parsing"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: LL parser",
+   "why": "textbook top-down parser family"
+  },
+  {
+   "name": "LR parser",
+   "aliases": [
+    "LR parsing"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: LR parser",
+   "why": "textbook bottom-up parser family"
+  },
+  {
+   "name": "Canonical LR parser",
+   "aliases": [
+    "canonical LR(1)",
+    "LR(1) parser"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia: Canonical LR parser",
+   "why": "full LR(1) construction in compiler texts"
+  },
+  {
+   "name": "Simple LR parser",
+   "aliases": [
+    "SLR(1)",
+    "SLR parser"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: Simple LR parser",
+   "why": "simplest LR table construction"
+  },
+  {
+   "name": "Chart parser",
+   "aliases": [
+    "chart parsing"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia: Chart parser",
+   "why": "general chart-based context-free parsing"
+  },
+  {
+   "name": "GLR parser",
+   "aliases": [
+    "GLR"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia: GLR parser",
+   "why": "generalized LR for ambiguous grammars"
+  },
+  {
+   "name": "GLL parser",
+   "aliases": [
+    "GLL parsing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: GLL parser",
+   "why": "generalized LL, specialist algorithm"
+  },
+  {
+   "name": "Left corner parser",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Left corner parser",
+   "why": "named top-down parsing strategy"
+  },
+  {
+   "name": "Operator-precedence parser",
+   "aliases": [
+    "operator precedence parsing"
+   ],
+   "judge": "leak",
+   "evidence": "llvm: operator precedence parsing; Wikipedia: Operator-precedence parser",
+   "why": "named expression-parsing algorithm"
+  },
+  {
+   "name": "Packrat parser",
+   "aliases": [
+    "packrat parsing"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: Packrat parser",
+   "why": "memoizing backtracking parser"
+  },
+  {
+   "name": "Recursive ascent parser",
+   "aliases": [
+    "recursive ascent parsing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Recursive ascent parser",
+   "why": "LR parsing as recursive procedures"
+  },
+  {
+   "name": "Recursive descent parser",
+   "aliases": [
+    "recursive descent",
+    "recursive descent parsing",
+    "descent parsing"
+   ],
+   "judge": "off-by-one",
+   "evidence": "llvm: recursive descent parsing; Wikipedia: Recursive descent parser",
+   "why": "the textbook hand-written parser"
+  },
+  {
+   "name": "Shunting yard algorithm",
+   "aliases": [
+    "shunting-yard"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia: Shunting yard algorithm",
+   "why": "expression-to-postfix conversion method"
+  },
+  {
+   "name": "Tail recursive parser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Tail recursive parser",
+   "why": "named recursive-descent variant"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Packrat parser",
+   "aliases": [
+    "packrat parsing"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: Packrat parser",
+   "why": "memoizing parser players reach for"
+  },
+  {
+   "name": "Shunting yard algorithm",
+   "aliases": [
+    "shunting-yard"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia: Shunting yard algorithm",
+   "why": "sounds obscure, widely taught"
+  },
+  {
+   "name": "Recursive ascent parser",
+   "aliases": [
+    "recursive ascent parsing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Recursive ascent parser",
+   "why": "sounds clever, well-known to specialists"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Tail recursive parser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Tail recursive parser",
+   "why": "rare, delightful niche design"
+  },
+  {
+   "name": "GLL parser",
+   "aliases": [
+    "GLL parsing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: GLL parser",
+   "why": "deep cut from parsing research"
+  },
+  {
+   "name": "Chart parser",
+   "aliases": [
+    "chart parsing"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia: Chart parser",
+   "why": "classic algorithm few players name"
+  }
+ ]
+}

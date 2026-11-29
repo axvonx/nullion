@@ -1,0 +1,80 @@
+{
+ "sparse": [
+  {
+   "repo": "akimd/bison",
+   "dir": "bison",
+   "paths": [
+    "doc"
+   ]
+  }
+ ],
+ "listings": [
+  {
+   "repo": "lark-parser/lark",
+   "path": "lark/parsers",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "parsing",
+  "LR parser",
+  "LL parser",
+  "GLR parser"
+ ],
+ "trees": [
+  "kernel",
+  "src/cpython",
+  "src/llvm",
+  "src/rust",
+  "src/openjdk",
+  "src/postgres",
+  "src/freebsd",
+  "src/bison"
+ ],
+ "wiki": [
+  "Category:Parsing algorithms",
+  "Category:Parsing"
+ ],
+ "repology": [
+  {
+   "repo": "hackage",
+   "category": "Parsing"
+  }
+ ],
+ "covers": {
+  "top-down (LL)": [
+   "Category:Parsing algorithms",
+   "lark-parser/lark/lark/parsers",
+   "src/cpython"
+  ],
+  "bottom-up (LR)": [
+   "Category:Parsing algorithms",
+   "src/bison",
+   "src/cpython",
+   "src/postgres"
+  ],
+  "general context-free": [
+   "Category:Parsing algorithms",
+   "lark-parser/lark/lark/parsers",
+   "src/bison"
+  ],
+  "operator and precedence": [
+   "Category:Parsing algorithms",
+   "src/llvm",
+   "src/bison"
+  ],
+  "memoizing and backtracking": [
+   "Category:Parsing algorithms",
+   "src/cpython"
+  ],
+  "other named designs": [
+   "Category:Parsing algorithms",
+   "src/bison",
+   "src/openjdk"
+  ]
+ },
+ "context": [
+  "parsing",
+  "parser"
+ ]
+}

@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 16s, exit 0, prompt 4175 chars, stdout 923 chars
+[15:19:35] Kept 1, low 1, dropped 0.
+
+- **Visual User Environment**: kept, heisenbug. Its evidence is `batch-00.txt` line 227 (Wikipedia Category:X window managers). It is an early X11 window manager, which the scope's historical Unix list covers.
+- **VirtuaWin**: kept with `"confidence": "low"`, heisenbug. Its evidence is line 290 (Wikipedia Category:Compositing window managers). It is a Windows virtual desktop manager that moves windows between desktops, and the scope doesn't settle whether it calls itself a window manager, so it goes to the Inbox for a person.
+
+Both files are written at `scripts/bank/mined/window-manager/resolved-candidates.json` and `resolved-aliases.json`. The aliases file is `{}`. I couldn't validate the JSON with `python3 -I`, because the Bash tool is disabled in this session. Both files are short and hand-checked, but please run the `json.load` check before the pipeline picks them up.
+
+

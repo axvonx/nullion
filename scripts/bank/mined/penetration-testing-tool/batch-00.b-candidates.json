@@ -1,0 +1,86 @@
+{
+ "penetration-testing-tool": [
+  {
+   "name": "Nmap",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Security testing tools: Nmap",
+   "why": "network scanner everyone names first"
+  },
+  {
+   "name": "Metasploit",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Security testing tools: Metasploit",
+   "why": "the standard exploitation framework"
+  },
+  {
+   "name": "Nikto",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Security testing tools: Nikto (vulnerability scanner)",
+   "why": "well-known web server scanner"
+  },
+  {
+   "name": "Mimikatz",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "impacket examples file name: mimikatz",
+   "why": "widely known Windows credential tool"
+  },
+  {
+   "name": "American Fuzzy Lop",
+   "aliases": [
+    "AFL"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Security testing tools: American Fuzzy Lop (software)",
+   "why": "known fuzzer; abbreviation is an alias"
+  },
+  {
+   "name": "ZMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Security testing tools: ZMap (software)",
+   "why": "internet-wide scanner, specialist knowledge"
+  },
+  {
+   "name": "Impacket",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "source header: fortra/impacket/examples",
+   "why": "Python toolkit for Windows protocols"
+  },
+  {
+   "name": "OneFuzz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Security testing tools: OneFuzz",
+   "why": "Microsoft fuzzing platform, specialist knowledge"
+  },
+  {
+   "name": "Syzkaller",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Security testing tools: Syzkaller",
+   "why": "kernel fuzzer, specialist knowledge"
+  },
+  {
+   "name": "Garak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Security testing tools: Garak (software)",
+   "why": "LLM vulnerability scanner, deep niche"
+  }
+ ],
+ "womm_candidates": [
+  "American Fuzzy Lop",
+  "Garak",
+  "Syzkaller"
+ ],
+ "bitflip_candidates": [
+  "ZMap",
+  "OneFuzz",
+  "Impacket"
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "version-control-system": [
+  {
+   "name": "git",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "git (Repology); Git (Wikipedia Category:Version control systems)",
+   "why": "Most widely used distributed system"
+  },
+  {
+   "name": "Subversion",
+   "aliases": [
+    "Apache Subversion",
+    "svn"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Apache Subversion (Wikipedia); svn (scope examples)",
+   "why": "Major centralised system"
+  },
+  {
+   "name": "Mercurial",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "mercurial (Repology); Mercurial (Wikipedia)",
+   "why": "Well-known distributed system"
+  },
+  {
+   "name": "CVS",
+   "aliases": [
+    "Concurrent Versions System"
+   ],
+   "judge": "npe",
+   "evidence": "Concurrent Versions System (Wikipedia)",
+   "why": "Classic centralised system"
+  },
+  {
+   "name": "Perforce",
+   "aliases": [
+    "Helix Core"
+   ],
+   "judge": "npe",
+   "evidence": "Perforce (Wikipedia Category:Proprietary version control systems)",
+   "why": "Known commercial centralised system"
+  },
+  {
+   "name": "Fossil",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fossil (Repology); Fossil (software) (Wikipedia)",
+   "why": "Known distributed system with tracker"
+  },
+  {
+   "name": "Darcs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Darcs (Wikipedia Category:Distributed version control systems)",
+   "why": "Patch-theory system"
+  },
+  {
+   "name": "Pijul",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pijul (Repology)",
+   "why": "Patch-model system, specialist-known"
+  },
+  {
+   "name": "Monotone",
+   "aliases": [
+    "Monotone (software)"
+   ],
+   "judge": "race",
+   "evidence": "Monotone (software) (Wikipedia)",
+   "why": "Early distributed system, specialists know"
+  },
+  {
+   "name": "BitKeeper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BitKeeper (Wikipedia Category:Distributed version control systems)",
+   "why": "Historic proprietary distributed system"
+  },
+  {
+   "name": "Bazaar",
+   "aliases": [
+    "GNU Bazaar",
+    "Breezy",
+    "bzr"
+   ],
+   "judge": "leak",
+   "evidence": "GNU Bazaar; Breezy (software) (Wikipedia)",
+   "why": "Distributed system, Breezy is its successor"
+  },
+  {
+   "name": "RCS",
+   "aliases": [
+    "Revision Control System"
+   ],
+   "judge": "leak",
+   "evidence": "rcs (Repology); Revision Control System (Wikipedia)",
+   "why": "Classic file-level revision tool"
+  },
+  {
+   "name": "SCCS",
+   "aliases": [
+    "Source Code Control System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Source Code Control System (Wikipedia)",
+   "why": "Early Unix file-level system"
+  },
+  {
+   "name": "Visual SourceSafe",
+   "aliases": [
+    "Microsoft Visual SourceSafe",
+    "VSS"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Visual SourceSafe (Wikipedia)",
+   "why": "Historic Microsoft centralised system"
+  },
+  {
+   "name": "PVCS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PVCS (Wikipedia Category:Proprietary version control systems)",
+   "why": "Historic proprietary system"
+  },
+  {
+   "name": "StarTeam",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "StarTeam (Wikipedia Category:Proprietary version control systems)",
+   "why": "Historic proprietary system"
+  },
+  {
+   "name": "AccuRev",
+   "aliases": [
+    "AccuRev SCM"
+   ],
+   "judge": "race",
+   "evidence": "AccuRev SCM (Wikipedia Category:Proprietary version control systems)",
+   "why": "Commercial system, specialist-known"
+  },
+  {
+   "name": "ClearCase",
+   "aliases": [
+    "IBM DevOps Code ClearCase"
+   ],
+   "judge": "leak",
+   "evidence": "IBM DevOps Code ClearCase (Wikipedia)",
+   "why": "Enterprise centralised system"
+  },
+  {
+   "name": "Surround SCM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Surround SCM (Wikipedia Category:Proprietary version control systems)",
+   "why": "Commercial system, specialist-known"
+  },
+  {
+   "name": "SourceGear Vault",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vault (version control system) (Wikipedia)",
+   "why": "Commercial system, specialist-known"
+  },
+  {
+   "name": "Plastic SCM",
+   "aliases": [
+    "Unity Version Control"
+   ],
+   "judge": "race",
+   "evidence": "Unity Version Control (Wikipedia)",
+   "why": "Commercial system, now Unity's"
+  },
+  {
+   "name": "Dimensions CM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dimensions CM (Wikipedia Category:Proprietary version control systems)",
+   "why": "Enterprise configuration system, deep internals"
+  },
+  {
+   "name": "Microsoft Delta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Delta (Wikipedia)",
+   "why": "Internal Microsoft system, deep cut"
+  },
+  {
+   "name": "Piper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Piper (source control system) (Wikipedia)",
+   "why": "Google monorepo system, deep internals"
+  },
+  {
+   "name": "Vesta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vesta (software configuration management) (Wikipedia)",
+   "why": "Research config-management system"
+  },
+  {
+   "name": "TeamWare",
+   "aliases": [
+    "Sun WorkShop TeamWare"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sun WorkShop TeamWare (Wikipedia)",
+   "why": "Historic Sun system, deep cut"
+  },
+  {
+   "name": "IC Manage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IC Manage (Wikipedia Category:Proprietary version control systems)",
+   "why": "Niche commercial system"
+  },
+  {
+   "name": "Panvalet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Panvalet (Wikipedia Category:Proprietary version control systems)",
+   "why": "Mainframe source library, deep cut"
+  },
+  {
+   "name": "QVCS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QVCS (Wikipedia Category:Proprietary version control systems)",
+   "why": "Niche proprietary system, deep cut"
+  },
+  {
+   "name": "The Librarian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Librarian (version control system) (Wikipedia)",
+   "why": "Niche system, deep cut"
+  },
+  {
+   "name": "CA Harvest Software Change Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CA Harvest Software Change Manager (Wikipedia)",
+   "why": "Enterprise change manager, deep internals"
+  },
+  {
+   "name": "CVSNT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CVSNT (Wikipedia)",
+   "why": "Named CVS implementation, specialist-known"
+  },
+  {
+   "name": "GNU arch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GNU arch (Wikipedia Category:Distributed version control systems)",
+   "why": "Early distributed system, deep internals"
+  }
+ ],
+ "womm_candidates": [
+  "Darcs",
+  "Pijul",
+  "Fossil"
+ ],
+ "bitflip_candidates": [
+  "SCCS",
+  "QVCS",
+  "Panvalet"
+ ]
+}

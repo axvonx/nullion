@@ -1,0 +1,158 @@
+[
+ {
+  "name": "ethernet",
+  "aliases": [
+   "eth",
+   "ether",
+   "IEEE 802.3"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "loopback",
+  "aliases": [
+   "local loopback",
+   "loopback interface"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "bridge",
+  "aliases": [
+   "linux bridge",
+   "network bridge"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "vlan",
+  "aliases": [
+   "802.1Q",
+   "8021q",
+   "VLAN interface"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "bond",
+  "aliases": [
+   "bonding",
+   "link aggregation"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "can",
+  "aliases": [
+   "controller area network",
+   "CAN bus"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "wlan",
+  "aliases": [
+   "wifi",
+   "wi-fi",
+   "802.11",
+   "wireless"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "veth",
+  "aliases": [
+   "virtual ethernet",
+   "veth pair"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "wireguard",
+  "aliases": [
+   "wire guard",
+   "wireguard tunnel"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "macvlan",
+  "aliases": [
+   "mac vlan",
+   "MAC-based VLAN"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "vxlan",
+  "aliases": [
+   "virtual extensible lan",
+   "VXLAN tunnel"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tap",
+  "aliases": [
+   "tap device",
+   "tap interface"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tun",
+  "aliases": [
+   "tun device",
+   "tun interface"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "team",
+  "aliases": [
+   "teaming",
+   "team driver"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ppp",
+  "aliases": [
+   "point to point protocol",
+   "PPP link"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "dummy",
+  "aliases": [
+   "dummy device",
+   "dummy interface"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "gre",
+  "aliases": [
+   "generic routing encapsulation",
+   "GRE tunnel"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "vrf",
+  "aliases": [
+   "virtual routing and forwarding",
+   "VRF domain"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "infiniband",
+  "aliases": [
+   "IPoIB",
+   "IP over InfiniBand"
+  ],
+  "tier": "npe"
+ }
+]

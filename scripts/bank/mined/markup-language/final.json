@@ -1,0 +1,974 @@
+{
+ "markup-language": [
+  {
+   "name": "HTML",
+   "aliases": [
+    "XHTML",
+    "CE-HTML",
+    "DVB-HTML"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "XML",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SVG",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LaTeX",
+   "aliases": [
+    "AMS-LaTeX"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Markdown",
+   "aliases": [
+    "MultiMarkdown",
+    "CommonMark"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SGML",
+   "aliases": [
+    "Standard Generalized Markup Language",
+    "CERN SGML"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DocBook",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Creole",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Org-mode",
+   "aliases": [
+    "Org"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MediaWiki",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DokuWiki",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TeX",
+   "aliases": [
+    "AmigaTeX"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "BBCode",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "reStructuredText",
+   "aliases": [
+    "RST"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AsciiDoc",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Textile",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "troff",
+   "aliases": [
+    "groff"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Typst",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Atom",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "POD",
+   "aliases": [
+    "Plain Old Documentation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Texinfo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConTeXt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nroff",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MathML",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MusicXML",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Djot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Txt2tags",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenMath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AsciiMath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X3D",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XForms",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XUL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Geography Markup Language",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VRML",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SSML",
+   "aliases": [
+    "Speech Synthesis Markup Language"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VoiceXML",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DITA",
+   "aliases": [
+    "Darwin Information Typing Architecture"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TWiki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TikiWiki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vimwiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XWiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZimWiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Muse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Setext",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Texy",
+   "aliases": [
+    "Texy!"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MakeDoc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SiSU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UDO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fountain",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ruby Document format",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RTF",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RUNOFF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scribe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCRIPT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mdoc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PIC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Information Presentation Facility",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "TEI",
+   "aliases": [
+    "Text Encoding Initiative",
+    "EpiDoc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JATS",
+   "aliases": [
+    "Journal Article Tag Suite"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mallard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LinuxDoc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HyTime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Generalized Markup Language",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DTBook",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMIL",
+   "aliases": [
+    "Synchronized Multimedia Integration Language"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KML",
+   "aliases": [
+    "Keyhole Markup Language"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Graffiti Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AIML",
+   "aliases": [
+    "Artificial Intelligence Markup Language"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WML",
+   "aliases": [
+    "Wireless Markup Language"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HDML",
+   "aliases": [
+    "Handheld Device Markup Language"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VML",
+   "aliases": [
+    "Vector Markup Language"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OPML",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FB2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ICML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SBML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CellML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chemical Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Continuous Media Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RSS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Haddock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GraphML",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Simple Outline XML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Enriched text",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Roff",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Xdime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OOXML",
+   "aliases": [
+    "Office Open XML"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenDocument",
+   "aliases": [
+    "ODT",
+    "OpenOffice.org XML"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vimdoc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3DML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "3DMLW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "3DXML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ADDML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "AES31",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "AIXM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ANPA-1312",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AdsML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "AecXML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AgcXML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Akoma Ntoso",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Analyzed Layout and Text Object",
+   "aliases": [
+    "ALTO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Attention Profiling Mark-up Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Augmented Reality Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AutomationML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Binary Application Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Biological Dynamics Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Broadcast Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Business Intelligence Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Business Process Modeling Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Channel Definition Format",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CityGML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Classification Markup Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Collaborative Application Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Common Compiler Feedback Format",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DARPA Agent Markup Language",
+   "aliases": [
+    "DAML"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DCML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "DGML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Document Definition Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Directory Services Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DisplayML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "EDXL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Encoded Archival Description",
+   "aliases": [
+    "EAD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Enterprise Mashup Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XAML",
+   "aliases": [
+    "Extensible Application Markup Language"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Extensible Forms Description Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Extensible MPEG-4 Textual Format",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FIXatdl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FXG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FXML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FpML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeoSciML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HHCode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Hypertext Application Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Development Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internationalization Tag Set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LOGML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "LandXML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Legal XML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LexML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Assistance Markup Language",
+   "aliases": [
+    "MAML"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Music Encoding Initiative",
+   "aliases": [
+    "MEI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Music Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nested Context Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "News Industry Text Format",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OAXAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OMDoc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open Scripture Information Standard",
+   "aliases": [
+    "OSIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenDRIVE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PPML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Precision Graphics Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Predictive Model Markup Language",
+   "aliases": [
+    "PMML"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Provenance Markup Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QuakeML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R2ML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RIF-CS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RailML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RoadXML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RuleML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAMI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SED-ML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Speech Application Language Tags",
+   "aliases": [
+    "SALT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SrcML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SensorML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SyncML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Theological Markup Language",
+   "aliases": [
+    "ThML"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TimeML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TransducerML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Universal Business Language",
+   "aliases": [
+    "UBL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UIML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UsiXML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Virtual Human Markup Language",
+   "aliases": [
+    "VHML"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XGMML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XSL Formatting Objects",
+   "aliases": [
+    "XSL-FO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XDXF",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "markup-language": [
+   "markup"
+  ]
+ }
+}

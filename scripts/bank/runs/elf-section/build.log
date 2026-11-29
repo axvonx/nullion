@@ -2,3 +2,66 @@ drafted scripts/bank/scopes/elf-section.md (LLM draft: the owner vetoes)
 
 == pipeline elf-section: scripts/bank/pipeline.py elf-section
 [elf-section] plan: running...
+
+== pipeline elf-section: scripts/bank/pipeline.py elf-section
+[elf-section] plan: running...
+[elf-section] plan: done in 27s
+[elf-section] harvest: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py elf-section` exited 1: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        f"https://github.com/{spec['repo']}.git", str(dest))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/harvest.py", line 79, in run
+    raise RuntimeError(f"{' '.join(cmd)} failed ({r.returncode}): {r.stderr.strip()[:400]}")
+RuntimeError: git clone -q --depth 1 --filter=blob:none --sparse https://github.com/bminor/binutils-gdb.git /Users/axvon/nullion-corpora/src/binutils failed (128): remote: Repository not found.
+fatal: repository 'https://github.com/bminor/binutils-gdb.git/' not found
+!! elf-section: its plan's sources failed at harvest (`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py elf-section` exited 1: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^); redrafting the plan once
+
+== pipeline elf-section (new plan): scripts/bank/pipeline.py elf-section --from plan --force
+[elf-section] plan: running...
+[elf-section] plan: done in 20s
+[elf-section] harvest: running...
+[elf-section] harvest: done in 9s
+[elf-section] filter: running...
+  elf-section: batch-00.b: 15 kept
+  elf-section: batch-00.a: 8 kept
+[elf-section] filter: done in 40s
+[elf-section] compare: running...
+[elf-section] compare: done in 0s
+[elf-section] escalate: running...
+[elf-section] escalate: done in 27s
+[elf-section] merge: running...
+[elf-section] merge: done in 23s
+[elf-section] obvious: running...
+[elf-section] obvious: done in 8s
+[elf-section] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 11/60 real probe answers playable (18%); 2 Inbox-only, 47 added to the Inbox; misses: .gnu.hash, .note.stapsdt, .strtab, .shstrtab, .interp, .init, .fini, .comment, .dynsym, .dynstr, .rela.dyn, .rela.plt ... (design/recall/elf-section-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! elf-section: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox elf-section: scripts/bank/promote-inbox.py elf-section
+elf-section: 51 promoted
+51 Inbox lines promoted
+
+== pipeline elf-section (from recall): scripts/bank/pipeline.py elf-section --from recall
+[elf-section] plan: done (skipped)
+[elf-section] harvest: done (skipped)
+[elf-section] filter: done (skipped)
+[elf-section] compare: done (skipped)
+[elf-section] escalate: done (skipped)
+[elf-section] merge: done (skipped)
+[elf-section] obvious: done (skipped)
+[elf-section] recall: running...
+[elf-section] recall: done in 0s
+[elf-section] dupes: running...
+[elf-section] dupes: done in 0s
+[elf-section] links: running...
+[elf-section] links: done in 32s
+[elf-section] precision: running...
+[elf-section] precision: done in 31s
+[elf-section] report: running...
+[elf-section] report: done in 0s
+[elf-section] COMPLETE (still status: draft). Report: bank/reports/elf-section.md
+[elf-section] NEEDS A LOOK: scripts/bank/plans/elf-section.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[elf-section] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (.BTF_ids; .deplibs, .linker-options): the owner vets them
+[elf-section] NEEDS A LOOK: scripts/bank/obvious-draft/elf-section.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

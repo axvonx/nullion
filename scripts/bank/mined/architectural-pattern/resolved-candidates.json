@@ -1,0 +1,36 @@
+{
+  "architectural-pattern": [
+    {
+      "name": "Serverless computing",
+      "aliases": [],
+      "judge": "npe",
+      "why": "Named cloud deployment style (the concept, not a vendor product); sits with the distribution and deployment sub-kinds. Source: batch-00 Wikipedia category line 'Serverless computing'. Pass a kept it, pass b dropped it; kept because the concept is named in the category and is not a platform."
+    },
+    {
+      "name": "Pipe and filter",
+      "aliases": [],
+      "judge": "npe",
+      "why": "Named in the scope spec's component and UI sub-kinds and as its npe example. No source line in batch-00 (memory, no source). Pass b kept it; pass a dropped it. Kept on the binding scope spec."
+    },
+    {
+      "name": "Space-based architecture",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named in the scope spec's distribution sub-kinds and as its heisenbug example. No source line in batch-00 (memory, no source). Pass b kept it; pass a dropped it. Kept on the binding scope spec."
+    },
+    {
+      "name": "LCHH architecture",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Source: batch-00 Wikipedia category line 'LCHH architecture', so it is a named architecture in the category. Its meaning is not in the batch and the expansion was not verified, so membership is unclear. Pass a kept it; pass b dropped it. Sent to the Inbox for a person to check what it is."
+    },
+    {
+      "name": "Entity component system",
+      "aliases": [],
+      "judge": "race",
+      "confidence": "low",
+      "why": "Source: batch-00 Wikipedia category line 'Entity component system'. It is a named kind in game-engine codebases, but it organises the data and behaviour inside an engine rather than a whole system's shape, so the scope fit is contested. Pass b kept it at heisenbug; pass a dropped it. Judge set to race because specialists know it, not deep internals. Sent to the Inbox for a person to rule on scope and tier."
+    }
+  ]
+}

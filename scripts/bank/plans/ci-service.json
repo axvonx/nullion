@@ -1,0 +1,60 @@
+{
+ "wiki": [
+  "Category:Continuous integration"
+ ],
+ "heads": [
+  "CI",
+  "build server",
+  "build farm"
+ ],
+ "trees": [
+  "src/cpython",
+  "src/llvm",
+  "src/rust",
+  "src/redis",
+  "src/postgres",
+  "src/freebsd"
+ ],
+ "covers": {
+  "Hosted CI services": [
+   "Category:Continuous integration",
+   "src/cpython",
+   "src/rust"
+  ],
+  "Self-hosted CI servers": [
+   "Category:Continuous integration",
+   "src/llvm",
+   "src/postgres"
+  ],
+  "Platform-built CI": [
+   "Category:Continuous integration",
+   "src/rust",
+   "src/freebsd"
+  ],
+  "Cloud build services": [
+   "Category:Continuous integration",
+   "src/redis"
+  ],
+  "Pipeline and workflow engines run for CI": [
+   "Category:Continuous integration",
+   "src/llvm"
+  ],
+  "Gating and build-farm systems": [
+   "Category:Continuous integration",
+   "src/freebsd",
+   "src/llvm"
+  ],
+  "Mobile and app CI": [
+   "Category:Continuous integration"
+  ],
+  "Historical CI servers": [
+   "Category:Continuous integration",
+   "src/cpython"
+  ]
+ },
+ "context": [
+  "continuous integration",
+  "CI",
+  "build"
+ ]
+}

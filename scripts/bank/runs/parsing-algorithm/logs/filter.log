@@ -1,0 +1,10 @@
+--- haiku call, 53s, exit 0, prompt 14638 chars, stdout 4201 chars
+ing; Wikipedia: Recursive descent parser", "why": "the textbook hand-written parser"}, {"name": "Shunting yard algorithm", "aliases": ["shunting-yard"], "judge": "npe", "evidence": "Wikipedia: Shunting yard algorithm", "why": "expression-to-postfix conversion method"}, {"name": "Tail recursive parser", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: Tail recursive parser", "why": "named recursive-descent variant"}], "womm_candidates": [{"name": "Packrat parser", "aliases": ["packrat parsing"], "judge": "leak", "evidence": "Wikipedia: Packrat parser", "why": "memoizing parser players reach for"}, {"name": "Shunting yard algorithm", "aliases": ["shunting-yard"], "judge": "npe", "evidence": "Wikipedia: Shunting yard algorithm", "why": "sounds obscure, widely taught"}, {"name": "Recursive ascent parser", "aliases": ["recursive ascent parsing"], "judge": "heisenbug", "evidence": "Wikipedia: Recursive ascent parser", "why": "sounds clever, well-known to specialists"}], "bitflip_candidates": [{"name": "Tail recursive parser", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: Tail recursive parser", "why": "rare, delightful niche design"}, {"name": "GLL parser", "aliases": ["GLL parsing"], "judge": "heisenbug", "evidence": "Wikipedia: GLL parser", "why": "deep cut from parsing research"}, {"name": "Chart parser", "aliases": ["chart parsing"], "judge": "race", "evidence": "Wikipedia: Chart parser", "why": "classic algorithm few players name"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 74s, exit 0, prompt 7040 chars, stdout 212 chars
+[15:29:19] 17
+
+I could not run the `python3 -I -c "import json..."` validation because this session has no shell tool. I checked both files by reading them, and the JSON looks well-formed, but it is unvalidated.
+
+

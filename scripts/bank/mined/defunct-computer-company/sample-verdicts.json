@@ -1,0 +1,102 @@
+{
+ "Memotech": {
+  "member": true,
+  "tier_ok": true,
+  "why": "UK home-computer maker (MTX series), defunct. Plausible deep-cut tier."
+ },
+ "Canesta": {
+  "member": true,
+  "tier_ok": true,
+  "why": "3D depth-sensing chip maker, acquired by Microsoft in 2010 and no longer independent. Obscure, so heisenbug fits."
+ },
+ "Transmeta": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Processor maker, sold off in 2009 with no independent operation. Specialist tier fits."
+ },
+ "Multiflow": {
+  "member": true,
+  "tier_ok": true,
+  "why": "VLIW minisupercomputer maker, bankrupt around 1990. Deep-internals tier fits."
+ },
+ "Video Seven": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amiga and PC graphics-card maker, defunct. Deep tier fits."
+ },
+ "Linear Technology": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Absorbed into Analog Devices in 2017, but it made analog and power ICs, not computer hardware in the scope's sense (processors, graphics, storage, peripherals). It also still ships under its own name."
+ },
+ "Philips Semiconductor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Renamed NXP in 2006, so the name no longer exists. Chip maker, in scope. Note: differs from the plural 'Philips Semiconductors' only by inflection, so check for a duplicate entry."
+ },
+ "SeaMicro": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Server-hardware maker acquired by AMD in 2012 and absorbed. Specialist tier fits."
+ },
+ "Cypress Semiconductor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chip maker acquired by Infineon in 2020; the name survives only as a brand inside Infineon. Specialist tier is reasonable."
+ },
+ "SigmaTel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chip maker acquired by Freescale in 2008; the name was dropped. Chips fit the scope, though it is audio/media SoCs. Deep tier fits."
+ },
+ "Tangerine Computer Systems": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Behind the Microtan 65 and Oric machines, defunct. Memory only, no batch source checked. Deep tier fits."
+ },
+ "Phase5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "German Amiga graphics and accelerator-card maker, bankrupt around 2001. Deep tier fits."
+ },
+ "Virident Systems": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Flash storage maker acquired by Western Digital in 2013. Deep tier fits."
+ },
+ "Actel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "FPGA chip maker acquired by Microsemi in 2010; the name was retired. Specialist tier fits."
+ },
+ "BusLogic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SCSI host-adapter maker acquired by Mylex in 1996. Specialist tier fits."
+ },
+ "Movidius": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Vision-processor maker acquired by Intel in 2016; survives only as the 'Intel Movidius' brand. Specialist tier fits."
+ },
+ "MiniStor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Disk-drive maker (MiniStor Peripherals) that closed in the mid-1990s. Memory only, no batch source checked. Deep tier fits."
+ },
+ "Kendall Square Research": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Supercomputer maker that failed in 1994. Matches the scope's own heisenbug example."
+ },
+ "Tilera": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Many-core processor company acquired by EZchip (now Mellanox) in 2014. Deep tier fits."
+ },
+ "Datasaab": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Swedish computer maker (Saab's Datasaab, D21 and D22 machines), defunct. Memory only, no batch source checked. Deep tier fits."
+ }
+}

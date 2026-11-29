@@ -1,0 +1,52 @@
+drafted scripts/bank/scopes/linux-network-interface-type.md (LLM draft: the owner vetoes)
+
+== pipeline linux-network-interface-type: scripts/bank/pipeline.py linux-network-interface-type
+[linux-network-interface-type] plan: running...
+[linux-network-interface-type] plan: done in 35s
+[linux-network-interface-type] harvest: running...
+[linux-network-interface-type] harvest: done in 11s
+[linux-network-interface-type] filter: running...
+  linux-network-interface-type: batch-01.b: 22 kept
+  linux-network-interface-type: batch-01.a: 19 kept
+  linux-network-interface-type: batch-00.b: 58 kept
+  linux-network-interface-type: batch-00.a: 50 kept
+[linux-network-interface-type] filter: done in 65s
+[linux-network-interface-type] compare: running...
+[linux-network-interface-type] compare: done in 0s
+[linux-network-interface-type] escalate: running...
+[linux-network-interface-type] escalate: done in 56s
+[linux-network-interface-type] merge: running...
+[linux-network-interface-type] merge: done in 12s
+[linux-network-interface-type] obvious: running...
+[linux-network-interface-type] obvious: done in 27s
+[linux-network-interface-type] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 49/58 real probe answers playable (84%); 0 Inbox-only, 9 added to the Inbox; misses: Ipvtap, ERSPAN, IP6ERSPAN, PIMREG, IP6GRETAP, AX.25, L2TP Ethernet, Frame relay, Token Ring (design/recall/linux-network-interface-type-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! linux-network-interface-type: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox linux-network-interface-type: scripts/bank/promote-inbox.py linux-network-interface-type
+linux-network-interface-type: 9 promoted
+9 Inbox lines promoted
+
+== pipeline linux-network-interface-type (from recall): scripts/bank/pipeline.py linux-network-interface-type --from recall
+[linux-network-interface-type] plan: done (skipped)
+[linux-network-interface-type] harvest: done (skipped)
+[linux-network-interface-type] filter: done (skipped)
+[linux-network-interface-type] compare: done (skipped)
+[linux-network-interface-type] escalate: done (skipped)
+[linux-network-interface-type] merge: done (skipped)
+[linux-network-interface-type] obvious: done (skipped)
+[linux-network-interface-type] recall: running...
+[linux-network-interface-type] recall: done in 12s
+[linux-network-interface-type] dupes: running...
+[linux-network-interface-type] dupes: done in 0s
+[linux-network-interface-type] links: running...
+[linux-network-interface-type] links: done in 28s
+[linux-network-interface-type] precision: running...
+[linux-network-interface-type] precision: done in 36s
+[linux-network-interface-type] report: running...
+[linux-network-interface-type] report: done in 0s
+[linux-network-interface-type] COMPLETE (still status: draft). Report: bank/reports/linux-network-interface-type.md
+[linux-network-interface-type] NEEDS A LOOK: scripts/bank/plans/linux-network-interface-type.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[linux-network-interface-type] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (eql; netdevsim, plip, amt): the owner vets them
+[linux-network-interface-type] NEEDS A LOOK: scripts/bank/obvious-draft/linux-network-interface-type.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

@@ -1,0 +1,124 @@
+[
+ {
+  "name": "i3",
+  "aliases": [
+   "i3wm",
+   "i3 wm",
+   "i3-wm",
+   "i3 window manager"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "dwm",
+  "aliases": [
+   "dwm wm",
+   "dynamic window manager"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "awesome",
+  "aliases": [
+   "awesome wm",
+   "awesomewm"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Openbox",
+  "aliases": [
+   "openbox wm",
+   "open box"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "KWin",
+  "aliases": [
+   "kwin wm",
+   "kwin window manager"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Sway",
+  "aliases": [
+   "sway wm",
+   "swaywm"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Mutter",
+  "aliases": [
+   "mutter wm",
+   "gnome mutter"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "xmonad",
+  "aliases": [
+   "xmonad wm",
+   "xmonad window manager"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "bspwm",
+  "aliases": [
+   "bspwm wm",
+   "binary space partitioning window manager"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Hyprland",
+  "aliases": [
+   "hyprland wm",
+   "hypr"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Xfwm4",
+  "aliases": [
+   "xfwm",
+   "xfwm wm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Compiz",
+  "aliases": [
+   "compiz wm",
+   "compiz fusion"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Enlightenment",
+  "aliases": [
+   "e17",
+   "e16",
+   "enlightenment wm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "yabai",
+  "aliases": [
+   "yabai wm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Fluxbox",
+  "aliases": [
+   "fluxbox wm",
+   "flux box"
+  ],
+  "tier": "npe"
+ }
+]

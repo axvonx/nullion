@@ -1,0 +1,547 @@
+[
+ {
+  "name": "Layered architecture",
+  "aliases": [
+   "layered",
+   "n-tier",
+   "three-tier",
+   "multitier",
+   "multi-tier"
+  ],
+  "sub_kind": "Layering and boundaries",
+  "depth": "common"
+ },
+ {
+  "name": "Model-view-controller",
+  "aliases": [
+   "MVC"
+  ],
+  "sub_kind": "Component and UI structure",
+  "depth": "common"
+ },
+ {
+  "name": "Microservices",
+  "aliases": [
+   "microservice architecture",
+   "microservices architecture"
+  ],
+  "sub_kind": "Distribution and deployment",
+  "depth": "common"
+ },
+ {
+  "name": "Client-server",
+  "aliases": [
+   "client server",
+   "client-server architecture"
+  ],
+  "sub_kind": "Distribution and deployment",
+  "depth": "common"
+ },
+ {
+  "name": "Monolith",
+  "aliases": [
+   "monolithic architecture",
+   "monolithic"
+  ],
+  "sub_kind": "Distribution and deployment",
+  "depth": "common"
+ },
+ {
+  "name": "Event-driven architecture",
+  "aliases": [
+   "EDA",
+   "event driven",
+   "event-driven"
+  ],
+  "sub_kind": "Event and messaging",
+  "depth": "common"
+ },
+ {
+  "name": "Publish-subscribe",
+  "aliases": [
+   "pub/sub",
+   "pubsub",
+   "publish subscribe",
+   "publish-subscribe architecture"
+  ],
+  "sub_kind": "Event and messaging",
+  "depth": "common"
+ },
+ {
+  "name": "Hexagonal architecture",
+  "aliases": [
+   "ports and adapters",
+   "ports & adapters",
+   "hexagonal"
+  ],
+  "sub_kind": "Layering and boundaries",
+  "depth": "common"
+ },
+ {
+  "name": "Clean architecture",
+  "aliases": [
+   "clean architecture by Robert C. Martin",
+   "uncle bob clean architecture"
+  ],
+  "sub_kind": "Layering and boundaries",
+  "depth": "common"
+ },
+ {
+  "name": "Service-oriented architecture",
+  "aliases": [
+   "SOA"
+  ],
+  "sub_kind": "Distribution and deployment",
+  "depth": "common"
+ },
+ {
+  "name": "Peer-to-peer",
+  "aliases": [
+   "P2P",
+   "peer to peer",
+   "peer-to-peer architecture"
+  ],
+  "sub_kind": "Distribution and deployment",
+  "depth": "common"
+ },
+ {
+  "name": "CQRS",
+  "aliases": [
+   "command query responsibility segregation",
+   "command-query responsibility segregation"
+  ],
+  "sub_kind": "Data flow and storage",
+  "depth": "common"
+ },
+ {
+  "name": "Event sourcing",
+  "aliases": [
+   "event-sourced architecture"
+  ],
+  "sub_kind": "Data flow and storage",
+  "depth": "common"
+ },
+ {
+  "name": "Model-view-viewmodel",
+  "aliases": [
+   "MVVM"
+  ],
+  "sub_kind": "Component and UI structure",
+  "depth": "common"
+ },
+ {
+  "name": "REST",
+  "aliases": [
+   "REST architecture",
+   "RESTful architecture",
+   "representational state transfer"
+  ],
+  "sub_kind": "Distribution and deployment",
+  "depth": "common"
+ },
+ {
+  "name": "Model-view-presenter",
+  "aliases": [
+   "MVP"
+  ],
+  "sub_kind": "Component and UI structure",
+  "depth": "mid"
+ },
+ {
+  "name": "Pipe and filter",
+  "aliases": [
+   "pipes and filters",
+   "pipeline architecture",
+   "pipeline"
+  ],
+  "sub_kind": "Component and UI structure",
+  "depth": "mid"
+ },
+ {
+  "name": "Onion architecture",
+  "aliases": [
+   "onion"
+  ],
+  "sub_kind": "Layering and boundaries",
+  "depth": "mid"
+ },
+ {
+  "name": "Space-based architecture",
+  "aliases": [
+   "space based architecture",
+   "space-based"
+  ],
+  "sub_kind": "Distribution and deployment",
+  "depth": "mid"
+ },
+ {
+  "name": "Cell-based architecture",
+  "aliases": [
+   "cell architecture",
+   "cellular architecture",
+   "cell-based"
+  ],
+  "sub_kind": "Distribution and deployment",
+  "depth": "mid"
+ },
+ {
+  "name": "Staged event-driven architecture",
+  "aliases": [
+   "SEDA"
+  ],
+  "sub_kind": "Event and messaging",
+  "depth": "mid"
+ },
+ {
+  "name": "Broker topology",
+  "aliases": [
+   "broker",
+   "event broker topology",
+   "broker pattern"
+  ],
+  "sub_kind": "Event and messaging",
+  "depth": "mid"
+ },
+ {
+  "name": "Lambda architecture",
+  "aliases": [
+   "lambda"
+  ],
+  "sub_kind": "Data flow and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "Kappa architecture",
+  "aliases": [
+   "kappa"
+  ],
+  "sub_kind": "Data flow and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "Blackboard architecture",
+  "aliases": [
+   "blackboard pattern",
+   "blackboard system",
+   "blackboard"
+  ],
+  "sub_kind": "Data flow and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "Actor model",
+  "aliases": [
+   "actor",
+   "actors"
+  ],
+  "sub_kind": "Concurrency and actors",
+  "depth": "mid"
+ },
+ {
+  "name": "Reactor pattern",
+  "aliases": [
+   "reactor"
+  ],
+  "sub_kind": "Concurrency and actors",
+  "depth": "mid"
+ },
+ {
+  "name": "Leader-follower",
+  "aliases": [
+   "leader follower",
+   "leader/followers",
+   "leader-followers pattern"
+  ],
+  "sub_kind": "Concurrency and actors",
+  "depth": "mid"
+ },
+ {
+  "name": "Shared-nothing architecture",
+  "aliases": [
+   "shared nothing",
+   "shared-nothing"
+  ],
+  "sub_kind": "Shared-state and coordination",
+  "depth": "mid"
+ },
+ {
+  "name": "Master-worker",
+  "aliases": [
+   "master worker",
+   "master/worker",
+   "master-worker pattern"
+  ],
+  "sub_kind": "Shared-state and coordination",
+  "depth": "mid"
+ },
+ {
+  "name": "Tuple space",
+  "aliases": [
+   "tuplespace",
+   "Linda"
+  ],
+  "sub_kind": "Shared-state and coordination",
+  "depth": "mid"
+ },
+ {
+  "name": "Modular monolith",
+  "aliases": [
+   "modular monolithic architecture",
+   "modular monolithic"
+  ],
+  "sub_kind": "Distribution and deployment",
+  "depth": "mid"
+ },
+ {
+  "name": "Model-view-update",
+  "aliases": [
+   "MVU",
+   "Elm architecture"
+  ],
+  "sub_kind": "Component and UI structure",
+  "depth": "mid"
+ },
+ {
+  "name": "Message bus",
+  "aliases": [
+   "message bus architecture",
+   "message bus pattern"
+  ],
+  "sub_kind": "Event and messaging",
+  "depth": "mid"
+ },
+ {
+  "name": "Microkernel architecture",
+  "aliases": [
+   "microkernel",
+   "plug-in architecture",
+   "plugin architecture",
+   "microkernel pattern"
+  ],
+  "sub_kind": "Component and UI structure",
+  "depth": "mid"
+ },
+ {
+  "name": "Presentation-abstraction-control",
+  "aliases": [
+   "PAC",
+   "PAC pattern"
+  ],
+  "sub_kind": "Component and UI structure",
+  "depth": "deep"
+ },
+ {
+  "name": "Hierarchical model-view-controller",
+  "aliases": [
+   "HMVC"
+  ],
+  "sub_kind": "Component and UI structure",
+  "depth": "deep"
+ },
+ {
+  "name": "Document-view architecture",
+  "aliases": [
+   "document view",
+   "document/view"
+  ],
+  "sub_kind": "Component and UI structure",
+  "depth": "deep"
+ },
+ {
+  "name": "Passive view",
+  "aliases": [
+   "passive view pattern",
+   "passive view MVP"
+  ],
+  "sub_kind": "Component and UI structure",
+  "depth": "deep"
+ },
+ {
+  "name": "Reflection architecture",
+  "aliases": [
+   "reflective architecture",
+   "reflection pattern"
+  ],
+  "sub_kind": "Component and UI structure",
+  "depth": "deep"
+ },
+ {
+  "name": "Flux architecture",
+  "aliases": [
+   "Flux",
+   "flux pattern"
+  ],
+  "sub_kind": "Component and UI structure",
+  "depth": "deep"
+ },
+ {
+  "name": "Model-view-intent",
+  "aliases": [
+   "MVI"
+  ],
+  "sub_kind": "Component and UI structure",
+  "depth": "deep"
+ },
+ {
+  "name": "Presentation-domain-data layering",
+  "aliases": [
+   "PDD",
+   "presentation domain data layering"
+  ],
+  "sub_kind": "Layering and boundaries",
+  "depth": "deep"
+ },
+ {
+  "name": "Anti-corruption layer",
+  "aliases": [
+   "anticorruption layer",
+   "ACL"
+  ],
+  "sub_kind": "Layering and boundaries",
+  "depth": "deep"
+ },
+ {
+  "name": "Vertical slice architecture",
+  "aliases": [
+   "vertical slice",
+   "vertical slices"
+  ],
+  "sub_kind": "Layering and boundaries",
+  "depth": "deep"
+ },
+ {
+  "name": "Batch sequential architecture",
+  "aliases": [
+   "batch sequential",
+   "batch sequential style"
+  ],
+  "sub_kind": "Data flow and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Event-carried state transfer",
+  "aliases": [
+   "ECST",
+   "event-carried state transfer pattern"
+  ],
+  "sub_kind": "Event and messaging",
+  "depth": "deep"
+ },
+ {
+  "name": "Data mesh",
+  "aliases": [
+   "data mesh architecture"
+  ],
+  "sub_kind": "Data flow and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Scatter-gather",
+  "aliases": [
+   "scatter gather",
+   "scatter-gather pattern"
+  ],
+  "sub_kind": "Event and messaging",
+  "depth": "deep"
+ },
+ {
+  "name": "Forwarder-receiver",
+  "aliases": [
+   "forwarder receiver",
+   "forwarder-receiver pattern"
+  ],
+  "sub_kind": "Event and messaging",
+  "depth": "deep"
+ },
+ {
+  "name": "Implicit invocation",
+  "aliases": [
+   "implicit invocation architecture",
+   "implicit invocation style"
+  ],
+  "sub_kind": "Event and messaging",
+  "depth": "deep"
+ },
+ {
+  "name": "Half-sync/half-async",
+  "aliases": [
+   "half-sync half-async",
+   "half sync/half async"
+  ],
+  "sub_kind": "Concurrency and actors",
+  "depth": "deep"
+ },
+ {
+  "name": "Proactor",
+  "aliases": [
+   "proactor pattern",
+   "proactor architecture"
+  ],
+  "sub_kind": "Concurrency and actors",
+  "depth": "deep"
+ },
+ {
+  "name": "Erlang process model",
+  "aliases": [
+   "BEAM process model",
+   "Erlang actor model"
+  ],
+  "sub_kind": "Concurrency and actors",
+  "depth": "deep"
+ },
+ {
+  "name": "Supervisor tree",
+  "aliases": [
+   "supervision tree",
+   "supervisor hierarchy"
+  ],
+  "sub_kind": "Concurrency and actors",
+  "depth": "deep"
+ },
+ {
+  "name": "Service-based architecture",
+  "aliases": [
+   "service based architecture",
+   "service-based"
+  ],
+  "sub_kind": "Distribution and deployment",
+  "depth": "deep"
+ },
+ {
+  "name": "Sidecar pattern",
+  "aliases": [
+   "sidecar",
+   "sidecar architecture"
+  ],
+  "sub_kind": "Distribution and deployment",
+  "depth": "deep"
+ },
+ {
+  "name": "Strangler fig pattern",
+  "aliases": [
+   "strangler fig",
+   "strangler pattern",
+   "strangler application"
+  ],
+  "sub_kind": "Distribution and deployment",
+  "depth": "deep"
+ },
+ {
+  "name": "Client-dispatcher-server",
+  "aliases": [
+   "client dispatcher server",
+   "client-dispatcher-server pattern"
+  ],
+  "sub_kind": "Distribution and deployment",
+  "depth": "deep"
+ },
+ {
+  "name": "Shared-disk architecture",
+  "aliases": [
+   "shared disk",
+   "shared-disk"
+  ],
+  "sub_kind": "Shared-state and coordination",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,44 @@
+{
+ "elf-section": [
+  {
+   "name": ".text",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": ".data",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": ".bss",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": ".rodata",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": ".dynamic",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": ".debug_info",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ".BTF",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ".BTF_ids",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

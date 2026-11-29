@@ -1,0 +1,105 @@
+{
+ "listings": [
+  {
+   "repo": "vim/vim",
+   "path": "runtime/syntax",
+   "type": "file"
+  },
+  {
+   "repo": "pygments/pygments",
+   "path": "pygments/lexers",
+   "type": "file"
+  },
+  {
+   "repo": "YosysHQ/yosys",
+   "path": "frontends",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "query language",
+  "description language",
+  "specification language",
+  "markup language",
+  "modeling language",
+  "configuration language",
+  "scripting language",
+  "shading language",
+  "build language"
+ ],
+ "trees": [
+  "kernel",
+  "src/postgres",
+  "src/llvm",
+  "src/freebsd"
+ ],
+ "wiki": [
+  "Category:Domain-specific programming languages",
+  "Category:Hardware description languages",
+  "Category:Query languages",
+  "Category:Specification languages",
+  "Category:Formal specification languages",
+  "Category:Domain-specific knowledge representation languages"
+ ],
+ "covers": {
+  "hardware description": [
+   "Category:Hardware description languages",
+   "YosysHQ/yosys/frontends",
+   "Category:Domain-specific programming languages"
+  ],
+  "query": [
+   "Category:Query languages",
+   "src/postgres",
+   "Category:Domain-specific knowledge representation languages"
+  ],
+  "markup and document": [
+   "vim/vim/runtime/syntax",
+   "pygments/pygments/pygments/lexers",
+   "src/freebsd",
+   "Category:Domain-specific programming languages"
+  ],
+  "build and make": [
+   "vim/vim/runtime/syntax",
+   "pygments/pygments/pygments/lexers",
+   "src/llvm",
+   "Category:Domain-specific programming languages"
+  ],
+  "configuration and infrastructure": [
+   "vim/vim/runtime/syntax",
+   "pygments/pygments/pygments/lexers",
+   "Category:Domain-specific programming languages"
+  ],
+  "pattern and text": [
+   "vim/vim/runtime/syntax",
+   "pygments/pygments/pygments/lexers",
+   "src/freebsd",
+   "src/postgres"
+  ],
+  "mathematics and modelling": [
+   "Category:Specification languages",
+   "Category:Formal specification languages",
+   "pygments/pygments/pygments/lexers",
+   "Category:Domain-specific programming languages"
+  ],
+  "graphics and shading": [
+   "pygments/pygments/pygments/lexers",
+   "vim/vim/runtime/syntax",
+   "src/llvm",
+   "Category:Domain-specific programming languages"
+  ],
+  "reactive and UI": [
+   "pygments/pygments/pygments/lexers",
+   "vim/vim/runtime/syntax",
+   "Category:Domain-specific programming languages"
+  ],
+  "hardware and scripting embedded in tools": [
+   "vim/vim/runtime/syntax",
+   "src/freebsd",
+   "src/postgres",
+   "pygments/pygments/pygments/lexers"
+  ]
+ },
+ "context": [
+  "language"
+ ]
+}

@@ -1,0 +1,145 @@
+{
+  "code-formatter": [
+    {
+      "name": "GNU indent",
+      "aliases": [],
+      "judge": "npe",
+      "why": "GNU indent is the scope's own example of a configurable C formatter (evidence: batch 'indent'). The bare word 'indent' is a common English word, so it is not an alias; it is dropped as a separate entry below."
+    },
+    {
+      "name": "cljfmt",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Clojure formatter (evidence: batch 'cljfmt'; conform formatters list). Niche language tool, so heisenbug, like zprint."
+    },
+    {
+      "name": "mdformat",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "CommonMark Markdown formatter (evidence: batch 'mdformat'). Known mainly to Python and Markdown users."
+    },
+    {
+      "name": "lua-format",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Lua formatter (evidence: batch 'lua-format'). Niche language tool."
+    },
+    {
+      "name": "Laravel Pint",
+      "aliases": [],
+      "judge": "leak",
+      "why": "Laravel's own PHP code formatter (evidence: batch 'pint'); Laravel developers know it. 'Pint' is a common English word, so it is not an alias and the separate 'Pint' item is dropped."
+    },
+    {
+      "name": "Spotless",
+      "aliases": ["spotless_maven"],
+      "judge": "leak",
+      "why": "Multi-language formatting framework used through build plugins (evidence: batch 'spotless_gradle' and 'spotless_maven'). Java build users know it; the Maven binding is a plain alias."
+    },
+    {
+      "name": "beautysh",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Bash beautifier (evidence: batch 'beautysh'). Beautifiers are in scope; niche."
+    },
+    {
+      "name": "bibtex-tidy",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "BibTeX formatter (evidence: batch 'bibtex-tidy'). Niche."
+    },
+    {
+      "name": "treefmt",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Multi-language formatter driver that rewrites layout by running formatters across a tree (evidence: batch 'treefmt'). Kept on the same basis as Spotless."
+    },
+    {
+      "name": "twig-cs-fixer",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Twig template formatter/fixer for coding standards (evidence: batch 'twig-cs-fixer'). A fixer that rewrites whitespace and layout, not a report-only linter."
+    },
+    {
+      "name": "darker",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Runs black over changed lines only (evidence: batch 'darker'). Kept on the same basis as treefmt: it rewrites layout through a formatter."
+    },
+    {
+      "name": "swift-format",
+      "aliases": [],
+      "judge": "leak",
+      "why": "Apple's Swift formatter (evidence: batch 'swift_format'). Aliases dropped: 'swift_format' normalises to 'swiftformat', which is a different project (SwiftFormat)."
+    },
+    {
+      "name": "gdscript-formatter",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "GDScript formatter, a separate Godot project from gdformat (evidence: batch 'gdscript-formatter')."
+    },
+    {
+      "name": "air",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "R formatter by Posit (evidence: batch 'air'; conform formatters list). Niche language tool."
+    },
+    {
+      "name": "bsfmt",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "BrightScript formatter (evidence: batch 'bsfmt'). Niche language tool."
+    },
+    {
+      "name": "caramel_fmt",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Formatter for the Caramel language (evidence: batch 'caramel_fmt'). Very niche; kept because the batch names it as a formatter."
+    },
+    {
+      "name": "crlfmt",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Go formatter that also normalises line endings (evidence: batch 'crlfmt'). It rewrites layout, so it is in scope."
+    },
+    {
+      "name": "imba_fmt",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Formatter for the Imba language (evidence: batch 'imba_fmt'). Niche."
+    },
+    {
+      "name": "luafmt",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Lua formatter, a separate project from lua-format (evidence: batch 'luafmt')."
+    },
+    {
+      "name": "xmlformat",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "XML formatter (evidence: batch 'xmlformat'; conform formatters list). Kept; xmlformatter is a separate batch line that is not in this dispute set."
+    },
+    {
+      "name": "sqruff",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Rust SQL linter and formatter, a port of sqlfluff (evidence: batch 'sqruff'). Its formatting is a real kind, but the scope's Out rule excludes linters with autofix, so a person should decide."
+    },
+    {
+      "name": "terraform fmt",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Evidence: batch 'terraform_fmt'. The scope lists it as a sub-kind ('as a program'), but its Out rule excludes subcommands such as 'go fmt', and 'terraform fmt' is exactly a subcommand. The owner should resolve the conflict."
+    },
+    {
+      "name": "phpcbf",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Evidence: batch 'phpcbf'. It is the fixer companion of the PHP_CodeSniffer linter, and the Out rule excludes linters with autofix. Its own project calls it a beautifier, so the owner should decide."
+    }
+  ]
+}

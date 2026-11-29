@@ -1,0 +1,112 @@
+[
+ {
+  "name": "CircleCI",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "TeamCity",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Travis CI",
+  "aliases": [
+   "Travis"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Dagger",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Appcircle",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GitLab CI",
+  "aliases": [
+   "GitLab CI/CD"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Concourse",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apache Continuum",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Laminar",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Bitbucket Pipelines",
+  "aliases": [
+   "Bitbucket Pipeline",
+   "Bitbucket CI"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "buddybuild",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Taskcluster",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Gitea Actions",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tekton",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Bamboo",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Solano CI",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Heroku CI",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Zuul",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Azure Pipelines",
+  "aliases": [
+   "Azure DevOps Pipelines",
+   "Azure Pipeline"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "AppVeyor",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

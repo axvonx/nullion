@@ -1,0 +1,114 @@
+[
+ {
+  "name": "navigation mesh",
+  "a": null,
+  "b": {
+   "name": "navigation mesh",
+   "aliases": [
+    "navmesh"
+   ],
+   "judge": "npe",
+   "evidence": "DetourNavMesh (file name, Detour source)",
+   "why": "navmesh: scope sub-kind, Detour source"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "finite state machine",
+  "a": null,
+  "b": {
+   "name": "finite state machine",
+   "aliases": [
+    "FSM"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "classic decision structure"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "behavior tree",
+  "a": null,
+  "b": {
+   "name": "behavior tree",
+   "aliases": [
+    "behaviour tree"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "standard game-dev decision structure"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "utility AI",
+  "a": null,
+  "b": {
+   "name": "utility AI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named scoring-based decision approach"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "goal-oriented action planning",
+  "a": null,
+  "b": {
+   "name": "goal-oriented action planning",
+   "aliases": [
+    "GOAP"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named planning architecture"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hierarchical task network",
+  "a": null,
+  "b": {
+   "name": "hierarchical task network",
+   "aliases": [
+    "HTN",
+    "HTN planning"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named planning formalism"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "flocking",
+  "a": null,
+  "b": {
+   "name": "flocking",
+   "aliases": [
+    "boids",
+    "boids flocking"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Reynolds boids steering"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Monte Carlo tree search",
+  "a": null,
+  "b": {
+   "name": "Monte Carlo tree search",
+   "aliases": [
+    "MCTS"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named search algorithm"
+  },
+  "batch": "batch-00.txt"
+ }
+]

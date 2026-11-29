@@ -1,0 +1,25 @@
+{
+  "physics-engine": [
+    {
+      "name": "Box3D",
+      "aliases": [],
+      "judge": "race",
+      "confidence": "high",
+      "why": "3D successor to Box2D, a named physics engine; known to specialists, not to most programmers"
+    },
+    {
+      "name": "RealFlow",
+      "aliases": [],
+      "judge": "race",
+      "confidence": "high",
+      "why": "Named fluid and particle simulation software (Next Limit) used in VFX; in Wikipedia's computer physics engines category"
+    },
+    {
+      "name": "OE-Cake!",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Listed in Wikipedia's computer physics engines category, so it is a named engine, but I could not verify its details here; a person should confirm the membership and spelling before play"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "string-matching-algorithm": [
+    {"name": "Aho-Corasick", "aliases": ["Aho–Corasick algorithm"], "judge": "npe", "evidence": "Aho–Corasick algorithm (Wikipedia Category:String matching algorithms)", "why": "multi-pattern automaton search, a named method in every textbook"},
+    {"name": "Apostolico-Giancarlo", "aliases": ["Apostolico–Giancarlo algorithm"], "judge": "heisenbug", "evidence": "Apostolico–Giancarlo algorithm (Wikipedia Category:String matching algorithms)", "why": "named Boyer-Moore variant with a delightfully obscure name, deep internals only"},
+    {"name": "Bitap", "aliases": ["Bitap algorithm", "Baeza-Yates-Gonnet"], "judge": "leak", "evidence": "Bitap algorithm (Wikipedia Category:String matching algorithms)", "why": "bit-parallel shift-and-or search, also the approximate form used by agrep-style tools"},
+    {"name": "Boyer-Moore", "aliases": ["Boyer–Moore string-search algorithm", "Boyer-Moore search"], "judge": "off-by-one", "evidence": "Boyer–Moore string-search algorithm (Wikipedia Category:String matching algorithms); boyer-moore search (src/openjdk)", "why": "the classic single-pattern search, named first by most people"},
+    {"name": "Boyer-Moore-Horspool", "aliases": ["Boyer–Moore–Horspool algorithm", "Horspool"], "judge": "npe", "evidence": "Boyer–Moore–Horspool algorithm (Wikipedia Category:String matching algorithms)", "why": "the simplified Boyer-Moore variant that most codebases ship; its own name in the literature"},
+    {"name": "Commentz-Walter", "aliases": ["Commentz-Walter algorithm"], "judge": "race", "evidence": "Commentz-Walter algorithm (Wikipedia Category:String matching algorithms)", "why": "multi-pattern Boyer-Moore generalisation, known to specialists"},
+    {"name": "Knuth-Morris-Pratt", "aliases": ["Knuth–Morris–Pratt algorithm", "KMP"], "judge": "off-by-one", "evidence": "Knuth–Morris–Pratt algorithm (Wikipedia Category:String matching algorithms)", "why": "the textbook linear-time single-pattern search"},
+    {"name": "Rabin-Karp", "aliases": ["Rabin–Karp algorithm"], "judge": "off-by-one", "evidence": "Rabin–Karp algorithm (Wikipedia Category:String matching algorithms)", "why": "rolling-hash search, taught in every algorithms course"},
+    {"name": "Raita", "aliases": ["Raita algorithm"], "judge": "heisenbug", "evidence": "Raita algorithm (Wikipedia Category:String matching algorithms)", "why": "named Boyer-Moore-Horspool refinement, deep internals only"},
+    {"name": "Two-way string-matching", "aliases": ["Two-way string-matching algorithm", "Two-Way algorithm"], "judge": "heisenbug", "evidence": "Two-way string-matching algorithm (Wikipedia Category:String matching algorithms)", "why": "Crochemore-Perrin linear-time search used in glibc memmem-style code; deep internals"},
+    {"name": "Zhu-Takaoka", "aliases": ["Zhu–Takaoka string matching algorithm"], "judge": "heisenbug", "evidence": "Zhu–Takaoka string matching algorithm (Wikipedia Category:String matching algorithms)", "why": "obscure Boyer-Moore-style multi-pattern-ish search, specialists only"},
+    {"name": "FM-index", "aliases": [], "judge": "heisenbug", "evidence": "FM-index (Wikipedia Category:Algorithms on strings)", "why": "Ferragina-Manzini index-based search over a Burrows-Wheeler text, a named method rather than a bare structure"},
+    {"name": "Ukkonen", "aliases": ["Ukkonen's algorithm"], "judge": "heisenbug", "evidence": "Ukkonen's algorithm (Wikipedia Category:Algorithms on strings)", "why": "suffix-tree-based search named after its author; scope lists it as an index-based method"},
+    {"name": "Levenshtein automaton", "aliases": [], "judge": "heisenbug", "evidence": "Levenshtein automaton (Wikipedia Category:String matching algorithms)", "why": "finds dictionary matches within k edits, an approximate search rather than a distance score; borderline, owner may veto"}
+  ],
+  "womm_candidates": [
+    {"name": "Aho-Corasick", "aliases": ["Aho–Corasick algorithm"], "judge": "npe", "evidence": "Aho–Corasick algorithm (Wikipedia Category:String matching algorithms)", "why": "multi-pattern automaton players reach for to sound clever, though it is well known"},
+    {"name": "Bitap", "aliases": ["Bitap algorithm"], "judge": "leak", "evidence": "Bitap algorithm (Wikipedia Category:String matching algorithms)", "why": "sounds like an obscure bit trick, and is the bit-parallel search many players reach for"},
+    {"name": "Boyer-Moore-Horspool", "aliases": ["Boyer–Moore–Horspool algorithm", "Horspool"], "judge": "npe", "evidence": "Boyer–Moore–Horspool algorithm (Wikipedia Category:String matching algorithms)", "why": "the Horspool name looks like a deep cut but is what most libraries ship"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Apostolico-Giancarlo", "aliases": ["Apostolico–Giancarlo algorithm"], "judge": "heisenbug", "evidence": "Apostolico–Giancarlo algorithm (Wikipedia Category:String matching algorithms)", "why": "a real, named Boyer-Moore variant almost nobody can name"},
+    {"name": "Zhu-Takaoka", "aliases": ["Zhu–Takaoka string matching algorithm"], "judge": "heisenbug", "evidence": "Zhu–Takaoka string matching algorithm (Wikipedia Category:String matching algorithms)", "why": "a two-author search with a name that reads like a mis-filed paper"},
+    {"name": "FM-index", "aliases": [], "judge": "heisenbug", "evidence": "FM-index (Wikipedia Category:Algorithms on strings)", "why": "compressed full-text index that searches a text while storing it compressed"}
+  ]
+}

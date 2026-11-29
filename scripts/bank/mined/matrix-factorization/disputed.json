@@ -1,0 +1,84 @@
+[
+ {
+  "name": "Bunch–Kaufman factorization",
+  "a": {
+   "name": "Bunch–Kaufman factorization",
+   "aliases": [
+    "Bunch-Kaufman decomposition"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "pivoted LDL^T for symmetric indefinite matrices"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dynamic mode decomposition",
+  "a": {
+   "name": "dynamic mode decomposition",
+   "aliases": [
+    "DMD"
+   ],
+   "judge": "race",
+   "evidence": "Dynamic mode decomposition (Wikipedia Category:Matrix decompositions)",
+   "why": "data-driven modal factorization from fluid dynamics"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Birkhoff factorization",
+  "a": {
+   "name": "Birkhoff factorization",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Birkhoff factorization (Wikipedia Category:Matrix theory)",
+   "why": "LU-type factorization from Birkhoff's work on matrix products"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bunch-Kaufman factorization",
+  "a": null,
+  "b": {
+   "name": "Bunch-Kaufman factorization",
+   "aliases": [
+    "Bunch–Kaufman decomposition"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "pivoted symmetric LDL form"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Block LU decomposition",
+  "a": null,
+  "b": {
+   "name": "Block LU decomposition",
+   "aliases": [
+    "block LU factorization"
+   ],
+   "judge": "race",
+   "evidence": "Block LU decomposition (Wikipedia title)",
+   "why": "named blocked LU variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BiasSVD",
+  "a": null,
+  "b": {
+   "name": "BiasSVD",
+   "aliases": [
+    "bias SVD"
+   ],
+   "judge": "race",
+   "evidence": "bias_svd (mlpack methods dir)",
+   "why": "named recommender factorization"
+  },
+  "batch": "batch-00.txt"
+ }
+]

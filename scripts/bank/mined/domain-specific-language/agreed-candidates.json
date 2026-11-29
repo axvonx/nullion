@@ -1,0 +1,962 @@
+{
+ "domain-specific-language": [
+  {
+   "name": "SQL",
+   "aliases": [
+    "PL/SQL",
+    "T-SQL",
+    "MySQL",
+    "PostgreSQL",
+    "N1QL",
+    "GoogleSQL",
+    "SQL Anywhere",
+    "plsql",
+    "tsql",
+    "googlesql",
+    "mysql",
+    "postgres",
+    "n1ql",
+    "msql",
+    "sqlhana",
+    "sqloracle",
+    "sqlanywhere",
+    "sqlinformix"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HTML",
+   "aliases": [
+    "xhtml"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Markdown",
+   "aliases": [
+    "R Markdown",
+    "Pandoc Markdown"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Make",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GraphQL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PostScript",
+   "aliases": [
+    "postscr"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Verilog",
+   "aliases": [
+    "Verilog-AMS",
+    "verilogams"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "VHDL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SystemVerilog",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AHDL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ABEL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CUPL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPICE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Synopsys Design Constraints",
+   "aliases": [
+    "SDC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vera",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Esterel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Murphi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Promela",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Verifpal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boundary Scan Description Language",
+   "aliases": [
+    "BSDL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AMPL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wolfram Language",
+   "aliases": [
+    "Mathematica",
+    "mma"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gnuplot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gretl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ABC notation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LilyPond",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "troff",
+   "aliases": [
+    "groff",
+    "nroff"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "pic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LaTeX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Texinfo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DocBook",
+   "aliases": [
+    "DocBook SGML",
+    "DocBook XML",
+    "docbk",
+    "docbkxml",
+    "docbksgml"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mallard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaWiki",
+   "aliases": [
+    "MediaWiki markup"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "reStructuredText",
+   "aliases": [
+    "rst"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AsciiDoc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Org mode",
+   "aliases": [
+    "org"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Chatito",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lout",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "POV-Ray",
+   "aliases": [
+    "pov"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GLSL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "HLSL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "WGSL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Godot shading language",
+   "aliases": [
+    "gdshader"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TableGen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenSCAD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mermaid",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "QML",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "JSX",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Linden Scripting Language",
+   "aliases": [
+    "LSL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kconfig",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Augmented Backus-Naur Form",
+   "aliases": [
+    "ABNF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "sed",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AWK",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tcl",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Expect",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lua",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VCL",
+   "aliases": [
+    "Varnish Configuration Language",
+    "varnish"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sieve",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CMake",
+   "aliases": [
+    "CMake language"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Starlark",
+   "aliases": [
+    "Bazel Starlark",
+    "bzl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ninja",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Meson",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BitBake",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nix",
+   "aliases": [
+    "Nix expression language"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Jsonnet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HCL",
+   "aliases": [
+    "HashiCorp Configuration Language",
+    "Terraform HCL"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Common Expression Language",
+   "aliases": [
+    "CEL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rego",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kusto Query Language",
+   "aliases": [
+    "KQL",
+    "kusto"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PromQL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DAX",
+   "aliases": [
+    "Data Analysis Expressions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XQuery",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XSLT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GSQL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JMESPath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JSLT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Enterprise Control Language",
+   "aliases": [
+    "ECL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gherkin",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LOTOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Verilog",
+   "aliases": [
+    "Verilog-A",
+    "Verilog-AMS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Chisel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lustre",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Esterel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SystemRDL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Handel-C",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AHPL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELLA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PALASM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Property Specification Language",
+   "aliases": [
+    "PSL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SIGNAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Averest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQL",
+   "aliases": [
+    "SQL:1999",
+    "SQL:2003",
+    "SQL:2006",
+    "SQL:2008",
+    "SQL:2011",
+    "SQL:2016",
+    "SQL:2023",
+    "SQL-92",
+    "PL/SQL",
+    "PL/pgSQL",
+    "Transact-SQL",
+    "SQL PL",
+    "SQL/PSM",
+    "SQLf"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cypher",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GraphQL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "XQuery",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Datalog",
+   "aliases": [
+    "Disjunctive Datalog",
+    "Vadalog"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gremlin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LINQ",
+   "aliases": [
+    "Language Integrated Query"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "jq",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "XPath",
+   "aliases": [
+    "XPath 2.0",
+    "XPath 3"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "XSLT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "XUL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HTSQL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chess Query Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Astronomical Data Query Language",
+   "aliases": [
+    "ADQL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Facebook Query Language",
+   "aliases": [
+    "FQL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Object Query Language",
+   "aliases": [
+    "OQL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jakarta Persistence Query Language",
+   "aliases": [
+    "JPQL",
+    "EJB QL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Query by Example",
+   "aliases": [
+    "QBE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WQL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ISBL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MultiDimensional eXpressions",
+   "aliases": [
+    "MDX"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Data Analysis Expressions",
+   "aliases": [
+    "DAX"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Data Mining Extensions",
+   "aliases": [
+    "DMX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "troff",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PostScript",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "XProc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Printer Command Language",
+   "aliases": [
+    "PCL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Printer Job Language",
+   "aliases": [
+    "PJL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-GL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Interpress",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Starlark",
+   "aliases": [
+    "Bazel Starlark"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ragel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Syntax Definition Formalism",
+   "aliases": [
+    "SDF"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Translational Backus-Naur form",
+   "aliases": [
+    "TBNF",
+    "Translational Backus–Naur form"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wolfram Language",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AMPL",
+   "aliases": [
+    "A Mathematical Programming Language"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GAMS",
+   "aliases": [
+    "General algebraic modeling system"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Modelica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TLA+",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PlusCal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alloy",
+   "aliases": [
+    "Alloy specification language"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Promela",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Object Constraint Language",
+   "aliases": [
+    "OCL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Java Modeling Language",
+   "aliases": [
+    "JML"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MiniZinc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Object-Z",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Perfect Developer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ShEx",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RAPID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KUKA Robot Language",
+   "aliases": [
+    "KRL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hierarchical Music Specification Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kyma",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Csound",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Structured Audio Orchestra Language",
+   "aliases": [
+    "SAOL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Game Description Language",
+   "aliases": [
+    "GDL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Game Oriented Assembly Lisp",
+   "aliases": [
+    "GOAL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AppleScript",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tcl",
+   "aliases": [
+    "Tool Command Language"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Expect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lua",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AWK",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SAS language",
+   "aliases": [
+    "SAS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Citation Style Language",
+   "aliases": [
+    "CSL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TimeML",
+   "aliases": [
+    "ISO-TimeML"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DATR",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

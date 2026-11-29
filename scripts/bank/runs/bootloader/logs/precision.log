@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py bootloader sample  [0s, exit 0]
+bootloader: sampled 20 of 58 unconfirmed answers -> scripts/bank/mined/bootloader/sample.json
+
+--- haiku call, 30s, exit 0, prompt 6115 chars, stdout 3169 chars
+ PC boot manager. Heisenbug fits."},"LOADLIN": {"member": true, "tier_ok": true, "why": "DOS program that loads and starts a Linux kernel, so it is a loader by the In rule. Heisenbug fits."},"gptboot": {"member": true, "tier_ok": true, "why": "FreeBSD's GPT boot stage that loads the loader, a named stage of its boot chain. Heisenbug fits."},"U-Boot": {"member": true, "tier_ok": true, "why": "Embedded boot loader, named in scope. Off-by-one fits: it is the best-known embedded loader."},"GRUB Legacy": {"member": true, "tier_ok": true, "why": "Named GRUB 1 loader in the scope's sub-kinds. Memory leak fits: people who ran it know it."},"Gujin": {"member": true, "tier_ok": true, "why": "Real open-source x86 boot loader. Heisenbug fits."},"MCUboot": {"member": true, "tier_ok": true, "why": "Real bootloader for microcontrollers (Zephyr and similar). Race condition fits: specialist knowledge."},"ZFSBootMenu": {"member": true, "tier_ok": true, "why": "Real bootloader for ZFS root systems. Race condition fits."},"rEFInd": {"member": true, "tier_ok": false, "why": "Named boot manager in the scope's sub-kinds. Heisenbug (deep internals only) is too deep for a Linux-familiar UEFI manager; race or npe would fit better. The scope's example tier conflicts with this."},"pygrub": {"member": true, "tier_ok": true, "why": "Xen's Python loader that reads a guest's GRUB config and loads its kernel. It is a loader by the In rule; the scope's config-file exclusion does not apply. Heisenbug fits."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py bootloader score  [0s, exit 0]
+bootloader: precision 95% (19/20), tier ok 18/20
+

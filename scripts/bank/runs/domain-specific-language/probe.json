@@ -1,0 +1,493 @@
+[
+ {
+  "name": "SQL",
+  "aliases": [
+   "Structured Query Language"
+  ],
+  "sub_kind": "query",
+  "depth": "common"
+ },
+ {
+  "name": "HTML",
+  "aliases": [
+   "HyperText Markup Language"
+  ],
+  "sub_kind": "markup and document",
+  "depth": "common"
+ },
+ {
+  "name": "Make",
+  "aliases": [
+   "Makefile",
+   "GNU Make",
+   "make syntax"
+  ],
+  "sub_kind": "build and make",
+  "depth": "common"
+ },
+ {
+  "name": "Regex",
+  "aliases": [
+   "regular expressions",
+   "RegExp",
+   "regexp"
+  ],
+  "sub_kind": "pattern and text",
+  "depth": "common"
+ },
+ {
+  "name": "Markdown",
+  "aliases": [
+   "MD"
+  ],
+  "sub_kind": "markup and document",
+  "depth": "common"
+ },
+ {
+  "name": "LaTeX",
+  "aliases": [
+   "Latex"
+  ],
+  "sub_kind": "markup and document",
+  "depth": "common"
+ },
+ {
+  "name": "Verilog",
+  "aliases": [
+   "Verilog HDL"
+  ],
+  "sub_kind": "hardware description",
+  "depth": "common"
+ },
+ {
+  "name": "VHDL",
+  "aliases": [
+   "VHSIC HDL"
+  ],
+  "sub_kind": "hardware description",
+  "depth": "common"
+ },
+ {
+  "name": "GraphQL",
+  "aliases": [
+   "GraphQL query language"
+  ],
+  "sub_kind": "query",
+  "depth": "common"
+ },
+ {
+  "name": "PostScript",
+  "aliases": [
+   "PS",
+   "Adobe PostScript"
+  ],
+  "sub_kind": "graphics and shading",
+  "depth": "common"
+ },
+ {
+  "name": "sed",
+  "aliases": [
+   "stream editor",
+   "GNU sed"
+  ],
+  "sub_kind": "pattern and text",
+  "depth": "common"
+ },
+ {
+  "name": "awk",
+  "aliases": [
+   "AWK",
+   "gawk"
+  ],
+  "sub_kind": "pattern and text",
+  "depth": "common"
+ },
+ {
+  "name": "Terraform",
+  "aliases": [
+   "HCL",
+   "HashiCorp Configuration Language",
+   "Terraform HCL"
+  ],
+  "sub_kind": "configuration and infrastructure",
+  "depth": "common"
+ },
+ {
+  "name": "Puppet",
+  "aliases": [
+   "Puppet DSL",
+   "Puppet manifests"
+  ],
+  "sub_kind": "configuration and infrastructure",
+  "depth": "common"
+ },
+ {
+  "name": "CMake",
+  "aliases": [
+   "CMake language",
+   "CMake scripting"
+  ],
+  "sub_kind": "build and make",
+  "depth": "common"
+ },
+ {
+  "name": "SystemVerilog",
+  "aliases": [
+   "SV"
+  ],
+  "sub_kind": "hardware description",
+  "depth": "mid"
+ },
+ {
+  "name": "Chisel",
+  "aliases": [
+   "Constructing Hardware in a Scala Embedded Language"
+  ],
+  "sub_kind": "hardware description",
+  "depth": "mid"
+ },
+ {
+  "name": "SPARQL",
+  "aliases": [
+   "SPARQL Protocol and RDF Query Language"
+  ],
+  "sub_kind": "query",
+  "depth": "mid"
+ },
+ {
+  "name": "Cypher",
+  "aliases": [
+   "openCypher"
+  ],
+  "sub_kind": "query",
+  "depth": "mid"
+ },
+ {
+  "name": "LINQ",
+  "aliases": [
+   "Language Integrated Query"
+  ],
+  "sub_kind": "query",
+  "depth": "mid"
+ },
+ {
+  "name": "XPath",
+  "aliases": [
+   "XML Path Language"
+  ],
+  "sub_kind": "query",
+  "depth": "mid"
+ },
+ {
+  "name": "reStructuredText",
+  "aliases": [
+   "reST",
+   "RST"
+  ],
+  "sub_kind": "markup and document",
+  "depth": "mid"
+ },
+ {
+  "name": "Ninja",
+  "aliases": [
+   "ninja build file",
+   "ninja-build"
+  ],
+  "sub_kind": "build and make",
+  "depth": "mid"
+ },
+ {
+  "name": "Meson",
+  "aliases": [
+   "Meson build"
+  ],
+  "sub_kind": "build and make",
+  "depth": "mid"
+ },
+ {
+  "name": "Starlark",
+  "aliases": [
+   "Bazel Starlark"
+  ],
+  "sub_kind": "build and make",
+  "depth": "mid"
+ },
+ {
+  "name": "Ansible",
+  "aliases": [
+   "Ansible playbooks"
+  ],
+  "sub_kind": "configuration and infrastructure",
+  "depth": "mid"
+ },
+ {
+  "name": "Nix",
+  "aliases": [
+   "Nix expression language",
+   "Nix language"
+  ],
+  "sub_kind": "configuration and infrastructure",
+  "depth": "mid"
+ },
+ {
+  "name": "Gherkin",
+  "aliases": [
+   "Cucumber Gherkin"
+  ],
+  "sub_kind": "pattern and text",
+  "depth": "mid"
+ },
+ {
+  "name": "Wolfram Language",
+  "aliases": [
+   "Mathematica",
+   "WL"
+  ],
+  "sub_kind": "mathematics and modelling",
+  "depth": "mid"
+ },
+ {
+  "name": "GLSL",
+  "aliases": [
+   "OpenGL Shading Language"
+  ],
+  "sub_kind": "graphics and shading",
+  "depth": "mid"
+ },
+ {
+  "name": "HLSL",
+  "aliases": [
+   "High Level Shading Language"
+  ],
+  "sub_kind": "graphics and shading",
+  "depth": "mid"
+ },
+ {
+  "name": "QML",
+  "aliases": [
+   "Qt QML"
+  ],
+  "sub_kind": "reactive and UI",
+  "depth": "mid"
+ },
+ {
+  "name": "JSX",
+  "aliases": [
+   "JSX syntax"
+  ],
+  "sub_kind": "reactive and UI",
+  "depth": "mid"
+ },
+ {
+  "name": "XAML",
+  "aliases": [
+   "Extensible Application Markup Language"
+  ],
+  "sub_kind": "reactive and UI",
+  "depth": "mid"
+ },
+ {
+  "name": "Tcl",
+  "aliases": [
+   "Tool Command Language"
+  ],
+  "sub_kind": "hardware and scripting embedded in tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Bluespec",
+  "aliases": [
+   "BSV",
+   "Bluespec SystemVerilog"
+  ],
+  "sub_kind": "hardware description",
+  "depth": "deep"
+ },
+ {
+  "name": "nML",
+  "aliases": [
+   "nML processor description"
+  ],
+  "sub_kind": "hardware description",
+  "depth": "deep"
+ },
+ {
+  "name": "XQuery",
+  "aliases": [
+   "XML Query"
+  ],
+  "sub_kind": "query",
+  "depth": "deep"
+ },
+ {
+  "name": "Datalog",
+  "aliases": [
+   "Datalog rules"
+  ],
+  "sub_kind": "query",
+  "depth": "deep"
+ },
+ {
+  "name": "troff",
+  "aliases": [
+   "groff macros",
+   "nroff"
+  ],
+  "sub_kind": "markup and document",
+  "depth": "deep"
+ },
+ {
+  "name": "DocBook",
+  "aliases": [
+   "DocBook XML"
+  ],
+  "sub_kind": "markup and document",
+  "depth": "deep"
+ },
+ {
+  "name": "SCons",
+  "aliases": [
+   "SCons Python build"
+  ],
+  "sub_kind": "build and make",
+  "depth": "deep"
+ },
+ {
+  "name": "Dhall",
+  "aliases": [],
+  "sub_kind": "configuration and infrastructure",
+  "depth": "deep"
+ },
+ {
+  "name": "Jsonnet",
+  "aliases": [
+   "Jsonnet language"
+  ],
+  "sub_kind": "configuration and infrastructure",
+  "depth": "deep"
+ },
+ {
+  "name": "CUE",
+  "aliases": [
+   "CUE language"
+  ],
+  "sub_kind": "configuration and infrastructure",
+  "depth": "deep"
+ },
+ {
+  "name": "ABNF",
+  "aliases": [
+   "Augmented Backus-Naur Form"
+  ],
+  "sub_kind": "pattern and text",
+  "depth": "deep"
+ },
+ {
+  "name": "EBNF",
+  "aliases": [
+   "Extended Backus-Naur Form"
+  ],
+  "sub_kind": "pattern and text",
+  "depth": "deep"
+ },
+ {
+  "name": "PEG",
+  "aliases": [
+   "Parsing Expression Grammar"
+  ],
+  "sub_kind": "pattern and text",
+  "depth": "deep"
+ },
+ {
+  "name": "AMPL",
+  "aliases": [
+   "A Mathematical Programming Language"
+  ],
+  "sub_kind": "mathematics and modelling",
+  "depth": "deep"
+ },
+ {
+  "name": "GAMS",
+  "aliases": [
+   "General Algebraic Modeling System"
+  ],
+  "sub_kind": "mathematics and modelling",
+  "depth": "deep"
+ },
+ {
+  "name": "Modelica",
+  "aliases": [],
+  "sub_kind": "mathematics and modelling",
+  "depth": "deep"
+ },
+ {
+  "name": "Z notation",
+  "aliases": [
+   "Z specification language"
+  ],
+  "sub_kind": "mathematics and modelling",
+  "depth": "deep"
+ },
+ {
+  "name": "TLA+",
+  "aliases": [
+   "TLA plus",
+   "TLA"
+  ],
+  "sub_kind": "mathematics and modelling",
+  "depth": "deep"
+ },
+ {
+  "name": "Alloy",
+  "aliases": [
+   "Alloy Analyzer language"
+  ],
+  "sub_kind": "mathematics and modelling",
+  "depth": "deep"
+ },
+ {
+  "name": "Metal Shading Language",
+  "aliases": [
+   "MSL"
+  ],
+  "sub_kind": "graphics and shading",
+  "depth": "deep"
+ },
+ {
+  "name": "RenderMan Shading Language",
+  "aliases": [
+   "RSL"
+  ],
+  "sub_kind": "graphics and shading",
+  "depth": "deep"
+ },
+ {
+  "name": "SVG path data",
+  "aliases": [
+   "SVG path syntax",
+   "SVG path"
+  ],
+  "sub_kind": "graphics and shading",
+  "depth": "deep"
+ },
+ {
+  "name": "Lustre",
+  "aliases": [],
+  "sub_kind": "reactive and UI",
+  "depth": "deep"
+ },
+ {
+  "name": "Esterel",
+  "aliases": [],
+  "sub_kind": "reactive and UI",
+  "depth": "deep"
+ },
+ {
+  "name": "VCL",
+  "aliases": [
+   "Varnish Configuration Language"
+  ],
+  "sub_kind": "hardware and scripting embedded in tools",
+  "depth": "deep"
+ }
+]

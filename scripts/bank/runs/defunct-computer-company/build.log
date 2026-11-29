@@ -202,3 +202,50 @@ RuntimeError: wiki source 'Category:ICL workstations' has only 4 articles: not a
   defunct-computer-company: batch-01.b: 281 kept
 
 PIPELINE FAILED: filter pass failed: batch-01.a: gemini failed after 2 attempts: gemini exited 1: [14:36:45] You've hit your 5-hour limit · resets 3:10pm (America/Chicago) · out of usage credits
+
+== pipeline defunct-computer-company: scripts/bank/pipeline.py defunct-computer-company
+[defunct-computer-company] plan: done (skipped)
+[defunct-computer-company] harvest: done (skipped)
+[defunct-computer-company] filter: running...
+  defunct-computer-company: batch-00.b: reused
+  defunct-computer-company: batch-00.a: reused
+  defunct-computer-company: batch-02.a: reused
+  defunct-computer-company: batch-01.b: reused
+  defunct-computer-company: batch-02.b: reused
+
+PIPELINE FAILED: filter pass failed: batch-01.a: gemini failed after 2 attempts: gemini exited 1: [14:37:24] You've hit your 5-hour limit · resets 3:10pm (America/Chicago) · out of usage credits
+!! defunct-computer-company: Claude usage limit; waiting until 15:10 (+2 min) for the reset
+
+== pipeline defunct-computer-company: scripts/bank/pipeline.py defunct-computer-company
+[defunct-computer-company] plan: done (skipped)
+[defunct-computer-company] harvest: done (skipped)
+[defunct-computer-company] filter: running...
+  defunct-computer-company: batch-00.a: reused
+  defunct-computer-company: batch-00.b: reused
+  defunct-computer-company: batch-01.b: reused
+  defunct-computer-company: batch-02.a: reused
+  defunct-computer-company: batch-02.b: reused
+  defunct-computer-company: batch-01.a: 410 kept
+[defunct-computer-company] filter: done in 346s
+[defunct-computer-company] compare: running...
+[defunct-computer-company] compare: done in 0s
+[defunct-computer-company] escalate: running...
+[defunct-computer-company] escalate: done in 235s
+[defunct-computer-company] merge: running...
+[defunct-computer-company] merge: done in 13s
+[defunct-computer-company] obvious: running...
+[defunct-computer-company] obvious: done in 46s
+[defunct-computer-company] recall: running...
+[defunct-computer-company] recall: done in 55s
+[defunct-computer-company] dupes: running...
+[defunct-computer-company] dupes: done in 0s
+[defunct-computer-company] links: running...
+[defunct-computer-company] links: done in 168s
+[defunct-computer-company] precision: running...
+[defunct-computer-company] precision: done in 27s
+[defunct-computer-company] report: running...
+[defunct-computer-company] report: done in 0s
+[defunct-computer-company] COMPLETE (still status: draft). Report: bank/reports/defunct-computer-company.md
+[defunct-computer-company] NEEDS A LOOK: scripts/bank/plans/defunct-computer-company.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[defunct-computer-company] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Foonly; Cyrix, Inmos, Acorn Computers): the owner vets them
+[defunct-computer-company] NEEDS A LOOK: scripts/bank/obvious-draft/defunct-computer-company.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

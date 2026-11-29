@@ -1,0 +1,191 @@
+{
+ "version-control-system": [
+  {
+   "name": "git",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Subversion",
+   "aliases": [
+    "svn",
+    "Apache Subversion"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mercurial",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CVS",
+   "aliases": [
+    "Concurrent Versions System"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Perforce",
+   "aliases": [
+    "Helix Core"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Fossil",
+   "aliases": [
+    "Fossil (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Darcs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bazaar",
+   "aliases": [
+    "GNU Bazaar",
+    "Breezy",
+    "bzr"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Monotone",
+   "aliases": [
+    "Monotone (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pijul",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BitKeeper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RCS",
+   "aliases": [
+    "Revision Control System"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SCCS",
+   "aliases": [
+    "Source Code Control System"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GNU arch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vesta",
+   "aliases": [
+    "Vesta (software configuration management)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PVCS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Visual SourceSafe",
+   "aliases": [
+    "Microsoft Visual SourceSafe",
+    "VSS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "StarTeam",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ClearCase",
+   "aliases": [
+    "IBM DevOps Code ClearCase"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Surround SCM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Unity Version Control",
+   "aliases": [
+    "Plastic SCM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Librarian",
+   "aliases": [
+    "The Librarian (version control system)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Panvalet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QVCS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dimensions CM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IC Manage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Delta",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sun WorkShop TeamWare",
+   "aliases": [
+    "TeamWare"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CA Harvest Software Change Manager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Piper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CVSNT",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ]
+}

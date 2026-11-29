@@ -1,0 +1,13 @@
+--- gemini via claude:claude-haiku-5-5 call, 100s, exit 0, prompt 4154 chars, stdout 1783 chars
+t twice, once from each batch, so there are 35 unique names.
+
+- **Low confidence (go to the Inbox):** `miniserve` and `uWSGI`. miniserve is a one-command static file server, close to the dev-only launchers the scope rules out. uWSGI is in the scope's gateway list, but I could not confirm its docs call it a server.
+- **Dropped:** none. Every name is a real HTTP server, and the scope's In/Out rulings allow each one. Pass b dropped 23 items that pass a kept, so the disagreement is mostly one-sided.
+- **Aliases:** `NGINX Unit` keeps `freeunit` (a FreeBSD port directory name). I dropped `Unit` (a common English word) and `nginx-unit` (it normalizes to the same name). `resolved-aliases.json` is `{}`, since no dispute adds an alias to an existing bank answer.
+
+**Things to check:**
+- **Stale evidence labels.** Fourteen items are labelled `memory (no source)`, but their names appear in batch-01's Wikipedia and Repology lists. `disputed.json` also tags them `batch-00`, which has no such lists. I cited the real lines in each `why`.
+- **Unsourced names.** Seven names appear in no batch line: Netscape Enterprise Server, Monkey HTTP Server, OpenLiteSpeed, Abyss, Savant, Kestrel and Undertow. I kept them on memory evidence, which the filter rules allow for real products. A person should confirm them, since no mined source backs them.
+- **Plain-word names.** Savant and Warp are ordinary English words. A player who types "savant" or "warp" gets the deep-tier answer, so these may want review.
+
+

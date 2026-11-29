@@ -1,0 +1,371 @@
+{
+ "id": "elf-section",
+ "prompt": "Name an ELF section",
+ "accepts": "Any section name defined in the ELF specification, the System V gABI, or a toolchain or ABI extension for ELF object files.",
+ "answers": [
+  {
+   "name": ".text",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": ".data",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": ".bss",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": ".rodata",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": ".dynamic",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": ".linker-options",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": ".deplibs",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": ".got",
+   "aliases": [
+    "global offset table",
+    "got section"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".plt",
+   "aliases": [
+    "procedure linkage table"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".symtab",
+   "aliases": [
+    "symbol table"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".init_array",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".eh_frame",
+   "aliases": [
+    "exception frame"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".strtab",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".interp",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".init",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".fini",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".dynsym",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".fini_array",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": ".debug_info",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".shstrtab",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".comment",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".dynstr",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".rela.dyn",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".rela.plt",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".got.plt",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".hash",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".eh_frame_hdr",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".debug_line",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".note.gnu.build-id",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".debug_str",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".rela.text",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".debug_abbrev",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".debug_ranges",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": ".llvm_stackmaps",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".stack_sizes",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".ARM.attributes",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".gnu.version",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".gnu.version_r",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".tdata",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".tbss",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".note.GNU-stack",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".note.gnu.property",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".rel.dyn",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".rel.plt",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".plt.got",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".stab",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".debug_frame",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".gcc_except_table",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".ctors",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".dtors",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".note.ABI-tag",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".gnu_debuglink",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": ".BTF",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".llvm_faultmaps",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".llvm.callgraph",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".gnu.hash",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".note.stapsdt",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".stapsdt.base",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".gnu_debugaltlink",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".rodata.str1.1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".debug_aranges",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".tm_clone_table",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "__ksymtab",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "__param",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "__ex_table",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".modinfo",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".init.text",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".note.Linux",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".data..percpu",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".gnu.linkonce.this_module",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": ".BTF_ids",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

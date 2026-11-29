@@ -1,0 +1,954 @@
+{
+ "computational-model": [
+  {
+   "name": "Turing machine",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "'Turing machine' (Models of computation)",
+   "why": "canonical textbook model"
+  },
+  {
+   "name": "finite automaton",
+   "aliases": [
+    "finite-state machine"
+   ],
+   "judge": "off-by-one",
+   "evidence": "'Finite-state machine' (Automata)",
+   "why": "canonical; FSM is a synonym"
+  },
+  {
+   "name": "lambda calculus",
+   "aliases": [
+    "λ-calculus"
+   ],
+   "judge": "off-by-one",
+   "evidence": "'Lambda calculus' (Logical calculi)",
+   "why": "canonical calculus"
+  },
+  {
+   "name": "Petri net",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "'Petri net' (Models of computation)",
+   "why": "canonical concurrency model"
+  },
+  {
+   "name": "Game of Life",
+   "aliases": [
+    "Conway's Game of Life"
+   ],
+   "judge": "off-by-one",
+   "evidence": "'Conway's Game of Life' (Cellular automata)",
+   "why": "famous named cellular automaton"
+  },
+  {
+   "name": "deterministic finite automaton",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "'Deterministic finite automaton' (src/llvm)",
+   "why": "named automaton variant"
+  },
+  {
+   "name": "nondeterministic finite automaton",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "'Nondeterministic finite automaton' (Automata)",
+   "why": "named automaton variant"
+  },
+  {
+   "name": "pushdown automaton",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "'Pushdown automaton' (Automata)",
+   "why": "standard Chomsky-hierarchy model"
+  },
+  {
+   "name": "cellular automaton",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "'Cellular automaton' (Automata)",
+   "why": "standard named model"
+  },
+  {
+   "name": "random-access machine",
+   "aliases": [
+    "RAM model"
+   ],
+   "judge": "npe",
+   "evidence": "'Random-access machine' (Models of computation)",
+   "why": "standard algorithm-analysis model"
+  },
+  {
+   "name": "register machine",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "'Register machine' (Models of computation)",
+   "why": "textbook machine model"
+  },
+  {
+   "name": "Kahn process network",
+   "aliases": [
+    "Kahn process networks"
+   ],
+   "judge": "npe",
+   "evidence": "'Kahn process networks' (Models of computation)",
+   "why": "named dataflow model"
+  },
+  {
+   "name": "typed lambda calculus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "'Typed lambda calculus' (Logical calculi)",
+   "why": "named calculus family"
+  },
+  {
+   "name": "deterministic pushdown automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Deterministic pushdown automaton' (Automata)",
+   "why": "named variant, specialist use"
+  },
+  {
+   "name": "linear bounded automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Linear bounded automaton' (Models of computation)",
+   "why": "named automaton, deep theory"
+  },
+  {
+   "name": "elementary cellular automaton",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Elementary cellular automaton' (Automata)",
+   "why": "named CA class"
+  },
+  {
+   "name": "stochastic cellular automaton",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Stochastic cellular automaton' (Cellular automata)",
+   "why": "named CA variant"
+  },
+  {
+   "name": "quantum cellular automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Quantum cellular automaton' (Cellular automata)",
+   "why": "named quantum model"
+  },
+  {
+   "name": "quantum dot cellular automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Quantum dot cellular automaton' (Cellular automata)",
+   "why": "named CA model, specialist field"
+  },
+  {
+   "name": "reversible cellular automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Reversible cellular automaton' (Cellular automata)",
+   "why": "named reversible CA"
+  },
+  {
+   "name": "asynchronous cellular automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Asynchronous cellular automaton' (Cellular automata)",
+   "why": "named CA variant"
+  },
+  {
+   "name": "von Neumann cellular automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Von Neumann cellular automaton' (Cellular automata)",
+   "why": "historical named CA"
+  },
+  {
+   "name": "Abelian sandpile model",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Abelian sandpile model' (Cellular automata)",
+   "why": "named physics-computation model"
+  },
+  {
+   "name": "Ulam–Warburton automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Ulam–Warburton automaton' (Cellular automata)",
+   "why": "named CA, niche"
+  },
+  {
+   "name": "lattice gas automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Lattice gas automaton' (Automata)",
+   "why": "named physics CA model"
+  },
+  {
+   "name": "Wireworld",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Wireworld' (Cellular automata)",
+   "why": "named CA, niche"
+  },
+  {
+   "name": "Turmite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Turmite' (Automata)",
+   "why": "named generalised Turing machine"
+  },
+  {
+   "name": "Mealy machine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Mealy machine' (Automata)",
+   "why": "named transducer model"
+  },
+  {
+   "name": "Moore machine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Moore machine' (Automata)",
+   "why": "named transducer model"
+  },
+  {
+   "name": "finite-state transducer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Finite-state transducer' (Automata)",
+   "why": "named automaton with output"
+  },
+  {
+   "name": "Büchi automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Büchi automaton' (Automata)",
+   "why": "named ω-automaton"
+  },
+  {
+   "name": "tree automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Tree automaton' (Automata)",
+   "why": "named automaton on trees"
+  },
+  {
+   "name": "tree-walking automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Tree-walking automaton' (Automata)",
+   "why": "named tree automaton variant"
+  },
+  {
+   "name": "tree stack automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Tree stack automaton' (Automata)",
+   "why": "named niche automaton"
+  },
+  {
+   "name": "infinite-tree automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Infinite-tree automaton' (Automata)",
+   "why": "named niche automaton"
+  },
+  {
+   "name": "alternating tree automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Alternating tree automata' (Automata)",
+   "why": "named niche automaton"
+  },
+  {
+   "name": "alternating finite automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Alternating finite automaton' (Automata)",
+   "why": "named automaton variant"
+  },
+  {
+   "name": "alternating Turing machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Alternating Turing machine' (Models of computation)",
+   "why": "named variant, scope-listed"
+  },
+  {
+   "name": "nondeterministic Turing machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Nondeterministic Turing machine' (Automata)",
+   "why": "named variant, scope-listed"
+  },
+  {
+   "name": "multitape Turing machine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Multitape Turing machine' (Automata)",
+   "why": "named textbook variant"
+  },
+  {
+   "name": "multi-track Turing machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Multi-track Turing machine' (Automata)",
+   "why": "named variant, deep theory"
+  },
+  {
+   "name": "universal Turing machine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Universal Turing machine' (Automata)",
+   "why": "named textbook notion"
+  },
+  {
+   "name": "oracle machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Oracle machine' (Automata)",
+   "why": "named model, complexity theory"
+  },
+  {
+   "name": "probabilistic Turing machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Probabilistic Turing machine' (Automata)",
+   "why": "named randomised variant"
+  },
+  {
+   "name": "quantum Turing machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Quantum Turing machine' (Models of computation)",
+   "why": "named quantum model"
+  },
+  {
+   "name": "symmetric Turing machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Symmetric Turing machine' (Automata)",
+   "why": "named niche variant"
+  },
+  {
+   "name": "unambiguous Turing machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Unambiguous Turing machine' (Automata)",
+   "why": "named niche variant"
+  },
+  {
+   "name": "read-only Turing machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Read-only Turing machine' (Automata)",
+   "why": "named space-bounded variant"
+  },
+  {
+   "name": "random-access Turing machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Random-access Turing machine' (Automata)",
+   "why": "named hybrid model"
+  },
+  {
+   "name": "Post–Turing machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Post–Turing machine' (Automata)",
+   "why": "named tape-machine model"
+  },
+  {
+   "name": "Zeno machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Zeno machine' (Automata)",
+   "why": "named hypercomputation model"
+  },
+  {
+   "name": "Wang B-machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Wang B-machine' (Models of computation)",
+   "why": "named niche machine"
+  },
+  {
+   "name": "word RAM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Word RAM' (Models of computation)",
+   "why": "named algorithm-analysis model"
+  },
+  {
+   "name": "parallel RAM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Parallel RAM' (Models of computation)",
+   "why": "named parallel model"
+  },
+  {
+   "name": "random-access stored-program machine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Random-access stored-program machine' (Models)",
+   "why": "named RAM variant"
+  },
+  {
+   "name": "counter machine",
+   "aliases": [
+    "Counter-machine model"
+   ],
+   "judge": "heisenbug",
+   "evidence": "'Counter machine' (Models of computation)",
+   "why": "named counter model"
+  },
+  {
+   "name": "pointer machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Pointer machine' (Models of computation)",
+   "why": "named pointer model, deep theory"
+  },
+  {
+   "name": "Blum–Shub–Smale machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Blum–Shub–Smale machine' (Models of computation)",
+   "why": "named real-number model"
+  },
+  {
+   "name": "LogP machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'LogP machine' (Models of computation)",
+   "why": "named parallel cost model"
+  },
+  {
+   "name": "cell-probe model",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Cell-probe model' (Models of computation)",
+   "why": "named lower-bound model"
+  },
+  {
+   "name": "transdichotomous model",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Transdichotomous model' (Models of computation)",
+   "why": "named word-size model"
+  },
+  {
+   "name": "decision tree model",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Decision tree model' (Models of computation)",
+   "why": "named complexity model"
+  },
+  {
+   "name": "abstract state machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Abstract state machine' (Models of computation)",
+   "why": "named Gurevich model"
+  },
+  {
+   "name": "queue automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Queue automaton' (Automata)",
+   "why": "named automaton, deep theory"
+  },
+  {
+   "name": "pebble automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Pebble automaton' (Automata)",
+   "why": "named niche automaton"
+  },
+  {
+   "name": "mobile automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Mobile automaton' (Automata)",
+   "why": "named niche automaton"
+  },
+  {
+   "name": "hybrid automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Hybrid automaton' (Automata)",
+   "why": "named cyber-physical model"
+  },
+  {
+   "name": "timed automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Timed automaton' (Automata)",
+   "why": "named real-time model"
+  },
+  {
+   "name": "constraint automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Constraint automaton' (Automata)",
+   "why": "named Reo model"
+  },
+  {
+   "name": "communicating finite-state machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Communicating finite-state machine' (Models)",
+   "why": "named concurrency model"
+  },
+  {
+   "name": "two-way finite automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Two-way finite automaton' (Automata)",
+   "why": "named automaton variant"
+  },
+  {
+   "name": "weighted automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Weighted automaton' (Automata)",
+   "why": "named automaton, specialist use"
+  },
+  {
+   "name": "probabilistic automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Probabilistic automaton' (Automata)",
+   "why": "named randomised automaton"
+  },
+  {
+   "name": "quantum finite automaton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Quantum finite automaton' (Automata)",
+   "why": "named quantum automaton"
+  },
+  {
+   "name": "nested stack automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Nested stack automaton' (Automata)",
+   "why": "named niche automaton"
+  },
+  {
+   "name": "embedded pushdown automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Embedded pushdown automaton' (Automata)",
+   "why": "named niche automaton"
+  },
+  {
+   "name": "thread automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Thread automaton' (Automata)",
+   "why": "named concurrency automaton"
+  },
+  {
+   "name": "semiautomaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Semiautomaton' (Automata)",
+   "why": "named algebraic model"
+  },
+  {
+   "name": "Post canonical system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Post canonical system' (Models of computation)",
+   "why": "named rewriting model"
+  },
+  {
+   "name": "tag system",
+   "aliases": [
+    "Post tag system"
+   ],
+   "judge": "heisenbug",
+   "evidence": "'Tag system' (Models of computation)",
+   "why": "Post's named rewriting model"
+  },
+  {
+   "name": "Markov algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Markov algorithm' (Models of computation)",
+   "why": "named string-rewriting model"
+  },
+  {
+   "name": "X-machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'X-machine' (Models of computation)",
+   "why": "named testing model"
+  },
+  {
+   "name": "actor model",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Actor model' (Actor model category)",
+   "why": "named concurrency model, scope-listed"
+  },
+  {
+   "name": "process calculus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Process calculus' (Process calculi)",
+   "why": "named calculus family"
+  },
+  {
+   "name": "communicating sequential processes",
+   "aliases": [
+    "CSP"
+   ],
+   "judge": "race",
+   "evidence": "'Communicating sequential processes' (Process calculi)",
+   "why": "named process calculus, scope-listed"
+  },
+  {
+   "name": "calculus of communicating systems",
+   "aliases": [
+    "CCS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "'Calculus of communicating systems' (Process calculi)",
+   "why": "named process calculus"
+  },
+  {
+   "name": "π-calculus",
+   "aliases": [
+    "pi-calculus",
+    "Π-calculus"
+   ],
+   "judge": "leak",
+   "evidence": "'Π-calculus' (Process calculi)",
+   "why": "named process calculus, scope-listed"
+  },
+  {
+   "name": "join-calculus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Join-calculus' (Logical calculi)",
+   "why": "named concurrency calculus"
+  },
+  {
+   "name": "ambient calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Ambient calculus' (Process calculi)",
+   "why": "named mobility calculus"
+  },
+  {
+   "name": "algebra of communicating processes",
+   "aliases": [
+    "ACP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "'Algebra of communicating processes' (Process calculi)",
+   "why": "named process algebra"
+  },
+  {
+   "name": "calculus of broadcasting systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Calculus of broadcasting systems' (Process calculi)",
+   "why": "named process calculus"
+  },
+  {
+   "name": "pattern calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Pattern calculus' (Logical calculi)",
+   "why": "named niche calculus"
+  },
+  {
+   "name": "simply typed lambda calculus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Simply typed lambda calculus' (Logical calculi)",
+   "why": "named typed calculus"
+  },
+  {
+   "name": "calculus of constructions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Calculus of constructions' (Logical calculi)",
+   "why": "named type theory"
+  },
+  {
+   "name": "combinatory logic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Combinatory logic' (Logical calculi)",
+   "why": "named calculus, deep theory"
+  },
+  {
+   "name": "SKI combinator calculus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'SKI combinator calculus' (Logical calculi)",
+   "why": "named combinator calculus"
+  },
+  {
+   "name": "Krivine machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Krivine machine' (Models of computation)",
+   "why": "named abstract machine"
+  },
+  {
+   "name": "SECD machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'SECD machine' (Models of computation)",
+   "why": "named abstract machine"
+  },
+  {
+   "name": "CEK machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'CEK Machine' (Models of computation)",
+   "why": "named abstract machine"
+  },
+  {
+   "name": "categorical abstract machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Categorical abstract machine' (Models)",
+   "why": "named abstract machine"
+  },
+  {
+   "name": "Warren Abstract Machine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Warren Abstract Machine' (Models of computation)",
+   "why": "named abstract machine"
+  },
+  {
+   "name": "graph reduction machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Graph reduction machine' (Models of computation)",
+   "why": "named reduction model"
+  },
+  {
+   "name": "interaction nets",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Interaction nets' (Models of computation)",
+   "why": "named graph-rewriting model"
+  },
+  {
+   "name": "P system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'P system' (Models of computation)",
+   "why": "named membrane computing model"
+  },
+  {
+   "name": "quantum circuit",
+   "aliases": [
+    "quantum circuit model"
+   ],
+   "judge": "race",
+   "evidence": "'Quantum circuit' (Models of computation)",
+   "why": "named quantum model"
+  },
+  {
+   "name": "one-way quantum computer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'One-way quantum computer' (Models of computation)",
+   "why": "named measurement-based model"
+  },
+  {
+   "name": "adiabatic quantum computation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Adiabatic quantum computation' (Models of computation)",
+   "why": "named quantum model"
+  },
+  {
+   "name": "Hamiltonian quantum computation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Hamiltonian quantum computation' (Models)",
+   "why": "named quantum model"
+  },
+  {
+   "name": "billiard-ball computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Billiard-ball computer' (Models of computation)",
+   "why": "named reversible model"
+  },
+  {
+   "name": "bulk synchronous parallel",
+   "aliases": [
+    "BSP"
+   ],
+   "judge": "leak",
+   "evidence": "'Bulk synchronous parallel' (Models of computation)",
+   "why": "named parallel model, scope-listed"
+  },
+  {
+   "name": "signal transition graph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Signal transition graphs' (Automata)",
+   "why": "named asynchronous model"
+  },
+  {
+   "name": "channel system",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Channel system (computer science)' (Models)",
+   "why": "named concurrency model"
+  },
+  {
+   "name": "coloured Petri net",
+   "aliases": [
+    "colored Petri net"
+   ],
+   "judge": "leak",
+   "evidence": "'Coloured Petri net' (Models of computation)",
+   "why": "named Petri net variant"
+  },
+  {
+   "name": "stochastic Petri net",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Stochastic Petri net' (Models of computation)",
+   "why": "named Petri net variant"
+  },
+  {
+   "name": "well-formed Petri net",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Well-formed Petri net' (Models of computation)",
+   "why": "named Petri net variant"
+  },
+  {
+   "name": "algebraic Petri net",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Algebraic Petri net' (Models of computation)",
+   "why": "named Petri net variant"
+  },
+  {
+   "name": "marked graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Marked graph' (Models of computation)",
+   "why": "named Petri net subclass"
+  },
+  {
+   "name": "vector addition system",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "'Vector addition system' (Models of computation)",
+   "why": "named counter-based model"
+  },
+  {
+   "name": "well-structured transition system",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Well-structured transition system' (Automata)",
+   "why": "named verification model"
+  },
+  {
+   "name": "nets within nets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Nets within nets' (Models of computation)",
+   "why": "named nested Petri model"
+  },
+  {
+   "name": "augmented transition network",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'Augmented transition network' (Models of computation)",
+   "why": "named parsing model"
+  },
+  {
+   "name": "temporal process language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Temporal Process Language' (Process calculi)",
+   "why": "named process calculus"
+  },
+  {
+   "name": "PEPA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'PEPA' (Process calculi)",
+   "why": "named stochastic process algebra"
+  },
+  {
+   "name": "API-Calculus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'API-Calculus' (Process calculi)",
+   "why": "named process calculus"
+  },
+  {
+   "name": "calculus of structures",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Calculus of structures' (Logical calculi)",
+   "why": "named deep-inference calculus"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Turmite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Turmite' (Automata)",
+   "why": "sounds obscure, widely named"
+  },
+  {
+   "name": "Zeno machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Zeno machine' (Automata)",
+   "why": "sounds obscure, widely named"
+  },
+  {
+   "name": "billiard-ball computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Billiard-ball computer' (Models of computation)",
+   "why": "sounds clever, well-known puzzle"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Wang B-machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Wang B-machine' (Models of computation)",
+   "why": "obscure and delightful"
+  },
+  {
+   "name": "Krivine machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Krivine machine' (Models of computation)",
+   "why": "obscure abstract machine"
+  },
+  {
+   "name": "mobile automaton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'Mobile automaton' (Automata)",
+   "why": "obscure automaton"
+  }
+ ]
+}

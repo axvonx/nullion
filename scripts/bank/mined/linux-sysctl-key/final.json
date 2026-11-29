@@ -1,0 +1,247 @@
+{
+ "linux-sysctl-key": [
+  {
+   "name": "kernel.pid_max",
+   "aliases": [
+    "/proc/sys/kernel/pid_max"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "kernel.hung_task_panic",
+   "aliases": [
+    "/proc/sys/kernel/hung_task_panic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kernel.softlockup_panic",
+   "aliases": [
+    "/proc/sys/kernel/softlockup_panic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kernel.hardlockup_panic",
+   "aliases": [
+    "/proc/sys/kernel/hardlockup_panic"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "kernel.sched_util_clamp_max",
+   "aliases": [
+    "/proc/sys/kernel/sched_util_clamp_max"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vm.dirty_ratio",
+   "aliases": [
+    "/proc/sys/vm/dirty_ratio"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "vm.dirty_background_ratio",
+   "aliases": [
+    "/proc/sys/vm/dirty_background_ratio"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "vm.overcommit_ratio",
+   "aliases": [
+    "/proc/sys/vm/overcommit_ratio"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "vm.min_unmapped_ratio",
+   "aliases": [
+    "/proc/sys/vm/min_unmapped_ratio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vm.min_slab_ratio",
+   "aliases": [
+    "/proc/sys/vm/min_slab_ratio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vm.lowmem_reserve_ratio",
+   "aliases": [
+    "/proc/sys/vm/lowmem_reserve_ratio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "net.ipv4.ip_forward",
+   "aliases": [
+    "/proc/sys/net/ipv4/ip_forward"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "net.ipv4.tcp_syncookies",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_syncookies"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "net.ipv4.tcp_fastopen",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_fastopen"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net.ipv4.tcp_challenge_ack_limit",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_challenge_ack_limit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "net.ipv4.tcp_pacing_ss_ratio",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_pacing_ss_ratio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "net.ipv4.tcp_pacing_ca_ratio",
+   "aliases": [
+    "/proc/sys/net/ipv4/tcp_pacing_ca_ratio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "net.core.optmem_max",
+   "aliases": [
+    "/proc/sys/net/core/optmem_max"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "net.netfilter.nf_conntrack_max",
+   "aliases": [
+    "/proc/sys/net/netfilter/nf_conntrack_max"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "vm.swappiness",
+   "aliases": [
+    "vm_swappiness",
+    "/proc/sys/vm/swappiness"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "kernel.core_pipe_limit",
+   "aliases": [
+    "/proc/sys/kernel/core_pipe_limit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kernel.core_file_note_size_limit",
+   "aliases": [
+    "/proc/sys/kernel/core_file_note_size_limit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kernel.oops_limit",
+   "aliases": [
+    "/proc/sys/kernel/oops_limit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kernel.unknown_nmi_panic",
+   "aliases": [
+    "/proc/sys/kernel/unknown_nmi_panic"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "kernel.kexec_load_limit_panic",
+   "aliases": [
+    "/proc/sys/kernel/kexec_load_limit_panic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "net.core.rmem_max",
+   "aliases": [
+    "/proc/sys/net/core/rmem_max"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "net.core.wmem_max",
+   "aliases": [
+    "/proc/sys/net/core/wmem_max"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "net.core.skb_defer_max",
+   "aliases": [
+    "/proc/sys/net/core/skb_defer_max"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "net.netfilter.nf_conntrack_expect_max",
+   "aliases": [
+    "/proc/sys/net/netfilter/nf_conntrack_expect_max"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "net.ipv4.vs.sync_qlen_max",
+   "aliases": [
+    "/proc/sys/net/ipv4/vs/sync_qlen_max"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "kernel.panic",
+   "aliases": [
+    "/proc/sys/kernel/panic"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "kernel.sysrq",
+   "aliases": [
+    "/proc/sys/kernel/sysrq"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "fs.file-max",
+   "aliases": [
+    "/proc/sys/fs/file-max"
+   ],
+   "judge": "off-by-one"
+  }
+ ],
+ "_context": {
+  "linux-sysctl-key": [
+   "sysctl",
+   "/proc/sys"
+  ]
+ }
+}

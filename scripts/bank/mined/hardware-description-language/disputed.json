@@ -1,0 +1,52 @@
+[
+ {
+  "name": "HILO",
+  "a": {
+   "name": "HILO",
+   "aliases": [
+    "HILO HDL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Hardware description languages (article titles): HILO HDL",
+   "why": "named historical HDL"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lola",
+  "a": {
+   "name": "Lola",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Hardware description languages (article titles): Lola (computing)",
+   "why": "named HDL from the Wikipedia category"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Network Definition Language",
+  "a": {
+   "name": "Network Definition Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Hardware description languages (article titles): Network Definition Language",
+   "why": "named hardware description language from the Wikipedia category"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SystemRDL",
+  "a": {
+   "name": "SystemRDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Hardware description languages (article titles): SystemRDL",
+   "why": "register description language, named in the Wikipedia HDL category"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

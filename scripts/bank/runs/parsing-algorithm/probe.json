@@ -1,0 +1,335 @@
+[
+ {
+  "name": "Recursive descent parsing",
+  "aliases": [
+   "recursive descent",
+   "RD parser",
+   "recursive-descent parser"
+  ],
+  "sub_kind": "top-down (LL)",
+  "depth": "common"
+ },
+ {
+  "name": "LL(1) parsing",
+  "aliases": [
+   "LL(1)",
+   "LL1"
+  ],
+  "sub_kind": "top-down (LL)",
+  "depth": "common"
+ },
+ {
+  "name": "LL(*) parsing",
+  "aliases": [
+   "LL(*)",
+   "LL*",
+   "LLStar"
+  ],
+  "sub_kind": "top-down (LL)",
+  "depth": "common"
+ },
+ {
+  "name": "LALR(1) parsing",
+  "aliases": [
+   "LALR",
+   "LALR(1)",
+   "LALR parser"
+  ],
+  "sub_kind": "bottom-up (LR)",
+  "depth": "common"
+ },
+ {
+  "name": "Canonical LR(1) parsing",
+  "aliases": [
+   "LR(1)",
+   "LR1",
+   "canonical LR"
+  ],
+  "sub_kind": "bottom-up (LR)",
+  "depth": "common"
+ },
+ {
+  "name": "SLR(1) parsing",
+  "aliases": [
+   "SLR",
+   "SLR(1)",
+   "simple LR"
+  ],
+  "sub_kind": "bottom-up (LR)",
+  "depth": "common"
+ },
+ {
+  "name": "Earley parsing",
+  "aliases": [
+   "Earley",
+   "Earley parser",
+   "Earley's algorithm"
+  ],
+  "sub_kind": "general context-free",
+  "depth": "common"
+ },
+ {
+  "name": "CYK algorithm",
+  "aliases": [
+   "CYK",
+   "CKY",
+   "Cocke-Younger-Kasami"
+  ],
+  "sub_kind": "general context-free",
+  "depth": "common"
+ },
+ {
+  "name": "GLR parsing",
+  "aliases": [
+   "GLR",
+   "Generalized LR",
+   "Tomita's algorithm"
+  ],
+  "sub_kind": "general context-free",
+  "depth": "common"
+ },
+ {
+  "name": "Operator-precedence parsing",
+  "aliases": [
+   "operator precedence",
+   "Floyd's operator precedence"
+  ],
+  "sub_kind": "operator and precedence",
+  "depth": "common"
+ },
+ {
+  "name": "Shunting-yard algorithm",
+  "aliases": [
+   "shunting yard",
+   "shunting-yard",
+   "Dijkstra's shunting-yard"
+  ],
+  "sub_kind": "operator and precedence",
+  "depth": "common"
+ },
+ {
+  "name": "Pratt parsing",
+  "aliases": [
+   "Pratt parser",
+   "top-down operator precedence",
+   "TDOP"
+  ],
+  "sub_kind": "operator and precedence",
+  "depth": "common"
+ },
+ {
+  "name": "Packrat parsing",
+  "aliases": [
+   "packrat",
+   "packrat parser"
+  ],
+  "sub_kind": "memoizing and backtracking",
+  "depth": "common"
+ },
+ {
+  "name": "PEG parsing",
+  "aliases": [
+   "PEG",
+   "parsing expression grammar",
+   "parsing expression grammars"
+  ],
+  "sub_kind": "memoizing and backtracking",
+  "depth": "common"
+ },
+ {
+  "name": "LR(0) parsing",
+  "aliases": [
+   "LR(0)",
+   "LR0"
+  ],
+  "sub_kind": "bottom-up (LR)",
+  "depth": "mid"
+ },
+ {
+  "name": "LL(k) parsing",
+  "aliases": [
+   "LL(k)"
+  ],
+  "sub_kind": "top-down (LL)",
+  "depth": "mid"
+ },
+ {
+  "name": "Left-corner parsing",
+  "aliases": [
+   "left corner parsing",
+   "left-corner"
+  ],
+  "sub_kind": "top-down (LL)",
+  "depth": "mid"
+ },
+ {
+  "name": "ALL(*) parsing",
+  "aliases": [
+   "ALL(*)",
+   "adaptive LL(*)"
+  ],
+  "sub_kind": "top-down (LL)",
+  "depth": "mid"
+ },
+ {
+  "name": "LR(k) parsing",
+  "aliases": [
+   "LR(k)"
+  ],
+  "sub_kind": "bottom-up (LR)",
+  "depth": "mid"
+ },
+ {
+  "name": "Chart parsing",
+  "aliases": [
+   "chart parser",
+   "active chart parsing"
+  ],
+  "sub_kind": "general context-free",
+  "depth": "mid"
+ },
+ {
+  "name": "Marpa parsing",
+  "aliases": [
+   "Marpa",
+   "Marpa parser",
+   "Marpa algorithm"
+  ],
+  "sub_kind": "general context-free",
+  "depth": "mid"
+ },
+ {
+  "name": "GLL parsing",
+  "aliases": [
+   "GLL",
+   "generalized LL",
+   "Generalized LL parsing"
+  ],
+  "sub_kind": "general context-free",
+  "depth": "mid"
+ },
+ {
+  "name": "Precedence climbing",
+  "aliases": [
+   "precedence climbing"
+  ],
+  "sub_kind": "operator and precedence",
+  "depth": "mid"
+ },
+ {
+  "name": "Simple precedence parsing",
+  "aliases": [
+   "Wirth-Weber precedence",
+   "Wirth-Weber parsing"
+  ],
+  "sub_kind": "operator and precedence",
+  "depth": "mid"
+ },
+ {
+  "name": "Recursive ascent parsing",
+  "aliases": [
+   "recursive ascent",
+   "recursive ascent-descent"
+  ],
+  "sub_kind": "memoizing and backtracking",
+  "depth": "deep"
+ },
+ {
+  "name": "Pika parsing",
+  "aliases": [
+   "Pika"
+  ],
+  "sub_kind": "memoizing and backtracking",
+  "depth": "deep"
+ },
+ {
+  "name": "Unger's parsing method",
+  "aliases": [
+   "Unger's algorithm",
+   "Unger parsing"
+  ],
+  "sub_kind": "general context-free",
+  "depth": "deep"
+ },
+ {
+  "name": "Valiant's algorithm",
+  "aliases": [
+   "Valiant parsing",
+   "Valiant's parser"
+  ],
+  "sub_kind": "general context-free",
+  "depth": "deep"
+ },
+ {
+  "name": "Frost-Hafiz-Callaghan parsing",
+  "aliases": [
+   "FHC parsing",
+   "Frost-Hafiz-Callaghan parser combinators"
+  ],
+  "sub_kind": "general context-free",
+  "depth": "deep"
+ },
+ {
+  "name": "Kasami's algorithm",
+  "aliases": [
+   "Kasami",
+   "Kasami parsing"
+  ],
+  "sub_kind": "other named designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Parsing with derivatives",
+  "aliases": [
+   "Brzozowski derivatives",
+   "derivative parsing"
+  ],
+  "sub_kind": "other named designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Bounded-context parsing",
+  "aliases": [
+   "bounded context",
+   "BC parsing"
+  ],
+  "sub_kind": "other named designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Augmented transition network parsing",
+  "aliases": [
+   "ATN",
+   "augmented transition network"
+  ],
+  "sub_kind": "other named designs",
+  "depth": "deep"
+ },
+ {
+  "name": "Pager's LR(1) algorithm",
+  "aliases": [
+   "Pager's algorithm",
+   "minimal LR(1)"
+  ],
+  "sub_kind": "bottom-up (LR)",
+  "depth": "deep"
+ },
+ {
+  "name": "IELR(1) parsing",
+  "aliases": [
+   "IELR",
+   "IELR(1)"
+  ],
+  "sub_kind": "bottom-up (LR)",
+  "depth": "deep"
+ },
+ {
+  "name": "LR-regular parsing",
+  "aliases": [
+   "LR-regular",
+   "LRR"
+  ],
+  "sub_kind": "bottom-up (LR)",
+  "depth": "deep"
+ }
+]

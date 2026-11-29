@@ -1,0 +1,65 @@
+{
+ "listings": [
+  {
+   "repo": "fortra/impacket",
+   "path": "examples",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "scanner",
+  "fuzzer",
+  "cracker",
+  "sniffer",
+  "toolkit",
+  "framework"
+ ],
+ "trees": [
+  "kernel",
+  "src/freebsd",
+  "src/linux"
+ ],
+ "wiki": [
+  "Category:Security testing tools"
+ ],
+ "covers": {
+  "network scanning and recon": [
+   "Category:Security testing tools",
+   "kernel",
+   "src/freebsd"
+  ],
+  "exploitation frameworks": [
+   "Category:Security testing tools",
+   "src/freebsd"
+  ],
+  "web application testing": [
+   "Category:Security testing tools"
+  ],
+  "password attacks": [
+   "Category:Security testing tools"
+  ],
+  "wireless": [
+   "Category:Security testing tools"
+  ],
+  "sniffing and man-in-the-middle": [
+   "Category:Security testing tools"
+  ],
+  "Active Directory and Windows": [
+   "fortra/impacket/examples",
+   "Category:Security testing tools"
+  ],
+  "reconnaissance and OSINT": [
+   "Category:Security testing tools"
+  ],
+  "vulnerability scanners": [
+   "Category:Security testing tools",
+   "kernel"
+  ],
+  "command-and-control and social engineering": [
+   "Category:Security testing tools"
+  ]
+ },
+ "context": [
+  "security"
+ ]
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "name": ".llvm_stackmaps",
+  "a": null,
+  "b": {
+   "name": ".llvm_stackmaps",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stackmap section (llvm 3)",
+   "why": "LLVM stack map records"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": ".llvm_faultmaps",
+  "a": null,
+  "b": {
+   "name": ".llvm_faultmaps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fault map section (llvm 2)",
+   "why": "LLVM fault map records"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": ".stack_sizes",
+  "a": null,
+  "b": {
+   "name": ".stack_sizes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stack sizes section (llvm 2)",
+   "why": "LLVM per-function stack sizes"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": ".llvm.callgraph",
+  "a": null,
+  "b": {
+   "name": ".llvm.callgraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "call graph section (llvm 4)",
+   "why": "LLVM call graph info"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": ".ARM.attributes",
+  "a": null,
+  "b": {
+   "name": ".ARM.attributes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "arm attributes section (llvm 2)",
+   "why": "ARM build attributes"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": ".linker-options",
+  "a": null,
+  "b": {
+   "name": ".linker-options",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linker options section (llvm 2)",
+   "why": "linker option strings"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": ".deplibs",
+  "a": null,
+  "b": {
+   "name": ".deplibs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dependent libraries section (llvm 2)",
+   "why": "LLVM dependent library list"
+  },
+  "batch": "batch-00.txt"
+ }
+]

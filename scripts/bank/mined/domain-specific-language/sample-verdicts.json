@@ -1,0 +1,102 @@
+{
+ "DATR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real lexical knowledge-representation language (Evans and Gazdar, 1989) used in computational linguistics; niche enough for Heisenbug."
+ },
+ "Synopsys Design Constraints": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real Synopsys timing-constraint language (SDC), standard across EDA. Chip designers know it well, so it sits at Race condition (specialists), not Heisenbug."
+ },
+ "MetaPost": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real drawing language derived from METAFONT, used by TeX users. Obscure outside that community, so Heisenbug fits."
+ },
+ "Wolfram Language": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope's mathematics sub-kind as the language of Mathematica. Known to scientists and specialists, so Race condition fits. The aliases 'Mathematica' and 'mma' are accepted names for the same language."
+ },
+ "Syntax Definition Formalism": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real syntax-definition metalanguage (SDF, used with Spoofax). Language-engineering specialists know it, so Race condition fits."
+ },
+ "Linden Scripting Language": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real Second Life scripting DSL (LSL). It is well known inside its community, which is closer to Race condition than to Heisenbug."
+ },
+ "Slang shading language": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real NVIDIA shading language (Slang). It is newer and narrower than GLSL or HLSL, so deep-cut Heisenbug is defensible."
+ },
+ "EXPRESS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real ISO 10303-11 data-modelling language for STEP. Known mainly to CAD and STEP specialists, so Heisenbug fits."
+ },
+ "Yacc": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Borderline. Yacc names a parser-generator program, and its grammar input format is not separately named as a language by experts. Under the scope, programs are out. Tier would be moot."
+ },
+ "FAUST": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real audio-DSP language (Functional Audio Stream, GRAME). Audio specialists know it, so Race condition fits."
+ },
+ "PALASM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real PAL device programming language for hardware designers. Specialists know it, so Race condition fits."
+ },
+ "Fuzzy Control Language": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real IEC 61131-7 standard notation for fuzzy control. Narrow, so Heisenbug fits."
+ },
+ "Object-Z": {
+  "member": false,
+  "tier_ok": true,
+  "why": "An object-oriented extension of Z notation. The scope says dialects and extensions count only as the parent name, so it is an alias of Z notation, not a new entry."
+ },
+ "Praat": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named phonetics scripting language (Praat script). Borderline, since 'Praat' is also the program's name, but the notation is widely called a language. Obscure outside phonetics, so Heisenbug fits."
+ },
+ "Pkl": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real configuration language released by Apple (2024). Young and niche, so Heisenbug fits."
+ },
+ "troff": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real typesetting language with macros. Known to UNIX and documentation people, so Memory leak fits. groff and nroff are implementations and variants, so they are fine as aliases."
+ },
+ "YARA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real pattern-matching rule language for malware research. Security specialists know it, so Race condition fits."
+ },
+ "SIMSCRIPT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real simulation language (RAND, 1960s), still named in simulation literature. Specialists know it, so Race condition fits."
+ },
+ "mIRC scripting language": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real scripting language embedded in the mIRC client (mSL). Community-only, so Heisenbug fits."
+ },
+ "Stan": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real probabilistic-programming DSL for Bayesian modelling. Statisticians know it widely, so Race condition fits better than Heisenbug."
+ }
+}

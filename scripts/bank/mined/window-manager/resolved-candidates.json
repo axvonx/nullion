@@ -1,0 +1,17 @@
+{
+  "window-manager": [
+    {
+      "name": "Visual User Environment",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Early X11 window manager (VUE, HP); listed in Wikipedia Category:X window managers, in scope as a historical Unix manager"
+    },
+    {
+      "name": "VirtuaWin",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Windows virtual desktop manager that moves windows between desktops; listed in Wikipedia Category:Compositing window managers, but it is unclear whether it calls itself a window manager, so a person should decide"
+    }
+  ]
+}

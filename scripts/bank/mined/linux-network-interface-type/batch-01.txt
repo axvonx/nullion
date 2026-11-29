@@ -1,0 +1,1266 @@
+## source: kernel (head nouns: tunnel, bridge, pair, interface)
+   133  sysfs interface
+    85  network interface
+    67  user interface
+    55  kernel interface
+    55  device interface
+    51  ioctl interface
+    50  netfilter_bridge
+    50  provides interface
+    49  driver interface
+    48  userspace interface
+    48  control interface
+    47  NFPROTO_BRIDGE
+    46  host bridge
+    45  debugfs interface
+    42  netlink interface
+    41  value pair
+    37  programming interface
+    34  firmware interface
+    33  management interface
+    30  net_bridge
+    28  mesh interface
+    27  serial interface
+    25  external interface
+    25  audio interface
+    23  XFRM_MODE_TUNNEL
+    22  controller interface
+    22  hardware interface
+    21  pci bridge
+    20  configuration interface
+    20  virtual interface
+    19  sysctl interface
+    19  udp_tunnel
+    19  host interface
+    19  cxl host bridge
+    18  ethernet bridge
+    18  ethernet interface
+    18  generic interface
+    18  data interface
+    18  bus interface
+    18  pmbus interface
+    17  queue pair
+    17  udp tunnel
+    17  physical interface
+    17  linux ethernet bridge
+    17  i2c interface
+    16  socket interface
+    16  if_bridge
+    16  outgoing interface
+    16  different interface
+    16  ethtool interface
+    16  user space interface
+    16  space interface
+    16  video interface
+    16  standard interface
+    15  event interface
+    14  primary interface
+    14  via interface
+    14  AF_BRIDGE
+    14  through interface
+    14  system interface
+    13  hard interface
+    13  set interface
+    13  common interface
+    13  power interface
+    12  vlan interface
+    12  local interface
+    12  incoming interface
+    12  ip tunnel
+    12  input interface
+    12  output interface
+    12  provide interface
+    12  south bridge
+    12  pci host bridge
+    12  usb interface
+    12  capture interface
+    12  wmi interface
+    11  slave interface
+    11  another interface
+    11  proc interface
+    11  since interface
+    11  monitor interface
+    11  used interface
+    11  command interface
+    11  legacy interface
+    11  hwmon interface
+    11  communication interface
+    11  uma interface
+    10  specified interface
+    10  gre tunnel
+    10  SKB_GSO_UDP_TUNNEL
+    10  ip6_tunnel
+    10  current interface
+    10  human interface
+    10  simple interface
+    10  port interface
+    10  specifier pair
+     9  level interface
+     9  between pair
+     9  phy interface
+     9  type interface
+     9  user-space interface
+     9  parallel interface
+     9  key-value pair
+     9  unified interface
+     9  memory interface
+     9  pcie interface
+     9  internal interface
+     8  PF_BRIDGE
+     8  over interface
+     8  master interface
+     8  under bridge
+     8  call interface
+     8  software interface
+     8  l2tp_tunnel
+     8  binary interface
+     8  key value pair
+     8  pci interface
+     8  describes interface
+     8  mapping pair
+     8  implement interface
+     8  following interface
+     8  wire interface
+     7  request interface
+     7  than interface
+     7  create tunnel
+     7  syscall interface
+     7  find interface
+     7  designated_bridge
+     7  vlan-aware bridge
+     7  class interface
+     7  remove interface
+     7  ap interface
+     7  nfc controller interface
+     7  public interface
+     7  similar interface
+     7  access interface
+     7  line interface
+     7  command line interface
+     7  core interface
+     7  consistent interface
+     7  application interface
+     7  both interface
+     7  subdev interface
+     7  sensor interface
+     7  spi interface
+     7  processor interface
+     7  type bridge
+     7  usb_interface
+     6  behind bridge
+     6  module interface
+     6  various interface
+     6  associated interface
+     6  conduit interface
+     6  if_tunnel
+     6  fallback tunnel
+     6  ARPHRD_TUNNEL
+     6  br_private_tunnel
+     6  through bridge
+     6  software bridge
+     6  vlan-unaware bridge
+     6  xfrm_tunnel
+     6  ipv6 tunnel
+     6  existing interface
+     6  character device interface
+     6  compatible interface
+     6  buffer interface
+     6  pci-pci bridge
+     6  char device interface
+     6  configure interface
+     6  contains interface
+     6  midi interface
+     6  change interface
+     6  system management interface
+     6  register interface
+     6  engine interface
+     6  mii interface
+     6  sets interface
+     6  damon sysfs interface
+     6  also pair
+     6  vfs interface
+     6  SURROGATE_PAIR
+     6  taskstats interface
+     6  machine interface
+     6  mode interface
+     6  create interface
+     6  non-transparent bridge
+     6  cpu interface
+     6  acpi interface
+     6  v4l2 subdev interface
+     6  digital interface
+     6  serial peripheral interface
+     6  peripheral interface
+     6  device driver interface
+     6  based interface
+     6  br0 type bridge
+     6  graphical user interface
+     6  serial audio interface
+     6  digital audio interface
+     5  ports bridge
+     5  linux bridge
+     5  active interface
+     5  secondary interface
+     5  but interface
+     5  containing interface
+     5  METADATA_IP_TUNNEL
+     5  filesystem interface
+     5  different bridge
+     5  hooks_bridge
+     5  root bridge
+     5  set tunnel
+     5  old interface
+     5  table interface
+     5  loopback interface
+     5  gf_interface
+     5  ip interface
+     5  ipv4 tunnel
+     5  ip_tunnel
+     5  ipip tunnel
+     5  xfrm6_tunnel
+     5  nan data interface
+     5  nan interface
+     5  related interface
+     5  means interface
+     5  hid interface
+     5  ingress interface
+     5  added interface
+     5  uniform interface
+     5  in-kernel interface
+     5  debug interface
+     5  node interface
+     5  procfs interface
+     5  cgroup interface
+     5  sandy bridge
+     5  seq_file interface
+     5  barrier pair
+     5  c interface
+     5  system call interface
+     5  prctl interface
+     5  tracefs interface
+     5  register pair
+     5  o interface
+     5  at interface
+     5  standard kernel interface
+     5  where interface
+     5  represents interface
+     5  parallel port interface
+     5  administrative interface
+     5  text-based user interface
+     5  ide interface
+     5  local network interface
+     5  target interface
+     5  video capture interface
+     5  camera interface
+     5  sub-device interface
+     5  defines interface
+     5  data pair
+     5  link interface
+     5  link host bridge
+     5  associated host bridge
+     5  host controller interface
+     5  fpga bridge
+     5  gpio interface
+     5  isa bridge
+     5  mixer interface
+     5  reset specifier pair
+     4  task interface
+     4  prepare interface
+     4  wifi interface
+     4  into bridge
+     4  open interface
+     4  xfrm tunnel
+     4  error interface
+     4  master bridge
+     4  compatibility interface
+     4  ppp interface
+     4  called under bridge
+     4  CONFIG_NETFILTER_FAMILY_BRIDGE
+     4  device bridge
+     4  IFF_DONT_BRIDGE
+     4  set bridge
+     4  DSA_DB_BRIDGE
+     4  upper interface
+     4  dsa_bridge
+     4  CONFIG_NF_TABLES_BRIDGE
+     4  receiving interface
+     4  what interface
+     4  gsr_interface
+     4  match tunnel
+     4  update interface
+     4  used tunnel
+     4  ipsec tunnel
+     4  station interface
+     4  just interface
+     4  nan_data interface
+     4  key pair
+     4  event pair
+     4  setting interface
+     4  s1g interface
+     4  drv_remove_interface
+     4  particular interface
+     4  list bridge
+     4  selection interface
+     4  calling interface
+     4  clock interface
+     4  egress interface
+     4  twisted pair
+     4  provides bridge
+     4  userland interface
+     4  high level interface
+     4  ec interface
+     4  query interface
+     4  platform management interface
+     4  exception interface
+     4  nvdimm firmware interface
+     4  delegated exception interface
+     4  vma_flags_same_pair
+     4  right interface
+     4  io interface
+     4  alternate interface
+     4  write interface
+     4  code interface
+     4  profile interface
+     4  trace interface
+     4  user-kernel interface
+     4  subsystem interface
+     4  consumer driver interface
+     4  api interface
+     4  dma interface
+     4  configfs interface
+     4  documents interface
+     4  north bridge
+     4  debugging interface
+     4  stable interface
+     4  scaling interface
+     4  into interface
+     4  allowed interface
+     4  v4l2 sub-device interface
+     4  standardized interface
+     4  smbus interface
+     4  besides standard interface
+     4  claimed interface
+     4  offset pair
+     4  independent interface
+     4  second pair
+     4  passing interface
+     4  created interface
+     4  up bridge
+     4  types interface
+     4  device node interface
+     4  overlay interface
+     4  pcm interface
+     4  clock-specifier pair
+     4  de interface
+     3  selected primary interface
+     3  batman-adv interface
+     3  removing interface
+     3  packet interface
+     3  batman interface
+     3  pm interface
+     3  iInterface
+     3  pass interface
+     3  source interface
+     3  mask pair
+     3  selected interface
+     3  mpls tunnel
+     3  tipc socket interface
+     3  gid pair
+     3  net interface
+     3  map interface
+     3  retrieve tunnel
+     3  netlink control interface
+     3  address interface
+     3  but bridge
+     3  change bridge
+     3  LINK_XSTATS_TYPE_BRIDGE
+     3  br_is_root_bridge
+     3  br_become_root_bridge
+     3  vlan tunnel
+     3  IP_TUNNEL_INFO_BRIDGE
+     3  missing tunnel
+     3  nf_conntrack_bridge
+     3  foreign interface
+     3  dsa user interface
+     3  phy_interface_t interface
+     3  diagnostic interface
+     3  nf_ct_expect_related_pair
+     3  logging interface
+     3  IP_VS_CONN_F_TUNNEL
+     3  bool tunnel
+     3  generic netlink interface
+     3  phonet interface
+     3  matching interface
+     3  vxlan tunnel
+     3  non-loopback interface
+     3  l4 tunnel
+     3  imr_interface
+     3  imsf_interface
+     3  gr_interface
+     3  CONFIG_INET_XFRM_TUNNEL
+     3  destination interface
+     3  up interface
+     3  CONFIG_INET6_XFRM_TUNNEL
+     3  XFRM_MODE_FLAG_TUNNEL
+     3  algorithm interface
+     3  beaconing interface
+     3  NL80211_CMD_NEW_INTERFACE
+     3  ibss interface
+     3  NL80211_CMD_DEL_INTERFACE
+     3  flags interface
+     3  SET_INTERFACE
+     3  poll interface
+     3  lag interface
+     3  l2tp_sk_to_tunnel
+     3  current tunnel
+     3  s_tunnel
+     3  kernel tunnel
+     3  d_tunnel
+     3  address pair
+     3  length pair
+     3  assigned interface
+     3  add tunnel
+     3  delete tunnel
+     3  lightweight tunnel
+     3  requested interface
+     3  remove_interface
+     3  drv_add_interface
+     3  client interface
+     3  add interface
+     3  sta interface
+     3  channel interface
+     3  quota netlink interface
+     3  actual interface
+     3  router interface
+     3  page request interface
+     3  pci-x bridge
+     3  program interface
+     3  unregister interface
+     3  V4L2_CHIP_MATCH_BRIDGE
+     3  includes interface
+     3  del interface
+     3  select interface
+     3  create bridge
+     3  l2tp tunnel
+     3  device pair
+     3  coordination interface
+     3  cd-rom interface
+     3  system control interface
+     3  ptrace interface
+     3  int interface
+     3  management engine interface
+     3  load interface
+     3  disable bridge
+     3  enabled interface
+     3  configure bridge
+     3  security engine interface
+     3  bt interface
+     3  USB_DT_CS_INTERFACE
+     3  dev interface
+     3  extensible firmware interface
+     3  reset device interface
+     3  hardware feedback interface
+     3  feedback interface
+     3  demote interface
+     3  used pair
+     3  PCI_P2PDMA_MAP_THRU_HOST_BRIDGE
+     3  barriers pair
+     3  store interface
+     3  cache interface
+     3  policy interface
+     3  surrogate pair
+     3  server interface
+     3  streams_interface
+     3  build mapping pair
+     3  special interface
+     3  read interface
+     3  arg_pair
+     3  dynevent_arg_pair
+     3  profiling interface
+     3  list interface
+     3  tracing interface
+     3  cgroup core interface
+     3  timer interface
+     3  provides sysfs interface
+     3  where pair
+     3  extra interface
+     3  storage interface
+     3  networking interface
+     3  power management interface
+     3  pm_qos_interface
+     3  below bridge
+     3  regulator driver interface
+     3  main interface
+     3  pci non-transparent bridge
+     3  drm_bridge
+     3  drivers bridge
+     3  message interface
+     3  framebuffer interface
+     3  injection interface
+     3  config interface
+     3  via pair
+     3  command-line interface
+     3  layer interface
+     3  irq interface
+     3  disable interface
+     3  fifo interface
+     3  usb_unbind_interface
+     3  rdma interface
+     3  alternative interface
+     3  bmc interface
+     3  ivy bridge
+     3  are interface
+     3  led class interface
+     3  hwmon sysfs interface
+     3  standard hwmon interface
+     3  sysfs_interface
+     3  radio interface
+     3  memory-to-memory interface
+     3  media controller interface
+     3  tpm interface
+     3  acpi wmi interface
+     3  standard sysfs interface
+     3  pwm interface
+     3  sideband interface
+     3  protocol interface
+     3  avsbus interface
+     3  offers interface
+     3  i2c-compatible interface
+     3  peci interface
+     3  differential pair
+     3  broadband interface
+     3  mobile interface
+     3  mobile broadband interface
+     3  paravirtual interface
+     3  vf interface
+     3  via netlink interface
+     3  virtual network interface
+     3  ip network interface
+     3  veth pair
+     3  static bridge
+     3  out interface
+     3  between interface
+     3  application binary interface
+     3  ntuple interface
+     3  dcb netlink interface
+     3  mac interface
+     3  exposes interface
+     3  driver programming interface
+     3  message passing interface
+     3  external memory interface
+     3  panel interface
+     3  fpga interface
+     3  soundwire interface
+     3  abstract interface
+     3  mmap interface
+     3  class control interface
+     3  f interface
+     3  standard memories interface
+     3  memories interface
+     3  briefly interface
+     3  application programming interface
+     3  accelerator processor interface
+     3  decoder interface
+     3  vbi interface
+     3  once interface
+     3  clock specifier pair
+     3  axi interface
+     3  da interface
+     3  nova interface
+     3  oferece uma interface
+     3  que interface
+     3  invent kernel interface
+     3  las interface
+     2  accelerated interface
+     2  CONFIG_MLX5_BRIDGE
+     2  ulps interface
+     2  netdevice kernel interface
+     2  audit_fd_pair
+     2  NET_BRIDGE
+     2  activate interface
+     2  apply primary interface
+     2  active hard interface
+     2  mtu interface
+     2  batadv_hardif_enable_interface
+     2  batadv_hardif_disable_interface
+     2  come pair
+     2  enslave interface
+     2  adding interface
+     2  old primary interface
+     2  neighbour interface
+     2  receive interface
+     2  batadv mesh interface
+     2  let bridge
+     2  real interface
+     2  respective interface
+     2  default interface
+     2  USB_DT_INTERFACE
+     2  NEW_INTERFACE
+     2  DEL_INTERFACE
+     2  lowpan interface
+     2  specifying interface
+     2  concurrent interface
+     2  weight tunnel
+     2  light weight tunnel
+     2  list tunnel
+     2  compat interface
+     2  sent interface
+     2  l2 interface
+     2  close interface
+     2  determine interface
+     2  support tunnel
+     2  sk_pair
+     2  embedded bridge
+     2  see interface
+     2  name interface
+     2  targeted interface
+     2  proc filesystem interface
+     2  br_add_bridge
+     2  br_del_bridge
+     2  BRCTL_DEL_BRIDGE
+     2  BRCTL_ADD_BRIDGE
+     2  flush bridge
+     2  towards bridge
+     2  attributes bridge
+     2  br_handle_ingress_vlan_tunnel
+     2  br_stp_enable_bridge
+     2  DEV_PATH_BRIDGE
+     2  br_stp_disable_bridge
+     2  disabled bridge
+     2  delete bridge
+     2  IFLA_BRPORT_VLAN_TUNNEL
+     2  BR_VLAN_TUNNEL
+     2  hardware bridge
+     2  br_handle_egress_vlan_tunnel
+     2  leaving bridge
+     2  bonding interface
+     2  team interface
+     2  unsupported tunnel
+     2  mrp_bridge
+     2  nf_bridge
+     2  br_nf_pre_routing_finish_bridge
+     2  register bridge
+     2  SWITCHDEV_FDB_FLUSH_TO_BRIDGE
+     2  another bridge
+     2  logical bridge
+     2  support bridge
+     2  lower interface
+     2  adding bridge
+     2  since bridge
+     2  like bridge
+     2  dsa_bridge bridge
+     2  struct dsa_bridge bridge
+     2  where bridge
+     2  notify bridge
+     2  joining bridge
+     2  function pair
+     2  NCSI_CMD_SET_INTERFACE
+     2  NCSI_CMD_CLEAR_INTERFACE
+     2  diag interface
+     2  unknown tunnel
+     2  nested tunnel
+     2  like tunnel
+     2  mini_Qdisc_pair
+     2  rtp_pair
+     2  look bridge
+     2  indev bridge
+     2  NFT_OBJECT_TUNNEL
+     2  multicast interface
+     2  ip_vs_find_tunnel
+     2  IPSEC_MODE_TUNNEL
+     2  sure interface
+     2  creating virtual interface
+     2  VIFF_TUNNEL
+     2  wrong interface
+     2  l3 tunnel
+     2  sending interface
+     2  added tunnel
+     2  CONFIG_NET_UDP_TUNNEL
+     2  over udp tunnel
+     2  destination tunnel
+     2  generic ip tunnel
+     2  ipv4 xfrm tunnel
+     2  handler tunnel
+     2  ask tunnel
+     2  probe tunnel
+     2  destination bridge
+     2  cancel interface
+     2  xfrm4_tunnel
+     2  name tunnel
+     2  forbidden interface
+     2  available interface
+     2  mode tunnel
+     2  mark tunnel
+     2  probe interface
+     2  probing interface
+     2  keyless tunnel
+     2  nbma tunnel
+     2  input tunnel
+     2  configured keyless tunnel
+     2  match fallback tunnel
+     2  else tunnel
+     2  flag tunnel
+     2  over tunnel
+     2  keep pair
+     2  protocol pair
+     2  mhi interface
+     2  ipv6-in-ipv4 tunnel
+     2  send tunnel
+     2  DST_XFRM_TUNNEL
+     2  rpc interface
+     2  rpc call interface
+     2  wireless interface
+     2  netdev interface
+     2  possible interface
+     2  go interface
+     2  wireless configuration interface
+     2  sap interface
+     2  mlme sap interface
+     2  NL80211_CMD_GET_INTERFACE
+     2  NL80211_CMD_SET_INTERFACE
+     2  rf_interface
+     2  switchdev interface
+     2  smc_ib_create_queue_pair
+     2  smc_ib_destroy_queue_pair
+     2  null tunnel
+     2  nTUNNEL
+     2  next tunnel
+     2  return tunnel
+     2  session interface
+     2  id tunnel
+     2  parent tunnel
+     2  up tunnel
+     2  l2tpv2 tunnel
+     2  unmanaged tunnel
+     2  endpoint pair
+     2  sockets interface
+     2  functions interface
+     2  ETHTOOL_A_CABLE_RESULT_PAIR
+     2  ETHTOOL_A_CABLE_AMPLITUDE_PAIR
+     2  four pair
+     2  ethtool ioctl interface
+     2  PSAMPLE_ATTR_TUNNEL
+     2  during interface
+     2  ipv6 interface
+     2  loop tunnel
+     2  virtual tunnel
+     2  associated tunnel
+     2  parameters containing tunnel
+     2  storing tunnel
+     2  changing tunnel
+     2  containing tunnel
+     2  else fallback tunnel
+     2  existing tunnel
+     2  fetch tunnel
+     2  outgoing tunnel
+     2  update tunnel
+     2  creating tunnel
+     2  removes tunnel
+     2  change tunnel
+     2  updates tunnel
+     2  matching tunnel
+     2  setup virtual tunnel
+     2  addresses tunnel
+     2  non fallback tunnel
+     2  checking tunnel
+     2  passed tunnel
+     2  ip6ip6 tunnel
+     2  ioam lightweight tunnel
+     2  iterate interface
+     2  reservation interface
+     2  change_interface
+     2  count interface
+     2  drv_change_interface
+     2  mbssid interface
+     2  transmitting interface
+     2  add_interface
+     2  p2p device interface
+     2  about vlan interface
+     2  OVS_KEY_ATTR_TUNNEL
+     2  supported tunnel
+     2  iucv_interface
+     2  device management interface
+     2  local tunnel
+     2  remote tunnel
+     2  force interface
+     2  AUDIT_FD_PAIR
+     2  queue interface
+     2  MEDIA_ENT_F_VID_IF_BRIDGE
+     2  switch bridge
+     2  media_v2_interface
+     2  arcnet interface
+     2  iommu interface
+     2  protocol changes tunnel
+     2  changes tunnel
+     2  define interface
+     2  arriving interface
+     2  sit tunnel
+     2  reset interface
+     2  pcie bridge
+     2  cardbus bridge
+     2  kernel driver interface
+     2  exceed interface
+     2  IP_PMTUDISC_INTERFACE
+     2  locked bridge
+     2  many interface
+     2  header includes interface
+     2  allow interface
+     2  changing interface
+     2  supported interface
+     2  like interface
+     2  point interface
+     2  supports interface
+     2  mmio interface
+     2  style interface
+     2  sequencer interface
+     2  oss interface
+     2  provides ioctl interface
+     2  linux cd-rom interface
+     2  cd-rom driver interface
+     2  unsigned int interface
+     2  rtc interface
+     2  loop-control interface
+     2  distributed data interface
+     2  abi interface
+     2  IPV4_INFO_BRIDGE
+     2  u8 tunnel
+     2  be64 tunnel
+     2  allows bridge
+     2  timestamping interface
+     2  whether interface
+     2  ipmi physical interface
+     2  ipmi interface
+     2  i2c bus interface
+     2  tv interface
+     2  dvb network interface
+     2  smart card interface
+     2  layer level interface
+     2  card interface
+     2  user-space ec interface
+     2  ms class-specific interface
+     2  class-specific interface
+     2  videostreaming interface
+     2  videocontrol interface
+     2  set_interface
+     2  execution interface
+     2  w interface
+     2  controller host interface
+     2  express interface
+     2  hsmp interface
+     2  smc interface
+     2  init_pair
+     2  int pair
+     2  COLOR_PAIR
+     2  testing interface
+     2  private interface
+     2  kobject interface
+     2  argument pair
+     2  store-release pair
+     2  cma debugfs interface
+     2  hugetlb sysfs interface
+     2  sysfs control interface
+     2  iterator interface
+     2  includes pair
+     2  damon user interface
+     2  wait interface
+     2  quota interface
+     2  lookup interface
+     2  ptr pair
+     2  implements interface
+     2  NFS_MOUNT_LEGACY_INTERFACE
+     2  filesystem cache interface
+     2  date pair
+     2  way bridge
+     2  name pair
+     2  utf-8 pair
+     2  utf-16 pair
+     2  surrogate_pair
+     2  struct interface
+     2  query server interface
+     2  server network interface
+     2  polling interface
+     2  user-namespace pair
+     2  file interface
+     2  restore mapping pair
+     2  pathname interface
+     2  empty mapping pair
+     2  ocfs2 interface
+     2  exported interface
+     2  rv_init_interface
+     2  rv interface
+     2  arg pair
+     2  remote interface
+     2  probes profiling interface
+     2  last pair
+     2  kernel tracing interface
+     2  callback interface
+     2  v2 interface
+     2  mult pair
+     2  unlock-lock pair
+     2  memory barrier pair
+     2  luo ioctl interface
+     2  fill pair
+     2  btf_mod_pair
+     2  bpf_ret_reg_pair
+     2  ret_reg_pair
+     2  read pair
+     2  cgroups interface
+     2  suspend interface
+     2  programmable interface
+     2  individual interface
+     2  service interface
+     2  four interface
+     2  than pair
+     2  standard firmware interface
+     2  both host bridge
+     2  devm_pci_alloc_host_bridge
+     2  electrical interface
+     2  proprietary interface
+     2  boot host interface
+     2  modem host interface
+     2  counter interface
+     2  modeset interface
+     2  backlight interface
+     2  robust interface
+     2  basic interface
+     2  guc interface
+     2  higher-level interface
+     2  unique pair
+     2  channel pair
+     2  trigger interface
+     2  cross trigger interface
+     2  creating interface
+     2  x interface
+     2  block device interface
+     2  services interface
+     2  enable interface
+     2  sdio interface
+     2  os interface
+     2  pv interface
+     2  are pair
+     2  usb human interface
+     2  about interface
+     2  establishing tunnel
+     2  fundamental interface
+     2  latency interface
+     2  made interface
+     2  resource control interface
+     2  text interface
+     2  web interface
+     2  performance scaling interface
+     2  IvyBridge
+     2  above interface
+     2  led interface
+     2  led sysfs interface
+     2  sysfs-based interface
+     2  alsa interface
+     2  awcc interface
+     2  additional interface
+     2  usable interface
+     2  camera sensor interface
+     2  cmos sensor interface
+     2  image sensor interface
+     2  soc camera interface
+     2  axi bus interface
+     2  controls interface
+     2  camera host interface
+     2  camera serial interface
+     2  csi-2 interface
+     2  capture device interface
+     2  mipi csi-2 interface
+     2  hdmi interface
+     2  securityfs interface
+     2  original interface
+     2  documented interface
+     2  gamezone interface
+     2  lenovo wmi interface
+     2  mode wmi interface
+     2  ec wmi interface
+     2  battery interface
+     2  platform interface
+     2  evdev interface
+     2  hiddev interface
+     2  preferred interface
+     2  parport interface
+     2  generates pair
+     2  registration interface
+     2  via south bridge
+     2  temperature sensor interface
+     2  uart interface
+     2  svid interface
+     2  processor peci interface
+     2  custom interface
+     2  remote management interface
+     2  wire digital interface
+     2  claim interface
+     2  transport interface
+     2  graphical interface
+     2  applications interface
+     2  fs interface
+     2  proc fs interface
+     2  user-level interface
+     2  outlines interface
+     2  scsi interface
+     2  show-tunnels eth0 tunnel
+     2  eth0 tunnel
+     2  most tunnel
+     2  host ethernet interface
+     2  identifies tunnel
+     2  l2tpv3 tunnel
+     2  about tunnel
+     2  passthrough interface
+     2  addresses interface
+     2  l3 interface
+     2  raw interface
+     2  particular network interface
+     2  tx queue pair
+     2  monitoring interface
+     2  media interface
+     2  user-facing interface
+     2  com interface
+     2  different programming interface
+     2  work pair
+     2  stack interface
+     2  linux network interface
+     2  eth1 interface
+     2  bond interface
+     2  ingress bridge
+     2  rdma queue pair
+     2  base interface
+     2  within pair
+     2  cpu network interface
+     2  untagged bridge
+     2  tagging bridge
+     2  pvid untagged bridge
+     2  linux interface
+     2  switch interface
+     2  offloading bridge
+     2  at bridge
+     2  leave bridge
+     2  devlink port interface
+     2  region interface
+     2  dependent interface
+     2  tool interface
+     2  writing interface
+     2  lro interface
+     2  previously-used lro interface
+     2  virt_interface
+     2  flow interface
+     2  offload interface
+     2  pf interface
+     2  systems interface
+     2  h interface
+     2  mailbox interface
+     2  datapath network interface
+     2  unbind interface
+     2  aui interface
+     2  overwriting bridge
+     2  untagged master bridge
+     2  mandatory bridge
+     2  joined bridge
+     2  individual network interface
+     2  pvid bridge
+     2  brdev type bridge
+     2  driver exposes interface
+     2  over pcie interface
+     2  ip link interface
+     2  mbim interface
+     2  things interface
+     2  allows interface
+     2  nand interface
+     2  components interface
+     2  controller driver interface
+     2  consumer interface
+     2  simple sysfs interface
+     2  synchronous serial interface
+     2  synchronous interface
+     2  notifier interface
+     2  pointer bridge
+     2  provided interface
+     2  generic fpga interface
+     2  async interface
+     2  regmap interface
+     2  mode driver interface
+     2  architecture-specific interface
+     2  second host bridge
+     2  driver model interface
+     2  model interface
+     2  generic device interface
+     2  changes interface
+     2  descriptors interface
+     2  supporting interface
+     2  minor pair
+     2  driver-internal interface
+     2  network device interface
+     2  test interface
+     2  protected mode interface
+     2  display interface
+     2  discusses interface
+     2  lsm_interface
+     2  lp55xx common interface
+     2  specialized interface
+     2  set_one_reg interface
+     2  store pair
+     2  state coordination interface
+     2  vm interface
+     2  either pair
+     2  memory mapped interface
+     2  mapped interface
+     2  reporting interface
+     2  vendor interface
+     2  driver claimed interface
+     2  dmabuf interface
+     2  dmabuf based interface
+     2  dma bridge
+     2  successive pair
+     2  following pair
+     2  device-dax interface
+     2  best interface
+     2  hypervisor interface
+     2  linux-specific system interface
+     2  platform error interface
+     2  was pair
+     2  input device interface
+     2  relay interface
+     2  mapping interface
+     2  few extra interface
+     2  expose interface
+     2  v4l2 event interface
+     2  video memory-to-memory interface
+     2  output overlay interface
+     2  encoder interface
+     2  vbi capture interface
+     2  video decoder interface
+     2  video overlay interface
+     2  vbi data interface
+     2  support interface
+     2  sliced vbi interface
+     2  raw vbi interface
+     2  lirc device interface
+     2  mpu-401 interface
+     2  through debugfs interface
+     2  serial sound interface
+     2  sound interface
+     2  rawmidi interface
+     2  mpu401-uart interface
+     2  bit serial interface
+     2  multi-channel spi-like interface
+     2  disk interface
+     2  signal processor interface
+     2  proprietary serial interface
+     2  spi-like interface
+     2  rs232-type interface
+     2  enables power bridge
+     2  power bridge
+     2  glue-less interface
+     2  external bus interface
+     2  two-wire serial interface
+     2  descrevem interface
+     2  de uma interface
+     2  essa interface
+     2  essas interface
+     2  quer uma interface
+     2  nas interface
+     2  uma nova interface
+     2  dessa interface
+     2  create user-kernel interface
+     2  un interface
+     2  el interface
+     2  w1 bridge
+## source: src/linux (head nouns: tunnel, bridge, pair, interface)
+## source: src/systemd (head nouns: tunnel, bridge, pair, interface)
+    32  network interface
+    26  d-bus interface
+    15  varlink interface
+    14  following interface
+    11  value pair
+     8  boot loader interface
+     8  loader interface
+     8  key pair
+     7  specified interface
+     7  BOOT_LOADER_INTERFACE
+     7  container interface
+     6  group interface
+     6  control group interface
+     6  CONTROL_GROUP_INTERFACE
+     6  CONTAINER_INTERFACE
+     5  loopback interface
+     5  colon-separated pair
+     5  ipc interface
+     4  programming interface
+     4  bus interface
+     4  primary interface
+     4  specified network interface
+     4  experimental interface
+     4  key-value pair
+     3  into firmware interface
+     3  firmware interface
+     3  list interface
+     3  library interface
+     3  line interface
+     3  command line interface
+     3  ethernet interface
+     3  virtual interface
+     3  physical interface
+     3  field pair
+     3  via interface
+     3  local interface
+     3  describes interface
+     3  default interface
+     3  implement interface
+     3  key value pair
+     3  another interface
+     3  master interface
+     2  passed interface
+     2  reserved d-bus interface
+     2  group pair
+     2  kernel interface
+     2  whenever interface
+     2  through interface
+     2  plus pair
+     2  object field pair
+     2  matches interface
+     2  managed interface
+     2  matching interface
+     2  stable interface
+     2  numeric interface
+     2  valid d-bus interface
+     2  linux network interface
+     2  contains pair
+     2  manager interface
+     2  notification interface
+     2  public interface
+     2  publish interface
+     2  about interface
+     2  ipvlan interface
+     2  terminal interface
+     2  interactive interface
+     2  varlink ipc interface
+     2  c library interface
+     2  socket passing interface
+     2  passing interface
+     2  unified interface
+     2  debugging interface
+     2  service interface
+     2  BindNetworkInterface
+     2  SD_JSON_BUILD_PAIR
+     2  logcontrol1 interface
+     2  public key pair
+     2  underlying interface
+     2  host interface
+     2  define interface
+     2  vlan interface
+     2  wireguard interface
+     2  vrf interface
+     2  vxlan tunnel
+     2  ipv6 tunnel
+     2  media independent interface
+     2  sit tunnel
+     2  gre tunnel
+     2  ipv4 tunnel
+     2  make interface
+     2  vxlan interface
+     2  xfrm interface
+     2  independent interface
+     2  bond bridge
+     2  match interface

@@ -1,0 +1,12 @@
+--- haiku call, 10s, exit 0, prompt 10530 chars, stdout 110 chars
+[15:19:33] {"candidates": {"code-smell": [], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 16s, exit 0, prompt 7265 chars, stdout 590 chars
+[15:19:39] 0
+
+Both files are written, but I could not run the `python3 -I -c "import json;..."` validation because this session has no shell tool. The JSON is simple and I read both files back, so they should parse.
+
+The batch has nothing that fits. The Wikipedia lines are dispensers and railway couplers, and the code-tree sections (kernel, llvm, cpython, and the rest) have no lines under them. So `code-smell` and both candidate lists are empty, and the aliases file is `{}`. The Inbox entries (God class, Yo-yo problem and so on) have no supporting batch line, so I did not keep them.
+
+

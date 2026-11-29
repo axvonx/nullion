@@ -1,0 +1,142 @@
+[
+ {
+  "name": "AN codes",
+  "a": {
+   "name": "AN codes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AN codes (Wikipedia Category:Error detection and correction)",
+   "why": "named arithmetic error-detecting code family"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Locally testable code",
+  "a": {
+   "name": "Locally testable code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Locally testable code (Wikipedia Category:Error detection and correction)",
+   "why": "named code class"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Permutation code",
+  "a": {
+   "name": "Permutation code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Permutation code (Wikipedia Category:Error detection and correction)",
+   "why": "named code family"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PAC code",
+  "a": {
+   "name": "PAC code",
+   "aliases": [
+    "Polar PAC code"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Polar_PAC (aff3ct Module/Encoder dir name)",
+   "why": "named polar-family code with its own encoder; name derived from the aff3ct directory"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Serial concatenated convolutional code",
+  "a": {
+   "name": "Serial concatenated convolutional code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Serial concatenated convolutional codes (Wikipedia Category:Error detection and correction)",
+   "why": "named code family"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sparse graph code",
+  "a": {
+   "name": "Sparse graph code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sparse graph code (Wikipedia Category:Error detection and correction)",
+   "why": "named class of graph-defined codes"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SYSV checksum",
+  "a": {
+   "name": "SYSV checksum",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SYSV checksum (Wikipedia Category:Checksum algorithms)",
+   "why": "named checksum, sibling of BSD checksum"
+  },
+  "b": {
+   "name": "SYSV checksum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Checksum algorithms: SYSV checksum",
+   "why": "old System V sum algorithm"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ISBN check digit",
+  "a": {
+   "name": "ISBN check digit",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ISBN (Wikipedia Category:Checksum algorithms)",
+   "why": "the check-digit scheme in scope (ISBN-10/13), not one book's number; name derived from the source title"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cksum",
+  "a": null,
+  "b": {
+   "name": "Cksum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Checksum algorithms: Cksum",
+   "why": "POSIX CRC algorithm, deep internals"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cross-interleaved Reed–Solomon coding",
+  "a": null,
+  "b": {
+   "name": "Cross-interleaved Reed–Solomon coding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Cross-interleaved Reed–Solomon coding",
+   "why": "CD error-correction scheme"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Turbo code",
+  "a": {
+   "name": "Turbo code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: \"turbo code\" (2)",
+   "why": "the named convolutional-based turbo code (scope examples: heisenbug)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

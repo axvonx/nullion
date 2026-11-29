@@ -1,0 +1,102 @@
+{
+ "Daphne": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real ASGI HTTP/WebSocket server (Django Channels); docs call it a server, so it is in scope."
+ },
+ "GoAhead WebServer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Embedthis GoAhead, a real embedded web server; specialist-to-internals tier fits."
+ },
+ "nginx": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core general-purpose server. Aliases nginx-devel, nginx-full and nginx-lite are package variants, not separate kinds; keep, but they are the weakest aliases on the entry."
+ },
+ "micro_httpd": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Small standalone HTTP server from the ACME Labs / Poskanzer tradition; the name is used in its own source and docs."
+ },
+ "Apache httpd": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The Apache web server; scope says 'Apache' means httpd. Aliases apache24 and apache2 are package names, which is acceptable."
+ },
+ "MacHTTP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical Mac web server by Chuck Shotton; real and named in period sources."
+ },
+ "WEBrick": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ruby's bundled HTTP server, named in its docs; race tier fits a Ruby-specialist name."
+ },
+ "nostromo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Small Unix web server (nhttpd); the alias 'nostromo nhttpd' is a project-plus-binary form, acceptable."
+ },
+ "Xitami": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical Windows web server; real, named in its own distribution."
+ },
+ "XSP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mono's XSP ASP.NET hosting server; a platform server in its own stack, in scope."
+ },
+ "Zeus Web Server": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Commercial web server with a long history; the scope lists it under leak. Alias 'Zeus' is a short, plain binding of the name."
+ },
+ "Cowboy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Erlang HTTP server, documented as a server; internals-level tier fits."
+ },
+ "OpenResty": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Web platform built on nginx that its docs describe as a web server stack; in scope as a platform server."
+ },
+ "Waitress": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Pure-Python WSGI server whose docs call it a server; allowed by the scope's WSGI rule."
+ },
+ "freenginx": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named nginx fork with its own project identity; a server by its project name."
+ },
+ "miniserve": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Rust static-file HTTP server; answers HTTP as its core job."
+ },
+ "h2o": {
+  "member": true,
+  "tier_ok": true,
+  "why": "H2O HTTP server by Kazuho Oku; real and documented as a server."
+ },
+ "Caddy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Caddy web server, listed in scope as off-by-one. Alias 'caddy-custom' is a build or package name; the alias is weak but the entry stands."
+ },
+ "Feersum": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Perl PSGI/AnyEvent HTTP server; real and named as a server."
+ },
+ "ZServer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Zope's built-in HTTP server, named in Zope docs; deep-internals tier fits."
+ }
+}

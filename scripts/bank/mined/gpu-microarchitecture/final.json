@@ -1,0 +1,208 @@
+{
+ "gpu-microarchitecture": [
+  {
+   "name": "Evergreen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Northern Islands",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Southern Islands",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R100",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R200",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R300",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "R600",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Graphics Core Next",
+   "aliases": [
+    "GCN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RDNA",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RDNA 2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RDNA 3",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TeraScale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "Intel Xe",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Larrabee",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Ada Lovelace",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ampere",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Blackwell",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Celsius",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Curie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fermi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hopper",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Kelvin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "Kepler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Maxwell",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Pascal",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Rankine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Rubin",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tesla",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Turing",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Volta",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sea Islands",
+   "aliases": [
+    "CIK"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R500",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CDNA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RDNA 4",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Adreno",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Feynman",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "R420",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "R520",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "gpu-microarchitecture": [
+   "GPU"
+  ]
+ }
+}

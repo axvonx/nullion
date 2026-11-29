@@ -1,0 +1,20 @@
+{
+  "cache-replacement-policy": [
+    {
+      "name": "GreedyDual",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "greedy_dual (caffeine simulator policy directory)",
+      "why": "cost-aware base policy; the simulator implements it as greedy_dual"
+    },
+    {
+      "name": "2Q",
+      "aliases": ["Two-Queue"],
+      "judge": "npe",
+      "evidence": "two_queue (caffeine simulator policy directory)",
+      "why": "scan-resistant two-queue buffer policy; the simulator implements it as two_queue"
+    }
+  ],
+  "womm_candidates": [],
+  "bitflip_candidates": []
+}

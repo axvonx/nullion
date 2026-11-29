@@ -1,0 +1,20 @@
+--- gemini via claude:claude-haiku-5-5 call, 38s, exit 0, prompt 4252 chars, stdout 1446 chars
+[20:14:18] Both files are written, but I could not run the `python3 -I` JSON validation because this session has no shell tool. I checked the structure by reading the files back: the candidates file is valid JSON, and the aliases file is `{}`.
+
+**Counts: kept 10, low 1, dropped 0** (11 disputes).
+
+- **Kept (10):** PIM-SM, MOSPF, NLSP, LEACH, RTMP, IDRP, Directed Diffusion, DECnet Phase IV routing, IPX RIP, PIM.
+- **Low (1):** Etch. Batch line 48 lists it under routing protocols and Cisco protocols, but the title doesn't show it routes. It goes to the Inbox for a person.
+- **Dropped (0).**
+
+Things you should look at:
+
+- **Nine of the kept names have no line in the batch file.** Their evidence is "memory (no source)". The filter prompt allows that only for names that are certain to be real. These are standard protocols that the scope spec itself names, so I kept them. If you want every kept name tied to a mined line, these nine would need a different source.
+- **PIM and PIM-SM are both kept as separate entries.** PIM is the family name and PIM-SM is one of its variants. The "one thing, one entry" rule might want PIM-SM as an alias of PIM instead. I left that for you to decide.
+- **Tiers follow the scope spec's examples** wherever the spec gives one (for example, NLSP is race, MOSPF is leak).
+
+Files:
+- `scripts/bank/mined/routing-protocol/resolved-candidates.json`
+- `scripts/bank/mined/routing-protocol/resolved-aliases.json`
+
+

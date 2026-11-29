@@ -1,0 +1,21 @@
+--- haiku call, 18s, exit 0, prompt 4427 chars, stdout 931 chars
+[15:40:47] ```json
+[
+  {"name": "GRUB", "aliases": ["GRUB 2", "GRUB2", "GNU GRUB", "Grand Unified Bootloader"], "tier": "off-by-one"},
+  {"name": "LILO", "aliases": ["Linux Loader"], "tier": "off-by-one"},
+  {"name": "U-Boot", "aliases": ["Das U-Boot", "uboot"], "tier": "off-by-one"},
+  {"name": "SYSLINUX", "aliases": ["syslinux", "isolinux", "extlinux"], "tier": "off-by-one"},
+  {"name": "Windows Boot Manager", "aliases": ["bootmgr", "BOOTMGR"], "tier": "off-by-one"},
+  {"name": "NTLDR", "aliases": ["NT Loader", "NT OS Loader"], "tier": "npe"},
+  {"name": "Limine", "aliases": ["Limine Bootloader", "Limine boot loader"], "tier": "npe"},
+  {"name": "iPXE", "aliases": ["gPXE", "iPXE boot"], "tier": "npe"},
+  {"name": "systemd-boot", "aliases": ["gummiboot", "sd-boot"], "tier": "npe"},
+  {"name": "Petitboot", "aliases": ["Petit Boot"], "tier": "npe"},
+  {"name": "PXELINUX", "aliases": ["PXE Linux"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py bootloader  [0s, exit 0]
+bootloader: 12 aliases, 0 new answers, 0 promoted from the Inbox
+

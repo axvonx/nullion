@@ -1,0 +1,24 @@
+--- gemini via claude:claude-haiku-5-5 call, 21s, exit 0, prompt 4501 chars, stdout 1804 chars
+3 -I` JSON validation because Bash is disabled in this session. I re-read the candidates file and it is well-formed by inspection, but it has not been parsed by a tool.
+
+Every dispute was kept, and each one is a sub-kind or a listed example in the scope spec:
+
+| Name | Judge | Aliases |
+|---|---|---|
+| navigation mesh | npe | navmesh |
+| finite state machine | off-by-one | FSM |
+| behavior tree | npe | behaviour tree |
+| utility AI | leak | — |
+| goal-oriented action planning | npe | GOAP |
+| hierarchical task network | race | HTN, HTN planning |
+| flocking | off-by-one | boids |
+| Monte Carlo tree search | npe | MCTS |
+
+Notes on the evidence:
+- Pass a dropped all eight, and pass b kept all eight. Pass a's drops look wrong given the scope spec, so it may be worth checking that pass a saw the scope spec.
+- Seven of the eight have `memory (no source)` as evidence. The membership rule allows that only for names you are certain are real, and the scope spec names all seven, so I kept them on that basis.
+- Navigation mesh is the only one backed by a batch line (`DetourNavMesh`). I read that as supporting the kind, since the Detour source is the implementation of navmesh.
+- I dropped the alias "boids flocking" from flocking, since it adds nothing beyond "boids" and the matcher already handles the generic noun.
+- The batch file is almost entirely noise (Wikipedia AI software titles and Detour file names), so none of these eight came from the mined phrases. They are scope-spec names.
+
+

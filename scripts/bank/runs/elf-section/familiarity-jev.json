@@ -1,0 +1,274 @@
+{
+ ".text": {
+  "score": 4.17,
+  "confidence": 0.64
+ },
+ ".data": {
+  "score": 4.28,
+  "confidence": 0.62
+ },
+ ".bss": {
+  "score": 3.97,
+  "confidence": 0.64
+ },
+ ".rodata": {
+  "score": 3.38,
+  "confidence": 0.65
+ },
+ ".dynamic": {
+  "score": 2.69,
+  "confidence": 0.71
+ },
+ ".got": {
+  "score": 2.49,
+  "confidence": 0.64
+ },
+ ".plt": {
+  "score": 2.44,
+  "confidence": 0.64
+ },
+ ".symtab": {
+  "score": 3.36,
+  "confidence": 0.7
+ },
+ ".init_array": {
+  "score": 1.82,
+  "confidence": 0.54
+ },
+ ".eh_frame": {
+  "score": 1.43,
+  "confidence": 0.65
+ },
+ ".strtab": {
+  "score": 2.31,
+  "confidence": 0.54
+ },
+ ".interp": {
+  "score": 2.24,
+  "confidence": 0.56
+ },
+ ".init": {
+  "score": 2.75,
+  "confidence": 0.7
+ },
+ ".fini": {
+  "score": 2.06,
+  "confidence": 0.62
+ },
+ ".dynsym": {
+  "score": 2.04,
+  "confidence": 0.64
+ },
+ ".fini_array": {
+  "score": 1.62,
+  "confidence": 0.59
+ },
+ ".debug_info": {
+  "score": 2.37,
+  "confidence": 0.58
+ },
+ ".shstrtab": {
+  "score": 1.78,
+  "confidence": 0.54
+ },
+ ".comment": {
+  "score": 2.06,
+  "confidence": 0.6
+ },
+ ".dynstr": {
+  "score": 2.07,
+  "confidence": 0.5
+ },
+ ".rela.dyn": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ ".rela.plt": {
+  "score": 1.84,
+  "confidence": 0.51
+ },
+ ".got.plt": {
+  "score": 2.02,
+  "confidence": 0.47
+ },
+ ".hash": {
+  "score": 2.36,
+  "confidence": 0.62
+ },
+ ".eh_frame_hdr": {
+  "score": 0.9,
+  "confidence": 0.69
+ },
+ ".debug_line": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ ".note.gnu.build-id": {
+  "score": 1.12,
+  "confidence": 0.7
+ },
+ ".debug_str": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ ".rela.text": {
+  "score": 1.87,
+  "confidence": 0.5
+ },
+ ".debug_abbrev": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ ".debug_ranges": {
+  "score": 0.87,
+  "confidence": 0.69
+ },
+ ".llvm_stackmaps": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ ".stack_sizes": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ ".ARM.attributes": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ ".gnu.version": {
+  "score": 0.99,
+  "confidence": 0.71
+ },
+ ".gnu.version_r": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ ".tdata": {
+  "score": 1.61,
+  "confidence": 0.58
+ },
+ ".tbss": {
+  "score": 1.19,
+  "confidence": 0.67
+ },
+ ".note.GNU-stack": {
+  "score": 1.26,
+  "confidence": 0.64
+ },
+ ".note.gnu.property": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ ".rel.dyn": {
+  "score": 1.91,
+  "confidence": 0.48
+ },
+ ".rel.plt": {
+  "score": 1.55,
+  "confidence": 0.58
+ },
+ ".plt.got": {
+  "score": 1.31,
+  "confidence": 0.62
+ },
+ ".stab": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ ".debug_frame": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ ".gcc_except_table": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ ".ctors": {
+  "score": 1.76,
+  "confidence": 0.56
+ },
+ ".dtors": {
+  "score": 1.91,
+  "confidence": 0.5
+ },
+ ".note.ABI-tag": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ ".gnu_debuglink": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ ".BTF": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ ".llvm_faultmaps": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ ".llvm.callgraph": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ ".gnu.hash": {
+  "score": 1.22,
+  "confidence": 0.68
+ },
+ ".note.stapsdt": {
+  "score": 0.17,
+  "confidence": 0.91
+ },
+ ".stapsdt.base": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ ".gnu_debugaltlink": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ ".rodata.str1.1": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ ".debug_aranges": {
+  "score": 0.78,
+  "confidence": 0.68
+ },
+ ".tm_clone_table": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "__ksymtab": {
+  "score": 1.42,
+  "confidence": 0.62
+ },
+ "__param": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "__ex_table": {
+  "score": 1.11,
+  "confidence": 0.66
+ },
+ ".modinfo": {
+  "score": 0.89,
+  "confidence": 0.66
+ },
+ ".init.text": {
+  "score": 1.8,
+  "confidence": 0.51
+ },
+ ".note.Linux": {
+  "score": 1.27,
+  "confidence": 0.62
+ },
+ ".data..percpu": {
+  "score": 0.93,
+  "confidence": 0.64
+ },
+ ".gnu.linkonce.this_module": {
+  "score": 0.32,
+  "confidence": 0.85
+ }
+}

@@ -1,0 +1,39 @@
+--- haiku call, 86s, exit 0, prompt 3363 chars, stdout 7070 chars
+ogram Loader", "u-boot spl"], "sub_kind": "Embedded and board loaders", "depth": "deep"},
+  {"name": "MCUboot", "aliases": ["mcuboot"], "sub_kind": "Embedded and board loaders", "depth": "deep"},
+  {"name": "RouterBOOT", "aliases": ["RouterBoot", "routerboot"], "sub_kind": "Embedded and board loaders", "depth": "deep"},
+  {"name": "Depthcharge", "aliases": ["depthcharge", "ChromeOS Depthcharge"], "sub_kind": "Embedded and board loaders", "depth": "deep"},
+  {"name": "pxegrub", "aliases": ["PXE GRUB", "pxe grub"], "sub_kind": "Network loaders", "depth": "deep"},
+  {"name": "pxeboot", "aliases": ["FreeBSD pxeboot"], "sub_kind": "Network loaders", "depth": "deep"},
+  {"name": "iBoot", "aliases": ["iboot"], "sub_kind": "Windows and Apple loaders", "depth": "deep"},
+  {"name": "Low-Level Bootloader", "aliases": ["LLB", "Low Level Bootloader"], "sub_kind": "Windows and Apple loaders", "depth": "deep"},
+  {"name": "pboot", "aliases": ["Solaris pboot"], "sub_kind": "Vendor and historical loaders", "depth": "deep"},
+  {"name": "HP-UX ISL", "aliases": ["ISL", "Initial System Loader"], "sub_kind": "Vendor and historical loaders", "depth": "deep"},
+  {"name": "bootblk", "aliases": ["Solaris bootblk", "SPARC bootblk"], "sub_kind": "Vendor and historical loaders", "depth": "deep"},
+  {"name": "boot1", "aliases": ["FreeBSD boot1"], "sub_kind": "Named boot stages", "depth": "deep"},
+  {"name": "gptboot", "aliases": ["FreeBSD gptboot"], "sub_kind": "Named boot stages", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 26s, exit 0, prompt 3765 chars, stdout 4245 chars
+ember": true, "name": "pygrub", "tier": "heisenbug", "why": "Xen's named bootloader that reads a guest's GRUB config and loads its kernel."},
+{"guess": "efilinux", "member": true, "name": "efilinux", "tier": "heisenbug", "why": "A named minimal EFI bootloader that starts Linux kernels."},
+{"guess": "U-Boot SPL", "member": true, "name": "U-Boot SPL", "tier": "race", "why": "U-Boot's named Secondary Program Loader stage, which loads U-Boot proper and so the OS."},
+{"guess": "MCUboot", "member": true, "name": "MCUboot", "tier": "race", "why": "A named secure bootloader for microcontrollers that verifies and starts the application or RTOS image."},
+{"guess": "RouterBOOT", "member": true, "name": "RouterBOOT", "tier": "heisenbug", "why": "MikroTik's named bootloader that starts RouterOS."},
+{"guess": "Depthcharge", "member": true, "name": "Depthcharge", "tier": "heisenbug", "why": "Chrome OS's named coreboot payload bootloader that loads the Linux kernel."},
+{"guess": "pxegrub", "member": true, "name": "pxegrub", "tier": "heisenbug", "why": "GRUB built as a network boot image, loaded over PXE to start an OS."},
+{"guess": "pxeboot", "member": true, "name": "pxeboot", "tier": "heisenbug", "why": "FreeBSD's named network second-stage loader; the name is also a generic filename, so the match depends on the project meant."},
+{"guess": "iBoot", "member": true, "name": "iBoot", "tier": "race", "why": "Apple's named bootloader for iOS and other devices, which loads the XNU kernel."}]
+```
+
+
+--- haiku call, 13s, exit 0, prompt 3533 chars, stdout 1086 chars
+[15:42:52] [{"guess": "Low-Level Bootloader", "member": false, "name": "Low-Level Bootloader", "tier": "womm", "why": "It is a generic description of a kind of loader, not the name of a specific program."}, {"guess": "pboot", "member": false, "name": "pboot", "tier": "womm", "why": "I can't confirm a named boot loader by this name, so I'm not counting it."}, {"guess": "HP-UX ISL", "member": true, "name": "HP-UX ISL", "tier": "heisenbug", "why": "The Initial System Loader is HP-UX's boot program on PA-RISC systems, and it loads the kernel."}, {"guess": "bootblk", "member": true, "name": "bootblk", "tier": "heisenbug", "why": "Solaris's boot block is a named first-stage program that loads the next boot stage, installed by installboot."}, {"guess": "boot1", "member": true, "name": "boot1", "tier": "heisenbug", "why": "FreeBSD's boot1 is a named stage in its boot chain between boot0 and boot2."}, {"guess": "gptboot", "member": true, "name": "gptboot", "tier": "heisenbug", "why": "FreeBSD's gptboot is a named boot stage for GPT disk layouts that loads the FreeBSD loader."}]
+
+
+--- haiku call, 6s, exit 0, prompt 3493 chars, stdout 397 chars
+[15:42:58] [{"guess": "Low-Level Bootloader", "member": false, "name": "Low-Level Bootloader", "tier": null, "why": "A generic description of a kind of loader, not a named program, so it is not a specific instance."}, {"guess": "pboot", "member": false, "name": "pboot", "tier": null, "why": "I can't identify a bootloader by this name in any codebase or reference, so I'm not sure it is real."}]
+
+

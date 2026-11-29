@@ -1,0 +1,51 @@
+drafted scripts/bank/scopes/ci-service.md (LLM draft: the owner vetoes)
+
+== pipeline ci-service: scripts/bank/pipeline.py ci-service
+[ci-service] plan: running...
+[ci-service] plan: done in 17s
+[ci-service] harvest: running...
+[ci-service] harvest: done in 3s
+[ci-service] filter: running...
+  ci-service: batch-00.b: 14 kept
+  ci-service: batch-00.a: 14 kept
+[ci-service] filter: done in 29s
+[ci-service] compare: running...
+[ci-service] compare: done in 0s
+[ci-service] escalate: running...
+[ci-service] escalate: done in 18s
+[ci-service] merge: running...
+[ci-service] merge: done in 12s
+[ci-service] obvious: running...
+[ci-service] obvious: done in 17s
+[ci-service] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 15/58 real probe answers playable (26%); 4 Inbox-only, 39 added to the Inbox; misses: Buildkite, Cirrus CI, Drone, Concourse, AWS CodeBuild, Google Cloud Build, Bamboo, Xcode Cloud, Bitrise, Codemagic, Heroku CI, Tekton ... (design/recall/ci-service-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! ci-service: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox ci-service: scripts/bank/promote-inbox.py ci-service
+ci-service: 43 promoted
+43 Inbox lines promoted
+
+== pipeline ci-service (from recall): scripts/bank/pipeline.py ci-service --from recall
+[ci-service] plan: done (skipped)
+[ci-service] harvest: done (skipped)
+[ci-service] filter: done (skipped)
+[ci-service] compare: done (skipped)
+[ci-service] escalate: done (skipped)
+[ci-service] merge: done (skipped)
+[ci-service] obvious: done (skipped)
+[ci-service] recall: running...
+[ci-service] recall: done in 11s
+[ci-service] dupes: running...
+[ci-service] dupes: done in 0s
+[ci-service] links: running...
+[ci-service] links: done in 28s
+[ci-service] precision: running...
+[ci-service] precision: done in 22s
+[ci-service] report: running...
+[ci-service] report: done in 0s
+[ci-service] COMPLETE (still status: draft). Report: bank/reports/ci-service.md
+[ci-service] NEEDS A LOOK: link coverage: 13/61 answers have a verified link (21%); prompt link yes
+[ci-service] NEEDS A LOOK: scripts/bank/plans/ci-service.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[ci-service] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (AnthillPro; CruiseControl, Wercker): the owner vets them
+[ci-service] NEEDS A LOOK: scripts/bank/obvious-draft/ci-service.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

@@ -1,0 +1,227 @@
+[
+ {
+  "name": "Turing machine",
+  "aliases": [
+   "Turing machines",
+   "TM model"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "finite automaton",
+  "aliases": [
+   "finite automata",
+   "finite state automaton",
+   "finite state machine",
+   "FSM"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "lambda calculus",
+  "aliases": [
+   "lambda-calculus",
+   "untyped lambda calculus",
+   "lambda calc"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Game of Life",
+  "aliases": [
+   "Conway's Game of Life",
+   "Conways Game of Life",
+   "Life"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "cellular automaton",
+  "aliases": [
+   "cellular automata",
+   "cellular automata model"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Petri net",
+  "aliases": [
+   "Petri nets",
+   "place-transition net",
+   "Petri"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "deterministic finite automaton",
+  "aliases": [
+   "DFA",
+   "deterministic finite automata"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nondeterministic Turing machine",
+  "aliases": [
+   "nondeterministic Turing machines",
+   "non-deterministic Turing machine"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pushdown automaton",
+  "aliases": [
+   "pushdown automata",
+   "PDA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "random access machine",
+  "aliases": [
+   "RAM",
+   "RAM model",
+   "random-access machine"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "register machine",
+  "aliases": [
+   "register machines",
+   "Minsky register machine"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PRAM",
+  "aliases": [
+   "parallel random access machine",
+   "PRAM model"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "actor model",
+  "aliases": [
+   "actors",
+   "actor model of computation",
+   "actor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MapReduce",
+  "aliases": [
+   "Map reduce",
+   "map-reduce",
+   "MapReduce model"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "perceptron",
+  "aliases": [
+   "perceptrons",
+   "Rosenblatt perceptron",
+   "multilayer perceptron"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Boltzmann machine",
+  "aliases": [
+   "Boltzmann machines"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "neural Turing machine",
+  "aliases": [
+   "NTM",
+   "neural Turing machines"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Markov chain",
+  "aliases": [
+   "Markov chains",
+   "Markov model"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "rewriting system",
+  "aliases": [
+   "term rewriting",
+   "term rewriting system",
+   "string rewriting"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "graph rewriting system",
+  "aliases": [
+   "graph rewriting",
+   "graph grammar"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Lindenmayer system",
+  "aliases": [
+   "L-system",
+   "L-systems",
+   "Lindenmayer systems"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Boolean circuit",
+  "aliases": [
+   "Boolean circuits",
+   "boolean circuit model"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "quantum circuit model",
+  "aliases": [
+   "quantum circuit",
+   "quantum circuits"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "finite state transducer",
+  "aliases": [
+   "finite-state transducer",
+   "FST"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "elementary cellular automaton",
+  "aliases": [
+   "Rule 110",
+   "Rule 30",
+   "elementary CA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mealy machine",
+  "aliases": [
+   "Mealy machines"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Moore machine",
+  "aliases": [
+   "Moore machines"
+  ],
+  "tier": "npe"
+ }
+]

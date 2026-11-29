@@ -1,0 +1,38 @@
+{
+  "linux-sysctl-key": [
+    {"name": "kernel.pid_max", "aliases": ["/proc/sys/kernel/pid_max"], "judge": "npe", "evidence": "313 pid_max", "why": "sets the kernel's PID ceiling; many sysadmins know it"},
+    {"name": "kernel.hung_task_panic", "aliases": ["/proc/sys/kernel/hung_task_panic"], "judge": "heisenbug", "evidence": "424 hung_task_panic", "why": "panics on hung tasks; deep watchdog internals"},
+    {"name": "kernel.softlockup_panic", "aliases": ["/proc/sys/kernel/softlockup_panic"], "judge": "heisenbug", "evidence": "230 softlockup_panic", "why": "panics on soft lockup; watchdog internals"},
+    {"name": "kernel.hardlockup_panic", "aliases": ["/proc/sys/kernel/hardlockup_panic"], "judge": "heisenbug", "evidence": "229 hardlockup_panic", "why": "panics on hard lockup; watchdog internals"},
+    {"name": "kernel.sched_util_clamp_max", "aliases": ["/proc/sys/kernel/sched_util_clamp_max"], "judge": "heisenbug", "evidence": "716 sched_util_clamp_max", "why": "global utilisation clamp for the scheduler; scheduler internals"},
+    {"name": "vm.dirty_ratio", "aliases": ["/proc/sys/vm/dirty_ratio"], "judge": "leak", "evidence": "279 dirty_ratio", "why": "writeback threshold; systems people know it"},
+    {"name": "vm.dirty_background_ratio", "aliases": ["/proc/sys/vm/dirty_background_ratio"], "judge": "leak", "evidence": "392 dirty_background_ratio", "why": "background writeback threshold; systems people know it"},
+    {"name": "vm.overcommit_ratio", "aliases": ["/proc/sys/vm/overcommit_ratio"], "judge": "race", "evidence": "293 overcommit_ratio", "why": "overcommit percentage used with overcommit_memory=2"},
+    {"name": "vm.min_unmapped_ratio", "aliases": ["/proc/sys/vm/min_unmapped_ratio"], "judge": "heisenbug", "evidence": "409 min_unmapped_ratio", "why": "NUMA page-cache reclaim floor; deep internals"},
+    {"name": "vm.min_slab_ratio", "aliases": ["/proc/sys/vm/min_slab_ratio"], "judge": "heisenbug", "evidence": "411 min_slab_ratio", "why": "NUMA slab reclaim floor; deep internals"},
+    {"name": "vm.lowmem_reserve_ratio", "aliases": ["/proc/sys/vm/lowmem_reserve_ratio"], "judge": "heisenbug", "evidence": "410 lowmem_reserve_ratio", "why": "lowmem protection per zone; deep internals"},
+    {"name": "net.ipv4.ip_forward", "aliases": ["/proc/sys/net/ipv4/ip_forward"], "judge": "off-by-one", "evidence": "165 ip_forward", "why": "turns on IPv4 packet forwarding; nearly everyone names it"},
+    {"name": "net.ipv4.tcp_syncookies", "aliases": ["/proc/sys/net/ipv4/tcp_syncookies"], "judge": "leak", "evidence": "1285 tcp_syncookies", "why": "SYN flood defence; systems people know it"},
+    {"name": "net.ipv4.tcp_fastopen", "aliases": ["/proc/sys/net/ipv4/tcp_fastopen"], "judge": "race", "evidence": "366 tcp_fastopen", "why": "TCP Fast Open switch; network specialists know it"},
+    {"name": "net.ipv4.tcp_challenge_ack_limit", "aliases": ["/proc/sys/net/ipv4/tcp_challenge_ack_limit"], "judge": "heisenbug", "evidence": "1286 tcp_challenge_ack_limit", "why": "challenge-ACK rate limit; TCP internals"},
+    {"name": "net.ipv4.tcp_pacing_ss_ratio", "aliases": ["/proc/sys/net/ipv4/tcp_pacing_ss_ratio"], "judge": "heisenbug", "evidence": "1284 tcp_pacing_ss_ratio", "why": "slow-start pacing ratio; TCP internals"},
+    {"name": "net.ipv4.tcp_pacing_ca_ratio", "aliases": ["/proc/sys/net/ipv4/tcp_pacing_ca_ratio"], "judge": "heisenbug", "evidence": "1287 tcp_pacing_ca_ratio", "why": "congestion-avoidance pacing ratio; TCP internals"},
+    {"name": "net.core.rmem_max", "aliases": ["/proc/sys/net/core/rmem_max"], "judge": "npe", "evidence": "497 rmem_max", "why": "max socket receive buffer; many tuning guides name it"},
+    {"name": "net.core.wmem_max", "aliases": ["/proc/sys/net/core/wmem_max"], "judge": "npe", "evidence": "253 wmem_max", "why": "max socket send buffer; many tuning guides name it"},
+    {"name": "net.core.optmem_max", "aliases": ["/proc/sys/net/core/optmem_max"], "judge": "heisenbug", "evidence": "188 optmem_max", "why": "per-socket ancillary buffer cap; deep socket internals"},
+    {"name": "net.core.skb_defer_max", "aliases": ["/proc/sys/net/core/skb_defer_max"], "judge": "heisenbug", "evidence": "825 skb_defer_max", "why": "cap on deferred skb frees; network stack internals"},
+    {"name": "net.netfilter.nf_conntrack_max", "aliases": ["/proc/sys/net/netfilter/nf_conntrack_max"], "judge": "leak", "evidence": "263 nf_conntrack_max", "why": "connection tracking table size; firewall admins know it"},
+    {"name": "net.netfilter.nf_conntrack_expect_max", "aliases": ["/proc/sys/net/netfilter/nf_conntrack_expect_max"], "judge": "heisenbug", "evidence": "1174 nf_conntrack_expect_max", "why": "expectation table cap for helpers; netfilter internals"},
+    {"name": "net.ipv4.vs.sync_qlen_max", "aliases": ["/proc/sys/net/ipv4/vs/sync_qlen_max"], "judge": "heisenbug", "evidence": "1209 sync_qlen_max", "why": "IPVS sync queue cap; load-balancer internals"}
+  ],
+  "womm_candidates": [
+    {"name": "kernel.hung_task_panic", "aliases": ["/proc/sys/kernel/hung_task_panic"], "judge": "heisenbug", "evidence": "424 hung_task_panic", "why": "sounds like deep kernel lore, but a single watchdog switch"},
+    {"name": "kernel.hardlockup_panic", "aliases": ["/proc/sys/kernel/hardlockup_panic"], "judge": "heisenbug", "evidence": "229 hardlockup_panic", "why": "sounds like expert-only lockup lore"},
+    {"name": "kernel.sched_util_clamp_max", "aliases": ["/proc/sys/kernel/sched_util_clamp_max"], "judge": "heisenbug", "evidence": "716 sched_util_clamp_max", "why": "sounds like scheduler wizardry, is just a clamp"}
+  ],
+  "bitflip_candidates": [
+    {"name": "net.ipv4.tcp_pacing_ss_ratio", "aliases": ["/proc/sys/net/ipv4/tcp_pacing_ss_ratio"], "judge": "heisenbug", "evidence": "1284 tcp_pacing_ss_ratio", "why": "a delightfully obscure pacing knob almost nobody has met"},
+    {"name": "vm.lowmem_reserve_ratio", "aliases": ["/proc/sys/vm/lowmem_reserve_ratio"], "judge": "heisenbug", "evidence": "410 lowmem_reserve_ratio", "why": "a per-zone reserve nobody expects to be asked for"},
+    {"name": "net.core.optmem_max", "aliases": ["/proc/sys/net/core/optmem_max"], "judge": "heisenbug", "evidence": "188 optmem_max", "why": "an ancillary-buffer cap that reads like a typo of something real"}
+  ]
+}

@@ -1,0 +1,872 @@
+{
+ "domain-specific-language": [
+  {
+   "name": "SQL",
+   "aliases": [
+    "PL/SQL",
+    "Transact-SQL",
+    "PL/pgSQL",
+    "SQL PL",
+    "SQL/PSM",
+    "SQL:2016",
+    "SQL:2023",
+    "SQLf"
+   ],
+   "judge": "off-by-one",
+   "evidence": "SQL (Query languages list)",
+   "why": "standard database query language"
+  },
+  {
+   "name": "HTML",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "markup language nearly everyone names"
+  },
+  {
+   "name": "regular expressions",
+   "aliases": [
+    "regex",
+    "regexp"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "pattern notation everyone meets"
+  },
+  {
+   "name": "Make",
+   "aliases": [
+    "GNU Make"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "build-tool language nearly everyone names"
+  },
+  {
+   "name": "Markdown",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "lightweight markup everyone meets"
+  },
+  {
+   "name": "Verilog",
+   "aliases": [
+    "Verilog-AMS",
+    "Verilog-A"
+   ],
+   "judge": "npe",
+   "evidence": "Verilog (HDL list)",
+   "why": "hardware description language many know"
+  },
+  {
+   "name": "GraphQL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GraphQL (Query languages list)",
+   "why": "API query language many know"
+  },
+  {
+   "name": "Puppet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "configuration DSL many sysadmins know"
+  },
+  {
+   "name": "Nix",
+   "aliases": [
+    "Nix expression language"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "package-manager language many know"
+  },
+  {
+   "name": "Gherkin",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "BDD specification syntax many know"
+  },
+  {
+   "name": "AWK",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AWK (Domain-specific list)",
+   "why": "text-processing language many know"
+  },
+  {
+   "name": "XPath",
+   "aliases": [
+    "XPath 2.0",
+    "XPath 3"
+   ],
+   "judge": "npe",
+   "evidence": "XPath (Query languages list)",
+   "why": "XML node-selection notation many know"
+  },
+  {
+   "name": "Language Integrated Query",
+   "aliases": [
+    "LINQ"
+   ],
+   "judge": "npe",
+   "evidence": "Language Integrated Query (Domain-specific list)",
+   "why": "C# query syntax many know"
+  },
+  {
+   "name": "JSX",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "embedded UI markup React users know"
+  },
+  {
+   "name": "jq",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Jq (programming language)",
+   "why": "JSON processing DSL developers know"
+  },
+  {
+   "name": "MultiDimensional eXpressions",
+   "aliases": [
+    "MDX"
+   ],
+   "judge": "leak",
+   "evidence": "MultiDimensional eXpressions (Query languages list)",
+   "why": "BI query language specialists know"
+  },
+  {
+   "name": "Data Analysis Expressions",
+   "aliases": [
+    "DAX"
+   ],
+   "judge": "leak",
+   "evidence": "Data Analysis Expressions (Query languages list)",
+   "why": "Power BI formula language"
+  },
+  {
+   "name": "XSLT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "XSLT (Domain-specific list)",
+   "why": "XML transformation language, specialists know"
+  },
+  {
+   "name": "Tcl",
+   "aliases": [
+    "Tool Command Language"
+   ],
+   "judge": "leak",
+   "evidence": "Tcl (programming language)",
+   "why": "embedded scripting for tools"
+  },
+  {
+   "name": "PostScript",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PostScript (Domain-specific list)",
+   "why": "page-description language, deep but known"
+  },
+  {
+   "name": "sed",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Unix stream editor language"
+  },
+  {
+   "name": "LaTeX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "typesetting markup specialists know"
+  },
+  {
+   "name": "Troff",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Troff (Domain-specific list)",
+   "why": "Unix typesetting macros, specialists"
+  },
+  {
+   "name": "Wolfram Language",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wolfram Language (Domain-specific list)",
+   "why": "Mathematica's language, mathematicians know"
+  },
+  {
+   "name": "AutoLISP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AutoLISP (Domain-specific list)",
+   "why": "AutoCAD-embedded Lisp dialect"
+  },
+  {
+   "name": "HyperTalk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HyperTalk (Domain-specific list)",
+   "why": "HyperCard scripting language"
+  },
+  {
+   "name": "Karel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Karel (programming language)",
+   "why": "robot teaching language"
+  },
+  {
+   "name": "Music Macro Language",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Music Macro Language (Domain-specific list)",
+   "why": "music notation language"
+  },
+  {
+   "name": "SAS language",
+   "aliases": [
+    "SAS"
+   ],
+   "judge": "leak",
+   "evidence": "SAS language (Domain-specific list)",
+   "why": "statistics DSL, analysts know"
+  },
+  {
+   "name": "QuakeC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "QuakeC (Domain-specific list)",
+   "why": "Quake game-logic language"
+  },
+  {
+   "name": "Pig Latin",
+   "aliases": [
+    "Apache Pig"
+   ],
+   "judge": "leak",
+   "evidence": "Apache Pig (Domain-specific list)",
+   "why": "Hadoop dataflow language, specialists"
+  },
+  {
+   "name": "Datalog",
+   "aliases": [
+    "Disjunctive Datalog",
+    "Vadalog"
+   ],
+   "judge": "race",
+   "evidence": "Datalog (Query languages list)",
+   "why": "logic query language specialists know"
+  },
+  {
+   "name": "Starlark",
+   "aliases": [
+    "Bazel Starlark"
+   ],
+   "judge": "race",
+   "evidence": "Starlark (Domain-specific list)",
+   "why": "Bazel and Buck build language"
+  },
+  {
+   "name": "AMPL",
+   "aliases": [
+    "A Mathematical Programming Language"
+   ],
+   "judge": "race",
+   "evidence": "AMPL (Domain-specific list)",
+   "why": "optimisation modelling language"
+  },
+  {
+   "name": "SVG path syntax",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "path-data notation in SVG"
+  },
+  {
+   "name": "Lua",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lua (Domain-specific list)",
+   "why": "embedded scripting for nginx, Redis"
+  },
+  {
+   "name": "Stan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stan (software) (Domain-specific list)",
+   "why": "probabilistic modelling language"
+  },
+  {
+   "name": "Halide",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "image-processing DSL in C++"
+  },
+  {
+   "name": "Gremlin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gremlin (query language)",
+   "why": "graph traversal query language"
+  },
+  {
+   "name": "Cypher",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cypher (query language)",
+   "why": "Neo4j graph query language"
+  },
+  {
+   "name": "XQuery",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "XQuery (Query languages list)",
+   "why": "XML query language, specialists"
+  },
+  {
+   "name": "Query by Example",
+   "aliases": [
+    "QBE"
+   ],
+   "judge": "race",
+   "evidence": "Query by Example (Query languages list)",
+   "why": "visual query language"
+  },
+  {
+   "name": "Object Query Language",
+   "aliases": [
+    "OQL"
+   ],
+   "judge": "race",
+   "evidence": "Object Query Language (Query languages list)",
+   "why": "object database query language"
+  },
+  {
+   "name": "Jakarta Persistence Query Language",
+   "aliases": [
+    "JPQL"
+   ],
+   "judge": "race",
+   "evidence": "Jakarta Persistence Query Language (Query languages list)",
+   "why": "JPA query language"
+  },
+  {
+   "name": "Facebook Query Language",
+   "aliases": [
+    "FQL"
+   ],
+   "judge": "race",
+   "evidence": "Facebook Query Language (Query languages list)",
+   "why": "Facebook's former query language"
+  },
+  {
+   "name": "WQL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WQL (Query languages list)",
+   "why": "WMI query language, sysadmins"
+  },
+  {
+   "name": "Expect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Expect (Domain-specific list)",
+   "why": "Tcl-based automation scripting"
+  },
+  {
+   "name": "AppleScript",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AppleScript (Domain-specific list)",
+   "why": "macOS automation scripting"
+  },
+  {
+   "name": "TLA+",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TLA+ (Specification languages list)",
+   "why": "distributed-systems specification language"
+  },
+  {
+   "name": "MiniZinc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MiniZinc (Domain-specific list)",
+   "why": "constraint modelling language"
+  },
+  {
+   "name": "Object Constraint Language",
+   "aliases": [
+    "OCL"
+   ],
+   "judge": "race",
+   "evidence": "Object Constraint Language (Specification languages list)",
+   "why": "UML constraint notation"
+  },
+  {
+   "name": "Java Modeling Language",
+   "aliases": [
+    "JML"
+   ],
+   "judge": "race",
+   "evidence": "Java Modeling Language (Specification languages list)",
+   "why": "Java contract notation"
+  },
+  {
+   "name": "Chisel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chisel (programming language)",
+   "why": "Scala-embedded hardware language"
+  },
+  {
+   "name": "SystemRDL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SystemRDL (HDL list)",
+   "why": "register description language"
+  },
+  {
+   "name": "Ragel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ragel (Domain-specific list)",
+   "why": "state-machine compiler language"
+  },
+  {
+   "name": "GAMS",
+   "aliases": [
+    "General algebraic modeling system"
+   ],
+   "judge": "race",
+   "evidence": "General algebraic modeling system (Domain-specific list)",
+   "why": "optimisation modelling language"
+  },
+  {
+   "name": "CodeQL",
+   "aliases": [
+    ".QL"
+   ],
+   "judge": "race",
+   "evidence": ".QL (Query languages list)",
+   "why": "Semmle's code-query language"
+  },
+  {
+   "name": "QML",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Qt declarative UI language"
+  },
+  {
+   "name": "Csound",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Csound (Domain-specific list)",
+   "why": "audio synthesis language"
+  },
+  {
+   "name": "FAUST",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FAUST (programming language)",
+   "why": "functional audio DSL"
+  },
+  {
+   "name": "IDL",
+   "aliases": [
+    "Interactive Data Language"
+   ],
+   "judge": "race",
+   "evidence": "IDL (programming language)",
+   "why": "data-analysis language, astronomers"
+  },
+  {
+   "name": "Kyma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kyma (sound design language)",
+   "why": "sound-design language"
+  },
+  {
+   "name": "Lustre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lustre (programming language) (HDL list)",
+   "why": "synchronous dataflow language"
+  },
+  {
+   "name": "Esterel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Esterel (HDL list)",
+   "why": "synchronous reactive language"
+  },
+  {
+   "name": "Alloy",
+   "aliases": [
+    "Alloy specification language"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Alloy (specification language)",
+   "why": "relational modelling notation"
+  },
+  {
+   "name": "Modelica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Modelica (Domain-specific list)",
+   "why": "equation-based modelling language"
+  },
+  {
+   "name": "Dhall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "typed configuration language"
+  },
+  {
+   "name": "Averest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Averest (HDL list)",
+   "why": "synchronous language"
+  },
+  {
+   "name": "SIGNAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGNAL (programming language) (HDL list)",
+   "why": "synchronous dataflow language"
+  },
+  {
+   "name": "Promela",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Promela (Specification languages list)",
+   "why": "SPIN model-checker language"
+  },
+  {
+   "name": "PlusCal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PlusCal (Specification languages list)",
+   "why": "algorithm language compiled to TLA+"
+  },
+  {
+   "name": "Object-Z",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Object-Z (Specification languages list)",
+   "why": "object extension of Z"
+  },
+  {
+   "name": "PEPA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PEPA (Formal specification languages list)",
+   "why": "performance process algebra"
+  },
+  {
+   "name": "MCRL2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MCRL2 (Formal specification languages list)",
+   "why": "process algebra toolset language"
+  },
+  {
+   "name": "Perfect Developer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Perfect Developer (Specification languages list)",
+   "why": "verified-program specification language"
+  },
+  {
+   "name": "Property Specification Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Property Specification Language (HDL list)",
+   "why": "hardware assertion language"
+  },
+  {
+   "name": "Altera Hardware Description Language",
+   "aliases": [
+    "AHDL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Altera Hardware Description Language (HDL list)",
+   "why": "Altera PLD language"
+  },
+  {
+   "name": "AHPL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AHPL (HDL list)",
+   "why": "early hardware programming language"
+  },
+  {
+   "name": "PALASM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PALASM (HDL list)",
+   "why": "PAL-device assembler language"
+  },
+  {
+   "name": "Handel-C",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Handel-C (HDL list)",
+   "why": "C-like hardware language"
+  },
+  {
+   "name": "ELLA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ELLA (programming language) (HDL list)",
+   "why": "hardware description language"
+  },
+  {
+   "name": "Translational Backus–Naur form",
+   "aliases": [
+    "TBNF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Translational Backus–Naur form (Domain-specific list)",
+   "why": "parser notation"
+  },
+  {
+   "name": "Augmented Backus-Naur Form",
+   "aliases": [
+    "ABNF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "IETF grammar metalanguage"
+  },
+  {
+   "name": "Syntax Definition Formalism",
+   "aliases": [
+    "SDF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Syntax Definition Formalism (Domain-specific list)",
+   "why": "grammar formalism"
+  },
+  {
+   "name": "ShEx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ShEx (Query languages list)",
+   "why": "RDF shape validation language"
+  },
+  {
+   "name": "Astronomical Data Query Language",
+   "aliases": [
+    "ADQL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Astronomical Data Query Language (Domain-specific list)",
+   "why": "astronomy query language"
+  },
+  {
+   "name": "Chess Query Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chess Query Language (Domain-specific list)",
+   "why": "chess database query language"
+  },
+  {
+   "name": "HTSQL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTSQL (Query languages list)",
+   "why": "URL-based SQL notation"
+  },
+  {
+   "name": "Jaql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jaql (Query languages list)",
+   "why": "JSON query language"
+  },
+  {
+   "name": "Data Mining Extensions",
+   "aliases": [
+    "DMX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Data Mining Extensions (Query languages list)",
+   "why": "SQL-style data-mining language"
+  },
+  {
+   "name": "Printer Command Language",
+   "aliases": [
+    "PCL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Printer Command Language (Domain-specific list)",
+   "why": "printer control language"
+  },
+  {
+   "name": "Printer Job Language",
+   "aliases": [
+    "PJL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Printer Job Language (Domain-specific list)",
+   "why": "printer job control language"
+  },
+  {
+   "name": "HP-GL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP-GL (Domain-specific list)",
+   "why": "plotter control language"
+  },
+  {
+   "name": "Interpress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Interpress (Domain-specific list)",
+   "why": "Xerox page-description language"
+  },
+  {
+   "name": "EJB QL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EJB QL (Domain-specific list)",
+   "why": "EJB query language, JPQL's predecessor"
+  },
+  {
+   "name": "IBM Business System 12",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM Business System 12 (Query languages list)",
+   "why": "IBM database query language"
+  },
+  {
+   "name": "ISBL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISBL (Query languages list)",
+   "why": "IBM database language"
+  },
+  {
+   "name": "XUL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XUL (Query languages list)",
+   "why": "Mozilla XML UI language"
+  },
+  {
+   "name": "XProc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XProc (Domain-specific list)",
+   "why": "XML pipeline language"
+  },
+  {
+   "name": "KUKA Robot Language",
+   "aliases": [
+    "KRL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KUKA Robot Language (Domain-specific list)",
+   "why": "industrial robot language"
+  },
+  {
+   "name": "RAPID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RAPID (Domain-specific list)",
+   "why": "ABB industrial robot language"
+  },
+  {
+   "name": "Game Description Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Game Description Language (Domain-specific list)",
+   "why": "general game playing rules language"
+  },
+  {
+   "name": "Hierarchical Music Specification Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hierarchical Music Specification Language (Domain-specific list)",
+   "why": "music specification language"
+  },
+  {
+   "name": "Structured Audio Orchestra Language",
+   "aliases": [
+    "SAOL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Structured Audio Orchestra Language (Domain-specific list)",
+   "why": "MPEG-4 audio synthesis language"
+  },
+  {
+   "name": "Game Oriented Assembly Lisp",
+   "aliases": [
+    "GOAL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Game Oriented Assembly Lisp (Domain-specific list)",
+   "why": "Jak-era game scripting Lisp"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "PostScript",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PostScript (Domain-specific list)",
+   "why": "feels obscure, everyone's printer speaks it"
+  },
+  {
+   "name": "Starlark",
+   "aliases": [
+    "Bazel Starlark"
+   ],
+   "judge": "race",
+   "evidence": "Starlark (Domain-specific list)",
+   "why": "sounds niche, daily Bazel users know it"
+  },
+  {
+   "name": "Jsonnet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "picked as clever, widely used config DSL"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Averest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Averest (HDL list)",
+   "why": "obscure synchronous language, perfect deep cut"
+  },
+  {
+   "name": "Promela",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Promela (Specification languages list)",
+   "why": "SPIN's model language, delightfully deep"
+  },
+  {
+   "name": "Syntax Definition Formalism",
+   "aliases": [
+    "SDF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Syntax Definition Formalism (Domain-specific list)",
+   "why": "grammar formalism few have heard of"
+  }
+ ]
+}

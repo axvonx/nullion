@@ -1,0 +1,61 @@
+[
+ {
+  "name": "Nmap",
+  "aliases": [
+   "Network Mapper"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Metasploit",
+  "aliases": [
+   "Metasploit Framework",
+   "msf"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Burp Suite",
+  "aliases": [
+   "Burp",
+   "BurpSuite"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Wireshark",
+  "aliases": [
+   "Ethereal"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Nessus",
+  "aliases": [
+   "Tenable Nessus"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mimikatz",
+  "aliases": [
+   "mimi katz"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sqlmap",
+  "aliases": [
+   "SQL Map"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "John the Ripper",
+  "aliases": [
+   "John",
+   "JtR"
+  ],
+  "tier": "npe"
+ }
+]

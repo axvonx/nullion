@@ -2,11 +2,81 @@
 id: image-filter · domain: data-graphics-algorithms · status: draft
 > Any named convolution, edge-preserving or edge-detecting image filter from image processing literature.
 
-## Inbox
-- Gaussian blur (suggested: off-by-one)
-- median filter (suggested: off-by-one)
-- Sobel operator (suggested: off-by-one)
-- guided filter (suggested: heisenbug)
-- non-local means (suggested: heisenbug)
-- anisotropic diffusion (suggested: heisenbug)
-- domain transform filter (suggested: heisenbug)
+## Off-by-one
+- Sepia | sepia filter | sepia tone | sepia toning (auto)
+- Motion blur (auto)
+- Pixelate (auto)
+
+## Works on my machine
+- Bilateral filter
+- Guided filter
+- Wiener filter
+
+## Null pointer exception
+- Gaussian blur | Gaussian filter | Gaussian smoothing | Gaussian blurring (auto)
+- Median filter | median blur | median filtering | median smoothing (auto)
+- Histogram equalization | histogram equalisation | equalize hist | histogram eq | histogram equalize (auto)
+- Emboss | emboss filter | embossing | embossing filter (auto)
+- Vignette (auto)
+- Mosaic (auto)
+- Posterise (auto)
+- Gamma correction (auto)
+- Sobel operator | Sobel | Sobel filter | Sobel edge detection | Sobel edge detector (auto)
+- Bilinear (auto)
+- Bicubic (auto)
+- Nearest-neighbour (auto)
+- Canny edge detector | Canny | Canny edge detection | Canny filter (auto)
+- Unsharp mask | unsharp (auto)
+- Box blur | box filter (auto)
+- Laplacian operator | Laplacian filter (auto)
+- Solarise (auto)
+- Mean filter (auto)
+- Oil paint (auto)
+
+## Memory leak
+- Butterworth filter (auto)
+- Gabor filter | Gabor | Gabor filters | Gabor wavelet (auto)
+- Lanczos (auto)
+
+## Race condition
+- Laplacian of Gaussian (auto)
+- Floyd-Steinberg (auto)
+- Bayer ordered dithering (auto)
+
+## Heisenbug
+- BlurPool (auto)
+- DexiNed (auto)
+- non-local means (auto)
+- anisotropic diffusion (auto)
+- domain transform filter (auto)
+- Roberts cross (auto)
+- Marr-Hildreth (auto)
+- Kirsch operator (auto)
+- hq2x (auto)
+- Scale2x (auto)
+- EPX (auto)
+- Jarvis-Judice-Ninke (auto)
+- Riemersma dithering (auto)
+- Multi-scale Retinex (auto)
+- feColorMatrix (auto)
+- Prewitt (auto)
+- Morphological closing (auto)
+- Scharr operator (auto)
+- Catmull-Rom (auto)
+- Erosion (auto)
+- Dilation (auto)
+- Kuwahara filter | Kuwahara (auto)
+- CLAHE (auto)
+- Atkinson dithering (auto)
+- Top-hat transform (auto)
+- Morphological gradient (auto)
+- Morphological opening (auto)
+- feGaussianBlur (auto)
+- Difference of Gaussians (auto)
+- Mitchell-Netravali (auto)
+- xBR (auto)
+- Stucki (auto)
+- Burkes dithering (auto)
+
+## Bit Flip
+- StackBlur

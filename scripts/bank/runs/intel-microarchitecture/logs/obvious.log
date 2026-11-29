@@ -1,0 +1,22 @@
+--- haiku call, 13s, exit 0, prompt 4730 chars, stdout 918 chars
+[15:29:26] ```json
+[
+  {"name": "Skylake", "aliases": ["Sky Lake"], "tier": "off-by-one"},
+  {"name": "Haswell", "aliases": ["Has well"], "tier": "off-by-one"},
+  {"name": "Sandy Bridge", "aliases": ["Sandybridge", "SNB"], "tier": "off-by-one"},
+  {"name": "Nehalem", "aliases": ["Nehalem microarchitecture"], "tier": "off-by-one"},
+  {"name": "NetBurst", "aliases": ["Net Burst"], "tier": "off-by-one"},
+  {"name": "Ivy Bridge", "aliases": ["Ivybridge", "IVB"], "tier": "off-by-one"},
+  {"name": "Alder Lake", "aliases": ["Alderlake", "ADL"], "tier": "npe"},
+  {"name": "Coffee Lake", "aliases": ["Coffeelake", "CFL"], "tier": "npe"},
+  {"name": "Kaby Lake", "aliases": ["Kabylake", "KBL"], "tier": "npe"},
+  {"name": "Ice Lake", "aliases": ["Icelake", "ICL"], "tier": "npe"},
+  {"name": "Westmere", "aliases": ["WSM"], "tier": "npe"},
+  {"name": "Raptor Lake", "aliases": ["Raptorlake", "RPL"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py intel-microarchitecture  [0s, exit 0]
+intel-microarchitecture: 8 aliases, 1 new answers, 0 promoted from the Inbox
+

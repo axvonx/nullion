@@ -1,0 +1,298 @@
+[
+ {
+  "name": "CodeSonar",
+  "a": {
+   "name": "CodeSonar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CodeSonar (Wikipedia Category:Static program analysis tools)",
+   "why": "whole-program bug finder from GrammaTech"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Klocwork",
+  "a": {
+   "name": "Klocwork",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Klocwork (Wikipedia Category:Static program analysis tools)",
+   "why": "commercial C/C++ and Java analyser"
+  },
+  "b": {
+   "name": "Klocwork",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Klocwork",
+   "why": "commercial C/C++ analyser, specialist"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ESC/Java",
+  "a": {
+   "name": "ESC/Java",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ESC/Java (Wikipedia Category:Static program analysis tools)",
+   "why": "extended static checker for Java"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cflow",
+  "a": {
+   "name": "Cflow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cflow (Wikipedia Category:Static program analysis tools); cflow (Repology opensuse_leap_15_5)",
+   "why": "C call-graph analyser"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Veracode",
+  "a": {
+   "name": "Veracode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Veracode (Wikipedia Category:Static program analysis tools)",
+   "why": "commercial SAST service"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Checkmarx",
+  "a": {
+   "name": "Checkmarx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Checkmarx (Wikipedia Category:Static program analysis tools)",
+   "why": "commercial SAST product"
+  },
+  "b": {
+   "name": "Checkmarx",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Checkmarx",
+   "why": "commercial security scanner"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Coala",
+  "a": {
+   "name": "Coala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coala (software) (Wikipedia Category:Static program analysis tools)",
+   "why": "linting framework for many languages"
+  },
+  "b": {
+   "name": "coala",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Coala (software)",
+   "why": "multi-language linting framework"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CodeScene",
+  "a": {
+   "name": "CodeScene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CodeScene (Wikipedia Category:Static program analysis tools)",
+   "why": "code health analyser"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Qodana",
+  "a": {
+   "name": "Qodana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qodana (Wikipedia Category:Static program analysis tools)",
+   "why": "JetBrains code quality platform"
+  },
+  "b": {
+   "name": "Qodana",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Qodana",
+   "why": "JetBrains inspection platform"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NDepend",
+  "a": {
+   "name": "NDepend",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NDepend (Wikipedia Category:Static program analysis tools)",
+   "why": ".NET rule-based code analyser"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CppDepend",
+  "a": {
+   "name": "CppDepend",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cppdepend (Wikipedia Category:Static program analysis tools)",
+   "why": "C++ rule-based code analyser"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JArchitect",
+  "a": {
+   "name": "JArchitect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JArchitect (Wikipedia Category:Static program analysis tools)",
+   "why": "Java rule-based code analyser"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Perl::Critic",
+  "a": {
+   "name": "Perl::Critic",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Perl::Critic (Wikipedia Category:Static program analysis)",
+   "why": "Perl static analyser"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RIPS",
+  "a": {
+   "name": "RIPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RIPS (Wikipedia Category:Static program analysis tools)",
+   "why": "PHP security scanner"
+  },
+  "b": {
+   "name": "RIPS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RIPS",
+   "why": "PHP security scanner"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fortify",
+  "a": {
+   "name": "Fortify",
+   "aliases": [
+    "Fortify Software"
+   ],
+   "judge": "leak",
+   "evidence": "Fortify Software (Wikipedia Category:Static program analysis tools)",
+   "why": "commercial SAST product"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "deptry",
+  "a": {
+   "name": "deptry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "python3-module-deptry (Repology altsisyphus)",
+   "why": "Python dependency checker by static import analysis"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "guarddog",
+  "a": {
+   "name": "guarddog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "python3-module-guarddog (Repology altsisyphus)",
+   "why": "static scanner for malicious packages"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "i18nspector",
+  "a": {
+   "name": "i18nspector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "i18nspector (Repology opensuse_leap_15_5)",
+   "why": "linter for gettext catalogues"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EmmyLua Analyzer",
+  "a": {
+   "name": "EmmyLua Analyzer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "emmylua-analyzer-rust (Repology altsisyphus)",
+   "why": "Lua static analyser"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Semmle",
+  "a": null,
+  "b": {
+   "name": "Semmle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Semmle",
+   "why": "predecessor of CodeQL"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ast-grep",
+  "a": null,
+  "b": {
+   "name": "ast-grep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ast-grep",
+   "why": "structural linting tool, niche"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kondo",
+  "a": null,
+  "b": {
+   "name": "kondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kondo",
+   "why": "Clojure linter, niche"
+  },
+  "batch": "batch-00.txt"
+ }
+]

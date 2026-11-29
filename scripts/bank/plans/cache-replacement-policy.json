@@ -1,0 +1,68 @@
+{
+ "listings": [
+  {
+   "repo": "ben-manes/caffeine",
+   "path": "simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "replacement policy",
+  "eviction policy",
+  "replacement algorithm"
+ ],
+ "trees": [
+  "kernel",
+  "src/freebsd",
+  "src/linux",
+  "src/postgres",
+  "src/redis"
+ ],
+ "wiki": [
+  "Category:Cache (computing)"
+ ],
+ "covers": {
+  "Recency": [
+   "ben-manes/caffeine/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy",
+   "src/postgres",
+   "src/redis",
+   "src/freebsd"
+  ],
+  "Frequency": [
+   "ben-manes/caffeine/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy",
+   "src/redis",
+   "Category:Cache (computing)"
+  ],
+  "Queue and sweep": [
+   "src/linux",
+   "kernel",
+   "src/freebsd",
+   "Category:Cache (computing)"
+  ],
+  "Scan-resistant and adaptive": [
+   "ben-manes/caffeine/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy",
+   "Category:Cache (computing)",
+   "src/postgres"
+  ],
+  "Admission-gated": [
+   "ben-manes/caffeine/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy",
+   "Category:Cache (computing)"
+  ],
+  "Size and cost aware": [
+   "src/redis",
+   "Category:Cache (computing)"
+  ],
+  "Hardware re-reference": [
+   "Category:Cache (computing)",
+   "src/linux",
+   "kernel"
+  ],
+  "Learned or statistical": [
+   "ben-manes/caffeine/simulator/src/main/java/com/github/benmanes/caffeine/cache/simulator/policy",
+   "Category:Cache (computing)"
+  ]
+ },
+ "context": [
+  "cache"
+ ]
+}

@@ -2,6 +2,30 @@
 3d-model-file-format · MDL · https://developer.valvesoftware.com/wiki/MDL
 3d-model-file-format · OpenGEX · https://opengex.org/
 3d-model-file-format · SMD · https://developer.valvesoftware.com/wiki/Studiomdl_Data
+architectural-pattern · Action–domain–responder · https://pmjones.io/adr/
+architectural-pattern · CQRS · https://martinfowler.com/bliki/CQRS.html
+architectural-pattern · Cell-based architecture · https://docs.aws.amazon.com/wellarchitected/latest/reducing-scope-of-impact-with-cell-architecture/what-is-cell-architecture.html
+architectural-pattern · Clean architecture · https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
+architectural-pattern · Data mesh · https://martinfowler.com/articles/data-mesh-principles.html
+architectural-pattern · Erlang process model · https://www.erlang.org/doc/system/conc_prog.html
+architectural-pattern · Event sourcing · https://martinfowler.com/eaaDev/EventSourcing.html
+architectural-pattern · Event-carried state transfer · https://martinfowler.com/articles/201701-event-driven.html
+architectural-pattern · Flux · https://facebookarchive.github.io/flux/
+architectural-pattern · Kappa architecture · https://www.oreilly.com/radar/questioning-the-lambda-architecture/
+architectural-pattern · Micro frontend · https://martinfowler.com/articles/micro-frontends.html
+architectural-pattern · Model-view-update · https://guide.elm-lang.org/architecture/
+architectural-pattern · Onion architecture · https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/
+architectural-pattern · Passive view · https://martinfowler.com/eaaDev/PassiveScreen.html
+architectural-pattern · Scatter-gather · https://www.enterpriseintegrationpatterns.com/patterns/messaging/BroadcastAggregate.html
+architectural-pattern · Self-contained system · https://scs-architecture.org/
+architectural-pattern · Strangler fig pattern · https://martinfowler.com/bliki/StranglerFigApplication.html
+architectural-pattern · Supervisor tree · https://www.erlang.org/doc/design_principles/sup_princ.html
+architectural-pattern · Vertical slice architecture · https://jimmybogard.com/vertical-slice-architecture/
+bootloader · Depthcharge · https://chromium.googlesource.com/chromiumos/platform/depthcharge
+bootloader · PXELINUX · https://wiki.syslinux.org/wiki/index.php?title=PXELINUX
+bootloader · barebox · https://www.barebox.org/
+bootloader · pygrub · https://wiki.xenproject.org/wiki/PyGrub
+bootloader · systemd-boot · https://www.freedesktop.org/software/systemd/man/latest/systemd-boot.html
 build-tool · Bazel · https://bazel.build/
 build-tool · Boost.Build · https://boostorg.github.io/build/
 build-tool · Boot · https://boot-clj.com/
@@ -49,9 +73,59 @@ build-tool · sbt · https://www.scala-sbt.org/
 build-tool · webpack · https://webpack.js.org/
 build-tool · xcodebuild · https://keith.github.io/xcode-man-pages/xcodebuild.1.html
 build-tool · xmake · https://xmake.io/
+cache-replacement-policy · TinyLFU · https://arxiv.org/abs/1512.00727
+ci-service · AWS CodeBuild · https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html
+ci-service · Apache Continuum · https://continuum.apache.org/
+ci-service · Apache Gump · https://gump.apache.org/
+ci-service · AppVeyor · https://www.appveyor.com/
+ci-service · Appcircle · https://appcircle.io/
+ci-service · Argo Workflows · https://argo-workflows.readthedocs.io/
+ci-service · Bamboo · https://www.atlassian.com/software/bamboo
+ci-service · Bitbucket Pipelines · https://support.atlassian.com/bitbucket-cloud/docs/get-started-with-bitbucket-pipelines/
+ci-service · Bitrise · https://bitrise.io/
+ci-service · Bitten · https://trac-hacks.org/wiki/BittenPlugin
+ci-service · Brigade · https://brigade.sh/
+ci-service · Buddy · https://buddy.works/
+ci-service · Buildbot · https://buildbot.net/
+ci-service · Buildkite · https://buildkite.com/docs
+ci-service · Cirrus CI · https://cirrus-ci.org/
+ci-service · Codemagic · https://codemagic.io/
+ci-service · Concourse · https://concourse-ci.org/
+ci-service · Dagger · https://dagger.io/
+ci-service · Drone · https://docs.drone.io/
+ci-service · Forgejo Actions · https://forgejo.org/docs/latest/user/actions/
+ci-service · GitLab CI · https://docs.gitlab.com/ee/ci/
+ci-service · Gitea Actions · https://docs.gitea.com/usage/actions/overview
+ci-service · GoCD · https://www.gocd.org/
+ci-service · Google Cloud Build · https://cloud.google.com/build/docs
+ci-service · Harness CI · https://developer.harness.io/docs/continuous-integration
+ci-service · Heroku CI · https://devcenter.heroku.com/articles/heroku-ci
+ci-service · Prow · https://docs.prow.k8s.io/
+ci-service · QuickBuild · https://www.pmease.com/quickbuild
+ci-service · Semaphore CI · https://semaphore.io/docs
+ci-service · Taskcluster · https://taskcluster.net/docs/
+ci-service · Tekton · https://tekton.dev/docs/
+ci-service · Woodpecker CI · https://woodpecker-ci.org/docs
+ci-service · Xcode Cloud · https://developer.apple.com/xcode-cloud/
+ci-service · Zuul · https://zuul-ci.org/
+ci-service · builds.sr.ht · https://man.sr.ht/builds.sr.ht/
 clustering-algorithm · HDBSCAN · https://hdbscan.readthedocs.io/
 clustering-algorithm · Markov clustering · https://micans.org/mcl/
 clustering-algorithm · mini-batch k-means · https://scikit-learn.org/stable/modules/clustering.html#mini-batch-k-means
+code-formatter · Biome · https://biomejs.dev/
+code-formatter · Laravel Pint · https://laravel.com/docs/pint
+code-formatter · Prettier · https://prettier.io/
+code-formatter · astyle · https://astyle.sourceforge.net/
+code-formatter · clang-format · https://clang.llvm.org/docs/ClangFormat.html
+code-formatter · csharpier · https://csharpier.com/
+code-formatter · djlint · https://www.djlint.com/
+code-formatter · dprint · https://dprint.dev/
+code-formatter · fantomas · https://fsprojects.github.io/fantomas/
+code-formatter · fish_indent · https://fishshell.com/docs/current/cmds/fish_indent.html
+code-formatter · nimpretty · https://nim-lang.org/docs/nimpretty.html
+code-formatter · perltidy · https://perltidy.sourceforge.net/
+code-formatter · qmlformat · https://doc.qt.io/qt-6/qtqml-tooling-qmlformat.html
+code-formatter · scalafmt · https://scalameta.org/scalafmt/
 compiler · ABCL · https://abcl.org/
 consensus-protocol · Casper FFG · https://arxiv.org/abs/1710.09437
 consensus-protocol · Flexible Paxos · https://arxiv.org/abs/1608.06696
@@ -94,6 +168,18 @@ database · Hologres · https://www.alibabacloud.com/product/hologres
 database · MaxCompute · https://www.alibabacloud.com/product/maxcompute
 database · Ocient · https://ocient.com/
 database · Snowflake · https://docs.snowflake.com/
+debugger · Nemiver · https://wiki.gnome.org/Apps/Nemiver
+debugger · Pernosco · https://pernos.co/
+debugger · RenderDoc · https://renderdoc.org/
+debugger · bashdb · https://bashdb.sourceforge.net/
+debugger · cgdb · https://cgdb.github.io/
+debugger · cuda-gdb · https://docs.nvidia.com/cuda/cuda-gdb/index.html
+debugger · drgn · https://drgn.readthedocs.io/
+debugger · gdbgui · https://www.gdbgui.com/
+debugger · gdbserver · https://sourceware.org/gdb/current/onlinedocs/gdb.html/Server.html
+debugger · mdb · https://illumos.org/man/1/mdb
+debugger · rr · https://rr-project.org/
+debugger · x64dbg · https://x64dbg.com/
 design-pattern · API Gateway · https://microservices.io/patterns/apigateway.html
 design-pattern · Collection Pipeline · https://martinfowler.com/articles/collection-pipeline/
 design-pattern · Command Query Responsibility Segregation · https://martinfowler.com/bliki/CQRS.html
@@ -132,6 +218,58 @@ design-pattern · Type Object · https://gameprogrammingpatterns.com/type-object
 design-pattern · Unit of Work · https://martinfowler.com/eaaCatalog/unitOfWork.html
 design-pattern · Update Method · https://gameprogrammingpatterns.com/update-method.html
 design-principle · Twelve-Factor App methodology · https://12factor.net/
+domain-specific-language · Astronomical Data Query Language · https://www.ivoa.net/documents/ADQL/
+domain-specific-language · Chisel · https://www.chisel-lang.org/
+domain-specific-language · ChordPro · https://www.chordpro.org/
+domain-specific-language · CodeQL · https://codeql.github.com/docs/
+domain-specific-language · Dhall · https://dhall-lang.org/
+domain-specific-language · FAUST · https://faust.grame.fr/
+domain-specific-language · GDScript · https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/index.html
+domain-specific-language · GNU poke · https://www.jemarch.net/poke
+domain-specific-language · GSQL · https://docs.tigergraph.com/
+domain-specific-language · Gherkin · https://cucumber.io/docs/gherkin/
+domain-specific-language · Godot shading language · https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/shading_language.html
+domain-specific-language · Gremlin · https://tinkerpop.apache.org/docs/current/reference/
+domain-specific-language · HTSQL · https://htsql.org/
+domain-specific-language · Halide · https://halide-lang.org/
+domain-specific-language · JMESPath · https://jmespath.org/
+domain-specific-language · JSX · https://facebook.github.io/jsx/
+domain-specific-language · Jsonnet · https://jsonnet.org/
+domain-specific-language · Mallard · https://projectmallard.org/
+domain-specific-language · Mermaid · https://mermaid.js.org/
+domain-specific-language · Meson · https://mesonbuild.com/
+domain-specific-language · NGINX configuration · https://nginx.org/en/docs/beginners_guide.html
+domain-specific-language · Ninja · https://ninja-build.org/
+domain-specific-language · Nix · https://nixos.org/manual/nix/stable/language/
+domain-specific-language · PRQL · https://prql-lang.org/
+domain-specific-language · Pkl · https://pkl-lang.org/
+domain-specific-language · PromQL · https://prometheus.io/docs/prometheus/latest/querying/basics/
+domain-specific-language · Ragel · https://www.colm.net/open-source/ragel/
+domain-specific-language · Rego · https://www.openpolicyagent.org/docs/policy-language
+domain-specific-language · Robot Framework · https://robotframework.org/
+domain-specific-language · SVG path syntax · https://www.w3.org/TR/SVG11/paths.html
+domain-specific-language · ShEx · https://shex.io/
+domain-specific-language · Slang shading language · https://shader-slang.org/
+domain-specific-language · Soufflé · https://souffle-lang.github.io/
+domain-specific-language · Stan · https://mc-stan.org/
+domain-specific-language · Starlark · https://bazel.build/rules/language
+domain-specific-language · Structurizr DSL · https://docs.structurizr.com/dsl
+domain-specific-language · TableGen · https://llvm.org/docs/TableGen/
+domain-specific-language · Umple · https://www.umple.org/
+domain-specific-language · VCL · https://varnish-cache.org/docs/
+domain-specific-language · Verifpal · https://verifpal.com/
+domain-specific-language · Vyper · https://docs.vyperlang.org/
+domain-specific-language · WGSL · https://www.w3.org/TR/WGSL/
+domain-specific-language · Web IDL · https://www.w3.org/TR/WebIDL-1/
+domain-specific-language · XProc · https://www.w3.org/TR/xproc/
+domain-specific-language · jq · https://jqlang.github.io/jq/
+elf-section · .llvm_stackmaps · https://llvm.org/docs/StackMaps.html
+exploit-mitigation · App Sandbox · https://developer.apple.com/documentation/security/app_sandbox
+exploit-mitigation · Capsicum · https://www.cl.cam.ac.uk/research/security/capsicum/
+exploit-mitigation · Clang CFI · https://clang.llvm.org/docs/ControlFlowIntegrity.html
+exploit-mitigation · SafeStack · https://clang.llvm.org/docs/SafeStack.html
+exploit-mitigation · Shadow call stack · https://clang.llvm.org/docs/ShadowCallStack.html
+exploit-mitigation · kCFI · https://clang.llvm.org/docs/ControlFlowIntegrity.html
 filesystem · CephFS · https://docs.ceph.com/en/latest/cephfs/
 filesystem · bindfs · https://bindfs.org/
 filesystem · virtiofs · https://virtio-fs.gitlab.io/
@@ -204,6 +342,13 @@ gradient-based-optimizer · RAdam · https://pytorch.org/docs/stable/generated/t
 gradient-based-optimizer · SparseAdam · https://pytorch.org/docs/stable/generated/torch.optim.SparseAdam.html
 graphics-api · SDL_Renderer · https://wiki.libsdl.org/SDL3/CategoryRender
 graphics-api · SDL_gpu · https://wiki.libsdl.org/SDL3/CategoryGPU
+hardware-description-language · Amaranth · https://amaranth-lang.org/docs/amaranth/latest/
+hardware-description-language · Clash · https://clash-lang.org/
+hardware-description-language · Filament · https://filamentlang.github.io/
+hardware-description-language · ForSyDe · https://forsyde.net/
+hardware-description-language · MyHDL · https://myhdl.org/
+hardware-description-language · Spade · https://spade-lang.org/
+hardware-description-language · TL-Verilog · https://tlverilog.org/
 hypervisor · AWS Nitro hypervisor · https://aws.amazon.com/ec2/nitro/
 hypervisor · Cloud Hypervisor · https://www.cloudhypervisor.org/
 hypervisor · Muen · https://muen.sk/
@@ -270,6 +415,29 @@ map-projection · Wagner III projection · https://proj.org/en/stable/operations
 map-projection · Wagner VII projection · https://proj.org/en/stable/operations/projections/wag7.html
 map-projection · Winkel I projection · https://proj.org/en/stable/operations/projections/wink1.html
 map-projection · Winkel II projection · https://proj.org/en/stable/operations/projections/wink2.html
+markup-language · Analyzed Layout and Text Object · https://www.loc.gov/standards/alto/
+markup-language · Confluence wiki markup · https://confluence.atlassian.com/doc/confluence-wiki-markup-251003035.html
+markup-language · Creole · https://www.wikicreole.org/
+markup-language · Djot · https://djot.net/
+markup-language · Doxygen markup · https://www.doxygen.nl/manual/markup.html
+markup-language · Gemtext · https://geminiprotocol.net/docs/gemtext-specification.gmi
+markup-language · Haddock · https://haskell-haddock.readthedocs.io/
+markup-language · JSPWiki markup · https://jspwiki.apache.org/
+markup-language · Mallard · https://projectmallard.org/
+markup-language · POD · https://perldoc.perl.org/perlpod
+markup-language · PukiWiki markup · https://pukiwiki.osdn.jp/
+markup-language · RDoc markup · https://ruby.github.io/rdoc/
+markup-language · SiSU · https://www.sisudoc.org/
+markup-language · SrcML · https://www.srcml.org/
+markup-language · TEI · https://tei-c.org/
+markup-language · Texy · https://texy.info/
+markup-language · Tiki wiki syntax · https://doc.tiki.org/Wiki-Syntax-Text
+markup-language · Trac wiki markup · https://trac.edgewall.org/wiki/WikiFormatting
+markup-language · Txt2tags · https://txt2tags.org/
+markup-language · Vimdoc · https://vimhelp.org/helphelp.txt.html
+markup-language · Wikidot markup · https://www.wikidot.com/doc-wiki-syntax:start
+markup-language · Zim wiki markup · https://zim-wiki.org/
+markup-language · ZimWiki · https://zim-wiki.org/
 memory-allocator · BumpPtrAllocator · https://llvm.org/doxygen/classllvm_1_1BumpPtrAllocatorImpl.html
 memory-allocator · PartitionAlloc · https://chromium.googlesource.com/chromium/src/+/main/base/allocator/partition_allocator/PartitionAlloc.md
 memory-allocator · Scudo · https://llvm.org/docs/ScudoHardenedAllocator.html
@@ -328,11 +496,385 @@ package-manager · pkgin · https://pkgin.net/
 package-manager · pnpm · https://pnpm.io/
 package-manager · slackpkg · https://slackpkg.org/
 package-manager · vcpkg · https://vcpkg.io/
+penetration-testing-tool · Bettercap · https://www.bettercap.org/
+penetration-testing-tool · DIRB · https://dirb.sourceforge.net/
+penetration-testing-tool · Ettercap · https://www.ettercap-project.org/
+penetration-testing-tool · Kismet · https://www.kismetwireless.net/
+penetration-testing-tool · OWASP ZAP · https://www.zaproxy.org/
+penetration-testing-tool · Wapiti · https://wapiti-scanner.github.io/
+penetration-testing-tool · mitmproxy · https://mitmproxy.org/
+penetration-testing-tool · sqlmap · https://sqlmap.org/
+physics-engine · AGX Dynamics · https://www.algoryx.se/agx-dynamics/
+physics-engine · Chipmunk · https://chipmunk-physics.net/
+physics-engine · DART · https://dartsim.github.io/
+physics-engine · Godot Physics · https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html
+physics-engine · LiquidFun · https://google.github.io/liquidfun/
+physics-engine · MBDyn · https://www.mbdyn.org/
+physics-engine · Mantaflow · https://mantaflow.com/
+physics-engine · Matter.js · https://brm.io/matter-js/
+physics-engine · MuJoCo · https://mujoco.org/
+physics-engine · NVIDIA Flex · https://developer.nvidia.com/flex
+physics-engine · Project Chrono · https://projectchrono.org/
+physics-engine · Rapier · https://rapier.rs/
+physics-engine · ReactPhysics3D · https://www.reactphysics3d.com/
+physics-engine · RealFlow · https://www.realflow.com/
+physics-engine · Simulation Open Framework Architecture · https://www.sofa-framework.org/
+physics-engine · Unity Physics · https://docs.unity3d.com/Packages/com.unity.physics@latest
+physics-engine · dyn4j · https://dyn4j.org/
 post-quantum-signature-scheme · Falcon · https://falcon-sign.info/
 programming-language · Uiua · https://www.uiua.org/
+pseudorandom-number-generator · Jenkins small fast generator · https://burtleburtle.net/bob/rand/smallprng.html
+pseudorandom-number-generator · LXM · https://openjdk.org/jeps/356
+pseudorandom-number-generator · Romu · https://www.romu-random.org/
+pseudorandom-number-generator · SFMT · https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/SFMT/
+pseudorandom-number-generator · Squares · https://arxiv.org/abs/2004.06278
+pseudorandom-number-generator · Xorshift1024* · https://prng.di.unimi.it/
+pseudorandom-number-generator · dSFMT · https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/SFMT/
+pseudorandom-number-generator · xoroshiro · https://prng.di.unimi.it/
+pseudorandom-number-generator · xoroshiro128** · https://prng.di.unimi.it/
+pseudorandom-number-generator · xoroshiro128++ · https://prng.di.unimi.it/
+pseudorandom-number-generator · xoshiro128** · https://prng.di.unimi.it/
+pseudorandom-number-generator · xoshiro256** · https://prng.di.unimi.it/
+pseudorandom-number-generator · xoshiro256+ · https://prng.di.unimi.it/
+pseudorandom-number-generator · xoshiro256++ · https://prng.di.unimi.it/
+pseudorandom-number-generator · xoshiro512** · https://prng.di.unimi.it/
 serialization-format · JSON Lines · https://jsonlines.org/
 software-license · Blue Oak Model License · https://blueoakcouncil.org/license/1.0.0
 software-license · curl License · https://curl.se/docs/copyright.html
+static-analysis-tool · Bandit · https://bandit.readthedocs.io/
+static-analysis-tool · Biome · https://biomejs.dev/
+static-analysis-tool · Brakeman · https://brakemanscanner.org/
+static-analysis-tool · C Bounded Model Checker · https://www.cprover.org/cbmc/
+static-analysis-tool · CPAchecker · https://cpachecker.sosy-lab.org/
+static-analysis-tool · Checker Framework · https://checkerframework.org/
+static-analysis-tool · Clang Static Analyzer · https://clang-analyzer.llvm.org/
+static-analysis-tool · Clang Thread Safety Analysis · https://clang.llvm.org/docs/ThreadSafetyAnalysis.html
+static-analysis-tool · Clang-Tidy · https://clang.llvm.org/extra/clang-tidy/
+static-analysis-tool · Coccinelle · https://coccinelle.gitlabpages.inria.fr/website/
+static-analysis-tool · CodeQL · https://codeql.github.com/
+static-analysis-tool · CodeScene · https://codescene.com/
+static-analysis-tool · CppDepend · https://www.cppdepend.com/
+static-analysis-tool · Detekt · https://detekt.dev/
+static-analysis-tool · Dialyzer · https://www.erlang.org/doc/man/dialyzer.html
+static-analysis-tool · ECLAIR · https://bugseng.com/eclair
+static-analysis-tool · ESLint · https://eslint.org/
+static-analysis-tool · Flow · https://flow.org/
+static-analysis-tool · Frama-C · https://frama-c.com/
+static-analysis-tool · Infer · https://fbinfer.com/
+static-analysis-tool · JArchitect · https://www.jarchitect.com/
+static-analysis-tool · JSHint · https://jshint.com/
+static-analysis-tool · Joern · https://joern.io/
+static-analysis-tool · Kani · https://model-checking.github.io/kani/
+static-analysis-tool · KeY · https://www.key-project.org/
+static-analysis-tool · Liquid Haskell · https://ucsd-progsys.github.io/liquidhaskell/
+static-analysis-tool · NDepend · https://www.ndepend.com/
+static-analysis-tool · PMD · https://pmd.github.io/
+static-analysis-tool · Perl::Critic · https://metacpan.org/pod/Perl::Critic
+static-analysis-tool · Prusti · https://viperproject.github.io/prusti-dev/
+static-analysis-tool · Pysa · https://pyre-check.org/
+static-analysis-tool · Qodana · https://www.jetbrains.com/qodana/
+static-analysis-tool · RacerD · https://fbinfer.com/
+static-analysis-tool · RuboCop · https://rubocop.org/
+static-analysis-tool · Semgrep · https://semgrep.dev/
+static-analysis-tool · Soot · https://soot-oss.github.io/soot/
+static-analysis-tool · ast-grep · https://ast-grep.github.io/
+static-analysis-tool · coala · https://coala.io/
+static-analysis-tool · flake8 · https://flake8.pycqa.org/
+static-analysis-tool · flawfinder · https://dwheeler.com/flawfinder/
+static-analysis-tool · golangci-lint · https://golangci-lint.run/
+static-analysis-tool · mypy · https://mypy-lang.org/
+static-analysis-tool · staticcheck · https://staticcheck.dev/
+string-matching-algorithm · Z-algorithm · https://cp-algorithms.com/string/z-function.html
+systemd-directive · Accept · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#Accept=
+systemd-directive · AcceptFileDescriptors · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#AcceptFileDescriptors=
+systemd-directive · AccuracySec · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#AccuracySec=
+systemd-directive · After · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#After=
+systemd-directive · Alias · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#Alias=
+systemd-directive · AllowIsolate · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AllowIsolate=
+systemd-directive · Also · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#Also=
+systemd-directive · AmbientCapabilities · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#AmbientCapabilities=
+systemd-directive · AssertACPower · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertACPower=
+systemd-directive · AssertArchitecture · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertArchitecture=
+systemd-directive · AssertCPUFeature · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertCPUFeature=
+systemd-directive · AssertCPUPressure · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertCPUPressure=
+systemd-directive · AssertCPUs · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertCPUs=
+systemd-directive · AssertCapability · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertCapability=
+systemd-directive · AssertControlGroupController · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertControlGroupController=
+systemd-directive · AssertCredential · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertCredential=
+systemd-directive · AssertDirectoryNotEmpty · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertDirectoryNotEmpty=
+systemd-directive · AssertEnvironment · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertEnvironment=
+systemd-directive · AssertFileIsExecutable · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertFileIsExecutable=
+systemd-directive · AssertFileNotEmpty · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertFileNotEmpty=
+systemd-directive · AssertFirstBoot · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertFirstBoot=
+systemd-directive · AssertFraction · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertFraction=
+systemd-directive · AssertGroup · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertGroup=
+systemd-directive · AssertHost · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertHost=
+systemd-directive · AssertIOPressure · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertIOPressure=
+systemd-directive · AssertKernelCommandLine · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertKernelCommandLine=
+systemd-directive · AssertKernelModuleLoaded · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertKernelModuleLoaded=
+systemd-directive · AssertKernelVersion · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertKernelVersion=
+systemd-directive · AssertMachineTag · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertMachineTag=
+systemd-directive · AssertMemory · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertMemory=
+systemd-directive · AssertMemoryPressure · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertMemoryPressure=
+systemd-directive · AssertNeedsUpdate · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertNeedsUpdate=
+systemd-directive · AssertOSRelease · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertOSRelease=
+systemd-directive · AssertPathExists · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertPathExists=
+systemd-directive · AssertPathExistsGlob · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertPathExistsGlob=
+systemd-directive · AssertPathIsDirectory · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertPathIsDirectory=
+systemd-directive · AssertPathIsEncrypted · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertPathIsEncrypted=
+systemd-directive · AssertPathIsMountPoint · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertPathIsMountPoint=
+systemd-directive · AssertPathIsReadWrite · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertPathIsReadWrite=
+systemd-directive · AssertPathIsSocket · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertPathIsSocket=
+systemd-directive · AssertPathIsSymbolicLink · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertPathIsSymbolicLink=
+systemd-directive · AssertSecurity · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertSecurity=
+systemd-directive · AssertUser · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertUser=
+systemd-directive · AssertVersion · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertVersion=
+systemd-directive · AssertVirtualization · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#AssertVirtualization=
+systemd-directive · Backlog · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#Backlog=
+systemd-directive · Before · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#Before=
+systemd-directive · BindIPv6Only · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#BindIPv6Only=
+systemd-directive · BindPaths · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#BindPaths=
+systemd-directive · BindToDevice · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#BindToDevice=
+systemd-directive · BindsTo · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#BindsTo=
+systemd-directive · Broadcast · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#Broadcast=
+systemd-directive · BusName · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#BusName=
+systemd-directive · CPUQuota · https://www.freedesktop.org/software/systemd/man/latest/systemd.resource-control.html#CPUQuota=
+systemd-directive · CPUWeight · https://www.freedesktop.org/software/systemd/man/latest/systemd.resource-control.html#CPUWeight=
+systemd-directive · CapabilityBoundingSet · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#CapabilityBoundingSet=
+systemd-directive · CollectMode · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#CollectMode=
+systemd-directive · ConcurrencyHardMax · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConcurrencyHardMax=
+systemd-directive · ConcurrencySoftMax · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConcurrencySoftMax=
+systemd-directive · ConditionACPower · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionACPower=
+systemd-directive · ConditionArchitecture · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionArchitecture=
+systemd-directive · ConditionCPUFeature · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionCPUFeature=
+systemd-directive · ConditionCPUPressure · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionCPUPressure=
+systemd-directive · ConditionCPUs · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionCPUs=
+systemd-directive · ConditionCapability · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionCapability=
+systemd-directive · ConditionControlGroupController · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionControlGroupController=
+systemd-directive · ConditionCredential · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionCredential=
+systemd-directive · ConditionDirectoryNotEmpty · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionDirectoryNotEmpty=
+systemd-directive · ConditionEnvironment · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionEnvironment=
+systemd-directive · ConditionFileIsExecutable · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionFileIsExecutable=
+systemd-directive · ConditionFileNotEmpty · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionFileNotEmpty=
+systemd-directive · ConditionFirmware · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionFirmware=
+systemd-directive · ConditionFirstBoot · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionFirstBoot=
+systemd-directive · ConditionFraction · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionFraction=
+systemd-directive · ConditionGroup · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionGroup=
+systemd-directive · ConditionHost · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionHost=
+systemd-directive · ConditionIOPressure · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionIOPressure=
+systemd-directive · ConditionKernelCommandLine · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionKernelCommandLine=
+systemd-directive · ConditionKernelModuleLoaded · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionKernelModuleLoaded=
+systemd-directive · ConditionKernelVersion · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionKernelVersion=
+systemd-directive · ConditionMachineTag · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionMachineTag=
+systemd-directive · ConditionMemory · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionMemory=
+systemd-directive · ConditionMemoryPressure · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionMemoryPressure=
+systemd-directive · ConditionNeedsUpdate · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionNeedsUpdate=
+systemd-directive · ConditionOSRelease · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionOSRelease=
+systemd-directive · ConditionPathExists · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionPathExists=
+systemd-directive · ConditionPathExistsGlob · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionPathExistsGlob=
+systemd-directive · ConditionPathIsDirectory · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionPathIsDirectory=
+systemd-directive · ConditionPathIsEncrypted · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionPathIsEncrypted=
+systemd-directive · ConditionPathIsMountPoint · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionPathIsMountPoint=
+systemd-directive · ConditionPathIsReadWrite · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionPathIsReadWrite=
+systemd-directive · ConditionPathIsSocket · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionPathIsSocket=
+systemd-directive · ConditionPathIsSymbolicLink · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionPathIsSymbolicLink=
+systemd-directive · ConditionSecurity · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionSecurity=
+systemd-directive · ConditionUser · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionUser=
+systemd-directive · ConditionVersion · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionVersion=
+systemd-directive · ConditionVirtualization · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ConditionVirtualization=
+systemd-directive · Conflicts · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#Conflicts=
+systemd-directive · DefaultDependencies · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#DefaultDependencies=
+systemd-directive · DefaultInstance · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#DefaultInstance=
+systemd-directive · DeferAcceptSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#DeferAcceptSec=
+systemd-directive · Delegate · https://www.freedesktop.org/software/systemd/man/latest/systemd.scope.html#Delegate=
+systemd-directive · Description · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#Description=
+systemd-directive · DirectoryMode · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#DirectoryMode=
+systemd-directive · Documentation · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#Documentation=
+systemd-directive · DynamicUser · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#DynamicUser=
+systemd-directive · Environment · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#Environment=
+systemd-directive · EnvironmentFile · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#EnvironmentFile=
+systemd-directive · ExecCondition · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#ExecCondition=
+systemd-directive · ExecReload · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#ExecReload=
+systemd-directive · ExecReloadPost · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#ExecReloadPost=
+systemd-directive · ExecStart · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#ExecStart=
+systemd-directive · ExecStartPost · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#ExecStartPost=
+systemd-directive · ExecStartPre · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#ExecStartPre=
+systemd-directive · ExecStop · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#ExecStop=
+systemd-directive · ExecStopPost · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#ExecStopPost=
+systemd-directive · ExecStopPre · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#ExecStopPre=
+systemd-directive · ExitType · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#ExitType=
+systemd-directive · ExtraOptions · https://www.freedesktop.org/software/systemd/man/latest/systemd.mount.html#ExtraOptions=
+systemd-directive · FailureAction · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#FailureAction=
+systemd-directive · FailureActionExitStatus · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#FailureActionExitStatus=
+systemd-directive · FileDescriptorName · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#FileDescriptorName=
+systemd-directive · FileDescriptorStoreMax · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#FileDescriptorStoreMax=
+systemd-directive · FileDescriptorStorePreserve · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#FileDescriptorStorePreserve=
+systemd-directive · FixedRandomDelay · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#FixedRandomDelay=
+systemd-directive · FlushPending · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#FlushPending=
+systemd-directive · ForceUnmount · https://www.freedesktop.org/software/systemd/man/latest/systemd.mount.html#ForceUnmount=
+systemd-directive · FreeBind · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#FreeBind=
+systemd-directive · Group · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#Group=
+systemd-directive · GuessMainPID · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#GuessMainPID=
+systemd-directive · IOWeight · https://www.freedesktop.org/software/systemd/man/latest/systemd.resource-control.html#IOWeight=
+systemd-directive · IPAddressDeny · https://www.freedesktop.org/software/systemd/man/latest/systemd.resource-control.html#IPAddressDeny=
+systemd-directive · IPTOS · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#IPTOS=
+systemd-directive · IPTTL · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#IPTTL=
+systemd-directive · IgnoreOnIsolate · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#IgnoreOnIsolate=
+systemd-directive · IgnoreOnSnapshot · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#IgnoreOnSnapshot=
+systemd-directive · JobRunningTimeoutSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#JobRunningTimeoutSec=
+systemd-directive · JobTimeoutAction · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#JobTimeoutAction=
+systemd-directive · JobTimeoutRebootArgument · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#JobTimeoutRebootArgument=
+systemd-directive · JobTimeoutSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#JobTimeoutSec=
+systemd-directive · JoinsNamespaceOf · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#JoinsNamespaceOf=
+systemd-directive · KeepAlive · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#KeepAlive=
+systemd-directive · KeepAliveIntervalSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#KeepAliveIntervalSec=
+systemd-directive · KeepAliveProbes · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#KeepAliveProbes=
+systemd-directive · KeepAliveTimeSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#KeepAliveTimeSec=
+systemd-directive · KeyringMode · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#KeyringMode=
+systemd-directive · KillMode · https://www.freedesktop.org/software/systemd/man/latest/systemd.kill.html#KillMode=
+systemd-directive · LazyUnmount · https://www.freedesktop.org/software/systemd/man/latest/systemd.mount.html#LazyUnmount=
+systemd-directive · ListenDatagram · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#ListenDatagram=
+systemd-directive · ListenFIFO · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#ListenFIFO=
+systemd-directive · ListenMessageQueue · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#ListenMessageQueue=
+systemd-directive · ListenNetlink · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#ListenNetlink=
+systemd-directive · ListenSequentialPacket · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#ListenSequentialPacket=
+systemd-directive · ListenSpecial · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#ListenSpecial=
+systemd-directive · ListenStream · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#ListenStream=
+systemd-directive · ListenUSBFunction · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#ListenUSBFunction=
+systemd-directive · LockPersonality · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#LockPersonality=
+systemd-directive · LogLevelMax · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#LogLevelMax=
+systemd-directive · MakeDirectory · https://www.freedesktop.org/software/systemd/man/latest/systemd.mount.html#MakeDirectory=
+systemd-directive · MaxConnections · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#MaxConnections=
+systemd-directive · MaxConnectionsPerSource · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#MaxConnectionsPerSource=
+systemd-directive · MemoryDenyWriteExecute · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#MemoryDenyWriteExecute=
+systemd-directive · MemoryMax · https://www.freedesktop.org/software/systemd/man/latest/systemd.resource-control.html#MemoryMax=
+systemd-directive · MessageQueueMaxMessages · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#MessageQueueMaxMessages=
+systemd-directive · MessageQueueMessageSize · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#MessageQueueMessageSize=
+systemd-directive · NoDelay · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#NoDelay=
+systemd-directive · NoNewPrivileges · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#NoNewPrivileges=
+systemd-directive · NonBlocking · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#NonBlocking=
+systemd-directive · NotifyAccess · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#NotifyAccess=
+systemd-directive · OOMPolicy · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#OOMPolicy=
+systemd-directive · OOMScoreAdjust · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#OOMScoreAdjust=
+systemd-directive · OnActiveSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#OnActiveSec=
+systemd-directive · OnBootSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#OnBootSec=
+systemd-directive · OnCalendar · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#OnCalendar=
+systemd-directive · OnClockChange · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#OnClockChange=
+systemd-directive · OnFailure · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#OnFailure=
+systemd-directive · OnFailureIsolate · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#OnFailureIsolate=
+systemd-directive · OnFailureJobMode · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#OnFailureJobMode=
+systemd-directive · OnStartupSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#OnStartupSec=
+systemd-directive · OnSuccess · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#OnSuccess=
+systemd-directive · OnSuccessJobMode · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#OnSuccessJobMode=
+systemd-directive · OnTimezoneChange · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#OnTimezoneChange=
+systemd-directive · OnUnitActiveSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#OnUnitActiveSec=
+systemd-directive · OnUnitInactiveSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#OnUnitInactiveSec=
+systemd-directive · OpenFile · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#OpenFile=
+systemd-directive · Options · https://www.freedesktop.org/software/systemd/man/latest/systemd.mount.html#Options=
+systemd-directive · PIDFile · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#PIDFile=
+systemd-directive · PartOf · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#PartOf=
+systemd-directive · PassCredentials · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#PassCredentials=
+systemd-directive · PassFileDescriptorsToExec · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#PassFileDescriptorsToExec=
+systemd-directive · PassPIDFD · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#PassPIDFD=
+systemd-directive · PassPacketInfo · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#PassPacketInfo=
+systemd-directive · PassSecurity · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#PassSecurity=
+systemd-directive · PathChanged · https://www.freedesktop.org/software/systemd/man/latest/systemd.path.html#PathChanged=
+systemd-directive · PathExists · https://www.freedesktop.org/software/systemd/man/latest/systemd.path.html#PathExists=
+systemd-directive · PathExistsGlob · https://www.freedesktop.org/software/systemd/man/latest/systemd.path.html#PathExistsGlob=
+systemd-directive · PathModified · https://www.freedesktop.org/software/systemd/man/latest/systemd.path.html#PathModified=
+systemd-directive · PermissionsStartOnly · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#PermissionsStartOnly=
+systemd-directive · Persistent · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#Persistent=
+systemd-directive · PipeSize · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#PipeSize=
+systemd-directive · Priority · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#Priority=
+systemd-directive · PrivateTmp · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#PrivateTmp=
+systemd-directive · PropagatesReloadTo · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#PropagatesReloadTo=
+systemd-directive · PropagatesStopTo · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#PropagatesStopTo=
+systemd-directive · ProtectHome · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#ProtectHome=
+systemd-directive · ProtectKernelTunables · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#ProtectKernelTunables=
+systemd-directive · ProtectProc · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#ProtectProc=
+systemd-directive · ProtectSystem · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#ProtectSystem=
+systemd-directive · RandomizedDelaySec · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#RandomizedDelaySec=
+systemd-directive · RandomizedOffsetSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#RandomizedOffsetSec=
+systemd-directive · ReadWritePaths · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#ReadWritePaths=
+systemd-directive · RebootArgument · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#RebootArgument=
+systemd-directive · ReceiveBuffer · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#ReceiveBuffer=
+systemd-directive · RefuseManualStart · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#RefuseManualStart=
+systemd-directive · RefuseManualStop · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#RefuseManualStop=
+systemd-directive · ReloadPropagatedFrom · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#ReloadPropagatedFrom=
+systemd-directive · ReloadSignal · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#ReloadSignal=
+systemd-directive · RemainAfterElapse · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#RemainAfterElapse=
+systemd-directive · RemainAfterExit · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#RemainAfterExit=
+systemd-directive · RequiredBy · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#RequiredBy=
+systemd-directive · Requires · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#Requires=
+systemd-directive · RequiresMountsFor · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#RequiresMountsFor=
+systemd-directive · RequiresOverridable · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#RequiresOverridable=
+systemd-directive · Requisite · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#Requisite=
+systemd-directive · RequisiteOverridable · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#RequisiteOverridable=
+systemd-directive · Restart · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#Restart=
+systemd-directive · RestartForceExitStatus · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#RestartForceExitStatus=
+systemd-directive · RestartMaxDelaySec · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#RestartMaxDelaySec=
+systemd-directive · RestartMode · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#RestartMode=
+systemd-directive · RestartPreventExitStatus · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#RestartPreventExitStatus=
+systemd-directive · RestartSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#RestartSec=
+systemd-directive · RestartSteps · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#RestartSteps=
+systemd-directive · RestrictNamespaces · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#RestrictNamespaces=
+systemd-directive · ReusePort · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#ReusePort=
+systemd-directive · RootDirectoryStartOnly · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#RootDirectoryStartOnly=
+systemd-directive · RuntimeMaxSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#RuntimeMaxSec=
+systemd-directive · RuntimeRandomizedExtraSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#RuntimeRandomizedExtraSec=
+systemd-directive · SELinuxContextFromNet · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#SELinuxContextFromNet=
+systemd-directive · SendBuffer · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#SendBuffer=
+systemd-directive · Service · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#Service=
+systemd-directive · SloppyOptions · https://www.freedesktop.org/software/systemd/man/latest/systemd.mount.html#SloppyOptions=
+systemd-directive · SmackLabel · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#SmackProcessLabel=
+systemd-directive · SmackLabelIPIn · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#SmackLabelIPIn=
+systemd-directive · SmackLabelIPOut · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#SmackLabelIPOut=
+systemd-directive · SocketGroup · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#SocketGroup=
+systemd-directive · SocketMode · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#SocketMode=
+systemd-directive · SocketProtocol · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#SocketProtocol=
+systemd-directive · SocketUser · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#SocketUser=
+systemd-directive · Sockets · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#Sockets=
+systemd-directive · SourcePath · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#SourcePath=
+systemd-directive · StandardOutput · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#StandardOutput=
+systemd-directive · StartLimitAction · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#StartLimitAction=
+systemd-directive · StartLimitBurst · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#StartLimitBurst=
+systemd-directive · StartLimitIntervalSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#StartLimitIntervalSec=
+systemd-directive · StopPropagatedFrom · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#StopPropagatedFrom=
+systemd-directive · StopWhenUnneeded · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#StopWhenUnneeded=
+systemd-directive · SuccessAction · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#SuccessAction=
+systemd-directive · SuccessActionExitStatus · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#SuccessActionExitStatus=
+systemd-directive · SuccessExitStatus · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#SuccessExitStatus=
+systemd-directive · SurviveFinalKillSignal · https://www.freedesktop.org/software/systemd/man/latest/systemd.kill.html#SendSIGKILL=
+systemd-directive · SyslogIdentifier · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#SyslogIdentifier=
+systemd-directive · SystemCallFilter · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#SystemCallFilter=
+systemd-directive · TCPCongestion · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#TCPCongestion=
+systemd-directive · TasksMax · https://www.freedesktop.org/software/systemd/man/latest/systemd.resource-control.html#TasksMax=
+systemd-directive · TimeoutAbortSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#TimeoutAbortSec=
+systemd-directive · TimeoutIdleSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#TimeoutIdleSec=
+systemd-directive · TimeoutSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#TimeoutSec=
+systemd-directive · TimeoutStartFailureMode · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#TimeoutStartFailureMode=
+systemd-directive · TimeoutStartSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#TimeoutStartSec=
+systemd-directive · TimeoutStopFailureMode · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#TimeoutStopFailureMode=
+systemd-directive · TimeoutStopSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#TimeoutStopSec=
+systemd-directive · Timestamping · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#Timestamping=
+systemd-directive · Transparent · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#Transparent=
+systemd-directive · TriggerLimitBurst · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#TriggerLimitBurst=
+systemd-directive · TriggerLimitIntervalSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#TriggerLimitIntervalSec=
+systemd-directive · Type · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#Type=
+systemd-directive · USBFunctionDescriptors · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#USBFunctionDescriptors=
+systemd-directive · USBFunctionStrings · https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html#USBFunctionStrings=
+systemd-directive · Unit · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#Unit=
+systemd-directive · UpheldBy · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#UpheldBy=
+systemd-directive · Upholds · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#Upholds=
+systemd-directive · User · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#User=
+systemd-directive · WakeSystem · https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html#WakeSystem=
+systemd-directive · WantedBy · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#WantedBy=
+systemd-directive · Wants · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#Wants=
+systemd-directive · WantsMountsFor · https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html#WantsMountsFor=
+systemd-directive · WatchdogSec · https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#WatchdogSec=
+systemd-directive · What · https://www.freedesktop.org/software/systemd/man/latest/systemd.mount.html#What=
+systemd-directive · Where · https://www.freedesktop.org/software/systemd/man/latest/systemd.mount.html#Where=
+systemd-directive · WorkingDirectory · https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html#WorkingDirectory=
 terminal-emulator · Blackbox Terminal · https://gitlab.gnome.org/raggesilver/blackbox
 terminal-emulator · Cmder · https://cmder.app/
 terminal-emulator · Console2 · https://sourceforge.net/projects/console/
@@ -432,6 +974,8 @@ unix-shell · hotwire · https://hotwire-shell.org/
 unix-shell · mksh · https://www.mirbsd.org/mksh.htm
 unix-shell · nushell · https://www.nushell.sh/
 unix-shell · ysh · https://www.oilshell.org/
+version-control-system · Sapling · https://sapling-scm.com/
+version-control-system · Vesta · https://vestasys.org/
 web-attack · Blind SSRF · https://portswigger.net/web-security/ssrf/blind
 web-attack · Blind XSS · https://portswigger.net/web-security/cross-site-scripting/blind
 web-attack · CRLF injection · https://owasp.org/www-community/vulnerabilities/CRLF_Injection
@@ -520,3 +1064,43 @@ web-framework · Spark · https://sparkjava.com/
 web-framework · Starlette · https://www.starlette.io/
 web-framework · SvelteKit · https://svelte.dev/docs/kit
 web-framework · aiohttp · https://docs.aiohttp.org/
+web-server · Angie · https://angie.software/
+web-server · Boa · https://www.boa.org/
+web-server · Feersum · https://metacpan.org/pod/Feersum
+web-server · Gunicorn · https://gunicorn.org/
+web-server · Hiawatha · https://www.hiawatha-webserver.org/
+web-server · Jigsaw · https://www.w3.org/Jigsaw/
+web-server · Lwan · https://lwan.ws/
+web-server · Mathopd · https://www.mathopd.org/
+web-server · Mongrel2 · https://mongrel2.org/
+web-server · NGINX Unit · https://unit.nginx.org/
+web-server · OpenLiteSpeed · https://openlitespeed.org/
+web-server · OpenResty · https://openresty.org/
+web-server · Phusion Passenger · https://www.phusionpassenger.com/
+web-server · Puma · https://puma.io/
+web-server · Starlet · https://metacpan.org/pod/Starlet
+web-server · Starman · https://metacpan.org/pod/Starman
+web-server · Tornado · https://www.tornadoweb.org/
+web-server · Twiggy · https://metacpan.org/pod/Twiggy
+web-server · Undertow · https://undertow.io/
+web-server · Uvicorn · https://www.uvicorn.org/
+web-server · Waitress · https://docs.pylonsproject.org/projects/waitress/
+web-server · Warp · https://hackage.haskell.org/package/warp
+web-server · darkhttpd · https://unix4lyfe.org/darkhttpd/
+web-server · freenginx · https://freenginx.org/
+web-server · h2o · https://h2o.examp1e.net/
+web-server · micro_httpd · https://acme.com/software/micro_httpd/
+web-server · mini_httpd · https://acme.com/software/mini_httpd/
+web-server · thttpd · https://acme.com/software/thttpd/
+web-server · uWSGI · https://uwsgi-docs.readthedocs.io/
+window-manager · Hyprland · https://hyprland.org/
+window-manager · Metisse · https://insitu.lri.fr/metisse/
+window-manager · Phoc · https://gitlab.gnome.org/World/Phosh/phoc
+window-manager · Qtile · https://qtile.org/
+window-manager · VirtuaWin · https://virtuawin.sourceforge.net/
+window-manager · Wayfire · https://wayfire.org/
+window-manager · Xfwm4 · https://docs.xfce.org/xfce/xfwm4/start
+window-manager · dwm · https://dwm.suckless.org/
+window-manager · herbstluftwm · https://herbstluftwm.org/
+window-manager · labwc · https://labwc.github.io/
+window-manager · stumpwm · https://stumpwm.github.io/

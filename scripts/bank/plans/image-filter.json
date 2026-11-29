@@ -1,0 +1,68 @@
+{
+ "listings": [
+  {
+   "repo": "opencv/opencv",
+   "path": "modules/imgproc/src",
+   "type": "file"
+  },
+  {
+   "repo": "kornia/kornia",
+   "path": "kornia/filters",
+   "type": "file"
+  }
+ ],
+ "wiki": [
+  "Category:Filters"
+ ],
+ "repology": [
+  {
+   "repo": "os4depot",
+   "category": "datatype/image"
+  },
+  {
+   "repo": "openindiana",
+   "category": "Applications/Graphics and Imaging"
+  }
+ ],
+ "covers": {
+  "convolution kernels": [
+   "opencv/opencv/modules/imgproc/src",
+   "kornia/kornia/kornia/filters",
+   "Category:Filters"
+  ],
+  "edge detectors": [
+   "opencv/opencv/modules/imgproc/src",
+   "kornia/kornia/kornia/filters",
+   "Category:Filters"
+  ],
+  "resampling and scaling": [
+   "opencv/opencv/modules/imgproc/src",
+   "Category:Filters"
+  ],
+  "dithering and halftoning": [
+   "Category:Filters"
+  ],
+  "morphological operators": [
+   "opencv/opencv/modules/imgproc/src",
+   "Category:Filters"
+  ],
+  "colour and tone": [
+   "opencv/opencv/modules/imgproc/src",
+   "kornia/kornia/kornia/filters",
+   "Category:Filters"
+  ],
+  "denoising and smoothing": [
+   "opencv/opencv/modules/imgproc/src",
+   "kornia/kornia/kornia/filters",
+   "Category:Filters"
+  ],
+  "frequency-domain and photo effects": [
+   "opencv/opencv/modules/imgproc/src",
+   "kornia/kornia/kornia/filters",
+   "Category:Filters"
+  ]
+ },
+ "context": [
+  "image"
+ ]
+}

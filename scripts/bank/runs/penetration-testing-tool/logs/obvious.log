@@ -1,0 +1,35 @@
+--- haiku call, 10s, exit 0, prompt 4642 chars, stdout 1005 chars
+[15:14:17] [
+  {"name": "Nmap", "aliases": ["nmap", "Network Mapper"], "tier": "off-by-one"},
+  {"name": "Metasploit", "aliases": ["Metasploit Framework", "MSF"], "tier": "off-by-one"},
+  {"name": "Burp Suite", "aliases": ["Burp", "Burp Suite Professional"], "tier": "off-by-one"},
+  {"name": "Wireshark", "aliases": ["wireshark", "Ethereal"], "tier": "off-by-one"},
+  {"name": "sqlmap", "aliases": ["SQLMap", "sql map"], "tier": "npe"},
+  {"name": "John the Ripper", "aliases": ["John", "JtR", "JTR"], "tier": "npe"},
+  {"name": "Hydra", "aliases": ["THC Hydra", "hydra"], "tier": "npe"},
+  {"name": "Aircrack-ng", "aliases": ["Aircrack", "aircrack-ng"], "tier": "npe"},
+  {"name": "Hashcat", "aliases": ["hashcat"], "tier": "npe"},
+  {"name": "OWASP ZAP", "aliases": ["ZAP", "Zed Attack Proxy"], "tier": "npe"},
+  {"name": "Nikto", "aliases": ["nikto"], "tier": "npe"},
+  {"name": "Nessus", "aliases": ["Tenable Nessus"], "tier": "npe"},
+  {"name": "Mimikatz", "aliases": ["mimikatz"], "tier": "npe"}
+]
+
+
+!!! attempt 1 rejected: ValueError: expected a JSON list of 5 to 8 answer groups
+--- haiku call, 11s, exit 0, prompt 4789 chars, stdout 601 chars
+[15:14:28] [
+  {"name": "Nmap", "aliases": ["Network Mapper"], "tier": "off-by-one"},
+  {"name": "Metasploit", "aliases": ["Metasploit Framework", "msf"], "tier": "off-by-one"},
+  {"name": "Burp Suite", "aliases": ["Burp", "BurpSuite"], "tier": "off-by-one"},
+  {"name": "Wireshark", "aliases": ["Ethereal"], "tier": "off-by-one"},
+  {"name": "Nessus", "aliases": ["Tenable Nessus"], "tier": "npe"},
+  {"name": "Mimikatz", "aliases": ["mimi katz"], "tier": "npe"},
+  {"name": "sqlmap", "aliases": ["SQL Map"], "tier": "npe"},
+  {"name": "John the Ripper", "aliases": ["John", "JtR"], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py penetration-testing-tool  [0s, exit 0]
+penetration-testing-tool: 4 aliases, 3 new answers, 0 promoted from the Inbox
+

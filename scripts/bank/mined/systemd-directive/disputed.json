@@ -1,0 +1,470 @@
+[
+ {
+  "name": "Accept",
+  "a": {
+   "name": "Accept",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "load-fragment-gperf registry: Accept",
+   "why": "socket unit key"
+  },
+  "b": {
+   "name": "Accept",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Accept (registry line)",
+   "why": "socket unit directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AssertCPUs",
+  "a": {
+   "name": "AssertCPUs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: AssertCPUs",
+   "why": "assertion key"
+  },
+  "b": {
+   "name": "AssertCPUs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AssertCPUs (registry line)",
+   "why": "assert directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AssertFirstBoot",
+  "a": {
+   "name": "AssertFirstBoot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: AssertFirstBoot",
+   "why": "assertion key"
+  },
+  "b": {
+   "name": "AssertFirstBoot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AssertFirstBoot (registry line)",
+   "why": "assert directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AssertGroup",
+  "a": {
+   "name": "AssertGroup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: AssertGroup",
+   "why": "assertion key"
+  },
+  "b": {
+   "name": "AssertGroup",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AssertGroup (registry line)",
+   "why": "assert directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AssertMemory",
+  "a": {
+   "name": "AssertMemory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: AssertMemory",
+   "why": "assertion key"
+  },
+  "b": {
+   "name": "AssertMemory",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AssertMemory (registry line)",
+   "why": "assert directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AssertPathExistsGlob",
+  "a": {
+   "name": "AssertPathExistsGlob",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "load-fragment-gperf registry: AssertPathExistsGlob",
+   "why": "assertion key"
+  },
+  "b": {
+   "name": "AssertPathExistsGlob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AssertPathExistsGlob (registry line)",
+   "why": "assert directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AssertPathIsMountPoint",
+  "a": {
+   "name": "AssertPathIsMountPoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: AssertPathIsMountPoint",
+   "why": "assertion key"
+  },
+  "b": {
+   "name": "AssertPathIsMountPoint",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AssertPathIsMountPoint (registry line)",
+   "why": "assert directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AssertUser",
+  "a": {
+   "name": "AssertUser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: AssertUser",
+   "why": "assertion key"
+  },
+  "b": {
+   "name": "AssertUser",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AssertUser (registry line)",
+   "why": "assert directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BusName",
+  "a": {
+   "name": "BusName",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "load-fragment-gperf registry: BusName",
+   "why": "D-Bus activation key"
+  },
+  "b": {
+   "name": "BusName",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BusName (registry line)",
+   "why": "service/socket directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ConditionCPUs",
+  "a": {
+   "name": "ConditionCPUs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: ConditionCPUs",
+   "why": "condition key"
+  },
+  "b": {
+   "name": "ConditionCPUs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConditionCPUs (registry line)",
+   "why": "condition directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ConditionFirstBoot",
+  "a": {
+   "name": "ConditionFirstBoot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: ConditionFirstBoot",
+   "why": "condition key"
+  },
+  "b": {
+   "name": "ConditionFirstBoot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConditionFirstBoot (registry line)",
+   "why": "condition directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ConditionGroup",
+  "a": {
+   "name": "ConditionGroup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: ConditionGroup",
+   "why": "condition key"
+  },
+  "b": {
+   "name": "ConditionGroup",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConditionGroup (registry line)",
+   "why": "condition directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ConditionMemory",
+  "a": {
+   "name": "ConditionMemory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: ConditionMemory",
+   "why": "condition key"
+  },
+  "b": {
+   "name": "ConditionMemory",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConditionMemory (registry line)",
+   "why": "condition directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ConditionPathExistsGlob",
+  "a": {
+   "name": "ConditionPathExistsGlob",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "load-fragment-gperf registry: ConditionPathExistsGlob",
+   "why": "condition key"
+  },
+  "b": {
+   "name": "ConditionPathExistsGlob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConditionPathExistsGlob (registry line)",
+   "why": "condition directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ConditionPathIsMountPoint",
+  "a": {
+   "name": "ConditionPathIsMountPoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: ConditionPathIsMountPoint",
+   "why": "condition key"
+  },
+  "b": {
+   "name": "ConditionPathIsMountPoint",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConditionPathIsMountPoint (registry line)",
+   "why": "condition directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ConditionUser",
+  "a": {
+   "name": "ConditionUser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: ConditionUser",
+   "why": "condition key"
+  },
+  "b": {
+   "name": "ConditionUser",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConditionUser (registry line)",
+   "why": "condition directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DefaultInstance",
+  "a": {
+   "name": "DefaultInstance",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: DefaultInstance",
+   "why": "template unit key"
+  },
+  "b": {
+   "name": "DefaultInstance",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DefaultInstance (registry line)",
+   "why": "install section directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OnStartupSec",
+  "a": {
+   "name": "OnStartupSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: OnStartupSec",
+   "why": "timer key"
+  },
+  "b": {
+   "name": "OnStartupSec",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OnStartupSec (registry line)",
+   "why": "timer directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PathExistsGlob",
+  "a": {
+   "name": "PathExistsGlob",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "load-fragment-gperf registry: PathExistsGlob",
+   "why": "path key"
+  },
+  "b": {
+   "name": "PathExistsGlob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PathExistsGlob (registry line)",
+   "why": "path directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RemainAfterElapse",
+  "a": {
+   "name": "RemainAfterElapse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: RemainAfterElapse",
+   "why": "timer key"
+  },
+  "b": {
+   "name": "RemainAfterElapse",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RemainAfterElapse (registry line)",
+   "why": "timer directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RestartPreventExitStatus",
+  "a": {
+   "name": "RestartPreventExitStatus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "load-fragment-gperf registry: RestartPreventExitStatus",
+   "why": "restart key"
+  },
+  "b": {
+   "name": "RestartPreventExitStatus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RestartPreventExitStatus (registry line)",
+   "why": "service directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SourcePath",
+  "a": {
+   "name": "SourcePath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "load-fragment-gperf registry: SourcePath",
+   "why": "unit key"
+  },
+  "b": {
+   "name": "SourcePath",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SourcePath (registry line)",
+   "why": "unit directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "StartLimitBurst",
+  "a": {
+   "name": "StartLimitBurst",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "load-fragment-gperf registry: StartLimitBurst",
+   "why": "unit key"
+  },
+  "b": {
+   "name": "StartLimitBurst",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StartLimitBurst (registry line)",
+   "why": "unit directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Symlinks",
+  "a": {
+   "name": "Symlinks",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "load-fragment-gperf registry: Symlinks",
+   "why": "device or socket key"
+  },
+  "b": {
+   "name": "Symlinks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Symlinks (registry line)",
+   "why": "path directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OnFailureIsolate",
+  "a": null,
+  "b": {
+   "name": "OnFailureIsolate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OnFailureIsolate (registry line)",
+   "why": "unit directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RequiresOverridable",
+  "a": null,
+  "b": {
+   "name": "RequiresOverridable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RequiresOverridable (registry line)",
+   "why": "unit dependency directive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RequisiteOverridable",
+  "a": null,
+  "b": {
+   "name": "RequisiteOverridable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RequisiteOverridable (registry line)",
+   "why": "unit dependency directive"
+  },
+  "batch": "batch-00.txt"
+ }
+]

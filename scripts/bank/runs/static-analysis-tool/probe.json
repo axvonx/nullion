@@ -1,0 +1,598 @@
+[
+ {
+  "name": "ESLint",
+  "aliases": [
+   "eslint",
+   "ES Lint"
+  ],
+  "sub_kind": "linters",
+  "depth": "common"
+ },
+ {
+  "name": "pylint",
+  "aliases": [
+   "Pylint",
+   "py lint"
+  ],
+  "sub_kind": "linters",
+  "depth": "common"
+ },
+ {
+  "name": "flake8",
+  "aliases": [
+   "Flake8",
+   "flake 8"
+  ],
+  "sub_kind": "linters",
+  "depth": "common"
+ },
+ {
+  "name": "Checkstyle",
+  "aliases": [
+   "checkstyle",
+   "Check Style"
+  ],
+  "sub_kind": "linters",
+  "depth": "common"
+ },
+ {
+  "name": "PMD",
+  "aliases": [
+   "pmd",
+   "PMD Java"
+  ],
+  "sub_kind": "linters",
+  "depth": "common"
+ },
+ {
+  "name": "SpotBugs",
+  "aliases": [
+   "FindBugs",
+   "Findbugs",
+   "findbugs",
+   "spotbugs"
+  ],
+  "sub_kind": "bug finders",
+  "depth": "common"
+ },
+ {
+  "name": "Clang Static Analyzer",
+  "aliases": [
+   "clang analyzer",
+   "clang static analyser",
+   "scan-build",
+   "clang-analyzer"
+  ],
+  "sub_kind": "compiler-based analysers",
+  "depth": "common"
+ },
+ {
+  "name": "Clang-Tidy",
+  "aliases": [
+   "clang-tidy",
+   "clang tidy",
+   "clangtidy"
+  ],
+  "sub_kind": "compiler-based analysers",
+  "depth": "common"
+ },
+ {
+  "name": "Cppcheck",
+  "aliases": [
+   "cppcheck",
+   "cpp check",
+   "C++check"
+  ],
+  "sub_kind": "bug finders",
+  "depth": "common"
+ },
+ {
+  "name": "Coverity",
+  "aliases": [
+   "Coverity Scan",
+   "Synopsys Coverity"
+  ],
+  "sub_kind": "bug finders",
+  "depth": "common"
+ },
+ {
+  "name": "Semgrep",
+  "aliases": [
+   "semgrep",
+   "Semgrep OSS"
+  ],
+  "sub_kind": "security scanners",
+  "depth": "common"
+ },
+ {
+  "name": "CodeQL",
+  "aliases": [
+   "code ql",
+   "codeql",
+   "GitHub CodeQL"
+  ],
+  "sub_kind": "security scanners",
+  "depth": "common"
+ },
+ {
+  "name": "mypy",
+  "aliases": [
+   "Mypy",
+   "MyPy"
+  ],
+  "sub_kind": "type checkers used as analysers",
+  "depth": "common"
+ },
+ {
+  "name": "Pyright",
+  "aliases": [
+   "pyright",
+   "Microsoft Pyright"
+  ],
+  "sub_kind": "type checkers used as analysers",
+  "depth": "common"
+ },
+ {
+  "name": "Bandit",
+  "aliases": [
+   "bandit",
+   "Python Bandit"
+  ],
+  "sub_kind": "security scanners",
+  "depth": "common"
+ },
+ {
+  "name": "Infer",
+  "aliases": [
+   "Facebook Infer",
+   "infer",
+   "Infer static analyzer"
+  ],
+  "sub_kind": "bug finders",
+  "depth": "mid"
+ },
+ {
+  "name": "PVS-Studio",
+  "aliases": [
+   "PVS Studio",
+   "PVS-studio",
+   "PVS Studio C++"
+  ],
+  "sub_kind": "bug finders",
+  "depth": "mid"
+ },
+ {
+  "name": "golangci-lint",
+  "aliases": [
+   "golangci",
+   "golangci lint",
+   "golangci-lint run"
+  ],
+  "sub_kind": "linters",
+  "depth": "mid"
+ },
+ {
+  "name": "Roslyn analyzers",
+  "aliases": [
+   "Roslyn",
+   "Roslyn analyser",
+   "Roslyn analyzer",
+   ".NET analyzers"
+  ],
+  "sub_kind": "compiler-based analysers",
+  "depth": "mid"
+ },
+ {
+  "name": "GCC -fanalyzer",
+  "aliases": [
+   "gcc analyzer",
+   "GCC static analyzer",
+   "-fanalyzer",
+   "GCC analyzer"
+  ],
+  "sub_kind": "compiler-based analysers",
+  "depth": "mid"
+ },
+ {
+  "name": "Sparse",
+  "aliases": [
+   "sparse",
+   "sparse checker",
+   "Linux sparse"
+  ],
+  "sub_kind": "kernel and C checkers",
+  "depth": "mid"
+ },
+ {
+  "name": "Flow",
+  "aliases": [
+   "flow",
+   "Flow JS",
+   "Facebook Flow",
+   "flow.js"
+  ],
+  "sub_kind": "type checkers used as analysers",
+  "depth": "mid"
+ },
+ {
+  "name": "Brakeman",
+  "aliases": [
+   "brakeman",
+   "Brakeman Rails"
+  ],
+  "sub_kind": "security scanners",
+  "depth": "mid"
+ },
+ {
+  "name": "FlawFinder",
+  "aliases": [
+   "Flawfinder",
+   "flaw finder",
+   "flawfinder C"
+  ],
+  "sub_kind": "security scanners",
+  "depth": "mid"
+ },
+ {
+  "name": "RacerD",
+  "aliases": [
+   "Racerd",
+   "racerd",
+   "Facebook RacerD"
+  ],
+  "sub_kind": "concurrency analysers",
+  "depth": "mid"
+ },
+ {
+  "name": "Clang Thread Safety Analysis",
+  "aliases": [
+   "Clang thread safety",
+   "thread safety analysis",
+   "-Wthread-safety",
+   "clang thread safety analyzer"
+  ],
+  "sub_kind": "concurrency analysers",
+  "depth": "mid"
+ },
+ {
+  "name": "NullAway",
+  "aliases": [
+   "Null Away",
+   "nullaway",
+   "Uber NullAway"
+  ],
+  "sub_kind": "bug finders",
+  "depth": "mid"
+ },
+ {
+  "name": "RuboCop",
+  "aliases": [
+   "rubocop",
+   "Rubocop",
+   "Ruby cop"
+  ],
+  "sub_kind": "linters",
+  "depth": "mid"
+ },
+ {
+  "name": "Detekt",
+  "aliases": [
+   "detekt",
+   "Kotlin detekt"
+  ],
+  "sub_kind": "linters",
+  "depth": "mid"
+ },
+ {
+  "name": "Clippy",
+  "aliases": [
+   "clippy",
+   "cargo clippy",
+   "Rust Clippy"
+  ],
+  "sub_kind": "linters",
+  "depth": "mid"
+ },
+ {
+  "name": "Gosec",
+  "aliases": [
+   "gosec",
+   "GoSec",
+   "Go security checker"
+  ],
+  "sub_kind": "security scanners",
+  "depth": "mid"
+ },
+ {
+  "name": "Polyspace",
+  "aliases": [
+   "polyspace",
+   "MathWorks Polyspace",
+   "Polyspace Code Prover"
+  ],
+  "sub_kind": "abstract interpreters and verifiers",
+  "depth": "mid"
+ },
+ {
+  "name": "CBMC",
+  "aliases": [
+   "cbmc",
+   "C Bounded Model Checker",
+   "CBMC model checker"
+  ],
+  "sub_kind": "abstract interpreters and verifiers",
+  "depth": "mid"
+ },
+ {
+  "name": "SonarQube",
+  "aliases": [
+   "Sonar",
+   "sonarqube",
+   "Sonar Qube"
+  ],
+  "sub_kind": "bug finders",
+  "depth": "mid"
+ },
+ {
+  "name": "Dialyzer",
+  "aliases": [
+   "dialyzer",
+   "Erlang Dialyzer",
+   "DIALYZER"
+  ],
+  "sub_kind": "type checkers used as analysers",
+  "depth": "mid"
+ },
+ {
+  "name": "Smatch",
+  "aliases": [
+   "smatch",
+   "Linux smatch",
+   "Dan Carpenter smatch"
+  ],
+  "sub_kind": "kernel and C checkers",
+  "depth": "deep"
+ },
+ {
+  "name": "Coccinelle",
+  "aliases": [
+   "coccinelle",
+   "spatch",
+   "Coccinelle spatch"
+  ],
+  "sub_kind": "kernel and C checkers",
+  "depth": "deep"
+ },
+ {
+  "name": "Splint",
+  "aliases": [
+   "splint",
+   "Secure Programming Lint",
+   "LCLint"
+  ],
+  "sub_kind": "kernel and C checkers",
+  "depth": "deep"
+ },
+ {
+  "name": "Lint",
+  "aliases": [
+   "lint",
+   "Unix lint",
+   "C lint",
+   "PCC lint"
+  ],
+  "sub_kind": "kernel and C checkers",
+  "depth": "deep"
+ },
+ {
+  "name": "Saturn",
+  "aliases": [
+   "saturn",
+   "Saturn static analyzer",
+   "Saturn bug finder"
+  ],
+  "sub_kind": "bug finders",
+  "depth": "deep"
+ },
+ {
+  "name": "Locksmith",
+  "aliases": [
+   "locksmith",
+   "Locksmith race detector",
+   "Android Locksmith"
+  ],
+  "sub_kind": "concurrency analysers",
+  "depth": "deep"
+ },
+ {
+  "name": "Chord",
+  "aliases": [
+   "chord",
+   "Chord race detector",
+   "Chord static race detection"
+  ],
+  "sub_kind": "concurrency analysers",
+  "depth": "deep"
+ },
+ {
+  "name": "Astrée",
+  "aliases": [
+   "Astree",
+   "astree",
+   "ASTREE"
+  ],
+  "sub_kind": "abstract interpreters and verifiers",
+  "depth": "deep"
+ },
+ {
+  "name": "Zoncolan",
+  "aliases": [
+   "zoncolan",
+   "Facebook Zoncolan",
+   "Zoncolan static analyzer"
+  ],
+  "sub_kind": "abstract interpreters and verifiers",
+  "depth": "deep"
+ },
+ {
+  "name": "Frama-C",
+  "aliases": [
+   "Frama C",
+   "framac",
+   "frama-c",
+   "Frama-C Eva"
+  ],
+  "sub_kind": "abstract interpreters and verifiers",
+  "depth": "deep"
+ },
+ {
+  "name": "KeY",
+  "aliases": [
+   "key",
+   "KeY system",
+   "KeY Java verifier"
+  ],
+  "sub_kind": "abstract interpreters and verifiers",
+  "depth": "deep"
+ },
+ {
+  "name": "Ikos",
+  "aliases": [
+   "IKOS",
+   "ikos",
+   "NASA IKOS"
+  ],
+  "sub_kind": "abstract interpreters and verifiers",
+  "depth": "deep"
+ },
+ {
+  "name": "Clousot",
+  "aliases": [
+   "clousot",
+   "CodeContracts static checker",
+   "Code Contracts static checker"
+  ],
+  "sub_kind": "abstract interpreters and verifiers",
+  "depth": "deep"
+ },
+ {
+  "name": "Julia",
+  "aliases": [
+   "julia",
+   "Juliasoft Julia",
+   "Julia static analyzer"
+  ],
+  "sub_kind": "abstract interpreters and verifiers",
+  "depth": "deep"
+ },
+ {
+  "name": "Joern",
+  "aliases": [
+   "joern",
+   "Joern code property graph",
+   "Fraunhofer Joern"
+  ],
+  "sub_kind": "security scanners",
+  "depth": "deep"
+ },
+ {
+  "name": "RATS",
+  "aliases": [
+   "rats",
+   "Rough Auditing Tool for Security",
+   "RATS scanner"
+  ],
+  "sub_kind": "security scanners",
+  "depth": "deep"
+ },
+ {
+  "name": "Pixy",
+  "aliases": [
+   "pixy",
+   "Pixy PHP taint analysis",
+   "Pixy static analyzer"
+  ],
+  "sub_kind": "security scanners",
+  "depth": "deep"
+ },
+ {
+  "name": "Slither",
+  "aliases": [
+   "slither",
+   "Trail of Bits Slither",
+   "Slither Solidity analyzer"
+  ],
+  "sub_kind": "security scanners",
+  "depth": "deep"
+ },
+ {
+  "name": "Pysa",
+  "aliases": [
+   "pysa",
+   "Facebook Pysa",
+   "Pysa taint analyzer"
+  ],
+  "sub_kind": "security scanners",
+  "depth": "deep"
+ },
+ {
+  "name": "Checker Framework",
+  "aliases": [
+   "checker framework",
+   "Java Checker Framework",
+   "Checker Framework pluggable type checker"
+  ],
+  "sub_kind": "type checkers used as analysers",
+  "depth": "deep"
+ },
+ {
+  "name": "Pytype",
+  "aliases": [
+   "pytype",
+   "Google pytype",
+   "pytype type checker"
+  ],
+  "sub_kind": "type checkers used as analysers",
+  "depth": "deep"
+ },
+ {
+  "name": "Hadolint",
+  "aliases": [
+   "hadolint",
+   "Haskell Dockerfile Linter",
+   "hadolint Dockerfile"
+  ],
+  "sub_kind": "linters",
+  "depth": "deep"
+ },
+ {
+  "name": "PREfast",
+  "aliases": [
+   "prefast",
+   "Microsoft PREfast",
+   "PREfast code analysis"
+  ],
+  "sub_kind": "bug finders",
+  "depth": "deep"
+ },
+ {
+  "name": "Kani",
+  "aliases": [
+   "kani",
+   "Kani Rust verifier",
+   "AWS Kani"
+  ],
+  "sub_kind": "abstract interpreters and verifiers",
+  "depth": "deep"
+ },
+ {
+  "name": "Prusti",
+  "aliases": [
+   "prusti",
+   "Prusti Rust verifier",
+   "ETH Prusti"
+  ],
+  "sub_kind": "abstract interpreters and verifiers",
+  "depth": "deep"
+ }
+]

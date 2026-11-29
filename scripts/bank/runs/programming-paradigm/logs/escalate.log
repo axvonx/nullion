@@ -1,0 +1,22 @@
+--- gemini via claude:claude-haiku-5-5 call, 25s, exit 0, prompt 4275 chars, stdout 1294 chars
+[15:13:47] I wrote both files, but I could not run the `python3 -I` JSON check because this session has no shell tool. I checked the JSON by eye: it is plain, with matched braces and quotes.
+
+**Result for programming-paradigm: 9 kept, 1 kept low, 0 dropped.**
+
+Every dispute's evidence line appears in `batch-00.txt`, so nothing was kept on invented evidence.
+
+- **Kept (9):** Tacit programming, Function-level programming, Value-level programming, Data-driven programming, Extensible programming, Total functional programming, Stream processing, Metaprogramming, Invariant-based programming.
+- **Low (1):** Modular programming. It is a named style in the paradigms list, but it sits close to the scope's "techniques" Out rule, so I sent it to the Inbox for a person to rule on.
+- **Dropped (0).**
+
+Two judgement calls you may want to check:
+- **Metaprogramming** was in pass b only. I kept it because the scope spec names metaprogramming as one of its sub-kinds.
+- **Stream processing** went up from pass a's heisenbug to npe. I matched it to the scope's dataflow/reactive examples, which sit at npe.
+
+Aliases: none. `resolved-aliases.json` is `{}`.
+
+Files:
+- `scripts/bank/mined/programming-paradigm/resolved-candidates.json`
+- `scripts/bank/mined/programming-paradigm/resolved-aliases.json`
+
+

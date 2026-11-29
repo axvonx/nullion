@@ -1,0 +1,301 @@
+{
+ "static-analysis-tool": [
+  {
+   "name": "ESLint",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pylint",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Checkstyle",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PMD",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cppcheck",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Clang Static Analyzer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Infer",
+   "aliases": [
+    "Infer Static Analyzer"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "FindBugs",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Coverity",
+   "aliases": [
+    "cov-analysis"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SonarQube",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Semgrep",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sparse",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Coccinelle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Splint",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lint",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PC-Lint",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Frama-C",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Astrée",
+   "aliases": [
+    "Astree"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C Bounded Model Checker",
+   "aliases": [
+    "CBMC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPAchecker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polyspace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BLAST",
+   "aliases": [
+    "BLAST model checker"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Helix QAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CodePeer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECLAIR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fluctuat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MALPAS",
+   "aliases": [
+    "MALPAS Software Static Analysis Toolset"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parasoft C/C++test",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Jtest",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JSHint",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "JSLint",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "StyleCop",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FxCop",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cpplint",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Soot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Liquid Haskell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yasca",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bauhaus Project",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ConQAT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VeriFlux",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SofCheck Inspector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ThreadSafe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PVS-Studio",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "zizmor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shellcheck",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hadolint",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "staticcheck",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "golangci-lint",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "govulncheck",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "arduino-lint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "checkmake",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flawfinder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "clazy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Biome",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rumdl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ryl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vala-lint",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

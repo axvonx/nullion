@@ -55,3 +55,58 @@ Traceback (most recent call last):
   File "/Users/axvon/nullion/scripts/bank/recall.py", line 98, in api
     raise Throttled(url)
 recall.Throttled: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=imperative+and+procedural+programming+paradigm&srnamespace=14&srlimit=6&format=json&formatversion=2
+
+== pipeline programming-paradigm: scripts/bank/pipeline.py programming-paradigm
+[programming-paradigm] plan: running...
+
+PIPELINE FAILED: gemini failed after 4 attempts: gemini exited 1: [14:37:30] You've hit your 5-hour limit · resets 3:10pm (America/Chicago) · out of usage credits
+!! programming-paradigm: Claude usage limit; waiting until 15:10 (+2 min) for the reset
+
+== pipeline programming-paradigm: scripts/bank/pipeline.py programming-paradigm
+[programming-paradigm] plan: running...
+[programming-paradigm] plan: done in 17s
+[programming-paradigm] harvest: running...
+[programming-paradigm] harvest: done in 12s
+[programming-paradigm] filter: running...
+  programming-paradigm: batch-00.b: 42 kept
+  programming-paradigm: batch-00.a: 48 kept
+[programming-paradigm] filter: done in 54s
+[programming-paradigm] compare: running...
+[programming-paradigm] compare: done in 0s
+[programming-paradigm] escalate: running...
+[programming-paradigm] escalate: done in 25s
+[programming-paradigm] merge: running...
+[programming-paradigm] merge: done in 9s
+[programming-paradigm] obvious: running...
+[programming-paradigm] obvious: done in 19s
+[programming-paradigm] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 26/58 real probe answers playable (45%); 2 Inbox-only, 30 added to the Inbox; misses: concatenative programming, term rewriting, class-based programming, lambda calculus, combinatory logic, answer set programming, relational programming, constraint logic programming, communicating sequential processes, message-passing concurrency, process calculus, synchronous programming ... (design/recall/programming-paradigm-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! programming-paradigm: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox programming-paradigm: scripts/bank/promote-inbox.py programming-paradigm
+programming-paradigm: 33 promoted
+33 Inbox lines promoted
+
+== pipeline programming-paradigm (from recall): scripts/bank/pipeline.py programming-paradigm --from recall
+[programming-paradigm] plan: done (skipped)
+[programming-paradigm] harvest: done (skipped)
+[programming-paradigm] filter: done (skipped)
+[programming-paradigm] compare: done (skipped)
+[programming-paradigm] escalate: done (skipped)
+[programming-paradigm] merge: done (skipped)
+[programming-paradigm] obvious: done (skipped)
+[programming-paradigm] recall: running...
+[programming-paradigm] recall: done in 13s
+[programming-paradigm] dupes: running...
+[programming-paradigm] dupes: done in 0s
+[programming-paradigm] links: running...
+[programming-paradigm] links: done in 29s
+[programming-paradigm] precision: running...
+[programming-paradigm] precision: done in 24s
+[programming-paradigm] report: running...
+[programming-paradigm] report: done in 0s
+[programming-paradigm] COMPLETE (still status: draft). Report: bank/reports/programming-paradigm.md
+[programming-paradigm] NEEDS A LOOK: scripts/bank/plans/programming-paradigm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[programming-paradigm] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Choreographic programming; Tacit programming, Stack-oriented programming, Array programming): the owner vets them
+[programming-paradigm] NEEDS A LOOK: scripts/bank/obvious-draft/programming-paradigm.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

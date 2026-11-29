@@ -1,0 +1,10 @@
+--- gemini via claude:claude-haiku-5-5 call, 15s, exit 0, prompt 7419 chars, stdout 147 chars
+[15:26:06] 0
+
+I could not run the `json.load` validation because this session has no shell tool. I checked both files by eye: they are valid JSON.
+
+
+--- haiku call, 29s, exit 0, prompt 10983 chars, stdout 1483 chars
+[15:26:20] {"candidates": {"game-ai-technique": [{"name": "navigation mesh", "aliases": ["navmesh"], "judge": "npe", "evidence": "DetourNavMesh (file name, Detour source)", "why": "navmesh: scope sub-kind, Detour source"}, {"name": "finite state machine", "aliases": ["FSM"], "judge": "off-by-one", "evidence": "memory (no source)", "why": "classic decision structure"}, {"name": "behavior tree", "aliases": ["behaviour tree"], "judge": "npe", "evidence": "memory (no source)", "why": "standard game-dev decision structure"}, {"name": "utility AI", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "named scoring-based decision approach"}, {"name": "goal-oriented action planning", "aliases": ["GOAP"], "judge": "npe", "evidence": "memory (no source)", "why": "named planning architecture"}, {"name": "hierarchical task network", "aliases": ["HTN", "HTN planning"], "judge": "race", "evidence": "memory (no source)", "why": "named planning formalism"}, {"name": "flocking", "aliases": ["boids", "boids flocking"], "judge": "off-by-one", "evidence": "memory (no source)", "why": "Reynolds boids steering"}, {"name": "Monte Carlo tree search", "aliases": ["MCTS"], "judge": "npe", "evidence": "memory (no source)", "why": "named search algorithm"}], "womm_candidates": ["utility AI", "goal-oriented action planning", "hierarchical task network"], "bitflip_candidates": ["flocking", "hierarchical task network", "goal-oriented action planning"]}, "aliases": {}}
+
+

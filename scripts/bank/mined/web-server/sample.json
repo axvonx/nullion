@@ -1,0 +1,123 @@
+[
+ {
+  "name": "Daphne",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GoAhead WebServer",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "nginx",
+  "aliases": [
+   "nginx-devel",
+   "nginx-full",
+   "nginx-lite",
+   "Engine X"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "micro_httpd",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apache httpd",
+  "aliases": [
+   "apache24",
+   "Apache",
+   "Apache HTTP Server",
+   "apache2",
+   "httpd"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "MacHTTP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WEBrick",
+  "aliases": [
+   "WEBrick Server"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "nostromo",
+  "aliases": [
+   "nhttpd",
+   "nostromo nhttpd"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Xitami",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "XSP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Zeus Web Server",
+  "aliases": [
+   "Zeus"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Cowboy",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OpenResty",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Waitress",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "freenginx",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "miniserve",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "h2o",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Caddy",
+  "aliases": [
+   "caddy-custom",
+   "Caddy Server"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Feersum",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ZServer",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

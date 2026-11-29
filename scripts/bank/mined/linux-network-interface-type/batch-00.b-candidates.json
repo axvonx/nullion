@@ -1,0 +1,464 @@
+{
+ "linux-network-interface-type": [
+  {
+   "name": "ethernet",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "drivers/net dir: ethernet",
+   "why": "physical link type everyone names"
+  },
+  {
+   "name": "loopback",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "drivers/net file: loopback",
+   "why": "the lo device type"
+  },
+  {
+   "name": "bridge",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "iplink_bridge; netdev bridge",
+   "why": "virtual switch type"
+  },
+  {
+   "name": "bond",
+   "aliases": [
+    "bonding"
+   ],
+   "judge": "off-by-one",
+   "evidence": "iplink_bond; drivers/net dir: bonding",
+   "why": "bonding driver link type"
+  },
+  {
+   "name": "vlan",
+   "aliases": [
+    "8021q"
+   ],
+   "judge": "off-by-one",
+   "evidence": "iplink_vlan; net dir: 8021q",
+   "why": "802.1Q tagging device"
+  },
+  {
+   "name": "team",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "iplink_team; drivers/net dir: team",
+   "why": "teamd link aggregation type"
+  },
+  {
+   "name": "veth",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iplink_veth; netdev veth",
+   "why": "container pair device"
+  },
+  {
+   "name": "macvlan",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iplink_macvlan; drivers/net file: macvlan",
+   "why": "MAC-based virtual interface"
+  },
+  {
+   "name": "ipvlan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "iplink_ipvlan; drivers/net dir: ipvlan",
+   "why": "IP-based virtual interface"
+  },
+  {
+   "name": "vxlan",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iplink_vxlan; netdev vxlan",
+   "why": "common overlay tunnel type"
+  },
+  {
+   "name": "geneve",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "iplink_geneve; netdev geneve",
+   "why": "overlay encapsulation type"
+  },
+  {
+   "name": "gre",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iproute2 file: link_gre",
+   "why": "generic routing encapsulation"
+  },
+  {
+   "name": "gretap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source); link_gre nearby",
+   "why": "layer-2 GRE variant"
+  },
+  {
+   "name": "ipip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source); link_iptnl nearby",
+   "why": "IP-in-IP tunnel type"
+  },
+  {
+   "name": "sit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source); ip6tunnel file nearby",
+   "why": "6in4 tunnel type"
+  },
+  {
+   "name": "ip6tnl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iproute2 file: link_ip6tnl",
+   "why": "IPv6-in-IPv6 tunnel type"
+  },
+  {
+   "name": "ip6gre",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iproute2 file: link_gre6",
+   "why": "GRE over IPv6 type"
+  },
+  {
+   "name": "vti",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iproute2 file: link_vti",
+   "why": "IPsec virtual tunnel interface"
+  },
+  {
+   "name": "vti6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iproute2 file: link_vti6",
+   "why": "IPv6 IPsec virtual tunnel"
+  },
+  {
+   "name": "xfrm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iproute2 file: link_xfrm",
+   "why": "IPsec xfrm virtual interface"
+  },
+  {
+   "name": "wireguard",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "netdev wireguard; drivers/net dir: wireguard",
+   "why": "WireGuard VPN device"
+  },
+  {
+   "name": "bareudp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iplink_bareudp; netdev bareudp",
+   "why": "bare UDP encapsulation device"
+  },
+  {
+   "name": "tun",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "drivers/net file: tun",
+   "why": "layer-3 userspace tunnel"
+  },
+  {
+   "name": "tap",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "drivers/net file: tap",
+   "why": "layer-2 userspace device"
+  },
+  {
+   "name": "macvtap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "drivers/net file: macvtap",
+   "why": "macvlan with tap frontend"
+  },
+  {
+   "name": "macsec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iplink_macsec; drivers/net file: macsec",
+   "why": "802.1AE link encryption"
+  },
+  {
+   "name": "ifb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iplink_ifb; netdev ifb",
+   "why": "traffic shaping redirect device"
+  },
+  {
+   "name": "hsr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "netdev hsr; net dir: hsr",
+   "why": "seamless redundancy ring"
+  },
+  {
+   "name": "vrf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iplink_vrf; net dir: vrf",
+   "why": "routing domain device"
+  },
+  {
+   "name": "nlmon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iplink_nlmon; netdev nlmon",
+   "why": "netlink monitor device"
+  },
+  {
+   "name": "vsockmon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "drivers/net file: vsockmon",
+   "why": "vsock traffic monitor device"
+  },
+  {
+   "name": "ppp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "drivers/net dir: ppp",
+   "why": "point-to-point link interface"
+  },
+  {
+   "name": "slip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "drivers/net dir: slip",
+   "why": "serial line IP device"
+  },
+  {
+   "name": "plip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "drivers/net dir: plip",
+   "why": "parallel-port IP link"
+  },
+  {
+   "name": "eql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "drivers/net file: eql",
+   "why": "equalizer load-balancing device"
+  },
+  {
+   "name": "can",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iplink_can; net dir: can",
+   "why": "CAN bus link type"
+  },
+  {
+   "name": "vcan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "netdev vcan",
+   "why": "virtual CAN device"
+  },
+  {
+   "name": "vxcan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "netdev vxcan",
+   "why": "virtual CAN pair device"
+  },
+  {
+   "name": "wlan",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "netdev wlan; net dir: wireless",
+   "why": "802.11 wireless link type"
+  },
+  {
+   "name": "IPoIB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "iplink_ipoib; netdev ipoib",
+   "why": "IP over InfiniBand device"
+  },
+  {
+   "name": "dummy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "iplink_dummy; drivers/net dir: dummy",
+   "why": "placeholder device with no wire"
+  },
+  {
+   "name": "rmnet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iplink_rmnet",
+   "why": "Qualcomm multiplexed modem link"
+  },
+  {
+   "name": "gtp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "drivers/net file: gtp",
+   "why": "GPRS tunnelling protocol device"
+  },
+  {
+   "name": "pfcp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "drivers/net file: pfcp",
+   "why": "PFCP tunnel device"
+  },
+  {
+   "name": "netkit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iplink_netkit",
+   "why": "BPF-programmable container pair"
+  },
+  {
+   "name": "netdevsim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iplink_netdevsim",
+   "why": "simulated netdev for testing"
+  },
+  {
+   "name": "ovpn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iplink_ovpn",
+   "why": "in-kernel OpenVPN device"
+  },
+  {
+   "name": "amt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iplink_amt",
+   "why": "automatic multicast tunnel device"
+  },
+  {
+   "name": "batman-adv",
+   "aliases": [
+    "batadv"
+   ],
+   "judge": "race",
+   "evidence": "net dir: batman-adv; netdev batadv",
+   "why": "batman mesh routing interface"
+  },
+  {
+   "name": "arcnet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "drivers/net dir: arcnet",
+   "why": "token-passing ARCnet link type"
+  },
+  {
+   "name": "fddi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "drivers/net dir: fddi",
+   "why": "fiber distributed data interface"
+  },
+  {
+   "name": "ieee802154",
+   "aliases": [
+    "mac802154"
+   ],
+   "judge": "race",
+   "evidence": "net dir: ieee802154; mac802154",
+   "why": "802.15.4 low-power wireless link"
+  },
+  {
+   "name": "mctp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "net dir: mctp",
+   "why": "management component transport link"
+  },
+  {
+   "name": "6lowpan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "net dir: 6lowpan",
+   "why": "IPv6 over low-power wireless"
+  },
+  {
+   "name": "phonet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: phonet",
+   "why": "Nokia phone network link"
+  },
+  {
+   "name": "rionet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "drivers/net file: rionet",
+   "why": "RapidIO network device"
+  },
+  {
+   "name": "atm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "net dir: atm",
+   "why": "ATM link layer device"
+  },
+  {
+   "name": "x25",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "net dir: x25",
+   "why": "X.25 packet network device"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "plip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "drivers/net dir: plip",
+   "why": "parallel-port IP link"
+  },
+  {
+   "name": "netkit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iplink_netkit",
+   "why": "BPF-programmable container pair"
+  },
+  {
+   "name": "vsockmon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "drivers/net file: vsockmon",
+   "why": "vsock traffic monitor device"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "rionet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "drivers/net file: rionet",
+   "why": "RapidIO network device"
+  },
+  {
+   "name": "phonet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: phonet",
+   "why": "Nokia phone network link"
+  },
+  {
+   "name": "eql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "drivers/net file: eql",
+   "why": "equalizer load-balancing device"
+  }
+ ]
+}

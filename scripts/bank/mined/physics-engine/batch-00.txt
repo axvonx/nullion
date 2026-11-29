@@ -1,0 +1,306 @@
+## source: godotengine/godot/modules (dir names)
+astcenc
+basis_universal
+bcdec
+betsy
+bmp
+camera
+csg
+cvtt
+dds
+enet
+etcpak
+fbx
+freetype
+gdscript
+glslang
+gltf
+godot_physics_2d
+godot_physics_3d
+gridmap
+hdr
+interactive_music
+jolt_physics
+jpg
+jsonrpc
+ktx
+lightmapper_rd
+mbedtls
+meshoptimizer
+mobile_vr
+mono
+mp3
+msdfgen
+multiplayer
+navigation_2d
+navigation_3d
+noise
+objectdb_profiler
+ogg
+openxr
+raycast
+svg
+text_server_adv
+text_server_fb
+texture_streaming
+tga
+theora
+tilemap
+tinyexr
+upnp
+vhacd
+visionos_xr
+visual_shader
+vorbis
+webp
+webrtc
+websocket
+webxr
+xatlas_unwrap
+zip
+## source: Repology liguros_stable category games-engines (package names)
+games-engines/box2d
+games-engines/boxtron
+games-engines/dMagnetic
+games-engines/devilutionx
+games-engines/exult
+games-engines/fheroes2
+games-engines/frobtads
+games-engines/frotz
+games-engines/fs2_open
+games-engines/gargoyle
+games-engines/instead
+games-engines/love
+games-engines/minetest
+games-engines/nxengine-evo
+games-engines/odamex
+games-engines/openmw
+games-engines/openxcom
+games-engines/ponscripter-fork
+games-engines/qtads
+games-engines/scrap-engine
+games-engines/scummvm
+games-engines/scummvm-tools
+games-engines/solarus
+games-engines/stratagus
+games-engines/system3-sdl2
+games-engines/xsystem35-sdl2
+games-engines/xsystem4
+games-engines/xzip
+games-engines/zoom
+## source: Repology hackage category Game Engine (package names)
+ActionKid
+HGamer3D
+HGamer3D-Audio
+HGamer3D-Common
+HGamer3D-Data
+HGamer3D-GUI
+HGamer3D-Graphics3D
+HGamer3D-InputSystem
+HGamer3D-Network
+HGamer3D-SDL2-Binding
+HGamer3D-WinEvent
+HGamer3D-Wire
+aeson-tiled
+aztecs
+aztecs-asset
+aztecs-gl
+aztecs-gl-text
+aztecs-glfw
+aztecs-hierarchy
+aztecs-sdl
+aztecs-sdl-image
+aztecs-sdl-text
+aztecs-transform
+bogre-banana
+deterministic-game-engine
+imj-prelude
+keid-core
+keid-frp-banana
+keid-geometry
+keid-render-basic
+keid-resource-gltf
+keid-sound-openal
+keid-ui-dearimgui
+polar-shader
+twirl
+## source: Repology hackage category Physics (package names)
+Box2D
+Box3D
+LPFP
+LPFP-core
+bullet
+chiphunk
+dimensional-codata
+dsmc
+dsmc-tools
+force-layout
+hamilton
+hepevt
+learn-physics
+learn-physics-examples
+lha
+light
+orbits
+shapes
+shapes-demo
+units-attoparsec
+units-defs
+## source: Repology gentoo_ovl_science category sci-physics (package names)
+sci-physics/apfelxx
+sci-physics/atompaw
+sci-physics/cernlib
+sci-physics/collier
+sci-physics/cuttools
+sci-physics/decaylanguage
+sci-physics/delphes
+sci-physics/evtgen
+sci-physics/feynarts
+sci-physics/feyncalc
+sci-physics/formcalc
+sci-physics/fullprof-bin
+sci-physics/genfit
+sci-physics/golem95
+sci-physics/hepstats
+sci-physics/hepunits
+sci-physics/herwig
+sci-physics/hoppet
+sci-physics/iregi
+sci-physics/jaxodraw-bin
+sci-physics/lhapdf-sets
+sci-physics/madanalysis5
+sci-physics/madgraph5
+sci-physics/madgraph5-pythia8-interface
+sci-physics/mc-tester
+sci-physics/mcfm
+sci-physics/mplhep
+sci-physics/mplhep-data
+sci-physics/ninja
+sci-physics/oneloop
+sci-physics/openloops
+sci-physics/openmx
+sci-physics/particle
+sci-physics/photos
+sci-physics/pint
+sci-physics/pyhepmc
+sci-physics/pyhf
+sci-physics/pylhe
+sci-physics/pyslha
+sci-physics/qcdloop
+sci-physics/qcl
+sci-physics/qgraf
+sci-physics/recola2
+sci-physics/recola2-SM
+sci-physics/samurai
+sci-physics/scikit-hep-testdata
+sci-physics/sherpa
+sci-physics/spheno
+sci-physics/stdhep
+sci-physics/tauola
+sci-physics/uproot
+## source: Repology opensuse_science_tumbleweed category Productivity/Scientific/Physics (package names)
+CSXCAD
+ColorFull
+code_saturne
+epics-base
+geant4-data-G4ENSDFSTATE
+geant4-vmc
+grib2v5d
+isaacs
+jaxodraw
+lal
+lal-test
+lalapps
+lalburst
+lalframe
+lalinference
+lalinference-test
+lalinspiral
+lalinspiral-test
+lalmetaio
+lalpulsar
+lalpulsar-test
+ldas-tools-al
+ldas-tools-cmake
+ldas-tools-framecpp
+libVGM
+libframe
+metaio
+numbat
+openEMS
+openfoam1912
+openfoam2006
+openfoam2012
+openfoam2106
+openfoam2112
+openfoam2206
+openfoam2212
+openfoam2306
+openfoam2312
+openfoam2406
+openfoam2412
+openfoam2506
+openfoam2512
+openfoam2606
+paraview
+paraviewdata
+picogrib
+quantum-espresso
+quantum-espresso-openmpi4
+smoldyn
+spglib
+vgm
+vmc
+## source: Repology mageia_cauldron category Sciences/Physics (package names)
+cgns
+gnudl
+hepmc
+opencascade
+openfoam
+phun
+pythia8
+python-h5netcdf
+root
+spack-repos-k4
+step
+## source: Wikipedia Category:Computer physics engines (article titles)
+AGX Dynamics
+Algodoo
+Algoryx Simulation AB
+Box2D
+Bullet (software)
+CUDA
+Cannon.js
+Chipmunk (software)
+Collision detection
+Digital Molecular Matter
+Dynamical simulation
+Dynamical system simulation
+Endorphin (software)
+Euphoria (software)
+Featherstone's algorithm
+Game physics
+Havok (software)
+Meqon
+Newton Game Dynamics
+Next Limit Technologies
+OE-Cake!
+Open Dynamics Engine
+Particle system
+PhysX
+Physics engine
+Physics processing unit
+Phyz
+Project Chrono
+RFactor 2
+Ragdoll physics
+RealFlow
+Simulation Open Framework Architecture
+Soft-body dynamics
+Sweep and prune
+Unigine
+Vortex (software)
+## source: src/win32 (head nouns: physics engine, physics library)
+## source: src/rust (head nouns: physics engine, physics library)
+## source: src/cpython (head nouns: physics engine, physics library)
+## source: src/openjdk (head nouns: physics engine, physics library)

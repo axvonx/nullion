@@ -1,0 +1,41 @@
+--- haiku call, 56s, exit 0, prompt 4262 chars, stdout 6574 chars
+bile and embedded GPUs", "depth": "deep"},
+{"name": "Xenos", "aliases": ["Xbox 360 GPU"], "sub_kind": "Console and legacy vendor designs", "depth": "deep"},
+{"name": "Latte", "aliases": ["Wii U GPU"], "sub_kind": "Console and legacy vendor designs", "depth": "deep"},
+{"name": "R100", "aliases": ["Radeon R100"], "sub_kind": "Console and legacy vendor designs", "depth": "deep"},
+{"name": "R500", "aliases": ["Radeon R500"], "sub_kind": "Console and legacy vendor designs", "depth": "deep"},
+{"name": "Rage", "aliases": ["ATI Rage", "Rage 128"], "sub_kind": "Console and legacy vendor designs", "depth": "deep"},
+{"name": "Curie", "aliases": ["NV40 Curie"], "sub_kind": "NVIDIA", "depth": "deep"},
+{"name": "Kelvin", "aliases": ["NV20 Kelvin"], "sub_kind": "NVIDIA", "depth": "deep"},
+{"name": "Rankine", "aliases": ["NV30 Rankine"], "sub_kind": "NVIDIA", "depth": "deep"},
+{"name": "TeraScale", "aliases": ["TeraScale 2", "TeraScale 3", "Terascale"], "sub_kind": "AMD consumer and compute", "depth": "deep"},
+{"name": "Southern Islands", "aliases": ["GCN 1.0", "SI"], "sub_kind": "Shader or ISA-level named designs", "depth": "deep"},
+{"name": "Sea Islands", "aliases": ["GCN 2", "CI"], "sub_kind": "Shader or ISA-level named designs", "depth": "deep"},
+{"name": "Volcanic Islands", "aliases": ["GCN 3", "VI"], "sub_kind": "Shader or ISA-level named designs", "depth": "deep"},
+{"name": "Knights Ferry", "aliases": ["KNF"], "sub_kind": "Historical and research parallel designs", "depth": "deep"}
+]
+
+
+--- haiku call, 21s, exit 0, prompt 4625 chars, stdout 4386 chars
+raphics generation, listed in the scope."},
+{"guess": "Gen7", "member": true, "name": "Gen7", "tier": "heisenbug", "why": "Intel's Gen7 is a named integrated graphics generation (Ivy Bridge and Haswell era), used in Mesa's i965 driver."},
+{"guess": "Gen12", "member": true, "name": "Gen12", "tier": "heisenbug", "why": "Intel's Gen12 is a named integrated graphics generation (Xe-LP based), used in Intel's driver source."},
+{"guess": "Xe-LP", "member": true, "name": "Xe-LP", "tier": "heisenbug", "why": "Intel's Xe-LP is a named low-power graphics microarchitecture (Tiger Lake and Alder Lake)."},
+{"guess": "PowerVR Series5", "member": true, "name": "PowerVR Series5", "tier": "heisenbug", "why": "Imagination's PowerVR Series5 is a named GPU core generation (SGX family)."},
+{"guess": "PowerVR Series6", "member": true, "name": "PowerVR Series6", "tier": "heisenbug", "why": "Imagination's PowerVR Series6 is a named GPU family, listed in the scope."},
+{"guess": "PowerVR Series8", "member": true, "name": "PowerVR Series8", "tier": "heisenbug", "why": "Imagination's PowerVR Series8 is a named GPU family, listed in the scope."},
+{"guess": "PowerVR SGX", "member": true, "name": "PowerVR SGX", "tier": "heisenbug", "why": "Imagination's PowerVR SGX is a named GPU core family (Series5 generation), used in vendor and driver docs."},
+{"guess": "G14", "member": true, "name": "G14", "tier": "heisenbug", "why": "Apple's G14 is a named GPU family in Metal feature sets, listed in the scope."}]
+```
+
+
+--- haiku call, 11s, exit 0, prompt 4431 chars, stdout 1428 chars
+[15:28:11] [{"guess": "G15", "member": true, "name": "Apple G15", "tier": "heisenbug", "why": "Apple's GPU generation G15 is named in Metal feature sets, so it is a real named architecture, but few players would think of it."},
+{"guess": "G16", "member": true, "name": "Apple G16", "tier": "heisenbug", "why": "Apple's GPU generation G16 is named in Metal feature sets, so it is a real named architecture, but few players would think of it."},
+{"guess": "Xenos", "member": true, "name": "Xenos", "tier": "race", "why": "The Xbox 360's custom ATI GPU, whose architecture is called Xenos by Microsoft and ATI."},
+{"guess": "Latte", "member": true, "name": "Latte", "tier": "heisenbug", "why": "The Wii U's GPU, named Latte in its public documentation and the homebrew community's reverse-engineering work."},
+{"guess": "Rage", "member": true, "name": "ATI Rage", "tier": "heisenbug", "why": "ATI's Rage line of 2D/3D graphics chips is a named family of GPU generations (Rage 128 and others)."},
+{"guess": "Volcanic Islands", "member": true, "name": "Volcanic Islands", "tier": "race", "why": "AMD's codename for its GCN 3 generation (Fiji, Tonga), used in AMD's roadmaps and the amdgpu driver source."},
+{"guess": "Knights Ferry", "member": true, "name": "Knights Ferry", "tier": "heisenbug", "why": "Intel's first Many Integrated Core development platform, a GPU-like parallel accelerator and a predecessor of Knights Corner."}]
+
+

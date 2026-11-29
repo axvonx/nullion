@@ -1,0 +1,65 @@
+{
+ "game-ai-technique": [
+  {
+   "name": "navigation mesh",
+   "aliases": [
+    "navmesh"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "finite state machine",
+   "aliases": [
+    "FSM"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "behavior tree",
+   "aliases": [
+    "behaviour tree"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "utility AI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "goal-oriented action planning",
+   "aliases": [
+    "GOAP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "hierarchical task network",
+   "aliases": [
+    "HTN",
+    "HTN planning"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "flocking",
+   "aliases": [
+    "boids"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Monte Carlo tree search",
+   "aliases": [
+    "MCTS"
+   ],
+   "judge": "npe"
+  }
+ ],
+ "_context": {
+  "game-ai-technique": [
+   "game",
+   "AI"
+  ]
+ }
+}

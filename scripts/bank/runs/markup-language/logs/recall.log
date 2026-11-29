@@ -1,0 +1,33 @@
+--- haiku call, 46s, exit 0, prompt 3598 chars, stdout 6789 chars
+name": "XUL", "aliases": ["XML User Interface Language"], "sub_kind": "XML vocabularies", "depth": "deep"},
+{"name": "XForms", "aliases": ["XML Forms"], "sub_kind": "XML vocabularies", "depth": "deep"},
+{"name": "OpenMath", "aliases": ["Open Math"], "sub_kind": "XML vocabularies", "depth": "deep"},
+{"name": "IBM BookMaster", "aliases": ["BookMaster", "BookMaster markup"], "sub_kind": "document standards", "depth": "deep"},
+{"name": "SCRIPT/VS", "aliases": ["Script/VS", "SCRIPT VS"], "sub_kind": "typesetting", "depth": "deep"},
+{"name": "HyTime", "aliases": ["Hypermedia/Time-based Structuring Language"], "sub_kind": "document standards", "depth": "deep"},
+{"name": "JSPWiki markup", "aliases": ["JSPWiki", "JSPWiki syntax"], "sub_kind": "wiki markup", "depth": "deep"},
+{"name": "PukiWiki", "aliases": ["PukiWiki syntax", "Pukiwiki markup"], "sub_kind": "wiki markup", "depth": "deep"},
+{"name": "Tiki wiki syntax", "aliases": ["TikiWiki syntax", "TikiWiki markup"], "sub_kind": "wiki markup", "depth": "deep"},
+{"name": "UBB Code", "aliases": ["UBB", "Ultimate Bulletin Board code"], "sub_kind": "forum markup", "depth": "deep"},
+{"name": "Wikidot markup", "aliases": ["Wikidot syntax", "Wikidot"], "sub_kind": "wiki markup", "depth": "deep"},
+{"name": "Zim wiki markup", "aliases": ["Zim wiki syntax", "Zim"], "sub_kind": "wiki markup", "depth": "deep"},
+{"name": "Haddock markup", "aliases": ["Haddock", "Haddock comments"], "sub_kind": "in-source documentation markup", "depth": "deep"}
+]
+
+
+--- haiku call, 20s, exit 0, prompt 3932 chars, stdout 2826 chars
+": "Wakka markup", "member": true, "name": "Wakka markup", "tier": "heisenbug", "why": "The documented wiki markup of the WakkaWiki family, a named forum/wiki markup in the scope."},
+{"guess": "IBM BookMaster", "member": true, "name": "BookMaster", "tier": "heisenbug", "why": "IBM's documented BookMaster markup language for document production, descended from SCRIPT and GML."},
+{"guess": "SCRIPT/VS", "member": true, "name": "SCRIPT/VS", "tier": "heisenbug", "why": "IBM's documented text formatting markup language, built on GML."},
+{"guess": "JSPWiki markup", "member": true, "name": "JSPWiki markup", "tier": "race", "why": "Apache JSPWiki's documented wiki syntax."},
+{"guess": "PukiWiki", "member": true, "name": "PukiWiki markup", "tier": "race", "why": "The documented PukiWiki wiki syntax; the name also belongs to the wiki engine, which is out of scope."},
+{"guess": "Tiki wiki syntax", "member": true, "name": "Tiki wiki syntax", "tier": "heisenbug", "why": "The documented wiki syntax of the Tiki Wiki CMS Groupware."},
+{"guess": "UBB Code", "member": true, "name": "UBBCode", "tier": "race", "why": "The documented Ultimate Bulletin Board forum markup, a BBCode relative."},
+{"guess": "Wikidot markup", "member": true, "name": "Wikidot markup", "tier": "heisenbug", "why": "The documented wiki syntax of the Wikidot platform."},
+{"guess": "Zim wiki markup", "member": true, "name": "Zim wiki markup", "tier": "heisenbug", "why": "The documented wiki markup of the Zim desktop wiki."}]
+
+
+--- haiku call, 6s, exit 0, prompt 3707 chars, stdout 246 chars
+[15:52:50] [{"guess": "ditroff", "member": true, "name": "troff", "tier": "npe", "why": "ditroff is the device-independent output variant of troff, a flavour that counts as its parent language, and troff is in the roff family the scope lists."}]
+
+

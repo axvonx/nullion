@@ -1,0 +1,356 @@
+{
+ "linux-network-interface-type": [
+  {
+   "name": "Ethernet",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "loopback",
+   "aliases": [
+    "loopback interface"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bridge",
+   "aliases": [
+    "ethernet bridge",
+    "linux ethernet bridge",
+    "linux bridge",
+    "software bridge"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bond",
+   "aliases": [
+    "bonding",
+    "bonding interface"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VLAN",
+   "aliases": [
+    "8021q",
+    "vlan interface"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "tun",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "veth",
+   "aliases": [
+    "veth pair"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "wireguard",
+   "aliases": [
+    "wireguard interface"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "macvlan",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "vxlan",
+   "aliases": [
+    "vxlan tunnel",
+    "vxlan interface"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "tap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ipvlan",
+   "aliases": [
+    "ipvlan interface"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "geneve",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dummy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "team",
+   "aliases": [
+    "team interface"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "wlan",
+   "aliases": [
+    "wifi",
+    "wifi interface"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ppp",
+   "aliases": [
+    "ppp interface"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CAN",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "gre",
+   "aliases": [
+    "gre tunnel"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "macsec",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vrf",
+   "aliases": [
+    "vrf interface"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ipip",
+   "aliases": [
+    "ipip tunnel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "sit",
+   "aliases": [
+    "sit tunnel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ip6tnl",
+   "aliases": [
+    "ip6_tunnel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ip6gre",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "netkit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vxcan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xfrm",
+   "aliases": [
+    "xfrm interface"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "vti",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vti6",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gtp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "macvtap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IPoIB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "batadv",
+   "aliases": [
+    "batman-adv",
+    "batman-adv interface"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "nlmon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bareudp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hsr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ifb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "slip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vcan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eql",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "vsockmon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pfcp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netdevsim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "ovpn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "amt",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "phonet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "6lowpan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mctp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lowpan",
+   "aliases": [
+    "lowpan interface"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "virt_wifi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gretap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "plip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "rmnet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "arcnet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fddi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ieee802154",
+   "aliases": [
+    "mac802154"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "atm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "x25",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_context": {
+  "linux-network-interface-type": [
+   "network"
+  ]
+ }
+}

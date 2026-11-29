@@ -1,0 +1,360 @@
+## source: ampl/gsl/roots (file names)
+ChangeLog
+Makefile
+TODO
+bisection
+brent
+convergence
+falsepos
+fdfsolver
+fsolver
+gsl_roots
+newton
+roots
+secant
+steffenson
+test
+test_funcs
+## source: ampl/gsl/multiroots (file names)
+ChangeLog
+Makefile
+broyden
+convergence
+dnewton
+dogleg
+enorm
+fdfsolver
+fdjac
+fsolver
+gnewton
+gsl_multiroots
+hybrid
+hybridj
+newton
+test
+test_funcs
+## source: Wikipedia Category:Root-finding algorithms (article titles)
+Aberth method
+Alpha max plus beta min algorithm
+Anderson acceleration
+Bairstow's method
+Berlekamp's algorithm
+Berlekamp–Zassenhaus algorithm
+Bernoulli's method
+Bisection method
+Brent's method
+Broyden's method
+Budan's theorem
+CORDIC
+Cantor–Zassenhaus algorithm
+Compact quasi-Newton representation
+Durand–Kerner method
+Factorization of polynomials
+Factorization of polynomials over finite fields
+Fast inverse square root
+Fixed-point iteration
+Graeffe's method
+Halley's method
+Householder's method
+ITP method
+Integer square root
+Inverse quadratic interpolation
+Jenkins–Traub algorithm
+Laguerre's method
+Lehmer–Schur algorithm
+Matrix factorization of a polynomial
+Muller's method
+Newton's method
+Newton–Krylov method
+Polynomial root-finding
+Quasi-Newton method
+Rational root theorem
+Real-root isolation
+Regula falsi
+Ridders' method
+Root-finding algorithm
+Ruffini's rule
+Secant method
+Sidi's generalized secant method
+Solving quadratic equations with continued fractions
+Splitting circle method
+Square root algorithms
+Square-free polynomial
+Steffensen's method
+Symmetric rank-one
+Wilf's global bisection algorithm
+## source: kernel (head nouns: method, algorithm)
+    35  o method
+    25  hash algorithm
+    21  compression algorithm
+    20  control method
+    18  control algorithm
+    16  provides method
+    15  following algorithm
+    15  preferred method
+    14  acpi method
+    13  scheduling algorithm
+    13  following method
+    11  are method
+    11  access method
+    10  search algorithm
+    10  congestion control algorithm
+    10  device method
+     9  compression method
+     9  encryption algorithm
+     9  selection algorithm
+     9  both method
+     9  different method
+     8  cipher algorithm
+     8  crypto algorithm
+     8  digest algorithm
+     8  set method
+     8  recommended method
+     8  wmi method
+     7  calling method
+     7  IP_VS_FWD_METHOD
+     7  hmac algorithm
+     7  compress_algorithm
+     6  routing algorithm
+     6  old method
+     6  checksum algorithm
+     6  forwarding method
+     6  authentication algorithm
+     6  support method
+     6  write method
+     6  show method
+     6  allocation algorithm
+     6  default algorithm
+     6  in-the-gaps method
+     6  second method
+     6  various method
+     6  internal algorithm
+     6  implement method
+     5  default method
+     5  lookup algorithm
+     5  management algorithm
+     5  detection algorithm
+     5  above algorithm
+     5  main method
+     5  scaling algorithm
+     5  hash_algorithm
+     5  supported algorithm
+     5  start method
+     5  simple algorithm
+     5  what algorithm
+     5  store method
+     5  are algorithm
+     5  standard method
+     5  acpi control method
+     5  alternative method
+     5  legacy method
+     5  above method
+     4  handle_auth_bad_method
+     4  avoidance algorithm
+     4  auth algorithm
+     4  sync_method
+     4  call method
+     4  rate control algorithm
+     4  digest_algorithm
+     4  authentication method
+     4  lockless algorithm
+     4  compress algorithm
+     4  signing_algorithm
+     4  signing algorithm
+     4  poll method
+     4  configuration method
+     4  management method
+     4  implement algorithm
+     4  interrupt moderation algorithm
+     4  moderation algorithm
+     4  generic method
+     3  decompress_method
+     3  transport method
+     3  return method
+     3  aead algorithm
+     3  main algorithm
+     3  optional method
+     3  start algorithm
+     3  slow start algorithm
+     3  different algorithm
+     3  int method
+     3  matching algorithm
+     3  file method
+     3  reclaim algorithm
+     3  iv generation method
+     3  generation method
+     3  commit method
+     3  i_compress_algorithm
+     3  but algorithm
+     3  callback method
+     3  CompressionAlgorithm
+     3  based method
+     3  via method
+     3  suspend method
+     3  decompression algorithm
+     3  insertion algorithm
+     3  formal method
+     3  registration method
+     3  special method
+     3  signature algorithm
+     3  key algorithm
+     3  set algorithm
+     3  certain algorithm
+     3  cryptographic algorithm
+     3  efficient method
+     3  p-state selection algorithm
+     3  mitigation method
+     3  aml method
+     3  reliable method
+     3  common method
+     3  what method
+     3  based algorithm
+     3  speed control method
+     3  rst method
+     3  hashing algorithm
+     3  hardware algorithm
+     3  power management method
+     3  basic algorithm
+     3  structures algorithm
+     3  mapping method
+     3  blending method
+     3  communication method
+     2  boot method
+     2  brute force method
+     2  force method
+     2  rc algorithm
+     2  select algorithm
+     2  selected algorithm
+     2  tipc_mc_method
+     2  choose method
+     2  ceph_auth_handle_bad_method
+     2  class method
+     2  mapping algorithm
+     2  queue management algorithm
+     2  queuing algorithm
+     2  filter algorithm
+     2  fwd_method
+     2  XT_IPVS_METHOD
+     2  complicated algorithm
+     2  IPVS_DEST_ATTR_FWD_METHOD
+     2  congestion algorithm
+     2  update algorithm
+     2  loss detection algorithm
+     2  RtoAlgorithm
+     2  distributed algorithm
+     2  invalid algorithm
+     2  about algorithm
+     2  supports algorithm
+     2  u8 method
+     2  sfr-cacc algorithm
+     2  delayed sack algorithm
+     2  nagle-like algorithm
+     2  sack algorithm
+     2  register algorithm
+     2  service_id_method
+     2  tree hash algorithm
+     2  detailed algorithm
+     2  selection method
+     2  synchronization method
+     2  searching algorithm
+     2  decompression method
+     2  next method
+     2  lru algorithm
+     2  readahead algorithm
+     2  initialization method
+     2  unknown compression method
+     2  binary search algorithm
+     2  swap method
+     2  simple method
+     2  processing algorithm
+     2  gc algorithm
+     2  block allocation algorithm
+     2  flush method
+     2  usual method
+     2  keep algorithm
+     2  since algorithm
+     2  ignore algorithm
+     2  cryptographic hash algorithm
+     2  support algorithm
+     2  open method
+     2  invalid signing algorithm
+     2  ksmbd_session_rpc_method
+     2  __rpc_method
+     2  message digest algorithm
+     2  inode method
+     2  cl_fence_method
+     2  ordering algorithm
+     2  free method
+     2  fetch method
+     2  supports method
+     2  placement algorithm
+     2  below algorithm
+     2  classic algorithm
+     2  match algorithm
+     2  prefix match algorithm
+     2  tracking algorithm
+     2  setting method
+     2  needed algorithm
+     2  now method
+     2  parallel algorithm
+     2  global control method
+     2  global method
+     2  table method
+     2  resume method
+     2  pointers method
+     2  helper method
+     2  available method
+     2  tracing method
+     2  debugging method
+     2  lzo compression algorithm
+     2  power algorithm
+     2  reservation method
+     2  cppc power algorithm
+     2  performance scaling algorithm
+     2  enumeration method
+     2  similar method
+     2  read method
+     2  scanning algorithm
+     2  tuning algorithm
+     2  executing wmi method
+     2  whether method
+     2  describes method
+     2  many method
+     2  operate method
+     2  between method
+     2  firmware method
+     2  recovery algorithm
+     2  transfer method
+     2  basic method
+     2  traditional method
+     2  driver-specific method
+     2  normal method
+     2  probe method
+     2  polling method
+     2  another algorithm
+     2  operations method
+     2  implements method
+     2  detection method
+     2  enumeration algorithm
+     2  original method
+     2  discovery method
+     2  another method
+     2  provide method
+     2  various algorithm
+     2  enable method
+     2  polling algorithm
+     2  mitigation algorithm
+     2  rcu algorithm
+     2  structure method
+     2  stub method
+     2  defined access method
+     2  o access method
+     2  variety method
+     2  define method
+     2  straightforward algorithm
+     2  both algorithm
+     2  memory mapping method
+     2  tasks algorithm
+     2  g algorithm
+     2  dentry method
+     2  filesystem method

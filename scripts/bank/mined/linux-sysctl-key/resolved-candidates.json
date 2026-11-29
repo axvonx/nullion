@@ -1,0 +1,53 @@
+{
+  "linux-sysctl-key": [
+    {
+      "name": "net.core.rmem_max",
+      "aliases": ["/proc/sys/net/core/rmem_max"],
+      "judge": "npe",
+      "why": "socket receive buffer cap; batch-00 line 497 (rmem_max) and many tuning guides name the key. Took the filter pass a tier: npe, not race."
+    },
+    {
+      "name": "net.core.wmem_max",
+      "aliases": ["/proc/sys/net/core/wmem_max"],
+      "judge": "npe",
+      "why": "socket send buffer cap; batch-00 line 253 (wmem_max) and tuning guides. Took pass a's npe over b's race."
+    },
+    {
+      "name": "net.core.skb_defer_max",
+      "aliases": ["/proc/sys/net/core/skb_defer_max"],
+      "judge": "heisenbug",
+      "why": "per-CPU cap on deferred skb frees, defined in the net core sysctl table; batch-00 line 825 names it. Deep internals, so heisenbug."
+    },
+    {
+      "name": "net.netfilter.nf_conntrack_expect_max",
+      "aliases": ["/proc/sys/net/netfilter/nf_conntrack_expect_max"],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "expectation-table cap for conntrack helpers; batch-00 line 1174 names it. I am not certain the current kernel exposes it as a sysctl rather than a module parameter, so it goes to the Inbox for a person to check."
+    },
+    {
+      "name": "net.ipv4.vs.sync_qlen_max",
+      "aliases": ["/proc/sys/net/ipv4/vs/sync_qlen_max"],
+      "judge": "heisenbug",
+      "why": "IPVS sync queue cap, documented in the IPVS sysctl docs; batch-00 line 1209 names it. Load-balancer internals, so heisenbug."
+    },
+    {
+      "name": "kernel.panic",
+      "aliases": ["/proc/sys/kernel/panic"],
+      "judge": "off-by-one",
+      "why": "the sysctl that sets the seconds before reboot after a panic, documented in admin-guide kernel.rst. The batch has only the prose 'kernel panic' (line 27), so the key itself is memory (no source). Pass b's off-by-one matches the scope's own example."
+    },
+    {
+      "name": "kernel.sysrq",
+      "aliases": ["/proc/sys/kernel/sysrq"],
+      "judge": "leak",
+      "why": "the bitmask that enables the magic SysRq key, documented in admin-guide kernel.rst. The batch has only the prose 'magic sysrq' (line 448), so the key itself is memory (no source). Sysadmins know it, but it is not a first-thought name, so leak rather than pass b's race or the npe tier."
+    },
+    {
+      "name": "fs.file-max",
+      "aliases": ["/proc/sys/fs/file-max"],
+      "judge": "off-by-one",
+      "why": "the system-wide open file limit, and the scope's own off-by-one example. The batch has only the prose 'file-max limit' (batch-01 line 296), so the key itself is memory (no source)."
+    }
+  ]
+}

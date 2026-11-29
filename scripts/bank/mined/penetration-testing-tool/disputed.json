@@ -1,0 +1,74 @@
+[
+ {
+  "name": "Burp Suite",
+  "a": {
+   "name": "Burp Suite",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "the web testing proxy; closed-source Pro product"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nessus",
+  "a": {
+   "name": "Nessus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "widely known commercial vulnerability scanner; closed source"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Core Impact",
+  "a": {
+   "name": "Core Impact",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "commercial exploitation framework; closed source"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Canvas",
+  "a": {
+   "name": "Canvas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "commercial exploitation framework; closed source"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Immunity Debugger",
+  "a": {
+   "name": "Immunity Debugger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "exploit-development debugger; closed source"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nexpose",
+  "a": {
+   "name": "Nexpose",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "commercial vulnerability scanner; closed source"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

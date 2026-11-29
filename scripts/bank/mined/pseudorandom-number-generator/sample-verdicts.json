@@ -1,0 +1,102 @@
+{
+ "Inversive congruential generator": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named PRNG design (Eichenauer and Lehn, 1986), with a standard literature name. Specialist tier fits."
+ },
+ "PCG-XSL-RR": {
+  "member": true,
+  "tier_ok": false,
+  "why": "A real named PCG variant (pcg-random.org, pcg64 in the C++ library). But PCG is an off-by-one family per the scope, and a variant of it is closer to race than heisenbug."
+ },
+ "Linear congruential generator": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Generic named kind. JDKRandom is a binding of Java's Random, so it is an alias. LCG and 'linear congruential' are abbreviation and inflection aliases. Off-by-one fits."
+ },
+ "ACORN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named additive congruential generator from the literature (Wikramaratna). Deep-specialist tier fits."
+ },
+ "Linear-feedback shift register": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named kind used as a PRNG in the literature, and it is a shift-register generator under the scope. LFSR is a plain abbreviation alias. Engineers know it widely, so null pointer exception fits."
+ },
+ "Multiple recursive generator": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named kind (L'Ecuyer), in scope under multiple recursive and combined. MRG is an abbreviation alias. Race tier fits specialists."
+ },
+ "xoroshiro128++": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Blackman-Vigna variant with its own name in the xoroshiro family and in library docs. Memory leak tier fits systems and domain people."
+ },
+ "Combined linear congruential generator": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named L'Ecuyer combined generator, a literature kind. Heisenbug tier fits."
+ },
+ "Philox": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named counter-based generator in Random123. Philox4x32 and Philox4x64 are parameter variants, so they are aliases. Race tier fits."
+ },
+ "Combined multiple recursive generator": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named L'Ecuyer kind, listed in the scope's sub-kinds. CMRG is an abbreviation alias. Heisenbug fits."
+ },
+ "Middle-square Weyl sequence": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named generator (Widynski, 2017) with its own name in the literature. Deep-specialist tier fits."
+ },
+ "xorwow": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Marsaglia generator, used in CUDA's cuRAND. Race tier fits GPU and specialist users."
+ },
+ "Feedback with Carry Shift Registers": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named kind from Goresky and Klapper's literature on FCSRs, used as a generator. FCSR is an abbreviation alias. Heisenbug fits."
+ },
+ "xoroshiro128**": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Blackman-Vigna variant in the xoroshiro family. Memory leak tier fits."
+ },
+ "Coveyou generator": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Not confident this name exists as a generator in a source. Coveyou's name is tied to LCG spectral analysis (Coveyou and MacPherson, 1967). Strictness says reject when unsure."
+ },
+ "ARS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ARS is the AES-round counter-based generator in Random123 (Salmon et al., 2011), a named kind in a library's docs. Heisenbug fits."
+ },
+ "Subtract with carry": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Marsaglia and Zaman generator (1991), the base of RANLUX. A literature kind. Race tier fits specialists."
+ },
+ "RANLUX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Lüscher generator in CERN libraries. ranlxd and ranlxs are single- and double-precision function names of that generator, so they are aliases, not separate entries. Heisenbug fits HEP specialists."
+ },
+ "Salsa20": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Bernstein design, used as a CSPRNG by its own name, the same way ChaCha20 is. Race tier fits; it is less known than ChaCha20."
+ },
+ "ChaCha20": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named design used as a CSPRNG (Linux kernel random, the scope's own example). ChaCha is the family alias, and 'ChaCha20 CSPRNG' is a descriptive alias. Off-by-one fits the scope."
+ }
+}

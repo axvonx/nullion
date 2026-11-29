@@ -1,0 +1,27 @@
+{
+ "womm_candidates": [
+  "kernel.hung_task_panic",
+  "kernel.hardlockup_panic",
+  "kernel.sched_util_clamp_max",
+  "net.ipv4.tcp_syncookies",
+  "kernel.sysrq",
+  "net.ipv4.tcp_fastopen",
+  "kernel.kexec_load_limit_panic",
+  "kernel.oops_limit",
+  "kernel.core_file_note_size_limit",
+  "kernel.unknown_nmi_panic",
+  "kernel.core_pipe_limit"
+ ],
+ "bitflip_candidates": [
+  "net.ipv4.tcp_pacing_ss_ratio",
+  "vm.lowmem_reserve_ratio",
+  "net.core.optmem_max",
+  "vm.min_slab_ratio",
+  "net.ipv4.tcp_pacing_ca_ratio",
+  "vm.min_unmapped_ratio",
+  "kernel.core_pipe_limit",
+  "kernel.unknown_nmi_panic",
+  "kernel.kexec_load_limit_panic",
+  "kernel.core_file_note_size_limit"
+ ]
+}

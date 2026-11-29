@@ -2,11 +2,80 @@
 id: hardware-description-language · domain: hardware-security-history · status: draft
 > a named language for describing digital hardware, including HDLs embedded in other languages.
 
+## Off-by-one
+- Verilog | Verilog HDL | Verilog-2001 (auto)
+- VHDL | VHDL-2008 | VHDL-93 (auto)
+
+## Works on my machine
+- SystemC
+- MyHDL
+- Handel-C
+
+## Null pointer exception
+- SystemVerilog | SystemVerilog-2017 (auto)
+
+## Memory leak
+- HILO | HILO HDL (auto)
+- Hydra (auto)
+
+## Race condition
+- Bluespec | Bluespec BH | BSV | Bluespec SV (auto)
+- SpinalHDL (auto)
+- Migen (auto)
+- Silice (auto)
+
+## Heisenbug
+- AHPL (auto)
+- VerilogCSP (auto)
+- Ruby HDL | Ruby (hardware description language) (auto)
+- Lola (auto)
+- Network Definition Language (auto)
+- Lava (auto)
+- Clash (auto)
+- SystemRDL (auto)
+- Spade (auto)
+- Filament (auto)
+- Kôika (auto)
+- Gezel (auto)
+- Magma (auto)
+- MIMOLA (auto)
+- HDL-A (auto)
+- RustHDL (auto)
+- Kami (auto)
+- ForSyDe (auto)
+- Tangram (auto)
+- CHP (auto)
+- SpecCharts (auto)
+- Dahlia (auto)
+- Chisel | Chisel (programming language) | Chisel HDL | Chisel3 (auto)
+- Amaranth | nMigen (auto)
+- Verilog-A (auto)
+- Verilog-AMS (auto)
+- VHDL-AMS (auto)
+- AHDL | Altera Hardware Description Language (auto)
+- ABEL | Advanced Boolean Expression Language (auto)
+- SystemC AMS (auto)
+- CUPL (auto)
+- Hardcaml (auto)
+- PyRTL (auto)
+- PALASM (auto)
+- SpecC (auto)
+- Superlog | Superlog HDL (auto)
+- TL-Verilog (auto)
+- HardwareC (auto)
+- JHDL (auto)
+- PyMTL (auto)
+- ISPS (auto)
+- UDL/I (auto)
+- MAST (auto)
+- Balsa (auto)
+- Pyrope (auto)
+
+## Bit Flip
+- ELLA
+
 ## Inbox
-- Verilog (suggested: off-by-one)
-- VHDL (suggested: off-by-one)
-- SystemVerilog (suggested: off-by-one)
-- Lava (suggested: heisenbug)
-- Clash (suggested: heisenbug)
-- Chisel (suggested: heisenbug)
-- SpinalHDL (suggested: heisenbug)
+- Veriloggen (suggested: race)
+- Silage (suggested: heisenbug)
+- AMPLE (suggested: leak)
+- CONLAN (suggested: heisenbug)

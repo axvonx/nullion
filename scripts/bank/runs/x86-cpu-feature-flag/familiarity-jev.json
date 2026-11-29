@@ -1,0 +1,286 @@
+{
+ "AES-NI": {
+  "score": 3.48,
+  "confidence": 0.6
+ },
+ "MMX": {
+  "score": 3.56,
+  "confidence": 0.52
+ },
+ "SSE2": {
+  "score": 3.91,
+  "confidence": 0.59
+ },
+ "AVX2": {
+  "score": 3.37,
+  "confidence": 0.62
+ },
+ "POPCNT": {
+  "score": 2.86,
+  "confidence": 0.7
+ },
+ "AVX-512": {
+  "score": 2.81,
+  "confidence": 0.57
+ },
+ "AVX": {
+  "score": 3.87,
+  "confidence": 0.62
+ },
+ "PCLMULQDQ": {
+  "score": 1.92,
+  "confidence": 0.64
+ },
+ "F16C": {
+  "score": 2.21,
+  "confidence": 0.62
+ },
+ "PAE": {
+  "score": 2.9,
+  "confidence": 0.66
+ },
+ "RDRAND": {
+  "score": 2.4,
+  "confidence": 0.56
+ },
+ "SSE3": {
+  "score": 3.48,
+  "confidence": 0.55
+ },
+ "SSSE3": {
+  "score": 2.79,
+  "confidence": 0.64
+ },
+ "SSE4": {
+  "score": 3.6,
+  "confidence": 0.52
+ },
+ "SSE": {
+  "score": 3.98,
+  "confidence": 0.59
+ },
+ "BMI": {
+  "score": 2.08,
+  "confidence": 0.61
+ },
+ "NX bit": {
+  "score": 3.72,
+  "confidence": 0.6
+ },
+ "SMEP": {
+  "score": 1.61,
+  "confidence": 0.58
+ },
+ "VMX": {
+  "score": 3.1,
+  "confidence": 0.66
+ },
+ "SVM": {
+  "score": 2.89,
+  "confidence": 0.68
+ },
+ "x87": {
+  "score": 2.33,
+  "confidence": 0.4
+ },
+ "SSE4.1": {
+  "score": 3.29,
+  "confidence": 0.59
+ },
+ "SSE4.2": {
+  "score": 3.13,
+  "confidence": 0.6
+ },
+ "BMI2": {
+  "score": 2.19,
+  "confidence": 0.62
+ },
+ "FMA": {
+  "score": 2.77,
+  "confidence": 0.65
+ },
+ "ADX": {
+  "score": 1.59,
+  "confidence": 0.62
+ },
+ "PAT": {
+  "score": 1.32,
+  "confidence": 0.64
+ },
+ "SHA extensions": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "SMAP": {
+  "score": 1.55,
+  "confidence": 0.62
+ },
+ "SGX": {
+  "score": 2.3,
+  "confidence": 0.64
+ },
+ "TSX": {
+  "score": 2.06,
+  "confidence": 0.6
+ },
+ "Hyper-threading": {
+  "score": 3.0,
+  "confidence": 0.29
+ },
+ "BMI1": {
+  "score": 2.13,
+  "confidence": 0.6
+ },
+ "EPT": {
+  "score": 1.74,
+  "confidence": 0.52
+ },
+ "1 GB pages": {
+  "score": 1.81,
+  "confidence": 0.51
+ },
+ "CLFLUSHOPT": {
+  "score": 1.43,
+  "confidence": 0.63
+ },
+ "TSC-deadline timer": {
+  "score": 1.32,
+  "confidence": 0.56
+ },
+ "x2APIC": {
+  "score": 2.0,
+  "confidence": 0.44
+ },
+ "AVX512F": {
+  "score": 2.5,
+  "confidence": 0.62
+ },
+ "XSAVEOPT": {
+  "score": 1.51,
+  "confidence": 0.62
+ },
+ "RDSEED": {
+  "score": 2.25,
+  "confidence": 0.62
+ },
+ "CLWB": {
+  "score": 1.06,
+  "confidence": 0.71
+ },
+ "Extended MMX": {
+  "score": 2.05,
+  "confidence": 0.42
+ },
+ "MPX": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "PSE": {
+  "score": 2.08,
+  "confidence": 0.58
+ },
+ "TDX": {
+  "score": 1.02,
+  "confidence": 0.71
+ },
+ "LA57": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "CLDEMOTE": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "MOVDIRI": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "WAITPKG": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "SSBD": {
+  "score": 1.43,
+  "confidence": 0.61
+ },
+ "NPT": {
+  "score": 0.98,
+  "confidence": 0.53
+ },
+ "HLE": {
+  "score": 1.59,
+  "confidence": 0.6
+ },
+ "IBRS": {
+  "score": 1.69,
+  "confidence": 0.55
+ },
+ "IBPB": {
+  "score": 1.32,
+  "confidence": 0.62
+ },
+ "STIBP": {
+  "score": 1.54,
+  "confidence": 0.57
+ },
+ "AVX512VNNI": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "constant_tsc": {
+  "score": 2.37,
+  "confidence": 0.57
+ },
+ "invariant TSC": {
+  "score": 2.05,
+  "confidence": 0.48
+ },
+ "MOVDIR64B": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "PKU": {
+  "score": 1.29,
+  "confidence": 0.68
+ },
+ "TME": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "AMX": {
+  "score": 1.39,
+  "confidence": 0.66
+ },
+ "PadLock": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "AVX512VL": {
+  "score": 1.92,
+  "confidence": 0.6
+ },
+ "RDPID": {
+  "score": 1.25,
+  "confidence": 0.67
+ },
+ "UINTR": {
+  "score": 0.56,
+  "confidence": 0.71
+ },
+ "WRMSRNS": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "ENQCMD": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "RDCL_NO": {
+  "score": 1.12,
+  "confidence": 0.44
+ },
+ "SERIALIZE": {
+  "score": 1.07,
+  "confidence": 0.7
+ }
+}

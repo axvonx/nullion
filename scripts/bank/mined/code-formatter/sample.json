@@ -1,0 +1,108 @@
+[
+ {
+  "name": "bpfmt",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "gofumpt",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ufmt",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "sleek",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "shfmt",
+  "aliases": [
+   "shell formatter"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "caramel_fmt",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "efmt",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "pyproject-fmt",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "standard-clj",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "odinfmt",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "findent",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "kdlfmt",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "janet-format",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "cljfmt",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "blade-formatter",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "astyle",
+  "aliases": [
+   "Artistic Style"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "air",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "hurlfmt",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "nph",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ktlint",
+  "aliases": [
+   "Kotlin lint"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

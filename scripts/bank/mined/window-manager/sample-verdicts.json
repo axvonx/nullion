@@ -1,0 +1,102 @@
+{
+ "KWin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as KDE's window manager (also under Wayland). Sample line: 'KWin (aliases: kwin wm, kwin window manager) tier: Off-by-one'."
+ },
+ "Visual User Environment": {
+  "member": false,
+  "tier_ok": true,
+  "why": "VUE is HP's desktop environment; its window manager is vuewm. The name here expands the desktop's acronym, so it is a desktop, which is out of scope."
+ },
+ "Matchbox": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Matchbox window manager for handheld and embedded X systems. Sample line: 'Matchbox (aliases: Matchbox (window manager)) tier: Race condition'. Specialist tier fits."
+ },
+ "Ardent": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Cannot confirm a window manager named Ardent exists in any source. The sample line alone is not enough, so drop it under the 'say false when unsure' rule."
+ },
+ "4Dwm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SGI IRIX window manager, named in scope under historical Unix. Sample line: '4Dwm (aliases: none) tier: Heisenbug'."
+ },
+ "tvtwm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Virtual-desktop twm variant, named in scope as a stacking manager. Sample line: 'tvtwm (aliases: none) tier: Heisenbug'. Matches the scope's heisenbug example."
+ },
+ "Ion": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ion (ion3) is a tiling window manager by Tuomo Valkonen, named in scope. Sample line: 'Ion (aliases: Ion (window manager)) tier: Race condition'."
+ },
+ "Moksha": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Moksha is primarily the name of an Enlightenment-derived desktop environment. Its window manager does not clearly carry the name, so the desktop name does not count."
+ },
+ "Wm2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Minimal X11 window manager (wm2). Sample line: 'Wm2 (aliases: none) tier: Heisenbug'."
+ },
+ "Metacity": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GNOME 2 window manager, named in scope as a desktop-environment manager. Sample line: 'Metacity (aliases: none) tier: Race condition'."
+ },
+ "Enlightenment": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as a compositing manager (E16, E17). Sample line: 'Enlightenment (aliases: ..., enlightenment16, e17, e16, enlightenment wm) tier: Memory leak'. Aliases E16/E17 are versions, so they are fine."
+ },
+ "Olwm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "OpenLook window manager (olwm), named in scope. Sample line: 'Olwm (aliases: none) tier: Heisenbug'."
+ },
+ "cosmic-comp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "COSMIC's Wayland compositor, which also manages and tiles windows. It counts by its own name. Sample line: 'cosmic-comp (aliases: none) tier: Heisenbug'."
+ },
+ "spectrwm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Small tiling window manager for X11, a spectrwm project. Sample line: 'spectrwm (aliases: none) tier: Heisenbug'."
+ },
+ "dtwm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CDE's Desktop Window Manager on Unix, a window manager by name. Sample line: 'dtwm (aliases: none) tier: Heisenbug'."
+ },
+ "Sway": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as a Wayland compositor that manages windows. Sample line: 'Sway (aliases: Sway (window manager), sway wm) tier: Off-by-one'."
+ },
+ "Ultrix Window Manager": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Expansion of uwm, the Ultrix/Berkeley window manager named in scope as historical Unix. Sample line: 'Ultrix Window Manager (aliases: none) tier: Heisenbug'. Its abbreviation would be an alias, not a new entry."
+ },
+ "Hyprland": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as a Wayland compositor that manages windows. Sample line: 'Hyprland (aliases: hyprland wm, hypr) tier: Null pointer exception'."
+ },
+ "Velox": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tiling window manager for X11 (Velox, from the wmii/ion lineage). Sample line: 'Velox (aliases: none) tier: Heisenbug'."
+ },
+ "Motif Window Manager": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The mwm window manager, named in scope under historical Unix. Sample line: 'Motif Window Manager (aliases: none) tier: Race condition'."
+ }
+}

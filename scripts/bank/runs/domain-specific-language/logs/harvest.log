@@ -1,0 +1,4 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py domain-specific-language  [13s, exit 0]
+domain-specific-language: 2490 mined lines from 13 sources -> 3 batches in scripts/bank/mined/domain-specific-language
+next: two filter passes per batch (scripts/bank/prompts/filter.md), then scripts/compare-passes.py
+

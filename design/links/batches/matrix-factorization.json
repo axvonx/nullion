@@ -1,0 +1,404 @@
+{
+ "id": "matrix-factorization",
+ "prompt": "Name a matrix factorization",
+ "accepts": "Any named decomposition that writes a matrix as a product of structured matrices, from numerical linear algebra.",
+ "answers": [
+  {
+   "name": "Crout decomposition",
+   "aliases": [
+    "Crout matrix decomposition",
+    "Crout factorization"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Jordan normal form",
+   "aliases": [
+    "Jordan canonical form"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Bunch–Kaufman factorization",
+   "aliases": [
+    "Bunch-Kaufman decomposition"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "LU decomposition",
+   "aliases": [
+    "LU factorization",
+    "Block LU decomposition",
+    "block LU factorization",
+    "LU factorisation",
+    "lower-upper decomposition"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cholesky decomposition",
+   "aliases": [
+    "Cholesky factorization",
+    "Cholesky factorisation"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "QR decomposition",
+   "aliases": [
+    "QR factorization",
+    "QR factorisation"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "singular value decomposition",
+   "aliases": [
+    "SVD",
+    "singular value factorization"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "eigendecomposition",
+   "aliases": [
+    "Eigendecomposition of a matrix",
+    "eigenvalue decomposition",
+    "diagonalization"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "non-negative matrix factorization",
+   "aliases": [
+    "NMF"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Hessenberg reduction",
+   "aliases": [
+    "Hessenberg decomposition"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "LDL decomposition",
+   "aliases": [
+    "LDL factorization",
+    "LDL^T factorization",
+    "LDLT factorization",
+    "LDLT decomposition"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "probabilistic matrix factorization",
+   "aliases": [
+    "PMF"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SVD++",
+   "aliases": [
+    "svdplusplus",
+    "SVDpp"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "LUP decomposition",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "polar decomposition",
+   "aliases": [
+    "polar factorization"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Schur decomposition",
+   "aliases": [
+    "Schur factorization",
+    "Schur form"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "truncated SVD",
+   "aliases": [
+    "truncated singular value decomposition",
+    "randomized SVD",
+    "block Krylov SVD"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "rank-revealing QR",
+   "aliases": [
+    "RRQR",
+    "RRQR factorization",
+    "rank-revealing QR decomposition"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "generalized singular value decomposition",
+   "aliases": [
+    "GSVD"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "CUR decomposition",
+   "aliases": [
+    "CUR matrix approximation",
+    "CUR factorization"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "interpolative decomposition",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "rank factorization",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "dynamic mode decomposition",
+   "aliases": [
+    "DMD"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Householder QR decomposition",
+   "aliases": [
+    "Householder QR"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Tridiagonal reduction",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Complex Schur decomposition",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Real Schur decomposition",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "alternating least squares",
+   "aliases": [
+    "ALS"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Doolittle decomposition",
+   "aliases": [
+    "Doolittle factorization"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "complete orthogonal decomposition",
+   "aliases": [
+    "COD",
+    "complete orthogonal factorization"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "bidiagonal reduction",
+   "aliases": [
+    "bidiagonalization"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "BiasSVD",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LDU decomposition",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Pivoted Cholesky decomposition",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Lanczos decomposition",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LQ decomposition",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Incomplete LU factorization (ILU)",
+   "aliases": [
+    "Incomplete LU factorization"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Hessenberg-triangular reduction",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Takagi factorization",
+   "aliases": [
+    "Takagi decomposition"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Funk SVD",
+   "aliases": [
+    "Funk singular value decomposition",
+    "regularized SVD"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "RQ decomposition",
+   "aliases": [
+    "RQ factorization"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "QL decomposition",
+   "aliases": [
+    "QL factorization"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "two-dimensional singular-value decomposition",
+   "aliases": [
+    "2DSVD",
+    "two-dimensional SVD"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Birkhoff factorization",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Arnoldi decomposition",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bunch–Parlett factorization",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Aasen factorization",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Parlett–Reid factorization",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "UTV decomposition",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Weyr canonical form",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lanczos bidiagonalization",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bayesian probabilistic matrix factorization",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Semi-NMF",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Convex NMF",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hierarchical alternating least squares (HALS)",
+   "aliases": [
+    "Hierarchical alternating least squares"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Orthogonal NMF",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sparse NMF",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Modified Cholesky decomposition",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Incomplete Cholesky factorization (IC)",
+   "aliases": [
+    "Incomplete Cholesky factorization"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Rank-revealing LU factorization",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CS decomposition",
+   "aliases": [
+    "cosine-sine decomposition",
+    "CS factorization"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

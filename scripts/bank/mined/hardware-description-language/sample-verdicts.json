@@ -1,0 +1,102 @@
+{
+ "Hydra": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Haskell-embedded hardware description library (Hydra HDL). Obscure, so Heisenbug fits."
+ },
+ "Pyrope": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Academic HDL from UC Santa Cruz. Specialist knowledge, so Race condition fits."
+ },
+ "Lola": {
+  "member": false,
+  "tier_ok": false,
+  "why": "I can't place a hardware description language by this name, and the scope doesn't list it. Unsure it exists as an HDL."
+ },
+ "SpecC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-level C-based HDL in the scope's sub-kinds. Specialists know it, so Race condition fits."
+ },
+ "MIMOLA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical HDL from the 1980s (Marwedel). Deep-internals knowledge, so Heisenbug fits."
+ },
+ "Dahlia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cornell language for accelerator and hardware design. Borderline as an HDL, since it is HLS-oriented, but it is a named hardware language. Heisenbug is fine."
+ },
+ "Gezel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope's sub-kinds (HW/SW co-design). Heisenbug fits."
+ },
+ "UDL/I": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope's sub-kinds (digital HDL, Hitachi/Japan). Specialist knowledge, so Race condition fits."
+ },
+ "SystemVerilog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope (IEEE 1800). Widely known among hardware engineers, so Null pointer exception is plausible. The scope's example puts it at off-by-one, which I think overstates general recognition."
+ },
+ "VHDL-AMS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope's analog and mixed-signal sub-kind. Domain specialists know it, so Memory leak fits."
+ },
+ "AHDL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Altera's HDL, named in the scope's sub-kinds. Domain people know it, so Memory leak fits."
+ },
+ "VHDL": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Standard HDL, named in the scope. It is far better known than Null pointer exception and matches the scope's off-by-one example. Tier is too deep."
+ },
+ "Magma": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Berkeley hardware construction language (Python). Deep-internals knowledge, so Heisenbug fits."
+ },
+ "Amaranth": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope (Python, formerly nMigen). Known to HDL-in-Python users, so Null pointer exception fits."
+ },
+ "CHP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Communicating Hardware Processes, Martin's Caltech async-circuit language. Deep-internals knowledge, so Heisenbug fits."
+ },
+ "CUPL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope's PLD sub-kind. Domain people know it, so Memory leak fits."
+ },
+ "MAST": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Analog modelling HDL used in Saber (Analogy). Specialist knowledge, so Race condition fits."
+ },
+ "VerilogCSP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Academic Verilog extension for CSP-style concurrency. Deep-internals knowledge, so Heisenbug fits. Membership relies on memory, not a source I checked."
+ },
+ "Verilog": {
+  "member": true,
+  "tier_ok": false,
+  "why": "The canonical HDL, named in the scope. It is far better known than Null pointer exception and matches the scope's off-by-one example. Tier is too deep."
+ },
+ "HILO": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical gate-level HDL (HILO, GenRad). Deep-internals knowledge, so Heisenbug fits. Membership relies on memory, not a source I checked."
+ }
+}

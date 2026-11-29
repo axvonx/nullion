@@ -1,0 +1,125 @@
+[
+ {
+  "name": "KWin",
+  "aliases": [
+   "kwin wm",
+   "kwin window manager"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Visual User Environment",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Matchbox",
+  "aliases": [
+   "Matchbox (window manager)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Ardent",
+  "aliases": [
+   "Ardent Window Manager"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "4Dwm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "tvtwm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ion",
+  "aliases": [
+   "Ion (window manager)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Moksha",
+  "aliases": [
+   "Moksha (window manager)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Wm2",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Metacity",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Enlightenment",
+  "aliases": [
+   "Enlightenment (window manager)",
+   "enlightenment16",
+   "e17",
+   "e16",
+   "enlightenment wm"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Olwm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "cosmic-comp",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "spectrwm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "dtwm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sway",
+  "aliases": [
+   "Sway (window manager)",
+   "sway wm"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Ultrix Window Manager",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hyprland",
+  "aliases": [
+   "hyprland wm",
+   "hypr"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Velox",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Motif Window Manager",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

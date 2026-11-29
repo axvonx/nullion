@@ -1,0 +1,47 @@
+--- haiku call, 134s, exit 0, prompt 3882 chars, stdout 7431 chars
+ancarlo k-mismatch"], "sub_kind": "approximate", "depth": "deep"},
+{"name": "Galil-Park", "aliases": ["Galil Park", "Galil-Park k-differences"], "sub_kind": "approximate", "depth": "deep"},
+{"name": "Kangaroo method", "aliases": ["kangaroo", "kangaroo jumps"], "sub_kind": "approximate", "depth": "deep"},
+{"name": "Backward DAWG Matching", "aliases": ["BDM", "Backward DAWG matching"], "sub_kind": "index-based", "depth": "deep"},
+{"name": "Reverse Factor", "aliases": ["RF algorithm", "Reverse Factor algorithm"], "sub_kind": "index-based", "depth": "deep"},
+{"name": "Weiner's algorithm", "aliases": ["Weiner suffix tree", "Weiner"], "sub_kind": "index-based", "depth": "deep"},
+{"name": "Farach's algorithm", "aliases": ["Farach suffix tree", "Farach"], "sub_kind": "index-based", "depth": "deep"},
+{"name": "Larsson-Sadakane", "aliases": ["Larsson Sadakane", "Larsson-Sadakane suffix array"], "sub_kind": "index-based", "depth": "deep"},
+{"name": "DC3", "aliases": ["Kärkkäinen-Sanders", "Kärkkäinen Sanders"], "sub_kind": "index-based", "depth": "deep"},
+{"name": "SA-IS", "aliases": ["Nong-Zhang-Chan", "induced sorting"], "sub_kind": "index-based", "depth": "deep"},
+{"name": "Colussi", "aliases": ["Colussi algorithm"], "sub_kind": "single-pattern", "depth": "deep"},
+{"name": "Turbo Reverse Colussi", "aliases": ["Turbo-RCOL", "TRC"], "sub_kind": "single-pattern", "depth": "deep"},
+{"name": "Hancart", "aliases": ["Hancart algorithm"], "sub_kind": "single-pattern", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 23s, exit 0, prompt 4441 chars, stdout 5006 chars
+ Shift-And."},
+{"guess": "Franek-Jennings-Smyth", "member": true, "name": "Franek-Jennings-Smyth", "tier": "heisenbug", "why": "The FJS single-pattern algorithm by Franek, Jennings and Smyth, named in papers and the exact-matching survey literature."},
+{"guess": "Backward Oracle Matching", "member": true, "name": "Backward Oracle Matching", "tier": "heisenbug", "why": "Allauzen, Crochemore and Raffinot's factor-oracle single-pattern method, named in the literature."},
+{"guess": "Chang-Lawler", "member": true, "name": "Chang-Lawler", "tier": "heisenbug", "why": "Chang and Lawler's sublinear approximate string matching algorithm, named in papers."},
+{"guess": "Berry-Ravindran", "member": true, "name": "Berry-Ravindran", "tier": "heisenbug", "why": "Berry and Ravindran's named single-pattern algorithm, listed in the exact-matching survey literature."},
+{"guess": "Set Horspool", "member": true, "name": "Set Horspool", "tier": "heisenbug", "why": "The multi-pattern extension of Horspool, named in the exact-matching literature."},
+{"guess": "Set Backward Oracle Matching", "member": true, "name": "Set Backward Oracle Matching", "tier": "heisenbug", "why": "The multi-pattern extension of Backward Oracle Matching, named in the exact-matching literature."},
+{"guess": "Forward DAWG Matching", "member": true, "name": "Forward DAWG Matching", "tier": "heisenbug", "why": "Crochemore et al.'s DAWG-based single-pattern method, named in papers and the exact-matching survey literature."}]
+```
+
+
+--- haiku call, 24s, exit 0, prompt 4279 chars, stdout 3645 chars
+"Weiner's algorithm", "tier": "heisenbug", "why": "Weiner's 1973 suffix-tree construction, a named index-building method, which counts under the scope's rule for construction methods."},
+{"guess": "Farach's algorithm", "member": true, "name": "Farach's algorithm", "tier": "heisenbug", "why": "Farach's 1997 suffix-tree construction for integer alphabets, a named index method."},
+{"guess": "Larsson-Sadakane", "member": true, "name": "Larsson-Sadakane", "tier": "heisenbug", "why": "Larsson and Sadakane's named suffix-array construction algorithm (1999), an index method."},
+{"guess": "DC3", "member": true, "name": "DC3", "tier": "race", "why": "Kärkkäinen and Sanders' difference-cover suffix-array construction, a named index method."},
+{"guess": "SA-IS", "member": true, "name": "SA-IS", "tier": "race", "why": "Induced sorting suffix-array construction by Nong, Zhang and Chan, a named index method used in real libraries."},
+{"guess": "Colussi", "member": true, "name": "Colussi", "tier": "heisenbug", "why": "Colussi's named KMP-style single-pattern algorithm, listed in Faro and Lecroq's review."},
+{"guess": "Turbo Reverse Colussi", "member": true, "name": "Turbo Reverse Colussi", "tier": "heisenbug", "why": "Turbo-RCOL, the named speed-up of Reverse Colussi by Crochemore et al. (1994)."},
+{"guess": "Hancart", "member": true, "name": "Hancart", "tier": "heisenbug", "why": "Hancart's named single-pattern algorithm (1993), listed with KMP-style methods in Faro and Lecroq's review."}]
+
+
+--- haiku call, 10s, exit 0, prompt 4026 chars, stdout 495 chars
+[15:37:04] ```json
+[{"guess": "Cole-Gottlieb-Lewenstein", "member": true, "name": "Cole-Gottlieb-Lewenstein", "tier": "heisenbug", "why": "Named after the authors of a 2004 STOC paper on dictionary matching with errors and don't cares, a multi-pattern approximate method in the scope's In list."}, {"guess": "Kangaroo method", "member": false, "name": "Kangaroo method", "tier": null, "why": "Kangaroo is a discrete-logarithm method (Pollard's kangaroo), not a string-matching algorithm."}]
+```
+
+

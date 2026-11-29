@@ -2,12 +2,159 @@
  "id": "elf-section",
  "stages": {
   "plan": {
-   "status": "interrupted",
-   "started": "2026-11-28T19:06:48+00:00",
+   "status": "done",
+   "started": "2026-11-28T21:20:07+00:00",
+   "seconds": 20,
+   "finished": "2026-11-28T21:20:27+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T21:20:27+00:00",
+   "seconds": 9,
+   "finished": "2026-11-28T21:20:36+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T21:20:36+00:00",
+   "seconds": 40,
+   "finished": "2026-11-28T21:21:16+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T21:21:16+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:21:16+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T21:21:16+00:00",
+   "seconds": 27,
+   "finished": "2026-11-28T21:21:43+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T21:21:43+00:00",
+   "seconds": 23,
+   "finished": "2026-11-28T21:22:06+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T21:22:06+00:00",
+   "seconds": 8,
+   "finished": "2026-11-28T21:22:15+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T21:23:25+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:23:25+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T21:23:25+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:23:25+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T21:23:25+00:00",
    "seconds": 32,
-   "error": "143"
+   "finished": "2026-11-28T21:23:57+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T21:23:57+00:00",
+   "seconds": 31,
+   "finished": "2026-11-28T21:24:29+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T21:24:29+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:24:29+00:00"
   }
  },
- "gates": {},
- "warnings": []
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 8, pass B kept 15 of 360 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "5/5 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/elf-section-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "50/71 answers have a verified link (70%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 19/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/elf-section.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (.BTF_ids; .deplibs, .linker-options): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/elf-section.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 360,
+  "summary": "elf-section: 357 mined lines from 7 sources -> 1 batches in scripts/bank/mined/elf-section"
+ },
+ "filter": [
+  "batch-00.a: 8 kept",
+  "batch-00.b: 15 kept"
+ ],
+ "compare": "elf-section: 8 agreed, 7 disputed (47%) across 1 batches",
+ "escalate": "7 disputes -> 7 kept (0 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": ".BTF_ids",
+  "womm": [
+   ".deplibs",
+   ".linker-options"
+  ]
+ },
+ "merge": "15 tiered answers, 4 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "elf-section: 0 aliases, 5 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 60,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/elf-section-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "50/71 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 1}",
+  "1 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/elf-section.md"
 }

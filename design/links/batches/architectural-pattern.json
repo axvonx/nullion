@@ -1,0 +1,385 @@
+{
+ "id": "architectural-pattern",
+ "prompt": "Name an architectural pattern",
+ "accepts": "Any named high-level structure for organising a software system, described in a published architecture catalogue or in the literature.",
+ "answers": [
+  {
+   "name": "MVC",
+   "aliases": [
+    "Model–view–controller"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Client-server",
+   "aliases": [
+    "client-server architecture"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Peer-to-peer",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Blackboard",
+   "aliases": [
+    "Blackboard system"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Hexagonal architecture",
+   "aliases": [
+    "Ports and adapters",
+    "hexagonal",
+    "ports & adapters"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Layered architecture",
+   "aliases": [
+    "Multitier architecture",
+    "layered",
+    "n-tier architecture",
+    "three-tier architecture"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Microservices",
+   "aliases": [
+    "microservice architecture",
+    "microservices architecture"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Model–view–presenter",
+   "aliases": [
+    "MVP"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Model–view–viewmodel",
+   "aliases": [
+    "MVVM"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Publish–subscribe",
+   "aliases": [
+    "Publish–subscribe pattern"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Service-oriented architecture",
+   "aliases": [
+    "SOA"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Pipe and filter",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Event-driven architecture",
+   "aliases": [
+    "event-driven",
+    "EDA"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Monolith",
+   "aliases": [
+    "monolithic architecture",
+    "monolithic"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "CQRS",
+   "aliases": [
+    "command query responsibility segregation"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Clean architecture",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Event sourcing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "REST",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Microkernel architecture",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Micro frontend",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Serverless computing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Onion architecture",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Lambda architecture",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Modular monolith",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Message bus",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Flux",
+   "aliases": [
+    "Flux architecture"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Anti-corruption layer",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Data mesh",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Service-based architecture",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Strangler fig pattern",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Model–view–adapter",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Self-contained system",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Entity component system",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Staged event-driven architecture",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Broker topology",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Kappa architecture",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Actor model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Reactor pattern",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Leader-follower",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Master-worker",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Model-view-update",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Hierarchical model-view-controller",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Document-view architecture",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Model-View-Intent",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Vertical slice architecture",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Event-carried state transfer",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Scatter-gather",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Half-Sync/Half-Async",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Proactor",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Erlang process model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Sidecar pattern",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Shared-disk architecture",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Entity–control–boundary",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Space-based architecture",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "LCHH architecture",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cell-based architecture",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Shared-nothing architecture",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Tuple space",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Presentation-abstraction-control",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Passive view",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Reflection architecture",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Presentation-Domain-Data Layering",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Batch sequential",
+   "aliases": [
+    "Batch sequential architecture"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Forwarder-receiver",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Implicit invocation",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Supervisor tree",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Client-dispatcher-server",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Action–domain–responder",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

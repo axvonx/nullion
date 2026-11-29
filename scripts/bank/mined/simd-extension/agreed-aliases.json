@@ -1,0 +1,21 @@
+{
+ "AltiVec": [
+  "VMX"
+ ],
+ "NEON": [
+  "AdvSIMD"
+ ],
+ "AVX10": [
+  "AVX10.1"
+ ],
+ "MMX": [
+  "MMX instruction set"
+ ],
+ "RVV": [
+  "V extension",
+  "v extension"
+ ],
+ "SVE": [
+  "arm sve"
+ ]
+}

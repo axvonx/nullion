@@ -1,0 +1,62 @@
+[
+ {
+  "name": "SSE4A",
+  "a": {
+   "name": "SSE4A",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "AMD's SSE4a extension (EXTRQ/INSERTQ on XMM); ammintrin is its header, not its name"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AVX10.2",
+  "a": {
+   "name": "AVX10.2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "avx10_2bf16intrin",
+   "why": "versioned AVX10 ISA with its own CPUID bits and compiler flag, named separately from AVX10.1"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "I8MM",
+  "a": {
+   "name": "I8MM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xsimd_i8mm_neon64",
+   "why": "Arm's named Int8 matrix-multiply feature (FEAT_I8MM) on NEON vector registers; not a matrix unit like SME"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "F16C",
+  "a": null,
+  "b": {
+   "name": "F16C",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "simde x86 f16c directory; packed half-float conversion",
+   "why": "packed half-float conversion extension"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AVX512-BMM",
+  "a": null,
+  "b": {
+   "name": "AVX512-BMM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gcc i386 avx512bmmintrin and avx512bmmvlintrin headers",
+   "why": "named AVX-512 subset, bit-matrix multiply"
+  },
+  "batch": "batch-00.txt"
+ }
+]

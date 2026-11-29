@@ -1,0 +1,42 @@
+{
+ "version-control-system": [
+  {
+   "name": "SourceGear Vault",
+   "aliases": [],
+   "judge": "race",
+   "why": "Commercial VCS with a published product name; the batch's 'Vault' and 'SourceGear Vault' items are one product. 'Vault' is left out as an alias because it is a common English word and too generic here."
+  },
+  {
+   "name": "PTC Integrity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named configuration-management and version-control product (Wikipedia VCS category); fits the change and configuration management sub-kind, as Rational Synergy does."
+  },
+  {
+   "name": "Rational Synergy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IBM Rational configuration-management VCS, named product in the Wikipedia VCS category; same sub-kind as PTC Integrity."
+  },
+  {
+   "name": "Distributed Concurrent Versions System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named distributed extension built on CVS (Wikipedia, Concurrent Versions System category); a real named system, known mainly to deep internals people."
+  },
+  {
+   "name": "Code Co-op",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Windows distributed VCS product (Wikipedia, Distributed version control systems category)."
+  },
+  {
+   "name": "AccuRev",
+   "aliases": [
+    "AccuRev SCM"
+   ],
+   "judge": "race",
+   "why": "Named commercial VCS (Wikipedia, Proprietary VCS category); 'AccuRev SCM' is the same product, so it is an alias, not a second entry."
+  }
+ ]
+}

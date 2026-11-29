@@ -1,0 +1,114 @@
+{
+ "image-filter": [
+  {
+   "name": "Gaussian blur",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sobel operator",
+   "aliases": [
+    "Sobel"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Canny edge detector",
+   "aliases": [
+    "Canny"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Median filter",
+   "aliases": [
+    "median blur"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Unsharp mask",
+   "aliases": [
+    "unsharp"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Bilateral filter",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Box blur",
+   "aliases": [
+    "box filter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CLAHE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Histogram equalization",
+   "aliases": [
+    "histogram equalisation",
+    "equalize hist"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Gabor filter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "StackBlur",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "BlurPool",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Guided filter",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Laplacian operator",
+   "aliases": [
+    "Laplacian filter"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Motion blur",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low"
+  },
+  {
+   "name": "DexiNed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wiener filter",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  }
+ ],
+ "_context": {
+  "image-filter": [
+   "image"
+  ]
+ }
+}

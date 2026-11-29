@@ -1,0 +1,148 @@
+{
+ "rust-crate": [
+  {
+   "name": "wasmparser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wasm-tools crates dir: wasmparser",
+   "why": "wasm-tools parser crate"
+  },
+  {
+   "name": "wasmprinter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wasmprinter",
+   "why": "wasm binary-to-text printer"
+  },
+  {
+   "name": "wat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wasm-tools crates dir: wat",
+   "why": "WebAssembly text format parser"
+  },
+  {
+   "name": "wast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wast",
+   "why": "spec test-script format crate"
+  },
+  {
+   "name": "wasm-encoder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wasm-tools crates dir: wasm-encoder",
+   "why": "wasm module encoder crate"
+  },
+  {
+   "name": "wasm-smith",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wasm-smith",
+   "why": "random valid wasm module generator"
+  },
+  {
+   "name": "wasm-wave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wasm-wave",
+   "why": "WebAssembly value encoding crate"
+  },
+  {
+   "name": "wasm-metadata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wasm-metadata",
+   "why": "wasm module metadata crate"
+  },
+  {
+   "name": "wasm-mutate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wasm-mutate",
+   "why": "wasm semantics-preserving mutator"
+  },
+  {
+   "name": "wasm-compose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wasm-compose",
+   "why": "wasm component composition crate"
+  },
+  {
+   "name": "wit-parser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wit-parser",
+   "why": "WIT interface definition parser"
+  },
+  {
+   "name": "wit-component",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wit-component",
+   "why": "wasm component encoding crate"
+  },
+  {
+   "name": "wit-encoder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wit-encoder",
+   "why": "WIT interface text encoder"
+  },
+  {
+   "name": "wit-dylib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wit-dylib",
+   "why": "dynamic library WIT bindings crate"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "wasm-wave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wasm-wave",
+   "why": "sounds clever, widely unknown"
+  },
+  {
+   "name": "wit-encoder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wit-encoder",
+   "why": "sounds clever, widely unknown"
+  },
+  {
+   "name": "wasm-metadata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wasm-metadata",
+   "why": "sounds clever, widely unknown"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "wit-dylib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wit-dylib",
+   "why": "obscure dynamic-library bindings crate"
+  },
+  {
+   "name": "wasm-smith",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wasm-smith",
+   "why": "fuzzing wasm generator, deep cut"
+  },
+  {
+   "name": "wasm-compose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wasm-tools crates dir: wasm-compose",
+   "why": "niche component composition tool"
+  }
+ ]
+}

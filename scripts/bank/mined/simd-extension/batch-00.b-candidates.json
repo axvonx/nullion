@@ -1,0 +1,18 @@
+{
+ "simd-extension": [
+  {
+   "name": "F16C",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "simde x86 f16c directory; packed half-float conversion",
+   "why": "packed half-float conversion extension"
+  },
+  {
+   "name": "AVX512-BMM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gcc i386 avx512bmmintrin and avx512bmmvlintrin headers",
+   "why": "named AVX-512 subset, bit-matrix multiply"
+  }
+ ]
+}

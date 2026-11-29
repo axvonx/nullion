@@ -1,0 +1,439 @@
+[
+ {
+  "name": "i3",
+  "aliases": [
+   "i3wm"
+  ],
+  "sub_kind": "X11 tiling",
+  "depth": "common"
+ },
+ {
+  "name": "dwm",
+  "aliases": [
+   "Dynamic Window Manager"
+  ],
+  "sub_kind": "X11 tiling",
+  "depth": "common"
+ },
+ {
+  "name": "Openbox",
+  "aliases": [
+   "Open Box"
+  ],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "common"
+ },
+ {
+  "name": "Fluxbox",
+  "aliases": [
+   "Flux box"
+  ],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "common"
+ },
+ {
+  "name": "Sway",
+  "aliases": [
+   "SwayWM"
+  ],
+  "sub_kind": "Wayland compositors that manage windows",
+  "depth": "common"
+ },
+ {
+  "name": "KWin",
+  "aliases": [
+   "KDE window manager"
+  ],
+  "sub_kind": "Desktop-environment managers",
+  "depth": "common"
+ },
+ {
+  "name": "Mutter",
+  "aliases": [
+   "GNOME Mutter"
+  ],
+  "sub_kind": "Desktop-environment managers",
+  "depth": "common"
+ },
+ {
+  "name": "Compiz",
+  "aliases": [
+   "Compiz Fusion"
+  ],
+  "sub_kind": "Compositing managers",
+  "depth": "common"
+ },
+ {
+  "name": "Enlightenment",
+  "aliases": [
+   "E16",
+   "E17"
+  ],
+  "sub_kind": "Compositing managers",
+  "depth": "common"
+ },
+ {
+  "name": "awesome",
+  "aliases": [
+   "awesomewm"
+  ],
+  "sub_kind": "X11 tiling",
+  "depth": "common"
+ },
+ {
+  "name": "xmonad",
+  "aliases": [],
+  "sub_kind": "X11 tiling",
+  "depth": "common"
+ },
+ {
+  "name": "Metacity",
+  "aliases": [],
+  "sub_kind": "Desktop-environment managers",
+  "depth": "common"
+ },
+ {
+  "name": "twm",
+  "aliases": [
+   "Tab Window Manager"
+  ],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "common"
+ },
+ {
+  "name": "Rectangle",
+  "aliases": [],
+  "sub_kind": "macOS tiling tools",
+  "depth": "common"
+ },
+ {
+  "name": "Hyprland",
+  "aliases": [],
+  "sub_kind": "Wayland compositors that manage windows",
+  "depth": "common"
+ },
+ {
+  "name": "bspwm",
+  "aliases": [
+   "Binary space partitioning window manager"
+  ],
+  "sub_kind": "X11 tiling",
+  "depth": "mid"
+ },
+ {
+  "name": "fvwm",
+  "aliases": [
+   "FVWM2",
+   "FVWM3"
+  ],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "mid"
+ },
+ {
+  "name": "Blackbox",
+  "aliases": [
+   "Blackbox window manager"
+  ],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "mid"
+ },
+ {
+  "name": "Sawfish",
+  "aliases": [
+   "Sawfish WM"
+  ],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "mid"
+ },
+ {
+  "name": "wmii",
+  "aliases": [
+   "Window manager improved 2"
+  ],
+  "sub_kind": "X11 tiling",
+  "depth": "mid"
+ },
+ {
+  "name": "Xfwm4",
+  "aliases": [
+   "xfwm"
+  ],
+  "sub_kind": "Desktop-environment managers",
+  "depth": "mid"
+ },
+ {
+  "name": "mwm",
+  "aliases": [
+   "Motif window manager"
+  ],
+  "sub_kind": "Historical Unix",
+  "depth": "mid"
+ },
+ {
+  "name": "olwm",
+  "aliases": [
+   "OpenLook window manager"
+  ],
+  "sub_kind": "Historical Unix",
+  "depth": "mid"
+ },
+ {
+  "name": "evilwm",
+  "aliases": [],
+  "sub_kind": "Historical Unix",
+  "depth": "mid"
+ },
+ {
+  "name": "labwc",
+  "aliases": [],
+  "sub_kind": "Wayland compositors that manage windows",
+  "depth": "mid"
+ },
+ {
+  "name": "river",
+  "aliases": [],
+  "sub_kind": "Wayland compositors that manage windows",
+  "depth": "mid"
+ },
+ {
+  "name": "Amethyst",
+  "aliases": [
+   "Amethyst app"
+  ],
+  "sub_kind": "macOS tiling tools",
+  "depth": "mid"
+ },
+ {
+  "name": "yabai",
+  "aliases": [],
+  "sub_kind": "macOS tiling tools",
+  "depth": "mid"
+ },
+ {
+  "name": "ratpoison",
+  "aliases": [],
+  "sub_kind": "X11 tiling",
+  "depth": "mid"
+ },
+ {
+  "name": "ion3",
+  "aliases": [
+   "Ion 3"
+  ],
+  "sub_kind": "X11 tiling",
+  "depth": "mid"
+ },
+ {
+  "name": "Window Maker",
+  "aliases": [
+   "WindowMaker",
+   "wmaker"
+  ],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "mid"
+ },
+ {
+  "name": "pekwm",
+  "aliases": [],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "mid"
+ },
+ {
+  "name": "ctwm",
+  "aliases": [],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "mid"
+ },
+ {
+  "name": "Qtile",
+  "aliases": [],
+  "sub_kind": "X11 tiling",
+  "depth": "mid"
+ },
+ {
+  "name": "Gala",
+  "aliases": [
+   "Pantheon Gala"
+  ],
+  "sub_kind": "Desktop-environment managers",
+  "depth": "mid"
+ },
+ {
+  "name": "uwm",
+  "aliases": [],
+  "sub_kind": "Historical Unix",
+  "depth": "deep"
+ },
+ {
+  "name": "4Dwm",
+  "aliases": [
+   "4D wm"
+  ],
+  "sub_kind": "Historical Unix",
+  "depth": "deep"
+ },
+ {
+  "name": "9wm",
+  "aliases": [
+   "nine wm"
+  ],
+  "sub_kind": "Historical Unix",
+  "depth": "deep"
+ },
+ {
+  "name": "tvtwm",
+  "aliases": [],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "deep"
+ },
+ {
+  "name": "dtwm",
+  "aliases": [
+   "CDE window manager"
+  ],
+  "sub_kind": "Historical Unix",
+  "depth": "deep"
+ },
+ {
+  "name": "wm2",
+  "aliases": [],
+  "sub_kind": "Historical Unix",
+  "depth": "deep"
+ },
+ {
+  "name": "Stumpwm",
+  "aliases": [
+   "Stump WM"
+  ],
+  "sub_kind": "X11 tiling",
+  "depth": "deep"
+ },
+ {
+  "name": "Scwm",
+  "aliases": [
+   "Scheme Window Manager"
+  ],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "deep"
+ },
+ {
+  "name": "herbstluftwm",
+  "aliases": [
+   "herbstluft"
+  ],
+  "sub_kind": "X11 tiling",
+  "depth": "deep"
+ },
+ {
+  "name": "spectrwm",
+  "aliases": [
+   "scrotwm"
+  ],
+  "sub_kind": "X11 tiling",
+  "depth": "deep"
+ },
+ {
+  "name": "calmwm",
+  "aliases": [
+   "cwm"
+  ],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "deep"
+ },
+ {
+  "name": "Velox",
+  "aliases": [],
+  "sub_kind": "X11 tiling",
+  "depth": "deep"
+ },
+ {
+  "name": "monsterwm",
+  "aliases": [],
+  "sub_kind": "X11 tiling",
+  "depth": "deep"
+ },
+ {
+  "name": "Wingo",
+  "aliases": [],
+  "sub_kind": "X11 tiling",
+  "depth": "deep"
+ },
+ {
+  "name": "larswm",
+  "aliases": [],
+  "sub_kind": "X11 tiling",
+  "depth": "deep"
+ },
+ {
+  "name": "Notion",
+  "aliases": [],
+  "sub_kind": "X11 tiling",
+  "depth": "deep"
+ },
+ {
+  "name": "Matchbox",
+  "aliases": [
+   "matchbox-window-manager"
+  ],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "deep"
+ },
+ {
+  "name": "lwm",
+  "aliases": [],
+  "sub_kind": "Historical Unix",
+  "depth": "deep"
+ },
+ {
+  "name": "fvwm95",
+  "aliases": [
+   "fvwm-95"
+  ],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "deep"
+ },
+ {
+  "name": "Marco",
+  "aliases": [
+   "MATE window manager"
+  ],
+  "sub_kind": "Desktop-environment managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Muffin",
+  "aliases": [
+   "Cinnamon window manager"
+  ],
+  "sub_kind": "Desktop-environment managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Wayfire",
+  "aliases": [],
+  "sub_kind": "Wayland compositors that manage windows",
+  "depth": "deep"
+ },
+ {
+  "name": "cosmic-comp",
+  "aliases": [
+   "COSMIC compositor"
+  ],
+  "sub_kind": "Wayland compositors that manage windows",
+  "depth": "deep"
+ },
+ {
+  "name": "Phoc",
+  "aliases": [
+   "phoc compositor"
+  ],
+  "sub_kind": "Wayland compositors that manage windows",
+  "depth": "deep"
+ },
+ {
+  "name": "Hackedbox",
+  "aliases": [],
+  "sub_kind": "X11 stacking and floating",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,438 @@
+{
+ "web-server": [
+  {
+   "name": "nginx",
+   "aliases": [
+    "nginx-devel",
+    "nginx-full",
+    "nginx-lite"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apache httpd",
+   "aliases": [
+    "apache24",
+    "Apache",
+    "Apache HTTP Server",
+    "apache2",
+    "httpd"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Caddy",
+   "aliases": [
+    "caddy-custom"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "lighttpd",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Hiawatha",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Mongoose",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Jetty",
+   "aliases": [
+    "jetty10",
+    "jetty12"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "darkhttpd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bozohttpd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "micro_httpd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mini_httpd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mathopd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nostromo",
+   "aliases": [
+    "nhttpd",
+    "nostromo nhttpd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "h2o",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CivetWeb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Angie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "freenginx",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenResty",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IIS",
+   "aliases": [
+    "Internet Information Services",
+    "Microsoft IIS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cherokee",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "thttpd",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Boa",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apache Tomcat",
+   "aliases": [
+    "Tomcat"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Traefik",
+   "aliases": [
+    "Traefik Proxy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Zeus Web Server",
+   "aliases": [
+    "Zeus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Oracle iPlanet Web Server",
+   "aliases": [
+    "iPlanet Web Server"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NCSA HTTPd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CERN httpd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Roxen",
+   "aliases": [
+    "Roxen Web Server"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LiteSpeed Web Server",
+   "aliases": [
+    "LiteSpeed"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gunicorn",
+   "aliases": [
+    "Green Unicorn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Puma",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Unicorn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tornado",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WEBrick",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Phusion Passenger",
+   "aliases": [
+    "Passenger"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Uvicorn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hypercorn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Waitress",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cheroot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Meinheld",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yaws",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mongrel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mongrel2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AOLserver",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sambar Server",
+   "aliases": [
+    "Sambar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xitami",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Personal Web Server",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WebSTAR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MacHTTP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TUX web server",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CL-HTTP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NanoHTTPD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WebFS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Web Server",
+   "aliases": [
+    "GWS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Netscape Enterprise Server",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Monkey HTTP Server",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "OpenLiteSpeed",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Abyss",
+   "aliases": [
+    "Abyss Web Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Savant",
+   "aliases": [
+    "Savant Web Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kestrel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Undertow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NGINX Unit",
+   "aliases": [
+    "freeunit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "miniserve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Feersum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Daphne",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Starman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Starlet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Twiggy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XSP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Warp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NaviServer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "uWSGI",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "NetPresenz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ShimmerCat",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "web-server": [
+   "HTTP",
+   "web server"
+  ]
+ }
+}

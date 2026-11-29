@@ -1,0 +1,26 @@
+[
+ {
+  "name": "VirtuaWin",
+  "a": {
+   "name": "VirtuaWin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Compositing window managers: 'VirtuaWin'",
+   "why": "Windows virtual desktop manager"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Visual User Environment",
+  "a": {
+   "name": "Visual User Environment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:X window managers: 'Visual User Environment'",
+   "why": "VUE, early Unix desktop"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

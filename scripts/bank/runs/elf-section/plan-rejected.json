@@ -1,0 +1,94 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py elf-section` exited 1: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        f\"https://github.com/{spec['repo']}.git\", str(dest))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/axvon/nullion/scripts/harvest.py\", line 79, in run\n    raise RuntimeError(f\"{' '.join(cmd)} failed ({r.returncode}): {r.stderr.strip()[:400]}\")\nRuntimeError: git clone -q --depth 1 --filter=blob:none --sparse https://github.com/bminor/binutils-gdb.git /Users/axvon/nullion-corpora/src/binutils failed (128): remote: Repository not found.\nfatal: repository 'https://github.com/bminor/binutils-gdb.git/' not found",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "bminor/binutils-gdb",
+    "dir": "binutils",
+    "paths": [
+     "bfd/elf.c",
+     "include/elf",
+     "ld/scripttempl"
+    ]
+   },
+   {
+    "repo": "ARM-software/abi-aa",
+    "dir": "abi-aa",
+    "paths": [
+     "aaelf64"
+    ]
+   }
+  ],
+  "heads": [
+   "section"
+  ],
+  "trees": [
+   "kernel",
+   "src/linux",
+   "src/llvm",
+   "src/nasm",
+   "src/freebsd",
+   "src/rust",
+   "src/illumos-gate"
+  ],
+  "covers": {
+   "standard code and data": [
+    "src/llvm",
+    "src/linux",
+    "src/nasm",
+    "bminor/binutils-gdb/bfd/elf.c",
+    "ARM-software/abi-aa/aaelf64"
+   ],
+   "symbol and string tables": [
+    "src/linux",
+    "src/llvm",
+    "bminor/binutils-gdb/bfd/elf.c",
+    "bminor/binutils-gdb/include/elf"
+   ],
+   "relocation": [
+    "src/llvm",
+    "src/linux",
+    "src/rust",
+    "bminor/binutils-gdb/bfd/elf.c",
+    "ARM-software/abi-aa/aaelf64"
+   ],
+   "dynamic linking": [
+    "src/freebsd",
+    "src/linux",
+    "src/illumos-gate",
+    "bminor/binutils-gdb/bfd/elf.c"
+   ],
+   "unwinding and debug": [
+    "src/llvm",
+    "src/rust",
+    "src/freebsd",
+    "kernel"
+   ],
+   "constructors and destructors": [
+    "src/llvm",
+    "src/linux",
+    "src/freebsd",
+    "src/rust"
+   ],
+   "thread-local storage": [
+    "src/llvm",
+    "src/rust",
+    "src/linux"
+   ],
+   "Linux kernel and module": [
+    "src/linux",
+    "kernel"
+   ],
+   "toolchain and security markers": [
+    "src/rust",
+    "src/llvm",
+    "src/linux",
+    "bminor/binutils-gdb/ld/scripttempl"
+   ]
+  },
+  "context": [
+   "ELF",
+   "section"
+  ]
+ }
+}

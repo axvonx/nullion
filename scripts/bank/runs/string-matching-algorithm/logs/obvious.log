@@ -1,0 +1,15 @@
+--- haiku call, 8s, exit 0, prompt 4917 chars, stdout 573 chars
+[15:33:52] ```json
+[
+  {"name": "Boyer-Moore", "aliases": ["Boyer Moore", "Boyer-Moore search", "Boyer-Moore algorithm"], "tier": "off-by-one"},
+  {"name": "Knuth-Morris-Pratt", "aliases": ["KMP", "Knuth Morris Pratt", "KMP algorithm"], "tier": "off-by-one"},
+  {"name": "Rabin-Karp", "aliases": ["Rabin Karp", "Karp-Rabin", "Karp Rabin"], "tier": "off-by-one"},
+  {"name": "Aho-Corasick", "aliases": ["Aho Corasick", "Aho-Corasick algorithm"], "tier": "npe"},
+  {"name": "Boyer-Moore-Horspool", "aliases": ["Horspool", "BMH", "Boyer Moore Horspool"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py string-matching-algorithm  [0s, exit 0]
+string-matching-algorithm: 3 aliases, 0 new answers, 0 promoted from the Inbox
+

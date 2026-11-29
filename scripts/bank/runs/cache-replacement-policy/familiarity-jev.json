@@ -1,0 +1,226 @@
+{
+ "LRU": {
+  "score": 5.22,
+  "confidence": 0.73
+ },
+ "FIFO": {
+  "score": 4.82,
+  "confidence": 0.63
+ },
+ "CLOCK": {
+  "score": 2.96,
+  "confidence": 0.68
+ },
+ "2Q": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "MRU": {
+  "score": 2.19,
+  "confidence": 0.61
+ },
+ "LFU": {
+  "score": 3.58,
+  "confidence": 0.55
+ },
+ "Random replacement": {
+  "score": 3.38,
+  "confidence": 0.5
+ },
+ "SLRU": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "Tree-PLRU": {
+  "score": 1.53,
+  "confidence": 0.6
+ },
+ "Second chance": {
+  "score": 2.64,
+  "confidence": 0.66
+ },
+ "NRU": {
+  "score": 2.44,
+  "confidence": 0.6
+ },
+ "LRU-K": {
+  "score": 1.67,
+  "confidence": 0.59
+ },
+ "CLOCK-Pro": {
+  "score": 1.0,
+  "confidence": 0.71
+ },
+ "TinyLFU": {
+  "score": 1.54,
+  "confidence": 0.61
+ },
+ "SRRIP": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "SIEVE": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "CAR": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "LRFU": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "MQ": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "MGLRU": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "Bit-PLRU": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "LFU-DA": {
+  "score": 0.86,
+  "confidence": 0.71
+ },
+ "Segmented FIFO": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "RRIP": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "DIP": {
+  "score": 1.19,
+  "confidence": 0.4
+ },
+ "SIZE": {
+  "score": 1.08,
+  "confidence": 0.45
+ },
+ "GreedyDual": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "GreedyDual-Size": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "GDSF": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "LHD": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Hyperbolic caching": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "BRRIP": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "DRRIP": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "FBR": {
+  "score": 1.22,
+  "confidence": 0.42
+ },
+ "LFRU": {
+  "score": 2.22,
+  "confidence": 0.64
+ },
+ "GClock": {
+  "score": 1.32,
+  "confidence": 0.64
+ },
+ "CACHEUS": {
+  "score": 0.73,
+  "confidence": 0.62
+ },
+ "LRB": {
+  "score": 2.35,
+  "confidence": 0.0
+ },
+ "ACME": {
+  "score": 0.47,
+  "confidence": 0.8
+ },
+ "EELRU": {
+  "score": 2.42,
+  "confidence": 0.0
+ },
+ "S3-FIFO": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "BIP": {
+  "score": 1.36,
+  "confidence": 0.57
+ },
+ "LIP": {
+  "score": 1.38,
+  "confidence": 0.33
+ },
+ "PDP": {
+  "score": 1.11,
+  "confidence": 0.48
+ },
+ "SDBP": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "SHiP": {
+  "score": 1.62,
+  "confidence": 0.17
+ },
+ "SHiP++": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Hawkeye": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Mockingjay": {
+  "score": 0.52,
+  "confidence": 0.72
+ },
+ "Glider": {
+  "score": 0.42,
+  "confidence": 0.77
+ },
+ "MPPPB": {
+  "score": 0.99,
+  "confidence": 0.48
+ },
+ "Pseudo-LIFO": {
+  "score": 1.2,
+  "confidence": 0.64
+ },
+ "GD-Wheel": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "GD*": {
+  "score": 3.32,
+  "confidence": 0.0
+ },
+ "LRU-MIN": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "AdaptSize": {
+  "score": 0.64,
+  "confidence": 0.68
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "L2TP Ethernet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kernel l2tpeth pseudowire ethernet device (net/l2tp/l2tp_eth.c); a named device type, niche enough for race."
+ },
+ "vxlan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope In list; well-known tunnel type, npe fits."
+ },
+ "gtp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kernel gtp link type for GPRS tunnelling; telecom and systems people know it, leak fits."
+ },
+ "ipvlan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope In list (macvlan/ipvlan pair); leak fits."
+ },
+ "IPoIB": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Protocol name for IP over the infiniband link type (scope names it as an example under infiniband, not a separate type). A second name for the same type, so it's an alias, not an entry."
+ },
+ "phonet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kernel ARPHRD_PHONET device type for the Phonet protocol, which has its own interface type. Deep internals, heisenbug fits."
+ },
+ "virt_wifi": {
+  "member": false,
+  "tier_ok": false,
+  "why": "A kernel driver name (drivers/net/wireless/virt_wifi.c). Drivers are out of scope; the type it presents is wlan."
+ },
+ "VLAN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope names VLAN as the standard spoken name of the 802.1Q type; off-by-one fits."
+ },
+ "bond": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope In list (bonding driver, bond type). Scope example says off-by-one; npe is also defensible for a bonding type, so flagging the difference for the owner."
+ },
+ "ipip": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope In list; race fits (scope example)."
+ },
+ "vxcan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kernel vxcan link type, a CAN virtual pair (drivers/net/can/vxcan.c); specialist knowledge, race fits."
+ },
+ "vti6": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kernel IPv6 vti tunnel link type (net/ipv6/ip6_vti.c); specialist knowledge, race fits."
+ },
+ "lowpan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "6LoWPAN link-layer protocol with its own lowpan link type (net/6lowpan); deep internals, heisenbug fits."
+ },
+ "vrf": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope In list (vrf device type); race fits (scope example)."
+ },
+ "vti": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kernel IPv4 vti tunnel link type; specialist knowledge, race fits."
+ },
+ "AX.25": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Link-layer protocol with its own interface type (ARPHRD_AX25, ax0 devices); niche, race fits."
+ },
+ "gre": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope In list (gre and gretap); tunnel people know it, leak fits."
+ },
+ "IP6GRETAP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Distinct kernel link type ip6gretap (IPv6 gretap), which is the name in iproute2; the upper-case form is just case. Deep internals, heisenbug fits."
+ },
+ "slip": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope In list names SLIP as a link-layer protocol with its own type; heisenbug (scope example)."
+ },
+ "tun": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope In list (tun, layer-3 tunnel used by OpenVPN). Scope example says npe; memory leak is also defensible for a systems-level type, so flagging the difference for the owner."
+ }
+}

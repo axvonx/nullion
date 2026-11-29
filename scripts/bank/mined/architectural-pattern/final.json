@@ -1,0 +1,125 @@
+{
+ "architectural-pattern": [
+  {
+   "name": "Action–domain–responder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Blackboard",
+   "aliases": [
+    "Blackboard system"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Entity–control–boundary",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hexagonal architecture",
+   "aliases": [
+    "Ports and adapters"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Layered architecture",
+   "aliases": [
+    "Multitier architecture"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Micro frontend",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Microservices",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Model–view–adapter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MVC",
+   "aliases": [
+    "Model–view–controller"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Model–view–presenter",
+   "aliases": [
+    "MVP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Model–view–viewmodel",
+   "aliases": [
+    "MVVM"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Publish–subscribe",
+   "aliases": [
+    "Publish–subscribe pattern"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Self-contained system",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Service-oriented architecture",
+   "aliases": [
+    "SOA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Serverless computing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Pipe and filter",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Space-based architecture",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LCHH architecture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Entity component system",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "architectural-pattern": [
+   "architecture"
+  ]
+ }
+}

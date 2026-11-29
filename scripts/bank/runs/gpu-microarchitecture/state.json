@@ -2,12 +2,160 @@
  "id": "gpu-microarchitecture",
  "stages": {
   "plan": {
-   "status": "interrupted",
-   "started": "2026-11-28T19:06:47+00:00",
-   "seconds": 33,
-   "error": "143"
+   "status": "done",
+   "started": "2026-11-28T21:23:17+00:00",
+   "seconds": 66,
+   "finished": "2026-11-28T21:24:22+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T21:24:22+00:00",
+   "seconds": 10,
+   "finished": "2026-11-28T21:24:32+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T21:24:32+00:00",
+   "seconds": 69,
+   "finished": "2026-11-28T21:25:42+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T21:25:42+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:25:42+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T21:25:42+00:00",
+   "seconds": 36,
+   "finished": "2026-11-28T21:26:17+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T21:26:17+00:00",
+   "seconds": 11,
+   "finished": "2026-11-28T21:26:28+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T21:26:28+00:00",
+   "seconds": 15,
+   "finished": "2026-11-28T21:26:43+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T21:28:13+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:28:13+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T21:28:13+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:28:13+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T21:28:13+00:00",
+   "seconds": 35,
+   "finished": "2026-11-28T21:28:48+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T21:28:48+00:00",
+   "seconds": 21,
+   "finished": "2026-11-28T21:29:09+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T21:29:09+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:29:09+00:00"
   }
  },
- "gates": {},
- "warnings": []
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 37, pass B kept 34 of 403 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "12/12 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/gpu-microarchitecture-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "62/72 answers have a verified link (86%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 17/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/gpu-microarchitecture.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Rankine; Larrabee, TeraScale, Kelvin): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/gpu-microarchitecture.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 403,
+  "summary": "gpu-microarchitecture: 396 mined lines from 10 sources -> 1 batches in scripts/bank/mined/gpu-microarchitecture"
+ },
+ "filter": [
+  "batch-00.a: 37 kept",
+  "batch-00.b: 34 kept"
+ ],
+ "compare": "gpu-microarchitecture: 30 agreed, 9 disputed (23%) across 1 batches",
+ "escalate": "9 disputes -> 8 kept (1 low-confidence -> Inbox), 1 dropped",
+ "pins": {
+  "bitflip": "Rankine",
+  "womm": [
+   "Larrabee",
+   "TeraScale",
+   "Kelvin"
+  ]
+ },
+ "merge": "37 tiered answers, 3 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "gpu-microarchitecture: 23 aliases, 0 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 60,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/gpu-microarchitecture-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "62/72 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 5, 'wikipedia disambiguation': 2}",
+  "0 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/gpu-microarchitecture.md"
 }

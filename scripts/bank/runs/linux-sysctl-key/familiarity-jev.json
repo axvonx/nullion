@@ -1,0 +1,306 @@
+{
+ "net.ipv4.ip_forward": {
+  "score": 3.46,
+  "confidence": 0.67
+ },
+ "vm.swappiness": {
+  "score": 3.53,
+  "confidence": 0.65
+ },
+ "kernel.panic": {
+  "score": 2.77,
+  "confidence": 0.68
+ },
+ "fs.file-max": {
+  "score": 3.32,
+  "confidence": 0.69
+ },
+ "kernel.pid_max": {
+  "score": 2.49,
+  "confidence": 0.63
+ },
+ "net.core.rmem_max": {
+  "score": 2.42,
+  "confidence": 0.61
+ },
+ "net.core.wmem_max": {
+  "score": 2.1,
+  "confidence": 0.48
+ },
+ "kernel.randomize_va_space": {
+  "score": 3.13,
+  "confidence": 0.72
+ },
+ "vm.overcommit_memory": {
+  "score": 2.8,
+  "confidence": 0.72
+ },
+ "fs.inotify.max_user_watches": {
+  "score": 1.81,
+  "confidence": 0.55
+ },
+ "net.core.somaxconn": {
+  "score": 2.75,
+  "confidence": 0.74
+ },
+ "vm.max_map_count": {
+  "score": 2.53,
+  "confidence": 0.67
+ },
+ "kernel.core_pattern": {
+  "score": 2.61,
+  "confidence": 0.68
+ },
+ "vm.dirty_ratio": {
+  "score": 2.61,
+  "confidence": 0.68
+ },
+ "vm.dirty_background_ratio": {
+  "score": 2.36,
+  "confidence": 0.6
+ },
+ "net.ipv4.tcp_syncookies": {
+  "score": 2.86,
+  "confidence": 0.74
+ },
+ "net.netfilter.nf_conntrack_max": {
+  "score": 1.92,
+  "confidence": 0.49
+ },
+ "vm.nr_hugepages": {
+  "score": 2.24,
+  "confidence": 0.58
+ },
+ "vm.vfs_cache_pressure": {
+  "score": 2.21,
+  "confidence": 0.57
+ },
+ "vm.panic_on_oom": {
+  "score": 1.66,
+  "confidence": 0.57
+ },
+ "kernel.kptr_restrict": {
+  "score": 1.9,
+  "confidence": 0.48
+ },
+ "kernel.dmesg_restrict": {
+  "score": 1.91,
+  "confidence": 0.5
+ },
+ "net.ipv4.tcp_tw_reuse": {
+  "score": 2.49,
+  "confidence": 0.66
+ },
+ "net.ipv4.tcp_keepalive_time": {
+  "score": 2.75,
+  "confidence": 0.72
+ },
+ "fs.suid_dumpable": {
+  "score": 1.0,
+  "confidence": 0.66
+ },
+ "kernel.printk": {
+  "score": 2.87,
+  "confidence": 0.7
+ },
+ "net.ipv4.ip_local_port_range": {
+  "score": 2.57,
+  "confidence": 0.68
+ },
+ "vm.mmap_min_addr": {
+  "score": 1.58,
+  "confidence": 0.63
+ },
+ "net.ipv4.tcp_timestamps": {
+  "score": 2.29,
+  "confidence": 0.59
+ },
+ "net.ipv4.icmp_echo_ignore_all": {
+  "score": 2.15,
+  "confidence": 0.49
+ },
+ "vm.overcommit_ratio": {
+  "score": 2.22,
+  "confidence": 0.65
+ },
+ "net.ipv4.tcp_fastopen": {
+  "score": 1.95,
+  "confidence": 0.64
+ },
+ "vm.min_free_kbytes": {
+  "score": 2.59,
+  "confidence": 0.72
+ },
+ "kernel.hung_task_timeout_secs": {
+  "score": 1.44,
+  "confidence": 0.62
+ },
+ "net.core.netdev_max_backlog": {
+  "score": 1.57,
+  "confidence": 0.58
+ },
+ "fs.protected_symlinks": {
+  "score": 1.68,
+  "confidence": 0.58
+ },
+ "user.max_user_namespaces": {
+  "score": 1.33,
+  "confidence": 0.64
+ },
+ "vm.zone_reclaim_mode": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "vm.oom_kill_allocating_task": {
+  "score": 1.66,
+  "confidence": 0.55
+ },
+ "kernel.nmi_watchdog": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "net.ipv4.tcp_mtu_probing": {
+  "score": 1.29,
+  "confidence": 0.66
+ },
+ "net.core.bpf_jit_enable": {
+  "score": 0.83,
+  "confidence": 0.68
+ },
+ "net.core.default_qdisc": {
+  "score": 2.02,
+  "confidence": 0.48
+ },
+ "kernel.hung_task_panic": {
+  "score": 1.24,
+  "confidence": 0.67
+ },
+ "kernel.softlockup_panic": {
+  "score": 1.09,
+  "confidence": 0.7
+ },
+ "kernel.sched_util_clamp_max": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "vm.min_unmapped_ratio": {
+  "score": 1.06,
+  "confidence": 0.64
+ },
+ "vm.min_slab_ratio": {
+  "score": 1.08,
+  "confidence": 0.66
+ },
+ "vm.lowmem_reserve_ratio": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ "net.ipv4.tcp_challenge_ack_limit": {
+  "score": 0.86,
+  "confidence": 0.66
+ },
+ "net.ipv4.tcp_pacing_ss_ratio": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "net.ipv4.tcp_pacing_ca_ratio": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "net.core.optmem_max": {
+  "score": 1.3,
+  "confidence": 0.63
+ },
+ "kernel.core_pipe_limit": {
+  "score": 1.11,
+  "confidence": 0.66
+ },
+ "kernel.core_file_note_size_limit": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "kernel.oops_limit": {
+  "score": 1.32,
+  "confidence": 0.63
+ },
+ "kernel.kexec_load_limit_panic": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "net.core.skb_defer_max": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "kernel.yama.ptrace_scope": {
+  "score": 1.67,
+  "confidence": 0.56
+ },
+ "kernel.perf_event_paranoid": {
+  "score": 1.77,
+  "confidence": 0.53
+ },
+ "net.netfilter.nf_conntrack_expect_max": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "kernel.unprivileged_bpf_disabled": {
+  "score": 1.1,
+  "confidence": 0.69
+ },
+ "vm.page-cluster": {
+  "score": 1.57,
+  "confidence": 0.59
+ },
+ "vm.watermark_scale_factor": {
+  "score": 0.93,
+  "confidence": 0.64
+ },
+ "kernel.ftrace_dump_on_oops": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "kernel.modules_disabled": {
+  "score": 1.79,
+  "confidence": 0.54
+ },
+ "kernel.io_uring_disabled": {
+  "score": 0.81,
+  "confidence": 0.59
+ },
+ "net.ipv4.tcp_rfc1337": {
+  "score": 1.28,
+  "confidence": 0.62
+ },
+ "fs.nr_open": {
+  "score": 2.27,
+  "confidence": 0.58
+ },
+ "fs.pipe-max-size": {
+  "score": 1.12,
+  "confidence": 0.66
+ },
+ "fs.aio-max-nr": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "user.max_ipc_namespaces": {
+  "score": 0.73,
+  "confidence": 0.63
+ },
+ "abi.vsyscall32": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "debug.exception-trace": {
+  "score": 1.09,
+  "confidence": 0.45
+ },
+ "dev.cdrom.lock": {
+  "score": 1.17,
+  "confidence": 0.66
+ },
+ "dev.tty.ldisc_autoload": {
+  "score": 0.69,
+  "confidence": 0.67
+ }
+}

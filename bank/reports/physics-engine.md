@@ -1,0 +1,196 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: physics.
+
+## physics-engine
+
+22 candidates; 9 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Bullet | 0 | 5 | 26 | 0.80 | npe | counts | off-by-one | — |
+| PhysX | 0 | 7 | 18 | 0.80 | npe | counts | off-by-one | — |
+| Vortex ⚠ counts said npe | 1 | 11 | 138 | 0.80 | race | judge (override) | race | — |
+| Havok | 0 | 0 | 3 | 0.19 | off-by-one | judge | off-by-one | — |
+| Project Chrono | 0 | 0 | 3 | 0.19 | race | judge | race | — |
+| Open Dynamics Engine | 0 | 0 | 2 | 0.15 | womm | pin | leak | — |
+| Simulation Open Framework Architecture | 0 | 0 | 2 | 0.15 | race | judge | race | — |
+| Euphoria | 0 | 0 | 2 | 0.15 | race | judge | race | — |
+| Box2D | 0 | 0 | 1 | 0.09 | off-by-one | judge | off-by-one | — |
+| Jolt Physics | 0 | 0 | 1 | 0.09 | npe | judge | npe | — |
+| AGX Dynamics | 0 | 0 | 1 | 0.09 | race | judge | race | — |
+| Chipmunk | 0 | 0 | 0 | 0.00 | womm | pin | npe | — |
+| Cannon.js ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Endorphin ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Newton Game Dynamics | 0 | 0 | 0 | 0.00 | womm | pin | heisenbug | — |
+| Godot Physics ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Digital Molecular Matter | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| Meqon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Phyz ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Box3D ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| RealFlow ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| OE-Cake! ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Vortex (counts said npe, now race)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## physics-engine
+_Name a physics engine_
+
+Works on my machine:
+- [ ] Chipmunk
+- [ ] Open Dynamics Engine
+- [ ] Endorphin
+- [ ] Newton Game Dynamics
+- [ ] Godot Physics
+- [ ] other: 
+
+Bit Flip:
+- [ ] Digital Molecular Matter
+- [ ] Meqon
+- [ ] Phyz
+- [ ] OE-Cake!
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 25 |
+| harvest | done | 3 |
+| filter | done | 55 |
+| compare | done | 0 |
+| escalate | done | 17 |
+| merge | done | 10 |
+| obvious | done | 16 |
+| recall | failed | 133 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## physics-engine
+_Name a physics engine_
+
+Works on my machine:
+- [ ] Chipmunk
+- [ ] Open Dynamics Engine
+- [ ] Endorphin
+- [ ] Newton Game Dynamics
+- [ ] Godot Physics
+- [ ] other: 
+
+Bit Flip:
+- [ ] Digital Molecular Matter
+- [ ] Meqon
+- [ ] Phyz
+- [ ] OE-Cake!
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 25 |
+| harvest | done | 3 |
+| filter | done | 55 |
+| compare | done | 0 |
+| escalate | done | 17 |
+| merge | done | 10 |
+| obvious | done | 16 |
+| recall | failed | 63 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 19/20 also have an acceptable tier. Not members: OE-Cake! (Unsure this physics engine exists under this name, and no source is in the batch, so per the strict rule it is false. Heisenbug would fit if it is real.).
+
+## Pipeline report
+
+Generated 2026-11-29 02:14 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/physics-engine.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Digital Molecular Matter; Chipmunk, Open Dynamics Engine, Newton Game Dynamics): the owner vets them
+- scripts/bank/obvious-draft/physics-engine.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 21, pass B kept 20 of 306 harvested lines |
+| obvious coverage | PASS | 9/9 obvious answers accepted |
+| head recall | PASS | 54/57 real probe answers playable (95%); 3 Inbox-only, 0 added to the Inbox; misses: DiffTaichi, RBDL, Pinocchio (design/recall/physics-engine-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 25/62 answers have a verified link (40%); prompt link yes |
+| precision | PASS | 19/20 sampled answers are members (95%), 19/20 with acceptable tier |
+| answer count | PASS | 62 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 3 | 3 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 6 | 6 |
+| Memory leak | 4 | 4 |
+| Race condition | 25 | 25 |
+| Heisenbug | 20 | 20 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 3.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## physics-engine
+_Name a physics engine_
+
+Works on my machine:
+- [ ] Chipmunk
+- [ ] Open Dynamics Engine
+- [ ] Endorphin
+- [ ] Newton Game Dynamics
+- [ ] Godot Physics
+- [ ] other: 
+
+Bit Flip:
+- [ ] Digital Molecular Matter
+- [ ] Meqon
+- [ ] Phyz
+- [ ] OE-Cake!
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 25 |
+| harvest | done | 3 |
+| filter | done | 55 |
+| compare | done | 0 |
+| escalate | done | 17 |
+| merge | done | 10 |
+| obvious | done | 16 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | done | 28 |
+| precision | done | 26 |
+| report | running |  |

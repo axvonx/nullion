@@ -1,0 +1,224 @@
+{
+ "matrix-factorization": [
+  {
+   "name": "LU decomposition",
+   "aliases": [
+    "LU factorization",
+    "Block LU decomposition"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cholesky decomposition",
+   "aliases": [
+    "Cholesky factorization"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "QR decomposition",
+   "aliases": [
+    "QR factorization"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "singular value decomposition",
+   "aliases": [
+    "SVD"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "eigendecomposition",
+   "aliases": [
+    "Eigendecomposition of a matrix",
+    "eigenvalue decomposition"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "non-negative matrix factorization",
+   "aliases": [
+    "NMF"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "polar decomposition",
+   "aliases": [
+    "polar factorization"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Schur decomposition",
+   "aliases": [
+    "Schur factorization"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Hessenberg reduction",
+   "aliases": [
+    "Hessenberg decomposition"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LDL decomposition",
+   "aliases": [
+    "LDL factorization",
+    "LDL^T factorization",
+    "LDLT factorization"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "truncated SVD",
+   "aliases": [
+    "truncated singular value decomposition",
+    "randomized SVD",
+    "block Krylov SVD"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "rank-revealing QR",
+   "aliases": [
+    "RRQR",
+    "RRQR factorization",
+    "rank-revealing QR decomposition"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "probabilistic matrix factorization",
+   "aliases": [
+    "PMF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SVD++",
+   "aliases": [
+    "svdplusplus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "alternating least squares",
+   "aliases": [
+    "ALS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "generalized singular value decomposition",
+   "aliases": [
+    "GSVD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Crout decomposition",
+   "aliases": [
+    "Crout matrix decomposition",
+    "Crout factorization"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jordan normal form",
+   "aliases": [
+    "Jordan canonical form"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Doolittle decomposition",
+   "aliases": [
+    "Doolittle factorization"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CS decomposition",
+   "aliases": [
+    "cosine-sine decomposition",
+    "CS factorization"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Takagi factorization",
+   "aliases": [
+    "Takagi decomposition"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Funk SVD",
+   "aliases": [
+    "Funk singular value decomposition",
+    "regularized SVD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RQ decomposition",
+   "aliases": [
+    "RQ factorization"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QL decomposition",
+   "aliases": [
+    "QL factorization"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CUR decomposition",
+   "aliases": [
+    "CUR matrix approximation",
+    "CUR factorization"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "interpolative decomposition",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "complete orthogonal decomposition",
+   "aliases": [
+    "COD",
+    "complete orthogonal factorization"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "rank factorization",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bidiagonal reduction",
+   "aliases": [
+    "bidiagonalization"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "two-dimensional singular-value decomposition",
+   "aliases": [
+    "2DSVD",
+    "two-dimensional SVD"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

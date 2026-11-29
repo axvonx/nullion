@@ -1,0 +1,378 @@
+{
+ "error-code": [
+  {
+   "name": "Parity bit",
+   "aliases": [
+    "parity",
+    "parity check"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Parity (mathematics): Parity bit",
+   "why": "textbook scheme everyone names first"
+  },
+  {
+   "name": "Hamming code",
+   "aliases": [
+    "Hamming(7,4)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Error detection category: Hamming code",
+   "why": "standard taught block code"
+  },
+  {
+   "name": "Reed-Solomon",
+   "aliases": [
+    "Reed–Solomon error correction",
+    "Reed-Solomon code"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia: Reed–Solomon error correction; aff3ct RS dir",
+   "why": "ubiquitous storage and broadcast code"
+  },
+  {
+   "name": "Berger code",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Error detection category: Berger code",
+   "why": "self-checking circuit code, known to specialists"
+  },
+  {
+   "name": "Golay code",
+   "aliases": [
+    "Binary Golay code"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia: Binary Golay code",
+   "why": "famous perfect code, Voyager telemetry"
+  },
+  {
+   "name": "Verhoeff algorithm",
+   "aliases": [
+    "Verhoeff check"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Checksum algorithms: Verhoeff algorithm",
+   "why": "decimal check digit, widely cited"
+  },
+  {
+   "name": "Damm algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Checksum algorithms: Damm algorithm",
+   "why": "quasigroup check digit scheme"
+  },
+  {
+   "name": "Luhn algorithm",
+   "aliases": [
+    "Luhn"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Checksum algorithms: Luhn algorithm",
+   "why": "credit card check digit everyone knows"
+  },
+  {
+   "name": "Luhn mod N algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Checksum algorithms: Luhn mod N algorithm",
+   "why": "generalised Luhn variant"
+  },
+  {
+   "name": "Cyclic redundancy check",
+   "aliases": [
+    "CRC"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Checksum algorithms: Cyclic redundancy check",
+   "why": "family name, widely used"
+  },
+  {
+   "name": "Adler-32",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Checksum algorithms: Adler-32",
+   "why": "zlib checksum, many programmers know"
+  },
+  {
+   "name": "BSD checksum",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Checksum algorithms: BSD checksum",
+   "why": "named Unix checksum"
+  },
+  {
+   "name": "Fletcher checksum",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Fletcher's checksum",
+   "why": "named checksum family"
+  },
+  {
+   "name": "Internet checksum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Checksum algorithms: Internet checksum",
+   "why": "RFC 1071 checksum, specialists know it"
+  },
+  {
+   "name": "SYSV checksum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Checksum algorithms: SYSV checksum",
+   "why": "old System V sum algorithm"
+  },
+  {
+   "name": "Cksum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Checksum algorithms: Cksum",
+   "why": "POSIX CRC algorithm, deep internals"
+  },
+  {
+   "name": "Longitudinal redundancy check",
+   "aliases": [
+    "LRC"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia: Longitudinal redundancy check",
+   "why": "named parity-column check scheme"
+  },
+  {
+   "name": "Transverse redundancy check",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Transverse redundancy check",
+   "why": "named row parity check"
+  },
+  {
+   "name": "Repetition code",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: Repetition code; aff3ct Repetition dir",
+   "why": "simplest error-correcting code"
+  },
+  {
+   "name": "Hadamard code",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Hadamard code",
+   "why": "named first-order Reed-Muller relative"
+  },
+  {
+   "name": "Reed–Muller code",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Reed–Muller code",
+   "why": "named block code family"
+  },
+  {
+   "name": "BCH code",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: BCH code; aff3ct BCH dir",
+   "why": "named cyclic code family"
+  },
+  {
+   "name": "Low-density parity-check code",
+   "aliases": [
+    "LDPC",
+    "LDPC code"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia: Low-density parity-check code; aff3ct LDPC dir",
+   "why": "modern capacity-approaching code"
+  },
+  {
+   "name": "Polar code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Polar code (coding theory); aff3ct Polar dir",
+   "why": "5G control channel code, deep"
+  },
+  {
+   "name": "Turbo code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Turbo code; aff3ct Turbo dir",
+   "why": "iterative code, deep internals"
+  },
+  {
+   "name": "Turbo product code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "aff3ct Module/Encoder: Turbo_product (dir name)",
+   "why": "named turbo variant"
+  },
+  {
+   "name": "Convolutional code",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Convolutional code; aff3ct Conv dir",
+   "why": "telecom staple, specialists know"
+  },
+  {
+   "name": "Constant-weight code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Constant-weight code",
+   "why": "code family for self-checking circuits"
+  },
+  {
+   "name": "Fountain code",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Fountain code",
+   "why": "rateless erasure code family"
+  },
+  {
+   "name": "Tornado code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Tornado code",
+   "why": "erasure code, deep internals"
+  },
+  {
+   "name": "Zigzag code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Zigzag code",
+   "why": "named LDPC-like construction"
+  },
+  {
+   "name": "Expander code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Expander code",
+   "why": "named graph-based code"
+  },
+  {
+   "name": "Repeat-accumulate code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Repeat-accumulate code; aff3ct RA dir",
+   "why": "named iterative code"
+  },
+  {
+   "name": "Hagelbarger code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Hagelbarger code",
+   "why": "1959 self-correcting code, obscure"
+  },
+  {
+   "name": "Preparata code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Preparata code",
+   "why": "nonlinear code, specialists only"
+  },
+  {
+   "name": "Delsarte–Goethals code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Delsarte–Goethals code",
+   "why": "nonlinear code family"
+  },
+  {
+   "name": "Justesen code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Justesen code",
+   "why": "concatenated code construction"
+  },
+  {
+   "name": "Alternant code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Alternant code",
+   "why": "generalised Goppa-style code"
+  },
+  {
+   "name": "Srivastava code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Srivastava code",
+   "why": "algebraic code, deep internals"
+  },
+  {
+   "name": "Long code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Long code (mathematics)",
+   "why": "hardness-of-approximation code"
+  },
+  {
+   "name": "Parvaresh–Vardy code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Parvaresh–Vardy code",
+   "why": "list-decodable code, theory only"
+  },
+  {
+   "name": "Folded Reed–Solomon code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Folded Reed–Solomon code",
+   "why": "list-decoding variant of RS"
+  },
+  {
+   "name": "Rank error-correcting code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Rank error-correcting code",
+   "why": "network coding code, specialists"
+  },
+  {
+   "name": "Cross-interleaved Reed–Solomon coding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Cross-interleaved Reed–Solomon coding",
+   "why": "CD error-correction scheme"
+  },
+  {
+   "name": "Locally decodable code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Locally decodable code",
+   "why": "theory code, deep"
+  },
+  {
+   "name": "Locally recoverable code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Locally recoverable code",
+   "why": "storage code, specialists"
+  },
+  {
+   "name": "Lexicographic code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Lexicographic code",
+   "why": "named constant-weight-style code"
+  },
+  {
+   "name": "Multidimensional parity-check code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Multidimensional parity-check code",
+   "why": "generalised parity code"
+  },
+  {
+   "name": "Coset code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "aff3ct Module/Encoder: Coset (dir name)",
+   "why": "named coded-modulation construction"
+  }
+ ],
+ "womm_candidates": [
+  "Verhoeff algorithm",
+  "Damm algorithm",
+  "Berger code"
+ ],
+ "bitflip_candidates": [
+  "Hagelbarger code",
+  "Long code",
+  "Preparata code"
+ ]
+}

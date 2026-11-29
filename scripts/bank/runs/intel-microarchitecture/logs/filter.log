@@ -1,0 +1,10 @@
+--- haiku call, 44s, exit 0, prompt 14295 chars, stdout 5374 chars
+dge": "race", "evidence": "Wikipedia: Tiger Lake", "why": "Willow Cove based generation"}, {"name": "Tremont", "aliases": [], "judge": "npe", "evidence": "Wikipedia: Tremont (microarchitecture)", "why": "Atom low-power core"}, {"name": "Westmere", "aliases": [], "judge": "leak", "evidence": "Wikipedia: Westmere (microarchitecture)", "why": "Named Nehalem shrink"}, {"name": "Whiskey Lake", "aliases": [], "judge": "race", "evidence": "Wikipedia: Whiskey Lake", "why": "Named Kaby Lake refresh"}, {"name": "Willow Cove", "aliases": [], "judge": "race", "evidence": "Wikipedia: Willow Cove", "why": "Tiger Lake core design"}, {"name": "Ice Lake", "aliases": [], "judge": "npe", "evidence": "Wikipedia: Ice Lake (microprocessor)", "why": "10nm Intel generation"}], "womm_candidates": [{"name": "Goldmont Plus", "evidence": "Wikipedia: Goldmont Plus", "why": "Obscure-sounding Atom refresh"}, {"name": "Cooper Lake", "evidence": "Wikipedia: Cooper Lake (microprocessor)", "why": "Obscure server refresh"}, {"name": "Whiskey Lake", "evidence": "Wikipedia: Whiskey Lake", "why": "Sounds niche, is a refresh"}], "bitflip_candidates": [{"name": "Larrabee", "evidence": "Wikipedia: Larrabee (microarchitecture)", "why": "Cancelled graphics-turned-many-core design"}, {"name": "Penryn", "evidence": "Wikipedia: Penryn (microarchitecture)", "why": "Rarely recalled 45nm Core"}, {"name": "Gracemont", "evidence": "Wikipedia: Gracemont (microarchitecture)", "why": "Efficiency core few name"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 56s, exit 0, prompt 7028 chars, stdout 228 chars
+[15:28:43] 33
+
+Not validated: I have no shell in this session, so I couldn't run the `python3 -I -c "import json;..."` check on either file. Both were written as hand-checked JSON, and the validation step still needs to be run.
+
+

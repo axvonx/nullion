@@ -1,0 +1,181 @@
+{
+ "linux-network-interface-type": [
+  {
+   "name": "ethernet",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ethernet interface (kernel, 18 hits)",
+   "why": "everyone names it first"
+  },
+  {
+   "name": "loopback",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "loopback interface (kernel and systemd, 5 hits)",
+   "why": "standard device everyone knows"
+  },
+  {
+   "name": "bridge",
+   "aliases": [
+    "linux bridge",
+    "ethernet bridge"
+   ],
+   "judge": "off-by-one",
+   "evidence": "linux bridge (kernel, 5); linux ethernet bridge (17)",
+   "why": "standard virtual switch"
+  },
+  {
+   "name": "bond",
+   "aliases": [
+    "bonding"
+   ],
+   "judge": "off-by-one",
+   "evidence": "bonding interface (kernel, 2 hits)",
+   "why": "common bonding driver device"
+  },
+  {
+   "name": "vlan",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "vlan interface (kernel, 12 hits)",
+   "why": "802.1Q, widely known"
+  },
+  {
+   "name": "team",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "team interface (kernel, 2 hits)",
+   "why": "teamd's device, less common"
+  },
+  {
+   "name": "veth",
+   "aliases": [
+    "veth pair"
+   ],
+   "judge": "npe",
+   "evidence": "veth pair (kernel, 3 hits)",
+   "why": "container pair, many know it"
+  },
+  {
+   "name": "wlan",
+   "aliases": [
+    "wifi"
+   ],
+   "judge": "npe",
+   "evidence": "wifi interface (kernel, 4 hits)",
+   "why": "wireless device, many know it"
+  },
+  {
+   "name": "ipvlan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ipvlan interface (systemd, 2 hits)",
+   "why": "less common container device"
+  },
+  {
+   "name": "vxlan",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "vxlan interface and vxlan tunnel (systemd, 2 and 3)",
+   "why": "common overlay tunnel"
+  },
+  {
+   "name": "gre",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gre tunnel (kernel, 10 hits)",
+   "why": "older tunnel, systems people know"
+  },
+  {
+   "name": "ipip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ipip tunnel (kernel, 5 hits)",
+   "why": "IPv4-in-IPv4, specialist knowledge"
+  },
+  {
+   "name": "sit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sit tunnel (systemd, 2 hits)",
+   "why": "6in4 tunnel, specialist knowledge"
+  },
+  {
+   "name": "ip6tnl",
+   "aliases": [
+    "ip6_tunnel"
+   ],
+   "judge": "race",
+   "evidence": "ip6_tunnel (kernel, 10 hits)",
+   "why": "IPv6 tunnel device, kernel specialists"
+  },
+  {
+   "name": "vrf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vrf interface (systemd, 2 hits)",
+   "why": "routing domain device, specialists"
+  },
+  {
+   "name": "wireguard",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "wireguard interface (systemd, 2 hits)",
+   "why": "well-known VPN device"
+  },
+  {
+   "name": "ppp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ppp interface (kernel, 4 hits)",
+   "why": "pppd's device, systems people know"
+  },
+  {
+   "name": "xfrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xfrm interface (systemd, 2 hits)",
+   "why": "IPsec interface, deep internals"
+  },
+  {
+   "name": "batman-adv",
+   "aliases": [
+    "batadv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "batman-adv interface (kernel, 3 hits)",
+   "why": "mesh soft-interface, deep internals"
+  },
+  {
+   "name": "lowpan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lowpan interface (kernel, 2 hits)",
+   "why": "6LoWPAN link, deep internals"
+  },
+  {
+   "name": "phonet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phonet interface (kernel, 3 hits)",
+   "why": "Nokia link layer, deep internals"
+  },
+  {
+   "name": "arcnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "arcnet interface (kernel, 2 hits)",
+   "why": "legacy token-passing link, deep cut"
+  }
+ ],
+ "womm_candidates": [
+  "ppp",
+  "ipip",
+  "vrf"
+ ],
+ "bitflip_candidates": [
+  "phonet",
+  "lowpan",
+  "arcnet"
+ ]
+}

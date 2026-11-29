@@ -1,0 +1,11 @@
+{
+ "elf-section": [
+  {"name": ".llvm_stackmaps", "aliases": [], "judge": "race", "evidence": "src/llvm: \"stackmap section\" (3)", "why": "LLVM stack map records section; named kind in LLVM's StackMaps"},
+  {"name": ".llvm_faultmaps", "aliases": [], "judge": "heisenbug", "evidence": "src/llvm: \"fault map section\" (2)", "why": "LLVM fault map records section; deep LLVM internals"},
+  {"name": ".stack_sizes", "aliases": [], "judge": "race", "evidence": "src/llvm: \"stack sizes section\" (2)", "why": "LLVM per-function stack sizes, read by kernel and stack-usage tooling"},
+  {"name": ".llvm.callgraph", "aliases": [], "judge": "heisenbug", "evidence": "src/llvm: \"call graph section\" (4)", "why": "LLVM call graph section; deep internals"},
+  {"name": ".ARM.attributes", "aliases": [], "judge": "race", "evidence": "src/llvm: \"arm attributes section\" (2)", "why": "ARM build attributes section, named in the ARM ABI and LLVM"},
+  {"name": ".linker-options", "aliases": [], "judge": "heisenbug", "evidence": "src/llvm: \"linker options section\" (2)", "why": "LLVM linker option strings section; obscure, deep internals"},
+  {"name": ".deplibs", "aliases": [], "judge": "heisenbug", "evidence": "src/llvm: \"dependent libraries section\" (2)", "why": "LLVM dependent library list section; deep internals"}
+ ]
+}

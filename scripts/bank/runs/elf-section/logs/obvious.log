@@ -1,0 +1,13 @@
+--- haiku call, 8s, exit 0, prompt 4855 chars, stdout 459 chars
+[15:22:14] [
+  {"name": ".got", "aliases": ["got", "GOT", "global offset table", "got section"], "tier": "npe"},
+  {"name": ".plt", "aliases": ["plt", "PLT", "procedure linkage table"], "tier": "npe"},
+  {"name": ".symtab", "aliases": ["symtab", "symbol table"], "tier": "npe"},
+  {"name": ".init_array", "aliases": ["init_array", "init array"], "tier": "npe"},
+  {"name": ".eh_frame", "aliases": ["eh_frame", "eh frame", "exception frame"], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py elf-section  [0s, exit 0]
+elf-section: 0 aliases, 5 new answers, 0 promoted from the Inbox
+

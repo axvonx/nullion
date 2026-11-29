@@ -1,0 +1,161 @@
+{
+ "id": "bootloader",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T21:38:18+00:00",
+   "seconds": 16,
+   "finished": "2026-11-28T21:38:34+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T21:38:34+00:00",
+   "seconds": 10,
+   "finished": "2026-11-28T21:38:44+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T21:38:44+00:00",
+   "seconds": 57,
+   "finished": "2026-11-28T21:39:41+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T21:39:41+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:39:41+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T21:39:41+00:00",
+   "seconds": 39,
+   "finished": "2026-11-28T21:40:20+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T21:40:20+00:00",
+   "seconds": 9,
+   "finished": "2026-11-28T21:40:30+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T21:40:30+00:00",
+   "seconds": 18,
+   "finished": "2026-11-28T21:40:47+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T21:42:53+00:00",
+   "seconds": 6,
+   "finished": "2026-11-28T21:42:59+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T21:42:59+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:42:59+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T21:42:59+00:00",
+   "seconds": 29,
+   "finished": "2026-11-28T21:43:28+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T21:43:28+00:00",
+   "seconds": 30,
+   "finished": "2026-11-28T21:43:58+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T21:43:58+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:43:58+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 31, pass B kept 20 of 266 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "11/11 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "58/58 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/bootloader-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "32/62 answers have a verified link (52%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "19/20 sampled answers are members (95%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/bootloader.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (PALO; barebox, Clover, Petitboot): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/bootloader.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 266,
+  "summary": "bootloader: 259 mined lines from 13 sources -> 1 batches in scripts/bank/mined/bootloader"
+ },
+ "filter": [
+  "batch-00.a: 31 kept",
+  "batch-00.b: 20 kept"
+ ],
+ "compare": "bootloader: 17 agreed, 16 disputed (48%) across 1 batches",
+ "escalate": "16 disputes -> 16 kept (0 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "PALO",
+  "womm": [
+   "barebox",
+   "Clover",
+   "Petitboot"
+  ]
+ },
+ "merge": "33 tiered answers, 0 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "bootloader: 12 aliases, 0 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 58,
+  "real": 58,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 2,
+  "report": "design/recall/bootloader-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "32/62 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 1}",
+  "5 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/bootloader.md"
+}

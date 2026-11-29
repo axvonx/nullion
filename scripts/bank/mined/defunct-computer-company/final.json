@@ -1,0 +1,3074 @@
+{
+ "defunct-computer-company": [
+  {
+   "name": "3Com",
+   "aliases": [
+    "3Com Corporation"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Adaptec",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Agere Systems",
+   "aliases": [
+    "Agere"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Altera",
+   "aliases": [
+    "Altera Corporation"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Applied Micro Circuits",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Aquantia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atheros Communications",
+   "aliases": [
+    "Atheros"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Brocade Communications Systems",
+   "aliases": [
+    "Brocade"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Calxeda",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cavium",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cortina Systems",
+   "aliases": [
+    "Cortina"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digital Equipment Corporation",
+   "aliases": [
+    "DEC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Emulex",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Freescale Semiconductor",
+   "aliases": [
+    "Freescale"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mellanox Technologies",
+   "aliases": [
+    "Mellanox"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Micrel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microsemi",
+   "aliases": [
+    "mscc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Myricom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "National Semiconductor",
+   "aliases": [
+    "natsemi"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "P.A. Semi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pensando Systems",
+   "aliases": [
+    "Pensando"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "QLogic",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Solarflare Communications",
+   "aliases": [
+    "Solarflare",
+    "sfc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Standard Microsystems",
+   "aliases": [
+    "SMSC",
+    "Standard Microsystems Corporation"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sun Microsystems",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Tundra Semiconductor",
+   "aliases": [
+    "Tundra"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xilinx",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Commodore",
+   "aliases": [
+    "Commodore International"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Compaq",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "NeXT",
+   "aliases": [
+    "NeXT Computer"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Osborne Computer Corporation",
+   "aliases": [
+    "Osborne Computer"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apollo Computer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Prime Computer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Mostek",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cyrix",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Data General",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AST Research",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Atari Corporation",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Burroughs Corporation",
+   "aliases": [
+    "American Arithmometer Company"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Acorn Computers",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Kaypro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sinclair Research",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Kendall Square Research",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thinking Machines Corporation",
+   "aliases": [
+    "Thinking Machines"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Control Data Corporation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Convex Computer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MasPar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chromatic Research",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sequent Computer Systems",
+   "aliases": [
+    "Sequent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SyQuest Technology",
+   "aliases": [
+    "SyQuest"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Conner Peripherals",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Micropolis Corporation",
+   "aliases": [
+    "Micropolis"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Priam Corporation",
+   "aliases": [
+    "Priam"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Everex Systems",
+   "aliases": [
+    "Everex"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Advanced Logic Research",
+   "aliases": [
+    "ALR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apricot Computers",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CompuAdd",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Maxtor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MiniScribe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Northgate Computer Systems",
+   "aliases": [
+    "Northgate"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Leading Edge Products",
+   "aliases": [
+    "Leading Edge"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Iomega",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dragon Data",
+   "aliases": [
+    "Dragon 32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Boca Research",
+   "aliases": [
+    "Boca"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fairchild Semiconductor",
+   "aliases": [
+    "Fairchild"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Eagle Computer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ferranti",
+   "aliases": [
+    "Ferranti Limited"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "3dfx Interactive",
+   "aliases": [
+    "3dfx"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "3Dlabs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "3PAR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Actel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ARK Logic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ad Lib",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Advanced Gravis",
+   "aliases": [
+    "Gravis"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ageia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alliant Computer Systems",
+   "aliases": [
+    "Alliant"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Alpha Microsystems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Altos Computer Systems",
+   "aliases": [
+    "Altos"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amdek",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "American Microsystems",
+   "aliases": [
+    "AMI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Appian Graphics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ArtX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Areal Technology",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atasi Corporation",
+   "aliases": [
+    "Atasi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Atmel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Aureal Semiconductor",
+   "aliases": [
+    "Aureal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Auspex Systems",
+   "aliases": [
+    "Auspex"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BFG Technologies",
+   "aliases": [
+    "BFG"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bondwell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Brooktree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Caustic Graphics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Celerity Computing",
+   "aliases": [
+    "Celerity"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chips and Technologies",
+   "aliases": [
+    "C&T"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cipher Data Products",
+   "aliases": [
+    "Cipher"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cobalt Networks",
+   "aliases": [
+    "Cobalt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Compellent Technologies",
+   "aliases": [
+    "Compellent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Computer Automation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computer Consoles, Inc.",
+   "aliases": [
+    "CCI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computervision",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Comtal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Convergent Technologies",
+   "aliases": [
+    "Convergent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Corvus Systems",
+   "aliases": [
+    "Corvus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cromemco",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crystal Semiconductor",
+   "aliases": [
+    "Crystal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cybiko",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cydrome",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Daisy Systems",
+   "aliases": [
+    "Daisy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Datapoint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dataproducts",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Datasaab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Diablo Data Systems",
+   "aliases": [
+    "Diablo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dolch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dysan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electrologica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elektronorgtechnica",
+   "aliases": [
+    "Elorg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elliott Brothers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elxsi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Encore Computer",
+   "aliases": [
+    "Encore"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Engineering Research Associates",
+   "aliases": [
+    "ERA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ensoniq",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EqualLogic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exabyte Corporation",
+   "aliases": [
+    "Exabyte"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Exar Corporation",
+   "aliases": [
+    "Exar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Excelan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Floating Point Systems",
+   "aliases": [
+    "FPS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Foonly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Fortune Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Four-Phase Systems",
+   "aliases": [
+    "Four-Phase"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fusion-io",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GEC Computers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harris Computer Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hazeltine Corporation",
+   "aliases": [
+    "Hazeltine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Heathkit",
+   "aliases": [
+    "Heath Company"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Heurikon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMLAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Icera",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Interdata",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Computers Limited",
+   "aliases": [
+    "ICL",
+    "International Computers and Tabulators",
+    "ICT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Intertec Data Systems",
+   "aliases": [
+    "Intertec"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intrinsity",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kombinat Mikroelektronik Erfurt",
+   "aliases": [
+    "KME"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LSI Logic",
+   "aliases": [
+    "LSI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Librascope",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Linear Technology",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MASSCOMP",
+   "aliases": [
+    "Massachusetts Computer Corporation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MOS Technology",
+   "aliases": [
+    "MOS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Magnuson Computer Systems",
+   "aliases": [
+    "Magnuson"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Media Vision",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Meiko Scientific",
+   "aliases": [
+    "Meiko"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Memotech",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Metaphor Computer Systems",
+   "aliases": [
+    "Metaphor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Metheus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microdata Corporation",
+   "aliases": [
+    "Microdata"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MiniStor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Modcomp",
+   "aliases": [
+    "Modular Computer Systems"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mohawk Data Sciences",
+   "aliases": [
+    "Mohawk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monolithic Memories",
+   "aliases": [
+    "MMI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Multiflow",
+   "aliases": [
+    "Multiflow Computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NBI Incorporated",
+   "aliases": [
+    "NBI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NCUBE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NexGen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Netezza",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NetLogic Microsystems",
+   "aliases": [
+    "NetLogic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Newisys",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nixdorf Computer",
+   "aliases": [
+    "Nixdorf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "North Star Computers",
+   "aliases": [
+    "North Star"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Number Nine Visual Technology",
+   "aliases": [
+    "Number Nine"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OPTi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Oak Technology",
+   "aliases": [
+    "Oak"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ohio Scientific",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Onyx Systems",
+   "aliases": [
+    "Onyx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orchid Technology",
+   "aliases": [
+    "Orchid"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Otrona",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMC-Sierra",
+   "aliases": [
+    "PMC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paradise Systems",
+   "aliases": [
+    "Paradise"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pertec",
+   "aliases": [
+    "Pertec Computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pillar Data Systems",
+   "aliases": [
+    "Pillar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Plexus Computers",
+   "aliases": [
+    "Plexus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Power Computing Corporation",
+   "aliases": [
+    "Power Computing"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Processor Technology",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Psystar Corporation",
+   "aliases": [
+    "Psystar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pyramid Technology",
+   "aliases": [
+    "Pyramid"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Qimonda",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quantex Microsystems",
+   "aliases": [
+    "Quantex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quantum Effect Devices",
+   "aliases": [
+    "QED"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qume",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RMI Corporation",
+   "aliases": [
+    "RMI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Radius Inc.",
+   "aliases": [
+    "Radius"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ramtek Corporation",
+   "aliases": [
+    "Ramtek"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Real3D",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Regnecentralen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Remington Rand",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Reveal Computer Products",
+   "aliases": [
+    "Reveal"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rexon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ridge Computers",
+   "aliases": [
+    "Ridge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rise Technology",
+   "aliases": [
+    "Rise"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rodime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ross Technology",
+   "aliases": [
+    "Ross"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STB Systems",
+   "aliases": [
+    "STB"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sage Computer Technology",
+   "aliases": [
+    "Sage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SandCraft",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SeaMicro",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Seattle Computer Products",
+   "aliases": [
+    "SCP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shiva Corporation",
+   "aliases": [
+    "Shiva"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shugart Associates",
+   "aliases": [
+    "Shugart"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Signetics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Slim Devices",
+   "aliases": [
+    "Squeezebox"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Solbourne Computer",
+   "aliases": [
+    "Solbourne"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spectravideo",
+   "aliases": [
+    "SVI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sperry Corporation",
+   "aliases": [
+    "Sperry"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stardent Inc.",
+   "aliases": [
+    "Stardent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StorageTek",
+   "aliases": [
+    "Storage Technology Corporation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stream Processors, Inc.",
+   "aliases": [
+    "Stream Processors"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Supertek Computers",
+   "aliases": [
+    "Supertek"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sycor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symbolics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Synertek",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Syntrex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Systems Engineering Laboratories",
+   "aliases": [
+    "SEL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Systime Computers",
+   "aliases": [
+    "Systime"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tandon Corporation",
+   "aliases": [
+    "Tandon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tangerine Computer Systems",
+   "aliases": [
+    "Tangerine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Technical Design Labs",
+   "aliases": [
+    "TDL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tecmar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TeleVideo",
+   "aliases": [
+    "TeleVideo Systems"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tera Computer Company",
+   "aliases": [
+    "Tera"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Terak Corporation",
+   "aliases": [
+    "Terak"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transmeta",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Trident Microsystems",
+   "aliases": [
+    "Trident"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Trilogy Systems",
+   "aliases": [
+    "Trilogy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Truevision",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tseng Labs",
+   "aliases": [
+    "Tseng"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tulip Computers",
+   "aliases": [
+    "Tulip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VEB Robotron",
+   "aliases": [
+    "Robotron"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VLSI Technology",
+   "aliases": [
+    "VLSI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Varian Data Machines",
+   "aliases": [
+    "Varian"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vector General",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vector Graphic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Viatron",
+   "aliases": [
+    "Viatron Computer Systems"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Violin Memory",
+   "aliases": [
+    "Violin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wang Laboratories",
+   "aliases": [
+    "Wang"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zeos",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Zenith Data Systems",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Amiga Corporation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Escom AG",
+   "aliases": [
+    "Escom"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dallas Semiconductor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cypress Semiconductor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xircom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Xybernaut",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Weitek",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vitesse Semiconductor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VoodooPC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Philips Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oxford Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Powerventure Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visual Technology, Inc.",
+   "aliases": [
+    "Visual Technology"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vivante Corporation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Volterra Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Votrax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wangco",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Whitechapel Computer Works",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WiQuest Communications",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wicat Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wilocity",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wizcom Technologies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xebec Corporation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xetec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Z Corporation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zebra Imaging",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zeda Computers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zonbu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zoran Corporation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ZyMOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APF Electronics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Currah",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Individual Computers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jupiter Cantab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kempston Micro Electronics",
+   "aliases": [
+    "Kempston"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Miles Gordon Technology",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Willow Peripherals",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EZchip Semiconductor",
+   "aliases": [
+    "EZchip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silicon Graphics",
+   "aliases": [
+    "SGI"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Seeq Technology",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amdahl Corporation",
+   "aliases": [
+    "Amdahl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cray",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ATI Technologies",
+   "aliases": [
+    "ATI"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MITS",
+   "aliases": [
+    "Micro Instrumentation and Telemetry Systems"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Archive Corporation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elonex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mouse Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EMC Corporation",
+   "aliases": [
+    "EMC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Palm, Inc.",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MPC Corporation",
+   "aliases": [
+    "MPC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Drobo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Adage, Inc.",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Agámi Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alfaskop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ambra Computer Corporation",
+   "aliases": [
+    "Ambra"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ambric",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ampro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Anderson Jacobson",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Anelex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Anobit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Applied Digital Data Systems",
+   "aliases": [
+    "ADDS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Applied Magnetics Corporation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Applied Micro Circuits Corporation",
+   "aliases": [
+    "AMCC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Appro",
+   "aliases": [
+    "Appro International"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AuthenTec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Autonetics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Basic/Four",
+   "aliases": [
+    "Basic Four"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Benson-Lehner Corporation",
+   "aliases": [
+    "Benson-Lehner"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BiiN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bipolar Integrated Technology",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "British Tabulating Machine Company",
+   "aliases": [
+    "BTM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bunker Ramo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CARDCO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPT Corporation",
+   "aliases": [
+    "CPT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Calcomp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Canesta",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Centronics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Century Data Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Certance",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cherrypal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chumby",
+   "aliases": [
+    "Chumby Industries"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compugraphic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computer Control Company",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computer Memories, Inc.",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Concurrent Computer Corporation",
+   "aliases": [
+    "Concurrent Computer"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Covox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DTK Computer",
+   "aliases": [
+    "DTK"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Datacube Inc.",
+   "aliases": [
+    "Datacube"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DayStar Digital",
+   "aliases": [
+    "DayStar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Decision Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Distributed Processing Technology",
+   "aliases": [
+    "DPT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dot Hill Systems",
+   "aliases": [
+    "Dot Hill"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ESL Incorporated",
+   "aliases": [
+    "ESL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ETA Systems",
+   "aliases": [
+    "ETA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eckert–Mauchly Computer Corporation",
+   "aliases": [
+    "EMCC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eldorado Electrodata",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Associates",
+   "aliases": [
+    "EAI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elephant Memory Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "English Electric",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Equinox Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exidy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Exponential Technology",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eye-Fi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Faroudja",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FingerWorks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fujitsu Siemens Computers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Future Domain",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GENICOM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "General Automation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "General Instrument",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genisco Technology",
+   "aliases": [
+    "Genisco"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Global Village Communication",
+   "aliases": [
+    "Global Village"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Goodyear Aerospace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GoldStar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grid Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Great Valley Products",
+   "aliases": [
+    "GVP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HAL Computer Systems",
+   "aliases": [
+    "HAL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HandEra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Handspring, Inc.",
+   "aliases": [
+    "Handspring"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hifn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Humane Inc.",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IM Flash Technologies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InPhase Technologies",
+   "aliases": [
+    "InPhase"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Indilinx",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Information International, Inc.",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Informer Computer Terminals",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InteGraphics Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "International Rectifier",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Intégral Peripherals",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IoSafe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kienzle Computer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Laser Magnetic Storage International",
+   "aliases": [
+    "LMSI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Leap Motion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lee Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lexra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LogAbax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Luxor AB",
+   "aliases": [
+    "Luxor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M-Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Magnum Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Maxim Integrated",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Maynard Electronics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MicroUnity",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Micronics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mindspeed Technologies",
+   "aliases": [
+    "Mindspeed"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Miracle Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MoSys",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Motion Computing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mountain Computer",
+   "aliases": [
+    "Mountain Hardware"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Movidius",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neoware",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Norsk Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Novint Technologies",
+   "aliases": [
+    "Novint"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OCZ",
+   "aliases": [
+    "OCZ Technology"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OQO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OnStream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "One Per Desk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orange Micro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PLX Technology",
+   "aliases": [
+    "PLX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PSC Inc.",
+   "aliases": [
+    "PSC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pano Logic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parallan Computer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parallax Graphics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pencept",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Perceptive Pixel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Percom",
+   "aliases": [
+    "Percom Data"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Periphere Computer Systeme",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phantom Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Phase5",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pinnacle Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pixel Qi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plus Development",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PolyMorphic Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PortalPlayer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Powers-Samas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PrairieTek",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Procom Technology",
+   "aliases": [
+    "Procom"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Prológica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prometheus Products",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Proview International Holdings",
+   "aliases": [
+    "Proview"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quadrics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RLX Technologies",
+   "aliases": [
+    "RLX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ralink",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reeves Instrument Corporation",
+   "aliases": [
+    "Reeves Instrument"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S3 Graphics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SMT Goupil",
+   "aliases": [
+    "Goupil"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SWTPC",
+   "aliases": [
+    "Southwest Technical Products"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SandForce",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SiRF",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SigmaTel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silicon Image",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Silicon Optix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Siliconix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Simtek Corporation",
+   "aliases": [
+    "Simtek"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sirius Systems Technology",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Soyo Group",
+   "aliases": [
+    "Soyo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spansion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spider Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SunRiver Data Systems",
+   "aliases": [
+    "SunRiver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Supra Corporation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Symbios Logic",
+   "aliases": [
+    "Symbios"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System Industries",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tabula, Inc.",
+   "aliases": [
+    "Tabula"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tadpole Computer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tandem Computers",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tandy Corporation",
+   "aliases": [
+    "Tandy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Teletype Corporation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Digital Group",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Three Rivers Computer Corporation",
+   "aliases": [
+    "Three Rivers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tilera",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TriGem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ubicom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VM Labs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VPL Research",
+   "aliases": [
+    "VPL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vadem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Video Seven",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cabletron Systems",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bay Networks",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nortel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Timex Sinclair",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Inmos",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Rendition",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Scientific Data Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hayes Microcomputer Products",
+   "aliases": [
+    "Hayes"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hercules Computer Technology",
+   "aliases": [
+    "Hercules"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Genoa Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "E-mu Systems",
+   "aliases": [
+    "E-mu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Integrated Device Technology",
+   "aliases": [
+    "IDT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mylex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BusLogic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chipcom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Enterasys Networks",
+   "aliases": [
+    "Enterasys"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FORE Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cascade Communications",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ascend Communications",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Network Computing Devices",
+   "aliases": [
+    "NCD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Digital Communications Associates",
+   "aliases": [
+    "DCA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RCA Corporation",
+   "aliases": [
+    "RCA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hybricon Corporation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cumana",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Colorado Memory Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Burr-Brown Corporation",
+   "aliases": [
+    "Burr-Brown"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C-Cube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lantiq",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PictureTel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kalpana, Inc.",
+   "aliases": [
+    "Kalpana"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Madge Networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gandalf Technologies",
+   "aliases": [
+    "Gandalf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Penril",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telebit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Proteon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ungermann-Bass",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SynOptics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Newbridge Networks",
+   "aliases": [
+    "Newbridge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Foundry Networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Redback Networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Riverstone Networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Force10",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alteon WebSystems",
+   "aliases": [
+    "Alteon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silver Peak Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Starent Networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Barefoot Networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Avocent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nimble Storage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NextIO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Texas Memory Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Storage Dimensions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Practical Peripherals",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Advanced Digital Information Corporation",
+   "aliases": [
+    "ADIC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wyse",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Be Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Virident Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Whiptail Technologies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xplore Technologies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eyetech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "LanSlide Gaming PCs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Tiki Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UltraCade Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Wellfleet Communications",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xedex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xsigo Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xylogics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xyplex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Creative Micro Designs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Element 14",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "defunct-computer-company": [
+   "computer",
+   "processor",
+   "disk drive",
+   "graphics"
+  ]
+ }
+}

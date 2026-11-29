@@ -1,0 +1,165 @@
+{
+ "id": "error-code",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-28T21:40:13+00:00",
+   "seconds": 50,
+   "finished": "2026-11-28T21:41:03+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-28T21:41:03+00:00",
+   "seconds": 12,
+   "finished": "2026-11-28T21:41:16+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-28T21:41:16+00:00",
+   "seconds": 102,
+   "finished": "2026-11-28T21:42:58+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-28T21:42:58+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:42:58+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-28T21:42:58+00:00",
+   "seconds": 46,
+   "finished": "2026-11-28T21:43:44+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-28T21:43:44+00:00",
+   "seconds": 11,
+   "finished": "2026-11-28T21:43:55+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-28T21:43:55+00:00",
+   "seconds": 21,
+   "finished": "2026-11-28T21:44:15+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-28T21:45:58+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:45:58+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-28T21:45:58+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:45:58+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-28T21:45:58+00:00",
+   "seconds": 31,
+   "finished": "2026-11-28T21:46:30+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-28T21:46:30+00:00",
+   "seconds": 25,
+   "finished": "2026-11-28T21:46:55+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-28T21:46:55+00:00",
+   "seconds": 0,
+   "finished": "2026-11-28T21:46:55+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 61, pass B kept 55 of 2373 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "19/19 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/error-code-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "52/87 answers have a verified link (60%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 19/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/error-code.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Hagelbarger code; Verhoeff algorithm, Damm algorithm, Fountain code): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/error-code.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 3,
+  "lines": 2373,
+  "summary": "error-code: 2363 mined lines from 13 sources -> 3 batches in scripts/bank/mined/error-code"
+ },
+ "filter": [
+  "batch-00.a: 54 kept",
+  "batch-00.b: 49 kept",
+  "batch-01.a: 6 kept",
+  "batch-01.b: 5 kept",
+  "batch-02.a: 1 kept",
+  "batch-02.b: 1 kept"
+ ],
+ "compare": "error-code: 52 agreed, 11 disputed (17%) across 3 batches",
+ "escalate": "11 disputes -> 11 kept (1 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "Hagelbarger code",
+  "womm": [
+   "Verhoeff algorithm",
+   "Damm algorithm",
+   "Fountain code"
+  ]
+ },
+ "merge": "57 tiered answers, 2 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "error-code: 27 aliases, 0 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 60,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/error-code-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "52/87 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 3}",
+  "0 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/error-code.md"
+}

@@ -1,0 +1,215 @@
+{
+ "programming-paradigm": [
+  {
+   "name": "Functional programming",
+   "aliases": [
+    "Purely functional programming"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Object-oriented programming",
+   "aliases": [
+    "OOP",
+    "Object-oriented"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Imperative programming",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Procedural programming",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Declarative programming",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Structured programming",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Logic programming",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Constraint programming",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Functional logic programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Concurrent logic programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Concurrent constraint logic programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Probabilistic logic programming",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inductive programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dataflow programming",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Flow-based programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Reactive programming",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Array programming",
+   "aliases": [
+    "Array-oriented"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Stack-oriented programming",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Aspect-oriented programming",
+   "aliases": [
+    "Aspect-oriented"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Generic programming",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Multi-stage programming",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Event-driven programming",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Prototype-based programming",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Literate programming",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Language-oriented programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Macroprogramming",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multitier programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Process-oriented programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Subject-oriented programming",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Feature-oriented programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Role-oriented programming",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Automata-based programming",
+   "aliases": [
+    "Automata-based programming (Shalyto's approach)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Choreographic programming",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Set theoretic programming",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symbolic programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Differentiable programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Probabilistic programming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nondeterministic programming",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quantum programming",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Concurrent object-oriented programming",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

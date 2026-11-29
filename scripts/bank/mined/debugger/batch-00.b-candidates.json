@@ -1,0 +1,176 @@
+{
+ "debugger": [
+  {
+   "name": "gdb",
+   "aliases": [
+    "gdb-multiarch"
+   ],
+   "judge": "off-by-one",
+   "evidence": "gdb (Repology altsisyphus, Debuggers category)",
+   "why": "source-level debugger, GNU"
+  },
+  {
+   "name": "ddd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ddd (Repology opensuse_leap_15_5, Debuggers)",
+   "why": "graphical front end with own name"
+  },
+  {
+   "name": "Firebug",
+   "aliases": [
+    "firefox-firebug"
+   ],
+   "judge": "npe",
+   "evidence": "firefox-firebug (Repology altsisyphus, Debuggers)",
+   "why": "web debugger with own name"
+  },
+  {
+   "name": "rr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rr (Repology altsisyphus, Debuggers)",
+   "why": "record-and-replay debugger"
+  },
+  {
+   "name": "cgdb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cgdb (Repology altsisyphus, Debuggers)",
+   "why": "curses front end with own name"
+  },
+  {
+   "name": "gede",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gede (Repology altsisyphus, Debuggers)",
+   "why": "Emacs front end for gdb"
+  },
+  {
+   "name": "gef",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gef (Repology altsisyphus, Debuggers)",
+   "why": "named gdb extension"
+  },
+  {
+   "name": "pwndbg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pwndbg (Repology liguros dev-debug)",
+   "why": "named gdb extension"
+  },
+  {
+   "name": "peda",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "peda (Repology liguros dev-debug)",
+   "why": "named gdb extension"
+  },
+  {
+   "name": "gdb-dashboard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-debug/gdb-dashboard (Repology liguros)",
+   "why": "named gdb extension"
+  },
+  {
+   "name": "kdbg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "kdbg (Repology opensuse_leap_15_5, liguros)",
+   "why": "KDE front end for gdb"
+  },
+  {
+   "name": "nemiver",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nemiver (Repology opensuse_leap_15_5, Debuggers)",
+   "why": "GNOME debugger with own name"
+  },
+  {
+   "name": "gdbgui",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-debug/gdbgui (Repology liguros)",
+   "why": "browser front end for gdb"
+  },
+  {
+   "name": "PuDB",
+   "aliases": [
+    "python-pudb"
+   ],
+   "judge": "leak",
+   "evidence": "python-pudb (Repology opensuse_leap_15_5, Debuggers)",
+   "why": "console Python debugger, own name"
+  },
+  {
+   "name": "drgn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "drgn (Repology altsisyphus, Debuggers)",
+   "why": "programmable kernel debugger"
+  },
+  {
+   "name": "RenderDoc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "renderdoc (Repology altsisyphus, Debuggers)",
+   "why": "graphics debugger with own name"
+  },
+  {
+   "name": "BugStalker",
+   "aliases": [
+    "bugstalker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bugstalker (Repology altsisyphus, Debuggers)",
+   "why": "Rust-based Linux debugger"
+  },
+  {
+   "name": "edb-debugger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "edb-debugger (Repology altsisyphus, Debuggers)",
+   "why": "x86 Linux debugger, own name"
+  },
+  {
+   "name": "pyclewn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pyclewn (Repology altsisyphus, Debuggers)",
+   "why": "Vim front end for gdb"
+  },
+  {
+   "name": "seer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "seer (Repology altsisyphus, Debuggers)",
+   "why": "Python GUI front end for gdb"
+  },
+  {
+   "name": "ugdb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-debug/ugdb (Repology liguros)",
+   "why": "UI front end for gdb"
+  },
+  {
+   "name": "lldb-mi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-debug/lldb-mi (Repology liguros)",
+   "why": "machine-interface front end for lldb"
+  }
+ ],
+ "womm_candidates": [
+  "pwndbg",
+  "peda",
+  "drgn"
+ ],
+ "bitflip_candidates": [
+  "pyclewn",
+  "ugdb",
+  "BugStalker"
+ ]
+}

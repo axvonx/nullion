@@ -1,0 +1,269 @@
+{
+ "intel-microarchitecture": [
+  {
+   "name": "Alder Lake",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Alder Lake",
+   "why": "Recent Core line codename"
+  },
+  {
+   "name": "Bonnell",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Bonnell (microarchitecture)",
+   "why": "Early Atom core"
+  },
+  {
+   "name": "Broadwell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Broadwell (microarchitecture)",
+   "why": "Die-shrink Core generation"
+  },
+  {
+   "name": "Cannon Lake",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Cannon Lake (microprocessor)",
+   "why": "Documented Intel 10nm design"
+  },
+  {
+   "name": "Cascade Lake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Cascade Lake",
+   "why": "Named Skylake server refresh"
+  },
+  {
+   "name": "Coffee Lake",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Coffee Lake",
+   "why": "Named Skylake refresh"
+  },
+  {
+   "name": "Comet Lake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Comet Lake",
+   "why": "Named Skylake refresh"
+  },
+  {
+   "name": "Cooper Lake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Cooper Lake (microprocessor)",
+   "why": "Server Cooper Lake design"
+  },
+  {
+   "name": "Golden Cove",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Golden Cove",
+   "why": "Alder Lake performance core"
+  },
+  {
+   "name": "Goldmont",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Goldmont",
+   "why": "Atom line core"
+  },
+  {
+   "name": "Goldmont Plus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Goldmont Plus",
+   "why": "Named Goldmont refresh"
+  },
+  {
+   "name": "Gracemont",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Gracemont (microarchitecture)",
+   "why": "Efficiency core design"
+  },
+  {
+   "name": "Haswell",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: Haswell (microarchitecture); bank Inbox",
+   "why": "Famous Core generation"
+  },
+  {
+   "name": "Ivy Bridge",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Ivy Bridge (microarchitecture)",
+   "why": "Known 22nm Core generation"
+  },
+  {
+   "name": "Kaby Lake",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Kaby Lake",
+   "why": "Named Skylake refresh"
+  },
+  {
+   "name": "Larrabee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Larrabee (microarchitecture)",
+   "why": "Cancelled documented many-core design"
+  },
+  {
+   "name": "Lion Cove",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Lion Cove",
+   "why": "Current performance core"
+  },
+  {
+   "name": "Nehalem",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: Nehalem (microarchitecture)",
+   "why": "Core i7 generation"
+  },
+  {
+   "name": "NetBurst",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: NetBurst; bank Inbox Netburst",
+   "why": "Pentium 4 microarchitecture"
+  },
+  {
+   "name": "Nova Lake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Nova Lake (microprocessor)",
+   "why": "Announced Intel core codename"
+  },
+  {
+   "name": "P6",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: P6 (microarchitecture)",
+   "why": "Pentium Pro family design"
+  },
+  {
+   "name": "Panther Lake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Panther Lake (microprocessor)",
+   "why": "Recent Intel codename"
+  },
+  {
+   "name": "Penryn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Penryn (microarchitecture)",
+   "why": "45nm Core generation"
+  },
+  {
+   "name": "Sandy Bridge",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: Sandy Bridge; bank Inbox",
+   "why": "Famous Core generation"
+  },
+  {
+   "name": "Silvermont",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Silvermont; bank Inbox",
+   "why": "Atom low-power core"
+  },
+  {
+   "name": "Skylake",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: Skylake (microarchitecture); bank Inbox",
+   "why": "Famous Core generation"
+  },
+  {
+   "name": "Sunny Cove",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Sunny Cove (microarchitecture)",
+   "why": "Ice Lake core design"
+  },
+  {
+   "name": "Tiger Lake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Tiger Lake",
+   "why": "Willow Cove based generation"
+  },
+  {
+   "name": "Tremont",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Tremont (microarchitecture)",
+   "why": "Atom low-power core"
+  },
+  {
+   "name": "Westmere",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Westmere (microarchitecture)",
+   "why": "Named Nehalem shrink"
+  },
+  {
+   "name": "Whiskey Lake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Whiskey Lake",
+   "why": "Named Kaby Lake refresh"
+  },
+  {
+   "name": "Willow Cove",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Willow Cove",
+   "why": "Tiger Lake core design"
+  },
+  {
+   "name": "Ice Lake",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Ice Lake (microprocessor)",
+   "why": "10nm Intel generation"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Goldmont Plus",
+   "evidence": "Wikipedia: Goldmont Plus",
+   "why": "Obscure-sounding Atom refresh"
+  },
+  {
+   "name": "Cooper Lake",
+   "evidence": "Wikipedia: Cooper Lake (microprocessor)",
+   "why": "Obscure server refresh"
+  },
+  {
+   "name": "Whiskey Lake",
+   "evidence": "Wikipedia: Whiskey Lake",
+   "why": "Sounds niche, is a refresh"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Larrabee",
+   "evidence": "Wikipedia: Larrabee (microarchitecture)",
+   "why": "Cancelled graphics-turned-many-core design"
+  },
+  {
+   "name": "Penryn",
+   "evidence": "Wikipedia: Penryn (microarchitecture)",
+   "why": "Rarely recalled 45nm Core"
+  },
+  {
+   "name": "Gracemont",
+   "evidence": "Wikipedia: Gracemont (microarchitecture)",
+   "why": "Efficiency core few name"
+  }
+ ]
+}

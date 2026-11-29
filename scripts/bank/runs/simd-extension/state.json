@@ -1,0 +1,76 @@
+{
+ "id": "simd-extension",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T02:16:04+00:00",
+   "seconds": 21,
+   "finished": "2026-11-29T02:16:25+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T02:16:25+00:00",
+   "seconds": 18,
+   "finished": "2026-11-29T02:16:43+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T02:16:43+00:00",
+   "seconds": 120,
+   "finished": "2026-11-29T02:18:44+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T02:18:44+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T02:18:44+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T02:18:44+00:00",
+   "seconds": 27,
+   "finished": "2026-11-29T02:19:11+00:00"
+  },
+  "merge": {
+   "status": "failed",
+   "started": "2026-11-29T02:19:11+00:00",
+   "seconds": 1,
+   "error": "`npm run bank:index` exited 1: ns-Traub\" already appears at bank/data-graphics-algorithms/numerical-root-finding-method.md:11\n ❯ enforce src/core/enforce.ts:3:20\n      1| /** Invariant check. A violation is a bug: throw loudly, never limp on…\n      2| export function enforce(cond: unknown, msg: string): asserts cond {\n      3|   if (!cond) throw new Error(`invariant violated: ${msg}`);\n       |                    ^\n      4| }\n      5|\n ❯ claim src/data/bank-format.ts:122:5\n ❯ parseBankFile src/data/bank-format.ts:152:49\n ❯ src/data/bank-index.test.ts:12:46\n ❯ src/data/bank-index.test.ts:12:27\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 3, pass B kept 2 of 1606 harvested lines"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/simd-extension.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 2,
+  "lines": 1606,
+  "summary": "simd-extension: 1587 mined lines from 21 sources -> 2 batches in scripts/bank/mined/simd-extension"
+ },
+ "filter": [
+  "batch-00.a: 3 kept",
+  "batch-00.b: 2 kept",
+  "batch-01.a: 0 kept",
+  "batch-01.b: 0 kept"
+ ],
+ "compare": "simd-extension: 0 agreed, 5 disputed (100%) across 2 batches",
+ "escalate": "5 disputes -> 5 kept (1 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "Extended MMX",
+  "womm": [
+   "MDMX",
+   "XOP",
+   "3DNow!"
+  ]
+ }
+}

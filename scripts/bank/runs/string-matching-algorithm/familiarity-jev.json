@@ -1,0 +1,222 @@
+{
+ "Rabin-Karp": {
+  "score": 2.83,
+  "confidence": 0.52
+ },
+ "Aho-Corasick": {
+  "score": 1.96,
+  "confidence": 0.66
+ },
+ "Boyer-Moore": {
+  "score": 4.04,
+  "confidence": 0.45
+ },
+ "Knuth-Morris-Pratt": {
+  "score": 3.93,
+  "confidence": 0.4
+ },
+ "Shift-And": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "Z-algorithm": {
+  "score": 1.51,
+  "confidence": 0.69
+ },
+ "Quick Search": {
+  "score": 1.32,
+  "confidence": 0.74
+ },
+ "Wu-Manber": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "Galil-Seiferas": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "Commentz-Walter": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "Raita": {
+  "score": 1.68,
+  "confidence": 0.5
+ },
+ "Levenshtein automaton": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Shift-Or": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "Myers' bit-vector algorithm": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "Burrows-Wheeler search": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Landau-Vishkin": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "Wu-Manber k-errors": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Bitap with errors": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Manber-Myers": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "Morris-Pratt": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "Tuned Boyer-Moore": {
+  "score": 1.44,
+  "confidence": 0.61
+ },
+ "Alpha-skip search": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Hash-q": {
+  "score": 1.83,
+  "confidence": 0.47
+ },
+ "Reverse Factor": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "DC3": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "SA-IS": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Apostolico-Giancarlo": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "FM-index": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "Ukkonen": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "BNDM": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Galil-Seiferas algorithm": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "Backward DAWG Matching": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "McCreight": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Failure function": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "Turbo-BM": {
+  "score": 0.9,
+  "confidence": 0.67
+ },
+ "Multiple Shift-And": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "Franek-Jennings-Smyth": {
+  "score": 1.3,
+  "confidence": 0.33
+ },
+ "Backward Oracle Matching": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Chang-Lawler": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "Berry-Ravindran": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "Set Horspool": {
+  "score": 1.13,
+  "confidence": 0.68
+ },
+ "Set Backward Oracle Matching": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Forward DAWG Matching": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "SBNDM": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "BNDMq": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Cole-Hariharan": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "Amir-Lewenstein-Porat": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Galil-Giancarlo": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Galil-Park": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Weiner's algorithm": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "Farach's algorithm": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Larsson-Sadakane": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Colussi": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Turbo Reverse Colussi": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "Hancart": {
+  "score": 1.72,
+  "confidence": 0.42
+ }
+}

@@ -1,0 +1,102 @@
+[
+ {
+  "name": ".debug_abbrev",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": ".debug_frame",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": ".debug_info",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": ".hash",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": ".note.gnu.property",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": ".rodata.str1.1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": ".ctors",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": ".llvm.callgraph",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": ".gnu_debugaltlink",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": ".ARM.attributes",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": ".rel.plt",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": ".debug_line",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": ".init.text",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": ".gcc_except_table",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": ".dynstr",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": ".interp",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": ".rel.dyn",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": ".strtab",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": ".tm_clone_table",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": ".rela.text",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

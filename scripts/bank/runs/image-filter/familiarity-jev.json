@@ -1,0 +1,246 @@
+{
+ "Sobel operator": {
+  "score": 2.41,
+  "confidence": 0.64
+ },
+ "Sepia": {
+  "score": 5.33,
+  "confidence": 0.58
+ },
+ "Bilinear": {
+  "score": 2.41,
+  "confidence": 0.5
+ },
+ "Bicubic": {
+  "score": 2.43,
+  "confidence": 0.53
+ },
+ "Nearest-neighbour": {
+  "score": 2.65,
+  "confidence": 0.52
+ },
+ "Gaussian blur": {
+  "score": 4.35,
+  "confidence": 0.53
+ },
+ "Median filter": {
+  "score": 2.92,
+  "confidence": 0.48
+ },
+ "Histogram equalization": {
+  "score": 2.26,
+  "confidence": 0.66
+ },
+ "Gabor filter": {
+  "score": 1.46,
+  "confidence": 0.66
+ },
+ "Emboss": {
+  "score": 3.6,
+  "confidence": 0.16
+ },
+ "Motion blur": {
+  "score": 3.78,
+  "confidence": 0.3
+ },
+ "Pixelate": {
+  "score": 4.87,
+  "confidence": 0.5
+ },
+ "Vignette": {
+  "score": 3.46,
+  "confidence": 0.24
+ },
+ "Mosaic": {
+  "score": 3.64,
+  "confidence": 0.13
+ },
+ "Posterise": {
+  "score": 2.69,
+  "confidence": 0.49
+ },
+ "Gamma correction": {
+  "score": 2.17,
+  "confidence": 0.6
+ },
+ "Prewitt": {
+  "score": 1.36,
+  "confidence": 0.71
+ },
+ "Lanczos": {
+  "score": 1.6,
+  "confidence": 0.61
+ },
+ "Floyd-Steinberg": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "Morphological closing": {
+  "score": 1.13,
+  "confidence": 0.74
+ },
+ "Canny edge detector": {
+  "score": 3.11,
+  "confidence": 0.41
+ },
+ "Unsharp mask": {
+  "score": 2.06,
+  "confidence": 0.64
+ },
+ "Box blur": {
+  "score": 3.18,
+  "confidence": 0.37
+ },
+ "Laplacian operator": {
+  "score": 2.06,
+  "confidence": 0.66
+ },
+ "Scharr operator": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Catmull-Rom": {
+  "score": 1.19,
+  "confidence": 0.67
+ },
+ "Erosion": {
+  "score": 1.72,
+  "confidence": 0.58
+ },
+ "Dilation": {
+  "score": 1.82,
+  "confidence": 0.53
+ },
+ "Solarise": {
+  "score": 2.14,
+  "confidence": 0.58
+ },
+ "Mean filter": {
+  "score": 2.61,
+  "confidence": 0.54
+ },
+ "Oil paint": {
+  "score": 2.98,
+  "confidence": 0.42
+ },
+ "Bayer ordered dithering": {
+  "score": 0.76,
+  "confidence": 0.73
+ },
+ "Kuwahara filter": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "Butterworth filter": {
+  "score": 1.85,
+  "confidence": 0.5
+ },
+ "CLAHE": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "Laplacian of Gaussian": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "Atkinson dithering": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "Top-hat transform": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "Morphological gradient": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "Morphological opening": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "feGaussianBlur": {
+  "score": 1.35,
+  "confidence": 0.64
+ },
+ "Difference of Gaussians": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "Mitchell-Netravali": {
+  "score": 0.8,
+  "confidence": 0.61
+ },
+ "xBR": {
+  "score": 1.17,
+  "confidence": 0.69
+ },
+ "Stucki": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ "Burkes dithering": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "BlurPool": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "DexiNed": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "non-local means": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "anisotropic diffusion": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "domain transform filter": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "Roberts cross": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "Marr-Hildreth": {
+  "score": 1.01,
+  "confidence": 0.73
+ },
+ "Kirsch operator": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "hq2x": {
+  "score": 0.77,
+  "confidence": 0.73
+ },
+ "Scale2x": {
+  "score": 1.05,
+  "confidence": 0.73
+ },
+ "EPX": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "Jarvis-Judice-Ninke": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "Riemersma dithering": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Multi-scale Retinex": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "feColorMatrix": {
+  "score": 1.23,
+  "confidence": 0.73
+ }
+}

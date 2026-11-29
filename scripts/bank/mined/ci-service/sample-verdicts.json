@@ -1,0 +1,102 @@
+{
+ "CircleCI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hosted CI service, named in the scope's sub-kinds and examples. Off-by-one matches the scope example."
+ },
+ "TeamCity": {
+  "member": true,
+  "tier_ok": true,
+  "why": "JetBrains self-hosted CI server, named in the scope. Null pointer exception matches the scope example."
+ },
+ "Travis CI": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Hosted CI service, named in the scope. The scope example puts Travis CI at off-by-one, so the Null pointer exception tier is too deep. The alias 'Travis' is a usable short form."
+ },
+ "Dagger": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Programmable CI/CD engine, which fits the scope's pipeline and workflow engines sub-kind. Race condition is a reasonable specialist tier."
+ },
+ "Appcircle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mobile CI/CD platform, which fits the scope's mobile and app CI sub-kind. Race condition suits a specialist name."
+ },
+ "GitLab CI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A CI feature called by its own product name, which the scope counts. Off-by-one matches the scope example. The alias 'GitLab CI/CD' is a variant of the same product name."
+ },
+ "Concourse": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Pipeline-based CI system, named in the scope. The scope example puts Concourse at race condition, so Heisenbug is too deep."
+ },
+ "Apache Continuum": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical Apache continuous integration server, which the scope includes as a historical CI server. Heisenbug is plausible for an obscure historical system."
+ },
+ "Laminar": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Self-hosted CI system, named in the scope. Race condition matches the scope example."
+ },
+ "Bitbucket Pipelines": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bitbucket's CI feature under its own product name, which the scope counts. Null pointer exception matches the scope example. The alias 'Bitbucket Pipeline' is an inflection, but 'Bitbucket CI' is a generic label for the platform's CI and should not be kept as an alias."
+ },
+ "buddybuild": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mobile CI service, now defunct, which the scope's historical and mobile CI categories cover. Race condition is a specialist tier."
+ },
+ "Taskcluster": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mozilla's task-cluster CI and build-farm system, which the scope covers under gating and build-farm systems. Race condition is a specialist tier."
+ },
+ "Gitea Actions": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CI feature under Gitea's own product name, which the scope counts under platform-built CI. Heisenbug is deep but plausible for a niche forge feature."
+ },
+ "Tekton": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kubernetes-native CI pipeline framework, named in the scope. Race condition matches the scope example."
+ },
+ "Bamboo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Atlassian self-hosted CI server, named in the scope. Null pointer exception matches the scope example."
+ },
+ "Solano CI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hosted CI service, now defunct, which the scope's historical CI servers cover. Heisenbug is plausible for an obscure, discontinued service."
+ },
+ "Heroku CI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cloud CI feature under its own product name, which the scope lists under cloud build services. Race condition is a reasonable tier for a niche feature."
+ },
+ "Zuul": {
+  "member": true,
+  "tier_ok": true,
+  "why": "OpenStack gating and CI system, named in the scope. Heisenbug matches the scope example."
+ },
+ "Azure Pipelines": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft's CI and CD service under its own product name, named in the scope. Null pointer exception matches the scope example. 'Azure DevOps Pipelines' is the product's former name and is a valid alias."
+ },
+ "AppVeyor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hosted CI service for Windows builds, named in the scope's mobile and app CI sub-kind. Memory leak matches the scope example."
+ }
+}

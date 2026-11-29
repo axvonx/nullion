@@ -1,0 +1,553 @@
+[
+ {
+  "name": "LU decomposition",
+  "aliases": [
+   "LU",
+   "LU factorization",
+   "LU factorisation"
+  ],
+  "sub_kind": "triangular",
+  "depth": "common"
+ },
+ {
+  "name": "Cholesky decomposition",
+  "aliases": [
+   "Cholesky",
+   "Cholesky factorization",
+   "Cholesky factorisation"
+  ],
+  "sub_kind": "triangular",
+  "depth": "common"
+ },
+ {
+  "name": "QR decomposition",
+  "aliases": [
+   "QR",
+   "QR factorization",
+   "QR factorisation"
+  ],
+  "sub_kind": "orthogonal",
+  "depth": "common"
+ },
+ {
+  "name": "Singular value decomposition",
+  "aliases": [
+   "SVD",
+   "singular value factorization"
+  ],
+  "sub_kind": "singular value family",
+  "depth": "common"
+ },
+ {
+  "name": "Eigendecomposition",
+  "aliases": [
+   "eigen decomposition",
+   "eigenvalue decomposition",
+   "diagonalization",
+   "spectral decomposition"
+  ],
+  "sub_kind": "spectral",
+  "depth": "common"
+ },
+ {
+  "name": "Non-negative matrix factorization",
+  "aliases": [
+   "NMF",
+   "nonnegative matrix factorization"
+  ],
+  "sub_kind": "learned low-rank factorizations",
+  "depth": "common"
+ },
+ {
+  "name": "Polar decomposition",
+  "aliases": [
+   "polar factorization",
+   "polar form"
+  ],
+  "sub_kind": "polar and reduction forms",
+  "depth": "common"
+ },
+ {
+  "name": "Schur decomposition",
+  "aliases": [
+   "Schur form",
+   "Schur factorization"
+  ],
+  "sub_kind": "spectral",
+  "depth": "common"
+ },
+ {
+  "name": "Hessenberg decomposition",
+  "aliases": [
+   "Hessenberg form",
+   "Hessenberg reduction"
+  ],
+  "sub_kind": "polar and reduction forms",
+  "depth": "common"
+ },
+ {
+  "name": "Jordan normal form",
+  "aliases": [
+   "Jordan form",
+   "Jordan canonical form",
+   "JNF"
+  ],
+  "sub_kind": "spectral",
+  "depth": "common"
+ },
+ {
+  "name": "LDL decomposition",
+  "aliases": [
+   "LDLT",
+   "LDL^T",
+   "LDLᵀ",
+   "LDL factorization"
+  ],
+  "sub_kind": "triangular",
+  "depth": "common"
+ },
+ {
+  "name": "Truncated SVD",
+  "aliases": [
+   "truncated singular value decomposition",
+   "rank-k SVD",
+   "low-rank SVD"
+  ],
+  "sub_kind": "singular value family",
+  "depth": "common"
+ },
+ {
+  "name": "Alternating least squares",
+  "aliases": [
+   "ALS"
+  ],
+  "sub_kind": "learned low-rank factorizations",
+  "depth": "common"
+ },
+ {
+  "name": "Householder QR",
+  "aliases": [
+   "Householder QR decomposition",
+   "Householder QR factorization"
+  ],
+  "sub_kind": "orthogonal",
+  "depth": "common"
+ },
+ {
+  "name": "Crout decomposition",
+  "aliases": [
+   "Crout LU",
+   "Crout factorization"
+  ],
+  "sub_kind": "triangular",
+  "depth": "mid"
+ },
+ {
+  "name": "Doolittle decomposition",
+  "aliases": [
+   "Doolittle LU",
+   "Doolittle factorization"
+  ],
+  "sub_kind": "triangular",
+  "depth": "mid"
+ },
+ {
+  "name": "Rank-revealing QR",
+  "aliases": [
+   "RRQR",
+   "QR with column pivoting",
+   "pivoted QR"
+  ],
+  "sub_kind": "orthogonal",
+  "depth": "mid"
+ },
+ {
+  "name": "Bunch-Kaufman factorization",
+  "aliases": [
+   "Bunch–Kaufman",
+   "Bunch Kaufman",
+   "Bunch-Kaufman decomposition"
+  ],
+  "sub_kind": "pivoted symmetric forms",
+  "depth": "mid"
+ },
+ {
+  "name": "Golub-Kahan bidiagonalization",
+  "aliases": [
+   "bidiagonal reduction",
+   "bidiagonalization",
+   "Golub-Kahan bidiagonal form"
+  ],
+  "sub_kind": "polar and reduction forms",
+  "depth": "mid"
+ },
+ {
+  "name": "LDU decomposition",
+  "aliases": [
+   "LDU factorization",
+   "LDU"
+  ],
+  "sub_kind": "triangular",
+  "depth": "mid"
+ },
+ {
+  "name": "LUP decomposition",
+  "aliases": [
+   "LUP",
+   "PLU decomposition",
+   "PLU",
+   "LU with partial pivoting"
+  ],
+  "sub_kind": "triangular",
+  "depth": "mid"
+ },
+ {
+  "name": "Pivoted Cholesky decomposition",
+  "aliases": [
+   "pivoted Cholesky",
+   "Cholesky with pivoting"
+  ],
+  "sub_kind": "triangular",
+  "depth": "mid"
+ },
+ {
+  "name": "RQ decomposition",
+  "aliases": [
+   "RQ factorization",
+   "RQ"
+  ],
+  "sub_kind": "orthogonal",
+  "depth": "mid"
+ },
+ {
+  "name": "QL decomposition",
+  "aliases": [
+   "QL factorization",
+   "QL"
+  ],
+  "sub_kind": "orthogonal",
+  "depth": "mid"
+ },
+ {
+  "name": "Takagi factorization",
+  "aliases": [
+   "Takagi decomposition",
+   "Autonne-Takagi factorization"
+  ],
+  "sub_kind": "spectral",
+  "depth": "mid"
+ },
+ {
+  "name": "CS decomposition",
+  "aliases": [
+   "cosine-sine decomposition",
+   "CSD",
+   "CS factorization"
+  ],
+  "sub_kind": "singular value family",
+  "depth": "mid"
+ },
+ {
+  "name": "Generalized singular value decomposition",
+  "aliases": [
+   "GSVD",
+   "generalized SVD"
+  ],
+  "sub_kind": "singular value family",
+  "depth": "mid"
+ },
+ {
+  "name": "SVD++",
+  "aliases": [
+   "SVD plus plus",
+   "SVD++ factorization"
+  ],
+  "sub_kind": "learned low-rank factorizations",
+  "depth": "mid"
+ },
+ {
+  "name": "Funk SVD",
+  "aliases": [
+   "Funk-SVD",
+   "FunkSVD"
+  ],
+  "sub_kind": "learned low-rank factorizations",
+  "depth": "mid"
+ },
+ {
+  "name": "Probabilistic matrix factorization",
+  "aliases": [
+   "PMF",
+   "probabilistic MF"
+  ],
+  "sub_kind": "learned low-rank factorizations",
+  "depth": "mid"
+ },
+ {
+  "name": "Arnoldi decomposition",
+  "aliases": [
+   "Arnoldi factorization",
+   "Arnoldi"
+  ],
+  "sub_kind": "polar and reduction forms",
+  "depth": "mid"
+ },
+ {
+  "name": "Lanczos decomposition",
+  "aliases": [
+   "Lanczos factorization",
+   "Lanczos tridiagonalization"
+  ],
+  "sub_kind": "polar and reduction forms",
+  "depth": "mid"
+ },
+ {
+  "name": "Tridiagonal reduction",
+  "aliases": [
+   "tridiagonal decomposition",
+   "Householder tridiagonalization"
+  ],
+  "sub_kind": "polar and reduction forms",
+  "depth": "mid"
+ },
+ {
+  "name": "Block LU decomposition",
+  "aliases": [
+   "block LU factorization"
+  ],
+  "sub_kind": "triangular",
+  "depth": "mid"
+ },
+ {
+  "name": "Complex Schur decomposition",
+  "aliases": [
+   "complex Schur form"
+  ],
+  "sub_kind": "spectral",
+  "depth": "mid"
+ },
+ {
+  "name": "Bunch-Parlett factorization",
+  "aliases": [
+   "Bunch-Parlett",
+   "Bunch Parlett"
+  ],
+  "sub_kind": "pivoted symmetric forms",
+  "depth": "deep"
+ },
+ {
+  "name": "Aasen factorization",
+  "aliases": [
+   "Aasen's factorization",
+   "LTLT",
+   "Aasen LTLT"
+  ],
+  "sub_kind": "pivoted symmetric forms",
+  "depth": "deep"
+ },
+ {
+  "name": "Parlett-Reid factorization",
+  "aliases": [
+   "Parlett-Reid",
+   "Parlett Reid"
+  ],
+  "sub_kind": "triangular",
+  "depth": "deep"
+ },
+ {
+  "name": "UTV decomposition",
+  "aliases": [
+   "UTV factorization"
+  ],
+  "sub_kind": "orthogonal",
+  "depth": "deep"
+ },
+ {
+  "name": "Weyr canonical form",
+  "aliases": [
+   "Weyr form",
+   "Weyr normal form"
+  ],
+  "sub_kind": "spectral",
+  "depth": "deep"
+ },
+ {
+  "name": "Lanczos bidiagonalization",
+  "aliases": [
+   "Lanczos bidiagonal"
+  ],
+  "sub_kind": "polar and reduction forms",
+  "depth": "deep"
+ },
+ {
+  "name": "Bayesian probabilistic matrix factorization",
+  "aliases": [
+   "BPMF",
+   "Bayesian PMF"
+  ],
+  "sub_kind": "learned low-rank factorizations",
+  "depth": "deep"
+ },
+ {
+  "name": "Semi-NMF",
+  "aliases": [
+   "semi non-negative matrix factorization",
+   "semi-NMF"
+  ],
+  "sub_kind": "learned low-rank factorizations",
+  "depth": "deep"
+ },
+ {
+  "name": "Convex NMF",
+  "aliases": [
+   "convex non-negative matrix factorization",
+   "convex-NMF"
+  ],
+  "sub_kind": "learned low-rank factorizations",
+  "depth": "deep"
+ },
+ {
+  "name": "Hierarchical alternating least squares",
+  "aliases": [
+   "HALS",
+   "hierarchical ALS"
+  ],
+  "sub_kind": "learned low-rank factorizations",
+  "depth": "deep"
+ },
+ {
+  "name": "Orthogonal NMF",
+  "aliases": [
+   "orthogonal non-negative matrix factorization",
+   "orthogonal NMF"
+  ],
+  "sub_kind": "learned low-rank factorizations",
+  "depth": "deep"
+ },
+ {
+  "name": "Sparse NMF",
+  "aliases": [
+   "sparse non-negative matrix factorization",
+   "sparse NMF"
+  ],
+  "sub_kind": "learned low-rank factorizations",
+  "depth": "deep"
+ },
+ {
+  "name": "CUR decomposition",
+  "aliases": [
+   "CUR matrix decomposition",
+   "CUR"
+  ],
+  "sub_kind": "learned low-rank factorizations",
+  "depth": "deep"
+ },
+ {
+  "name": "Interpolative decomposition",
+  "aliases": [
+   "column interpolative decomposition",
+   "ID",
+   "interpolative factorization"
+  ],
+  "sub_kind": "learned low-rank factorizations",
+  "depth": "deep"
+ },
+ {
+  "name": "LQ decomposition",
+  "aliases": [
+   "LQ factorization",
+   "LQ"
+  ],
+  "sub_kind": "orthogonal",
+  "depth": "deep"
+ },
+ {
+  "name": "Modified Cholesky decomposition",
+  "aliases": [
+   "modified Cholesky factorization"
+  ],
+  "sub_kind": "triangular",
+  "depth": "deep"
+ },
+ {
+  "name": "Incomplete LU factorization",
+  "aliases": [
+   "incomplete LU",
+   "ILU",
+   "ILU factorization"
+  ],
+  "sub_kind": "triangular",
+  "depth": "deep"
+ },
+ {
+  "name": "Incomplete Cholesky factorization",
+  "aliases": [
+   "incomplete Cholesky",
+   "IC"
+  ],
+  "sub_kind": "triangular",
+  "depth": "deep"
+ },
+ {
+  "name": "Rank-revealing LU factorization",
+  "aliases": [
+   "RRLU",
+   "rank-revealing LU"
+  ],
+  "sub_kind": "triangular",
+  "depth": "deep"
+ },
+ {
+  "name": "Hessenberg-triangular reduction",
+  "aliases": [
+   "Hessenberg-triangular form",
+   "HT reduction"
+  ],
+  "sub_kind": "polar and reduction forms",
+  "depth": "deep"
+ },
+ {
+  "name": "Complete orthogonal decomposition",
+  "aliases": [
+   "COD",
+   "complete orthogonal factorization"
+  ],
+  "sub_kind": "orthogonal",
+  "depth": "deep"
+ },
+ {
+  "name": "Jordan-Chevalley decomposition",
+  "aliases": [
+   "Jordan–Chevalley",
+   "semisimple-nilpotent decomposition"
+  ],
+  "sub_kind": "spectral",
+  "depth": "deep"
+ },
+ {
+  "name": "Quotient singular value decomposition",
+  "aliases": [
+   "QSVD",
+   "quotient SVD"
+  ],
+  "sub_kind": "singular value family",
+  "depth": "deep"
+ },
+ {
+  "name": "Real Schur decomposition",
+  "aliases": [
+   "real Schur form",
+   "quasi-triangular Schur form"
+  ],
+  "sub_kind": "spectral",
+  "depth": "deep"
+ },
+ {
+  "name": "Block Cholesky decomposition",
+  "aliases": [
+   "block Cholesky factorization"
+  ],
+  "sub_kind": "triangular",
+  "depth": "deep"
+ }
+]

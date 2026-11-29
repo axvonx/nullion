@@ -1,0 +1,64 @@
+{
+ "repology": [
+  {
+   "repo": "opensuse_leap_15_6",
+   "category": "Development/Tools/Version Control"
+  }
+ ],
+ "wiki": [
+  "Category:Version control systems",
+  "Category:Proprietary version control systems",
+  "Category:Distributed version control systems",
+  "Category:Concurrent Versions System"
+ ],
+ "heads": [
+  "version control system",
+  "revision control system"
+ ],
+ "trees": [
+  "kernel",
+  "src/freebsd",
+  "src/illumos-gate",
+  "src/llvm",
+  "src/cpython",
+  "src/rust"
+ ],
+ "covers": {
+  "centralised": [
+   "Category:Version control systems",
+   "Category:Proprietary version control systems",
+   "opensuse_leap_15_6/Development/Tools/Version Control"
+  ],
+  "distributed": [
+   "Category:Distributed version control systems",
+   "opensuse_leap_15_6/Development/Tools/Version Control"
+  ],
+  "patch-theory": [
+   "Category:Version control systems",
+   "opensuse_leap_15_6/Development/Tools/Version Control"
+  ],
+  "file-level revision control": [
+   "Category:Version control systems",
+   "src/illumos-gate",
+   "src/freebsd",
+   "kernel"
+  ],
+  "change-set and stacked workflow": [
+   "Category:Version control systems",
+   "opensuse_leap_15_6/Development/Tools/Version Control"
+  ],
+  "change and configuration management": [
+   "Category:Version control systems",
+   "opensuse_leap_15_6/Development/Tools/Version Control"
+  ],
+  "historical and proprietary": [
+   "Category:Proprietary version control systems",
+   "Category:Version control systems"
+  ]
+ },
+ "context": [
+  "version control",
+  "revision control",
+  "source control"
+ ]
+}

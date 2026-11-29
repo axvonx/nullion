@@ -1,0 +1,1358 @@
+## source: kernel (head nouns: code, checksum, CRC, parity, check digit)
+   715  error code
+   290  source code
+   201  negative error code
+   147  generic error code
+   142  kernel code
+   125  return code
+    61  status code
+    56  common code
+    49  driver code
+    48  following code
+    40  xfs_has_crc
+    39  c code
+    39  ip6_checksum
+    39  u8 code
+    38  core code
+    37  example code
+    30  errno code
+    30  generic code
+    30  userspace code
+    29  handling code
+    29  abort_code
+    27  exit code
+    26  skb_checksum
+    26  int code
+    25  architecture code
+    24  support code
+    24  based code
+    24  event code
+    23  initialization code
+    22  setup code
+    22  common error code
+    21  entry code
+    21  platform code
+    20  arch code
+    20  negative errno code
+    20  result code
+    20  current code
+    20  kernel source code
+    19  u32 crc
+    19  assembly code
+    19  management code
+    19  contains code
+    19  si_code
+    18  bad checksum
+    17  above code
+    17  abort code
+    17  udp checksum
+    17  header checksum
+    17  following error code
+    17  write code
+    17  existing code
+    16  lines code
+    16  piece code
+    16  old code
+    16  action_code
+    16  command code
+    16  recovery code
+    15  init code
+    15  data_crc
+    15  reason code
+    15  icmp6_code
+    15  add code
+    15  original code
+    15  calling code
+    14  but code
+    14  error_code
+    14  bad crc
+    14  reason_code
+    14  see code
+    14  node_crc
+    14  space code
+    14  possible error code
+    13  exit_code
+    13  dead code
+    13  quota code
+    13  into code
+    13  hdr_crc
+    13  about code
+    12  level code
+    12  open code
+    12  bit code
+    12  type code
+    12  format code
+    12  operation code
+    12  executable code
+    12  bpf code
+    12  internal code
+    12  user code
+    12  filesystem code
+    12  repair code
+    12  sample code
+    11  module code
+    11  cleanup code
+    11  control code
+    11  NETIF_F_SCTP_CRC
+    11  most code
+    11  debugging code
+    11  request code
+    11  start_code
+    11  end_code
+    11  writeback code
+    11  user space code
+    11  uint32_t crc
+    10  return crc
+    10  icmp_code
+    10  err_code
+    10  lookup code
+    10  library code
+    10  line code
+    10  check crc
+    10  rust code
+    10  walking code
+    10  reading code
+    10  since code
+    10  used code
+    10  boot code
+     9  tcp checksum
+     9  ip checksum
+     9  linux code
+     9  check code
+     9  verify checksum
+     9  key code
+     9  timer code
+     9  failure code
+     9  node crc
+     9  character code
+     9  family code
+     9  different code
+     9  checking code
+     9  update code
+     9  file implements code
+     9  implements code
+     9  s_checksum
+     9  contain code
+     9  amount code
+     9  architecture-specific code
+     9  at code
+     9  writing code
+     8  data checksum
+     8  arch-specific code
+     8  generate code
+     8  client code
+     8  check checksum
+     8  networking code
+     8  test code
+     8  filter code
+     8  compute checksum
+     8  ee_code
+     8  better code
+     8  calculate checksum
+     8  pseudo code
+     8  make code
+     8  version code
+     8  authentication code
+     8  start code
+     8  four character code
+     8  function code
+     8  huffman code
+     8  debug code
+     8  read code
+     8  additional code
+     8  resume code
+     8  xfs_dinode_calc_crc
+     8  allocation code
+     8  header crc
+     8  pieces code
+     8  what code
+     8  review code
+     8  tx checksum
+     7  u16 crc
+     7  hardware checksum
+     7  update checksum
+     7  icmp code
+     7  data crc
+     7  execute code
+     7  possible code
+     7  u32 checksum
+     7  failed checksum
+     7  const int code
+     7  accounting code
+     7  parsing code
+     7  completion code
+     7  ioctl code
+     7  name_crc
+     7  data parity
+     7  below code
+     7  layer code
+     7  interrupt code
+     7  error return code
+     7  simple code
+     7  legacy code
+     7  are code
+     7  dependent code
+     7  record repair code
+     7  normal code
+     7  generated code
+     7  simplify code
+     7  hash code
+     7  system code
+     7  executing code
+     7  related code
+     7  machine code
+     7  baseclass_code
+     7  subclass_code
+     7  progif_code
+     7  einval error code
+     6  built-in code
+     6  calculate crc
+     6  checking crc
+     6  option code
+     6  user level code
+     6  partial checksum
+     6  packet checksum
+     6  return_code
+     6  how code
+     6  matching code
+     6  nf_ip_checksum
+     6  sysctl_checksum
+     6  length checksum
+     6  status_code
+     6  response code
+     6  precompute checksum
+     6  special code
+     6  class code
+     6  mode code
+     6  special error code
+     6  bus code
+     6  identification code
+     6  return error code
+     6  length code
+     6  fourcc code
+     6  swap code
+     6  reclaim code
+     6  regions code
+     6  mount code
+     6  logging code
+     6  replay code
+     6  device code
+     6  invalid checksum
+     6  nfs status code
+     6  main code
+     6  metadata checksum
+     6  complex code
+     6  journaling code
+     6  call_abort_code
+     6  where code
+     6  whose code
+     6  boilerplate code
+     6  bios code
+     6  linux kernel code
+     6  board setup code
+     6  supported family code
+     5  incomplete code
+     5  op code
+     5  nfs code
+     5  validate checksum
+     5  socket option code
+     5  recalculate checksum
+     5  return checksum
+     5  inner checksum
+     5  unsigned int code
+     5  nf_ip6_checksum
+     5  verifying checksum
+     5  bother verifying checksum
+     5  independent code
+     5  case code
+     5  up code
+     5  generating code
+     5  previous code
+     5  encoded error code
+     5  compatibility code
+     5  cause code
+     5  error handling code
+     5  action code
+     5  send code
+     5  crc32 checksum
+     5  user mode code
+     5  media bus code
+     5  instruction code
+     5  runtime code
+     5  vendor code
+     5  block checksum
+     5  output code
+     5  out code
+     5  instrumented code
+     5  zstd_get_error_code
+     5  shared code
+     5  scheduler code
+     5  error reporting code
+     5  reporting code
+     5  kasan code
+     5  group_exit_code
+     5  separate code
+     5  prevent code
+     5  invalid crc
+     5  directory code
+     5  xfs_btree_agblock_calc_crc
+     5  xfs_btree_agblock_verify_crc
+     5  mapping code
+     5  backref walking code
+     5  relocation code
+     5  superblock checksum
+     5  fixup code
+     5  bit checksum
+     5  symlink handling code
+     5  no_chk_data_crc
+     5  scanning code
+     5  affs_fix_checksum
+     5  locking code
+     5  utf-16 code
+     5  switch code
+     5  long code
+     5  low-level code
+     5  pi code
+     5  run code
+     5  bits code
+     5  hard code
+     5  aml code
+     5  affected code
+     5  untrusted code
+     5  scan code
+     5  within code
+     5  sections code
+     5  change code
+     5  handler code
+     5  default code
+     5  acpi code
+     5  getting code
+     5  adding code
+     5  application code
+     5  inserts code
+     4  compute crc
+     4  returns error code
+     4  table code
+     4  valid checksum
+     4  remote checksum
+     4  receive checksum
+     4  various code
+     4  enable code
+     4  interface code
+     4  icmpv6_code
+     4  nft_reject_icmp_code
+     4  nft_reject_icmpv6_code
+     4  u16 code
+     4  support checksum
+     4  keep code
+     4  earlier code
+     4  nf_checksum
+     4  rpc code
+     4  l4 checksum
+     4  zero checksum
+     4  non-zero error code
+     4  fl4_icmp_code
+     4  simplifies code
+     4  tracing code
+     4  fl6_icmp_code
+     4  changing code
+     4  otherwise error code
+     4  netlink code
+     4  u8 checksum
+     4  later code
+     4  much code
+     4  processing code
+     4  x86 code
+     4  protocol code
+     4  about checksum
+     4  add checksum
+     4  program return code
+     4  linux error code
+     4  product code
+     4  net code
+     4  jited code
+     4  ensure code
+     4  odd parity
+     4  alias_checksum
+     4  pixel code
+     4  range code
+     4  calculated crc
+     4  correction code
+     4  error correction code
+     4  emulation code
+     4  block code
+     4  compression code
+     4  decompression code
+     4  lots code
+     4  load code
+     4  hotplug code
+     4  buggy code
+     4  readahead code
+     4  duplicated code
+     4  fix code
+     4  migration code
+     4  memory management code
+     4  fault code
+     4  mm code
+     4  blocks code
+     4  machine check code
+     4  inline assembly code
+     4  signal code
+     4  h_crc
+     4  shutdown code
+     4  magic code
+     4  commit code
+     4  hook code
+     4  skip crc
+     4  scrub code
+     4  xfs_btree_fsblock_calc_crc
+     4  xfs_btree_fsblock_verify_crc
+     4  btree code
+     4  compiled code
+     4  extra code
+     4  reservation code
+     4  balancing code
+     4  unknown error code
+     4  region code
+     4  negative return code
+     4  makes code
+     4  JBD2_FEATURE_COMPAT_CHECKSUM
+     4  bg_checksum
+     4  t_checksum
+     4  filesystem journaling code
+     4  reduce code
+     4  file system code
+     4  tagChecksum
+     4  udf_tag_checksum
+     4  descCRC
+     4  returning error code
+     4  name crc
+     4  ecc code
+     4  buffer code
+     4  further code
+     4  suspend code
+     4  trampoline code
+     4  malicious code
+     4  nmi code
+     4  means code
+     4  simpler code
+     4  cpuset code
+     4  subsequent code
+     4  ntp code
+     4  little code
+     4  critical code
+     4  break code
+     4  device driver code
+     4  through code
+     4  understand code
+     4  message authentication code
+     4  bit crc
+     4  latest code
+     4  bad code
+     4  redundant code
+     4  program code
+     4  build code
+     4  ir code
+     4  duplicate code
+     4  c source code
+     4  rx checksum
+     4  board code
+     4  board-specific code
+     4  kvm code
+     4  request-specific error code
+     4  bus format code
+     4  ioctl request code
+     4  spdx-licenses code
+     4  user-space application code
+     4  importing code
+     3  defined code
+     3  BATADV_ATTR_BLA_CRC
+     3  recalculate crc
+     3  ipv4 code
+     3  response error code
+     3  exception code
+     3  full packet checksum
+     3  we code
+     3  network code
+     3  complete checksum
+     3  want code
+     3  side code
+     3  middle_crc
+     3  in_data_crc
+     3  in_middle_crc
+     3  in_front_crc
+     3  front_crc
+     3  CEPH_CON_MODE_CRC
+     3  offloaded checksum
+     3  unknown code
+     3  ncsi_calculate_checksum
+     3  bytes checksum
+     3  ve error code
+     3  tcp code
+     3  IP_CHECKSUM
+     3  XDP_TXMD_FLAGS_CHECKSUM
+     3  share code
+     3  modified code
+     3  CTA_PROTO_ICMP_CODE
+     3  nat code
+     3  icmpv6 checksum
+     3  CTA_PROTO_ICMPV6_CODE
+     3  full checksum
+     3  ip header checksum
+     3  crypto_krb5_prepare_checksum
+     3  gso_make_checksum
+     3  special case code
+     3  configuration code
+     3  encapsulation code
+     3  ipsec encapsulation code
+     3  generate checksum
+     3  packet matching code
+     3  unused code
+     3  computed checksum
+     3  server code
+     3  nfsd code
+     3  xdr code
+     3  helper code
+     3  call code
+     3  compat code
+     3  domain code
+     3  adjust code
+     3  DIGITAL_DRV_CAPS_IN_CRC
+     3  ioctl command code
+     3  hw_error_code
+     3  success code
+     3  services code
+     3  ipv6 library code
+     3  err code
+     3  calc_crc
+     3  concurrent code
+     3  mbus code
+     3  completion_code
+     3  where checksum
+     3  possible return code
+     3  line parity
+     3  even parity
+     3  core kernel code
+     3  set checksum
+     3  page code
+     3  enable parity
+     3  VIDIOC_SUBDEV_ENUM_MBUS_CODE
+     3  needed code
+     3  owner code
+     3  transaction code
+     3  CbcCrc
+     3  class-specific request code
+     3  set code
+     3  pointer authentication code
+     3  lh_crc
+     3  id code
+     3  universal product code
+     3  ret_code
+     3  updating code
+     3  glibc code
+     3  original vendor code
+     3  older code
+     3  reset code
+     3  input event code
+     3  asm code
+     3  data length code
+     3  inner code
+     3  wrong checksum
+     3  colliding code
+     3  different error code
+     3  partial parity
+     3  has_error_code
+     3  short code
+     3  than code
+     3  wrong code
+     3  list code
+     3  workingset code
+     3  actual code
+     3  lru code
+     3  isolation code
+     3  space accounting code
+     3  general code
+     3  page reclaim code
+     3  offlining code
+     3  fallback code
+     3  printing code
+     3  tag-based kasan code
+     3  unnecessary code
+     3  read_code
+     3  real code
+     3  useful code
+     3  dio code
+     3  log code
+     3  valid crc
+     3  tree code
+     3  directory repair code
+     3  directory entry code
+     3  loading code
+     3  including parity
+     3  check superblock checksum
+     3  verifies checksum
+     3  pty code
+     3  glue code
+     3  sb_checksum
+     3  callback code
+     3  submission code
+     3  xattr code
+     3  chk_data_crc
+     3  uint16_t crc
+     3  node header crc
+     3  protected crc
+     3  recommended code
+     3  ext2 code
+     3  time code
+     3  behavior code
+     3  descriptor checksum
+     3  group descriptor checksum
+     3  journal checksum
+     3  journal_checksum
+     3  correct checksum
+     3  h_checksum
+     3  ext4 code
+     3  mmp_checksum
+     3  inode checksum
+     3  ob_checksum
+     3  jbd2_has_feature_checksum
+     3  affs_adjust_checksum
+     3  actual error code
+     3  nt status code
+     3  bb add code
+     3  key management code
+     3  cipher_code
+     3  policy code
+     3  fat_checksum
+     3  startup code
+     3  CDP_CODE
+     3  context switch code
+     3  modifying code
+     3  dynamic code
+     3  crash support code
+     3  ideas code
+     3  watchdog code
+     3  architecture support code
+     3  ftrace code
+     3  negative status code
+     3  normal kernel code
+     3  generates code
+     3  runs code
+     3  modify code
+     3  creation code
+     3  interrupt handling code
+     3  cpu hotplug code
+     3  probing code
+     3  native code
+     3  timekeeping code
+     3  console code
+     3  end code
+     3  in-kernel code
+     3  following bpf code
+     3  required code
+     3  BLK_INTEGRITY_CSUM_CRC
+     3  tracking code
+     3  early boot code
+     3  optimize code
+     3  middle layer code
+     3  byte code
+     3  board initialization code
+     3  call entry code
+     3  trusted code
+     3  display code
+     3  user-space code
+     3  regular code
+     3  custom code
+     3  ibm code
+     3  ibmpc_map ibm code
+     3  maintain code
+     3  mainline code
+     3  bytes code
+     3  know code
+     3  location code
+     3  pci parity
+     3  arbitrary code
+     3  calculate parity
+     3  reed-solomon code
+     3  scsi parity
+     3  correct code
+     3  both code
+     3  increase code
+     3  moving code
+     3  associated code
+     3  driver source code
+     3  rust kernel code
+     3  why code
+     3  board-specific initialization code
+     3  interrupt handler code
+     3  subsystem code
+     3  used error code
+     3  data code
+     3  making code
+     3  bus pixel code
+     3  experimental code
+     3  name code
+     3  mmu code
+     3  update-side code
+     3  read-side code
+     3  real-mode code
+     3  information about code
+     3  typical code
+     3  development code
+     3  ebusy error code
+     3  unit code
+     3  dsp code
+     3  tone control code
+     3  default dsp code
+     2  bootup code
+     2  provides code
+     2  compile-test code
+     2  compile-tested code
+     2  find dead code
+     2  containing crc
+     2  calculates checksum
+     2  computes checksum
+     2  computing crc
+     2  base code
+     2  frame checksum
+     2  ipv6 code
+     2  distribution code
+     2  returned code
+     2  broadcast code
+     2  store error code
+     2  monitoring code
+     2  identical code
+     2  copy checksum
+     2  valid return code
+     2  place checksum
+     2  hw checksum
+     2  priority code
+     2  ipv4 header checksum
+     2  surplus code
+     2  at checksum
+     2  queue code
+     2  unregister code
+     2  cases code
+     2  NETDEV_XSK_FLAGS_TX_CHECKSUM
+     2  context code
+     2  adapted code
+     2  NETIF_F_FCOE_CRC
+     2  front crc
+     2  expected_crc
+     2  middle crc
+     2  hdr crc
+     2  need_crc
+     2  ppp code
+     2  cleanup checksum
+     2  iptables code
+     2  reserved code
+     2  chunk code
+     2  recv code
+     2  remove code
+     2  into common code
+     2  TCA_FLOWER_KEY_ICMPV4_CODE
+     2  TCA_FLOWER_KEY_ICMPV6_CODE
+     2  zero error code
+     2  verdict code
+     2  up checksum
+     2  tracking matching code
+     2  including checksum
+     2  icmp checksum
+     2  u code
+     2  adjust checksum
+     2  NFTA_REJECT_ICMP_CODE
+     2  in-tree code
+     2  transport header checksum
+     2  unsupported checksum
+     2  ipt_CHECKSUM
+     2  nf_conntrack_checksum
+     2  NFTA_VERDICT_CODE
+     2  adjust tcp checksum
+     2  ipvs code
+     2  synchronization code
+     2  IP_VS_VERSION_CODE
+     2  amusing code
+     2  following amusing code
+     2  remote abort code
+     2  manager code
+     2  offload checksum
+     2  outer checksum
+     2  gso_reset_checksum
+     2  done checksum
+     2  fake checksum
+     2  offloading inner checksum
+     2  raw code
+     2  checking checksum
+     2  setting checksum
+     2  set udp checksum
+     2  datagram code
+     2  include code
+     2  fails checksum
+     2  refactor code
+     2  opt_code
+     2  low parity
+     2  positive return code
+     2  config code
+     2  different parity
+     2  fill checksum
+     2  ber parsing code
+     2  positive error code
+     2  already checksum
+     2  xmit code
+     2  outer header checksum
+     2  fixed error code
+     2  transport code
+     2  received checksum
+     2  auth_gss code
+     2  opaque checksum
+     2  token checksum
+     2  variable-length checksum
+     2  object code
+     2  workaround code
+     2  NL80211_ATTR_REASON_CODE
+     2  NL80211_ATTR_STATUS_CODE
+     2  skb_check_crc
+     2  check_crc
+     2  skb_add_crc
+     2  DIGITAL_DRV_CAPS_TG_CRC
+     2  pin code
+     2  u8 parity
+     2  RFCOMM_RPN_PM_PARITY
+     2  d code
+     2  fback_code
+     2  SMC_NLA_FBACK_STATS_RSN_CODE
+     2  protocol error code
+     2  throughout code
+     2  differentiated services code
+     2  right error code
+     2  ETHTOOL_A_CABLE_RESULT_CODE
+     2  IPV6_CHECKSUM
+     2  icmpv6 code
+     2  nduseropt_icmp_code
+     2  original crc
+     2  fold redundant checksum
+     2  redundant checksum
+     2  portion code
+     2  unsigned char code
+     2  char code
+     2  rds_message_make_checksum
+     2  alloc code
+     2  bridge code
+     2  debugfs code
+     2  invalid request code
+     2  metadata mbus code
+     2  force checksum
+     2  sum_crc
+     2  ssi_code
+     2  remaining code
+     2  bad parity
+     2  interface class code
+     2  vmm error code
+     2  firmware error code
+     2  internet checksum
+     2  pim code
+     2  mroute code
+     2  kernel mroute code
+     2  enable pim code
+     2  b start code
+     2  v4l2_stateless_h264_start_code
+     2  f_code
+     2  v4l2_stateless_hevc_start_code
+     2  V4L2_CID_MPEG_AUDIO_CRC
+     2  v4l2_mpeg_audio_crc
+     2  special owner code
+     2  due code
+     2  speed code
+     2  resulting code
+     2  mbus_code
+     2  usage_code
+     2  fuse_notify_code
+     2  virtio net code
+     2  version_code
+     2  country code
+     2  message code
+     2  rg_crc
+     2  pgm_code
+     2  trans_exc_code
+     2  PR_SET_MM_END_CODE
+     2  PR_SET_MM_START_CODE
+     2  api error code
+     2  failure error code
+     2  coredump_code
+     2  PIDFD_INFO_COREDUMP_CODE
+     2  ioctl_code
+     2  i_device_code
+     2  input code
+     2  enough code
+     2  pnp code
+     2  actual filter code
+     2  compact code
+     2  verity code
+     2  level verity code
+     2  outer code
+     2  priority stream code
+     2  stream code
+     2  where crc
+     2  DMX_CHECK_CRC
+     2  int parity
+     2  sdtx_event_code
+     2  interface protocol code
+     2  interface subclass code
+     2  selector code
+     2  subclass code
+     2  language code
+     2  guidExtensionCode
+     2  progress code
+     2  auxiliary error code
+     2  mtrr code
+     2  skip checksum
+     2  longer code
+     2  few code
+     2  fill code
+     2  generic fourcc code
+     2  drm fourcc code
+     2  external code
+     2  always checksum
+     2  crc32 code
+     2  ecc parity
+     2  unreachable code
+     2  vm_fault_ code
+     2  there are code
+     2  sensitive code
+     2  rmap code
+     2  generic mm code
+     2  page fault code
+     2  unsigned int checksum
+     2  previous checksum
+     2  int checksum
+     2  vmalloc code
+     2  interception code
+     2  oops code
+     2  early init code
+     2  produce code
+     2  entire code
+     2  vm code
+     2  allow code
+     2  flushing code
+     2  non-instrumented code
+     2  damon code
+     2  c contains code
+     2  allows code
+     2  expansion code
+     2  binary dependent code
+     2  nonzero return code
+     2  path lookup code
+     2  copies code
+     2  mpage code
+     2  inode code
+     2  workqueue code
+     2  add crc
+     2  filesystem crc
+     2  record crc
+     2  log record crc
+     2  iomap code
+     2  xfs code
+     2  zoned code
+     2  up-to-date crc
+     2  higher level code
+     2  growfs code
+     2  di_crc
+     2  XFS_FEAT_CRC
+     2  acl code
+     2  flush code
+     2  pointer code
+     2  parent pointer code
+     2  sb_crc
+     2  bulk loading code
+     2  b-tree code
+     2  split code
+     2  efi code
+     2  whether crc
+     2  calculating crc
+     2  delalloc code
+     2  replace parity
+     2  store parity
+     2  log checksum
+     2  backref code
+     2  find checksum
+     2  original error code
+     2  slow code
+     2  extents checksum
+     2  contain checksum
+     2  default error code
+     2  export code
+     2  comparison code
+     2  nfsv4 error code
+     2  nfs4err status code
+     2  known unicode code
+     2  non-defined code
+     2  unicode code
+     2  x code
+     2  journal code
+     2  ignored crc
+     2  correct crc
+     2  returns code
+     2  confuse code
+     2  hash checksum
+     2  hashing code
+     2  hash_code
+     2  cur_cp_crc
+     2  symlink code
+     2  pair code
+     2  offset code
+     2  aligned offset code
+     2  prefix code
+     2  canonical prefix code
+     2  whether code
+     2  empty code
+     2  valid prefix code
+     2  unknown checksum
+     2  failed crc
+     2  testing code
+     2  s_first_error_code
+     2  JOURNAL_CHECKSUM
+     2  s_last_error_code
+     2  leaf checksum
+     2  index checksum
+     2  et_checksum
+     2  bitmap checksum
+     2  EXT4_SIM_BBITMAP_CRC
+     2  block bitmap checksum
+     2  crc32c checksum
+     2  truncate code
+     2  magic error code
+     2  fc_crc
+     2  det_checksum
+     2  delete code
+     2  dt_checksum
+     2  EXT4_SIM_IBITMAP_CRC
+     2  LINUX_VERSION_CODE
+     2  initialize parity
+     2  block crc
+     2  transactional checksum
+     2  checkpointing code
+     2  fix checksum
+     2  procedure status code
+     2  nlm status code
+     2  return internal code
+     2  calculating checksum
+     2  cache code
+     2  readdir code
+     2  kernel error code
+     2  CtlCode
+     2  dos_code
+     2  posix_code
+     2  optimal code
+     2  cipher code
+     2  byte checksum
+     2  bootstrapping code
+     2  copy code
+     2  erase code
+     2  os-specific code
+     2  path walking code
+     2  insert code
+     2  catch code
+     2  indexing code
+     2  dir code
+     2  dlm code
+     2  way code
+     2  next code
+     2  driver initialization code
+     2  user-level code
+     2  generic entry code
+     2  hrtimer code
+     2  task_stopped_code
+     2  panic code
+     2  architecture dependent code
+     2  disabling checksum
+     2  nmi watchdog code
+     2  problematic code
+     2  non-zero return code
+     2  low level code
+     2  cfg_checksum
+     2  profiling code
+     2  files code
+     2  hibernate code
+     2  system suspend code
+     2  requeue code
+     2  point code
+     2  down code
+     2  verification code
+     2  preempting code
+     2  patched code
+     2  refer code
+     2  vers_ext_crc
+     2  pic code
+     2  contains common code
+     2  kthread code
+     2  preemptible code
+     2  spinning code
+     2  likely code
+     2  statistics code
+     2  tail code
+     2  lockdep code
+     2  cgroup code
+     2  reach code
+     2  topology code
+     2  unrelated code
+     2  sysfs code
+     2  updated ntp code
+     2  stop code
+     2  expiry code
+     2  idle code
+     2  timer wheel code
+     2  wheel code
+     2  cpu-hotplug code
+     2  very critical code
+     2  regular console code
+     2  vt code
+     2  certain code
+     2  rhashtable code
+     2  bpf_opt_remove_dead_code
+     2  sanitize_dead_code
+     2  preemption-disabled code
+     2  static code
+     2  unsigned char checksum
+     2  char checksum
+     2  timeout code
+     2  io code
+     2  swapping code
+     2  d_checksum
+     2  generates better code
+     2  emit code
+     2  apply code
+     2  intermediate code
+     2  share common code
+     2  cpu code
+     2  initialisation code
+     2  scheduling code
+     2  provides example code
+     2  kerberos code
+     2  good code
+     2  crypto code
+     2  userspace crypto code
+     2  duplicating code
+     2  error-handling code
+     2  known code
+     2  submitting code
+     2  error recovery code
+     2  target core code
+     2  adapt code
+     2  changes code
+     2  enable crc
+     2  previous crc
+     2  straight-line code
+     2  already code
+     2  respective code
+     2  drm code
+     2  extraction code
+     2  os code
+     2  once code
+     2  dc code
+     2  discover code
+     2  provide code
+     2  there code
+     2  verify code
+     2  placing code
+     2  dynamically generated code
+     2  error status code
+     2  see what code
+     2  although code
+     2  escape code
+     2  formatting code
+     2  latest mainline code
+     2  arbitrary speculative code
+     2  speculative code
+     2  assembler code
+     2  staging code
+     2  upstream code
+     2  particular code
+     2  running code
+     2  loop code
+     2  another code
+     2  asl code
+     2  kernel entry code
+     2  firmware code
+     2  execute untrusted code
+     2  running untrusted code
+     2  crc checksum
+     2  error-correcting code
+     2  disable pci parity
+     2  generate parity
+     2  performance-critical code
+     2  additional kernel code
+     2  switching code
+     2  kvm kernel code
+     2  dedicated parity
+     2  device-tree code
+     2  example device-tree code
+     2  sure code
+     2  arbitrary kernel code
+     2  following return code
+     2  unsigned short code
+     2  bit parity
+     2  calculating parity
+     2  sharing code
+     2  scaling code
+     2  keeping code
+     2  like code
+     2  find code
+     2  smm code
+     2  platform support code
+     2  pci code
+     2  master parity
+     2  error data parity
+     2  par parity
+     2  problems parity
+     2  supports scsi parity
+     2  master data parity
+     2  bus master parity
+     2  indicates checksum
+     2  unless code
+     2  core networking code
+     2  transport layer checksum
+     2  layer checksum
+     2  software checksum
+     2  realistic example code
+     2  platform init code
+     2  read crc
+     2  custom kernel code
+     2  jit code
+     2  automatic crc
+     2  complexity code
+     2  standard error code
+     2  open source code
+     2  byte crc
+     2  atomic code
+     2  sample kernel code
+     2  broken code
+     2  also code
+     2  dead_code
+     2  compiling code
+     2  chunks code
+     2  framework code
+     2  detection code
+     2  uio code
+     2  having code
+     2  portable code
+     2  software code
+     2  hardware-specific code
+     2  usb error code
+     2  calculates parity
+     2  includes checksum
+     2  changed code
+     2  gpiolib code
+     2  allow board-specific code
+     2  including code
+     2  i2c driver code
+     2  demux code
+     2  vsa code
+     2  snippet code
+     2  non-dependent code
+     2  run non-dependent code
+     2  compile code
+     2  guest code
+     2  hyper-v code
+     2  patch code
+     2  polling code
+     2  subfunction code
+     2  enumeration code
+     2  should crc
+     2  you code
+     2  process-context code
+     2  restructure code
+     2  updater code
+     2  stall-warning code
+     2  reorder code
+     2  rcu code
+     2  final code
+     2  invoke code
+     2  compiler generates code
+     2  bugs code
+     2  real-mode setup code
+     2  instrumentation code
+     2  amounts code
+     2  fact code
+     2  currently code
+     2  actual source code
+     2  point support code
+     2  vector code
+     2  linux source code
+     2  duplication code
+     2  design code
+     2  caused code
+     2  insertion code
+     2  over code
+     2  latest development code
+     2  turbo code
+     2  field parity
+     2  framing code
+     2  eio error code
+     2  visual studio code
+     2  unformatted_code
+     2  formatted_code
+     2  XCode
+     2  studio code
+     2  indented code
+     2  improves code
+     2  full code
+     2  default built-in code
+     2  VSCode
+     2  protecting code
+     2  license-rules code-of-conduct code
+     2  code-of-conduct code
+     2  browsing source code
+     2  default status code
+     2  html code
+     2  partition parsing code
+     2  reads code
+     2  maintains checksum
+     2  type checksum
+     2  contains checksum
+     2  store checksum
+     2  reviewing code
+     2  posting code
+     2  during code
+     2  contributor covenant code
+     2  covenant code
+     2  out-of-tree code
+## source: src/linux (head nouns: code, checksum, CRC, parity, check digit)
+## source: src/freebsd (head nouns: code, checksum, CRC, parity, check digit)
+   557  source code
+    60  error code
+    11  kernel code
+     3  nm code
+     3  c code
+     3  handling code
+     3  system code
+     3  non-zero error code
+     3  sh code
+     3  pp code
+     3  machine-independent code
+     3  machine-dependent code
+     3  used code
+     3  most kernel code
+     2  following code
+     2  status code
+     2  within code
+     2  file system code
+     2  kernel source code
+     2  example code
+     2  most bus code
+     2  bus code
+     2  old code
+     2  executed code
+     2  userland code
+     2  scheduling code
+     2  filter code
+     2  could share code
+     2  share code
+     2  return code
+     2  ip checksum
+     2  piece code
+     2  udp checksum
+     2  tcp checksum
+     2  driver code
+     2  uint8_t code
+     2  fa code
+## source: src/xnu (head nouns: code, checksum, CRC, parity, check digit)

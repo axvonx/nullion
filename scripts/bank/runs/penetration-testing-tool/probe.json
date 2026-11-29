@@ -1,0 +1,533 @@
+[
+ {
+  "name": "nmap",
+  "aliases": [
+   "Nmap",
+   "Network Mapper"
+  ],
+  "sub_kind": "network scanning and recon",
+  "depth": "common"
+ },
+ {
+  "name": "Metasploit",
+  "aliases": [
+   "Metasploit Framework",
+   "MSF",
+   "msfconsole"
+  ],
+  "sub_kind": "exploitation frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Burp Suite",
+  "aliases": [
+   "Burp",
+   "BurpSuite",
+   "Burp Suite Professional"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "common"
+ },
+ {
+  "name": "Wireshark",
+  "aliases": [
+   "wireshark"
+  ],
+  "sub_kind": "sniffing and man-in-the-middle",
+  "depth": "common"
+ },
+ {
+  "name": "sqlmap",
+  "aliases": [
+   "SQLMap"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "common"
+ },
+ {
+  "name": "Nikto",
+  "aliases": [
+   "nikto"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "common"
+ },
+ {
+  "name": "Hydra",
+  "aliases": [
+   "THC Hydra",
+   "thc-hydra"
+  ],
+  "sub_kind": "password attacks",
+  "depth": "common"
+ },
+ {
+  "name": "John the Ripper",
+  "aliases": [
+   "John",
+   "JtR",
+   "john"
+  ],
+  "sub_kind": "password attacks",
+  "depth": "common"
+ },
+ {
+  "name": "Hashcat",
+  "aliases": [
+   "hashcat"
+  ],
+  "sub_kind": "password attacks",
+  "depth": "common"
+ },
+ {
+  "name": "Aircrack-ng",
+  "aliases": [
+   "Aircrack",
+   "aircrack"
+  ],
+  "sub_kind": "wireless",
+  "depth": "common"
+ },
+ {
+  "name": "Ettercap",
+  "aliases": [
+   "ettercap"
+  ],
+  "sub_kind": "sniffing and man-in-the-middle",
+  "depth": "common"
+ },
+ {
+  "name": "Nessus",
+  "aliases": [
+   "Tenable Nessus"
+  ],
+  "sub_kind": "vulnerability scanners",
+  "depth": "common"
+ },
+ {
+  "name": "OWASP ZAP",
+  "aliases": [
+   "ZAP",
+   "Zed Attack Proxy",
+   "ZAProxy"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "common"
+ },
+ {
+  "name": "BloodHound",
+  "aliases": [
+   "Bloodhound"
+  ],
+  "sub_kind": "Active Directory and Windows",
+  "depth": "common"
+ },
+ {
+  "name": "Mimikatz",
+  "aliases": [
+   "mimikatz"
+  ],
+  "sub_kind": "Active Directory and Windows",
+  "depth": "common"
+ },
+ {
+  "name": "masscan",
+  "aliases": [
+   "Masscan"
+  ],
+  "sub_kind": "network scanning and recon",
+  "depth": "mid"
+ },
+ {
+  "name": "ZMap",
+  "aliases": [
+   "zmap",
+   "ZMAP"
+  ],
+  "sub_kind": "network scanning and recon",
+  "depth": "mid"
+ },
+ {
+  "name": "Angry IP Scanner",
+  "aliases": [
+   "ipscan",
+   "Angry IP"
+  ],
+  "sub_kind": "network scanning and recon",
+  "depth": "mid"
+ },
+ {
+  "name": "ffuf",
+  "aliases": [
+   "FFUF",
+   "Fuzz Faster U Fool"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "mid"
+ },
+ {
+  "name": "gobuster",
+  "aliases": [
+   "Gobuster",
+   "GoBuster"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "mid"
+ },
+ {
+  "name": "wfuzz",
+  "aliases": [
+   "Wfuzz",
+   "WFuzz"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "mid"
+ },
+ {
+  "name": "Nuclei",
+  "aliases": [
+   "nuclei",
+   "ProjectDiscovery Nuclei"
+  ],
+  "sub_kind": "vulnerability scanners",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenVAS",
+  "aliases": [
+   "Greenbone",
+   "Greenbone OpenVAS",
+   "openvas"
+  ],
+  "sub_kind": "vulnerability scanners",
+  "depth": "mid"
+ },
+ {
+  "name": "Maltego",
+  "aliases": [
+   "maltego"
+  ],
+  "sub_kind": "reconnaissance and OSINT",
+  "depth": "mid"
+ },
+ {
+  "name": "theHarvester",
+  "aliases": [
+   "The Harvester",
+   "theharvester"
+  ],
+  "sub_kind": "reconnaissance and OSINT",
+  "depth": "mid"
+ },
+ {
+  "name": "Amass",
+  "aliases": [
+   "OWASP Amass",
+   "amass"
+  ],
+  "sub_kind": "reconnaissance and OSINT",
+  "depth": "mid"
+ },
+ {
+  "name": "Subfinder",
+  "aliases": [
+   "subfinder",
+   "ProjectDiscovery Subfinder"
+  ],
+  "sub_kind": "reconnaissance and OSINT",
+  "depth": "mid"
+ },
+ {
+  "name": "Kismet",
+  "aliases": [
+   "kismet"
+  ],
+  "sub_kind": "wireless",
+  "depth": "mid"
+ },
+ {
+  "name": "Wifite",
+  "aliases": [
+   "wifite",
+   "Wifite2"
+  ],
+  "sub_kind": "wireless",
+  "depth": "mid"
+ },
+ {
+  "name": "Reaver",
+  "aliases": [
+   "reaver",
+   "Reaver WPS"
+  ],
+  "sub_kind": "wireless",
+  "depth": "mid"
+ },
+ {
+  "name": "Bettercap",
+  "aliases": [
+   "bettercap"
+  ],
+  "sub_kind": "sniffing and man-in-the-middle",
+  "depth": "mid"
+ },
+ {
+  "name": "mitmproxy",
+  "aliases": [
+   "MITMproxy",
+   "mitm proxy"
+  ],
+  "sub_kind": "sniffing and man-in-the-middle",
+  "depth": "mid"
+ },
+ {
+  "name": "Impacket",
+  "aliases": [
+   "impacket",
+   "Impacket scripts"
+  ],
+  "sub_kind": "Active Directory and Windows",
+  "depth": "mid"
+ },
+ {
+  "name": "CrackMapExec",
+  "aliases": [
+   "crackmapexec",
+   "CME",
+   "NetExec"
+  ],
+  "sub_kind": "Active Directory and Windows",
+  "depth": "mid"
+ },
+ {
+  "name": "Medusa",
+  "aliases": [
+   "medusa",
+   "THC Medusa"
+  ],
+  "sub_kind": "password attacks",
+  "depth": "mid"
+ },
+ {
+  "name": "Core Impact",
+  "aliases": [
+   "CoreImpact",
+   "Core Security Impact"
+  ],
+  "sub_kind": "exploitation frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Canvas",
+  "aliases": [
+   "CANVAS",
+   "Immunity CANVAS"
+  ],
+  "sub_kind": "exploitation frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Immunity Debugger",
+  "aliases": [
+   "ImmDbg",
+   "Immunity"
+  ],
+  "sub_kind": "exploitation frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "commix",
+  "aliases": [
+   "Commix",
+   "command injection exploiter"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "deep"
+ },
+ {
+  "name": "Ophcrack",
+  "aliases": [
+   "ophcrack"
+  ],
+  "sub_kind": "password attacks",
+  "depth": "deep"
+ },
+ {
+  "name": "Fern WiFi Cracker",
+  "aliases": [
+   "Fern",
+   "Fern Wifi Cracker"
+  ],
+  "sub_kind": "wireless",
+  "depth": "deep"
+ },
+ {
+  "name": "tcpdump",
+  "aliases": [
+   "TCPDump",
+   "tcpdump"
+  ],
+  "sub_kind": "sniffing and man-in-the-middle",
+  "depth": "deep"
+ },
+ {
+  "name": "Rubeus",
+  "aliases": [
+   "rubeus"
+  ],
+  "sub_kind": "Active Directory and Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "PowerSploit",
+  "aliases": [
+   "Powersploit",
+   "PowerSploit framework"
+  ],
+  "sub_kind": "Active Directory and Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "Recon-ng",
+  "aliases": [
+   "Recon ng",
+   "recon-ng",
+   "reconng"
+  ],
+  "sub_kind": "reconnaissance and OSINT",
+  "depth": "deep"
+ },
+ {
+  "name": "Nexpose",
+  "aliases": [
+   "Rapid7 Nexpose",
+   "InsightVM"
+  ],
+  "sub_kind": "vulnerability scanners",
+  "depth": "deep"
+ },
+ {
+  "name": "Sliver",
+  "aliases": [
+   "BishopFox Sliver",
+   "sliver C2"
+  ],
+  "sub_kind": "command-and-control and social engineering",
+  "depth": "deep"
+ },
+ {
+  "name": "Empire",
+  "aliases": [
+   "PowerShell Empire",
+   "Empire C2"
+  ],
+  "sub_kind": "command-and-control and social engineering",
+  "depth": "deep"
+ },
+ {
+  "name": "Gophish",
+  "aliases": [
+   "GoPhish",
+   "gophish"
+  ],
+  "sub_kind": "command-and-control and social engineering",
+  "depth": "deep"
+ },
+ {
+  "name": "Social-Engineer Toolkit",
+  "aliases": [
+   "SET",
+   "Social Engineer Toolkit",
+   "setoolkit"
+  ],
+  "sub_kind": "command-and-control and social engineering",
+  "depth": "deep"
+ },
+ {
+  "name": "Dirb",
+  "aliases": [
+   "DIRB",
+   "dirb"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "deep"
+ },
+ {
+  "name": "Netsparker",
+  "aliases": [
+   "Invicti",
+   "Netsparker Web Application Security Scanner"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "deep"
+ },
+ {
+  "name": "Acunetix",
+  "aliases": [
+   "Acunetix Web Vulnerability Scanner",
+   "AWVS"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "deep"
+ },
+ {
+  "name": "Arachni",
+  "aliases": [
+   "arachni"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "deep"
+ },
+ {
+  "name": "Skipfish",
+  "aliases": [
+   "skipfish"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "deep"
+ },
+ {
+  "name": "Wapiti",
+  "aliases": [
+   "wapiti"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "deep"
+ },
+ {
+  "name": "w3af",
+  "aliases": [
+   "W3AF",
+   "Web Application Attack and Audit Framework"
+  ],
+  "sub_kind": "web application testing",
+  "depth": "deep"
+ },
+ {
+  "name": "Cobalt Strike",
+  "aliases": [
+   "CobaltStrike",
+   "Cobalt"
+  ],
+  "sub_kind": "command-and-control and social engineering",
+  "depth": "deep"
+ },
+ {
+  "name": "Covenant",
+  "aliases": [
+   "covenant C2",
+   "Covenant .NET C2"
+  ],
+  "sub_kind": "command-and-control and social engineering",
+  "depth": "deep"
+ },
+ {
+  "name": "Cain & Abel",
+  "aliases": [
+   "Cain and Abel",
+   "Cain"
+  ],
+  "sub_kind": "sniffing and man-in-the-middle",
+  "depth": "deep"
+ }
+]

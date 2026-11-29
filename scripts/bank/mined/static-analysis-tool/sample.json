@@ -1,0 +1,104 @@
+[
+ {
+  "name": "Clousot",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CppDepend",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Qodana",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "JSHint",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "guarddog",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cpplint",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ConQAT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "shellcheck",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Zoncolan",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "VeriFlux",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Infer",
+  "aliases": [
+   "Infer Static Analyzer"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ESC/Java",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CodeQL",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "kondo",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FxCop",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CodeScene",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PREfast",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Jtest",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "staticcheck",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "JArchitect",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "name": "L2TP Ethernet",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "vxlan",
+  "aliases": [
+   "vxlan tunnel",
+   "vxlan interface",
+   "virtual extensible lan"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "gtp",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ipvlan",
+  "aliases": [
+   "ipvlan interface"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "IPoIB",
+  "aliases": [
+   "infiniband",
+   "IP over InfiniBand"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "phonet",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "virt_wifi",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "VLAN",
+  "aliases": [
+   "8021q",
+   "vlan interface"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "bond",
+  "aliases": [
+   "bonding",
+   "bonding interface",
+   "link aggregation"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ipip",
+  "aliases": [
+   "ipip tunnel"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "vxcan",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "vti6",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "lowpan",
+  "aliases": [
+   "lowpan interface"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "vrf",
+  "aliases": [
+   "vrf interface",
+   "virtual routing and forwarding",
+   "VRF domain"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "vti",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AX.25",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "gre",
+  "aliases": [
+   "gre tunnel",
+   "generic routing encapsulation"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "IP6GRETAP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "slip",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "tun",
+  "aliases": [
+   "tun device",
+   "tun interface"
+  ],
+  "tier": "Memory leak"
+ }
+]

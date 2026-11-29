@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Semaphore CI",
+  "a": {
+   "name": "Semaphore CI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Continuous integration: Semaphore (software)",
+   "why": "hosted CI product; the name is given with CI to avoid the synchronization primitive"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Semaphore",
+  "a": null,
+  "b": {
+   "name": "Semaphore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Semaphore (software) (Wikipedia CI category)",
+   "why": "hosted CI service"
+  },
+  "batch": "batch-00.txt"
+ }
+]

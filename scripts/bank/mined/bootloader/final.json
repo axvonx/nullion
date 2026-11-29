@@ -1,0 +1,184 @@
+{
+ "bootloader": [
+  {
+   "name": "GRUB",
+   "aliases": [
+    "grub2"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LILO",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "U-Boot",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SYSLINUX",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Limine",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPXE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Petitboot",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "ELILO",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rEFInd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quik",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yaboot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SILO",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "aboot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MILO",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PALO",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "arcload",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "m1n1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Boot Manager",
+   "aliases": [
+    "bootmgr"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "systemd-boot",
+   "aliases": [
+    "gummiboot"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "NTLDR",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "barebox",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Clover",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "OpenCore",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BOOTX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Etherboot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "boot0",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RedBoot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "boot2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PXELINUX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TrustedGRUB2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZFSBootMenu",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cromwell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "arcboot",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "bootloader": [
+   "boot"
+  ]
+ }
+}

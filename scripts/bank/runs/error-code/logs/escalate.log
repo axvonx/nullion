@@ -1,0 +1,18 @@
+--- gemini via claude:claude-haiku-5-5 call, 46s, exit 0, prompt 4458 chars, stdout 1404 chars
+[15:43:44] All 11 disputes are resolved and both files are written. Counts: **kept 10, low 1, dropped 0.**
+
+- **Low (to Inbox):** Cksum. It is a real POSIX CRC variant, but the name is also a utility's name, so I couldn't tell whether it names a kind.
+- **Kept, judgement calls:**
+  - **Locally testable code** and **Sparse graph code** are code classes rather than named schemes. I kept them under the rule that a named kind counts.
+  - **SYSV checksum** is tiered heisenbug, not leak as pass a had it. It is the less-known sibling of the BSD checksum, so it should not sit shallower.
+  - **ISBN check digit** is tiered npe. The batch line is just "ISBN"; the name comes from the scope's own check-digit sub-kind.
+  - **PAC code** keeps the alias "Polar PAC code" from pass a. Its only evidence is the aff3ct `Polar_PAC` directory name.
+- **Evidence:** I checked each cited line in `batch-00.txt`. Turbo code's cited evidence was the kernel phrase in `batch-01.txt`, which says little. I cited the Wikipedia listing at batch-00 line 424 instead.
+
+Files written:
+- `scripts/bank/mined/error-code/resolved-candidates.json`
+- `scripts/bank/mined/error-code/resolved-aliases.json` (`{}`, no aliases for existing answers)
+
+I did not run the `python3 -I -c` JSON validation, since this session has no shell tool. I read the candidates file back and its JSON is well-formed, but the aliases file is unchecked.
+
+
