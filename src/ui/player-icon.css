@@ -1,0 +1,30 @@
+/* Player icon in the top-left dock, beside .hud-book (docs/ui-style.md §7, §10). The canvas is larger than the
+   button so the morph's bump and sparkles can spill past it without moving the dock. */
+.hud-player {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 36px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  filter: drop-shadow(0 3px 0 #000);
+  transition: transform 65ms steps(2), filter 65ms steps(2);
+}
+.hud-player:hover { transform: translateY(-2px); filter: drop-shadow(0 5px 0 #000); }
+.hud-player:active { transform: translateY(2px); filter: drop-shadow(0 1px 0 #000); }
+.hud-player:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
+.hud-player-cv {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 56px;
+  height: 60px;
+  transform: translate(-50%, -50%);
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+.still .hud-player, .still .hud-player:hover, .still .hud-player:active { transition: none; transform: none; }

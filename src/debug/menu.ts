@@ -8,6 +8,8 @@ import type { Scene } from '../render/scene';
 import type { Hud } from '../ui/hud';
 import { settings } from '../settings';
 import './menu.css';
+import { mountPlayerIcon } from '../ui/player-icon';
+import { enforce } from '../core/enforce';
 import { mountQuipDrawer } from './quip-drawer';
 import { mountRail } from './rail';
 
@@ -37,6 +39,10 @@ export function mountDebugMenu(h: DebugHooks) {
   panel.hidden = true;
   document.body.append(btn, panel);
   mountRail(h);
+  // Player icon prototype (debug-only until the player menu exists): copies the scene's cursor into the dock.
+  const dock = document.querySelector<HTMLElement>('[data-el="barLeft"]');
+  enforce(dock, 'debug: no top-left dock to mount the player icon in');
+  mountPlayerIcon(dock, () => h.scene.cursorLook());
   const { quips } = h;
   mountQuipDrawer(quips, h);
 

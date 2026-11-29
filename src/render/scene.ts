@@ -85,7 +85,7 @@ function layerIndexAtWorldY(y: number, mode: StackMode = 'daily'): number {
   return idx;
 }
 
-const FORM_STYLE: Record<CursorForm, { fill: string; outline: string; alpha: number; blink: boolean }> = {
+export const FORM_STYLE: Record<CursorForm, { fill: string; outline: string; alpha: number; blink: boolean }> = {
   arrow: { fill: '#ffffff', outline: '#000000', alpha: 1, blink: false },
   ibeam: { fill: '#ffffff', outline: '#ffffff', alpha: 1, blink: false },
   block: { fill: '#e8e4d8', outline: '#000000', alpha: 1, blink: true },
@@ -663,6 +663,16 @@ export class Scene {
   private sustainedByDive(): boolean {
     const d = this.dive;
     return !!d && d.react !== undefined;
+  }
+
+  /**
+   * What the player's cursor looks like right now, for the HUD's player icon to copy: its form, when its last morph
+   * started (same clock as requestAnimationFrame; -Infinity if none, and never set under reduced motion) and the bit
+   * glyph's current value. Undefined until the first frame has drawn the cursor.
+   */
+  cursorLook(): { form: CursorForm; morphStart: number; bit: 0 | 1 } | undefined {
+    if (this.lastForm === undefined) return undefined;
+    return { form: this.lastForm, morphStart: this.morphStart, bit: reducedMotion() ? 1 : bitAt(this.artTime) };
   }
 
   /** The cursor form shown in a layer (the look can pin one form everywhere). */
