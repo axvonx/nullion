@@ -185,3 +185,37 @@ max: 30
 status: draft
 
 This run’s backtrace
+
+## end-card.headline.bottom
+where: the share text’s headline when an Endless run reaches the Landauer Limit bottom
+when: the player reaches the bottom of Endless
+max: 60
+vars: {frames}, {layer}
+status: draft
+
+YOU’VE REACHED THE BOTTOM {sq} {frames} {sq} {layer}
+
+## end-card.summary.bottom
+where: the summary line under the pixel title on the Endless bottom victory card
+when: the player reaches the bottom of Endless
+max: 40
+vars: {frames}
+status: draft
+
+{frames}
+
+## end-card.true-endless.enter
+where: the grayed-out button on the Endless bottom victory card
+when: the player reaches the bottom of Endless before True Endless ships
+max: 30
+status: draft
+
+Enter true endless ▾
+
+## end-card.true-endless.unavailable
+where: the notice shown when clicking the grayed-out Enter true endless button
+when: True Endless is not yet available
+max: 60
+status: draft
+
+Not available today.

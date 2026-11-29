@@ -16,6 +16,7 @@ export interface DebugHooks {
   hud: Hud;
   game(): Game;
   restart(): void;
+  triggerSingularity(): Promise<void>;
   sets: Record<string, AnswerSetSource>;
   quips: DynamicQuipsController;
 }

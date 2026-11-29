@@ -64,7 +64,7 @@ export const END_CARD_HTML = `
           </section>
           <div class="eod-h" data-el="backtraceHeading"></div>
           <ol class="record" data-el="record"></ol>
-          <div class="result-share"><button type="button" class="ui-key ui-key--primary share-big" data-el="copy">Copy result</button><div class="next-day" data-el="nextDay"></div><div class="endless-best" data-el="endlessBest" hidden></div><button type="button" class="ui-key ui-key--endless endless-go" data-el="endlessBtn" hidden></button><button type="button" class="ui-key ui-key--secondary endless-back" data-el="endlessBack" hidden></button></div>
+          <div class="result-share"><button type="button" class="ui-key ui-key--primary share-big" data-el="copy">Copy result</button><div class="next-day" data-el="nextDay"></div><div class="endless-best" data-el="endlessBest" hidden></div><button type="button" class="ui-key ui-key--endless true-endless-btn is-disabled" data-el="trueEndlessBtn" aria-disabled="true" hidden></button><div class="true-endless-note" data-el="trueEndlessNote" hidden></div><button type="button" class="ui-key ui-key--endless endless-go" data-el="endlessBtn" hidden></button><button type="button" class="ui-key ui-key--secondary endless-back" data-el="endlessBack" hidden></button></div>
           <div class="stats" data-el="stats" hidden></div>
           <div class="result-manual"><button type="button" class="ui-key ui-key--secondary fm-end-btn" data-el="manualEndBtn"><span class="fm-end-text"><strong data-el="manualEndTitle">Field Manual</strong><span class="fm-end-sub" data-el="manualEndSub"></span></span><span class="fm-end-badge" data-el="manualEndBadge" hidden></span></button></div>
           <div class="result-links" data-el="resultLinks"></div>
@@ -284,7 +284,7 @@ export class EndCard {
     this.els.eodStack?.classList.remove('is-flying');
     this.unstow();
     this.shownNow = false;
-    this.els.result!.classList.remove('is-tutorial');
+    this.els.result!.classList.remove('is-tutorial', 'is-bottom');
     this.els.result!.hidden = true;
     this.els.result!.closest('.console')?.classList.remove('has-result', 'has-tutorial-result');
   }
@@ -294,14 +294,16 @@ export class EndCard {
     rows: RecordRow[],
     depth: number,
     puzzle: number,
-    opts?: { tutorial?: boolean; stackDepth?: number; answerSet?: import('../core/answers').AnswerSet },
+    opts?: { tutorial?: boolean; bottom?: boolean; stackDepth?: number; answerSet?: import('../core/answers').AnswerSet },
   ) {
     const tutorial = Boolean(opts?.tutorial);
+    const bottom = Boolean(opts?.bottom);
     this.shownNow = true;
     this.unstow();
     this.els.result!.classList.toggle('is-tutorial', tutorial);
+    this.els.result!.classList.toggle('is-bottom', bottom);
     this.build(rows, depth, puzzle, opts);
-    if (!tutorial) this.buildEndless();
+    if (!tutorial) this.buildEndless(bottom);
     this.els.result!.hidden = false;
     const consoleEl = this.els.result!.closest('.console');
     consoleEl?.classList.add('has-result');
@@ -352,7 +354,7 @@ export class EndCard {
     rows: RecordRow[],
     depth: number,
     puzzle: number,
-    opts?: { tutorial?: boolean; stackDepth?: number; answerSet?: import('../core/answers').AnswerSet },
+    opts?: { tutorial?: boolean; bottom?: boolean; stackDepth?: number; answerSet?: import('../core/answers').AnswerSet },
   ) {
     const ol = this.els.record!;
     const answerSet = opts?.answerSet ?? this.host.game()?.set;
@@ -435,9 +437,20 @@ export class EndCard {
     const glyphs = glyphLine(rows.map((r) => r.tier ?? null), rules.shareGlyphs);
     this.els.backtraceHeading!.textContent = rules.backtraceHeading();
     this.els.record!.setAttribute('aria-label', `${rules.backtraceHeading()}, most recent first`);
-    const headline = rules.headline(framesLabel(depth), layerName);
-    this.setPuzzleNo(opts?.tutorial ? 'DEMO' : rules.puzzleChip(puzzle));
-    setLineWithStackFrames(this.els.headline!, rules.cardLine(framesLabel(depth)));
+    const bottom = Boolean(opts?.bottom);
+    const headline = bottom
+      ? text('end-card.headline.bottom', { frames: framesLabel(depth), layer: layerName })
+      : rules.headline(framesLabel(depth), layerName);
+    if (bottom) {
+      this.setBottomWordmark();
+    } else {
+      this.restoreDefaultWordmark();
+      this.setPuzzleNo(opts?.tutorial ? 'DEMO' : rules.puzzleChip(puzzle));
+    }
+    setLineWithStackFrames(
+      this.els.headline!,
+      bottom ? text('end-card.summary.bottom', { frames: framesLabel(depth) }) : rules.cardLine(framesLabel(depth)),
+    );
     this.shareText = buildShareText({
       mode,
       puzzle,
@@ -499,15 +512,31 @@ export class EndCard {
   }
 
   /** The Endless line under Share: enter/resume on a finished day, the best and the way back on a finished run. */
-  private buildEndless() {
+  private buildEndless(bottom = false) {
     const btn = this.els.endlessBtn! as HTMLButtonElement;
     const back = this.els.endlessBack! as HTMLButtonElement;
     const bestEl = this.els.endlessBest!;
+    const teBtn = this.els.trueEndlessBtn! as HTMLButtonElement;
+    const teNote = this.els.trueEndlessNote!;
     btn.hidden = true;
     back.hidden = true;
     bestEl.hidden = true;
+    teBtn.hidden = true;
+    teBtn.onclick = null;
+    teNote.hidden = true;
+    teNote.textContent = '';
     btn.classList.remove('lit');
     btn.disabled = false;
+    if (bottom) {
+      teBtn.textContent = text('end-card.true-endless.enter');
+      teBtn.onclick = () => {
+        const msg = text('end-card.true-endless.unavailable');
+        teNote.textContent = msg;
+        teNote.hidden = false;
+        this.host.notify(msg, 'info');
+      };
+      teBtn.hidden = false;
+    }
     const g = this.host.game();
     const hook = this.host.endless();
     if (!g || !hook) return;
@@ -539,6 +568,26 @@ export class EndCard {
       back.onclick = () => hook.back();
       back.hidden = false;
     }
+  }
+
+  private setBottomWordmark() {
+    const wm = this.els.wordmark!;
+    const line1 = wordmarkCanvas("YOU'VE REACHED", 2);
+    const line2 = wordmarkCanvas('THE BOTTOM', 2);
+    line1.classList.add('wm-bottom-line');
+    line2.classList.add('wm-bottom-line');
+    wm.replaceChildren(line1, line2);
+    wm.setAttribute('aria-label', "You've reached the bottom");
+  }
+
+  private restoreDefaultWordmark() {
+    const wm = this.els.wordmark!;
+    if (wm.contains(this.els.puzzleNo!)) return;
+    const word = document.createElement('span');
+    word.className = 'wm-word';
+    word.dataset.wm = 'nullion';
+    word.replaceChildren(wordmarkCanvas('nullion', 3));
+    wm.replaceChildren(word, ' ', this.els.puzzleNo!);
   }
 
   /** The chip ("#7", "ENDLESS") is set in the same pixel face as "nullion". */

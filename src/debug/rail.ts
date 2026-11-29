@@ -98,6 +98,17 @@ const ICONS: Record<string, string[]> = {
   glitch: ['  ###### ', ' #      #', ' #  ++   ', ' #   ++  ', ' #  ++++ ', ' #      #', '  ###### ', '   +   + ', '         '],
   tableCheck: ['  #####  ', ' #  +  # ', ' # +++ # ', '  #####  ', '    #    ', '   ###   ', '    #    ', '  #####  ', '         '],
   tutorial: ['  #####  ', ' #     # ', ' #  ++ # ', '    ++ # ', '    +    ', '         ', '    +    ', '         ', '         '],
+  singularity: [
+    '  +++++  ',
+    ' + ### + ',
+    '+ #   # +',
+    '+ # + # +',
+    '+ #   # +',
+    '+ #   # +',
+    ' + ### + ',
+    '  +++++  ',
+    '    +    ',
+  ],
 };
 
 function icon(rows: string[], accent: string): SVGSVGElement {
@@ -172,6 +183,11 @@ export function mountRail(h: DebugHooks) {
     rail.append(b);
     return b;
   }
+
+  add('singularity', 'End of Endless (Landauer Limit): jump to horizon with procedural run history and play black-hole singularity finale', '#9ce0ff', () => {
+    cancel();
+    void h.triggerSingularity();
+  });
 
   add('tutorial', 'Interactive How-to-Play tutorial (playable single-question walkthrough)', 'var(--signal)', () => {
     cancel();

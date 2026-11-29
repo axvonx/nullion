@@ -79,6 +79,7 @@ function makeBitmapLabel(name: string): SVGSVGElement {
   const scale = w <= 78 ? 2 : 1;
   const svg = document.createElementNS(ns, 'svg');
   svg.setAttribute('viewBox', `0 0 ${w} ${GLYPH_H}`);
+  svg.setAttribute('preserveAspectRatio', 'xMinYMid meet');
   svg.setAttribute('width', String(w * scale));
   svg.setAttribute('height', String(GLYPH_H * scale));
   svg.setAttribute('shape-rendering', 'crispEdges');

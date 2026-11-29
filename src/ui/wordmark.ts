@@ -567,6 +567,28 @@ const BASE_GLYPHS: Record<string, readonly string[]> = {
     '##     ',
     '##     ',
   ],
+  "'": [
+    '   ##  ',
+    '   ##  ',
+    '  ##   ',
+    '       ',
+    '       ',
+    '       ',
+    '       ',
+    '       ',
+    '       ',
+  ],
+  '’': [
+    '   ##  ',
+    '   ##  ',
+    '  ##   ',
+    '       ',
+    '       ',
+    '       ',
+    '       ',
+    '       ',
+    '       ',
+  ],
 };
 
 export const GLYPHS: Record<string, readonly string[]> = BASE_GLYPHS;

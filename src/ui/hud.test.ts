@@ -23,8 +23,20 @@ const SET = await bankTestSet();
 const BANK_TERMS = await bankTestTerms();
 
 beforeAll(() => {
-  // Tier icons draw on a canvas; happy-dom has none, so give it a no-op 2D context.
-  const ctx = new Proxy({}, { get: () => () => undefined, set: () => true });
+  // Tier icons and singularity canvases draw on 2D contexts; happy-dom has none, so give it a lightweight mock.
+  const ctx = new Proxy(
+    {},
+    {
+      get: (_t, prop) => {
+        if (prop === 'getImageData') return (_x: number, _y: number, w: number, h: number) => ({ data: new Uint8ClampedArray(Math.max(1, w * h * 4)) });
+        if (prop === 'createRadialGradient' || prop === 'createLinearGradient') return () => ({ addColorStop: () => undefined });
+        if (prop === 'createPattern') return () => ({ setTransform: () => undefined });
+        if (prop === 'measureText') return (s: string) => ({ width: s.length * 6 });
+        return () => undefined;
+      },
+      set: () => true,
+    },
+  );
   HTMLCanvasElement.prototype.getContext = (() => ctx) as never;
   HTMLCanvasElement.prototype.toDataURL = () => 'data:,';
 });
@@ -62,6 +74,9 @@ class FakeScene {
   }
   markCss() {
     return { top: 250, bottom: 320 };
+  }
+  landauerCenterCss() {
+    return { x: 512, y: 384 };
   }
   diveTo(to: number, tier: string, frames: number, _react?: boolean, onLand?: () => void) {
     this.dives.push({ to, tier, frames });
@@ -1333,5 +1348,50 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
     h.step();
     expect(h.revealUp()).toBe(false);
     expect(h.round()).toBe(1);
+  });
+
+  it('plays the Landauer Singularity finale, renders the bottom victory card with disabled True Endless button, and cleans up on setGame', () => {
+    vi.useFakeTimers();
+    try {
+      const h = setup();
+      const endless = new Game(SET, 7, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless', seed: 31 });
+      h.hud.setGame(endless, '2026-11-28');
+      h.hud.playSingularity(
+        [{ prompt: 'Name a type of lock', tier: 'bitflip', name: 'MCS lock', pushed: 13 }],
+        2562,
+        7,
+      );
+      expect(h.mount.classList.contains('in-singularity')).toBe(true);
+      expect(h.mount.querySelector('.sg-bg')).not.toBeNull();
+      expect(h.mount.querySelector('.sg-fg')).not.toBeNull();
+
+      // Calling playSingularity a second time while active is a no-op (idempotent).
+      h.hud.playSingularity([{ prompt: 'Duplicate', tier: 'race', name: 'mutex', pushed: 5 }], 2562, 7);
+      expect(h.mount.querySelectorAll('.sg-bg')).toHaveLength(1);
+
+      // Advance past Act 1 (4600ms) + Act 2 (1250ms) + Act 3 card reveal (960ms)
+      vi.advanceTimersByTime(7200);
+      expect(h.$('[data-el="result"]').hidden).toBe(false);
+      expect(h.$('[data-el="result"]').classList.contains('is-bottom')).toBe(true);
+      expect(h.$('[data-el="wordmark"]').getAttribute('aria-label')).toBe("You've reached the bottom");
+      // Bottom summary shows only frames (no dot separator or "Landauer Limit" label).
+      expect(h.$('[data-el="headline"]').textContent).not.toContain('Landauer Limit');
+
+      const teBtn = h.$<HTMLButtonElement>('[data-el="trueEndlessBtn"]');
+      const teNote = h.$<HTMLElement>('[data-el="trueEndlessNote"]');
+      expect(teBtn.hidden).toBe(false);
+      expect(teBtn.getAttribute('aria-disabled')).toBe('true');
+      teBtn.click();
+      expect(teNote.hidden).toBe(false);
+      expect(teNote.textContent).toBe('Not available today.');
+
+      // Switching games cleans up singularity canvases & classes cleanly.
+      h.hud.setGame(new Game(SET, 1, { timer: true, unlimited: false, autocorrect: 'confirm' }), '2026-11-28');
+      expect(h.mount.classList.contains('in-singularity')).toBe(false);
+      expect(h.mount.querySelector('.sg-bg')).toBeNull();
+      expect(h.mount.querySelector('.sg-fg')).toBeNull();
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });

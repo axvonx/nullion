@@ -16,11 +16,14 @@ import { finishDaily } from './game/stats';
 import { canPersistRun, clearRun, hasRun, loadBest, loadRun, newRunSeed, savedRunSeed, saveRun } from './game/endless-save';
 import { LOOK_SLOTS, looks, type LookSlot } from './looks';
 import { Scene } from './render/scene';
+import { ENDLESS_SINGULARITY_DEPTH } from './render/singularity';
 import { DEFAULT_SETTINGS, settings, type Settings } from './settings';
 import { prefs } from './prefs';
 import { sound } from './audio/sound';
 import { startFavicon } from './ui/favicon';
+import { rowsOf } from './ui/end-card';
 import { Hud } from './ui/hud';
+import { READ_MS } from './game/game';
 
 /**
  * Dev server and `npm run build:debug` include the 🐞 menu; `npm run build` strips it. Kept as a local constant
@@ -258,9 +261,50 @@ async function boot() {
   requestAnimationFrame(tick);
 
   if (DEBUG) {
+    let triggeringSingularity = false;
+    const triggerSingularity = async () => {
+      if (triggeringSingularity) return;
+      triggeringSingularity = true;
+      try {
+        endlessDebugMode = 'endless';
+        teleport = false;
+        await startDay(true);
+        // Procedurally fill the Endless run quickly with real bank answers up to the Landauer circle center.
+        const maxSteps = 180;
+        let simNow = clock() - maxSteps * (READ_MS + 1);
+        game.start(simNow);
+        let guard = 0;
+        while (game.depth < ENDLESS_SINGULARITY_DEPTH && guard < maxSteps) {
+          guard++;
+          simNow += READ_MS + 1;
+          game.tick(simNow);
+          const cur = game.current();
+          if (!cur) break;
+          const entries = game.set.entries(cur.question.id);
+          if (!entries.length) break;
+          const pick = entries[Math.floor(Math.random() * entries.length)]!;
+          const res = game.submit(pick.name, simNow);
+          if (res.kind !== 'accepted') break;
+          if (game.depth >= ENDLESS_SINGULARITY_DEPTH) break;
+          game.advance(simNow);
+        }
+        const displayDepth = Math.max(game.depth, ENDLESS_SINGULARITY_DEPTH);
+        // Jump just above the Landauer Limit boundary, then dive smoothly into the exact center of the Landauer circle!
+        const approachDepth = Math.max(0, ENDLESS_SINGULARITY_DEPTH - 108);
+        const runGame = game;
+        scene.setTarget(approachDepth, true);
+        scene.diveTo(ENDLESS_SINGULARITY_DEPTH, 'bitflip', 13, false, () => {
+          if (game !== runGame) return;
+          hud.playSingularity(rowsOf(runGame), displayDepth, runGame.puzzle);
+        });
+        hud.update(performance.now(), approachDepth, clock());
+      } finally {
+        triggeringSingularity = false;
+      }
+    };
     settings.subscribe(() => restart());
     const { mountDebugMenu } = await import('./debug/menu');
-    mountDebugMenu({ scene, hud, game: () => game, restart: () => restart(true), sets: SETS, quips });
+    mountDebugMenu({ scene, hud, game: () => game, restart: () => restart(true), triggerSingularity, sets: SETS, quips });
   }
 }
 

@@ -679,6 +679,30 @@ export class Scene {
   }
 
   /**
+   * Exact screen-space center of the Landauer Limit Event Horizon setpiece in CSS pixels of the (zoomed) page.
+   * Derived directly from the Landauer band & setpiece geometry (`setpieces.ts`: `bot = min(b.bottom, b.top + 340)`,
+   * `landauer.ts`: `base + 56 = bot + 46`), completely independent of the cursor's current sway, lead, or nudge.
+   */
+  landauerCenterCss(): { x: number; y: number } {
+    const camY = Math.round(worldY(this.cam, 'endless') - this.cursorY);
+    const lastIdx = ENDLESS_LAYERS.length - 1;
+    const bTop = bandTop(lastIdx, 'endless') - camY;
+    const bBottom = bandBottom(lastIdx, 'endless') - camY;
+    const bot = Math.min(bBottom, bTop + 340);
+    const sceneX = Math.round(this.W / 2);
+    const sceneY = Math.round(bot) + 46;
+    const rect = this.canvas.getBoundingClientRect();
+    if (rect.width > 0 && rect.height > 0 && this.W > 0 && this.H > 0) {
+      return {
+        x: toCss(rect.left + (sceneX / this.W) * rect.width),
+        y: toCss(rect.top + (sceneY / this.H) * rect.height),
+      };
+    }
+    const scale = pixelScale(window.innerWidth, window.innerHeight);
+    return { x: toCss(sceneX * scale), y: toCss(sceneY * scale) };
+  }
+
+  /**
    * The reveal's backdrop as the frame buffer degrading on purpose: the picture behind the cursor drops to coarser
    * and coarser blocks (1 → 2 → 4 → 8 over VIGNETTE_MS, and back on release), is quantised to the layer's own palette
    * (the final colour-depth pass does this for the layers that have one; full-colour rows get a coarse 3-level

@@ -1,0 +1,252 @@
+/* Landauer Limit Singularity Finale (End of Endless) */
+
+.sg-bg,
+.sg-fg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* Smooth anti-aliased gravitational distortion on backdrop; crisp pixelated sprites on foreground props. */
+.sg-bg {
+  z-index: 42;
+}
+
+.sg-fg {
+  z-index: 62;
+  image-rendering: pixelated;
+}
+
+/* During Act 4 (victory card up), keep the card narrow so the replay wall & bouncing props frame it, with bold typography filling its width. */
+#app.in-singularity .console.has-result {
+  z-index: 52;
+  width: min(560px, calc(100vw / var(--ui, 1) - 44px));
+  max-width: min(560px, calc(100vw / var(--ui, 1) - 44px));
+  background: rgba(14, 12, 22, 0.94);
+  box-shadow: 0 0 0 2px rgba(156, 224, 255, 0.45), 0 18px 60px rgba(0, 0, 0, 0.85);
+}
+
+#app.in-singularity .bar,
+#app.in-singularity .layer-stack,
+#app.in-singularity .reveal,
+#app.in-singularity .notice,
+#app.in-singularity .te-nav {
+  pointer-events: none;
+}
+
+.result.is-bottom .wordmark {
+  flex-direction: column;
+  gap: 8px;
+}
+
+.result.is-bottom .wm-bottom-line {
+  display: block;
+  width: min(460px, 100%);
+  max-width: 100%;
+  height: auto;
+}
+
+.result.is-bottom .headline {
+  font-size: 32px;
+  margin: 10px 0 14px;
+}
+
+.result.is-bottom .eod-h {
+  font-size: 13px;
+}
+
+.result.is-bottom .bt-row {
+  font-size: 21px;
+  min-height: 40px;
+}
+
+.result.is-bottom .bt-detail {
+  font-size: 17px;
+}
+
+.result.is-bottom .share-big {
+  font-size: 17px;
+}
+
+.result.is-bottom .true-endless-btn,
+.result.is-bottom .endless-go {
+  font-size: 15px;
+}
+
+.result.is-bottom .endless-best,
+.result.is-bottom .next-day {
+  font-size: 23px;
+}
+
+.result.is-bottom .fm-end-text strong {
+  font-size: 13px;
+}
+
+.result.is-bottom .fm-end-sub {
+  font-size: 20px;
+}
+
+/* Grand single-column full-stack scroll (never 2 columns) with tight margins and bold, room-filling layer labels. */
+.result.is-bottom .eod-summary {
+  padding: 14px 8px 12px;
+}
+
+.result.is-bottom .eod-stack,
+.result.is-bottom .eod-stack.wide {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding-inline: 26px;
+  box-sizing: border-box;
+  gap: 5px;
+}
+
+.result.is-bottom .eod-stack .ls-badge .ls-inner {
+  padding: 8px 10px;
+  min-height: 42px;
+  gap: 11px;
+  width: 100%;
+}
+
+.result.is-bottom .eod-stack .ls-icon {
+  width: 24px;
+  height: 24px;
+  flex: none;
+}
+
+.result.is-bottom .eod-stack .ls-bitmap {
+  flex: 1 1 auto;
+  width: 100%;
+  max-width: calc(100% - 35px);
+  height: auto;
+  max-height: 24px;
+  display: block;
+}
+
+/* Ambient black-hole gravitational breathing warp on the Landauer Limit badge and its adjacent ▶ / ◀ arrows. */
+.result.is-bottom .eod-stack li.is-current {
+  animation: sg-landauer-row-warp 3.8s ease-in-out infinite;
+}
+
+.result.is-bottom .eod-stack li.is-current .ls-badge.is-current {
+  transform-origin: center center;
+  animation: sg-landauer-badge-warp 3.8s ease-in-out infinite;
+}
+
+.result.is-bottom .eod-stack li.is-current::before {
+  left: -20px;
+  font-size: 13px;
+  animation: sg-landauer-arrow-l 3.8s ease-in-out infinite;
+}
+
+.result.is-bottom .eod-stack li.is-current::after {
+  right: -20px;
+  font-size: 13px;
+  animation: sg-landauer-arrow-r 3.8s ease-in-out infinite;
+}
+
+@keyframes sg-landauer-row-warp {
+  0%, 100% {
+    filter: drop-shadow(0 0 8px rgba(156, 224, 255, 0.35));
+  }
+  38% {
+    filter: drop-shadow(0 0 18px rgba(156, 224, 255, 0.72));
+  }
+  72% {
+    filter: drop-shadow(0 0 12px rgba(197, 139, 255, 0.55));
+  }
+}
+
+@keyframes sg-landauer-badge-warp {
+  0%, 100% {
+    transform: scale(1.03, 1.02) skewX(0deg);
+    box-shadow:
+      inset 0 0 0 2px var(--ls-accent),
+      inset 0 0 14px var(--ls-tint),
+      0 0 12px var(--ls-tint),
+      2px 2px 0 rgba(0, 0, 0, 0.55);
+  }
+  35% {
+    /* Subtle gravitational inhale inward toward the singularity center */
+    transform: scale(0.955, 1.075) skewX(-1.4deg);
+    box-shadow:
+      inset 0 0 0 2px #d8f4ff,
+      inset 0 0 24px rgba(156, 224, 255, 0.42),
+      0 0 24px rgba(156, 224, 255, 0.55),
+      0 0 4px #000;
+  }
+  70% {
+    /* Subtle gravitational exhale outward */
+    transform: scale(1.07, 0.965) skewX(1.2deg);
+    box-shadow:
+      inset 0 0 0 2px var(--ls-accent),
+      inset 0 0 20px var(--ls-tint),
+      0 0 20px rgba(197, 139, 255, 0.48),
+      2px 2px 0 rgba(0, 0, 0, 0.55);
+  }
+}
+
+@keyframes sg-landauer-arrow-l {
+  0%, 100% {
+    transform: translate(0, -50%) scale(1, 1);
+    text-shadow: 0 0 6px rgba(156, 224, 255, 0.5);
+  }
+  35% {
+    transform: translate(6px, -50%) scale(1.26, 0.78) skewY(-6deg);
+    text-shadow: 0 0 12px rgba(156, 224, 255, 0.9);
+  }
+  70% {
+    transform: translate(-3px, -50%) scale(0.88, 1.18) skewY(4deg);
+    text-shadow: 0 0 9px rgba(197, 139, 255, 0.75);
+  }
+}
+
+@keyframes sg-landauer-arrow-r {
+  0%, 100% {
+    transform: translate(0, -50%) scale(1, 1);
+    text-shadow: 0 0 6px rgba(156, 224, 255, 0.5);
+  }
+  35% {
+    transform: translate(-6px, -50%) scale(1.26, 0.78) skewY(6deg);
+    text-shadow: 0 0 12px rgba(156, 224, 255, 0.9);
+  }
+  70% {
+    transform: translate(3px, -50%) scale(0.88, 1.18) skewY(-4deg);
+    text-shadow: 0 0 9px rgba(197, 139, 255, 0.75);
+  }
+}
+
+.still .result.is-bottom .eod-stack li.is-current,
+.still .result.is-bottom .eod-stack li.is-current .ls-badge.is-current,
+.still .result.is-bottom .eod-stack li.is-current::before,
+.still .result.is-bottom .eod-stack li.is-current::after {
+  animation: none;
+  filter: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .result.is-bottom .eod-stack li.is-current,
+  .result.is-bottom .eod-stack li.is-current .ls-badge.is-current,
+  .result.is-bottom .eod-stack li.is-current::before,
+  .result.is-bottom .eod-stack li.is-current::after {
+    animation: none;
+    filter: none;
+  }
+}
+
+.true-endless-btn.is-disabled {
+  opacity: 0.52;
+  filter: grayscale(0.75);
+  cursor: not-allowed;
+}
+
+.true-endless-btn.is-disabled:hover {
+  opacity: 0.65;
+}
+
+.true-endless-note {
+  margin-top: 4px;
+  font-size: 16px;
+  color: var(--muted, #9b95ab);
+  text-align: center;
+}

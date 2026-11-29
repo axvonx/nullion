@@ -1366,6 +1366,172 @@ export class SoundEngine {
   }
 
   /**
+   * Landauer Singularity Finale — Act 1: Gravitational Lock-In & Spaghettification.
+   * Downward-sweeping resonant sub-bass + accelerating Landauer sine bit-erasure ticks + reverse-envelope suction.
+   */
+  singularityPull(durSec = 2.6) {
+    this.stopReactions();
+    const ctx = this.ensureCtx();
+    if (!ctx) return;
+    this.duckAmbience(durSec + 4.5);
+    const t = ctx.currentTime;
+    // Deep downward gravitational well sweep
+    this.voice(ctx, {
+      freq: 140,
+      toFreq: 32,
+      at: t,
+      dur: durSec,
+      wave: 'sawtooth',
+      filterHz: 1200,
+      toFilterHz: 95,
+      q: 4.2,
+      gain: 0.34,
+      attack: 0.25,
+      crush: true,
+      track: true,
+    });
+    this.voice(ctx, {
+      freq: 70,
+      toFreq: 26,
+      at: t,
+      dur: durSec,
+      wave: 'sine',
+      gain: 0.42,
+      attack: 0.3,
+      reverb: 0.3,
+      track: true,
+    });
+    // Reverse-envelope suction noise building into the event horizon
+    this.noiseBurst(ctx, {
+      at: t,
+      dur: durSec * 0.96,
+      type: 'bandpass',
+      filterHz: 320,
+      toFilterHz: 3800,
+      q: 2.8,
+      gain: 0.36,
+      attack: durSec * 0.88,
+      crush: true,
+      track: true,
+    });
+    // Accelerating Landauer bit-erasure sine pings (time dilation as everything stretches inward)
+    const ticks = 22;
+    for (let i = 0; i < ticks; i++) {
+      const p = i / (ticks - 1);
+      // Exponentially compressed timing near the collapse
+      const at = t + (1 - Math.pow(1 - p, 2.15)) * (durSec * 0.94);
+      const freq = 330 * Math.pow(3.6, p);
+      const pan = Math.sin(i * 1.45) * (0.85 * (1 - p));
+      this.fmVoice(ctx, {
+        carrierHz: freq,
+        toCarrierHz: freq * (1 - 0.14 * p),
+        modRatio: 2.0 + p * 1.5,
+        modIndex: 90 + p * 260,
+        at,
+        dur: Math.max(0.03, 0.14 * (1 - p * 0.72)),
+        gain: 0.12 + p * 0.18,
+        pan,
+        reverb: 0.45,
+        track: true,
+      });
+    }
+    // Final pinch snap right before blackout
+    this.thud(ctx, t + durSec - 0.04, 240, 28, 0.16, 0.55, true);
+  }
+
+  /** Landauer Singularity Finale — Act 2: Near-silent vacuum hold with a lone 45 Hz sub-throb & Hawking ping. */
+  singularityBlackout(durSec = 0.75) {
+    const ctx = this.ensureCtx();
+    if (!ctx) return;
+    const t = ctx.currentTime;
+    this.voice(ctx, { freq: 45, toFreq: 38, at: t, dur: durSec, wave: 'sine', gain: 0.14, attack: 0.08, reverb: 0.2, track: true });
+    this.voice(ctx, {
+      freq: 1760,
+      toFreq: 1320,
+      at: t + durSec * 0.62,
+      dur: 0.18,
+      wave: 'sine',
+      gain: 0.12,
+      reverb: 0.7,
+      track: true,
+    });
+  }
+
+  /** Landauer Singularity Finale — Act 3: Outward distortion explosion + triumphant warm harmonic pad. */
+  singularityExplode() {
+    const ctx = this.ensureCtx();
+    if (!ctx) return;
+    const t = ctx.currentTime;
+    // Layered sub-drop boom
+    this.thud(ctx, t, 140, 26, 0.65, 0.72, true);
+    this.voice(ctx, { freq: 82.41, toFreq: 32.7, at: t, dur: 0.9, wave: 'triangle', filterHz: 420, gain: 0.44, track: true });
+    // Crisp bit-crushed outward shockwave burst
+    this.noiseBurst(ctx, { at: t, dur: 0.42, type: 'bandpass', filterHz: 4200, toFilterHz: 260, q: 1.4, gain: 0.44, crush: true, track: true });
+    this.noiseBurst(ctx, { at: t, dur: 0.16, type: 'highpass', filterHz: 2600, gain: 0.34, track: true });
+    // Radiant stereo FM shimmer arpeggio fanning outward
+    const notes = [261.63, 329.63, 392.0, 523.25, 659.25, 783.99, 1046.5];
+    notes.forEach((f, i) => {
+      const pan = -0.75 + (i / (notes.length - 1)) * 1.5;
+      this.fmVoice(ctx, {
+        carrierHz: f,
+        toCarrierHz: f * 1.005,
+        modRatio: 2,
+        modIndex: 220,
+        at: t + 0.03 + i * 0.045,
+        dur: 1.8 - i * 0.1,
+        gain: 0.18,
+        swell: true,
+        pan,
+        reverb: 0.85,
+        track: true,
+      });
+    });
+    // Warm resolving triumph chord pad
+    [130.81, 261.63, 329.63, 392.0, 493.88].forEach((f, i) => {
+      this.voice(ctx, {
+        freq: f,
+        at: t + 0.12,
+        dur: 2.6,
+        wave: i === 0 ? 'triangle' : 'pulse25',
+        filterHz: 2600,
+        toFilterHz: 850,
+        q: 1.2,
+        detune: (i - 2) * 6,
+        gain: i === 0 ? 0.24 : 0.13,
+        attack: 0.22,
+        pan: (i - 2) * 0.3,
+        reverb: 0.75,
+        track: true,
+      });
+    });
+  }
+
+  private lastBounceAt = 0;
+  /** Soft, rate-limited pixel clink when foreground finale props bounce off each other or the card perimeter. */
+  singularityBounce(pan = 0, intensity = 0.6) {
+    if (!this.enabled || !this.ctx || !('state' in this.ctx) || (this.ctx as AudioContext).state !== 'running') return;
+    const nowMs = performance.now();
+    if (nowMs - this.lastBounceAt < 95) return;
+    this.lastBounceAt = nowMs;
+    const ctx = this.ctx;
+    const t = ctx.currentTime;
+    const p = Math.max(-0.85, Math.min(0.85, pan));
+    const scale = [523.25, 587.33, 659.25, 783.99, 880, 1046.5];
+    const freq = scale[Math.floor(Math.random() * scale.length)]!;
+    this.voice(ctx, {
+      freq,
+      toFreq: freq * 1.08,
+      at: t,
+      dur: 0.055,
+      wave: 'triangle',
+      filterHz: 2600,
+      gain: Math.min(0.11, 0.04 + intensity * 0.06),
+      pan: p,
+      reverb: 0.5,
+    });
+  }
+
+  /**
    * Render any procedural sound offline to a 16-bit WAV Blob (for dumping into `sounds/` to inspect/edit in a DAW).
    */
   async exportWav(play: (engine: SoundEngine) => void, durationSec = 2.5, sampleRate = 44100): Promise<Blob | null> {

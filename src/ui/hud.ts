@@ -36,6 +36,7 @@ import { mountUiScale, toCss } from './ui-scale';
 import { recordMiss } from '../game/misses';
 import { browserStorage } from '../game/daily-save';
 import { storageKey } from '../keys';
+import { ENDLESS_SINGULARITY_DEPTH, SingularityFinale, type SingularityClip } from '../render/singularity';
 
 /** Below this share of the answer time left, the watchdog goes into its low-time state. */
 export const LOW_TIME = 0.25;
@@ -129,6 +130,8 @@ export class Hud {
   private readonly tableCheck: TableCheck;
   private readonly howModal: ModalHandle;
   private readonly tutorial: Tutorial;
+  private readonly singularity = new SingularityFinale();
+  private singularityTriggered = false;
 
   /**
    * Debug hooks. `watchdogOverride` shows this share of time left instead of the game's (the rail's timer demo);
@@ -344,6 +347,7 @@ ${REVEAL_HTML}`;
     this.els.form!.addEventListener('submit', (ev) => {
       ev.preventDefault();
       if (this.tutorial.handleSubmit(this.input.value, now())) return;
+      if (this.singularityTriggered || this.singularity.isActive) return;
       // Enter while the reveal is up means "Unwind further", once; never a submit behind the reveal.
       if (this.reveal.isOpen) {
         this.reveal.unwind(now());
@@ -459,7 +463,7 @@ ${REVEAL_HTML}`;
     window.addEventListener('touchcancel', endTouchScroll, { passive: true });
     window.addEventListener('keydown', (ev) => {
       if (!this.root.isConnected) return;
-      if (ev.key === 'Enter' && !ev.defaultPrevented && !ev.metaKey && !ev.ctrlKey && !ev.altKey && this.reveal.isOpen && !this.hasOpenOverlay()) {
+      if (ev.key === 'Enter' && !ev.defaultPrevented && !ev.metaKey && !ev.ctrlKey && !ev.altKey && this.reveal.isOpen && !this.hasOpenOverlay() && !this.singularityTriggered && !this.singularity.isActive) {
         // Default Enter to "Unwind further" when nothing else is focused (e.g., after clicking the canvas/background).
         const active = document.activeElement;
         const nothingElseFocused =
@@ -571,6 +575,8 @@ ${REVEAL_HTML}`;
 
   setGame(g: Game, _dateLabel: string, statsSource?: () => StatsOutcome) {
     if (this.tutorial.isActive) this.tutorial.exit(false);
+    this.singularity.stop();
+    this.singularityTriggered = false;
     this.game = g;
     this.historyPage = 'latest';
     this.restoreDraft(g);
@@ -999,9 +1005,14 @@ ${REVEAL_HTML}`;
         this.barked = p.round;
         this.barkFx();
       }
-      // The round waits on the reveal's button. Open the reveal once the dive has landed (or at once for a timeout);
-      // opening it here rather than from the dive's callback means an interrupted dive can't strand the round.
-      if (this.reveal.shownRound !== p.round && !this.scene?.diving) this.reveal.showRound(p.round, r!);
+      // In Endless, reaching the center of the Landauer Limit circle triggers the Singularity Finale instead of a normal reveal.
+      if (g.mode === 'endless' && g.depth >= ENDLESS_SINGULARITY_DEPTH && !this.scene?.diving && !this.singularityTriggered) {
+        this.playSingularity(rowsOf(g), g.depth, g.puzzle);
+      } else if (!this.singularityTriggered && !this.singularity.isActive && this.reveal.shownRound !== p.round && !this.scene?.diving) {
+        // The round waits on the reveal's button. Open the reveal once the dive has landed (or at once for a timeout);
+        // opening it here rather than from the dive's callback means an interrupted dive can't strand the round.
+        this.reveal.showRound(p.round, r!);
+      }
     } else if (p.kind === 'done') {
       this.input.disabled = true;
       left = 0;
@@ -1254,7 +1265,9 @@ ${REVEAL_HTML}`;
         fb.className = 'feedback ok';
         fb.textContent = res.corrected ? text('console.corrected', { name: res.entry.name }) : '';
         // The reveal opens from update() once the dive has landed (the round then waits on its button).
-        if (res.pushed > 0) scene.diveTo(g.depth, t.id, res.pushed);
+        // In Endless, cap the dive camera at the Landauer Event Horizon center so big final answers never overshoot it.
+        const diveTarget = g.mode === 'endless' ? Math.min(g.depth, ENDLESS_SINGULARITY_DEPTH) : g.depth;
+        if (res.pushed > 0) scene.diveTo(diveTarget, t.id, res.pushed);
         else scene.react(t.id);
         return;
       }
@@ -1263,6 +1276,40 @@ ${REVEAL_HTML}`;
         throw new Error(`Hud: unhandled submit result ${JSON.stringify(unknown)}`);
       }
     }
+  }
+
+  /** Play the 4-act Landauer Limit Singularity Finale, culminating in the Endless Victory Card. */
+  playSingularity(rows: RecordRow[], depth: number, puzzle: number) {
+    if (!this.scene) throw new Error('Hud.playSingularity before bind()');
+    if (this.singularityTriggered || this.singularity.isActive) return;
+    this.singularityTriggered = true;
+    this.reveal.close(false);
+    let cumDepth = 0;
+    const clips: SingularityClip[] = [];
+    for (const r of rows) {
+      const pushed = r.pushed ?? (r.tier ? TIERS[r.tier].frames : 0);
+      const layer = layerAt(cumDepth, 'endless').id;
+      if (r.prompt) {
+        clips.push({
+          prompt: r.prompt,
+          answer: r.name ?? '',
+          tier: r.tier,
+          pushed,
+          timedOut: r.timedOut,
+          layer,
+        });
+      }
+      cumDepth += pushed;
+    }
+    this.singularity.start({
+      root: this.root,
+      clips,
+      origin: () => this.scene!.landauerCenterCss(),
+      onShowCard: () => {
+        this.card.show(rows, depth, puzzle, { bottom: true });
+      },
+      cardRect: () => (this.card.isShown && !this.card.isStowed ? this.els.console!.getBoundingClientRect() : null),
+    });
   }
 
   /** End of day: the result card, straight away (no replay): the day's backtrace, most recent frame first. */
