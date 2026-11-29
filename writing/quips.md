@@ -1,7 +1,6 @@
-# Dynamic Reveal Quips (Debug)
+# Dynamic Reveal Quips
 
-Prose pools for the debug-only dynamic reveal quip engine (`src/debug/quip-engine.ts`).
-Uses the strict `writing/` grammar (`src/data/writing-format.ts`), but lives under `writing/debug/` so production builds never bundle it.
+Prose pools for the dynamic reveal quip engine (`src/game/quip-engine.ts`), loaded via `src/text.ts` (`variants('quips.*')`).
 All lines must stay `<= 60` characters even after `{layer}` is replaced with the longest Endless layer name (`Photolithography & Lattice`, 26 chars).
 
 ## quips.neutral.off-by-one

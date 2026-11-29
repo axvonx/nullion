@@ -11,6 +11,7 @@ import { layerAt, rulesFor } from './core/modes';
 import { BANK_QUESTIONS, loadBankTerms, scheduledQuestions } from './data/bank';
 import { browserStorage, canPersistDaily, clearDaily, loadDaily, saveDaily, type SaveStorage } from './game/daily-save';
 import { Game } from './game/game';
+import { mountDynamicQuips } from './game/quip-engine';
 import { finishDaily } from './game/stats';
 import { canPersistRun, clearRun, hasRun, loadBest, loadRun, newRunSeed, savedRunSeed, saveRun } from './game/endless-save';
 import { LOOK_SLOTS, looks, type LookSlot } from './looks';
@@ -222,6 +223,7 @@ async function boot() {
   syncBackground();
   window.addEventListener('pagehide', flushSave);
   await startDay();
+  const quips = mountDynamicQuips({ hud, game: () => game });
 
   // Debug deep link: ?depth=N opens scroll-only mode parked at that depth (not persisted).
   const depthParam = DEBUG ? new URLSearchParams(location.search).get('depth') : null;
@@ -258,7 +260,7 @@ async function boot() {
   if (DEBUG) {
     settings.subscribe(() => restart());
     const { mountDebugMenu } = await import('./debug/menu');
-    mountDebugMenu({ scene, hud, game: () => game, restart: () => restart(true), sets: SETS });
+    mountDebugMenu({ scene, hud, game: () => game, restart: () => restart(true), sets: SETS, quips });
   }
 }
 

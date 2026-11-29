@@ -2,13 +2,13 @@ import type { AnswerSetSource } from '../core/answers';
 import { LAYERS, MAX_DEPTH } from '../core/layers';
 import { TIERS } from '../core/tiers';
 import type { Game } from '../game/game';
+import type { DynamicQuipsController } from '../game/quip-engine';
 import { LOOK_SLOTS, looks, type LookSlot } from '../looks';
 import type { Scene } from '../render/scene';
 import type { Hud } from '../ui/hud';
 import { settings } from '../settings';
 import './menu.css';
 import { mountQuipDrawer } from './quip-drawer';
-import { mountDynamicQuips } from './quip-engine';
 import { mountRail } from './rail';
 
 export interface DebugHooks {
@@ -17,6 +17,7 @@ export interface DebugHooks {
   game(): Game;
   restart(): void;
   sets: Record<string, AnswerSetSource>;
+  quips: DynamicQuipsController;
 }
 
 /** Debug build only. Everything here is generated from the settings, looks and tier tables. */
@@ -35,7 +36,7 @@ export function mountDebugMenu(h: DebugHooks) {
   panel.hidden = true;
   document.body.append(btn, panel);
   mountRail(h);
-  const quips = mountDynamicQuips(h);
+  const { quips } = h;
   mountQuipDrawer(quips, h);
 
   btn.addEventListener('click', () => {

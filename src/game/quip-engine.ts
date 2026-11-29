@@ -1,13 +1,13 @@
-import quipsMd from '../../writing/debug/quips.md?raw';
 import { isSignificantFuzzyMatch } from '../core/match';
 import { layerAt, layerIndexAt, layersFor } from '../core/modes';
 import type { TierId } from '../core/tiers';
-import { parseWritingFile } from '../data/writing-format';
-import { browserStorage } from '../game/daily-save';
-import { loadBest } from '../game/endless-save';
-import type { Game, Round } from '../game/game';
-import { manualStore } from '../game/manual';
+import { storageKey } from '../keys';
+import { variants } from '../text';
 import type { Hud } from '../ui/hud';
+import { browserStorage } from './daily-save';
+import { loadBest } from './endless-save';
+import type { Game, Round } from './game';
+import { manualStore } from './manual';
 
 export type QuipTier = TierId | 'timeout';
 export type QuipMode = 'daily' | 'endless';
@@ -179,16 +179,8 @@ export interface QuipDecision {
 }
 
 // ---------------------------------------------------------------------------
-// Prose Pools (loaded from writing/debug/quips.md via strict writing-format)
+// Prose Pools (loaded from writing/quips.md via src/text.ts)
 // ---------------------------------------------------------------------------
-
-const QUIP_ENTRIES = new Map(parseWritingFile('writing/debug/quips.md', quipsMd).map((s) => [s.key, s.texts]));
-
-function quipPool(key: string): readonly string[] {
-  const list = QUIP_ENTRIES.get(key);
-  if (!list || list.length === 0) throw new Error(`missing quip pool '${key}' in writing/debug/quips.md`);
-  return list;
-}
 
 function pairFrame(line: string): 'parallel' | 'pivot' | 'pair' {
   if (line.includes('. Still ')) return 'parallel';
@@ -196,66 +188,66 @@ function pairFrame(line: string): 'parallel' | 'pivot' | 'pair' {
   return 'pair';
 }
 
-function pairPool(key: string): readonly (readonly [string, string])[] {
-  return quipPool(key).map((line) => [pairFrame(line), line] as const);
+function asPairs(lines: readonly string[]): readonly (readonly [string, string])[] {
+  return lines.map((line) => [pairFrame(line), line] as const);
 }
 
 export const NEUTRAL_QUIPS: Record<QuipTier, readonly string[]> = {
-  'off-by-one': quipPool('quips.neutral.off-by-one'),
-  womm: quipPool('quips.neutral.womm'),
-  npe: quipPool('quips.neutral.npe'),
-  leak: quipPool('quips.neutral.leak'),
-  race: quipPool('quips.neutral.race'),
-  heisenbug: quipPool('quips.neutral.heisenbug'),
-  bitflip: quipPool('quips.neutral.bitflip'),
-  timeout: quipPool('quips.neutral.timeout'),
+  'off-by-one': variants('quips.neutral.off-by-one'),
+  womm: variants('quips.neutral.womm'),
+  npe: variants('quips.neutral.npe'),
+  leak: variants('quips.neutral.leak'),
+  race: variants('quips.neutral.race'),
+  heisenbug: variants('quips.neutral.heisenbug'),
+  bitflip: variants('quips.neutral.bitflip'),
+  timeout: variants('quips.neutral.timeout'),
 };
 
 export const DIM_QUIPS: Record<string, readonly string[]> = {
-  shallow: quipPool('quips.dim.shallow'),
-  deep: quipPool('quips.dim.deep'),
-  'break-up': quipPool('quips.dim.break-up'),
-  'break-down': quipPool('quips.dim.break-down'),
-  fuzzer: quipPool('quips.dim.fuzzer'),
-  'womm-habit': quipPool('quips.dim.womm-habit'),
-  'cleaned-up': quipPool('quips.dim.cleaned-up'),
-  reflexive: quipPool('quips.dim.reflexive'),
-  'clock-rider': quipPool('quips.dim.clock-rider'),
-  'idle-skipper': quipPool('quips.dim.idle-skipper'),
-  oscillating: quipPool('quips.dim.oscillating'),
+  shallow: variants('quips.dim.shallow', { layer: '{layer}' }),
+  deep: variants('quips.dim.deep', { layer: '{layer}' }),
+  'break-up': variants('quips.dim.break-up', { layer: '{layer}' }),
+  'break-down': variants('quips.dim.break-down'),
+  fuzzer: variants('quips.dim.fuzzer'),
+  'womm-habit': variants('quips.dim.womm-habit'),
+  'cleaned-up': variants('quips.dim.cleaned-up'),
+  reflexive: variants('quips.dim.reflexive'),
+  'clock-rider': variants('quips.dim.clock-rider'),
+  'idle-skipper': variants('quips.dim.idle-skipper'),
+  oscillating: variants('quips.dim.oscillating'),
 };
 
 export const CURATED_PAIRS: Record<string, readonly (readonly [string, string])[]> = {
-  'fuzzer+deep': pairPool('quips.pair.fuzzer-deep'),
-  'fuzzer+shallow': pairPool('quips.pair.fuzzer-shallow'),
-  'clock-rider+shallow': pairPool('quips.pair.clock-rider-shallow'),
-  'clock-rider+deep': pairPool('quips.pair.clock-rider-deep'),
-  'reflexive+shallow': pairPool('quips.pair.reflexive-shallow'),
-  'reflexive+deep': pairPool('quips.pair.reflexive-deep'),
-  'womm-habit+break-up': pairPool('quips.pair.womm-habit-break-up'),
+  'fuzzer+deep': asPairs(variants('quips.pair.fuzzer-deep')),
+  'fuzzer+shallow': asPairs(variants('quips.pair.fuzzer-shallow')),
+  'clock-rider+shallow': asPairs(variants('quips.pair.clock-rider-shallow')),
+  'clock-rider+deep': asPairs(variants('quips.pair.clock-rider-deep', { layer: '{layer}' })),
+  'reflexive+shallow': asPairs(variants('quips.pair.reflexive-shallow')),
+  'reflexive+deep': asPairs(variants('quips.pair.reflexive-deep', { layer: '{layer}' })),
+  'womm-habit+break-up': asPairs(variants('quips.pair.womm-habit-break-up')),
 };
 
 export const STAKES_QUIPS: Record<string, readonly string[]> = {
-  brink: quipPool('quips.stakes.brink'),
-  healed: quipPool('quips.stakes.healed'),
-  'new-best': quipPool('quips.stakes.new-best'),
-  'milestone-ring-2': quipPool('quips.stakes.milestone-ring-2'),
-  'milestone-uarch': quipPool('quips.stakes.milestone-uarch'),
-  'milestone-landauer': quipPool('quips.stakes.milestone-landauer'),
+  brink: variants('quips.stakes.brink'),
+  healed: variants('quips.stakes.healed'),
+  'new-best': variants('quips.stakes.new-best'),
+  'milestone-ring-2': variants('quips.stakes.milestone-ring-2'),
+  'milestone-uarch': variants('quips.stakes.milestone-uarch'),
+  'milestone-landauer': variants('quips.stakes.milestone-landauer'),
 };
 
 export const ONE_OFF_QUIPS: Record<string, readonly string[]> = {
-  'deleted-better': quipPool('quips.one-off.deleted-better'),
-  'hint-baiter': quipPool('quips.one-off.hint-baiter'),
-  'autocorrect-rescue': quipPool('quips.one-off.autocorrect-rescue'),
-  'duplicate-freeze': quipPool('quips.one-off.duplicate-freeze'),
-  'sub-2s-sniper': quipPool('quips.one-off.sub-2s-sniper'),
-  'watchdog-commit': quipPool('quips.one-off.watchdog-commit'),
-  'dead-air-huddle': quipPool('quips.one-off.dead-air-huddle'),
-  'clutch-mode': quipPool('quips.one-off.clutch-mode'),
-  priorities: quipPool('quips.one-off.priorities'),
-  'curtain-peeker': quipPool('quips.one-off.curtain-peeker'),
-  'phoning-a-friend': quipPool('quips.one-off.phoning-a-friend'),
+  'deleted-better': variants('quips.one-off.deleted-better'),
+  'hint-baiter': variants('quips.one-off.hint-baiter'),
+  'autocorrect-rescue': variants('quips.one-off.autocorrect-rescue'),
+  'duplicate-freeze': variants('quips.one-off.duplicate-freeze'),
+  'sub-2s-sniper': variants('quips.one-off.sub-2s-sniper'),
+  'watchdog-commit': variants('quips.one-off.watchdog-commit'),
+  'dead-air-huddle': variants('quips.one-off.dead-air-huddle'),
+  'clutch-mode': variants('quips.one-off.clutch-mode'),
+  priorities: variants('quips.one-off.priorities'),
+  'curtain-peeker': variants('quips.one-off.curtain-peeker'),
+  'phoning-a-friend': variants('quips.one-off.phoning-a-friend'),
 };
 
 // ---------------------------------------------------------------------------
@@ -1100,11 +1092,12 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
 }
 
 // ---------------------------------------------------------------------------
-// Debug-Only Live Controller (mounts on Hud + DOM, never imported in prod)
+// Live Controller (mounts on Hud + DOM; enabled by default in production)
 // ---------------------------------------------------------------------------
 
-const TOGGLE_KEY = 'nullion.dbg.dynamicQuips';
-const RUN_STATE_KEY = 'nullion.dbg.quipRunState';
+const DEBUG_LOG = import.meta.env.DEV || import.meta.env.VITE_DEBUG === '1';
+const TOGGLE_KEY = storageKey('quips.enabled');
+const RUN_STATE_KEY = storageKey('quips.run');
 
 export interface SerializedQuipRunState extends Omit<QuipRunState, 'usedLines' | 'oneOffsFired' | 'milestonesFired'> {
   usedLines: string[];
@@ -1160,11 +1153,12 @@ export interface DynamicQuipsController {
 }
 
 export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQuipsController {
-  let enabled = false;
+  let enabled = true;
   try {
-    enabled = localStorage.getItem(TOGGLE_KEY) === '1';
+    const saved = localStorage.getItem(TOGGLE_KEY);
+    if (saved === '0') enabled = false;
   } catch {
-    enabled = false;
+    enabled = true;
   }
 
   let runGame: Game | null = null;
@@ -1470,7 +1464,9 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     prevRevealPropClicks = 0;
     prevRevealHideToggles = 0;
     savePersistedRun(g);
-    console.info(`[quips] R${roundIdx + 1} (${kind}) [${dec.kind}] ${dec.chosenKey} c=${dec.confidence} -> "${dec.quip}"`);
+    if (DEBUG_LOG) {
+      console.info(`[quips] R${roundIdx + 1} (${kind}) [${dec.kind}] ${dec.chosenKey} c=${dec.confidence} -> "${dec.quip}"`);
+    }
     emit();
     return dec.quip;
   };

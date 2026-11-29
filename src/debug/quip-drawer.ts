@@ -1,6 +1,6 @@
 import { TIERS } from '../core/tiers';
+import type { DynamicQuipsController, QuipDecision, QuipKind, QuipTier } from '../game/quip-engine';
 import type { DebugHooks } from './menu';
-import type { DynamicQuipsController, QuipDecision, QuipKind, QuipTier } from './quip-engine';
 
 const DRAWER_OPEN_KEY = 'nullion.dbg.quipDrawerOpen';
 
