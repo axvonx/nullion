@@ -17,13 +17,38 @@
   image-rendering: pixelated;
 }
 
-/* During Act 4 (victory card up), keep the card narrow so the replay wall & bouncing props frame it, with bold typography filling its width. */
+/* During Act 4 (victory card up), keep the card narrow so the replay wall & bouncing props frame it, popping cleanly out from the singularity. */
 #app.in-singularity .console.has-result {
   z-index: 52;
   width: min(560px, calc(100vw / var(--ui, 1) - 44px));
   max-width: min(560px, calc(100vw / var(--ui, 1) - 44px));
   background: rgba(14, 12, 22, 0.94);
   box-shadow: 0 0 0 2px rgba(156, 224, 255, 0.45), 0 18px 60px rgba(0, 0, 0, 0.85);
+  transform-origin: center center;
+  animation: sg-card-pop-out 560ms cubic-bezier(0.18, 1.28, 0.36, 1) both;
+}
+
+@keyframes sg-card-pop-out {
+  0% {
+    opacity: 0;
+    transform: scale(0.14) translateY(22px);
+    filter: brightness(2.2);
+  }
+  58% {
+    opacity: 1;
+    transform: scale(1.04) translateY(-3px);
+    filter: brightness(1.18);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    filter: none;
+  }
+}
+
+.still #app.in-singularity .console.has-result,
+#app.still.in-singularity .console.has-result {
+  animation: fade-in 240ms ease-out both;
 }
 
 #app.in-singularity .bar,

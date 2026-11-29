@@ -178,12 +178,13 @@ function renderLayerBackdrop(ctx: CanvasRenderingContext2D, id: LayerId, top: nu
  * whole stack downward/inward into the invisible singularity at the center of the screen.
  */
 function bakeTraversedStackStrip(sceneCanvas: HTMLCanvasElement | null, vw: number, vh: number): HTMLCanvasElement | null {
-  // Lower-fidelity long render of the entire traversed stack (backgrounds + setpieces + iconic props) stitched above the live screen.
-  const stripW = 240;
-  const aspect = Math.max(0.45, Math.min(2.2, vh / Math.max(1, vw)));
-  const screenH = Math.max(96, Math.round(stripW * aspect));
+  // Higher-res long render of the entire traversed stack (backgrounds + setpieces + iconic props) stitched above the live screen.
+  // Keep total texture height safely under 4096px for universal WebGL1 compatibility.
+  const stripW = Math.min(640, Math.max(460, Math.round(vw * 0.55)));
+  const aspect = Math.max(0.45, Math.min(1.9, vh / Math.max(1, vw)));
+  const screenH = Math.max(180, Math.min(720, Math.round(stripW * aspect)));
   const upperLayers = ENDLESS_LAYERS.slice(0, -1); // everything above landauer
-  const bandH = 52;
+  const bandH = Math.min(96, Math.max(64, Math.floor((3960 - screenH) / Math.max(1, upperLayers.length))));
   const stackH = upperLayers.length * bandH;
   const totalH = stackH + screenH;
 
@@ -291,53 +292,55 @@ uniform float u_stackFrac;
 
 void main() {
   float p = clamp(u_p, 0.0, 1.0);
-  float sp = p * p * (3.0 - 2.0 * p);
+  // Keep the screen richly filled with vertically stretching visuals through ~72% of Act 1,
+  // then rapidly suck everything straight into the single POINT u_origin (never a shrinking circle!).
+  float tailP = smoothstep(0.72, 0.99, p);
 
-  // Vector from the exact Landauer setpiece convergence point
+  // Vector from the exact Landauer setpiece convergence POINT
   vec2 d = v_uv - u_origin;
   vec2 da = vec2(d.x * u_aspect, d.y);
   float r = length(da);
   vec2 dir = r > 1e-5 ? da / r : vec2(0.0, -1.0);
 
-  // Everything collapses smoothly into the single convergence point u_origin as p -> 1
-  float collapse = max(0.0015, 1.0 - pow(p, 2.55));
-  // Center consumes space inward while radial exponent > 1 stretches pixels long & thin straight into u_origin
-  float eaten = pow(p, 1.65) * 0.42;
-  float stretchExp = 1.0 + sin(sp * 3.14159265) * 1.65 + pow(p, 1.5) * 0.75;
+  // Hold scale full during the main spaghettification rush, then rapidly collapse directly into the point u_origin
+  float collapse = max(0.001, 1.0 - pow(tailP, 1.45));
+  // Pure point-convergence spaghettification: stretchExp > 1 stretches pixels long & thin directly into r = 0 (no circular hole!)
+  float stretchExp = 1.0 + smoothstep(0.0, 0.78, p) * 1.65 + pow(tailP, 1.2) * 1.0;
   float rNorm = r / collapse;
-  float rSrc = eaten + pow(rNorm, stretchExp);
+  float rSrc = pow(rNorm, stretchExp);
 
   // Asymmetric vertical pull: top of the stack pulls & stretches FAR faster into view than the sides/bottom
   float topMask = smoothstep(0.10, -0.22, d.y);
-  float sideSlow = mix(0.72, 1.0, topMask);
-  float rWarped = mix(r, rSrc, clamp(p * 1.35 * sideSlow + pow(p, 1.6), 0.0, 1.0));
+  float sideSlow = mix(0.76, 1.0, topMask);
+  float rWarped = mix(r, rSrc, clamp(p * 1.12 * sideSlow + pow(tailP, 1.05), 0.0, 1.0));
   vec2 daSrc = dir * rWarped;
   vec2 dSrc = vec2(daSrc.x / u_aspect, daSrc.y);
 
-  // Literal "thin thin thin" horizontal squeeze converging onto x = u_origin.x
-  float xSqueeze = 1.0 + pow(p, 1.1) * (1.85 + 2.25 * topMask);
+  // Keep screen filled with dramatic vertical streaks, then rapidly pinch "thin thin thin" into x = u_origin.x at the tail
+  float xSqueeze = 1.0 + pow(p, 1.6) * (0.42 + 0.52 * topMask) + pow(tailP, 1.25) * (3.8 + 3.2 * topMask);
   dSrc.x *= xSqueeze;
 
   // Haul the entire traversed stack above the screen rapidly downward into the vertical spaghettified funnel
   float stackScreens = u_stackFrac / max(0.001, 1.0 - u_stackFrac);
-  float topHaul = pow(p, 1.32) * stackScreens * 0.86 * topMask;
-  dSrc.y -= topHaul * (0.22 + 0.78 * smoothstep(0.0, 0.55, r));
+  float topHaul = pow(p, 1.22) * stackScreens * 0.90 * topMask;
+  dSrc.y -= topHaul * (0.18 + 0.82 * smoothstep(0.0, 0.55, r));
 
   vec2 srcScreen = u_origin + dSrc;
   vec2 texUV = vec2(srcScreen.x, u_stackFrac + srcScreen.y * (1.0 - u_stackFrac));
 
-  // Smooth edge-to-black feathering so outer boundaries vanish cleanly with no hard rectangular edges
-  float ex = smoothstep(0.0, 0.06, texUV.x) * smoothstep(1.0, 0.94, texUV.x);
-  float ey = smoothstep(0.0, 0.03, texUV.y) * smoothstep(1.0, 0.96, texUV.y);
+  // Smooth edge-to-black feathering strictly on the warped image edges (NO circular mask!)
+  float ex = smoothstep(0.0, 0.08, texUV.x) * smoothstep(1.0, 0.92, texUV.x);
+  float ey = smoothstep(0.0, 0.03, texUV.y) * smoothstep(1.0, 0.95, texUV.y);
   float edgeFade = ex * ey;
 
-  // Smooth outer viewport vignette closing inward toward u_origin until the entire screen is pure black
-  float vigR = mix(1.45, 0.02, pow(p, 1.15));
-  float vig = 1.0 - smoothstep(vigR * 0.32, vigR, r);
-  float tail = 1.0 - smoothstep(0.88, 1.0, p);
+  // Soft feather on the absolute outer edges of the viewport so edges never look hard-clipped
+  float borderAmt = clamp(p * 0.85, 0.0, 0.85);
+  float vx = smoothstep(0.0, 0.08 * borderAmt + 0.001, v_uv.x) * smoothstep(1.0, 1.0 - 0.08 * borderAmt - 0.001, v_uv.x);
+  float vy = smoothstep(0.0, 0.08 * borderAmt + 0.001, v_uv.y) * smoothstep(1.0, 1.0 - 0.08 * borderAmt - 0.001, v_uv.y);
+  float tail = 1.0 - smoothstep(0.93, 1.0, p);
 
   vec4 col = texture2D(u_tex, clamp(texUV, 0.0, 1.0));
-  float vis = edgeFade * mix(1.0, vig, clamp(pow(p, 0.7) * 1.15, 0.0, 1.0)) * tail;
+  float vis = edgeFade * vx * vy * tail;
   gl_FragColor = vec4(col.rgb * vis, 1.0);
 }
 `;
@@ -544,8 +547,8 @@ export class SingularityFinale {
     const sceneCanvas = this.root.querySelector<HTMLCanvasElement>('canvas.scene');
     this.stackStrip = this.reduced ? null : bakeTraversedStackStrip(sceneCanvas, this.vw, this.vh);
     if (this.stackStrip) {
-      const aspect = Math.max(0.45, Math.min(2.2, this.vh / Math.max(1, this.vw)));
-      const screenSrcH = Math.max(96, Math.round(this.stackStrip.width * aspect));
+      const aspect = Math.max(0.45, Math.min(1.9, this.vh / Math.max(1, this.vw)));
+      const screenSrcH = Math.max(180, Math.min(720, Math.round(this.stackStrip.width * aspect)));
       const stackFrac = clamp((this.stackStrip.height - screenSrcH) / Math.max(1, this.stackStrip.height), 0.1, 0.96);
       this.warpGL = SingularityWarpGL.create(this.stackStrip, stackFrac, this.bgCanvas.width, this.bgCanvas.height);
     }
@@ -836,12 +839,13 @@ export class SingularityFinale {
    */
   private renderPull(ctx: CanvasRenderingContext2D, p: number) {
     const { x: cx, y: cy } = this.originPoint();
-    // Smooth cubic/quintic progress curves: top of the stack pulls & stretches far faster; sides/bottom follow slightly slower.
+    // Keep the screen richly filled with visuals through ~72% of Act 1, then rapidly collapse straight into the point (cx, cy).
     const smoothP = p * p * (3 - 2 * p);
     const topPull = Math.pow(p, 1.35);
-    const sidePull = Math.pow(p, 2.65);
-    // Final pinch collapses the razor-thin vertical filament completely into the single point (cx, cy) before blackout.
-    const pointCollapse = Math.max(0, 1 - Math.pow(p, 3.4));
+    const tailRaw = clamp((p - 0.72) / 0.27, 0, 1);
+    const tailP = tailRaw * tailRaw * (3 - 2 * tailRaw);
+    const sidePull = Math.pow(p, 2.35) * 0.42 + Math.pow(tailP, 1.2) * 0.58;
+    const pointCollapse = Math.max(0, 1 - Math.pow(tailP, 1.45));
 
     // Pure black backdrop behind the collapsing stack & UI
     ctx.fillStyle = '#000000';
@@ -906,22 +910,9 @@ export class SingularityFinale {
       s.el.style.filter = p > 0.35 ? `contrast(${(1 + (p - 0.35) * 1.4).toFixed(2)})` : '';
     }
 
-    // 3. Smooth edge-to-black vignette closing inward (0 at p=0 for seamless entry, fading outer edges smoothly to pitch black)
-    const maxR = Math.hypot(Math.max(cx, this.vw - cx), Math.max(cy, this.vh - cy));
-    const innerR = Math.max(0, maxR * (0.78 * (1 - Math.pow(p, 1.35))));
-    const outerR = Math.max(innerR + 28, maxR * (1.15 - p * 0.68));
-    const vig = ctx.createRadialGradient(cx, cy, innerR, cx, cy, outerR);
-    const centerDark = clamp(Math.pow(p, 4.0), 0, 1);
-    const edgeDark = clamp(Math.pow(p, 0.78) * 1.15, 0, 1);
-    vig.addColorStop(0, `rgba(0, 0, 0, ${centerDark.toFixed(3)})`);
-    vig.addColorStop(0.62, `rgba(0, 0, 0, ${(centerDark + (edgeDark - centerDark) * 0.55).toFixed(3)})`);
-    vig.addColorStop(1, `rgba(0, 0, 0, ${edgeDark.toFixed(3)})`);
-    ctx.fillStyle = vig;
-    ctx.fillRect(0, 0, this.vw, this.vh);
-
-    // Final smooth vanish to 100% pure black in the last 10% of Act 1 so everything clearly disappears into the singular point
-    if (p > 0.9) {
-      const tail = (p - 0.9) / 0.1;
+    // 3. Final smooth vanish to 100% pure black right at the tail end (no circular vignette carving a circle!)
+    if (p > 0.93) {
+      const tail = (p - 0.93) / 0.07;
       ctx.fillStyle = `rgba(0, 0, 0, ${clamp(tail, 0, 1).toFixed(3)})`;
       ctx.fillRect(0, 0, this.vw, this.vh);
     }
