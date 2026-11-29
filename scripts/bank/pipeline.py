@@ -373,7 +373,22 @@ def wiki_suggestions(cid: str, prompt: str) -> str:
             out.append(f"{title} ({n} articles)")
         return out[:5]
     # The subject itself first: a named set ("Turing Award winner") usually has the one category that lists exactly it.
-    lines.append(f"- the whole subject ({subject}): {'; '.join(found(subject, True)) or 'none found'}")
+    # An acronym in it is also searched spelled out, as the scope spec writes it ("FFT" -> "fast Fourier transform":
+    # Wikipedia's category is "Fast Fourier transforms", which shares no word with "FFT algorithm").
+    queries = [subject]
+    words = re.findall(r"[A-Za-z][A-Za-z-]*", scope_text(cid) or "")
+    for acro in re.findall(r"\b[A-Z]{2,6}\b", subject):
+        for i in range(len(words) - len(acro) + 1):
+            span = words[i:i + len(acro)]
+            if "".join(w[0] for w in span).upper() == acro and not any(w.isupper() for w in span):
+                queries.append(subject.replace(acro, " ".join(span)))
+                break
+    # All-words matches first, also without a generic last word (titles say "Fast Fourier transforms", not
+    # "... transform algorithms"); any-word matches only after.
+    bare = [re.sub(r"\s+(algorithm|method|technique|scheme|function|approach|rule|problem)s?$", "", q, flags=re.I) for q in queries]
+    hits = ([h for q in queries for h in found(q)] + [h for q in bare if q not in queries for h in found(q)]
+            + [h for q in queries for h in found(q, True)])
+    lines.append(f"- the whole subject ({' / '.join(queries)}): {'; '.join(hits[:6]) or 'none found'}")
     for kind in scope_subkinds(scope_text(cid) or ""):
         hits = found(f"{kind} {subject}") + found(kind)
         lines.append(f"- {kind}: {'; '.join(hits[:5]) or 'none found: use a listing or head nouns'}")
