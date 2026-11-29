@@ -1383,21 +1383,21 @@ export class SoundEngine {
     // Shared progressive distortion bus: escalating drive -> wavefold/overdrive shaper -> resonant LP -> master
     const drive = ctx.createGain();
     drive.gain.setValueAtTime(0.45, t);
-    drive.gain.exponentialRampToValueAtTime(1.35, t + stageAEnd);
-    drive.gain.exponentialRampToValueAtTime(6.2, endAt - 0.12);
+    drive.gain.exponentialRampToValueAtTime(1.25, t + stageAEnd);
+    drive.gain.exponentialRampToValueAtTime(5.2, endAt - 0.12);
 
     const lp = ctx.createBiquadFilter();
     lp.type = 'lowpass';
-    lp.frequency.setValueAtTime(680, t);
-    lp.frequency.exponentialRampToValueAtTime(2200, t + stageAEnd);
-    lp.frequency.exponentialRampToValueAtTime(3600, endAt - 0.14);
+    lp.frequency.setValueAtTime(640, t);
+    lp.frequency.exponentialRampToValueAtTime(2000, t + stageAEnd);
+    lp.frequency.exponentialRampToValueAtTime(3200, endAt - 0.14);
     lp.frequency.exponentialRampToValueAtTime(120, endAt - 0.015);
-    if (lp.Q) lp.Q.setValueAtTime(4.5, t);
+    if (lp.Q) lp.Q.setValueAtTime(4.2, t);
 
     const busOut = ctx.createGain();
     busOut.gain.setValueAtTime(0.0001, t);
-    busOut.gain.linearRampToValueAtTime(0.28, t + 0.25);
-    busOut.gain.linearRampToValueAtTime(0.36, endAt - 0.1);
+    busOut.gain.linearRampToValueAtTime(0.17, t + 0.25);
+    busOut.gain.linearRampToValueAtTime(0.22, endAt - 0.1);
     busOut.gain.exponentialRampToValueAtTime(0.0001, endAt - 0.01);
 
     let chain: AudioNode = drive;
@@ -1432,8 +1432,8 @@ export class SoundEngine {
     lfo.connect(lfoPitchGain);
 
     const lfoFilterGain = ctx.createGain();
-    lfoFilterGain.gain.setValueAtTime(180, t);
-    lfoFilterGain.gain.exponentialRampToValueAtTime(1400, endAt - 0.12);
+    lfoFilterGain.gain.setValueAtTime(160, t);
+    lfoFilterGain.gain.exponentialRampToValueAtTime(1250, endAt - 0.12);
     lfo.connect(lfoFilterGain);
     lfoFilterGain.connect(lp.frequency);
 
@@ -1444,7 +1444,7 @@ export class SoundEngine {
     subOsc.frequency.exponentialRampToValueAtTime(42, t + stageAEnd);
     subOsc.frequency.exponentialRampToValueAtTime(22, endAt - 0.03);
     const subGain = ctx.createGain();
-    subGain.gain.setValueAtTime(0.75, t);
+    subGain.gain.setValueAtTime(0.68, t);
     subOsc.connect(subGain);
     subGain.connect(drive);
 
@@ -1455,7 +1455,7 @@ export class SoundEngine {
     lowOsc.frequency.exponentialRampToValueAtTime(31, endAt - 0.03);
     lfoPitchGain.connect(lowOsc.frequency);
     const lowGain = ctx.createGain();
-    lowGain.gain.setValueAtTime(0.42, t);
+    lowGain.gain.setValueAtTime(0.36, t);
     lowOsc.connect(lowGain);
     lowGain.connect(drive);
 
@@ -1466,8 +1466,8 @@ export class SoundEngine {
     highOsc.frequency.exponentialRampToValueAtTime(1280, endAt - 0.04);
     lfoPitchGain.connect(highOsc.frequency);
     const highGain = ctx.createGain();
-    highGain.gain.setValueAtTime(0.08, t);
-    highGain.gain.linearRampToValueAtTime(0.46, endAt - 0.15);
+    highGain.gain.setValueAtTime(0.06, t);
+    highGain.gain.linearRampToValueAtTime(0.36, endAt - 0.15);
     highOsc.connect(highGain);
     highGain.connect(drive);
 
@@ -1478,8 +1478,8 @@ export class SoundEngine {
     lfoPitchGain.connect(squareOsc.frequency);
     const squareGain = ctx.createGain();
     squareGain.gain.setValueAtTime(0.0001, t);
-    squareGain.gain.linearRampToValueAtTime(0.05, t + stageAEnd);
-    squareGain.gain.linearRampToValueAtTime(0.36, endAt - 0.12);
+    squareGain.gain.linearRampToValueAtTime(0.04, t + stageAEnd);
+    squareGain.gain.linearRampToValueAtTime(0.28, endAt - 0.12);
     squareOsc.connect(squareGain);
     squareGain.connect(drive);
 
@@ -1518,7 +1518,7 @@ export class SoundEngine {
         modIndex: 120 + p * 380,
         at,
         dur: Math.max(0.03, 0.16 * (1 - p * 0.72)),
-        gain: 0.09 + p * 0.16,
+        gain: 0.06 + p * 0.1,
         pan,
         toPan: pan * 0.2,
         crush: true,
@@ -1534,10 +1534,10 @@ export class SoundEngine {
       at: bStart,
       dur: noiseDur,
       type: 'bandpass',
-      filterHz: 280,
-      toFilterHz: 4800,
-      q: 3.4,
-      gain: 0.34,
+      filterHz: 260,
+      toFilterHz: 3800,
+      q: 3.2,
+      gain: 0.15,
       attack: noiseDur * 0.86,
       crush: true,
       track: true,

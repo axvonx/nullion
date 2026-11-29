@@ -8,6 +8,7 @@ import type { Scene } from '../render/scene';
 import type { Hud } from '../ui/hud';
 import { settings } from '../settings';
 import './menu.css';
+import { mountDebugPlayerMenu } from './player-menu';
 import { mountQuipDrawer } from './quip-drawer';
 import { mountRail } from './rail';
 
@@ -37,6 +38,7 @@ export function mountDebugMenu(h: DebugHooks) {
   panel.hidden = true;
   document.body.append(btn, panel);
   mountRail(h);
+  mountDebugPlayerMenu();
   const { quips } = h;
   mountQuipDrawer(quips, h);
 

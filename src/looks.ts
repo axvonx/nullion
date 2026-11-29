@@ -57,6 +57,23 @@ export const LOOK_SLOTS = {
     options: { system: 'Follow system setting', full: 'Full', reduced: 'Reduced' },
     default: 'system',
   },
+  playerMenu: {
+    label: 'Player menu layout (debug)',
+    options: {
+      tabs: 'Tabbed dossier (Status / Achievements / Tapes)',
+      hub: 'Overview hub + drill-downs',
+      dump: 'Single-scroll system dump',
+    },
+    default: 'tabs',
+  },
+  playerIcon: {
+    label: 'Player menu icon (debug)',
+    options: {
+      badge: 'Pixel ID badge (artifact)',
+      key: 'Square icon key (.ui-key--icon)',
+    },
+    default: 'badge',
+  },
 } as const;
 
 export type LookSlot = keyof typeof LOOK_SLOTS;

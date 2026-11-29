@@ -1,0 +1,605 @@
+/* Debug-only Player Menu prototype (World A Debugger Chrome, docs/ui-style.md) */
+
+/* ── Top-left HUD trigger (sibling to .hud-book in .bar-left) ───────────────────────────── */
+.pm-hud-btn {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  user-select: none;
+}
+
+/* Artifact mode: standalone 14×14 pixel Operator ID Badge matching .hud-book */
+.pm-hud-btn.is-badge {
+  width: 38px;
+  height: 36px;
+  background: transparent;
+  border: 0;
+  filter: drop-shadow(0 3px 0 #000);
+  transition: transform 65ms steps(2), filter 65ms steps(2);
+}
+.pm-hud-btn.is-badge:hover {
+  transform: translateY(-2px) rotate(3deg);
+  filter: drop-shadow(0 5px 0 #000);
+}
+.pm-hud-btn.is-badge:active {
+  transform: translateY(2px);
+  filter: drop-shadow(0 1px 0 #000);
+}
+
+/* Key mode: uses .ui-key.ui-key--icon */
+.pm-hud-btn.is-key {
+  margin-bottom: 0;
+}
+
+.pm-hud-btn.is-catching {
+  animation: pm-catch 340ms steps(4);
+}
+@keyframes pm-catch {
+  0%   { transform: scale(1); }
+  35%  { transform: scale(1.22) rotate(6deg); }
+  70%  { transform: scale(0.92) rotate(-3deg); }
+  100% { transform: none; }
+}
+.still .pm-hud-btn,
+.still .pm-hud-btn:hover,
+.still .pm-hud-btn:active,
+.still .pm-hud-btn.is-catching {
+  transition: none;
+  transform: none;
+  animation: none;
+}
+
+.pm-hud-badge {
+  position: absolute;
+  top: -2px;
+  right: -4px;
+  min-width: 15px;
+  height: 15px;
+  padding: 0 3px;
+  display: grid;
+  place-items: center;
+  font-family: var(--display);
+  font-size: 8px;
+  color: #14111a;
+  background: var(--signal);
+  border: 1px solid #000;
+  box-shadow: 0 0 6px rgba(255, 176, 0, 0.7);
+  pointer-events: none;
+}
+.pm-hud-badge[hidden] { display: none; }
+
+/* ── Flying tape cartridge demo animation ───────────────────────────────────────────────── */
+.pm-tape-fly {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 0 #000);
+  transition: transform 620ms cubic-bezier(0.22, 0.9, 0.3, 1), opacity 180ms ease-in;
+}
+
+/* ── Modal sizing & prototype switcher strip ────────────────────────────────────────────── */
+.pm-modal {
+  width: min(560px, calc(calc(100vw / var(--ui, 1)) - 28px));
+}
+.pm-modal .ui-modal-body {
+  padding: 12px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pm-proto-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  background: #0d0b14;
+  border: 1px dashed var(--rule-hi);
+  box-shadow: inset 0 2px 0 rgba(0, 0, 0, 0.65);
+}
+.pm-proto-label {
+  font-family: var(--display);
+  font-size: 8.5px;
+  letter-spacing: 0.08em;
+  color: var(--sys);
+  text-transform: uppercase;
+}
+.pm-proto-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.pm-proto-controls .ui-switch {
+  height: 28px;
+}
+.pm-proto-controls .ui-switch[data-stops='3'] { width: 174px; }
+.pm-proto-controls .ui-switch[data-stops='2'] { width: 116px; }
+.pm-proto-controls .ui-key--quiet {
+  margin-bottom: 0;
+  min-height: 24px;
+  padding: 2px 8px;
+  font-size: 8.5px;
+}
+
+/* ── Shared section headings & cards ────────────────────────────────────────────────────── */
+.pm-kicker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--display);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--dim);
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--rule);
+  margin: 0 0 8px;
+}
+.pm-kicker strong {
+  color: var(--signal);
+  font-weight: normal;
+}
+
+.pm-section {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Tabs (Layout 1: Tabbed Dossier) ────────────────────────────────────────────────────── */
+.pm-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.pm-tab {
+  position: relative;
+  font-family: var(--display);
+  font-size: 9.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  min-height: 34px;
+  padding: 6px 8px;
+  color: var(--dim);
+  background: #14121b;
+  border: 2px solid #000;
+  box-shadow: inset 0 0 0 1px var(--rule), 0 2px 0 #000;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: transform 65ms steps(2), background-color 80ms, color 80ms;
+}
+.pm-tab:hover { color: var(--ink); transform: translateY(-1px); }
+.pm-tab.is-active {
+  color: #14111a;
+  background: var(--signal);
+  box-shadow:
+    inset 0 1px 0 #ffe082,
+    0 2px 0 #000,
+    0 4px 0 var(--signal-slice-1),
+    0 6px 0 #000;
+  transform: translateY(-2px);
+}
+.pm-tab-pip {
+  display: inline-grid;
+  place-items: center;
+  min-width: 14px;
+  height: 14px;
+  padding: 0 3px;
+  font-size: 8px;
+  background: var(--fault);
+  color: #fff;
+  border: 1px solid #000;
+}
+.pm-tab.is-active .pm-tab-pip {
+  background: #14111a;
+  color: var(--signal);
+}
+
+/* ── Consumables / Loadout Tray ─────────────────────────────────────────────────────────── */
+.pm-loadout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.pm-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 9px 10px;
+  background: #191622;
+  border: 2px solid #000;
+  box-shadow:
+    inset 0 0 0 1px var(--rule-hi),
+    0 2px 0 #000,
+    0 4px 0 var(--stack-slice-2),
+    0 6px 0 #000;
+}
+.pm-item.is-rainbow {
+  border-color: #4ee08a;
+  box-shadow:
+    inset 0 0 10px rgba(78, 224, 138, 0.16),
+    0 2px 0 #000,
+    0 4px 0 #2aa85e,
+    0 6px 0 #000;
+}
+.pm-item-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.pm-item-name {
+  font-family: var(--display);
+  font-size: 9px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.pm-item-qty {
+  font-family: var(--display);
+  font-size: 11px;
+  color: var(--signal);
+}
+.pm-item.is-rainbow .pm-item-qty { color: #7ee0a1; font-size: 9px; }
+.pm-item-desc {
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.1;
+  color: var(--dim);
+}
+
+/* ── Lifetime Stats Grid ────────────────────────────────────────────────────────────────── */
+.pm-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+.pm-stat {
+  padding: 7px 8px;
+  background: #14121c;
+  border: 2px solid #000;
+  box-shadow: inset 0 0 0 1px var(--rule);
+  text-align: center;
+}
+.pm-stat-val {
+  font-family: var(--display);
+  font-size: 14px;
+  color: var(--ink);
+}
+.pm-stat-val.is-accent { color: var(--signal); }
+.pm-stat-lbl {
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.05;
+  color: var(--dim);
+  margin-top: 2px;
+}
+
+/* ── Achievements List & Filter ─────────────────────────────────────────────────────────── */
+.pm-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.pm-filter {
+  font-family: var(--display);
+  font-size: 8.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  background: #14121b;
+  color: var(--dim);
+  border: 1px solid var(--rule-hi);
+  cursor: pointer;
+}
+.pm-filter.is-active {
+  background: #272235;
+  color: var(--signal);
+  border-color: var(--signal);
+}
+
+.pm-ach-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.pm-ach {
+  display: grid;
+  grid-template-columns: 34px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  background: #181522;
+  border: 2px solid #000;
+  box-shadow: inset 0 0 0 1px var(--rule), 0 2px 0 #000, 0 4px 0 var(--stack-slice-2), 0 6px 0 #000;
+}
+.pm-ach.is-locked {
+  opacity: 0.66;
+  background: #12101a;
+  box-shadow: inset 0 0 0 1px var(--rule);
+}
+.pm-ach.is-claimable {
+  box-shadow: inset 0 0 0 1px var(--signal), 0 2px 0 #000, 0 4px 0 var(--signal-slice-2), 0 6px 0 #000;
+}
+.pm-ach-ico {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: #0e0c15;
+  border: 1px solid var(--rule-hi);
+}
+.pm-ach-title {
+  font-family: var(--display);
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  text-transform: uppercase;
+}
+.pm-ach-desc {
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.1;
+  color: var(--dim);
+  margin-top: 2px;
+}
+.pm-ach-prog {
+  margin-top: 5px;
+  height: 6px;
+  background: #0c0a12;
+  border: 1px solid #000;
+  box-shadow: inset 0 0 0 1px var(--rule);
+}
+.pm-ach-prog > span {
+  display: block;
+  height: 100%;
+  background: var(--signal);
+}
+.pm-ach-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+.pm-ach-reward {
+  font-family: var(--display);
+  font-size: 8px;
+  letter-spacing: 0.05em;
+  color: var(--ok);
+  text-transform: uppercase;
+}
+.pm-ach-claim {
+  margin-bottom: 0;
+  min-height: 26px;
+  padding: 4px 9px;
+  font-size: 9px;
+}
+.pm-ach-done {
+  font-family: var(--display);
+  font-size: 8.5px;
+  color: var(--dim);
+}
+
+/* Compact achievement grid for System Dump layout */
+.pm-ach-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+  gap: 6px;
+}
+.pm-ach-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 7px 4px;
+  background: #181522;
+  border: 2px solid #000;
+  box-shadow: inset 0 0 0 1px var(--rule), 0 2px 0 #000;
+  cursor: pointer;
+  color: var(--ink);
+}
+.pm-ach-tile.is-locked { opacity: 0.5; }
+.pm-ach-tile.is-selected {
+  box-shadow: inset 0 0 0 1px var(--signal), 0 2px 0 #000;
+}
+.pm-ach-tile.is-claimable {
+  border-color: var(--signal);
+}
+.pm-ach-tile-lbl {
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1;
+  text-align: center;
+}
+.pm-inspector {
+  margin-top: 8px;
+  padding: 9px 10px;
+  background: #0f0d16;
+  border: 2px solid #000;
+  box-shadow: inset 0 0 0 1px var(--rule-hi);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* ── Tape Cartridge Rack (Past Endless Runs) ────────────────────────────────────────────── */
+.pm-tape-rack {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+.pm-tape {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 9px 10px 8px 14px;
+  text-align: left;
+  background: #1b1826;
+  border: 2px solid #000;
+  box-shadow:
+    inset 0 0 0 1px var(--rule-hi),
+    0 2px 0 #000,
+    0 4px 0 var(--stack-slice-1),
+    0 6px 0 #000;
+  cursor: pointer;
+  color: var(--ink);
+  transition: transform 65ms steps(2);
+}
+.pm-tape:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 0 0 1px var(--signal),
+    0 3px 0 #000,
+    0 6px 0 #8f6314,
+    0 8px 0 #000;
+}
+.pm-tape::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  background: var(--tape-stripe, var(--fault));
+  border-right: 1px solid #000;
+}
+.pm-tape.is-landauer {
+  background: #1e1a16;
+  box-shadow:
+    inset 0 0 0 1px var(--signal),
+    0 2px 0 #000,
+    0 4px 0 var(--signal-slice-2),
+    0 6px 0 #000;
+}
+.pm-tape-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.pm-tape-id {
+  font-family: var(--display);
+  font-size: 9px;
+  color: var(--signal);
+  letter-spacing: 0.06em;
+}
+.pm-tape-date {
+  font-family: var(--body);
+  font-size: 16px;
+  color: var(--dim);
+}
+.pm-tape-depth {
+  font-family: var(--display);
+  font-size: 12px;
+  color: var(--ink);
+}
+.pm-tape-sub {
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.05;
+  color: var(--dim);
+}
+.pm-tape-spools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2px;
+  padding-top: 4px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--display);
+  font-size: 8px;
+  color: var(--dim);
+}
+
+/* ── Frozen Tape Detail / Hub Drill-down Bar ────────────────────────────────────────────── */
+.pm-subhead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.pm-subhead .ui-key--quiet {
+  margin-bottom: 0;
+}
+.pm-tape-detail {
+  padding: 10px 12px;
+  background: #14121c;
+  border: 2px solid #000;
+  box-shadow: inset 0 0 0 1px var(--rule-hi);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.pm-bt-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.pm-bt-row {
+  display: grid;
+  grid-template-columns: 34px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px;
+  background: #1b1826;
+  border: 1px solid var(--rule);
+  font-family: var(--body);
+  font-size: 17px;
+}
+.pm-bt-idx {
+  font-family: var(--display);
+  font-size: 9px;
+  color: var(--dim);
+}
+.pm-bt-pts {
+  font-family: var(--display);
+  font-size: 9.5px;
+  color: var(--signal);
+}
+
+/* ── Hub Drill-Down Cards ───────────────────────────────────────────────────────────────── */
+.pm-hub-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.pm-hub-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  background: #181522;
+  border: 2px solid #000;
+  box-shadow: inset 0 0 0 1px var(--rule);
+}
+.pm-hub-badge-txt {
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.05;
+  color: var(--ink);
+}
+.pm-hub-action {
+  width: 100%;
+  justify-content: space-between;
+}
+
+@media (max-width: 520px) {
+  .pm-loadout { grid-template-columns: 1fr; }
+  .pm-stats { grid-template-columns: repeat(2, 1fr); }
+  .pm-tape-rack { grid-template-columns: 1fr; }
+  .pm-hub-row { grid-template-columns: 1fr; }
+}
