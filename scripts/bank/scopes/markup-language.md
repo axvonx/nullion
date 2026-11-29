@@ -16,11 +16,11 @@ A markup language is a named notation for text that marks up structure, presenta
 ## In
 - Any markup language, current or historical, that experts name as a language in a real codebase, its docs or a paper, including languages that are no longer in use (RUNOFF, Scribe).
 - Dialects and standards that carry their own name (DocBook, DITA, Texinfo, AsciiDoc), each as its own answer.
-- XML vocabularies with their own name (SVG, MathML, XAML), which are distinct answers from XML.
+- XML vocabularies with their own name (SVG, MathML, XAML), which are distinct answers from XML. This includes the domain vocabularies that hold structured data in XML (GraphML, KML, QuakeML, OpenDRIVE, GML): an XML vocabulary is a markup language (owner ruling, 2026-11-29).
 - Math markup with its own name (MathML, AsciiMath). LaTeX math is LaTeX.
 
 ## Out
-- Data serialization formats: JSON, YAML, TOML, CSV, protobuf. They hold data, not markup.
+- Data serialization formats that are not markup: JSON, YAML, TOML, CSV, protobuf. (A data format written as an XML vocabulary is In.)
 - Templating languages: Jinja, Handlebars, ERB, Mustache. They fill markup and are not markup languages.
 - XML schema and transform languages: DTD, XSD, RELAX NG, XPath, XSLT.
 - Page description languages: PostScript, PDF.

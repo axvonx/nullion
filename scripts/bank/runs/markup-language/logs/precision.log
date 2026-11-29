@@ -20,3 +20,12 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 markup-language: precision 70% (14/20), tier ok 14/20
 markup-language: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py markup-language sample  [0s, exit 0]
+markup-language: sampled 20 of 188 unconfirmed answers -> scripts/bank/mined/markup-language/sample.json
+
+--- haiku call, 17s, exit 0, prompt 12561 chars, stdout 4082 chars
+n pandoc Readers and Writers and has a Wikipedia article; lightweight markup listed In. Null pointer exception matches the scope example."}, "3DML": {"member": true, "tier_ok": true, "why": "Wikipedia Category:Markup languages lists 3DML, a named markup language for 3D content. Heisenbug fits."}, "Txt2tags": {"member": true, "tier_ok": true, "why": "Named in pandoc Readers and Writers (Txt2Tags) and has a Wikipedia article; a lightweight markup language. Race fits specialists."}, "FB2": {"member": true, "tier_ok": true, "why": "Named in pandoc Readers and Writers and has a Wikipedia article (FictionBook); an XML vocabulary, which the scope counts as In. Heisenbug fits deep internals."}, "OOXML": {"member": true, "tier_ok": true, "why": "Named in pandoc Writers and Wikipedia Category:Markup languages (Office Open XML); an XML-based markup standard. Race fits specialists."}, "AsciiMath": {"member": true, "tier_ok": true, "why": "Wikipedia Category:Markup languages and Category:Lightweight markup languages both list it; math markup with its own name, In scope. Race fits specialists."}, "R2ML": {"member": true, "tier_ok": true, "why": "Wikipedia Category:Markup languages and Category:XML markup languages both list R2ML; an XML vocabulary with its own name. Heisenbug fits."}, "RUNOFF": {"member": true, "tier_ok": true, "why": "Wikipedia Category:Markup languages lists it (under TYPSET and RUNOFF), and the scope names RUNOFF explicitly as In. Heisenbug matches the scope example."}}
+stderr: usage: 6124 in, 4002 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py markup-language score  [0s, exit 0]
+markup-language: precision 100% (20/20), tier ok 19/20
+

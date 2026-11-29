@@ -1,102 +1,102 @@
 {
- "VRML": {
-  "member": false,
+ "SSML": {
+  "member": true,
   "tier_ok": true,
-  "why": "A 3D scene-description file format with its own node syntax, not markup. Not a markup language under the scope."
+  "why": "Wikipedia Category:Markup languages lists Speech Synthesis Markup Language; an XML-based markup language, so it is In scope. Race fits specialists."
  },
  "Markdown": {
   "member": true,
   "tier_ok": true,
-  "why": "Well-known lightweight markup language with a published spec. Off-by-one is right."
+  "why": "Named in pandoc Readers and Writers and has a Wikipedia article; lightweight markup and a canonical example. Off-by-one is correct."
  },
  "DocBook": {
   "member": true,
   "tier_ok": true,
-  "why": "Named XML document standard used in real documentation toolchains. Domain people know it; memory leak fits."
+  "why": "Named in pandoc Readers and Writers and has a Wikipedia article; a dialect with its own name, listed In. Leak matches the scope example."
  },
  "AsciiDoc": {
   "member": true,
   "tier_ok": true,
-  "why": "Named lightweight markup with its own spec and syntax. Null pointer exception fits."
+  "why": "Named in pandoc Readers and Writers and has a Wikipedia article; lightweight markup listed In. Null pointer exception matches the scope example."
  },
- "JSPWiki markup": {
+ "PukiWiki markup": {
   "member": true,
   "tier_ok": true,
-  "why": "The named wiki syntax of JSPWiki, documented as JSPWiki markup. Specialist-level, so race condition is plausible."
+  "why": "Kept from memory: the PukiWiki syntax is a documented named wiki markup, analogous to DokuWiki syntax. The Wikipedia article covers the engine, so the evidence is weaker. Race is plausible for a niche wiki markup."
  },
- "LinuxDoc": {
+ "DTBook": {
   "member": true,
   "tier_ok": true,
-  "why": "SGML-based markup used for Linux documentation (linuxdoc-tools). Deep-internals knowledge, so heisenbug fits."
+  "why": "Wikipedia Category:Markup languages and Category:Document-centric XML-based standards both list DTBook; a DAISY XML markup language. Heisenbug fits deep specialists."
  },
- "OpenDRIVE": {
-  "member": false,
+ "PPML": {
+  "member": true,
   "tier_ok": true,
-  "why": "An XML-based data format for road networks. It holds data rather than marking up text, so it is out under the data-format rule."
+  "why": "Wikipedia Category:Markup languages and Category:XML markup languages both list PPML; an XML markup language. Heisenbug fits deep specialists."
  },
  "Gemtext": {
   "member": true,
-  "tier_ok": true,
-  "why": "Named line-oriented markup of the Gemini protocol, with a published spec. Null pointer exception fits."
+  "tier_ok": false,
+  "why": "Kept from memory: a lightweight markup used by the Gemini protocol, documented in its spec. Existence is sound, but it is niche, so npe overstates how many know it; race or heisenbug fits better."
  },
- "DARPA Agent Markup Language": {
-  "member": false,
+ "DGML": {
+  "member": true,
   "tier_ok": true,
-  "why": "DAML is an ontology and knowledge-representation language serialized in RDF/XML. It is not a markup language in the scope's sense; the name is misleading."
+  "why": "Wikipedia Category:Markup languages and Category:XML markup languages both list DGML; a directed-graph XML vocabulary, In scope. Heisenbug fits."
  },
  "DokuWiki": {
-  "member": false,
-  "tier_ok": true,
-  "why": "The name of a wiki engine (a tool). Its markup is named DokuWiki syntax, which is the sub-kind the scope lists. Tools are out."
- },
- "Analyzed Layout and Text Object": {
   "member": true,
   "tier_ok": true,
-  "why": "ALTO is a named XML vocabulary for OCR layout, an XML vocabulary with its own name under the scope. Heisenbug fits."
+  "why": "Named in pandoc Readers and Writers and has a Wikipedia article; its syntax is the wiki markup the scope lists. Memory leak fits."
  },
- "LexML": {
+ "Attention Profiling Mark-up Language": {
   "member": true,
   "tier_ok": true,
-  "why": "A named XML standard for legal documents, a document vocabulary with its own name. Heisenbug fits."
+  "why": "Wikipedia Category:Markup languages and Category:XML markup languages both list it; an XML markup language with its own name. Heisenbug fits."
+ },
+ "MSML": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Category:Markup languages lists MSML (Media Server Markup Language), a named XML-based language. Heisenbug fits."
  },
  "Textile": {
   "member": true,
   "tier_ok": true,
-  "why": "Named lightweight markup with a published syntax. Null pointer exception fits."
+  "why": "Named in pandoc Readers and Writers and has a Wikipedia article; lightweight markup listed In. Null pointer exception matches the scope example."
  },
- "XDXF": {
+ "3DML": {
   "member": true,
   "tier_ok": true,
-  "why": "XML Dictionary Exchange Format, a named XML vocabulary for dictionary markup. Heisenbug fits."
+  "why": "Wikipedia Category:Markup languages lists 3DML, a named markup language for 3D content. Heisenbug fits."
  },
- "Djot": {
+ "Txt2tags": {
   "member": true,
   "tier_ok": true,
-  "why": "Named lightweight markup by John MacFarlane with a published spec. Race condition fits."
+  "why": "Named in pandoc Readers and Writers (Txt2Tags) and has a Wikipedia article; a lightweight markup language. Race fits specialists."
  },
- "VML": {
+ "FB2": {
   "member": true,
   "tier_ok": true,
-  "why": "Vector Markup Language, a named XML-based markup vocabulary for vector graphics. Heisenbug fits."
+  "why": "Named in pandoc Readers and Writers and has a Wikipedia article (FictionBook); an XML vocabulary, which the scope counts as In. Heisenbug fits deep internals."
  },
- "GraphML": {
-  "member": false,
-  "tier_ok": true,
-  "why": "An XML-based file format for graph data. It holds structured data rather than marking up text, so it is out under the data-format rule."
- },
- "OpenMath": {
+ "OOXML": {
   "member": true,
   "tier_ok": true,
-  "why": "A named XML markup vocabulary for mathematical objects. The scope counts math markup with its own name. Race condition fits."
+  "why": "Named in pandoc Writers and Wikipedia Category:Markup languages (Office Open XML); an XML-based markup standard. Race fits specialists."
  },
- "QuakeML": {
-  "member": false,
-  "tier_ok": true,
-  "why": "An XML data format for seismology records. It holds data, not markup, so it is out."
- },
- "Ruby Document format": {
+ "AsciiMath": {
   "member": true,
   "tier_ok": true,
-  "why": "The RD format, a named markup for Ruby documentation. It is a niche markup, so heisenbug fits."
+  "why": "Wikipedia Category:Markup languages and Category:Lightweight markup languages both list it; math markup with its own name, In scope. Race fits specialists."
+ },
+ "R2ML": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Category:Markup languages and Category:XML markup languages both list R2ML; an XML vocabulary with its own name. Heisenbug fits."
+ },
+ "RUNOFF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Category:Markup languages lists it (under TYPSET and RUNOFF), and the scope names RUNOFF explicitly as In. Heisenbug matches the scope example."
  }
 }

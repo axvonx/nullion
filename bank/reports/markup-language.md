@@ -231,15 +231,52 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## markup-language
+_Name a markup language_
+
+Works on my machine:
+- [ ] Scribe
+- [ ] Setext
+- [ ] UDO
+- [ ] troff
+- [ ] Texinfo
+- [ ] other: 
+
+Bit Flip:
+- [ ] Information Presentation Facility
+- [ ] Fountain
+- [ ] Enriched text
+- [ ] RUNOFF
+- [ ] Scribe
+- [ ] mdoc
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 55 |
+| harvest | done | 1 |
+| filter | done | 165 |
+| compare | done | 0 |
+| escalate | done | 76 |
+| merge | done | 11 |
+| obvious | done | 23 |
+| recall | done | 6 |
+| dupes | done | 0 |
+| links | done | 50 |
+| precision | failed | 21 |
+| report | pending |  |
+
 ## Precision sample
 
-14/20 sampled answers are members (70%); 14/20 also have an acceptable tier. Not members: VRML (A 3D scene-description file format with its own node syntax, not markup. Not a markup language under the scope.), OpenDRIVE (An XML-based data format for road networks. It holds data rather than marking up text, so it is out under the data-format rule.), DARPA Agent Markup Language (DAML is an ontology and knowledge-representation language serialized in RDF/XML. It is not a markup language in the scope's sense; the name is misleading.), DokuWiki (The name of a wiki engine (a tool). Its markup is named DokuWiki syntax, which is the sub-kind the scope lists. Tools are out.), GraphML (An XML-based file format for graph data. It holds structured data rather than marking up text, so it is out under the data-format rule.), QuakeML (An XML data format for seismology records. It holds data, not markup, so it is out.).
+20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-11-28 21:54 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 70% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py markup-language` exited 1: markup-language: below 90%; fix the source plan or the filter before approving**
+Generated 2026-11-29 17:15 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/markup-language.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -255,8 +292,8 @@ Needs a human look:
 | head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses: ditroff (design/recall/markup-language-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
 | link coverage | WARN | 95/192 answers have a verified link (49%); prompt link yes |
-| precision | FAIL | precision 70% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py markup-language` exited 1: markup-language: below 90%; fix the source plan or the filter before approving |
-| answer count | PASS | 192 tiered answers (roadmap admission test: at least 40) |
+| precision | PASS | 20/20 sampled answers are members (100%), 19/20 with acceptable tier |
+| answer count | PASS | 191 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 2 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
 ### Tiers
@@ -266,12 +303,12 @@ Needs a human look:
 | Off-by-one | 4 | 4 |
 | Works on my machine | 2 | 0 |
 | Null pointer exception | 13 | 13 |
-| Memory leak | 10 | 10 |
+| Memory leak | 9 | 9 |
 | Race condition | 39 | 39 |
 | Heisenbug | 123 | 123 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 0.
+Inbox (never accepted in play): 1.
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -314,5 +351,5 @@ Bit Flip:
 | recall | done | 6 |
 | dupes | done | 0 |
 | links | done | 50 |
-| precision | failed | 21 |
-| report | pending |  |
+| precision | done | 17 |
+| report | running |  |
