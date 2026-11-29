@@ -18,3 +18,30 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 parser-generator: precision 80% (16/20), tier ok 15/20
 parser-generator: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py parser-generator sample  [0s, exit 0]
+parser-generator: sampled 20 of 62 unconfirmed answers -> scripts/bank/mined/parser-generator/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py parser-generator score  [0s, exit 1]
+parser-generator: precision 80% (16/20), tier ok 15/20
+parser-generator: below 90%; fix the source plan or the filter before approving
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py parser-generator sample  [0s, exit 0]
+parser-generator: sampled 20 of 62 unconfirmed answers -> scripts/bank/mined/parser-generator/sample.json
+
+--- haiku call, 39s, exit 0, prompt 9526 chars, stdout 3716 chars
+ator framework, so the Out rule is in tension with this."}, "PLY": {"member": true, "tier_ok": true, "why": "Source line in Category:Parser generators names PLY (software), a Python Lex-Yacc parser generator. Leak tier fits Python-side specialists."}, "Grammar-Kit": {"member": true, "tier_ok": true, "why": "memory (no source): JetBrains IntelliJ plugin that generates parsers from BNF. Heisenbug tier fits a niche plugin."}, "Pegen": {"member": true, "tier_ok": true, "why": "memory (no source): PEG parser generator used in CPython. Race tier fits specialists."}, "pigeon": {"member": false, "tier_ok": true, "why": "Evidence is only a namesake article on Columbidae (pigeons). It does not show a parser generator."}, "Pest": {"member": true, "tier_ok": true, "why": "Scope spec lists Pest (Rust) under PEG generators. Evidence is a namesake disambiguation page. Race tier fits Rust specialists."}, "TWS": {"member": false, "tier_ok": false, "why": "Evidence is only a namesake disambiguation page. No parser generator named TWS is shown, so no tier can be justified."}, "Lemon": {"member": true, "tier_ok": true, "why": "Source line in Category:Parser generators names Lemon (parser generator). Scope spec lists it as SQLite's generator. The parser-generator aliases are variants of the same answer."}, "Scannerless Boolean Parser": {"member": true, "tier_ok": true, "why": "Source line in Category:Parser generators names Scannerless Boolean Parser. Heisenbug tier fits a deep-internals tool."}}
+stderr: usage: 4802 in, 8654 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py parser-generator score  [0s, exit 1]
+parser-generator: precision 75% (15/20), tier ok 14/20
+parser-generator: below 90%; fix the source plan or the filter before approving
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py parser-generator sample  [0s, exit 0]
+parser-generator: sampled 20 of 62 unconfirmed answers -> scripts/bank/mined/parser-generator/sample.json
+
+--- haiku call, 28s, exit 0, prompt 10054 chars, stdout 3935 chars
+mber": true, "tier_ok": true, "why": "Source line in Category:Parser generators (PLY (software)). Python's lex/yacc implementation. Widely used, so memory leak fits."}, "Grammar-Kit": {"member": true, "tier_ok": true, "why": "Known from memory (no source line): the IntelliJ plugin that generates parsers from BNF-style grammars. Niche, so heisenbug fits."}, "Pegen": {"member": true, "tier_ok": true, "why": "Known from memory (no source line): CPython's PEG parser generator. Specialist knowledge fits race condition."}, "pigeon": {"member": true, "tier_ok": true, "why": "Known from memory (no source line): a PEG parser generator for Go. Niche, so heisenbug fits. The Wikipedia hit is a namesake."}, "Pest": {"member": true, "tier_ok": true, "why": "Named explicitly in the scope's PEG sub-kinds (Pest, Rust). Specialist knowledge fits race condition."}, "TWS": {"member": false, "tier_ok": true, "why": "No parser generator called TWS is known to me, and no source names it. The only evidence is a disambiguation page for a namesake, so it is not kept."}, "Lemon": {"member": true, "tier_ok": true, "why": "Source line in Category:Parser generators (Lemon (parser generator)) and named in the scope. The 'Lemon parser generator' and 'Lemon parser' aliases are dropped as variants. The scope's npe example matches."}, "Scannerless Boolean Parser": {"member": true, "tier_ok": true, "why": "Source line in Category:Parser generators names Scannerless Boolean Parser. Obscure, so heisenbug fits."}}
+stderr: usage: 4960 in, 6290 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py parser-generator score  [0s, exit 1]
+parser-generator: precision 85% (17/20), tier ok 16/20
+parser-generator: below 90%; fix the source plan or the filter before approving
+

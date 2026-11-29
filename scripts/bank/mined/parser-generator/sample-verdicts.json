@@ -2,101 +2,101 @@
  "Waxeye": {
   "member": true,
   "tier_ok": true,
-  "why": "Real PEG parser generator. Batch line not checked: no file access in this session."
+  "why": "Real PEG parser generator, known from memory (no source line). Wikipedia hit is the namesake Silvereye. Obscure, so heisenbug is plausible."
  },
  "SYNTAX": {
-  "member": false,
-  "tier_ok": false,
-  "why": "Unsure a tool with this exact name exists; the bare uppercase word is generic and could be a prose fragment. Batch line not checked."
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Category:Parser generators names SYNTAX, the INRIA parser-generator system. The Syntax Definition Formalism line is a separate formalism and is not used as the basis for membership. Niche, so heisenbug fits."
  },
  "yecc": {
   "member": true,
   "tier_ok": true,
-  "why": "Erlang's LALR parser generator, named in Erlang docs; specialist tier fits. Batch line not checked."
+  "why": "Erlang/OTP's LALR parser generator, known from memory (no source line). Specialist-tier knowledge fits race condition."
  },
  "Nearley": {
   "member": true,
   "tier_ok": true,
-  "why": "General Earley-based JavaScript parser generator; memory-leak tier matches the scope's example. Batch line not checked."
+  "why": "Named explicitly in the scope under General and GLR generators, and in its leak examples."
  },
  "Jay": {
   "member": true,
   "tier_ok": true,
-  "why": "Java LALR parser generator, a Berkeley-yacc port; deep-internals tier fits. Batch line not checked."
+  "why": "Java yacc-style parser generator (Berkeley yacc port), known from memory. The Wikipedia hit is a namesake. Obscure enough for heisenbug."
  },
  "Eli": {
-  "member": true,
+  "member": false,
   "tier_ok": true,
-  "why": "Eli compiler construction system includes parser generation from grammars; deep tier fits. Borderline as a whole-system name. Batch line not checked."
+  "why": "Eli is a whole compiler-construction system, not a tool named as a parser generator. The only evidence is a disambiguation page for a namesake."
  },
  "ocamlyacc": {
   "member": true,
   "tier_ok": true,
-  "why": "OCaml's yacc-style LALR generator, named in the scope's sub-kinds; specialist tier fits. Batch line not checked."
+  "why": "Named explicitly in the scope's LR sub-kinds (Menhir and ocamlyacc). Known to OCaml specialists, so race condition fits."
  },
  "ANTLR": {
   "member": true,
   "tier_ok": false,
-  "why": "Real and in scope, but the scope examples put ANTLR at off-by-one (nearly everyone names it first), not npe. Alias 'ANTLR4' is a version name of the same entry, so it is an alias. Batch line not checked."
+  "why": "Source line in Category:Parser generators, and named in the scope under LL. The ANTLR4 and expanded-name aliases are dropped as variants. The scope's off-by-one example names ANTLR, and it is the most widely known LL generator, so npe is too deep."
  },
  "Coco/R": {
   "member": true,
   "tier_ok": true,
-  "why": "Real LL(1) generator (Mössenböck), named in the scope; specialist tier fits. Batch line not checked."
+  "why": "Source line in Category:Parser generators, and named in the scope under LL. The scope's race example matches."
  },
  "GOLD Parser": {
   "member": true,
   "tier_ok": true,
-  "why": "Real parser generator (Devin Cook's GOLD system); specialist tier fits. Alias 'GOLD' is a common English word and should be dropped. Batch line not checked."
+  "why": "Source line in Category:Parser generators (GOLD (parser)). The alias GOLD is a common English word and is dropped."
  },
  "Rascal": {
   "member": true,
   "tier_ok": true,
-  "why": "Language workbench whose parser generation is named in the scope's In list; specialist tier fits. Batch line not checked."
+  "why": "The scope's language-workbench sub-kind explicitly includes parser generation inside Rascal. Known to specialists, so race condition fits."
  },
  "Spirit Parser Framework": {
   "member": false,
-  "tier_ok": false,
-  "why": "Boost.Spirit is a C++ parser-combinator library that builds parsers at compile time from expressions. The scope's Out list excludes parser combinators. The scope's 'Spirit's grammar tools' sub-kind conflicts with this and should be settled by the owner. Batch line not checked."
+  "tier_ok": true,
+  "why": "Boost.Spirit is a C++ parser-combinator library. The Out rule excludes parser combinators, even though the scope's sub-kind mentions Spirit's grammar tools."
  },
  "PLY": {
   "member": true,
   "tier_ok": true,
-  "why": "Python Lex-Yacc; it generates LALR tables from grammar functions, and it is a known tool among Python developers. Memory-leak tier fits. Batch line not checked."
+  "why": "Source line in Category:Parser generators (PLY (software)). Python's lex/yacc implementation. Widely used, so memory leak fits."
  },
  "Grammar-Kit": {
   "member": true,
   "tier_ok": true,
-  "why": "IntelliJ plugin that generates parsers from BNF-style grammars; deep-internals tier fits. Batch line not checked."
+  "why": "Known from memory (no source line): the IntelliJ plugin that generates parsers from BNF-style grammars. Niche, so heisenbug fits."
  },
  "Pegen": {
   "member": true,
   "tier_ok": true,
-  "why": "CPython's PEG parser generator, used to build the Python parser; specialist tier fits. Batch line not checked."
+  "why": "Known from memory (no source line): CPython's PEG parser generator. Specialist knowledge fits race condition."
  },
  "pigeon": {
   "member": true,
   "tier_ok": true,
-  "why": "Go PEG parser generator (mna/pigeon); obscure, deep tier fits. Batch line not checked."
+  "why": "Known from memory (no source line): a PEG parser generator for Go. Niche, so heisenbug fits. The Wikipedia hit is a namesake."
  },
  "Pest": {
   "member": true,
   "tier_ok": true,
-  "why": "Rust PEG parser generator (pest.rs) via derive macro; specialist tier fits. Batch line not checked."
+  "why": "Named explicitly in the scope's PEG sub-kinds (Pest, Rust). Specialist knowledge fits race condition."
  },
  "TWS": {
   "member": false,
-  "tier_ok": false,
-  "why": "Cannot confirm a parser generator by this name exists; be strict and reject when unsure. Batch line not checked."
+  "tier_ok": true,
+  "why": "No parser generator called TWS is known to me, and no source names it. The only evidence is a disambiguation page for a namesake, so it is not kept."
  },
  "Lemon": {
   "member": true,
   "tier_ok": true,
-  "why": "SQLite's LALR parser generator; npe tier matches the scope's example. Aliases 'Lemon parser generator' and 'Lemon parser' are phrasings of the same name. Batch line not checked."
+  "why": "Source line in Category:Parser generators (Lemon (parser generator)) and named in the scope. The 'Lemon parser generator' and 'Lemon parser' aliases are dropped as variants. The scope's npe example matches."
  },
  "Scannerless Boolean Parser": {
-  "member": false,
+  "member": true,
   "tier_ok": true,
-  "why": "Names a parsing approach (scannerless parsing) more than a tool people call by this name; not confident it is a named generator kind. Batch line not checked."
+  "why": "Source line in Category:Parser generators names Scannerless Boolean Parser. Obscure, so heisenbug fits."
  }
 }

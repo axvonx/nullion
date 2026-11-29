@@ -76,13 +76,124 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## parser-generator
+_Name a parser generator_
+
+Works on my machine:
+- [ ] META II
+- [ ] OMeta
+- [ ] TREE-META
+- [ ] other: 
+
+Bit Flip:
+- [ ] S/SL
+- [ ] Scannerless Boolean Parser
+- [ ] JetPAG
+- [ ] Compiler Description Language
+- [ ] SDF
+- [ ] GOLD
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 18 |
+| harvest | done | 11 |
+| filter | done | 50 |
+| compare | done | 0 |
+| escalate | done | 37 |
+| merge | done | 19 |
+| obvious | done | 10 |
+| recall | done | 11 |
+| dupes | done | 0 |
+| links | done | 23 |
+| precision | failed | 29 |
+| report | pending |  |
+
+## parser-generator
+_Name a parser generator_
+
+Works on my machine:
+- [ ] META II
+- [ ] OMeta
+- [ ] TREE-META
+- [ ] other: 
+
+Bit Flip:
+- [ ] S/SL
+- [ ] Scannerless Boolean Parser
+- [ ] JetPAG
+- [ ] Compiler Description Language
+- [ ] SDF
+- [ ] GOLD
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 18 |
+| harvest | done | 11 |
+| filter | done | 50 |
+| compare | done | 0 |
+| escalate | done | 37 |
+| merge | done | 19 |
+| obvious | done | 10 |
+| recall | done | 11 |
+| dupes | done | 0 |
+| links | done | 23 |
+| precision | failed | 0 |
+| report | pending |  |
+
+## parser-generator
+_Name a parser generator_
+
+Works on my machine:
+- [ ] META II
+- [ ] OMeta
+- [ ] TREE-META
+- [ ] other: 
+
+Bit Flip:
+- [ ] S/SL
+- [ ] Scannerless Boolean Parser
+- [ ] JetPAG
+- [ ] Compiler Description Language
+- [ ] SDF
+- [ ] GOLD
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 18 |
+| harvest | done | 11 |
+| filter | done | 50 |
+| compare | done | 0 |
+| escalate | done | 37 |
+| merge | done | 19 |
+| obvious | done | 10 |
+| recall | done | 11 |
+| dupes | done | 0 |
+| links | done | 23 |
+| precision | failed | 39 |
+| report | pending |  |
+
 ## Precision sample
 
-16/20 sampled answers are members (80%); 15/20 also have an acceptable tier. Not members: SYNTAX (Unsure a tool with this exact name exists; the bare uppercase word is generic and could be a prose fragment. Batch line not checked.), Spirit Parser Framework (Boost.Spirit is a C++ parser-combinator library that builds parsers at compile time from expressions. The scope's Out list excludes parser combinators. The scope's 'Spirit's grammar tools' sub-kind conflicts with this and should be settled by the owner. Batch line not checked.), TWS (Cannot confirm a parser generator by this name exists; be strict and reject when unsure. Batch line not checked.), Scannerless Boolean Parser (Names a parsing approach (scannerless parsing) more than a tool people call by this name; not confident it is a named generator kind. Batch line not checked.).
+17/20 sampled answers are members (85%); 16/20 also have an acceptable tier. Not members: Eli (Eli is a whole compiler-construction system, not a tool named as a parser generator. The only evidence is a disambiguation page for a namesake.), Spirit Parser Framework (Boost.Spirit is a C++ parser-combinator library. The Out rule excludes parser combinators, even though the scope's sub-kind mentions Spirit's grammar tools.), TWS (No parser generator called TWS is known to me, and no source names it. The only evidence is a disambiguation page for a namesake, so it is not kept.).
 
 ## Pipeline report
 
-Generated 2026-11-29 03:07 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+Generated 2026-11-29 15:36 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 **INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py parser-generator` exited 1: parser-generator: below 90%; fix the source plan or the filter before approving**
 
@@ -157,5 +268,5 @@ Bit Flip:
 | recall | done | 11 |
 | dupes | done | 0 |
 | links | done | 23 |
-| precision | failed | 29 |
+| precision | failed | 28 |
 | report | pending |  |

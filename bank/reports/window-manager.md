@@ -103,15 +103,89 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## window-manager
+_Name a window manager_
+
+Works on my machine:
+- [ ] ratpoison
+- [ ] Ion
+- [ ] Sawfish
+- [ ] dwm
+- [ ] Xmonad
+- [ ] other: 
+
+Bit Flip:
+- [ ] Macintosh-Like Virtual Window Manager
+- [ ] Visual User Environment
+- [ ] Ultrix Window Manager
+- [ ] Project Looking Glass
+- [ ] Qvwm
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 75 |
+| harvest | done | 8 |
+| filter | done | 57 |
+| compare | done | 0 |
+| escalate | done | 16 |
+| merge | done | 8 |
+| obvious | done | 20 |
+| recall | done | 7 |
+| dupes | done | 0 |
+| links | done | 36 |
+| precision | failed | 20 |
+| report | pending |  |
+
+## window-manager
+_Name a window manager_
+
+Works on my machine:
+- [ ] ratpoison
+- [ ] Ion
+- [ ] Sawfish
+- [ ] dwm
+- [ ] Xmonad
+- [ ] other: 
+
+Bit Flip:
+- [ ] Macintosh-Like Virtual Window Manager
+- [ ] Visual User Environment
+- [ ] Ultrix Window Manager
+- [ ] Project Looking Glass
+- [ ] Qvwm
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 75 |
+| harvest | done | 8 |
+| filter | done | 57 |
+| compare | done | 0 |
+| escalate | done | 16 |
+| merge | done | 8 |
+| obvious | done | 20 |
+| recall | done | 7 |
+| dupes | done | 0 |
+| links | done | 36 |
+| precision | failed | 0 |
+| report | pending |  |
+
 ## Precision sample
 
-17/20 sampled answers are members (85%); 17/20 also have an acceptable tier. Not members: Visual User Environment (VUE is HP's desktop environment; its window manager is vuewm. The name here expands the desktop's acronym, so it is a desktop, which is out of scope.), Ardent (Cannot confirm a window manager named Ardent exists in any source. The sample line alone is not enough, so drop it under the 'say false when unsure' rule.), Moksha (Moksha is primarily the name of an Enlightenment-derived desktop environment. Its window manager does not clearly carry the name, so the desktop name does not count.).
+19/20 sampled answers are members (95%); 19/20 also have an acceptable tier. Not members: Velox (Only evidence is a disambiguation page that does not establish a window manager; cannot confirm membership from the batch.).
 
 ## Pipeline report
 
-Generated 2026-11-28 21:22 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py window-manager` exited 1: window-manager: below 90%; fix the source plan or the filter before approving**
+Generated 2026-11-29 15:31 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/window-manager.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -127,7 +201,7 @@ Needs a human look:
 | head recall | PASS | 59/60 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: lwm (design/recall/window-manager-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
 | link coverage | PASS | 42/80 answers have a verified link (52%); prompt link yes |
-| precision | FAIL | precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py window-manager` exited 1: window-manager: below 90%; fix the source plan or the filter before approving |
+| precision | PASS | 19/20 sampled answers are members (95%), 19/20 with acceptable tier |
 | answer count | PASS | 80 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
@@ -185,5 +259,5 @@ Bit Flip:
 | recall | done | 7 |
 | dupes | done | 0 |
 | links | done | 36 |
-| precision | failed | 20 |
-| report | pending |  |
+| precision | done | 21 |
+| report | running |  |

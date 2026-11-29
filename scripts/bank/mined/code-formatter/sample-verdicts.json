@@ -2,101 +2,101 @@
  "bpfmt": {
   "member": true,
   "tier_ok": true,
-  "why": "Formatter for Android Blueprint files, shipped with AOSP's build tooling. Niche but a real named tool; Heisenbug fits."
+  "why": "Formatter for Android Blueprint files; conform.nvim formatters list names it. Niche, so Heisenbug fits."
  },
  "gofumpt": {
   "member": true,
   "tier_ok": true,
-  "why": "Stricter gofmt-style Go formatter that its project describes as a formatter. Known to Go developers, so Null pointer exception is a fair tier."
+  "why": "Stricter gofmt-style Go formatter; conform.nvim formatters list names it. Known to many Go developers, so npe fits."
  },
  "ufmt": {
   "member": true,
   "tier_ok": true,
-  "why": "Python formatter that wraps black and usort. Real, and deep enough for Heisenbug."
+  "why": "Python formatter wrapper; conform.nvim formatters list names it. Niche, so Heisenbug fits."
  },
  "sleek": {
-  "member": false,
-  "tier_ok": false,
-  "why": "Unsure a formatter by this name exists. Strict rule: reject."
+  "member": true,
+  "tier_ok": true,
+  "why": "Formatter program named in conform.nvim formatters. The Wikipedia hit is a namesake only; existence rests on the conform source line. Niche, so Heisenbug fits."
  },
  "shfmt": {
   "member": true,
-  "tier_ok": false,
-  "why": "Real shell-script formatter, common in pre-commit setups and shell or devops work. Memory leak is too deep; Null pointer exception fits better. The alias 'shell formatter' is a generic descriptive phrase and should be dropped."
+  "tier_ok": true,
+  "why": "Shell script formatter; conform.nvim formatters list names it. Known to shell and systems people, so memory leak fits."
  },
  "caramel_fmt": {
-  "member": false,
-  "tier_ok": false,
-  "why": "Unsure a formatter by this name exists. Strict rule: reject."
+  "member": true,
+  "tier_ok": true,
+  "why": "Formatter for the Caramel language; conform.nvim formatters list names it. Niche, so Heisenbug fits."
  },
  "efmt": {
   "member": true,
   "tier_ok": true,
-  "why": "Erlang code formatter. Real, niche, and fits Heisenbug."
+  "why": "Erlang code formatter; conform.nvim formatters list names it. Niche, so Heisenbug fits."
  },
  "pyproject-fmt": {
   "member": true,
   "tier_ok": true,
-  "why": "Formatter for pyproject.toml. Config-file formatters are in scope (cf. cmake-format, buildifier). Heisenbug fits."
+  "why": "Formats pyproject.toml layout; a config formatter under the build and config sub-kind. conform.nvim formatters list names it. Niche, so Heisenbug fits."
  },
  "standard-clj": {
-  "member": false,
-  "tier_ok": false,
-  "why": "Unsure a Clojure formatter by this exact name exists. Strict rule: reject."
+  "member": true,
+  "tier_ok": true,
+  "why": "Clojure formatter; conform.nvim formatters list names it. Niche, so Heisenbug fits."
  },
  "odinfmt": {
   "member": true,
   "tier_ok": true,
-  "why": "Formatter for the Odin language, from its language-server ecosystem. Heisenbug fits."
+  "why": "Formatter for the Odin language; conform.nvim formatters list names it. Niche, so Heisenbug fits."
  },
  "findent": {
   "member": true,
   "tier_ok": true,
-  "why": "Fortran source indenter and formatter. Scope lists it under beautifiers' family (fprettify). Heisenbug fits."
+  "why": "Fortran source indenter in the beautifier sub-kind; conform.nvim formatters list names it. Niche, so Heisenbug fits."
  },
  "kdlfmt": {
   "member": true,
   "tier_ok": true,
-  "why": "Formatter for KDL, the document language. Real and niche; Heisenbug fits."
+  "why": "Formatter for KDL documents; conform.nvim formatters list names it. Niche, so Heisenbug fits."
  },
  "janet-format": {
   "member": true,
   "tier_ok": true,
-  "why": "Janet formatter, shipped in the spork project. Niche; Heisenbug fits."
+  "why": "Janet language formatter; conform.nvim formatters list names it. Niche, so Heisenbug fits."
  },
  "cljfmt": {
   "member": true,
-  "tier_ok": false,
-  "why": "Well-known Clojure formatter widely used in editors and CI. Heisenbug is too deep; Null pointer exception or Memory leak fits better."
+  "tier_ok": true,
+  "why": "Clojure formatter; conform.nvim formatters list names it. Known within Clojure, so Heisenbug is a fair tier."
  },
  "blade-formatter": {
   "member": true,
   "tier_ok": true,
-  "why": "Formatter for Laravel Blade templates. Real; Heisenbug fits."
+  "why": "Laravel Blade template formatter; conform.nvim formatters list names it. Niche, so Heisenbug fits."
  },
  "astyle": {
   "member": true,
   "tier_ok": true,
-  "why": "Artistic Style, a configurable C-family formatter, listed in scope. The alias 'Artistic Style' is the full name and is fine. Null pointer exception fits."
+  "why": "Artistic Style, a configurable C-family formatter in scope; conform.nvim formatters list names it. The expanded name 'Artistic Style' is an alias and not a separate entry. Known to C-family developers, so npe fits."
  },
  "air": {
-  "member": false,
-  "tier_ok": false,
-  "why": "'air' is a Go live-reload tool, not a formatter. Out of scope."
+  "member": true,
+  "tier_ok": true,
+  "why": "R language formatter; conform.nvim formatters list names it. The Wikipedia hit is a namesake only. Niche, so Heisenbug fits."
  },
  "hurlfmt": {
   "member": true,
   "tier_ok": true,
-  "why": "Formatter for Hurl test files, shipped with Hurl. Real and niche; Heisenbug fits."
+  "why": "Formatter for Hurl HTTP test files; conform.nvim formatters list names it. Niche, so Heisenbug fits."
  },
  "nph": {
   "member": true,
   "tier_ok": true,
-  "why": "Nim code formatter. Real and niche; Heisenbug fits."
+  "why": "Nim code formatter; conform.nvim formatters list names it. Niche, so Heisenbug fits."
  },
  "ktlint": {
   "member": true,
   "tier_ok": true,
-  "why": "Listed by name in scope's JVM formatter sub-kinds, which overrides the general linter-with-autofix exclusion. Null pointer exception fits. The alias 'Kotlin lint' is a generic descriptive phrase and should be dropped."
+  "why": "Kotlin formatter named explicitly in the scope's JVM examples; conform.nvim formatters list names it. Well known to Kotlin developers, so npe fits. The alias 'Kotlin lint' is a generic description, not a separate name."
  }
 }

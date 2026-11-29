@@ -132,13 +132,124 @@ Bit Flip:
 | precision | failed | 28 |
 | report | pending |  |
 
+## unix-shell
+_Name a Unix shell_
+
+Works on my machine:
+- [ ] rc
+- [ ] es
+- [ ] elvish
+- [ ] xonsh
+- [ ] oksh
+- [ ] other: 
+
+Bit Flip:
+- [ ] v7sh
+- [ ] scsh
+- [ ] schemesh
+- [ ] Heirloom sh
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 681 |
+| harvest | done | 131 |
+| filter | done | 74 |
+| compare | done | 0 |
+| escalate | done | 28 |
+| merge | done | 13 |
+| obvious | done | 36 |
+| recall | done | 65 |
+| dupes | done | 0 |
+| links | done | 79 |
+| precision | failed | 0 |
+| report | pending |  |
+
+## unix-shell
+_Name a Unix shell_
+
+Works on my machine:
+- [ ] rc
+- [ ] es
+- [ ] elvish
+- [ ] xonsh
+- [ ] oksh
+- [ ] other: 
+
+Bit Flip:
+- [ ] v7sh
+- [ ] scsh
+- [ ] schemesh
+- [ ] Heirloom sh
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 681 |
+| harvest | done | 131 |
+| filter | done | 74 |
+| compare | done | 0 |
+| escalate | done | 28 |
+| merge | done | 13 |
+| obvious | done | 36 |
+| recall | done | 65 |
+| dupes | done | 0 |
+| links | done | 79 |
+| precision | failed | 0 |
+| report | pending |  |
+
+## unix-shell
+_Name a Unix shell_
+
+Works on my machine:
+- [ ] rc
+- [ ] es
+- [ ] elvish
+- [ ] xonsh
+- [ ] oksh
+- [ ] other: 
+
+Bit Flip:
+- [ ] v7sh
+- [ ] scsh
+- [ ] schemesh
+- [ ] Heirloom sh
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 681 |
+| harvest | done | 131 |
+| filter | done | 74 |
+| compare | done | 0 |
+| escalate | done | 28 |
+| merge | done | 13 |
+| obvious | done | 36 |
+| recall | done | 65 |
+| dupes | done | 0 |
+| links | done | 79 |
+| precision | failed | 17 |
+| report | pending |  |
+
 ## Precision sample
 
-15/20 sampled answers are members (75%); 13/20 also have an acceptable tier. Not members: v7sh (Version 7's Thompson-era shell under a version name. That is an alias of the Thompson shell, not a separate kind, so it does not earn its own entry.), pwsh (PowerShell Core is a Windows-origin command interpreter; scope Out. Tier is moot.), tcl (tclsh is a Tcl language interpreter; the scope puts language interpreters Out. Tier is moot.), fizsh (I cannot confirm fizsh as a distinct, named shell fork, so I am not sure it exists. Being strict, I drop it.), busybox ash (The scope says BusyBox's ash applet counts as ash. That makes it an alias of the ash entry, not a new one. Null pointer exception matches ash's expected tier.).
+17/20 sampled answers are members (85%); 15/20 also have an acceptable tier. Not members: pwsh (PowerShell is explicitly Out as a Windows command interpreter. Repology app-shells/pwsh and Wikipedia 'PowerShell' do not bring it in scope.), tcl (Tcl/tclsh is a language interpreter and REPL, which scope puts Out. No source line names it as a shell.), busybox ash (Scope says BusyBox's ash applet counts as ash, so this is a variant of the ash answer rather than a new entry. Tier npe matches ash.).
 
 ## Pipeline report
 
-Generated 2026-11-28 18:07 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+Generated 2026-11-29 15:36 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 **INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 75% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-shell` exited 1: unix-shell: below 90%; fix the source plan or the filter before approving**
 
@@ -213,5 +324,5 @@ Bit Flip:
 | recall | done | 65 |
 | dupes | done | 0 |
 | links | done | 79 |
-| precision | failed | 0 |
+| precision | failed | 18 |
 | report | pending |  |

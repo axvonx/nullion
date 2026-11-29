@@ -1016,6 +1016,55 @@ def stage_links(run: Run) -> None:
 
 # ---------------------------------------------------------------- stage: precision
 
+def _norm(text: str) -> set[str]:
+    """A name or source line as lowercase words, padded with spaces for whole-word matching: with and without
+    camelCase splits ("KeyBoy" -> " key boy ", " keyboy "); any non-alphanumeric run is a space."""
+    split = re.sub(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])", " ", text)
+    return {" " + " ".join(re.findall(r"[a-z0-9]+", t.lower())) + " " for t in (text, split)} - {"  "}
+
+
+def precision_evidence(run: Run, sample: list[dict]) -> dict[str, list[str]]:
+    """Per sampled answer: the harvest source lines that name it (with their source heading) and the Wikipedia article
+    of that title, so the reviewer judges existence from evidence instead of memory (it rejected real obscure answers,
+    fizsh, Penquin, AssertOSRelease, as "can't confirm")."""
+    lines: list[tuple[str, str]] = []
+    for f in sorted(run.mined.glob("batch-[0-9][0-9].txt")):
+        head = "?"
+        for line in f.read_text().splitlines():
+            if line.startswith("## source:"):
+                head = line.removeprefix("## source:").strip()
+            elif line.strip():
+                lines.append((head, line.strip()))
+    said: dict[str, set[str]] = {}  # what the filter passes quoted as evidence, by lowercased name
+    for f in sorted(run.mined.glob("batch-[0-9][0-9].[ab]-candidates.json")):
+        for c in json.loads(f.read_text()).get(run.cid, []):
+            if c.get("evidence"):
+                said.setdefault(c["name"].lower(), set()).add(c["evidence"])
+    out = {}
+    for s in sample:
+        names = [s["name"], *s["aliases"]]
+        # Compared normalized: sources are file, package and symbol names (physical_hash_join.cpp, HashJoinExec,
+        # Windows_Trojan_Amadey.yar, app-shells/fizsh) that the filter turned into plain names ("hash join").
+        keys = set().union(*(_norm(x) for x in names))
+        hits = []
+        for h, l in lines:
+            if len(hits) < 2 and any(k in nl for k in keys for nl in _norm(l)):
+                hits.append(f"source line ({h[:80]}): {l[:160]}")
+        for n in names:
+            t = wikilocal.resolve(n)
+            if t:
+                kind = "disambiguation page" if wikilocal.is_disambiguation(t) else "article"
+                hits.append(f"Wikipedia {kind} of that title (may be a namesake, not this subject): {t}")
+                break
+        if not any(h.startswith("source line") for h in hits):
+            quoted = sorted(said.get(s["name"].lower(), set()))
+            mem = [q for q in quoted if q.startswith("memory")]
+            hits.insert(0, f"the filter quoted: {quoted[0][:160]}" if quoted and not mem else
+                        "no source line names it: the filter kept it from memory")
+        out[s["name"]] = hits
+    return out
+
+
 def stage_precision(run: Run) -> None:
     report = REPO / "bank" / "reports" / f"{run.cid}.md"
     if report.exists():  # `score` appends a section on every run: drop a previous one first
@@ -1040,11 +1089,20 @@ def stage_precision(run: Run) -> None:
         b = parse_bank(run.bank)
         rule = (PROMPTS / "filter.md").read_text()
         rule = rule[rule.index("MEMBERSHIP RULE"):rule.index("Familiarity tier")]
-        listing = "\n".join(f"- {s['name']} (aliases: {', '.join(s['aliases']) or 'none'}) tier: {s['tier']}" for s in sample)
+        ev = precision_evidence(run, sample)
+        listing = "\n".join(f"- {s['name']} (aliases: {', '.join(s['aliases']) or 'none'}) tier: {s['tier']}\n"
+                             + "".join(f"    evidence: {e}\n" for e in ev[s['name']]) for s in sample)
         prompt = f"""You are the precision reviewer for nullion, a computing-trivia game. Category prompt: "{b['prompt']}"; accepts: {b['accepts'] or 'any named kind of it'}.
 Judge each sampled answer. "member": is it a real, correct answer to the prompt under the rule below (true/false)? "tier_ok": is
 its tier plausible (off-by-one = nearly everyone names it first; npe = many know it; leak = systems/domain people;
-race = specialists; heisenbug = deep internals only)? Be strict about membership: say false when unsure it exists.
+race = specialists; heisenbug = deep internals only)?
+
+Existence comes from the evidence under each answer, not from memory: a source line naming it in a source that lists
+this category, or a Wikipedia article about it, shows it exists, so never answer false only because you cannot recall it.
+Still say false when it is out of scope, an alias, version or spelling variant of another answer, a duplicate, not a
+kind of what the prompt asks for, a generic description rather than a name, or a prose fragment. An answer kept
+from memory with no article about it: judge from what you know, and say false when unsure it exists. Mention the
+evidence you relied on in "why".
 
 {rule}{scope_block(run.cid)}
 SAMPLE:

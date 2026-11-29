@@ -9,3 +9,34 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 join-algorithm: precision 85% (17/20), tier ok 16/20
 join-algorithm: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm sample  [0s, exit 0]
+join-algorithm: sampled 20 of 50 unconfirmed answers -> scripts/bank/mined/join-algorithm/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm score  [0s, exit 1]
+join-algorithm: precision 85% (17/20), tier ok 16/20
+join-algorithm: below 90%; fix the source plan or the filter before approving
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm sample  [0s, exit 0]
+join-algorithm: sampled 20 of 50 unconfirmed answers -> scripts/bank/mined/join-algorithm/sample.json
+
+--- haiku call, 31s, exit 0, prompt 9563 chars, stdout 3424 chars
+uted join in Apache Doris docs. Deep-internals tier fits."}, "Product join": {"member": true, "tier_ok": true, "why": "memory (no source): named join method in Teradata's docs. Specialist tier fits."}, "Simple hash join": {"member": true, "tier_ok": false, "why": "memory (no source): hash-join variant named in the DeWitt et al. (1984) literature. Its closeness to Grace and hybrid hash join points to npe, not memory leak."}, "XJoin": {"member": true, "tier_ok": true, "why": "Named in scope sub-kinds (Urhan and Franklin). leak matches scope example."}, "Symmetric fragment-and-replicate join": {"member": true, "tier_ok": true, "why": "memory (no source): Stamos and Young's named distributed join (1993). Deeper than fragment-replicate join, so heisenbug is plausible."}, "Partition-based spatial-merge join": {"member": true, "tier_ok": true, "why": "memory (no source): Patel and DeWitt's PBSM spatial join (1996), a named method. Specialist tier fits."}, "interval join": {"member": true, "tier_ok": true, "why": "Named in scope sub-kinds (band and interval). Specialist tier fits."}, "Groupjoin": {"member": true, "tier_ok": true, "why": "memory (no source): Moerkotte and Neumann's named join-plus-group-by operator (2011). Borderline scope, but it names a kind rather than a generic method."}, "leapfrog triejoin": {"member": false, "tier_ok": true, "why": "Case variant of the scope entry 'Leapfrog triejoin' (LogicBlox), so an alias rather than a new kind. race matches scope example."}}
+stderr: usage: 4655 in, 7200 out
+!!! attempt 1 rejected: ValueError: 'Massively parallel sort-merge join': needs {member: bool, tier_ok: bool, why: str}
+--- haiku call, 27s, exit 0, prompt 9749 chars, stdout 3680 chars
+ber": true, "tier_ok": true, "why": "Evidence none. Named method (MPSM) from Albutiu, Kemper and Neumann (VLDB 2012), memory (no source). Deep-internals tier fits a specialist paper variant."}, "Simple hash join": {"member": true, "tier_ok": true, "why": "Evidence none. Named hash-join variant in the DeWitt et al. hash-join literature, memory (no source). Leak tier fits systems people."}, "XJoin": {"member": true, "tier_ok": true, "why": "Listed streaming/adaptive sub-kind (Urhan and Franklin). Leak tier matches the scope examples."}, "Symmetric fragment-and-replicate join": {"member": true, "tier_ok": true, "why": "Evidence none. Named fragment-and-replicate variant in the parallel join literature, memory (no source). Deep-internals tier fits."}, "Partition-based spatial-merge join": {"member": true, "tier_ok": true, "why": "Evidence none. Named spatial join method (PBSM, Patel and DeWitt 1996), memory (no source). Specialist tier fits."}, "interval join": {"member": true, "tier_ok": true, "why": "Listed band and interval sub-kind in the scope spec. Specialist tier fits."}, "Groupjoin": {"member": false, "tier_ok": true, "why": "Evidence none. Moerkotte and Neumann's groupjoin fuses join with group-by aggregation; it is a combined operator, not a join method for combining rows."}, "leapfrog triejoin": {"member": false, "tier_ok": true, "why": "Case-only variant of 'Leapfrog triejoin', which is already a scope example, so it is an alias and not a new entry. Race tier fits."}}
+stderr: usage: 4739 in, 5930 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm score  [0s, exit 1]
+join-algorithm: precision 80% (16/20), tier ok 15/20
+join-algorithm: below 90%; fix the source plan or the filter before approving
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm sample  [0s, exit 0]
+join-algorithm: sampled 20 of 50 unconfirmed answers -> scripts/bank/mined/join-algorithm/sample.json
+
+--- haiku call, 30s, exit 0, prompt 9596 chars, stdout 3834 chars
+mory with no source. Race fits a specialist name."}, "Massively parallel sort-merge join": {"member": true, "tier_ok": true, "why": "Named in the MPSM paper (Albutiu, Kemper and Neumann, VLDB 2012) as a sort-based parallel join. Deep-internals tier fits."}, "Simple hash join": {"member": false, "tier_ok": true, "why": "A generic qualifier on hash join with no separate named method in any source, so it reads as a description rather than a name."}, "XJoin": {"member": true, "tier_ok": true, "why": "Named in the scope's streaming/adaptive family (Urhan and Franklin). Leak matches the scope's example tier."}, "Symmetric fragment-and-replicate join": {"member": true, "tier_ok": true, "why": "Named in the Stamos and Young symmetric fragment-and-replicate paper (1993), recalled from memory with no source. Deep-research tier fits."}, "Partition-based spatial-merge join": {"member": true, "tier_ok": true, "why": "PBSM is named in Patel and DeWitt's 1996 paper as a spatial join method. Specialist tier fits."}, "interval join": {"member": true, "tier_ok": true, "why": "Named in the scope's band and interval family. Specialist tier is plausible."}, "Groupjoin": {"member": true, "tier_ok": true, "why": "Named in Moerkotte and Neumann's 2011 paper as a combined join and group-by operator. Deep-internals tier fits."}, "leapfrog triejoin": {"member": false, "tier_ok": true, "why": "Differs from the scope's 'Leapfrog triejoin' only by case, so it is an alias of that entry, not a new entry."}}
+stderr: usage: 4723 in, 6502 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm score  [0s, exit 1]
+join-algorithm: precision 85% (17/20), tier ok 14/20
+join-algorithm: below 90%; fix the source plan or the filter before approving
+

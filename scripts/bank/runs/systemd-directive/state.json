@@ -62,10 +62,16 @@
    "finished": "2026-11-28T21:39:35+00:00"
   },
   "precision": {
-   "status": "failed",
-   "started": "2026-11-28T21:39:35+00:00",
-   "seconds": 21,
-   "error": "GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py systemd-directive` exited 1: systemd-directive: below 90%; fix the source plan or the filter before approving"
+   "status": "done",
+   "started": "2026-11-29T15:30:43+00:00",
+   "seconds": 15,
+   "finished": "2026-11-29T15:30:58+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-29T15:30:58+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T15:30:58+00:00"
   }
  },
  "gates": {
@@ -96,8 +102,8 @@
   },
   "precision": {
    "stage": "precision",
-   "level": "fail",
-   "detail": "precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py systemd-directive` exited 1: systemd-directive: below 90%; fix the source plan or the filter before approving"
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 20/20 with acceptable tier"
   }
  },
  "warnings": [
@@ -150,5 +156,6 @@
   "0/312 answers linked across 1 categories",
   "dropped as broken: {}",
   "290 links on other hosts left out → design/links/review.txt"
- ]
+ ],
+ "report": "bank/reports/systemd-directive.md"
 }

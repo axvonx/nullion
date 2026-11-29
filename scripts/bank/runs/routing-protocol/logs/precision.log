@@ -9,3 +9,23 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 routing-protocol: precision 85% (17/20), tier ok 16/20
 routing-protocol: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py routing-protocol sample  [0s, exit 0]
+routing-protocol: sampled 20 of 72 unconfirmed answers -> scripts/bank/mined/routing-protocol/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py routing-protocol score  [0s, exit 1]
+routing-protocol: precision 85% (17/20), tier ok 16/20
+routing-protocol: below 90%; fix the source plan or the filter before approving
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py routing-protocol sample  [0s, exit 0]
+routing-protocol: sampled 20 of 72 unconfirmed answers -> scripts/bank/mined/routing-protocol/sample.json
+
+--- haiku call, 3s, exit 0, prompt 12721 chars, stdout 2 chars
+{}
+stderr: usage: 6160 in, 239 out
+!!! attempt 1 rejected: ValueError: 'DSDV': needs {member: bool, tier_ok: bool, why: str}
+--- haiku call, 24s, exit 0, prompt 12877 chars, stdout 3455 chars
+y lines name it; a very obscure protocol fits heisenbug"}, "Scalable Source Routing": {"member": true, "tier_ok": true, "why": "Wikipedia routing and ad hoc category lines name it; a routing protocol, not a plain DHT lookup scheme; heisenbug plausible"}, "CGSR": {"member": true, "tier_ok": true, "why": "no source line; Cluster-head Gateway Switch Routing is a known MANET protocol (memory, no source); heisenbug plausible"}, "CBRP": {"member": true, "tier_ok": true, "why": "Wikipedia routing and ad hoc category lines name Cluster Based Routing Protocol; heisenbug plausible"}, "NLSP": {"member": true, "tier_ok": true, "why": "disambiguation page for NLSP; Novell's NetWare Link Services Protocol is named in the spec; race matches the examples"}, "IGRP": {"member": true, "tier_ok": true, "why": "Wikipedia routing-protocol category names Interior Gateway Routing Protocol; the spec names Cisco's IGRP; npe matches the examples"}, "TBRPF": {"member": true, "tier_ok": true, "why": "Wikipedia routing and ad hoc category lines name Topology dissemination based on reverse-path forwarding (TBRPF); heisenbug plausible"}, "Augmented tree-based routing": {"member": true, "tier_ok": true, "why": "Wikipedia routing and ad hoc category lines name it; a niche MANET protocol fits heisenbug"}, "GEAR": {"member": true, "tier_ok": true, "why": "evidence is only a Gear disambiguation page; Geographic and Energy Aware Routing is a known sensor protocol (memory, no direct source); heisenbug plausible"}}
+stderr: usage: 6236 in, 5699 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py routing-protocol score  [0s, exit 0]
+routing-protocol: precision 100% (20/20), tier ok 18/20
+

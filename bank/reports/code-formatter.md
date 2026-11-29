@@ -162,15 +162,89 @@ Your file tier and the scored tier differ by more than one (your file wins; wort
 In the bank file but not scored: none
 
 
+## code-formatter
+_Name a code formatter_
+
+Works on my machine:
+- [ ] perltidy
+- [ ] stylish-haskell
+- [ ] fprettify
+- [ ] zprint
+- [ ] ocp-indent
+- [ ] other: 
+
+Bit Flip:
+- [ ] bpfmt
+- [ ] txtpbfmt
+- [ ] ghokin
+- [ ] Runic
+- [ ] Verible
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 43 |
+| harvest | done | 12 |
+| filter | done | 134 |
+| compare | done | 0 |
+| escalate | done | 47 |
+| merge | done | 8 |
+| obvious | done | 22 |
+| recall | done | 74 |
+| dupes | done | 0 |
+| links | done | 58 |
+| precision | failed | 23 |
+| report | pending |  |
+
+## code-formatter
+_Name a code formatter_
+
+Works on my machine:
+- [ ] perltidy
+- [ ] stylish-haskell
+- [ ] fprettify
+- [ ] zprint
+- [ ] ocp-indent
+- [ ] other: 
+
+Bit Flip:
+- [ ] bpfmt
+- [ ] txtpbfmt
+- [ ] ghokin
+- [ ] Runic
+- [ ] Verible
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 43 |
+| harvest | done | 12 |
+| filter | done | 134 |
+| compare | done | 0 |
+| escalate | done | 47 |
+| merge | done | 8 |
+| obvious | done | 22 |
+| recall | done | 74 |
+| dupes | done | 0 |
+| links | done | 58 |
+| precision | failed | 0 |
+| report | pending |  |
+
 ## Precision sample
 
-16/20 sampled answers are members (80%); 14/20 also have an acceptable tier. Not members: sleek (Unsure a formatter by this name exists. Strict rule: reject.), caramel_fmt (Unsure a formatter by this name exists. Strict rule: reject.), standard-clj (Unsure a Clojure formatter by this exact name exists. Strict rule: reject.), air ('air' is a Go live-reload tool, not a formatter. Out of scope.).
+20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-11-28 21:45 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py code-formatter` exited 1: code-formatter: below 90%; fix the source plan or the filter before approving**
+Generated 2026-11-29 15:31 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/code-formatter.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -186,7 +260,7 @@ Needs a human look:
 | head recall | PASS | 52/59 real probe answers playable (88%); 0 Inbox-only, 7 added to the Inbox; misses: Eclipse code formatter, Scalariform, Brittany, JuliaFormatter, gnatpp, hackfmt, pug-beautify (design/recall/code-formatter-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
 | link coverage | PASS | 96/142 answers have a verified link (68%); prompt link yes |
-| precision | FAIL | precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py code-formatter` exited 1: code-formatter: below 90%; fix the source plan or the filter before approving |
+| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
 | answer count | PASS | 142 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
@@ -244,5 +318,5 @@ Bit Flip:
 | recall | done | 74 |
 | dupes | done | 0 |
 | links | done | 58 |
-| precision | failed | 23 |
-| report | pending |  |
+| precision | done | 17 |
+| report | running |  |

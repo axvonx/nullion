@@ -2,101 +2,101 @@
  "DSDV": {
   "member": true,
   "tier_ok": false,
-  "why": "Real protocol (Destination-Sequenced Distance-Vector). Scope examples place it at Memory leak, not Null pointer exception."
+  "why": "Wikipedia routing-protocol and ad hoc category lines name it; the spec's examples place DSDV in the leak tier, not npe"
  },
  "RTMP": {
   "member": true,
   "tier_ok": true,
-  "why": "AppleTalk Routing Table Maintenance Protocol. Historical vendor stack, Race condition matches the scope example."
+  "why": "AppleTalk RTMP is named in the spec's legacy sub-kind; race matches the examples"
  },
  "RIP": {
   "member": true,
   "tier_ok": true,
-  "why": "Routing Information Protocol, the canonical interior gateway protocol. Off-by-one matches the scope example."
+  "why": "bird proto dir and Wikipedia category name Routing Information Protocol; off-by-one matches the examples"
  },
  "DSR": {
   "member": true,
-  "tier_ok": true,
-  "why": "Dynamic Source Routing, a real ad hoc routing protocol. Null pointer exception matches the scope example."
+  "tier_ok": false,
+  "why": "Wikipedia routing and ad hoc category lines name Dynamic Source Routing; the spec's examples place DSR in leak, not npe"
  },
  "BGMP": {
   "member": true,
   "tier_ok": true,
-  "why": "Border Gateway Multicast Protocol, a named multicast routing protocol. Heisenbug matches the scope example."
+  "why": "Wikipedia routing-protocol category names Border Gateway Multicast Protocol; heisenbug matches the examples"
  },
  "On Demand Routing": {
   "member": true,
   "tier_ok": true,
-  "why": "Cisco's On-Demand Routing (ODR), which carries routing information over CDP for stub routers. Named in vendor documentation, but the generic phrasing is borderline; the batch-file evidence line was not provided to confirm the source."
+  "why": "Wikipedia routing-protocol and Cisco protocol category lines name it; a niche vendor protocol fits heisenbug"
  },
  "Multipath On-demand Routing": {
-  "member": false,
+  "member": true,
   "tier_ok": true,
-  "why": "Reads as a descriptive phrase for a family of on-demand multipath schemes rather than a single named protocol. Unsure it appears in a source under this name."
+  "why": "Wikipedia routing-protocol and ad hoc category lines name it; a niche MANET protocol fits heisenbug"
  },
  "LAR": {
   "member": true,
   "tier_ok": true,
-  "why": "Location-Aided Routing, a named MANET protocol. Heisenbug is plausible for deep ad hoc specialists."
+  "why": "disambiguation page for LAR; Location-Aided Routing is a real MANET protocol (memory, source names only the abbreviation); heisenbug plausible"
  },
  "DYMO": {
   "member": true,
   "tier_ok": true,
-  "why": "Dynamic MANET On-demand, a named IETF MANET protocol. Memory leak is plausible for domain people."
+  "why": "Wikipedia routing and ad hoc category lines name it; leak tier plausible for a MANET protocol"
  },
  "DVMRP": {
   "member": true,
   "tier_ok": true,
-  "why": "Distance Vector Multicast Routing Protocol, a named multicast protocol. Memory leak matches the scope example."
+  "why": "Wikipedia routing-protocol category names Distance Vector Multicast Routing Protocol; in scope as multicast routing; memory leak matches the examples"
  },
  "EGP": {
   "member": true,
   "tier_ok": true,
-  "why": "Exterior Gateway Protocol, the historical EGP in the scope. Memory leak is plausible for systems and domain people."
+  "why": "Wikipedia routing-protocol category names Exterior Gateway Protocol; spec covers the historical EGP; leak plausible"
  },
  "EraMobile": {
-  "member": false,
+  "member": true,
   "tier_ok": true,
-  "why": "I cannot confirm this name exists as a routing protocol in any source. Strictly, unsure it exists, so false."
+  "why": "Wikipedia routing and ad hoc category lines name it; a very obscure protocol fits heisenbug"
  },
  "Scalable Source Routing": {
   "member": true,
   "tier_ok": true,
-  "why": "A named ad hoc routing protocol (SSR, a virtual-ring scheme). It is a routing protocol, not a DHT lookup scheme, so the Out rule does not exclude it. Heisenbug is plausible for specialists."
+  "why": "Wikipedia routing and ad hoc category lines name it; a routing protocol, not a plain DHT lookup scheme; heisenbug plausible"
  },
  "CGSR": {
   "member": true,
   "tier_ok": true,
-  "why": "Clusterhead Gateway Switch Routing, a named MANET protocol. Heisenbug is plausible for deep specialists."
+  "why": "no source line; Cluster-head Gateway Switch Routing is a known MANET protocol (memory, no source); heisenbug plausible"
  },
  "CBRP": {
   "member": true,
   "tier_ok": true,
-  "why": "Cluster Based Routing Protocol, a named MANET protocol. Heisenbug is plausible for specialists."
+  "why": "Wikipedia routing and ad hoc category lines name Cluster Based Routing Protocol; heisenbug plausible"
  },
  "NLSP": {
   "member": true,
   "tier_ok": true,
-  "why": "NetWare Link Services Protocol, the link-state protocol named in the scope. Race condition matches the scope example."
+  "why": "disambiguation page for NLSP; Novell's NetWare Link Services Protocol is named in the spec; race matches the examples"
  },
  "IGRP": {
   "member": true,
   "tier_ok": true,
-  "why": "Cisco's Interior Gateway Routing Protocol, named in the scope. Null pointer exception matches the scope example."
+  "why": "Wikipedia routing-protocol category names Interior Gateway Routing Protocol; the spec names Cisco's IGRP; npe matches the examples"
  },
  "TBRPF": {
   "member": true,
   "tier_ok": true,
-  "why": "Topology Broadcast based on Reverse-Path Forwarding, a named MANET protocol (RFC 3684). Heisenbug is plausible."
+  "why": "Wikipedia routing and ad hoc category lines name Topology dissemination based on reverse-path forwarding (TBRPF); heisenbug plausible"
  },
  "Augmented tree-based routing": {
-  "member": false,
+  "member": true,
   "tier_ok": true,
-  "why": "A descriptive phrase for a family of tree-based schemes, which the Out list excludes as an algorithm or family. Not a proper protocol name I can confirm in a source."
+  "why": "Wikipedia routing and ad hoc category lines name it; a niche MANET protocol fits heisenbug"
  },
  "GEAR": {
   "member": true,
   "tier_ok": true,
-  "why": "Geographic and Energy Aware Routing, a named sensor-network protocol. Heisenbug is plausible for specialists."
+  "why": "evidence is only a Gear disambiguation page; Geographic and Energy Aware Routing is a known sensor protocol (memory, no direct source); heisenbug plausible"
  }
 }

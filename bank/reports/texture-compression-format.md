@@ -64,13 +64,87 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## texture-compression-format
+_Name a texture compression format_
+
+Works on my machine:
+- [ ] PVRTC
+- [ ] S3TC
+- [ ] ETC1
+- [ ] Basis Universal
+- [ ] 3Dc
+- [ ] other: 
+
+Bit Flip:
+- [ ] 3Dc
+- [ ] FXT1
+- [ ] S2TC
+- [ ] ATC
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 28 |
+| harvest | done | 2 |
+| filter | done | 23 |
+| compare | done | 0 |
+| escalate | done | 6 |
+| merge | done | 4 |
+| obvious | done | 10 |
+| recall | done | 17 |
+| dupes | done | 0 |
+| links | done | 12 |
+| precision | failed | 22 |
+| report | pending |  |
+
+## texture-compression-format
+_Name a texture compression format_
+
+Works on my machine:
+- [ ] PVRTC
+- [ ] S3TC
+- [ ] ETC1
+- [ ] Basis Universal
+- [ ] 3Dc
+- [ ] other: 
+
+Bit Flip:
+- [ ] 3Dc
+- [ ] FXT1
+- [ ] S2TC
+- [ ] ATC
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 28 |
+| harvest | done | 2 |
+| filter | done | 23 |
+| compare | done | 0 |
+| escalate | done | 6 |
+| merge | done | 4 |
+| obvious | done | 10 |
+| recall | done | 17 |
+| dupes | done | 0 |
+| links | done | 12 |
+| precision | failed | 38 |
+| report | pending |  |
+
 ## Precision sample
 
-16/20 sampled answers are members (80%); 16/20 also have an acceptable tier. Not members: VQ texture (Vector quantization is a generic technique, not a named texture format, so it is not a sure answer.), PVRTC2 (A version of PVRTC, and the scope counts formats by name rather than version.), DXN (Used for the same format as BC5, so it duplicates an existing entry rather than naming a separate kind.), XMD (Not confidently identifiable as a named texture compression format; the scope mentions only Xbox XMD-era formats generically.).
+13/20 sampled answers are members (65%); 12/20 also have an acceptable tier. Not members: VQ texture (Generic description (vector quantization) rather than a named format; no source names it.), PVRTC2 (Version variant of PVRTC, which the scope excludes; no source line names it.), DXN (Alias of BC5 (two-channel normal format), a duplicate of an existing answer; Wikipedia hit is a disambiguation page.), XMD (Scope mentions only Xbox XMD-era formats as an era; XMD itself is not clearly a named texture compression format, and I am not sure it exists as one. Wikipedia hit is a namesake.), RGTC (Alias of the BC4/BC5 family under the OpenGL ARB_texture_compression_rgtc name, so a duplicate of an existing answer.), Morton-ordered block schemes (Generic description of a family of layouts rather than a single name, so it fails the name test despite being mentioned in the scope examples.), DXT4 (Premultiplied-alpha variant of DXT5/BC3 (S3TC family), so it is a variant of an existing answer; Wikipedia hit is the S3 Texture Compression article.).
 
 ## Pipeline report
 
-Generated 2026-11-29 07:56 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+Generated 2026-11-29 15:36 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 **INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py texture-compression-format` exited 1: texture-compression-format: below 90%; fix the source plan or the filter before approving**
 
@@ -145,5 +219,5 @@ Bit Flip:
 | recall | done | 17 |
 | dupes | done | 0 |
 | links | done | 12 |
-| precision | failed | 22 |
+| precision | failed | 31 |
 | report | pending |  |

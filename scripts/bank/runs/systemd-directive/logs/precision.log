@@ -9,3 +9,19 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 systemd-directive: precision 80% (16/20), tier ok 15/20
 systemd-directive: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py systemd-directive sample  [0s, exit 0]
+systemd-directive: sampled 20 of 308 unconfirmed answers -> scripts/bank/mined/systemd-directive/sample.json
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py systemd-directive score  [0s, exit 1]
+systemd-directive: precision 80% (16/20), tier ok 15/20
+systemd-directive: below 90%; fix the source plan or the filter before approving
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py systemd-directive sample  [0s, exit 0]
+systemd-directive: sampled 20 of 308 unconfirmed answers -> scripts/bank/mined/systemd-directive/sample.json
+
+--- haiku call, 15s, exit 0, prompt 9819 chars, stdout 2968 chars
+rol key in systemd.service; evidence: load-fragment-gperf registry line."},"PassCredentials": {"member": true, "tier_ok": true, "why": "Socket unit key in systemd.socket; evidence: load-fragment-gperf registry line."},"AccuracySec": {"member": true, "tier_ok": true, "why": "Timer unit key in systemd.timer; evidence: load-fragment-gperf registry line."},"What": {"member": true, "tier_ok": true, "why": "Mount unit key What= in systemd.mount; evidence: load-fragment-gperf registry line."},"ConditionCPUFeature": {"member": true, "tier_ok": true, "why": "Condition key in systemd.unit; evidence: load-fragment-gperf registry line."},"Also": {"member": true, "tier_ok": true, "why": "Install-section key Also=; evidence: load-fragment-gperf registry line."},"AssertOSRelease": {"member": true, "tier_ok": true, "why": "Assertion key in systemd.unit; evidence: load-fragment-gperf registry line."},"TimeoutStopFailureMode": {"member": true, "tier_ok": true, "why": "Service key in systemd.service; evidence: load-fragment-gperf registry line."},"Tags": {"member": true, "tier_ok": true, "why": "Unit-file key named in the registry; evidence: load-fragment-gperf registry line (Wikipedia 'Tag' is only a namesake)."},"ExecStopPre": {"member": true, "tier_ok": true, "why": "Service execution key in systemd.service; evidence: load-fragment-gperf registry line."},"SloppyOptions": {"member": true, "tier_ok": true, "why": "Mount unit key in systemd.mount; evidence: load-fragment-gperf registry line."}}
+stderr: usage: 5160 in, 3315 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py systemd-directive score  [0s, exit 0]
+systemd-directive: precision 100% (20/20), tier ok 20/20
+

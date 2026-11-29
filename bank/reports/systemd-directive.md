@@ -335,15 +335,91 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## systemd-directive
+_Name a systemd unit directive_
+
+Works on my machine:
+- [ ] ReusePort
+- [ ] OOMPolicy
+- [ ] ExecCondition
+- [ ] PermissionsStartOnly
+- [ ] RootDirectoryStartOnly
+- [ ] SuccessExitStatus
+- [ ] other: 
+
+Bit Flip:
+- [ ] SloppyOptions
+- [ ] SELinuxContextFromNet
+- [ ] SysVStartPriority
+- [ ] FreeBind
+- [ ] SmackLabelIPOut
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 30 |
+| harvest | done | 3 |
+| filter | done | 129 |
+| compare | done | 0 |
+| escalate | done | 39 |
+| merge | done | 8 |
+| obvious | done | 25 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | done | 168 |
+| precision | failed | 21 |
+| report | pending |  |
+
+## systemd-directive
+_Name a systemd unit directive_
+
+Works on my machine:
+- [ ] ReusePort
+- [ ] OOMPolicy
+- [ ] ExecCondition
+- [ ] PermissionsStartOnly
+- [ ] RootDirectoryStartOnly
+- [ ] SuccessExitStatus
+- [ ] other: 
+
+Bit Flip:
+- [ ] SloppyOptions
+- [ ] SELinuxContextFromNet
+- [ ] SysVStartPriority
+- [ ] FreeBind
+- [ ] SmackLabelIPOut
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 30 |
+| harvest | done | 3 |
+| filter | done | 129 |
+| compare | done | 0 |
+| escalate | done | 39 |
+| merge | done | 8 |
+| obvious | done | 25 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | done | 168 |
+| precision | failed | 0 |
+| report | pending |  |
+
 ## Precision sample
 
-16/20 sampled answers are members (80%); 15/20 also have an acceptable tier. Not members: ActivatingConcurrencyMax (I can't confirm this key exists in any systemd.* man page. Likely invented.), ConditionFraction (No such key in systemd's Condition* family. Not a real directive.), AssertOSRelease (I can't confirm an Assert* key with this name exists in systemd.unit. Unsure, so not a member.), Tags (I can't confirm a unit-file Tags= key in any systemd.* page. Generic word, unsure it exists.).
+20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-11-28 21:39 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py systemd-directive` exited 1: systemd-directive: below 90%; fix the source plan or the filter before approving**
+Generated 2026-11-29 15:30 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/systemd-directive.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -359,7 +435,7 @@ Needs a human look:
 | head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/systemd-directive-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
 | link coverage | WARN | 0/312 answers have a verified link (0%); prompt link yes |
-| precision | FAIL | precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py systemd-directive` exited 1: systemd-directive: below 90%; fix the source plan or the filter before approving |
+| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
 | answer count | PASS | 312 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
@@ -418,5 +494,5 @@ Bit Flip:
 | recall | done | 0 |
 | dupes | done | 0 |
 | links | done | 168 |
-| precision | failed | 21 |
-| report | pending |  |
+| precision | done | 15 |
+| report | running |  |

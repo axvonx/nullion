@@ -46,15 +46,69 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## routing-protocol
+_Name a routing protocol_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 52 |
+| harvest | done | 9 |
+| filter | done | 42 |
+| compare | done | 0 |
+| escalate | done | 0 |
+| merge | done | 2 |
+| obvious | done | 23 |
+| recall | done | 9 |
+| dupes | done | 0 |
+| links | done | 29 |
+| precision | failed | 22 |
+| report | pending |  |
+
+## routing-protocol
+_Name a routing protocol_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 52 |
+| harvest | done | 9 |
+| filter | done | 42 |
+| compare | done | 0 |
+| escalate | done | 0 |
+| merge | done | 2 |
+| obvious | done | 23 |
+| recall | done | 9 |
+| dupes | done | 0 |
+| links | done | 29 |
+| precision | failed | 0 |
+| report | pending |  |
+
 ## Precision sample
 
-17/20 sampled answers are members (85%); 16/20 also have an acceptable tier. Not members: Multipath On-demand Routing (Reads as a descriptive phrase for a family of on-demand multipath schemes rather than a single named protocol. Unsure it appears in a source under this name.), EraMobile (I cannot confirm this name exists as a routing protocol in any source. Strictly, unsure it exists, so false.), Augmented tree-based routing (A descriptive phrase for a family of tree-based schemes, which the Out list excludes as an algorithm or family. Not a proper protocol name I can confirm in a source.).
+20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-11-29 02:36 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py routing-protocol` exited 1: routing-protocol: below 90%; fix the source plan or the filter before approving**
+Generated 2026-11-29 15:31 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/routing-protocol.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -69,7 +123,7 @@ Needs a human look:
 | head recall | PASS | 58/59 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: PIM-SSM (design/recall/routing-protocol-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
 | link coverage | PASS | 38/76 answers have a verified link (50%); prompt link yes |
-| precision | FAIL | precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py routing-protocol` exited 1: routing-protocol: below 90%; fix the source plan or the filter before approving |
+| precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
 | answer count | PASS | 76 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
@@ -117,5 +171,5 @@ Bit Flip:
 | recall | done | 9 |
 | dupes | done | 0 |
 | links | done | 29 |
-| precision | failed | 22 |
-| report | pending |  |
+| precision | done | 27 |
+| report | running |  |

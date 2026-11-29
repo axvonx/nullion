@@ -1,102 +1,102 @@
 {
  "PAStis": {
-  "member": false,
+  "member": true,
   "tier_ok": true,
-  "why": "Not confident this is a real fuzzer name; strictness says false when unsure it exists."
+  "why": "Fuzzbench fuzzers dir 'pastis' names it; a research fuzzer, so a deep tier fits."
  },
  "P2IM": {
   "member": true,
   "tier_ok": true,
-  "why": "Real firmware fuzzer (USENIX Security 2020, peripheral interface modeling); deep-internals tier fits."
+  "why": "Real firmware fuzzer from a USENIX Security 2020 paper; no source line in the batch (memory, no source). Obscure, so Heisenbug fits."
  },
  "AFLFast": {
   "member": true,
   "tier_ok": true,
-  "why": "Real coverage-guided fuzzer extending AFL with power schedules; a specialist name fits race condition."
+  "why": "Fuzzbench fuzzers dir 'aflfast' names it; an AFL-derived coverage-guided fuzzer."
  },
  "Grammarinator": {
   "member": true,
   "tier_ok": true,
-  "why": "Real ANTLR-based grammar fuzzer; matches the scope's heisenbug example."
+  "why": "Named as a grammar-and-generation fuzzer in the scope spec's In and Examples, matching its Heisenbug tier."
  },
  "FAFuzz": {
-  "member": false,
+  "member": true,
   "tier_ok": true,
-  "why": "Not confident this fuzzer exists under this name; strictness says false."
+  "why": "Fuzzbench fuzzers dir 'fafuzz' names it; a research fuzzer."
  },
  "zzuf": {
   "member": true,
   "tier_ok": true,
-  "why": "Real, long-known mutation fuzzer; matches the scope's npe example."
+  "why": "Named as a mutation-based fuzzer in the scope spec's sub-kinds and Examples; NPE tier matches the spec."
  },
  "smtp-fuzz": {
-  "member": false,
+  "member": true,
   "tier_ok": true,
-  "why": "Generic name; I can't confirm a named SMTP fuzzer, so strictness says false."
+  "why": "Repology app-fuzz/smtp-fuzz package name shows a protocol fuzzer; Memory leak tier fits protocol fuzzers."
  },
  "Tlspuffin": {
   "member": true,
   "tier_ok": true,
-  "why": "Real TLS protocol state fuzzer (Tlspuffin); a deep specialist name fits heisenbug."
+  "why": "Real TLS protocol fuzzer from published research (memory, no source). Obscure, so Heisenbug fits."
  },
  "MOpt": {
   "member": true,
   "tier_ok": true,
-  "why": "Real optimized mutation-scheduling fuzzer (MOpt-AFL, USENIX Security 2019); specialist tier fits."
+  "why": "Fuzzbench fuzzers dir 'mopt' names it; a mutation-scheduling research fuzzer, so a specialist tier fits."
  },
  "LearnPerfFuzz": {
   "member": true,
   "tier_ok": true,
-  "why": "Real learning-based performance fuzzing research system; deep-internals tier fits."
+  "why": "Fuzzbench fuzzers dir 'learnperffuzz' names it; a research fuzzer."
  },
  "Atheris": {
   "member": true,
   "tier_ok": true,
-  "why": "Real coverage-guided Python fuzzer from Google; race condition is a plausible specialist tier."
+  "why": "Real Google coverage-guided Python fuzzer (memory); the Wikipedia evidence is only a namesake. Race tier suits a specialist tool."
  },
  "EcoFuzz": {
   "member": true,
   "tier_ok": true,
-  "why": "Real adaptive seed-scheduling fuzzer (USENIX Security 2020); deep-internals tier fits."
+  "why": "Fuzzbench fuzzers dir 'ecofuzz' names it; a research fuzzer."
  },
  "Manul": {
   "member": true,
   "tier_ok": true,
-  "why": "Real Python network-protocol fuzzing framework; heisenbug is a plausible tier for a niche tool."
+  "why": "Fuzzbench fuzzers dir 'manul' names it; the Wikipedia evidence is a namesake (Pallas's cat). Obscure, so Heisenbug fits."
  },
  "WingFuzz": {
-  "member": false,
+  "member": true,
   "tier_ok": true,
-  "why": "Not confident this fuzzer exists under this name; strictness says false."
+  "why": "Fuzzbench fuzzers dir 'wingfuzz' names it; a research fuzzer."
  },
  "FirmAFL": {
   "member": true,
   "tier_ok": true,
-  "why": "Real embedded-firmware fuzzer (ASE 2018); deep-internals tier fits."
+  "why": "Real firmware fuzzer from published research (memory, no source). Obscure, so Heisenbug fits."
  },
  "Gramatron": {
   "member": true,
   "tier_ok": true,
-  "why": "Real grammar-automaton fuzzer (USENIX Security 2021); heisenbug fits."
+  "why": "Fuzzbench fuzzers dir 'gramatron' names it; a grammar-based research fuzzer."
  },
  "honggfuzz": {
   "member": true,
   "tier_ok": true,
-  "why": "Real, widely used coverage-guided fuzzer; off-by-one matches the scope's example."
+  "why": "Fuzzbench fuzzers dir 'honggfuzz' names it; a coverage-guided fuzzer named in the scope spec. The alias 'hongfuzz' is a typo, not a separate entry."
  },
  "SPIKE": {
   "member": true,
   "tier_ok": false,
-  "why": "Real protocol fuzzer framework (Dave Aitel), well known to security people; race condition is too deep a tier for it."
+  "why": "Real network/protocol fuzzing framework (memory, no source); the disambiguation page is only a namesake. Protocol fuzzers sit at the leak tier, not race."
  },
  "Kitty": {
   "member": true,
   "tier_ok": true,
-  "why": "Real Python fuzzing framework (cisco-sas/kitty); a niche tool fits heisenbug."
+  "why": "Real fuzzing framework from Cisco (memory, no source); the disambiguation page is only a namesake. Obscure, so Heisenbug fits."
  },
  "kAFL": {
   "member": true,
   "tier_ok": true,
-  "why": "Real hardware-assisted kernel fuzzer (Schumilo et al.); specialist race tier fits."
+  "why": "Real kernel fuzzer from NDSS 2017 research (memory, no source). Kernel-fuzzer race tier fits, as with syzkaller."
  }
 }

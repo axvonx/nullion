@@ -8,3 +8,23 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 texture-compression-format: precision 80% (16/20), tier ok 16/20
 texture-compression-format: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py texture-compression-format sample  [0s, exit 0]
+texture-compression-format: sampled 20 of 36 unconfirmed answers -> scripts/bank/mined/texture-compression-format/sample.json
+
+--- haiku call, 38s, exit 0, prompt 9041 chars, stdout 3633 chars
+ scope."}, "BasisLZ": {"member": false, "tier_ok": true, "why": "No source; reads as a supercompression wrapper rather than a GPU texture format, which scope excludes as a generic codec. Deep tier fits."}, "RGTC": {"member": false, "tier_ok": true, "why": "No source; the name is the OpenGL extension name for the BC4/BC5 family, so it is an alias of kept entries. Specialist tier is plausible."}, "ATC": {"member": true, "tier_ok": true, "why": "Scope lists ATC under PowerVR/Adreno legacy formats and as an npe-tier example; the disambiguation evidence is for the name."}, "Crunch": {"member": true, "tier_ok": true, "why": "Scope lists Crunch under supercompressed/transcoding formats and as a race-tier example; the library's format is in scope, not the CLI tool."}, "Morton-ordered block schemes": {"member": false, "tier_ok": true, "why": "No source; a descriptive phrase for a layout scheme rather than a named format. Heisenbug tier fits."}, "DXT4": {"member": false, "tier_ok": true, "why": "A premultiplied-alpha variant of DXT5/BC3 with the same block layout; scope excludes variants. Specialist tier is plausible."}, "DXT1": {"member": true, "tier_ok": true, "why": "Scope lists DXT1 explicitly as the BC1 shorthand and as an off-by-one-tier example; the alias 'DXT' is a shorthand of the same entry."}, "UASTC": {"member": true, "tier_ok": true, "why": "Scope names UASTC as a Basis Universal sub-kind and leak-tier example; no source line in the batch, so kept on memory (no source)."}}
+stderr: usage: 4699 in, 8530 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py texture-compression-format score  [0s, exit 1]
+texture-compression-format: precision 50% (10/20), tier ok 10/20
+texture-compression-format: below 90%; fix the source plan or the filter before approving
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py texture-compression-format sample  [0s, exit 0]
+texture-compression-format: sampled 20 of 36 unconfirmed answers -> scripts/bank/mined/texture-compression-format/sample.json
+
+--- haiku call, 31s, exit 0, prompt 9783 chars, stdout 3766 chars
+ "Named Basis Universal supercompression scheme from the Khronos KTX2 spec, within the scope's supercompressed category; memory only, no source line in the batch."}, "RGTC": {"member": false, "tier_ok": true, "why": "Alias of the BC4/BC5 family under the OpenGL ARB_texture_compression_rgtc name, so a duplicate of an existing answer."}, "ATC": {"member": true, "tier_ok": true, "why": "Named AMD/Adreno texture compression format (ATC extension), listed in scope; memory only, Wikipedia hit is a disambiguation page."}, "Crunch": {"member": true, "tier_ok": true, "why": "Named texture compression format from the Crunch library, which the scope lists as an engine or library format; memory only, Wikipedia hit is a disambiguation page."}, "Morton-ordered block schemes": {"member": false, "tier_ok": true, "why": "Generic description of a family of layouts rather than a single name, so it fails the name test despite being mentioned in the scope examples."}, "DXT4": {"member": false, "tier_ok": true, "why": "Premultiplied-alpha variant of DXT5/BC3 (S3TC family), so it is a variant of an existing answer; Wikipedia hit is the S3 Texture Compression article."}, "DXT1": {"member": true, "tier_ok": true, "why": "Named S3TC/BC1 block format, the scope's canonical example; memory only, Wikipedia hit is the S3 Texture Compression article."}, "UASTC": {"member": true, "tier_ok": true, "why": "Named Basis Universal transcodable format listed in scope under supercompressed formats; memory only."}}
+stderr: usage: 4923 in, 6750 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py texture-compression-format score  [0s, exit 1]
+texture-compression-format: precision 65% (13/20), tier ok 12/20
+texture-compression-format: below 90%; fix the source plan or the filter before approving
+

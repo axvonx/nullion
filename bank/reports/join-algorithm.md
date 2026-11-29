@@ -88,13 +88,130 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## join-algorithm
+_Name a join algorithm_
+
+Works on my machine:
+- [ ] piecewise merge join
+- [ ] broadcast nested loop join
+- [ ] block nested-loop join
+- [ ] Grace hash join
+- [ ] symmetric hash join
+- [ ] Yannakakis algorithm
+- [ ] other: 
+
+Bit Flip:
+- [ ] IEJoin
+- [ ] shuffled hash join
+- [ ] piecewise merge join
+- [ ] Free Join
+- [ ] delim join
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 27 |
+| harvest | done | 1 |
+| filter | done | 49 |
+| compare | done | 0 |
+| escalate | done | 52 |
+| merge | done | 13 |
+| obvious | done | 20 |
+| recall | done | 23 |
+| dupes | done | 0 |
+| links | done | 17 |
+| precision | failed | 27 |
+| report | pending |  |
+
+## join-algorithm
+_Name a join algorithm_
+
+Works on my machine:
+- [ ] piecewise merge join
+- [ ] broadcast nested loop join
+- [ ] block nested-loop join
+- [ ] Grace hash join
+- [ ] symmetric hash join
+- [ ] Yannakakis algorithm
+- [ ] other: 
+
+Bit Flip:
+- [ ] IEJoin
+- [ ] shuffled hash join
+- [ ] piecewise merge join
+- [ ] Free Join
+- [ ] delim join
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 27 |
+| harvest | done | 1 |
+| filter | done | 49 |
+| compare | done | 0 |
+| escalate | done | 52 |
+| merge | done | 13 |
+| obvious | done | 20 |
+| recall | done | 23 |
+| dupes | done | 0 |
+| links | done | 17 |
+| precision | failed | 0 |
+| report | pending |  |
+
+## join-algorithm
+_Name a join algorithm_
+
+Works on my machine:
+- [ ] piecewise merge join
+- [ ] broadcast nested loop join
+- [ ] block nested-loop join
+- [ ] Grace hash join
+- [ ] symmetric hash join
+- [ ] Yannakakis algorithm
+- [ ] other: 
+
+Bit Flip:
+- [ ] IEJoin
+- [ ] shuffled hash join
+- [ ] piecewise merge join
+- [ ] Free Join
+- [ ] delim join
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 27 |
+| harvest | done | 1 |
+| filter | done | 49 |
+| compare | done | 0 |
+| escalate | done | 52 |
+| merge | done | 13 |
+| obvious | done | 20 |
+| recall | done | 23 |
+| dupes | done | 0 |
+| links | done | 17 |
+| precision | failed | 59 |
+| report | pending |  |
+
 ## Precision sample
 
-17/20 sampled answers are members (85%); 16/20 also have an acceptable tier. Not members: broadcast nested-loop join (Reads as a plan-node name that just combines 'broadcast' and 'nested-loop join', so it names a generic method. Out by the scope's plan-node rule. Tier would be fine if it were kept.), Symmetric fragment-and-replicate join (I cannot confirm a named source for this exact phrase. It reads as a description of the fragment-and-replicate family, so keep it out unless a source is shown.), leapfrog triejoin (Only a case variant of 'Leapfrog triejoin', which is already an answer. Case-only differences are aliases, not new entries.).
+17/20 sampled answers are members (85%); 14/20 also have an acceptable tier. Not members: broadcast nested-loop join (The only source line is Spark's BroadcastNestedLoopJoinExec, a plan-node class name, which the scope's Out list excludes.), Simple hash join (A generic qualifier on hash join with no separate named method in any source, so it reads as a description rather than a name.), leapfrog triejoin (Differs from the scope's 'Leapfrog triejoin' only by case, so it is an alias of that entry, not a new entry.).
 
 ## Pipeline report
 
-Generated 2026-11-29 02:50 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+Generated 2026-11-29 15:36 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 **INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm` exited 1: join-algorithm: below 90%; fix the source plan or the filter before approving**
 
@@ -171,5 +288,5 @@ Bit Flip:
 | recall | done | 23 |
 | dupes | done | 0 |
 | links | done | 17 |
-| precision | failed | 27 |
+| precision | failed | 30 |
 | report | pending |  |

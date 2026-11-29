@@ -63,8 +63,8 @@
   },
   "precision": {
    "status": "failed",
-   "started": "2026-11-28T18:07:51+00:00",
-   "seconds": 0,
+   "started": "2026-11-29T15:35:42+00:00",
+   "seconds": 18,
    "error": "GATE FAILED: precision: precision 75% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py unix-shell` exited 1: unix-shell: below 90%; fix the source plan or the filter before approving"
   }
  },
