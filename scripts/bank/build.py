@@ -245,8 +245,10 @@ def harvest(cid: str, log: pathlib.Path | None = None) -> None:
                 _note(log, f"!! {cid}: head recall below the gate; promoting its Inbox and rechecking once")
                 step(f"promote inbox {cid}", [*PY, "scripts/bank/promote-inbox.py", cid], log)
                 cmd, name = [*PY, "scripts/bank/pipeline.py", cid, "--from", "recall"], f"pipeline {cid} (from recall)"
-            elif "GATE FAILED" in err:
-                raise  # a quality gate (precision, ...) measured a real problem: rerunning would only remeasure it
+            elif "GATE FAILED" in err and "filter kept" not in err:
+                # A quality gate (precision, ...) measured a real problem: rerunning would only remeasure it. The
+                # "filter kept nothing" gate is the exception: it says the plan's sources were wrong, so replan.
+                raise
             elif (any(t in err or t in logs for t in TRANSIENT) or stage not in SOURCE_STAGES) and "retry" not in used:
                 used.add("retry")
                 _note(log, f"!! {cid}: {stage} failed ({err[:160]}); rerunning once as is")
