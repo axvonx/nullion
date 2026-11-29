@@ -6,7 +6,6 @@ id: javascript-engine · domain: languages-tools · status: draft
 - V8 | V8 JavaScript engine | Google V8 | v8 engine (auto)
 
 ## Works on my machine
-- Rhino | Rhino JavaScript engine | Mozilla Rhino
 
 ## Null pointer exception
 - SpiderMonkey | Mozilla SpiderMonkey (auto)
@@ -31,6 +30,7 @@ id: javascript-engine · domain: languages-tools · status: draft
 - V7 (auto)
 - njs | NGINX JavaScript (auto)
 - Jurassic (auto)
+- Rhino | Rhino JavaScript engine | Mozilla Rhino (auto)
 
 ## Heisenbug
 - Tamarin | Tamarin Tracing (auto)

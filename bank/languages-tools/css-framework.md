@@ -7,7 +7,6 @@ id: css-framework · domain: languages-tools · status: draft
 - Tailwind CSS | Tailwind (auto)
 
 ## Works on my machine
-- Blueprint CSS
 
 ## Null pointer exception
 - Bulma | Bulma CSS (auto)
@@ -30,6 +29,7 @@ id: css-framework · domain: languages-tools · status: draft
 - Spectre.css | Spectre (auto)
 - Susy (auto)
 - Gumby Framework (auto)
+- Blueprint CSS (auto)
 
 ## Race condition
 - PatternFly (auto)

@@ -7,13 +7,13 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: dr
 - DXT5 (auto)
 
 ## Works on my machine
-- S3TC | S3 Texture Compression
 
 ## Null pointer exception
 - BC3 (auto)
 - BC7 (auto)
 - ETC1 | Ericsson Texture Compression | ETC (auto)
 - ASTC | Adaptive scalable texture compression (auto)
+- S3TC | S3 Texture Compression (auto)
 
 ## Memory leak
 - PVRTC | PowerVR Texture Compression (auto)

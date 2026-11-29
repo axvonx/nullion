@@ -6,7 +6,6 @@ id: error-code · domain: hardware-security-history · status: draft
 - Parity bit | parity | parity check | odd parity | even parity (auto)
 
 ## Works on my machine
-- Verhoeff algorithm | Verhoeff | Verhoeff check | Verhoeff checksum
 
 ## Null pointer exception
 - Cyclic redundancy check | CRC | cyclic redundancy code (auto)
@@ -99,6 +98,7 @@ id: error-code · domain: hardware-security-history · status: draft
 - Tanner code (auto)
 - Damm algorithm | Damm (auto)
 - Fountain code (auto)
+- Verhoeff algorithm | Verhoeff | Verhoeff check | Verhoeff checksum (auto)
 
 ## Bit Flip
 - Hagelbarger code

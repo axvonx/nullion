@@ -7,12 +7,12 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: draft
 - dictionary encoding | dictionary compression | dictionary | dict encoding (auto)
 
 ## Works on my machine
-- Gorilla
 
 ## Null pointer exception
 - delta encoding | delta | delta coding | delta compression (auto)
 - bit packing | bit packed (auto)
 - Variable-byte encoding | VByte (auto)
+- Gorilla (auto)
 
 ## Heisenbug
 - T64 (auto)

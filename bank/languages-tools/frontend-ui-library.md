@@ -10,7 +10,6 @@ id: frontend-ui-library · domain: languages-tools · status: draft
 - Bootstrap | Twitter Bootstrap | Bootstrap CSS (auto)
 
 ## Works on my machine
-- Backbone.Marionette | Marionette.js | Marionette
 
 ## Null pointer exception
 - AngularJS | Angular.js | Angular | Angular 2 | Angular 17 | Angular 1 | AngularJS 1 (auto)
@@ -72,6 +71,7 @@ id: frontend-ui-library · domain: languages-tools · status: draft
 - Dojo Toolkit | Dojo (auto)
 - Stimulus | Stimulus.js (auto)
 - Recoil | Recoil.js (auto)
+- Backbone.Marionette | Marionette.js | Marionette (auto)
 
 ## Race condition
 - Hyperapp (auto)

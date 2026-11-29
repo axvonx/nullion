@@ -7,7 +7,6 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: draft
 - decimation-in-time FFT | DIT FFT (auto)
 
 ## Works on my machine
-- Winograd FFT | Winograd | Winograd Fourier transform algorithm | WFTA
 
 ## Null pointer exception
 - FFTW | Fastest Fourier Transform in the West (auto)
@@ -69,6 +68,7 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: draft
 - chirp transform algorithm (auto)
 - radix-4 Stockham FFT (auto)
 - Good-Thomas algorithm | Prime-factor FFT algorithm | prime-factor FFT | Good-Thomas | Good-Thomas FFT | prime-factor algorithm (auto)
+- Winograd FFT | Winograd | Winograd Fourier transform algorithm | WFTA (auto)
 
 ## Bit Flip
 - Cyclotomic fast Fourier transform

@@ -6,7 +6,6 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: dra
 - Perlin noise | perlin | classic Perlin | improved Perlin | Original Perlin (auto)
 
 ## Works on my machine
-- Simplex noise | simplex | Ken Perlin simplex | webgl-noise | Ashima simplex noise
 
 ## Null pointer exception
 - OpenSimplex | OpenSimplex noise (auto)
@@ -15,6 +14,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: dra
 - Gradient noise (auto)
 - Worley noise | worley | Voronoi noise | voronoi | Steven Worley noise (auto)
 - Value noise | value | lattice value noise (auto)
+- Simplex noise | simplex | Ken Perlin simplex | webgl-noise | Ashima simplex noise (auto)
 
 ## Heisenbug
 - OpenSimplex2S (auto)

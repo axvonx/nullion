@@ -43,12 +43,12 @@ Current picks: {[a['name'] for a in b['tiers'].get(WOMM, [])]}. The filter's sho
 Every answer in the category, by its current tier (choose from these names, spelled exactly):
 {by_tier}
 
-Reply with ONLY JSON: {{"womm": ["<name>"] or ["<name>", "<name>"], "why": "one short sentence: why this is the clever pick"}}"""
+Reply with ONLY JSON: {{"womm": [] or ["<name>"] or ["<name>", "<name>"], "why": "one short sentence: why this is the clever pick"}}"""
 
     def check(o):
-        if not (isinstance(o, dict) and isinstance(o.get("womm"), list) and 1 <= len(o["womm"]) <= pipeline.WOMM_MAX
+        if not (isinstance(o, dict) and isinstance(o.get("womm"), list) and len(o["womm"]) <= pipeline.WOMM_MAX
                 and len(set(o["womm"])) == len(o["womm"]) and isinstance(o.get("why"), str)):
-            raise ValueError(f'need {{"womm": [1-{pipeline.WOMM_MAX} names], "why": "..."}}')
+            raise ValueError(f'need {{"womm": [0-{pipeline.WOMM_MAX} names], "why": "..."}}')
         bad = [w for w in o["womm"] if w not in names]
         if bad:
             raise ValueError(f"not answer names exactly as listed: {bad}")

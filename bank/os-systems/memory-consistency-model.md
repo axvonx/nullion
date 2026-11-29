@@ -7,7 +7,6 @@ id: memory-consistency-model · domain: os-systems · status: draft
 - Strict consistency (auto)
 
 ## Works on my machine
-- Slow memory
 
 ## Null pointer exception
 - Java memory model | JMM | JSR-133 | Java memory model JSR-133 (auto)
@@ -69,6 +68,7 @@ id: memory-consistency-model · domain: os-systems · status: draft
 - LoongArch memory model (auto)
 - OCaml memory model (auto)
 - WebAssembly memory model | Wasm memory model (auto)
+- Slow memory (auto)
 
 ## Bit Flip
 - Entry consistency

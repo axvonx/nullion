@@ -11,7 +11,6 @@ id: x86-instruction · domain: hardware-security-history · status: draft
 - not | bitwise not (auto)
 
 ## Works on my machine
-- VZEROUPPER
 
 ## Null pointer exception
 - MOVD (auto)
@@ -51,6 +50,7 @@ id: x86-instruction · domain: hardware-security-history · status: draft
 ## Memory leak
 - PREFETCH (auto)
 - rdtsc | read time stamp counter (auto)
+- VZEROUPPER (auto)
 
 ## Race condition
 - SYSENTER (auto)

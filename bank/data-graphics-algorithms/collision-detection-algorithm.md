@@ -7,7 +7,6 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - quadtree (auto)
 
 ## Works on my machine
-- octree | oct tree | octree collision
 
 ## Null pointer exception
 - AABB tree | dynamic AABB tree | BB tree | bounding volume hierarchy | BVH | bounding box tree | bvh tree | bounding volume tree (auto)
@@ -18,6 +17,7 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - uniform grid | spatial grid | grid broad phase | uniform spatial grid (auto)
 - swept AABB | swept AABB test (auto)
 - OBB tree | oriented bounding box tree | oriented bounding box hierarchy (auto)
+- octree | oct tree | octree collision (auto)
 
 ## Memory leak
 - Cell list | linked cell method (auto)

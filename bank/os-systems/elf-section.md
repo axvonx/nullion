@@ -7,7 +7,6 @@ id: elf-section · domain: os-systems · status: draft
 - .data (auto)
 
 ## Works on my machine
-- .rodata | rodata | read-only data
 
 ## Null pointer exception
 - .symtab | symbol table (auto)
@@ -25,6 +24,7 @@ id: elf-section · domain: os-systems · status: draft
 - .dynstr (auto)
 - .hash (auto)
 - .debug_info | debug_info (auto)
+- .rodata | rodata | read-only data (auto)
 
 ## Memory leak
 - __param (auto)

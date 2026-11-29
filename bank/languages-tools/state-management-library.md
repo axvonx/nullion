@@ -6,7 +6,6 @@ id: state-management-library · domain: languages-tools · status: draft
 - Redux | Redux.js (auto)
 
 ## Works on my machine
-- Jotai | jotai.js
 
 ## Null pointer exception
 - TanStack Query | React Query | Vue Query | Tanstack (auto)
@@ -34,6 +33,7 @@ id: state-management-library · domain: languages-tools · status: draft
 - Knockout.js | KnockoutJS | Knockout (auto)
 - Cycle.js (auto)
 - Ampersand.js (auto)
+- Jotai | jotai.js (auto)
 
 ## Race condition
 - Alt.js (auto)

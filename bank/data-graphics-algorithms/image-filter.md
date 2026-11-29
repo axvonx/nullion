@@ -8,7 +8,6 @@ id: image-filter · domain: data-graphics-algorithms · status: draft
 - Pixelate (auto)
 
 ## Works on my machine
-- Bilateral filter
 
 ## Null pointer exception
 - Gaussian blur | Gaussian filter | Gaussian smoothing | Gaussian blurring (auto)
@@ -77,6 +76,7 @@ id: image-filter · domain: data-graphics-algorithms · status: draft
 - Stucki | Stucki dithering (auto)
 - Burkes dithering | Burkes (auto)
 - Guided filter (auto)
+- Bilateral filter (auto)
 
 ## Bit Flip
 - StackBlur

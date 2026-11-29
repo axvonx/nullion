@@ -7,7 +7,6 @@ id: cpu-socket · domain: hardware-security-history · status: draft
 - LGA 1151 | Socket 1151 (auto)
 
 ## Works on my machine
-- Socket 370 | PGA370
 
 ## Null pointer exception
 - LGA 1150 | Socket 1150 (auto)
@@ -25,6 +24,7 @@ id: cpu-socket · domain: hardware-security-history · status: draft
 - LGA 1156 | Socket 1156 (auto)
 - LGA 1366 | Socket 1366 | Socket B (auto)
 - Socket A | Socket 462 (auto)
+- Socket 370 | PGA370 (auto)
 
 ## Memory leak
 - LGA 1851 | Socket 1851 (auto)

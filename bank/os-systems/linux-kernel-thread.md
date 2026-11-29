@@ -4,10 +4,9 @@ id: linux-kernel-thread · domain: os-systems · status: draft
 
 ## Off-by-one
 - kworker | kernel worker (auto)
-- watchdog (auto)
+- kthreadd | kthread daemon (auto)
 
 ## Works on my machine
-- kthreadd | kthread daemon
 
 ## Null pointer exception
 - nfsd (auto)
@@ -17,6 +16,7 @@ id: linux-kernel-thread · domain: os-systems · status: draft
 - kauditd (auto)
 - kjournald (auto)
 - pdflush | pdflush daemon (auto)
+- watchdog (auto)
 
 ## Memory leak
 - ext4lazyinit (auto)

@@ -7,7 +7,6 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: draf
 - Apache Flink | Flink (auto)
 
 ## Works on my machine
-- Naiad
 
 ## Null pointer exception
 - Apache Storm | Storm (auto)
@@ -75,6 +74,7 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: draf
 - Apache Flink Stateful Functions | StateFun | Stateful Functions (auto)
 - Trill (auto)
 - Timely Dataflow (auto)
+- Naiad (auto)
 
 ## Bit Flip
 - Gigascope

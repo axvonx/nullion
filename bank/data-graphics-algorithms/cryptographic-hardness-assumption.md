@@ -6,7 +6,6 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 - integer factorization | factoring | factorization | factoring problem (auto)
 
 ## Works on my machine
-- quadratic residuosity problem | quadratic residuosity
 
 ## Null pointer exception
 - decisional Diffie-Hellman | Decisional Diffie–Hellman assumption | DDH (auto)
@@ -18,6 +17,7 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 
 ## Race condition
 - Subset Sum Problem (auto)
+- quadratic residuosity problem | quadratic residuosity (auto)
 
 ## Heisenbug
 - decisional composite residuosity | Decisional composite residuosity assumption | DCR (auto)

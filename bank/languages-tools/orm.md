@@ -6,7 +6,6 @@ id: orm · domain: languages-tools · status: draft
 - ActiveRecord | rails activerecord (auto)
 
 ## Works on my machine
-- Peewee
 
 ## Null pointer exception
 - Prisma | prisma orm | prisma client (auto)
@@ -75,6 +74,7 @@ id: orm · domain: languages-tools · status: draft
 - Objectify (auto)
 - Beego ORM (auto)
 - Odoo ORM (auto)
+- Peewee (auto)
 
 ## Bit Flip
 - minidb

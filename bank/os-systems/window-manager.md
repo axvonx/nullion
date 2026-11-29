@@ -7,7 +7,7 @@ id: window-manager · domain: os-systems · status: draft
 - Compiz | compiz wm | compiz fusion (auto)
 
 ## Works on my machine
-- dwm | dwm wm | dynamic window manager
+- ratpoison
 
 ## Null pointer exception
 - bspwm | bspwm wm | binary space partitioning window manager (auto)
@@ -26,6 +26,7 @@ id: window-manager · domain: os-systems · status: draft
 - Metacity (auto)
 - river (auto)
 - Gala (auto)
+- dwm | dwm wm | dynamic window manager (auto)
 
 ## Memory leak
 - Sawfish | Sawfish (window manager) (auto)
@@ -39,7 +40,6 @@ id: window-manager · domain: os-systems · status: draft
 - Muffin (auto)
 - Wayfire (auto)
 - Mutter | Mutter (software) | mutter wm | gnome mutter (auto)
-- ratpoison (auto)
 - IceWM (auto)
 - Project Looking Glass (auto)
 - herbstluftwm (auto)

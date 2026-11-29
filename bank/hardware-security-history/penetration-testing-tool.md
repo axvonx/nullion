@@ -6,7 +6,6 @@ id: penetration-testing-tool · domain: hardware-security-history · status: dra
 - Nmap | Network Mapper (auto)
 
 ## Works on my machine
-- ZMap
 
 ## Null pointer exception
 - Metasploit | Metasploit Framework | msf (auto)
@@ -77,6 +76,7 @@ id: penetration-testing-tool · domain: hardware-security-history · status: dra
 - PowerSploit (auto)
 - Netsparker | Invicti (auto)
 - w3af | Web Application Attack and Audit Framework (auto)
+- ZMap (auto)
 
 ## Bit Flip
 - Garak

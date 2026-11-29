@@ -7,7 +7,6 @@ id: join-algorithm · domain: data-graphics-algorithms · status: draft
 - nested-loop join | nested loops join | NLJ (auto)
 
 ## Works on my machine
-- Grace hash join | GHJ | Grace join
 
 ## Null pointer exception
 - sort-merge join | merge join | SMJ (auto)
@@ -61,6 +60,7 @@ id: join-algorithm · domain: data-graphics-algorithms · status: draft
 - No-partitioning join | NPO (auto)
 - Spatial hash join (auto)
 - Partition-based spatial-merge join | PBSM (auto)
+- Grace hash join | GHJ | Grace join (auto)
 
 ## Bit Flip
 - IEJoin

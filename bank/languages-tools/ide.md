@@ -11,7 +11,6 @@ id: ide · domain: languages-tools · status: draft
 - Android Studio | Android Studio for Platform | Google Android Studio (auto)
 
 ## Works on my machine
-- Lazarus | lazarus-qt5 | lazarus-qt6 | lazarus-gtk3 | Lazarus IDE
 
 ## Null pointer exception
 - NetBeans | Apache NetBeans (auto)
@@ -59,6 +58,7 @@ id: ide · domain: languages-tools · status: draft
 - Turbo Prolog (auto)
 - GNAT Programming Studio | GPS | GNAT GPS (auto)
 - Gitpod (auto)
+- Lazarus | lazarus-qt5 | lazarus-qt6 | lazarus-gtk3 | Lazarus IDE (auto)
 
 ## Race condition
 - Pyzo (auto)

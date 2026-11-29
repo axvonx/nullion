@@ -7,7 +7,6 @@ id: defunct-computer-company · domain: hardware-security-history · status: dra
 - Atari Corporation | Atari | Atari Corp (auto)
 
 ## Works on my machine
-- Acorn Computers | Acorn | Acorn Computer
 
 ## Null pointer exception
 - 3Com | 3Com Corporation | 3Com Corp (auto)
@@ -78,6 +77,7 @@ id: defunct-computer-company · domain: hardware-security-history · status: dra
 - English Electric (auto)
 - Goodyear Aerospace (auto)
 - Humane Inc. (auto)
+- Acorn Computers | Acorn | Acorn Computer (auto)
 
 ## Heisenbug
 - Cortina Systems | Cortina (auto)

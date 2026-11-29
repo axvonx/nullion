@@ -7,7 +7,6 @@ id: cache-replacement-policy · domain: os-systems · status: draft
 - FIFO | First In First Out (auto)
 
 ## Works on my machine
-- ARC | Adaptive Replacement Cache | adaptive replacement
 
 ## Null pointer exception
 - MRU | Most Recently Used (auto)
@@ -68,6 +67,7 @@ id: cache-replacement-policy · domain: os-systems · status: draft
 - SIZE (auto)
 - W-TinyLFU | Window TinyLFU (auto)
 - LIRS | Low Inter-reference Recency Set (auto)
+- ARC | Adaptive Replacement Cache | adaptive replacement (auto)
 
 ## Bit Flip
 - LeCaR

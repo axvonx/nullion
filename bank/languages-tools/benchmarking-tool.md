@@ -7,7 +7,7 @@ id: benchmarking-tool · domain: languages-tools · status: draft
 - Geekbench | Geekbench 6 (auto)
 
 ## Works on my machine
-- Dhrystone | Dhrystone benchmark
+- poop
 
 ## Null pointer exception
 - hey | hey load generator (auto)
@@ -65,6 +65,7 @@ id: benchmarking-tool · domain: languages-tools · status: draft
 - Novabench (auto)
 - UserBenchmark (auto)
 - HD Tach (auto)
+- Dhrystone | Dhrystone benchmark (auto)
 
 ## Memory leak
 - HPC Challenge Benchmark | HPCC (auto)
@@ -150,7 +151,6 @@ id: benchmarking-tool · domain: languages-tools · status: draft
 - Java Grande | JGF | Java Grande Forum (auto)
 - HPL | High-Performance Linpack (auto)
 - pytest-benchmark (auto)
-- poop (auto)
 - dbench | dbench4 (auto)
 - filebench (auto)
 - lmbench (auto)

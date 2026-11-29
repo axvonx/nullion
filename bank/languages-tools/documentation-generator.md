@@ -7,7 +7,6 @@ id: documentation-generator · domain: languages-tools · status: draft
 - Javadoc | javadocs (auto)
 
 ## Works on my machine
-- Haddock | haddock software
 
 ## Null pointer exception
 - Sphinx | sphinx documentation generator | sphinx-doc (auto)
@@ -81,6 +80,7 @@ id: documentation-generator · domain: languages-tools · status: draft
 - pod2html (auto)
 - odoc (auto)
 - Jazzy (auto)
+- Haddock | haddock software (auto)
 
 ## Bit Flip
 - VBdocman

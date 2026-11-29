@@ -7,7 +7,6 @@ id: static-analysis-tool · domain: languages-tools · status: draft
 - Lint (auto)
 
 ## Works on my machine
-- Sparse
 
 ## Null pointer exception
 - PMD | PMD Source Code Analyzer (auto)
@@ -124,6 +123,7 @@ id: static-analysis-tool · domain: languages-tools · status: draft
 - Dialyzer (auto)
 - Locksmith (auto)
 - Chord (auto)
+- Sparse (auto)
 
 ## Bit Flip
 - Fluctuat

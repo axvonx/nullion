@@ -9,7 +9,6 @@ id: web-framework · domain: languages-tools · status: draft
 - Laravel | Laravel PHP (auto)
 
 ## Works on my machine
-- CherryPy
 
 ## Null pointer exception
 - Backbone.js | backbone | backbone_marionette | backbone_require | typescript-backbone | Marionette | Backbone.Marionette (auto)
@@ -83,6 +82,7 @@ id: web-framework · domain: languages-tools · status: draft
 - Litestar (auto)
 - Mithril (auto)
 - Lit | LitElement (auto)
+- CherryPy (auto)
 
 ## Race condition
 - Knockback.js | knockback (auto)

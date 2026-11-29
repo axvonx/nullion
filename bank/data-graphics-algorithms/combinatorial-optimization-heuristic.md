@@ -6,7 +6,6 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - greedy algorithm | greedy heuristic (auto)
 
 ## Works on my machine
-- Lin-Kernighan heuristic | Lin-Kernighan | LK heuristic
 
 ## Null pointer exception
 - hill climbing (auto)
@@ -90,6 +89,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - farthest insertion | farthest insertion heuristic (auto)
 - WalkSAT (auto)
 - min-conflicts heuristic (auto)
+- Lin-Kernighan heuristic | Lin-Kernighan | LK heuristic (auto)
 
 ## Bit Flip
 - rider optimization algorithm

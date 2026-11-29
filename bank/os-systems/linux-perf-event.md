@@ -7,7 +7,6 @@ id: linux-perf-event · domain: os-systems · status: draft
 - cycles | cpu-cycles (auto)
 
 ## Works on my machine
-- dummy
 
 ## Null pointer exception
 - sched:sched_switch | sched_switch (auto)
@@ -70,6 +69,7 @@ id: linux-perf-event · domain: os-systems · status: draft
 - node-load-misses (auto)
 - LLC-store-misses | last level cache store misses (auto)
 - dTLB-store-misses | data TLB store misses (auto)
+- dummy (auto)
 
 ## Bit Flip
 - uncore_imc/cas_count_read/

@@ -6,7 +6,6 @@ id: template-engine · domain: languages-tools · status: draft
 - Mustache | mustache.js | Mustache templates (auto)
 
 ## Works on my machine
-- Haml
 
 ## Null pointer exception
 - Twig | Twig templates | Twig PHP (auto)
@@ -27,6 +26,7 @@ id: template-engine · domain: languages-tools · status: draft
 - Inja (auto)
 - Lustache (auto)
 - Smarty (auto)
+- Haml (auto)
 
 ## Memory leak
 - FreeMarker | FTL (auto)

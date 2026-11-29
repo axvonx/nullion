@@ -141,9 +141,9 @@ describe('bank file grammar', () => {
     expect(() => parse('## Inbox\n- b (auto)\n')).not.toThrow(); // inbox lines take names literally
   });
 
-  it('an approved category needs exactly one Bit Flip and at least one Works on my machine', () => {
+  it('an approved category needs exactly one Bit Flip; Works on my machine is optional', () => {
     expect(() => parse('## Off-by-one\n- a\n', 'approved')).toThrow(/Bit Flip/);
-    expect(() => parse('## Off-by-one\n- a\n## Bit Flip\n- b\n', 'approved')).toThrow(/Works on my machine/);
+    expect(() => parse('## Off-by-one\n- a\n## Bit Flip\n- b\n', 'approved')).not.toThrow();
     expect(() => parse('## Works on my machine\n- w\n- v\n## Bit Flip\n- b\n', 'approved')).not.toThrow();
     expect(() => parse('## Works on my machine\n- w\n## Bit Flip\n- b\n- c\n', 'approved')).toThrow(/exactly one Bit Flip/);
   });

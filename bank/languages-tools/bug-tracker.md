@@ -7,7 +7,6 @@ id: bug-tracker · domain: languages-tools · status: draft
 - Jira | Atlassian Jira | Jira Software (auto)
 
 ## Works on my machine
-- Debbugs | Debian Bug Tracking System
 
 ## Null pointer exception
 - Bugzilla | Mozilla Bugzilla (auto)
@@ -72,6 +71,7 @@ id: bug-tracker · domain: languages-tools · status: draft
 - Rally | Rally Software (auto)
 - Gitee issues (auto)
 - Google Issue Tracker | Buganizer (auto)
+- Debbugs | Debian Bug Tracking System (auto)
 
 ## Bit Flip
 - TicGit

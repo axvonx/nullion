@@ -7,7 +7,6 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: draft
 - Raft | Raft consensus | Raft algorithm (auto)
 
 ## Works on my machine
-- Disk Paxos
 
 ## Null pointer exception
 - Multi-Paxos (auto)
@@ -78,6 +77,7 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: draft
 - Bitcoin-NG (auto)
 - Flexible Paxos | FPaxos (auto)
 - CASPaxos (auto)
+- Disk Paxos (auto)
 
 ## Bit Flip
 - Bosco

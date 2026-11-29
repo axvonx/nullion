@@ -6,7 +6,6 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Newton's method | Newton-Raphson method | Newton-Raphson | Newton's iteration (auto)
 
 ## Works on my machine
-- Jenkins–Traub algorithm | Jenkins-Traub
 
 ## Null pointer exception
 - Bisection method | bisection | bisection algorithm | interval halving (auto)
@@ -67,6 +66,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Halley's method for systems (auto)
 - Laguerre's method (auto)
 - Durand–Kerner method (auto)
+- Jenkins–Traub algorithm | Jenkins-Traub (auto)
 
 ## Bit Flip
 - Splitting circle method

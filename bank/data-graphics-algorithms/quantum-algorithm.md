@@ -7,7 +7,6 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: draft
 - Grover's algorithm | Grover | Grover's | Grover algorithm | Grover's search algorithm (auto)
 
 ## Works on my machine
-- Quantum sort
 
 ## Null pointer exception
 - Quantum Fourier transform | QFT (auto)
@@ -68,6 +67,7 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: draft
 - Quantum principal component analysis | QPCA (auto)
 - Jordan's gradient algorithm | Jordan's gradient estimation (auto)
 - Linear combination of unitaries | LCU (auto)
+- Quantum sort (auto)
 
 ## Bit Flip
 - Aharonov–Jones–Landau algorithm | AJL algorithm

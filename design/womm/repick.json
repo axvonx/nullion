@@ -32,11 +32,10 @@
    "product quantization",
    "KD-tree"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It inverts the usual hashing goal by deliberately making similar items collide, which is the classic clever trick people name-drop to sound smart about nearest-neighbour search.",
-  "womm": [
-   "LSH"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "architectural-pattern": {
   "applied": true,
@@ -44,11 +43,10 @@
    "Blackboard",
    "Hexagonal architecture"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its 1970s Hearsay-II origin, with independent expert modules collaborating through a shared workspace like people at a blackboard, is a story AI and architecture people retell, which makes it a cult oddity rather than a mainstream name.",
-  "womm": [
-   "Blackboard"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "arm-core": {
   "applied": true,
@@ -70,10 +68,11 @@
    "hyperfine",
    "poop"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "A synthetic CPU benchmark from 1984 whose MIPS rating is a famous in-joke, 'Meaningless Indicator of Performance', so it's the one a show-off cites to sound knowledgeable.",
+  "why": "poop (Andrew Kelley's benchmark runner): the name is the joke a show-off types",
   "womm": [
-   "Dhrystone"
+   "poop"
   ]
  },
  "bluetooth-profile": {
@@ -83,11 +82,10 @@
    "MCP",
    "MICP"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Dial-Up Networking is a Bluetooth profile that exists to carry a 1990s dial-up modem connection over a wireless link, a famous anachronism that show-offs love to cite.",
-  "womm": [
-   "DUN"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "bootloader": {
   "applied": true,
@@ -122,11 +120,10 @@
    "Flyspray",
    "Roundup"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Debbugs is famously driven entirely by email commands sent to control@ addresses, a quirky, retold part of Debian's history.",
-  "womm": [
-   "Debbugs"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "build-tool": {
   "applied": true,
@@ -160,11 +157,10 @@
    "W-TinyLFU",
    "LIRS"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "ARC is the famous self-tuning policy, the one people cite to sound knowledgeable, and it is best known from IBM's patent and ZFS's cache.",
-  "womm": [
-   "ARC"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "ci-service": {
   "applied": true,
@@ -172,11 +168,10 @@
    "CruiseControl",
    "Wercker"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It was the first widely used open-source CI server, from the early 2000s, and its name became a nostalgic in-joke among developers.",
-  "womm": [
-   "CruiseControl"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "code-formatter": {
   "applied": true,
@@ -185,11 +180,10 @@
    "stylish-haskell",
    "zprint"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It is the best-known of the three, a long-running Perl formatter with a cult following among Perl developers, though none of these is a true show-off oddity.",
-  "womm": [
-   "perltidy"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "code-smell": {
   "applied": true,
@@ -211,11 +205,10 @@
    "octree",
    "conservative advancement"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Octree is the most recognizable of the three, a classic spatial-partitioning structure that's easy to name-drop and that people in the field tend to reach for first.",
-  "womm": [
-   "octree"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "color-space": {
   "applied": true,
@@ -235,11 +228,10 @@
    "FSST",
    "Gorilla"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Facebook's 2015 Gorilla paper and its XOR float compression are widely cited in time-series circles, making it the name people drop to sound knowledgeable.",
-  "womm": [
-   "Gorilla"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "combinatorial-optimization-heuristic": {
   "applied": true,
@@ -248,11 +240,10 @@
    "late acceptance hill climbing",
    "Lin-Kernighan heuristic"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It is the famous flagship TSP local-search heuristic that optimization people name-drop to sound expert, and it is more recognizable than the other two.",
-  "womm": [
-   "Lin-Kernighan heuristic"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "compiler": {
   "applied": false,
@@ -327,11 +318,10 @@
    "Silo",
    "Calvin"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It's the famous quirky rule from database textbooks that lets obsolete writes be silently skipped, so it's the name a show-off reaches for.",
-  "womm": [
-   "Thomas write rule"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "conflict-free-replicated-data-type": {
   "applied": true,
@@ -340,11 +330,10 @@
    "Treedoc",
    "Causal Tree"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its name puns on \"log out\", a playful in-joke that CRDT people enjoy retelling, unlike the more purely technical Treedoc and Causal Tree.",
-  "womm": [
-   "Logoot"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "consensus-protocol": {
   "applied": true,
@@ -353,11 +342,10 @@
    "CASPaxos",
    "Disk Paxos"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It's the distinctive oddity here: Paxos rebuilt so that the acceptors are disks, with no network messages at all.",
-  "womm": [
-   "Disk Paxos"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "cpu-socket": {
   "applied": true,
@@ -366,11 +354,10 @@
    "Socket 370",
    "Socket A"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "The Celeron 300A overclocking legend on Socket 370 is a famous, often-retold story among hardware enthusiasts.",
-  "womm": [
-   "Socket 370"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "cryptographic-attack": {
   "applied": true,
@@ -392,11 +379,10 @@
    "Strong RSA",
    "quadratic residuosity problem"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It is the classic Goldwasser-Micali hardness assumption that show-offs cite for probabilistic encryption, and it is more recognisable than the lattice buzzwords Ring-LWE and Strong RSA.",
-  "womm": [
-   "quadratic residuosity problem"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "css-framework": {
   "applied": true,
@@ -405,11 +391,10 @@
    "Basscss",
    "Halfmoon"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "One of the earliest and best-known CSS frameworks, long remembered for its quirky, retro grid-and-typography approach, so it reads as a cult classic people still bring up.",
-  "womm": [
-   "Blueprint CSS"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "database": {
   "applied": false,
@@ -458,11 +443,10 @@
    "Acorn Computers",
    "Inmos"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Acorn's BBC Micro is a cult classic, and the ARM chip spun out of it is a story people love to retell.",
-  "womm": [
-   "Acorn Computers"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "dependency-injection-framework": {
   "applied": true,
@@ -471,11 +455,10 @@
    "Pimple",
    "Google Wire"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its joke name (a tiny 'pimple' of a container) is a famous PHP in-joke that a show-off would reach for, unlike the plainly named Ninject and Google Wire.",
-  "womm": [
-   "Pimple"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "design-pattern": {
   "applied": true,
@@ -509,11 +492,10 @@
    "Binary Ninja",
    "radare2"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "The cult open-source reversing framework whose cryptic command-line interface is a badge of honour for people who claim to master it.",
-  "womm": [
-   "radare2"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "distributed-hash-table": {
   "applied": true,
@@ -521,11 +503,10 @@
    "Koorde",
    "Rendezvous hashing"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its highest-random-weight trick is an elegant, clever-sounding idea that show-offs reach for, while Koorde is merely obscure.",
-  "womm": [
-   "Rendezvous hashing"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "dns-record-type": {
   "applied": false,
@@ -547,11 +528,10 @@
    "Natural Docs",
    "ROBODoc"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Haddock is the standard Haskell documentation tool, and its fish-name pun on Haskell is a well-known in-joke among functional programmers.",
-  "womm": [
-   "Haddock"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "domain-specific-language": {
   "applied": true,
@@ -560,11 +540,10 @@
    "Starlark",
    "Dhall"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "A Turing-complete, stack-based page description language running inside printers is a famous oddity that show-offs and retellers reach for.",
-  "womm": [
-   "PostScript"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "dynamic-programming-problem": {
   "applied": true,
@@ -573,11 +552,10 @@
    "Smith–Waterman",
    "Viterbi algorithm"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Viterbi is the DP algorithm people name to sound sharp, with its famous decoding uses in phones and GPS and its founder's Qualcomm story.",
-  "womm": [
-   "Viterbi algorithm"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "elf-section": {
   "applied": true,
@@ -586,11 +564,10 @@
    ".debug_info",
    ".BTF"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It's the section every ELF show-off name-drops for read-only constants, the one people reach for to sound like they've read a binary.",
-  "womm": [
-   ".rodata"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "elliptic-curve": {
   "applied": true,
@@ -612,11 +589,10 @@
    "Fountain code",
    "Verhoeff algorithm"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its dihedral-group construction catches every single-digit error and adjacent transposition, and its reputation for resisting brute-force design is a famous oddity among checksum schemes.",
-  "womm": [
-   "Verhoeff algorithm"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "exploit-mitigation": {
   "applied": true,
@@ -638,11 +614,10 @@
    "Goertzel algorithm",
    "Winograd FFT"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Winograd's minimal-multiplication FFT is the famous cult-classic oddity that people name to sound like they know the deep cuts, unlike the more workmanlike Goertzel or the obscure Good-Thomas index map.",
-  "womm": [
-   "Winograd FFT"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "floating-point-format": {
   "applied": true,
@@ -651,10 +626,11 @@
    "IBM HFP",
    "posit"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its base-16 normalization makes precision wobble with the exponent, a famous oddity that IBM System/360 engineers and numerics people love to retell.",
+  "why": "posit (Gustafson's unums successor): the format enthusiasts bring up to sound clever",
   "womm": [
-   "IBM HFP"
+   "posit"
   ]
  },
  "frontend-ui-library": {
@@ -664,11 +640,10 @@
    "Alpine.js",
    "Atlaskit"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "A cult-classic Backbone extension whose puppet-master name is a show-off's pick for the ecosystem's deep cuts.",
-  "womm": [
-   "Backbone.Marionette"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "fuzzer": {
   "applied": true,
@@ -677,11 +652,10 @@
    "Nautilus",
    "NEUZZ"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its name puns on 'neural' and 'fuzz', and it is the most recognised of the three fuzzers in security circles.",
-  "womm": [
-   "NEUZZ"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "game-ai-technique": {
   "applied": true,
@@ -753,11 +727,10 @@
    "MyHDL",
    "Handel-C"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Handel-C is a cult oddity: C-style syntax compiled straight to hardware, named after a composer, so it's the name a show-off drops to sound clever.",
-  "womm": [
-   "Handel-C"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "historical-cipher": {
   "applied": false,
@@ -790,11 +763,10 @@
    "bhyve",
    "Xvisor"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "bhyve is a cult FreeBSD hypervisor whose lowercase name and 'beehive' pronunciation make it a show-off's favourite.",
-  "womm": [
-   "bhyve"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "ide": {
   "applied": true,
@@ -803,11 +775,10 @@
    "Code::Blocks",
    "Geany"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Named after the biblical man raised from the dead, it is a Free Pascal IDE built to revive the Delphi experience, a nerdy in-joke that a show-off can explain.",
-  "womm": [
-   "Lazarus"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "ieee-802-standard": {
   "applied": true,
@@ -829,11 +800,10 @@
    "Guided filter",
    "Wiener filter"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It's the edge-preserving smoothing behind every phone beauty and skin-smoothing filter, so it's the name a show-off drops to sound like they know image processing.",
-  "womm": [
-   "Bilateral filter"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "intel-microarchitecture": {
   "applied": true,
@@ -842,11 +812,10 @@
    "Gracemont",
    "Penryn"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Penryn is the Core 2 generation's 45nm die-shrink name that enthusiasts reach for to show deep knowledge of Intel's tick-tock history.",
-  "womm": [
-   "Penryn"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "javascript-engine": {
   "applied": true,
@@ -854,11 +823,10 @@
    "Rhino",
    "JerryScript"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Rhino is Mozilla's long-running Java-hosted JavaScript engine, a name JavaScript historians like to bring up to sound knowledgeable.",
-  "womm": [
-   "Rhino"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "join-algorithm": {
   "applied": true,
@@ -866,11 +834,10 @@
    "Grace hash join",
    "symmetric hash join"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It is the canonical partitioned hash join that database students meet first, and its name nods to the GRACE database machine, so it is the one a show-off would drop.",
-  "womm": [
-   "Grace hash join"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "language-feature": {
   "applied": true,
@@ -891,11 +858,10 @@
    "vsyscall",
    "nokaslr"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its fixed, unrrandomized page at a known kernel address is a famous legacy oddity that security people love to bring up.",
-  "womm": [
-   "vsyscall"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "linux-capability": {
   "applied": true,
@@ -904,11 +870,10 @@
    "CAP_PERFMON",
    "CAP_SYS_RAWIO"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It grants raw hardware port access via iopl and ioperm, a famously dangerous corner of Linux privilege that show-offs bring up to sound knowledgeable.",
-  "womm": [
-   "CAP_SYS_RAWIO"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "linux-device-node": {
   "applied": false,
@@ -956,11 +921,10 @@
    "khugepaged",
    "watchdog"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "kthreadd, PID 2 and the parent of every other kernel thread, is the fact people drop to sound like they know the kernel.",
-  "womm": [
-   "kthreadd"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "linux-network-interface-type": {
   "applied": true,
@@ -982,11 +946,10 @@
    "bpf-output",
    "cgroup-switches"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It is a perf event that deliberately counts nothing and exists only as a placeholder for side-band records, a famous-feeling oddity a show-off would cite.",
-  "womm": [
-   "dummy"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "linux-sysctl-key": {
   "applied": true,
@@ -1008,11 +971,10 @@
    "Apache Commons Logging",
    "Logbook"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It is the best-known of the three, and its notorious classloader pitfalls give it the in-joke status of a story developers retell.",
-  "womm": [
-   "Apache Commons Logging"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "malware-family": {
   "applied": true,
@@ -1021,11 +983,10 @@
    "Regin",
    "Carberp"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Regin is the famous, retold espionage platform, notorious for its stealth and multi-stage design, and the one a show-off would name to sound knowledgeable.",
-  "womm": [
-   "Regin"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "markup-language": {
   "applied": true,
@@ -1046,11 +1007,10 @@
    "Jordan normal form",
    "Bunch–Kaufman factorization"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It is the name a show-off reaches for to sound smart in linear algebra, though it is a canonical form rather than a true factorization.",
-  "womm": [
-   "Jordan normal form"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "mcmc-sampling-algorithm": {
   "applied": true,
@@ -1059,11 +1019,10 @@
    "Wang-Landau algorithm",
    "Coupling from the past"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its time-travelling trick of coupling chains from the far past gives exact samples, the kind of perfect-sampling story people love to retell to sound clever.",
-  "womm": [
-   "Coupling from the past"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "memory-consistency-model": {
   "applied": true,
@@ -1072,11 +1031,10 @@
    "PRAM consistency",
    "Causal memory"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It's a deliberately odd, retold oddity: a memory model so weak it only guarantees per-location write order, with a name that sounds like a joke.",
-  "womm": [
-   "Slow memory"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "microprocessor": {
   "applied": true,
@@ -1085,11 +1043,10 @@
    "MicroBlaze",
    "Signetics 2650"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its quirky design and cult following among retro-computing fans, including its use in the Emerson Arcadia 2001 console, make it the show-off's pick.",
-  "womm": [
-   "Signetics 2650"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "monitoring-system": {
   "applied": true,
@@ -1098,11 +1055,10 @@
    "Monit",
    "Riemann"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Named after Odin's memory-raven, it's a cult-classic RRDtool-era monitor that sysadmins quote to sound well-read, a deeper pick than the more mainstream Monit or Riemann.",
-  "womm": [
-   "Munin"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "multiplication-algorithm": {
   "applied": true,
@@ -1137,11 +1093,10 @@
    "tanh–sinh quadrature",
    "van den Bos quadrature"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its double-exponential substitution makes endpoint singularities a non-issue, so it's the show-off's favourite for high-precision integration.",
-  "womm": [
-   "tanh–sinh quadrature"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "numerical-root-finding-method": {
   "applied": true,
@@ -1150,11 +1105,10 @@
    "Durand–Kerner method",
    "Jenkins–Traub algorithm"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It is the polynomial root-finder that programmers name-drop and that ships in many libraries as cpoly, which is more of a computing in-joke than the textbook Laguerre or Durand–Kerner methods.",
-  "womm": [
-   "Jenkins–Traub algorithm"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "ode-solver": {
   "applied": true,
@@ -1163,11 +1117,10 @@
    "Bulirsch-Stoer",
    "Störmer-Verlet"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It's the show-off's answer: a famous symplectic 'leapfrog' integrator that game and physics programmers quote to sound expert.",
-  "womm": [
-   "Störmer-Verlet"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "orm": {
   "applied": true,
@@ -1176,11 +1129,10 @@
    "Diesel",
    "Peewee"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its name is a playful in-joke about being a tiny, lightweight ORM, and it's the best-known cult name in this tier.",
-  "womm": [
-   "Peewee"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "package-manager": {
   "applied": true,
@@ -1227,11 +1179,10 @@
    "Impacket",
    "ZMap"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its well-known claim of scanning the entire IPv4 address space in under an hour is the kind of story pentesters retell to sound impressive.",
-  "womm": [
-   "ZMap"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "physics-engine": {
   "applied": true,
@@ -1240,11 +1191,10 @@
    "Open Dynamics Engine",
    "Newton Game Dynamics"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "ODE is the long-running open-source engine that robotics and simulation people name to sound authoritative, and it has a cult following among physics-engine nerds.",
-  "womm": [
-   "Open Dynamics Engine"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "procedural-noise-function": {
   "applied": true,
@@ -1253,11 +1203,10 @@
    "Worley noise",
    "Value noise"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It is Ken Perlin's famous successor to his own noise, the name a show-off drops to sound like they know the real history of procedural noise.",
-  "womm": [
-   "Simplex noise"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "profiler": {
   "applied": true,
@@ -1266,11 +1215,10 @@
    "LatencyTOP",
    "gperftools"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Intel's LatencyTOP is a well-known Linux tool that sysadmins and kernel folks love to name-drop, and its cheeky name makes it a show-off favourite.",
-  "womm": [
-   "LatencyTOP"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "programming-paradigm": {
   "applied": true,
@@ -1316,11 +1264,10 @@
    "Amplitude amplification",
    "Quantum walk search"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Quantum bogosort is a well-known in-joke, a sorting algorithm that runs in linear time by letting the many-worlds interpretation do the work, so it's the joke people retell.",
-  "womm": [
-   "Quantum sort"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "refactoring": {
   "applied": true,
@@ -1394,11 +1341,10 @@
    "AF_ALG",
    "AF_XDP"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It is a famous oddity: the Linux kernel's crypto API is exposed through ordinary socket() calls, so you can hash or encrypt by talking to a socket.",
-  "womm": [
-   "AF_ALG"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "software-metric": {
   "applied": true,
@@ -1407,11 +1353,10 @@
    "Halstead volume",
    "Henry-Kafura information flow"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Halstead's 1970s 'software science' is a famous, arcane metric that show-offs cite to sound like they know the field's history.",
-  "womm": [
-   "Halstead volume"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "state-management-library": {
   "applied": true,
@@ -1420,11 +1365,10 @@
    "XState",
    "Recoil"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its name is the Japanese word for 'state' (状態, jōtai), a pun that rewards anyone who knows the joke.",
-  "womm": [
-   "Jotai"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "static-analysis-tool": {
   "applied": true,
@@ -1433,22 +1377,20 @@
    "Coccinelle",
    "Splint"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Linus Torvalds wrote it to catch kernel bugs like mixing user and kernel pointers, and its __user annotations are a kernel-lore story people retell.",
-  "womm": [
-   "Sparse"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "static-site-generator": {
   "applied": true,
   "before": [
    "Eleventy"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "The name is a Lord of the Rings in-joke (Bilbo's 'eleventy-first' birthday), which developers enjoy retelling and which makes it the clever pick over the more ordinary Hugo and Pelican.",
-  "womm": [
-   "Eleventy"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "storage-engine": {
   "applied": true,
@@ -1470,11 +1412,10 @@
    "Trill",
    "Timely Dataflow"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Microsoft Research's 2013 SOSP paper introduced timely dataflow, and it's the name a show-off drops to sound like they know the research lineage behind Differential Dataflow.",
-  "womm": [
-   "Naiad"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "string-matching-algorithm": {
   "applied": true,
@@ -1483,11 +1424,10 @@
    "Boyer-Moore-Horspool",
    "Two-way string-matching"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Bitap is the bit-parallel approximate matcher behind agrep, a cult tool whose quirky name and wordplay make it the show-off pick over the more standard Boyer-Moore-Horspool.",
-  "womm": [
-   "Bitap"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "string-similarity-measure": {
   "applied": true,
@@ -1496,11 +1436,10 @@
    "Ratcliff/Obershelp",
    "Monge-Elkan"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It's the quirky, story-friendly pick: a 1980s pattern-matching method from a Dr. Dobb's article that quietly powers Python's difflib.",
-  "womm": [
-   "Ratcliff/Obershelp"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "supercomputer-pre-2000": {
   "applied": true,
@@ -1522,11 +1461,10 @@
    "OOMPolicy",
    "SuccessExitStatus"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its counterintuitive rule, where a non-zero exit silently skips the unit instead of failing it, is the sort of quirk people show off and retell.",
-  "womm": [
-   "ExecCondition"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "template-engine": {
   "applied": true,
@@ -1535,11 +1473,10 @@
    "Genshi",
    "Haml"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Haml's indentation-based, deliberately terse markup made it a famous Rails-era oddity that show-off developers name-drop to sound clever.",
-  "womm": [
-   "Haml"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "terminal-emulator": {
   "applied": true,
@@ -1548,10 +1485,11 @@
    "cool-retro-term",
    "Ghostty"
   ],
+  "by": "owner",
   "status": "draft",
-  "why": "st, the suckless terminal configured by editing C source and recompiling, is the cult classic hackers name to signal they know the real tools.",
+  "why": "owner's pick (2026-11-28): Ghostty replaced rxvt as Works on my machine",
   "womm": [
-   "st"
+   "Ghostty"
   ]
  },
  "test-framework": {
@@ -1561,11 +1499,10 @@
    "easytest",
    "nanospec"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Hedgehog is the most recognisable of the three, but none is a true clever pick; Chell (a Portal in-joke) fits the criteria better yet sits in another tier.",
-  "womm": [
-   "Hedgehog"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "testing-technique": {
   "applied": true,
@@ -1574,11 +1511,10 @@
    "metamorphic testing",
    "mutation testing"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It's the show-off favourite: deliberately inject bugs into the code to check whether the tests catch them.",
-  "womm": [
-   "mutation testing"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "texture-compression-format": {
   "applied": true,
@@ -1587,11 +1523,10 @@
    "PVRTC",
    "S3TC"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It's the texture format almost every game developer meets first as DXT, and its patent-licensing saga is a story people retell.",
-  "womm": [
-   "S3TC"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "time-series-database": {
   "applied": true,
@@ -1600,11 +1535,10 @@
    "Whisper",
    "Gorilla"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its cult-classic status among sysadmins and the round-robin design make it the name a show-off reaches for to sound like an insider.",
-  "womm": [
-   "RRDtool"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "turing-award-winner": {
   "applied": true,
@@ -1613,11 +1547,10 @@
    "Leslie Lamport",
    "Niklaus Wirth"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Wirth's law (software slows faster than hardware speeds up) and the Pascal and Oberon lore are the kind of in-joke a show-off quotes to sound smart.",
-  "womm": [
-   "Niklaus Wirth"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "unix-daemon": {
   "applied": false,
@@ -1717,11 +1650,10 @@
    "Klein",
    "Pippo"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "It is the most recognisable of the three, a long-running Python framework famous for its minimalist, object-as-URL design that people cite to sound knowledgeable.",
-  "womm": [
-   "CherryPy"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "web-server": {
   "applied": true,
@@ -1730,11 +1662,10 @@
    "Cherokee",
    "Monkey HTTP Server"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its name is a deliberate oddity that gets retold in lists of strange software names, which makes it the one a show-off would reach for.",
-  "womm": [
-   "Monkey HTTP Server"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "win32-api-function": {
   "applied": true,
@@ -1756,10 +1687,11 @@
    "Xmonad",
    "ratpoison"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its configuration lives in C source that you edit and recompile, a famous suckless oddity that show-offs love to bring up.",
+  "why": "ratpoison: the WM whose name says it hates the mouse",
   "womm": [
-   "dwm"
+   "ratpoison"
   ]
  },
  "x86-cpu-feature-flag": {
@@ -1769,11 +1701,10 @@
    "XOP",
    "3DNow!"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "AMD's 3DNow! is the famous cult oddity: a rival SIMD extension that Intel's SSE beat, then AMD dropped it, and its marketing name became a running joke.",
-  "womm": [
-   "3DNow!"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  },
  "x86-instruction": {
   "applied": true,
@@ -1782,10 +1713,9 @@
    "WBINVD",
    "XLAT"
   ],
+  "by": "claude-manual",
   "status": "draft",
-  "why": "Its AVX-to-SSE transition penalty and the cleanup trick it enables are performance folklore that show-offs retell.",
-  "womm": [
-   "VZEROUPPER"
-  ]
+  "why": "no answer is a real clever pick (Claude's manual pass, 2026-11-29)",
+  "womm": []
  }
 }

@@ -7,7 +7,6 @@ id: systemd-directive · domain: os-systems · status: draft
 - Restart (auto)
 
 ## Works on my machine
-- ExecCondition
 
 ## Null pointer exception
 - Alias (auto)
@@ -324,6 +323,7 @@ id: systemd-directive · domain: os-systems · status: draft
 - AmbientCapabilities (auto)
 - OOMScoreAdjust (auto)
 - IOWeight (auto)
+- ExecCondition (auto)
 
 ## Bit Flip
 - SmackLabelIPOut

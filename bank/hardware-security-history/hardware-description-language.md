@@ -7,7 +7,6 @@ id: hardware-description-language · domain: hardware-security-history · status
 - VHDL | VHDL-2008 | VHDL-93 | VHSIC Hardware Description Language | VHDL-87 | VHDL-2002 | VHDL-2019 (auto)
 
 ## Works on my machine
-- Handel-C
 
 ## Null pointer exception
 - SystemVerilog | SystemVerilog-2017 | SystemVerilog-2005 | SystemVerilog-2009 | SystemVerilog-2012 (auto)
@@ -70,6 +69,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 - MAST (auto)
 - Balsa (auto)
 - Pyrope (auto)
+- Handel-C (auto)
 
 ## Bit Flip
 - ELLA

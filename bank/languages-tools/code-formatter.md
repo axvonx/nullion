@@ -6,7 +6,6 @@ id: code-formatter · domain: languages-tools · status: draft
 - Prettier | prettierd (auto)
 
 ## Works on my machine
-- perltidy
 
 ## Null pointer exception
 - astyle | Artistic Style (auto)
@@ -36,6 +35,7 @@ id: code-formatter · domain: languages-tools · status: draft
 - uncrustify (auto)
 - scalafmt (auto)
 - ktlint | Kotlin lint (auto)
+- perltidy (auto)
 
 ## Race condition
 - pg_format | pgFormatter (auto)

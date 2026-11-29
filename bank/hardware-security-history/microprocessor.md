@@ -7,7 +7,6 @@ id: microprocessor · domain: hardware-security-history · status: draft
 - 80386 | Intel 80386 | 386 | i386 (auto)
 
 ## Works on my machine
-- Signetics 2650 | 2650
 
 ## Null pointer exception
 - Z80 | Zilog Z80 (auto)
@@ -104,6 +103,7 @@ id: microprocessor · domain: hardware-security-history · status: draft
 - SuperSPARC (auto)
 - TILE64 | Tilera TILE64 (auto)
 - Motorola 88110 | MC88110 (auto)
+- Signetics 2650 | 2650 (auto)
 
 ## Bit Flip
 - LR35902

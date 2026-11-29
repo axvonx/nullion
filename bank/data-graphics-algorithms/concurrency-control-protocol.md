@@ -7,7 +7,6 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - multiversion concurrency control | MVCC (auto)
 
 ## Works on my machine
-- Thomas write rule
 
 ## Null pointer exception
 - optimistic concurrency control | OCC | optimistic concurrency (auto)
@@ -69,6 +68,7 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - generalized snapshot isolation | GSI (auto)
 - conservative timestamp ordering (auto)
 - DSTM | Dynamic Software Transactional Memory (auto)
+- Thomas write rule (auto)
 
 ## Bit Flip
 - commitment ordering

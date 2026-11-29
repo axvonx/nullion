@@ -7,7 +7,6 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: draft
 - Chord | Chord DHT | Chord protocol (auto)
 
 ## Works on my machine
-- Rendezvous hashing
 
 ## Null pointer exception
 - Consistent hashing (auto)
@@ -25,6 +24,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: draft
 - OpenDHT (auto)
 - Hyperswarm (auto)
 - Maglev hashing | Maglev (auto)
+- Rendezvous hashing (auto)
 
 ## Heisenbug
 - Symphony (auto)

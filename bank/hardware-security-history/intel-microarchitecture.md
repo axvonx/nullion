@@ -7,7 +7,6 @@ id: intel-microarchitecture · domain: hardware-security-history · status: draf
 - Skylake | SKL (auto)
 
 ## Works on my machine
-- Penryn
 
 ## Null pointer exception
 - Alder Lake | ADL (auto)
@@ -31,6 +30,7 @@ id: intel-microarchitecture · domain: hardware-security-history · status: draf
 - Prescott (auto)
 - Northwood (auto)
 - Conroe (auto)
+- Penryn (auto)
 
 ## Memory leak
 - Yonah (auto)

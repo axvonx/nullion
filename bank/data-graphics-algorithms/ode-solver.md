@@ -7,7 +7,6 @@ id: ode-solver · domain: data-graphics-algorithms · status: draft
 - Runge-Kutta 4 | RK4 | Runge-Kutta | classical Runge-Kutta (auto)
 
 ## Works on my machine
-- Störmer-Verlet | Velocity Verlet | Verlet | leapfrog
 
 ## Null pointer exception
 - ode45 | MATLAB ode45 | ode45 MATLAB (auto)
@@ -25,6 +24,9 @@ id: ode-solver · domain: data-graphics-algorithms · status: draft
 
 ## Memory leak
 - DifferentialEquations.jl | DiffEq.jl (auto)
+
+## Race condition
+- Störmer-Verlet | Velocity Verlet | Verlet | leapfrog (auto)
 
 ## Heisenbug
 - Runge-Kutta-Fehlberg 7(8) | RKF78 (auto)

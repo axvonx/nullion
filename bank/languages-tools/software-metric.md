@@ -7,7 +7,6 @@ id: software-metric · domain: languages-tools · status: draft
 - code coverage | test coverage (auto)
 
 ## Works on my machine
-- Halstead volume
 
 ## Null pointer exception
 - cyclomatic complexity | McCabe complexity | cyclomatic | cyclomatic number (auto)
@@ -85,6 +84,7 @@ id: software-metric · domain: languages-tools · status: draft
 - Failure intensity (auto)
 - Feature Points (auto)
 - Henry-Kafura information flow (auto)
+- Halstead volume (auto)
 
 ## Bit Flip
 - DSQI | design structure quality index

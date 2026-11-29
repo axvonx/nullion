@@ -7,7 +7,6 @@ id: profiler · domain: languages-tools · status: draft
 - Valgrind | valgrind tools | valgrind suite (auto)
 
 ## Works on my machine
-- LatencyTOP
 
 ## Null pointer exception
 - perf | Perf (Linux) | linux perf | perf tools (auto)
@@ -90,6 +89,7 @@ id: profiler · domain: languages-tools · status: draft
 - Score-P (auto)
 - TAU | TAU Performance System (auto)
 - offcputime (auto)
+- LatencyTOP (auto)
 
 ## Bit Flip
 - AMD CodeAnalyst

@@ -7,7 +7,6 @@ id: logging-library · domain: languages-tools · status: draft
 - Python logging module | logging module | python logging | logging (auto)
 
 ## Works on my machine
-- Apache Commons Logging | commons-logging
 
 ## Null pointer exception
 - Monolog (auto)
@@ -31,6 +30,7 @@ id: logging-library · domain: languages-tools · status: draft
 - loguru (auto)
 - glog | google-glog (auto)
 - Bunyan | node-bunyan (auto)
+- Apache Commons Logging | commons-logging (auto)
 
 ## Memory leak
 - log4cplus (auto)

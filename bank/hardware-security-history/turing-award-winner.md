@@ -9,7 +9,6 @@ id: turing-award-winner · domain: hardware-security-history · status: draft
 - Geoffrey Hinton | Hinton | Geoff Hinton (auto)
 
 ## Works on my machine
-- Niklaus Wirth | Wirth | Nikolaus Wirth
 
 ## Null pointer exception
 - Adi Shamir | Shamir (auto)
@@ -54,6 +53,7 @@ id: turing-award-winner · domain: hardware-security-history · status: draft
 - Fernando Corbató | Fernando J. Corbató | Corbató (auto)
 - Charles Bachman | Bachman (auto)
 - Leslie Lamport | Lamport | Leslie B. Lamport (auto)
+- Niklaus Wirth | Wirth | Nikolaus Wirth (auto)
 
 ## Memory leak
 - Richard Sutton | Richard S. Sutton | Sutton | Rich Sutton (auto)

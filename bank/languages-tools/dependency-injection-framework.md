@@ -6,7 +6,6 @@ id: dependency-injection-framework · domain: languages-tools · status: draft
 - Spring Framework | Spring | Spring DI (auto)
 
 ## Works on my machine
-- Pimple
 
 ## Null pointer exception
 - Microsoft.Extensions.DependencyInjection | MS.DI | Microsoft DI | .NET DI (auto)
@@ -162,6 +161,7 @@ id: dependency-injection-framework · domain: languages-tools · status: draft
 - dependency-injector (auto)
 - injector (auto)
 - VContainer (auto)
+- Pimple (auto)
 
 ## Bit Flip
 - Auryn

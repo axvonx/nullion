@@ -24,7 +24,7 @@ import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
  *   - qspinlock (suggested: race)
  *
  * Blank lines and <!-- comment --> lines are ignored anywhere. An approved category must have exactly one
- * Bit Flip answer and at least one Works on my machine answer (several cliché picks can share that tier).
+ * Bit Flip answer; Works on my machine is optional: the one clever pick, a second only when equally iconic.
  */
 
 export const DOMAINS = ['os-systems', 'languages-tools', 'hardware-security-history', 'data-graphics-algorithms'] as const;
@@ -172,7 +172,7 @@ export function parseBankFile(path: string, text: string): BankCategory {
   if (status === 'approved') {
     const count = (t: TierId) => entries.filter((e) => e.tier === t).length;
     enforce(count('bitflip') === 1, `${path}: an approved category needs exactly one Bit Flip answer, has ${count('bitflip')}`);
-    enforce(count('womm') >= 1, `${path}: an approved category needs at least one Works on my machine answer`);
+    // Works on my machine is optional (krillion leaves it out too): only the clever pick earns it (owner, 2026-11-29).
   }
 
   return { id, prompt, domain: domain as Domain, status: status as Status, accepts: accepts.join(' '), entries, inbox };

@@ -7,7 +7,6 @@ id: disassembler · domain: hardware-security-history · status: draft
 - IDA Pro | IDA | Interactive Disassembler (auto)
 
 ## Works on my machine
-- radare2 | r2 | radare
 
 ## Null pointer exception
 - javap | Java Class File Disassembler (auto)
@@ -26,6 +25,7 @@ id: disassembler · domain: hardware-security-history · status: draft
 - Hopper | Hopper Disassembler (auto)
 - udis86 (auto)
 - Binary Ninja (auto)
+- radare2 | r2 | radare (auto)
 
 ## Memory leak
 - RetDec | Retargetable Decompiler (auto)

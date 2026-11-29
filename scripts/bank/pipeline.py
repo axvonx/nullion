@@ -663,7 +663,8 @@ obscure is not enough (EOVERFLOW is not a clever errno; ENOTTY, "Not a typewrite
 TempleOS and Plan 9 (operating system), bogosort and sleep sort (sorting algorithm), 418 I'm a teapot (HTTP status
 code), Brainfuck (programming language), WTFPL (software license), `this` (Python module), yes (Unix command),
 /dev/full (Linux device node), rerere (git subcommand), RCU (lock), heisenbug (bug), Dymaxion map (map projection),
-SCUMM (game engine), futex (system call). Choose ONE; a second only when two are equally iconic. Never three."""
+SCUMM (game engine), futex (system call). Choose ONE; a second only when two are equally iconic. Never three.
+NONE is fine (krillion often has none): when no answer is a real clever pick, leave it empty rather than settle."""
 WOMM_MAX = 2
 
 
@@ -680,13 +681,13 @@ Two reviewers proposed rarity picks among these accepted answers.
 Proposed Bit Flip: {picks.get('bitflip_candidates', [])}
 Proposed Works on my machine: {picks.get('womm_candidates', [])}
 All candidate names: {sorted(names)}
-Choose exactly ONE bitflip and 1 (at most 2) womm, all spelled exactly as in the candidate names, no overlap.{scope_block(run.cid)}
+Choose exactly ONE bitflip and 0 to 2 womm (usually 1; [] when nothing is a real clever pick), all spelled exactly as in the candidate names, no overlap.{scope_block(run.cid)}
 Reply with ONLY JSON: {{"bitflip": "<name>", "womm": ["<name>", ...]}}"""
 
     def validate(o):
         if not (isinstance(o, dict) and o.get("bitflip") in names and isinstance(o.get("womm"), list)
-                and 1 <= len(o["womm"]) <= WOMM_MAX and all(w in names and w != o["bitflip"] for w in o["womm"])):
-            raise ValueError(f"need {{bitflip: <candidate name>, womm: [1-{WOMM_MAX} other candidate names]}}")
+                and len(o["womm"]) <= WOMM_MAX and all(w in names and w != o["bitflip"] for w in o["womm"])):
+            raise ValueError(f"need {{bitflip: <candidate name>, womm: [0-{WOMM_MAX} other candidate names]}}")
 
     o = llm.call("haiku", prompt, validate, log=run.log("merge"))
     for e in data[run.cid]:
@@ -1219,8 +1220,8 @@ def stage_report(run: Run, partial: str | None = None) -> None:
     n_level = "pass" if total >= MIN_ANSWERS else "warn"
     gates["answer count"] = {"level": n_level, "detail": f"{total} tiered answers (roadmap admission test: at least {MIN_ANSWERS})"}
     bit, womm = len(b["tiers"].get("Bit Flip", [])), len(b["tiers"].get("Works on my machine", []))
-    gates["picks (owner)"] = {"level": "pass" if bit == 1 and womm >= 1 else "warn",
-                              "detail": f"{bit} Bit Flip, {womm} Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below"}
+    gates["picks (owner)"] = {"level": "pass" if bit == 1 and womm <= WOMM_MAX else "warn",
+                              "detail": f"{bit} Bit Flip, {womm} Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to {WOMM_MAX} Works on my machine: choose from the shortlists below"}
     mark = {"pass": "PASS", "warn": "WARN", "fail": "FAIL"}
     lines = ["## Pipeline report", "",
              f"Generated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} by scripts/bank/pipeline.py. Status stays `{b['status']}`: "

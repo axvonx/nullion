@@ -10,7 +10,6 @@ id: domain-specific-language · domain: languages-tools · status: draft
 - SQL | PL/SQL | T-SQL | MySQL | PostgreSQL | N1QL | GoogleSQL | SQL Anywhere | plsql | postgres | msql | sqlhana | sqloracle | sqlinformix | SQL:1999 | SQL:2003 | SQL:2006 | SQL:2008 | SQL:2011 | SQL:2016 | SQL:2023 | SQL-92 | PL/pgSQL | Transact-SQL | SQL PL | SQL/PSM | SQLf | Structured Query Language (auto)
 
 ## Works on my machine
-- PostScript | postscr
 
 ## Null pointer exception
 - GraphQL | GraphQL query language (auto)
@@ -60,6 +59,7 @@ id: domain-specific-language · domain: languages-tools · status: draft
 - Chisel | Chisel HDL (auto)
 - Gremlin (auto)
 - ANTLR | ANTLR4 (auto)
+- PostScript | postscr (auto)
 
 ## Memory leak
 - LilyPond (auto)

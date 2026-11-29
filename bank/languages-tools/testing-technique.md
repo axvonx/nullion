@@ -17,7 +17,6 @@ id: testing-technique · domain: languages-tools · status: draft
 - stress testing | stress test | stress tests (auto)
 
 ## Works on my machine
-- mutation testing | mutation analysis | mutation test
 
 ## Null pointer exception
 - sanity testing (auto)
@@ -78,6 +77,7 @@ id: testing-technique · domain: languages-tools · status: draft
 ## Memory leak
 - Symbolic execution | symbolic execution testing (auto)
 - Model checking (auto)
+- mutation testing | mutation analysis | mutation test (auto)
 
 ## Race condition
 - modified condition/decision coverage | MC/DC (auto)

@@ -10,7 +10,6 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: d
 - longest increasing subsequence | LIS (auto)
 
 ## Works on my machine
-- Viterbi algorithm | Viterbi
 
 ## Null pointer exception
 - subset sum | sum of subset | subset sum dynamic | subset sum problem (auto)
@@ -38,6 +37,7 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: d
 
 ## Memory leak
 - integer partition (auto)
+- Viterbi algorithm | Viterbi (auto)
 
 ## Race condition
 - Dynamic time warping | DTW (auto)

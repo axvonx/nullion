@@ -7,7 +7,6 @@ id: physics-engine · domain: data-graphics-algorithms · status: draft
 - PhysX | NVIDIA PhysX | AGEIA PhysX | PhysX SDK (auto)
 
 ## Works on my machine
-- Open Dynamics Engine | ODE
 
 ## Null pointer exception
 - Bullet | Bullet Physics | Bullet3 | Bullet Physics SDK | Bullet Physics Library (auto)
@@ -74,6 +73,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: draft
 - Jitter Physics (auto)
 - Box2D Lite (auto)
 - Newton Game Dynamics (auto)
+- Open Dynamics Engine | ODE (auto)
 
 ## Bit Flip
 - Digital Molecular Matter

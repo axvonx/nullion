@@ -7,7 +7,6 @@ id: linux-capability · domain: os-systems · status: draft
 - CAP_SYS_ADMIN | SYS_ADMIN (auto)
 
 ## Works on my machine
-- CAP_SYS_RAWIO
 
 ## Null pointer exception
 - CAP_SETPCAP | SETPCAP (auto)
@@ -51,6 +50,7 @@ id: linux-capability · domain: os-systems · status: draft
 - CAP_WAKE_ALARM | WAKE_ALARM (auto)
 - CAP_BPF (auto)
 - CAP_PERFMON (auto)
+- CAP_SYS_RAWIO (auto)
 
 ## Bit Flip
 - CAP_AUDIT_READ

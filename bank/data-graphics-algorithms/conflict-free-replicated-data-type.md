@@ -7,7 +7,6 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - set (auto)
 
 ## Works on my machine
-- Logoot
 
 ## Null pointer exception
 - G-Set | grow-only set (auto)
@@ -40,6 +39,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - ORSWOT (auto)
 - Fugue (auto)
 - PN-Set (auto)
+- Logoot (auto)
 
 ## Bit Flip
 - Kleppmann's replicated tree

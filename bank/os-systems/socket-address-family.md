@@ -7,7 +7,6 @@ id: socket-address-family · domain: os-systems · status: draft
 - AF_INET | IPv4 | PF_INET | inet | Internet (auto)
 
 ## Works on my machine
-- AF_ALG | PF_ALG
 
 ## Null pointer exception
 - AF_INET6 | IPv6 | PF_INET6 | inet6 (auto)
@@ -73,6 +72,7 @@ id: socket-address-family · domain: os-systems · status: draft
 - AF_SMC | smc | PF_SMC | Shared Memory Communications (auto)
 - AF_HYPERV | Hyper-V sockets (auto)
 - AF_CCITT | CCITT (auto)
+- AF_ALG | PF_ALG (auto)
 
 ## Bit Flip
 - AF_QIPCRTR | qrtr | PF_QIPCRTR

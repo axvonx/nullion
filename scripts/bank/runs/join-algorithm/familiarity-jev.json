@@ -202,5 +202,9 @@
  "Shuffle replicate nested loop join": {
   "score": 1.07,
   "confidence": 0.62
+ },
+ "Grace hash join": {
+  "score": 1.83,
+  "confidence": 0.52
  }
 }

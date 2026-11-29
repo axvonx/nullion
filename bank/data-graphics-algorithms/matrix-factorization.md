@@ -7,7 +7,6 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: draft
 - singular value decomposition | SVD | singular value factorization (auto)
 
 ## Works on my machine
-- Jordan normal form | Jordan canonical form
 
 ## Null pointer exception
 - Cholesky decomposition | Cholesky factorization | Cholesky factorisation (auto)
@@ -15,6 +14,9 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: draft
 - eigendecomposition | Eigendecomposition of a matrix | eigenvalue decomposition | diagonalization | spectral decomposition (auto)
 - non-negative matrix factorization | NMF (auto)
 - truncated SVD | truncated singular value decomposition | randomized SVD | block Krylov SVD (auto)
+
+## Memory leak
+- Jordan normal form | Jordan canonical form (auto)
 
 ## Race condition
 - polar decomposition | polar factorization (auto)

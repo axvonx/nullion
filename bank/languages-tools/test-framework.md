@@ -7,7 +7,6 @@ id: test-framework · domain: languages-tools · status: draft
 - Jest | jest.js (auto)
 
 ## Works on my machine
-- Hedgehog
 
 ## Null pointer exception
 - MSTest | Visual Studio Unit Testing (auto)
@@ -91,6 +90,7 @@ id: test-framework · domain: languages-tools · status: draft
 - Protractor (auto)
 - easytest (auto)
 - nanospec (auto)
+- Hedgehog (auto)
 
 ## Bit Flip
 - HTF

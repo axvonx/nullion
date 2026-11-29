@@ -7,7 +7,6 @@ id: web-server · domain: languages-tools · status: draft
 - Apache httpd | apache24 | Apache | Apache HTTP Server | apache2 | httpd (auto)
 
 ## Works on my machine
-- Monkey HTTP Server | Monkey HTTPd
 
 ## Null pointer exception
 - Caddy | caddy-custom | Caddy Server (auto)
@@ -102,6 +101,7 @@ id: web-server · domain: languages-tools · status: draft
 - Google Web Server | GWS (auto)
 - NaviServer (auto)
 - Resin | Caucho Resin (auto)
+- Monkey HTTP Server | Monkey HTTPd (auto)
 
 ## Bit Flip
 - bozohttpd

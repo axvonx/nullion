@@ -13,7 +13,6 @@ id: architectural-pattern · domain: languages-tools · status: draft
 - REST | Representational State Transfer (auto)
 
 ## Works on my machine
-- Blackboard | Blackboard system
 
 ## Null pointer exception
 - Model–view–presenter | MVP (auto)
@@ -80,6 +79,7 @@ id: architectural-pattern · domain: languages-tools · status: draft
 - Half-Sync/Half-Async | HSHA (auto)
 - Proactor (auto)
 - Erlang process model (auto)
+- Blackboard | Blackboard system (auto)
 
 ## Bit Flip
 - Action–domain–responder

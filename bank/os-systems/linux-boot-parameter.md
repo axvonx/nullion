@@ -7,7 +7,6 @@ id: linux-boot-parameter · domain: os-systems · status: draft
 - quiet (auto)
 
 ## Works on my machine
-- vsyscall
 
 ## Null pointer exception
 - debug (auto)
@@ -160,6 +159,7 @@ id: linux-boot-parameter · domain: os-systems · status: draft
 - rcupdate.rcu_expedited (auto)
 - nmi_watchdog (auto)
 - numa_balancing | autonuma (auto)
+- vsyscall (auto)
 
 ## Bit Flip
 - nopat

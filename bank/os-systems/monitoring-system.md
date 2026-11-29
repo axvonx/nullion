@@ -7,7 +7,6 @@ id: monitoring-system · domain: os-systems · status: draft
 - Grafana | Grafana Labs (auto)
 
 ## Works on my machine
-- Munin | Munin Monitoring
 
 ## Null pointer exception
 - Icinga | icinga2 | Icinga Web 2 (auto)
@@ -42,6 +41,7 @@ id: monitoring-system · domain: os-systems · status: draft
 - Wavefront (auto)
 - collectd (auto)
 - Big Brother (auto)
+- Munin | Munin Monitoring (auto)
 
 ## Memory leak
 - Scrutiny (auto)

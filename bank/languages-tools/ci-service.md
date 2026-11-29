@@ -7,7 +7,6 @@ id: ci-service · domain: languages-tools · status: draft
 - Jenkins | Jenkins CI | Jenkins server (auto)
 
 ## Works on my machine
-- CruiseControl
 
 ## Null pointer exception
 - Travis CI | Travis (auto)
@@ -40,6 +39,7 @@ id: ci-service · domain: languages-tools · status: draft
 - Visual Studio App Center | App Center (auto)
 - Hydra (auto)
 - Wercker (auto)
+- CruiseControl (auto)
 
 ## Race condition
 - buddybuild (auto)

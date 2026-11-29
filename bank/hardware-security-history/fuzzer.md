@@ -7,7 +7,6 @@ id: fuzzer · domain: hardware-security-history · status: draft
 - AFL | afl-fuzz | American Fuzzy Lop (auto)
 
 ## Works on my machine
-- NEUZZ
 
 ## Null pointer exception
 - AFL++ | aflplusplus (auto)
@@ -87,6 +86,7 @@ id: fuzzer · domain: hardware-security-history · status: draft
 - Mutiny Fuzzing Framework (auto)
 - TriforceAFL (auto)
 - Angora (auto)
+- NEUZZ (auto)
 
 ## Bit Flip
 - TortoiseFuzz

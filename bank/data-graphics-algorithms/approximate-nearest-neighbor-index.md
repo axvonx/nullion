@@ -7,7 +7,6 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - KD-tree (auto)
 
 ## Works on my machine
-- LSH | locality-sensitive hashing
 
 ## Null pointer exception
 - Annoy | Approximate Nearest Neighbors Oh Yeah | spotify annoy (auto)
@@ -17,6 +16,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - NSW | Navigable Small World (auto)
 - NGT | Neighborhood Graph and Tree (auto)
 - HNSW | Hierarchical Navigable Small World | hierarchical navigable small world graph | hnsw index (auto)
+- LSH | locality-sensitive hashing (auto)
 
 ## Memory leak
 - SPTAG | Space Partition Tree And Graph (auto)

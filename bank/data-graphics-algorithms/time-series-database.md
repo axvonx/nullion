@@ -7,7 +7,6 @@ id: time-series-database · domain: data-graphics-algorithms · status: draft
 - Prometheus | Prometheus (software) | Prometheus TSDB | prom (auto)
 
 ## Works on my machine
-- RRDtool | rrd | Round Robin Database
 
 ## Null pointer exception
 - Graphite | Graphite (software) (auto)
@@ -19,6 +18,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: draft
 - TDengine | TAOS (auto)
 - TimescaleDB | Timescale (auto)
 - Grafana Mimir | Mimir (auto)
+- RRDtool | rrd | Round Robin Database (auto)
 
 ## Memory leak
 - KairosDB (auto)

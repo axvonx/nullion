@@ -7,7 +7,6 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: dra
 - Knuth-Morris-Pratt | Knuth–Morris–Pratt algorithm | KMP | Knuth-Morris-Pratt algorithm | KMP algorithm (auto)
 
 ## Works on my machine
-- Bitap | Bitap algorithm | Baeza-Yates-Gonnet
 
 ## Null pointer exception
 - Rabin-Karp | Rabin–Karp algorithm | Rabin-Karp algorithm | Karp-Rabin (auto)
@@ -71,6 +70,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: dra
 - DC3 | skew algorithm (auto)
 - SA-IS | Nong-Zhang-Chan (auto)
 - Two-way string-matching | Two-way string-matching algorithm | Two-Way algorithm | Crochemore-Perrin (auto)
+- Bitap | Bitap algorithm | Baeza-Yates-Gonnet (auto)
 
 ## Bit Flip
 - Zhu-Takaoka | Zhu–Takaoka string matching algorithm | Zhu-Takaoka string matching algorithm

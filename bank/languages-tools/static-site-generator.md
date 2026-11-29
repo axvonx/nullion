@@ -6,7 +6,6 @@ id: static-site-generator · domain: languages-tools · status: draft
 - Next.js | next | nextjs (auto)
 
 ## Works on my machine
-- Eleventy | 11ty
 
 ## Null pointer exception
 - GitBook (auto)
@@ -22,6 +21,7 @@ id: static-site-generator · domain: languages-tools · status: draft
 - MkDocs (auto)
 - Nuxt | nuxtjs (auto)
 - Sphinx (auto)
+- Eleventy | 11ty (auto)
 
 ## Memory leak
 - blogdown | blogdown-r (auto)

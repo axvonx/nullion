@@ -6,7 +6,6 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: dra
 - Levenshtein distance | Levenshtein | Levenshtein edit distance (auto)
 
 ## Works on my machine
-- Ratcliff/Obershelp | Gestalt pattern matching
 
 ## Null pointer exception
 - Hamming distance | Hamming (auto)
@@ -69,6 +68,7 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: dra
 - String subsequence kernel (auto)
 - Greedy string tiling (auto)
 - Simple matching coefficient | SMC (auto)
+- Ratcliff/Obershelp | Gestalt pattern matching (auto)
 
 ## Bit Flip
 - Strike a Match
