@@ -7,6 +7,8 @@ import {
   ONE_OFF_QUIPS,
   STAKES_QUIPS,
   createRunState,
+  deserializeRunState,
+  serializeRunState,
   stepQuipEngine,
   type QuipTier,
 } from './quip-engine';
@@ -148,5 +150,18 @@ describe('debug dynamic quip engine', () => {
     expect(totalDynamic / 10).toBeGreaterThanOrEqual(2.5);
     expect(sawBreakUp).toBe(true);
     expect(sawOscOrReflexive).toBe(true);
+  });
+
+  it('round-trips QuipRunState cleanly across JSON serialization for reload persistence', () => {
+    const st = createRunState('daily', 99);
+    stepQuipEngine(st, { roundIdx: 0, tier: 'npe', answerSec: 3 });
+    stepQuipEngine(st, { roundIdx: 1, tier: 'off-by-one', answerSec: 2.5 });
+    stepQuipEngine(st, { roundIdx: 2, tier: 'off-by-one', answerSec: 2.4 });
+
+    const restored = deserializeRunState(JSON.parse(JSON.stringify(serializeRunState(st))));
+    const dOrig = stepQuipEngine(st, { roundIdx: 3, tier: 'heisenbug', answerSec: 8 });
+    const dRestored = stepQuipEngine(restored, { roundIdx: 3, tier: 'heisenbug', answerSec: 8 });
+    expect(dRestored.chosenKey).toBe(dOrig.chosenKey);
+    expect(dRestored.quip).toBe(dOrig.quip);
   });
 });

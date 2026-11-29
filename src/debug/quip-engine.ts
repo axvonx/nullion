@@ -1285,6 +1285,51 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
 // ---------------------------------------------------------------------------
 
 const TOGGLE_KEY = 'nullion.dbg.dynamicQuips';
+const RUN_STATE_KEY = 'nullion.dbg.quipRunState';
+
+export interface SerializedQuipRunState extends Omit<QuipRunState, 'usedLines' | 'oneOffsFired' | 'milestonesFired'> {
+  usedLines: string[];
+  oneOffsFired: string[];
+  milestonesFired: string[];
+}
+
+export function serializeRunState(st: QuipRunState): SerializedQuipRunState {
+  return {
+    ...st,
+    usedLines: [...st.usedLines],
+    oneOffsFired: [...st.oneOffsFired],
+    milestonesFired: [...st.milestonesFired],
+  };
+}
+
+export function deserializeRunState(raw: SerializedQuipRunState): QuipRunState {
+  return {
+    ...raw,
+    usedLines: new Set(raw.usedLines ?? []),
+    oneOffsFired: new Set(raw.oneOffsFired ?? []),
+    milestonesFired: new Set(raw.milestonesFired ?? []),
+  };
+}
+
+interface PersistedQuipRun {
+  v: 1;
+  runKey: string;
+  state: SerializedQuipRunState;
+  history: QuipDecision[];
+  prevHearts: number;
+  prevDepth: number;
+  prevBestDepth: number | null;
+}
+
+function runKeyFor(g: Game): string {
+  return `${g.mode}:${g.mode === 'daily' ? g.puzzle : g.seed}`;
+}
+
+function completedRoundsCount(g: Game): number {
+  let n = 0;
+  for (const r of g.rounds) if (r.locked || r.timedOut || r.missed) n += 1;
+  return n;
+}
 
 export interface DynamicQuipsController {
   isEnabled(): boolean;
@@ -1382,22 +1427,75 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     hintProbe = false;
   };
 
+  const clearPersistedRun = () => {
+    try {
+      localStorage.removeItem(RUN_STATE_KEY);
+    } catch {
+      /* ignore storage errors */
+    }
+  };
+
+  const savePersistedRun = (g: Game) => {
+    try {
+      const payload: PersistedQuipRun = {
+        v: 1,
+        runKey: runKeyFor(g),
+        state: serializeRunState(state),
+        history: historyList,
+        prevHearts,
+        prevDepth,
+        prevBestDepth: Number.isFinite(prevBestDepth) ? prevBestDepth : null,
+      };
+      localStorage.setItem(RUN_STATE_KEY, JSON.stringify(payload));
+    } catch {
+      /* ignore storage errors */
+    }
+  };
+
+  const loadPersistedRun = (g: Game): boolean => {
+    try {
+      const raw = localStorage.getItem(RUN_STATE_KEY);
+      if (!raw) return false;
+      const parsed = JSON.parse(raw) as Partial<PersistedQuipRun>;
+      if (parsed.v !== 1 || parsed.runKey !== runKeyFor(g) || !parsed.state || !Array.isArray(parsed.history)) {
+        return false;
+      }
+      const completed = completedRoundsCount(g);
+      // A restarted run has 0 completed rounds (or fewer than the saved history): start clean.
+      if (completed === 0 || parsed.history.length > completed) {
+        clearPersistedRun();
+        return false;
+      }
+      state = deserializeRunState(parsed.state);
+      historyList = parsed.history;
+      lastDec = historyList.length > 0 ? historyList[historyList.length - 1]! : null;
+      prevHearts = typeof parsed.prevHearts === 'number' ? parsed.prevHearts : g.hearts || 3;
+      prevDepth = typeof parsed.prevDepth === 'number' ? parsed.prevDepth : g.depth;
+      prevBestDepth = typeof parsed.prevBestDepth === 'number' ? parsed.prevBestDepth : Infinity;
+      return true;
+    } catch {
+      return false;
+    }
+  };
+
   const ensureRun = (g: Game) => {
     if (runGame === g) return;
     if (runGame && runGame.mode === 'daily' && runGame.phase.kind === 'done') {
       prevGameEndedDaily = true;
     }
     runGame = g;
-    const mode: QuipMode = g.mode === 'daily' ? 'daily' : 'endless';
-    state = createRunState(mode, g.seed || g.puzzle);
-    lastDec = null;
-    historyList = [];
-    prevHearts = g.hearts || 3;
-    prevDepth = g.depth;
     prevRevealPropClicks = 0;
     prevRevealHideToggles = 0;
-    const best = loadBest(browserStorage());
-    prevBestDepth = best.kind === 'best' ? best.best.depth : Infinity;
+    if (!loadPersistedRun(g)) {
+      const mode: QuipMode = g.mode === 'daily' ? 'daily' : 'endless';
+      state = createRunState(mode, g.seed || g.puzzle);
+      lastDec = null;
+      historyList = [];
+      prevHearts = g.hearts || 3;
+      prevDepth = g.depth;
+      const best = loadBest(browserStorage());
+      prevBestDepth = best.kind === 'best' ? best.best.depth : Infinity;
+    }
     resetRoundScratch(-1, g);
   };
 
@@ -1507,6 +1605,12 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     if (!enabled) return undefined;
     const g = hooks.game();
     ensureRun(g);
+    const existing = historyList.find((d) => d.roundIdx === roundIdx);
+    if (existing) {
+      lastDec = existing;
+      emit();
+      return existing.quip;
+    }
 
     const now = Date.now();
     const timerSec = Math.max(1, g.answerMs / 1000);
@@ -1582,6 +1686,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     prevRevealPropClicks = 0;
     prevRevealHideToggles = 0;
     if (roundIdx === 0 && g.mode === 'endless') prevGameEndedDaily = false;
+    savePersistedRun(g);
     console.info(`[quips] R${roundIdx + 1} (${kind}) [${dec.kind}] ${dec.chosenKey} c=${dec.confidence} -> "${dec.quip}"`);
     emit();
     return dec.quip;
@@ -1591,6 +1696,20 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     hooks.hud.quipProvider = enabled ? provideQuip : undefined;
   };
   applyHook();
+  try {
+    ensureRun(hooks.game());
+  } catch {
+    /* game may not be ready yet */
+  }
+
+  const syncActiveGame = () => {
+    try {
+      const g = hooks.game();
+      if (g && runGame !== g) ensureRun(g);
+    } catch {
+      /* ignore */
+    }
+  };
 
   return {
     isEnabled: () => enabled,
@@ -1604,13 +1723,20 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
       applyHook();
       emit();
     },
-    lastDecision: () => lastDec,
-    history: () => historyList,
+    lastDecision: () => {
+      syncActiveGame();
+      return lastDec;
+    },
+    history: () => {
+      syncActiveGame();
+      return historyList;
+    },
     subscribe(fn: () => void) {
       listeners.add(fn);
       return () => listeners.delete(fn);
     },
     reset() {
+      clearPersistedRun();
       runGame = null;
       lastDec = null;
       historyList = [];
