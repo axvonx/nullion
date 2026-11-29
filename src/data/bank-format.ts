@@ -27,7 +27,9 @@ import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
  * Bit Flip answer; Works on my machine is optional: the one clever pick, a second only when equally iconic.
  */
 
-export const DOMAINS = ['os-systems', 'languages-tools', 'hardware-security-history', 'data-graphics-algorithms'] as const;
+// everyday-computing: WIP (2026-11-29), no categories yet: computing as most players meet it (devices and ports, the
+// web, everyday software, games, AI), so days can mix broad prompts with the deep ones (see SCHEDULE_WIP).
+export const DOMAINS = ['os-systems', 'languages-tools', 'hardware-security-history', 'data-graphics-algorithms', 'everyday-computing'] as const;
 export type Domain = (typeof DOMAINS)[number];
 export const STATUSES = ['draft', 'approved', 'retired'] as const;
 export type Status = (typeof STATUSES)[number];

@@ -15,3 +15,12 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
 - **Settings panel and UI tactility (pinned 2026-11-27, implemented 2026-11-27; spec in `docs/ui-style.md`):** Settings (`src/ui/prefs-menu.ts`) and How to Play share one Windowed Dark Titlebar modal shell (`src/ui/modal.ts`). Settings uses Family C popped-frame status switches (`Sound: MUTE|SFX|FULL`, `Typo correction: ASK|AUTO`, `Motion: CALM|SYS|FULL`) and a 4-bar stepped hardware Volume meter (`25/50/75/100%`). All Debugger Chrome buttons use `.ui-key` stacked-memory-frame primitives (`--primary`, `--secondary`, `--quiet`, `--icon`, `--endless`) with central micro-foley and a rare (~10%) non-strobing per-click glitch easter egg (`src/ui/tactile.ts`). End Card is decoupled from console `data-form` (`.console.has-result`).
 - **Past runs and the user profile (pinned 2026-11-27):** seeing the end cards of old Endless runs belongs to achievements and a user profile, not the run save (which holds one run in progress). An indicator idea: each finished run becomes a **tape cartridge** (a permanent record; a floppy reads as "save", which is modifiable) that animates itself into the user profile icon.
 - **Answer-key casing (pinned 2026-11-28):** consider using lowercase everywhere in answer keys except proper nouns, acronyms, and similar case-sensitive names (e.g. `pod` rather than `Pod`).
+- **Broader audience and the "whiplash" problem (WIP, scaffolded 2026-11-29, not live):** krillion's prompts are all
+  enterable by anyone (a reptile, a clothing retailer, a body of water touching two countries) and keep their depth in
+  the tail; ours often put the depth in the prompt ("Name a Linux perf event"). Plan: a fifth domain
+  `everyday-computing` (devices and ports, the web, everyday software, games, AI; empty yet), an entry level per
+  category (`bank/entry.md`, a lenient Haiku first pass to vet), and two scheduler rules behind
+  `SCHEDULE_WIP` in `src/data/schedule.ts` (off): every day gets an opener at entry <= 2 and runs broad to deep, and
+  `bank/themes.md` pins themed categories onto dates (New Year: timekeeping bugs). Endless should use the same entry
+  levels, deeper as the player descends (ROADMAP's schedule item). Open: how many broad categories make chance alone
+  balance well, and whether krillion-style qualifiers ("released before 2000") should mint extra prompts from one bank.

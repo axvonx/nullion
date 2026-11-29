@@ -2,7 +2,9 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { formatLocalDate, puzzleNumber, EPOCH } from '../core/day';
 import { parseIndex } from './bank-format';
-import { MIN_DAYS_AHEAD, SCHEDULE_DAYS_AHEAD, extendSchedule, formatSchedule, parseSchedule } from './schedule';
+import {
+  MIN_DAYS_AHEAD, OPENER_MAX, SCHEDULE_DAYS_AHEAD, SCHEDULE_WIP, extendSchedule, formatSchedule, parseEntry, parseSchedule, parseThemes,
+} from './schedule';
 
 const indexPath = new URL('../../bank/index.md', import.meta.url);
 const schedulePath = new URL('../../bank/schedule.md', import.meta.url);
@@ -57,5 +59,43 @@ describe('daily schedule', () => {
     expect(() => parseSchedule('| 1 | d | a, b |\n')).toThrow(/has 2 prompts/);
     expect(() => parseSchedule('| 2 | d | a, b, c, d, e, f, g |\n')).toThrow(/without gaps/);
     expect(() => parseSchedule('| 1 | d | a, a, c, d, e, f, g |\n')).toThrow(/repeats/);
+  });
+
+  describe('WIP curation (themes, opener): off in the live schedule', () => {
+    const bankDir = new URL('../../bank/', import.meta.url);
+    it('is off, so regeneration is unchanged', () => {
+      expect(SCHEDULE_WIP).toEqual({ themes: false, opener: false });
+    });
+
+    it('bank/themes.md and bank/entry.md parse, and name only categories that exist', () => {
+      const ids = new Set(parseIndex(readFileSync(indexPath, 'utf8')).map((r) => r.id));
+      for (const { ids: themed } of parseThemes(readFileSync(new URL('themes.md', bankDir), 'utf8')).values())
+        for (const id of themed) expect(ids.has(id), `bank/themes.md names ${id}, which has no bank file`).toBe(true);
+      for (const id of parseEntry(readFileSync(new URL('entry.md', bankDir), 'utf8')).keys())
+        expect(ids.has(id), `bank/entry.md rates ${id}, which has no bank file`).toBe(true);
+    });
+
+    it('pins themed categories, guarantees an opener, and orders each day broad to deep', () => {
+      const pool = Array.from({ length: 28 }, (_, i) => ({ id: `c${i}`, domain: `d${i % 4}` }));
+      const entry = new Map(pool.map((c, i) => [c.id, i < 3 ? 1 : 4] as const));
+      const s = extendSchedule(new Map(), pool, 0, 20, {
+        pins: (p) => (p === 5 ? ['c27', 'c26'] : []),
+        entry,
+        enabled: { themes: true, opener: true },
+      });
+      expect(s.get(5)).toEqual(expect.arrayContaining(['c27', 'c26']));
+      for (const day of s.values()) {
+        expect(day.some((id) => entry.get(id)! <= OPENER_MAX)).toBe(true);
+        const levels = day.map((id) => entry.get(id)!);
+        expect(levels).toEqual([...levels].sort((a, b) => a - b));
+      }
+      // Off (the default), the same call ignores both.
+      expect(extendSchedule(new Map(), pool, 0, 20, { pins: () => ['c27'], entry })).toEqual(extendSchedule(new Map(), pool, 0, 20));
+    });
+
+    it('rejects malformed theme and entry tables loudly', () => {
+      expect(() => parseThemes('| 1-1 | x | a |\n')).toThrow(/MM-DD/);
+      expect(() => parseEntry('| a | 7 |\n')).toThrow(/1-5/);
+    });
   });
 });
