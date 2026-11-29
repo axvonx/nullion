@@ -1,336 +1,216 @@
 {
  "code-smell": [
   {
-   "name": "Alternative Classes with Different Interfaces",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "alternative-classes-with-different-interfaces",
-   "why": "Fowler catalogue smell (couplers/OO abusers)"
-  },
-  {
-   "name": "Data Clumps",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "data-clump",
-   "why": "Fowler bloater"
-  },
-  {
-   "name": "Dead Code",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "dead-code",
-   "why": "Fowler dispensable"
-  },
-  {
-   "name": "Divergent Change",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "divergent-change",
-   "why": "Fowler change preventer"
-  },
-  {
-   "name": "Duplicated Code",
+   "name": "Hard Code",
    "aliases": [
-    "duplicate code"
-   ],
-   "judge": "off-by-one",
-   "evidence": "duplicated-code; Inbox: duplicate code",
-   "why": "Fowler dispensable, most widely known smell"
-  },
-  {
-   "name": "Feature Envy",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "feature-envy",
-   "why": "Fowler coupler"
-  },
-  {
-   "name": "Flag Argument",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "flag-argument",
-   "why": "named smell in Clean Code tradition"
-  },
-  {
-   "name": "Global Data",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "global-data",
-   "why": "named smell in Refactoring catalogue"
-  },
-  {
-   "name": "Incomplete Library Class",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "incomplete-library-class",
-   "why": "Fowler coupler"
-  },
-  {
-   "name": "Large Class",
-   "aliases": [
-    "God Class",
-    "God object"
+    "Hard coding"
    ],
    "judge": "npe",
-   "evidence": "large-class; Wikipedia Category:Anti-patterns: God object",
-   "why": "Fowler bloater, God Class is the common name"
+   "evidence": "Hard coding (Wikipedia Category:Anti-patterns)",
+   "why": "named anti-pattern that many programmers recognise"
   },
   {
-   "name": "Long Method",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "long-method; Inbox: long method",
-   "why": "Fowler bloater"
-  },
-  {
-   "name": "Long Parameter List",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "long-parameter-list",
-   "why": "Fowler bloater"
-  },
-  {
-   "name": "Magic Number",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "magic-number; Wikipedia: Magic number (programming)",
-   "why": "named smell and anti-pattern, widely known"
-  },
-  {
-   "name": "Message Chains",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "message-chain",
-   "why": "Fowler coupler"
-  },
-  {
-   "name": "Middle Man",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "middle-man",
-   "why": "Fowler coupler"
-  },
-  {
-   "name": "Mutable Data",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "mutable-data",
-   "why": "named smell in Refactoring catalogue"
-  },
-  {
-   "name": "Primitive Obsession",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "primitive-obsession",
-   "why": "Fowler bloater"
-  },
-  {
-   "name": "Refused Bequest",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "refused-bequest; Inbox: Refused bequest",
-   "why": "Fowler OO abuser"
-  },
-  {
-   "name": "Shotgun Surgery",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "shotgun-surgery; Wikipedia: Shotgun surgery",
-   "why": "Fowler change preventer"
-  },
-  {
-   "name": "Speculative Generality",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "speculative-generality",
-   "why": "Fowler dispensable"
-  },
-  {
-   "name": "Temporary Field",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "temporary-field",
-   "why": "Fowler OO abuser"
-  },
-  {
-   "name": "Parallel Inheritance Hierarchies",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "parallel-inheritance-hierarchies",
-   "why": "Fowler change preventer"
-  },
-  {
-   "name": "Lazy Class",
-   "aliases": [
-    "lazy element"
-   ],
-   "judge": "npe",
-   "evidence": "lazy-element",
-   "why": "Fowler dispensable"
-  },
-  {
-   "name": "Callback Hell",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "callback-hell",
-   "why": "folk smell, widely named in JavaScript talk"
-  },
-  {
-   "name": "Spaghetti Code",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "Wikipedia: Spaghetti code",
-   "why": "folk smell, universally named"
-  },
-  {
-   "name": "Lava Flow",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Wikipedia: Lava flow (programming); Inbox: Lava flow",
-   "why": "named anti-pattern, known to maintainers"
-  },
-  {
-   "name": "Boat Anchor",
+   "name": "Assertion Roulette",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Wikipedia: Boat anchor (metaphor); Inbox: Boat anchor",
-   "why": "named anti-pattern, deep cut"
+   "evidence": "Assertion Roulette (refs/xunit-test-smells.txt)",
+   "why": "named xUnit test smell"
   },
   {
-   "name": "Yo-yo Problem",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Wikipedia: Yo-yo problem; Inbox: Yo-yo problem",
-   "why": "named anti-pattern, inheritance smell"
-  },
-  {
-   "name": "Action at a Distance",
+   "name": "Conditional Test Logic",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Wikipedia: Action at a distance (computer programming)",
-   "why": "named folk smell, deep internals"
+   "evidence": "Conditional Test Logic (refs/xunit-test-smells.txt)",
+   "why": "named xUnit test smell"
   },
   {
-   "name": "Inner-platform Effect",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Wikipedia: Inner-platform effect",
-   "why": "named anti-pattern, specialist knowledge"
-  },
-  {
-   "name": "Interface Bloat",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Wikipedia: Interface bloat",
-   "why": "named anti-pattern"
-  },
-  {
-   "name": "Constant Interface",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Wikipedia: Constant interface",
-   "why": "named anti-pattern"
-  },
-  {
-   "name": "Poltergeist",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Wikipedia: Poltergeist (computer programming)",
-   "why": "named AntiPatterns class smell"
-  },
-  {
-   "name": "Sequential Coupling",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Wikipedia: Sequential coupling",
-   "why": "named coupling smell"
-  },
-  {
-   "name": "Object Orgy",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Wikipedia: Object orgy",
-   "why": "named AntiPatterns smell"
-  },
-  {
-   "name": "Mock Trainwreck",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Wikipedia: Mock trainwreck",
-   "why": "named test smell"
-  },
-  {
-   "name": "Anemic Domain Model",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Wikipedia: Anemic domain model",
-   "why": "named anti-pattern (Fowler)"
-  },
-  {
-   "name": "Magic String",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Wikipedia: Magic string",
-   "why": "named smell, sibling of Magic Number"
-  },
-  {
-   "name": "Magic Pushbutton",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Wikipedia: Magic pushbutton",
-   "why": "named AntiPatterns smell"
-  },
-  {
-   "name": "Call Super",
+   "name": "Erratic Test",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Wikipedia: Call super",
-   "why": "named anti-pattern, deep cut"
+   "evidence": "Erratic Test (refs/xunit-test-smells.txt)",
+   "why": "named xUnit test smell"
   },
   {
-   "name": "Stovepipe System",
+   "name": "Fragile Test",
    "aliases": [],
    "judge": "race",
-   "evidence": "Wikipedia: Stovepipe system",
-   "why": "named AntiPatterns smell"
+   "evidence": "Fragile Test (refs/xunit-test-smells.txt)",
+   "why": "named xUnit test smell"
   },
   {
-   "name": "Database-as-IPC",
+   "name": "Obscure Test",
    "aliases": [],
-   "judge": "race",
-   "evidence": "Wikipedia: Database-as-IPC",
-   "why": "named database smell"
+   "judge": "heisenbug",
+   "evidence": "Obscure Test (refs/xunit-test-smells.txt)",
+   "why": "named xUnit test smell"
   },
   {
-   "name": "Error Hiding",
+   "name": "Test Code Duplication",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Test Code Duplication (refs/xunit-test-smells.txt)",
+   "why": "named xUnit test smell, distinct from Duplicated Code"
+  },
+  {
+   "name": "Buggy Tests",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Buggy Tests (refs/xunit-test-smells.txt)",
+   "why": "named xUnit Test Patterns smell"
+  },
+  {
+   "name": "Developers Not Writing Tests",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Developers Not Writing Tests (refs/xunit-test-smells.txt)",
+   "why": "named xUnit Test Patterns smell"
+  },
+  {
+   "name": "Frequent Debugging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Frequent Debugging (refs/xunit-test-smells.txt)",
+   "why": "named xUnit Test Patterns smell"
+  },
+  {
+   "name": "Hard-to-Test Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hard-to-Test Code (refs/xunit-test-smells.txt)",
+   "why": "named xUnit Test Patterns smell"
+  },
+  {
+   "name": "Manual Intervention",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Manual Intervention (refs/xunit-test-smells.txt)",
+   "why": "named xUnit Test Patterns smell"
+  },
+  {
+   "name": "Slow Tests",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Slow Tests (refs/xunit-test-smells.txt)",
+   "why": "named xUnit Test Patterns smell"
+  },
+  {
+   "name": "Test Logic in Production",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Test Logic in Production (refs/xunit-test-smells.txt)",
+   "why": "named xUnit Test Patterns smell"
+  },
+  {
+   "name": "Analysis Paralysis",
    "aliases": [],
    "judge": "leak",
-   "evidence": "Wikipedia: Error hiding",
-   "why": "named anti-pattern"
+   "evidence": "Analysis paralysis (Wikipedia Category:Anti-patterns)",
+   "why": "named anti-pattern on the Wikipedia list"
   },
   {
-   "name": "Abstraction Inversion",
+   "name": "Base Class Depends on Subclass",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Wikipedia: Abstraction inversion",
-   "why": "named anti-pattern, deep cut"
+   "judge": "race",
+   "evidence": "base-class-depends-on-subclass (Luzkan/smells)",
+   "why": "named design smell from the Luzkan catalogue"
   },
   {
-   "name": "Continuous Obsolescence",
+   "name": "Binary Operator in Name",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Wikipedia: Continuous obsolescence",
-   "why": "named AntiPatterns smell, deep cut"
+   "evidence": "binary-operator-in-name (Luzkan/smells)",
+   "why": "named design smell from the Luzkan catalogue"
+  },
+  {
+   "name": "Boolean Blindness",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "boolean-blindness (Luzkan/smells)",
+   "why": "named smell that specialists use"
+  },
+  {
+   "name": "Conditional Complexity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conditional-complexity (Luzkan/smells)",
+   "why": "named smell from the Luzkan catalogue"
+  },
+  {
+   "name": "Dubious Abstraction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dubious-abstraction (Luzkan/smells)",
+   "why": "named design smell from the Luzkan catalogue"
+  },
+  {
+   "name": "Fallacious Comment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fallacious-comment (Luzkan/smells)",
+   "why": "named comment smell from the Luzkan catalogue"
+  },
+  {
+   "name": "Fallacious Method Name",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fallacious-method-name (Luzkan/smells)",
+   "why": "named naming smell from the Luzkan catalogue"
+  },
+  {
+   "name": "Hidden Dependencies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hidden-dependencies (Luzkan/smells)",
+   "why": "named design smell from the Luzkan catalogue"
+  },
+  {
+   "name": "Inappropriate Static",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "inappropriate-static (Luzkan/smells)",
+   "why": "named design smell from the Luzkan catalogue"
+  },
+  {
+   "name": "Inconsistent Names",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "inconsistent-names (Luzkan/smells)",
+   "why": "named naming smell from the Luzkan catalogue"
+  },
+  {
+   "name": "Indecent Exposure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "indecent-exposure (Luzkan/smells)",
+   "why": "named encapsulation smell from the Luzkan catalogue"
+  },
+  {
+   "name": "Insider Trading",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "insider-trading (Luzkan/smells)",
+   "why": "named coupling smell from the Luzkan catalogue"
+  },
+  {
+   "name": "Tramp Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tramp-data (Luzkan/smells)",
+   "why": "named data-passing smell from the Luzkan catalogue"
+  },
+  {
+   "name": "Type Embedded in Name",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "type-embedded-in-name (Luzkan/smells)",
+   "why": "named naming smell from the Luzkan catalogue"
+  },
+  {
+   "name": "Uncommunicative Name",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "uncommunicative-name (Luzkan/smells)",
+   "why": "named naming smell that many programmers recognise"
   }
- ],
- "womm_candidates": [
-  "Boat Anchor",
-  "Yo-yo Problem",
-  "Lava Flow"
- ],
- "bitflip_candidates": [
-  "Inner-platform Effect",
-  "Abstraction Inversion",
-  "Mock Trainwreck"
  ]
 }

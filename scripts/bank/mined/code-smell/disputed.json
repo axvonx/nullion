@@ -1,31 +1,193 @@
 [
  {
-  "name": "Flag Argument",
+  "name": "Analysis Paralysis",
   "a": {
-   "name": "Flag Argument",
+   "name": "Analysis Paralysis",
    "aliases": [],
    "judge": "leak",
-   "evidence": "flag-argument",
-   "why": "named smell in Clean Code tradition"
+   "evidence": "Analysis paralysis (Wikipedia Category:Anti-patterns)",
+   "why": "named anti-pattern on the Wikipedia list"
   },
   "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Boat Anchor",
+  "name": "Conditional Complexity",
   "a": {
-   "name": "Boat Anchor",
+   "name": "Conditional Complexity",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Wikipedia: Boat anchor (metaphor); Inbox: Boat anchor",
-   "why": "named anti-pattern, deep cut"
+   "evidence": "conditional-complexity (Luzkan/smells)",
+   "why": "named smell from the Luzkan catalogue"
   },
-  "b": {
-   "name": "Boat Anchor",
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Inconsistent Names",
+  "a": {
+   "name": "Inconsistent Names",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "inconsistent-names (Luzkan/smells)",
+   "why": "named naming smell from the Luzkan catalogue"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Uncommunicative Name",
+  "a": {
+   "name": "Uncommunicative Name",
    "aliases": [],
    "judge": "leak",
-   "evidence": "Boat anchor (metaphor)",
-   "why": "Named anti-pattern, unused-code metaphor"
+   "evidence": "uncommunicative-name (Luzkan/smells)",
+   "why": "named naming smell that many programmers recognise"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Combinatorial Explosion",
+  "a": null,
+  "b": {
+   "name": "Combinatorial Explosion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luzkan/smells: combinatorial-explosion",
+   "why": "Named catalogue smell"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Complicated Boolean Expression",
+  "a": null,
+  "b": {
+   "name": "Complicated Boolean Expression",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luzkan/smells: complicated-boolean-expression",
+   "why": "Named catalogue smell"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Complicated Regex Expression",
+  "a": null,
+  "b": {
+   "name": "Complicated Regex Expression",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luzkan/smells: complicated-regex-expression",
+   "why": "Named catalogue smell"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fate over Action",
+  "a": null,
+  "b": {
+   "name": "Fate over Action",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luzkan/smells: fate-over-action",
+   "why": "Named catalogue smell"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Imperative Loops",
+  "a": null,
+  "b": {
+   "name": "Imperative Loops",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luzkan/smells: imperative-loops",
+   "why": "Named catalogue smell"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Obscured Intent",
+  "a": null,
+  "b": {
+   "name": "Obscured Intent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luzkan/smells: obscured-intent",
+   "why": "Named catalogue smell"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Oddball Solution",
+  "a": null,
+  "b": {
+   "name": "Oddball Solution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luzkan/smells: oddball-solution",
+   "why": "Named catalogue smell"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Required Setup or Teardown Code",
+  "a": null,
+  "b": {
+   "name": "Required Setup or Teardown Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luzkan/smells: required-setup-or-teardown-code",
+   "why": "Named test-setup smell"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Status Variable",
+  "a": null,
+  "b": {
+   "name": "Status Variable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luzkan/smells: status-variable",
+   "why": "Named catalogue smell"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vertical Separation",
+  "a": null,
+  "b": {
+   "name": "Vertical Separation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luzkan/smells: vertical-separation",
+   "why": "Named catalogue smell"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "What Comment",
+  "a": null,
+  "b": {
+   "name": "What Comment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luzkan/smells: what-comment",
+   "why": "Named comment smell"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "High Test Maintenance Cost",
+  "a": null,
+  "b": {
+   "name": "High Test Maintenance Cost",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xunit-test-smells: High Test Maintenance Cost",
+   "why": "Named xUnit test smell"
   },
   "batch": "batch-00.txt"
  }

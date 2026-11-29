@@ -44,7 +44,7 @@
 | ode-solver | Name an ODE solver | data-graphics-algorithms | draft | 73 | 69 | 0 |
 | parsing-algorithm | Name a parsing algorithm | data-graphics-algorithms | draft | 39 | 35 | 0 |
 | physics-engine | Name a physics engine | data-graphics-algorithms | draft | 62 | 58 | 3 |
-| procedural-noise-function | Name a procedural noise function | data-graphics-algorithms | draft | 44 | 40 | 0 |
+| procedural-noise-function | Name a procedural noise function | data-graphics-algorithms | draft | 19 | 15 | 25 |
 | proof-system | Name a proof system | data-graphics-algorithms | draft | 83 | 80 | 0 |
 | pseudorandom-number-generator | Name a pseudorandom number generator | data-graphics-algorithms | draft | 76 | 73 | 0 |
 | quantum-algorithm | Name a quantum algorithm | data-graphics-algorithms | draft | 60 | 56 | 1 |
@@ -86,7 +86,7 @@
 | hypervisor | Name a hypervisor | hardware-security-history | draft | 61 | 58 | 0 |
 | instruction-set-architecture | Name an instruction set architecture | hardware-security-history | approved | 61 | 59 | 0 |
 | intel-microarchitecture | Name an Intel microarchitecture | hardware-security-history | draft | 65 | 61 | 0 |
-| interconnect-topology | Name an interconnect topology | hardware-security-history | draft | 70 | 66 | 0 |
+| interconnect-topology | Name an interconnect topology | hardware-security-history | draft | 28 | 24 | 42 |
 | key-derivation-function | Name a key derivation function | hardware-security-history | draft | 0 | 0 | 7 |
 | logic-gate | Name a logic gate | hardware-security-history | draft | 0 | 0 | 7 |
 | malware-family | Name a malware family | hardware-security-history | draft | 710 | 706 | 28 |
@@ -114,7 +114,7 @@
 | build-tool | Name a build tool | languages-tools | draft | 79 | 76 | 0 |
 | ci-service | Name a continuous integration service | languages-tools | draft | 61 | 58 | 1 |
 | code-formatter | Name a code formatter | languages-tools | draft | 142 | 138 | 10 |
-| code-smell | Name a code smell | languages-tools | draft | 76 | 72 | 0 |
+| code-smell | Name a code smell | languages-tools | draft | 91 | 87 | 20 |
 | compiler | Name a compiler | languages-tools | approved | 70 | 65 | 0 |
 | compiler-optimization | Name a compiler optimization | languages-tools | approved | 90 | 88 | 0 |
 | css-framework | Name a CSS framework | languages-tools | draft | 67 | 63 | 3 |

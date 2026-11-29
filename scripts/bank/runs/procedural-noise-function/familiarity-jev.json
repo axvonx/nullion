@@ -1,0 +1,62 @@
+{
+ "Perlin noise": {
+  "score": 4.67,
+  "confidence": 0.61
+ },
+ "fBm": {
+  "score": 2.52,
+  "confidence": 0.58
+ },
+ "cellular noise": {
+  "score": 2.16,
+  "confidence": 0.68
+ },
+ "OpenSimplex": {
+  "score": 2.3,
+  "confidence": 0.68
+ },
+ "Wavelet noise": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "turbulence": {
+  "score": 1.38,
+  "confidence": 0.68
+ },
+ "OpenSimplex2": {
+  "score": 1.47,
+  "confidence": 0.69
+ },
+ "Gradient noise": {
+  "score": 2.83,
+  "confidence": 0.45
+ },
+ "ridged multifractal": {
+  "score": 1.22,
+  "confidence": 0.75
+ },
+ "Diamond-square algorithm": {
+  "score": 1.85,
+  "confidence": 0.55
+ },
+ "ping-pong noise": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "billow noise": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "value cubic noise": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "OpenSimplex2S": {
+  "score": 0.95,
+  "confidence": 0.78
+ },
+ "Weierstrass–Mandelbrot function": {
+  "score": 0.39,
+  "confidence": 0.82
+ }
+}

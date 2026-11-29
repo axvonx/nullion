@@ -9,70 +9,52 @@
   },
   "harvest": {
    "status": "done",
-   "started": "2026-11-29T15:46:26+00:00",
+   "started": "2026-11-29T16:04:24+00:00",
    "seconds": 1,
-   "finished": "2026-11-29T15:46:26+00:00"
+   "finished": "2026-11-29T16:04:24+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-11-29T15:46:26+00:00",
-   "seconds": 47,
-   "finished": "2026-11-29T15:47:14+00:00"
+   "started": "2026-11-29T16:04:24+00:00",
+   "seconds": 48,
+   "finished": "2026-11-29T16:05:13+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-11-29T15:47:14+00:00",
+   "started": "2026-11-29T16:05:13+00:00",
    "seconds": 0,
-   "finished": "2026-11-29T15:47:14+00:00"
+   "finished": "2026-11-29T16:05:13+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-11-29T15:47:14+00:00",
-   "seconds": 8,
-   "finished": "2026-11-29T15:47:22+00:00"
+   "started": "2026-11-29T16:05:13+00:00",
+   "seconds": 24,
+   "finished": "2026-11-29T16:05:37+00:00"
   },
   "merge": {
    "status": "done",
-   "started": "2026-11-29T15:47:22+00:00",
-   "seconds": 6,
-   "finished": "2026-11-29T15:47:28+00:00"
+   "started": "2026-11-29T16:05:37+00:00",
+   "seconds": 2,
+   "finished": "2026-11-29T16:05:39+00:00"
   },
   "obvious": {
    "status": "done",
-   "started": "2026-11-29T15:47:28+00:00",
-   "seconds": 9,
-   "finished": "2026-11-29T15:47:37+00:00"
+   "started": "2026-11-29T16:05:39+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T16:05:39+00:00"
   },
   "recall": {
-   "status": "done",
-   "started": "2026-11-29T15:50:56+00:00",
-   "seconds": 3,
-   "finished": "2026-11-29T15:50:59+00:00"
-  },
-  "dupes": {
-   "status": "done",
-   "started": "2026-11-29T15:50:59+00:00",
-   "seconds": 0,
-   "finished": "2026-11-29T15:50:59+00:00"
-  },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T15:50:59+00:00",
-   "seconds": 16,
-   "finished": "2026-11-29T15:51:15+00:00"
-  },
-  "precision": {
    "status": "failed",
-   "started": "2026-11-29T15:51:15+00:00",
-   "seconds": 46,
-   "error": "GATE FAILED: precision: precision 70% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py code-smell` exited 1: code-smell: below 90%; fix the source plan or the filter before approving"
+   "started": "2026-11-29T16:05:45+00:00",
+   "seconds": 3,
+   "error": "GATE FAILED: head recall: 39/59 real probe answers playable (66%); 20 Inbox-only, 0 added to the Inbox; misses: Data Class, Comments as Deodorant, Inappropriate Intimacy, Eager Test, Mystery Guest, Spaghetti Query, General Fixture, Sensitive Equality, Naive Trees, Index Shotgun, Fear of the Unknown, Ambiguous Groups ... (design/recall/code-smell-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
    "level": "pass",
-   "detail": "pass A kept 45, pass B kept 44 of 90 harvested lines"
+   "detail": "pass A kept 30, pass B kept 38 of 106 harvested lines"
   },
   "obvious coverage": {
    "stage": "obvious",
@@ -81,51 +63,28 @@
   },
   "head recall": {
    "stage": "recall",
-   "level": "pass",
-   "detail": "59/59 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/code-smell-probe.md)"
-  },
-  "duplicates": {
-   "stage": "dupes",
-   "level": "pass",
-   "detail": "0 likely duplicate pairs"
-  },
-  "link coverage": {
-   "stage": "links",
-   "level": "warn",
-   "detail": "11/76 answers have a verified link (14%); prompt link yes"
-  },
-  "precision": {
-   "stage": "precision",
    "level": "fail",
-   "detail": "precision 70% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py code-smell` exited 1: code-smell: below 90%; fix the source plan or the filter before approving"
+   "detail": "39/59 real probe answers playable (66%); 20 Inbox-only, 0 added to the Inbox; misses: Data Class, Comments as Deodorant, Inappropriate Intimacy, Eager Test, Mystery Guest, Spaghetti Query, General Fixture, Sensitive Equality, Naive Trees, Index Shotgun, Fear of the Unknown, Ambiguous Groups ... (design/recall/code-smell-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
   }
  },
  "warnings": [
   {
    "stage": "plan",
    "text": "scripts/bank/plans/code-smell.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
-  },
-  {
-   "stage": "merge",
-   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Database-as-IPC; Boat Anchor, Yo-yo Problem, Poltergeist): the owner vets them"
-  },
-  {
-   "stage": "obvious",
-   "text": "scripts/bank/obvious-draft/code-smell.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
   }
  ],
  "plan_origin": "llm-drafted",
  "harvest": {
   "batches": 1,
-  "lines": 90,
-  "summary": "code-smell: 88 mined lines from 2 sources -> 1 batches in scripts/bank/mined/code-smell"
+  "lines": 106,
+  "summary": "code-smell: 103 mined lines from 3 sources -> 1 batches in scripts/bank/mined/code-smell"
  },
  "filter": [
-  "batch-00.a: 45 kept",
-  "batch-00.b: 44 kept"
+  "batch-00.a: 30 kept",
+  "batch-00.b: 38 kept"
  ],
- "compare": "code-smell: 43 agreed, 2 disputed (4%) across 1 batches",
- "escalate": "2 disputes -> 2 kept (0 low-confidence -> Inbox), 0 dropped",
+ "compare": "code-smell: 26 agreed, 16 disputed (38%) across 1 batches",
+ "escalate": "16 disputes -> 16 kept (15 low-confidence -> Inbox), 0 dropped",
  "pins": {
   "bitflip": "Database-as-IPC",
   "womm": [
@@ -134,13 +93,13 @@
    "Poltergeist"
   ]
  },
- "merge": "45 tiered answers, 0 in the Inbox",
- "obvious_origin": "llm-drafted",
- "obvious": "code-smell: 14 aliases, 3 new answers, 0 promoted from the Inbox",
+ "merge": "47 tiered answers, 64 in the Inbox",
+ "obvious_origin": "existing",
+ "obvious": "code-smell: 0 aliases, 3 new answers, 3 promoted from the Inbox",
  "recall": {
-  "playable": 59,
+  "playable": 39,
   "real": 59,
-  "inbox_only": 0,
+  "inbox_only": 20,
   "added": 0,
   "not_members": 1,
   "report": "design/recall/code-smell-probe.md"

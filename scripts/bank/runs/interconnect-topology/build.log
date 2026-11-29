@@ -69,3 +69,22 @@ interconnect-topology: 44 promoted
 [interconnect-topology] precision: running...
 
 PIPELINE FAILED: GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py interconnect-topology` exited 1: interconnect-topology: below 90%; fix the source plan or the filter before approving
+
+== pipeline interconnect-topology: scripts/bank/pipeline.py interconnect-topology
+[interconnect-topology] plan: done (skipped)
+[interconnect-topology] harvest: done (skipped)
+[interconnect-topology] filter: done (skipped)
+[interconnect-topology] compare: done (skipped)
+[interconnect-topology] escalate: done (skipped)
+[interconnect-topology] merge: done (skipped)
+[interconnect-topology] obvious: done (skipped)
+[interconnect-topology] recall: done (skipped)
+[interconnect-topology] dupes: done (skipped)
+[interconnect-topology] links: done (skipped)
+[interconnect-topology] precision: running...
+[interconnect-topology] precision: done in 25s
+[interconnect-topology] report: running...
+[interconnect-topology] report: done in 0s
+[interconnect-topology] COMPLETE (still status: draft). Report: bank/reports/interconnect-topology.md
+[interconnect-topology] NEEDS A LOOK: link coverage: 25/70 answers have a verified link (36%); prompt link yes
+[interconnect-topology] NEEDS A LOOK: scripts/bank/plans/interconnect-topology.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)

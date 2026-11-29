@@ -8,9 +8,17 @@ Each `- name | alias (suggested: <tier>)` line in `## Inbox` moves to the end of
 Inbox, and the run says why, when:
   - it suggests Bit Flip or Works on my machine (those are hand-picked, never auto);
   - it has no suggested tier;
-  - any of its names is already a name or alias elsewhere in the file (a duplicate key is a load error: merge by hand).
+  - any of its names is already a name or alias elsewhere in the file (a duplicate key is a load error: merge by hand);
+  - no source names it (pipeline.sourced: a harvested line of the category, or a Wikipedia article in the plan's
+    categories). Recall-probe answers are written from memory, and promoting unsourced ones failed the evidence-based
+    precision check (code-smell 70%, 2026-11-29); they stay for the owner. --any-source skips this rule.
 Prints what moved and what stayed, then regenerates bank/index.md. Never deletes a line.
+
+  --demote <id>...   the reverse, for categories promoted before the source rule: an (auto) tier line that the
+                     filter never kept (not in mined/<id>/final.json) and no source names goes back to the Inbox as
+                     (suggested: <its tier>). Confirmed lines never move.
 """
+import json
 import pathlib
 import re
 import subprocess
@@ -20,6 +28,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]  (norm = the game's normalize)
+import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]  (sourced)
 
 HEADINGS = {"off-by-one": "Off-by-one", "npe": "Null pointer exception", "leak": "Memory leak",
             "race": "Race condition", "heisenbug": "Heisenbug"}
@@ -28,7 +37,7 @@ ORDER = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory 
 SUGGESTED = re.compile(r"^- (.*?)\s+\(suggested: ([a-z-]+)\)$")
 
 
-def promote(path: pathlib.Path, dry: bool) -> tuple[int, list[str]]:
+def promote(path: pathlib.Path, dry: bool, any_source: bool = False) -> tuple[int, list[str]]:
     lines = path.read_text().split("\n")
     inbox_at = lines.index("## Inbox") if "## Inbox" in lines else None
     if inbox_at is None:
@@ -57,6 +66,11 @@ def promote(path: pathlib.Path, dry: bool) -> tuple[int, list[str]]:
             kept.append(line)
             notes.append(f"stays (already in the bank as {sorted(clash)}: merge by hand): {line}")
             continue
+        names = [x.strip() for x in body.split("|") if x.strip()]
+        if not any_source and not pipeline.sourced(path.stem, names):
+            kept.append(line)
+            notes.append(f"stays (no source names it): {line}")
+            continue
         taken |= keys
         moved.setdefault(HEADINGS[tier], []).append(f"- {body} (auto)")
     if not moved:
@@ -82,9 +96,41 @@ def promote(path: pathlib.Path, dry: bool) -> tuple[int, list[str]]:
     return sum(map(len, moved.values())), notes
 
 
+AUTO = re.compile(r"^- (.*?)\s+\(auto\)$")
+TIER_KEY = {v: k for k, v in HEADINGS.items()}
+
+
+def demote(path: pathlib.Path, dry: bool) -> tuple[int, list[str]]:
+    cid = path.stem
+    final = REPO / "scripts" / "bank" / "mined" / cid / "final.json"
+    if not final.exists():
+        raise SystemExit(f"{cid}: no {final.relative_to(REPO)}: cannot tell promoted lines from filter-kept ones")
+    filtered = {misses.norm(n) for e in json.loads(final.read_text()).get(cid, []) for n in [e["name"], *e.get("aliases", [])]}
+    lines = path.read_text().split("\n")
+    out, back, section = [], [], None
+    for line in lines:
+        if line.startswith("## "):
+            section = line[3:]
+        m = AUTO.match(line)
+        if m and section in TIER_KEY:
+            names = [x.strip() for x in m.group(1).split("|") if x.strip()]
+            if not {misses.norm(n) for n in names} & filtered and not pipeline.sourced(cid, names):
+                back.append(f"- {m.group(1)} (suggested: {TIER_KEY[section]})")
+                continue
+        out.append(line)
+    if not back:
+        return 0, []
+    text = "\n".join(out).rstrip("\n") + "\n"
+    text = text + ("" if "\n## Inbox\n" in "\n" + text else "\n## Inbox\n") + "\n".join(back) + "\n"
+    if not dry:
+        path.write_text(text)
+    return len(back), [f"back to the Inbox (no source names it): {b}" for b in back]
+
+
 def main() -> None:
-    args = [a for a in sys.argv[1:] if a != "--dry-run"]
+    args = [a for a in sys.argv[1:] if a not in ("--dry-run", "--any-source", "--demote")]
     dry = "--dry-run" in sys.argv
+    any_source, do_demote = "--any-source" in sys.argv, "--demote" in sys.argv
     if args == ["--approved"]:
         ids = [p.stem for p in sorted((REPO / "bank").glob("*/*.md"))
                if p.parent.name != "reports" and re.search(r"· status: approved\b", p.read_text())]
@@ -94,13 +140,14 @@ def main() -> None:
         raise SystemExit(__doc__)
     total = 0
     for cid in ids:
-        n, notes = promote(misses.bank_file(cid), dry)
+        f = misses.bank_file(cid)
+        n, notes = demote(f, dry) if do_demote else promote(f, dry, any_source)
         total += n
         if n or notes:
-            print(f"{cid}: {n} promoted")
+            print(f"{cid}: {n} {'demoted' if do_demote else 'promoted'}")
             for x in notes:
                 print(f"  {x}")
-    print(f"{total} Inbox lines promoted{' (dry run: nothing written)' if dry else ''}")
+    print(f"{total} lines {'demoted' if do_demote else 'promoted'}{' (dry run: nothing written)' if dry else ''}")
     if not dry and total:
         subprocess.run(["npm", "run", "-s", "bank:index"], cwd=REPO, check=True, capture_output=True)
 

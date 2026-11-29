@@ -83,3 +83,52 @@ code-smell: 28 promoted
 [code-smell] precision: running...
 
 PIPELINE FAILED: GATE FAILED: precision: precision 70% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py code-smell` exited 1: code-smell: below 90%; fix the source plan or the filter before approving
+
+== pipeline code-smell: scripts/bank/pipeline.py code-smell
+[code-smell] plan: done (skipped)
+[code-smell] harvest: done (skipped)
+[code-smell] filter: done (skipped)
+[code-smell] compare: done (skipped)
+[code-smell] escalate: done (skipped)
+[code-smell] merge: done (skipped)
+[code-smell] obvious: done (skipped)
+[code-smell] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 33/59 real probe answers playable (56%); 26 Inbox-only, 0 added to the Inbox; misses: Data Class, Comments as Deodorant, Inappropriate Intimacy, Assertion Roulette, Eager Test, Mystery Guest, Spaghetti Query, General Fixture, Conditional Test Logic, Obscure Test, Erratic Test, Fragile Test ... (design/recall/code-smell-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! code-smell: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox code-smell: scripts/bank/promote-inbox.py code-smell
+code-smell: 41 promoted
+  stays (no source names it): - Reinvent the Wheel (suggested: npe)
+  stays (no source names it): - Hard Code (suggested: npe)
+  stays (no source names it): - Data Class (suggested: leak)
+  stays (no source names it): - Inappropriate Intimacy (suggested: leak)
+  stays (no source names it): - Ravioli Code (suggested: leak)
+  stays (no source names it): - Lasagna Code (suggested: leak)
+  stays (no source names it): - Spaghetti Query (suggested: race)
+  stays (no source names it): - Comments as Deodorant (suggested: heisenbug)
+  stays (no source names it): - Eager Test (suggested: heisenbug)
+  stays (no source names it): - Mystery Guest (suggested: heisenbug)
+  stays (no source names it): - General Fixture (suggested: heisenbug)
+  stays (no source names it): - Sensitive Equality (suggested: heisenbug)
+  stays (no source names it): - Naive Trees (suggested: heisenbug)
+  stays (no source names it): - Index Shotgun (suggested: heisenbug)
+  stays (no source names it): - Fear of the Unknown (suggested: heisenbug)
+  stays (no source names it): - Ambiguous Groups (suggested: heisenbug)
+  stays (no source names it): - Implicit Columns (suggested: heisenbug)
+  stays (no source names it): - Metadata Tribbles (suggested: heisenbug)
+  stays (no source names it): - Jaywalking (suggested: heisenbug)
+  stays (no source names it): - Input Kluge (suggested: heisenbug)
+41 lines promoted
+
+== pipeline code-smell (from recall): scripts/bank/pipeline.py code-smell --from recall
+[code-smell] plan: done (skipped)
+[code-smell] harvest: done (skipped)
+[code-smell] filter: done (skipped)
+[code-smell] compare: done (skipped)
+[code-smell] escalate: done (skipped)
+[code-smell] merge: done (skipped)
+[code-smell] obvious: done (skipped)
+[code-smell] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 39/59 real probe answers playable (66%); 20 Inbox-only, 0 added to the Inbox; misses: Data Class, Comments as Deodorant, Inappropriate Intimacy, Eager Test, Mystery Guest, Spaghetti Query, General Fixture, Sensitive Equality, Naive Trees, Index Shotgun, Fear of the Unknown, Ambiguous Groups ... (design/recall/code-smell-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall

@@ -25,3 +25,12 @@ stderr: usage: 2785 in, 241 out
 --- haiku call, 3s, exit 0, prompt 4081 chars, stdout 198 chars
 [{"guess": "Jumble", "member": false, "name": "Jumble", "tier": null, "why": "I don't know of Jumble as a named code smell in Fowler and Beck, the AntiPatterns books, or any published smell list."}]
 stderr: usage: 2785 in, 309 out
+--- haiku call, 3s, exit 0, prompt 4081 chars, stdout 184 chars
+[{"guess": "Jumble", "member": false, "name": "Jumble", "tier": null, "why": "Not a named code smell in Fowler and Beck's catalogue, the AntiPatterns books, or any known smell list."}]
+stderr: usage: 2785 in, 266 out
+--- haiku call, 3s, exit 0, prompt 4081 chars, stdout 227 chars
+[{"guess": "Jumble", "member": false, "name": "Jumble", "tier": null, "why": "Not a named code smell in Fowler and Beck's catalogue, the AntiPatterns books, the Wikipedia list, or common folk usage; it is a word-puzzle game."}]
+stderr: usage: 2785 in, 254 out
+--- haiku call, 3s, exit 0, prompt 4081 chars, stdout 207 chars
+[{"guess": "Jumble", "member": false, "name": "Jumble", "tier": null, "why": "Not a named code smell in Fowler and Beck's catalogue, the AntiPatterns books, the Wikipedia list, or common programmer usage."}]
+stderr: usage: 2785 in, 245 out

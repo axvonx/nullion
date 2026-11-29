@@ -1033,18 +1033,56 @@ def _norm(text: str) -> set[str]:
     return {" " + " ".join(re.findall(r"[a-z0-9]+", t.lower())) + " " for t in (text, split)} - {"  "}
 
 
-def precision_evidence(run: Run, sample: list[dict]) -> dict[str, list[str]]:
-    """Per sampled answer: the harvest source lines that name it (with their source heading) and the Wikipedia article
-    of that title, so the reviewer judges existence from evidence instead of memory (it rejected real obscure answers,
-    fizsh, Penquin, AssertOSRelease, as "can't confirm")."""
+def source_lines(mined: pathlib.Path) -> list[tuple[str, str]]:
+    """(source heading, line) for every harvested line of a category."""
     lines: list[tuple[str, str]] = []
-    for f in sorted(run.mined.glob("batch-[0-9][0-9].txt")):
+    for f in sorted(mined.glob("batch-[0-9][0-9].txt")):
         head = "?"
         for line in f.read_text().splitlines():
             if line.startswith("## source:"):
                 head = line.removeprefix("## source:").strip()
             elif line.strip():
                 lines.append((head, line.strip()))
+    return lines
+
+
+def source_hits(lines: list[tuple[str, str]], names: list[str], limit: int = 2) -> list[str]:
+    """Harvested lines naming any of `names`. Compared normalized: sources are file, package and symbol names
+    (physical_hash_join.cpp, HashJoinExec, Windows_Trojan_Amadey.yar, app-shells/fizsh) that the filter turned into
+    plain names ("hash join")."""
+    keys = set().union(*(_norm(x) for x in names))
+    hits = []
+    for h, l in lines:
+        if len(hits) < limit and any(k in nl for k in keys for nl in _norm(l)):
+            hits.append(f"source line ({h[:80]}): {l[:160]}")
+    return hits
+
+
+def sourced(cid: str, names: list[str], _cache: dict = {}) -> str | None:
+    """Evidence that a source names this answer, or None: a harvested line of the category, or a Wikipedia article of
+    that title inside one of the plan's own Wikipedia categories (a bare same-titled article can be a namesake:
+    Jaywalking). Recall promotion requires it, so memory-written probe answers stay in the Inbox."""
+    if cid not in _cache:
+        plan_f = PLANS / f"{cid}.json"
+        wiki = json.loads(plan_f.read_text()).get("wiki", []) if plan_f.exists() else []
+        members = {m for c in wiki for m in wikilocal.members(c)[0]}
+        _cache[cid] = (source_lines(REPO / "scripts" / "bank" / "mined" / cid), members)
+    lines, members = _cache[cid]
+    hits = source_hits(lines, names, 1)
+    if hits:
+        return hits[0]
+    for n in names:
+        t = wikilocal.resolve(n)
+        if t and t in members:
+            return f"Wikipedia article {t} (in the plan's categories)"
+    return None
+
+
+def precision_evidence(run: Run, sample: list[dict]) -> dict[str, list[str]]:
+    """Per sampled answer: the harvest source lines that name it (with their source heading) and the Wikipedia article
+    of that title, so the reviewer judges existence from evidence instead of memory (it rejected real obscure answers,
+    fizsh, Penquin, AssertOSRelease, as "can't confirm")."""
+    lines = source_lines(run.mined)
     said: dict[str, set[str]] = {}  # what the filter passes quoted as evidence, by lowercased name
     for f in sorted(run.mined.glob("batch-[0-9][0-9].[ab]-candidates.json")):
         for c in json.loads(f.read_text()).get(run.cid, []):
@@ -1053,13 +1091,7 @@ def precision_evidence(run: Run, sample: list[dict]) -> dict[str, list[str]]:
     out = {}
     for s in sample:
         names = [s["name"], *s["aliases"]]
-        # Compared normalized: sources are file, package and symbol names (physical_hash_join.cpp, HashJoinExec,
-        # Windows_Trojan_Amadey.yar, app-shells/fizsh) that the filter turned into plain names ("hash join").
-        keys = set().union(*(_norm(x) for x in names))
-        hits = []
-        for h, l in lines:
-            if len(hits) < 2 and any(k in nl for k in keys for nl in _norm(l)):
-                hits.append(f"source line ({h[:80]}): {l[:160]}")
+        hits = source_hits(lines, names)
         for n in names:
             t = wikilocal.resolve(n)
             if t:

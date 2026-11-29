@@ -1,14 +1,37 @@
 # Head-recall probe: code-smell (Name a code smell)
 
-59 of 59 real probe answers are playable (100%); 0 only in the Inbox; 0 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
+39 of 59 real probe answers are playable (66%); 20 only in the Inbox; 0 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
 
 ## Misses by sub-kind
-- Folk and anti-pattern smells: Jumble
+- Couplers: Inappropriate Intimacy
+- Dispensables: Data Class, Comments as Deodorant
+- Domain smells: Eager Test, Mystery Guest, Spaghetti Query, General Fixture, Sensitive Equality, Naive Trees, Index Shotgun, Fear of the Unknown, Ambiguous Groups, Implicit Columns, Metadata Tribbles, Jaywalking
+- Folk and anti-pattern smells: Input Kluge, Ravioli Code, Lasagna Code, Reinvent the Wheel, Hard Code, Jumble
 
 ## Inbox only (rejected in play until promoted)
+- Data Class
+- Comments as Deodorant
+- Inappropriate Intimacy
+- Eager Test
+- Mystery Guest
+- Spaghetti Query
+- General Fixture
+- Sensitive Equality
+- Naive Trees
+- Index Shotgun
+- Fear of the Unknown
+- Ambiguous Groups
+- Implicit Columns
+- Metadata Tribbles
+- Jaywalking
+- Input Kluge
+- Ravioli Code
+- Lasagna Code
+- Reinvent the Wheel
+- Hard Code
 
 ## Judged
-- Jumble (×1): not an answer: I don't know of Jumble as a named code smell in Fowler and Beck, the AntiPatterns books, or any published smell list.
+- Jumble (×1): not an answer: Not a named code smell in Fowler and Beck's catalogue, the AntiPatterns books, the Wikipedia list, or common programmer usage.
 
 ## Covered
 - Long Method
@@ -25,13 +48,10 @@
 - Parallel Inheritance Hierarchies
 - Duplicated Code
 - Dead Code
-- Data Class
 - Lazy Class
 - Speculative Generality
-- Comments as Deodorant
 - Feature Envy
 - Message Chains
-- Inappropriate Intimacy
 - Middle Man
 - Incomplete Library Class
 - Spaghetti Code
@@ -43,30 +63,13 @@
 - Action at a Distance
 - Yo-yo Problem
 - Assertion Roulette
-- Eager Test
-- Mystery Guest
-- Spaghetti Query
-- General Fixture
 - Conditional Test Logic
 - Obscure Test
 - Erratic Test
 - Fragile Test
 - Test Code Duplication
-- Sensitive Equality
-- Naive Trees
-- Index Shotgun
-- Fear of the Unknown
-- Ambiguous Groups
-- Implicit Columns
-- Metadata Tribbles
-- Jaywalking
 - Poltergeist
 - Big Ball of Mud
-- Input Kluge
 - Continuous Obsolescence
-- Ravioli Code
-- Lasagna Code
 - Anemic Domain Model
 - Inner-Platform Effect
-- Reinvent the Wheel
-- Hard Code

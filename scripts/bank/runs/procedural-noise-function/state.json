@@ -44,28 +44,10 @@
    "finished": "2026-11-29T15:54:16+00:00"
   },
   "recall": {
-   "status": "done",
-   "started": "2026-11-29T15:54:52+00:00",
-   "seconds": 6,
-   "finished": "2026-11-29T15:54:58+00:00"
-  },
-  "dupes": {
-   "status": "done",
-   "started": "2026-11-29T15:54:58+00:00",
-   "seconds": 0,
-   "finished": "2026-11-29T15:54:58+00:00"
-  },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T15:54:58+00:00",
-   "seconds": 13,
-   "finished": "2026-11-29T15:55:11+00:00"
-  },
-  "precision": {
    "status": "failed",
-   "started": "2026-11-29T15:55:11+00:00",
-   "seconds": 35,
-   "error": "GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py procedural-noise-function` exited 1: procedural-noise-function: below 90%; fix the source plan or the filter before approving"
+   "started": "2026-11-29T16:07:08+00:00",
+   "seconds": 5,
+   "error": "GATE FAILED: head recall: 17/42 real probe answers playable (40%); 25 Inbox-only, 0 added to the Inbox; misses: Domain warping, Gabor noise, Worley F1 noise, Worley F2 noise, Worley F2-F1 noise, Spot noise, Sparse convolution noise, Hybrid multifractal, Jenkins hash noise, PCG hash noise, Permutation-table hash noise, Curl noise ... (design/recall/procedural-noise-function-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
   }
  },
  "gates": {
@@ -81,23 +63,8 @@
   },
   "head recall": {
    "stage": "recall",
-   "level": "pass",
-   "detail": "42/42 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses: Smooth value noise (design/recall/procedural-noise-function-probe.md)"
-  },
-  "duplicates": {
-   "stage": "dupes",
-   "level": "warn",
-   "detail": "1 likely duplicate pairs: 'OpenSimplex2S' duplicates 'OpenSimplex2'"
-  },
-  "link coverage": {
-   "stage": "links",
-   "level": "warn",
-   "detail": "19/44 answers have a verified link (43%); prompt link yes"
-  },
-  "precision": {
-   "stage": "precision",
    "level": "fail",
-   "detail": "precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py procedural-noise-function` exited 1: procedural-noise-function: below 90%; fix the source plan or the filter before approving"
+   "detail": "17/42 real probe answers playable (40%); 25 Inbox-only, 0 added to the Inbox; misses: Domain warping, Gabor noise, Worley F1 noise, Worley F2 noise, Worley F2-F1 noise, Spot noise, Sparse convolution noise, Hybrid multifractal, Jenkins hash noise, PCG hash noise, Permutation-table hash noise, Curl noise ... (design/recall/procedural-noise-function-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
   }
  },
  "warnings": [
@@ -134,9 +101,9 @@
  "obvious_origin": "existing",
  "obvious": "procedural-noise-function: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "recall": {
-  "playable": 42,
+  "playable": 17,
   "real": 42,
-  "inbox_only": 0,
+  "inbox_only": 25,
   "added": 0,
   "not_members": 1,
   "report": "design/recall/procedural-noise-function-probe.md"
@@ -148,5 +115,6 @@
   "19/44 answers linked across 1 categories",
   "dropped as broken: {'wikipedia disambiguation': 1}",
   "4 links on other hosts left out → design/links/review.txt"
- ]
+ ],
+ "report": "bank/reports/procedural-noise-function.md"
 }

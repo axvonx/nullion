@@ -175,15 +175,71 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## procedural-noise-function
+_Name a procedural noise function_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 14 |
+| harvest | done | 1 |
+| filter | done | 17 |
+| compare | done | 0 |
+| escalate | done | 0 |
+| merge | done | 1 |
+| obvious | done | 0 |
+| recall | done | 6 |
+| dupes | done | 0 |
+| links | done | 13 |
+| precision | failed | 35 |
+| report | pending |  |
+
 ## Precision sample
 
-16/20 sampled answers are members (80%); 15/20 also have an acceptable tier. Not members: Simplex noise (Gustavson) (Gustavson's GLSL port of simplex noise is a shader port/implementation (out of scope); it duplicates the Simplex noise entry, which is off-by-one, not race.), Inigo Quilez derivative noise (Author-attributed variant of gradient noise with no source line or article; unsure it is a named kind rather than an author's technique write-up. Heisenbug is plausible for IQ-specific material.), Worley noise (F1) (F1 is a distance-mode parameter of Worley noise (scope names Worley noise with F1/F2/F2-F1 distances as one kind), so it duplicates Worley noise. Off-by-one is the right tier for Worley, not NPE.), Worley noise (F2-F1) (F2-F1 is a distance-mode variant of Worley noise (one kind in scope), so it duplicates Worley noise. Race is not the right tier for Worley.).
+15/15 sampled answers are members (100%); 14/15 also have an acceptable tier. Not members: none.
+
+## procedural-noise-function
+_Name a procedural noise function_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 14 |
+| harvest | done | 1 |
+| filter | done | 17 |
+| compare | done | 0 |
+| escalate | done | 0 |
+| merge | done | 1 |
+| obvious | done | 0 |
+| recall | done | 6 |
+| dupes | done | 0 |
+| links | done | 13 |
+| precision | done | 26 |
+| report | running |  |
 
 ## Pipeline report
 
-Generated 2026-11-29 15:55 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+Generated 2026-11-29 16:07 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
-**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py procedural-noise-function` exited 1: procedural-noise-function: below 90%; fix the source plan or the filter before approving**
+**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: 17/42 real probe answers playable (40%); 25 Inbox-only, 0 added to the Inbox; misses: Domain warping, Gabor noise, Worley F1 noise, Worley F2 noise, Worley F2-F1 noise, Spot noise, Sparse convolution noise, Hybrid multifractal, Jenkins hash noise, PCG hash noise, Permutatio**
 
 Needs a human look:
 - scripts/bank/plans/procedural-noise-function.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -195,26 +251,23 @@ Needs a human look:
 |---|---|---|
 | filter kept | WARN | pass A kept 0, pass B kept 0 of 79 harvested lines: nothing new beyond the 19 answers already in the bank |
 | obvious coverage | PASS | 6/6 obvious answers accepted |
-| head recall | PASS | 42/42 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses: Smooth value noise (design/recall/procedural-noise-function-probe.md) |
-| duplicates | WARN | 1 likely duplicate pairs: 'OpenSimplex2S' duplicates 'OpenSimplex2' |
-| link coverage | WARN | 19/44 answers have a verified link (43%); prompt link yes |
-| precision | FAIL | precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py procedural-noise-function` exited 1: procedural-noise-function: below 90%; fix the source plan or the filter before approving |
-| answer count | PASS | 44 tiered answers (roadmap admission test: at least 40) |
+| head recall | FAIL | 17/42 real probe answers playable (40%); 25 Inbox-only, 0 added to the Inbox; misses: Domain warping, Gabor noise, Worley F1 noise, Worley F2 noise, Worley F2-F1 noise, Spot noise, Sparse convolution noise, Hybrid multifractal, Jenkins hash noise, PCG hash noise, Permutation-table hash noise, Curl noise ... (design/recall/procedural-noise-function-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
+| answer count | WARN | 19 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 3 | 3 |
+| Off-by-one | 1 | 1 |
 | Works on my machine | 3 | 0 |
-| Null pointer exception | 7 | 7 |
-| Memory leak | 6 | 6 |
-| Race condition | 11 | 11 |
-| Heisenbug | 13 | 13 |
+| Null pointer exception | 4 | 4 |
+| Memory leak | 0 | 0 |
+| Race condition | 0 | 0 |
+| Heisenbug | 10 | 10 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 0.
+Inbox (never accepted in play): 25.
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -243,8 +296,8 @@ Bit Flip:
 | escalate | done | 0 |
 | merge | done | 1 |
 | obvious | done | 0 |
-| recall | done | 6 |
-| dupes | done | 0 |
-| links | done | 13 |
-| precision | failed | 35 |
+| recall | failed | 5 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
 | report | pending |  |

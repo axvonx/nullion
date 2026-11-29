@@ -10,3 +10,6 @@ stderr: usage: 2759 in, 724 out
 --- haiku call, 6s, exit 0, prompt 4050 chars, stdout 426 chars
 [{"guess": "Smooth value noise", "member": true, "name": "Value noise", "tier": "off-by-one", "why": "Lattice value noise with smooth interpolation is a named noise family in the scope's In list."}, {"guess": "Multifractal noise", "member": false, "name": "Multifractal noise", "tier": "", "why": "It is a generic class name rather than a specific named noise algorithm; the named instances are ridged multifractal and fBm."}]
 stderr: usage: 2759 in, 784 out
+--- haiku call, 5s, exit 0, prompt 4050 chars, stdout 470 chars
+[{"guess": "Smooth value noise", "member": true, "name": "Value noise", "tier": "npe", "why": "Lattice value noise with smooth interpolation is an explicitly listed value-noise family in the scope."}, {"guess": "Multifractal noise", "member": false, "name": "Multifractal noise", "tier": null, "why": "Not a single named procedural noise function; the scope names ridged multifractal and fBm, and 'multifractal' alone is a general term closer to stochastic processes."}]
+stderr: usage: 2759 in, 831 out

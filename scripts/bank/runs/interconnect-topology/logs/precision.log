@@ -8,3 +8,12 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 interconnect-topology: precision 85% (17/20), tier ok 13/20
 interconnect-topology: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py interconnect-topology sample  [0s, exit 0]
+interconnect-topology: sampled 20 of 24 unconfirmed answers -> scripts/bank/mined/interconnect-topology/sample.json
+
+--- haiku call, 25s, exit 0, prompt 10892 chars, stdout 3555 chars
+egory:Network topology. Off-by-one is plausible, if generous."}, "flattened butterfly": {"member": true, "tier_ok": true, "why": "In scope; booksim flatfly_onchip. Flatfly is an abbreviation alias. Leak matches the spec example."}, "concentrated mesh": {"member": true, "tier_ok": true, "why": "Named mesh variant in booksim (cmesh) and NoC research. cmesh is an abbreviation alias. Specialist tier is plausible."}, "k-ary n-cube": {"member": true, "tier_ok": false, "why": "In scope (grids and cubes); booksim kncube is an alias. The spec places it at heisenbug, not race."}, "Fibonacci cube": {"member": true, "tier_ok": true, "why": "Graph family in Category:Network topology and the Wikipedia 'Fibonacci cube' article; used as an interconnect. Specialist tier is plausible."}, "Switched mesh": {"member": true, "tier_ok": true, "why": "Named topology in Category:Network topology ('Switched mesh') with its own article. Deep tier is plausible."}, "star": {"member": true, "tier_ok": true, "why": "Bare name for a kind; 'Star network' in Category:Network topology. Npe matches the spec example."}, "switched fabric": {"member": true, "tier_ok": true, "why": "Named FC topology in Category:Network topology ('Switched fabric'), alongside point-to-point and arbitrated loop. Storage and systems tier is plausible."}, "cube-connected cycles": {"member": true, "tier_ok": true, "why": "In scope (grids and cubes); 'Cube-connected cycles' in Category:Network topology. Race matches the spec example."}}
+stderr: usage: 5281 in, 5949 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py interconnect-topology score  [0s, exit 0]
+interconnect-topology: precision 100% (20/20), tier ok 18/20
+

@@ -1,102 +1,77 @@
 {
- "Simplex noise (Gustavson)": {
-  "member": false,
-  "tier_ok": false,
-  "why": "Gustavson's GLSL port of simplex noise is a shader port/implementation (out of scope); it duplicates the Simplex noise entry, which is off-by-one, not race."
- },
- "Gaussian random field": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Spectral/random-field sub-kind in scope; Wikipedia article 'Gaussian random field' exists; leak matches the example tier."
- },
- "Fourier-synthesis noise": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named in the spectral sub-kind and the race example; no source line, kept from memory as a known spectral synthesis term."
- },
- "Inigo Quilez derivative noise": {
-  "member": false,
-  "tier_ok": true,
-  "why": "Author-attributed variant of gradient noise with no source line or article; unsure it is a named kind rather than an author's technique write-up. Heisenbug is plausible for IQ-specific material."
- },
- "Diamond-square algorithm": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Source line in Wikipedia Category:Noise (graphics) lists it, and the article exists; it is a named fractal noise/terrain algorithm. Memory leak is plausible for systems/graphics people."
- },
- "domain warping": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named domain-warp technique in the fractal/domain-warp sub-kind; memory-only evidence, but a well-known named technique; npe matches the example."
- },
  "turbulence": {
   "member": true,
   "tier_ok": false,
-  "why": "Named fractal sum variant in scope and in libnoise source (turbulence module), Wikipedia article exists. Scope example tier is leak, not npe."
- },
- "Spectral noise synthesis": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Listed verbatim as a heisenbug example in scope, and examples are members; spectral sub-kind in scope."
- },
- "cellular noise": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Cellular noise sub-kind in scope; FastNoise registry line CELLULAR and Wikipedia article 'Cellular noise' exist. Off-by-one plausible for the commonest cellular noise."
- },
- "Lévy noise": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named in the spectral/random-field sub-kind ('Lévy and Perlin-Worley hybrids') and the race example; memory-only evidence, but the term is established."
+  "why": "Named fractal sum variant in scope In list; spec's leak example, not npe."
  },
  "OpenSimplex": {
   "member": true,
   "tier_ok": true,
-  "why": "Gradient noise sub-kind in scope; Wikipedia Category:Noise (graphics) lists 'OpenSimplex noise' and the article exists. npe fits a less-known but recognised algorithm."
+  "why": "Gradient noise family in scope; Wikipedia Category:Noise (graphics) lists it; npe is reasonable."
  },
- "fBm": {
+ "OpenSimplex2": {
   "member": true,
   "tier_ok": true,
-  "why": "Named in scope In list (fBm) and FastNoise registry line FBM; off-by-one matches the example tier. Wikipedia namesake mismatch noted, but the source line is sufficient."
- },
- "Worley noise (F1)": {
-  "member": false,
-  "tier_ok": false,
-  "why": "F1 is a distance-mode parameter of Worley noise (scope names Worley noise with F1/F2/F2-F1 distances as one kind), so it duplicates Worley noise. Off-by-one is the right tier for Worley, not NPE."
+  "why": "Named in scope gradient family and FastNoiseLite registry; spec example is npe."
  },
  "billow noise": {
   "member": true,
   "tier_ok": true,
-  "why": "Named libnoise fractal noise module (libnoise source file 'billow'), comparable to the in-scope ridged/turbulence variants; race fits specialists."
+  "why": "Named libnoise billow fractal module, a niche specialist technique; race is plausible."
  },
- "PCG hash noise": {
+ "OpenSimplex2S": {
   "member": true,
   "tier_ok": true,
-  "why": "Scope sub-kind names PCG-based hash when used as the named noise; memory-only evidence, but a real hash-based noise kind. Heisenbug fits deep internals."
- },
- "ridged multifractal": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named fractal variant in scope; libnoise source 'ridgedmulti' and FastNoise registry 'RIDGED'. Memory leak matches the example tier."
- },
- "Weierstrass–Mandelbrot function": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Wikipedia Category:Noise (graphics) lists it and the article exists; a fractal function used as noise. Heisenbug is plausible for mathematics/graphics specialists."
- },
- "Worley noise (F2-F1)": {
-  "member": false,
-  "tier_ok": false,
-  "why": "F2-F1 is a distance-mode variant of Worley noise (one kind in scope), so it duplicates Worley noise. Race is not the right tier for Worley."
- },
- "value cubic noise": {
-  "member": true,
-  "tier_ok": true,
-  "why": "FastNoise registry line VALUE_CUBIC names a cubic-interpolated value noise, which is within the value-noise sub-kind. Race fits specialists."
+  "why": "Distinct named variant (OPENSIMPLEX2S in FastNoiseLite registry); spec example is heisenbug."
  },
  "ping-pong noise": {
   "member": true,
   "tier_ok": true,
-  "why": "FastNoise registry line PINGPONG names a named fractal sum variant, in scope like ridged multifractal; memory leak matches the ridged example tier. Wikipedia namesake mismatch noted."
+  "why": "Named fractal mode (PINGPONG in FastNoiseLite registry), parallel to ridged; leak is plausible."
+ },
+ "fBm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope In list and fractal sum variants (FBM in registry); spec example is off-by-one."
+ },
+ "ridged multifractal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope; libnoise ridgedmulti and registry RIDGED; spec example is leak."
+ },
+ "Wavelet noise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope In list and Wikipedia Category:Noise (graphics); spec example is npe."
+ },
+ "value cubic noise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cubic-interpolated lattice value noise (VALUE_CUBIC, FastNoiseLite); specialist tier race is plausible."
+ },
+ "cellular noise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named cellular sub-kind in scope and Wikipedia Cellular noise; off-by-one is plausible as a Worley-family name."
+ },
+ "Perlin noise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope In list; libnoise perlin module and Wikipedia Category:Noise (graphics); spec example is off-by-one."
+ },
+ "Diamond-square algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Category:Noise (graphics) and used for procedural terrain; a coherent-noise reading is debatable, but the accepts line widens it. Memory leak fits terrain specialists."
+ },
+ "Weierstrass–Mandelbrot function": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named fractal function listed in Wikipedia Category:Noise (graphics) and used for procedural terrain; heisenbug fits a deep-math tier."
+ },
+ "Gradient noise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named gradient sub-kind in scope and Wikipedia Category:Noise (graphics); spec example is leak."
  }
 }

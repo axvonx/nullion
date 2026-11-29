@@ -44,28 +44,10 @@
    "finished": "2026-11-29T15:47:03+00:00"
   },
   "recall": {
-   "status": "done",
-   "started": "2026-11-29T15:50:53+00:00",
-   "seconds": 0,
-   "finished": "2026-11-29T15:50:53+00:00"
-  },
-  "dupes": {
-   "status": "done",
-   "started": "2026-11-29T15:50:53+00:00",
-   "seconds": 0,
-   "finished": "2026-11-29T15:50:53+00:00"
-  },
-  "links": {
-   "status": "done",
-   "started": "2026-11-29T15:50:53+00:00",
-   "seconds": 14,
-   "finished": "2026-11-29T15:51:07+00:00"
-  },
-  "precision": {
    "status": "failed",
-   "started": "2026-11-29T15:51:07+00:00",
-   "seconds": 31,
-   "error": "GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py interconnect-topology` exited 1: interconnect-topology: below 90%; fix the source plan or the filter before approving"
+   "started": "2026-11-29T16:07:08+00:00",
+   "seconds": 0,
+   "error": "GATE FAILED: head recall: 18/59 real probe answers playable (31%); 41 Inbox-only, 0 added to the Inbox; misses: torus, full mesh, complete graph, unidirectional ring, bidirectional ring, chordal ring, Intel ring-stop interconnect, coaxial Ethernet bus, folded torus, Omega network, banyan network, Benes network ... (design/recall/interconnect-topology-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
   }
  },
  "gates": {
@@ -81,23 +63,8 @@
   },
   "head recall": {
    "stage": "recall",
-   "level": "pass",
-   "detail": "59/59 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/interconnect-topology-probe.md)"
-  },
-  "duplicates": {
-   "stage": "dupes",
-   "level": "pass",
-   "detail": "0 likely duplicate pairs"
-  },
-  "link coverage": {
-   "stage": "links",
-   "level": "warn",
-   "detail": "25/70 answers have a verified link (36%); prompt link yes"
-  },
-  "precision": {
-   "stage": "precision",
    "level": "fail",
-   "detail": "precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py interconnect-topology` exited 1: interconnect-topology: below 90%; fix the source plan or the filter before approving"
+   "detail": "18/59 real probe answers playable (31%); 41 Inbox-only, 0 added to the Inbox; misses: torus, full mesh, complete graph, unidirectional ring, bidirectional ring, chordal ring, Intel ring-stop interconnect, coaxial Ethernet bus, folded torus, Omega network, banyan network, Benes network ... (design/recall/interconnect-topology-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall"
   }
  },
  "warnings": [
@@ -130,9 +97,9 @@
  "obvious_origin": "existing",
  "obvious": "interconnect-topology: 0 aliases, 0 new answers, 0 promoted from the Inbox",
  "recall": {
-  "playable": 59,
+  "playable": 18,
   "real": 59,
-  "inbox_only": 0,
+  "inbox_only": 41,
   "added": 0,
   "not_members": 0,
   "report": "design/recall/interconnect-topology-probe.md"
@@ -142,5 +109,6 @@
   "25/70 answers linked across 1 categories",
   "dropped as broken: {'wikipedia disambiguation': 1}",
   "0 links on other hosts left out → design/links/review.txt"
- ]
+ ],
+ "report": "bank/reports/interconnect-topology.md"
 }

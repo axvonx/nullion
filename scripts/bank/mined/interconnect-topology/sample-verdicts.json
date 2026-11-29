@@ -1,102 +1,102 @@
 {
- "Omega network": {
+ "Dragonfly+": {
   "member": true,
   "tier_ok": true,
-  "why": "Multistage indirect network; Wikipedia article 'Omega network' exists. Leak tier matches the scope examples."
+  "why": "Named variant listed in scope (dragonfly+); the cited booksim file shows plain dragonfly, which supports the family."
  },
- "Crossed cube": {
+ "shuffle-exchange network": {
   "member": true,
   "tier_ok": true,
-  "why": "Named hypercube variant from the literature (Efe, 1991). Kept from memory, not from a source line. Race tier fits specialists."
+  "why": "Named multistage topology in Wikipedia Category:Network topology; known mainly to architecture specialists."
  },
- "cube-connected cycles": {
+ "crossbar": {
   "member": true,
   "tier_ok": true,
-  "why": "Source line in Category:Network topology and Wikipedia article 'Cube-connected cycles'. Race tier matches the scope examples."
- },
- "switched fabric": {
-  "member": false,
-  "tier_ok": true,
-  "why": "Generic term for a switch-based interconnect, a description rather than a named wiring pattern. It appears in Category:Network topology, but the Out rule on generic descriptions applies."
- },
- "Benes": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Multistage Benes network; Wikipedia article 'Beneš' exists. Scope examples place Benes in the Memory leak tier, not Heisenbug."
- },
- "hypercube": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Source line 'Hypercube internetwork topology' in Category:Network topology; Wikipedia 'Hypercube'. Off-by-one tier is not used here, but the Null pointer exception tier matches the scope examples."
- },
- "mesh": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Source lines CustomMesh and MeshDirCorners_XY in gem5 configs, and Wikipedia 'Mesh'. Off-by-one tier matches the scope examples."
+  "why": "In scope (fully connected); gem5 Crossbar topology file; CrossbarGarnet is a config variant alias. Npe matches the spec example."
  },
  "fat tree": {
   "member": true,
   "tier_ok": false,
-  "why": "Source line 'Fat tree' in Category:Network topology; Wikipedia 'Fat tree' exists. Scope examples place fat tree in the Null pointer exception tier, not Memory leak."
+  "why": "In scope and listed in Category:Network topology. Widely known in datacenter and HPC circles, and the spec places it at npe, not memory leak."
  },
- "Cambridge Ring": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Source line 'Cambridge Ring (computer network)' in Category:Network topology; a historical ring LAN layout. Heisenbug is too deep for a historical LAN that specialists know; Race fits better."
- },
- "Hierarchical ring": {
+ "butterfly": {
   "member": true,
   "tier_ok": true,
-  "why": "Named network-on-chip and NUMA ring variant from the literature; kept from memory. Race tier fits specialists."
+  "why": "In scope; Wikipedia 'Butterfly network' in Category:Network topology. Npe matches the spec example."
  },
- "point-to-point": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Source line Pt2Pt in gem5 configs (abbreviation of the same name) and 'Point-to-point (telecommunications)' in Category:Network topology. It is a named two-node topology that most people know, so Null pointer exception is too deep; Off-by-one fits better."
- },
- "Mesh-of-trees": {
+ "hypercube": {
   "member": true,
   "tier_ok": true,
-  "why": "Named mesh-of-trees network (Leighton); kept from memory. Heisenbug tier matches the scope examples."
+  "why": "In scope; Wikipedia 'Hypercube internetwork topology' in Category:Network topology. Npe matches the spec example."
  },
- "Dragonfly+": {
+ "ring": {
   "member": true,
   "tier_ok": true,
-  "why": "Named dragonfly variant listed in the scope's In list and examples; the source line 'dragonfly' in booksim networks supports the family. Heisenbug matches the scope examples."
+  "why": "Bare generic name for a kind; 'Ring network' in Category:Network topology. Off-by-one matches the spec example."
  },
- "point-to-multipoint": {
-  "member": false,
+ "mesh": {
+  "member": true,
   "tier_ok": true,
-  "why": "Source line 'Point-to-multipoint communication' exists, but it names a generic one-to-many communication pattern, not a named topology. Leak tier is plausible for telecom people."
+  "why": "Bare name for a kind; gem5 CustomMesh and MeshDirCorners_XY topology files. Off-by-one matches the spec example."
  },
  "arbitrated loop": {
   "member": true,
   "tier_ok": true,
-  "why": "Source line 'Arbitrated loop' in Category:Network topology and Wikipedia article 'Arbitrated loop'; a named loop topology (Fibre Channel AL). Race tier fits specialists."
+  "why": "Named FC topology in Wikipedia Category:Network topology ('Arbitrated loop'); a topology name, not a link protocol. Specialist tier is plausible."
+ },
+ "qtree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named topology in booksim src/networks (qtree). Obscure, so deep-internals tier is plausible."
+ },
+ "point-to-point": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named wiring pattern: gem5 Pt2Pt topology file and 'Point-to-point (telecommunications)' in Category:Network topology. Npe is plausible."
  },
  "grid": {
-  "member": false,
-  "tier_ok": true,
-  "why": "Source line 'Grid network' exists, but grid is a synonym of mesh, which is already kept, so it is a duplicate. Off-by-one tier is plausible."
- },
- "Bubble-sort graph": {
   "member": true,
   "tier_ok": true,
-  "why": "Named graph family used as an interconnection network in the literature; kept from memory. Heisenbug fits deep-internals specialists."
+  "why": "Named grid topology; 'Grid network' in Category:Network topology. Off-by-one is plausible, if generous."
  },
- "Recursive diagonal torus": {
+ "flattened butterfly": {
   "member": true,
   "tier_ok": true,
-  "why": "Named torus variant from interconnection-network literature; kept from memory. Heisenbug fits deep specialists."
+  "why": "In scope; booksim flatfly_onchip. Flatfly is an abbreviation alias. Leak matches the spec example."
  },
- "Biswapped network": {
+ "concentrated mesh": {
   "member": true,
   "tier_ok": true,
-  "why": "Named interconnection network from the literature (biswapped networks); kept from memory. Heisenbug fits deep specialists."
+  "why": "Named mesh variant in booksim (cmesh) and NoC research. cmesh is an abbreviation alias. Specialist tier is plausible."
  },
- "bus": {
+ "k-ary n-cube": {
+  "member": true,
+  "tier_ok": false,
+  "why": "In scope (grids and cubes); booksim kncube is an alias. The spec places it at heisenbug, not race."
+ },
+ "Fibonacci cube": {
   "member": true,
   "tier_ok": true,
-  "why": "Source line 'Bus network' in Category:Network topology and Wikipedia 'Bus'. Off-by-one matches the scope examples."
+  "why": "Graph family in Category:Network topology and the Wikipedia 'Fibonacci cube' article; used as an interconnect. Specialist tier is plausible."
+ },
+ "Switched mesh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named topology in Category:Network topology ('Switched mesh') with its own article. Deep tier is plausible."
+ },
+ "star": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bare name for a kind; 'Star network' in Category:Network topology. Npe matches the spec example."
+ },
+ "switched fabric": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named FC topology in Category:Network topology ('Switched fabric'), alongside point-to-point and arbitrated loop. Storage and systems tier is plausible."
+ },
+ "cube-connected cycles": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In scope (grids and cubes); 'Cube-connected cycles' in Category:Network topology. Race matches the spec example."
  }
 }

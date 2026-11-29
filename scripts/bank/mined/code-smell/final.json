@@ -1,244 +1,231 @@
 {
  "code-smell": [
   {
-   "name": "Alternative Classes with Different Interfaces",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Data Clumps",
+   "name": "Hard Code",
    "aliases": [
-    "data-clump"
+    "Hard coding"
    ],
    "judge": "npe"
   },
   {
-   "name": "Dead Code",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Divergent Change",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Duplicated Code",
-   "aliases": [
-    "duplicate code"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Feature Envy",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Global Data",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Incomplete Library Class",
+   "name": "Assertion Roulette",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Large Class",
-   "aliases": [
-    "God Class",
-    "God object"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Long Method",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Long Parameter List",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Magic Number",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Message Chains",
-   "aliases": [
-    "message-chain"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Middle Man",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Mutable Data",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Primitive Obsession",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Refused Bequest",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Shotgun Surgery",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Speculative Generality",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Temporary Field",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Parallel Inheritance Hierarchies",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Lazy Class",
-   "aliases": [
-    "lazy element"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Callback Hell",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Spaghetti Code",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Lava Flow",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Yo-yo Problem",
-   "aliases": [],
-   "judge": "race",
-   "pin": "womm"
-  },
-  {
-   "name": "Action at a Distance",
+   "name": "Conditional Test Logic",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Inner-platform Effect",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Interface Bloat",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Constant Interface",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Poltergeist",
-   "aliases": [],
-   "judge": "race",
-   "pin": "womm"
-  },
-  {
-   "name": "Sequential Coupling",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Object Orgy",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Mock Trainwreck",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Anemic Domain Model",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Magic String",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Magic Pushbutton",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Call Super",
+   "name": "Erratic Test",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Stovepipe System",
+   "name": "Fragile Test",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Database-as-IPC",
-   "aliases": [],
-   "judge": "race",
-   "pin": "bitflip"
-  },
-  {
-   "name": "Error Hiding",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Abstraction Inversion",
+   "name": "Obscure Test",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Continuous Obsolescence",
+   "name": "Test Code Duplication",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Flag Argument",
+   "name": "Buggy Tests",
    "aliases": [],
-   "judge": "leak"
+   "judge": "heisenbug"
   },
   {
-   "name": "Boat Anchor",
+   "name": "Developers Not Writing Tests",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Frequent Debugging",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hard-to-Test Code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Manual Intervention",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Slow Tests",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Test Logic in Production",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Base Class Depends on Subclass",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Binary Operator in Name",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boolean Blindness",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dubious Abstraction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fallacious Comment",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fallacious Method Name",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hidden Dependencies",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Inappropriate Static",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Indecent Exposure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Insider Trading",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tramp Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Type Embedded in Name",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "High Test Maintenance Cost",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Analysis Paralysis",
    "aliases": [],
    "judge": "leak",
-   "pin": "womm"
+   "confidence": "low"
+  },
+  {
+   "name": "Conditional Complexity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Inconsistent Names",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Uncommunicative Name",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Combinatorial Explosion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Complicated Boolean Expression",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Complicated Regex Expression",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Fate over Action",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Imperative Loops",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Obscured Intent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Oddball Solution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Required Setup or Teardown Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Status Variable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Vertical Separation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "What Comment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
   }
  ]
 }

@@ -36,7 +36,15 @@
   ],
   "Domain smells that experts name": [
    "Luzkan/smells/content/smells",
-   "Category:Anti-patterns"
+   "Category:Anti-patterns",
+   "refs/xunit-test-smells.txt"
   ]
- }
+ },
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "xunit-test-smells.txt",
+   "regex": "^(.+)$"
+  }
+ ]
 }

@@ -144,3 +144,25 @@ procedural-noise-function: 25 promoted
 [procedural-noise-function] precision: running...
 
 PIPELINE FAILED: GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py procedural-noise-function` exited 1: procedural-noise-function: below 90%; fix the source plan or the filter before approving
+
+== pipeline procedural-noise-function: scripts/bank/pipeline.py procedural-noise-function
+[procedural-noise-function] plan: done (skipped)
+[procedural-noise-function] harvest: done (skipped)
+[procedural-noise-function] filter: done (skipped)
+[procedural-noise-function] compare: done (skipped)
+[procedural-noise-function] escalate: done (skipped)
+[procedural-noise-function] merge: done (skipped)
+[procedural-noise-function] obvious: done (skipped)
+[procedural-noise-function] recall: done (skipped)
+[procedural-noise-function] dupes: done (skipped)
+[procedural-noise-function] links: done (skipped)
+[procedural-noise-function] precision: running...
+[procedural-noise-function] precision: done in 26s
+[procedural-noise-function] report: running...
+[procedural-noise-function] report: done in 0s
+[procedural-noise-function] COMPLETE (still status: draft). Report: bank/reports/procedural-noise-function.md
+[procedural-noise-function] NEEDS A LOOK: filter kept: pass A kept 0, pass B kept 0 of 79 harvested lines: nothing new beyond the 19 answers already in the bank
+[procedural-noise-function] NEEDS A LOOK: duplicates: 1 likely duplicate pairs: 'OpenSimplex2S' duplicates 'OpenSimplex2'
+[procedural-noise-function] NEEDS A LOOK: link coverage: 19/44 answers have a verified link (43%); prompt link yes
+[procedural-noise-function] NEEDS A LOOK: scripts/bank/plans/procedural-noise-function.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[procedural-noise-function] NEEDS A LOOK: no new candidates to merge: later stages check the answers already in the bank

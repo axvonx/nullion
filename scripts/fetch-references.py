@@ -39,6 +39,7 @@ Git sources are shallow clones (depth 1), kept up to date by `git pull` only whe
                 Parameter, Rename Method)").                                                    ~0.1 MB
   awesome-di    the dependency-injection sections of awesome-java, -dotnet, -go and -php, and awesome-cpp lines
                 that mention it, as awesome-dependency-injection.txt: "<list>\t<project>" per line.  ~0.6 MB
+  xunit-smells  xunitpatterns.com's Test Smells index (Meszaros, xUnit Test Patterns) + xunit-test-smells.txt.
   gh-topic-di   the 300 most-starred GitHub repos tagged dependency-injection (any language), via `gh api`, as
                 github-topic-dependency-injection.txt: "<owner/repo>\t<stars>\t<description>" per line.
   fastnoiselite Auburn/FastNoiseLite's C header (its noise, fractal and cellular enums name the functions).
@@ -222,6 +223,21 @@ def gh_topic(topic: str, pages: int = 3) -> None:
                   f"https://github.com/topics/{topic}", f"{len(rows)} repos by stars")
 
 
+def xunit_smells() -> None:
+    url = "http://xunitpatterns.com/Test%20Smells.html"
+    src = REFS / "xunit-test-smells.html"
+    fc.download(url, src)
+    text = src.read_text(errors="replace")
+    at = text.find('All "Test Smells"')
+    if at < 0:
+        raise RuntimeError(f"xunit-smells: no index table in {url} (layout changed?)")
+    names = re.findall(r"<a href='[^']*'>--([^<]+)</a>", text[at:])
+    if len(names) < 10:
+        raise RuntimeError(f"xunit-smells: only {len(names)} smells parsed from {url}")
+    write_derived(REFS / "xunit-test-smells.txt", "\n".join(html.unescape(x).strip() for x in names) + "\n", url,
+                  f"{len(names)} test smells")
+
+
 def man_pages() -> None:
     git("man-pages", "https://git.kernel.org/pub/scm/docs/man-pages/man-pages.git")
     root = REFS / "git" / "man-pages"
@@ -355,6 +371,7 @@ SOURCES = {
     "wikipedia-lists": wikipedia_lists,
     "fowler": fowler,
     "awesome-di": awesome_di,
+    "xunit-smells": xunit_smells,
     "gh-topic-di": lambda: gh_topic("dependency-injection"),
     "fastnoiselite": lambda: fc.download("https://raw.githubusercontent.com/Auburn/FastNoiseLite/master/C/FastNoiseLite.h",
                                          REFS / "fastnoiselite.h"),

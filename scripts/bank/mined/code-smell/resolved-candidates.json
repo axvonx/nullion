@@ -1,16 +1,115 @@
 {
  "code-smell": [
   {
-   "name": "Flag Argument",
+   "name": "High Test Maintenance Cost",
    "aliases": [],
-   "judge": "leak",
-   "why": "named smell in the Clean Code function-smell tradition; programmers use the name in talk and writing"
+   "judge": "heisenbug",
+   "why": "named xUnit test smell from the xUnit test-smell catalogue (in scope as a domain test smell)"
   },
   {
-   "name": "Boat Anchor",
+   "name": "Analysis Paralysis",
    "aliases": [],
    "judge": "leak",
-   "why": "named anti-pattern in the scope's Folk and anti-pattern list; unused-code metaphor"
+   "confidence": "low",
+   "why": "named anti-pattern on the Wikipedia list, but a process smell rather than a code-design smell"
+  },
+  {
+   "name": "Conditional Complexity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named smell from the Luzkan catalogue; unclear whether that catalogue counts as a paper or tool's named smell"
+  },
+  {
+   "name": "Inconsistent Names",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "named naming smell from the Luzkan catalogue; unclear whether experts use the name"
+  },
+  {
+   "name": "Uncommunicative Name",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "named naming smell from the Luzkan catalogue; unclear whether experts use the name"
+  },
+  {
+   "name": "Combinatorial Explosion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named smell from the Luzkan catalogue; unclear whether experts use the name"
+  },
+  {
+   "name": "Complicated Boolean Expression",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named smell from the Luzkan catalogue; unclear whether experts use the name"
+  },
+  {
+   "name": "Complicated Regex Expression",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named smell from the Luzkan catalogue; unclear whether experts use the name"
+  },
+  {
+   "name": "Fate over Action",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named smell from the Luzkan catalogue; unclear whether experts use the name"
+  },
+  {
+   "name": "Imperative Loops",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named smell from the Luzkan catalogue; unclear whether experts use the name"
+  },
+  {
+   "name": "Obscured Intent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named smell from the Luzkan catalogue; unclear whether experts use the name"
+  },
+  {
+   "name": "Oddball Solution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named smell from the Luzkan catalogue; unclear whether experts use the name"
+  },
+  {
+   "name": "Required Setup or Teardown Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named test-setup smell from the Luzkan catalogue; unclear whether experts use the name"
+  },
+  {
+   "name": "Status Variable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named smell from the Luzkan catalogue; unclear whether experts use the name"
+  },
+  {
+   "name": "Vertical Separation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named smell from the Luzkan catalogue; unclear whether experts use the name"
+  },
+  {
+   "name": "What Comment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named comment smell from the Luzkan catalogue; unclear whether experts use the name"
   }
  ]
 }

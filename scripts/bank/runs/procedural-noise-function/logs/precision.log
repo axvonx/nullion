@@ -8,3 +8,12 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 procedural-noise-function: precision 80% (16/20), tier ok 15/20
 procedural-noise-function: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py procedural-noise-function sample  [0s, exit 0]
+procedural-noise-function: sampled 15 of 15 unconfirmed answers -> scripts/bank/mined/procedural-noise-function/sample.json
+
+--- haiku call, 26s, exit 0, prompt 10145 chars, stdout 2494 chars
+FBM in registry); spec example is off-by-one."}, "ridged multifractal": {"member": true, "tier_ok": true, "why": "Named in scope; libnoise ridgedmulti and registry RIDGED; spec example is leak."}, "Wavelet noise": {"member": true, "tier_ok": true, "why": "Named in scope In list and Wikipedia Category:Noise (graphics); spec example is npe."}, "value cubic noise": {"member": true, "tier_ok": true, "why": "Cubic-interpolated lattice value noise (VALUE_CUBIC, FastNoiseLite); specialist tier race is plausible."}, "cellular noise": {"member": true, "tier_ok": true, "why": "Named cellular sub-kind in scope and Wikipedia Cellular noise; off-by-one is plausible as a Worley-family name."}, "Perlin noise": {"member": true, "tier_ok": true, "why": "Named in scope In list; libnoise perlin module and Wikipedia Category:Noise (graphics); spec example is off-by-one."}, "Diamond-square algorithm": {"member": true, "tier_ok": true, "why": "Listed in Wikipedia Category:Noise (graphics) and used for procedural terrain; a coherent-noise reading is debatable, but the accepts line widens it. Memory leak fits terrain specialists."}, "Weierstrass–Mandelbrot function": {"member": true, "tier_ok": true, "why": "Named fractal function listed in Wikipedia Category:Noise (graphics) and used for procedural terrain; heisenbug fits a deep-math tier."}, "Gradient noise": {"member": true, "tier_ok": true, "why": "Named gradient sub-kind in scope and Wikipedia Category:Noise (graphics); spec example is leak."}}
+stderr: usage: 5114 in, 6052 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py procedural-noise-function score  [0s, exit 0]
+procedural-noise-function: precision 100% (15/15), tier ok 14/15
+

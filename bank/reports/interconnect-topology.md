@@ -73,15 +73,71 @@ Bit Flip:
 | precision | pending |  |
 | report | pending |  |
 
+## interconnect-topology
+_Name an interconnect topology_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 33 |
+| harvest | done | 1 |
+| filter | done | 26 |
+| compare | done | 0 |
+| escalate | done | 9 |
+| merge | done | 1 |
+| obvious | done | 0 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | done | 14 |
+| precision | failed | 31 |
+| report | pending |  |
+
 ## Precision sample
 
-17/20 sampled answers are members (85%); 13/20 also have an acceptable tier. Not members: switched fabric (Generic term for a switch-based interconnect, a description rather than a named wiring pattern. It appears in Category:Network topology, but the Out rule on generic descriptions applies.), point-to-multipoint (Source line 'Point-to-multipoint communication' exists, but it names a generic one-to-many communication pattern, not a named topology. Leak tier is plausible for telecom people.), grid (Source line 'Grid network' exists, but grid is a synonym of mesh, which is already kept, so it is a duplicate. Off-by-one tier is plausible.).
+20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
+
+## interconnect-topology
+_Name an interconnect topology_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 33 |
+| harvest | done | 1 |
+| filter | done | 26 |
+| compare | done | 0 |
+| escalate | done | 9 |
+| merge | done | 1 |
+| obvious | done | 0 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | done | 14 |
+| precision | done | 25 |
+| report | running |  |
 
 ## Pipeline report
 
-Generated 2026-11-29 15:51 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+Generated 2026-11-29 16:07 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
-**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py interconnect-topology` exited 1: interconnect-topology: below 90%; fix the source plan or the filter before approving**
+**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: 18/59 real probe answers playable (31%); 41 Inbox-only, 0 added to the Inbox; misses: torus, full mesh, complete graph, unidirectional ring, bidirectional ring, chordal ring, Intel ring-stop interconnect, coaxial Ethernet bus, folded torus, Omega network, banyan network, Be**
 
 Needs a human look:
 - scripts/bank/plans/interconnect-topology.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -92,26 +148,23 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 1, pass B kept 1 of 125 harvested lines |
 | obvious coverage | PASS | 8/8 obvious answers accepted |
-| head recall | PASS | 59/59 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/interconnect-topology-probe.md) |
-| duplicates | PASS | 0 likely duplicate pairs |
-| link coverage | WARN | 25/70 answers have a verified link (36%); prompt link yes |
-| precision | FAIL | precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py interconnect-topology` exited 1: interconnect-topology: below 90%; fix the source plan or the filter before approving |
-| answer count | PASS | 70 tiered answers (roadmap admission test: at least 40) |
+| head recall | FAIL | 18/59 real probe answers playable (31%); 41 Inbox-only, 0 added to the Inbox; misses: torus, full mesh, complete graph, unidirectional ring, bidirectional ring, chordal ring, Intel ring-stop interconnect, coaxial Ethernet bus, folded torus, Omega network, banyan network, Benes network ... (design/recall/interconnect-topology-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
+| answer count | WARN | 28 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 5 | 5 |
+| Off-by-one | 3 | 3 |
 | Works on my machine | 3 | 0 |
-| Null pointer exception | 7 | 7 |
-| Memory leak | 13 | 13 |
-| Race condition | 17 | 17 |
-| Heisenbug | 24 | 24 |
+| Null pointer exception | 11 | 11 |
+| Memory leak | 0 | 0 |
+| Race condition | 1 | 1 |
+| Heisenbug | 9 | 9 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 0.
+Inbox (never accepted in play): 42.
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -140,8 +193,8 @@ Bit Flip:
 | escalate | done | 9 |
 | merge | done | 1 |
 | obvious | done | 0 |
-| recall | done | 0 |
-| dupes | done | 0 |
-| links | done | 14 |
-| precision | failed | 31 |
+| recall | failed | 0 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
 | report | pending |  |

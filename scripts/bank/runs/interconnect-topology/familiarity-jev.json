@@ -1,0 +1,98 @@
+{
+ "mesh": {
+  "score": 4.06,
+  "confidence": 0.57
+ },
+ "bus": {
+  "score": 4.56,
+  "confidence": 0.56
+ },
+ "grid": {
+  "score": 3.19,
+  "confidence": 0.6
+ },
+ "ring": {
+  "score": 4.63,
+  "confidence": 0.59
+ },
+ "tree": {
+  "score": 3.8,
+  "confidence": 0.45
+ },
+ "crossbar": {
+  "score": 2.71,
+  "confidence": 0.62
+ },
+ "butterfly": {
+  "score": 2.1,
+  "confidence": 0.65
+ },
+ "hypercube": {
+  "score": 2.51,
+  "confidence": 0.63
+ },
+ "star": {
+  "score": 4.79,
+  "confidence": 0.58
+ },
+ "point-to-point": {
+  "score": 3.08,
+  "confidence": 0.57
+ },
+ "fat tree": {
+  "score": 2.73,
+  "confidence": 0.68
+ },
+ "flattened butterfly": {
+  "score": 0.85,
+  "confidence": 0.68
+ },
+ "point-to-multipoint": {
+  "score": 2.25,
+  "confidence": 0.55
+ },
+ "switched fabric": {
+  "score": 2.73,
+  "confidence": 0.68
+ },
+ "Switched mesh": {
+  "score": 2.61,
+  "confidence": 0.62
+ },
+ "cube-connected cycles": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "Fibonacci cube": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "concentrated mesh": {
+  "score": 1.07,
+  "confidence": 0.67
+ },
+ "k-ary n-cube": {
+  "score": 1.34,
+  "confidence": 0.63
+ },
+ "arbitrated loop": {
+  "score": 1.68,
+  "confidence": 0.58
+ },
+ "shuffle-exchange network": {
+  "score": 1.2,
+  "confidence": 0.72
+ },
+ "Cambridge Ring": {
+  "score": 1.04,
+  "confidence": 0.69
+ },
+ "Dragonfly+": {
+  "score": 1.0,
+  "confidence": 0.68
+ },
+ "qtree": {
+  "score": 1.51,
+  "confidence": 0.27
+ }
+}

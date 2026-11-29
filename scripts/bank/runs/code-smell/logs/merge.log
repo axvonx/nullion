@@ -23,3 +23,25 @@ $ npm run bank:index  [0s, exit 0]
    Duration  179ms (transform 54%, tests 26%, import 19%, worker 1%)
 
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py code-smell /Users/axvon/nullion/scripts/bank/mined/code-smell/final.json /Users/axvon/nullion/scripts/bank/mined/code-smell/agreed /Users/axvon/nullion/scripts/bank/mined/code-smell/resolved  [0s, exit 0]
+code-smell: 42 new candidates -> /Users/axvon/nullion/scripts/bank/mined/code-smell/final.json; 6 aliases added to bank/languages-tools/code-smell.md
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/code-smell/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+code-smell: 35 new candidates to the Inbox
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  10:05:38
+   Duration  229ms (transform 61%, tests 22%, import 16%, worker 1%)
+
+

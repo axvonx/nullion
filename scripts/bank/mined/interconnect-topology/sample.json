@@ -1,28 +1,36 @@
 [
  {
-  "name": "Omega network",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Crossed cube",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "cube-connected cycles",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "switched fabric",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "Benes",
+  "name": "Dragonfly+",
   "aliases": [],
   "tier": "Heisenbug"
+ },
+ {
+  "name": "shuffle-exchange network",
+  "aliases": [
+   "shuffle-exchange"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "crossbar",
+  "aliases": [
+   "CrossbarGarnet"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "fat tree",
+  "aliases": [
+   "fat tree topology"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "butterfly",
+  "aliases": [
+   "butterfly network"
+  ],
+  "tier": "Null pointer exception"
  },
  {
   "name": "hypercube",
@@ -31,6 +39,14 @@
    "n-cube"
   ],
   "tier": "Null pointer exception"
+ },
+ {
+  "name": "ring",
+  "aliases": [
+   "ring network",
+   "ring topology"
+  ],
+  "tier": "Off-by-one"
  },
  {
   "name": "mesh",
@@ -43,21 +59,14 @@
   "tier": "Off-by-one"
  },
  {
-  "name": "fat tree",
-  "aliases": [
-   "fat tree topology"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "Cambridge Ring",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Hierarchical ring",
+  "name": "arbitrated loop",
   "aliases": [],
   "tier": "Race condition"
+ },
+ {
+  "name": "qtree",
+  "aliases": [],
+  "tier": "Heisenbug"
  },
  {
   "name": "point-to-point",
@@ -67,26 +76,6 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "Mesh-of-trees",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Dragonfly+",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "point-to-multipoint",
-  "aliases": [],
-  "tier": "Memory leak"
- },
- {
-  "name": "arbitrated loop",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
   "name": "grid",
   "aliases": [
    "grid network"
@@ -94,27 +83,53 @@
   "tier": "Off-by-one"
  },
  {
-  "name": "Bubble-sort graph",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Recursive diagonal torus",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "Biswapped network",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "bus",
+  "name": "flattened butterfly",
   "aliases": [
-   "bus network",
-   "bus topology",
-   "shared bus"
+   "flatfly",
+   "flatfly_onchip"
   ],
-  "tier": "Off-by-one"
+  "tier": "Memory leak"
+ },
+ {
+  "name": "concentrated mesh",
+  "aliases": [
+   "cmesh"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "k-ary n-cube",
+  "aliases": [
+   "kncube"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Fibonacci cube",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Switched mesh",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "star",
+  "aliases": [
+   "star network",
+   "star topology"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "switched fabric",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "cube-connected cycles",
+  "aliases": [],
+  "tier": "Race condition"
  }
 ]
