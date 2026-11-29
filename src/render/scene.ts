@@ -1707,7 +1707,7 @@ export class Scene {
           if (!this.manualToasts.some((t) => t.key === key)) drawPill(bx + bw / 2, pillY, entry.name, SEEN_GRAY_EDGE, SEEN_GRAY_TEXT);
         } else drawFlashPill(bx + bw / 2, pillY, found ? entry.name : '???', flash);
       }
-    } else if (this.collectibles.targets().length > 0 && !this.rf.banner) {
+    } else if (!this.vignette.on && this.collectibles.targets().length > 0 && !this.rf.banner) {
       // Gentle occasional "click me!" breadcrumb above one visible uncollected prop (less frequent once player knows).
       const slot = Math.floor(now / 7000);
       const frac = (now % 7000) / 7000;
