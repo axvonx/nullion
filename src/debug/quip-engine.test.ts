@@ -123,4 +123,30 @@ describe('debug dynamic quip engine', () => {
     expect(mile.chosenKey).toBe('milestone-ring-2');
     expect(mile.kind).toBe('milestone');
   });
+
+  it('develops a reactive identity within a 6-round Daily run (Puzzle #3 playtest regression)', () => {
+    const run: { tier: QuipTier; answerSec: number; semanticRejects?: number }[] = [
+      { tier: 'npe', answerSec: 2.8 },
+      { tier: 'npe', answerSec: 5.0 },
+      { tier: 'off-by-one', answerSec: 2.5 },
+      { tier: 'heisenbug', answerSec: 9.0, semanticRejects: 3 },
+      { tier: 'off-by-one', answerSec: 2.6 },
+      { tier: 'heisenbug', answerSec: 3.4 },
+    ];
+    let totalDynamic = 0;
+    let sawBreakUp = false;
+    let sawOscOrReflexive = false;
+    for (let seed = 0; seed < 10; seed++) {
+      const st = createRunState('daily', seed);
+      const decs = run.map((r, i) =>
+        stepQuipEngine(st, { roundIdx: i, tier: r.tier, answerSec: r.answerSec, timerSec: 25, semanticRejects: r.semanticRejects ?? 0 }),
+      );
+      totalDynamic += decs.filter((d) => d.kind !== 'neutral').length;
+      if (decs[3]!.chosenKey === 'break-up') sawBreakUp = true;
+      if (decs.some((d) => d.chosenKey.includes('reflexive') || d.chosenKey === 'oscillating')) sawOscOrReflexive = true;
+    }
+    expect(totalDynamic / 10).toBeGreaterThanOrEqual(2.5);
+    expect(sawBreakUp).toBe(true);
+    expect(sawOscOrReflexive).toBe(true);
+  });
 });

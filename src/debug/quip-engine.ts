@@ -55,6 +55,8 @@ export interface RoundTelemetry {
 
 interface DimTracker {
   n: number;
+  history: number[];
+  eraStart: number;
   uFast: number;
   uSlow: number;
   vSlow: number;
@@ -62,7 +64,6 @@ interface DimTracker {
   uAnc: number;
   sigAnc: number;
   breakStreak: number;
-  prevX: number | null;
   ewmaJump: number;
   first10Sum: number;
   first10N: number;
@@ -435,6 +436,8 @@ function seededPick(items: readonly string[], seed: number, roundIdx: number, sa
 function makeTracker(): DimTracker {
   return {
     n: 0,
+    history: [],
+    eraStart: 0,
     uFast: 0.5,
     uSlow: 0.5,
     vSlow: 0,
@@ -442,7 +445,6 @@ function makeTracker(): DimTracker {
     uAnc: 0.5,
     sigAnc: 0.15,
     breakStreak: 0,
-    prevX: null,
     ewmaJump: 0,
     first10Sum: 0,
     first10N: 0,
@@ -481,21 +483,57 @@ export function createRunState(mode: QuipMode = 'daily', seed = 42): QuipRunStat
 }
 
 interface ModeParams {
-  aS: number;
-  aL: number;
-  aV: number;
-  aD: number;
+  hSlowMin: number;
+  hSlowMax: number;
+  hSlowSlope: number;
+  hFastMin: number;
+  hFastMax: number;
+  hFastSlope: number;
+  hJumpMin: number;
+  hJumpMax: number;
+  hJumpSlope: number;
   tau: number;
   dimCd: number;
   brkCd: number;
   oneOffGap: number;
+  neutralW: number;
 }
 
 function modeParams(mode: QuipMode): ModeParams {
   if (mode === 'daily') {
-    return { aS: 0.55, aL: 0.28, aV: 0.25, aD: 0.3, tau: 1.8, dimCd: 2, brkCd: 2, oneOffGap: 99 };
+    return {
+      hSlowMin: 2.5,
+      hSlowMax: 4.5,
+      hSlowSlope: 0.35,
+      hFastMin: 1.8,
+      hFastMax: 1.8,
+      hFastSlope: 0,
+      hJumpMin: 2.5,
+      hJumpMax: 4.0,
+      hJumpSlope: 0.25,
+      tau: 1.15,
+      dimCd: 2,
+      brkCd: 2,
+      oneOffGap: 99,
+      neutralW: 0.16,
+    };
   }
-  return { aS: 0.45, aL: 0.16, aV: 0.2, aD: 0.22, tau: 3.0, dimCd: 3, brkCd: 4, oneOffGap: 5 };
+  return {
+    hSlowMin: 2.5,
+    hSlowMax: 11.0,
+    hSlowSlope: 0.35,
+    hFastMin: 1.8,
+    hFastMax: 3.5,
+    hFastSlope: 0.05,
+    hJumpMin: 2.5,
+    hJumpMax: 7.0,
+    hJumpSlope: 0.25,
+    tau: 1.6,
+    dimCd: 3,
+    brkCd: 4,
+    oneOffGap: 5,
+    neutralW: 0.34,
+  };
 }
 
 function weibullRamp(nObs: number, tau: number): number {
@@ -513,35 +551,61 @@ function sigSlow(tr: DimTracker): number {
   return Math.sqrt(Math.max(0, tr.vSlow));
 }
 
+function eraLen(tr: DimTracker): number {
+  return tr.history.length - tr.eraStart;
+}
+
+function expMeanVar(vals: readonly number[], alpha: number): [number, number] {
+  const m = vals.length;
+  if (m === 0) return [0.5, 0];
+  if (m === 1) return [vals[0]!, 0];
+  const decay = 1 - alpha;
+  let wSum = 0;
+  let uSum = 0;
+  const ws = new Array<number>(m);
+  for (let i = 0; i < m; i++) {
+    const w = Math.pow(decay, m - 1 - i);
+    ws[i] = w;
+    wSum += w;
+    uSum += w * vals[i]!;
+  }
+  const mean = uSum / wSum;
+  let vSum = 0;
+  for (let i = 0; i < m; i++) {
+    const d = vals[i]! - mean;
+    vSum += ws[i]! * d * d;
+  }
+  return [mean, vSum / wSum];
+}
+
+function recomputeTracker(tr: DimTracker, p: ModeParams): void {
+  const vals = tr.history.slice(tr.eraStart);
+  const m = vals.length;
+  if (m === 0) return;
+  const hSlow = clamp(2.0 + p.hSlowSlope * m, p.hSlowMin, p.hSlowMax);
+  const hFast = clamp(1.8 + p.hFastSlope * m, p.hFastMin, p.hFastMax);
+  const hJump = clamp(2.0 + p.hJumpSlope * m, p.hJumpMin, p.hJumpMax);
+  const aSlow = 2 / (hSlow + 1);
+  const aFast = 2 / (hFast + 1);
+  const aJump = 2 / (hJump + 1);
+  [tr.uSlow, tr.vSlow] = expMeanVar(vals, aSlow);
+  [tr.uFast] = expMeanVar(vals, aFast);
+  if (m >= 2) {
+    const jumps: number[] = [];
+    for (let i = 1; i < m; i++) jumps.push(Math.abs(vals[i]! - vals[i - 1]!));
+    [tr.ewmaJump] = expMeanVar(jumps, aJump);
+  } else {
+    tr.ewmaJump = 0;
+  }
+}
+
 function updateTracker(tr: DimTracker, x: number, p: ModeParams): [number, number] {
   tr.n += 1;
-  const n = tr.n;
-  const effS = Math.max(p.aS, 1 / n);
-  const effL = Math.max(p.aL, 1 / n);
-  const effV = Math.min(0.5, Math.max(p.aV, 1 / n));
-  const effD = Math.max(p.aD, 1 / n);
-
-  if (n === 1) {
-    tr.uFast = x;
-    tr.uSlow = x;
-    tr.vSlow = 0;
-    tr.prevX = x;
-    tr.ewmaJump = 0;
-  } else {
-    tr.uFast = effS * x + (1 - effS) * tr.uFast;
-  }
+  tr.history.push(x);
+  recomputeTracker(tr, p);
 
   const deltaBrk = Math.abs(tr.uFast - tr.uAnc);
   const zBrk = deltaBrk / Math.max(tr.sigAnc, 0.1);
-
-  if (n > 1) {
-    const diff = x - tr.uSlow;
-    tr.uSlow = effL * x + (1 - effL) * tr.uSlow;
-    tr.vSlow = (1 - effV) * (tr.vSlow + effV * diff * diff);
-    const jump = Math.abs(x - (tr.prevX ?? x));
-    tr.ewmaJump = effD * jump + (1 - effD) * tr.ewmaJump;
-    tr.prevX = x;
-  }
 
   if (tr.first10N < 10) {
     tr.first10Sum += x;
@@ -648,8 +712,8 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
     if (cDepthBrk >= 0.45) {
       state.depth.breakStreak += 1;
       if (state.mode === 'endless' && state.depth.breakStreak >= 3) {
-        state.depth.uSlow = state.depth.uFast;
-        state.depth.vSlow *= 0.12;
+        state.depth.eraStart = Math.max(0, state.depth.history.length - 3);
+        recomputeTracker(state.depth, p);
         state.depth.cAnc = 0;
         state.depth.breakStreak = 0;
       }
@@ -657,7 +721,8 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
       state.depth.breakStreak = 0;
     }
 
-    const rampD = weibullRamp(state.depth.n, p.tau);
+    const dEraN = eraLen(state.depth);
+    const rampD = weibullRamp(dEraN, p.tau);
     const extSh = clamp((0.38 - state.depth.uSlow) / 0.28, 0, 1);
     const extDp = clamp((state.depth.uSlow - 0.62) / 0.28, 0, 1);
     const extD = extSh >= extDp ? extSh : extDp;
@@ -672,17 +737,18 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
       }
     }
 
-    if (cDepthId >= 0.5 && cDepthBrk < 0.3) {
-      state.depth.cAnc = cDepthId;
+    const tightBase = dEraN >= 2 && (state.depth.uSlow <= 0.35 || state.depth.uSlow >= 0.65) && sigSlow(state.depth) <= 0.2;
+    if ((cDepthId >= 0.3 || tightBase) && cDepthBrk < 0.3) {
+      state.depth.cAnc = Math.max(cDepthId, dEraN >= 3 && tightBase ? 0.65 : 0.45);
       state.depth.uAnc = state.depth.uSlow;
       state.depth.sigAnc = sigSlow(state.depth);
     } else if (cDepthId < 0.25 && cDepthBrk < 0.3) {
       state.depth.cAnc *= 0.8;
     }
 
-    if (state.depth.n >= 4) {
+    if (dEraN >= 3) {
       const eta = state.depth.ewmaJump / Math.max(Math.SQRT2 * sigSlow(state.depth), 0.15);
-      const rampOsc = weibullRamp(state.depth.n - 1, p.tau);
+      const rampOsc = weibullRamp(dEraN - 1, p.tau);
       cOsc = rampOsc * clamp((state.depth.ewmaJump - 0.25) / 0.35, 0, 1) * clamp((eta - 0.75) / 0.45, 0, 1);
     }
   } else {
@@ -1121,7 +1187,7 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
   }
 
   const allCands = [...candidates, ...pairCandidates];
-  const neutralWeight = allCands.length > 0 ? 0.38 : 1.0;
+  const neutralWeight = allCands.length > 0 ? p.neutralW : 1.0;
   const pool: Candidate[] = [
     ...allCands,
     { key: `neutral:${tier}`, dim: 'neutral', kind: 'neutral', confidence: 0, basePriority: neutralWeight, effectiveWeight: neutralWeight, frame: '' },
@@ -1297,9 +1363,10 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   let shortRejectTimes: number[] = [];
   let hintProbe = false;
 
-  const resetRoundScratch = (roundIdx: number) => {
+  const resetRoundScratch = (roundIdx: number, g?: Game) => {
     trackedRound = roundIdx;
-    roundStartMs = Date.now();
+    roundStartMs =
+      g && g.phase.kind === 'answering' && g.phase.until !== null ? g.phase.until - g.answerMs : Date.now();
     firstKeyMs = null;
     keystrokes = 0;
     pasted = false;
@@ -1331,7 +1398,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     prevRevealHideToggles = 0;
     const best = loadBest(browserStorage());
     prevBestDepth = best.kind === 'best' ? best.best.depth : Infinity;
-    resetRoundScratch(-1);
+    resetRoundScratch(-1, g);
   };
 
   const input = hooks.hud.root.querySelector<HTMLInputElement>('#guess');
@@ -1343,7 +1410,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     const g = hooks.game();
     ensureRun(g);
     if (g.phase.kind === 'answering' && g.phase.round !== trackedRound) {
-      resetRoundScratch(g.phase.round);
+      resetRoundScratch(g.phase.round, g);
     }
     return g;
   };
