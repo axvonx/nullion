@@ -35,6 +35,7 @@ import { browserFetchJson, checkOutside } from '../game/outside-check';
 import { mountUiScale, toCss } from './ui-scale';
 import { recordMiss } from '../game/misses';
 import { browserStorage } from '../game/daily-save';
+import { storageKey } from '../keys';
 
 /** Below this share of the answer time left, the watchdog goes into its low-time state. */
 export const LOW_TIME = 0.25;
@@ -345,8 +346,9 @@ ${REVEAL_HTML}`;
       const res = g.submit(guess, now());
       this.onSubmit(res, scene, g);
     });
-    // Editing a correction makes it just a new guess: drop the correction's mark and hint.
+    // Editing a correction makes it just a new guess: drop the correction's mark and hint, and persist the draft.
     this.input.addEventListener('input', () => {
+      this.saveDraft();
       if (!this.input.classList.contains('corrected')) return;
       this.input.classList.remove('corrected');
       this.els.feedback!.textContent = '';
@@ -492,10 +494,63 @@ ${REVEAL_HTML}`;
     }
   }
 
+  private draftScope(g: Game | undefined): string | null {
+    if (!g || this.demo || this.scrollMode || g.phase.kind !== 'answering') return null;
+    const r = g.rounds[g.phase.round];
+    if (!r) return null;
+    return `${g.mode}:${g.mode === 'daily' ? g.puzzle : g.seed}:${g.phase.round}:${r.question.id}`;
+  }
+
+  private saveDraft() {
+    const storage = browserStorage();
+    if (!storage) return;
+    const key = this.draftScope(this.game);
+    const val = this.input.value;
+    try {
+      if (!key || !val) storage.removeItem(storageKey('draft'));
+      else storage.setItem(storageKey('draft'), JSON.stringify({ k: key, v: val }));
+    } catch {
+      /* unavailable storage is an expected condition */
+    }
+  }
+
+  private clearDraft() {
+    const storage = browserStorage();
+    if (!storage) return;
+    try {
+      storage.removeItem(storageKey('draft'));
+    } catch {
+      /* unavailable storage is an expected condition */
+    }
+  }
+
+  private restoreDraft(g: Game) {
+    const key = this.draftScope(g);
+    const storage = browserStorage();
+    if (!key || !storage) {
+      this.input.value = '';
+      return;
+    }
+    try {
+      const raw = storage.getItem(storageKey('draft'));
+      if (raw) {
+        const parsed = JSON.parse(raw) as { k?: unknown; v?: unknown };
+        if (parsed.k === key && typeof parsed.v === 'string') {
+          this.input.value = parsed.v;
+          return;
+        }
+      }
+    } catch {
+      /* ignore corrupt draft */
+    }
+    this.input.value = '';
+  }
+
   setGame(g: Game, _dateLabel: string, statsSource?: () => StatsOutcome) {
     if (this.tutorial.isActive) this.tutorial.exit(false);
     this.game = g;
     this.historyPage = 'latest';
+    this.restoreDraft(g);
     // The watchdog submits whatever is typed when it fires (Game.tick).
     g.draft = () => (this.input.disabled ? '' : this.input.value);
     this.els.notice!.hidden = true;
@@ -904,6 +959,7 @@ ${REVEAL_HTML}`;
       if (r!.buzzer && this.buzzed !== p.round) {
         this.buzzed = p.round;
         this.input.value = '';
+        this.clearDraft();
         this.input.classList.remove('corrected');
         const lk = r!.locked;
         if (!r!.buzzer.accepted) recordMiss(browserStorage(), { q: r!.question.id, prompt: r!.question.prompt, guess: r!.buzzer.guess, at: this.clock() });
@@ -1104,6 +1160,7 @@ ${REVEAL_HTML}`;
         return;
       case 'rejected': {
         this.input.value = '';
+        this.clearDraft();
         fb.className = 'feedback fault';
         const cur = g.current();
         const url = missedAnswerUrl({ prompt: cur?.question.prompt, guesses: cur?.rejected, puzzle: g.puzzle });
@@ -1138,6 +1195,7 @@ ${REVEAL_HTML}`;
       }
       case 'duplicate':
         this.input.value = '';
+        this.clearDraft();
         fb.className = 'feedback';
         fb.textContent = text('console.duplicate', { name: res.entry.name });
         replay(fb, 'settle-in');
@@ -1145,6 +1203,7 @@ ${REVEAL_HTML}`;
       case 'suggestion':
         // Ask first: the typo is corrected in place and marked; Enter submits the correction, editing makes a new guess.
         this.input.value = res.entry.name;
+        this.saveDraft();
         this.input.classList.add('corrected');
         this.input.focus();
         this.input.setSelectionRange(res.entry.name.length, res.entry.name.length);
@@ -1155,6 +1214,7 @@ ${REVEAL_HTML}`;
         return;
       case 'accepted': {
         this.input.value = '';
+        this.clearDraft();
         const t = TIERS[res.entry.tier];
         fb.className = 'feedback ok';
         fb.textContent = res.corrected ? text('console.corrected', { name: res.entry.name }) : '';

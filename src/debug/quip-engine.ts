@@ -38,6 +38,7 @@ export interface RoundTelemetry {
   duplicateAttempts?: number;
   keystrokes?: number;
   ttfkSec?: number;
+  watchdogCommitted?: boolean;
   deletedBetterTier?: boolean;
   tabAwaySec?: number;
   typedBeforeAwayFrac?: number;
@@ -373,9 +374,10 @@ export const ONE_OFF_QUIPS: Record<string, readonly string[]> = {
     'Sub-two-second submit. Either genius or cached.',
     'Under two seconds for a rare cut.',
   ],
-  'buzzer-beater': [
-    'Committed on the final tick.',
-    'Beat the watchdog with under a second left.',
+  'watchdog-commit': [
+    'Watchdog flushed the buffer. It compiled.',
+    'Committed by timeout. Still valid.',
+    'The watchdog hit Enter for you.',
   ],
   'dead-air-huddle': [
     'Long silence, then straight to the answer.',
@@ -655,6 +657,7 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
   const duplicateAttempts = raw.duplicateAttempts ?? 0;
   const keystrokes = raw.keystrokes ?? 8;
   const ttfkSec = raw.ttfkSec ?? 3;
+  const watchdogCommitted = raw.watchdogCommitted ?? false;
   const deletedBetterTier = raw.deletedBetterTier ?? false;
   const tabAwaySec = raw.tabAwaySec ?? 0;
   const typedBeforeAwayFrac = raw.typedBeforeAwayFrac ?? 0;
@@ -1063,7 +1066,7 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
         [],
       ],
       ['sub-2s-sniper', RARE_TIERS.has(tier) && answerSec <= 2 && semanticRejects === 0, ['reflexive']],
-      ['buzzer-beater', rank > 0 && timerSec - answerSec <= 1, ['clock-rider']],
+      ['watchdog-commit', rank > 0 && watchdogCommitted, ['clock-rider']],
       ['dead-air-huddle', !phoning && RARE_TIERS.has(tier) && ttfkSec >= 14 && answerSec - ttfkSec <= 3 && semanticRejects === 0, []],
       ['duplicate-freeze', state.totalDuplicates >= 2 && duplicateAttempts > 0, []],
       ['curtain-peeker', hideTogglesPrevReveal >= 4, []],
@@ -1664,6 +1667,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
       duplicateAttempts,
       keystrokes: trackedRound === roundIdx ? keystrokes : kind === 'timeout' ? 0 : 8,
       ttfkSec,
+      watchdogCommitted: Boolean(r.buzzer?.accepted),
       deletedBetterTier: maxDraftRank > finalRank && finalRank > 0,
       tabAwaySec,
       typedBeforeAwayFrac,

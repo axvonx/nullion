@@ -164,4 +164,15 @@ describe('debug dynamic quip engine', () => {
     expect(dRestored.chosenKey).toBe(dOrig.chosenKey);
     expect(dRestored.quip).toBe(dOrig.quip);
   });
+
+  it('fires watchdog-commit only when the watchdog auto-submits an accepted draft', () => {
+    const s1 = createRunState('daily', 12);
+    stepQuipEngine(s1, { roundIdx: 0, tier: 'npe', answerSec: 10 });
+    const nearEnd = stepQuipEngine(s1, { roundIdx: 1, tier: 'leak', answerSec: 24.6, timerSec: 25, watchdogCommitted: false });
+    expect(nearEnd.chosenKey).not.toBe('watchdog-commit');
+
+    const autoSaved = stepQuipEngine(s1, { roundIdx: 2, tier: 'race', answerSec: 25, timerSec: 25, watchdogCommitted: true });
+    expect(autoSaved.chosenKey).toBe('watchdog-commit');
+    expect(autoSaved.kind).toBe('one-off');
+  });
 });

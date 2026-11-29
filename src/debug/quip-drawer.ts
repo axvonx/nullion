@@ -38,7 +38,7 @@ const KEY_LABELS: Record<string, string> = {
   'autocorrect-rescue': 'Fuzzy Rescue',
   'duplicate-freeze': 'Duplicate Freeze',
   'sub-2s-sniper': 'Sub-2s Sniper',
-  'buzzer-beater': 'Buzzer-Beater',
+  'watchdog-commit': 'Watchdog Commit',
   'dead-air-huddle': 'Dead-Air Huddle',
   'clutch-mode': 'Clutch Mode',
   priorities: 'Priorities',
