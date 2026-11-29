@@ -171,6 +171,8 @@ def main() -> None:
             if len(batches[-1]) + len(chunk) + 1 > BATCH and batches[-1]:
                 batches.append([])
             batches[-1] += [f"## source: {title}", *chunk]
+    if len(batches) > 99:  # the filter reads batch-NN.txt only (two digits): more would be silently skipped
+        raise RuntimeError(f"{cid}: {len(batches)} batches (over 99): the plan's sources are far too broad")
     for n, b in enumerate(batches):
         (out_dir / f"batch-{n:02d}.txt").write_text("\n".join(b) + "\n")
     total = sum(len(l) for _, l in sections)

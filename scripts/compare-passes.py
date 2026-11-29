@@ -44,7 +44,7 @@ def main() -> None:
         raise SystemExit(__doc__)
     tag = sys.argv[1]
     d = REPO / "scripts" / "bank" / "mined" / tag
-    batches = sorted(p for p in d.glob("batch-*.txt"))
+    batches = sorted(p for p in d.glob("batch-[0-9][0-9].txt"))
     if not batches:
         raise RuntimeError(f"{d}: no batches; run scripts/harvest.py {tag}")
     agreed, disputed, aliases, picks = [], [], {}, {}

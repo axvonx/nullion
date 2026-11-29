@@ -497,7 +497,7 @@ def stage_harvest(run: Run, force: bool) -> None:
                             f"rerun with --force to discard them and start this category over")
     clear_derived(run)
     out = py(run, "harvest", "harvest.py", run.cid)
-    batches = sorted(run.mined.glob("batch-*.txt"))
+    batches = sorted(run.mined.glob("batch-[0-9][0-9].txt"))
     lines = sum(len(b.read_text().splitlines()) for b in batches)
     if not batches or lines < 20:
         raise PipelineError(f"harvest produced {lines} lines in {len(batches)} batches: the plan's sources are too thin")
@@ -562,7 +562,7 @@ def filter_task(run: Run, batch: pathlib.Path, side: str) -> str:
 
 
 def stage_filter(run: Run) -> None:
-    batches = sorted(run.mined.glob("batch-*.txt"))
+    batches = sorted(run.mined.glob("batch-[0-9][0-9].txt"))
     if not batches:
         raise PipelineError(f"no batches in {run.mined.relative_to(REPO)}: harvest first")
     tasks = [(b, s) for b in batches for s in ("a", "b")]
