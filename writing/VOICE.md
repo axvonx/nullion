@@ -40,18 +40,18 @@ Two complementary registers that share the same dry, understated sensibility:
 Keep adjacent dynamic categories distinct so prose pools never collapse into duplicate jokes:
 
 - `reflexive` = habitual speed across rounds · `Sub-2s Sniper` = one-off instant recall on a rare tier.
-- `clock-rider` = chronic deliberation across rounds · `Final-Tick Buzzer Beater` = one-off sub-second photo finish.
+- `clock-rider` = chronic deliberation across rounds · `Watchdog Commit` = one-off timeout auto-submit of a valid buffer.
 - `brink` = the round you drop to 1 heart · `Clutch Mode` = one-off deep pull while already at 1 heart.
 - `Phoning a Friend` = unified tab-away + paste outside-help pool (suppresses `Dead-Air Huddle` on the same round).
 - `Priorities` = logging Field Manual props right after a timeout or heart loss.
-- **Cross-session openers** (`Revenge Run`, `Reliable Cron Job`, `Cold Boot Return`) belong on Round 0 only.
+- Round 0 is always clean neutral (no cross-session history bias in Daily or Endless).
 
 ## Examples to match
 
 - *"You timed out. This time I’ll save you, next time I won’t."*
 - *"Felt obscure. Half the room picked it."*
-- *"Still spamming inputs. Still unwinding far."*
-- *"Burned the whole clock. Still took the default."*
+- *"Flooded the parser, still landed deep."*
+- *"Watchdog flushed the buffer. It compiled."*
 - *"Had a deeper symbol. Backspaced out of it."*
 - *"Context switch detected. Convenient timing."*
 - *"Lost a heart, cataloged a prop. Priorities."*

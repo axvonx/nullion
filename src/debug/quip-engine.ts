@@ -1,6 +1,8 @@
+import quipsMd from '../../writing/debug/quips.md?raw';
 import { isSignificantFuzzyMatch } from '../core/match';
 import { layerAt, layerIndexAt, layersFor } from '../core/modes';
 import type { TierId } from '../core/tiers';
+import { parseWritingFile } from '../data/writing-format';
 import { browserStorage } from '../game/daily-save';
 import { loadBest } from '../game/endless-save';
 import type { Game, Round } from '../game/game';
@@ -177,226 +179,83 @@ export interface QuipDecision {
 }
 
 // ---------------------------------------------------------------------------
-// Prose Pools (all <= 60 chars even with longest Endless layer name, no '!')
+// Prose Pools (loaded from writing/debug/quips.md via strict writing-format)
 // ---------------------------------------------------------------------------
 
+const QUIP_ENTRIES = new Map(parseWritingFile('writing/debug/quips.md', quipsMd).map((s) => [s.key, s.texts]));
+
+function quipPool(key: string): readonly string[] {
+  const list = QUIP_ENTRIES.get(key);
+  if (!list || list.length === 0) throw new Error(`missing quip pool '${key}' in writing/debug/quips.md`);
+  return list;
+}
+
+function pairFrame(line: string): 'parallel' | 'pivot' | 'pair' {
+  if (line.includes('. Still ')) return 'parallel';
+  if (/, (?:yet|then|still) /i.test(line)) return 'pivot';
+  return 'pair';
+}
+
+function pairPool(key: string): readonly (readonly [string, string])[] {
+  return quipPool(key).map((line) => [pairFrame(line), line] as const);
+}
+
 export const NEUTRAL_QUIPS: Record<QuipTier, readonly string[]> = {
-  'off-by-one': [
-    'First thing on everyone’s mind.',
-    'Counts, and almost everyone said it.',
-    'Right at the top of the list.',
-    'Hard to miss. Easy to guess.',
-    'The default answer for a reason.',
-  ],
-  womm: [
-    'Felt obscure. Half the room picked it.',
-    'Everyone’s favorite “secret” answer.',
-    'Clever, and somehow still crowded.',
-    'A niche pick that isn’t niche anymore.',
-    'Reproduced locally by almost everyone.',
-  ],
-  npe: [
-    'A step past the obvious.',
-    'Common enough, though not first to mind.',
-    'Past the front row, still well known.',
-    'A familiar name, just slightly buried.',
-    'You skipped the headline and grabbed this.',
-  ],
-  leak: [
-    'Most players walked right past this one.',
-    'Quietly sitting below the surface.',
-    'Fewer people think to look here.',
-    'Starting to thin out down here.',
-    'Not many reached this far back.',
-  ],
-  race: [
-    'Hard to reproduce. Few players landed here.',
-    'Now you’re pulling from the back shelf.',
-    'Rare timing. Almost nobody grabs this.',
-    'Only a handful of players remember this.',
-    'Blink and you’d have missed it.',
-  ],
-  heisenbug: [
-    'Usually disappears the second you think of it.',
-    'A deep cut. Almost everyone misses this.',
-    'That one hides from nearly everyone.',
-    'You weren’t supposed to spot that.',
-    'Barely on the map, and you still found it.',
-  ],
-  bitflip: [
-    'Cosmic ray territory. Almost nobody finds this.',
-    'One stray particle in a million guesses.',
-    'The rarest answer on the board. You found it.',
-    'Statistically unlikely, yet here you are.',
-    'Nobody expects anyone to type that.',
-  ],
-  timeout: ['No answer, so no frames this round.'],
+  'off-by-one': quipPool('quips.neutral.off-by-one'),
+  womm: quipPool('quips.neutral.womm'),
+  npe: quipPool('quips.neutral.npe'),
+  leak: quipPool('quips.neutral.leak'),
+  race: quipPool('quips.neutral.race'),
+  heisenbug: quipPool('quips.neutral.heisenbug'),
+  bitflip: quipPool('quips.neutral.bitflip'),
+  timeout: quipPool('quips.neutral.timeout'),
 };
 
 export const DIM_QUIPS: Record<string, readonly string[]> = {
-  shallow: [
-    'Holding steady near the top frames.',
-    'Holding steady in the shallow end.',
-    'Staying comfortably close to {layer}.',
-    'One frame at a time up here.',
-  ],
-  deep: [
-    'Straight through {layer}. No stalls.',
-    'Living down in the deep end of the stack.',
-    'Consistently pulling from the bottom shelf.',
-    'Another deep cut. Not slowing down.',
-  ],
-  'break-up': [
-    'Flat baseline, then an abrupt spike.',
-    'Out of nowhere, straight into {layer}.',
-    'Broke off the surface in one jump.',
-    'Sharp recovery. Straight down the stack.',
-  ],
-  'break-down': [
-    'Early peak frame, steady decay since.',
-    'Back toward the surface after all that digging.',
-    'Losing depth after a strong stretch.',
-    'Taking a breather after the deep end.',
-  ],
-  fuzzer: [
-    'Threw inputs at the parser until one stuck.',
-    'Brute-forcing the prompt one guess at a time.',
-    'Noisy input stream. Something finally matched.',
-  ],
-  'womm-habit': [
-    'Works on your machine. Nowhere else.',
-    'Committed to the cliché picks this run.',
-    'Collected another WOMM. Testing the glitch shader.',
-  ],
-  'cleaned-up': [
-    'Stopped fuzzing. Found a clean symbol.',
-    'Noise cleared. First-try match.',
-  ],
-  reflexive: [
-    'Muscle memory beat the parser.',
-    'Zero-latency keyboard response.',
-    'Snap-locking prompts before the clock moves.',
-  ],
-  'clock-rider': [
-    'Milking every last tick on the watchdog.',
-    'Consistently cutting it close on the clock.',
-    'No rush. The watchdog can wait.',
-  ],
-  'idle-skipper': [
-    'Skipped that branch. Zero keystrokes.',
-    'Hands off the keyboard on that one.',
-  ],
-  oscillating: [
-    'No stable depth. Just alternating extremes.',
-    'Feast or famine across this stack.',
-    'Swinging from surface to basement and back.',
-  ],
+  shallow: quipPool('quips.dim.shallow'),
+  deep: quipPool('quips.dim.deep'),
+  'break-up': quipPool('quips.dim.break-up'),
+  'break-down': quipPool('quips.dim.break-down'),
+  fuzzer: quipPool('quips.dim.fuzzer'),
+  'womm-habit': quipPool('quips.dim.womm-habit'),
+  'cleaned-up': quipPool('quips.dim.cleaned-up'),
+  reflexive: quipPool('quips.dim.reflexive'),
+  'clock-rider': quipPool('quips.dim.clock-rider'),
+  'idle-skipper': quipPool('quips.dim.idle-skipper'),
+  oscillating: quipPool('quips.dim.oscillating'),
 };
 
 export const CURATED_PAIRS: Record<string, readonly (readonly [string, string])[]> = {
-  'fuzzer+deep': [
-    ['parallel', 'High input rate. Still unwinding deep.'],
-    ['pivot', 'Flooded the parser, still landed deep.'],
-  ],
-  'fuzzer+shallow': [
-    ['parallel', 'High input rate. Still dropping one frame.'],
-    ['pair', 'Threw guesses at it. Still took the default.'],
-  ],
-  'clock-rider+shallow': [
-    ['pair', 'Full clock spent. Returned a surface frame.'],
-    ['parallel', 'Still hugging the clock. Still dropping one frame.'],
-  ],
-  'clock-rider+deep': [
-    ['pair', 'Took every second. Found the deep symbol.'],
-    ['pivot', 'Burned the clock, yet landed in {layer}.'],
-  ],
-  'reflexive+shallow': [
-    ['parallel', 'Still locking fast. Still hugging the surface.'],
-    ['pair', 'Instant submit. One frame down.'],
-  ],
-  'reflexive+deep': [
-    ['pair', 'Zero-latency submit into {layer}.'],
-    ['parallel', 'Still twitch-locking. Still unwinding deep.'],
-  ],
-  'womm-habit+break-up': [
-    ['pivot', 'Leaned on WOMM all stack, then pulled a real cut.'],
-  ],
+  'fuzzer+deep': pairPool('quips.pair.fuzzer-deep'),
+  'fuzzer+shallow': pairPool('quips.pair.fuzzer-shallow'),
+  'clock-rider+shallow': pairPool('quips.pair.clock-rider-shallow'),
+  'clock-rider+deep': pairPool('quips.pair.clock-rider-deep'),
+  'reflexive+shallow': pairPool('quips.pair.reflexive-shallow'),
+  'reflexive+deep': pairPool('quips.pair.reflexive-deep'),
+  'womm-habit+break-up': pairPool('quips.pair.womm-habit-break-up'),
 };
 
 export const STAKES_QUIPS: Record<string, readonly string[]> = {
-  brink: [
-    'One heart left. Still refusing to segfault.',
-    'Down to the last heart. Watch the clock.',
-  ],
-  healed: [
-    'Bit Flip patched a heart back in.',
-    'Cosmic ray bought you another heart.',
-  ],
-  'new-best': [
-    'Deeper than you’ve ever been.',
-    'New personal depth record on this run.',
-  ],
-  'milestone-ring-2': [
-    'Below the hypervisor. Time stops down here.',
-    'Entered Ring -2. The OS is frozen above you.',
-  ],
-  'milestone-uarch': [
-    'Past the firmware, into branch predictors.',
-    'Inside microarchitecture. Bare metal ahead.',
-  ],
-  'milestone-landauer': [
-    'Thermodynamic floor. One bit at a time.',
-    'Landauer’s limit. Nowhere deeper to go.',
-  ],
+  brink: quipPool('quips.stakes.brink'),
+  healed: quipPool('quips.stakes.healed'),
+  'new-best': quipPool('quips.stakes.new-best'),
+  'milestone-ring-2': quipPool('quips.stakes.milestone-ring-2'),
+  'milestone-uarch': quipPool('quips.stakes.milestone-uarch'),
+  'milestone-landauer': quipPool('quips.stakes.milestone-landauer'),
 };
 
 export const ONE_OFF_QUIPS: Record<string, readonly string[]> = {
-  'deleted-better': [
-    'Had a deeper symbol. Backspaced out of it.',
-    'Typed a rarer answer, then talked yourself out.',
-  ],
-  'hint-baiter': [
-    'Paid the two-guess toll for the hint.',
-    'Two probe inputs to unlock the hint. Clean.',
-  ],
-  'autocorrect-rescue': [
-    'Saved by fuzzy matching. Barely.',
-    'The parser is doing heavy lifting today.',
-  ],
-  'duplicate-freeze': [
-    'Still on the stack from earlier.',
-    'Tried to push a frame that’s already there.',
-  ],
-  'sub-2s-sniper': [
-    'Sub-two-second submit. Either genius or cached.',
-    'Under two seconds for a rare cut.',
-  ],
-  'watchdog-commit': [
-    'Watchdog flushed the buffer. It compiled.',
-    'Committed by timeout. Still valid.',
-    'The watchdog hit Enter for you.',
-  ],
-  'dead-air-huddle': [
-    'Long silence, then straight to the answer.',
-    'Quiet for most of the clock, then a clean hit.',
-  ],
-  'clutch-mode': [
-    'Coasts on three hearts. Hunts Bit Flips on one.',
-    'One heart left seems to sharpen your aim.',
-  ],
-  priorities: [
-    'Lost a heart, cataloged a prop. Priorities.',
-    'Ignoring the stack trace to poke the scenery.',
-  ],
-  'curtain-peeker': [
-    'The stack does not change when you blink.',
-    'Toggled the veil repeatedly. Still the same stack.',
-  ],
-  'phoning-a-friend': [
-    'Context switch detected. Convenient timing.',
-    'External lookup returned a rare symbol.',
-    'Left the tab. Came back with a rare pick.',
-  ],
+  'deleted-better': quipPool('quips.one-off.deleted-better'),
+  'hint-baiter': quipPool('quips.one-off.hint-baiter'),
+  'autocorrect-rescue': quipPool('quips.one-off.autocorrect-rescue'),
+  'duplicate-freeze': quipPool('quips.one-off.duplicate-freeze'),
+  'sub-2s-sniper': quipPool('quips.one-off.sub-2s-sniper'),
+  'watchdog-commit': quipPool('quips.one-off.watchdog-commit'),
+  'dead-air-huddle': quipPool('quips.one-off.dead-air-huddle'),
+  'clutch-mode': quipPool('quips.one-off.clutch-mode'),
+  priorities: quipPool('quips.one-off.priorities'),
+  'curtain-peeker': quipPool('quips.one-off.curtain-peeker'),
+  'phoning-a-friend': quipPool('quips.one-off.phoning-a-friend'),
 };
 
 // ---------------------------------------------------------------------------
