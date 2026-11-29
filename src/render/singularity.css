@@ -17,7 +17,8 @@
   image-rendering: pixelated;
 }
 
-/* During Act 4 (victory card up), keep the card narrow so the replay wall & bouncing props frame it, popping cleanly out from the singularity. */
+/* During Act 4 (victory card up), keep the card narrow so the replay wall & bouncing props frame it,
+   popping in with underdamped spring physics (stiffness ≈ 460, damping ≈ 14, ζ ≈ 0.32) + squash-and-stretch wobble. */
 #app.in-singularity .console.has-result {
   z-index: 52;
   width: min(560px, calc(100vw / var(--ui, 1) - 44px));
@@ -25,23 +26,42 @@
   background: rgba(14, 12, 22, 0.94);
   box-shadow: 0 0 0 2px rgba(156, 224, 255, 0.45), 0 18px 60px rgba(0, 0, 0, 0.85);
   transform-origin: center center;
-  animation: sg-card-pop-out 560ms cubic-bezier(0.18, 1.28, 0.36, 1) both;
+  animation: sg-card-spring-pop 760ms linear both;
 }
 
-@keyframes sg-card-pop-out {
+/* Underdamped harmonic oscillator pop: rapid expansion -> distinct elastic overshoot -> decaying squash/stretch wobble -> rest. */
+@keyframes sg-card-spring-pop {
   0% {
     opacity: 0;
-    transform: scale(0.14) translateY(22px);
-    filter: brightness(2.2);
+    transform: scale(0.05, 0.05) translateY(18px);
+    filter: brightness(2.4);
+  }
+  12% {
+    opacity: 1;
+    transform: scale(0.76, 1.18) translateY(-6px);
+    filter: brightness(1.45);
+  }
+  26% {
+    opacity: 1;
+    transform: scale(1.16, 0.88) translateY(3px);
+    filter: brightness(1.12);
+  }
+  42% {
+    transform: scale(0.93, 1.08) translateY(-2px);
+    filter: none;
   }
   58% {
-    opacity: 1;
-    transform: scale(1.04) translateY(-3px);
-    filter: brightness(1.18);
+    transform: scale(1.05, 0.96) translateY(1px);
+  }
+  74% {
+    transform: scale(0.98, 1.025) translateY(0);
+  }
+  88% {
+    transform: scale(1.012, 0.992);
   }
   100% {
     opacity: 1;
-    transform: scale(1) translateY(0);
+    transform: scale(1, 1) translateY(0);
     filter: none;
   }
 }

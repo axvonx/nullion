@@ -309,17 +309,17 @@ void main() {
   // so all 4 screen edges stay 100% filled with ZERO circular distortion or middle bulge.
   float stageA = smoothstep(0.0, 0.34, p);
 
-  // Stage B1 (0.34 -> 0.89, ~2.86s): DRASTICALLY EXAGGERATED anchored-edge spaghettification!
+  // Stage B1 (0.34 -> 0.955, ~3.2s): DRASTICALLY EXAGGERATED anchored-edge spaghettification!
   // All 4 rectangular screen borders are FORCED 100% anchored while the entire interior stretches violently inward.
-  float b1 = clamp((p - 0.34) / 0.55, 0.0, 1.0);
+  float b1 = clamp((p - 0.34) / 0.615, 0.0, 1.0);
   float strain = pow(b1, 1.45);
-  float spag = strain * 11.5;
+  float spag = strain * 12.5;
   // Subtle high-tension straining tremor right as the anchored fabric approaches breaking point
-  float tremor = sin(b1 * 38.0) * 0.006 * pow(b1, 2.2);
+  float tremor = sin(b1 * 42.0) * 0.006 * pow(b1, 2.2);
 
-  // Stage B2 (0.89 -> 1.00, ~0.57s): POP off the anchored edges and zoom EVERYTHING straight into u_origin really quickly!
-  float b2 = clamp((p - 0.89) / 0.11, 0.0, 1.0);
-  float collapse = max(0.001, 1.0 - pow(b2, 1.55));
+  // Stage B2 (0.955 -> 1.00, ~0.23s): Blisteringly rapid release off the 4 anchored edges straight into u_origin!
+  float b2 = clamp((p - 0.955) / 0.045, 0.0, 1.0);
+  float collapse = max(0.0008, 1.0 - pow(b2, 1.85));
 
   // Compute exact ray distance to the 4 rectangular viewport borders so ALL 4 EDGES stay 100% pinned during Stage B1!
   vec2 d = v_uv - u_origin;
@@ -515,7 +515,6 @@ export class SingularityFinale {
   private startedAt = 0;
   private lastAt = 0;
   private reduced = false;
-  private popPlayed = false;
   private blackoutPlayed = false;
   private explodePlayed = false;
   private cardShown = false;
@@ -544,7 +543,6 @@ export class SingularityFinale {
     this.reduced = reducedMotion();
     this.startedAt = performance.now();
     this.lastAt = this.startedAt;
-    this.popPlayed = false;
     this.blackoutPlayed = false;
     this.explodePlayed = false;
     this.cardShown = false;
@@ -863,15 +861,11 @@ export class SingularityFinale {
   private renderPull(ctx: CanvasRenderingContext2D, p: number) {
     const { x: cx, y: cy } = this.originPoint();
     // Stage A (0..0.34): widen & pull full stack into view.
-    // Stage B1 (0.34..0.89, ~2.86s): drastically exaggerated anchored-edge stretching.
-    // Stage B2 (0.89..1.00, ~0.57s): POP off the anchored edges + lightning-fast zoom straight into (cx, cy)!
-    const b1 = clamp((p - 0.34) / 0.55, 0, 1);
-    const b2 = clamp((p - 0.89) / 0.11, 0, 1);
-    if (!this.popPlayed && p >= 0.89) {
-      this.popPlayed = true;
-      sound.singularityPop((this.reduced ? REDUCED_PULL_MS : PULL_MS) * 0.11 / 1000);
-    }
-    const pointCollapse = Math.max(0, 1 - Math.pow(b2, 1.55));
+    // Stage B1 (0.34..0.955, ~3.2s): drastically exaggerated anchored-edge stretching.
+    // Stage B2 (0.955..1.00, ~0.23s): ultra-rapid snap off the anchored edges straight into (cx, cy) — no separate pop SFX.
+    const b1 = clamp((p - 0.34) / 0.615, 0, 1);
+    const b2 = clamp((p - 0.955) / 0.045, 0, 1);
+    const pointCollapse = Math.max(0, 1 - Math.pow(b2, 1.85));
 
     // Pure black backdrop behind the collapsing stack & UI
     ctx.fillStyle = '#000000';
