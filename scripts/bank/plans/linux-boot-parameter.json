@@ -12,7 +12,8 @@
   {
    "tree": "src/linux-admin-guide",
    "file": "Documentation/admin-guide/kernel-parameters.txt",
-   "regex": "^\\t([a-zA-Z][\\w.-]*)[=\\s]"
+   "regex": "^\\t([a-zA-Z][\\w.-]*)[=\\s]",
+   "partial": "prose documentation: only the tab-indented parameter headings are entries, the rest describes them"
   }
  ],
  "wiki": [

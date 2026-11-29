@@ -3,7 +3,8 @@
   {
    "tree": "src/linux",
    "file": "include/uapi/linux/capability.h",
-   "regex": "^#define (CAP_[A-Z_]+)\\s+\\d+"
+   "regex": "^#define (CAP_[A-Z_]+)\\s+\\d+",
+   "partial": "a C header: only the numbered #define CAP_* lines are capabilities"
   }
  ],
  "wiki": [

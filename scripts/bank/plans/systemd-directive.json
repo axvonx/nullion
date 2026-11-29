@@ -13,67 +13,80 @@
   {
    "tree": "src/systemd",
    "file": "src/core/load-fragment-gperf.gperf.in",
-   "regex": "^[A-Za-z]+\\.([A-Za-z0-9]+),"
+   "regex": "^[A-Za-z]+\\.([A-Za-z0-9]+),",
+   "partial": "a gperf table with %-sections and C code around the Section.Key lines"
   },
   {
    "tree": "src/systemd",
    "file": "man/systemd.unit.xml",
-   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>",
+   "partial": "a DocBook man page: only <varname>Key=</varname> mentions are directives"
   },
   {
    "tree": "src/systemd",
    "file": "man/systemd.service.xml",
-   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>",
+   "partial": "a DocBook man page: only <varname>Key=</varname> mentions are directives"
   },
   {
    "tree": "src/systemd",
    "file": "man/systemd.exec.xml",
-   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>",
+   "partial": "a DocBook man page: only <varname>Key=</varname> mentions are directives"
   },
   {
    "tree": "src/systemd",
    "file": "man/systemd.kill.xml",
-   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>",
+   "partial": "a DocBook man page: only <varname>Key=</varname> mentions are directives"
   },
   {
    "tree": "src/systemd",
    "file": "man/systemd.resource-control.xml",
-   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>",
+   "partial": "a DocBook man page: only <varname>Key=</varname> mentions are directives"
   },
   {
    "tree": "src/systemd",
    "file": "man/systemd.socket.xml",
-   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>",
+   "partial": "a DocBook man page: only <varname>Key=</varname> mentions are directives"
   },
   {
    "tree": "src/systemd",
    "file": "man/systemd.timer.xml",
-   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>",
+   "partial": "a DocBook man page: only <varname>Key=</varname> mentions are directives"
   },
   {
    "tree": "src/systemd",
    "file": "man/systemd.path.xml",
-   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>",
+   "partial": "a DocBook man page: only <varname>Key=</varname> mentions are directives"
   },
   {
    "tree": "src/systemd",
    "file": "man/systemd.mount.xml",
-   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>",
+   "partial": "a DocBook man page: only <varname>Key=</varname> mentions are directives"
   },
   {
    "tree": "src/systemd",
    "file": "man/systemd.automount.xml",
-   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>",
+   "partial": "a DocBook man page: only <varname>Key=</varname> mentions are directives"
   },
   {
    "tree": "src/systemd",
    "file": "man/systemd.slice.xml",
-   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>",
+   "partial": "a DocBook man page: only <varname>Key=</varname> mentions are directives"
   },
   {
    "tree": "src/systemd",
    "file": "man/systemd.scope.xml",
-   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>"
+   "regex": "<varname>([A-Za-z][A-Za-z0-9]*)=</varname>",
+   "partial": "a DocBook man page: only <varname>Key=</varname> mentions are directives"
   }
  ],
  "context": [

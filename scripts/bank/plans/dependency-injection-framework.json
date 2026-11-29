@@ -8,7 +8,8 @@
   {
    "tree": "src/awesome-javascript",
    "file": "README.md",
-   "regex": "^\\* \\[([^\\]]+)\\].*[Ii]njection"
+   "regex": "^\\* \\[([^\\]]+)\\].*[Ii]njection",
+   "partial": "awesome-javascript is a list of every kind of JS library; only lines that mention injection are DI frameworks"
   },
   {
    "tree": "refs",

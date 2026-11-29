@@ -41,22 +41,26 @@
   {
    "tree": "src/linux",
    "file": "include/uapi/asm-generic/signal.h",
-   "regex": "^\\s*#\\s*define\\s+(SIG[A-Z0-9]+)\\b"
+   "regex": "^\\s*#\\s*define\\s+(SIG[A-Z0-9]+)\\b",
+   "partial": "a C header: only #define SIG* lines are signals"
   },
   {
    "tree": "src/freebsd-signal",
    "file": "sys/sys/signal.h",
-   "regex": "^\\s*#\\s*define\\s+(SIG[A-Z0-9]+)\\b"
+   "regex": "^\\s*#\\s*define\\s+(SIG[A-Z0-9]+)\\b",
+   "partial": "a C header: only #define SIG* lines are signals"
   },
   {
    "tree": "src/xnu",
    "file": "bsd/sys/signal.h",
-   "regex": "^\\s*#\\s*define\\s+(SIG[A-Z0-9]+)\\b"
+   "regex": "^\\s*#\\s*define\\s+(SIG[A-Z0-9]+)\\b",
+   "partial": "a C header: only #define SIG* lines are signals"
   },
   {
    "tree": "src/illumos-gate",
    "file": "usr/src/uts/common/sys/signal.h",
-   "regex": "^\\s*#\\s*define\\s+(SIG[A-Z0-9]+)\\b"
+   "regex": "^\\s*#\\s*define\\s+(SIG[A-Z0-9]+)\\b",
+   "partial": "a C header: only #define SIG* lines are signals"
   }
  ],
  "covers": {

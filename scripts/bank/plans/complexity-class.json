@@ -1,5 +1,23 @@
 {
- "sparse": [{"repo": "RJSanders/Complexity-Zoology", "dir": "complexity-zoology", "paths": ["data"]}],
- "extract": [{"tree": "src/complexity-zoology", "file": "data/classes.txt", "regex": "^([^\\s:<=]+) : ([^:\\n]+?)(?: : .*)?$"}],
- "context": ["complexity", "complexity class"]
+ "sparse": [
+  {
+   "repo": "RJSanders/Complexity-Zoology",
+   "dir": "complexity-zoology",
+   "paths": [
+    "data"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/complexity-zoology",
+   "file": "data/classes.txt",
+   "regex": "^([^\\s:<=]+) : ([^:\\n]+?)(?: : .*)?$",
+   "partial": "the zoo's data file also holds inclusion relations (A < B, A = B); only the class lines are entries"
+  }
+ ],
+ "context": [
+  "complexity",
+  "complexity class"
+ ]
 }

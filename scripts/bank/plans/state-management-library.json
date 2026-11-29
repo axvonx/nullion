@@ -26,17 +26,20 @@
   {
    "tree": "src/awesome-react",
    "file": "README.md",
-   "regex": "^\\s*[-*] \\[([^\\]]+)\\]"
+   "regex": "^\\s*[-*] \\[([^\\]]+)\\]",
+   "partial": "an awesome list of every kind of library; the filter keeps the state-management ones"
   },
   {
    "tree": "src/awesome-vue",
    "file": "README.md",
-   "regex": "^\\s*[-*] \\[([^\\]]+)\\]"
+   "regex": "^\\s*[-*] \\[([^\\]]+)\\]",
+   "partial": "an awesome list of every kind of library; the filter keeps the state-management ones"
   },
   {
    "tree": "src/awesome-javascript",
    "file": "README.md",
-   "regex": "^\\s*[-*] \\[([^\\]]+)\\]"
+   "regex": "^\\s*[-*] \\[([^\\]]+)\\]",
+   "partial": "an awesome list of every kind of library; the filter keeps the state-management ones"
   }
  ],
  "wiki": [

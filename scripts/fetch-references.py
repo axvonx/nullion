@@ -42,6 +42,10 @@ Git sources are shallow clones (depth 1), kept up to date by `git pull` only whe
   xunit-smells  xunitpatterns.com's Test Smells index (Meszaros, xUnit Test Patterns) + xunit-test-smells.txt.
   linux-tracers the ftrace tracers the kernel registers (`.name = "..."` in kernel/trace/*.c of the local kernel
                 tree, fetch-corpora.py kernel) as linux-ftrace-tracers.txt: one tracer per line.
+  x86-sdm       felixcloutier.com/x86 (an index of the Intel SDM's instruction pages) + x86-sdm-index.tsv:
+                "<page slug>\t<mnemonic>\t<title>" per row; mnemonics sharing a slug are one SDM page (MOVS, MOVSB...).
+  x86-ext       x86-extensions.tsv from the local uops.info instructions.xml (uops above): "<mnemonic>\t<extension>",
+                one row per instruction class and extension (_LOCK and operand-form suffixes dropped).
   postmortems   danluu/post-mortems README + postmortems.txt: one public incident write-up per line,
                 "<company> (<year from the link, or ?>): <what happened>".
   gh-topic-di   the 300 most-starred GitHub repos tagged dependency-injection (any language), via `gh api`, as
@@ -290,6 +294,33 @@ def linux_tracers() -> None:
     write_derived(REFS / "linux-ftrace-tracers.txt", "\n".join(sorted(names)) + "\n", str(src), f"{len(names)} ftrace tracers")
 
 
+def x86_sdm() -> None:
+    url = "https://www.felixcloutier.com/x86/"
+    src = REFS / "x86-sdm-index.html"
+    fc.download(url, src)
+    rows = re.findall(r"<tr><td><a href='/x86/([^']+)'>([^<]+)</a></td><td>([^<]*)</td></tr>", src.read_text(errors="replace"))
+    if len(rows) < 900:
+        raise RuntimeError(f"x86-sdm: only {len(rows)} rows parsed from {url} (layout changed?)")
+    write_derived(REFS / "x86-sdm-index.tsv", "\n".join(f"{s}\t{html.unescape(m).strip()}\t{html.unescape(t).strip()}" for s, m, t in rows) + "\n",
+                  url, f"{len(rows)} mnemonics on {len({s for s, _, _ in rows})} SDM pages")
+
+
+def x86_ext() -> None:
+    src = REFS / "uops-instructions.xml"
+    if not src.exists():
+        raise RuntimeError(f"x86-ext: no {src} (python3 -I scripts/fetch-references.py uops)")
+    rows = set()
+    for m in re.finditer(r"<instruction ([^>]*)>", src.read_text(errors="replace")):
+        a = dict(re.findall(r'([\w-]+)="([^"]*)"', m.group(1)))
+        ic = (a.get("iclass") or "").upper()
+        ic = re.sub(r"_(LOCK|XMM|NP|REP|REPE|REPNE|SSE4|NOREX|ZU|NF)$", "", ic)
+        if ic and "_" not in ic:
+            rows.add((ic, a.get("extension", "?")))
+    if len(rows) < 1000:
+        raise RuntimeError(f"x86-ext: only {len(rows)} classes")
+    write_derived(REFS / "x86-extensions.tsv", "\n".join(f"{i}\t{e}" for i, e in sorted(rows)) + "\n", str(src), f"{len(rows)} classes")
+
+
 def man_pages() -> None:
     git("man-pages", "https://git.kernel.org/pub/scm/docs/man-pages/man-pages.git")
     root = REFS / "git" / "man-pages"
@@ -434,6 +465,8 @@ SOURCES = {
     "awesome-di": awesome_di,
     "xunit-smells": xunit_smells,
     "linux-tracers": linux_tracers,
+    "x86-sdm": x86_sdm,
+    "x86-ext": x86_ext,
     "postmortems": postmortems,
     "gh-topic-di": lambda: gh_topic("dependency-injection"),
     "blender-noise": blender_noise,

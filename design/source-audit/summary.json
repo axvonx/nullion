@@ -1,0 +1,3677 @@
+{
+ "3d-model-file-format": {
+  "answers": 60,
+  "best_source": [
+   "Category:CAD file formats",
+   44
+  ],
+  "has_scope": false,
+  "missing": 35,
+  "score": 78.3,
+  "status": "approved",
+  "top": [
+   [
+    "DCC application native scene and project formats",
+    6
+   ],
+   [
+    "Point-cloud, scan and terrain formats",
+    6
+   ]
+  ]
+ },
+ "acpi-table": {
+  "answers": 61,
+  "best_source": [
+   "src/acpica/source/include",
+   0
+  ],
+  "has_scope": true,
+  "missing": 4,
+  "score": 4.0,
+  "status": "draft",
+  "top": [
+   [
+    "platform and boot",
+    4
+   ],
+   [
+    "root pointers",
+    0
+   ]
+  ]
+ },
+ "apple-macintosh-model": {
+  "answers": 66,
+  "best_source": [
+   "mamedev/mame src/mame/apple",
+   115
+  ],
+  "has_scope": true,
+  "missing": 45,
+  "score": 96.0,
+  "status": "draft",
+  "top": [
+   [
+    "modular 68k",
+    10
+   ],
+   [
+    "portables",
+    8
+   ]
+  ]
+ },
+ "approximate-nearest-neighbor-index": {
+  "answers": 61,
+  "best_source": [
+   "Category:Trees (data structures)",
+   204
+  ],
+  "has_scope": true,
+  "missing": 41,
+  "score": 104.0,
+  "status": "draft",
+  "top": [
+   [
+    "named libraries",
+    8
+   ],
+   [
+    "graph-based",
+    6
+   ]
+  ]
+ },
+ "architectural-pattern": {
+  "answers": 68,
+  "best_source": [
+   "Category:Distributed computing architecture",
+   948
+  ],
+  "has_scope": true,
+  "missing": 21,
+  "score": 109.0,
+  "status": "draft",
+  "top": [
+   [
+    "Event and messaging",
+    4
+   ],
+   [
+    "Data flow and storage",
+    4
+   ]
+  ]
+ },
+ "arm-core": {
+  "answers": 87,
+  "best_source": [
+   "ARM-software/CMSIS_5 CMSIS/Core/Include",
+   28
+  ],
+  "has_scope": true,
+  "missing": 29,
+  "score": 57.3,
+  "status": "draft",
+  "top": [
+   [
+    "Classic ARM cores",
+    10
+   ],
+   [
+    "Custom ARM-architecture cores from licensees",
+    8
+   ]
+  ]
+ },
+ "benchmarking-tool": {
+  "answers": 178,
+  "best_source": [
+   "WebKit/WebKit PerformanceTests",
+   39
+  ],
+  "has_scope": true,
+  "missing": 58,
+  "score": 91.0,
+  "status": "draft",
+  "top": [
+   [
+    "load and HTTP generators",
+    8
+   ],
+   [
+    "memory and HPC",
+    8
+   ]
+  ]
+ },
+ "block-cipher": {
+  "answers": 56,
+  "best_source": [
+   "Category:Block ciphers",
+   95
+  ],
+  "has_scope": false,
+  "missing": 33,
+  "score": 118.0,
+  "status": "approved",
+  "top": [
+   [
+    "Lightweight ciphers for constrained devices",
+    10
+   ],
+   [
+    "Pre-AES Feistel and DES-lineage (1970s-1990s)",
+    5
+   ]
+  ]
+ },
+ "bluetooth-profile": {
+  "answers": 56,
+  "best_source": [
+   "bluez/bluez profiles/audio",
+   25
+  ],
+  "has_scope": true,
+  "missing": 2,
+  "score": 27.0,
+  "status": "draft",
+  "top": [
+   [
+    "networking",
+    1
+   ],
+   [
+    "health and generic access",
+    1
+   ]
+  ]
+ },
+ "bootloader": {
+  "answers": 62,
+  "best_source": [
+   "Category:Boot loaders",
+   24
+  ],
+  "has_scope": true,
+  "missing": 27,
+  "score": 61.0,
+  "status": "draft",
+  "top": [
+   [
+    "Named boot stages a project calls its loader",
+    6
+   ],
+   [
+    "Embedded and board loaders",
+    5
+   ]
+  ]
+ },
+ "bug": {
+  "answers": 109,
+  "best_source": [
+   "Category:Computer security exploits",
+   450
+  ],
+  "has_scope": false,
+  "missing": 46,
+  "score": 108.0,
+  "status": "approved",
+  "top": [
+   [
+    "Concurrency defects",
+    7
+   ],
+   [
+    "Resource management defects",
+    6
+   ]
+  ]
+ },
+ "bug-tracker": {
+  "answers": 60,
+  "best_source": [
+   "https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems",
+   0
+  ],
+  "has_scope": true,
+  "missing": 41,
+  "score": 48.0,
+  "status": "draft",
+  "top": [
+   [
+    "hosted commercial trackers",
+    9
+   ],
+   [
+    "project-run trackers",
+    9
+   ]
+  ]
+ },
+ "build-tool": {
+  "answers": 79,
+  "best_source": [
+   "spack/spack-packages repos/spack_repo/builtin/packages",
+   993
+  ],
+  "has_scope": true,
+  "missing": 38,
+  "score": 168.0,
+  "status": "draft",
+  "top": [
+   [
+    "language-native",
+    7
+   ],
+   [
+    "task runners and bundlers",
+    7
+   ]
+  ]
+ },
+ "bus-standard": {
+  "answers": 83,
+  "best_source": [
+   "Category:Computer buses",
+   360
+  ],
+  "has_scope": false,
+  "missing": 39,
+  "score": 106.0,
+  "status": "draft",
+  "top": [
+   [
+    "PCI-family expansion buses",
+    5
+   ],
+   [
+    "Storage controller and drive interfaces",
+    5
+   ]
+  ]
+ },
+ "cache-replacement-policy": {
+  "answers": 60,
+  "best_source": [
+   "kernel/linux-src/mm",
+   0
+  ],
+  "has_scope": true,
+  "missing": 11,
+  "score": 12.0,
+  "status": "draft",
+  "top": [
+   [
+    "Recency",
+    2
+   ],
+   [
+    "Queue and sweep",
+    2
+   ]
+  ]
+ },
+ "ci-service": {
+  "answers": 61,
+  "best_source": [
+   "Category:Build automation",
+   50
+  ],
+  "has_scope": true,
+  "missing": 45,
+  "score": 73.3,
+  "status": "draft",
+  "top": [
+   [
+    "Gating and build-farm systems",
+    10
+   ],
+   [
+    "Pipeline and workflow engines run for CI",
+    6
+   ]
+  ]
+ },
+ "clustering-algorithm": {
+  "answers": 52,
+  "best_source": [
+   "Category:Artificial neural networks",
+   255
+  ],
+  "has_scope": false,
+  "missing": 52,
+  "score": 93.0,
+  "status": "approved",
+  "top": [
+   [
+    "Graph, community and spectral",
+    7
+   ],
+   [
+    "Linkage-based hierarchical",
+    6
+   ]
+  ]
+ },
+ "code-formatter": {
+  "answers": 142,
+  "best_source": [
+   "uncrustify/uncrustify src",
+   117
+  ],
+  "has_scope": true,
+  "missing": 40,
+  "score": 52.0,
+  "status": "draft",
+  "top": [
+   [
+    "Language-official formatters",
+    9
+   ],
+   [
+    "Data and query formatters",
+    9
+   ]
+  ]
+ },
+ "code-smell": {
+  "answers": 91,
+  "best_source": [
+   "Category:Software engineering folklore",
+   27
+  ],
+  "has_scope": true,
+  "missing": 10,
+  "score": 26.0,
+  "status": "draft",
+  "top": [
+   [
+    "Folk and anti-pattern smells",
+    5
+   ],
+   [
+    "Domain smells that experts name",
+    5
+   ]
+  ]
+ },
+ "collision-detection-algorithm": {
+  "answers": 46,
+  "best_source": [
+   "Category:Computational geometry",
+   195
+  ],
+  "has_scope": true,
+  "missing": 16,
+  "score": 43.3,
+  "status": "draft",
+  "top": [
+   [
+    "Broad-phase partitioning",
+    3
+   ],
+   [
+    "Mesh and triangle tests",
+    3
+   ]
+  ]
+ },
+ "color-space": {
+  "answers": 73,
+  "best_source": [
+   "Category:Color models",
+   61
+  ],
+  "has_scope": false,
+  "missing": 44,
+  "score": 73.3,
+  "status": "draft",
+  "top": [
+   [
+    "Hue-based cylindrical and device-oriented models",
+    9
+   ],
+   [
+    "Subtractive print and ink spaces",
+    7
+   ]
+  ]
+ },
+ "column-encoding-scheme": {
+  "answers": 51,
+  "best_source": [
+   "Category:Data compression",
+   386
+  ],
+  "has_scope": true,
+  "missing": 11,
+  "score": 122.7,
+  "status": "draft",
+  "top": [
+   [
+    "dictionary",
+    2
+   ],
+   [
+    "delta",
+    2
+   ]
+  ]
+ },
+ "combinatorial-optimization-heuristic": {
+  "answers": 82,
+  "best_source": [
+   "Category:Search algorithms",
+   260
+  ],
+  "has_scope": true,
+  "missing": 33,
+  "score": 110.0,
+  "status": "draft",
+  "top": [
+   [
+    "swarm and colony",
+    7
+   ],
+   [
+    "construction heuristics",
+    6
+   ]
+  ]
+ },
+ "compiler": {
+  "answers": 70,
+  "best_source": [
+   "refs/wikipedia-lists/List_of_compilers.json",
+   0
+  ],
+  "has_scope": false,
+  "missing": 87,
+  "score": 114.0,
+  "status": "approved",
+  "top": [
+   [
+    "C and C++ native compilers",
+    10
+   ],
+   [
+    "JVM, .NET and managed-bytecode compilers",
+    10
+   ]
+  ]
+ },
+ "compiler-optimization": {
+  "answers": 90,
+  "best_source": [
+   "llvm/llvm-project llvm/lib/Transforms/Utils",
+   90
+  ],
+  "has_scope": false,
+  "missing": 59,
+  "score": 236.0,
+  "status": "approved",
+  "top": [
+   [
+    "loop structure transformations",
+    7
+   ],
+   [
+    "interprocedural optimization and inlining",
+    7
+   ]
+  ]
+ },
+ "complexity-class": {
+  "answers": 102,
+  "best_source": [
+   "Category:Complexity classes",
+   60
+  ],
+  "has_scope": false,
+  "missing": 72,
+  "score": 189.3,
+  "status": "approved",
+  "top": [
+   [
+    "circuit and parallel classes",
+    9
+   ],
+   [
+    "deterministic and nondeterministic time/space bounds",
+    8
+   ]
+  ]
+ },
+ "computational-geometry-algorithm": {
+  "answers": 78,
+  "best_source": [
+   "Category:Computational geometry",
+   179
+  ],
+  "has_scope": true,
+  "missing": 17,
+  "score": 38.7,
+  "status": "draft",
+  "top": [
+   [
+    "triangulation and mesh refinement",
+    3
+   ],
+   [
+    "distance and collision",
+    3
+   ]
+  ]
+ },
+ "computational-model": {
+  "answers": 185,
+  "best_source": [
+   "Category:Theory of computation",
+   459
+  ],
+  "has_scope": true,
+  "missing": 60,
+  "score": 177.7,
+  "status": "draft",
+  "top": [
+   [
+    "calculi",
+    10
+   ],
+   [
+    "neural models",
+    9
+   ]
+  ]
+ },
+ "computing-benchmark": {
+  "answers": 159,
+  "best_source": [
+   "EleutherAI/lm-evaluation-harness lm_eval/tasks",
+   194
+  ],
+  "has_scope": true,
+  "missing": 68,
+  "score": 119.0,
+  "status": "draft",
+  "top": [
+   [
+    "graphics and rendering",
+    10
+   ],
+   [
+    "machine learning and AI",
+    10
+   ]
+  ]
+ },
+ "concurrency-control-protocol": {
+  "answers": 61,
+  "best_source": [
+   "Category:Concurrency control algorithms",
+   15
+  ],
+  "has_scope": true,
+  "missing": 25,
+  "score": 55.0,
+  "status": "draft",
+  "top": [
+   [
+    "Tree and page latching",
+    4
+   ],
+   [
+    "Predicate and key-range locking",
+    4
+   ]
+  ]
+ },
+ "conflict-free-replicated-data-type": {
+  "answers": 32,
+  "best_source": [
+   "akka/akka akka-distributed-data/src/main/scala/akka/cluster/ddata",
+   17
+  ],
+  "has_scope": true,
+  "missing": 9,
+  "score": 27.0,
+  "status": "draft",
+  "top": [
+   [
+    "maps and documents",
+    4
+   ],
+   [
+    "sets",
+    2
+   ]
+  ]
+ },
+ "consensus-protocol": {
+  "answers": 68,
+  "best_source": [
+   "tlaplus/Examples specifications",
+   100
+  ],
+  "has_scope": true,
+  "missing": 41,
+  "score": 62.0,
+  "status": "draft",
+  "top": [
+   [
+    "Blockchain and finality",
+    8
+   ],
+   [
+    "Graph-based",
+    7
+   ]
+  ]
+ },
+ "cpu-side-channel-attack": {
+  "answers": 59,
+  "best_source": [
+   "Category:Cryptographic attacks",
+   134
+  ],
+  "has_scope": false,
+  "missing": 25,
+  "score": 75.7,
+  "status": "approved",
+  "top": [
+   [
+    "Shared-cache timing (Flush/Evict/Prime+Probe family)",
+    5
+   ],
+   [
+    "Remote and browser-delivered microarchitectural attacks",
+    4
+   ]
+  ]
+ },
+ "cpu-socket": {
+  "answers": 77,
+  "best_source": [
+   "Category:CPU sockets",
+   7
+  ],
+  "has_scope": true,
+  "missing": 10,
+  "score": 25.7,
+  "status": "draft",
+  "top": [
+   [
+    "Mobile and low-power",
+    5
+   ],
+   [
+    "Intel Pentium 4 and Pentium III era",
+    2
+   ]
+  ]
+ },
+ "cryptographic-attack": {
+  "answers": 102,
+  "best_source": [
+   "Category:Public-key cryptography",
+   207
+  ],
+  "has_scope": true,
+  "missing": 42,
+  "score": 134.3,
+  "status": "draft",
+  "top": [
+   [
+    "Oracle and protocol attacks",
+    8
+   ],
+   [
+    "Side-channel and fault attacks",
+    8
+   ]
+  ]
+ },
+ "cryptographic-hardness-assumption": {
+  "answers": 62,
+  "best_source": [
+   "Category:Public-key cryptography",
+   193
+  ],
+  "has_scope": true,
+  "missing": 30,
+  "score": 67.0,
+  "status": "draft",
+  "top": [
+   [
+    "pairing-based",
+    5
+   ],
+   [
+    "code-based",
+    5
+   ]
+  ]
+ },
+ "cryptographic-hash-function": {
+  "answers": 53,
+  "best_source": [
+   "torvalds/linux crypto",
+   125
+  ],
+  "has_scope": false,
+  "missing": 27,
+  "score": 167.7,
+  "status": "approved",
+  "top": [
+   [
+    "Algebraic, lattice, and ZK-friendly hashes",
+    6
+   ],
+   [
+    "SHA-3 competition finalists and round-2 candidates",
+    5
+   ]
+  ]
+ },
+ "css-framework": {
+  "answers": 67,
+  "best_source": [
+   "Category:CSS frameworks",
+   6
+  ],
+  "has_scope": true,
+  "missing": 38,
+  "score": 53.0,
+  "status": "draft",
+  "top": [
+   [
+    "component kits",
+    10
+   ],
+   [
+    "design-system CSS",
+    8
+   ]
+  ]
+ },
+ "data-structure": {
+  "answers": 181,
+  "best_source": [
+   "Category:Data structures",
+   295
+  ],
+  "has_scope": false,
+  "missing": 87,
+  "score": 250.7,
+  "status": "approved",
+  "top": [
+   [
+    "Spatial, metric and interval structures",
+    10
+   ],
+   [
+    "Graphs and program representations",
+    10
+   ]
+  ]
+ },
+ "database": {
+  "answers": 84,
+  "best_source": [
+   "Category:Database management systems",
+   524
+  ],
+  "has_scope": false,
+  "missing": 90,
+  "score": 214.7,
+  "status": "approved",
+  "top": [
+   [
+    "Embedded and file-based engines",
+    10
+   ],
+   [
+    "Document and wide-column stores",
+    10
+   ]
+  ]
+ },
+ "debugger": {
+  "answers": 84,
+  "best_source": [
+   "Category:Debuggers",
+   50
+  ],
+  "has_scope": true,
+  "missing": 28,
+  "score": 110.0,
+  "status": "draft",
+  "top": [
+   [
+    "Windows and binary debuggers",
+    4
+   ],
+   [
+    "web and scripting debuggers",
+    4
+   ]
+  ]
+ },
+ "dec-computer": {
+  "answers": 58,
+  "best_source": [
+   "mamedev/mame src/mame/dec",
+   34
+  ],
+  "has_scope": true,
+  "missing": 43,
+  "score": 74.0,
+  "status": "draft",
+  "top": [
+   [
+    "16-bit PDP-11 family",
+    10
+   ],
+   [
+    "32-bit VAX systems",
+    9
+   ]
+  ]
+ },
+ "defunct-computer-company": {
+  "answers": 521,
+  "best_source": [
+   "Category:Defunct computer companies of the United States",
+   1745
+  ],
+  "has_scope": true,
+  "missing": 45,
+  "score": 133.0,
+  "status": "draft",
+  "top": [
+   [
+    "Home and personal computers",
+    8
+   ],
+   [
+    "Processors and chips",
+    8
+   ]
+  ]
+ },
+ "dependency-injection-framework": {
+  "answers": 150,
+  "best_source": [
+   "https://github.com/topics/dependency-injection?l=java",
+   0
+  ],
+  "has_scope": true,
+  "missing": 12,
+  "score": 16.0,
+  "status": "draft",
+  "top": [
+   [
+    "JVM containers",
+    3
+   ],
+   [
+    "Python",
+    2
+   ]
+  ]
+ },
+ "design-pattern": {
+  "answers": 144,
+  "best_source": [
+   "Category:Software architecture",
+   531
+  ],
+  "has_scope": false,
+  "missing": 51,
+  "score": 134.0,
+  "status": "draft",
+  "top": [
+   [
+    "Enterprise application (PoEAA and Core J2EE)",
+    10
+   ],
+   [
+    "Distributed systems and messaging",
+    10
+   ]
+  ]
+ },
+ "design-principle": {
+  "answers": 70,
+  "best_source": [
+   "Category:Data management",
+   2146
+  ],
+  "has_scope": true,
+  "missing": 41,
+  "score": 106.0,
+  "status": "draft",
+  "top": [
+   [
+    "Simplicity",
+    7
+   ],
+   [
+    "Data",
+    6
+   ]
+  ]
+ },
+ "disassembler": {
+  "answers": 61,
+  "best_source": [
+   "Category:Disassemblers",
+   4
+  ],
+  "has_scope": true,
+  "missing": 28,
+  "score": 30.3,
+  "status": "draft",
+  "top": [
+   [
+    "JVM bytecode",
+    5
+   ],
+   [
+    "Python bytecode",
+    5
+   ]
+  ]
+ },
+ "distributed-hash-table": {
+  "answers": 59,
+  "best_source": [
+   "Category:Distributed data storage",
+   365
+  ],
+  "has_scope": true,
+  "missing": 15,
+  "score": 35.0,
+  "status": "draft",
+  "top": [
+   [
+    "Membership and routing protocols used inside DHTs",
+    4
+   ],
+   [
+    "Content-addressed and P2P networks",
+    3
+   ]
+  ]
+ },
+ "dns-record-type": {
+  "answers": 68,
+  "best_source": [
+   "rthalley/dnspython dns/rdtypes/IN",
+   1
+  ],
+  "has_scope": false,
+  "missing": 22,
+  "score": 59.3,
+  "status": "approved",
+  "top": [
+   [
+    "Obsolete, experimental and rare",
+    10
+   ],
+   [
+    "Transaction and meta pseudo-records",
+    5
+   ]
+  ]
+ },
+ "documentation-generator": {
+  "answers": 69,
+  "best_source": [
+   "Category:Documentation generators",
+   10
+  ],
+  "has_scope": true,
+  "missing": 30,
+  "score": 45.7,
+  "status": "draft",
+  "top": [
+   [
+    "source-comment API references",
+    10
+   ],
+   [
+    "documentation-site builders",
+    5
+   ]
+  ]
+ },
+ "domain-specific-language": {
+  "answers": 335,
+  "best_source": [
+   "Category:Domain-specific programming languages",
+   602
+  ],
+  "has_scope": true,
+  "missing": 35,
+  "score": 164.7,
+  "status": "draft",
+  "top": [
+   [
+    "markup and document",
+    6
+   ],
+   [
+    "query",
+    4
+   ]
+  ]
+ },
+ "dynamic-programming-problem": {
+  "answers": 60,
+  "best_source": [
+   "Category:Combinatorics",
+   1665
+  ],
+  "has_scope": true,
+  "missing": 29,
+  "score": 111.3,
+  "status": "draft",
+  "top": [
+   [
+    "longest-subsequence problems",
+    5
+   ],
+   [
+    "counting and change",
+    5
+   ]
+  ]
+ },
+ "elf-section": {
+  "answers": 72,
+  "best_source": [
+   "bminor/glibc elf",
+   882
+  ],
+  "has_scope": true,
+  "missing": 47,
+  "score": 67.0,
+  "status": "draft",
+  "top": [
+   [
+    "unwinding and debug",
+    10
+   ],
+   [
+    "Linux kernel and module",
+    10
+   ]
+  ]
+ },
+ "elliptic-curve": {
+  "answers": 68,
+  "best_source": [
+   "Category:Elliptic curves",
+   70
+  ],
+  "has_scope": true,
+  "missing": 26,
+  "score": 90.0,
+  "status": "draft",
+  "top": [
+   [
+    "Binary-field curves",
+    6
+   ],
+   [
+    "Pairing-friendly curves",
+    6
+   ]
+  ]
+ },
+ "error-code": {
+  "answers": 87,
+  "best_source": [
+   "Category:Coding theory",
+   471
+  ],
+  "has_scope": true,
+  "missing": 48,
+  "score": 107.7,
+  "status": "draft",
+  "top": [
+   [
+    "check digits",
+    9
+   ],
+   [
+    "block codes",
+    9
+   ]
+  ]
+ },
+ "exploit-mitigation": {
+  "answers": 61,
+  "best_source": [
+   "kernel/linux-src/security",
+   13
+  ],
+  "has_scope": true,
+  "missing": 33,
+  "score": 40.3,
+  "status": "draft",
+  "top": [
+   [
+    "sandboxing and syscall filtering",
+    7
+   ],
+   [
+    "hardware privilege separation",
+    5
+   ]
+  ]
+ },
+ "fft-algorithm": {
+  "answers": 57,
+  "best_source": [
+   "Category:Digital signal processing",
+   779
+  ],
+  "has_scope": true,
+  "missing": 6,
+  "score": 39.3,
+  "status": "draft",
+  "top": [
+   [
+    "radix-n families",
+    4
+   ],
+   [
+    "number-theoretic",
+    1
+   ]
+  ]
+ },
+ "filesystem": {
+  "answers": 101,
+  "best_source": [
+   "Category:Disk file systems",
+   96
+  ],
+  "has_scope": false,
+  "missing": 49,
+  "score": 107.3,
+  "status": "approved",
+  "top": [
+   [
+    "Virtual, pseudo and kernel-interface FS",
+    10
+   ],
+   [
+    "Networked, distributed and cluster FS",
+    8
+   ]
+  ]
+ },
+ "floating-point-format": {
+  "answers": 59,
+  "best_source": [
+   "Category:Floating_point_types",
+   3
+  ],
+  "has_scope": true,
+  "missing": 20,
+  "score": 21.0,
+  "status": "draft",
+  "top": [
+   [
+    "Reduced-precision ML formats",
+    5
+   ],
+   [
+    "Decimal and scaled formats in libraries",
+    5
+   ]
+  ]
+ },
+ "frontend-ui-library": {
+  "answers": 78,
+  "best_source": [
+   "DefinitelyTyped/DefinitelyTyped types",
+   978
+  ],
+  "has_scope": true,
+  "missing": 63,
+  "score": 161.0,
+  "status": "draft",
+  "top": [
+   [
+    "component kits and design systems",
+    10
+   ],
+   [
+    "CSS and styling libraries",
+    10
+   ]
+  ]
+ },
+ "fuzzer": {
+  "answers": 77,
+  "best_source": [
+   "google/fuzzbench fuzzers",
+   49
+  ],
+  "has_scope": true,
+  "missing": 25,
+  "score": 45.0,
+  "status": "draft",
+  "top": [
+   [
+    "coverage-guided",
+    5
+   ],
+   [
+    "protocol and network",
+    4
+   ]
+  ]
+ },
+ "game-ai-technique": {
+  "answers": 87,
+  "best_source": [
+   "Category:Game theory",
+   622
+  ],
+  "has_scope": true,
+  "missing": 50,
+  "score": 150.0,
+  "status": "draft",
+  "top": [
+   [
+    "learning-based",
+    10
+   ],
+   [
+    "search and planning",
+    9
+   ]
+  ]
+ },
+ "game-engine": {
+  "answers": 64,
+  "best_source": [
+   "Category:Interactive fiction",
+   808
+  ],
+  "has_scope": false,
+  "missing": 50,
+  "score": 105.0,
+  "status": "approved",
+  "top": [
+   [
+    "Commercial AAA and proprietary studio 3D engines",
+    8
+   ],
+   [
+    "General-purpose open-source and cross-platform engines",
+    8
+   ]
+  ]
+ },
+ "garbage-collection-algorithm": {
+  "answers": 48,
+  "best_source": [
+   "openjdk/jdk src/hotspot/share/gc/parallel",
+   0
+  ],
+  "has_scope": false,
+  "missing": 25,
+  "score": 25.0,
+  "status": "approved",
+  "top": [
+   [
+    "Concurrent, incremental, real-time and barriers",
+    7
+   ],
+   [
+    "Reference counting and cycle collection",
+    4
+   ]
+  ]
+ },
+ "git-hosting-service": {
+  "answers": 58,
+  "best_source": [
+   "Category:Git (software)",
+   11
+  ],
+  "has_scope": true,
+  "missing": 28,
+  "score": 34.7,
+  "status": "draft",
+  "top": [
+   [
+    "community and research forges",
+    6
+   ],
+   [
+    "code-review hosts",
+    5
+   ]
+  ]
+ },
+ "git-subcommand": {
+  "answers": 161,
+  "best_source": [
+   "git/git Documentation",
+   128
+  ],
+  "has_scope": false,
+  "missing": 6,
+  "score": 56.3,
+  "status": "approved",
+  "top": [
+   [
+    "Hidden internal helper commands",
+    3
+   ],
+   [
+    "Transport and remote-protocol helpers",
+    1
+   ]
+  ]
+ },
+ "gpu-microarchitecture": {
+  "answers": 72,
+  "best_source": [
+   "Category:AMD microarchitectures",
+   22
+  ],
+  "has_scope": true,
+  "missing": 42,
+  "score": 49.3,
+  "status": "draft",
+  "top": [
+   [
+    "Vendor-named microarchitecture families for AI accelerators",
+    9
+   ],
+   [
+    "Intel graphics",
+    8
+   ]
+  ]
+ },
+ "gradient-based-optimizer": {
+  "answers": 58,
+  "best_source": [
+   "Category:Optimization algorithms and methods",
+   386
+  ],
+  "has_scope": false,
+  "missing": 32,
+  "score": 162.7,
+  "status": "approved",
+  "top": [
+   [
+    "Adam and exponential-moving-average family",
+    5
+   ],
+   [
+    "Newton, Gauss-Newton, conjugate gradient, and Hessian-free",
+    5
+   ]
+  ]
+ },
+ "graph-algorithm": {
+  "answers": 56,
+  "best_source": [
+   "Category:Search algorithms",
+   264
+  ],
+  "has_scope": false,
+  "missing": 55,
+  "score": 89.0,
+  "status": "approved",
+  "top": [
+   [
+    "Graph search and pathfinding",
+    7
+   ],
+   [
+    "Network flow and minimum cut",
+    7
+   ]
+  ]
+ },
+ "graphics-api": {
+  "answers": 32,
+  "best_source": [
+   "Category:Application programming interfaces",
+   491
+  ],
+  "has_scope": false,
+  "missing": 35,
+  "score": 123.0,
+  "status": "draft",
+  "top": [
+   [
+    "Middleware and abstraction layer APIs",
+    6
+   ],
+   [
+    "GPGPU and compute APIs",
+    5
+   ]
+  ]
+ },
+ "hardware-description-language": {
+  "answers": 58,
+  "best_source": [
+   "github/linguist samples",
+   780
+  ],
+  "has_scope": true,
+  "missing": 21,
+  "score": 116.0,
+  "status": "draft",
+  "top": [
+   [
+    "RTL and digital HDLs",
+    4
+   ],
+   [
+    "System-level modelling",
+    4
+   ]
+  ]
+ },
+ "historical-cipher": {
+  "answers": 37,
+  "best_source": [
+   "Category:Rotor machines",
+   54
+  ],
+  "has_scope": false,
+  "missing": 29,
+  "score": 93.7,
+  "status": "approved",
+  "top": [
+   [
+    "Rotor and electromechanical machines",
+    5
+   ],
+   [
+    "Polyalphabetic substitution (Vigenere family)",
+    4
+   ]
+  ]
+ },
+ "home-computer-1980s": {
+  "answers": 69,
+  "best_source": [
+   "Category:Microcomputers",
+   551
+  ],
+  "has_scope": true,
+  "missing": 45,
+  "score": 137.0,
+  "status": "draft",
+  "top": [
+   [
+    "8-bit home micros (Japan and Eastern bloc)",
+    9
+   ],
+   [
+    "8-bit home micros (US)",
+    8
+   ]
+  ]
+ },
+ "http-status-code": {
+  "answers": 62,
+  "best_source": [
+   "mdn/content files/en-us/web/http/reference/status",
+   1
+  ],
+  "has_scope": false,
+  "missing": 1,
+  "score": 5.3,
+  "status": "approved",
+  "top": [
+   [
+    "Redirection",
+    1
+   ],
+   [
+    "Interim and protocol negotiation",
+    0
+   ]
+  ]
+ },
+ "hypervisor": {
+  "answers": 61,
+  "best_source": [
+   "Category:Virtualization software",
+   213
+  ],
+  "has_scope": true,
+  "missing": 31,
+  "score": 75.3,
+  "status": "draft",
+  "top": [
+   [
+    "type 1 (bare metal)",
+    6
+   ],
+   [
+    "historical",
+    5
+   ]
+  ]
+ },
+ "ide": {
+  "answers": 70,
+  "best_source": [
+   "macports/macports-ports devel",
+   996
+  ],
+  "has_scope": true,
+  "missing": 67,
+  "score": 207.3,
+  "status": "draft",
+  "top": [
+   [
+    "general-purpose suites",
+    10
+   ],
+   [
+    "language-specific IDEs",
+    10
+   ]
+  ]
+ },
+ "ieee-802-standard": {
+  "answers": 105,
+  "best_source": [
+   "Category:Wireless networking",
+   600
+  ],
+  "has_scope": true,
+  "missing": 46,
+  "score": 86.0,
+  "status": "draft",
+  "top": [
+   [
+    "Bridging and switching",
+    8
+   ],
+   [
+    "Wireless LAN",
+    7
+   ]
+  ]
+ },
+ "instruction-set-architecture": {
+  "answers": 61,
+  "best_source": [
+   "Category:Microprocessors",
+   500
+  ],
+  "has_scope": false,
+  "missing": 61,
+  "score": 186.7,
+  "status": "approved",
+  "top": [
+   [
+    "Historical mainframes, minicomputers and classic CPUs",
+    9
+   ],
+   [
+    "8-bit and 16-bit microprocessors and microcontrollers",
+    8
+   ]
+  ]
+ },
+ "intel-microarchitecture": {
+  "answers": 65,
+  "best_source": [
+   "Category:Intel microarchitectures",
+   7
+  ],
+  "has_scope": true,
+  "missing": 49,
+  "score": 95.7,
+  "status": "draft",
+  "top": [
+   [
+    "Mobile and low-power",
+    10
+   ],
+   [
+    "Core line, desktop and server",
+    10
+   ]
+  ]
+ },
+ "it-outage": {
+  "answers": 77,
+  "best_source": [
+   "Category:Domain Name System",
+   309
+  ],
+  "has_scope": true,
+  "missing": 7,
+  "score": 31.3,
+  "status": "approved",
+  "top": [
+   [
+    "airlines, banks and critical systems",
+    2
+   ],
+   [
+    "platforms and apps",
+    1
+   ]
+  ]
+ },
+ "javascript-engine": {
+  "answers": 44,
+  "best_source": [
+   "Category:JavaScript engines",
+   1
+  ],
+  "has_scope": true,
+  "missing": 9,
+  "score": 10.7,
+  "status": "draft",
+  "top": [
+   [
+    "Java and .NET hosts",
+    4
+   ],
+   [
+    "Go and Rust implementations",
+    2
+   ]
+  ]
+ },
+ "join-algorithm": {
+  "answers": 53,
+  "best_source": [
+   "duckdb/duckdb src/execution/operator/join",
+   14
+  ],
+  "has_scope": true,
+  "missing": 25,
+  "score": 44.7,
+  "status": "draft",
+  "top": [
+   [
+    "Band and interval",
+    5
+   ],
+   [
+    "Nested-loop family",
+    3
+   ]
+  ]
+ },
+ "kubernetes-resource-kind": {
+  "answers": 67,
+  "best_source": [
+   "kubernetes/website content/en/docs/reference/kubernetes-api/core",
+   1
+  ],
+  "has_scope": false,
+  "missing": 21,
+  "score": 24.0,
+  "status": "approved",
+  "top": [
+   [
+    "Networking",
+    8
+   ],
+   [
+    "Authentication, authorization and certificates",
+    6
+   ]
+  ]
+ },
+ "language-feature": {
+  "answers": 54,
+  "best_source": [
+   "Category:Programming constructs",
+   375
+  ],
+  "has_scope": false,
+  "missing": 88,
+  "score": 237.7,
+  "status": "draft",
+  "top": [
+   [
+    "typing discipline and polymorphism",
+    10
+   ],
+   [
+    "functions and callables",
+    10
+   ]
+  ]
+ },
+ "linux-boot-parameter": {
+  "answers": 148,
+  "best_source": [
+   "kernel/linux-src/mm",
+   128
+  ],
+  "has_scope": true,
+  "missing": 40,
+  "score": 88.3,
+  "status": "draft",
+  "top": [
+   [
+    "memory",
+    6
+   ],
+   [
+    "CPUs and scheduling",
+    6
+   ]
+  ]
+ },
+ "linux-capability": {
+  "answers": 41,
+  "best_source": [
+   "src/linux/include/uapi/linux",
+   0
+  ],
+  "has_scope": true,
+  "missing": 0,
+  "score": 0.0,
+  "status": "draft",
+  "top": [
+   [
+    "file access",
+    0
+   ],
+   [
+    "network",
+    0
+   ]
+  ]
+ },
+ "linux-device-node": {
+  "answers": 114,
+  "best_source": [
+   "refs/git/man-pages/man4",
+   35
+  ],
+  "has_scope": false,
+  "missing": 53,
+  "score": 73.0,
+  "status": "approved",
+  "top": [
+   [
+    "Hardware buses, timers, watchdogs and legacy ports",
+    8
+   ],
+   [
+    "Graphics, framebuffer, video and DVB",
+    7
+   ]
+  ]
+ },
+ "linux-errno": {
+  "answers": 152,
+  "best_source": [
+   "torvalds/linux include/uapi/asm-generic",
+   0
+  ],
+  "has_scope": true,
+  "missing": 0,
+  "score": 0.0,
+  "status": "draft",
+  "top": [
+   [
+    "POSIX base",
+    0
+   ],
+   [
+    "Filesystem and storage",
+    0
+   ]
+  ]
+ },
+ "linux-kernel-config-option": {
+  "answers": 229,
+  "best_source": [
+   "torvalds/linux mm",
+   142
+  ],
+  "has_scope": true,
+  "missing": 80,
+  "score": 183.3,
+  "status": "draft",
+  "top": [
+   [
+    "memory",
+    10
+   ],
+   [
+    "security",
+    10
+   ]
+  ]
+ },
+ "linux-kernel-thread": {
+  "answers": 59,
+  "best_source": [
+   "torvalds/linux fs",
+   150
+  ],
+  "has_scope": true,
+  "missing": 17,
+  "score": 27.0,
+  "status": "draft",
+  "top": [
+   [
+    "filesystems and block",
+    8
+   ],
+   [
+    "softirq and deferred work",
+    5
+   ]
+  ]
+ },
+ "linux-network-interface-type": {
+  "answers": 68,
+  "best_source": [
+   "Category:Wireless networking",
+   607
+  ],
+  "has_scope": true,
+  "missing": 25,
+  "score": 56.0,
+  "status": "draft",
+  "top": [
+   [
+    "physical and wireless",
+    8
+   ],
+   [
+    "tunnels and encapsulation",
+    5
+   ]
+  ]
+ },
+ "linux-perf-event": {
+  "answers": 62,
+  "best_source": [
+   "kernel/linux-src/include/uapi/linux/perf_event.h",
+   0
+  ],
+  "has_scope": true,
+  "missing": 49,
+  "score": 50.0,
+  "status": "draft",
+  "top": [
+   [
+    "hardware cache events",
+    10
+   ],
+   [
+    "tracepoints",
+    10
+   ]
+  ]
+ },
+ "linux-sysctl-key": {
+  "answers": 80,
+  "best_source": [
+   "torvalds/linux Documentation/admin-guide/sysctl",
+   0
+  ],
+  "has_scope": true,
+  "missing": 57,
+  "score": 57.0,
+  "status": "draft",
+  "top": [
+   [
+    "vm",
+    10
+   ],
+   [
+    "kernel",
+    10
+   ]
+  ]
+ },
+ "linux-system-call": {
+  "answers": 440,
+  "best_source": [
+   "kernel/linux-src/fs",
+   136
+  ],
+  "has_scope": false,
+  "missing": 24,
+  "score": 59.0,
+  "status": "approved",
+  "top": [
+   [
+    "Credentials, security, namespaces and mounts",
+    10
+   ],
+   [
+    "Memory management",
+    4
+   ]
+  ]
+ },
+ "linux-tracing-tool": {
+  "answers": 207,
+  "best_source": [
+   "iovisor/bcc tools",
+   140
+  ],
+  "has_scope": true,
+  "missing": 24,
+  "score": 73.3,
+  "status": "approved",
+  "top": [
+   [
+    "named bcc, bpftrace and perf-tools tools",
+    6
+   ],
+   [
+    "probe and event mechanisms",
+    4
+   ]
+  ]
+ },
+ "lock": {
+  "answers": 108,
+  "best_source": [
+   "torvalds/linux kernel/locking",
+   20
+  ],
+  "has_scope": false,
+  "missing": 46,
+  "score": 79.0,
+  "status": "approved",
+  "top": [
+   [
+    "Spinlocks and atomic-primitive locks",
+    6
+   ],
+   [
+    "Database concurrency-control protocols",
+    6
+   ]
+  ]
+ },
+ "logging-library": {
+  "answers": 72,
+  "best_source": [
+   "akullpp/awesome-java README.md",
+   0
+  ],
+  "has_scope": true,
+  "missing": 50,
+  "score": 64.0,
+  "status": "draft",
+  "top": [
+   [
+    "Other languages",
+    10
+   ],
+   [
+    "Rust",
+    6
+   ]
+  ]
+ },
+ "lossless-compression-algorithm": {
+  "answers": 49,
+  "best_source": [
+   "Category:Lossless compression algorithms",
+   149
+  ],
+  "has_scope": false,
+  "missing": 37,
+  "score": 129.0,
+  "status": "approved",
+  "top": [
+   [
+    "Codec-embedded and domain-specific lossless",
+    9
+   ],
+   [
+    "Universal integer and prefix codes",
+    6
+   ]
+  ]
+ },
+ "malware-family": {
+  "answers": 710,
+  "best_source": [
+   "Neo23x0/signature-base yara",
+   692
+  ],
+  "has_scope": true,
+  "missing": 46,
+  "score": 161.0,
+  "status": "draft",
+  "top": [
+   [
+    "banking trojans",
+    9
+   ],
+   [
+    "ransomware",
+    8
+   ]
+  ]
+ },
+ "map-projection": {
+  "answers": 126,
+  "best_source": [
+   "OSGeo/PROJ src/projections",
+   16
+  ],
+  "has_scope": false,
+  "missing": 37,
+  "score": 83.3,
+  "status": "approved",
+  "top": [
+   [
+    "Pseudocylindrical and world equal-area compromise",
+    10
+   ],
+   [
+    "Cylindrical (Mercator family, transverse and oblique variants)",
+    6
+   ]
+  ]
+ },
+ "markup-language": {
+  "answers": 191,
+  "best_source": [
+   "Category:XML-based standards",
+   286
+  ],
+  "has_scope": true,
+  "missing": 30,
+  "score": 113.3,
+  "status": "draft",
+  "top": [
+   [
+    "wiki markup",
+    5
+   ],
+   [
+    "XML vocabularies",
+    5
+   ]
+  ]
+ },
+ "matrix-factorization": {
+  "answers": 54,
+  "best_source": [
+   "Category:Matrix theory",
+   401
+  ],
+  "has_scope": true,
+  "missing": 21,
+  "score": 62.3,
+  "status": "draft",
+  "top": [
+   [
+    "Learned low-rank factorizations",
+    5
+   ],
+   [
+    "Singular value family",
+    4
+   ]
+  ]
+ },
+ "mcmc-sampling-algorithm": {
+  "answers": 66,
+  "best_source": [
+   "Category:Computational physics",
+   564
+  ],
+  "has_scope": true,
+  "missing": 27,
+  "score": 133.3,
+  "status": "draft",
+  "top": [
+   [
+    "Metropolis family",
+    4
+   ],
+   [
+    "Gibbs family",
+    4
+   ]
+  ]
+ },
+ "memory-allocator": {
+  "answers": 54,
+  "best_source": [
+   "Category:Memory management",
+   178
+  ],
+  "has_scope": false,
+  "missing": 30,
+  "score": 82.0,
+  "status": "approved",
+  "top": [
+   [
+    "Kernel-space allocators",
+    7
+   ],
+   [
+    "Embedded and real-time allocators",
+    6
+   ]
+  ]
+ },
+ "memory-consistency-model": {
+  "answers": 61,
+  "best_source": [
+   "Category:Consistency models",
+   10
+  ],
+  "has_scope": true,
+  "missing": 20,
+  "score": 36.0,
+  "status": "draft",
+  "top": [
+   [
+    "classical models from the literature",
+    6
+   ],
+   [
+    "data-race-free models",
+    3
+   ]
+  ]
+ },
+ "memory-technology": {
+  "answers": 42,
+  "best_source": [
+   "Category:Computer memory",
+   493
+  ],
+  "has_scope": false,
+  "missing": 45,
+  "score": 107.7,
+  "status": "draft",
+  "top": [
+   [
+    "DRAM family incl. RAM umbrella",
+    7
+   ],
+   [
+    "Flash memory cards and removable sticks",
+    6
+   ]
+  ]
+ },
+ "microprocessor": {
+  "answers": 92,
+  "best_source": [
+   "Category:Microprocessors",
+   467
+  ],
+  "has_scope": true,
+  "missing": 63,
+  "score": 175.3,
+  "status": "draft",
+  "top": [
+   [
+    "16- and 32-bit microprocessors",
+    10
+   ],
+   [
+    "Commercial RISC and 64-bit chips",
+    10
+   ]
+  ]
+ },
+ "monitoring-system": {
+  "answers": 67,
+  "best_source": [
+   "Category:System monitors",
+   17
+  ],
+  "has_scope": true,
+  "missing": 61,
+  "score": 99.0,
+  "status": "draft",
+  "top": [
+   [
+    "metrics and time-series systems",
+    10
+   ],
+   [
+    "log and event analysis",
+    10
+   ]
+  ]
+ },
+ "multiplication-algorithm": {
+  "answers": 61,
+  "best_source": [
+   "Category:Computer arithmetic algorithms",
+   40
+  ],
+  "has_scope": true,
+  "missing": 15,
+  "score": 48.0,
+  "status": "draft",
+  "top": [
+   [
+    "Transform and polynomial methods",
+    4
+   ],
+   [
+    "Hardware multiplier designs",
+    4
+   ]
+  ]
+ },
+ "network-protocol": {
+  "answers": 156,
+  "best_source": [
+   "Category:Application layer protocols",
+   1412
+  ],
+  "has_scope": false,
+  "missing": 74,
+  "score": 162.0,
+  "status": "approved",
+  "top": [
+   [
+    "Industrial and automation fieldbus protocols",
+    10
+   ],
+   [
+    "Telecom signalling and storage fabric protocols",
+    10
+   ]
+  ]
+ },
+ "non-cryptographic-hash-function": {
+  "answers": 75,
+  "best_source": [
+   "rurban/smhasher",
+   151
+  ],
+  "has_scope": false,
+  "missing": 23,
+  "score": 113.7,
+  "status": "approved",
+  "top": [
+   [
+    "Language-runtime and hash-table hashes",
+    4
+   ],
+   [
+    "Classic byte-at-a-time string hashes",
+    3
+   ]
+  ]
+ },
+ "numerical-quadrature-rule": {
+  "answers": 64,
+  "best_source": [
+   "Category:Numerical integration",
+   16
+  ],
+  "has_scope": true,
+  "missing": 22,
+  "score": 60.3,
+  "status": "draft",
+  "top": [
+   [
+    "simplex and triangle cubature",
+    4
+   ],
+   [
+    "extrapolation schemes",
+    3
+   ]
+  ]
+ },
+ "numerical-root-finding-method": {
+  "answers": 57,
+  "best_source": [
+   "Category:Root-finding algorithms",
+   21
+  ],
+  "has_scope": true,
+  "missing": 11,
+  "score": 77.3,
+  "status": "draft",
+  "top": [
+   [
+    "systems of equations",
+    4
+   ],
+   [
+    "Newton-type methods",
+    2
+   ]
+  ]
+ },
+ "ode-solver": {
+  "answers": 73,
+  "best_source": [
+   "Category:Numerical analysis",
+   1563
+  ],
+  "has_scope": true,
+  "missing": 52,
+  "score": 130.7,
+  "status": "draft",
+  "top": [
+   [
+    "Library and toolbox routines",
+    10
+   ],
+   [
+    "Stiff integrators",
+    7
+   ]
+  ]
+ },
+ "operating-system": {
+  "answers": 2260,
+  "best_source": [
+   "Category:Microsoft Windows",
+   676
+  ],
+  "has_scope": false,
+  "missing": 30,
+  "score": 100.0,
+  "status": "approved",
+  "top": [
+   [
+    "Appliance, network and virtualization OSes",
+    8
+   ],
+   [
+    "Mobile, wearable and smart-device OSes",
+    6
+   ]
+  ]
+ },
+ "orm": {
+  "answers": 63,
+  "best_source": [
+   "akullpp/awesome-java README.md",
+   0
+  ],
+  "has_scope": true,
+  "missing": 60,
+  "score": 77.0,
+  "status": "draft",
+  "top": [
+   [
+    "JVM and .NET ORMs",
+    10
+   ],
+   [
+    "full ORMs",
+    8
+   ]
+  ]
+ },
+ "package-manager": {
+  "answers": 68,
+  "best_source": [
+   "Homebrew/brew Library/Homebrew",
+   251
+  ],
+  "has_scope": true,
+  "missing": 28,
+  "score": 91.0,
+  "status": "draft",
+  "top": [
+   [
+    "Distro and system managers",
+    6
+   ],
+   [
+    "Environment managers",
+    5
+   ]
+  ]
+ },
+ "parser-generator": {
+  "answers": 62,
+  "best_source": [
+   "src/bison",
+   0
+  ],
+  "has_scope": true,
+  "missing": 21,
+  "score": 29.0,
+  "status": "draft",
+  "top": [
+   [
+    "LR and LALR generators",
+    4
+   ],
+   [
+    "PEG generators",
+    4
+   ]
+  ]
+ },
+ "parsing-algorithm": {
+  "answers": 39,
+  "best_source": [
+   "akimd/bison src",
+   93
+  ],
+  "has_scope": true,
+  "missing": 10,
+  "score": 54.3,
+  "status": "draft",
+  "top": [
+   [
+    "top-down (LL)",
+    2
+   ],
+   [
+    "bottom-up (LR)",
+    2
+   ]
+  ]
+ },
+ "penetration-testing-tool": {
+  "answers": 65,
+  "best_source": [
+   "Category:Password cracking software",
+   9
+  ],
+  "has_scope": true,
+  "missing": 59,
+  "score": 68.0,
+  "status": "draft",
+  "top": [
+   [
+    "Active Directory and Windows",
+    7
+   ],
+   [
+    "network scanning and recon",
+    6
+   ]
+  ]
+ },
+ "physics-engine": {
+  "answers": 62,
+  "best_source": [
+   "Category:Computer physics engines",
+   17
+  ],
+  "has_scope": true,
+  "missing": 14,
+  "score": 32.0,
+  "status": "draft",
+  "top": [
+   [
+    "robotics and multibody dynamics",
+    3
+   ],
+   [
+    "historic and engine-internal physics",
+    3
+   ]
+  ]
+ },
+ "post-quantum-signature-scheme": {
+  "answers": 46,
+  "best_source": [
+   "Category:Post-quantum cryptography",
+   33
+  ],
+  "has_scope": false,
+  "missing": 18,
+  "score": 75.0,
+  "status": "approved",
+  "top": [
+   [
+    "Multivariate quadratic (MQ)",
+    3
+   ],
+   [
+    "Code-based (syndrome decoding / Hamming / rank metric)",
+    3
+   ]
+  ]
+ },
+ "procedural-noise-function": {
+  "answers": 23,
+  "best_source": [
+   "Category:Fractals",
+   254
+  ],
+  "has_scope": true,
+  "missing": 14,
+  "score": 69.0,
+  "status": "draft",
+  "top": [
+   [
+    "procedural texture noise in shading",
+    5
+   ],
+   [
+    "hash and lattice primitives",
+    4
+   ]
+  ]
+ },
+ "profiler": {
+  "answers": 78,
+  "best_source": [
+   "iovisor/bcc tools",
+   273
+  ],
+  "has_scope": true,
+  "missing": 41,
+  "score": 67.0,
+  "status": "draft",
+  "top": [
+   [
+    "memory-error checking",
+    6
+   ],
+   [
+    "CPU sampling",
+    5
+   ]
+  ]
+ },
+ "programming-language": {
+  "answers": 1875,
+  "best_source": [
+   "Category:Domain-specific programming languages",
+   349
+  ],
+  "has_scope": false,
+  "missing": 85,
+  "score": 238.0,
+  "status": "approved",
+  "top": [
+   [
+    "Mainstream general-purpose (OO, multi-paradigm, systems, web-client)",
+    10
+   ],
+   [
+    "Assembly and machine-level languages",
+    10
+   ]
+  ]
+ },
+ "programming-paradigm": {
+  "answers": 83,
+  "best_source": [
+   "Category:Concurrent computing",
+   729
+  ],
+  "has_scope": true,
+  "missing": 27,
+  "score": 96.7,
+  "status": "draft",
+  "top": [
+   [
+    "object-oriented",
+    4
+   ],
+   [
+    "logic",
+    4
+   ]
+  ]
+ },
+ "proof-system": {
+  "answers": 83,
+  "best_source": [
+   "Category:Mathematical logic",
+   1617
+  ],
+  "has_scope": true,
+  "missing": 45,
+  "score": 135.3,
+  "status": "draft",
+  "top": [
+   [
+    "Type-theoretic and proof-assistant systems",
+    9
+   ],
+   [
+    "Sequent calculi",
+    5
+   ]
+  ]
+ },
+ "pseudorandom-number-generator": {
+  "answers": 76,
+  "best_source": [
+   "Category:Random number generation",
+   57
+  ],
+  "has_scope": true,
+  "missing": 40,
+  "score": 187.3,
+  "status": "draft",
+  "top": [
+   [
+    "Shift-register and xorshift",
+    8
+   ],
+   [
+    "Linear congruential",
+    6
+   ]
+  ]
+ },
+ "python-stdlib-module": {
+  "answers": 267,
+  "best_source": [
+   "python/cpython Modules",
+   116
+  ],
+  "has_scope": false,
+  "missing": 35,
+  "score": 76.0,
+  "status": "approved",
+  "top": [
+   [
+    "Concurrency & OS interfaces",
+    8
+   ],
+   [
+    "Serialization, encoding & crypto",
+    7
+   ]
+  ]
+ },
+ "quantum-algorithm": {
+  "answers": 60,
+  "best_source": [
+   "qiskit-community/qiskit-algorithms qiskit_algorithms/minimum_eigensolvers",
+   6
+  ],
+  "has_scope": true,
+  "missing": 19,
+  "score": 21.0,
+  "status": "draft",
+  "top": [
+   [
+    "Linear algebra",
+    4
+   ],
+   [
+    "Variational and hybrid",
+    4
+   ]
+  ]
+ },
+ "refactoring": {
+  "answers": 71,
+  "best_source": [
+   "https://refactoring.com/catalog/",
+   0
+  ],
+  "has_scope": true,
+  "missing": 18,
+  "score": 25.0,
+  "status": "draft",
+  "top": [
+   [
+    "database refactorings",
+    6
+   ],
+   [
+    "class and member moves",
+    3
+   ]
+  ]
+ },
+ "riscv-extension": {
+  "answers": 86,
+  "best_source": [
+   "riscv/riscv-isa-manual src",
+   0
+  ],
+  "has_scope": false,
+  "missing": 32,
+  "score": 36.0,
+  "status": "approved",
+  "top": [
+   [
+    "Vector extensions (Zv*)",
+    10
+   ],
+   [
+    "Single-letter ISA extensions",
+    6
+   ]
+  ]
+ },
+ "routing-protocol": {
+  "answers": 76,
+  "best_source": [
+   "FRRouting/frr pimd",
+   126
+  ],
+  "has_scope": true,
+  "missing": 25,
+  "score": 51.7,
+  "status": "draft",
+  "top": [
+   [
+    "Sensor and low-power networks",
+    7
+   ],
+   [
+    "Ad hoc and mesh (MANET)",
+    5
+   ]
+  ]
+ },
+ "rust-crate": {
+  "answers": 876,
+  "best_source": [
+   "rust-unofficial/awesome-rust README.md",
+   0
+  ],
+  "has_scope": true,
+  "missing": 38,
+  "score": 52.0,
+  "status": "draft",
+  "top": [
+   [
+    "async runtimes",
+    5
+   ],
+   [
+    "logging and tracing",
+    5
+   ]
+  ]
+ },
+ "scheduling-algorithm": {
+  "answers": 100,
+  "best_source": [
+   "Category:Real-time computing",
+   147
+  ],
+  "has_scope": true,
+  "missing": 47,
+  "score": 100.7,
+  "status": "draft",
+  "top": [
+   [
+    "real-time",
+    8
+   ],
+   [
+    "multiprocessor and runtime",
+    8
+   ]
+  ]
+ },
+ "serialization-format": {
+  "answers": 31,
+  "best_source": [
+   "Category:XML-based standards",
+   352
+  ],
+  "has_scope": false,
+  "missing": 43,
+  "score": 71.7,
+  "status": "approved",
+  "top": [
+   [
+    "Configuration file languages",
+    7
+   ],
+   [
+    "Columnar analytics storage formats",
+    7
+   ]
+  ]
+ },
+ "shading-technique": {
+  "answers": 81,
+  "best_source": [
+   "Category:Computer graphics algorithms",
+   382
+  ],
+  "has_scope": false,
+  "missing": 32,
+  "score": 62.0,
+  "status": "approved",
+  "top": [
+   [
+    "Precomputed, probe and environment lighting",
+    7
+   ],
+   [
+    "Specular, microfacet and BRDF models",
+    6
+   ]
+  ]
+ },
+ "simd-extension": {
+  "answers": 73,
+  "best_source": [
+   "gcc-mirror/gcc gcc/config/rs6000",
+   163
+  ],
+  "has_scope": true,
+  "missing": 38,
+  "score": 95.0,
+  "status": "draft",
+  "top": [
+   [
+    "x86 vector extensions",
+    10
+   ],
+   [
+    "RISC-V",
+    10
+   ]
+  ]
+ },
+ "socket-address-family": {
+  "answers": 61,
+  "best_source": [
+   "kernel/linux-src/include/uapi/linux",
+   583
+  ],
+  "has_scope": true,
+  "missing": 6,
+  "score": 46.0,
+  "status": "draft",
+  "top": [
+   [
+    "legacy protocol suites",
+    6
+   ],
+   [
+    "internet",
+    0
+   ]
+  ]
+ },
+ "software-license": {
+  "answers": 432,
+  "best_source": [
+   "spdx/license-list-data json/details",
+   135
+  ],
+  "has_scope": false,
+  "missing": 36,
+  "score": 71.0,
+  "status": "approved",
+  "top": [
+   [
+    "Creative Commons, documentation, font and data licenses",
+    7
+   ],
+   [
+    "Network copyleft and source-available (non-OSI)",
+    6
+   ]
+  ]
+ },
+ "software-metric": {
+  "answers": 75,
+  "best_source": [
+   "Category:Software testing",
+   525
+  ],
+  "has_scope": true,
+  "missing": 55,
+  "score": 203.3,
+  "status": "draft",
+  "top": [
+   [
+    "size",
+    7
+   ],
+   [
+    "complexity",
+    7
+   ]
+  ]
+ },
+ "sorting-algorithm": {
+  "answers": 51,
+  "best_source": [
+   "Category:Sorting algorithms",
+   48
+  ],
+  "has_scope": false,
+  "missing": 33,
+  "score": 92.0,
+  "status": "approved",
+  "top": [
+   [
+    "Distribution, radix and bucket",
+    7
+   ],
+   [
+    "Merge-based",
+    6
+   ]
+  ]
+ },
+ "state-management-library": {
+  "answers": 61,
+  "best_source": [
+   "src/awesome-react",
+   0
+  ],
+  "has_scope": true,
+  "missing": 20,
+  "score": 23.0,
+  "status": "draft",
+  "top": [
+   [
+    "Flux-style stores",
+    3
+   ],
+   [
+    "Observable and proxy stores",
+    3
+   ]
+  ]
+ },
+ "static-analysis-tool": {
+  "answers": 112,
+  "best_source": [
+   "Category:Computer security software",
+   889
+  ],
+  "has_scope": true,
+  "missing": 54,
+  "score": 102.7,
+  "status": "draft",
+  "top": [
+   [
+    "linters",
+    10
+   ],
+   [
+    "security scanners",
+    10
+   ]
+  ]
+ },
+ "static-site-generator": {
+  "answers": 368,
+  "best_source": [
+   "Category:Documentation generators",
+   28
+  ],
+  "has_scope": false,
+  "missing": 27,
+  "score": 50.3,
+  "status": "draft",
+  "top": [
+   [
+    "API reference documentation generators",
+    10
+   ],
+   [
+    "CMS exporters and digital-garden publishers",
+    6
+   ]
+  ]
+ },
+ "storage-engine": {
+  "answers": 64,
+  "best_source": [
+   "Category:Embedded databases",
+   11
+  ],
+  "has_scope": true,
+  "missing": 25,
+  "score": 37.3,
+  "status": "draft",
+  "top": [
+   [
+    "Columnar and time-series engines",
+    5
+   ],
+   [
+    "Graph and document stores' native engines",
+    5
+   ]
+  ]
+ },
+ "stream-cipher": {
+  "answers": 56,
+  "best_source": [
+   "torvalds/linux crypto",
+   134
+  ],
+  "has_scope": false,
+  "missing": 38,
+  "score": 135.0,
+  "status": "approved",
+  "top": [
+   [
+    "Clock-controlled and irregularly clocked generators",
+    7
+   ],
+   [
+    "Software ARX and word-based eSTREAM ciphers",
+    6
+   ]
+  ]
+ },
+ "stream-processing-system": {
+  "answers": 63,
+  "best_source": [
+   "Category:Streaming",
+   350
+  ],
+  "has_scope": true,
+  "missing": 43,
+  "score": 54.0,
+  "status": "draft",
+  "top": [
+   [
+    "embedded stream libraries",
+    8
+   ],
+   [
+    "engines and frameworks",
+    6
+   ]
+  ]
+ },
+ "string-matching-algorithm": {
+  "answers": 59,
+  "best_source": [
+   "Category:Search algorithms",
+   264
+  ],
+  "has_scope": true,
+  "missing": 12,
+  "score": 34.0,
+  "status": "draft",
+  "top": [
+   [
+    "single-pattern",
+    4
+   ],
+   [
+    "index-based",
+    3
+   ]
+  ]
+ },
+ "string-similarity-measure": {
+  "answers": 59,
+  "best_source": [
+   "rapidfuzz/RapidFuzz src/rapidfuzz/distance",
+   27
+  ],
+  "has_scope": true,
+  "missing": 35,
+  "score": 87.7,
+  "status": "draft",
+  "top": [
+   [
+    "set and n-gram overlap",
+    7
+   ],
+   [
+    "vector and hybrid",
+    7
+   ]
+  ]
+ },
+ "supercomputer-pre-2000": {
+  "answers": 87,
+  "best_source": [
+   "Category:Supercomputers",
+   263
+  ],
+  "has_scope": true,
+  "missing": 57,
+  "score": 94.3,
+  "status": "draft",
+  "top": [
+   [
+    "vector machines",
+    9
+   ],
+   [
+    "massively parallel",
+    9
+   ]
+  ]
+ },
+ "systemd-directive": {
+  "answers": 312,
+  "best_source": [
+   "src/systemd/man/systemd.unit.xml",
+   0
+  ],
+  "has_scope": true,
+  "missing": 42,
+  "score": 129.0,
+  "status": "draft",
+  "top": [
+   [
+    "Service execution",
+    10
+   ],
+   [
+    "Sandboxing (systemd.exec)",
+    10
+   ]
+  ]
+ },
+ "tcp-congestion-control-algorithm": {
+  "answers": 31,
+  "best_source": [
+   "torvalds/linux net/ipv4",
+   91
+  ],
+  "has_scope": false,
+  "missing": 10,
+  "score": 25.0,
+  "status": "approved",
+  "top": [
+   [
+    "Datacenter ECN and delay",
+    3
+   ],
+   [
+    "Delay-based (Vegas family)",
+    2
+   ]
+  ]
+ },
+ "template-engine": {
+  "answers": 68,
+  "best_source": [
+   "Category:Template engines",
+   9
+  ],
+  "has_scope": true,
+  "missing": 24,
+  "score": 45.0,
+  "status": "draft",
+  "top": [
+   [
+    "JVM and enterprise engines",
+    6
+   ],
+   [
+    "logic-less engines",
+    3
+   ]
+  ]
+ },
+ "terminal-emulator": {
+  "answers": 77,
+  "best_source": [
+   "Category:Windows software",
+   14646
+  ],
+  "has_scope": true,
+  "missing": 26,
+  "score": 88.0,
+  "status": "draft",
+  "top": [
+   [
+    "X11 classics",
+    6
+   ],
+   [
+    "Embedded and web",
+    5
+   ]
+  ]
+ },
+ "test-framework": {
+  "answers": 79,
+  "best_source": [
+   "Category:Software testing tools",
+   155
+  ],
+  "has_scope": true,
+  "missing": 72,
+  "score": 112.3,
+  "status": "draft",
+  "top": [
+   [
+    "xUnit family and language unit frameworks",
+    10
+   ],
+   [
+    "C and C++ frameworks",
+    10
+   ]
+  ]
+ },
+ "testing-technique": {
+  "answers": 110,
+  "best_source": [
+   "Category:Software testing",
+   447
+  ],
+  "has_scope": true,
+  "missing": 33,
+  "score": 84.0,
+  "status": "draft",
+  "top": [
+   [
+    "levels and scope",
+    7
+   ],
+   [
+    "production and process",
+    6
+   ]
+  ]
+ },
+ "text-editor": {
+  "answers": 150,
+  "best_source": [
+   "Category:Text editors",
+   191
+  ],
+  "has_scope": true,
+  "missing": 22,
+  "score": 78.0,
+  "status": "approved",
+  "top": [
+   [
+    "desktop GUI editors",
+    5
+   ],
+   [
+    "programmer's and code editors",
+    5
+   ]
+  ]
+ },
+ "texture-compression-format": {
+  "answers": 37,
+  "best_source": [
+   "Category:Texture compression",
+   1
+  ],
+  "has_scope": true,
+  "missing": 21,
+  "score": 27.3,
+  "status": "draft",
+  "top": [
+   [
+    "Mobile ASTC and ETC",
+    4
+   ],
+   [
+    "Desktop block codecs",
+    3
+   ]
+  ]
+ },
+ "time-series-database": {
+  "answers": 58,
+  "best_source": [
+   "Category:PostgreSQL",
+   0
+  ],
+  "has_scope": true,
+  "missing": 24,
+  "score": 24.0,
+  "status": "draft",
+  "top": [
+   [
+    "columnar and analytic",
+    6
+   ],
+   [
+    "managed cloud services",
+    6
+   ]
+  ]
+ },
+ "turing-award-winner": {
+  "answers": 81,
+  "best_source": [
+   "Category:Artificial intelligence researchers",
+   869
+  ],
+  "has_scope": true,
+  "missing": 0,
+  "score": 70.0,
+  "status": "draft",
+  "top": [
+   [
+    "Programming languages",
+    0
+   ],
+   [
+    "Operating systems and systems",
+    0
+   ]
+  ]
+ },
+ "unix-command": {
+  "answers": 419,
+  "best_source": [
+   "strace/strace src",
+   387
+  ],
+  "has_scope": false,
+  "missing": 100,
+  "score": 226.3,
+  "status": "approved",
+  "top": [
+   [
+    "File and directory manipulation",
+    10
+   ],
+   [
+    "Text processing and filters",
+    10
+   ]
+  ]
+ },
+ "unix-daemon": {
+  "answers": 1208,
+  "best_source": [
+   "kernel/linux-src/kernel",
+   131
+  ],
+  "has_scope": true,
+  "missing": 66,
+  "score": 122.0,
+  "status": "approved",
+  "top": [
+   [
+    "servers run as daemons",
+    10
+   ],
+   [
+    "network services",
+    8
+   ]
+  ]
+ },
+ "unix-shell": {
+  "answers": 41,
+  "best_source": [
+   "freebsd/freebsd-src contrib/tcsh",
+   98
+  ],
+  "has_scope": true,
+  "missing": 6,
+  "score": 43.7,
+  "status": "draft",
+  "top": [
+   [
+    "Bourne family",
+    2
+   ],
+   [
+    "Modern interactive",
+    1
+   ]
+  ]
+ },
+ "unix-signal": {
+  "answers": 56,
+  "best_source": [
+   "refs/git/man-pages/man7/signal.7 man7/signal.7",
+   0
+  ],
+  "has_scope": true,
+  "missing": 2,
+  "score": 2.0,
+  "status": "draft",
+  "top": [
+   [
+    "Historical and platform-specific",
+    2
+   ],
+   [
+    "Termination and interrupt",
+    0
+   ]
+  ]
+ },
+ "version-control-system": {
+  "answers": 57,
+  "best_source": [
+   "Category:Version control systems",
+   130
+  ],
+  "has_scope": true,
+  "missing": 12,
+  "score": 40.3,
+  "status": "draft",
+  "top": [
+   [
+    "centralised",
+    3
+   ],
+   [
+    "distributed",
+    2
+   ]
+  ]
+ },
+ "video-codec": {
+  "answers": 110,
+  "best_source": [
+   "FFmpeg/FFmpeg libavcodec",
+   894
+  ],
+  "has_scope": false,
+  "missing": 41,
+  "score": 146.0,
+  "status": "draft",
+  "top": [
+   [
+    "Game and cutscene (FMV) codecs",
+    9
+   ],
+   [
+    "ITU/ISO/MPEG standardized codecs",
+    6
+   ]
+  ]
+ },
+ "video-game-console-1990s": {
+  "answers": 28,
+  "best_source": [
+   "Category:Video game consoles",
+   295
+  ],
+  "has_scope": true,
+  "missing": 13,
+  "score": 64.0,
+  "status": "draft",
+  "top": [
+   [
+    "CD and multimedia consoles",
+    4
+   ],
+   [
+    "Commercial failures and niche machines",
+    3
+   ]
+  ]
+ },
+ "web-attack": {
+  "answers": 76,
+  "best_source": [
+   "Category:Cryptographic attacks",
+   139
+  ],
+  "has_scope": true,
+  "missing": 49,
+  "score": 79.3,
+  "status": "draft",
+  "top": [
+   [
+    "Injection",
+    10
+   ],
+   [
+    "Compression and TLS side channels",
+    7
+   ]
+  ]
+ },
+ "web-framework": {
+  "answers": 126,
+  "best_source": [
+   "Category:Web frameworks",
+   139
+  ],
+  "has_scope": false,
+  "missing": 70,
+  "score": 165.0,
+  "status": "draft",
+  "top": [
+   [
+    "JVM server and enterprise frameworks",
+    9
+   ],
+   [
+    "Python server frameworks",
+    8
+   ]
+  ]
+ },
+ "web-server": {
+  "answers": 90,
+  "best_source": [
+   "NetBSD/pkgsrc www",
+   986
+  ],
+  "has_scope": true,
+  "missing": 44,
+  "score": 100.3,
+  "status": "draft",
+  "top": [
+   [
+    "servlet containers and app servers that answer HTTP by design",
+    8
+   ],
+   [
+    "platform servers in their own stacks",
+    8
+   ]
+  ]
+ },
+ "win32-api-function": {
+  "answers": 119,
+  "best_source": [
+   "src/win32",
+   0
+  ],
+  "has_scope": true,
+  "missing": 100,
+  "score": 100.0,
+  "status": "draft",
+  "top": [
+   [
+    "files and I/O",
+    10
+   ],
+   [
+    "memory",
+    10
+   ]
+  ]
+ },
+ "window-manager": {
+  "answers": 80,
+  "best_source": [
+   "Category:Desktop environments",
+   103
+  ],
+  "has_scope": true,
+  "missing": 23,
+  "score": 52.3,
+  "status": "draft",
+  "top": [
+   [
+    "Wayland compositors that manage windows",
+    5
+   ],
+   [
+    "Compositing managers",
+    5
+   ]
+  ]
+ },
+ "x86-cpu-feature-flag": {
+  "answers": 75,
+  "best_source": [
+   "Category:X86 instructions",
+   25
+  ],
+  "has_scope": true,
+  "missing": 65,
+  "score": 129.3,
+  "status": "draft",
+  "top": [
+   [
+    "SIMD and vector extensions",
+    10
+   ],
+   [
+    "Virtualization",
+    10
+   ]
+  ]
+ },
+ "x86-instruction": {
+  "answers": 1496,
+  "best_source": [
+   "Category:X86 instructions",
+   39
+  ],
+  "has_scope": false,
+  "missing": 60,
+  "score": 96.0,
+  "status": "draft",
+  "top": [
+   [
+    "Integer ALU, moves and stack",
+    10
+   ],
+   [
+    "Control flow, branches, interrupts and returns",
+    10
+   ]
+  ]
+ }
+}

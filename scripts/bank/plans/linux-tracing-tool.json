@@ -29,7 +29,8 @@
   {
    "tree": "refs",
    "file": "linux-ftrace-tracers.txt",
-   "regex": "^(?!nop$)(.+)$"
+   "regex": "^(?!nop$)(.+)$",
+   "partial": "nop is excluded on purpose: it is the absence of a tracer (scope Out)"
   }
  ],
  "covers": {

@@ -1,0 +1,6 @@
+{
+ "_doc": "Each category's authority: the document that defines membership (docs/answer-bank.md, 'Authority coverage'). file is under ~/nullion-corpora/refs; format tsv (group and name columns) or lines (one name per line); subkinds optionally maps names to a sub-kind (tsv: name, sub-kind).",
+ "x86-instruction": {"label": "Intel SDM instruction pages (felixcloutier.com/x86)", "file": "x86-sdm-index.tsv", "format": "tsv", "group": 0, "name": 1,
+                     "subkinds": {"file": "x86-extensions.tsv", "name": 0, "subkind": 1}, "vex_aliases": true},
+ "linux-tracing-tool": {"label": "ftrace tracers the kernel registers (kernel/trace)", "file": "linux-ftrace-tracers.txt", "format": "lines", "exclude": ["nop"]}
+}

@@ -14,17 +14,20 @@
   {
    "tree": "src/linux",
    "file": "include/uapi/asm-generic/errno-base.h",
-   "regex": "^#define\\s+(E[A-Z0-9_]+)\\b"
+   "regex": "^#define\\s+(E[A-Z0-9_]+)\\b",
+   "partial": "a C header: only #define E* lines are errno values"
   },
   {
    "tree": "src/linux",
    "file": "include/uapi/asm-generic/errno.h",
-   "regex": "^#define\\s+(E[A-Z0-9_]+)\\b"
+   "regex": "^#define\\s+(E[A-Z0-9_]+)\\b",
+   "partial": "a C header: only #define E* lines are errno values"
   },
   {
    "tree": "src/linux",
    "file": "include/linux/errno.h",
-   "regex": "^#define\\s+(E[A-Z0-9_]+)\\b"
+   "regex": "^#define\\s+(E[A-Z0-9_]+)\\b",
+   "partial": "a C header: only #define E* lines are errno values"
   }
  ],
  "covers": {

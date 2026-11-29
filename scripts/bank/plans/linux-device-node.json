@@ -3,7 +3,8 @@
   {
    "tree": "kernel",
    "file": "linux/Documentation/admin-guide/devices.txt",
-   "regex": "^\\s*[0-9]+\\s+=\\s+(/dev/\\S+)"
+   "regex": "^\\s*[0-9]+\\s+=\\s+(/dev/\\S+)",
+   "partial": "prose documentation: only the 'N = /dev/name' lines are nodes, the rest describes majors and minors"
   }
  ],
  "context": [

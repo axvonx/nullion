@@ -15,7 +15,8 @@
   {
    "tree": "refs",
    "file": "fastnoiselite.h",
-   "regex": "^\\s+FNL_(?:NOISE|FRACTAL|CELLULAR_DISTANCE)_(\\w+),?$"
+   "regex": "^\\s+FNL_(?:NOISE|FRACTAL|CELLULAR_DISTANCE)_(\\w+),?$",
+   "partial": "a C header: only the noise, fractal and cellular-distance enum lines name functions"
   },
   {
    "tree": "refs",
