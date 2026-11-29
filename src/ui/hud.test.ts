@@ -404,6 +404,48 @@ describe('typo correction', () => {
     expect(h.game.phase.kind).toBe('between');
   });
 
+  it('mobile keyboard: Enter keydown prevents native form-submit blur, ignores IME composition, and OK pointerdown preserves focus', () => {
+    const h = setup();
+    h.toAnswering();
+    const input = h.$<HTMLInputElement>('#guess');
+    expect(input.getAttribute('autocorrect')).toBe('off');
+    expect(input.getAttribute('enterkeyhint')).toBe('send');
+
+    const { typo, name } = typoFor(h);
+    input.focus();
+    input.value = typo;
+
+    // IME composition Enter must not submit prematurely.
+    const imeEnter = new KeyboardEvent('keydown', { key: 'Enter', isComposing: true, cancelable: true });
+    input.dispatchEvent(imeEnter);
+    expect(imeEnter.defaultPrevented).toBe(false);
+    expect(input.value).toBe(typo);
+
+    // Normal Enter intercepts in keydown (preventDefault stops iOS/Android native Return-key blur) and keeps focus on #guess.
+    const firstEnter = new KeyboardEvent('keydown', { key: 'Enter', cancelable: true });
+    input.dispatchEvent(firstEnter);
+    expect(firstEnter.defaultPrevented).toBe(true);
+    expect(h.game.phase.kind).toBe('answering');
+    expect(input.value).toBe(name);
+    expect(input.classList.contains('corrected')).toBe(true);
+    expect(document.activeElement).toBe(input);
+
+    // Tapping OK on Layer 0 GUI prevents pointerdown focus theft.
+    const okBtn = h.$<HTMLButtonElement>('.ok-btn');
+    const okDown = new PointerEvent('pointerdown', { cancelable: true, bubbles: true });
+    okBtn.dispatchEvent(okDown);
+    expect(okDown.defaultPrevented).toBe(true);
+    expect(document.activeElement).toBe(input);
+
+    // Second Enter confirms the suggestion immediately without re-focusing.
+    const secondEnter = new KeyboardEvent('keydown', { key: 'Enter', cancelable: true });
+    input.dispatchEvent(secondEnter);
+    h.step();
+    expect(secondEnter.defaultPrevented).toBe(true);
+    expect(h.game.phase.kind).toBe('between');
+    expect(h.game.current()!.locked!.entry.name).toBe(name);
+  });
+
   it('the Settings modal opens from the top-right gear key, updates switches and 4-bar volume, and closes on Escape or backdrop click', () => {
     const h = setup();
     const gear = h.$<HTMLButtonElement>('.bar-right .prefs-btn');

@@ -398,7 +398,7 @@ export class Tutorial {
       this.pendingCorrection = res.entry;
       input.value = res.entry.name;
       input.classList.add('corrected');
-      input.focus();
+      input.focus({ preventScroll: true });
       input.setSelectionRange(res.entry.name.length, res.entry.name.length);
       fb.className = 'feedback hint';
       fb.textContent = text('console.suggestion', { name: res.entry.name });

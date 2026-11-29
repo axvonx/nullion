@@ -42,6 +42,7 @@
 }
 
 * { box-sizing: border-box; }
+button, a, input, [role='button'] { touch-action: manipulation; }
 
 html, body { margin: 0; height: 100%; overflow: hidden; }
 
@@ -447,11 +448,17 @@ body {
 .sheet-list li { overflow-wrap: anywhere; }
 .sheet-note { color: var(--dim); font-size: 15px; }
 .sheet-more { margin-top: 4px; }
-.bt-row:is(:hover, :focus-visible, [aria-expanded='true']) { background: rgba(255, 255, 255, 0.07); border-color: var(--rule); }
-.bt-row:is(:hover, :focus-visible, [aria-expanded='true']) .bt-q { visibility: hidden; }
-.bt-row:is(:hover, :focus-visible, [aria-expanded='true']) .bt-detail { visibility: visible; }
+.bt-row:is(:focus-visible, [aria-expanded='true']) { background: rgba(255, 255, 255, 0.07); border-color: var(--rule); }
+.bt-row:is(:focus-visible, [aria-expanded='true']) .bt-q { visibility: hidden; }
+.bt-row:is(:focus-visible, [aria-expanded='true']) .bt-detail { visibility: visible; }
 .bt-row.no-prompt .bt-q { display: none; }
-.bt-row:is(:hover, :focus-visible, [aria-expanded='true']) .tier-icon { transform: scale(1.5); }
+.bt-row:is(:focus-visible, [aria-expanded='true']) .tier-icon { transform: scale(1.5); }
+@media (hover: hover) and (pointer: fine) {
+  .bt-row:hover { background: rgba(255, 255, 255, 0.07); border-color: var(--rule); }
+  .bt-row:hover .bt-q { visibility: hidden; }
+  .bt-row:hover .bt-detail { visibility: visible; }
+  .bt-row:hover .tier-icon { transform: scale(1.5); }
+}
 .bt-row.timeout .bt-q, .bt-row.timeout .bt-detail, .bt-row.timeout .bt-ans { color: var(--dim); }
 .bt-tier { font-family: var(--display); font-size: 12px; letter-spacing: 0.04em; }
 .still .bt-icon .tier-icon { transition: none; }
@@ -1086,7 +1093,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
   .slot .tier-icon { width: 16px; height: 12px; }
   /* Phones: left book + right depth/?/gear fit cleanly on Row 1; slots sit centered on Row 2. */
   .bar-mid { top: 44px; }
-  .console { bottom: calc(10px + var(--kb, 0px)); width: calc(calc(100vw / var(--ui, 1)) - 20px); padding: 0 10px 8px; }
+  .console { bottom: calc(max(10px, env(safe-area-inset-bottom, 0px)) + var(--kb, 0px)); width: calc(calc(100vw / var(--ui, 1)) - 20px); padding: 0 10px 8px; }
 }
 /* Soft keyboard open (Android/iOS): keep the prompt console lifted above the keyboard and tall enough for the
    question + input line without bobbing under the player's thumb. */

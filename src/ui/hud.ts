@@ -169,7 +169,7 @@ export class Hud {
         <div class="plain" data-el="plain"></div>
         <form class="prompt-line" data-el="form" autocomplete="off">
           <label for="guess" class="caret" data-el="caret">&gt;</label>
-          <input id="guess" name="guess" aria-label="Your answer" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="type an answer, press Enter" />
+          <input id="guess" name="guess" aria-label="Your answer" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" enterkeyhint="send" placeholder="type an answer, press Enter" />
           <span class="wd-secs" data-el="secs" aria-hidden="true"></span>
           <span class="bracket" aria-hidden="true">]</span>
           <button type="submit" class="ok-btn">OK</button>
@@ -344,8 +344,7 @@ ${REVEAL_HTML}`;
     this.scene = scene;
     this.clock = now;
     // Entering a layer (on a dive, in the replay, at boot) shows its name card.
-    this.els.form!.addEventListener('submit', (ev) => {
-      ev.preventDefault();
+    const submitGuess = () => {
       if (this.tutorial.handleSubmit(this.input.value, now())) return;
       if (this.singularityTriggered || this.singularity.isActive) return;
       // Enter while the reveal is up means "Unwind further", once; never a submit behind the reveal.
@@ -359,6 +358,21 @@ ${REVEAL_HTML}`;
       if (!guess.trim()) return;
       const res = g.submit(guess, now());
       this.onSubmit(res, scene, g);
+    };
+    this.els.form!.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      submitGuess();
+    });
+    // Intercept Enter in keydown so mobile browsers (iOS Safari / Android) never run native form-submit teardown
+    // that blurs #guess and dismisses the soft keyboard on autocorrected suggestions, rejects, or duplicates.
+    this.input.addEventListener('keydown', (ev) => {
+      if (ev.key !== 'Enter' || ev.isComposing || ev.keyCode === 229) return;
+      ev.preventDefault();
+      submitGuess();
+    });
+    // Tapping the GUI OK button must not steal focus from #guess and drop the mobile keyboard.
+    this.els.form!.querySelector('.ok-btn')?.addEventListener('pointerdown', (ev) => {
+      ev.preventDefault();
     });
     // Editing a correction makes it just a new guess: drop the correction's mark and hint, and persist the draft.
     this.input.addEventListener('input', () => {
@@ -1242,7 +1256,7 @@ ${REVEAL_HTML}`;
         this.input.value = res.entry.name;
         this.saveDraft();
         this.input.classList.add('corrected');
-        this.input.focus();
+        this.input.focus({ preventScroll: true });
         this.input.setSelectionRange(res.entry.name.length, res.entry.name.length);
         fb.className = 'feedback hint';
         fb.textContent = text('console.suggestion', { name: res.entry.name });

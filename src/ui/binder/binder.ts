@@ -931,33 +931,16 @@ export class FieldManualBinder {
     return this.frame(tag, folio, side, body);
   }
 
-  private indexLeaf(half: 0 | 1, folio: string, side: 'l' | 'r'): Node[] {
+  private buildIndexEntries(): ManualEntry[] {
     const q = this.query.toLowerCase();
-    const entries = bookChapters()
+    return bookChapters()
       .flatMap((c) => c.entries)
       .filter((e) => manualStore.isFound(e.id))
       .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }))
       .filter((e) => !q || e.name.toLowerCase().includes(q) || manTag(e).toLowerCase().includes(q));
-    const mid = Math.ceil(entries.length / 2);
-    const mine = half === 0 ? entries.slice(0, mid) : entries.slice(mid);
-    const body: Node[] = [];
-    if (half === 0) {
-      const search = el('label', 'bd-search');
-      const input = el('input');
-      input.type = 'search';
-      input.placeholder = 'search';
-      input.value = this.query;
-      input.setAttribute('aria-label', 'Search the index');
-      input.addEventListener('input', () => {
-        this.query = input.value.trim();
-        this.render();
-        const again = this.leaves[0].querySelector<HTMLInputElement>('.bd-search input');
-        again?.focus();
-        again?.setSelectionRange(again.value.length, again.value.length);
-      });
-      search.append('search: ', input);
-      body.push(search);
-    }
+  }
+
+  private buildIndexTable(mine: ManualEntry[]): HTMLElement {
     const table = el('div', 'bd-idx');
     for (const e of mine) {
       const row = el('div', 'bd-idx-row');
@@ -1003,7 +986,49 @@ export class FieldManualBinder {
       });
       table.append(row);
     }
-    body.push(table);
+    return table;
+  }
+
+  /** Refresh index result tables in place so typing in search never destroys the focused <input> on mobile. */
+  private refreshIndexResults() {
+    this.hideHabPop();
+    const entries = this.buildIndexEntries();
+    const mid = Math.ceil(entries.length / 2);
+    const leftBody = this.leaves[0].querySelector('.bd-body');
+    const rightBody = this.leaves[1].querySelector('.bd-body');
+    if (leftBody) {
+      leftBody.querySelector('.bd-idx')?.replaceWith(this.buildIndexTable(entries.slice(0, mid)));
+      leftBody.querySelector('.bd-blank-sub')?.remove();
+      if (!entries.length) {
+        const anyFound = bookChapters().some((c) => c.entries.some((e) => manualStore.isFound(e.id)));
+        leftBody.append(el('p', 'bd-blank-sub', anyFound ? text('binder.index.no-match') : text('binder.index.empty')));
+      }
+    }
+    if (rightBody) {
+      rightBody.querySelector('.bd-idx')?.replaceWith(this.buildIndexTable(entries.slice(mid)));
+    }
+  }
+
+  private indexLeaf(half: 0 | 1, folio: string, side: 'l' | 'r'): Node[] {
+    const entries = this.buildIndexEntries();
+    const mid = Math.ceil(entries.length / 2);
+    const mine = half === 0 ? entries.slice(0, mid) : entries.slice(mid);
+    const body: Node[] = [];
+    if (half === 0) {
+      const search = el('label', 'bd-search');
+      const input = el('input');
+      input.type = 'search';
+      input.placeholder = 'search';
+      input.value = this.query;
+      input.setAttribute('aria-label', 'Search the index');
+      input.addEventListener('input', () => {
+        this.query = input.value.trim();
+        this.refreshIndexResults();
+      });
+      search.append('search: ', input);
+      body.push(search);
+    }
+    body.push(this.buildIndexTable(mine));
     if (half === 0 && !entries.length) {
       const anyFound = bookChapters().some((c) => c.entries.some((e) => manualStore.isFound(e.id)));
       body.push(el('p', 'bd-blank-sub', anyFound ? text('binder.index.no-match') : text('binder.index.empty')));

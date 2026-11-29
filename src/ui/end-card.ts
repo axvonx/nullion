@@ -142,7 +142,11 @@ function popPixels(btn: HTMLElement) {
     clearInterval(timer);
     timer = 0;
   };
-  btn.addEventListener('pointerenter', start);
+  const onEnter = (ev: PointerEvent) => {
+    if (ev.pointerType !== 'mouse') return;
+    start();
+  };
+  btn.addEventListener('pointerenter', onEnter);
   btn.addEventListener('focus', start);
   btn.addEventListener('pointerleave', stop);
   btn.addEventListener('blur', stop);
