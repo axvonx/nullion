@@ -150,7 +150,7 @@ export class Hud {
       <header class="bar" data-el="bar">
         <span class="bar-left" data-el="barLeft"><button type="button" class="hud-book float" data-el="hudBook" aria-label="Field Manual"><span class="hud-book-badge" data-el="hudBookBadge" hidden></span></button></span>
         <span class="bar-mid"><span class="chip slots float" data-el="slots" aria-label="Round scores"></span></span>
-        <span class="bar-right" data-el="barRight"><select class="chip endless-select float" data-el="endlessSelect" hidden aria-label="Endless mode" title="Switch Daily / Endless / True Endless (debug)"><option value="off">Endless: Off</option><option value="endless">Endless: On</option><option value="true-endless">True Endless</option></select><span class="chip hearts float" data-el="hearts" hidden></span><button type="button" class="ui-key ui-key--icon help-btn float" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
+        <span class="bar-right" data-el="barRight"><span class="chip hearts float" data-el="hearts" hidden></span><button type="button" class="ui-key ui-key--icon help-btn float" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
       </header>
       <div class="notice" data-el="notice" role="alert" hidden><span data-el="noticeText"></span><button type="button" class="ui-key ui-key--icon notice-close" data-el="noticeClose" aria-label="Dismiss">×</button></div>
       <nav class="chip te-nav float" data-el="teNav" hidden aria-label="True Endless realms"></nav>
@@ -260,7 +260,7 @@ ${REVEAL_HTML}`;
       },
     });
     this.tableCheck = new TableCheck(mount, () => this.scene);
-    this.binder = new FieldManualBinder(document.body); // above the HUD's stacking context (and the debug rail)
+    this.binder = new FieldManualBinder(document.body); // above the HUD's stacking context (and the debug inspector)
     this.els.hudBook!.prepend(hudBookSvg(32));
     this.els.hudBook!.addEventListener('click', () => this.openManual());
     const syncManualBadges = () => {
@@ -637,15 +637,6 @@ ${REVEAL_HTML}`;
    * Wire the debug-build top-right Endless mode dropdown (off / endless / true-endless). Mode strings are compared
    * here only as the dropdown's option identity (the `<select>` values and its CSS class), not as game rules.
    */
-  setEndlessMode(show: boolean, mode: 'off' | 'endless' | 'true-endless', onChange: (next: 'off' | 'endless' | 'true-endless') => void) {
-    const sel = this.els.endlessSelect as HTMLSelectElement | undefined;
-    if (!sel) return;
-    sel.hidden = !show;
-    sel.value = mode;
-    sel.classList.toggle('active', mode !== 'off');
-    sel.classList.toggle('true-endless', mode === 'true-endless');
-    sel.onchange = () => onChange(sel.value as 'off' | 'endless' | 'true-endless');
-  }
 
   /** Render the 7 round score slots (Daily), or the hearts, the answer history and the round counter (Endless). */
   private syncSlots(g: Game) {
@@ -1332,7 +1323,7 @@ ${REVEAL_HTML}`;
   }
 
   // ---------------------------------------------------------------------------------------------
-  // Debug demos (driven by the debug rail; these only show content, they never touch game state).
+  // Debug demos (driven by the debug inspector's Events; these only show content, they never touch game state).
 
   /** The end card with made-up lifetime stats, for any game (even one that has not started). */
   demoEndOfDay(rows: RecordRow[], depth: number, puzzle: number, stats: Stats) {
@@ -1343,7 +1334,7 @@ ${REVEAL_HTML}`;
 
   private demoPrompt = '';
 
-  /** Open the Field Manual binder (used by the title/end-of-day buttons and the debug rail). */
+  /** Open the Field Manual binder (used by the title/end-of-day buttons and the debug inspector). */
   openManual(entryId?: string) {
     this.binder.open(entryId);
   }

@@ -94,7 +94,7 @@ async function boot() {
   };
   // Entering Endless from the end card teleports into the run (no title screen); set until that game is up.
   let teleport = false;
-  // The `?endless=` URL param and the debug dropdown name a mode by string: identity, not a rule, so compared here.
+  // The `?endless=` URL param and the inspector's Stack mode name a mode by string: identity, not a rule, so compared here.
   const endlessParam = DEBUG ? new URLSearchParams(location.search).get('endless') : null;
   let endlessDebugMode: 'off' | 'endless' | 'true-endless' =
     endlessParam === 'true' ? 'true-endless' : endlessParam === '1' ? 'endless' : 'off';
@@ -179,10 +179,6 @@ async function boot() {
     // Only a real daily game counts toward stats: the same rule as the save (Endless and every debug mode never do).
     const counted = game;
     hud.setGame(game, formatLocalDate(date), persisting ? () => finishDaily(storage, counted) : undefined);
-    hud.setEndlessMode(DEBUG, endlessDebugMode, (next) => {
-      endlessDebugMode = next;
-      restart();
-    });
     hud.setScrollMode(s.mode === 'scroll' || rules.forcesScrollMode);
     if (notice) hud.notify(notice.text, notice.kind);
     // Field Manual stamps record the day and the prompt being answered; a save it couldn't read is reported once.
@@ -304,7 +300,20 @@ async function boot() {
     };
     settings.subscribe(() => restart());
     const { mountDebugMenu } = await import('./debug/menu');
-    mountDebugMenu({ scene, hud, game: () => game, restart: () => restart(true), triggerSingularity, sets: SETS, quips });
+    mountDebugMenu({
+      scene,
+      hud,
+      game: () => game,
+      restart: () => restart(true),
+      stackMode: () => endlessDebugMode,
+      setStackMode: (m) => {
+        endlessDebugMode = m;
+        restart();
+      },
+      triggerSingularity,
+      sets: SETS,
+      quips,
+    });
   }
 }
 

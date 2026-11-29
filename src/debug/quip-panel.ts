@@ -2,8 +2,6 @@ import { TIERS } from '../core/tiers';
 import type { DynamicQuipsController, QuipDecision, QuipKind, QuipTier } from '../game/quip-engine';
 import type { DebugHooks } from './menu';
 
-const DRAWER_OPEN_KEY = 'nullion.dbg.quipDrawerOpen';
-
 const KIND_LABELS: Record<QuipKind, string> = {
   neutral: 'Neutral Tier',
   dim: '1D Pattern',
@@ -73,43 +71,11 @@ function pct(v: number): string {
 }
 
 /**
- * Debug build only: a hideable bottom-right drawer that shows comprehensive, human-readable
+ * Debug build only: the inspector's Quips tab. Shows comprehensive, human-readable
  * scores, dimension tracking, candidate lottery weights, coherence/cooldown blocks, and
  * round telemetry for the dynamic reveal quip engine.
  */
-export function mountQuipDrawer(quips: DynamicQuipsController, hooks: DebugHooks) {
-  let open = false;
-  try {
-    open = localStorage.getItem(DRAWER_OPEN_KEY) === '1';
-  } catch {
-    open = false;
-  }
-
-  const tab = document.createElement('button');
-  tab.type = 'button';
-  tab.className = 'dbg-quip-tab';
-  tab.dataset.ownScroll = '';
-  tab.setAttribute('aria-label', 'Toggle Quip Inspector drawer');
-
-  const drawer = document.createElement('aside');
-  drawer.className = 'dbg-quip-drawer';
-  drawer.dataset.ownScroll = '';
-  drawer.setAttribute('aria-label', 'Dynamic Quip Inspector');
-
-  document.body.append(tab, drawer);
-
-  const setOpen = (next: boolean) => {
-    open = next;
-    try {
-      localStorage.setItem(DRAWER_OPEN_KEY, next ? '1' : '0');
-    } catch {
-      /* ignore storage errors */
-    }
-    render();
-  };
-
-  tab.addEventListener('click', () => setOpen(!open));
-
+export function quipPanel(quips: DynamicQuipsController, hooks: Pick<DebugHooks, 'game'>) {
   const renderRoundSummary = (d: QuipDecision): string => {
     const g = hooks.game();
     const round = g.rounds[d.roundIdx];
@@ -289,55 +255,17 @@ export function mountQuipDrawer(quips: DynamicQuipsController, hooks: DebugHooks
     return lines.join('\n');
   };
 
-  let copiedTimer = 0;
-
-  const render = () => {
+  /** The inspector's Quips tab body: the last decision in full, or why there is none. */
+  const render = (el: HTMLElement) => {
     const on = quips.isEnabled();
     const d = quips.lastDecision();
-
-    tab.classList.toggle('is-open', open);
-    tab.classList.toggle('is-on', on);
-    tab.setAttribute('aria-expanded', String(open));
-    const badge = !on ? 'OFF' : d ? KIND_LABELS[d.kind] : 'ON';
-    tab.innerHTML = `<span class="dbg-q-dot" aria-hidden="true"></span><span>Quips · ${esc(badge)}</span><span aria-hidden="true">${open ? '▾' : '▴'}</span>`;
-
-    drawer.hidden = !open;
-    if (!open) return;
-
     const bodyHtml = !on
-      ? `<div class="dbg-q-empty">Dynamic quips are currently <b>Off</b>. Turn them on above to score rounds and inspect decisions live.</div>`
+      ? `<div class="dbg-q-empty">Dynamic quips are <b>Off</b>. Turn them on above to score rounds and inspect decisions live.</div>`
       : !d
         ? `<div class="dbg-q-empty">Dynamic quips are <b>On</b>. Play a round to see dimension scores, candidate odds, and telemetry here.</div>`
         : `${renderRoundSummary(d)}${renderDimensions(d)}${renderLottery(d)}${renderTelemetry(d)}${renderHistory(quips.history())}`;
-
-    drawer.innerHTML = `
-      <header class="dbg-q-head">
-        <div class="dbg-q-title">Quip Inspector</div>
-        <div class="dbg-q-actions">
-          <button type="button" data-action="copy"${quips.history().length === 0 ? ' disabled' : ''}>Copy</button>
-          <button type="button" data-action="toggle">${on ? 'On' : 'Off'}</button>
-          <button type="button" data-action="reset">Reset</button>
-          <button type="button" data-action="hide" aria-label="Hide Quip Inspector">Hide ▾</button>
-        </div>
-      </header>
-      <div class="dbg-q-body">${bodyHtml}</div>`;
-
-    const copyBtn = drawer.querySelector<HTMLButtonElement>('[data-action="copy"]');
-    copyBtn?.addEventListener('click', () => {
-      const report = formatReport();
-      void navigator.clipboard.writeText(report).then(() => {
-        clearTimeout(copiedTimer);
-        copyBtn.textContent = 'Copied';
-        copiedTimer = window.setTimeout(() => {
-          copyBtn.textContent = 'Copy';
-        }, 1400);
-      });
-    });
-    drawer.querySelector('[data-action="toggle"]')?.addEventListener('click', () => quips.setEnabled(!quips.isEnabled()));
-    drawer.querySelector('[data-action="reset"]')?.addEventListener('click', () => quips.reset());
-    drawer.querySelector('[data-action="hide"]')?.addEventListener('click', () => setOpen(false));
+    el.innerHTML = `<div class="dbg-q-body">${bodyHtml}</div>`;
   };
 
-  quips.subscribe(render);
-  render();
+  return { render, report: formatReport };
 }

@@ -14,7 +14,7 @@ The owner's open review queue (content approvals, naming, writing, feel checks) 
 
 ## Commands
 
-- `npm run dev`: dev server with the 🐞 debug menu and the demo rail above it (`src/debug/rail.ts`): timer, sink, play a sample day, reroll world seed, console-form preview, Open Field Manual + Unlock All toggle, and one button per tier (dive plus reaction).
+- `npm run dev`: dev server with the 🐞 debug inspector (`src/debug/`, see `docs/debug.md`): ` opens it, / searches every control; tabs Now (changes from defaults, pins) · Run · World · Looks · Events (the demos) · Quips · Data. Every control is declared once in `entries.ts`.
 - `npm test`: vitest. Covers core rules, matching, data integrity, obvious-answer checks, the game loop, Field Manual registry/store (`src/game/manual.test.ts`), v4 placement (`V4_SWEEP=1` for a 200-seed sweep), reaction timelines (`src/render/reaction-fx.test.ts`), reveal layout overlaps (`src/ui/reveal-layout.test.ts`), RHS layer stack (`src/ui/layer-stack.test.ts`), and the HUD flow in happy-dom (`src/ui/hud.test.ts`).
 - `npm run typecheck`
 - `npm run build`: production build into `dist/`. The debug menu is stripped out.
@@ -53,7 +53,7 @@ The owner's open review queue (content approvals, naming, writing, feel checks) 
 
 - Invariants use `enforce()` from `src/core/enforce.ts` and throw loudly. Expected conditions are handled explicitly, never with silent defaults. Missing localStorage is an expected condition.
 - Keep game rules in `src/core` and `src/game`, free of DOM code, and test them.
-- There is no hand-written answer set: the game, the debug build (its rail demos and `?endcard=1` play real answers from the live day's prompts) and the tests (`src/test-support/bank-set.ts`: seven approved categories loaded from `bank/`) all use the real answer bank. A test that names an answer names a real one.
+- There is no hand-written answer set: the game, the debug build (its Events demos and `?endcard=1` play real answers from the live day's prompts) and the tests (`src/test-support/bank-set.ts`: seven approved categories loaded from `bank/`) all use the real answer bank. A test that names an answer names a real one.
 
 ## Research
 
@@ -63,6 +63,7 @@ The owner's open review queue (content approvals, naming, writing, feel checks) 
 ## Where things live (read the doc before working in that area)
 
 - `docs/world.md`: layers (`src/layers/`, one `LayerArt` module each, adding a layer), the v4 world (entities, placement, seeding, critters), render and HUD parts.
+- `docs/debug.md`: the debug inspector: registry, entries, pins, the Now diff, adding a control or demo, shortcuts, phone layout.
 - `docs/gameplay-ui.md`: looks (`LOOK_SLOTS`), reduced motion, the end card, in-play animation (title, dives, tier reactions, reveal, RHS stack), Field Manual UI and files, console forms, art and UI style pointers. Style guides: `docs/art-style.md`, `docs/ui-style.md`; Field Manual: `docs/field-manual.md` (+ `field-manual-style.md`).
 - `docs/answer-bank.md`: the bank format, matching, outside answers, what counts as an answer, harvesting (`scripts/bank/pipeline.py`), recall, misses, scope specs, source-first data, scoring.
 - `docs/modes.md`: stack modes (`src/core/modes.ts`) and Endless (hearts, frames, saved runs, end card). The original Endless design is archived in `docs/archive/endless-plan.md`.

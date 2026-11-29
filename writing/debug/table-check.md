@@ -1,6 +1,6 @@
 # Table Check Easter Egg
 
-Quips for the rare table-check easter egg (scaffolded in debug rail).
+Quips for the rare table-check easter egg (demo: debug inspector, Events → Table check).
 Sections: `## checking`, `## accept`, `## reject`. Supports `{gl:base|glitch}`.
 
 ## checking

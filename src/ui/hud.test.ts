@@ -674,17 +674,6 @@ describe('end card', () => {
     const h = setup();
     const endless = new Game(SET, 7, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless' });
     h.hud.setGame(endless, '2026-11-26');
-    let nextMode: string | undefined;
-    h.hud.setEndlessMode(true, 'endless', (next) => {
-      nextMode = next;
-    });
-    const sel = h.$<HTMLSelectElement>('.endless-select');
-    expect(sel.hidden).toBe(false);
-    expect(sel.value).toBe('endless');
-    sel.value = 'true-endless';
-    sel.dispatchEvent(new Event('change'));
-    expect(nextMode).toBe('true-endless');
-
     let now = 0;
     endless.start(now);
     h.hud.update(now, 0);
@@ -1186,7 +1175,7 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
     expect(provider).toHaveBeenCalledTimes(1);
     expect(h.$('[data-el="rvLine"]').textContent).toBe('Watchdog test quip.');
 
-    // Direct hud.bark() (used by debug rail) still opens the timeout reveal.
+    // Direct hud.bark() (used by the debug inspector) still opens the timeout reveal.
     h.unwind();
     h.hud.bark();
     expect(h.revealUp()).toBe(true);

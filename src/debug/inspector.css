@@ -1,0 +1,427 @@
+/*
+ * Debug build only: the inspector (inspector.ts). Debugger Chrome tokens from style.css.
+ * Desktop: a dock on the right. Phones and narrow windows: a bottom sheet (half / full) that rides above the keyboard.
+ */
+
+.dbg-toggle {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + var(--kb, 0px));
+  z-index: 20;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  font-size: 18px;
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+}
+.dbg-toggle:hover, .dbg-toggle:focus-visible { border-color: var(--signal); }
+.dbg-toggle[hidden], .dbg-insp[hidden], .dbg-float-pins[hidden] { display: none; }
+
+/* Closed, on desktop: your pins as labelled chips stacked above the 🐞. */
+.dbg-float-pins {
+  position: fixed;
+  right: 16px;
+  bottom: calc(60px + var(--kb, 0px));
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  max-width: 220px;
+}
+
+.dbg-insp {
+  position: fixed;
+  z-index: 21;
+  right: 16px;
+  top: 64px;
+  bottom: calc(16px + var(--kb, 0px));
+  width: min(400px, calc(calc(100vw / var(--ui, 1)) - 32px));
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border: 1px solid var(--signal);
+  box-shadow: 4px 4px 0 var(--stack-slice-1), 8px 8px 0 var(--stack-slice-2);
+  font-family: var(--body);
+  font-size: 17px;
+  color: var(--ink);
+}
+.dbg-insp-head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px 4px 10px;
+  background: var(--titlebar);
+  border-bottom: 1px solid var(--rule);
+}
+.dbg-insp-status {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--display);
+  font-size: 9px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--signal);
+}
+.dbg-insp-grab { display: none; }
+.dbg-insp-close, .dbg-insp-grab {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  background: none;
+  border: 1px solid var(--rule);
+  color: var(--dim);
+  cursor: pointer;
+  font-size: 14px;
+}
+.dbg-insp-close:hover, .dbg-insp-grab:hover { color: var(--ink); border-color: var(--signal); }
+
+.dbg-pin-row {
+  flex: none;
+  display: flex;
+  gap: 4px;
+  padding: 6px 8px 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.dbg-pin-row::-webkit-scrollbar { display: none; }
+.dbg-pin-row:empty { display: none; }
+.dbg-chip {
+  flex: none;
+  max-width: 220px;
+  min-height: 32px;
+  padding: 4px 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--display);
+  font-size: 9px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--bezel);
+  border: 1px solid var(--rule-hi);
+  box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+}
+.dbg-chip.act { color: var(--signal); border-color: var(--signal); }
+.dbg-chip.on { color: var(--ok); border-color: var(--ok); }
+.dbg-chip:active { translate: 1px 1px; box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.6); }
+
+.dbg-search {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 6px 8px 4px;
+  padding: 0 8px;
+  background: var(--bezel);
+  border: 1px solid var(--rule-hi);
+}
+.dbg-search:focus-within { border-color: var(--signal); }
+.dbg-search-icon { color: var(--signal); }
+.dbg-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 5px 0;
+  font: inherit;
+  font-size: 18px;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  outline: 0;
+}
+.dbg-search kbd { font-family: ui-monospace, monospace; font-size: 11px; color: var(--dim); border: 1px solid var(--rule-hi); padding: 0 4px; }
+
+.dbg-tabs {
+  flex: none;
+  display: flex;
+  gap: 3px;
+  padding: 2px 8px 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-bottom: 1px solid var(--rule);
+}
+.dbg-tabs::-webkit-scrollbar { display: none; }
+.dbg-tabs button {
+  flex: none;
+  min-height: 30px;
+  padding: 4px 8px;
+  font-family: var(--display);
+  font-size: 9px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--dim);
+  background: none;
+  border: 1px solid var(--rule);
+  cursor: pointer;
+}
+.dbg-tabs button.on { color: var(--signal); border-color: var(--signal); }
+.dbg-count { margin-left: 5px; color: var(--signal); }
+
+.dbg-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 12px;
+}
+.dbg-sec {
+  padding: 10px 10px 2px;
+  font-family: var(--display);
+  font-size: 8px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+.dbg-empty { display: block; padding: 8px 10px; color: var(--dim); font-size: 16px; }
+
+.dbg-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 26px;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 3px 6px 3px 10px;
+  border-bottom: 1px solid #221f2b;
+}
+.dbg-row:hover { background: #1a1722; }
+.dbg-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dbg-dot { display: inline-block; width: 6px; height: 6px; margin-right: 6px; vertical-align: middle; }
+.dbg-row.changed .dbg-dot { background: var(--signal); }
+.dbg-grp { margin-left: 6px; font-size: 13px; color: var(--dim); }
+.dbg-restarts { margin-left: 6px; font-size: 13px; color: var(--fault); cursor: help; }
+.dbg-ctl { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 4px; min-width: 0; }
+.dbg-ctl select, .dbg-ctl input[type='date'] {
+  max-width: 170px;
+  min-height: 28px;
+  font: inherit;
+  font-size: 16px;
+  color: var(--sys);
+  background: var(--bezel);
+  border: 1px solid var(--rule-hi);
+}
+.dbg-ctl input[type='range'] { width: 140px; accent-color: var(--signal); }
+.dbg-ctl output { min-width: 34px; color: var(--sys); text-align: right; }
+.dbg-tg, .dbg-go, .dbg-mini {
+  min-height: 28px;
+  padding: 3px 8px;
+  font-family: var(--display);
+  font-size: 9px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: var(--bezel);
+  border: 1px solid var(--rule-hi);
+  color: var(--dim);
+  cursor: pointer;
+}
+.dbg-tg { min-width: 46px; }
+.dbg-tg.on { color: var(--ok); border-color: var(--ok); }
+.dbg-go { color: var(--signal); border-color: var(--signal); min-width: 34px; }
+.dbg-go:active { background: var(--signal); color: #0c0b10; }
+.dbg-mini:hover { color: var(--ink); border-color: var(--signal); }
+.dbg-pin-btn, .dbg-pin-slot { width: 26px; text-align: center; }
+.dbg-pin-btn { padding: 4px 0; background: none; border: 0; color: var(--rule-hi); font-size: 14px; cursor: pointer; }
+.dbg-pin-btn:hover { color: var(--ink); }
+.dbg-pin-btn.on { color: var(--signal); }
+.dbg-readout {
+  max-height: 160px;
+  overflow-y: auto;
+  margin: 0 10px 6px 22px;
+  padding: 6px;
+  white-space: pre-wrap;
+  font-family: var(--body);
+  font-size: 15px;
+  color: var(--dim);
+  background: var(--bezel);
+}
+.dbg-panel-box { padding: 6px 10px 10px; }
+
+/* Now: what differs from the defaults (each chip reverts), then your pins as full rows. */
+.dbg-now { margin: 8px; padding: 6px 8px 8px; border: 1px solid var(--ok); background: #0f1a14; }
+.dbg-now-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-family: var(--display); font-size: 8px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ok); }
+.dbg-now-btns { display: flex; gap: 4px; }
+.dbg-diffs { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.dbg-diffs .dbg-empty { padding: 0; font-size: 15px; }
+.dbg-diff { display: inline-flex; align-items: center; gap: 2px; padding: 1px 2px 1px 6px; font-size: 15px; background: var(--bezel); border: 1px solid var(--signal); }
+.dbg-diff b { font-weight: normal; color: var(--signal); }
+.dbg-diff button { min-width: 24px; min-height: 24px; background: none; border: 0; color: var(--dim); cursor: pointer; }
+.dbg-diff button:hover { color: var(--fault); }
+
+/* Phones and narrow windows: a bottom sheet over the keyboard, half or full height. */
+@media (max-width: 720px), (pointer: coarse) and (max-width: 1024px) {
+  .dbg-insp {
+    left: 0;
+    right: 0;
+    top: auto;
+    bottom: var(--kb, 0px);
+    width: auto;
+    height: calc(var(--vvh, 100dvh) * 0.56);
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 0;
+    box-shadow: 0 -4px 0 var(--stack-slice-1);
+    font-size: 18px;
+  }
+  .dbg-insp[data-snap='full'] { height: calc(var(--vvh, 100dvh) - 48px); }
+  .dbg-insp-grab { display: block; }
+  .dbg-insp-close, .dbg-insp-grab { width: 40px; height: 40px; }
+  .dbg-row { min-height: 46px; }
+  /* An action with pickers gets its own line for them, so the label isn't cut short. */
+  .dbg-row.has-args { grid-template-columns: minmax(0, 1fr) 26px; row-gap: 4px; padding-top: 8px; padding-bottom: 8px; }
+  .dbg-row.has-args .dbg-ctl { grid-column: 1; grid-row: 2; justify-content: flex-start; }
+  .dbg-row.has-args .dbg-ctl select { flex: 1; max-width: none; }
+  .dbg-row.has-args .dbg-pin-btn, .dbg-row.has-args .dbg-pin-slot { grid-column: 2; grid-row: 1; }
+  .dbg-tg, .dbg-go, .dbg-mini, .dbg-ctl select, .dbg-ctl input[type='date'] { min-height: 36px; }
+  .dbg-go { min-width: 44px; }
+  .dbg-pin-btn { padding: 10px 0; }
+  .dbg-search input { font-size: 19px; padding: 8px 0; }
+  .dbg-search kbd { display: none; }
+  /* Pins live in the sheet on phones: floating chips would sit on top of the console. */
+  .dbg-float-pins { display: none; }
+  /* The console keeps clear of the 🐞. */
+  body .console, body #app.unwinding .console { left: 16px; right: 64px; width: auto; margin: 0; }
+  body .scroll-mode .console { width: max-content; max-width: calc(calc(100vw / var(--ui, 1)) - 80px); }
+}
+
+/* ---------- Quips tab (quip-panel.ts) ---------- */
+.dbg-q-body { display: flex; flex-direction: column; gap: 10px; font-size: 15px; }
+.dbg-q-empty { color: var(--dim); padding: 6px 2px; line-height: 1.35; }
+.dbg-q-card {
+  background: var(--bezel);
+  border: 1px solid var(--rule);
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.dbg-q-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.dbg-q-round { font-family: var(--display); font-size: 9px; color: var(--dim); text-transform: uppercase; }
+.dbg-q-answer { font-size: 15px; color: var(--ink); }
+.dbg-q-winner { font-size: 15px; color: var(--signal); }
+.dbg-q-quote {
+  margin: 2px 0;
+  padding: 4px 8px;
+  border-left: 2px solid var(--signal);
+  background: rgba(0, 0, 0, 0.25);
+  font-size: 16px;
+}
+.dbg-q-quote span { color: var(--dim); font-size: 13px; }
+.dbg-q-reason { color: var(--dim); font-size: 14px; }
+.dbg-q-pill {
+  display: inline-block;
+  font-family: var(--display);
+  font-size: 8px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 5px;
+  border: 1px solid var(--rule);
+  background: var(--panel);
+  color: var(--ink);
+}
+.dbg-q-pill--dim { border-color: var(--signal); color: var(--signal); }
+.dbg-q-pill--pair { border-color: var(--ok); color: var(--ok); }
+.dbg-q-pill--one-off { border-color: var(--t-heisenbug); color: var(--t-heisenbug); }
+.dbg-q-pill--stakes, .dbg-q-pill--milestone { border-color: var(--t-bitflip); color: var(--t-bitflip); }
+.dbg-q-sec h4 {
+  font-family: var(--display);
+  font-size: 9px;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--signal);
+  margin: 0 0 6px;
+}
+.dbg-q-dim { margin-bottom: 7px; }
+.dbg-q-dim:last-child { margin-bottom: 0; }
+.dbg-q-dim-top { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; }
+.dbg-q-status { color: var(--dim); white-space: nowrap; }
+.dbg-q-dim--winner .dbg-q-status { color: var(--ok); }
+.dbg-q-dim--eligible .dbg-q-status { color: var(--signal); }
+.dbg-q-dim--blocked .dbg-q-status, .dbg-q-dim--cooldown .dbg-q-status { color: var(--fault); }
+.dbg-q-bar {
+  position: relative;
+  height: 6px;
+  background: var(--bezel);
+  border: 1px solid var(--rule);
+  margin: 3px 0;
+}
+.dbg-q-bar-fill { height: 100%; background: var(--dim); }
+.dbg-q-dim--winner .dbg-q-bar-fill { background: var(--ok); }
+.dbg-q-dim--eligible .dbg-q-bar-fill { background: var(--signal); }
+.dbg-q-dim--blocked .dbg-q-bar-fill, .dbg-q-dim--cooldown .dbg-q-bar-fill { background: var(--fault); }
+.dbg-q-bar-floor {
+  position: absolute;
+  top: -1px;
+  bottom: -1px;
+  width: 2px;
+  background: var(--ink);
+  opacity: 0.65;
+}
+.dbg-q-dim-sub { font-size: 13px; color: var(--dim); line-height: 1.25; }
+.dbg-q-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: var(--bezel);
+}
+.dbg-q-table th, .dbg-q-table td {
+  padding: 4px 5px;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+}
+.dbg-q-table th {
+  font-family: var(--display);
+  font-size: 8px;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+.dbg-q-table tr.is-win { background: rgba(110, 231, 183, 0.1); }
+.dbg-q-tag { font-size: 12px; color: var(--dim); }
+.dbg-q-filtered {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 5px 7px;
+  background: rgba(255, 95, 122, 0.08);
+  border-left: 2px solid var(--fault);
+  font-size: 13px;
+  color: var(--dim);
+}
+.dbg-q-filtered li { margin: 2px 0; }
+.dbg-q-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px 10px;
+  margin: 0;
+  background: var(--bezel);
+  padding: 6px 8px;
+  border: 1px solid var(--rule);
+}
+.dbg-q-grid dt { font-size: 12px; color: var(--dim); }
+.dbg-q-grid dd { margin: 0; font-size: 14px; color: var(--ink); }
+.dbg-q-hist summary {
+  cursor: pointer;
+  font-family: var(--display);
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--signal);
+}
+.dbg-q-hist ul {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--dim);
+}

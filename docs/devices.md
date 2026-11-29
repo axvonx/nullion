@@ -4,7 +4,7 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
 
 ## Phones
 
-- `src/ui/viewport.ts` (`mountVisualViewport`, mounted once by `Hud`) sets `--vvh` (visible height), `--vvt`, `--kb` (keyboard height, 0 unless the keyboard is open, so a pinch-zoom moves nothing) and `html.kb-open` while a text field is focused and the visual viewport has shrunk. Bottom UI (console, debug rail, binder) lifts by `--kb`; the console drops its bob but keeps the low-time alarm.
+- `src/ui/viewport.ts` (`mountVisualViewport`, mounted once by `Hud`) sets `--vvh` (visible height), `--vvt`, `--kb` (keyboard height, 0 unless the keyboard is open, so a pinch-zoom moves nothing) and `html.kb-open` while a text field is focused and the visual viewport has shrunk. Bottom UI (console, debug inspector, binder) lifts by `--kb`; the console drops its bob but keeps the low-time alarm.
 - At ≤ 640 px the right-hand stack is an icon spine, so the reveal's reached badges are icons from the start (named by `title`/aria) and fly into the spine as icons; the end card's stack is tighter.
 - Debug scroll mode also scrolls by touch drag.
 
