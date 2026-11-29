@@ -73,3 +73,12 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - Gomory-Hu tree
   note: Encodes all pairwise minimum s-t cuts of an undirected graph in a single weighted tree.
+
+## Inbox
+- TrustRank (suggested: race)
+- Reverse-delete algorithm (suggested: race)
+- Nearest neighbour algorithm (suggested: leak)
+- Beam stack search (suggested: heisenbug)
+- D* (suggested: leak)
+- Path-based strong component algorithm (suggested: heisenbug)
+- Ant colony optimization | Swarm intelligence Ant colony optimization (suggested: leak)

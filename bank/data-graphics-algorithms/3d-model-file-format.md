@@ -77,3 +77,22 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - NDO | Nendo
   note: Nendo's winged-edge polygon format — beloved by early low-poly modelers and Wings 3D.
+
+## Inbox
+- BIP (suggested: race)
+- F3D (suggested: leak)
+- MTL (suggested: npe)
+- POV-Ray | POV (suggested: leak)
+- Draco | DRC (suggested: race)
+- E57 (suggested: race)
+- JT (suggested: leak)
+- IPT (suggested: race)
+- PRC (suggested: heisenbug)
+- RVM (suggested: heisenbug)
+- U3D (suggested: leak)
+- GTS (suggested: race)
+- VDA-FS | VDA (suggested: heisenbug)
+- ACIS (suggested: leak)
+- DWF | Autodesk Design Web Format (suggested: race)
+- Rhinoceros 3DM | Rhino 3D Models (suggested: leak)
+- OFF (Object File Format) | Geomview OFF (suggested: leak)

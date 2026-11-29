@@ -75,3 +75,11 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 ## Bit Flip
 - Shampoo
   note: Second-order preconditioned optimizer using Kronecker-factored matrix roots of gradient statistics.
+
+## Inbox
+- AdamaxW | optax.adamaxw (suggested: heisenbug)
+- NAdamW | optax.nadamw (suggested: heisenbug)
+- Noisy SGD | optax.noisy_sgd (suggested: heisenbug)
+- Signum | optax.signum (suggested: race)
+- SM3 | optax.sm3 (suggested: heisenbug)
+- Polyak SGD (suggested: race)

@@ -56,3 +56,21 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 ## Bit Flip
 - M-209 | Hagelin M-209 | Hagelin cipher machine
   note: Hagelin's pin-and-lug cipher machine, a lunchbox-sized field unit of the US Army in WWII and Korea.
+
+## Inbox
+- D'Agapeyeff cipher | D'Agapeyeff (suggested: race)
+- Trithemius cipher | Trithemius (suggested: leak)
+- Tap code (suggested: leak)
+- Trifid cipher | Trifid (suggested: race)
+- Two-square cipher | Two-square (suggested: race)
+- Chaocipher (suggested: race)
+- Myszkowski transposition cipher | Myszkowski (suggested: heisenbug)
+- Route cipher | Route (suggested: race)
+- Rasterschlüssel 44 (suggested: heisenbug)
+- Reihenschieber (suggested: heisenbug)
+- Slidex (suggested: heisenbug)
+- Null cipher | Null (suggested: race)
+- Great Cipher (suggested: race)
+- Zodiac cipher | Zodiac (suggested: leak)
+- Keyword cipher (suggested: npe)
+- FISH (suggested: heisenbug)

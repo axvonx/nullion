@@ -1,0 +1,4618 @@
+# nullion missed guesses (authority gaps, 2026-11-29: items on verified authority pages the bank lacks)
+
+## 3d-model-file-format · Name a 3D model file format
+- BHV · ×1
+- BIP · ×1
+- AC · ×1
+- F3D · ×1
+- MTL · ×1
+- POV · ×1
+- DBM · ×1
+- MP · ×1
+- DRC · ×1
+- E57 · ×1
+- JT · ×1
+- 3D2 · ×1
+- IPT · ×1
+- PRC · ×1
+- RVM · ×1
+- U3D · ×1
+- All Files · ×1
+- Skip To Main Content · ×1
+- Advanced settings · ×1
+- Rhino 3D Models · ×1
+- Rhino 3D Models Backup · ×1
+- Rhino Worksession · ×1
+- Adobe Illustrator · ×1
+- AutoCAD Drawing · ×1
+- AutoCAD Drawing Exchange · ×1
+- Encapsulated PostScript · ×1
+- GHS Geometry · ×1
+- GTS · ×1
+- Geomview OFF · ×1
+- Portable Document Format · ×1
+- Raw Triangles · ×1
+- Scalable Vector Graphics · ×1
+- VDA · ×1
+- WAMIT · ×1
+- Rhino 2~8 3D Models · ×1
+- ACIS · ×1
+- Autodesk Design Web Format · ×1
+- Enhanced Metafile · ×1
+- GHS Part Maker · ×1
+- Google Earth · ×1
+- Moray UDO · ×1
+- Object Properties · ×1
+- Windows Metafile · ×1
+- XAML · ×1
+- Okino · ×1
+- GITF · ×1
+- talk · ×1
+
+## block-cipher · Name a block cipher
+- 1.2. Requirements Language · ×1
+- 2.2.1. Exhaustive Search · ×1
+- 2.2.2. Attacks on reduced-round versions · ×1
+- 2.2.3. Indistinguishability and the birthday bound · ×1
+- 4. 128-bit Block Ciphers · ×1
+- 4.1. ARIA · ×1
+- 4.2. CLEFIA · ×1
+- 4.3. SMS4 · ×1
+- 4.4. SEED · ×1
+- 4.6. CAST-256 · ×1
+- 4.7. Advanced Encryption Standard · ×1
+- 5.1. MISTY1 · ×1
+- 5.2. SKIPJACK · ×1
+- 5.3. RC2 · ×1
+- 5.4. CAST-128 · ×1
+- 5.5. BLOWFISH · ×1
+- 5.6. International Data Encryption Algorithm · ×1
+- 5.8. Triple Data Encryption Standard · ×1
+- 5.9. Data Encryption Standard · ×1
+- 6.3. RC4 · ×1
+- 9. Security Considerations · ×1
+- 10.1. Normative References · ×1
+- 10.2. Informative References · ×1
+- Internet Research Task Force · ×1
+- Internet-Draft · ×1
+- Expires · ×1
+- Abstract · ×1
+- Introduction · ×1
+- Background · ×1
+- Attacks on reduced-round versions · ×1
+- Indistinguishability and the birthday bound · ×1
+- Guidance · ×1
+- Triple Data Encryption Standard · ×1
+- Kcipher-2 · ×1
+- Rabbit · ×1
+- RC4 · ×1
+- RFC 2119 · ×1
+- Bradner · ×1
+- Internet Security Glossary · ×1
+- A Description of KCipher-2 Encryption Algorithm · ×1
+- A Description of the ARIA Encryption Algorithm · ×1
+- The 128-Bit Blockcipher CLEFIA · ×1
+- The SEED Encryption Algorithm · ×1
+- A Description of the Camellia Encryption Algorithm · ×1
+- Adams · ×1
+- The CAST-256 Encryption Algorithm · ×1
+- A Description of the MISTY1 Encryption Algorithm · ×1
+- Rivest · ×1
+- A Description of the RC2 · ×1
+- The CAST-128 Encryption Algorithm · ×1
+
+## clustering-algorithm · Name a clustering algorithm
+- Association rules · ×1
+- Supervised learning · ×1
+- Unsupervised learning · ×1
+- Reinforcement learning · ×1
+- Transfer learning · ×1
+- Meta-learning · ×1
+- Multimodal learning · ×1
+- Feature learning · ×1
+- Few-shot learning · ×1
+- Zero-shot learning · ×1
+- Online learning · ×1
+- Batch learning · ×1
+- Curriculum learning · ×1
+- Rule-based learning · ×1
+- Ontology learning · ×1
+- Neuro-symbolic AI · ×1
+- Classification · ×1
+- Generative modeling · ×1
+- Regression · ×1
+- Clustering · ×1
+- Density estimation · ×1
+- Anomaly detection · ×1
+- Data cleaning · ×1
+- Semantic analysis · ×1
+- Structured prediction · ×1
+- Feature engineering · ×1
+- Learning to rank · ×1
+- Grammar induction · ×1
+- Apprenticeship learning · ×1
+- Decision trees · ×1
+- Ensembles Bagging · ×1
+- Boosting · ×1
+- Random forest · ×1
+- Linear regression · ×1
+- Naive Bayes · ×1
+- Logistic regression · ×1
+- Perceptron · ×1
+- Support vector machine · ×1
+- Factor analysis · ×1
+- CCA · ×1
+- ICA · ×1
+- LDA · ×1
+- NMF · ×1
+- PCA · ×1
+- PGD · ×1
+- SDL · ×1
+- Hidden Markov · ×1
+- RANSAC · ×1
+- Local outlier factor · ×1
+- Isolation forest · ×1
+- Autoencoder · ×1
+- Deep learning · ×1
+- GRU · ×1
+- ESN · ×1
+- reservoir computing · ×1
+- GAN · ×1
+- Diffusion model · ×1
+- DeepDream · ×1
+- Transformer Vision · ×1
+- Spiking neural network · ×1
+- Memtransistor · ×1
+- Electrochemical RAM · ×1
+- Q-learning · ×1
+- Policy gradient · ×1
+- SARSA · ×1
+- Temporal difference · ×1
+- Multi-agent Self-play · ×1
+- Active learning · ×1
+- RLHF · ×1
+- Confusion matrix · ×1
+- Learning curve · ×1
+- ROC curve · ×1
+- Kernel machines · ×1
+- Bias–variance tradeoff · ×1
+- Occam learning · ×1
+- PAC learning · ×1
+- Statistical learning · ×1
+- VC theory · ×1
+- AAAI · ×1
+- CVPR · ×1
+- ECCV · ×1
+- EMNLP · ×1
+- ICCV · ×1
+- ICML · ×1
+- ICLR · ×1
+- IJCAI · ×1
+- ML · ×1
+- JMLR · ×1
+- Hard clustering · ×1
+- Recalculate centroids · ×1
+- k -means clustering examples · ×1
+- k -means cannot represent density-based clusters · ×1
+- Repeat steps 2 · ×1
+- Balanced clustering · ×1
+- Conceptual clustering · ×1
+- Consensus clustering · ×1
+- Constrained clustering · ×1
+- Community detection · ×1
+- Data stream clustering · ×1
+- HCS clustering · ×1
+- Sequence clustering · ×1
+- Nearest neighbor search · ×1
+- Latent class analysis · ×1
+- Dimension reduction · ×1
+- Curse of dimensionality · ×1
+- Parallel coordinates · ×1
+- Linear separability · ×1
+- History timeline · ×1
+- Glossary · ×1
+- Lists Algorithms · ×1
+- Companies · ×1
+- Institutions · ×1
+- Projects · ×1
+- Software Open-source · ×1
+- Proprietary · ×1
+- Automated reasoning · ×1
+- Automated planning · ×1
+- Constraint satisfaction · ×1
+- Loss functions · ×1
+- Double descent · ×1
+- Overfitting · ×1
+- Gradient descent SGD · ×1
+- Quasi-Newton method · ×1
+- Backpropagation · ×1
+- Attention · ×1
+- Convolution · ×1
+- Normalization Batchnorm · ×1
+- Activation Softmax · ×1
+- Rectifier · ×1
+- Weight initialization · ×1
+- Regularization · ×1
+- Datasets Augmentation · ×1
+- Prompt engineering · ×1
+- Imitation · ×1
+- Diffusion · ×1
+- Latent diffusion model · ×1
+- Autoregression · ×1
+- Adversary · ×1
+- RAG · ×1
+- Uncanny valley · ×1
+- LLM post-training · ×1
+- Reflection · ×1
+- Hallucination · ×1
+- Word embedding · ×1
+- Vibe coding · ×1
+- Blended AI · ×1
+- Open-source AI · ×1
+- Sovereign AI · ×1
+- Symbolic AI · ×1
+- Situated approach · ×1
+
+## compiler-optimization · Name a compiler optimization
+- Translation Compiler · ×1
+- Compile time · ×1
+- Optimizing compiler · ×1
+- Execution Runtime system · ×1
+- Virtual machine · ×1
+- Intermediate representation · ×1
+- Source code · ×1
+- Object code · ×1
+- Machine code · ×1
+- Compile and go system · ×1
+- Android Runtime · ×1
+- Common Language Runtime · ×1
+- CPython and PyPy · ×1
+- Java virtual machine · ×1
+- Objective-C and Swift 's · ×1
+- V8 and Node.js · ×1
+- Zend Engine · ×1
+- GNU Compiler Collection · ×1
+- LLVM and Clang · ×1
+- Glasgow Haskell Compiler · ×1
+- Pointer analysis · ×1
+- Shape analysis · ×1
+- Array-access analysis · ×1
+- Dependence analysis · ×1
+- Control-flow analysis · ×1
+- Data-flow analysis Use-define chain analysis · ×1
+- Live-variable analysis · ×1
+- Available expression analysis · ×1
+- Algorithmic efficiency · ×1
+- Compile-time function execution · ×1
+- Full-employment theorem · ×1
+- Just-in-time compilation · ×1
+- Kildall's method · ×1
+- Program optimization · ×1
+- Local value numbering · ×1
+- Automatic parallelization · ×1
+- Automatic vectorization · ×1
+- Induction variable · ×1
+- Loop inversion · ×1
+- Loop nest optimization · ×1
+- Software pipelining · ×1
+- Available expression · ×1
+- Induction variable recognition and elimination · ×1
+- Upwards exposed uses · ×1
+- Use-define chain · ×1
+- Reaching definitions · ×1
+- Instruction selection · ×1
+- Bounds-checking elimination · ×1
+- Expression templates · ×1
+- Partial evaluation · ×1
+- Alias analysis · ×1
+- Data-flow analysis · ×1
+- Value range analysis · ×1
+- Program execution · ×1
+- General concepts · ×1
+- Types of code · ×1
+- Compilation strategies · ×1
+- Notable runtimes · ×1
+- Notable compilers & toolchains · ×1
+- Basic block · ×1
+- SSA -based · ×1
+- Code generation · ×1
+- Static analysis · ×1
+- Compiler Optimization Techniques · ×1
+- Runtime system · ×1
+- Tracing just-in-time · ×1
+- compiler · ×1
+- optimized · ×1
+- execution time · ×1
+- memory usage · ×1
+- storage size · ×1
+- power consumption · ×1
+- undecidable · ×1
+- superoptimization · ×1
+- heuristic · ×1
+- Peephole optimizations · ×1
+- left-shifting · ×1
+- Interprocedural optimizations · ×1
+- object code optimizer · ×1
+- programming languages · ×1
+- side effects · ×1
+- register · ×1
+- microprocessors · ×1
+- IBM System/360 · ×1
+- pipeline · ×1
+- original research · ×1
+- improve it · ×1
+- verifying · ×1
+- inline citations · ×1
+- Learn how and when to remove this message · ×1
+- registers · ×1
+- Local variables · ×1
+- assembly line · ×1
+- pipeline stalls · ×1
+- Number of functional units · ×1
+- CPU cache · ×1
+- parallel · ×1
+- vector processors · ×1
+- parallelizing compilers · ×1
+- embedded system · ×1
+- fast path · ×1
+- embedded systems · ×1
+- branch-free code · ×1
+- unconditional branches · ×1
+- binary file · ×1
+- basic blocks · ×1
+- locality of reference · ×1
+- memory hierarchy · ×1
+- overhead · ×1
+- induction variable analysis · ×1
+- Loop optimization · ×1
+- dead code · ×1
+- pipeline stall · ×1
+- side-effect · ×1
+- dependencies · ×1
+- control-flow graph · ×1
+- Constant folding and propagation · ×1
+- Alias classification and pointer analysis · ×1
+- pointers · ×1
+- static single-assignment form · ×1
+- Chaitin's algorithm · ×1
+- addressing modes · ×1
+- citation needed · ×1
+- integer linear programming · ×1
+- functional languages · ×1
+- iteration · ×1
+- data structure · ×1
+- bounds checking · ×1
+- bottleneck · ×1
+- loop invariants · ×1
+- partial-redundancy elimination · ×1
+- procedure · ×1
+- statements · ×1
+- imperative programming · ×1
+- function calls · ×1
+- byte stream · ×1
+- Macro Spitbol · ×1
+- microcomputers · ×1
+- lazy evaluation · ×1
+- call graph · ×1
+- Sun Microsystems · ×1
+- post-pass optimizers · ×1
+- assembly language · ×1
+- Portable C Compiler · ×1
+- The Design of an Optimizing Compiler · ×1
+- superscalar processors · ×1
+- out-of-order execution · ×1
+- Optimization manuals · ×1
+- Agner Fog · ×1
+- Compiler optimizations · ×1
+
+## compiler · Name a compiler
+- XPL PL/I dialect · ×1
+- Swift [Apple OSes · ×1
+- Green Hills Ada · ×1
+- Ada Magic · ×1
+- Janus Ada · ×1
+- Tandem Ada · ×1
+- Turbo Ada · ×1
+- Persistent S-algol · ×1
+- MCP · ×1
+- Name · ×1
+- FLACC F · ×1
+- Interactive ALGOL 68 I · ×1
+- A86 · ×1
+- GNU Assembler · ×1
+- High Level Assembly · ×1
+- JWasm Assembler [ 3 ] · ×1
+- Netwide Assembler · ×1
+- Turbo Assembler · ×1
+- Microsoft MACRO-80 · ×1
+- Zeus Assembler · ×1
+- TI-990 assembler · ×1
+- Minimal BASIC · ×1
+- BBC BASIC for SDL 2.0 · ×1
+- Gambas · ×1
+- Mercury · ×1
+- QB64 · ×1
+- Tandem Basic · ×1
+- True BASIC · ×1
+- VSI BASIC for OpenVMS · ×1
+- Xojo · ×1
+- Liberty BASIC · ×1
+- QBasic · ×1
+- Chipmunk Basic · ×1
+- TI Extended BASIC · ×1
+- Rocky Mountain BASIC · ×1
+- Yabasic · ×1
+- Level I BASIC · ×1
+- Level II BASIC · ×1
+- Level III BASIC · ×1
+- Microsoft Windows · ×1
+- Acorn C/C++ · ×1
+- Amsterdam Compiler Kit · ×1
+- BDS C · ×1
+- bcc · ×1
+- cc65 · ×1
+- Ch · ×1
+- Digital Mars · ×1
+- Edison Design Group · ×1
+- Interactive C · ×1
+- Lattice C · ×1
+- MPW C · ×1
+- PGCC · ×1
+- Portable C Compiler · ×1
+- QuickC · ×1
+- SEGGER Compiler [ 15 ] · ×1
+- Small-C · ×1
+- Small Device C Compiler · ×1
+- Tandem C · ×1
+- THINK C · ×1
+- VBCC · ×1
+- Oracle C compiler · ×1
+- Watcom C/C++ · ×1
+- Wind River · ×1
+- Whitesmiths C compiler · ×1
+- Windows · ×1
+- Turbo C++ · ×1
+- CINT · ×1
+- Cfront · ×1
+- Comeau C/C++ · ×1
+- Cray C/C++ · ×1
+- Digital Mars C/C++ · ×1
+- EDG C++ Front End · ×1
+- EKOPath · ×1
+- IAR C/C++ Compilers · ×1
+- KAI C++ · ×1
+- Microtec C/C++ · ×1
+- EDGE C/C++ [ vi ] · ×1
+- PGC++ · ×1
+- ProDev WorkShop · ×1
+- Arm Compiler · ×1
+- Salford C++ Compiler · ×1
+- SEGGER Compiler · ×1
+- Oracle C++ Compiler · ×1
+- TenDRA · ×1
+- VectorC · ×1
+- Diab Compiler · ×1
+- Visual C# · ×1
+- Visual C# Express · ×1
+- Roslyn · ×1
+- RemObjects C# · ×1
+- IL2CPP · ×1
+- IL2CPU · ×1
+- Bartok · ×1
+- RyuJIT · ×1
+- CoreRT · ×1
+- Otterkit [ 69 ] [ 70 ] · ×1
+- Screen COBOL [ 73 ] · ×1
+- Allegro Common Lisp · ×1
+- CLISP · ×1
+- Corman Common Lisp · ×1
+- mocl · ×1
+- Open Genera · ×1
+- D · ×1
+- D for .NET · ×1
+- LDC · ×1
+- SwiftForth [ 81 ] · ×1
+- Retro Forth [ 82 ] · ×1
+- pForth · ×1
+- Open Firmware · ×1
+- Gforth · ×1
+- Atlast [ 86 ] · ×1
+- ByteForth [ 87 ] · ×1
+- noForth [ 88 ] · ×1
+- Acorn Fortran 77 · ×1
+- Oracle Fortran · ×1
+- Absoft Pro Fortran · ×1
+- G95 · ×1
+- Classic Flang · ×1
+- LLVM Flang · ×1
+- FTN95 · ×1
+- NAG Fortran Compiler · ×1
+- Tandem Fortran [ 75 ] · ×1
+- XL Fortran · ×1
+- Cray · ×1
+- Gc · ×1
+- Gold · ×1
+- YHC · ×1
+- Easy-ISLisp [ 90 ] · ×1
+- javac OpenJDK · ×1
+- Jikes · ×1
+- Iodine · ×1
+- Delphi · ×1
+- Oxygene · ×1
+- Kylix · ×1
+- Microsoft Pascal · ×1
+- Tandem Pascal [ 75 ] · ×1
+- VSI Pascal · ×1
+- Vector Pascal · ×1
+- Virtual Pascal · ×1
+- Jython · ×1
+- Nuitka · ×1
+- Numba · ×1
+- Psyco · ×1
+- PyPy · ×1
+- Shed Skin · ×1
+- YARV · ×1
+- JRuby · ×1
+- Mruby · ×1
+- GCC Rust [ 93 ] · ×1
+- Bigloo · ×1
+
+## complexity-class · Name a complexity class
+- Glossary · ×1
+- Symbols · ×1
+- Hierarchies · ×1
+- Nonuniform · ×1
+- Scott Aaronson · ×1
+- Greg Kuperberg · ×1
+- Oliver Habryka · ×1
+- LessWrong · ×1
+- Kunal Marwaha · ×1
+- Petting Zoo · ×1
+- Complexity Dojo · ×1
+- Special Exhibit · ×1
+- An alternative · ×1
+- Operators · ×1
+- Acknowledgments · ×1
+- 1NAuxPDA p · ×1
+- 2-EXP · ×1
+- 3SUM-hard · ×1
+- #AC 0 · ×1
+- #L · ×1
+- #L/poly · ×1
+- #GA · ×1
+- #W[t] · ×1
+- ⊕L/poly · ×1
+- ⊕P cc · ×1
+- ⊕SAC 0 · ×1
+- ⊕SAC 1 · ×1
+- AC · ×1
+- AC 0 [m] · ×1
+- AC 1 · ×1
+- ACC 0 · ×1
+- Ack · ×1
+- AL · ×1
+- ALOGTIME · ×1
+- AlgP/poly · ×1
+- Almost-NP · ×1
+- Almost-P · ×1
+- Almost-PSPACE · ×1
+- AM cc · ×1
+- AM EXP · ×1
+- AM ∩ coAM · ×1
+- AM[polylog] · ×1
+- AmpMP · ×1
+- AmpP-BQP · ×1
+- APP · ×1
+- APSPACE · ×1
+- APX · ×1
+- ASPACE · ×1
+- ATIME · ×1
+- AUC-SPACE · ×1
+- AuxPDA · ×1
+- AVBPP · ×1
+- AvgE · ×1
+- AvgP · ×1
+- AW[P] · ×1
+- AW[SAT] · ×1
+- AW[*] · ×1
+- AW[t] · ×1
+- AxP · ×1
+- AxPP · ×1
+- βP · ×1
+- BC = P · ×1
+- BH · ×1
+- BLQP · ×1
+- BNQP · ×1
+- BP d · ×1
+- BPE · ×1
+- BPEE · ×1
+- BPL · ×1
+- BP•NP · ×1
+- BPP cc · ×1
+- BPP k cc · ×1
+- BPP KT · ×1
+- BPP/log · ×1
+- BPP/mlog · ×1
+- BPP/rlog · ×1
+- BPP-OBDD · ×1
+- BPQP · ×1
+- BPSPACE · ×1
+- BPTIME · ×1
+- BQNC · ×1
+- BQNP · ×1
+- BQP/log · ×1
+- BQP/mlog · ×1
+- BQP/qlog · ×1
+- BQP-OBDD · ×1
+- BQP CTC · ×1
+- BQP tt /poly · ×1
+- BQTIME · ×1
+- k-BWBP · ×1
+- C = L · ×1
+- C = P · ×1
+- CC · ×1
+- CC 0 · ×1
+- CFL · ×1
+- Check · ×1
+- C k P · ×1
+- CL#P · ×1
+- CLOG · ×1
+- CNP · ×1
+- coAM · ×1
+- coC = P · ×1
+- cofrIP · ×1
+- Coh · ×1
+- coMA · ×1
+- coMod k P · ×1
+- compIP · ×1
+- compNP · ×1
+- coNE · ×1
+- coNEXP · ×1
+- coNL · ×1
+- coNPC · ×1
+- coNP cc · ×1
+- coNP/poly · ×1
+- coNQP · ×1
+- coRNC · ×1
+- coRP · ×1
+- coSL · ×1
+- coSPARSE · ×1
+- coUCC · ×1
+- coUP · ×1
+- cq-Σ 2 · ×1
+- CSIZE · ×1
+- CSL · ×1
+- CSP · ×1
+- CSPACE · ×1
+- CZK · ×1
+- D#P · ×1
+- DCFL · ×1
+- Δ 2 P · ×1
+- δ-BPP · ×1
+- δ-RP · ×1
+- DET · ×1
+- DiffAC 0 · ×1
+- DisNP · ×1
+- DistNP · ×1
+- DP · ×1
+- DQC1 · ×1
+- DQP · ×1
+- DSPACE · ×1
+- DTIME · ×1
+- DTISP · ×1
+- Dyn-FO · ×1
+- Dyn-ThC 0 · ×1
+- EE · ×1
+- EEE · ×1
+- EESPACE · ×1
+- EEXP · ×1
+- EH · ×1
+- ELEMENTARY · ×1
+
+## cpu-side-channel-attack · Name a CPU side-channel attack
+- Latest · ×1
+- Newsletters · ×1
+- Resources · ×1
+- Events · ×1
+- Analytics · ×1
+- Careers · ×1
+- Compliance · ×1
+- Cybercrime · ×1
+- Enterprise Buyer’s Guides · ×1
+- Identity and Access Management · ×1
+- Industry · ×1
+- Privacy · ×1
+- Security · ×1
+- Vulnerabilities · ×1
+- ASEAN · ×1
+- India · ×1
+- Australia · ×1
+- Home · ×1
+- Meltdown-GP · ×1
+- Meltdown-NM · ×1
+- Spectre-NG · ×1
+- Meltdown-RW · ×1
+- Foreshadow-OS · ×1
+- Foreshadow-VMM · ×1
+- Foreshadow-SGX · ×1
+- Meltdown-PK and Meltdown-BND · ×1
+- Spectre-BTB-SA-IP and Spectre-BTB-SA-OP · ×1
+- Starbleed · ×1
+- Spectre-BHI · ×1
+- SQUIP · ×1
+- Reptar · ×1
+- SLAM · ×1
+- TikTag · ×1
+- Indirector · ×1
+- SinkClose · ×1
+- EntrySign · ×1
+- Transient Scheduler Attacks · ×1
+- SysBumps · ×1
+- LoongLeak · ×1
+- Rowhammer.js · ×1
+- Drammer · ×1
+- ECCploit · ×1
+- Throwhammer · ×1
+- RAMBleed · ×1
+- ZenHammer · ×1
+- Phoenix · ×1
+- LeftoverLocals · ×1
+- GPUHammer · ×1
+- GPUBreach · ×1
+- GPUThor · ×1
+- BadRAM · ×1
+- DDRop · ×1
+- LinkedIn · ×1
+- Advertise · ×1
+- Reprints · ×1
+- Add CSO as a Preferred Source in Google Search · ×1
+- Your California Privacy Rights · ×1
+- Awards · ×1
+- Blogs · ×1
+- BrandPosts · ×1
+- Podcasts · ×1
+- Videos · ×1
+- Buyer’s Guides & Enterprise Spotlights · ×1
+- CIO · ×1
+- Computerworld · ×1
+- InfoWorld · ×1
+- Facebook · ×1
+- YouTube · ×1
+- Search · ×1
+- Expert Contributor Network · ×1
+- CPU microcode updates released by Intel · ×1
+- NIST competition finalist · ×1
+- disclosed in August 2023 · ×1
+- patched in November 2023 · ×1
+- was disclosed in August 2023 · ×1
+- Spectre based on Linear Address Masking · ×1
+- StickyTags · ×1
+- Intel released a microcode update · ×1
+- The flaw went undetected for almost two decades · ×1
+- AMD released microcode and Linux kernel changes · ×1
+- a research paper presented at USENIX Security 2026 · ×1
+- The attack was disclosed in December 2024 · ×1
+- DDRop is a memory-bus attack · ×1
+- Forbes · ×1
+- Show external content from podigee.com · ×1
+
+## cryptographic-hash-function · Name a cryptographic hash function
+- Word · ×1
+- List · ×1
+- Comparison · ×1
+- ECOH · ×1
+- FSB · ×1
+- GOST · ×1
+- HAS-160 · ×1
+- Kupyna · ×1
+- Lane · ×1
+- MASH-1 · ×1
+- MASH-2 · ×1
+- SIMD · ×1
+- VSH · ×1
+- Argon2 · ×1
+- Balloon · ×1
+- Catena · ×1
+- Lyra2 · ×1
+- Makwa · ×1
+- PBKDF2 · ×1
+- HKDF · ×1
+- KDF1/KDF2 · ×1
+- CBC-MAC · ×1
+- DAA · ×1
+- GMAC · ×1
+- HMAC · ×1
+- NMAC · ×1
+- OMAC / CMAC · ×1
+- PMAC · ×1
+- Poly1305 · ×1
+- SipHash · ×1
+- UMAC · ×1
+- VMAC · ×1
+- CCM · ×1
+- CWC · ×1
+- EAX · ×1
+- GCM · ×1
+- IAPM · ×1
+- OCB · ×1
+- CRYPTREC · ×1
+- NESSIE · ×1
+- CNSA · ×1
+- Salt · ×1
+- Pepper · ×1
+- Cryptanalysis · ×1
+- Cryptocurrency · ×1
+- Cryptosystem · ×1
+- Cryptovirology · ×1
+- Kleptography · ×1
+- Key · ×1
+- Keygen · ×1
+- Machines · ×1
+- Ransomware · ×1
+- Encryption · ×1
+- Decryption · ×1
+- Plaintext · ×1
+- Codetext · ×1
+- Ciphertext · ×1
+- Kademlia · ×1
+- Steganography · ×1
+- Category · ×1
+- Function · ×1
+- Algorithm · ×1
+- SHA3 -224 · ×1
+- SHA3 -384 · ×1
+- HAVAL-3-128 · ×1
+- HAVAL-3-160 · ×1
+- HAVAL-3-192 · ×1
+- HAVAL-3-224 · ×1
+- HAVAL-3-256 · ×1
+- HAVAL-4-128 · ×1
+- HAVAL-4-160 · ×1
+- HAVAL-4-192 · ×1
+- HAVAL-4-224 · ×1
+- HAVAL-4-256 · ×1
+- HAVAL-5-128 · ×1
+- HAVAL-5-160 · ×1
+- HAVAL-5-192 · ×1
+- HAVAL-5-224 · ×1
+- HAVAL-5-256 · ×1
+- RIPEMD-256 · ×1
+- Tiger-192 · ×1
+- Tiger-160 · ×1
+- Tiger-128 · ×1
+- Size · ×1
+- Attacks · ×1
+- Design · ×1
+- Standardization · ×1
+- Utilization · ×1
+- General · ×1
+- Mathematics · ×1
+- ChaCha20 · ×1
+- Website · ×1
+- Specification · ×1
+- RFC · ×1
+- FAPSI · ×1
+- GOST 28147-89 · ×1
+- NSA · ×1
+- Rounds · ×1
+- Endian · ×1
+- Digest · ×1
+- Block · ×1
+- Length · ×1
+- OMAC · ×1
+- CMAC · ×1
+- Cryptography · ×1
+- Name · ×1
+- CRC-8 · ×1
+- CRC-16 · ×1
+- CRC-32 · ×1
+- CRC-64 · ×1
+- Adler-32 · ×1
+- Buzhash · ×1
+- MurmurHash · ×1
+- SpookyHash · ×1
+- KMAC · ×1
+- Poly1305-AES · ×1
+- BLAKE2X · ×1
+- CRC · ×1
+- Checksum · ×1
+- Quasigroup · ×1
+- Bernstein · ×1
+- NLFSR · ×1
+- PRF · ×1
+
+## data-structure · Name a data structure
+- Character · ×1
+- Fixed-point representation of the rationals · ×1
+- Symbol · ×1
+- Enumerated type · ×1
+- Complex · ×1
+- String · ×1
+- Union · ×1
+- Main article · ×1
+- Multimap · ×1
+- Multiset · ×1
+- Bit field · ×1
+- Bitboard · ×1
+- Control table · ×1
+- Image · ×1
+- Dope vector · ×1
+- Hashed array tree · ×1
+- Lookup table · ×1
+- Parallel array · ×1
+- Sorted array · ×1
+- Sparse matrix · ×1
+- Iliffe vector · ×1
+- Variable-length array · ×1
+- Linked list also known as a Singly linked list · ×1
+- Association list · ×1
+- Self-organizing list · ×1
+- VList · ×1
+- Conc-tree list · ×1
+- Doubly connected edge list also known as half-edge · ×1
+- Difference list · ×1
+- Left-child right-sibling binary tree · ×1
+- Pagoda · ×1
+- Randomized binary search tree · ×1
+- Self-balancing binary search tree · ×1
+- T-tree · ×1
+- Tango tree · ×1
+- Threaded binary tree · ×1
+- WAVL tree · ×1
+- Weight-balanced tree · ×1
+- Zip tree · ×1
+- B*-tree · ×1
+- Dancing tree · ×1
+- Queap · ×1
+- Bx-tree · ×1
+- B-heap · ×1
+- Weak heap · ×1
+- AF-heap · ×1
+- Leonardo heap · ×1
+- 2–3 heap · ×1
+- Beap · ×1
+- Ternary heap · ×1
+- Compressed suffix array · ×1
+- FM-index · ×1
+- Generalised suffix tree · ×1
+- X-fast trie · ×1
+- Y-fast trie · ×1
+- Ternary search tree · ×1
+- Ternary tree · ×1
+- K-ary tree · ×1
+- And–or tree · ×1
+- SPQR-tree · ×1
+- Spaghetti stack · ×1
+- Disjoint-set data structure · ×1
+- Enfilade · ×1
+- Exponential tree · ×1
+- Rose tree · ×1
+- Range tree · ×1
+- Bin · ×1
+- Implicit k-d tree · ×1
+- Min/max k-d tree · ×1
+- Relaxed k-d tree · ×1
+- Adaptive k-d tree · ×1
+- Linear octree · ×1
+- Z-order · ×1
+- UB-tree · ×1
+- R+ tree · ×1
+- R* tree · ×1
+- Hilbert R-tree · ×1
+- X-tree · ×1
+- Metric tree · ×1
+- Cover tree · ×1
+- M-tree · ×1
+- VP-tree · ×1
+- Bounding interval hierarchy · ×1
+- Bounding volume hierarchy · ×1
+- BSP tree · ×1
+- Rapidly exploring random tree · ×1
+- Parse tree · ×1
+- Decision tree · ×1
+- Alternating decision tree · ×1
+- Game tree · ×1
+- Expectiminimax tree · ×1
+- Expression tree · ×1
+- PQ tree · ×1
+- Approximate Membership Query Filter Bloom filter · ×1
+- Distributed hash table · ×1
+- Double hashing · ×1
+- Dynamic perfect hash table · ×1
+- Hash trie · ×1
+- Koorde · ×1
+- Prefix hash tree · ×1
+- Rolling hash · ×1
+- MinHash · ×1
+- Ctrie · ×1
+- Graph-structured stack · ×1
+- Scene graph · ×1
+- Decision tree Binary decision diagram · ×1
+- Zero-suppressed decision diagram · ×1
+- And-inverter graph · ×1
+- Propositional directed acyclic graph · ×1
+- Multigraph · ×1
+- Hypergraph · ×1
+- Lightmap · ×1
+- Winged edge · ×1
+- Quad-edge · ×1
+- Routing table · ×1
+- E-graph · ×1
+- List of algorithms · ×1
+- Purely functional data structure · ×1
+- Collection · ×1
+- Container · ×1
+- Associative array Multimap · ×1
+- Retrieval Data Structure · ×1
+- Priority queue Double-ended priority queue · ×1
+- Set Multiset · ×1
+- Binary search tree AA tree · ×1
+- Self-balancing tree · ×1
+- Heap Binary heap · ×1
+- R-tree R* tree · ×1
+- Trie Hash tree · ×1
+- Binary decision diagram · ×1
+- List of data structures · ×1
+- Structure · ×1
+- Types · ×1
+- Abstract · ×1
+- Linked · ×1
+- data structures · ×1
+- running times · ×1
+- Primitive type · ×1
+- Boolean · ×1
+- true · ×1
+- false · ×1
+- Floating-point · ×1
+- others · ×1
+- Fixed-point · ×1
+- Integer · ×1
+- Reference · ×1
+- pointer · ×1
+- complex numbers · ×1
+- Composite type · ×1
+- Record · ×1
+
+## database · Name a database
+- Open source · ×1
+- HSQLDB · ×1
+- Britton Lee IDMs · ×1
+- Cornerstone · ×1
+- DM/BasisPlus · ×1
+- Google Fusion Tables · ×1
+- IBM Business System 12 · ×1
+- IBM System R · ×1
+- Pick · ×1
+- PRTV · ×1
+- QBE · ×1
+- IBM SQL/DS · ×1
+- Sybase SQL Server · ×1
+- StarBase Adabas D · ×1
+- IBM PRTV · ×1
+- DB-Engine Ranking list · ×1
+- Relational list · ×1
+- Key–value · ×1
+- Column-oriented list · ×1
+- Wide-column store · ×1
+- Graph · ×1
+- NoSQL · ×1
+- NewSQL · ×1
+- In-memory list · ×1
+- Multi-model comparison · ×1
+- Cloud · ×1
+- Database · ×1
+- ACID · ×1
+- Armstrong's axioms · ×1
+- Codd's 12 rules · ×1
+- CAP theorem · ×1
+- CRUD · ×1
+- Data orientation · ×1
+- Null · ×1
+- Candidate key · ×1
+- Foreign key · ×1
+- PACELC design principle · ×1
+- Superkey · ×1
+- Surrogate key · ×1
+- Unique key · ×1
+- Relation table · ×1
+- View · ×1
+- Transaction · ×1
+- Transaction log · ×1
+- Trigger · ×1
+- Stored procedure · ×1
+- Cursor · ×1
+- Partition · ×1
+- Concurrency control · ×1
+- Data dictionary · ×1
+- JDBC · ×1
+- XQJ · ×1
+- ODBC · ×1
+- Query language · ×1
+- Query optimizer · ×1
+- Query rewriting system · ×1
+- Query plan · ×1
+- Administration · ×1
+- Query optimization · ×1
+- Replication · ×1
+- Sharding · ×1
+- Database models · ×1
+- Database normalization · ×1
+- Database storage · ×1
+- Distributed database · ×1
+- Referential integrity · ×1
+- Relational algebra · ×1
+- Relational calculus · ×1
+- Relational model · ×1
+- Transaction processing · ×1
+- Category · ×1
+- Outline · ×1
+- Name · ×1
+- 4th Dimension · ×1
+- Access Database Engine · ×1
+- Actian Vector · ×1
+- Actian Zen · ×1
+- Adabas D · ×1
+- Airtable · ×1
+- Altibase · ×1
+- Aster Data Systems · ×1
+- CA Datacom · ×1
+- Clarion · ×1
+- Clustrix · ×1
+- CUBRID · ×1
+- DataEase · ×1
+- DataFlex · ×1
+- Dataphor · ×1
+- EnterpriseDB · ×1
+- eXtremeDB · ×1
+- FileMaker Pro · ×1
+- FrontBase · ×1
+- GaussDB · ×1
+- H2 · ×1
+- Helix · ×1
+- IBM Lotus Approach · ×1
+- Infobright · ×1
+- InterBase · ×1
+- InterSystems Caché · ×1
+- Linter SQL RDBMS · ×1
+- MaxDB · ×1
+- Microsoft Visual FoxPro · ×1
+- Mimer SQL · ×1
+- mSQL · ×1
+- NexusDB · ×1
+- NonStop SQL · ×1
+- NuoDB · ×1
+- Omnis Studio · ×1
+- OpenLink Virtuoso · ×1
+- Oracle Rdb for OpenVMS · ×1
+- Panorama · ×1
+- Paradox · ×1
+- Percona XtraDB Cluster · ×1
+- Polyhedra · ×1
+- Progress OpenEdge · ×1
+- R:Base · ×1
+- SAND CDBMS · ×1
+- solidDB · ×1
+- SQL Anywhere · ×1
+- SQL Azure · ×1
+- SQLBase · ×1
+- SQream DB · ×1
+- TimesTen · ×1
+- Trafodion · ×1
+- Transbase · ×1
+- Unisys RDMS 2200 · ×1
+- UniData · ×1
+- UniVerse · ×1
+- Vectorwise · ×1
+- Types · ×1
+- Concepts · ×1
+- Objects · ×1
+- Components · ×1
+- Functions · ×1
+- Related topics · ×1
+- Category Outline · ×1
+- InterSystems · ×1
+- Oracle Rdb · ×1
+- OpenVMS · ×1
+- Proprietary · ×1
+- Apache OpenOffice Base · ×1
+- LibreOffice Base · ×1
+- Britton Lee · ×1
+- OpenOffice.org Base · ×1
+- StarBase · ×1
+- IBM · ×1
+- Business System 12 · ×1
+- Object-oriented · ×1
+- Relational · ×1
+- Column-oriented · ×1
+
+## dns-record-type · Name a DNS record type
+- XML · ×1
+- HTML · ×1
+- CSV · ×1
+- TYPE · ×1
+- MD · ×1
+- MF · ×1
+- MB · ×1
+- MG · ×1
+- MR · ×1
+- NULL · ×1
+- MINFO · ×1
+- NXT · ×1
+- EID · ×1
+- NIMLOC · ×1
+- ATMA · ×1
+- A6 · ×1
+- SINK · ×1
+- DELEGPARAM · ×1
+- RKEY · ×1
+- TALINK · ×1
+- UNECE · ×1
+- ISO · ×1
+- UINFO · ×1
+- UID · ×1
+- GID · ×1
+- UNSPEC · ×1
+- NXNAME · ×1
+- IXFR · ×1
+- AXFR · ×1
+- MAILB · ×1
+- MAILA · ×1
+- DOA · ×1
+- CLA · ×1
+- IPN · ×1
+- TA · ×1
+- DELEG · ×1
+- RCODE · ×1
+- INFO-CODE · ×1
+- ICANN · ×1
+- NB · ×1
+- NBSTAT · ×1
+- zone files · ×1
+- Domain Name System · ×1
+- subnet masks · ×1
+- AFS · ×1
+- CIDR · ×1
+- PKIX · ×1
+- SPKI · ×1
+- PGP · ×1
+- Canonical name record · ×1
+- DHCP · ×1
+- DNSSEC · ×1
+- Host Identity Protocol · ×1
+- Encrypted Client Hello · ×1
+- DNS zone · ×1
+- PTR Resource Record · ×1
+- reverse DNS lookups · ×1
+- DNS-SD · ×1
+- SSH · ×1
+- ECC · ×1
+- IANA database · ×1
+- Weiler Spec · ×1
+- dynamic updates · ×1
+- DKIM · ×1
+- DMARC · ×1
+- EDNS · ×1
+- SMTP · ×1
+- Nimrod DNS · ×1
+- Internet Draft · ×1
+- Kitchen Sink · ×1
+- BIND · ×1
+- DOA over DNS · ×1
+- "DNS basics · ×1
+- RRTYPE · ×1
+- ANY · ×1
+- © Microsoft 2026 · ×1
+- DNS_TYPE_ZERO 0x0000 · ×1
+- DNS_TYPE_A 0x0001 · ×1
+- DNS_TYPE_NS 0x0002 · ×1
+- DNS_TYPE_MD 0x0003 · ×1
+- DNS_TYPE_MF 0x0004 · ×1
+- DNS_TYPE_CNAME 0x0005 · ×1
+- DNS_TYPE_SOA 0x0006 · ×1
+- DNS_TYPE_MB 0x0007 · ×1
+- DNS_TYPE_MG 0x0008 · ×1
+- DNS_TYPE_MR 0x0009 · ×1
+- DNS_TYPE_NULL 0x000A · ×1
+- DNS_TYPE_WKS 0x000B · ×1
+- DNS_TYPE_PTR 0x000C · ×1
+- DNS_TYPE_HINFO 0x000D · ×1
+- DNS_TYPE_MINFO 0x000E · ×1
+- DNS_TYPE_MX 0x000F · ×1
+- DNS_TYPE_TXT 0x0010 · ×1
+- DNS_TYPE_RP 0x0011 · ×1
+- DNS_TYPE_AFSDB 0x0012 · ×1
+- DNS_TYPE_X25 0x0013 · ×1
+- DNS_TYPE_ISDN 0x0014 · ×1
+- DNS_TYPE_RT 0x0015 · ×1
+- DNS_TYPE_SIG 0x0018 · ×1
+- DNS_TYPE_KEY 0x0019 · ×1
+- DNS_TYPE_AAAA 0x001C · ×1
+- DNS_TYPE_LOC 0x001D · ×1
+- DNS_TYPE_NXT 0x001E · ×1
+- DNS_TYPE_SRV 0x0021 · ×1
+- DNS_TYPE_ATMA 0x0022 · ×1
+- DNS_TYPE_NAPTR 0x0023 · ×1
+- DNS_TYPE_DNAME 0x0027 · ×1
+- DNS_TYPE_DS 0x002B · ×1
+- DNS_TYPE_RRSIG 0x002E · ×1
+- DNS_TYPE_NSEC 0x002F · ×1
+- DNS_TYPE_DNSKEY 0x0030 · ×1
+- DNS_TYPE_DHCID 0x0031 · ×1
+- DNS_TYPE_NSEC3 0x0032 · ×1
+- DNS_TYPE_TLSA 0x0034 · ×1
+- DNS_TYPE_ALL 0x00FF · ×1
+- DNS_TYPE_WINS 0xFF01 · ×1
+- DNS_TYPE_WINSR 0xFF02 · ×1
+
+## filesystem · Name a filesystem
+- DFS · ×1
+- ext · ×1
+- ext3cow · ×1
+- Flex machine file system · ×1
+- HTFS · ×1
+- LFS · ×1
+- Minix file system · ×1
+- NeXT · ×1
+- Next3 · ×1
+- OS-9 file system · ×1
+- Qnx4fs · ×1
+- RFS · ×1
+- ExtremeFFS · ×1
+- TFAT · ×1
+- Shared File System · ×1
+- Amazon S3 · ×1
+- Cloudian using the Amazon S3 API · ×1
+- Magma · ×1
+- Microsoft Office Groove shared workspace · ×1
+- Scality is a distributed fault-tolerant filesystem · ×1
+- HAMMER /ANVIL by Matt Dillon · ×1
+- Coherent Remote File System · ×1
+- AXFS · ×1
+- Davfs2 · ×1
+- Freenet · ×1
+- FTPFS · ×1
+- GmailFS · ×1
+- lnfs · ×1
+- LTFS · ×1
+- Venti · ×1
+- WinFS · ×1
+- EncFS · ×1
+- VFS Virtual Filesystem · ×1
+- Shared resource · ×1
+- Comparison of file systems · ×1
+- Filing Open Service Interface Definition · ×1
+- Computer data storage · ×1
+- File Systems · ×1
+- Comparison of file systems distributed · ×1
+- AdvFS · ×1
+- Amiga OFS · ×1
+- AthFS · ×1
+- BFS Be File System · ×1
+- Boot File System · ×1
+- Byte File System · ×1
+- CVFS · ×1
+- EFS Encrypting File System · ×1
+- Extent File System · ×1
+- Episode · ×1
+- FAT exFAT · ×1
+- Files-11 · ×1
+- HAMMER HAMMER2 · ×1
+- MFS Macintosh File System · ×1
+- TiVo Media File System · ×1
+- NetWare File System · ×1
+- NILFS NILFS2 · ×1
+- NSS · ×1
+- OneFS · ×1
+- PFS · ×1
+- QFS · ×1
+- ReiserFS Reiser4 · ×1
+- Reliance · ×1
+- Reliance Nitro · ×1
+- SFS Shared File System · ×1
+- Smart File System · ×1
+- SNFS · ×1
+- Soup · ×1
+- Tux3 · ×1
+- UFS/UFS2 soft updates · ×1
+- WAPBL · ×1
+- VxFS · ×1
+- Xiafs · ×1
+- Xsan · ×1
+- HSF · ×1
+- ISO 13490 · ×1
+- NVFS · ×1
+- CHFS · ×1
+- JFFS · ×1
+- LogFS · ×1
+- YAFFS · ×1
+- BeeGFS · ×1
+- Google File System · ×1
+- PVFS · ×1
+- AFP · ×1
+- NCP · ×1
+- Hadoop · ×1
+- SSHFS · ×1
+- Aufs · ×1
+- Compact Disc File System · ×1
+- FUSE · ×1
+- NOVA · ×1
+- MVFS · ×1
+- UMSDOS · ×1
+- kernfs · ×1
+- specfs · ×1
+- Rubberhose · ×1
+- Clustered Global · ×1
+- Grid · ×1
+- Self-certifying · ×1
+- Flash · ×1
+- Journaling · ×1
+- Log-structured · ×1
+- Object · ×1
+- Record-oriented · ×1
+- Semantic · ×1
+- Steganographic · ×1
+- Synthetic · ×1
+- Versioning · ×1
+- Case preservation · ×1
+- Copy-on-write · ×1
+- Data deduplication · ×1
+- Data scrubbing · ×1
+- Execute in place · ×1
+- Extent · ×1
+- File attribute Extended file attributes · ×1
+- File change log · ×1
+- Fork · ×1
+- Inode · ×1
+- Links Hard · ×1
+- Symbolic · ×1
+- Access-control list · ×1
+- Filesystem-level encryption · ×1
+- Permissions Modes · ×1
+- Sticky bit · ×1
+- File manager · ×1
+- File system API Installable File System · ×1
+- Virtual file system · ×1
+- Cryptographic · ×1
+- Default · ×1
+- Master Boot Record · ×1
+- GUID Partition Table · ×1
+- Apple Partition Map · ×1
+- Name · ×1
+- Alluxio · ×1
+- Chiron FS · ×1
+- CloudStore · ×1
+- dCache · ×1
+- General Parallel File System · ×1
+- Gfarm file system · ×1
+- Hadoop Distributed File System · ×1
+- IBRIX Fusion · ×1
+- JuiceFS · ×1
+- LizardFS · ×1
+- MooseFS · ×1
+- ObjectiveFS · ×1
+- OneFS distributed file system · ×1
+- OIO-FS · ×1
+- PanFS [ 28 ] · ×1
+- Quobyte DCFS · ×1
+- RozoFS · ×1
+
+## game-engine · Name a game engine
+- Game engine recreation · ×1
+- List of open-source video games · ×1
+- List of open-source game software · ×1
+- List of visual novel engines · ×1
+- List of WebGL frameworks · ×1
+- Role-playing game creation software · ×1
+- Source port · ×1
+- Game creation system · ×1
+- Game IDE · ×1
+- Cobra · ×1
+- Filmation · ×1
+- Gold Box · ×1
+- 3D GameStudio · ×1
+- Dark Engine · ×1
+- Genie Engine · ×1
+- GoldSrc · ×1
+- Jedi · ×1
+- LithTech · ×1
+- Mugen · ×1
+- NScripter · ×1
+- Pie in the Sky · ×1
+- Reality Lab · ×1
+- RenderWare · ×1
+- Sim RPG Maker · ×1
+- Unreal Engine 1 · ×1
+- Virtools · ×1
+- Virtual Theatre · ×1
+- Voxel Space · ×1
+- Zillions of Games · ×1
+- C4 Engine · ×1
+- Crystal Tools · ×1
+- Euphoria · ×1
+- Flare3D · ×1
+- GameSalad · ×1
+- HeroEngine · ×1
+- IW · ×1
+- Leadwerks · ×1
+- Marmalade · ×1
+- MT Framework · ×1
+- PhyreEngine · ×1
+- Shark 3D · ×1
+- Unigine · ×1
+- Unreal Engine 2 · ×1
+- Unreal Engine 3 · ×1
+- Virtools 2.5 · ×1
+- Vicious Engine · ×1
+- Vision · ×1
+- Visual3D Game Engine · ×1
+- 4A Engine · ×1
+- Bitsquid · ×1
+- Buildbox · ×1
+- Felgo · ×1
+- ForgeLight · ×1
+- Fox Engine · ×1
+- id Tech 5 · ×1
+- id Tech 6 · ×1
+- Ignite · ×1
+- Katana Engine · ×1
+- Luminous Engine · ×1
+- Messiah Engine · ×1
+- Pixel Game Maker MV · ×1
+- RE Engine · ×1
+- Stencyl · ×1
+- UbiArt Framework · ×1
+- Unreal Engine 4 · ×1
+- Unreal Engine 5 · ×1
+- Z-machine · ×1
+- Build · ×1
+- Crystal Space · ×1
+- Doom engine · ×1
+- Quake engine · ×1
+- Quake II engine · ×1
+- Stratagus · ×1
+- Away3D · ×1
+- Blender Game Engine · ×1
+- Bork3D Game Engine · ×1
+- Dim3 · ×1
+- Game Editor · ×1
+- GDevelop · ×1
+- id Tech 3 · ×1
+- Irrlicht Engine · ×1
+- jMonkeyEngine · ×1
+- Lightweight Java Game Library · ×1
+- OGRE · ×1
+- Open Wonderland · ×1
+- Papervision3D · ×1
+- Plasma · ×1
+- Platinum Arts Sandbox · ×1
+- Pygame · ×1
+- Scratch · ×1
+- Solar2D · ×1
+- Thousand Parsec · ×1
+- Torque · ×1
+- Vassal Engine · ×1
+- Dæmon Engine · ×1
+- Delta3D · ×1
+- GPUOpen · ×1
+- Horde3D · ×1
+- libGDX · ×1
+- Luanti · ×1
+- Moai · ×1
+- OpenFL · ×1
+- ORX · ×1
+- PlayCanvas · ×1
+- Raylib · ×1
+- Snap! · ×1
+- S&box · ×1
+- Name · ×1
+- A-Frame · ×1
+- Aleph One · ×1
+- AppGameKit · ×1
+- Ardor3D · ×1
+- Aurora toolset · ×1
+- Babylon.js · ×1
+- Blend4Web · ×1
+- Build engine · ×1
+- Chrome Engine · ×1
+- ClanLib · ×1
+- Cobra Engine · ×1
+- Codea · ×1
+- CraftStudio · ×1
+- Coretech · ×1
+- Cube Engine · ×1
+- Cube 2 Engine · ×1
+- Dagor Engine · ×1
+- DimensioneX Multiplayer Engine · ×1
+- Divinity Engine · ×1
+- DX Studio · ×1
+- EGO · ×1
+- Electron toolset · ×1
+- Enforce · ×1
+- Enigma Engine · ×1
+- Essence Engine · ×1
+- Exult · ×1
+- Flixel · ×1
+- FreeSpace 2 Source Code Project · ×1
+- Future Pinball · ×1
+- Gamestudio · ×1
+- GoldSrc Half-Life engine · ×1
+- Wolfenstein 3D engine · ×1
+- id Tech 2 Quake II engine · ×1
+- id Tech 3 Quake III Arena engine · ×1
+- id Tech 4 Doom 3 engine · ×1
+- id Tech 8 · ×1
+- iMUSE · ×1
+- Irrlicht · ×1
+- Iron Engine · ×1
+- IW engine · ×1
+- Jade · ×1
+- Jake2 · ×1
+
+## git-subcommand · Name a git subcommand
+- man7.org · ×1
+- man-pages · ×1
+- NAME · ×1
+- OPTIONS · ×1
+- GUIDES · ×1
+- AUTHORS · ×1
+- GIT · ×1
+- gittutorial · ×1
+- giteveryday · ×1
+- gitcli · ×1
+- gitnamespaces · ×1
+- gitattributes · ×1
+- gitk · ×1
+- scalar · ×1
+- gitweb · ×1
+- git-sh-i18n · ×1
+- git-sh-setup · ×1
+- gitcore-tutorial · ×1
+- gitcredentials · ×1
+- gitcvs-migration · ×1
+- gitdiffcore · ×1
+- gitfaq · ×1
+- gitglossary · ×1
+- gitremote-helpers · ×1
+- gitsubmodules · ×1
+- gittutorial-2 · ×1
+- gitworkflows · ×1
+- githooks · ×1
+- gitignore · ×1
+- gitmailmap · ×1
+- gitmodules · ×1
+- gitrepository-layout · ×1
+- gitrevisions · ×1
+- gitformat-bundle · ×1
+- gitformat-chunk · ×1
+- gitformat-commit-graph · ×1
+- gitformat-index · ×1
+- gitformat-pack · ×1
+- gitformat-signature · ×1
+- gitprotocol-common · ×1
+- gitprotocol-http · ×1
+- gitprotocol-pack · ×1
+- gitprotocol-v2 · ×1
+- http://git-scm.com/ · ×1
+- diffman-git · ×1
+- git-mergetool--lib · ×1
+- git-series · ×1
+- git-sh-i18n--envsubst · ×1
+- git-web--browse · ×1
+- gitformat-loose · ×1
+- gitweb.conf · ×1
+- gitdatamodel · ×1
+- gitpacking · ×1
+- rpm-design · ×1
+- rpm-spec-macros · ×1
+- here · ×1
+
+## gradient-based-optimizer · Name a gradient-based optimizer
+- optax.adadelta · ×1
+- optax.adan · ×1
+- optax.adafactor · ×1
+- optax.adagrad · ×1
+- optax.adam · ×1
+- optax.adamw · ×1
+- optax.adamax · ×1
+- optax.adamaxw · ×1
+- optax.amsgrad · ×1
+- optax.fromage · ×1
+- optax.lamb · ×1
+- optax.lars · ×1
+- optax.lbfgs · ×1
+- optax.lion · ×1
+- optax.nadam · ×1
+- optax.nadamw · ×1
+- optax.noisy_sgd · ×1
+- optax.novograd · ×1
+- optax.radam · ×1
+- optax.rmsprop · ×1
+- optax.sgd · ×1
+- optax.sign_sgd · ×1
+- optax.signum · ×1
+- optax.sm3 · ×1
+- optax.yogi · ×1
+- optax.rprop · ×1
+- optax.add_noise · ×1
+- optax.clip · ×1
+- optax.ema · ×1
+- optax.identity · ×1
+- optax.monitor · ×1
+- optax.scale · ×1
+- optax.snapshot · ×1
+- optax.stateless · ×1
+- optax.trace · ×1
+- optax.zero_nans · ×1
+- optax.masked · ×1
+- optax.freeze · ×1
+- optax.partition · ×1
+- optax.flatten · ×1
+- optax.lookahead · ×1
+- optax.safe_norm · ×1
+- optax.nnls · ×1
+- rst · ×1
+- pdf · ×1
+- adamaxw · ×1
+- nadamw · ×1
+- noisy_sgd · ×1
+- polyak_sgd · ×1
+- signum · ×1
+- sm3 · ×1
+- optax.adabelief · ×1
+- optax.chain · ×1
+
+## graph-algorithm · Name a graph algorithm
+- Lagged Fibonacci generator · ×1
+- Linear congruential generator · ×1
+- Mersenne Twister · ×1
+- TrustRank · ×1
+- Minimum spanning tree Borůvka's algorithm · ×1
+- Reverse-delete algorithm · ×1
+- Traveling salesman problem Christofides algorithm · ×1
+- Nearest neighbour algorithm · ×1
+- Beam stack search · ×1
+- D* · ×1
+- Strongly connected components Kosaraju's algorithm · ×1
+- Path-based strong component algorithm · ×1
+- Subgraph isomorphism problem · ×1
+- Double Metaphone · ×1
+- NYSIIS · ×1
+- Quickselect · ×1
+- Simple merge algorithm · ×1
+- Smith–Waterman algorithm · ×1
+- Slowsort · ×1
+- Hybrid Flashsort · ×1
+- Patience sorting · ×1
+- Non-comparison sorts Bead sort · ×1
+- Smoothsort · ×1
+- Other Bitonic sorter · ×1
+- Unknown class Samplesort · ×1
+- Todd–Coxeter algorithm · ×1
+- Gift wrapping algorithm or Jarvis march · ×1
+- Kirkpatrick–Seidel algorithm · ×1
+- Quickhull · ×1
+- Shamos–Hoey algorithm · ×1
+- Fortune's Algorithm · ×1
+- Booth's multiplication algorithm · ×1
+- Discrete logarithm · ×1
+- Index calculus algorithm · ×1
+- Pohlig–Hellman algorithm · ×1
+- Pollard's rho algorithm for logarithms · ×1
+- Euclidean algorithm · ×1
+- Dixon's algorithm · ×1
+- Fermat's factorization method · ×1
+- General number field sieve · ×1
+- Lenstra elliptic curve factorization · ×1
+- Pollard's p − 1 algorithm · ×1
+- Pollard's rho algorithm · ×1
+- Shor's algorithm · ×1
+- Special number field sieve · ×1
+- Cipolla's algorithm · ×1
+- Tonelli–Shanks algorithm · ×1
+- Schönhage–Strassen algorithm · ×1
+- Toom–Cook multiplication · ×1
+- Baillie–PSW primality test · ×1
+- Fermat primality test · ×1
+- Lucas primality test · ×1
+- Miller–Rabin primality test · ×1
+- Sieve of Eratosthenes · ×1
+- Sieve of Sundaram · ×1
+- Linear multistep methods · ×1
+- Finite difference method · ×1
+- Lax–Wendroff for wave equations · ×1
+- Runge–Kutta methods Euler integration · ×1
+- Trapezoidal rule · ×1
+- Gauss–Legendre algorithm · ×1
+- Non-restoring division · ×1
+- Restoring division · ×1
+- Rounding functions · ×1
+- Methods of computing square roots · ×1
+- Unrestricted algorithm · ×1
+- Cubic interpolation · ×1
+- Hermite interpolation · ×1
+- Nearest-neighbor interpolation · ×1
+- Polynomial interpolation Neville's algorithm · ×1
+- De Casteljau's algorithm · ×1
+- Trigonometric interpolation · ×1
+- Inverse iteration · ×1
+- Lanczos iteration · ×1
+- Rayleigh quotient iteration · ×1
+- Gram–Schmidt process · ×1
+- Strassen algorithm · ×1
+- Gaussian elimination · ×1
+- Branch and bound · ×1
+- Chain matrix multiplication · ×1
+- Exact cover problem · ×1
+- Differential evolution · ×1
+- Gene expression programming · ×1
+- Stochastic universal sampling · ×1
+- Tournament selection · ×1
+- Truncation selection · ×1
+- Memetic algorithm · ×1
+- Swarm intelligence Ant colony optimization · ×1
+- Gradient descent · ×1
+- Interior-point method · ×1
+- Delayed column generation · ×1
+- Cutting-plane method · ×1
+- Minimax used in game programming · ×1
+- Newton's method in optimization · ×1
+- Simulated annealing · ×1
+- Basin-hopping · ×1
+- Stochastic tunneling · ×1
+- Subset sum algorithm · ×1
+- Manning Criteria for irritable bowel syndrome · ×1
+- Pulmonary embolism diagnostic algorithms · ×1
+- Texas Medication Algorithm Project · ×1
+- Chinese whispers · ×1
+- DBSCAN · ×1
+- Expectation-maximization algorithm · ×1
+- SUBCLU · ×1
+- Clipping Line clipping Cohen–Sutherland · ×1
+- Cyrus–Beck · ×1
+- Fast-clipping · ×1
+- Liang–Barsky · ×1
+- Polygon clipping Sutherland–Hodgman · ×1
+- Weiler–Atherton · ×1
+- Marching tetrahedrons · ×1
+- Image-based lighting · ×1
+- Metropolis light transport · ×1
+- Radiosity · ×1
+- Warnock algorithm · ×1
+- Elliptic curve cryptography · ×1
+- MAE1 · ×1
+- NTRUEncrypt · ×1
+- RSA · ×1
+- SHA-2 · ×1
+- Yarrow algorithm · ×1
+- Key exchange Diffie–Hellman key exchange · ×1
+- Elliptic-curve Diffie–Hellman · ×1
+- PBKDF2 · ×1
+- Poly1305 · ×1
+- Shamir's secret sharing · ×1
+- Blowfish · ×1
+- ChaCha20 updated variant of Salsa20 · ×1
+- IDEA · ×1
+- RC4 · ×1
+- Threefish · ×1
+- Tiny Encryption Algorithm · ×1
+- Post-quantum cryptography · ×1
+- Proof-of-work algorithms · ×1
+- ALOPEX · ×1
+- FP-growth algorithm · ×1
+- One-attribute rule · ×1
+- Zero-attribute rule · ×1
+- LogitBoost · ×1
+- Computer Vision Grabcut based on Graph cuts · ×1
+- Decision Trees C4.5 algorithm · ×1
+- Temporal difference learning · ×1
+- Hindley–Milner type inference algorithm · ×1
+- Lexical analysis · ×1
+- LALR · ×1
+- Operator-precedence parser · ×1
+- Simple LR parser · ×1
+- Simple precedence parser · ×1
+- Peterson–Gorenstein–Zierler algorithm · ×1
+
+## historical-cipher · Name a historical cipher
+- D'Agapeyeff · ×1
+- Alberti · ×1
+- Trithemius · ×1
+- Tap code · ×1
+- Trifid · ×1
+- Two-square · ×1
+- Chaocipher · ×1
+- Great · ×1
+- Columnar · ×1
+- Double · ×1
+- Myszkowski · ×1
+- Route · ×1
+- BATCO · ×1
+- DRYAD · ×1
+- Kama Sutra · ×1
+- Rasterschlüssel 44 · ×1
+- Reihenschieber · ×1
+- Slidex · ×1
+- Solitaire · ×1
+- Book · ×1
+- Code talker · ×1
+- Poem · ×1
+- Bacon · ×1
+- Grille · ×1
+- Null · ×1
+- Cryptogram · ×1
+- Frequency analysis · ×1
+- Index of coincidence · ×1
+- Information leakage · ×1
+- Kasiski examination · ×1
+- History of cryptography · ×1
+- Outline of cryptography · ×1
+- Classical cipher · ×1
+- Cryptographic primitive · ×1
+- Cryptanalysis · ×1
+- Cryptocurrency · ×1
+- Cryptosystem · ×1
+- Cryptographic nonce · ×1
+- Cryptovirology · ×1
+- Key derivation function · ×1
+- Secure Hash Algorithms · ×1
+- Digital signature · ×1
+- Kleptography · ×1
+- Key · ×1
+- Key exchange · ×1
+- Key generator · ×1
+- Key schedule · ×1
+- Key stretching · ×1
+- Keygen · ×1
+- Machines · ×1
+- Ransomware · ×1
+- Pseudorandom noise · ×1
+- Secure channel · ×1
+- Insecure channel · ×1
+- Subliminal channel · ×1
+- Encryption · ×1
+- Decryption · ×1
+- End-to-end encryption · ×1
+- Harvest now · ×1
+- Plaintext · ×1
+- Codetext · ×1
+- Ciphertext · ×1
+- Shared secret · ×1
+- Trapdoor function · ×1
+- Trusted timestamping · ×1
+- Key-based routing · ×1
+- Onion routing · ×1
+- Garlic routing · ×1
+- Kademlia · ×1
+- Mix network · ×1
+- Block cipher · ×1
+- Stream cipher · ×1
+- Symmetric-key algorithm · ×1
+- Public-key cryptography · ×1
+- Quantum cryptography · ×1
+- Random numbers · ×1
+- Steganography · ×1
+- Category · ×1
+- normal alphabet · ×1
+- cipher alphabet · ×1
+- Ciphers by family · ×1
+- Polyalphabetic · ×1
+- Square · ×1
+- Substitution · ×1
+- Transposition · ×1
+- Other · ×1
+- Codes · ×1
+- v t e Cryptography · ×1
+- General · ×1
+- Mathematics · ×1
+- cipher · ×1
+- Vigenère square · ×1
+- Great Cipher · ×1
+- which? · ×1
+- Zodiac · ×1
+- Morse Code · ×1
+- Transposition cipher · ×1
+- product cipher · ×1
+- block ciphers · ×1
+- DES · ×1
+- Null cipher · ×1
+- England's Civil War · ×1
+- Colchester · ×1
+- Aeneas Tacticus · ×1
+- Substitution ciphers · ×1
+- MixColumns · ×1
+- AES · ×1
+- Hand Ciphers · ×1
+- Singh · ×1
+- William Friedman · ×1
+- Classical cryptography · ×1
+- Ciphers · ×1
+- Ban · ×1
+- Nat · ×1
+- Cryptography · ×1
+- Cryptographic protocol · ×1
+- Authentication protocol · ×1
+- Hash function · ×1
+- Code · ×1
+- Tabula recta · ×1
+- Alice and Bob · ×1
+- Crypto systems · ×1
+- Secret sharing · ×1
+- Venona project · ×1
+- Ultra · ×1
+- Keyword cipher · ×1
+- BMGL · ×1
+- FISH · ×1
+- Pike · ×1
+- HELIX · ×1
+- ISAAC · ×1
+- MUGI · ×1
+- Panama · ×1
+- SEAL · ×1
+- SNOW · ×1
+- SOBER SOBER-t16 · ×1
+- WAKE · ×1
+- Feistel cipher · ×1
+- Anubis · ×1
+- DEAL · ×1
+- DES-X · ×1
+- FEAL · ×1
+- GDES · ×1
+- Grand Cru · ×1
+- KHAZAD · ×1
+- LOKI97 · ×1
+- MAGENTA · ×1
+- Mars · ×1
+- MISTY2 · ×1
+- Nimbus · ×1
+
+## http-status-code · Name an HTTP status code
+- text/plain · ×1
+- text/html · ×1
+- image/jpeg · ×1
+- compress · ×1
+- identity · ×1
+- x-compress · ×1
+- connection · ×1
+- authority · ×1
+- obs-text · ×1
+- day-name · ×1
+- time-of-day · ×1
+- entity-tag · ×1
+- int-range · ×1
+- suffix-range · ×1
+- other-range · ×1
+- last-pos · ×1
+- first-pos · ×1
+- range-spec · ×1
+- range-unit · ×1
+- suffix-length · ×1
+- satisfiable · ×1
+- range-resp · ×1
+- quoted-string · ×1
+- content-coding · ×1
+
+## instruction-set-architecture · Name an instruction set architecture
+- EISC · ×1
+- AM29000 · ×1
+- ABM · ×1
+- SSE4a · ×1
+- TBM · ×1
+- SHARC [ 11 ] · ×1
+- Blackfin [ 12 ] · ×1
+- ARCompact · ×1
+- ARCtangent · ×1
+- ARMv2 · ×1
+- ARMv3 · ×1
+- ARMv4 · ×1
+- DSP [ 16 ] · ×1
+- Jazelle · ×1
+- VFPv2 · ×1
+- SIMD [ 19 ] · ×1
+- NEON · ×1
+- VFPv3 · ×1
+- DSP16A [ 21 ] · ×1
+- DSP1600 · ×1
+- ATT2100 [ 22 ] · ×1
+- WE32K · ×1
+- ATiny · ×1
+- AVR [ 24 ] · ×1
+- AVR32 [ 25 ] · ×1
+- ETRAX CRIS · ×1
+- B1000 series · ×1
+- XAP series · ×1
+- CDC 160 series · ×1
+- CDC 1604 · ×1
+- CDC 3000 24-bit · ×1
+- CDC 3000 48-bit · ×1
+- CDC 6000 series · ×1
+- CDC 7600 · ×1
+- CDC STAR-100 · ×1
+- CDC Cyber 180 · ×1
+- CDC Cyber 200 · ×1
+- CSIRAC · ×1
+- M8C Core · ×1
+- Nova · ×1
+- ECLIPSE · ×1
+- PDP-1 · ×1
+- Prism · ×1
+- MIX · ×1
+- MMIX [ 31 ] · ×1
+- Oak DSP Core · ×1
+- CEVA-TeakLite-4 · ×1
+- CEVA-X · ×1
+- CEVA-XC · ×1
+- eSi-RISC · ×1
+- Clipper [ 32 ] · ×1
+- FR Series · ×1
+- GE-200 series · ×1
+- GE-400 series · ×1
+- GE-412 · ×1
+- GE-645 · ×1
+- HIS 6180 · ×1
+- HIS DPS-8 · ×1
+- HIS DPS-8M · ×1
+- CP1600 · ×1
+- SP0256 · ×1
+- PIC17 [ 48 ] · ×1
+- PIC18 [ 48 ] · ×1
+- dsPIC30F [ 49 ] · ×1
+- dsPIC33 · ×1
+- FOCUS · ×1
+- HD6309 · ×1
+- HD64180 · ×1
+- IBM 37xx · ×1
+- IBM 3790 · ×1
+- IBM 8100 · ×1
+- IBM Series/1 · ×1
+- IBM System/7 · ×1
+- ROMP · ×1
+- PowerPC ISA · ×1
+- PowerPC v2.01 · ×1
+- PowerPC v2.02 · ×1
+- PowerPC AS · ×1
+- Power ISA v2.04 · ×1
+- Power ISA v2.05 · ×1
+- C166 [ 80 ] · ×1
+- C500 [ 81 ] · ×1
+- XCore [ 85 ] · ×1
+- MCS-41 · ×1
+- MCS-48 · ×1
+- i860 · ×1
+- MMX · ×1
+- MMX Extended · ×1
+- XSAVE · ×1
+- AVX · ×1
+- FMA · ×1
+- AES · ×1
+- CLMUL · ×1
+- Cyrix · ×1
+- AMD · ×1
+- SMM · ×1
+- SVM · ×1
+- PadLock · ×1
+- BESM-1 · ×1
+- BESM-2 · ×1
+- BESM-3 · ×1
+- BESM-6 · ×1
+- MAXQ [ 110 ] · ×1
+- MIPS III · ×1
+- MIPS IV [ 111 ] · ×1
+- MIPS16 · ×1
+- MDMX · ×1
+- MOS/CSG 6502 · ×1
+- Motorola 6801 · ×1
+- Motorola 6805 · ×1
+- Freescale HC11 · ×1
+- CPU16 Family · ×1
+- 683XX · ×1
+- ColdFire · ×1
+- SC140e · ×1
+- SC3400 · ×1
+- SC3850 · ×1
+- COP8 · ×1
+- CR16 · ×1
+- NSC800 [ 127 ] · ×1
+- SX-3 · ×1
+- SX-4 · ×1
+- Earth Simulator · ×1
+- SX-ACE [ 135 ] · ×1
+- 17K Famiy · ×1
+- μPD7500 Set A · ×1
+- μPD7500 Set ? · ×1
+- 75X Series · ×1
+- 75XL Series · ×1
+- CMOS version · ×1
+- 78K0R Series · ×1
+- 78K/0S Series · ×1
+- 78K/1 Series · ×1
+- 78K/6 Series · ×1
+- OpenRISC 1000 · ×1
+- PEZY-1 · ×1
+- PEZY-SC · ×1
+- CDP1802 [ 154 ] · ×1
+- V850E1 · ×1
+- V850ES · ×1
+- V850E2 · ×1
+- V850E2S · ×1
+- SH-2 · ×1
+- SH2-DSP · ×1
+- SH-2A · ×1
+- SH-3 · ×1
+- SH-3E · ×1
+- SH3-DSP · ×1
+- SH4A · ×1
+- For SH-5 Series · ×1
+
+## kubernetes-resource-kind · Name a Kubernetes resource kind
+- Kubernetes Blog · ×1
+- Training · ×1
+- Careers · ×1
+- Partners · ×1
+- Community · ×1
+- Versions Release Information · ×1
+- English বাংলা · ×1
+- Français · ×1
+- Deutsch · ×1
+- Italiano · ×1
+- Polski · ×1
+- Português · ×1
+- Español · ×1
+- Tiếng Việt · ×1
+- Light · ×1
+- Dark · ×1
+- Auto · ×1
+- Getting started Learning environment · ×1
+- Production environment Container Runtimes · ×1
+- Creating a cluster with kubeadm · ×1
+- Customizing components with the kubeadm API · ×1
+- Options for Highly Available Topology · ×1
+- Creating Highly Available Clusters with kubeadm · ×1
+- Dual-stack support with kubeadm · ×1
+- Best practices Considerations for large clusters · ×1
+- Running in multiple zones · ×1
+- Enforcing Pod Security Standards · ×1
+- PKI certificates and requirements · ×1
+- Concepts Overview Kubernetes Components · ×1
+- Objects In Kubernetes Kubernetes Object Management · ×1
+- Namespaces · ×1
+- Annotations · ×1
+- Field Selectors · ×1
+- Finalizers · ×1
+- The kubectl command-line tool · ×1
+- Cluster Architecture Nodes · ×1
+- Communication between Nodes and the Control Plane · ×1
+- Controllers · ×1
+- Leases · ×1
+- Cloud Controller Manager · ×1
+- About cgroup v2 · ×1
+- Container Lifecycle Hooks · ×1
+- Container Runtime Interface · ×1
+- Workloads Pods Pod Lifecycle · ×1
+- Pod Conditions · ×1
+- Init Containers · ×1
+- Liveness · ×1
+- Disruptions · ×1
+- Pod Hostname · ×1
+- Pod Quality of Service Classes · ×1
+- Static Pods · ×1
+- User Namespaces · ×1
+- Downward API · ×1
+- Advanced Pod Configuration · ×1
+- Workload Management Deployments · ×1
+- StatefulSets · ×1
+- Jobs · ×1
+- Automatic Cleanup for Finished Jobs · ×1
+- Horizontal Pod Autoscaling · ×1
+- Vertical Pod Autoscaling · ×1
+- Workload API Pod Group Disruption and Priority · ×1
+- PodGroup Scheduling Policies · ×1
+- Topology-Aware Workload Scheduling · ×1
+- PodGroup API PodGroup Lifecycle · ×1
+- CompositePodGroup API CompositePodGroup Lifecycle · ×1
+- Services · ×1
+- Gateway API · ×1
+- EndpointSlices · ×1
+- DNS for Services and Pods · ×1
+- Service ClusterIP allocation · ×1
+- Service Internal Traffic Policy · ×1
+- Storage Volumes · ×1
+- Storage Classes · ×1
+- Volume Attributes Classes · ×1
+- Dynamic Volume Provisioning · ×1
+- Volume Populators and Data Sources · ×1
+- Node-specific Volume Limits · ×1
+- Volume Health Monitoring · ×1
+- Windows Storage · ×1
+- Configuration ConfigMaps · ×1
+- Secrets · ×1
+- Resource Management for Pods and Containers · ×1
+- Organizing Cluster Access Using kubeconfig Files · ×1
+- Resource Management for Windows nodes · ×1
+- Security Cloud Native Security · ×1
+- Security For Linux Nodes · ×1
+- Security For Windows Nodes · ×1
+- Controlling Access to the Kubernetes API · ×1
+- Role Based Access Control Good Practices · ×1
+- Good practices for Kubernetes Secrets · ×1
+- Multi-tenancy · ×1
+- Hardening Guide · ×1
+- Kubernetes API Server Bypass Risks · ×1
+- Application Security Checklist · ×1
+- Resource Quotas · ×1
+- Process ID Limits And Reservations · ×1
+- Scheduling · ×1
+- Running multiple schedulers · ×1
+- Pod Overhead · ×1
+- Pod Scheduling Readiness · ×1
+- Pod Topology Spread Constraints · ×1
+- Gang Scheduling · ×1
+- Scheduler Performance Tuning · ×1
+- Workload-Aware Preemption · ×1
+- Pod Priority and Preemption · ×1
+- Dynamic Resource Allocation DRA API Objects · ×1
+- How DRA Works · ×1
+- Observability of Dynamic Resources · ×1
+- DRA Features · ×1
+- Device Taints and Tolerations · ×1
+- Pod-level resource managers · ×1
+- Cluster Administration Node Shutdowns · ×1
+- Certificates · ×1
+- Observability · ×1
+- Admission Webhook Good Practices · ×1
+- Metrics For Kubernetes System Components · ×1
+- Metrics for Kubernetes Object States · ×1
+- System Logs · ×1
+- Traces For Kubernetes System Components · ×1
+- API Priority and Fairness · ×1
+- Coordinated Leader Election · ×1
+- Guide for Running Windows Containers in Kubernetes · ×1
+- Device Plugins · ×1
+- Extending the Kubernetes API Custom Resources · ×1
+- Kubernetes API Aggregation Layer · ×1
+- Install and Set Up kubectl on macOS · ×1
+- Install and Set Up kubectl on Windows · ×1
+- Adding Windows worker nodes · ×1
+- Upgrading kubeadm clusters · ×1
+- Certificate Management with kubeadm · ×1
+- Reconfiguring a kubeadm cluster · ×1
+- Changing The Kubernetes Package Repository · ×1
+- Overprovision Node Capacity For A Cluster · ×1
+- Find Out What Container Runtime is Used on a Node · ×1
+- Troubleshooting CNI plugin-related errors · ×1
+- Check whether dockershim removal affects you · ×1
+- Generate Certificates Manually · ×1
+- Configure Memory and CPU Quotas for a Namespace · ×1
+- Configure a Pod Quota for a Namespace · ×1
+- Use Calico for NetworkPolicy · ×1
+- Use Cilium for NetworkPolicy · ×1
+- Use Kube-router for NetworkPolicy · ×1
+- Shutting Down and Restarting Clusters · ×1
+- Access Clusters Using the Kubernetes API · ×1
+- Enable Or Disable Feature Gates · ×1
+- Advertise Extended Resources for a Node · ×1
+- Autoscale the DNS Service in a Cluster · ×1
+- Change the default StorageClass · ×1
+- Change the Reclaim Policy of a PersistentVolume · ×1
+- Cloud Controller Manager Administration · ×1
+
+## linux-system-call · Name a Linux system call
+- man7.org · ×1
+- man-pages · ×1
+- intro · ×1
+- errno · ×1
+- syscall · ×1
+- fsconfig · ×1
+- fsmount · ×1
+- fsopen · ×1
+- fspick · ×1
+- io_uring_enter · ×1
+- io_uring_register · ×1
+- io_uring_setup · ×1
+- landlock_add_rule · ×1
+- landlock_create_ruleset · ×1
+- landlock_restrict_self · ×1
+- move_mount · ×1
+- open_tree · ×1
+- quotactl_fd · ×1
+- riscv_flush_icache · ×1
+- lock · ×1
+- unimplemented · ×1
+- ftime · ×1
+- profil · ×1
+- ulimit · ×1
+- libc · ×1
+- vdso · ×1
+- strace · ×1
+- stapprobes · ×1
+- here · ×1
+- español · ×1
+- français · ×1
+- polski · ×1
+- syscalls · ×1
+- arc_gettls · ×1
+- arc_settls · ×1
+- arc_usr_cmpxchg · ×1
+- atomic_barrier · ×1
+- atomic_cmpxchg_32 · ×1
+- breakpoint · ×1
+- execv · ×1
+- get_tls · ×1
+- getdtablesize · ×1
+- getxgid · ×1
+- getxpid · ×1
+- getxuid · ×1
+- io_pgetevents · ×1
+- kern_features · ×1
+- memory_ordering · ×1
+- old_adjtimex · ×1
+- old_getrlimit · ×1
+- oldumount · ×1
+- or1k_atomic · ×1
+- perfctr · ×1
+- rseq · ×1
+- rtas · ×1
+- set_tls · ×1
+- sethae · ×1
+- spill · ×1
+- swapcontext · ×1
+- switch_endian · ×1
+- sys_debug_setcontext · ×1
+- sysmips · ×1
+- usr26 · ×1
+- usr32 · ×1
+- utrap_install · ×1
+- xtensa · ×1
+- trixie · ×1
+- manpages-dev · ×1
+- testing · ×1
+- unstable · ×1
+- Packages · ×1
+- Download · ×1
+- ar · ×1
+- da · ×1
+- de · ×1
+- pl · ×1
+- osf_getdomainname · ×1
+- osf_getdtablesize · ×1
+- set_zone_reclaim · ×1
+- Blackfin · ×1
+- bfin_spinlock · ×1
+- dma_memcpy · ×1
+- sram_alloc · ×1
+- sram_free · ×1
+- metag_get_tls · ×1
+- metag_set_fpu_flags · ×1
+- metag_set_tls · ×1
+- metag_setglobalbit · ×1
+- cmpxchg_badaddr · ×1
+- ausyscall · ×1
+- core/man-pages · ×1
+- txt · ×1
+- raw · ×1
+- archmanweb · ×1
+- mandoc · ×1
+- arm · ×1
+- arm64 · ×1
+- x86 · ×1
+- arch · ×1
+- x86_64 · ×1
+- clock_adjtime64 · ×1
+- clock_getres_time64 · ×1
+- clock_gettime64 · ×1
+- clock_nanosleep_time64 · ×1
+- clock_settime64 · ×1
+- epoll_ctl_old · ×1
+- epoll_wait_old · ×1
+- futex_time64 · ×1
+- io_pgetevents_time64 · ×1
+- mq_timedreceive_time64 · ×1
+- mq_timedsend_time64 · ×1
+- ppoll_time64 · ×1
+- pselect6_time64 · ×1
+- recvmmsg_time64 · ×1
+- rt_sigtimedwait_time64 · ×1
+- semtimedop_time64 · ×1
+- timer_gettime64 · ×1
+- timer_settime64 · ×1
+- timerfd_gettime64 · ×1
+- timerfd_settime64 · ×1
+- utimensat_time64 · ×1
+- noted · ×1
+- security/chromiumos/ · ×1
+- man/ · ×1
+- cs/ · ×1
+
+## lossless-compression-algorithm · Name a lossless compression algorithm
+- Apple Lossless · ×1
+- Audio Lossless Coding · ×1
+- Direct Stream Transfer · ×1
+- Dolby TrueHD · ×1
+- DTS-HD Master Audio · ×1
+- Free Lossless Audio Codec · ×1
+- Meridian Lossless Packing · ×1
+- Monkey's Audio · ×1
+- OptimFROG · ×1
+- Original Sound Quality · ×1
+- RealPlayer · ×1
+- Shorten · ×1
+- TTA · ×1
+- WavPack · ×1
+- Windows Media Audio 9 Lossless · ×1
+- Lossless only encoding BMP · ×1
+- PNG · ×1
+- GIF · ×1
+- FLIF · ×1
+- HEIF · ×1
+- ILBM · ×1
+- JBIG2 · ×1
+- JPEG-LS · ×1
+- LDCT · ×1
+- PCX · ×1
+- QOI · ×1
+- TGA · ×1
+- TIFF · ×1
+- WebP · ×1
+- OpenCTM · ×1
+- Comparison of file archivers · ×1
+- Grammar-based code · ×1
+- Information theory · ×1
+- Kolmogorov complexity · ×1
+- List of codecs · ×1
+- Lossless Transform Audio Compression · ×1
+- Normal number · ×1
+- Reversible computing · ×1
+- Universal code · ×1
+- Adaptive coding · ×1
+- Arithmetic · ×1
+- Golomb · ×1
+- Huffman Adaptive · ×1
+- Canonical · ×1
+- Modified · ×1
+- Range · ×1
+- Shannon · ×1
+- Shannon–Fano–Elias · ×1
+- Tunstall · ×1
+- Unary · ×1
+- Universal Exp-Golomb · ×1
+- Fibonacci · ×1
+- Gamma · ×1
+- Levenshtein · ×1
+- Byte-pair encoding · ×1
+- Lempel–Ziv 842 · ×1
+- LZWL · ×1
+- CTW · ×1
+- CM · ×1
+- Delta Incremental · ×1
+- DPCM · ×1
+- Grammar Re-Pair · ×1
+- Sequitur · ×1
+- LZ77 + Huffman Deflate · ×1
+- LZS · ×1
+- LZ77 + Huffman + ANS Zstandard · ×1
+- LZ77 + Huffman + context Brotli · ×1
+- LZSS + Huffman LHA/LZH · ×1
+- LZ77 + Range LZMA · ×1
+- RLE + BWT + MTF + Huffman bzip2 · ×1
+- Discrete cosine transform DCT · ×1
+- MDCT · ×1
+- DST · ×1
+- FFT · ×1
+- Wavelet Daubechies · ×1
+- DWT · ×1
+- SPIHT · ×1
+- CELP · ×1
+- LAR · ×1
+- LSP · ×1
+- WLPC · ×1
+- Motion Compensation · ×1
+- Estimation · ×1
+- Vector · ×1
+- Psychoacoustic · ×1
+- Bit rate ABR · ×1
+- CBR · ×1
+- VBR · ×1
+- Companding · ×1
+- Convolution · ×1
+- Dynamic range · ×1
+- Latency · ×1
+- Nyquist–Shannon theorem · ×1
+- Sampling · ×1
+- Silence compression · ×1
+- Sound quality · ×1
+- Speech coding · ×1
+- Sub-band coding · ×1
+- A-law · ×1
+- μ-law · ×1
+- DM · ×1
+- Psychoacoustic model · ×1
+- Chroma subsampling · ×1
+- Coding tree unit · ×1
+- Color space · ×1
+- Compression artifact · ×1
+- Image resolution · ×1
+- Macroblock · ×1
+- Pixel · ×1
+- PSNR · ×1
+- Quantization · ×1
+- Standard test image · ×1
+- Texture compression · ×1
+- Chain code · ×1
+- DCT · ×1
+- Fractal · ×1
+- KLT · ×1
+- LP · ×1
+- EZW · ×1
+- Display resolution · ×1
+- Frame · ×1
+- Frame rate · ×1
+- Frame types · ×1
+- Interlace · ×1
+- Video characteristics · ×1
+- Video quality · ×1
+- Deblocking filter · ×1
+- Lapped transform · ×1
+- Compressed data structures Compressed suffix array · ×1
+- FM-index · ×1
+- Entropy · ×1
+- Information theory Timeline · ×1
+- Prefix code · ×1
+- Rate–distortion · ×1
+- Redundancy · ×1
+- Symmetry · ×1
+- Smallest grammar problem · ×1
+- Hutter Prize · ×1
+- Mark Adler · ×1
+- David A. Huffman · ×1
+- Phil Katz · ×1
+- File · ×1
+- dickens · ×1
+- mozilla · ×1
+- mr · ×1
+- nci · ×1
+- office · ×1
+- osdb · ×1
+- reymont · ×1
+- samba · ×1
+
+## map-projection · Name a map projection
+- List of national coordinate reference systems · ×1
+- Snake Projection · ×1
+- List · ×1
+- Portal · ×1
+- Oblique Mercator · ×1
+- Balthasart · ×1
+- Hobo–Dyer · ×1
+- Lambert · ×1
+- Smyth equal-surface · ×1
+- Trystan Edwards · ×1
+- Central · ×1
+- Gall stereographic · ×1
+- Gall isographic · ×1
+- Space-oblique Mercator · ×1
+- Collignon · ×1
+- Eckert II · ×1
+- Eckert VI · ×1
+- Tobler hyperelliptical · ×1
+- Wagner VI · ×1
+- Winkel I and II · ×1
+- Equidistant · ×1
+- Lambert conformal · ×1
+- Bottomley · ×1
+- Polyconic American · ×1
+- Chinese · ×1
+- Werner · ×1
+- Lambert equal-area · ×1
+- Wiechel · ×1
+- Adams hemisphere-in-a-square · ×1
+- Guyou hemisphere-in-a-square · ×1
+- Lambert cylindrical equal-area · ×1
+- Briesemeister · ×1
+- Quadrilateralized spherical cube · ×1
+- Strebe 1995 · ×1
+- Conic · ×1
+- Two-point · ×1
+- Loximuthal · ×1
+- Craig · ×1
+- Littrow · ×1
+- Chamberlin trimetric · ×1
+- Natural Earth · ×1
+- Central cylindrical · ×1
+- AuthaGraph · ×1
+- Cahill Butterfly · ×1
+- Cahill–Keyes M-shape · ×1
+- Interruption · ×1
+- Latitude · ×1
+- Longitude · ×1
+- Tissot's indicatrix · ×1
+- Map projection of the tri-axial ellipsoid · ×1
+- Category · ×1
+- Commons · ×1
+- Year · ×1
+- c. 580 BC · ×1
+- c. 150 BC · ×1
+- History List Portal · ×1
+- By surface · ×1
+- Cylindrical · ×1
+- Mercator -conformal · ×1
+- Equal-area · ×1
+- Kavrayskiy VII Wagner VI Winkel I and II · ×1
+- Conical · ×1
+- Pseudoconical · ×1
+- Azimuthal · ×1
+- General perspective · ×1
+- Equidistant Lambert equal-area · ×1
+- Pseudoazimuthal · ×1
+- By metric · ×1
+- Conformal · ×1
+- Equidistant in some aspect · ×1
+- Loxodromic · ×1
+- Retroazimuthal · ×1
+- By construction · ×1
+- Compromise · ×1
+- Hybrid · ×1
+- Perspective · ×1
+- Planar · ×1
+- Polyhedral · ×1
+- Category Commons · ×1
+- Marinus of Tyre · ×1
+- César-François Cassini de Thury · ×1
+- Gerardus Mercator · ×1
+- Google · ×1
+- Carl Friedrich Gauss · ×1
+- Johann Heinrich Louis Krüger · ×1
+- Universal Transverse Mercator coordinate system · ×1
+- Roussilhe oblique stereographic · ×1
+- James Gall · ×1
+- Osborn Maitland Miller · ×1
+- Johann Heinrich Lambert · ×1
+- Walter Behrmann · ×1
+- Mick Dyer · ×1
+- Arno Peters · ×1
+- Karl Brandan Mollweide · ×1
+- Sinu-Mollweide · ×1
+- Allen K. Philbrick · ×1
+- Max Eckert-Greifendorff · ×1
+- Ortelius oval · ×1
+- Battista Agnese · ×1
+- John Paul Goode · ×1
+- Vladimir Kavrayskiy · ×1
+- Arthur H. Robinson · ×1
+- United Nations · ×1
+- Tom Patterson · ×1
+- Waldo R. Tobler · ×1
+- K. H. Wagner · ×1
+- Édouard Collignon · ×1
+- Krzysztof M. Górski · ×1
+- Boggs eumorphic · ×1
+- Quartic authalic · ×1
+- Oscar S. Adams · ×1
+- David A. Aitoff · ×1
+- Ernst Hammer · ×1
+- Oswald Winkel · ×1
+- Alphons J. van der Grinten · ×1
+- Equidistant conic · ×1
+- Ptolemy · ×1
+- Heinrich C. Albers · ×1
+- Johannes Stabius · ×1
+- North Pole · ×1
+- Bernardus Sylvanus · ×1
+- Henry Bottomley · ×1
+- Ferdinand Rudolph Hassler · ×1
+- Rectangular polyconic · ×1
+- United States Coast Survey · ×1
+- Latitudinally equal-differential polyconic · ×1
+- Nicolosi globular · ×1
+- Abū Rayḥān al-Bīrūnī · ×1
+- Thales of Miletus · ×1
+- Hipparchos · ×1
+- Vertical perspective · ×1
+- Two-point equidistant · ×1
+- J. Richard Gott · ×1
+- Robert J. Vanderbei · ×1
+- Charles Sanders Peirce · ×1
+- Émile Guyou · ×1
+- Lee conformal world in a tetrahedron · ×1
+- Laurence Patrick Lee · ×1
+- Octant · ×1
+- Leonardo da Vinci · ×1
+- Reuleaux triangles · ×1
+- Bernard J. S. Cahill · ×1
+- Cahill–Keyes · ×1
+- Gene Keyes · ×1
+- Steve Waterman · ×1
+- Buckminster Fuller · ×1
+- Hajime Narukawa · ×1
+- Jarke J. van Wijk · ×1
+- Craig retroazimuthal · ×1
+- Hammer retroazimuthal · ×1
+
+## network-protocol · Name a network protocol
+- SSI · ×1
+- SMPP · ×1
+- NETCONF · ×1
+- MIME · ×1
+- XDR · ×1
+- ASN.1 · ×1
+- ASCII · ×1
+- PGP · ×1
+- NetBIOS · ×1
+- SAP · ×1
+- PPTP · ×1
+- RTP · ×1
+- SOCKS · ×1
+- X.225 [ 1 ] · ×1
+- SPX · ×1
+- IPX · ×1
+- IS-IS · ×1
+- X.25 PLP · ×1
+- SDLC · ×1
+- HDLC · ×1
+- CSLIP · ×1
+- SLIP · ×1
+- PLIP · ×1
+- IEEE 802 · ×1
+- LLC · ×1
+- MAC · ×1
+- L2TP · ×1
+- PPP · ×1
+- X.25 LAPB · ×1
+- Q.922 LAPF · ×1
+- RS-232 · ×1
+- RS-449 · ×1
+- I.430 · ×1
+- I.431 · ×1
+- PDH · ×1
+- PON · ×1
+- OTN · ×1
+- DSL · ×1
+- IEEE 1394 · ×1
+- USB · ×1
+- Bluetooth · ×1
+- X.21 · ×1
+- Telephone network modems · ×1
+- IrDA physical layer · ×1
+- USB physical layer · ×1
+- EIA RS-232 · ×1
+- Varieties of 802.11 Wi-Fi physical layers · ×1
+- ISDN · ×1
+- ITU Recommendations · ×1
+- IEEE 1394 interfaces · ×1
+- TransferJet · ×1
+- Etherloop · ×1
+- ARINC 818 Avionics Digital Video Bus · ×1
+- G.hn / G.9960 physical layer · ×1
+- Mobile Industry Processor Interface physical layer · ×1
+- X.25 · ×1
+- ARCnet Attached Resource Computer NETwork · ×1
+- ARP Address Resolution Protocol · ×1
+- ATM Asynchronous Transfer Mode · ×1
+- CHAP Challenge Handshake Authentication Protocol · ×1
+- CDP Cisco Discovery Protocol · ×1
+- DCAP Data Link Switching Client Access Protocol · ×1
+- Distributed Multi-Link Trunking · ×1
+- Distributed Split Multi-Link Trunking · ×1
+- DTP Dynamic Trunking Protocol · ×1
+- Econet · ×1
+- FDDI Fiber Distributed Data Interface · ×1
+- HDLC High-Level Data Link Control · ×1
+- IEEE 802.11 WiFi · ×1
+- IEEE 802.16 WiMAX · ×1
+- LACP Link Aggregation Control Protocol · ×1
+- LattisNet · ×1
+- LocalTalk · ×1
+- L2F Layer 2 Forwarding Protocol · ×1
+- L2TP Layer 2 Tunneling Protocol · ×1
+- LLDP Link Layer Discovery Protocol · ×1
+- MAC Media Access Control · ×1
+- Q.710 Simplified Message Transfer Part · ×1
+- Multi-link trunking Protocol · ×1
+- NDP Neighbor Discovery Protocol · ×1
+- PAgP · ×1
+- PPP Point-to-Point Protocol · ×1
+- PPTP Point-to-Point Tunneling Protocol · ×1
+- PAP Password Authentication Protocol · ×1
+- RPR IEEE 802.17 Resilient Packet Ring · ×1
+- SLIP Serial Line Internet Protocol · ×1
+- StarLAN · ×1
+- STP Spanning Tree Protocol · ×1
+- Split multi-link trunking Protocol · ×1
+- VTP VLAN Trunking Protocol · ×1
+- VLAN Virtual Local Area Network · ×1
+- SPB Shortest Path Bridging · ×1
+- MTP Message Transfer Part · ×1
+- NSP Network Service Part · ×1
+- TRILL · ×1
+- MPLS Multiprotocol Label Switching · ×1
+- PPPoE Point-to-Point Protocol over Ethernet · ×1
+- TIPC Transparent Inter-process Communication · ×1
+- CLNP Connectionless Networking Protocol · ×1
+- IPX Internetwork Packet Exchange · ×1
+- NAT Network Address Translation · ×1
+- Routed-SMLT · ×1
+- SCCP Signalling Connection Control Part · ×1
+- HSRP Hot Standby Router protocol · ×1
+- VRRP Virtual Router Redundancy Protocol · ×1
+- IP Internet Protocol · ×1
+- ICMP Internet Control Message Protocol · ×1
+- RIP Routing Information Protocol · ×1
+- OSPF Open Shortest Path First · ×1
+- WireGuard WireGuard · ×1
+- DECnet · ×1
+- IPX/SPX · ×1
+- Internet Protocol Suite · ×1
+- Xerox Network Systems · ×1
+- AEP AppleTalk Echo Protocol · ×1
+- AH Authentication Header over IP or IPSec · ×1
+- DCCP Datagram Congestion Control Protocol · ×1
+- FCP Fibre Channel Protocol · ×1
+- IL Originally developed as transport layer for 9P · ×1
+- iSCSI Internet Small Computer System Interface · ×1
+- NBF NetBIOS Frames protocol · ×1
+- NBP Name Binding Protocol {for AppleTalk} · ×1
+- SCTP Stream Control Transmission Protocol · ×1
+- Sinec H1 for telecontrol · ×1
+- TUP · ×1
+- SPX Sequenced Packet Exchange · ×1
+- TCP Transmission Control Protocol · ×1
+- UDP User Datagram Protocol · ×1
+- VXLAN Virtual eXtensible LAN · ×1
+- ADSP AppleTalk Data Stream Protocol · ×1
+- ASP AppleTalk Session Protocol · ×1
+- iSNS · ×1
+- NetBEUI · ×1
+- NCP NetWare Core Protocol · ×1
+- PAP Printer Access Protocol · ×1
+- RPC Remote Procedure Call · ×1
+- RTCP RTP Control Protocol · ×1
+- SMB Server Message Block · ×1
+- SMPP Short Message Peer-to-Peer · ×1
+- ZIP Zone Information Protocol {For AppleTalk} · ×1
+- TLS Transport Layer Security [ citation needed ] · ×1
+- SSL Secure Socket Tunneling [ citation needed ] · ×1
+- AFP Apple Filing Protocol [ citation needed ] · ×1
+- Lightweight Presentation Protocol · ×1
+- NetWare Core Protocol · ×1
+- Network Data Representation · ×1
+- eXternal Data Representation · ×1
+- X.25 Packet Assembler/Disassembler Protocol · ×1
+- SOAP Simple Object Access Protocol · ×1
+- TCAP Transaction Capabilities Application Part · ×1
+
+## non-cryptographic-hash-function · Name a non-cryptographic hash function
+- Name · ×1
+- cksum · ×1
+- CRC-8 · ×1
+- CRC-16 · ×1
+- BSD checksum · ×1
+- SYSV checksum · ×1
+- sum8 · ×1
+- sum24 · ×1
+- sum32 · ×1
+- fletcher-4 · ×1
+- fletcher-8 · ×1
+- xor8 · ×1
+- Luhn algorithm · ×1
+- Damm algorithm · ×1
+- Fast-Hash [ 3 ] · ×1
+- CityHash [ 4 ] · ×1
+- FarmHash [ 5 ] · ×1
+- MetroHash [ 6 ] · ×1
+- xxHash [ 8 ] · ×1
+- GxHash [ 10 ] · ×1
+- pHash [ 11 ] · ×1
+- Falkhash [ 16 ] · ×1
+- AquaHash [ 18 ] · ×1
+- MeiHash [ 19 ] · ×1
+- BLAKE3 · ×1
+- HMAC · ×1
+- KMAC · ×1
+- MD6 · ×1
+- One-key MAC · ×1
+- PMAC · ×1
+- Poly1305-AES · ×1
+- UMAC · ×1
+- BLAKE-256 · ×1
+- BLAKE-512 · ×1
+- BLAKE2X · ×1
+- ECOH · ×1
+- FSB · ×1
+- GOST · ×1
+- Grøstl · ×1
+- HAS-160 · ×1
+- HAVAL · ×1
+- JH · ×1
+- MD2 · ×1
+- MD4 · ×1
+- RadioGatún · ×1
+- RIPEMD-320 · ×1
+- SHA-224 · ×1
+- SHA-384 · ×1
+- SHA-512 · ×1
+- Skein · ×1
+- Snefru · ×1
+- Spectral Hash · ×1
+- Streebog · ×1
+- SWIFFT · ×1
+- Tiger · ×1
+- Whirlpool · ×1
+- checksum · ×1
+- incomplete · ×1
+- adding missing items · ×1
+- Quasigroup · ×1
+- operation · ×1
+- Bernstein · ×1
+- xorshift · ×1
+- Merkle tree · ×1
+- NLFSR · ×1
+- PRF · ×1
+- LSH · ×1
+- Training · ×1
+- Certifications · ×1
+- Integrations · ×1
+- Team · ×1
+- Startups · ×1
+- Nonprofits · ×1
+- Manufacturing · ×1
+- Government · ×1
+- Blog · ×1
+- Partners · ×1
+- Changelog · ×1
+- Pricing · ×1
+- smhasher · ×1
+- Code · ×1
+- Actions · ×1
+- Projects · ×1
+- Insights · ×1
+- README · ×1
+- Contributing · ×1
+- t1ha2_atonce · ×1
+- Spooky32 · ×1
+- fasthash32 · ×1
+- MUM/mir · ×1
+- Terms · ×1
+- Privacy · ×1
+- Security · ×1
+- Status · ×1
+- Community · ×1
+- Docs · ×1
+- Contact · ×1
+- github · ×1
+- doc · ×1
+- sha2 · ×1
+- appveyor.yml · ×1
+- cirrus.yml · ×1
+- gitignore · ×1
+- gitmodules · ×1
+- travis.yml · ×1
+- whitesource · ×1
+- AvalancheTest.h · ×1
+- Bitslice.cpp · ×1
+- Bitvec.cpp · ×1
+- Bitvec.h · ×1
+- CMakeLists.txt · ×1
+- CONTRIBUTING.md · ×1
+- City.cpp · ×1
+- City.h · ×1
+- CityCrc.h · ×1
+- CityTest.cpp · ×1
+- FarmTest.cc · ×1
+- HashMapTest.cpp · ×1
+- HashMapTest.h · ×1
+- Hashes.cpp · ×1
+- Hashes.h · ×1
+- HighwayHash.cpp · ×1
+- KeysetTest.cpp · ×1
+- KeysetTest.h · ×1
+- MurmurHash1.cpp · ×1
+- MurmurHash1.h · ×1
+- MurmurHash2.cpp · ×1
+- MurmurHash2.h · ×1
+- MurmurHash3.cpp · ×1
+- MurmurHash3.h · ×1
+- PMurHash.c · ×1
+- PMurHash.h · ×1
+- Platform.cpp · ×1
+- Platform.h · ×1
+- README.md · ×1
+- Random.cpp · ×1
+- Random.h · ×1
+- SpeedTest.cpp · ×1
+- SpeedTest.h · ×1
+- Spooky.cpp · ×1
+- Spooky.h · ×1
+- SpookyTest.cpp · ×1
+- Stats.cpp · ×1
+- Stats.h · ×1
+- Types.cpp · ×1
+- Types.h · ×1
+- beamsplitter.h · ×1
+- blake2b.c · ×1
+- blake2s.c · ×1
+- build-msys2.bat · ×1
+
+## operating-system · Name an operating system
+- AmigaOS AmigaOS 1.0-3.9 · ×1
+- CP/M 2.2 · ×1
+- Apple II Apple DOS · ×1
+- Apple III Apple SOS · ×1
+- Apple Lisa · ×1
+- Mac Classic Mac OS · ×1
+- Pink · ×1
+- Apple Network Server IBM AIX · ×1
+- Apple MessagePad Newton OS · ×1
+- iPhone and iPod Touch iOS · ×1
+- Apple Watch watchOS · ×1
+- Apple TV tvOS · ×1
+- Embedded operating systems bridgeOS · ×1
+- Apple Vision Pro visionOS · ×1
+- Embedded operating systems A/ROSE · ×1
+- BeOS BeIA · ×1
+- UNIX Time-Sharing System v2 · ×1
+- UNIX Time-Sharing System v3 · ×1
+- UNIX Time-Sharing System v4 · ×1
+- UNIX Time-Sharing System v5 · ×1
+- UNIX Time-Sharing System v6 MINI-UNIX · ×1
+- PWB/UNIX USG CB Unix · ×1
+- Unix System IV · ×1
+- UNIX Time-Sharing System v8 · ×1
+- SCOPE · ×1
+- CP/M Plus with BDOS 3.0 · ×1
+- CP/M-68K CP/M for Motorola 68000 · ×1
+- CP/M-8000 CP/M for Zilog Z8000 · ×1
+- CP/M-86 CP/M for Intel 8088 / 8086 CP/M-86 Plus · ×1
+- MP/M Multi-user version of CP/M-80 MP/M II · ×1
+- FlexOS 68K · ×1
+- Novell "Star Trek" · ×1
+- Caldera OpenDOS 7.01 · ×1
+- Caldera DR-DOS 7.02 and higher · ×1
+- Batch-11/DOS-11 · ×1
+- μ-velOSity · ×1
+- CP-6 · ×1
+- 7040/7044 Operating System · ×1
+- M65MP · ×1
+- MVS/370 refers to OS/VS2 MVS · ×1
+- CP-67 /CMS · ×1
+- Linux on IBM Z · ×1
+- TSS/370 PRPQ · ×1
+- IBM DOS 4.x · ×1
+- PC DOS 6.1 · ×1
+- OS/2 2.x · ×1
+- OS/2 Warp 3 · ×1
+- IBM Series/1 EDX · ×1
+- RPS · ×1
+- CPS · ×1
+- IBM 1130 DMS · ×1
+- IBM System/3 DMS · ×1
+- IBM System/34 · ×1
+- IBM System/38 CPF · ×1
+- J and MultiJob · ×1
+- Windows Embedded Compact 2013 · ×1
+- Xbox system software Xbox · ×1
+- Xbox Series X/S system software · ×1
+- MontaVista Mobilinux · ×1
+- VRX · ×1
+- Novell "Corsair" Novell "Exposé" · ×1
+- One UI · ×1
+- Berkeley Timesharing System for the SDS 940 · ×1
+- Universal Time-Sharing System CP-V · ×1
+- GORDO from UCLA [ 18 ] · ×1
+- SCO OpenServer 5 · ×1
+- UnixWare UnixWare 2.x · ×1
+- TRON · ×1
+- EXEC II · ×1
+- OS/4 for 9000 series · ×1
+- PERQ Operating System · ×1
+- SODA · ×1
+- ChorusOS from INRIA · ×1
+- DNIX from DIAB · ×1
+- IRIX from SGI · ×1
+- PNX · ×1
+- Google Fuchsia · ×1
+- Research Unix [ 36 ] [ 37 ] · ×1
+- Sprite from U.C Berkeley · ×1
+- Accent · ×1
+- Croquet · ×1
+- V · ×1
+- Novell DR DOS "StarTrek" · ×1
+- OEM DR-DOS 7.06 · ×1
+- OEM DR-DOS 7.07 · ×1
+- Cambridge Ring · ×1
+- BS1000 by Siemens · ×1
+- MERLIN for the Corvus Concept · ×1
+- OS-IV by Fujitsu · ×1
+- Pick · ×1
+- VM2000 by Siemens · ×1
+- SerpaeOS · ×1
+- ToaruOS PonyOS · ×1
+- See also List of custom Android distributions · ×1
+- Firefox OS KaiOS · ×1
+- Newton OS on Apple MessagePad · ×1
+- Palm OS from Palm · ×1
+- PEN/GEOS on HP OmniGo 100 and 120 · ×1
+- Symbian OS EPOC · ×1
+- Windows Mobile from Microsoft · ×1
+- Windows Phone 7 from Microsoft · ×1
+- Windows Phone based on Windows NT Windows Phone 8 · ×1
+- iOS watchOS · ×1
+- iriver clix OS · ×1
+- Symbian platform · ×1
+- LCOS · ×1
+- Linux IPFire · ×1
+- OpenWrt DD-WRT · ×1
+- HarmonyOS OpenHarmony · ×1
+- EulerOS openEuler · ×1
+- List of wireless router firmware projects · ×1
+- CoRTOS "World's simplest embedded RTOS" [ 51 ] · ×1
+- Nucleus RTOS [ 52 ] · ×1
+- OpenEmbedded · ×1
+- Wind River VxWorks RTOS. [ 22 ] · ×1
+- Wombat · ×1
+- KeyKOS nanokernel EROS microkernel · ×1
+- HarmonyOS NEXT [ 55 ] · ×1
+- Phantom OS [ 56 ] · ×1
+- Comparison of operating systems · ×1
+- Comparison of real-time operating systems · ×1
+- Timeline of operating systems · ×1
+- Operating systems Embedded operating systems · ×1
+- Real-time operating systems · ×1
+- Comparison · ×1
+- Forensic engineering · ×1
+- List · ×1
+- Timeline · ×1
+- Usage share · ×1
+- User features comparison · ×1
+- Disk · ×1
+- Distributed · ×1
+- Embedded · ×1
+- Hobbyist · ×1
+- Just enough · ×1
+- Mobile · ×1
+- Network · ×1
+- Object-oriented · ×1
+- Real-time · ×1
+- Supercomputer · ×1
+- Exokernel · ×1
+- Hybrid · ×1
+- Microkernel · ×1
+- Monolithic · ×1
+- Multikernel · ×1
+- vkernel · ×1
+- Rump kernel · ×1
+- Unikernel · ×1
+- Device driver · ×1
+- Loadable kernel module · ×1
+
+## post-quantum-signature-scheme · Name a post-quantum signature scheme
+- CRYSTALS-Kyber · ×1
+- FrodoKEM · ×1
+- HILA5 · ×1
+- KCL · ×1
+- KINDI · ×1
+- LAC · ×1
+- LIMA · ×1
+- Lizard · ×1
+- LOTUS · ×1
+- NewHope · ×1
+- NTRU-HRSS-KEM · ×1
+- Round2 · ×1
+- SABER · ×1
+- Titanium · ×1
+- DRS · ×1
+- BIG QUAKE · ×1
+- BIKE · ×1
+- DAGS · ×1
+- Edon-K · ×1
+- HQC · ×1
+- LAKE · ×1
+- LEDAkem · ×1
+- LEDApkc · ×1
+- Lepton · ×1
+- LOCKER · ×1
+- McNie · ×1
+- NTS-KEM · ×1
+- ROLLO · ×1
+- Ouroboros-R · ×1
+- QC-MDPC KEM · ×1
+- Ramstake · ×1
+- RLCE-KEM · ×1
+- RQC · ×1
+- RaCoSS · ×1
+- RankSign · ×1
+- CFPKM · ×1
+- Giophantus · ×1
+- DualModeMS · ×1
+- Gui · ×1
+- HiMQ-3 · ×1
+- SRTPI · ×1
+- DME · ×1
+- WalnutDSA · ×1
+- SIKE · ×1
+- HK17 · ×1
+- Mersenne-756839 · ×1
+- RVB · ×1
+- NTRU · ×1
+- SABER [ 43 ] · ×1
+- FALCON [ 45 ] · ×1
+- BIKE [ 46 ] · ×1
+- HQC [ 47 ] · ×1
+- LEDAcrypt · ×1
+- NTS-KEM [ 50 ] · ×1
+- RQC [ 51 ] · ×1
+- SPHINCS+ [ 52 ] · ×1
+- LUOV [ 54 ] · ×1
+- MQDSS [ 55 ] · ×1
+- SIKE [ 56 ] · ×1
+- HAETAE [ 73 ] · ×1
+- HAWK [ 74 ] · ×1
+- CROSS [ 79 ] · ×1
+- LESS [ 81 ] · ×1
+- MEDS [ 82 ] · ×1
+- MIRA [ 84 ] · ×1
+- MQOM [ 86 ] · ×1
+- PERK [ 87 ] · ×1
+- RYDE [ 88 ] · ×1
+- HPPC · ×1
+- MAYO [ 93 ] · ×1
+- PROV [ 94 ] · ×1
+- QR-UOV [ 95 ] · ×1
+- SNOVA [ 96 ] · ×1
+- TUOV [ 97 ] · ×1
+- UOV [ 98 ] · ×1
+- VOX [ 99 ] · ×1
+- Ascon-Sign · ×1
+- FAEST [ 102 ] · ×1
+- SPHINCS-alpha · ×1
+- ALTEQ [ 103 ] · ×1
+- KAZ-SIGN · ×1
+- Preon · ×1
+- Xifrat1-Sign.I · ×1
+- Benaloh · ×1
+- Blum–Goldwasser · ×1
+- Cayley–Purser · ×1
+- Damgård–Jurik · ×1
+- GMR · ×1
+- Goldwasser–Micali · ×1
+- Naccache–Stern · ×1
+- Paillier · ×1
+- Rabin · ×1
+- RSA · ×1
+- Okamoto–Uchiyama · ×1
+- Schmidt–Samoa · ×1
+- BLS · ×1
+- Cramer–Shoup · ×1
+- DH · ×1
+- DSA · ×1
+- ECDH X25519 · ×1
+- X448 · ×1
+- ECDSA · ×1
+- Ed448 · ×1
+- ECMQV · ×1
+- EKE · ×1
+- MQV · ×1
+- Schnorr · ×1
+- SPEKE · ×1
+- SRP · ×1
+- STS · ×1
+- Kyber · ×1
+- NTRUEncrypt · ×1
+- NTRUSign · ×1
+- RLWE-KEX · ×1
+- RLWE-SIG · ×1
+- AE · ×1
+- CEILIDH · ×1
+- EPOC · ×1
+- HFE · ×1
+- IES · ×1
+- Lamport · ×1
+- McEliece · ×1
+- Merkle–Hellman · ×1
+- XTR · ×1
+- CRYPTREC · ×1
+- IEEE P1363 · ×1
+- NESSIE · ×1
+- CNSA · ×1
+- OAEP · ×1
+- Fingerprint · ×1
+- PKI · ×1
+- Cryptanalysis · ×1
+- Cryptocurrency · ×1
+- Cryptosystem · ×1
+- Cryptovirology · ×1
+- Kleptography · ×1
+- Key · ×1
+- Keygen · ×1
+- Machines · ×1
+- Ransomware · ×1
+- Encryption · ×1
+- Decryption · ×1
+- Plaintext · ×1
+- Codetext · ×1
+- Ciphertext · ×1
+- Kademlia · ×1
+- Steganography · ×1
+- Category · ×1
+- Type · ×1
+- Lattice · ×1
+
+## programming-language · Name a programming language
+- P · ×1
+- T · ×1
+- F · ×1
+- L · ×1
+- E · ×1
+- M · ×1
+- S · ×1
+- J · ×1
+- K · ×1
+- B · ×1
+- Categorical · ×1
+- Chronological · ×1
+- Generational · ×1
+- A.NET · ×1
+- A-0 System · ×1
+- ACC · ×1
+- Apache Pig latin · ×1
+- Bash · ×1
+- Batch file · ×1
+- Bend · ×1
+- BlooP · ×1
+- C* · ×1
+- Calcpad · ×1
+- CFEngine · ×1
+- ColdFusion · ×1
+- COMPASS · ×1
+- D · ×1
+- dBase · ×1
+- dc · ×1
+- DinkC · ×1
+- DAX · ×1
+- Easy PL/I · ×1
+- EASYTRIEVE PLUS · ×1
+- Eiffel · ×1
+- EPL · ×1
+- es · ×1
+- Euler · ×1
+- CMS EXEC · ×1
+- Executable UML · ×1
+- Ezhil · ×1
+- FFP · ×1
+- fish · ×1
+- FlooP · ×1
+- @Formula · ×1
+- FoxBase/FoxPro · ×1
+- Good Old Mad · ×1
+- GOTRAN · ×1
+- General Purpose Simulation System · ×1
+- GraphTalk · ×1
+- Grasshopper · ×1
+- Groovy · ×1
+- Hartmann pipelines · ×1
+- IBM Basic assembly language and successors · ×1
+- J++ · ×1
+- JScript .NET · ×1
+- Jython · ×1
+- KEE · ×1
+- Knowledge Interchange Format · ×1
+- Kodu · ×1
+- Kv · ×1
+- LabVIEW · ×1
+- Ladder · ×1
+- LANSA · ×1
+- Legoscript · ×1
+- LIL · ×1
+- LilyPond · ×1
+- LINC · ×1
+- LINQ · ×1
+- LLL · ×1
+- M Formula language · ×1
+- Machine code · ×1
+- Magma · ×1
+- MASM Microsoft Assembly x86 · ×1
+- Maxima · ×1
+- MaxScript internal language 3D Studio Max · ×1
+- Maya · ×1
+- MHEG-5 · ×1
+- Microcode · ×1
+- Model 204 · ×1
+- Mohol · ×1
+- Mortran · ×1
+- MuPAD · ×1
+- Mystic Programming Language · ×1
+- Nullsoft Scriptable Install System · ×1
+- NXT-G · ×1
+- Pipelines · ×1
+- PostScript · ×1
+- PortablE · ×1
+- POV-Ray SDL · ×1
+- PowerBuilder · ×1
+- Promela · ×1
+- PROSE modeling language · ×1
+- Pure Data · ×1
+- Q · ×1
+- QPL · ×1
+- QtScript · ×1
+- Ratfiv · ×1
+- Rocq · ×1
+- S-Lang · ×1
+- SBL · ×1
+- Scheme · ×1
+- Serpent · ×1
+- SIMPOL · ×1
+- SOL · ×1
+- SOPHAEROS · ×1
+- SPIN · ×1
+- SPL · ×1
+- SPS · ×1
+- Tensilica Instruction Extension · ×1
+- Topspeed · ×1
+- Transcript · ×1
+- Tynker · ×1
+- V · ×1
+- Visual DataFlex · ×1
+- Visual LISP · ×1
+- XBL · ×1
+- YQL · ×1
+- Z shell · ×1
+- Media from Commons · ×1
+- Quotations from Wikiquote · ×1
+- Textbooks from Wikibooks · ×1
+- Resources from Wikiversity · ×1
+- Category:Programming languages · ×1
+- Comparison of programming languages · ×1
+- History of programming languages · ×1
+- List of BASIC dialects · ×1
+- List of integrated development environments · ×1
+- List of markup languages · ×1
+- List of open-source programming languages · ×1
+- List of programming languages by type · ×1
+- List of stylesheet languages · ×1
+- Lists of programming languages · ×1
+- List of hello world programs at Wikibooks · ×1
+- Comparison · ×1
+- Timeline · ×1
+- ALGOL Simula · ×1
+- BASIC Visual Basic classic · ×1
+- NET · ×1
+- Erlang Elixir · ×1
+- ML Caml OCaml · ×1
+- Pascal Object Pascal · ×1
+- Perl Raku · ×1
+- Lists · ×1
+- Category · ×1
+- Computer programming · ×1
+- Programming language lists · ×1
+- Comparison Timeline History · ×1
+- Alphabetical · ×1
+- Turing-complete · ×1
+- HTML · ×1
+
+## python-stdlib-module · Name a Python standard library module
+- ctypes.wintypes · ×1
+- curses.textpad · ×1
+- dbm.dumb · ×1
+- dbm.gnu · ×1
+- dbm.ndbm · ×1
+- dbm.sqlite3 · ×1
+- email.mime.application · ×1
+- email.mime.audio · ×1
+- email.mime.base · ×1
+- email.mime.image · ×1
+- email.mime.message · ×1
+- email.mime.multipart · ×1
+- email.mime.nonmultipart · ×1
+- email.mime.text · ×1
+- encodings · ×1
+- encodings.idna · ×1
+- encodings.mbcs · ×1
+- encodings.utf_8_sig · ×1
+- idlelib · ×1
+- importlib.abc · ×1
+- importlib.machinery · ×1
+- importlib.util · ×1
+- json.tool · ×1
+- multiprocessing.connection · ×1
+- multiprocessing.dummy · ×1
+- multiprocessing.managers · ×1
+- multiprocessing.pool · ×1
+- multiprocessing.sharedctypes · ×1
+- pathlib.types · ×1
+- profiling · ×1
+- sitecustomize · ×1
+- test.regrtest · ×1
+- test.support · ×1
+- test.support.bytecode_helper · ×1
+- test.support.import_helper · ×1
+- test.support.os_helper · ×1
+- test.support.script_helper · ×1
+- test.support.socket_helper · ×1
+- test.support.threading_helper · ×1
+- test.support.warnings_helper · ×1
+- tkinter.commondialog · ×1
+- tkinter.dialog · ×1
+- tkinter.filedialog · ×1
+- tkinter.simpledialog · ×1
+- turtledemo · ×1
+- urllib.response · ×1
+- usercustomize · ×1
+- wsgiref.handlers · ×1
+- wsgiref.headers · ×1
+- wsgiref.simple_server · ×1
+- wsgiref.types · ×1
+- wsgiref.util · ×1
+- wsgiref.validate · ×1
+- xml.parsers.expat · ×1
+- xml.parsers.expat.errors · ×1
+- xml.parsers.expat.model · ×1
+- xml.sax.saxutils · ×1
+- xml.sax.xmlreader · ×1
+- next · ×1
+- previous · ×1
+- Internationalization · ×1
+- llvm · ×1
+- cpython · ×1
+- file · ×1
+- txt · ×1
+- python · ×1
+
+## serialization-format · Name a data serialization format
+- PER · ×1
+- OER · ×1
+- False · ×1
+- Small positive/negative \x00 · ×1
+- 8-bit · ×1
+- 16-bit · ×1
+- 32-bit · ×1
+- 64-bit · ×1
+- Negative x encoded as · ×1
+- IEEE half/single/double \xf9 · ×1
+- Length and content · ×1
+- Bytestring \x40 · ×1
+- UTF-8 \x60 · ×1
+- Length and items \x80 · ×1
+- Indefinite list \x9f terminated by \xff entry · ×1
+- Length · ×1
+- Indefinite map \xbf terminated by \xff key · ×1
+- Float · ×1
+- True · ×1
+- Floats · ×1
+- Doubles · ×1
+- Positive \x2x · ×1
+- Zero is always encoded in tag byte · ×1
+- \x44 · ×1
+- \x48 · ×1
+- UTF-8 · ×1
+- Other strings · ×1
+- Arbitrary length and overhead · ×1
+- Structs · ×1
+- Annotations · ×1
+- Single byte "fixnum" · ×1
+- Typecode + up to 15 bytes · ×1
+- As "fixarray" · ×1
+- As "fixmap" · ×1
+- N/a Smile \x21 True · ×1
+- Comparison of document markup languages · ×1
+- Daring to Do Less with XML · ×1
+- Name · ×1
+- Apache Arrow · ×1
+- Common Data Representation · ×1
+- D-Bus Message Protocol · ×1
+- Efficient XML Interchange · ×1
+- Fast Infoset · ×1
+- FHIR · ×1
+- Netstrings · ×1
+- OGDL · ×1
+- OPC-UA Binary · ×1
+- OpenDDL · ×1
+- PHP serialization format · ×1
+- SOAP · ×1
+- Structured Data eXchange Formats · ×1
+- XML-RPC · ×1
+- Format · ×1
+- Netstrings c · ×1
+- OGDL [ verification needed ] · ×1
+- XML e and SOAP · ×1
+- Ion [ 18 ] · ×1
+- OGDL Binary · ×1
+- Learn how and when to remove this message · ×1
+- relate · ×1
+- objects · ×1
+- bits · ×1
+- Specification · ×1
+- Binary · ×1
+- Human-readable · ×1
+- IDL · ×1
+- APIs · ×1
+- Apache Software Foundation · ×1
+- Arrow Columnar Format · ×1
+- Apache Avro™ Specification · ×1
+- Facebook · ×1
+- Apache · ×1
+- Original whitepaper · ×1
+- ISO · ×1
+- IEC · ×1
+- ITU-T · ×1
+- BER · ×1
+- DER · ×1
+- ECN · ×1
+- XER · ×1
+- JER · ×1
+- GSER · ×1
+- Bram Cohen · ×1
+- BitTorrent · ×1
+- BitTorrent protocol specification · ×1
+- MongoDB · ×1
+- BSON Specification · ×1
+- Cap'n Proto Encoding Spec · ×1
+- P. Hoffman · ×1
+- CDDL · ×1
+- FIDO2 · ×1
+- Object Management Group · ×1
+- General Inter-ORB Protocol · ×1
+- D-Bus · ×1
+- D-Bus Specification · ×1
+- Yes · ×1
+- W3C · ×1
+- XPointer · ×1
+- XPath · ×1
+- XML Schema · ×1
+- DOM · ×1
+- SAX · ×1
+- StAX · ×1
+- XQuery · ×1
+- Rich Hickey · ×1
+- Clojure · ×1
+- Official edn spec · ×1
+- Flatbuffers GitHub · ×1
+- Health Level 7 · ×1
+- REST · ×1
+- Fast Healthcare Interoperability Resources · ×1
+- Turtle · ×1
+- Microsoft · ×1
+- Amazon · ×1
+- The Amazon Ion Specification · ×1
+- Ion schema · ×1
+- Java · ×1
+- Oracle Corporation · ×1
+- Douglas Crockford · ×1
+- JavaScript syntax · ×1
+- JSON Pointer · ×1
+- JSONPath · ×1
+- JPath · ×1
+- JSPON · ×1
+- JSON-LD · ×1
+- JSON Schema Proposal · ×1
+- Kwalify · ×1
+- Archived · ×1
+- Wayback Machine · ×1
+- Rx · ×1
+- Clarinet · ×1
+- JSONQuery · ×1
+- RQL · ×1
+- MessagePack format specification · ×1
+- Dan Bernstein · ×1
+- Binary specification · ×1
+- Path specification · ×1
+- Schema WD · ×1
+- OPC Foundation · ×1
+- Eric Lengyel · ×1
+- PHP · ×1
+- OpenDDL.org · ×1
+- OpenDDL library · ×1
+- Guido van Rossum · ×1
+- Python · ×1
+- PEPs · ×1
+- NeXT · ×1
+- Apple · ×1
+- Public DTD for XML format · ×1
+- Cocoa · ×1
+
+## software-license · Name a software license
+- Contribute to the project or request a new license · ×1
+- Use short identifiers in your source code · ×1
+- Github repo · ×1
+- Full name · ×1
+- BSD Zero Clause License · ×1
+- 3D Slicer License v1.0 · ×1
+- Abstyles License · ×1
+- Adobe Display PostScript License · ×1
+- Adobe Glyph List License · ×1
+- Adobe Utopia Font License · ×1
+- Academic Free License v1.1 · ×1
+- Academic Free License v1.2 · ×1
+- Academic Free License v2.0 · ×1
+- Academic Free License v2.1 · ×1
+- Academic Free License v3.0 · ×1
+- Afmparse License · ×1
+- Affero General Public License v1.0 only · ×1
+- Affero General Public License v1.0 or later · ×1
+- GNU Affero General Public License v3.0 only · ×1
+- GNU Affero General Public License v3.0 or later · ×1
+- AMD's plpa_map.c License · ×1
+- AML glslang variant License · ×1
+- Academy of Motion Picture Arts and Sciences BSD · ×1
+- ANTLR Software Rights Notice with license fallback · ×1
+- Any OSI License · ×1
+- Apache License 1.0 · ×1
+- Adaptive Public License 1.0 · ×1
+- App::s2p License · ×1
+- Apple Public Source License 1.0 · ×1
+- Apple Public Source License 1.1 · ×1
+- Apple Public Source License 1.2 · ×1
+- Apple Public Source License 2.0 · ×1
+- Artistic License 1.0 · ×1
+- Artistic License 1.0 w/clause 8 · ×1
+- Aspell Russian License · ×1
+- ASWF Digital Assets License version 1.0 · ×1
+- ASWF Digital Assets License 1.1 · ×1
+- atc Game License · ×1
+- Baekmuk License · ×1
+- Bahyph License · ×1
+- Barr License · ×1
+- bcrypt Solar Designer License · ×1
+- Beerware License · ×1
+- Bitstream Charter Font License · ×1
+- Bitstream Vera Font License · ×1
+- BitTorrent Open Source License v1.0 · ×1
+- BitTorrent Open Source License v1.1 · ×1
+- SQLite Blessing · ×1
+- Blue Oak Model License 1.0.0 · ×1
+- Buena Onda License Agreement v1.1 · ×1
+- Borceux license · ×1
+- Brian Gladman 2-Clause License · ×1
+- Brian Gladman 3-Clause License · ×1
+- BSD 1-Clause License · ×1
+- BSD 2-Clause "Simplified" License · ×1
+- BSD-2-Clause Plus Patent License · ×1
+- BSD 2-Clause pkgconf disclaimer variant · ×1
+- BSD 2-Clause with views sentence · ×1
+- BSD 3-Clause "New" or "Revised" License · ×1
+- BSD 3-Clause acpica variant · ×1
+- BSD with attribution · ×1
+- BSD 3-Clause Clear License · ×1
+- BSD 3-Clause Flex variant · ×1
+- Hewlett-Packard BSD variant license · ×1
+- BSD 3-Clause Modification · ×1
+- BSD 3-Clause No Military License · ×1
+- BSD 3-Clause No Nuclear License · ×1
+- BSD 3-Clause No Nuclear License 2014 · ×1
+- BSD 3-Clause No Nuclear Warranty · ×1
+- BSD 3-Clause Open MPI variant · ×1
+- BSD 3-Clause Sun Microsystems · ×1
+- BSD 3-Clause Tso variant · ×1
+- BSD 4-Clause "Original" or "Old" License · ×1
+- BSD 4.3 RENO License · ×1
+- BSD 4.3 TAHOE License · ×1
+- BSD Advertising Acknowledgement License · ×1
+- BSD · ×1
+- BSD with Attribution and HPND disclaimer · ×1
+- BSD Mark Modifications License · ×1
+- Systemics BSD variant license · ×1
+- Systemics W3Works BSD variant license · ×1
+- Boost Software License 1.0 · ×1
+- Buddy License · ×1
+- Bugroff License · ×1
+- Business Source License 1.1 · ×1
+- bzip2 and libbzip2 License v1.0.6 · ×1
+- Computational Use of Data Agreement v1.0 · ×1
+- Cryptographic Autonomy License 1.0 · ×1
+- Caldera License · ×1
+- Catharon License · ×1
+- Creative Commons Attribution 1.0 Generic · ×1
+- Creative Commons Attribution 2.0 Generic · ×1
+- Creative Commons Attribution 2.5 Generic · ×1
+- Creative Commons Attribution 2.5 Australia · ×1
+- Creative Commons Attribution 3.0 Unported · ×1
+- Creative Commons Attribution 3.0 Austria · ×1
+- Creative Commons Attribution 3.0 Australia · ×1
+- Creative Commons Attribution 3.0 Germany · ×1
+- Creative Commons Attribution 3.0 IGO · ×1
+- Creative Commons Attribution 3.0 Netherlands · ×1
+- Creative Commons Attribution 3.0 United States · ×1
+- Creative Commons Attribution 4.0 International · ×1
+- Creative Commons Attribution Share Alike 2.1 Japan · ×1
+- Creative Commons Attribution-ShareAlike 3.0 IGO · ×1
+- Creative Commons Public Domain Mark 1.0 Universal · ×1
+- Creative Commons Share Alike 1.0 Generic · ×1
+- Creative Commons Zero v1.0 Universal · ×1
+- Common Development and Distribution License 1.0 · ×1
+- Common Development and Distribution License 1.1 · ×1
+- Common Documentation License 1.0 · ×1
+- Community Data License Agreement Permissive 1.0 · ×1
+- Community Data License Agreement Permissive 2.0 · ×1
+- Community Data License Agreement Sharing 1.0 · ×1
+- CeCILL Free Software License Agreement v1.0 · ×1
+- CeCILL Free Software License Agreement v1.1 · ×1
+- CeCILL Free Software License Agreement v2.0 · ×1
+- CeCILL Free Software License Agreement v2.1 · ×1
+- CeCILL-B Free Software License Agreement · ×1
+- CeCILL-C Free Software License Agreement · ×1
+- CERN Open Hardware Licence v1.1 · ×1
+- CERN Open Hardware Licence v1.2 · ×1
+- CERN Open Hardware Licence Version 2 · ×1
+- CFITSIO License · ×1
+- check-cvs License · ×1
+- Checkmk License · ×1
+- Clips License · ×1
+- CMU Mach License · ×1
+- CNRI Jython License · ×1
+- CNRI Python License · ×1
+- Copyfree Open Innovation License · ×1
+- Community Specification License 1.0 · ×1
+- Condor Public License v1.1 · ×1
+- Cornell Lossless JPEG License · ×1
+- Common Public Attribution License 1.0 · ×1
+- Common Public License 1.0 · ×1
+- Code Project Open License 1.02 · ×1
+- Cronyx License · ×1
+- Crossword License · ×1
+- CryptoSwift License · ×1
+- CrystalStacker License · ×1
+- CUA Office Public License v1.0 · ×1
+- Cube License · ×1
+- Common Vulnerability Enumeration ToU License · ×1
+- Deutsche Freie Software Lizenz · ×1
+- DEC 3-Clause License · ×1
+- diffmark license · ×1
+- Data licence Germany · ×1
+- DOC License · ×1
+- DocBook DTD License · ×1
+- DocBook Schema License · ×1
+
+## sorting-algorithm · Name a sorting algorithm
+- Swaps for "in-place" algorithms · ×1
+- K-sorted sequence · ×1
+- Quantum sort · ×1
+- Array · ×1
+- Associative array · ×1
+- Binary search tree · ×1
+- Fenwick tree · ×1
+- Graph · ×1
+- Hash table · ×1
+- Heap · ×1
+- Linked list · ×1
+- Queue · ×1
+- Segment tree · ×1
+- Stack · ×1
+- String · ×1
+- Tree · ×1
+- Trie · ×1
+- Backtracking · ×1
+- Binary search · ×1
+- Breadth-first search · ×1
+- Brute-force search · ×1
+- Depth-first search · ×1
+- Divide and conquer · ×1
+- Dynamic programming · ×1
+- Graph traversal · ×1
+- Fold · ×1
+- Greedy · ×1
+- Hash function · ×1
+- Minimax · ×1
+- Online · ×1
+- Randomized · ×1
+- Recursion · ×1
+- Root-finding · ×1
+- Sorting · ×1
+- Streaming · ×1
+- Sweep line · ×1
+- Topological sorting · ×1
+- List of data structures · ×1
+- List of algorithms · ×1
+- Computational complexity theory · ×1
+- Big O notation · ×1
+- Total order · ×1
+- Lists · ×1
+- Inplacement · ×1
+- Stability · ×1
+- Comparison sort · ×1
+- Adaptive sort · ×1
+- Sorting network · ×1
+- Integer sorting · ×1
+- X + Y sorting · ×1
+- Transdichotomous model · ×1
+- Proportion extend sort · ×1
+- Cartesian tree sort · ×1
+- Weak-heap sort · ×1
+- Splaysort · ×1
+- Cascade merge sort · ×1
+- Polyphase merge sort · ×1
+- American flag sort · ×1
+- Interpolation sort · ×1
+- Flashsort · ×1
+- Spreadsort · ×1
+- Topological sorting Pre-topological order · ×1
+- Name · ×1
+- In-Place Merge Sort · ×1
+- Fluxsort · ×1
+- Crumsort · ×1
+- LSD Radix Sort · ×1
+- MSD Radix Sort · ×1
+- Spaghetti · ×1
+- Algorithm · ×1
+- Binary insertion sort · ×1
+- Non-recursive quicksort · ×1
+- Recursive quicksort · ×1
+- Data structures · ×1
+- Algorithms and algorithmic paradigms · ×1
+- List of data structures List of algorithms · ×1
+- Theory · ×1
+- Exchange sorts · ×1
+- Selection sorts · ×1
+- Insertion sorts · ×1
+- Merge sorts · ×1
+- Distribution sorts · ×1
+- Concurrent sorts · ×1
+- Hybrid sorts · ×1
+- Other · ×1
+- Impractical sorts · ×1
+- Category · ×1
+- numerical order · ×1
+- efficiency · ×1
+- canonicalizing · ×1
+- monotonic · ×1
+- permutation · ×1
+- data structure · ×1
+- random access · ×1
+- Betty Holberton · ×1
+- binary trees · ×1
+- Computational complexity · ×1
+- Best · ×1
+- Memory · ×1
+- in-place · ×1
+- adaptive · ×1
+- data set · ×1
+- time complexity · ×1
+- Mathematical analysis · ×1
+- Comparison sorts · ×1
+- citation needed · ×1
+- Highly parallelizable · ×1
+- Leonardo sequence · ×1
+- binary heap · ×1
+- inversions · ×1
+- spaghetti sort § Analysis · ×1
+- disputed · ×1
+- Android · ×1
+- Java · ×1
+- Python · ×1
+- C++ sort · ×1
+- unstable · ×1
+- linked lists · ×1
+- Perl · ×1
+- binary tree · ×1
+- ordered array · ×1
+- Donald Shell · ×1
+- open problem · ×1
+- call stack · ×1
+- swapping · ×1
+- Byte Magazine · ×1
+- External sorting · ×1
+- Algorithms and Data Structures · ×1
+- Niklaus Wirth · ×1
+- Lilith · ×1
+- system bus · ×1
+- virtual memory · ×1
+- partial sorting · ×1
+- selection · ×1
+- quickselect · ×1
+- Fisher–Yates shuffle · ×1
+- voting systems · ×1
+- search engines · ×1
+- Elo rating system · ×1
+- Collation · ×1
+- Schwartzian transform · ×1
+- Search algorithm · ×1
+- Knuth · ×1
+- Sedgewick · ×1
+- "Efficient Sorting by Computer · ×1
+- Algorithm implementation · ×1
+- Sorting algorithms · ×1
+- A-level Mathematics · ×1
+- Sorting Algorithm Animations · ×1
+- Wayback Machine · ×1
+
+## stream-cipher · Name a stream cipher
+- HC · ×1
+- NLS · ×1
+- Moustique · ×1
+- NESSIE · ×1
+- CRYPTREC · ×1
+- FISH · ×1
+- ORYX · ×1
+- Pike · ×1
+- QUAD · ×1
+- RC4+ · ×1
+- VEST · ×1
+- LFSR · ×1
+- NLFSR · ×1
+- T-function · ×1
+- IV · ×1
+- Cryptanalysis · ×1
+- Cryptocurrency · ×1
+- Cryptosystem · ×1
+- Cryptovirology · ×1
+- Kleptography · ×1
+- Key · ×1
+- Keygen · ×1
+- Machines · ×1
+- Ransomware · ×1
+- Encryption · ×1
+- Decryption · ×1
+- Plaintext · ×1
+- Codetext · ×1
+- Ciphertext · ×1
+- Kademlia · ×1
+- Steganography · ×1
+- Category · ×1
+- Cipher · ×1
+- Edon80 · ×1
+- MOSQUITO · ×1
+- Pomaranch · ×1
+- ABC · ×1
+- DICING · ×1
+- Hermes8 · ×1
+- SFINKS · ×1
+- TSC-3 · ×1
+- Yamb · ×1
+- ZK-Crypt · ×1
+- Frogbit · ×1
+- Fubuki · ×1
+- MAG · ×1
+- Mir-1 · ×1
+- SSS · ×1
+- Software · ×1
+- Hardware · ×1
+- Generators · ×1
+- Theory · ×1
+- Attacks · ×1
+- General · ×1
+- Mathematics · ×1
+- "ESTREAM" · ×1
+- JSTOR · ×1
+- EU · ×1
+- ECRYPT · ×1
+- Archived · ×1
+- AES · ×1
+- MAC · ×1
+- Cryptography · ×1
+- D. J. Bernstein · ×1
+- Introduction · ×1
+- Achterbahn v1 · ×1
+- Achterbahn-80 · ×1
+- Achterbahn-128 · ×1
+- ChaCha6 · ×1
+- ChaCha7 · ×1
+- ChaCha9 · ×1
+- ChaCha10 · ×1
+- ChaCha11 · ×1
+- CryptMT v1 · ×1
+- CryptMT v2 · ×1
+- CryptMT v3 · ×1
+- DECIM v1 · ×1
+- DECIM v2 · ×1
+- DECIM-128 · ×1
+- DICING v0 · ×1
+- DICING v1 · ×1
+- DICING v2 · ×1
+- F-FCSR-8 · ×1
+- F-FCSR-H · ×1
+- F-FCSR-16 · ×1
+- GGHN · ×1
+- Grain v0 · ×1
+- Hermes8-128 · ×1
+- Hermes8F · ×1
+- Hermes8F-128 · ×1
+- IA · ×1
+- MICKEY v1 · ×1
+- MICKEY-128 v1 · ×1
+- MICKEY v2 · ×1
+- MICKEY-128 v2 · ×1
+- NGG · ×1
+- Polar Bear v1 · ×1
+- Polar Bear v2 · ×1
+- Pomaranch v2 · ×1
+- Pomaranch v3 · ×1
+- ProVEST-4 · ×1
+- ProVEST-16 · ×1
+- ProVEST-32 · ×1
+- Py6 · ×1
+- Pypy · ×1
+- Salsa20/5 · ×1
+- Salsa20/6 · ×1
+- Salsa20/7 · ×1
+- Salsa20/8 · ×1
+- Salsa20/9 · ×1
+- Salsa20/10 · ×1
+- Salsa20/11 · ×1
+- Salsa20/12 · ×1
+- Salsa20/20 · ×1
+- TPypy · ×1
+- TSC-4 · ×1
+- ZK-Crypt v1 · ×1
+- ZK-Crypt v2 · ×1
+- ZK-Crypt v3 · ×1
+- Py description · ×1
+- Py6 description · ×1
+
+## tcp-congestion-control-algorithm · Name a TCP congestion control algorithm
+- incremental deployability on the current Internet · ×1
+- Generalized FAST TCP [ 44 ] · ×1
+- TCP Veno [ 46 ] · ×1
+- YeAH-TCP [ 48 ] · ×1
+- NexGen D-TCP [ 53 ] · ×1
+- Copa [ 54 ] · ×1
+- Binomial Mechanisms · ×1
+- SIMD Protocol · ×1
+- GAIMD · ×1
+- TCP-Real · ×1
+- TCP-Jersey · ×1
+- Explicit Congestion Notification · ×1
+- Network congestion § Mitigation · ×1
+- Papers in Congestion Control · ×1
+- Variant · ×1
+- High Speed · ×1
+- Elastic-TCP · ×1
+- Agile-TCP · ×1
+- FAST · ×1
+- Jersey · ×1
+- CLAMP · ×1
+- TFRC · ×1
+- XCP · ×1
+- VCP · ×1
+- MaxNet · ×1
+- JetMax · ×1
+- RED · ×1
+- Prague [ 16 ] · ×1
+- ECN · ×1
+- Linux · ×1
+- Transmission Control Protocol · ×1
+- Internet · ×1
+- RFC · ×1
+- Learn how and when to remove this message · ×1
+- TCP tuning · ×1
+- RTT · ×1
+- TCP · ×1
+- Bufferbloat · ×1
+- 4.3BSD · ×1
+- Lake Tahoe · ×1
+- CCI Power 6/32 "Tahoe" minicomputer · ×1
+- University of Arizona · ×1
+- Larry Peterson · ×1
+- DD-WRT · ×1
+- Linux kernels · ×1
+- Microsoft · ×1
+- Windows Vista · ×1
+- Windows Server 2008 · ×1
+- Google · ×1
+- YouTube · ×1
+- QUIC · ×1
+- Windows 11 · ×1
+- Windows Server 2025 · ×1
+- QoS · ×1
+- LTE · ×1
+- 5G · ×1
+- NYU · ×1
+- FreeBSD · ×1
+- Zeta-TCP · ×1
+- AIMD-FC · ×1
+- Bimodal Mechanism · ×1
+- Bimodal Congestion Avoidance and Control · ×1
+- Random Early Detection · ×1
+- Network-Assisted Congestion Control · ×1
+- Explicit Control Protocol · ×1
+- L4S · ×1
+- Congestion control · ×1
+- Development · ×1
+- Kurose · ×1
+- ISBN · ×1
+- "Host-to-host congestion control for TCP" · ×1
+- S2CID · ×1
+- Jacobson · ×1
+- Karels · ×1
+- "Congestion avoidance and control" · ×1
+- "Fast Retransmit/Fast Recovery" · ×1
+- TCP Congestion Control · ×1
+- Internet Engineering Task Force · ×1
+
+## text-editor · Name a text editor
+- FIGlet · ×1
+- Brief · ×1
+- Edit application · ×1
+- Red · ×1
+- CP/M 's line editor · ×1
+- Outliner · ×1
+- Comparison of text editors · ×1
+- List of HTML editors · ×1
+- List of integrated development environments · ×1
+- List of word processor programs · ×1
+- Name · ×1
+- Extensible Versatile Editor · ×1
+- Apache OpenOffice Writer · ×1
+- Arachnophilia · ×1
+- CodeWright · ×1
+- E Text Editor · ×1
+- Eddie · ×1
+- Epsilon · ×1
+- GoldED · ×1
+- HxD · ×1
+- iA Writer · ×1
+- Kedit · ×1
+- Kile · ×1
+- Lapis · ×1
+- Leo · ×1
+- LibreOffice Writer · ×1
+- Light Table · ×1
+- mcedit · ×1
+- Pe · ×1
+- PolyEdit · ×1
+- TED Notepad · ×1
+- Tex-Edit Plus · ×1
+- TeXnicCenter · ×1
+- TeXShop · ×1
+- The SemWare Editor · ×1
+- Ulysses · ×1
+- Visual Studio Code [ 27 ] · ×1
+- WinEdt · ×1
+- X11 Xedit · ×1
+- EDIX · ×1
+- EDITOR · ×1
+- ECCE · ×1
+- SETEDIT · ×1
+- BusyBox [ 33 ] · ×1
+- sed · ×1
+- Cocoa text system · ×1
+- Scintilla · ×1
+- Text Processing Utility · ×1
+- ClArtistic · ×1
+- OpenVMS · ×1
+- Unix-like · ×1
+- TPU · ×1
+- Lua · ×1
+- MIT · ×1
+- GPL-2.0-only · ×1
+- Rob Pike · ×1
+- Proprietary · ×1
+- Apache OpenOffice Suite · ×1
+- StarOffice · ×1
+- Apache-2.0 · ×1
+- Free software · ×1
+- HTML · ×1
+- CSS · ×1
+- JavaScript · ×1
+- Chromium · ×1
+- Node.js · ×1
+- Macintosh · ×1
+- System Software 6 · ×1
+- Chromium Embedded Framework · ×1
+- HTML editor · ×1
+- Freeware · ×1
+- IBM · ×1
+- OS/2 · ×1
+- BeOS · ×1
+- Linux · ×1
+- macOS · ×1
+- Unicode · ×1
+- lines · ×1
+- Qt · ×1
+- IDE · ×1
+- GTK · ×1
+- GNOME · ×1
+- Cubic IDE · ×1
+- Markdown · ×1
+- Java · ×1
+- GPL · ×1
+- KDE · ×1
+- LGPL · ×1
+- Rexx · ×1
+- TeX · ×1
+- LaTeX · ×1
+- MPL-1.1 · ×1
+- GPL-2.0 · ×1
+- LXDE · ×1
+- LibreOffice Suite · ×1
+- MPL-2.0 · ×1
+- Clojure · ×1
+- Python · ×1
+- GPL-3.0-only · ×1
+- Midnight Commander · ×1
+- Xfce · ×1
+- Microsoft Windows · ×1
+- MATE · ×1
+- HPND · ×1
+- Classic Mac OS · ×1
+- NeXTSTEP · ×1
+- GNUstep · ×1
+- BSD-3-Clause · ×1
+- Bare Bones Software · ×1
+- VM/CMS · ×1
+- Linux Mint · ×1
+- Unix · ×1
+- CP/M · ×1
+- MP/M · ×1
+- Concurrent CP/M · ×1
+- CP/M-86 · ×1
+- MP/M-86 · ×1
+- Concurrent CP/M-86 · ×1
+- Novell DOS 7 · ×1
+- OpenDOS 7.01 · ×1
+- Concurrent DOS · ×1
+- Concurrent DOS XM · ×1
+- Concurrent PC DOS · ×1
+- Concurrent DOS 386 · ×1
+- FlexOS 286 · ×1
+- FlexOS 386 · ×1
+- 86-DOS · ×1
+- MS-DOS · ×1
+- POSIX · ×1
+- BSD-4-Clause · ×1
+- CDDL · ×1
+- Emacs Lisp · ×1
+- S-Lang · ×1
+- WordStar · ×1
+- Public domain · ×1
+- Apache License 2.0 · ×1
+- BusyBox · ×1
+- DEC · ×1
+- ASCII · ×1
+- ANSI · ×1
+- ACiDDraw · ×1
+- TheDraw · ×1
+- DOS · ×1
+- PCBoard · ×1
+- PDP-11s · ×1
+- VMS · ×1
+- O26 · ×1
+- CDC 6000 series · ×1
+- Forth · ×1
+- STOIC · ×1
+
+## unix-command · Name a Unix command
+- glibc · ×1
+- findutils · ×1
+- binutils · ×1
+- chattr · ×1
+- fuser · ×1
+- type · ×1
+- umask · ×1
+- bg · ×1
+- crontab · ×1
+- fg · ×1
+- exit · ×1
+- tput · ×1
+- ex · ×1
+- troff · ×1
+- alias · ×1
+- unset · ×1
+- wait · ×1
+- make · ×1
+- strip · ×1
+- lp · ×1
+- removed · ×1
+- news · ×1
+- newspapers · ×1
+- books · ×1
+- scholar · ×1
+- software · ×1
+- shell · ×1
+- commands · ×1
+- temporary · ×1
+- hexadecimal · ×1
+- scheduling · ×1
+- inode · ×1
+- terminal · ×1
+- userid · ×1
+- util-linux · ×1
+- variants · ×1
+- command-line · ×1
+- utilities · ×1
+- List · ×1
+- batch · ×1
+- cc · ×1
+- cflow · ×1
+- cron · ×1
+- cxref · ×1
+- delta · ×1
+- fc · ×1
+- get · ×1
+- getopts · ×1
+- gettext · ×1
+- hash · ×1
+- jobs · ×1
+- mailx · ×1
+- msgfmt · ×1
+- ngettext · ×1
+- prs · ×1
+- rmdel · ×1
+- sact · ×1
+- sccs · ×1
+- ulimit · ×1
+- unalias · ×1
+- uncompress · ×1
+- unget · ×1
+- uucp · ×1
+- uudecode · ×1
+- uuencode · ×1
+- uustat · ×1
+- uux · ×1
+- val · ×1
+- xgettext · ×1
+- zcat · ×1
+- Unix · ×1
+- directory · ×1
+- types · ×1
+- language · ×1
+- library · ×1
+- Compile · ×1
+- checksum · ×1
+- status · ×1
+- dubious · ×1
+- discuss · ×1
+- hangups · ×1
+- expression · ×1
+- compiler · ×1
+- BE · ×1
+- CX · ×1
+- FD · ×1
+- FR · ×1
+- OB · ×1
+- SD · ×1
+- UP · ×1
+- XSI · ×1
+- UP,XSI · ×1
+- break · ×1
+- colon · ×1
+- continue · ×1
+- dot · ×1
+- eval · ×1
+- exec · ×1
+- export · ×1
+- readonly · ×1
+- return · ×1
+- set · ×1
+- shift · ×1
+- times · ×1
+- trap · ×1
+- admin · ×1
+- Actions · ×1
+- Grammar · ×1
+- c17 · ×1
+- Scroll · ×1
+- <newline> · ×1
+- <backslash> · ×1
+- Append · ×1
+- Change · ×1
+- Copy · ×1
+- Delete · ×1
+- Global · ×1
+- Insert · ×1
+- Map · ×1
+- Mark · ×1
+- Move · ×1
+- Next · ×1
+- Open · ×1
+- Print · ×1
+- Put · ×1
+- Quit · ×1
+- Recover · ×1
+- Rewind · ×1
+- Source · ×1
+- Suspend · ×1
+- Tag · ×1
+- Undo · ×1
+- Unmap · ×1
+- Version · ×1
+- Visual · ×1
+- Yank · ×1
+- Escape · ×1
+- Execute · ×1
+- autoindent · ×1
+- autoprint · ×1
+- autowrite · ×1
+- beautify · ×1
+- edcompatible · ×1
+- errorbells · ×1
+- exrc · ×1
+- ignorecase · ×1
+- magic · ×1
+- paragraphs · ×1
+- prompt · ×1
+- redraw · ×1

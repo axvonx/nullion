@@ -68,3 +68,24 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - spaghetti sort
   note: Sorting in O(n) with a fistful of uncooked spaghetti and a table.
+
+## Inbox
+- Sorting network (suggested: leak)
+- Proportion extend sort (suggested: race)
+- Cartesian tree sort (suggested: race)
+- Weak-heap sort (suggested: race)
+- Splaysort (suggested: leak)
+- Cascade merge sort (suggested: race)
+- Polyphase merge sort (suggested: leak)
+- American flag sort (suggested: race)
+- Interpolation sort (suggested: leak)
+- Flashsort (suggested: race)
+- Spreadsort (suggested: race)
+- In-place merge sort (suggested: leak)
+- Fluxsort (suggested: race)
+- Crumsort (suggested: race)
+- LSD radix sort (suggested: npe)
+- MSD radix sort (suggested: npe)
+- Binary insertion sort (suggested: leak)
+- std::sort | C++ sort (suggested: npe)
+- External sorting (suggested: leak)

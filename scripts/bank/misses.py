@@ -182,8 +182,16 @@ def main() -> None:
     log = src.with_suffix(".llm.log")
     report = [f"# Missed-guess triage: {src.name} ({datetime.date.today().isoformat()})", ""]
     added = 0
+    failed: list[str] = []
     for cid, c in cats.items():
-        lines, n, _ = triage(cid, c["prompt"], c["guesses"], no_llm, log)
+        # One category's bad model reply must not cost the others their triage: it is recorded, the rest run,
+        # and the run ends non-zero listing every failure (its guesses stay untriaged; rerun to retry them).
+        try:
+            lines, n, _ = triage(cid, c["prompt"], c["guesses"], no_llm, log)
+        except llm.LLMError as e:
+            failed.append(f"{cid}: {e}")
+            report += [f"## {cid} · {c['prompt']}", "", f"FAILED, nothing added: {e}", ""]
+            continue
         report += [f"## {cid} · {c['prompt']}", "", *lines, ""]
         added += n
     out = src.with_suffix(".triage.md")
@@ -191,6 +199,8 @@ def main() -> None:
     if added:
         bank_index()
     print(f"{added} candidates added to Inboxes; report: {out.relative_to(REPO) if out.is_relative_to(REPO) else out}")
+    if failed:
+        raise SystemExit(f"{len(failed)} categories FAILED (rerun to retry):\n" + "\n".join(failed))
 
 
 if __name__ == "__main__":

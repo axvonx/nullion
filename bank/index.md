@@ -6,39 +6,39 @@
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
-| 3d-model-file-format | Name a 3D model file format | data-graphics-algorithms | approved | 60 | 58 | 0 |
+| 3d-model-file-format | Name a 3D model file format | data-graphics-algorithms | approved | 60 | 58 | 17 |
 | approximate-nearest-neighbor-index | Name an approximate nearest neighbor index | data-graphics-algorithms | draft | 61 | 60 | 0 |
-| clustering-algorithm | Name a clustering algorithm | data-graphics-algorithms | approved | 52 | 50 | 0 |
+| clustering-algorithm | Name a clustering algorithm | data-graphics-algorithms | approved | 52 | 50 | 6 |
 | collision-detection-algorithm | Name a collision detection algorithm | data-graphics-algorithms | draft | 46 | 45 | 3 |
 | color-space | Name a color space | data-graphics-algorithms | draft | 73 | 71 | 1 |
 | column-encoding-scheme | Name a column encoding scheme | data-graphics-algorithms | draft | 51 | 50 | 0 |
 | combinatorial-optimization-heuristic | Name a combinatorial optimization heuristic | data-graphics-algorithms | draft | 82 | 81 | 0 |
-| complexity-class | Name a complexity class | data-graphics-algorithms | approved | 102 | 98 | 0 |
+| complexity-class | Name a complexity class | data-graphics-algorithms | approved | 102 | 98 | 79 |
 | computational-geometry-algorithm | Name a computational geometry algorithm | data-graphics-algorithms | draft | 78 | 76 | 0 |
 | computational-model | Name a computational model | data-graphics-algorithms | draft | 185 | 183 | 0 |
 | concurrency-control-protocol | Name a concurrency control protocol | data-graphics-algorithms | draft | 61 | 60 | 1 |
 | conflict-free-replicated-data-type | Name a conflict-free replicated data type | data-graphics-algorithms | draft | 32 | 31 | 1 |
 | consensus-protocol | Name a consensus protocol | data-graphics-algorithms | draft | 68 | 67 | 0 |
 | cryptographic-hardness-assumption | Name a cryptographic hardness assumption | data-graphics-algorithms | draft | 62 | 61 | 0 |
-| data-structure | Name a data structure | data-graphics-algorithms | approved | 181 | 2 | 0 |
-| database | Name a database | data-graphics-algorithms | approved | 84 | 79 | 0 |
+| data-structure | Name a data structure | data-graphics-algorithms | approved | 181 | 2 | 91 |
+| database | Name a database | data-graphics-algorithms | approved | 84 | 79 | 59 |
 | distributed-hash-table | Name a distributed hash table | data-graphics-algorithms | draft | 59 | 58 | 1 |
 | dynamic-programming-problem | Name a dynamic programming problem | data-graphics-algorithms | draft | 60 | 59 | 2 |
 | fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | draft | 57 | 56 | 0 |
 | game-ai-technique | Name a game AI technique | data-graphics-algorithms | draft | 87 | 85 | 0 |
-| game-engine | Name a game engine | data-graphics-algorithms | approved | 64 | 60 | 0 |
-| gradient-based-optimizer | Name a gradient-based optimizer | data-graphics-algorithms | approved | 58 | 56 | 0 |
-| graph-algorithm | Name a graph algorithm | data-graphics-algorithms | approved | 56 | 54 | 0 |
+| game-engine | Name a game engine | data-graphics-algorithms | approved | 64 | 60 | 95 |
+| gradient-based-optimizer | Name a gradient-based optimizer | data-graphics-algorithms | approved | 58 | 56 | 6 |
+| graph-algorithm | Name a graph algorithm | data-graphics-algorithms | approved | 56 | 54 | 7 |
 | graphics-api | Name a graphics API | data-graphics-algorithms | draft | 32 | 30 | 1 |
 | image-filter | Name an image filter | data-graphics-algorithms | draft | 65 | 64 | 0 |
 | join-algorithm | Name a join algorithm | data-graphics-algorithms | draft | 53 | 52 | 3 |
-| lossless-compression-algorithm | Name a lossless compression algorithm | data-graphics-algorithms | approved | 49 | 47 | 0 |
-| map-projection | Name a map projection | data-graphics-algorithms | approved | 126 | 124 | 0 |
+| lossless-compression-algorithm | Name a lossless compression algorithm | data-graphics-algorithms | approved | 49 | 47 | 32 |
+| map-projection | Name a map projection | data-graphics-algorithms | approved | 126 | 124 | 62 |
 | matrix-factorization | Name a matrix factorization | data-graphics-algorithms | draft | 54 | 53 | 10 |
 | mcmc-sampling-algorithm | Name an MCMC sampling algorithm | data-graphics-algorithms | draft | 66 | 65 | 0 |
 | mesh-simplification-algorithm | Name a mesh simplification algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | multiplication-algorithm | Name a multiplication algorithm | data-graphics-algorithms | draft | 61 | 59 | 1 |
-| non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 75 | 73 | 0 |
+| non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 75 | 73 | 36 |
 | numerical-quadrature-rule | Name a numerical quadrature rule | data-graphics-algorithms | draft | 64 | 63 | 0 |
 | numerical-root-finding-method | Name a numerical root-finding method | data-graphics-algorithms | draft | 57 | 56 | 5 |
 | ode-solver | Name an ODE solver | data-graphics-algorithms | draft | 73 | 72 | 0 |
@@ -49,9 +49,9 @@
 | pseudorandom-number-generator | Name a pseudorandom number generator | data-graphics-algorithms | draft | 76 | 74 | 0 |
 | quantum-algorithm | Name a quantum algorithm | data-graphics-algorithms | draft | 60 | 59 | 1 |
 | query-optimization-technique | Name a query optimization technique | data-graphics-algorithms | draft | 0 | 0 | 7 |
-| serialization-format | Name a data serialization format | data-graphics-algorithms | approved | 31 | 27 | 0 |
+| serialization-format | Name a data serialization format | data-graphics-algorithms | approved | 31 | 27 | 23 |
 | shading-technique | Name a shading technique | data-graphics-algorithms | approved | 81 | 61 | 0 |
-| sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 51 | 30 | 0 |
+| sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 51 | 30 | 19 |
 | storage-engine | Name a storage engine | data-graphics-algorithms | draft | 64 | 62 | 1 |
 | stream-processing-system | Name a stream processing system | data-graphics-algorithms | draft | 63 | 62 | 0 |
 | string-matching-algorithm | Name a string matching algorithm | data-graphics-algorithms | draft | 59 | 58 | 1 |
@@ -68,10 +68,10 @@
 | bootloader | Name a bootloader | hardware-security-history | draft | 62 | 60 | 0 |
 | bus-standard | Name a computer bus or peripheral interface standard | hardware-security-history | draft | 83 | 81 | 0 |
 | computing-benchmark | Name a computing benchmark | hardware-security-history | draft | 159 | 157 | 7 |
-| cpu-side-channel-attack | Name a CPU side-channel attack | hardware-security-history | approved | 59 | 57 | 0 |
+| cpu-side-channel-attack | Name a CPU side-channel attack | hardware-security-history | approved | 59 | 57 | 14 |
 | cpu-socket | Name a CPU socket | hardware-security-history | draft | 77 | 76 | 3 |
 | cryptographic-attack | Name a cryptographic attack | hardware-security-history | draft | 102 | 100 | 1 |
-| cryptographic-hash-function | Name a cryptographic hash function | hardware-security-history | approved | 53 | 51 | 0 |
+| cryptographic-hash-function | Name a cryptographic hash function | hardware-security-history | approved | 53 | 51 | 37 |
 | dec-computer | Name a Digital Equipment Corporation computer | hardware-security-history | draft | 58 | 56 | 0 |
 | defunct-computer-company | Name a computer hardware company that no longer exists | hardware-security-history | draft | 521 | 520 | 13 |
 | disassembler | Name a disassembler or decompiler | hardware-security-history | draft | 61 | 60 | 0 |
@@ -82,10 +82,10 @@
 | fuzzer | Name a fuzzer | hardware-security-history | draft | 77 | 76 | 0 |
 | gpu-microarchitecture | Name a GPU microarchitecture | hardware-security-history | draft | 72 | 70 | 0 |
 | hardware-description-language | Name a hardware description language | hardware-security-history | draft | 58 | 57 | 4 |
-| historical-cipher | Name a historical cipher | hardware-security-history | approved | 37 | 33 | 0 |
+| historical-cipher | Name a historical cipher | hardware-security-history | approved | 37 | 33 | 16 |
 | home-computer-1980s | Name a home computer from the 1980s | hardware-security-history | draft | 69 | 67 | 0 |
 | hypervisor | Name a hypervisor | hardware-security-history | draft | 61 | 60 | 0 |
-| instruction-set-architecture | Name an instruction set architecture | hardware-security-history | approved | 61 | 59 | 0 |
+| instruction-set-architecture | Name an instruction set architecture | hardware-security-history | approved | 61 | 59 | 95 |
 | intel-microarchitecture | Name an Intel microarchitecture | hardware-security-history | draft | 65 | 64 | 0 |
 | interconnect-topology | Name an interconnect topology | hardware-security-history | retired | 28 | 24 | 42 |
 | key-derivation-function | Name a key derivation function | hardware-security-history | draft | 0 | 0 | 7 |
@@ -94,11 +94,11 @@
 | memory-technology | Name a computer memory technology | hardware-security-history | draft | 42 | 38 | 5 |
 | microprocessor | Name a microprocessor | hardware-security-history | draft | 92 | 91 | 0 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | draft | 65 | 64 | 0 |
-| post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 46 | 44 | 0 |
+| post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 46 | 44 | 16 |
 | public-key-encryption-scheme | Name a public-key encryption scheme | hardware-security-history | draft | 0 | 0 | 7 |
 | riscv-extension | Name a RISC-V extension | hardware-security-history | approved | 86 | 84 | 0 |
 | simd-extension | Name a SIMD extension | hardware-security-history | draft | 73 | 71 | 0 |
-| stream-cipher | Name a stream cipher | hardware-security-history | approved | 56 | 54 | 0 |
+| stream-cipher | Name a stream cipher | hardware-security-history | approved | 56 | 54 | 50 |
 | supercomputer-pre-2000 | Name a supercomputer built before 2000 | hardware-security-history | draft | 87 | 85 | 0 |
 | tpm2-command | Name a TPM 2.0 command | hardware-security-history | draft | 0 | 0 | 7 |
 | turing-award-winner | Name a Turing Award winner | hardware-security-history | draft | 81 | 80 | 0 |
@@ -116,8 +116,8 @@
 | ci-service | Name a continuous integration service | languages-tools | draft | 61 | 60 | 1 |
 | code-formatter | Name a code formatter | languages-tools | draft | 142 | 141 | 10 |
 | code-smell | Name a code smell | languages-tools | draft | 91 | 89 | 20 |
-| compiler | Name a compiler | languages-tools | approved | 70 | 65 | 0 |
-| compiler-optimization | Name a compiler optimization | languages-tools | approved | 90 | 88 | 0 |
+| compiler | Name a compiler | languages-tools | approved | 70 | 65 | 119 |
+| compiler-optimization | Name a compiler optimization | languages-tools | approved | 90 | 88 | 14 |
 | css-framework | Name a CSS framework | languages-tools | draft | 67 | 66 | 3 |
 | debugger | Name a debugger | languages-tools | draft | 84 | 82 | 0 |
 | dependency-injection-framework | Name a dependency injection framework | languages-tools | draft | 150 | 149 | 0 |
@@ -128,7 +128,7 @@
 | frontend-ui-library | Name a front-end UI library | languages-tools | draft | 78 | 77 | 0 |
 | garbage-collection-algorithm | Name a garbage collection algorithm | languages-tools | approved | 48 | 46 | 0 |
 | git-hosting-service | Name a git hosting service | languages-tools | draft | 58 | 56 | 1 |
-| git-subcommand | Name a git subcommand | languages-tools | approved | 161 | 159 | 0 |
+| git-subcommand | Name a git subcommand | languages-tools | approved | 161 | 159 | 1 |
 | ide | Name an IDE | languages-tools | draft | 70 | 69 | 0 |
 | javascript-engine | Name a JavaScript engine | languages-tools | draft | 44 | 43 | 0 |
 | language-feature | Name a programming language feature | languages-tools | draft | 54 | 52 | 4 |
@@ -138,12 +138,12 @@
 | package-manager | Name a package manager | languages-tools | draft | 68 | 66 | 1 |
 | parser-generator | Name a parser generator | languages-tools | draft | 62 | 60 | 5 |
 | profiler | Name a profiler | languages-tools | draft | 78 | 77 | 0 |
-| programming-language | Name a programming language | languages-tools | approved | 1875 | 1854 | 0 |
+| programming-language | Name a programming language | languages-tools | approved | 1875 | 1854 | 73 |
 | programming-paradigm | Name a programming paradigm | languages-tools | draft | 83 | 81 | 0 |
-| python-stdlib-module | Name a Python standard library module | languages-tools | approved | 267 | 265 | 0 |
+| python-stdlib-module | Name a Python standard library module | languages-tools | approved | 267 | 265 | 54 |
 | refactoring | Name a refactoring | languages-tools | draft | 71 | 69 | 8 |
 | rust-crate | Name a Rust crate | languages-tools | draft | 876 | 874 | 3 |
-| software-license | Name a software license | languages-tools | approved | 432 | 430 | 0 |
+| software-license | Name a software license | languages-tools | approved | 432 | 430 | 117 |
 | software-metric | Name a software metric | languages-tools | draft | 75 | 74 | 0 |
 | state-management-library | Name a state management library | languages-tools | draft | 61 | 60 | 1 |
 | static-analysis-tool | Name a static analysis tool | languages-tools | draft | 112 | 111 | 1 |
@@ -152,7 +152,7 @@
 | terminal-emulator | Name a terminal emulator | languages-tools | draft | 77 | 75 | 0 |
 | test-framework | Name a test framework | languages-tools | draft | 79 | 78 | 0 |
 | testing-technique | Name a software testing technique | languages-tools | draft | 110 | 109 | 1 |
-| text-editor | Name a text editor | languages-tools | approved | 150 | 147 | 0 |
+| text-editor | Name a text editor | languages-tools | approved | 150 | 147 | 20 |
 | version-control-system | Name a version control system | languages-tools | draft | 57 | 55 | 0 |
 | vim-plugin | Name a Vim plugin | languages-tools | draft | 0 | 0 | 7 |
 | web-framework | Name a web framework | languages-tools | draft | 126 | 125 | 4 |
@@ -161,11 +161,11 @@
 | cache-replacement-policy | Name a cache replacement policy | os-systems | draft | 60 | 59 | 0 |
 | cpu-scheduling-algorithm | Name a CPU scheduling algorithm | os-systems | retired | 0 | 0 | 7 |
 | dhcp-option | Name a DHCP option | os-systems | draft | 0 | 0 | 7 |
-| dns-record-type | Name a DNS record type | os-systems | approved | 68 | 64 | 0 |
+| dns-record-type | Name a DNS record type | os-systems | approved | 68 | 64 | 28 |
 | eap-method | Name an EAP method | os-systems | draft | 0 | 0 | 7 |
 | elf-section | Name an ELF section | os-systems | draft | 72 | 71 | 0 |
 | erasure-code | Name an erasure code | os-systems | draft | 0 | 0 | 7 |
-| filesystem | Name a filesystem | os-systems | approved | 101 | 99 | 0 |
+| filesystem | Name a filesystem | os-systems | approved | 101 | 99 | 64 |
 | http-status-code | Name an HTTP status code | os-systems | approved | 62 | 60 | 0 |
 | ieee-802-standard | Name an IEEE 802 standard | os-systems | draft | 105 | 103 | 0 |
 | kubernetes-resource-kind | Name a Kubernetes resource kind | os-systems | approved | 67 | 65 | 0 |
@@ -179,23 +179,23 @@
 | linux-network-interface-type | Name a Linux network interface type | os-systems | draft | 68 | 66 | 0 |
 | linux-perf-event | Name a Linux perf event | os-systems | draft | 62 | 61 | 0 |
 | linux-sysctl-key | Name a Linux sysctl key | os-systems | draft | 80 | 78 | 0 |
-| linux-system-call | Name a Linux system call | os-systems | approved | 440 | 438 | 0 |
+| linux-system-call | Name a Linux system call | os-systems | approved | 440 | 438 | 71 |
 | linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 207 | 195 | 3 |
 | lock | Name a type of lock | os-systems | approved | 108 | 1 | 0 |
 | macho-load-command | Name a Mach-O load command | os-systems | draft | 0 | 0 | 7 |
 | memory-allocator | Name a memory allocator | os-systems | approved | 54 | 52 | 0 |
 | memory-consistency-model | Name a memory consistency model | os-systems | draft | 61 | 60 | 0 |
 | monitoring-system | Name a monitoring system | os-systems | draft | 67 | 66 | 0 |
-| network-protocol | Name a network protocol | os-systems | approved | 156 | 152 | 0 |
+| network-protocol | Name a network protocol | os-systems | approved | 156 | 152 | 95 |
 | nvme-command | Name an NVMe command | os-systems | draft | 0 | 0 | 7 |
-| operating-system | Name an operating system | os-systems | approved | 2260 | 2239 | 0 |
+| operating-system | Name an operating system | os-systems | approved | 2260 | 2239 | 33 |
 | routing-protocol | Name a routing protocol | os-systems | draft | 76 | 74 | 1 |
 | scheduling-algorithm | Name a scheduling algorithm | os-systems | draft | 100 | 98 | 33 |
 | socket-address-family | Name a socket address family | os-systems | draft | 61 | 60 | 0 |
 | systemd-directive | Name a systemd unit directive | os-systems | draft | 312 | 311 | 200 |
 | tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 31 | 29 | 0 |
 | tls-extension | Name a TLS extension | os-systems | draft | 0 | 0 | 7 |
-| unix-command | Name a Unix command | os-systems | approved | 419 | 417 | 0 |
+| unix-command | Name a Unix command | os-systems | approved | 419 | 417 | 46 |
 | unix-daemon | Name a Unix daemon | os-systems | approved | 1208 | 1204 | 0 |
 | unix-shell | Name a Unix shell | os-systems | draft | 41 | 39 | 12 |
 | unix-signal | Name a Unix signal | os-systems | draft | 56 | 54 | 2 |

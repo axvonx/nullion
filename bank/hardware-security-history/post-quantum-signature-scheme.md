@@ -61,3 +61,21 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 ## Bit Flip
 - SQIsign
   note: Short Quaternion and Isogeny Signature — tiny signatures built from supersingular elliptic curves.
+
+## Inbox
+- DRS (suggested: race)
+- RaCoSS (suggested: heisenbug)
+- RankSign (suggested: race)
+- Giophantus (suggested: heisenbug)
+- DualModeMS (suggested: heisenbug)
+- Gui (suggested: race)
+- HiMQ-3 (suggested: heisenbug)
+- WalnutDSA (suggested: heisenbug)
+- HAETAE | HAETAE [ 73 ] (suggested: heisenbug)
+- MIRA | MIRA [ 84 ] (suggested: heisenbug)
+- TUOV | TUOV [ 97 ] (suggested: heisenbug)
+- SPHINCS-α | SPHINCS-alpha (suggested: heisenbug)
+- Xifrat1-Sign.I (suggested: heisenbug)
+- NTRUSign (suggested: race)
+- HFE (suggested: heisenbug)
+- Lamport (suggested: leak)

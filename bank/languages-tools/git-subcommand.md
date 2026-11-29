@@ -178,3 +178,6 @@ id: git-subcommand · domain: languages-tools · status: approved
 ## Bit Flip
 - stripspace | git-stripspace
   note: Normalizes whitespace and strips comment lines from commit messages and patches.
+
+## Inbox
+- scalar (suggested: race)

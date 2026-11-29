@@ -107,3 +107,19 @@ id: compiler-optimization · domain: languages-tools · status: approved
 ## Bit Flip
 - DFA jump threading
   note: Uses a finite automaton over control-flow paths to thread redundant conditional branches.
+
+## Inbox
+- Local value numbering (suggested: race)
+- Automatic parallelization (suggested: leak)
+- Automatic vectorization (suggested: npe)
+- Loop inversion (suggested: leak)
+- Loop nest optimization (suggested: race)
+- Software pipelining (suggested: race)
+- Induction variable recognition and elimination (suggested: heisenbug)
+- Bounds-checking elimination (suggested: race)
+- Partial evaluation (suggested: race)
+- Superoptimization (suggested: leak)
+- Constant folding and propagation (suggested: off-by-one)
+- Chaitin's algorithm (suggested: leak)
+- Partial redundancy elimination (suggested: leak)
+- Induction variable elimination | Induction variable (suggested: leak)

@@ -1,0 +1,4577 @@
+# Missed-guess triage: 2026-11-29-authority-gaps.md (2026-11-29)
+
+## 3d-model-file-format · Name a 3D model file format
+
+- BIP (×1): **in the Inbox only: still rejected in play until promoted**
+- F3D (×1): **in the Inbox only: still rejected in play until promoted**
+- MTL (×1): **in the Inbox only: still rejected in play until promoted**
+- POV (×1): **in the Inbox only: still rejected in play until promoted**
+- DRC (×1): **in the Inbox only: still rejected in play until promoted**
+- E57 (×1): **in the Inbox only: still rejected in play until promoted**
+- JT (×1): **in the Inbox only: still rejected in play until promoted**
+- IPT (×1): **in the Inbox only: still rejected in play until promoted**
+- PRC (×1): **in the Inbox only: still rejected in play until promoted**
+- RVM (×1): **in the Inbox only: still rejected in play until promoted**
+- U3D (×1): **in the Inbox only: still rejected in play until promoted**
+- GTS (×1): **in the Inbox only: still rejected in play until promoted**
+- VDA (×1): **in the Inbox only: still rejected in play until promoted**
+- ACIS (×1): **in the Inbox only: still rejected in play until promoted**
+- Autodesk Design Web Format (×1): **in the Inbox only: still rejected in play until promoted**
+- BHV (×1): the model's name 'BVH' is already in the bank: Typo of BVH (Biovision Hierarchy), a real motion-capture animation format.
+- AC (×1): the model's name 'AC3D' is already in the bank: AC3D's .ac format is a real 3D model format, though the guess is only an abbreviation.
+- DBM (×1): not an answer: DBM is a key-value database library, not a 3D model format.
+- MP (×1): not an answer: Not a recognised 3D model format.
+- 3D2 (×1): not an answer: Not a recognised 3D model format.
+- All Files (×1): not an answer: A generic file-dialog filter, not a format.
+- Skip To Main Content (×1): not an answer: A web accessibility link label, not a format.
+- Advanced settings (×1): not an answer: A UI menu label, not a format.
+- Rhino 3D Models (×1): **to the Inbox** as Rhinoceros 3DM (leak): The .3dm format is Rhino's native 3D geometry file format.
+- Rhino 3D Models Backup (×1): not an answer: A backup copy of the .3dm format, not a distinct format.
+- Rhino Worksession (×1): not an answer: Unsure whether this is a distinct named format.
+- Adobe Illustrator (×1): not an answer: AI is a 2D vector graphics format, not a 3D model format.
+- AutoCAD Drawing (×1): the model's name 'DWG' is already in the bank: DWG is AutoCAD's native format and stores 3D geometry.
+- AutoCAD Drawing Exchange (×1): the model's name 'DXF' is already in the bank: DXF is AutoCAD's exchange format and can store 3D geometry.
+- Encapsulated PostScript (×1): not an answer: EPS is a 2D vector format.
+- GHS Geometry (×1): not an answer: Unsure whether this is a recognised named format.
+- Geomview OFF (×1): **to the Inbox** as OFF (Object File Format) (leak): The OFF format from Geomview stores polygonal 3D geometry.
+- Portable Document Format (×1): not an answer: PDF is a document format, not a 3D model format.
+- Raw Triangles (×1): not an answer: A generic description, not a named format.
+- Scalable Vector Graphics (×1): not an answer: SVG is a 2D vector graphics format.
+- WAMIT (×1): not an answer: WAMIT is hydrodynamics software, not a 3D model format.
+- Rhino 2~8 3D Models (×1): the model's name 'Rhinoceros 3DM' is **in the Inbox only: still rejected in play**: Garbled entry for the .3dm format, which spans Rhino versions 2 to 8.
+- Enhanced Metafile (×1): not an answer: EMF is a 2D vector graphics format.
+- GHS Part Maker (×1): not an answer: Unsure whether this is a recognised named format.
+- Google Earth (×1): not an answer: Google Earth is a program; its KMZ/KML files are not a 3D model format.
+- Moray UDO (×1): not an answer: Moray is a ray tracer/modeller, and I can't confirm UDO as a named 3D geometry format.
+- Object Properties (×1): not an answer: It is a software UI panel or concept, not a file format.
+- Windows Metafile (×1): not an answer: WMF is a 2D vector graphics format, not a 3D model format.
+- XAML (×1): not an answer: XAML is a markup language for user interfaces, not a 3D geometry or scene format.
+- Okino (×1): not an answer: Okino is a software company (PolyTrans), not a file format.
+- GITF (×1): the model's name 'glTF' is already in the bank: GITF is a misspelling of glTF, a widely used 3D model and scene format.
+- talk (×1): not an answer: It is not a file format of any kind.
+
+## block-cipher · Name a block cipher
+
+- 1.2. Requirements Language (×1): not an answer: This is an RFC section heading for requirements language, not a cipher.
+- 2.2.1. Exhaustive Search (×1): not an answer: This is a cryptanalysis technique, not a named cipher.
+- 2.2.2. Attacks on reduced-round versions (×1): not an answer: This is a section heading about attacks, not a named cipher.
+- 2.2.3. Indistinguishability and the birthday bound (×1): not an answer: This is a security-concept heading, not a named cipher.
+- 4. 128-bit Block Ciphers (×1): not an answer: This is a generic section heading, not a specific named cipher.
+- 4.1. ARIA (×1): the model's name 'ARIA' is already in the bank: ARIA is a 128-bit block cipher standardized as a Korean national standard and in RFC 5794.
+- 4.2. CLEFIA (×1): the model's name 'CLEFIA' is already in the bank: CLEFIA is a 128-bit block cipher designed by Sony and standardized in ISO/IEC 29192.
+- 4.3. SMS4 (×1): the model's name 'SM4' is already in the bank: SM4, originally named SMS4, is a Chinese 128-bit block cipher standardized in GB/T 32907.
+- 4.4. SEED (×1): the model's name 'SEED' is already in the bank: SEED is a 128-bit block cipher developed in Korea and published as RFC 4269.
+- 4.6. CAST-256 (×1): the model's name 'CAST-256' is already in the bank: CAST-256 is a 128-bit block cipher published as RFC 2612 and an AES candidate.
+- 4.7. Advanced Encryption Standard (×1): the model's name 'AES' is already in the bank: AES is the standardized 128-bit block cipher from NIST FIPS 197.
+- 5.1. MISTY1 (×1): the model's name 'MISTY1' is already in the bank: MISTY1 is a 64-bit block cipher designed by Mitsuru Matsui and published in 1997.
+- 5.2. SKIPJACK (×1): the model's name 'SKIPJACK' is already in the bank: SKIPJACK is an NSA 64-bit block cipher used in the Clipper chip and declassified in 1998.
+- 5.3. RC2 (×1): the model's name 'RC2' is already in the bank: RC2 is a 64-bit block cipher designed by Ron Rivest and published as RFC 2268.
+- 5.4. CAST-128 (×1): the model's name 'CAST-128' is already in the bank: CAST-128 is a 64-bit block cipher published as RFC 2144.
+- 5.5. BLOWFISH (×1): the model's name 'Blowfish' is already in the bank: Blowfish is a 64-bit block cipher designed by Bruce Schneier and published in 1993.
+- 5.6. International Data Encryption Algorithm (×1): the model's name 'IDEA' is already in the bank: IDEA is a 64-bit block cipher designed by Lai and Massey and published in 1991.
+- 5.8. Triple Data Encryption Standard (×1): the model's name 'Triple DES' is already in the bank: Triple DES (TDEA) is a standardized block cipher applying DES three times, specified in NIST SP 800-67.
+- 5.9. Data Encryption Standard (×1): the model's name 'DES' is already in the bank: DES is the standardized 64-bit block cipher from FIPS 46, the classic symmetric cipher.
+- 6.3. RC4 (×1): not an answer: RC4 is a stream cipher, not a block cipher.
+- 9. Security Considerations (×1): not an answer: This is a generic section heading, not a cipher.
+- 10.1. Normative References (×1): not an answer: This is a document section heading, not a cipher.
+- 10.2. Informative References (×1): not an answer: This is a document section heading, not a cipher.
+- Internet Research Task Force (×1): not an answer: This is an organization, not a cipher.
+- Internet-Draft (×1): not an answer: This is a document type, not a cipher.
+- Expires (×1): not an answer: An HTTP header, not a cipher.
+- Abstract (×1): not an answer: A document section heading, not a cipher.
+- Introduction (×1): not an answer: A document section heading, not a cipher.
+- Background (×1): not an answer: A document section heading, not a cipher.
+- Attacks on reduced-round versions (×1): not an answer: A cryptanalysis topic, not a cipher.
+- Indistinguishability and the birthday bound (×1): not an answer: A security-proof topic, not a cipher.
+- Guidance (×1): not an answer: A generic term, not a cipher.
+- Triple Data Encryption Standard (×1): the model's name 'Triple DES' is already in the bank: Standardized block cipher (TDEA) built by applying DES three times.
+- Kcipher-2 (×1): not an answer: A stream cipher, not a block cipher.
+- Rabbit (×1): not an answer: A stream cipher, not a block cipher.
+- RC4 (×1): not an answer: A stream cipher, not a block cipher.
+- RFC 2119 (×1): not an answer: A document defining requirement keywords, not a cipher.
+- Bradner (×1): not an answer: The author of RFC 2119, not a cipher.
+- Internet Security Glossary (×1): not an answer: An RFC glossary document, not a cipher.
+- A Description of KCipher-2 Encryption Algorithm (×1): not an answer: Describes KCipher-2, which is a stream cipher.
+- A Description of the ARIA Encryption Algorithm (×1): the model's name 'ARIA' is already in the bank: Korean standardized 128-bit block cipher (RFC 5794).
+- The 128-Bit Blockcipher CLEFIA (×1): the model's name 'CLEFIA' is already in the bank: Published 128-bit block cipher from Sony, standardized in ISO/IEC 29192-2.
+- The SEED Encryption Algorithm (×1): the model's name 'SEED' is already in the bank: Korean standardized 128-bit block cipher (RFC 4269).
+- A Description of the Camellia Encryption Algorithm (×1): the model's name 'Camellia' is already in the bank: NTT/Mitsubishi 128-bit block cipher standardized by ISO and IETF (RFC 3713).
+- Adams (×1): not an answer: A surname with no cipher named for it, so unsure.
+- The CAST-256 Encryption Algorithm (×1): the model's name 'CAST-256' is already in the bank: Published 128-bit block cipher (RFC 2612), an AES candidate.
+- A Description of the MISTY1 Encryption Algorithm (×1): the model's name 'MISTY1' is already in the bank: Published 64-bit block cipher from Mitsubishi (RFC 2994).
+- Rivest (×1): not an answer: A surname of Ronald Rivest, not a cipher.
+- A Description of the RC2 (×1): the model's name 'RC2' is already in the bank: Published 64-bit block cipher by Rivest (RFC 2268).
+- The CAST-128 Encryption Algorithm (×1): the model's name 'CAST-128' is already in the bank: Published 64-bit block cipher (RFC 2144).
+
+## clustering-algorithm · Name a clustering algorithm
+
+- LDA (×1): **in the Inbox only: still rejected in play until promoted**
+- NMF (×1): **in the Inbox only: still rejected in play until promoted**
+- Consensus clustering (×1): **in the Inbox only: still rejected in play until promoted**
+- HCS clustering (×1): **in the Inbox only: still rejected in play until promoted**
+- Sequence clustering (×1): **in the Inbox only: still rejected in play until promoted**
+- Latent class analysis (×1): **in the Inbox only: still rejected in play until promoted**
+- Association rules (×1): not an answer: Association rule mining finds co-occurrence patterns, not clusters of similar points.
+- Supervised learning (×1): not an answer: A learning paradigm that uses labeled data, the opposite of what the prompt asks for.
+- Unsupervised learning (×1): not an answer: A broad paradigm covering clustering, not a specific named clustering algorithm.
+- Reinforcement learning (×1): not an answer: A paradigm based on rewards and actions, not grouping data by similarity.
+- Transfer learning (×1): not an answer: A technique for reusing knowledge across tasks, not a clustering method.
+- Meta-learning (×1): not an answer: A approach for learning to learn, not a clustering algorithm.
+- Multimodal learning (×1): not an answer: A paradigm for combining data modalities, not a clustering algorithm.
+- Feature learning (×1): not an answer: A general term for learning representations, not a named clustering algorithm.
+- Few-shot learning (×1): not an answer: A setting for learning from few labeled examples, not clustering.
+- Zero-shot learning (×1): not an answer: A setting for predicting unseen classes, not clustering.
+- Online learning (×1): not an answer: A training regime that processes data sequentially, not a clustering algorithm.
+- Batch learning (×1): not an answer: A training regime using the full dataset at once, not a clustering algorithm.
+- Curriculum learning (×1): not an answer: A training strategy ordering examples by difficulty, not clustering.
+- Rule-based learning (×1): not an answer: A family of approaches learning explicit rules, not a named clustering algorithm.
+- Ontology learning (×1): not an answer: Building knowledge structures from text, not clustering data points.
+- Neuro-symbolic AI (×1): not an answer: A hybrid AI paradigm, not a clustering algorithm.
+- Classification (×1): not an answer: A supervised task of assigning labels, the opposite of unlabeled grouping.
+- Generative modeling (×1): not an answer: A broad modeling approach for generating data, not a clustering algorithm.
+- Regression (×1): not an answer: A supervised task predicting continuous values, not clustering.
+- Clustering (×1): not an answer: The general task name, not a specific named algorithm.
+- Density estimation (×1): not an answer: A task of estimating probability distributions, not a named clustering algorithm.
+- Anomaly detection (×1): not an answer: A task of finding outliers, not a named clustering algorithm.
+- Data cleaning (×1): not an answer: A preprocessing task for fixing data errors, not clustering.
+- Semantic analysis (×1): not an answer: A general NLP task for meaning extraction, not a clustering algorithm.
+- Structured prediction (×1): not an answer: A family of supervised methods predicting structured outputs, not clustering.
+- Feature engineering (×1): not an answer: A general data-preparation practice, not a named algorithm.
+- Learning to rank (×1): not an answer: A supervised ranking task, not a clustering method.
+- Grammar induction (×1): not an answer: Learning formal grammars from examples, not grouping data by similarity.
+- Apprenticeship learning (×1): not an answer: An inverse reinforcement learning setting, not clustering.
+- Decision trees (×1): not an answer: A supervised classification and regression model, not clustering.
+- Ensembles Bagging (×1): not an answer: A supervised ensemble technique, not clustering.
+- Boosting (×1): not an answer: A supervised ensemble technique, not clustering.
+- Random forest (×1): not an answer: A supervised ensemble classifier, not clustering.
+- Linear regression (×1): not an answer: A supervised regression method, not clustering.
+- Naive Bayes (×1): not an answer: A supervised probabilistic classifier, not clustering.
+- Logistic regression (×1): not an answer: A supervised classification method, not clustering.
+- Perceptron (×1): not an answer: A supervised linear classifier, not clustering.
+- Support vector machine (×1): not an answer: A supervised classification method, not clustering.
+- Factor analysis (×1): not an answer: A latent-variable dimensionality reduction method, not clustering.
+- CCA (×1): not an answer: Canonical correlation analysis, a dimensionality reduction method, not clustering.
+- ICA (×1): not an answer: Independent component analysis, a signal separation method, not clustering.
+- PCA (×1): not an answer: Principal component analysis, a dimensionality reduction method, not clustering.
+- PGD (×1): not an answer: Projected gradient descent, an optimization method, not clustering.
+- SDL (×1): not an answer: Not a recognised clustering algorithm.
+- Hidden Markov (×1): not an answer: A sequence model for state inference, not clustering.
+- RANSAC (×1): not an answer: A robust model-fitting method, not clustering.
+- Local outlier factor (×1): not an answer: An outlier detection method, which scores points rather than grouping them.
+- Isolation forest (×1): not an answer: An outlier detection method, not clustering.
+- Autoencoder (×1): not an answer: A neural network architecture for representation learning, not clustering.
+- Deep learning (×1): not an answer: A broad family of neural methods, not a named clustering algorithm.
+- GRU (×1): not an answer: Gated recurrent unit is a sequence-modelling neural network cell, not a clustering algorithm.
+- ESN (×1): not an answer: Echo state network is a recurrent neural network model, not a clustering algorithm.
+- reservoir computing (×1): not an answer: Reservoir computing is a recurrent-network paradigm, not a clustering algorithm.
+- GAN (×1): not an answer: Generative adversarial network is a generative model, not a clustering algorithm.
+- Diffusion model (×1): not an answer: Diffusion models are generative models, not clustering algorithms.
+- DeepDream (×1): not an answer: DeepDream is a neural network image-visualisation technique, not a clustering algorithm.
+- Transformer Vision (×1): not an answer: Vision Transformer is a supervised neural architecture, not a clustering algorithm.
+- Spiking neural network (×1): not an answer: Spiking neural networks are neural architectures, not clustering algorithms.
+- Memtransistor (×1): not an answer: A memtransistor is a hardware memory device, not a clustering algorithm.
+- Electrochemical RAM (×1): not an answer: Electrochemical RAM is a memory technology, not a clustering algorithm.
+- Q-learning (×1): not an answer: Q-learning is a reinforcement learning method, not a clustering algorithm.
+- Policy gradient (×1): not an answer: Policy gradient is a reinforcement learning method, not a clustering algorithm.
+- SARSA (×1): not an answer: SARSA is a reinforcement learning method, not a clustering algorithm.
+- Temporal difference (×1): not an answer: Temporal difference learning is a reinforcement learning technique, not a clustering algorithm.
+- Multi-agent Self-play (×1): not an answer: Self-play is a multi-agent training paradigm, not a clustering algorithm.
+- Active learning (×1): not an answer: Active learning is a labelling strategy for supervised learning, not a clustering algorithm.
+- RLHF (×1): not an answer: Reinforcement learning from human feedback is a model-alignment technique, not a clustering algorithm.
+- Confusion matrix (×1): not an answer: A confusion matrix is an evaluation table for classifiers, not a clustering algorithm.
+- Learning curve (×1): not an answer: A learning curve is a diagnostic plot of model performance, not a clustering algorithm.
+- ROC curve (×1): not an answer: An ROC curve is an evaluation plot for classifiers, not a clustering algorithm.
+- Kernel machines (×1): not an answer: Kernel machines are a family of supervised learning methods, not a named clustering algorithm.
+- Bias–variance tradeoff (×1): not an answer: The bias–variance tradeoff is a statistical concept, not a clustering algorithm.
+- Occam learning (×1): not an answer: Occam learning is a theoretical learnability framework, not a clustering algorithm.
+- PAC learning (×1): not an answer: Probably approximately correct learning is a theoretical framework, not a clustering algorithm.
+- Statistical learning (×1): not an answer: Statistical learning is a broad field, not a named clustering algorithm.
+- VC theory (×1): not an answer: Statistical learning theory concept, not a clustering algorithm.
+- AAAI (×1): not an answer: AI conference, not an algorithm.
+- CVPR (×1): not an answer: Computer vision conference, not an algorithm.
+- ECCV (×1): not an answer: Computer vision conference, not an algorithm.
+- EMNLP (×1): not an answer: NLP conference, not an algorithm.
+- ICCV (×1): not an answer: Computer vision conference, not an algorithm.
+- ICML (×1): not an answer: Machine learning conference, not an algorithm.
+- ICLR (×1): not an answer: Machine learning conference, not an algorithm.
+- IJCAI (×1): not an answer: AI conference, not an algorithm.
+- ML (×1): not an answer: Abbreviation for the field of machine learning, not a specific algorithm.
+- JMLR (×1): not an answer: Journal, not an algorithm.
+- Hard clustering (×1): not an answer: General category describing assignment style, not a named algorithm.
+- Recalculate centroids (×1): not an answer: A single update step inside k-means, not a named algorithm.
+- k -means clustering examples (×1): not an answer: Refers to example uses, not an algorithm name.
+- k -means cannot represent density-based clusters (×1): not an answer: A statement about a limitation, not an algorithm.
+- Repeat steps 2 (×1): not an answer: An instruction fragment, not an algorithm.
+- Balanced clustering (×1): not an answer: Generic problem variant without a single well-known named algorithm.
+- Conceptual clustering (×1): not an answer: Broad paradigm rather than a single named algorithm.
+- Constrained clustering (×1): not an answer: Family of methods, not one named algorithm.
+- Community detection (×1): not an answer: Graph analysis task; the named algorithms (e.g. Louvain) are not this phrase.
+- Data stream clustering (×1): not an answer: Problem category, not a named algorithm.
+- Nearest neighbor search (×1): not an answer: Retrieval task, not a clustering algorithm.
+- Dimension reduction (×1): not an answer: General technique category, not a clustering algorithm.
+- Curse of dimensionality (×1): not an answer: Phenomenon in high-dimensional data, not an algorithm.
+- Parallel coordinates (×1): not an answer: Visualization technique, not a clustering algorithm.
+- Linear separability (×1): not an answer: A property of data sets, not a clustering algorithm.
+- History timeline (×1): not an answer: Not an algorithm at all.
+- Glossary (×1): not an answer: A reference list, not an algorithm.
+- Lists Algorithms (×1): not an answer: A category of algorithms, not a named clustering algorithm.
+- Companies (×1): not an answer: Not an algorithm.
+- Institutions (×1): not an answer: Not an algorithm.
+- Projects (×1): not an answer: Not an algorithm.
+- Software Open-source (×1): not an answer: A software licensing category, not an algorithm.
+- Proprietary (×1): not an answer: A software licensing category, not an algorithm.
+- Automated reasoning (×1): not an answer: A research field, not a clustering algorithm.
+- Automated planning (×1): not an answer: A research field, not a clustering algorithm.
+- Constraint satisfaction (×1): not an answer: A problem paradigm, not a clustering algorithm.
+- Loss functions (×1): not an answer: A category of supervised learning objectives, not a clustering algorithm.
+- Double descent (×1): not an answer: A generalization phenomenon, not a clustering algorithm.
+- Overfitting (×1): not an answer: A modeling problem, not a clustering algorithm.
+- Gradient descent SGD (×1): not an answer: An optimization method, not a clustering algorithm.
+- Quasi-Newton method (×1): not an answer: An optimization method, not a clustering algorithm.
+- Backpropagation (×1): not an answer: A gradient computation method for neural networks, not a clustering algorithm.
+- Attention (×1): not an answer: A neural network mechanism, not a clustering algorithm.
+- Convolution (×1): not an answer: An operation used in neural networks, not a clustering algorithm.
+- Normalization Batchnorm (×1): not an answer: A neural network layer technique, not a clustering algorithm.
+- Activation Softmax (×1): not an answer: A neural network activation function, not a clustering algorithm.
+- Rectifier (×1): not an answer: A neural network activation function, not a clustering algorithm.
+- Weight initialization (×1): not an answer: A neural network training step, not a clustering algorithm.
+- Regularization (×1): not an answer: A modeling technique, not a clustering algorithm.
+- Datasets Augmentation (×1): not an answer: Data augmentation is a training technique, not a clustering algorithm.
+- Prompt engineering (×1): not an answer: Prompt engineering is a method for steering language models, not a clustering algorithm.
+- Imitation (×1): not an answer: Imitation learning is a supervised policy-learning paradigm, not a clustering algorithm.
+- Diffusion (×1): not an answer: Diffusion refers to generative models, not a clustering algorithm.
+- Latent diffusion model (×1): not an answer: Latent diffusion models are generative image models, not clustering algorithms.
+- Autoregression (×1): not an answer: Autoregression is a time-series or sequence modelling approach, not a clustering algorithm.
+- Adversary (×1): not an answer: An adversary is a role in security or adversarial ML, not a clustering algorithm.
+- RAG (×1): not an answer: Retrieval-augmented generation is an LLM architecture pattern, not a clustering algorithm.
+- Uncanny valley (×1): not an answer: The uncanny valley is a perception concept in robotics and graphics, not an algorithm.
+- LLM post-training (×1): not an answer: Post-training is a stage of model development, not a clustering algorithm.
+- Reflection (×1): not an answer: Reflection is a programming or agent technique, not a clustering algorithm.
+- Hallucination (×1): not an answer: Hallucination is a model failure mode, not a clustering algorithm.
+- Word embedding (×1): not an answer: Word embeddings are vector representations of text, not clustering algorithms.
+- Vibe coding (×1): not an answer: Vibe coding is an informal AI-assisted development style, not a clustering algorithm.
+- Blended AI (×1): not an answer: Blended AI is a vague industry term, not a named clustering algorithm.
+- Open-source AI (×1): not an answer: Open-source AI describes a licensing and distribution model, not a clustering algorithm.
+- Sovereign AI (×1): not an answer: Sovereign AI is a policy concept about national AI capability, not a clustering algorithm.
+- Symbolic AI (×1): not an answer: Symbolic AI is a paradigm based on logic and rules, not a clustering algorithm.
+- Situated approach (×1): not an answer: The situated approach is a general AI or cognition philosophy, not a clustering algorithm.
+
+## compiler-optimization · Name a compiler optimization
+
+- Local value numbering (×1): **in the Inbox only: still rejected in play until promoted**
+- Automatic parallelization (×1): **in the Inbox only: still rejected in play until promoted**
+- Automatic vectorization (×1): **in the Inbox only: still rejected in play until promoted**
+- Loop inversion (×1): **in the Inbox only: still rejected in play until promoted**
+- Loop nest optimization (×1): **in the Inbox only: still rejected in play until promoted**
+- Software pipelining (×1): **in the Inbox only: still rejected in play until promoted**
+- Induction variable recognition and elimination (×1): **in the Inbox only: still rejected in play until promoted**
+- Bounds-checking elimination (×1): **in the Inbox only: still rejected in play until promoted**
+- Partial evaluation (×1): **in the Inbox only: still rejected in play until promoted**
+- superoptimization (×1): **in the Inbox only: still rejected in play until promoted**
+- Constant folding and propagation (×1): **in the Inbox only: still rejected in play until promoted**
+- Chaitin's algorithm (×1): **in the Inbox only: still rejected in play until promoted**
+- partial-redundancy elimination (×1): **in the Inbox only: still rejected in play until promoted**
+- Translation Compiler (×1): not an answer: A compiler is a tool, not a named code transformation for optimizing output.
+- Compile time (×1): not an answer: This is a phase or duration, not an optimization.
+- Optimizing compiler (×1): not an answer: This describes a category of compiler, not a specific named optimization.
+- Execution Runtime system (×1): not an answer: A runtime system supports execution and is not a code transformation.
+- Virtual machine (×1): not an answer: A virtual machine is an execution environment, not an optimization.
+- Intermediate representation (×1): not an answer: An intermediate representation is a data structure that optimizations operate on, not an optimization.
+- Source code (×1): not an answer: Source code is the compiler's input, not an optimization.
+- Object code (×1): not an answer: Object code is compiler output, not an optimization.
+- Machine code (×1): not an answer: Machine code is compiler output, not an optimization.
+- Compile and go system (×1): not an answer: This is a development workflow or system design, not a code transformation.
+- Android Runtime (×1): not an answer: This is a runtime environment for Android apps, not an optimization.
+- Common Language Runtime (×1): not an answer: The CLR is an execution engine, not a named compiler optimization.
+- CPython and PyPy (×1): not an answer: These are Python implementations, not optimizations.
+- Java virtual machine (×1): not an answer: The JVM is an execution environment, not an optimization.
+- Objective-C and Swift 's (×1): not an answer: These are programming languages, not optimizations.
+- V8 and Node.js (×1): not an answer: These are a JavaScript engine and runtime, not optimizations.
+- Zend Engine (×1): not an answer: The Zend Engine is the PHP runtime, not an optimization.
+- GNU Compiler Collection (×1): not an answer: GCC is a compiler suite, not a named optimization.
+- LLVM and Clang (×1): not an answer: These are compiler infrastructure and a front end, not optimizations.
+- Glasgow Haskell Compiler (×1): not an answer: GHC is a compiler, not a named optimization.
+- Pointer analysis (×1): not an answer: This is an analysis that enables optimizations rather than a transformation itself.
+- Shape analysis (×1): not an answer: This is an analysis that enables optimizations rather than a transformation itself.
+- Array-access analysis (×1): not an answer: This is an analysis that enables optimizations rather than a transformation itself.
+- Dependence analysis (×1): not an answer: This is an analysis that enables optimizations rather than a transformation itself.
+- Control-flow analysis (×1): not an answer: This is an analysis that enables optimizations rather than a transformation itself.
+- Data-flow analysis Use-define chain analysis (×1): not an answer: An analysis technique, not a code transformation.
+- Live-variable analysis (×1): not an answer: An analysis, not a code transformation.
+- Available expression analysis (×1): not an answer: An analysis, not a code transformation.
+- Algorithmic efficiency (×1): not an answer: A general goal, not a named compiler transformation.
+- Compile-time function execution (×1): not an answer: A language feature (like constexpr), not a named optimization in compiler texts.
+- Full-employment theorem (×1): not an answer: A theoretical result about optimality, not a code transformation.
+- Just-in-time compilation (×1): not an answer: A compilation strategy, not a named code transformation.
+- Kildall's method (×1): not an answer: A data-flow analysis algorithm, not a code transformation.
+- Program optimization (×1): not an answer: A generic category, not a specific named transformation.
+- Induction variable (×1): **to the Inbox** as Induction variable elimination (leak): Induction variable elimination is a named loop transformation in compiler textbooks.
+- Available expression (×1): not an answer: A dataflow property, not a code transformation.
+- Upwards exposed uses (×1): not an answer: A dataflow concept, not a code transformation.
+- Use-define chain (×1): not an answer: A data structure used by analyses, not a code transformation.
+- Reaching definitions (×1): not an answer: A dataflow analysis, not a code transformation.
+- Instruction selection (×1): not an answer: A code generation phase, not usually classed as an optimization.
+- Expression templates (×1): not an answer: A C++ library metaprogramming technique, not a compiler optimization.
+- Alias analysis (×1): not an answer: An analysis, not a code transformation.
+- Data-flow analysis (×1): not an answer: A framework of analyses, not a code transformation.
+- Value range analysis (×1): not an answer: An analysis, not a code transformation.
+- Program execution (×1): not an answer: Not a compiler optimization.
+- General concepts (×1): not an answer: A category label, not a transformation.
+- Types of code (×1): not an answer: A category label, not a transformation.
+- Compilation strategies (×1): not an answer: A category label, not a specific transformation.
+- Notable runtimes (×1): not an answer: A category label, not a transformation.
+- Notable compilers & toolchains (×1): not an answer: A category label, not a transformation.
+- Basic block (×1): not an answer: A basic block is a unit of code for analysis, not a named transformation.
+- SSA -based (×1): not an answer: This is a program representation family, not a single named optimization.
+- Code generation (×1): not an answer: This is a compiler phase, not an optimization transformation.
+- Static analysis (×1): not an answer: This is an analysis technique, not a code transformation.
+- Compiler Optimization Techniques (×1): not an answer: This is a generic category title, not a named transformation.
+- Runtime system (×1): not an answer: This is a runtime support component, not a compiler optimization.
+- Tracing just-in-time (×1): not an answer: This is a compilation strategy rather than a single named code transformation.
+- compiler (×1): not an answer: A compiler is the tool itself, not an optimization.
+- optimized (×1): not an answer: This is an adjective, not a named transformation.
+- execution time (×1): not an answer: This is a performance metric, not a transformation.
+- memory usage (×1): not an answer: This is a performance metric, not a transformation.
+- storage size (×1): not an answer: This is a measurement, not a transformation.
+- power consumption (×1): not an answer: This is a measurement, not a transformation.
+- undecidable (×1): not an answer: This is a property of problems, not an optimization.
+- heuristic (×1): not an answer: This is a general problem-solving approach, not a named transformation.
+- Peephole optimizations (×1): the model's name 'Peephole optimization' is already in the bank: Peephole optimization is a standard named transformation that replaces small instruction windows, covered in compiler textbooks.
+- left-shifting (×1): not an answer: Left shifting is an instruction, and the optimization it sometimes stands in for (strength reduction) is not named by this term.
+- Interprocedural optimizations (×1): not an answer: This is a category of optimizations spanning many transformations, not one named transformation.
+- object code optimizer (×1): not an answer: This describes a kind of tool, not a named transformation.
+- programming languages (×1): not an answer: This is a broad subject area, not an optimization.
+- side effects (×1): not an answer: This is a program property used by analyses, not a transformation.
+- register (×1): not an answer: A register is a hardware location, not a named optimization.
+- microprocessors (×1): not an answer: This is a hardware category, not an optimization.
+- IBM System/360 (×1): not an answer: This is a computer system family, not an optimization.
+- pipeline (×1): not an answer: A pipeline is a hardware or compiler structure, not a named transformation.
+- original research (×1): not an answer: Not a compiler optimization.
+- improve it (×1): not an answer: Not a compiler optimization.
+- verifying (×1): not an answer: Not a compiler optimization.
+- inline citations (×1): not an answer: Not a compiler optimization; it refers to document citations.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance banner text, not a compiler optimization.
+- registers (×1): not an answer: Hardware storage, not a named transformation; the optimization is register allocation.
+- Local variables (×1): not an answer: Program entities, not a compiler optimization.
+- assembly line (×1): not an answer: Manufacturing analogy, not a compiler optimization.
+- pipeline stalls (×1): not an answer: A hardware hazard, not an optimization.
+- Number of functional units (×1): not an answer: A processor hardware property, not an optimization.
+- CPU cache (×1): not an answer: Hardware component, not an optimization.
+- parallel (×1): not an answer: Too vague; not a specific named transformation.
+- vector processors (×1): not an answer: Hardware architecture, not an optimization.
+- parallelizing compilers (×1): not an answer: Describes a kind of compiler, not a named code transformation.
+- embedded system (×1): not an answer: Computing system category, not an optimization.
+- fast path (×1): not an answer: General design idea, not a named compiler transformation.
+- embedded systems (×1): not an answer: Computing system category, not an optimization.
+- branch-free code (×1): not an answer: A generic goal; the named transformations are if-conversion or branch elimination.
+- unconditional branches (×1): not an answer: Machine instruction type, not an optimization.
+- binary file (×1): not an answer: File format concept, not an optimization.
+- basic blocks (×1): not an answer: A control-flow graph concept, not a transformation.
+- locality of reference (×1): not an answer: A principle exploited by optimizations, not a transformation itself.
+- memory hierarchy (×1): not an answer: Hardware memory design, not an optimization.
+- overhead (×1): not an answer: A generic cost term, not a named optimization.
+- induction variable analysis (×1): not an answer: An analysis pass, not a transformation; the transformations are strength reduction or induction variable elimination.
+- Loop optimization (×1): not an answer: A broad category of transformations, not one named transformation.
+- dead code (×1): the model's name 'Dead code elimination' is already in the bank: Common shorthand for the named transformation dead code elimination.
+- pipeline stall (×1): not an answer: A hardware execution hazard, not a compiler transformation.
+- side-effect (×1): not an answer: A program property, not a transformation.
+- dependencies (×1): not an answer: A general concept used in analyses, not a named transformation.
+- control-flow graph (×1): not an answer: An intermediate representation data structure, not a transformation.
+- Alias classification and pointer analysis (×1): not an answer: An analysis, not a code transformation.
+- pointers (×1): not an answer: A language feature, not a transformation.
+- static single-assignment form (×1): not an answer: An intermediate representation form, not a transformation.
+- addressing modes (×1): not an answer: A machine architecture feature, not a compiler transformation.
+- citation needed (×1): not an answer: A joke, not a compiler term.
+- integer linear programming (×1): not an answer: A mathematical optimization technique used by some compilers, not a named code transformation.
+- functional languages (×1): not an answer: A category of programming languages, not a transformation.
+- iteration (×1): not an answer: A general programming concept, not a transformation.
+- data structure (×1): not an answer: A general concept, not a transformation.
+- bounds checking (×1): not an answer: A runtime safety check, not an optimization by itself.
+- bottleneck (×1): not an answer: A performance concept, not a transformation.
+- loop invariants (×1): not an answer: Names a property of loops; the related transformation is loop-invariant code motion, but this guess does not name it.
+- procedure (×1): not an answer: A general programming concept, not a transformation.
+- statements (×1): not an answer: A general language construct, not a transformation.
+- imperative programming (×1): not an answer: A programming paradigm, not a transformation.
+- function calls (×1): not an answer: A general language construct; inlining is a transformation, but this guess does not name it.
+- byte stream (×1): not an answer: An I/O concept, not a compiler transformation.
+- Macro Spitbol (×1): not an answer: A SNOBOL implementation, not a compiler optimization.
+- microcomputers (×1): not an answer: A class of hardware, not a compiler transformation.
+- lazy evaluation (×1): not an answer: It is an evaluation strategy in language semantics, not a named code transformation a compiler applies.
+- call graph (×1): not an answer: It is a program representation used in analysis, not a transformation.
+- Sun Microsystems (×1): not an answer: It is a company, not an optimization.
+- post-pass optimizers (×1): not an answer: It is a generic category of tool, not a named transformation.
+- assembly language (×1): not an answer: It is a programming language level, not an optimization.
+- Portable C Compiler (×1): not an answer: It is a compiler, not a code transformation.
+- The Design of an Optimizing Compiler (×1): not an answer: It is a book title, not a code transformation.
+- superscalar processors (×1): not an answer: They are a hardware design, not a compiler optimization.
+- out-of-order execution (×1): not an answer: It is a processor hardware technique, not a compiler transformation.
+- Optimization manuals (×1): not an answer: It is a generic category of documentation, not a named optimization.
+- Agner Fog (×1): not an answer: He is a person and author of optimization manuals, not an optimization.
+- Compiler optimizations (×1): not an answer: It is a generic category, not a single named transformation.
+
+## compiler · Name a compiler
+
+- Green Hills Ada (×1): **in the Inbox only: still rejected in play until promoted**
+- Janus Ada (×1): **in the Inbox only: still rejected in play until promoted**
+- Tandem Ada (×1): **in the Inbox only: still rejected in play until promoted**
+- Turbo Ada (×1): **in the Inbox only: still rejected in play until promoted**
+- Persistent S-algol (×1): **in the Inbox only: still rejected in play until promoted**
+- Interactive ALGOL 68 I (×1): **in the Inbox only: still rejected in play until promoted**
+- A86 (×1): **in the Inbox only: still rejected in play until promoted**
+- GNU Assembler (×1): **in the Inbox only: still rejected in play until promoted**
+- High Level Assembly (×1): **in the Inbox only: still rejected in play until promoted**
+- JWasm Assembler [ 3 ] (×1): **in the Inbox only: still rejected in play until promoted**
+- Netwide Assembler (×1): **in the Inbox only: still rejected in play until promoted**
+- Turbo Assembler (×1): **in the Inbox only: still rejected in play until promoted**
+- Microsoft MACRO-80 (×1): **in the Inbox only: still rejected in play until promoted**
+- Zeus Assembler (×1): **in the Inbox only: still rejected in play until promoted**
+- Mercury (×1): **in the Inbox only: still rejected in play until promoted**
+- QB64 (×1): **in the Inbox only: still rejected in play until promoted**
+- True BASIC (×1): **in the Inbox only: still rejected in play until promoted**
+- VSI BASIC for OpenVMS (×1): **in the Inbox only: still rejected in play until promoted**
+- Xojo (×1): **in the Inbox only: still rejected in play until promoted**
+- Liberty BASIC (×1): **in the Inbox only: still rejected in play until promoted**
+- QBasic (×1): **in the Inbox only: still rejected in play until promoted**
+- Chipmunk Basic (×1): **in the Inbox only: still rejected in play until promoted**
+- TI Extended BASIC (×1): **in the Inbox only: still rejected in play until promoted**
+- Rocky Mountain BASIC (×1): **in the Inbox only: still rejected in play until promoted**
+- Yabasic (×1): **in the Inbox only: still rejected in play until promoted**
+- Level I BASIC (×1): **in the Inbox only: still rejected in play until promoted**
+- Level II BASIC (×1): **in the Inbox only: still rejected in play until promoted**
+- Level III BASIC (×1): **in the Inbox only: still rejected in play until promoted**
+- Acorn C/C++ (×1): **in the Inbox only: still rejected in play until promoted**
+- Amsterdam Compiler Kit (×1): **in the Inbox only: still rejected in play until promoted**
+- BDS C (×1): **in the Inbox only: still rejected in play until promoted**
+- bcc (×1): **in the Inbox only: still rejected in play until promoted**
+- cc65 (×1): **in the Inbox only: still rejected in play until promoted**
+- Ch (×1): **in the Inbox only: still rejected in play until promoted**
+- Digital Mars (×1): **in the Inbox only: still rejected in play until promoted**
+- Lattice C (×1): **in the Inbox only: still rejected in play until promoted**
+- MPW C (×1): **in the Inbox only: still rejected in play until promoted**
+- PGCC (×1): **in the Inbox only: still rejected in play until promoted**
+- Portable C Compiler (×1): **in the Inbox only: still rejected in play until promoted**
+- QuickC (×1): **in the Inbox only: still rejected in play until promoted**
+- Small-C (×1): **in the Inbox only: still rejected in play until promoted**
+- Small Device C Compiler (×1): **in the Inbox only: still rejected in play until promoted**
+- Tandem C (×1): **in the Inbox only: still rejected in play until promoted**
+- THINK C (×1): **in the Inbox only: still rejected in play until promoted**
+- VBCC (×1): **in the Inbox only: still rejected in play until promoted**
+- Oracle C compiler (×1): **in the Inbox only: still rejected in play until promoted**
+- Watcom C/C++ (×1): **in the Inbox only: still rejected in play until promoted**
+- Whitesmiths C compiler (×1): **in the Inbox only: still rejected in play until promoted**
+- Turbo C++ (×1): **in the Inbox only: still rejected in play until promoted**
+- Cfront (×1): **in the Inbox only: still rejected in play until promoted**
+- Comeau C/C++ (×1): **in the Inbox only: still rejected in play until promoted**
+- Cray C/C++ (×1): **in the Inbox only: still rejected in play until promoted**
+- Digital Mars C/C++ (×1): **in the Inbox only: still rejected in play until promoted**
+- EDG C++ Front End (×1): **in the Inbox only: still rejected in play until promoted**
+- EKOPath (×1): **in the Inbox only: still rejected in play until promoted**
+- IAR C/C++ Compilers (×1): **in the Inbox only: still rejected in play until promoted**
+- KAI C++ (×1): **in the Inbox only: still rejected in play until promoted**
+- Microtec C/C++ (×1): **in the Inbox only: still rejected in play until promoted**
+- EDGE C/C++ [ vi ] (×1): **in the Inbox only: still rejected in play until promoted**
+- PGC++ (×1): **in the Inbox only: still rejected in play until promoted**
+- Arm Compiler (×1): **in the Inbox only: still rejected in play until promoted**
+- Salford C++ Compiler (×1): **in the Inbox only: still rejected in play until promoted**
+- Oracle C++ Compiler (×1): **in the Inbox only: still rejected in play until promoted**
+- TenDRA (×1): **in the Inbox only: still rejected in play until promoted**
+- Diab Compiler (×1): **in the Inbox only: still rejected in play until promoted**
+- Visual C# (×1): **in the Inbox only: still rejected in play until promoted**
+- Roslyn (×1): **in the Inbox only: still rejected in play until promoted**
+- RemObjects C# (×1): **in the Inbox only: still rejected in play until promoted**
+- IL2CPP (×1): **in the Inbox only: still rejected in play until promoted**
+- IL2CPU (×1): **in the Inbox only: still rejected in play until promoted**
+- Bartok (×1): **in the Inbox only: still rejected in play until promoted**
+- RyuJIT (×1): **in the Inbox only: still rejected in play until promoted**
+- CoreRT (×1): **in the Inbox only: still rejected in play until promoted**
+- Otterkit [ 69 ] [ 70 ] (×1): **in the Inbox only: still rejected in play until promoted**
+- Allegro Common Lisp (×1): **in the Inbox only: still rejected in play until promoted**
+- CLISP (×1): **in the Inbox only: still rejected in play until promoted**
+- Corman Common Lisp (×1): **in the Inbox only: still rejected in play until promoted**
+- mocl (×1): **in the Inbox only: still rejected in play until promoted**
+- LDC (×1): **in the Inbox only: still rejected in play until promoted**
+- SwiftForth [ 81 ] (×1): **in the Inbox only: still rejected in play until promoted**
+- Retro Forth [ 82 ] (×1): **in the Inbox only: still rejected in play until promoted**
+- pForth (×1): **in the Inbox only: still rejected in play until promoted**
+- Gforth (×1): **in the Inbox only: still rejected in play until promoted**
+- Atlast [ 86 ] (×1): **in the Inbox only: still rejected in play until promoted**
+- noForth [ 88 ] (×1): **in the Inbox only: still rejected in play until promoted**
+- Acorn Fortran 77 (×1): **in the Inbox only: still rejected in play until promoted**
+- Oracle Fortran (×1): **in the Inbox only: still rejected in play until promoted**
+- Absoft Pro Fortran (×1): **in the Inbox only: still rejected in play until promoted**
+- G95 (×1): **in the Inbox only: still rejected in play until promoted**
+- Classic Flang (×1): **in the Inbox only: still rejected in play until promoted**
+- LLVM Flang (×1): **in the Inbox only: still rejected in play until promoted**
+- FTN95 (×1): **in the Inbox only: still rejected in play until promoted**
+- NAG Fortran Compiler (×1): **in the Inbox only: still rejected in play until promoted**
+- Tandem Fortran [ 75 ] (×1): **in the Inbox only: still rejected in play until promoted**
+- XL Fortran (×1): **in the Inbox only: still rejected in play until promoted**
+- Gc (×1): **in the Inbox only: still rejected in play until promoted**
+- YHC (×1): **in the Inbox only: still rejected in play until promoted**
+- Easy-ISLisp [ 90 ] (×1): **in the Inbox only: still rejected in play until promoted**
+- Jikes (×1): **in the Inbox only: still rejected in play until promoted**
+- Delphi (×1): **in the Inbox only: still rejected in play until promoted**
+- Oxygene (×1): **in the Inbox only: still rejected in play until promoted**
+- Kylix (×1): **in the Inbox only: still rejected in play until promoted**
+- Microsoft Pascal (×1): **in the Inbox only: still rejected in play until promoted**
+- Tandem Pascal [ 75 ] (×1): **in the Inbox only: still rejected in play until promoted**
+- VSI Pascal (×1): **in the Inbox only: still rejected in play until promoted**
+- Vector Pascal (×1): **in the Inbox only: still rejected in play until promoted**
+- Virtual Pascal (×1): **in the Inbox only: still rejected in play until promoted**
+- Jython (×1): **in the Inbox only: still rejected in play until promoted**
+- Nuitka (×1): **in the Inbox only: still rejected in play until promoted**
+- Numba (×1): **in the Inbox only: still rejected in play until promoted**
+- Psyco (×1): **in the Inbox only: still rejected in play until promoted**
+- PyPy (×1): **in the Inbox only: still rejected in play until promoted**
+- Shed Skin (×1): **in the Inbox only: still rejected in play until promoted**
+- YARV (×1): **in the Inbox only: still rejected in play until promoted**
+- JRuby (×1): **in the Inbox only: still rejected in play until promoted**
+- Mruby (×1): **in the Inbox only: still rejected in play until promoted**
+- GCC Rust [ 93 ] (×1): **in the Inbox only: still rejected in play until promoted**
+- Bigloo (×1): **in the Inbox only: still rejected in play until promoted**
+- XPL PL/I dialect (×1): not an answer: Describes a language dialect rather than a named compiler program.
+- Swift [Apple OSes (×1): the model's name 'Swift' is already in the bank: The Swift compiler (swiftc) targets Apple operating systems; the bracketed text is noise.
+- Ada Magic (×1): not an answer: No known compiler by this name; it mixes the Ada language with an unrelated word.
+- MCP (×1): not an answer: Refers to the Burroughs/Unisys Master Control Program operating system, not a compiler.
+- Name (×1): not an answer: Not a program name.
+- FLACC F (×1): not an answer: Unsure whether this is a real named compiler.
+- TI-990 assembler (×1): not an answer: A generic assembler for a machine family, not a named compiler program.
+- Minimal BASIC (×1): not an answer: A language subset standard, not a program.
+- BBC BASIC for SDL 2.0 (×1): not an answer: Primarily an interpreter, not a compiler.
+- Gambas (×1): **to the Inbox** as Gambas (leak): Gambas includes the gbc compiler, which translates Gambas source into bytecode.
+- Tandem Basic (×1): not an answer: Unsure whether this is a named compiler program.
+- Microsoft Windows (×1): not an answer: An operating system, not a compiler.
+- Edison Design Group (×1): not an answer: A company that makes front-end components, not a named program.
+- Interactive C (×1): not an answer: Unsure whether this is a named compiler.
+- SEGGER Compiler [ 15 ] (×1): not an answer: No clearly named SEGGER compiler program; the bracketed text is a citation artifact.
+- Wind River (×1): not an answer: A company name, not a compiler program.
+- Windows (×1): not an answer: An operating system, not a compiler.
+- CINT (×1): not an answer: A C/C++ interpreter, not a compiler.
+- ProDev WorkShop (×1): not an answer: An integrated development environment, not a compiler.
+- SEGGER Compiler (×1): not an answer: No clearly named SEGGER compiler program.
+- VectorC (×1): not an answer: Unsure whether this is a real named compiler.
+- Visual C# Express (×1): not an answer: An IDE edition; its compiler is csc, not this product.
+- Screen COBOL [ 73 ] (×1): not an answer: A COBOL screen-handling language extension, not a compiler program.
+- Open Genera (×1): not an answer: A Lisp machine operating environment, not a compiler.
+- D (×1): not an answer: Refers to the D programming language, not a named compiler program.
+- D for .NET (×1): not an answer: No known compiler by this name; D is a language and .NET is a platform, not a compiler.
+- Open Firmware (×1): not an answer: A firmware standard with a Forth-based interpreter, not a compiler.
+- ByteForth [ 87 ] (×1): not an answer: Unsure of any compiler by this name, and the bracketed suffix is not part of a name.
+- Cray (×1): not an answer: A computer company; its compilers (e.g. Cray Fortran) are named more specifically.
+- Gold (×1): not an answer: GNU gold is a linker, not a compiler.
+- javac OpenJDK (×1): the model's name 'javac' is already in the bank: javac is the Java compiler shipped with the OpenJDK, a named, documented program.
+- Iodine (×1): not an answer: Iodine is a DNS tunnelling tool, not a compiler.
+
+## complexity-class · Name a complexity class
+
+- Glossary (×1): not an answer: A glossary is a list of terms, not a complexity class.
+- Symbols (×1): not an answer: Symbols are notation, not a complexity class.
+- Hierarchies (×1): not an answer: A hierarchy is a family of classes, not a single named class.
+- Nonuniform (×1): not an answer: Nonuniformity is a concept; it names no specific class by itself.
+- Scott Aaronson (×1): not an answer: This is a person, not a complexity class.
+- Greg Kuperberg (×1): not an answer: This is a person, not a complexity class.
+- Oliver Habryka (×1): not an answer: This is a person, not a complexity class.
+- LessWrong (×1): not an answer: LessWrong is a website, not a complexity class.
+- Kunal Marwaha (×1): not an answer: This is a person, not a complexity class.
+- Petting Zoo (×1): not an answer: A joking riff on the Complexity Zoo, not a class.
+- Complexity Dojo (×1): not an answer: Not a complexity class and not a recognised reference.
+- Special Exhibit (×1): not an answer: A playful Zoo-style phrase, not a named class.
+- An alternative (×1): not an answer: A generic phrase, not a named class.
+- Operators (×1): not an answer: Operators are a generic concept, not a named class.
+- Acknowledgments (×1): not an answer: A section heading, not a complexity class.
+- 1NAuxPDA p (×1): **to the Inbox** as 1NAuxPDA (heisenbug): 1NAuxPDA is a real Complexity Zoo class defined by a model (one-nondeterministic auxiliary pushdown automaton); the trailing 'p' is a typo.
+- 2-EXP (×1): **to the Inbox** as 2-EXP (race): 2-EXP (double-exponential time) is a named Complexity Zoo class defined by a time bound.
+- 3SUM-hard (×1): not an answer: 3SUM-hard describes a reduction-based hardness notion, not a named class.
+- #AC 0 (×1): **to the Inbox** as #AC0 (heisenbug): #AC0 is a named counting class in the Complexity Zoo defined by a circuit model; the space is a typo.
+- #L (×1): **to the Inbox** as #L (race): #L is a named counting class in the Complexity Zoo defined by a logspace nondeterministic-path model.
+- #L/poly (×1): not an answer: Unsure whether this is an established named class.
+- #GA (×1): not an answer: No known complexity class goes by this name.
+- #W[t] (×1): not an answer: The bracketed t is a placeholder, so this is a family notation rather than one named class.
+- ⊕L/poly (×1): **to the Inbox** as ⊕L/poly (heisenbug): ⊕L/poly is a named Complexity Zoo class: parity logspace with polynomial nonuniform advice.
+- ⊕P cc (×1): not an answer: Unsure whether this is an established named class; the notation is not a recognised standard.
+- ⊕SAC 0 (×1): **to the Inbox** as ⊕SAC^0 (race): Parity small-circuit class from the complexity literature, a niche variant of ⊕SAC^1.
+- ⊕SAC 1 (×1): **to the Inbox** as ⊕SAC^1 (race): Parity semi-unbounded circuit class listed in the Complexity Zoo, contained in ⊕L.
+- AC (×1): **to the Inbox** as AC (npe): The union of the AC^i circuit classes is a standard named class defined by a circuit model.
+- AC 0 [m] (×1): **to the Inbox** as AC^0[m] (leak): Constant-depth circuits with MOD_m gates, a standard class in the Zoo.
+- AC 1 (×1): **to the Inbox** as AC^1 (npe): Logarithmic-depth, polynomial-size bounded fan-in circuit class, standard in textbooks.
+- ACC 0 (×1): **to the Inbox** as ACC^0 (leak): Constant-depth circuits with MOD gates, a standard class in the Zoo.
+- Ack (×1): not an answer: Ackermann is a function, not a complexity class.
+- AL (×1): **to the Inbox** as AL (race): Alternating logarithmic-space class used in the literature (equal to P).
+- ALOGTIME (×1): **to the Inbox** as ALogTime (leak): Alternating logarithmic-time class from Barrington, Immerman and Straubing, in the Zoo.
+- AlgP/poly (×1): not an answer: Not a class I can confirm in the Zoo or literature.
+- Almost-NP (×1): **to the Inbox** as Almost-NP (race): Almost-NP is a class in the Zoo and literature, defined by almost-everywhere behaviour.
+- Almost-P (×1): **to the Inbox** as Almost-P (race): Almost-P is a class in the Zoo and literature, defined by almost-everywhere behaviour.
+- Almost-PSPACE (×1): not an answer: Unsure it is a recognised class; I cannot confirm it in the Zoo or literature.
+- AM cc (×1): not an answer: Not a recognised class.
+- AM EXP (×1): not an answer: Not confidently a recognised class; unsure.
+- AM ∩ coAM (×1): **to the Inbox** as AM ∩ coAM (leak): Intersection of AM and coAM, a named class in the Complexity Zoo.
+- AM[polylog] (×1): **to the Inbox** as AM[polylog] (race): Arthur-Merlin class with polylogarithmic rounds, listed in the Zoo.
+- AmpMP (×1): not an answer: Not a class I can confirm in the Zoo or literature.
+- AmpP-BQP (×1): not an answer: Not a class I can confirm in the Zoo or literature.
+- APP (×1): not an answer: Unsure whether this is a recognised named class; not confirmed.
+- APSPACE (×1): **to the Inbox** as APSPACE (race): Alternating polynomial-space class from Chandra, Kozen and Stockmeyer.
+- APX (×1): not an answer: APX is a class of approximation optimization problems, not decision problems.
+- ASPACE (×1): **to the Inbox** as ASPACE (race): Alternating space class ASPACE(s(n)) from the Zoo and literature.
+- ATIME (×1): **to the Inbox** as ATIME (race): Alternating time class ATIME(t(n)) from the Zoo and literature.
+- AUC-SPACE (×1): not an answer: Not a recognised class; unsure.
+- AuxPDA (×1): not an answer: Auxiliary pushdown automaton is a machine model, not a named complexity class I can confirm.
+- AVBPP (×1): not an answer: No standard class by this name; the average-case analogue is written AvgBPP.
+- AvgE (×1): **to the Inbox** as AvgE (race): Average-case E, a distributional class studied in average-case complexity (Levin, Impagliazzo).
+- AvgP (×1): **to the Inbox** as AvgP (leak): Average-case P, the distributional analogue of P used in average-case complexity.
+- AW[P] (×1): **to the Inbox** as AW[P] (race): Parameterized class AW[P] from Flum and Grohe's parameterized complexity hierarchy.
+- AW[SAT] (×1): **to the Inbox** as AW[SAT] (race): Parameterized class defined via weighted satisfiability in the AW hierarchy (Flum and Grohe).
+- AW[*] (×1): **to the Inbox** as AW[*] (heisenbug): Parameterized class AW[*], the union over all AW[t] levels, in Flum and Grohe's framework.
+- AW[t] (×1): not an answer: Denotes a family indexed by t rather than one specific named class, so I am unsure.
+- AxP (×1): not an answer: No recognised complexity class by this name.
+- AxPP (×1): not an answer: No recognised complexity class by this name.
+- βP (×1): not an answer: No recognised complexity class by this name.
+- BC = P (×1): not an answer: An equation, not a class name; BC does not name a standard class.
+- BH (×1): **to the Inbox** as BH (race): The Boolean hierarchy, a named class of problems over NP (Cosmadakis and Papadimitriou).
+- BLQP (×1): not an answer: No recognised complexity class by this name.
+- BNQP (×1): not an answer: No recognised complexity class by this name.
+- BP d (×1): not an answer: Not a recognised class name.
+- BPE (×1): **to the Inbox** as BPE (race): Bounded-error probabilistic exponential time, listed in the Complexity Zoo.
+- BPEE (×1): **to the Inbox** as BPEE (race): Bounded-error probabilistic doubly-exponential time, listed in the Complexity Zoo.
+- BPL (×1): **to the Inbox** as BPL (leak): Bounded-error probabilistic logspace, a standard class in the Complexity Zoo.
+- BP•NP (×1): **to the Inbox** as BP·NP (race): BP·NP, the class of problems reducible to NP with a bounded-error probabilistic step (Zoo notation BP·NP).
+- BPP cc (×1): not an answer: Not a recognised complexity class.
+- BPP k cc (×1): not an answer: Not a recognised complexity class.
+- BPP KT (×1): not an answer: Not a recognised complexity class, though KT refers to Kolmogorov complexity.
+- BPP/log (×1): **to the Inbox** as BPP/log (race): Nonuniform BPP with logarithmic advice, listed in the Complexity Zoo.
+- BPP/mlog (×1): not an answer: I am unsure this advice-class variant is a standard named class.
+- BPP/rlog (×1): **to the Inbox** as BPP/rlog (heisenbug): A bounded-error polynomial-time class with restricted logarithmic randomness advice, listed in the Complexity Zoo.
+- BPP-OBDD (×1): **to the Inbox** as BPP-OBDD (heisenbug): A randomized bounded-error class defined by ordered binary decision diagram models in the literature.
+- BPQP (×1): **to the Inbox** as BPQP (heisenbug): Bounded-error probabilistic quasi-polynomial time, a named class in the Complexity Zoo.
+- BPSPACE (×1): not an answer: I am not confident it is a standard named class rather than an ad hoc notation.
+- BPTIME (×1): not an answer: It is a notation for a family of classes BPTIME(t), not a single named class.
+- BQNC (×1): **to the Inbox** as BQNC (heisenbug): Bounded-error quantum NC, a named quantum circuit class in the Complexity Zoo.
+- BQNP (×1): **to the Inbox** as BQNP (heisenbug): Bounded-error quantum NP, a named class studied in the literature on quantum NP analogues.
+- BQP/log (×1): **to the Inbox** as BQP/log (heisenbug): BQP with logarithmic advice, a named advice class in the Complexity Zoo.
+- BQP/mlog (×1): **to the Inbox** as BQP/mlog (heisenbug): BQP with mlog (multiplicative logarithmic) advice, a named advice class in the Complexity Zoo.
+- BQP/qlog (×1): **to the Inbox** as BQP/qlog (heisenbug): BQP with quantum-logarithmic advice, a named advice class in the Complexity Zoo.
+- BQP-OBDD (×1): **to the Inbox** as BQP-OBDD (heisenbug): Bounded-error quantum polynomial time with OBDD-based model, a named class in the literature.
+- BQP CTC (×1): **to the Inbox** as BQP_CTC (heisenbug): BQP with closed timelike curves, a named class from Aaronson and Watrous's work.
+- BQP tt /poly (×1): not an answer: I am not confident this is a standard named class rather than an invented combination of notations.
+- BQTIME (×1): not an answer: No standard named class with this name is known to me.
+- k-BWBP (×1): **to the Inbox** as k-BWBP (heisenbug): Bounded-width branching programs of width k, a named class in the Complexity Zoo.
+- C = L (×1): **to the Inbox** as C=L (race): Counting-equals logspace, a named class in the Complexity Zoo and literature.
+- C = P (×1): **to the Inbox** as C=P (race): Counting-equals polynomial time, a named counting class from Simon and Gill's work.
+- CC (×1): not an answer: The bare name is ambiguous and I am not sure it denotes a specific named complexity class.
+- CC 0 (×1): **to the Inbox** as CC^0 (heisenbug): Constant-depth modular counting circuits, a named class in the Complexity Zoo.
+- CFL (×1): **to the Inbox** as CFL (leak): Context-free languages, a named class of formal languages defined by pushdown automata.
+- Check (×1): not an answer: Not a complexity class; it is a common word or a generic verb.
+- C k P (×1): **to the Inbox** as C_kP (heisenbug): The counting class C_kP, defined by counting accepting paths modulo a threshold, in the Complexity Zoo.
+- CL#P (×1): **to the Inbox** as CL#P (heisenbug): A counting class defined via logspace-bounded #P-style machines, listed in the Complexity Zoo.
+- CLOG (×1): not an answer: I do not recognize this as a standard named complexity class.
+- CNP (×1): not an answer: I am not confident this is a standard named class rather than an invented abbreviation.
+- coAM (×1): **to the Inbox** as coAM (leak): The complement of AM, a standard Arthur-Merlin class in the Complexity Zoo.
+- coC = P (×1): **to the Inbox** as coC=P (race): The complement of C=P, a counting class listed in the Complexity Zoo.
+- cofrIP (×1): not an answer: Not a class I can confirm in the Zoo or literature.
+- Coh (×1): not an answer: Not a recognised complexity class.
+- coMA (×1): **to the Inbox** as coMA (leak): The complement of MA, a standard class in the Complexity Zoo.
+- coMod k P (×1): **to the Inbox** as coModkP (heisenbug): The complement of ModkP, a family of counting classes defined in the literature.
+- compIP (×1): not an answer: Not a recognised complexity class.
+- compNP (×1): not an answer: Not a standard name for any class.
+- coNE (×1): **to the Inbox** as coNE (race): The complement of NE, a nondeterministic exponential-time class in the Zoo.
+- coNEXP (×1): **to the Inbox** as coNEXP (race): The complement of NEXP, a standard exponential-time class.
+- coNL (×1): **to the Inbox** as coNL (leak): The complement of NL, a standard logspace class, equal to NL by the Immerman-Szelepcsényi theorem.
+- coNPC (×1): not an answer: Not a recognised class name; NP-complete is not a complement class.
+- coNP cc (×1): not an answer: Not a recognised complexity class.
+- coNP/poly (×1): **to the Inbox** as coNP/poly (leak): The non-uniform nondeterministic class complement of NP/poly, listed in the Zoo.
+- coNQP (×1): **to the Inbox** as coNQP (race): The complement of NQP, a quasipolynomial nondeterministic class in the Zoo.
+- coRNC (×1): not an answer: Not a class I can confirm in the Zoo or literature.
+- coRP (×1): **to the Inbox** as coRP (npe): The complement of RP, a standard randomized class in the Zoo.
+- coSL (×1): **to the Inbox** as coSL (race): The complement of SL, a symmetric logspace class in the Zoo.
+- coSPARSE (×1): not an answer: Not a recognised complexity class.
+- coUCC (×1): not an answer: Not a class I can confirm in the Zoo or literature.
+- coUP (×1): **to the Inbox** as coUP (race): The complement of UP, a unambiguous polynomial-time class in the Zoo.
+- cq-Σ 2 (×1): not an answer: Not a class I can confirm in the Zoo or literature.
+- CSIZE (×1): not an answer: Not a recognised complexity class.
+- CSL (×1): **to the Inbox** as CSL (leak): Context-sensitive languages, a class defined by linear-bounded automata and listed in the Zoo.
+- CSP (×1): not an answer: Constraint satisfaction problem is a problem family, not a named class.
+- CSPACE (×1): not an answer: No standard complexity class by this name is known to me.
+- CZK (×1): not an answer: CZK is a currency code, not a complexity class.
+- D#P (×1): **to the Inbox** as D#P (heisenbug): The decision-version class D#P appears in the Complexity Zoo and related literature on counting problems.
+- DCFL (×1): **to the Inbox** as DCFL (leak): Deterministic context-free languages, defined by deterministic pushdown automata, are a standard named class.
+- Δ 2 P (×1): **to the Inbox** as Δ₂P (race): Δ₂P = P^NP is a named level of the polynomial hierarchy listed in the Complexity Zoo.
+- δ-BPP (×1): not an answer: I cannot confirm this as a standard named class.
+- δ-RP (×1): not an answer: I cannot confirm this as a standard named class.
+- DET (×1): **to the Inbox** as DET (race): DET is the class of problems logspace-reducible to computing the determinant, listed in the Complexity Zoo.
+- DiffAC 0 (×1): **to the Inbox** as DiffAC⁰ (heisenbug): DiffAC⁰ is a named circuit class from the literature on constant-depth circuits.
+- DisNP (×1): not an answer: I cannot confirm this as a standard named class; DistNP is the known one.
+- DistNP (×1): **to the Inbox** as DistNP (leak): DistNP is Levin's class of NP problems with efficiently samplable distributions, a standard named class.
+- DP (×1): **to the Inbox** as DP (leak): DP is the class of differences of two NP languages, defined by Papadimitriou and Yannakakis.
+- DQC1 (×1): **to the Inbox** as DQC1 (heisenbug): DQC1 is deterministic quantum computation with one clean qubit, a named class in quantum complexity theory.
+- DQP (×1): **to the Inbox** as DQP (heisenbug): DQP is dynamic quantum polynomial time, defined by Aaronson and listed in the Complexity Zoo.
+- DSPACE (×1): **to the Inbox** as DSPACE (npe): DSPACE(s(n)) is the standard class of problems solvable in deterministic space bounded by s(n).
+- DTIME (×1): **to the Inbox** as DTIME (npe): DTIME(t(n)) is the standard class of problems solvable in deterministic time bounded by t(n).
+- DTISP (×1): **to the Inbox** as DTISP (race): DTISP(t,s) is the standard class of problems solvable deterministically within both time t and space s.
+- Dyn-FO (×1): **to the Inbox** as DynFO (race): DynFO is the dynamic complexity class of problems maintainable with first-order updates, from Patnaik and Immerman.
+- Dyn-ThC 0 (×1): not an answer: I cannot confirm this notation or class; the closest known one is DynTC⁰, and I am not sure of it.
+- EE (×1): **to the Inbox** as EE (heisenbug): EE is the class of problems solvable in deterministic double-exponential time, listed in the Complexity Zoo.
+- EEE (×1): **to the Inbox** as EEE (heisenbug): EEE is the class of problems solvable in deterministic triple-exponential time, listed in the Complexity Zoo.
+- EESPACE (×1): **to the Inbox** as EESPACE (heisenbug): EESPACE is the class of problems solvable in double-exponential space, listed in the Complexity Zoo.
+- EEXP (×1): the model's name '2EXP' is **in the Inbox only: still rejected in play**: 2EXP, also written EEXP, is the class of problems solvable in double-exponential time.
+- EH (×1): **to the Inbox** as EH (race): EH, the exponential hierarchy, is a named hierarchy of classes in the Complexity Zoo.
+- ELEMENTARY (×1): **to the Inbox** as ELEMENTARY (race): ELEMENTARY is the union of all k-fold exponential time classes, a named class in the Complexity Zoo.
+
+## cpu-side-channel-attack · Name a CPU side-channel attack
+
+- Latest (×1): not an answer: Not a CPU side-channel attack; it's a generic word.
+- Newsletters (×1): not an answer: Not a CPU side-channel attack; it's a publication type.
+- Resources (×1): not an answer: Not a CPU side-channel attack; it's a generic word.
+- Events (×1): not an answer: Not a CPU side-channel attack; it's a generic word.
+- Analytics (×1): not an answer: Not a CPU side-channel attack; it's a generic field.
+- Careers (×1): not an answer: Not a CPU side-channel attack; it's a website section.
+- Compliance (×1): not an answer: Not a CPU side-channel attack; it's a generic concept.
+- Cybercrime (×1): not an answer: Not a named attack; it's a broad category.
+- Enterprise Buyer’s Guides (×1): not an answer: Not a CPU side-channel attack; it's a content type.
+- Identity and Access Management (×1): not an answer: Not a CPU side-channel attack; it's a security discipline.
+- Industry (×1): not an answer: Not a CPU side-channel attack; it's a generic word.
+- Privacy (×1): not an answer: Not a CPU side-channel attack; it's a generic concept.
+- Security (×1): not an answer: Not a named attack; it's a broad category.
+- Vulnerabilities (×1): not an answer: Not a named attack; it's a broad category.
+- ASEAN (×1): not an answer: Not a CPU side-channel attack; it's an international association.
+- India (×1): not an answer: Not a CPU side-channel attack; it's a country.
+- Australia (×1): not an answer: Not a CPU side-channel attack; it's a country.
+- Home (×1): not an answer: Not a CPU side-channel attack; it's a generic word.
+- Meltdown-GP (×1): **to the Inbox** as Meltdown-GP (leak): A named Meltdown variant that leaks data via a general-protection-fault transient execution and cache side channel.
+- Meltdown-NM (×1): **to the Inbox** as Meltdown-NM (race): A named Meltdown variant that leaks data via a device-not-available (#NM) transient execution and cache side channel.
+- Spectre-NG (×1): not an answer: Used as an umbrella term for newer speculative issues rather than a clearly specific named attack, so unsure.
+- Meltdown-RW (×1): not an answer: Unsure this is an established named Meltdown variant.
+- Foreshadow-OS (×1): **to the Inbox** as Foreshadow-NG (OS) (leak): The OS-targeting variant of the Foreshadow (L1 Terminal Fault) transient execution attack that leaks data through the L1 cache.
+- Foreshadow-VMM (×1): **to the Inbox** as Foreshadow-NG (VMM) (race): The hypervisor-targeting variant of the Foreshadow (L1 Terminal Fault) transient execution attack that leaks data through the L1 cache.
+- Foreshadow-SGX (×1): the model's name 'Foreshadow' is already in the bank: The original Foreshadow attack that extracts SGX enclave secrets via L1 cache side channels and transient execution.
+- Meltdown-PK and Meltdown-BND (×1): **to the Inbox** as Meltdown-PK and Meltdown-BND (leak): Named Meltdown-family transient-execution variants from the 2019 systematic evaluation of transient execution attacks.
+- Spectre-BTB-SA-IP and Spectre-BTB-SA-OP (×1): **to the Inbox** as Spectre-BTB-SA-IP and Spectre-BTB-SA-OP (heisenbug): Named branch-target-buffer Spectre variants described in the 2019 transient execution evaluation paper.
+- Starbleed (×1): not an answer: Not a recognised CPU side-channel attack I can confirm.
+- Spectre-BHI (×1): **to the Inbox** as Spectre-BHI (npe): Branch History Injection, a 2024 Spectre-class attack leaking data via branch-predictor state.
+- SQUIP (×1): **to the Inbox** as SQUIP (heisenbug): Scheduler Queue Usage via Interference Probing, a port-contention side channel published in 2021.
+- Reptar (×1): not an answer: An Intel CPU bug (redundant-prefix issue) rather than a data-inferring side channel.
+- SLAM (×1): **to the Inbox** as SLAM (race): Speculative load address mispredictions attack that breaks KASLR via microarchitectural timing, published 2023.
+- TikTag (×1): **to the Inbox** as TikTag (race): 2024 speculative-execution attack that leaks ARM Memory Tagging Extension tags.
+- Indirector (×1): **to the Inbox** as Indirector (heisenbug): High-precision branch target injection attack on the indirect branch predictor, published at USENIX Security 2024.
+- SinkClose (×1): not an answer: An Intel SMM privilege-escalation vulnerability, not a side channel.
+- EntrySign (×1): not an answer: An AMD microcode signature bypass, not a side channel.
+- Transient Scheduler Attacks (×1): **to the Inbox** as Transient Scheduler Attacks (leak): AMD transient-execution attacks (TSA) that leak data through microarchitectural buffers, disclosed in 2025.
+- SysBumps (×1): not an answer: Not confidently recognised as a named CPU side-channel attack.
+- LoongLeak (×1): not an answer: Not confidently recognised as a named CPU side-channel attack.
+- Rowhammer.js (×1): not an answer: A browser-based Rowhammer fault attack, not an inference side channel.
+- Drammer (×1): not an answer: A Rowhammer fault attack for Android privilege escalation, not a side channel.
+- ECCploit (×1): not an answer: A Rowhammer fault attack against ECC memory, not a side channel.
+- Throwhammer (×1): not an answer: A network-based Rowhammer fault attack, not a side channel.
+- RAMBleed (×1): **to the Inbox** as RAMBleed (race): Rowhammer-driven DRAM disclosure attack that leaks secret bits from adjacent memory rows.
+- ZenHammer (×1): not an answer: A Rowhammer fault attack on AMD memory, not a side channel.
+- Phoenix (×1): not an answer: A Rowhammer fault attack on DDR5, not a side channel.
+- LeftoverLocals (×1): not an answer: A GPU local-memory leak, not a CPU side channel.
+- GPUHammer (×1): not an answer: A GPU Rowhammer fault attack, not a CPU side channel.
+- GPUBreach (×1): not an answer: A GPU Rowhammer-based attack, not a CPU side channel.
+- GPUThor (×1): not an answer: Not confidently recognised as a named CPU side-channel attack.
+- BadRAM (×1): not an answer: A memory-module tampering attack on SEV-SNP, not a side channel that infers secrets from microarchitectural timing, caches or power.
+- DDRop (×1): not an answer: Not a recognised named CPU side-channel attack, and I am unsure it exists.
+- LinkedIn (×1): not an answer: A professional networking website, not a CPU attack.
+- Advertise (×1): not an answer: A website navigation link, not a CPU attack.
+- Reprints (×1): not an answer: A website navigation link, not a CPU attack.
+- Add CSO as a Preferred Source in Google Search (×1): not an answer: Website page text, not a CPU attack.
+- Your California Privacy Rights (×1): not an answer: Website page text, not a CPU attack.
+- Awards (×1): not an answer: A website section name, not a CPU attack.
+- Blogs (×1): not an answer: A website section name, not a CPU attack.
+- BrandPosts (×1): not an answer: A website section name, not a CPU attack.
+- Podcasts (×1): not an answer: A website section name, not a CPU attack.
+- Videos (×1): not an answer: A website section name, not a CPU attack.
+- Buyer’s Guides & Enterprise Spotlights (×1): not an answer: A website section name, not a CPU attack.
+- CIO (×1): not an answer: A job title or publication, not a CPU attack.
+- Computerworld (×1): not an answer: An IT publication, not a CPU attack.
+- InfoWorld (×1): not an answer: An IT publication, not a CPU attack.
+- Facebook (×1): not an answer: A social network, not a CPU attack.
+- YouTube (×1): not an answer: A video platform, not a CPU attack.
+- Search (×1): not an answer: A website feature, not a CPU attack.
+- Expert Contributor Network (×1): not an answer: A website section name, not a CPU attack.
+- CPU microcode updates released by Intel (×1): not an answer: A description of patches, not a named side-channel attack.
+- NIST competition finalist (×1): not an answer: A status phrase, not a named CPU attack.
+- disclosed in August 2023 (×1): not an answer: A date phrase, not a named CPU attack.
+- patched in November 2023 (×1): not an answer: A date phrase, not a named CPU attack.
+- was disclosed in August 2023 (×1): not an answer: A date phrase, not a named CPU attack.
+- Spectre based on Linear Address Masking (×1): **to the Inbox** as Spectre-LAM (race): A Spectre-class speculative-execution attack exploiting Linear Address Masking, described in 2025 research by VUSec.
+- StickyTags (×1): not an answer: Not confidently recognised as a named CPU side-channel attack.
+- Intel released a microcode update (×1): not an answer: A vendor patch description, not a named attack.
+- The flaw went undetected for almost two decades (×1): not an answer: A description of a timeline, not a named attack.
+- AMD released microcode and Linux kernel changes (×1): not an answer: A vendor mitigation description, not a named attack.
+- a research paper presented at USENIX Security 2026 (×1): not an answer: A venue description, not a named attack.
+- The attack was disclosed in December 2024 (×1): not an answer: A date statement, not a named attack.
+- DDRop is a memory-bus attack (×1): not an answer: A sentence about a memory-bus attack; not confidently verified as a CPU microarchitectural side channel.
+- Forbes (×1): not an answer: A magazine, not a CPU side-channel attack.
+- Show external content from podigee.com (×1): not an answer: A website UI prompt, not a computing attack.
+
+## cryptographic-hash-function · Name a cryptographic hash function
+
+- Word (×1): not an answer: Word is a word processor, not a cryptographic hash function.
+- List (×1): not an answer: A list is a generic data structure, not a cryptographic hash function.
+- Comparison (×1): not an answer: Comparison is an operation, not a named cryptographic hash function.
+- ECOH (×1): **to the Inbox** as ECOH (race): ECOH is a published SHA-3 candidate hash design by Ferguson et al.
+- FSB (×1): **to the Inbox** as FSB (race): FSB (Fast Syndrome-based hash) is a published SHA-3 candidate design by Augot, Finiasz and Sendrier.
+- GOST (×1): **to the Inbox** as GOST (leak): GOST R 34.11 (Streebog) is the Russian state hash function standard.
+- HAS-160 (×1): **to the Inbox** as HAS-160 (race): HAS-160 is a published Korean hash function standard.
+- Kupyna (×1): **to the Inbox** as Kupyna (race): Kupyna is the Ukrainian hash function standard DSTU 7564.
+- Lane (×1): **to the Inbox** as LANE (race): LANE is a published SHA-3 candidate hash function design.
+- MASH-1 (×1): **to the Inbox** as MASH-1 (heisenbug): MASH-1 is a published hash design standardized in ISO/IEC 10118-2.
+- MASH-2 (×1): **to the Inbox** as MASH-2 (heisenbug): MASH-2 is a published hash design standardized in ISO/IEC 10118-2.
+- SIMD (×1): **to the Inbox** as SIMD (race): SIMD is a published SHA-3 candidate hash function by Gauravaram et al.
+- VSH (×1): **to the Inbox** as VSH (heisenbug): VSH (Very Smooth Hash) is a published provably secure hash design by Contini, Lenstra and Steinfeld.
+- Argon2 (×1): **to the Inbox** as Argon2 (npe): Argon2 is a published password hashing function and Password Hashing Competition winner, specified in RFC 9106.
+- Balloon (×1): **to the Inbox** as Balloon (race): Balloon hashing is a published memory-hard password hashing design by Boneh, Corrigan-Gibbs and Schechter.
+- Catena (×1): **to the Inbox** as Catena (heisenbug): Catena is a published memory-hard password hashing scheme and Password Hashing Competition finalist.
+- Lyra2 (×1): **to the Inbox** as Lyra2 (heisenbug): Lyra2 is a published password hashing scheme and Password Hashing Competition finalist.
+- Makwa (×1): **to the Inbox** as Makwa (heisenbug): Makwa is a published password hashing scheme and Password Hashing Competition finalist.
+- PBKDF2 (×1): not an answer: PBKDF2 is a password-based key derivation function, not a hash function.
+- HKDF (×1): not an answer: HKDF is an HMAC-based key derivation function, not a hash function.
+- KDF1/KDF2 (×1): not an answer: KDF1 and KDF2 are key derivation functions, not hash functions.
+- CBC-MAC (×1): not an answer: CBC-MAC is a message authentication code, not a hash function.
+- DAA (×1): not an answer: DAA (Direct Anonymous Attestation) is a cryptographic protocol, not a hash function.
+- GMAC (×1): not an answer: GMAC is a message authentication code, not a hash function.
+- HMAC (×1): not an answer: HMAC is a keyed message authentication code construction, not a hash function.
+- NMAC (×1): not an answer: A nested MAC construction built on hash functions, not a hash function itself.
+- OMAC / CMAC (×1): not an answer: A block-cipher-based message authentication code, not a hash function.
+- PMAC (×1): not an answer: A parallelizable block-cipher MAC, not a hash function.
+- Poly1305 (×1): not an answer: A one-time message authenticator (MAC), not a hash function.
+- SipHash (×1): not an answer: A keyed pseudorandom function used for hash tables, not a collision-resistant cryptographic hash.
+- UMAC (×1): not an answer: A universal-hashing message authentication code, not a cryptographic hash function.
+- VMAC (×1): not an answer: A MAC based on universal hashing, not a cryptographic hash function.
+- CCM (×1): not an answer: An authenticated encryption mode, not a hash function.
+- CWC (×1): not an answer: An authenticated encryption mode, not a hash function.
+- EAX (×1): not an answer: An authenticated encryption mode, not a hash function.
+- GCM (×1): not an answer: An authenticated encryption mode, not a hash function.
+- IAPM (×1): not an answer: An authenticated encryption mode, not a hash function.
+- OCB (×1): not an answer: An authenticated encryption mode, not a hash function.
+- CRYPTREC (×1): not an answer: A Japanese government cryptographic evaluation project, not a hash function.
+- NESSIE (×1): not an answer: A European cryptographic evaluation project, not a hash function.
+- CNSA (×1): not an answer: An NSA cryptographic suite policy, not a hash function.
+- Salt (×1): not an answer: A random value added to passwords before hashing, not a hash function.
+- Pepper (×1): not an answer: A secret value added to hashed passwords, not a hash function.
+- Cryptanalysis (×1): not an answer: The study of breaking cryptosystems, not a named hash function.
+- Cryptocurrency (×1): not an answer: A category of digital currency, not a hash function.
+- Cryptosystem (×1): not an answer: A general term for a cryptographic system, not a hash function.
+- Cryptovirology (×1): not an answer: A field studying malware that uses cryptography, not a hash function.
+- Kleptography (×1): not an answer: A field studying subversion of cryptosystems, not a hash function.
+- Key (×1): not an answer: A generic cryptographic term, not a hash function.
+- Keygen (×1): not an answer: Short for key generator, a generic term rather than a hash function.
+- Machines (×1): not an answer: A generic word for computers, not a hash function.
+- Ransomware (×1): not an answer: A type of malware, not a hash function.
+- Encryption (×1): not an answer: A general process, not a named hash function.
+- Decryption (×1): not an answer: A general process, not a named hash function.
+- Plaintext (×1): not an answer: An unencrypted message, not a hash function.
+- Codetext (×1): not an answer: Not a recognised hash function or standard.
+- Ciphertext (×1): not an answer: The output of encryption, not a hash function.
+- Kademlia (×1): not an answer: A distributed hash table protocol, not a cryptographic hash function.
+- Steganography (×1): not an answer: Hiding data in other media, not a hash function.
+- Category (×1): not an answer: A generic word, not a hash function.
+- Function (×1): not an answer: A generic word, not a named hash function.
+- Algorithm (×1): not an answer: A generic word, not a named hash function.
+- SHA3 -224 (×1): **to the Inbox** as SHA3-224 (leak): A standardised SHA-3 variant defined in FIPS 202.
+- SHA3 -384 (×1): **to the Inbox** as SHA3-384 (leak): A standardised SHA-3 variant defined in FIPS 202.
+- HAVAL-3-128 (×1): **to the Inbox** as HAVAL-3-128 (heisenbug): A published HAVAL design with 3 passes and 128-bit output.
+- HAVAL-3-160 (×1): **to the Inbox** as HAVAL-3-160 (heisenbug): A published HAVAL design with 3 passes and 160-bit output.
+- HAVAL-3-192 (×1): **to the Inbox** as HAVAL-3-192 (heisenbug): A published HAVAL design with 3 passes and 192-bit output.
+- HAVAL-3-224 (×1): **to the Inbox** as HAVAL-3-224 (heisenbug): A published HAVAL design with 3 passes and 224-bit output.
+- HAVAL-3-256 (×1): **to the Inbox** as HAVAL-3-256 (heisenbug): A published HAVAL design with 3 passes and 256-bit output.
+- HAVAL-4-128 (×1): **to the Inbox** as HAVAL-4-128 (heisenbug): A published HAVAL design with 4 passes and 128-bit output.
+- HAVAL-4-160 (×1): **to the Inbox** as HAVAL-4-160 (heisenbug): A published HAVAL design with 4 passes and 160-bit output.
+- HAVAL-4-192 (×1): **to the Inbox** as HAVAL-4-192 (heisenbug): A published HAVAL design with 4 passes and 192-bit output.
+- HAVAL-4-224 (×1): **to the Inbox** as HAVAL-4-224 (heisenbug): A published HAVAL design with 4 passes and 224-bit output.
+- HAVAL-4-256 (×1): **to the Inbox** as HAVAL-4-256 (heisenbug): A published HAVAL design with 4 passes and 256-bit output.
+- HAVAL-5-128 (×1): **to the Inbox** as HAVAL-5-128 (heisenbug): A published HAVAL design with 5 passes and 128-bit output.
+- HAVAL-5-160 (×1): **to the Inbox** as HAVAL-5-160 (heisenbug): A 5-pass, 160-bit output variant of the HAVAL hash family published by Zheng, Pieprzyk and Seberry in 1992.
+- HAVAL-5-192 (×1): **to the Inbox** as HAVAL-5-192 (heisenbug): A 5-pass, 192-bit output variant of the HAVAL hash family published by Zheng, Pieprzyk and Seberry in 1992.
+- HAVAL-5-224 (×1): **to the Inbox** as HAVAL-5-224 (heisenbug): A 5-pass, 224-bit output variant of the HAVAL hash family published by Zheng, Pieprzyk and Seberry in 1992.
+- HAVAL-5-256 (×1): **to the Inbox** as HAVAL-5-256 (race): A 5-pass, 256-bit output variant of the HAVAL hash family published by Zheng, Pieprzyk and Seberry in 1992.
+- RIPEMD-256 (×1): **to the Inbox** as RIPEMD-256 (race): A 256-bit variant of the RIPEMD hash design published by Dobbertin, Bosselaers and Preneel in 1996.
+- Tiger-192 (×1): **to the Inbox** as Tiger-192 (leak): The default 192-bit output of the Tiger hash published by Anderson and Biham in 1996.
+- Tiger-160 (×1): **to the Inbox** as Tiger-160 (race): A truncated 160-bit output variant of the Tiger hash published by Anderson and Biham in 1996.
+- Tiger-128 (×1): **to the Inbox** as Tiger-128 (heisenbug): A truncated 128-bit output variant of the Tiger hash published by Anderson and Biham in 1996.
+- Size (×1): not an answer: A generic word, not a named hash function.
+- Attacks (×1): not an answer: A generic word for a category of cryptanalysis, not a named hash function.
+- Design (×1): not an answer: A generic word, not a named hash function.
+- Standardization (×1): not an answer: A generic word for a process, not a named hash function.
+- Utilization (×1): not an answer: A generic word, not a named hash function.
+- General (×1): not an answer: A generic word, not a named hash function.
+- Mathematics (×1): not an answer: A field of study, not a named hash function.
+- ChaCha20 (×1): not an answer: A stream cipher, not a hash function.
+- Website (×1): not an answer: A generic word, not a named hash function.
+- Specification (×1): not an answer: A type of document, not a named hash function.
+- RFC (×1): not an answer: A document series, not a named hash function.
+- FAPSI (×1): not an answer: A Russian government communications agency, not a hash function.
+- GOST 28147-89 (×1): not an answer: The Soviet/Russian block cipher standard, not a hash function (the GOST hash is GOST R 34.11-94).
+- NSA (×1): not an answer: A government agency, not a hash function.
+- Rounds (×1): not an answer: A generic term for iterations in a cipher or hash, not a named hash function.
+- Endian (×1): not an answer: A byte-order term, not a named hash function.
+- Digest (×1): not an answer: A generic term for a hash output, not a named hash function.
+- Block (×1): not an answer: A generic word for a unit of data, not a named hash function.
+- Length (×1): not an answer: A generic word, not a named hash function.
+- OMAC (×1): not an answer: A message authentication code mode, not a hash function.
+- CMAC (×1): not an answer: A message authentication code, not a hash function.
+- Cryptography (×1): not an answer: The field itself, not a hash function.
+- Name (×1): not an answer: A generic word, not a hash function.
+- CRC-8 (×1): not an answer: A non-cryptographic checksum.
+- CRC-16 (×1): not an answer: A non-cryptographic checksum.
+- CRC-32 (×1): not an answer: A non-cryptographic checksum.
+- CRC-64 (×1): not an answer: A non-cryptographic checksum.
+- Adler-32 (×1): not an answer: A non-cryptographic checksum.
+- Buzhash (×1): not an answer: A non-cryptographic rolling hash.
+- MurmurHash (×1): not an answer: A non-cryptographic hash.
+- SpookyHash (×1): not an answer: A non-cryptographic hash.
+- KMAC (×1): not an answer: A keyed MAC built on Keccak, not a hash function.
+- Poly1305-AES (×1): not an answer: A message authentication code, not a hash function.
+- BLAKE2X (×1): **to the Inbox** as BLAKE2X (race): An extendable-output variant of the published BLAKE2 cryptographic hash design.
+- CRC (×1): not an answer: A non-cryptographic checksum family.
+- Checksum (×1): not an answer: A generic term, not a named hash function.
+- Quasigroup (×1): not an answer: A algebraic structure, not a named hash function.
+- Bernstein (×1): not an answer: A surname, not a named hash function.
+- NLFSR (×1): not an answer: A shift register construction, not a hash function.
+- PRF (×1): not an answer: A pseudorandom function concept, not a named hash function.
+
+## data-structure · Name a data structure
+
+- Character (×1): not an answer: A primitive data type, not a data structure.
+- Fixed-point representation of the rationals (×1): not an answer: A number representation scheme, not a data structure.
+- Symbol (×1): not an answer: A data type, not a named data structure.
+- Enumerated type (×1): not an answer: A data type construct, not a data structure.
+- Complex (×1): not an answer: A numeric data type, not a data structure.
+- String (×1): not an answer: Usually treated as a primitive data type, so not a clear named data structure.
+- Union (×1): not an answer: Ambiguous on its own; a language type construct, not a clearly named data structure.
+- Main article (×1): not an answer: A Wikipedia hatnote, not a data structure.
+- Multimap (×1): **to the Inbox** as Multimap (leak): An associative container mapping each key to multiple values, as in C++ std::multimap.
+- Multiset (×1): **to the Inbox** as Multiset (leak): A set-like collection that allows repeated elements, also called a bag.
+- Bit field (×1): **to the Inbox** as Bit field (leak): A compact structure packing values into specific bit positions, as in C struct bit fields.
+- Bitboard (×1): **to the Inbox** as Bitboard (heisenbug): A 64-bit integer used as a board or set representation, common in chess engines.
+- Control table (×1): not an answer: Too ambiguous as a named data structure to accept.
+- Image (×1): not an answer: Refers to data, not a data structure.
+- Dope vector (×1): **to the Inbox** as Dope vector (heisenbug): Fortran's runtime descriptor storing an array's bounds, stride, and address.
+- Hashed array tree (×1): **to the Inbox** as Hashed array tree (heisenbug): A hash-table-like array structure with dynamically growing bucket arrays, described by Sitarski.
+- Lookup table (×1): **to the Inbox** as Lookup table (npe): A precomputed array or table used to replace runtime computation with indexed lookup.
+- Parallel array (×1): **to the Inbox** as Parallel array (leak): Several arrays sharing an index so that related fields are stored separately.
+- Sorted array (×1): **to the Inbox** as Sorted array (npe): An array whose elements are kept in sorted order, enabling binary search.
+- Sparse matrix (×1): **to the Inbox** as Sparse matrix (npe): A matrix storing only its non-zero entries, using formats like COO or CSR.
+- Iliffe vector (×1): **to the Inbox** as Iliffe vector (heisenbug): A multidimensional array represented as a vector of pointers to subarrays, named after John Iliffe.
+- Variable-length array (×1): **to the Inbox** as Variable-length array (leak): An array whose size is determined at runtime, as in C99 VLAs.
+- Linked list also known as a Singly linked list (×1): the model's name 'Singly linked list' is already in the bank: A chain of nodes each pointing to the next, the most common linked list form.
+- Association list (×1): **to the Inbox** as Association list (leak): A Lisp-style list of key-value pairs, also called an alist.
+- Self-organizing list (×1): **to the Inbox** as Self-organizing list (heisenbug): A list that reorders elements on access, such as move-to-front, to speed later lookups.
+- VList (×1): **to the Inbox** as VList (heisenbug): Bagwell's VList is a real list structure with fast indexing and concatenation, but few players would know it.
+- Conc-tree list (×1): **to the Inbox** as Conc-tree list (heisenbug): Conc-trees are a real parallel-friendly sequence structure from Prokopec et al., and few players would know them.
+- Doubly connected edge list also known as half-edge (×1): **to the Inbox** as Doubly connected edge list (race): The DCEL, also called half-edge, is a real planar-subdivision structure from computational geometry, known mainly to specialists.
+- Difference list (×1): **to the Inbox** as Difference list (leak): A difference list is a real functional-programming representation for O(1) append, and programmers fairly often meet it.
+- Left-child right-sibling binary tree (×1): **to the Inbox** as Left-child right-sibling binary tree (race): This is a real representation of general trees as binary trees, described by Knuth, and it is rarely thought of.
+- Pagoda (×1): not an answer: I can't confirm a named data structure called Pagoda, so I'm treating it as not a member.
+- Randomized binary search tree (×1): **to the Inbox** as Randomized binary search tree (race): Randomized BSTs (treaps-like, Martínez and Roura) are a real named structure, but uncommon in recall.
+- Self-balancing binary search tree (×1): not an answer: This is a category of structures rather than one named instance.
+- T-tree (×1): **to the Inbox** as T-tree (heisenbug): The T-tree is a real in-memory database index by Lehman and Carey, and very few players would think of it.
+- Tango tree (×1): **to the Inbox** as Tango tree (heisenbug): The Tango tree is a real self-adjusting BST from Demaine et al., known mainly to researchers.
+- Threaded binary tree (×1): **to the Inbox** as Threaded binary tree (race): Threaded binary trees (Perlis and Thornton) are a real named structure, but rarely the first answer.
+- WAVL tree (×1): **to the Inbox** as WAVL tree (heisenbug): The WAVL tree is a real rank-based balanced BST from Haeupler et al., and very few players would know it.
+- Weight-balanced tree (×1): **to the Inbox** as Weight-balanced tree (race): Weight-balanced trees (Nievergelt and Reingold) are a real BST family, but uncommon in recall.
+- Zip tree (×1): **to the Inbox** as Zip tree (heisenbug): The zip tree is a real randomized BST from Tarjan et al. (2019), and very few players would think of it.
+- B*-tree (×1): **to the Inbox** as B*-tree (leak): The B*-tree is a real B-tree variant that database and filesystem students sometimes meet.
+- Dancing tree (×1): **to the Inbox** as Dancing tree (heisenbug): Knuth's dancing trees are a real backtracking structure from his dancing-links work, and very few players would know them.
+- Queap (×1): **to the Inbox** as Queap (heisenbug): The queap is a real self-adjusting priority queue from Iacono and Özkan, known mainly to researchers.
+- Bx-tree (×1): **to the Inbox** as Bx-tree (heisenbug): The Bx-tree is a real B+-tree-based index for moving objects from Jensen et al., and very few players would know it.
+- B-heap (×1): not an answer: I am unsure this is an established named data structure, so I'm treating it as not a member.
+- Weak heap (×1): **to the Inbox** as Weak heap (race): The weak heap is a real priority queue from Dutton (1993), but rarely recalled.
+- AF-heap (×1): not an answer: I can't confirm an established data structure by this name, so I'm treating it as not a member.
+- Leonardo heap (×1): **to the Inbox** as Leonardo heap (heisenbug): The Leonardo heap is a real structure from Dijkstra's smoothsort, and very few players would think of it.
+- 2–3 heap (×1): **to the Inbox** as 2-3 heap (heisenbug): The 2-3 heap is a real heap variant from Takaoka (1999), and very few players would know it.
+- Beap (×1): not an answer: I can't confirm a named data structure called beap, so I'm treating it as not a member.
+- Ternary heap (×1): **to the Inbox** as Ternary heap (race): A ternary heap is a real named d-ary heap with d=3, but it is rarely the first answer.
+- Compressed suffix array (×1): **to the Inbox** as Compressed suffix array (race): Sadakane's space-efficient suffix array variant used in compressed text indexing.
+- FM-index (×1): **to the Inbox** as FM-index (heisenbug): Ferragina-Manzini compressed full-text index built on the Burrows-Wheeler transform.
+- Generalised suffix tree (×1): **to the Inbox** as Generalized suffix tree (leak): Suffix tree over a set of strings, standard in string-algorithms texts.
+- X-fast trie (×1): **to the Inbox** as X-fast trie (race): Willard's integer predecessor structure from 1983.
+- Y-fast trie (×1): **to the Inbox** as Y-fast trie (race): Willard's space-improved successor to the X-fast trie.
+- Ternary search tree (×1): **to the Inbox** as Ternary search tree (leak): Bentley and Sedgewick's trie-like string search tree with three children per node.
+- Ternary tree (×1): **to the Inbox** as Ternary tree (leak): Tree in which each node has at most three children, a standard named structure.
+- K-ary tree (×1): **to the Inbox** as K-ary tree (npe): General tree with at most k children per node, taught in most CS courses.
+- And–or tree (×1): **to the Inbox** as AND-OR tree (race): Goal-reduction and game-search tree with AND and OR node types.
+- SPQR-tree (×1): **to the Inbox** as SPQR-tree (heisenbug): Decomposition tree of a biconnected graph into triconnected components, from Di Battista and Tamassia.
+- Spaghetti stack (×1): **to the Inbox** as Spaghetti stack (race): Stack with tree-shaped branching frames, used in some language implementations and described in the literature.
+- Disjoint-set data structure (×1): **to the Inbox** as Disjoint-set data structure (leak): Union-find structure tracking partitions into disjoint sets.
+- Enfilade (×1): **to the Inbox** as Enfilade (heisenbug): Ted Nelson's hierarchical data structure from the Xanadu project.
+- Exponential tree (×1): **to the Inbox** as Exponential search tree (heisenbug): Andersson's search tree with exponentially growing branching, a named structure in the literature.
+- Rose tree (×1): **to the Inbox** as Rose tree (race): Multi-way tree whose nodes hold arbitrary numbers of children, used in functional programming.
+- Range tree (×1): **to the Inbox** as Range tree (leak): Multidimensional search tree for orthogonal range queries, standard in computational geometry.
+- Bin (×1): not an answer: Generic word for a bucket, not a named data structure.
+- Implicit k-d tree (×1): **to the Inbox** as Implicit k-d tree (heisenbug): Array-based k-d tree variant listed among k-d tree variants.
+- Min/max k-d tree (×1): **to the Inbox** as Min/max k-d tree (heisenbug): k-d tree variant that stores min and max bounds per node, listed among k-d tree variants.
+- Relaxed k-d tree (×1): **to the Inbox** as Relaxed k-d tree (heisenbug): k-d tree variant that relaxes the splitting rule, listed among k-d tree variants.
+- Adaptive k-d tree (×1): **to the Inbox** as Adaptive k-d tree (heisenbug): k-d tree variant that chooses splits adaptively to the data, listed among k-d tree variants.
+- Linear octree (×1): **to the Inbox** as Linear octree (heisenbug): Octree stored as a sorted list of locational codes rather than linked nodes.
+- Z-order (×1): not an answer: Z-order is a space-filling curve or ordering scheme, not a data structure.
+- UB-tree (×1): **to the Inbox** as UB-tree (heisenbug): Universal B-tree for multidimensional indexing, from Bayer, Markl and Ramsak.
+- R+ tree (×1): **to the Inbox** as R+ tree (race): Variant of the R-tree that avoids overlapping node regions, from Sellis et al. 1987.
+- R* tree (×1): **to the Inbox** as R*-tree (leak): A real R-tree variant for spatial indexing, introduced by Beckmann et al. in 1990.
+- Hilbert R-tree (×1): **to the Inbox** as Hilbert R-tree (race): A real R-tree variant that orders entries along a Hilbert curve for spatial indexing.
+- X-tree (×1): **to the Inbox** as X-tree (race): A real R-tree-family spatial index that avoids node overlap in high dimensions.
+- Metric tree (×1): **to the Inbox** as Metric tree (race): A recognised family of tree structures for indexing data in metric spaces.
+- Cover tree (×1): **to the Inbox** as Cover tree (heisenbug): A real metric-space tree for nearest-neighbour search, described by Beygelzimer et al. in 2006.
+- M-tree (×1): **to the Inbox** as M-tree (heisenbug): A real balanced metric-space access method for similarity search, by Ciaccia et al. in 1997.
+- VP-tree (×1): **to the Inbox** as VP-tree (heisenbug): A real vantage-point tree for nearest-neighbour search in metric spaces.
+- Bounding interval hierarchy (×1): **to the Inbox** as Bounding interval hierarchy (race): A real spatial hierarchy used for ray tracing and collision detection.
+- Bounding volume hierarchy (×1): **to the Inbox** as Bounding volume hierarchy (leak): A real tree of bounding volumes used in ray tracing and collision detection.
+- BSP tree (×1): **to the Inbox** as Binary space partitioning tree (leak): A real tree that recursively partitions space with hyperplanes, used in graphics and games.
+- Rapidly exploring random tree (×1): not an answer: It is primarily a sampling-based motion-planning algorithm rather than a data structure.
+- Parse tree (×1): **to the Inbox** as Parse tree (npe): A standard tree structure representing the syntactic derivation of input in compilers and parsers.
+- Decision tree (×1): **to the Inbox** as Decision tree (npe): A standard tree structure that organizes decisions and classifications, widely taught as a data structure.
+- Alternating decision tree (×1): **to the Inbox** as Alternating decision tree (race): A real boosting-based tree classifier from Freund and Mason, a variant of the decision tree.
+- Game tree (×1): **to the Inbox** as Game tree (leak): A real tree structure that represents the possible states and moves of a game.
+- Expectiminimax tree (×1): not an answer: Expectiminimax is a search algorithm for games with chance, not a data structure.
+- Expression tree (×1): **to the Inbox** as Expression tree (npe): A real binary tree that represents arithmetic or logical expressions with operators as internal nodes.
+- PQ tree (×1): **to the Inbox** as PQ-tree (heisenbug): A real tree structure from Booth and Lueker for representing families of permutations.
+- Approximate Membership Query Filter Bloom filter (×1): the model's name 'Bloom filter' is already in the bank: The description matches the Bloom filter, a real probabilistic set-membership structure.
+- Distributed hash table (×1): **to the Inbox** as Distributed hash table (leak): A real decentralised structure that maps keys to nodes in peer-to-peer networks.
+- Double hashing (×1): not an answer: It is a collision-resolution probing technique for hash tables, not a data structure itself.
+- Dynamic perfect hash table (×1): **to the Inbox** as Dynamic perfect hash table (heisenbug): A real hash table from Dietzfelbinger et al. that supports updates while keeping worst-case constant lookup.
+- Hash trie (×1): **to the Inbox** as Hash trie (heisenbug): A real trie-based hash structure, closely related to the hash array mapped trie.
+- Koorde (×1): **to the Inbox** as Koorde (heisenbug): A real constant-degree distributed hash table from Kaashoek and Karger in 2003.
+- Prefix hash tree (×1): **to the Inbox** as Prefix hash tree (heisenbug): A real distributed index built on a DHT, described by Chawathe et al.
+- Rolling hash (×1): not an answer: A hashing technique, not a data structure.
+- MinHash (×1): not an answer: A sketching technique for estimating set similarity, not a named data structure.
+- Ctrie (×1): **to the Inbox** as Ctrie (heisenbug): A concurrent hash array mapped trie, a real data structure from Prokopec et al.
+- Graph-structured stack (×1): **to the Inbox** as Graph-structured stack (heisenbug): A graph-based stack used in Tomita's GLR parsing algorithm.
+- Scene graph (×1): **to the Inbox** as Scene graph (leak): A tree or graph structure for organizing objects in graphics and game engines.
+- Decision tree Binary decision diagram (×1): not an answer: Two different names run together, so it is not a single named structure as typed.
+- Zero-suppressed decision diagram (×1): **to the Inbox** as Zero-suppressed decision diagram (heisenbug): A real variant of binary decision diagrams (ZDD) used for representing sparse sets.
+- And-inverter graph (×1): **to the Inbox** as And-inverter graph (heisenbug): A real graph structure for representing Boolean logic in circuit synthesis.
+- Propositional directed acyclic graph (×1): **to the Inbox** as Propositional directed acyclic graph (heisenbug): A real DAG representation for propositional formulas used in knowledge compilation (PDAG).
+- Multigraph (×1): **to the Inbox** as Multigraph (race): A graph type allowing multiple edges between the same vertices, a recognized graph data structure.
+- Hypergraph (×1): **to the Inbox** as Hypergraph (race): A graph generalization whose edges join any number of vertices, used as a data structure in libraries.
+- Lightmap (×1): not an answer: A baked texture of lighting data in graphics, not a data structure in the CS sense.
+- Winged edge (×1): **to the Inbox** as Winged edge (heisenbug): A mesh data structure introduced by Baumgart for polygon boundary representation.
+- Quad-edge (×1): **to the Inbox** as Quad-edge (heisenbug): A planar subdivision data structure by Guibas and Stolfi.
+- Routing table (×1): not an answer: A generic networking lookup table concept, not a named data structure.
+- E-graph (×1): **to the Inbox** as E-graph (heisenbug): A data structure for equality saturation, used in the egg library and related compilers.
+- List of algorithms (×1): not an answer: A reference article title, not a data structure.
+- Purely functional data structure (×1): not an answer: A general category of structures, not a named instance.
+- Collection (×1): not an answer: A generic abstract term rather than a specific named data structure.
+- Container (×1): not an answer: A generic abstract term rather than a specific named data structure.
+- Associative array Multimap (×1): not an answer: Two different names run together, so it is not a single named structure as typed.
+- Retrieval Data Structure (×1): not an answer: A broad category term from succinct data structure literature, not a single named instance.
+- Priority queue Double-ended priority queue (×1): not an answer: Two different names run together, so it is not a single named structure as typed.
+- Set Multiset (×1): not an answer: Two different names run together, so it is not a single named structure as typed.
+- Binary search tree AA tree (×1): not an answer: Two different names run together, so it is not a single named structure as typed.
+- Self-balancing tree (×1): not an answer: A family of structures, not a single named instance.
+- Heap Binary heap (×1): the model's name 'Heap' is already in the bank: Heap is a real structure, and binary heap is its common variant.
+- R-tree R* tree (×1): the model's name 'R-tree' is already in the bank: R-tree is a real spatial index structure, and R* tree is a named variant.
+- Trie Hash tree (×1): the model's name 'Trie' is already in the bank: Trie is a real prefix-tree structure; hash tree is a separate term.
+- Binary decision diagram (×1): **to the Inbox** as Binary decision diagram (leak): A real, named graph-based structure used in logic and verification.
+- List of data structures (×1): not an answer: A reference article title, not a data structure.
+- Structure (×1): not an answer: Too generic to name a specific data structure.
+- Types (×1): not an answer: Not a data structure.
+- Abstract (×1): not an answer: Incomplete; abstract data type is a concept, not an instance.
+- Linked (×1): not an answer: Incomplete; only 'linked list' would name a structure.
+- data structures (×1): not an answer: The category itself, not an instance.
+- running times (×1): not an answer: A complexity measure, not a data structure.
+- Primitive type (×1): not an answer: A data type category, not a structure for organizing data.
+- Boolean (×1): not an answer: A primitive data type, not a structure for organizing data.
+- true (×1): not an answer: A value, not a data structure.
+- false (×1): not an answer: A value, not a data structure.
+- Floating-point (×1): not an answer: A number representation, not a data structure.
+- others (×1): not an answer: Not a named data structure.
+- Fixed-point (×1): not an answer: A number representation, not a data structure.
+- Integer (×1): not an answer: A primitive data type, not a data structure.
+- Reference (×1): not an answer: A concept about addressing data, not a data structure.
+- pointer (×1): not an answer: A reference to data, not a structure for organizing it.
+- complex numbers (×1): not an answer: A mathematical concept, not a data structure.
+- Composite type (×1): not an answer: A category of types, not a named structure.
+- Record (×1): **to the Inbox** as Record (npe): Record (struct) is a named, widely used structure for grouping fields.
+
+## database · Name a database
+
+- Open source (×1): not an answer: A licensing model, not a named database system.
+- HSQLDB (×1): **to the Inbox** as HSQLDB (leak): A named open-source Java relational DBMS with its own documentation.
+- Britton Lee IDMs (×1): **to the Inbox** as Britton Lee IDM (heisenbug): Britton Lee's IDM series of dedicated database machines is a documented named product.
+- Cornerstone (×1): not an answer: Unsure of a database product by this name; the known Cornerstone products are not DBMSs.
+- DM/BasisPlus (×1): **to the Inbox** as DM/BASIS Plus (heisenbug): A named Pick-style multivalue DBMS (BASIS/BASISPlus) with documented releases.
+- Google Fusion Tables (×1): **to the Inbox** as Google Fusion Tables (race): A named Google web service that stored and queried tabular data as a database.
+- IBM Business System 12 (×1): **to the Inbox** as IBM Business System 12 (heisenbug): A named IBM database system (BS12) documented in computing history references.
+- IBM System R (×1): **to the Inbox** as IBM System R (leak): The named IBM research prototype that introduced SQL and relational DBMS design.
+- Pick (×1): **to the Inbox** as Pick (race): A named multivalue database system family, the basis of the Pick model.
+- PRTV (×1): **to the Inbox** as PRTV (heisenbug): The Peterlee Relational Test Vehicle, a named research relational DBMS.
+- QBE (×1): not an answer: Query-By-Example is a query language, not a named database system.
+- IBM SQL/DS (×1): **to the Inbox** as IBM SQL/DS (race): A named IBM relational DBMS, the predecessor to DB2 on VSE and VM.
+- Sybase SQL Server (×1): **to the Inbox** as Sybase SQL Server (leak): Sybase's named relational DBMS, later renamed SAP ASE.
+- StarBase Adabas D (×1): not an answer: Adabas D is a real Software AG DBMS, but the combined 'StarBase' name is not a recognized product.
+- IBM PRTV (×1): the model's name 'PRTV' is **in the Inbox only: still rejected in play**: PRTV was an IBM research relational DBMS, the same system as PRTV.
+- DB-Engine Ranking list (×1): not an answer: A ranking publication, not a database system.
+- Relational list (×1): not an answer: A category, not a named database system.
+- Key–value (×1): not an answer: A data model category, not a named database system.
+- Column-oriented list (×1): not an answer: A category of databases, not a named database system.
+- Wide-column store (×1): not an answer: A category of databases, not a named database system.
+- Graph (×1): not an answer: A data model category, not a named database system.
+- NoSQL (×1): not an answer: A family of database designs, not a named database system.
+- NewSQL (×1): not an answer: A family of database designs, not a named database system.
+- In-memory list (×1): not an answer: A category of databases, not a named database system.
+- Multi-model comparison (×1): not an answer: A comparison topic, not a named database system.
+- Cloud (×1): not an answer: Cloud is a deployment model, not a named database management system.
+- Database (×1): not an answer: Database is a generic term, not a named database management system.
+- ACID (×1): not an answer: ACID is a set of transaction properties, not a database management system.
+- Armstrong's axioms (×1): not an answer: Armstrong's axioms are inference rules for functional dependencies, not a database management system.
+- Codd's 12 rules (×1): not an answer: Codd's 12 rules are criteria for relational systems, not a database management system.
+- CAP theorem (×1): not an answer: The CAP theorem is a distributed-systems principle, not a database management system.
+- CRUD (×1): not an answer: CRUD is a set of basic data operations, not a database management system.
+- Data orientation (×1): not an answer: Data orientation is a storage design concept, not a database management system.
+- Null (×1): not an answer: Null is a special marker value, not a database management system.
+- Candidate key (×1): not an answer: A candidate key is a relational schema concept, not a database management system.
+- Foreign key (×1): not an answer: A foreign key is a schema constraint, not a database management system.
+- PACELC design principle (×1): not an answer: PACELC is a distributed-systems design principle, not a database management system.
+- Superkey (×1): not an answer: A superkey is a relational schema concept, not a database management system.
+- Surrogate key (×1): not an answer: A surrogate key is a schema design concept, not a database management system.
+- Unique key (×1): not an answer: A unique key is a schema constraint, not a database management system.
+- Relation table (×1): not an answer: A relation table is a generic schema object, not a named database management system.
+- View (×1): not an answer: A view is a database object, not a database management system.
+- Transaction (×1): not an answer: A transaction is a unit of work, not a database management system.
+- Transaction log (×1): not an answer: A transaction log is a recovery mechanism, not a database management system.
+- Trigger (×1): not an answer: A trigger is a database object, not a database management system.
+- Stored procedure (×1): not an answer: A stored procedure is a database object, not a database management system.
+- Cursor (×1): not an answer: A cursor is a query-result iterator, not a database management system.
+- Partition (×1): not an answer: A partition is a data-division technique, not a database management system.
+- Concurrency control (×1): not an answer: Concurrency control is a mechanism, not a database management system.
+- Data dictionary (×1): not an answer: A data dictionary is a metadata catalogue, not a database management system.
+- JDBC (×1): not an answer: JDBC is a Java API for connecting to databases, not a database management system.
+- XQJ (×1): not an answer: XQJ is an XQuery API for Java, not a database management system.
+- ODBC (×1): not an answer: ODBC is a standard database access API, not a database management system.
+- Query language (×1): not an answer: A query language is a concept for interacting with databases, not a named database system.
+- Query optimizer (×1): not an answer: A query optimizer is a component of a database system, not a named database.
+- Query rewriting system (×1): not an answer: A query rewriting system is a general technique, not a named database.
+- Query plan (×1): not an answer: A query plan is an execution strategy, not a database.
+- Administration (×1): not an answer: Administration is an activity, not a named database.
+- Query optimization (×1): not an answer: Query optimization is a process, not a named database.
+- Replication (×1): not an answer: Replication is a technique, not a named database.
+- Sharding (×1): not an answer: Sharding is a partitioning technique, not a named database.
+- Database models (×1): not an answer: Database models are a category of concepts, not a named database.
+- Database normalization (×1): not an answer: Database normalization is a design process, not a named database.
+- Database storage (×1): not an answer: Database storage is a general concept, not a named database.
+- Distributed database (×1): not an answer: A distributed database is a category, not a specific named system.
+- Referential integrity (×1): not an answer: Referential integrity is a constraint concept, not a named database.
+- Relational algebra (×1): not an answer: Relational algebra is a mathematical formalism, not a named database.
+- Relational calculus (×1): not an answer: Relational calculus is a mathematical formalism, not a named database.
+- Relational model (×1): not an answer: The relational model is a theoretical framework, not a named database.
+- Transaction processing (×1): not an answer: Transaction processing is a concept, not a named database.
+- Category (×1): not an answer: Category is not a named database.
+- Outline (×1): not an answer: Outline is not a named database.
+- Name (×1): not an answer: Name is not a named database.
+- 4th Dimension (×1): **to the Inbox** as 4th Dimension (race): 4th Dimension (now 4D) is a real, named commercial database management system from 4D SAS.
+- Access Database Engine (×1): **to the Inbox** as Access Database Engine (leak): The Access Database Engine (Jet/ACE) is Microsoft's named database engine behind Access.
+- Actian Vector (×1): **to the Inbox** as Actian Vector (race): Columnar analytic DBMS, formerly VectorWise, from Actian.
+- Actian Zen (×1): **to the Inbox** as Actian Zen (heisenbug): Embedded database from Actian, formerly Btrieve.
+- Adabas D (×1): **to the Inbox** as Adabas D (heisenbug): Software AG's Adabas variant for distributed systems.
+- Airtable (×1): **to the Inbox** as Airtable (npe): Cloud database and spreadsheet platform, widely called a database.
+- Altibase (×1): **to the Inbox** as Altibase (race): Korean in-memory and hybrid relational DBMS.
+- Aster Data Systems (×1): **to the Inbox** as Aster Data nCluster (race): Aster Data's MPP analytic database, now part of Teradata.
+- CA Datacom (×1): **to the Inbox** as CA Datacom/DB (heisenbug): CA Technologies' mainframe relational DBMS.
+- Clarion (×1): not an answer: Primarily a 4GL development environment, not clearly a named DBMS.
+- Clustrix (×1): **to the Inbox** as Clustrix (heisenbug): Distributed NewSQL relational database, later acquired by MariaDB.
+- CUBRID (×1): **to the Inbox** as CUBRID (race): Open-source relational DBMS from Korea.
+- DataEase (×1): not an answer: A BI and data visualization tool, not a database management system.
+- DataFlex (×1): not an answer: Primarily a 4GL development language, not clearly a named DBMS.
+- Dataphor (×1): **to the Inbox** as Dataphor (heisenbug): Alphora's D language and DBMS platform.
+- EnterpriseDB (×1): **to the Inbox** as EDB Postgres Advanced Server (race): Commercial PostgreSQL-based DBMS from EnterpriseDB.
+- eXtremeDB (×1): **to the Inbox** as eXtremeDB (heisenbug): Embedded in-memory DBMS from McObject.
+- FileMaker Pro (×1): **to the Inbox** as FileMaker Pro (npe): Claris/FileMaker's relational database application.
+- FrontBase (×1): **to the Inbox** as FrontBase (heisenbug): SQL relational DBMS from FrontBase Inc.
+- GaussDB (×1): **to the Inbox** as GaussDB (race): Huawei's enterprise relational DBMS.
+- H2 (×1): **to the Inbox** as H2 (npe): Lightweight Java SQL database, common in development and testing.
+- Helix (×1): not an answer: No clearly named DBMS by this name; the best-known Helix is Perforce version control.
+- IBM Lotus Approach (×1): **to the Inbox** as IBM Lotus Approach (heisenbug): Desktop database and spreadsheet application from IBM Lotus.
+- Infobright (×1): **to the Inbox** as Infobright (heisenbug): Column-oriented analytic database, MySQL-based.
+- InterBase (×1): **to the Inbox** as InterBase (race): Embedded and server relational DBMS from Borland and Embarcadero, origin of Firebird.
+- InterSystems Caché (×1): **to the Inbox** as InterSystems Caché (heisenbug): Object-oriented and multidimensional DBMS from InterSystems.
+- Linter SQL RDBMS (×1): **to the Inbox** as Linter SQL RDBMS (heisenbug): Embedded SQL relational DBMS from Linter Software.
+- MaxDB (×1): **to the Inbox** as MaxDB (race): SAP's open-source relational DBMS, known mainly to SAP and MySQL-era users.
+- Microsoft Visual FoxPro (×1): **to the Inbox** as Microsoft Visual FoxPro (leak): Microsoft's xBase-family database development system and DBMS, once widely used.
+- Mimer SQL (×1): **to the Inbox** as Mimer SQL (race): Swedish commercial relational database management system from Mimer Information Technology.
+- mSQL (×1): **to the Inbox** as mSQL (leak): Mini SQL, a lightweight relational database from Hughes Technologies.
+- NexusDB (×1): **to the Inbox** as NexusDB (race): Embedded and client-server relational database engine for Delphi and Windows.
+- NonStop SQL (×1): **to the Inbox** as NonStop SQL (race): Relational database for HP/Tandem NonStop fault-tolerant systems.
+- NuoDB (×1): **to the Inbox** as NuoDB (leak): Distributed SQL database built on a peer-to-peer architecture.
+- Omnis Studio (×1): not an answer: It is an application development environment, not a database management system.
+- OpenLink Virtuoso (×1): **to the Inbox** as OpenLink Virtuoso (race): Hybrid data server combining relational, graph, and RDF storage.
+- Oracle Rdb for OpenVMS (×1): **to the Inbox** as Oracle Rdb (leak): Oracle's relational database for OpenVMS, formerly DEC Rdb.
+- Panorama (×1): not an answer: Unsure: it was primarily a spreadsheet-style DOS product, not clearly a DBMS.
+- Paradox (×1): **to the Inbox** as Paradox (leak): Desktop relational database from Borland, later Corel.
+- Percona XtraDB Cluster (×1): **to the Inbox** as Percona XtraDB Cluster (race): Synchronous multi-master MySQL clustering solution built on Galera.
+- Polyhedra (×1): **to the Inbox** as Polyhedra (heisenbug): In-memory relational database from Poly Systems, used in telecoms.
+- Progress OpenEdge (×1): **to the Inbox** as Progress OpenEdge (race): Progress Software's application platform with its built-in OpenEdge RDBMS.
+- R:Base (×1): **to the Inbox** as R:Base (leak): Desktop relational DBMS from Microrim, later sold to Enterprise Software.
+- SAND CDBMS (×1): not an answer: Unsure: I cannot confirm this as a named database product.
+- solidDB (×1): **to the Inbox** as solidDB (race): In-memory and disk-based relational database, later sold by IBM.
+- SQL Anywhere (×1): **to the Inbox** as SQL Anywhere (leak): SAP's embedded and mobile relational database, formerly Sybase SQL Anywhere.
+- SQL Azure (×1): **to the Inbox** as Azure SQL Database (npe): Microsoft's cloud relational database service, formerly branded SQL Azure.
+- SQLBase (×1): **to the Inbox** as SQLBase (race): Embedded relational database from Gupta Technologies, later Centura.
+- SQream DB (×1): **to the Inbox** as SQream DB (race): GPU-accelerated analytical SQL database.
+- TimesTen (×1): **to the Inbox** as TimesTen (leak): Oracle's in-memory relational database.
+- Trafodion (×1): **to the Inbox** as Apache Trafodion (heisenbug): Apache project providing transactional SQL on HBase, originally from HP.
+- Transbase (×1): **to the Inbox** as Transbase (heisenbug): Relational database management system from Transaction Software GmbH.
+- Unisys RDMS 2200 (×1): **to the Inbox** as Unisys RDMS 2200 (heisenbug): A relational DBMS for Unisys 2200 mainframe systems.
+- UniData (×1): **to the Inbox** as UniData (race): A multivalue DBMS, now sold as Rocket UniData.
+- UniVerse (×1): **to the Inbox** as UniVerse (race): A multivalue DBMS, now sold as Rocket UniVerse.
+- Vectorwise (×1): **to the Inbox** as Vectorwise (race): A column-oriented analytical DBMS, later renamed Actian Vector.
+- Types (×1): not an answer: A generic word for a database concept, not a named DBMS.
+- Concepts (×1): not an answer: A generic word, not a named DBMS.
+- Objects (×1): not an answer: A generic word, not a named DBMS.
+- Components (×1): not an answer: A generic word, not a named DBMS.
+- Functions (×1): not an answer: A generic word, not a named DBMS.
+- Related topics (×1): not an answer: A documentation heading, not a DBMS.
+- Category Outline (×1): not an answer: A documentation heading, not a DBMS.
+- InterSystems (×1): not an answer: A company name; its products, such as IRIS, are the DBMSs.
+- Oracle Rdb (×1): the model's name 'Oracle Rdb' is **in the Inbox only: still rejected in play**: A relational DBMS for OpenVMS, originally from Digital Equipment Corporation.
+- OpenVMS (×1): not an answer: An operating system, not a DBMS.
+- Proprietary (×1): not an answer: A licensing category, not a named DBMS.
+- Apache OpenOffice Base (×1): not an answer: A database front end within an office suite, not a standalone DBMS.
+- LibreOffice Base (×1): not an answer: A database front end within an office suite, not a standalone DBMS.
+- Britton Lee (×1): not an answer: A company name, not a DBMS.
+- OpenOffice.org Base (×1): not an answer: A database front end within an office suite, not a standalone DBMS.
+- StarBase (×1): not an answer: Unsure whether this is a recognised named DBMS.
+- IBM (×1): not an answer: A company name, not a DBMS.
+- Business System 12 (×1): not an answer: Unsure whether this is a recognised named DBMS.
+- Object-oriented (×1): not an answer: A category of DBMS, not a named instance.
+- Relational (×1): not an answer: A category of DBMS, not a named instance.
+- Column-oriented (×1): not an answer: A category of DBMS, not a named instance.
+
+## dns-record-type · Name a DNS record type
+
+- XML (×1): not an answer: XML is a markup language, not a DNS resource record type.
+- HTML (×1): not an answer: HTML is a markup language, not a DNS resource record type.
+- CSV (×1): not an answer: CSV is a file format, not a DNS resource record type.
+- TYPE (×1): not an answer: TYPE is a generic field name and mechanism, not a registered RR type.
+- MD (×1): **to the Inbox** as MD (leak): MD (Mail Destination, type 3) is a registered but obsolete RR type.
+- MF (×1): **to the Inbox** as MF (leak): MF (Mail Forwarder, type 4) is a registered but obsolete RR type.
+- MB (×1): **to the Inbox** as MB (race): MB (Mailbox, type 7) is a registered but obsolete RR type.
+- MG (×1): **to the Inbox** as MG (race): MG (Mail Group, type 8) is a registered but obsolete RR type.
+- MR (×1): **to the Inbox** as MR (race): MR (Mail Rename, type 9) is a registered but obsolete RR type.
+- NULL (×1): **to the Inbox** as NULL (npe): NULL (type 10) is a registered RR type, used mainly for experimental data.
+- MINFO (×1): **to the Inbox** as MINFO (leak): MINFO (type 14) is a registered but obsolete mailbox-information RR type.
+- NXT (×1): **to the Inbox** as NXT (race): NXT (type 30) is a registered, obsolete predecessor of NSEC.
+- EID (×1): **to the Inbox** as EID (heisenbug): EID (type 31) is a registered but experimental RR type.
+- NIMLOC (×1): **to the Inbox** as NIMLOC (heisenbug): NIMLOC (type 32) is a registered experimental RR type.
+- ATMA (×1): **to the Inbox** as ATMA (heisenbug): ATMA (type 34) is a registered experimental RR type for ATM addresses.
+- A6 (×1): **to the Inbox** as A6 (race): A6 (type 38) is a registered, obsolete IPv6 address RR type.
+- SINK (×1): **to the Inbox** as SINK (heisenbug): SINK (type 40) is a registered experimental RR type.
+- DELEGPARAM (×1): not an answer: DELEGPARAM is not a registered RR type in the IANA DNS parameters registry.
+- RKEY (×1): **to the Inbox** as RKEY (heisenbug): RKEY (type 57) is a registered experimental RR type.
+- TALINK (×1): **to the Inbox** as TALINK (heisenbug): TALINK (type 58) is a registered experimental RR type for trust anchor linkage.
+- UNECE (×1): not an answer: UNECE is a UN body, not a DNS resource record type.
+- ISO (×1): not an answer: ISO is a standards body, not a DNS resource record type.
+- UINFO (×1): **to the Inbox** as UINFO (heisenbug): UINFO (type 100) is a registered experimental RR type.
+- UID (×1): **to the Inbox** as UID (heisenbug): UID (type 101) is a registered experimental RR type.
+- GID (×1): **to the Inbox** as GID (heisenbug): GID (type 102) is a registered experimental RR type.
+- UNSPEC (×1): **to the Inbox** as UNSPEC (race): Type 103, an obscure experimental-format record registered in the IANA RR TYPE registry.
+- NXNAME (×1): **to the Inbox** as NXNAME (heisenbug): Type 128, a little-known record for asserting a name does not exist, listed in the IANA registry.
+- IXFR (×1): **to the Inbox** as IXFR (leak): Type 251, the incremental zone transfer query type, registered in the IANA RR TYPE registry.
+- AXFR (×1): **to the Inbox** as AXFR (leak): Type 252, the full zone transfer query type, registered in the IANA RR TYPE registry.
+- MAILB (×1): **to the Inbox** as MAILB (heisenbug): Type 253, a historical mailbox-related query type registered in the IANA RR TYPE registry.
+- MAILA (×1): **to the Inbox** as MAILA (heisenbug): Type 254, a historical mail-agent query type registered in the IANA RR TYPE registry.
+- DOA (×1): **to the Inbox** as DOA (heisenbug): Type 259, the Digital Object Architecture record, registered in the IANA RR TYPE registry.
+- CLA (×1): not an answer: No DNS record type named CLA is registered in the IANA registry.
+- IPN (×1): not an answer: No DNS record type named IPN is known in the IANA registry.
+- TA (×1): **to the Inbox** as TA (heisenbug): Type 32768, the DNSSEC Trust Authorities record, registered in the IANA RR TYPE registry.
+- DELEG (×1): not an answer: DELEG is a proposed delegation record that I cannot confirm has a registered TYPE number.
+- RCODE (×1): not an answer: RCODE is a response-code header field, not a resource record type.
+- INFO-CODE (×1): not an answer: No DNS record type named INFO-CODE exists in the IANA registry.
+- ICANN (×1): not an answer: ICANN is an organization that administers the DNS, not a record type.
+- NB (×1): **to the Inbox** as NB (race): Type 32, the NetBIOS name service record, registered in the IANA RR TYPE registry.
+- NBSTAT (×1): **to the Inbox** as NBSTAT (heisenbug): Type 33, the NetBIOS node status record, registered in the IANA RR TYPE registry.
+- zone files (×1): not an answer: Zone files are configuration files, not a resource record type.
+- Domain Name System (×1): not an answer: The Domain Name System is the overall naming system, not a record type.
+- subnet masks (×1): not an answer: Subnet masks are IP addressing values, not a DNS record type.
+- AFS (×1): not an answer: The DNS record for AFS cells is AFSDB (type 18), not AFS.
+- CIDR (×1): not an answer: CIDR is an IP address notation scheme, not a DNS record type.
+- PKIX (×1): not an answer: PKIX is a certificate profile used as a CERT type value, not a record type.
+- SPKI (×1): not an answer: SPKI is a certificate format used as a CERT type value, not a record type.
+- PGP (×1): not an answer: PGP is a certificate format used as a CERT type value, not a record type.
+- Canonical name record (×1): the model's name 'CNAME' is already in the bank: Type 5, the canonical name alias record that most players would recall.
+- DHCP (×1): not an answer: DHCP is a host configuration protocol, not a DNS resource record type.
+- DNSSEC (×1): not an answer: DNSSEC is an extension that uses record types like DNSKEY and RRSIG, but it has no record type of its own.
+- Host Identity Protocol (×1): the model's name 'HIP' is already in the bank: HIP is a registered DNS resource record type (type 55, RFC 8005) and is the record type for the Host Identity Protocol.
+- Encrypted Client Hello (×1): not an answer: ECH is a TLS extension carried as an SVCB/HTTPS parameter, not its own record type.
+- DNS zone (×1): not an answer: A zone is a administrative part of the namespace, not a record type.
+- PTR Resource Record (×1): the model's name 'PTR' is already in the bank: PTR is a registered resource record type (type 12) used for reverse DNS.
+- reverse DNS lookups (×1): not an answer: This describes a lookup process; it uses PTR records but is not itself a record type.
+- DNS-SD (×1): not an answer: DNS-SD is a service discovery convention that reuses PTR, SRV, and TXT records.
+- SSH (×1): not an answer: SSH is a protocol; its related record type is SSHFP, not SSH.
+- ECC (×1): not an answer: ECC is a cryptographic technique and has no registered DNS record type of that name.
+- IANA database (×1): not an answer: The IANA registry is where record types are registered, not a record type.
+- Weiler Spec (×1): not an answer: No DNS record type named after a Weiler specification is known to me.
+- dynamic updates (×1): not an answer: Dynamic updates (RFC 2136) are a DNS operation, not a record type.
+- DKIM (×1): not an answer: DKIM keys are published in TXT records; DKIM itself has no record type.
+- DMARC (×1): not an answer: DMARC policies are published in TXT records; DMARC itself has no record type.
+- EDNS (×1): not an answer: EDNS is an extension mechanism that uses the OPT pseudo-record, so EDNS is not itself a record type.
+- SMTP (×1): not an answer: SMTP is a mail transfer protocol, not a DNS record type.
+- Nimrod DNS (×1): not an answer: Nimrod was an IPv6 routing architecture and is not a DNS record type.
+- Internet Draft (×1): not an answer: An Internet Draft is a document type, not a DNS record type.
+- Kitchen Sink (×1): not an answer: This is a joke answer and not a registered record type.
+- BIND (×1): not an answer: BIND is DNS server software, not a record type.
+- DOA over DNS (×1): the model's name 'DOA' is **in the Inbox only: still rejected in play**: DOA is a registered DNS resource record type (type 259) for Digital Object Architecture over DNS.
+- "DNS basics (×1): not an answer: This is a general topic, not a record type.
+- RRTYPE (×1): not an answer: RRTYPE is the name of the type field, not a specific registered record type.
+- ANY (×1): not an answer: ANY (255) is a meta query type rather than a resource record type.
+- © Microsoft 2026 (×1): not an answer: A copyright notice, not a DNS record type.
+- DNS_TYPE_ZERO 0x0000 (×1): not an answer: TYPE 0 is reserved in the IANA registry and is not a record type.
+- DNS_TYPE_A 0x0001 (×1): the model's name 'A' is already in the bank: A is the IPv4 address record, TYPE 1 in the IANA registry.
+- DNS_TYPE_NS 0x0002 (×1): the model's name 'NS' is already in the bank: NS is the name server record, TYPE 2 in the IANA registry.
+- DNS_TYPE_MD 0x0003 (×1): the model's name 'MD' is **in the Inbox only: still rejected in play**: MD (mail destination) is an obsolete record, TYPE 3 in the IANA registry.
+- DNS_TYPE_MF 0x0004 (×1): the model's name 'MF' is **in the Inbox only: still rejected in play**: MF (mail forwarder) is an obsolete record, TYPE 4 in the IANA registry.
+- DNS_TYPE_CNAME 0x0005 (×1): the model's name 'CNAME' is already in the bank: CNAME is the canonical name alias record, TYPE 5 in the IANA registry.
+- DNS_TYPE_SOA 0x0006 (×1): the model's name 'SOA' is already in the bank: SOA is the start of authority record, TYPE 6 in the IANA registry.
+- DNS_TYPE_MB 0x0007 (×1): the model's name 'MB' is **in the Inbox only: still rejected in play**: MB (mailbox) is an obsolete experimental record, TYPE 7 in the IANA registry.
+- DNS_TYPE_MG 0x0008 (×1): the model's name 'MG' is **in the Inbox only: still rejected in play**: MG (mail group) is an obsolete experimental record, TYPE 8 in the IANA registry.
+- DNS_TYPE_MR 0x0009 (×1): the model's name 'MR' is **in the Inbox only: still rejected in play**: MR (mail rename) is an obsolete experimental record, TYPE 9 in the IANA registry.
+- DNS_TYPE_NULL 0x000A (×1): the model's name 'NULL' is **in the Inbox only: still rejected in play**: NULL is an experimental record type, TYPE 10 in the IANA registry.
+- DNS_TYPE_WKS 0x000B (×1): the model's name 'WKS' is already in the bank: WKS (well-known services) is a record type, TYPE 11 in the IANA registry.
+- DNS_TYPE_PTR 0x000C (×1): the model's name 'PTR' is already in the bank: PTR is the pointer record used for reverse DNS, TYPE 12 in the IANA registry.
+- DNS_TYPE_HINFO 0x000D (×1): the model's name 'HINFO' is already in the bank: HINFO (host information) is a record type, TYPE 13 in the IANA registry.
+- DNS_TYPE_MINFO 0x000E (×1): the model's name 'MINFO' is **in the Inbox only: still rejected in play**: MINFO (mailbox information) is a record type, TYPE 14 in the IANA registry.
+- DNS_TYPE_MX 0x000F (×1): the model's name 'MX' is already in the bank: MX is the mail exchanger record, TYPE 15 in the IANA registry.
+- DNS_TYPE_TXT 0x0010 (×1): the model's name 'TXT' is already in the bank: TXT is the free-text record, TYPE 16 in the IANA registry.
+- DNS_TYPE_RP 0x0011 (×1): the model's name 'RP' is already in the bank: RP (responsible person) is a record type, TYPE 17 in the IANA registry.
+- DNS_TYPE_AFSDB 0x0012 (×1): the model's name 'AFSDB' is already in the bank: AFSDB (AFS database location) is a record type, TYPE 18 in the IANA registry.
+- DNS_TYPE_X25 0x0013 (×1): the model's name 'X25' is already in the bank: X25 is an X.25 address record, TYPE 19 in the IANA registry.
+- DNS_TYPE_ISDN 0x0014 (×1): the model's name 'ISDN' is already in the bank: ISDN is an ISDN address record, TYPE 20 in the IANA registry.
+- DNS_TYPE_RT 0x0015 (×1): the model's name 'RT' is already in the bank: RT (route through) is a record type, TYPE 21 in the IANA registry.
+- DNS_TYPE_SIG 0x0018 (×1): the model's name 'SIG' is already in the bank: SIG is a signature record, TYPE 24 in the IANA registry.
+- DNS_TYPE_KEY 0x0019 (×1): the model's name 'KEY' is already in the bank: KEY is a public key record, TYPE 25 in the IANA registry.
+- DNS_TYPE_AAAA 0x001C (×1): the model's name 'AAAA' is already in the bank: IPv6 host address record, TYPE 28, registered in the IANA DNS parameters registry (RFC 3596).
+- DNS_TYPE_LOC 0x001D (×1): the model's name 'LOC' is already in the bank: Geographic location record, TYPE 29, registered in IANA and defined in RFC 1876.
+- DNS_TYPE_NXT 0x001E (×1): the model's name 'NXT' is **in the Inbox only: still rejected in play**: Obsolete DNSSEC next-name record, TYPE 30, still listed in the IANA registry (RFC 2535).
+- DNS_TYPE_SRV 0x0021 (×1): the model's name 'SRV' is already in the bank: Service locator record, TYPE 33, registered in IANA and defined in RFC 2782.
+- DNS_TYPE_ATMA 0x0022 (×1): the model's name 'ATMA' is **in the Inbox only: still rejected in play**: ATM address record, TYPE 34, registered in IANA as an experimental type.
+- DNS_TYPE_NAPTR 0x0023 (×1): the model's name 'NAPTR' is already in the bank: Naming authority pointer record, TYPE 35, registered in IANA and defined in RFC 3403.
+- DNS_TYPE_DNAME 0x0027 (×1): the model's name 'DNAME' is already in the bank: Delegation name record, TYPE 39, registered in IANA and defined in RFC 6672.
+- DNS_TYPE_DS 0x002B (×1): the model's name 'DS' is already in the bank: Delegation signer record, TYPE 43, registered in IANA and defined in RFC 4034.
+- DNS_TYPE_RRSIG 0x002E (×1): the model's name 'RRSIG' is already in the bank: DNSSEC resource record signature, TYPE 46, registered in IANA and defined in RFC 4034.
+- DNS_TYPE_NSEC 0x002F (×1): the model's name 'NSEC' is already in the bank: DNSSEC next secure record, TYPE 47, registered in IANA and defined in RFC 4034.
+- DNS_TYPE_DNSKEY 0x0030 (×1): the model's name 'DNSKEY' is already in the bank: DNSSEC public key record, TYPE 48, registered in IANA and defined in RFC 4034.
+- DNS_TYPE_DHCID 0x0031 (×1): the model's name 'DHCID' is already in the bank: DHCP identifier record, TYPE 49, registered in IANA and defined in RFC 4701.
+- DNS_TYPE_NSEC3 0x0032 (×1): the model's name 'NSEC3' is already in the bank: Hashed next secure record, TYPE 50, registered in IANA and defined in RFC 5155.
+- DNS_TYPE_TLSA 0x0034 (×1): the model's name 'TLSA' is already in the bank: DANE TLS certificate association record, TYPE 52, registered in IANA and defined in RFC 6698.
+- DNS_TYPE_ALL 0x00FF (×1): not an answer: Value 255 is a query type (QTYPE) meaning all records, not a resource record type.
+- DNS_TYPE_WINS 0xFF01 (×1): not an answer: WINS is a Microsoft-private type in the private-use range, not in the IANA registry.
+- DNS_TYPE_WINSR 0xFF02 (×1): not an answer: WINSR is a Microsoft-private type in the private-use range, not in the IANA registry.
+
+## filesystem · Name a filesystem
+
+- DFS (×1): **to the Inbox** as DCE DFS (leak): The OSF/Transarc DCE Distributed File System, a named distributed file system implementation.
+- ext (×1): **to the Inbox** as ext (npe): The original Extended file system, included in Linux kernel sources and historic lists.
+- ext3cow (×1): **to the Inbox** as ext3cow (heisenbug): A snapshot-capable extension of ext3 by Zachary Peterson, a named Linux file system implementation.
+- Flex machine file system (×1): **to the Inbox** as FLEX file system (heisenbug): The file system used by the FLEX operating system on Motorola 6800/6809 machines.
+- HTFS (×1): not an answer: Not confident it is a recognised named file system.
+- LFS (×1): **to the Inbox** as LFS (npe): The log-structured file system, implemented in BSD kernels and listed in comparison references.
+- Minix file system (×1): **to the Inbox** as MINIX file system (leak): The MINIX file system, included in Linux kernel sources.
+- NeXT (×1): not an answer: NeXT is a company and operating system, not a named file system.
+- Next3 (×1): **to the Inbox** as Next3 (heisenbug): A snapshot-enabled Linux ext3 variant by Amir Goldstein.
+- OS-9 file system (×1): **to the Inbox** as OS-9 RBF (leak): The Random Block File (RBF) file manager of the OS-9 operating system.
+- Qnx4fs (×1): **to the Inbox** as QNX4 file system (leak): The QNX4 file system, included in Linux kernel sources.
+- RFS (×1): **to the Inbox** as RFS (race): Remote File Sharing, the AT&T System V network file system.
+- ExtremeFFS (×1): not an answer: Not confident it is a recognised named file system.
+- TFAT (×1): **to the Inbox** as TFAT (heisenbug): Samsung's Transactional FAT file system, a FAT variant.
+- Shared File System (×1): not an answer: A generic description, not a named file system implementation.
+- Amazon S3 (×1): not an answer: An object storage service, not a file system.
+- Cloudian using the Amazon S3 API (×1): not an answer: A product that is object storage, not a file system.
+- Magma (×1): not an answer: Not confident it is a recognised named file system.
+- Microsoft Office Groove shared workspace (×1): not an answer: A collaboration feature of Groove, not a file system.
+- Scality is a distributed fault-tolerant filesystem (×1): not an answer: Scality is a commercial object storage product, not a file system.
+- HAMMER /ANVIL by Matt Dillon (×1): the model's name 'HAMMER' is already in the bank: The HAMMER file system for DragonFly BSD by Matt Dillon; ANVIL is not a file system.
+- Coherent Remote File System (×1): not an answer: Not confident it is a recognised named file system.
+- AXFS (×1): **to the Inbox** as AXFS (heisenbug): The Advanced XIP File System for flash memory, included in Linux kernel sources.
+- Davfs2 (×1): not an answer: A FUSE client for mounting WebDAV, not an on-disk or in-memory file system.
+- Freenet (×1): not an answer: A peer-to-peer network, not a file system.
+- FTPFS (×1): not an answer: FTP-based userspace access method, not an on-disk or in-memory filesystem.
+- GmailFS (×1): not an answer: FUSE project that stores data in Gmail, not an on-disk or in-memory filesystem.
+- lnfs (×1): not an answer: Unable to identify a known filesystem by this name.
+- LTFS (×1): **to the Inbox** as LTFS (leak): Linear Tape File System, a real tape-based filesystem listed on Wikipedia.
+- Venti (×1): not an answer: Plan 9 content-addressed archival storage, not a filesystem.
+- WinFS (×1): **to the Inbox** as WinFS (race): Microsoft's cancelled storage layer over NTFS, with historic beta builds.
+- EncFS (×1): **to the Inbox** as EncFS (leak): Real encrypted FUSE filesystem that stores encrypted files on disk.
+- VFS Virtual Filesystem (×1): not an answer: The VFS is a kernel abstraction layer, not a filesystem implementation.
+- Shared resource (×1): not an answer: Generic term, not a named filesystem.
+- Comparison of file systems (×1): not an answer: Wikipedia article title, not a filesystem.
+- Filing Open Service Interface Definition (×1): not an answer: Unable to identify a real filesystem by this name.
+- Computer data storage (×1): not an answer: Generic term, not a named filesystem.
+- File Systems (×1): not an answer: Generic plural term, not a named filesystem.
+- Comparison of file systems distributed (×1): not an answer: Wikipedia article title, not a filesystem.
+- AdvFS (×1): **to the Inbox** as AdvFS (leak): Advanced File System from Digital/Tru64 UNIX, a historic filesystem listed on Wikipedia.
+- Amiga OFS (×1): **to the Inbox** as Amiga OFS (leak): Amiga Old File System, a historic filesystem listed on Wikipedia.
+- AthFS (×1): not an answer: Unable to identify a known filesystem by this name.
+- BFS Be File System (×1): the model's name 'BFS' is already in the bank: Be File System, the historic BeOS filesystem.
+- Boot File System (×1): not an answer: Unable to confidently identify a named filesystem by this name.
+- Byte File System (×1): not an answer: Unable to identify a known filesystem by this name.
+- CVFS (×1): not an answer: Unable to confidently identify a known filesystem by this name.
+- EFS Encrypting File System (×1): not an answer: Encrypting File System is a Windows encryption feature, not a filesystem; the acronym EFS is ambiguous.
+- Extent File System (×1): the model's name 'EFS' is already in the bank: SGI's Extent File System, a historic filesystem supported in the Linux kernel.
+- Episode (×1): not an answer: Unsure whether this is a named filesystem.
+- FAT exFAT (×1): not an answer: Two separate filesystems combined in one guess, not a single named instance.
+- Files-11 (×1): **to the Inbox** as Files-11 (race): The OpenVMS on-disk filesystem family (ODS-2, ODS-5), listed in Wikipedia's comparison list.
+- HAMMER HAMMER2 (×1): **to the Inbox** as HAMMER / HAMMER2 (leak): Two named DragonFly BSD filesystems, HAMMER and its successor HAMMER2, both in the kernel sources.
+- MFS Macintosh File System (×1): the model's name 'MFS' is already in the bank: The original Classic Mac OS filesystem, called MFS (Macintosh File System).
+- TiVo Media File System (×1): **to the Inbox** as TiVo Media File System (race): TiVo's proprietary on-disk filesystem for its DVR hard drives, listed in Wikipedia's comparison list.
+- NetWare File System (×1): **to the Inbox** as NetWare File System (race): Novell NetWare's native filesystem, known as NWFS.
+- NILFS NILFS2 (×1): the model's name 'NILFS2' is already in the bank: The log-structured Linux filesystem NILFS2, in the kernel sources (NILFS is its predecessor).
+- NSS (×1): **to the Inbox** as NSS (race): Novell Storage Services, a Novell NetWare/Linux filesystem listed in Wikipedia's comparison list.
+- OneFS (×1): **to the Inbox** as OneFS (race): Dell EMC Isilon's scale-out clustered filesystem.
+- PFS (×1): **to the Inbox** as PFS (heisenbug): Professional File System, the Amiga filesystem sometimes abbreviated PFS.
+- QFS (×1): **to the Inbox** as QFS (race): Quantum/Oracle QFS, a high-performance SAN filesystem listed in Wikipedia's comparison list.
+- ReiserFS Reiser4 (×1): **to the Inbox** as ReiserFS / Reiser4 (npe): Two named Linux filesystems by Hans Reiser: ReiserFS and its successor Reiser4.
+- Reliance (×1): **to the Inbox** as Reliance (heisenbug): Datalight's Reliance flash-oriented filesystem, a named product in its family.
+- Reliance Nitro (×1): **to the Inbox** as Reliance Nitro (heisenbug): Datalight's Reliance Nitro flash-based filesystem, listed in Wikipedia's comparison list.
+- SFS Shared File System (×1): not an answer: Wrong expansion: SFS is the Amiga Smart File System, and no filesystem called Shared File System is known.
+- Smart File System (×1): **to the Inbox** as Smart File System (race): The Amiga Smart File System (SFS), an alternative to the Amiga's original filesystem.
+- SNFS (×1): **to the Inbox** as SNFS (heisenbug): StorNext File System (SNFS), Quantum's shared SAN filesystem.
+- Soup (×1): **to the Inbox** as Soup (heisenbug): The object-store filesystem used by Apple's Newton OS.
+- Tux3 (×1): **to the Inbox** as Tux3 (race): A Linux filesystem project by Daniel Phillips, listed in Wikipedia's comparison list.
+- UFS/UFS2 soft updates (×1): the model's name 'UFS2' is already in the bank: UFS2 is the BSD filesystem; soft updates is a metadata-consistency feature of it, so the guess names UFS2.
+- WAPBL (×1): not an answer: A NetBSD journaling layer for FFS/UFS, not a filesystem in its own right.
+- VxFS (×1): **to the Inbox** as VxFS (race): Veritas File System, a journaling enterprise filesystem listed in Wikipedia's comparison list.
+- Xiafs (×1): **to the Inbox** as Xiafs (heisenbug): An early Linux filesystem included in the kernel sources, a predecessor to ext.
+- Xsan (×1): **to the Inbox** as Xsan (heisenbug): Apple's SAN filesystem, based on StorNext.
+- HSF (×1): **to the Inbox** as High Sierra File System (HSF) (race): The High Sierra File System, the CD-ROM filesystem that became ISO 9660, abbreviated HSF.
+- ISO 13490 (×1): not an answer: A standard (an extension of ISO 9660 for multisession CD-ROM), not a named filesystem implementation.
+- NVFS (×1): not an answer: Not a filesystem I can confidently identify as a named, recognized implementation.
+- CHFS (×1): not an answer: Obscure research parallel filesystem that I can't confirm is in the Linux, BSD, or Wikipedia sources.
+- JFFS (×1): **to the Inbox** as JFFS (npe): Journalling flash filesystem, the predecessor of JFFS2, in Linux kernel sources and on Wikipedia's list.
+- LogFS (×1): **to the Inbox** as LogFS (leak): Log-structured flash filesystem in the Linux kernel (fs/logfs).
+- YAFFS (×1): **to the Inbox** as YAFFS (leak): Yet Another Flash File System, used on NAND flash and listed on Wikipedia.
+- BeeGFS (×1): **to the Inbox** as BeeGFS (race): Parallel distributed on-disk filesystem, formerly FhGFS, listed among distributed filesystems.
+- Google File System (×1): **to the Inbox** as Google File System (npe): Google's distributed filesystem, known as GFS, documented in a published paper and listed on Wikipedia.
+- PVFS (×1): **to the Inbox** as PVFS (race): Parallel Virtual File System (later PVFS2/OrangeFS), a parallel filesystem on Wikipedia's list.
+- AFP (×1): not an answer: Apple Filing Protocol is a network sharing protocol, not a filesystem.
+- NCP (×1): not an answer: NetWare Core Protocol is a network protocol, not a filesystem.
+- Hadoop (×1): not an answer: Hadoop is a distributed computing framework; its filesystem is HDFS, which is not what was typed.
+- SSHFS (×1): **to the Inbox** as SSHFS (race): FUSE-based filesystem that mounts remote directories over SSH.
+- Aufs (×1): **to the Inbox** as AUFS (race): Another Union File System, a historic union/overlay filesystem listed on Wikipedia.
+- Compact Disc File System (×1): the model's name 'CDFS' is already in the bank: Compact Disc File System, a historic read-only optical-media filesystem (Windows).
+- FUSE (×1): not an answer: Filesystem in Userspace is a framework for building filesystems, not a named implementation.
+- NOVA (×1): **to the Inbox** as NOVA (race): Log-structured filesystem for persistent memory, described in academic work and on the Wikipedia list.
+- MVFS (×1): **to the Inbox** as MVFS (heisenbug): Multi-Version File System, the virtual filesystem used by IBM Rational ClearCase.
+- UMSDOS (×1): **to the Inbox** as UMSDOS (race): Unix-like extension of MS-DOS FAT in the historic Linux kernel (fs/umsdos).
+- kernfs (×1): **to the Inbox** as kernfs (heisenbug): In-memory filesystem backing for sysfs and cgroups in the Linux kernel sources (fs/kernfs).
+- specfs (×1): **to the Inbox** as specfs (heisenbug): Solaris special filesystem for device nodes, in the Solaris and illumos sources.
+- Rubberhose (×1): **to the Inbox** as Rubberhose (race): Rubberhose is a deniable-encryption filesystem listed on Wikipedia.
+- Clustered Global (×1): not an answer: Not a recognizable filesystem name on its own.
+- Grid (×1): not an answer: Generic word, not a named filesystem.
+- Self-certifying (×1): **to the Inbox** as SFS (heisenbug): Self-certifying File System (SFS), a research network filesystem by Mazières et al.
+- Flash (×1): not an answer: Describes a storage medium, not a named filesystem.
+- Journaling (×1): not an answer: Journaling is a technique, not a named filesystem; the named ones are JFS and ext3/ext4 journaling variants.
+- Log-structured (×1): not an answer: This is a design class; the named instances are LFS, JFFS2, and F2FS.
+- Object (×1): not an answer: This is a generic storage model, not a named filesystem.
+- Record-oriented (×1): not an answer: This describes a data organization style, not a named filesystem.
+- Semantic (×1): not an answer: This is a research concept, and I am unsure it is a named filesystem in the accepted sources.
+- Steganographic (×1): not an answer: This is a property; the named instance is StegFS, which the guess does not name.
+- Synthetic (×1): not an answer: This is a generic category, not a named filesystem.
+- Versioning (×1): not an answer: This is a feature or category, not a named filesystem.
+- Case preservation (×1): not an answer: This is a filename behavior, not a filesystem.
+- Copy-on-write (×1): not an answer: This is a technique used by filesystems such as Btrfs and ZFS, not a filesystem itself.
+- Data deduplication (×1): not an answer: This is a storage feature, not a filesystem.
+- Data scrubbing (×1): not an answer: This is a maintenance operation, not a filesystem.
+- Execute in place (×1): not an answer: This is a technique (XIP), not a filesystem.
+- Extent (×1): not an answer: This is a data structure, not a filesystem.
+- File attribute Extended file attributes (×1): not an answer: This is a file metadata feature, not a filesystem.
+- File change log (×1): not an answer: This is a feature such as NTFS's USN journal, not a filesystem.
+- Fork (×1): not an answer: This refers to a process or resource-fork concept, not a filesystem.
+- Inode (×1): not an answer: This is a data structure, not a filesystem.
+- Links Hard (×1): not an answer: This is a file-link feature, not a filesystem.
+- Symbolic (×1): not an answer: This is a link type, not a filesystem.
+- Access-control list (×1): not an answer: This is a permissions mechanism, not a filesystem.
+- Filesystem-level encryption (×1): not an answer: This is a feature, not a filesystem.
+- Permissions Modes (×1): not an answer: This is a permissions concept, not a filesystem.
+- Sticky bit (×1): not an answer: This is a permission flag, not a filesystem.
+- File manager (×1): not an answer: This is a user application, not a filesystem.
+- File system API Installable File System (×1): not an answer: This names an interface or framework (IFS), not a specific filesystem implementation.
+- Virtual file system (×1): not an answer: VFS is a kernel abstraction layer, not a filesystem implementation.
+- Cryptographic (×1): not an answer: This is an adjective, not a named filesystem.
+- Default (×1): not an answer: This is a generic word, not a named filesystem.
+- Master Boot Record (×1): not an answer: MBR is a partitioning scheme, not a filesystem.
+- GUID Partition Table (×1): not an answer: GPT is a partitioning scheme, not a filesystem.
+- Apple Partition Map (×1): not an answer: APM is a partitioning scheme, not a filesystem.
+- Name (×1): not an answer: This is a generic word, not a named filesystem.
+- Alluxio (×1): **to the Inbox** as Alluxio (race): Alluxio is a distributed virtual file system with in-memory caching, so it fits as a named distributed filesystem.
+- Chiron FS (×1): not an answer: I am not confident this is a real, named filesystem.
+- CloudStore (×1): **to the Inbox** as CloudStore (leak): CloudStore (formerly the Kosmos File System) is a named distributed filesystem.
+- dCache (×1): **to the Inbox** as dCache (leak): dCache is a named distributed storage system with a filesystem interface, listed among distributed file systems.
+- General Parallel File System (×1): the model's name 'GPFS' is already in the bank: IBM's General Parallel File System (GPFS, now Spectrum Scale) is a well-known named parallel filesystem.
+- Gfarm file system (×1): **to the Inbox** as Gfarm (race): Gfarm is a named distributed filesystem used in grid and HPC environments.
+- Hadoop Distributed File System (×1): **to the Inbox** as HDFS (npe): HDFS is the named distributed filesystem of the Apache Hadoop ecosystem.
+- IBRIX Fusion (×1): **to the Inbox** as IBRIX Fusion (race): IBRIX Fusion is a named scale-out network filesystem, originally from IBRIX and later HP.
+- JuiceFS (×1): **to the Inbox** as JuiceFS (race): JuiceFS is a named distributed POSIX filesystem backed by object storage.
+- LizardFS (×1): **to the Inbox** as LizardFS (heisenbug): LizardFS is a named distributed filesystem, a fork of MooseFS.
+- MooseFS (×1): **to the Inbox** as MooseFS (race): MooseFS is a named distributed filesystem.
+- ObjectiveFS (×1): **to the Inbox** as ObjectiveFS (heisenbug): ObjectiveFS is a named commercial filesystem that stores data on Amazon S3.
+- OneFS distributed file system (×1): the model's name 'OneFS' is **in the Inbox only: still rejected in play**: OneFS is the named distributed filesystem used in Dell EMC Isilon storage.
+- OIO-FS (×1): not an answer: I am not confident this is a real, named filesystem.
+- PanFS [ 28 ] (×1): **to the Inbox** as PanFS (race): PanFS is the named parallel filesystem from Panasas; the bracketed citation is not part of the name.
+- Quobyte DCFS (×1): **to the Inbox** as Quobyte DCFS (heisenbug): Quobyte DCFS is the named distributed filesystem from Quobyte.
+- RozoFS (×1): **to the Inbox** as RozoFS (heisenbug): RozoFS is a named distributed filesystem.
+
+## game-engine · Name a game engine
+
+- Game engine recreation (×1): not an answer: A generic topic, not a named engine.
+- List of open-source video games (×1): not an answer: A list article, not an engine.
+- List of open-source game software (×1): not an answer: A list article, not an engine.
+- List of visual novel engines (×1): not an answer: A list article, not a single named engine.
+- List of WebGL frameworks (×1): not an answer: A list article, not a named engine.
+- Role-playing game creation software (×1): not an answer: A generic software category, not a named engine.
+- Source port (×1): not an answer: A category of reimplementation software, not a named engine.
+- Game creation system (×1): not an answer: A generic description, not a named engine.
+- Game IDE (×1): not an answer: A generic tool category, not a named engine.
+- Cobra (×1): not an answer: Unsure of a notable named game engine by this name.
+- Filmation (×1): not an answer: Known as an animation studio, not a game engine.
+- Gold Box (×1): **to the Inbox** as Gold Box (leak): SSI's proprietary engine behind the Gold Box series such as Pool of Radiance.
+- 3D GameStudio (×1): **to the Inbox** as 3D GameStudio (race): A named commercial game engine (A4) from the 3DGS toolkit.
+- Dark Engine (×1): **to the Inbox** as Dark Engine (race): Looking Glass Technologies' engine used for Thief and Thief II.
+- Genie Engine (×1): not an answer: Unsure of a notable named game engine by this name.
+- GoldSrc (×1): **to the Inbox** as GoldSrc (leak): Valve's modified Quake engine behind Half-Life and early Counter-Strike.
+- Jedi (×1): **to the Inbox** as Jedi Engine (race): LucasArts' proprietary engine used for Dark Forces II and Jedi Knight.
+- LithTech (×1): **to the Inbox** as LithTech (race): Monolith Productions' proprietary engine used for titles such as F.E.A.R.
+- Mugen (×1): **to the Inbox** as M.U.G.E.N (leak): A well-known open fighting game engine with a public name.
+- NScripter (×1): **to the Inbox** as NScripter (race): A named visual novel scripting engine used for Japanese visual novels.
+- Pie in the Sky (×1): not an answer: Unsure of a notable named game engine by this name.
+- Reality Lab (×1): not an answer: Unsure of a named game engine by this name.
+- RenderWare (×1): **to the Inbox** as RenderWare (leak): Criterion's commercial middleware engine used across many console titles.
+- Sim RPG Maker (×1): **to the Inbox** as Sim RPG Maker (race): A named RPG creation tool in the RPG Maker lineage.
+- Unreal Engine 1 (×1): **to the Inbox** as Unreal Engine 1 (npe): The first version of Epic's named Unreal Engine, widely known.
+- Virtools (×1): **to the Inbox** as Virtools (race): Virtools was a real commercial 3D engine, now owned by Dassault Systèmes.
+- Virtual Theatre (×1): **to the Inbox** as Virtual Theatre (heisenbug): Virtual Theatre was a real named game engine developed by Cryo Interactive.
+- Voxel Space (×1): not an answer: Voxel Space is a 2D voxel rendering algorithm, not a named game engine.
+- Zillions of Games (×1): not an answer: Zillions of Games is a general board-game system, not a real-time game engine.
+- C4 Engine (×1): **to the Inbox** as C4 Engine (race): C4 Engine is a real commercial engine by Terathon Software.
+- Crystal Tools (×1): **to the Inbox** as Crystal Tools (leak): Crystal Tools was Square Enix's real in-house engine, used for Final Fantasy XIII.
+- Euphoria (×1): **to the Inbox** as Euphoria (race): Euphoria is NaturalMotion's real-time behavioural animation engine.
+- Flare3D (×1): **to the Inbox** as Flare3D (heisenbug): Flare3D is a real Flash-based 3D engine.
+- GameSalad (×1): **to the Inbox** as GameSalad (race): GameSalad is a real no-code game creation engine for 2D real-time games.
+- HeroEngine (×1): **to the Inbox** as HeroEngine (heisenbug): HeroEngine was a real MMO game engine developed by Turbine.
+- IW (×1): **to the Inbox** as IW Engine (leak): The IW engine is Infinity Ward's real proprietary engine behind Call of Duty.
+- Leadwerks (×1): **to the Inbox** as Leadwerks (heisenbug): Leadwerks is a real commercial game engine by Leadwerks Corporation.
+- Marmalade (×1): **to the Inbox** as Marmalade (race): Marmalade is a real cross-platform game engine and SDK for mobile.
+- MT Framework (×1): **to the Inbox** as MT Framework (race): MT Framework is Capcom's real proprietary engine, predecessor to RE Engine.
+- PhyreEngine (×1): **to the Inbox** as PhyreEngine (leak): PhyreEngine is Sony's real proprietary game engine for PlayStation.
+- Shark 3D (×1): not an answer: I am unsure Shark 3D is a verifiable named game engine.
+- Unigine (×1): **to the Inbox** as Unigine (leak): Unigine is a real commercial real-time 3D engine.
+- Unreal Engine 2 (×1): **to the Inbox** as Unreal Engine 2 (leak): Unreal Engine 2 is a real version of Epic's named Unreal Engine.
+- Unreal Engine 3 (×1): **to the Inbox** as Unreal Engine 3 (leak): Unreal Engine 3 is a real version of Epic's named Unreal Engine.
+- Virtools 2.5 (×1): **to the Inbox** as Virtools 2.5 (heisenbug): Virtools 2.5 is a real release of the Virtools engine.
+- Vicious Engine (×1): not an answer: I am unsure Vicious Engine is a verifiable named game engine.
+- Vision (×1): **to the Inbox** as Vision Engine (heisenbug): Vision is a real shorthand for Trinigy's Vision Engine.
+- Visual3D Game Engine (×1): not an answer: I cannot verify a real game engine by this name.
+- 4A Engine (×1): **to the Inbox** as 4A Engine (race): The 4A Engine is 4A Games' real proprietary engine used for the Metro series.
+- Bitsquid (×1): **to the Inbox** as Bitsquid (heisenbug): Bitsquid is a real game engine by Fatshark, later developed into Stingray.
+- Buildbox (×1): **to the Inbox** as Buildbox (leak): Real no-code mobile game engine from Buildbox Inc.
+- Felgo (×1): **to the Inbox** as Felgo (race): Real cross-platform Qt-based app and game engine from Felgo GmbH.
+- ForgeLight (×1): **to the Inbox** as Forgelight (race): Real proprietary engine from Daybreak Game Company, used for PlanetSide 2.
+- Fox Engine (×1): **to the Inbox** as Fox Engine (leak): Real proprietary engine from Kojima Productions, used for Metal Gear Solid V.
+- id Tech 5 (×1): **to the Inbox** as id Tech 5 (leak): Real id Software engine used for Rage.
+- id Tech 6 (×1): **to the Inbox** as id Tech 6 (leak): Real id Software engine used for Doom (2016).
+- Ignite (×1): not an answer: Unsure whether a named public game engine by this name exists.
+- Katana Engine (×1): not an answer: Unsure whether a notable public game engine by this name exists.
+- Luminous Engine (×1): **to the Inbox** as Luminous Engine (leak): Real proprietary engine from Square Enix, used for Final Fantasy XV.
+- Messiah Engine (×1): not an answer: Unsure whether a named public game engine by this name exists.
+- Pixel Game Maker MV (×1): **to the Inbox** as Pixel Game Maker MV (heisenbug): Real 2D game creation engine from Kadokawa, part of the Pixel Game Maker series.
+- RE Engine (×1): **to the Inbox** as RE Engine (leak): Real proprietary engine from Capcom, used for Resident Evil 7 and later titles.
+- Stencyl (×1): **to the Inbox** as Stencyl (race): Real 2D game development tool and engine from Stencyl Inc.
+- UbiArt Framework (×1): **to the Inbox** as UbiArt Framework (race): Real proprietary engine from Ubisoft Montpellier, used for Rayman Legends.
+- Unreal Engine 4 (×1): **to the Inbox** as Unreal Engine 4 (npe): Real Epic Games engine, version 4 of Unreal Engine.
+- Unreal Engine 5 (×1): **to the Inbox** as Unreal Engine 5 (npe): Real Epic Games engine, version 5 of Unreal Engine.
+- Z-machine (×1): not an answer: A text-adventure interpreter, not a real-time game engine.
+- Build (×1): **to the Inbox** as Build engine (leak): Real engine by Ken Silverman, used for Duke Nukem 3D and Shadow Warrior.
+- Crystal Space (×1): **to the Inbox** as Crystal Space (race): Real open-source 3D game engine project.
+- Doom engine (×1): **to the Inbox** as Doom engine (npe): Real id Software engine behind the original Doom.
+- Quake engine (×1): **to the Inbox** as Quake engine (npe): Real id Software engine behind the original Quake.
+- Quake II engine (×1): **to the Inbox** as Quake II engine (leak): Real id Software engine behind Quake II.
+- Stratagus (×1): **to the Inbox** as Stratagus (heisenbug): Real open-source real-time strategy game engine.
+- Away3D (×1): **to the Inbox** as Away3D (race): Real open-source ActionScript 3D engine for Flash.
+- Blender Game Engine (×1): **to the Inbox** as Blender Game Engine (race): Real real-time engine built into Blender, used before its removal in 2.8.
+- Bork3D Game Engine (×1): **to the Inbox** as Bork3D Game Engine (heisenbug): An open-source 3D game engine from the 2010s, rarely recalled by players.
+- Dim3 (×1): **to the Inbox** as dim3 (heisenbug): dim3 is a real open-source game engine, but very obscure.
+- Game Editor (×1): not an answer: A generic descriptive phrase, not a named engine.
+- GDevelop (×1): **to the Inbox** as GDevelop (leak): A real open-source no-code game engine, fairly rarely named.
+- id Tech 3 (×1): **to the Inbox** as id Tech 3 (npe): The Quake III Arena engine, a well-known named engine.
+- Irrlicht Engine (×1): **to the Inbox** as Irrlicht Engine (leak): A real open-source C++ 3D engine, fairly rarely named.
+- jMonkeyEngine (×1): **to the Inbox** as jMonkeyEngine (leak): A real open-source Java 3D game engine, fairly rarely named.
+- Lightweight Java Game Library (×1): not an answer: LWJGL is a library providing bindings, not a game engine.
+- OGRE (×1): **to the Inbox** as OGRE (leak): The Object-Oriented Graphics Rendering Engine, a real named rendering engine.
+- Open Wonderland (×1): not an answer: A virtual world toolkit, unclear whether it counts as a real-time game engine.
+- Papervision3D (×1): **to the Inbox** as Papervision3D (heisenbug): A real Flash-era 3D engine, very rarely recalled today.
+- Plasma (×1): not an answer: Plasma is known as a KDE desktop shell, not a game engine.
+- Platinum Arts Sandbox (×1): not an answer: Unable to confidently verify it as a publicly named game engine.
+- Pygame (×1): not an answer: A Python game-development library, not an engine.
+- Scratch (×1): not an answer: A visual programming environment for education, not a game engine.
+- Solar2D (×1): **to the Inbox** as Solar2D (race): A real 2D game engine, formerly Corona SDK, rarely named.
+- Thousand Parsec (×1): **to the Inbox** as Thousand Parsec (heisenbug): A real open-source space strategy game engine, very obscure.
+- Torque (×1): the model's name 'Torque Game Engine' is already in the bank: The GarageGames Torque Game Engine, a commonly known named engine.
+- Vassal Engine (×1): not an answer: VASSAL is a turn-based board game engine, not a real-time game engine.
+- Dæmon Engine (×1): **to the Inbox** as Dæmon Engine (heisenbug): A real open-source engine used by Unvanquished, very obscure.
+- Delta3D (×1): **to the Inbox** as Delta3D (heisenbug): A real open-source engine developed for military simulation, very obscure.
+- GPUOpen (×1): not an answer: AMD's developer resource initiative, not a game engine.
+- Horde3D (×1): **to the Inbox** as Horde3D (heisenbug): A real open-source 3D rendering engine, very obscure.
+- libGDX (×1): **to the Inbox** as libGDX (leak): A real Java game framework widely described as a game engine.
+- Luanti (×1): **to the Inbox** as Luanti (leak): The current name of the voxel game engine formerly known as Minetest.
+- Moai (×1): **to the Inbox** as Moai (leak): Moai is a real cross-platform game engine and SDK, originally from Zynga's Moai framework.
+- OpenFL (×1): **to the Inbox** as OpenFL (leak): OpenFL is a real Haxe-based cross-platform framework used for building games and apps.
+- ORX (×1): **to the Inbox** as ORX (heisenbug): ORX is a real open-source C game engine from the orx-project.
+- PlayCanvas (×1): **to the Inbox** as PlayCanvas (npe): PlayCanvas is a real, named web-based 3D game engine.
+- Raylib (×1): not an answer: Raylib is generally described as a programming library rather than a named game engine.
+- Snap! (×1): not an answer: Snap! is a visual programming language, not a game engine.
+- S&box (×1): **to the Inbox** as S&box (leak): S&box is Facepunch's real, named Source 2-based game engine and sandbox.
+- Name (×1): not an answer: Name is not a named game engine; it is a generic word.
+- A-Frame (×1): not an answer: A-Frame is a web framework for VR experiences, not usually described as a game engine.
+- Aleph One (×1): **to the Inbox** as Aleph One (heisenbug): Aleph One is a real open-source engine that runs Marathon's game data.
+- AppGameKit (×1): **to the Inbox** as AppGameKit (race): AppGameKit is a real game development engine from The Game Creators.
+- Ardor3D (×1): **to the Inbox** as Ardor3D (heisenbug): Ardor3D is a real, named Java 3D engine used for game development.
+- Aurora toolset (×1): **to the Inbox** as Aurora Engine (race): The Aurora toolset belongs to BioWare's real proprietary Aurora Engine used in Neverwinter Nights.
+- Babylon.js (×1): **to the Inbox** as Babylon.js (leak): Babylon.js is a real, named web 3D game engine.
+- Blend4Web (×1): **to the Inbox** as Blend4Web (heisenbug): Blend4Web is a real, named web engine for interactive 3D content.
+- Build engine (×1): the model's name 'Build Engine' is **in the Inbox only: still rejected in play**: The Build Engine is Ken Silverman's real engine behind Duke Nukem 3D and similar games.
+- Chrome Engine (×1): **to the Inbox** as Chrome Engine (race): Chrome Engine is Techland's real proprietary engine used in Dying Light and Call of Juarez.
+- ClanLib (×1): not an answer: ClanLib is usually described as a game development library rather than an engine.
+- Cobra Engine (×1): not an answer: I cannot confirm a well-documented, named game engine by this name.
+- Codea (×1): not an answer: Codea is an iPad Lua coding environment, not a game engine.
+- CraftStudio (×1): **to the Inbox** as CraftStudio (heisenbug): CraftStudio is a real, named 3D game engine and creation tool.
+- Coretech (×1): not an answer: I cannot confirm a well-documented, named game engine by this name.
+- Cube Engine (×1): **to the Inbox** as Cube Engine (heisenbug): Cube is a real open-source first-person engine by Wouter van Oortmerssen.
+- Cube 2 Engine (×1): **to the Inbox** as Cube 2 Engine (heisenbug): Cube 2 (Sauerbraten) is a real, named open-source game engine by Lee Salzman.
+- Dagor Engine (×1): **to the Inbox** as Dagor Engine (race): Dagor Engine is Gaijin Entertainment's real proprietary engine used in War Thunder.
+- DimensioneX Multiplayer Engine (×1): not an answer: I can't confirm this as a publicly documented named game engine.
+- Divinity Engine (×1): **to the Inbox** as Divinity Engine (race): Larian Studios' proprietary engine used for Divinity: Original Sin and later games.
+- DX Studio (×1): **to the Inbox** as DX Studio (race): Worldweaver's 3D game engine and development environment (formerly Dexterity).
+- EGO (×1): **to the Inbox** as EGO (leak): Codemasters' proprietary racing and sports game engine, used in the F1 and DiRT series.
+- Electron toolset (×1): not an answer: Electron is a framework for desktop apps, not a game engine.
+- Enforce (×1): not an answer: I can't identify a named game engine by this name.
+- Enigma Engine (×1): not an answer: I can't confirm this as a publicly documented named game engine.
+- Essence Engine (×1): not an answer: I can't confirm this as a publicly documented named game engine.
+- Exult (×1): **to the Inbox** as Exult (heisenbug): An open-source reimplementation of the Ultima VII game engine.
+- Flixel (×1): **to the Inbox** as Flixel (leak): A well-known open-source 2D game engine for Haxe by Adam Atomic.
+- FreeSpace 2 Source Code Project (×1): **to the Inbox** as FreeSpace 2 Source Code Project (heisenbug): The open-source engine reimplementation for Volition's FreeSpace 2.
+- Future Pinball (×1): **to the Inbox** as Future Pinball (race): A named pinball table-building and runtime engine with its own public identity.
+- Gamestudio (×1): **to the Inbox** as Game Studio (leak): Conitec's Game Studio, a long-running 2D and 3D game engine and toolset (A8 engine).
+- GoldSrc Half-Life engine (×1): the model's name 'GoldSrc' is **in the Inbox only: still rejected in play**: Valve's modified Quake engine that powered Half-Life and its mods.
+- Wolfenstein 3D engine (×1): **to the Inbox** as Wolfenstein 3D engine (leak): id Software's raycasting engine for Wolfenstein 3D, an ancestor of the id Tech line.
+- id Tech 2 Quake II engine (×1): **to the Inbox** as id Tech 2 (leak): id Software's engine for Quake II.
+- id Tech 3 Quake III Arena engine (×1): the model's name 'id Tech 3' is **in the Inbox only: still rejected in play**: id Software's engine for Quake III Arena.
+- id Tech 4 Doom 3 engine (×1): the model's name 'id Tech 4' is already in the bank: id Software's engine for Doom 3.
+- id Tech 8 (×1): not an answer: I can't confirm a publicly released id Tech 8 engine.
+- iMUSE (×1): **to the Inbox** as iMUSE (heisenbug): LucasArts' proprietary interactive music engine used in many of its games.
+- Irrlicht (×1): the model's name 'Irrlicht Engine' is **in the Inbox only: still rejected in play**: A well-known open-source 3D game engine written in C++.
+- Iron Engine (×1): not an answer: I can't confirm this as a publicly documented named game engine.
+- IW engine (×1): the model's name 'IW engine' is **in the Inbox only: still rejected in play**: Infinity Ward's proprietary engine used for the Call of Duty series.
+- Jade (×1): not an answer: I can't confirm a specific named game engine by this name.
+- Jake2 (×1): **to the Inbox** as Jake2 (heisenbug): A Java port of the Quake II engine.
+
+## git-subcommand · Name a git subcommand
+
+- man7.org (×1): not an answer: A documentation website, not a git subcommand.
+- man-pages (×1): not an answer: A Linux manual-pages project, not a git subcommand.
+- NAME (×1): not an answer: A man-page section heading, not a git command.
+- OPTIONS (×1): not an answer: A man-page section heading, not a git command.
+- GUIDES (×1): not an answer: A heading in git help output for guides, not a command.
+- AUTHORS (×1): not an answer: A man-page section heading, not a git command.
+- GIT (×1): not an answer: The name of the program itself, not a subcommand.
+- gittutorial (×1): not an answer: A git documentation guide, not a subcommand listed by git help -a.
+- giteveryday (×1): not an answer: A git documentation guide, not a subcommand.
+- gitcli (×1): not an answer: A git documentation guide on command-line conventions, not a subcommand.
+- gitnamespaces (×1): not an answer: A git documentation guide, not a subcommand.
+- gitattributes (×1): not an answer: A git documentation page on attribute files, not a subcommand.
+- gitk (×1): not an answer: A standalone Tk history viewer shipped with git, not in git's porcelain or plumbing command list.
+- scalar (×1): **to the Inbox** as scalar (race): Git's repository-management tool, invoked as git scalar since git 2.38, though it is rarely known.
+- gitweb (×1): not an answer: A CGI web interface bundled with git, not a subcommand.
+- git-sh-i18n (×1): not an answer: An internal shell library for localization, not a git command.
+- git-sh-setup (×1): not an answer: An internal shell library for scripts, not a git command.
+- gitcore-tutorial (×1): not an answer: A git documentation tutorial, not a subcommand.
+- gitcredentials (×1): not an answer: A git documentation guide on credentials, not a subcommand.
+- gitcvs-migration (×1): not an answer: A git documentation guide on CVS migration, not a subcommand.
+- gitdiffcore (×1): not an answer: A git documentation page on diff internals, not a subcommand.
+- gitfaq (×1): not an answer: A git documentation guide, not a subcommand.
+- gitglossary (×1): not an answer: A git documentation glossary, not a subcommand.
+- gitremote-helpers (×1): not an answer: A git documentation guide on remote helpers, not a subcommand.
+- gitsubmodules (×1): not an answer: A git documentation guide on submodules, not a subcommand.
+- gittutorial-2 (×1): not an answer: It is a guide page in git's documentation, not a command in the git help -a list.
+- gitworkflows (×1): not an answer: It is a guide page in git's documentation, not a command.
+- githooks (×1): not an answer: It is a documentation page describing hooks, not a command.
+- gitignore (×1): not an answer: It is a file format documented in git's manual, not a command.
+- gitmailmap (×1): not an answer: It is a file format documented in git's manual, not a command.
+- gitmodules (×1): not an answer: It is a file format documented in git's manual, not a command.
+- gitrepository-layout (×1): not an answer: It is a documentation page on repository layout, not a command.
+- gitrevisions (×1): not an answer: It is a documentation page on revision syntax, not a command.
+- gitformat-bundle (×1): not an answer: It is a format specification page, not a command.
+- gitformat-chunk (×1): not an answer: It is a format specification page, not a command.
+- gitformat-commit-graph (×1): not an answer: It is a format specification page, not a command.
+- gitformat-index (×1): not an answer: It is a format specification page, not a command.
+- gitformat-pack (×1): not an answer: It is a format specification page, not a command.
+- gitformat-signature (×1): not an answer: It is a format specification page, not a command.
+- gitprotocol-common (×1): not an answer: It is a protocol specification page, not a command.
+- gitprotocol-http (×1): not an answer: It is a protocol specification page, not a command.
+- gitprotocol-pack (×1): not an answer: It is a protocol specification page, not a command.
+- gitprotocol-v2 (×1): not an answer: It is a protocol specification page, not a command.
+- http://git-scm.com/ (×1): not an answer: It is a website URL, not a git subcommand.
+- diffman-git (×1): not an answer: I cannot identify it as a real git subcommand.
+- git-mergetool--lib (×1): not an answer: It is an internal shell helper library, not a documented command.
+- git-series (×1): not an answer: It is a third-party tool, not a command in git's documented list.
+- git-sh-i18n--envsubst (×1): not an answer: It is an internal helper used by git's build, not a documented command.
+- git-web--browse (×1): not an answer: It is an internal helper script, not a documented command.
+- gitformat-loose (×1): not an answer: It is a format specification page, not a command.
+- gitweb.conf (×1): not an answer: It is a real configuration file for the gitweb CGI interface, not a git subcommand.
+- gitdatamodel (×1): not an answer: It is a conceptual guide page shown by git help -g, not a porcelain or plumbing command.
+- gitpacking (×1): not an answer: No such git command or documented page exists; packing is handled by git repack and git pack-objects.
+- rpm-design (×1): not an answer: It is not a git command; it sounds like an RPM packaging term.
+- rpm-spec-macros (×1): not an answer: It is not a git command; it refers to RPM spec file macros.
+- here (×1): not an answer: It is an ordinary word and not a git subcommand.
+
+## gradient-based-optimizer · Name a gradient-based optimizer
+
+- optax.adadelta (×1): the model's name 'Adadelta' is already in the bank: Adadelta is a named adaptive gradient method from Zeiler (2012), implemented in optax.
+- optax.adan (×1): the model's name 'Adan' is already in the bank: Adan is a named adaptive Nesterov-style gradient optimizer from a 2022 paper, implemented in optax.
+- optax.adafactor (×1): the model's name 'Adafactor' is already in the bank: Adafactor is a memory-efficient adaptive optimizer from Shazeer and Stern (2018), implemented in optax.
+- optax.adagrad (×1): the model's name 'Adagrad' is already in the bank: Adagrad is a named per-parameter adaptive gradient method from Duchi et al. (2011), implemented in optax.
+- optax.adam (×1): the model's name 'Adam' is already in the bank: Adam is the most widely known adaptive gradient optimizer, from Kingma and Ba (2014), implemented in optax.
+- optax.adamw (×1): the model's name 'AdamW' is already in the bank: AdamW is the decoupled weight-decay variant of Adam from Loshchilov and Hutter (2017), implemented in optax.
+- optax.adamax (×1): the model's name 'Adamax' is already in the bank: Adamax is the infinity-norm variant of Adam from Kingma and Ba (2014), implemented in optax.
+- optax.adamaxw (×1): **to the Inbox** as AdamaxW (heisenbug): AdamaxW is the decoupled weight-decay variant of Adamax, named in optimizer literature and implemented in optax.
+- optax.amsgrad (×1): the model's name 'AMSGrad' is already in the bank: AMSGrad is a convergence-fixed variant of Adam from Reddi et al. (2018), implemented in optax.
+- optax.fromage (×1): the model's name 'Fromage' is already in the bank: Fromage is a named distance-based gradient optimizer from Bernstein et al. (2020), implemented in optax.
+- optax.lamb (×1): the model's name 'LAMB' is already in the bank: LAMB is a layer-wise adaptive large-batch optimizer from You et al. (2019), implemented in optax.
+- optax.lars (×1): the model's name 'LARS' is already in the bank: LARS is a layer-wise adaptive rate scaling optimizer from You et al. (2017), implemented in optax.
+- optax.lbfgs (×1): the model's name 'L-BFGS' is already in the bank: L-BFGS is a named quasi-Newton, preconditioned gradient optimizer, implemented in optax.
+- optax.lion (×1): the model's name 'Lion' is already in the bank: Lion is a sign-based momentum optimizer discovered by program search (Chen et al., 2023), implemented in optax.
+- optax.nadam (×1): the model's name 'NAdam' is already in the bank: NAdam is Adam with Nesterov momentum from Dozat (2016), implemented in optax.
+- optax.nadamw (×1): **to the Inbox** as NAdamW (heisenbug): NAdamW is the decoupled weight-decay variant of NAdam, named in optimizer literature and implemented in optax.
+- optax.noisy_sgd (×1): **to the Inbox** as Noisy SGD (heisenbug): Noisy SGD is SGD with injected gradient noise from Neelakantan et al. (2015), implemented in optax.
+- optax.novograd (×1): the model's name 'NovoGrad' is already in the bank: NovoGrad is a layer-wise normalized Adam-style optimizer from Ginsburg et al. (2019), implemented in optax.
+- optax.radam (×1): the model's name 'RAdam' is already in the bank: RAdam is rectified Adam from Liu et al. (2019), implemented in optax.
+- optax.rmsprop (×1): the model's name 'RMSProp' is already in the bank: RMSProp is a named adaptive gradient method from Hinton's lectures, implemented in optax.
+- optax.sgd (×1): the model's name 'SGD' is already in the bank: SGD, stochastic gradient descent, is the canonical gradient-based optimizer, implemented in optax.
+- optax.sign_sgd (×1): the model's name 'signSGD' is already in the bank: signSGD is a named sign-of-gradient optimizer from Bernstein et al. (2018), implemented in optax.
+- optax.signum (×1): **to the Inbox** as Signum (race): Signum is the momentum variant of signSGD from Bernstein et al. (2018), implemented in optax.
+- optax.sm3 (×1): **to the Inbox** as SM3 (heisenbug): SM3 is a memory-efficient adaptive optimizer from Anil et al. (2019), implemented in optax.
+- optax.yogi (×1): the model's name 'Yogi' is already in the bank: Yogi is an adaptive optimizer variant of Adam from Zaheer et al. (2018), implemented in optax.
+- optax.rprop (×1): the model's name 'Rprop' is already in the bank: Resilient backpropagation, a sign-based first-order optimizer, is available as optax.rprop.
+- optax.add_noise (×1): not an answer: It is a gradient transformation component that adds noise, not a named optimizer.
+- optax.clip (×1): not an answer: It is a gradient clipping transformation, not an optimizer.
+- optax.ema (×1): not an answer: It is an exponential moving average utility, not an optimizer.
+- optax.identity (×1): not an answer: It is a pass-through transformation, not an optimizer.
+- optax.monitor (×1): not an answer: It is a monitoring transformation, not an optimizer.
+- optax.scale (×1): not an answer: It is a update-scaling transformation, not a named optimizer.
+- optax.snapshot (×1): not an answer: It is a state or snapshot utility, not an optimizer.
+- optax.stateless (×1): not an answer: It is a wrapper for stateless transformations, not an optimizer.
+- optax.trace (×1): not an answer: It is a momentum-trace component, not a named optimizer.
+- optax.zero_nans (×1): not an answer: It is a NaN-sanitising transformation, not an optimizer.
+- optax.masked (×1): not an answer: It is a masking wrapper, not an optimizer.
+- optax.freeze (×1): not an answer: It is a transformation that zeroes updates, not an optimizer.
+- optax.partition (×1): not an answer: It is a combinator for routing parameters, not an optimizer.
+- optax.flatten (×1): not an answer: It is a parameter-flattening utility, not an optimizer.
+- optax.lookahead (×1): the model's name 'Lookahead' is already in the bank: Lookahead (Zhang et al., 2019) is a named meta-optimizer wrapper, available as optax.lookahead.
+- optax.safe_norm (×1): not an answer: It is a numerical norm utility, not an optimizer.
+- optax.nnls (×1): not an answer: Non-negative least squares is a solver, not a gradient-based optimizer.
+- rst (×1): not an answer: reStructuredText is a markup format, not an optimizer.
+- pdf (×1): not an answer: PDF is a document format, not an optimizer.
+- adamaxw (×1): not an answer: Unsure whether this is a recognised named optimizer.
+- nadamw (×1): not an answer: Unsure whether this is a recognised named optimizer in a standard library or paper.
+- noisy_sgd (×1): the model's name 'Noisy SGD' is **in the Inbox only: still rejected in play**: Noisy SGD (Neelakantan et al., 2015) is a gradient-noise SGD variant, available as optax.noisy_sgd.
+- polyak_sgd (×1): **to the Inbox** as Polyak SGD (race): Polyak step-size SGD (Loizou et al.) is a named optimizer, available as optax.polyak_sgd.
+- signum (×1): the model's name 'Signum' is **in the Inbox only: still rejected in play**: Signum (signSGD with momentum, Bernstein et al., 2018) is a named sign-based optimizer.
+- sm3 (×1): the model's name 'SM3' is **in the Inbox only: still rejected in play**: SM3 is a memory-efficient adaptive gradient optimizer from Anil et al. (2019), though few players would recall it.
+- optax.adabelief (×1): the model's name 'AdaBelief' is already in the bank: AdaBelief is an adaptive optimizer from Zhuang et al. (2020), exposed as optax.adabelief in the Optax library.
+- optax.chain (×1): not an answer: optax.chain is a combinator that composes gradient transformations; it is not itself a named optimizer.
+
+## graph-algorithm · Name a graph algorithm
+
+- Lagged Fibonacci generator (×1): not an answer: A pseudorandom number generator, not a graph algorithm.
+- Linear congruential generator (×1): not an answer: A pseudorandom number generator, not a graph algorithm.
+- Mersenne Twister (×1): not an answer: A pseudorandom number generator, not a graph algorithm.
+- TrustRank (×1): **to the Inbox** as TrustRank (race): Computes a trust score over the web link graph to demote spam pages.
+- Minimum spanning tree Borůvka's algorithm (×1): the model's name "Borůvka's algorithm" is already in the bank: Computes a minimum spanning tree of a weighted graph.
+- Reverse-delete algorithm (×1): **to the Inbox** as Reverse-delete algorithm (race): Computes a minimum spanning tree by deleting edges in reverse weight order.
+- Traveling salesman problem Christofides algorithm (×1): the model's name 'Christofides algorithm' is already in the bank: Approximates a short tour through a metric graph for the travelling salesman problem.
+- Nearest neighbour algorithm (×1): **to the Inbox** as Nearest neighbour algorithm (leak): A greedy heuristic that builds a travelling salesman tour over a weighted graph.
+- Beam stack search (×1): **to the Inbox** as Beam stack search (heisenbug): A memory-bounded graph search that finds a path to a goal node.
+- D* (×1): **to the Inbox** as D* (leak): An incremental shortest-path search used for replanning on graphs.
+- Strongly connected components Kosaraju's algorithm (×1): the model's name "Kosaraju's algorithm" is already in the bank: Computes the strongly connected components of a directed graph.
+- Path-based strong component algorithm (×1): **to the Inbox** as Path-based strong component algorithm (heisenbug): Gabow's linear-time algorithm for finding strongly connected components of a directed graph.
+- Subgraph isomorphism problem (×1): not an answer: Names a decision problem rather than a specific algorithm.
+- Double Metaphone (×1): not an answer: A phonetic string-encoding algorithm, not a graph algorithm.
+- NYSIIS (×1): not an answer: A phonetic string-encoding algorithm, not a graph algorithm.
+- Quickselect (×1): not an answer: An array selection algorithm, not a graph algorithm.
+- Simple merge algorithm (×1): not an answer: An array merging method, not a graph algorithm.
+- Smith–Waterman algorithm (×1): not an answer: A sequence alignment algorithm, not a graph algorithm.
+- Slowsort (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- Hybrid Flashsort (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- Patience sorting (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- Non-comparison sorts Bead sort (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- Smoothsort (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- Other Bitonic sorter (×1): not an answer: A sorting network, not a graph algorithm.
+- Unknown class Samplesort (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- Todd–Coxeter algorithm (×1): not an answer: It is a coset-enumeration procedure for finite presentations of groups, not an algorithm whose input is a graph.
+- Gift wrapping algorithm or Jarvis march (×1): not an answer: It computes a convex hull from a point set, not from a graph.
+- Kirkpatrick–Seidel algorithm (×1): not an answer: It computes a convex hull from a point set, not from a graph.
+- Quickhull (×1): not an answer: It computes a convex hull from a point set, not from a graph.
+- Shamos–Hoey algorithm (×1): not an answer: It detects intersections among line segments, and its input is geometric rather than a graph.
+- Fortune's Algorithm (×1): not an answer: It builds a Voronoi diagram from a point set, so its input is geometric rather than a graph.
+- Booth's multiplication algorithm (×1): not an answer: It is a binary arithmetic method for multiplying integers and has no graph input.
+- Discrete logarithm (×1): not an answer: It names a mathematical problem rather than a graph algorithm.
+- Index calculus algorithm (×1): not an answer: It is a discrete-logarithm method over finite fields and takes no graph as input.
+- Pohlig–Hellman algorithm (×1): not an answer: It solves discrete logarithms in groups and takes no graph as input.
+- Pollard's rho algorithm for logarithms (×1): not an answer: It solves discrete logarithms and takes no graph as input.
+- Euclidean algorithm (×1): not an answer: It computes greatest common divisors of integers and has no graph input.
+- Dixon's algorithm (×1): not an answer: It is an integer factorization method and has no graph input.
+- Fermat's factorization method (×1): not an answer: It is an integer factorization method and has no graph input.
+- General number field sieve (×1): not an answer: It is an integer factorization method and has no graph input.
+- Lenstra elliptic curve factorization (×1): not an answer: It is an integer factorization method and has no graph input.
+- Pollard's p − 1 algorithm (×1): not an answer: It is an integer factorization method and has no graph input.
+- Pollard's rho algorithm (×1): not an answer: It is an integer factorization method and has no graph input.
+- Shor's algorithm (×1): not an answer: It is a quantum algorithm for factoring and discrete logarithms, with no graph input.
+- Special number field sieve (×1): not an answer: It is an integer factorization method and has no graph input.
+- Cipolla's algorithm (×1): not an answer: It computes modular square roots and has no graph input.
+- Tonelli–Shanks algorithm (×1): not an answer: It computes modular square roots and has no graph input.
+- Schönhage–Strassen algorithm (×1): not an answer: It is a large-integer multiplication algorithm with no graph input.
+- Toom–Cook multiplication (×1): not an answer: It is a multiplication algorithm with no graph input.
+- Baillie–PSW primality test (×1): not an answer: It is a primality test with no graph input.
+- Fermat primality test (×1): not an answer: A number-theory test for primality, not a graph algorithm.
+- Lucas primality test (×1): not an answer: A number-theory test for primality, not a graph algorithm.
+- Miller–Rabin primality test (×1): not an answer: A probabilistic number-theory test for primality, not a graph algorithm.
+- Sieve of Eratosthenes (×1): not an answer: Generates primes from integers and does not operate on graphs.
+- Sieve of Sundaram (×1): not an answer: A prime-sieving method over integers, not a graph algorithm.
+- Linear multistep methods (×1): not an answer: A family of numerical methods for ODEs, not a graph algorithm.
+- Finite difference method (×1): not an answer: A numerical technique for solving differential equations, not a graph algorithm.
+- Lax–Wendroff for wave equations (×1): not an answer: A numerical scheme for PDEs, not a graph algorithm.
+- Runge–Kutta methods Euler integration (×1): not an answer: Numerical ODE integration methods, not graph algorithms.
+- Trapezoidal rule (×1): not an answer: A numerical integration formula, not a graph algorithm.
+- Gauss–Legendre algorithm (×1): not an answer: A method for computing π and similar constants, not a graph algorithm.
+- Non-restoring division (×1): not an answer: A binary division method for arithmetic hardware, not a graph algorithm.
+- Restoring division (×1): not an answer: A binary division method for arithmetic hardware, not a graph algorithm.
+- Rounding functions (×1): not an answer: A general category of numeric functions, not a named graph algorithm.
+- Methods of computing square roots (×1): not an answer: A category of numeric methods, not a named graph algorithm.
+- Unrestricted algorithm (×1): not an answer: Not a named algorithm and not a graph algorithm.
+- Cubic interpolation (×1): not an answer: A numerical interpolation technique, not a graph algorithm.
+- Hermite interpolation (×1): not an answer: A polynomial interpolation method, not a graph algorithm.
+- Nearest-neighbor interpolation (×1): not an answer: A numerical interpolation method, not a graph algorithm.
+- Polynomial interpolation Neville's algorithm (×1): not an answer: Neville's algorithm evaluates polynomial interpolants and does not operate on graphs.
+- De Casteljau's algorithm (×1): not an answer: A method for evaluating Bézier curves, not a graph algorithm.
+- Trigonometric interpolation (×1): not an answer: A numerical interpolation method using trig functions, not a graph algorithm.
+- Inverse iteration (×1): not an answer: An eigenvalue method for matrices, not a graph algorithm.
+- Lanczos iteration (×1): not an answer: A matrix tridiagonalization and eigenvalue method, not a graph algorithm.
+- Rayleigh quotient iteration (×1): not an answer: An eigenvalue method for matrices, not a graph algorithm.
+- Gram–Schmidt process (×1): not an answer: Orthogonalization procedure for vectors, not a graph algorithm.
+- Strassen algorithm (×1): not an answer: Fast matrix multiplication, not a graph algorithm.
+- Gaussian elimination (×1): not an answer: Linear algebra method for systems of equations, not a graph algorithm.
+- Branch and bound (×1): not an answer: General optimization paradigm not specific to graphs, so not a named graph algorithm.
+- Chain matrix multiplication (×1): not an answer: Dynamic programming for matrix multiplication order, not a graph algorithm.
+- Exact cover problem (×1): not an answer: A combinatorial problem over set systems, not a graph algorithm.
+- Differential evolution (×1): not an answer: Evolutionary numerical optimizer, not graph-based.
+- Gene expression programming (×1): not an answer: Evolutionary program-induction method, not a graph algorithm.
+- Stochastic universal sampling (×1): not an answer: Selection operator in genetic algorithms, not a graph algorithm.
+- Tournament selection (×1): not an answer: Selection operator in genetic algorithms, not a graph algorithm.
+- Truncation selection (×1): not an answer: Selection operator in evolutionary algorithms, not a graph algorithm.
+- Memetic algorithm (×1): not an answer: General hybrid metaheuristic, not specifically a graph algorithm.
+- Swarm intelligence Ant colony optimization (×1): **to the Inbox** as Ant colony optimization (leak): Metaheuristic commonly applied to graphs to find paths such as TSP tours and shortest routes.
+- Gradient descent (×1): not an answer: Continuous optimization method, not a graph algorithm.
+- Interior-point method (×1): not an answer: Linear and convex programming method, not a graph algorithm.
+- Delayed column generation (×1): not an answer: Linear programming decomposition technique, not a graph algorithm.
+- Cutting-plane method (×1): not an answer: General integer programming technique, not a graph algorithm.
+- Minimax used in game programming (×1): not an answer: Game-tree decision rule that computes a game value, not a graph property, path, tree, flow, or matching.
+- Newton's method in optimization (×1): not an answer: Numerical root-finding and optimization method, not a graph algorithm.
+- Simulated annealing (×1): not an answer: General probabilistic metaheuristic, not specifically a graph algorithm.
+- Basin-hopping (×1): not an answer: Global continuous optimization method, not a graph algorithm.
+- Stochastic tunneling (×1): not an answer: Global optimization method, not a graph algorithm.
+- Subset sum algorithm (×1): not an answer: Number problem solver, not a graph algorithm.
+- Manning Criteria for irritable bowel syndrome (×1): not an answer: Clinical diagnostic criteria, not a computing algorithm.
+- Pulmonary embolism diagnostic algorithms (×1): not an answer: Clinical diagnostic pathways, not a graph algorithm.
+- Texas Medication Algorithm Project (×1): not an answer: A psychiatric treatment protocol, not a graph algorithm.
+- Chinese whispers (×1): not an answer: A graph clustering method; it partitions nodes rather than computing a property, path, tree, flow or matching, so it is unsure and rejected.
+- DBSCAN (×1): not an answer: A density-based clustering algorithm whose input is points, not a graph.
+- Expectation-maximization algorithm (×1): not an answer: A statistical estimation method, not a graph algorithm.
+- SUBCLU (×1): not an answer: A subspace clustering algorithm for points, not graphs.
+- Clipping Line clipping Cohen–Sutherland (×1): not an answer: A geometric line clipping algorithm, not a graph algorithm.
+- Cyrus–Beck (×1): not an answer: A geometric line clipping algorithm, not a graph algorithm.
+- Fast-clipping (×1): not an answer: Not a recognised named algorithm.
+- Liang–Barsky (×1): not an answer: A geometric line clipping algorithm, not a graph algorithm.
+- Polygon clipping Sutherland–Hodgman (×1): not an answer: A geometric polygon clipping algorithm, not a graph algorithm.
+- Weiler–Atherton (×1): not an answer: A geometric polygon clipping algorithm, not a graph algorithm.
+- Marching tetrahedrons (×1): not an answer: An isosurface extraction method over volumetric grids, not a graph algorithm.
+- Image-based lighting (×1): not an answer: A rendering technique, not a graph algorithm.
+- Metropolis light transport (×1): not an answer: A rendering algorithm, not a graph algorithm.
+- Radiosity (×1): not an answer: A global illumination rendering method, not a graph algorithm.
+- Warnock algorithm (×1): not an answer: A hidden-surface rendering algorithm, not a graph algorithm.
+- Elliptic curve cryptography (×1): not an answer: A cryptographic system, not a graph algorithm.
+- MAE1 (×1): not an answer: Not a recognised named graph algorithm.
+- NTRUEncrypt (×1): not an answer: A public-key cryptosystem, not a graph algorithm.
+- RSA (×1): not an answer: A public-key cryptosystem, not a graph algorithm.
+- SHA-2 (×1): not an answer: A family of cryptographic hash functions, not a graph algorithm.
+- Yarrow algorithm (×1): not an answer: A pseudorandom number generator, not a graph algorithm.
+- Key exchange Diffie–Hellman key exchange (×1): not an answer: A key exchange protocol, not a graph algorithm.
+- Elliptic-curve Diffie–Hellman (×1): not an answer: A key exchange protocol, not a graph algorithm.
+- PBKDF2 (×1): not an answer: A password-based key derivation function, not a graph algorithm.
+- Poly1305 (×1): not an answer: It is a message authentication code, not a graph algorithm.
+- Shamir's secret sharing (×1): not an answer: It is a secret-sharing scheme with no graph input or output.
+- Blowfish (×1): not an answer: It is a block cipher, not a graph algorithm.
+- ChaCha20 updated variant of Salsa20 (×1): not an answer: It is a stream cipher, not a graph algorithm.
+- IDEA (×1): not an answer: It is a block cipher, not a graph algorithm.
+- RC4 (×1): not an answer: It is a stream cipher, not a graph algorithm.
+- Threefish (×1): not an answer: It is a block cipher, not a graph algorithm.
+- Tiny Encryption Algorithm (×1): not an answer: It is a block cipher, not a graph algorithm.
+- Post-quantum cryptography (×1): not an answer: It is a field of cryptography, not a specific graph algorithm.
+- Proof-of-work algorithms (×1): not an answer: It is a class of consensus mechanisms, not a graph algorithm.
+- ALOPEX (×1): not an answer: It is a correlation-based optimization learning algorithm, not a graph algorithm.
+- FP-growth algorithm (×1): not an answer: It mines frequent itemsets from transaction data, not from a graph.
+- One-attribute rule (×1): not an answer: It is a simple classifier (1R) operating on tabular data.
+- Zero-attribute rule (×1): not an answer: It is a baseline classifier (ZeroR) operating on tabular data.
+- LogitBoost (×1): not an answer: It is a machine learning boosting algorithm, not a graph algorithm.
+- Computer Vision Grabcut based on Graph cuts (×1): not an answer: GrabCut is an image segmentation method, not an algorithm that takes a graph and computes a graph property.
+- Decision Trees C4.5 algorithm (×1): not an answer: It builds a decision tree from a dataset, not from a graph input.
+- Temporal difference learning (×1): not an answer: It is a reinforcement learning method, not a graph algorithm.
+- Hindley–Milner type inference algorithm (×1): not an answer: It infers types for programs, not graph properties.
+- Lexical analysis (×1): not an answer: It is a compiler phase that tokenizes text, not a graph algorithm.
+- LALR (×1): not an answer: It is a parser construction technique, not a graph algorithm.
+- Operator-precedence parser (×1): not an answer: It is a parsing technique, not a graph algorithm.
+- Simple LR parser (×1): not an answer: It is a parsing technique, not a graph algorithm.
+- Simple precedence parser (×1): not an answer: It is a parsing technique, not a graph algorithm.
+- Peterson–Gorenstein–Zierler algorithm (×1): not an answer: It decodes BCH error-correcting codes, not graphs.
+
+## historical-cipher · Name a historical cipher
+
+- D'Agapeyeff (×1): **to the Inbox** as D'Agapeyeff cipher (race): A classical substitution cipher published by Alexander D'Agapeyeff in 1939, before modern computing.
+- Alberti (×1): the model's name 'Alberti cipher' is already in the bank: Leon Battista Alberti's 1467 polyalphabetic cipher disk, a classic historical cipher.
+- Trithemius (×1): **to the Inbox** as Trithemius cipher (leak): Johannes Trithemius's polyalphabetic tabula recta cipher from around 1508.
+- Tap code (×1): **to the Inbox** as Tap code (leak): A Polybius-square tapping system used by prisoners of war in Vietnam.
+- Trifid (×1): **to the Inbox** as Trifid cipher (race): Felix Delastelle's 1902 trigram-based fractionating cipher.
+- Two-square (×1): **to the Inbox** as Two-square cipher (race): A classical digraph substitution cipher using two Polybius-style squares, devised in the 19th century.
+- Chaocipher (×1): **to the Inbox** as Chaocipher (race): J.F. Byrne's mechanical-style cipher from 1918, unsolved until 2010.
+- Great (×1): not an answer: An ambiguous fragment that does not clearly name a single cipher.
+- Columnar (×1): the model's name 'Columnar transposition cipher' is already in the bank: A classical transposition cipher long used before modern computing.
+- Double (×1): not an answer: Too generic to name a specific cipher system.
+- Myszkowski (×1): **to the Inbox** as Myszkowski transposition cipher (heisenbug): A repeated-key transposition cipher named after Émile Myszkowski, dating from 1902.
+- Route (×1): **to the Inbox** as Route cipher (race): A classical transposition cipher class that reads text along a defined route through a grid.
+- BATCO (×1): not an answer: Not a recognised named historical cipher system.
+- DRYAD (×1): not an answer: Not a recognised named historical cipher system.
+- Kama Sutra (×1): not an answer: The name of an ancient text, not a cipher system.
+- Rasterschlüssel 44 (×1): **to the Inbox** as Rasterschlüssel 44 (heisenbug): A German WWII grille-based cipher system from 1944.
+- Reihenschieber (×1): **to the Inbox** as Reihenschieber (heisenbug): A German WWII mechanical slide-based cipher device.
+- Slidex (×1): **to the Inbox** as Slidex (heisenbug): A British WWII card-based cryptographic system used by the army.
+- Solitaire (×1): not an answer: Bruce Schneier's Solitaire cipher dates from 1999, after modern computing began.
+- Book (×1): the model's name 'Book cipher' is already in the bank: A historical cipher class that encodes text using positions in a shared book.
+- Code talker (×1): not an answer: A role or person, not a named cipher system.
+- Poem (×1): not an answer: Not a recognised named historical cipher system.
+- Bacon (×1): the model's name 'Baconian cipher' is already in the bank: Francis Bacon's 1605 biliteral cipher.
+- Grille (×1): the model's name 'Grille cipher' is already in the bank: A classical cipher using a perforated mask, such as the Cardan grille.
+- Null (×1): **to the Inbox** as Null cipher (race): A classical steganographic cipher in which the plaintext is hidden within innocuous text.
+- Cryptogram (×1): not an answer: A puzzle format, not a named cipher system.
+- Frequency analysis (×1): not an answer: A cryptanalysis technique, not a cipher.
+- Index of coincidence (×1): not an answer: A cryptanalysis statistic, not a cipher.
+- Information leakage (×1): not an answer: A security concept, not a cipher.
+- Kasiski examination (×1): not an answer: A cryptanalysis method for polyalphabetic ciphers, not a cipher.
+- History of cryptography (×1): not an answer: A subject area, not a cipher.
+- Outline of cryptography (×1): not an answer: A reference outline, not a cipher.
+- Classical cipher (×1): not an answer: A category name, not a specific named cipher system.
+- Cryptographic primitive (×1): not an answer: A general building block, not a named cipher.
+- Cryptanalysis (×1): not an answer: The study of breaking ciphers, not a cipher.
+- Cryptocurrency (×1): not an answer: A digital currency, not a cipher, and modern.
+- Cryptosystem (×1): not an answer: A general term for a cryptographic system, not a named cipher.
+- Cryptographic nonce (×1): not an answer: A single-use value, not a cipher.
+- Cryptovirology (×1): not an answer: A field of malware research, not a cipher.
+- Key derivation function (×1): not an answer: A category of function, not a cipher.
+- Secure Hash Algorithms (×1): not an answer: Hash functions, not ciphers, and modern.
+- Digital signature (×1): not an answer: A signing mechanism, not a cipher, and modern.
+- Kleptography (×1): not an answer: A field of subverted cryptography, not a cipher.
+- Key (×1): not an answer: A generic term, not a named cipher system.
+- Key exchange (×1): not an answer: A protocol concept, not a cipher, and modern.
+- Key generator (×1): not an answer: A generic component, not a named cipher.
+- Key schedule (×1): not an answer: A component of block ciphers, not a named cipher.
+- Key stretching (×1): not an answer: A technique for passwords, not a cipher.
+- Keygen (×1): not an answer: A key-generation tool, not a cipher.
+- Machines (×1): not an answer: Too vague to be a named cipher system.
+- Ransomware (×1): not an answer: Malware category, not a cipher system.
+- Pseudorandom noise (×1): not an answer: Randomness concept, not a named cipher.
+- Secure channel (×1): not an answer: Generic security concept, not a cipher.
+- Insecure channel (×1): not an answer: Generic term for an unprotected communication path, not a cipher.
+- Subliminal channel (×1): not an answer: Covert-channel concept, not a cipher.
+- Encryption (×1): not an answer: General process, not a named cipher system.
+- Decryption (×1): not an answer: General process, not a named cipher system.
+- End-to-end encryption (×1): not an answer: Communication security model, not a cipher system.
+- Harvest now (×1): not an answer: Refers to the harvest-now-decrypt-later attack strategy, not a cipher.
+- Plaintext (×1): not an answer: Unencrypted message, not a cipher.
+- Codetext (×1): not an answer: Not a recognised named cipher system.
+- Ciphertext (×1): not an answer: Encrypted output, not a cipher system.
+- Shared secret (×1): not an answer: Key-exchange concept, not a cipher.
+- Trapdoor function (×1): not an answer: Theoretical cryptographic primitive, not a named cipher.
+- Trusted timestamping (×1): not an answer: Timestamping service concept, not a cipher.
+- Key-based routing (×1): not an answer: Network routing concept, not a cipher.
+- Onion routing (×1): not an answer: Anonymity network technique, not a cipher.
+- Garlic routing (×1): not an answer: Anonymity network technique used by I2P, not a cipher.
+- Kademlia (×1): not an answer: Distributed hash table protocol, not a cipher.
+- Mix network (×1): not an answer: Anonymity network design, not a cipher.
+- Block cipher (×1): not an answer: Cipher category, not a named historical system.
+- Stream cipher (×1): not an answer: Cipher category, not a named historical system.
+- Symmetric-key algorithm (×1): not an answer: General class of algorithms, not a named historical cipher.
+- Public-key cryptography (×1): not an answer: Modern cryptographic paradigm, not a historical cipher.
+- Quantum cryptography (×1): not an answer: Modern field, not a historical cipher.
+- Random numbers (×1): not an answer: A concept, not a cipher system.
+- Steganography (×1): not an answer: Hiding messages, not a cipher system.
+- Category (×1): not an answer: Not a cipher; a category label.
+- normal alphabet (×1): not an answer: The plain alphabet, not a named cipher.
+- cipher alphabet (×1): not an answer: A generic term, not a named cipher.
+- Ciphers by family (×1): not an answer: A section heading, not a cipher.
+- Polyalphabetic (×1): not an answer: A class of ciphers, not a named instance.
+- Square (×1): not an answer: Too vague; not a named cipher.
+- Substitution (×1): not an answer: A class of ciphers, not a named instance.
+- Transposition (×1): not an answer: A class of ciphers, not a named instance.
+- Other (×1): not an answer: Not a cipher.
+- Codes (×1): not an answer: A general term, not a named cipher.
+- v t e Cryptography (×1): not an answer: Navbox boilerplate, not a cipher.
+- General (×1): not an answer: Not a cipher.
+- Mathematics (×1): not an answer: A field, not a cipher.
+- cipher (×1): not an answer: The generic word, not a named cipher.
+- Vigenère square (×1): not an answer: A lookup table tool, not a cipher system itself.
+- Great Cipher (×1): **to the Inbox** as Great Cipher (race): The 17th-century French royal Grand Chiffre, a named pre-computing cipher.
+- which? (×1): not an answer: Not a cipher.
+- Zodiac (×1): **to the Inbox** as Zodiac cipher (leak): The 1960s-70s Zodiac Killer's named substitution ciphers, pre-computing.
+- Morse Code (×1): not an answer: A telegraph encoding rather than a cipher system.
+- Transposition cipher (×1): not an answer: A generic class of ciphers, not a named instance.
+- product cipher (×1): not an answer: A generic design concept, not a named historical cipher.
+- block ciphers (×1): not an answer: A generic class of ciphers, not a named instance.
+- DES (×1): not an answer: A 1977 computer-era cipher, not pre-computing.
+- Null cipher (×1): the model's name 'Null cipher' is **in the Inbox only: still rejected in play**: A classical concealment cipher where the plaintext is hidden among filler letters, used before modern computing.
+- England's Civil War (×1): not an answer: A 17th-century conflict, not a cipher system.
+- Colchester (×1): not an answer: A English town, not a cipher system.
+- Aeneas Tacticus (×1): not an answer: An ancient Greek author who wrote about cryptography, not a cipher system.
+- Substitution ciphers (×1): not an answer: A general category of cipher, not one specific named system.
+- MixColumns (×1): not an answer: A step inside the modern AES cipher, not a historical system.
+- AES (×1): not an answer: A modern standard from 2001, not a historical cipher.
+- Hand Ciphers (×1): not an answer: A vague generic phrase, not a named cipher system.
+- Singh (×1): not an answer: The surname of Simon Singh, a popular author, not a cipher.
+- William Friedman (×1): not an answer: A cryptanalyst who is a person, not a cipher system.
+- Classical cryptography (×1): not an answer: A broad field of study, not a specific cipher system.
+- Ciphers (×1): not an answer: A generic plural term, not a named system.
+- Ban (×1): not an answer: A unit of information used in Turing's work, not a cipher.
+- Nat (×1): not an answer: A unit of information, not a cipher.
+- Cryptography (×1): not an answer: The general field, not a specific cipher system.
+- Cryptographic protocol (×1): not an answer: A general modern concept, not a historical cipher.
+- Authentication protocol (×1): not an answer: A general modern concept, not a historical cipher.
+- Hash function (×1): not an answer: A modern computing primitive, not a historical cipher.
+- Code (×1): not an answer: A generic term; codes differ from ciphers and it is not a named system.
+- Tabula recta (×1): not an answer: A lookup table used with Vigenère, not a cipher system itself.
+- Alice and Bob (×1): not an answer: Conventional placeholder names in cryptography texts, not a cipher.
+- Crypto systems (×1): not an answer: A generic phrase, not a named cipher system.
+- Secret sharing (×1): not an answer: A modern technique from the late 1970s, not a historical cipher.
+- Venona project (×1): not an answer: A Cold War US decryption program, not a cipher system.
+- Ultra (×1): not an answer: A WWII British codebreaking intelligence program, not a cipher system.
+- Keyword cipher (×1): **to the Inbox** as Keyword cipher (npe): A classical monoalphabetic substitution cipher keyed by a word, used long before computing.
+- BMGL (×1): not an answer: Not a cipher system.
+- FISH (×1): **to the Inbox** as FISH (heisenbug): Bletchley Park's codename for the Lorenz-type teleprinter cipher family used in WWII.
+- Pike (×1): not an answer: Pike is a 1990s stream cipher, not a historical cipher.
+- HELIX (×1): not an answer: HELIX is a 2003 stream cipher, not a historical cipher.
+- ISAAC (×1): not an answer: ISAAC is a 1996 pseudorandom number generator, not a historical cipher.
+- MUGI (×1): not an answer: MUGI is a 2002 stream cipher, not a historical cipher.
+- Panama (×1): not an answer: Panama is a 1998 hash function and stream cipher, not a historical cipher.
+- SEAL (×1): not an answer: SEAL is a 1993 software stream cipher, not a historical cipher.
+- SNOW (×1): not an answer: SNOW is a 2000 stream cipher, not a historical cipher.
+- SOBER SOBER-t16 (×1): not an answer: SOBER-t16 is a 1990s stream cipher, not a historical cipher.
+- WAKE (×1): not an answer: WAKE is a 1993 block cipher by David Wheeler, not a historical cipher.
+- Feistel cipher (×1): not an answer: A Feistel network is a 1970s cipher structure, not a named classical or mechanical cipher system.
+- Anubis (×1): not an answer: Anubis is a 2000 block cipher, not a historical cipher.
+- DEAL (×1): not an answer: DEAL is a 1998 AES candidate block cipher, not a historical cipher.
+- DES-X (×1): not an answer: DES-X is a 1984 DES variant, not a classical or mechanical cipher.
+- FEAL (×1): not an answer: FEAL is a 1980s block cipher, not a classical or mechanical cipher.
+- GDES (×1): not an answer: GDES is a 1990s generalized DES block cipher, not a historical cipher.
+- Grand Cru (×1): not an answer: Grand Cru is a beer or wine classification, not a cipher.
+- KHAZAD (×1): not an answer: KHAZAD is a 2000 block cipher, not a historical cipher.
+- LOKI97 (×1): not an answer: LOKI97 is a 1997 block cipher, not a historical cipher.
+- MAGENTA (×1): not an answer: MAGENTA is a 1990s block cipher, not a historical cipher.
+- Mars (×1): not an answer: MARS is a 1998 AES candidate block cipher, not a historical cipher.
+- MISTY2 (×1): not an answer: MISTY2 is a 2000 block cipher, not a historical cipher.
+- Nimbus (×1): not an answer: Nimbus is not a recognised historical cipher.
+
+## http-status-code · Name an HTTP status code
+
+- text/plain (×1): not an answer: A media type, not an HTTP status code.
+- text/html (×1): not an answer: A media type, not an HTTP status code.
+- image/jpeg (×1): not an answer: A media type, not an HTTP status code.
+- compress (×1): not an answer: A content coding in the IANA HTTP Content Coding Registry, not a status code.
+- identity (×1): not an answer: A content coding in the IANA HTTP Content Coding Registry, not a status code.
+- x-compress (×1): not an answer: A deprecated alias for the compress content coding, not a status code.
+- connection (×1): not an answer: An HTTP header field name, not a status code.
+- authority (×1): not an answer: An HTTP/2 pseudo-header field, not a status code.
+- obs-text (×1): not an answer: A grammar rule in RFC 9110, not a status code.
+- day-name (×1): not an answer: A grammar rule for HTTP date formats in RFC 9110, not a status code.
+- time-of-day (×1): not an answer: A grammar rule for HTTP date formats in RFC 9110, not a status code.
+- entity-tag (×1): not an answer: A grammar rule for ETag values in RFC 9110, not a status code.
+- int-range (×1): not an answer: A range grammar rule in RFC 9110, not a status code.
+- suffix-range (×1): not an answer: A range grammar rule in RFC 9110, not a status code.
+- other-range (×1): not an answer: A range grammar rule in RFC 9110, not a status code.
+- last-pos (×1): not an answer: A range grammar rule in RFC 9110, not a status code.
+- first-pos (×1): not an answer: A range grammar rule in RFC 9110, not a status code.
+- range-spec (×1): not an answer: A range grammar rule in RFC 9110, not a status code.
+- range-unit (×1): not an answer: A range grammar rule in RFC 9110, not a status code.
+- suffix-length (×1): not an answer: A range grammar rule in RFC 9110, not a status code.
+- satisfiable (×1): not an answer: Only part of the 416 reason phrase, not a status code name.
+- range-resp (×1): not an answer: Not a defined HTTP term or status code.
+- quoted-string (×1): not an answer: A grammar rule in RFC 9110, not a status code.
+- content-coding (×1): not an answer: A grammar term in RFC 9110 for encodings, not a status code.
+
+## instruction-set-architecture · Name an instruction set architecture
+
+- EISC (×1): **to the Inbox** as EISC (race): Samsung's Extended Instruction Set Computer, a 32-bit RISC ISA used in some Samsung SoCs.
+- AM29000 (×1): **to the Inbox** as AM29000 (leak): AMD's 29000 family, a RISC instruction set architecture from the late 1980s.
+- ABM (×1): not an answer: ABM (Advanced Bit Manipulation) is an x86 extension, not a named ISA.
+- SSE4a (×1): not an answer: An AMD x86 extension rather than a standalone instruction set architecture.
+- TBM (×1): not an answer: AMD Trailing Bit Manipulation is an x86 extension, not a named ISA.
+- SHARC [ 11 ] (×1): **to the Inbox** as SHARC (race): Analog Devices' SHARC DSP family, which has its own instruction set architecture.
+- Blackfin [ 12 ] (×1): the model's name 'Blackfin' is already in the bank: Analog Devices' Blackfin processor family, with its own instruction set architecture.
+- ARCompact (×1): **to the Inbox** as ARCompact (race): Synopsys ARC processor instruction set architecture.
+- ARCtangent (×1): **to the Inbox** as ARCtangent (race): Early ARC processor instruction set architecture from ARC International.
+- ARMv2 (×1): **to the Inbox** as ARMv2 (leak): Second ARM architecture version, with its own instruction set.
+- ARMv3 (×1): **to the Inbox** as ARMv3 (leak): Third ARM architecture version, with its own instruction set.
+- ARMv4 (×1): **to the Inbox** as ARMv4 (npe): Fourth ARM architecture version, used by the ARM7TDMI and StrongARM.
+- DSP [ 16 ] (×1): not an answer: DSP is a generic category of processor, not a named instruction set architecture.
+- Jazelle (×1): not an answer: Jazelle is an ARM bytecode execution extension, not a standalone ISA.
+- VFPv2 (×1): not an answer: VFP is an ARM floating-point extension, not a standalone ISA.
+- SIMD [ 19 ] (×1): not an answer: SIMD is a generic class of instructions, not a named ISA.
+- NEON (×1): not an answer: NEON is an ARM SIMD extension, not a standalone ISA.
+- VFPv3 (×1): not an answer: VFP is an ARM floating-point extension, not a standalone ISA.
+- DSP16A [ 21 ] (×1): **to the Inbox** as DSP16A (heisenbug): AT&T DSP16A digital signal processor with its own instruction set.
+- DSP1600 (×1): **to the Inbox** as DSP1600 (heisenbug): AT&T DSP1600 series digital signal processor with its own instruction set.
+- ATT2100 [ 22 ] (×1): not an answer: Unsure whether this is a recognised named processor ISA.
+- WE32K (×1): **to the Inbox** as WE 32000 (race): AT&T WE 32000 (WE32K) family, a 32-bit CISC instruction set architecture.
+- ATiny (×1): not an answer: ATtiny is a microcontroller product line, not a named ISA.
+- AVR [ 24 ] (×1): the model's name 'AVR' is already in the bank: Atmel AVR 8-bit RISC instruction set architecture.
+- AVR32 [ 25 ] (×1): **to the Inbox** as AVR32 (leak): Atmel AVR32 32-bit RISC instruction set architecture, distinct from AVR.
+- ETRAX CRIS (×1): **to the Inbox** as ETRAX CRIS (race): Axis Communications' CRIS instruction set for the ETRAX processor family.
+- B1000 series (×1): **to the Inbox** as B1000 series (heisenbug): Burroughs B1000 series, a 1980s Burroughs processor line with its own instruction set.
+- XAP series (×1): **to the Inbox** as XAP (race): Cambridge Consultants' XAP RISC processor architecture.
+- CDC 160 series (×1): **to the Inbox** as CDC 160 series (race): Control Data's CDC 160 series minicomputers, each with a documented instruction set.
+- CDC 1604 (×1): **to the Inbox** as CDC 1604 (race): Control Data's CDC 1604 computer, a 1958 machine with its own instruction set.
+- CDC 3000 24-bit (×1): **to the Inbox** as CDC 3000 series (heisenbug): Control Data's 24-bit-word CDC 3000 series machines had their own instruction set.
+- CDC 3000 48-bit (×1): not an answer: The CDC 3000 series used 24-bit words, not 48-bit, so this does not match a real architecture.
+- CDC 6000 series (×1): **to the Inbox** as CDC 6000 series (race): Control Data's 60-bit CDC 6000 series mainframes with their own instruction set.
+- CDC 7600 (×1): **to the Inbox** as CDC 7600 (race): Control Data's CDC 7600 supercomputer, a 60-bit machine with its own instruction set.
+- CDC STAR-100 (×1): **to the Inbox** as CDC STAR-100 (heisenbug): Control Data's STAR-100 vector supercomputer with its own instruction set.
+- CDC Cyber 180 (×1): **to the Inbox** as CDC Cyber 180 (heisenbug): Control Data's Cyber 180 series mainframes, a later 32-bit architecture.
+- CDC Cyber 200 (×1): **to the Inbox** as CDC Cyber 200 (heisenbug): Control Data's Cyber 200 series vector machines (Cyber 205 family) with their own instruction set.
+- CSIRAC (×1): **to the Inbox** as CSIRAC (race): Australia's CSIRAC early computer with its own instruction set.
+- M8C Core (×1): **to the Inbox** as M8C (heisenbug): Cypress/Infineon's M8C microcontroller core used in PSoC devices.
+- Nova (×1): **to the Inbox** as Nova (leak): Data General's Nova minicomputer instruction set architecture.
+- ECLIPSE (×1): **to the Inbox** as Eclipse (race): Data General's Eclipse minicomputer instruction set architecture.
+- PDP-1 (×1): **to the Inbox** as PDP-1 (leak): DEC's PDP-1 computer, an early minicomputer with its own instruction set.
+- Prism (×1): not an answer: Unsure which named processor architecture this refers to, so not counted.
+- MIX (×1): **to the Inbox** as MIX (leak): Knuth's MIX, the named machine and instruction set from The Art of Computer Programming.
+- MMIX [ 31 ] (×1): the model's name 'MMIX' is already in the bank: Knuth's MMIX, the RISC successor to MIX, cited in The Art of Computer Programming.
+- Oak DSP Core (×1): **to the Inbox** as Oak DSP Core (heisenbug): Oak Technology's DSP core instruction set architecture.
+- CEVA-TeakLite-4 (×1): **to the Inbox** as CEVA-TeakLite-4 (heisenbug): CEVA's TeakLite-4 DSP core, an licensed DSP instruction set architecture.
+- CEVA-X (×1): **to the Inbox** as CEVA-X (heisenbug): CEVA's CEVA-X DSP processor architecture family.
+- CEVA-XC (×1): **to the Inbox** as CEVA-XC (heisenbug): CEVA's CEVA-XC DSP processor architecture for communications.
+- eSi-RISC (×1): **to the Inbox** as eSi-RISC (heisenbug): eSi-Technologies' configurable eSi-RISC processor instruction set architecture.
+- Clipper [ 32 ] (×1): **to the Inbox** as Clipper (leak): Fairchild Clipper was a 1980s RISC architecture used in Intergraph workstations.
+- FR Series (×1): **to the Inbox** as Fujitsu FR (leak): Fujitsu's FR family of microcontrollers and processors has its own instruction set architecture.
+- GE-200 series (×1): not an answer: A family of machines rather than a single named instruction set architecture.
+- GE-400 series (×1): not an answer: A family of machines rather than a single named instruction set architecture.
+- GE-412 (×1): not an answer: Unsure whether this is a documented, named instruction set architecture.
+- GE-645 (×1): **to the Inbox** as GE-645 (leak): The GE-645 mainframe had its own instruction set and ran Multics.
+- HIS 6180 (×1): **to the Inbox** as Honeywell 6180 (race): The Honeywell 6180 mainframe, a successor to the GE-645, had its own instruction set.
+- HIS DPS-8 (×1): **to the Inbox** as Honeywell DPS-8 (race): The Honeywell DPS-8 series of mainframes had its own named instruction set architecture.
+- HIS DPS-8M (×1): **to the Inbox** as Honeywell DPS-8M (heisenbug): The DPS-8M was a variant of the DPS-8 mainframe with its own instruction set.
+- CP1600 (×1): **to the Inbox** as CP1600 (leak): General Instrument's CP1600 was a 16-bit microprocessor used in the Intellivision.
+- SP0256 (×1): not an answer: A speech synthesis chip, not a processor with an instruction set architecture.
+- PIC17 [ 48 ] (×1): **to the Inbox** as PIC17 (race): The Microchip PIC17 microcontroller family has its own instruction set architecture.
+- PIC18 [ 48 ] (×1): **to the Inbox** as PIC18 (leak): The Microchip PIC18 microcontroller family has its own instruction set architecture.
+- dsPIC30F [ 49 ] (×1): **to the Inbox** as dsPIC30F (race): Microchip's dsPIC30F digital signal controller has its own instruction set architecture.
+- dsPIC33 (×1): **to the Inbox** as dsPIC33 (race): Microchip's dsPIC33 digital signal controller family has its own instruction set architecture.
+- FOCUS (×1): not an answer: Focus is a database and reporting language, not a processor instruction set architecture.
+- HD6309 (×1): **to the Inbox** as HD6309 (race): Hitachi's HD6309 is an enhanced 6809 with an extended instruction set.
+- HD64180 (×1): **to the Inbox** as HD64180 (leak): Hitachi's HD64180 (Z180) is a Z80-derived processor with its own extended instruction set.
+- IBM 37xx (×1): not an answer: A vague family of communications controllers rather than a named instruction set architecture.
+- IBM 3790 (×1): not an answer: The IBM 3790 is a communications system, not a named instruction set architecture.
+- IBM 8100 (×1): not an answer: Unsure whether this is a documented, named instruction set architecture.
+- IBM Series/1 (×1): **to the Inbox** as IBM Series/1 (race): The IBM Series/1 minicomputer had its own named instruction set architecture.
+- IBM System/7 (×1): **to the Inbox** as IBM System/7 (heisenbug): The IBM System/7 process control computer had its own named instruction set architecture.
+- ROMP (×1): **to the Inbox** as ROMP (leak): ROMP was the processor and instruction set architecture of the IBM RT PC.
+- PowerPC ISA (×1): the model's name 'PowerPC' is already in the bank: PowerPC is a widely known RISC instruction set architecture from IBM, Motorola and Apple.
+- PowerPC v2.01 (×1): the model's name 'PowerPC' is already in the bank: A revision of the real PowerPC architecture specification, not a separate ISA.
+- PowerPC v2.02 (×1): the model's name 'PowerPC' is already in the bank: A revision of the real PowerPC architecture specification, not a separate ISA.
+- PowerPC AS (×1): **to the Inbox** as PowerPC AS (leak): IBM's real PowerPC variant used for the AS/400 (iSeries) line.
+- Power ISA v2.04 (×1): the model's name 'Power ISA' is already in the bank: A revision of the real Power ISA specification, not a separate ISA.
+- Power ISA v2.05 (×1): the model's name 'Power ISA' is already in the bank: A revision of the real Power ISA specification, not a separate ISA.
+- C166 [ 80 ] (×1): **to the Inbox** as C166 (race): Infineon's real C166 microcontroller architecture; the bracketed number is noise.
+- C500 [ 81 ] (×1): **to the Inbox** as C500 (heisenbug): Siemens/Infineon's real C500 microcontroller architecture; the bracketed number is noise.
+- XCore [ 85 ] (×1): the model's name 'XCore' is already in the bank: XMOS's real XCore processor architecture; the bracketed number is noise.
+- MCS-41 (×1): **to the Inbox** as MCS-41 (race): Intel's real MCS-41 microcontroller instruction set (8041 family).
+- MCS-48 (×1): **to the Inbox** as MCS-48 (leak): Intel's real MCS-48 microcontroller instruction set (8048 family).
+- i860 (×1): **to the Inbox** as i860 (leak): Intel's real i860 RISC processor architecture.
+- MMX (×1): not an answer: An x86 SIMD instruction set extension, not a standalone ISA.
+- MMX Extended (×1): not an answer: An AMD extension to MMX, not a standalone ISA.
+- XSAVE (×1): not an answer: An x86 state-saving extension, not a standalone ISA.
+- AVX (×1): not an answer: An x86 SIMD instruction set extension, not a standalone ISA.
+- FMA (×1): not an answer: A fused multiply-add operation and x86 extension, not a standalone ISA.
+- AES (×1): not an answer: A cipher standard; its hardware form is an extension, not an ISA.
+- CLMUL (×1): not an answer: An x86 carry-less multiplication extension, not a standalone ISA.
+- Cyrix (×1): not an answer: A chip company, not an instruction set architecture.
+- AMD (×1): not an answer: A chip company, not an instruction set architecture.
+- SMM (×1): not an answer: An x86 operating mode, not an instruction set architecture.
+- SVM (×1): not an answer: An AMD virtualization extension, not a standalone ISA.
+- PadLock (×1): not an answer: A VIA security extension to x86, not a standalone ISA.
+- BESM-1 (×1): **to the Inbox** as BESM-1 (heisenbug): A real Soviet computer with its own named instruction set.
+- BESM-2 (×1): **to the Inbox** as BESM-2 (heisenbug): A real Soviet computer with its own named instruction set.
+- BESM-3 (×1): not an answer: A real Soviet computer, but its instruction set is poorly documented and not clearly a distinct named ISA.
+- BESM-6 (×1): **to the Inbox** as BESM-6 (race): The BESM-6 Soviet supercomputer has a documented, named instruction set architecture.
+- MAXQ [ 110 ] (×1): **to the Inbox** as MAXQ (leak): Maxim Integrated's MAXQ is a named RISC microcontroller instruction set architecture.
+- MIPS III (×1): **to the Inbox** as MIPS III (leak): MIPS III is a named version of the MIPS instruction set architecture.
+- MIPS IV [ 111 ] (×1): **to the Inbox** as MIPS IV (leak): MIPS IV is a named version of the MIPS instruction set architecture.
+- MIPS16 (×1): **to the Inbox** as MIPS16e (race): MIPS16e is a named compressed instruction set extension for MIPS processors.
+- MDMX (×1): not an answer: MDMX is a SIMD extension (ASE) to MIPS, not a standalone named instruction set architecture.
+- MOS/CSG 6502 (×1): the model's name 'MOS 6502' is already in the bank: The 6502 is a famous named processor instruction set architecture, here under its CSG-branded name.
+- Motorola 6801 (×1): **to the Inbox** as Motorola 6801 (race): The Motorola MC6801 is a named microcontroller with its own instruction set, extending the 6800.
+- Motorola 6805 (×1): **to the Inbox** as Motorola 6805 (race): The Motorola 6805 is a named 8-bit microcontroller family with its own instruction set.
+- Freescale HC11 (×1): **to the Inbox** as Freescale HC11 (race): The 68HC11 is a named microcontroller instruction set architecture from Motorola and then Freescale.
+- CPU16 Family (×1): **to the Inbox** as CPU16 (heisenbug): Freescale's CPU16 is a named 16-bit CPU core family with its own instruction set.
+- 683XX (×1): **to the Inbox** as 683XX (race): 683XX is Motorola's name for the 68000-family microcontroller instruction set.
+- ColdFire (×1): **to the Inbox** as ColdFire (leak): ColdFire is a named instruction set architecture derived from the Motorola 68000.
+- SC140e (×1): **to the Inbox** as SC140E (heisenbug): The StarCore SC140E is a named DSP core with its own instruction set architecture.
+- SC3400 (×1): **to the Inbox** as SC3400 (heisenbug): The StarCore SC3400 is a named DSP core with its own instruction set architecture.
+- SC3850 (×1): **to the Inbox** as SC3850 (heisenbug): The StarCore SC3850 is a named DSP core with its own instruction set architecture.
+- COP8 (×1): **to the Inbox** as COP8 (race): COP8 is a named National Semiconductor microcontroller instruction set architecture.
+- CR16 (×1): **to the Inbox** as CR16 (race): CR16 is a named CompactRISC instruction set architecture from National Semiconductor.
+- NSC800 [ 127 ] (×1): **to the Inbox** as NSC800 (race): The NSC800 is a named Z80-compatible CPU with its own instruction set architecture.
+- SX-3 (×1): **to the Inbox** as SX-3 (heisenbug): The NEC SX-3 is a named vector supercomputer whose SX architecture generation is documented.
+- SX-4 (×1): **to the Inbox** as SX-4 (heisenbug): The NEC SX-4 is a named vector supercomputer whose SX architecture generation is documented.
+- Earth Simulator (×1): not an answer: A named supercomputer system, not an instruction set architecture.
+- SX-ACE [ 135 ] (×1): **to the Inbox** as SX-ACE (heisenbug): The NEC SX-ACE is a named vector processor using the SX architecture.
+- 17K Famiy (×1): not an answer: No known named processor instruction set architecture matches this guess; unsure.
+- μPD7500 Set A (×1): not an answer: No named instruction set architecture by that name is known.
+- μPD7500 Set ? (×1): not an answer: Placeholder text, not a named architecture.
+- 75X Series (×1): not an answer: Unsure whether this is a distinct named instruction set architecture.
+- 75XL Series (×1): not an answer: Unsure whether this is a distinct named instruction set architecture.
+- CMOS version (×1): not an answer: A generic technology description, not a named architecture.
+- 78K0R Series (×1): **to the Inbox** as 78K0R (heisenbug): NEC/Renesas 78K0R is a named 8/16-bit CPU architecture.
+- 78K/0S Series (×1): **to the Inbox** as 78K/0S (heisenbug): Renesas 78K/0S is a named microcontroller instruction set architecture.
+- 78K/1 Series (×1): **to the Inbox** as 78K/I (race): NEC's 78K/I is a named microcontroller architecture, usually written with a Roman numeral.
+- 78K/6 Series (×1): not an answer: No known named architecture by this designation.
+- OpenRISC 1000 (×1): **to the Inbox** as OpenRISC 1000 (leak): OpenRISC 1000 (OR1000) is a named open-source RISC instruction set architecture.
+- PEZY-1 (×1): not an answer: Unsure whether this chip has a named instruction set architecture.
+- PEZY-SC (×1): not an answer: Unsure whether this chip has a named instruction set architecture.
+- CDP1802 [ 154 ] (×1): **to the Inbox** as CDP1802 (race): RCA's CDP1802 (COSMAC) is a named processor; the stray citation marker is ignored.
+- V850E1 (×1): **to the Inbox** as V850E1 (heisenbug): NEC's V850E1 is a named V850 family instruction set architecture variant.
+- V850ES (×1): **to the Inbox** as V850ES (heisenbug): NEC's V850ES is a named V850 family instruction set architecture variant.
+- V850E2 (×1): **to the Inbox** as V850E2 (heisenbug): NEC's V850E2 is a named V850 family instruction set architecture variant.
+- V850E2S (×1): **to the Inbox** as V850E2S (heisenbug): NEC's V850E2S is a named V850 family instruction set architecture variant.
+- SH-2 (×1): **to the Inbox** as SH-2 (npe): Hitachi's SH-2 is a named SuperH instruction set architecture.
+- SH2-DSP (×1): **to the Inbox** as SH2-DSP (heisenbug): The SH2-DSP is a named SuperH variant with DSP extensions.
+- SH-2A (×1): **to the Inbox** as SH-2A (race): Renesas's SH-2A is a named SuperH instruction set architecture.
+- SH-3 (×1): **to the Inbox** as SH-3 (leak): Hitachi's SH-3 is a named SuperH instruction set architecture.
+- SH-3E (×1): **to the Inbox** as SH-3E (heisenbug): The SH-3E is a named SuperH variant with a floating-point unit.
+- SH3-DSP (×1): **to the Inbox** as SH3-DSP (heisenbug): The SH3-DSP is a named SuperH variant with DSP extensions.
+- SH4A (×1): **to the Inbox** as SH-4A (race): Renesas's SH-4A is a named SuperH instruction set architecture.
+- For SH-5 Series (×1): **to the Inbox** as SH-5 (race): SH-5 is a named 64-bit SuperH instruction set architecture; the 'For' prefix is ignored.
+
+## kubernetes-resource-kind · Name a Kubernetes resource kind
+
+- Kubernetes Blog (×1): not an answer: This is a website section, not an API resource kind.
+- Training (×1): not an answer: This is a website navigation item, not an API resource kind.
+- Careers (×1): not an answer: This is a website navigation item, not an API resource kind.
+- Partners (×1): not an answer: This is a website navigation item, not an API resource kind.
+- Community (×1): not an answer: This is a website navigation item, not an API resource kind.
+- Versions Release Information (×1): not an answer: This is a documentation menu label, not an API resource kind.
+- English বাংলা (×1): not an answer: This is a language selector entry, not an API resource kind.
+- Français (×1): not an answer: This is a language selector entry, not an API resource kind.
+- Deutsch (×1): not an answer: This is a language selector entry, not an API resource kind.
+- Italiano (×1): not an answer: This is a language selector entry, not an API resource kind.
+- Polski (×1): not an answer: This is a language selector entry, not an API resource kind.
+- Português (×1): not an answer: This is a language selector entry, not an API resource kind.
+- Español (×1): not an answer: This is a language selector entry, not an API resource kind.
+- Tiếng Việt (×1): not an answer: This is a language selector entry, not an API resource kind.
+- Light (×1): not an answer: This is a theme option, not an API resource kind.
+- Dark (×1): not an answer: This is a theme option, not an API resource kind.
+- Auto (×1): not an answer: This is a theme option, not an API resource kind.
+- Getting started Learning environment (×1): not an answer: This is a documentation section title, not an API resource kind.
+- Production environment Container Runtimes (×1): not an answer: This is a documentation section title, not an API resource kind.
+- Creating a cluster with kubeadm (×1): not an answer: This is a documentation page title, not an API resource kind.
+- Customizing components with the kubeadm API (×1): not an answer: This is a documentation page title, not an API resource kind.
+- Options for Highly Available Topology (×1): not an answer: This is a documentation page title, not an API resource kind.
+- Creating Highly Available Clusters with kubeadm (×1): not an answer: This is a documentation page title, not an API resource kind.
+- Dual-stack support with kubeadm (×1): not an answer: This is a documentation page title, not an API resource kind.
+- Best practices Considerations for large clusters (×1): not an answer: This is a documentation page title, not an API resource kind.
+- Running in multiple zones (×1): not an answer: This is a docs page topic, not a Kubernetes API kind.
+- Enforcing Pod Security Standards (×1): not an answer: This is a docs page topic, not a Kubernetes API kind.
+- PKI certificates and requirements (×1): not an answer: This is a docs page topic, not a Kubernetes API kind.
+- Concepts Overview Kubernetes Components (×1): not an answer: This is a docs page title, not a Kubernetes API kind.
+- Objects In Kubernetes Kubernetes Object Management (×1): not an answer: This is a docs page title, not a Kubernetes API kind.
+- Namespaces (×1): the model's name 'Namespace' is already in the bank: Namespace is a built-in kind served by the core API, listed by kubectl api-resources.
+- Annotations (×1): not an answer: Annotations are metadata on objects, not an API kind.
+- Field Selectors (×1): not an answer: Field selectors are a query mechanism, not an API kind.
+- Finalizers (×1): not an answer: Finalizers are a metadata field on objects, not an API kind.
+- The kubectl command-line tool (×1): not an answer: kubectl is a client tool, not an API kind.
+- Cluster Architecture Nodes (×1): not an answer: This is a docs page title, not a kind name; the kind itself would be Node.
+- Communication between Nodes and the Control Plane (×1): not an answer: This is a docs page title, not a Kubernetes API kind.
+- Controllers (×1): not an answer: Controllers are control loops, not a kind served by the API.
+- Leases (×1): the model's name 'Lease' is already in the bank: Lease is a kind in the coordination.k8s.io API group, listed by kubectl api-resources.
+- Cloud Controller Manager (×1): not an answer: This is a control plane component, not an API kind.
+- About cgroup v2 (×1): not an answer: cgroup v2 is a Linux kernel feature, not an API kind.
+- Container Lifecycle Hooks (×1): not an answer: Lifecycle hooks are a container feature, not an API kind.
+- Container Runtime Interface (×1): not an answer: CRI is an interface specification, not an API kind.
+- Workloads Pods Pod Lifecycle (×1): not an answer: This is a docs page title, not a Kubernetes API kind.
+- Pod Conditions (×1): not an answer: Pod conditions are a status field, not an API kind.
+- Init Containers (×1): not an answer: Init containers are a pod feature, not an API kind.
+- Liveness (×1): not an answer: Liveness is a probe type, not an API kind.
+- Disruptions (×1): not an answer: The kind is PodDisruptionBudget; bare Disruptions is not a kind name.
+- Pod Hostname (×1): not an answer: Pod hostname is a pod spec field, not an API kind.
+- Pod Quality of Service Classes (×1): not an answer: QoS classes are a scheduling concept, not an API kind.
+- Static Pods (×1): not an answer: Static pods are a kubelet-managed concept, not an API kind; the API kind is Pod.
+- User Namespaces (×1): not an answer: A pod isolation feature, not an API kind.
+- Downward API (×1): not an answer: A mechanism for exposing pod fields to containers, not an API kind.
+- Advanced Pod Configuration (×1): not an answer: A generic documentation heading, not a kind.
+- Workload Management Deployments (×1): the model's name 'Deployment' is already in the bank: Deployment is the apps/v1 workload kind the phrase names.
+- StatefulSets (×1): the model's name 'StatefulSet' is already in the bank: StatefulSet is a built-in apps/v1 kind.
+- Jobs (×1): the model's name 'Job' is already in the bank: Job is a built-in batch/v1 kind.
+- Automatic Cleanup for Finished Jobs (×1): not an answer: A TTL feature of the Job kind, not a kind itself.
+- Horizontal Pod Autoscaling (×1): the model's name 'HorizontalPodAutoscaler' is already in the bank: HorizontalPodAutoscaler is a built-in autoscaling/v2 kind.
+- Vertical Pod Autoscaling (×1): not an answer: VerticalPodAutoscaler comes from an add-on project, not a standard API group.
+- Workload API Pod Group Disruption and Priority (×1): not an answer: A feature heading for the Workload API, not a single kind name.
+- PodGroup Scheduling Policies (×1): not an answer: A feature heading; I am unsure PodGroup is a served kind in a standard group.
+- Topology-Aware Workload Scheduling (×1): not an answer: A scheduling feature, not an API kind.
+- PodGroup API PodGroup Lifecycle (×1): not an answer: A documentation heading about lifecycle; I am unsure of its kind status.
+- CompositePodGroup API CompositePodGroup Lifecycle (×1): not an answer: A documentation heading; I cannot confirm a served kind by this name.
+- Services (×1): the model's name 'Service' is already in the bank: Service is a built-in core/v1 kind.
+- Gateway API (×1): not an answer: The name of a project; its kinds are Gateway, GatewayClass, and HTTPRoute.
+- EndpointSlices (×1): the model's name 'EndpointSlice' is already in the bank: EndpointSlice is a built-in discovery.k8s.io kind.
+- DNS for Services and Pods (×1): not an answer: A DNS concept, not an API kind.
+- Service ClusterIP allocation (×1): not an answer: An allocation behavior of Service, not a kind.
+- Service Internal Traffic Policy (×1): not an answer: A field of the Service kind, not a kind itself.
+- Storage Volumes (×1): not an answer: A general concept; the related kind is PersistentVolume, not this phrase.
+- Storage Classes (×1): the model's name 'StorageClass' is already in the bank: StorageClass is a built-in storage.k8s.io kind.
+- Volume Attributes Classes (×1): the model's name 'VolumeAttributesClass' is already in the bank: VolumeAttributesClass is a storage.k8s.io kind, rarely recalled.
+- Dynamic Volume Provisioning (×1): not an answer: A provisioning process, not an API kind.
+- Volume Populators and Data Sources (×1): not an answer: This is a storage feature and docs topic, not a kind served by the API.
+- Node-specific Volume Limits (×1): not an answer: This is a scheduling and storage concept, not an API kind.
+- Volume Health Monitoring (×1): not an answer: This is a feature description, not an API kind.
+- Windows Storage (×1): not an answer: This is a documentation topic, not an API kind.
+- Configuration ConfigMaps (×1): the model's name 'ConfigMap' is already in the bank: ConfigMap is a core v1 kind, and the guess names it with a generic qualifier.
+- Secrets (×1): the model's name 'Secret' is already in the bank: Secret is a core v1 kind, and the plural refers to it.
+- Resource Management for Pods and Containers (×1): not an answer: This is a documentation section title, not an API kind.
+- Organizing Cluster Access Using kubeconfig Files (×1): not an answer: This is a documentation topic about client config files, not an API kind.
+- Resource Management for Windows nodes (×1): not an answer: This is a documentation topic, not an API kind.
+- Security Cloud Native Security (×1): not an answer: This is a documentation topic, not an API kind.
+- Security For Linux Nodes (×1): not an answer: This is a documentation topic, not an API kind.
+- Security For Windows Nodes (×1): not an answer: This is a documentation topic, not an API kind.
+- Controlling Access to the Kubernetes API (×1): not an answer: This is a documentation topic, not an API kind.
+- Role Based Access Control Good Practices (×1): not an answer: This is a documentation title, not an API kind.
+- Good practices for Kubernetes Secrets (×1): not an answer: This is a guide title, not the name of an API kind.
+- Multi-tenancy (×1): not an answer: This is a concept, not an API kind.
+- Hardening Guide (×1): not an answer: This is a documentation title, not an API kind.
+- Kubernetes API Server Bypass Risks (×1): not an answer: This is a security topic, not an API kind.
+- Application Security Checklist (×1): not an answer: This is a documentation title, not an API kind.
+- Resource Quotas (×1): the model's name 'ResourceQuota' is already in the bank: ResourceQuota is a core v1 kind, and the guess is its plural spaced form.
+- Process ID Limits And Reservations (×1): not an answer: This is a node feature, not an API kind.
+- Scheduling (×1): not an answer: This is a concept, not an API kind.
+- Running multiple schedulers (×1): not an answer: This is a how-to topic, not an API kind.
+- Pod Overhead (×1): not an answer: This is a feature concept, not an API kind.
+- Pod Scheduling Readiness (×1): not an answer: This is a feature name, not an API kind.
+- Pod Topology Spread Constraints (×1): not an answer: A scheduling feature, not a kind; the related field is topologySpreadConstraints.
+- Gang Scheduling (×1): not an answer: A scheduling concept with no matching API kind.
+- Scheduler Performance Tuning (×1): not an answer: A documentation topic, not an API kind.
+- Workload-Aware Preemption (×1): not an answer: A scheduling feature, not an API kind.
+- Pod Priority and Preemption (×1): not an answer: A concept whose kind is PriorityClass, not this phrase.
+- Dynamic Resource Allocation DRA API Objects (×1): not an answer: A documentation section grouping several kinds, not a kind itself.
+- How DRA Works (×1): not an answer: A documentation page title, not an API kind.
+- Observability of Dynamic Resources (×1): not an answer: A documentation topic, not an API kind.
+- DRA Features (×1): not an answer: A feature-list heading, not an API kind.
+- Device Taints and Tolerations (×1): not an answer: A feature concept, not an API kind.
+- Pod-level resource managers (×1): not an answer: A kubelet concept, not an API kind.
+- Cluster Administration Node Shutdowns (×1): not an answer: A documentation topic, not an API kind.
+- Certificates (×1): not an answer: Too vague; it names an API group or doc section, while the kind is CertificateSigningRequest.
+- Observability (×1): not an answer: A general topic, not an API kind.
+- Admission Webhook Good Practices (×1): not an answer: A documentation page, not an API kind.
+- Metrics For Kubernetes System Components (×1): not an answer: A documentation topic, not an API kind.
+- Metrics for Kubernetes Object States (×1): not an answer: A documentation topic about kube-state-metrics, not an API kind.
+- System Logs (×1): not an answer: A documentation topic, not an API kind.
+- Traces For Kubernetes System Components (×1): not an answer: A documentation topic, not an API kind.
+- API Priority and Fairness (×1): not an answer: A feature name; its kinds are FlowSchema and PriorityLevelConfiguration.
+- Coordinated Leader Election (×1): not an answer: A feature concept, not an API kind.
+- Guide for Running Windows Containers in Kubernetes (×1): not an answer: A documentation guide, not an API kind.
+- Device Plugins (×1): not an answer: A kubelet extension mechanism, not an API kind.
+- Extending the Kubernetes API Custom Resources (×1): not an answer: A documentation topic, not an API kind.
+- Kubernetes API Aggregation Layer (×1): not an answer: An architecture component; its kind is APIService.
+- Install and Set Up kubectl on macOS (×1): not an answer: This is a kubernetes.io documentation page title, not a resource kind served by the API.
+- Install and Set Up kubectl on Windows (×1): not an answer: This is a kubernetes.io documentation page title, not a resource kind served by the API.
+- Adding Windows worker nodes (×1): not an answer: This is a how-to guide title, not a resource kind served by the API.
+- Upgrading kubeadm clusters (×1): not an answer: This is a how-to guide title, not a resource kind served by the API.
+- Certificate Management with kubeadm (×1): not an answer: This is a documentation topic, not a resource kind served by the API.
+- Reconfiguring a kubeadm cluster (×1): not an answer: This is a how-to guide title, not a resource kind served by the API.
+- Changing The Kubernetes Package Repository (×1): not an answer: This is a how-to guide title, not a resource kind served by the API.
+- Overprovision Node Capacity For A Cluster (×1): not an answer: This is a how-to guide title, not a resource kind served by the API.
+- Find Out What Container Runtime is Used on a Node (×1): not an answer: This is a task guide title, not a resource kind served by the API.
+- Troubleshooting CNI plugin-related errors (×1): not an answer: This is a troubleshooting guide title, not a resource kind served by the API.
+- Check whether dockershim removal affects you (×1): not an answer: This is a documentation page title, not a resource kind served by the API.
+- Generate Certificates Manually (×1): not an answer: This is a how-to guide title, not a resource kind served by the API.
+- Configure Memory and CPU Quotas for a Namespace (×1): not an answer: This is a task guide title, not a resource kind served by the API.
+- Configure a Pod Quota for a Namespace (×1): not an answer: This is a task guide title, not a resource kind served by the API.
+- Use Calico for NetworkPolicy (×1): not an answer: This is a guide title; Calico is a third-party network plugin, not a resource kind.
+- Use Cilium for NetworkPolicy (×1): not an answer: This is a guide title; Cilium is a third-party network plugin, not a resource kind.
+- Use Kube-router for NetworkPolicy (×1): not an answer: This is a guide title; Kube-router is a third-party network plugin, not a resource kind.
+- Shutting Down and Restarting Clusters (×1): not an answer: This is a how-to guide title, not a resource kind served by the API.
+- Access Clusters Using the Kubernetes API (×1): not an answer: This is a documentation topic, not a resource kind served by the API.
+- Enable Or Disable Feature Gates (×1): not an answer: This is a how-to guide title, not a resource kind served by the API.
+- Advertise Extended Resources for a Node (×1): not an answer: This is a task guide title, not a resource kind served by the API.
+- Autoscale the DNS Service in a Cluster (×1): not an answer: This is a task guide title, not a resource kind served by the API.
+- Change the default StorageClass (×1): not an answer: This is a task guide title; StorageClass is a kind, but this phrase is not one.
+- Change the Reclaim Policy of a PersistentVolume (×1): not an answer: This is a task guide title, not a resource kind served by the API.
+- Cloud Controller Manager Administration (×1): not an answer: This is a documentation topic, not a resource kind served by the API.
+
+## linux-system-call · Name a Linux system call
+
+- man7.org (×1): not an answer: This is a website that hosts the man pages, not a system call.
+- man-pages (×1): not an answer: This is the name of the documentation project, not a system call.
+- intro (×1): not an answer: This is the section 1 'intro' man page, not a system call.
+- errno (×1): not an answer: This is a thread-local error variable, not a system call.
+- syscall (×1): **to the Inbox** as syscall (npe): syscall(2) is a section 2 man page that invokes any system call by number.
+- fsconfig (×1): **to the Inbox** as fsconfig (race): fsconfig(2) is a Linux syscall for configuring a filesystem context, added in 5.2.
+- fsmount (×1): **to the Inbox** as fsmount (heisenbug): fsmount(2) is a Linux syscall that creates a mount object from a filesystem context.
+- fsopen (×1): **to the Inbox** as fsopen (heisenbug): fsopen(2) is a Linux syscall that opens a filesystem context for mounting.
+- fspick (×1): **to the Inbox** as fspick (heisenbug): fspick(2) is a Linux syscall that selects an existing mount for reconfiguration.
+- io_uring_enter (×1): **to the Inbox** as io_uring_enter (leak): io_uring_enter(2) is a Linux syscall that submits and waits on io_uring requests.
+- io_uring_register (×1): **to the Inbox** as io_uring_register (leak): io_uring_register(2) is a Linux syscall that registers resources with an io_uring instance.
+- io_uring_setup (×1): **to the Inbox** as io_uring_setup (leak): io_uring_setup(2) is a Linux syscall that creates an io_uring instance.
+- landlock_add_rule (×1): **to the Inbox** as landlock_add_rule (race): landlock_add_rule(2) is a Linux syscall that adds a rule to a Landlock ruleset.
+- landlock_create_ruleset (×1): **to the Inbox** as landlock_create_ruleset (race): landlock_create_ruleset(2) is a Linux syscall that creates a Landlock ruleset.
+- landlock_restrict_self (×1): **to the Inbox** as landlock_restrict_self (race): landlock_restrict_self(2) is a Linux syscall that enforces a Landlock ruleset on the calling thread.
+- move_mount (×1): **to the Inbox** as move_mount (race): move_mount(2) is a Linux syscall that attaches a mount to a location in the filesystem tree.
+- open_tree (×1): **to the Inbox** as open_tree (race): open_tree(2) is a Linux syscall that opens a path or mount as a detached file descriptor.
+- quotactl_fd (×1): **to the Inbox** as quotactl_fd (heisenbug): quotactl_fd(2) is a Linux syscall, added in 5.14, that manipulates disk quotas via a file descriptor.
+- riscv_flush_icache (×1): **to the Inbox** as riscv_flush_icache (heisenbug): riscv_flush_icache is a RISC-V-specific entry in the kernel syscall table.
+- lock (×1): not an answer: Linux has no lock syscall; flock and fcntl are the real locking calls.
+- unimplemented (×1): not an answer: This is a generic placeholder, not a named system call.
+- ftime (×1): not an answer: ftime is a obsolete library function, not a Linux system call.
+- profil (×1): not an answer: profil is a libc library function, not a Linux system call.
+- ulimit (×1): not an answer: ulimit is a shell builtin, not a system call; getrlimit and setrlimit are the real calls.
+- libc (×1): not an answer: libc is a C library, not a system call.
+- vdso (×1): not an answer: The vDSO is a kernel-provided shared library that speeds up some syscalls, not a system call itself.
+- strace (×1): not an answer: strace is a tool for tracing system calls, not a system call.
+- stapprobes (×1): not an answer: SystemTap probes are tracing hooks, not system calls.
+- here (×1): not an answer: This is an ordinary word, not a system call.
+- español (×1): not an answer: This is a language name, not a system call.
+- français (×1): not an answer: This is a language name, not a system call.
+- polski (×1): not an answer: This is a language name, not a system call.
+- syscalls (×1): not an answer: This is the general term for system calls, not a named one.
+- arc_gettls (×1): **to the Inbox** as arc_gettls (heisenbug): It is a private system call in the Linux kernel's ARC architecture syscall table.
+- arc_settls (×1): **to the Inbox** as arc_settls (heisenbug): It is a private system call in the Linux kernel's ARC architecture syscall table.
+- arc_usr_cmpxchg (×1): **to the Inbox** as arc_usr_cmpxchg (heisenbug): It is an ARC-specific compare-and-exchange system call in the Linux kernel syscall table.
+- atomic_barrier (×1): not an answer: I am not confident it is a named Linux syscall in any architecture's table.
+- atomic_cmpxchg_32 (×1): **to the Inbox** as atomic_cmpxchg_32 (heisenbug): It is an atomic compare-and-exchange system call in the Xtensa architecture's kernel syscall table.
+- breakpoint (×1): **to the Inbox** as breakpoint (race): It is the ARM private system call __ARM_NR_breakpoint in the Linux kernel.
+- execv (×1): not an answer: execv is a libc wrapper; the underlying system call is execve.
+- get_tls (×1): **to the Inbox** as get_tls (heisenbug): It is the ARM private system call __ARM_NR_get_tls in the Linux kernel.
+- getdtablesize (×1): **to the Inbox** as getdtablesize (leak): It is documented in Linux man-pages section 2, though glibc implements it via getrlimit rather than a dedicated kernel call.
+- getxgid (×1): **to the Inbox** as getxgid (heisenbug): It is an Alpha-architecture system call returning the group ID in the Linux kernel syscall table.
+- getxpid (×1): **to the Inbox** as getxpid (heisenbug): It is an Alpha-architecture system call returning the process ID in the Linux kernel syscall table.
+- getxuid (×1): **to the Inbox** as getxuid (heisenbug): It is an Alpha-architecture system call returning the user ID in the Linux kernel syscall table.
+- io_pgetevents (×1): **to the Inbox** as io_pgetevents (leak): It is a Linux system call documented in man-pages section 2 (io_pgetevents(2)).
+- kern_features (×1): not an answer: I am not confident it is a named Linux system call.
+- memory_ordering (×1): not an answer: This is a general concept, and I am not confident it is a named system call.
+- old_adjtimex (×1): not an answer: I am not confident it is a named entry in any kernel syscall table.
+- old_getrlimit (×1): **to the Inbox** as old_getrlimit (race): It is the legacy getrlimit system call entry in the Linux x86 syscall table.
+- oldumount (×1): **to the Inbox** as oldumount (heisenbug): Legacy umount entry point present in old kernel syscall tables for some architectures.
+- or1k_atomic (×1): **to the Inbox** as or1k_atomic (heisenbug): OpenRISC kernel syscall used for atomic operations.
+- perfctr (×1): **to the Inbox** as perfctr (heisenbug): Performance-counter syscall in the SPARC kernel syscall table.
+- rseq (×1): **to the Inbox** as rseq (leak): Restartable sequences syscall documented in man-pages section 2 (rseq(2)).
+- rtas (×1): **to the Inbox** as rtas (heisenbug): PowerPC syscall for calling firmware Run-Time Abstraction Services.
+- set_tls (×1): **to the Inbox** as set_tls (heisenbug): ARM private syscall for setting the thread-local storage register.
+- sethae (×1): **to the Inbox** as sethae (heisenbug): Alpha kernel syscall for setting the Host Address Extension register.
+- spill (×1): not an answer: Not a recognised Linux syscall name; unsure.
+- swapcontext (×1): not an answer: A libc function documented in section 3, not a kernel system call.
+- switch_endian (×1): **to the Inbox** as switch_endian (heisenbug): PowerPC64 syscall that switches the process's endianness.
+- sys_debug_setcontext (×1): **to the Inbox** as debug_setcontext (heisenbug): PowerPC syscall used by debuggers to set register context; the sys_ prefix is just the kernel function naming.
+- sysmips (×1): **to the Inbox** as sysmips (heisenbug): MIPS kernel syscall for machine-specific operations.
+- usr26 (×1): **to the Inbox** as usr26 (heisenbug): ARM private syscall for switching to user-26 mode.
+- usr32 (×1): **to the Inbox** as usr32 (heisenbug): ARM private syscall for switching to user-32 mode.
+- utrap_install (×1): **to the Inbox** as utrap_install (heisenbug): SPARC kernel syscall for installing user trap handlers.
+- xtensa (×1): not an answer: Names a processor architecture, not a system call.
+- trixie (×1): not an answer: A Debian release codename, not a computing syscall.
+- manpages-dev (×1): not an answer: A Debian package name, not a system call.
+- testing (×1): not an answer: A Debian suite name, not a system call.
+- unstable (×1): not an answer: A Debian suite name, not a system call.
+- Packages (×1): not an answer: A Debian repository index file, not a system call.
+- Download (×1): not an answer: A generic word, not a system call.
+- ar (×1): not an answer: The archiver command, not a system call.
+- da (×1): not an answer: Not a system call; a two-letter string.
+- de (×1): not an answer: Not a system call; a two-letter string.
+- pl (×1): not an answer: Not a Linux system call; it is not a syscall name in any man-pages section or kernel table.
+- osf_getdomainname (×1): **to the Inbox** as osf_getdomainname (heisenbug): A legacy OSF/1 compatibility syscall in the Alpha kernel syscall table.
+- osf_getdtablesize (×1): **to the Inbox** as osf_getdtablesize (heisenbug): A legacy OSF/1 compatibility syscall in the Alpha kernel syscall table.
+- set_zone_reclaim (×1): not an answer: No such syscall; zone reclaim is controlled through the vm.zone_reclaim_mode sysctl.
+- Blackfin (×1): not an answer: Blackfin is a processor architecture, not a system call.
+- bfin_spinlock (×1): **to the Inbox** as bfin_spinlock (heisenbug): A Blackfin-specific syscall in the kernel's Blackfin syscall table.
+- dma_memcpy (×1): **to the Inbox** as dma_memcpy (heisenbug): A Blackfin-specific syscall in the kernel's Blackfin syscall table.
+- sram_alloc (×1): **to the Inbox** as sram_alloc (heisenbug): A Blackfin-specific syscall for allocating on-chip SRAM.
+- sram_free (×1): **to the Inbox** as sram_free (heisenbug): A Blackfin-specific syscall for freeing on-chip SRAM.
+- metag_get_tls (×1): **to the Inbox** as metag_get_tls (heisenbug): A Metag-architecture syscall in the kernel's Metag syscall table.
+- metag_set_fpu_flags (×1): **to the Inbox** as metag_set_fpu_flags (heisenbug): A Metag-architecture syscall in the kernel's Metag syscall table.
+- metag_set_tls (×1): **to the Inbox** as metag_set_tls (heisenbug): A Metag-architecture syscall in the kernel's Metag syscall table.
+- metag_setglobalbit (×1): **to the Inbox** as metag_setglobalbit (heisenbug): A Metag-architecture syscall in the kernel's Metag syscall table.
+- cmpxchg_badaddr (×1): not an answer: Unsure it is a syscall in any kernel syscall table; it appears to be an internal kernel helper.
+- ausyscall (×1): not an answer: A utility from the audit package that maps syscall names and numbers; not a syscall itself.
+- core/man-pages (×1): not an answer: A Linux man-pages project path or repository, not a system call.
+- txt (×1): not an answer: A file extension, not a system call.
+- raw (×1): not an answer: Not a system call; it is a generic term or socket type.
+- archmanweb (×1): not an answer: A web tool for browsing man pages, not a system call.
+- mandoc (×1): not an answer: A man-page formatting tool, not a system call.
+- arm (×1): not an answer: A processor architecture, not a system call.
+- arm64 (×1): not an answer: A processor architecture, not a system call.
+- x86 (×1): not an answer: A processor architecture, not a system call.
+- arch (×1): not an answer: A command that prints the machine architecture, not a system call.
+- x86_64 (×1): not an answer: A processor architecture, not a system call.
+- clock_adjtime64 (×1): **to the Inbox** as clock_adjtime64 (heisenbug): The 32-bit-ABI 64-bit time variant of clock_adjtime, present in the kernel syscall tables.
+- clock_getres_time64 (×1): **to the Inbox** as clock_getres_time64 (heisenbug): The 64-bit time variant of clock_getres, present in the kernel syscall tables.
+- clock_gettime64 (×1): **to the Inbox** as clock_gettime64 (heisenbug): The 64-bit time variant of clock_gettime, present in the kernel syscall tables.
+- clock_nanosleep_time64 (×1): **to the Inbox** as clock_nanosleep_time64 (heisenbug): The 64-bit time variant of clock_nanosleep, present in the kernel syscall tables.
+- clock_settime64 (×1): **to the Inbox** as clock_settime64 (heisenbug): The 64-bit time variant of clock_settime, present in the kernel syscall tables.
+- epoll_ctl_old (×1): **to the Inbox** as epoll_ctl_old (heisenbug): A legacy epoll_ctl entry point kept in the x86 kernel syscall table.
+- epoll_wait_old (×1): **to the Inbox** as epoll_wait_old (heisenbug): A legacy epoll_wait entry point kept in the x86 kernel syscall table.
+- futex_time64 (×1): **to the Inbox** as futex_time64 (race): The 64-bit time variant of futex, present in the kernel syscall tables.
+- io_pgetevents_time64 (×1): **to the Inbox** as io_pgetevents_time64 (heisenbug): The 64-bit time variant of io_pgetevents, present in the kernel syscall tables.
+- mq_timedreceive_time64 (×1): **to the Inbox** as mq_timedreceive_time64 (heisenbug): The 64-bit time variant of mq_timedreceive, present in the kernel syscall tables.
+- mq_timedsend_time64 (×1): **to the Inbox** as mq_timedsend_time64 (heisenbug): The 64-bit time variant of mq_timedsend, present in the kernel syscall tables.
+- ppoll_time64 (×1): **to the Inbox** as ppoll_time64 (heisenbug): The 64-bit time variant of ppoll, present in the kernel syscall tables.
+- pselect6_time64 (×1): **to the Inbox** as pselect6_time64 (heisenbug): The 64-bit time variant of pselect6, present in the kernel syscall tables.
+- recvmmsg_time64 (×1): **to the Inbox** as recvmmsg_time64 (heisenbug): The 64-bit time variant of recvmmsg, present in the kernel syscall tables.
+- rt_sigtimedwait_time64 (×1): **to the Inbox** as rt_sigtimedwait_time64 (heisenbug): The 64-bit time variant of rt_sigtimedwait, present in the kernel syscall tables.
+- semtimedop_time64 (×1): **to the Inbox** as semtimedop_time64 (heisenbug): The 64-bit time variant of semtimedop, present in the kernel syscall tables.
+- timer_gettime64 (×1): **to the Inbox** as timer_gettime64 (heisenbug): The 64-bit time variant of timer_gettime, present in the kernel syscall tables.
+- timer_settime64 (×1): **to the Inbox** as timer_settime64 (heisenbug): The 64-bit time variant of timer_settime, present in the kernel syscall tables.
+- timerfd_gettime64 (×1): **to the Inbox** as timerfd_gettime64 (heisenbug): The 64-bit time variant of timerfd_gettime, present in the kernel syscall tables.
+- timerfd_settime64 (×1): **to the Inbox** as timerfd_settime64 (heisenbug): The 64-bit time variant of timerfd_settime, present in the kernel syscall tables.
+- utimensat_time64 (×1): **to the Inbox** as utimensat_time64 (heisenbug): The 64-bit time variant of utimensat, present in the kernel syscall tables.
+- noted (×1): not an answer: Not a Linux system call; it is an ordinary English word.
+- security/chromiumos/ (×1): not an answer: A repository-style path, not a Linux system call.
+- man/ (×1): not an answer: A directory name, not a Linux system call.
+- cs/ (×1): not an answer: A directory-style fragment, not a Linux system call.
+
+## lossless-compression-algorithm · Name a lossless compression algorithm
+
+- Apple Lossless (×1): **to the Inbox** as Apple Lossless (leak): Apple Lossless Audio Codec (ALAC) is a real lossless audio codec.
+- Audio Lossless Coding (×1): the model's name 'Apple Lossless' is **in the Inbox only: still rejected in play**: Audio Lossless Coding is the expansion of ALAC, Apple's lossless audio codec.
+- Direct Stream Transfer (×1): **to the Inbox** as Direct Stream Transfer (heisenbug): DST is a lossless compression scheme used for SACD audio.
+- Dolby TrueHD (×1): **to the Inbox** as Dolby TrueHD (race): Dolby TrueHD is a lossless audio codec used on Blu-ray discs.
+- DTS-HD Master Audio (×1): **to the Inbox** as DTS-HD Master Audio (race): DTS-HD Master Audio is a lossless audio codec used on Blu-ray discs.
+- Free Lossless Audio Codec (×1): **to the Inbox** as FLAC (npe): FLAC is the well-known lossless audio codec.
+- Meridian Lossless Packing (×1): **to the Inbox** as Meridian Lossless Packing (race): MLP is a lossless audio codec used on DVD-Audio and Blu-ray.
+- Monkey's Audio (×1): **to the Inbox** as Monkey's Audio (leak): Monkey's Audio (APE) is a real lossless audio compressor.
+- OptimFROG (×1): **to the Inbox** as OptimFROG (race): OptimFROG is a real lossless audio compression codec.
+- Original Sound Quality (×1): not an answer: Unsure whether this is a recognized lossless codec, so not accepted.
+- RealPlayer (×1): not an answer: RealPlayer is a media player application, not a compression algorithm.
+- Shorten (×1): **to the Inbox** as Shorten (heisenbug): Shorten is a real lossless audio compression format from the 1990s.
+- TTA (×1): **to the Inbox** as TTA (heisenbug): TTA (True Audio) is a real lossless audio codec.
+- WavPack (×1): **to the Inbox** as WavPack (leak): WavPack is a real lossless (and hybrid) audio compressor.
+- Windows Media Audio 9 Lossless (×1): **to the Inbox** as WMA Lossless (race): Windows Media Audio Lossless is a real lossless audio codec from Microsoft.
+- Lossless only encoding BMP (×1): not an answer: This is not a named algorithm; it is a garbled description of a format.
+- PNG (×1): **to the Inbox** as PNG (npe): PNG is a lossless image format using DEFLATE compression.
+- GIF (×1): **to the Inbox** as GIF (npe): GIF uses LZW compression, which is lossless.
+- FLIF (×1): **to the Inbox** as FLIF (race): FLIF (Free Lossless Image Format) is a real lossless image codec.
+- HEIF (×1): not an answer: HEIF is a container format usually used lossy, not a lossless algorithm.
+- ILBM (×1): **to the Inbox** as ILBM (heisenbug): ILBM is an Amiga image format whose optional ByteRun1 RLE compression is lossless.
+- JBIG2 (×1): **to the Inbox** as JBIG2 (race): JBIG2 has a lossless mode for bilevel image compression.
+- JPEG-LS (×1): **to the Inbox** as JPEG-LS (race): JPEG-LS is a lossless (and near-lossless) image compression standard based on LOCO-I.
+- LDCT (×1): not an answer: LDCT is not a recognized lossless compression algorithm.
+- PCX (×1): **to the Inbox** as PCX (race): PCX is a lossless image format using run-length encoding.
+- QOI (×1): **to the Inbox** as QOI (race): Quite OK Image is a real, named lossless image codec.
+- TGA (×1): not an answer: Targa is a file format, not a named compression algorithm.
+- TIFF (×1): not an answer: TIFF is a container file format, not a compression algorithm.
+- WebP (×1): not an answer: WebP is an image file format, not a named compression algorithm.
+- OpenCTM (×1): not an answer: OpenCTM is a 3D mesh file format, not a compression algorithm.
+- Comparison of file archivers (×1): not an answer: This is a Wikipedia article title, not an algorithm.
+- Grammar-based code (×1): not an answer: It names a class of lossless codes, not a specific named algorithm.
+- Information theory (×1): not an answer: This is a field of study, not an algorithm.
+- Kolmogorov complexity (×1): not an answer: This is a theoretical concept, not a compression algorithm.
+- List of codecs (×1): not an answer: This is a list article, not an algorithm.
+- Lossless Transform Audio Compression (×1): **to the Inbox** as Lossless Transform Audio Compression (heisenbug): LTAC is a real lossless audio codec, though few players would know it.
+- Normal number (×1): not an answer: This is a mathematical term unrelated to compression.
+- Reversible computing (×1): not an answer: This is a computing paradigm, not a compression algorithm.
+- Universal code (×1): not an answer: This is a broad class of integer codes, not a specific named algorithm.
+- Adaptive coding (×1): not an answer: This is a generic term, not a specific named algorithm.
+- Arithmetic (×1): the model's name 'Arithmetic coding' is already in the bank: Arithmetic coding is a well-known lossless entropy coding method, and the guess is a truncated form of its name.
+- Golomb (×1): the model's name 'Golomb coding' is already in the bank: Golomb coding is a real lossless entropy code.
+- Huffman Adaptive (×1): the model's name 'Adaptive Huffman coding' is already in the bank: Adaptive Huffman coding is a real lossless method, and the guess is a reordering of its name.
+- Canonical (×1): not an answer: Too ambiguous; it is only a qualifier, such as in canonical Huffman code.
+- Modified (×1): not an answer: This is a meaningless qualifier, not an algorithm name.
+- Range (×1): the model's name 'Range coding' is already in the bank: Range coding is a real lossless entropy coder, and the guess is a truncated form of its name.
+- Shannon (×1): not an answer: This is a person's surname, too ambiguous to name a specific algorithm.
+- Shannon–Fano–Elias (×1): **to the Inbox** as Shannon–Fano–Elias coding (race): Shannon–Fano–Elias coding is a real lossless source coding method.
+- Tunstall (×1): the model's name 'Tunstall coding' is already in the bank: Tunstall coding is a real lossless variable-to-fixed length code, and the guess is a truncated form of its name.
+- Unary (×1): not an answer: Unary is a basic prefix encoding, not a compression algorithm on its own.
+- Universal Exp-Golomb (×1): not an answer: Exp-Golomb is a real lossless prefix code, but 'Universal Exp-Golomb' is not an established named algorithm.
+- Fibonacci (×1): **to the Inbox** as Fibonacci coding (race): Fibonacci coding is a real universal lossless integer code, though most players would not think of it as compression.
+- Gamma (×1): the model's name 'Elias gamma coding' is already in the bank: Elias gamma coding is a real lossless universal code, usually shortened to 'gamma' in compression contexts.
+- Levenshtein (×1): **to the Inbox** as Levenshtein coding (heisenbug): Levenshtein coding is a real universal lossless code, though the name is far more often associated with edit distance.
+- Byte-pair encoding (×1): **to the Inbox** as Byte-pair encoding (leak): Byte-pair encoding is a real lossless dictionary-based compression algorithm, though it is now better known for tokenization.
+- Lempel–Ziv 842 (×1): **to the Inbox** as Lempel–Ziv 842 (heisenbug): 842 is a real lossless hardware-oriented compression algorithm from IBM, based on the Lempel–Ziv family.
+- LZWL (×1): not an answer: I am unsure LZWL is an established named algorithm rather than an obscure or invented variant.
+- CTW (×1): **to the Inbox** as Context Tree Weighting (CTW) (heisenbug): CTW is a real lossless compression algorithm by Willems, Shtarkov, and Tjalkens.
+- CM (×1): not an answer: CM usually denotes context mixing, a family of techniques rather than one named algorithm.
+- Delta Incremental (×1): not an answer: Delta encoding is a real technique, but 'Delta Incremental' is not a standard named algorithm.
+- DPCM (×1): not an answer: DPCM is a predictive scheme that is usually lossy because of quantization, so it is not a named lossless algorithm.
+- Grammar Re-Pair (×1): **to the Inbox** as Re-Pair (heisenbug): Re-Pair is a real grammar-based lossless compression algorithm by Larsson and Moffat.
+- Sequitur (×1): **to the Inbox** as Sequitur (race): Sequitur is a real lossless grammar-based compression algorithm by Nevill-Manning and Witten.
+- LZ77 + Huffman Deflate (×1): the model's name 'Deflate' is already in the bank: Deflate is a real lossless algorithm (RFC 1951) combining LZ77 and Huffman coding, used in gzip and zip.
+- LZS (×1): **to the Inbox** as LZS (Lempel-Ziv-Stac) (heisenbug): LZS is a real lossless algorithm (RFC 1974) used in PPP compression.
+- LZ77 + Huffman + ANS Zstandard (×1): the model's name 'Zstandard' is already in the bank: Zstandard is a real lossless compression algorithm developed by Facebook (Meta) and widely used.
+- LZ77 + Huffman + context Brotli (×1): the model's name 'Brotli' is already in the bank: Brotli is a real lossless compression algorithm (RFC 7932) used in web content encoding.
+- LZSS + Huffman LHA/LZH (×1): **to the Inbox** as LZH (heisenbug): LZH is a real lossless archive compression method used by the LHA archiver.
+- LZ77 + Range LZMA (×1): the model's name 'LZMA' is already in the bank: LZMA is a real lossless compression algorithm used in 7-Zip and xz.
+- RLE + BWT + MTF + Huffman bzip2 (×1): the model's name 'bzip2' is already in the bank: bzip2 is a real lossless compression program that combines RLE, the Burrows–Wheeler transform, MTF, and Huffman coding.
+- Discrete cosine transform DCT (×1): not an answer: The DCT is a transform used in lossy codecs like JPEG, not a lossless compression algorithm.
+- MDCT (×1): not an answer: The MDCT is a lossy transform used in codecs like AAC and Vorbis, not a lossless algorithm.
+- DST (×1): not an answer: The discrete sine transform is a mathematical transform, not a named compression algorithm.
+- FFT (×1): not an answer: The FFT is an algorithm for computing the discrete Fourier transform, not a compression algorithm.
+- Wavelet Daubechies (×1): not an answer: Daubechies wavelets are a transform family, typically used in lossy compression, not a named lossless algorithm.
+- DWT (×1): not an answer: A discrete wavelet transform is a mathematical transform used inside codecs, not a named compression algorithm.
+- SPIHT (×1): not an answer: Set Partitioning in Hierarchical Trees is primarily a lossy image codec, not a named lossless algorithm.
+- CELP (×1): not an answer: Code-Excited Linear Prediction is a lossy speech coding method.
+- LAR (×1): not an answer: Log area ratios are a speech-analysis parameter representation, not a lossless compression algorithm.
+- LSP (×1): not an answer: Line spectral pairs are a speech-coding parameter representation, not a lossless compression algorithm.
+- WLPC (×1): not an answer: No recognised named lossless compression algorithm uses this term.
+- Motion Compensation (×1): not an answer: A video coding technique used in lossy codecs, not a named lossless algorithm.
+- Estimation (×1): not an answer: A generic term, not a named compression algorithm.
+- Vector (×1): not an answer: A generic term, not a named compression algorithm.
+- Psychoacoustic (×1): not an answer: A descriptive adjective for lossy audio models, not a named algorithm.
+- Bit rate ABR (×1): not an answer: A bitrate control mode, not a lossless compression algorithm.
+- CBR (×1): not an answer: Constant bit rate is an encoding mode, not a lossless compression algorithm.
+- VBR (×1): not an answer: Variable bit rate is an encoding mode, not a lossless compression algorithm.
+- Companding (×1): not an answer: A general technique for compressing and expanding dynamic range, and lossy in practice.
+- Convolution (×1): not an answer: A mathematical operation, not a named compression algorithm.
+- Dynamic range (×1): not an answer: A measurement of signal level span, not a compression algorithm.
+- Latency (×1): not an answer: A delay measurement, not a compression algorithm.
+- Nyquist–Shannon theorem (×1): not an answer: A sampling theorem, not a compression algorithm.
+- Sampling (×1): not an answer: A generic signal-processing concept, not a named compression algorithm.
+- Silence compression (×1): not an answer: A generic technique name, not a named lossless algorithm.
+- Sound quality (×1): not an answer: A generic perceptual term, not a compression algorithm.
+- Speech coding (×1): not an answer: A broad field of lossy codecs, not a named algorithm.
+- Sub-band coding (×1): not an answer: A general lossy coding technique, not a named lossless algorithm.
+- A-law (×1): not an answer: A lossy companding standard for telephony.
+- μ-law (×1): not an answer: A lossy companding standard for telephony.
+- DM (×1): not an answer: Delta modulation is a lossy technique, and the guess is ambiguous.
+- Psychoacoustic model (×1): not an answer: It is a perceptual model used by lossy codecs, not a named lossless algorithm.
+- Chroma subsampling (×1): not an answer: It discards color information and is lossy.
+- Coding tree unit (×1): not an answer: It is a block structure in HEVC, not a compression algorithm.
+- Color space (×1): not an answer: It is a color representation model, not an algorithm.
+- Compression artifact (×1): not an answer: It is a side effect of lossy compression, not an algorithm.
+- Image resolution (×1): not an answer: It is a measure of image dimensions, not a compression method.
+- Macroblock (×1): not an answer: It is a block unit in video coding, not an algorithm.
+- Pixel (×1): not an answer: It is a picture element, not a compression algorithm.
+- PSNR (×1): not an answer: It is a distortion metric, not a compression algorithm.
+- Quantization (×1): not an answer: It is a lossy reduction step, not a named lossless algorithm.
+- Standard test image (×1): not an answer: It is a reference image used for testing, not an algorithm.
+- Texture compression (×1): not an answer: It is a general category of mostly lossy GPU texture formats, not a named lossless algorithm.
+- Chain code (×1): **to the Inbox** as Freeman chain code (heisenbug): It is a lossless encoding of contour shapes used for boundary compression.
+- DCT (×1): not an answer: The discrete cosine transform is a transform used in lossy codecs, not a compressor by itself.
+- Fractal (×1): not an answer: Fractal compression is a lossy method.
+- KLT (×1): not an answer: The Karhunen-Loève transform is a decorrelating transform, not a compression algorithm.
+- LP (×1): not an answer: The abbreviation is ambiguous and does not name a specific lossless algorithm.
+- EZW (×1): not an answer: Embedded zerotree wavelet coding is primarily a lossy method, and I am unsure of its lossless use.
+- Display resolution (×1): not an answer: It is a display specification, not a compression method.
+- Frame (×1): not an answer: It is a single picture in a video sequence, not an algorithm.
+- Frame rate (×1): not an answer: It is a temporal measure of video, not a compression method.
+- Frame types (×1): not an answer: It is a category of video frames (I, P, B), not an algorithm.
+- Interlace (×1): not an answer: It is a scanning method, not a compression algorithm.
+- Video characteristics (×1): not an answer: It is a general descriptive term, not a named algorithm.
+- Video quality (×1): not an answer: A quality metric for video, not a named compression algorithm.
+- Deblocking filter (×1): not an answer: A post-processing step in lossy video codecs, not a lossless algorithm.
+- Lapped transform (×1): not an answer: A transform family used in lossy coding, not a named lossless algorithm.
+- Compressed data structures Compressed suffix array (×1): not an answer: A compressed index data structure for searching, not a named compression algorithm, so unsure.
+- FM-index (×1): not an answer: A compressed full-text index data structure, not a named compression algorithm, so unsure.
+- Entropy (×1): not an answer: A concept from information theory, not an algorithm.
+- Information theory Timeline (×1): not an answer: A historical overview, not a compression algorithm.
+- Prefix code (×1): not an answer: A general class of codes, not a specific named algorithm.
+- Rate–distortion (×1): not an answer: A lossy-compression theory concept, not an algorithm.
+- Redundancy (×1): not an answer: A general concept, not a named algorithm.
+- Symmetry (×1): not an answer: A general concept, not a named algorithm.
+- Smallest grammar problem (×1): not an answer: An optimization problem, not a named compression algorithm.
+- Hutter Prize (×1): not an answer: A compression contest, not an algorithm.
+- Mark Adler (×1): not an answer: A person, co-author of gzip and zlib, not an algorithm.
+- David A. Huffman (×1): not an answer: A person, not an algorithm.
+- Phil Katz (×1): not an answer: A person, creator of PKZIP, not an algorithm.
+- File (×1): not an answer: A generic term, not a named algorithm.
+- dickens (×1): not an answer: A test file from the Canterbury/Silesia corpus, not an algorithm.
+- mozilla (×1): not an answer: A test file from the Silesia corpus, not an algorithm.
+- mr (×1): not an answer: A test file from the Silesia corpus, not an algorithm.
+- nci (×1): not an answer: A test file from the Silesia corpus, not an algorithm.
+- office (×1): not an answer: A test file from the Silesia corpus, not an algorithm.
+- osdb (×1): not an answer: A test file from the Silesia corpus, not an algorithm.
+- reymont (×1): not an answer: A test file from the Silesia corpus, not an algorithm.
+- samba (×1): not an answer: The Samba file-sharing software, not a compression algorithm.
+
+## map-projection · Name a map projection
+
+- List of national coordinate reference systems (×1): not an answer: A list of coordinate reference systems, not a named projection.
+- Snake Projection (×1): not an answer: No recognised named map projection by this name.
+- List (×1): not an answer: Not a projection name.
+- Portal (×1): not an answer: Not a recognised map projection.
+- Oblique Mercator (×1): **to the Inbox** as Oblique Mercator (npe): Hotine oblique Mercator is a real projection, a rotated form of the Mercator.
+- Balthasart (×1): **to the Inbox** as Balthasart (race): Balthasart cylindrical projection is a real, named equal-area-style cylindrical projection.
+- Hobo–Dyer (×1): **to the Inbox** as Hobo–Dyer (leak): Hobo–Dyer is a real equal-area cylindrical projection.
+- Lambert (×1): **to the Inbox** as Lambert (npe): Johann Heinrich Lambert devised several named projections, such as Lambert azimuthal equal-area.
+- Smyth equal-surface (×1): **to the Inbox** as Smyth equal-surface (race): Smyth equal-surface projection is a real equal-area projection by Charles Piazzi Smyth.
+- Trystan Edwards (×1): **to the Inbox** as Trystan Edwards (heisenbug): Trystan Edwards cylindrical equal-area projection is a real, named projection.
+- Central (×1): not an answer: Too vague to identify a specific named projection.
+- Gall stereographic (×1): **to the Inbox** as Gall stereographic (leak): Gall stereographic projection is a real cylindrical projection.
+- Gall isographic (×1): **to the Inbox** as Gall isographic (race): Gall isographic projection is a real cylindrical projection.
+- Space-oblique Mercator (×1): **to the Inbox** as Space oblique Mercator (leak): Space oblique Mercator is a real projection designed for satellite imagery of Earth.
+- Collignon (×1): **to the Inbox** as Collignon (race): Collignon projection is a real equal-area pseudocylindrical projection.
+- Eckert II (×1): **to the Inbox** as Eckert II (leak): Eckert II is a real equal-area pseudocylindrical projection.
+- Eckert VI (×1): **to the Inbox** as Eckert VI (leak): Eckert VI is a real equal-area pseudocylindrical projection.
+- Tobler hyperelliptical (×1): **to the Inbox** as Tobler hyperelliptical (heisenbug): Tobler hyperelliptical is a real family of equal-area projections by Waldo Tobler.
+- Wagner VI (×1): **to the Inbox** as Wagner VI (race): Wagner VI is a real pseudocylindrical projection.
+- Winkel I and II (×1): **to the Inbox** as Winkel I and II (race): Winkel I and Winkel II are both real pseudocylindrical projections.
+- Equidistant (×1): not an answer: Too generic; refers to a property rather than one named projection.
+- Lambert conformal (×1): the model's name 'Lambert conformal conic' is already in the bank: Lambert conformal conic is a real conic projection.
+- Bottomley (×1): not an answer: Unsure whether this is a recognised named projection.
+- Polyconic American (×1): the model's name 'American polyconic' is already in the bank: American polyconic is a real projection, with the adjective placed before the noun.
+- Chinese (×1): not an answer: Not a named map projection.
+- Werner (×1): **to the Inbox** as Werner (npe): Werner projection is a named cordiform equal-area projection by Johannes Werner, widely taught in cartography.
+- Lambert equal-area (×1): the model's name 'Lambert azimuthal equal-area' is already in the bank: Lambert azimuthal equal-area is one of the most standard named projections.
+- Wiechel (×1): **to the Inbox** as Wiechel (race): Wiechel projection, devised by Herman Wiechel in 1879, is a real named equal-area projection but rarely recalled.
+- Adams hemisphere-in-a-square (×1): **to the Inbox** as Adams hemisphere-in-a-square (race): Oscar Adams's 1925 hemisphere-in-a-square projection is a real named projection, though obscure.
+- Guyou hemisphere-in-a-square (×1): **to the Inbox** as Guyou hemisphere-in-a-square (race): Émile Guyou's 1887 hemisphere-in-a-square projection is a real named conformal projection, though obscure.
+- Lambert cylindrical equal-area (×1): **to the Inbox** as Lambert cylindrical equal-area (npe): Lambert cylindrical equal-area is a real named projection, familiar to people who know cartography.
+- Briesemeister (×1): **to the Inbox** as Briesemeister (race): Briesemeister projection is a real named modified pseudocylindrical projection, rarely known.
+- Quadrilateralized spherical cube (×1): **to the Inbox** as Quadrilateralized spherical cube (race): The quadrilateralized spherical cube is a real named polyhedral projection, rarely recalled.
+- Strebe 1995 (×1): **to the Inbox** as Strebe 1995 (heisenbug): Strebe 1995 is a real named projection by Bojan Šavrič and Bernhard Jenny's cataloguing, but very obscure.
+- Conic (×1): not an answer: Conic is a projection class, not a single named method.
+- Two-point (×1): **to the Inbox** as Two-point equidistant (heisenbug): Two-point equidistant projection is a real named projection, but very obscure.
+- Loximuthal (×1): **to the Inbox** as Loximuthal (race): Loximuthal is a real named projection by Karl Siemon, known mainly to cartographers.
+- Craig (×1): **to the Inbox** as Craig retroazimuthal (race): Craig retroazimuthal projection, by James Ireland Craig in 1909, is a real named projection, rarely recalled.
+- Littrow (×1): **to the Inbox** as Littrow (heisenbug): Littrow conformal projection is a real named projection, very obscure.
+- Chamberlin trimetric (×1): **to the Inbox** as Chamberlin trimetric (race): Chamberlin trimetric projection is a real named projection, rarely recalled.
+- Natural Earth (×1): **to the Inbox** as Natural Earth (npe): Natural Earth is a real named projection by Tom Patterson, common among mapmakers and GIS users.
+- Central cylindrical (×1): **to the Inbox** as Central cylindrical (race): Central cylindrical projection is a real named projection, but rarely recalled.
+- AuthaGraph (×1): **to the Inbox** as AuthaGraph (race): AuthaGraph is a real named projection by Hajime Narukawa (2016), rarely recalled.
+- Cahill Butterfly (×1): **to the Inbox** as Cahill butterfly (race): Cahill butterfly projection by Keith Cahill is a real named projection, rarely recalled.
+- Cahill–Keyes M-shape (×1): **to the Inbox** as Cahill–Keyes M-shape (heisenbug): Cahill–Keyes M-shape projection is a real named projection, very obscure.
+- Interruption (×1): not an answer: Interruption is a technique applied to projections, not a named projection.
+- Latitude (×1): not an answer: Latitude is a coordinate, not a projection.
+- Longitude (×1): not an answer: Longitude is a coordinate, not a projection.
+- Tissot's indicatrix (×1): not an answer: Tissot's indicatrix is a distortion diagram, not a projection.
+- Map projection of the tri-axial ellipsoid (×1): not an answer: This is a generic description, not a named projection method.
+- Category (×1): not an answer: A Wikipedia page-classification label, not a map projection.
+- Commons (×1): not an answer: Refers to Wikimedia Commons, a media repository, not a projection.
+- Year (×1): not an answer: A time unit, not a map projection.
+- c. 580 BC (×1): not an answer: A date, not a map projection.
+- c. 150 BC (×1): not an answer: A date, not a map projection.
+- History List Portal (×1): not an answer: A Wikipedia portal page, not a map projection.
+- By surface (×1): not an answer: A classification heading for projections, not a named projection.
+- Cylindrical (×1): **to the Inbox** as Cylindrical (npe): Cylindrical projections are a named family of map projections.
+- Mercator -conformal (×1): the model's name 'Mercator' is already in the bank: The Mercator projection is the best-known conformal cylindrical projection.
+- Equal-area (×1): not an answer: A property describing some projections, not a named projection method.
+- Kavrayskiy VII Wagner VI Winkel I and II (×1): not an answer: Bundles several real projections into one guess, so it is not a single named method.
+- Conical (×1): **to the Inbox** as Conical (npe): Conic projections are a named family of map projections.
+- Pseudoconical (×1): **to the Inbox** as Pseudoconical (leak): Pseudoconical projections are a named family in cartography.
+- Azimuthal (×1): **to the Inbox** as Azimuthal (npe): Azimuthal projections are a named family of map projections.
+- General perspective (×1): **to the Inbox** as General perspective (race): The general perspective projection is a named azimuthal projection.
+- Equidistant Lambert equal-area (×1): not an answer: A garbled mix of terms; the real projection is Lambert azimuthal equal-area.
+- Pseudoazimuthal (×1): **to the Inbox** as Pseudoazimuthal (race): Pseudoazimuthal projections are a named class of map projections.
+- By metric (×1): not an answer: A classification heading for projections, not a named projection.
+- Conformal (×1): not an answer: A property some projections have, not a named projection.
+- Equidistant in some aspect (×1): not an answer: A descriptive phrase, not a named projection.
+- Loxodromic (×1): not an answer: Refers to a loxodrome (rhumb line), not a named projection.
+- Retroazimuthal (×1): **to the Inbox** as Retroazimuthal (heisenbug): Retroazimuthal projections, such as Craig's, form a named class of projections.
+- By construction (×1): not an answer: A classification heading for projections, not a named projection.
+- Compromise (×1): not an answer: A property describing some projections, not a named projection.
+- Hybrid (×1): not an answer: A generic term, not a named projection.
+- Perspective (×1): **to the Inbox** as Perspective (npe): Perspective (azimuthal) projections, such as gnomonic and stereographic, are a named family of planar projections.
+- Planar (×1): **to the Inbox** as Planar (leak): Planar is a standard alias for the azimuthal projection family, which projects onto a plane.
+- Polyhedral (×1): **to the Inbox** as Polyhedral (leak): Polyhedral projections map the globe onto the faces of a polyhedron, then unfold them onto a plane.
+- Category Commons (×1): not an answer: Wikimedia Commons category page, not a projection method.
+- Marinus of Tyre (×1): not an answer: A person, not a named projection.
+- César-François Cassini de Thury (×1): not an answer: A person, not a named projection.
+- Gerardus Mercator (×1): not an answer: A person, not a named projection.
+- Google (×1): not an answer: A company; its Web Mercator is a projection, but the bare name is not.
+- Carl Friedrich Gauss (×1): not an answer: A person, not a named projection.
+- Johann Heinrich Louis Krüger (×1): not an answer: A person, not a named projection.
+- Universal Transverse Mercator coordinate system (×1): the model's name 'Universal Transverse Mercator' is already in the bank: UTM is a grid system built on the transverse Mercator projection, so it is a named projection-based method, though strictly a coordinate system.
+- Roussilhe oblique stereographic (×1): **to the Inbox** as Roussilhe oblique stereographic (heisenbug): A real named oblique stereographic projection devised by Roussilhe.
+- James Gall (×1): not an answer: A person, not a named projection.
+- Osborn Maitland Miller (×1): not an answer: A person, not a named projection.
+- Johann Heinrich Lambert (×1): not an answer: A person, not a named projection.
+- Walter Behrmann (×1): not an answer: A person, not a named projection.
+- Mick Dyer (×1): not an answer: A person, not a known named projection.
+- Arno Peters (×1): not an answer: A person, not a named projection.
+- Karl Brandan Mollweide (×1): not an answer: A person, not a named projection.
+- Sinu-Mollweide (×1): **to the Inbox** as Sinu-Mollweide (race): A real named pseudocylindrical projection, a sinusoidal variant of the Mollweide.
+- Allen K. Philbrick (×1): not an answer: A person, not a named projection.
+- Max Eckert-Greifendorff (×1): not an answer: A person, not a named projection.
+- Ortelius oval (×1): **to the Inbox** as Ortelius oval (heisenbug): A real named oval projection attributed to Ortelius.
+- Battista Agnese (×1): not an answer: A person, not a named projection.
+- John Paul Goode (×1): not an answer: A person, not a named projection.
+- Vladimir Kavrayskiy (×1): **to the Inbox** as Kavrayskiy (leak): Kavrayskiy projections (e.g. Kavrayskiy VII) are named after him, so the surname identifies a real projection.
+- Arthur H. Robinson (×1): the model's name 'Robinson' is already in the bank: The Robinson projection is a common, well-known world projection named after him.
+- United Nations (×1): not an answer: Not a named projection method; it names an organisation and only loosely a map used on its emblem.
+- Tom Patterson (×1): the model's name 'Patterson' is already in the bank: The Patterson cylindrical projection is a real projection named after him, though rarely recalled.
+- Waldo R. Tobler (×1): **to the Inbox** as Tobler (leak): The Tobler hyperelliptical projection is named after him.
+- K. H. Wagner (×1): **to the Inbox** as Wagner (leak): The Wagner projections (Wagner I–VII) are named after Karl Heinrich Wagner.
+- Édouard Collignon (×1): the model's name 'Collignon' is **in the Inbox only: still rejected in play**: The Collignon projection is a real equal-area projection named after him.
+- Krzysztof M. Górski (×1): not an answer: He co-developed HEALPix, which is a sphere pixelization scheme rather than a named classical projection.
+- Boggs eumorphic (×1): **to the Inbox** as Boggs eumorphic (race): The Boggs eumorphic is a real pseudocylindrical equal-area projection.
+- Quartic authalic (×1): **to the Inbox** as Quartic authalic (race): The quartic authalic is a real equal-area pseudocylindrical projection.
+- Oscar S. Adams (×1): the model's name 'Adams' is already in the bank: Adams projections, such as the hemisphere-in-a-square, are named after him.
+- David A. Aitoff (×1): the model's name 'Aitoff' is already in the bank: The Aitoff projection is a real projection named after him.
+- Ernst Hammer (×1): the model's name 'Hammer' is already in the bank: The Hammer projection is a real equal-area projection named after him.
+- Oswald Winkel (×1): the model's name 'Winkel tripel' is already in the bank: The Winkel tripel projection is named after him.
+- Alphons J. van der Grinten (×1): the model's name 'van der Grinten' is already in the bank: The van der Grinten projection is a real projection named after him.
+- Equidistant conic (×1): **to the Inbox** as Equidistant conic (npe): The equidistant conic is a standard, named conic projection.
+- Ptolemy (×1): **to the Inbox** as Ptolemy (leak): Ptolemy's conic projection is a real, named method of projecting the sphere onto a plane.
+- Heinrich C. Albers (×1): the model's name 'Albers equal-area conic' is already in the bank: The Albers equal-area conic projection is named after him and is widely used.
+- Johannes Stabius (×1): not an answer: Unsure of a projection named for him, so not accepted.
+- North Pole (×1): not an answer: A location, not a named projection method.
+- Bernardus Sylvanus (×1): not an answer: Unsure of a projection named for him, so not accepted.
+- Henry Bottomley (×1): not an answer: Known as a projections website maintainer, not as the namesake of a projection.
+- Ferdinand Rudolph Hassler (×1): **to the Inbox** as Hassler polyconic (leak): Hassler devised the polyconic projection used by the US Coast Survey.
+- Rectangular polyconic (×1): **to the Inbox** as Rectangular polyconic (race): The rectangular polyconic is a real, named projection.
+- United States Coast Survey (×1): not an answer: An agency, not a named projection method.
+- Latitudinally equal-differential polyconic (×1): **to the Inbox** as Latitudinally equal-differential polyconic (race): A real polyconic projection listed in cartographic references, though rarely named.
+- Nicolosi globular (×1): **to the Inbox** as Nicolosi globular (leak): A real projection devised by Giovanni Battista Nicolosi, known to cartographers.
+- Abū Rayḥān al-Bīrūnī (×1): not an answer: A person's name, not a projection method.
+- Thales of Miletus (×1): not an answer: A person's name, not a projection method.
+- Hipparchos (×1): not an answer: A person's name, not a projection method.
+- Vertical perspective (×1): **to the Inbox** as Vertical perspective (npe): A real azimuthal perspective projection, commonly named in cartography.
+- Two-point equidistant (×1): the model's name 'Two-point equidistant' is **in the Inbox only: still rejected in play**: A real projection that preserves distances from two chosen points.
+- J. Richard Gott (×1): not an answer: A person's name, not a projection method.
+- Robert J. Vanderbei (×1): not an answer: A person's name, not a projection method.
+- Charles Sanders Peirce (×1): not an answer: A person's name, not a projection method.
+- Émile Guyou (×1): not an answer: A person's name; the projection is called Guyou, not the person's name.
+- Lee conformal world in a tetrahedron (×1): **to the Inbox** as Lee conformal world in a tetrahedron (race): A real polyhedral conformal projection by Laurence Lee, rarely cited.
+- Laurence Patrick Lee (×1): not an answer: A person's name, not a projection method.
+- Octant (×1): **to the Inbox** as Octant (race): A polyhedral projection of the sphere onto eight octants, though rarely named.
+- Leonardo da Vinci (×1): not an answer: A person's name, not a projection method.
+- Reuleaux triangles (×1): not an answer: A geometric shape, not a named projection method.
+- Bernard J. S. Cahill (×1): not an answer: A person's name, not a projection method.
+- Cahill–Keyes (×1): **to the Inbox** as Cahill–Keyes (race): A real butterfly-style map projection by Cahill and Keyes.
+- Gene Keyes (×1): not an answer: A person's name, not a projection method.
+- Steve Waterman (×1): not an answer: A person's name, not a projection method.
+- Buckminster Fuller (×1): not an answer: A person's name, not a projection method.
+- Hajime Narukawa (×1): not an answer: A person's name, not a projection method.
+- Jarke J. van Wijk (×1): not an answer: A person's name, not a projection method.
+- Craig retroazimuthal (×1): the model's name 'Craig retroazimuthal' is **in the Inbox only: still rejected in play**: A real retroazimuthal projection devised by Craig, known in cartography.
+- Hammer retroazimuthal (×1): **to the Inbox** as Hammer retroazimuthal (leak): A real retroazimuthal projection by Hammer, though uncommon outside cartography.
+
+## network-protocol · Name a network protocol
+
+- SSI (×1): not an answer: SSI usually means Server Side Includes, a web templating feature, not a network protocol.
+- SMPP (×1): **to the Inbox** as SMPP (leak): Short Message Peer-to-Peer is a documented telecom messaging protocol specification.
+- NETCONF (×1): **to the Inbox** as NETCONF (leak): NETCONF is the IETF network configuration protocol defined in RFC 6241.
+- MIME (×1): not an answer: MIME is a message format and encoding standard rather than a communication protocol.
+- XDR (×1): not an answer: XDR (RFC 4506) is a data representation standard, not a communication protocol.
+- ASN.1 (×1): not an answer: ASN.1 is an interface description notation, not a communication protocol.
+- ASCII (×1): not an answer: ASCII is a character encoding standard, not a network protocol.
+- PGP (×1): not an answer: PGP is an encryption software and data format, not primarily a communication protocol.
+- NetBIOS (×1): **to the Inbox** as NetBIOS (npe): NetBIOS is a historic network protocol and API, with a TCP/IP encapsulation specified in RFC 1001/1002.
+- SAP (×1): **to the Inbox** as SAP (race): Session Announcement Protocol is a real protocol specified in RFC 2974.
+- PPTP (×1): **to the Inbox** as PPTP (npe): Point-to-Point Tunneling Protocol is documented in RFC 2637.
+- RTP (×1): **to the Inbox** as RTP (npe): Real-time Transport Protocol is defined in RFC 3550.
+- SOCKS (×1): **to the Inbox** as SOCKS (npe): SOCKS is a proxy protocol specified in RFC 1928.
+- X.225 [ 1 ] (×1): **to the Inbox** as X.225 (heisenbug): X.225 is the ITU-T OSI session protocol; the bracketed text is a footnote marker.
+- SPX (×1): **to the Inbox** as SPX (leak): Sequenced Packet Exchange is Novell's documented transport protocol.
+- IPX (×1): **to the Inbox** as IPX (npe): Internetwork Packet Exchange is Novell's documented network protocol.
+- IS-IS (×1): **to the Inbox** as IS-IS (leak): Intermediate System to Intermediate System is a routing protocol specified in RFC 1195.
+- X.25 PLP (×1): **to the Inbox** as X.25 PLP (race): Packet Layer Protocol is the network layer protocol of the ITU-T X.25 standard.
+- SDLC (×1): **to the Inbox** as SDLC (race): Synchronous Data Link Control is IBM's documented data link protocol.
+- HDLC (×1): **to the Inbox** as HDLC (leak): High-Level Data Link Control is a standardized data link protocol under ISO/IEC 13239.
+- CSLIP (×1): **to the Inbox** as CSLIP (race): Compressed SLIP is a documented serial line protocol specified in RFC 1144.
+- SLIP (×1): **to the Inbox** as SLIP (leak): Serial Line Internet Protocol is documented in RFC 1055.
+- PLIP (×1): **to the Inbox** as PLIP (heisenbug): Parallel Line Internet Protocol is a historic protocol documented in Linux and early networking references.
+- IEEE 802 (×1): not an answer: IEEE 802 is a family of standards and working groups rather than a single named protocol.
+- LLC (×1): **to the Inbox** as LLC (race): Logical Link Control is the IEEE 802.2 protocol sublayer.
+- MAC (×1): not an answer: Media Access Control is a sublayer or address concept, not a named protocol.
+- L2TP (×1): **to the Inbox** as L2TP (leak): Layer 2 Tunneling Protocol, specified in RFC 2661.
+- PPP (×1): **to the Inbox** as PPP (npe): Point-to-Point Protocol, specified in RFC 1661.
+- X.25 LAPB (×1): **to the Inbox** as X.25 LAPB (leak): Link Access Procedure, Balanced, the ITU-T X.25 link-layer protocol.
+- Q.922 LAPF (×1): **to the Inbox** as Q.922 LAPF (race): ITU-T Q.922 frame-relay data link protocol (LAPF).
+- RS-232 (×1): **to the Inbox** as RS-232 (npe): EIA serial communication standard, widely known by name.
+- RS-449 (×1): **to the Inbox** as RS-449 (race): EIA-449 serial interface standard, successor to RS-232.
+- I.430 (×1): **to the Inbox** as I.430 (heisenbug): ITU-T BRI physical-layer recommendation for ISDN.
+- I.431 (×1): **to the Inbox** as I.431 (heisenbug): ITU-T primary-rate physical-layer recommendation for ISDN.
+- PDH (×1): **to the Inbox** as PDH (race): Plesiochronous Digital Hierarchy, a telecom transmission standard specified by ITU-T G.702.
+- PON (×1): not an answer: Passive Optical Network is a generic architecture family, not one named protocol.
+- OTN (×1): **to the Inbox** as OTN (race): Optical Transport Network, specified in ITU-T G.709.
+- DSL (×1): not an answer: Digital Subscriber Line is a generic family of technologies, not one named protocol.
+- IEEE 1394 (×1): **to the Inbox** as IEEE 1394 (leak): IEEE 1394 (FireWire) serial bus standard.
+- USB (×1): **to the Inbox** as USB (npe): Universal Serial Bus, specified by the USB Implementers Forum.
+- Bluetooth (×1): **to the Inbox** as Bluetooth (npe): Wireless protocol specified by the Bluetooth SIG.
+- X.21 (×1): **to the Inbox** as X.21 (heisenbug): ITU-T X.21 circuit-switched digital interface recommendation.
+- Telephone network modems (×1): not an answer: A category of devices, not a named protocol.
+- IrDA physical layer (×1): not an answer: A layer of the IrDA stack, not a separate named protocol.
+- USB physical layer (×1): not an answer: A layer of USB, not a separate named protocol.
+- EIA RS-232 (×1): **to the Inbox** as EIA RS-232 (npe): The formal name of the RS-232 serial standard.
+- Varieties of 802.11 Wi-Fi physical layers (×1): not an answer: A set of PHY variants, not one named protocol.
+- ISDN (×1): **to the Inbox** as ISDN (leak): Integrated Services Digital Network, a named ITU-T network standard.
+- ITU Recommendations (×1): not an answer: A publication series of standards, not a protocol.
+- IEEE 1394 interfaces (×1): the model's name 'IEEE 1394' is **in the Inbox only: still rejected in play**: Refers to the IEEE 1394 (FireWire) standard, same as the earlier guess.
+- TransferJet (×1): **to the Inbox** as TransferJet (race): Sony's short-range NFC-style high-speed transfer protocol, documented in its published specification and ECMA standardisation.
+- Etherloop (×1): **to the Inbox** as Etherloop (heisenbug): Elastic Networks' historic Ethernet-over-DSL transmission technology, documented in its patents and technical literature.
+- ARINC 818 Avionics Digital Video Bus (×1): **to the Inbox** as ARINC 818 (heisenbug): A named avionics digital video bus standard published by ARINC/SAE.
+- G.hn / G.9960 physical layer (×1): **to the Inbox** as G.hn (G.9960) (race): ITU-T G.9960 is the G.hn home networking standard, and this guess names its physical layer.
+- Mobile Industry Processor Interface physical layer (×1): not an answer: Too generic to name a specific protocol, and MIPI is a device-interface standard rather than a network protocol.
+- X.25 (×1): **to the Inbox** as X.25 (npe): ITU-T packet-switching network protocol standard.
+- ARCnet Attached Resource Computer NETwork (×1): the model's name 'ARCnet' is already in the bank: Datapoint's 1977 token-passing LAN, a documented historic protocol.
+- ARP Address Resolution Protocol (×1): the model's name 'ARP' is already in the bank: Address Resolution Protocol, specified in RFC 826.
+- ATM Asynchronous Transfer Mode (×1): the model's name 'ATM' is already in the bank: Asynchronous Transfer Mode, a standardised ITU-T cell-switching protocol.
+- CHAP Challenge Handshake Authentication Protocol (×1): **to the Inbox** as CHAP (leak): Challenge Handshake Authentication Protocol, specified in RFC 1994.
+- CDP Cisco Discovery Protocol (×1): the model's name 'CDP' is already in the bank: Cisco's proprietary layer-2 discovery protocol, documented by Cisco.
+- DCAP Data Link Switching Client Access Protocol (×1): **to the Inbox** as DCAP (heisenbug): Data Link Switching Client Access Protocol, specified in RFC 2114.
+- Distributed Multi-Link Trunking (×1): not an answer: A vendor link-aggregation feature rather than a clearly named communication protocol, and I am unsure of its standing.
+- Distributed Split Multi-Link Trunking (×1): not an answer: A vendor link-aggregation feature rather than a clearly named communication protocol, and I am unsure of its standing.
+- DTP Dynamic Trunking Protocol (×1): the model's name 'DTP' is already in the bank: Cisco's proprietary protocol for negotiating VLAN trunks.
+- Econet (×1): **to the Inbox** as Econet (leak): Acorn's historic low-cost LAN protocol for BBC Micro and Archimedes machines.
+- FDDI Fiber Distributed Data Interface (×1): the model's name 'FDDI' is already in the bank: Fiber Distributed Data Interface, an ANSI X3T9.5 token-ring network standard.
+- HDLC High-Level Data Link Control (×1): the model's name 'HDLC' is **in the Inbox only: still rejected in play**: High-Level Data Link Control, standardised as ISO/IEC 13239.
+- IEEE 802.11 WiFi (×1): **to the Inbox** as IEEE 802.11 (Wi-Fi) (off-by-one): The IEEE 802.11 wireless LAN standard, branded Wi-Fi.
+- IEEE 802.16 WiMAX (×1): **to the Inbox** as IEEE 802.16 (WiMAX) (leak): The IEEE 802.16 wireless metropolitan-area standard, marketed as WiMAX.
+- LACP Link Aggregation Control Protocol (×1): **to the Inbox** as LACP (npe): Link Aggregation Control Protocol, specified in IEEE 802.1AX.
+- LattisNet (×1): **to the Inbox** as LattisNet (heisenbug): SynOptics' historic 10BASE-T twisted-pair network system, documented in its product literature.
+- LocalTalk (×1): **to the Inbox** as LocalTalk (npe): Apple's built-in AppleTalk physical and data-link layer, documented by Apple.
+- L2F Layer 2 Forwarding Protocol (×1): **to the Inbox** as L2F (race): Cisco's Layer 2 Forwarding Protocol, documented in RFC 2341.
+- L2TP Layer 2 Tunneling Protocol (×1): the model's name 'L2TP' is **in the Inbox only: still rejected in play**: Layer 2 Tunneling Protocol, specified in RFC 2661.
+- LLDP Link Layer Discovery Protocol (×1): **to the Inbox** as LLDP (npe): IEEE 802.1AB link-layer discovery protocol, widely known among network engineers.
+- MAC Media Access Control (×1): not an answer: MAC is a sublayer and addressing scheme within the data link layer, not a named communication protocol.
+- Q.710 Simplified Message Transfer Part (×1): **to the Inbox** as Simplified Message Transfer Part (Q.710) (leak): ITU-T Q.710 defines the SS7 simplified message transfer part, a real telecom signalling protocol.
+- Multi-link trunking Protocol (×1): not an answer: Generic term for a vendor feature, not a specifically named protocol I can confirm.
+- NDP Neighbor Discovery Protocol (×1): **to the Inbox** as NDP (npe): IPv6 Neighbor Discovery Protocol, defined in RFC 4861.
+- PAgP (×1): **to the Inbox** as PAgP (leak): Cisco's Port Aggregation Protocol for EtherChannel link bundling.
+- PPP Point-to-Point Protocol (×1): the model's name 'PPP' is **in the Inbox only: still rejected in play**: Point-to-Point Protocol defined in RFC 1661.
+- PPTP Point-to-Point Tunneling Protocol (×1): the model's name 'PPTP' is **in the Inbox only: still rejected in play**: Point-to-Point Tunneling Protocol defined in RFC 2637.
+- PAP Password Authentication Protocol (×1): **to the Inbox** as PAP (leak): Password Authentication Protocol for PPP, defined in RFC 1334.
+- RPR IEEE 802.17 Resilient Packet Ring (×1): **to the Inbox** as RPR (leak): IEEE 802.17 Resilient Packet Ring, a standardized ring-network protocol.
+- SLIP Serial Line Internet Protocol (×1): the model's name 'SLIP' is **in the Inbox only: still rejected in play**: Serial Line Internet Protocol, a historic protocol documented in RFC 1055.
+- StarLAN (×1): not an answer: A LAN technology and product line (IEEE 802.3 1BASE5), not a communication protocol.
+- STP Spanning Tree Protocol (×1): **to the Inbox** as STP (npe): Spanning Tree Protocol standardized as IEEE 802.1D.
+- Split multi-link trunking Protocol (×1): **to the Inbox** as Split Multi-Link Trunking (SMLT) (heisenbug): Nortel's documented Split MLT protocol for redundant link aggregation.
+- VTP VLAN Trunking Protocol (×1): **to the Inbox** as VTP (leak): Cisco's proprietary VLAN Trunking Protocol.
+- VLAN Virtual Local Area Network (×1): not an answer: A network segmentation concept (IEEE 802.1Q), not a named communication protocol.
+- SPB Shortest Path Bridging (×1): **to the Inbox** as SPB (leak): Shortest Path Bridging, standardized as IEEE 802.1aq.
+- MTP Message Transfer Part (×1): **to the Inbox** as MTP (leak): SS7 Message Transfer Part, specified in ITU-T Q.701 to Q.707.
+- NSP Network Service Part (×1): **to the Inbox** as NSP (heisenbug): SS7 Network Service Part, a documented ITU signalling protocol layer.
+- TRILL (×1): **to the Inbox** as TRILL (leak): Transparent Interconnection of Lots of Links, defined in RFC 5556 and RFC 6325.
+- MPLS Multiprotocol Label Switching (×1): **to the Inbox** as MPLS (npe): Multiprotocol Label Switching, defined in RFC 3031.
+- PPPoE Point-to-Point Protocol over Ethernet (×1): **to the Inbox** as PPPoE (leak): PPP over Ethernet, defined in RFC 2516.
+- TIPC Transparent Inter-process Communication (×1): **to the Inbox** as TIPC (heisenbug): Transparent Inter-Process Communication protocol, documented and implemented in the Linux kernel.
+- CLNP Connectionless Networking Protocol (×1): the model's name 'CLNP' is already in the bank: Connectionless Network Protocol, the ISO 8473 OSI network-layer protocol.
+- IPX Internetwork Packet Exchange (×1): the model's name 'IPX' is **in the Inbox only: still rejected in play**: Novell's Internetwork Packet Exchange protocol, a historic network protocol.
+- NAT Network Address Translation (×1): not an answer: NAT is a address-translation technique, not a communication protocol.
+- Routed-SMLT (×1): not an answer: It is a vendor-specific link aggregation feature, not a named protocol.
+- SCCP Signalling Connection Control Part (×1): **to the Inbox** as SCCP (race): SCCP is an SS7 protocol specified by ITU-T in Q.711 to Q.714.
+- HSRP Hot Standby Router protocol (×1): the model's name 'HSRP' is already in the bank: HSRP is a Cisco router redundancy protocol documented in RFC 2281.
+- VRRP Virtual Router Redundancy Protocol (×1): **to the Inbox** as VRRP (race): VRRP is a router redundancy protocol specified in RFC 5798.
+- IP Internet Protocol (×1): the model's name 'IP' is already in the bank: IP is the core internet protocol specified in RFC 791.
+- ICMP Internet Control Message Protocol (×1): the model's name 'ICMP' is already in the bank: ICMP is a control protocol specified in RFC 792.
+- RIP Routing Information Protocol (×1): **to the Inbox** as RIP (npe): RIP is a routing protocol specified in RFC 2453.
+- OSPF Open Shortest Path First (×1): the model's name 'OSPF' is already in the bank: OSPF is a routing protocol specified in RFC 2328.
+- WireGuard WireGuard (×1): **to the Inbox** as WireGuard (leak): WireGuard is a named VPN protocol documented in its published paper and specification.
+- DECnet (×1): **to the Inbox** as DECnet (race): DECnet is a documented historic network protocol suite from Digital Equipment Corporation.
+- IPX/SPX (×1): **to the Inbox** as IPX/SPX (npe): IPX/SPX is a documented Novell network protocol pair.
+- Internet Protocol Suite (×1): **to the Inbox** as Internet Protocol Suite (leak): The Internet Protocol Suite (TCP/IP) is a named protocol family specified in RFCs.
+- Xerox Network Systems (×1): **to the Inbox** as Xerox Network Systems (XNS) (race): XNS is a documented historic protocol suite developed by Xerox.
+- AEP AppleTalk Echo Protocol (×1): **to the Inbox** as AEP (race): AEP is a documented AppleTalk protocol used for echo testing.
+- AH Authentication Header over IP or IPSec (×1): **to the Inbox** as AH (leak): AH is the IPsec Authentication Header protocol specified in RFC 4302.
+- DCCP Datagram Congestion Control Protocol (×1): the model's name 'DCCP' is already in the bank: DCCP is a transport protocol specified in RFC 4340.
+- FCP Fibre Channel Protocol (×1): the model's name 'FCP' is already in the bank: FCP is the Fibre Channel SCSI protocol defined in ANSI/INCITS standards.
+- IL Originally developed as transport layer for 9P (×1): **to the Inbox** as IL (heisenbug): IL is a documented datagram transport protocol developed for Plan 9 and Inferno.
+- iSCSI Internet Small Computer System Interface (×1): **to the Inbox** as iSCSI (leak): iSCSI is a storage networking protocol specified in RFC 7143.
+- NBF NetBIOS Frames protocol (×1): **to the Inbox** as NBF (race): NBF is a documented Microsoft NetBIOS transport protocol.
+- NBP Name Binding Protocol {for AppleTalk} (×1): **to the Inbox** as NBP (race): NBP is the documented AppleTalk Name Binding Protocol.
+- SCTP Stream Control Transmission Protocol (×1): the model's name 'SCTP' is already in the bank: SCTP is a transport protocol specified in RFC 4960.
+- Sinec H1 for telecontrol (×1): **to the Inbox** as SINEC H1 (heisenbug): SINEC H1 is a documented Siemens network protocol for industrial telecontrol.
+- TUP (×1): **to the Inbox** as TUP (race): TUP is the Telephone User Part of SS7, specified by ITU-T in Q.721 to Q.725.
+- SPX Sequenced Packet Exchange (×1): the model's name 'SPX' is **in the Inbox only: still rejected in play**: Novell NetWare's SPX transport protocol, built on IPX, is a documented historic protocol.
+- TCP Transmission Control Protocol (×1): the model's name 'TCP' is already in the bank: Defined in RFC 793 and one of the most widely known network protocols.
+- UDP User Datagram Protocol (×1): the model's name 'UDP' is already in the bank: Defined in RFC 768 and one of the most widely known network protocols.
+- VXLAN Virtual eXtensible LAN (×1): **to the Inbox** as VXLAN (leak): Network virtualization encapsulation protocol specified in RFC 7348.
+- ADSP AppleTalk Data Stream Protocol (×1): **to the Inbox** as ADSP (race): Documented AppleTalk transport protocol for full-duplex data streams.
+- ASP AppleTalk Session Protocol (×1): **to the Inbox** as ASP (race): Documented AppleTalk session-layer protocol.
+- iSNS (×1): **to the Inbox** as iSNS (leak): Internet Storage Name Service, specified in RFC 4171.
+- NetBEUI (×1): **to the Inbox** as NetBEUI (npe): NetBIOS Extended User Interface, a historic IBM and Microsoft network protocol.
+- NCP NetWare Core Protocol (×1): **to the Inbox** as NCP (leak): Novell NetWare's core file and print service protocol.
+- PAP Printer Access Protocol (×1): the model's name 'PAP' is **in the Inbox only: still rejected in play**: Documented AppleTalk protocol for printer access.
+- RPC Remote Procedure Call (×1): **to the Inbox** as RPC (npe): Remote Procedure Call protocols such as ONC RPC (RFC 5531) are well documented standards.
+- RTCP RTP Control Protocol (×1): **to the Inbox** as RTCP (leak): Companion control protocol to RTP, specified in RFC 3550.
+- SMB Server Message Block (×1): the model's name 'SMB' is already in the bank: Microsoft's file and printer sharing network protocol, documented in MS-SMB specifications.
+- SMPP Short Message Peer-to-Peer (×1): the model's name 'SMPP' is **in the Inbox only: still rejected in play**: Industry protocol for exchanging SMS messages with SMSCs, published by the SMS Forum.
+- ZIP Zone Information Protocol {For AppleTalk} (×1): **to the Inbox** as ZIP (race): Documented AppleTalk protocol for mapping AppleTalk network numbers to zone names.
+- TLS Transport Layer Security [ citation needed ] (×1): the model's name 'TLS' is already in the bank: Transport Layer Security, specified in RFC 8446.
+- SSL Secure Socket Tunneling [ citation needed ] (×1): **to the Inbox** as SSL (npe): Real protocol (Secure Sockets Layer), though the expansion given is wrong.
+- AFP Apple Filing Protocol [ citation needed ] (×1): the model's name 'AFP' is already in the bank: Apple's network file-sharing protocol, documented by Apple.
+- Lightweight Presentation Protocol (×1): **to the Inbox** as LPP (heisenbug): Presentation-layer protocol defined over TCP/IP in RFC 1085.
+- NetWare Core Protocol (×1): **to the Inbox** as NetWare Core Protocol (leak): Same as NCP, Novell's NetWare core protocol.
+- Network Data Representation (×1): not an answer: It is a data encoding format used by DCE RPC, not a communication protocol.
+- eXternal Data Representation (×1): not an answer: It is a data encoding standard (XDR, RFC 4506), not a communication protocol.
+- X.25 Packet Assembler/Disassembler Protocol (×1): **to the Inbox** as X.25 PAD (leak): ITU-T packet assembler/disassembler protocol specified in X.3, X.28 and X.29.
+- SOAP Simple Object Access Protocol (×1): **to the Inbox** as SOAP (npe): W3C standard protocol for structured messaging between web services.
+- TCAP Transaction Capabilities Application Part (×1): **to the Inbox** as TCAP (leak): SS7 application-layer protocol specified by ITU-T in Q.771 to Q.775.
+
+## non-cryptographic-hash-function · Name a non-cryptographic hash function
+
+- Name (×1): not an answer: A generic word for an identifier, not a hash function.
+- cksum (×1): **to the Inbox** as cksum (leak): The Unix cksum utility is a named CRC-32-based checksum that maps arbitrary bytes to a fixed 32-bit value.
+- CRC-8 (×1): **to the Inbox** as CRC-8 (leak): CRC-8 is a named cyclic redundancy check that maps arbitrary bytes to an 8-bit value.
+- CRC-16 (×1): **to the Inbox** as CRC-16 (leak): CRC-16 is a named cyclic redundancy check that maps arbitrary bytes to a 16-bit value.
+- BSD checksum (×1): **to the Inbox** as BSD checksum (race): The BSD checksum is the named 16-bit rotating sum algorithm used by the Unix sum utility.
+- SYSV checksum (×1): **to the Inbox** as SYSV checksum (race): The SYSV checksum is the named System V sum algorithm that maps arbitrary bytes to a 16-bit value.
+- sum8 (×1): not an answer: This is a generic description of a byte-sum checksum, not a recognised named function.
+- sum24 (×1): not an answer: This is a generic description of a byte-sum checksum, not a recognised named function.
+- sum32 (×1): not an answer: This is a generic description of a byte-sum checksum, not a recognised named function.
+- fletcher-4 (×1): **to the Inbox** as Fletcher-4 (race): Fletcher-4 is a named variant of the Fletcher checksum family, used for example in ZFS.
+- fletcher-8 (×1): not an answer: I am unsure this is a standard named Fletcher variant.
+- xor8 (×1): not an answer: This is a generic description of an XOR checksum, not a recognised named function.
+- Luhn algorithm (×1): not an answer: The Luhn algorithm is a check-digit scheme for digit strings, not a hash function.
+- Damm algorithm (×1): not an answer: The Damm algorithm is a check-digit scheme for digit strings, not a hash function.
+- Fast-Hash [ 3 ] (×1): the model's name 'Fast-Hash' is already in the bank: Fast-Hash is a named non-cryptographic hash function by Zilong Tan that takes arbitrary byte input.
+- CityHash [ 4 ] (×1): the model's name 'CityHash' is already in the bank: CityHash is a named non-cryptographic hash function published by Google.
+- FarmHash [ 5 ] (×1): the model's name 'FarmHash' is already in the bank: FarmHash is a named non-cryptographic hash function published by Google.
+- MetroHash [ 6 ] (×1): the model's name 'MetroHash' is already in the bank: MetroHash is a named non-cryptographic hash function by Jan Stephan Ross Bein.
+- xxHash [ 8 ] (×1): the model's name 'xxHash' is already in the bank: xxHash is a well-known named non-cryptographic hash function by Yann Collet.
+- GxHash [ 10 ] (×1): the model's name 'GxHash' is already in the bank: GxHash is a named SIMD-based non-cryptographic hash function.
+- pHash [ 11 ] (×1): not an answer: pHash is a perceptual image fingerprint that takes images rather than arbitrary byte input.
+- Falkhash [ 16 ] (×1): not an answer: I am unsure this is a real named hash function.
+- AquaHash [ 18 ] (×1): not an answer: I am unsure this is a real named hash function.
+- MeiHash [ 19 ] (×1): not an answer: I am unsure this is a real named hash function.
+- BLAKE3 (×1): **to the Inbox** as BLAKE3 (npe): BLAKE3 is a named hash function that maps arbitrary input to a fixed-size digest, and cryptographic hashes are accepted.
+- HMAC (×1): not an answer: A keyed MAC construction, not a plain hash of the input alone.
+- KMAC (×1): not an answer: A keyed MAC built on Keccak, not a plain hash function.
+- MD6 (×1): **to the Inbox** as MD6 (race): A cryptographic hash designed by Rivest and submitted to the SHA-3 competition.
+- One-key MAC (×1): not an answer: A keyed message authentication code, not an unkeyed hash function.
+- PMAC (×1): not an answer: A parallel keyed MAC built on a block cipher, not a hash function.
+- Poly1305-AES (×1): not an answer: A keyed one-time authenticator (MAC), not a hash function.
+- UMAC (×1): not an answer: A keyed universal-hash-based MAC, not an unkeyed hash function.
+- BLAKE-256 (×1): **to the Inbox** as BLAKE-256 (leak): A cryptographic hash and SHA-3 finalist with a 256-bit digest.
+- BLAKE-512 (×1): **to the Inbox** as BLAKE-512 (race): The 512-bit variant of the BLAKE cryptographic hash family.
+- BLAKE2X (×1): **to the Inbox** as BLAKE2X (heisenbug): An extendable-output variant of BLAKE2 where the output length is fixed per call.
+- ECOH (×1): **to the Inbox** as ECOH (heisenbug): A cryptographic hash submitted to the SHA-3 competition.
+- FSB (×1): **to the Inbox** as FSB (heisenbug): Fast Syndrome-Based hash, a cryptographic SHA-3 candidate.
+- GOST (×1): **to the Inbox** as GOST (race): The GOST R 34.11-94 Russian standard cryptographic hash function.
+- Grøstl (×1): **to the Inbox** as Grøstl (heisenbug): A cryptographic hash and SHA-3 finalist by Gauss and colleagues.
+- HAS-160 (×1): **to the Inbox** as HAS-160 (heisenbug): A 160-bit Korean cryptographic hash function standard.
+- HAVAL (×1): **to the Inbox** as HAVAL (race): A variable-length-output cryptographic hash designed by Zheng, Pieprzyk and Seberry.
+- JH (×1): **to the Inbox** as JH (heisenbug): A cryptographic hash and SHA-3 finalist by Hongjun Wu.
+- MD2 (×1): **to the Inbox** as MD2 (leak): A Rivest cryptographic hash from 1989, now considered broken.
+- MD4 (×1): **to the Inbox** as MD4 (leak): A Rivest cryptographic hash from 1990, now considered broken.
+- RadioGatún (×1): **to the Inbox** as RadioGatún (heisenbug): A cryptographic hash designed by the Keccak team, with arbitrary-length output.
+- RIPEMD-320 (×1): **to the Inbox** as RIPEMD-320 (heisenbug): The 320-bit member of the RIPEMD hash family.
+- SHA-224 (×1): **to the Inbox** as SHA-224 (leak): A 224-bit truncated variant of the SHA-2 cryptographic hash family.
+- SHA-384 (×1): **to the Inbox** as SHA-384 (leak): A 384-bit truncated variant of the SHA-2 cryptographic hash family.
+- SHA-512 (×1): **to the Inbox** as SHA-512 (npe): A 512-bit cryptographic hash in the SHA-2 family.
+- Skein (×1): **to the Inbox** as Skein (race): A cryptographic hash designed by Ferguson, Schneier and others as a SHA-3 finalist.
+- Snefru (×1): **to the Inbox** as Snefru (heisenbug): Snefru is a named cryptographic hash function designed by Ralph Merkle in 1990.
+- Spectral Hash (×1): not an answer: Spectral hashing is a dimensionality-reduction method for similarity search, not a named byte-to-digest hash function.
+- Streebog (×1): **to the Inbox** as Streebog (heisenbug): Streebog is the Russian GOST R 34.11-2012 cryptographic hash function.
+- SWIFFT (×1): **to the Inbox** as SWIFFT (heisenbug): SWIFFT is a named lattice-based hash function from Lyubashevsky, Micciancio, Peikert and Rosen (2008).
+- Tiger (×1): **to the Inbox** as Tiger (race): Tiger is a named 192-bit cryptographic hash function designed by Anderson and Biham in 1996.
+- Whirlpool (×1): **to the Inbox** as Whirlpool (race): Whirlpool is a named 512-bit cryptographic hash function standardized by ISO/IEC 10118-3.
+- checksum (×1): not an answer: Checksum is a generic category of technique, not a single named function.
+- incomplete (×1): not an answer: Not a hash function or any named computing thing.
+- adding missing items (×1): not an answer: Not a hash function or any named computing thing.
+- Quasigroup (×1): not an answer: A quasigroup is an algebraic structure, not a named hash function.
+- operation (×1): not an answer: Generic word, not a named hash function.
+- Bernstein (×1): not an answer: A surname; the hash Bernstein devised is named djb2, not Bernstein.
+- xorshift (×1): not an answer: Xorshift is a family of pseudorandom number generators, not a hash function.
+- Merkle tree (×1): not an answer: A Merkle tree is a data structure built from hashes, not a hash function itself.
+- NLFSR (×1): not an answer: A nonlinear feedback shift register is a circuit/stream-cipher component, not a hash function.
+- PRF (×1): not an answer: A pseudorandom function is a cryptographic concept, not a named hash function.
+- LSH (×1): **to the Inbox** as LSH (heisenbug): LSH is the Korean KS X 3262 cryptographic hash function from KISA.
+- Training (×1): not an answer: Not a hash function or any named computing thing.
+- Certifications (×1): not an answer: Not a hash function or any named computing thing.
+- Integrations (×1): not an answer: Not a hash function or any named computing thing.
+- Team (×1): not an answer: Not a hash function or any named computing thing.
+- Startups (×1): not an answer: Not a hash function or any named computing thing.
+- Nonprofits (×1): not an answer: Not a hash function or any named computing thing.
+- Manufacturing (×1): not an answer: Not a hash function or any named computing thing.
+- Government (×1): not an answer: Not a hash function or any named computing thing.
+- Blog (×1): not an answer: A website section, not a hash function.
+- Partners (×1): not an answer: A website page name, not a hash function.
+- Changelog (×1): not an answer: A release-notes document, not a hash function.
+- Pricing (×1): not an answer: A website page name, not a hash function.
+- smhasher (×1): not an answer: SMHasher is a test suite for hash functions, not a hash function itself.
+- Code (×1): not an answer: A generic word, not a hash function.
+- Actions (×1): not an answer: A GitHub feature name, not a hash function.
+- Projects (×1): not an answer: A GitHub feature name, not a hash function.
+- Insights (×1): not an answer: A GitHub feature name, not a hash function.
+- README (×1): not an answer: A documentation file, not a hash function.
+- Contributing (×1): not an answer: A documentation file name, not a hash function.
+- t1ha2_atonce (×1): **to the Inbox** as t1ha2_atonce (heisenbug): A named non-cryptographic 64-bit hash function from the t1ha library by Positive Technologies.
+- Spooky32 (×1): not an answer: Unsure whether a named 32-bit SpookyHash variant exists, so not counted.
+- fasthash32 (×1): **to the Inbox** as fasthash32 (race): A named non-cryptographic 32-bit hash function from the fasthash library by Zilong Tan.
+- MUM/mir (×1): **to the Inbox** as MUM/mir (heisenbug): Named non-cryptographic hash functions (MUM-hash and mir) by Vaclav Kvasnicka, built on 64-bit multiply-fold.
+- Terms (×1): not an answer: A legal page name, not a hash function.
+- Privacy (×1): not an answer: A legal page name, not a hash function.
+- Security (×1): not an answer: A generic word, not a hash function.
+- Status (×1): not an answer: A generic word, not a hash function.
+- Community (×1): not an answer: A website section, not a hash function.
+- Docs (×1): not an answer: A documentation section, not a hash function.
+- Contact (×1): not an answer: A website page name, not a hash function.
+- github (×1): not an answer: A code hosting platform, not a hash function.
+- doc (×1): not an answer: A generic word for a document, not a hash function.
+- sha2 (×1): **to the Inbox** as SHA-2 (off-by-one): A named family of hash functions mapping arbitrary input to fixed-size digests, accepted under the cryptographic-or-not rule.
+- appveyor.yml (×1): not an answer: A CI config filename, not a hash function.
+- cirrus.yml (×1): not an answer: A CI config filename, not a hash function.
+- gitignore (×1): not an answer: A Git config filename, not a hash function.
+- gitmodules (×1): not an answer: A Git config filename, not a hash function.
+- travis.yml (×1): not an answer: A CI config filename, not a hash function.
+- whitesource (×1): not an answer: A software-composition-analysis product name, not a hash function.
+- AvalancheTest.h (×1): not an answer: A test header filename, not a hash function.
+- Bitslice.cpp (×1): not an answer: A source filename, not a hash function name.
+- Bitvec.cpp (×1): not an answer: A source filename, not a hash function name.
+- Bitvec.h (×1): not an answer: A header filename, not a hash function name.
+- CMakeLists.txt (×1): not an answer: A CMake build file, not a hash function.
+- CONTRIBUTING.md (×1): not an answer: A documentation filename, not a hash function.
+- City.cpp (×1): not an answer: A source filename; the function is CityHash, not 'City'.
+- City.h (×1): not an answer: A header filename; the function is CityHash, not 'City'.
+- CityCrc.h (×1): not an answer: A header filename for CRC helpers, not a hash function name.
+- CityTest.cpp (×1): not an answer: A test source filename, not a hash function name.
+- FarmTest.cc (×1): not an answer: A test source filename, not a hash function name.
+- HashMapTest.cpp (×1): not an answer: A test source filename, not a hash function name.
+- HashMapTest.h (×1): not an answer: A test header filename, not a hash function name.
+- Hashes.cpp (×1): not an answer: A generic source filename, not a named hash function.
+- Hashes.h (×1): not an answer: A generic header filename, not a named hash function.
+- HighwayHash.cpp (×1): not an answer: A source filename; HighwayHash is a real function, but the guess names a file, so I'm unsure it counts.
+- KeysetTest.cpp (×1): not an answer: A test source filename, not a hash function name.
+- KeysetTest.h (×1): not an answer: A test header filename, not a hash function name.
+- MurmurHash1.cpp (×1): not an answer: A source filename; MurmurHash1 is a real function, but the guess names a file, so I'm unsure it counts.
+- MurmurHash1.h (×1): the model's name 'MurmurHash1' is already in the bank: Header for the original MurmurHash1 non-cryptographic hash by Austin Appleby.
+- MurmurHash2.cpp (×1): the model's name 'MurmurHash2' is already in the bank: Source for the widely used MurmurHash2 non-cryptographic hash by Austin Appleby.
+- MurmurHash2.h (×1): the model's name 'MurmurHash2' is already in the bank: Header for the widely used MurmurHash2 non-cryptographic hash by Austin Appleby.
+- MurmurHash3.cpp (×1): the model's name 'MurmurHash3' is already in the bank: Source for the MurmurHash3 non-cryptographic hash in the SMHasher suite.
+- MurmurHash3.h (×1): the model's name 'MurmurHash3' is already in the bank: Header for the MurmurHash3 non-cryptographic hash in the SMHasher suite.
+- PMurHash.c (×1): the model's name 'PMurHash' is already in the bank: Portable MurmurHash implementation by Shane Day, a named non-cryptographic hash.
+- PMurHash.h (×1): the model's name 'PMurHash' is already in the bank: Header for the PMurHash portable MurmurHash implementation.
+- Platform.cpp (×1): not an answer: SMHasher platform-support file, not a hash function.
+- Platform.h (×1): not an answer: SMHasher platform-support header, not a hash function.
+- README.md (×1): not an answer: Documentation file, not a hash function.
+- Random.cpp (×1): not an answer: SMHasher random-number helper, not a hash function.
+- Random.h (×1): not an answer: SMHasher random-number helper header, not a hash function.
+- SpeedTest.cpp (×1): not an answer: Benchmark harness, not a hash function.
+- SpeedTest.h (×1): not an answer: Benchmark harness header, not a hash function.
+- Spooky.cpp (×1): the model's name 'SpookyHash' is already in the bank: Source for SpookyHash, a non-cryptographic hash by Bob Jenkins.
+- Spooky.h (×1): the model's name 'SpookyHash' is already in the bank: Header for SpookyHash, a non-cryptographic hash by Bob Jenkins.
+- SpookyTest.cpp (×1): not an answer: Test file for SpookyHash, not a hash function itself.
+- Stats.cpp (×1): not an answer: SMHasher statistics helper, not a hash function.
+- Stats.h (×1): not an answer: SMHasher statistics helper header, not a hash function.
+- Types.cpp (×1): not an answer: Type definitions file, not a hash function.
+- Types.h (×1): not an answer: Type definitions header, not a hash function.
+- beamsplitter.h (×1): not an answer: Not confidently identified as a named hash function.
+- blake2b.c (×1): the model's name 'BLAKE2b' is already in the bank: Source for BLAKE2b, a named cryptographic hash, which the prompt accepts.
+- blake2s.c (×1): the model's name 'BLAKE2s' is already in the bank: Source for BLAKE2s, a named cryptographic hash, which the prompt accepts.
+- build-msys2.bat (×1): not an answer: Build script, not a hash function.
+
+## operating-system · Name an operating system
+
+- AmigaOS AmigaOS 1.0-3.9 (×1): the model's name 'AmigaOS' is already in the bank: AmigaOS is a real Commodore Amiga operating system, and versions 1.0 to 3.9 are real releases.
+- CP/M 2.2 (×1): the model's name 'CP/M' is already in the bank: CP/M is a real 1970s operating system from Digital Research, and version 2.2 is a real release.
+- Apple II Apple DOS (×1): the model's name 'Apple DOS' is already in the bank: Apple DOS is a real disk operating system for the Apple II.
+- Apple III Apple SOS (×1): the model's name 'Apple SOS' is already in the bank: Apple SOS is a real operating system for the Apple III.
+- Apple Lisa (×1): not an answer: Apple Lisa is a computer model, not an operating system name as typed.
+- Mac Classic Mac OS (×1): the model's name 'Mac OS' is already in the bank: Mac OS is the real classic Macintosh operating system from Apple.
+- Pink (×1): **to the Inbox** as Pink (heisenbug): Pink was a real early-1990s Apple-led operating system project.
+- Apple Network Server IBM AIX (×1): the model's name 'AIX' is already in the bank: AIX is a real IBM Unix operating system.
+- Apple MessagePad Newton OS (×1): the model's name 'Newton OS' is already in the bank: Newton OS is the real operating system for Apple's Newton MessagePad devices.
+- iPhone and iPod Touch iOS (×1): the model's name 'iOS' is already in the bank: iOS is Apple's well-known mobile operating system for iPhone and iPod Touch.
+- Apple Watch watchOS (×1): the model's name 'watchOS' is already in the bank: watchOS is Apple's real operating system for the Apple Watch.
+- Apple TV tvOS (×1): the model's name 'tvOS' is already in the bank: tvOS is Apple's real operating system for the Apple TV.
+- Embedded operating systems bridgeOS (×1): the model's name 'bridgeOS' is already in the bank: bridgeOS is a real embedded operating system that runs on Apple's T2 and later chips.
+- Apple Vision Pro visionOS (×1): the model's name 'visionOS' is already in the bank: visionOS is Apple's real operating system for the Apple Vision Pro.
+- Embedded operating systems A/ROSE (×1): the model's name 'A/ROSE' is already in the bank: A/ROSE is a real Apple embedded real-time operating system.
+- BeOS BeIA (×1): the model's name 'BeOS' is already in the bank: BeOS is a real operating system from Be Inc., and BeIA was a real BeOS-based variant.
+- UNIX Time-Sharing System v2 (×1): **to the Inbox** as UNIX Time-Sharing System v2 (race): Version 2 of the UNIX Time-Sharing System is a real historical Bell Labs release.
+- UNIX Time-Sharing System v3 (×1): **to the Inbox** as UNIX Time-Sharing System v3 (race): Version 3 of the UNIX Time-Sharing System is a real historical Bell Labs release.
+- UNIX Time-Sharing System v4 (×1): **to the Inbox** as UNIX Time-Sharing System v4 (race): Version 4 of the UNIX Time-Sharing System is a real historical Bell Labs release.
+- UNIX Time-Sharing System v5 (×1): **to the Inbox** as UNIX Time-Sharing System v5 (leak): Version 5 of the UNIX Time-Sharing System is a real historical Bell Labs release.
+- UNIX Time-Sharing System v6 MINI-UNIX (×1): the model's name 'UNIX Time-Sharing System v6' is already in the bank: Version 6 of the UNIX Time-Sharing System is a real release, and Mini-Unix was a real variant of it.
+- PWB/UNIX USG CB Unix (×1): the model's name 'PWB/UNIX' is already in the bank: PWB/UNIX (Programmer's Workbench UNIX) is a real Bell Labs UNIX variant, and CB Unix was a real Columbus-area variant.
+- Unix System IV (×1): not an answer: I am not sure a release named UNIX System IV was ever a real named operating system, so I cannot confirm it.
+- UNIX Time-Sharing System v8 (×1): **to the Inbox** as UNIX Time-Sharing System v8 (race): Version 8 of the UNIX Time-Sharing System is a real Bell Labs Research UNIX release.
+- SCOPE (×1): **to the Inbox** as SCOPE (leak): SCOPE was a real CDC operating system (Supervisory Control Of Program Execution).
+- CP/M Plus with BDOS 3.0 (×1): the model's name 'CP/M Plus' is already in the bank: Digital Research's CP/M 3.0 release, with BDOS 3.0 as its kernel.
+- CP/M-68K CP/M for Motorola 68000 (×1): the model's name 'CP/M-68K' is already in the bank: Digital Research's CP/M port for the Motorola 68000.
+- CP/M-8000 CP/M for Zilog Z8000 (×1): the model's name 'CP/M-8000' is already in the bank: Digital Research's CP/M variant for the Zilog Z8000.
+- CP/M-86 CP/M for Intel 8088 / 8086 CP/M-86 Plus (×1): the model's name 'CP/M-86' is already in the bank: Digital Research's 16-bit CP/M for the Intel 8086/8088.
+- MP/M Multi-user version of CP/M-80 MP/M II (×1): **to the Inbox** as MP/M II (race): Digital Research's multi-user CP/M-derived operating system.
+- FlexOS 68K (×1): the model's name 'FlexOS' is already in the bank: Digital Research's FlexOS, including a 68000 variant.
+- Novell "Star Trek" (×1): not an answer: Unsure of any Novell operating system with this name.
+- Caldera OpenDOS 7.01 (×1): the model's name 'OpenDOS' is already in the bank: Caldera's 1997 release of the DR-DOS 7 codebase as OpenDOS 7.01.
+- Caldera DR-DOS 7.02 and higher (×1): the model's name 'DR-DOS' is already in the bank: Caldera's DR-DOS, a DOS-compatible operating system.
+- Batch-11/DOS-11 (×1): **to the Inbox** as DOS/BATCH-11 (race): DEC's batch operating system for the PDP-11.
+- μ-velOSity (×1): not an answer: Unsure whether this is a real operating system.
+- CP-6 (×1): **to the Inbox** as CP-6 (heisenbug): Honeywell's CP-6 operating system for its mainframes.
+- 7040/7044 Operating System (×1): the model's name 'IBSYS' is already in the bank: IBM's monitor system, IBSYS, which ran on the 7040 and 7044.
+- M65MP (×1): not an answer: Unsure of any operating system with this name.
+- MVS/370 refers to OS/VS2 MVS (×1): the model's name 'MVS' is already in the bank: IBM's Multiple Virtual Storage, also called OS/VS2 MVS.
+- CP-67 /CMS (×1): **to the Inbox** as CP-67/CMS (race): IBM's CP-67 control program with the CMS single-user system.
+- Linux on IBM Z (×1): **to the Inbox** as Linux on IBM Z (race): Linux running on IBM Z mainframes.
+- TSS/370 PRPQ (×1): the model's name 'TSS/370' is already in the bank: IBM's TSS/370 time-sharing system, released as a PRPQ.
+- IBM DOS 4.x (×1): the model's name 'PC DOS' is already in the bank: IBM's PC DOS 4.x, the DOS 4.0 release line.
+- PC DOS 6.1 (×1): the model's name 'PC DOS' is already in the bank: IBM's PC DOS 6.1 release.
+- OS/2 2.x (×1): the model's name 'OS/2' is already in the bank: IBM and Microsoft's OS/2, in its 2.x releases.
+- OS/2 Warp 3 (×1): the model's name 'OS/2 Warp' is already in the bank: IBM's OS/2 Warp 3, a version of OS/2.
+- IBM Series/1 EDX (×1): the model's name 'EDX' is already in the bank: The Event Driven Executive, IBM's operating system for the Series/1.
+- RPS (×1): not an answer: Unsure of any operating system with this name.
+- CPS (×1): not an answer: Unsure of any operating system with this name.
+- IBM 1130 DMS (×1): **to the Inbox** as IBM 1130 DMS (heisenbug): Disk Monitor System, the operating system for the IBM 1130 minicomputer.
+- IBM System/3 DMS (×1): **to the Inbox** as IBM System/3 DMS (heisenbug): Disk Monitor System, the operating system for the IBM System/3.
+- IBM System/34 (×1): not an answer: A hardware system, not an operating system.
+- IBM System/38 CPF (×1): **to the Inbox** as IBM System/38 CPF (leak): Control Program Facility, the operating system of the IBM System/38.
+- J and MultiJob (×1): not an answer: Unsure these are real operating systems.
+- Windows Embedded Compact 2013 (×1): **to the Inbox** as Windows Embedded Compact 2013 (leak): Microsoft's real-time embedded OS, the successor line to Windows CE.
+- Xbox system software Xbox (×1): the model's name 'Xbox system software' is already in the bank: The operating system of the original Xbox console, with a repeated word in the guess.
+- Xbox Series X/S system software (×1): **to the Inbox** as Xbox Series X/S system software (leak): The operating system of the Xbox Series X and S consoles.
+- MontaVista Mobilinux (×1): **to the Inbox** as MontaVista Mobilinux (heisenbug): A real embedded Linux distribution from MontaVista.
+- VRX (×1): not an answer: Unsure this is a real operating system.
+- Novell "Corsair" Novell "Exposé" (×1): not an answer: Garbled; Exposé is a macOS feature, not an operating system.
+- One UI (×1): not an answer: Samsung's Android skin, not an operating system.
+- Berkeley Timesharing System for the SDS 940 (×1): the model's name 'Berkeley Timesharing System' is already in the bank: The time-sharing operating system developed at UC Berkeley for the SDS 940.
+- Universal Time-Sharing System CP-V (×1): not an answer: Conflates Amdahl's Universal Time-Sharing System with the separate CP-V.
+- GORDO from UCLA [ 18 ] (×1): the model's name 'GORDO' is already in the bank: An early operating system developed at UCLA; the citation marker is extraneous.
+- SCO OpenServer 5 (×1): the model's name 'SCO OpenServer' is already in the bank: A real Unix-based operating system from SCO, version 5.
+- UnixWare UnixWare 2.x (×1): the model's name 'UnixWare' is already in the bank: A real Unix operating system from Novell and SCO.
+- TRON (×1): **to the Inbox** as TRON (leak): The TRON project's real-time operating system architecture from Japan.
+- EXEC II (×1): **to the Inbox** as EXEC II (race): The batch operating system for Univac 1100-series computers.
+- OS/4 for 9000 series (×1): the model's name 'OS/4' is already in the bank: A real operating system for Hitachi's 9000 series computers.
+- PERQ Operating System (×1): **to the Inbox** as PERQ Operating System (race): The operating system for the PERQ workstation.
+- SODA (×1): not an answer: Unsure this is a real operating system.
+- ChorusOS from INRIA (×1): the model's name 'ChorusOS' is already in the bank: A real microkernel operating system developed at INRIA.
+- DNIX from DIAB (×1): the model's name 'DNIX' is already in the bank: A real Unix-derived operating system from DIAB Data.
+- IRIX from SGI (×1): the model's name 'IRIX' is already in the bank: A real Unix operating system from Silicon Graphics.
+- PNX (×1): not an answer: Not a recognizable operating system; I can't confirm it as a named OS.
+- Google Fuchsia (×1): **to the Inbox** as Google Fuchsia (leak): Google's Zircon-kernel OS, a real modern operating system.
+- Research Unix [ 36 ] [ 37 ] (×1): the model's name 'Research Unix' is already in the bank: Bell Labs' research edition of Unix, a real historical OS (citation markers stripped).
+- Sprite from U.C Berkeley (×1): the model's name 'Sprite' is already in the bank: A real experimental distributed OS developed at UC Berkeley.
+- Accent (×1): **to the Inbox** as Accent (race): A real research OS from Carnegie Mellon, precursor to Mach.
+- Croquet (×1): **to the Inbox** as Croquet OS (heisenbug): A real Smalltalk-based collaborative OS-style environment from the Croquet project.
+- V (×1): **to the Inbox** as V (heisenbug): A real research distributed kernel/OS from Stanford by David Cheriton.
+- Novell DR DOS "StarTrek" (×1): not an answer: Novell DR DOS is real, but the "StarTrek" qualifier isn't a recognized named variant I can verify.
+- OEM DR-DOS 7.06 (×1): **to the Inbox** as DR-DOS 7.06 (race): A real OEM release of Digital Research's DR-DOS.
+- OEM DR-DOS 7.07 (×1): **to the Inbox** as DR-DOS 7.07 (race): A real OEM release of Digital Research's DR-DOS.
+- Cambridge Ring (×1): not an answer: The Cambridge Ring is a network technology, not an operating system.
+- BS1000 by Siemens (×1): the model's name 'BS1000' is already in the bank: A real Siemens mainframe operating system, predecessor to BS2000.
+- MERLIN for the Corvus Concept (×1): **to the Inbox** as MERLIN (heisenbug): A real operating system used on the Corvus Concept workstation.
+- OS-IV by Fujitsu (×1): the model's name 'OS-IV' is already in the bank: A real Fujitsu mainframe operating system.
+- Pick (×1): **to the Inbox** as Pick (leak): The Pick operating system, a real multi-value database OS.
+- VM2000 by Siemens (×1): the model's name 'VM2000' is already in the bank: A real Siemens mainframe operating system.
+- SerpaeOS (×1): **to the Inbox** as Serpent OS (heisenbug): A misspelling of the real Linux distribution Serpent OS.
+- ToaruOS PonyOS (×1): the model's name 'ToaruOS' is already in the bank: ToaruOS is a real hobby operating system; the extra "PonyOS" word is unverified.
+- See also List of custom Android distributions (×1): not an answer: This is a Wikipedia list-page fragment, not an operating system.
+- Firefox OS KaiOS (×1): the model's name 'Firefox OS' is already in the bank: Firefox OS is a real Mozilla mobile OS; KaiOS is its real successor-lineage fork.
+- Newton OS on Apple MessagePad (×1): the model's name 'Newton OS' is already in the bank: A real Apple operating system for the MessagePad line.
+- Palm OS from Palm (×1): the model's name 'Palm OS' is already in the bank: A real mobile operating system from Palm.
+- PEN/GEOS on HP OmniGo 100 and 120 (×1): the model's name 'PEN/GEOS' is already in the bank: A real pen-computing variant of Geoworks' GEOS operating system.
+- Symbian OS EPOC (×1): the model's name 'Symbian OS' is already in the bank: A real mobile OS; EPOC was its earlier name.
+- Windows Mobile from Microsoft (×1): the model's name 'Windows Mobile' is already in the bank: A real mobile operating system from Microsoft.
+- Windows Phone 7 from Microsoft (×1): the model's name 'Windows Phone 7' is already in the bank: Microsoft's 2010 mobile OS, a real historical release.
+- Windows Phone based on Windows NT Windows Phone 8 (×1): the model's name 'Windows Phone 8' is already in the bank: Microsoft's 2012 mobile OS, built on the Windows NT kernel.
+- iOS watchOS (×1): not an answer: Names two operating systems in one guess rather than a single one.
+- iriver clix OS (×1): not an answer: Unsure whether this is a real, documented OS for the iriver clix player.
+- Symbian platform (×1): the model's name 'Symbian OS' is already in the bank: Nokia-era smartphone OS, well known to trivia players.
+- LCOS (×1): **to the Inbox** as LCOS (heisenbug): LANCOM Systems' router operating system.
+- Linux IPFire (×1): the model's name 'IPFire' is already in the bank: A Linux-based firewall and router distribution.
+- OpenWrt DD-WRT (×1): not an answer: Names two router firmwares in one guess rather than a single one.
+- HarmonyOS OpenHarmony (×1): not an answer: Names two operating systems in one guess rather than a single one.
+- EulerOS openEuler (×1): not an answer: Names two Linux-based systems in one guess rather than a single one.
+- List of wireless router firmware projects (×1): not an answer: A Wikipedia list article, not an operating system.
+- CoRTOS "World's simplest embedded RTOS" [ 51 ] (×1): not an answer: Unsure this is a real, named RTOS.
+- Nucleus RTOS [ 52 ] (×1): the model's name 'Nucleus RTOS' is already in the bank: A commercial real-time operating system from Mentor/Siemens.
+- OpenEmbedded (×1): not an answer: A build framework for embedded Linux, not an operating system.
+- Wind River VxWorks RTOS. [ 22 ] (×1): the model's name 'VxWorks' is already in the bank: Wind River's widely used real-time operating system.
+- Wombat (×1): not an answer: Unsure this is a real, named operating system.
+- KeyKOS nanokernel EROS microkernel (×1): not an answer: Names two kernels in one guess rather than a single one.
+- HarmonyOS NEXT [ 55 ] (×1): the model's name 'HarmonyOS NEXT' is already in the bank: Huawei's 2024 OS, a successor to the original HarmonyOS.
+- Phantom OS [ 56 ] (×1): the model's name 'Phantom OS' is already in the bank: An experimental object-oriented operating system.
+- Comparison of operating systems (×1): not an answer: A Wikipedia comparison article, not an operating system.
+- Comparison of real-time operating systems (×1): not an answer: A Wikipedia comparison article, not an operating system.
+- Timeline of operating systems (×1): not an answer: A Wikipedia timeline article, not an operating system.
+- Operating systems Embedded operating systems (×1): not an answer: A category heading, not a named operating system.
+- Real-time operating systems (×1): not an answer: A category name, not a named operating system.
+- Comparison (×1): not an answer: A generic word, not a named operating system.
+- Forensic engineering (×1): not an answer: A field of digital forensics, not an operating system.
+- List (×1): not an answer: A generic word, not an operating system.
+- Timeline (×1): not an answer: A generic word, not an operating system.
+- Usage share (×1): not an answer: A market statistic, not an operating system.
+- User features comparison (×1): not an answer: A comparison article topic, not an operating system.
+- Disk (×1): not an answer: A storage device, not an operating system; DOS is the disk-based OS.
+- Distributed (×1): not an answer: An OS category, not a named operating system.
+- Embedded (×1): not an answer: An OS category, not a named operating system.
+- Hobbyist (×1): not an answer: A user type, not an operating system.
+- Just enough (×1): not an answer: An incomplete phrase; JeOS is an image flavour rather than a standalone OS, so it is unsure.
+- Mobile (×1): not an answer: An OS category, not a named operating system.
+- Network (×1): not an answer: An OS category, not a named operating system.
+- Object-oriented (×1): not an answer: An OS design category, not a named operating system.
+- Real-time (×1): not an answer: An OS category (RTOS), not a named operating system.
+- Supercomputer (×1): not an answer: A type of machine, not an operating system.
+- Exokernel (×1): **to the Inbox** as Exokernel (heisenbug): MIT's named Exokernel research OS (Engler et al., SOSP 1995) is a real kernel, though the term is also a design name.
+- Hybrid (×1): not an answer: A kernel design category, not a named operating system.
+- Microkernel (×1): not an answer: A kernel design category; named instances like Mach or L4 exist.
+- Monolithic (×1): not an answer: A kernel design category, not a named operating system.
+- Multikernel (×1): not an answer: A design category; the named instance is Barrelfish.
+- vkernel (×1): not an answer: A virtual-kernel feature of DragonFly BSD, not a standalone operating system.
+- Rump kernel (×1): **to the Inbox** as Rump kernel (heisenbug): The NetBSD rump kernel is a named, documented anykernel project with published papers.
+- Unikernel (×1): not an answer: A design category; named instances like MirageOS or OSv exist.
+- Device driver (×1): not an answer: A software component, not an operating system.
+- Loadable kernel module (×1): not an answer: A kernel extension mechanism, not an operating system.
+
+## post-quantum-signature-scheme · Name a post-quantum signature scheme
+
+- CRYSTALS-Kyber (×1): not an answer: A key encapsulation mechanism, not a signature scheme.
+- FrodoKEM (×1): not an answer: A key encapsulation mechanism, not a signature scheme.
+- HILA5 (×1): not an answer: A lattice-based key encapsulation mechanism, not a signature scheme.
+- KCL (×1): not an answer: A key encapsulation mechanism, not a signature scheme.
+- KINDI (×1): not an answer: A post-quantum public-key encryption/KEM scheme, not a signature scheme.
+- LAC (×1): not an answer: A lattice-based key encapsulation mechanism, not a signature scheme.
+- LIMA (×1): not an answer: Known as a key encapsulation mechanism; not confidently a signature scheme.
+- Lizard (×1): not an answer: A key encapsulation/encryption scheme, not a signature scheme.
+- LOTUS (×1): not an answer: A key encapsulation/encryption scheme, not a signature scheme.
+- NewHope (×1): not an answer: A key exchange/KEM scheme, not a signature scheme.
+- NTRU-HRSS-KEM (×1): not an answer: A key encapsulation mechanism, not a signature scheme.
+- Round2 (×1): not an answer: A lattice-based key encapsulation mechanism, not a signature scheme.
+- SABER (×1): not an answer: A lattice-based key encapsulation mechanism, not a signature scheme.
+- Titanium (×1): not an answer: A key encapsulation mechanism, not a signature scheme.
+- DRS (×1): **to the Inbox** as DRS (race): Diagonal Reduction Signature, a lattice-based post-quantum signature scheme submitted to NIST.
+- BIG QUAKE (×1): not an answer: A code-based key encapsulation/encryption scheme, not a signature scheme.
+- BIKE (×1): not an answer: A code-based key encapsulation mechanism, not a signature scheme.
+- DAGS (×1): not an answer: A code-based key encapsulation/encryption scheme, not a signature scheme.
+- Edon-K (×1): not an answer: A key encapsulation mechanism, not a signature scheme.
+- HQC (×1): not an answer: A code-based key encapsulation mechanism, not a signature scheme.
+- LAKE (×1): not an answer: A code-based key encapsulation mechanism, not a signature scheme.
+- LEDAkem (×1): not an answer: A code-based key encapsulation mechanism, not a signature scheme.
+- LEDApkc (×1): not an answer: A code-based public-key encryption scheme, not a signature scheme.
+- Lepton (×1): not an answer: A key encapsulation/encryption scheme, not a signature scheme.
+- LOCKER (×1): not an answer: A key encapsulation mechanism, not a signature scheme.
+- McNie (×1): not an answer: McNie is a code-based public-key encryption scheme, not a signature scheme.
+- NTS-KEM (×1): not an answer: NTS-KEM is a code-based key encapsulation mechanism, not a signature scheme.
+- ROLLO (×1): not an answer: ROLLO is a rank-metric key encapsulation mechanism, not a signature scheme.
+- Ouroboros-R (×1): not an answer: Ouroboros-R is a code-based key encapsulation mechanism, not a signature scheme.
+- QC-MDPC KEM (×1): not an answer: QC-MDPC KEM is a key encapsulation mechanism, not a signature scheme.
+- Ramstake (×1): not an answer: Ramstake is a lattice-based key encapsulation mechanism, not a signature scheme.
+- RLCE-KEM (×1): not an answer: RLCE-KEM is a key encapsulation mechanism, not a signature scheme.
+- RQC (×1): not an answer: RQC is a code-based key encapsulation mechanism, not a signature scheme.
+- RaCoSS (×1): **to the Inbox** as RaCoSS (heisenbug): RaCoSS (Random Code-based Signature Scheme) is a real code-based post-quantum signature scheme.
+- RankSign (×1): **to the Inbox** as RankSign (race): RankSign is a real rank-metric code-based post-quantum signature scheme submitted to NIST.
+- CFPKM (×1): not an answer: Unable to confirm CFPKM as a named post-quantum signature scheme.
+- Giophantus (×1): **to the Inbox** as Giophantus (heisenbug): Giophantus is a real multivariate post-quantum signature scheme submitted to NIST.
+- DualModeMS (×1): **to the Inbox** as DualModeMS (heisenbug): DualModeMS is a real multivariate post-quantum signature scheme submitted to NIST.
+- Gui (×1): **to the Inbox** as Gui (race): Gui is a real multivariate post-quantum signature scheme submitted to NIST.
+- HiMQ-3 (×1): **to the Inbox** as HiMQ-3 (heisenbug): HiMQ-3 is a real multivariate post-quantum signature scheme.
+- SRTPI (×1): not an answer: Unable to confirm SRTPI as a named post-quantum signature scheme.
+- DME (×1): not an answer: DME is a multivariate encryption scheme, not a signature scheme.
+- WalnutDSA (×1): **to the Inbox** as WalnutDSA (heisenbug): WalnutDSA is a real digital signature algorithm designed to resist quantum attacks.
+- SIKE (×1): not an answer: SIKE is an isogeny-based key encapsulation mechanism, not a signature scheme, and it was broken.
+- HK17 (×1): not an answer: Unable to confirm HK17 as a named post-quantum signature scheme.
+- Mersenne-756839 (×1): not an answer: Mersenne-756839 is a key encapsulation mechanism, not a signature scheme.
+- RVB (×1): not an answer: Unable to confirm RVB as a named post-quantum signature scheme.
+- NTRU (×1): not an answer: NTRU is primarily an encryption and key encapsulation scheme, not a signature scheme.
+- SABER [ 43 ] (×1): not an answer: SABER is a lattice-based key encapsulation mechanism, not a signature scheme.
+- FALCON [ 45 ] (×1): the model's name 'Falcon' is already in the bank: Falcon is a real lattice-based post-quantum signature scheme standardized by NIST.
+- BIKE [ 46 ] (×1): not an answer: BIKE is a post-quantum key encapsulation mechanism, not a signature scheme.
+- HQC [ 47 ] (×1): not an answer: HQC is a code-based key encapsulation mechanism, not a signature scheme.
+- LEDAcrypt (×1): not an answer: LEDAcrypt is a code-based public-key encryption and KEM system, not a signature scheme.
+- NTS-KEM [ 50 ] (×1): not an answer: NTS-KEM is a code-based key encapsulation mechanism, not a signature scheme.
+- RQC [ 51 ] (×1): not an answer: RQC is a rank-metric key encapsulation mechanism, not a signature scheme.
+- SPHINCS+ [ 52 ] (×1): the model's name 'SPHINCS+' is already in the bank: SPHINCS+ is a standardized stateless hash-based post-quantum signature scheme (FIPS 205).
+- LUOV [ 54 ] (×1): the model's name 'LUOV' is already in the bank: LUOV is a multivariate post-quantum signature scheme from the NIST round 1 candidates.
+- MQDSS [ 55 ] (×1): the model's name 'MQDSS' is already in the bank: MQDSS is a multivariate-quadratic post-quantum signature scheme submitted to NIST.
+- SIKE [ 56 ] (×1): not an answer: SIKE is an isogeny-based key encapsulation mechanism, not a signature scheme, and it was broken in 2022.
+- HAETAE [ 73 ] (×1): **to the Inbox** as HAETAE (heisenbug): HAETAE is a lattice-based post-quantum signature scheme submitted to NIST's additional signature round.
+- HAWK [ 74 ] (×1): the model's name 'HAWK' is already in the bank: HAWK is a lattice-based post-quantum signature scheme submitted to NIST's additional signature round.
+- CROSS [ 79 ] (×1): the model's name 'CROSS' is already in the bank: CROSS is a code-based post-quantum signature scheme submitted to NIST's additional signature round.
+- LESS [ 81 ] (×1): the model's name 'LESS' is already in the bank: LESS is a code-equivalence post-quantum signature scheme submitted to NIST's additional signature round.
+- MEDS [ 82 ] (×1): the model's name 'MEDS' is already in the bank: MEDS is a matrix-code-equivalence post-quantum signature scheme submitted to NIST's additional signature round.
+- MIRA [ 84 ] (×1): **to the Inbox** as MIRA (heisenbug): MIRA is a post-quantum signature scheme based on the MPC-in-the-head paradigm, submitted to NIST's additional signature round.
+- MQOM [ 86 ] (×1): the model's name 'MQOM' is already in the bank: MQOM is a post-quantum signature scheme based on the MPC-in-the-head paradigm, submitted to NIST's additional signature round.
+- PERK [ 87 ] (×1): the model's name 'PERK' is already in the bank: PERK is a permutation-based post-quantum signature scheme submitted to NIST's additional signature round.
+- RYDE [ 88 ] (×1): the model's name 'RYDE' is already in the bank: RYDE is a rank-metric post-quantum signature scheme submitted to NIST's additional signature round.
+- HPPC (×1): not an answer: I know of no post-quantum signature scheme by this name.
+- MAYO [ 93 ] (×1): the model's name 'MAYO' is already in the bank: MAYO is a multivariate post-quantum signature scheme submitted to NIST's additional signature round.
+- PROV [ 94 ] (×1): not an answer: I am unsure of a post-quantum signature scheme by this name.
+- QR-UOV [ 95 ] (×1): the model's name 'QR-UOV' is already in the bank: QR-UOV is a multivariate post-quantum signature scheme based on Unbalanced Oil and Vinegar, submitted to NIST's additional signature round.
+- SNOVA [ 96 ] (×1): the model's name 'SNOVA' is already in the bank: SNOVA is a multivariate post-quantum signature scheme submitted to NIST's additional signature round.
+- TUOV [ 97 ] (×1): **to the Inbox** as TUOV (heisenbug): TUOV is a triangular Unbalanced Oil and Vinegar post-quantum signature scheme submitted to NIST's additional signature round.
+- UOV [ 98 ] (×1): the model's name 'UOV' is already in the bank: UOV (Unbalanced Oil and Vinegar) is a multivariate post-quantum signature scheme submitted to NIST's additional signature round.
+- VOX [ 99 ] (×1): not an answer: I can't confirm a post-quantum signature scheme by this name.
+- Ascon-Sign (×1): not an answer: I can't confirm a post-quantum signature scheme by this name.
+- FAEST [ 102 ] (×1): the model's name 'FAEST' is already in the bank: FAEST is a post-quantum signature scheme from the NIST additional signatures process, built on AES and VOLE-in-the-head.
+- SPHINCS-alpha (×1): **to the Inbox** as SPHINCS-α (heisenbug): SPHINCS-α is a published stateless hash-based post-quantum signature variant of SPHINCS+.
+- ALTEQ [ 103 ] (×1): the model's name 'ALTEQ' is already in the bank: ALTEQ is a post-quantum signature candidate from the NIST additional signatures process, based on trilinear form equivalence.
+- KAZ-SIGN (×1): not an answer: I can't confirm that this scheme is designed to resist quantum attacks.
+- Preon (×1): not an answer: I can't confirm a post-quantum signature scheme by this name.
+- Xifrat1-Sign.I (×1): **to the Inbox** as Xifrat1-Sign.I (heisenbug): Xifrat1-Sign.I is a multivariate post-quantum signature candidate submitted to NIST's additional signatures process.
+- Benaloh (×1): not an answer: Benaloh is an encryption scheme, not a signature scheme.
+- Blum–Goldwasser (×1): not an answer: Blum–Goldwasser is an encryption scheme, not a signature scheme.
+- Cayley–Purser (×1): not an answer: Cayley–Purser is a broken classical signature scheme, not designed to resist quantum attacks.
+- Damgård–Jurik (×1): not an answer: Damgård–Jurik is a classical encryption scheme, not a signature scheme.
+- GMR (×1): not an answer: GMR is a classical signature scheme, not designed to resist quantum attacks.
+- Goldwasser–Micali (×1): not an answer: Goldwasser–Micali is a classical encryption scheme, not a signature scheme.
+- Naccache–Stern (×1): not an answer: Naccache–Stern is a classical encryption scheme, not a signature scheme.
+- Paillier (×1): not an answer: Paillier is a classical encryption scheme, not a signature scheme.
+- Rabin (×1): not an answer: The Rabin signature scheme is classical and not designed to resist quantum attacks.
+- RSA (×1): not an answer: RSA is a classical scheme that quantum attacks break, so it is not post-quantum.
+- Okamoto–Uchiyama (×1): not an answer: Okamoto–Uchiyama is a classical encryption scheme, not a signature scheme.
+- Schmidt–Samoa (×1): not an answer: Schmidt–Samoa is a classical encryption scheme, not a signature scheme.
+- BLS (×1): not an answer: BLS is a classical pairing-based signature scheme, not designed to resist quantum attacks.
+- Cramer–Shoup (×1): not an answer: Cramer–Shoup is a classical encryption scheme, not a signature scheme.
+- DH (×1): not an answer: Diffie–Hellman is a classical key exchange, not a signature scheme.
+- DSA (×1): not an answer: DSA is a classical signature scheme, not designed to resist quantum attacks.
+- ECDH X25519 (×1): not an answer: ECDH X25519 is a classical key exchange, not a signature scheme.
+- X448 (×1): not an answer: Elliptic-curve key agreement, not a signature scheme, and not post-quantum.
+- ECDSA (×1): not an answer: Classical elliptic-curve signature scheme, not designed to resist quantum attacks.
+- Ed448 (×1): not an answer: Classical EdDSA signature scheme, not post-quantum.
+- ECMQV (×1): not an answer: Classical elliptic-curve key agreement protocol, not a signature scheme.
+- EKE (×1): not an answer: Password-authenticated key exchange, not a signature scheme.
+- MQV (×1): not an answer: Classical key agreement protocol, not a signature scheme.
+- Schnorr (×1): not an answer: Classical discrete-log signature scheme, not post-quantum.
+- SPEKE (×1): not an answer: Password-authenticated key exchange, not a signature scheme.
+- SRP (×1): not an answer: Password-authenticated key exchange protocol, not a signature scheme.
+- STS (×1): not an answer: Station-to-station key agreement protocol, not a signature scheme.
+- Kyber (×1): not an answer: Post-quantum key encapsulation mechanism (now ML-KEM), not a signature scheme.
+- NTRUEncrypt (×1): not an answer: Post-quantum lattice encryption scheme, not a signature scheme.
+- NTRUSign (×1): **to the Inbox** as NTRUSign (race): Lattice-based NTRU signature scheme designed for post-quantum security, though it was later broken.
+- RLWE-KEX (×1): not an answer: Ring-LWE key exchange, not a signature scheme.
+- RLWE-SIG (×1): not an answer: Informal descriptor rather than a standard named signature scheme, so unsure.
+- AE (×1): not an answer: Authenticated encryption is a general concept, not a named signature scheme.
+- CEILIDH (×1): not an answer: Torus-based public-key system for encryption and key agreement, not signatures.
+- EPOC (×1): not an answer: Classical encryption scheme, not a signature scheme.
+- HFE (×1): **to the Inbox** as HFE (heisenbug): Multivariate post-quantum scheme whose signature variants (HFEv-, Quartz) are known, though HFE is mainly known for encryption.
+- IES (×1): not an answer: Classical Integrated Encryption Scheme, not a signature scheme or post-quantum.
+- Lamport (×1): **to the Inbox** as Lamport (leak): Lamport one-time signature is a hash-based signature scheme considered quantum-resistant.
+- McEliece (×1): not an answer: Post-quantum code-based encryption scheme, not a signature scheme.
+- Merkle–Hellman (×1): not an answer: Broken knapsack-based encryption scheme, not a signature scheme.
+- XTR (×1): not an answer: Classical subgroup discrete-log system for key agreement and encryption, not signatures.
+- CRYPTREC (×1): not an answer: Japanese cryptographic evaluation project, not a signature scheme.
+- IEEE P1363 (×1): not an answer: It is a public-key cryptography standard family, not a named post-quantum signature scheme.
+- NESSIE (×1): not an answer: It was a European project that evaluated classical cryptographic primitives, not a post-quantum signature scheme.
+- CNSA (×1): not an answer: It is an NSA algorithm suite policy, not a specific signature scheme.
+- OAEP (×1): not an answer: It is an encryption padding scheme, not a signature scheme, and not post-quantum.
+- Fingerprint (×1): not an answer: It is a generic term for a hash or identifier, not a named signature scheme.
+- PKI (×1): not an answer: It is public key infrastructure, a system of policies and certificates rather than a signature scheme.
+- Cryptanalysis (×1): not an answer: It is the practice of breaking cryptosystems, not a signature scheme.
+- Cryptocurrency (×1): not an answer: It is a category of digital money, not a signature scheme.
+- Cryptosystem (×1): not an answer: It is a generic term for any cryptographic system, not a named signature scheme.
+- Cryptovirology (×1): not an answer: It is the study of malware that uses cryptography, not a signature scheme.
+- Kleptography (×1): not an answer: It is the study of cryptographic backdoors, not a signature scheme.
+- Key (×1): not an answer: It is a generic term for a cryptographic key, not a named signature scheme.
+- Keygen (×1): not an answer: It is a generic term for key generation, not a named signature scheme.
+- Machines (×1): not an answer: It is too generic to name any signature scheme.
+- Ransomware (×1): not an answer: It is a type of malware, not a signature scheme.
+- Encryption (×1): not an answer: It is a general process, not a named signature scheme.
+- Decryption (×1): not an answer: It is a general process, not a named signature scheme.
+- Plaintext (×1): not an answer: It is the unencrypted input to a cipher, not a signature scheme.
+- Codetext (×1): not an answer: It is not an established term for a signature scheme.
+- Ciphertext (×1): not an answer: It is the encrypted output of a cipher, not a signature scheme.
+- Kademlia (×1): not an answer: It is a distributed hash table protocol, not a signature scheme.
+- Steganography (×1): not an answer: It is the practice of hiding data, not a signature scheme.
+- Category (×1): not an answer: It is too generic to name any signature scheme.
+- Type (×1): not an answer: It is too generic to name any signature scheme.
+- Lattice (×1): not an answer: It is a mathematical structure used in lattice-based cryptography, not a named signature scheme by itself.
+
+## programming-language · Name a programming language
+
+- P (×1): already in the bank
+- T (×1): **to the Inbox** as T (leak): T is a minimalist Scheme dialect developed at Yale in the 1980s.
+- F (×1): **to the Inbox** as F (leak): F is a documented Fortran 95 subset, also called F, designed by Michael Metcalf and others.
+- L (×1): not an answer: Unsure whether a language by this exact name is documented.
+- E (×1): **to the Inbox** as E (leak): E is a secure distributed capability-based language developed by Mark Miller and others.
+- M (×1): **to the Inbox** as M (MUMPS) (leak): M is the ANSI-standard name for the MUMPS programming language.
+- S (×1): **to the Inbox** as S (leak): S is the statistical language from Bell Labs that R was derived from.
+- J (×1): **to the Inbox** as J (leak): J is Ken Iverson's array language, an APL descendant using ASCII notation.
+- K (×1): **to the Inbox** as K (leak): K is Arthur Whitney's array language, used in kdb+ and financial systems.
+- B (×1): **to the Inbox** as B (npe): B is Ken Thompson's language at Bell Labs and the direct predecessor of C.
+- Categorical (×1): not an answer: A categorical is a statistical or data type, not a programming language.
+- Chronological (×1): not an answer: Chronological is an adjective, not a programming language.
+- Generational (×1): not an answer: Generational describes a garbage-collection strategy, not a programming language.
+- A.NET (×1): not an answer: No known programming language goes by this name.
+- A-0 System (×1): **to the Inbox** as A-0 System (heisenbug): A-0 System was Grace Hopper's early compiler and programming language from the early 1950s.
+- ACC (×1): not an answer: Unsure whether a language by this name is documented.
+- Apache Pig latin (×1): **to the Inbox** as Pig Latin (leak): Pig Latin is the query language of Apache Pig, a dataflow platform on Hadoop.
+- Bash (×1): **to the Inbox** as Bash (off-by-one): Bash is the widely used Unix shell and scripting language.
+- Batch file (×1): not an answer: A batch file is a script format, not a named programming language.
+- Bend (×1): **to the Inbox** as Bend (race): Bend is a parallel functional language from HigherOrderCO, released around 2024.
+- BlooP (×1): **to the Inbox** as BlooP (heisenbug): BlooP is a bounded-loop language Douglas Hofstadter described in Gödel, Escher, Bach.
+- C* (×1): **to the Inbox** as C* (heisenbug): C* was a data-parallel extension of C developed by Thinking Machines for the Connection Machine.
+- Calcpad (×1): **to the Inbox** as Calcpad (heisenbug): Calcpad is a named calculation scripting language and tool for math.
+- CFEngine (×1): **to the Inbox** as CFEngine (race): CFEngine is a configuration management system with its own declarative policy language.
+- ColdFusion (×1): **to the Inbox** as ColdFusion (npe): ColdFusion is Adobe's web application platform, built around the CFML language.
+- COMPASS (×1): **to the Inbox** as COMPASS (race): COMPASS was the assembly language for Control Data's CDC 6000 series computers.
+- D (×1): **to the Inbox** as D (off-by-one): D is a well-known systems programming language from Walter Bright and Digital Mars.
+- dBase (×1): **to the Inbox** as dBase (npe): dBase is a historical database programming language from the 1980s.
+- dc (×1): not an answer: dc is a Unix reverse-polish desk calculator utility, not usually counted as a programming language.
+- DinkC (×1): **to the Inbox** as DinkC (leak): DinkC is the scripting language of the Dink Smallwood game engine.
+- DAX (×1): **to the Inbox** as DAX (leak): DAX (Data Analysis Expressions) is the formula language used in Power BI and Excel Power Pivot.
+- Easy PL/I (×1): **to the Inbox** as Easy PL/I (race): Easy PL/I is a simplified PL/I dialect developed by IBM for teaching.
+- EASYTRIEVE PLUS (×1): **to the Inbox** as Easytrieve Plus (race): Easytrieve Plus is a report-generation and data-processing language from Computer Associates.
+- Eiffel (×1): **to the Inbox** as Eiffel (npe): Eiffel is an object-oriented language designed by Bertrand Meyer, known for Design by Contract.
+- EPL (×1): not an answer: EPL is ambiguous (e.g. a licence or an event-processing term), with no clear single language meant.
+- es (×1): not an answer: es is a shell, not a programming language.
+- Euler (×1): **to the Inbox** as Euler (heisenbug): Euler is a 1960s ALGOL-style language designed by Niklaus Wirth.
+- CMS EXEC (×1): **to the Inbox** as CMS EXEC (heisenbug): EXEC (CMS EXEC) is a macro/scripting language for IBM's VM/CMS.
+- Executable UML (×1): not an answer: Executable UML is a modelling approach or profile, not a standalone programming language.
+- Ezhil (×1): **to the Inbox** as Ezhil (race): Ezhil is a programming language that uses Tamil keywords.
+- FFP (×1): **to the Inbox** as FFP (heisenbug): FFP (Formal Functional Programming) is a functional language proposed by John Backus.
+- fish (×1): not an answer: fish is a command-line shell, not a programming language.
+- FlooP (×1): not an answer: FlooP appears in Hofstadter's Gödel, Escher, Bach as a book-only language, not a real named instance.
+- @Formula (×1): **to the Inbox** as @Formula (leak): @Formula is the formula language used in IBM/Lotus Notes and Domino.
+- FoxBase/FoxPro (×1): the model's name 'FoxPro' is already in the bank: FoxPro (descended from FoxBase) is a dBase-compatible database programming language from Fox Software.
+- Good Old Mad (×1): not an answer: No known programming language goes by this name; it seems to be a joke or misspelling.
+- GOTRAN (×1): **to the Inbox** as GOTRAN (heisenbug): GOTRAN was an early 1960s compiler language for General Electric machines.
+- General Purpose Simulation System (×1): the model's name 'GPSS' is already in the bank: GPSS (General Purpose Simulation System) is IBM's discrete-event simulation language.
+- GraphTalk (×1): not an answer: I am unsure GraphTalk is a programming language rather than a product or application.
+- Grasshopper (×1): **to the Inbox** as Grasshopper (race): Grasshopper is a visual programming language used as a plugin for Rhino 3D.
+- Groovy (×1): **to the Inbox** as Groovy (npe): Groovy is a dynamic language for the Java Virtual Machine.
+- Hartmann pipelines (×1): not an answer: No recognised programming language by this name; it is not a known language.
+- IBM Basic assembly language and successors (×1): **to the Inbox** as IBM Basic Assembly Language (leak): IBM's 1960s-era assembly language (BAL) for System/360, with successors in the same family.
+- J++ (×1): **to the Inbox** as J++ (npe): Microsoft's Java-derived language shipped with Visual J++.
+- JScript .NET (×1): **to the Inbox** as JScript .NET (leak): Microsoft's JavaScript-based language for the .NET platform.
+- Jython (×1): **to the Inbox** as Jython (npe): Python implementation running on the Java Virtual Machine.
+- KEE (×1): not an answer: KEE was an expert-system development environment, not a programming language.
+- Knowledge Interchange Format (×1): not an answer: KIF is a knowledge-representation interchange format, not a programming language.
+- Kodu (×1): **to the Inbox** as Kodu (leak): Microsoft's visual programming language for Kodu Game Lab, aimed at children.
+- Kv (×1): not an answer: No recognised programming language by this name.
+- LabVIEW (×1): **to the Inbox** as LabVIEW (npe): National Instruments' graphical dataflow programming language.
+- Ladder (×1): the model's name 'Ladder logic' is already in the bank: Graphical PLC programming language in the IEC 61131-3 standard.
+- LANSA (×1): **to the Inbox** as LANSA (race): Fourth-generation language and rapid application development environment from LANSA.
+- Legoscript (×1): not an answer: No recognised programming language by this name; LEGO's languages are NXT-G and others.
+- LIL (×1): **to the Inbox** as LIL (heisenbug): Little Interpreted Language, a small Tcl-like scripting language.
+- LilyPond (×1): not an answer: LilyPond is a music-notation markup language, not a general programming language.
+- LINC (×1): **to the Inbox** as LINC (heisenbug): Early Laboratory Instrument Computer with its own assembly-style language.
+- LINQ (×1): not an answer: LINQ is a query feature within C# and .NET, not a standalone language.
+- LLL (×1): **to the Inbox** as LLL (heisenbug): Lisp-like low-level language for writing Ethereum contracts.
+- M Formula language (×1): **to the Inbox** as Power Query M (race): Functional language used in Microsoft Power Query and Power BI.
+- Machine code (×1): **to the Inbox** as Machine code (npe): The low-level instruction language executed directly by a CPU.
+- Magma (×1): **to the Inbox** as Magma (race): Programming language of the Magma computer algebra system.
+- MASM Microsoft Assembly x86 (×1): the model's name 'MASM' is already in the bank: Microsoft Macro Assembler for x86 processors.
+- Maxima (×1): **to the Inbox** as Maxima (race): Computer algebra system with a Macsyma-derived programming language.
+- MaxScript internal language 3D Studio Max (×1): the model's name 'MAXScript' is already in the bank: Built-in scripting language of Autodesk 3ds Max.
+- Maya (×1): not an answer: Maya is 3D software; its scripting language is MEL, not Maya.
+- MHEG-5 (×1): **to the Inbox** as MHEG-5 (race): ISO/IEC 13522-5 declarative language for interactive TV applications.
+- Microcode (×1): not an answer: A low-level control layer inside a processor, not a programming language.
+- Model 204 (×1): not an answer: A database management system, not a programming language.
+- Mohol (×1): not an answer: Unable to identify a programming language by this name.
+- Mortran (×1): **to the Inbox** as Mortran (race): A macro preprocessor language extending FORTRAN, developed in the 1970s.
+- MuPAD (×1): **to the Inbox** as MuPAD (leak): A computer algebra system with its own programming language.
+- Mystic Programming Language (×1): not an answer: Unable to confirm a real language by this name.
+- Nullsoft Scriptable Install System (×1): **to the Inbox** as NSIS (leak): Nullsoft's scripting language for building Windows installers.
+- NXT-G (×1): **to the Inbox** as NXT-G (leak): LEGO Mindstorms' graphical programming language.
+- Pipelines (×1): not an answer: A general concept or pattern, not a named programming language.
+- PostScript (×1): **to the Inbox** as PostScript (npe): Adobe's stack-based page description programming language.
+- PortablE (×1): **to the Inbox** as PortablE (heisenbug): A cross-platform dialect of the E programming language for the Amiga.
+- POV-Ray SDL (×1): **to the Inbox** as POV-Ray SDL (race): The Scene Description Language used by the POV-Ray ray tracer.
+- PowerBuilder (×1): **to the Inbox** as PowerBuilder (leak): A commercial 4GL with its own language, PowerScript, from Sybase and later Appeon.
+- Promela (×1): **to the Inbox** as Promela (race): Process Meta Language, the modelling language for the SPIN model checker.
+- PROSE modeling language (×1): not an answer: Unable to confirm a real programming language by this name.
+- Pure Data (×1): **to the Inbox** as Pure Data (leak): A visual dataflow programming environment for audio and multimedia.
+- Q (×1): **to the Inbox** as Q (leak): The array programming language from Kx Systems, used in kdb+.
+- QPL (×1): not an answer: Too ambiguous to confirm a specific programming language.
+- QtScript (×1): **to the Inbox** as QtScript (race): Qt's ECMAScript-based scripting engine, deprecated in Qt 5.
+- Ratfiv (×1): **to the Inbox** as Ratfiv (heisenbug): Ratfor-IV, a structured FORTRAN preprocessor language from Kernighan and Plauger.
+- Rocq (×1): **to the Inbox** as Rocq (leak): The renamed Coq proof assistant, whose functional language Gallina is a programming language.
+- S-Lang (×1): **to the Inbox** as S-Lang (race): An interpreted scripting language used for embedding and terminal programs.
+- SBL (×1): not an answer: Too ambiguous to confirm a specific programming language.
+- Scheme (×1): **to the Inbox** as Scheme (npe): A minimalist dialect of Lisp, standardised as R7RS.
+- Serpent (×1): **to the Inbox** as Serpent (leak): Serpent is a real smart-contract language for Ethereum, documented in the Ethereum project's references.
+- SIMPOL (×1): not an answer: I am not confident it is a documented programming language.
+- SOL (×1): not an answer: I am not confident which language, if any, this refers to.
+- SOPHAEROS (×1): not an answer: I cannot identify it as a known programming language.
+- SPIN (×1): not an answer: Spin is a model checker whose modelling language is Promela, not a programming language itself.
+- SPL (×1): **to the Inbox** as SPL (leak): SPL is IBM's Streams Processing Language used with InfoSphere Streams.
+- SPS (×1): not an answer: SPS is a general term for a PLC, not a named programming language.
+- Tensilica Instruction Extension (×1): **to the Inbox** as Tensilica Instruction Extension (heisenbug): TIE is Tensilica's language for defining custom processor instruction extensions.
+- Topspeed (×1): **to the Inbox** as TopSpeed Modula-2 (race): TopSpeed was a commercial Modula-2 compiler and language environment from Jensen & Partners.
+- Transcript (×1): not an answer: Transcript is a Smalltalk display stream, not a language.
+- Tynker (×1): not an answer: Tynker is an educational coding platform rather than a named programming language.
+- V (×1): **to the Inbox** as V (npe): V (vlang) is a real programming language, often just called V.
+- Visual DataFlex (×1): **to the Inbox** as Visual DataFlex (heisenbug): Visual DataFlex is a commercial language from Data Access Corporation.
+- Visual LISP (×1): **to the Inbox** as Visual LISP (heisenbug): Visual LISP is AutoCAD's Lisp-based programming language and environment.
+- XBL (×1): not an answer: XBL (XML Binding Language) is a markup-based binding technology, not a programming language.
+- YQL (×1): **to the Inbox** as YQL (heisenbug): YQL (Yahoo Query Language) is a real, named query language with its own syntax.
+- Z shell (×1): **to the Inbox** as Zsh (npe): Zsh is a Unix shell with a full scripting language, commonly treated as a programming language.
+- Media from Commons (×1): not an answer: This is a Wikimedia Commons sister-project page title, not a language.
+- Quotations from Wikiquote (×1): not an answer: This is a Wikiquote sister-project page title, not a language.
+- Textbooks from Wikibooks (×1): not an answer: This is a Wikibooks sister-project page title, not a language.
+- Resources from Wikiversity (×1): not an answer: This is a Wikiversity sister-project page title, not a language.
+- Category:Programming languages (×1): not an answer: This is a Wikipedia category page, not a language.
+- Comparison of programming languages (×1): not an answer: This is a Wikipedia article title, not a language.
+- History of programming languages (×1): not an answer: This is a Wikipedia article title, not a language.
+- List of BASIC dialects (×1): not an answer: This is a Wikipedia list article, not a language.
+- List of integrated development environments (×1): not an answer: A list of tools, not a programming language.
+- List of markup languages (×1): not an answer: A list page, not a single language.
+- List of open-source programming languages (×1): not an answer: A list page, not a single language.
+- List of programming languages by type (×1): not an answer: A list page, not a single language.
+- List of stylesheet languages (×1): not an answer: A list page, not a single language.
+- Lists of programming languages (×1): not an answer: A list page, not a single language.
+- List of hello world programs at Wikibooks (×1): not an answer: A wiki page of example programs, not a language.
+- Comparison (×1): not an answer: A generic word, not a named language.
+- Timeline (×1): not an answer: A generic word, not a named language.
+- ALGOL Simula (×1): not an answer: Two languages in one guess, not a single named language.
+- BASIC Visual Basic classic (×1): not an answer: Multiple languages combined into one guess.
+- NET (×1): not an answer: .NET is a framework/platform, not a programming language.
+- Erlang Elixir (×1): not an answer: Two languages in one guess, not a single named language.
+- ML Caml OCaml (×1): not an answer: Multiple languages combined into one guess.
+- Pascal Object Pascal (×1): not an answer: Two related languages combined into one guess.
+- Perl Raku (×1): not an answer: Two languages in one guess, not a single named language.
+- Lists (×1): not an answer: A generic word, not a named language.
+- Category (×1): not an answer: A generic word, not a named language.
+- Computer programming (×1): not an answer: The general activity, not a named language.
+- Programming language lists (×1): not an answer: A list page, not a single language.
+- Comparison Timeline History (×1): not an answer: Generic words, not a named language.
+- Alphabetical (×1): not an answer: A generic word, not a named language.
+- Turing-complete (×1): not an answer: A property of languages, not a language.
+- HTML (×1): not an answer: A markup language, not generally classed as a programming language.
+
+## python-stdlib-module · Name a Python standard library module
+
+- ctypes.wintypes (×1): **to the Inbox** as ctypes.wintypes (race): Documented stdlib submodule of ctypes that defines Windows-specific types, shipped with CPython.
+- curses.textpad (×1): **to the Inbox** as curses.textpad (race): Documented stdlib submodule of curses providing text-editing helpers for curses windows.
+- dbm.dumb (×1): **to the Inbox** as dbm.dumb (race): Documented pure-Python fallback backend in the dbm package.
+- dbm.gnu (×1): **to the Inbox** as dbm.gnu (heisenbug): Documented dbm backend wrapping GNU gdbm, built only when gdbm is available.
+- dbm.ndbm (×1): **to the Inbox** as dbm.ndbm (heisenbug): Documented dbm backend wrapping the system ndbm library.
+- dbm.sqlite3 (×1): **to the Inbox** as dbm.sqlite3 (heisenbug): Documented dbm backend added in Python 3.13 that stores data in SQLite.
+- email.mime.application (×1): **to the Inbox** as email.mime.application (leak): Documented email.mime submodule for building application/* MIME parts.
+- email.mime.audio (×1): **to the Inbox** as email.mime.audio (leak): Documented email.mime submodule for building audio/* MIME parts.
+- email.mime.base (×1): **to the Inbox** as email.mime.base (leak): Documented email.mime base class module for MIME parts.
+- email.mime.image (×1): **to the Inbox** as email.mime.image (leak): Documented email.mime submodule for building image/* MIME parts.
+- email.mime.message (×1): **to the Inbox** as email.mime.message (leak): Documented email.mime submodule for building message/* MIME parts.
+- email.mime.multipart (×1): **to the Inbox** as email.mime.multipart (leak): Documented email.mime submodule for building multipart/* MIME messages.
+- email.mime.nonmultipart (×1): **to the Inbox** as email.mime.nonmultipart (heisenbug): Documented email.mime base class for non-multipart MIME parts.
+- email.mime.text (×1): **to the Inbox** as email.mime.text (npe): Documented email.mime submodule for text/* MIME parts, commonly used in email examples.
+- encodings (×1): **to the Inbox** as encodings (leak): Documented stdlib package holding the codec implementations used by str.encode and bytes.decode.
+- encodings.idna (×1): **to the Inbox** as encodings.idna (heisenbug): Documented codec module for IDNA (internationalized domain names).
+- encodings.mbcs (×1): **to the Inbox** as encodings.mbcs (heisenbug): Documented Windows-only codec module wrapping the ANSI code page.
+- encodings.utf_8_sig (×1): **to the Inbox** as encodings.utf_8_sig (heisenbug): Documented codec module for UTF-8 with an optional byte order mark.
+- idlelib (×1): not an answer: Ships with CPython as IDLE's implementation package but is not listed in the library reference.
+- importlib.abc (×1): **to the Inbox** as importlib.abc (leak): Documented importlib submodule defining abstract base classes for the import system.
+- importlib.machinery (×1): **to the Inbox** as importlib.machinery (leak): Documented importlib submodule exposing import machinery such as finders and loaders.
+- importlib.util (×1): **to the Inbox** as importlib.util (leak): Documented importlib submodule with utilities for building custom imports.
+- json.tool (×1): **to the Inbox** as json.tool (race): Documented json submodule providing the command-line JSON formatter and validator.
+- multiprocessing.connection (×1): **to the Inbox** as multiprocessing.connection (leak): Documented multiprocessing submodule for connection objects used in inter-process communication.
+- multiprocessing.dummy (×1): **to the Inbox** as multiprocessing.dummy (race): Documented multiprocessing submodule providing a thread-based API that mirrors the process-based one.
+- multiprocessing.managers (×1): **to the Inbox** as multiprocessing.managers (leak): Documented submodule of multiprocessing that provides shared-object managers, shipped with CPython.
+- multiprocessing.pool (×1): **to the Inbox** as multiprocessing.pool (leak): Documented submodule of multiprocessing that provides the Pool worker-process class, shipped with CPython.
+- multiprocessing.sharedctypes (×1): **to the Inbox** as multiprocessing.sharedctypes (race): Documented submodule of multiprocessing for allocating ctypes objects in shared memory, shipped with CPython.
+- pathlib.types (×1): **to the Inbox** as pathlib.types (heisenbug): Added in Python 3.14 as a documented module of type-hint protocols for pathlib, shipped with CPython.
+- profiling (×1): **to the Inbox** as profiling (heisenbug): New package added in Python 3.15 for profiling, shipped with CPython.
+- sitecustomize (×1): not an answer: A site-startup hook that users create; it is not a module shipped with CPython.
+- test.regrtest (×1): **to the Inbox** as test.regrtest (heisenbug): Test-runner module behind python -m test, shipped with CPython and referenced in its test documentation.
+- test.support (×1): **to the Inbox** as test.support (race): Documented utilities module for CPython's test suite, shipped with CPython.
+- test.support.bytecode_helper (×1): **to the Inbox** as test.support.bytecode_helper (heisenbug): Documented test.support submodule with helpers for bytecode tests, shipped with CPython.
+- test.support.import_helper (×1): **to the Inbox** as test.support.import_helper (heisenbug): Documented test.support submodule with import-related test helpers, shipped with CPython.
+- test.support.os_helper (×1): **to the Inbox** as test.support.os_helper (heisenbug): Documented test.support submodule with OS-related test helpers, shipped with CPython.
+- test.support.script_helper (×1): **to the Inbox** as test.support.script_helper (heisenbug): Documented test.support submodule with helpers for running scripts in tests, shipped with CPython.
+- test.support.socket_helper (×1): **to the Inbox** as test.support.socket_helper (heisenbug): Documented test.support submodule with socket-related test helpers, shipped with CPython.
+- test.support.threading_helper (×1): **to the Inbox** as test.support.threading_helper (heisenbug): Documented test.support submodule with threading-related test helpers, shipped with CPython.
+- test.support.warnings_helper (×1): **to the Inbox** as test.support.warnings_helper (heisenbug): Documented test.support submodule with warnings-related test helpers, shipped with CPython.
+- tkinter.commondialog (×1): **to the Inbox** as tkinter.commondialog (heisenbug): Documented tkinter submodule providing the base class for common dialogs, shipped with CPython.
+- tkinter.dialog (×1): not an answer: Present in CPython's source but not listed in the standard library documentation.
+- tkinter.filedialog (×1): **to the Inbox** as tkinter.filedialog (leak): Documented tkinter submodule for file open and save dialogs, shipped with CPython.
+- tkinter.simpledialog (×1): **to the Inbox** as tkinter.simpledialog (race): Documented tkinter submodule for simple input dialogs, shipped with CPython.
+- turtledemo (×1): **to the Inbox** as turtledemo (heisenbug): Demo package shipped with CPython and referenced in the turtle documentation.
+- urllib.response (×1): **to the Inbox** as urllib.response (race): Documented urllib submodule providing the response classes used by urllib, shipped with CPython.
+- usercustomize (×1): not an answer: A per-user startup hook that users create; it is not a module shipped with CPython.
+- wsgiref.handlers (×1): **to the Inbox** as wsgiref.handlers (race): Documented wsgiref submodule for WSGI handler classes, shipped with CPython.
+- wsgiref.headers (×1): **to the Inbox** as wsgiref.headers (heisenbug): Documented wsgiref submodule for managing HTTP response headers, shipped with CPython.
+- wsgiref.simple_server (×1): **to the Inbox** as wsgiref.simple_server (leak): Documented wsgiref submodule providing a simple WSGI HTTP server, shipped with CPython.
+- wsgiref.types (×1): **to the Inbox** as wsgiref.types (heisenbug): Stdlib submodule of wsgiref, added in Python 3.11 and documented for WSGI type hints.
+- wsgiref.util (×1): **to the Inbox** as wsgiref.util (race): Documented stdlib submodule of wsgiref with WSGI environment and helper utilities.
+- wsgiref.validate (×1): **to the Inbox** as wsgiref.validate (heisenbug): Documented stdlib submodule of wsgiref that checks WSGI server and application conformance.
+- xml.parsers.expat (×1): **to the Inbox** as xml.parsers.expat (leak): Documented stdlib XML parser package built on the Expat library.
+- xml.parsers.expat.errors (×1): **to the Inbox** as xml.parsers.expat.errors (heisenbug): Documented stdlib submodule of xml.parsers.expat holding error code constants.
+- xml.parsers.expat.model (×1): **to the Inbox** as xml.parsers.expat.model (heisenbug): Documented stdlib submodule of xml.parsers.expat holding content model constants.
+- xml.sax.saxutils (×1): **to the Inbox** as xml.sax.saxutils (race): Documented stdlib submodule of xml.sax with SAX helper utilities and XML escaping functions.
+- xml.sax.xmlreader (×1): **to the Inbox** as xml.sax.xmlreader (heisenbug): Documented stdlib submodule of xml.sax defining the XMLReader interface.
+- next (×1): not an answer: It is a built-in function, not a standard library module.
+- previous (×1): not an answer: It is not a Python module or built-in at all.
+- Internationalization (×1): not an answer: It is a general concept (i18n), not a stdlib module; the related modules are gettext and locale.
+- llvm (×1): not an answer: LLVM bindings such as llvmlite are third-party, not shipped with CPython.
+- cpython (×1): not an answer: It names the Python implementation itself, not a standard library module.
+- file (×1): not an answer: It was a Python 2 built-in and is not a Python 3 standard library module.
+- txt (×1): not an answer: It is a file extension, not a module.
+- python (×1): not an answer: It is the interpreter, not a module in the standard library.
+
+## serialization-format · Name a data serialization format
+
+- PER (×1): **to the Inbox** as PER (race): ASN.1 Packed Encoding Rules (ITU-T X.691) is a real, named binary encoding for structured data.
+- OER (×1): **to the Inbox** as OER (heisenbug): ASN.1 Octet Encoding Rules (ITU-T X.696) is a real, named binary encoding for structured data.
+- False (×1): not an answer: A boolean literal, not a named data serialization format.
+- Small positive/negative \x00 (×1): not an answer: A CBOR byte-level fragment, not a named format.
+- 8-bit (×1): not an answer: A bit-width, not a named format.
+- 16-bit (×1): not an answer: A bit-width, not a named format.
+- 32-bit (×1): not an answer: A bit-width, not a named format.
+- 64-bit (×1): not an answer: A bit-width, not a named format.
+- Negative x encoded as (×1): not an answer: An incomplete phrase, not a named format.
+- IEEE half/single/double \xf9 (×1): not an answer: IEEE 754 is a floating-point standard, and the byte is a CBOR tag fragment; neither is a named serialization format.
+- Length and content (×1): not an answer: A generic description, not a named format.
+- Bytestring \x40 (×1): not an answer: A CBOR major-type description, not a named format.
+- UTF-8 \x60 (×1): not an answer: UTF-8 is a text encoding, not a structured-data serialization format, and the byte is a fragment.
+- Length and items \x80 (×1): not an answer: A generic description with a byte fragment, not a named format.
+- Indefinite list \x9f terminated by \xff entry (×1): not an answer: A CBOR encoding detail, not a named format.
+- Length (×1): not an answer: A generic concept, not a named format.
+- Indefinite map \xbf terminated by \xff key (×1): not an answer: A CBOR encoding detail, not a named format.
+- Float (×1): not an answer: A data type, not a named format.
+- True (×1): not an answer: A boolean literal, not a named format.
+- Floats (×1): not an answer: A data type, not a named format.
+- Doubles (×1): not an answer: A data type, not a named format.
+- Positive \x2x (×1): not an answer: A CBOR byte-level fragment, not a named format.
+- Zero is always encoded in tag byte (×1): not an answer: A sentence describing an encoding rule, not a named format.
+- \x44 (×1): not an answer: A raw byte, not a named format.
+- \x48 (×1): not an answer: A raw byte, not a named format.
+- UTF-8 (×1): not an answer: A character encoding, not a structured-data serialization format.
+- Other strings (×1): not an answer: Not a named format.
+- Arbitrary length and overhead (×1): not an answer: A property description, not a format name.
+- Structs (×1): not an answer: A generic data structure concept, not a named format.
+- Annotations (×1): not an answer: Not a named format.
+- Single byte "fixnum" (×1): not an answer: A fragment of MessagePack's encoding rules, not a format name.
+- Typecode + up to 15 bytes (×1): not an answer: A description of an encoding detail, not a format name.
+- As "fixarray" (×1): not an answer: A MessagePack type name fragment, not a format name.
+- As "fixmap" (×1): not an answer: A MessagePack type name fragment, not a format name.
+- N/a Smile \x21 True (×1): not an answer: Garbled text; too unclear to confidently identify as Smile.
+- Comparison of document markup languages (×1): not an answer: A Wikipedia article title, not a format.
+- Daring to Do Less with XML (×1): not an answer: A title, not a format.
+- Name (×1): not an answer: Not a named format.
+- Apache Arrow (×1): **to the Inbox** as Apache Arrow (leak): Arrow IPC is a real columnar serialization format for transporting structured data.
+- Common Data Representation (×1): **to the Inbox** as Common Data Representation (race): CDR is the CORBA/OMG binary serialization format.
+- D-Bus Message Protocol (×1): **to the Inbox** as D-Bus (race): D-Bus defines a binary wire format that serializes messages and their data.
+- Efficient XML Interchange (×1): **to the Inbox** as Efficient XML Interchange (leak): EXI is a W3C binary serialization format for XML data.
+- Fast Infoset (×1): **to the Inbox** as Fast Infoset (race): Fast Infoset is an ITU-T binary encoding of XML Infoset data.
+- FHIR (×1): not an answer: A healthcare data standard that uses JSON/XML serializations rather than being a format itself.
+- Netstrings (×1): **to the Inbox** as Netstrings (race): Netstrings is D. J. Bernstein's length-prefixed encoding for serializing strings.
+- OGDL (×1): **to the Inbox** as OGDL (heisenbug): OGDL (Ordered Graph Data Language) is a text-based data serialization format.
+- OPC-UA Binary (×1): **to the Inbox** as OPC UA Binary (race): OPC UA Binary is the binary encoding for OPC UA data structures.
+- OpenDDL (×1): **to the Inbox** as OpenDDL (heisenbug): OpenDDL (Open Data Description Language) is a plain-text format for describing structured data.
+- PHP serialization format (×1): **to the Inbox** as PHP serialize (leak): PHP's serialize()/unserialize() format is a named serialization format.
+- SOAP (×1): not an answer: A messaging protocol that uses XML, not a standalone serialization format.
+- Structured Data eXchange Formats (×1): **to the Inbox** as SDXF (heisenbug): Structured Data eXchange Format (SDXF) is a real, obscure data serialization format.
+- XML-RPC (×1): **to the Inbox** as XML-RPC (leak): A named remote-call protocol whose messages are serialized as XML, so it is a real encoding of structured data.
+- Format (×1): not an answer: Generic word, not a named format.
+- Netstrings c (×1): the model's name 'Netstrings' is **in the Inbox only: still rejected in play**: Netstrings is a real, named serialization format by D. J. Bernstein; the trailing 'c' is noise.
+- OGDL [ verification needed ] (×1): the model's name 'OGDL' is **in the Inbox only: still rejected in play**: Ordered Graph Data Language is a real, named data serialization format.
+- XML e and SOAP (×1): not an answer: Compound, garbled text naming two things; not a single named format.
+- Ion [ 18 ] (×1): the model's name 'Amazon Ion' is already in the bank: Amazon Ion is a real, named data serialization format.
+- OGDL Binary (×1): not an answer: Unsure whether this is a distinct named format rather than OGDL itself.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance text, not a format.
+- relate (×1): not an answer: Not a data serialization format.
+- objects (×1): not an answer: Generic word, not a named format.
+- bits (×1): not an answer: Generic word, not a named format.
+- Specification (×1): not an answer: Generic word, not a named format.
+- Binary (×1): not an answer: Generic category, not a named format.
+- Human-readable (×1): not an answer: Descriptive property, not a named format.
+- IDL (×1): not an answer: Interface Definition Language describes interfaces, not a serialization format.
+- APIs (×1): not an answer: Generic category, not a named format.
+- Apache Software Foundation (×1): not an answer: An organization, not a format.
+- Arrow Columnar Format (×1): the model's name 'Apache Arrow' is **in the Inbox only: still rejected in play**: Apache Arrow defines a columnar format with a serialized IPC form used for transport.
+- Apache Avro™ Specification (×1): the model's name 'Apache Avro' is already in the bank: Apache Avro is a well-known, named data serialization format.
+- Facebook (×1): not an answer: A company, not a format.
+- Apache (×1): not an answer: A foundation or web server, not a format.
+- Original whitepaper (×1): not an answer: Generic document reference, not a named format.
+- ISO (×1): not an answer: A standards body, not a format.
+- IEC (×1): not an answer: A standards body, not a format.
+- ITU-T (×1): not an answer: An standards body, not a data format.
+- BER (×1): **to the Inbox** as BER (leak): Basic Encoding Rules is a named ASN.1 format for serializing structured data as bytes.
+- DER (×1): **to the Inbox** as DER (race): Distinguished Encoding Rules is a canonical ASN.1 binary encoding.
+- ECN (×1): not an answer: Explicit Congestion Notification is a network signaling mechanism, not a serialization format.
+- XER (×1): **to the Inbox** as XER (race): XML Encoding Rules is a named ASN.1 encoding that serializes data as XML.
+- JER (×1): **to the Inbox** as JER (race): JSON Encoding Rules is a named ASN.1 encoding that serializes data as JSON.
+- GSER (×1): **to the Inbox** as GSER (heisenbug): Generic String Encoding Rules is a named ASN.1 text encoding for values.
+- Bram Cohen (×1): not an answer: A person, the creator of BitTorrent, not a format.
+- BitTorrent (×1): not an answer: A file-sharing protocol; its encoding is Bencode, not BitTorrent itself.
+- BitTorrent protocol specification (×1): not an answer: A protocol specification for peer-to-peer transfer, not a serialization format.
+- MongoDB (×1): not an answer: A database system, not a serialization format, though it uses BSON.
+- BSON Specification (×1): the model's name 'BSON' is already in the bank: BSON is a named binary serialization format for JSON-like documents.
+- Cap'n Proto Encoding Spec (×1): the model's name "Cap'n Proto" is already in the bank: Cap'n Proto is a named binary serialization format with its own encoding spec.
+- P. Hoffman (×1): not an answer: A person's name, not a format.
+- CDDL (×1): not an answer: A schema language for describing CBOR and JSON data, not an encoding format itself.
+- FIDO2 (×1): not an answer: An authentication standard, not a data serialization format.
+- Object Management Group (×1): not an answer: A standards consortium, not a format.
+- General Inter-ORB Protocol (×1): not an answer: A messaging protocol for CORBA, not a serialization format (its encoding is CDR).
+- D-Bus (×1): not an answer: An inter-process communication bus system, not a serialization format.
+- D-Bus Specification (×1): not an answer: A specification for an IPC bus, not a serialization format.
+- Yes (×1): not an answer: Not a named format.
+- W3C (×1): not an answer: A standards consortium, not a format.
+- XPointer (×1): not an answer: A fragment identifier language for XML, not a serialization format.
+- XPath (×1): not an answer: A query language for XML, not a serialization format.
+- XML Schema (×1): not an answer: A schema language for describing XML, not an encoding format itself.
+- DOM (×1): not an answer: DOM is an in-memory tree API for documents, not a serialization format.
+- SAX (×1): not an answer: SAX is an event-based XML parsing API, not a format.
+- StAX (×1): not an answer: StAX is a streaming XML parsing API, not a format.
+- XQuery (×1): not an answer: XQuery is a query language for XML data, not a serialization format.
+- Rich Hickey (×1): not an answer: Rich Hickey is a person, not a format.
+- Clojure (×1): not an answer: Clojure is a programming language.
+- Official edn spec (×1): the model's name 'EDN' is already in the bank: EDN (Extensible Data Notation) is a text serialization format and this guess names its spec.
+- Flatbuffers GitHub (×1): the model's name 'FlatBuffers' is already in the bank: FlatBuffers is a binary serialization format; the GitHub suffix only points to its repository.
+- Health Level 7 (×1): **to the Inbox** as HL7 (leak): HL7 defines text-based (v2) and XML (v3) encodings of structured healthcare messages.
+- REST (×1): not an answer: REST is an architectural style, not a data format.
+- Fast Healthcare Interoperability Resources (×1): **to the Inbox** as FHIR (leak): FHIR defines standard JSON and XML representations of healthcare resources.
+- Turtle (×1): **to the Inbox** as Turtle (race): Turtle (Terse RDF Triple Language) is a text serialization format for RDF.
+- Microsoft (×1): not an answer: Microsoft is a company.
+- Amazon (×1): not an answer: Amazon is a company.
+- The Amazon Ion Specification (×1): the model's name 'Amazon Ion' is already in the bank: Amazon Ion is a binary and text serialization format for structured data.
+- Ion schema (×1): not an answer: Ion Schema is a schema language for validating Ion data, not an encoding format.
+- Java (×1): not an answer: Java is a programming language; its serialization mechanism is not named by this guess.
+- Oracle Corporation (×1): not an answer: Oracle Corporation is a company.
+- Douglas Crockford (×1): not an answer: Douglas Crockford is a person, not a format.
+- JavaScript syntax (×1): not an answer: JavaScript syntax is a language's grammar, not a named serialization format.
+- JSON Pointer (×1): not an answer: JSON Pointer is a syntax for addressing locations within JSON, not a serialization format.
+- JSONPath (×1): not an answer: JSONPath is a query expression language for JSON, not a serialization format.
+- JPath (×1): not an answer: JPath is not a recognized serialization format.
+- JSPON (×1): not an answer: JSPON is not a recognized serialization format.
+- JSON-LD (×1): **to the Inbox** as JSON-LD (leak): JSON-LD is a W3C standard serialization of linked data as JSON.
+- JSON Schema Proposal (×1): not an answer: A schema vocabulary for describing JSON, not a serialization format itself.
+- Kwalify (×1): not an answer: A schema validator tool for YAML and JSON, not a format.
+- Archived (×1): not an answer: Not a named data format.
+- Wayback Machine (×1): not an answer: A web archive service, not a data format.
+- Rx (×1): not an answer: Reactive Extensions, a programming library, not a serialization format.
+- Clarinet (×1): not an answer: A streaming JSON parser library, not a format.
+- JSONQuery (×1): not an answer: A query language for JSON, not a serialization format.
+- RQL (×1): not an answer: A query language, not a serialization format.
+- MessagePack format specification (×1): the model's name 'MessagePack' is already in the bank: MessagePack is a named binary serialization format, and this guess refers to its specification.
+- Dan Bernstein (×1): not an answer: A person, not a format.
+- Binary specification (×1): not an answer: Generic phrase, not a named format.
+- Path specification (×1): not an answer: Generic phrase, not a named format.
+- Schema WD (×1): not an answer: Not a named format; WD refers to a working draft.
+- OPC Foundation (×1): not an answer: An industry organization, not a format.
+- Eric Lengyel (×1): not an answer: A person, not a format.
+- PHP (×1): not an answer: A programming language, not a named serialization format.
+- OpenDDL.org (×1): the model's name 'OpenDDL' is **in the Inbox only: still rejected in play**: OpenDDL is a named data description and serialization format.
+- OpenDDL library (×1): not an answer: A library that implements a format, not a format itself.
+- Guido van Rossum (×1): not an answer: A person, not a format.
+- Python (×1): not an answer: A programming language, not a serialization format.
+- PEPs (×1): not an answer: Python Enhancement Proposals, not a format.
+- NeXT (×1): not an answer: A company, not a format.
+- Apple (×1): not an answer: A company, not a format on its own.
+- Public DTD for XML format (×1): not an answer: A DTD is a schema for XML, not a serialization format.
+- Cocoa (×1): not an answer: An Apple application framework, not a format.
+
+## software-license · Name a software license
+
+- Contribute to the project or request a new license (×1): not an answer: This is an instruction, not a license name.
+- Use short identifiers in your source code (×1): not an answer: This is a coding tip, not a license.
+- Github repo (×1): not an answer: This is a code hosting location, not a license.
+- Full name (×1): not an answer: This is a generic term, not a license.
+- BSD Zero Clause License (×1): **to the Inbox** as BSD Zero Clause License (leak): It is the SPDX license 0BSD.
+- 3D Slicer License v1.0 (×1): **to the Inbox** as 3D Slicer License v1.0 (heisenbug): It is an SPDX-listed license for the 3D Slicer project.
+- Abstyles License (×1): **to the Inbox** as Abstyles License (heisenbug): It is an SPDX-listed license for the Abstyles project.
+- Adobe Display PostScript License (×1): **to the Inbox** as Adobe Display PostScript License (heisenbug): It is an SPDX-listed Adobe license.
+- Adobe Glyph List License (×1): **to the Inbox** as Adobe Glyph List License (heisenbug): It is an SPDX-listed Adobe license for the glyph list.
+- Adobe Utopia Font License (×1): **to the Inbox** as Adobe Utopia Font License (heisenbug): It is an SPDX-listed Adobe font license.
+- Academic Free License v1.1 (×1): **to the Inbox** as Academic Free License v1.1 (race): It is a published SPDX license, AFL-1.1.
+- Academic Free License v1.2 (×1): **to the Inbox** as Academic Free License v1.2 (race): It is a published SPDX license, AFL-1.2.
+- Academic Free License v2.0 (×1): **to the Inbox** as Academic Free License v2.0 (race): It is a published SPDX license, AFL-2.0.
+- Academic Free License v2.1 (×1): **to the Inbox** as Academic Free License v2.1 (race): It is a published SPDX license, AFL-2.1.
+- Academic Free License v3.0 (×1): **to the Inbox** as Academic Free License v3.0 (leak): It is a widely used published license, AFL-3.0.
+- Afmparse License (×1): **to the Inbox** as Afmparse License (heisenbug): It is an SPDX-listed license, Afmparse.
+- Affero General Public License v1.0 only (×1): **to the Inbox** as Affero General Public License v1.0 only (race): It is an SPDX license, AGPL-1.0-only.
+- Affero General Public License v1.0 or later (×1): **to the Inbox** as Affero General Public License v1.0 or later (race): It is an SPDX license, AGPL-1.0-or-later.
+- GNU Affero General Public License v3.0 only (×1): **to the Inbox** as GNU Affero General Public License v3.0 only (npe): It is the well-known SPDX license AGPL-3.0-only.
+- GNU Affero General Public License v3.0 or later (×1): **to the Inbox** as GNU Affero General Public License v3.0 or later (npe): It is the well-known SPDX license AGPL-3.0-or-later.
+- AMD's plpa_map.c License (×1): **to the Inbox** as AMD's plpa_map.c License (heisenbug): It is an SPDX-listed license, AMD-plpa.
+- AML glslang variant License (×1): **to the Inbox** as AML glslang variant License (heisenbug): It is an SPDX-listed license, AML-glslang.
+- Academy of Motion Picture Arts and Sciences BSD (×1): **to the Inbox** as Academy of Motion Picture Arts and Sciences BSD (heisenbug): It is an SPDX-listed license, AMPAS.
+- ANTLR Software Rights Notice with license fallback (×1): **to the Inbox** as ANTLR Software Rights Notice with license fallback (heisenbug): It is an SPDX-listed license, ANTLR-PD-fallback.
+- Any OSI License (×1): not an answer: This is a generic phrase, not a specific named license.
+- Apache License 1.0 (×1): **to the Inbox** as Apache License 1.0 (leak): Published Apache license, listed in SPDX as Apache-1.0, though far less known than 2.0.
+- Adaptive Public License 1.0 (×1): **to the Inbox** as Adaptive Public License 1.0 (race): Published open-source license, listed in SPDX as APL-1.0.
+- App::s2p License (×1): not an answer: A CPAN module's license metadata, not a named established or SPDX-listed license.
+- Apple Public Source License 1.0 (×1): **to the Inbox** as Apple Public Source License 1.0 (race): Published Apple license, listed in SPDX as APSL-1.0.
+- Apple Public Source License 1.1 (×1): **to the Inbox** as Apple Public Source License 1.1 (race): Published Apple license, listed in SPDX as APSL-1.1.
+- Apple Public Source License 1.2 (×1): **to the Inbox** as Apple Public Source License 1.2 (race): Published Apple license, listed in SPDX as APSL-1.2.
+- Apple Public Source License 2.0 (×1): **to the Inbox** as Apple Public Source License 2.0 (leak): Published Apple license, listed in SPDX as APSL-2.0.
+- Artistic License 1.0 (×1): **to the Inbox** as Artistic License 1.0 (leak): Established Perl-related license, listed in SPDX as Artistic-1.0.
+- Artistic License 1.0 w/clause 8 (×1): **to the Inbox** as Artistic License 1.0 w/clause 8 (race): Variant of the Artistic License, listed in SPDX as Artistic-1.0-cl8.
+- Aspell Russian License (×1): **to the Inbox** as Aspell Russian License (heisenbug): Dictionary license for Aspell, listed in SPDX as Aspell-RU.
+- ASWF Digital Assets License version 1.0 (×1): **to the Inbox** as ASWF Digital Assets License 1.0 (race): Published Academy Software Foundation license, listed in SPDX as ASWF-Digital-Assets-1.0.
+- ASWF Digital Assets License 1.1 (×1): **to the Inbox** as ASWF Digital Assets License 1.1 (race): Published Academy Software Foundation license, listed in SPDX as ASWF-Digital-Assets-1.1.
+- atc Game License (×1): not an answer: No known established or SPDX-listed license by this name.
+- Baekmuk License (×1): **to the Inbox** as Baekmuk License (heisenbug): Korean font license, listed in SPDX as Baekmuk.
+- Bahyph License (×1): **to the Inbox** as Bahyph License (heisenbug): Hyphenation data license, listed in SPDX as Bahyph.
+- Barr License (×1): **to the Inbox** as Barr License (heisenbug): Published license, listed in SPDX as Barr.
+- bcrypt Solar Designer License (×1): **to the Inbox** as bcrypt Solar Designer License (heisenbug): License of the bcrypt implementation, listed in SPDX as bcrypt-Solar-Designer.
+- Beerware License (×1): **to the Inbox** as Beerware License (leak): Established permissive license, listed in SPDX as Beerware.
+- Bitstream Charter Font License (×1): **to the Inbox** as Bitstream Charter Font License (race): Established font license, listed in SPDX as Bitstream-Charter.
+- Bitstream Vera Font License (×1): **to the Inbox** as Bitstream Vera Font License (race): Established font license, listed in SPDX as Bitstream-Vera.
+- BitTorrent Open Source License v1.0 (×1): **to the Inbox** as BitTorrent Open Source License v1.0 (race): Published open-source license, listed in SPDX as BitTorrent-1.0.
+- BitTorrent Open Source License v1.1 (×1): **to the Inbox** as BitTorrent Open Source License v1.1 (race): Published open-source license, listed in SPDX as BitTorrent-1.1.
+- SQLite Blessing (×1): **to the Inbox** as SQLite Blessing (race): Public-domain-style dedication used by SQLite, listed in SPDX as blessing.
+- Blue Oak Model License 1.0.0 (×1): **to the Inbox** as Blue Oak Model License 1.0.0 (race): Published permissive license, listed in SPDX as BlueOak-1.0.0.
+- Buena Onda License Agreement v1.1 (×1): not an answer: No known established or SPDX-listed license by this name.
+- Borceux license (×1): not an answer: No known software license by this name; Borceux is a mathematician, not a license author.
+- Brian Gladman 2-Clause License (×1): the model's name 'Brian-Gladman-2-Clause' is already in the bank: Listed in the SPDX license list as a permissive two-clause license by Brian Gladman.
+- Brian Gladman 3-Clause License (×1): the model's name 'Brian-Gladman-3-Clause' is already in the bank: Listed in the SPDX license list as a permissive three-clause license by Brian Gladman.
+- BSD 1-Clause License (×1): the model's name 'BSD-1-Clause' is already in the bank: SPDX identifier for a minimal one-clause BSD-style permissive license.
+- BSD 2-Clause "Simplified" License (×1): **to the Inbox** as BSD 2-Clause "Simplified" License (npe): The standard SPDX BSD-2-Clause license, widely used and commonly recalled.
+- BSD-2-Clause Plus Patent License (×1): **to the Inbox** as BSD-2-Clause Plus Patent License (race): SPDX identifier BSD-2-Clause-Patent, a BSD-2-Clause variant with an express patent grant.
+- BSD 2-Clause pkgconf disclaimer variant (×1): **to the Inbox** as BSD-2-Clause pkgconf disclaimer variant (heisenbug): SPDX identifier BSD-2-Clause-pkgconf-disclaimer, a variant used by the pkgconf project.
+- BSD 2-Clause with views sentence (×1): **to the Inbox** as BSD 2-Clause with views sentence (heisenbug): SPDX identifier BSD-2-Clause-Views, a BSD-2-Clause variant with an extra sentence.
+- BSD 3-Clause "New" or "Revised" License (×1): **to the Inbox** as BSD 3-Clause "New" or "Revised" License (npe): The standard SPDX BSD-3-Clause license, widely used and commonly recalled.
+- BSD 3-Clause acpica variant (×1): **to the Inbox** as BSD-3-Clause-acpica (heisenbug): SPDX identifier for the BSD-3-Clause variant used by the ACPICA project.
+- BSD with attribution (×1): the model's name 'BSD-3-Clause-Attribution' is already in the bank: SPDX identifier BSD-3-Clause-Attribution, a BSD-3-Clause variant requiring attribution.
+- BSD 3-Clause Clear License (×1): **to the Inbox** as BSD 3-Clause Clear License (race): SPDX identifier BSD-3-Clause-Clear, the no-patent-grant variant of BSD-3-Clause.
+- BSD 3-Clause Flex variant (×1): **to the Inbox** as BSD-3-Clause-flex (heisenbug): SPDX identifier for the BSD-3-Clause variant used by the Flex project.
+- Hewlett-Packard BSD variant license (×1): not an answer: Not confidently matched to a specific named SPDX or published license, so treated as unsure.
+- BSD 3-Clause Modification (×1): **to the Inbox** as BSD-3-Clause-Modification (heisenbug): SPDX identifier for a BSD-3-Clause variant with a modification clause.
+- BSD 3-Clause No Military License (×1): **to the Inbox** as BSD-3-Clause-No-Military-License (heisenbug): SPDX identifier for a BSD-3-Clause variant forbidding military use.
+- BSD 3-Clause No Nuclear License (×1): **to the Inbox** as BSD-3-Clause-No-Nuclear-License (heisenbug): SPDX identifier for a BSD-3-Clause variant forbidding nuclear use.
+- BSD 3-Clause No Nuclear License 2014 (×1): **to the Inbox** as BSD-3-Clause-No-Nuclear-License-2014 (heisenbug): SPDX identifier for the 2014 revision of the BSD-3-Clause no-nuclear-use license.
+- BSD 3-Clause No Nuclear Warranty (×1): **to the Inbox** as BSD-3-Clause-No-Nuclear-Warranty (heisenbug): SPDX identifier for a BSD-3-Clause variant with a no-nuclear-warranty clause.
+- BSD 3-Clause Open MPI variant (×1): **to the Inbox** as BSD-3-Clause-Open-MPI (heisenbug): SPDX identifier for the BSD-3-Clause variant used by Open MPI.
+- BSD 3-Clause Sun Microsystems (×1): the model's name 'BSD-3-Clause-Sun' is already in the bank: SPDX identifier for the BSD-3-Clause variant from Sun Microsystems.
+- BSD 3-Clause Tso variant (×1): **to the Inbox** as BSD-3-Clause-Tso (heisenbug): SPDX identifier for a BSD-3-Clause variant associated with Theodore Ts'o's e2fsprogs.
+- BSD 4-Clause "Original" or "Old" License (×1): **to the Inbox** as BSD 4-Clause "Original" or "Old" License (race): SPDX identifier BSD-4-Clause, the original BSD license with the advertising clause.
+- BSD 4.3 RENO License (×1): the model's name 'BSD-4.3RENO' is already in the bank: SPDX identifier for the BSD 4.3 Reno-era permissive license.
+- BSD 4.3 TAHOE License (×1): the model's name 'BSD-4.3TAHOE' is already in the bank: SPDX identifier for the BSD 4.3 Tahoe-era permissive license.
+- BSD Advertising Acknowledgement License (×1): **to the Inbox** as BSD Advertising Acknowledgement License (race): SPDX identifier BSD-Advertising-Acknowledgement, a variant of the original BSD license.
+- BSD (×1): **to the Inbox** as BSD (off-by-one): The BSD License family is the most widely known permissive license name.
+- BSD with Attribution and HPND disclaimer (×1): not an answer: Not a single recognised license; it combines terms from separate licenses.
+- BSD Mark Modifications License (×1): **to the Inbox** as BSD Mark Modifications License (race): SPDX identifier BSD-Mark-Modifications.
+- Systemics BSD variant license (×1): not an answer: Unable to confirm this as a named, published license.
+- Systemics W3Works BSD variant license (×1): not an answer: Unable to confirm this as a named, published license.
+- Boost Software License 1.0 (×1): **to the Inbox** as Boost Software License 1.0 (npe): SPDX identifier BSL-1.0, widely used by C++ libraries.
+- Buddy License (×1): not an answer: Unable to confirm this as a named, published software license.
+- Bugroff License (×1): not an answer: Unable to confirm this as a named, published software license.
+- Business Source License 1.1 (×1): **to the Inbox** as Business Source License 1.1 (leak): SPDX identifier BUSL-1.1, published by MariaDB and used by many projects.
+- bzip2 and libbzip2 License v1.0.6 (×1): **to the Inbox** as bzip2 and libbzip2 License v1.0.6 (race): SPDX identifier bzip2-1.0.6.
+- Computational Use of Data Agreement v1.0 (×1): not an answer: It is a data licence, not a software distribution licence.
+- Cryptographic Autonomy License 1.0 (×1): **to the Inbox** as Cryptographic Autonomy License 1.0 (heisenbug): SPDX identifier CAL-1.0.
+- Caldera License (×1): **to the Inbox** as Caldera License (race): SPDX identifier Caldera, from Caldera International.
+- Catharon License (×1): **to the Inbox** as Catharon License (heisenbug): SPDX identifier Catharon.
+- Creative Commons Attribution 1.0 Generic (×1): **to the Inbox** as Creative Commons Attribution 1.0 Generic (heisenbug): SPDX identifier CC-BY-1.0.
+- Creative Commons Attribution 2.0 Generic (×1): **to the Inbox** as Creative Commons Attribution 2.0 Generic (heisenbug): SPDX identifier CC-BY-2.0.
+- Creative Commons Attribution 2.5 Generic (×1): **to the Inbox** as Creative Commons Attribution 2.5 Generic (heisenbug): SPDX identifier CC-BY-2.5.
+- Creative Commons Attribution 2.5 Australia (×1): **to the Inbox** as Creative Commons Attribution 2.5 Australia (heisenbug): SPDX identifier CC-BY-2.5-AU.
+- Creative Commons Attribution 3.0 Unported (×1): **to the Inbox** as Creative Commons Attribution 3.0 Unported (leak): SPDX identifier CC-BY-3.0, the common unported version.
+- Creative Commons Attribution 3.0 Austria (×1): **to the Inbox** as Creative Commons Attribution 3.0 Austria (heisenbug): SPDX identifier CC-BY-3.0-AT.
+- Creative Commons Attribution 3.0 Australia (×1): **to the Inbox** as Creative Commons Attribution 3.0 Australia (heisenbug): SPDX identifier CC-BY-3.0-AU.
+- Creative Commons Attribution 3.0 Germany (×1): **to the Inbox** as Creative Commons Attribution 3.0 Germany (heisenbug): SPDX identifier CC-BY-3.0-DE.
+- Creative Commons Attribution 3.0 IGO (×1): **to the Inbox** as Creative Commons Attribution 3.0 IGO (heisenbug): SPDX identifier CC-BY-3.0-IGO.
+- Creative Commons Attribution 3.0 Netherlands (×1): **to the Inbox** as Creative Commons Attribution 3.0 Netherlands (heisenbug): SPDX identifier CC-BY-3.0-NL.
+- Creative Commons Attribution 3.0 United States (×1): **to the Inbox** as Creative Commons Attribution 3.0 United States (race): Published CC license, listed in SPDX as CC-BY-3.0-US.
+- Creative Commons Attribution 4.0 International (×1): **to the Inbox** as Creative Commons Attribution 4.0 International (leak): Widely used published CC license, listed in SPDX as CC-BY-4.0.
+- Creative Commons Attribution Share Alike 2.1 Japan (×1): **to the Inbox** as Creative Commons Attribution Share Alike 2.1 Japan (heisenbug): Jurisdiction-ported CC license, listed in SPDX as CC-BY-SA-2.1-JP.
+- Creative Commons Attribution-ShareAlike 3.0 IGO (×1): **to the Inbox** as Creative Commons Attribution-ShareAlike 3.0 IGO (heisenbug): Published CC license for intergovernmental organisations, listed in SPDX as CC-BY-SA-3.0-IGO.
+- Creative Commons Public Domain Mark 1.0 Universal (×1): not an answer: CC describes the Public Domain Mark as a labelling tool, not a license.
+- Creative Commons Share Alike 1.0 Generic (×1): **to the Inbox** as Creative Commons Share Alike 1.0 Generic (heisenbug): Early published CC share-alike license, corresponding to SPDX CC-BY-SA-1.0.
+- Creative Commons Zero v1.0 Universal (×1): **to the Inbox** as Creative Commons Zero v1.0 Universal (leak): Well-known public domain dedication, listed in SPDX as CC0-1.0.
+- Common Development and Distribution License 1.0 (×1): **to the Inbox** as Common Development and Distribution License 1.0 (race): Sun/Oracle open-source license, listed in SPDX as CDDL-1.0.
+- Common Development and Distribution License 1.1 (×1): **to the Inbox** as Common Development and Distribution License 1.1 (race): Revised CDDL, listed in SPDX as CDDL-1.1.
+- Common Documentation License 1.0 (×1): not an answer: Not a license I can confirm as an established published or SPDX license.
+- Community Data License Agreement Permissive 1.0 (×1): **to the Inbox** as Community Data License Agreement Permissive 1.0 (heisenbug): Linux Foundation data license, listed in SPDX as CDLA-Permissive-1.0.
+- Community Data License Agreement Permissive 2.0 (×1): **to the Inbox** as Community Data License Agreement Permissive 2.0 (heisenbug): Revised CDLA permissive license, listed in SPDX as CDLA-Permissive-2.0.
+- Community Data License Agreement Sharing 1.0 (×1): **to the Inbox** as Community Data License Agreement Sharing 1.0 (heisenbug): Linux Foundation data sharing license, listed in SPDX as CDLA-Sharing-1.0.
+- CeCILL Free Software License Agreement v1.0 (×1): **to the Inbox** as CeCILL Free Software License Agreement v1.0 (heisenbug): French open-source license, listed in SPDX as CECILL-1.0.
+- CeCILL Free Software License Agreement v1.1 (×1): **to the Inbox** as CeCILL Free Software License Agreement v1.1 (heisenbug): French open-source license, listed in SPDX as CECILL-1.1.
+- CeCILL Free Software License Agreement v2.0 (×1): **to the Inbox** as CeCILL Free Software License Agreement v2.0 (race): French open-source license, listed in SPDX as CECILL-2.0.
+- CeCILL Free Software License Agreement v2.1 (×1): **to the Inbox** as CeCILL Free Software License Agreement v2.1 (race): French open-source license, listed in SPDX as CECILL-2.1.
+- CeCILL-B Free Software License Agreement (×1): **to the Inbox** as CeCILL-B Free Software License Agreement (heisenbug): BSD-compatible CeCILL variant, listed in SPDX as CECILL-B.
+- CeCILL-C Free Software License Agreement (×1): **to the Inbox** as CeCILL-C Free Software License Agreement (heisenbug): LGPL-compatible CeCILL variant, listed in SPDX as CECILL-C.
+- CERN Open Hardware Licence v1.1 (×1): **to the Inbox** as CERN Open Hardware Licence v1.1 (race): Published CERN license (hardware-focused), listed in SPDX as CERN-OHL-1.1.
+- CERN Open Hardware Licence v1.2 (×1): **to the Inbox** as CERN Open Hardware Licence v1.2 (race): Published CERN license (hardware-focused), listed in SPDX as CERN-OHL-1.2.
+- CERN Open Hardware Licence Version 2 (×1): **to the Inbox** as CERN Open Hardware Licence Version 2 (race): Published CERN license (hardware-focused), listed in SPDX as CERN-OHL-2.0.
+- CFITSIO License (×1): **to the Inbox** as CFITSIO License (heisenbug): Permissive license used by NASA's CFITSIO library, an established published license.
+- check-cvs License (×1): **to the Inbox** as check-cvs License (heisenbug): Obscure permissive license listed in SPDX as check-cvs.
+- Checkmk License (×1): not an answer: Checkmk's terms are proprietary and not an SPDX or established published open license that I can confirm.
+- Clips License (×1): not an answer: I can't confirm this as a published software license.
+- CMU Mach License (×1): **to the Inbox** as CMU Mach License (race): A published Carnegie Mellon license for the Mach kernel, close to the MIT-CMU permissive family.
+- CNRI Jython License (×1): **to the Inbox** as CNRI Jython License (race): The CNRI license under which Jython was distributed, listed in SPDX as CNRI-Jython.
+- CNRI Python License (×1): **to the Inbox** as CNRI Python License (leak): The historical CNRI license for Python releases, listed in SPDX as CNRI-Python.
+- Copyfree Open Innovation License (×1): **to the Inbox** as Copyfree Open Innovation License (heisenbug): A published copyfree license, listed in SPDX as COIL-1.0.
+- Community Specification License 1.0 (×1): **to the Inbox** as Community Specification License 1.0 (race): A published open specification license, listed in SPDX as Community-Spec-1.0.
+- Condor Public License v1.1 (×1): **to the Inbox** as Condor Public License v1.1 (race): A published license for the Condor software, listed in SPDX as Condor-1.1.
+- Cornell Lossless JPEG License (×1): **to the Inbox** as Cornell Lossless JPEG License (heisenbug): A published Cornell license for lossless JPEG code, listed in SPDX as Cornell-Lossless-JPEG.
+- Common Public Attribution License 1.0 (×1): **to the Inbox** as Common Public Attribution License 1.0 (leak): A published OSI-approved license, listed in SPDX as CPAL-1.0.
+- Common Public License 1.0 (×1): **to the Inbox** as Common Public License 1.0 (npe): A well-known IBM-originated OSI-approved license, listed in SPDX as CPL-1.0.
+- Code Project Open License 1.02 (×1): **to the Inbox** as Code Project Open License 1.02 (race): A published license from The Code Project, listed in SPDX as CPOL-1.02.
+- Cronyx License (×1): not an answer: I'm not confident this is a standard published or SPDX-listed software license.
+- Crossword License (×1): **to the Inbox** as Crossword License (heisenbug): A permissive license used by the Crossword project, listed in SPDX as Crossword.
+- CryptoSwift License (×1): not an answer: This is a project-specific license, not an established or SPDX-listed license.
+- CrystalStacker License (×1): **to the Inbox** as CrystalStacker License (heisenbug): A published license for the Crystal Stacker game, listed in SPDX as CrystalStacker.
+- CUA Office Public License v1.0 (×1): **to the Inbox** as CUA Office Public License v1.0 (heisenbug): A published Computer Universe Associates license, listed in SPDX as CUA-OPL-1.0.
+- Cube License (×1): not an answer: I can't identify this as an established or SPDX-listed software license.
+- Common Vulnerability Enumeration ToU License (×1): not an answer: This is a terms-of-use for CVE data, not a license for distributing software.
+- Deutsche Freie Software Lizenz (×1): **to the Inbox** as Deutsche Freie Software Lizenz (race): A published German free software license, listed in SPDX as D-FSL-1.0.
+- DEC 3-Clause License (×1): **to the Inbox** as DEC 3-Clause License (race): A BSD-style license from Digital Equipment Corporation, listed in SPDX as BSD-3-Clause-DEC.
+- diffmark license (×1): **to the Inbox** as diffmark license (heisenbug): A published permissive license for the diffmark tool, listed in SPDX as diffmark.
+- Data licence Germany (×1): not an answer: This is a license for open data, not a license for distributing software.
+- DOC License (×1): **to the Inbox** as DOC License (heisenbug): A published permissive license from the DOC software lineage, listed in SPDX as DOC.
+- DocBook DTD License (×1): not an answer: I'm not sure a DocBook DTD-specific license is an established or SPDX-listed entry.
+- DocBook Schema License (×1): **to the Inbox** as DocBook Schema License (heisenbug): A published license for DocBook schemas, listed in SPDX as DocBook-Schema.
+
+## sorting-algorithm · Name a sorting algorithm
+
+- Swaps for "in-place" algorithms (×1): not an answer: This describes a property of algorithms rather than naming a specific sorting algorithm.
+- K-sorted sequence (×1): not an answer: This is a kind of input sequence, not an algorithm that sorts one.
+- Quantum sort (×1): not an answer: I am not confident it is a established, named sorting algorithm, so I cannot confirm membership.
+- Array (×1): not an answer: This is a data structure, not a sorting algorithm.
+- Associative array (×1): not an answer: This is a data structure, not a sorting algorithm.
+- Binary search tree (×1): not an answer: This is a data structure, not a sorting algorithm.
+- Fenwick tree (×1): not an answer: This is a data structure, not a sorting algorithm.
+- Graph (×1): not an answer: This is a data structure, not a sorting algorithm.
+- Hash table (×1): not an answer: This is a data structure, not a sorting algorithm.
+- Heap (×1): not an answer: This is a data structure; heapsort is the sorting algorithm built on it.
+- Linked list (×1): not an answer: This is a data structure, not a sorting algorithm.
+- Queue (×1): not an answer: This is a data structure, not a sorting algorithm.
+- Segment tree (×1): not an answer: This is a data structure, not a sorting algorithm.
+- Stack (×1): not an answer: This is a data structure, not a sorting algorithm.
+- String (×1): not an answer: This is a data type, not a sorting algorithm.
+- Tree (×1): not an answer: This is a data structure, not a sorting algorithm.
+- Trie (×1): not an answer: This is a data structure, not a sorting algorithm.
+- Backtracking (×1): not an answer: This is a problem-solving technique, not a sorting algorithm.
+- Binary search (×1): not an answer: This is a searching algorithm, not a sorting algorithm.
+- Breadth-first search (×1): not an answer: This is a graph traversal algorithm, not a sorting algorithm.
+- Brute-force search (×1): not an answer: This is a general search strategy, not a sorting algorithm.
+- Depth-first search (×1): not an answer: This is a graph traversal algorithm, not a sorting algorithm.
+- Divide and conquer (×1): not an answer: This is a design paradigm, not a specific sorting algorithm.
+- Dynamic programming (×1): not an answer: This is a design paradigm, not a sorting algorithm.
+- Graph traversal (×1): not an answer: This is a category of graph algorithms, not a sorting algorithm.
+- Fold (×1): not an answer: Fold is a higher-order function pattern, not a sorting algorithm.
+- Greedy (×1): not an answer: Greedy is a general algorithm design paradigm, not a sorting algorithm.
+- Hash function (×1): not an answer: A hash function maps data to fixed-size values and does not sort anything.
+- Minimax (×1): not an answer: Minimax is a game-tree decision rule, not a sorting algorithm.
+- Online (×1): not an answer: Online describes a processing model, not a named sorting algorithm.
+- Randomized (×1): not an answer: Randomized is a property of algorithms, not a named sorting algorithm.
+- Recursion (×1): not an answer: Recursion is a programming technique, not a sorting algorithm.
+- Root-finding (×1): not an answer: Root-finding is a numerical problem class, not a sorting algorithm.
+- Sorting (×1): not an answer: Sorting is the general task, not a named sorting algorithm.
+- Streaming (×1): not an answer: Streaming is a data-processing model, not a sorting algorithm.
+- Sweep line (×1): not an answer: Sweep line is a geometric algorithm technique, not a sorting algorithm.
+- Topological sorting (×1): not an answer: Topological sort orders the vertices of a graph, not a sequence, so it is not a sorting algorithm in the asked sense.
+- List of data structures (×1): not an answer: This is a Wikipedia list article, not an algorithm.
+- List of algorithms (×1): not an answer: This is a Wikipedia list article, not a specific algorithm.
+- Computational complexity theory (×1): not an answer: This is a field of theoretical computer science, not a sorting algorithm.
+- Big O notation (×1): not an answer: Big O is a notation for growth rates, not a sorting algorithm.
+- Total order (×1): not an answer: Total order is a mathematical ordering relation, not an algorithm.
+- Lists (×1): not an answer: Lists are a data structure, not a sorting algorithm.
+- Inplacement (×1): not an answer: Not a recognised term; the property is called in-place, and it is not an algorithm.
+- Stability (×1): not an answer: Stability is a property of sorts, not a named sorting algorithm.
+- Comparison sort (×1): not an answer: Comparison sort is a broad category of sorting algorithms, not one named algorithm.
+- Adaptive sort (×1): not an answer: Adaptive is a property describing sorts that benefit from presortedness, not one named algorithm.
+- Sorting network (×1): **to the Inbox** as Sorting network (leak): A sorting network is a named sorting model built from fixed comparators, such as Batcher's networks.
+- Integer sorting (×1): not an answer: Integer sorting is a problem category covering algorithms such as radix sort, not one named algorithm.
+- X + Y sorting (×1): not an answer: X + Y sorting names a problem of sorting pairwise sums, not a general sorting algorithm for a sequence.
+- Transdichotomous model (×1): not an answer: It is a model of computation, not a sorting algorithm.
+- Proportion extend sort (×1): **to the Inbox** as Proportion extend sort (race): A real, named sorting algorithm listed in reference catalogues of sorting methods.
+- Cartesian tree sort (×1): **to the Inbox** as Cartesian tree sort (race): A real tree-based sorting method that builds and reads out a Cartesian tree.
+- Weak-heap sort (×1): **to the Inbox** as Weak-heap sort (race): A real heap-based sorting algorithm described by Dutton in 1993.
+- Splaysort (×1): **to the Inbox** as Splaysort (leak): A real sorting algorithm that inserts into a splay tree and reads it back in order.
+- Cascade merge sort (×1): **to the Inbox** as Cascade merge sort (race): A real external merge sort variant that uses cascaded merge phases.
+- Polyphase merge sort (×1): **to the Inbox** as Polyphase merge sort (leak): A real external merge sort that distributes runs unevenly across tapes or files.
+- American flag sort (×1): **to the Inbox** as American flag sort (race): A real in-place MSD radix sort variant named for its flag-like partitioning.
+- Interpolation sort (×1): **to the Inbox** as Interpolation sort (leak): A real distribution-based sort that places elements using interpolated bucket positions.
+- Flashsort (×1): **to the Inbox** as Flashsort (race): A real distribution sort published by Neubert in 1998.
+- Spreadsort (×1): **to the Inbox** as Spreadsort (race): A real hybrid radix and comparison sort by Steven Ross, included in Boost.
+- Topological sorting Pre-topological order (×1): not an answer: Topological sorting orders a graph rather than sorting a sequence, and 'pre-topological order' is not a real term.
+- Name (×1): not an answer: It is a generic word or joke, not a sorting algorithm.
+- In-Place Merge Sort (×1): **to the Inbox** as In-place merge sort (leak): A real merge sort variant that avoids a separate auxiliary buffer.
+- Fluxsort (×1): **to the Inbox** as Fluxsort (race): A real modern adaptive stable sort by Igor van den Hoven.
+- Crumsort (×1): **to the Inbox** as Crumsort (race): A real hybrid in-place sort by Igor van den Hoven.
+- LSD Radix Sort (×1): **to the Inbox** as LSD radix sort (npe): A real, widely taught radix sort that processes digits from least significant to most significant.
+- MSD Radix Sort (×1): **to the Inbox** as MSD radix sort (npe): A real, widely taught radix sort that processes digits from most significant to least significant.
+- Spaghetti (×1): not an answer: Ambiguous; it could mean the named spaghetti sort, but it is not clearly a specific algorithm name as typed.
+- Algorithm (×1): not an answer: It is a generic term, not a named sorting algorithm.
+- Binary insertion sort (×1): **to the Inbox** as Binary insertion sort (leak): A real insertion sort variant that uses binary search to find each insertion point.
+- Non-recursive quicksort (×1): not an answer: It describes an implementation style of quicksort rather than a distinct named algorithm.
+- Recursive quicksort (×1): not an answer: It describes an implementation style of quicksort rather than a distinct named algorithm.
+- Data structures (×1): not an answer: It is a general category, not a sorting algorithm.
+- Algorithms and algorithmic paradigms (×1): not an answer: It is a general category, not a sorting algorithm.
+- List of data structures List of algorithms (×1): not an answer: This is a Wikipedia-style page title, not a sorting algorithm.
+- Theory (×1): not an answer: This is a general field, not a sorting algorithm.
+- Exchange sorts (×1): not an answer: This is a category of sorting algorithms, not a single named algorithm.
+- Selection sorts (×1): not an answer: This is a category of sorting algorithms, not a single named algorithm.
+- Insertion sorts (×1): not an answer: This is a category of sorting algorithms, not a single named algorithm.
+- Merge sorts (×1): the model's name 'Merge sort' is already in the bank: Plural form of the well-known divide-and-conquer sorting algorithm merge sort.
+- Distribution sorts (×1): not an answer: This is a category of sorting algorithms, not a single named algorithm.
+- Concurrent sorts (×1): not an answer: This is a vague description, not a named sorting algorithm.
+- Hybrid sorts (×1): not an answer: This is a vague category, not a named sorting algorithm.
+- Other (×1): not an answer: This is not a sorting algorithm.
+- Impractical sorts (×1): not an answer: This is a joke category, not a named sorting algorithm.
+- Category (×1): not an answer: This is not a sorting algorithm.
+- numerical order (×1): not an answer: This describes the output of sorting, not an algorithm.
+- efficiency (×1): not an answer: This is a property of algorithms, not a sorting algorithm.
+- canonicalizing (×1): not an answer: This is a process for normalizing values, not a sorting algorithm.
+- monotonic (×1): not an answer: This is a mathematical property, not a sorting algorithm.
+- permutation (×1): not an answer: This is a rearrangement of elements, not a sorting algorithm.
+- data structure (×1): not an answer: This is a general concept, not a sorting algorithm.
+- random access (×1): not an answer: This is a memory access property, not a sorting algorithm.
+- Betty Holberton (×1): not an answer: This is a computer scientist, not a sorting algorithm.
+- binary trees (×1): not an answer: This is a data structure, not a sorting algorithm.
+- Computational complexity (×1): not an answer: This is a field of study, not a sorting algorithm.
+- Best (×1): not an answer: This is not a sorting algorithm.
+- Memory (×1): not an answer: This is a computing resource, not a sorting algorithm.
+- in-place (×1): not an answer: This is a property of algorithms, not a sorting algorithm.
+- adaptive (×1): not an answer: A property of some sorts, not a named algorithm.
+- data set (×1): not an answer: A collection of data, not an algorithm.
+- time complexity (×1): not an answer: A measure of algorithm cost, not an algorithm.
+- Mathematical analysis (×1): not an answer: A field of study, not an algorithm.
+- Comparison sorts (×1): not an answer: A category of sorting algorithms, not a single named one.
+- citation needed (×1): not an answer: A Wikipedia maintenance tag, not an algorithm.
+- Highly parallelizable (×1): not an answer: A property, not a named algorithm.
+- Leonardo sequence (×1): not an answer: A number sequence; it is used by smoothsort but is not a sort itself.
+- binary heap (×1): not an answer: A data structure used by heapsort, not a sorting algorithm.
+- inversions (×1): not an answer: A measure of disorder in a sequence, not an algorithm.
+- spaghetti sort § Analysis (×1): the model's name 'Spaghetti sort' is already in the bank: A real, named analog sorting algorithm documented on Wikipedia; the '§ Analysis' is a section-link artifact.
+- disputed (×1): not an answer: A Wikipedia maintenance tag, not an algorithm.
+- Android (×1): not an answer: A mobile operating system, not an algorithm.
+- Java (×1): not an answer: A programming language, not an algorithm.
+- Python (×1): not an answer: A programming language, not an algorithm.
+- C++ sort (×1): **to the Inbox** as std::sort (npe): The C++ standard library sorting function, implemented as introsort.
+- unstable (×1): not an answer: A property of some sorts, not a named algorithm.
+- linked lists (×1): not an answer: A data structure, not a sorting algorithm.
+- Perl (×1): not an answer: A programming language, not an algorithm.
+- binary tree (×1): not an answer: A data structure, not a sorting algorithm.
+- ordered array (×1): not an answer: A data structure, not an algorithm.
+- Donald Shell (×1): not an answer: A person; Shell sort is the algorithm named after him.
+- open problem (×1): not an answer: A research status, not an algorithm.
+- call stack (×1): not an answer: A runtime data structure, not a sorting algorithm.
+- swapping (×1): not an answer: An operation used by sorts, not a named algorithm.
+- Byte Magazine (×1): not an answer: A computing magazine, not a sorting algorithm.
+- External sorting (×1): **to the Inbox** as External sorting (leak): A named class of sorting algorithms for data too large to fit in memory, such as external merge sort.
+- Algorithms and Data Structures (×1): not an answer: A book title (Wirth's), not a sorting algorithm.
+- Niklaus Wirth (×1): not an answer: A person, not a sorting algorithm.
+- Lilith (×1): not an answer: A historical computer, not a sorting algorithm.
+- system bus (×1): not an answer: A hardware interconnect, not a sorting algorithm.
+- virtual memory (×1): not an answer: A memory-management technique, not a sorting algorithm.
+- partial sorting (×1): not an answer: A problem variant (sorting only part of a sequence), not a named algorithm.
+- selection (×1): the model's name 'Selection sort' is already in the bank: Almost certainly meant as shorthand for selection sort, a named sorting algorithm.
+- quickselect (×1): not an answer: Finds the kth element and does not sort the sequence.
+- Fisher–Yates shuffle (×1): not an answer: Randomly permutes a sequence rather than sorting it.
+- voting systems (×1): not an answer: Not a sorting algorithm.
+- search engines (×1): not an answer: Not a sorting algorithm.
+- Elo rating system (×1): not an answer: A rating method, not a sorting algorithm.
+- Collation (×1): not an answer: A general ordering concept, not a named sorting algorithm.
+- Schwartzian transform (×1): not an answer: A Perl idiom for key-based sorting, not a sorting algorithm itself.
+- Search algorithm (×1): not an answer: Finds items rather than sorting a sequence.
+- Knuth (×1): not an answer: A person, not a sorting algorithm.
+- Sedgewick (×1): not an answer: A person, not a sorting algorithm.
+- "Efficient Sorting by Computer (×1): not an answer: A paper title fragment, not a sorting algorithm.
+- Algorithm implementation (×1): not an answer: A generic phrase, not a named sorting algorithm.
+- Sorting algorithms (×1): not an answer: A generic category, not a named instance.
+- A-level Mathematics (×1): not an answer: A school qualification, not a sorting algorithm.
+- Sorting Algorithm Animations (×1): not an answer: A visualization resource, not a sorting algorithm.
+- Wayback Machine (×1): not an answer: An web archive service, not a sorting algorithm.
+
+## stream-cipher · Name a stream cipher
+
+- HC (×1): the model's name 'HC-128' is already in the bank: HC-128 is an eSTREAM software-oriented stream cipher by Hongjun Wu (HC-256 is its successor).
+- NLS (×1): **to the Inbox** as NLS (heisenbug): NLS is a nonlinear-feedback stream cipher by Ekdahl and Johansson, submitted to NESSIE.
+- Moustique (×1): **to the Inbox** as Moustique (heisenbug): Moustique is a named eSTREAM-candidate stream cipher.
+- NESSIE (×1): not an answer: NESSIE was a European cryptography evaluation project, not a cipher.
+- CRYPTREC (×1): not an answer: CRYPTREC is a Japanese cryptographic evaluation project, not a cipher.
+- FISH (×1): **to the Inbox** as FISH (race): FISH is a Siemens stream cipher based on a Fibonacci-style generator.
+- ORYX (×1): **to the Inbox** as ORYX (heisenbug): ORYX is the stream cipher used in the TETRA radio standard.
+- Pike (×1): **to the Inbox** as Pike (heisenbug): Pike is a stream cipher designed by Ross Anderson in 1994.
+- QUAD (×1): **to the Inbox** as QUAD (heisenbug): QUAD is a multivariate quadratic stream cipher proposed by Berbain et al.
+- RC4+ (×1): **to the Inbox** as RC4+ (race): RC4+ is a published modification of the RC4 stream cipher.
+- VEST (×1): **to the Inbox** as VEST (heisenbug): VEST is a hardware-oriented eSTREAM-candidate stream cipher.
+- LFSR (×1): not an answer: A linear feedback shift register is a building block, not a named cipher.
+- NLFSR (×1): not an answer: A nonlinear feedback shift register is a building block, not a named cipher.
+- T-function (×1): not an answer: T-functions are a general class of functions, not a named cipher.
+- IV (×1): not an answer: An initialization vector is a parameter, not a cipher.
+- Cryptanalysis (×1): not an answer: Cryptanalysis is the study of breaking codes, not a cipher.
+- Cryptocurrency (×1): not an answer: Cryptocurrency is digital money, not a cipher.
+- Cryptosystem (×1): not an answer: A cryptosystem is a general system, not a named cipher.
+- Cryptovirology (×1): not an answer: Cryptovirology is a field studying malware using cryptography, not a cipher.
+- Kleptography (×1): not an answer: Kleptography is the study of covert cryptographic backdoors, not a cipher.
+- Key (×1): not an answer: A key is an input to a cipher, not a cipher.
+- Keygen (×1): not an answer: A keygen is a key-generating tool, not a cipher.
+- Machines (×1): not an answer: Machines is not a named cipher.
+- Ransomware (×1): not an answer: Ransomware is malware, not a cipher.
+- Encryption (×1): not an answer: Encryption is a general process, not a named cipher.
+- Decryption (×1): not an answer: A process, not a named stream cipher.
+- Plaintext (×1): not an answer: Unencrypted data, not a cipher.
+- Codetext (×1): not an answer: Not a named cipher; a non-standard term.
+- Ciphertext (×1): not an answer: Encrypted output, not a cipher.
+- Kademlia (×1): not an answer: A distributed hash table protocol, not a cipher.
+- Steganography (×1): not an answer: Hiding data, not a stream cipher.
+- Category (×1): not an answer: Not a cipher.
+- Cipher (×1): not an answer: Generic term, not a named instance.
+- Edon80 (×1): **to the Inbox** as Edon80 (heisenbug): A named eSTREAM candidate stream cipher.
+- MOSQUITO (×1): **to the Inbox** as MOSQUITO (heisenbug): A named eSTREAM candidate stream cipher by Daemen et al.
+- Pomaranch (×1): **to the Inbox** as Pomaranch (heisenbug): A named eSTREAM candidate stream cipher.
+- ABC (×1): **to the Inbox** as ABC (race): A named stream cipher (Gligoroski et al.) submitted to eSTREAM.
+- DICING (×1): not an answer: Not confidently recognised as a named stream cipher.
+- Hermes8 (×1): **to the Inbox** as Hermes8 (heisenbug): A named eSTREAM candidate stream cipher.
+- SFINKS (×1): **to the Inbox** as SFINKS (heisenbug): A named eSTREAM candidate stream cipher.
+- TSC-3 (×1): not an answer: Not confidently recognised as a named stream cipher.
+- Yamb (×1): not an answer: Not confidently recognised as a stream cipher.
+- ZK-Crypt (×1): not an answer: Not confidently recognised as a named stream cipher.
+- Frogbit (×1): not an answer: A floating plant, not a cipher.
+- Fubuki (×1): **to the Inbox** as Fubuki (heisenbug): A named Hitachi stream cipher submitted to eSTREAM.
+- MAG (×1): **to the Inbox** as MAG (heisenbug): A named stream cipher submitted to eSTREAM.
+- Mir-1 (×1): **to the Inbox** as Mir-1 (heisenbug): A named Russian stream cipher.
+- SSS (×1): not an answer: Not confidently recognised as a named stream cipher.
+- Software (×1): not an answer: Not a cipher.
+- Hardware (×1): not an answer: Not a cipher.
+- Generators (×1): not an answer: A generic term for a concept, not a named stream cipher.
+- Theory (×1): not an answer: A field of study, not a cipher.
+- Attacks (×1): not an answer: A category of cryptanalysis, not a cipher.
+- General (×1): not an answer: A generic word, not a cipher.
+- Mathematics (×1): not an answer: A discipline, not a cipher.
+- "ESTREAM" (×1): not an answer: The name of an ECRYPT project that evaluated stream ciphers, not a cipher itself.
+- JSTOR (×1): not an answer: An academic journal archive, not a cipher.
+- EU (×1): not an answer: A political union, not a cipher.
+- ECRYPT (×1): not an answer: A European research network, not a cipher.
+- Archived (×1): not an answer: A status word, not a cipher.
+- AES (×1): not an answer: A block cipher, not a stream cipher, though it can be run in stream-like modes.
+- MAC (×1): not an answer: A message authentication code, not an encryption cipher.
+- Cryptography (×1): not an answer: A field of study, not a cipher.
+- D. J. Bernstein (×1): not an answer: A cryptographer who designed ciphers, not a cipher.
+- Introduction (×1): not an answer: A generic section title, not a cipher.
+- Achterbahn v1 (×1): **to the Inbox** as Achterbahn v1 (race): An early version of the Achterbahn keystream generator stream cipher.
+- Achterbahn-80 (×1): **to the Inbox** as Achterbahn-80 (leak): A named eSTREAM-era stream cipher from the Achterbahn family.
+- Achterbahn-128 (×1): **to the Inbox** as Achterbahn-128 (leak): A named eSTREAM-era stream cipher from the Achterbahn family.
+- ChaCha6 (×1): **to the Inbox** as ChaCha6 (race): A round-reduced ChaCha variant studied in stream cipher cryptanalysis.
+- ChaCha7 (×1): **to the Inbox** as ChaCha7 (race): A round-reduced ChaCha variant studied in stream cipher cryptanalysis.
+- ChaCha9 (×1): not an answer: Not a recognised named variant; unsure it exists.
+- ChaCha10 (×1): **to the Inbox** as ChaCha10 (leak): A round-reduced ChaCha20 variant that appears in stream cipher analysis.
+- ChaCha11 (×1): not an answer: Not a recognised named variant; unsure it exists.
+- CryptMT v1 (×1): **to the Inbox** as CryptMT v1 (race): The first version of the CryptMT stream cipher by Matsumoto and Nishimura.
+- CryptMT v2 (×1): **to the Inbox** as CryptMT v2 (leak): The second version of the CryptMT stream cipher, an eSTREAM candidate.
+- CryptMT v3 (×1): **to the Inbox** as CryptMT v3 (race): eSTREAM candidate stream cipher by Matsumoto and Nishimura, a later version of CryptMT.
+- DECIM v1 (×1): **to the Inbox** as DECIM v1 (leak): Hardware-oriented eSTREAM candidate stream cipher by Berbain et al., original version.
+- DECIM v2 (×1): **to the Inbox** as DECIM v2 (leak): Revised eSTREAM stream cipher DECIM from Berbain et al.
+- DECIM-128 (×1): **to the Inbox** as DECIM-128 (race): 128-bit-key variant of the DECIM stream cipher family by Berbain et al.
+- DICING v0 (×1): not an answer: Not confident this is a documented stream cipher.
+- DICING v1 (×1): not an answer: Not confident this is a documented stream cipher.
+- DICING v2 (×1): not an answer: Not confident this is a documented stream cipher.
+- F-FCSR-8 (×1): **to the Inbox** as F-FCSR-8 (race): Feedback-with-carry shift register stream cipher family F-FCSR by Arnault and Berger, 8-bit variant.
+- F-FCSR-H (×1): **to the Inbox** as F-FCSR-H (heisenbug): Hardware variant of the F-FCSR stream cipher family by Arnault and Berger.
+- F-FCSR-16 (×1): **to the Inbox** as F-FCSR-16 (race): 16-bit variant of the F-FCSR stream cipher family by Arnault and Berger.
+- GGHN (×1): not an answer: Not confident this is a documented stream cipher.
+- Grain v0 (×1): **to the Inbox** as Grain v0 (npe): Hardware-oriented eSTREAM stream cipher by Hell, Johansson and Meier, original version.
+- Hermes8-128 (×1): **to the Inbox** as Hermes8-128 (race): 128-bit-key variant of the Hermes8 stream cipher family.
+- Hermes8F (×1): **to the Inbox** as Hermes8F (race): Hermes8 stream cipher family variant, F version.
+- Hermes8F-128 (×1): **to the Inbox** as Hermes8F-128 (heisenbug): 128-bit-key variant of the Hermes8F stream cipher.
+- IA (×1): not an answer: Not confident this is a documented stream cipher.
+- MICKEY v1 (×1): **to the Inbox** as MICKEY v1 (leak): Hardware-oriented eSTREAM stream cipher by Babbage and Dodd, first version.
+- MICKEY-128 v1 (×1): **to the Inbox** as MICKEY-128 v1 (race): 128-bit-key version of the MICKEY stream cipher, first revision.
+- MICKEY v2 (×1): **to the Inbox** as MICKEY v2 (npe): Revised MICKEY stream cipher by Babbage and Dodd, eSTREAM final-phase version.
+- MICKEY-128 v2 (×1): **to the Inbox** as MICKEY-128 v2 (leak): 128-bit-key MICKEY stream cipher from Babbage and Dodd, revised version.
+- NGG (×1): not an answer: Not confident this is a documented stream cipher.
+- Polar Bear v1 (×1): not an answer: Not confident this is a documented stream cipher.
+- Polar Bear v2 (×1): not an answer: Not confident this is a documented stream cipher.
+- Pomaranch v2 (×1): **to the Inbox** as Pomaranch v2 (race): Pomaranch stream cipher family, eSTREAM candidate, second version.
+- Pomaranch v3 (×1): **to the Inbox** as Pomaranch v3 (race): Pomaranch stream cipher family, eSTREAM candidate, third version.
+- ProVEST-4 (×1): not an answer: No known stream cipher by this name; appears invented.
+- ProVEST-16 (×1): not an answer: No known stream cipher by this name; appears invented.
+- ProVEST-32 (×1): not an answer: No known stream cipher by this name; appears invented.
+- Py6 (×1): **to the Inbox** as Py6 (heisenbug): Py6 is a named eSTREAM Phase 2 software stream cipher candidate by Biryukov and Wu.
+- Pypy (×1): **to the Inbox** as Pypy (race): Pypy is a named eSTREAM Phase 2 software stream cipher candidate in the Py family.
+- Salsa20/5 (×1): **to the Inbox** as Salsa20/5 (heisenbug): Reduced-round Salsa20 variant analysed in cryptanalysis literature, such as Aumasson et al. 2008.
+- Salsa20/6 (×1): **to the Inbox** as Salsa20/6 (race): Reduced-round Salsa20 variant analysed in cryptanalysis literature, such as Aumasson et al. 2008.
+- Salsa20/7 (×1): **to the Inbox** as Salsa20/7 (race): Reduced-round Salsa20 variant analysed in cryptanalysis literature, such as Aumasson et al. 2008.
+- Salsa20/8 (×1): **to the Inbox** as Salsa20/8 (leak): Reduced-round Salsa20 variant widely cited in cryptanalysis and used in scrypt.
+- Salsa20/9 (×1): not an answer: Not confident this round-reduced variant is a named, documented instance.
+- Salsa20/10 (×1): not an answer: Not confident this round-reduced variant is a named, documented instance.
+- Salsa20/11 (×1): not an answer: Not confident this round-reduced variant is a named, documented instance.
+- Salsa20/12 (×1): **to the Inbox** as Salsa20/12 (leak): Salsa20/12 is the reduced-round version selected in the eSTREAM portfolio.
+- Salsa20/20 (×1): **to the Inbox** as Salsa20/20 (npe): Salsa20/20 is the full 20-round Salsa20 stream cipher by Daniel J. Bernstein.
+- TPypy (×1): not an answer: No known cipher by this name; appears to be a made-up variant of Pypy.
+- TSC-4 (×1): not an answer: Not confident this is a named, documented stream cipher.
+- ZK-Crypt v1 (×1): not an answer: No known stream cipher by this name; appears invented.
+- ZK-Crypt v2 (×1): not an answer: No known stream cipher by this name; appears invented.
+- ZK-Crypt v3 (×1): not an answer: No known stream cipher by this name; appears invented.
+- Py description (×1): not an answer: A description, not the name of a cipher.
+- Py6 description (×1): not an answer: A description, not the name of a cipher.
+
+## tcp-congestion-control-algorithm · Name a TCP congestion control algorithm
+
+FAILED, nothing added: haiku failed after 2 attempts: ValueError: object for '"Fast Retransmit/Fast Recovery"' missing or out of order
+
+## text-editor · Name a text editor
+
+- FIGlet (×1): not an answer: FIGlet renders ASCII art text in banner fonts and does not edit text files.
+- Brief (×1): **to the Inbox** as Brief (leak): Brief is a historical DOS and Amiga programmer's text editor by Underware.
+- Edit application (×1): not an answer: This is a generic description, not a named program.
+- Red (×1): **to the Inbox** as Red (heisenbug): red is a restricted, ed-style line editor in Unix and BSD systems.
+- CP/M 's line editor (×1): the model's name 'ED' is already in the bank: ED is the named line editor shipped with CP/M.
+- Outliner (×1): not an answer: Outliner is a software category, not a named program.
+- Comparison of text editors (×1): not an answer: This is a Wikipedia article title, not a program.
+- List of HTML editors (×1): not an answer: This is a Wikipedia list title, not a program.
+- List of integrated development environments (×1): not an answer: This is a Wikipedia list title, not a program.
+- List of word processor programs (×1): not an answer: This is a Wikipedia list title, not a program.
+- Name (×1): not an answer: This is a generic word, not a named program.
+- Extensible Versatile Editor (×1): the model's name 'EVE' is already in the bank: EVE (Extensible Versatile Editor) is a real VMS-era text editor.
+- Apache OpenOffice Writer (×1): not an answer: Writer is a word processor for rich documents, not a plain-text editor.
+- Arachnophilia (×1): **to the Inbox** as Arachnophilia (heisenbug): Arachnophilia is a real Windows HTML and text editor.
+- CodeWright (×1): **to the Inbox** as CodeWright (leak): CodeWright is a real Windows programmer's text editor by Premia Corporation.
+- E Text Editor (×1): not an answer: I cannot confirm a real program by this name.
+- Eddie (×1): not an answer: I cannot confirm a real text editor by this name.
+- Epsilon (×1): **to the Inbox** as Epsilon (race): Epsilon is a real Emacs-like text editor from Lugaru Software.
+- GoldED (×1): **to the Inbox** as GoldED (heisenbug): GoldED is a real text editor used in the FidoNet and Amiga communities.
+- HxD (×1): not an answer: HxD is a hex editor for binary data, not a plain-text editor.
+- iA Writer (×1): **to the Inbox** as iA Writer (leak): iA Writer is a real plain-text and Markdown writing app by Information Architects.
+- Kedit (×1): **to the Inbox** as KEDIT (race): KEDIT is a real full-screen text editor from Mansfield Software for VM/CMS.
+- Kile (×1): **to the Inbox** as Kile (race): Kile is a real KDE editor for LaTeX source files.
+- Lapis (×1): not an answer: I cannot confirm a real text editor by this name.
+- Leo (×1): **to the Inbox** as Leo (race): Leo is a real outline-based Python editor that edits plain text files.
+- LibreOffice Writer (×1): not an answer: It is a word processor for rich documents, not a plain-text editor.
+- Light Table (×1): **to the Inbox** as Light Table (leak): It is a real code editor for editing plain-text source files.
+- mcedit (×1): **to the Inbox** as mcedit (race): It is the built-in terminal text editor of Midnight Commander.
+- Pe (×1): not an answer: Unsure whether this names a specific text editor.
+- PolyEdit (×1): not an answer: Unsure whether this names a real text editor.
+- TED Notepad (×1): **to the Inbox** as TED Notepad (race): It is a real freeware Windows text editor.
+- Tex-Edit Plus (×1): **to the Inbox** as Tex-Edit Plus (heisenbug): It is a real Mac text editor.
+- TeXnicCenter (×1): **to the Inbox** as TeXnicCenter (leak): It is a real Windows editor for LaTeX source files.
+- TeXShop (×1): **to the Inbox** as TeXShop (leak): It is a real Mac editor for LaTeX source files.
+- The SemWare Editor (×1): **to the Inbox** as The SemWare Editor (race): It is a real text editor, known as TSE.
+- Ulysses (×1): not an answer: It is a writing app for rich Markdown documents, not a plain-text editor.
+- Visual Studio Code [ 27 ] (×1): the model's name 'Visual Studio Code' is already in the bank: It is a real, widely used code editor for plain-text files.
+- WinEdt (×1): **to the Inbox** as WinEdt (heisenbug): It is a real Windows text and LaTeX editor.
+- X11 Xedit (×1): the model's name 'Xedit' is already in the bank: It is a real text editor for the X Window System.
+- EDIX (×1): not an answer: Unsure whether this names a real text editor.
+- EDITOR (×1): not an answer: It is a generic term or environment variable, not a named program.
+- ECCE (×1): not an answer: Unsure whether this names a text editor.
+- SETEDIT (×1): not an answer: Unsure whether this names a real text editor.
+- BusyBox [ 33 ] (×1): not an answer: It is a multi-call utility suite, not a text editor.
+- sed (×1): **to the Inbox** as sed (leak): It is a real stream editor that edits plain text.
+- Cocoa text system (×1): not an answer: It is a macOS text framework, not a standalone editor program.
+- Scintilla (×1): not an answer: It is an editing component library, not an editor program.
+- Text Processing Utility (×1): not an answer: It is a generic description, not a named program.
+- ClArtistic (×1): not an answer: It does not correspond to a known text editor.
+- OpenVMS (×1): not an answer: It is an operating system, not a text editor.
+- Unix-like (×1): not an answer: A family of operating systems, not a text editor.
+- TPU (×1): **to the Inbox** as TPU (race): Text Processing Utility, a DEC VMS text editor.
+- Lua (×1): not an answer: A programming language, not a text editor.
+- MIT (×1): not an answer: A university, not a text editor.
+- GPL-2.0-only (×1): not an answer: A software license, not a text editor.
+- Rob Pike (×1): not an answer: A person, not a text editor.
+- Proprietary (×1): not an answer: A licensing category, not a text editor.
+- Apache OpenOffice Suite (×1): not an answer: An office suite, not primarily a plain text editor.
+- StarOffice (×1): not an answer: An office suite, not primarily a plain text editor.
+- Apache-2.0 (×1): not an answer: A software license, not a text editor.
+- Free software (×1): not an answer: A concept, not a text editor.
+- HTML (×1): not an answer: A markup language, not a text editor.
+- CSS (×1): not an answer: A style sheet language, not a text editor.
+- JavaScript (×1): not an answer: A programming language, not a text editor.
+- Chromium (×1): not an answer: A web browser, not a text editor.
+- Node.js (×1): not an answer: A JavaScript runtime, not a text editor.
+- Macintosh (×1): not an answer: A computer line, not a text editor.
+- System Software 6 (×1): not an answer: An operating system version, not a text editor.
+- Chromium Embedded Framework (×1): not an answer: A framework for embedding browsers, not a text editor.
+- HTML editor (×1): not an answer: A generic category, not a named program.
+- Freeware (×1): not an answer: A licensing category, not a text editor.
+- IBM (×1): not an answer: A company, not a text editor.
+- OS/2 (×1): not an answer: An operating system, not a text editor.
+- BeOS (×1): not an answer: An operating system, not a text editor.
+- Linux (×1): not an answer: An operating system kernel, not a text editor.
+- macOS (×1): not an answer: An operating system, not a text editor.
+- Unicode (×1): not an answer: A character encoding standard, not a program.
+- lines (×1): not an answer: Not a recognised named text editor.
+- Qt (×1): not an answer: A GUI framework, not a text editor.
+- IDE (×1): not an answer: A category of software, not a named program.
+- GTK (×1): not an answer: A GUI toolkit, not a text editor.
+- GNOME (×1): not an answer: A desktop environment, not a text editor.
+- Cubic IDE (×1): not an answer: Not a recognised named text editor.
+- Markdown (×1): not an answer: A markup language, not a program.
+- Java (×1): not an answer: A programming language, not a text editor.
+- GPL (×1): not an answer: A software licence, not a program.
+- KDE (×1): not an answer: A desktop environment, not a text editor.
+- LGPL (×1): not an answer: A software licence, not a program.
+- Rexx (×1): not an answer: A programming language, not a text editor.
+- TeX (×1): not an answer: A typesetting system, not a text editor.
+- LaTeX (×1): not an answer: A typesetting system built on TeX, not a text editor.
+- MPL-1.1 (×1): not an answer: A software licence, not a program.
+- GPL-2.0 (×1): not an answer: A software licence, not a program.
+- LXDE (×1): not an answer: A desktop environment, not a text editor.
+- LibreOffice Suite (×1): not an answer: An office suite, not a plain text editor.
+- MPL-2.0 (×1): not an answer: A software licence, not a program.
+- Clojure (×1): not an answer: A programming language, not a text editor.
+- Python (×1): not an answer: A programming language, not a text editor.
+- GPL-3.0-only (×1): not an answer: A software licence identifier, not a program.
+- Midnight Commander (×1): not an answer: A file manager whose main purpose is not text editing, though it bundles the mcedit editor.
+- Xfce (×1): not an answer: It is a desktop environment, not a text editor.
+- Microsoft Windows (×1): not an answer: It is an operating system, not a text editor.
+- MATE (×1): not an answer: It is a desktop environment, not a text editor.
+- HPND (×1): not an answer: It is a software license, not a text editor.
+- Classic Mac OS (×1): not an answer: It is an operating system, not a text editor.
+- NeXTSTEP (×1): not an answer: It is an operating system, not a text editor.
+- GNUstep (×1): not an answer: It is an application framework, not a text editor.
+- BSD-3-Clause (×1): not an answer: It is a software license, not a text editor.
+- Bare Bones Software (×1): not an answer: It is a company, not a named program.
+- VM/CMS (×1): not an answer: It is an operating system, not a text editor.
+- Linux Mint (×1): not an answer: It is a Linux distribution, not a text editor.
+- Unix (×1): not an answer: It is an operating system, not a text editor.
+- CP/M (×1): not an answer: It is an operating system, not a text editor.
+- MP/M (×1): not an answer: It is an operating system, not a text editor.
+- Concurrent CP/M (×1): not an answer: It is an operating system, not a text editor.
+- CP/M-86 (×1): not an answer: It is an operating system, not a text editor.
+- MP/M-86 (×1): not an answer: It is an operating system, not a text editor.
+- Concurrent CP/M-86 (×1): not an answer: It is an operating system, not a text editor.
+- Novell DOS 7 (×1): not an answer: It is an operating system, not a text editor.
+- OpenDOS 7.01 (×1): not an answer: It is an operating system, not a text editor.
+- Concurrent DOS (×1): not an answer: It is an operating system, not a text editor.
+- Concurrent DOS XM (×1): not an answer: It is an operating system, not a text editor.
+- Concurrent PC DOS (×1): not an answer: It is an operating system, not a text editor.
+- Concurrent DOS 386 (×1): not an answer: It is an operating system, not a text editor.
+- FlexOS 286 (×1): not an answer: It is an operating system, not a text editor.
+- FlexOS 386 (×1): not an answer: It is an operating system, not a text editor.
+- 86-DOS (×1): not an answer: It is an operating system, not a text editor.
+- MS-DOS (×1): not an answer: It is an operating system; its bundled EDIT program is not the OS itself.
+- POSIX (×1): not an answer: It is a family of standards, not a program.
+- BSD-4-Clause (×1): not an answer: It is a software license.
+- CDDL (×1): not an answer: It is a software license.
+- Emacs Lisp (×1): not an answer: It is a programming language, not an editor.
+- S-Lang (×1): not an answer: It is a programming language; editors such as jed are built on it but S-Lang itself is not one.
+- WordStar (×1): not an answer: It is a word processor for formatted documents rather than a plain-text editor.
+- Public domain (×1): not an answer: It is a licensing status, not a program.
+- Apache License 2.0 (×1): not an answer: It is a software license.
+- BusyBox (×1): not an answer: It is a multi-call utility suite; its vi applet is an editor, but BusyBox itself is not one.
+- DEC (×1): not an answer: It is a company (Digital Equipment Corporation), not a program.
+- ASCII (×1): not an answer: It is a character encoding standard.
+- ANSI (×1): not an answer: It is a standards body and family of standards, not a program.
+- ACiDDraw (×1): not an answer: It is an ANSI art editor, not a plain-text editor, so it is unclear it qualifies.
+- TheDraw (×1): not an answer: It is an ANSI art editor, not a plain-text editor, so it is unclear it qualifies.
+- DOS (×1): not an answer: It is a family of operating systems, not an editor.
+- PCBoard (×1): not an answer: It is bulletin board system software.
+- PDP-11s (×1): not an answer: It is a family of computer hardware.
+- VMS (×1): not an answer: It is an operating system; its EDT and EVE editors are separate programs.
+- O26 (×1): not an answer: It refers to an IBM 026 keypunch machine, not a text editor.
+- CDC 6000 series (×1): not an answer: It is a family of mainframe computer hardware.
+- Forth (×1): not an answer: It is a programming language.
+- STOIC (×1): not an answer: I cannot identify a named text editor by this name.
+
+## unix-command · Name a Unix command
+
+- glibc (×1): not an answer: glibc is a C library, not an executable command.
+- findutils (×1): not an answer: findutils is a package whose commands (find, xargs) are the actual Unix commands.
+- binutils (×1): not an answer: binutils is a package of tools (ld, as, strip), not a single command.
+- chattr (×1): **to the Inbox** as chattr (leak): chattr changes file attributes and is documented in its own man page (e2fsprogs).
+- fuser (×1): **to the Inbox** as fuser (leak): fuser identifies processes using files and is documented in its man page (psmisc).
+- type (×1): **to the Inbox** as type (npe): type is a POSIX utility that shows how a command name would be interpreted.
+- umask (×1): **to the Inbox** as umask (leak): umask sets the default file creation mask and is a POSIX utility.
+- bg (×1): **to the Inbox** as bg (leak): bg resumes a stopped job in the background and is a POSIX utility.
+- crontab (×1): **to the Inbox** as crontab (npe): crontab maintains users' cron schedules and is a POSIX utility.
+- fg (×1): **to the Inbox** as fg (leak): fg brings a job to the foreground and is a POSIX utility.
+- exit (×1): not an answer: exit is a shell special built-in keyword, not an executable program with its own command.
+- tput (×1): **to the Inbox** as tput (leak): tput queries and sets terminal capabilities and is documented in its man page (ncurses).
+- ex (×1): **to the Inbox** as ex (leak): ex is the classic line editor required by POSIX, documented in its man page.
+- troff (×1): **to the Inbox** as troff (leak): troff is the classic Unix typesetter, documented in its man page (groff).
+- alias (×1): **to the Inbox** as alias (npe): alias defines command abbreviations and is a POSIX utility documented in the shell man pages.
+- unset (×1): not an answer: unset is a shell special built-in rather than a standalone executable program.
+- wait (×1): **to the Inbox** as wait (leak): wait pauses until background jobs finish and is a POSIX utility.
+- make (×1): **to the Inbox** as make (npe): make builds programs from dependency rules and is a POSIX utility.
+- strip (×1): **to the Inbox** as strip (leak): strip removes symbols from object files and is a POSIX utility documented in its man page (binutils).
+- lp (×1): **to the Inbox** as lp (leak): lp sends files to a printer and is a POSIX utility.
+- removed (×1): not an answer: There is no Unix command called removed.
+- news (×1): not an answer: news is not a standard Unix command in the listed toolsets.
+- newspapers (×1): not an answer: There is no Unix command called newspapers.
+- books (×1): not an answer: There is no Unix command called books.
+- scholar (×1): not an answer: There is no Unix command called scholar.
+- software (×1): not an answer: A general word for programs, not a named Unix command.
+- shell (×1): not an answer: A category of program, not a specific command; the command is sh.
+- commands (×1): not an answer: A generic plural, not a named command.
+- temporary (×1): not an answer: Not a command; the related utility is mktemp.
+- hexadecimal (×1): not an answer: Not a command; related tools are named hexdump or xxd.
+- scheduling (×1): not an answer: A concept, not a command.
+- inode (×1): not an answer: A filesystem data structure, not a command.
+- terminal (×1): not an answer: Not a command; the related utility is tty.
+- userid (×1): not an answer: Not a command; the utility is id.
+- util-linux (×1): not an answer: A package of utilities, not a single named command.
+- variants (×1): not an answer: Not a command.
+- command-line (×1): not an answer: A generic term, not a named command.
+- utilities (×1): not an answer: A generic term, not a named command.
+- List (×1): not an answer: Not a command; ls is the listing command.
+- batch (×1): **to the Inbox** as batch (leak): POSIX utility that runs queued jobs when system load permits, documented in its man page.
+- cc (×1): **to the Inbox** as cc (npe): POSIX C compiler command, documented in its man page and common on Unix systems.
+- cflow (×1): **to the Inbox** as cflow (race): POSIX development utility that generates a C call-graph, with a man page.
+- cron (×1): **to the Inbox** as cron (npe): Standard Unix scheduling daemon, documented in its man page.
+- cxref (×1): **to the Inbox** as cxref (race): POSIX development utility that generates C cross-reference listings, with a man page.
+- delta (×1): **to the Inbox** as delta (race): POSIX SCCS utility that creates a delta (change set) for a source file.
+- fc (×1): **to the Inbox** as fc (race): POSIX utility for listing or editing shell command history, documented in the shell utilities.
+- get (×1): **to the Inbox** as get (race): POSIX SCCS utility that retrieves versions of a source file.
+- getopts (×1): **to the Inbox** as getopts (race): POSIX shell utility that parses command options, documented in the shell utilities reference.
+- gettext (×1): **to the Inbox** as gettext (race): GNU gettext command that translates messages, documented in its man page.
+- hash (×1): not an answer: A shell built-in rather than an executable program, so not clearly an accepted command.
+- jobs (×1): **to the Inbox** as jobs (npe): POSIX shell utility listed in the XCU volume and documented in the shell man pages.
+- mailx (×1): **to the Inbox** as mailx (npe): POSIX mail utility with its own man page in standard Unix toolsets.
+- msgfmt (×1): **to the Inbox** as msgfmt (leak): Standard GNU gettext utility that compiles message catalogs, with a man page.
+- ngettext (×1): **to the Inbox** as ngettext (race): GNU gettext command that looks up plural-form translations, with a man page.
+- prs (×1): **to the Inbox** as prs (race): SCCS command that prints selected delta information, listed among POSIX utilities.
+- rmdel (×1): **to the Inbox** as rmdel (heisenbug): SCCS command that removes a delta from an SCCS file, listed among POSIX utilities.
+- sact (×1): **to the Inbox** as sact (heisenbug): SCCS command that reports pending edits on an SCCS file, listed among POSIX utilities.
+- sccs (×1): **to the Inbox** as sccs (leak): Front-end command for the Source Code Control System, listed among POSIX utilities.
+- ulimit (×1): **to the Inbox** as ulimit (leak): POSIX shell builtin that sets or reports resource limits, documented in the shell man pages.
+- unalias (×1): **to the Inbox** as unalias (leak): POSIX shell builtin that removes alias definitions, documented in the shell man pages.
+- uncompress (×1): **to the Inbox** as uncompress (npe): Standard utility that decompresses .Z files, with a man page in BSD and GNU toolsets.
+- unget (×1): **to the Inbox** as unget (heisenbug): SCCS command that cancels a previous get of an SCCS file, listed among POSIX utilities.
+- uucp (×1): **to the Inbox** as uucp (leak): UUCP command for copying files between Unix systems, listed among POSIX utilities.
+- uudecode (×1): **to the Inbox** as uudecode (leak): Utility that decodes uuencoded files, listed among POSIX utilities.
+- uuencode (×1): **to the Inbox** as uuencode (leak): Utility that encodes files into uuencoded form, listed among POSIX utilities.
+- uustat (×1): **to the Inbox** as uustat (heisenbug): UUCP command for querying and controlling UUCP jobs, listed among POSIX utilities.
+- uux (×1): **to the Inbox** as uux (race): UUCP command that runs commands on remote systems, listed among POSIX utilities.
+- val (×1): **to the Inbox** as val (heisenbug): SCCS command that validates SCCS files, listed among POSIX utilities.
+- xgettext (×1): **to the Inbox** as xgettext (leak): GNU gettext utility that extracts translatable strings from source code, with a man page.
+- zcat (×1): **to the Inbox** as zcat (npe): Standard utility that decompresses gzip files to stdout, with a man page in GNU and BSD toolsets.
+- Unix (×1): not an answer: Name of an operating system family, not a command.
+- directory (×1): not an answer: Generic noun for a folder, not a named command.
+- types (×1): not an answer: Generic word, not a named Unix command.
+- language (×1): not an answer: Generic word, not a named Unix command.
+- library (×1): not an answer: Generic word for a code collection, not a command.
+- Compile (×1): not an answer: A generic verb, not a named Unix command.
+- checksum (×1): not an answer: A generic term; the actual commands are cksum, md5sum and sha256sum.
+- status (×1): not an answer: Not a Unix command; the nearest real one is the status field of other tools.
+- dubious (×1): not an answer: Not a Unix command.
+- discuss (×1): not an answer: Not a Unix command.
+- hangups (×1): not an answer: Not a command; SIGHUP is a signal, not an executable.
+- expression (×1): not an answer: The real command is expr, not 'expression'.
+- compiler (×1): not an answer: A generic term; cc and c99 are the POSIX compiler commands, but 'compiler' itself is not one.
+- BE (×1): not an answer: Not a Unix command.
+- CX (×1): not an answer: Not a Unix command; it is a POSIX conformance margin code, not a program.
+- FD (×1): not an answer: Not a Unix command.
+- FR (×1): not an answer: Not a Unix command; it is a POSIX margin code, not a program.
+- OB (×1): not an answer: Not a Unix command; it is a POSIX margin code, not a program.
+- SD (×1): not an answer: Not a Unix command; it is a POSIX margin code, not a program.
+- UP (×1): not an answer: Not a Unix command; it is a POSIX margin code, not a program.
+- XSI (×1): not an answer: Not a command; it is the POSIX X/Open System Interfaces option marker.
+- UP,XSI (×1): not an answer: Not a command; it is a pair of POSIX margin codes, not a program.
+- break (×1): not an answer: A shell built-in, not an executable program.
+- colon (×1): not an answer: The command ':' is a shell built-in, not an executable program.
+- continue (×1): not an answer: A shell built-in, not an executable program.
+- dot (×1): not an answer: The '.' command is a shell built-in, not an executable program.
+- eval (×1): not an answer: A shell built-in, not an executable program.
+- exec (×1): not an answer: A shell built-in, not a standalone executable program.
+- export (×1): not an answer: A shell built-in, not an executable program.
+- readonly (×1): not an answer: A shell built-in, not an executable program.
+- return (×1): not an answer: A shell builtin, not an executable program.
+- set (×1): not an answer: A shell builtin, not an executable program.
+- shift (×1): not an answer: A shell builtin, not an executable program.
+- times (×1): not an answer: A shell builtin, not an executable program.
+- trap (×1): not an answer: A shell builtin, not an executable program.
+- admin (×1): **to the Inbox** as admin (heisenbug): POSIX SCCS utility admin(1) for creating and administering SCCS files.
+- Actions (×1): not an answer: Not a Unix command.
+- Grammar (×1): not an answer: Not a Unix command.
+- c17 (×1): not an answer: Unsure whether it is a standard Unix utility name, so not accepted.
+- Scroll (×1): not an answer: Not a Unix command.
+- <newline> (×1): not an answer: A character, not a command.
+- <backslash> (×1): not an answer: A character, not a command.
+- Append (×1): not an answer: An ed subcommand, not an executable program.
+- Change (×1): not an answer: An ed subcommand, not an executable program.
+- Copy (×1): not an answer: Not a Unix command (the command is cp).
+- Delete (×1): not an answer: Not a Unix command (the command is rm).
+- Global (×1): not an answer: An ed subcommand, not an executable program.
+- Insert (×1): not an answer: An ed subcommand, not an executable program.
+- Map (×1): not an answer: Not a Unix command.
+- Mark (×1): not an answer: An ed subcommand, not an executable program.
+- Move (×1): not an answer: Not a Unix command (the command is mv).
+- Next (×1): not an answer: Not a Unix command.
+- Open (×1): not an answer: Not a standard Unix command.
+- Print (×1): not an answer: An ed subcommand, not an executable program.
+- Put (×1): not an answer: Not a Unix command.
+- Quit (×1): not an answer: No such executable exists in POSIX or the GNU, util-linux, or BSD toolsets; it is at most a vi/ex or shell word.
+- Recover (×1): not an answer: Recovery is a Vim feature, not an executable in the listed Unix toolsets.
+- Rewind (×1): not an answer: Rewinding is an operation of mt(1), not a standalone command in the listed toolsets.
+- Source (×1): not an answer: source is a shell builtin, not an executable program; POSIX names the equivalent builtin dot.
+- Suspend (×1): not an answer: Suspending is a shell builtin or terminal action, not an executable in the listed toolsets.
+- Tag (×1): not an answer: No tag executable appears in POSIX, GNU, util-linux, or BSD toolsets.
+- Undo (×1): not an answer: undo is an editor command in vi/ex, not an executable in the listed toolsets.
+- Unmap (×1): not an answer: unmap is a vi/ex command, not an executable program.
+- Version (×1): not an answer: No version executable exists in the listed toolsets; version info comes from flags such as --version.
+- Visual (×1): not an answer: visual is an ex command in vi, not an executable program.
+- Yank (×1): not an answer: Yank is an editor operation in vi, not an executable program.
+- Escape (×1): not an answer: Escape is a key, not an executable in the listed toolsets.
+- Execute (×1): not an answer: exec is a shell builtin, and no standalone execute command exists in the listed toolsets.
+- autoindent (×1): not an answer: autoindent is a vi/ex option set with :set, not an executable.
+- autoprint (×1): not an answer: autoprint is a vi/ex option set with :set, not an executable.
+- autowrite (×1): not an answer: autowrite is a vi/ex option set with :set, not an executable.
+- beautify (×1): not an answer: No beautify command is in the listed Unix toolsets; beautifiers are third-party tools.
+- edcompatible (×1): not an answer: edcompatible is a vi/ex option set with :set, not an executable.
+- errorbells (×1): not an answer: errorbells is a vi/ex option set with :set, not an executable.
+- exrc (×1): not an answer: exrc is a vi/ex option or startup file, not an executable program.
+- ignorecase (×1): not an answer: ignorecase is a vi/ex option set with :set, not an executable.
+- magic (×1): not an answer: magic is a vi/ex option set with :set, not an executable.
+- paragraphs (×1): not an answer: paragraphs is a vi/ex option set with :set, not an executable.
+- prompt (×1): not an answer: prompt is a shell variable or vi/ex option, not an executable program.
+- redraw (×1): not an answer: redraw is a vi/ex command, not an executable program.

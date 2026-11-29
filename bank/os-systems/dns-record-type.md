@@ -87,3 +87,33 @@ id: dns-record-type · domain: os-systems · status: approved
 ## Bit Flip
 - X25
   note: RFC 1183's record mapping a name to an X.25 packet-switched network address.
+
+## Inbox
+- MD (suggested: leak)
+- MF (suggested: leak)
+- MB (suggested: race)
+- MG (suggested: race)
+- MR (suggested: race)
+- NULL (suggested: npe)
+- MINFO (suggested: leak)
+- NXT (suggested: race)
+- EID (suggested: heisenbug)
+- NIMLOC (suggested: heisenbug)
+- ATMA (suggested: heisenbug)
+- A6 (suggested: race)
+- SINK (suggested: heisenbug)
+- RKEY (suggested: heisenbug)
+- TALINK (suggested: heisenbug)
+- UINFO (suggested: heisenbug)
+- UID (suggested: heisenbug)
+- GID (suggested: heisenbug)
+- UNSPEC (suggested: race)
+- NXNAME (suggested: heisenbug)
+- IXFR (suggested: leak)
+- AXFR (suggested: leak)
+- MAILB (suggested: heisenbug)
+- MAILA (suggested: heisenbug)
+- DOA (suggested: heisenbug)
+- TA (suggested: heisenbug)
+- NB (suggested: race)
+- NBSTAT (suggested: heisenbug)

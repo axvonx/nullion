@@ -76,3 +76,19 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 ## Bit Flip
 - Collide+Power
   note: Leaks secrets across cores by measuring power-draw differences when cache lines collide.
+
+## Inbox
+- Meltdown-GP (suggested: leak)
+- Meltdown-NM (suggested: race)
+- Foreshadow-NG (OS) | Foreshadow-OS (suggested: leak)
+- Foreshadow-NG (VMM) | Foreshadow-VMM (suggested: race)
+- Meltdown-PK and Meltdown-BND (suggested: leak)
+- Spectre-BTB-SA-IP and Spectre-BTB-SA-OP (suggested: heisenbug)
+- Spectre-BHI (suggested: npe)
+- SQUIP (suggested: heisenbug)
+- SLAM (suggested: race)
+- TikTag (suggested: race)
+- Indirector (suggested: heisenbug)
+- Transient Scheduler Attacks (suggested: leak)
+- RAMBleed (suggested: race)
+- Spectre-LAM | Spectre based on Linear Address Masking (suggested: race)

@@ -168,3 +168,25 @@ id: text-editor · domain: languages-tools · status: approved
 ## Bit Flip
 - SciTECO
   note: A modern revival of TECO, the editor language Emacs began as macros for, built on Scintilla.
+
+## Inbox
+- Brief (suggested: leak)
+- Red (suggested: heisenbug)
+- Arachnophilia (suggested: heisenbug)
+- CodeWright (suggested: leak)
+- Epsilon (suggested: race)
+- GoldED (suggested: heisenbug)
+- iA Writer (suggested: leak)
+- KEDIT (suggested: race)
+- Kile (suggested: race)
+- Leo (suggested: race)
+- Light Table (suggested: leak)
+- mcedit (suggested: race)
+- TED Notepad (suggested: race)
+- Tex-Edit Plus (suggested: heisenbug)
+- TeXnicCenter (suggested: leak)
+- TeXShop (suggested: leak)
+- The SemWare Editor (suggested: race)
+- WinEdt (suggested: heisenbug)
+- sed (suggested: leak)
+- TPU (suggested: race)

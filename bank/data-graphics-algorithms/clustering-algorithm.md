@@ -69,3 +69,11 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - BIRCH | Balanced Iterative Reducing and Clustering using Hierarchies
   note: Balanced Iterative Reducing and Clustering using Hierarchies — builds a CF-tree in a single pass.
+
+## Inbox
+- Latent Dirichlet Allocation | LDA (suggested: race)
+- Non-negative matrix factorization | NMF (suggested: race)
+- Consensus clustering (suggested: leak)
+- HCS clustering (suggested: heisenbug)
+- Sequence clustering (suggested: race)
+- Latent class analysis (suggested: race)
