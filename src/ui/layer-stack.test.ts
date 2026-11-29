@@ -22,7 +22,7 @@ describe('LayerStack', () => {
     expect(blocks.length).toBe(1);
     expect(blocks[0]!.getAttribute('data-layer')).toBe('application');
     expect(blocks[0]!.querySelector('.ls-icon')).toBeTruthy();
-    expect(blocks[0]!.querySelector('.ls-bitmap rect')).toBeTruthy();
+    expect(blocks[0]!.querySelector('.ls-bitmap path')).toBeTruthy();
     expect(blocks[0]!.classList.contains('is-current')).toBe(true);
     expect(blocks[0]!.getAttribute('aria-current')).toBe('step');
 
@@ -134,7 +134,7 @@ describe('LayerStack', () => {
       expect(b1.classList.contains('ls-badge')).toBe(true);
       expect(b1.dataset.layer).toBe('runtime');
       expect(b1.querySelector('.ls-icon')).toBeTruthy();
-      expect(b1.querySelector('.ls-bitmap rect')).toBeTruthy();
+      expect(b1.querySelector('.ls-bitmap path')).toBeTruthy();
 
       stack.flyIntoStack(b1, runtimeLayer, 'daily', { reduced: true, showTip: false });
       expect(b1.classList.contains('ls-badge-gone')).toBe(true);

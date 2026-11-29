@@ -159,11 +159,17 @@ function popPixels(btn: HTMLElement) {
  */
 function whiteOutFrom(el: HTMLElement) {
   const r = el.getBoundingClientRect();
+  const vw = Math.max(1, toCss(window.innerWidth));
+  const vh = Math.max(1, toCss(window.innerHeight));
+  const x = toCss(r.left);
+  const y = toCss(r.top);
+  const sx = Math.max(0.01, toCss(r.width) / vw);
+  const sy = Math.max(0.01, toCss(r.height) / vh);
   const w = document.createElement('div');
   w.className = 'endless-whiteout';
-  Object.assign(w.style, { left: `${toCss(r.left)}px`, top: `${toCss(r.top)}px`, width: `${toCss(r.width)}px`, height: `${toCss(r.height)}px` });
+  w.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) scale(${sx.toFixed(4)}, ${sy.toFixed(4)})`;
   document.body.append(w);
-  // Next frame: grow to the viewport (the transition does the rest).
+  // Next frame: expand via GPU transform only (zero layout reflows).
   requestAnimationFrame(() => requestAnimationFrame(() => w.classList.add('full')));
 }
 

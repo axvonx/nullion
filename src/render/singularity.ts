@@ -532,6 +532,10 @@ export class SingularityFinale {
   private opts: SingularityOpts | null = null;
   private vw = 0;
   private vh = 0;
+  private cachedVig: CanvasGradient | null = null;
+  private cachedVigKey = '';
+  private cachedCardRect: DOMRect | null = null;
+  private cardRectAt = -Infinity;
   private onResizeBound: () => void;
 
   constructor() {
@@ -633,9 +637,13 @@ export class SingularityFinale {
     this.vw = vw;
     this.vh = vh;
     const dpr = Math.min(2, window.devicePixelRatio || 1);
-    const bgScale = Math.min(2, dpr * uiZoom());
+    // Cap Act 1/4 background canvas to 1x on mobile (<=640px) to cut pixel fill work 4x; foreground sprites stay crisp at native DPR.
+    const bgScale = vw <= 640 ? 1 : Math.min(2, dpr * uiZoom());
     this.bgCanvas.width = Math.max(1, Math.round(vw * bgScale));
     this.bgCanvas.height = Math.max(1, Math.round(vh * bgScale));
+    this.cachedVig = null;
+    this.cachedVigKey = '';
+    this.cardRectAt = -Infinity;
     this.bgCanvas.style.width = `${vw}px`;
     this.bgCanvas.style.height = `${vh}px`;
     this.bgCtx?.setTransform(bgScale, 0, 0, bgScale, 0, 0);
@@ -1024,11 +1032,16 @@ export class SingularityFinale {
       ctx.restore();
     }
 
-    // Soft center darkening so the Victory Card stays legible over the vibrant replay wall
-    const vig = ctx.createRadialGradient(cx, cy, Math.min(this.vw, this.vh) * 0.16, cx, cy, Math.max(this.vw, this.vh) * 0.74);
-    vig.addColorStop(0, 'rgba(7, 6, 13, 0.54)');
-    vig.addColorStop(1, 'rgba(7, 6, 13, 0.22)');
-    ctx.fillStyle = vig;
+    // Soft center darkening so the Victory Card stays legible over the vibrant replay wall (cached per viewport/origin)
+    const vigKey = `${this.vw}|${this.vh}|${Math.round(cx)}|${Math.round(cy)}`;
+    if (!this.cachedVig || this.cachedVigKey !== vigKey) {
+      const vig = ctx.createRadialGradient(cx, cy, Math.min(this.vw, this.vh) * 0.16, cx, cy, Math.max(this.vw, this.vh) * 0.74);
+      vig.addColorStop(0, 'rgba(7, 6, 13, 0.54)');
+      vig.addColorStop(1, 'rgba(7, 6, 13, 0.22)');
+      this.cachedVig = vig;
+      this.cachedVigKey = vigKey;
+    }
+    ctx.fillStyle = this.cachedVig;
     ctx.fillRect(0, 0, this.vw, this.vh);
     ctx.restore();
   }
@@ -1304,7 +1317,12 @@ export class SingularityFinale {
   /** Act 3–4 Foreground: crisp pixel props bouncing off each other, screen edges, and the Victory Card's perimeter. */
   private stepAndRenderProps(ctx: CanvasRenderingContext2D, dt: number, emergeP: number) {
     const pad = 8;
-    const rawCard = this.opts?.cardRect() ?? null;
+    // Poll card bounding rect at most 4x/sec instead of forcing a 60Hz layout read every frame.
+    if (this.lastAt - this.cardRectAt >= 250) {
+      this.cachedCardRect = this.opts?.cardRect() ?? null;
+      this.cardRectAt = this.lastAt;
+    }
+    const rawCard = this.cachedCardRect;
     const card =
       rawCard && rawCard.width > 20 && rawCard.height > 20
         ? {

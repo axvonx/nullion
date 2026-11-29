@@ -4,6 +4,29 @@ import type { Surface } from './surface';
 import { CELL_H, CELL_W, layoutWord, wordWidth } from '../ui/wordmark';
 
 /**
+ * Reusable offscreen cache for the stepped ~12Hz banner frame so identical ticks (and the entire locked/frozen
+ * climax) blit in a single `drawImage` instead of issuing ~4,200–4,900 `fillRect` calls on every 60Hz frame.
+ */
+let bannerCache: HTMLCanvasElement | null = null;
+let bannerCacheCtx: CanvasRenderingContext2D | null = null;
+let bannerCacheKey = '';
+
+function ensureBannerCache(W: number, H: number): CanvasRenderingContext2D | null {
+  if (typeof document === 'undefined') return null;
+  if (!bannerCache) {
+    bannerCache = document.createElement('canvas');
+    bannerCacheCtx = bannerCache.getContext('2d');
+  }
+  if (!bannerCacheCtx) return null;
+  if (bannerCache.width !== W || bannerCache.height !== H) {
+    bannerCache.width = W;
+    bannerCache.height = H;
+    bannerCacheKey = '';
+  }
+  return bannerCacheCtx;
+}
+
+/**
  * "ONE IN A / NULLION" dramatic pixel sequence shared by Bit Flip and Works on my machine:
  * dims the background so only the centered words command the stage, sparkles each row into existence
  * with rapid TitleLogo-style slice/chroma glitches (both rows in the title's 7×9 face: outline and drop shadow), then either snaps crisp & inverted into Bit Flip's
@@ -16,6 +39,23 @@ export function drawNullionBanner(s: Surface, now: number, b: NullionBannerState
     ctx.fillRect(0, 0, W, H);
   }
 
+  // Crisp ~12Hz stepped glitch clock during buildup (restrained enough to stay immediately readable); locked still on WOMM freeze or Bit Flip climax.
+  const glitching = !reduced && !b.locked;
+  const tick = b.frozen ? 13 : Math.floor(now / 85);
+
+  const key = `${W}|${H}|${tick}|${b.top.toFixed(3)}|${b.bottom.toFixed(3)}|${b.dissolve.toFixed(3)}|${b.locked ? 1 : 0}|${b.frozen ? 1 : 0}|${reduced ? 1 : 0}`;
+  const cctx = ensureBannerCache(W, H);
+  if (cctx && bannerCache && key === bannerCacheKey) {
+    ctx.drawImage(bannerCache, 0, 0);
+    return;
+  }
+
+  const target = cctx ?? ctx;
+  if (cctx) {
+    cctx.clearRect(0, 0, W, H);
+    cctx.globalAlpha = 1;
+  }
+
   const row1 = 'ONE IN A';
   const row2 = 'nullion';
   const s1 = Math.max(1, Math.min(4, Math.floor((W * 0.76) / wordWidth(row1))));
@@ -26,10 +66,6 @@ export function drawNullionBanner(s: Surface, now: number, b: NullionBannerState
   const totalH = h1 + gap + h2;
   const y1 = Math.round(H * 0.44 - totalH / 2);
   const y2 = y1 + h1 + gap;
-
-  // Crisp ~12Hz stepped glitch clock during buildup (restrained enough to stay immediately readable); locked still on WOMM freeze or Bit Flip climax.
-  const glitching = !reduced && !b.locked;
-  const tick = b.frozen ? 13 : Math.floor(now / 85);
 
   const drawRow = (text: string, scale: number, y0: number, progress: number, seedBase: number, mainCol: string) => {
     if (progress <= 0) return;
@@ -74,32 +110,32 @@ export function drawNullionBanner(s: Surface, now: number, b: NullionBannerState
         }
       }
     });
-    ctx.fillStyle = 'rgba(0,0,0,0.68)';
-    for (const p of lit) ctx.fillRect(p.px + 2 * scale, p.py + 2 * scale, scale, scale);
-    ctx.fillStyle = '#0d0b12';
+    target.fillStyle = 'rgba(0,0,0,0.68)';
+    for (const p of lit) target.fillRect(p.px + 2 * scale, p.py + 2 * scale, scale, scale);
+    target.fillStyle = '#0d0b12';
     for (const p of lit) {
-      for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) if (dx || dy) ctx.fillRect(p.px + dx * scale, p.py + dy * scale, scale, scale);
+      for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) if (dx || dy) target.fillRect(p.px + dx * scale, p.py + dy * scale, scale, scale);
     }
     for (const { px, py, fresh, pixH } of lit) {
       // Chromatic aberration ghosts during rapid glitch
       if (chromaOff > 0) {
-        ctx.globalAlpha = 0.5;
-        ctx.fillStyle = '#5fd3e0';
-        ctx.fillRect(px - chromaOff, py, scale, scale);
-        ctx.fillStyle = '#ff6ad5';
-        ctx.fillRect(px + chromaOff, py, scale, scale);
-        ctx.globalAlpha = 1;
+        target.globalAlpha = 0.5;
+        target.fillStyle = '#5fd3e0';
+        target.fillRect(px - chromaOff, py, scale, scale);
+        target.fillStyle = '#ff6ad5';
+        target.fillRect(px + chromaOff, py, scale, scale);
+        target.globalAlpha = 1;
       }
       // Main pixel (flashes bright white/cyan at birth sparkle)
-      ctx.fillStyle = fresh ? (pixH > 0.5 ? '#ffffff' : '#5fd3e0') : mainCol;
-      ctx.fillRect(px, py, scale, scale);
+      target.fillStyle = fresh ? (pixH > 0.5 ? '#ffffff' : '#5fd3e0') : mainCol;
+      target.fillRect(px, py, scale, scale);
       if (fresh && !reduced) {
         // Tiny + sparkle glint on newly materialized pixels
-        ctx.fillStyle = '#ffffff';
-        ctx.fillRect(px - 1, py + Math.floor(scale / 2), 1, 1);
-        ctx.fillRect(px + scale, py + Math.floor(scale / 2), 1, 1);
-        ctx.fillRect(px + Math.floor(scale / 2), py - 1, 1, 1);
-        ctx.fillRect(px + Math.floor(scale / 2), py + scale, 1, 1);
+        target.fillStyle = '#ffffff';
+        target.fillRect(px - 1, py + Math.floor(scale / 2), 1, 1);
+        target.fillRect(px + scale, py + Math.floor(scale / 2), 1, 1);
+        target.fillRect(px + Math.floor(scale / 2), py - 1, 1, 1);
+        target.fillRect(px + Math.floor(scale / 2), py + scale, 1, 1);
       }
     }
   };
@@ -115,13 +151,17 @@ export function drawNullionBanner(s: Surface, now: number, b: NullionBannerState
       const h2s = hash(tick * 43 + i * 71 + 11);
       const sx = Math.round(W * 0.1 + h1s * W * 0.8);
       const sy = Math.round(y1 - 14 + h2s * (totalH + 28));
-      ctx.fillStyle = i % 3 === 0 ? '#ffffff' : i % 3 === 1 ? '#ffe25a' : '#5fd3e0';
-      ctx.fillRect(sx, sy, 1, 1);
+      target.fillStyle = i % 3 === 0 ? '#ffffff' : i % 3 === 1 ? '#ffe25a' : '#5fd3e0';
+      target.fillRect(sx, sy, 1, 1);
       if (i % 4 === 0) {
-        ctx.fillRect(sx - 1, sy, 3, 1);
-        ctx.fillRect(sx, sy - 1, 1, 3);
+        target.fillRect(sx - 1, sy, 3, 1);
+        target.fillRect(sx, sy - 1, 1, 3);
       }
     }
   }
-  ctx.globalAlpha = 1;
+  target.globalAlpha = 1;
+  if (cctx && bannerCache) {
+    bannerCacheKey = key;
+    ctx.drawImage(bannerCache, 0, 0);
+  }
 }
