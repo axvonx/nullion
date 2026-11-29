@@ -184,3 +184,7 @@ id: filesystem · domain: os-systems · status: approved
 - PanFS | PanFS [ 28 ] (suggested: race)
 - Quobyte DCFS (suggested: heisenbug)
 - RozoFS (suggested: heisenbug)
+- Scality | Scality is a distributed fault-tolerant filesystem (suggested: race)
+- Be File System | BFS Be File System (suggested: leak)
+- Episode (suggested: heisenbug)
+- GFS | Clustered Global (suggested: leak)

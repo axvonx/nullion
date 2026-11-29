@@ -211,3 +211,5 @@ id: compiler · domain: languages-tools · status: approved
 - gccrs | GCC Rust [ 93 ] (suggested: race)
 - Bigloo (suggested: race)
 - Gambas (suggested: leak)
+- Screen COBOL | Screen COBOL [ 73 ] (suggested: leak)
+- D (suggested: leak)

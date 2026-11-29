@@ -96,3 +96,4 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - DWF | Autodesk Design Web Format (suggested: race)
 - Rhinoceros 3DM | Rhino 3D Models (suggested: leak)
 - OFF (Object File Format) | Geomview OFF (suggested: leak)
+- Rhino 3DM | Rhino 2~8 3D Models (suggested: leak)

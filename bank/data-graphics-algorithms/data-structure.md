@@ -293,3 +293,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - E-graph (suggested: heisenbug)
 - Binary decision diagram (suggested: leak)
 - Record (suggested: npe)
+- Self-balancing binary search tree (suggested: npe)
+- B-heap (suggested: heisenbug)
+- Routing table (suggested: race)
+- Purely functional data structure (suggested: race)

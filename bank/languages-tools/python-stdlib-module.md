@@ -340,3 +340,6 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - xml.parsers.expat.model (suggested: heisenbug)
 - xml.sax.saxutils (suggested: race)
 - xml.sax.xmlreader (suggested: heisenbug)
+- idlelib (suggested: leak)
+- sitecustomize (suggested: race)
+- usercustomize (suggested: heisenbug)

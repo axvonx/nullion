@@ -109,3 +109,4 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - Tiger-160 (suggested: race)
 - Tiger-128 (suggested: heisenbug)
 - BLAKE2X (suggested: race)
+- SipHash (suggested: race)

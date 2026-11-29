@@ -1,0 +1,164 @@
+# Missed-guess triage: 2026-11-29-authority-coverage-gaps.md (2026-11-29)
+
+## unix-command · Name a Unix command
+
+- admin (×1): **in the Inbox only: still rejected in play until promoted**
+- alias (×1): **in the Inbox only: still rejected in play until promoted**
+- batch (×1): **in the Inbox only: still rejected in play until promoted**
+- bg (×1): **in the Inbox only: still rejected in play until promoted**
+- cflow (×1): **in the Inbox only: still rejected in play until promoted**
+- crontab (×1): **in the Inbox only: still rejected in play until promoted**
+- cxref (×1): **in the Inbox only: still rejected in play until promoted**
+- delta (×1): **in the Inbox only: still rejected in play until promoted**
+- ex (×1): **in the Inbox only: still rejected in play until promoted**
+- fc (×1): **in the Inbox only: still rejected in play until promoted**
+- fg (×1): **in the Inbox only: still rejected in play until promoted**
+- fuser (×1): **in the Inbox only: still rejected in play until promoted**
+- get (×1): **in the Inbox only: still rejected in play until promoted**
+- getopts (×1): **in the Inbox only: still rejected in play until promoted**
+- gettext (×1): **in the Inbox only: still rejected in play until promoted**
+- jobs (×1): **in the Inbox only: still rejected in play until promoted**
+- lp (×1): **in the Inbox only: still rejected in play until promoted**
+- mailx (×1): **in the Inbox only: still rejected in play until promoted**
+- make (×1): **in the Inbox only: still rejected in play until promoted**
+- msgfmt (×1): **in the Inbox only: still rejected in play until promoted**
+- ngettext (×1): **in the Inbox only: still rejected in play until promoted**
+- prs (×1): **in the Inbox only: still rejected in play until promoted**
+- rmdel (×1): **in the Inbox only: still rejected in play until promoted**
+- sact (×1): **in the Inbox only: still rejected in play until promoted**
+- sccs (×1): **in the Inbox only: still rejected in play until promoted**
+- strip (×1): **in the Inbox only: still rejected in play until promoted**
+- tput (×1): **in the Inbox only: still rejected in play until promoted**
+- type (×1): **in the Inbox only: still rejected in play until promoted**
+- ulimit (×1): **in the Inbox only: still rejected in play until promoted**
+- umask (×1): **in the Inbox only: still rejected in play until promoted**
+- unalias (×1): **in the Inbox only: still rejected in play until promoted**
+- uncompress (×1): **in the Inbox only: still rejected in play until promoted**
+- unget (×1): **in the Inbox only: still rejected in play until promoted**
+- uucp (×1): **in the Inbox only: still rejected in play until promoted**
+- uudecode (×1): **in the Inbox only: still rejected in play until promoted**
+- uuencode (×1): **in the Inbox only: still rejected in play until promoted**
+- uustat (×1): **in the Inbox only: still rejected in play until promoted**
+- uux (×1): **in the Inbox only: still rejected in play until promoted**
+- val (×1): **in the Inbox only: still rejected in play until promoted**
+- wait (×1): **in the Inbox only: still rejected in play until promoted**
+- xgettext (×1): **in the Inbox only: still rejected in play until promoted**
+- zcat (×1): **in the Inbox only: still rejected in play until promoted**
+- c17 (×1): not an answer: C17 is a Lockheed military transport aircraft, not a Unix command.
+- hash (×1): not an answer: hash is a shell builtin documented in shell man pages, not a standalone executable program.
+- read (×1): not an answer: read is a shell builtin documented in shell man pages, not a standalone executable program.
+
+## dns-record-type · Name a DNS record type
+
+- MD (×1): **in the Inbox only: still rejected in play until promoted**
+- MF (×1): **in the Inbox only: still rejected in play until promoted**
+- MB (×1): **in the Inbox only: still rejected in play until promoted**
+- MG (×1): **in the Inbox only: still rejected in play until promoted**
+- MR (×1): **in the Inbox only: still rejected in play until promoted**
+- NULL (×1): **in the Inbox only: still rejected in play until promoted**
+- MINFO (×1): **in the Inbox only: still rejected in play until promoted**
+- NXT (×1): **in the Inbox only: still rejected in play until promoted**
+- EID (×1): **in the Inbox only: still rejected in play until promoted**
+- NIMLOC (×1): **in the Inbox only: still rejected in play until promoted**
+- ATMA (×1): **in the Inbox only: still rejected in play until promoted**
+- A6 (×1): **in the Inbox only: still rejected in play until promoted**
+- SINK (×1): **in the Inbox only: still rejected in play until promoted**
+- RKEY (×1): **in the Inbox only: still rejected in play until promoted**
+- TALINK (×1): **in the Inbox only: still rejected in play until promoted**
+- UINFO (×1): **in the Inbox only: still rejected in play until promoted**
+- UID (×1): **in the Inbox only: still rejected in play until promoted**
+- GID (×1): **in the Inbox only: still rejected in play until promoted**
+- UNSPEC (×1): **in the Inbox only: still rejected in play until promoted**
+- NXNAME (×1): **in the Inbox only: still rejected in play until promoted**
+- IXFR (×1): **in the Inbox only: still rejected in play until promoted**
+- AXFR (×1): **in the Inbox only: still rejected in play until promoted**
+- MAILB (×1): **in the Inbox only: still rejected in play until promoted**
+- MAILA (×1): **in the Inbox only: still rejected in play until promoted**
+- DOA (×1): **in the Inbox only: still rejected in play until promoted**
+- TA (×1): **in the Inbox only: still rejected in play until promoted**
+- DELEGPARAM (×1): not an answer: No DNS record type of this name exists in the IANA registry or any DNS standard I know of.
+- UNECE (×1): not an answer: UNECE is a UN economic commission, not a DNS record type.
+- ISO (×1): not an answer: ISO is a standards body, not a DNS record type.
+- CLA (×1): not an answer: No DNS record type named CLA is registered with IANA.
+- IPN (×1): not an answer: No DNS record type named IPN is registered with IANA.
+- DELEG (×1): not an answer: DELEG is a proposed record type in an IETF draft, and I cannot confirm it has a registered TYPE number in the IANA registry, so I judge it unsure.
+
+## linux-system-call · Name a Linux system call
+
+- _syscall (×1): **in the Inbox only: still rejected in play until promoted**
+- fsconfig (×1): **in the Inbox only: still rejected in play until promoted**
+- fsmount (×1): **in the Inbox only: still rejected in play until promoted**
+- fsopen (×1): **in the Inbox only: still rejected in play until promoted**
+- fspick (×1): **in the Inbox only: still rejected in play until promoted**
+- landlock_add_rule (×1): **in the Inbox only: still rejected in play until promoted**
+- landlock_create_ruleset (×1): **in the Inbox only: still rejected in play until promoted**
+- landlock_restrict_self (×1): **in the Inbox only: still rejected in play until promoted**
+- move_mount (×1): **in the Inbox only: still rejected in play until promoted**
+- open_tree (×1): **in the Inbox only: still rejected in play until promoted**
+- quotactl_fd (×1): **in the Inbox only: still rejected in play until promoted**
+- riscv_flush_icache (×1): **in the Inbox only: still rejected in play until promoted**
+- syscall (×1): **in the Inbox only: still rejected in play until promoted**
+- cachestat (×1): **to the Inbox** as cachestat (heisenbug): Linux 6.5 system call that reports page-cache statistics for a file, documented in cachestat(2).
+- fcntl_locking (×1): not an answer: Not a system call name; file locking is part of fcntl(2) and I'm unsure of a separate page by this name.
+- file_getattr (×1): **to the Inbox** as file_getattr (heisenbug): Newer Linux system call (6.17) for reading extended file attributes, documented in file_getattr(2).
+- file_setattr (×1): **to the Inbox** as file_setattr (heisenbug): Newer Linux system call (6.17) for setting extended file attributes, documented in file_setattr(2).
+- futex_waitv (×1): **to the Inbox** as futex_waitv (race): Linux 5.16 system call that waits on multiple futexes at once, documented in futex(2).
+- inb (×1): not an answer: x86 port I/O helper function from <sys/io.h>, not a system call.
+- inb_p (×1): not an answer: x86 port I/O helper function (delayed inb), not a system call.
+- inl (×1): not an answer: x86 port I/O helper function, not a system call.
+- inl_p (×1): not an answer: x86 port I/O helper function (delayed inl), not a system call.
+- insb (×1): not an answer: x86 port I/O string helper function, not a system call.
+- insl (×1): not an answer: x86 port I/O string helper function, not a system call.
+- insw (×1): not an answer: x86 port I/O string helper function, not a system call.
+- intro (×1): not an answer: Section 2 introduction page, not a system call.
+- inw (×1): not an answer: x86 port I/O helper function, not a system call.
+- inw_p (×1): not an answer: x86 port I/O helper function (delayed inw), not a system call.
+- ioctl_console (×1): not an answer: Documents ioctl requests for consoles; it is a request family under ioctl(2), not a system call.
+- ioctl_eventpoll (×1): not an answer: Documents ioctl requests for epoll; it is a request family under ioctl(2), not a system call.
+- ioctl_fat (×1): not an answer: Documents FAT filesystem ioctl requests; it is a request family under ioctl(2), not a system call.
+- ioctl_fs (×1): not an answer: Documents filesystem ioctl requests; it is a request family under ioctl(2), not a system call.
+- ioctl_fsmap (×1): not an answer: Not a separate system call; FS mapping ioctls belong to ioctl(2).
+- ioctl_kd (×1): not an answer: Documents keyboard/console ioctl requests; it is a request family under ioctl(2), not a system call.
+- ioctl_nsfs (×1): not an answer: Documents namespace filesystem ioctl requests; it is a request family under ioctl(2), not a system call.
+- ioctl_pipe (×1): not an answer: Documents pipe ioctl requests; it is a request family under ioctl(2), not a system call.
+- ioctl_tty (×1): not an answer: Documents terminal ioctl requests; it is a request family under ioctl(2), not a system call.
+- ioctl_userfaultfd (×1): not an answer: Documents userfaultfd ioctl requests; it is a request family under ioctl(2), not a system call.
+- ioctl_vt (×1): **to the Inbox** as ioctl_vt (heisenbug): ioctl_vt(2) is a section 2 man page on virtual terminal ioctl requests, though it documents an ioctl family rather than a standalone syscall.
+- isastream (×1): not an answer: isastream is a STREAMS libc function, not a section 2 man page or kernel syscall on Linux.
+- listmount (×1): **to the Inbox** as listmount (race): listmount(2) is a Linux syscall added in 6.8 for listing mount IDs.
+- lock (×1): not an answer: Linux has no syscall named lock.
+- msgop (×1): not an answer: msgop is an internal SysV IPC name, not a syscall; message operations go through msgsnd, msgrcv, and ipc(2).
+- open_tree_attr (×1): **to the Inbox** as open_tree_attr (heisenbug): open_tree_attr is a Linux syscall added in 6.15 and documented in section 2.
+- outb (×1): not an answer: outb is an x86 port I/O instruction or libc wrapper, not a system call.
+- outb_p (×1): not an answer: outb_p is an x86 port I/O instruction or libc wrapper, not a system call.
+- outl (×1): not an answer: outl is an x86 port I/O instruction or libc wrapper, not a system call.
+- outl_p (×1): not an answer: outl_p is an x86 port I/O instruction or libc wrapper, not a system call.
+- outsb (×1): not an answer: outsb is an x86 string port I/O instruction, not a system call.
+- outsl (×1): not an answer: outsl is an x86 string port I/O instruction, not a system call.
+- outsw (×1): not an answer: outsw is an x86 string port I/O instruction, not a system call.
+- outw (×1): not an answer: outw is an x86 port I/O instruction or libc wrapper, not a system call.
+- outw_p (×1): not an answer: outw_p is an x86 port I/O instruction or libc wrapper, not a system call.
+- sbrk (×1): not an answer: sbrk is a libc function built on the brk syscall, and is not itself a syscall.
+- seccomp_unotify (×1): **to the Inbox** as seccomp_unotify (heisenbug): seccomp_unotify(2) is a section 2 man page on the seccomp user-notification interface.
+- select_tut (×1): **to the Inbox** as select_tut (heisenbug): select_tut(2) is a section 2 man page tutorial on select and pselect multiplexing.
+- shmop (×1): not an answer: shmop is an internal SysV shared memory operation name, not a syscall; the calls are shmat, shmdt, and shmctl.
+- statmount (×1): **to the Inbox** as statmount (race): statmount(2) is a Linux syscall added in 6.8 for querying mount information.
+- syscalls (×1): **to the Inbox** as syscalls (race): syscalls(2) is a section 2 man page that lists Linux system calls.
+- unimplemented (×1): not an answer: No Linux syscall or section 2 man page is named unimplemented; the related concept is ENOSYS.
+- uretprobe (×1): **to the Inbox** as uretprobe (heisenbug): uretprobe(2) is a section 2 man page for the Linux syscall added in 6.11 for uprobe return handling.
+- wait3 (×1): **to the Inbox** as wait3 (leak): wait3 is documented in the section 2 wait(2) page and is a syscall on some architectures.
+
+## kubernetes-resource-kind · Name a Kubernetes resource kind
+
+- Binding (×1): **to the Inbox** as Binding (leak): Core v1 kind used to bind a Pod to a Node, listed by kubectl api-resources as bindings.
+- StorageVersion (×1): **to the Inbox** as StorageVersion (race): Kind in the internal.apiserver.k8s.io API group that records each resource's storage version, listed by kubectl api-resources.
+- StorageVersionMigration (×1): **to the Inbox** as StorageVersionMigration (heisenbug): Kind in the storagemigration.k8s.io API group for migrating stored objects to a new version, served only when its alpha feature is enabled.
+
+## python-stdlib-module · Name a Python standard library module
+
+- encodings (×1): **in the Inbox only: still rejected in play until promoted**
+- profiling (×1): **in the Inbox only: still rejected in play until promoted**
+- turtledemo (×1): **in the Inbox only: still rejected in play until promoted**
+- idlelib (×1): **to the Inbox** as idlelib (leak): It is the package implementing IDLE, shipped with CPython, though it is documented only indirectly through IDLE's docs.
+- sitecustomize (×1): **to the Inbox** as sitecustomize (race): It is a site-hook module described in the documentation for the site module.
+- usercustomize (×1): **to the Inbox** as usercustomize (heisenbug): It is the per-user counterpart to sitecustomize, described in the site module documentation.

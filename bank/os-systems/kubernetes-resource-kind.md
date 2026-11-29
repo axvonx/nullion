@@ -84,3 +84,8 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 ## Bit Flip
 - FlowSchema | flow-schema-v1
   note: Part of API Priority and Fairness — classifies incoming API requests into priority queues.
+
+## Inbox
+- Binding (suggested: leak)
+- StorageVersion (suggested: race)
+- StorageVersionMigration (suggested: heisenbug)

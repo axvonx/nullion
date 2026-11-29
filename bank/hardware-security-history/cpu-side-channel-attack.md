@@ -92,3 +92,4 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Transient Scheduler Attacks (suggested: leak)
 - RAMBleed (suggested: race)
 - Spectre-LAM | Spectre based on Linear Address Masking (suggested: race)
+- LoongLeak (suggested: heisenbug)

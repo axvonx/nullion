@@ -44,3 +44,20 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 ## Bit Flip
 - CDG | tcp_cdg | cc_cdg | CAIA Delay-Gradient
   note: CAIA Delay-Gradient — infers queue buildup from RTT gradients while coexisting with loss-based flows.
+
+## Inbox
+- Generalized FAST TCP | Generalized FAST TCP [ 44 ] (suggested: race)
+- Binomial congestion control | Binomial Mechanisms (suggested: race)
+- GAIMD (suggested: race)
+- TCP-Real (suggested: heisenbug)
+- TCP Jersey (suggested: race)
+- Elastic-TCP (suggested: heisenbug)
+- Agile-TCP (suggested: heisenbug)
+- FAST TCP | FAST (suggested: npe)
+- TFRC (suggested: leak)
+- XCP (suggested: race)
+- VCP (suggested: heisenbug)
+- MaxNet (suggested: heisenbug)
+- TCP Prague | Prague [ 16 ] (suggested: race)
+- L4S (suggested: race)
+- Fast Retransmit/Fast Recovery (suggested: npe)
