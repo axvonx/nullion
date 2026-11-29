@@ -1,0 +1,88 @@
+{
+ "listings": [
+  {
+   "repo": "torvalds/linux",
+   "path": "net",
+   "type": "dir"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "include/uapi/linux",
+   "type": "file"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "crypto",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "domain",
+  "family"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/illumos-gate",
+  "src/win32"
+ ],
+ "wiki": [
+  "Category:Network socket"
+ ],
+ "covers": {
+  "internet": [
+   "torvalds/linux/net",
+   "src/freebsd",
+   "src/xnu",
+   "src/linux"
+  ],
+  "local": [
+   "torvalds/linux/net",
+   "torvalds/linux/include/uapi/linux",
+   "src/freebsd",
+   "Category:Network socket"
+  ],
+  "link-layer": [
+   "torvalds/linux/net",
+   "torvalds/linux/include/uapi/linux",
+   "src/freebsd",
+   "src/xnu"
+  ],
+  "kernel-to-user": [
+   "torvalds/linux/net",
+   "torvalds/linux/include/uapi/linux",
+   "src/freebsd",
+   "src/xnu",
+   "Category:Network socket"
+  ],
+  "radio and hardware": [
+   "torvalds/linux/net",
+   "torvalds/linux/include/uapi/linux",
+   "src/linux"
+  ],
+  "legacy protocol suites": [
+   "torvalds/linux/net",
+   "torvalds/linux/include/uapi/linux",
+   "src/freebsd",
+   "src/linux"
+  ],
+  "virtualization and cluster": [
+   "torvalds/linux/net",
+   "torvalds/linux/include/uapi/linux",
+   "src/linux"
+  ],
+  "kernel services": [
+   "torvalds/linux/crypto",
+   "torvalds/linux/net",
+   "kernel",
+   "src/illumos-gate",
+   "src/win32"
+  ]
+ },
+ "context": [
+  "socket",
+  "address family"
+ ]
+}

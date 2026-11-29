@@ -1,0 +1,63 @@
+{
+ "listings": [
+  {
+   "repo": "rapidfuzz/RapidFuzz",
+   "path": "src/rapidfuzz/distance",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "distance",
+  "similarity",
+  "coefficient",
+  "alignment"
+ ],
+ "trees": [
+  "src/postgres",
+  "src/cpython",
+  "src/llvm"
+ ],
+ "wiki": [
+  "Category:Similarity measures",
+  "Category:Data compression"
+ ],
+ "covers": {
+  "edit distances": [
+   "rapidfuzz/RapidFuzz/src/rapidfuzz/distance",
+   "src/postgres",
+   "Category:Similarity measures"
+  ],
+  "alignment scores": [
+   "Category:Similarity measures",
+   "src/postgres",
+   "src/cpython"
+  ],
+  "set and n-gram overlap": [
+   "rapidfuzz/RapidFuzz/src/rapidfuzz/distance",
+   "Category:Similarity measures"
+  ],
+  "character-prefix and sequence matching": [
+   "rapidfuzz/RapidFuzz/src/rapidfuzz/distance",
+   "src/cpython"
+  ],
+  "vector and hybrid": [
+   "Category:Similarity measures",
+   "rapidfuzz/RapidFuzz/src/rapidfuzz/distance"
+  ],
+  "phonetic-aware": [
+   "rapidfuzz/RapidFuzz/src/rapidfuzz/distance",
+   "src/postgres"
+  ],
+  "compression": [
+   "Category:Data compression"
+  ],
+  "bigram variants": [
+   "rapidfuzz/RapidFuzz/src/rapidfuzz/distance"
+  ]
+ },
+ "context": [
+  "string",
+  "distance",
+  "similarity"
+ ]
+}

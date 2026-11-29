@@ -1,0 +1,128 @@
+{
+ "bluetooth-profile": [
+  {
+   "name": "A2DP",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "a2dp (bluez/bluez/profiles/audio file names)",
+   "why": "Audio streaming profile, widely known"
+  },
+  {
+   "name": "AVRCP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "avrcp (bluez/bluez/profiles/audio file names)",
+   "why": "Remote control profile for media"
+  },
+  {
+   "name": "HFP",
+   "aliases": [
+    "hfp-hf"
+   ],
+   "judge": "off-by-one",
+   "evidence": "hfp-hf (bluez/bluez/profiles/audio file names)",
+   "why": "Hands-Free profile, common in car kits"
+  },
+  {
+   "name": "HID",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Keyboard and mouse input profile"
+  },
+  {
+   "name": "BIP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Imaging profile, rarely met outside devices"
+  },
+  {
+   "name": "SAP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "SIM access profile for car kits"
+  },
+  {
+   "name": "DUN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Dial-up networking profile, legacy modem use"
+  },
+  {
+   "name": "HCRP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Hardcopy cable replacement, printer legacy"
+  },
+  {
+   "name": "BAP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bap (bluez/bluez/profiles/audio file names)",
+   "why": "LE Audio basic audio profile"
+  },
+  {
+   "name": "CCP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ccp (bluez/bluez/profiles/audio file names)",
+   "why": "LE Audio call control profile"
+  },
+  {
+   "name": "VCP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vcp (bluez/bluez/profiles/audio file names)",
+   "why": "LE Audio volume control profile"
+  },
+  {
+   "name": "TMAP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tmap (bluez/bluez/profiles/audio file names)",
+   "why": "LE Audio telephony and media profile"
+  },
+  {
+   "name": "CSIP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "csip (bluez/bluez/profiles/audio file names)",
+   "why": "LE Coordinated Set Identification profile"
+  },
+  {
+   "name": "GMAP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmap (bluez/bluez/profiles/audio file names)",
+   "why": "LE gaming audio profile"
+  },
+  {
+   "name": "MCP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mcp (bluez/bluez/profiles/audio file names)",
+   "why": "LE media control profile"
+  },
+  {
+   "name": "MICP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "micp (bluez/bluez/profiles/audio file names)",
+   "why": "LE microphone control profile, deep internals"
+  }
+ ],
+ "womm_candidates": [
+  "BAP",
+  "DUN",
+  "HCRP"
+ ],
+ "bitflip_candidates": [
+  "MICP",
+  "CSIP",
+  "GMAP"
+ ]
+}

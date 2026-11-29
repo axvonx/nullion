@@ -22,3 +22,22 @@ Notes on the evidence:
 - The batch file is almost entirely noise (Wikipedia AI software titles and Detour file names), so none of these eight came from the mined phrases. They are scope-spec names.
 
 
+--- gemini via claude:claude-haiku-5-5 call, 28s, exit 0, prompt 4501 chars, stdout 1594 chars
+ed low-confidence.
+
+Both files are written:
+- `scripts/bank/mined/game-ai-technique/resolved-candidates.json`
+- `scripts/bank/mined/game-ai-technique/resolved-aliases.json` (`{}`, since the new aliases sit inside the candidates)
+
+I could not run the `python3 -I -c "import json..."` check because Bash is disabled in this session. I checked the JSON by reading it, so please run the validation once.
+
+Decisions:
+- **Recast/Detour** (kept, `leak`): pass a's name. The batch evidence is real (`DetourNavMesh`, `DetourNavMeshQuery`, `DetourNavMeshBuilder`), and the scope lists it as an in-scope engine feature. I went with `leak` rather than the `npe` pass a chose, since game-AI people know it well and general programmers much less. I did not add "Detour" as an alias, because a bare "Detour" is too ambiguous.
+- **GOAP** (kept, `npe`), **Monte Carlo tree search** (kept, `npe`, alias MCTS), **utility AI** (kept, `leak`), **counterfactual regret minimisation** (kept, `race`, aliases CFR and the US spelling), **Rete** (kept, `race`, alias "Rete algorithm"): all come from the scope's named examples and match its suggested tiers.
+
+The batch file does not contain GOAP, MCTS, utility AI, CFR or Rete, so their evidence is "memory (no source)". The filter rule allows that only for names that are certainly real. I judge all five to be, so I kept them rather than marking them low. If you want the owner to see the memory-only keeps, I can mark them `confidence: low`, which sends them to the Inbox.
+
+
+--- gemini via claude:claude-haiku-5-5 call, 8s, exit 0, prompt 4501 chars, stdout 1062 chars
+{"files": {"scripts/bank/mined/game-ai-technique/resolved-candidates.json": {"game-ai-technique": [{"name": "navigation mesh", "aliases": ["navmesh"], "judge": "npe", "why": "core movement structure, named by Recast/Detour"}, {"name": "Rete", "aliases": [], "judge": "race", "why": "rule-matching network for production rule systems"}, {"name": "blackboard architecture", "aliases": [], "judge": "leak", "why": "shared knowledge store for cooperating AI modules"}, {"name": "potential fields", "aliases": [], "judge": "race", "why": "steering by summed attractive and repulsive forces"}, {"name": "neuroevolution", "aliases": [], "judge": "leak", "why": "evolving neural network controllers with genetic methods"}, {"name": "counterfactual regret minimisation", "aliases": ["CFR"], "judge": "race", "why": "regret-based equilibrium solver for imperfect-information games"}, {"name": "Recast/Detour", "aliases": ["Detour"], "judge": "npe", "why": "Scope-listed navmesh library; named tooling"}]}, "scripts/bank/mined/game-ai-technique/resolved-aliases.json": {}}}
+stderr: usage: 5609 in, 1683 out

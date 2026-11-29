@@ -1,0 +1,463 @@
+{
+ "testing-technique": [
+  {
+   "name": "unit testing",
+   "aliases": [
+    "module testing",
+    "kernel unit testing"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "regression testing",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "smoke testing",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "integration testing",
+   "aliases": [
+    "system integration testing"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "system testing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "acceptance testing",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "acceptance test-driven development",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sanity testing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "operational acceptance testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "black-box testing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "white-box testing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "gray-box testing",
+   "aliases": [
+    "grey-box testing"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "boundary value analysis",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "equivalence partitioning",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "decision table testing",
+   "aliases": [
+    "decision table"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "all-pairs testing",
+   "aliases": [
+    "pairwise testing"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "concolic testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "fuzzing",
+   "aliases": [
+    "fuzz testing",
+    "coverage-guided fuzzing"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "metamorphic testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "differential testing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mutation testing",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "fault injection",
+   "aliases": [
+    "error injection"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "chaos engineering",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "A/B testing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "exploratory testing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "session-based testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "monkey testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "random testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "test-driven development",
+   "aliases": [
+    "TDD"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "specification by example",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lazy systematic unit testing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "basis path testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "decision-to-decision path testing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "modified condition/decision coverage",
+   "aliases": [
+    "MC/DC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "elementary comparison testing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bebugging",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "classification tree method",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "model-based testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "X-machine testing",
+   "aliases": [
+    "stream X-machine testing",
+    "Stream X-Machine"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "keyword-driven testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "data-driven testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "negative testing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "error guessing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "robustness testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "recovery testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "volume testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "portability testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "compatibility testing",
+   "aliases": [
+    "cross-browser testing"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "installation testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "interoperability testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "conformance testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "functional testing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "usability testing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "load testing",
+   "aliases": [
+    "software load testing"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "stress testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "soak testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "scalability testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "performance testing",
+   "aliases": [
+    "software performance testing"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "shift-left testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "risk-based testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pseudolocalization",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ad hoc testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "manual testing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "torture testing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "augmented reality-based testing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scenario testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "continuous test-driven development",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "self-testing code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "characterization test",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "modularity-driven testing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "loopback testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "non-functional testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "software reliability testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "penetration testing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "playtest",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "crowdsourced testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dynamic testing",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "documentation testing",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "domain testing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hierarchical integration testing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pair testing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "graphical user interface testing",
+   "aliases": [
+    "GUI testing"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "think aloud protocol",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "testing-technique": [
+   "testing"
+  ]
+ }
+}

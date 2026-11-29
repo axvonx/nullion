@@ -1,0 +1,357 @@
+{
+ "id": "elliptic-curve",
+ "prompt": "Name an elliptic curve",
+ "accepts": "a named elliptic curve used in cryptography, defined in a standard or paper.",
+ "answers": [
+  {
+   "name": "Curve25519",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "P-384",
+   "aliases": [
+    "secp384r1",
+    "NIST P384"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Grumpkin",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "FourQ",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Stark curve",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "secp256k1",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "P-256",
+   "aliases": [
+    "secp256r1",
+    "prime256v1",
+    "NIST P256"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "BLS12-381",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Curve448",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "P-521",
+   "aliases": [
+    "secp521r1",
+    "NIST P521"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "P-192",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "P-224",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "brainpoolP256r1",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Jubjub",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "BN254",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "BLS12-377",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "sect163k1",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Curve1174",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "brainpoolP384r1",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "sect571r1",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Pallas",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Vesta",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "sect571k1",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "sect283k1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "sect233r1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "E-521",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "M-221",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "brainpoolP512t1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "sect283r1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "secp224k1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "secp192k1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Curve383187",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "MNT4-753",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Baby Jubjub",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "sect233k1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "brainpoolP320r1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "MNT6-753",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "sect409k1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "sect409r1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "sect163r2",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "brainpoolP224r1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "brainpoolP512r1",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "BLS24-315",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BLS24-317",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BW6-761",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Curve41417",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FRP256v1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SM2",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ed448",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "c2pnb163v1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "sect193r1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "E-382",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "M-383",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "c2tnb191v1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "c2pnb208w1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "c2pnb272w1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "c2tnb431r1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "sect113r1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "sect131r1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "brainpoolP160r1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "brainpoolP192r1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "brainpoolP256t1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "sect239k1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "sect113r2",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "sect131r2",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "sect193r2",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "brainpoolP384t1",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BW6-633",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "ode-solver": [
+  {
+   "name": "Euler's method",
+   "aliases": [
+    "Euler"
+   ],
+   "judge": "off-by-one",
+   "evidence": "euler (boost odeint stepper)",
+   "why": "classic first-order one-step method"
+  },
+  {
+   "name": "Runge-Kutta 4",
+   "aliases": [
+    "RK4"
+   ],
+   "judge": "off-by-one",
+   "evidence": "runge_kutta4_classic (boost odeint stepper)",
+   "why": "canonical fourth-order Runge-Kutta"
+  },
+  {
+   "name": "Adams-Bashforth",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "adams_bashforth (boost odeint stepper)",
+   "why": "classic explicit multistep method"
+  },
+  {
+   "name": "Dormand-Prince",
+   "aliases": [
+    "DOPRI5"
+   ],
+   "judge": "off-by-one",
+   "evidence": "runge_kutta_dopri5 (boost odeint stepper)",
+   "why": "embedded pair behind ode45"
+  },
+  {
+   "name": "Cash-Karp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "runge_kutta_cash_karp54 (boost odeint stepper)",
+   "why": "embedded Runge-Kutta 5(4) pair"
+  },
+  {
+   "name": "Bulirsch-Stoer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bulirsch_stoer (boost odeint stepper)",
+   "why": "extrapolation method with modified midpoint"
+  },
+  {
+   "name": "Rosenbrock method",
+   "aliases": [
+    "Rosenbrock4"
+   ],
+   "judge": "leak",
+   "evidence": "rosenbrock4 (boost odeint stepper)",
+   "why": "linearly implicit stiff one-step family"
+  },
+  {
+   "name": "Adams-Moulton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "adams_moulton (boost odeint stepper)",
+   "why": "implicit multistep corrector family"
+  },
+  {
+   "name": "Adams-Bashforth-Moulton",
+   "aliases": [
+    "ABM"
+   ],
+   "judge": "race",
+   "evidence": "adams_bashforth_moulton (boost odeint stepper)",
+   "why": "predictor-corrector multistep pair"
+  },
+  {
+   "name": "Implicit Euler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "implicit_euler (boost odeint stepper)",
+   "why": "backward Euler, implicit first-order method"
+  },
+  {
+   "name": "Symplectic Euler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "symplectic_euler (boost odeint stepper)",
+   "why": "structure-preserving first-order integrator"
+  },
+  {
+   "name": "Modified midpoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "modified_midpoint (boost odeint stepper)",
+   "why": "core step inside Bulirsch-Stoer"
+  },
+  {
+   "name": "Störmer-Verlet",
+   "aliases": [
+    "Velocity Verlet"
+   ],
+   "judge": "npe",
+   "evidence": "velocity_verlet (boost odeint stepper)",
+   "why": "symplectic second-order integrator"
+  },
+  {
+   "name": "Runge-Kutta-Fehlberg 7(8)",
+   "aliases": [
+    "RKF78"
+   ],
+   "judge": "heisenbug",
+   "evidence": "runge_kutta_fehlberg78 (boost odeint stepper)",
+   "why": "embedded eighth-order Fehlberg pair"
+  },
+  {
+   "name": "DOP853",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dop853_coefficients (scipy integrate _ivp)",
+   "why": "Dormand-Prince 8(5,3) high-order method"
+  },
+  {
+   "name": "LSODA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lsoda (scipy integrate _ivp)",
+   "why": "switches automatically between stiff and nonstiff"
+  },
+  {
+   "name": "BDF",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bdf (scipy integrate _ivp)",
+   "why": "backward differentiation formula family"
+  },
+  {
+   "name": "RADAU5",
+   "aliases": [
+    "Radau"
+   ],
+   "judge": "race",
+   "evidence": "radau (scipy integrate _ivp)",
+   "why": "Radau IIA stiff implicit solver"
+  },
+  {
+   "name": "CVODE",
+   "aliases": [
+    "SUNDIALS CVODE"
+   ],
+   "judge": "leak",
+   "evidence": "cvode (LLNL sundials src/cvode)",
+   "why": "SUNDIALS variable-order multistep solver"
+  },
+  {
+   "name": "IDA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ida (LLNL sundials src/ida)",
+   "why": "SUNDIALS differential-algebraic solver"
+  },
+  {
+   "name": "ODEPACK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "_odepackmodule (scipy integrate)",
+   "why": "Fortran package of stiff ODE solvers"
+  },
+  {
+   "name": "ZVODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "_dzvodemodule (scipy integrate)",
+   "why": "complex-valued VODE variant"
+  },
+  {
+   "name": "ode45",
+   "aliases": [
+    "MATLAB ode45"
+   ],
+   "judge": "npe",
+   "evidence": "ode45 (gnu-octave scripts/ode)",
+   "why": "Dormand-Prince driver in MATLAB and Octave"
+  },
+  {
+   "name": "ode23",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ode23 (gnu-octave scripts/ode)",
+   "why": "Bogacki-Shampine pair driver"
+  },
+  {
+   "name": "ode15s",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ode15s (gnu-octave scripts/ode)",
+   "why": "variable-order stiff driver"
+  },
+  {
+   "name": "ode15i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ode15i (gnu-octave scripts/ode)",
+   "why": "implicit DAE stiff driver"
+  },
+  {
+   "name": "ARKIMEX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "arkimex (petsc src/ts/impls)",
+   "why": "additive Runge-Kutta implicit-explicit family"
+  },
+  {
+   "name": "EIMEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eimex (petsc src/ts/impls)",
+   "why": "extrapolated implicit-explicit method"
+  },
+  {
+   "name": "GLEE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "glee (petsc src/ts/impls)",
+   "why": "general linear method with error estimates"
+  },
+  {
+   "name": "MIMEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mimex (petsc src/ts/impls)",
+   "why": "multi-implicit-explicit method family"
+  },
+  {
+   "name": "Rosenbrock-W",
+   "aliases": [
+    "ROSW"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rosw (petsc src/ts/impls)",
+   "why": "Rosenbrock-W stiff method family"
+  },
+  {
+   "name": "Symplectic Runge-Kutta-Nyström",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "symplectic_rkn_sb3a_mclachlan (boost odeint stepper)",
+   "why": "McLachlan's symplectic RKN coefficients"
+  }
+ ],
+ "womm_candidates": [
+  "Störmer-Verlet",
+  "Symplectic Euler",
+  "Bulirsch-Stoer"
+ ],
+ "bitflip_candidates": [
+  "GLEE",
+  "EIMEX",
+  "Symplectic Runge-Kutta-Nyström"
+ ]
+}

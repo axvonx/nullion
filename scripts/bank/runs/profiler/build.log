@@ -1,0 +1,54 @@
+drafted scripts/bank/scopes/profiler.md (LLM draft: the owner vetoes)
+
+== pipeline profiler: scripts/bank/pipeline.py profiler
+[profiler] plan: running...
+[profiler] plan: done in 25s
+[profiler] harvest: running...
+[profiler] harvest: done in 18s
+[profiler] filter: running...
+  profiler: batch-01.a: 1 kept
+  profiler: batch-01.b: 1 kept
+  profiler: batch-00.b: 7 kept
+  profiler: batch-00.a: 5 kept
+  profiler: batch-02.a: 18 kept
+  profiler: batch-02.b: 20 kept
+[profiler] filter: done in 43s
+[profiler] compare: running...
+[profiler] compare: done in 0s
+[profiler] escalate: running...
+[profiler] escalate: done in 23s
+[profiler] merge: running...
+[profiler] merge: done in 6s
+[profiler] obvious: running...
+[profiler] obvious: done in 14s
+[profiler] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 15/60 real probe answers playable (25%); 3 Inbox-only, 42 added to the Inbox; misses: massif, py-spy, callgrind, KCachegrind, speedscope, Chrome DevTools profiler, AddressSanitizer, Tracy, ftrace, bpftrace, likwid, Intel PCM ... (design/recall/profiler-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! profiler: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox profiler: scripts/bank/promote-inbox.py profiler
+profiler: 49 promoted
+49 Inbox lines promoted
+
+== pipeline profiler (from recall): scripts/bank/pipeline.py profiler --from recall
+[profiler] plan: done (skipped)
+[profiler] harvest: done (skipped)
+[profiler] filter: done (skipped)
+[profiler] compare: done (skipped)
+[profiler] escalate: done (skipped)
+[profiler] merge: done (skipped)
+[profiler] obvious: done (skipped)
+[profiler] recall: running...
+[profiler] recall: done in 0s
+[profiler] dupes: running...
+[profiler] dupes: done in 0s
+[profiler] links: running...
+[profiler] links: done in 23s
+[profiler] precision: running...
+[profiler] precision: done in 16s
+[profiler] report: running...
+[profiler] report: done in 0s
+[profiler] COMPLETE (still status: draft). Report: bank/reports/profiler.md
+[profiler] NEEDS A LOOK: scripts/bank/plans/profiler.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[profiler] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (AMD CodeAnalyst; LatencyTOP, offcputime, gperftools): the owner vets them
+[profiler] NEEDS A LOOK: scripts/bank/obvious-draft/profiler.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

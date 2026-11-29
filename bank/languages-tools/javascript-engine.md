@@ -2,11 +2,60 @@
 id: javascript-engine · domain: languages-tools · status: draft
 > Any named implementation of ECMAScript or JavaScript, current or historical, that executes JavaScript code.
 
-## Inbox
-- V8 (suggested: off-by-one)
-- SpiderMonkey (suggested: off-by-one)
-- JavaScriptCore (suggested: off-by-one)
-- Duktape (suggested: heisenbug)
-- JerryScript (suggested: heisenbug)
-- Rhino (suggested: heisenbug)
-- QuickJS (suggested: heisenbug)
+## Off-by-one
+- SpiderMonkey | Mozilla SpiderMonkey (auto)
+- JavaScriptCore | JSCore | JSC | WebKit JavaScriptCore (auto)
+
+## Works on my machine
+- Rhino | Rhino JavaScript engine | Mozilla Rhino
+- JerryScript
+
+## Null pointer exception
+- QuickJS | QuickJS engine (auto)
+- V8 | V8 JavaScript engine | Google V8 | v8 engine (auto)
+- JScript | JScript .NET | Windows Script Host | Microsoft JScript (auto)
+- Hermes (auto)
+
+## Memory leak
+- Espruino (auto)
+- KJS (auto)
+
+## Race condition
+- Chakra | Chakra JavaScript engine | Chakra JScript engine | Chakra (JScript engine) (auto)
+- QtScript (auto)
+- ChakraCore (auto)
+- Carakan (auto)
+- Futhark (auto)
+- XS (auto)
+- GraalJS (auto)
+- Jint (auto)
+- Otto (auto)
+- JScript9 (auto)
+
+## Heisenbug
+- Tamarin (auto)
+- River Trail | River Trail JavaScript engine (auto)
+- Duktape (auto)
+- QuickJS-NG (auto)
+- mJS (auto)
+- Elk (auto)
+- MuJS (auto)
+- V7 (auto)
+- TIScript (auto)
+- njs (auto)
+- ExtendScript (auto)
+- QV4 (auto)
+- TinyJS (auto)
+- Jurassic (auto)
+- NiL.JS (auto)
+- Goja (auto)
+- Boa (auto)
+- Nova (auto)
+- Engine262 (auto)
+- Kiesel (auto)
+- LibJS (auto)
+- Narcissus (auto)
+- JS-Interpreter (auto)
+
+## Bit Flip
+- Nashorn | Nashorn JavaScript engine

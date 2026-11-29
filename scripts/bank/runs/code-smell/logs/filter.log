@@ -10,3 +10,9 @@ Both files are written, but I could not run the `python3 -I -c "import json;..."
 The batch has nothing that fits. The Wikipedia lines are dispensers and railway couplers, and the code-tree sections (kernel, llvm, cpython, and the rest) have no lines under them. So `code-smell` and both candidate lists are empty, and the aliases file is `{}`. The Inbox entries (God class, Yo-yo problem and so on) have no supporting batch line, so I did not keep them.
 
 
+--- haiku call, 4s, exit 0, prompt 10774 chars, stdout 98 chars
+{"candidates": {"code-smell": [], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+stderr: usage: 5494 in, 485 out
+--- gemini via claude:claude-haiku-5-5 call, 7s, exit 0, prompt 7265 chars, stdout 201 chars
+{"files": {"scripts/bank/mined/code-smell/batch-00.a-candidates.json": {"code-smell": [], "womm_candidates": [], "bitflip_candidates": []}, "scripts/bank/mined/code-smell/batch-00.a-aliases.json": {}}}
+stderr: usage: 5467 in, 1241 out

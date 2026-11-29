@@ -1,0 +1,25 @@
+{
+ "column-encoding-scheme": [
+  {
+   "name": "run-length encoding",
+   "aliases": [
+    "run length encoding"
+   ],
+   "judge": "off-by-one",
+   "evidence": "kernel: \"run length encoding\" (3 hits)",
+   "why": "named scheme; punctuation variant as alias"
+  },
+  {
+   "name": "delta encoding",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "kernel: \"delta encoding\" (2 hits)",
+   "why": "named scheme in scope sub-kinds"
+  }
+ ],
+ "womm_candidates": [
+  "delta encoding",
+  "run-length encoding"
+ ],
+ "bitflip_candidates": []
+}

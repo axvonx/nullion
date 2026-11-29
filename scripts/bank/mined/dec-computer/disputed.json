@@ -1,0 +1,176 @@
+[
+ {
+  "name": "PDP-8",
+  "a": {
+   "name": "PDP-8",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "the classic 12-bit minicomputer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PDP-10",
+  "a": {
+   "name": "PDP-10",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "36-bit machine of early MIT and hacker lore"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PDP-12",
+  "a": {
+   "name": "PDP-12",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "12-bit PDP-8 successor line"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VAX-11",
+  "a": {
+   "name": "VAX-11",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "vax11 (file name, mame/src/mame/dec)",
+   "why": "the original 32-bit line name, as in VAX-11/780"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Professional 350",
+  "a": {
+   "name": "Professional 350",
+   "aliases": [
+    "PRO-350"
+   ],
+   "judge": "heisenbug",
+   "evidence": "head noun Professional (src/linux, src/freebsd, src/xnu)",
+   "why": "the Professional PC line's 350 model"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DECstation",
+  "a": {
+   "name": "DECstation",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "head noun DECstation (src/linux, src/freebsd, src/xnu)",
+   "why": "MIPS workstation family"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AlphaServer",
+  "a": {
+   "name": "AlphaServer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "head noun AlphaServer (src/linux, src/freebsd, src/xnu)",
+   "why": "Alpha server family"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AlphaStation",
+  "a": {
+   "name": "AlphaStation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "head noun AlphaStation (src/linux, src/freebsd, src/xnu)",
+   "why": "Alpha desktop workstation family"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DEC 3000 AXP",
+  "a": {
+   "name": "DEC 3000 AXP",
+   "aliases": [
+    "DEC 3000"
+   ],
+   "judge": "leak",
+   "evidence": "head noun DEC 3000 (src/linux, src/freebsd, src/xnu)",
+   "why": "Alpha workstation and server line"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LSI-11",
+  "a": {
+   "name": "LSI-11",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "head noun LSI-11 (src/linux, src/freebsd, src/xnu)",
+   "why": "single-board PDP-11 implementation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VAXstation",
+  "a": {
+   "name": "VAXstation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "head noun VAXstation (src/linux, src/freebsd, src/xnu)",
+   "why": "VAX workstation family"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MicroVAX",
+  "a": {
+   "name": "MicroVAX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "uvax1, uvax2, uvax3, uvax3100 (file names, mame/src/mame/dec); head noun MicroVAX (src/linux, src/freebsd, src/xnu)",
+   "why": "low-cost VAX family"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Multia",
+  "a": {
+   "name": "Multia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "small Alpha desktop"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MicroVAX 3100",
+  "a": null,
+  "b": {
+   "name": "MicroVAX 3100",
+   "aliases": [
+    "uvax3100"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame/src/mame/dec file name: uvax3100",
+   "why": "late MicroVAX; deep-internals obscurity"
+  },
+  "batch": "batch-00.txt"
+ }
+]

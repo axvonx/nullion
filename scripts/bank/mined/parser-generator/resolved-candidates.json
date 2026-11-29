@@ -1,0 +1,39 @@
+{
+  "parser-generator": [
+    {
+      "name": "Byacc",
+      "aliases": ["Berkeley Yacc"],
+      "judge": "race",
+      "confidence": "high",
+      "why": "Separate yacc implementation (Berkeley), a named LR sub-kind listed in the scope; the batch line 'Berkeley Yacc' is its name."
+    },
+    {
+      "name": "Scannerless Boolean Parser",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "high",
+      "why": "Named parser generator for boolean grammars without a separate lexer, listed in the Wikipedia parser-generator category; it generates a parser from a grammar, so it is In, not a formalism."
+    },
+    {
+      "name": "S/SL",
+      "aliases": ["S/SL programming language"],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "1960s string-based compiler-writing language in the Wikipedia parser-generator category, the same family as TMG and META II. Unsure whether a compiler-writing language counts as a generator that takes a grammar and emits a parser; needs a person."
+    },
+    {
+      "name": "SYNTAX",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Historical compiler-compiler (1960s) in the Wikipedia parser-generator category; membership is plausible. Unsure, and the name is an everyday English word, so a player typing 'syntax' would be scored here; a person should decide whether to keep it at all."
+    },
+    {
+      "name": "Spirit Parser Framework",
+      "aliases": [],
+      "judge": "race",
+      "confidence": "low",
+      "why": "The scope's sub-kinds mention Spirit's grammar tools, but its Out rule excludes parser combinator libraries, and Boost Spirit builds parsers from C++ templates at compile time rather than generating them from a grammar file. Scope and Out rule conflict; the owner should rule."
+    }
+  ]
+}

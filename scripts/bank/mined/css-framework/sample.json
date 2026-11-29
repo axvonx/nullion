@@ -1,0 +1,111 @@
+[
+ {
+  "name": "Lightning Design System",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Photon",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PatternFly",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Milligram",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Bootstrap",
+  "aliases": [
+   "Twitter Bootstrap",
+   "Bootstrap CSS",
+   "Bootstrap 5"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Material Design Lite",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Materialize",
+  "aliases": [
+   "Materialize CSS",
+   "Materialize CSS framework"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Sakura",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Oat",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Metro UI CSS",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Gumby Framework",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Picnic CSS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kube CSS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kickstart",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Bulma",
+  "aliases": [
+   "Bulma CSS"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Windi CSS",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Gridlex",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BeerCSS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MVP.css",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Fomantic UI",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

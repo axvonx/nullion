@@ -1,0 +1,25 @@
+{
+ "womm_candidates": [
+  "LatencyTOP",
+  "offcputime",
+  "memleak",
+  "SystemTap",
+  "gperftools",
+  "Pin",
+  "Scalasca",
+  "AQtime",
+  "DynamoRIO"
+ ],
+ "bitflip_candidates": [
+  "tcmalloc heap profiler",
+  "SystemTap",
+  "LatencyTOP",
+  "offcputime",
+  "klockstat",
+  "llcstat",
+  "Arm MAP",
+  "VSTS Profiler",
+  "AMD CodeAnalyst",
+  "AQtime"
+ ]
+}

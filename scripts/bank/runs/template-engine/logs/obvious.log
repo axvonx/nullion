@@ -1,0 +1,21 @@
+--- haiku call, 4s, exit 0, prompt 4685 chars, stdout 1437 chars
+[{"name": "Jinja", "aliases": ["Jinja2", "Jinja 2", "Jinja template"], "tier": "off-by-one"}, {"name": "Handlebars", "aliases": ["Handlebars.js", "handlebars js"], "tier": "off-by-one"}, {"name": "Mustache", "aliases": ["mustache.js", "Mustache templates"], "tier": "off-by-one"}, {"name": "ERB", "aliases": ["Embedded Ruby", "eRuby"], "tier": "off-by-one"}, {"name": "Liquid", "aliases": ["Liquid templates", "LiquidJS"], "tier": "off-by-one"}, {"name": "Twig", "aliases": ["Twig template engine"], "tier": "npe"}, {"name": "Smarty", "aliases": ["Smarty template engine"], "tier": "npe"}, {"name": "Thymeleaf", "aliases": ["Thymeleaf template engine"], "tier": "npe"}, {"name": "Razor", "aliases": ["Razor engine", "Razor syntax"], "tier": "npe"}, {"name": "Velocity", "aliases": ["Apache Velocity", "Velocity template engine"], "tier": "npe"}, {"name": "FreeMarker", "aliases": ["Apache FreeMarker", "Free Marker"], "tier": "npe"}, {"name": "Go templates", "aliases": ["text/template", "html/template", "Go template engine"], "tier": "npe"}, {"name": "Django templates", "aliases": ["Django template language", "DTL"], "tier": "npe"}, {"name": "EJS", "aliases": ["Embedded JavaScript", "EJS templates"], "tier": "npe"}, {"name": "Pug", "aliases": ["Jade", "Pug.js"], "tier": "npe"}, {"name": "Nunjucks", "aliases": ["nunjucks.js"], "tier": "npe"}, {"name": "Mako", "aliases": ["Mako templates", "Mako template engine"], "tier": "npe"}]
+stderr: usage: 3085 in, 726 out
+!!! attempt 1 rejected: ValueError: expected a JSON list of 7 to 14 answer groups
+--- haiku call, 10s, exit 0, prompt 4833 chars, stdout 877 chars
+[
+  {"name": "Jinja", "aliases": ["Jinja2", "Jinja 2"], "tier": "off-by-one"},
+  {"name": "Handlebars", "aliases": ["Handlebars.js", "hbs"], "tier": "off-by-one"},
+  {"name": "Mustache", "aliases": ["mustache.js", "Mustache templates"], "tier": "off-by-one"},
+  {"name": "ERB", "aliases": ["Embedded Ruby", "eRuby"], "tier": "off-by-one"},
+  {"name": "Liquid", "aliases": ["Liquid templates", "Shopify Liquid"], "tier": "off-by-one"},
+  {"name": "Twig", "aliases": ["Twig templates", "Twig PHP"], "tier": "npe"},
+  {"name": "Razor", "aliases": ["Razor templates", "Razor syntax"], "tier": "npe"},
+  {"name": "Thymeleaf", "aliases": ["Thymeleaf templates", "Thymeleaf engine"], "tier": "npe"},
+  {"name": "Velocity", "aliases": ["Apache Velocity", "Velocity templates"], "tier": "npe"},
+  {"name": "Go templates", "aliases": ["Go template", "golang templates"], "tier": "npe"}
+]
+stderr: usage: 3152 in, 2056 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py template-engine  [0s, exit 0]
+template-engine: 12 aliases, 2 new answers, 0 promoted from the Inbox
+

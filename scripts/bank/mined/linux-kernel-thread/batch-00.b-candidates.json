@@ -1,0 +1,234 @@
+{
+ "linux-kernel-thread": [
+  {
+   "name": "kswapd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "page reclaim thread, nearly everyone names it"
+  },
+  {
+   "name": "kthreadd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "parent of all kernel threads"
+  },
+  {
+   "name": "ksoftirqd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "per-CPU softirq runner"
+  },
+  {
+   "name": "kworker",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "'proceed kworker' and 'THE_OFFENDING_KWORKER' in kernel head-noun list",
+   "why": "generic workqueue workers"
+  },
+  {
+   "name": "khugepaged",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "'khugepaged' in torvalds/linux/mm file names",
+   "why": "collapses pages into huge pages"
+  },
+  {
+   "name": "migration",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "per-CPU stopper thread"
+  },
+  {
+   "name": "watchdog",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "'watchdog' in torvalds/linux/kernel file names",
+   "why": "lockup detector thread family"
+  },
+  {
+   "name": "rcu_preempt",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "RCU grace-period thread"
+  },
+  {
+   "name": "kcompactd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "memory defragmentation thread"
+  },
+  {
+   "name": "kblockd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "block-layer workqueue thread"
+  },
+  {
+   "name": "khungtaskd",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "hung-task detector thread"
+  },
+  {
+   "name": "oom_reaper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source); mm 'oom_kill' file nearby",
+   "why": "frees OOM victim memory"
+  },
+  {
+   "name": "kauditd",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "audit event queue thread"
+  },
+  {
+   "name": "jbd2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'torvalds/linux/fs/jbd2' source directory",
+   "why": "ext4 journal thread family"
+  },
+  {
+   "name": "kdevtmpfs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "populates devtmpfs"
+  },
+  {
+   "name": "ksmd",
+   "aliases": [
+    "ksm"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source); 'ksm' mm file name",
+   "why": "KSM page-merging thread"
+  },
+  {
+   "name": "kdamond",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "DAMON monitoring thread"
+  },
+  {
+   "name": "kthrotld",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "block throttling workqueue"
+  },
+  {
+   "name": "kcryptd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "dm-crypt workqueue thread"
+  },
+  {
+   "name": "kjournald",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "ext3 journal thread"
+  },
+  {
+   "name": "pdflush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "2.4/2.6 writeback daemon"
+  },
+  {
+   "name": "bdflush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "historical buffer flush daemon"
+  },
+  {
+   "name": "kupdated",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "2.4 update daemon"
+  },
+  {
+   "name": "kintegrityd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "integrity workqueue thread"
+  },
+  {
+   "name": "kpsmoused",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "PS/2 mouse workqueue"
+  },
+  {
+   "name": "rcu_sched",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "RCU grace-period thread"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "kthreadd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "parent of all kernel threads"
+  },
+  {
+   "name": "oom_reaper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source); mm 'oom_kill' file nearby",
+   "why": "frees OOM victim memory"
+  },
+  {
+   "name": "kdamond",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "DAMON monitoring thread"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "kpsmoused",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "PS/2 mouse workqueue"
+  },
+  {
+   "name": "kupdated",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "2.4 update daemon"
+  },
+  {
+   "name": "bdflush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "historical buffer flush daemon"
+  }
+ ]
+}

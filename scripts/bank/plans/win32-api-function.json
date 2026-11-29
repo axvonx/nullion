@@ -1,0 +1,77 @@
+{
+ "wiki": [
+  "Category:Windows APIs"
+ ],
+ "heads": [
+  "Handle",
+  "Process",
+  "Thread",
+  "Window",
+  "Object",
+  "Event",
+  "Heap",
+  "Pool",
+  "Socket",
+  "Key",
+  "Token",
+  "Device",
+  "Snapshot",
+  "Descriptor"
+ ],
+ "trees": [
+  "src/win32",
+  "src/windows-driver-docs"
+ ],
+ "covers": {
+  "files and I/O": [
+   "Category:Windows APIs",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "memory": [
+   "Category:Windows APIs",
+   "Category:Memory",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "processes and threads": [
+   "Category:Windows APIs",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "synchronization": [
+   "Category:Windows APIs",
+   "Category:Synchronization",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "windows and drawing (user32, gdi32)": [
+   "Category:Windows APIs",
+   "src/win32"
+  ],
+  "registry": [
+   "Category:Windows APIs",
+   "src/win32"
+  ],
+  "networking (Winsock)": [
+   "Category:Windows APIs",
+   "src/win32"
+  ],
+  "security": [
+   "Category:Windows APIs",
+   "Category:Security",
+   "src/win32"
+  ],
+  "COM and shell": [
+   "Category:Windows APIs",
+   "src/win32"
+  ],
+  "kernel-mode (WDK)": [
+   "Category:Windows APIs",
+   "src/windows-driver-docs"
+  ]
+ },
+ "context": [
+  "Windows"
+ ]
+}

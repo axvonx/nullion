@@ -2,11 +2,74 @@
 id: join-algorithm · domain: data-graphics-algorithms · status: draft
 > Any named algorithm for computing a relational join, including variants and worst-case-optimal joins.
 
+## Off-by-one
+- broadcast hash join | BHJ (auto)
+- index nested-loop join | INLJ | index nested loops join (auto)
+
+## Works on my machine
+- Grace hash join | GHJ | Grace join
+- symmetric hash join | SHJ
+
+## Null pointer exception
+- hash join (auto)
+- nested-loop join | nested loops join | NLJ (auto)
+- sort-merge join | merge join | SMJ (auto)
+- block nested-loop join | blockwise nested loop join | BNL | BNLJ (auto)
+- hybrid hash join | HHJ (auto)
+- Bloom join | Bloom filter join (auto)
+- skew join | skewed join (auto)
+- map-side join | map join (auto)
+- reduce-side join | reducer-side join | repartition join (auto)
+
+## Memory leak
+- shuffled hash join (auto)
+- XJoin (auto)
+- ripple join (auto)
+- zig-zag join (auto)
+- band join (auto)
+- Bucket map join (auto)
+- Simple hash join (auto)
+- Adaptive join (auto)
+- Batched key access join (auto)
+- R-tree spatial join (auto)
+
+## Race condition
+- radix hash join (auto)
+- leapfrog triejoin (auto)
+- generic join (auto)
+- NPRR (auto)
+- interval join (auto)
+- fragment-replicate join (auto)
+- broadcast nested-loop join (auto)
+- Sort-merge-bucket join (auto)
+- Product join (auto)
+- No-partitioning join (auto)
+- Spatial hash join (auto)
+- Partition-based spatial-merge join (auto)
+
+## Heisenbug
+- piecewise merge join (auto)
+- double pipelined hash join (auto)
+- hash-merge join (auto)
+- free join (auto)
+- Yannakakis algorithm | Yannakakis (auto)
+- progressive merge join (auto)
+- Track join (auto)
+- MJoin (auto)
+- Groupjoin (auto)
+- Massively parallel sort-merge join (auto)
+- Symmetric fragment-and-replicate join (auto)
+- HyperCube join (auto)
+- Bucket shuffle join (auto)
+- 1-Bucket-Theta join (auto)
+- M-Bucket-I join (auto)
+- Triton join (auto)
+- Shuffle replicate nested loop join (auto)
+
+## Bit Flip
+- IEJoin
+
 ## Inbox
-- hash join (suggested: off-by-one)
-- nested loop join (suggested: off-by-one)
-- sort-merge join (suggested: off-by-one)
-- Grace hash join (suggested: heisenbug)
-- symmetric hash join (suggested: heisenbug)
-- Leapfrog triejoin (suggested: heisenbug)
-- Yannakakis algorithm (suggested: heisenbug)
+- Partition-wise join (suggested: race)
+- Parallel hash join (suggested: race)
+- Colocated join | Colocate join (suggested: race)

@@ -1,0 +1,1008 @@
+{
+ "computing-benchmark": [
+  {
+   "name": "LINPACK",
+   "aliases": [
+    "LINPACK benchmarks"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Benchmarks list: LINPACK",
+   "why": "scope example, HPC staple"
+  },
+  {
+   "name": "SPEC CPU",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "scope example, top CPU suite"
+  },
+  {
+   "name": "Geekbench",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Benchmarks list; app-benchmarks/geekbench",
+   "why": "consumer benchmark staple"
+  },
+  {
+   "name": "TPC-C",
+   "aliases": [
+    "TPC-C benchmark"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Benchmarks list: TPC-C",
+   "why": "scope example, OLTP staple"
+  },
+  {
+   "name": "MLPerf",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "scope example, ML benchmark suite"
+  },
+  {
+   "name": "Dhrystone",
+   "aliases": [
+    "Dhrystone benchmark"
+   ],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/dhrystone; kernel 'dhrystone benchmark'",
+   "why": "scope example, womm pick"
+  },
+  {
+   "name": "Whetstone",
+   "aliases": [
+    "Whetstone benchmark"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia 'Whetstone (benchmark)'; whetdhrystone.lha",
+   "why": "scope example, classic FP benchmark"
+  },
+  {
+   "name": "CoreMark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Benchmarks list: Coremark",
+   "why": "scope example, embedded CPU"
+  },
+  {
+   "name": "STREAM",
+   "aliases": [
+    "STREAM benchmark"
+   ],
+   "judge": "npe",
+   "evidence": "benchmarks/stream; opensuse System/Benchmark",
+   "why": "scope example, memory bandwidth"
+  },
+  {
+   "name": "Graph500",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: Graph500",
+   "why": "HPC graph benchmark, field specialists"
+  },
+  {
+   "name": "HPL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/hpl",
+   "why": "LINPACK-based HPC benchmark"
+  },
+  {
+   "name": "HPCG",
+   "aliases": [
+    "HPCG benchmark"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia 'HPCG benchmark' supercomputer list",
+   "why": "sparse HPC benchmark"
+  },
+  {
+   "name": "HPC Challenge",
+   "aliases": [
+    "HPC Challenge Benchmark"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia 'HPC Challenge Benchmark' listing",
+   "why": "HPC suite, specialists"
+  },
+  {
+   "name": "NAS Parallel Benchmarks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks and Supercomputer lists",
+   "why": "scope example, HPC suite"
+  },
+  {
+   "name": "Livermore loops",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: Livermore loops",
+   "why": "numerical kernel suite"
+  },
+  {
+   "name": "SciMark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/scimark2, scimark4c",
+   "why": "numerical kernel suite"
+  },
+  {
+   "name": "PARSEC",
+   "aliases": [
+    "Princeton Application Repository for Shared-Memory Computers"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list, full title",
+   "why": "shared-memory suite, specialists"
+  },
+  {
+   "name": "NBench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/nbench; app-benchmarks/nbench",
+   "why": "BYTE CPU benchmark"
+  },
+  {
+   "name": "Byte Sieve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Benchmarks list: Byte Sieve",
+   "why": "obscure magazine benchmark"
+  },
+  {
+   "name": "Fhourstones",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/fhourstones; Wikipedia Benchmarks list",
+   "why": "connect-four solver benchmark"
+  },
+  {
+   "name": "Khornerstone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Benchmarks list: Khornerstone",
+   "why": "deep named benchmark"
+  },
+  {
+   "name": "Creative Computing Benchmark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Benchmarks list",
+   "why": "1980s magazine benchmark"
+  },
+  {
+   "name": "Commercial Processing Workload",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Benchmarks list",
+   "why": "IBM server benchmark"
+  },
+  {
+   "name": "Super PI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Benchmarks list: Super PI",
+   "why": "enthusiast pi benchmark"
+  },
+  {
+   "name": "lmbench",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/lmbench; os4depot lmbench.lha",
+   "why": "systems benchmark suite"
+  },
+  {
+   "name": "IOzone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/iozone; Wikipedia Benchmarks list",
+   "why": "filesystem benchmark"
+  },
+  {
+   "name": "Iometer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Benchmarks list: Iometer",
+   "why": "storage benchmark"
+  },
+  {
+   "name": "Bonnie++",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/bonnie++; Wikipedia Benchmarks list",
+   "why": "disk benchmark"
+  },
+  {
+   "name": "Bonnie",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/bonnie; app-benchmarks/bonnie",
+   "why": "original disk benchmark"
+  },
+  {
+   "name": "fio",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/fio; opensuse System/Benchmark",
+   "why": "flexible I/O tester"
+  },
+  {
+   "name": "Phoronix Test Suite",
+   "aliases": [
+    "phoronix-test-suite"
+   ],
+   "judge": "leak",
+   "evidence": "benchmarks/phoronix-test-suite; Wikipedia list",
+   "why": "scope example, test suite"
+  },
+  {
+   "name": "HammerDB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope example, database benchmark"
+  },
+  {
+   "name": "Postmark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/postmark",
+   "why": "small-file filesystem benchmark"
+  },
+  {
+   "name": "filebench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/filebench; opensuse System/Benchmark",
+   "why": "filesystem workload benchmark"
+  },
+  {
+   "name": "dbench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/dbench; opensuse System/Benchmark",
+   "why": "file server load benchmark"
+  },
+  {
+   "name": "tiobench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse System/Benchmark; liguros app-benchmarks",
+   "why": "threaded I/O benchmark"
+  },
+  {
+   "name": "ebizzy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opensuse System/Benchmark",
+   "why": "allocator stress benchmark"
+  },
+  {
+   "name": "VDBench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/linux-vdbench",
+   "why": "storage I/O benchmark"
+  },
+  {
+   "name": "DiskSpd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: DiskSpd",
+   "why": "Windows disk benchmark"
+  },
+  {
+   "name": "HD Tach",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Benchmarks list: HD Tach",
+   "why": "disk benchmark tool"
+  },
+  {
+   "name": "kdiskmark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/kdiskmark; app-benchmarks/kdiskmark",
+   "why": "disk benchmark frontend"
+  },
+  {
+   "name": "IOR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/ior; opensuse System/Benchmark",
+   "why": "HPC I/O benchmark"
+  },
+  {
+   "name": "mdtest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/mdtest; opensuse System/Benchmark",
+   "why": "metadata benchmark"
+  },
+  {
+   "name": "fs_mark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse System/Benchmark",
+   "why": "filesystem benchmark"
+  },
+  {
+   "name": "hackbench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse System/Benchmark",
+   "why": "Linux scheduler benchmark"
+  },
+  {
+   "name": "interbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/interbench; app-benchmarks/interbench",
+   "why": "interactivity benchmark"
+  },
+  {
+   "name": "libmicro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/libmicro; opensuse System/Benchmark",
+   "why": "microbenchmark suite"
+  },
+  {
+   "name": "tinymembench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/tinymembench",
+   "why": "memory benchmark"
+  },
+  {
+   "name": "MemTest86",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, memory test"
+  },
+  {
+   "name": "stress-ng",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/stress-ng; opensuse System/Benchmark",
+   "why": "scope example, stress tool"
+  },
+  {
+   "name": "Prime95",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: Prime95",
+   "why": "stress test used as benchmark"
+  },
+  {
+   "name": "stressapptest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse System/Benchmark",
+   "why": "memory stress test"
+  },
+  {
+   "name": "GpuTest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/linux-gputest",
+   "why": "GPU stress benchmark"
+  },
+  {
+   "name": "3DMark",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Benchmarks list: 3DMark",
+   "why": "scope example, gaming benchmark"
+  },
+  {
+   "name": "Unigine Superposition",
+   "aliases": [
+    "Superposition Benchmark"
+   ],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/linux-unigine-superposition; Wikipedia list",
+   "why": "scope example, GPU benchmark"
+  },
+  {
+   "name": "Unigine Heaven",
+   "aliases": [
+    "Heaven Benchmark"
+   ],
+   "judge": "race",
+   "evidence": "benchmarks/linux-unigine-heaven; Wikipedia list",
+   "why": "GPU benchmark"
+  },
+  {
+   "name": "Unigine Valley",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/linux-unigine-valley",
+   "why": "GPU benchmark"
+  },
+  {
+   "name": "Unigine Tropics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/linux-unigine-tropics",
+   "why": "GPU benchmark"
+  },
+  {
+   "name": "Unigine Sanctuary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/linux-unigine-sanctuary",
+   "why": "GPU benchmark"
+  },
+  {
+   "name": "GFXBench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, graphics benchmark"
+  },
+  {
+   "name": "SPECviewperf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, workstation graphics"
+  },
+  {
+   "name": "Cinebench",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope example, rendering benchmark"
+  },
+  {
+   "name": "glmark2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/glmark2",
+   "why": "OpenGL benchmark"
+  },
+  {
+   "name": "vkmark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/vkmark",
+   "why": "Vulkan benchmark suite"
+  },
+  {
+   "name": "vkpeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/vkpeak",
+   "why": "Vulkan peak benchmark"
+  },
+  {
+   "name": "clpeak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/clpeak; opensuse System/Benchmark",
+   "why": "OpenCL peak benchmark"
+  },
+  {
+   "name": "AnTuTu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Benchmarks list: AnTuTu",
+   "why": "scope example, mobile benchmark"
+  },
+  {
+   "name": "EEMBC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: EEMBC",
+   "why": "embedded benchmark consortium"
+  },
+  {
+   "name": "Octane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, JavaScript benchmark"
+  },
+  {
+   "name": "JetStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, JavaScript benchmark"
+  },
+  {
+   "name": "TPC-H",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, decision support"
+  },
+  {
+   "name": "TPC-DS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, decision support"
+  },
+  {
+   "name": "TPC-E",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, OLTP"
+  },
+  {
+   "name": "TPC-W",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Benchmarks list: TPC-W",
+   "why": "web e-commerce benchmark"
+  },
+  {
+   "name": "pgbench",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope example, PostgreSQL benchmark"
+  },
+  {
+   "name": "sysbench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/sysbench; Wikipedia Sysbench",
+   "why": "scope example, database benchmark"
+  },
+  {
+   "name": "YCSB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: YCSB",
+   "why": "scope example, key-value benchmark"
+  },
+  {
+   "name": "NoSQLBench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/nosqlbench",
+   "why": "NoSQL benchmark framework"
+  },
+  {
+   "name": "Transaction Processing over XML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Benchmarks list",
+   "why": "XML transaction benchmark"
+  },
+  {
+   "name": "iperf",
+   "aliases": [
+    "iperf3"
+   ],
+   "judge": "npe",
+   "evidence": "benchmarks/iperf, benchmarks/iperf3",
+   "why": "network throughput benchmark"
+  },
+  {
+   "name": "netperf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/netperf; opensuse System/Benchmark",
+   "why": "scope example, network benchmark"
+  },
+  {
+   "name": "ttcp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/ttcp",
+   "why": "classic network benchmark"
+  },
+  {
+   "name": "nuttcp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/nuttcp",
+   "why": "network throughput benchmark"
+  },
+  {
+   "name": "uperf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/uperf",
+   "why": "network workload benchmark"
+  },
+  {
+   "name": "Tsung",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/tsung; Wikipedia Benchmarks list",
+   "why": "load testing benchmark"
+  },
+  {
+   "name": "wrk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/wrk",
+   "why": "scope example, HTTP benchmark"
+  },
+  {
+   "name": "siege",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/siege",
+   "why": "HTTP load benchmark"
+  },
+  {
+   "name": "httperf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/httperf",
+   "why": "HTTP performance benchmark"
+  },
+  {
+   "name": "vegeta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/vegeta; app-benchmarks/vegeta",
+   "why": "HTTP load benchmark"
+  },
+  {
+   "name": "Web Polygraph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/polygraph",
+   "why": "proxy cache benchmark"
+  },
+  {
+   "name": "SPECweb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, web server benchmark"
+  },
+  {
+   "name": "SPECjbb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, Java server benchmark"
+  },
+  {
+   "name": "SPECpower",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: SPECpower",
+   "why": "power benchmark"
+  },
+  {
+   "name": "SPECvirt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: SPECvirt",
+   "why": "virtualization benchmark"
+  },
+  {
+   "name": "SPECint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: SPECint",
+   "why": "integer CPU suite"
+  },
+  {
+   "name": "SPECfp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: SPECfp",
+   "why": "floating-point CPU suite"
+  },
+  {
+   "name": "VMmark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: VMmark",
+   "why": "VMware virtualization benchmark"
+  },
+  {
+   "name": "PCMark",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Benchmarks list: PCMark",
+   "why": "consumer PC benchmark"
+  },
+  {
+   "name": "Novabench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: Novabench",
+   "why": "consumer benchmark"
+  },
+  {
+   "name": "UnixBench",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/unixbench; opensuse System/Benchmark",
+   "why": "Unix system benchmark"
+  },
+  {
+   "name": "xbench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse System/Benchmark",
+   "why": "Apple system benchmark"
+  },
+  {
+   "name": "Y-cruncher",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: Y-cruncher",
+   "why": "pi computation benchmark"
+  },
+  {
+   "name": "Humanity's Last Exam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list",
+   "why": "AI model benchmark"
+  },
+  {
+   "name": "MMLU",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lm-eval tasks: mmlu; Wikipedia Benchmarks list",
+   "why": "scope example, AI benchmark"
+  },
+  {
+   "name": "MMMU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lm-eval tasks: mmmu; Wikipedia list",
+   "why": "multimodal AI benchmark"
+  },
+  {
+   "name": "HumanEval",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lm-eval tasks: humaneval",
+   "why": "scope example, code benchmark"
+  },
+  {
+   "name": "MBPP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lm-eval tasks: mbpp",
+   "why": "Python code benchmark"
+  },
+  {
+   "name": "GPQA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lm-eval tasks: gpqa",
+   "why": "graduate QA benchmark"
+  },
+  {
+   "name": "IFEval",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lm-eval tasks: ifeval",
+   "why": "instruction-following benchmark"
+  },
+  {
+   "name": "TruthfulQA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lm-eval tasks: truthfulqa",
+   "why": "truthfulness benchmark"
+  },
+  {
+   "name": "HellaSwag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lm-eval tasks: hellaswag",
+   "why": "commonsense benchmark"
+  },
+  {
+   "name": "GLUE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "lm-eval tasks: glue",
+   "why": "scope example, NLP benchmark"
+  },
+  {
+   "name": "SuperGLUE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lm-eval tasks: super_glue",
+   "why": "scope example, NLP benchmark"
+  },
+  {
+   "name": "BIG-bench",
+   "aliases": [
+    "bigbench"
+   ],
+   "judge": "race",
+   "evidence": "lm-eval tasks: bigbench",
+   "why": "large AI task benchmark"
+  },
+  {
+   "name": "BIG-Bench Hard",
+   "aliases": [
+    "bbh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lm-eval tasks: bbh",
+   "why": "hard subset benchmark"
+  },
+  {
+   "name": "MMLU-Pro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lm-eval tasks: mmlu_pro",
+   "why": "harder MMLU variant"
+  },
+  {
+   "name": "MMLU-Redux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lm-eval tasks: mmlu-redux",
+   "why": "relabelled MMLU benchmark"
+  },
+  {
+   "name": "RULER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lm-eval tasks: ruler",
+   "why": "long-context benchmark"
+  },
+  {
+   "name": "LongBench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lm-eval tasks: longbench",
+   "why": "long-context benchmark"
+  },
+  {
+   "name": "InfiniteBench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lm-eval tasks: infinitebench",
+   "why": "long-context benchmark"
+  },
+  {
+   "name": "CRUXEval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lm-eval tasks: cruxeval",
+   "why": "code reasoning benchmark"
+  },
+  {
+   "name": "LegalBench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lm-eval tasks: legalbench",
+   "why": "legal reasoning benchmark"
+  },
+  {
+   "name": "C-Eval",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lm-eval tasks: ceval",
+   "why": "Chinese knowledge benchmark"
+  },
+  {
+   "name": "AGIEval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lm-eval tasks: agieval",
+   "why": "exam-based AI benchmark"
+  },
+  {
+   "name": "Belebele",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lm-eval tasks: belebele",
+   "why": "multilingual reading benchmark"
+  },
+  {
+   "name": "QASMBench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, quantum benchmark"
+  },
+  {
+   "name": "DAWNBench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, ML benchmark"
+  },
+  {
+   "name": "LFR benchmark",
+   "aliases": [
+    "Lancichinetti–Fortunato–Radicchi benchmark"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list, full title",
+   "why": "community detection benchmark"
+  },
+  {
+   "name": "POPLmark challenge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: POPLmark challenge",
+   "why": "PL metatheory benchmark"
+  },
+  {
+   "name": "Smhasher",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/smhasher",
+   "why": "hash function test suite"
+  },
+  {
+   "name": "redis-benchmark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "src/redis: 'redis benchmark'",
+   "why": "Redis benchmark program"
+  },
+  {
+   "name": "perftest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/perftest",
+   "why": "InfiniBand benchmark suite"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Dhrystone",
+   "aliases": [
+    "Dhrystone benchmark"
+   ],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/dhrystone; kernel 'dhrystone benchmark'",
+   "why": "classic clever pick"
+  },
+  {
+   "name": "Whetstone",
+   "aliases": [
+    "Whetstone benchmark"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia 'Whetstone (benchmark)'; whetdhrystone.lha",
+   "why": "classic clever pick"
+  },
+  {
+   "name": "Livermore loops",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: Livermore loops",
+   "why": "feels obscure, widely reached for"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Fhourstones",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/fhourstones; Wikipedia Benchmarks list",
+   "why": "connect-four solver as benchmark"
+  },
+  {
+   "name": "Byte Sieve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Benchmarks list: Byte Sieve",
+   "why": "delightfully obscure magazine benchmark"
+  },
+  {
+   "name": "Khornerstone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Benchmarks list: Khornerstone",
+   "why": "pun-named deep cut"
+  }
+ ]
+}

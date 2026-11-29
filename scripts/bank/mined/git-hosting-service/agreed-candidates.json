@@ -1,0 +1,73 @@
+{
+ "git-hosting-service": [
+  {
+   "name": "GitHub",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GitLab",
+   "aliases": [
+    "GitLab Inc."
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bitbucket",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Codeberg",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Forgejo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Gitea",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SourceForge",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gitee",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gitorious",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Launchpad",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tuleap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apache Allura",
+   "aliases": [
+    "Allura"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GForge",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+drafted scripts/bank/scopes/computational-geometry-algorithm.md (LLM draft: the owner vetoes)
+
+== pipeline computational-geometry-algorithm: scripts/bank/pipeline.py computational-geometry-algorithm
+[computational-geometry-algorithm] plan: running...
+[computational-geometry-algorithm] plan: done in 31s
+[computational-geometry-algorithm] harvest: running...
+[computational-geometry-algorithm] harvest: done in 17s
+[computational-geometry-algorithm] filter: running...
+  computational-geometry-algorithm: batch-00.b: 35 kept
+  computational-geometry-algorithm: batch-00.a: 34 kept
+[computational-geometry-algorithm] filter: done in 103s
+[computational-geometry-algorithm] compare: running...
+[computational-geometry-algorithm] compare: done in 0s
+[computational-geometry-algorithm] escalate: running...
+[computational-geometry-algorithm] escalate: done in 49s
+[computational-geometry-algorithm] merge: running...
+[computational-geometry-algorithm] merge: done in 10s
+[computational-geometry-algorithm] obvious: running...
+[computational-geometry-algorithm] obvious: done in 20s
+[computational-geometry-algorithm] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 24/58 real probe answers playable (41%); 2 Inbox-only, 32 added to the Inbox; misses: Shamos–Hoey, Chazelle's triangulation, Cyrus–Beck, Weiler–Atherton, Vatti clipping, Lin–Canny, Lawson flip, Hertel–Mehlhorn, Ruppert's refinement, Chew's second algorithm, Seidel's trapezoidal decomposition, Kirkpatrick's point location ... (design/recall/computational-geometry-algorithm-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! computational-geometry-algorithm: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox computational-geometry-algorithm: scripts/bank/promote-inbox.py computational-geometry-algorithm
+computational-geometry-algorithm: 36 promoted
+36 Inbox lines promoted
+
+== pipeline computational-geometry-algorithm (from recall): scripts/bank/pipeline.py computational-geometry-algorithm --from recall
+[computational-geometry-algorithm] plan: done (skipped)
+[computational-geometry-algorithm] harvest: done (skipped)
+[computational-geometry-algorithm] filter: done (skipped)
+[computational-geometry-algorithm] compare: done (skipped)
+[computational-geometry-algorithm] escalate: done (skipped)
+[computational-geometry-algorithm] merge: done (skipped)
+[computational-geometry-algorithm] obvious: done (skipped)
+[computational-geometry-algorithm] recall: running...
+[computational-geometry-algorithm] recall: done in 7s
+[computational-geometry-algorithm] dupes: running...
+[computational-geometry-algorithm] dupes: done in 0s
+[computational-geometry-algorithm] links: running...
+[computational-geometry-algorithm] links: done in 32s
+[computational-geometry-algorithm] precision: running...
+[computational-geometry-algorithm] precision: done in 28s
+[computational-geometry-algorithm] report: running...
+[computational-geometry-algorithm] report: done in 0s
+[computational-geometry-algorithm] COMPLETE (still status: draft). Report: bank/reports/computational-geometry-algorithm.md
+[computational-geometry-algorithm] NEEDS A LOOK: scripts/bank/plans/computational-geometry-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[computational-geometry-algorithm] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Bykat's algorithm; Rotating calipers, Visvalingam–Whyatt algorithm, Chan's algorithm): the owner vets them
+[computational-geometry-algorithm] NEEDS A LOOK: scripts/bank/obvious-draft/computational-geometry-algorithm.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

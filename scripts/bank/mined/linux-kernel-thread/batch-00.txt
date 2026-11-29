@@ -1,0 +1,692 @@
+## source: torvalds/linux/mm (file names)
+Kconfig
+Makefile
+alloc_tag
+arch_numa
+backing-dev
+balloon
+bpf_memcontrol
+char-mem
+cma
+cma_debug
+cma_sysfs
+collapse
+compaction
+debug
+debug_page_alloc
+debug_page_ref
+debug_vm_pgtable
+dmapool
+dmapool_test
+early_ioremap
+execmem
+fadvise
+fail_page_alloc
+failslab
+filemap
+folio
+folio-compat
+gup
+gup_test
+highmem
+hmm
+huge_memory
+hugetlb
+hugetlb_cgroup
+hugetlb_cma
+hugetlb_internal
+hugetlb_sysctl
+hugetlb_sysfs
+hugetlb_vmemmap
+hwpoison-inject
+init-mm
+internal
+interval_tree
+ioremap
+khugepaged
+kmemleak
+ksm
+list_lru
+maccess
+madvise
+mapping_dirty_helpers
+memblock
+memcontrol
+memcontrol-v1
+memfd
+memfd_luo
+memory
+memory-failure
+memory-tiers
+memory_hotplug
+mempolicy
+mempool
+memremap
+memtest
+migrate
+migrate_device
+mincore
+mlock
+mm_init
+mm_slot
+mmap
+mmap_lock
+mmu_gather
+mmu_notifier
+mmzone
+mprotect
+mremap
+mseal
+msync
+nommu
+numa
+numa_emulation
+numa_memblks
+oom_kill
+page-writeback
+page_alloc
+page_counter
+page_ext
+page_frag_cache
+page_idle
+page_io
+page_isolation
+page_owner
+page_poison
+page_reporting
+page_table_check
+page_vma_mapped
+pagewalk
+percpu
+percpu-internal
+percpu-km
+percpu-stats
+percpu-vm
+pgalloc-track
+pgtable-generic
+process_vm_access
+ptdump
+readahead
+rmap
+rodata_test
+secretmem
+shmem
+shmem_quota
+show_mem
+shrinker
+shrinker_debug
+shuffle
+slab
+slab_common
+slub
+sparse
+sparse-vmemmap
+swap
+swap_state
+swap_table
+swapfile
+truncate
+usercopy
+userfaultfd
+util
+vma
+vma_exec
+vma_init
+vma_internal
+vmalloc
+vmpressure
+vmscan
+vmstat
+workingset
+zpdesc
+zsmalloc
+zswap
+## source: torvalds/linux/fs/jbd2 (file names)
+Kconfig
+Makefile
+checkpoint
+commit
+journal
+recovery
+revoke
+transaction
+## source: torvalds/linux/kernel (file names)
+Kconfig
+Makefile
+acct
+async
+audit
+audit_fsnotify
+audit_tree
+audit_watch
+auditfilter
+auditsc
+backtracetest
+bounds
+capability
+cfi
+compat
+configs
+context_tracking
+cpu
+cpu_pm
+crash_core
+crash_core_test
+crash_dump_dm_crypt
+crash_reserve
+cred
+delayacct
+dma
+elfcorehdr
+exec_domain
+exec_state
+exit
+extable
+fail_function
+fork
+freezer
+gen_kheaders
+groups
+hung_task
+iomem
+irq_work
+jump_label
+kallsyms
+kallsyms_internal
+kallsyms_selftest
+kcmp
+kcov
+kexec
+kexec_core
+kexec_elf
+kexec_file
+kexec_internal
+kheaders
+kprobes
+kstack_erase
+ksyms_common
+ksysfs
+kthread
+latencytop
+module_signature
+notifier
+nscommon
+nsproxy
+nstree
+padata
+panic
+params
+pid
+pid_namespace
+pid_sysctl
+profile
+ptrace
+range
+reboot
+regset
+relay
+resource
+resource_kunit
+rseq
+scftorture
+scs
+seccomp
+signal
+smp
+smpboot
+softirq
+stacktrace
+static_call
+static_call_inline
+stop_machine
+sys
+sys_ni
+sysctl
+sysctl-test
+task_work
+taskstats
+torture
+tracepoint
+tsacct
+ucount
+uid16
+umh
+up
+user
+user-return-notifier
+user_namespace
+utsname
+utsname_sysctl
+vhost_task
+vmcore_info
+watch_queue
+watchdog
+watchdog_buddy
+watchdog_perf
+workqueue
+workqueue_internal
+## source: Wikipedia Category:Linux kernel (article titles)
+AMD Software
+AMDgpu (Linux kernel module)
+AQuoSA
+Advanced Linux Sound Architecture
+Amiga Fast File System
+Android (operating system)
+Anticipatory scheduling
+AppArmor
+Aufs
+Bcache
+Bcachefs
+Binfmt misc
+Bionic (software)
+BogoMips
+Boot folder
+Booting process of Linux
+Brain Fuck Scheduler
+Btrfs
+CDemu
+Caldera OpenLinux
+Can4linux
+Cgroups
+Chiron FS
+ChromeOS
+ChromiumOS
+Chroot
+Cloop
+Completely Fair Scheduler
+Completely fair queueing
+Compute Node Linux
+Configfs
+Configuration Menu Language
+Consistent Network Device Naming
+Cooperative Linux
+Copy Fail
+Cryptoloop
+DTrace
+Darl McBride
+Debugfs
+Devfsd
+Device driver
+Device file
+Devpts
+Dietlibc
+Direct Rendering Manager
+Dirty COW
+Dnotify
+Dprobes
+Dracut (software)
+Dynamic Kernel Module Support
+EROFS
+Earliest eligible virtual deadline first scheduling
+Embeddable Linux Kernel Subset
+EnhanceIO
+Epoll
+Evdev
+ExFAT
+Express Data Path
+Ext2
+Ext3
+Ext4
+Extended file system
+FAT filesystem and Linux
+FFADO
+File Allocation Table
+Filesystem in Userspace
+Flashcache
+Free and open-source graphics device driver
+Ftrace
+Funtouch OS
+Fusion-io NVMFS
+Futex
+Glibc
+Groklaw
+Gutenprint
+High Performance File System
+High memory
+HostAP
+IIO Framework
+INK (operating system)
+Initial ramdisk
+Inotify
+Io uring
+Ipchains
+Iptables
+JFS (file system)
+Journaling block device
+KGDB
+KSMBD
+Kdump (Linux)
+Kernel marker
+Kernel page-table isolation
+Kernel same-page merging
+Kernel-based Virtual Machine
+Kernfs (Linux)
+Kexec
+Klibc
+Kmscon
+L4Linux
+LXC
+Lguest
+LibATA
+Libhybris
+Libipq
+Linux DM Multipath
+Linux PAM
+Linux Security Modules
+Linux Standard Base
+Linux Test Project
+Linux console
+Linux framebuffer
+Linux kernel
+Linux kernel build system
+Linux kernel crypto API
+Linux kernel interfaces
+Linux kernel mailing list
+Linux kernel oops
+Linux kernel version history
+Linux namespaces
+Linux on Apple devices
+Linux-VServer
+Linux-libre
+Loadable kernel module
+Logical Volume Manager (Linux)
+Longene
+Loop device
+Lsmod
+MINIX file system
+MacVTap
+Magic SysRq key
+Memory Technology Device
+Menuconfig
+MkLinux
+Mm tree
+Modprobe
+Musl
+NILFS
+NOVA (filesystem)
+NTFS
+Native POSIX Thread Library
+Netfilter
+Netlink
+Network block device
+Network scheduler
+New API
+Newlib
+Next3
+Nftables
+Nouveau (software)
+O(1) scheduler
+O(n) scheduler
+OProfile
+OS-level virtualization
+Open Sound System
+OpenZFS
+OverlayFS
+PREEMPT RT
+Pamela Jones
+Perf (Linux)
+Printk
+Procfs
+RAM drive
+RSBAC
+RTAI
+RTLinux
+Raw device
+Red Hat, Inc. v. SCO Group, Inc.
+Reiser4
+ReiserFS
+Roku OS
+Romfs
+Run queue
+SCHED DEADLINE
+SCO Group
+SCO Group, Inc. v. DaimlerChrysler Corp.
+SCO Group, Inc. v. International Business Machines Corp.
+SCO Group, Inc. v. Novell, Inc.
+SCOsource
+SCO–Linux disputes
+SCO–SGI code dispute of 2003
+SCST
+SELinux
+SIMPL
+SLOB
+SLUB (software)
+Seccomp
+Seqlock
+Smack (software)
+SocketCAN
+Splice (system call)
+StegFS
+Swsusp
+Sysfs
+System.map
+SystemTap
+Systemd
+Systemd-boot
+TUN/TAP
+TUX web server
+The Linux Programming Interface
+TinyLinux
+Tmpfs
+Tomoyo Linux
+Transcendent memory
+Tux (mascot)
+Tux3
+UClibc
+UNIX System Laboratories, Inc. v. Berkeley Software Design, Inc.
+Udev
+UnionFS
+United Linux
+Unraid
+User-mode Linux
+VDSO
+Veritas File System
+Video4Linux
+Vmlinux
+X32 ABI
+XFS
+Xiafs
+Zram
+Zswap
+ΜClinux
+## source: Wikipedia Category:Linux kernel features (article titles)
+AQuoSA
+Advanced Linux Sound Architecture
+Alsamixer
+Anticipatory scheduling
+Aplay
+AppArmor
+Bcache
+Binfmt misc
+Cgroups
+Chroot
+Completely fair queueing
+DTrace
+Debugfs
+Device mapper
+Direct Rendering Infrastructure
+Direct Rendering Manager
+Dm-cache
+Dm-crypt
+Dnotify
+Epoll
+Evdev
+Express Data Path
+Filesystem in Userspace
+Free and open-source graphics device driver
+Ftrace
+Futex
+IIO Framework
+Inotify
+Io uring
+Ipchains
+Iptables
+Journaling block device
+KGraft
+Kdump (Linux)
+Kernel marker
+Kernel page-table isolation
+Kernel same-page merging
+Kernel-based Virtual Machine
+KernelCare
+Kernfs (Linux)
+Kexec
+Kpatch
+Ksplice
+LXC
+Lguest
+Libipq
+Linux DM Multipath
+Linux PAM
+Linux kernel crypto API
+Linux namespaces
+Linux-VServer
+Logical Volume Manager (Linux)
+Loop device
+Magic SysRq key
+Memory Technology Device
+Mesa (computer graphics)
+NOVA (filesystem)
+Netfilter
+Netlink
+Network block device
+Network scheduler
+New API
+Nftables
+Nouveau (software)
+OProfile
+OS-level virtualization
+Open Sound System
+OverlayFS
+Perf (Linux)
+Procfs
+RSBAC
+Raw device
+SELinux
+SIMPL
+Seccomp
+Smack (software)
+Softvol
+Splice (system call)
+Swsusp
+Sysfs
+SystemTap
+TUX web server
+Tmpfs
+Tomoyo Linux
+Transcendent memory
+Udev
+VDSO
+Video4Linux
+Zram
+Zswap
+## source: kernel (head nouns: daemon, kthread, kworker)
+    43  PF_KTHREAD
+    17  userspace daemon
+    10  create kthread
+     9  user space daemon
+     9  space daemon
+     7  per-cpu kthread
+     7  torture_create_kthread
+     7  grace-period kthread
+     6  fuse daemon
+     6  cleaner kthread
+     6  torture_stop_kthread
+     5  up kthread
+     5  stop kthread
+     5  tsk_is_kthread
+     5  monitoring daemon
+     5  user-space daemon
+     4  routing daemon
+     4  kernel daemon
+     4  transaction_kthread
+     4  cleaner_kthread
+     4  filesystem daemon
+     4  test kthread
+     4  ML_KTHREAD
+     4  reader kthread
+     3  level daemon
+     3  user level daemon
+     3  current kthread
+     3  start kthread
+     3  sync daemon
+     3  mode daemon
+     3  user mode daemon
+     3  struct kthread
+     3  creating kthread
+     3  unbound kthread
+     3  cpu kthread
+     3  writer kthread
+     3  gp kthread
+     3  rcuo kthread
+     3  rcu grace-period kthread
+     3  sleeping system daemon
+     3  system daemon
+     3  dbus-activated daemon
+     3  management daemon
+     3  watchdog daemon
+     2  nullfs kthread
+     2  sure kthread
+     2  make sure kthread
+     2  estimation kthread
+     2  d kthread
+     2  IPVS_CMD_NEW_DAEMON
+     2  IPVS_CMD_GET_DAEMON
+     2  IPVS_CMD_ATTR_DAEMON
+     2  IP_VS_SO_GET_DAEMON
+     2  IPVS_CMD_DEL_DAEMON
+     2  mroute daemon
+     2  keying daemon
+     2  rpcbind daemon
+     2  upcall daemon
+     2  user daemon
+     2  audit daemon
+     2  ntp daemon
+     2  independent daemon
+     2  UBLK_F_PER_IO_DAEMON
+     2  network daemon
+     2  inline struct kthread
+     2  cpu bound kthread
+     2  bound kthread
+     2  workqueues kthread
+     2  various kthread
+     2  let kthread
+     2  btrfs_uuid_scan_kthread
+     2  transaction kthread
+     2  queue kthread
+     2  f2fs_gc_kthread
+     2  f2fs_cache_kthread
+     2  proceed kworker
+     2  acls daemon
+     2  nfs daemon
+     2  nilfs_cleanerd daemon
+     2  control daemon
+     2  ecryptfs_exorcise_daemon
+     2  ecryptfs daemon
+     2  ecryptfs_spawn_daemon
+     2  ecryptfs_daemon
+     2  ecryptfs_init_kthread
+     2  ecryptfs_destroy_kthread
+     2  nbcon kthread
+     2  created kthread
+     2  stop_kthread
+     2  torture reader kthread
+     2  torture writer kthread
+     2  switch kthread
+     2  stall_gp_kthread
+     2  rcu kthread
+     2  wake gp kthread
+     2  processing kthread
+     2  rcuc kthread
+     2  force_legacy_kthread
+     2  event_daemon
+     2  o daemon
+     2  klogd daemon
+     2  case kthread
+     2  tools daemon
+     2  but daemon
+     2  policy daemon
+     2  userspace policy daemon
+     2  THE_OFFENDING_KWORKER
+     2  fuse filesystem daemon
+## source: src/linux (head nouns: daemon, kthread, kworker)

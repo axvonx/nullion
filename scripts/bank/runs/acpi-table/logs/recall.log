@@ -1,0 +1,23 @@
+--- haiku call, 45s, exit 0, prompt 3234 chars, stdout 7455 chars
+th": "deep"},
+{"name": "AEST", "aliases": ["Arm Error Source Table"], "sub_kind": "error reporting", "depth": "deep"},
+{"name": "PMTT", "aliases": ["Platform Memory Topology Table"], "sub_kind": "interrupts and topology", "depth": "deep"},
+{"name": "RASF", "aliases": ["RAS Feature Table"], "sub_kind": "error reporting", "depth": "deep"},
+{"name": "MPST", "aliases": ["Memory Power State Table"], "sub_kind": "platform and boot", "depth": "deep"},
+{"name": "SDEV", "aliases": ["Secure Devices Table", "Secure Devices"], "sub_kind": "platform and boot", "depth": "deep"},
+{"name": "SPMI", "aliases": ["Server Platform Management Interface Table"], "sub_kind": "platform and boot", "depth": "deep"},
+{"name": "EINJ", "aliases": ["Error Injection Table"], "sub_kind": "error reporting", "depth": "deep"},
+{"name": "CPEP", "aliases": ["Corrected Platform Error Polling Table"], "sub_kind": "error reporting", "depth": "deep"},
+{"name": "FPDT", "aliases": ["Firmware Performance Data Table"], "sub_kind": "platform and boot", "depth": "deep"},
+{"name": "WPBT", "aliases": ["Windows Platform Binary Table"], "sub_kind": "platform and boot", "depth": "deep"},
+{"name": "VFCT", "aliases": ["VFCT table", "VBIOS table"], "sub_kind": "platform and boot", "depth": "deep"},
+{"name": "WSMT", "aliases": ["Windows SMM Security Mitigations Table"], "sub_kind": "platform and boot", "depth": "deep"},
+{"name": "PDTT", "aliases": ["Platform Debug Trigger Table"], "sub_kind": "platform and boot", "depth": "deep"}
+]
+stderr: usage: 2561 in, 11908 out
+--- haiku call, 17s, exit 0, prompt 3501 chars, stdout 3792 chars
+, "why": "Memory Partitioning and Monitoring table, defined in the ACPI spec for Arm."}, {"guess": "RGRT", "member": true, "name": "RGRT", "tier": "heisenbug", "why": "Regulatory Graphics Resource Table, a Microsoft-defined ACPI table referenced in kernel sources."}, {"guess": "AEST", "member": true, "name": "AEST", "tier": "heisenbug", "why": "Arm Error Source Table, defined in the ACPI spec for RAS error reporting."}, {"guess": "SDEV", "member": true, "name": "SDEV", "tier": "heisenbug", "why": "Secure Devices table, defined in the ACPI spec."}, {"guess": "SPMI", "member": true, "name": "SPMI", "tier": "heisenbug", "why": "Service Processor Management Interface table, defined in the ACPI spec."}, {"guess": "CPEP", "member": true, "name": "CPEP", "tier": "heisenbug", "why": "Corrected Platform Error Polling table, defined in the ACPI spec."}, {"guess": "WPBT", "member": true, "name": "WPBT", "tier": "heisenbug", "why": "Windows Platform Binary Table, an ACPI table documented in kernel sources."}, {"guess": "VFCT", "member": true, "name": "VFCT", "tier": "heisenbug", "why": "VBIOS Feature Table, an ACPI table referenced by the Linux amdgpu driver."}, {"guess": "WSMT", "member": true, "name": "WSMT", "tier": "heisenbug", "why": "Windows SMM Security Mitigations Table, an ACPI table documented by Microsoft and referenced in kernel sources."}, {"guess": "PDTT", "member": true, "name": "PDTT", "tier": "heisenbug", "why": "Platform Debug Trigger Table, defined in the ACPI spec."}]
+stderr: usage: 2753 in, 4139 out
+--- haiku call, 7s, exit 0, prompt 3340 chars, stdout 232 chars
+[{"guess": "WDRT", "member": true, "name": "WDRT", "tier": "heisenbug", "why": "Watchdog Resource Table, a Microsoft-defined ACPI System Description Table with a four-character signature, listed in ACPICA alongside WDAT and WDDT."}]
+stderr: usage: 2617 in, 1320 out

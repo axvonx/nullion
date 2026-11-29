@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Gabor noise",
+  "a": {
+   "name": "Gabor noise",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Lagae et al. 2009 sparse-convolution noise; Inbox candidate with no batch line."
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "curl noise",
+  "a": {
+   "name": "curl noise",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Bridson et al. 2007 divergence-free noise from a curl of a potential; Inbox candidate with no batch line."
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

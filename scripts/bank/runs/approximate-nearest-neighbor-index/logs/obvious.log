@@ -1,0 +1,13 @@
+--- haiku call, 7s, exit 0, prompt 4209 chars, stdout 668 chars
+[
+  {"name": "HNSW", "aliases": ["Hierarchical Navigable Small World", "hierarchical navigable small world graph", "hnsw index"], "tier": "npe"},
+  {"name": "IVF", "aliases": ["Inverted File Index", "inverted file", "inverted file index"], "tier": "npe"},
+  {"name": "FAISS", "aliases": ["Facebook AI Similarity Search", "faiss library"], "tier": "off-by-one"},
+  {"name": "Annoy", "aliases": ["Approximate Nearest Neighbors Oh Yeah", "spotify annoy"], "tier": "npe"},
+  {"name": "KD-tree", "aliases": ["kd-tree", "k-d tree", "KD tree"], "tier": "off-by-one"},
+  {"name": "LSH", "aliases": ["locality sensitive hashing", "locality-sensitive hashing"], "tier": "npe"}
+]
+stderr: usage: 2902 in, 1409 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py approximate-nearest-neighbor-index  [0s, exit 0]
+approximate-nearest-neighbor-index: 5 aliases, 1 new answers, 0 promoted from the Inbox
+

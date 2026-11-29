@@ -1,0 +1,72 @@
+{
+ "state-management-library": [
+  {
+   "name": "MobX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "MobX (registry line)",
+   "why": "observable store, named package"
+  },
+  {
+   "name": "TanStack Query",
+   "aliases": [
+    "React Query",
+    "Vue Query"
+   ],
+   "judge": "npe",
+   "evidence": "React Query; Vue Query (registry lines)",
+   "why": "server-state cache, scope-listed"
+  },
+  {
+   "name": "SWR",
+   "aliases": [
+    "SWRV"
+   ],
+   "judge": "npe",
+   "evidence": "SWR; SWRV (registry lines)",
+   "why": "server-state cache, scope-listed"
+  },
+  {
+   "name": "Knockout.js",
+   "aliases": [
+    "knockout"
+   ],
+   "judge": "heisenbug",
+   "evidence": "knockout (library line)",
+   "why": "observables store, scope example"
+  },
+  {
+   "name": "Cycle.js",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cycle.js (registry line)",
+   "why": "streams model app state, scope example"
+  },
+  {
+   "name": "Backbone.js",
+   "aliases": [
+    "Backbone"
+   ],
+   "judge": "leak",
+   "evidence": "backbone (library line)",
+   "why": "historical models and collections"
+  },
+  {
+   "name": "Concent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "concent (library line)",
+   "why": "React state store named by package"
+  }
+ ],
+ "womm_candidates": [
+  "Knockout.js",
+  "Backbone.js",
+  "Cycle.js"
+ ],
+ "bitflip_candidates": [
+  "Concent",
+  "Cycle.js",
+  "Knockout.js"
+ ]
+}

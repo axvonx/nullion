@@ -1,0 +1,372 @@
+{
+ "id": "cryptographic-hardness-assumption",
+ "prompt": "Name a cryptographic hardness assumption",
+ "accepts": "Any named computational or decisional problem assumed hard and used as the basis of a cryptographic security proof.",
+ "answers": [
+  {
+   "name": "Diffie-Hellman problem",
+   "aliases": [
+    "Computational Diffie–Hellman assumption",
+    "CDH",
+    "Computational Diffie-Hellman assumption",
+    "DH problem",
+    "computational Diffie-Hellman"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "RSA problem",
+   "aliases": [
+    "RSA assumption",
+    "RSA inversion"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "ECDLP",
+   "aliases": [
+    "elliptic curve discrete log",
+    "elliptic curve discrete logarithm problem",
+    "EC discrete log"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Ring-LWE",
+   "aliases": [
+    "Ring learning with errors",
+    "RLWE"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Strong RSA",
+   "aliases": [
+    "Strong RSA assumption"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "quadratic residuosity problem",
+   "aliases": [
+    "quadratic residuosity"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "decisional Diffie-Hellman",
+   "aliases": [
+    "Decisional Diffie–Hellman assumption",
+    "DDH"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "discrete logarithm",
+   "aliases": [
+    "discrete logarithm assumption",
+    "DLP",
+    "discrete log",
+    "discrete logarithm problem"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "integer factorization",
+   "aliases": [
+    "factoring",
+    "factorization",
+    "factoring problem"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Short Integer Solution",
+   "aliases": [
+    "Short integer solution problem",
+    "SIS"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Learning With Errors",
+   "aliases": [
+    "LWE",
+    "LWE problem"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Learning Parity with Noise",
+   "aliases": [
+    "LPN"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Syndrome Decoding Problem",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Elliptic Curve Decisional Diffie-Hellman",
+   "aliases": [
+    "Elliptic curve DDH"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "decisional linear",
+   "aliases": [
+    "Decision Linear assumption",
+    "DLIN"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Elliptic Curve Diffie-Hellman Problem",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bilinear Diffie-Hellman",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Module Learning With Errors",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "McEliece Assumption",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "MQ problem",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "phi-hiding",
+   "aliases": [
+    "Phi-hiding assumption"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "XDH assumption",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Shortest Vector Problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Closest Vector Problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Subset Sum Problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "NTRU Problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Gap Diffie-Hellman",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "co-CDH",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SXDH",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "q-Strong Diffie-Hellman",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Merkle-Hellman Knapsack Problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Decisional Bilinear Diffie-Hellman",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Hidden number problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Isomorphism of polynomials problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Quasi-cyclic syndrome decoding problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Gap closest vector problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bounded distance decoding problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Unique shortest vector problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Shortest independent vectors problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Ideal shortest vector problem",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "decisional composite residuosity",
+   "aliases": [
+    "Decisional composite residuosity assumption",
+    "DCR"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "higher residuosity problem",
+   "aliases": [
+    "higher residuosity"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "k-Linear assumption",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hidden Field Equations Problem",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Diffie-Hellman Inversion Problem",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gap Shortest Vector Problem",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ring Short Integer Solution",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Module Short Integer Solution",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "One-More RSA Inversion",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Decisional RSA Assumption",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Knowledge of Exponent Assumption",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hyperelliptic Curve Discrete Logarithm Problem",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "q-Diffie-Hellman exponent problem",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bilinear Diffie-Hellman inversion",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Supersingular isogeny problem",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CSIDH group action problem",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Computational supersingular isogeny problem",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Supersingular endomorphism ring problem",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Rank syndrome decoding problem",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ring Learning Parity with Noise",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ideal Learning With Errors",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sub-group hiding",
+   "aliases": [
+    "subgroup decision assumption",
+    "subgroup hiding assumption"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

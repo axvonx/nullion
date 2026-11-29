@@ -1,0 +1,16 @@
+{
+  "computational-geometry-algorithm": [
+    {"name": "Slab method", "aliases": [], "judge": "leak", "why": "named ray and axis-aligned box intersection method (batch line 648); domain people know it"},
+    {"name": "Marching triangles", "aliases": [], "judge": "heisenbug", "why": "named 2D mesh generation method by advancing triangles (batch line 175)"},
+    {"name": "Farthest-first traversal", "aliases": [], "judge": "heisenbug", "why": "named greedy k-center point selection method (batch line 119)"},
+    {"name": "Delaunay tessellation field estimator", "aliases": ["DTFE"], "judge": "heisenbug", "why": "named density estimation method over a Delaunay tessellation (batch line 111)"},
+    {"name": "Cone algorithm", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "named in the computational geometry list (batch line 98), but the batch gives only the title, so its content cannot be checked"},
+    {"name": "Prune and search", "aliases": [], "judge": "heisenbug", "why": "named geometric optimisation technique (batch line 212)"},
+    {"name": "Even–odd rule", "aliases": [], "judge": "npe", "why": "crossing-count point-in-polygon test, a scope sub-kind (batch line 436)"},
+    {"name": "Nonzero-rule", "aliases": [], "judge": "leak", "why": "winding-count point-in-polygon test, a scope sub-kind (batch line 568)"},
+    {"name": "Fan triangulation", "aliases": [], "judge": "npe", "why": "named polygon triangulation method (batch line 118)"},
+    {"name": "Geometric hashing", "aliases": [], "judge": "heisenbug", "why": "named point-set matching method (batch line 131)"},
+    {"name": "Paden–Kahan subproblems", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "named geometric subproblems for robot kinematics (batch line 196); a set of sub-procedures rather than one method, so membership is unsure"},
+    {"name": "Progressive-iterative approximation method", "aliases": [], "judge": "heisenbug", "why": "named curve fitting method by iteration (batch line 210)"}
+  ]
+}

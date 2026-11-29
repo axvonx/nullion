@@ -1,0 +1,85 @@
+{
+ "stream-processing-system": [
+  {
+   "name": "Apache Flink",
+   "aliases": [
+    "Flink"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apache Storm",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Kafka Streams",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Naiad",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "MillWheel",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Trill",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Timely Dataflow",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Gigascope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Medusa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Borealis",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Boyer–Moore majority vote algorithm",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Misra–Gries heavy hitters algorithm",
+   "aliases": [
+    "Misra–Gries summary"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Lossy Count Algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "stream-processing-system": [
+   "stream processing"
+  ]
+ }
+}

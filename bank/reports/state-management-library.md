@@ -1,0 +1,187 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+## state-management-library
+
+20 candidates; 11 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Relay ⚠ counts said off-by-one | 95 | 24609 | 4305 | 1.00 | leak | judge (override) | leak | — |
+| Flux | 8 | 5089 | 3644 | 1.00 | off-by-one | counts | npe | — |
+| Backbone.js ⚠ counts said off-by-one | 2 | 2769 | 18680 | 0.90 | leak | judge (override) | leak | — |
+| Effector | 0 | 940 | 1593 | 0.71 | npe | counts | leak | — |
+| Knockout.js ⚠ counts said leak | 0 | 168 | 110 | 0.49 | heisenbug | judge (override) | heisenbug | — |
+| SWR | 5 | 13 | 24 | 0.45 | leak | counts | npe | — |
+| Redux ⚠ counts said leak | 0 | 170 | 37 | 0.44 | off-by-one | judge (override) | off-by-one | — |
+| Recoil | 0 | 42 | 21 | 0.34 | womm | pin | npe | — |
+| XState | 14 | 0 | 0 | 0.20 | womm | pin | npe | — |
+| Zustand ⚠ counts said heisenbug | 0 | 36 | 0 | 0.18 | off-by-one | judge (override) | off-by-one | — |
+| Nanostores ⚠ counts said heisenbug | 0 | 11 | 1 | 0.16 | leak | judge (override) | leak | — |
+| concent | 0 | 3 | 3 | 0.14 | bitflip | pin | heisenbug | — |
+| Fulcro | 1 | 0 | 0 | 0.06 | heisenbug | judge | heisenbug | — |
+| Jotai | 0 | 1 | 0 | 0.03 | womm | pin | npe | — |
+| Apollo Client | 0 | 0 | 1 | 0.03 | npe | judge | npe | — |
+| MobX ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| TanStack Query ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Vuex ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Pinia ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| Cycle.js ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Redux (counts said leak, now off-by-one), Zustand (counts said heisenbug, now off-by-one), Relay (counts said off-by-one, now leak), Knockout.js (counts said leak, now heisenbug), Backbone.js (counts said off-by-one, now leak), Nanostores (counts said heisenbug, now leak)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## state-management-library
+_Name a state management library_
+
+Works on my machine:
+- [ ] Jotai
+- [ ] Recoil
+- [ ] Zustand
+- [ ] Effector
+- [ ] SWR
+- [ ] Relay
+- [ ] effector
+- [ ] XState
+- [ ] TanStack Query
+- [ ] Knockout.js
+- [ ] Cycle.js
+- [ ] Backbone.js
+- [ ] other: 
+
+Bit Flip:
+- [ ] Nanostores
+- [ ] Effector
+- [ ] Relay
+- [ ] Fulcro
+- [ ] swrv
+- [ ] Knockout.js
+- [ ] Flux
+- [ ] Apollo Client
+- [ ] concent
+- [ ] SWRV
+- [ ] SWR
+- [ ] Concent
+- [ ] Cycle.js
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 97 |
+| harvest | done | 2 |
+| filter | done | 79 |
+| compare | done | 0 |
+| escalate | done | 32 |
+| merge | done | 10 |
+| obvious | done | 28 |
+| recall | failed | 78 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 19/20 also have an acceptable tier. Not members: Ampersand.js (Ampersand.js is a whole MVC toolkit. Its state package is ampersand-state, and the project name alone doesn't name the state library. Unsure, so not a member.).
+
+## Pipeline report
+
+Generated 2026-11-29 07:16 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/state-management-library.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (concent; Jotai, Recoil, XState): the owner vets them
+- scripts/bank/obvious-draft/state-management-library.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 31, pass B kept 27 of 2311 harvested lines |
+| obvious coverage | PASS | 10/10 obvious answers accepted |
+| head recall | PASS | 59/60 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: Svelte stores (design/recall/state-management-library-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 24/61 answers have a verified link (39%); prompt link no |
+| precision | PASS | 19/20 sampled answers are members (95%), 19/20 with acceptable tier |
+| answer count | PASS | 61 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 6 | 6 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 6 | 6 |
+| Memory leak | 14 | 14 |
+| Race condition | 15 | 15 |
+| Heisenbug | 16 | 16 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 1.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## state-management-library
+_Name a state management library_
+
+Works on my machine:
+- [ ] Jotai
+- [ ] Recoil
+- [ ] Zustand
+- [ ] Effector
+- [ ] SWR
+- [ ] Relay
+- [ ] effector
+- [ ] XState
+- [ ] TanStack Query
+- [ ] Knockout.js
+- [ ] Cycle.js
+- [ ] Backbone.js
+- [ ] other: 
+
+Bit Flip:
+- [ ] Nanostores
+- [ ] Effector
+- [ ] Relay
+- [ ] Fulcro
+- [ ] swrv
+- [ ] Knockout.js
+- [ ] Flux
+- [ ] Apollo Client
+- [ ] concent
+- [ ] SWRV
+- [ ] SWR
+- [ ] Concent
+- [ ] Cycle.js
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 97 |
+| harvest | done | 2 |
+| filter | done | 79 |
+| compare | done | 0 |
+| escalate | done | 32 |
+| merge | done | 10 |
+| obvious | done | 28 |
+| recall | done | 8 |
+| dupes | done | 0 |
+| links | done | 31 |
+| precision | done | 15 |
+| report | running |  |

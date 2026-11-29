@@ -1,0 +1,10 @@
+--- haiku call, 47s, exit 0, prompt 13418 chars, stdout 3124 chars
+", "evidence": "oqgraph: MariaDB storage dir", "why": "MariaDB graph engine"}, {"name": "Videx", "aliases": [], "judge": "heisenbug", "evidence": "videx: MariaDB storage dir", "why": "MariaDB engine, deep internals"}, {"name": "FederatedX", "aliases": [], "judge": "heisenbug", "evidence": "federatedx: MariaDB storage dir", "why": "MariaDB remote-table engine"}, {"name": "MergeTree", "aliases": [], "judge": "race", "evidence": "MergeTree: ClickHouse src/Storages dir", "why": "ClickHouse's main table engine family"}], "womm_candidates": [{"name": "Blackhole", "aliases": [], "judge": "heisenbug", "evidence": "blackhole: mysql-server/storage dir", "why": "sounds obscure, many reach for it"}, {"name": "TempTable", "aliases": [], "judge": "heisenbug", "evidence": "temptable: mysql-server/storage dir", "why": "sounds like an internal trick"}, {"name": "Mroonga", "aliases": [], "judge": "heisenbug", "evidence": "mroonga: MariaDB storage dir", "why": "exotic-sounding engine name"}], "bitflip_candidates": [{"name": "Maria", "aliases": [], "judge": "race", "evidence": "maria: MariaDB storage dir (Aria's old name)", "why": "the engine's earlier name is a delightful reveal"}, {"name": "Videx", "aliases": [], "judge": "heisenbug", "evidence": "videx: MariaDB storage dir", "why": "obscure MariaDB engine few have heard of"}, {"name": "OQGraph", "aliases": [], "judge": "heisenbug", "evidence": "oqgraph: MariaDB storage dir", "why": "graph engine hiding inside a SQL server"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 61s, exit 0, prompt 7021 chars, stdout 181 chars
+[20:36:08] 13
+
+Note: I could not run the `python3 -I -c "import json..."` validation because this session has no shell tool. I re-read both files by eye, and they look well-formed.
+
+

@@ -1,0 +1,36 @@
+--- haiku call, 5s, exit 0, prompt 41609 chars, stdout 99 chars
+{"candidates": {"refactoring": [], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+stderr: usage: 16261 in, 648 out
+--- gemini via claude:claude-haiku-5-5 call, 6s, exit 0, prompt 6929 chars, stdout 204 chars
+{"files": {"scripts/bank/mined/refactoring/batch-00.a-candidates.json": {"refactoring": [], "womm_candidates": [], "bitflip_candidates": []}, "scripts/bank/mined/refactoring/batch-00.a-aliases.json": {}}}
+stderr: usage: 16234 in, 850 out
+--- gemini via claude:claude-haiku-5-5 call, 7s, exit 0, prompt 6929 chars, stdout 204 chars
+{"files": {"scripts/bank/mined/refactoring/batch-01.a-candidates.json": {"refactoring": [], "womm_candidates": [], "bitflip_candidates": []}, "scripts/bank/mined/refactoring/batch-01.a-aliases.json": {}}}
+stderr: usage: 18059 in, 1049 out
+--- haiku call, 8s, exit 0, prompt 43923 chars, stdout 99 chars
+{"candidates": {"refactoring": [], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+stderr: usage: 18086 in, 1308 out
+--- gemini via claude:claude-haiku-5-5 call, 6s, exit 0, prompt 6929 chars, stdout 204 chars
+{"files": {"scripts/bank/mined/refactoring/batch-02.a-candidates.json": {"refactoring": [], "womm_candidates": [], "bitflip_candidates": []}, "scripts/bank/mined/refactoring/batch-02.a-aliases.json": {}}}
+stderr: usage: 15691 in, 887 out
+--- gemini via claude:claude-haiku-5-5 call, 5s, exit 0, prompt 6929 chars, stdout 204 chars
+{"files": {"scripts/bank/mined/refactoring/batch-03.a-candidates.json": {"refactoring": [], "womm_candidates": [], "bitflip_candidates": []}, "scripts/bank/mined/refactoring/batch-03.a-aliases.json": {}}}
+stderr: usage: 12850 in, 685 out
+--- haiku call, 11s, exit 0, prompt 41425 chars, stdout 99 chars
+{"candidates": {"refactoring": [], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+stderr: usage: 15718 in, 2083 out
+--- haiku call, 10s, exit 0, prompt 33565 chars, stdout 99 chars
+{"candidates": {"refactoring": [], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+stderr: usage: 12877 in, 1828 out
+--- gemini via claude:claude-haiku-5-5 call, 7s, exit 0, prompt 6929 chars, stdout 204 chars
+{"files": {"scripts/bank/mined/refactoring/batch-04.a-candidates.json": {"refactoring": [], "womm_candidates": [], "bitflip_candidates": []}, "scripts/bank/mined/refactoring/batch-04.a-aliases.json": {}}}
+stderr: usage: 15442 in, 1060 out
+--- haiku call, 9s, exit 0, prompt 41368 chars, stdout 91 chars
+{"candidates":{"refactoring":[],"womm_candidates":[],"bitflip_candidates":[]},"aliases":{}}
+stderr: usage: 15469 in, 1805 out
+--- gemini via claude:claude-haiku-5-5 call, 18s, exit 0, prompt 6929 chars, stdout 1077 chars
+{"files": {"scripts/bank/mined/refactoring/batch-00.a-candidates.json": {"refactoring": [{"name": "Extract Method", "aliases": ["Extract Function"], "judge": "off-by-one", "evidence": "extract_function", "why": "Fowler's catalogue name for pulling code into a new function; 2018 edition renames it Extract Function"}, {"name": "Extract Variable", "aliases": [], "judge": "off-by-one", "evidence": "extract_variable", "why": "Catalogue refactoring that names an expression with a local variable"}, {"name": "Inline Variable", "aliases": [], "judge": "off-by-one", "evidence": "inline_local_variable", "why": "Catalogue refactoring that replaces a variable with its expression"}, {"name": "Inline Function", "aliases": [], "judge": "npe", "evidence": "inline_call", "why": "Fowler 2018 catalogue refactoring that replaces a call with the function body"}], "womm_candidates": ["Inline Function", "Extract Variable", "Inline Variable"], "bitflip_candidates": ["Inline Function", "Extract Method", "Extract Variable"]}, "scripts/bank/mined/refactoring/batch-00.a-aliases.json": {}}}
+stderr: usage: 5551 in, 4119 out
+--- haiku call, 22s, exit 0, prompt 11042 chars, stdout 1408 chars
+{"candidates": {"refactoring": [{"name": "Extract Method", "aliases": ["Extract Function"], "judge": "off-by-one", "evidence": "extract_function (rust-analyzer ide-assists handler)", "why": "Fowler's Extract Method/Function, same refactoring"}, {"name": "Extract Variable", "aliases": [], "judge": "off-by-one", "evidence": "extract_variable (rust-analyzer ide-assists handler)", "why": "Fowler catalogue name, named in scope examples"}, {"name": "Inline Variable", "aliases": [], "judge": "off-by-one", "evidence": "inline_local_variable (rust-analyzer ide-assists handler)", "why": "Fowler catalogue name, already in inbox"}, {"name": "Inline Function", "aliases": [], "judge": "off-by-one", "evidence": "inline_call (rust-analyzer ide-assists handler)", "why": "Fowler 2018 catalogue name"}, {"name": "Replace Nested Conditional with Guard Clauses", "aliases": ["Convert to Guarded Return"], "judge": "npe", "evidence": "convert_to_guarded_return (rust-analyzer ide-assists handler)", "why": "Fowler catalogue name; IDE variant alias"}, {"name": "Invert If", "aliases": [], "judge": "npe", "evidence": "invert_if (rust-analyzer ide-assists handler)", "why": "IDE menu refactoring name, established term"}], "womm_candidates": ["Extract Variable", "Inline Variable", "Extract Method"], "bitflip_candidates": ["Invert If", "Inline Function", "Replace Nested Conditional with Guard Clauses"]}, "aliases": {}}
+stderr: usage: 5578 in, 5076 out

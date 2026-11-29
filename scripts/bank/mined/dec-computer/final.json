@@ -1,0 +1,134 @@
+{
+ "dec-computer": [
+  {
+   "name": "PDP-1",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "PDP-7",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "PDP-11",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VAX",
+   "aliases": [
+    "vax11"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Rainbow 100",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DECmate",
+   "aliases": [
+    "decmate2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MicroVAX II",
+   "aliases": [
+    "uvax2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Jensen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "PDP-8",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PDP-10",
+   "aliases": [],
+   "judge": "off-by-one",
+   "pin": "womm"
+  },
+  {
+   "name": "PDP-12",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Professional 350",
+   "aliases": [
+    "PRO-350"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DECstation",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AlphaServer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AlphaStation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DEC 3000 AXP",
+   "aliases": [
+    "DEC 3000"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LSI-11",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VAXstation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MicroVAX",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Multia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MicroVAX 3100",
+   "aliases": [
+    "uvax3100"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "dec-computer": [
+   "Digital Equipment",
+   "DEC",
+   "PDP",
+   "VAX"
+  ]
+ }
+}

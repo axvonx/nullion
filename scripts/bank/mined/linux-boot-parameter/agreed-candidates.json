@@ -1,0 +1,344 @@
+{
+ "linux-boot-parameter": [
+  {
+   "name": "root",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "quiet",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "init",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "console",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "selinux",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "debug",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "mitigations",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "nohz_full",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "transparent_hugepage",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "earlycon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "rootfstype",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "rootwait",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "loglevel",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ignore_loglevel",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "acpi",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hugepagesz",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "numa",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "enforcing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "lockdown",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "apparmor",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "rdinit",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "audit",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "security",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "rw",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "oops",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "earlyprintk",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "memmap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pci",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "init_on_alloc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "init_on_free",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ima_policy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iommu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hugepages",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "movablecore",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cgroup_disable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "maxcpus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nosmt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clocksource",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "threadirqs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rootdelay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "isolcpus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "idle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nohz",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nowatchdog",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "spectre_v2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "intel_iommu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lsm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "memtest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "noapic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "slab_nomerge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hpet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "randomize_kstack_offset",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "retbleed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "noirqdebug",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "irqpoll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vsyscall",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "movable_node",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "usbcore.autosuspend",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pcie_aspm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "l1tf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mds",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tsx_async_abort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "srbds",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dma_debug",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rcupdate.rcu_expedited",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rcu_nocb_poll",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

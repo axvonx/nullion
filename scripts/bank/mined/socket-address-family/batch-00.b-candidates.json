@@ -1,0 +1,303 @@
+{
+ "socket-address-family": [
+  {
+   "name": "AF_INET",
+   "aliases": [
+    "IPv4",
+    "PF_INET"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ipv4 (net dir)",
+   "why": "IPv4 family, scope example"
+  },
+  {
+   "name": "AF_INET6",
+   "aliases": [
+    "IPv6",
+    "PF_INET6"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ipv6 (net dir)",
+   "why": "IPv6 family, scope example"
+  },
+  {
+   "name": "AF_UNIX",
+   "aliases": [
+    "AF_LOCAL",
+    "PF_UNIX",
+    "Unix domain"
+   ],
+   "judge": "off-by-one",
+   "evidence": "unix domain (kernel phrase, 15 hits)",
+   "why": "Unix domain IPC family"
+  },
+  {
+   "name": "AF_PACKET",
+   "aliases": [
+    "PF_PACKET"
+   ],
+   "judge": "off-by-one",
+   "evidence": "packet (net dir); if_packet (uapi)",
+   "why": "Linux raw frame family"
+  },
+  {
+   "name": "AF_NETLINK",
+   "aliases": [
+    "netlink",
+    "PF_NETLINK"
+   ],
+   "judge": "off-by-one",
+   "evidence": "netlink (net dir); netlink (uapi)",
+   "why": "kernel-to-user netlink family"
+  },
+  {
+   "name": "AF_BLUETOOTH",
+   "aliases": [
+    "Bluetooth",
+    "PF_BLUETOOTH"
+   ],
+   "judge": "npe",
+   "evidence": "bluetooth (net dir)",
+   "why": "radio family, scope example"
+  },
+  {
+   "name": "AF_CAN",
+   "aliases": [
+    "PF_CAN"
+   ],
+   "judge": "npe",
+   "evidence": "can (net dir); can (uapi)",
+   "why": "automotive bus family, scope example"
+  },
+  {
+   "name": "AF_VSOCK",
+   "aliases": [
+    "PF_VSOCK",
+    "vsock"
+   ],
+   "judge": "npe",
+   "evidence": "vm_sockets (uapi linux file)",
+   "why": "host-guest VM sockets, scope example"
+  },
+  {
+   "name": "AF_KEY",
+   "aliases": [
+    "PF_KEY"
+   ],
+   "judge": "npe",
+   "evidence": "pfkeyv2 (uapi linux file)",
+   "why": "IPsec key management, scope example"
+  },
+  {
+   "name": "AF_X25",
+   "aliases": [
+    "PF_X25"
+   ],
+   "judge": "leak",
+   "evidence": "x25 (net dir)",
+   "why": "X.25 packet network, scope example"
+  },
+  {
+   "name": "AF_APPLETALK",
+   "aliases": [
+    "PF_APPLETALK",
+    "atalk"
+   ],
+   "judge": "leak",
+   "evidence": "atalk (uapi linux file)",
+   "why": "AppleTalk family, scope example"
+  },
+  {
+   "name": "AF_ALG",
+   "aliases": [
+    "PF_ALG"
+   ],
+   "judge": "race",
+   "evidence": "af_alg (crypto file)",
+   "why": "kernel crypto API family, scope example"
+  },
+  {
+   "name": "AF_TIPC",
+   "aliases": [
+    "PF_TIPC",
+    "tipc"
+   ],
+   "judge": "race",
+   "evidence": "tipc (net dir)",
+   "why": "cluster IPC family, scope example"
+  },
+  {
+   "name": "AF_RDS",
+   "aliases": [
+    "PF_RDS",
+    "Reliable Datagram Sockets"
+   ],
+   "judge": "race",
+   "evidence": "Reliable Datagram Sockets (Wikipedia); rds (net dir)",
+   "why": "Oracle reliable datagram family"
+  },
+  {
+   "name": "AF_SMC",
+   "aliases": [
+    "PF_SMC"
+   ],
+   "judge": "race",
+   "evidence": "smc (net dir)",
+   "why": "shared memory communications family"
+  },
+  {
+   "name": "AF_IUCV",
+   "aliases": [
+    "PF_IUCV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iucv (net dir)",
+   "why": "z/VM inter-user family, scope example"
+  },
+  {
+   "name": "AF_PHONET",
+   "aliases": [
+    "PF_PHONET"
+   ],
+   "judge": "heisenbug",
+   "evidence": "phonet (net dir)",
+   "why": "Nokia phone-modem IPC family"
+  },
+  {
+   "name": "AF_NFC",
+   "aliases": [
+    "PF_NFC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nfc (net dir)",
+   "why": "near-field communication family"
+  },
+  {
+   "name": "AF_MCTP",
+   "aliases": [
+    "PF_MCTP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mctp (net dir)",
+   "why": "management transport family"
+  },
+  {
+   "name": "AF_KCM",
+   "aliases": [
+    "PF_KCM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kcm (net dir)",
+   "why": "Kernel Connection Multiplexor family"
+  },
+  {
+   "name": "AF_XDP",
+   "aliases": [
+    "PF_XDP"
+   ],
+   "judge": "race",
+   "evidence": "xdp (net dir)",
+   "why": "zero-copy packet path, scope kernel service"
+  },
+  {
+   "name": "AF_RXRPC",
+   "aliases": [
+    "PF_RXRPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rxrpc (net dir)",
+   "why": "AFS RPC transport family"
+  },
+  {
+   "name": "AF_IEEE802154",
+   "aliases": [
+    "PF_IEEE802154",
+    "ieee802154"
+   ],
+   "judge": "race",
+   "evidence": "ieee802154 (net dir)",
+   "why": "low-power radio family, scope sub-kind"
+  },
+  {
+   "name": "AF_AX25",
+   "aliases": [
+    "PF_AX25",
+    "ax25"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ax25 (uapi linux file)",
+   "why": "amateur packet radio family"
+  },
+  {
+   "name": "AF_QIPCRTR",
+   "aliases": [
+    "PF_QIPCRTR",
+    "qrtr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "qrtr (net dir)",
+   "why": "Qualcomm IPC router family"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "AF_XDP",
+   "aliases": [
+    "PF_XDP"
+   ],
+   "judge": "race",
+   "evidence": "xdp (net dir)",
+   "why": "zero-copy packet path, scope kernel service"
+  },
+  {
+   "name": "AF_ALG",
+   "aliases": [
+    "PF_ALG"
+   ],
+   "judge": "race",
+   "evidence": "af_alg (crypto file)",
+   "why": "kernel crypto API family, scope example"
+  },
+  {
+   "name": "AF_TIPC",
+   "aliases": [
+    "PF_TIPC",
+    "tipc"
+   ],
+   "judge": "race",
+   "evidence": "tipc (net dir)",
+   "why": "cluster IPC family, scope example"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "AF_IUCV",
+   "aliases": [
+    "PF_IUCV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iucv (net dir)",
+   "why": "z/VM inter-user family, scope example"
+  },
+  {
+   "name": "AF_AX25",
+   "aliases": [
+    "PF_AX25",
+    "ax25"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ax25 (uapi linux file)",
+   "why": "amateur packet radio family"
+  },
+  {
+   "name": "AF_QIPCRTR",
+   "aliases": [
+    "PF_QIPCRTR",
+    "qrtr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "qrtr (net dir)",
+   "why": "Qualcomm IPC router family"
+  }
+ ]
+}

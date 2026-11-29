@@ -1,0 +1,219 @@
+## source: slembcke/Chipmunk2D/src (file names)
+CMakeLists
+chipmunk
+cpArbiter
+cpArray
+cpBBTree
+cpBody
+cpCollision
+cpConstraint
+cpDampedRotarySpring
+cpDampedSpring
+cpGearJoint
+cpGrooveJoint
+cpHashSet
+cpHastySpace
+cpMarch
+cpPinJoint
+cpPivotJoint
+cpPolyShape
+cpPolyline
+cpRatchetJoint
+cpRobust
+cpRotaryLimitJoint
+cpShape
+cpSimpleMotor
+cpSlideJoint
+cpSpace
+cpSpaceComponent
+cpSpaceDebug
+cpSpaceHash
+cpSpaceQuery
+cpSpaceStep
+cpSpatialIndex
+cpSweep1D
+prime
+## source: jrouwe/JoltPhysics/Jolt/Geometry (file names)
+AABox
+AABox4
+ClipPoly
+ClosestPoint
+ConvexHullBuilder
+ConvexHullBuilder2D
+ConvexSupport
+EPAConvexHullBuilder
+EPAPenetrationDepth
+Ellipse
+GJKClosestPoint
+IndexedTriangle
+Indexify
+MortonCode
+OrientedBox
+Plane
+RayAABox
+RayCapsule
+RayCylinder
+RaySphere
+RayTriangle
+Sphere
+Triangle
+## source: bulletphysics/bullet3/src/BulletCollision/NarrowPhaseCollision (file names)
+btComputeGjkEpaPenetration
+btContinuousConvexCollision
+btConvexCast
+btConvexPenetrationDepthSolver
+btDiscreteCollisionDetectorInterface
+btGjkCollisionDescription
+btGjkConvexCast
+btGjkEpa2
+btGjkEpa3
+btGjkEpaPenetrationDepthSolver
+btGjkPairDetector
+btManifoldPoint
+btMinkowskiPenetrationDepthSolver
+btMprPenetration
+btPersistentManifold
+btPointCollector
+btPolyhedralContactClipping
+btRaycastCallback
+btSimplexSolverInterface
+btSubSimplexConvexCast
+btVoronoiSimplexSolver
+## source: flexible-collision-library/fcl/include/fcl/broadphase (file names)
+broadphase_SSaP
+broadphase_SSaP-inl
+broadphase_SaP
+broadphase_SaP-inl
+broadphase_bruteforce
+broadphase_bruteforce-inl
+broadphase_collision_manager
+broadphase_collision_manager-inl
+broadphase_continuous_collision_manager
+broadphase_continuous_collision_manager-inl
+broadphase_dynamic_AABB_tree
+broadphase_dynamic_AABB_tree-inl
+broadphase_dynamic_AABB_tree_array
+broadphase_dynamic_AABB_tree_array-inl
+broadphase_interval_tree
+broadphase_interval_tree-inl
+broadphase_spatialhash
+broadphase_spatialhash-inl
+default_broadphase_callbacks
+## source: danfis/libccd/src (file names)
+CMakeLists
+Makefile
+alloc
+ccd
+dbg
+list
+mpr
+polytope
+simplex
+support
+vec3
+## source: Wikipedia Category:Collision (article titles)
+1965 Hendek bus accident
+1976 Andersonstown incident
+2007 Chinese anti-satellite missile test
+2009 satellite collision
+2024 Minas Gerais road crash
+2025 Chinese coast guard and navy ship collision
+2025 Medina bus crash
+2025 Merida highway crash
+2025 North Sea ship collision
+354P/LINEAR
+493 Griseldis
+596 Scheila
+Air Florida Flight 90
+Allen Street Bridge disaster
+Assured clear distance ahead
+Asteroid impact avoidance
+Asteroid impact prediction
+BLITS
+Bridge strike
+Bumper cars
+Cerise (satellite)
+Collision
+Collision avoidance (spacecraft)
+Collision avoidance in transportation
+Comet Shoemaker–Levy 9
+DART (satellite)
+Death of Harry Dunn
+Death of Yunus Emre Göçer
+Deflection (physics)
+Desjardins Canal disaster
+Dillon v. Legg
+Division Street Bridge (Spokane, Washington)
+Elastic collision
+Epidemiology of motor vehicle collisions
+Eschede train disaster
+EuroRAP
+Fengyun
+Following distance
+Galaxy merger
+Granville rail disaster
+Gravitational keyhole
+Haiti Victory and Duke of York Collision
+Handsfree
+Head-on collision
+Hill jumping
+Huallaga River Boats Collision (2021)
+Hydraulic rescue tool
+Hypervelocity
+I-5 Skagit River bridge collapse
+Impact (mechanics)
+Impact event
+Impact events on Mars
+Impact winter
+In-orbit fragmentation
+Inelastic collision
+International Road Assessment Programme
+Iridium 33
+Kinetic bombardment
+Kinetic energy penetrator
+Kinetic energy weapon
+Kosmos 1408
+Kosmos 2251
+Kuipers v Gordon Riley Transport
+Lewisham rail crash
+MUBLCOM
+MV Isla de Bioko
+Melbourne–Voyager collision
+Meteor air burst
+Microsat-R
+Mission Shakti
+Mother's Day bus crash
+NEE-01 Pegaso
+Neutron star merger
+Olympic–Hawke collision
+Operation Burnt Frost
+P/2016 G1 (PanSTARRS)
+Pipher v. Parsell
+Point Ellice Bridge disaster
+Progress M-34
+Rear-end collision
+Roadside memorial
+Satellite collision
+Seat belt syndrome
+Ship collision
+Solwind
+Spektr
+Stellar collision
+Stellar engulfment
+Traffic collision
+Traffic collision reconstruction
+Traffic collisions in India
+Traffic collisions in Pakistan
+Traffic incident management
+USA-193
+USS Fitzgerald and MV ACX Crystal collision
+USS John S. McCain and Alnic MC collision
+Vattapara accident zone
+Vehicle extrication
+Vehicle recovery
+Wadsworth (meteorite)
+Warangal train crash
+Washaway
+West Spokane Street Bridge
+## source: kernel (head nouns: sweep and prune, bounding volume hierarchy, spatial hash, AABB tree, time of impact, separating axis theorem)
+## source: src/llvm (head nouns: sweep and prune, bounding volume hierarchy, spatial hash, AABB tree, time of impact, separating axis theorem)

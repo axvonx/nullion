@@ -1,0 +1,27 @@
+{
+  "state-management-library": [
+    {"name": "Redux", "aliases": [], "judge": "off-by-one", "evidence": "redux (src/awesome-react/README.md registry line)", "why": "Flux-style store, the canonical React state library"},
+    {"name": "MobX", "aliases": [], "judge": "off-by-one", "evidence": "mobx (src/awesome-react/README.md registry line)", "why": "observable store, widely known"},
+    {"name": "Zustand", "aliases": [], "judge": "off-by-one", "evidence": "zustand (src/awesome-react/README.md registry line)", "why": "minimal hook store"},
+    {"name": "Vuex", "aliases": [], "judge": "off-by-one", "evidence": "memory (no source)", "why": "Vue's framework-bound store, named in the scope examples and the bank Inbox"},
+    {"name": "Recoil", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "atomic store from Meta, named in the bank Inbox"},
+    {"name": "Jotai", "aliases": [], "judge": "npe", "evidence": "jotai (src/awesome-react/README.md registry line)", "why": "atomic store"},
+    {"name": "XState", "aliases": ["xstate"], "judge": "npe", "evidence": "xstate (src/awesome-react/README.md registry line)", "why": "state machine library used for client state"},
+    {"name": "Nanostores", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "atomic store, named in the bank Inbox"},
+    {"name": "Effector", "aliases": [], "judge": "leak", "evidence": "effector (src/awesome-react/README.md registry line)", "why": "minimal reactive store"},
+    {"name": "SWR", "aliases": [], "judge": "npe", "evidence": "swr (src/awesome-react/README.md registry line)", "why": "server-state cache"},
+    {"name": "TanStack Query", "aliases": ["tanstack-query"], "judge": "npe", "evidence": "tanstack-query (src/awesome-react/README.md registry line)", "why": "server-state cache, named in the scope"},
+    {"name": "Apollo Client", "aliases": ["apollo-client"], "judge": "npe", "evidence": "apollo-client (src/awesome-react/README.md registry line)", "why": "GraphQL client with a normalised store"},
+    {"name": "Relay", "aliases": [], "judge": "leak", "evidence": "relay (src/awesome-react/README.md registry line)", "why": "Relay's store, named in the scope"}
+  ],
+  "womm_candidates": [
+    {"name": "Jotai", "aliases": [], "judge": "npe", "evidence": "jotai (src/awesome-react/README.md registry line)", "why": "players reach for atomic stores as the clever pick"},
+    {"name": "Recoil", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "a clever-sounding atomic store many pick to look obscure"},
+    {"name": "Zustand", "aliases": [], "judge": "off-by-one", "evidence": "zustand (src/awesome-react/README.md registry line)", "why": "the German word for state reads as a deliberate pick"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Nanostores", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "a tiny atomic store few React developers have heard of"},
+    {"name": "Effector", "aliases": [], "judge": "leak", "evidence": "effector (src/awesome-react/README.md registry line)", "why": "an event-and-store model that sits outside the usual lists"},
+    {"name": "Relay", "aliases": [], "judge": "leak", "evidence": "relay (src/awesome-react/README.md registry line)", "why": "Relay's store is a delightful cut when the player means the GraphQL cache"}
+  ]
+}

@@ -1,0 +1,335 @@
+{
+ "id": "stream-processing-system",
+ "prompt": "Name a stream processing system",
+ "accepts": "Any named system or framework for continuous processing of unbounded data streams, research or production.",
+ "answers": [
+  {
+   "name": "Spark Structured Streaming",
+   "aliases": [
+    "Structured Streaming",
+    "Spark Streaming"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Naiad",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Trill",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Timely Dataflow",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Apache Flink",
+   "aliases": [
+    "Flink"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Apache Storm",
+   "aliases": [
+    "Storm"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Kafka Streams",
+   "aliases": [
+    "KStreams"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "MillWheel",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Apache Beam",
+   "aliases": [
+    "Beam"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Google Cloud Dataflow",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Lambda architecture",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Esper",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Apache Samza",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Apache Heron",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Siddhi",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Borealis",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Kappa architecture",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Watermarks",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "The Dataflow model",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Pulsar Functions",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Aurora",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "TelegraphCQ",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Boyer–Moore majority vote algorithm",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Misra–Gries heavy hitters algorithm",
+   "aliases": [
+    "Misra–Gries summary"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Materialize",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Amazon Managed Service for Apache Flink",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Apache Apex",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Project Reactor",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Drools Fusion",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Differential Dataflow",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "RisingWave",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Azure Stream Analytics",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "S4",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Discretized Streams",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "System S",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Apache Flink Stateful Functions",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Flink CEP",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Medusa",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lossy Count Algorithm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ksqlDB",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Akka Streams",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Asynchronous barrier snapshotting",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hazelcast Jet",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Faust",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "IBM InfoSphere Streams",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Apache Gearpump",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bytewax",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Wallaroo",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "STREAM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "NiagaraCQ",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Muppet",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cayuga",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SASE",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Punctuations",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Google Photon",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "S-Store",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Mantis",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Pathway",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Arroyo",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SQLstream",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PipelineDB",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Striim",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gigascope",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

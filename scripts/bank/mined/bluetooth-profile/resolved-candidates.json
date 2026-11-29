@@ -1,0 +1,40 @@
+{
+ "bluetooth-profile": [
+  {
+   "name": "PAN",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Personal Area Networking profile, a standard network-access profile"
+  },
+  {
+   "name": "HID",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Human Interface Device profile for keyboards and mice"
+  },
+  {
+   "name": "BIP",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Basic Imaging profile"
+  },
+  {
+   "name": "SAP",
+   "aliases": [],
+   "judge": "leak",
+   "why": "SIM Access profile, used by car kits"
+  },
+  {
+   "name": "DUN",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Dial-up Networking profile"
+  },
+  {
+   "name": "HCRP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hardcopy Cable Replacement profile, withdrawn printer profile"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+--- haiku call, 36s, exit 0, prompt 8693 chars, stdout 2548 chars
+eisenbug", "evidence": "JetPAG", "why": "named PEG-style generator"}, {"name": "OMeta", "aliases": [], "judge": "heisenbug", "evidence": "OMeta", "why": "pattern-matching parser generator language"}, {"name": "GOLD", "aliases": ["GOLD Parser"], "judge": "race", "evidence": "GOLD (parser)", "why": "GOLD parser builder system"}, {"name": "META II", "aliases": ["Meta-II"], "judge": "heisenbug", "evidence": "META II", "why": "historical compiler-compiler"}, {"name": "TMG", "aliases": [], "judge": "heisenbug", "evidence": "TMG (language)", "why": "1960s transmogrifier compiler-compiler"}, {"name": "TREE-META", "aliases": [], "judge": "heisenbug", "evidence": "TREE-META", "why": "historical tree-based compiler-compiler"}, {"name": "tree-sitter", "aliases": ["Tree-sitter (parser generator)"], "judge": "npe", "evidence": "Tree-sitter (parser generator)", "why": "incremental editor parser generator"}, {"name": "Xtext", "aliases": [], "judge": "race", "evidence": "Xtext", "why": "language-workbench parser generation"}, {"name": "SDF", "aliases": ["Syntax Definition Formalism"], "judge": "heisenbug", "evidence": "Syntax Definition Formalism", "why": "SDF with SGLR generator"}, {"name": "Compiler Description Language", "aliases": [], "judge": "heisenbug", "evidence": "Compiler Description Language", "why": "historical compiler-writing language"}], "womm_candidates": ["OMeta", "TREE-META", "META II"], "bitflip_candidates": ["Compiler Description Language", "SDF", "GOLD"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 50s, exit 0, prompt 6668 chars, stdout 203 chars
+[21:03:40] 23
+
+I could not run the `python3 -I -c "import json;..."` validation because this session has no shell tool. I re-read both files and they look well-formed, but please run the check yourself.
+
+

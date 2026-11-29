@@ -1,0 +1,64 @@
+[
+ {
+  "name": "FreeMarker",
+  "a": {
+   "name": "FreeMarker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FreeMarker",
+   "why": "JVM engine known to Java web developers"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Text Template Transformation Toolkit",
+  "a": {
+   "name": "Text Template Transformation Toolkit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Text Template Transformation Toolkit",
+   "why": "Microsoft's T4 engine, known in .NET circles"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hogan",
+  "a": {
+   "name": "Hogan",
+   "aliases": [
+    "hogan.js"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hogan.js",
+   "why": "Mustache compiler from Twitter"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hmpl",
+  "a": {
+   "name": "hmpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hmpl",
+   "why": "small Mustache-like JavaScript engine"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "marko",
+  "a": {
+   "name": "marko",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "marko",
+   "why": "streaming JavaScript engine from eBay"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

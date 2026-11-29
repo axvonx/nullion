@@ -1,0 +1,97 @@
+{
+  "supercomputer-pre-2000": [
+    {
+      "name": "Cydra-5",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Cydrome VLIW minisupercomputer, shipped late 1980s (batch-00 evidence: 'Cydra-5', Category:Supercomputing)"
+    },
+    {
+      "name": "Elbrus",
+      "aliases": [],
+      "judge": "race",
+      "why": "Soviet Elbrus family, pre-2000 machines (batch-00 evidence: 'Elbrus (computer)'). Overlaps Elbrus-3 below; a person may merge"
+    },
+    {
+      "name": "iWarp",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Intel and CMU systolic MPP, built around 1990 (batch-00 evidence: 'IWarp', Category:Massively parallel computers)"
+    },
+    {
+      "name": "WARP",
+      "aliases": ["WARP systolic array"],
+      "judge": "heisenbug",
+      "why": "CMU systolic array machine, built 1980s (batch-00 evidence: 'WARP (systolic array)'); same machine as the duplicate line, so one entry"
+    },
+    {
+      "name": "Edinburgh Concurrent Supercomputer",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Edinburgh transputer-based machine, built late 1980s (batch-00 evidence: 'Edinburgh Concurrent Supercomputer', Category:Supercomputing)"
+    },
+    {
+      "name": "NEC SX",
+      "aliases": [],
+      "judge": "leak",
+      "why": "NEC's vector supercomputer series, pre-2000 models such as SX-4 (batch-00 evidence: 'NEC SX', Category:Supercomputers)"
+    },
+    {
+      "name": "HITAC S-3000",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Hitachi supercomputer series of the 1980s (batch-00 evidence: 'HITAC S-3000')"
+    },
+    {
+      "name": "Galaxy",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Chinese supercomputer series from the 1980s and 1990s (batch-00 evidence: 'Galaxy (supercomputer series)'); later Galaxy models are post-2000, so the pre-2000 scope rests on the early models"
+    },
+    {
+      "name": "Heterogeneous Element Processor",
+      "aliases": ["HEP"],
+      "judge": "heisenbug",
+      "why": "Denelcor HEP multithreaded machine, 1980s (batch-00 evidence: 'Heterogeneous Element Processor')"
+    },
+    {
+      "name": "TI Advanced Scientific Computer",
+      "aliases": [],
+      "judge": "race",
+      "why": "Texas Instruments vector machine of the 1970s (batch-00 evidence: 'TI Advanced Scientific Computer', Category:Supercomputers)"
+    },
+    {
+      "name": "Elbrus-3",
+      "aliases": [],
+      "judge": "race",
+      "why": "Soviet Elbrus model, named in the scope's race examples (batch-00 evidence: 'Elbrus (computer) (Category:Supercomputing)')"
+    },
+    {
+      "name": "S-1",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Livermore S-1 multiprocessor project, built 1970s and 1980s (batch-00 evidence: 'S-1 (supercomputer) (Category:Supercomputing)')"
+    },
+    {
+      "name": "Cray-4",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Named Cray Computer Corporation machine (batch-00 evidence: 'Cray-4'). Unsure whether a unit was actually built before the company failed in 1995; if it never was, it is the Cray-3/SSS case and should be dropped"
+    },
+    {
+      "name": "NEC SX-6",
+      "aliases": [],
+      "judge": "race",
+      "confidence": "low",
+      "why": "Named NEC vector model (batch-00 evidence: 'NEC SX-6 (Category:Supercomputers)'). Unsure of the first-delivery date against the pre-2000 rule; it overlaps NEC SX above"
+    },
+    {
+      "name": "MasPar",
+      "aliases": ["MasPar MP-1"],
+      "judge": "race",
+      "confidence": "low",
+      "why": "MasPar is the company name that the literature uses for its MP-1 and MP-2 machines (batch-00 evidence: 'MasPar (Category:Massively parallel computers)'). A person should decide whether the company name counts or the entry should be 'MasPar MP-1'"
+    }
+  ]
+}

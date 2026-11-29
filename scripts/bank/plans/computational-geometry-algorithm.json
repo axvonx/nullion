@@ -1,0 +1,104 @@
+{
+ "wiki": [
+  "Category:Computational geometry",
+  "Category:Convex hull algorithms",
+  "Category:Convex hulls",
+  "Category:Computer graphics algorithms"
+ ],
+ "listings": [
+  {
+   "repo": "bulletphysics/bullet3",
+   "path": "src/BulletCollision/NarrowPhaseCollision",
+   "type": "file"
+  },
+  {
+   "repo": "CGAL/cgal",
+   "path": "Convex_hull_2/include/CGAL",
+   "type": "file"
+  },
+  {
+   "repo": "CGAL/cgal",
+   "path": "Triangulation_2/include/CGAL",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "algorithm",
+  "scan",
+  "march",
+  "hull",
+  "triangulation",
+  "sweep",
+  "clipping",
+  "decomposition",
+  "refinement",
+  "calipers",
+  "flip",
+  "simplification",
+  "subdivision",
+  "intersection"
+ ],
+ "trees": [
+  "kernel",
+  "src/llvm",
+  "src/linux",
+  "src/freebsd",
+  "src/cpython",
+  "src/postgres"
+ ],
+ "covers": {
+  "convex hulls": [
+   "Category:Convex hull algorithms",
+   "Category:Convex hulls",
+   "CGAL/cgal/Convex_hull_2/include/CGAL",
+   "kernel",
+   "src/llvm"
+  ],
+  "triangulation and mesh refinement": [
+   "Category:Computational geometry",
+   "CGAL/cgal/Triangulation_2/include/CGAL",
+   "kernel",
+   "src/llvm"
+  ],
+  "Voronoi and Delaunay construction": [
+   "Category:Computational geometry",
+   "src/llvm",
+   "kernel"
+  ],
+  "sweep lines and intersection": [
+   "Category:Computational geometry",
+   "src/llvm",
+   "src/linux"
+  ],
+  "point location": [
+   "Category:Computational geometry",
+   "src/llvm",
+   "src/linux"
+  ],
+  "clipping": [
+   "Category:Computer graphics algorithms",
+   "src/llvm",
+   "src/linux"
+  ],
+  "enclosing and extremal shapes": [
+   "Category:Computational geometry",
+   "src/llvm",
+   "src/linux"
+  ],
+  "distance and collision": [
+   "bulletphysics/bullet3/src/BulletCollision/NarrowPhaseCollision",
+   "Category:Computer graphics algorithms",
+   "src/llvm"
+  ],
+  "simplification and curves": [
+   "Category:Computer graphics algorithms",
+   "Category:Computational geometry",
+   "src/llvm"
+  ]
+ },
+ "context": [
+  "computational geometry",
+  "geometric",
+  "polygon"
+ ]
+}

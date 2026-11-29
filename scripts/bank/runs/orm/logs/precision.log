@@ -1,0 +1,23 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py orm sample  [0s, exit 0]
+orm: sampled 20 of 59 unconfirmed answers -> scripts/bank/mined/orm/sample.json
+
+--- haiku call, 24s, exit 0, prompt 5925 chars, stdout 2735 chars
+ "why": "Named ORM of the Beego framework, parallel to Django ORM; Race condition fits."},
+  "GreenDAO": {"member": true, "tier_ok": true, "why": "Named Android SQLite ORM; specialist tier fits."},
+  "TopLink": {"member": true, "tier_ok": true, "why": "Named Oracle ORM (lineage of EclipseLink); systems/enterprise knowledge fits Memory leak."},
+  "Ent": {"member": true, "tier_ok": true, "why": "Named Go entity framework/ORM; Heisenbug fits."},
+  "NHibernate": {"member": true, "tier_ok": true, "why": "Well-known named .NET port of Hibernate; Null pointer exception fits."},
+  "ObjectBox": {"member": true, "tier_ok": true, "why": "Named mobile/embedded object store; Heisenbug fits the scope."},
+  "Django ORM": {"member": true, "tier_ok": true, "why": "Named ORM of Django; Null pointer exception fits."},
+  "Doctrine": {"member": true, "tier_ok": false, "why": "Named PHP ORM, a mainstream name PHP developers know. The scope places it at Null pointer exception, not Heisenbug."},
+  "Eloquent": {"member": true, "tier_ok": true, "why": "Named Laravel ORM; Null pointer exception fits."},
+  "Storm": {"member": true, "tier_ok": true, "why": "Named Python ORM from Canonical; Heisenbug fits."},
+  "DataNucleus": {"member": true, "tier_ok": true, "why": "Named JVM ORM; Memory leak matches the scope. The datanucleus-core alias is a package name and should be dropped."},
+  "Morphia": {"member": true, "tier_ok": true, "why": "Named Java ODM for MongoDB; Race condition matches the scope."}
+}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py orm score  [0s, exit 0]
+orm: precision 90% (18/20), tier ok 17/20
+

@@ -1,0 +1,19 @@
+{
+  "storage-engine": [
+    {"name": "InnoDB", "aliases": ["innobase"], "judge": "off-by-one", "evidence": "innobase (mysql-server, MariaDB, percona, facebook storage dirs)", "why": "MySQL's default transactional B-tree engine; scope example"},
+    {"name": "MyISAM", "aliases": [], "judge": "off-by-one", "evidence": "myisam (mysql-server, MariaDB, percona storage dirs)", "why": "MySQL's original default engine; scope example"},
+    {"name": "RocksDB", "aliases": [], "judge": "off-by-one", "evidence": "rocksdb (MariaDB/server/storage, percona-server/storage); RocksDB (ClickHouse/src/Storages)", "why": "LSM engine, pluggable into MyRocks; scope example"},
+    {"name": "Aria", "aliases": ["maria"], "judge": "race", "evidence": "maria (MariaDB/server/storage dir; Aria is the engine in that directory)", "why": "MariaDB's crash-safe MyISAM successor; scope example"},
+    {"name": "MEMORY", "aliases": ["HEAP"], "judge": "heisenbug", "evidence": "heap (mysql-server, facebook/mysql-8.0, percona storage dirs; MEMORY was formerly HEAP)", "why": "in-memory MySQL engine; scope lists it as Memory (formerly Heap)"},
+    {"name": "PostgreSQL heap", "aliases": [], "judge": "heisenbug", "evidence": "heap (postgres/src/backend/access)", "why": "PostgreSQL's table access method named heap; scope sub-kind; bare heap is a data structure and not used as a name"},
+    {"name": "NDB Cluster", "aliases": ["ndb"], "judge": "race", "evidence": "ndb (mysql-server, facebook, percona storage dirs)", "why": "MySQL Cluster's distributed in-memory engine (NDBCLUSTER)"},
+    {"name": "TempTable", "aliases": [], "judge": "heisenbug", "evidence": "temptable (mysql-server, facebook, percona storage dirs)", "why": "MySQL server's internal temporary-table store; scope's server-internal store"},
+    {"name": "BLACKHOLE", "aliases": [], "judge": "heisenbug", "evidence": "blackhole (mysql-server, MariaDB storage dirs)", "why": "MySQL's discard-all pluggable engine, known by its own name"},
+    {"name": "ColumnStore", "aliases": [], "judge": "race", "evidence": "columnstore (MariaDB/server/storage)", "why": "MariaDB's columnar engine; scope columnar sub-kind"},
+    {"name": "Mroonga", "aliases": [], "judge": "heisenbug", "evidence": "mroonga (MariaDB/server/storage)", "why": "MariaDB storage engine for full-text search built on Groonga"},
+    {"name": "OQGRAPH", "aliases": [], "judge": "heisenbug", "evidence": "oqgraph (MariaDB/server/storage)", "why": "MariaDB's graph storage engine (Open Query GRAPH)"},
+    {"name": "MergeTree", "aliases": [], "judge": "race", "evidence": "MergeTree (ClickHouse/src/Storages)", "why": "ClickHouse's table engine family; scope names it as a columnar sub-kind"}
+  ],
+  "womm_candidates": ["BLACKHOLE", "Mroonga", "NDB Cluster"],
+  "bitflip_candidates": ["OQGRAPH", "TempTable", "PostgreSQL heap"]
+}

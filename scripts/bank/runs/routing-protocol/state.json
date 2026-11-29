@@ -32,10 +32,40 @@
    "finished": "2026-11-29T02:16:15+00:00"
   },
   "merge": {
+   "status": "done",
+   "started": "2026-11-29T02:33:57+00:00",
+   "seconds": 2,
+   "finished": "2026-11-29T02:33:59+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-29T02:33:59+00:00",
+   "seconds": 23,
+   "finished": "2026-11-29T02:34:22+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-29T02:35:32+00:00",
+   "seconds": 9,
+   "finished": "2026-11-29T02:35:41+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-29T02:35:41+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T02:35:41+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-29T02:35:41+00:00",
+   "seconds": 29,
+   "finished": "2026-11-29T02:36:10+00:00"
+  },
+  "precision": {
    "status": "failed",
-   "started": "2026-11-29T02:16:15+00:00",
-   "seconds": 1,
-   "error": "`npm run bank:index` exited 1: ns-Traub\" already appears at bank/data-graphics-algorithms/numerical-root-finding-method.md:11\n ❯ enforce src/core/enforce.ts:3:20\n      1| /** Invariant check. A violation is a bug: throw loudly, never limp on…\n      2| export function enforce(cond: unknown, msg: string): asserts cond {\n      3|   if (!cond) throw new Error(`invariant violated: ${msg}`);\n       |                    ^\n      4| }\n      5|\n ❯ claim src/data/bank-format.ts:122:5\n ❯ parseBankFile src/data/bank-format.ts:152:49\n ❯ src/data/bank-index.test.ts:12:46\n ❯ src/data/bank-index.test.ts:12:27\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯"
+   "started": "2026-11-29T02:36:10+00:00",
+   "seconds": 22,
+   "error": "GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py routing-protocol` exited 1: routing-protocol: below 90%; fix the source plan or the filter before approving"
   }
  },
  "gates": {
@@ -43,12 +73,41 @@
    "stage": "filter",
    "level": "pass",
    "detail": "pass A kept 1, pass B kept 1 of 652 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "17/17 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "58/59 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: PIM-SSM (design/recall/routing-protocol-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "38/76 answers have a verified link (50%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "fail",
+   "detail": "precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py routing-protocol` exited 1: routing-protocol: below 90%; fix the source plan or the filter before approving"
   }
  },
  "warnings": [
   {
    "stage": "plan",
    "text": "scripts/bank/plans/routing-protocol.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/routing-protocol.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
   }
  ],
  "plan_origin": "llm-drafted",
@@ -70,5 +129,22 @@
    "Babel",
    "OLSR"
   ]
- }
+ },
+ "merge": "53 tiered answers, 2 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "routing-protocol: 12 aliases, 2 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 58,
+  "real": 59,
+  "inbox_only": 0,
+  "added": 1,
+  "not_members": 1,
+  "report": "design/recall/routing-protocol-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "38/76 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 5}",
+  "0 links on other hosts left out → design/links/review.txt"
+ ]
 }

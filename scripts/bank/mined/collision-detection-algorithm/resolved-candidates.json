@@ -1,0 +1,31 @@
+{
+ "collision-detection-algorithm": [
+  {
+   "name": "Möller triangle–triangle intersection test",
+   "aliases": [
+    "Moller triangle-triangle test",
+    "Möller triangle-triangle intersection test"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Named by its author (Möller, 1997, 'A Fast Triangle-Triangle Intersection Test'); the scope lists it under mesh and triangle tests. Pass a and pass b agree on the name (en dash vs hyphen is punctuation only, so one entry, the hyphen form as an alias). No source line in batch-00 mentions it."
+  },
+  {
+   "name": "Dobkin–Kirkpatrick hierarchy",
+   "aliases": [
+    "Dobkin-Kirkpatrick hierarchy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Named method (Dobkin and Kirkpatrick, polyhedral hierarchy) that the scope explicitly lists for contact tests between preprocessed polyhedra. Deep internals, so heisenbug. Pass a and pass b agree; the hyphen form differs only in punctuation, so it is an alias. No source line in batch-00 mentions it."
+  },
+  {
+   "name": "interval tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "evidence": "broadphase_interval_tree (FCL)",
+   "why": "FCL names a 1D overlap broadphase after it (broadphase_interval_tree), so it is used for contact culling. But 'interval tree' is a generic 1D data structure, and the scope asks for broad-phase structures that experts name as the collision method, not generic structures. Genuinely unsure, so it goes to the Inbox for a person."
+  }
+ ]
+}

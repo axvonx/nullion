@@ -1,0 +1,63 @@
+{
+ "profiler": [
+  {
+   "name": "SystemTap",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Repology System/Kernel: systemtap",
+   "why": "kernel-level tracing profiler"
+  },
+  {
+   "name": "gperftools",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gperftools/src: profiler, heap-profiler",
+   "why": "CPU and heap profiler suite"
+  },
+  {
+   "name": "memleak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bcc libbpf-tools: memleak.bpf",
+   "why": "eBPF allocation leak tracer"
+  },
+  {
+   "name": "offcputime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bcc libbpf-tools: offcputime.bpf",
+   "why": "off-CPU time profiler"
+  },
+  {
+   "name": "klockstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bcc libbpf-tools: klockstat.bpf",
+   "why": "kernel lock contention profiler"
+  },
+  {
+   "name": "llcstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bcc libbpf-tools: llcstat.bpf",
+   "why": "hardware-counter LLC profiler"
+  },
+  {
+   "name": "LatencyTOP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology System/Kernel: latencytop",
+   "why": "kernel latency-cause profiler"
+  }
+ ],
+ "womm_candidates": [
+  "SystemTap",
+  "gperftools",
+  "LatencyTOP"
+ ],
+ "bitflip_candidates": [
+  "offcputime",
+  "klockstat",
+  "llcstat"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "distributed-hash-table": [
+  {
+   "name": "Kademlia",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Kademlia",
+   "why": "XOR-metric DHT used by Mainline and IPFS"
+  },
+  {
+   "name": "Koorde",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Koorde",
+   "why": "de Bruijn-based constant-degree DHT"
+  },
+  {
+   "name": "Consistent hashing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Consistent hashing",
+   "why": "named key-to-node placement scheme"
+  },
+  {
+   "name": "Rendezvous hashing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Rendezvous hashing",
+   "why": "highest-random-weight node selection"
+  },
+  {
+   "name": "Content-addressable network",
+   "aliases": [
+    "CAN"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Content-addressable network",
+   "why": "coordinate-space DHT"
+  },
+  {
+   "name": "RandomPartitioner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RandomPartitioner (apache/cassandra/src/java/org/apache/cassandra/dht)",
+   "why": "Cassandra MD5 token-ring partitioner"
+  },
+  {
+   "name": "Murmur3Partitioner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Murmur3Partitioner (apache/cassandra/src/java/org/apache/cassandra/dht)",
+   "why": "Cassandra default hash-ring partitioner"
+  }
+ ],
+ "womm_candidates": [
+  "Koorde",
+  "Rendezvous hashing",
+  "RandomPartitioner"
+ ],
+ "bitflip_candidates": [
+  "Murmur3Partitioner",
+  "Content-addressable network",
+  "Consistent hashing"
+ ]
+}

@@ -57,3 +57,126 @@ PIPELINE FAILED: `npm run bank:index` exited 1: ns-Traub" already appears at ban
  ❯ src/data/bank-index.test.ts:12:27
 
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+== pipeline numerical-root-finding-method: scripts/bank/pipeline.py numerical-root-finding-method
+[numerical-root-finding-method] plan: done (skipped)
+[numerical-root-finding-method] harvest: done (skipped)
+[numerical-root-finding-method] filter: done (skipped)
+[numerical-root-finding-method] compare: done (skipped)
+[numerical-root-finding-method] escalate: done (skipped)
+[numerical-root-finding-method] merge: running...
+[numerical-root-finding-method] merge: done in 4s
+[numerical-root-finding-method] obvious: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1251, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1244, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1121, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1096, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1094, in <lambda>
+    "obvious": lambda: stage_obvious(run), "recall": lambda: stage_recall(run), "dupes": lambda: stage_dupes(run), "links": lambda: stage_links(run),
+                       ~~~~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 745, in stage_obvious
+    check_obvious(json.loads(path.read_text()))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 728, in check_obvious
+    raise ValueError(f"expected a JSON list of {lo} to {hi} answer groups")
+ValueError: expected a JSON list of 15 to 60 answer groups
+!! numerical-root-finding-method: obvious failed (expected a JSON list of 15 to 60 answer groups); rerunning once as is
+
+== pipeline numerical-root-finding-method (retry): scripts/bank/pipeline.py numerical-root-finding-method
+[numerical-root-finding-method] plan: done (skipped)
+[numerical-root-finding-method] harvest: done (skipped)
+[numerical-root-finding-method] filter: done (skipped)
+[numerical-root-finding-method] compare: done (skipped)
+[numerical-root-finding-method] escalate: done (skipped)
+[numerical-root-finding-method] merge: done (skipped)
+[numerical-root-finding-method] obvious: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1251, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1244, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1121, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1096, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1094, in <lambda>
+    "obvious": lambda: stage_obvious(run), "recall": lambda: stage_recall(run), "dupes": lambda: stage_dupes(run), "links": lambda: stage_links(run),
+                       ~~~~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 745, in stage_obvious
+    check_obvious(json.loads(path.read_text()))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 728, in check_obvious
+    raise ValueError(f"expected a JSON list of {lo} to {hi} answer groups")
+ValueError: expected a JSON list of 15 to 60 answer groups
+
+== pipeline numerical-root-finding-method: scripts/bank/pipeline.py numerical-root-finding-method
+[numerical-root-finding-method] plan: done (skipped)
+[numerical-root-finding-method] harvest: done (skipped)
+[numerical-root-finding-method] filter: done (skipped)
+[numerical-root-finding-method] compare: done (skipped)
+[numerical-root-finding-method] escalate: done (skipped)
+[numerical-root-finding-method] merge: done (skipped)
+[numerical-root-finding-method] obvious: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1254, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1247, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1124, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1099, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1097, in <lambda>
+    "obvious": lambda: stage_obvious(run), "recall": lambda: stage_recall(run), "dupes": lambda: stage_dupes(run), "links": lambda: stage_links(run),
+                       ~~~~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 748, in stage_obvious
+    check_obvious(json.loads(path.read_text()))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 731, in check_obvious
+    raise ValueError(f"expected a JSON list of {lo} to {hi} answer groups")
+ValueError: expected a JSON list of 15 to 60 answer groups
+!! numerical-root-finding-method: obvious failed (expected a JSON list of 15 to 60 answer groups); rerunning once as is
+
+== pipeline numerical-root-finding-method (retry): scripts/bank/pipeline.py numerical-root-finding-method
+[numerical-root-finding-method] plan: done (skipped)
+[numerical-root-finding-method] harvest: done (skipped)
+[numerical-root-finding-method] filter: done (skipped)
+[numerical-root-finding-method] compare: done (skipped)
+[numerical-root-finding-method] escalate: done (skipped)
+[numerical-root-finding-method] merge: done (skipped)
+[numerical-root-finding-method] obvious: running...
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1254, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1247, in main
+    return run_category(a.id, a.start, a.dry_run, a.force)
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1124, in run_category
+    execute(run, stage, force)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1099, in execute
+    fn()
+    ~~^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 1097, in <lambda>
+    "obvious": lambda: stage_obvious(run), "recall": lambda: stage_recall(run), "dupes": lambda: stage_dupes(run), "links": lambda: stage_links(run),
+                       ~~~~~~~~~~~~~^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 748, in stage_obvious
+    check_obvious(json.loads(path.read_text()))
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/axvon/nullion/scripts/bank/pipeline.py", line 731, in check_obvious
+    raise ValueError(f"expected a JSON list of {lo} to {hi} answer groups")
+ValueError: expected a JSON list of 15 to 60 answer groups

@@ -1,0 +1,82 @@
+[
+ {
+  "name": "LGA 1156",
+  "a": {
+   "name": "LGA 1156",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "LGA 1156",
+   "why": "Intel Lynnfield desktop socket"
+  },
+  "b": {
+   "name": "LGA 1156",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia CPU sockets: LGA 1156",
+   "why": "Lynnfield-era Intel desktop socket"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Socket 4",
+  "a": {
+   "name": "Socket 4",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Socket 4",
+   "why": "early x86 socket"
+  },
+  "b": {
+   "name": "Socket 4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket 4",
+   "why": "Early x86 socket"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Socket 5",
+  "a": {
+   "name": "Socket 5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Socket 5",
+   "why": "early x86 socket"
+  },
+  "b": {
+   "name": "Socket 5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket 5",
+   "why": "Early x86 socket"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "S1",
+  "a": {
+   "name": "S1",
+   "aliases": [
+    "Socket S1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Socket S1",
+   "why": "AMD mobile socket"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Socket M",
+  "a": null,
+  "b": {
+   "name": "Socket M",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket M",
+   "why": "Intel mobile socket"
+  },
+  "batch": "batch-00.txt"
+ }
+]

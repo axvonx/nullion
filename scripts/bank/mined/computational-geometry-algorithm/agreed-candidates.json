@@ -1,0 +1,183 @@
+{
+ "computational-geometry-algorithm": [
+  {
+   "name": "Graham scan",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Andrew's monotone chain",
+   "aliases": [
+    "Andrew's algorithm",
+    "monotone chain"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Quickhull",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Gift wrapping algorithm",
+   "aliases": [
+    "Jarvis march"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Chan's algorithm",
+   "aliases": [
+    "Chan's output-sensitive convex hull"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Melkman's algorithm",
+   "aliases": [
+    "Melkman's simple polygon hull"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kirkpatrick–Seidel algorithm",
+   "aliases": [
+    "Kirkpatrick-Seidel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Akl–Toussaint heuristic",
+   "aliases": [
+    "Akl-Toussaint heuristic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bykat's algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eddy's algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ramer–Douglas–Peucker algorithm",
+   "aliases": [
+    "Douglas–Peucker",
+    "Douglas-Peucker algorithm",
+    "Ramer-Douglas-Peucker algorithm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Visvalingam–Whyatt algorithm",
+   "aliases": [
+    "Visvalingam-Whyatt algorithm",
+    "Visvalingam algorithm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fortune's algorithm",
+   "aliases": [
+    "Fortune's sweepline"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bowyer–Watson algorithm",
+   "aliases": [
+    "Bowyer-Watson",
+    "Bowyer-Watson algorithm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Bentley–Ottmann algorithm",
+   "aliases": [
+    "Bentley-Ottmann"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sweep line algorithm",
+   "aliases": [
+    "sweep line"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Rotating calipers",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gilbert–Johnson–Keerthi distance algorithm",
+   "aliases": [
+    "GJK",
+    "Gilbert-Johnson-Keerthi algorithm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Expanding polytope algorithm",
+   "aliases": [
+    "EPA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Minkowski Portal Refinement",
+   "aliases": [
+    "MPR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Möller–Trumbore intersection algorithm",
+   "aliases": [
+    "Moller-Trumbore intersection algorithm",
+    "Möller–Trumbore algorithm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Badouel intersection algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lloyd's algorithm",
+   "aliases": [
+    "Lloyd's relaxation"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Greedy geometric spanner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Laplacian smoothing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "De Casteljau's algorithm",
+   "aliases": [
+    "de Casteljau algorithm",
+    "de Casteljau subdivision"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "De Boor's algorithm",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ]
+}

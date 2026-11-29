@@ -1,0 +1,29 @@
+{
+  "logging-library": [
+    {
+      "name": "liblogging",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "C library for structured program logging via syslog (rsyslog's liblogging); a named logging library, seen in the Repology C and C++ listing"
+    },
+    {
+      "name": "osgi-service-log",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "OSGi Log Service, a standardised logging facade for OSGi; the Repology package is the API bundle, and the scope says the API is not the library, so a person should decide"
+    },
+    {
+      "name": "console_bridge",
+      "aliases": ["console bridge"],
+      "judge": "heisenbug",
+      "why": "ROS console logging library that bridges to rosconsole-style output; a named library, seen in the epel_7 Development/Libraries listing"
+    },
+    {
+      "name": "Python logging module",
+      "aliases": [],
+      "judge": "npe",
+      "why": "the standard Python logging module, named in scope; src/cpython imports it throughout"
+    }
+  ]
+}

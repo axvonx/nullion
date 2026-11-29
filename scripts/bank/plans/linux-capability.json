@@ -1,0 +1,53 @@
+{
+ "extract": [
+  {
+   "tree": "src/linux",
+   "file": "include/uapi/linux/capability.h",
+   "regex": "^#define (CAP_[A-Z_]+)\\s+\\d+"
+  }
+ ],
+ "wiki": [
+  "Category:Capability systems",
+  "Category:Linux"
+ ],
+ "covers": {
+  "file access": [
+   "Category:Capability systems",
+   "Category:Linux",
+   "src/linux"
+  ],
+  "network": [
+   "Category:Capability systems",
+   "Category:Linux",
+   "src/linux"
+  ],
+  "process and identity": [
+   "Category:Capability systems",
+   "Category:Linux",
+   "src/linux"
+  ],
+  "system administration": [
+   "Category:Capability systems",
+   "Category:Linux",
+   "src/linux"
+  ],
+  "resources and scheduling": [
+   "Category:Capability systems",
+   "Category:Linux",
+   "src/linux"
+  ],
+  "devices and kernel interfaces": [
+   "Category:Capability systems",
+   "Category:Linux",
+   "src/linux"
+  ],
+  "audit and observability": [
+   "Category:Capability systems",
+   "Category:Linux",
+   "src/linux"
+  ]
+ },
+ "context": [
+  "Linux"
+ ]
+}

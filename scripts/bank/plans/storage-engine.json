@@ -1,0 +1,86 @@
+{
+ "listings": [
+  {
+   "repo": "mysql/mysql-server",
+   "path": "storage",
+   "type": "dir"
+  },
+  {
+   "repo": "MariaDB/server",
+   "path": "storage",
+   "type": "dir"
+  },
+  {
+   "repo": "facebook/mysql-8.0",
+   "path": "storage",
+   "type": "dir"
+  },
+  {
+   "repo": "percona/percona-server",
+   "path": "storage",
+   "type": "dir"
+  },
+  {
+   "repo": "postgres/postgres",
+   "path": "src/backend/access",
+   "type": "dir"
+  },
+  {
+   "repo": "ClickHouse/ClickHouse",
+   "path": "src/Storages",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "storage engine",
+  "engine"
+ ],
+ "trees": [
+  "src/postgres"
+ ],
+ "wiki": [
+  "Category:Data storage"
+ ],
+ "covers": {
+  "B-tree engines": [
+   "mysql/mysql-server/storage",
+   "MariaDB/server/storage",
+   "src/postgres"
+  ],
+  "LSM engines": [
+   "facebook/mysql-8.0/storage",
+   "MariaDB/server/storage",
+   "percona/percona-server/storage"
+  ],
+  "Log-structured and hash engines": [
+   "src/postgres",
+   "Category:Data storage"
+  ],
+  "Fractal and buffered-tree engines": [
+   "MariaDB/server/storage",
+   "percona/percona-server/storage"
+  ],
+  "Pluggable MySQL engines": [
+   "mysql/mysql-server/storage",
+   "MariaDB/server/storage",
+   "facebook/mysql-8.0/storage",
+   "percona/percona-server/storage"
+  ],
+  "Table access methods": [
+   "postgres/postgres/src/backend/access",
+   "src/postgres"
+  ],
+  "Columnar and time-series engines": [
+   "ClickHouse/ClickHouse/src/Storages",
+   "src/postgres"
+  ],
+  "Graph and document stores' native engines": [
+   "Category:Data storage",
+   "src/postgres"
+  ]
+ },
+ "context": [
+  "storage engine",
+  "database"
+ ]
+}

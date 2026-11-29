@@ -1,0 +1,642 @@
+{
+ "arm-core": [
+  {
+   "name": "Cortex-A53",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "cortex_a53 (ATF cpus); Inbox",
+   "why": "Ubiquitous phone and board core"
+  },
+  {
+   "name": "Cortex-A72",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "cortex_a72 (ATF cpus); Inbox",
+   "why": "Common big core in boards"
+  },
+  {
+   "name": "Cortex-M3",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "core_cm3 (CMSIS Core/Include)",
+   "why": "Classic microcontroller core"
+  },
+  {
+   "name": "Cortex-M4",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "core_cm4 (CMSIS Core/Include); Inbox",
+   "why": "Widely used microcontroller core"
+  },
+  {
+   "name": "Cortex-M0",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "core_cm0 (CMSIS Core/Include)",
+   "why": "Entry microcontroller core"
+  },
+  {
+   "name": "Cortex-M0+",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "core_cm0plus (CMSIS Core/Include)",
+   "why": "Low-power M0 variant"
+  },
+  {
+   "name": "Cortex-M1",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "core_cm1 (CMSIS Core/Include)",
+   "why": "FPGA-oriented Cortex-M core"
+  },
+  {
+   "name": "Cortex-M7",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "core_cm7 (CMSIS Core/Include)",
+   "why": "High-performance microcontroller core"
+  },
+  {
+   "name": "Cortex-M23",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "core_cm23 (CMSIS Core/Include)",
+   "why": "ARMv8-M baseline core"
+  },
+  {
+   "name": "Cortex-M33",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "core_cm33 (CMSIS Core/Include)",
+   "why": "TrustZone-capable microcontroller core"
+  },
+  {
+   "name": "Cortex-M35P",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "core_cm35p (CMSIS Core/Include)",
+   "why": "Secure M-class core variant"
+  },
+  {
+   "name": "Cortex-M55",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "core_cm55 (CMSIS Core/Include)",
+   "why": "Helium-vector microcontroller core"
+  },
+  {
+   "name": "Cortex-M85",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "core_cm85 (CMSIS Core/Include)",
+   "why": "High-end M-class core"
+  },
+  {
+   "name": "SC000",
+   "aliases": [
+    "SecurCore SC000"
+   ],
+   "judge": "leak",
+   "evidence": "core_sc000 (CMSIS Core/Include)",
+   "why": "SecurCore secure microcontroller core"
+  },
+  {
+   "name": "SC300",
+   "aliases": [
+    "SecurCore SC300"
+   ],
+   "judge": "leak",
+   "evidence": "core_sc300 (CMSIS Core/Include)",
+   "why": "SecurCore secure microcontroller core"
+  },
+  {
+   "name": "STAR-MC1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "core_starmc1 (CMSIS Core/Include)",
+   "why": "Safety-oriented microcontroller core"
+  },
+  {
+   "name": "Cortex-A5",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Small application core, named in scope"
+  },
+  {
+   "name": "Cortex-A9",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Early multicore application core"
+  },
+  {
+   "name": "Cortex-A35",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cortex_a35 (ATF cpus)",
+   "why": "Small 64-bit application core"
+  },
+  {
+   "name": "Cortex-A55",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cortex_a55 (ATF cpus)",
+   "why": "Common little core in phones"
+  },
+  {
+   "name": "Cortex-A57",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cortex_a57 (ATF cpus)",
+   "why": "Early ARMv8 big core"
+  },
+  {
+   "name": "Cortex-A65",
+   "aliases": [
+    "Cortex-A65AE"
+   ],
+   "judge": "leak",
+   "evidence": "cortex_a65 (ATF cpus)",
+   "why": "Automotive-oriented application core"
+  },
+  {
+   "name": "Cortex-A73",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cortex_a73 (ATF cpus)",
+   "why": "Mid-2010s big core"
+  },
+  {
+   "name": "Cortex-A75",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cortex_a75 (ATF cpus)",
+   "why": "Big core of a DynamIQ generation"
+  },
+  {
+   "name": "Cortex-A76",
+   "aliases": [
+    "Cortex-A76AE"
+   ],
+   "judge": "npe",
+   "evidence": "cortex_a76 (ATF cpus)",
+   "why": "Widely shipped flagship-era core"
+  },
+  {
+   "name": "Cortex-A77",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cortex_a77 (ATF cpus)",
+   "why": "Flagship core between A76 and A78"
+  },
+  {
+   "name": "Cortex-A78",
+   "aliases": [
+    "Cortex-A78AE"
+   ],
+   "judge": "npe",
+   "evidence": "cortex_a78 (ATF cpus)",
+   "why": "Common flagship-era core"
+  },
+  {
+   "name": "Cortex-A78C",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cortex_a78c (ATF cpus)",
+   "why": "Cluster variant of A78"
+  },
+  {
+   "name": "Cortex-A320",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cortex_a320 (ATF cpus)",
+   "why": "Recent little-core design"
+  },
+  {
+   "name": "Cortex-A510",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cortex_a510 (ATF cpus)",
+   "why": "DynamIQ little core"
+  },
+  {
+   "name": "Cortex-A520",
+   "aliases": [
+    "Cortex-A520AE"
+   ],
+   "judge": "race",
+   "evidence": "cortex_a520 (ATF cpus)",
+   "why": "Efficiency core, automotive variant exists"
+  },
+  {
+   "name": "Cortex-A710",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cortex_a710 (ATF cpus)",
+   "why": "Big core of a DynamIQ generation"
+  },
+  {
+   "name": "Cortex-A715",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cortex_a715 (ATF cpus)",
+   "why": "Mid-generation big core"
+  },
+  {
+   "name": "Cortex-A720",
+   "aliases": [
+    "Cortex-A720AE"
+   ],
+   "judge": "leak",
+   "evidence": "cortex_a720 (ATF cpus)",
+   "why": "Mid-tier DynamIQ core"
+  },
+  {
+   "name": "Cortex-A725",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cortex_a725 (ATF cpus)",
+   "why": "Recent mid-tier core"
+  },
+  {
+   "name": "Cortex-X1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cortex_x1 (ATF cpus)",
+   "why": "First Cortex-X performance core"
+  },
+  {
+   "name": "Cortex-X2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cortex_x2 (ATF cpus)",
+   "why": "Cortex-X performance core"
+  },
+  {
+   "name": "Cortex-X3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cortex_x3 (ATF cpus)",
+   "why": "Cortex-X performance core"
+  },
+  {
+   "name": "Cortex-X4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cortex_x4 (ATF cpus)",
+   "why": "Cortex-X performance core"
+  },
+  {
+   "name": "Cortex-X925",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cortex_x925 (ATF cpus)",
+   "why": "Recent Cortex-X performance core"
+  },
+  {
+   "name": "Cortex-R4",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Classic real-time core"
+  },
+  {
+   "name": "Cortex-R5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Real-time core for safety controllers"
+  },
+  {
+   "name": "Cortex-R52",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source); Inbox; scope example",
+   "why": "Automotive real-time core"
+  },
+  {
+   "name": "Neoverse E1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "neoverse_e1 (ATF cpus)",
+   "why": "Efficiency server core"
+  },
+  {
+   "name": "Neoverse N1",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "neoverse_n1 (ATF cpus)",
+   "why": "Early cloud server core"
+  },
+  {
+   "name": "Neoverse N2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "neoverse_n2 (ATF cpus)",
+   "why": "Infrastructure core"
+  },
+  {
+   "name": "Neoverse N3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "neoverse_n3 (ATF cpus)",
+   "why": "Infrastructure core"
+  },
+  {
+   "name": "Neoverse V1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "neoverse_v1 (ATF cpus)",
+   "why": "High-performance server core"
+  },
+  {
+   "name": "Neoverse V2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "neoverse_v2 (ATF cpus)",
+   "why": "High-performance server core"
+  },
+  {
+   "name": "Neoverse V3",
+   "aliases": [
+    "Neoverse V3AE"
+   ],
+   "judge": "race",
+   "evidence": "neoverse_v3 (ATF cpus)",
+   "why": "High-performance server core"
+  },
+  {
+   "name": "ARM1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "First ARM processor"
+  },
+  {
+   "name": "ARM2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Early ARM1 successor"
+  },
+  {
+   "name": "ARM3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Early cached ARM core"
+  },
+  {
+   "name": "ARM6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Early ARM6 core family"
+  },
+  {
+   "name": "ARM7TDMI",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "proc-arm7tdmi (arch/arm/mm); Inbox",
+   "why": "Ubiquitous early embedded core"
+  },
+  {
+   "name": "ARM9TDMI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "proc-arm9tdmi (arch/arm/mm)",
+   "why": "Classic ARM9 embedded core"
+  },
+  {
+   "name": "ARM720T",
+   "aliases": [
+    "ARM720"
+   ],
+   "judge": "heisenbug",
+   "evidence": "arm720t (u-boot); proc-arm720 (Linux)",
+   "why": "Early ARM7-family cached core"
+  },
+  {
+   "name": "ARM740T",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "proc-arm740 (arch/arm/mm)",
+   "why": "Cached ARM7-family core"
+  },
+  {
+   "name": "ARM920T",
+   "aliases": [
+    "ARM920"
+   ],
+   "judge": "heisenbug",
+   "evidence": "arm920t (u-boot); proc-arm920 (Linux)",
+   "why": "ARM9-family embedded core"
+  },
+  {
+   "name": "ARM922T",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "proc-arm922 (arch/arm/mm)",
+   "why": "ARM9-family embedded core"
+  },
+  {
+   "name": "ARM925T",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "proc-arm925 (arch/arm/mm)",
+   "why": "ARM9-family embedded core"
+  },
+  {
+   "name": "ARM926EJ-S",
+   "aliases": [
+    "ARM926"
+   ],
+   "judge": "leak",
+   "evidence": "arm926ejs (u-boot); proc-arm926 (Linux)",
+   "why": "Widely used ARM9-family core"
+  },
+  {
+   "name": "ARM940T",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "proc-arm940 (arch/arm/mm)",
+   "why": "Cached ARM9-family core"
+  },
+  {
+   "name": "ARM946E-S",
+   "aliases": [
+    "ARM946"
+   ],
+   "judge": "heisenbug",
+   "evidence": "arm946es (u-boot); proc-arm946 (Linux)",
+   "why": "ARM9E-family embedded core"
+  },
+  {
+   "name": "ARM1020",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "proc-arm1020 (arch/arm/mm)",
+   "why": "ARM10-family core"
+  },
+  {
+   "name": "ARM1020E",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "proc-arm1020e (arch/arm/mm)",
+   "why": "ARM10E-family core"
+  },
+  {
+   "name": "ARM1022E",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "proc-arm1022 (arch/arm/mm)",
+   "why": "ARM10E-family core"
+  },
+  {
+   "name": "ARM1026EJ-S",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "proc-arm1026 (arch/arm/mm)",
+   "why": "ARM10E-family core"
+  },
+  {
+   "name": "ARM1136",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "arm1136 (u-boot arch/arm/cpu)",
+   "why": "ARM11-family core"
+  },
+  {
+   "name": "ARM1176JZF-S",
+   "aliases": [
+    "ARM1176"
+   ],
+   "judge": "leak",
+   "evidence": "arm1176 (u-boot); Inbox",
+   "why": "Core in the first Raspberry Pi"
+  },
+  {
+   "name": "StrongARM",
+   "aliases": [
+    "SA-110",
+    "SA-1100"
+   ],
+   "judge": "leak",
+   "evidence": "proc-sa110, proc-sa1100 (arch/arm/mm); Inbox",
+   "why": "DEC-designed licensed ARM core"
+  },
+  {
+   "name": "XScale",
+   "aliases": [
+    "XSC3"
+   ],
+   "judge": "leak",
+   "evidence": "proc-xscale, proc-xsc3 (arch/arm/mm)",
+   "why": "Intel's StrongARM successor"
+  },
+  {
+   "name": "FA526",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "proc-fa526 (arch/arm/mm)",
+   "why": "Faraday's ARM-compatible core"
+  },
+  {
+   "name": "Feroceon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "proc-feroceon (arch/arm/mm)",
+   "why": "Marvell's licensed ARM core"
+  },
+  {
+   "name": "Mohawk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "proc-mohawk (arch/arm/mm)",
+   "why": "Marvell's licensed ARM core"
+  },
+  {
+   "name": "Kryo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "head-noun header Kryo; no source lines",
+   "why": "Qualcomm custom core"
+  },
+  {
+   "name": "Firestorm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "head-noun header Firestorm; no source lines",
+   "why": "Apple performance core"
+  },
+  {
+   "name": "Icestorm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Apple efficiency core"
+  },
+  {
+   "name": "Carmel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "head-noun header Carmel; no source lines",
+   "why": "Nvidia custom core"
+  },
+  {
+   "name": "Denver",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "denver (ATF cpus)",
+   "why": "Nvidia custom ARM core"
+  },
+  {
+   "name": "C1-Ultra",
+   "aliases": [
+    "Arm C1-Ultra"
+   ],
+   "judge": "heisenbug",
+   "evidence": "c1_ultra (ATF cpus)",
+   "why": "Recent Arm C1 cluster core"
+  },
+  {
+   "name": "C1-Premium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "c1_premium (ATF cpus)",
+   "why": "Recent Arm C1 cluster core"
+  },
+  {
+   "name": "C1-Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "c1_pro (ATF cpus)",
+   "why": "Recent Arm C1 cluster core"
+  },
+  {
+   "name": "C1-Nano",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "c1_nano (ATF cpus)",
+   "why": "Recent Arm C1 cluster core"
+  },
+  {
+   "name": "C2-Ultra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "c2_ultra (ATF cpus)",
+   "why": "Recent Arm core"
+  }
+ ],
+ "womm_candidates": [
+  "StrongARM",
+  "XScale",
+  "ARM1176JZF-S"
+ ],
+ "bitflip_candidates": [
+  "Feroceon",
+  "FA526",
+  "ARM1020E"
+ ]
+}

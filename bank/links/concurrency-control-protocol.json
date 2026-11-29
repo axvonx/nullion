@@ -1,0 +1,30 @@
+{
+ "prompt": "https://en.wikipedia.org/wiki/Concurrency_control",
+ "answers": {
+  "ARIES/KVL": "https://en.wikipedia.org/wiki/Algorithms_for_Recovery_and_Isolation_Exploiting_Semantics",
+  "Bartok-STM": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+  "Basic timestamp ordering": "https://en.wikipedia.org/wiki/Timestamp-based_concurrency_control",
+  "DSTM": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+  "Hekaton": "https://learn.microsoft.com/en-us/sql/relational-databases/in-memory-oltp/overview-and-usage-scenarios",
+  "Hybrid NOrec": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+  "LogTM": "https://en.wikipedia.org/wiki/Transactional_memory",
+  "McRT-STM": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+  "NOrec": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+  "RingSTM": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+  "SwissTM": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+  "TCC": "https://en.wikipedia.org/wiki/Transactional_memory",
+  "TL2": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+  "TLRW": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+  "TinySTM": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+  "Wait-die": "https://en.wikipedia.org/wiki/Deadlock_prevention_algorithms",
+  "Wound-wait": "https://en.wikipedia.org/wiki/Deadlock_prevention_algorithms",
+  "multiversion concurrency control": "https://en.wikipedia.org/wiki/Multiversion_concurrency_control",
+  "optimistic concurrency control": "https://en.wikipedia.org/wiki/Optimistic_concurrency_control",
+  "serializable snapshot isolation": "https://en.wikipedia.org/wiki/Snapshot_isolation",
+  "snapshot isolation": "https://en.wikipedia.org/wiki/Snapshot_isolation",
+  "strict two-phase locking": "https://en.wikipedia.org/wiki/Two-phase_locking",
+  "timestamp ordering": "https://en.wikipedia.org/wiki/Timestamp-based_concurrency_control",
+  "transactional mutex lock": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+  "two-phase locking": "https://en.wikipedia.org/wiki/Two-phase_locking"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "error": "interconnect-topology: only 4 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "plan": {
+  "heads": [
+   "topology",
+   "interconnect",
+   "network topology",
+   "fat tree",
+   "hypercube",
+   "torus",
+   "crossbar",
+   "Clos network",
+   "Benes network",
+   "butterfly network",
+   "Omega network",
+   "banyan network",
+   "de Bruijn graph",
+   "Kautz graph",
+   "dragonfly"
+  ],
+  "trees": [
+   "kernel",
+   "src/linux",
+   "src/llvm",
+   "src/freebsd",
+   "src/xnu",
+   "src/illumos-gate",
+   "src/postgres",
+   "src/redis"
+  ],
+  "covers": {
+   "shared medium": [
+    "kernel",
+    "src/linux",
+    "src/freebsd"
+   ],
+   "rings": [
+    "src/linux",
+    "src/llvm",
+    "kernel"
+   ],
+   "grids and cubes": [
+    "src/llvm",
+    "src/linux",
+    "kernel"
+   ],
+   "multistage indirect": [
+    "src/llvm",
+    "src/linux",
+    "src/freebsd"
+   ],
+   "trees and hierarchies": [
+    "src/linux",
+    "src/xnu",
+    "kernel"
+   ],
+   "fully connected": [
+    "src/llvm",
+    "src/linux"
+   ],
+   "group-based high-radix": [
+    "src/llvm",
+    "kernel"
+   ],
+   "graph families used as networks": [
+    "src/llvm",
+    "src/linux"
+   ]
+  },
+  "context": [
+   "interconnect",
+   "topology"
+  ]
+ }
+}

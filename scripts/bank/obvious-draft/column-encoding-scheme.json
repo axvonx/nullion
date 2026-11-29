@@ -1,0 +1,45 @@
+[
+ {
+  "name": "dictionary encoding",
+  "aliases": [
+   "dictionary",
+   "dict encoding",
+   "dictionary compression"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "run-length encoding",
+  "aliases": [
+   "RLE",
+   "run length encoding"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "delta encoding",
+  "aliases": [
+   "delta",
+   "delta coding",
+   "delta compression"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "bit packing",
+  "aliases": [
+   "bitpacking",
+   "bit-packing",
+   "bit packed"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "frame of reference",
+  "aliases": [
+   "FOR",
+   "frame-of-reference"
+  ],
+  "tier": "npe"
+ }
+]

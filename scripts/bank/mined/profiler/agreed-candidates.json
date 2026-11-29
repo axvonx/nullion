@@ -1,0 +1,107 @@
+{
+ "profiler": [
+  {
+   "name": "offcputime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LatencyTOP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SystemTap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bootchart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "perf",
+   "aliases": [
+    "Perf (Linux)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Gprof",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "cProfile",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Valgrind",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Instruments",
+   "aliases": [
+    "Instruments (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Flame graph",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "JProfiler",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OProfile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pin",
+   "aliases": [
+    "Pin (computer program)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VTune",
+   "aliases": [
+    "Intel VTune"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VisualVM",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Scalasca",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AMD CodeAnalyst",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arm MAP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Firefox Profiler",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ]
+}

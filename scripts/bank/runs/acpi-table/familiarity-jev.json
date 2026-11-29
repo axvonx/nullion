@@ -1,0 +1,230 @@
+{
+ "DSDT": {
+  "score": 2.83,
+  "confidence": 0.7
+ },
+ "MADT": {
+  "score": 2.29,
+  "confidence": 0.6
+ },
+ "FADT": {
+  "score": 2.45,
+  "confidence": 0.6
+ },
+ "RSDT": {
+  "score": 2.34,
+  "confidence": 0.58
+ },
+ "XSDT": {
+  "score": 1.98,
+  "confidence": 0.47
+ },
+ "SSDT": {
+  "score": 2.69,
+  "confidence": 0.68
+ },
+ "SRAT": {
+  "score": 1.15,
+  "confidence": 0.67
+ },
+ "MCFG": {
+  "score": 1.23,
+  "confidence": 0.69
+ },
+ "DMAR": {
+  "score": 1.28,
+  "confidence": 0.67
+ },
+ "HPET": {
+  "score": 1.84,
+  "confidence": 0.52
+ },
+ "RSDP": {
+  "score": 2.44,
+  "confidence": 0.6
+ },
+ "SLIT": {
+  "score": 0.95,
+  "confidence": 0.66
+ },
+ "PPTT": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "IVRS": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "FACS": {
+  "score": 1.35,
+  "confidence": 0.65
+ },
+ "ECDT": {
+  "score": 0.93,
+  "confidence": 0.67
+ },
+ "NFIT": {
+  "score": 0.99,
+  "confidence": 0.69
+ },
+ "HEST": {
+  "score": 0.85,
+  "confidence": 0.69
+ },
+ "BERT": {
+  "score": 1.18,
+  "confidence": 0.42
+ },
+ "GTDT": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "IORT": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "TPM2": {
+  "score": 1.59,
+  "confidence": 0.58
+ },
+ "HMAT": {
+  "score": 1.01,
+  "confidence": 0.7
+ },
+ "LPIT": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "PSDT": {
+  "score": 1.01,
+  "confidence": 0.52
+ },
+ "ERST": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "DBG2": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "MSDM": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "EINJ": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "BOOT": {
+  "score": 1.09,
+  "confidence": 0.65
+ },
+ "WAET": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "CSRT": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "FPDT": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "MAT": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "PCCT": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "RAS2": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "RASF": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "MPST": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "PBT": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "CEDT": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "UEFI": {
+  "score": 1.44,
+  "confidence": 0.61
+ },
+ "MSCT": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "PHAT": {
+  "score": 0.91,
+  "confidence": 0.54
+ },
+ "WDAT": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "VIOT": {
+  "score": 0.86,
+  "confidence": 0.66
+ },
+ "AGDI": {
+  "score": 1.39,
+  "confidence": 0.32
+ },
+ "APMT": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "MPAM": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "RGRT": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "AEST": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "SDEV": {
+  "score": 1.15,
+  "confidence": 0.44
+ },
+ "SPMI": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "CPEP": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ "WPBT": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "VFCT": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "WSMT": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "PDTT": {
+  "score": 0.69,
+  "confidence": 0.65
+ }
+}

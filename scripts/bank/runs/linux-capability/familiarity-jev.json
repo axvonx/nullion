@@ -1,0 +1,150 @@
+{
+ "CAP_CHOWN": {
+  "score": 2.6,
+  "confidence": 0.64
+ },
+ "CAP_DAC_OVERRIDE": {
+  "score": 2.35,
+  "confidence": 0.56
+ },
+ "CAP_KILL": {
+  "score": 2.55,
+  "confidence": 0.62
+ },
+ "CAP_NET_ADMIN": {
+  "score": 3.11,
+  "confidence": 0.74
+ },
+ "CAP_NET_BIND_SERVICE": {
+  "score": 2.83,
+  "confidence": 0.73
+ },
+ "CAP_NET_RAW": {
+  "score": 2.81,
+  "confidence": 0.74
+ },
+ "CAP_SETGID": {
+  "score": 2.02,
+  "confidence": 0.46
+ },
+ "CAP_SETUID": {
+  "score": 3.28,
+  "confidence": 0.66
+ },
+ "CAP_SYS_ADMIN": {
+  "score": 3.25,
+  "confidence": 0.71
+ },
+ "CAP_SYS_PTRACE": {
+  "score": 2.14,
+  "confidence": 0.63
+ },
+ "CAP_AUDIT_WRITE": {
+  "score": 1.2,
+  "confidence": 0.67
+ },
+ "CAP_FSETID": {
+  "score": 1.57,
+  "confidence": 0.58
+ },
+ "CAP_LINUX_IMMUTABLE": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "CAP_MKNOD": {
+  "score": 1.73,
+  "confidence": 0.53
+ },
+ "CAP_NET_BROADCAST": {
+  "score": 1.73,
+  "confidence": 0.53
+ },
+ "CAP_SETFCAP": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "CAP_SETPCAP": {
+  "score": 2.12,
+  "confidence": 0.48
+ },
+ "CAP_SYSLOG": {
+  "score": 1.45,
+  "confidence": 0.61
+ },
+ "CAP_SYS_BOOT": {
+  "score": 1.01,
+  "confidence": 0.7
+ },
+ "CAP_SYS_CHROOT": {
+  "score": 1.14,
+  "confidence": 0.67
+ },
+ "CAP_SYS_MODULE": {
+  "score": 1.6,
+  "confidence": 0.58
+ },
+ "CAP_SYS_TTY_CONFIG": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "CAP_AUDIT_CONTROL": {
+  "score": 0.99,
+  "confidence": 0.67
+ },
+ "CAP_BLOCK_SUSPEND": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "CAP_IPC_LOCK": {
+  "score": 1.23,
+  "confidence": 0.64
+ },
+ "CAP_IPC_OWNER": {
+  "score": 1.18,
+  "confidence": 0.66
+ },
+ "CAP_LEASE": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "CAP_MAC_ADMIN": {
+  "score": 1.15,
+  "confidence": 0.64
+ },
+ "CAP_SYS_PACCT": {
+  "score": 0.93,
+  "confidence": 0.68
+ },
+ "CAP_SYS_TIME": {
+  "score": 1.89,
+  "confidence": 0.46
+ },
+ "CAP_DAC_READ_SEARCH": {
+  "score": 1.21,
+  "confidence": 0.64
+ },
+ "CAP_FOWNER": {
+  "score": 1.89,
+  "confidence": 0.47
+ },
+ "CAP_SYS_NICE": {
+  "score": 2.05,
+  "confidence": 0.62
+ },
+ "CAP_SYS_RESOURCE": {
+  "score": 1.98,
+  "confidence": 0.48
+ },
+ "CAP_WAKE_ALARM": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "CAP_CHECKPOINT_RESTORE": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "CAP_MAC_OVERRIDE": {
+  "score": 1.03,
+  "confidence": 0.66
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "profiler": [
+  {
+   "name": "offcputime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "LatencyTOP",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "SystemTap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bootchart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "perf",
+   "aliases": [
+    "Perf (Linux)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Gprof",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "cProfile",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Valgrind",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Instruments",
+   "aliases": [
+    "Instruments (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Flame graph",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "JProfiler",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OProfile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pin",
+   "aliases": [
+    "Pin (computer program)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VTune",
+   "aliases": [
+    "Intel VTune"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VisualVM",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Scalasca",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AMD CodeAnalyst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Arm MAP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Firefox Profiler",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "memleak",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tcmalloc heap profiler",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gperftools",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "klockstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "llcstat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VSTS Profiler",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AQtime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blackfire Profiler",
+   "aliases": [
+    "Blackfire"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DynamoRIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "PAPI",
+   "aliases": [
+    "Performance Application Programming Interface"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "profiler": [
+   "profiling"
+  ]
+ }
+}

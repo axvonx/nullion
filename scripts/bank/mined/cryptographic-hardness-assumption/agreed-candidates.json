@@ -1,0 +1,116 @@
+{
+ "cryptographic-hardness-assumption": [
+  {
+   "name": "Diffie-Hellman problem",
+   "aliases": [
+    "Computational Diffie–Hellman assumption",
+    "CDH",
+    "Computational Diffie-Hellman assumption"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "decisional Diffie-Hellman",
+   "aliases": [
+    "Decisional Diffie–Hellman assumption",
+    "DDH"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "discrete logarithm",
+   "aliases": [
+    "discrete logarithm assumption",
+    "DLP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RSA problem",
+   "aliases": [
+    "RSA assumption"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "integer factorization",
+   "aliases": [
+    "factoring"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ring-LWE",
+   "aliases": [
+    "Ring learning with errors",
+    "RLWE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sub-group hiding",
+   "aliases": [
+    "subgroup decision assumption",
+    "subgroup hiding assumption"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "decisional linear",
+   "aliases": [
+    "Decision Linear assumption",
+    "DLIN"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "decisional composite residuosity",
+   "aliases": [
+    "Decisional composite residuosity assumption",
+    "DCR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Strong RSA",
+   "aliases": [
+    "Strong RSA assumption"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Short Integer Solution",
+   "aliases": [
+    "Short integer solution problem",
+    "SIS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "phi-hiding",
+   "aliases": [
+    "Phi-hiding assumption"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XDH assumption",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "higher residuosity problem",
+   "aliases": [
+    "higher residuosity"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "quadratic residuosity problem",
+   "aliases": [
+    "quadratic residuosity"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

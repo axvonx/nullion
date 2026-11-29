@@ -1,0 +1,102 @@
+{
+ "Pulsar Functions": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Explicitly In per scope sub-kind note (Pulsar Functions are In); Pulsar-community name."
+ },
+ "Apache Gearpump": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Apache stream processing framework; obscure, so heisenbug fits."
+ },
+ "SQLstream": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named streaming database product; niche, so heisenbug fits."
+ },
+ "Apache Beam": {
+  "member": true,
+  "tier_ok": false,
+  "why": "In scope (Beam model with runners); scope examples place it at off-by-one, not NPE. Alias Beam is an abbreviation, not a new entry."
+ },
+ "Misra–Gries heavy hitters algorithm": {
+  "member": false,
+  "tier_ok": true,
+  "why": "A streaming algorithm, not a named system, framework or primitive in the scope's In list; out of category under strict reading."
+ },
+ "Bytewax": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Python stream processing framework; niche, so heisenbug fits."
+ },
+ "System S": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named IBM research/production stream processing system; specialist tier fits."
+ },
+ "TelegraphCQ": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named research stream system in scope examples; memory leak tier matches scope examples."
+ },
+ "Apache Storm": {
+  "member": true,
+  "tier_ok": false,
+  "why": "In scope as a named engine; scope examples place it at off-by-one, not NPE. Alias Storm is an abbreviation, not a new entry."
+ },
+ "The Dataflow model": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named model in scope In list (Dataflow model, Akidau et al.); domain-specialist tier fits."
+ },
+ "Asynchronous barrier snapshotting": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named primitive in scope In list (named primitives); deep internals, so heisenbug fits."
+ },
+ "SASE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named complex event processing system from research literature; deep-internals tier fits."
+ },
+ "Siddhi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named complex event processing system in scope list; scope examples place it at NPE."
+ },
+ "Google Photon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Google stream-joining system from research and production; deep-internals tier fits."
+ },
+ "Punctuations": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named stream primitive from the punctuated-streams literature; deep-internals tier fits."
+ },
+ "MillWheel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Google stream processing system in scope list (MillWheel); scope examples place it at NPE, matching the sample tier."
+ },
+ "Hazelcast Jet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named stream processing engine; niche enough for heisenbug tier."
+ },
+ "Pathway": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Python stream processing framework; niche, so heisenbug fits."
+ },
+ "Spark Structured Streaming": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In scope list as a streaming database/engine; scope examples place it at off-by-one, matching the sample tier."
+ },
+ "Discretized Streams": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named D-Streams model from Zaharia et al. underlying Spark Streaming; specialist tier fits."
+ }
+}

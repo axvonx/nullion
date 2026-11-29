@@ -1,0 +1,76 @@
+[
+ {
+  "name": "Vuex",
+  "a": {
+   "name": "Vuex",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Vue's framework-bound store, named in the scope examples and the bank Inbox"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Recoil",
+  "a": {
+   "name": "Recoil",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "atomic store from Meta, named in the bank Inbox"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nanostores",
+  "a": {
+   "name": "Nanostores",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "atomic store, named in the bank Inbox"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fulcro",
+  "a": null,
+  "b": {
+   "name": "Fulcro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fulcro (awesome-react registry line)",
+   "why": "client-side database library, deep internals"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Flux",
+  "a": {
+   "name": "Flux",
+   "aliases": [
+    "vue-flux"
+   ],
+   "judge": "npe",
+   "evidence": "vue-flux (batch line 1024)",
+   "why": "Facebook's unidirectional store architecture; vue-flux is its Vue binding"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SWRV",
+  "a": {
+   "name": "SWRV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SWRV",
+   "why": "separate Vue package implementing the SWR cache; distinct package, so its own entry"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

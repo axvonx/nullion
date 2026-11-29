@@ -1,0 +1,10 @@
+{
+ "linux-capability": [
+  {
+   "name": "CAP_AUDIT_READ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named kernel capability in capabilities(7); audit and observability sub-kind; deep internals familiarity"
+  }
+ ]
+}

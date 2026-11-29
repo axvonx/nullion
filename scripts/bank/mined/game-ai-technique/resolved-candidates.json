@@ -1,10 +1,52 @@
-{"game-ai-technique": [
- {"name": "navigation mesh", "aliases": ["navmesh"], "judge": "npe", "why": "scope sub-kind (navmesh); DetourNavMesh in the Detour source is the kind's implementation, so the batch line supports it"},
- {"name": "finite state machine", "aliases": ["FSM"], "judge": "off-by-one", "why": "scope sub-kind and off-by-one example; FSM is the name, bare 'state machine' stays out"},
- {"name": "behavior tree", "aliases": ["behaviour tree"], "judge": "npe", "why": "scope sub-kind and npe example; British spelling kept as alias"},
- {"name": "utility AI", "aliases": [], "judge": "leak", "why": "scope sub-kind and leak example; named scoring-based decision approach"},
- {"name": "goal-oriented action planning", "aliases": ["GOAP"], "judge": "npe", "why": "scope sub-kind and npe example; named planning architecture"},
- {"name": "hierarchical task network", "aliases": ["HTN", "HTN planning"], "judge": "race", "why": "scope sub-kind and race example; named planning formalism"},
- {"name": "flocking", "aliases": ["boids"], "judge": "off-by-one", "why": "scope sub-kind and off-by-one example; Reynolds' boids steering"},
- {"name": "Monte Carlo tree search", "aliases": ["MCTS"], "judge": "npe", "why": "scope sub-kind and npe example; named search algorithm"}
-]}
+{
+ "game-ai-technique": [
+  {
+   "name": "navigation mesh",
+   "aliases": [
+    "navmesh"
+   ],
+   "judge": "npe",
+   "why": "core movement structure, named by Recast/Detour"
+  },
+  {
+   "name": "Rete",
+   "aliases": [],
+   "judge": "race",
+   "why": "rule-matching network for production rule systems"
+  },
+  {
+   "name": "blackboard architecture",
+   "aliases": [],
+   "judge": "leak",
+   "why": "shared knowledge store for cooperating AI modules"
+  },
+  {
+   "name": "potential fields",
+   "aliases": [],
+   "judge": "race",
+   "why": "steering by summed attractive and repulsive forces"
+  },
+  {
+   "name": "neuroevolution",
+   "aliases": [],
+   "judge": "leak",
+   "why": "evolving neural network controllers with genetic methods"
+  },
+  {
+   "name": "counterfactual regret minimisation",
+   "aliases": [
+    "CFR"
+   ],
+   "judge": "race",
+   "why": "regret-based equilibrium solver for imperfect-information games"
+  },
+  {
+   "name": "Recast/Detour",
+   "aliases": [
+    "Detour"
+   ],
+   "judge": "npe",
+   "why": "Scope-listed navmesh library; named tooling"
+  }
+ ]
+}

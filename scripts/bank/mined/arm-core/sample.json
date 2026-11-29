@@ -1,0 +1,120 @@
+[
+ {
+  "name": "ARM946E-S",
+  "aliases": [
+   "ARM946"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cortex-A715",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cortex-A15",
+  "aliases": [
+   "A15"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ARM1136JF-S",
+  "aliases": [
+   "ARM1136"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cortex-X1",
+  "aliases": [
+   "X1"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cortex-A8",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Cortex-R5",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Icestorm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ARM940T",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cortex-M85",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Neoverse E1",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Neoverse N3",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cortex-A55",
+  "aliases": [
+   "A55"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ARM9TDMI",
+  "aliases": [
+   "ARM9"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "C1-Pro",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cortex-A5",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ARM922T",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cortex-M7",
+  "aliases": [
+   "M7"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ARM926EJ-S",
+  "aliases": [
+   "ARM926"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "C1-Ultra",
+  "aliases": [
+   "Arm C1-Ultra"
+  ],
+  "tier": "Race condition"
+ }
+]

@@ -1,0 +1,20 @@
+--- haiku call, 36s, exit 0, prompt 3307 chars, stdout 7155 chars
+H", "1156"], "sub_kind": "Intel desktop", "depth": "deep"},
+{"name": "LGA 1155", "aliases": ["LGA1155", "Socket 1155", "1155"], "sub_kind": "Intel desktop", "depth": "deep"},
+{"name": "Socket 3", "aliases": ["Socket3", "Socket 3 486"], "sub_kind": "Early x86", "depth": "deep"},
+{"name": "Socket 2", "aliases": ["Socket2", "Socket 2 486"], "sub_kind": "Early x86", "depth": "deep"},
+{"name": "Socket 1", "aliases": ["Socket1", "Socket 1 486"], "sub_kind": "Early x86", "depth": "deep"},
+{"name": "Socket 8", "aliases": ["Socket8", "Socket 8 Pentium Pro"], "sub_kind": "Early x86", "depth": "deep"},
+{"name": "Socket G2", "aliases": ["G2", "Socket G2 socket", "rPGA989"], "sub_kind": "Mobile and low-power", "depth": "deep"},
+{"name": "Socket S1", "aliases": ["S1", "Socket S1 socket"], "sub_kind": "Mobile and low-power", "depth": "deep"},
+{"name": "Socket FS1", "aliases": ["FS1", "FS1 socket"], "sub_kind": "Mobile and low-power", "depth": "deep"},
+{"name": "Socket P", "aliases": ["SocketP", "Socket P mobile"], "sub_kind": "Mobile and low-power", "depth": "deep"},
+{"name": "FM2+", "aliases": ["Socket FM2+", "FM2 plus", "FM2+ socket"], "sub_kind": "AMD desktop", "depth": "deep"},
+{"name": "AM3", "aliases": ["Socket AM3", "AM3 socket"], "sub_kind": "AMD desktop", "depth": "deep"},
+{"name": "Socket 479", "aliases": ["Socket479", "479"], "sub_kind": "Mobile and low-power", "depth": "deep"},
+{"name": "AM2", "aliases": ["Socket AM2", "AM2 socket"], "sub_kind": "AMD desktop", "depth": "deep"}
+]
+stderr: usage: 2611 in, 9622 out
+--- haiku call, 4s, exit 0, prompt 3430 chars, stdout 391 chars
+[{"guess": "rPGA988B", "member": true, "name": "Socket rPGA988B", "tier": "race", "why": "Intel mobile socket for Sandy Bridge and Ivy Bridge laptop CPUs, listed in the scope's mobile sub-kind."}, {"guess": "Socket 771", "member": true, "name": "Socket 771", "tier": "heisenbug", "why": "Intel's LGA 771 (Socket J) for Pentium 4-era and Xeon CPUs, listed in the scope's Pentium 4 section."}]
+stderr: usage: 2676 in, 576 out

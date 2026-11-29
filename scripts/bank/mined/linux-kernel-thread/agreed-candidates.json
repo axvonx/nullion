@@ -1,0 +1,14 @@
+{
+ "linux-kernel-thread": [
+  {
+   "name": "khugepaged",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "watchdog",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ]
+}

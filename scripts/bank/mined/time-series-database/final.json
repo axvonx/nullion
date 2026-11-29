@@ -1,0 +1,109 @@
+{
+ "time-series-database": [
+  {
+   "name": "InfluxDB",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Prometheus",
+   "aliases": [
+    "Prometheus (software)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TimescaleDB",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RRDtool",
+   "aliases": [
+    "rrd"
+   ],
+   "judge": "off-by-one",
+   "pin": "womm"
+  },
+  {
+   "name": "Graphite",
+   "aliases": [
+    "Graphite (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "QuestDB",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FAME",
+   "aliases": [
+    "FAME (database)"
+   ],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "kdb+",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "OpenTSDB",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "VictoriaMetrics",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Druid",
+   "aliases": [
+    "Apache Druid"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Whisper",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Gorilla",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "ClickHouse",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Beringei",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atlas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gnocchi",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "time-series-database": [
+   "time series",
+   "database"
+  ]
+ }
+}

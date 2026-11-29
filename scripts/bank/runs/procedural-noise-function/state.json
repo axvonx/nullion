@@ -1,0 +1,66 @@
+{
+ "id": "procedural-noise-function",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T07:45:21+00:00",
+   "seconds": 16,
+   "finished": "2026-11-29T07:45:37+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T07:45:37+00:00",
+   "seconds": 10,
+   "finished": "2026-11-29T07:45:47+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T07:45:47+00:00",
+   "seconds": 21,
+   "finished": "2026-11-29T07:46:08+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T07:46:08+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:46:08+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T07:46:08+00:00",
+   "seconds": 5,
+   "finished": "2026-11-29T07:46:13+00:00"
+  },
+  "merge": {
+   "status": "failed",
+   "started": "2026-11-29T07:46:13+00:00",
+   "seconds": 0,
+   "error": "procedural-noise-function: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 9, pass B kept 7 of 194 harvested lines"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/procedural-noise-function.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 194,
+  "summary": "procedural-noise-function: 189 mined lines from 7 sources -> 1 batches in scripts/bank/mined/procedural-noise-function"
+ },
+ "filter": [
+  "batch-00.a: 9 kept",
+  "batch-00.b: 7 kept"
+ ],
+ "compare": "procedural-noise-function: 7 agreed, 2 disputed (22%) across 1 batches",
+ "escalate": "2 disputes -> 2 kept (0 low-confidence -> Inbox), 0 dropped"
+}

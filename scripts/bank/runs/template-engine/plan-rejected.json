@@ -1,0 +1,70 @@
+{
+ "error": "harvest produced 10 lines in 1 batches: the plan's sources are too thin",
+ "plan": {
+  "heads": [
+   "template engine",
+   "templating engine",
+   "template language"
+  ],
+  "trees": [
+   "src/cpython",
+   "src/rust",
+   "src/openjdk",
+   "src/llvm",
+   "src/postgres",
+   "src/folly",
+   "src/abseil",
+   "src/win32",
+   "src/freebsd",
+   "kernel"
+  ],
+  "covers": {
+   "logic-less engines": [
+    "src/cpython",
+    "src/rust",
+    "kernel"
+   ],
+   "full-featured server engines": [
+    "src/openjdk",
+    "src/cpython",
+    "src/rust",
+    "src/postgres"
+   ],
+   "embedded-code engines": [
+    "src/cpython",
+    "src/rust",
+    "src/folly"
+   ],
+   "indentation-based markup engines": [
+    "src/cpython",
+    "src/rust",
+    "kernel"
+   ],
+   "static-site and content engines": [
+    "src/rust",
+    "src/cpython",
+    "src/llvm"
+   ],
+   "JVM and enterprise engines": [
+    "src/openjdk",
+    "src/win32",
+    "kernel"
+   ],
+   "compiled-language engines": [
+    "src/rust",
+    "src/folly",
+    "src/abseil",
+    "src/llvm"
+   ],
+   "classic Perl and older engines": [
+    "src/cpython",
+    "src/freebsd",
+    "src/llvm",
+    "kernel"
+   ]
+  },
+  "context": [
+   "template"
+  ]
+ }
+}

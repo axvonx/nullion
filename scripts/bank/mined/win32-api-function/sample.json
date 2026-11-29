@@ -1,0 +1,105 @@
+[
+ {
+  "name": "IoOpenDeviceRegistryKey",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ZwOpenKey",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "WmiFireEvent",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MessageBox",
+  "aliases": [
+   "MessageBoxW",
+   "MessageBoxA"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "WriteFile",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "PsGetCurrentProcess",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "connect",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MmBuildMdlForNonPagedPool",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LogonUser",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CreateRemoteThread",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ObReferenceObjectByHandle",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SetWindowsHookEx",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "AddDevice",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "GetLastError",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "ExAllocatePool2",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ZwQueryValueKey",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ZwClose",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ZwCreateKey",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "WSAIoctl",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IoAttachDevice",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

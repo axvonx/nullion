@@ -1,0 +1,118 @@
+{
+ "heads": [
+  "ORM",
+  "Mapper",
+  "Active Record",
+  "Data Mapper",
+  "persistence"
+ ],
+ "trees": [
+  "src/cpython",
+  "src/rust",
+  "src/openjdk",
+  "src/postgres"
+ ],
+ "repology": [
+  {
+   "repo": "pureos_landing",
+   "category": "java"
+  },
+  {
+   "repo": "pureos_landing",
+   "category": "javascript"
+  },
+  {
+   "repo": "pureos_landing",
+   "category": "rust"
+  },
+  {
+   "repo": "ubuntu_14_04",
+   "category": "universe/java"
+  },
+  {
+   "repo": "rosa_2019_1",
+   "category": "Development/Java"
+  },
+  {
+   "repo": "ubuntu_27_04",
+   "category": "universe/javascript"
+  },
+  {
+   "repo": "ubuntu_27_04",
+   "category": "universe/rust"
+  },
+  {
+   "repo": "opensuse_leap_15_5",
+   "category": "Development/Languages/Python"
+  },
+  {
+   "repo": "mageia_cauldron",
+   "category": "Development/Rust"
+  },
+  {
+   "repo": "aosc",
+   "category": "embedded"
+  },
+  {
+   "repo": "ubuntu_14_04",
+   "category": "universe/embedded"
+  },
+  {
+   "repo": "liguros_develop",
+   "category": "dev-embedded"
+  },
+  {
+   "repo": "macports",
+   "category": "lang"
+  }
+ ],
+ "covers": {
+  "full ORMs": [
+   "pureos_landing/java",
+   "ubuntu_14_04/universe/java",
+   "src/openjdk",
+   "src/cpython"
+  ],
+  "micro-ORMs": [
+   "opensuse_leap_15_5/Development/Languages/Python",
+   "pureos_landing/java",
+   "src/cpython"
+  ],
+  "Go and Rust ORMs": [
+   "pureos_landing/rust",
+   "mageia_cauldron/Development/Rust",
+   "ubuntu_27_04/universe/rust",
+   "src/rust"
+  ],
+  "JVM and .NET ORMs": [
+   "pureos_landing/java",
+   "rosa_2019_1/Development/Java",
+   "ubuntu_14_04/universe/java",
+   "src/openjdk"
+  ],
+  "TypeScript and JavaScript ORMs": [
+   "pureos_landing/javascript",
+   "ubuntu_27_04/universe/javascript"
+  ],
+  "ODMs for document stores": [
+   "pureos_landing/javascript",
+   "opensuse_leap_15_5/Development/Languages/Python",
+   "src/cpython"
+  ],
+  "functional-language ORMs": [
+   "macports/lang",
+   "src/cpython"
+  ],
+  "mobile and embedded object stores": [
+   "aosc/embedded",
+   "ubuntu_14_04/universe/embedded",
+   "liguros_develop/dev-embedded"
+  ]
+ },
+ "context": [
+  "ORM",
+  "object-relational",
+  "Active Record",
+  "persistence"
+ ]
+}

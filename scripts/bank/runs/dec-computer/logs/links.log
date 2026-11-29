@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 15s, exit 0, prompt 1902 chars, stdout 3289 chars
+a.org/wiki/DECSYSTEM-20", "PDP-15": "https://en.wikipedia.org/wiki/PDP-15", "PDP-6": "https://en.wikipedia.org/wiki/PDP-6", "PDP-11/03": "https://en.wikipedia.org/wiki/PDP-11", "VAX 8600": "https://en.wikipedia.org/wiki/VAX", "PDP-11/45": "https://en.wikipedia.org/wiki/PDP-11", "PDP-11/34": "https://en.wikipedia.org/wiki/PDP-11", "PDP-11/40": "https://en.wikipedia.org/wiki/PDP-11", "PDP-11/60": "https://en.wikipedia.org/wiki/PDP-11", "PDP-11/23": "https://en.wikipedia.org/wiki/PDP-11", "PDP-11/83": "https://en.wikipedia.org/wiki/PDP-11", "PDP-8/A": "https://en.wikipedia.org/wiki/PDP-8", "PDP-8/S": "https://en.wikipedia.org/wiki/PDP-8", "VAX-11/730": "https://en.wikipedia.org/wiki/VAX", "VAX 8650": "https://en.wikipedia.org/wiki/VAX", "VAXstation 4000": "https://en.wikipedia.org/wiki/VAX", "DECstation 5000/200": "https://en.wikipedia.org/wiki/DECstation", "DECstation 2100": "https://en.wikipedia.org/wiki/DECstation", "DEC 4000 AXP": "https://en.wikipedia.org/wiki/DEC_Alpha", "DEC 7000 AXP": "https://en.wikipedia.org/wiki/DEC_Alpha", "AlphaStation 600": "https://en.wikipedia.org/wiki/DEC_Alpha", "DEC 2000 AXP": "https://en.wikipedia.org/wiki/DEC_Alpha", "MicroVAX 3100": "https://en.wikipedia.org/wiki/MicroVAX", "PDP-4": "https://en.wikipedia.org/wiki/PDP-4", "VAX 8800": "https://en.wikipedia.org/wiki/VAX", "VAX 8200": "https://en.wikipedia.org/wiki/VAX", "Professional 300": "https://en.wikipedia.org/wiki/DEC_Professional", "Jensen": "https://en.wikipedia.org/wiki/DEC_Alpha"}}}}
+stderr: usage: 4687 in, 4232 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py dec-computer  [0s, exit 0]
+wikipedia 19/19
+58/58 answers linked across 1 categories
+dropped as broken: {}
+0 links on other hosts left out → design/links/review.txt
+

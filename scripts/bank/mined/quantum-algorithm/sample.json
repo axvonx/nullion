@@ -1,0 +1,108 @@
+[
+ {
+  "name": "Quantum eigenvalue transformation of unitary matrices",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Amplitude estimation",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Deutsch–Jozsa algorithm",
+  "aliases": [
+   "Deutsch-Jozsa algorithm"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Dürr–Høyer algorithm",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Variational quantum imaginary time evolution",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Variational quantum deflation",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Quantum signal processing",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Shor's discrete logarithm algorithm",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Quantum singular value transformation",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Childs–Kothari–Somma algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Quantum principal component analysis",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Qubitization",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Deutsch's algorithm",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Variational quantum state diagonalization",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Jordan's gradient algorithm",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Maximum likelihood amplitude estimation",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BBHT algorithm",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Regev's factoring algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Grover's algorithm",
+  "aliases": [
+   "Grover",
+   "Grover's",
+   "Grover algorithm"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Iterative phase estimation",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 19s, exit 0, prompt 1894 chars, stdout 3932 chars
+"ode15s": "https://www.mathworks.com/help/matlab/ref/ode15s.html", "ARKIMEX": null, "VODE": null, "SymPy dsolve": "https://docs.sympy.org/latest/modules/solvers/ode.html", "Gear": null, "dde23": "https://www.mathworks.com/help/matlab/ref/dde23.html", "GSL odeiv2": "https://www.gnu.org/software/gsl/doc/html/ode-initval2.html", "Boost.Odeint": "https://www.boost.org/doc/libs/release/libs/numeric/odeint/", "Bogacki-Shampine": "https://en.wikipedia.org/wiki/Bogacki%E2%80%93Shampine_method", "Radau IIA": null, "Yoshida method": null, "COLNEW": null, "Lobatto IIIA": null, "OrdinaryDiffEq.jl": "https://docs.sciml.ai/OrdinaryDiffEq/stable/", "SUNDIALS ARKODE": "https://computing.llnl.gov/projects/sundials/arkode", "Runge-Kutta-Fehlberg 7(8)": "https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta%E2%80%93Fehlberg_method", "ode15i": "https://www.mathworks.com/help/matlab/ref/ode15i.html", "GLEE": null, "Rosenbrock-W": null, "MIMEX": null, "Modified midpoint method": "https://en.wikipedia.org/wiki/Bulirsch%E2%80%93Stoer_algorithm", "Symplectic RKN SB3A": null, "ode23s": "https://www.mathworks.com/help/matlab/ref/ode23s.html", "ZVODE": null, "Symplectic Runge-Kutta-Nyström": "https://en.wikipedia.org/wiki/Symplectic_integrator", "Maxima ode2": null, "EPISODE": null, "DIFSUB": null, "Gill's method": null, "Milne's method": null, "RODAS": null, "SEULEX": null, "Forest-Ruth": "https://en.wikipedia.org/wiki/Symplectic_integrator", "RADAR5": null, "DASPK": null, "DDASSL": null, "EIMEX": null}}}}
+stderr: usage: 5594 in, 5352 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py ode-solver  [1s, exit 0]
+wikipedia 16/16
+22/73 answers linked across 1 categories
+dropped as broken: {'http 404': 1}
+18 links on other hosts left out → design/links/review.txt
+

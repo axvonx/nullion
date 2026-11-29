@@ -1,0 +1,78 @@
+{
+ "fft-algorithm": [
+  {
+   "name": "radix-2",
+   "aliases": [
+    "radix-2 FFT"
+   ],
+   "judge": "off-by-one",
+   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
+   "why": "radix-2 FFT family named in several source trees"
+  },
+  {
+   "name": "split-radix",
+   "aliases": [
+    "split-radix FFT"
+   ],
+   "judge": "off-by-one",
+   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
+   "why": "named split-radix FFT (Yavne/Duhamel-Hollmann) appearing in source trees"
+  },
+  {
+   "name": "Bluestein",
+   "aliases": [
+    "Bluestein's algorithm"
+   ],
+   "judge": "off-by-one",
+   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
+   "why": "chirp z-transform algorithm for arbitrary lengths"
+  },
+  {
+   "name": "Rader",
+   "aliases": [
+    "Rader's algorithm"
+   ],
+   "judge": "off-by-one",
+   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
+   "why": "prime-length DFT reducing to cyclic convolution"
+  },
+  {
+   "name": "Winograd",
+   "aliases": [
+    "Winograd Fourier transform algorithm"
+   ],
+   "judge": "npe",
+   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
+   "why": "minimal-multiplication FFT and its small-n modules"
+  },
+  {
+   "name": "Stockham",
+   "aliases": [
+    "Stockham algorithm",
+    "Stockham autosort FFT"
+   ],
+   "judge": "npe",
+   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
+   "why": "autosort FFT variant named in libraries and papers"
+  },
+  {
+   "name": "Goertzel",
+   "aliases": [
+    "Goertzel algorithm"
+   ],
+   "judge": "race",
+   "evidence": "## source: src/llvm (head nouns: FFT, FFT algorithm, split-radix, radix-2, radix-4, Winograd, Rader, Bluestein, Goertzel, Stockham)",
+   "why": "single-bin DFT algorithm named in its own right"
+  }
+ ],
+ "womm_candidates": [
+  "Winograd",
+  "Rader",
+  "Bluestein"
+ ],
+ "bitflip_candidates": [
+  "Goertzel",
+  "Stockham",
+  "split-radix"
+ ]
+}

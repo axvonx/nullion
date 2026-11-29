@@ -1,0 +1,61 @@
+{
+ "bluetooth-profile": [
+  {
+   "name": "A2DP",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HFP",
+   "aliases": [
+    "hfp-hf"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AVRCP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BAP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CCP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CSIP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GMAP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MCP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MICP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TMAP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VCP",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

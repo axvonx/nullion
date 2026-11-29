@@ -1,0 +1,102 @@
+{
+ "MOEA/D": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named multi-objective metaheuristic framework (decomposition-based) used in combinatorial multi-objective problems; deep specialist tier fits."
+ },
+ "squeaky wheel optimization": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named construction-plus-prioritisation metaheuristic (Joslin & Clements) for scheduling and covering; specialist tier fits."
+ },
+ "GSAT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named local-search heuristic for MAX-SAT/SAT (Selman, Levesque, Mitchell); SAT community knows it, so deep tier fits."
+ },
+ "Fiduccia-Mattheyses": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named local-search heuristic for hypergraph/graph bipartitioning (the FM algorithm); VLSI specialists know it."
+ },
+ "Kernighan–Lin algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as Kernighan-Lin for graph partitioning (In); the scope's own example puts it at Heisenbug."
+ },
+ "extremal optimization": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named heuristic (Boettcher & Percus) with papers on graph partitioning and TSP; known to OR and physics people, so Memory leak is a fair tier."
+ },
+ "threshold accepting": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named simulated-annealing-family method (Dueck & Scheuer) listed in scope; Race condition matches its neighbour record-to-record travel."
+ },
+ "3-opt": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named local-search move/heuristic for TSP (Lin 1965) with its own name, like 2-opt and Or-opt in scope; Race condition is consistent with Or-opt."
+ },
+ "path relinking": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named metaheuristic procedure (Glover) used standalone in GRASP and scatter-search frameworks; deep tier fits."
+ },
+ "record-to-record travel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as a simulated-annealing-family method (Dueck); matches its scope example at Race condition."
+ },
+ "consensus based optimization": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Real named method (Pinnau et al.), but its sources are continuous global optimisation; no combinatorial use established, so it fails the scope's combinatorial requirement."
+ },
+ "MAX-MIN ant system": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named ACO variant (Stützle & Hoos) with its own name in papers and codebases; Heisenbug fits a variant."
+ },
+ "scatter search": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope's evolutionary sub-kinds (Glover); Heisenbug is plausible for a specialist framework."
+ },
+ "PESA-II": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named multi-objective evolutionary framework (Pareto Envelope-based Selection Algorithm II, Corne et al.); alias pesa2 is only a spelling variant."
+ },
+ "rollout algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named approximate-DP improvement heuristic (Bertsekas, Tesauro) applied to combinatorial problems; Race condition fits specialists."
+ },
+ "estimation of distribution algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named evolutionary family (Mühlenbein; UMDA, BOA) used on combinatorial problems; Heisenbug fits, close to the scope's cross-entropy method."
+ },
+ "Or-opt": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as an Or-opt move for routing (In); the scope's own example puts it at Race condition."
+ },
+ "genetic algorithm": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named in scope and in every codebase, so it counts. Off-by-one is the wrong tier: the scope's example puts it at NPE, and it is not the first heuristic most people name."
+ },
+ "multi-fragment algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named greedy-edge construction heuristic for TSP (Bentley; Johnson & McGeoch) with its own name; Race condition fits, and it is less known than cheapest insertion."
+ },
+ "modified due-date scheduling heuristic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named scheduling dispatching heuristic (modified due date, Morton & Pentico); In scope as a heuristic named for the problem it solves. Race condition fits specialists. The long form is a descriptive spelling of the kind name, which is a possible alias issue."
+ }
+}

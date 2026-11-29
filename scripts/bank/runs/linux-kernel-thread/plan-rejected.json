@@ -1,0 +1,76 @@
+{
+ "error": "linux-kernel-thread: only 7 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "plan": {
+  "listings": [
+   {
+    "repo": "torvalds/linux",
+    "path": "mm",
+    "type": "file"
+   },
+   {
+    "repo": "torvalds/linux",
+    "path": "fs/jbd2",
+    "type": "file"
+   },
+   {
+    "repo": "torvalds/linux",
+    "path": "kernel",
+    "type": "file"
+   }
+  ],
+  "heads": [
+   "daemon",
+   "kthread",
+   "kworker"
+  ],
+  "trees": [
+   "kernel",
+   "src/linux"
+  ],
+  "wiki": [
+   "Category:Linux kernel",
+   "Category:Linux kernel features"
+  ],
+  "covers": {
+   "memory": [
+    "torvalds/linux/mm",
+    "Category:Linux kernel features",
+    "src/linux"
+   ],
+   "spawning and scheduling": [
+    "torvalds/linux/kernel",
+    "Category:Linux kernel",
+    "src/linux"
+   ],
+   "softirq and deferred work": [
+    "torvalds/linux/kernel",
+    "kernel",
+    "src/linux"
+   ],
+   "RCU": [
+    "torvalds/linux/kernel",
+    "kernel",
+    "src/linux"
+   ],
+   "filesystems and block": [
+    "torvalds/linux/fs/jbd2",
+    "kernel",
+    "src/linux"
+   ],
+   "audit": [
+    "torvalds/linux/kernel",
+    "src/linux",
+    "Category:Linux kernel"
+   ],
+   "historical writeback": [
+    "Category:Linux kernel",
+    "kernel",
+    "src/linux"
+   ]
+  },
+  "context": [
+   "kernel",
+   "Linux"
+  ]
+ }
+}

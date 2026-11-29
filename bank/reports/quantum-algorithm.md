@@ -1,0 +1,190 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: quantum.
+
+## quantum-algorithm
+
+16 candidates; 3 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Grover's algorithm | 0 | 171 | 432 | 0.80 | npe | counts | off-by-one | — |
+| Quantum Fourier transform | 0 | 115 | 132 | 0.80 | npe | counts | off-by-one | — |
+| VQE ⚠ counts said npe | 0 | 88 | 210 | 0.80 | race | judge (override) | race | — |
+| Quantum phase estimation | 0 | 52 | 73 | 0.71 | npe | counts | npe | — |
+| Shor's algorithm | 0 | 22 | 132 | 0.68 | npe | counts | off-by-one | — |
+| Continuous-time quantum walk ⚠ counts said npe | 0 | 72 | 36 | 0.68 | race | judge (override) | race | — |
+| Amplitude amplification | 0 | 20 | 102 | 0.65 | womm | pin | race | — |
+| Quantum singular value transformation ⚠ counts said npe | 0 | 21 | 60 | 0.61 | race | judge (override) | race | — |
+| HHL | 0 | 18 | 50 | 0.58 | npe | counts | leak | — |
+| Simon's algorithm | 0 | 19 | 39 | 0.57 | npe | counts | leak | — |
+| Quantum counting | 0 | 14 | 22 | 0.50 | womm | pin | race | — |
+| Quantum walk search | 0 | 16 | 18 | 0.49 | womm | pin | heisenbug | — |
+| Deutsch–Jozsa algorithm | 0 | 5 | 18 | 0.40 | leak | counts | npe | — |
+| Bernstein–Vazirani algorithm | 0 | 3 | 16 | 0.36 | leak | counts | npe | — |
+| Quantum sort | 0 | 4 | 3 | 0.26 | heisenbug | judge | heisenbug | — |
+| Aharonov–Jones–Landau algorithm | 0 | 0 | 1 | 0.06 | bitflip | pin | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Quantum singular value transformation (counts said npe, now race), VQE (counts said npe, now race), Continuous-time quantum walk (counts said npe, now race)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## quantum-algorithm
+_Name a quantum algorithm_
+
+Works on my machine:
+- [ ] Quantum counting
+- [ ] Quantum walk search
+- [ ] Amplitude amplification
+- [ ] Quantum sort
+- [ ] other: 
+
+Bit Flip:
+- [ ] Aharonov–Jones–Landau algorithm
+- [ ] Quantum sort
+- [ ] Continuous-time quantum walk
+- [ ] Quantum walk search
+- [ ] Quantum singular value transformation
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 39 |
+| harvest | done | 0 |
+| filter | done | 44 |
+| compare | done | 0 |
+| escalate | done | 17 |
+| merge | done | 8 |
+| obvious | done | 24 |
+| recall | failed | 140 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## quantum-algorithm
+_Name a quantum algorithm_
+
+Works on my machine:
+- [ ] Quantum counting
+- [ ] Quantum walk search
+- [ ] Amplitude amplification
+- [ ] Quantum sort
+- [ ] other: 
+
+Bit Flip:
+- [ ] Aharonov–Jones–Landau algorithm
+- [ ] Quantum sort
+- [ ] Continuous-time quantum walk
+- [ ] Quantum walk search
+- [ ] Quantum singular value transformation
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 39 |
+| harvest | done | 0 |
+| filter | done | 44 |
+| compare | done | 0 |
+| escalate | done | 17 |
+| merge | done | 8 |
+| obvious | done | 24 |
+| recall | done | 16 |
+| dupes | done | 0 |
+| links | failed | 11 |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-29 07:13 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/quantum-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Aharonov–Jones–Landau algorithm; Quantum counting, Amplitude amplification, Quantum walk search): the owner vets them
+- scripts/bank/obvious-draft/quantum-algorithm.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 16, pass B kept 15 of 33 harvested lines |
+| obvious coverage | PASS | 7/7 obvious answers accepted |
+| head recall | PASS | 57/58 real probe answers playable (98%); 1 Inbox-only, 0 added to the Inbox; misses: Hidden shift algorithm (design/recall/quantum-algorithm-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 20/60 answers have a verified link (33%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
+| answer count | PASS | 60 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 0 | 0 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 8 | 8 |
+| Memory leak | 6 | 6 |
+| Race condition | 12 | 12 |
+| Heisenbug | 30 | 30 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 1.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## quantum-algorithm
+_Name a quantum algorithm_
+
+Works on my machine:
+- [ ] Quantum counting
+- [ ] Quantum walk search
+- [ ] Amplitude amplification
+- [ ] Quantum sort
+- [ ] other: 
+
+Bit Flip:
+- [ ] Aharonov–Jones–Landau algorithm
+- [ ] Quantum sort
+- [ ] Continuous-time quantum walk
+- [ ] Quantum walk search
+- [ ] Quantum singular value transformation
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 39 |
+| harvest | done | 0 |
+| filter | done | 44 |
+| compare | done | 0 |
+| escalate | done | 17 |
+| merge | done | 8 |
+| obvious | done | 24 |
+| recall | done | 20 |
+| dupes | done | 0 |
+| links | done | 24 |
+| precision | done | 27 |
+| report | running |  |

@@ -1,0 +1,86 @@
+{
+ "stream-processing-system": [
+  {
+   "name": "Apache Flink",
+   "aliases": [
+    "Flink"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "widely used engine and a scope example"
+  },
+  {
+   "name": "Apache Storm",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "early widely known engine and a scope example"
+  },
+  {
+   "name": "Kafka Streams",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "embedded stream library and a scope example"
+  },
+  {
+   "name": "Naiad",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Microsoft Research dataflow system and a scope example"
+  },
+  {
+   "name": "MillWheel",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Google streaming system from a paper and a scope example"
+  },
+  {
+   "name": "Trill",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Microsoft streaming analytics engine and a scope example"
+  },
+  {
+   "name": "Timely Dataflow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Rust dataflow system and a scope example"
+  },
+  {
+   "name": "Gigascope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "research stream database and a scope example"
+  },
+  {
+   "name": "Medusa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "research distributed stream system and a scope example"
+  },
+  {
+   "name": "Borealis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "research successor to Aurora and a scope example"
+  }
+ ],
+ "womm_candidates": [
+  "Naiad",
+  "Trill",
+  "Timely Dataflow"
+ ],
+ "bitflip_candidates": [
+  "Gigascope",
+  "Medusa",
+  "Borealis"
+ ]
+}

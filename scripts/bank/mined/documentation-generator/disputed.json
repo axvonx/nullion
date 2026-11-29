@@ -1,0 +1,256 @@
+[
+ {
+  "name": "DITA Open Toolkit",
+  "a": {
+   "name": "DITA Open Toolkit",
+   "aliases": [
+    "dita-ot"
+   ],
+   "judge": "race",
+   "evidence": "Repology altsisyphus Development/Documentation: 'dita-ot'",
+   "why": "DITA publishing toolkit that builds documentation from DITA source"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DocFX",
+  "a": null,
+  "b": {
+   "name": "DocFX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Microsoft .NET doc generator; scope sub-kind"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Imagix 4D",
+  "a": null,
+  "b": {
+   "name": "Imagix 4D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category: Documentation generators",
+   "why": "C/C++ source analysis and doc generator"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TestDox",
+  "a": null,
+  "b": {
+   "name": "TestDox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category: Documentation generators",
+   "why": "Generates docs from test names"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Noweb",
+  "a": null,
+  "b": {
+   "name": "Noweb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category: Documentation generators",
+   "why": "Literate programming documentation tool"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Epydoc",
+  "a": null,
+  "b": {
+   "name": "Epydoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Historical Python generator; scope example"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gtk-doc",
+  "a": null,
+  "b": {
+   "name": "gtk-doc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "GNOME C library docs; scope sub-kind"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Widdershins",
+  "a": null,
+  "b": {
+   "name": "Widdershins",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "OpenAPI to Markdown; scope example"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Redoc",
+  "a": null,
+  "b": {
+   "name": "Redoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "OpenAPI reference renderer; scope sub-kind"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TypeDoc",
+  "a": null,
+  "b": {
+   "name": "TypeDoc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "TypeScript doc generator; scope example"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rustdoc",
+  "a": null,
+  "b": {
+   "name": "rustdoc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Rust's built-in doc tool; scope example"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "godoc",
+  "a": null,
+  "b": {
+   "name": "godoc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Go's doc tool; scope sub-kind"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Docusaurus",
+  "a": null,
+  "b": {
+   "name": "Docusaurus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Documentation-site builder; scope example"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VitePress",
+  "a": null,
+  "b": {
+   "name": "VitePress",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Vue documentation-site builder; scope sub-kind"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Antora",
+  "a": null,
+  "b": {
+   "name": "Antora",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Documentation-site builder; scope example"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Docsify",
+  "a": null,
+  "b": {
+   "name": "Docsify",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Documentation-site builder; scope example"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pod2man",
+  "a": null,
+  "b": {
+   "name": "pod2man",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Perl man-page generator; scope example"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ronn",
+  "a": null,
+  "b": {
+   "name": "ronn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Markdown man-page generator; scope example"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DocBook XSL stylesheets",
+  "a": null,
+  "b": {
+   "name": "DocBook XSL stylesheets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Man-page output via XSL; scope sub-kind"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "makeinfo",
+  "a": null,
+  "b": {
+   "name": "makeinfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Texinfo info-manual builder; scope example"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pve-doc-generator",
+  "a": null,
+  "b": {
+   "name": "pve-doc-generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology Documentation/Other: pve-doc-generator",
+   "why": "Proxmox's own API doc generator"
+  },
+  "batch": "batch-00.txt"
+ }
+]

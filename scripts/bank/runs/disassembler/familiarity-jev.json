@@ -1,0 +1,234 @@
+{
+ "objdump": {
+  "score": 3.04,
+  "confidence": 0.74
+ },
+ "Ghidra": {
+  "score": 3.16,
+  "confidence": 0.66
+ },
+ "IDA Pro": {
+  "score": 3.56,
+  "confidence": 0.62
+ },
+ "jadx": {
+  "score": 2.36,
+  "confidence": 0.68
+ },
+ "javap": {
+  "score": 2.71,
+  "confidence": 0.51
+ },
+ "ILSpy": {
+  "score": 2.77,
+  "confidence": 0.56
+ },
+ "Hex-Rays": {
+  "score": 2.87,
+  "confidence": 0.44
+ },
+ "uncompyle6": {
+  "score": 1.83,
+  "confidence": 0.68
+ },
+ "CFR": {
+  "score": 2.42,
+  "confidence": 0.59
+ },
+ "baksmali": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "Capstone": {
+  "score": 2.2,
+  "confidence": 0.67
+ },
+ "RetDec": {
+  "score": 1.49,
+  "confidence": 0.7
+ },
+ "Procyon": {
+  "score": 1.42,
+  "confidence": 0.63
+ },
+ "JEB": {
+  "score": 2.01,
+  "confidence": 0.66
+ },
+ "JAD": {
+  "score": 2.06,
+  "confidence": 0.63
+ },
+ "LLVM MC": {
+  "score": 1.75,
+  "confidence": 0.57
+ },
+ "dnSpy": {
+  "score": 3.15,
+  "confidence": 0.61
+ },
+ "JD-GUI": {
+  "score": 2.85,
+  "confidence": 0.52
+ },
+ "ndisasm": {
+  "score": 1.85,
+  "confidence": 0.52
+ },
+ "Fernflower": {
+  "score": 1.84,
+  "confidence": 0.67
+ },
+ "dexdump": {
+  "score": 1.22,
+  "confidence": 0.73
+ },
+ "ildasm": {
+  "score": 1.93,
+  "confidence": 0.7
+ },
+ "pycdas": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "decompyle3": {
+  "score": 1.58,
+  "confidence": 0.52
+ },
+ "pycdc": {
+  "score": 1.14,
+  "confidence": 0.75
+ },
+ "JD-Core": {
+  "score": 1.41,
+  "confidence": 0.55
+ },
+ "Cutter": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "rellic": {
+  "score": 1.33,
+  "confidence": 0.72
+ },
+ "Reko": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "Reflector": {
+  "score": 2.77,
+  "confidence": 0.52
+ },
+ "dotPeek": {
+  "score": 2.51,
+  "confidence": 0.62
+ },
+ "decompyle6": {
+  "score": 1.16,
+  "confidence": 0.45
+ },
+ "Hopper": {
+  "score": 2.39,
+  "confidence": 0.51
+ },
+ "Boomerang": {
+  "score": 1.53,
+  "confidence": 0.59
+ },
+ "rizin": {
+  "score": 1.81,
+  "confidence": 0.68
+ },
+ "Snowman": {
+  "score": 0.98,
+  "confidence": 0.5
+ },
+ "r2ghidra": {
+  "score": 1.39,
+  "confidence": 0.6
+ },
+ "diStorm": {
+  "score": 1.83,
+  "confidence": 0.66
+ },
+ "udis86": {
+  "score": 2.05,
+  "confidence": 0.64
+ },
+ "Krakatau": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "Intel XED": {
+  "score": 1.44,
+  "confidence": 0.65
+ },
+ "Miasm": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "Androguard": {
+  "score": 1.34,
+  "confidence": 0.74
+ },
+ "monodis": {
+  "score": 1.03,
+  "confidence": 0.63
+ },
+ "uncompyle2": {
+  "score": 1.54,
+  "confidence": 0.66
+ },
+ "xdis": {
+  "score": 1.69,
+  "confidence": 0.46
+ },
+ "Recaf": {
+  "score": 1.46,
+  "confidence": 0.7
+ },
+ "JBytecodeViewer": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "WDasm": {
+  "score": 1.56,
+  "confidence": 0.61
+ },
+ "Sourcer": {
+  "score": 1.65,
+  "confidence": 0.53
+ },
+ "da65": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "DJ Java Decompiler": {
+  "score": 1.84,
+  "confidence": 0.49
+ },
+ "JODE": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "llvm-objdump": {
+  "score": 1.55,
+  "confidence": 0.6
+ },
+ "iced-x86": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "bddisasm": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "Vineflower": {
+  "score": 0.94,
+  "confidence": 0.68
+ },
+ "dissy": {
+  "score": 2.02,
+  "confidence": 0.36
+ }
+}

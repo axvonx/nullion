@@ -1,0 +1,102 @@
+{
+ "IVRS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AMD-Vi IOMMU table, named in scope In-list and sample; leak tier matches scope example"
+ },
+ "RAS2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ACPI RAS Feature Table with signature RAS2, listed in sample; obscure enough for heisenbug"
+ },
+ "ECDT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Embedded Controller Boot Resources table in scope platform/boot list; leak tier for systems people is plausible"
+ },
+ "AGDI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ACPI Generic Diagnostic Dump and Reset Interface table, listed in sample; deep-internals heisenbug fits"
+ },
+ "WAET": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows ACPI Emulated Devices table, in scope platform/boot list; heisenbug matches scope example"
+ },
+ "VIOT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Virtual I/O Translation table defined in ACPI spec; heisenbug fits specialist tier"
+ },
+ "RSDT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Root System Description Table, named in scope root-pointer sub-kind; off-by-one matches scope example"
+ },
+ "PPTT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Processor Properties Topology Table, in scope topology sub-kind; leak matches scope example"
+ },
+ "RGRT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Regulatory Graphics Resource Table defined in ACPI/ACPICA sources; heisenbug fits"
+ },
+ "XSDT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Extended System Description Table, root-pointer sub-kind in scope; off-by-one matches scope example"
+ },
+ "PDTT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Platform Debug Trigger Table defined in ACPI spec; heisenbug fits"
+ },
+ "HPET": {
+  "member": true,
+  "tier_ok": true,
+  "why": "High Precision Event Timer table, in scope timers sub-kind; npe matches scope example"
+ },
+ "NFIT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NVDIMM Firmware Interface Table defined in ACPI spec; leak fits storage/systems specialists"
+ },
+ "CPEP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Corrected Platform Error Polling table defined in ACPI spec; heisenbug fits"
+ },
+ "PBT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Platform Binary Table defined in ACPI spec; alias is an expansion of the same name; heisenbug fits"
+ },
+ "PHAT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Platform Health Assessment Table defined in ACPI spec; heisenbug fits"
+ },
+ "BERT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Boot Error Record Table, in scope error-reporting sub-kind; race matches scope example"
+ },
+ "PSDT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Persistent System Description Table defined in ACPI spec; race fits specialist tier"
+ },
+ "FPDT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Firmware Performance Data Table defined in ACPI spec; heisenbug fits"
+ },
+ "HMAT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Heterogeneous Memory Attribute Table defined in ACPI spec; race fits specialists"
+ }
+}

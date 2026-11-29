@@ -1,0 +1,78 @@
+{
+ "string-similarity-measure": [
+  {
+   "name": "Levenshtein distance",
+   "aliases": [
+    "Levenshtein"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Damerau-Levenshtein distance",
+   "aliases": [
+    "Damerau–Levenshtein distance",
+    "DamerauLevenshtein"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Hamming distance",
+   "aliases": [
+    "Hamming"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Indel distance",
+   "aliases": [
+    "Indel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jaro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Jaro-Winkler",
+   "aliases": [
+    "Jaro–Winkler distance",
+    "Jaro-Winkler distance"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LCSseq",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Overlap coefficient",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tversky index",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cosine similarity",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ratcliff/Obershelp",
+   "aliases": [
+    "Gestalt pattern matching"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Jaccard index",
+   "aliases": [],
+   "judge": "off-by-one"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+drafted scripts/bank/scopes/quantum-algorithm.md (LLM draft: the owner vetoes)
+
+== pipeline quantum-algorithm: scripts/bank/pipeline.py quantum-algorithm
+[quantum-algorithm] plan: running...
+[quantum-algorithm] plan: done in 39s
+[quantum-algorithm] harvest: running...
+[quantum-algorithm] harvest: done in 0s
+[quantum-algorithm] filter: running...
+  quantum-algorithm: batch-00.b: 15 kept
+  quantum-algorithm: batch-00.a: 16 kept
+[quantum-algorithm] filter: done in 44s
+[quantum-algorithm] compare: running...
+[quantum-algorithm] compare: done in 0s
+[quantum-algorithm] escalate: running...
+[quantum-algorithm] escalate: done in 17s
+[quantum-algorithm] merge: running...
+[quantum-algorithm] merge: done in 8s
+[quantum-algorithm] obvious: running...
+[quantum-algorithm] obvious: done in 24s
+[quantum-algorithm] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 14/57 real probe answers playable (25%); 0 Inbox-only, 43 added to the Inbox; misses: Deutsch's algorithm, Amplitude estimation, Shor's discrete logarithm algorithm, Quantum period finding, Iterative phase estimation, Quantum linear systems algorithm, Trotter-based simulation, Dürr–Høyer algorithm, Ambainis element distinctness algorithm, Childs–Goldstone spatial search, Magniez–Santha–Szegedy algorithm, Variational quantum factoring ... (design/recall/quantum-algorithm-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! quantum-algorithm: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox quantum-algorithm: scripts/bank/promote-inbox.py quantum-algorithm
+quantum-algorithm: 44 promoted
+44 Inbox lines promoted
+
+== pipeline quantum-algorithm (from recall): scripts/bank/pipeline.py quantum-algorithm --from recall
+[quantum-algorithm] plan: done (skipped)
+[quantum-algorithm] harvest: done (skipped)
+[quantum-algorithm] filter: done (skipped)
+[quantum-algorithm] compare: done (skipped)
+[quantum-algorithm] escalate: done (skipped)
+[quantum-algorithm] merge: done (skipped)
+[quantum-algorithm] obvious: done (skipped)
+[quantum-algorithm] recall: running...
+[quantum-algorithm] recall: done in 16s
+[quantum-algorithm] dupes: running...
+[quantum-algorithm] dupes: done in 0s
+[quantum-algorithm] links: running...
+
+PIPELINE FAILED: links: gemini failed after 3 attempts: gemini exited 1: [21:09:15] You've hit your 5-hour limit · resets 1:10am (America/Chicago) · out of usage credits (see logs/links.log)
+!! quantum-algorithm: Claude usage limit; waiting until 01:10 (+2 min) for the reset
+
+== pipeline quantum-algorithm (from recall): scripts/bank/pipeline.py quantum-algorithm --from recall
+[quantum-algorithm] plan: done (skipped)
+[quantum-algorithm] harvest: done (skipped)
+[quantum-algorithm] filter: done (skipped)
+[quantum-algorithm] compare: done (skipped)
+[quantum-algorithm] escalate: done (skipped)
+[quantum-algorithm] merge: done (skipped)
+[quantum-algorithm] obvious: done (skipped)
+[quantum-algorithm] recall: running...
+[quantum-algorithm] recall: done in 20s
+[quantum-algorithm] dupes: running...
+[quantum-algorithm] dupes: done in 0s
+[quantum-algorithm] links: running...
+[quantum-algorithm] links: done in 24s
+[quantum-algorithm] precision: running...
+[quantum-algorithm] precision: done in 27s
+[quantum-algorithm] report: running...
+[quantum-algorithm] report: done in 0s
+[quantum-algorithm] COMPLETE (still status: draft). Report: bank/reports/quantum-algorithm.md
+[quantum-algorithm] NEEDS A LOOK: link coverage: 20/60 answers have a verified link (33%); prompt link yes
+[quantum-algorithm] NEEDS A LOOK: scripts/bank/plans/quantum-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[quantum-algorithm] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Aharonov–Jones–Landau algorithm; Quantum counting, Amplitude amplification, Quantum walk search): the owner vets them
+[quantum-algorithm] NEEDS A LOOK: scripts/bank/obvious-draft/quantum-algorithm.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

@@ -1,0 +1,50 @@
+{
+ "dec-computer": [
+  {
+   "name": "PDP-1",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PDP-7",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PDP-11",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "VAX",
+   "aliases": [
+    "vax11"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Rainbow 100",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DECmate",
+   "aliases": [
+    "decmate2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MicroVAX II",
+   "aliases": [
+    "uvax2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Jensen",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

@@ -19,14 +19,95 @@ Your file tier and the scored tier differ by more than one (your file wins; wort
 
 In the bank file but not scored: aberth method, bairstow's method, bernoulli's method, bisection method, brent's method, broyden's method, durand–kerner method, false position method, fixed-point iteration, graeffe's method, halley's method, householder's method, illinois algorithm, inverse quadratic interpolation, itp method, jenkins–traub algorithm, laguerre's method, lehmer–schur algorithm, muller's method, newton's method, newton–krylov method, powell's dogleg method, ridders' method, secant method, sidi's generalized secant method, splitting circle method, steffensen's method, wilf's global bisection algorithm
 
+## numerical-root-finding-method
+_Name a numerical root-finding method_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 1 |
+| harvest | done | 11 |
+| filter | done | 36 |
+| compare | done | 0 |
+| escalate | done | 18 |
+| merge | done | 4 |
+| obvious | failed | 0 |
+| recall | pending |  |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## numerical-root-finding-method
+_Name a numerical root-finding method_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 1 |
+| harvest | done | 11 |
+| filter | done | 36 |
+| compare | done | 0 |
+| escalate | done | 18 |
+| merge | done | 4 |
+| obvious | failed | 0 |
+| recall | pending |  |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## numerical-root-finding-method
+_Name a numerical root-finding method_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 1 |
+| harvest | done | 11 |
+| filter | done | 36 |
+| compare | done | 0 |
+| escalate | done | 18 |
+| merge | done | 4 |
+| obvious | failed | 0 |
+| recall | pending |  |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
 ## Pipeline report
 
-Generated 2026-11-29 02:13 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+Generated 2026-11-29 07:38 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
-**INCOMPLETE RUN: stage merge failed: `npm run bank:index` exited 1: ns-Traub" already appears at bank/data-graphics-algorithms/numerical-root-finding-method.md:11
- ❯ enforce src/core/enforce.ts:3:20
-      1| /** Invariant check. A violation is a bug: throw loudly, never limp on…
-      2| export function enforce(cond: unknown, msg: stri**
+**INCOMPLETE RUN: stage obvious failed: expected a JSON list of 15 to 60 answer groups**
 
 ### Gates
 
@@ -48,7 +129,7 @@ Generated 2026-11-29 02:13 UTC by scripts/bank/pipeline.py. Status stays `draft`
 | Heisenbug | 7 | 7 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 3.
+Inbox (never accepted in play): 2.
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -75,8 +156,8 @@ Bit Flip:
 | filter | done | 36 |
 | compare | done | 0 |
 | escalate | done | 18 |
-| merge | failed | 1 |
-| obvious | pending |  |
+| merge | done | 4 |
+| obvious | failed | 0 |
 | recall | pending |  |
 | dupes | pending |  |
 | links | pending |  |

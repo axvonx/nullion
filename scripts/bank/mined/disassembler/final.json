@@ -1,0 +1,70 @@
+{
+ "disassembler": [
+  {
+   "name": "objdump",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ghidra",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IDA Pro",
+   "aliases": [
+    "IDA",
+    "Interactive Disassembler"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Binary Ninja",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "JEB",
+   "aliases": [
+    "JEB decompiler"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "radare2",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "JAD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Capstone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Zydis",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "LLVM MC",
+   "aliases": [
+    "llvm disassembler"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_context": {
+  "disassembler": [
+   "disassembler",
+   "decompiler"
+  ]
+ }
+}

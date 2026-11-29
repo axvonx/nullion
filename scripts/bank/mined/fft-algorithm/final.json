@@ -1,0 +1,60 @@
+{
+ "fft-algorithm": [
+  {
+   "name": "radix-2",
+   "aliases": [
+    "radix-2 FFT"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "split-radix",
+   "aliases": [
+    "split-radix FFT"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bluestein",
+   "aliases": [
+    "Bluestein's algorithm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Rader",
+   "aliases": [
+    "Rader's algorithm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Winograd",
+   "aliases": [
+    "Winograd Fourier transform algorithm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Stockham",
+   "aliases": [
+    "Stockham algorithm",
+    "Stockham autosort FFT"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Goertzel",
+   "aliases": [
+    "Goertzel algorithm"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_context": {
+  "fft-algorithm": [
+   "FFT",
+   "Fourier"
+  ]
+ }
+}

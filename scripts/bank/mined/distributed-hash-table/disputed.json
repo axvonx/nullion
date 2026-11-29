@@ -1,0 +1,86 @@
+[
+ {
+  "name": "RandomPartitioner",
+  "a": {
+   "name": "RandomPartitioner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RandomPartitioner (apache/cassandra/src/java/org/apache/cassandra/dht)",
+   "why": "Cassandra MD5 token-ring partitioner"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Murmur3Partitioner",
+  "a": {
+   "name": "Murmur3Partitioner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Murmur3Partitioner (apache/cassandra/src/java/org/apache/cassandra/dht)",
+   "why": "Cassandra default hash-ring partitioner"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chord",
+  "a": null,
+  "b": {
+   "name": "Chord",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Canonical ring-based DHT."
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pastry",
+  "a": null,
+  "b": {
+   "name": "Pastry",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Prefix-routing ring DHT."
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Viceroy",
+  "a": null,
+  "b": {
+   "name": "Viceroy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Butterfly-style hypercube overlay."
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kelips",
+  "a": null,
+  "b": {
+   "name": "Kelips",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Affinity-group gossip DHT."
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Symphony",
+  "a": null,
+  "b": {
+   "name": "Symphony",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Small-world ring overlay."
+  },
+  "batch": "batch-00.txt"
+ }
+]

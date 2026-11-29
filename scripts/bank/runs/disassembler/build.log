@@ -1,0 +1,50 @@
+drafted scripts/bank/scopes/disassembler.md (LLM draft: the owner vetoes)
+
+== pipeline disassembler: scripts/bank/pipeline.py disassembler
+[disassembler] plan: running...
+[disassembler] plan: done in 16s
+[disassembler] harvest: running...
+[disassembler] harvest: done in 2s
+[disassembler] filter: running...
+  disassembler: batch-00.b: 10 kept
+  disassembler: batch-00.a: 8 kept
+[disassembler] filter: done in 29s
+[disassembler] compare: running...
+[disassembler] compare: done in 0s
+[disassembler] escalate: running...
+[disassembler] escalate: done in 10s
+[disassembler] merge: running...
+[disassembler] merge: done in 6s
+[disassembler] obvious: running...
+[disassembler] obvious: done in 6s
+[disassembler] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 10/60 real probe answers playable (17%); 2 Inbox-only, 48 added to the Inbox; misses: Hopper, Boomerang, jadx, ILSpy, dnSpy, JD-GUI, Hex-Rays, uncompyle6, CFR, baksmali, ndisasm, rizin ... (design/recall/disassembler-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! disassembler: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox disassembler: scripts/bank/promote-inbox.py disassembler
+disassembler: 50 promoted
+50 Inbox lines promoted
+
+== pipeline disassembler (from recall): scripts/bank/pipeline.py disassembler --from recall
+[disassembler] plan: done (skipped)
+[disassembler] harvest: done (skipped)
+[disassembler] filter: done (skipped)
+[disassembler] compare: done (skipped)
+[disassembler] escalate: done (skipped)
+[disassembler] merge: done (skipped)
+[disassembler] obvious: done (skipped)
+[disassembler] recall: running...
+[disassembler] recall: done in 0s
+[disassembler] dupes: running...
+[disassembler] dupes: done in 0s
+[disassembler] links: running...
+[disassembler] links: done in 23s
+[disassembler] precision: running...
+[disassembler] precision: done in 15s
+[disassembler] report: running...
+[disassembler] report: done in 0s
+[disassembler] COMPLETE (still status: draft). Report: bank/reports/disassembler.md
+[disassembler] NEEDS A LOOK: scripts/bank/plans/disassembler.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[disassembler] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Zydis; radare2, Binary Ninja): the owner vets them
+[disassembler] NEEDS A LOOK: scripts/bank/obvious-draft/disassembler.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

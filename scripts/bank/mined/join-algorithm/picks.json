@@ -1,0 +1,17 @@
+{
+ "womm_candidates": [
+  "piecewise merge join",
+  "broadcast nested loop join",
+  "block nested-loop join",
+  "Grace hash join",
+  "symmetric hash join",
+  "Yannakakis algorithm"
+ ],
+ "bitflip_candidates": [
+  "IEJoin",
+  "shuffled hash join",
+  "piecewise merge join",
+  "Free Join",
+  "delim join"
+ ]
+}

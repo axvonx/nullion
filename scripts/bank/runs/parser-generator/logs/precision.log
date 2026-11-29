@@ -1,0 +1,20 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py parser-generator sample  [0s, exit 0]
+parser-generator: sampled 20 of 62 unconfirmed answers -> scripts/bank/mined/parser-generator/sample.json
+
+--- haiku call, 29s, exit 0, prompt 6169 chars, stdout 3889 chars
+ "PLY": {"member": true, "tier_ok": true, "why": "Python Lex-Yacc; it generates LALR tables from grammar functions, and it is a known tool among Python developers. Memory-leak tier fits. Batch line not checked."},
+  "Grammar-Kit": {"member": true, "tier_ok": true, "why": "IntelliJ plugin that generates parsers from BNF-style grammars; deep-internals tier fits. Batch line not checked."},
+  "Pegen": {"member": true, "tier_ok": true, "why": "CPython's PEG parser generator, used to build the Python parser; specialist tier fits. Batch line not checked."},
+  "pigeon": {"member": true, "tier_ok": true, "why": "Go PEG parser generator (mna/pigeon); obscure, deep tier fits. Batch line not checked."},
+  "Pest": {"member": true, "tier_ok": true, "why": "Rust PEG parser generator (pest.rs) via derive macro; specialist tier fits. Batch line not checked."},
+  "TWS": {"member": false, "tier_ok": false, "why": "Cannot confirm a parser generator by this name exists; be strict and reject when unsure. Batch line not checked."},
+  "Lemon": {"member": true, "tier_ok": true, "why": "SQLite's LALR parser generator; npe tier matches the scope's example. Aliases 'Lemon parser generator' and 'Lemon parser' are phrasings of the same name. Batch line not checked."},
+  "Scannerless Boolean Parser": {"member": false, "tier_ok": true, "why": "Names a parsing approach (scannerless parsing) more than a tool people call by this name; not confident it is a named generator kind. Batch line not checked."}
+}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py parser-generator score  [0s, exit 1]
+parser-generator: precision 80% (16/20), tier ok 15/20
+parser-generator: below 90%; fix the source plan or the filter before approving
+

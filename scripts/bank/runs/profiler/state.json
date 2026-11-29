@@ -1,0 +1,165 @@
+{
+ "id": "profiler",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T07:44:52+00:00",
+   "seconds": 25,
+   "finished": "2026-11-29T07:45:17+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T07:45:17+00:00",
+   "seconds": 18,
+   "finished": "2026-11-29T07:45:35+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T07:45:35+00:00",
+   "seconds": 43,
+   "finished": "2026-11-29T07:46:17+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T07:46:17+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:46:18+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T07:46:18+00:00",
+   "seconds": 23,
+   "finished": "2026-11-29T07:46:40+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-29T07:46:40+00:00",
+   "seconds": 6,
+   "finished": "2026-11-29T07:46:46+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-29T07:46:46+00:00",
+   "seconds": 14,
+   "finished": "2026-11-29T07:47:00+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-29T07:48:10+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:48:10+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-29T07:48:10+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:48:10+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-29T07:48:10+00:00",
+   "seconds": 23,
+   "finished": "2026-11-29T07:48:34+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-29T07:48:34+00:00",
+   "seconds": 16,
+   "finished": "2026-11-29T07:48:50+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-29T07:48:50+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:48:50+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 24, pass B kept 28 of 2325 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "8/8 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/profiler-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "41/78 answers have a verified link (53%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "19/20 sampled answers are members (95%), 17/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/profiler.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (AMD CodeAnalyst; LatencyTOP, offcputime, gperftools): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/profiler.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 3,
+  "lines": 2325,
+  "summary": "profiler: 2316 mined lines from 14 sources -> 3 batches in scripts/bank/mined/profiler"
+ },
+ "filter": [
+  "batch-00.a: 5 kept",
+  "batch-00.b: 7 kept",
+  "batch-01.a: 1 kept",
+  "batch-01.b: 1 kept",
+  "batch-02.a: 18 kept",
+  "batch-02.b: 20 kept"
+ ],
+ "compare": "profiler: 19 agreed, 10 disputed (34%) across 3 batches",
+ "escalate": "10 disputes -> 10 kept (3 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "AMD CodeAnalyst",
+  "womm": [
+   "LatencyTOP",
+   "offcputime",
+   "gperftools"
+  ]
+ },
+ "merge": "26 tiered answers, 7 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "profiler: 7 aliases, 3 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 60,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/profiler-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "41/78 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia disambiguation': 1, 'wikipedia missing': 2, 'http 404': 1}",
+  "22 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/profiler.md"
+}

@@ -1,0 +1,20 @@
+--- gemini via claude:claude-haiku-5-5 call, 60s, exit 0, prompt 4321 chars, stdout 1651 chars
+- `scripts/bank/mined/supercomputer-pre-2000/resolved-aliases.json` (`{}`, since no existing answers needed aliases)
+
+**Dropped:** Cray-3/SSS. It was a superscalar project that was never built. The company failed in 1995, so it fails the "built before 2000" rule.
+
+**Low confidence (Inbox):**
+- **Cray-4:** unsure whether a unit was built before the company failed. If it wasn't, it's the Cray-3/SSS case and should be dropped too.
+- **NEC SX-6:** unsure of the first-delivery date against the pre-2000 rule.
+- **MasPar:** a company name the literature uses for its MP-1/MP-2 machines. A person should decide whether it counts or should become "MasPar MP-1".
+
+**Kept with a tier:** Cydra-5, Elbrus, iWarp, WARP, Edinburgh Concurrent Supercomputer, NEC SX, HITAC S-3000, Galaxy, Heterogeneous Element Processor (alias HEP), TI Advanced Scientific Computer, Elbrus-3, S-1. Each was checked against its evidence line in `batch-00.txt`.
+
+Points for the owner:
+- **Overlaps:** "Elbrus" and "Elbrus-3", and "NEC SX" and "NEC SX-6", may be one answer each. I kept both so you can merge them.
+- **Galaxy:** later Galaxy models are post-2000. The pre-2000 scope rests on the early models.
+- **WARP:** a bare "warp" is a common word, and it also means a GPU term. Watch it when playtesting.
+
+I couldn't run the `python3 -I -c "import json..."` validation because Bash is disabled in this session. I checked the JSON by reading it, and it looks valid. Please run that check before the pipeline reads the files.
+
+

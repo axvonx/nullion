@@ -1,0 +1,71 @@
+{
+ "time-series-database": [
+  {
+   "name": "InfluxDB",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "InfluxDB",
+   "why": "standalone time-series engine, widely known"
+  },
+  {
+   "name": "Prometheus",
+   "aliases": [
+    "Prometheus (software)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Prometheus (software)",
+   "why": "monitoring stack with its own TSDB store, widely known"
+  },
+  {
+   "name": "TimescaleDB",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TimescaleDB",
+   "why": "PostgreSQL extension for time-series data"
+  },
+  {
+   "name": "RRDtool",
+   "aliases": [
+    "rrdtool"
+   ],
+   "judge": "off-by-one",
+   "evidence": "RRDtool",
+   "why": "round-robin fixed-size store, classic and long-established"
+  },
+  {
+   "name": "Graphite",
+   "aliases": [
+    "Graphite (software)"
+   ],
+   "judge": "npe",
+   "evidence": "Graphite (software)",
+   "why": "project name for a stack whose store is Whisper"
+  },
+  {
+   "name": "QuestDB",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "QuestDB",
+   "why": "standalone time-series engine"
+  },
+  {
+   "name": "FAME",
+   "aliases": [
+    "FAME (database)"
+   ],
+   "judge": "race",
+   "evidence": "FAME (database)",
+   "why": "historical time-series DBMS, known mainly to econometrics specialists"
+  }
+ ],
+ "womm_candidates": [
+  "Graphite",
+  "RRDtool",
+  "TimescaleDB"
+ ],
+ "bitflip_candidates": [
+  "FAME",
+  "QuestDB",
+  "Graphite"
+ ]
+}

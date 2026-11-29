@@ -1,0 +1,13 @@
+{
+ "id": "proof-system",
+ "stages": {
+  "plan": {
+   "status": "failed",
+   "started": "2026-11-29T07:53:06+00:00",
+   "seconds": 60,
+   "error": "gemini failed after 4 attempts: ValueError: listing {'repo': 'coq/coq', 'path': 'theories', 'type': 'dir'} has only 2 entries: not a useful source"
+  }
+ },
+ "gates": {},
+ "warnings": []
+}

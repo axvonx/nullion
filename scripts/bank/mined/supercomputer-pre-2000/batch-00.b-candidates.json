@@ -1,0 +1,406 @@
+{
+ "supercomputer-pre-2000": [
+  {
+   "name": "Cray-1",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Cray-1 (Wikipedia Category:Supercomputers); Inbox",
+   "why": "canonical vector supercomputer"
+  },
+  {
+   "name": "CDC 6600",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "CDC 6600 (Category:Supercomputers); Inbox",
+   "why": "classic early high-speed machine"
+  },
+  {
+   "name": "Connection Machine",
+   "aliases": [
+    "Connection Machine CM-2"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Connection Machine (Category:Supercomputers); Inbox CM-2",
+   "why": "named in scope examples"
+  },
+  {
+   "name": "CDC 7600",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CDC 7600 (Category:Supercomputers)",
+   "why": "named in scope sub-kinds"
+  },
+  {
+   "name": "CDC STAR-100",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CDC STAR-100 (Category:Supercomputers)",
+   "why": "early vector machine, specialist knowledge"
+  },
+  {
+   "name": "ILLIAC IV",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ILLIAC IV (Category:Supercomputers); Inbox",
+   "why": "famous early parallel machine"
+  },
+  {
+   "name": "Goodyear MPP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Goodyear MPP (Category:Massively parallel computers)",
+   "why": "obscure SIMD machine, deep internals"
+  },
+  {
+   "name": "Burroughs Scientific Processor",
+   "aliases": [
+    "Burroughs BSP"
+   ],
+   "judge": "race",
+   "evidence": "Burroughs Scientific Processor (Category:Supercomputing); Inbox BSP",
+   "why": "named vector machine, specialists know it"
+  },
+  {
+   "name": "Cray X-MP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cray X-MP (Category:Supercomputers)",
+   "why": "named in scope examples"
+  },
+  {
+   "name": "Cray Y-MP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cray Y-MP (Category:Supercomputers)",
+   "why": "well-known Cray model"
+  },
+  {
+   "name": "Cray-2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cray-2 (Category:Supercomputers)",
+   "why": "named in scope examples"
+  },
+  {
+   "name": "Cray-3",
+   "aliases": [
+    "Cray-3/SSS"
+   ],
+   "judge": "race",
+   "evidence": "Cray-3, Cray-3/SSS (Category:Supercomputers)",
+   "why": "GaAs Cray project, specialists"
+  },
+  {
+   "name": "Cray C90",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cray C90 (Category:Supercomputers)",
+   "why": "named Cray vector model"
+  },
+  {
+   "name": "Cray J90",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cray J90 (Category:Supercomputers)",
+   "why": "low-cost Cray vector model"
+  },
+  {
+   "name": "Cray T90",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cray T90 (Category:Supercomputers)",
+   "why": "named Cray vector model"
+  },
+  {
+   "name": "Cray SV1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cray SV1 (Category:Supercomputers)",
+   "why": "named Cray model, 1998"
+  },
+  {
+   "name": "Cray T3D",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cray T3D (Category:Supercomputers)",
+   "why": "named in scope examples"
+  },
+  {
+   "name": "Cray T3E",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cray T3E (Category:Supercomputers)",
+   "why": "named in scope examples"
+  },
+  {
+   "name": "Tera MTA",
+   "aliases": [
+    "Cray MTA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cray MTA (Category:Supercomputers)",
+   "why": "multithreaded research machine, deep internals"
+  },
+  {
+   "name": "NEC SX-6",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NEC SX-6 (Category:Supercomputers)",
+   "why": "named NEC vector model, 1998"
+  },
+  {
+   "name": "Fujitsu VP",
+   "aliases": [
+    "Fujitsu VP-200",
+    "Fujitsu VP2000"
+   ],
+   "judge": "race",
+   "evidence": "Fujitsu VP, VP2000 (Category:Supercomputers); Inbox VP-200",
+   "why": "Japanese vector series, specialists"
+  },
+  {
+   "name": "Numerical Wind Tunnel",
+   "aliases": [
+    "Fujitsu Numerical Wind Tunnel"
+   ],
+   "judge": "npe",
+   "evidence": "Numerical Wind Tunnel (Category:Fujitsu supercomputers)",
+   "why": "named in scope examples"
+  },
+  {
+   "name": "Intel Paragon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Intel Paragon (Category:Massively parallel computers)",
+   "why": "named in scope examples"
+  },
+  {
+   "name": "Intel iPSC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Intel iPSC (Category:Supercomputing)",
+   "why": "early hypercube family"
+  },
+  {
+   "name": "nCUBE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NCUBE (Category:Massively parallel computers)",
+   "why": "named hypercube machine"
+  },
+  {
+   "name": "BBN Butterfly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BBN Butterfly (Category:Massively parallel computers)",
+   "why": "named shared-memory MPP"
+  },
+  {
+   "name": "MasPar",
+   "aliases": [
+    "MasPar MP-1"
+   ],
+   "judge": "race",
+   "evidence": "MasPar (Category:Massively parallel computers)",
+   "why": "named in scope examples"
+  },
+  {
+   "name": "Parallel Element Processing Ensemble",
+   "aliases": [
+    "PEPE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Parallel Element Processing Ensemble (Category:Massively parallel)",
+   "why": "obscure Burroughs array machine"
+  },
+  {
+   "name": "Finite Element Machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Finite element machine (Category:Massively parallel computers)",
+   "why": "NASA research array machine"
+  },
+  {
+   "name": "ICL Distributed Array Processor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ICL Distributed Array Processor (Category:Massively parallel)",
+   "why": "named British array machine"
+  },
+  {
+   "name": "SUPRENUM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SUPRENUM (Category:Massively parallel computers)",
+   "why": "German research MIMD machine"
+  },
+  {
+   "name": "Ultracomputer",
+   "aliases": [
+    "NYU Ultracomputer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ultracomputer (Category:Supercomputing)",
+   "why": "NYU research prototype"
+  },
+  {
+   "name": "J-Machine",
+   "aliases": [
+    "J–Machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "J–Machine (Category:Massively parallel computers)",
+   "why": "MIT concurrent research prototype"
+  },
+  {
+   "name": "ETA10",
+   "aliases": [
+    "ETA-10"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ETA10 (Category:Supercomputing)",
+   "why": "named in scope examples"
+  },
+  {
+   "name": "Teramac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Teramac (Category:Massively parallel computers)",
+   "why": "HP reconfigurable research computer"
+  },
+  {
+   "name": "Evans & Sutherland ES-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Evans & Sutherland ES-1 (Category:Massively parallel)",
+   "why": "obscure graphics-parallel machine"
+  },
+  {
+   "name": "Elbrus-3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Elbrus (computer) (Category:Supercomputing)",
+   "why": "named in scope examples"
+  },
+  {
+   "name": "BESM-6",
+   "aliases": [
+    "BESM"
+   ],
+   "judge": "race",
+   "evidence": "BESM-6 (Category:Supercomputers)",
+   "why": "Soviet supercomputer, specialists"
+  },
+  {
+   "name": "Anupam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anupam (supercomputer) (Category:Supercomputers)",
+   "why": "Indian parallel machine, deep cut"
+  },
+  {
+   "name": "PARAM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PARAM (Category:Supercomputing)",
+   "why": "Indian supercomputer series"
+  },
+  {
+   "name": "PS-2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PS-2000 (Category:Supercomputing)",
+   "why": "obscure Chinese-era machine"
+  },
+  {
+   "name": "HITAC S-810",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HITAC S-810 (Category:Supercomputers)",
+   "why": "Hitachi vector machine, deep cut"
+  },
+  {
+   "name": "HITAC S-820",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HITAC S-820 (Category:Supercomputers)",
+   "why": "Hitachi vector machine, deep cut"
+  },
+  {
+   "name": "APE100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "APE100 (Category:Massively parallel computers)",
+   "why": "Italian lattice-physics machine"
+  },
+  {
+   "name": "QCDPAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QCDPAX (Category:Supercomputing)",
+   "why": "Tsukuba lattice-QCD machine"
+  },
+  {
+   "name": "UNIVAC LARC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UNIVAC LARC (Category:Supercomputers)",
+   "why": "1960 Livermore research machine"
+  },
+  {
+   "name": "S-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "S-1 (supercomputer) (Category:Supercomputing)",
+   "why": "Livermore S-1 project, deep cut"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "ILLIAC IV",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ILLIAC IV (Category:Supercomputers)",
+   "why": "feels obscure, widely known"
+  },
+  {
+   "name": "Goodyear MPP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Goodyear MPP (Category:Massively parallel computers)",
+   "why": "sounds rare, reached for often"
+  },
+  {
+   "name": "Teramac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Teramac (Category:Massively parallel computers)",
+   "why": "sounds deep, a clever-feeling pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Parallel Element Processing Ensemble",
+   "aliases": [
+    "PEPE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Parallel Element Processing Ensemble (Category:Massively parallel)",
+   "why": "delightful acronym, obscure machine"
+  },
+  {
+   "name": "Elbrus-3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Elbrus (computer) (Category:Supercomputing)",
+   "why": "Soviet design, rarely named"
+  },
+  {
+   "name": "Finite Element Machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Finite element machine (Category:Massively parallel computers)",
+   "why": "plain-name NASA machine, deep cut"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py fuzzer sample  [0s, exit 0]
+fuzzer: sampled 20 of 73 unconfirmed answers -> scripts/bank/mined/fuzzer/sample.json
+
+--- haiku call, 17s, exit 0, prompt 6206 chars, stdout 2833 chars
+hy": "Real learning-based performance fuzzing research system; deep-internals tier fits."}, "Atheris": {"member": true, "tier_ok": true, "why": "Real coverage-guided Python fuzzer from Google; race condition is a plausible specialist tier."}, "EcoFuzz": {"member": true, "tier_ok": true, "why": "Real adaptive seed-scheduling fuzzer (USENIX Security 2020); deep-internals tier fits."}, "Manul": {"member": true, "tier_ok": true, "why": "Real Python network-protocol fuzzing framework; heisenbug is a plausible tier for a niche tool."}, "WingFuzz": {"member": false, "tier_ok": true, "why": "Not confident this fuzzer exists under this name; strictness says false."}, "FirmAFL": {"member": true, "tier_ok": true, "why": "Real embedded-firmware fuzzer (ASE 2018); deep-internals tier fits."}, "Gramatron": {"member": true, "tier_ok": true, "why": "Real grammar-automaton fuzzer (USENIX Security 2021); heisenbug fits."}, "honggfuzz": {"member": true, "tier_ok": true, "why": "Real, widely used coverage-guided fuzzer; off-by-one matches the scope's example."}, "SPIKE": {"member": true, "tier_ok": false, "why": "Real protocol fuzzer framework (Dave Aitel), well known to security people; race condition is too deep a tier for it."}, "Kitty": {"member": true, "tier_ok": true, "why": "Real Python fuzzing framework (cisco-sas/kitty); a niche tool fits heisenbug."}, "kAFL": {"member": true, "tier_ok": true, "why": "Real hardware-assisted kernel fuzzer (Schumilo et al.); specialist race tier fits."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py fuzzer score  [0s, exit 1]
+fuzzer: precision 80% (16/20), tier ok 15/20
+fuzzer: below 90%; fix the source plan or the filter before approving
+

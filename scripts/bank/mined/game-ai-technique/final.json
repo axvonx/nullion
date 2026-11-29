@@ -8,50 +8,36 @@
    "judge": "npe"
   },
   {
-   "name": "finite state machine",
-   "aliases": [
-    "FSM"
-   ],
-   "judge": "off-by-one"
+   "name": "Rete",
+   "aliases": [],
+   "judge": "race"
   },
   {
-   "name": "behavior tree",
-   "aliases": [
-    "behaviour tree"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "utility AI",
+   "name": "blackboard architecture",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "goal-oriented action planning",
-   "aliases": [
-    "GOAP"
-   ],
-   "judge": "npe"
+   "name": "potential fields",
+   "aliases": [],
+   "judge": "race"
   },
   {
-   "name": "hierarchical task network",
+   "name": "neuroevolution",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "counterfactual regret minimisation",
    "aliases": [
-    "HTN",
-    "HTN planning"
+    "CFR"
    ],
    "judge": "race"
   },
   {
-   "name": "flocking",
+   "name": "Recast/Detour",
    "aliases": [
-    "boids"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Monte Carlo tree search",
-   "aliases": [
-    "MCTS"
+    "Detour"
    ],
    "judge": "npe"
   }

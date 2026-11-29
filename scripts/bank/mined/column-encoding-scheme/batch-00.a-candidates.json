@@ -1,0 +1,28 @@
+{
+  "column-encoding-scheme": [
+    {"name": "dictionary encoding", "aliases": ["dictionary compression"], "judge": "off-by-one", "evidence": "dictionary_compression (duckdb/duckdb/src/storage/compression, file names)", "why": "distinct values in a table plus a small code per row; a scope sub-kind"},
+    {"name": "run-length encoding", "aliases": ["RLE"], "judge": "off-by-one", "evidence": "rle (duckdb/duckdb/src/storage/compression, file names)", "why": "runs of equal values stored as (value, count) pairs"},
+    {"name": "delta encoding", "aliases": [], "judge": "off-by-one", "evidence": "CompressionCodecDelta (ClickHouse/ClickHouse/src/Compression, file names); codec class for the named delta kind", "why": "each value stored as the difference from its predecessor"},
+    {"name": "bit packing", "aliases": [], "judge": "off-by-one", "evidence": "bitpacking (duckdb/duckdb/src/storage/compression, file names)", "why": "fixed-width bit layouts for integer columns; a scope sub-kind"},
+    {"name": "FFOR", "aliases": ["fused frame of reference"], "judge": "race", "evidence": "FFOR (ClickHouse/ClickHouse/src/Compression, file names)", "why": "fused frame-of-reference layout from the FastLanes line of work, a named kind"},
+    {"name": "patched frame of reference", "aliases": ["PFOR"], "judge": "leak", "evidence": "PFor (ClickHouse/ClickHouse/src/Compression, file names)", "why": "frame of reference with exceptions patched in, PFOR from Zukowski et al."},
+    {"name": "FSST", "aliases": ["Fast Static Symbol Table"], "judge": "leak", "evidence": "fsst (duckdb/duckdb/src/storage/compression, file names)", "why": "symbol-table string encoding, a scope sub-kind"},
+    {"name": "Gorilla", "aliases": [], "judge": "npe", "evidence": "CompressionCodecGorilla (ClickHouse/ClickHouse/src/Compression, file names)", "why": "XOR-based floating-point encoding from Facebook's 2015 VLDB paper"},
+    {"name": "double delta encoding", "aliases": [], "judge": "leak", "evidence": "CompressionCodecDoubleDelta (ClickHouse/ClickHouse/src/Compression, file names)", "why": "delta of deltas, a named ClickHouse codec kind distinct from plain delta"},
+    {"name": "T64", "aliases": [], "judge": "heisenbug", "evidence": "CompressionCodecT64 (ClickHouse/ClickHouse/src/Compression, file names)", "why": "ClickHouse's named 64-value bit-packing transform"},
+    {"name": "FPC", "aliases": [], "judge": "heisenbug", "evidence": "CompressionCodecFPC (ClickHouse/ClickHouse/src/Compression, file names)", "why": "named floating-point predictor compression scheme"},
+    {"name": "ALP", "aliases": [], "judge": "race", "evidence": "CompressionCodecALP (ClickHouse/ClickHouse/src/Compression, file names); alprd (duckdb/duckdb/src/storage/compression, file names)", "why": "adaptive lossless floating-point encoding, a scope example"},
+    {"name": "Pco", "aliases": [], "judge": "race", "evidence": "CompressionCodecPco (ClickHouse/ClickHouse/src/Compression, file names)", "why": "named numeric column encoding, a scope example"},
+    {"name": "Patas", "aliases": [], "judge": "heisenbug", "evidence": "patas (duckdb/duckdb/src/storage/compression, file names)", "why": "DuckDB's named floating-point encoding"}
+  ],
+  "womm_candidates": [
+    {"name": "FSST", "aliases": ["Fast Static Symbol Table"], "judge": "leak", "evidence": "fsst (duckdb/duckdb/src/storage/compression, file names)", "why": "the fashionable string encoding that database people reach for to sound clever"},
+    {"name": "Gorilla", "aliases": [], "judge": "npe", "evidence": "CompressionCodecGorilla (ClickHouse/ClickHouse/src/Compression, file names)", "why": "the time-series encoding everyone name-checks as an insider pick"},
+    {"name": "ALP", "aliases": [], "judge": "race", "evidence": "CompressionCodecALP (ClickHouse/ClickHouse/src/Compression, file names); alprd (duckdb/duckdb/src/storage/compression, file names)", "why": "the recent floating-point scheme that sounds like a deep cut"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Patas", "aliases": [], "judge": "heisenbug", "evidence": "patas (duckdb/duckdb/src/storage/compression, file names)", "why": "an obscure DuckDB float encoding most players have never heard of"},
+    {"name": "FPC", "aliases": [], "judge": "heisenbug", "evidence": "CompressionCodecFPC (ClickHouse/ClickHouse/src/Compression, file names)", "why": "a floating-point compressor from ClickHouse's codec list, delightfully deep"},
+    {"name": "T64", "aliases": [], "judge": "heisenbug", "evidence": "CompressionCodecT64 (ClickHouse/ClickHouse/src/Compression, file names)", "why": "a 64-bit transpose trick with a memorable name"}
+  ]
+}

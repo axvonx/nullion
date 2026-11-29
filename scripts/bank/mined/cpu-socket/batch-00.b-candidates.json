@@ -1,0 +1,548 @@
+{
+ "cpu-socket": [
+  {
+   "name": "LGA 775",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia CPU sockets: LGA 775",
+   "why": "Mainstream Intel desktop socket"
+  },
+  {
+   "name": "LGA 1150",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia CPU sockets: LGA 1150",
+   "why": "Intel Haswell desktop socket"
+  },
+  {
+   "name": "LGA 1151",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia CPU sockets: LGA 1151",
+   "why": "Common Intel desktop socket"
+  },
+  {
+   "name": "LGA 1155",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia CPU sockets: LGA 1155",
+   "why": "Sandy Bridge desktop socket"
+  },
+  {
+   "name": "LGA 1156",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia CPU sockets: LGA 1156",
+   "why": "Lynnfield-era Intel desktop socket"
+  },
+  {
+   "name": "LGA 1200",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia CPU sockets: LGA 1200",
+   "why": "Intel desktop socket, Inbox suggestion"
+  },
+  {
+   "name": "LGA 1248",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: LGA 1248",
+   "why": "Obscure Intel socket"
+  },
+  {
+   "name": "LGA 1356",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia CPU sockets: LGA 1356",
+   "why": "Intel server socket"
+  },
+  {
+   "name": "LGA 1366",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: LGA 1366",
+   "why": "Intel Nehalem HEDT, scope example"
+  },
+  {
+   "name": "LGA 1567",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia CPU sockets: LGA 1567",
+   "why": "Intel server socket"
+  },
+  {
+   "name": "LGA 1700",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia CPU sockets: LGA 1700",
+   "why": "Current Intel desktop, Inbox suggestion"
+  },
+  {
+   "name": "LGA 1851",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia CPU sockets: LGA 1851",
+   "why": "Recent Intel desktop socket"
+  },
+  {
+   "name": "LGA 1954",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: LGA 1954",
+   "why": "Obscure Intel socket"
+  },
+  {
+   "name": "LGA 2011",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia CPU sockets: LGA 2011",
+   "why": "Intel HEDT socket"
+  },
+  {
+   "name": "LGA 2066",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia CPU sockets: LGA 2066",
+   "why": "Intel Skylake-X HEDT socket"
+  },
+  {
+   "name": "LGA 3647",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia CPU sockets: LGA 3647",
+   "why": "Intel Xeon Scalable socket"
+  },
+  {
+   "name": "LGA 4189",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: LGA 4189",
+   "why": "Obscure Intel server socket"
+  },
+  {
+   "name": "LGA 4677",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia CPU sockets: LGA 4677",
+   "why": "Intel Sapphire Rapids server socket"
+  },
+  {
+   "name": "LGA 4710",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: LGA 4710",
+   "why": "Obscure Intel server socket"
+  },
+  {
+   "name": "LGA 7529",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: LGA 7529",
+   "why": "Obscure Intel server socket"
+  },
+  {
+   "name": "LGA 771",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia CPU sockets: LGA 771",
+   "why": "Intel Socket J platform"
+  },
+  {
+   "name": "Socket 1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket 1",
+   "why": "Early Intel socket"
+  },
+  {
+   "name": "Socket 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket 2",
+   "why": "Early Intel socket"
+  },
+  {
+   "name": "Socket 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket 3",
+   "why": "Early Intel socket"
+  },
+  {
+   "name": "Socket 4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket 4",
+   "why": "Early x86 socket"
+  },
+  {
+   "name": "Socket 5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket 5",
+   "why": "Early x86 socket"
+  },
+  {
+   "name": "Socket 6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket 6",
+   "why": "Early x86 socket"
+  },
+  {
+   "name": "Socket 7",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia CPU sockets: Socket 7",
+   "why": "Classic Pentium socket, scope example"
+  },
+  {
+   "name": "Socket 8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket 8",
+   "why": "Early Intel socket"
+  },
+  {
+   "name": "Socket 370",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia CPU sockets: Socket 370",
+   "why": "Pentium III socket, Inbox suggestion"
+  },
+  {
+   "name": "Socket 423",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia CPU sockets: Socket 423",
+   "why": "Early Pentium 4 socket, Inbox suggestion"
+  },
+  {
+   "name": "Socket 478",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia CPU sockets: Socket 478",
+   "why": "Pentium 4 socket"
+  },
+  {
+   "name": "Socket 479",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket 479",
+   "why": "Intel mobile socket"
+  },
+  {
+   "name": "Socket 495",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket 495",
+   "why": "Mobile socket"
+  },
+  {
+   "name": "Socket 603",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia CPU sockets: Socket 603",
+   "why": "Intel Xeon socket, scope example"
+  },
+  {
+   "name": "Socket 604",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket 604",
+   "why": "Intel Xeon socket, scope example"
+  },
+  {
+   "name": "Socket 754",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia AMD sockets: Socket 754",
+   "why": "AMD Athlon 64 socket"
+  },
+  {
+   "name": "Socket 939",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia AMD sockets: Socket 939",
+   "why": "AMD Athlon 64 socket"
+  },
+  {
+   "name": "Socket 940",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia AMD sockets: Socket 940",
+   "why": "AMD Opteron socket, scope example"
+  },
+  {
+   "name": "Socket 563",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia AMD sockets: Socket 563",
+   "why": "Obscure AMD mobile socket"
+  },
+  {
+   "name": "Socket A",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia AMD sockets: Socket A",
+   "why": "Athlon socket, scope example"
+  },
+  {
+   "name": "Socket AM1",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia AMD sockets: Socket AM1",
+   "why": "AMD low-power socket"
+  },
+  {
+   "name": "Socket AM2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia AMD sockets: Socket AM2",
+   "why": "AMD desktop socket"
+  },
+  {
+   "name": "Socket AM2+",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia AMD sockets: Socket AM2+",
+   "why": "AMD desktop socket, scope example"
+  },
+  {
+   "name": "Socket AM3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia AMD sockets: Socket AM3",
+   "why": "AMD desktop socket"
+  },
+  {
+   "name": "Socket AM3+",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia AMD sockets: Socket AM3+",
+   "why": "AMD desktop socket"
+  },
+  {
+   "name": "Socket AM4",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia AMD sockets: Socket AM4",
+   "why": "Widely known AMD socket, Inbox suggestion"
+  },
+  {
+   "name": "Socket AM5",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia AMD sockets: Socket AM5",
+   "why": "Current AMD desktop socket"
+  },
+  {
+   "name": "Socket FM1",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia AMD sockets: Socket FM1",
+   "why": "AMD APU socket"
+  },
+  {
+   "name": "Socket FM2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia AMD sockets: Socket FM2",
+   "why": "AMD APU socket"
+  },
+  {
+   "name": "Socket FM2+",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia AMD sockets: Socket FM2+",
+   "why": "AMD APU socket"
+  },
+  {
+   "name": "Socket FS1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia AMD sockets: Socket FS1",
+   "why": "Obscure AMD mobile socket"
+  },
+  {
+   "name": "Socket FT1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia AMD sockets: Socket FT1",
+   "why": "Obscure AMD mobile socket"
+  },
+  {
+   "name": "Socket FT3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia AMD sockets: Socket FT3",
+   "why": "Obscure AMD mobile socket"
+  },
+  {
+   "name": "Socket FP2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia AMD sockets: Socket FP2",
+   "why": "Obscure AMD mobile socket"
+  },
+  {
+   "name": "Socket FP3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia AMD sockets: Socket FP3",
+   "why": "Obscure AMD mobile socket"
+  },
+  {
+   "name": "Socket F",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia AMD server sockets: Socket F",
+   "why": "AMD Opteron socket, scope example"
+  },
+  {
+   "name": "Socket F+",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia AMD server sockets: Socket F+",
+   "why": "AMD server socket"
+  },
+  {
+   "name": "Socket G34",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia AMD server sockets: Socket G34",
+   "why": "AMD Opteron socket, scope example"
+  },
+  {
+   "name": "Socket C32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia AMD server sockets: Socket C32",
+   "why": "AMD server socket, scope example"
+  },
+  {
+   "name": "Socket SP3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia AMD server sockets: Socket SP3",
+   "why": "AMD EPYC socket"
+  },
+  {
+   "name": "Socket SP5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia AMD server sockets: Socket SP5",
+   "why": "AMD EPYC socket"
+  },
+  {
+   "name": "Socket SP6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia AMD server sockets: Socket SP6",
+   "why": "AMD EPYC socket"
+  },
+  {
+   "name": "Socket TR4",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia CPU sockets: Socket TR4",
+   "why": "AMD Threadripper socket, scope example"
+  },
+  {
+   "name": "Socket sTR5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia CPU sockets: Socket sTR5",
+   "why": "AMD Threadripper socket"
+  },
+  {
+   "name": "Socket sTRX4",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia CPU sockets: Socket sTRX4",
+   "why": "AMD Threadripper socket, Inbox suggestion"
+  },
+  {
+   "name": "Socket sWRX8",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia CPU sockets: Socket sWRX8",
+   "why": "AMD workstation socket, scope example"
+  },
+  {
+   "name": "Super Socket 7",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia CPU sockets: Super Socket 7",
+   "why": "Named Socket 7 variant"
+  },
+  {
+   "name": "Socket M",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket M",
+   "why": "Intel mobile socket"
+  },
+  {
+   "name": "Socket P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket P",
+   "why": "Intel mobile socket"
+  },
+  {
+   "name": "Socket G1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket G1",
+   "why": "Mobile socket, scope listed"
+  },
+  {
+   "name": "Socket G2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Socket G2",
+   "why": "Mobile socket"
+  },
+  {
+   "name": "Socket G3",
+   "aliases": [
+    "Intel Socket G3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: Intel Socket G3",
+   "why": "Intel mobile socket"
+  },
+  {
+   "name": "AMD Socket G3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia AMD sockets: AMD Socket G3",
+   "why": "Distinct AMD mobile socket"
+  },
+  {
+   "name": "PAC418",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: PAC418",
+   "why": "Obscure Intel socket"
+  },
+  {
+   "name": "PAC611",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia CPU sockets: PAC611",
+   "why": "Obscure Intel socket"
+  }
+ ],
+ "womm_candidates": [
+  "Socket 423",
+  "Socket 603",
+  "Socket 479"
+ ],
+ "bitflip_candidates": [
+  "PAC418",
+  "Socket 563",
+  "Socket FS1"
+ ]
+}

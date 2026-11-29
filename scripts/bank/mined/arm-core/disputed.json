@@ -1,0 +1,228 @@
+[
+ {
+  "name": "Cortex-A710",
+  "a": {
+   "name": "Cortex-A710",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cortex_a710 (ATF aarch64 file name)",
+   "why": "specialist name in TF-A sources"
+  },
+  "b": {
+   "name": "Cortex-A710",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cortex_a710 (ATF cpus)",
+   "why": "Big core of a DynamIQ generation"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cortex-A320",
+  "a": {
+   "name": "Cortex-A320",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cortex_a320 (ATF aarch64 file name)",
+   "why": "recent little core, deep internals"
+  },
+  "b": {
+   "name": "Cortex-A320",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cortex_a320 (ATF cpus)",
+   "why": "Recent little-core design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cortex-M35P",
+  "a": {
+   "name": "Cortex-M35P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "core_cm35p (CMSIS Core/Include file name)",
+   "why": "niche secure microcontroller core"
+  },
+  "b": {
+   "name": "Cortex-M35P",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "core_cm35p (CMSIS Core/Include)",
+   "why": "Secure M-class core variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SC000",
+  "a": {
+   "name": "SC000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "core_sc000 (CMSIS Core/Include file name)",
+   "why": "Arm SecurCore, deep internals"
+  },
+  "b": {
+   "name": "SC000",
+   "aliases": [
+    "SecurCore SC000"
+   ],
+   "judge": "leak",
+   "evidence": "core_sc000 (CMSIS Core/Include)",
+   "why": "SecurCore secure microcontroller core"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SC300",
+  "a": {
+   "name": "SC300",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "core_sc300 (CMSIS Core/Include file name)",
+   "why": "Arm SecurCore, deep internals"
+  },
+  "b": {
+   "name": "SC300",
+   "aliases": [
+    "SecurCore SC300"
+   ],
+   "judge": "leak",
+   "evidence": "core_sc300 (CMSIS Core/Include)",
+   "why": "SecurCore secure microcontroller core"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cortex-A5",
+  "a": null,
+  "b": {
+   "name": "Cortex-A5",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Small application core, named in scope"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cortex-A9",
+  "a": null,
+  "b": {
+   "name": "Cortex-A9",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Early multicore application core"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cortex-R4",
+  "a": null,
+  "b": {
+   "name": "Cortex-R4",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Classic real-time core"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cortex-R5",
+  "a": null,
+  "b": {
+   "name": "Cortex-R5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Real-time core for safety controllers"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cortex-R52",
+  "a": null,
+  "b": {
+   "name": "Cortex-R52",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source); Inbox; scope example",
+   "why": "Automotive real-time core"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ARM1",
+  "a": null,
+  "b": {
+   "name": "ARM1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "First ARM processor"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ARM2",
+  "a": null,
+  "b": {
+   "name": "ARM2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Early ARM1 successor"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ARM3",
+  "a": null,
+  "b": {
+   "name": "ARM3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Early cached ARM core"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ARM6",
+  "a": null,
+  "b": {
+   "name": "ARM6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Early ARM6 core family"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ARM1020",
+  "a": null,
+  "b": {
+   "name": "ARM1020",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "proc-arm1020 (arch/arm/mm)",
+   "why": "ARM10-family core"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Icestorm",
+  "a": null,
+  "b": {
+   "name": "Icestorm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Apple efficiency core"
+  },
+  "batch": "batch-00.txt"
+ }
+]

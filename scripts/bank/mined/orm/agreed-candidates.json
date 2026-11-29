@@ -1,0 +1,88 @@
+{
+ "orm": [
+  {
+   "name": "Hibernate",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "OpenJPA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EclipseLink",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Diesel",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EclipseLink",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OpenJPA",
+   "aliases": [
+    "Apache OpenJPA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hibernate",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EclipseLink",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenJPA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DataNucleus",
+   "aliases": [
+    "datanucleus-core"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TopLink",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Morphia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Peewee",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MongoEngine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ming",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PynamoDB",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

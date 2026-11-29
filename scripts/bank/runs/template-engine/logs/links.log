@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 17s, exit 0, prompt 1914 chars, stdout 3349 chars
+gtemplate.org/", "Plates": "https://platesphp.com/", "Squirrelly": "https://squirrelly.js.org/", "Open Power Template": null, "Template Attribute Language": null, "doT": "https://olado.github.io/doT/", "Dust": "https://github.com/linkedin/dustjs", "swig": "https://paularmstrong.github.io/swig/", "xtemplate": "https://github.com/kissyteam/xtemplate", "eco": "https://github.com/sstephenson/eco", "ERuby": "https://ruby-doc.org/stdlib-3.0.0/libdoc/erb/rdoc/ERB.html", "Hogan": "https://twitter.github.io/hogan.js/", "hmpl": null, "Slim": "https://slim-lang.com/", "Askama": "https://github.com/djc/askama", "Text::Template": "https://metacpan.org/pod/Text::Template", "Inja": "https://github.com/pantor/inja", "ctemplate": "https://github.com/OlafvdSpek/ctemplate", "Tenjin": "http://www.kuwata-lab.com/tenjin/", "Erubis": "https://github.com/jeremyevans/erubis", "Erubi": "https://github.com/jeremyevans/erubi", "Lustache": "https://github.com/Olivine-Labs/lustache", "etlua": "https://github.com/leafo/etlua", "Pongo2": "https://github.com/flosch/pongo2", "Plush": "https://github.com/gobuffalo/plush", "Jet": "https://github.com/CloudyKit/jet", "Quicktemplate": "https://github.com/valyala/quicktemplate", "Grantlee": "https://github.com/steveire/grantlee", "Pebble": "https://pebbletemplates.io/", "JTE": "https://github.com/casid/jte", "Eta": "https://eta.js.org/", "Selmer": "https://github.com/yogthos/Selmer", "Embperl": "https://perl.apache.org/embperl/", "Twirl": null, "WebMacro": null}}}}
+stderr: usage: 5093 in, 4344 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py template-engine  [4s, exit 0]
+wikipedia 6/6
+27/68 answers linked across 1 categories
+dropped as broken: {'not https': 1}
+35 links on other hosts left out → design/links/review.txt
+

@@ -1,0 +1,204 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: logging, logger.
+
+## logging-library
+
+25 candidates; 19 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| log4j | 0 | 1 | 4 | 0.80 | off-by-one | judge | off-by-one | — |
+| Apache Commons Logging | 0 | 7 | 12 | 0.80 | womm | pin | race | — |
+| Logbook | 0 | 0 | 2 | 0.40 | womm | pin | race | — |
+| rlog | 0 | 1 | 0 | 0.40 | heisenbug | judge | heisenbug | — |
+| SLF4J ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| log4cplus ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| log4cxx ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| log4shib ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Avalon LogKit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| JBoss LogManager ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Monolog ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Log::Log4perl ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| log4cpp ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Log::Dispatch ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Log::Any ⚠ no evidence | 1 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Log::LogLite ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| PEAR Log | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
+| Horde_Log ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| spdlog ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Twiggy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| vanessa_logger ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| liblogging ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| osgi-service-log ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| console_bridge | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| Python logging module ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## logging-library
+_Name a logging library_
+
+Works on my machine:
+- [ ] SLF4J
+- [ ] log4cxx
+- [ ] JBoss LogManager
+- [ ] log4shib
+- [ ] liblogging
+- [ ] avalon-logkit
+- [ ] PEAR Log
+- [ ] Horde_Log
+- [ ] Log::LogLite
+- [ ] log4cpp
+- [ ] Log::Any
+- [ ] Logbook
+- [ ] Apache Commons Logging
+- [ ] Twiggy
+- [ ] other: 
+
+Bit Flip:
+- [ ] Avalon LogKit
+- [ ] log4shib
+- [ ] log4cplus
+- [ ] osgi-service-log
+- [ ] jboss-logmanager
+- [ ] log4cxx
+- [ ] Log::Dispatch
+- [ ] log4cpp
+- [ ] Log::Any
+- [ ] Log::LogLite
+- [ ] console_bridge
+- [ ] Horde_Log
+- [ ] vanessa_logger
+- [ ] rlog
+- [ ] Twiggy
+- [ ] Vanessa logger
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 21 |
+| harvest | done | 4 |
+| filter | done | 71 |
+| compare | done | 0 |
+| escalate | done | 27 |
+| merge | done | 9 |
+| obvious | done | 16 |
+| recall | failed | 74 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 19/20 also have an acceptable tier. Not members: vanessa_logger (Not confident this crate or package exists under this name. Strict rule: unsure means false.).
+
+## Pipeline report
+
+Generated 2026-11-29 02:50 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/logging-library.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (console_bridge; Apache Commons Logging, PEAR Log, Logbook): the owner vets them
+- scripts/bank/obvious-draft/logging-library.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 23, pass B kept 27 of 3455 harvested lines |
+| obvious coverage | PASS | 10/10 obvious answers accepted |
+| head recall | PASS | 59/60 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: python-json-logger (design/recall/logging-library-probe.md) |
+| duplicates | WARN | 2 likely duplicate pairs: 'log4js' duplicates 'log4j'; 'log4rs' duplicates 'Log4r' |
+| link coverage | PASS | 46/72 answers have a verified link (64%); prompt link yes |
+| precision | PASS | 19/20 sampled answers are members (95%), 19/20 with acceptable tier |
+| answer count | PASS | 72 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 4 | 4 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 7 | 7 |
+| Memory leak | 12 | 12 |
+| Race condition | 19 | 19 |
+| Heisenbug | 26 | 26 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 1.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## logging-library
+_Name a logging library_
+
+Works on my machine:
+- [ ] SLF4J
+- [ ] log4cxx
+- [ ] JBoss LogManager
+- [ ] log4shib
+- [ ] liblogging
+- [ ] avalon-logkit
+- [ ] PEAR Log
+- [ ] Horde_Log
+- [ ] Log::LogLite
+- [ ] log4cpp
+- [ ] Log::Any
+- [ ] Logbook
+- [ ] Apache Commons Logging
+- [ ] Twiggy
+- [ ] other: 
+
+Bit Flip:
+- [ ] Avalon LogKit
+- [ ] log4shib
+- [ ] log4cplus
+- [ ] osgi-service-log
+- [ ] jboss-logmanager
+- [ ] log4cxx
+- [ ] Log::Dispatch
+- [ ] log4cpp
+- [ ] Log::Any
+- [ ] Log::LogLite
+- [ ] console_bridge
+- [ ] Horde_Log
+- [ ] vanessa_logger
+- [ ] rlog
+- [ ] Twiggy
+- [ ] Vanessa logger
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 21 |
+| harvest | done | 4 |
+| filter | done | 71 |
+| compare | done | 0 |
+| escalate | done | 27 |
+| merge | done | 9 |
+| obvious | done | 16 |
+| recall | done | 13 |
+| dupes | done | 0 |
+| links | done | 31 |
+| precision | done | 24 |
+| report | running |  |

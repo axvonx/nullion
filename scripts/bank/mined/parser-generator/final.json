@@ -1,0 +1,142 @@
+{
+ "parser-generator": [
+  {
+   "name": "ANTLR",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bison",
+   "aliases": [
+    "GNU Bison"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "yacc",
+   "aliases": [
+    "Berkeley Yacc",
+    "Byacc"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Coco/R",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lemon",
+   "aliases": [
+    "Lemon parser generator"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "JavaCC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GOLD Parser",
+   "aliases": [
+    "GOLD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "JetPAG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "META II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "OMeta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "PLY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SableCC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SDF",
+   "aliases": [
+    "Syntax Definition Formalism"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TMG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TREE-META",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "tree-sitter",
+   "aliases": [
+    "Tree-sitter (parser generator)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Xtext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Compiler Description Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scannerless Boolean Parser",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S/SL",
+   "aliases": [
+    "S/SL programming language"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "pin": "bitflip"
+  },
+  {
+   "name": "SYNTAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Spirit Parser Framework",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "parser-generator": [
+   "parser",
+   "grammar"
+  ]
+ }
+}

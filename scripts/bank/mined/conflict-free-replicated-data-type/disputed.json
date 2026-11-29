@@ -1,0 +1,290 @@
+[
+ {
+  "name": "G-Counter",
+  "a": null,
+  "b": {
+   "name": "G-Counter",
+   "aliases": [
+    "grow-only counter"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "named counter design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PN-Counter",
+  "a": null,
+  "b": {
+   "name": "PN-Counter",
+   "aliases": [
+    "positive-negative counter"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "named counter design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "G-Set",
+  "a": null,
+  "b": {
+   "name": "G-Set",
+   "aliases": [
+    "grow-only set"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named set design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OR-Set",
+  "a": null,
+  "b": {
+   "name": "OR-Set",
+   "aliases": [
+    "Observed-remove set"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "named set design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LWW-Register",
+  "a": null,
+  "b": {
+   "name": "LWW-Register",
+   "aliases": [
+    "Last-writer-wins register"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "named register design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "2P-Set",
+  "a": null,
+  "b": {
+   "name": "2P-Set",
+   "aliases": [
+    "Two-phase set"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named set design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LWW-Element-Set",
+  "a": null,
+  "b": {
+   "name": "LWW-Element-Set",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named set design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MV-Register",
+  "a": null,
+  "b": {
+   "name": "MV-Register",
+   "aliases": [
+    "Multi-value register"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named register design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RGA",
+  "a": null,
+  "b": {
+   "name": "RGA",
+   "aliases": [
+    "Replicated Growable Array"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named sequence design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Logoot",
+  "a": null,
+  "b": {
+   "name": "Logoot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named sequence design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LSEQ",
+  "a": null,
+  "b": {
+   "name": "LSEQ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named sequence design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Treedoc",
+  "a": null,
+  "b": {
+   "name": "Treedoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named sequence design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Causal Tree",
+  "a": null,
+  "b": {
+   "name": "Causal Tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named sequence design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WOOT",
+  "a": null,
+  "b": {
+   "name": "WOOT",
+   "aliases": [
+    "WithOut Operational Transformation"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named text design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "YATA",
+  "a": null,
+  "b": {
+   "name": "YATA",
+   "aliases": [
+    "Yet Another Transformation Approach"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named text design (Yjs)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Peritext",
+  "a": null,
+  "b": {
+   "name": "Peritext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named rich-text design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JSON CRDT",
+  "a": null,
+  "b": {
+   "name": "JSON CRDT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named document design (Kleppmann)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Riak DT map",
+  "a": null,
+  "b": {
+   "name": "Riak DT map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named map design (Riak)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bounded counter",
+  "a": null,
+  "b": {
+   "name": "Bounded counter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named counter design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kleppmann's replicated tree",
+  "a": null,
+  "b": {
+   "name": "Kleppmann's replicated tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named tree design with moves"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CmRDT",
+  "a": null,
+  "b": {
+   "name": "CmRDT",
+   "aliases": [
+    "op-based CRDT"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named CRDT family"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CvRDT",
+  "a": null,
+  "b": {
+   "name": "CvRDT",
+   "aliases": [
+    "state-based CRDT"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named CRDT family"
+  },
+  "batch": "batch-00.txt"
+ }
+]

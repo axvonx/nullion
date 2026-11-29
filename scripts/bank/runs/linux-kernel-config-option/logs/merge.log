@@ -1,0 +1,23 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py linux-kernel-config-option /Users/axvon/nullion/scripts/bank/mined/linux-kernel-config-option/final.json /Users/axvon/nullion/scripts/bank/mined/linux-kernel-config-option/agreed /Users/axvon/nullion/scripts/bank/mined/linux-kernel-config-option/resolved  [0s, exit 0]
+note: NTFS: batches disagree (leak vs heisenbug); keeping the shallower
+linux-kernel-config-option: 200 new candidates -> /Users/axvon/nullion/scripts/bank/mined/linux-kernel-config-option/final.json; 0 aliases added to bank/os-systems/linux-kernel-config-option.md
+
+--- haiku call, 8s, exit 0, prompt 6199 chars, stdout 105 chars
+[21:04:24] {"bitflip": "Anticipatory scheduling", "womm": ["ReiserFS", "TOMOYO", "Transcendent memory"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/linux-kernel-config-option/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+linux-kernel-config-option: filled 200 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  21:04:26
+   Duration  239ms (transform 65%, tests 19%, import 15%, worker 1%)
+
+

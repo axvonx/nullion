@@ -1,0 +1,36 @@
+{
+ "disassembler": [
+  {
+   "name": "radare2",
+   "aliases": [],
+   "judge": "npe",
+   "why": "open-source reverse-engineering framework with native disassembly; named in the scope examples"
+  },
+  {
+   "name": "JAD",
+   "aliases": [],
+   "judge": "race",
+   "why": "classic Java bytecode decompiler, JVM bytecode in scope"
+  },
+  {
+   "name": "Capstone",
+   "aliases": [],
+   "judge": "leak",
+   "why": "multi-architecture disassembly engine library, named as the disassembly component"
+  },
+  {
+   "name": "Zydis",
+   "aliases": [],
+   "judge": "race",
+   "why": "x86/x86-64 disassembly library, named as the disassembly component"
+  },
+  {
+   "name": "LLVM MC",
+   "aliases": [
+    "llvm disassembler"
+   ],
+   "judge": "race",
+   "why": "LLVM machine-code disassembly layer, named as the disassembly component"
+  }
+ ]
+}

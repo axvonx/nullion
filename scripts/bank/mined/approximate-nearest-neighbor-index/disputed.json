@@ -1,0 +1,98 @@
+[
+ {
+  "name": "ScaNN",
+  "a": {
+   "name": "ScaNN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Google's named ANN library and anisotropic quantization method"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DiskANN",
+  "a": {
+   "name": "DiskANN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "disk-resident graph index from Microsoft Research"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SPANN",
+  "a": {
+   "name": "SPANN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "disk-resident inverted index with memory-resident centroids"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FAISS",
+  "a": {
+   "name": "FAISS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "## source: facebookresearch/faiss/faiss (file names)",
+   "why": "named similarity search library"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "additive quantization",
+  "a": null,
+  "b": {
+   "name": "additive quantization",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndexAdditiveQuantizer",
+   "why": "named AQ quantization family"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "KD-tree",
+  "a": null,
+  "b": {
+   "name": "KD-tree",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "head nouns: KD-tree, vp-tree, ball tree",
+   "why": "tree-based ANN, forests"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "vp-tree",
+  "a": null,
+  "b": {
+   "name": "vp-tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "head nouns: KD-tree, vp-tree, ball tree",
+   "why": "metric-space tree method"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ball tree",
+  "a": null,
+  "b": {
+   "name": "ball tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "head nouns: KD-tree, vp-tree, ball tree",
+   "why": "metric-space tree method"
+  },
+  "batch": "batch-00.txt"
+ }
+]

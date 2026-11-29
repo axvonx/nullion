@@ -1,0 +1,69 @@
+{
+ "listings": [
+  {
+   "repo": "torvalds/linux",
+   "path": "crypto",
+   "type": "file"
+  },
+  {
+   "repo": "openssl/openssl",
+   "path": "crypto",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "assumption",
+  "problem"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/openjdk"
+ ],
+ "wiki": [
+  "Category:Computational hardness assumptions",
+  "Category:Pairing-based cryptography",
+  "Category:Elliptic curve cryptography",
+  "Category:Lattice theory"
+ ],
+ "covers": {
+  "factoring family": [
+   "Category:Computational hardness assumptions",
+   "kernel",
+   "src/openjdk"
+  ],
+  "discrete-log family": [
+   "Category:Computational hardness assumptions",
+   "kernel",
+   "src/linux"
+  ],
+  "pairing-based": [
+   "Category:Pairing-based cryptography",
+   "Category:Computational hardness assumptions"
+  ],
+  "elliptic-curve": [
+   "Category:Elliptic curve cryptography",
+   "Category:Computational hardness assumptions"
+  ],
+  "lattice": [
+   "Category:Lattice theory",
+   "Category:Computational hardness assumptions",
+   "src/openjdk"
+  ],
+  "code-based": [
+   "Category:Computational hardness assumptions",
+   "kernel"
+  ],
+  "multivariate and isogeny": [
+   "Category:Computational hardness assumptions",
+   "src/linux"
+  ],
+  "knapsack and subset-sum": [
+   "Category:Computational hardness assumptions",
+   "kernel"
+  ]
+ },
+ "context": [
+  "cryptography"
+ ]
+}

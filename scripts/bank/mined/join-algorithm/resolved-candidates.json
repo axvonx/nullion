@@ -1,0 +1,149 @@
+{
+  "join-algorithm": [
+    {
+      "name": "broadcast nested-loop join",
+      "aliases": ["broadcast nested loop join"],
+      "judge": "race",
+      "confidence": "low",
+      "why": "Spark's named broadcast method for non-equi joins; the batch line is only the plan-node class BroadcastNestedLoopJoinExec, which scope Out excludes, so unsure"
+    },
+    {
+      "name": "index nested-loop join",
+      "aliases": [],
+      "judge": "off-by-one",
+      "why": "scope sub-kind and example (Postgres, MySQL); no batch line, memory (no source)"
+    },
+    {
+      "name": "Grace hash join",
+      "aliases": [],
+      "judge": "npe",
+      "why": "scope sub-kind and example (Kitsuregawa et al.); no batch line, memory (no source)"
+    },
+    {
+      "name": "hybrid hash join",
+      "aliases": [],
+      "judge": "npe",
+      "why": "scope sub-kind of the hash family; no batch line, memory (no source)"
+    },
+    {
+      "name": "radix hash join",
+      "aliases": [],
+      "judge": "race",
+      "why": "scope example (MonetDB, Manegold and Boncz); no batch line, memory (no source)"
+    },
+    {
+      "name": "symmetric hash join",
+      "aliases": [],
+      "judge": "leak",
+      "why": "scope example, streaming join (Wilschut and Apers); no batch line, memory (no source)"
+    },
+    {
+      "name": "double pipelined hash join",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "scope example (Tukwila); no batch line, memory (no source)"
+    },
+    {
+      "name": "hash-merge join",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "scope example (Mokbel et al.); no batch line, memory (no source)"
+    },
+    {
+      "name": "XJoin",
+      "aliases": [],
+      "judge": "leak",
+      "why": "scope example (Urhan and Franklin); no batch line, memory (no source)"
+    },
+    {
+      "name": "ripple join",
+      "aliases": [],
+      "judge": "leak",
+      "why": "scope example (Haas and Hellerstein); no batch line, memory (no source)"
+    },
+    {
+      "name": "Bloom join",
+      "aliases": [],
+      "judge": "npe",
+      "why": "scope example (Mackert and Lohman); no batch line, memory (no source)"
+    },
+    {
+      "name": "zig-zag join",
+      "aliases": [],
+      "judge": "leak",
+      "why": "scope example (Li and Ross); no batch line, memory (no source)"
+    },
+    {
+      "name": "leapfrog triejoin",
+      "aliases": [],
+      "judge": "race",
+      "why": "scope example (LogicBlox multiway join); no batch line, memory (no source)"
+    },
+    {
+      "name": "generic join",
+      "aliases": [],
+      "judge": "race",
+      "why": "scope example (worst-case optimal multiway join); no batch line, memory (no source)"
+    },
+    {
+      "name": "NPRR",
+      "aliases": [],
+      "judge": "race",
+      "why": "scope example (Ngo, Porat, Ré and Rudra); no batch line, memory (no source)"
+    },
+    {
+      "name": "free join",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "scope example (Wang, Willsey and Suciu); no batch line, memory (no source)"
+    },
+    {
+      "name": "Yannakakis algorithm",
+      "aliases": ["Yannakakis"],
+      "judge": "heisenbug",
+      "why": "scope example, acyclic queries (1981); no batch line, memory (no source)"
+    },
+    {
+      "name": "band join",
+      "aliases": [],
+      "judge": "leak",
+      "why": "scope example (DeWitt et al.); no batch line, memory (no source)"
+    },
+    {
+      "name": "interval join",
+      "aliases": [],
+      "judge": "race",
+      "why": "scope sub-kind, band and interval; no batch line, memory (no source)"
+    },
+    {
+      "name": "skew join",
+      "aliases": [],
+      "judge": "npe",
+      "why": "scope example (Pig); no batch line, memory (no source)"
+    },
+    {
+      "name": "map-side join",
+      "aliases": [],
+      "judge": "npe",
+      "why": "scope example (Hadoop); no batch line, memory (no source)"
+    },
+    {
+      "name": "reduce-side join",
+      "aliases": [],
+      "judge": "npe",
+      "why": "scope sub-kind (Hadoop); no batch line, memory (no source)"
+    },
+    {
+      "name": "fragment-replicate join",
+      "aliases": [],
+      "judge": "race",
+      "why": "scope example (Pig); no batch line, memory (no source)"
+    },
+    {
+      "name": "progressive merge join",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "scope example (Dittrich et al.); no batch line, memory (no source)"
+    }
+  ]
+}

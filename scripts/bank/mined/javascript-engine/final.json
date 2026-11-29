@@ -1,0 +1,87 @@
+{
+ "javascript-engine": [
+  {
+   "name": "QuickJS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SpiderMonkey",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "V8",
+   "aliases": [
+    "V8 JavaScript engine"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Rhino",
+   "aliases": [
+    "Rhino JavaScript engine"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Nashorn",
+   "aliases": [
+    "Nashorn JavaScript engine"
+   ],
+   "judge": "npe",
+   "pin": "bitflip"
+  },
+  {
+   "name": "JScript",
+   "aliases": [
+    "JScript .NET"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Chakra",
+   "aliases": [
+    "Chakra JavaScript engine",
+    "Chakra JScript engine",
+    "Chakra (JScript engine)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "QtScript",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Espruino",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JerryScript",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Tamarin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "River Trail",
+   "aliases": [
+    "River Trail JavaScript engine"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "javascript-engine": [
+   "JavaScript",
+   "ECMAScript"
+  ]
+ }
+}

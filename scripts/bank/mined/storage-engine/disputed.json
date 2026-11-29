@@ -1,0 +1,64 @@
+[
+ {
+  "name": "MEMORY",
+  "a": {
+   "name": "MEMORY",
+   "aliases": [
+    "HEAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "heap (mysql-server, facebook/mysql-8.0, percona storage dirs; MEMORY was formerly HEAP)",
+   "why": "in-memory MySQL engine; scope lists it as Memory (formerly Heap)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PostgreSQL heap",
+  "a": {
+   "name": "PostgreSQL heap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "heap (postgres/src/backend/access)",
+   "why": "PostgreSQL's table access method named heap; scope sub-kind; bare heap is a data structure and not used as a name"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MyRocks",
+  "a": null,
+  "b": {
+   "name": "MyRocks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rocksdb: MariaDB storage dir (MyRocks plugin)",
+   "why": "pluggable MySQL engine on RocksDB"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Videx",
+  "a": null,
+  "b": {
+   "name": "Videx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "videx: MariaDB storage dir",
+   "why": "MariaDB engine, deep internals"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FederatedX",
+  "a": null,
+  "b": {
+   "name": "FederatedX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "federatedx: MariaDB storage dir",
+   "why": "MariaDB remote-table engine"
+  },
+  "batch": "batch-00.txt"
+ }
+]

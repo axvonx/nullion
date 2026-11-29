@@ -1,0 +1,82 @@
+[
+ {
+  "name": "Jinja",
+  "aliases": [
+   "Jinja2",
+   "Jinja 2"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Handlebars",
+  "aliases": [
+   "Handlebars.js",
+   "hbs"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Mustache",
+  "aliases": [
+   "mustache.js",
+   "Mustache templates"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ERB",
+  "aliases": [
+   "Embedded Ruby",
+   "eRuby"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Liquid",
+  "aliases": [
+   "Liquid templates",
+   "Shopify Liquid"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Twig",
+  "aliases": [
+   "Twig templates",
+   "Twig PHP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Razor",
+  "aliases": [
+   "Razor templates",
+   "Razor syntax"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Thymeleaf",
+  "aliases": [
+   "Thymeleaf templates",
+   "Thymeleaf engine"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Velocity",
+  "aliases": [
+   "Apache Velocity",
+   "Velocity templates"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Go templates",
+  "aliases": [
+   "Go template",
+   "golang templates"
+  ],
+  "tier": "npe"
+ }
+]

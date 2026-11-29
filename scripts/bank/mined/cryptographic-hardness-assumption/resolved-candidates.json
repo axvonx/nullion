@@ -1,0 +1,20 @@
+{
+ "cryptographic-hardness-assumption": [
+  {
+   "name": "Learning With Errors",
+   "aliases": [
+    "LWE"
+   ],
+   "judge": "npe",
+   "why": "standard lattice hardness assumption; named example in the scope spec"
+  },
+  {
+   "name": "Learning Parity with Noise",
+   "aliases": [
+    "LPN"
+   ],
+   "judge": "npe",
+   "why": "standard code-based noisy parity assumption; named example in the scope spec"
+  }
+ ]
+}

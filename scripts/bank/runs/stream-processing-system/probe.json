@@ -1,0 +1,497 @@
+[
+ {
+  "name": "Apache Flink",
+  "aliases": [
+   "Flink"
+  ],
+  "sub_kind": "engines and frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Apache Storm",
+  "aliases": [
+   "Storm"
+  ],
+  "sub_kind": "engines and frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Spark Structured Streaming",
+  "aliases": [
+   "Structured Streaming",
+   "Spark SS"
+  ],
+  "sub_kind": "streaming databases",
+  "depth": "common"
+ },
+ {
+  "name": "Kafka Streams",
+  "aliases": [
+   "kafka-streams"
+  ],
+  "sub_kind": "embedded stream libraries",
+  "depth": "common"
+ },
+ {
+  "name": "Apache Beam",
+  "aliases": [
+   "Beam"
+  ],
+  "sub_kind": "embedded stream libraries",
+  "depth": "common"
+ },
+ {
+  "name": "Google Cloud Dataflow",
+  "aliases": [
+   "Dataflow",
+   "GCP Dataflow"
+  ],
+  "sub_kind": "dataflow systems",
+  "depth": "common"
+ },
+ {
+  "name": "Lambda architecture",
+  "aliases": [
+   "Lambda",
+   "lambda arch"
+  ],
+  "sub_kind": "architectures and models",
+  "depth": "common"
+ },
+ {
+  "name": "Kappa architecture",
+  "aliases": [
+   "Kappa",
+   "kappa arch"
+  ],
+  "sub_kind": "architectures and models",
+  "depth": "common"
+ },
+ {
+  "name": "Watermarks",
+  "aliases": [
+   "watermark"
+  ],
+  "sub_kind": "named primitives and managed services",
+  "depth": "common"
+ },
+ {
+  "name": "ksqlDB",
+  "aliases": [
+   "KSQL",
+   "ksql"
+  ],
+  "sub_kind": "streaming databases",
+  "depth": "common"
+ },
+ {
+  "name": "Akka Streams",
+  "aliases": [
+   "Akka Stream"
+  ],
+  "sub_kind": "embedded stream libraries",
+  "depth": "common"
+ },
+ {
+  "name": "Esper",
+  "aliases": [
+   "Esper CEP",
+   "EsperTech Esper"
+  ],
+  "sub_kind": "complex event processing",
+  "depth": "common"
+ },
+ {
+  "name": "Apache Samza",
+  "aliases": [
+   "Samza"
+  ],
+  "sub_kind": "engines and frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Materialize",
+  "aliases": [
+   "Materialize.com"
+  ],
+  "sub_kind": "streaming databases",
+  "depth": "common"
+ },
+ {
+  "name": "Amazon Managed Service for Apache Flink",
+  "aliases": [
+   "Managed Flink",
+   "Kinesis Data Analytics",
+   "KDA"
+  ],
+  "sub_kind": "named primitives and managed services",
+  "depth": "common"
+ },
+ {
+  "name": "Apache Heron",
+  "aliases": [
+   "Heron"
+  ],
+  "sub_kind": "engines and frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Apache Apex",
+  "aliases": [
+   "Apex"
+  ],
+  "sub_kind": "engines and frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Project Reactor",
+  "aliases": [
+   "Reactor"
+  ],
+  "sub_kind": "embedded stream libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Siddhi",
+  "aliases": [
+   "WSO2 Siddhi"
+  ],
+  "sub_kind": "complex event processing",
+  "depth": "mid"
+ },
+ {
+  "name": "Drools Fusion",
+  "aliases": [
+   "Drools CEP"
+  ],
+  "sub_kind": "complex event processing",
+  "depth": "mid"
+ },
+ {
+  "name": "Differential Dataflow",
+  "aliases": [
+   "differential-dataflow"
+  ],
+  "sub_kind": "dataflow systems",
+  "depth": "mid"
+ },
+ {
+  "name": "RisingWave",
+  "aliases": [
+   "Rising Wave"
+  ],
+  "sub_kind": "streaming databases",
+  "depth": "mid"
+ },
+ {
+  "name": "Azure Stream Analytics",
+  "aliases": [
+   "ASA"
+  ],
+  "sub_kind": "named primitives and managed services",
+  "depth": "mid"
+ },
+ {
+  "name": "The Dataflow model",
+  "aliases": [
+   "Dataflow model",
+   "Dataflow Model"
+  ],
+  "sub_kind": "architectures and models",
+  "depth": "mid"
+ },
+ {
+  "name": "MillWheel",
+  "aliases": [
+   "Google MillWheel"
+  ],
+  "sub_kind": "research and historical systems",
+  "depth": "mid"
+ },
+ {
+  "name": "S4",
+  "aliases": [
+   "Apache S4",
+   "Yahoo S4"
+  ],
+  "sub_kind": "research and historical systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Asynchronous barrier snapshotting",
+  "aliases": [
+   "ABS",
+   "async barrier snapshots",
+   "barrier snapshotting"
+  ],
+  "sub_kind": "named primitives and managed services",
+  "depth": "mid"
+ },
+ {
+  "name": "Pulsar Functions",
+  "aliases": [
+   "Apache Pulsar Functions"
+  ],
+  "sub_kind": "engines and frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Hazelcast Jet",
+  "aliases": [
+   "Jet",
+   "Hazelcast Jet Engine"
+  ],
+  "sub_kind": "engines and frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Faust",
+  "aliases": [
+   "faust-streaming"
+  ],
+  "sub_kind": "embedded stream libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "IBM InfoSphere Streams",
+  "aliases": [
+   "InfoSphere Streams",
+   "IBM Streams"
+  ],
+  "sub_kind": "engines and frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Discretized Streams",
+  "aliases": [
+   "D-Streams",
+   "DStreams"
+  ],
+  "sub_kind": "architectures and models",
+  "depth": "mid"
+ },
+ {
+  "name": "Apache Gearpump",
+  "aliases": [
+   "Gearpump"
+  ],
+  "sub_kind": "engines and frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Bytewax",
+  "aliases": [],
+  "sub_kind": "embedded stream libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Wallaroo",
+  "aliases": [
+   "Wallaroo Labs"
+  ],
+  "sub_kind": "embedded stream libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Timely Dataflow",
+  "aliases": [
+   "timely-dataflow",
+   "Timely"
+  ],
+  "sub_kind": "dataflow systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Naiad",
+  "aliases": [
+   "Microsoft Naiad"
+  ],
+  "sub_kind": "dataflow systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Trill",
+  "aliases": [
+   "Microsoft Trill"
+  ],
+  "sub_kind": "research and historical systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Aurora",
+  "aliases": [
+   "Aurora DSMS"
+  ],
+  "sub_kind": "research and historical systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Borealis",
+  "aliases": [
+   "Borealis DSMS"
+  ],
+  "sub_kind": "research and historical systems",
+  "depth": "deep"
+ },
+ {
+  "name": "TelegraphCQ",
+  "aliases": [
+   "Telegraph CQ"
+  ],
+  "sub_kind": "research and historical systems",
+  "depth": "deep"
+ },
+ {
+  "name": "STREAM",
+  "aliases": [
+   "Stanford STREAM",
+   "STREAM DSMS"
+  ],
+  "sub_kind": "research and historical systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Gigascope",
+  "aliases": [],
+  "sub_kind": "research and historical systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Medusa",
+  "aliases": [
+   "Medusa stream system"
+  ],
+  "sub_kind": "research and historical systems",
+  "depth": "deep"
+ },
+ {
+  "name": "NiagaraCQ",
+  "aliases": [
+   "Niagara CQ"
+  ],
+  "sub_kind": "research and historical systems",
+  "depth": "deep"
+ },
+ {
+  "name": "System S",
+  "aliases": [
+   "IBM System S"
+  ],
+  "sub_kind": "research and historical systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Muppet",
+  "aliases": [
+   "MapUpdate"
+  ],
+  "sub_kind": "research and historical systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Cayuga",
+  "aliases": [
+   "Cayuga event system"
+  ],
+  "sub_kind": "complex event processing",
+  "depth": "deep"
+ },
+ {
+  "name": "SASE",
+  "aliases": [
+   "SASE event system"
+  ],
+  "sub_kind": "complex event processing",
+  "depth": "deep"
+ },
+ {
+  "name": "Punctuations",
+  "aliases": [
+   "stream punctuations",
+   "punctuated streams"
+  ],
+  "sub_kind": "named primitives and managed services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Photon",
+  "aliases": [
+   "Photon"
+  ],
+  "sub_kind": "research and historical systems",
+  "depth": "deep"
+ },
+ {
+  "name": "S-Store",
+  "aliases": [
+   "SStore"
+  ],
+  "sub_kind": "research and historical systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Mantis",
+  "aliases": [
+   "Netflix Mantis"
+  ],
+  "sub_kind": "engines and frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Pathway",
+  "aliases": [
+   "Pathway framework"
+  ],
+  "sub_kind": "embedded stream libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Arroyo",
+  "aliases": [
+   "Arroyo engine"
+  ],
+  "sub_kind": "engines and frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Apache Flink Stateful Functions",
+  "aliases": [
+   "Stateful Functions",
+   "statefun"
+  ],
+  "sub_kind": "engines and frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Flink CEP",
+  "aliases": [
+   "Apache Flink CEP"
+  ],
+  "sub_kind": "complex event processing",
+  "depth": "deep"
+ },
+ {
+  "name": "SQLstream",
+  "aliases": [
+   "SQLstream Blaze"
+  ],
+  "sub_kind": "streaming databases",
+  "depth": "deep"
+ },
+ {
+  "name": "PipelineDB",
+  "aliases": [
+   "Pipeline DB"
+  ],
+  "sub_kind": "streaming databases",
+  "depth": "deep"
+ },
+ {
+  "name": "Striim",
+  "aliases": [
+   "Striim platform"
+  ],
+  "sub_kind": "engines and frameworks",
+  "depth": "deep"
+ }
+]

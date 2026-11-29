@@ -1,0 +1,23 @@
+--- haiku call, 7s, exit 0, prompt 4980 chars, stdout 559 chars
+[
+  {"name": "Chord", "aliases": ["Chord DHT", "Chord protocol"], "tier": "off-by-one"},
+  {"name": "Kademlia", "aliases": ["Kademlia DHT", "Kad"], "tier": "off-by-one"},
+  {"name": "Pastry", "aliases": ["Pastry DHT", "Pastry overlay"], "tier": "off-by-one"},
+  {"name": "CAN", "aliases": ["Content-Addressable Network", "Content Addressable Network"], "tier": "off-by-one"},
+  {"name": "Dynamo", "aliases": ["Amazon Dynamo", "Amazon Dynamo DHT"], "tier": "off-by-one"},
+  {"name": "Tapestry", "aliases": ["Tapestry DHT", "Tapestry overlay"], "tier": "npe"}
+]
+stderr: usage: 3216 in, 1476 out
+!!! attempt 1 rejected: ValueError: expected a JSON list of 5 to 5 answer groups
+--- haiku call, 6s, exit 0, prompt 5127 chars, stdout 437 chars
+[
+  {"name": "Chord", "aliases": ["Chord DHT", "Chord protocol"], "tier": "off-by-one"},
+  {"name": "Kademlia", "aliases": ["Kad", "Kademlia DHT"], "tier": "off-by-one"},
+  {"name": "Pastry", "aliases": ["Pastry DHT", "FreePastry"], "tier": "off-by-one"},
+  {"name": "Dynamo", "aliases": ["Amazon Dynamo", "Dynamo paper"], "tier": "off-by-one"},
+  {"name": "Tapestry", "aliases": ["Tapestry DHT", "OceanStore Tapestry"], "tier": "npe"}
+]
+stderr: usage: 3283 in, 1143 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py distributed-hash-table  [0s, exit 0]
+distributed-hash-table: 6 aliases, 2 new answers, 0 promoted from the Inbox
+

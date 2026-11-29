@@ -1,0 +1,75 @@
+[
+ {
+  "name": "Redux",
+  "aliases": [
+   "Redux.js",
+   "ReduxJS"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MobX",
+  "aliases": [
+   "mobx.js"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Zustand",
+  "aliases": [
+   "zustand.js"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Vuex",
+  "aliases": [
+   "Vuex.js"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Pinia",
+  "aliases": [
+   "Pinia.js"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Flux",
+  "aliases": [
+   "Facebook Flux"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "TanStack Query",
+  "aliases": [
+   "React Query",
+   "react-query",
+   "Tanstack"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Recoil",
+  "aliases": [
+   "Recoil.js"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Jotai",
+  "aliases": [
+   "jotai.js"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NgRx",
+  "aliases": [
+   "ngrx store"
+  ],
+  "tier": "npe"
+ }
+]

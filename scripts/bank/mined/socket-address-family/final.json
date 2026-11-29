@@ -1,0 +1,217 @@
+{
+ "socket-address-family": [
+  {
+   "name": "AF_UNIX",
+   "aliases": [
+    "Unix domain",
+    "Unix domain socket",
+    "AF_LOCAL",
+    "PF_UNIX"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AF_INET",
+   "aliases": [
+    "IPv4",
+    "PF_INET"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AF_INET6",
+   "aliases": [
+    "IPv6",
+    "PF_INET6"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AF_PACKET",
+   "aliases": [
+    "packet family",
+    "PF_PACKET"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AF_NETLINK",
+   "aliases": [
+    "netlink",
+    "netlink family",
+    "PF_NETLINK"
+   ],
+   "judge": "off-by-one",
+   "pin": "womm"
+  },
+  {
+   "name": "AF_BLUETOOTH",
+   "aliases": [
+    "bluetooth",
+    "PF_BLUETOOTH"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AF_CAN",
+   "aliases": [
+    "PF_CAN"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AF_VSOCK",
+   "aliases": [
+    "vm_sockets",
+    "PF_VSOCK",
+    "vsock"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AF_KEY",
+   "aliases": [
+    "pfkeyv2",
+    "PF_KEY"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AF_X25",
+   "aliases": [
+    "x25",
+    "PF_X25"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AF_APPLETALK",
+   "aliases": [
+    "atalk",
+    "PF_APPLETALK"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AF_AX25",
+   "aliases": [
+    "ax25",
+    "PF_AX25"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AF_TIPC",
+   "aliases": [
+    "tipc",
+    "PF_TIPC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AF_RDS",
+   "aliases": [
+    "rds",
+    "Reliable Datagram Sockets",
+    "PF_RDS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AF_SMC",
+   "aliases": [
+    "smc",
+    "PF_SMC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AF_ALG",
+   "aliases": [
+    "PF_ALG"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "AF_XDP",
+   "aliases": [
+    "xdp",
+    "PF_XDP"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "AF_IEEE802154",
+   "aliases": [
+    "ieee802154",
+    "PF_IEEE802154"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AF_NFC",
+   "aliases": [
+    "nfc",
+    "PF_NFC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AF_RXRPC",
+   "aliases": [
+    "rxrpc",
+    "PF_RXRPC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AF_PHONET",
+   "aliases": [
+    "phonet",
+    "PF_PHONET"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AF_MCTP",
+   "aliases": [
+    "mctp",
+    "PF_MCTP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AF_QIPCRTR",
+   "aliases": [
+    "qrtr",
+    "PF_QIPCRTR"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "AF_KCM",
+   "aliases": [
+    "kcm",
+    "PF_KCM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AF_IUCV",
+   "aliases": [
+    "iucv",
+    "PF_IUCV"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "socket-address-family": [
+   "socket",
+   "address family"
+  ]
+ }
+}

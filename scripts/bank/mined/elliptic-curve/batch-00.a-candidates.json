@@ -1,0 +1,139 @@
+{
+ "elliptic-curve": [
+  {
+   "name": "secp256k1",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Consensys/gnark-crypto/ecc (dir names): secp256k1",
+   "why": "Koblitz curve used by Bitcoin and Ethereum"
+  },
+  {
+   "name": "P-256",
+   "aliases": [
+    "secp256r1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Consensys/gnark-crypto/ecc (dir names): secp256r1",
+   "why": "NIST prime curve; secp256r1 is its SEC name"
+  },
+  {
+   "name": "Curve25519",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Elliptic curves (article titles): Curve25519",
+   "why": "Montgomery curve behind X25519 and Ed25519"
+  },
+  {
+   "name": "P-384",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Elliptic curves (article titles): P-384",
+   "why": "NIST prime curve from FIPS 186"
+  },
+  {
+   "name": "BLS12-381",
+   "aliases": [
+    "bls12-381"
+   ],
+   "judge": "npe",
+   "evidence": "Consensys/gnark-crypto/ecc (dir names): bls12-381",
+   "why": "pairing-friendly curve used in many zk and BLS systems"
+  },
+  {
+   "name": "Curve448",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Elliptic curves (article titles): Curve448",
+   "why": "Goldilocks curve, the 448-bit companion to Curve25519"
+  },
+  {
+   "name": "BN254",
+   "aliases": [
+    "bn254"
+   ],
+   "judge": "leak",
+   "evidence": "Consensys/gnark-crypto/ecc (dir names): bn254",
+   "why": "pairing-friendly curve, also called alt_bn128 in libraries"
+  },
+  {
+   "name": "Grumpkin",
+   "aliases": [
+    "grumpkin"
+   ],
+   "judge": "race",
+   "evidence": "Consensys/gnark-crypto/ecc (dir names): grumpkin",
+   "why": "SNARK-friendly curve forming a cycle with BN254"
+  },
+  {
+   "name": "FourQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Elliptic curve cryptography (article titles): FourQ",
+   "why": "high-speed GLV-GLS curve from the SafeCurves catalogue"
+  },
+  {
+   "name": "BLS12-377",
+   "aliases": [
+    "bls12-377"
+   ],
+   "judge": "leak",
+   "evidence": "Consensys/gnark-crypto/ecc (dir names): bls12-377",
+   "why": "pairing-friendly curve paired with BW6-761 in recursive SNARKs"
+  },
+  {
+   "name": "BLS24-315",
+   "aliases": [
+    "bls24-315"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Consensys/gnark-crypto/ecc (dir names): bls24-315",
+   "why": "24-embedding-degree pairing curve from the BLS family"
+  },
+  {
+   "name": "BLS24-317",
+   "aliases": [
+    "bls24-317"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Consensys/gnark-crypto/ecc (dir names): bls24-317",
+   "why": "24-embedding-degree pairing curve from the BLS family"
+  },
+  {
+   "name": "BW6-633",
+   "aliases": [
+    "bw6-633"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Consensys/gnark-crypto/ecc (dir names): bw6-633",
+   "why": "six-times-embedding pairing curve over a 633-bit prime"
+  },
+  {
+   "name": "BW6-761",
+   "aliases": [
+    "bw6-761"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Consensys/gnark-crypto/ecc (dir names): bw6-761",
+   "why": "pairing curve for recursive SNARKs over BLS12-377"
+  },
+  {
+   "name": "Stark curve",
+   "aliases": [
+    "stark-curve"
+   ],
+   "judge": "race",
+   "evidence": "Consensys/gnark-crypto/ecc (dir names): stark-curve",
+   "why": "STARK-friendly curve used by StarkWare and Starknet"
+  }
+ ],
+ "womm_candidates": [
+  "Grumpkin",
+  "FourQ",
+  "Stark curve"
+ ],
+ "bitflip_candidates": [
+  "BW6-633",
+  "BLS24-317",
+  "BW6-761"
+ ]
+}

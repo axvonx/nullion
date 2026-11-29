@@ -1,0 +1,958 @@
+[
+ {
+  "name": "nokaslr",
+  "a": {
+   "name": "nokaslr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "nokaslr",
+   "why": "disables kernel address-space randomisation"
+  },
+  "b": {
+   "name": "nokaslr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: nokaslr",
+   "why": "disables kernel address randomisation"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "initrd",
+  "a": {
+   "name": "initrd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "initrd",
+   "why": "names the initial ramdisk image"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "panic",
+  "a": {
+   "name": "panic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "panic",
+   "why": "seconds to reboot after a kernel panic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bootconfig",
+  "a": {
+   "name": "bootconfig",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "bootconfig",
+   "why": "reads boot options from a bootconfig file"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "efi",
+  "a": {
+   "name": "efi",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "efi",
+   "why": "EFI runtime and boot services options"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hibernate",
+  "a": {
+   "name": "hibernate",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "hibernate",
+   "why": "hibernation options at boot"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "softlockup_panic",
+  "a": {
+   "name": "softlockup_panic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "softlockup_panic",
+   "why": "panics on a soft lockup"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rootflags",
+  "a": {
+   "name": "rootflags",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rootflags",
+   "why": "mount options for the root filesystem"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "resume",
+  "a": {
+   "name": "resume",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "resume",
+   "why": "device to resume a hibernation image from"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kernelcore",
+  "a": {
+   "name": "kernelcore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "kernelcore",
+   "why": "memory kept for unmovable kernel allocations"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nfsroot",
+  "a": {
+   "name": "nfsroot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "nfsroot",
+   "why": "NFS root filesystem location"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "reserve_mem",
+  "a": {
+   "name": "reserve_mem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "reserve_mem",
+   "why": "reserves a memory region for later use"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "page_poison",
+  "a": {
+   "name": "page_poison",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "page_poison",
+   "why": "poisons freed pages to catch use-after-free"
+  },
+  "b": {
+   "name": "page_poison",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: page_poison",
+   "why": "poisons freed pages to catch misuse"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nmi_watchdog",
+  "a": {
+   "name": "nmi_watchdog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nmi_watchdog",
+   "why": "NMI-based hard lockup detector"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nomodeset",
+  "a": {
+   "name": "nomodeset",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nomodeset",
+   "why": "stops the graphics driver setting modes"
+  },
+  "b": {
+   "name": "nomodeset",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: nomodeset",
+   "why": "disables kernel mode setting, common fix"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pti",
+  "a": {
+   "name": "pti",
+   "aliases": [
+    "kpti"
+   ],
+   "judge": "race",
+   "evidence": "pti (kpti line in batch)",
+   "why": "page-table isolation against Meltdown"
+  },
+  "b": {
+   "name": "pti",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: pti",
+   "why": "page-table isolation switch"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cgroup_no_v1",
+  "a": {
+   "name": "cgroup_no_v1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cgroup_no_v1",
+   "why": "disables legacy cgroup v1"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nfsrootdebug",
+  "a": {
+   "name": "nfsrootdebug",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nfsrootdebug",
+   "why": "debug output for NFS root"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "processor.max_cstate",
+  "a": {
+   "name": "processor.max_cstate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "processor.max_cstate",
+   "why": "caps ACPI C-states"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "intel_idle.max_cstate",
+  "a": {
+   "name": "intel_idle.max_cstate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "intel_idle.max_cstate",
+   "why": "caps intel_idle C-states"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cpuidle.off",
+  "a": {
+   "name": "cpuidle.off",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cpuidle.off",
+   "why": "turns CPU idle off"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nohlt",
+  "a": {
+   "name": "nohlt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nohlt",
+   "why": "stops the idle loop using HLT"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "noxsave",
+  "a": {
+   "name": "noxsave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "noxsave",
+   "why": "disables the XSAVE state feature"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nox2apic",
+  "a": {
+   "name": "nox2apic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nox2apic",
+   "why": "keeps x2APIC off even when present"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nopat",
+  "a": {
+   "name": "nopat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nopat",
+   "why": "disables the page attribute table"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nopcid",
+  "a": {
+   "name": "nopcid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nopcid",
+   "why": "disables PCID TLB tagging"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nosmap",
+  "a": {
+   "name": "nosmap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nosmap",
+   "why": "disables supervisor-mode access prevention"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "noexec32",
+  "a": {
+   "name": "noexec32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "noexec32",
+   "why": "no executable 32-bit mappings"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "swiotlb",
+  "a": {
+   "name": "swiotlb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "swiotlb",
+   "why": "bounce buffer size for DMA"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ramdisk_size",
+  "a": {
+   "name": "ramdisk_size",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ramdisk_size",
+   "why": "size of the old ramdisk"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "noresume",
+  "a": {
+   "name": "noresume",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "noresume",
+   "why": "skips hibernation resume"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nohibernate",
+  "a": {
+   "name": "nohibernate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nohibernate",
+   "why": "disables hibernation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "noefi",
+  "a": {
+   "name": "noefi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "noefi",
+   "why": "disables EFI runtime services"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mce",
+  "a": {
+   "name": "mce",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mce",
+   "why": "machine check exception options"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "keep_bootcon",
+  "a": {
+   "name": "keep_bootcon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "keep_bootcon",
+   "why": "keeps early console after boot"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hung_task_panic",
+  "a": {
+   "name": "hung_task_panic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hung_task_panic",
+   "why": "panics on a hung task"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ftrace",
+  "a": {
+   "name": "ftrace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ftrace",
+   "why": "enables function tracing at boot"
+  },
+  "b": {
+   "name": "ftrace",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: ftrace",
+   "why": "enables tracing at boot"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tp_printk",
+  "a": {
+   "name": "tp_printk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tp_printk",
+   "why": "sends trace events to printk"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kgdboc",
+  "a": {
+   "name": "kgdboc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kgdboc",
+   "why": "kernel debugger over a serial console"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kgdbwait",
+  "a": {
+   "name": "kgdbwait",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kgdbwait",
+   "why": "waits for a debugger before boot"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pcie_ports",
+  "a": {
+   "name": "pcie_ports",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pcie_ports",
+   "why": "PCIe port service handling"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ima",
+  "a": {
+   "name": "ima",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ima",
+   "why": "Integrity Measurement Architecture switch"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ima_appraise",
+  "a": {
+   "name": "ima_appraise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ima_appraise",
+   "why": "IMA appraisal mode"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "evm",
+  "a": {
+   "name": "evm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "evm",
+   "why": "Extended Verification Module switch"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "integrity_audit",
+  "a": {
+   "name": "integrity_audit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "integrity_audit",
+   "why": "audits integrity measurements"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "vmalloc",
+  "a": {
+   "name": "vmalloc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vmalloc",
+   "why": "size of the vmalloc area"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "percpu_alloc",
+  "a": {
+   "name": "percpu_alloc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "percpu_alloc",
+   "why": "per-CPU allocator mode"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "page_alloc.shuffle",
+  "a": {
+   "name": "page_alloc.shuffle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "page_alloc.shuffle",
+   "why": "shuffles the free page lists"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kfence.sample_interval",
+  "a": {
+   "name": "kfence.sample_interval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kfence.sample_interval",
+   "why": "KFENCE sampling interval"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "memblock",
+  "a": {
+   "name": "memblock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memblock",
+   "why": "early memory block allocator debugging"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "slab_merge",
+  "a": {
+   "name": "slab_merge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "slab_merge",
+   "why": "forces merging of slab caches"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "spec_store_bypass_disable",
+  "a": {
+   "name": "spec_store_bypass_disable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "spec_store_bypass_disable",
+   "why": "Speculative Store Bypass mitigation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "spectre_bhi",
+  "a": {
+   "name": "spectre_bhi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "spectre_bhi",
+   "why": "Branch History Injection mitigation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gather_data_sampling",
+  "a": {
+   "name": "gather_data_sampling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gather_data_sampling",
+   "why": "Downfall (GDS) mitigation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "reg_file_data_sampling",
+  "a": {
+   "name": "reg_file_data_sampling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "reg_file_data_sampling",
+   "why": "register file data sampling mitigation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mmio_stale_data",
+  "a": {
+   "name": "mmio_stale_data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mmio_stale_data",
+   "why": "MMIO stale data mitigation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "vmscape",
+  "a": {
+   "name": "vmscape",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vmscape",
+   "why": "VMscape mitigation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nopv",
+  "a": {
+   "name": "nopv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nopv",
+   "why": "disables paravirtual ops"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "amd_iommu",
+  "a": {
+   "name": "amd_iommu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "amd_iommu",
+   "why": "AMD IOMMU options"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nvme.quirks",
+  "a": {
+   "name": "nvme.quirks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nvme.quirks",
+   "why": "per-device NVMe quirk overrides"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "libata.force",
+  "a": {
+   "name": "libata.force",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "libata.force",
+   "why": "forces ATA link settings"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "disable_ipv6",
+  "a": {
+   "name": "disable_ipv6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "disable_ipv6",
+   "why": "turns off IPv6 at boot"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "workqueue.watchdog_thresh",
+  "a": {
+   "name": "workqueue.watchdog_thresh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "workqueue.watchdog_thresh",
+   "why": "workqueue stall threshold"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hardlockup_all_cpu_backtrace",
+  "a": {
+   "name": "hardlockup_all_cpu_backtrace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hardlockup_all_cpu_backtrace",
+   "why": "backtraces every CPU on a hard lockup"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "noxsaves",
+  "a": {
+   "name": "noxsaves",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "noxsaves",
+   "why": "disables XSAVES"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nospectre_v2",
+  "a": {
+   "name": "nospectre_v2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nospectre_v2",
+   "why": "turns off Spectre v2 mitigation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rcu_nocbs",
+  "a": null,
+  "b": {
+   "name": "rcu_nocbs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "offloads RCU callbacks from CPUs"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "printk.time",
+  "a": null,
+  "b": {
+   "name": "printk.time",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: printk.time",
+   "why": "timestamps kernel log messages"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "crashkernel",
+  "a": null,
+  "b": {
+   "name": "crashkernel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: crashkernel",
+   "why": "reserves memory for kdump"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kmemleak",
+  "a": null,
+  "b": {
+   "name": "kmemleak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: kmemleak",
+   "why": "enables kernel memory leak detector"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tsc",
+  "a": null,
+  "b": {
+   "name": "tsc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: tsc",
+   "why": "TSC clock source behaviour switch"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kvm.nx_huge_pages",
+  "a": null,
+  "b": {
+   "name": "kvm.nx_huge_pages",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: kvm.nx_huge_pages",
+   "why": "KVM huge page mitigation module parameter"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "debug_pagealloc",
+  "a": null,
+  "b": {
+   "name": "debug_pagealloc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: debug_pagealloc",
+   "why": "unmaps freed pages to catch use-after-free"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kpti",
+  "a": null,
+  "b": {
+   "name": "kpti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: kpti",
+   "why": "historical page-table isolation switch"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "numa_balancing",
+  "a": null,
+  "b": {
+   "name": "numa_balancing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: numa_balancing",
+   "why": "automatic NUMA page migration switch"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lapic",
+  "a": null,
+  "b": {
+   "name": "lapic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: lapic",
+   "why": "local APIC behaviour switch"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "psi",
+  "a": null,
+  "b": {
+   "name": "psi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: psi",
+   "why": "enables pressure stall information"
+  },
+  "batch": "batch-00.txt"
+ }
+]

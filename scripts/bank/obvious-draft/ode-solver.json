@@ -1,0 +1,102 @@
+[
+ {
+  "name": "Euler's method",
+  "aliases": [
+   "Euler",
+   "forward Euler",
+   "explicit Euler",
+   "Euler method"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Runge-Kutta 4",
+  "aliases": [
+   "RK4",
+   "Runge-Kutta",
+   "Runge Kutta",
+   "classical Runge-Kutta"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ode45",
+  "aliases": [
+   "MATLAB ode45",
+   "ode45 MATLAB"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Adams-Bashforth",
+  "aliases": [
+   "Adams Bashforth",
+   "AB method",
+   "Adams-Bashforth method"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Dormand-Prince",
+  "aliases": [
+   "Dormand Prince",
+   "DOPRI5",
+   "DP45",
+   "RK5(4)"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "BDF",
+  "aliases": [
+   "backward differentiation formula",
+   "BDF method",
+   "Backward Differentiation Formulas"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "solve_ivp",
+  "aliases": [
+   "scipy.integrate.solve_ivp",
+   "scipy solve_ivp",
+   "SciPy solve_ivp"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Heun's method",
+  "aliases": [
+   "Heun",
+   "improved Euler",
+   "explicit trapezoidal"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RKF45",
+  "aliases": [
+   "Runge-Kutta-Fehlberg",
+   "Runge Kutta Fehlberg",
+   "Fehlberg"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Adams-Moulton",
+  "aliases": [
+   "Adams Moulton",
+   "Adams-Moulton method"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Störmer-Verlet",
+  "aliases": [
+   "Stormer-Verlet",
+   "Verlet",
+   "leapfrog"
+  ],
+  "tier": "npe"
+ }
+]

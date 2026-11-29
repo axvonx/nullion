@@ -1,0 +1,121 @@
+[
+ {
+  "name": "SPE",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AVX512DQ",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SSE4A",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "I8MM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AVX512VP2INTERSECT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AVX512IFMA",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AVX-512",
+  "aliases": [
+   "Advanced Vector Extensions 512"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Zvbc",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SSE2",
+  "aliases": [
+   "Streaming SIMD Extensions 2"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "MMX",
+  "aliases": [
+   "Multimedia Acceleration eXtensions",
+   "multimedia extension",
+   "MMX instruction set",
+   "MMX technology",
+   "Intel MMX"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "AVX2",
+  "aliases": [
+   "Advanced Vector Extensions 2"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Zvfh",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AVX512VBMI",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Zvbb",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AVX512VBMI2",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MMI",
+  "aliases": [
+   "Loongson MMI"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AVX512ER",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "VIS",
+  "aliases": [
+   "Visual Instruction Set",
+   "SPARC VIS"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "IMCI",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Helium",
+  "aliases": [
+   "MVE"
+  ],
+  "tier": "Memory leak"
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "stream-processing-system": [
+  {
+   "name": "Boyer–Moore majority vote algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Category:Streaming: \"Boyer–Moore majority vote algorithm\"",
+   "why": "named one-pass stream algorithm"
+  },
+  {
+   "name": "Misra–Gries heavy hitters algorithm",
+   "aliases": [
+    "Misra–Gries summary"
+   ],
+   "judge": "race",
+   "evidence": "Category:Streaming: \"Misra–Gries heavy hitters algorithm\"",
+   "why": "named stream summary primitive"
+  },
+  {
+   "name": "Lossy Count Algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Category:Streaming: \"Lossy Count Algorithm\"",
+   "why": "deep streaming frequency primitive"
+  }
+ ],
+ "womm_candidates": [
+  "Boyer–Moore majority vote algorithm",
+  "Misra–Gries heavy hitters algorithm",
+  "Lossy Count Algorithm"
+ ],
+ "bitflip_candidates": [
+  "Boyer–Moore majority vote algorithm",
+  "Misra–Gries heavy hitters algorithm",
+  "Lossy Count Algorithm"
+ ]
+}

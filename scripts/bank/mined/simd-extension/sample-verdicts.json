@@ -1,0 +1,102 @@
+{
+ "SPE": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Synergistic Processing Element is the name of Cell's core type, a processing element rather than an instruction-set extension. Processor and architecture names are out of scope."
+ },
+ "AVX512DQ": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named AVX-512 subset (Doubleword and Quadword) that experts cite by name. Race condition suits a specialist's answer."
+ },
+ "SSE4A": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real AMD SSE extension (Barcelona era). Deep-cut name, so heisenbug fits."
+ },
+ "I8MM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Arm's Int8 matrix multiply feature, an Advanced SIMD (NEON) subset named as its own feature. It is vector-register ops, not a matrix unit like AMX or SME, so it stays in. Heisenbug fits."
+ },
+ "AVX512VP2INTERSECT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named AVX-512 subset (vp2intersect) cited by its own CPUID flag. Deep-internals tier fits."
+ },
+ "AVX512IFMA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named AVX-512 subset (integer fused multiply-add). Heisenbug fits."
+ },
+ "AVX-512": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Canonical x86 extension and a valid answer. Tier is one step high: the scope lists AVX-512 as a leak-tier example, and it is a familiar name, so leak is the closer fit than npe."
+ },
+ "Zvbc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "RISC-V vector carry-less multiply extension, named as its own subset of RVV. Heisenbug fits."
+ },
+ "SSE2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Canonical x86 extension. Null pointer exception matches the scope's example tier."
+ },
+ "MMX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Canonical first x86 vector extension. Off-by-one matches the scope's example tier."
+ },
+ "AVX2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Canonical x86 extension. Null pointer exception matches the scope's example tier."
+ },
+ "Zvfh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "RISC-V vector half-precision floating-point extension, named as its own subset. Heisenbug fits."
+ },
+ "AVX512VBMI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named AVX-512 subset (byte permute). Heisenbug fits."
+ },
+ "Zvbb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "RISC-V vector basic bit-manipulation extension, named as its own subset. Heisenbug fits."
+ },
+ "AVX512VBMI2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named AVX-512 subset (VBMI2). Heisenbug fits."
+ },
+ "MMI": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Loongson's MMI is explicitly in scope under MIPS. Race condition is one tier high, because it is a Loongson-specific deep cut; the scope example puts it at heisenbug."
+ },
+ "AVX512ER": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named AVX-512 subset from Xeon Phi (Knights Landing). Heisenbug fits."
+ },
+ "VIS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SPARC VIS is in scope. Null pointer exception matches the scope's example tier."
+ },
+ "IMCI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel's Initial Many Core Instructions, the Knights Corner vector extension. A real named extension. Heisenbug fits."
+ },
+ "Helium": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Arm's brand name for MVE on Cortex-M, explicitly in scope. Memory leak matches the scope's example tier."
+ }
+}

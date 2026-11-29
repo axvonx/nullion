@@ -7,7 +7,7 @@
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
 | 3d-model-file-format | Name a 3D model file format | data-graphics-algorithms | approved | 60 | 58 | 0 |
-| approximate-nearest-neighbor-index | Name an approximate nearest neighbor index | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| approximate-nearest-neighbor-index | Name an approximate nearest neighbor index | data-graphics-algorithms | draft | 61 | 57 | 0 |
 | clustering-algorithm | Name a clustering algorithm | data-graphics-algorithms | approved | 52 | 50 | 0 |
 | collision-detection-algorithm | Name a collision detection algorithm | data-graphics-algorithms | draft | 46 | 42 | 3 |
 | color-space | Name a color space | data-graphics-algorithms | draft | 73 | 70 | 1 |
@@ -19,10 +19,10 @@
 | concurrency-control-protocol | Name a concurrency control protocol | data-graphics-algorithms | draft | 61 | 57 | 1 |
 | conflict-free-replicated-data-type | Name a conflict-free replicated data type | data-graphics-algorithms | draft | 32 | 28 | 1 |
 | consensus-protocol | Name a consensus protocol | data-graphics-algorithms | draft | 68 | 64 | 0 |
-| cryptographic-hardness-assumption | Name a cryptographic hardness assumption | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| cryptographic-hardness-assumption | Name a cryptographic hardness assumption | data-graphics-algorithms | draft | 62 | 58 | 0 |
 | data-structure | Name a data structure | data-graphics-algorithms | approved | 181 | 2 | 0 |
 | database | Name a database | data-graphics-algorithms | approved | 84 | 79 | 0 |
-| distributed-hash-table | Name a distributed hash table | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| distributed-hash-table | Name a distributed hash table | data-graphics-algorithms | draft | 59 | 56 | 1 |
 | dynamic-programming-problem | Name a dynamic programming problem | data-graphics-algorithms | draft | 60 | 56 | 2 |
 | fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | game-ai-technique | Name a game AI technique | data-graphics-algorithms | draft | 0 | 0 | 7 |
@@ -39,9 +39,9 @@
 | mesh-simplification-algorithm | Name a mesh simplification algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | multiplication-algorithm | Name a multiplication algorithm | data-graphics-algorithms | draft | 0 | 0 | 7 |
 | non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 75 | 73 | 0 |
-| numerical-quadrature-rule | Name a numerical quadrature rule | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| numerical-quadrature-rule | Name a numerical quadrature rule | data-graphics-algorithms | draft | 64 | 60 | 0 |
 | numerical-root-finding-method | Name a numerical root-finding method | data-graphics-algorithms | draft | 28 | 24 | 2 |
-| ode-solver | Name an ODE solver | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| ode-solver | Name an ODE solver | data-graphics-algorithms | draft | 73 | 69 | 0 |
 | parsing-algorithm | Name a parsing algorithm | data-graphics-algorithms | draft | 39 | 35 | 0 |
 | physics-engine | Name a physics engine | data-graphics-algorithms | draft | 62 | 58 | 3 |
 | procedural-noise-function | Name a procedural noise function | data-graphics-algorithms | draft | 0 | 0 | 7 |
@@ -53,31 +53,31 @@
 | shading-technique | Name a shading technique | data-graphics-algorithms | approved | 81 | 61 | 0 |
 | sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 51 | 30 | 0 |
 | storage-engine | Name a storage engine | data-graphics-algorithms | draft | 64 | 60 | 1 |
-| stream-processing-system | Name a stream processing system | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| stream-processing-system | Name a stream processing system | data-graphics-algorithms | draft | 63 | 59 | 0 |
 | string-matching-algorithm | Name a string matching algorithm | data-graphics-algorithms | draft | 59 | 55 | 1 |
 | string-similarity-measure | Name a string similarity measure | data-graphics-algorithms | draft | 59 | 55 | 2 |
-| texture-compression-format | Name a texture compression format | data-graphics-algorithms | draft | 0 | 0 | 7 |
-| time-series-database | Name a time-series database | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| texture-compression-format | Name a texture compression format | data-graphics-algorithms | draft | 40 | 36 | 6 |
+| time-series-database | Name a time-series database | data-graphics-algorithms | draft | 58 | 54 | 1 |
 | video-codec | Name a video codec | data-graphics-algorithms | draft | 110 | 106 | 0 |
-| acpi-table | Name an ACPI table | hardware-security-history | draft | 0 | 0 | 7 |
+| acpi-table | Name an ACPI table | hardware-security-history | draft | 61 | 57 | 1 |
 | apple-macintosh-model | Name an Apple Macintosh model | hardware-security-history | draft | 66 | 62 | 1 |
 | arm-core | Name an ARM core | hardware-security-history | draft | 87 | 83 | 7 |
 | block-cipher | Name a block cipher | hardware-security-history | approved | 56 | 54 | 0 |
-| bluetooth-profile | Name a Bluetooth profile | hardware-security-history | draft | 0 | 0 | 7 |
+| bluetooth-profile | Name a Bluetooth profile | hardware-security-history | draft | 56 | 52 | 0 |
 | bootloader | Name a bootloader | hardware-security-history | draft | 62 | 58 | 0 |
 | bus-standard | Name a computer bus or peripheral interface standard | hardware-security-history | draft | 83 | 79 | 0 |
-| computing-benchmark | Name a computing benchmark | hardware-security-history | draft | 0 | 0 | 7 |
+| computing-benchmark | Name a computing benchmark | hardware-security-history | draft | 159 | 155 | 7 |
 | cpu-side-channel-attack | Name a CPU side-channel attack | hardware-security-history | approved | 59 | 57 | 0 |
-| cpu-socket | Name a CPU socket | hardware-security-history | draft | 0 | 0 | 7 |
+| cpu-socket | Name a CPU socket | hardware-security-history | draft | 77 | 73 | 3 |
 | cryptographic-attack | Name a cryptographic attack | hardware-security-history | draft | 102 | 98 | 1 |
 | cryptographic-hash-function | Name a cryptographic hash function | hardware-security-history | approved | 53 | 51 | 0 |
-| dec-computer | Name a Digital Equipment Corporation computer | hardware-security-history | draft | 0 | 0 | 7 |
+| dec-computer | Name a Digital Equipment Corporation computer | hardware-security-history | draft | 58 | 54 | 0 |
 | defunct-computer-company | Name a computer hardware company that no longer exists | hardware-security-history | draft | 521 | 517 | 13 |
-| disassembler | Name a disassembler or decompiler | hardware-security-history | draft | 0 | 0 | 7 |
-| elliptic-curve | Name an elliptic curve | hardware-security-history | draft | 0 | 0 | 7 |
+| disassembler | Name a disassembler or decompiler | hardware-security-history | draft | 61 | 58 | 0 |
+| elliptic-curve | Name an elliptic curve | hardware-security-history | draft | 68 | 64 | 0 |
 | error-code | Name an error-detecting or error-correcting code | hardware-security-history | draft | 87 | 83 | 0 |
 | exploit-mitigation | Name an exploit mitigation | hardware-security-history | draft | 61 | 57 | 1 |
-| floating-point-format | Name a floating-point format | hardware-security-history | draft | 0 | 0 | 7 |
+| floating-point-format | Name a floating-point format | hardware-security-history | draft | 59 | 55 | 0 |
 | fuzzer | Name a fuzzer | hardware-security-history | draft | 77 | 73 | 0 |
 | gpu-microarchitecture | Name a GPU microarchitecture | hardware-security-history | draft | 72 | 68 | 0 |
 | hardware-description-language | Name a hardware description language | hardware-security-history | draft | 58 | 54 | 4 |
@@ -136,18 +136,18 @@
 | orm | Name an ORM | languages-tools | draft | 63 | 59 | 1 |
 | package-manager | Name a package manager | languages-tools | draft | 68 | 64 | 1 |
 | parser-generator | Name a parser generator | languages-tools | draft | 66 | 62 | 1 |
-| profiler | Name a profiler | languages-tools | draft | 0 | 0 | 7 |
+| profiler | Name a profiler | languages-tools | draft | 78 | 74 | 0 |
 | programming-language | Name a programming language | languages-tools | approved | 1875 | 1854 | 0 |
 | programming-paradigm | Name a programming paradigm | languages-tools | draft | 83 | 79 | 0 |
 | python-stdlib-module | Name a Python standard library module | languages-tools | approved | 267 | 265 | 0 |
 | refactoring | Name a refactoring | languages-tools | draft | 0 | 0 | 7 |
-| rust-crate | Name a Rust crate | languages-tools | draft | 0 | 0 | 7 |
+| rust-crate | Name a Rust crate | languages-tools | draft | 876 | 872 | 3 |
 | software-license | Name a software license | languages-tools | approved | 432 | 430 | 0 |
-| software-metric | Name a software metric | languages-tools | draft | 0 | 0 | 7 |
+| software-metric | Name a software metric | languages-tools | draft | 75 | 71 | 0 |
 | state-management-library | Name a state management library | languages-tools | draft | 61 | 57 | 1 |
 | static-analysis-tool | Name a static analysis tool | languages-tools | draft | 112 | 108 | 1 |
 | static-site-generator | Name a static site generator | languages-tools | draft | 368 | 366 | 3 |
-| template-engine | Name a template engine | languages-tools | draft | 0 | 0 | 7 |
+| template-engine | Name a template engine | languages-tools | draft | 68 | 64 | 1 |
 | terminal-emulator | Name a terminal emulator | languages-tools | draft | 77 | 73 | 0 |
 | test-framework | Name a test framework | languages-tools | draft | 79 | 75 | 0 |
 | testing-technique | Name a software testing technique | languages-tools | draft | 110 | 106 | 1 |
@@ -166,10 +166,10 @@
 | erasure-code | Name an erasure code | os-systems | draft | 0 | 0 | 7 |
 | filesystem | Name a filesystem | os-systems | approved | 101 | 99 | 0 |
 | http-status-code | Name an HTTP status code | os-systems | approved | 62 | 60 | 0 |
-| ieee-802-standard | Name an IEEE 802 standard | os-systems | draft | 0 | 0 | 7 |
+| ieee-802-standard | Name an IEEE 802 standard | os-systems | draft | 105 | 101 | 0 |
 | kubernetes-resource-kind | Name a Kubernetes resource kind | os-systems | approved | 67 | 65 | 0 |
 | linux-boot-parameter | Name a Linux kernel boot parameter | os-systems | draft | 148 | 144 | 2 |
-| linux-capability | Name a Linux capability | os-systems | draft | 0 | 0 | 7 |
+| linux-capability | Name a Linux capability | os-systems | draft | 41 | 37 | 0 |
 | linux-device-node | Name a Linux device node | os-systems | approved | 114 | 109 | 0 |
 | linux-errno | Name a Linux errno value | os-systems | draft | 152 | 148 | 0 |
 | linux-ioctl-request | Name a Linux ioctl request | os-systems | draft | 0 | 0 | 7 |

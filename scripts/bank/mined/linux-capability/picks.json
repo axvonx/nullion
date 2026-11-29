@@ -1,0 +1,14 @@
+{
+ "womm_candidates": [
+  "CAP_SYS_RAWIO",
+  "CAP_BPF",
+  "CAP_PERFMON",
+  "CAP_CHECKPOINT_RESTORE"
+ ],
+ "bitflip_candidates": [
+  "CAP_LINUX_IMMUTABLE",
+  "CAP_SYS_TTY_CONFIG",
+  "CAP_AUDIT_READ",
+  "CAP_SYS_PACCT"
+ ]
+}

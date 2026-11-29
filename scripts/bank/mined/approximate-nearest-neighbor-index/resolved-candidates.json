@@ -1,0 +1,53 @@
+{
+ "approximate-nearest-neighbor-index": [
+  {
+   "name": "ScaNN",
+   "aliases": [],
+   "judge": "race",
+   "why": "Google's named ANN library and anisotropic quantization method"
+  },
+  {
+   "name": "DiskANN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "disk-resident graph index from Microsoft Research"
+  },
+  {
+   "name": "SPANN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "disk-resident inverted index with memory-resident centroids"
+  },
+  {
+   "name": "FAISS",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named similarity search library"
+  },
+  {
+   "name": "additive quantization",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named AQ quantization family; evidence is only an API class name"
+  },
+  {
+   "name": "KD-tree",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "tree-based ANN, forests; listed as an example answer in scope"
+  },
+  {
+   "name": "vp-tree",
+   "aliases": [],
+   "judge": "leak",
+   "why": "metric-space tree method"
+  },
+  {
+   "name": "ball tree",
+   "aliases": [],
+   "judge": "leak",
+   "why": "metric-space tree method"
+  }
+ ]
+}

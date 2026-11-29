@@ -1,0 +1,89 @@
+## source: google/fuzzbench/fuzzers (dir names)
+afl
+afl_2_52_b
+afl_qemu
+afl_random_favored
+afl_virginmap
+aflcc
+aflfast
+aflplusplus
+aflplusplus_frida
+aflplusplus_qemu
+aflplusplus_um_parallel
+aflplusplus_um_prioritize
+aflplusplus_um_prioritize_75
+aflplusplus_um_random
+aflplusplus_um_random_75
+aflpp_random_default
+aflpp_random_no_favs
+aflpp_random_wrs
+aflpp_random_wrs_rf
+aflpp_random_wrs_rf_rp
+aflpp_random_wrs_rp
+aflsmart
+aflsmart_plusplus
+centipede
+centipede_function_filter
+coverage
+darwin
+eclipser
+eclipser_aflplusplus
+eclipser_new
+ecofuzz
+fafuzz
+fairfuzz
+fuzzolic_aflplusplus_fuzzy
+fuzzolic_aflplusplus_z3
+glibfuzzer
+gramatron
+grimoire
+hastefuzz
+honggfuzz
+honggfuzz_qemu
+honggfuzz_um_parallel
+honggfuzz_um_prioritize
+honggfuzz_um_prioritize_75
+honggfuzz_um_random
+honggfuzz_um_random_75
+klee
+lafintel
+learnperffuzz
+libafl
+libafl_libfuzzer
+libfuzzer
+manul
+mopt
+nautilus
+neuzz
+pastis
+pythia_bb
+pythia_effect_bb
+symcc_afl
+symcc_afl_single
+symcc_aflplusplus
+symcc_aflplusplus_single
+symqemu_aflplusplus
+symsan
+token_level
+tortoisefuzz
+weizz_qemu
+wingfuzz
+## source: Repology gentoo_ovl_pentoo category app-fuzz (package names)
+app-fuzz/0d1n
+app-fuzz/bed
+app-fuzz/fuzzdb
+app-fuzz/http-fuzz
+app-fuzz/protos-bin
+app-fuzz/slowhttptest
+app-fuzz/smtp-fuzz
+app-fuzz/snmp-fuzzer
+## source: kernel (head nouns: fuzzer)
+## source: src/llvm (head nouns: fuzzer)
+     2  run fuzzer
+     2  llvm fuzzer
+     2  build fuzzer
+## source: src/rust (head nouns: fuzzer)
+## source: src/linux (head nouns: fuzzer)
+## source: src/freebsd (head nouns: fuzzer)
+## source: src/cpython (head nouns: fuzzer)
+## source: src/openjdk (head nouns: fuzzer)

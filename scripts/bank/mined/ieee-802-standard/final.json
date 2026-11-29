@@ -1,0 +1,452 @@
+{
+ "ieee-802-standard": [
+  {
+   "name": "802.10",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "802.11",
+   "aliases": [
+    "Wi-Fi"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "802.11a",
+   "aliases": [
+    "802.11a-1999"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "802.11ac",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "802.11ad",
+   "aliases": [
+    "WiGig"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "802.11af",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "802.11ah",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.11ai",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.11b",
+   "aliases": [
+    "802.11b-1999"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "802.11bb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "802.11c",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "802.11d",
+   "aliases": [
+    "802.11d-2001"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "802.11e",
+   "aliases": [
+    "802.11e-2005"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "802.11g",
+   "aliases": [
+    "802.11g-2003"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "802.11h",
+   "aliases": [
+    "802.11h-2003"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "802.11i",
+   "aliases": [
+    "802.11i-2004"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "802.11j",
+   "aliases": [
+    "802.11j-2004"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "802.11k",
+   "aliases": [
+    "802.11k-2008"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "802.11mc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "802.11n",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "802.11p",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "802.11r",
+   "aliases": [
+    "802.11r-2008"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "802.11s",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.11u",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.11v",
+   "aliases": [
+    "802.11v-2011"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "802.11w",
+   "aliases": [
+    "802.11w-2009"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "802.11y",
+   "aliases": [
+    "802.11y-2008"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "802.15.4",
+   "aliases": [
+    "Zigbee"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "802.15.4a",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.15.6",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.16",
+   "aliases": [
+    "WiMAX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "802.19",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "802.1AE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.1D",
+   "aliases": [
+    "Spanning Tree Protocol",
+    "STP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "802.1Q",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "802.1X",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "802.1ad",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "802.1ag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.1ah",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.2",
+   "aliases": [
+    "Logical link control"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "802.20",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.21",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.22",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "802.3",
+   "aliases": [
+    "Ethernet"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "802.6",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "802.1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.15",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.1aq",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "802.1p",
+   "aliases": [
+    "IEEE P802.1p"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Provider Backbone Bridge Traffic Engineering",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multiple Spanning Tree Protocol",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Link Layer Discovery Protocol",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Resilient Packet Ring",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Token Ring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "Token bus network",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "100BaseVG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "10BROAD36",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "10BASE2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "10BASE5",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fast Ethernet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gigabit Ethernet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "10 Gigabit Ethernet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "100 Gigabit Ethernet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "25 Gigabit Ethernet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Terabit Ethernet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "2.5GBASE-T and 5GBASE-T",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Energy-Efficient Ethernet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Power over Ethernet",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BroadR-Reach",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ethernet in the first mile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "10G-EPON",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EPON Protocol over Coax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Audio Video Bridging",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Time-Sensitive Networking",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stream Reservation Protocol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data center bridging",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inter-Access Point Protocol",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "ieee-802-standard": [
+   "IEEE",
+   "802"
+  ]
+ }
+}

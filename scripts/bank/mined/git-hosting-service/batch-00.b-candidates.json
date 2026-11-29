@@ -1,0 +1,145 @@
+{
+ "git-hosting-service": [
+  {
+   "name": "GitHub",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "GitHub in both Wikipedia category lists",
+   "why": "hosted forge, universally known"
+  },
+  {
+   "name": "GitLab",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "GitLab in both Wikipedia category lists",
+   "why": "hosted and self-hosted forge"
+  },
+  {
+   "name": "Bitbucket",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Bitbucket in both Wikipedia category lists",
+   "why": "Atlassian hosted git forge"
+  },
+  {
+   "name": "Codeberg",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Codeberg in both Wikipedia category lists",
+   "why": "community forge, Gitea-based"
+  },
+  {
+   "name": "SourceForge",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SourceForge in both Wikipedia and kernel lists",
+   "why": "long-running hosted forge"
+  },
+  {
+   "name": "Gitea",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Gitea in Wikipedia Category:Git (software)",
+   "why": "self-hosted forge software"
+  },
+  {
+   "name": "Forgejo",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Forgejo in Wikipedia Category:Git (software)",
+   "why": "self-hosted forge, Gitea fork"
+  },
+  {
+   "name": "Gitee",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gitee in both Wikipedia category lists",
+   "why": "large hosted forge, China"
+  },
+  {
+   "name": "Gitorious",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gitorious in both Wikipedia category lists",
+   "why": "historical git hosting, defunct"
+  },
+  {
+   "name": "Launchpad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Launchpad (website) in both Wikipedia category lists",
+   "why": "Canonical's forge, Bazaar-era"
+  },
+  {
+   "name": "Apache Allura",
+   "aliases": [
+    "Allura"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache Allura in both Wikipedia category lists",
+   "why": "Apache forge, hosts git among VCSs"
+  },
+  {
+   "name": "GForge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GForge in both Wikipedia category lists",
+   "why": "self-hosted forge with git"
+  },
+  {
+   "name": "Tuleap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tuleap in both Wikipedia category lists",
+   "why": "self-hosted forge with git"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Gitorious",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gitorious in both Wikipedia category lists",
+   "why": "defunct, feels obscure"
+  },
+  {
+   "name": "Gitee",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gitee in both Wikipedia category lists",
+   "why": "feels obscure to Western players"
+  },
+  {
+   "name": "Launchpad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Launchpad (website) in both Wikipedia category lists",
+   "why": "sounds clever, Canonical-era forge"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Apache Allura",
+   "aliases": [
+    "Allura"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache Allura in both Wikipedia category lists",
+   "why": "Apache forge, few know it"
+  },
+  {
+   "name": "GForge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GForge in both Wikipedia category lists",
+   "why": "self-hosted forge, deep cut"
+  },
+  {
+   "name": "Tuleap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tuleap in both Wikipedia category lists",
+   "why": "niche self-hosted forge"
+  }
+ ]
+}

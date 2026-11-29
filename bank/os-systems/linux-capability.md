@@ -2,11 +2,53 @@
 id: linux-capability · domain: os-systems · status: draft
 > Any CAP_ name defined in capabilities(7) for the current Linux kernel.
 
-## Inbox
-- CAP_NET_ADMIN (suggested: off-by-one)
-- CAP_SYS_ADMIN (suggested: off-by-one)
-- CAP_CHOWN (suggested: off-by-one)
-- CAP_LEASE (suggested: heisenbug)
-- CAP_IPC_OWNER (suggested: heisenbug)
-- CAP_CHECKPOINT_RESTORE (suggested: heisenbug)
-- CAP_WAKE_ALARM (suggested: heisenbug)
+## Off-by-one
+- CAP_SETUID | SETUID (auto)
+- CAP_SYS_ADMIN | SYS_ADMIN (auto)
+
+## Works on my machine
+- CAP_BPF
+- CAP_PERFMON
+- CAP_SYS_RAWIO
+
+## Null pointer exception
+- CAP_SETPCAP (auto)
+- CAP_CHOWN | CHOWN (auto)
+- CAP_DAC_OVERRIDE | DAC_OVERRIDE (auto)
+- CAP_KILL | KILL (auto)
+- CAP_NET_ADMIN | NET_ADMIN (auto)
+- CAP_NET_BIND_SERVICE | NET_BIND_SERVICE (auto)
+- CAP_NET_RAW | NET_RAW (auto)
+- CAP_SETGID (auto)
+- CAP_SYS_PTRACE | SYS_PTRACE (auto)
+- CAP_SYS_NICE | SYS_NICE (auto)
+
+## Heisenbug
+- CAP_CHECKPOINT_RESTORE (auto)
+- CAP_MAC_OVERRIDE (auto)
+- CAP_AUDIT_WRITE (auto)
+- CAP_FSETID (auto)
+- CAP_LINUX_IMMUTABLE (auto)
+- CAP_MKNOD (auto)
+- CAP_NET_BROADCAST (auto)
+- CAP_SETFCAP (auto)
+- CAP_SYSLOG (auto)
+- CAP_SYS_BOOT (auto)
+- CAP_SYS_CHROOT (auto)
+- CAP_SYS_MODULE (auto)
+- CAP_SYS_TTY_CONFIG (auto)
+- CAP_AUDIT_CONTROL (auto)
+- CAP_BLOCK_SUSPEND (auto)
+- CAP_IPC_LOCK (auto)
+- CAP_IPC_OWNER (auto)
+- CAP_LEASE (auto)
+- CAP_MAC_ADMIN (auto)
+- CAP_SYS_PACCT (auto)
+- CAP_SYS_TIME | SYS_TIME (auto)
+- CAP_DAC_READ_SEARCH | DAC_READ_SEARCH (auto)
+- CAP_FOWNER (auto)
+- CAP_SYS_RESOURCE | SYS_RESOURCE (auto)
+- CAP_WAKE_ALARM (auto)
+
+## Bit Flip
+- CAP_AUDIT_READ

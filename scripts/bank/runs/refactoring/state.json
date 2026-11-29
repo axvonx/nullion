@@ -1,0 +1,66 @@
+{
+ "id": "refactoring",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T07:46:48+00:00",
+   "seconds": 26,
+   "finished": "2026-11-29T07:47:13+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T07:47:13+00:00",
+   "seconds": 1,
+   "finished": "2026-11-29T07:47:14+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T07:47:14+00:00",
+   "seconds": 22,
+   "finished": "2026-11-29T07:47:36+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T07:47:36+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:47:36+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T07:47:36+00:00",
+   "seconds": 10,
+   "finished": "2026-11-29T07:47:46+00:00"
+  },
+  "merge": {
+   "status": "failed",
+   "started": "2026-11-29T07:47:46+00:00",
+   "seconds": 0,
+   "error": "refactoring: only 6 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 4, pass B kept 6 of 135 harvested lines"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/refactoring.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 135,
+  "summary": "refactoring: 134 mined lines from 1 sources -> 1 batches in scripts/bank/mined/refactoring"
+ },
+ "filter": [
+  "batch-00.a: 4 kept",
+  "batch-00.b: 6 kept"
+ ],
+ "compare": "refactoring: 4 agreed, 2 disputed (33%) across 1 batches",
+ "escalate": "2 disputes -> 2 kept (1 low-confidence -> Inbox), 0 dropped"
+}

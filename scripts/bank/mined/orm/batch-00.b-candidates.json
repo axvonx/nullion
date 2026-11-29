@@ -1,0 +1,44 @@
+{
+ "orm": [
+  {
+   "name": "Hibernate",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "libhibernate3-java (Debian package for Hibernate)",
+   "why": "best-known Java ORM"
+  },
+  {
+   "name": "EclipseLink",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "eclipselink (Repology Java package)",
+   "why": "JPA reference implementation, Java specialists"
+  },
+  {
+   "name": "OpenJPA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "openjpa (Repology Java package)",
+   "why": "Apache JPA implementation, niche"
+  },
+  {
+   "name": "Java Data Objects",
+   "aliases": [
+    "JDO"
+   ],
+   "judge": "race",
+   "evidence": "libjdo-api-java (Debian JDO API package)",
+   "why": "object-persistence standard, deep Java cut"
+  }
+ ],
+ "womm_candidates": [
+  "EclipseLink",
+  "OpenJPA",
+  "Java Data Objects"
+ ],
+ "bitflip_candidates": [
+  "Java Data Objects",
+  "OpenJPA",
+  "EclipseLink"
+ ]
+}

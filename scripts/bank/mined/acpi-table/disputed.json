@@ -1,0 +1,270 @@
+[
+ {
+  "name": "FADT",
+  "a": {
+   "name": "FADT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "fixed ACPI hardware table"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RSDT",
+  "a": {
+   "name": "RSDT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "root system description table"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XSDT",
+  "a": {
+   "name": "XSDT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "64-bit root system description table"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IORT",
+  "a": {
+   "name": "IORT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "ARM I/O remapping table"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TPM2",
+  "a": {
+   "name": "TPM2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "TPM 2.0 interface table"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BGRT",
+  "a": {
+   "name": "BGRT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "graphics resource table",
+   "why": "boot logo table"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IVRS",
+  "a": {
+   "name": "IVRS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "AMD-Vi IOMMU table"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WAET",
+  "a": {
+   "name": "WAET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "windows ACPI emulated devices table"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CSRT",
+  "a": {
+   "name": "CSRT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "ARM core resource table"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SLIC",
+  "a": {
+   "name": "SLIC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "software licensing table",
+   "why": "OEM software licensing table"
+  },
+  "b": {
+   "name": "SLIC",
+   "aliases": [
+    "software licensing table",
+    "licensing table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "software licensing table",
+   "why": "OEM licensing table"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FACS",
+  "a": {
+   "name": "FACS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "firmware ACPI control structure with waking vector"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FPDT",
+  "a": null,
+  "b": {
+   "name": "FPDT",
+   "aliases": [
+    "performance data table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "performance data table",
+   "why": "firmware performance data table"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MAT",
+  "a": null,
+  "b": {
+   "name": "MAT",
+   "aliases": [
+    "memory attribute table",
+    "memory attributes table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory attribute table",
+   "why": "memory attributes table, ACPI 6 era"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PCCT",
+  "a": null,
+  "b": {
+   "name": "PCCT",
+   "aliases": [
+    "communications channel table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "communications channel table",
+   "why": "platform communications channel table"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PMTT",
+  "a": null,
+  "b": {
+   "name": "PMTT",
+   "aliases": [
+    "memory topology table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory topology table",
+   "why": "platform memory topology table"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RAS2",
+  "a": null,
+  "b": {
+   "name": "RAS2",
+   "aliases": [
+    "ras2 feature table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ras2 feature table",
+   "why": "RAS2 feature table"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RASF",
+  "a": null,
+  "b": {
+   "name": "RASF",
+   "aliases": [
+    "ras feature table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ras feature table",
+   "why": "RAS feature table"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MPST",
+  "a": null,
+  "b": {
+   "name": "MPST",
+   "aliases": [
+    "power state table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "power state table",
+   "why": "memory power state table"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PBT",
+  "a": null,
+  "b": {
+   "name": "PBT",
+   "aliases": [
+    "platform binary table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "platform binary table",
+   "why": "platform binary table, ACPI 6 era"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RSDP",
+  "a": null,
+  "b": {
+   "name": "RSDP",
+   "aliases": [
+    "rsdp table"
+   ],
+   "judge": "npe",
+   "evidence": "rsdp table",
+   "why": "root pointer entry point"
+  },
+  "batch": "batch-00.txt"
+ }
+]

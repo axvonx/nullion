@@ -1,0 +1,150 @@
+[
+ {
+  "name": "Cray-1",
+  "aliases": [
+   "Cray 1"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CDC 6600",
+  "aliases": [
+   "CDC6600",
+   "Control Data 6600"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Connection Machine",
+  "aliases": [
+   "CM-2",
+   "CM-5"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Cray X-MP",
+  "aliases": [
+   "Cray XMP",
+   "Cray X MP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cray Y-MP",
+  "aliases": [
+   "Cray YMP",
+   "Cray Y MP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cray-2",
+  "aliases": [
+   "Cray 2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CDC 7600",
+  "aliases": [
+   "CDC7600",
+   "Control Data 7600"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ILLIAC IV",
+  "aliases": [
+   "ILLIAC 4",
+   "Illiac Four"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Intel Paragon",
+  "aliases": [
+   "Paragon XPS",
+   "Intel XP/S"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Numerical Wind Tunnel",
+  "aliases": [
+   "Fujitsu Numerical Wind Tunnel",
+   "NWT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Beowulf",
+  "aliases": [
+   "Beowulf cluster",
+   "Beowulf class"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cray T3E",
+  "aliases": [
+   "T3E",
+   "Cray T3E-900"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cray T3D",
+  "aliases": [
+   "T3D",
+   "Cray T3D MPP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IBM SP2",
+  "aliases": [
+   "SP2",
+   "IBM SP-2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MasPar MP-1",
+  "aliases": [
+   "MP-1",
+   "MasPar MP1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nCUBE",
+  "aliases": [
+   "nCUBE 2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Hitachi SR2201",
+  "aliases": [
+   "SR2201"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NEC SX-4",
+  "aliases": [
+   "SX-4",
+   "NEC SX4"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Intel ASCI Red",
+  "aliases": [
+   "ASCI Option Red",
+   "ASCI Red"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,91 @@
+{
+ "error": "collision-detection-algorithm: only 4 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "plan": {
+  "listings": [
+   {
+    "repo": "bulletphysics/bullet3",
+    "path": "src/BulletCollision/BroadphaseCollision",
+    "type": "file"
+   },
+   {
+    "repo": "bulletphysics/bullet3",
+    "path": "src/BulletCollision/NarrowPhaseCollision",
+    "type": "file"
+   },
+   {
+    "repo": "bulletphysics/bullet3",
+    "path": "src/BulletCollision/CollisionDispatch",
+    "type": "file"
+   },
+   {
+    "repo": "jrouwe/JoltPhysics",
+    "path": "Jolt/Geometry",
+    "type": "file"
+   }
+  ],
+  "repology": [
+   {
+    "repo": "hackage",
+    "category": "Algorithms"
+   }
+  ],
+  "wiki": [
+   "Category:Collision"
+  ],
+  "heads": [
+   "sweep and prune",
+   "bounding volume hierarchy",
+   "spatial hash",
+   "k-d tree",
+   "quadtree",
+   "octree",
+   "AABB tree"
+  ],
+  "trees": [
+   "kernel",
+   "src/llvm"
+  ],
+  "covers": {
+   "Broad-phase partitioning": [
+    "bulletphysics/bullet3/src/BulletCollision/BroadphaseCollision",
+    "Category:Collision",
+    "kernel"
+   ],
+   "Sweep methods": [
+    "bulletphysics/bullet3/src/BulletCollision/BroadphaseCollision",
+    "Category:Collision"
+   ],
+   "Convex narrow phase": [
+    "bulletphysics/bullet3/src/BulletCollision/NarrowPhaseCollision",
+    "jrouwe/JoltPhysics/Jolt/Geometry",
+    "hackage/Algorithms"
+   ],
+   "Separating-axis tests": [
+    "jrouwe/JoltPhysics/Jolt/Geometry",
+    "bulletphysics/bullet3/src/BulletCollision/CollisionDispatch"
+   ],
+   "Feature-based tracking": [
+    "bulletphysics/bullet3/src/BulletCollision/NarrowPhaseCollision",
+    "bulletphysics/bullet3/src/BulletCollision/CollisionDispatch"
+   ],
+   "Mesh and triangle tests": [
+    "bulletphysics/bullet3/src/BulletCollision/CollisionDispatch",
+    "jrouwe/JoltPhysics/Jolt/Geometry"
+   ],
+   "Continuous collision detection": [
+    "bulletphysics/bullet3/src/BulletCollision/NarrowPhaseCollision",
+    "Category:Collision"
+   ],
+   "Hierarchical polyhedral point location reused for contact tests": [
+    "bulletphysics/bullet3/src/BulletCollision/BroadphaseCollision",
+    "hackage/Algorithms"
+   ]
+  },
+  "context": [
+   "collision",
+   "intersection",
+   "overlap",
+   "convex"
+  ]
+ }
+}

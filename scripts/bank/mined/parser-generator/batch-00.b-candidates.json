@@ -1,0 +1,154 @@
+{
+ "parser-generator": [
+  {
+   "name": "yacc",
+   "aliases": [
+    "Berkeley Yacc"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Yacc; Berkeley Yacc",
+   "why": "classic LALR generator"
+  },
+  {
+   "name": "bison",
+   "aliases": [
+    "GNU Bison"
+   ],
+   "judge": "off-by-one",
+   "evidence": "GNU Bison",
+   "why": "GNU yacc successor"
+  },
+  {
+   "name": "ANTLR",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ANTLR",
+   "why": "widely used LL generator"
+  },
+  {
+   "name": "Lemon",
+   "aliases": [
+    "Lemon parser generator"
+   ],
+   "judge": "npe",
+   "evidence": "Lemon (parser generator)",
+   "why": "SQLite's LALR generator"
+  },
+  {
+   "name": "JavaCC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JavaCC",
+   "why": "Java LL generator"
+  },
+  {
+   "name": "Coco/R",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Coco/R",
+   "why": "named LL generator family"
+  },
+  {
+   "name": "SableCC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SableCC",
+   "why": "Java LALR generator"
+  },
+  {
+   "name": "PLY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PLY (software)",
+   "why": "Python lex-yacc generator"
+  },
+  {
+   "name": "JetPAG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JetPAG",
+   "why": "named PEG-style generator"
+  },
+  {
+   "name": "OMeta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OMeta",
+   "why": "pattern-matching parser generator language"
+  },
+  {
+   "name": "GOLD",
+   "aliases": [
+    "GOLD Parser"
+   ],
+   "judge": "race",
+   "evidence": "GOLD (parser)",
+   "why": "GOLD parser builder system"
+  },
+  {
+   "name": "META II",
+   "aliases": [
+    "Meta-II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "META II",
+   "why": "historical compiler-compiler"
+  },
+  {
+   "name": "TMG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TMG (language)",
+   "why": "1960s transmogrifier compiler-compiler"
+  },
+  {
+   "name": "TREE-META",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TREE-META",
+   "why": "historical tree-based compiler-compiler"
+  },
+  {
+   "name": "tree-sitter",
+   "aliases": [
+    "Tree-sitter (parser generator)"
+   ],
+   "judge": "npe",
+   "evidence": "Tree-sitter (parser generator)",
+   "why": "incremental editor parser generator"
+  },
+  {
+   "name": "Xtext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xtext",
+   "why": "language-workbench parser generation"
+  },
+  {
+   "name": "SDF",
+   "aliases": [
+    "Syntax Definition Formalism"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Syntax Definition Formalism",
+   "why": "SDF with SGLR generator"
+  },
+  {
+   "name": "Compiler Description Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compiler Description Language",
+   "why": "historical compiler-writing language"
+  }
+ ],
+ "womm_candidates": [
+  "OMeta",
+  "TREE-META",
+  "META II"
+ ],
+ "bitflip_candidates": [
+  "Compiler Description Language",
+  "SDF",
+  "GOLD"
+ ]
+}

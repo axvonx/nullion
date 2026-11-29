@@ -1,0 +1,50 @@
+drafted scripts/bank/scopes/socket-address-family.md (LLM draft: the owner vetoes)
+
+== pipeline socket-address-family: scripts/bank/pipeline.py socket-address-family
+[socket-address-family] plan: running...
+[socket-address-family] plan: done in 34s
+[socket-address-family] harvest: running...
+[socket-address-family] harvest: done in 11s
+[socket-address-family] filter: running...
+  socket-address-family: batch-00.b: 25 kept
+  socket-address-family: batch-00.a: 25 kept
+[socket-address-family] filter: done in 77s
+[socket-address-family] compare: running...
+[socket-address-family] compare: done in 0s
+[socket-address-family] escalate: running...
+[socket-address-family] escalate: done in 0s
+[socket-address-family] merge: running...
+[socket-address-family] merge: done in 9s
+[socket-address-family] obvious: running...
+[socket-address-family] obvious: done in 16s
+[socket-address-family] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 26/60 real probe answers playable (43%); 1 Inbox-only, 33 added to the Inbox; misses: AF_NETROM, AF_LINK, AF_IRDA, AF_DECnet, AF_ISDN, AF_ROSE, AF_SNA, AF_ECONET, AF_PPPOX, AF_CAIF, AF_HYPERV, AF_NETBEUI ... (design/recall/socket-address-family-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! socket-address-family: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox socket-address-family: scripts/bank/promote-inbox.py socket-address-family
+socket-address-family: 34 promoted
+34 Inbox lines promoted
+
+== pipeline socket-address-family (from recall): scripts/bank/pipeline.py socket-address-family --from recall
+[socket-address-family] plan: done (skipped)
+[socket-address-family] harvest: done (skipped)
+[socket-address-family] filter: done (skipped)
+[socket-address-family] compare: done (skipped)
+[socket-address-family] escalate: done (skipped)
+[socket-address-family] merge: done (skipped)
+[socket-address-family] obvious: done (skipped)
+[socket-address-family] recall: running...
+[socket-address-family] recall: done in 0s
+[socket-address-family] dupes: running...
+[socket-address-family] dupes: done in 0s
+[socket-address-family] links: running...
+[socket-address-family] links: done in 27s
+[socket-address-family] precision: running...
+[socket-address-family] precision: done in 27s
+[socket-address-family] report: running...
+[socket-address-family] report: done in 0s
+[socket-address-family] COMPLETE (still status: draft). Report: bank/reports/socket-address-family.md
+[socket-address-family] NEEDS A LOOK: scripts/bank/plans/socket-address-family.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[socket-address-family] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (AF_QIPCRTR; AF_NETLINK, AF_ALG, AF_XDP): the owner vets them
+[socket-address-family] NEEDS A LOOK: scripts/bank/obvious-draft/socket-address-family.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

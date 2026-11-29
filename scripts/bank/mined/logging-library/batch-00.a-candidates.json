@@ -1,0 +1,55 @@
+{
+  "logging-library": [
+    {
+      "name": "log4j",
+      "aliases": ["log4j12"],
+      "judge": "off-by-one",
+      "evidence": "log4j12 (Repology opensuse_leap_15_6, Development/Libraries/Java: log4j12, log4j12-mini)",
+      "why": "Log4j 1.x package name; the same project as log4j 2 under the name log4j"
+    },
+    {
+      "name": "SLF4J",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "slf4j (Repology opensuse_leap_15_6, Development/Libraries/Java)",
+      "why": "Facade over several logging backends, named as such in its project and in the Java ecosystem"
+    },
+    {
+      "name": "log4cplus",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "log4cplus (Repology opensuse_leap_15_6, Development/Libraries/C and C++)",
+      "why": "C++ port of the log4j design, a named library"
+    },
+    {
+      "name": "log4cxx",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "log4cxx (Repology opensuse_leap_15_6, Development/Libraries/C and C++)",
+      "why": "Apache C++ port of log4j, a named library"
+    },
+    {
+      "name": "log4shib",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "log4shib (Repology opensuse_leap_15_6, Development/Libraries/C and C++)",
+      "why": "Shibboleth's named fork of the log4cpp logging library"
+    },
+    {
+      "name": "Avalon LogKit",
+      "aliases": ["avalon-logkit"],
+      "judge": "heisenbug",
+      "evidence": "avalon-logkit (Repology opensuse_leap_15_6, Development/Libraries/Java)",
+      "why": "Apache Avalon's named Java logging library"
+    },
+    {
+      "name": "JBoss LogManager",
+      "aliases": ["jboss-logmanager"],
+      "judge": "race",
+      "evidence": "jboss-logmanager (Repology opensuse_leap_15_6, Development/Libraries/Java)",
+      "why": "JBoss's named Java logging implementation, used by WildFly"
+    }
+  ],
+  "womm_candidates": ["SLF4J", "log4cxx", "JBoss LogManager"],
+  "bitflip_candidates": ["Avalon LogKit", "log4shib", "log4cplus"]
+}

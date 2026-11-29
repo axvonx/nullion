@@ -1,0 +1,20 @@
+{
+  "orm": [
+    {
+      "name": "EclipseLink",
+      "aliases": ["eclipse link"],
+      "judge": "npe",
+      "evidence": "line 258: eclipselink (## source: Repology ubuntu_14_04 category universe/java)",
+      "why": "JPA reference-implementation ORM from the Eclipse project; named JVM ORM in the scope's sub-kinds"
+    },
+    {
+      "name": "OpenJPA",
+      "aliases": ["Apache OpenJPA"],
+      "judge": "leak",
+      "evidence": "line 532: openjpa (## source: Repology ubuntu_14_04 category universe/java)",
+      "why": "Apache JPA ORM implementation; listed under the scope's JVM and .NET ORM sub-kind"
+    }
+  ],
+  "womm_candidates": [],
+  "bitflip_candidates": []
+}

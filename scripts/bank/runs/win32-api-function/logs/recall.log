@@ -1,0 +1,42 @@
+--- haiku call, 29s, exit 0, prompt 3843 chars, stdout 5909 chars
+ "WSASocketA"], "sub_kind": "networking", "depth": "deep"},
+{"name": "LogonUser", "aliases": ["LogonUserW", "LogonUserA"], "sub_kind": "security", "depth": "deep"},
+{"name": "DeleteBoundaryDescriptor", "aliases": [], "sub_kind": "security", "depth": "deep"},
+{"name": "CryptAcquireContext", "aliases": ["CryptAcquireContextW", "CryptAcquireContextA"], "sub_kind": "security", "depth": "deep"},
+{"name": "CoInitializeEx", "aliases": [], "sub_kind": "COM and shell", "depth": "deep"},
+{"name": "CoTaskMemFree", "aliases": [], "sub_kind": "COM and shell", "depth": "deep"},
+{"name": "ShellExecuteEx", "aliases": ["ShellExecuteExW", "ShellExecuteExA"], "sub_kind": "COM and shell", "depth": "deep"},
+{"name": "ZwClose", "aliases": [], "sub_kind": "kernel-mode", "depth": "deep"},
+{"name": "ZwCreateFile", "aliases": [], "sub_kind": "kernel-mode", "depth": "deep"},
+{"name": "ExAllocatePool2", "aliases": [], "sub_kind": "kernel-mode", "depth": "deep"},
+{"name": "IoCreateDevice", "aliases": [], "sub_kind": "kernel-mode", "depth": "deep"},
+{"name": "KeWaitForSingleObject", "aliases": [], "sub_kind": "kernel-mode", "depth": "deep"},
+{"name": "GetOverlappedResult", "aliases": [], "sub_kind": "files and I/O", "depth": "deep"},
+{"name": "SetWindowsHookEx", "aliases": ["SetWindowsHookExW", "SetWindowsHookExA"], "sub_kind": "windows and drawing", "depth": "deep"},
+{"name": "RegisterClassEx", "aliases": ["RegisterClassExW", "RegisterClassExA"], "sub_kind": "windows and drawing", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 17s, exit 0, prompt 4380 chars, stdout 4840 chars
+ember": true, "name": "VirtualAllocEx", "tier": "leak", "why": "Documented kernel32 function for allocating memory in another process, named in the spec's leak examples."},
+{"guess": "GetLargePageMinimum", "member": true, "name": "GetLargePageMinimum", "tier": "heisenbug", "why": "Documented kernel32 function returning the large-page size, very rarely recalled; named in the spec's heisenbug examples."},
+{"guess": "ReadProcessMemory", "member": true, "name": "ReadProcessMemory", "tier": "leak", "why": "Documented kernel32 function for reading another process's memory, familiar to debugging and security developers."},
+{"guess": "SetThreadStackGuarantee", "member": true, "name": "SetThreadStackGuarantee", "tier": "heisenbug", "why": "Documented kernel32 function for reserving stack space on overflow, very rarely recalled; named in the spec's heisenbug examples."},
+{"guess": "CreateRemoteThread", "member": true, "name": "CreateRemoteThread", "tier": "leak", "why": "Documented kernel32 function for starting a thread in another process, known from Windows systems programming and security work."},
+{"guess": "QueueUserAPC", "member": true, "name": "QueueUserAPC", "tier": "race", "why": "Documented kernel32 function for queuing asynchronous procedure calls to a thread, rarely recalled."},
+{"guess": "WaitOnAddress", "member": true, "name": "WaitOnAddress", "tier": "race", "why": "Documented synch-API function for waiting on a memory address value, named in the spec's race examples."}]
+
+
+--- haiku call, 14s, exit 0, prompt 4217 chars, stdout 2791 chars
+OM code calls first."},
+{"guess": "CoTaskMemFree", "member": true, "name": "CoTaskMemFree", "tier": "leak", "why": "Documented ole32 function that frees memory allocated by COM task allocators."},
+{"guess": "ShellExecuteEx", "member": true, "name": "ShellExecuteEx", "tier": "leak", "why": "Documented shell32 function (ShellExecuteExW/A), the extended form of ShellExecute."},
+{"guess": "ZwClose", "member": true, "name": "ZwClose", "tier": "heisenbug", "why": "Documented WDK kernel-mode Zw* routine for closing handles."},
+{"guess": "ZwCreateFile", "member": true, "name": "ZwCreateFile", "tier": "race", "why": "Documented WDK kernel-mode Zw* routine for creating or opening files."},
+{"guess": "ExAllocatePool2", "member": true, "name": "ExAllocatePool2", "tier": "heisenbug", "why": "Documented WDK kernel-mode pool allocation routine, mostly known to driver developers."},
+{"guess": "GetOverlappedResult", "member": true, "name": "GetOverlappedResult", "tier": "race", "why": "Documented kernel32 function for retrieving the result of an overlapped (asynchronous) I/O operation."},
+{"guess": "SetWindowsHookEx", "member": true, "name": "SetWindowsHookEx", "tier": "npe", "why": "Documented user32 function (SetWindowsHookExW/A) for installing hook procedures, widely used and known."},
+{"guess": "RegisterClassEx", "member": true, "name": "RegisterClassEx", "tier": "npe", "why": "Documented user32 window-class registration function (RegisterClassExW/A) that most Win32 window code calls."}]
+
+

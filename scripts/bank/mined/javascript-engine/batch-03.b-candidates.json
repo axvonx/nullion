@@ -1,0 +1,81 @@
+{
+ "javascript-engine": [
+  {
+   "name": "V8",
+   "aliases": [
+    "V8 JavaScript engine"
+   ],
+   "judge": "off-by-one",
+   "evidence": "V8 (JavaScript engine)",
+   "why": "Chrome and Node.js engine"
+  },
+  {
+   "name": "SpiderMonkey",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "SpiderMonkey",
+   "why": "Firefox engine, widely known"
+  },
+  {
+   "name": "Rhino",
+   "aliases": [
+    "Rhino JavaScript engine"
+   ],
+   "judge": "npe",
+   "evidence": "Rhino (JavaScript engine)",
+   "why": "Mozilla's Java JavaScript engine"
+  },
+  {
+   "name": "Nashorn",
+   "aliases": [
+    "Nashorn JavaScript engine"
+   ],
+   "judge": "leak",
+   "evidence": "Nashorn (JavaScript engine)",
+   "why": "JDK-embedded engine, 8 to 14"
+  },
+  {
+   "name": "Chakra",
+   "aliases": [
+    "Chakra JavaScript engine",
+    "Chakra JScript engine"
+   ],
+   "judge": "race",
+   "evidence": "Chakra (JavaScript engine)",
+   "why": "Edge and IE9+ engine, specialist-known"
+  },
+  {
+   "name": "JerryScript",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JerryScript",
+   "why": "IoT embedded engine"
+  },
+  {
+   "name": "Espruino",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Espruino",
+   "why": "Microcontroller JavaScript interpreter"
+  },
+  {
+   "name": "River Trail",
+   "aliases": [
+    "River Trail JavaScript engine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "River Trail (JavaScript engine)",
+   "why": "Mozilla parallel JS research engine"
+  }
+ ],
+ "womm_candidates": [
+  "Rhino",
+  "Nashorn",
+  "Chakra"
+ ],
+ "bitflip_candidates": [
+  "River Trail",
+  "Espruino",
+  "JerryScript"
+ ]
+}

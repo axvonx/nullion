@@ -1,0 +1,74 @@
+[
+ {
+  "name": "PAN",
+  "a": {
+   "name": "PAN",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Personal area network",
+   "why": "Personal Area Networking profile, the standard network-access profile"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HID",
+  "a": null,
+  "b": {
+   "name": "HID",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Keyboard and mouse input profile"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BIP",
+  "a": null,
+  "b": {
+   "name": "BIP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Imaging profile, rarely met outside devices"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SAP",
+  "a": null,
+  "b": {
+   "name": "SAP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "SIM access profile for car kits"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DUN",
+  "a": null,
+  "b": {
+   "name": "DUN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Dial-up networking profile, legacy modem use"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HCRP",
+  "a": null,
+  "b": {
+   "name": "HCRP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Hardcopy cable replacement, printer legacy"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -83,3 +83,75 @@ PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/n
   File "/Users/axvon/nullion/scripts/compare-passes.py", line 32, in load
     raise RuntimeError(f"missing {path}: run both filter passes on every batch first")
 RuntimeError: missing /Users/axvon/nullion/scripts/bank/mined/rust-crate/batch-01.a-table.a-candidates.json: run both filter passes on every batch first
+
+== pipeline rust-crate: scripts/bank/pipeline.py rust-crate
+[rust-crate] plan: done (skipped)
+[rust-crate] harvest: done (skipped)
+[rust-crate] filter: done (skipped)
+[rust-crate] compare: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py rust-crate` exited 1: Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/compare-passes.py", line 101, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/compare-passes.py", line 53, in main
+    pa = load(pathlib.Path(f"{stem}.a-candidates.json"), tag)
+  File "/Users/axvon/nullion/scripts/compare-passes.py", line 32, in load
+    raise RuntimeError(f"missing {path}: run both filter passes on every batch first")
+RuntimeError: missing /Users/axvon/nullion/scripts/bank/mined/rust-crate/batch-01.a-table.a-candidates.json: run both filter passes on every batch first
+!! rust-crate: its plan's sources failed at compare (`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py rust-crate` exited 1: Traceback (most recent call last):
+  File ); redrafting the plan once
+
+== pipeline rust-crate (new plan): scripts/bank/pipeline.py rust-crate --from plan --force
+[rust-crate] plan: running...
+[rust-crate] plan: done in 39s
+[rust-crate] harvest: running...
+[rust-crate] harvest: done in 1s
+[rust-crate] filter: running...
+  rust-crate: batch-00.b: 14 kept
+  rust-crate: batch-00.a: 15 kept
+  rust-crate: batch-02.b: 154 kept
+  rust-crate: batch-01.b: 214 kept
+  rust-crate: batch-03.a: 178 kept
+  rust-crate: batch-03.b: 179 kept
+  rust-crate: batch-04.b: 71 kept
+  rust-crate: batch-02.a: 302 kept
+  rust-crate: batch-05.a: 402 kept
+  rust-crate: batch-05.b: 278 kept
+  rust-crate: batch-04.a: 1204 kept
+  rust-crate: batch-01.a: 1362 kept
+  rust-crate: batch-06.b: 164 kept
+  rust-crate: batch-06.a: 1137 kept
+[rust-crate] filter: done in 969s
+[rust-crate] compare: running...
+[rust-crate] compare: done in 0s
+[rust-crate] escalate: running...
+
+PIPELINE FAILED: gemini failed after 2 attempts: ValueError: no JSON found in the reply
+
+== pipeline rust-crate: scripts/bank/pipeline.py rust-crate
+[rust-crate] plan: done (skipped)
+[rust-crate] harvest: done (skipped)
+[rust-crate] filter: done (skipped)
+[rust-crate] compare: done (skipped)
+[rust-crate] escalate: running...
+[rust-crate] escalate: done in 51s
+[rust-crate] merge: running...
+[rust-crate] merge: done in 10s
+[rust-crate] obvious: running...
+[rust-crate] obvious: done in 13s
+[rust-crate] recall: running...
+[rust-crate] recall: done in 27s
+[rust-crate] dupes: running...
+[rust-crate] dupes: done in 0s
+[rust-crate] links: running...
+[rust-crate] links: done in 68s
+[rust-crate] precision: running...
+[rust-crate] precision: done in 14s
+[rust-crate] report: running...
+[rust-crate] report: done in 0s
+[rust-crate] COMPLETE (still status: draft). Report: bank/reports/rust-crate.md
+[rust-crate] NEEDS A LOOK: link coverage: 0/876 answers have a verified link (0%); prompt link yes
+[rust-crate] NEEDS A LOOK: scripts/bank/plans/rust-crate.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[rust-crate] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (dlv-list; nom, arrayvec, smallvec): the owner vets them
+[rust-crate] NEEDS A LOOK: scripts/bank/obvious-draft/rust-crate.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

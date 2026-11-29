@@ -1,0 +1,57 @@
+{
+ "listings": [
+  {
+   "repo": "boostorg/math",
+   "path": "include/boost/math/quadrature",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "quadrature",
+  "cubature",
+  "Kronrod"
+ ],
+ "trees": [
+  "src/llvm",
+  "src/cpython",
+  "kernel"
+ ],
+ "covers": {
+  "interpolatory Newton–Cotes rules": [
+   "boostorg/math/include/boost/math/quadrature",
+   "src/cpython"
+  ],
+  "Gaussian rules": [
+   "boostorg/math/include/boost/math/quadrature",
+   "src/llvm"
+  ],
+  "nested error-estimating rules": [
+   "boostorg/math/include/boost/math/quadrature",
+   "src/llvm"
+  ],
+  "extrapolation schemes": [
+   "boostorg/math/include/boost/math/quadrature",
+   "src/cpython"
+  ],
+  "product and sparse-grid rules": [
+   "boostorg/math/include/boost/math/quadrature",
+   "src/llvm"
+  ],
+  "simplex and triangle cubature": [
+   "boostorg/math/include/boost/math/quadrature",
+   "src/llvm"
+  ],
+  "quasi-Monte Carlo rules": [
+   "boostorg/math/include/boost/math/quadrature",
+   "src/llvm"
+  ],
+  "adaptive and domain-specific named schemes": [
+   "boostorg/math/include/boost/math/quadrature",
+   "src/llvm",
+   "kernel"
+  ]
+ },
+ "context": [
+  "quadrature"
+ ]
+}

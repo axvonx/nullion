@@ -1,0 +1,19 @@
+--- haiku call, 19s, exit 0, prompt 5267 chars, stdout 1453 chars
+[21:03:50] [
+  {"name": "sequential consistency", "aliases": ["sequential memory consistency", "Lamport sequential consistency", "sequential consistency model"], "tier": "off-by-one"},
+  {"name": "x86-TSO", "aliases": ["x86 TSO", "total store order", "total store ordering", "x86 total store ordering"], "tier": "off-by-one"},
+  {"name": "Java memory model", "aliases": ["JMM", "JSR-133", "JSR 133", "Java memory model JSR-133"], "tier": "off-by-one"},
+  {"name": "C++11 memory model", "aliases": ["C++ memory model", "C11 memory model", "C/C++11 memory model"], "tier": "off-by-one"},
+  {"name": "release consistency", "aliases": ["release consistency model", "Gharachorloo release consistency"], "tier": "off-by-one"},
+  {"name": "ARMv8", "aliases": ["Armv8", "ARM memory model", "Arm memory model", "ARMv8 memory model", "AArch64 memory model"], "tier": "npe"},
+  {"name": "RISC-V RVWMO", "aliases": ["RVWMO", "RISC-V memory model", "RISC-V weak memory ordering"], "tier": "npe"},
+  {"name": "Linux kernel memory model", "aliases": ["LKMM", "Linux memory model", "kernel memory model"], "tier": "npe"},
+  {"name": "Go memory model", "aliases": ["Golang memory model", "Go language memory model"], "tier": "npe"},
+  {"name": "PTX memory model", "aliases": ["PTX", "NVIDIA PTX memory model", "CUDA memory model"], "tier": "npe"},
+  {"name": "IBM POWER memory model", "aliases": ["POWER memory model", "PowerPC memory model", "POWER"], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py memory-consistency-model  [0s, exit 0]
+memory-consistency-model: 23 aliases, 1 new answers, 0 promoted from the Inbox
+

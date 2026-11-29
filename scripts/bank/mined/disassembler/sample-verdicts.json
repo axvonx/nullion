@@ -1,0 +1,102 @@
+{
+ "dnSpy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named .NET decompiler and debugger; race tier fits a specialist answer."
+ },
+ "JAD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Java decompiler; specialist-known, so race fits."
+ },
+ "baksmali": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dalvik disassembler named in the scope examples; npe is the listed tier."
+ },
+ "diStorm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real x86 disassembly library; obscure enough for heisenbug."
+ },
+ "dotPeek": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real JetBrains .NET decompiler; race suits a specialist name."
+ },
+ "Capstone": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Disassembly engine named in the scope; the sample tier matches the spec's leak example."
+ },
+ "Reko": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real multi-architecture decompiler; race is plausible."
+ },
+ "WDasm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical Windows disassembler; deep-internals tier is plausible."
+ },
+ "Hex-Rays": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Native decompiler named in the scope's sub-kinds; npe is plausible for RE-aware players."
+ },
+ "llvm-objdump": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real LLVM disassembler tool. Heisenbug is too deep for a tool that devs commonly use; race or npe fits better."
+ },
+ "objdump": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Native disassembler and the scope's off-by-one example."
+ },
+ "rellic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real LLVM-IR-to-C decompiler; race suits a specialist name."
+ },
+ "r2ghidra": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real radare2 Ghidra decompiler plugin; heisenbug matches the scope example."
+ },
+ "Fernflower": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real JVM decompiler named in the scope; race matches the example."
+ },
+ "javap": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real JDK disassembler. The scope places it at off-by-one, not npe."
+ },
+ "Krakatau": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real JVM disassembler and assembler; heisenbug matches the scope example."
+ },
+ "ILSpy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real .NET decompiler; npe matches the scope example."
+ },
+ "dexdump": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Android Dalvik disassembler listed in the scope; race is plausible for specialists."
+ },
+ "JBytecodeViewer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Java decompiler GUI front end; heisenbug fits an obscure tool."
+ },
+ "xdis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Python bytecode disassembler library; heisenbug fits a niche name."
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "bluetooth-profile": [
+  {
+   "name": "A2DP",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HFP",
+   "aliases": [
+    "hfp-hf"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AVRCP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BAP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CCP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CSIP",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "GMAP",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "MCP",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "MICP",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "TMAP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VCP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PAN",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HID",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "BIP",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SAP",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DUN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HCRP",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "bluetooth-profile": [
+   "Bluetooth"
+  ]
+ }
+}

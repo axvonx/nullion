@@ -1,0 +1,828 @@
+[
+ {
+  "name": "3DMark",
+  "a": {
+   "name": "3DMark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3DMark (Wikipedia Category:Benchmarks)",
+   "why": "gaming GPU benchmark"
+  },
+  "b": {
+   "name": "3DMark",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Benchmarks list: 3DMark",
+   "why": "scope example, gaming benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Server Efficiency Rating Tool",
+  "a": {
+   "name": "Server Efficiency Rating Tool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Server Efficiency Rating Tool (Wikipedia Category:Benchmarks)",
+   "why": "SPEC power-and-performance tool"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows System Assessment Tool",
+  "a": {
+   "name": "Windows System Assessment Tool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows System Assessment Tool (Wikipedia Category:Benchmarks)",
+   "why": "Windows Vista's built-in scoring benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WorldBench",
+  "a": {
+   "name": "WorldBench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WorldBench (Wikipedia Category:Benchmarks)",
+   "why": "PC WorldBench, a Ziff Davis suite"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HINT",
+  "a": {
+   "name": "HINT",
+   "aliases": [
+    "Hierarchical INTegration"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hierarchical INTegration (Wikipedia Category:Benchmarks)",
+   "why": "Gustafson's precision-scaling benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lancichinetti-Fortunato-Radicchi benchmark",
+  "a": {
+   "name": "Lancichinetti-Fortunato-Radicchi benchmark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lancichinetti–Fortunato–Radicchi benchmark (Wikipedia Category:Benchmarks)",
+   "why": "graph community-detection benchmark generator"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rugg/Feldman benchmarks",
+  "a": {
+   "name": "Rugg/Feldman benchmarks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rugg/Feldman benchmarks (Wikipedia Category:Benchmarks)",
+   "why": "early Pascal and Fortran benchmark set"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PerfKitBenchmarker",
+  "a": {
+   "name": "PerfKitBenchmarker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PerfKitBenchmarker (Wikipedia Category:Benchmarks)",
+   "why": "cloud benchmarking framework"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Webbench",
+  "a": {
+   "name": "Webbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/webbench (FreeBSD benchmarks)",
+   "why": "old web server benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FFSB",
+  "a": {
+   "name": "FFSB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ffsb (opensuse_leap_15_5 System/Benchmark)",
+   "why": "flexible filesystem benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "blogbench",
+  "a": {
+   "name": "blogbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/blogbench (FreeBSD benchmarks)",
+   "why": "filesystem stress benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "llcbench",
+  "a": {
+   "name": "llcbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "llcbench (opensuse_leap_15_5 System/Benchmark)",
+   "why": "low-level cache and memory suite"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RAMspeed",
+  "a": {
+   "name": "RAMspeed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-benchmarks/ramspeed (Gentoo-style category)",
+   "why": "memory bandwidth benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pmbw",
+  "a": {
+   "name": "pmbw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-benchmarks/pmbw (Gentoo-style category)",
+   "why": "parallel memory bandwidth benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IMB",
+  "a": {
+   "name": "IMB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imb (FreeBSD benchmarks)",
+   "why": "MPI message-passing benchmarks"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Himeno benchmark",
+  "a": {
+   "name": "Himeno benchmark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "himeno (opensuse_leap_15_5 System/Benchmark); benchmarks/himenobench (FreeBSD)",
+   "why": "stencil benchmark from Himeno"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "C-Ray",
+  "a": {
+   "name": "C-Ray",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "c-ray.lha (os4depot utility/benchmark)",
+   "why": "ray-tracing benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GPMark",
+  "a": {
+   "name": "GPMark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gpmark.lha (os4depot utility/benchmark)",
+   "why": "GPU benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lzbench",
+  "a": {
+   "name": "lzbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/lzbench (FreeBSD benchmarks)",
+   "why": "compression benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CodeXGLUE",
+  "a": {
+   "name": "CodeXGLUE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "code_x_glue (lm-evaluation-harness tasks dir names)",
+   "why": "code understanding benchmark collection"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tinyBenchmarks",
+  "a": {
+   "name": "tinyBenchmarks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tinyBenchmarks (lm-evaluation-harness tasks dir names)",
+   "why": "compressed LLM evaluation sets"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SCROLLS",
+  "a": {
+   "name": "SCROLLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "scrolls (lm-evaluation-harness tasks dir names)",
+   "why": "long-document reasoning benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CMMLU",
+  "a": {
+   "name": "CMMLU",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cmmlu (lm-evaluation-harness tasks dir names)",
+   "why": "Chinese MMLU-style benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EQ-Bench",
+  "a": {
+   "name": "EQ-Bench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "eq_bench (lm-evaluation-harness tasks dir names)",
+   "why": "emotional intelligence benchmark for models"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JSONSchemaBench",
+  "a": {
+   "name": "JSONSchemaBench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "jsonschema_bench (lm-evaluation-harness tasks dir names)",
+   "why": "structured-output benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Putnam-AXIOM",
+  "a": {
+   "name": "Putnam-AXIOM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "putnam_axiom (lm-evaluation-harness tasks dir names)",
+   "why": "competition math benchmark for models"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LingOly",
+  "a": {
+   "name": "LingOly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lingoly (lm-evaluation-harness tasks dir names)",
+   "why": "linguistic-olympiad benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BABILong",
+  "a": {
+   "name": "BABILong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "babilong (lm-evaluation-harness tasks dir names)",
+   "why": "long-context reasoning benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Metabench",
+  "a": {
+   "name": "Metabench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "metabench (lm-evaluation-harness tasks dir names)",
+   "why": "sparse benchmark over other benchmarks"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MLPerf",
+  "a": null,
+  "b": {
+   "name": "MLPerf",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "scope example, ML benchmark suite"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SciMark",
+  "a": null,
+  "b": {
+   "name": "SciMark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/scimark2, scimark4c",
+   "why": "numerical kernel suite"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bonnie",
+  "a": null,
+  "b": {
+   "name": "Bonnie",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/bonnie; app-benchmarks/bonnie",
+   "why": "original disk benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HammerDB",
+  "a": null,
+  "b": {
+   "name": "HammerDB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope example, database benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tinymembench",
+  "a": null,
+  "b": {
+   "name": "tinymembench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/tinymembench",
+   "why": "memory benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MemTest86",
+  "a": null,
+  "b": {
+   "name": "MemTest86",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, memory test"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Unigine Valley",
+  "a": null,
+  "b": {
+   "name": "Unigine Valley",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/linux-unigine-valley",
+   "why": "GPU benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Unigine Tropics",
+  "a": null,
+  "b": {
+   "name": "Unigine Tropics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/linux-unigine-tropics",
+   "why": "GPU benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Unigine Sanctuary",
+  "a": null,
+  "b": {
+   "name": "Unigine Sanctuary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/linux-unigine-sanctuary",
+   "why": "GPU benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SPECviewperf",
+  "a": null,
+  "b": {
+   "name": "SPECviewperf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, workstation graphics"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cinebench",
+  "a": null,
+  "b": {
+   "name": "Cinebench",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope example, rendering benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "glmark2",
+  "a": null,
+  "b": {
+   "name": "glmark2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/glmark2",
+   "why": "OpenGL benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "vkpeak",
+  "a": null,
+  "b": {
+   "name": "vkpeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/vkpeak",
+   "why": "Vulkan peak benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Octane",
+  "a": null,
+  "b": {
+   "name": "Octane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, JavaScript benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JetStream",
+  "a": null,
+  "b": {
+   "name": "JetStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, JavaScript benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TPC-H",
+  "a": null,
+  "b": {
+   "name": "TPC-H",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, decision support"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TPC-DS",
+  "a": null,
+  "b": {
+   "name": "TPC-DS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, decision support"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TPC-E",
+  "a": null,
+  "b": {
+   "name": "TPC-E",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, OLTP"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pgbench",
+  "a": null,
+  "b": {
+   "name": "pgbench",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope example, PostgreSQL benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "YCSB",
+  "a": null,
+  "b": {
+   "name": "YCSB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: YCSB",
+   "why": "scope example, key-value benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ttcp",
+  "a": null,
+  "b": {
+   "name": "ttcp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/ttcp",
+   "why": "classic network benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nuttcp",
+  "a": null,
+  "b": {
+   "name": "nuttcp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/nuttcp",
+   "why": "network throughput benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "siege",
+  "a": null,
+  "b": {
+   "name": "siege",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/siege",
+   "why": "HTTP load benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "httperf",
+  "a": null,
+  "b": {
+   "name": "httperf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/httperf",
+   "why": "HTTP performance benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "vegeta",
+  "a": null,
+  "b": {
+   "name": "vegeta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/vegeta; app-benchmarks/vegeta",
+   "why": "HTTP load benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SPECweb",
+  "a": null,
+  "b": {
+   "name": "SPECweb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, web server benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SPECjbb",
+  "a": null,
+  "b": {
+   "name": "SPECjbb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, Java server benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SPECint",
+  "a": null,
+  "b": {
+   "name": "SPECint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: SPECint",
+   "why": "integer CPU suite"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SPECfp",
+  "a": null,
+  "b": {
+   "name": "SPECfp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list: SPECfp",
+   "why": "floating-point CPU suite"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MBPP",
+  "a": null,
+  "b": {
+   "name": "MBPP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lm-eval tasks: mbpp",
+   "why": "Python code benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HellaSwag",
+  "a": null,
+  "b": {
+   "name": "HellaSwag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lm-eval tasks: hellaswag",
+   "why": "commonsense benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MMLU-Pro",
+  "a": null,
+  "b": {
+   "name": "MMLU-Pro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lm-eval tasks: mmlu_pro",
+   "why": "harder MMLU variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MMLU-Redux",
+  "a": null,
+  "b": {
+   "name": "MMLU-Redux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lm-eval tasks: mmlu-redux",
+   "why": "relabelled MMLU benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Belebele",
+  "a": null,
+  "b": {
+   "name": "Belebele",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lm-eval tasks: belebele",
+   "why": "multilingual reading benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "QASMBench",
+  "a": null,
+  "b": {
+   "name": "QASMBench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, quantum benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DAWNBench",
+  "a": null,
+  "b": {
+   "name": "DAWNBench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, ML benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LFR benchmark",
+  "a": null,
+  "b": {
+   "name": "LFR benchmark",
+   "aliases": [
+    "Lancichinetti–Fortunato–Radicchi benchmark"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Benchmarks list, full title",
+   "why": "community detection benchmark"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "redis-benchmark",
+  "a": null,
+  "b": {
+   "name": "redis-benchmark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "src/redis: 'redis benchmark'",
+   "why": "Redis benchmark program"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "perftest",
+  "a": null,
+  "b": {
+   "name": "perftest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/perftest",
+   "why": "InfiniBand benchmark suite"
+  },
+  "batch": "batch-00.txt"
+ }
+]

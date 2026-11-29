@@ -1,0 +1,24 @@
+{
+  "memory-consistency-model": [
+    {"name": "Sequential consistency", "aliases": [], "judge": "off-by-one", "evidence": "Sequential consistency (Wikipedia Category:Consistency models article title)", "why": "Lamport's 1979 model; the textbook strict model"},
+    {"name": "Java memory model", "aliases": [], "judge": "off-by-one", "evidence": "Java memory model (Wikipedia Category:Consistency models article title; openjdk source)", "why": "the Java language memory model (JSR-133)"},
+    {"name": "Release consistency", "aliases": [], "judge": "off-by-one", "evidence": "Release consistency (Wikipedia Category:Consistency models article title)", "why": "Gharachorloo et al. 1990 weak model with acquire and release"},
+    {"name": "Processor consistency", "aliases": [], "judge": "leak", "evidence": "Processor consistency (Wikipedia Category:Consistency models article title)", "why": "classical literature model between PRAM and TSO"},
+    {"name": "PRAM consistency", "aliases": ["Pipelined RAM consistency", "Pipelined RAM"], "judge": "leak", "evidence": "PRAM consistency (Wikipedia Category:Consistency models article title)", "why": "pipelined RAM model: each processor's writes seen in order"},
+    {"name": "Causal memory", "aliases": ["Causal consistency"], "judge": "leak", "evidence": "Causal consistency (Wikipedia Category:Consistency models article title)", "why": "causally related writes seen in order by all processors"},
+    {"name": "LLVM memory model", "aliases": [], "judge": "race", "evidence": "llvm memory model (src/llvm, 4 hits)", "why": "LLVM's own memory model, documented in LangRef"},
+    {"name": "Vulkan memory model", "aliases": [], "judge": "race", "evidence": "vulkan memory model (src/llvm, 3 hits)", "why": "Vulkan's scoped memory model, shared with SPIR-V"},
+    {"name": "AMDGPU memory model", "aliases": [], "judge": "heisenbug", "evidence": "amdgpu memory model (src/llvm, 3 hits)", "why": "AMD GPU memory model documented in LLVM's AMDGPU usage guide"},
+    {"name": "SPARC-V9 memory model", "aliases": [], "judge": "heisenbug", "evidence": "sparc-v9 memory model (kernel, 2 hits)", "why": "SPARC V9 architecture's TSO, PSO and RMO ordering rules"}
+  ],
+  "womm_candidates": [
+    {"name": "Causal memory", "aliases": ["Causal consistency"], "judge": "leak", "evidence": "Causal consistency (Wikipedia Category:Consistency models article title)", "why": "the usual clever pick for a model with a causal-order name"},
+    {"name": "Processor consistency", "aliases": [], "judge": "leak", "evidence": "Processor consistency (Wikipedia Category:Consistency models article title)", "why": "sounds like a hardware detail everyone reaches for"},
+    {"name": "PRAM consistency", "aliases": ["Pipelined RAM consistency", "Pipelined RAM"], "judge": "leak", "evidence": "PRAM consistency (Wikipedia Category:Consistency models article title)", "why": "a famous acronym that sounds obscure"}
+  ],
+  "bitflip_candidates": [
+    {"name": "AMDGPU memory model", "aliases": [], "judge": "heisenbug", "evidence": "amdgpu memory model (src/llvm, 3 hits)", "why": "a real GPU vendor model that almost nobody has read"},
+    {"name": "SPARC-V9 memory model", "aliases": [], "judge": "heisenbug", "evidence": "sparc-v9 memory model (kernel, 2 hits)", "why": "the architecture spec behind TSO, PSO and RMO, named once in the kernel"},
+    {"name": "LLVM memory model", "aliases": [], "judge": "race", "evidence": "llvm memory model (src/llvm, 4 hits)", "why": "a compiler's own ordering model, rarely named by players"}
+  ]
+}

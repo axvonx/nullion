@@ -1,0 +1,123 @@
+{
+ "collision-detection-algorithm": [
+  {
+   "name": "sweep and prune",
+   "aliases": [
+    "sort and sweep",
+    "SaP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "spatial hash",
+   "aliases": [
+    "spatial hashing"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GJK",
+   "aliases": [
+    "Gilbert-Johnson-Keerthi"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "expanding polytope algorithm",
+   "aliases": [
+    "EPA"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "separating axis theorem",
+   "aliases": [
+    "SAT"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Minkowski portal refinement",
+   "aliases": [
+    "MPR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AABB tree",
+   "aliases": [
+    "dynamic AABB tree",
+    "BB tree"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bounding volume hierarchy",
+   "aliases": [
+    "BVH",
+    "bounding box tree",
+    "BB tree"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "quadtree",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "octree",
+   "aliases": [
+    "oct tree"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "k-d tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "uniform grid",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Lin–Canny",
+   "aliases": [
+    "Lin-Canny closest features",
+    "Lin-Canny"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "V-Clip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RAPID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "conservative advancement",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "swept AABB",
+   "aliases": [
+    "swept AABB test"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OBB tree",
+   "aliases": [
+    "oriented bounding box tree"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

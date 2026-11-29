@@ -1,0 +1,102 @@
+{
+ "IoOpenDeviceRegistryKey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented WDK kernel-mode routine. Driver-specialist knowledge, so Heisenbug is plausible."
+ },
+ "ZwOpenKey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented WDK Zw* routine, matching the scope's Zw* In ruling. Memory leak is consistent with ZwCreateKey and ZwQueryValueKey in this sample."
+ },
+ "WmiFireEvent": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented WDK WMI kernel routine. Deep driver internals, so Heisenbug fits."
+ },
+ "MessageBox": {
+  "member": true,
+  "tier_ok": true,
+  "why": "user32 function, documented. The MessageBoxW and MessageBoxA aliases are A/W forms of the same answer, which the scope allows. Off-by-one is right."
+ },
+ "WriteFile": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented core file I/O function. Off-by-one fits."
+ },
+ "PsGetCurrentProcess": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented WDK kernel routine. Specialist driver knowledge, so Race condition is plausible."
+ },
+ "connect": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Documented Winsock function. It is a basic socket call most networking programmers know, so Memory leak is too deep. Null pointer exception or Off-by-one fits better."
+ },
+ "MmBuildMdlForNonPagedPool": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented WDK memory-manager routine. Deep kernel internals, so Heisenbug fits."
+ },
+ "LogonUser": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented advapi32 function (LogonUserW is the W form of the same answer). Known to Windows security programmers, so Null pointer exception is plausible."
+ },
+ "CreateRemoteThread": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented kernel32 function. Systems and security people know it well, so Memory leak is plausible."
+ },
+ "ObReferenceObjectByHandle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented WDK object-manager routine. Specialist driver knowledge, so Race condition fits."
+ },
+ "SetWindowsHookEx": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented user32 function (the W form is the same answer). Many Windows developers know it, so Null pointer exception fits."
+ },
+ "AddDevice": {
+  "member": false,
+  "tier_ok": true,
+  "why": "The AddDevice routine is documented in the WDK, but it is a callback a driver implements for the PnP manager, not a function a caller invokes. It is not exported by any system DLL, so it sits outside the scope's 'exported function' membership. Owner call if they count documented callbacks."
+ },
+ "GetLastError": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented kernel32 function. Off-by-one fits; nearly every Windows programmer names it first."
+ },
+ "ExAllocatePool2": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Documented WDK pool allocator that driver developers use routinely. Heisenbug is too deep. Memory leak fits better, since pool leaks are its common failure."
+ },
+ "ZwQueryValueKey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented WDK Zw* registry routine. Memory leak matches the sample's other Zw registry calls."
+ },
+ "ZwClose": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Documented WDK Zw* routine, named in the scope's examples. It is a basic handle-close call, so Heisenbug is too deep. Race condition or Memory leak fits better."
+ },
+ "ZwCreateKey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented WDK Zw* registry routine. Memory leak is plausible and matches ZwOpenKey and ZwQueryValueKey."
+ },
+ "WSAIoctl": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented Winsock function. Its SIO_* control codes are niche, so Heisenbug is plausible."
+ },
+ "IoAttachDevice": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented WDK I/O manager routine. Specialist driver knowledge, so Race condition fits."
+ }
+}

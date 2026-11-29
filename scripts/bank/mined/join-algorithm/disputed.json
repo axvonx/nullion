@@ -1,0 +1,310 @@
+[
+ {
+  "name": "broadcast nested loop join",
+  "a": {
+   "name": "broadcast nested loop join",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BroadcastNestedLoopJoinExec (apache/spark joins)",
+   "why": "Spark's named broadcast variant for non-equi joins"
+  },
+  "b": {
+   "name": "broadcast nested-loop join",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BroadcastNestedLoopJoinExec (spark)",
+   "why": "Spark named distributed method"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "index nested-loop join",
+  "a": null,
+  "b": {
+   "name": "index nested-loop join",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, Postgres and MySQL"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "delim join",
+  "a": null,
+  "b": {
+   "name": "delim join",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "physical_delim_join (duckdb)",
+   "why": "named decorrelation join, engine internals"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Grace hash join",
+  "a": null,
+  "b": {
+   "name": "Grace hash join",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope example, Kitsuregawa et al."
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hybrid hash join",
+  "a": null,
+  "b": {
+   "name": "hybrid hash join",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, hash family"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "radix hash join",
+  "a": null,
+  "b": {
+   "name": "radix hash join",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, MonetDB"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "symmetric hash join",
+  "a": null,
+  "b": {
+   "name": "symmetric hash join",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope example, streaming join"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "double pipelined hash join",
+  "a": null,
+  "b": {
+   "name": "double pipelined hash join",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, Tukwila"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hash-merge join",
+  "a": null,
+  "b": {
+   "name": "hash-merge join",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, Mokbel et al."
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XJoin",
+  "a": null,
+  "b": {
+   "name": "XJoin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope example, Urhan and Franklin"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ripple join",
+  "a": null,
+  "b": {
+   "name": "ripple join",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope example, Haas and Hellerstein"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bloom join",
+  "a": null,
+  "b": {
+   "name": "Bloom join",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope example, Mackert and Lohman"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "zig-zag join",
+  "a": null,
+  "b": {
+   "name": "zig-zag join",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope example, Li and Ross"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Leapfrog triejoin",
+  "a": null,
+  "b": {
+   "name": "Leapfrog triejoin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, LogicBlox multiway join"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Generic Join",
+  "a": null,
+  "b": {
+   "name": "Generic Join",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, worst-case optimal"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NPRR",
+  "a": null,
+  "b": {
+   "name": "NPRR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, Ngo et al."
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Free Join",
+  "a": null,
+  "b": {
+   "name": "Free Join",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, Wang, Willsey, Suciu"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yannakakis algorithm",
+  "a": null,
+  "b": {
+   "name": "Yannakakis algorithm",
+   "aliases": [
+    "Yannakakis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, acyclic queries"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "band join",
+  "a": null,
+  "b": {
+   "name": "band join",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope example, DeWitt et al."
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "interval join",
+  "a": null,
+  "b": {
+   "name": "interval join",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, band and interval"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "skew join",
+  "a": null,
+  "b": {
+   "name": "skew join",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope example, Pig"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "map-side join",
+  "a": null,
+  "b": {
+   "name": "map-side join",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope example, Hadoop"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "reduce-side join",
+  "a": null,
+  "b": {
+   "name": "reduce-side join",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, Hadoop"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "fragment-replicate join",
+  "a": null,
+  "b": {
+   "name": "fragment-replicate join",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, Pig"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "progressive merge join",
+  "a": null,
+  "b": {
+   "name": "progressive merge join",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, Dittrich et al."
+  },
+  "batch": "batch-00.txt"
+ }
+]

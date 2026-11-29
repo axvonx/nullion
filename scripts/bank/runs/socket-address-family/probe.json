@@ -1,0 +1,621 @@
+[
+ {
+  "name": "AF_INET",
+  "aliases": [
+   "PF_INET",
+   "IPv4",
+   "inet",
+   "IP version 4"
+  ],
+  "sub_kind": "internet",
+  "depth": "common"
+ },
+ {
+  "name": "AF_INET6",
+  "aliases": [
+   "PF_INET6",
+   "IPv6",
+   "inet6",
+   "IP version 6"
+  ],
+  "sub_kind": "internet",
+  "depth": "common"
+ },
+ {
+  "name": "AF_UNIX",
+  "aliases": [
+   "PF_UNIX",
+   "AF_LOCAL",
+   "PF_LOCAL",
+   "Unix domain",
+   "Unix domain sockets",
+   "UDS"
+  ],
+  "sub_kind": "local",
+  "depth": "common"
+ },
+ {
+  "name": "AF_PACKET",
+  "aliases": [
+   "PF_PACKET",
+   "packet socket",
+   "raw packet"
+  ],
+  "sub_kind": "link-layer",
+  "depth": "common"
+ },
+ {
+  "name": "AF_LINK",
+  "aliases": [
+   "link-level",
+   "link level",
+   "link-layer address family"
+  ],
+  "sub_kind": "link-layer",
+  "depth": "common"
+ },
+ {
+  "name": "AF_NETLINK",
+  "aliases": [
+   "PF_NETLINK",
+   "netlink",
+   "netlink socket"
+  ],
+  "sub_kind": "kernel-to-user",
+  "depth": "common"
+ },
+ {
+  "name": "AF_ROUTE",
+  "aliases": [
+   "PF_ROUTE",
+   "routing socket",
+   "route socket"
+  ],
+  "sub_kind": "kernel-to-user",
+  "depth": "common"
+ },
+ {
+  "name": "AF_KEY",
+  "aliases": [
+   "PF_KEY",
+   "PFKEY",
+   "PF_KEY_V2",
+   "key socket"
+  ],
+  "sub_kind": "kernel-to-user",
+  "depth": "common"
+ },
+ {
+  "name": "AF_BLUETOOTH",
+  "aliases": [
+   "PF_BLUETOOTH",
+   "bluetooth",
+   "BT"
+  ],
+  "sub_kind": "radio and hardware",
+  "depth": "common"
+ },
+ {
+  "name": "AF_CAN",
+  "aliases": [
+   "PF_CAN",
+   "SocketCAN",
+   "CAN bus",
+   "controller area network"
+  ],
+  "sub_kind": "radio and hardware",
+  "depth": "common"
+ },
+ {
+  "name": "AF_VSOCK",
+  "aliases": [
+   "PF_VSOCK",
+   "vsock",
+   "virtio sockets",
+   "VM sockets"
+  ],
+  "sub_kind": "virtualization and cluster",
+  "depth": "common"
+ },
+ {
+  "name": "AF_ALG",
+  "aliases": [
+   "PF_ALG",
+   "kernel crypto API socket",
+   "AF_ALG sockets"
+  ],
+  "sub_kind": "kernel services",
+  "depth": "common"
+ },
+ {
+  "name": "AF_XDP",
+  "aliases": [
+   "PF_XDP",
+   "XDP",
+   "AF_XDP sockets",
+   "express data path socket"
+  ],
+  "sub_kind": "kernel services",
+  "depth": "common"
+ },
+ {
+  "name": "AF_IPX",
+  "aliases": [
+   "PF_IPX",
+   "IPX",
+   "Novell IPX",
+   "SPX"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "common"
+ },
+ {
+  "name": "AF_X25",
+  "aliases": [
+   "PF_X25",
+   "X.25",
+   "X25"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "common"
+ },
+ {
+  "name": "AF_IRDA",
+  "aliases": [
+   "PF_IRDA",
+   "IrDA",
+   "infrared"
+  ],
+  "sub_kind": "radio and hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_IEEE802154",
+  "aliases": [
+   "PF_IEEE802154",
+   "802.15.4",
+   "IEEE 802.15.4"
+  ],
+  "sub_kind": "radio and hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_NFC",
+  "aliases": [
+   "PF_NFC",
+   "NFC",
+   "near field communication"
+  ],
+  "sub_kind": "radio and hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_APPLETALK",
+  "aliases": [
+   "PF_APPLETALK",
+   "AppleTalk",
+   "Appletalk",
+   "DDP"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_DECnet",
+  "aliases": [
+   "PF_DECnet",
+   "DECnet",
+   "DECNET",
+   "DECnet Phase IV"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_ISDN",
+  "aliases": [
+   "PF_ISDN",
+   "ISDN"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_NETROM",
+  "aliases": [
+   "PF_NETROM",
+   "NET/ROM",
+   "NetRom"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_ROSE",
+  "aliases": [
+   "PF_ROSE",
+   "ROSE",
+   "amateur X.25"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_SNA",
+  "aliases": [
+   "PF_SNA",
+   "SNA",
+   "IBM SNA",
+   "Systems Network Architecture"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_TIPC",
+  "aliases": [
+   "PF_TIPC",
+   "TIPC",
+   "Transparent Inter-Process Communication"
+  ],
+  "sub_kind": "virtualization and cluster",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_RDS",
+  "aliases": [
+   "PF_RDS",
+   "RDS",
+   "reliable datagram sockets"
+  ],
+  "sub_kind": "virtualization and cluster",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_ECONET",
+  "aliases": [
+   "PF_ECONET",
+   "Econet",
+   "Acorn Econet"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_IUCV",
+  "aliases": [
+   "PF_IUCV",
+   "IUCV",
+   "z/VM IUCV"
+  ],
+  "sub_kind": "virtualization and cluster",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_PHONET",
+  "aliases": [
+   "PF_PHONET",
+   "Phonet",
+   "Nokia Phonet"
+  ],
+  "sub_kind": "radio and hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_PPPOX",
+  "aliases": [
+   "PF_PPPOX",
+   "PPPoX",
+   "PPP over Ethernet"
+  ],
+  "sub_kind": "link-layer",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_KCM",
+  "aliases": [
+   "PF_KCM",
+   "KCM",
+   "Kernel Connection Multiplexor"
+  ],
+  "sub_kind": "kernel services",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_CAIF",
+  "aliases": [
+   "PF_CAIF",
+   "CAIF",
+   "Core Access Inter-Frame"
+  ],
+  "sub_kind": "radio and hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_QIPCRTR",
+  "aliases": [
+   "PF_QIPCRTR",
+   "QIPCRTR",
+   "Qualcomm IPC router"
+  ],
+  "sub_kind": "radio and hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_HYPERV",
+  "aliases": [
+   "PF_HYPERV",
+   "Hyper-V sockets",
+   "hvsocket",
+   "HV_SOCKET"
+  ],
+  "sub_kind": "virtualization and cluster",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_NETBEUI",
+  "aliases": [
+   "PF_NETBEUI",
+   "NetBEUI",
+   "NETBEUI"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "mid"
+ },
+ {
+  "name": "AF_WANPIPE",
+  "aliases": [
+   "PF_WANPIPE",
+   "WANPIPE",
+   "Sangoma WANPIPE"
+  ],
+  "sub_kind": "radio and hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_LLC",
+  "aliases": [
+   "PF_LLC",
+   "LLC",
+   "IEEE 802.2 LLC"
+  ],
+  "sub_kind": "link-layer",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_NDRV",
+  "aliases": [
+   "PF_NDRV",
+   "NDRV",
+   "macOS network driver socket"
+  ],
+  "sub_kind": "link-layer",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_SYSTEM",
+  "aliases": [
+   "PF_SYSTEM",
+   "macOS system socket",
+   "kernel control socket"
+  ],
+  "sub_kind": "kernel-to-user",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_MCTP",
+  "aliases": [
+   "PF_MCTP",
+   "MCTP",
+   "Management Component Transport Protocol"
+  ],
+  "sub_kind": "radio and hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_BTH",
+  "aliases": [
+   "PF_BTH",
+   "BTH",
+   "Windows Bluetooth socket"
+  ],
+  "sub_kind": "radio and hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_NETBIOS",
+  "aliases": [
+   "PF_NETBIOS",
+   "NetBIOS",
+   "NETBIOS"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_ATMPVC",
+  "aliases": [
+   "PF_ATMPVC",
+   "ATM PVC",
+   "ATM permanent virtual circuit"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_ATMSVC",
+  "aliases": [
+   "PF_ATMSVC",
+   "ATM SVC",
+   "ATM switched virtual circuit"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_ATM",
+  "aliases": [
+   "PF_ATM",
+   "ATM",
+   "Asynchronous Transfer Mode"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_NATM",
+  "aliases": [
+   "PF_NATM",
+   "NATM",
+   "native ATM"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_ECMA",
+  "aliases": [
+   "PF_ECMA",
+   "ECMA",
+   "ECMA-. transport"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_PUP",
+  "aliases": [
+   "PF_PUP",
+   "PUP",
+   "Xerox PUP",
+   "PARC Universal Packet"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_NS",
+  "aliases": [
+   "PF_NS",
+   "XNS",
+   "Xerox NS",
+   "Xerox Network Systems"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_OSI",
+  "aliases": [
+   "PF_OSI",
+   "OSI",
+   "ISO",
+   "AF_ISO",
+   "OSI protocol suite"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_CCITT",
+  "aliases": [
+   "PF_CCITT",
+   "CCITT",
+   "BSD X.25"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_HYLINK",
+  "aliases": [
+   "PF_HYLINK",
+   "HYLINK",
+   "ARPANET HYLINK"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_IMPLINK",
+  "aliases": [
+   "PF_IMPLINK",
+   "IMPLINK",
+   "ARPANET IMP link"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_LAT",
+  "aliases": [
+   "PF_LAT",
+   "LAT",
+   "DEC LAT"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_DLI",
+  "aliases": [
+   "PF_DLI",
+   "DLI",
+   "Direct Link Interface"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_CHAOS",
+  "aliases": [
+   "PF_CHAOS",
+   "CHAOS",
+   "Chaosnet"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_NETGRAPH",
+  "aliases": [
+   "PF_NETGRAPH",
+   "netgraph",
+   "FreeBSD netgraph"
+  ],
+  "sub_kind": "kernel services",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_ASH",
+  "aliases": [
+   "PF_ASH",
+   "ASH",
+   "Ash network"
+  ],
+  "sub_kind": "legacy protocol suites",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_AX25",
+  "aliases": [
+   "PF_AX25",
+   "AX.25",
+   "AX25",
+   "amateur packet radio"
+  ],
+  "sub_kind": "radio and hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "AF_RXRPC",
+  "aliases": [
+   "PF_RXRPC",
+   "RxRPC",
+   "Rx RPC",
+   "AFS RxRPC"
+  ],
+  "sub_kind": "kernel services",
+  "depth": "deep"
+ }
+]

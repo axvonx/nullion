@@ -1,0 +1,31 @@
+--- haiku call, 27s, exit 0, prompt 2838 chars, stdout 7005 chars
+00", "VAX 4000 Model 300"], "sub_kind": "32-bit VAX systems", "depth": "deep"},
+{"name": "MicroVAX 3100", "aliases": ["MicroVAX3100", "uVAX 3100"], "sub_kind": "32-bit VAX systems", "depth": "deep"},
+{"name": "VAXstation 4000", "aliases": ["VAXstation4000", "VAX station 4000"], "sub_kind": "32-bit VAX systems", "depth": "deep"},
+{"name": "DECstation 5000/200", "aliases": ["DECstation 5000 200", "DS5000/200"], "sub_kind": "Workstations and desktops", "depth": "deep"},
+{"name": "DECstation 2100", "aliases": ["DECstation2100", "DS2100"], "sub_kind": "Workstations and desktops", "depth": "deep"},
+{"name": "DECmate II", "aliases": ["DECmate 2", "DEC mate II"], "sub_kind": "Workstations and desktops", "depth": "deep"},
+{"name": "Professional 300", "aliases": ["PRO-300", "PRO300", "Professional 325"], "sub_kind": "Workstations and desktops", "depth": "deep"},
+{"name": "DEC 4000 AXP", "aliases": ["DEC4000 AXP", "4000 AXP"], "sub_kind": "64-bit Alpha systems", "depth": "deep"},
+{"name": "DEC 7000 AXP", "aliases": ["DEC7000 AXP", "7000 AXP"], "sub_kind": "64-bit Alpha systems", "depth": "deep"},
+{"name": "AlphaServer 8400", "aliases": ["AlphaServer8400", "DEC AlphaServer 8400"], "sub_kind": "64-bit Alpha systems", "depth": "deep"},
+{"name": "AlphaStation 600", "aliases": ["AlphaStation600", "DEC AlphaStation 600"], "sub_kind": "64-bit Alpha systems", "depth": "deep"},
+{"name": "DEC 2000 AXP", "aliases": ["DEC2000 AXP", "2000 AXP"], "sub_kind": "64-bit Alpha systems", "depth": "deep"}
+]
+stderr: usage: 2439 in, 7596 out
+--- haiku call, 13s, exit 0, prompt 3210 chars, stdout 3365 chars
+", "tier": "race", "why": "Real DEC PDP-11 model within the scope's PDP-11 family."},
+{"guess": "PDP-11/34", "member": true, "name": "PDP-11/34", "tier": "race", "why": "Real DEC PDP-11 model within the scope's PDP-11 family."},
+{"guess": "PDP-11/40", "member": true, "name": "PDP-11/40", "tier": "race", "why": "Real DEC PDP-11 model within the scope's PDP-11 family."},
+{"guess": "PDP-11/60", "member": true, "name": "PDP-11/60", "tier": "race", "why": "Real DEC PDP-11 model within the scope's PDP-11 family."},
+{"guess": "PDP-11/23", "member": true, "name": "PDP-11/23", "tier": "race", "why": "Real DEC PDP-11 model within the scope's PDP-11 family."},
+{"guess": "PDP-11/83", "member": true, "name": "PDP-11/83", "tier": "race", "why": "Real DEC PDP-11 model within the scope's PDP-11 family."},
+{"guess": "PDP-8/A", "member": true, "name": "PDP-8/A", "tier": "race", "why": "Real DEC PDP-8 variant within the scope's 12-bit family."},
+{"guess": "PDP-8/L", "member": true, "name": "PDP-8/L", "tier": "leak", "why": "Real DEC PDP-8 variant within the scope's 12-bit family."},
+{"guess": "PDP-8/S", "member": true, "name": "PDP-8/S", "tier": "race", "why": "Real DEC PDP-8 variant within the scope's 12-bit family."},
+{"guess": "VAX-11/750", "member": true, "name": "VAX-11/750", "tier": "leak", "why": "Real DEC VAX system within the scope's VAX family."},
+{"guess": "VAX-11/730", "member": true, "name": "VAX-11/730", "tier": "race", "why": "Real DEC VAX system within the scope's VAX family."}]
+stderr: usage: 2704 in, 3052 out
+--- haiku call, 10s, exit 0, prompt 3130 chars, stdout 2189 chars
+ECstation 5000/200", "member": true, "name": "DECstation 5000/200", "tier": "race", "why": "A real DEC-branded DECstation workstation model, within the DECstation entries in scope."}, {"guess": "DECstation 2100", "member": true, "name": "DECstation 2100", "tier": "race", "why": "A real DEC-branded DECstation workstation model, within the DECstation entries in scope."}, {"guess": "Professional 300", "member": true, "name": "Professional 300", "tier": "heisenbug", "why": "A real DEC Professional 300-series workstation, named in the spec's sibling Professional 350 line and in scope."}, {"guess": "DEC 4000 AXP", "member": true, "name": "DEC 4000 AXP", "tier": "race", "why": "A real DEC-branded 64-bit Alpha system, within the Alpha systems in scope."}, {"guess": "DEC 7000 AXP", "member": true, "name": "DEC 7000 AXP", "tier": "race", "why": "A real DEC-branded 64-bit Alpha system, within the Alpha systems in scope."}, {"guess": "AlphaServer 8400", "member": true, "name": "AlphaServer 8400", "tier": "leak", "why": "A real DEC-branded AlphaServer model released while DEC still existed, and AlphaServer is named as an in-scope example."}, {"guess": "AlphaStation 600", "member": true, "name": "AlphaStation 600", "tier": "race", "why": "A real DEC-branded AlphaStation workstation, within the Alpha systems in scope."}, {"guess": "DEC 2000 AXP", "member": true, "name": "DEC 2000 AXP", "tier": "race", "why": "A real DEC-branded 64-bit Alpha workstation, within the Alpha systems in scope."}]
+stderr: usage: 2607 in, 2351 out

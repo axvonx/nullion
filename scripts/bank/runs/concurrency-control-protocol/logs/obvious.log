@@ -1,0 +1,32 @@
+--- haiku call, 13s, exit 0, prompt 5680 chars, stdout 943 chars
+[20:55:29] ```json
+[
+  {"name": "two-phase locking", "aliases": ["2PL", "two phase locking", "2-phase locking"], "tier": "off-by-one"},
+  {"name": "multiversion concurrency control", "aliases": ["MVCC", "multi-version concurrency control"], "tier": "off-by-one"},
+  {"name": "snapshot isolation", "aliases": ["snapshot-isolation", "SI protocol"], "tier": "off-by-one"},
+  {"name": "optimistic concurrency control", "aliases": ["OCC", "optimistic concurrency"], "tier": "off-by-one"},
+  {"name": "timestamp ordering", "aliases": ["basic timestamp ordering", "timestamp ordering protocol"], "tier": "off-by-one"},
+  {"name": "strict two-phase locking", "aliases": ["strict 2PL", "S2PL", "strict two phase locking"], "tier": "npe"},
+  {"name": "serializable snapshot isolation", "aliases": ["SSI", "serialisable snapshot isolation"], "tier": "npe"},
+  {"name": "wound-wait", "aliases": ["wound wait", "wound-wait protocol"], "tier": "npe"}
+]
+```
+
+
+!!! attempt 1 rejected: ValueError: expected a JSON list of 5 to 6 answer groups
+--- haiku call, 14s, exit 0, prompt 5827 chars, stdout 607 chars
+[20:55:43] ```json
+[
+  {"name": "two-phase locking", "aliases": ["2PL", "two phase locking"], "tier": "off-by-one"},
+  {"name": "multiversion concurrency control", "aliases": ["MVCC", "multi-version concurrency control"], "tier": "off-by-one"},
+  {"name": "optimistic concurrency control", "aliases": ["OCC", "optimistic concurrency"], "tier": "off-by-one"},
+  {"name": "snapshot isolation", "aliases": [], "tier": "off-by-one"},
+  {"name": "strict two-phase locking", "aliases": ["strict 2PL", "S2PL"], "tier": "npe"},
+  {"name": "serializable snapshot isolation", "aliases": ["SSI"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py concurrency-control-protocol  [0s, exit 0]
+concurrency-control-protocol: 1 aliases, 1 new answers, 0 promoted from the Inbox
+

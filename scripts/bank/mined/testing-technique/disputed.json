@@ -1,0 +1,250 @@
+[
+ {
+  "name": "continuous test-driven development",
+  "a": {
+   "name": "continuous test-driven development",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Continuous test-driven development",
+   "why": "named TDD variant"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "self-testing code",
+  "a": {
+   "name": "self-testing code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Self-testing code",
+   "why": "named design practice"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "characterization test",
+  "a": {
+   "name": "characterization test",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Characterization test",
+   "why": "named legacy-code test method"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "modularity-driven testing",
+  "a": {
+   "name": "modularity-driven testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Modularity-driven testing",
+   "why": "named test automation architecture"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tree testing",
+  "a": {
+   "name": "tree testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tree testing",
+   "why": "named usability method"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "loopback testing",
+  "a": {
+   "name": "loopback testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: loopback testing",
+   "why": "named hardware/network test method"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "non-functional testing",
+  "a": {
+   "name": "non-functional testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Non-functional testing",
+   "why": "named test type"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "component-based usability testing",
+  "a": {
+   "name": "component-based usability testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Component-based usability testing",
+   "why": "named usability method"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "partial concurrent thinking aloud",
+  "a": {
+   "name": "partial concurrent thinking aloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Partial concurrent thinking aloud",
+   "why": "named usability method"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "think aloud protocol",
+  "a": {
+   "name": "think aloud protocol",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Think aloud protocol",
+   "why": "named usability method"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "software reliability testing",
+  "a": {
+   "name": "software reliability testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Software reliability testing",
+   "why": "named test type"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "penetration testing",
+  "a": {
+   "name": "penetration testing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Penetration test",
+   "why": "named security testing approach"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "playtest",
+  "a": {
+   "name": "playtest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playtest",
+   "why": "named game testing practice"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "crowdsourced testing",
+  "a": {
+   "name": "crowdsourced testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crowdsourced testing",
+   "why": "named external testing method"
+  },
+  "b": {
+   "name": "crowdsourced testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Crowdsourced testing'",
+   "why": "Known industry practice"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dynamic testing",
+  "a": {
+   "name": "dynamic testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dynamic testing",
+   "why": "named testing category"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "documentation testing",
+  "a": {
+   "name": "documentation testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Documentation testing",
+   "why": "named test type"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "domain testing",
+  "a": {
+   "name": "domain testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Domain testing",
+   "why": "named test design technique"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hierarchical integration testing",
+  "a": {
+   "name": "hierarchical integration testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hierarchical INTegration",
+   "why": "named integration strategy"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pair testing",
+  "a": {
+   "name": "pair testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pair testing",
+   "why": "named two-tester approach"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "graphical user interface testing",
+  "a": null,
+  "b": {
+   "name": "graphical user interface testing",
+   "aliases": [
+    "GUI testing"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Graphical user interface testing'",
+   "why": "Known QA type"
+  },
+  "batch": "batch-00.txt"
+ }
+]

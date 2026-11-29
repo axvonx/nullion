@@ -1,0 +1,147 @@
+## source: apache/cassandra/src/java/org/apache/cassandra/dht (file names)
+AbstractBounds
+AccordBytesSplitter
+AccordSplitter
+BootStrapper
+BootstrapDiagnostics
+BootstrapEvent
+Bounds
+ByteOrderedPartitioner
+ComparableObjectToken
+Datacenters
+ExcludingBounds
+IPartitioner
+IPartitionerDependentSerializer
+IncludingExcludingBounds
+LocalPartitioner
+Murmur3Partitioner
+NormalizedRanges
+OrderPreservingPartitioner
+OwnedRanges
+RandomPartitioner
+Range
+RangeFetchMapCalculator
+RangeStreamer
+ReusableDecoratedKey
+ReversedLongLocalPartitioner
+RingPosition
+Splitter
+StreamStateStore
+Token
+## source: Wikipedia Category:Hashing (article titles)
+2-choice hashing
+Bitstate hashing
+Bloom filter
+Coalesced hashing
+Concurrent hash table
+Consistent hashing
+Content-addressable network
+Count sketch
+Counting Bloom filter
+Count–min sketch
+Cryptographic hash function
+Ctrie
+Cuckoo filter
+Cuckoo hashing
+Dirhash
+Distributed hash table
+Double hashing
+Dynamic perfect hashing
+Extendible hashing
+Feature hashing
+Fuzzy hashing
+Gnutella
+HMAC
+Hash array mapped trie
+Hash calendar
+Hash collision
+Hash consing
+Hash filter
+Hash function
+Hash join
+Hash list
+Hash table
+Hash tree (persistent data structure)
+Hopscotch hashing
+I2P
+Identicon
+Index mapping
+InterPlanetary File System
+K-independent hashing
+Kademlia
+Koorde
+Lazy deletion
+Linear hashing
+Linear probing
+Locality-sensitive hashing
+Merkle tree
+MinHash
+Open addressing
+Perceptual hashing
+Perfect hash function
+PhotoDNA
+Primary clustering
+Private set intersection
+Puzzle friendliness
+Quadratic probing
+Quotient filter
+Rabin–Karp algorithm
+Rainbow table
+Rendezvous hashing
+Rolling hash
+SUHA (computer science)
+Shabal
+SimHash
+Spiral hashing
+Static hashing
+Symmetric hash join
+Tabulation hashing
+Toeplitz Hash Algorithm
+Tor (network)
+Universal hashing
+Zobrist hashing
+## source: kernel (head nouns: consistent hashing, hash ring, overlay)
+    19  video overlay
+    10  output overlay
+     9  video output overlay
+     8  V4L2_BUF_TYPE_VIDEO_OVERLAY
+     6  VIDIOC_OVERLAY
+     6  V4L2_CAP_VIDEO_OVERLAY
+     4  capture overlay
+     4  capturing overlay
+     3  V4L2_CAP_VIDEO_OUTPUT_OVERLAY
+     3  up overlay
+     3  disable overlay
+     3  frame buffer overlay
+     3  buffer overlay
+     3  non-destructive overlay
+     3  devicetree overlay
+     2  code overlay
+     2  V4L2_MEMORY_OVERLAY
+     2  V4L2_FBUF_FLAG_OVERLAY
+     2  old overlay
+     2  flags overlay
+     2  check overlay
+     2  through overlay
+     2  into overlay
+     2  connected overlay
+     2  disconnected overlay
+     2  different overlay
+     2  ssdt overlay
+     2  device tree overlay
+     2  tree overlay
+     2  case overlay
+     2  type overlay
+     2  devices overlay
+     2  existing overlay
+     2  destructive overlay
+     2  enabling overlay
+     2  including overlay
+     2  dynamic-resolution-notes overlay
+     2  kernel-api devicetree overlay
+     2  changesets dynamic-resolution-notes overlay
+## source: src/postgres (head nouns: consistent hashing, hash ring, overlay)
+     2  over overlaps overlay
+     2  overlaps overlay
+## source: src/redis (head nouns: consistent hashing, hash ring, overlay)
+## source: src/cpython (head nouns: consistent hashing, hash ring, overlay)

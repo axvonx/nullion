@@ -1,0 +1,154 @@
+{
+ "id": "fuzzer",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T02:55:52+00:00",
+   "seconds": 19,
+   "finished": "2026-11-29T02:56:12+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T02:56:12+00:00",
+   "seconds": 12,
+   "finished": "2026-11-29T02:56:23+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T02:56:23+00:00",
+   "seconds": 45,
+   "finished": "2026-11-29T02:57:09+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T02:57:09+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T02:57:09+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T02:57:09+00:00",
+   "seconds": 25,
+   "finished": "2026-11-29T02:57:33+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-29T02:57:33+00:00",
+   "seconds": 11,
+   "finished": "2026-11-29T02:57:44+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-29T02:57:44+00:00",
+   "seconds": 20,
+   "finished": "2026-11-29T02:58:04+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-29T02:59:44+00:00",
+   "seconds": 7,
+   "finished": "2026-11-29T02:59:51+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-29T02:59:51+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T02:59:51+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-29T02:59:51+00:00",
+   "seconds": 33,
+   "finished": "2026-11-29T03:00:24+00:00"
+  },
+  "precision": {
+   "status": "failed",
+   "started": "2026-11-29T03:00:24+00:00",
+   "seconds": 17,
+   "error": "GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py fuzzer` exited 1: fuzzer: below 90%; fix the source plan or the filter before approving"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 25, pass B kept 27 of 89 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "9/9 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "59/59 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/fuzzer-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "46/77 answers have a verified link (60%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "fail",
+   "detail": "precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py fuzzer` exited 1: fuzzer: below 90%; fix the source plan or the filter before approving"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/fuzzer.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (TortoiseFuzz; NEUZZ, Grimoire, Nautilus): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/fuzzer.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 89,
+  "summary": "fuzzer: 86 mined lines from 9 sources -> 1 batches in scripts/bank/mined/fuzzer"
+ },
+ "filter": [
+  "batch-00.a: 25 kept",
+  "batch-00.b: 27 kept"
+ ],
+ "compare": "fuzzer: 24 agreed, 4 disputed (14%) across 1 batches",
+ "escalate": "4 disputes -> 4 kept (3 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "TortoiseFuzz",
+  "womm": [
+   "NEUZZ",
+   "Grimoire",
+   "Nautilus"
+  ]
+ },
+ "merge": "25 tiered answers, 7 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "fuzzer: 4 aliases, 5 new answers, 3 promoted from the Inbox",
+ "recall": {
+  "playable": 59,
+  "real": 59,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 1,
+  "report": "design/recall/fuzzer-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "46/77 answers linked across 1 categories",
+  "dropped as broken: {'http 404': 4}",
+  "2 links on other hosts left out → design/links/review.txt"
+ ]
+}

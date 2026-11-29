@@ -1,0 +1,21 @@
+{
+ "testing-technique": [
+  {"name": "continuous test-driven development", "aliases": [], "judge": "heisenbug", "why": "Named TDD variant (Wikipedia article title, batch-00); a named testing practice in scope."},
+  {"name": "self-testing code", "aliases": [], "judge": "heisenbug", "why": "Named practice of building tests into the code (Wikipedia 'Self-testing code'); a testing approach, deep internals only."},
+  {"name": "characterization test", "aliases": [], "judge": "leak", "why": "Feathers' named legacy-code method (Wikipedia 'Characterization test'). It is a technique name, not one test, so it counts despite the singular form."},
+  {"name": "modularity-driven testing", "aliases": [], "judge": "heisenbug", "why": "Named test-automation architecture in the keyword/data-driven family (Wikipedia 'Modularity-driven testing')."},
+  {"name": "loopback testing", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "Named loopback test method in hardware and network testing; the only source is 2 kernel hits, which may be prose. It is a software-testing member only loosely."},
+  {"name": "non-functional testing", "aliases": [], "judge": "leak", "why": "ISTQB test-type class (Wikipedia 'Non-functional testing'), the counterpart of functional testing, which is in the category."},
+  {"name": "software reliability testing", "aliases": [], "judge": "leak", "why": "Named test type with an operational-profile method (Wikipedia 'Software reliability testing')."},
+  {"name": "penetration testing", "aliases": [], "judge": "npe", "why": "Named security-testing approach (Wikipedia 'Penetration test'). The tools that implement it do not count, but the technique does."},
+  {"name": "playtest", "aliases": [], "judge": "leak", "why": "Named game-testing practice (Wikipedia 'Playtest'), exercising the game to find defects."},
+  {"name": "crowdsourced testing", "aliases": [], "judge": "leak", "why": "Named external testing method (Wikipedia 'Crowdsourced testing'). Both passes found it."},
+  {"name": "dynamic testing", "aliases": [], "judge": "leak", "confidence": "low", "why": "ISTQB term for testing by executing code (Wikipedia 'Dynamic testing'). It is a category as much as a technique, so a person should decide."},
+  {"name": "documentation testing", "aliases": [], "judge": "leak", "confidence": "low", "why": "Named test type that exercises documentation (Wikipedia 'Documentation testing'). It sits on the edge between test type and technique."},
+  {"name": "domain testing", "aliases": [], "judge": "leak", "why": "Beizer's named test-design technique (Wikipedia 'Domain testing'), related to equivalence partitioning and boundary value analysis."},
+  {"name": "hierarchical integration testing", "aliases": [], "judge": "heisenbug", "why": "Named integration strategy (HINT; Wikipedia 'Hierarchical INTegration'). The source line says 'Hierarchical INTegration', and the testing noun is supplied by the category."},
+  {"name": "pair testing", "aliases": [], "judge": "race", "why": "Named two-tester exploratory approach (Wikipedia 'Pair testing'). Specialists know it, so it is race, not heisenbug."},
+  {"name": "graphical user interface testing", "aliases": ["GUI testing"], "judge": "npe", "why": "Named UI-level test approach (Wikipedia 'Graphical user interface testing'). 'GUI testing' is its abbreviation, so it is an alias. Many working programmers know it."},
+  {"name": "think aloud protocol", "aliases": [], "judge": "leak", "confidence": "low", "why": "Named usability-evaluation protocol (Wikipedia 'Think aloud protocol'). It is a UX-research method, not defect-finding by exercising software, so the scope is unclear and a person should decide."}
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "computational-geometry-algorithm": [
+    {"name": "Graham scan", "aliases": [], "judge": "off-by-one", "evidence": "Graham scan (Wikipedia Category:Convex hull algorithms, line 277); Inbox line", "why": "textbook convex hull method"},
+    {"name": "Andrew's monotone chain", "aliases": ["Andrew's algorithm", "monotone chain"], "judge": "npe", "evidence": "ch_graham_andrew (CGAL Convex_hull_2 file name, line 28)", "why": "Andrew's variant, a distinct hull method from Graham scan"},
+    {"name": "Quickhull", "aliases": ["QuickHull"], "judge": "off-by-one", "evidence": "Quickhull (Wikipedia Category:Convex hull algorithms, line 280); Inbox line", "why": "standard hull algorithm"},
+    {"name": "Gift wrapping algorithm", "aliases": ["Jarvis march"], "judge": "npe", "evidence": "Gift wrapping algorithm (line 276); ch_jarvis (CGAL, line 29)", "why": "Jarvis march is the same method under its other name"},
+    {"name": "Chan's algorithm", "aliases": ["Chan's output-sensitive convex hull"], "judge": "race", "evidence": "Chan's algorithm (lines 272, 286)", "why": "output-sensitive hull with its own name"},
+    {"name": "Melkman's algorithm", "aliases": ["Melkman's simple polygon hull"], "judge": "heisenbug", "evidence": "ch_melkman (CGAL Convex_hull_2, line 30)", "why": "online hull of a simple polygon"},
+    {"name": "Kirkpatrick–Seidel algorithm", "aliases": ["Kirkpatrick-Seidel"], "judge": "heisenbug", "evidence": "Kirkpatrick–Seidel algorithm (lines 279, 302); Inbox line", "why": "ultimate planar convex hull method"},
+    {"name": "Akl–Toussaint heuristic", "aliases": ["Akl-Toussaint heuristic"], "judge": "heisenbug", "evidence": "ch_akl_toussaint (CGAL Convex_hull_2, line 25)", "why": "point-discarding prefilter used before hull computation"},
+    {"name": "Bykat's algorithm", "aliases": [], "judge": "heisenbug", "evidence": "ch_bykat (CGAL Convex_hull_2, line 26)", "why": "named convex hull method in CGAL"},
+    {"name": "Eddy's algorithm", "aliases": [], "judge": "heisenbug", "evidence": "ch_eddy (CGAL Convex_hull_2, line 27)", "why": "named convex hull method in CGAL"},
+    {"name": "Ramer–Douglas–Peucker algorithm", "aliases": ["Douglas–Peucker", "Douglas-Peucker algorithm", "Ramer-Douglas-Peucker algorithm"], "judge": "off-by-one", "evidence": "Ramer–Douglas–Peucker algorithm (lines 214, 609)", "why": "line simplification method"},
+    {"name": "Visvalingam–Whyatt algorithm", "aliases": ["Visvalingam-Whyatt algorithm", "Visvalingam algorithm"], "judge": "leak", "evidence": "Visvalingam–Whyatt algorithm (lines 260, 699)", "why": "area-based line simplification"},
+    {"name": "Fortune's algorithm", "aliases": ["Fortune's sweepline"], "judge": "leak", "evidence": "Fortune's algorithm (line 123)", "why": "sweepline Voronoi and Delaunay construction"},
+    {"name": "Bowyer–Watson algorithm", "aliases": ["Bowyer-Watson", "Bowyer-Watson algorithm"], "judge": "npe", "evidence": "Bowyer–Watson algorithm (line 89); Inbox line", "why": "incremental Delaunay triangulation"},
+    {"name": "Bentley–Ottmann algorithm", "aliases": ["Bentley-Ottmann"], "judge": "race", "evidence": "Bentley–Ottmann algorithm (line 79); Inbox line", "why": "sweepline reporting of segment intersections"},
+    {"name": "Sweep line algorithm", "aliases": ["sweep line", "sweepline algorithm"], "judge": "npe", "evidence": "Sweep line algorithm (line 245)", "why": "the sweep technique as a named method family"},
+    {"name": "Rotating calipers", "aliases": [], "judge": "leak", "evidence": "Rotating calipers (line 225)", "why": "extremal distances between convex polygon points"},
+    {"name": "Gilbert–Johnson–Keerthi distance algorithm", "aliases": ["GJK", "Gilbert-Johnson-Keerthi algorithm"], "judge": "leak", "evidence": "Gilbert–Johnson–Keerthi distance algorithm (line 138); btGjkPairDetector (Bullet, line 12)", "why": "convex distance and collision method"},
+    {"name": "Expanding polytope algorithm", "aliases": ["EPA"], "judge": "race", "evidence": "btGjkEpa2 (Bullet NarrowPhaseCollision file name, line 9)", "why": "penetration depth method run after GJK"},
+    {"name": "Minkowski Portal Refinement", "aliases": ["MPR"], "judge": "heisenbug", "evidence": "Minkowski Portal Refinement (line 186); btMprPenetration (Bullet, line 15)", "why": "convex penetration test"},
+    {"name": "Möller–Trumbore intersection algorithm", "aliases": ["Moller-Trumbore intersection algorithm", "Möller–Trumbore algorithm"], "judge": "leak", "evidence": "Möller–Trumbore intersection algorithm (line 191)", "why": "ray and triangle intersection"},
+    {"name": "Badouel intersection algorithm", "aliases": [], "judge": "heisenbug", "evidence": "Badouel intersection algorithm (line 77)", "why": "ray and polygon intersection"},
+    {"name": "Slab method", "aliases": [], "judge": "leak", "evidence": "Slab method (line 648)", "why": "ray and axis-aligned box intersection"},
+    {"name": "Lloyd's algorithm", "aliases": ["Lloyd's relaxation"], "judge": "leak", "evidence": "Lloyd's algorithm (line 171)", "why": "iterative Voronoi relaxation of points"},
+    {"name": "Marching triangles", "aliases": [], "judge": "heisenbug", "evidence": "Marching triangles (line 175)", "why": "2D mesh generation by advancing triangles"},
+    {"name": "Greedy geometric spanner", "aliases": [], "judge": "heisenbug", "evidence": "Greedy geometric spanner (line 141)", "why": "greedy graph construction over points"},
+    {"name": "Farthest-first traversal", "aliases": [], "judge": "heisenbug", "evidence": "Farthest-first traversal (line 119)", "why": "greedy k-center point selection"},
+    {"name": "Delaunay tessellation field estimator", "aliases": ["DTFE"], "judge": "heisenbug", "evidence": "Delaunay tessellation field estimator (line 111)", "why": "density estimation over a Delaunay tessellation"},
+    {"name": "Velocity obstacle", "aliases": [], "judge": "heisenbug", "evidence": "Velocity obstacle (line 255)", "why": "collision avoidance region method in robotics"},
+    {"name": "Cone algorithm", "aliases": [], "judge": "heisenbug", "evidence": "Cone algorithm (line 98)", "why": "named method in the computational geometry list"},
+    {"name": "Prune and search", "aliases": [], "judge": "heisenbug", "evidence": "Prune and search (line 212)", "why": "named geometric optimization technique"},
+    {"name": "Laplacian smoothing", "aliases": [], "judge": "leak", "evidence": "Laplacian smoothing (line 525)", "why": "mesh vertex smoothing method"},
+    {"name": "De Casteljau's algorithm", "aliases": ["de Casteljau algorithm", "de Casteljau subdivision"], "judge": "leak", "evidence": "De Casteljau's algorithm (line 399)", "why": "Bézier curve evaluation and subdivision"},
+    {"name": "De Boor's algorithm", "aliases": ["de Boor's algorithm"], "judge": "leak", "evidence": "De Boor's algorithm (line 398)", "why": "B-spline evaluation"}
+  ],
+  "womm_candidates": [
+    {"name": "Gift wrapping algorithm", "why": "sounds clever, is the textbook Jarvis march"},
+    {"name": "Rotating calipers", "why": "sounds like an obscure instrument, is a standard method"},
+    {"name": "Visvalingam–Whyatt algorithm", "why": "reads as deep cut but is a common simplification method"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Akl–Toussaint heuristic", "why": "a prefilter almost nobody has heard of, from CGAL's own file list"},
+    {"name": "Bykat's algorithm", "why": "a named hull method known only from CGAL's file list"},
+    {"name": "Minkowski Portal Refinement", "why": "a precise collision method from Bullet's internals"}
+  ]
+}

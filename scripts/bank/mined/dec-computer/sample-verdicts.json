@@ -1,0 +1,102 @@
+{
+ "MicroVAX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Family name for the MicroVAX line, which the scope lists as MicroVAX II; a named family counts."
+ },
+ "AlphaServer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "DEC-branded Alpha server family listed in scope; npe matches its example tier. The DEC/Digital prefixed alias adds no new entry."
+ },
+ "PDP-11/20": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed PDP-11 family model; npe is plausible for a specific PDP-11 variant."
+ },
+ "PDP-12": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed 12-bit minicomputer; leak matches the scope example."
+ },
+ "PDP-11/34": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real DEC PDP-11 model in the 16-bit family; race suits specialists."
+ },
+ "VAXstation 4000": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real DEC-branded VAXstation model; race suits specialists."
+ },
+ "VAX-11/730": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real DEC VAX model in the listed 32-bit family; race suits specialists."
+ },
+ "PDP-8": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed 12-bit minicomputer; off-by-one matches the scope example. The Digital-prefixed alias adds no new entry."
+ },
+ "VAX 8800": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real DEC VAX model; heisenbug matches the scope example."
+ },
+ "DEC 7000 AXP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real DEC-branded Alpha system, same naming as the listed DEC 3000 AXP; race suits specialists."
+ },
+ "DEC 2000 AXP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real DEC-branded Alpha desktop; race suits specialists."
+ },
+ "VAXstation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed VAXstation family in scope; race suits specialists."
+ },
+ "VAX 8650": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real DEC VAX model; race suits specialists."
+ },
+ "PDP-11/03": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed PDP-11 family model; race suits specialists."
+ },
+ "PDP-6": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed 36-bit system; race matches the scope example."
+ },
+ "PDP-11/45": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real PDP-11 family model; race suits specialists."
+ },
+ "VAX 4000": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real DEC VAX 4000 series; leak suits domain people."
+ },
+ "PDP-8/S": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Variant of the listed PDP-8 line, which scope includes; race suits specialists."
+ },
+ "DECSYSTEM-20": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed 36-bit system; race matches the scope example."
+ },
+ "MicroVAX 3100": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real DEC MicroVAX model; heisenbug is deep but matches the obscurity of listed examples. The lowercase alias is a case/punctuation variant."
+ }
+}

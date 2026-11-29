@@ -1,0 +1,93 @@
+{
+ "state-management-library": [
+  {
+   "name": "Redux",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "redux (awesome-react registry line)",
+   "why": "Flux-style store, widely known"
+  },
+  {
+   "name": "MobX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "mobx (awesome-react registry line)",
+   "why": "observable store, widely known"
+  },
+  {
+   "name": "Zustand",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "zustand (awesome-react registry line)",
+   "why": "minimal hook store, widely known"
+  },
+  {
+   "name": "Jotai",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "jotai (awesome-react registry line)",
+   "why": "atomic store, known to React devs"
+  },
+  {
+   "name": "XState",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "xstate (awesome-react registry line)",
+   "why": "state machine library, known to many"
+  },
+  {
+   "name": "TanStack Query",
+   "aliases": [
+    "React Query"
+   ],
+   "judge": "npe",
+   "evidence": "tanstack-query (awesome-react registry line)",
+   "why": "server-state cache, widely used"
+  },
+  {
+   "name": "Apollo Client",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "apollo-client (awesome-react registry line)",
+   "why": "GraphQL client store, widely used"
+  },
+  {
+   "name": "Effector",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "effector (awesome-react registry line)",
+   "why": "reactive store, specialists know it"
+  },
+  {
+   "name": "SWR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "swr (awesome-react registry line)",
+   "why": "server-state cache, less widely known"
+  },
+  {
+   "name": "Relay",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "relay (awesome-react registry line)",
+   "why": "Relay store, known to GraphQL React users"
+  },
+  {
+   "name": "Fulcro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fulcro (awesome-react registry line)",
+   "why": "client-side database library, deep internals"
+  }
+ ],
+ "womm_candidates": [
+  "Effector",
+  "SWR",
+  "Relay"
+ ],
+ "bitflip_candidates": [
+  "Fulcro",
+  "Effector",
+  "Relay"
+ ]
+}

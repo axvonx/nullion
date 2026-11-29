@@ -1,0 +1,104 @@
+{
+  "benchmarking-tool": [
+    {
+      "name": "Bonnie",
+      "aliases": [],
+      "judge": "race",
+      "why": "the original Bonnie disk benchmark, distinct from its C++ rewrite bonnie++"
+    },
+    {
+      "name": "benchmark-memory",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Ruby gem that measures memory use of benchmarked code"
+    },
+    {
+      "name": "railsbench",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Rails application benchmark tool (rubygems benchmarks/ package)"
+    },
+    {
+      "name": "shellbench",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "shell benchmark tool in the FreeBSD benchmarks/ ports"
+    },
+    {
+      "name": "typometer",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "measures keyboard input-to-screen latency"
+    },
+    {
+      "name": "Web Polygraph",
+      "aliases": [],
+      "judge": "race",
+      "why": "proxy and cache benchmark; the bare word Polygraph is too generic to alias"
+    },
+    {
+      "name": "pathchirp",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "available-bandwidth estimator; unsure whether a network measurement tool counts as a benchmark tool"
+    },
+    {
+      "name": "pathload",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "available-bandwidth estimator; unsure whether a network measurement tool counts as a benchmark tool"
+    },
+    {
+      "name": "pathrate",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "bottleneck-bandwidth estimator; unsure whether a network measurement tool counts as a benchmark tool"
+    },
+    {
+      "name": "bashmark",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "shell benchmark tool (app-benchmarks/ package)"
+    },
+    {
+      "name": "AIM Multiuser Benchmark",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "multiuser system benchmark suite, named in the Benchmarks (computing) category"
+    },
+    {
+      "name": "DiskSpd",
+      "aliases": [],
+      "judge": "race",
+      "why": "Microsoft Windows storage benchmark"
+    },
+    {
+      "name": "HD Tach",
+      "aliases": ["HDTach"],
+      "judge": "heisenbug",
+      "why": "disk benchmark tool"
+    },
+    {
+      "name": "Rugg/Feldman benchmarks",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named standard benchmark set, in the Benchmarks (computing) category"
+    },
+    {
+      "name": "The Computer Language Benchmarks Game",
+      "aliases": ["Benchmarks Game"],
+      "judge": "npe",
+      "why": "named in scope as a language suite; many programmers know it"
+    },
+    {
+      "name": "EEMBC",
+      "aliases": [],
+      "judge": "race",
+      "confidence": "low",
+      "why": "consortium whose benchmark suites are the tools; unsure whether the bare name should stand for the family"
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+ "rust-crate": [
+  {
+   "name": "cfg-if",
+   "aliases": [
+    "cfg_if"
+   ],
+   "judge": "npe",
+   "why": "conditional compilation macro crate"
+  },
+  {
+   "name": "dashmap",
+   "aliases": [],
+   "judge": "npe",
+   "why": "concurrent hash map"
+  },
+  {
+   "name": "indexmap",
+   "aliases": [],
+   "judge": "race",
+   "why": "insertion-ordered map"
+  },
+  {
+   "name": "indicatif",
+   "aliases": [],
+   "judge": "race",
+   "why": "progress bars"
+  },
+  {
+   "name": "eyre",
+   "aliases": [],
+   "judge": "leak",
+   "why": "error reporting, anyhow fork"
+  },
+  {
+   "name": "http-body",
+   "aliases": [
+    "http_body"
+   ],
+   "judge": "race",
+   "why": "HTTP body trait crate"
+  },
+  {
+   "name": "image",
+   "aliases": [],
+   "judge": "npe",
+   "why": "image processing crate"
+  },
+  {
+   "name": "time",
+   "aliases": [],
+   "judge": "race",
+   "why": "date and time crate"
+  },
+  {
+   "name": "toml",
+   "aliases": [],
+   "judge": "race",
+   "why": "TOML parsing crate"
+  },
+  {
+   "name": "tonic",
+   "aliases": [],
+   "judge": "race",
+   "why": "gRPC framework"
+  },
+  {
+   "name": "syn",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Rust syntax parser for macros"
+  },
+  {
+   "name": "oauth2",
+   "aliases": [],
+   "judge": "leak",
+   "why": "OAuth client crate"
+  },
+  {
+   "name": "md5",
+   "aliases": [
+    "md-5"
+   ],
+   "judge": "race",
+   "why": "MD5 hashing"
+  },
+  {
+   "name": "openssl-sys",
+   "aliases": [],
+   "judge": "leak",
+   "why": "raw OpenSSL binding crate"
+  },
+  {
+   "name": "value-bag",
+   "aliases": [],
+   "judge": "leak",
+   "why": "structured logging value crate"
+  },
+  {
+   "name": "version-check",
+   "aliases": [],
+   "judge": "leak",
+   "why": "rustc version detection, used in build scripts"
+  },
+  {
+   "name": "walkdir",
+   "aliases": [],
+   "judge": "race",
+   "why": "recursive directory traversal"
+  },
+  {
+   "name": "yansi",
+   "aliases": [],
+   "judge": "leak",
+   "why": "terminal colour styling"
+  },
+  {
+   "name": "yansi-term",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "terminal colour styling (older)"
+  },
+  {
+   "name": "unicode-ident",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Unicode identifier tables"
+  },
+  {
+   "name": "serde_derive",
+   "aliases": [
+    "serde-derive"
+   ],
+   "judge": "npe",
+   "why": "serde derive macros sub-crate"
+  },
+  {
+   "name": "nalgebra",
+   "aliases": [],
+   "judge": "npe",
+   "why": "linear algebra"
+  },
+  {
+   "name": "redis",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Redis client crate"
+  },
+  {
+   "name": "bindgen",
+   "aliases": [],
+   "judge": "npe",
+   "why": "FFI binding generator, build dependency",
+   "confidence": "low"
+  },
+  {
+   "name": "cbindgen",
+   "aliases": [],
+   "judge": "leak",
+   "why": "C header generator, build dependency",
+   "confidence": "low"
+  },
+  {
+   "name": "proc-macro-error",
+   "aliases": [],
+   "judge": "race",
+   "why": "proc-macro diagnostics crate"
+  },
+  {
+   "name": "grass",
+   "aliases": [],
+   "judge": "race",
+   "why": "Sass compiler crate"
+  },
+  {
+   "name": "serde",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "serialization framework"
+  },
+  {
+   "name": "tokio",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "async runtime"
+  },
+  {
+   "name": "rand",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "randomness crate"
+  },
+  {
+   "name": "serde_json",
+   "aliases": [],
+   "judge": "npe",
+   "why": "JSON crate for serde"
+  },
+  {
+   "name": "parking_lot",
+   "aliases": [
+    "parking-lot"
+   ],
+   "judge": "race",
+   "why": "faster mutex crate"
+  },
+  {
+   "name": "smallvec",
+   "aliases": [],
+   "judge": "race",
+   "why": "inline small-vector"
+  },
+  {
+   "name": "bitvec",
+   "aliases": [],
+   "judge": "race",
+   "why": "bit-level vector crate"
+  },
+  {
+   "name": "tokio-test",
+   "aliases": [],
+   "judge": "race",
+   "why": "tokio test helpers"
+  },
+  {
+   "name": "lock_api",
+   "aliases": [
+    "lock-api"
+   ],
+   "judge": "race",
+   "why": "generic lock abstraction"
+  },
+  {
+   "name": "lifeguard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "object pool crate"
+  },
+  {
+   "name": "lockfree-object-pool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "lock-free object pool"
+  },
+  {
+   "name": "polling",
+   "aliases": [],
+   "judge": "race",
+   "why": "portable event polling"
+  },
+  {
+   "name": "mimalloc",
+   "aliases": [],
+   "judge": "race",
+   "why": "mimalloc allocator binding"
+  },
+  {
+   "name": "typenum",
+   "aliases": [],
+   "judge": "race",
+   "why": "type-level numbers"
+  },
+  {
+   "name": "owo-colors",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "terminal colour styling"
+  },
+  {
+   "name": "phf",
+   "aliases": [],
+   "judge": "race",
+   "why": "perfect hash maps"
+  },
+  {
+   "name": "pollster",
+   "aliases": [],
+   "judge": "race",
+   "why": "blocks on futures"
+  },
+  {
+   "name": "prometheus",
+   "aliases": [],
+   "judge": "race",
+   "why": "Prometheus metrics client"
+  },
+  {
+   "name": "r2d2",
+   "aliases": [],
+   "judge": "race",
+   "why": "connection pool crate"
+  },
+  {
+   "name": "ringbuf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "lock-free ring buffer"
+  },
+  {
+   "name": "semver",
+   "aliases": [],
+   "judge": "race",
+   "why": "semantic version parsing"
+  },
+  {
+   "name": "simplelog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "simple logger implementations"
+  },
+  {
+   "name": "simd-adler32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SIMD Adler-32 checksum"
+  },
+  {
+   "name": "slog",
+   "aliases": [],
+   "judge": "race",
+   "why": "structured logging crate"
+  },
+  {
+   "name": "spin",
+   "aliases": [],
+   "judge": "race",
+   "why": "spinlock primitives"
+  },
+  {
+   "name": "ssh2",
+   "aliases": [],
+   "judge": "race",
+   "why": "libssh2 bindings"
+  },
+  {
+   "name": "strum",
+   "aliases": [],
+   "judge": "race",
+   "why": "enum helper derives"
+  },
+  {
+   "name": "structopt",
+   "aliases": [],
+   "judge": "race",
+   "why": "derive-based argument parser"
+  },
+  {
+   "name": "syslog",
+   "aliases": [],
+   "judge": "race",
+   "why": "syslog client crate"
+  },
+  {
+   "name": "typetag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "trait-object serde tagging"
+  },
+  {
+   "name": "thin-vec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "pointer-sized vector"
+  },
+  {
+   "name": "valuable",
+   "aliases": [],
+   "judge": "race",
+   "why": "structured value inspection"
+  },
+  {
+   "name": "lz4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "LZ4 compression bindings"
+  },
+  {
+   "name": "maplit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "collection literal macros"
+  },
+  {
+   "name": "markup5ever",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "HTML tokenizer core"
+  },
+  {
+   "name": "matchit",
+   "aliases": [],
+   "judge": "race",
+   "why": "URL router matching"
+  },
+  {
+   "name": "matrixmultiply",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "matrix multiplication kernels"
+  },
+  {
+   "name": "maxminddb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MaxMind database reader"
+  },
+  {
+   "name": "mime",
+   "aliases": [],
+   "judge": "race",
+   "why": "MIME type parsing"
+  },
+  {
+   "name": "minijinja",
+   "aliases": [],
+   "judge": "race",
+   "why": "Jinja templating engine"
+  },
+  {
+   "name": "lofty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "audio metadata reader"
+  },
+  {
+   "name": "loom",
+   "aliases": [],
+   "judge": "race",
+   "why": "concurrency model checker"
+  },
+  {
+   "name": "lsp-types",
+   "aliases": [],
+   "judge": "race",
+   "why": "Language Server Protocol types"
+  },
+  {
+   "name": "mac_address",
+   "aliases": [
+    "mac-address"
+   ],
+   "judge": "heisenbug",
+   "why": "MAC address parsing"
+  },
+  {
+   "name": "vte-generate-state-changes",
+   "aliases": [
+    "vte_generate_state_changes"
+   ],
+   "judge": "heisenbug",
+   "why": "vte parser table generator"
+  },
+  {
+   "name": "Inflector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "string case inflection library"
+  },
+  {
+   "name": "wit-smith",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "generates random valid WIT documents for fuzzing"
+  },
+  {
+   "name": "mdbook",
+   "aliases": [],
+   "judge": "race",
+   "why": "book generator crate"
+  },
+  {
+   "name": "oxigraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RDF graph database crate"
+  },
+  {
+   "name": "rsass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sass compiler crate"
+  }
+ ]
+}

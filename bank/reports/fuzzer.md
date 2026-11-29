@@ -1,0 +1,167 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: fuzz.
+
+## fuzzer
+
+28 candidates; 5 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| AFL | 0 | 18 | 103 | 0.80 | npe | counts | off-by-one | — |
+| AFL++ | 0 | 18 | 103 | 0.80 | npe | counts | off-by-one | — |
+| libFuzzer | 0 | 3 | 8 | 0.78 | off-by-one | judge | off-by-one | — |
+| LibAFL | 0 | 2 | 9 | 0.72 | race | judge | race | — |
+| FairFuzz | 0 | 2 | 4 | 0.60 | race | judge | race | — |
+| NEUZZ | 0 | 2 | 4 | 0.60 | womm | pin | race | — |
+| Weizz | 0 | 2 | 1 | 0.44 | heisenbug | judge | heisenbug | — |
+| Pythia | 0 | 1 | 2 | 0.39 | heisenbug | judge | heisenbug | — |
+| AFLSmart | 0 | 1 | 1 | 0.32 | race | judge | race | — |
+| honggfuzz | 0 | 0 | 4 | 0.28 | off-by-one | judge | off-by-one | — |
+| AFLFast | 0 | 0 | 3 | 0.24 | race | judge | race | — |
+| MOpt | 0 | 0 | 3 | 0.24 | race | judge | race | — |
+| EcoFuzz | 0 | 1 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
+| Gramatron | 0 | 1 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
+| Grimoire | 0 | 1 | 0 | 0.20 | womm | pin | race | — |
+| HasteFuzz | 0 | 1 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
+| PAStis | 0 | 1 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
+| WingFuzz | 0 | 1 | 0 | 0.20 | heisenbug | judge | heisenbug | — |
+| Centipede | 0 | 0 | 1 | 0.12 | race | judge | race | — |
+| Eclipser | 0 | 0 | 1 | 0.12 | race | judge | race | — |
+| bed | 0 | 0 | 1 | 0.12 | heisenbug | judge | heisenbug | — |
+| FAFuzz ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LearnPerfFuzz ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Manul ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Nautilus | 0 | 0 | 0 | 0.00 | womm | pin | race | — |
+| TortoiseFuzz | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| smtp-fuzz ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| snmp-fuzzer ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## fuzzer
+_Name a fuzzer_
+
+Works on my machine:
+- [ ] NEUZZ
+- [ ] Grimoire
+- [ ] Nautilus
+- [ ] Centipede
+- [ ] other: 
+
+Bit Flip:
+- [ ] bed
+- [ ] EcoFuzz
+- [ ] TortoiseFuzz
+- [ ] LearnPerfFuzz
+- [ ] WinGFuzz
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 19 |
+| harvest | done | 12 |
+| filter | done | 45 |
+| compare | done | 0 |
+| escalate | done | 25 |
+| merge | done | 11 |
+| obvious | done | 20 |
+| recall | failed | 98 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+16/20 sampled answers are members (80%); 15/20 also have an acceptable tier. Not members: PAStis (Not confident this is a real fuzzer name; strictness says false when unsure it exists.), FAFuzz (Not confident this fuzzer exists under this name; strictness says false.), smtp-fuzz (Generic name; I can't confirm a named SMTP fuzzer, so strictness says false.), WingFuzz (Not confident this fuzzer exists under this name; strictness says false.).
+
+## Pipeline report
+
+Generated 2026-11-29 03:00 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py fuzzer` exited 1: fuzzer: below 90%; fix the source plan or the filter before approving**
+
+Needs a human look:
+- scripts/bank/plans/fuzzer.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (TortoiseFuzz; NEUZZ, Grimoire, Nautilus): the owner vets them
+- scripts/bank/obvious-draft/fuzzer.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 25, pass B kept 27 of 89 harvested lines |
+| obvious coverage | PASS | 9/9 obvious answers accepted |
+| head recall | PASS | 59/59 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/fuzzer-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | PASS | 46/77 answers have a verified link (60%); prompt link yes |
+| precision | FAIL | precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py fuzzer` exited 1: fuzzer: below 90%; fix the source plan or the filter before approving |
+| answer count | PASS | 77 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 2 | 2 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 8 | 8 |
+| Memory leak | 5 | 5 |
+| Race condition | 19 | 19 |
+| Heisenbug | 39 | 39 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 0.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## fuzzer
+_Name a fuzzer_
+
+Works on my machine:
+- [ ] NEUZZ
+- [ ] Grimoire
+- [ ] Nautilus
+- [ ] Centipede
+- [ ] other: 
+
+Bit Flip:
+- [ ] bed
+- [ ] EcoFuzz
+- [ ] TortoiseFuzz
+- [ ] LearnPerfFuzz
+- [ ] WinGFuzz
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 19 |
+| harvest | done | 12 |
+| filter | done | 45 |
+| compare | done | 0 |
+| escalate | done | 25 |
+| merge | done | 11 |
+| obvious | done | 20 |
+| recall | done | 7 |
+| dupes | done | 0 |
+| links | done | 33 |
+| precision | failed | 17 |
+| report | pending |  |

@@ -1,0 +1,167 @@
+{
+ "dec-computer": [
+  {
+   "name": "PDP-1",
+   "aliases": [
+    "PDP1"
+   ],
+   "judge": "npe",
+   "evidence": "pdp1 (file name, mame/src/mame/dec)",
+   "why": "the Spacewar machine, first PDP model"
+  },
+  {
+   "name": "PDP-7",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PDP-7 (Wikipedia Category:Digital Equipment Corporation article title)",
+   "why": "first machine Unix ran on"
+  },
+  {
+   "name": "PDP-8",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "the classic 12-bit minicomputer"
+  },
+  {
+   "name": "PDP-10",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "36-bit machine of early MIT and hacker lore"
+  },
+  {
+   "name": "PDP-11",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "pdp11 (file name, mame/src/mame/dec); head noun PDP (src/linux, src/freebsd, src/xnu)",
+   "why": "the 16-bit family most programmers have heard of"
+  },
+  {
+   "name": "PDP-12",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "12-bit PDP-8 successor line"
+  },
+  {
+   "name": "VAX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "head noun VAX (src/linux, src/freebsd, src/xnu); dec vax (kernel)",
+   "why": "the 32-bit DEC family"
+  },
+  {
+   "name": "VAX-11",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "vax11 (file name, mame/src/mame/dec)",
+   "why": "the original 32-bit line name, as in VAX-11/780"
+  },
+  {
+   "name": "Rainbow 100",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rainbow (file name, mame/src/mame/dec); head noun Rainbow (src/linux, src/freebsd, src/xnu)",
+   "why": "DEC's Z80/8088 dual-processor PC"
+  },
+  {
+   "name": "Professional 350",
+   "aliases": [
+    "PRO-350"
+   ],
+   "judge": "heisenbug",
+   "evidence": "head noun Professional (src/linux, src/freebsd, src/xnu)",
+   "why": "the Professional PC line's 350 model"
+  },
+  {
+   "name": "DECmate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "decmate2 (file name, mame/src/mame/dec); head noun DECmate (src/linux, src/freebsd, src/xnu)",
+   "why": "small PDP-8-compatible office machine"
+  },
+  {
+   "name": "DECstation",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "head noun DECstation (src/linux, src/freebsd, src/xnu)",
+   "why": "MIPS workstation family"
+  },
+  {
+   "name": "AlphaServer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "head noun AlphaServer (src/linux, src/freebsd, src/xnu)",
+   "why": "Alpha server family"
+  },
+  {
+   "name": "AlphaStation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "head noun AlphaStation (src/linux, src/freebsd, src/xnu)",
+   "why": "Alpha desktop workstation family"
+  },
+  {
+   "name": "DEC 3000 AXP",
+   "aliases": [
+    "DEC 3000"
+   ],
+   "judge": "leak",
+   "evidence": "head noun DEC 3000 (src/linux, src/freebsd, src/xnu)",
+   "why": "Alpha workstation and server line"
+  },
+  {
+   "name": "LSI-11",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "head noun LSI-11 (src/linux, src/freebsd, src/xnu)",
+   "why": "single-board PDP-11 implementation"
+  },
+  {
+   "name": "VAXstation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "head noun VAXstation (src/linux, src/freebsd, src/xnu)",
+   "why": "VAX workstation family"
+  },
+  {
+   "name": "MicroVAX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "uvax1, uvax2, uvax3, uvax3100 (file names, mame/src/mame/dec); head noun MicroVAX (src/linux, src/freebsd, src/xnu)",
+   "why": "low-cost VAX family"
+  },
+  {
+   "name": "MicroVAX II",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "the MicroVAX model most people name"
+  },
+  {
+   "name": "Jensen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "jensen (file name, mame/src/mame/dec)",
+   "why": "codename of the first Alpha workstation"
+  },
+  {
+   "name": "Multia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "small Alpha desktop"
+  }
+ ],
+ "womm_candidates": [
+  "PDP-10",
+  "PDP-1",
+  "PDP-7"
+ ],
+ "bitflip_candidates": [
+  "Jensen",
+  "Multia",
+  "LSI-11"
+ ]
+}

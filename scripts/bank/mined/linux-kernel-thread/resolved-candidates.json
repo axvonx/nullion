@@ -1,0 +1,28 @@
+{
+  "linux-kernel-thread": [
+    {"name": "kswapd", "aliases": [], "judge": "off-by-one", "why": "page reclaim thread, one per NUMA node; scope example"},
+    {"name": "kthreadd", "aliases": [], "judge": "off-by-one", "why": "parent of every other kernel thread; scope example"},
+    {"name": "ksoftirqd", "aliases": [], "judge": "off-by-one", "why": "per-CPU softirq runner; scope example"},
+    {"name": "kworker", "aliases": [], "judge": "off-by-one", "why": "generic workqueue worker family name; batch evidence is only 'THE_OFFENDING_KWORKER' and 'proceed kworker' (weak), the name itself is the family"},
+    {"name": "migration", "aliases": [], "judge": "npe", "why": "per-CPU stopper thread family (migration/N); scope example"},
+    {"name": "rcu_preempt", "aliases": [], "judge": "npe", "why": "RCU grace-period thread; scope example"},
+    {"name": "kcompactd", "aliases": [], "judge": "npe", "why": "memory defragmentation thread; scope example"},
+    {"name": "kblockd", "aliases": [], "judge": "npe", "why": "block-layer workqueue thread family; scope example"},
+    {"name": "khungtaskd", "aliases": [], "judge": "leak", "why": "hung-task detector thread; scope example"},
+    {"name": "oom_reaper", "aliases": [], "judge": "leak", "why": "frees an OOM victim's memory; batch has 'oom_kill' in mm"},
+    {"name": "kauditd", "aliases": [], "judge": "leak", "why": "audit event queue thread; scope example"},
+    {"name": "jbd2", "aliases": [], "judge": "leak", "why": "ext4 journal thread family; batch has the fs/jbd2 source directory"},
+    {"name": "kdevtmpfs", "aliases": [], "judge": "leak", "why": "populates devtmpfs; scope example"},
+    {"name": "ksmd", "aliases": [], "judge": "race", "why": "KSM page-merging thread; scope example. 'ksm' is the feature's directory name, so not an alias"},
+    {"name": "kdamond", "aliases": [], "judge": "race", "why": "DAMON monitoring thread; scope example"},
+    {"name": "kthrotld", "aliases": [], "judge": "race", "why": "block throttling thread family; scope example"},
+    {"name": "kcryptd", "aliases": [], "judge": "race", "why": "dm-crypt worker thread family; scope example"},
+    {"name": "kjournald", "aliases": [], "judge": "race", "why": "ext3 journal thread; scope example"},
+    {"name": "pdflush", "aliases": [], "judge": "heisenbug", "why": "2.4/2.6 writeback daemon; scope historical example"},
+    {"name": "bdflush", "aliases": [], "judge": "heisenbug", "why": "historical buffer flush daemon; scope historical example"},
+    {"name": "kupdated", "aliases": [], "judge": "heisenbug", "why": "2.4 update daemon; scope historical example"},
+    {"name": "kintegrityd", "aliases": [], "judge": "heisenbug", "why": "integrity workqueue thread family; scope example"},
+    {"name": "kpsmoused", "aliases": [], "judge": "heisenbug", "why": "PS/2 mouse workqueue thread family; scope example"},
+    {"name": "rcu_sched", "aliases": [], "judge": "race", "why": "RCU grace-period thread; scope lists it with rcu_preempt"}
+  ]
+}

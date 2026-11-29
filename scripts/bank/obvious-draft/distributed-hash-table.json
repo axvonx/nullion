@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Chord",
+  "aliases": [
+   "Chord DHT",
+   "Chord protocol"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Kademlia",
+  "aliases": [
+   "Kad",
+   "Kademlia DHT"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Pastry",
+  "aliases": [
+   "Pastry DHT",
+   "FreePastry"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Dynamo",
+  "aliases": [
+   "Amazon Dynamo",
+   "Dynamo paper"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Tapestry",
+  "aliases": [
+   "Tapestry DHT",
+   "OceanStore Tapestry"
+  ],
+  "tier": "npe"
+ }
+]

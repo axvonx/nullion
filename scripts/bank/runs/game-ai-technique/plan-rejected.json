@@ -1,0 +1,47 @@
+{
+ "error": "game-ai-technique: only 6 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "plan": {
+  "listings": [
+   {
+    "repo": "recastnavigation/recastnavigation",
+    "path": "Detour/Include",
+    "type": "file"
+   }
+  ],
+  "wiki": [
+   "Category:AI software"
+  ],
+  "covers": {
+   "search and planning": [
+    "Category:AI software"
+   ],
+   "decision structures": [
+    "Category:AI software"
+   ],
+   "steering and movement": [
+    "recastnavigation/recastnavigation/Detour/Include",
+    "Category:AI software"
+   ],
+   "learning-based": [
+    "Category:AI software"
+   ],
+   "perception and memory": [
+    "Category:AI software"
+   ],
+   "procedural and scripted": [
+    "Category:AI software"
+   ],
+   "game-theory and opponent modelling": [
+    "Category:AI software"
+   ],
+   "tooling and architecture": [
+    "recastnavigation/recastnavigation/Detour/Include",
+    "Category:AI software"
+   ]
+  },
+  "context": [
+   "game",
+   "AI"
+  ]
+ }
+}

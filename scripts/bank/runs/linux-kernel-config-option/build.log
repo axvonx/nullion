@@ -1,0 +1,50 @@
+drafted scripts/bank/scopes/linux-kernel-config-option.md (LLM draft: the owner vetoes)
+
+== pipeline linux-kernel-config-option: scripts/bank/pipeline.py linux-kernel-config-option
+[linux-kernel-config-option] plan: running...
+[linux-kernel-config-option] plan: done in 64s
+[linux-kernel-config-option] harvest: running...
+[linux-kernel-config-option] harvest: done in 11s
+[linux-kernel-config-option] filter: running...
+  linux-kernel-config-option: batch-00.b: 118 kept
+  linux-kernel-config-option: batch-00.a: 201 kept
+[linux-kernel-config-option] filter: done in 216s
+[linux-kernel-config-option] compare: running...
+[linux-kernel-config-option] compare: done in 0s
+[linux-kernel-config-option] escalate: running...
+[linux-kernel-config-option] escalate: done in 92s
+[linux-kernel-config-option] merge: running...
+[linux-kernel-config-option] merge: done in 10s
+[linux-kernel-config-option] obvious: running...
+[linux-kernel-config-option] obvious: done in 51s
+[linux-kernel-config-option] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 44/60 real probe answers playable (73%); 0 Inbox-only, 16 added to the Inbox; misses: NUMA balancing, autogroups, user namespaces, kprobes, lockdep, cpufreq, KCOV, KFENCE, suspend, memory compaction, DAMON, core scheduling ... (design/recall/linux-kernel-config-option-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! linux-kernel-config-option: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox linux-kernel-config-option: scripts/bank/promote-inbox.py linux-kernel-config-option
+linux-kernel-config-option: 25 promoted
+25 Inbox lines promoted
+
+== pipeline linux-kernel-config-option (from recall): scripts/bank/pipeline.py linux-kernel-config-option --from recall
+[linux-kernel-config-option] plan: done (skipped)
+[linux-kernel-config-option] harvest: done (skipped)
+[linux-kernel-config-option] filter: done (skipped)
+[linux-kernel-config-option] compare: done (skipped)
+[linux-kernel-config-option] escalate: done (skipped)
+[linux-kernel-config-option] merge: done (skipped)
+[linux-kernel-config-option] obvious: done (skipped)
+[linux-kernel-config-option] recall: running...
+[linux-kernel-config-option] recall: done in 0s
+[linux-kernel-config-option] dupes: running...
+[linux-kernel-config-option] dupes: done in 0s
+[linux-kernel-config-option] links: running...
+[linux-kernel-config-option] links: done in 81s
+[linux-kernel-config-option] precision: running...
+[linux-kernel-config-option] precision: done in 29s
+[linux-kernel-config-option] report: running...
+[linux-kernel-config-option] report: done in 0s
+[linux-kernel-config-option] COMPLETE (still status: draft). Report: bank/reports/linux-kernel-config-option.md
+[linux-kernel-config-option] NEEDS A LOOK: scripts/bank/plans/linux-kernel-config-option.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[linux-kernel-config-option] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Anticipatory scheduling; ReiserFS, TOMOYO, Transcendent memory): the owner vets them
+[linux-kernel-config-option] NEEDS A LOOK: scripts/bank/obvious-draft/linux-kernel-config-option.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

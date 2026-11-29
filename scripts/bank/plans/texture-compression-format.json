@@ -1,0 +1,66 @@
+{
+ "heads": [
+  "compression format",
+  "texture format",
+  "block format",
+  "codec"
+ ],
+ "trees": [
+  "src/linux",
+  "src/llvm",
+  "src/xnu",
+  "src/freebsd",
+  "src/win32",
+  "src/windows-driver-docs"
+ ],
+ "wiki": [
+  "Category:Texture compression",
+  "Category:Texture mapping"
+ ],
+ "covers": {
+  "Desktop block codecs": [
+   "Category:Texture compression",
+   "src/win32",
+   "src/windows-driver-docs",
+   "src/linux"
+  ],
+  "Mobile ASTC and ETC": [
+   "Category:Texture compression",
+   "src/linux",
+   "src/llvm"
+  ],
+  "PowerVR and Adreno/Mali legacy": [
+   "Category:Texture compression",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "Console and vendor formats": [
+   "src/xnu",
+   "src/llvm",
+   "src/windows-driver-docs"
+  ],
+  "Supercompressed and transcoding": [
+   "Category:Texture compression",
+   "src/llvm",
+   "src/linux"
+  ],
+  "Lossless and HDR texture formats": [
+   "Category:Texture compression",
+   "src/llvm",
+   "src/win32"
+  ],
+  "Research and paper formats": [
+   "Category:Texture compression",
+   "src/llvm",
+   "src/freebsd"
+  ],
+  "Tiling and layout names that are formats in their own right": [
+   "Category:Texture mapping",
+   "src/xnu",
+   "src/linux"
+  ]
+ },
+ "context": [
+  "texture"
+ ]
+}

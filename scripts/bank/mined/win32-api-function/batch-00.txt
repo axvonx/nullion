@@ -1,0 +1,1068 @@
+## source: Wikipedia Category:Windows APIs (article titles)
+Allegro (software library)
+ClanLib
+GLFW
+IAccessible2
+Microsoft Active Accessibility
+Microsoft Push Notification Service
+Microsoft UI Automation
+Pygame
+Raylib
+Simple DirectMedia Layer
+Simple and Fast Multimedia Library
+Universal Windows Platform
+Universal Windows Platform apps
+WinG
+Windows API
+Windows App SDK
+Windows Push Notification Service
+Windows Runtime
+Windows.h
+## source: src/win32 (head nouns: Handle, Process, Thread, Window, Object, Event, Heap, Pool, Socket, Key, Token, Device, Snapshot, Descriptor)
+    15  synchronization object
+    15  timer object
+    13  mutex object
+    11  starting window
+    10  WaitForSingleObject
+    10  CreateEvent
+    10  CloseHandle
+    10  semaphore object
+    10  waiting thread
+     9  section object
+     9  critical section object
+     8  create event
+     8  calling thread
+     8  waitable timer object
+     7  microsoft window
+     7  SetEvent
+     7  CreateThread
+     7  event object
+     7  open handle
+     6  desktop window
+     6  worker thread
+     6  named object
+     6  another thread
+     5  component object
+     5  apis window
+     5  OpenEvent
+     4  windows portable device
+     4  processes thread
+     4  features window
+     4  portable device
+     4  create window
+     4  both window
+     4  media device
+     4  apps window
+     4  versions window
+     4  thread pool
+     4  manual-reset event
+     4  communications device
+     4  RegisterWaitForSingleObject
+     4  ResetEvent
+     4  creating thread
+     3  windows socket
+     3  windows event
+     3  universal window
+     3  microsoft component object
+     3  applications window
+     3  kernel object
+     3  bit window
+     3  vista window
+     3  hEvent
+     3  signal event
+     3  _HANDLE
+     3  current thread
+     3  wakes thread
+     3  create thread
+     3  returns handle
+     3  receive thread
+     3  default security descriptor
+     3  security descriptor
+     3  another process
+     3  CreateBoundaryDescriptor
+     3  PulseEvent
+     3  AddSIDToBoundaryDescriptor
+     3  external event
+     3  than thread
+     3  close handle
+     3  enables thread
+     3  specified object
+     2  tools window
+     2  provided window
+     2  registry key
+     2  managing window
+     2  storage window
+     2  data object
+     2  running window
+     2  custom device
+     2  supported window
+     2  connected device
+     2  storage device
+     2  concepts window
+     2  supports window
+     2  coordinate thread
+     2  networked device
+     2  WebSocket
+     2  windows media device
+     2  write window
+     2  services device
+     2  available window
+     2  graphics device
+     2  interface object
+     2  input device
+     2  pointer device
+     2  internationalization window
+     2  update window
+     2  system event
+     2  interfaces window
+     2  technologies window
+     2  support window
+     2  games window
+     2  build desktop window
+     2  introduced window
+     2  create object
+     2  how object
+     2  creates object
+     2  DuplicateHandle
+     2  creating process
+     2  caused object
+     2  h window
+     2  producer thread
+     2  consumer thread
+     2  CreateProcess
+     2  job object
+     2  whose handle
+     2  following object
+     2  close event
+     2  persistent thread
+     2  wake thread
+     2  enable thread
+     2  prevent thread
+     2  event handle
+     2  reader thread
+     2  existing object
+     2  named event
+     2  next thread
+     2  array object
+     2  create worker thread
+     2  aThread
+     2  close thread
+     2  DeleteBoundaryDescriptor
+     2  allow thread
+     2  specified event
+     2  auto-reset event
+     2  named mutex object
+     2  prevents thread
+     2  namespace handle
+     2  impersonation token
+     2  input event
+     2  time event
+     2  another object
+     2  wait thread
+     2  time thread
+## source: src/windows-driver-docs (head nouns: Handle, Process, Thread, Window, Object, Event, Heap, Pool, Socket, Key, Token, Device, Snapshot, Descriptor)
+   132  _DEVICE
+    73  microsoft window
+    71  driver handle
+    69  device object
+    64  starting window
+    58  versions window
+    58  target device
+    56  drivers handle
+    55  AddDevice
+    54  up device
+    49  driver_add_device
+    47  physical device
+    44  nonpaged pool
+    41  down device
+    41  file object
+    39  arbitrary thread
+    37  child device
+    36  underlying device
+    35  whether device
+    31  about device
+    31  system thread
+    31  adapter object
+    30  registry key
+    29  access device
+    27  dispatcher object
+    27  controller object
+    26  pnp device
+    26  routine handle
+    25  worker thread
+    25  DeviceObject
+    22  open handle
+    21  IoCreateDevice
+    21  particular device
+    20  drivers device
+    20  timer object
+    19  security descriptor
+    19  interrupt object
+    19  KeWaitForSingleObject
+    18  return device
+    18  beginning window
+    17  version window
+    17  kernel dispatcher object
+    17  creates device
+    17  current thread
+    16  dpc object
+    16  driver object
+    16  data event
+    15  enable device
+    15  create device
+    15  _OBJECT
+    15  information about device
+    15  file handle
+    15  set device
+    15  paged pool
+    15  dma device
+    15  driver-created device
+    15  lowest-level device
+    14  prepared handle
+    14  another device
+    14  system worker thread
+    14  support device
+    13  drivers window
+    13  dedicated thread
+    13  removing device
+    13  driver thread
+    13  wdk device
+    13  specifying device
+    13  most device
+    13  remove device
+    13  another thread
+    13  see device
+    13  driver-created thread
+    12  controlling device
+    12  creating device
+    12  bus device
+    12  event object
+    12  also handle
+    12  ObDereferenceObject
+    12  start device
+    12  IRP_MN_START_DEVICE
+    12  type device
+    12  starting device
+    11  enables device
+    11  register device
+    11  _device_object
+    11  between device
+    11  named device
+    11  wmi event
+    11  stopping device
+    11  put device
+    11  but device
+    11  subordinate device
+    11  program device
+    11  than device
+    11  close handle
+    11  individual device
+    11  manager object
+    11  peripheral device
+    11  mass-storage device
+    11  bit window
+    11  off device
+    11  setting device object
+    11  should handle
+    10  initializing device
+    10  mutex object
+    10  unless device
+    10  removable-media device
+    10  associated device
+    10  user-mode thread
+    10  supporting device
+    10  KeepObject
+    10  handling device
+    10  how device
+    10  last handle
+    10  how handle
+     9  wdm device
+     9  stack handle
+     9  parent device
+     9  configure device
+     9  transaction object
+     9  NonPagedPool
+     9  through device
+     9  send device
+     9  virtual device
+     9  current process
+     9  section object
+     9  awakening device
+     9  nonarbitrary thread
+     9  required handle
+     9  current device
+     9  routines handle
+     9  calling thread
+     9  idle device
+     9  within device
+     8  service device
+     8  prevent device
+     8  ObReferenceObject
+     8  PDEVICE_OBJECT
+     8  ObReferenceObjectByHandle
+     8  callback object
+     8  opening handle
+     8  stop device
+     8  wake event
+     8  disable device
+     8  sends device
+     8  certain device
+     8  PsCreateSystemThread
+     8  object handle
+     8  code handle
+     8  system device
+     8  IoWMIWriteEvent
+     8  cannot handle
+     8  routines process
+     8  bus-master device
+     8  pci device
+     8  ExFreePool
+     8  driver process
+     8  reporting device
+     8  perform device
+     8  device-dedicated thread
+     7  development window
+     7  download window
+     7  supported window
+     7  available window
+     7  overview window
+     7  driver device
+     7  represents device
+     7  specifies device
+     7  removes device
+     7  system process
+     7  FileObject
+     7  created device
+     7  sending wmi event
+     7  types device
+     7  managing device
+     7  sending event
+     7  _EVENT
+     7  key object
+     7  _HANDLE
+     7  requests device
+     7  change device
+     7  optionally handle
+     7  thread object
+     7  transaction manager object
+     7  nx pool
+     7  functional device object
+     7  physical device object
+     7  drivers process
+     7  into device
+     7  legacy device
+     7  bus-master dma device
+     7  KeInitializeEvent
+     7  internal device
+     7  IRP_MN_REMOVE_DEVICE
+     7  mouse device
+     7  make device
+     7  filter device
+     7  change event
+     7  accessing device
+     7  class device
+     6  across window
+     6  both window
+     6  storage device
+     6  kernel-defined dispatcher object
+     6  ExAllocatePool
+     6  returns handle
+     6  system object
+     6  named device object
+     6  correct device
+     6  registering device
+     6  pnp target device
+     6  bus driver handle
+     6  might handle
+     6  named object
+     6  wmi handle
+     6  user thread
+     6  irps device
+     6  many device
+     6  manages device
+     6  control device
+     6  at device
+     6  ZwOpenKey
+     6  DriverObject
+     6  driver-dedicated thread
+     6  queue object
+     6  system event
+     6  WmiFireEvent
+     6  about object
+     6  enlistment object
+     6  management window
+     6  about window
+     6  IoDeleteDevice
+     6  report device
+     6  highest-level device
+     6  lower-level device
+     6  attached device
+     6  restore device
+     6  are device
+     6  PhysicalDeviceObject
+     6  open device
+     6  notification device
+     6  prior window
+     5  changes window
+     5  driver window
+     5  running window
+     5  library window
+     5  functional device
+     5  ms-dos device
+     5  specified device
+     5  custom event
+     5  queries device
+     5  hub device
+     5  notification event
+     5  standard event object
+     5  wdk object
+     5  deletes object
+     5  send event
+     5  registry-key object
+     5  handle handle
+     5  closes handle
+     5  time device
+     5  subordinate dma device
+     5  block event
+     5  ZwCreateKey
+     5  they handle
+     5  executive worker thread
+     5  semaphore object
+     5  maintain device
+     5  run window
+     5  restarting device
+     5  fail device
+     5  resource manager object
+     5  driver cannot handle
+     5  manager window
+     5  able handle
+     5  delete device
+     5  different device
+     5  pnp event
+     5  sample device
+     5  enumerates device
+     5  typically handle
+     5  sets device
+     5  set up device
+     5  KeSetEvent
+     5  states device
+     5  typical device
+     5  additional handle
+     5  NotificationEvent
+     5  drivers should handle
+     5  set thread
+     5  kernel-mode object
+     5  both device
+     5  wake-up event
+     5  kernel event
+     5  sddl device
+     5  either device
+     5  waiting thread
+     5  initialize device
+     5  irp_mn_set_power device
+     5  out device
+     4  print device
+     4  past window
+     4  latest window
+     4  install window
+     4  introduced window
+     4  supports device
+     4  windows device
+     4  ZwEnumerateKey
+     4  kernel-defined object
+     4  against device
+     4  memory descriptor
+     4  part device
+     4  example wdm device
+     4  illustrating device
+     4  properties device
+     4  either handle
+     4  notify device
+     4  sending device
+     4  putting device
+     4  non-pnp device
+     4  query device
+     4  joystick device
+     4  specify event
+     4  ZwCreateDirectoryObject
+     4  standard event
+     4  system-defined callback object
+     4  delete object
+     4  wdk file object
+     4  specify device
+     4  o manager-supplied device
+     4  manager-supplied device
+     4  lowest-powered device
+     4  move device
+     4  disables device
+     4  blocks handle
+     4  registry key object
+     4  _driver_object
+     4  access key
+     4  started device
+     4  IoAttachDevice
+     4  IoIs32bitProcess
+     4  whatever thread
+     4  ZwCurrentThread
+     4  ZwCurrentProcess
+     4  validate object
+     4  _KEY
+     4  blocks event
+     4  support window
+     4  ready handle
+     4  but cannot handle
+     4  logical device
+     4  ControllerObject
+     4  resource descriptor
+     4  routines device
+     4  controller device
+     4  programs device
+     4  another process
+     4  d3 device
+     4  programming device
+     4  valid device
+     4  supplemental device
+     4  determine device
+     4  during device
+     4  KeDelayExecutionThread
+     4  polling device
+     4  asleep device
+     4  similar device
+     4  open additional handle
+     4  types object
+     4  kernel object
+     4  highest device
+     4  request device
+     4  IRP_MN_QUERY_REMOVE_DEVICE
+     4  securing device object
+     4  behavior device
+     4  nx nonpaged pool
+     4  obtaining device
+     4  describe device
+     4  opens handle
+     4  underlying physical device
+     4  set event
+     4  type object
+     4  enlistment handle
+     4  vary device
+     4  external event
+     4  nt device
+     4  PoFxRegisterDevice
+     4  starts device
+     4  enabling device
+     4  IRP_MN_STOP_DEVICE
+     4  different thread
+     4  whenever device
+     4  see window
+     4  kinds device
+     4  _DESCRIPTOR
+     4  synchronization event
+     4  scheduling thread
+     3  audio processing object
+     3  acpi device
+     3  processing object
+     3  debugging window
+     3  wdk window
+     3  announcing window
+     3  soundwire device
+     3  across device
+     3  center window
+     3  usb device
+     3  building window
+     3  enterprise window
+     3  arm device
+     3  applies window
+     3  synchronization object
+     3  multifunction device
+     3  streaming media device
+     3  media device
+     3  hardware device
+     3  capabilities device
+     3  introduction device
+     3  complete device
+     3  completed device
+     3  required device
+     3  global ms-dos device
+     3  usb hub device
+     3  filter driver handle
+     3  driver might handle
+     3  systems window
+     3  custom wmi event
+     3  called window
+     3  used device
+     3  additional device
+     3  called handle
+     3  overlap device
+     3  display device
+     3  contains handle
+     3  data object
+     3  wdk driver object
+     3  CreateDataObject
+     3  obtain handle
+     3  sure handle
+     3  specify key
+     3  IoOpenDeviceInterfaceRegistryKey
+     3  ZwSetValueKey
+     3  IoOpenDeviceRegistryKey
+     3  open key
+     3  under device
+     3  ZwQueryValueKey
+     3  owns device
+     3  irp device
+     3  streaming device
+     3  video streaming device
+     3  dereference object
+     3  kind device
+     3  initializes device
+     3  validate device
+     3  IoCreateNotificationEvent
+     3  manipulate object
+     3  receive handle
+     3  invalid key object
+     3  features window
+     3  PDRIVER_OBJECT
+     3  shows device
+     3  maintains device
+     3  deleting object
+     3  expected handle
+     3  enumerate device
+     3  hiding device
+     3  about thread
+     3  restart device
+     3  deletes device
+     3  pause device
+     3  than window
+     3  earlier than window
+     3  ktm object
+     3  assume thread
+     3  ktimer object
+     3  original thread
+     3  interrupt resource descriptor
+     3  hid device
+     3  above device
+     3  requesting thread
+     3  slow device
+     3  executive object
+     3  information about object
+     3  memory device
+     3  routine process
+     3  system-supplied device
+     3  respective device
+     3  request window
+     3  state device
+     3  bit microsoft window
+     3  KeClearEvent
+     3  sets event
+     3  IRP_MN_QUERY_STOP_DEVICE
+     3  memory pool
+     3  serial device
+     3  up thread
+     3  allocating controller object
+     3  separate device
+     3  possible device
+     3  dispatches thread
+     3  reinitialize device
+     3  initiate device
+     3  auxiliary device
+     3  changes device
+     3  next device
+     3  process object
+     3  IoDetachDevice
+     3  disables event
+     3  name device
+     3  about supporting device
+     3  interface change event
+     3  saving device
+     3  save device
+     3  IRP_MN_CANCEL_REMOVE_DEVICE
+     3  user-mode handle
+     3  routines window
+     3  related device
+     3  executable nonpaged pool
+     3  written window
+     3  built window
+     3  kevent event
+     3  exclusive device
+     3  ex_timer object
+     3  whose device
+     3  service event
+     3  setting device
+     3  security wdk device
+     3  driver-specific device
+     3  KeWaitForMutexObject
+     3  should process
+     3  StartDevice
+     3  performing device
+     3  prepare device
+     3  kernel-mode device
+     3  user-mode process
+     3  services device
+     3  wmisystemcontrol handle
+     3  non-wdm driver device
+     3  closing handle
+     3  registers device
+     3  notifies device
+     3  sent window
+     3  non-paged pool
+     3  shares device
+     3  between thread
+     3  changing device
+     3  irp_mn_query_power device
+     3  default security descriptor
+     3  irps down device
+     3  data handle
+     3  but handle
+     3  ready process
+     3  passing handle
+     3  driver-defined callback object
+     3  profile change event
+     3  windows kernel-mode process
+     3  bus-master adapter object
+     3  kernel-mode process
+     3  IRP_MN_CANCEL_STOP_DEVICE
+     3  system-allocated timer object
+     3  windows kernel-mode object
+     3  managing kernel object
+     3  PagedPool
+     3  access token
+     3  reinitializes device
+     3  opened handle
+     3  dedicated system thread
+     3  operate device
+     3  kernel-mode thread
+     3  monitoring event
+     3  pep handle
+     3  manager handle
+     3  registry wdk device
+     3  opportunity handle
+     3  identifies device
+     3  existing device
+     3  attaches device
+     3  various device
+     3  free device
+     3  where device
+     3  InterruptObject
+     3  associates device
+     3  contain device
+     3  identify device
+     2  set window
+     2  includes window
+     2  installer window
+     2  different window
+     2  wrapped key
+     2  gpu process
+     2  tools window
+     2  through window
+     2  included window
+     2  allow window
+     2  platform-level device
+     2  added window
+     2  smartcard device
+     2  started window
+     2  imaging device
+     2  nfc device
+     2  windows portable device
+     2  portable device
+     2  started developing window
+     2  developing window
+     2  previous window
+     2  old pool
+     2  disabled device
+     2  develop window
+     2  specified registry key
+     2  deprecated window
+     2  certain object
+     2  WmiEvent
+     2  MmBuildMdlForNonPagedPool
+     2  top device
+     2  called device
+     2  system represents device
+     2  next-lower device
+     2  following event
+     2  certain event
+     2  enumerated child device
+     2  lowest device
+     2  keyboard device
+     2  drivers might handle
+     2  driver event
+     2  receive event
+     2  create object
+     2  create named device
+     2  access object
+     2  whether object
+     2  shared object
+     2  sporadically used device
+     2  following device
+     2  system-defined device
+     2  DEVICE_OBJECT
+     2  caused device
+     2  stops device
+     2  whatever device
+     2  leave device
+     2  states window
+     2  power event
+     2  power management event
+     2  management event
+     2  returned device
+     2  just device
+     2  about defining event
+     2  check whether event
+     2  identifies event
+     2  supports event
+     2  defining event
+     2  provides handle
+     2  whether event
+     2  ensuring thread
+     2  KLOCK_QUEUE_HANDLE
+     2  function driver handle
+     2  binary window
+     2  define pool
+     2  details pool
+     2  hardware key
+     2  controls device
+     2  they process
+     2  lowest-level physical device
+     2  managed object
+     2  check device
+     2  drivers create device
+     2  set key
+     2  than thread
+     2  NtCurrentProcess
+     2  ZwNotifyChangeKey
+     2  ZwEnumerateTransactionObject
+     2  ZwEnumerateValueKey
+     2  NtCurrentThread
+     2  ZwOpenSymbolicLinkObject
+     2  ZwDeleteValueKey
+     2  ZwQueryKey
+     2  ZwDeleteKey
+     2  ZwMakeTemporaryObject
+     2  ZwFlushKey
+     2  NtCreateEvent
+     2  NtNotifyChangeKey
+     2  creates object
+     2  system-defined object
+     2  opens object
+     2  IoCreateSynchronizationEvent
+     2  most object
+     2  creates event
+     2  create handle
+     2  completely process
+     2  manage device
+     2  important device
+     2  removal process
+     2  memory window
+     2  information about thread
+     2  storing device
+     2  pausing pnp device
+     2  you handle
+     2  cause device
+     2  allocate device
+     2  obtain object
+     2  represented object
+     2  enumerated device
+     2  considers device
+     2  wdk controller object
+     2  automatically handle
+     2  library handle
+     2  associated transaction object
+     2  following object
+     2  up adapter object
+     2  isa device
+     2  returns device
+     2  input device
+     2  ensure device
+     2  custom pnp event
+     2  host controller device
+     2  pci bus device
+     2  driver typically handle
+     2  handle device
+     2  o device
+     2  PsInitialSystemProcess
+     2  drivers typically handle
+     2  ored device
+     2  satisfy device
+     2  log device
+     2  subset device
+     2  passive_level device
+     2  pausing device
+     2  allow device
+     2  programming window
+     2  IoSetHardErrorOrVerifyDevice
+     2  creating controller object
+     2  adding device
+     2  heterogeneous device
+     2  busy device
+     2  supported device
+     2  write device
+     2  up supplemental device
+     2  particular thread
+     2  changes thread
+     2  restoring device
+     2  signal wake event
+     2  intermediate device
+     2  hardware event
+     2  begin process
+     2  DeallocateObject
+     2  wait event
+     2  driver-created system thread
+     2  TargetDevice
+     2  information about window
+     2  running thread
+     2  creating secure device
+     2  secure device
+     2  ways handle
+     2  operations window
+     2  computer device
+     2  detects device
+     2  receive device
+     2  within process
+     2  kernel-mode handle
+     2  binaries window
+     2  code window
+     2  build process
+     2  targetObject
+     2  about creating device
+     2  routine device
+     2  PsGetCurrentProcess
+     2  identify thread
+     2  describes window
+     2  part window
+     2  scsi device
+     2  driver whose device
+     2  drivers whose device
+     2  modify device
+     2  initial device
+     2  sets up device
+     2  guid_target_device_remove_cancelled event
+     2  child object
+     2  normal service event
+     2  causes device
+     2  associated interrupt object
+     2  queuing timer object
+     2  applies device
+     2  developing device
+     2  develop device
+     2  unused device
+     2  IoReportDetectedDevice
+     2  calling process
+     2  _io_resource_descriptor
+     2  configures device
+     2  process thread
+     2  sleeping device
+     2  than object
+     2  returned adapter object
+     2  guid_target_device_query_remove event
+     2  library device
+     2  continue process
+     2  _file_object
+     2  LOG_FILE_OBJECT
+     2  passes device
+     2  application handle
+     2  performs device
+     2  reset device
+     2  used window
+     2  two-step process
+     2  delete key
+     2  referencing object
+     2  sets object
+     2  named file object
+     2  executable pool
+     2  returning device
+     2  requesting device
+     2  collect handle
+     2  system-defined internal device
+     2  attaching device
+     2  about timer object
+     2  active device
+     2  diagram illustrating device
+     2  kernel handle
+     2  drivers report device
+     2  introduction thread
+     2  execute pool
+     2  consider about device
+     2  types window
+     2  are wdm device
+     2  avoid polling device
+     2  guid_target_device_remove_complete event
+     2  mark device
+     2  windows object
+     2  pulls device
+     2  developed window
+     2  reinitializing device
+     2  stack device
+     2  driver- device
+     2  accesses device
+     2  completes device
+     2  filter drivers handle
+     2  wdk device object
+     2  pageable thread
+     2  moving device
+     2  returned handle
+     2  enabled event
+     2  sends event
+     2  _pep_unregister_device
+     2  work window
+     2  processes thread
+     2  common device
+     2  express device
+     2  pci express device
+     2  entire device
+     2  _security_descriptor
+     2  registered device
+     2  WMIEvent
+     2  software object
+     2  dma adapter object
+     2  dependencies between device
+     2  copy device
+     2  fails handle
+     2  contains device
+     2  inspect descriptor
+     2  _cm_partial_resource_descriptor
+     2  SynchronizationEvent
+     2  signal event
+     2  powering down device
+     2  section handle
+     2  contains event
+     2  play device
+     2  provides device
+     2  filter device object
+     2  additional open handle
+     2  provided device
+     2  special handle
+     2  true handle
+     2  started scheduling thread
+     2  prepares device
+     2  configuration device
+     2  most lowest-level device
+     2  d0 device
+     2  sound device
+     2  reference object
+     2  including device
+     2  WriteToDevice
+     2  few device
+     2  registers event
+     2  inside device
+     2  RtlCheckRegistryKey
+     2  sent device
+     2  supplies device
+     2  managers handle
+     2  poll device
+     2  called process
+     2  input target device
+     2  space handle
+     2  platform device
+     2  routine thread
+     2  disable event
+     2  enable event
+     2  information object
+     2  ioconnectinterruptex window
+     2  sensor device
+     2  lower-level drivers handle
+     2  initialize event
+     2  supply device
+     2  security device
+     2  cooling device
+     2  active cooling device
+     2  mobile device
+     2  nonbus device

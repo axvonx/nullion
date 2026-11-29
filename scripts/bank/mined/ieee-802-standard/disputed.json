@@ -1,0 +1,448 @@
+[
+ {
+  "name": "802.1",
+  "a": {
+   "name": "802.1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.1 (Wikipedia Category:IEEE 802)",
+   "why": "base bridging and architecture standard of the 802.1 group"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "802.15",
+  "a": {
+   "name": "802.15",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.15 (Wikipedia Category:IEEE 802)",
+   "why": "wireless personal area network working group"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "802.18",
+  "a": {
+   "name": "802.18",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.18 (Wikipedia Category:IEEE 802)",
+   "why": "radio regulatory technical advisory group"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "802.1aq",
+  "a": {
+   "name": "802.1aq",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IEEE 802.1aq (Wikipedia Category:IEEE 802)",
+   "why": "shortest path bridging amendment"
+  },
+  "b": {
+   "name": "802.1aq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.1aq (Wikipedia Category:IEEE 802)",
+   "why": "Shortest path bridging"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "802.1p",
+  "a": {
+   "name": "802.1p",
+   "aliases": [
+    "IEEE P802.1p"
+   ],
+   "judge": "leak",
+   "evidence": "IEEE P802.1p (Wikipedia Category:IEEE 802)",
+   "why": "traffic class priority project"
+  },
+  "b": {
+   "name": "802.1p",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE P802.1p (Wikipedia Category:IEEE 802)",
+   "why": "Priority tagging amendment"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "802.7",
+  "a": {
+   "name": "802.7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.7 (Wikipedia Category:IEEE 802)",
+   "why": "broadband LAN technical advisory group"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "802.8",
+  "a": {
+   "name": "802.8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.8 (Wikipedia Category:IEEE 802)",
+   "why": "fiber optic technical advisory group"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bluetooth",
+  "a": null,
+  "b": {
+   "name": "Bluetooth",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "kernel head nouns include Bluetooth (src/linux)",
+   "why": "Wireless personal-area standard family"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Provider Backbone Bridge Traffic Engineering",
+  "a": null,
+  "b": {
+   "name": "Provider Backbone Bridge Traffic Engineering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Provider Backbone Bridge Traffic Engineering (Wikipedia Category:IEEE 802)",
+   "why": "PBB-TE traffic engineering amendment"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Multiple Spanning Tree Protocol",
+  "a": null,
+  "b": {
+   "name": "Multiple Spanning Tree Protocol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Multiple Spanning Tree Protocol (Wikipedia Category:IEEE standards)",
+   "why": "802.1s multiple spanning tree"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Link Layer Discovery Protocol",
+  "a": null,
+  "b": {
+   "name": "Link Layer Discovery Protocol",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Link Layer Discovery Protocol (Wikipedia Category:IEEE 802)",
+   "why": "LLDP, 802.1AB"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Resilient Packet Ring",
+  "a": null,
+  "b": {
+   "name": "Resilient Packet Ring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Resilient Packet Ring (Wikipedia Category:IEEE 802)",
+   "why": "IEEE 802.17 ring standard"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Token Ring",
+  "a": null,
+  "b": {
+   "name": "Token Ring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Token Ring (Wikipedia Category:IEEE 802)",
+   "why": "Historical IEEE 802.5 standard"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Token bus network",
+  "a": null,
+  "b": {
+   "name": "Token bus network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Token bus network (Wikipedia Category:IEEE 802)",
+   "why": "Historical IEEE 802.4 standard"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "100BaseVG",
+  "a": null,
+  "b": {
+   "name": "100BaseVG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "100BaseVG (Wikipedia Category:IEEE 802)",
+   "why": "802.12 demand-priority Ethernet"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "10BROAD36",
+  "a": null,
+  "b": {
+   "name": "10BROAD36",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "10BROAD36 (Wikipedia Category:IEEE standards)",
+   "why": "Broadband Ethernet, historical"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "10BASE2",
+  "a": null,
+  "b": {
+   "name": "10BASE2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "10BASE2 (Wikipedia Category:IEEE standards)",
+   "why": "Thin Ethernet, 802.3a"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "10BASE5",
+  "a": null,
+  "b": {
+   "name": "10BASE5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "10BASE5 (Wikipedia Category:IEEE standards)",
+   "why": "Thick Ethernet, original 802.3"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fast Ethernet",
+  "a": null,
+  "b": {
+   "name": "Fast Ethernet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fast Ethernet (Wikipedia Category:IEEE standards)",
+   "why": "100 Mb/s, 802.3u"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gigabit Ethernet",
+  "a": null,
+  "b": {
+   "name": "Gigabit Ethernet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gigabit Ethernet (Wikipedia Category:IEEE standards)",
+   "why": "1 Gb/s, 802.3z and 802.3ab"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "10 Gigabit Ethernet",
+  "a": null,
+  "b": {
+   "name": "10 Gigabit Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "10 Gigabit Ethernet (Wikipedia Category:IEEE 802)",
+   "why": "10 Gb/s, 802.3ae"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "100 Gigabit Ethernet",
+  "a": null,
+  "b": {
+   "name": "100 Gigabit Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "100 Gigabit Ethernet (Wikipedia Category:IEEE 802)",
+   "why": "100 Gb/s Ethernet amendment"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "25 Gigabit Ethernet",
+  "a": null,
+  "b": {
+   "name": "25 Gigabit Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "25 Gigabit Ethernet (Wikipedia Category:IEEE 802)",
+   "why": "25 Gb/s Ethernet amendment"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Terabit Ethernet",
+  "a": null,
+  "b": {
+   "name": "Terabit Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Terabit Ethernet (Wikipedia Category:IEEE standards)",
+   "why": "1 Tb/s Ethernet amendment"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "2.5GBASE-T and 5GBASE-T",
+  "a": null,
+  "b": {
+   "name": "2.5GBASE-T and 5GBASE-T",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2.5GBASE-T and 5GBASE-T (Wikipedia Category:IEEE standards)",
+   "why": "802.3bz multi-gig Ethernet"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Energy-Efficient Ethernet",
+  "a": null,
+  "b": {
+   "name": "Energy-Efficient Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Energy-Efficient Ethernet (Wikipedia Category:IEEE 802)",
+   "why": "802.3az low-power idle"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Power over Ethernet",
+  "a": null,
+  "b": {
+   "name": "Power over Ethernet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Power over Ethernet (Wikipedia Category:IEEE 802)",
+   "why": "802.3af/at/bt powered Ethernet"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BroadR-Reach",
+  "a": null,
+  "b": {
+   "name": "BroadR-Reach",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BroadR-Reach (Wikipedia Category:IEEE standards)",
+   "why": "Automotive Ethernet, 802.3bw"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ethernet in the first mile",
+  "a": null,
+  "b": {
+   "name": "Ethernet in the first mile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ethernet in the first mile (Wikipedia Category:IEEE 802)",
+   "why": "802.3ah access Ethernet project"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "10G-EPON",
+  "a": null,
+  "b": {
+   "name": "10G-EPON",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "10G-EPON (Wikipedia Category:IEEE 802)",
+   "why": "802.3av 10G passive optical"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EPON Protocol over Coax",
+  "a": null,
+  "b": {
+   "name": "EPON Protocol over Coax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EPON Protocol over Coax (Wikipedia Category:IEEE 802)",
+   "why": "802.3bn EPoC coax access"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Audio Video Bridging",
+  "a": null,
+  "b": {
+   "name": "Audio Video Bridging",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Audio Video Bridging (Wikipedia Category:IEEE standards)",
+   "why": "AVB, 802.1BA time-sensitive audio"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Time-Sensitive Networking",
+  "a": null,
+  "b": {
+   "name": "Time-Sensitive Networking",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Time-Sensitive Networking (Wikipedia Category:IEEE standards)",
+   "why": "802.1 TSN standards family"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stream Reservation Protocol",
+  "a": null,
+  "b": {
+   "name": "Stream Reservation Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stream Reservation Protocol (Wikipedia Category:IEEE 802)",
+   "why": "802.1Qat stream reservation"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Data center bridging",
+  "a": null,
+  "b": {
+   "name": "Data center bridging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Data center bridging (Wikipedia Category:IEEE 802)",
+   "why": "802.1 DCB enhancements"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Inter-Access Point Protocol",
+  "a": null,
+  "b": {
+   "name": "Inter-Access Point Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inter-Access Point Protocol (Wikipedia Category:IEEE 802)",
+   "why": "802.11f, withdrawn"
+  },
+  "batch": "batch-00.txt"
+ }
+]

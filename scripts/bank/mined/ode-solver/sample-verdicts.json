@@ -1,0 +1,102 @@
+{
+ "Euler's method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named one-step method, the canonical first-named ODE solver; scope lists Euler under off-by-one."
+ },
+ "Midpoint method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named explicit RK2 method taught widely; npe fits."
+ },
+ "NDSolve": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope In names Mathematica NDSolve as a symbolic/numerical solver; leak fits systems users."
+ },
+ "Gragg-Bulirsch-Stoer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named extrapolation method in scope In and sample; leak fits."
+ },
+ "Maple dsolve": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope In names Maple dsolve as a symbolic solver; leak fits."
+ },
+ "scipy.integrate.solve_bvp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope In covers library routines named by routine name; leak fits systems and domain users."
+ },
+ "Heun's method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named RK2 method (Heun, improved Euler); known to many but not first-named, so npe fits, though scope examples list it as off-by-one."
+ },
+ "SUNDIALS ARKODE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named SUNDIALS integrator package in scope In; race fits specialists."
+ },
+ "ode15i": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named MATLAB solver for fully implicit ODEs in scope In; obscure enough for heisenbug."
+ },
+ "DIFSUB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named historical Gear-type code listed in scope In; heisenbug fits."
+ },
+ "Radau IIA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named implicit RK/collocation method family underlying RADAU5; race fits."
+ },
+ "Bogacki-Shampine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named RK3(2) embedded pair used in ode23; race fits specialists."
+ },
+ "DOP853": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Dormand-Prince 8(5,3) integrator used in scipy; race fits."
+ },
+ "Gill's method": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named RK4 variant in scope In and sample; heisenbug fits."
+ },
+ "Dormand-Prince": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named RK5(4) pair behind ode45; scope lists it as off-by-one, so off-by-one is acceptable."
+ },
+ "GSL odeiv2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named GNU Scientific Library ODE routine family in scope In; race fits."
+ },
+ "dde23": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named MATLAB delay-differential solver in scope In; race fits."
+ },
+ "Boost.Odeint": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Boost library ODE solver in scope In; race fits."
+ },
+ "Gear": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Gear/BDF multistep family in scope In; race fits."
+ },
+ "Symplectic Euler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named symplectic method in scope Out-free In list; race fits specialists."
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "fft-algorithm": [
+  {
+   "name": "radix-2",
+   "aliases": [
+    "radix-2 FFT"
+   ],
+   "judge": "off-by-one",
+   "why": "radix-2 Cooley-Tukey family, named in source trees"
+  },
+  {
+   "name": "split-radix",
+   "aliases": [
+    "split-radix FFT"
+   ],
+   "judge": "off-by-one",
+   "why": "Yavne/Duhamel-Hollmann split-radix FFT, named in its own right"
+  },
+  {
+   "name": "Bluestein",
+   "aliases": [
+    "Bluestein's algorithm"
+   ],
+   "judge": "off-by-one",
+   "why": "chirp z-transform algorithm for arbitrary lengths"
+  },
+  {
+   "name": "Rader",
+   "aliases": [
+    "Rader's algorithm"
+   ],
+   "judge": "off-by-one",
+   "why": "prime-length DFT reducing to cyclic convolution"
+  },
+  {
+   "name": "Winograd",
+   "aliases": [
+    "Winograd Fourier transform algorithm"
+   ],
+   "judge": "npe",
+   "why": "minimal-multiplication Winograd FFT and its small-n modules"
+  },
+  {
+   "name": "Stockham",
+   "aliases": [
+    "Stockham algorithm",
+    "Stockham autosort FFT"
+   ],
+   "judge": "npe",
+   "why": "Stockham autosort FFT variant named in libraries and papers"
+  },
+  {
+   "name": "Goertzel",
+   "aliases": [
+    "Goertzel algorithm"
+   ],
+   "judge": "race",
+   "why": "Goertzel single-bin DFT algorithm, in scope as a named FFT-literature algorithm"
+  }
+ ]
+}

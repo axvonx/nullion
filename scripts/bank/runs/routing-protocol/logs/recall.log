@@ -1,0 +1,34 @@
+--- haiku call, 48s, exit 0, prompt 3839 chars, stdout 9039 chars
+teless Routing"], "sub_kind": "Sensor and low-power networks", "depth": "deep"},
+{"name": "CTP", "aliases": ["Collection Tree Protocol"], "sub_kind": "Sensor and low-power networks", "depth": "deep"},
+{"name": "AODVv2", "aliases": ["AODV version 2", "AODV-bis", "Dynamic MANET On-demand"], "sub_kind": "Ad hoc and mesh (MANET)", "depth": "deep"},
+{"name": "LAR", "aliases": ["Location-Aided Routing", "Location Aided Routing"], "sub_kind": "Ad hoc and mesh (MANET)", "depth": "deep"},
+{"name": "FSR", "aliases": ["Fisheye State Routing", "Fish-eye State Routing"], "sub_kind": "Ad hoc and mesh (MANET)", "depth": "deep"},
+{"name": "CGSR", "aliases": ["Clusterhead Gateway Switch Routing"], "sub_kind": "Ad hoc and mesh (MANET)", "depth": "deep"},
+{"name": "ODMRP", "aliases": ["On-Demand Multicast Routing Protocol", "On Demand Multicast Routing Protocol"], "sub_kind": "Ad hoc and mesh (MANET)", "depth": "deep"},
+{"name": "MAODV", "aliases": ["Multicast AODV", "Multicast Ad hoc On-demand Distance Vector"], "sub_kind": "Ad hoc and mesh (MANET)", "depth": "deep"},
+{"name": "GEAR", "aliases": ["Geographic and Energy Aware Routing"], "sub_kind": "Sensor and low-power networks", "depth": "deep"},
+{"name": "ZHLS", "aliases": ["Zone-based Hierarchical Link State", "Zone Based Hierarchical Link State"], "sub_kind": "Ad hoc and mesh (MANET)", "depth": "deep"},
+{"name": "PNNI", "aliases": ["Private Network-Network Interface", "ATM PNNI"], "sub_kind": "Legacy and vendor stacks", "depth": "deep"}
+]
+
+
+--- haiku call, 21s, exit 0, prompt 4116 chars, stdout 3694 chars
+heisenbug", "why": "Core Based Trees (RFC 2189), a named shared-tree multicast routing protocol."},
+{"guess": "BIDIR-PIM", "member": true, "name": "BIDIR-PIM", "tier": "heisenbug", "why": "Bidirectional PIM (RFC 5015), a named multicast routing protocol."},
+{"guess": "PIM-SSM", "member": false, "name": "PIM-SSM", "tier": "", "why": "Source-Specific Multicast is a service model and mode of PIM-SM, not a protocol in its own right."},
+{"guess": "AODVv2", "member": true, "name": "AODVv2", "tier": "heisenbug", "why": "AODV version 2 (the IETF MANET draft, later DYMO), a named ad hoc routing protocol."},
+{"guess": "LAR", "member": true, "name": "LAR", "tier": "heisenbug", "why": "Location-Aided Routing, a named MANET routing protocol from the research literature."},
+{"guess": "CGSR", "member": true, "name": "CGSR", "tier": "heisenbug", "why": "Clusterhead Gateway Switch Routing, a named MANET routing protocol from the research literature."},
+{"guess": "MAODV", "member": true, "name": "MAODV", "tier": "heisenbug", "why": "Multicast Ad hoc On-demand Distance Vector, a named MANET multicast routing protocol."},
+{"guess": "GEAR", "member": true, "name": "GEAR", "tier": "heisenbug", "why": "Geographic and Energy Aware Routing, a named sensor-network routing protocol from the research literature."},
+{"guess": "ZHLS", "member": true, "name": "ZHLS", "tier": "heisenbug", "why": "Zone-based Hierarchical Link State routing, a named MANET routing protocol from the research literature."}]
+```
+
+
+--- haiku call, 8s, exit 0, prompt 3955 chars, stdout 417 chars
+[20:35:40] ```json
+[{"guess": "VRTP", "member": false, "name": "VRTP", "tier": null, "why": "No routing protocol by this name is known; the nearest real one, VRRP, is first-hop redundancy and out of scope."}, {"guess": "PIM-SSM", "member": true, "name": "PIM-SSM", "tier": "race", "why": "Source-Specific Multicast, a named PIM mode standardised in RFC 4607 and configured as a PIM variant in router software."}]
+```
+
+

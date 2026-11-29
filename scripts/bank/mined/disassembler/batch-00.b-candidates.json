@@ -1,0 +1,139 @@
+{
+ "disassembler": [
+  {
+   "name": "Ghidra",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Ghidra (Wikipedia Category:Disassemblers article title)",
+   "why": "NSA suite with built-in decompiler"
+  },
+  {
+   "name": "objdump",
+   "aliases": [
+    "Objdump"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Objdump (Wikipedia Category:Disassemblers article title)",
+   "why": "GNU binutils disassembly tool"
+  },
+  {
+   "name": "IDA Pro",
+   "aliases": [
+    "IDA",
+    "Interactive Disassembler"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Interactive Disassembler (Wikipedia Category:Disassemblers article title)",
+   "why": "Commercial reverse-engineering disassembler"
+  },
+  {
+   "name": "Binary Ninja",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Binary Ninja (Wikipedia Category:Disassemblers article title)",
+   "why": "Commercial disassembler with HLIL decompiler"
+  },
+  {
+   "name": "radare2",
+   "aliases": [
+    "Radare2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Radare2 (Wikipedia Category:Disassemblers article title)",
+   "why": "Open-source reverse-engineering framework"
+  },
+  {
+   "name": "JEB",
+   "aliases": [
+    "JEB decompiler"
+   ],
+   "judge": "race",
+   "evidence": "JEB decompiler (Wikipedia Category:Disassemblers article title)",
+   "why": "Commercial Android and native decompiler"
+  },
+  {
+   "name": "JAD",
+   "aliases": [
+    "JAD software"
+   ],
+   "judge": "race",
+   "evidence": "JAD (software) (Wikipedia Category:Disassemblers article title)",
+   "why": "Classic Java bytecode decompiler"
+  },
+  {
+   "name": "Capstone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capstone-engine/capstone/arch (dir names)",
+   "why": "Multi-architecture disassembly engine library"
+  },
+  {
+   "name": "Zydis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "x86/x86-64 disassembly library"
+  },
+  {
+   "name": "LLVM MC",
+   "aliases": [
+    "llvm disassembler"
+   ],
+   "judge": "race",
+   "evidence": "llvm disassembler (src/llvm, 2 files)",
+   "why": "LLVM machine-code disassembly layer"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Capstone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capstone-engine/capstone/arch (dir names)",
+   "why": "Sounds obscure, widely used"
+  },
+  {
+   "name": "Binary Ninja",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Binary Ninja (Wikipedia Category:Disassemblers article title)",
+   "why": "Sounds clever, commonly reached for"
+  },
+  {
+   "name": "LLVM MC",
+   "aliases": [
+    "llvm disassembler"
+   ],
+   "judge": "race",
+   "evidence": "llvm disassembler (src/llvm, 2 files)",
+   "why": "Sounds specialist, well known"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Zydis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Delightful deep cut for x86 folks"
+  },
+  {
+   "name": "JAD",
+   "aliases": [
+    "JAD software"
+   ],
+   "judge": "race",
+   "evidence": "JAD (software) (Wikipedia Category:Disassemblers article title)",
+   "why": "Old Java decompiler, forgotten gem"
+  },
+  {
+   "name": "JEB",
+   "aliases": [
+    "JEB decompiler"
+   ],
+   "judge": "race",
+   "evidence": "JEB decompiler (Wikipedia Category:Disassemblers article title)",
+   "why": "Quietly strong Android decompiler"
+  }
+ ]
+}

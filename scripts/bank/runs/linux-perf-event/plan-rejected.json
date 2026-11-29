@@ -1,0 +1,51 @@
+{
+ "error": "linux-perf-event: only 3 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "plan": {
+  "heads": [
+   "event",
+   "counter",
+   "tracepoint"
+  ],
+  "trees": [
+   "kernel",
+   "src/linux"
+  ],
+  "wiki": [
+   "Category:Linux",
+   "Category:Linux APIs"
+  ],
+  "covers": {
+   "hardware events": [
+    "src/linux",
+    "kernel"
+   ],
+   "hardware cache events": [
+    "src/linux",
+    "kernel"
+   ],
+   "software events": [
+    "src/linux",
+    "kernel"
+   ],
+   "tracepoints": [
+    "src/linux",
+    "kernel"
+   ],
+   "vendor PMU events": [
+    "src/linux",
+    "kernel"
+   ],
+   "uncore and RAPL energy events": [
+    "src/linux",
+    "kernel"
+   ],
+   "derived metrics perf prints by name": [
+    "src/linux",
+    "kernel"
+   ]
+  },
+  "context": [
+   "perf"
+  ]
+ }
+}

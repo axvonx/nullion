@@ -1,0 +1,85 @@
+{
+ "listings": [
+  {
+   "repo": "torvalds/linux",
+   "path": "fs",
+   "type": "dir"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "net",
+   "type": "dir"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "security",
+   "type": "dir"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "mm",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "filesystem",
+  "subsystem",
+  "tracer",
+  "sanitizer"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux"
+ ],
+ "wiki": [
+  "Category:Linux kernel",
+  "Category:Linux kernel features",
+  "Category:Linux kernel-related software"
+ ],
+ "covers": {
+  "memory": [
+   "torvalds/linux/mm",
+   "Category:Linux kernel features",
+   "src/linux"
+  ],
+  "security": [
+   "torvalds/linux/security",
+   "Category:Linux kernel features",
+   "src/linux"
+  ],
+  "scheduling and preemption": [
+   "torvalds/linux/kernel",
+   "src/linux",
+   "kernel"
+  ],
+  "networking": [
+   "torvalds/linux/net",
+   "Category:Linux kernel features",
+   "src/linux"
+  ],
+  "filesystems": [
+   "torvalds/linux/fs",
+   "Category:Linux kernel features",
+   "src/linux"
+  ],
+  "containers": [
+   "src/linux",
+   "Category:Linux kernel features",
+   "kernel"
+  ],
+  "debugging and tracing": [
+   "src/linux",
+   "kernel",
+   "Category:Linux kernel-related software"
+  ],
+  "boot and power": [
+   "src/linux",
+   "kernel",
+   "Category:Linux kernel"
+  ]
+ },
+ "context": [
+  "Linux",
+  "kernel"
+ ]
+}

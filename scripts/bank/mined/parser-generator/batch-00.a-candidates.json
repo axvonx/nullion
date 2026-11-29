@@ -1,0 +1,37 @@
+{
+  "parser-generator": [
+    {"name": "ANTLR", "aliases": [], "judge": "off-by-one", "evidence": "ANTLR", "why": "widely used LL(*) parser generator"},
+    {"name": "Bison", "aliases": ["GNU Bison"], "judge": "off-by-one", "evidence": "GNU Bison", "why": "GNU yacc successor, LALR generator"},
+    {"name": "yacc", "aliases": [], "judge": "off-by-one", "evidence": "Yacc", "why": "the original LALR parser generator"},
+    {"name": "Byacc", "aliases": ["Berkeley Yacc"], "judge": "race", "evidence": "Berkeley Yacc", "why": "separate yacc implementation, a named sub-kind"},
+    {"name": "Coco/R", "aliases": [], "judge": "race", "evidence": "Coco/R", "why": "LL(1) generator known in Oberon and .NET circles"},
+    {"name": "Lemon", "aliases": ["Lemon parser generator"], "judge": "npe", "evidence": "Lemon (parser generator)", "why": "SQLite's LALR generator"},
+    {"name": "JavaCC", "aliases": [], "judge": "leak", "evidence": "JavaCC", "why": "Java Compiler Compiler, LL generator"},
+    {"name": "GOLD Parser", "aliases": ["GOLD"], "judge": "race", "evidence": "GOLD (parser)", "why": "LALR generator with its own grammar tool"},
+    {"name": "JetPAG", "aliases": [], "judge": "heisenbug", "evidence": "JetPAG", "why": "obscure Java parser generator"},
+    {"name": "META II", "aliases": ["Meta-II"], "judge": "heisenbug", "evidence": "META II", "why": "1964 syntax-directed compiler-writing system"},
+    {"name": "OMeta", "aliases": [], "judge": "heisenbug", "evidence": "OMeta", "why": "pattern-matching PEG-style language"},
+    {"name": "PLY", "aliases": [], "judge": "leak", "evidence": "PLY (software)", "why": "Python Lex-Yacc, builds LALR tables from a grammar"},
+    {"name": "S/SL", "aliases": ["S/SL programming language"], "judge": "heisenbug", "evidence": "S/SL programming language", "why": "1960s string-based compiler-writing language"},
+    {"name": "SYNTAX", "aliases": [], "judge": "heisenbug", "evidence": "SYNTAX", "why": "1960s compiler-compiler from the Cleary era"},
+    {"name": "SableCC", "aliases": [], "judge": "race", "evidence": "SableCC", "why": "object-oriented LR generator for Java"},
+    {"name": "Scannerless Boolean Parser", "aliases": [], "judge": "heisenbug", "evidence": "Scannerless Boolean Parser", "why": "generator working on boolean grammars without a lexer"},
+    {"name": "Spirit Parser Framework", "aliases": [], "judge": "race", "evidence": "Spirit Parser Framework", "why": "Boost Spirit grammar tools, named in scope"},
+    {"name": "SDF", "aliases": ["Syntax Definition Formalism"], "judge": "heisenbug", "evidence": "Syntax Definition Formalism", "why": "SDF with SGLR, language-workbench generator"},
+    {"name": "TMG", "aliases": [], "judge": "heisenbug", "evidence": "TMG (language)", "why": "1960s transformational grammar compiler-writing language"},
+    {"name": "TREE-META", "aliases": [], "judge": "heisenbug", "evidence": "TREE-META", "why": "Meta-II descendant that builds tree-producing parsers"},
+    {"name": "tree-sitter", "aliases": [], "judge": "leak", "evidence": "Tree-sitter (parser generator)", "why": "incremental parser generator used by editors"},
+    {"name": "Xtext", "aliases": [], "judge": "race", "evidence": "Xtext", "why": "language workbench that generates parsers from grammars"},
+    {"name": "Compiler Description Language", "aliases": [], "judge": "heisenbug", "evidence": "Compiler Description Language", "why": "historical compiler-compiler language"}
+  ],
+  "womm_candidates": [
+    {"name": "META II", "aliases": ["Meta-II"], "judge": "heisenbug", "evidence": "META II", "why": "the classic compiler-lore pick people reach for"},
+    {"name": "OMeta", "aliases": [], "judge": "heisenbug", "evidence": "OMeta", "why": "cliché clever pick from PEG and pattern-matching circles"},
+    {"name": "TREE-META", "aliases": [], "judge": "heisenbug", "evidence": "TREE-META", "why": "Meta-II lineage name that sounds obscure"}
+  ],
+  "bitflip_candidates": [
+    {"name": "S/SL", "aliases": ["S/SL programming language"], "judge": "heisenbug", "evidence": "S/SL programming language", "why": "delightfully obscure 1960s string language"},
+    {"name": "Scannerless Boolean Parser", "aliases": [], "judge": "heisenbug", "evidence": "Scannerless Boolean Parser", "why": "a generator that skips the lexer entirely"},
+    {"name": "JetPAG", "aliases": [], "judge": "heisenbug", "evidence": "JetPAG", "why": "a small Java generator almost nobody has heard of"}
+  ]
+}

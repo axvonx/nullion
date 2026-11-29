@@ -1,0 +1,57 @@
+drafted scripts/bank/scopes/logging-library.md (LLM draft: the owner vetoes)
+
+== pipeline logging-library: scripts/bank/pipeline.py logging-library
+[logging-library] plan: running...
+[logging-library] plan: done in 21s
+[logging-library] harvest: running...
+[logging-library] harvest: done in 4s
+[logging-library] filter: running...
+  logging-library: batch-01.b: 0 kept
+  logging-library: batch-01.a: 0 kept
+  logging-library: batch-00.b: 9 kept
+  logging-library: batch-02.b: 9 kept
+  logging-library: batch-02.a: 8 kept
+  logging-library: batch-00.a: 7 kept
+  logging-library: batch-03.a: 8 kept
+  logging-library: batch-03.b: 9 kept
+[logging-library] filter: done in 71s
+[logging-library] compare: running...
+[logging-library] compare: done in 0s
+[logging-library] escalate: running...
+[logging-library] escalate: done in 27s
+[logging-library] merge: running...
+[logging-library] merge: done in 9s
+[logging-library] obvious: running...
+[logging-library] obvious: done in 16s
+[logging-library] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 18/59 real probe answers playable (31%); 3 Inbox-only, 38 added to the Inbox; misses: loguru, glog, Bunyan, java.util.logging, pino, log4net, tinylog, log crate, structlog, zerolog, slog, env_logger ... (design/recall/logging-library-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! logging-library: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox logging-library: scripts/bank/promote-inbox.py logging-library
+logging-library: 42 promoted
+42 Inbox lines promoted
+
+== pipeline logging-library (from recall): scripts/bank/pipeline.py logging-library --from recall
+[logging-library] plan: done (skipped)
+[logging-library] harvest: done (skipped)
+[logging-library] filter: done (skipped)
+[logging-library] compare: done (skipped)
+[logging-library] escalate: done (skipped)
+[logging-library] merge: done (skipped)
+[logging-library] obvious: done (skipped)
+[logging-library] recall: running...
+[logging-library] recall: done in 13s
+[logging-library] dupes: running...
+[logging-library] dupes: done in 0s
+[logging-library] links: running...
+[logging-library] links: done in 31s
+[logging-library] precision: running...
+[logging-library] precision: done in 24s
+[logging-library] report: running...
+[logging-library] report: done in 0s
+[logging-library] COMPLETE (still status: draft). Report: bank/reports/logging-library.md
+[logging-library] NEEDS A LOOK: duplicates: 2 likely duplicate pairs: 'log4js' duplicates 'log4j'; 'log4rs' duplicates 'Log4r'
+[logging-library] NEEDS A LOOK: scripts/bank/plans/logging-library.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[logging-library] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (console_bridge; Apache Commons Logging, PEAR Log, Logbook): the owner vets them
+[logging-library] NEEDS A LOOK: scripts/bank/obvious-draft/logging-library.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

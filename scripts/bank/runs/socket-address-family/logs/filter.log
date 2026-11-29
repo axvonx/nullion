@@ -1,0 +1,10 @@
+--- haiku call, 64s, exit 0, prompt 24640 chars, stdout 4771 chars
+"judge": "heisenbug", "evidence": "rxrpc (net dir)", "why": "AFS RPC transport family"}, {"name": "AF_IEEE802154", "aliases": ["PF_IEEE802154", "ieee802154"], "judge": "race", "evidence": "ieee802154 (net dir)", "why": "low-power radio family, scope sub-kind"}, {"name": "AF_AX25", "aliases": ["PF_AX25", "ax25"], "judge": "heisenbug", "evidence": "ax25 (uapi linux file)", "why": "amateur packet radio family"}, {"name": "AF_QIPCRTR", "aliases": ["PF_QIPCRTR", "qrtr"], "judge": "heisenbug", "evidence": "qrtr (net dir)", "why": "Qualcomm IPC router family"}], "womm_candidates": [{"name": "AF_XDP", "aliases": ["PF_XDP"], "judge": "race", "evidence": "xdp (net dir)", "why": "zero-copy packet path, scope kernel service"}, {"name": "AF_ALG", "aliases": ["PF_ALG"], "judge": "race", "evidence": "af_alg (crypto file)", "why": "kernel crypto API family, scope example"}, {"name": "AF_TIPC", "aliases": ["PF_TIPC", "tipc"], "judge": "race", "evidence": "tipc (net dir)", "why": "cluster IPC family, scope example"}], "bitflip_candidates": [{"name": "AF_IUCV", "aliases": ["PF_IUCV"], "judge": "heisenbug", "evidence": "iucv (net dir)", "why": "z/VM inter-user family, scope example"}, {"name": "AF_AX25", "aliases": ["PF_AX25", "ax25"], "judge": "heisenbug", "evidence": "ax25 (uapi linux file)", "why": "amateur packet radio family"}, {"name": "AF_QIPCRTR", "aliases": ["PF_QIPCRTR", "qrtr"], "judge": "heisenbug", "evidence": "qrtr (net dir)", "why": "Qualcomm IPC router family"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 77s, exit 0, prompt 6893 chars, stdout 252 chars
+[20:36:27] 25
+
+I could not run the `python3 -I -c "import json;..."` validation: this session has no shell tool. I checked both files by reading them, and the JSON looks well-formed. The aliases file is `{}` because the bank has no tiered answers yet.
+
+

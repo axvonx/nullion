@@ -1,0 +1,204 @@
+{
+ "software-metric": [
+  {
+   "name": "lines of code",
+   "aliases": [
+    "LOC",
+    "SLOC",
+    "source lines of code"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "cyclomatic complexity",
+   "aliases": [
+    "McCabe complexity",
+    "cyclomatic"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "code coverage",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Maintainability Index",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "ABC software metric",
+   "aliases": [
+    "ABC metric",
+    "abc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "weighted methods per class",
+   "aliases": [
+    "WMC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "number of arguments",
+   "aliases": [
+    "NARGS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COSMIC functional size measurement",
+   "aliases": [
+    "COSMIC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "use case points",
+   "aliases": [
+    "UCP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Weighted Micro Function Points",
+   "aliases": [
+    "WMFP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MK II FPA",
+   "aliases": [
+    "Mark II function point analysis"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SNAP points",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "efferent coupling",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "domain-to-range ratio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DSQI",
+   "aliases": [
+    "design structure quality index"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Weissman score",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LCSAJ",
+   "aliases": [
+    "linear code sequence and jump"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LCOM",
+   "aliases": [
+    "lack of cohesion of methods"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Halstead volume",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Henry-Kafura information flow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "Martin's instability",
+   "aliases": [
+    "Martin's I"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cognitive complexity",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NOM",
+   "aliases": [
+    "number of methods"
+   ],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "NPM",
+   "aliases": [
+    "number of public methods"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "NPA",
+   "aliases": [
+    "number of public attributes"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "function points",
+   "aliases": [
+    "function point"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Simple Function Point",
+   "aliases": [
+    "SiFP",
+    "Simple Function Point method"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "essential complexity",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Halstead complexity measures",
+   "aliases": [
+    "halstead"
+   ],
+   "judge": "npe"
+  }
+ ],
+ "_context": {
+  "software-metric": [
+   "metric"
+  ]
+ }
+}

@@ -1,0 +1,339 @@
+## source: facebook/rocksdb/utilities/transactions (file names)
+optimistic_transaction
+optimistic_transaction_db_impl
+optimistic_transaction_test
+pessimistic_transaction
+pessimistic_transaction_db
+snapshot_checker
+timestamped_snapshot_test
+transaction_base
+transaction_db_mutex_impl
+transaction_test
+transaction_util
+write_committed_transaction_ts_test
+write_prepared_transaction_seqno_test
+write_prepared_transaction_test
+write_prepared_txn
+write_prepared_txn_db
+write_prepared_txn_db_sync_and_async
+write_unprepared_transaction_test
+write_unprepared_txn
+write_unprepared_txn_db
+## source: postgres/postgres/src/backend/storage/lmgr (file names)
+Makefile
+README
+README-SSI
+condition_variable
+deadlock
+generate-lwlocknames
+lmgr
+lock
+lwlock
+meson
+predicate
+proc
+s_lock
+## source: postgres/postgres/src/backend/access/nbtree (file names)
+Makefile
+README
+meson
+nbtcompare
+nbtdedup
+nbtinsert
+nbtpage
+nbtpreprocesskeys
+nbtreadpage
+nbtree
+nbtsearch
+nbtsort
+nbtsplitloc
+nbtutils
+nbtvalidate
+nbtxlog
+## source: postgres/postgres/src/backend/access/heap (file names)
+Makefile
+README
+heapam
+heapam_handler
+heapam_indexscan
+heapam_visibility
+heapam_xlog
+heaptoast
+hio
+meson
+pruneheap
+rewriteheap
+vacuumlazy
+visibilitymap
+## source: cockroachdb/cockroach/pkg/kv/kvserver/concurrency (file names)
+BUILD
+concurrency_control
+concurrency_manager
+concurrency_manager_test
+datadriven_util_test
+keylocks_interval_btree
+keylocks_interval_btree_test
+latch_manager
+lock_table
+lock_table_test
+lock_table_waiter
+lock_table_waiter_test
+metrics
+request_test
+verifiable_lock_table
+## source: gcc-mirror/gcc/libitm (file names)
+ChangeLog
+Makefile
+aatree
+acinclude
+aclocal
+alloc
+alloc_c
+alloc_cpp
+barrier
+beginend
+clone
+common
+config.h
+configure
+containers
+dispatch
+eh_cpp
+libitm
+libitm.spec
+libitm_i
+local
+local_atomic
+method-gl
+method-ml
+method-serial
+query
+retry
+useraction
+util
+## source: Wikipedia Category:Concurrency control (article titles)
+ACID
+Advanced Synchronization Facility
+Array Based Queuing Locks
+Asynchronous I/O
+Atomic commit
+Atomic semantics
+Atomicity (database systems)
+Banker's algorithm
+Barrier (computer science)
+Big data
+Big memory
+Blind write
+Broadwell (microarchitecture)
+Busy waiting
+CICS
+Cambridge Analytica
+Cannon Lake (microprocessor)
+Cascade Lake
+Change vector
+Civis Analytics
+CloudTran
+Coffee Lake
+Commit (data management)
+Commitment ordering
+Compare-and-swap
+Compensating transaction
+Concurrency control
+Consistency (database systems)
+Consistency model
+Construction and Analysis of Distributed Processes
+Cooper Lake (microprocessor)
+Critical section
+Customer integrated system
+DUCS (software)
+Data integrity
+Data preservation
+Database transaction
+Database transaction schedule
+Dekker's algorithm
+Distributed concurrency control
+Distributed transaction
+Double compare-and-swap
+Double-checked locking
+Durability (database systems)
+E-LOTOS
+Ease (programming language)
+Eisenberg & McGuire algorithm
+Encina (software)
+Error account
+FASTER (software)
+Fetch-and-add
+FoundationDB
+Funnel (concurrent computing)
+Futex
+Giant lock
+Global interpreter lock
+Global serializability
+HP RTR
+Haswell (microarchitecture)
+Hazelcast
+IBM A2
+IBM Blue Gene
+IBM MTCS
+IBM TXSeries
+IBM Z
+IBM zEC12
+Ice Lake (microprocessor)
+In-database processing
+Index locking
+Intent log
+Isolation (database systems)
+Kaby Lake
+Kernel Transaction Manager
+Lamport's bakery algorithm
+Lamport's distributed mutual exclusion algorithm
+Language of Temporal Ordering Specification
+Lease (computer science)
+Linearizability
+Load-link/store-conditional
+Lock (computer science)
+Lock convoy
+Locks with ordered sharing
+Long-lived transaction
+Long-running transaction
+Maekawa's algorithm
+Memory semantics (computing)
+Microsoft Distributed Transaction Coordinator
+Microsoft Transaction Server
+Monitor (synchronization)
+Multi-model database
+Multiple granularity locking
+Multiversion concurrency control
+Mutual exclusion
+Naimi–Trehel algorithm
+Nested transaction
+Non-blocking algorithm
+Non-lock concurrency control
+Online transaction processing
+Operational transformation
+Optimistic concurrency control
+Oracle Coherence
+Ordered key–value store
+Overlapped I/O
+POWER8
+POWER9
+Path expression
+Peterson's algorithm
+Priority ceiling protocol
+Priority inheritance
+Priority inversion
+Pseudoconversational transaction
+Purchase-to-pay
+Quorum (distributed computing)
+Raymond's algorithm
+Read-copy-update
+Readers–writer lock
+Read–modify–write
+Read–write conflict
+Record locking
+Redo log
+Reentrant mutex
+Regular semantics
+Rock (processor)
+Rollback (data management)
+Room synchronization
+Safe semantics
+Same-day affirmation
+Savepoint
+Semaphore (programming)
+Seqlock
+Serializing tokens
+Skylake (microarchitecture)
+Snapshot isolation
+Software lockout
+Speculative multithreading
+Spinlock
+Squatting attack
+Straight-through processing
+Stride scheduling
+Szymański's algorithm
+TATP Benchmark
+Tandem Computers
+Teleprocessing monitor
+Temporal database
+Test and test-and-set
+Test-and-set
+The Groundwork
+Thomas write rule
+Three-phase commit protocol
+Thundering herd problem
+Ticket lock
+Tiger Lake
+Timestamp-based concurrency control
+Timestamping (computing)
+Transaction Processing Facility
+Transaction Workflow Innovation Standards Team
+Transaction data
+Transaction log
+Transaction processing
+Transaction processing system
+Transaction time
+Transactional NTFS
+Transactional Synchronization Extensions
+Transactional memory
+Transactions per second
+Tuxedo (software)
+Two-phase commit protocol
+Two-phase locking
+Volatile (computer programming)
+WS-Transaction
+Wait-for graph
+Westi
+Write–read conflict
+Write–write conflict
+X/Open XA
+## source: Wikipedia Category:Concurrency control algorithms (article titles)
+Array Based Queuing Locks
+Banker's algorithm
+Dekker's algorithm
+Eisenberg & McGuire algorithm
+Lamport's bakery algorithm
+Lamport's distributed mutual exclusion algorithm
+Maekawa's algorithm
+Multiversion concurrency control
+Naimi–Trehel algorithm
+Non-blocking algorithm
+Optimistic concurrency control
+Peterson's algorithm
+Raymond's algorithm
+Spinlock
+Stride scheduling
+Szymański's algorithm
+Ticket lock
+Timestamp-based concurrency control
+## source: src/postgres (head nouns: protocol, concurrency control, timestamp ordering, locking)
+     9  replication protocol
+     8  query protocol
+     7  extended query protocol
+     5  streaming replication protocol
+     4  row locking
+     4  backend protocol
+     4  simple query protocol
+     3  row-level locking
+     3  fast-path locking
+     3  predicate locking
+     3  index locking
+     3  authentication protocol
+     3  group locking
+     2  logical replication protocol
+     2  major protocol
+     2  call protocol
+     2  support protocol
+     2  minor protocol
+     2  supported protocol
+     2  minimum protocol
+     2  specifies protocol
+     2  newer protocol
+     2  tls protocol
+     2  maximum protocol
+     2  multi-version concurrency control
+     2  communication locking
+     2  explicit locking
+     2  control protocol
+     2  than locking
+     2  my locking

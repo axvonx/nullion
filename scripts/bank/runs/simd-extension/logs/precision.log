@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py simd-extension sample  [0s, exit 0]
+simd-extension: sampled 20 of 69 unconfirmed answers -> scripts/bank/mined/simd-extension/sample.json
+
+--- haiku call, 22s, exit 0, prompt 5886 chars, stdout 3175 chars
+ff-by-one matches the scope's example tier."}, "AVX2": {"member": true, "tier_ok": true, "why": "Canonical x86 extension. Null pointer exception matches the scope's example tier."}, "Zvfh": {"member": true, "tier_ok": true, "why": "RISC-V vector half-precision floating-point extension, named as its own subset. Heisenbug fits."}, "AVX512VBMI": {"member": true, "tier_ok": true, "why": "Named AVX-512 subset (byte permute). Heisenbug fits."}, "Zvbb": {"member": true, "tier_ok": true, "why": "RISC-V vector basic bit-manipulation extension, named as its own subset. Heisenbug fits."}, "AVX512VBMI2": {"member": true, "tier_ok": true, "why": "Named AVX-512 subset (VBMI2). Heisenbug fits."}, "MMI": {"member": true, "tier_ok": false, "why": "Loongson's MMI is explicitly in scope under MIPS. Race condition is one tier high, because it is a Loongson-specific deep cut; the scope example puts it at heisenbug."}, "AVX512ER": {"member": true, "tier_ok": true, "why": "Named AVX-512 subset from Xeon Phi (Knights Landing). Heisenbug fits."}, "VIS": {"member": true, "tier_ok": true, "why": "SPARC VIS is in scope. Null pointer exception matches the scope's example tier."}, "IMCI": {"member": true, "tier_ok": true, "why": "Intel's Initial Many Core Instructions, the Knights Corner vector extension. A real named extension. Heisenbug fits."}, "Helium": {"member": true, "tier_ok": true, "why": "Arm's brand name for MVE on Cortex-M, explicitly in scope. Memory leak matches the scope's example tier."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py simd-extension score  [0s, exit 0]
+simd-extension: precision 95% (19/20), tier ok 17/20
+

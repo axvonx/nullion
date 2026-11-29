@@ -1,0 +1,102 @@
+{
+ "think aloud protocol": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named usability-testing method (think-aloud) for finding defects by observing users exercise software. Usability-specialist depth fits Memory leak."
+ },
+ "non-functional testing": {
+  "member": true,
+  "tier_ok": false,
+  "why": "ISTQB test-type umbrella, named like performance testing in the scope. It is too generic for Race condition; most testers know it, so Null pointer exception or lower."
+ },
+ "monkey testing": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Random-input testing under a common name (Android Monkey). The scope puts random testing at Null pointer exception, and monkey testing is no deeper."
+ },
+ "security testing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named ISTQB test type. Off-by-one fits. Alias 'security test' is an inflection of the name. 'security assessment' is a broader activity, not a testing alias, and should be dropped."
+ },
+ "Condition coverage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named coverage criterion from the testing literature (condition and MC/DC family). Specialist-leaning, so Memory leak is plausible."
+ },
+ "compatibility testing": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named ISTQB test type. Common enough for Null pointer exception, not Memory leak. Alias 'cross-browser testing' is narrower (a subtype), not a true synonym, so it should be dropped."
+ },
+ "integration testing": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named test level, widely known and usually named alongside unit testing, so it fits Off-by-one, not Null pointer exception. 'integration test' and 'integration tests' are inflections; 'system integration testing' is a near-synonym and acceptable as an alias."
+ },
+ "negative testing": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named test-design approach (invalid-input testing) found in testing literature. It is common among testers, so Null pointer exception fits better than Memory leak."
+ },
+ "graphical user interface testing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named test type covering GUI testing as a practice. Many testers know it, so Null pointer exception fits. Alias 'GUI testing' is an abbreviation, which is allowed."
+ },
+ "basis path testing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "McCabe's named structural coverage method, in standard textbooks. Specialist depth fits Memory leak."
+ },
+ "white-box testing": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Standard named approach, as common as black-box testing, which the scope puts at Null pointer exception. Memory leak is too deep. 'glass box testing' is a valid alias."
+ },
+ "continuous test-driven development": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Reads as TDD run in a CI loop, a combination of a development method and a pipeline practice, not a distinct named method. If it is kept at all, it should not be a Heisenbug answer."
+ },
+ "torture testing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named stress practice used in real projects (SQLite's torture tests, kernel torture testing). Specialist-level, so Race condition fits."
+ },
+ "model-based testing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named ISTQB model-based technique, well known among test specialists. Null pointer exception is a fair fit."
+ },
+ "augmented reality-based testing": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Unsure it is an established named method. In the literature the term mostly describes testing AR applications or using AR to support manual testing, which is a target domain rather than a technique. Niche, so Heisenbug would be a deep tier if it were kept."
+ },
+ "black-box testing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard named test-design approach. Many testers know it, so Null pointer exception fits. 'Black-box' is also the scope's own example at this tier."
+ },
+ "random testing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named random-input technique (Duran and Ntafos) in the testing literature. Null pointer exception fits."
+ },
+ "end-to-end testing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named test level widely used in practice. Off-by-one fits. 'E2E testing' and 'E2E' are abbreviations, so they are allowed as aliases."
+ },
+ "pair testing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named collaborative testing practice from the agile testing literature (Bach, Crispin and Gregory). Niche, so Memory leak fits."
+ },
+ "Change impact analysis": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named in the scope's fault and change group, and used in real projects to decide what to retest. Developers and testers know it widely, so Null pointer exception fits better than Race condition."
+ }
+}

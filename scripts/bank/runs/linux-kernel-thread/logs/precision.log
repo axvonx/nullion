@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py linux-kernel-thread sample  [0s, exit 0]
+linux-kernel-thread: sampled 20 of 56 unconfirmed answers -> scripts/bank/mined/linux-kernel-thread/sample.json
+
+--- haiku call, 30s, exit 0, prompt 6656 chars, stdout 3565 chars
+dacd": {"member": true, "tier_ok": true, "why": "Device-mapper multipath RDAC handler workqueue from drivers/md/dm-rdac.c. Deep internals, so heisenbug fits."},"migration": {"member": true, "tier_ok": true, "why": "Per-CPU stopper family 'migration/N' from kernel/stop_machine.c, listed in scope. Null pointer exception matches the scope example. The alias 'migration thread' is descriptive, not an attested name."},"jfsCommit": {"member": true, "tier_ok": true, "why": "JFS journal commit kthread from fs/jfs/jfs_logmgr.c. Deep internals, so heisenbug fits."},"gfs2_logd": {"member": true, "tier_ok": true, "why": "GFS2 log daemon kthread from fs/gfs2/log.c. Deep internals, so heisenbug fits."},"kmirrord": {"member": true, "tier_ok": true, "why": "dm-raid1 mirror workqueue from drivers/md/dm-raid1.c. Deep internals, so heisenbug fits."},"xfsaild": {"member": true, "tier_ok": true, "why": "XFS AIL push thread from fs/xfs/xfs_trans_ail.c, named by family with the per-filesystem suffix dropped. Race fits."},"ksmd": {"member": true, "tier_ok": true, "why": "KSM page-merging thread from mm/ksm.c, listed in scope. Race matches the scope example."},"kdamond": {"member": true, "tier_ok": true, "why": "DAMON monitoring thread family from mm/damon/core.c, in scope. The scope example puts it at race, but heisenbug is still within deep-internals plausibility."},"dlm_scand": {"member": true, "tier_ok": true, "why": "DLM lock-scan kthread from fs/dlm/lock.c. Deep internals, so heisenbug fits."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py linux-kernel-thread score  [0s, exit 0]
+linux-kernel-thread: precision 100% (20/20), tier ok 20/20
+

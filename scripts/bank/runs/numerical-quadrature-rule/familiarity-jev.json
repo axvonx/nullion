@@ -1,0 +1,242 @@
+{
+ "Gaussian quadrature": {
+  "score": 2.64,
+  "confidence": 0.55
+ },
+ "trapezoidal rule": {
+  "score": 3.73,
+  "confidence": 0.3
+ },
+ "Gauss–Hermite quadrature": {
+  "score": 1.22,
+  "confidence": 0.78
+ },
+ "Gauss–Laguerre quadrature": {
+  "score": 0.97,
+  "confidence": 0.78
+ },
+ "Gauss–Legendre quadrature": {
+  "score": 2.19,
+  "confidence": 0.67
+ },
+ "Simpson's rule": {
+  "score": 3.76,
+  "confidence": 0.43
+ },
+ "Romberg integration": {
+  "score": 2.09,
+  "confidence": 0.68
+ },
+ "Midpoint rule": {
+  "score": 3.45,
+  "confidence": 0.26
+ },
+ "Gauss–Kronrod": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "Simpson's 3/8 rule": {
+  "score": 1.85,
+  "confidence": 0.66
+ },
+ "Gauss–Chebyshev quadrature": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Newton–Cotes formulas": {
+  "score": 1.94,
+  "confidence": 0.62
+ },
+ "Gregory's rule": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Gauss–Jacobi quadrature": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "Boole's rule": {
+  "score": 0.93,
+  "confidence": 0.78
+ },
+ "Smolyak sparse grid": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Halton sequence": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "Sobol' sequence": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "Gauss–Radau quadrature": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Gauss–Lobatto quadrature": {
+  "score": 0.89,
+  "confidence": 0.75
+ },
+ "Fejér quadrature": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Richardson-extrapolated trapezoid rule": {
+  "score": 1.24,
+  "confidence": 0.74
+ },
+ "Richardson-extrapolated Simpson rule": {
+  "score": 1.03,
+  "confidence": 0.73
+ },
+ "Tensor-product Gauss rule": {
+  "score": 1.3,
+  "confidence": 0.71
+ },
+ "Radon's rules": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Tensor-product Clenshaw–Curtis rule": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Faure sequence": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Hammersley point set": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Fibonacci lattice rule": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Sinc quadrature": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Bode's rule": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "Gauss–Gegenbauer quadrature": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Gauss–Chebyshev quadrature of the second kind": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Fejér's second rule": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "sinh–sinh quadrature": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Ooura Fourier integral quadrature": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Filon quadrature": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Clenshaw-Curtis": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "Genz–Keister rule": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Gauss–Patterson rules": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Stroud cube rules": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Strang–Fix rules": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Hammer–Stroud rules": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Rank-1 lattice rule": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Korobov rule": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Niederreiter sequence": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Weddle's rule": {
+  "score": 0.63,
+  "confidence": 0.73
+ },
+ "Dunavant triangle rules": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Hammer–Marlowe rules": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "Lyness–Jespersen rules": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "Grundmann–Möller rules": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "Keast rules": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Xiao–Gimbutas rules": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Witherden–Vincent rules": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Wandzura–Xiao rules": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "Stroud conical product rule": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "Genz–Malik rule": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "Niederreiter–Xing sequence": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Kronecker sequence": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Filon–Clenshaw–Curtis quadrature": {
+  "score": 0.25,
+  "confidence": 0.88
+ }
+}

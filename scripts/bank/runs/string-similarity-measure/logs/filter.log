@@ -1,0 +1,10 @@
+--- haiku call, 37s, exit 0, prompt 17306 chars, stdout 4311 chars
+core"}, {"name": "Gotoh's affine-gap alignment", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "affine gap alignment"}, {"name": "Monge-Elkan", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "hybrid token-level measure"}, {"name": "Soft TF-IDF", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "TF-IDF with fuzzy token matching"}, {"name": "Sift4", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "fast approximate edit distance"}, {"name": "Bag distance", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "character multiset difference"}, {"name": "Ochiai coefficient", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "cosine-style set overlap"}, {"name": "Editex", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "letter-group edit costs"}, {"name": "q-gram distance", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "counts shared q-grams"}, {"name": "Normalized compression distance", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "compressor-based similarity"}, {"name": "Strike a Match", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "Simon White's bigram Dice"}], "womm_candidates": ["Sift4", "Editex", "Monge-Elkan"], "bitflip_candidates": ["Normalized compression distance", "Strike a Match", "Lee distance"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 61s, exit 0, prompt 7437 chars, stdout 149 chars
+[20:38:16] 14
+
+I could not run the `json.load` validation: this session has no shell tool. Both files were written by hand and have not been parsed.
+
+

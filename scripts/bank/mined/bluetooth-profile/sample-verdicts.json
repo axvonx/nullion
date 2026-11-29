@@ -1,0 +1,102 @@
+{
+ "HRP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Heart Rate Profile is a SIG LE profile; niche enough for heisenbug."
+ },
+ "WSP": {
+  "member": false,
+  "tier_ok": false,
+  "why": "No SIG profile with this name that I can confirm; unsure it exists."
+ },
+ "SYNC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Synchronization Profile (IrMC sync) is a legacy, withdrawn SIG profile; deep tier fits."
+ },
+ "GAVDP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Generic Audio/Video Distribution Profile is a legacy SIG profile; deep tier fits."
+ },
+ "OPP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Object Push Profile; scope lists it as npe."
+ },
+ "RSCP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Running Speed and Cadence Profile; specialist, so race fits."
+ },
+ "CGMP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Continuous Glucose Monitoring Profile; specialist, so race fits."
+ },
+ "BAP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Basic Audio Profile (LE Audio); scope lists it as race."
+ },
+ "HTP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Health Thermometer Profile; niche, so heisenbug fits."
+ },
+ "PASP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Phone Alert Status Profile; legacy SIG profile, deep tier fits."
+ },
+ "DI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Device ID Profile; the answer is a profile acronym, so the short-alias rule does not apply."
+ },
+ "LNP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Location and Navigation Profile is a SIG LE profile; specialist, so race fits."
+ },
+ "BIP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Basic Imaging Profile; scope lists it as leak."
+ },
+ "PLXP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Pulse Oximeter Profile; specialist, so race fits."
+ },
+ "HDP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Health Device Profile; scope lists it as leak."
+ },
+ "HFP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hands-Free Profile; scope lists it as off-by-one. Aliases are the same profile."
+ },
+ "VDP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Video Distribution Profile, withdrawn; scope lists it as heisenbug."
+ },
+ "HSP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Headset Profile; scope lists it as npe."
+ },
+ "ANP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Alert Notification Profile is a SIG LE profile; leak tier is plausible for a domain-specific profile."
+ },
+ "ScPP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scan Parameters Profile; specialist, so race fits."
+ }
+}

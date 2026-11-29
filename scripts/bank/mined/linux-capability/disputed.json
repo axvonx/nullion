@@ -1,0 +1,20 @@
+[
+ {
+  "name": "CAP_AUDIT_READ",
+  "a": {
+   "name": "CAP_AUDIT_READ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_AUDIT_READ",
+   "why": "reads audit netlink multicast records"
+  },
+  "b": {
+   "name": "CAP_AUDIT_READ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capability.h registry line: CAP_AUDIT_READ",
+   "why": "kernel audit read privilege"
+  },
+  "batch": "batch-00.txt"
+ }
+]

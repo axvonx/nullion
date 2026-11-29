@@ -1,0 +1,24 @@
+{
+ "texture-compression-format": [
+  {
+   "name": "Basis Universal",
+   "aliases": [],
+   "judge": "race",
+   "why": "Supercompressed transcoding texture format named by Basis Universal in scope"
+  },
+  {
+   "name": "ATC",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Named PowerVR/Adreno legacy block texture format in scope"
+  },
+  {
+   "name": "DXT1",
+   "aliases": [
+    "BC1"
+   ],
+   "judge": "off-by-one",
+   "why": "Direct3D S3TC block format; BC1 is the same format"
+  }
+ ]
+}

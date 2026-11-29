@@ -1,0 +1,164 @@
+{
+ "cryptographic-hardness-assumption": [
+  {
+   "name": "Diffie-Hellman problem",
+   "aliases": [
+    "Computational Diffie–Hellman assumption",
+    "CDH"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Computational Diffie–Hellman assumption; Diffie–Hellman problem",
+   "why": "CDH, the core discrete-log-family assumption"
+  },
+  {
+   "name": "decisional Diffie-Hellman",
+   "aliases": [
+    "Decisional Diffie–Hellman assumption",
+    "DDH"
+   ],
+   "judge": "npe",
+   "evidence": "Decisional Diffie–Hellman assumption",
+   "why": "standard decisional discrete-log assumption"
+  },
+  {
+   "name": "discrete logarithm",
+   "aliases": [
+    "discrete logarithm assumption",
+    "DLP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Discrete logarithm",
+   "why": "the foundational discrete-log hardness assumption"
+  },
+  {
+   "name": "RSA problem",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "RSA problem",
+   "why": "the named inversion problem under RSA"
+  },
+  {
+   "name": "integer factorization",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Integer factorization",
+   "why": "the base factoring hardness assumption"
+  },
+  {
+   "name": "Ring-LWE",
+   "aliases": [
+    "Ring learning with errors",
+    "RLWE"
+   ],
+   "judge": "leak",
+   "evidence": "Ring learning with errors",
+   "why": "ring variant of LWE used in lattice schemes"
+  },
+  {
+   "name": "Learning With Errors",
+   "aliases": [
+    "LWE"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "the standard lattice hardness assumption"
+  },
+  {
+   "name": "Learning Parity with Noise",
+   "aliases": [
+    "LPN"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "standard code-based noisy parity assumption"
+  },
+  {
+   "name": "Sub-group hiding",
+   "aliases": [
+    "subgroup decision assumption"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sub-group hiding",
+   "why": "obscure composite-order pairing assumption"
+  },
+  {
+   "name": "decisional linear",
+   "aliases": [
+    "Decision Linear assumption",
+    "DLIN"
+   ],
+   "judge": "leak",
+   "evidence": "Decision Linear assumption",
+   "why": "pairing-based decisional assumption, DLIN"
+  },
+  {
+   "name": "decisional composite residuosity",
+   "aliases": [
+    "Decisional composite residuosity assumption",
+    "DCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Decisional composite residuosity assumption",
+   "why": "Paillier-based decisional assumption"
+  },
+  {
+   "name": "Strong RSA",
+   "aliases": [
+    "Strong RSA assumption"
+   ],
+   "judge": "leak",
+   "evidence": "Strong RSA assumption",
+   "why": "variant of the RSA assumption with chosen exponent"
+  },
+  {
+   "name": "Short Integer Solution",
+   "aliases": [
+    "Short integer solution problem",
+    "SIS"
+   ],
+   "judge": "npe",
+   "evidence": "Short integer solution problem",
+   "why": "lattice assumption behind SIS hash functions"
+  },
+  {
+   "name": "phi-hiding",
+   "aliases": [
+    "Phi-hiding assumption"
+   ],
+   "judge": "race",
+   "evidence": "Phi-hiding assumption",
+   "why": "factoring-family assumption on hidden group order"
+  },
+  {
+   "name": "XDH assumption",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "XDH assumption",
+   "why": "pairing-based external decisional DH assumption"
+  },
+  {
+   "name": "higher residuosity problem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Higher residuosity problem",
+   "why": "generalisation of residuosity used in Damgård–Jurik"
+  },
+  {
+   "name": "quadratic residuosity problem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Quadratic residuosity problem",
+   "why": "classic Goldwasser–Micali factoring-family assumption"
+  }
+ ],
+ "womm_candidates": [
+  "Ring-LWE",
+  "Strong RSA",
+  "XDH assumption"
+ ],
+ "bitflip_candidates": [
+  "Sub-group hiding",
+  "higher residuosity problem",
+  "phi-hiding"
+ ]
+}

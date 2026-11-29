@@ -1,0 +1,3 @@
+--- gemini via claude:claude-haiku-5-5 call, 6s, exit 0, prompt 4836 chars, stdout 528 chars
+{"files": {"scripts/bank/mined/cryptographic-hardness-assumption/resolved-candidates.json": {"cryptographic-hardness-assumption": [{"name": "Learning With Errors", "aliases": ["LWE"], "judge": "npe", "why": "standard lattice hardness assumption; named example in the scope spec"}, {"name": "Learning Parity with Noise", "aliases": ["LPN"], "judge": "npe", "why": "standard code-based noisy parity assumption; named example in the scope spec"}]}, "scripts/bank/mined/cryptographic-hardness-assumption/resolved-aliases.json": {}}}
+stderr: usage: 5228 in, 921 out

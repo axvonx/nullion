@@ -1,0 +1,64 @@
+[
+ {
+  "name": "Möller triangle–triangle intersection test",
+  "a": {
+   "name": "Möller triangle–triangle intersection test",
+   "aliases": [
+    "Moller triangle-triangle test"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named triangle–triangle test; not mined"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dobkin–Kirkpatrick hierarchy",
+  "a": {
+   "name": "Dobkin–Kirkpatrick hierarchy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "hierarchical polyhedral point location reused for contact tests, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "interval tree",
+  "a": null,
+  "b": {
+   "name": "interval tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "broadphase_interval_tree (FCL)",
+   "why": "1D overlap structure used in FCL"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Möller triangle-triangle intersection test",
+  "a": null,
+  "b": {
+   "name": "Möller triangle-triangle intersection test",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named triangle-pair test"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dobkin-Kirkpatrick hierarchy",
+  "a": null,
+  "b": {
+   "name": "Dobkin-Kirkpatrick hierarchy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named polyhedral hierarchy method"
+  },
+  "batch": "batch-00.txt"
+ }
+]

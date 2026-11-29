@@ -1,0 +1,115 @@
+[
+ {
+  "name": "Euler's method",
+  "aliases": [
+   "Euler",
+   "forward Euler",
+   "explicit Euler",
+   "Euler method"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Midpoint method",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "NDSolve",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Gragg-Bulirsch-Stoer",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Maple dsolve",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "scipy.integrate.solve_bvp",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Heun's method",
+  "aliases": [
+   "Heun",
+   "improved Euler",
+   "explicit trapezoidal"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SUNDIALS ARKODE",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ode15i",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DIFSUB",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Radau IIA",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Bogacki-Shampine",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DOP853",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Gill's method",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Dormand-Prince",
+  "aliases": [
+   "DOPRI5",
+   "DP45",
+   "RK5(4)"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "GSL odeiv2",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "dde23",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Boost.Odeint",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Gear",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Symplectic Euler",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

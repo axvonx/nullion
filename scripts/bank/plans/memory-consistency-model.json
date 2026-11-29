@@ -1,0 +1,62 @@
+{
+ "wiki": [
+  "Category:Consistency models"
+ ],
+ "heads": [
+  "consistency",
+  "memory model"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/llvm",
+  "src/openjdk",
+  "src/rust",
+  "src/xnu",
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/postgres"
+ ],
+ "covers": {
+  "hardware ISA models": [
+   "kernel",
+   "src/linux",
+   "src/xnu",
+   "src/llvm"
+  ],
+  "language standards": [
+   "src/openjdk",
+   "src/llvm",
+   "src/rust",
+   "Category:Consistency models"
+  ],
+  "kernel models": [
+   "kernel",
+   "src/linux"
+  ],
+  "GPU and accelerator models": [
+   "src/llvm",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "classical models from the literature": [
+   "Category:Consistency models",
+   "kernel",
+   "src/postgres"
+  ],
+  "data-race-free models": [
+   "src/openjdk",
+   "src/llvm",
+   "Category:Consistency models"
+  ],
+  "software distributed shared memory models": [
+   "Category:Consistency models",
+   "kernel"
+  ]
+ },
+ "context": [
+  "memory model",
+  "memory consistency",
+  "consistency model"
+ ]
+}

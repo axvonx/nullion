@@ -1,0 +1,28 @@
+{
+  "bug-tracker": [
+    {"name": "Jira", "aliases": [], "judge": "off-by-one", "why": "hosted commercial tracker; scope example off-by-one"},
+    {"name": "Debbugs", "aliases": ["Debian Bug Tracking System"], "judge": "race", "why": "email-driven Debian and GNU tracker; scope example race"},
+    {"name": "Flyspray", "aliases": [], "judge": "leak", "why": "classic open-source web tracker; scope example leak"},
+    {"name": "Request Tracker", "aliases": ["RT"], "judge": "race", "confidence": "low", "why": "named tracker, but mainly a help-desk ticketing system; not in the scope's sub-kinds, so a person should rule on scope fit"},
+    {"name": "Redmine", "aliases": [], "judge": "npe", "why": "classic open-source web tracker; scope example npe"},
+    {"name": "YouTrack", "aliases": [], "judge": "npe", "why": "hosted commercial tracker; scope example npe"},
+    {"name": "Linear", "aliases": [], "judge": "npe", "why": "hosted commercial tracker; scope example npe"},
+    {"name": "Pivotal Tracker", "aliases": [], "judge": "leak", "why": "hosted commercial tracker named in scope sub-kinds"},
+    {"name": "Launchpad Bugs", "aliases": ["Launchpad"], "judge": "npe", "why": "project-run tracker; scope example npe"},
+    {"name": "GitLab Issues", "aliases": [], "judge": "npe", "why": "forge-integrated issue list; scope example npe"},
+    {"name": "Gitea Issues", "aliases": [], "judge": "leak", "why": "forge-integrated issue list; scope example leak"},
+    {"name": "Bitbucket Issues", "aliases": [], "judge": "leak", "why": "forge-integrated issue list; scope example leak"},
+    {"name": "Roundup", "aliases": ["Roundup Issue Tracker"], "judge": "leak", "why": "classic email and web tracker; scope sub-kind"},
+    {"name": "Savannah", "aliases": [], "judge": "leak", "why": "project-run tracker; scope example leak"},
+    {"name": "Monorail", "aliases": [], "judge": "race", "why": "Chromium's tracker; scope example race"},
+    {"name": "Phabricator Maniphest", "aliases": ["Maniphest"], "judge": "race", "why": "Phabricator's task and bug tracker; scope example race"},
+    {"name": "Eventum", "aliases": [], "judge": "race", "why": "historical tracker; scope example race"},
+    {"name": "Scarab", "aliases": [], "judge": "race", "why": "historical tracker; scope example race"},
+    {"name": "GNATS", "aliases": [], "judge": "heisenbug", "why": "email-driven historical tracker; scope example heisenbug"},
+    {"name": "Bugs Everywhere", "aliases": [], "judge": "heisenbug", "why": "distributed file-based tracker; scope example heisenbug"},
+    {"name": "ditz", "aliases": [], "judge": "heisenbug", "why": "file-based distributed tracker; scope example heisenbug"},
+    {"name": "TicGit", "aliases": [], "judge": "heisenbug", "why": "git-stored distributed tracker; scope sub-kind"},
+    {"name": "Remedy", "aliases": ["BMC Remedy"], "judge": "heisenbug", "why": "historical tracker named in scope sub-kinds; scope example heisenbug"},
+    {"name": "IBM ClearQuest", "aliases": ["ClearQuest"], "judge": "heisenbug", "why": "historical defect tracker named in scope sub-kinds; scope example heisenbug"}
+  ]
+}

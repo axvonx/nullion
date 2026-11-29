@@ -1,0 +1,150 @@
+[
+ {
+  "name": "CreateFile",
+  "aliases": [
+   "CreateFileW",
+   "CreateFileA"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ReadFile",
+  "aliases": [
+   "Read File"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "WriteFile",
+  "aliases": [
+   "Write File"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CloseHandle",
+  "aliases": [
+   "Close Handle"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MessageBox",
+  "aliases": [
+   "MessageBoxW",
+   "MessageBoxA"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GetLastError",
+  "aliases": [
+   "Get Last Error"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LoadLibrary",
+  "aliases": [
+   "LoadLibraryW",
+   "LoadLibraryA"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CreateThread",
+  "aliases": [
+   "Create Thread"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CreateProcess",
+  "aliases": [
+   "CreateProcessW",
+   "CreateProcessA"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Sleep",
+  "aliases": [
+   "sleep function"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GetProcAddress",
+  "aliases": [
+   "Get Proc Address"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VirtualAlloc",
+  "aliases": [
+   "Virtual Alloc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WaitForSingleObject",
+  "aliases": [
+   "Wait For Single Object"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CreateWindowEx",
+  "aliases": [
+   "CreateWindowExW",
+   "CreateWindowExA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SendMessage",
+  "aliases": [
+   "SendMessageW",
+   "SendMessageA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GetMessage",
+  "aliases": [
+   "GetMessageW"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RegOpenKeyEx",
+  "aliases": [
+   "RegOpenKeyExW",
+   "RegOpenKeyExA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "OpenProcess",
+  "aliases": [
+   "Open Process"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ShellExecute",
+  "aliases": [
+   "ShellExecuteW",
+   "ShellExecuteA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WSAStartup",
+  "aliases": [
+   "WSA Startup"
+  ],
+  "tier": "npe"
+ }
+]

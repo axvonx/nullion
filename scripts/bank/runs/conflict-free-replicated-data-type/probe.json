@@ -1,0 +1,276 @@
+[
+ {
+  "name": "G-Counter",
+  "aliases": [
+   "GCounter",
+   "grow-only counter",
+   "G Counter"
+  ],
+  "sub_kind": "counters",
+  "depth": "common"
+ },
+ {
+  "name": "PN-Counter",
+  "aliases": [
+   "PNCounter",
+   "PN counter",
+   "positive-negative counter"
+  ],
+  "sub_kind": "counters",
+  "depth": "common"
+ },
+ {
+  "name": "G-Set",
+  "aliases": [
+   "GSet",
+   "grow-only set"
+  ],
+  "sub_kind": "sets",
+  "depth": "common"
+ },
+ {
+  "name": "2P-Set",
+  "aliases": [
+   "2PSet",
+   "2P set",
+   "two-phase set"
+  ],
+  "sub_kind": "sets",
+  "depth": "common"
+ },
+ {
+  "name": "OR-Set",
+  "aliases": [
+   "ORSet",
+   "OR set",
+   "observed-remove set"
+  ],
+  "sub_kind": "sets",
+  "depth": "common"
+ },
+ {
+  "name": "LWW-Element-Set",
+  "aliases": [
+   "LWW-Set",
+   "LWW element set",
+   "LWWSet"
+  ],
+  "sub_kind": "sets",
+  "depth": "common"
+ },
+ {
+  "name": "LWW-Register",
+  "aliases": [
+   "LWW register",
+   "last-writer-wins register",
+   "LWWRegister"
+  ],
+  "sub_kind": "registers",
+  "depth": "common"
+ },
+ {
+  "name": "MV-Register",
+  "aliases": [
+   "MV register",
+   "multi-value register",
+   "MVRegister"
+  ],
+  "sub_kind": "registers",
+  "depth": "common"
+ },
+ {
+  "name": "RGA",
+  "aliases": [
+   "Replicated Growable Array"
+  ],
+  "sub_kind": "sequences and text",
+  "depth": "common"
+ },
+ {
+  "name": "Logoot",
+  "aliases": [],
+  "sub_kind": "sequences and text",
+  "depth": "common"
+ },
+ {
+  "name": "Treedoc",
+  "aliases": [],
+  "sub_kind": "sequences and text",
+  "depth": "common"
+ },
+ {
+  "name": "WOOT",
+  "aliases": [],
+  "sub_kind": "sequences and text",
+  "depth": "common"
+ },
+ {
+  "name": "LSEQ",
+  "aliases": [],
+  "sub_kind": "sequences and text",
+  "depth": "common"
+ },
+ {
+  "name": "Peritext",
+  "aliases": [],
+  "sub_kind": "rich text",
+  "depth": "common"
+ },
+ {
+  "name": "Bounded counter",
+  "aliases": [
+   "bounded counters",
+   "BoundedCounter"
+  ],
+  "sub_kind": "counters",
+  "depth": "mid"
+ },
+ {
+  "name": "Riak DT map",
+  "aliases": [
+   "Riak map",
+   "riak_dt_map",
+   "Riak CRDT map"
+  ],
+  "sub_kind": "maps and documents",
+  "depth": "mid"
+ },
+ {
+  "name": "ORSWOT",
+  "aliases": [
+   "OR-Swot",
+   "observed-remove set without tombstones",
+   "riak_dt_orswot"
+  ],
+  "sub_kind": "sets",
+  "depth": "mid"
+ },
+ {
+  "name": "OR-Map",
+  "aliases": [
+   "ORMap",
+   "observed-remove map",
+   "OR map"
+  ],
+  "sub_kind": "maps and documents",
+  "depth": "mid"
+ },
+ {
+  "name": "JSON CRDT",
+  "aliases": [
+   "JSON-CRDT",
+   "Kleppmann JSON CRDT"
+  ],
+  "sub_kind": "maps and documents",
+  "depth": "mid"
+ },
+ {
+  "name": "YATA",
+  "aliases": [
+   "YATA algorithm"
+  ],
+  "sub_kind": "sequences and text",
+  "depth": "mid"
+ },
+ {
+  "name": "Causal Tree",
+  "aliases": [
+   "CT",
+   "causal tree"
+  ],
+  "sub_kind": "sequences and text",
+  "depth": "mid"
+ },
+ {
+  "name": "Kleppmann's replicated tree",
+  "aliases": [
+   "Kleppmann tree",
+   "move-operation tree",
+   "replicated tree with moves"
+  ],
+  "sub_kind": "trees and graphs",
+  "depth": "mid"
+ },
+ {
+  "name": "RW-Set",
+  "aliases": [
+   "remove-wins set",
+   "RWSet"
+  ],
+  "sub_kind": "sets",
+  "depth": "deep"
+ },
+ {
+  "name": "Chronofold",
+  "aliases": [],
+  "sub_kind": "sequences and text",
+  "depth": "deep"
+ },
+ {
+  "name": "Fugue",
+  "aliases": [
+   "Fugue algorithm"
+  ],
+  "sub_kind": "sequences and text",
+  "depth": "deep"
+ },
+ {
+  "name": "Continuous Sequence",
+  "aliases": [
+   "ContinuousSequence"
+  ],
+  "sub_kind": "sequences and text",
+  "depth": "deep"
+ },
+ {
+  "name": "Logoot-Undo",
+  "aliases": [
+   "Logoot Undo"
+  ],
+  "sub_kind": "sequences and text",
+  "depth": "deep"
+ },
+ {
+  "name": "LogootSplit",
+  "aliases": [
+   "Logoot-Split",
+   "Logoot Split"
+  ],
+  "sub_kind": "sequences and text",
+  "depth": "deep"
+ },
+ {
+  "name": "2P2P-Graph",
+  "aliases": [
+   "two-phase two-phase graph",
+   "2P2P graph"
+  ],
+  "sub_kind": "trees and graphs",
+  "depth": "deep"
+ },
+ {
+  "name": "PN-Set",
+  "aliases": [
+   "PN set"
+  ],
+  "sub_kind": "sets",
+  "depth": "deep"
+ },
+ {
+  "name": "U-Set",
+  "aliases": [
+   "unique set",
+   "uniquely identified set"
+  ],
+  "sub_kind": "sets",
+  "depth": "deep"
+ },
+ {
+  "name": "C-Set",
+  "aliases": [
+   "counting set"
+  ],
+  "sub_kind": "sets",
+  "depth": "deep"
+ }
+]

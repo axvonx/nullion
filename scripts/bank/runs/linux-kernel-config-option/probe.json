@@ -1,0 +1,608 @@
+[
+ {
+  "name": "IPv6",
+  "aliases": [
+   "IPV6",
+   "Internet Protocol version 6",
+   "ipv6 support"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "swap",
+  "aliases": [
+   "swap space",
+   "swap support",
+   "CONFIG_SWAP"
+  ],
+  "sub_kind": "memory",
+  "depth": "common"
+ },
+ {
+  "name": "ext4",
+  "aliases": [
+   "ext4 filesystem",
+   "Fourth Extended Filesystem",
+   "EXT4"
+  ],
+  "sub_kind": "filesystems",
+  "depth": "common"
+ },
+ {
+  "name": "cgroups",
+  "aliases": [
+   "control groups",
+   "cgroup",
+   "Control Groups"
+  ],
+  "sub_kind": "containers",
+  "depth": "common"
+ },
+ {
+  "name": "modules",
+  "aliases": [
+   "loadable modules",
+   "loadable module support",
+   "loadable kernel modules",
+   "kernel modules"
+  ],
+  "sub_kind": "boot and power",
+  "depth": "common"
+ },
+ {
+  "name": "KASLR",
+  "aliases": [
+   "kernel address space layout randomization",
+   "RANDOMIZE_BASE",
+   "kaslr",
+   "address space layout randomization"
+  ],
+  "sub_kind": "security",
+  "depth": "common"
+ },
+ {
+  "name": "SELinux",
+  "aliases": [
+   "Security-Enhanced Linux",
+   "selinux",
+   "SE Linux"
+  ],
+  "sub_kind": "security",
+  "depth": "common"
+ },
+ {
+  "name": "netfilter",
+  "aliases": [
+   "Netfilter",
+   "netfilter framework",
+   "iptables support"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "Btrfs",
+  "aliases": [
+   "btrfs",
+   "B-tree filesystem",
+   "Better FS"
+  ],
+  "sub_kind": "filesystems",
+  "depth": "common"
+ },
+ {
+  "name": "transparent huge pages",
+  "aliases": [
+   "THP",
+   "transparent hugepages",
+   "TRANSPARENT_HUGEPAGE"
+  ],
+  "sub_kind": "memory",
+  "depth": "common"
+ },
+ {
+  "name": "hibernation",
+  "aliases": [
+   "suspend to disk",
+   "hibernate",
+   "swsusp"
+  ],
+  "sub_kind": "boot and power",
+  "depth": "common"
+ },
+ {
+  "name": "ACPI",
+  "aliases": [
+   "Advanced Configuration and Power Interface",
+   "acpi support"
+  ],
+  "sub_kind": "boot and power",
+  "depth": "common"
+ },
+ {
+  "name": "Bluetooth",
+  "aliases": [
+   "Bluetooth stack",
+   "BlueZ",
+   "bluetooth subsystem"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "XFS",
+  "aliases": [
+   "xfs",
+   "XFS filesystem",
+   "SGI XFS"
+  ],
+  "sub_kind": "filesystems",
+  "depth": "common"
+ },
+ {
+  "name": "FUSE",
+  "aliases": [
+   "Filesystem in Userspace",
+   "fuse",
+   "userspace filesystem"
+  ],
+  "sub_kind": "filesystems",
+  "depth": "common"
+ },
+ {
+  "name": "zswap",
+  "aliases": [
+   "compressed swap cache",
+   "z-swap"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "zram",
+  "aliases": [
+   "compressed RAM block device",
+   "zRAM",
+   "compressed ram disk"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "KSM",
+  "aliases": [
+   "kernel samepage merging",
+   "Kernel Samepage Merging",
+   "ksm"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "NUMA balancing",
+  "aliases": [
+   "automatic NUMA balancing",
+   "NUMA_BALANCING",
+   "numa balancing"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "AppArmor",
+  "aliases": [
+   "apparmor",
+   "Application Armor"
+  ],
+  "sub_kind": "security",
+  "depth": "mid"
+ },
+ {
+  "name": "seccomp",
+  "aliases": [
+   "secure computing mode",
+   "SECCOMP",
+   "seccomp filter"
+  ],
+  "sub_kind": "security",
+  "depth": "mid"
+ },
+ {
+  "name": "Landlock",
+  "aliases": [
+   "landlock LSM",
+   "Landlock LSM",
+   "landlock security module"
+  ],
+  "sub_kind": "security",
+  "depth": "mid"
+ },
+ {
+  "name": "PREEMPT_RT",
+  "aliases": [
+   "real-time kernel",
+   "PREEMPT RT",
+   "RT patch",
+   "fully preemptible kernel"
+  ],
+  "sub_kind": "scheduling and preemption",
+  "depth": "mid"
+ },
+ {
+  "name": "autogroups",
+  "aliases": [
+   "autogroup",
+   "scheduler autogroups",
+   "SCHED_AUTOGROUP"
+  ],
+  "sub_kind": "scheduling and preemption",
+  "depth": "mid"
+ },
+ {
+  "name": "WireGuard",
+  "aliases": [
+   "wireguard",
+   "WG VPN",
+   "wg"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "OverlayFS",
+  "aliases": [
+   "overlay filesystem",
+   "overlayfs",
+   "Overlay FS"
+  ],
+  "sub_kind": "filesystems",
+  "depth": "mid"
+ },
+ {
+  "name": "NFS client",
+  "aliases": [
+   "NFS",
+   "Network File System",
+   "nfs"
+  ],
+  "sub_kind": "filesystems",
+  "depth": "mid"
+ },
+ {
+  "name": "namespaces",
+  "aliases": [
+   "Linux namespaces",
+   "NAMESPACES",
+   "kernel namespaces"
+  ],
+  "sub_kind": "containers",
+  "depth": "mid"
+ },
+ {
+  "name": "user namespaces",
+  "aliases": [
+   "user namespace",
+   "USER_NS",
+   "unprivileged user namespaces"
+  ],
+  "sub_kind": "containers",
+  "depth": "mid"
+ },
+ {
+  "name": "ftrace",
+  "aliases": [
+   "function tracer",
+   "Ftrace",
+   "function graph tracer"
+  ],
+  "sub_kind": "debugging and tracing",
+  "depth": "mid"
+ },
+ {
+  "name": "kprobes",
+  "aliases": [
+   "kprobe",
+   "Kprobes",
+   "kernel probes"
+  ],
+  "sub_kind": "debugging and tracing",
+  "depth": "mid"
+ },
+ {
+  "name": "lockdep",
+  "aliases": [
+   "lock dependency validator",
+   "Lockdep",
+   "runtime locking correctness validator"
+  ],
+  "sub_kind": "debugging and tracing",
+  "depth": "mid"
+ },
+ {
+  "name": "KASAN",
+  "aliases": [
+   "Kernel Address Sanitizer",
+   "kernel address sanitizer",
+   "kasan"
+  ],
+  "sub_kind": "debugging and tracing",
+  "depth": "mid"
+ },
+ {
+  "name": "kexec",
+  "aliases": [
+   "kexec_load",
+   "kexec reboot",
+   "kexec-tools support"
+  ],
+  "sub_kind": "boot and power",
+  "depth": "mid"
+ },
+ {
+  "name": "cpufreq",
+  "aliases": [
+   "CPU frequency scaling",
+   "CPU_FREQ",
+   "cpu frequency governors"
+  ],
+  "sub_kind": "boot and power",
+  "depth": "mid"
+ },
+ {
+  "name": "initramfs",
+  "aliases": [
+   "initial ramdisk",
+   "initrd",
+   "BLK_DEV_INITRD",
+   "initial RAM filesystem"
+  ],
+  "sub_kind": "boot and power",
+  "depth": "mid"
+ },
+ {
+  "name": "KCOV",
+  "aliases": [
+   "kernel code coverage",
+   "kcov",
+   "Kernel Code Coverage"
+  ],
+  "sub_kind": "debugging and tracing",
+  "depth": "deep"
+ },
+ {
+  "name": "KFENCE",
+  "aliases": [
+   "Kernel Electric-Fence",
+   "kernel electric fence",
+   "kfence"
+  ],
+  "sub_kind": "debugging and tracing",
+  "depth": "deep"
+ },
+ {
+  "name": "UBSAN",
+  "aliases": [
+   "Undefined Behaviour Sanitizer",
+   "UBSAN sanitizer",
+   "ubsan",
+   "undefined behavior sanitizer"
+  ],
+  "sub_kind": "debugging and tracing",
+  "depth": "deep"
+ },
+ {
+  "name": "KGDB",
+  "aliases": [
+   "kernel GDB",
+   "kgdb",
+   "kernel debugger over serial"
+  ],
+  "sub_kind": "debugging and tracing",
+  "depth": "deep"
+ },
+ {
+  "name": "lockdown",
+  "aliases": [
+   "kernel lockdown",
+   "LOCK_DOWN_KERNEL",
+   "lockdown LSM"
+  ],
+  "sub_kind": "security",
+  "depth": "deep"
+ },
+ {
+  "name": "Yama",
+  "aliases": [
+   "yama LSM",
+   "ptrace scope",
+   "Yama LSM"
+  ],
+  "sub_kind": "security",
+  "depth": "deep"
+ },
+ {
+  "name": "Ethernet bridging",
+  "aliases": [
+   "bridge",
+   "network bridge",
+   "BRIDGE",
+   "802.1D bridging"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "suspend",
+  "aliases": [
+   "suspend to RAM",
+   "suspend-to-RAM",
+   "S3 sleep",
+   "SUSPEND"
+  ],
+  "sub_kind": "boot and power",
+  "depth": "deep"
+ },
+ {
+  "name": "memory hotplug",
+  "aliases": [
+   "MEMORY_HOTPLUG",
+   "hot-add memory",
+   "hotplug memory"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "userfaultfd",
+  "aliases": [
+   "userfault",
+   "userfaultfd syscall",
+   "USERFAULTFD"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "memory compaction",
+  "aliases": [
+   "COMPACTION",
+   "compaction",
+   "page compaction"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "zsmalloc",
+  "aliases": [
+   "ZSMALLOC",
+   "zs allocator",
+   "zsmalloc allocator"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "DAMON",
+  "aliases": [
+   "Data Access MONitor",
+   "damon",
+   "data access monitoring"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "core scheduling",
+  "aliases": [
+   "SCHED_CORE",
+   "sched core",
+   "core-scheduling"
+  ],
+  "sub_kind": "scheduling and preemption",
+  "depth": "deep"
+ },
+ {
+  "name": "energy-aware scheduling",
+  "aliases": [
+   "EAS",
+   "ENERGY_MODEL",
+   "energy aware scheduling"
+  ],
+  "sub_kind": "scheduling and preemption",
+  "depth": "deep"
+ },
+ {
+  "name": "eBPF",
+  "aliases": [
+   "BPF",
+   "extended Berkeley Packet Filter",
+   "BPF_SYSCALL",
+   "ebpf"
+  ],
+  "sub_kind": "debugging and tracing",
+  "depth": "deep"
+ },
+ {
+  "name": "dynamic debug",
+  "aliases": [
+   "DYNAMIC_DEBUG",
+   "dynamic debugging",
+   "ddebug"
+  ],
+  "sub_kind": "debugging and tracing",
+  "depth": "deep"
+ },
+ {
+  "name": "PID namespaces",
+  "aliases": [
+   "PID namespace",
+   "PID_NS",
+   "pid ns"
+  ],
+  "sub_kind": "containers",
+  "depth": "deep"
+ },
+ {
+  "name": "checkpoint/restore",
+  "aliases": [
+   "CRIU support",
+   "CHECKPOINT_RESTORE",
+   "checkpoint restore"
+  ],
+  "sub_kind": "containers",
+  "depth": "deep"
+ },
+ {
+  "name": "nftables",
+  "aliases": [
+   "nf_tables",
+   "NF_TABLES",
+   "nft"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "F2FS",
+  "aliases": [
+   "Flash-Friendly File System",
+   "f2fs",
+   "flash friendly filesystem"
+  ],
+  "sub_kind": "filesystems",
+  "depth": "deep"
+ },
+ {
+  "name": "SquashFS",
+  "aliases": [
+   "squashfs",
+   "Squash filesystem",
+   "SQUASHFS"
+  ],
+  "sub_kind": "filesystems",
+  "depth": "deep"
+ },
+ {
+  "name": "CIFS",
+  "aliases": [
+   "SMB",
+   "SMB client",
+   "SMB3",
+   "cifs client"
+  ],
+  "sub_kind": "filesystems",
+  "depth": "deep"
+ },
+ {
+  "name": "Integrity Measurement Architecture",
+  "aliases": [
+   "IMA",
+   "ima",
+   "IMA LSM"
+  ],
+  "sub_kind": "security",
+  "depth": "deep"
+ }
+]

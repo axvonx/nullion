@@ -1,0 +1,61 @@
+{
+ "wiki": [
+  "Category:JavaScript engines",
+  "Category:Browser engines",
+  "Category:JavaScript"
+ ],
+ "repology": [
+  {
+   "repo": "pureos_landing",
+   "category": "javascript"
+  },
+  {
+   "repo": "ubuntu_27_04",
+   "category": "universe/javascript"
+  },
+  {
+   "repo": "pureos_landing",
+   "category": "java"
+  }
+ ],
+ "heads": [
+  "JScript",
+  "JavaScript engine"
+ ],
+ "trees": [
+  "src/win32",
+  "src/openjdk"
+ ],
+ "covers": {
+  "Browser engines": [
+   "Category:Browser engines",
+   "Category:JavaScript engines"
+  ],
+  "Embedded and mobile": [
+   "pureos_landing/javascript",
+   "ubuntu_27_04/universe/javascript",
+   "Category:JavaScript engines"
+  ],
+  "Java and .NET hosts": [
+   "pureos_landing/java",
+   "src/openjdk",
+   "Category:JavaScript engines"
+  ],
+  "Go and Rust implementations": [
+   "Category:JavaScript engines",
+   "Category:JavaScript"
+  ],
+  "Reference and research": [
+   "Category:JavaScript engines",
+   "Category:JavaScript"
+  ],
+  "Legacy Windows": [
+   "src/win32",
+   "Category:JavaScript engines"
+  ]
+ },
+ "context": [
+  "JavaScript",
+  "ECMAScript"
+ ]
+}

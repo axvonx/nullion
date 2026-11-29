@@ -1,0 +1,223 @@
+{
+ "software-metric": [
+  {
+   "name": "Source lines of code",
+   "aliases": [
+    "loc"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Source lines of code (wiki title); loc (rust-code-analysis file name)",
+   "why": "core size metric"
+  },
+  {
+   "name": "Cyclomatic complexity",
+   "aliases": [
+    "cyclomatic"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Cyclomatic complexity (wiki title); cyclomatic (file name)",
+   "why": "McCabe's complexity, widely known"
+  },
+  {
+   "name": "Code coverage",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Code coverage (wiki title)",
+   "why": "testing measure, universally known"
+  },
+  {
+   "name": "Halstead complexity measures",
+   "aliases": [
+    "halstead"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Halstead complexity measures (wiki title); halstead (file name)",
+   "why": "Halstead family, volume included"
+  },
+  {
+   "name": "Cognitive complexity",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cognitive (rust-code-analysis file name)",
+   "why": "SonarSource measure, widely used"
+  },
+  {
+   "name": "Maintainability Index",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mi (rust-code-analysis file name)",
+   "why": "named quality index, common"
+  },
+  {
+   "name": "Function point",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Function point (wiki title)",
+   "why": "classic functional size measure"
+  },
+  {
+   "name": "Efferent coupling",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Efferent coupling (wiki title)",
+   "why": "named coupling metric, specialist use"
+  },
+  {
+   "name": "Use case points",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Use case points (wiki title)",
+   "why": "estimation measure, deep internals"
+  },
+  {
+   "name": "COSMIC functional size measurement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COSMIC functional size measurement (wiki title)",
+   "why": "ISO size measure, specialist"
+  },
+  {
+   "name": "MK II FPA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MK II FPA (wiki title)",
+   "why": "Mark II function point variant"
+  },
+  {
+   "name": "SNAP Points",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SNAP Points (wiki title)",
+   "why": "named non-functional size measure"
+  },
+  {
+   "name": "Weighted Micro Function Points",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Weighted Micro Function Points (wiki title)",
+   "why": "named micro size measure"
+  },
+  {
+   "name": "Simple Function Point method",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Simple Function Point method (wiki title)",
+   "why": "named functional size measure"
+  },
+  {
+   "name": "DSQI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DSQI (wiki title)",
+   "why": "design quality index, deep cut"
+  },
+  {
+   "name": "ABC metric",
+   "aliases": [
+    "abc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ABC Software Metric (wiki title); abc (file name)",
+   "why": "assignments, branches, conditions"
+  },
+  {
+   "name": "Weissman score",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Weissman score (wiki title)",
+   "why": "obscure complexity measure"
+  },
+  {
+   "name": "Domain-to-range ratio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Domain-to-range ratio (wiki title)",
+   "why": "ratio-based measure, deep cut"
+  },
+  {
+   "name": "Essential complexity",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Essential complexity (wiki title)",
+   "why": "McCabe's unstructuredness measure"
+  },
+  {
+   "name": "Linear code sequence and jump",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Linear code sequence and jump (wiki title)",
+   "why": "LCSAJ coverage measure, deep"
+  },
+  {
+   "name": "WMC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "wmc (rust-code-analysis file name)",
+   "why": "Chidamber-Kemerer OO metric"
+  },
+  {
+   "name": "NOM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "nom (rust-code-analysis file name)",
+   "why": "OO method-count metric"
+  },
+  {
+   "name": "NARGS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nargs (rust-code-analysis file name)",
+   "why": "function argument-count metric"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Weissman score",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Weissman score (wiki title)",
+   "why": "obscure-sounding clever pick"
+  },
+  {
+   "name": "Halstead complexity measures",
+   "aliases": [
+    "halstead"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Halstead complexity measures (wiki title); halstead (file name)",
+   "why": "feels obscure, is famous"
+  },
+  {
+   "name": "ABC metric",
+   "aliases": [
+    "abc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ABC Software Metric (wiki title); abc (file name)",
+   "why": "cute acronym pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Linear code sequence and jump",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Linear code sequence and jump (wiki title)",
+   "why": "delightfully obscure coverage measure"
+  },
+  {
+   "name": "Domain-to-range ratio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Domain-to-range ratio (wiki title)",
+   "why": "rarely heard, plainly named"
+  },
+  {
+   "name": "SNAP Points",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SNAP Points (wiki title)",
+   "why": "strange named size measure"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+[
+ {
+  "name": "PatternFly",
+  "a": {
+   "name": "PatternFly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "angular-patternfly (cdnjs dir name)",
+   "why": "Red Hat design system; the source line is an Angular wrapper, so this rests on the design system's name"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Boosted",
+  "a": {
+   "name": "Boosted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boosted (cdnjs dir name)",
+   "why": "Bootstrap-based kit"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Repaintless.css",
+  "a": null,
+  "b": {
+   "name": "Repaintless.css",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repaintless.css",
+   "why": "named animation stylesheet kit"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Backpack.css",
+  "a": null,
+  "b": {
+   "name": "Backpack.css",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "backpack.css",
+   "why": "named small stylesheet kit"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Absurd",
+  "a": null,
+  "b": {
+   "name": "Absurd",
+   "aliases": [
+    "Absurd Framework"
+   ],
+   "judge": "heisenbug",
+   "evidence": "absurd",
+   "why": "named CSS framework, deep cut"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cascade-framework",
+  "a": null,
+  "b": {
+   "name": "cascade-framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cascade-framework",
+   "why": "named framework, deep internals"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Phonon",
+  "a": null,
+  "b": {
+   "name": "Phonon",
+   "aliases": [
+    "PhononJs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PhononJs",
+   "why": "named mobile UI toolkit"
+  },
+  "batch": "batch-00.txt"
+ }
+]

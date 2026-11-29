@@ -16,3 +16,6 @@
 [15:19:11] done
 
 
+--- gemini via claude:claude-haiku-5-5 call, 14s, exit 0, prompt 15024 chars, stdout 1050 chars
+{"files": {"scripts/bank/runs/code-smell/plan.draft.json": {"heads": ["code smell", "test smell", "database smell", "SQL smell", "CSS smell", "anti-pattern", "antipattern"], "trees": ["kernel", "src/linux", "src/llvm", "src/cpython", "src/rust", "src/openjdk", "src/postgres", "src/redis", "src/folly", "src/abseil", "src/xnu"], "wiki": ["Category:Dispensers", "Category:Couplers"], "covers": {"Bloaters": ["kernel", "src/linux", "src/llvm", "src/cpython", "src/rust"], "Object-orientation abusers": ["src/openjdk", "src/cpython", "src/llvm", "src/folly"], "Change preventers": ["kernel", "src/llvm", "src/rust", "src/abseil"], "Dispensables": ["kernel", "src/cpython", "src/llvm", "src/postgres", "Category:Dispensers"], "Couplers": ["src/folly", "src/abseil", "src/rust", "src/openjdk", "Category:Couplers"], "Folk and anti-pattern smells": ["kernel", "src/xnu", "src/postgres", "src/redis", "src/cpython", "src/openjdk"], "Domain smells that experts name": ["src/postgres", "src/redis", "src/rust", "src/cpython"]}, "context": ["smell", "code"]}}}
+stderr: usage: 7550 in, 2625 out

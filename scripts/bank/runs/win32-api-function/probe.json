@@ -1,0 +1,410 @@
+[
+ {
+  "name": "CreateFile",
+  "aliases": [
+   "CreateFileW",
+   "CreateFileA"
+  ],
+  "sub_kind": "files and I/O",
+  "depth": "common"
+ },
+ {
+  "name": "ReadFile",
+  "aliases": [],
+  "sub_kind": "files and I/O",
+  "depth": "common"
+ },
+ {
+  "name": "WriteFile",
+  "aliases": [],
+  "sub_kind": "files and I/O",
+  "depth": "common"
+ },
+ {
+  "name": "CloseHandle",
+  "aliases": [],
+  "sub_kind": "files and I/O",
+  "depth": "common"
+ },
+ {
+  "name": "MessageBox",
+  "aliases": [
+   "MessageBoxW",
+   "MessageBoxA"
+  ],
+  "sub_kind": "windows and drawing",
+  "depth": "common"
+ },
+ {
+  "name": "GetLastError",
+  "aliases": [],
+  "sub_kind": "processes and threads",
+  "depth": "common"
+ },
+ {
+  "name": "CreateProcess",
+  "aliases": [
+   "CreateProcessW",
+   "CreateProcessA"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "common"
+ },
+ {
+  "name": "CreateThread",
+  "aliases": [],
+  "sub_kind": "processes and threads",
+  "depth": "common"
+ },
+ {
+  "name": "VirtualAlloc",
+  "aliases": [],
+  "sub_kind": "memory",
+  "depth": "common"
+ },
+ {
+  "name": "WaitForSingleObject",
+  "aliases": [],
+  "sub_kind": "synchronization",
+  "depth": "common"
+ },
+ {
+  "name": "RegOpenKeyEx",
+  "aliases": [
+   "RegOpenKeyExW",
+   "RegOpenKeyExA"
+  ],
+  "sub_kind": "registry",
+  "depth": "common"
+ },
+ {
+  "name": "WSAStartup",
+  "aliases": [],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "CoCreateInstance",
+  "aliases": [],
+  "sub_kind": "COM and shell",
+  "depth": "common"
+ },
+ {
+  "name": "ShellExecute",
+  "aliases": [
+   "ShellExecuteW",
+   "ShellExecuteA"
+  ],
+  "sub_kind": "COM and shell",
+  "depth": "common"
+ },
+ {
+  "name": "GetProcAddress",
+  "aliases": [],
+  "sub_kind": "processes and threads",
+  "depth": "common"
+ },
+ {
+  "name": "HeapAlloc",
+  "aliases": [],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "HeapCreate",
+  "aliases": [],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "GlobalLock",
+  "aliases": [],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "MapViewOfFile",
+  "aliases": [],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenProcess",
+  "aliases": [],
+  "sub_kind": "processes and threads",
+  "depth": "mid"
+ },
+ {
+  "name": "CreateToolhelp32Snapshot",
+  "aliases": [],
+  "sub_kind": "processes and threads",
+  "depth": "mid"
+ },
+ {
+  "name": "EnterCriticalSection",
+  "aliases": [],
+  "sub_kind": "synchronization",
+  "depth": "mid"
+ },
+ {
+  "name": "InterlockedCompareExchange",
+  "aliases": [],
+  "sub_kind": "synchronization",
+  "depth": "mid"
+ },
+ {
+  "name": "CreateEvent",
+  "aliases": [
+   "CreateEventW",
+   "CreateEventA"
+  ],
+  "sub_kind": "synchronization",
+  "depth": "mid"
+ },
+ {
+  "name": "CreateWindowEx",
+  "aliases": [
+   "CreateWindowExW",
+   "CreateWindowExA"
+  ],
+  "sub_kind": "windows and drawing",
+  "depth": "mid"
+ },
+ {
+  "name": "BitBlt",
+  "aliases": [],
+  "sub_kind": "windows and drawing",
+  "depth": "mid"
+ },
+ {
+  "name": "TextOut",
+  "aliases": [
+   "TextOutW",
+   "TextOutA"
+  ],
+  "sub_kind": "windows and drawing",
+  "depth": "mid"
+ },
+ {
+  "name": "FindFirstFile",
+  "aliases": [
+   "FindFirstFileW",
+   "FindFirstFileA"
+  ],
+  "sub_kind": "files and I/O",
+  "depth": "mid"
+ },
+ {
+  "name": "DeviceIoControl",
+  "aliases": [],
+  "sub_kind": "files and I/O",
+  "depth": "mid"
+ },
+ {
+  "name": "RegSetValueEx",
+  "aliases": [
+   "RegSetValueExW",
+   "RegSetValueExA"
+  ],
+  "sub_kind": "registry",
+  "depth": "mid"
+ },
+ {
+  "name": "connect",
+  "aliases": [],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "getaddrinfo",
+  "aliases": [],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenProcessToken",
+  "aliases": [],
+  "sub_kind": "security",
+  "depth": "mid"
+ },
+ {
+  "name": "AccessCheck",
+  "aliases": [],
+  "sub_kind": "security",
+  "depth": "mid"
+ },
+ {
+  "name": "SHGetKnownFolderPath",
+  "aliases": [],
+  "sub_kind": "COM and shell",
+  "depth": "mid"
+ },
+ {
+  "name": "VirtualAllocEx",
+  "aliases": [],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "GetLargePageMinimum",
+  "aliases": [],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "ReadProcessMemory",
+  "aliases": [],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "SetThreadStackGuarantee",
+  "aliases": [],
+  "sub_kind": "processes and threads",
+  "depth": "deep"
+ },
+ {
+  "name": "CreateRemoteThread",
+  "aliases": [],
+  "sub_kind": "processes and threads",
+  "depth": "deep"
+ },
+ {
+  "name": "QueueUserAPC",
+  "aliases": [],
+  "sub_kind": "processes and threads",
+  "depth": "deep"
+ },
+ {
+  "name": "WaitOnAddress",
+  "aliases": [],
+  "sub_kind": "synchronization",
+  "depth": "deep"
+ },
+ {
+  "name": "SignalObjectAndWait",
+  "aliases": [],
+  "sub_kind": "synchronization",
+  "depth": "deep"
+ },
+ {
+  "name": "RegDisablePredefinedCache",
+  "aliases": [],
+  "sub_kind": "registry",
+  "depth": "deep"
+ },
+ {
+  "name": "WSAWaitForMultipleEvents",
+  "aliases": [],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "WSASocket",
+  "aliases": [
+   "WSASocketW",
+   "WSASocketA"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "LogonUser",
+  "aliases": [
+   "LogonUserW",
+   "LogonUserA"
+  ],
+  "sub_kind": "security",
+  "depth": "deep"
+ },
+ {
+  "name": "DeleteBoundaryDescriptor",
+  "aliases": [],
+  "sub_kind": "security",
+  "depth": "deep"
+ },
+ {
+  "name": "CryptAcquireContext",
+  "aliases": [
+   "CryptAcquireContextW",
+   "CryptAcquireContextA"
+  ],
+  "sub_kind": "security",
+  "depth": "deep"
+ },
+ {
+  "name": "CoInitializeEx",
+  "aliases": [],
+  "sub_kind": "COM and shell",
+  "depth": "deep"
+ },
+ {
+  "name": "CoTaskMemFree",
+  "aliases": [],
+  "sub_kind": "COM and shell",
+  "depth": "deep"
+ },
+ {
+  "name": "ShellExecuteEx",
+  "aliases": [
+   "ShellExecuteExW",
+   "ShellExecuteExA"
+  ],
+  "sub_kind": "COM and shell",
+  "depth": "deep"
+ },
+ {
+  "name": "ZwClose",
+  "aliases": [],
+  "sub_kind": "kernel-mode",
+  "depth": "deep"
+ },
+ {
+  "name": "ZwCreateFile",
+  "aliases": [],
+  "sub_kind": "kernel-mode",
+  "depth": "deep"
+ },
+ {
+  "name": "ExAllocatePool2",
+  "aliases": [],
+  "sub_kind": "kernel-mode",
+  "depth": "deep"
+ },
+ {
+  "name": "IoCreateDevice",
+  "aliases": [],
+  "sub_kind": "kernel-mode",
+  "depth": "deep"
+ },
+ {
+  "name": "KeWaitForSingleObject",
+  "aliases": [],
+  "sub_kind": "kernel-mode",
+  "depth": "deep"
+ },
+ {
+  "name": "GetOverlappedResult",
+  "aliases": [],
+  "sub_kind": "files and I/O",
+  "depth": "deep"
+ },
+ {
+  "name": "SetWindowsHookEx",
+  "aliases": [
+   "SetWindowsHookExW",
+   "SetWindowsHookExA"
+  ],
+  "sub_kind": "windows and drawing",
+  "depth": "deep"
+ },
+ {
+  "name": "RegisterClassEx",
+  "aliases": [
+   "RegisterClassExW",
+   "RegisterClassExA"
+  ],
+  "sub_kind": "windows and drawing",
+  "depth": "deep"
+ }
+]

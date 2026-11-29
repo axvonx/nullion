@@ -1,0 +1,27 @@
+{
+  "git-hosting-service": [
+    {"name": "GitHub", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Git repository hosting websites (article titles): GitHub", "why": "the best-known hosted forge"},
+    {"name": "GitLab", "aliases": ["GitLab Inc."], "judge": "off-by-one", "evidence": "Wikipedia Category:Git repository hosting websites (article titles): GitLab; Category:Git (software): GitLab Inc.", "why": "the best-known self-hostable forge and its company"},
+    {"name": "Bitbucket", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Git repository hosting websites (article titles): Bitbucket", "why": "a widely used hosted forge from Atlassian"},
+    {"name": "Codeberg", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Git repository hosting websites (article titles): Codeberg", "why": "a community-run hosted forge"},
+    {"name": "Forgejo", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Git (software) (article titles): Forgejo", "why": "a self-hosted forge fork of Gitea"},
+    {"name": "Gitea", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Git (software) (article titles): Gitea", "why": "a lightweight self-hosted git forge"},
+    {"name": "SourceForge", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Git repository hosting websites (article titles): SourceForge", "why": "an early large open source hosting site that also served git"},
+    {"name": "Gitee", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Git repository hosting websites (article titles): Gitee", "why": "a large hosted forge in China"},
+    {"name": "Gitorious", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Git repository hosting websites (article titles): Gitorious", "why": "a historical git-only forge, now defunct"},
+    {"name": "Launchpad", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Git repository hosting websites (article titles): Launchpad (website)", "why": "Canonical's hosting platform, mainly known for Bazaar"},
+    {"name": "Tuleap", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Git repository hosting websites (article titles): Tuleap", "why": "a self-hosted open source ALM and git forge"},
+    {"name": "Apache Allura", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Git repository hosting websites (article titles): Apache Allura", "why": "the Apache project behind SourceForge's successor platform"},
+    {"name": "GForge", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Git repository hosting websites (article titles): GForge", "why": "a self-hosted forge also used for CVS and Subversion"}
+  ],
+  "womm_candidates": [
+    {"name": "Gitorious", "why": "the git-only forge people pick to sound like they run their own infrastructure"},
+    {"name": "Tuleap", "why": "a forge few have heard of but everyone reaches for when asked for something obscure"},
+    {"name": "Gitee", "why": "a big-name Chinese forge that sounds like an insider pick"}
+  ],
+  "bitflip_candidates": [
+    {"name": "GForge", "why": "a SourceForge-derived forge that once hosted CVS, Subversion and git side by side"},
+    {"name": "Apache Allura", "why": "the platform behind SourceForge's later rewrite, rarely named"},
+    {"name": "Tuleap", "why": "a French-built forge that rarely comes up in conversation"}
+  ]
+}

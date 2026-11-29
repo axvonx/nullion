@@ -2,11 +2,75 @@
 id: floating-point-format · domain: hardware-security-history · status: draft
 > a named binary or decimal floating-point number format, standard or vendor-specific.
 
-## Inbox
-- binary32 (suggested: off-by-one)
-- binary64 (suggested: off-by-one)
-- bfloat16 (suggested: off-by-one)
-- posit (suggested: heisenbug)
-- TF32 (suggested: heisenbug)
-- DLFloat (suggested: heisenbug)
-- VAX F_floating (suggested: heisenbug)
+## Off-by-one
+- binary64 | Double-precision floating-point format | double | double precision | IEEE 754 double | IEEE double | fp64 (auto)
+
+## Works on my machine
+- x87 extended | X87
+- IBM HFP | IBM hexadecimal floating-point | Hexadecimal floating point
+- posit
+
+## Null pointer exception
+- binary32 | Single-precision floating-point format | single | single precision | IEEE 754 single | IEEE single | fp32 (auto)
+- binary16 | Half-precision floating-point format | half | half precision | IEEE half | IEEE 754 half | fp16 (auto)
+
+## Memory leak
+- bfloat16 | Bfloat16 floating-point format | bf16 | brain float | brain floating point | brain float16 (auto)
+
+## Race condition
+- binary128 | Quadruple-precision floating-point format (auto)
+
+## Heisenbug
+- Microsoft Binary Format | MBF (auto)
+- MXFP6 (auto)
+- MXFP8 (auto)
+- Type III unum (auto)
+- R11G11B10F (auto)
+- Radiance RGBE (auto)
+- NVIDIA fp16 | NVIDIA fp16 (CUDA headers) (auto)
+- ARM alternative half-precision (auto)
+- IBM Decimal Floating Point (auto)
+- PDP-11 floating point (auto)
+- UNIVAC 1100 floating point (auto)
+- Motorola 68881 extended precision (auto)
+- VAX H_floating (auto)
+- Zilog Z80 BCD-float (auto)
+- Unum type I (auto)
+- Unum type II (auto)
+- PowerPC double-double (auto)
+- Turbo Pascal Real48 (auto)
+- FP24 (ATI R300) (auto)
+- MIL-STD-1750A floating point (auto)
+- CDC 6600 60-bit floating point (auto)
+- Apple SANE extended (auto)
+- PDP-10 floating point (auto)
+- IBM 7094 floating point (auto)
+- UNIVAC 1108 floating point (auto)
+- Burroughs B6700 floating point (auto)
+- decimal128 | Decimal128 floating-point format | IEEE decimal128 | IEEE 754 decimal128 | dec128 (auto)
+- TF32 | TensorFloat-32 (auto)
+- decimal32 | Decimal32 floating-point format (auto)
+- decimal64 | Decimal64 floating-point format (auto)
+- VAX F_floating (auto)
+- posit32 (auto)
+- posit16 (auto)
+- binary256 | Octuple-precision floating-point format (auto)
+- unum | Unum (number format) (auto)
+- FP8 E4M3 (auto)
+- FP8 E5M2 (auto)
+- Cray floating point (auto)
+- MXFP4 (auto)
+- double-double (auto)
+- Intel 8087 80-bit extended (auto)
+- VAX G_floating (auto)
+- VAX D_floating (auto)
+- Burroughs B5000 format (auto)
+- posit8 (auto)
+- posit64 (auto)
+- NVFP4 (auto)
+- IBM HFP extended (auto)
+- double-single (auto)
+- quad-double (auto)
+
+## Bit Flip
+- DLFloat

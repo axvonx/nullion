@@ -1,0 +1,102 @@
+{
+ "Erubis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Ruby ERB-compatible eRuby engine; obscure, so heisenbug fits."
+ },
+ "Jinjava": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Java port of Jinja; niche JVM engine, leak tier fits."
+ },
+ "Go templates": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Language name for Go's text/template and html/template, explicitly accepted; widely known via Hugo and Helm, so npe fits."
+ },
+ "Mako": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Python embedded-code engine; leak tier matches scope examples."
+ },
+ "Squirrelly": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real JavaScript template engine; specialist-level, race fits."
+ },
+ "Cheetah": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real historical Python engine named in docs; race matches scope examples. CheetahTemplate is an alias, not a new entry."
+ },
+ "Open Power Template": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Java template engine (OPT); deep-niche, heisenbug fits."
+ },
+ "Nunjucks": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real JavaScript Jinja-style engine; race matches scope examples."
+ },
+ "Chameleon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Python engine from the Chameleon/Zope ecosystem; specialist-level, race fits."
+ },
+ "Grantlee": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real C++/Qt template engine modelled on Django templates; specialist-only, heisenbug fits."
+ },
+ "marko": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real JavaScript template engine (Marko); specialist-level, race fits."
+ },
+ "Pug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real indentation-based engine formerly Jade; leak matches scope examples."
+ },
+ "Plates": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real PHP native template engine; specialist-level, race fits."
+ },
+ "Jinja": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Python engine; the best-known in the category, off-by-one matches scope examples."
+ },
+ "Blade": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Laravel template language with its own name and grammar; race matches scope examples."
+ },
+ "Pebble": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Java template engine (PebbleTemplates); niche, heisenbug fits."
+ },
+ "Tera": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Rust template engine; leak matches scope examples."
+ },
+ "Askama": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Rust compiled template engine; heisenbug matches scope examples."
+ },
+ "ERuby": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Ruby ERB-family engine (eRuby); deep-niche, heisenbug fits. ERB and Embedded Ruby are aliases."
+ },
+ "Inja": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real C++ template engine; deep-niche, heisenbug matches scope examples."
+ }
+}

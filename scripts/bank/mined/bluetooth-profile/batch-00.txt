@@ -1,0 +1,209 @@
+## source: bluez/bluez/profiles/audio (file names)
+a2dp
+a2dp-codecs
+asha
+avctp
+avdtp
+avrcp
+avrcp-parse
+avrcp-player
+bap
+bass
+ccp
+control
+csip
+gmap
+hfp-hf
+mcp
+media
+micp
+player
+sink
+source
+telephony
+tmap
+transport
+vcp
+## source: Wikipedia Category:Bluetooth (article titles)
+Advanced Audio Coding
+Asynchronous connection-oriented logical transport
+Auracast
+Beats Pill
+BitChat
+BlueSoleil
+BlueTrace
+Bluebugging
+Bluejacking
+Bluesnarfing
+Bluetooth
+Bluetooth Low Energy
+Bluetooth Low Energy beacon
+Bluetooth Low Energy denial of service attacks
+Bluetooth Special Interest Group
+Bluetooth advertising
+Bluetooth mesh networking
+Bluetooth stack
+CSR plc
+Cabir (computer worm)
+Creative Wireless Speakers
+Digital contact tracing
+DirtyTooth
+E0 (cipher)
+Facebook Bluetooth Beacon
+Fast Pair
+Frontline Test Equipment
+IBeacon
+Java APIs for Bluetooth
+LC3 (codec)
+LDAC (codec)
+LHDC (codec)
+Makita AWS
+Martian Watches
+Nearby Share
+Nokia Sensor
+OBject EXchange
+Open Interface North America
+Personal area network
+Piconet
+Plantronics
+Proximity marketing
+Quick Share
+SBC (codec)
+Samsung Galaxy Buds
+Samsung Galaxy Buds 2
+Samsung Galaxy Buds 3
+Samsung Galaxy Buds Live
+Samsung Galaxy Buds series
+Scatternet
+SoundSticks
+Soundhawk
+Stonestreet One
+TCN Protocol
+Toothing
+Typeeto
+UE Boom
+UE Boom 2
+UE ROLL
+Ultimate Ears
+Zeppelin (iPod speaker system)
+## source: Wikipedia Category:Bluetooth software (article titles)
+BitChat
+BlueSoleil
+BlueTrace
+Bluetooth stack
+Cabir (computer worm)
+Digital contact tracing
+Java APIs for Bluetooth
+Nokia Sensor
+Soundhawk
+Stonestreet One
+TCN Protocol
+Typeeto
+## source: kernel (head nouns: Profile)
+     8  platform profile
+     7  entry profile
+     7  maintainer entry profile
+     6  supported profile
+     5  u64 profile
+     5  btrfs_get_alloc_profile
+     5  blk_crypto_profile
+     5  performance profile
+     5  platform_profile
+     5  selected profile
+     4  ieee80211_mle_per_sta_profile
+     4  target profile
+     4  perf profile
+     4  crypto_profile
+     3  per-sta profile
+     3  sta profile
+     3  ETHTOOL_A_COALESCE_TX_PROFILE
+     3  ETHTOOL_A_COALESCE_RX_PROFILE
+     3  set profile
+     3  non-transmitted profile
+     3  rc profile
+     3  extended profile
+     3  ABS_PROFILE
+     3  management profile
+     3  power management profile
+     3  integrity profile
+     3  raid profile
+     3  btrfs_system_alloc_profile
+     3  data profile
+     3  different profile
+     3  TP_FLAG_PROFILE
+     3  kprobe_profile
+     3  uprobe_profile
+     3  thermal profile
+     3  low profile
+     3  current profile
+     3  baseProfile
+     3  GCOV_PROFILE
+     3  OProfile
+     2  IFLA_PORT_PROFILE
+     2  valid bss profile
+     2  nontransmitted bssid profile
+     2  bssid profile
+     2  bss profile
+     2  cfg80211_merge_profile
+     2  multi-bssid profile
+     2  BSS_SOURCE_STA_PROFILE
+     2  fragment sta profile
+     2  dim profile
+     2  station profile
+     2  security profile
+     2  rc_profile
+     2  v4l2_mpeg_video_mpeg2_profile
+     2  v4l2_mpeg_video_mpeg4_profile
+     2  v4l2_mpeg_video_vp9_profile
+     2  V4L2_CID_MPEG_VIDEO_VP8_PROFILE
+     2  V4L2_CID_MPEG_VIDEO_H264_PROFILE
+     2  v4l2_mpeg_video_hevc_profile
+     2  V4L2_CID_MPEG_VIDEO_HEVC_PROFILE
+     2  V4L2_CID_MPEG_VIDEO_VP9_PROFILE
+     2  seq_profile
+     2  v4l2_mpeg_video_vp8_profile
+     2  vp9 profile
+     2  v4l2_mpeg_video_h264_profile
+     2  tv profile
+     2  digital tv profile
+     2  ABS_SND_PROFILE
+     2  efficiency profile
+     2  group profile
+     2  metadata profile
+     2  btrfs_data_alloc_profile
+     2  block group profile
+     2  btrfs_metadata_alloc_profile
+     2  simple profile
+     2  const u64 profile
+     2  raid6 profile
+     2  dup profile
+     2  reduced profile
+     2  available profile
+     2  handle profile
+     2  create_proc_profile
+     2  crypto profile
+     2  subsystem profile
+     2  architecture profile
+     2  armv8-a architecture profile
+     2  ek credential profile
+     2  credential profile
+     2  storage profile
+     2  tpm profile
+     2  platform tpm profile
+     2  power profile
+     2  another profile
+     2  fan profile
+     2  multi-value profile
+     2  active profile
+     2  high profile
+     2  used profile
+     2  internal profile
+     2  mode profile
+     2  autofdo profile
+     2  CLANG_AUTOFDO_PROFILE
+     2  spe profile
+     2  collect spe profile
+     2  audio profile
+## source: src/linux (head nouns: Profile)
+     2  rc_profile
+     2  rc profile

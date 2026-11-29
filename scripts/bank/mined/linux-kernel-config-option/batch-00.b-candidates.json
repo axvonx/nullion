@@ -1,0 +1,964 @@
+{
+ "linux-kernel-config-option": [
+  {
+   "name": "ext4",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "fs dir ext4; 'ext4 filesystem' phrase (17)",
+   "why": "mainstream filesystem driver family"
+  },
+  {
+   "name": "swap",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "mm file swap",
+   "why": "core memory feature"
+  },
+  {
+   "name": "cgroups",
+   "aliases": [
+    "Control groups"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Linux kernel: Cgroups",
+   "why": "container resource control"
+  },
+  {
+   "name": "IPv6",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "net dir ipv6",
+   "why": "networking feature everyone knows"
+  },
+  {
+   "name": "IPv4",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "net dir ipv4",
+   "why": "networking feature everyone knows"
+  },
+  {
+   "name": "Loadable kernel module",
+   "aliases": [
+    "modules"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Linux kernel: Loadable kernel module",
+   "why": "module support feature"
+  },
+  {
+   "name": "Initial ramdisk",
+   "aliases": [
+    "initramfs"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Linux kernel: Initial ramdisk",
+   "why": "boot feature many know"
+  },
+  {
+   "name": "Btrfs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fs dir btrfs; Wikipedia Linux kernel: Btrfs",
+   "why": "well-known filesystem driver"
+  },
+  {
+   "name": "seccomp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Linux kernel: Seccomp",
+   "why": "syscall filtering feature"
+  },
+  {
+   "name": "SELinux",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "security dir selinux; Wikipedia: SELinux",
+   "why": "security framework many know"
+  },
+  {
+   "name": "AppArmor",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "security dir apparmor; Wikipedia: AppArmor",
+   "why": "security framework many know"
+  },
+  {
+   "name": "zswap",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mm file zswap; Wikipedia: Zswap",
+   "why": "compressed swap cache"
+  },
+  {
+   "name": "Kexec",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Linux kernel: Kexec",
+   "why": "boot-into-new-kernel feature"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "net dir bluetooth; 'bluetooth subsystem' phrase",
+   "why": "networking stack many know"
+  },
+  {
+   "name": "Linux namespaces",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Linux kernel: Linux namespaces",
+   "why": "container isolation feature"
+  },
+  {
+   "name": "KVM",
+   "aliases": [
+    "Kernel-based Virtual Machine"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Linux kernel: Kernel-based Virtual Machine",
+   "why": "hypervisor feature many know"
+  },
+  {
+   "name": "NFS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fs dir nfs; 'nfs filesystem' phrase (10)",
+   "why": "network filesystem client family"
+  },
+  {
+   "name": "FUSE",
+   "aliases": [
+    "Filesystem in Userspace"
+   ],
+   "judge": "npe",
+   "evidence": "fs dir fuse; Wikipedia: Filesystem in Userspace",
+   "why": "userspace filesystem framework"
+  },
+  {
+   "name": "FAT",
+   "aliases": [
+    "File Allocation Table",
+    "vfat",
+    "msdos"
+   ],
+   "judge": "npe",
+   "evidence": "fs dir fat; Wikipedia: File Allocation Table",
+   "why": "FAT filesystem family"
+  },
+  {
+   "name": "ISO 9660",
+   "aliases": [
+    "isofs",
+    "iso9660"
+   ],
+   "judge": "npe",
+   "evidence": "fs dir isofs; 'iso9660 filesystem' phrase",
+   "why": "optical disc filesystem"
+  },
+  {
+   "name": "Ext3",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Linux kernel: Ext3",
+   "why": "older journaling ext filesystem"
+  },
+  {
+   "name": "kexec",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Linux kernel: Kexec",
+   "why": "duplicate guard (removed)"
+  },
+  {
+   "name": "zram",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Linux kernel: Zram",
+   "why": "compressed RAM block device"
+  },
+  {
+   "name": "Kernel same-page merging",
+   "aliases": [
+    "KSM",
+    "ksm"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Linux kernel: Kernel same-page merging; mm file ksm",
+   "why": "memory dedup feature"
+  },
+  {
+   "name": "Landlock",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "security dir landlock",
+   "why": "unprivileged sandboxing LSM"
+  },
+  {
+   "name": "Swsusp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Linux kernel: Swsusp",
+   "why": "software suspend, hibernation's old name"
+  },
+  {
+   "name": "XFS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fs dir xfs; Wikipedia Linux kernel: XFS",
+   "why": "enterprise filesystem family"
+  },
+  {
+   "name": "Ext2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Linux kernel: Ext2",
+   "why": "classic non-journaling ext filesystem"
+  },
+  {
+   "name": "SquashFS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fs dir squashfs; 'squashfs filesystem' phrase",
+   "why": "compressed read-only filesystem"
+  },
+  {
+   "name": "NTFS",
+   "aliases": [
+    "ntfs3"
+   ],
+   "judge": "leak",
+   "evidence": "fs dir ntfs3; Wikipedia Linux kernel: NTFS",
+   "why": "Windows filesystem driver family"
+  },
+  {
+   "name": "exFAT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fs dir exfat; Wikipedia Linux kernel: ExFAT",
+   "why": "flash-media FAT successor"
+  },
+  {
+   "name": "CIFS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'cifs filesystem' phrase (5)",
+   "why": "old SMB client name"
+  },
+  {
+   "name": "Ceph",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "net and fs dir ceph",
+   "why": "distributed storage client family"
+  },
+  {
+   "name": "Procfs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Linux kernel: Procfs",
+   "why": "/proc filesystem feature"
+  },
+  {
+   "name": "Sysfs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Linux kernel: Sysfs",
+   "why": "/sys filesystem feature"
+  },
+  {
+   "name": "Transparent huge pages",
+   "aliases": [
+    "THP"
+   ],
+   "judge": "leak",
+   "evidence": "mm file huge_memory",
+   "why": "automatic huge page feature"
+  },
+  {
+   "name": "Magic SysRq key",
+   "aliases": [
+    "SysRq"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Linux kernel: Magic SysRq key",
+   "why": "emergency keyboard feature"
+  },
+  {
+   "name": "Completely fair queueing",
+   "aliases": [
+    "CFQ"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Linux kernel: Completely fair queueing",
+   "why": "old I/O scheduler, removed"
+  },
+  {
+   "name": "TUN/TAP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Linux kernel: TUN/TAP",
+   "why": "virtual network device feature"
+  },
+  {
+   "name": "MPLS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "net dir mpls",
+   "why": "label switching protocol feature"
+  },
+  {
+   "name": "SCTP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "net dir sctp",
+   "why": "transport protocol feature"
+  },
+  {
+   "name": "Bridging",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "net dir bridge",
+   "why": "software ethernet bridge feature"
+  },
+  {
+   "name": "Epoll",
+   "aliases": [
+    "epoll"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Linux kernel features: Epoll",
+   "why": "event polling interface"
+  },
+  {
+   "name": "Inotify",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Linux kernel features: Inotify",
+   "why": "file change notification feature"
+  },
+  {
+   "name": "Netfilter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Netfilter",
+   "why": "packet filtering framework"
+  },
+  {
+   "name": "nftables",
+   "aliases": [
+    "Nftables"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Nftables",
+   "why": "netfilter successor"
+  },
+  {
+   "name": "OverlayFS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fs dir overlayfs; Wikipedia: OverlayFS",
+   "why": "union filesystem driver"
+  },
+  {
+   "name": "PREEMPT RT",
+   "aliases": [
+    "PREEMPT_RT"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: PREEMPT RT",
+   "why": "real-time preemption patchset feature"
+  },
+  {
+   "name": "Ftrace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Ftrace",
+   "why": "kernel tracing framework"
+  },
+  {
+   "name": "dm-crypt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel features: Dm-crypt",
+   "why": "device mapper encryption target"
+  },
+  {
+   "name": "Device mapper",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel features: Device mapper",
+   "why": "block layer mapping framework"
+  },
+  {
+   "name": "Bcache",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Bcache",
+   "why": "block device cache feature"
+  },
+  {
+   "name": "ReiserFS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: ReiserFS",
+   "why": "removed journaling filesystem, famous"
+  },
+  {
+   "name": "Bcachefs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Bcachefs",
+   "why": "removed copy-on-write filesystem"
+  },
+  {
+   "name": "NILFS2",
+   "aliases": [
+    "NILFS"
+   ],
+   "judge": "race",
+   "evidence": "fs dir nilfs2; Wikipedia: NILFS",
+   "why": "log-structured filesystem"
+  },
+  {
+   "name": "MINIX file system",
+   "aliases": [
+    "minix"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: MINIX file system",
+   "why": "old teaching OS filesystem"
+  },
+  {
+   "name": "JFS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: JFS (file system)",
+   "why": "IBM journaling filesystem"
+  },
+  {
+   "name": "F2FS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fs dir f2fs",
+   "why": "flash-friendly filesystem"
+  },
+  {
+   "name": "EROFS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: EROFS",
+   "why": "read-only compressed filesystem"
+  },
+  {
+   "name": "AFS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fs dir afs; 'afs filesystem' phrase (7)",
+   "why": "distributed filesystem client"
+  },
+  {
+   "name": "Linux kernel crypto API",
+   "aliases": [
+    "crypto"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Linux kernel crypto API",
+   "why": "kernel cryptography framework"
+  },
+  {
+   "name": "Direct Rendering Manager",
+   "aliases": [
+    "DRM"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Direct Rendering Manager",
+   "why": "GPU driver framework"
+  },
+  {
+   "name": "Video4Linux",
+   "aliases": [
+    "V4L"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Video4Linux",
+   "why": "video capture subsystem"
+  },
+  {
+   "name": "ALSA",
+   "aliases": [
+    "Advanced Linux Sound Architecture"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Linux kernel: Advanced Linux Sound Architecture",
+   "why": "sound subsystem many know"
+  },
+  {
+   "name": "Netlink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Netlink",
+   "why": "kernel-userspace socket family"
+  },
+  {
+   "name": "Io uring",
+   "aliases": [
+    "io_uring"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Io uring",
+   "why": "async I/O interface"
+  },
+  {
+   "name": "Futex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Futex",
+   "why": "fast userspace locking primitive"
+  },
+  {
+   "name": "XDP",
+   "aliases": [
+    "Express Data Path"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel features: Express Data Path",
+   "why": "eBPF packet fast path"
+  },
+  {
+   "name": "Kernel page-table isolation",
+   "aliases": [
+    "KPTI"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Kernel page-table isolation",
+   "why": "Meltdown mitigation feature"
+  },
+  {
+   "name": "Kdump",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Kdump (Linux)",
+   "why": "crash dump kernel feature"
+  },
+  {
+   "name": "Lguest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Lguest",
+   "why": "removed paravirt hypervisor"
+  },
+  {
+   "name": "Anticipatory scheduling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Anticipatory scheduling",
+   "why": "removed I/O scheduler"
+  },
+  {
+   "name": "Binfmt misc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Binfmt misc",
+   "why": "arbitrary binary format handler"
+  },
+  {
+   "name": "Network scheduler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Network scheduler",
+   "why": "traffic control feature"
+  },
+  {
+   "name": "Transcendent memory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Transcendent memory",
+   "why": "tmem cache-backed memory feature"
+  },
+  {
+   "name": "Tomoyo Linux",
+   "aliases": [
+    "TOMOYO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Tomoyo Linux",
+   "why": "path-based security module"
+  },
+  {
+   "name": "Smack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel features: Smack (software)",
+   "why": "simplified access-control LSM"
+  },
+  {
+   "name": "Yama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "security dir yama",
+   "why": "ptrace restriction LSM"
+  },
+  {
+   "name": "Lockdown",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "security dir lockdown",
+   "why": "kernel lockdown LSM"
+  },
+  {
+   "name": "LoadPin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "security dir loadpin",
+   "why": "module load restriction LSM"
+  },
+  {
+   "name": "SafeSetID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "security dir safesetid",
+   "why": "restricted setuid LSM"
+  },
+  {
+   "name": "IPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "security dir ipe",
+   "why": "integrity policy enforcement LSM"
+  },
+  {
+   "name": "KASAN",
+   "aliases": [
+    "Kernel address sanitizer",
+    "KernelAddressSanitizer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "'kernel address sanitizer' phrase (5)",
+   "why": "memory error detector"
+  },
+  {
+   "name": "UBSAN",
+   "aliases": [
+    "UndefinedBehaviorSanitizer",
+    "undefined behavior sanitizer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "'UndefinedBehaviorSanitizer' head-noun list",
+   "why": "undefined behavior detector"
+  },
+  {
+   "name": "KCSAN",
+   "aliases": [
+    "kernel concurrency sanitizer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "'kernel concurrency sanitizer' phrase (3)",
+   "why": "data race detector"
+  },
+  {
+   "name": "KGDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: KGDB",
+   "why": "kernel debugger over serial"
+  },
+  {
+   "name": "kmemleak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mm file kmemleak",
+   "why": "kernel memory leak detector"
+  },
+  {
+   "name": "Userfaultfd",
+   "aliases": [
+    "userfaultfd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mm file userfaultfd",
+   "why": "userspace page fault handling"
+  },
+  {
+   "name": "secretmem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mm file secretmem",
+   "why": "secret memory regions"
+  },
+  {
+   "name": "CMA",
+   "aliases": [
+    "Contiguous memory allocator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mm file cma",
+   "why": "contiguous memory allocator"
+  },
+  {
+   "name": "UDF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir udf",
+   "why": "optical media filesystem"
+  },
+  {
+   "name": "UBIFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir ubifs",
+   "why": "flash filesystem"
+  },
+  {
+   "name": "OCFS2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "'ocfs2 filesystem' phrase (3)",
+   "why": "shared-disk cluster filesystem"
+  },
+  {
+   "name": "GFS2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir gfs2",
+   "why": "cluster filesystem"
+  },
+  {
+   "name": "HFS+",
+   "aliases": [
+    "hfsplus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fs dir hfsplus; 'hfs+ filesystem' phrase",
+   "why": "classic Mac OS filesystem"
+  },
+  {
+   "name": "High Performance File System",
+   "aliases": [
+    "HPFS",
+    "hpfs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: High Performance File System",
+   "why": "OS/2 filesystem"
+  },
+  {
+   "name": "Amiga Fast File System",
+   "aliases": [
+    "affs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Amiga Fast File System",
+   "why": "Amiga filesystem"
+  },
+  {
+   "name": "QNX6",
+   "aliases": [
+    "qnx6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "'qnx6 filesystem' phrase (2)",
+   "why": "QNX filesystem"
+  },
+  {
+   "name": "cramfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir cramfs; 'cramfs filesystem' phrase",
+   "why": "compressed ROM filesystem"
+  },
+  {
+   "name": "ramfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir ramfs; 'ramfs filesystem' phrase (2)",
+   "why": "minimal RAM filesystem"
+  },
+  {
+   "name": "Romfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Romfs",
+   "why": "read-only ROM filesystem"
+  },
+  {
+   "name": "JFFS2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fs dir jffs2",
+   "why": "flash journaling filesystem"
+  },
+  {
+   "name": "Coda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir coda; 'coda filesystem' phrase (5)",
+   "why": "distributed filesystem"
+  },
+  {
+   "name": "9P",
+   "aliases": [
+    "9p"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fs dir 9p",
+   "why": "Plan 9 filesystem protocol"
+  },
+  {
+   "name": "KSMBD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: KSMBD",
+   "why": "in-kernel SMB server"
+  },
+  {
+   "name": "NFSD",
+   "aliases": [
+    "nfsd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fs dir nfsd; 'nfsd filesystem' phrase",
+   "why": "in-kernel NFS server"
+  },
+  {
+   "name": "Journaling block device",
+   "aliases": [
+    "JBD2",
+    "jbd2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Journaling block device",
+   "why": "ext journaling layer"
+  },
+  {
+   "name": "fs-verity",
+   "aliases": [
+    "verity"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fs dir verity",
+   "why": "file integrity verification"
+  },
+  {
+   "name": "efivarfs",
+   "aliases": [
+    "efi variable filesystem"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fs dir efivarfs; 'efi variable filesystem' phrase",
+   "why": "UEFI variable filesystem"
+  },
+  {
+   "name": "pstore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir pstore; 'pstore filesystem' phrase (3)",
+   "why": "persistent crash log storage"
+  },
+  {
+   "name": "Kernfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Kernfs (Linux)",
+   "why": "kernel filesystem helper library"
+  },
+  {
+   "name": "tracefs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir tracefs; 'tracefs filesystem' phrase",
+   "why": "tracing control filesystem"
+  },
+  {
+   "name": "configfs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Configfs",
+   "why": "kernel object config filesystem"
+  },
+  {
+   "name": "debugfs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Debugfs",
+   "why": "kernel debug filesystem"
+  },
+  {
+   "name": "devpts",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Devpts",
+   "why": "pseudo-terminal filesystem"
+  },
+  {
+   "name": "tmpfs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: Tmpfs",
+   "why": "RAM-backed temp filesystem"
+  },
+  {
+   "name": "hugetlbfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir hugetlbfs; 'hugetlbfs filesystem' phrase",
+   "why": "huge page filesystem"
+  },
+  {
+   "name": "Mac-style VDSO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unused",
+   "why": "placeholder"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "ReiserFS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Linux kernel: ReiserFS",
+   "why": "famous removed filesystem players reach for"
+  },
+  {
+   "name": "Tomoyo Linux",
+   "aliases": [
+    "TOMOYO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Tomoyo Linux",
+   "why": "sounds obscure, widely named"
+  },
+  {
+   "name": "Transcendent memory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Transcendent memory",
+   "why": "sounds deep, popular as clever pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Lguest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Lguest",
+   "why": "removed paravirt hypervisor, delightful"
+  },
+  {
+   "name": "Anticipatory scheduling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Anticipatory scheduling",
+   "why": "removed I/O scheduler, delightful"
+  },
+  {
+   "name": "Binfmt misc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Binfmt misc",
+   "why": "odd binary handler, delightful"
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "id": "numerical-quadrature-rule",
+ "prompt": "Name a numerical quadrature rule",
+ "accepts": "Any named rule or method for approximating a definite integral numerically from function samples.",
+ "answers": [
+  {
+   "name": "Gaussian quadrature",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "sparse-grid quadrature",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "tanh–sinh quadrature",
+   "aliases": [
+    "tanh-sinh quadrature"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "van den Bos quadrature",
+   "aliases": [
+    "van den Bos rule"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "trapezoidal rule",
+   "aliases": [
+    "trapezoid rule",
+    "trapezium rule",
+    "trapezoidal",
+    "trapezoid"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Gauss–Hermite quadrature",
+   "aliases": [
+    "Gauss-Hermite quadrature",
+    "Gauss–Hermite",
+    "Hermite quadrature"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Gauss–Laguerre quadrature",
+   "aliases": [
+    "Gauss-Laguerre quadrature",
+    "Gauss–Laguerre",
+    "Laguerre quadrature"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Gauss–Legendre quadrature",
+   "aliases": [
+    "Gauss-Legendre quadrature",
+    "Gauss–Legendre",
+    "Legendre quadrature"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Simpson's rule",
+   "aliases": [
+    "Simpson rule",
+    "Simpson's",
+    "Simpson quadrature"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Romberg integration",
+   "aliases": [
+    "Romberg method",
+    "Romberg quadrature",
+    "Romberg"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Midpoint rule",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Gauss–Kronrod",
+   "aliases": [
+    "Gauss-Kronrod"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Simpson's 3/8 rule",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Gauss–Chebyshev quadrature",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Newton–Cotes formulas",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Gregory's rule",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Gauss–Jacobi quadrature",
+   "aliases": [
+    "Gauss-Jacobi quadrature"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Boole's rule",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Smolyak sparse grid",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Halton sequence",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Sobol' sequence",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Gauss–Radau quadrature",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Gauss–Lobatto quadrature",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Fejér quadrature",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Richardson-extrapolated trapezoid rule",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Richardson-extrapolated Simpson rule",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Tensor-product Gauss rule",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Radon's rules",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Tensor-product Clenshaw–Curtis rule",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Faure sequence",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Hammersley point set",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Fibonacci lattice rule",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Sinc quadrature",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Bode's rule",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Gauss–Gegenbauer quadrature",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Gauss–Chebyshev quadrature of the second kind",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Fejér's second rule",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "sinh–sinh quadrature",
+   "aliases": [
+    "sinh-sinh quadrature"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ooura Fourier integral quadrature",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Filon quadrature",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Clenshaw-Curtis",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Genz–Keister rule",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gauss–Patterson rules",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Stroud cube rules",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Strang–Fix rules",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hammer–Stroud rules",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Rank-1 lattice rule",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Korobov rule",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Niederreiter sequence",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Weddle's rule",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Dunavant triangle rules",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hammer–Marlowe rules",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Lyness–Jespersen rules",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Grundmann–Möller rules",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Keast rules",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Xiao–Gimbutas rules",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Witherden–Vincent rules",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Wandzura–Xiao rules",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Stroud conical product rule",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Genz–Malik rule",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Niederreiter–Xing sequence",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kronecker sequence",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Filon–Clenshaw–Curtis quadrature",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "exp–sinh quadrature",
+   "aliases": [
+    "exp-sinh quadrature"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+  "linux-perf-event": [
+    {
+      "name": "sched:sched_switch",
+      "aliases": ["sched_switch"],
+      "judge": "npe",
+      "evidence": "sched_switch event (2); sched_switch trace event (3)",
+      "why": "scheduler tracepoint that perf and ftrace users name directly; in scope as subsystem:event"
+    },
+    {
+      "name": "sched:sched_waking",
+      "aliases": ["sched_waking"],
+      "judge": "heisenbug",
+      "evidence": "sched_waking event (2)",
+      "why": "scheduler wakeup tracepoint, known mainly to kernel scheduler people"
+    },
+    {
+      "name": "kmem:kmalloc",
+      "aliases": ["kmalloc"],
+      "judge": "heisenbug",
+      "evidence": "kmalloc event (3)",
+      "why": "kmem allocation tracepoint in include/trace/events/kmem.h; the batch line is weak support, the tracepoint itself is real"
+    }
+  ],
+  "womm_candidates": [
+    {
+      "name": "sched:sched_switch",
+      "why": "the 'clever' pick a perf user reaches for, though it is the first tracepoint most people try"
+    },
+    {
+      "name": "sched:sched_waking",
+      "why": "sounds obscure to players but is a standard scheduler tracepoint"
+    },
+    {
+      "name": "kmem:kmalloc",
+      "why": "a kmem tracepoint that players will think is an API call"
+    }
+  ],
+  "bitflip_candidates": [
+    {
+      "name": "kmem:kmalloc",
+      "why": "a real tracepoint, deep enough to delight, and its name hides a function"
+    },
+    {
+      "name": "sched:sched_waking",
+      "why": "a real scheduler tracepoint few players will have seen"
+    },
+    {
+      "name": "sched:sched_switch",
+      "why": "the least surprising of the three, so the weakest deep cut"
+    }
+  ]
+}

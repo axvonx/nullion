@@ -1,0 +1,506 @@
+[
+ {
+  "name": "P-256",
+  "aliases": [
+   "secp256r1",
+   "prime256v1",
+   "NIST P-256"
+  ],
+  "sub_kind": "NIST prime curves",
+  "depth": "common"
+ },
+ {
+  "name": "P-384",
+  "aliases": [
+   "secp384r1",
+   "NIST P-384"
+  ],
+  "sub_kind": "NIST prime curves",
+  "depth": "common"
+ },
+ {
+  "name": "P-521",
+  "aliases": [
+   "secp521r1",
+   "NIST P-521"
+  ],
+  "sub_kind": "NIST prime curves",
+  "depth": "common"
+ },
+ {
+  "name": "P-192",
+  "aliases": [
+   "secp192r1",
+   "prime192v1",
+   "NIST P-192"
+  ],
+  "sub_kind": "NIST prime curves",
+  "depth": "common"
+ },
+ {
+  "name": "P-224",
+  "aliases": [
+   "secp224r1",
+   "NIST P-224"
+  ],
+  "sub_kind": "NIST prime curves",
+  "depth": "common"
+ },
+ {
+  "name": "secp256k1",
+  "aliases": [
+   "k256"
+  ],
+  "sub_kind": "Koblitz curves",
+  "depth": "common"
+ },
+ {
+  "name": "Curve25519",
+  "aliases": [
+   "curve25519"
+  ],
+  "sub_kind": "Montgomery and Edwards curves",
+  "depth": "common"
+ },
+ {
+  "name": "Curve448",
+  "aliases": [
+   "Curve 448",
+   "Goldilocks",
+   "curve448"
+  ],
+  "sub_kind": "Montgomery and Edwards curves",
+  "depth": "common"
+ },
+ {
+  "name": "brainpoolP256r1",
+  "aliases": [
+   "brainpool256r1",
+   "brainpoolP256"
+  ],
+  "sub_kind": "Brainpool curves",
+  "depth": "common"
+ },
+ {
+  "name": "BLS12-381",
+  "aliases": [
+   "BLS12381",
+   "bls12-381"
+  ],
+  "sub_kind": "Pairing-friendly curves",
+  "depth": "common"
+ },
+ {
+  "name": "BN254",
+  "aliases": [
+   "alt_bn128",
+   "bn128"
+  ],
+  "sub_kind": "Pairing-friendly curves",
+  "depth": "common"
+ },
+ {
+  "name": "sect163k1",
+  "aliases": [
+   "K-163",
+   "NIST K-163"
+  ],
+  "sub_kind": "Koblitz curves",
+  "depth": "common"
+ },
+ {
+  "name": "sect283k1",
+  "aliases": [
+   "K-283",
+   "NIST K-283"
+  ],
+  "sub_kind": "Koblitz curves",
+  "depth": "common"
+ },
+ {
+  "name": "sect233r1",
+  "aliases": [
+   "B-233",
+   "NIST B-233"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "common"
+ },
+ {
+  "name": "Jubjub",
+  "aliases": [
+   "JubJub"
+  ],
+  "sub_kind": "SNARK-friendly curves",
+  "depth": "common"
+ },
+ {
+  "name": "Curve1174",
+  "aliases": [
+   "Curve 1174"
+  ],
+  "sub_kind": "Montgomery and Edwards curves",
+  "depth": "mid"
+ },
+ {
+  "name": "E-521",
+  "aliases": [
+   "E521"
+  ],
+  "sub_kind": "Montgomery and Edwards curves",
+  "depth": "mid"
+ },
+ {
+  "name": "M-221",
+  "aliases": [
+   "M221"
+  ],
+  "sub_kind": "Montgomery and Edwards curves",
+  "depth": "mid"
+ },
+ {
+  "name": "brainpoolP384r1",
+  "aliases": [
+   "brainpool384r1"
+  ],
+  "sub_kind": "Brainpool curves",
+  "depth": "mid"
+ },
+ {
+  "name": "brainpoolP512t1",
+  "aliases": [
+   "brainpool512t1"
+  ],
+  "sub_kind": "Brainpool curves",
+  "depth": "mid"
+ },
+ {
+  "name": "sect571r1",
+  "aliases": [
+   "B-571",
+   "NIST B-571"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "mid"
+ },
+ {
+  "name": "sect283r1",
+  "aliases": [
+   "B-283",
+   "NIST B-283"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "mid"
+ },
+ {
+  "name": "secp224k1",
+  "aliases": [
+   "secp224k1 curve"
+  ],
+  "sub_kind": "Koblitz curves",
+  "depth": "mid"
+ },
+ {
+  "name": "secp192k1",
+  "aliases": [
+   "secp192k1 curve"
+  ],
+  "sub_kind": "Koblitz curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Curve383187",
+  "aliases": [
+   "Curve 383187"
+  ],
+  "sub_kind": "Research curves",
+  "depth": "mid"
+ },
+ {
+  "name": "MNT4-753",
+  "aliases": [
+   "MNT4753"
+  ],
+  "sub_kind": "Pairing-friendly curves",
+  "depth": "mid"
+ },
+ {
+  "name": "BLS12-377",
+  "aliases": [
+   "BLS12377"
+  ],
+  "sub_kind": "Pairing-friendly curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Baby Jubjub",
+  "aliases": [
+   "BabyJubjub",
+   "Baby JubJub"
+  ],
+  "sub_kind": "SNARK-friendly curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Pallas",
+  "aliases": [
+   "Pasta Pallas",
+   "Pallas curve"
+  ],
+  "sub_kind": "SNARK-friendly curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Vesta",
+  "aliases": [
+   "Pasta Vesta",
+   "Vesta curve"
+  ],
+  "sub_kind": "SNARK-friendly curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Grumpkin",
+  "aliases": [
+   "Grumpkin curve"
+  ],
+  "sub_kind": "SNARK-friendly curves",
+  "depth": "mid"
+ },
+ {
+  "name": "sect233k1",
+  "aliases": [
+   "K-233",
+   "NIST K-233"
+  ],
+  "sub_kind": "Koblitz curves",
+  "depth": "mid"
+ },
+ {
+  "name": "c2pnb163v1",
+  "aliases": [
+   "X9.62 c2pnb163v1"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "mid"
+ },
+ {
+  "name": "brainpoolP320r1",
+  "aliases": [
+   "brainpool320r1"
+  ],
+  "sub_kind": "Brainpool curves",
+  "depth": "mid"
+ },
+ {
+  "name": "sect193r1",
+  "aliases": [
+   "sect193r1 curve"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Curve41417",
+  "aliases": [
+   "Curve 41417"
+  ],
+  "sub_kind": "Research curves",
+  "depth": "deep"
+ },
+ {
+  "name": "E-382",
+  "aliases": [
+   "E382"
+  ],
+  "sub_kind": "Research curves",
+  "depth": "deep"
+ },
+ {
+  "name": "FourQ",
+  "aliases": [
+   "Four Q"
+  ],
+  "sub_kind": "Research curves",
+  "depth": "deep"
+ },
+ {
+  "name": "M-383",
+  "aliases": [
+   "M383"
+  ],
+  "sub_kind": "Research curves",
+  "depth": "deep"
+ },
+ {
+  "name": "MNT6-753",
+  "aliases": [
+   "MNT6753"
+  ],
+  "sub_kind": "Pairing-friendly curves",
+  "depth": "deep"
+ },
+ {
+  "name": "sect409k1",
+  "aliases": [
+   "K-409",
+   "NIST K-409"
+  ],
+  "sub_kind": "Koblitz curves",
+  "depth": "deep"
+ },
+ {
+  "name": "sect571k1",
+  "aliases": [
+   "K-571",
+   "NIST K-571"
+  ],
+  "sub_kind": "Koblitz curves",
+  "depth": "deep"
+ },
+ {
+  "name": "sect409r1",
+  "aliases": [
+   "B-409",
+   "NIST B-409"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "deep"
+ },
+ {
+  "name": "c2tnb191v1",
+  "aliases": [
+   "X9.62 c2tnb191v1"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "deep"
+ },
+ {
+  "name": "c2pnb208w1",
+  "aliases": [
+   "X9.62 c2pnb208w1"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "deep"
+ },
+ {
+  "name": "c2pnb272w1",
+  "aliases": [
+   "X9.62 c2pnb272w1"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "deep"
+ },
+ {
+  "name": "c2tnb431r1",
+  "aliases": [
+   "X9.62 c2tnb431r1"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "deep"
+ },
+ {
+  "name": "sect113r1",
+  "aliases": [
+   "sect113r1 curve"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "deep"
+ },
+ {
+  "name": "sect131r1",
+  "aliases": [
+   "sect131r1 curve"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "deep"
+ },
+ {
+  "name": "sect163r2",
+  "aliases": [
+   "sect163r2 curve"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "deep"
+ },
+ {
+  "name": "brainpoolP160r1",
+  "aliases": [
+   "brainpool160r1"
+  ],
+  "sub_kind": "Brainpool curves",
+  "depth": "deep"
+ },
+ {
+  "name": "brainpoolP192r1",
+  "aliases": [
+   "brainpool192r1"
+  ],
+  "sub_kind": "Brainpool curves",
+  "depth": "deep"
+ },
+ {
+  "name": "brainpoolP224r1",
+  "aliases": [
+   "brainpool224r1"
+  ],
+  "sub_kind": "Brainpool curves",
+  "depth": "deep"
+ },
+ {
+  "name": "brainpoolP256t1",
+  "aliases": [
+   "brainpool256t1"
+  ],
+  "sub_kind": "Brainpool curves",
+  "depth": "deep"
+ },
+ {
+  "name": "brainpoolP512r1",
+  "aliases": [
+   "brainpool512r1"
+  ],
+  "sub_kind": "Brainpool curves",
+  "depth": "deep"
+ },
+ {
+  "name": "sect239k1",
+  "aliases": [
+   "sect239k1 curve"
+  ],
+  "sub_kind": "Koblitz curves",
+  "depth": "deep"
+ },
+ {
+  "name": "sect113r2",
+  "aliases": [
+   "sect113r2 curve"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "deep"
+ },
+ {
+  "name": "sect131r2",
+  "aliases": [
+   "sect131r2 curve"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "deep"
+ },
+ {
+  "name": "sect193r2",
+  "aliases": [
+   "sect193r2 curve"
+  ],
+  "sub_kind": "Binary-field curves",
+  "depth": "deep"
+ },
+ {
+  "name": "brainpoolP384t1",
+  "aliases": [
+   "brainpool384t1"
+  ],
+  "sub_kind": "Brainpool curves",
+  "depth": "deep"
+ }
+]

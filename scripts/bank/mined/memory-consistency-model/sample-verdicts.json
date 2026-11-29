@@ -1,0 +1,102 @@
+{
+ "C++11 memory model": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named language memory model in scope (\"the C++ memory model\"). npe is fair for C++ developers; the scope's off-by-one example looks generous."
+ },
+ "Release consistency": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Classical model (Gharachorloo et al. 1990) named in scope. Off-by-one overstates it: most people don't name it first. Specialist-to-npe fits better."
+ },
+ "HRF (heterogeneous-race-free)": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GPU/accelerator model named in scope (HRF). Specialist-level, so race fits."
+ },
+ "Itanium memory model": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IA-64 (Itanium) is a listed hardware ISA sub-kind. Specialist-level, so race fits."
+ },
+ "LLVM memory model": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Memory model defined in LLVM's LangRef and named that way in the compiler literature. No batch line was in the material I was given, so this rests on my knowledge, not a quoted source. Specialist-level, so race fits."
+ },
+ "Lazy caching": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named classical model from the literature (Afek, Brown, Merritt, 1993), which the scope's literature clause covers. Deep-internals tier, so heisenbug fits."
+ },
+ "RISC-V RVWMO": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed RISC-V sub-kind. Known to hardware and language people, so npe fits."
+ },
+ "Mixed consistency": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named model in the literature (Agrawal, Choudhary et al., 1997). Deep-internals tier, so heisenbug fits."
+ },
+ "x86-TSO": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed x86 ISA model. Widely known among systems people, so npe fits; the scope's off-by-one example is generous."
+ },
+ "DRF-1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed explicitly in the scope's data-race-free sub-kinds. Deep-internals tier, so heisenbug fits."
+ },
+ "SPARC-V9 memory model": {
+  "member": false,
+  "tier_ok": true,
+  "why": "The SPARC V9 spec's name for the umbrella over TSO, PSO and RMO, which are already separate entries. It names the family, not one model of its own, so it would double-score."
+ },
+ "ARMv8": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed Arm sub-kind (ARMv8). Known to systems and hardware people, so npe fits."
+ },
+ "Vulkan memory model": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the scope's GPU sub-kinds (Vulkan and SPIR-V memory model). Specialist-level, so race fits."
+ },
+ "SPARC PSO": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed SPARC sub-kind (PSO). Obscure, so heisenbug fits."
+ },
+ "SC-DRF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named data-race-free guarantee (SC for DRF programs, Adve and Hill), which the scope covers as \"the DRF guarantee for a language or ISA\". Deep-internals tier, so heisenbug fits."
+ },
+ "Weak ordering": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classical model named in the literature (Dubois, Scheurich, Briggs 1986) and listed in scope. Deep-internals tier, so heisenbug fits."
+ },
+ "RISC-V RVTSO": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named RISC-V model (the Ztso extension's TSO). Specialist-level, so race fits."
+ },
+ "HSA memory model": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named GPU/accelerator model from the HSA specification, in the scope's GPU category. Specialist-level, so race fits."
+ },
+ "JavaScript memory model": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named language memory model (ECMAScript's Atomics and SharedArrayBuffer model, studied as the \"JavaScript memory model\"). Specialist-level, so race fits."
+ },
+ "ARMv7 memory model": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Distinct, named ARMv7 model (weaker than ARMv8's multi-copy-atomic model) in the literature. Memory leak overstates it: only specialists name it, so race or heisenbug fits better."
+ }
+}

@@ -1,0 +1,107 @@
+[
+ {
+  "name": "hash join",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Shuffle replicate nested loop join",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Track join",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "hybrid hash join",
+  "aliases": [
+   "HHJ"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "reduce-side join",
+  "aliases": [
+   "reducer-side join",
+   "repartition join"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "broadcast nested-loop join",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "band join",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Spatial hash join",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "progressive merge join",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Bucket map join",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Bucket shuffle join",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Product join",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Massively parallel sort-merge join",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Simple hash join",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "XJoin",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Symmetric fragment-and-replicate join",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Partition-based spatial-merge join",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "interval join",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Groupjoin",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "leapfrog triejoin",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

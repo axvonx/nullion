@@ -1,0 +1,1401 @@
+## source: kernel (head nouns: event, counter, tracepoint)
+    98  wait_event
+    83  long event
+    82  unsigned long event
+    59  trace event
+    54  reference counter
+    44  perf_event
+    42  int event
+    33  perf event
+    32  wait_var_event
+    30  bit counter
+    29  send event
+    29  return event
+    28  wakeup event
+    27  pmu event
+    26  next event
+    26  percpu_counter
+    25  change event
+    25  input event
+    25  receive event
+    25  enable event
+    24  performance counter
+    24  set event
+    24  available event
+    23  global counter
+    23  sequence counter
+    20  type event
+    20  report event
+    20  hotplug event
+    19  generate event
+    19  error counter
+    18  percpu counter
+    18  following event
+    18  per-cpu counter
+    18  count_vm_event
+    18  s_freeclusters_counter
+    18  ring_buffer_event
+    18  trace_event
+    17  about event
+    17  s_dirtyclusters_counter
+    17  dynamic event
+    16  cycle counter
+    16  another event
+    15  increment counter
+    15  program counter
+    15  clock event
+    15  are event
+    15  process event
+    15  current event
+    15  read event
+    15  hardware counter
+    15  kernel pmu event
+    14  add event
+    14  down event
+    14  reset counter
+    14  update counter
+    14  pending event
+    14  trigger event
+    14  enabled event
+    14  usage counter
+    14  synthetic event
+    14  kernel event
+    13  completion event
+    13  packet counter
+    13  byte counter
+    13  ignore event
+    13  hardware event
+    13  timer event
+    13  local event
+    13  kprobe event
+    12  asynchronous event
+    12  sequence event
+    12  atomic counter
+    12  prepare_to_wait_event
+    12  s_freeinodes_counter
+    12  da_handle_event
+    12  da_handle_start_event
+    11  sk_wait_event
+    11  device event
+    11  various event
+    11  triggered event
+    11  time event
+    11  control event
+    11  where event
+    11  system event
+    11  external event
+    10  rdma_cm_event
+    10  up event
+    10  next_event
+    10  unknown event
+    10  into event
+    10  error event
+    10  filter event
+    10  lost event
+    10  statistics counter
+    10  performance event
+    10  used event
+    10  disable event
+    10  interrupt event
+    10  supported event
+    10  enabling event
+    10  registered event
+    10  summary counter
+    10  list event
+    10  tracing event
+     9  batadv_inc_counter
+     9  ref counter
+     9  clear counter
+     9  set counter
+     9  queued event
+     9  netlink event
+     9  notification event
+     9  last event
+     9  u8 event
+     9  defined event
+     9  related event
+     9  update event
+     9  copy event
+     9  monitoring event
+     9  timestamp counter
+     9  rcuwait_wait_event
+     9  count event
+     9  block counter
+     9  register event
+     9  via event
+     9  tp_event
+     9  what event
+     9  are counter
+     8  batadv_add_counter
+     8  management event
+     8  group event
+     8  wait event
+     8  else event
+     8  int counter
+     8  tcp_ca_event
+     8  types event
+     8  create event
+     8  frame counter
+     8  unlikely event
+     8  BPF_PROG_TYPE_TRACEPOINT
+     8  add_mm_counter
+     8  event counter
+     8  cpu event
+     8  see event
+     8  oldest event
+     8  associated event
+     8  waiting event
+     8  register_trace_event
+     8  remove event
+     8  raw tracepoint
+     8  pmu counter
+     7  handle event
+     7  timeout event
+     7  reset event
+     7  return counter
+     7  cwnd_event
+     7  detection event
+     7  struct xt_counters counter
+     7  xt_counters counter
+     7  complete event
+     7  special event
+     7  enqueue_event
+     7  default event
+     7  sends event
+     7  existing event
+     7  p event
+     7  allows event
+     7  audit event
+     7  BPF_PROG_TYPE_RAW_TRACEPOINT
+     7  BPF_PROG_TYPE_PERF_EVENT
+     7  VIDIOC_SUBSCRIBE_EVENT
+     7  possible event
+     7  certain event
+     7  between event
+     7  line event
+     7  out event
+     7  loop counter
+     7  page_counter
+     7  matching event
+     7  check event
+     7  deliver event
+     7  sb counter
+     7  superblock counter
+     7  queue event
+     7  handle_inode_event
+     7  kernel tracepoint
+     7  struct tracepoint
+     7  enable_event
+     7  set_event
+     7  dyn_event
+     7  probe event
+     7  support event
+     7  handle_irq_event
+     7  irq event
+     7  key event
+     6  pre-content event
+     6  generated event
+     6  incrementing counter
+     6  unregister event
+     6  miss event
+     6  actual event
+     6  old counter
+     6  u32 counter
+     6  u16 event
+     6  current counter
+     6  increase counter
+     6  async event
+     6  both counter
+     6  cfg80211_cac_event
+     6  data event
+     6  status event
+     6  generic event
+     6  generating event
+     6  both event
+     6  handling event
+     6  delete event
+     6  cpu counter
+     6  request event
+     6  full event
+     6  VIDIOC_UNSUBSCRIBE_EVENT
+     6  normal event
+     6  level event
+     6  sending event
+     6  notify event
+     6  overflow event
+     6  separate counter
+     6  mouse event
+     6  individual event
+     6  local counter
+     6  dec_mm_counter
+     6  page counter
+     6  access event
+     6  read counter
+     6  there are event
+     6  quota counter
+     6  inode counter
+     6  fsnotify_destroy_event
+     6  function event
+     6  syscall tracepoint
+     6  fprobe event
+     6  based event
+     6  different event
+     6  once event
+     6  clockevents_program_event
+     6  q_usage_counter
+     6  unsolicited event
+     6  cat event
+     6  processing event
+     6  generates event
+     6  keyboard event
+     6  button event
+     6  wmi event
+     6  loop_counter
+     5  decrement counter
+     5  change counter
+     5  ib_event
+     5  u32 event
+     5  generation counter
+     5  HWTSTAMP_FILTER_PTP_V1_L4_EVENT
+     5  HWTSTAMP_FILTER_PTP_V2_EVENT
+     5  close event
+     5  ADD_COUNTER
+     5  add counter
+     5  second event
+     5  state event
+     5  skip event
+     5  many event
+     5  nf_conn_counter
+     5  zero counter
+     5  rxrpc_input_call_event
+     5  call_counter
+     5  congestion event
+     5  rare event
+     5  cm event
+     5  wireless_send_event
+     5  added event
+     5  adding event
+     5  clear event
+     5  response event
+     5  match event
+     5  smc_tracepoint
+     5  handle_event
+     5  real event
+     5  cntdwn_current_counter
+     5  lose event
+     5  input_event
+     5  specifies event
+     5  specified event
+     5  kind event
+     5  switch event
+     5  additional event
+     5  user event
+     5  events event
+     5  write event
+     5  previous event
+     5  signal event
+     5  receives event
+     5  specifying event
+     5  time stamp counter
+     5  stamp counter
+     5  memory event
+     5  inc_mm_counter
+     5  cpu hotplug event
+     5  but counter
+     5  fsnotify event
+     5  permission event
+     5  free_event
+     5  case event
+     5  fsnotify_event
+     5  s_dirs_counter
+     5  removal event
+     5  expected_event
+     5  smbdirect_log_rdma_event
+     5  inval_counter
+     5  means event
+     5  enable tracepoint
+     5  perf_event_create_kernel_counter
+     5  order event
+     5  log event
+     5  disable_event
+     5  TRACE_EVENT_FL_TRACEPOINT
+     5  trace_array_set_clr_event
+     5  for_each_dyn_event
+     5  print event
+     5  unregister_trace_event
+     5  reserved event
+     5  whether event
+     5  tick_program_event
+     5  common event
+     5  acpi event
+     5  v4l2 event
+     5  edge event
+     5  iio event
+     5  ThisVariableIsATemporaryCounter
+     4  decrease counter
+     4  frame_counter
+     4  bool event
+     4  tipc_event
+     4  exceptional event
+     4  impossible event
+     4  u64 counter
+     4  up counter
+     4  lifetime event
+     4  contains event
+     4  propagate event
+     4  led_trigger_event
+     4  unsigned int event
+     4  xt_get_this_cpu_counter
+     4  km_event
+     4  connection event
+     4  u8 counter
+     4  fix counter
+     4  in_ack_event
+     4  adjust counter
+     4  rfkill_event
+     4  cache event
+     4  rpc_pipefs_event
+     4  disconnected event
+     4  cfg80211_event
+     4  nl80211_radar_event
+     4  command complete event
+     4  received event
+     4  commands event
+     4  within event
+     4  sure event
+     4  unexpected event
+     4  driver event
+     4  requests event
+     4  initialize event
+     4  SCTP_PARTIAL_DELIVERY_EVENT
+     4  free event
+     4  bpf_prog_inc_misses_counter
+     4  reported event
+     4  cq event
+     4  hw event
+     4  cgroup event
+     4  syscall event
+     4  module event
+     4  known event
+     4  available counter
+     4  v4l2_event
+     4  mount event
+     4  optional event
+     4  threshold event
+     4  stream event
+     4  system wakeup event
+     4  record event
+     4  open event
+     4  subscribe event
+     4  implemented event
+     4  describes event
+     4  bpf_perf_event
+     4  incoming event
+     4  frontend event
+     4  time counter
+     4  further event
+     4  valid event
+     4  high precision event
+     4  precision event
+     4  memcg_memory_event
+     4  vm event
+     4  mm_counter
+     4  missing event
+     4  perf counter
+     4  running counter
+     4  individual counter
+     4  whether counter
+     4  during event
+     4  interested event
+     4  ptrace_event
+     4  xfs_free_counter
+     4  internal event
+     4  merge event
+     4  in-core counter
+     4  agf counter
+     4  incore counter
+     4  stat counter
+     4  overflow_event
+     4  fsn_event
+     4  know event
+     4  limit event
+     4  o counter
+     4  nfs_inc_attr_generation_counter
+     4  write counter
+     4  tracepoint event
+     4  mbm_event
+     4  monitor event
+     4  provide event
+     4  nmi event
+     4  gcov_event
+     4  wake event
+     4  specify event
+     4  ftrace_find_event
+     4  call event
+     4  off event
+     4  creates event
+     4  tracer event
+     4  separate event
+     4  creating event
+     4  trace_probe_event
+     4  but event
+     4  triggering event
+     4  ftrace event
+     4  uprobe event
+     4  since event
+     4  created event
+     4  output event
+     4  enum events event
+     4  interesting event
+     4  per-cpu event
+     4  offline event
+     4  global event
+     4  through event
+     4  exit event
+     4  software event
+     4  value event
+     4  where counter
+     4  power management event
+     4  poll event
+     4  increments counter
+     4  function tracepoint
+     4  particular event
+     4  important event
+     4  older event
+     4  logging event
+     4  receiving event
+     4  how event
+     4  most recent event
+     4  recent event
+     4  interrupt counter
+     4  thermal event
+     4  filtering event
+     4  documented event
+     4  provided event
+     4  _event
+     4  udev event
+     4  subscribed event
+     4  copying event
+     4  bursts event
+     4  info changed event
+     4  changed event
+     3  inotify event
+     3  queue counter
+     3  index counter
+     3  qp event
+     3  netdev event
+     3  increasing counter
+     3  linkwatch_fire_event
+     3  HWTSTAMP_FILTER_PTP_V2_L2_EVENT
+     3  HWTSTAMP_FILTER_PTP_V2_L4_EVENT
+     3  dispatch event
+     3  failover event
+     3  detach event
+     3  compat_uptr_t counter
+     3  updating counter
+     3  mib counter
+     3  port event
+     3  mptcp_event
+     3  NF_FLOWTABLE_COUNTER
+     3  class event
+     3  too many event
+     3  missed event
+     3  conntrack event
+     3  id counter
+     3  ip_rt_multicast_event
+     3  tcp_ca_event event
+     3  enum tcp_ca_event event
+     3  maintain counter
+     3  recovery event
+     3  activity counter
+     3  fib_event
+     3  snapshot counter
+     3  xt_get_per_cpu_counter
+     3  retry counter
+     3  main event
+     3  include counter
+     3  iw_event
+     3  nl80211_radar_event event
+     3  enum nl80211_radar_event event
+     3  userspace event
+     3  scan event
+     3  size event
+     3  regular event
+     3  nl80211_cqm_rssi_threshold_event
+     3  discarded event
+     3  want event
+     3  point event
+     3  hci_sock_dev_event
+     3  result event
+     3  disconnect event
+     3  parse event
+     3  hci event
+     3  forward event
+     3  SCTP_SEND_FAILED_EVENT
+     3  SCTP_SHUTDOWN_EVENT
+     3  SCTP_SENDER_DRY_EVENT
+     3  entire event
+     3  init_err_counter
+     3  cfg80211_radar_event
+     3  switch counter
+     3  snmp counter
+     3  keep counter
+     3  slave event
+     3  based counter
+     3  stats_counter
+     3  chain event
+     3  branch event
+     3  PERF_TYPE_TRACEPOINT
+     3  assert event
+     3  passed event
+     3  wrap counter
+     3  cec event
+     3  state counter
+     3  raw_tracepoint
+     3  running event
+     3  complex event
+     3  root complex event
+     3  requested event
+     3  fanotify event
+     3  child event
+     3  connect event
+     3  dm event
+     3  list counter
+     3  custom event
+     3  extended event
+     3  channel event
+     3  KVM_EXIT_SYSTEM_EVENT
+     3  epoll_event
+     3  migration event
+     3  status change event
+     3  gpio_v2_line_event
+     3  pm event
+     3  either event
+     3  config_counter
+     3  security event
+     3  denial tracepoint
+     3  critical event
+     3  dvb_frontend_event
+     3  FE_GET_EVENT
+     3  FE_SCALE_COUNTER
+     3  monotonic counter
+     3  tracking event
+     3  mode change event
+     3  setup event
+     3  id event
+     3  health event
+     3  bandwidth monitoring event
+     3  monitoring counter
+     3  stop event
+     3  long counter
+     3  over event
+     3  losing event
+     3  resource counter
+     3  zone counter
+     3  failure counter
+     3  vmstat counter
+     3  whenever event
+     3  access counter
+     3  numa counter
+     3  vm_numa_event
+     3  leave event
+     3  put event
+     3  pending counter
+     3  reports event
+     3  transfer event
+     3  decrements counter
+     3  fserror_event
+     3  lost_event
+     3  i_version counter
+     3  increment event
+     3  reservation counter
+     3  dquot counter
+     3  reads event
+     3  even event
+     3  shutdown event
+     3  lazy sb counter
+     3  used counter
+     3  link counter
+     3  actual counter
+     3  filesystem summary counter
+     3  fs summary counter
+     3  extent counter
+     3  bio_counter
+     3  flush event
+     3  fsnotify_add_event
+     3  modify event
+     3  dirent event
+     3  original event
+     3  insert event
+     3  fsnotify_peek_first_event
+     3  fsnotify_remove_first_event
+     3  majority event
+     3  mask event
+     3  omit event
+     3  ___wait_event
+     3  removes event
+     3  s_freeblocks_counter
+     3  mbm counter
+     3  resctrl_is_mbm_event
+     3  mba_mbps_event
+     3  mba_MBps_event
+     3  bandwidth counter
+     3  active counter
+     3  failure event
+     3  osb_wipe_event
+     3  l_event
+     3  missed counter
+     3  heartbeat event
+     3  hub_event
+     3  listen event
+     3  end event
+     3  register tracepoint
+     3  preempt counter
+     3  message event
+     3  synth_event
+     3  target event
+     3  activate tracepoint
+     3  flag event
+     3  kmalloc event
+     3  enables event
+     3  system call event
+     3  at event
+     3  TRACE_EVENT
+     3  lu event
+     3  dropped event
+     3  __ftrace_set_clr_event
+     3  find event
+     3  containing event
+     3  disabling event
+     3  keep event
+     3  perf_allow_tracepoint
+     3  clock counter
+     3  probe_event
+     3  used tracepoint
+     3  register probe event
+     3  is_tracepoint
+     3  remote_event
+     3  is_sampling_event
+     3  hw_perf_event
+     3  interference counter
+     3  sched_switch trace event
+     3  block event
+     3  kprobe_event
+     3  bpf_put_raw_tracepoint
+     3  bpf_get_raw_tracepoint
+     3  store event
+     3  context event
+     3  kernel trace event
+     3  reaction event
+     3  da_handle_start_run_event
+     3  scheduling event
+     3  file modified event
+     3  modified event
+     3  hrtimer_get_next_event
+     3  set_next_event
+     3  system counter
+     3  oom event
+     3  nesting counter
+     3  register counter
+     3  detect event
+     3  inherited event
+     3  schedule event
+     3  aux event
+     3  system-wide event
+     3  DBG_PASS_EVENT
+     3  queue usage counter
+     3  above event
+     3  regulator event
+     3  registers counter
+     3  including counter
+     3  vblank event
+     3  linux kernel tracepoint
+     3  lifecycle event
+     3  debug event
+     3  example tracepoint
+     3  latency event
+     3  reading event
+     3  subsequent event
+     3  like event
+     3  provides tracepoint
+     3  available tracepoint
+     3  disable counter
+     3  ftrace tracepoint
+     3  cycle event
+     3  sequencer event
+     3  guest event
+     3  machine check event
+     3  monitored event
+     3  sample event
+     3  panic event
+     3  upon event
+     3  wheel event
+     3  hotkey event
+     3  various counter
+     3  different counter
+     3  between counter
+     3  bandwidth event
+     3  configure event
+     3  following counter
+     3  state change event
+     3  overflow counter
+     3  unsubscribe event
+     3  unsubscribing event
+     3  degrees counter
+     3  source change event
+     2  type counter
+     2  updates counter
+     2  netdev_unregister event
+     2  netdevice event
+     2  network event
+     2  cpu-local counter
+     2  traffic counter
+     2  logs event
+     2  export tracepoint
+     2  nl802154_scan_event
+     2  inetdev_event
+     2  hop counter
+     2  increasing ref counter
+     2  domain event
+     2  state machine event
+     2  machine event
+     2  states event
+     2  linkwatch event
+     2  parent event
+     2  notifier event
+     2  name change event
+     2  inuse counter
+     2  IFLA_EVENT
+     2  network device event
+     2  virtio_vsock_event
+     2  transport reset event
+     2  br_vlan_bridge_event
+     2  br_vlan_vlan_upper_event
+     2  br_vlan_port_event
+     2  miss counter
+     2  ebt_counter
+     2  nr counter
+     2  netdev_up event
+     2  dsa_user_switchdev_event
+     2  seq related counter
+     2  related counter
+     2  manager event
+     2  deficit counter
+     2  sending queued event
+     2  priority event
+     2  nearest event
+     2  s64 event
+     2  array counter
+     2  otherwise counter
+     2  refresh counter
+     2  carrier event
+     2  ack counter
+     2  added counter
+     2  flow_offload_netdev_event
+     2  destroy event
+     2  done event
+     2  nf_tables_netdev_event
+     2  CTA_TIMESTAMP_EVENT
+     2  exp_event
+     2  ct_event
+     2  nf_exp_event
+     2  nf_ct_event
+     2  unsigned int counter
+     2  copy counter
+     2  freeing counter
+     2  NFT_OBJECT_COUNTER
+     2  cached event
+     2  ext_counter
+     2  IPSET_ERR_COUNTER
+     2  SET_WITH_COUNTER
+     2  conn_out_counter
+     2  service counter
+     2  unknown policy event
+     2  policy event
+     2  sa event
+     2  unknown sa event
+     2  expiry event
+     2  o event
+     2  rxrpc_input_conn_event
+     2  peer event
+     2  tcp_vegas_cwnd_event
+     2  batch event
+     2  reduction event
+     2  cwnd reduction event
+     2  potential counter
+     2  dup_ack_counter
+     2  ce event
+     2  adjusting counter
+     2  loss event
+     2  tcp event
+     2  generate input event
+     2  flow counter
+     2  control counter
+     2  preceding counter
+     2  context lifetime event
+     2  stats counter
+     2  devlink_port_netdevice_event
+     2  check counter
+     2  DEVLINK_ATTR_DPIPE_ENTRY_COUNTER
+     2  nl80211_send_beacon_hint_event
+     2  nl80211_send_reg_change_event
+     2  extension event
+     2  wireless event
+     2  wireless extension event
+     2  iw_point event
+     2  NL80211_ATTR_RADAR_EVENT
+     2  NL80211_CMD_FT_EVENT
+     2  NL80211_ATTR_CQM_PKT_LOSS_EVENT
+     2  rssi_event
+     2  radar event
+     2  nfc_genl_dep_link_up_event
+     2  nfc_genl_dep_link_down_event
+     2  NFC_HCI_HCP_EVENT
+     2  nfc_hci_send_event
+     2  hci_event
+     2  index event
+     2  information event
+     2  unconfigured index event
+     2  mgmt_send_event
+     2  restrict event
+     2  recv_event
+     2  index added event
+     2  resulting event
+     2  hci_send_monitor_ctrl_event
+     2  HCI_MON_CTRL_EVENT
+     2  vendor event
+     2  allowed event
+     2  expired event
+     2  restore event
+     2  hci_skb_event
+     2  hci_le_connection_complete event
+     2  advertising report event
+     2  packets event
+     2  sync event
+     2  memory counter
+     2  sctp_stream_change_event
+     2  details event
+     2  sctp_stream_reset_event
+     2  sctp_pdapi_event
+     2  sctp_send_failed_event
+     2  sctp_assoc_reset_event
+     2  SCTP_STREAM_CHANGE_EVENT
+     2  interface details event
+     2  sctp_authkey_event
+     2  sctp event
+     2  sctp_sender_dry_event
+     2  SCTP_AUTHENTICATION_EVENT
+     2  sctp_adaptation_event
+     2  SCTP_ASSOC_RESET_EVENT
+     2  sctp_remote_error event
+     2  SCTP_STREAM_RESET_EVENT
+     2  sctp_peer_addr_change event
+     2  sctp_shutdown_event
+     2  sctp_generate_heartbeat_event
+     2  sctp_generate_probe_event
+     2  sctp_generate_t3_rtx_event
+     2  sctp_generate_reconf_event
+     2  indication event
+     2  overall error counter
+     2  sctp_sm_lookup_event
+     2  deletion event
+     2  SCTP_EVENT
+     2  SCTP_DATA_IO_EVENT
+     2  sctp_event
+     2  sctp_ulpq_tail_event
+     2  sctp_make_reassembled_event
+     2  address event
+     2  whereas event
+     2  ioam6_event
+     2  behavior counter
+     2  collect counter
+     2  srv6 behavior counter
+     2  bug tracepoint
+     2  ieee80211_event
+     2  ieee80211_event event
+     2  struct ieee80211_event event
+     2  csa counter
+     2  last_event
+     2  tx status event
+     2  rds_info_counter
+     2  allocation counter
+     2  just event
+     2  resetting counter
+     2  dp_device_event
+     2  short event
+     2  occurrences event
+     2  text poke event
+     2  PERF_RECORD_BPF_EVENT
+     2  n event
+     2  bpf_event
+     2  identify event
+     2  perf tracepoint
+     2  poke event
+     2  sw event
+     2  sets event
+     2  NTSYNC_IOC_CREATE_EVENT
+     2  non-device-affiliated event
+     2  abs_mt event
+     2  ethtool_pse_event
+     2  pse event
+     2  currently known event
+     2  cec_event
+     2  counter event
+     2  previously enabled event
+     2  counter_event
+     2  watch event
+     2  BPF_FD_TYPE_RAW_TRACEPOINT
+     2  hardware perf event
+     2  based perf event
+     2  BPF_PERF_EVENT_TRACEPOINT
+     2  BPF_LINK_TYPE_PERF_EVENT
+     2  BPF_PERF_EVENT
+     2  PERF_EVENT
+     2  internal counter
+     2  BPF_FD_TYPE_TRACEPOINT
+     2  BPF_LINK_TYPE_RAW_TRACEPOINT
+     2  BPF_PERF_EVENT_EVENT
+     2  js_event
+     2  below event
+     2  packet event
+     2  hiddev_event
+     2  uint32_t event
+     2  report mount event
+     2  helper event
+     2  jack event
+     2  configure counter
+     2  throttle event
+     2  respective counter
+     2  replay counter
+     2  transition event
+     2  pointer event
+     2  most event
+     2  allow event
+     2  note event
+     2  byte event
+     2  format event
+     2  line counter
+     2  system_event
+     2  KVM_CAP_X86_TRIPLE_FAULT_EVENT
+     2  rotate counter
+     2  we rotate counter
+     2  efficient event
+     2  max event
+     2  decode event
+     2  remap event
+     2  io_event
+     2  inotify_event
+     2  private event
+     2  unset event
+     2  sampling event
+     2  typically event
+     2  include event
+     2  operation counter
+     2  discard counter
+     2  uhid_event
+     2  string event
+     2  user_event
+     2  associated counter
+     2  ring wrap counter
+     2  time-stamp counter
+     2  VIDEO_GET_EVENT
+     2  video_event
+     2  system time counter
+     2  connection tracking event
+     2  ctnetlink event
+     2  maximum counter
+     2  ssam_cdev_event
+     2  connection change event
+     2  sdtx_event
+     2  detachment request event
+     2  precedes next event
+     2  main counter
+     2  energy counter
+     2  kvm_vcpu_events event
+     2  masked event
+     2  struct kvm_vcpu_events event
+     2  bandwidth monitoring counter
+     2  QFocusEvent
+     2  QKeyEvent
+     2  contextMenuEvent
+     2  closeEvent
+     2  QCloseEvent
+     2  mouseReleaseEvent
+     2  QContextMenuEvent
+     2  focusInEvent
+     2  keyPressEvent
+     2  mouseDoubleClickEvent
+     2  QMouseEvent
+     2  occurrence counter
+     2  avoid losing event
+     2  compare counter
+     2  caused event
+     2  inc_counter
+     2  enum memcg_memory_event event
+     2  memcg_memory_event event
+     2  reservation_counter
+     2  __count_vm_event
+     2  hugetlb_cgroup_uncharge_counter
+     2  reserve counter
+     2  poll_event
+     2  rss counter
+     2  cgroup_event
+     2  memcg event
+     2  periodic event
+     2  represents event
+     2  against event
+     2  determine event
+     2  pressure event
+     2  unmap event
+     2  userfaultfd unmap event
+     2  value counter
+     2  underlying counter
+     2  pool counter
+     2  raise event
+     2  alloc_tag_counters counter
+     2  struct alloc_tag_counters counter
+     2  already event
+     2  node counter
+     2  monotonically-incremented counter
+     2  above counter
+     2  child counter
+     2  ___wait_var_event
+     2  dropping event
+     2  least event
+     2  fish event
+     2  limit counter
+     2  pass event
+     2  inode event
+     2  concurrent event
+     2  SIL_FAULT_PERF_EVENT
+     2  pull event
+     2  make event
+     2  u64 event
+     2  lists counter
+     2  lazy counter
+     2  sync sb counter
+     2  keys counter
+     2  newest event
+     2  unmount event
+     2  grant counter
+     2  fix summary counter
+     2  incore superblock counter
+     2  precision counter
+     2  version counter
+     2  blocks counter
+     2  agi counter
+     2  free block counter
+     2  scrub counter
+     2  resource usage counter
+     2  file link counter
+     2  on-disk counter
+     2  allocbt counter
+     2  bytes_may_use counter
+     2  once counter
+     2  btrfs_might_wait_for_event
+     2  in-memory counter
+     2  monotonically increasing counter
+     2  store counter
+     2  perm event
+     2  care about event
+     2  queue overflow event
+     2  fsnotify_insert_event
+     2  fsnotify_remove_queued_event
+     2  freeing event
+     2  inotify_handle_inode_event
+     2  fsnotify_init_event
+     2  get_one_event
+     2  fanotify_is_error_event
+     2  fanotify_is_perm_event
+     2  fid event
+     2  fanotify_event
+     2  fanotify_init_event
+     2  fanotify_perm_event
+     2  fanotify_is_hashed_event
+     2  fanotify_path_event
+     2  fanotify_error_event
+     2  fanotify_fid_event
+     2  fanotify_mnt_event
+     2  fd event
+     2  mix event
+     2  directory event
+     2  pair event
+     2  nfsd_notify_event
+     2  nfsd4_encode_notify_event
+     2  encoded event
+     2  cb_counter
+     2  nfsd_handle_dir_event
+     2  expected event
+     2  put_event
+     2  rq_status_counter
+     2  cumulative counter
+     2  nfs_seqid_counter
+     2  clean znode counter
+     2  znode counter
+     2  top level event
+     2  free-inodes counter
+     2  seq counter
+     2  SMBDIRECT_LOG_RDMA_EVENT
+     2  rdma event
+     2  through tracepoint
+     2  for_each_mon_event
+     2  mbm event
+     2  mbm_event counter
+     2  assign counter
+     2  unassign counter
+     2  mba_mbps_default_event
+     2  assignable counter
+     2  invalid event
+     2  unsupported event
+     2  file event
+     2  track event
+     2  probe_counter
+     2  dc_event
+     2  osb_mount_event
+     2  checkpoint_event
+     2  scheduled event
+     2  oops event
+     2  task event
+     2  unregister tracepoint
+     2  for_each_module_tracepoint
+     2  for_each_kernel_tracepoint
+     2  scheduler event
+     2  hardlockup_config_perf_event
+     2  than tracepoint
+     2  raw perf event
+     2  jiffies counter
+     2  perform event
+     2  DEV_ENERGYMODEL_NLGRP_EVENT
+     2  final event
+     2  hist_put_synth_event
+     2  find_synth_event
+     2  stop another event
+     2  generic dynamic event
+     2  ignore_event
+     2  raw event
+     2  trace_clock_counter
+     2  save event
+     2  generate synthetic event
+     2  save current event
+     2  consecutive event
+     2  trace_buffered_event
+     2  jiffy counter
+     2  allocate event
+     2  user_mapped counter
+     2  trace_fn event
+     2  trace_set_clr_event
+     2  header_event
+     2  active event
+     2  __unregister_trace_event
+     2  modules event
+     2  let event
+     2  time tracepoint
+     2  printing event
+     2  ftrace_set_clr_event
+     2  still event
+     2  idle event
+     2  kretprobe event
+     2  instance event
+     2  gen_kprobe_test event
+     2  static struct tracepoint
+     2  called tracepoint
+     2  standard event
+     2  returns event
+     2  enqueueing event
+     2  synth event
+     2  contain unreadable event
+     2  unreadable event
+     2  add synthetic event
+     2  hook event
+     2  implementation event
+     2  PROBE_PRINT_EVENT
+     2  perf_type_tracepoint
+     2  DUMMY_EVENT
+     2  checking event
+     2  few event
+     2  user based event
+     2  single-format event
+     2  multi-format event
+     2  removing event
+     2  writing event
+     2  array event
+     2  static tracepoint
+     2  is_syscall_trace_event
+     2  wrong event
+     2  buffer event
+     2  commit event
+     2  nested event
+     2  empty synthetic event
+     2  in-kernel synthetic event
+     2  calling tracepoint
+     2  read_event
+     2  via tracepoint
+     2  assume irq_entry tracepoint
+     2  irq_entry tracepoint
+     2  statistics debugfs counter
+     2  debugfs counter
+     2  sched_clock_idle_sleep_event
+     2  sched_clock_idle_wakeup_event
+     2  next timer event
+     2  rseq_sched_switch_event
+     2  __scx_add_event
+     2  unprocessed event
+     2  cmp_next_hrtimer_event
+     2  updated event
+     2  tick_nohz_next_event
+     2  force event
+     2  local clock event
+     2  retrigger_next_event
+     2  manage clock event
+     2  manage event
+     2  reprogram event
+     2  spurious event
+     2  grace-period counter
+     2  contention event
+     2  thus event
+     2  inherits event
+     2  pinned event
+     2  perf_try_init_event
+     2  output_event
+     2  host event
+     2  perf_event_bpf_event
+     2  per-task counter
+     2  defined tracepoint
+     2  disallow raw tracepoint
+     2  disallow cpu event
+     2  restart event
+     2  quiesce event
+     2  pin event
+     2  perf_event_aux_event
+     2  perf_get_event
+     2  flexible event
+     2  kernel counter
+     2  wait_for_event
+     2  object reference counter
+     2  non-faultable tracepoint
+     2  producer counter
+     2  DBG_SWITCH_CPU_EVENT
+     2  handled event
+     2  period counter
+     2  pm_only counter
+     2  weight counter
+     2  contains counter
+     2  existing counter
+     2  wake-up event
+     2  either counter
+     2  ib_dispatch_event
+     2  consumer cq event
+     2  provides counter
+     2  vsync event
+     2  logging trace event
+     2  hits event
+     2  based trace event
+     2  pci event
+     2  code event
+     2  wakeup_latency synthetic event
+     2  sched_switch event
+     2  wakeup_latency event
+     2  sched_waking event
+     2  captures event
+     2  system captures event
+     2  suspend event
+     2  aggregates event
+     2  event tracepoint
+     2  capture event
+     2  dynamic tracepoint
+     2  page event
+     2  combination event
+     2  case counter
+     2  discrete event
+     2  fragmentation event
+     2  system provides tracepoint
+     2  in-kernel event
+     2  four event
+     2  registering event
+     2  landlock trace event
+     2  emits event
+     2  evaluation event
+     2  denial event
+     2  pre-defined event
+     2  enum event
+     2  preemption event
+     2  though event
+     2  counting event
+     2  xen event
+     2  grace-period sequence counter
+     2  fifo event
+     2  ftrace function tracepoint
+     2  Hardware_performance_counter
+     2  software counter
+     2  hierarchical counter
+     2  synchronous event
+     2  reading counter
+     2  static trace event
+     2  resume event
+     2  since counter
+     2  cycles event
+     2  run event
+     2  integer counter
+     2  acpi netlink event
+     2  press event
+     2  key press event
+     2  ev_key event
+     2  ev_sw event
+     2  ev_syn event
+     2  memory hotplug event
+     2  registers event
+     2  physical counter
+     2  pair counter
+     2  pmu cycle counter
+     2  values event
+     2  data counter
+     2  bits counter
+     2  general event
+     2  provides event
+     2  base event
+     2  outgoing event
+     2  eight counter
+     2  than event
+     2  triggers event
+     2  additional counter
+     2  similar counter
+     2  WmiEvent
+     2  WMIEvent
+     2  mode event
+     2  platform event
+     2  providing event
+     2  should generate event
+     2  evdev event
+     2  syn_report event
+     2  tap event
+     2  test event
+     2  passes event
+     2  following input event
+     2  activity event
+     2  pen event
+     2  timed event
+     2  are logging event
+     2  sas_notify_port_event
+     2  port_event
+     2  phy_event
+     2  PORTE_TIMER_EVENT
+     2  sas_notify_phy_event
+     2  adapter event
+     2  transport event
+     2  snmp_counter
+     2  link down event
+     2  retrieve event
+     2  statistic counter
+     2  workqueue event
+     2  tx counter
+     2  diagnostic counter
+     2  pcie congestion event
+     2  provided via event
+     2  ras event
+     2  firmware counter
+     2  device counter
+     2  standard counter
+     2  vhca event
+     2  internal tracepoint
+     2  driver counter
+     2  respective event

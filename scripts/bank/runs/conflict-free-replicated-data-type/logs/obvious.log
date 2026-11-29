@@ -1,0 +1,19 @@
+--- haiku call, 22s, exit 0, prompt 4720 chars, stdout 1059 chars
+[20:54:21] [
+  {"name": "G-Counter", "aliases": ["grow-only counter", "g counter", "GCounter design"], "tier": "off-by-one"},
+  {"name": "PN-Counter", "aliases": ["positive-negative counter", "pn counter"], "tier": "off-by-one"},
+  {"name": "counter", "aliases": [], "tier": "off-by-one"},
+  {"name": "OR-Set", "aliases": ["observed-remove set", "observed remove set"], "tier": "npe"},
+  {"name": "set", "aliases": [], "tier": "npe"},
+  {"name": "G-Set", "aliases": ["grow-only set", "g set"], "tier": "npe"},
+  {"name": "2P-Set", "aliases": ["two-phase set", "two phase set", "2-phase set"], "tier": "npe"},
+  {"name": "LWW-Element-Set", "aliases": ["lww element set", "last-writer-wins element set"], "tier": "npe"},
+  {"name": "LWW-Register", "aliases": ["last-writer-wins register", "last writer wins register", "lww register"], "tier": "off-by-one"},
+  {"name": "MV-Register", "aliases": ["multi-value register", "multi value register", "multivalue register"], "tier": "npe"},
+  {"name": "RGA", "aliases": ["replicated growable array"], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py conflict-free-replicated-data-type  [0s, exit 0]
+conflict-free-replicated-data-type: 3 aliases, 2 new answers, 0 promoted from the Inbox
+

@@ -1,0 +1,88 @@
+{
+  "logging-library": [
+    {
+      "name": "log4j",
+      "aliases": ["Log4j", "Log4j 2", "log4j2"],
+      "judge": "off-by-one",
+      "evidence": "Log4j (source: Wikipedia Category:Computer logging)",
+      "why": "Java logging framework nearly every Java programmer names first"
+    },
+    {
+      "name": "SLF4J",
+      "aliases": ["Simple Logging Facade for Java"],
+      "judge": "leak",
+      "evidence": "SLF4J (source: Wikipedia Category:Computer logging)",
+      "why": "Java logging facade over several backends; known to Java systems people"
+    },
+    {
+      "name": "spdlog",
+      "aliases": [],
+      "judge": "npe",
+      "evidence": "spdlog (source: Repology epel_7 Development/Libraries)",
+      "why": "C++ logging library many C++ developers know"
+    },
+    {
+      "name": "Apache Commons Logging",
+      "aliases": ["commons-logging"],
+      "judge": "race",
+      "evidence": "Apache Commons Logging (source: Wikipedia Category:Computer logging)",
+      "why": "Java logging bridge; known to specialists of Java codebases"
+    },
+    {
+      "name": "Logbook",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "python-logbook (source: Repology epel_7 Development/Libraries)",
+      "why": "Python logging library; known to Python specialists"
+    },
+    {
+      "name": "Twiggy",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "python-twiggy (source: Repology epel_7 Development/Libraries)",
+      "why": "Python logging library that only deep Python internals people know"
+    },
+    {
+      "name": "rlog",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "rlog (source: Repology epel_7 Development/Libraries)",
+      "why": "C++ logging library packaged in distributions; deep-internals knowledge"
+    },
+    {
+      "name": "vanessa_logger",
+      "aliases": ["Vanessa Logger"],
+      "judge": "heisenbug",
+      "evidence": "vanessa_logger (source: Repology epel_7 Development/Libraries)",
+      "why": "small C logging library from the Vanessa ADT family; deep cut"
+    }
+  ],
+  "womm_candidates": [
+    {
+      "name": "Logbook",
+      "why": "sounds like an obscure niche pick, yet it is a real Python logging library"
+    },
+    {
+      "name": "SLF4J",
+      "why": "players reach for the facade as the clever bridge pick"
+    },
+    {
+      "name": "Apache Commons Logging",
+      "why": "the old Java bridge that feels like insider knowledge"
+    }
+  ],
+  "bitflip_candidates": [
+    {
+      "name": "vanessa_logger",
+      "why": "a tiny C logger from a niche ADT family, a delightful single deep cut"
+    },
+    {
+      "name": "rlog",
+      "why": "a short-named C++ logger that almost nobody names"
+    },
+    {
+      "name": "Twiggy",
+      "why": "a quirky Python logger that rewards exactly one knowing player"
+    }
+  ]
+}

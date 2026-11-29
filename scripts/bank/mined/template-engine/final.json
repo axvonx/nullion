@@ -1,0 +1,189 @@
+{
+ "template-engine": [
+  {
+   "name": "Jinja",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Handlebars",
+   "aliases": [
+    "handlebars.js"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mustache",
+   "aliases": [
+    "mustache.js"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Tera",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Smarty",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Genshi",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Mako",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Twig",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Thymeleaf",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Velocity",
+   "aliases": [
+    "Apache Velocity"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Razor",
+   "aliases": [
+    "ASP.NET Razor"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "EJS",
+   "aliases": [
+    "Embedded JavaScript"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Haml",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Pug",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nunjucks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cheetah",
+   "aliases": [
+    "CheetahTemplate"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jakarta Server Pages",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Template Toolkit",
+   "aliases": [
+    "Text Template Transformation Toolkit",
+    "T4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Open Power Template",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Template Attribute Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WebMacro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "doT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dust",
+   "aliases": [
+    "dustjs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "swig",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xtemplate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eco",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ERuby",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FreeMarker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hogan",
+   "aliases": [
+    "Hogan.js"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hmpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "marko",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "template-engine": [
+   "template"
+  ]
+ }
+}

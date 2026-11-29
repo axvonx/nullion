@@ -1,0 +1,10 @@
+--- gemini via claude:claude-haiku-5-5 call, 36s, exit 0, prompt 6627 chars, stdout 213 chars
+[20:52:19] 4
+
+I could not run the `python3 -I -c "import json…"` validation because I have no shell in this session. I read both files back and checked the JSON by eye; it looks well-formed, but it is unverified.
+
+
+--- haiku call, 37s, exit 0, prompt 11059 chars, stdout 4825 chars
+distributed file-based tracker"}, {"name": "ditz", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "file-based, Ruby, distributed tracker"}, {"name": "TicGit", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "git-stored distributed tracker"}, {"name": "Remedy", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "historical commercial ITSM tracker"}, {"name": "IBM ClearQuest", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "historical commercial defect tracker"}], "womm_candidates": [{"name": "Flyspray", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "classic open-source web tracker"}, {"name": "Roundup", "aliases": ["Roundup Issue Tracker"], "judge": "leak", "evidence": "memory (no source)", "why": "Python classic email and web tracker"}, {"name": "Debbugs", "aliases": ["Debian Bug Tracking System"], "judge": "race", "evidence": "memory (no source)", "why": "email-driven Debian and GNU tracker"}], "bitflip_candidates": [{"name": "GNATS", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "email-driven historical tracker"}, {"name": "Bugs Everywhere", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "distributed file-based tracker"}, {"name": "TicGit", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "git-stored distributed tracker"}]}, "aliases": {}}
+
+

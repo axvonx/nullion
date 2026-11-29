@@ -1,0 +1,102 @@
+{
+ "RSA problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope In list and Off-by-one example; standard factoring-family assumption."
+ },
+ "Supersingular endomorphism ring problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named isogeny-based hardness problem used in SQIsign-style proofs; deep tier fits."
+ },
+ "q-Diffie-Hellman exponent problem": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real named q-DHE assumption, but it is a close sibling of q-SDH (leak tier in scope), not heisenbug-deep."
+ },
+ "Subset Sum Problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope knapsack sub-kind; Race tier matches scope example."
+ },
+ "integer factorization": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope places factoring as an Off-by-one example; integer factorization is the most widely named assumption, so NPE is too deep."
+ },
+ "Quasi-cyclic syndrome decoding problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named code-based variant (QC-SD, used in HQC/BIKE); specialist Race tier fits."
+ },
+ "Shortest Vector Problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named lattice problem in scope; Race tier matches scope example."
+ },
+ "Short Integer Solution": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named lattice assumption in scope; NPE matches scope example. Alias differs only by case."
+ },
+ "Elliptic Curve Diffie-Hellman Problem": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Elliptic-curve form of the Diffie-Hellman problem; scope tiers the DH problem Off-by-one, so Memory leak is too deep."
+ },
+ "Bilinear Diffie-Hellman": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named pairing-based assumption in scope; domain-level leak tier fits."
+ },
+ "Rank syndrome decoding problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named rank-metric code-based assumption (RQC/ROLLO); deep tier fits."
+ },
+ "discrete logarithm": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope explicitly lists discrete logarithm as an Off-by-one example, not NPE."
+ },
+ "Ring Short Integer Solution": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Ring-SIS is the SIS analogue of Ring-LWE (leak tier in scope); heisenbug is too deep."
+ },
+ "higher residuosity problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named generalisation of DCR (Damgård-Jurik lineage); heisenbug matches scope DCR tier."
+ },
+ "Ideal Learning With Errors": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Ideal-LWE is a named variant essentially equivalent to Ring-LWE (leak tier); heisenbug is too deep."
+ },
+ "Module Short Integer Solution": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named Module-SIS assumption from Dilithium docs; domain-level, so leak fits better than heisenbug."
+ },
+ "Syndrome Decoding Problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named code-based assumption in scope; NPE matches scope example."
+ },
+ "Ring Learning Parity with Noise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Ring-LPN variant of a scope-listed assumption; niche, so heisenbug fits."
+ },
+ "k-Linear assumption": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named generalisation of DLIN (Boneh-Boyen-Shacham); deep tier fits."
+ },
+ "Computational supersingular isogeny problem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named CSSI problem behind SIDH security analysis; deep heisenbug tier fits."
+ }
+}

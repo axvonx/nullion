@@ -1,0 +1,52 @@
+[
+ {
+  "name": "liblogging",
+  "a": null,
+  "b": {
+   "name": "liblogging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "liblogging Repology C and C++ package",
+   "why": "C library for program logging via syslog"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "osgi-service-log",
+  "a": null,
+  "b": {
+   "name": "osgi-service-log",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "osgi-service-log Repology Java package",
+   "why": "OSGi Log Service API, a logging facade"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "console_bridge",
+  "a": null,
+  "b": {
+   "name": "console_bridge",
+   "aliases": [
+    "console bridge"
+   ],
+   "judge": "heisenbug",
+   "evidence": "console-bridge",
+   "why": "ROS console logging library"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Python logging module",
+  "a": null,
+  "b": {
+   "name": "Python logging module",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/cpython: \"import logging\"",
+   "why": "standard Python logging module, named in scope"
+  },
+  "batch": "batch-03.txt"
+ }
+]

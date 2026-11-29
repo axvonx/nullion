@@ -1,0 +1,13 @@
+{
+  "javascript-engine": [
+    {
+      "name": "QuickJS",
+      "aliases": [],
+      "judge": "npe",
+      "evidence": "pdfjs-quickjs (Repology ubuntu_27_04, universe/javascript)",
+      "why": "Fabrice Bellard's embeddable engine, named by its own project and packaged for pdf.js scripting; the batch line supports the existing Inbox answer, so the name is kept as is"
+    }
+  ],
+  "womm_candidates": [],
+  "bitflip_candidates": []
+}

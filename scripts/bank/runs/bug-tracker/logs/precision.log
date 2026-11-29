@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py bug-tracker sample  [0s, exit 0]
+bug-tracker: sampled 20 of 56 unconfirmed answers -> scripts/bank/mined/bug-tracker/sample.json
+
+--- haiku call, 27s, exit 0, prompt 6228 chars, stdout 3743 chars
+t at Null pointer exception."}, "Bitbucket Issues": {"member": true, "tier_ok": true, "why": "Named forge-integrated issue list in scope; Memory leak matches the examples. The alias 'Bitbucket' names the host, which is acceptable here."}, "Azure Boards": {"member": true, "tier_ok": true, "why": "Named Microsoft work-item and defect tracker in the commercial sub-kind; widely known, so Null pointer exception is plausible."}, "IBM ClearQuest": {"member": true, "tier_ok": true, "why": "Named historical IBM defect tracker, in scope; Heisenbug matches the examples."}, "Rally": {"member": true, "tier_ok": false, "why": "Named commercial agile ALM with defect tracking. It was widely known in enterprise agile circles, so Race condition is too deep; Null pointer exception fits better."}, "Trac": {"member": true, "tier_ok": true, "why": "Named classic open-source web tracker in scope; the scope's examples place it at Off-by-one."}, "BugNet": {"member": true, "tier_ok": true, "why": "Named open-source .NET bug tracker; an obscure name that fits Heisenbug."}, "FogBugz": {"member": true, "tier_ok": true, "why": "Named Fog Creek defect and project tracker, a commercial system in scope; Null pointer exception matches the examples."}, "Forgejo issues": {"member": true, "tier_ok": false, "why": "Named forge-integrated issue list (Forgejo, a Gitea fork), in scope under the forge rule. Its lineage matches Gitea issues, which the scope places at Memory leak, so Race condition is inconsistent."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py bug-tracker score  [0s, exit 0]
+bug-tracker: precision 95% (19/20), tier ok 16/20
+

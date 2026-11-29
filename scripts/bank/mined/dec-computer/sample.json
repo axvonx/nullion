@@ -1,0 +1,109 @@
+[
+ {
+  "name": "MicroVAX",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AlphaServer",
+  "aliases": [
+   "DEC AlphaServer",
+   "Digital AlphaServer"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "PDP-11/20",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "PDP-12",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PDP-11/34",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VAXstation 4000",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VAX-11/730",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PDP-8",
+  "aliases": [
+   "Digital PDP-8"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "VAX 8800",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DEC 7000 AXP",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DEC 2000 AXP",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VAXstation",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VAX 8650",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PDP-11/03",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PDP-6",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PDP-11/45",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VAX 4000",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PDP-8/S",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DECSYSTEM-20",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MicroVAX 3100",
+  "aliases": [
+   "uvax3100"
+  ],
+  "tier": "Heisenbug"
+ }
+]

@@ -1,0 +1,14 @@
+--- gemini via claude:claude-haiku-5-5 call, 28s, exit 0, prompt 4607 chars, stdout 1416 chars
+[20:58:18] Resolved all five disputes. Counts: **kept 2, low 1, dropped 0** (5 dispute items collapse to 3 distinct names, since pass a and pass b each named Möller and Dobkin–Kirkpatrick).
+
+- **Möller triangle–triangle intersection test**, `npe`, kept. Both passes agree; the hyphen spelling is punctuation only, so it's an alias. Evidence is "memory (no source)": the name is real (Möller 1997) and the scope lists it under triangle tests. Nothing in `batch-00.txt` mentions it.
+- **Dobkin–Kirkpatrick hierarchy**, `heisenbug`, kept. The scope names it for contact tests on preprocessed polyhedra. Same caveat: no source line in the batch, so the evidence is memory. The hyphen form is an alias.
+- **interval tree**, `heisenbug`, **low confidence**, so it goes to the Inbox. FCL's `broadphase_interval_tree` is a real collision use, but "interval tree" is a generic 1D structure, and the scope asks for broad-phase methods that experts name as the collision method. This one needs a person's call.
+
+Files written:
+- `scripts/bank/mined/collision-detection-algorithm/resolved-candidates.json`
+- `scripts/bank/mined/collision-detection-algorithm/resolved-aliases.json` (`{}`, since no existing answers gained aliases)
+
+I could not run the `python3 -I -c "import json…"` validation: this session has no shell tool. I checked the JSON by eye, and it should parse, but please run the validation before the merge stage.
+
+

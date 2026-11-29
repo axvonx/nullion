@@ -1,0 +1,6 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py ode-solver  [0s, exit 0]
+ode-solver: 0 agreed, 3 disputed (100%) across 3 batches
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py ode-solver  [0s, exit 0]
+ode-solver: 28 agreed, 8 disputed (22%) across 3 batches
+

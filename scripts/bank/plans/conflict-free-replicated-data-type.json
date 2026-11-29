@@ -1,0 +1,55 @@
+{
+ "wiki": [
+  "Category:Data types",
+  "Category:Abstract data types",
+  "Category:Composite data types"
+ ],
+ "heads": [
+  "CRDT",
+  "counter",
+  "register",
+  "set",
+  "sequence"
+ ],
+ "trees": [
+  "src/redis"
+ ],
+ "covers": {
+  "counters": [
+   "Category:Data types",
+   "src/redis"
+  ],
+  "sets": [
+   "Category:Data types",
+   "Category:Abstract data types",
+   "src/redis"
+  ],
+  "registers": [
+   "Category:Data types",
+   "src/redis"
+  ],
+  "sequences and text": [
+   "Category:Data types",
+   "Category:Abstract data types",
+   "src/redis"
+  ],
+  "rich text": [
+   "Category:Data types",
+   "Category:Composite data types"
+  ],
+  "maps and documents": [
+   "Category:Data types",
+   "Category:Composite data types",
+   "src/redis"
+  ],
+  "trees and graphs": [
+   "Category:Abstract data types",
+   "Category:Composite data types"
+  ]
+ },
+ "context": [
+  "CRDT",
+  "replicated",
+  "conflict-free"
+ ]
+}

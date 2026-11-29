@@ -3,35 +3,35 @@ id: simd-extension · domain: hardware-security-history · status: draft
 > a named SIMD instruction set extension for a processor architecture.
 
 ## Off-by-one
-- MMX | Multimedia Acceleration eXtensions | multimedia extension | MMX instruction set (auto)
-- AltiVec | VMX (auto)
+- MMX | Multimedia Acceleration eXtensions | multimedia extension | MMX instruction set | MMX technology | Intel MMX (auto)
+- AltiVec | VMX | Velocity Engine (auto)
 - NEON | Arm NEON | advanced simd extension | Advanced SIMD | AdvSIMD (auto)
 - SVE | scalable vector extension | arm sve (auto)
 
 ## Works on my machine
-- 3DNow! | 3DNow
+- 3DNow! | 3DNow | 3DNow technology
 - XOP | XOP instruction set
 - MDMX
 
 ## Null pointer exception
-- SSE | Streaming SIMD Extensions (auto)
-- SSE2 (auto)
-- AVX | Advanced Vector Extensions (auto)
-- AVX2 (auto)
-- AVX-512 (auto)
-- VSX (auto)
+- SSE | Streaming SIMD Extensions | SSE1 (auto)
+- SSE2 | Streaming SIMD Extensions 2 (auto)
+- AVX | Advanced Vector Extensions | AVX1 (auto)
+- AVX2 | Advanced Vector Extensions 2 (auto)
+- AVX-512 | Advanced Vector Extensions 512 (auto)
+- VSX | Vector Scalar Extension (auto)
 - MSA | MIPS MSA | MIPS SIMD Architecture (auto)
-- VIS | Visual Instruction Set (auto)
+- VIS | Visual Instruction Set | SPARC VIS (auto)
 
 ## Memory leak
-- SSE3 (auto)
-- SSE4.1 (auto)
+- SSE3 | Streaming SIMD Extensions 3 (auto)
+- SSE4.1 | Streaming SIMD Extensions 4.1 (auto)
 - RVV | RISC-V vector extension | V extension (auto)
 - Helium | MVE (auto)
 
 ## Race condition
-- SSSE3 (auto)
-- SSE4.2 (auto)
+- SSSE3 | Supplemental SSE3 | Supplemental Streaming SIMD Extensions 3 (auto)
+- SSE4.2 | Streaming SIMD Extensions 4.2 (auto)
 - AVX10 | AVX10.1 (auto)
 - AVX-VNNI (auto)
 - AVX512BW (auto)
@@ -45,6 +45,9 @@ id: simd-extension · domain: hardware-security-history · status: draft
 - LASX (auto)
 - HVX | Hexagon HVX (auto)
 - SVE2 (auto)
+- AVX10.2 (auto)
+- Enhanced 3DNow! (auto)
+- SPE (auto)
 
 ## Heisenbug
 - SSE5 (auto)
@@ -66,13 +69,22 @@ id: simd-extension · domain: hardware-security-history · status: draft
 - AVX512-4VNNIW (auto)
 - AVX-NE-CONVERT (auto)
 - XTheadVector (auto)
+- SSE4A (auto)
+- I8MM (auto)
+- F16C (auto)
+- AVX512-BMM (auto)
+- Zvbb (auto)
+- Zvfh (auto)
+- IMCI (auto)
+- VIS 2.0 | VIS2 (auto)
+- VIS 3.0 | VIS3 (auto)
+- Zvkned (auto)
+- Zvkb (auto)
+- Zvksh (auto)
+- Zvknha (auto)
+- Zve64d (auto)
+- Zve32x (auto)
+- Zvbc (auto)
 
 ## Bit Flip
 - Extended MMX
-
-## Inbox
-- SSE4A (suggested: heisenbug)
-- AVX10.2 (suggested: race)
-- I8MM (suggested: heisenbug)
-- F16C (suggested: heisenbug)
-- AVX512-BMM (suggested: heisenbug)

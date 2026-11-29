@@ -1,0 +1,80 @@
+{
+ "listings": [
+  {
+   "repo": "ARM-software/arm-trusted-firmware",
+   "path": "include/lib/cpus/aarch64",
+   "type": "file"
+  },
+  {
+   "repo": "ARM-software/CMSIS_5",
+   "path": "CMSIS/Core/Include",
+   "type": "file"
+  },
+  {
+   "repo": "u-boot/u-boot",
+   "path": "arch/arm/cpu",
+   "type": "dir"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm/mm",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "Kryo",
+  "Firestorm",
+  "Carmel",
+  "StrongARM",
+  "XScale",
+  "Neoverse"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/xnu",
+  "src/freebsd"
+ ],
+ "covers": {
+  "Cortex-A application cores": [
+   "ARM-software/arm-trusted-firmware/include/lib/cpus/aarch64",
+   "src/linux"
+  ],
+  "Cortex-X performance cores": [
+   "ARM-software/arm-trusted-firmware/include/lib/cpus/aarch64",
+   "src/linux"
+  ],
+  "Cortex-R real-time cores": [
+   "src/linux",
+   "kernel"
+  ],
+  "Cortex-M microcontroller cores": [
+   "ARM-software/CMSIS_5/CMSIS/Core/Include",
+   "src/linux"
+  ],
+  "Neoverse server and infrastructure cores": [
+   "ARM-software/arm-trusted-firmware/include/lib/cpus/aarch64",
+   "src/linux"
+  ],
+  "Classic ARM cores": [
+   "u-boot/u-boot/arch/arm/cpu",
+   "torvalds/linux/arch/arm/mm",
+   "src/linux"
+  ],
+  "Early licensed ARM cores": [
+   "torvalds/linux/arch/arm/mm",
+   "u-boot/u-boot/arch/arm/cpu",
+   "src/linux"
+  ],
+  "Custom ARM-architecture cores from licensees": [
+   "src/xnu",
+   "src/linux",
+   "src/freebsd",
+   "kernel"
+  ]
+ },
+ "context": [
+  "ARM",
+  "Cortex"
+ ]
+}

@@ -1,0 +1,58 @@
+[
+ {
+  "name": "kthreadd",
+  "aliases": [
+   "kthread daemon"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "kswapd",
+  "aliases": [
+   "swap daemon"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ksoftirqd",
+  "aliases": [
+   "soft irq daemon"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "kworker",
+  "aliases": [
+   "kernel worker"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "jbd2",
+  "aliases": [
+   "jbd 2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "khugepaged",
+  "aliases": [
+   "huge page daemon"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pdflush",
+  "aliases": [
+   "pdflush daemon"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "migration",
+  "aliases": [
+   "migration thread"
+  ],
+  "tier": "npe"
+ }
+]

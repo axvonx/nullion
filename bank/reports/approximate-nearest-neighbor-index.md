@@ -1,0 +1,157 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: nearest neighbor.
+
+## approximate-nearest-neighbor-index
+
+18 candidates; 3 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| LSH | 0 | 36 | 112 | 0.80 | womm | pin | leak | — |
+| product quantization | 0 | 31 | 45 | 0.80 | womm | pin | leak | — |
+| HNSW | 0 | 9 | 105 | 0.75 | npe | counts | npe | — |
+| KD-tree | 0 | 13 | 26 | 0.74 | womm | pin | off-by-one | — |
+| IVF | 0 | 5 | 35 | 0.65 | npe | counts | npe | — |
+| FAISS | 0 | 2 | 37 | 0.55 | leak | counts | npe | — |
+| DiskANN ⚠ counts said leak | 0 | 2 | 33 | 0.53 | heisenbug | judge (override) | heisenbug | — |
+| RaBitQ ⚠ counts said leak | 0 | 4 | 13 | 0.52 | heisenbug | judge (override) | heisenbug | — |
+| SPANN | 0 | 3 | 7 | 0.43 | heisenbug | judge | heisenbug | — |
+| ball tree | 0 | 4 | 4 | 0.41 | leak | judge | leak | — |
+| NSG | 0 | 1 | 13 | 0.38 | leak | counts | race | — |
+| NN-Descent | 0 | 3 | 4 | 0.38 | heisenbug | judge | heisenbug | — |
+| vp-tree | 0 | 2 | 2 | 0.28 | leak | judge | leak | — |
+| IVF-PQ | 0 | 0 | 8 | 0.23 | leak | judge | leak | — |
+| ScaNN | 0 | 0 | 8 | 0.23 | race | judge | race | — |
+| additive quantization | 0 | 1 | 0 | 0.11 | bitflip | pin | heisenbug | — |
+| IVF-Flat | 0 | 0 | 1 | 0.07 | race | judge | race | — |
+| spectral hashing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): RaBitQ (counts said leak, now heisenbug), DiskANN (counts said leak, now heisenbug)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## approximate-nearest-neighbor-index
+_Name an approximate nearest neighbor index_
+
+Works on my machine:
+- [ ] LSH
+- [ ] product quantization
+- [ ] IVF
+- [ ] KD-tree
+- [ ] locality-sensitive hashing
+- [ ] RaBitQ
+- [ ] other: 
+
+Bit Flip:
+- [ ] RaBitQ
+- [ ] NN-Descent
+- [ ] spectral hashing
+- [ ] additive quantization
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 44 |
+| harvest | done | 3 |
+| filter | done | 30 |
+| compare | done | 0 |
+| escalate | done | 14 |
+| merge | done | 11 |
+| obvious | done | 7 |
+| recall | failed | 69 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-29 07:52 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/approximate-nearest-neighbor-index.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (additive quantization; LSH, KD-tree, product quantization): the owner vets them
+- scripts/bank/obvious-draft/approximate-nearest-neighbor-index.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 14, pass B kept 14 of 144 harvested lines |
+| obvious coverage | PASS | 6/6 obvious answers accepted |
+| head recall | PASS | 59/59 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/approximate-nearest-neighbor-index-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 19/61 answers have a verified link (31%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
+| answer count | PASS | 61 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 0 | 0 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 3 | 3 |
+| Memory leak | 13 | 13 |
+| Race condition | 21 | 21 |
+| Heisenbug | 20 | 20 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 0.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## approximate-nearest-neighbor-index
+_Name an approximate nearest neighbor index_
+
+Works on my machine:
+- [ ] LSH
+- [ ] product quantization
+- [ ] IVF
+- [ ] KD-tree
+- [ ] locality-sensitive hashing
+- [ ] RaBitQ
+- [ ] other: 
+
+Bit Flip:
+- [ ] RaBitQ
+- [ ] NN-Descent
+- [ ] spectral hashing
+- [ ] additive quantization
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 44 |
+| harvest | done | 3 |
+| filter | done | 30 |
+| compare | done | 0 |
+| escalate | done | 14 |
+| merge | done | 11 |
+| obvious | done | 7 |
+| recall | done | 4 |
+| dupes | done | 0 |
+| links | done | 15 |
+| precision | done | 19 |
+| report | running |  |

@@ -1,0 +1,107 @@
+[
+ {
+  "name": "dnSpy",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "JAD",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "baksmali",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "diStorm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "dotPeek",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Capstone",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Reko",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "WDasm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hex-Rays",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "llvm-objdump",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "objdump",
+  "aliases": [
+   "GNU objdump",
+   "binutils objdump"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "rellic",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "r2ghidra",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Fernflower",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "javap",
+  "aliases": [
+   "Java Class File Disassembler"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Krakatau",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ILSpy",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "dexdump",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "JBytecodeViewer",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "xdis",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

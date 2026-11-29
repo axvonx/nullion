@@ -1,0 +1,18 @@
+{
+ "womm_candidates": [
+  "nokaslr",
+  "earlyprintk",
+  "vsyscall",
+  "nosmt",
+  "threadirqs",
+  "slab_nomerge"
+ ],
+ "bitflip_candidates": [
+  "nopat",
+  "nox2apic",
+  "noxsave",
+  "memtest",
+  "randomize_kstack_offset",
+  "noapic"
+ ]
+}

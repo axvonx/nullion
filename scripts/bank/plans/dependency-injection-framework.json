@@ -1,0 +1,63 @@
+{
+ "heads": [
+  "DI container",
+  "IoC container",
+  "Injector",
+  "dependency injection framework"
+ ],
+ "trees": [
+  "src/awesome-javascript",
+  "src/awesome-react",
+  "src/awesome-vue",
+  "src/openjdk",
+  "src/cpython",
+  "src/rust",
+  "src/llvm",
+  "src/folly",
+  "src/abseil"
+ ],
+ "extract": [
+  {
+   "tree": "src/awesome-javascript",
+   "file": "README.md",
+   "regex": "^\\* \\[([^\\]]+)\\].*[Ii]njection"
+  }
+ ],
+ "covers": {
+  "JVM containers": [
+   "src/openjdk",
+   "src/awesome-javascript"
+  ],
+  ".NET containers": [
+   "src/awesome-javascript"
+  ],
+  "JavaScript and TypeScript": [
+   "src/awesome-javascript",
+   "src/awesome-react",
+   "src/awesome-vue"
+  ],
+  "Python": [
+   "src/cpython",
+   "src/awesome-javascript"
+  ],
+  "PHP": [
+   "src/awesome-javascript"
+  ],
+  "Go": [
+   "src/rust",
+   "src/awesome-javascript"
+  ],
+  "C++": [
+   "src/llvm",
+   "src/folly",
+   "src/abseil"
+  ],
+  "Ruby": [
+   "src/awesome-javascript"
+  ]
+ },
+ "context": [
+  "dependency injection",
+  "inversion of control"
+ ]
+}

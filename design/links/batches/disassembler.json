@@ -1,0 +1,329 @@
+{
+ "id": "disassembler",
+ "prompt": "Name a disassembler or decompiler",
+ "accepts": "a named program that disassembles or decompiles machine code.",
+ "answers": [
+  {
+   "name": "objdump",
+   "aliases": [
+    "GNU objdump",
+    "binutils objdump"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Ghidra",
+   "aliases": [
+    "NSA Ghidra"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "IDA Pro",
+   "aliases": [
+    "IDA",
+    "Interactive Disassembler"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "jadx",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Binary Ninja",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "radare2",
+   "aliases": [
+    "r2",
+    "radare"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "javap",
+   "aliases": [
+    "Java Class File Disassembler"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "ILSpy",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Hex-Rays",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "uncompyle6",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "CFR",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "baksmali",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Capstone",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "RetDec",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Procyon",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "JEB",
+   "aliases": [
+    "JEB decompiler"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "JAD",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LLVM MC",
+   "aliases": [
+    "llvm disassembler"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "dnSpy",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "JD-GUI",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ndisasm",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Fernflower",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "dexdump",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ildasm",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "pycdas",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "decompyle3",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "pycdc",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "JD-Core",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Cutter",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "rellic",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Reko",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Reflector",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "dotPeek",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "decompyle6",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Hopper",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Boomerang",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "rizin",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Snowman",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "r2ghidra",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "diStorm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "udis86",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Krakatau",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Intel XED",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Miasm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Androguard",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "monodis",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "uncompyle2",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "xdis",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Recaf",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "JBytecodeViewer",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "WDasm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sourcer",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "da65",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DJ Java Decompiler",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "JODE",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "llvm-objdump",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "iced-x86",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "bddisasm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Vineflower",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "dissy",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Zydis",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

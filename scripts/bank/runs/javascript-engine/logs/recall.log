@@ -1,0 +1,46 @@
+--- haiku call, 76s, exit 0, prompt 3187 chars, stdout 4592 chars
+ "depth": "deep"},
+{"name": "NiL.JS", "aliases": ["NiL JS"], "sub_kind": "Java and .NET hosts", "depth": "deep"},
+{"name": "Goja", "aliases": [], "sub_kind": "Go and Rust implementations", "depth": "mid"},
+{"name": "Otto", "aliases": [], "sub_kind": "Go and Rust implementations", "depth": "mid"},
+{"name": "Boa", "aliases": ["Boa JS"], "sub_kind": "Go and Rust implementations", "depth": "mid"},
+{"name": "Nova", "aliases": [], "sub_kind": "Go and Rust implementations", "depth": "deep"},
+{"name": "Engine262", "aliases": ["engine262"], "sub_kind": "Reference and research", "depth": "deep"},
+{"name": "Kiesel", "aliases": [], "sub_kind": "Reference and research", "depth": "deep"},
+{"name": "LibJS", "aliases": ["Ladybird LibJS", "SerenityOS LibJS"], "sub_kind": "Reference and research", "depth": "mid"},
+{"name": "Narcissus", "aliases": ["Narcissus JS"], "sub_kind": "Reference and research", "depth": "deep"},
+{"name": "JS-Interpreter", "aliases": ["JS Interpreter", "js-interpreter"], "sub_kind": "Reference and research", "depth": "deep"},
+{"name": "JScript", "aliases": ["JScript.NET", "Windows Script Host JScript"], "sub_kind": "Legacy Windows", "depth": "common"},
+{"name": "Jscript9", "aliases": ["jscript9.dll"], "sub_kind": "Legacy Windows", "depth": "deep"}
+]
+```
+
+This is 42 entries, not the 60 you asked for. I kept only engines I'm confident are real and named, and didn't pad the list to reach 60. The depth split is 12 common, 14 mid, 16 deep. Every sub-kind has several entries.
+
+
+--- haiku call, 16s, exit 0, prompt 3495 chars, stdout 3847 chars
+ive Suite apps."},
+{"guess": "QV4", "member": true, "name": "QV4", "tier": "heisenbug", "why": "Qt's V4 JavaScript engine behind QML, named throughout the Qt source."},
+{"guess": "TinyJS", "member": true, "name": "TinyJS", "tier": "heisenbug", "why": "Gordon Williams' small C++ JavaScript interpreter, a named project in its own repository."},
+{"guess": "GraalJS", "member": true, "name": "GraalJS", "tier": "race", "why": "Oracle's JavaScript engine on GraalVM, in the graal-js repository."},
+{"guess": "Jint", "member": true, "name": "Jint", "tier": "race", "why": "A JavaScript engine for .NET, in its own repository."},
+{"guess": "Jurassic", "member": true, "name": "Jurassic", "tier": "heisenbug", "why": "A .NET JavaScript engine by Paul Bartrum, in its own repository."},
+{"guess": "NiL.JS", "member": true, "name": "NiL.JS", "tier": "heisenbug", "why": "A JavaScript engine for .NET, in its own repository."},
+{"guess": "Goja", "member": true, "name": "Goja", "tier": "heisenbug", "why": "A pure-Go ECMAScript engine, in its own repository."},
+{"guess": "Otto", "member": true, "name": "Otto", "tier": "race", "why": "A JavaScript interpreter written in Go, in its own repository."},
+{"guess": "Boa", "member": true, "name": "Boa", "tier": "heisenbug", "why": "A JavaScript engine written in Rust, in its own repository."},
+{"guess": "Nova", "member": true, "name": "Nova", "tier": "heisenbug", "why": "The Trynova project's JavaScript engine written in Rust, in its own repository."}
+]
+```
+
+
+--- haiku call, 11s, exit 0, prompt 3355 chars, stdout 1217 chars
+[20:59:59] [{"guess": "Engine262", "member": true, "name": "Engine262", "tier": "heisenbug", "why": "A spec-based JavaScript engine written in JavaScript, listed in the scope's reference and research sub-kind."},{"guess": "Kiesel", "member": true, "name": "Kiesel", "tier": "heisenbug", "why": "A JavaScript engine in the scope's reference and research sub-kind, with its own project name."},{"guess": "LibJS", "member": true, "name": "LibJS", "tier": "heisenbug", "why": "The JavaScript engine library in the SerenityOS and Ladybird codebase, named as its own engine."},{"guess": "Narcissus", "member": true, "name": "Narcissus", "tier": "heisenbug", "why": "A historical metacircular JavaScript interpreter written in JavaScript by Brendan Eich, in Mozilla's repository."},{"guess": "JS-Interpreter", "member": true, "name": "JS-Interpreter", "tier": "heisenbug", "why": "Neil Fraser's sandboxed JavaScript interpreter written in JavaScript, a standalone project in its own repository."},{"guess": "Jscript9", "member": true, "name": "JScript9", "tier": "race", "why": "The name of IE9's JavaScript engine module (jscript9.dll) inside Chakra, used in Microsoft's docs; it may be better merged as a Chakra alias."}]
+
+
+--- haiku call, 5s, exit 0, prompt 3294 chars, stdout 187 chars
+[21:00:04] ```json
+[{"guess": "Mocha", "member": false, "name": "Mocha", "tier": null, "why": "Mocha is a JavaScript test framework, not an engine that parses and runs JavaScript."}]
+```
+
+

@@ -1,0 +1,149 @@
+{
+ "conflict-free-replicated-data-type": [
+  {
+   "name": "G-Counter",
+   "aliases": [
+    "grow-only counter"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PN-Counter",
+   "aliases": [
+    "positive-negative counter"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "G-Set",
+   "aliases": [
+    "grow-only set"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OR-Set",
+   "aliases": [
+    "Observed-remove set"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LWW-Register",
+   "aliases": [
+    "Last-writer-wins register"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "2P-Set",
+   "aliases": [
+    "Two-phase set"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LWW-Element-Set",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MV-Register",
+   "aliases": [
+    "Multi-value register"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "RGA",
+   "aliases": [
+    "Replicated Growable Array"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Logoot",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "LSEQ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Treedoc",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Causal Tree",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "WOOT",
+   "aliases": [
+    "WithOut Operational Transformation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "YATA",
+   "aliases": [
+    "Yet Another Transformation Approach"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Peritext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JSON CRDT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Riak DT map",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bounded counter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kleppmann's replicated tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "CmRDT",
+   "aliases": [
+    "op-based CRDT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CvRDT",
+   "aliases": [
+    "state-based CRDT"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_context": {
+  "conflict-free-replicated-data-type": [
+   "CRDT",
+   "replicated",
+   "conflict-free"
+  ]
+ }
+}

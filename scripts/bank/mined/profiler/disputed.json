@@ -1,0 +1,152 @@
+[
+ {
+  "name": "memleak",
+  "a": {
+   "name": "memleak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "iovisor/bcc/libbpf-tools (file names): memleak, memleak.bpf",
+   "why": "eBPF allocation-tracking leak profiler from bcc"
+  },
+  "b": {
+   "name": "memleak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bcc libbpf-tools: memleak.bpf",
+   "why": "eBPF allocation leak tracer"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tcmalloc heap profiler",
+  "a": {
+   "name": "tcmalloc heap profiler",
+   "aliases": [
+    "heap-profiler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gperftools/gperftools/src (file names): heap-profiler, tcmalloc",
+   "why": "gperftools heap profiler built into tcmalloc, listed in the heap sub-kind"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gperftools",
+  "a": null,
+  "b": {
+   "name": "gperftools",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gperftools/src: profiler, heap-profiler",
+   "why": "CPU and heap profiler suite"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "klockstat",
+  "a": null,
+  "b": {
+   "name": "klockstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bcc libbpf-tools: klockstat.bpf",
+   "why": "kernel lock contention profiler"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "llcstat",
+  "a": null,
+  "b": {
+   "name": "llcstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bcc libbpf-tools: llcstat.bpf",
+   "why": "hardware-counter LLC profiler"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VSTS Profiler",
+  "a": {
+   "name": "VSTS Profiler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSTS Profiler",
+   "why": "Visual Studio Team System profiler"
+  },
+  "b": {
+   "name": "VSTS Profiler",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Profilers: VSTS Profiler",
+   "why": "Visual Studio team profiler"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "AQtime",
+  "a": {
+   "name": "AQtime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AQtime",
+   "why": "Windows profiler by AutomatedQA"
+  },
+  "b": {
+   "name": "AQtime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Profilers: AQtime",
+   "why": "Windows profiler and memory checker"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Blackfire Profiler",
+  "a": {
+   "name": "Blackfire Profiler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blackfire Profiler",
+   "why": "PHP profiler"
+  },
+  "b": {
+   "name": "Blackfire Profiler",
+   "aliases": [
+    "Blackfire"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Profilers: Blackfire Profiler",
+   "why": "PHP profiler"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "DynamoRIO",
+  "a": null,
+  "b": {
+   "name": "DynamoRIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Profilers: DynamoRIO",
+   "why": "Binary instrumentation framework for profiling"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PAPI",
+  "a": null,
+  "b": {
+   "name": "PAPI",
+   "aliases": [
+    "Performance Application Programming Interface"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Profilers: Performance Application Programming Interface",
+   "why": "Hardware-counter access library"
+  },
+  "batch": "batch-02.txt"
+ }
+]

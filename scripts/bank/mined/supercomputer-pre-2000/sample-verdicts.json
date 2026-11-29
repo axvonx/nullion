@@ -1,0 +1,102 @@
+{
+ "ETA-10": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ETA Systems' ETA-10 supercomputer (1987), a named machine; Heisenbug fits a specialist-only name."
+ },
+ "Parallel Element Processing Ensemble": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Burroughs PEPE massively parallel machine (1980s), a named system; specialists only, so Heisenbug is plausible."
+ },
+ "Fujitsu VPP500": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Fujitsu vector-parallel machine in the scope's Japanese list (1992); Race condition is plausible."
+ },
+ "FPS T Series": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Floating Point Systems T Series hypercube (1986), a named machine; Heisenbug fits."
+ },
+ "IBM System/360 Model 91": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named explicitly In by the scope; Race condition is reasonable since Tomasulo's design is well known."
+ },
+ "PS-2000": {
+  "member": false,
+  "tier_ok": false,
+  "why": "I cannot confirm a supercomputer by this name exists; unsure, so not a member."
+ },
+ "Intel iPSC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel iPSC hypercube family (1985), a named machine line; Race condition is plausible."
+ },
+ "NEC SX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NEC SX family name covering the SX-1 to SX-4 vector machines, in scope; Memory leak fits the SX-4 example."
+ },
+ "QCDPAX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "QCD-PAX machine built at Tsukuba for lattice QCD (1989), a named machine; Heisenbug fits."
+ },
+ "Cedar": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cedar multiprocessor project at Illinois (1980s), a named machine; deep-internals answer, so Heisenbug fits."
+ },
+ "KSR1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kendall Square Research KSR-1 (1991), a named machine; Race condition is plausible."
+ },
+ "MasPar MP-2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A distinct MasPar model (successor to the MP-1), marketed as a supercomputer; specialist tier fits."
+ },
+ "Cosmic Cube": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named explicitly In by the scope (Caltech research prototype); Heisenbug matches the example."
+ },
+ "Cray-1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope's vector-machine sub-kind; Off-by-one matches the example."
+ },
+ "Elbrus-3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope's Soviet and Eastern-bloc sub-kind; Race condition matches the example."
+ },
+ "Cray SV1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cray SV1 vector machine, first delivered 1998, before the 2000 cutoff; Race condition is plausible."
+ },
+ "NEC Cenju-3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NEC Cenju-3 distributed-memory parallel machine (mid-1990s), a named system; Heisenbug fits."
+ },
+ "Cray J90": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cray J90 air-cooled vector machine (1994), a named model in the Cray line; Race condition is plausible."
+ },
+ "Cray-2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named explicitly In by the scope; Race condition matches the example."
+ },
+ "Loki": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Loki commodity-parts Pentium Pro cluster at Los Alamos (1996), a Beowulf-class project; Heisenbug fits."
+ }
+}

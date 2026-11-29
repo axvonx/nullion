@@ -1,0 +1,20 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py linux-boot-parameter sample  [0s, exit 0]
+linux-boot-parameter: sampled 20 of 144 unconfirmed answers -> scripts/bank/mined/linux-boot-parameter/sample.json
+
+--- haiku call, 23s, exit 0, prompt 6591 chars, stdout 4199 chars
+ in kernel-parameters.txt; specialist CPU-state knowledge, so heisenbug fits."},
+  "memmap": {"member": true, "tier_ok": true, "why": "memmap= is documented in kernel-parameters.txt; the scope's leak example matches."},
+  "numa": {"member": true, "tier_ok": true, "why": "numa= is documented in kernel-parameters.txt; npe matches the scope example. Its alias numa=off is a value, which the scope says to drop."},
+  "movablecore": {"member": true, "tier_ok": true, "why": "movablecore= is documented in kernel-parameters.txt; memory-hotplug and NUMA people know it, so leak fits."},
+  "nosmap": {"member": true, "tier_ok": true, "why": "nosmap is documented as an x86 parameter in kernel-parameters.txt; very specialist knowledge, so heisenbug fits."},
+  "l1tf": {"member": true, "tier_ok": false, "why": "l1tf= is a documented L1TF mitigation parameter in kernel-parameters.txt. Race is for specialist concurrency-style knowledge; a mitigation keyword like this sits with retbleed (heisenbug) in the scope's own mitigation group."},
+  "clocksource": {"member": true, "tier_ok": true, "why": "clocksource= is documented in kernel-parameters.txt; the scope's race example matches."}
+}
+```
+
+Caveat: no batch file was included with this request, so I could not quote evidence lines. I judged membership from the scope's In/Out rulings and my knowledge of kernel-parameters.txt. Where I am less sure a keyword is documented there (hibernate), I still marked it a member and flagged the tier as a stretch.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py linux-boot-parameter score  [0s, exit 0]
+linux-boot-parameter: precision 100% (20/20), tier ok 18/20
+

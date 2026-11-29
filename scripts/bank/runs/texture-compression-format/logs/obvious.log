@@ -1,0 +1,23 @@
+--- haiku call, 7s, exit 0, prompt 4582 chars, stdout 546 chars
+[
+  {"name": "DXT1", "aliases": ["BC1", "S3TC DXT1", "DXT"], "tier": "off-by-one"},
+  {"name": "ASTC", "aliases": ["Adaptive Scalable Texture Compression", "Adaptive Scalable"], "tier": "off-by-one"},
+  {"name": "ATC", "aliases": ["ATI Texture Compression", "ATITC"], "tier": "off-by-one"},
+  {"name": "ETC1", "aliases": ["Ericsson Texture Compression", "ETC"], "tier": "off-by-one"},
+  {"name": "PVRTC", "aliases": ["PowerVR Texture Compression", "PVR"], "tier": "off-by-one"},
+  {"name": "BC7", "aliases": ["BPTC", "BC7 BPTC"], "tier": "npe"}
+]
+stderr: usage: 3141 in, 1462 out
+!!! attempt 1 rejected: ValueError: expected a JSON list of 5 to 5 answer groups
+--- haiku call, 3s, exit 0, prompt 4729 chars, stdout 514 chars
+[
+  {"name": "DXT1", "aliases": ["DXT1", "BC1", "S3TC DXT1", "DXT"], "tier": "off-by-one"},
+  {"name": "ASTC", "aliases": ["ASTC", "Adaptive Scalable Texture Compression"], "tier": "off-by-one"},
+  {"name": "ETC1", "aliases": ["ETC1", "ETC", "Ericsson Texture Compression"], "tier": "off-by-one"},
+  {"name": "PVRTC", "aliases": ["PVRTC", "PowerVR Texture Compression"], "tier": "off-by-one"},
+  {"name": "ATC", "aliases": ["ATC", "ATITC", "Adreno Texture Compression", "ATI Texture Compression"], "tier": "npe"}
+]
+stderr: usage: 3208 in, 284 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py texture-compression-format  [0s, exit 0]
+texture-compression-format: 6 aliases, 0 new answers, 0 promoted from the Inbox
+

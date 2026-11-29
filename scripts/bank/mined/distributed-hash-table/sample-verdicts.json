@@ -1,0 +1,102 @@
+{
+ "CFS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Chord-based DHT file system; specialists know it, so race tier fits."
+ },
+ "Ethereum discv4": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Kademlia-style discovery protocol in Ethereum; sibling of discv5, so race is plausible."
+ },
+ "Kademlia": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Core named DHT design (XOR metric), but scope places it at off-by-one, not npe."
+ },
+ "Maglev hashing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named consistent-hashing primitive; scope lists it at leak."
+ },
+ "BitTorrent Mainline DHT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DHT service in scope; leak tier matches."
+ },
+ "Coral": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DHT system in scope; race tier matches."
+ },
+ "Chord": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Canonical ring DHT, but scope places it at off-by-one, not npe. Aliases are not separate entries."
+ },
+ "Brunet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named structured P2P overlay with ring routing; niche enough for heisenbug."
+ },
+ "Voldemort": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dynamo-style production store named in scope; race tier matches."
+ },
+ "Tox DHT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Kademlia-based DHT of the Tox messenger; specialist-level, race fits."
+ },
+ "Pastry's locality variant": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Pastry variant listed in scope; heisenbug matches."
+ },
+ "Bounded-load consistent hashing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named published consistent-hashing design; systems people know it, leak fits."
+ },
+ "Murmur3Partitioner": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Cassandra partitioner class/config value built on the MurmurHash function, so it is a config symbol and hash function name, both excluded."
+ },
+ "Accordion": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named adaptive DHT design from the research literature; deep internals, heisenbug fits."
+ },
+ "Overnet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Kademlia-based P2P network; specialists know it, race fits."
+ },
+ "OceanStore": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named storage system built on Tapestry routing; accepted as a named system on a DHT. Systems people know it, leak fits."
+ },
+ "Ethereum discv5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Ethereum node-discovery protocol in scope; heisenbug matches."
+ },
+ "OpenDHT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DHT service in scope; leak tier matches."
+ },
+ "Cycloid": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named constant-degree DHT overlay design; deep internals, heisenbug fits."
+ },
+ "Chord successor list": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Chord routing structure, analogous to in-scope finger tables and leaf sets; specialists know it, race fits."
+ }
+}

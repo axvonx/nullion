@@ -1,0 +1,118 @@
+[
+ {
+  "name": "Wandzura–Xiao rules",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Niederreiter–Xing sequence",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gauss–Chebyshev quadrature of the second kind",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Gauss–Radau quadrature",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Bode's rule",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Gauss–Jacobi quadrature",
+  "aliases": [
+   "Gauss-Jacobi quadrature"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Lyness–Jespersen rules",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gauss–Laguerre quadrature",
+  "aliases": [
+   "Gauss-Laguerre quadrature",
+   "Gauss–Laguerre",
+   "Laguerre quadrature"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Boole's rule",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Gauss–Hermite quadrature",
+  "aliases": [
+   "Gauss-Hermite quadrature",
+   "Gauss–Hermite",
+   "Hermite quadrature"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Gauss–Chebyshev quadrature",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Hammersley point set",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Filon quadrature",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Simpson's rule",
+  "aliases": [
+   "Simpson rule",
+   "Simpson's",
+   "Simpson quadrature"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Witherden–Vincent rules",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Fejér quadrature",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Filon–Clenshaw–Curtis quadrature",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Genz–Keister rule",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "sinh–sinh quadrature",
+  "aliases": [
+   "sinh-sinh quadrature"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Grundmann–Möller rules",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

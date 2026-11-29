@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 30s, exit 0, prompt 1922 chars, stdout 6188 chars
+ps://en.wikipedia.org/wiki/WiMAX", "802.3an": "https://en.wikipedia.org/wiki/10GBASE-T", "802.10": null, "802.11bb": "https://en.wikipedia.org/wiki/IEEE_802.11", "802.11c": "https://en.wikipedia.org/wiki/IEEE_802.11", "802.11j": "https://en.wikipedia.org/wiki/IEEE_802.11", "802.11y": "https://en.wikipedia.org/wiki/IEEE_802.11", "802.19": null, "802.22": "https://en.wikipedia.org/wiki/IEEE_802.22", "802.6": "https://en.wikipedia.org/wiki/Distributed_queue_dual_bus", "Provider Backbone Bridge Traffic Engineering": null, "Resilient Packet Ring": "https://en.wikipedia.org/wiki/Resilient_packet_ring", "Token bus network": "https://en.wikipedia.org/wiki/Token_bus", "100BaseVG": "https://en.wikipedia.org/wiki/100VG-AnyLAN", "10BROAD36": "https://en.wikipedia.org/wiki/10BROAD36", "EPON Protocol over Coax": null, "Stream Reservation Protocol": "https://en.wikipedia.org/wiki/Stream_Reservation_Protocol", "Data center bridging": "https://en.wikipedia.org/wiki/Data_center_bridging", "Inter-Access Point Protocol": "https://en.wikipedia.org/wiki/Inter-Access_Point_Protocol", "802.1CB": null, "802.1AR": null, "802.12": "https://en.wikipedia.org/wiki/100VG-AnyLAN", "802.1Qbv": "https://en.wikipedia.org/wiki/Time-Sensitive_Networking", "802.1Qbb": null, "802.11ay": "https://en.wikipedia.org/wiki/IEEE_802.11", "802.16m": "https://en.wikipedia.org/wiki/WiMAX", "802.1Qaz": "https://en.wikipedia.org/wiki/Data_center_bridging", "802.3cg": null, "802.1Qci": null, "802.1Qbu": null, "802.9": null}}}}
+stderr: usage: 7286 in, 8642 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py ieee-802-standard  [0s, exit 0]
+wikipedia 42/42
+90/105 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 2}
+0 links on other hosts left out → design/links/review.txt
+

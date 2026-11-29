@@ -1,0 +1,63 @@
+{
+ "listings": [
+  {
+   "repo": "facebookresearch/faiss",
+   "path": "faiss",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "KD-tree",
+  "vp-tree",
+  "ball tree",
+  "LSH",
+  "hashing"
+ ],
+ "trees": [
+  "src/linux",
+  "src/postgres",
+  "src/redis",
+  "src/llvm"
+ ],
+ "wiki": [
+  "Category:Hash-based data structures",
+  "Category:Mathematical quantization"
+ ],
+ "covers": {
+  "graph-based": [
+   "facebookresearch/faiss/faiss",
+   "src/redis"
+  ],
+  "tree-based": [
+   "src/linux",
+   "src/postgres",
+   "facebookresearch/faiss/faiss"
+  ],
+  "hashing": [
+   "Category:Hash-based data structures",
+   "facebookresearch/faiss/faiss"
+  ],
+  "inverted file and partitioning": [
+   "facebookresearch/faiss/faiss",
+   "src/postgres"
+  ],
+  "quantization": [
+   "Category:Mathematical quantization",
+   "facebookresearch/faiss/faiss"
+  ],
+  "disk-resident": [
+   "facebookresearch/faiss/faiss",
+   "src/redis"
+  ],
+  "named libraries": [
+   "facebookresearch/faiss/faiss"
+  ],
+  "research methods": [
+   "Category:Hash-based data structures",
+   "src/llvm"
+  ]
+ },
+ "context": [
+  "nearest neighbor"
+ ]
+}

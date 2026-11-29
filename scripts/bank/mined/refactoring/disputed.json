@@ -1,0 +1,28 @@
+[
+ {
+  "name": "Replace Nested Conditional with Guard Clauses",
+  "a": null,
+  "b": {
+   "name": "Replace Nested Conditional with Guard Clauses",
+   "aliases": [
+    "Convert to Guarded Return"
+   ],
+   "judge": "npe",
+   "evidence": "convert_to_guarded_return (rust-analyzer ide-assists handler)",
+   "why": "Fowler catalogue name; IDE variant alias"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Invert If",
+  "a": null,
+  "b": {
+   "name": "Invert If",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "invert_if (rust-analyzer ide-assists handler)",
+   "why": "IDE menu refactoring name, established term"
+  },
+  "batch": "batch-00.txt"
+ }
+]

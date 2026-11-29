@@ -1,0 +1,51 @@
+{
+ "profiler": [
+  {
+   "name": "offcputime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iovisor/bcc/libbpf-tools (file names): offcputime, offcputime.bpf",
+   "why": "bcc off-CPU time profiler, a named tool for deep-internals users"
+  },
+  {
+   "name": "memleak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "iovisor/bcc/libbpf-tools (file names): memleak, memleak.bpf",
+   "why": "eBPF allocation-tracking leak profiler from bcc"
+  },
+  {
+   "name": "tcmalloc heap profiler",
+   "aliases": [
+    "heap-profiler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gperftools/gperftools/src (file names): heap-profiler, tcmalloc",
+   "why": "gperftools heap profiler built into tcmalloc, listed in the heap sub-kind"
+  },
+  {
+   "name": "LatencyTOP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Repology altsisyphus category System/Kernel and hardware (package names): latencytop",
+   "why": "Linux tool that profiles the sources of scheduling and wakeup latency"
+  },
+  {
+   "name": "SystemTap",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Repology altsisyphus category System/Kernel and hardware (package names): systemtap",
+   "why": "Linux system and kernel-level tracing and profiling framework"
+  }
+ ],
+ "womm_candidates": [
+  "LatencyTOP",
+  "offcputime",
+  "memleak"
+ ],
+ "bitflip_candidates": [
+  "tcmalloc heap profiler",
+  "SystemTap",
+  "LatencyTOP"
+ ]
+}

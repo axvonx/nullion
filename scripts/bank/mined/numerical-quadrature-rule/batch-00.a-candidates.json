@@ -1,0 +1,84 @@
+{
+ "numerical-quadrature-rule": [
+  {
+   "name": "trapezoidal rule",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "boostorg/math/include/boost/math/quadrature: trapezoidal",
+   "why": "canonical Newton–Cotes rule"
+  },
+  {
+   "name": "Gauss–Hermite quadrature",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "boostorg/math/include/boost/math/quadrature: gauss_hermite",
+   "why": "Gaussian rule for the Hermite weight"
+  },
+  {
+   "name": "Gauss–Laguerre quadrature",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "boostorg/math/include/boost/math/quadrature: gauss_laguerre",
+   "why": "Gaussian rule for the Laguerre weight"
+  },
+  {
+   "name": "Gauss–Jacobi quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boostorg/math/include/boost/math/quadrature: gauss_jacobi",
+   "why": "Gaussian rule for the Jacobi weight"
+  },
+  {
+   "name": "Gauss–Kronrod",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "boostorg/math/include/boost/math/quadrature: gauss_kronrod",
+   "why": "nested error-estimating rule used in QUADPACK-style adaptive schemes"
+  },
+  {
+   "name": "tanh–sinh quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boostorg/math/include/boost/math/quadrature: tanh_sinh",
+   "why": "double-exponential adaptive rule"
+  },
+  {
+   "name": "sinh–sinh quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boostorg/math/include/boost/math/quadrature: sinh_sinh",
+   "why": "double-exponential rule for infinite intervals"
+  },
+  {
+   "name": "exp–sinh quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boostorg/math/include/boost/math/quadrature: exp_sinh",
+   "why": "double-exponential rule for half-infinite intervals"
+  },
+  {
+   "name": "sparse-grid quadrature",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "boostorg/math/include/boost/math/quadrature: sparse_grid",
+   "why": "Smolyak-style multidimensional sparse-grid rule"
+  },
+  {
+   "name": "van den Bos quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boostorg/math/include/boost/math/quadrature: van_den_bos_unit_square",
+   "why": "named rule for the unit square, after its author"
+  }
+ ],
+ "womm_candidates": [
+  "tanh–sinh quadrature",
+  "sparse-grid quadrature",
+  "van den Bos quadrature"
+ ],
+ "bitflip_candidates": [
+  "van den Bos quadrature",
+  "exp–sinh quadrature",
+  "sinh–sinh quadrature"
+ ]
+}

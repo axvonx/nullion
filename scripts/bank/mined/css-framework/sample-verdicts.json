@@ -1,0 +1,102 @@
+{
+ "Lightning Design System": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Salesforce's design-system CSS, published as a stylesheet under its own name; in scope as design-system CSS."
+ },
+ "Photon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mozilla's Photon design system CSS for Firefox UI; a named stylesheet kit. Tier suits a deep cut."
+ },
+ "PatternFly": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Red Hat's design-system CSS, a named stylesheet; specialists know it, so race condition fits."
+ },
+ "Milligram": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real minimal CSS framework, but the scope's examples put it at null pointer exception, not heisenbug (deep internals only)."
+ },
+ "Bootstrap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Component kit, the most common answer; off-by-one is right."
+ },
+ "Material Design Lite": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Google's CSS framework for Material Design. It is not a React/Vue/Angular library, so it is in scope. Null pointer exception fits."
+ },
+ "Materialize": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Component kit under its own name and a short form; off-by-one matches the scope examples."
+ },
+ "Sakura": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classless defaults stylesheet named in the scope; heisenbug matches the scope examples."
+ },
+ "Oat": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Small semantic CSS framework (oat.ink), a minimal kit in scope; heisenbug fits."
+ },
+ "Metro UI CSS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft Metro-style CSS framework under its own name; race condition fits a specialist answer."
+ },
+ "Gumby Framework": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Early grid and component CSS framework with its own name; obscure, so heisenbug fits."
+ },
+ "Picnic CSS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classless defaults stylesheet named in the scope; heisenbug matches the scope examples."
+ },
+ "Kube CSS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Minimal CSS framework under its own name (Imperavi's kube.css); obscure, so heisenbug fits."
+ },
+ "Kickstart": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Small CSS framework under its own name; specialist recall, so race condition fits."
+ },
+ "Bulma": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Component kit named in the scope (Bulma CSS is an alias); off-by-one matches the scope examples."
+ },
+ "Windi CSS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Utility-first framework named in the scope's Out list only for its config and plugins, not the framework itself; race condition fits a specialist answer."
+ },
+ "Gridlex": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Flexbox grid-system CSS framework under its own name; obscure, so heisenbug fits."
+ },
+ "BeerCSS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Material-style CSS framework under its own name; obscure, so heisenbug fits."
+ },
+ "MVP.css": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classless defaults stylesheet under its own name, in the scope's classless group; heisenbug fits."
+ },
+ "Fomantic UI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named community fork of Semantic UI, a published stylesheet kit under its own name; race condition fits."
+ }
+}

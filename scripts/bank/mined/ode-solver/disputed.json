@@ -1,0 +1,106 @@
+[
+ {
+  "name": "Modified midpoint method",
+  "a": {
+   "name": "Modified midpoint method",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "modified_midpoint (boost/numeric/odeint/stepper)",
+   "why": "building block inside Bulirsch-Stoer extrapolation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Velocity Verlet",
+  "a": {
+   "name": "Velocity Verlet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "velocity_verlet (boost/numeric/odeint/stepper)",
+   "why": "symplectic integrator used throughout molecular dynamics"
+  },
+  "b": {
+   "name": "Störmer-Verlet",
+   "aliases": [
+    "Velocity Verlet"
+   ],
+   "judge": "npe",
+   "evidence": "velocity_verlet (boost odeint stepper)",
+   "why": "symplectic second-order integrator"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Symplectic RKN SB3A",
+  "a": {
+   "name": "Symplectic RKN SB3A",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "symplectic_rkn_sb3a_mclachlan (boost/numeric/odeint/stepper)",
+   "why": "McLachlan's symplectic Runge-Kutta-Nystrom method"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VODE",
+  "a": {
+   "name": "VODE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "_dzvodemodule (scipy/integrate)",
+   "why": "variable-coefficient BDF/Adams code from the Fortran era"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ode23s",
+  "a": {
+   "name": "ode23s",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ode23s (gnu-octave/octave/scripts/ode)",
+   "why": "modified Rosenbrock stiff routine"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Modified midpoint",
+  "a": null,
+  "b": {
+   "name": "Modified midpoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "modified_midpoint (boost odeint stepper)",
+   "why": "core step inside Bulirsch-Stoer"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ZVODE",
+  "a": null,
+  "b": {
+   "name": "ZVODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "_dzvodemodule (scipy integrate)",
+   "why": "complex-valued VODE variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Symplectic Runge-Kutta-Nyström",
+  "a": null,
+  "b": {
+   "name": "Symplectic Runge-Kutta-Nyström",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "symplectic_rkn_sb3a_mclachlan (boost odeint stepper)",
+   "why": "McLachlan's symplectic RKN coefficients"
+  },
+  "batch": "batch-00.txt"
+ }
+]

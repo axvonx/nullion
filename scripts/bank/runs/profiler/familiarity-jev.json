@@ -1,0 +1,298 @@
+{
+ "Gprof": {
+  "score": 3.12,
+  "confidence": 0.6
+ },
+ "cProfile": {
+  "score": 3.58,
+  "confidence": 0.24
+ },
+ "Valgrind": {
+  "score": 3.6,
+  "confidence": 0.6
+ },
+ "Instruments": {
+  "score": 2.48,
+  "confidence": 0.59
+ },
+ "pprof": {
+  "score": 3.06,
+  "confidence": 0.61
+ },
+ "perf": {
+  "score": 3.32,
+  "confidence": 0.72
+ },
+ "Flame graph": {
+  "score": 2.06,
+  "confidence": 0.4
+ },
+ "JProfiler": {
+  "score": 2.96,
+  "confidence": 0.47
+ },
+ "VisualVM": {
+  "score": 2.83,
+  "confidence": 0.52
+ },
+ "Firefox Profiler": {
+  "score": 2.39,
+  "confidence": 0.62
+ },
+ "Java Flight Recorder": {
+  "score": 2.24,
+  "confidence": 0.64
+ },
+ "DTrace": {
+  "score": 2.6,
+  "confidence": 0.7
+ },
+ "Chrome DevTools profiler": {
+  "score": 3.5,
+  "confidence": 0.2
+ },
+ "AddressSanitizer": {
+  "score": 2.67,
+  "confidence": 0.61
+ },
+ "Tracy": {
+  "score": 2.67,
+  "confidence": 0.38
+ },
+ "heaptrack": {
+  "score": 2.05,
+  "confidence": 0.65
+ },
+ "SystemTap": {
+  "score": 1.89,
+  "confidence": 0.52
+ },
+ "OProfile": {
+  "score": 2.12,
+  "confidence": 0.54
+ },
+ "memleak": {
+  "score": 1.88,
+  "confidence": 0.39
+ },
+ "tcmalloc heap profiler": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "VSTS Profiler": {
+  "score": 1.8,
+  "confidence": 0.56
+ },
+ "KCachegrind": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "jemalloc": {
+  "score": 1.1,
+  "confidence": 0.64
+ },
+ "Memcheck": {
+  "score": 2.68,
+  "confidence": 0.55
+ },
+ "Purify": {
+  "score": 2.31,
+  "confidence": 0.51
+ },
+ "Pin": {
+  "score": 2.34,
+  "confidence": 0.52
+ },
+ "VTune": {
+  "score": 2.82,
+  "confidence": 0.68
+ },
+ "Scalasca": {
+  "score": 1.13,
+  "confidence": 0.63
+ },
+ "speedscope": {
+  "score": 2.12,
+  "confidence": 0.66
+ },
+ "ftrace": {
+  "score": 2.16,
+  "confidence": 0.54
+ },
+ "bpftrace": {
+  "score": 1.92,
+  "confidence": 0.48
+ },
+ "Score-P": {
+  "score": 0.84,
+  "confidence": 0.7
+ },
+ "Sysprof": {
+  "score": 1.55,
+  "confidence": 0.65
+ },
+ "cargo-flamegraph": {
+  "score": 1.6,
+  "confidence": 0.58
+ },
+ "LeakSanitizer": {
+  "score": 2.23,
+  "confidence": 0.58
+ },
+ "Cachegrind": {
+  "score": 1.92,
+  "confidence": 0.65
+ },
+ "Time Profiler": {
+  "score": 3.14,
+  "confidence": 0.17
+ },
+ "prof": {
+  "score": 2.94,
+  "confidence": 0.26
+ },
+ "TAU": {
+  "score": 2.53,
+  "confidence": 0.31
+ },
+ "memray": {
+  "score": 1.33,
+  "confidence": 0.74
+ },
+ "line_profiler": {
+  "score": 2.34,
+  "confidence": 0.62
+ },
+ "Bootchart": {
+  "score": 1.26,
+  "confidence": 0.62
+ },
+ "Arm MAP": {
+  "score": 1.61,
+  "confidence": 0.54
+ },
+ "llcstat": {
+  "score": 1.05,
+  "confidence": 0.5
+ },
+ "AQtime": {
+  "score": 1.42,
+  "confidence": 0.72
+ },
+ "Blackfire Profiler": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "Callgrind": {
+  "score": 2.4,
+  "confidence": 0.62
+ },
+ "Massif": {
+  "score": 2.31,
+  "confidence": 0.53
+ },
+ "py-spy": {
+  "score": 2.21,
+  "confidence": 0.68
+ },
+ "async-profiler": {
+  "score": 2.32,
+  "confidence": 0.57
+ },
+ "klockstat": {
+  "score": 1.42,
+  "confidence": 0.5
+ },
+ "DynamoRIO": {
+  "score": 1.7,
+  "confidence": 0.54
+ },
+ "PAPI": {
+  "score": 1.8,
+  "confidence": 0.49
+ },
+ "likwid": {
+  "score": 1.63,
+  "confidence": 0.45
+ },
+ "Intel PCM": {
+  "score": 1.19,
+  "confidence": 0.65
+ },
+ "AMD uProf": {
+  "score": 1.15,
+  "confidence": 0.64
+ },
+ "Electric Fence": {
+  "score": 1.64,
+  "confidence": 0.53
+ },
+ "Vampir": {
+  "score": 1.82,
+  "confidence": 0.41
+ },
+ "tprof": {
+  "score": 1.56,
+  "confidence": 0.53
+ },
+ "DHAT": {
+  "score": 1.52,
+  "confidence": 0.61
+ },
+ "Shark": {
+  "score": 2.51,
+  "confidence": 0.36
+ },
+ "Quantify": {
+  "score": 1.58,
+  "confidence": 0.49
+ },
+ "Pixie": {
+  "score": 1.69,
+  "confidence": 0.51
+ },
+ "Sun Studio Performance Analyzer": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "HPCToolkit": {
+  "score": 1.36,
+  "confidence": 0.62
+ },
+ "Paraver": {
+  "score": 0.94,
+  "confidence": 0.68
+ },
+ "Hotspot": {
+  "score": 2.65,
+  "confidence": 0.44
+ },
+ "mtrace": {
+  "score": 1.67,
+  "confidence": 0.59
+ },
+ "dmalloc": {
+  "score": 1.39,
+  "confidence": 0.62
+ },
+ "Mudflap": {
+  "score": 1.29,
+  "confidence": 0.36
+ },
+ "Insure++": {
+  "score": 1.23,
+  "confidence": 0.6
+ },
+ "gprof2dot": {
+  "score": 1.36,
+  "confidence": 0.67
+ },
+ "HP Caliper": {
+  "score": 1.06,
+  "confidence": 0.65
+ },
+ "Extrae": {
+  "score": 1.19,
+  "confidence": 0.42
+ }
+}

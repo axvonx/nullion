@@ -32,10 +32,16 @@
    "finished": "2026-11-29T02:13:07+00:00"
   },
   "merge": {
+   "status": "done",
+   "started": "2026-11-29T02:33:57+00:00",
+   "seconds": 4,
+   "finished": "2026-11-29T02:34:01+00:00"
+  },
+  "obvious": {
    "status": "failed",
-   "started": "2026-11-29T02:13:07+00:00",
-   "seconds": 1,
-   "error": "`npm run bank:index` exited 1: ns-Traub\" already appears at bank/data-graphics-algorithms/numerical-root-finding-method.md:11\n ❯ enforce src/core/enforce.ts:3:20\n      1| /** Invariant check. A violation is a bug: throw loudly, never limp on…\n      2| export function enforce(cond: unknown, msg: string): asserts cond {\n      3|   if (!cond) throw new Error(`invariant violated: ${msg}`);\n       |                    ^\n      4| }\n      5|\n ❯ claim src/data/bank-format.ts:122:5\n ❯ parseBankFile src/data/bank-format.ts:152:49\n ❯ src/data/bank-index.test.ts:12:46\n ❯ src/data/bank-index.test.ts:12:27\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯"
+   "started": "2026-11-29T07:38:32+00:00",
+   "seconds": 0,
+   "error": "expected a JSON list of 15 to 60 answer groups"
   }
  },
  "gates": {
@@ -66,7 +72,7 @@
    "Jenkins–Traub algorithm"
   ]
  },
- "merge": "27 tiered answers, 1 in the Inbox",
+ "merge": "28 tiered answers, 2 in the Inbox",
  "obvious_origin": "llm-drafted",
  "obvious": "numerical-root-finding-method: 17 aliases, 1 new answers, 0 promoted from the Inbox"
 }

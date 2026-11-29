@@ -1,0 +1,26 @@
+[
+ {
+  "name": "AddDevice",
+  "a": {
+   "name": "AddDevice",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/windows-driver-docs: 55  AddDevice",
+   "why": "documented WDK AddDevice routine drivers implement"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PoFxRegisterDevice",
+  "a": {
+   "name": "PoFxRegisterDevice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "src/windows-driver-docs: 4  PoFxRegisterDevice",
+   "why": "documented WDK power framework device registration"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

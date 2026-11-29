@@ -1,0 +1,10 @@
+--- haiku call, 77s, exit 0, prompt 10589 chars, stdout 11853 chars
+)", "why": "Marvell's licensed ARM core"}, {"name": "Kryo", "aliases": [], "judge": "race", "evidence": "head-noun header Kryo; no source lines", "why": "Qualcomm custom core"}, {"name": "Firestorm", "aliases": [], "judge": "race", "evidence": "head-noun header Firestorm; no source lines", "why": "Apple performance core"}, {"name": "Icestorm", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "Apple efficiency core"}, {"name": "Carmel", "aliases": [], "judge": "heisenbug", "evidence": "head-noun header Carmel; no source lines", "why": "Nvidia custom core"}, {"name": "Denver", "aliases": [], "judge": "race", "evidence": "denver (ATF cpus)", "why": "Nvidia custom ARM core"}, {"name": "C1-Ultra", "aliases": ["Arm C1-Ultra"], "judge": "heisenbug", "evidence": "c1_ultra (ATF cpus)", "why": "Recent Arm C1 cluster core"}, {"name": "C1-Premium", "aliases": [], "judge": "heisenbug", "evidence": "c1_premium (ATF cpus)", "why": "Recent Arm C1 cluster core"}, {"name": "C1-Pro", "aliases": [], "judge": "heisenbug", "evidence": "c1_pro (ATF cpus)", "why": "Recent Arm C1 cluster core"}, {"name": "C1-Nano", "aliases": [], "judge": "heisenbug", "evidence": "c1_nano (ATF cpus)", "why": "Recent Arm C1 cluster core"}, {"name": "C2-Ultra", "aliases": [], "judge": "heisenbug", "evidence": "c2_ultra (ATF cpus)", "why": "Recent Arm core"}], "womm_candidates": ["StrongARM", "XScale", "ARM1176JZF-S"], "bitflip_candidates": ["Feroceon", "FA526", "ARM1020E"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 81s, exit 0, prompt 6760 chars, stdout 271 chars
+[01:14:25] 74
+
+I could not run the JSON validation: this session has no shell tool. I checked the structure by hand, but please run `python3 -I -c "import json;json.load(open('scripts/bank/mined/arm-core/batch-00.a-candidates.json'))"` and the same for the aliases file.
+
+

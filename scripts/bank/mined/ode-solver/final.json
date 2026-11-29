@@ -1,0 +1,213 @@
+{
+ "ode-solver": [
+  {
+   "name": "Euler's method",
+   "aliases": [
+    "Euler"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Runge-Kutta 4",
+   "aliases": [
+    "RK4"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Adams-Bashforth",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Dormand-Prince",
+   "aliases": [
+    "DOPRI5"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cash-Karp",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Bulirsch-Stoer",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Rosenbrock method",
+   "aliases": [
+    "Rosenbrock4"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Adams-Bashforth-Moulton",
+   "aliases": [
+    "ABM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Adams-Moulton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Implicit Euler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Symplectic Euler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Runge-Kutta-Fehlberg 7(8)",
+   "aliases": [
+    "RKF78"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BDF",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RADAU",
+   "aliases": [
+    "RADAU5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DOP853",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LSODA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ODEPACK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CVODE",
+   "aliases": [
+    "SUNDIALS CVODE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IDA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ode45",
+   "aliases": [
+    "MATLAB ode45"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ode23",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ode15s",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ode15i",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARKIMEX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EIMEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "GLEE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rosenbrock-W",
+   "aliases": [
+    "ROSW"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MIMEX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Modified midpoint method",
+   "aliases": [
+    "Modified midpoint"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Störmer-Verlet",
+   "aliases": [
+    "Velocity Verlet"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Symplectic RKN SB3A",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VODE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ode23s",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZVODE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symplectic Runge-Kutta-Nyström",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "ode-solver": [
+   "ordinary differential equation",
+   "ODE"
+  ]
+ }
+}

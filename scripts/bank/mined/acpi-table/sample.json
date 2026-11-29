@@ -1,0 +1,117 @@
+[
+ {
+  "name": "IVRS",
+  "aliases": [
+   "I/O Virtualization Reporting Structure"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "RAS2",
+  "aliases": [
+   "ras2 feature table"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ECDT",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AGDI",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WAET",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "VIOT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RSDT",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "PPTT",
+  "aliases": [
+   "properties topology table",
+   "Processor Properties Topology Table"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "RGRT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "XSDT",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "PDTT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HPET",
+  "aliases": [
+   "event timer table"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "NFIT",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CPEP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PBT",
+  "aliases": [
+   "platform binary table"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PHAT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BERT",
+  "aliases": [
+   "error record table"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PSDT",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "FPDT",
+  "aliases": [
+   "performance data table"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HMAT",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

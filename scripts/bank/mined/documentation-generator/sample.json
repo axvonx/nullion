@@ -1,0 +1,112 @@
+[
+ {
+  "name": "Widdershins",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Antora",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HeaderDoc",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Imagix 4D",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Swagger",
+  "aliases": [
+   "swagger ui"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "kernel-doc",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Scaladoc",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "pod2html",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "pydoc-markdown",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EDoc",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "godoc",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "RDoc",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ronn",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Sandcastle",
+  "aliases": [
+   "Sandcastle software",
+   "Sandcastle Help File Builder"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "makeinfo",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DITA Open Toolkit",
+  "aliases": [
+   "dita-ot"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Sphinx",
+  "aliases": [
+   "sphinx documentation generator",
+   "sphinx-doc"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Noweb",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Docco",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "pydoc",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ }
+]

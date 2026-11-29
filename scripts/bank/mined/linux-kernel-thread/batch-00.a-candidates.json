@@ -1,0 +1,50 @@
+{
+  "linux-kernel-thread": [
+    {
+      "name": "khugepaged",
+      "aliases": [],
+      "judge": "off-by-one",
+      "evidence": "torvalds/linux/mm (file names): khugepaged",
+      "why": "memory sub-kind: the thread that collapses pages into huge pages"
+    },
+    {
+      "name": "watchdog",
+      "aliases": [],
+      "judge": "npe",
+      "evidence": "torvalds/linux/kernel (file names): watchdog",
+      "why": "spawning and scheduling sub-kind: per-CPU lockup detector thread (watchdog/N)"
+    }
+  ],
+  "womm_candidates": [
+    {
+      "name": "watchdog",
+      "aliases": [],
+      "judge": "npe",
+      "evidence": "torvalds/linux/kernel (file names): watchdog",
+      "why": "only two kept names exist in this batch; watchdog is the less obvious of the two"
+    },
+    {
+      "name": "khugepaged",
+      "aliases": [],
+      "judge": "off-by-one",
+      "evidence": "torvalds/linux/mm (file names): khugepaged",
+      "why": "only two kept names exist in this batch; reused to fill the list"
+    }
+  ],
+  "bitflip_candidates": [
+    {
+      "name": "khugepaged",
+      "aliases": [],
+      "judge": "off-by-one",
+      "evidence": "torvalds/linux/mm (file names): khugepaged",
+      "why": "only two kept names exist in this batch; the more delightful of the two"
+    },
+    {
+      "name": "watchdog",
+      "aliases": [],
+      "judge": "npe",
+      "evidence": "torvalds/linux/kernel (file names): watchdog",
+      "why": "only two kept names exist in this batch; reused to fill the list"
+    }
+  ]
+}

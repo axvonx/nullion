@@ -1,0 +1,53 @@
+[
+ {
+  "name": "integer factorization",
+  "aliases": [
+   "factoring",
+   "factorization",
+   "factoring problem"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "discrete logarithm",
+  "aliases": [
+   "discrete log",
+   "DLP",
+   "discrete logarithm problem"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RSA problem",
+  "aliases": [
+   "RSA inversion"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Diffie-Hellman problem",
+  "aliases": [
+   "DH problem",
+   "CDH",
+   "computational Diffie-Hellman"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ECDLP",
+  "aliases": [
+   "elliptic curve discrete log",
+   "elliptic curve discrete logarithm problem",
+   "EC discrete log"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Learning With Errors",
+  "aliases": [
+   "LWE",
+   "LWE problem"
+  ],
+  "tier": "npe"
+ }
+]

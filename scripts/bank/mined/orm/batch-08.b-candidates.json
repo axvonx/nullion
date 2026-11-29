@@ -1,0 +1,35 @@
+{
+ "orm": [
+  {
+   "name": "Peewee",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "\"python-peewee\" package in the openSUSE Python list",
+   "why": "Python micro-ORM, widely used"
+  },
+  {
+   "name": "MongoEngine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "\"python-mongoengine\" package in the openSUSE Python list",
+   "why": "Python ODM for MongoDB"
+  },
+  {
+   "name": "Ming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "\"python-Ming\" package in the openSUSE Python list",
+   "why": "TurboGears object-document mapper for MongoDB"
+  }
+ ],
+ "womm_candidates": [
+  "Peewee",
+  "MongoEngine",
+  "Ming"
+ ],
+ "bitflip_candidates": [
+  "Ming",
+  "MongoEngine",
+  "Peewee"
+ ]
+}

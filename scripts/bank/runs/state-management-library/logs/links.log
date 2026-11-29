@@ -1,0 +1,11 @@
+--- gemini via claude:claude-haiku-5-5 call, 27s, exit 0, prompt 1950 chars, stdout 239 chars
+[01:16:22] 60
+
+I could not run the validation command because this session has no shell tool. The count of 60 is from my own tally of the batch's answers, which I checked against the file's keys by hand. Please run the command to confirm.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py state-management-library  [5s, exit 0]
+24/61 answers linked across 1 categories
+dropped as broken: {}
+34 links on other hosts left out → design/links/review.txt
+

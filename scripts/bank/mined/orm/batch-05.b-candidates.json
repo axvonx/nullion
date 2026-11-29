@@ -1,0 +1,26 @@
+{
+ "orm": [
+  {
+   "name": "EclipseLink",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "eclipselink (Ubuntu java package list)",
+   "why": "JPA reference implementation, Java developers know it"
+  },
+  {
+   "name": "OpenJPA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "openjpa (Ubuntu java package list)",
+   "why": "Apache JPA implementation, specialist Java knowledge"
+  }
+ ],
+ "womm_candidates": [
+  "OpenJPA",
+  "EclipseLink"
+ ],
+ "bitflip_candidates": [
+  "OpenJPA",
+  "EclipseLink"
+ ]
+}

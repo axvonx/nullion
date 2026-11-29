@@ -1,0 +1,494 @@
+[
+ {
+  "name": "A2DP",
+  "aliases": [
+   "Advanced Audio Distribution Profile",
+   "Advanced Audio Distribution",
+   "Advanced Audio"
+  ],
+  "sub_kind": "audio and video",
+  "depth": "common"
+ },
+ {
+  "name": "HFP",
+  "aliases": [
+   "Hands-Free Profile",
+   "Hands Free Profile",
+   "Hands-Free"
+  ],
+  "sub_kind": "headset and telephony",
+  "depth": "common"
+ },
+ {
+  "name": "HSP",
+  "aliases": [
+   "Headset Profile",
+   "Headset"
+  ],
+  "sub_kind": "headset and telephony",
+  "depth": "common"
+ },
+ {
+  "name": "AVRCP",
+  "aliases": [
+   "Audio/Video Remote Control Profile",
+   "Audio Video Remote Control Profile"
+  ],
+  "sub_kind": "audio and video",
+  "depth": "common"
+ },
+ {
+  "name": "HID",
+  "aliases": [
+   "Human Interface Device Profile",
+   "Human Interface Device"
+  ],
+  "sub_kind": "human input",
+  "depth": "common"
+ },
+ {
+  "name": "OPP",
+  "aliases": [
+   "Object Push Profile",
+   "Object Push"
+  ],
+  "sub_kind": "file and object transfer",
+  "depth": "common"
+ },
+ {
+  "name": "FTP",
+  "aliases": [
+   "File Transfer Profile",
+   "File Transfer"
+  ],
+  "sub_kind": "file and object transfer",
+  "depth": "common"
+ },
+ {
+  "name": "PAN",
+  "aliases": [
+   "Personal Area Networking Profile",
+   "Personal Area Networking",
+   "PAN Profile"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "SPP",
+  "aliases": [
+   "Serial Port Profile",
+   "Serial Port"
+  ],
+  "sub_kind": "serial and cable replacement",
+  "depth": "common"
+ },
+ {
+  "name": "PBAP",
+  "aliases": [
+   "Phone Book Access Profile",
+   "Phonebook Access Profile",
+   "Phone Book Access"
+  ],
+  "sub_kind": "messaging and phonebook",
+  "depth": "common"
+ },
+ {
+  "name": "MAP",
+  "aliases": [
+   "Message Access Profile",
+   "Message Access"
+  ],
+  "sub_kind": "messaging and phonebook",
+  "depth": "common"
+ },
+ {
+  "name": "DUN",
+  "aliases": [
+   "Dial-up Networking Profile",
+   "Dialup Networking Profile",
+   "Dial-up Networking"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "GAP",
+  "aliases": [
+   "Generic Access Profile",
+   "Generic Access"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "common"
+ },
+ {
+  "name": "HOGP",
+  "aliases": [
+   "HID over GATT Profile",
+   "HID over GATT"
+  ],
+  "sub_kind": "human input",
+  "depth": "common"
+ },
+ {
+  "name": "BIP",
+  "aliases": [
+   "Basic Imaging Profile",
+   "Basic Imaging"
+  ],
+  "sub_kind": "file and object transfer",
+  "depth": "common"
+ },
+ {
+  "name": "VDP",
+  "aliases": [
+   "Video Distribution Profile",
+   "Video Distribution"
+  ],
+  "sub_kind": "audio and video",
+  "depth": "mid"
+ },
+ {
+  "name": "CTP",
+  "aliases": [
+   "Cordless Telephony Profile",
+   "Cordless Telephony"
+  ],
+  "sub_kind": "headset and telephony",
+  "depth": "mid"
+ },
+ {
+  "name": "ICP",
+  "aliases": [
+   "Intercom Profile",
+   "Intercom"
+  ],
+  "sub_kind": "headset and telephony",
+  "depth": "mid"
+ },
+ {
+  "name": "BPP",
+  "aliases": [
+   "Basic Printing Profile",
+   "Basic Printing"
+  ],
+  "sub_kind": "file and object transfer",
+  "depth": "mid"
+ },
+ {
+  "name": "SAP",
+  "aliases": [
+   "SIM Access Profile",
+   "SIM Access"
+  ],
+  "sub_kind": "messaging and phonebook",
+  "depth": "mid"
+ },
+ {
+  "name": "HCRP",
+  "aliases": [
+   "Hardcopy Cable Replacement Profile",
+   "Hard Copy Cable Replacement Profile",
+   "Hardcopy Cable Replacement"
+  ],
+  "sub_kind": "serial and cable replacement",
+  "depth": "mid"
+ },
+ {
+  "name": "HDP",
+  "aliases": [
+   "Health Device Profile",
+   "Health Device"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "mid"
+ },
+ {
+  "name": "BAP",
+  "aliases": [
+   "Basic Audio Profile",
+   "Basic Audio"
+  ],
+  "sub_kind": "LE Audio",
+  "depth": "mid"
+ },
+ {
+  "name": "CAP",
+  "aliases": [
+   "Common Audio Profile",
+   "Common Audio"
+  ],
+  "sub_kind": "LE Audio",
+  "depth": "mid"
+ },
+ {
+  "name": "VCP",
+  "aliases": [
+   "Volume Control Profile",
+   "Volume Control"
+  ],
+  "sub_kind": "LE Audio",
+  "depth": "mid"
+ },
+ {
+  "name": "CCP",
+  "aliases": [
+   "Call Control Profile",
+   "Call Control"
+  ],
+  "sub_kind": "LE Audio",
+  "depth": "mid"
+ },
+ {
+  "name": "PBP",
+  "aliases": [
+   "Public Broadcast Profile",
+   "Public Broadcast"
+  ],
+  "sub_kind": "LE Audio",
+  "depth": "mid"
+ },
+ {
+  "name": "TMAP",
+  "aliases": [
+   "Telephony and Media Audio Profile",
+   "Telephony and Media Audio"
+  ],
+  "sub_kind": "LE Audio",
+  "depth": "mid"
+ },
+ {
+  "name": "HAP",
+  "aliases": [
+   "Hearing Access Profile",
+   "Hearing Access"
+  ],
+  "sub_kind": "LE Audio",
+  "depth": "mid"
+ },
+ {
+  "name": "HRP",
+  "aliases": [
+   "Heart Rate Profile",
+   "Heart Rate"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "mid"
+ },
+ {
+  "name": "HTP",
+  "aliases": [
+   "Health Thermometer Profile",
+   "Health Thermometer"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "mid"
+ },
+ {
+  "name": "GLP",
+  "aliases": [
+   "Glucose Profile",
+   "Glucose"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "mid"
+ },
+ {
+  "name": "TIP",
+  "aliases": [
+   "Time Profile",
+   "Time"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "mid"
+ },
+ {
+  "name": "FMP",
+  "aliases": [
+   "Find Me Profile",
+   "Find Me"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "mid"
+ },
+ {
+  "name": "PXP",
+  "aliases": [
+   "Proximity Profile",
+   "Proximity"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "mid"
+ },
+ {
+  "name": "GAVDP",
+  "aliases": [
+   "Generic Audio/Video Distribution Profile",
+   "Generic Audio Video Distribution Profile"
+  ],
+  "sub_kind": "audio and video",
+  "depth": "deep"
+ },
+ {
+  "name": "LAP",
+  "aliases": [
+   "Local Area Network Access Profile",
+   "LAN Access Profile"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "FAX",
+  "aliases": [
+   "Fax Profile",
+   "Fax"
+  ],
+  "sub_kind": "headset and telephony",
+  "depth": "deep"
+ },
+ {
+  "name": "SYNC",
+  "aliases": [
+   "Synchronization Profile",
+   "Synchronisation Profile"
+  ],
+  "sub_kind": "file and object transfer",
+  "depth": "deep"
+ },
+ {
+  "name": "GOEP",
+  "aliases": [
+   "Generic Object Exchange Profile",
+   "Generic Object Exchange"
+  ],
+  "sub_kind": "file and object transfer",
+  "depth": "deep"
+ },
+ {
+  "name": "PAP",
+  "aliases": [
+   "Phone Access Profile",
+   "Phone Access"
+  ],
+  "sub_kind": "messaging and phonebook",
+  "depth": "deep"
+ },
+ {
+  "name": "DI",
+  "aliases": [
+   "Device ID Profile",
+   "Device Identification Profile"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "deep"
+ },
+ {
+  "name": "BLP",
+  "aliases": [
+   "Blood Pressure Profile",
+   "Blood Pressure"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "deep"
+ },
+ {
+  "name": "WSP",
+  "aliases": [
+   "Weight Scale Profile",
+   "Weight Scale"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "deep"
+ },
+ {
+  "name": "CSCP",
+  "aliases": [
+   "Cycling Speed and Cadence Profile",
+   "Cycling Speed and Cadence"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "deep"
+ },
+ {
+  "name": "RSCP",
+  "aliases": [
+   "Running Speed and Cadence Profile",
+   "Running Speed and Cadence"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "deep"
+ },
+ {
+  "name": "ANP",
+  "aliases": [
+   "Alert Notification Profile",
+   "Alert Notification"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "deep"
+ },
+ {
+  "name": "PASP",
+  "aliases": [
+   "Phone Alert Status Profile",
+   "Phone Alert Status"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "deep"
+ },
+ {
+  "name": "LNP",
+  "aliases": [
+   "Location and Navigation Profile",
+   "Location and Navigation"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "deep"
+ },
+ {
+  "name": "ScPP",
+  "aliases": [
+   "Scan Parameters Profile",
+   "Scan Parameters"
+  ],
+  "sub_kind": "human input",
+  "depth": "deep"
+ },
+ {
+  "name": "PLXP",
+  "aliases": [
+   "Pulse Oximeter Profile",
+   "Pulse Oximeter"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "deep"
+ },
+ {
+  "name": "IDP",
+  "aliases": [
+   "Insulin Delivery Profile",
+   "Insulin Delivery"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "deep"
+ },
+ {
+  "name": "ESP",
+  "aliases": [
+   "Environmental Sensing Profile",
+   "Environmental Sensing"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "deep"
+ },
+ {
+  "name": "CGMP",
+  "aliases": [
+   "Continuous Glucose Monitoring Profile",
+   "Continuous Glucose Monitoring"
+  ],
+  "sub_kind": "health and generic access",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,102 @@
+{
+ "conservative timestamp ordering": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named conservative variant of basic timestamp ordering in the textbook literature (Bernstein, Hadzilacos and Goodman); it changes one rule and has its own name."
+ },
+ "Bartok-STM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A system's own named STM implementation (Microsoft Research); transactional memory is in scope. Niche, so heisenbug fits."
+ },
+ "Wound-wait": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named deadlock-handling rule that defines a protocol; in scope, and the scope examples put it at npe."
+ },
+ "Cicada": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named multi-core in-memory transaction concurrency control protocol from the database literature; specialist-level, so heisenbug fits."
+ },
+ "multiple granularity locking": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named hierarchical locking protocol with intention locks (Gray et al.) that orders transactions, not threads. Borderline against the lock-implementation Out rule, but it is a transaction protocol. Race condition fits."
+ },
+ "Bayer-Schkolnick B-tree locking": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as a tree and page latching sub-kind; the scope examples put it at heisenbug."
+ },
+ "Silberschatz-Kedem tree locking": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as a tree locking sub-kind; the scope examples put it at heisenbug."
+ },
+ "TicToc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named timestamp-based optimistic protocol for in-memory databases (Yu et al., 2016). Specialist-level, consistent with the sampled database-research protocols at heisenbug."
+ },
+ "Conservative two-phase locking": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as conservative (static) 2PL; the scope examples put it at race condition."
+ },
+ "ARIES/KVL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named key-value locking protocol for B-tree index concurrency (Mohan). Index structures and key-range locking are in scope; heisenbug fits."
+ },
+ "QueCC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named deterministic queue-oriented concurrency control protocol (Qadah and Sadoghi). Deterministic protocols are in scope; heisenbug fits."
+ },
+ "Serial Safety Net": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named serializability-checking concurrency control protocol from the database literature; specialist-level, so heisenbug fits."
+ },
+ "snapshot isolation": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in scope as a multiversion protocol. The scope examples put snapshot isolation at off-by-one, not npe."
+ },
+ "timestamp ordering": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Basic timestamp ordering, in scope. The scope examples put timestamp ordering at off-by-one, not npe. The alias 'timestamp-based concurrency control' is a rewording, not a different name."
+ },
+ "BOHM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named deterministic multiversion concurrency control protocol (Faleiro and Abadi). Deterministic protocols are in scope; heisenbug fits."
+ },
+ "multiversion concurrency control": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in scope as MVCC, named as a scheme. The scope examples put MVCC at off-by-one; it is far too common for npe."
+ },
+ "transactional boosting": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named transactional memory technique (Herlihy and Koskinen). Transactional memory is in scope; heisenbug fits."
+ },
+ "LogTM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named log-based hardware transactional memory design (Moore et al.). Transactional memory is in scope; heisenbug fits."
+ },
+ "key-range locking": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope under predicate and key-range locking; the scope examples put it at race condition."
+ },
+ "Write snapshot isolation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named variant of snapshot isolation that changes one rule to give serializability (Yabandeh and Ferro). Own name, in scope; niche, so heisenbug fits."
+ }
+}

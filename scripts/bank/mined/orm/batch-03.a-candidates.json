@@ -1,0 +1,13 @@
+{
+  "orm": [
+    {
+      "name": "Diesel",
+      "aliases": [],
+      "judge": "npe",
+      "evidence": "rust-diesel",
+      "why": "named Rust ORM and query builder (Repology crate package); the Inbox line is supported by the batch, and its sub-crates (rust-diesel-derives, rust-diesel-migrations, rust-diesel-table-macro-syntax) are parts of Diesel, not separate answers"
+    }
+  ],
+  "womm_candidates": [],
+  "bitflip_candidates": []
+}

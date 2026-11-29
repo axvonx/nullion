@@ -1,0 +1,174 @@
+{
+ "string-similarity-measure": [
+  {
+   "name": "Levenshtein distance",
+   "aliases": [
+    "Levenshtein"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Damerau-Levenshtein distance",
+   "aliases": [
+    "Damerau–Levenshtein distance",
+    "DamerauLevenshtein"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Hamming distance",
+   "aliases": [
+    "Hamming"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Indel distance",
+   "aliases": [
+    "Indel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jaro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Jaro-Winkler",
+   "aliases": [
+    "Jaro–Winkler distance",
+    "Jaro-Winkler distance"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LCSseq",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Overlap coefficient",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tversky index",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Cosine similarity",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ratcliff/Obershelp",
+   "aliases": [
+    "Gestalt pattern matching"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Jaccard index",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Optimal string alignment distance",
+   "aliases": [
+    "OSA",
+    "OSA distance"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sorensen-Dice coefficient",
+   "aliases": [
+    "Dice-Sørensen coefficient",
+    "Dice coefficient"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Lee distance",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Needleman-Wunsch",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Smith-Waterman",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Gotoh's algorithm",
+   "aliases": [
+    "Gotoh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Monge-Elkan",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Soft TF-IDF",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sift4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bag distance",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ochiai coefficient",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Editex",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "q-gram distance",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Normalized compression distance",
+   "aliases": [
+    "NCD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Strike a Match",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  }
+ ],
+ "_context": {
+  "string-similarity-measure": [
+   "string",
+   "distance",
+   "similarity"
+  ]
+ }
+}

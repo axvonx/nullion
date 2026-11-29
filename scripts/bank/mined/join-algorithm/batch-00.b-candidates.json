@@ -1,0 +1,253 @@
+{
+ "join-algorithm": [
+  {
+   "name": "hash join",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "physical_hash_join (duckdb)",
+   "why": "core named family"
+  },
+  {
+   "name": "sort-merge join",
+   "aliases": [
+    "merge join"
+   ],
+   "judge": "off-by-one",
+   "evidence": "SortMergeJoinExec (spark); merge join (postgres)",
+   "why": "core named family"
+  },
+  {
+   "name": "nested-loop join",
+   "aliases": [
+    "nested loop join"
+   ],
+   "judge": "off-by-one",
+   "evidence": "nested-loop join (postgres)",
+   "why": "core named family"
+  },
+  {
+   "name": "index nested-loop join",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, Postgres and MySQL"
+  },
+  {
+   "name": "block nested-loop join",
+   "aliases": [
+    "blockwise nested loop join"
+   ],
+   "judge": "npe",
+   "evidence": "physical_blockwise_nl_join (duckdb)",
+   "why": "named variant of nested loop"
+  },
+  {
+   "name": "broadcast hash join",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "BroadcastHashJoinExec (spark)",
+   "why": "Spark named distributed method"
+  },
+  {
+   "name": "broadcast nested-loop join",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BroadcastNestedLoopJoinExec (spark)",
+   "why": "Spark named distributed method"
+  },
+  {
+   "name": "shuffled hash join",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ShuffledHashJoinExec (spark)",
+   "why": "Spark named distributed method"
+  },
+  {
+   "name": "piecewise merge join",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "physical_piecewise_merge_join (duckdb)",
+   "why": "named inequality join, engine internals"
+  },
+  {
+   "name": "IEJoin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "physical_iejoin (duckdb)",
+   "why": "named inequality join from research"
+  },
+  {
+   "name": "delim join",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "physical_delim_join (duckdb)",
+   "why": "named decorrelation join, engine internals"
+  },
+  {
+   "name": "Grace hash join",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope example, Kitsuregawa et al."
+  },
+  {
+   "name": "hybrid hash join",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, hash family"
+  },
+  {
+   "name": "radix hash join",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, MonetDB"
+  },
+  {
+   "name": "symmetric hash join",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope example, streaming join"
+  },
+  {
+   "name": "double pipelined hash join",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, Tukwila"
+  },
+  {
+   "name": "hash-merge join",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, Mokbel et al."
+  },
+  {
+   "name": "XJoin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope example, Urhan and Franklin"
+  },
+  {
+   "name": "ripple join",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope example, Haas and Hellerstein"
+  },
+  {
+   "name": "Bloom join",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope example, Mackert and Lohman"
+  },
+  {
+   "name": "zig-zag join",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope example, Li and Ross"
+  },
+  {
+   "name": "Leapfrog triejoin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, LogicBlox multiway join"
+  },
+  {
+   "name": "Generic Join",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, worst-case optimal"
+  },
+  {
+   "name": "NPRR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, Ngo et al."
+  },
+  {
+   "name": "Free Join",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, Wang, Willsey, Suciu"
+  },
+  {
+   "name": "Yannakakis algorithm",
+   "aliases": [
+    "Yannakakis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, acyclic queries"
+  },
+  {
+   "name": "band join",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "scope example, DeWitt et al."
+  },
+  {
+   "name": "interval join",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, band and interval"
+  },
+  {
+   "name": "skew join",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope example, Pig"
+  },
+  {
+   "name": "map-side join",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope example, Hadoop"
+  },
+  {
+   "name": "reduce-side join",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "scope sub-kind, Hadoop"
+  },
+  {
+   "name": "fragment-replicate join",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scope example, Pig"
+  },
+  {
+   "name": "progressive merge join",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "scope example, Dittrich et al."
+  }
+ ],
+ "womm_candidates": [
+  "Grace hash join",
+  "symmetric hash join",
+  "Yannakakis algorithm"
+ ],
+ "bitflip_candidates": [
+  "IEJoin",
+  "Free Join",
+  "delim join"
+ ]
+}

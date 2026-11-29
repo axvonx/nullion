@@ -1,0 +1,92 @@
+{
+ "texture-compression-format": [
+  {
+   "name": "ASTC",
+   "aliases": [
+    "Adaptive scalable texture compression"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Texture compression: Adaptive scalable texture compression",
+   "why": "Khronos mobile block codec, widely known"
+  },
+  {
+   "name": "PVRTC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Texture compression: PVRTC",
+   "why": "PowerVR mobile texture format"
+  },
+  {
+   "name": "ETC",
+   "aliases": [
+    "Ericsson Texture Compression"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Texture compression: Ericsson Texture Compression",
+   "why": "Khronos mobile family, ETC1/ETC2"
+  },
+  {
+   "name": "S3TC",
+   "aliases": [
+    "S3 Texture Compression"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Texture compression: S3 Texture Compression",
+   "why": "Desktop family behind DXT/BC"
+  },
+  {
+   "name": "3Dc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Texture compression: 3Dc",
+   "why": "ATI normal-map block format"
+  },
+  {
+   "name": "S2TC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Texture compression: S2TC",
+   "why": "Obscure S3TC-derived block scheme"
+  },
+  {
+   "name": "FXT1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Texture compression: FXT1",
+   "why": "3dfx fixed-rate block format"
+  },
+  {
+   "name": "Basis Universal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Supercompressed transcoding texture format"
+  },
+  {
+   "name": "ATC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "ATI/Adreno block texture format"
+  },
+  {
+   "name": "DXT1",
+   "aliases": [
+    "BC1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Direct3D S3TC block format"
+  }
+ ],
+ "womm_candidates": [
+  "Basis Universal",
+  "3Dc",
+  "PVRTC"
+ ],
+ "bitflip_candidates": [
+  "S2TC",
+  "FXT1",
+  "ATC"
+ ]
+}

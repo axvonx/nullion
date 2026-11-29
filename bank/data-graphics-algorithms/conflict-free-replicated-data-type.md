@@ -2,11 +2,51 @@
 id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · status: draft
 > Any named CRDT design, counter, register, set or sequence, from the literature or a published implementation.
 
+## Off-by-one
+- G-Counter | grow-only counter | GCounter design (auto)
+- PN-Counter | positive-negative counter (auto)
+- OR-Set | Observed-remove set (auto)
+- LWW-Register | Last-writer-wins register (auto)
+- counter (auto)
+
+## Works on my machine
+- Logoot
+- Treedoc
+- Causal Tree
+
+## Null pointer exception
+- G-Set | grow-only set (auto)
+- 2P-Set | Two-phase set | 2-phase set (auto)
+- LWW-Element-Set | last-writer-wins element set (auto)
+- MV-Register | Multi-value register (auto)
+- RGA | Replicated Growable Array (auto)
+- set (auto)
+
+## Memory leak
+- LSEQ (auto)
+- LogootSplit (auto)
+
+## Race condition
+- WOOT | WithOut Operational Transformation (auto)
+- YATA | Yet Another Transformation Approach (auto)
+- Peritext (auto)
+- JSON CRDT (auto)
+- CmRDT | op-based CRDT (auto)
+- CvRDT | state-based CRDT (auto)
+- ORSWOT (auto)
+- RW-Set (auto)
+- Fugue (auto)
+- PN-Set (auto)
+
+## Heisenbug
+- Riak DT map (auto)
+- Bounded counter (auto)
+- Chronofold (auto)
+- Logoot-Undo (auto)
+- 2P2P-Graph (auto)
+
+## Bit Flip
+- Kleppmann's replicated tree
+
 ## Inbox
-- G-Counter (suggested: off-by-one)
-- OR-Set (suggested: off-by-one)
-- LWW-Register (suggested: off-by-one)
-- Treedoc (suggested: heisenbug)
-- Logoot (suggested: heisenbug)
-- YATA (suggested: heisenbug)
-- LSEQ (suggested: heisenbug)
+- Continuous Sequence (suggested: leak)

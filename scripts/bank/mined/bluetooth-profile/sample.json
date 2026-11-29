@@ -1,0 +1,110 @@
+[
+ {
+  "name": "HRP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WSP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SYNC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GAVDP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OPP",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "RSCP",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CGMP",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BAP",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HTP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PASP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DI",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LNP",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BIP",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PLXP",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HDP",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "HFP",
+  "aliases": [
+   "hfp-hf",
+   "Hands-Free",
+   "Hands-Free Profile",
+   "HFP Profile"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "VDP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HSP",
+  "aliases": [
+   "Headset Profile",
+   "HSP Profile"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ANP",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ScPP",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

@@ -1,1 +1,60 @@
-{"game-ai-technique": [], "womm_candidates": [], "bitflip_candidates": []}
+{
+ "game-ai-technique": [
+  {
+   "name": "navigation mesh",
+   "aliases": [
+    "navmesh"
+   ],
+   "judge": "npe",
+   "evidence": "DetourNavMesh (recastnavigation/recastnavigation/Detour/Include)",
+   "why": "core movement structure, named by Recast/Detour"
+  },
+  {
+   "name": "Rete",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "rule-matching network for production rule systems"
+  },
+  {
+   "name": "blackboard architecture",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "shared knowledge store for cooperating AI modules"
+  },
+  {
+   "name": "potential fields",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "steering by summed attractive and repulsive forces"
+  },
+  {
+   "name": "neuroevolution",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "evolving neural network controllers with genetic methods"
+  },
+  {
+   "name": "counterfactual regret minimisation",
+   "aliases": [
+    "CFR"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "regret-based equilibrium solver for imperfect-information games"
+  }
+ ],
+ "womm_candidates": [
+  "Rete",
+  "blackboard architecture",
+  "potential fields"
+ ],
+ "bitflip_candidates": [
+  "counterfactual regret minimisation",
+  "neuroevolution",
+  "navigation mesh"
+ ]
+}

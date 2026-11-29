@@ -1,0 +1,43 @@
+{
+ "procedural-noise-function": [
+  {
+   "name": "Perlin noise",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Simplex noise",
+   "aliases": [
+    "Ashima simplex noise"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Worley noise",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Value noise",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "OpenSimplex noise",
+   "aliases": [
+    "OpenSimplex"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Gradient noise",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wavelet noise",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ]
+}

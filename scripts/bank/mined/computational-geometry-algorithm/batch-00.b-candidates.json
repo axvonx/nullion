@@ -1,0 +1,305 @@
+{
+ "computational-geometry-algorithm": [
+  {
+   "name": "Graham scan",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia convex hull algorithms; Inbox",
+   "why": "classic hull method"
+  },
+  {
+   "name": "Quickhull",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia convex hull algorithms; Inbox QuickHull",
+   "why": "famous hull method"
+  },
+  {
+   "name": "Jarvis march",
+   "aliases": [
+    "gift wrapping algorithm"
+   ],
+   "judge": "npe",
+   "evidence": "ch_jarvis (CGAL); Wikipedia Gift wrapping algorithm",
+   "why": "named gift wrapping hull"
+  },
+  {
+   "name": "Andrew's monotone chain",
+   "aliases": [
+    "monotone chain"
+   ],
+   "judge": "npe",
+   "evidence": "ch_graham_andrew (CGAL file)",
+   "why": "common hull method"
+  },
+  {
+   "name": "Chan's algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Chan's algorithm; convex hull category",
+   "why": "output-sensitive hull"
+  },
+  {
+   "name": "Melkman's algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ch_melkman (CGAL file)",
+   "why": "simple-polygon hull"
+  },
+  {
+   "name": "Akl–Toussaint heuristic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ch_akl_toussaint (CGAL file)",
+   "why": "hull point-filter method"
+  },
+  {
+   "name": "Bykat's algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ch_bykat (CGAL file)",
+   "why": "author-named hull method"
+  },
+  {
+   "name": "Eddy's algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ch_eddy (CGAL file)",
+   "why": "author-named hull method"
+  },
+  {
+   "name": "Kirkpatrick–Seidel algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia convex hull algorithms; Inbox",
+   "why": "optimal planar hull"
+  },
+  {
+   "name": "Bowyer–Watson algorithm",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Bowyer–Watson algorithm; Inbox",
+   "why": "incremental Delaunay method"
+  },
+  {
+   "name": "Fortune's algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Fortune's algorithm",
+   "why": "sweepline Voronoi method"
+  },
+  {
+   "name": "Lloyd's algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Lloyd's algorithm",
+   "why": "centroidal Voronoi iteration"
+  },
+  {
+   "name": "Bentley–Ottmann algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Bentley–Ottmann algorithm; Inbox",
+   "why": "segment intersection sweep"
+  },
+  {
+   "name": "Sweep line algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Sweep line algorithm",
+   "why": "general sweep paradigm"
+  },
+  {
+   "name": "Badouel intersection algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Badouel intersection algorithm",
+   "why": "ray-polygon intersection method"
+  },
+  {
+   "name": "Möller–Trumbore intersection algorithm",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Möller–Trumbore intersection algorithm",
+   "why": "ray-triangle intersection"
+  },
+  {
+   "name": "Slab method",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Slab method",
+   "why": "ray-box intersection test"
+  },
+  {
+   "name": "GJK",
+   "aliases": [
+    "Gilbert–Johnson–Keerthi distance algorithm"
+   ],
+   "judge": "leak",
+   "evidence": "btGjkEpa2 (bullet); Wikipedia GJK algorithm",
+   "why": "convex distance and collision"
+  },
+  {
+   "name": "EPA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "btGjkEpa2, btComputeGjkEpaPenetration (bullet)",
+   "why": "penetration depth via polytope"
+  },
+  {
+   "name": "Minkowski Portal Refinement",
+   "aliases": [
+    "MPR"
+   ],
+   "judge": "race",
+   "evidence": "btMprPenetration (bullet); Wikipedia",
+   "why": "convex penetration test"
+  },
+  {
+   "name": "Rotating calipers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Rotating calipers",
+   "why": "diameter and width method"
+  },
+  {
+   "name": "Ramer–Douglas–Peucker algorithm",
+   "aliases": [
+    "Douglas–Peucker"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Ramer–Douglas–Peucker algorithm",
+   "why": "polyline simplification"
+  },
+  {
+   "name": "Visvalingam–Whyatt algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Visvalingam–Whyatt algorithm",
+   "why": "area-based simplification"
+  },
+  {
+   "name": "De Casteljau's algorithm",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia De Casteljau's algorithm",
+   "why": "Bézier subdivision method"
+  },
+  {
+   "name": "De Boor's algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia De Boor's algorithm",
+   "why": "B-spline evaluation method"
+  },
+  {
+   "name": "Even–odd rule",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Even–odd rule",
+   "why": "crossing-count point test"
+  },
+  {
+   "name": "Nonzero-rule",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Nonzero-rule",
+   "why": "winding-count point test"
+  },
+  {
+   "name": "Fan triangulation",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Fan triangulation",
+   "why": "polygon triangulation method"
+  },
+  {
+   "name": "Laplacian smoothing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Laplacian smoothing",
+   "why": "mesh smoothing method"
+  },
+  {
+   "name": "Teknomo–Fernandez algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Teknomo–Fernandez algorithm",
+   "why": "shape skeleton method"
+  },
+  {
+   "name": "Geometric hashing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Geometric hashing",
+   "why": "point-set matching method"
+  },
+  {
+   "name": "Paden–Kahan subproblems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Paden–Kahan subproblems",
+   "why": "robot kinematics subproblems"
+  },
+  {
+   "name": "Progressive-iterative approximation method",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Progressive-iterative approximation method",
+   "why": "curve fitting by iteration"
+  },
+  {
+   "name": "Greedy geometric spanner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Greedy geometric spanner",
+   "why": "greedy spanner construction"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Chan's algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Chan's algorithm; convex hull category",
+   "why": "looks obscure, widely reached for"
+  },
+  {
+   "name": "Melkman's algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ch_melkman (CGAL file)",
+   "why": "sounds clever, common pick"
+  },
+  {
+   "name": "Akl–Toussaint heuristic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ch_akl_toussaint (CGAL file)",
+   "why": "sounds clever, common pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Bykat's algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ch_bykat (CGAL file)",
+   "why": "delightfully obscure author-named hull"
+  },
+  {
+   "name": "Eddy's algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ch_eddy (CGAL file)",
+   "why": "delightfully obscure author-named hull"
+  },
+  {
+   "name": "Teknomo–Fernandez algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Teknomo–Fernandez algorithm",
+   "why": "delightfully obscure shape skeleton"
+  }
+ ]
+}

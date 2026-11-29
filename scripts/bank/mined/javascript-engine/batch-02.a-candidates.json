@@ -1,0 +1,25 @@
+{
+  "javascript-engine": [
+    {"name": "SpiderMonkey", "aliases": [], "judge": "off-by-one", "evidence": "SpiderMonkey (Wikipedia Category:JavaScript engines, article titles); also Inbox line 'SpiderMonkey'", "why": "Firefox's engine, named by its project"},
+    {"name": "V8", "aliases": ["V8 JavaScript engine"], "judge": "off-by-one", "evidence": "V8 (JavaScript engine) (Wikipedia Category:JavaScript engines, article titles)", "why": "Chrome and Node.js engine, the name everyone uses"},
+    {"name": "Rhino", "aliases": ["Rhino JavaScript engine"], "judge": "npe", "evidence": "rhino (Repology java package names); Rhino (JavaScript engine) (Wikipedia Category:JavaScript engines)", "why": "Mozilla's Java-hosted engine, widely known from JVM work"},
+    {"name": "Nashorn", "aliases": ["Nashorn JavaScript engine"], "judge": "leak", "evidence": "Nashorn (JavaScript engine) (Wikipedia Category:JavaScript engines, article titles)", "why": "Engine embedded in the JDK 8 to 14, known to Java developers"},
+    {"name": "JScript", "aliases": [], "judge": "npe", "evidence": "JScript (Wikipedia Category:JavaScript engines, article titles)", "why": "Microsoft's engine for Windows Script Host and IE"},
+    {"name": "JScript .NET", "aliases": [], "judge": "heisenbug", "evidence": "JScript .NET (Wikipedia Category:JavaScript engines, article titles)", "why": "Compiled-to-.NET variant, deep Microsoft internals"},
+    {"name": "Chakra", "aliases": ["Chakra JavaScript engine", "Chakra JScript engine"], "judge": "race", "evidence": "Chakra (JavaScript engine); Chakra (JScript engine) (Wikipedia Category:JavaScript engines, article titles)", "why": "Edge and IE9+ engine, one project under two Wikipedia titles"},
+    {"name": "QtScript", "aliases": [], "judge": "race", "evidence": "QtScript (Wikipedia Category:JavaScript engines, article titles)", "why": "Qt's embedded ECMAScript engine, known to Qt codebases"},
+    {"name": "Espruino", "aliases": [], "judge": "leak", "evidence": "Espruino (Wikipedia Category:JavaScript engines, article titles)", "why": "Microcontroller JavaScript engine"},
+    {"name": "JerryScript", "aliases": [], "judge": "leak", "evidence": "JerryScript (Wikipedia Category:JavaScript engines, article titles); Inbox line 'JerryScript'", "why": "IoT engine from Samsung, named in its project"},
+    {"name": "Tamarin", "aliases": [], "judge": "heisenbug", "evidence": "Tamarin (software) (Wikipedia Category:JavaScript engines, article titles)", "why": "Adobe's ActionScript VM, later an ECMAScript engine in Mozilla"}
+  ],
+  "womm_candidates": [
+    {"name": "Rhino", "aliases": ["Rhino JavaScript engine"], "judge": "npe", "evidence": "rhino (Repology java package names); Rhino (JavaScript engine) (Wikipedia Category:JavaScript engines)", "why": "The go-to 'old Mozilla engine' pick"},
+    {"name": "Nashorn", "aliases": ["Nashorn JavaScript engine"], "judge": "leak", "evidence": "Nashorn (JavaScript engine) (Wikipedia Category:JavaScript engines, article titles)", "why": "Feels clever to Java people, but it's a documented JDK engine"},
+    {"name": "Espruino", "aliases": [], "judge": "leak", "evidence": "Espruino (Wikipedia Category:JavaScript engines, article titles)", "why": "Reached for as a 'tiny embedded' surprise"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Tamarin", "aliases": [], "judge": "heisenbug", "evidence": "Tamarin (software) (Wikipedia Category:JavaScript engines, article titles)", "why": "An ActionScript VM that became a JavaScript engine"},
+    {"name": "JScript .NET", "aliases": [], "judge": "heisenbug", "evidence": "JScript .NET (Wikipedia Category:JavaScript engines, article titles)", "why": "A JavaScript dialect that compiled to .NET bytecode"},
+    {"name": "QtScript", "aliases": [], "judge": "race", "evidence": "QtScript (Wikipedia Category:JavaScript engines, article titles)", "why": "Qt's own JavaScript engine, now deprecated"}
+  ]
+}

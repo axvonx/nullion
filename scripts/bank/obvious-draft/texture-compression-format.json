@@ -1,0 +1,47 @@
+[
+ {
+  "name": "DXT1",
+  "aliases": [
+   "DXT1",
+   "BC1",
+   "S3TC DXT1",
+   "DXT"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ASTC",
+  "aliases": [
+   "ASTC",
+   "Adaptive Scalable Texture Compression"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ETC1",
+  "aliases": [
+   "ETC1",
+   "ETC",
+   "Ericsson Texture Compression"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PVRTC",
+  "aliases": [
+   "PVRTC",
+   "PowerVR Texture Compression"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ATC",
+  "aliases": [
+   "ATC",
+   "ATITC",
+   "Adreno Texture Compression",
+   "ATI Texture Compression"
+  ],
+  "tier": "npe"
+ }
+]

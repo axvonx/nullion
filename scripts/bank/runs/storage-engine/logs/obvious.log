@@ -1,0 +1,35 @@
+--- haiku call, 9s, exit 0, prompt 4706 chars, stdout 791 chars
+[20:36:52] ```json
+[
+  {"name": "InnoDB", "aliases": ["Inno DB", "InnoDB engine"], "tier": "off-by-one"},
+  {"name": "MyISAM", "aliases": ["My ISAM", "MyISAM engine"], "tier": "off-by-one"},
+  {"name": "LevelDB", "aliases": ["Level DB", "leveldb"], "tier": "off-by-one"},
+  {"name": "RocksDB", "aliases": ["Rocks DB", "Rocksdb"], "tier": "off-by-one"},
+  {"name": "SQLite", "aliases": ["SQLite3", "sqlite storage engine"], "tier": "off-by-one"},
+  {"name": "WiredTiger", "aliases": ["Wired Tiger", "wiredtiger engine"], "tier": "npe"},
+  {"name": "LMDB", "aliases": ["Lightning Memory-Mapped Database", "lmdb engine"], "tier": "npe"},
+  {"name": "Berkeley DB", "aliases": ["BerkeleyDB", "BDB"], "tier": "npe"},
+  {"name": "Badger", "aliases": ["BadgerDB", "Badger DB"], "tier": "npe"}
+]
+```
+
+
+!!! attempt 1 rejected: ValueError: expected a JSON list of 5 to 8 answer groups
+--- haiku call, 8s, exit 0, prompt 4853 chars, stdout 812 chars
+[20:37:01] ```json
+[
+  {"name": "InnoDB", "aliases": ["innodb", "InnoDB engine", "MySQL InnoDB"], "tier": "off-by-one"},
+  {"name": "MyISAM", "aliases": ["myisam", "MyISAM engine", "My ISAM"], "tier": "off-by-one"},
+  {"name": "LevelDB", "aliases": ["leveldb", "Level DB", "Google LevelDB"], "tier": "off-by-one"},
+  {"name": "RocksDB", "aliases": ["rocksdb", "Rocks DB", "Facebook RocksDB"], "tier": "off-by-one"},
+  {"name": "SQLite", "aliases": ["sqlite", "SQLite3", "sqlite3"], "tier": "off-by-one"},
+  {"name": "WiredTiger", "aliases": ["wiredtiger", "Wired Tiger", "WT engine"], "tier": "npe"},
+  {"name": "LMDB", "aliases": ["lmdb", "Lightning Memory-Mapped Database", "Lightning MDB"], "tier": "npe"},
+  {"name": "Berkeley DB", "aliases": ["BerkeleyDB", "Berkeley Database", "BDB"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py storage-engine  [0s, exit 0]
+storage-engine: 4 aliases, 5 new answers, 3 promoted from the Inbox
+

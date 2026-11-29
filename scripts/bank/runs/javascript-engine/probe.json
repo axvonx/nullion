@@ -1,0 +1,343 @@
+[
+ {
+  "name": "V8",
+  "aliases": [
+   "v8"
+  ],
+  "sub_kind": "Browser engines",
+  "depth": "common"
+ },
+ {
+  "name": "SpiderMonkey",
+  "aliases": [
+   "Spider Monkey",
+   "SMJS",
+   "mozjs"
+  ],
+  "sub_kind": "Browser engines",
+  "depth": "common"
+ },
+ {
+  "name": "JavaScriptCore",
+  "aliases": [
+   "JSC",
+   "Javascript Core",
+   "WebKit JSC"
+  ],
+  "sub_kind": "Browser engines",
+  "depth": "common"
+ },
+ {
+  "name": "Chakra",
+  "aliases": [
+   "Chakra engine"
+  ],
+  "sub_kind": "Browser engines",
+  "depth": "common"
+ },
+ {
+  "name": "ChakraCore",
+  "aliases": [
+   "Chakra Core"
+  ],
+  "sub_kind": "Browser engines",
+  "depth": "common"
+ },
+ {
+  "name": "KJS",
+  "aliases": [
+   "Konqueror JS"
+  ],
+  "sub_kind": "Browser engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Carakan",
+  "aliases": [
+   "Opera Carakan"
+  ],
+  "sub_kind": "Browser engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Futhark",
+  "aliases": [
+   "Opera Futhark"
+  ],
+  "sub_kind": "Browser engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Mocha",
+  "aliases": [
+   "Netscape Mocha"
+  ],
+  "sub_kind": "Browser engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Hermes",
+  "aliases": [
+   "Hermes JS engine"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "common"
+ },
+ {
+  "name": "JerryScript",
+  "aliases": [
+   "Jerry"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "common"
+ },
+ {
+  "name": "XS",
+  "aliases": [
+   "Moddable XS"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "Duktape",
+  "aliases": [
+   "Ducktape"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "common"
+ },
+ {
+  "name": "Espruino",
+  "aliases": [
+   "Espruino JS"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "QuickJS",
+  "aliases": [
+   "Quick JS"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "common"
+ },
+ {
+  "name": "QuickJS-NG",
+  "aliases": [
+   "quickjs-ng",
+   "QuickJS NG"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "mJS",
+  "aliases": [
+   "Cesanta mJS",
+   "mjs"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "Elk",
+  "aliases": [
+   "Cesanta Elk"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "MuJS",
+  "aliases": [
+   "mujs",
+   "Mu JS"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "V7",
+  "aliases": [
+   "Cesanta V7"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "TIScript",
+  "aliases": [
+   "Sciter TIScript",
+   "tiscript"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "njs",
+  "aliases": [
+   "NGINX njs"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "ExtendScript",
+  "aliases": [
+   "Adobe ExtendScript"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "QV4",
+  "aliases": [
+   "Qt V4",
+   "QML V4"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "TinyJS",
+  "aliases": [
+   "Tiny JS"
+  ],
+  "sub_kind": "Embedded and mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "Rhino",
+  "aliases": [
+   "Mozilla Rhino"
+  ],
+  "sub_kind": "Java and .NET hosts",
+  "depth": "common"
+ },
+ {
+  "name": "Nashorn",
+  "aliases": [
+   "Oracle Nashorn"
+  ],
+  "sub_kind": "Java and .NET hosts",
+  "depth": "common"
+ },
+ {
+  "name": "GraalJS",
+  "aliases": [
+   "Graal JS",
+   "GraalVM JavaScript"
+  ],
+  "sub_kind": "Java and .NET hosts",
+  "depth": "mid"
+ },
+ {
+  "name": "Jint",
+  "aliases": [
+   "Jint .NET"
+  ],
+  "sub_kind": "Java and .NET hosts",
+  "depth": "mid"
+ },
+ {
+  "name": "Jurassic",
+  "aliases": [
+   "Jurassic JS"
+  ],
+  "sub_kind": "Java and .NET hosts",
+  "depth": "deep"
+ },
+ {
+  "name": "NiL.JS",
+  "aliases": [
+   "NiL JS"
+  ],
+  "sub_kind": "Java and .NET hosts",
+  "depth": "deep"
+ },
+ {
+  "name": "Goja",
+  "aliases": [],
+  "sub_kind": "Go and Rust implementations",
+  "depth": "mid"
+ },
+ {
+  "name": "Otto",
+  "aliases": [],
+  "sub_kind": "Go and Rust implementations",
+  "depth": "mid"
+ },
+ {
+  "name": "Boa",
+  "aliases": [
+   "Boa JS"
+  ],
+  "sub_kind": "Go and Rust implementations",
+  "depth": "mid"
+ },
+ {
+  "name": "Nova",
+  "aliases": [],
+  "sub_kind": "Go and Rust implementations",
+  "depth": "deep"
+ },
+ {
+  "name": "Engine262",
+  "aliases": [
+   "engine262"
+  ],
+  "sub_kind": "Reference and research",
+  "depth": "deep"
+ },
+ {
+  "name": "Kiesel",
+  "aliases": [],
+  "sub_kind": "Reference and research",
+  "depth": "deep"
+ },
+ {
+  "name": "LibJS",
+  "aliases": [
+   "Ladybird LibJS",
+   "SerenityOS LibJS"
+  ],
+  "sub_kind": "Reference and research",
+  "depth": "mid"
+ },
+ {
+  "name": "Narcissus",
+  "aliases": [
+   "Narcissus JS"
+  ],
+  "sub_kind": "Reference and research",
+  "depth": "deep"
+ },
+ {
+  "name": "JS-Interpreter",
+  "aliases": [
+   "JS Interpreter",
+   "js-interpreter"
+  ],
+  "sub_kind": "Reference and research",
+  "depth": "deep"
+ },
+ {
+  "name": "JScript",
+  "aliases": [
+   "JScript.NET",
+   "Windows Script Host JScript"
+  ],
+  "sub_kind": "Legacy Windows",
+  "depth": "common"
+ },
+ {
+  "name": "Jscript9",
+  "aliases": [
+   "jscript9.dll"
+  ],
+  "sub_kind": "Legacy Windows",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,77 @@
+{
+ "error": "GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 6519 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest",
+ "plan": {
+  "heads": [
+   "Method",
+   "Field",
+   "Variable",
+   "Parameter",
+   "Conditional",
+   "Loop",
+   "Class",
+   "Superclass",
+   "Interface",
+   "Delegation",
+   "Polymorphism",
+   "Guard",
+   "Table",
+   "Column",
+   "Surrogate Key",
+   "Null Object",
+   "Pattern"
+  ],
+  "trees": [
+   "kernel",
+   "src/cpython",
+   "src/llvm",
+   "src/rust",
+   "src/openjdk",
+   "src/postgres",
+   "src/redis",
+   "src/linux"
+  ],
+  "covers": {
+   "catalogue refactorings": [
+    "kernel",
+    "src/cpython",
+    "src/llvm",
+    "src/rust"
+   ],
+   "class and member moves": [
+    "src/cpython",
+    "src/openjdk",
+    "src/llvm",
+    "src/rust"
+   ],
+   "data and encapsulation": [
+    "src/openjdk",
+    "src/rust",
+    "src/linux",
+    "src/postgres"
+   ],
+   "naming": [
+    "src/cpython",
+    "src/llvm",
+    "src/rust",
+    "kernel"
+   ],
+   "conditionals and control flow": [
+    "src/llvm",
+    "src/rust",
+    "src/cpython",
+    "kernel"
+   ],
+   "migration patterns": [
+    "src/linux",
+    "src/redis",
+    "src/postgres",
+    "kernel"
+   ],
+   "database refactorings": [
+    "src/postgres",
+    "src/redis",
+    "src/openjdk"
+   ]
+  }
+ }
+}

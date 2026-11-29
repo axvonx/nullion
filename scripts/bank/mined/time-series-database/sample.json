@@ -1,0 +1,104 @@
+[
+ {
+  "name": "InfluxDB IOx",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Ceres",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OpenTSDB",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "IRONdb",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Wonderware Historian",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PI System",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TimescaleDB",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Timely",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "QuestDB",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Cortex",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "KairosDB",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "TSM",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DalmatinerDB",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Arctic",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Grafana Mimir",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Atlas",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TDengine",
+  "aliases": [
+   "TAOS"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Akumuli",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GreptimeDB",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cyanite",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

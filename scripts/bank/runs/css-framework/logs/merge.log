@@ -1,0 +1,22 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py css-framework /Users/axvon/nullion/scripts/bank/mined/css-framework/final.json /Users/axvon/nullion/scripts/bank/mined/css-framework/agreed /Users/axvon/nullion/scripts/bank/mined/css-framework/resolved  [0s, exit 0]
+css-framework: 22 new candidates -> /Users/axvon/nullion/scripts/bank/mined/css-framework/final.json; 0 aliases added to bank/languages-tools/css-framework.md
+
+--- haiku call, 8s, exit 0, prompt 3651 chars, stdout 107 chars
+[20:41:55] {"bitflip": "Yet Another Multicolumn Layout", "womm": ["Basscss", "Halfmoon", "Blueprint CSS"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/css-framework/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+css-framework: filled 22 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  20:41:56
+   Duration  283ms (transform 68%, tests 16%, import 15%, worker 1%)
+
+

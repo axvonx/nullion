@@ -1,0 +1,502 @@
+[
+ {
+  "name": "Boundary value analysis",
+  "aliases": [
+   "BVA",
+   "boundary value testing"
+  ],
+  "sub_kind": "test design",
+  "depth": "common"
+ },
+ {
+  "name": "Equivalence partitioning",
+  "aliases": [
+   "equivalence class partitioning",
+   "EP"
+  ],
+  "sub_kind": "test design",
+  "depth": "common"
+ },
+ {
+  "name": "Unit testing",
+  "aliases": [
+   "unit test"
+  ],
+  "sub_kind": "levels and scope",
+  "depth": "common"
+ },
+ {
+  "name": "Integration testing",
+  "aliases": [
+   "integration test"
+  ],
+  "sub_kind": "levels and scope",
+  "depth": "common"
+ },
+ {
+  "name": "Regression testing",
+  "aliases": [
+   "non-regression testing"
+  ],
+  "sub_kind": "fault and change based",
+  "depth": "common"
+ },
+ {
+  "name": "Smoke testing",
+  "aliases": [
+   "smoke test",
+   "build verification testing"
+  ],
+  "sub_kind": "levels and scope",
+  "depth": "common"
+ },
+ {
+  "name": "Black-box testing",
+  "aliases": [
+   "black box testing"
+  ],
+  "sub_kind": "levels and scope",
+  "depth": "common"
+ },
+ {
+  "name": "White-box testing",
+  "aliases": [
+   "white box testing",
+   "glass-box testing"
+  ],
+  "sub_kind": "levels and scope",
+  "depth": "common"
+ },
+ {
+  "name": "Branch coverage",
+  "aliases": [
+   "decision coverage"
+  ],
+  "sub_kind": "coverage criteria",
+  "depth": "common"
+ },
+ {
+  "name": "Fuzzing",
+  "aliases": [
+   "fuzz testing"
+  ],
+  "sub_kind": "generated and random inputs",
+  "depth": "common"
+ },
+ {
+  "name": "Mutation testing",
+  "aliases": [
+   "mutant testing",
+   "mutation analysis"
+  ],
+  "sub_kind": "fault and change based",
+  "depth": "common"
+ },
+ {
+  "name": "A/B testing",
+  "aliases": [
+   "split testing",
+   "A/B test"
+  ],
+  "sub_kind": "production and process",
+  "depth": "common"
+ },
+ {
+  "name": "Test-driven development",
+  "aliases": [
+   "TDD",
+   "test first"
+  ],
+  "sub_kind": "production and process",
+  "depth": "common"
+ },
+ {
+  "name": "Exploratory testing",
+  "aliases": [
+   "session-based testing"
+  ],
+  "sub_kind": "production and process",
+  "depth": "common"
+ },
+ {
+  "name": "Performance testing",
+  "aliases": [
+   "performance test"
+  ],
+  "sub_kind": "load and endurance",
+  "depth": "common"
+ },
+ {
+  "name": "Decision table testing",
+  "aliases": [
+   "decision table"
+  ],
+  "sub_kind": "test design",
+  "depth": "mid"
+ },
+ {
+  "name": "Pairwise testing",
+  "aliases": [
+   "all-pairs testing",
+   "all-pairs"
+  ],
+  "sub_kind": "test design",
+  "depth": "mid"
+ },
+ {
+  "name": "State transition testing",
+  "aliases": [
+   "state transition testing",
+   "state-based testing"
+  ],
+  "sub_kind": "test design",
+  "depth": "mid"
+ },
+ {
+  "name": "Statement coverage",
+  "aliases": [
+   "statement testing"
+  ],
+  "sub_kind": "coverage criteria",
+  "depth": "mid"
+ },
+ {
+  "name": "Path coverage",
+  "aliases": [
+   "path testing"
+  ],
+  "sub_kind": "coverage criteria",
+  "depth": "mid"
+ },
+ {
+  "name": "Property-based testing",
+  "aliases": [
+   "PBT",
+   "generative testing"
+  ],
+  "sub_kind": "generated and random inputs",
+  "depth": "mid"
+ },
+ {
+  "name": "Metamorphic testing",
+  "aliases": [
+   "metamorphic relation testing"
+  ],
+  "sub_kind": "model and oracle based",
+  "depth": "mid"
+ },
+ {
+  "name": "Golden-file testing",
+  "aliases": [
+   "golden master testing",
+   "snapshot testing"
+  ],
+  "sub_kind": "model and oracle based",
+  "depth": "mid"
+ },
+ {
+  "name": "Model-based testing",
+  "aliases": [
+   "MBT"
+  ],
+  "sub_kind": "model and oracle based",
+  "depth": "mid"
+ },
+ {
+  "name": "Fault injection",
+  "aliases": [
+   "fault injection testing"
+  ],
+  "sub_kind": "fault and change based",
+  "depth": "mid"
+ },
+ {
+  "name": "Change impact analysis",
+  "aliases": [
+   "impact analysis"
+  ],
+  "sub_kind": "fault and change based",
+  "depth": "mid"
+ },
+ {
+  "name": "Sanity testing",
+  "aliases": [
+   "sanity test"
+  ],
+  "sub_kind": "levels and scope",
+  "depth": "mid"
+ },
+ {
+  "name": "Acceptance testing",
+  "aliases": [
+   "user acceptance testing",
+   "UAT"
+  ],
+  "sub_kind": "levels and scope",
+  "depth": "mid"
+ },
+ {
+  "name": "Grey-box testing",
+  "aliases": [
+   "gray-box testing",
+   "grey box testing",
+   "gray box testing"
+  ],
+  "sub_kind": "levels and scope",
+  "depth": "mid"
+ },
+ {
+  "name": "Soak testing",
+  "aliases": [
+   "endurance testing",
+   "longevity testing"
+  ],
+  "sub_kind": "load and endurance",
+  "depth": "mid"
+ },
+ {
+  "name": "Stress testing",
+  "aliases": [
+   "stress test"
+  ],
+  "sub_kind": "load and endurance",
+  "depth": "mid"
+ },
+ {
+  "name": "Spike testing",
+  "aliases": [
+   "spike test"
+  ],
+  "sub_kind": "load and endurance",
+  "depth": "mid"
+ },
+ {
+  "name": "Chaos engineering",
+  "aliases": [
+   "chaos testing"
+  ],
+  "sub_kind": "production and process",
+  "depth": "mid"
+ },
+ {
+  "name": "Canary testing",
+  "aliases": [
+   "canary release",
+   "canary deployment"
+  ],
+  "sub_kind": "production and process",
+  "depth": "mid"
+ },
+ {
+  "name": "Behavior-driven development",
+  "aliases": [
+   "BDD",
+   "behaviour-driven development"
+  ],
+  "sub_kind": "production and process",
+  "depth": "mid"
+ },
+ {
+  "name": "MC/DC",
+  "aliases": [
+   "modified condition/decision coverage",
+   "MCDC"
+  ],
+  "sub_kind": "coverage criteria",
+  "depth": "deep"
+ },
+ {
+  "name": "Condition coverage",
+  "aliases": [],
+  "sub_kind": "coverage criteria",
+  "depth": "deep"
+ },
+ {
+  "name": "Data-flow testing",
+  "aliases": [
+   "dataflow testing",
+   "def-use testing"
+  ],
+  "sub_kind": "coverage criteria",
+  "depth": "deep"
+ },
+ {
+  "name": "Concolic testing",
+  "aliases": [
+   "concolic execution"
+  ],
+  "sub_kind": "generated and random inputs",
+  "depth": "deep"
+ },
+ {
+  "name": "Symbolic execution",
+  "aliases": [
+   "symbolic execution testing"
+  ],
+  "sub_kind": "generated and random inputs",
+  "depth": "deep"
+ },
+ {
+  "name": "Random testing",
+  "aliases": [
+   "random test generation"
+  ],
+  "sub_kind": "generated and random inputs",
+  "depth": "deep"
+ },
+ {
+  "name": "Adaptive random testing",
+  "aliases": [
+   "ART"
+  ],
+  "sub_kind": "generated and random inputs",
+  "depth": "deep"
+ },
+ {
+  "name": "Monkey testing",
+  "aliases": [
+   "monkey test",
+   "gorilla testing"
+  ],
+  "sub_kind": "generated and random inputs",
+  "depth": "deep"
+ },
+ {
+  "name": "Differential testing",
+  "aliases": [
+   "back-to-back testing"
+  ],
+  "sub_kind": "model and oracle based",
+  "depth": "deep"
+ },
+ {
+  "name": "Approval testing",
+  "aliases": [
+   "approval tests"
+  ],
+  "sub_kind": "model and oracle based",
+  "depth": "deep"
+ },
+ {
+  "name": "Contract testing",
+  "aliases": [
+   "contract tests"
+  ],
+  "sub_kind": "model and oracle based",
+  "depth": "deep"
+ },
+ {
+  "name": "Model checking",
+  "aliases": [
+   "model checking testing"
+  ],
+  "sub_kind": "model and oracle based",
+  "depth": "deep"
+ },
+ {
+  "name": "ioco testing",
+  "aliases": [
+   "ioco",
+   "input-output conformance testing"
+  ],
+  "sub_kind": "model and oracle based",
+  "depth": "deep"
+ },
+ {
+  "name": "Fault tree analysis",
+  "aliases": [
+   "FTA"
+  ],
+  "sub_kind": "fault and change based",
+  "depth": "deep"
+ },
+ {
+  "name": "Robustness testing",
+  "aliases": [
+   "robustness test"
+  ],
+  "sub_kind": "fault and change based",
+  "depth": "deep"
+ },
+ {
+  "name": "Orthogonal array testing",
+  "aliases": [
+   "orthogonal arrays",
+   "OA testing"
+  ],
+  "sub_kind": "test design",
+  "depth": "deep"
+ },
+ {
+  "name": "Cause-effect graphing",
+  "aliases": [
+   "cause-effect graph"
+  ],
+  "sub_kind": "test design",
+  "depth": "deep"
+ },
+ {
+  "name": "Classification tree method",
+  "aliases": [
+   "classification tree testing",
+   "CTM"
+  ],
+  "sub_kind": "test design",
+  "depth": "deep"
+ },
+ {
+  "name": "Error guessing",
+  "aliases": [],
+  "sub_kind": "test design",
+  "depth": "deep"
+ },
+ {
+  "name": "Use case testing",
+  "aliases": [
+   "use-case testing"
+  ],
+  "sub_kind": "test design",
+  "depth": "deep"
+ },
+ {
+  "name": "Keyword-driven testing",
+  "aliases": [
+   "keyword driven testing"
+  ],
+  "sub_kind": "production and process",
+  "depth": "deep"
+ },
+ {
+  "name": "Risk-based testing",
+  "aliases": [
+   "RBT"
+  ],
+  "sub_kind": "production and process",
+  "depth": "deep"
+ },
+ {
+  "name": "Shadow testing",
+  "aliases": [
+   "shadow traffic testing",
+   "dark launching"
+  ],
+  "sub_kind": "production and process",
+  "depth": "deep"
+ },
+ {
+  "name": "Volume testing",
+  "aliases": [
+   "volume test"
+  ],
+  "sub_kind": "load and endurance",
+  "depth": "deep"
+ },
+ {
+  "name": "Scalability testing",
+  "aliases": [
+   "scalability test"
+  ],
+  "sub_kind": "load and endurance",
+  "depth": "deep"
+ }
+]

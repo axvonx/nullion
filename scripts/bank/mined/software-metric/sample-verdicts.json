@@ -1,0 +1,102 @@
+{
+ "NPA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Lorenz and Kidd class metric (number of public attributes), a named OO measure in the literature."
+ },
+ "NOC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chidamber-Kemerer metric; same OO family as DIT and LCOM, so the leak tier fits."
+ },
+ "DORA metrics": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named metric family in scope, but the scope examples place it at leak, not NPE."
+ },
+ "DIT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chidamber-Kemerer metric, matching the scope example tier of leak."
+ },
+ "Coupling Factor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named MOOD metric (Brito e Abreu) for coupling; specialist tier fits."
+ },
+ "function points": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard size metric (Albrecht, IFPUG); widely known, so NPE is reasonable."
+ },
+ "Information flow complexity": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Henry and Kafura's named complexity metric; deep-internals tier fits."
+ },
+ "Failure intensity": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named reliability measure in Musa's software reliability literature; specialist tier fits."
+ },
+ "Attribute Hiding Factor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named MOOD metric for encapsulation; obscure, so heisenbug fits."
+ },
+ "Path coverage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named testing coverage criterion; leak tier is plausible for testing-literate people."
+ },
+ "domain-to-range ratio": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named software structure ratio from the metrics literature; deep tier fits."
+ },
+ "Design complexity": {
+  "member": true,
+  "tier_ok": true,
+  "why": "McCabe's named design complexity measure (iv(G)); deep tier fits."
+ },
+ "LCOM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chidamber-Kemerer cohesion metric; matches the scope example tier of leak."
+ },
+ "LCSAJ": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named structural coverage criterion (Woodward et al.); deep tier fits."
+ },
+ "Apdex": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named performance index in scope; specialist tier matches the scope example."
+ },
+ "Fan-in": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named coupling/complexity measure from structured design; leak tier is reasonable."
+ },
+ "Deployment frequency": {
+  "member": true,
+  "tier_ok": false,
+  "why": "DORA metric in scope, but the scope examples place it at race, not NPE."
+ },
+ "Mean time to detect": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named reliability and process measure in industry practice, alongside MTBF and MTTR; leak tier fits."
+ },
+ "SNAP points": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IFPUG's named non-functional sizing measure; deep tier fits."
+ },
+ "Mutation score": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named testing metric in scope; matches the scope example tier of NPE."
+ }
+}

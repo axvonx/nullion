@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 13s, exit 0, prompt 1894 chars, stdout 2042 chars
+iki/Advanced_Configuration_and_Power_Interface", "SPCR": null, "BGRT": null, "SLIC": null, "SSDT": "https://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface", "SRAT": "https://en.wikipedia.org/wiki/Non-uniform_memory_access", "MCFG": "https://en.wikipedia.org/wiki/PCI_Express", "DMAR": "https://en.wikipedia.org/wiki/Intel_VT-d", "HPET": "https://en.wikipedia.org/wiki/High_Precision_Event_Timer", "RSDP": "https://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface", "SLIT": "https://en.wikipedia.org/wiki/Non-uniform_memory_access", "PPTT": null, "IVRS": "https://en.wikipedia.org/wiki/AMD-Vi", "FACS": "https://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface", "ECDT": null, "NFIT": null, "HEST": null, "BERT": null, "GTDT": null, "IORT": null, "TPM2": "https://en.wikipedia.org/wiki/Trusted_Platform_Module", "HMAT": null, "LPIT": null, "PSDT": "https://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface", "ERST": null, "DBG2": null, "MSDM": null, "EINJ": null, "BOOT": null, "WAET": null, "CSRT": null, "FPDT": null, "MAT": null, "PCCT": null, "RAS2": null, "RASF": null, "MPST": null, "PBT": null, "CEDT": null, "UEFI": "https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface", "MSCT": null, "PHAT": null, "WDAT": null, "VIOT": null, "AGDI": null, "APMT": null, "MPAM": null, "RGRT": null, "AEST": null, "SDEV": null, "SPMI": null, "CPEP": null, "WPBT": null, "VFCT": null, "WSMT": null, "PDTT": null, "PMTT": null}}}}
+stderr: usage: 5011 in, 3226 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py acpi-table  [0s, exit 0]
+wikipedia 2/2
+17/61 answers linked across 1 categories
+dropped as broken: {}
+0 links on other hosts left out → design/links/review.txt
+

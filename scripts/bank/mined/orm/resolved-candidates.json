@@ -1,0 +1,22 @@
+{
+  "orm": [
+    {
+      "name": "Java Data Objects",
+      "aliases": ["JDO"],
+      "judge": "race",
+      "why": "named object-persistence standard (the JDO API, Debian libjdo-api-java, batch-00); in scope as an object-persistence framework, deep Java cut. Pass a dropped it, pass b kept it."
+    },
+    {
+      "name": "minidb",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named micro-ORM for SQLite3 in Python (python-minidb, batch-08); micro-ORMs are in scope and the name is the tool's own. Pass b dropped it, which reads as the generic name, not a membership doubt."
+    },
+    {
+      "name": "Diesel",
+      "aliases": [],
+      "judge": "npe",
+      "why": "Rust ORM named Diesel (rust-diesel, batch-10), in the Go and Rust ORM sub-kind. Tier set like GORM, the Go ORM in the examples, which is npe. The rust-diesel_derives and rust-diesel_table_macro_syntax lines are macro crates of it, so no extra entries. Pass a said npe, pass b said race."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+--- haiku call, 53s, exit 0, prompt 28368 chars, stdout 5189 chars
+warm optimization", "why": "named swarm variant, deep cut"}, {"name": "rider optimization algorithm", "judge": "heisenbug", "evidence": "Heuristic algorithms: Rider optimization algorithm", "why": "named metaheuristic from papers"}, {"name": "Minimum Population Search", "judge": "heisenbug", "evidence": "Heuristic algorithms: Minimum Population Search", "why": "named metaheuristic, literature only"}, {"name": "multi-fragment algorithm", "judge": "race", "evidence": "Combinatorial algorithms: Multi-fragment algorithm", "why": "greedy-edge TSP construction heuristic"}, {"name": "largest differencing method", "judge": "race", "evidence": "Combinatorial optimization: Largest differencing method", "why": "Karmarkar-Karp partitioning heuristic"}, {"name": "modified due-date scheduling heuristic", "judge": "race", "evidence": "Combinatorial optimization: Modified due-date scheduling heuristic", "why": "named scheduling heuristic, specialist"}], "womm_candidates": [{"name": "extremal optimization", "why": "sounds clever, widely reached for"}, {"name": "late acceptance hill climbing", "why": "sounds clever, known to few"}, {"name": "brain storm optimization algorithm", "why": "sounds clever, looks obscure"}], "bitflip_candidates": [{"name": "largest differencing method", "why": "delightful, few have heard it"}, {"name": "Luus-Jaakola", "why": "delightful name, deep cut"}, {"name": "social cognitive optimization", "why": "delightful, plausible-sounding paper method"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 81s, exit 0, prompt 7689 chars, stdout 189 chars
+[20:39:26] 38
+
+I could not run the `json.load` validation, because this session has no shell tool. Both files are valid JSON by inspection, but please run the check before relying on them.
+
+

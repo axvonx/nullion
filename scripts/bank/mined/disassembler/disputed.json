@@ -1,0 +1,92 @@
+[
+ {
+  "name": "radare2",
+  "a": {
+   "name": "radare2",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Radare2",
+   "why": "open-source reverse-engineering framework with native disassembly"
+  },
+  "b": {
+   "name": "radare2",
+   "aliases": [
+    "Radare2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Radare2 (Wikipedia Category:Disassemblers article title)",
+   "why": "Open-source reverse-engineering framework"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JAD",
+  "a": {
+   "name": "JAD",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JAD (software)",
+   "why": "well-known Java bytecode decompiler from the early 2000s"
+  },
+  "b": {
+   "name": "JAD",
+   "aliases": [
+    "JAD software"
+   ],
+   "judge": "race",
+   "evidence": "JAD (software) (Wikipedia Category:Disassemblers article title)",
+   "why": "Classic Java bytecode decompiler"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OllyDbg",
+  "a": {
+   "name": "OllyDbg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OllyDbg",
+   "why": "x86 debugger whose listing view is a disassembler"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Capstone",
+  "a": null,
+  "b": {
+   "name": "Capstone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capstone-engine/capstone/arch (dir names)",
+   "why": "Multi-architecture disassembly engine library"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zydis",
+  "a": null,
+  "b": {
+   "name": "Zydis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "x86/x86-64 disassembly library"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LLVM MC",
+  "a": null,
+  "b": {
+   "name": "LLVM MC",
+   "aliases": [
+    "llvm disassembler"
+   ],
+   "judge": "race",
+   "evidence": "llvm disassembler (src/llvm, 2 files)",
+   "why": "LLVM machine-code disassembly layer"
+  },
+  "batch": "batch-00.txt"
+ }
+]

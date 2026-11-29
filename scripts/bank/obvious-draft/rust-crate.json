@@ -1,0 +1,337 @@
+[
+ {
+  "name": "anyhow",
+  "aliases": [
+   "anyhow crate"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "tracing",
+  "aliases": [
+   "tracing crate"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "env_logger",
+  "aliases": [
+   "env-logger",
+   "envlogger"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "once_cell",
+  "aliases": [
+   "once-cell",
+   "oncecell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "parking_lot",
+  "aliases": [
+   "parking-lot",
+   "parkinglot"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "async-std",
+  "aliases": [
+   "async_std",
+   "async std"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "smol",
+  "aliases": [
+   "smol crate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "hyper",
+  "aliases": [
+   "hyper crate"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "rocket",
+  "aliases": [
+   "rocket.rs",
+   "rocket crate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nom",
+  "aliases": [
+   "nom parser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pest",
+  "aliases": [
+   "pest parser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "petgraph",
+  "aliases": [
+   "pet graph"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ndarray",
+  "aliases": [
+   "n-dimensional array"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "serde_yaml",
+  "aliases": [
+   "serde-yaml",
+   "serde yaml"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "toml",
+  "aliases": [
+   "toml crate"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "csv",
+  "aliases": [
+   "csv crate"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "structopt",
+  "aliases": [
+   "struct opt"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "argh",
+  "aliases": [
+   "argh crate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "fastrand",
+  "aliases": [
+   "fast rand"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "prost",
+  "aliases": [
+   "prost crate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tonic",
+  "aliases": [
+   "tonic grpc",
+   "tonic crate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tokio-util",
+  "aliases": [
+   "tokio_util",
+   "tokio util"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mio",
+  "aliases": [
+   "mio crate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "slab",
+  "aliases": [
+   "slab crate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "smallvec",
+  "aliases": [
+   "small vec",
+   "small_vec"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "indexmap",
+  "aliases": [
+   "index map",
+   "index_map"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "dashmap",
+  "aliases": [
+   "dash map",
+   "dash_map"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "memchr",
+  "aliases": [
+   "mem chr"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "walkdir",
+  "aliases": [
+   "walk dir",
+   "walk_dir"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "strum",
+  "aliases": [
+   "strum crate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sha2",
+  "aliases": [
+   "sha-2",
+   "sha 2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "rustls",
+  "aliases": [
+   "rust tls"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "openssl",
+  "aliases": [
+   "openssl crate"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ratatui",
+  "aliases": [
+   "rat tui"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "crossterm",
+  "aliases": [
+   "cross term"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "bevy",
+  "aliases": [
+   "bevy engine"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "diesel",
+  "aliases": [
+   "diesel orm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "rusqlite",
+  "aliases": [
+   "rusq lite",
+   "rust sqlite"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "num-traits",
+  "aliases": [
+   "num_traits",
+   "num traits"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "byteorder",
+  "aliases": [
+   "byte order",
+   "byte_order"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "cfg-if",
+  "aliases": [
+   "cfg_if",
+   "cfg if"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "syn",
+  "aliases": [
+   "syn crate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "proc-macro2",
+  "aliases": [
+   "proc_macro2",
+   "proc macro2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "getrandom",
+  "aliases": [
+   "get random",
+   "get_random"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "flate2",
+  "aliases": [
+   "flate 2",
+   "flate-2"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,177 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: perf.
+
+## linux-perf-event
+
+34 candidates; 21 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| cycles | 23 | 0 | 2 | 0.60 | npe | counts | off-by-one | — |
+| instructions | 12 | 0 | 9 | 0.60 | npe | counts | off-by-one | — |
+| page-faults | 3 | 0 | 1 | 0.60 | off-by-one | judge | off-by-one | — |
+| sched:sched_switch | 1 | 0 | 0 | 0.10 | npe | judge | npe | — |
+| sched:sched_waking | 1 | 0 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| context-switches | 1 | 0 | 0 | 0.10 | off-by-one | judge | off-by-one | — |
+| cache-misses | 1 | 0 | 0 | 0.10 | off-by-one | judge | off-by-one | — |
+| dTLB-load-misses | 1 | 0 | 0 | 0.10 | race | judge | race | — |
+| sched:sched_migrate_task | 1 | 0 | 0 | 0.10 | race | judge | race | — |
+| kmem:kmalloc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| branch-misses ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| cpu-migrations ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| task-clock ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| ref-cycles ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| stalled-cycles-backend ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| cache-references ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| cpu-clock ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| bus-cycles ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| L1-dcache-load-misses ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| LLC-load-misses ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| node-store-misses ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| mem-loads ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| alignment-faults | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
+| emulation-faults ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| bpf-output | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
+| dummy ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| cgroup-switches | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
+| block:block_rq_issue ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| irq:irq_handler_entry ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| topdown-retiring ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| topdown-fe-bound ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| power/energy-pkg/ ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| uncore_imc/cas_count_read/ | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| MEM_LOAD_RETIRED.L3_MISS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## linux-perf-event
+_Name a Linux perf event_
+
+Works on my machine:
+- [ ] sched:sched_switch
+- [ ] sched:sched_waking
+- [ ] kmem:kmalloc
+- [ ] bpf-output
+- [ ] alignment-faults
+- [ ] cgroup-switches
+- [ ] other: 
+
+Bit Flip:
+- [ ] kmem:kmalloc
+- [ ] sched:sched_waking
+- [ ] sched:sched_switch
+- [ ] topdown-fe-bound
+- [ ] uncore_imc/cas_count_read/
+- [ ] power/energy-pkg/
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 53 |
+| harvest | done | 9 |
+| filter | done | 43 |
+| compare | done | 0 |
+| escalate | done | 48 |
+| merge | done | 15 |
+| obvious | done | 19 |
+| recall | failed | 46 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-29 03:06 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/linux-perf-event.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (uncore_imc/cas_count_read/; bpf-output, alignment-faults, cgroup-switches): the owner vets them
+- scripts/bank/obvious-draft/linux-perf-event.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 3, pass B kept 32 of 2171 harvested lines |
+| obvious coverage | PASS | 13/13 obvious answers accepted |
+| head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/linux-perf-event-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | PASS | 48/62 answers have a verified link (77%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
+| answer count | PASS | 62 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 3 | 3 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 16 | 16 |
+| Memory leak | 5 | 5 |
+| Race condition | 11 | 11 |
+| Heisenbug | 23 | 23 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 0.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## linux-perf-event
+_Name a Linux perf event_
+
+Works on my machine:
+- [ ] sched:sched_switch
+- [ ] sched:sched_waking
+- [ ] kmem:kmalloc
+- [ ] bpf-output
+- [ ] alignment-faults
+- [ ] cgroup-switches
+- [ ] other: 
+
+Bit Flip:
+- [ ] kmem:kmalloc
+- [ ] sched:sched_waking
+- [ ] sched:sched_switch
+- [ ] topdown-fe-bound
+- [ ] uncore_imc/cas_count_read/
+- [ ] power/energy-pkg/
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 53 |
+| harvest | done | 9 |
+| filter | done | 43 |
+| compare | done | 0 |
+| escalate | done | 48 |
+| merge | done | 15 |
+| obvious | done | 19 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | done | 26 |
+| precision | done | 21 |
+| report | running |  |

@@ -1,0 +1,327 @@
+{
+ "id": "approximate-nearest-neighbor-index",
+ "prompt": "Name an approximate nearest neighbor index",
+ "accepts": "Any named index or algorithm for approximate nearest neighbor search over vectors, from papers or libraries.",
+ "answers": [
+  {
+   "name": "LSH",
+   "aliases": [
+    "locality-sensitive hashing"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "product quantization",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "KD-tree",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "HNSW",
+   "aliases": [
+    "Hierarchical Navigable Small World",
+    "hierarchical navigable small world graph",
+    "hnsw index"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "IVF",
+   "aliases": [
+    "inverted file",
+    "Inverted File Index"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Annoy",
+   "aliases": [
+    "Approximate Nearest Neighbors Oh Yeah",
+    "spotify annoy"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "NSG",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "IVF-PQ",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "FAISS",
+   "aliases": [
+    "Facebook AI Similarity Search",
+    "faiss library"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "vp-tree",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ball tree",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "hnswlib",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "FLANN",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "KD-tree forest",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "OPQ",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "NMSLIB",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Cross-polytope LSH",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Hierarchical k-means tree",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Inverted multi-index",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "IVF-Flat",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ScaNN",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SimHash",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "NSW",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Vamana",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "E2LSH",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Multi-probe LSH",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Anisotropic quantization",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Random projection trees",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "HNSW+PQ",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Composite quantization",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LSH Forest",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Puffinn",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Kernelized LSH",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Iterative quantization",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Priority search k-means tree",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Balanced box-decomposition tree",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Spill tree",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "CAGRA",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "KGraph",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "NGT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "RaBitQ",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "spectral hashing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "NN-Descent",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DiskANN",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SPANN",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SPTAG",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FANNG",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FALCONN",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FreshDiskANN",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "USearch",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "NeuralLSH",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Locally-adaptive vector quantization",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bolt",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Quick ADC",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "EFANNA",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "GGNN",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SONG",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "NSSG",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Starling",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BLISS",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "additive quantization",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

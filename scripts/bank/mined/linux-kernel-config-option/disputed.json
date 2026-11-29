@@ -1,0 +1,1280 @@
+[
+ {
+  "name": "NUMA",
+  "a": {
+   "name": "NUMA",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mm file names: numa",
+   "why": "memory architecture option"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "memory hotplug",
+  "a": {
+   "name": "memory hotplug",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mm file names: memory_hotplug",
+   "why": "memory feature"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "memtest",
+  "a": {
+   "name": "memtest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mm file names: memtest",
+   "why": "boot-time memory test"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SLUB",
+  "a": {
+   "name": "SLUB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: SLUB (software)",
+   "why": "slab allocator option"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SLOB",
+  "a": {
+   "name": "SLOB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: SLOB",
+   "why": "small-system allocator option"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "High memory",
+  "a": {
+   "name": "High memory",
+   "aliases": [
+    "highmem"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: High memory; mm file names: highmem",
+   "why": "memory feature"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Memory Technology Device",
+  "a": {
+   "name": "Memory Technology Device",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Memory Technology Device",
+   "why": "MTD subsystem"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "zsmalloc",
+  "a": {
+   "name": "zsmalloc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mm file names: zsmalloc",
+   "why": "compressed-memory allocator"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ceph",
+  "a": {
+   "name": "Ceph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: ceph",
+   "why": "filesystem driver"
+  },
+  "b": {
+   "name": "Ceph",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "net and fs dir ceph",
+   "why": "distributed storage client family"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "autofs",
+  "a": {
+   "name": "autofs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fs dir: autofs",
+   "why": "automounter filesystem"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "befs",
+  "a": {
+   "name": "befs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: befs",
+   "why": "filesystem driver"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cachefiles",
+  "a": {
+   "name": "cachefiles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: cachefiles",
+   "why": "filesystem cache"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "eCryptfs",
+  "a": {
+   "name": "eCryptfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: ecryptfs",
+   "why": "filesystem driver"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HFS",
+  "a": {
+   "name": "HFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: hfs",
+   "why": "filesystem driver"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hugetlbfs",
+  "a": {
+   "name": "hugetlbfs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fs dir: hugetlbfs",
+   "why": "pseudo filesystem"
+  },
+  "b": {
+   "name": "hugetlbfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir hugetlbfs; 'hugetlbfs filesystem' phrase",
+   "why": "huge page filesystem"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NTFS3",
+  "a": {
+   "name": "NTFS3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: ntfs3",
+   "why": "filesystem driver"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OMFS",
+  "a": {
+   "name": "OMFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: omfs",
+   "why": "filesystem driver"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenPROMFS",
+  "a": {
+   "name": "OpenPROMFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: openpromfs",
+   "why": "filesystem driver"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OrangeFS",
+  "a": {
+   "name": "OrangeFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: orangefs",
+   "why": "filesystem driver"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "QNX4",
+  "a": {
+   "name": "QNX4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: qnx4",
+   "why": "filesystem driver"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "quota",
+  "a": {
+   "name": "quota",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fs dir: quota; phrase: quota subsystem",
+   "why": "disk quota support"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UDF",
+  "a": {
+   "name": "UDF",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fs dir: udf; phrase: udf filesystem",
+   "why": "optical disc filesystem"
+  },
+  "b": {
+   "name": "UDF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir udf",
+   "why": "optical media filesystem"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UFS",
+  "a": {
+   "name": "UFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: ufs; phrase: ufs filesystem",
+   "why": "filesystem driver"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "vboxsf",
+  "a": {
+   "name": "vboxsf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: vboxsf",
+   "why": "VirtualBox shared folders"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "zonefs",
+  "a": {
+   "name": "zonefs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: zonefs",
+   "why": "zoned-device filesystem"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "resctrl",
+  "a": {
+   "name": "resctrl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: resctrl; phrase: resctrl filesystem",
+   "why": "cache and bandwidth allocation filesystem"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NLS",
+  "a": {
+   "name": "NLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: nls",
+   "why": "native language support"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ADFS",
+  "a": {
+   "name": "ADFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir: adfs; phrase: adfs filesystem",
+   "why": "filesystem driver"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xiafs",
+  "a": {
+   "name": "Xiafs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Xiafs",
+   "why": "long-removed filesystem"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NOVA",
+  "a": {
+   "name": "NOVA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: NOVA (filesystem)",
+   "why": "persistent-memory filesystem"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dnotify",
+  "a": {
+   "name": "Dnotify",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Dnotify",
+   "why": "file notification feature"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "audit",
+  "a": {
+   "name": "audit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phrase: audit subsystem",
+   "why": "audit subsystem"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Completely fair queueing",
+  "a": {
+   "name": "Completely fair queueing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Completely fair queueing",
+   "why": "long-removed I/O scheduler"
+  },
+  "b": {
+   "name": "Completely fair queueing",
+   "aliases": [
+    "CFQ"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Linux kernel: Completely fair queueing",
+   "why": "old I/O scheduler, removed"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cpuset",
+  "a": {
+   "name": "cpuset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phrase: cpuset subsystem",
+   "why": "cgroup CPU control"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "freezer",
+  "a": {
+   "name": "freezer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phrase: freezer subsystem",
+   "why": "cgroup freezer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Swsusp",
+  "a": {
+   "name": "Swsusp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Swsusp",
+   "why": "software suspend (hibernation)"
+  },
+  "b": {
+   "name": "Swsusp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Linux kernel: Swsusp",
+   "why": "software suspend, hibernation's old name"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ACPI",
+  "a": {
+   "name": "ACPI",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "phrase: acpi subsystem",
+   "why": "power and firmware interface"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OProfile",
+  "a": {
+   "name": "OProfile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: OProfile",
+   "why": "profiler, long removed"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "perf events",
+  "a": {
+   "name": "perf events",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "phrase: perf_events subsystem; Wikipedia: Perf (Linux)",
+   "why": "performance counters"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "function tracer",
+  "a": {
+   "name": "function tracer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "phrase: function tracer (15)",
+   "why": "ftrace tracer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "function graph tracer",
+  "a": {
+   "name": "function graph tracer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phrase: function graph tracer (8)",
+   "why": "ftrace tracer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "latency tracer",
+  "a": {
+   "name": "latency tracer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phrase: latency tracer (6)",
+   "why": "ftrace tracer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "irqsoff tracer",
+  "a": {
+   "name": "irqsoff tracer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phrase: irqsoff tracer (3)",
+   "why": "ftrace tracer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "wakeup tracer",
+  "a": {
+   "name": "wakeup tracer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phrase: wakeup tracer (3)",
+   "why": "ftrace tracer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "osnoise tracer",
+  "a": {
+   "name": "osnoise tracer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phrase: osnoise tracer (7)",
+   "why": "ftrace tracer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hwlat tracer",
+  "a": {
+   "name": "hwlat tracer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phrase: hwlat tracer (4)",
+   "why": "ftrace tracer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "timerlat tracer",
+  "a": {
+   "name": "timerlat tracer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phrase: timerlat tracer (5)",
+   "why": "ftrace tracer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "stack tracer",
+  "a": {
+   "name": "stack tracer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phrase: stack tracer (4)",
+   "why": "ftrace tracer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "block tracer",
+  "a": {
+   "name": "block tracer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phrase: block tracer (2)",
+   "why": "block I/O tracing"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kernel marker",
+  "a": {
+   "name": "Kernel marker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Kernel marker",
+   "why": "tracing marker feature"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TUX web server",
+  "a": {
+   "name": "TUX web server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: TUX web server",
+   "why": "in-kernel web server, long removed"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Evdev",
+  "a": {
+   "name": "Evdev",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Evdev",
+   "why": "input event interface"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IIO Framework",
+  "a": {
+   "name": "IIO Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: IIO Framework; phrase: iio subsystem",
+   "why": "industrial I/O subsystem"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "libATA",
+  "a": {
+   "name": "libATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: LibATA",
+   "why": "ATA subsystem"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Network block device",
+  "a": {
+   "name": "Network block device",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Network block device",
+   "why": "block driver"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Loop device",
+  "a": {
+   "name": "Loop device",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Loop device",
+   "why": "block driver"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RAM drive",
+  "a": {
+   "name": "RAM drive",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: RAM drive",
+   "why": "RAM block device"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dm-cache",
+  "a": {
+   "name": "Dm-cache",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Dm-cache",
+   "why": "device-mapper target"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Linux DM Multipath",
+  "a": {
+   "name": "Linux DM Multipath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Linux DM Multipath",
+   "why": "device-mapper multipath"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Raw device",
+  "a": {
+   "name": "Raw device",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Raw device",
+   "why": "raw block access, long removed"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Linux framebuffer",
+  "a": {
+   "name": "Linux framebuffer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Linux framebuffer",
+   "why": "console framebuffer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Open Sound System",
+  "a": {
+   "name": "Open Sound System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Open Sound System",
+   "why": "legacy sound subsystem"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IMA",
+  "a": {
+   "name": "IMA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phrase: ima subsystem; security dir: integrity",
+   "why": "integrity measurement architecture"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "User-mode Linux",
+  "a": {
+   "name": "User-mode Linux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: User-mode Linux",
+   "why": "virtualisation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bridge",
+  "a": {
+   "name": "bridge",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "net dir: bridge",
+   "why": "bridging"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "802.1Q VLAN",
+  "a": {
+   "name": "802.1Q VLAN",
+   "aliases": [
+    "8021q"
+   ],
+   "judge": "heisenbug",
+   "evidence": "net dir: 8021q",
+   "why": "VLAN tagging"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MPTCP",
+  "a": {
+   "name": "MPTCP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: mptcp",
+   "why": "multipath TCP"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SCTP",
+  "a": {
+   "name": "SCTP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: sctp",
+   "why": "networking protocol"
+  },
+  "b": {
+   "name": "SCTP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "net dir sctp",
+   "why": "transport protocol feature"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TIPC",
+  "a": {
+   "name": "TIPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: tipc",
+   "why": "networking protocol"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RDS",
+  "a": {
+   "name": "RDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: rds",
+   "why": "networking protocol"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RxRPC",
+  "a": {
+   "name": "RxRPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: rxrpc",
+   "why": "networking protocol"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMC",
+  "a": {
+   "name": "SMC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: smc",
+   "why": "networking protocol"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XFRM",
+  "a": {
+   "name": "XFRM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: xfrm",
+   "why": "IPsec transformation framework"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BPF",
+  "a": {
+   "name": "BPF",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "net dir: bpf; security dir: bpf",
+   "why": "BPF subsystem"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "KCM",
+  "a": {
+   "name": "KCM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: kcm",
+   "why": "kernel connection multiplexor"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TLS",
+  "a": {
+   "name": "TLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: tls",
+   "why": "kernel TLS"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MCTP",
+  "a": {
+   "name": "MCTP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: mctp",
+   "why": "management protocol"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DSA",
+  "a": {
+   "name": "DSA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: dsa",
+   "why": "switch architecture"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "switchdev",
+  "a": {
+   "name": "switchdev",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: switchdev",
+   "why": "switch offload framework"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mac80211",
+  "a": {
+   "name": "mac80211",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: mac80211; phrase: mac80211 subsystem",
+   "why": "Wi-Fi stack"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rfkill",
+  "a": {
+   "name": "rfkill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: rfkill",
+   "why": "radio kill switch framework"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "X.25",
+  "a": {
+   "name": "X.25",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: x25",
+   "why": "networking protocol"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LAPB",
+  "a": {
+   "name": "LAPB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: lapb",
+   "why": "networking protocol"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IEEE 802.15.4",
+  "a": {
+   "name": "IEEE 802.15.4",
+   "aliases": [
+    "ieee802154"
+   ],
+   "judge": "heisenbug",
+   "evidence": "net dir: ieee802154",
+   "why": "low-rate wireless stack"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ATM",
+  "a": {
+   "name": "ATM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: atm",
+   "why": "networking protocol"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "6LoWPAN",
+  "a": {
+   "name": "6LoWPAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: 6lowpan",
+   "why": "networking protocol"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "batman-adv",
+  "a": {
+   "name": "batman-adv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: batman-adv",
+   "why": "mesh networking"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Phonet",
+  "a": {
+   "name": "Phonet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: phonet",
+   "why": "networking protocol"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NFC",
+  "a": {
+   "name": "NFC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: nfc; phrase: nfc subsystem",
+   "why": "near-field communication stack"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MPLS",
+  "a": {
+   "name": "MPLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: mpls",
+   "why": "networking protocol"
+  },
+  "b": {
+   "name": "MPLS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "net dir mpls",
+   "why": "label switching protocol feature"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SunRPC",
+  "a": {
+   "name": "SunRPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: sunrpc",
+   "why": "RPC transport"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Open vSwitch",
+  "a": {
+   "name": "Open vSwitch",
+   "aliases": [
+    "openvswitch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "net dir: openvswitch",
+   "why": "virtual switch"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NetLabel",
+  "a": {
+   "name": "NetLabel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net dir: netlabel; phrase: netlabel subsystem",
+   "why": "labelled networking"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SocketCAN",
+  "a": {
+   "name": "SocketCAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: SocketCAN",
+   "why": "CAN bus networking"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RSBAC",
+  "a": {
+   "name": "RSBAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: RSBAC",
+   "why": "security framework, not in mainline"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Linux Security Modules",
+  "a": {
+   "name": "Linux Security Modules",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Linux Security Modules",
+   "why": "security framework"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kexec",
+  "a": null,
+  "b": {
+   "name": "kexec",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Linux kernel: Kexec",
+   "why": "duplicate guard (removed)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Transparent huge pages",
+  "a": null,
+  "b": {
+   "name": "Transparent huge pages",
+   "aliases": [
+    "THP"
+   ],
+   "judge": "leak",
+   "evidence": "mm file huge_memory",
+   "why": "automatic huge page feature"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bridging",
+  "a": null,
+  "b": {
+   "name": "Bridging",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "net dir bridge",
+   "why": "software ethernet bridge feature"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GFS2",
+  "a": null,
+  "b": {
+   "name": "GFS2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fs dir gfs2",
+   "why": "cluster filesystem"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kernfs",
+  "a": null,
+  "b": {
+   "name": "Kernfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Linux kernel: Kernfs (Linux)",
+   "why": "kernel filesystem helper library"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mac-style VDSO",
+  "a": null,
+  "b": {
+   "name": "Mac-style VDSO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unused",
+   "why": "placeholder"
+  },
+  "batch": "batch-00.txt"
+ }
+]

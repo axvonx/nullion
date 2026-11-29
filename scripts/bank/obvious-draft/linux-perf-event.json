@@ -1,0 +1,103 @@
+[
+ {
+  "name": "cache-references",
+  "aliases": [
+   "cache references",
+   "cache refs"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "cpu-clock",
+  "aliases": [
+   "cpu clock"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "branch-instructions",
+  "aliases": [
+   "branch instructions",
+   "branches"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "minor-faults",
+  "aliases": [
+   "minor faults"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "major-faults",
+  "aliases": [
+   "major faults"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "L1-dcache-loads",
+  "aliases": [
+   "L1 dcache loads",
+   "l1-dcache-loads"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "L1-dcache-load-misses",
+  "aliases": [
+   "L1 dcache load misses",
+   "l1-dcache-load-misses"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LLC-load-misses",
+  "aliases": [
+   "LLC load misses",
+   "llc-load-misses"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "dTLB-load-misses",
+  "aliases": [
+   "dTLB load misses",
+   "dtlb-load-misses"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "stalled-cycles-frontend",
+  "aliases": [
+   "stalled cycles frontend",
+   "idle-cycles-frontend"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sched:sched_wakeup",
+  "aliases": [
+   "sched_wakeup",
+   "sched wakeup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "block:block_rq_issue",
+  "aliases": [
+   "block_rq_issue",
+   "block rq issue"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "irq:irq_handler_entry",
+  "aliases": [
+   "irq_handler_entry",
+   "irq handler entry"
+  ],
+  "tier": "npe"
+ }
+]

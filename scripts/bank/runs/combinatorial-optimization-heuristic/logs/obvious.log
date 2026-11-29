@@ -1,0 +1,22 @@
+--- haiku call, 24s, exit 0, prompt 5394 chars, stdout 1192 chars
+[20:40:59] ```json
+[
+  {"name": "genetic algorithm", "aliases": ["genetic algorithms"], "tier": "off-by-one"},
+  {"name": "ant colony optimization", "aliases": ["ACO", "ant colony optimisation", "ant colony"], "tier": "off-by-one"},
+  {"name": "particle swarm optimization", "aliases": ["PSO", "particle swarm optimisation", "particle swarm"], "tier": "npe"},
+  {"name": "Lin-Kernighan heuristic", "aliases": ["Lin-Kernighan", "LK heuristic"], "tier": "npe"},
+  {"name": "Kernighan-Lin", "aliases": ["Kernighan-Lin algorithm", "KL heuristic"], "tier": "npe"},
+  {"name": "GRASP", "aliases": ["GRASP heuristic", "GRASP metaheuristic"], "tier": "npe"},
+  {"name": "iterated local search", "aliases": ["ILS"], "tier": "npe"},
+  {"name": "variable neighbourhood search", "aliases": ["VNS", "variable neighborhood search"], "tier": "npe"},
+  {"name": "memetic algorithm", "aliases": ["memetic algorithms", "memetic search"], "tier": "npe"},
+  {"name": "steepest descent", "aliases": ["steepest descent heuristic"], "tier": "npe"},
+  {"name": "beam search", "aliases": ["beam search heuristic"], "tier": "npe"},
+  {"name": "3-opt", "aliases": ["3-opt heuristic", "three-opt"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py combinatorial-optimization-heuristic  [0s, exit 0]
+combinatorial-optimization-heuristic: 7 aliases, 7 new answers, 2 promoted from the Inbox
+

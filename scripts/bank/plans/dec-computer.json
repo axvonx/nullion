@@ -1,0 +1,85 @@
+{
+ "listings": [
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/dec",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "PDP",
+  "VAX",
+  "MicroVAX",
+  "VAXstation",
+  "DECstation",
+  "AlphaServer",
+  "AlphaStation",
+  "DEC 3000",
+  "DECmate",
+  "Rainbow",
+  "Professional",
+  "LSI-11"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu"
+ ],
+ "wiki": [
+  "Category:Digital Equipment Corporation"
+ ],
+ "covers": {
+  "18-bit minicomputers": [
+   "mamedev/mame/src/mame/dec",
+   "Category:Digital Equipment Corporation",
+   "src/linux"
+  ],
+  "12-bit minicomputers": [
+   "mamedev/mame/src/mame/dec",
+   "Category:Digital Equipment Corporation",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "16-bit PDP-11 family": [
+   "mamedev/mame/src/mame/dec",
+   "Category:Digital Equipment Corporation",
+   "src/linux",
+   "src/freebsd",
+   "kernel"
+  ],
+  "36-bit systems": [
+   "mamedev/mame/src/mame/dec",
+   "Category:Digital Equipment Corporation",
+   "src/linux",
+   "kernel"
+  ],
+  "32-bit VAX systems": [
+   "mamedev/mame/src/mame/dec",
+   "Category:Digital Equipment Corporation",
+   "src/linux",
+   "src/freebsd",
+   "src/xnu",
+   "kernel"
+  ],
+  "Workstations and desktops": [
+   "mamedev/mame/src/mame/dec",
+   "Category:Digital Equipment Corporation",
+   "src/xnu",
+   "src/linux"
+  ],
+  "64-bit Alpha systems": [
+   "mamedev/mame/src/mame/dec",
+   "Category:Digital Equipment Corporation",
+   "src/linux",
+   "src/freebsd",
+   "src/xnu"
+  ]
+ },
+ "context": [
+  "Digital Equipment",
+  "DEC",
+  "PDP",
+  "VAX"
+ ]
+}

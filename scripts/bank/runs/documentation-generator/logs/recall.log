@@ -1,0 +1,34 @@
+--- haiku call, 41s, exit 0, prompt 3810 chars, stdout 6712 chars
+{"name": "pod2html", "aliases": ["pod 2 html"], "sub_kind": "source-comment API references", "depth": "deep"},
+{"name": "QuickBook", "aliases": ["Boost QuickBook", "quickbook"], "sub_kind": "documentation-site builders", "depth": "deep"},
+{"name": "Sandcastle", "aliases": ["Sandcastle Documentation Compiler"], "sub_kind": "Microsoft and .NET generators", "depth": "deep"},
+{"name": "Doc-O-Matic", "aliases": ["doc o matic", "docomatic"], "sub_kind": "source-comment API references", "depth": "deep"},
+{"name": "EDoc", "aliases": ["edoc", "Erlang EDoc"], "sub_kind": "source-comment API references", "depth": "deep"},
+{"name": "ExDoc", "aliases": ["exdoc", "ex doc"], "sub_kind": "source-comment API references", "depth": "deep"},
+{"name": "odoc", "aliases": ["OCaml odoc"], "sub_kind": "source-comment API references", "depth": "deep"},
+{"name": "dartdoc", "aliases": ["dart doc"], "sub_kind": "source-comment API references", "depth": "deep"},
+{"name": "Jazzy", "aliases": ["jazzy"], "sub_kind": "source-comment API references", "depth": "deep"},
+{"name": "pydoc-markdown", "aliases": ["pydoc markdown"], "sub_kind": "source-comment API references", "depth": "deep"},
+{"name": "Doclava", "aliases": ["doclava"], "sub_kind": "source-comment API references", "depth": "deep"},
+{"name": "Sami", "aliases": ["sami php"], "sub_kind": "source-comment API references", "depth": "deep"},
+{"name": "YUIDoc", "aliases": ["yuidoc", "YUI Doc"], "sub_kind": "source-comment API references", "depth": "deep"}
+]
+
+
+--- haiku call, 18s, exit 0, prompt 4156 chars, stdout 4123 chars
+umentation generator for Delphi, C++ and C# source comments."},
+{"guess": "EDoc", "member": true, "name": "EDoc", "tier": "leak", "why": "Erlang's built-in documentation generator that builds API docs from source comments."},
+{"guess": "ExDoc", "member": true, "name": "ExDoc", "tier": "npe", "why": "Elixir's official documentation generator that builds HTML docs from source."},
+{"guess": "odoc", "member": true, "name": "odoc", "tier": "race", "why": "OCaml documentation generator that builds API reference from source comments."},
+{"guess": "dartdoc", "member": true, "name": "dartdoc", "tier": "leak", "why": "Dart's documentation generator that builds API reference from source comments."},
+{"guess": "Jazzy", "member": true, "name": "Jazzy", "tier": "race", "why": "Swift documentation generator that builds API docs from source and comments."},
+{"guess": "pydoc-markdown", "member": true, "name": "pydoc-markdown", "tier": "heisenbug", "why": "Python tool that generates Markdown API documentation from docstrings."},
+{"guess": "Doclava", "member": true, "name": "Doclava", "tier": "heisenbug", "why": "Javadoc fork Google used to build the Android SDK reference documentation."},
+{"guess": "Sami", "member": true, "name": "Sami", "tier": "heisenbug", "why": "PHP API documentation generator built on Symfony components."},
+{"guess": "YUIDoc", "member": true, "name": "YUIDoc", "tier": "race", "why": "Yahoo's JavaScript documentation generator that builds API docs from source comments."}]
+
+
+--- haiku call, 7s, exit 0, prompt 3921 chars, stdout 252 chars
+[20:56:29] [{"guess": "QuickBook", "member": true, "name": "QuickBook", "tier": "race", "why": "Boost.QuickBook is a documentation toolchain that turns a .qbk source tree into BoostBook XML and then HTML or PDF, and it built the Boost library docs."}]
+
+

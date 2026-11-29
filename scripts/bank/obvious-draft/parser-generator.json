@@ -1,0 +1,57 @@
+[
+ {
+  "name": "yacc",
+  "aliases": [
+   "Yet Another Compiler Compiler",
+   "byacc"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Bison",
+  "aliases": [
+   "GNU Bison",
+   "bison"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ANTLR",
+  "aliases": [
+   "ANTLR4",
+   "ANother Tool for Language Recognition"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "tree-sitter",
+  "aliases": [
+   "tree sitter",
+   "treesitter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Lemon",
+  "aliases": [
+   "lemon parser generator",
+   "Lemon parser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JavaCC",
+  "aliases": [
+   "Java Compiler Compiler"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PEG.js",
+  "aliases": [
+   "PEGjs",
+   "pegjs"
+  ],
+  "tier": "npe"
+ }
+]

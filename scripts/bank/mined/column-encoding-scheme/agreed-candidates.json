@@ -1,0 +1,87 @@
+{
+ "column-encoding-scheme": [
+  {
+   "name": "dictionary encoding",
+   "aliases": [
+    "dictionary compression",
+    "dictionary_compression"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "run-length encoding",
+   "aliases": [
+    "RLE",
+    "rle"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "delta encoding",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bit packing",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "patched frame of reference",
+   "aliases": [
+    "PFOR",
+    "PFor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FSST",
+   "aliases": [
+    "Fast Static Symbol Table"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gorilla",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "double delta encoding",
+   "aliases": [
+    "DoubleDelta"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "T64",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ALP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pco",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Patas",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "run-length encoding",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "delta encoding",
+   "aliases": [],
+   "judge": "off-by-one"
+  }
+ ]
+}

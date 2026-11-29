@@ -1,0 +1,257 @@
+{
+ "ode-solver": [
+  {
+   "name": "Euler's method",
+   "aliases": [
+    "Euler"
+   ],
+   "judge": "off-by-one",
+   "evidence": "euler (boost/numeric/odeint/stepper)",
+   "why": "classic first-order one-step method"
+  },
+  {
+   "name": "Runge-Kutta 4",
+   "aliases": [
+    "RK4"
+   ],
+   "judge": "off-by-one",
+   "evidence": "runge_kutta4 (boost/numeric/odeint/stepper)",
+   "why": "the standard fourth-order Runge-Kutta method"
+  },
+  {
+   "name": "Adams-Bashforth",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "adams_bashforth (boost/numeric/odeint/stepper)",
+   "why": "explicit linear multistep family"
+  },
+  {
+   "name": "Dormand-Prince",
+   "aliases": [
+    "DOPRI5"
+   ],
+   "judge": "off-by-one",
+   "evidence": "runge_kutta_dopri5 (boost/numeric/odeint/stepper)",
+   "why": "embedded RK5(4) pair behind ode45"
+  },
+  {
+   "name": "Cash-Karp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "runge_kutta_cash_karp54 (boost/numeric/odeint/stepper)",
+   "why": "embedded fifth-order Runge-Kutta pair known mainly to integrator specialists"
+  },
+  {
+   "name": "Bulirsch-Stoer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bulirsch_stoer (boost/numeric/odeint/stepper)",
+   "why": "extrapolation method systems and numerics people recognise"
+  },
+  {
+   "name": "Rosenbrock method",
+   "aliases": [
+    "Rosenbrock4"
+   ],
+   "judge": "leak",
+   "evidence": "rosenbrock4 (boost/numeric/odeint/stepper)",
+   "why": "linearly implicit stiff integrator family"
+  },
+  {
+   "name": "Adams-Bashforth-Moulton",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "adams_bashforth_moulton (boost/numeric/odeint/stepper)",
+   "why": "predictor-corrector pairing of Adams methods"
+  },
+  {
+   "name": "Adams-Moulton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "adams_moulton (boost/numeric/odeint/stepper)",
+   "why": "implicit Adams multistep family"
+  },
+  {
+   "name": "Implicit Euler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "implicit_euler (boost/numeric/odeint/stepper)",
+   "why": "implicit stiff-capable Euler variant"
+  },
+  {
+   "name": "Modified midpoint method",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "modified_midpoint (boost/numeric/odeint/stepper)",
+   "why": "building block inside Bulirsch-Stoer extrapolation"
+  },
+  {
+   "name": "Symplectic Euler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "symplectic_euler (boost/numeric/odeint/stepper)",
+   "why": "structure-preserving Hamiltonian integrator"
+  },
+  {
+   "name": "Velocity Verlet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "velocity_verlet (boost/numeric/odeint/stepper)",
+   "why": "symplectic integrator used throughout molecular dynamics"
+  },
+  {
+   "name": "Symplectic RKN SB3A",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "symplectic_rkn_sb3a_mclachlan (boost/numeric/odeint/stepper)",
+   "why": "McLachlan's symplectic Runge-Kutta-Nystrom method"
+  },
+  {
+   "name": "Runge-Kutta-Fehlberg 7(8)",
+   "aliases": [
+    "RKF78"
+   ],
+   "judge": "heisenbug",
+   "evidence": "runge_kutta_fehlberg78 (boost/numeric/odeint/stepper)",
+   "why": "high-order embedded Fehlberg pair"
+  },
+  {
+   "name": "BDF",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bdf (scipy/integrate/_ivp)",
+   "why": "backward differentiation formulas used for stiff problems"
+  },
+  {
+   "name": "RADAU",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "radau (scipy/integrate/_ivp)",
+   "why": "implicit Runge-Kutta stiff solver with Radau IIA coefficients"
+  },
+  {
+   "name": "DOP853",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dop853_coefficients (scipy/integrate/_ivp)",
+   "why": "eighth-order Dormand-Prince method"
+  },
+  {
+   "name": "LSODA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lsoda (scipy/integrate/_ivp)",
+   "why": "automatic stiff/non-stiff switching solver from ODEPACK"
+  },
+  {
+   "name": "VODE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "_dzvodemodule (scipy/integrate)",
+   "why": "variable-coefficient BDF/Adams code from the Fortran era"
+  },
+  {
+   "name": "ODEPACK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "_odepackmodule (scipy/integrate)",
+   "why": "Fortran ODE package behind LSODE and LSODA"
+  },
+  {
+   "name": "CVODE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cvode (LLNL/sundials/src/cvode)",
+   "why": "SUNDIALS variable-order multistep solver"
+  },
+  {
+   "name": "IDA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ida (LLNL/sundials/src/ida)",
+   "why": "SUNDIALS differential-algebraic solver"
+  },
+  {
+   "name": "ode45",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ode45 (gnu-octave/octave/scripts/ode)",
+   "why": "Octave and MATLAB default non-stiff solver routine"
+  },
+  {
+   "name": "ode23",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ode23 (gnu-octave/octave/scripts/ode)",
+   "why": "low-order Bogacki-Shampine routine"
+  },
+  {
+   "name": "ode15s",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ode15s (gnu-octave/octave/scripts/ode)",
+   "why": "stiff variable-order solver routine"
+  },
+  {
+   "name": "ode23s",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ode23s (gnu-octave/octave/scripts/ode)",
+   "why": "modified Rosenbrock stiff routine"
+  },
+  {
+   "name": "ode15i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ode15i (gnu-octave/octave/scripts/ode)",
+   "why": "implicit DAE routine"
+  },
+  {
+   "name": "ARKIMEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "arkimex (petsc/petsc/src/ts/impls)",
+   "why": "additive Runge-Kutta implicit-explicit integrator"
+  },
+  {
+   "name": "EIMEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eimex (petsc/petsc/src/ts/impls)",
+   "why": "extrapolated implicit-explicit integrator"
+  },
+  {
+   "name": "GLEE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "glee (petsc/petsc/src/ts/impls)",
+   "why": "general linear integrator family in PETSc TS"
+  },
+  {
+   "name": "Rosenbrock-W",
+   "aliases": [
+    "ROSW"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rosw (petsc/petsc/src/ts/impls)",
+   "why": "Wanner's W-method variant of Rosenbrock integrators"
+  },
+  {
+   "name": "MIMEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mimex (petsc/petsc/src/ts/impls)",
+   "why": "multi-implicit integrator in PETSc TS"
+  }
+ ],
+ "womm_candidates": [
+  "Cash-Karp",
+  "Velocity Verlet",
+  "Symplectic Euler"
+ ],
+ "bitflip_candidates": [
+  "EIMEX",
+  "GLEE",
+  "Symplectic RKN SB3A"
+ ]
+}

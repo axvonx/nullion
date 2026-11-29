@@ -1,0 +1,82 @@
+{
+  "combinatorial-optimization-heuristic": [
+    {
+      "name": "Lin-Kernighan heuristic",
+      "aliases": ["Lin-Kernighan"],
+      "judge": "npe",
+      "why": "Named TSP local search (Combinatorial optimization and Heuristic algorithms categories); scope example at npe. Pass a's and pass b's items are the same method; the en-dash spelling normalises to the same name."
+    },
+    {
+      "name": "consensus based optimization",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named metaheuristic (Wikipedia Category:Heuristic algorithms). In by the scope's named-metaheuristic rule, though its home is continuous optimisation."
+    },
+    {
+      "name": "Luus-Jaakola",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named random-search heuristic (Wikipedia Category:Heuristics and Heuristic algorithms). Pass a's and pass b's items are the same method."
+    },
+    {
+      "name": "NSGA-II",
+      "aliases": [],
+      "judge": "race",
+      "why": "Named evolutionary metaheuristic (jMetal multiobjective algorithm directory 'nsgaii'). Known to evolutionary-optimisation specialists."
+    },
+    {
+      "name": "NSGA-III",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named evolutionary metaheuristic (jMetal multiobjective algorithm directory 'nsgaiii')."
+    },
+    {
+      "name": "SPEA2",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named evolutionary metaheuristic (jMetal multiobjective algorithm directory 'spea2')."
+    },
+    {
+      "name": "MOEA/D",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named decomposition metaheuristic (jMetal multiobjective algorithm directory 'moead')."
+    },
+    {
+      "name": "PAES",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named evolutionary metaheuristic (jMetal multiobjective algorithm directory 'paes')."
+    },
+    {
+      "name": "IBEA",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named indicator-based evolutionary metaheuristic (jMetal multiobjective algorithm directory 'ibea')."
+    },
+    {
+      "name": "SMPSO",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named swarm metaheuristic (jMetal multiobjective algorithm directory 'smpso')."
+    },
+    {
+      "name": "OMOPSO",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named swarm metaheuristic (jMetal multiobjective algorithm directory 'omopso')."
+    },
+    {
+      "name": "MOCell",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named cellular evolutionary metaheuristic (jMetal multiobjective algorithm directory 'mocell')."
+    },
+    {
+      "name": "PESA-II",
+      "aliases": ["pesa2"],
+      "judge": "heisenbug",
+      "why": "Named evolutionary metaheuristic (jMetal multiobjective algorithm directory 'pesa2'). 'pesa2' is the arabic-numeral spelling, which the normaliser does not equate with II."
+    }
+  ]
+}

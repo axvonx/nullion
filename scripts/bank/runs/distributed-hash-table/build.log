@@ -1,0 +1,51 @@
+drafted scripts/bank/scopes/distributed-hash-table.md (LLM draft: the owner vetoes)
+
+== pipeline distributed-hash-table: scripts/bank/pipeline.py distributed-hash-table
+[distributed-hash-table] plan: running...
+[distributed-hash-table] plan: done in 14s
+[distributed-hash-table] harvest: running...
+[distributed-hash-table] harvest: done in 11s
+[distributed-hash-table] filter: running...
+  distributed-hash-table: batch-00.b: 10 kept
+  distributed-hash-table: batch-00.a: 7 kept
+[distributed-hash-table] filter: done in 25s
+[distributed-hash-table] compare: running...
+[distributed-hash-table] compare: done in 0s
+[distributed-hash-table] escalate: running...
+[distributed-hash-table] escalate: done in 11s
+[distributed-hash-table] merge: running...
+[distributed-hash-table] merge: done in 6s
+[distributed-hash-table] obvious: running...
+[distributed-hash-table] obvious: done in 13s
+[distributed-hash-table] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 13/58 real probe answers playable (22%); 0 Inbox-only, 45 added to the Inbox; misses: BitTorrent Mainline DHT, IPFS Kademlia DHT, Cassandra token ring, Riak, Voldemort, Chord finger tables, Kademlia k-buckets, Pastry leaf sets, Ethereum discv5, Jump consistent hashing, Maglev hashing, OpenDHT ... (design/recall/distributed-hash-table-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! distributed-hash-table: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox distributed-hash-table: scripts/bank/promote-inbox.py distributed-hash-table
+distributed-hash-table: 47 promoted
+47 Inbox lines promoted
+
+== pipeline distributed-hash-table (from recall): scripts/bank/pipeline.py distributed-hash-table --from recall
+[distributed-hash-table] plan: done (skipped)
+[distributed-hash-table] harvest: done (skipped)
+[distributed-hash-table] filter: done (skipped)
+[distributed-hash-table] compare: done (skipped)
+[distributed-hash-table] escalate: done (skipped)
+[distributed-hash-table] merge: done (skipped)
+[distributed-hash-table] obvious: done (skipped)
+[distributed-hash-table] recall: running...
+[distributed-hash-table] recall: done in 5s
+[distributed-hash-table] dupes: running...
+[distributed-hash-table] dupes: done in 0s
+[distributed-hash-table] links: running...
+[distributed-hash-table] links: done in 14s
+[distributed-hash-table] precision: running...
+[distributed-hash-table] precision: done in 21s
+[distributed-hash-table] report: running...
+[distributed-hash-table] report: done in 0s
+[distributed-hash-table] COMPLETE (still status: draft). Report: bank/reports/distributed-hash-table.md
+[distributed-hash-table] NEEDS A LOOK: link coverage: 23/59 answers have a verified link (39%); prompt link yes
+[distributed-hash-table] NEEDS A LOOK: scripts/bank/plans/distributed-hash-table.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[distributed-hash-table] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Kelips; Koorde, Rendezvous hashing): the owner vets them
+[distributed-hash-table] NEEDS A LOOK: scripts/bank/obvious-draft/distributed-hash-table.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

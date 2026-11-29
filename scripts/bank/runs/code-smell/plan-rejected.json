@@ -1,5 +1,5 @@
 {
- "error": "harvest produced 9 lines in 1 batches: the plan's sources are too thin",
+ "error": "GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 64 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest",
  "plan": {
   "heads": [
    "code smell",
@@ -20,6 +20,10 @@
    "src/redis",
    "src/folly",
    "src/abseil"
+  ],
+  "wiki": [
+   "Category:Dispensers",
+   "Category:Couplers"
   ],
   "covers": {
    "Bloaters": [
@@ -45,13 +49,15 @@
     "kernel",
     "src/cpython",
     "src/llvm",
-    "src/postgres"
+    "src/postgres",
+    "Category:Dispensers"
    ],
    "Couplers": [
     "src/folly",
     "src/abseil",
     "src/rust",
-    "src/openjdk"
+    "src/openjdk",
+    "Category:Couplers"
    ],
    "Folk and anti-pattern smells": [
     "kernel",

@@ -1,0 +1,47 @@
+{
+ "time-series-database": [
+  {
+   "name": "InfluxDB",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Prometheus",
+   "aliases": [
+    "Prometheus (software)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TimescaleDB",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RRDtool",
+   "aliases": [
+    "rrd"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Graphite",
+   "aliases": [
+    "Graphite (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "QuestDB",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FAME",
+   "aliases": [
+    "FAME (database)"
+   ],
+   "judge": "race"
+  }
+ ]
+}

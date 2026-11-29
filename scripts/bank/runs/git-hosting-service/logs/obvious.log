@@ -1,0 +1,33 @@
+--- haiku call, 13s, exit 0, prompt 4475 chars, stdout 725 chars
+[20:44:45] ```json
+[
+  {"name": "GitHub", "aliases": ["Github", "github.com"], "tier": "off-by-one"},
+  {"name": "GitLab", "aliases": ["Gitlab", "gitlab.com"], "tier": "off-by-one"},
+  {"name": "Bitbucket", "aliases": ["Bit Bucket", "bitbucket.org"], "tier": "off-by-one"},
+  {"name": "SourceForge", "aliases": ["Source Forge", "sourceforge.net"], "tier": "npe"},
+  {"name": "Codeberg", "aliases": ["codeberg.org"], "tier": "npe"},
+  {"name": "Gitea", "aliases": ["gitea.io", "gitea.com"], "tier": "npe"},
+  {"name": "Forgejo", "aliases": ["forgejo.org"], "tier": "npe"},
+  {"name": "Gogs", "aliases": ["gogs.io"], "tier": "npe"},
+  {"name": "SourceHut", "aliases": ["Source Hut", "Sourcehut", "sr.ht"], "tier": "npe"}
+]
+```
+
+
+!!! attempt 1 rejected: ValueError: expected a JSON list of 5 to 6 answer groups
+--- haiku call, 9s, exit 0, prompt 4622 chars, stdout 458 chars
+[20:44:55] ```json
+[
+  {"name": "GitHub", "aliases": ["github.com"], "tier": "off-by-one"},
+  {"name": "GitLab", "aliases": ["gitlab.com"], "tier": "off-by-one"},
+  {"name": "Bitbucket", "aliases": ["bitbucket.org"], "tier": "off-by-one"},
+  {"name": "SourceForge", "aliases": ["sourceforge.net", "Source Forge"], "tier": "npe"},
+  {"name": "Gitee", "aliases": ["gitee.com"], "tier": "npe"},
+  {"name": "Gitea", "aliases": ["gitea.io"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py git-hosting-service  [0s, exit 0]
+git-hosting-service: 6 aliases, 0 new answers, 0 promoted from the Inbox
+

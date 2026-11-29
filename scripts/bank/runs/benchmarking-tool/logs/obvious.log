@@ -1,0 +1,28 @@
+--- haiku call, 33s, exit 0, prompt 4957 chars, stdout 2902 chars
+: ["SPEC CPU", "SPEC CPU2017"], "tier": "npe"},
+  {"name": "TPC-C", "aliases": ["TPC C", "TPCC"], "tier": "npe"},
+  {"name": "YCSB", "aliases": ["Yahoo Cloud Serving Benchmark"], "tier": "npe"},
+  {"name": "The Computer Language Benchmarks Game", "aliases": ["Benchmarks Game"], "tier": "npe"},
+  {"name": "JMH", "aliases": ["Java Microbenchmark Harness"], "tier": "npe"},
+  {"name": "Google Benchmark", "aliases": ["gbenchmark"], "tier": "npe"},
+  {"name": "criterion", "aliases": ["criterion.rs"], "tier": "npe"},
+  {"name": "BenchmarkDotNet", "aliases": ["Benchmark DotNet"], "tier": "npe"},
+  {"name": "pytest-benchmark", "aliases": ["pytest benchmark"], "tier": "npe"},
+  {"name": "Benchmark.js", "aliases": ["Benchmark.js library"], "tier": "npe"},
+  {"name": "hyperfine", "aliases": ["hyperfine CLI"], "tier": "npe"},
+  {"name": "JetStream", "aliases": ["JetStream 2"], "tier": "npe"},
+  {"name": "Dhrystone", "aliases": ["Dhrystone benchmark"], "tier": "npe"},
+  {"name": "stress-ng", "aliases": ["stress ng"], "tier": "npe"},
+  {"name": "UnixBench", "aliases": ["Unix Bench", "byte-unixbench"], "tier": "npe"},
+  {"name": "sysbench", "aliases": ["sys bench"], "tier": "npe"},
+  {"name": "HammerDB", "aliases": ["Hammer DB"], "tier": "npe"},
+  {"name": "memtier_benchmark", "aliases": ["memtier benchmark", "memtier"], "tier": "npe"},
+  {"name": "redis-benchmark", "aliases": ["redis benchmark"], "tier": "npe"},
+  {"name": "Gatling", "aliases": ["Gatling load tester"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py benchmarking-tool  [0s, exit 0]
+benchmarking-tool: 17 aliases, 15 new answers, 4 promoted from the Inbox
+

@@ -1,0 +1,21 @@
+{
+ "orm": [
+  {
+   "name": "Diesel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-diesel",
+   "why": "Rust ORM; Inbox candidate, tier unverified"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Diesel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-diesel",
+   "why": "only kept name in batch"
+  }
+ ],
+ "bitflip_candidates": []
+}

@@ -1,0 +1,109 @@
+[
+ {
+  "name": "Multi-probe LSH",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "spectral hashing",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FLANN",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Random projection trees",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "FAISS",
+  "aliases": [
+   "Facebook AI Similarity Search",
+   "faiss library"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Iterative quantization",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Quick ADC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "KD-tree forest",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "hnswlib",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "GGNN",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HNSW",
+  "aliases": [
+   "Hierarchical Navigable Small World",
+   "hierarchical navigable small world graph",
+   "hnsw index"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SONG",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "E2LSH",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Kernelized LSH",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Inverted multi-index",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "NSSG",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Balanced box-decomposition tree",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Locally-adaptive vector quantization",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ScaNN",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Spill tree",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

@@ -1,0 +1,126 @@
+[
+ {
+  "name": "TR4",
+  "aliases": [
+   "Socket TR4",
+   "TR4 socket"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Socket 7",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Socket 1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "C32",
+  "aliases": [
+   "Socket C32"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FS1",
+  "aliases": [
+   "Socket FS1"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Socket 940",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LGA 2066",
+  "aliases": [
+   "Socket 2066"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "LGA 771",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LGA 1567",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LGA 1155",
+  "aliases": [
+   "Socket 1155"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "FT3",
+  "aliases": [
+   "Socket FT3"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LGA 1700",
+  "aliases": [
+   "Socket 1700"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "LGA 1156",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Intel Socket G3",
+  "aliases": [
+   "Socket G3"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AM1",
+  "aliases": [
+   "Socket AM1",
+   "AM1 socket"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "FT1",
+  "aliases": [
+   "Socket FT1"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "FM2+",
+  "aliases": [
+   "Socket FM2+"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Socket 3",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Socket 939",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Socket 5",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

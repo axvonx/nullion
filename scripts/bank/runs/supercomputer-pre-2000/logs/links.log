@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 28s, exit 0, prompt 1942 chars, stdout 197 chars
+[20:54:46] 87
+
+Note: I have no shell tool in this session, so I did not run the validation command. I counted the 87 answer names in the batch file by hand and matched them to the 87 keys I wrote.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py supercomputer-pre-2000  [0s, exit 0]
+wikipedia 43/43
+53/87 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 3}
+0 links on other hosts left out → design/links/review.txt
+

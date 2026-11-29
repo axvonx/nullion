@@ -1,0 +1,106 @@
+[
+ {
+  "name": "rcu_nocbs",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "enforcing",
+  "aliases": [
+   "enforcing=0"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "nfsroot",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ramdisk_size",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "iommu",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "processor.max_cstate",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "hibernate",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "retbleed",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "tsc",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "amd_iommu",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "rcupdate.rcu_expedited",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "workqueue.watchdog_thresh",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "hardlockup_all_cpu_backtrace",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "noxsave",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "memmap",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "numa",
+  "aliases": [
+   "numa=off"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "movablecore",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "nosmap",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "l1tf",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "clocksource",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

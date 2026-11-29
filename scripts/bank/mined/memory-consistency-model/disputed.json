@@ -1,0 +1,188 @@
+[
+ {
+  "name": "x86-TSO",
+  "a": null,
+  "b": {
+   "name": "x86-TSO",
+   "aliases": [
+    "Total store order"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Named CPU model, TSO variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "C++11 memory model",
+  "a": null,
+  "b": {
+   "name": "C++11 memory model",
+   "aliases": [
+    "C11 memory model"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Language standard model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ARMv8",
+  "a": null,
+  "b": {
+   "name": "ARMv8",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Arm ISA memory model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RISC-V RVWMO",
+  "a": null,
+  "b": {
+   "name": "RISC-V RVWMO",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "RISC-V ISA memory model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Linux kernel memory model",
+  "a": null,
+  "b": {
+   "name": "Linux kernel memory model",
+   "aliases": [
+    "LKMM"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Kernel model, named in docs"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Go memory model",
+  "a": null,
+  "b": {
+   "name": "Go memory model",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Language memory model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PTX memory model",
+  "a": null,
+  "b": {
+   "name": "PTX memory model",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "NVIDIA GPU memory model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenCL memory model",
+  "a": null,
+  "b": {
+   "name": "OpenCL memory model",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "GPU API memory model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DRF-0",
+  "a": null,
+  "b": {
+   "name": "DRF-0",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Data-race-free model from literature"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Weak ordering",
+  "a": null,
+  "b": {
+   "name": "Weak ordering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Dubois classical model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Slow memory",
+  "a": null,
+  "b": {
+   "name": "Slow memory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Hutto and Ahamad literature model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RCpc",
+  "a": null,
+  "b": {
+   "name": "RCpc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Release consistency variant, deep internals"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Entry consistency",
+  "a": null,
+  "b": {
+   "name": "Entry consistency",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Midway DSM model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Scope consistency",
+  "a": null,
+  "b": {
+   "name": "Scope consistency",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "TreadMarks DSM model"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lazy release consistency",
+  "a": null,
+  "b": {
+   "name": "Lazy release consistency",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "DSM model from literature"
+  },
+  "batch": "batch-00.txt"
+ }
+]

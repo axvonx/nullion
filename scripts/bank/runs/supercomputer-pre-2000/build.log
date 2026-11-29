@@ -1,0 +1,50 @@
+drafted scripts/bank/scopes/supercomputer-pre-2000.md (LLM draft: the owner vetoes)
+
+== pipeline supercomputer-pre-2000: scripts/bank/pipeline.py supercomputer-pre-2000
+[supercomputer-pre-2000] plan: running...
+[supercomputer-pre-2000] plan: done in 15s
+[supercomputer-pre-2000] harvest: running...
+[supercomputer-pre-2000] harvest: done in 10s
+[supercomputer-pre-2000] filter: running...
+  supercomputer-pre-2000: batch-00.b: 47 kept
+  supercomputer-pre-2000: batch-00.a: 55 kept
+[supercomputer-pre-2000] filter: done in 95s
+[supercomputer-pre-2000] compare: running...
+[supercomputer-pre-2000] compare: done in 0s
+[supercomputer-pre-2000] escalate: running...
+[supercomputer-pre-2000] escalate: done in 60s
+[supercomputer-pre-2000] merge: running...
+[supercomputer-pre-2000] merge: done in 12s
+[supercomputer-pre-2000] obvious: running...
+[supercomputer-pre-2000] obvious: done in 26s
+[supercomputer-pre-2000] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 36/60 real probe answers playable (60%); 0 Inbox-only, 24 added to the Inbox; misses: Cosmic Cube, IBM System/360 Model 91, Hitachi SR8000, Berkeley NOW, Hitachi S-3800, Fujitsu VPP500, Avalon, Cedar, NEC SX-3, Elbrus-1, Elbrus-2, Meiko CS-2 ... (design/recall/supercomputer-pre-2000-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! supercomputer-pre-2000: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox supercomputer-pre-2000: scripts/bank/promote-inbox.py supercomputer-pre-2000
+supercomputer-pre-2000: 26 promoted
+26 Inbox lines promoted
+
+== pipeline supercomputer-pre-2000 (from recall): scripts/bank/pipeline.py supercomputer-pre-2000 --from recall
+[supercomputer-pre-2000] plan: done (skipped)
+[supercomputer-pre-2000] harvest: done (skipped)
+[supercomputer-pre-2000] filter: done (skipped)
+[supercomputer-pre-2000] compare: done (skipped)
+[supercomputer-pre-2000] escalate: done (skipped)
+[supercomputer-pre-2000] merge: done (skipped)
+[supercomputer-pre-2000] obvious: done (skipped)
+[supercomputer-pre-2000] recall: running...
+[supercomputer-pre-2000] recall: done in 0s
+[supercomputer-pre-2000] dupes: running...
+[supercomputer-pre-2000] dupes: done in 0s
+[supercomputer-pre-2000] links: running...
+[supercomputer-pre-2000] links: done in 28s
+[supercomputer-pre-2000] precision: running...
+[supercomputer-pre-2000] precision: done in 45s
+[supercomputer-pre-2000] report: running...
+[supercomputer-pre-2000] report: done in 0s
+[supercomputer-pre-2000] COMPLETE (still status: draft). Report: bank/reports/supercomputer-pre-2000.md
+[supercomputer-pre-2000] NEEDS A LOOK: scripts/bank/plans/supercomputer-pre-2000.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[supercomputer-pre-2000] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Heterogeneous Element Processor; ILLIAC IV, Goodyear MPP, NYU Ultracomputer): the owner vets them
+[supercomputer-pre-2000] NEEDS A LOOK: scripts/bank/obvious-draft/supercomputer-pre-2000.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

@@ -1,0 +1,119 @@
+[
+ {
+  "name": "Fugue",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CvRDT",
+  "aliases": [
+   "state-based CRDT"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Chronofold",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "G-Set",
+  "aliases": [
+   "grow-only set"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Riak DT map",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "counter",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Bounded counter",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LSEQ",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Logoot-Undo",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LogootSplit",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "YATA",
+  "aliases": [
+   "Yet Another Transformation Approach"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OR-Set",
+  "aliases": [
+   "Observed-remove set"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "MV-Register",
+  "aliases": [
+   "Multi-value register"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "WOOT",
+  "aliases": [
+   "WithOut Operational Transformation"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "JSON CRDT",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "2P2P-Graph",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Peritext",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RW-Set",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LWW-Element-Set",
+  "aliases": [
+   "last-writer-wins element set"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "2P-Set",
+  "aliases": [
+   "Two-phase set",
+   "2-phase set"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

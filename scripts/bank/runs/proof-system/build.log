@@ -1,0 +1,12 @@
+drafted scripts/bank/scopes/proof-system.md (LLM draft: the owner vetoes)
+
+== pipeline proof-system: scripts/bank/pipeline.py proof-system
+[proof-system] plan: running...
+
+PIPELINE FAILED: gemini failed after 4 attempts: ValueError: covers names no source for these scope sub-kinds: ['Hilbert-style calculi', 'Natural deduction', 'Sequent calculi', 'Resolution and refutation', 'Tableaux', 'Type-theoretic and proof-assistant systems', 'Algebraic and computational proof methods', 'Proof-theoretic calculi for specific logics']. Add a source that lists them (a listing, a Wikipedia category, head nouns over a tree) and map it in covers
+!! proof-system: its plan's sources failed at plan (gemini failed after 4 attempts: ValueError: covers names no source for these scope sub-kinds: ['Hilbert-style calculi', 'Natural deduction', 'Sequent calculi', ); redrafting the plan once
+
+== pipeline proof-system (new plan): scripts/bank/pipeline.py proof-system --from plan --force
+[proof-system] plan: running...
+
+PIPELINE FAILED: gemini failed after 4 attempts: ValueError: listing {'repo': 'coq/coq', 'path': 'theories', 'type': 'dir'} has only 2 entries: not a useful source

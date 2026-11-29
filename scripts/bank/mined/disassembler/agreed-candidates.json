@@ -1,0 +1,34 @@
+{
+ "disassembler": [
+  {
+   "name": "objdump",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ghidra",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IDA Pro",
+   "aliases": [
+    "IDA",
+    "Interactive Disassembler"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Binary Ninja",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JEB",
+   "aliases": [
+    "JEB decompiler"
+   ],
+   "judge": "race"
+  }
+ ]
+}

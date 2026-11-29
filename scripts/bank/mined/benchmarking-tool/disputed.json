@@ -1,0 +1,224 @@
+[
+ {
+  "name": "Bonnie",
+  "a": {
+   "name": "Bonnie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/bonnie",
+   "why": "original Bonnie disk benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "benchmark-memory",
+  "a": {
+   "name": "benchmark-memory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/rubygem-benchmark-memory",
+   "why": "Ruby memory benchmark gem"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "railsbench",
+  "a": {
+   "name": "railsbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/rubygem-railsbench",
+   "why": "Rails benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "shellbench",
+  "a": {
+   "name": "shellbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/shellbench",
+   "why": "shell benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "typometer",
+  "a": {
+   "name": "typometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/typometer",
+   "why": "keyboard input latency benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Polygraph",
+  "a": {
+   "name": "Polygraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/polygraph",
+   "why": "Web Polygraph proxy benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pathchirp",
+  "a": {
+   "name": "pathchirp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/pathchirp",
+   "why": "available-bandwidth measurement tool"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pathload",
+  "a": {
+   "name": "pathload",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/pathload",
+   "why": "available-bandwidth measurement tool"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pathrate",
+  "a": {
+   "name": "pathrate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/pathrate",
+   "why": "bottleneck bandwidth measurement tool"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bashmark",
+  "a": {
+   "name": "bashmark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-benchmarks/bashmark",
+   "why": "shell benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AIM Multiuser Benchmark",
+  "a": {
+   "name": "AIM Multiuser Benchmark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Benchmarks (computing): AIM Multiuser Benchmark",
+   "why": "multiuser system benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DiskSpd",
+  "a": {
+   "name": "DiskSpd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Benchmarks (computing): DiskSpd",
+   "why": "Windows storage benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HD Tach",
+  "a": {
+   "name": "HD Tach",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Benchmarks (computing): HD Tach",
+   "why": "disk benchmark"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rugg/Feldman benchmarks",
+  "a": {
+   "name": "Rugg/Feldman benchmarks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Benchmarks (computing): Rugg/Feldman benchmarks",
+   "why": "Rugg and Feldman benchmark set"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SPECfp",
+  "a": {
+   "name": "SPECfp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Benchmarks (computing): SPECfp",
+   "why": "SPEC CPU floating-point suite"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Computer Language Benchmarks Game",
+  "a": {
+   "name": "The Computer Language Benchmarks Game",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Benchmarks (computing): The Computer Language Benchmarks Game",
+   "why": "language performance benchmark set"
+  },
+  "b": {
+   "name": "The Computer Language Benchmarks Game",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: The Computer Language Benchmarks Game",
+   "why": "cross-language benchmark comparison"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EEMBC",
+  "a": null,
+  "b": {
+   "name": "EEMBC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: EEMBC",
+   "why": "embedded benchmark consortium suites"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Web Polygraph",
+  "a": null,
+  "b": {
+   "name": "Web Polygraph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/polygraph",
+   "why": "proxy and cache benchmark"
+  },
+  "batch": "batch-00.txt"
+ }
+]

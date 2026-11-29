@@ -1,0 +1,571 @@
+[
+ {
+  "name": "AM4",
+  "aliases": [
+   "Socket AM4",
+   "AM4 socket"
+  ],
+  "sub_kind": "AMD desktop",
+  "depth": "common"
+ },
+ {
+  "name": "LGA 1151",
+  "aliases": [
+   "LGA1151",
+   "Socket 1151",
+   "1151"
+  ],
+  "sub_kind": "Intel desktop",
+  "depth": "common"
+ },
+ {
+  "name": "LGA 775",
+  "aliases": [
+   "LGA775",
+   "Socket 775",
+   "Socket T"
+  ],
+  "sub_kind": "Intel desktop",
+  "depth": "common"
+ },
+ {
+  "name": "AM5",
+  "aliases": [
+   "Socket AM5",
+   "AM5 socket"
+  ],
+  "sub_kind": "AMD desktop",
+  "depth": "common"
+ },
+ {
+  "name": "LGA 1700",
+  "aliases": [
+   "LGA1700",
+   "1700",
+   "Socket 1700"
+  ],
+  "sub_kind": "Intel desktop",
+  "depth": "common"
+ },
+ {
+  "name": "Socket 7",
+  "aliases": [
+   "Socket7",
+   "Sock 7"
+  ],
+  "sub_kind": "Early x86",
+  "depth": "common"
+ },
+ {
+  "name": "LGA 1200",
+  "aliases": [
+   "LGA1200",
+   "1200",
+   "Socket 1200"
+  ],
+  "sub_kind": "Intel desktop",
+  "depth": "common"
+ },
+ {
+  "name": "LGA 2011",
+  "aliases": [
+   "LGA2011",
+   "Socket R",
+   "2011"
+  ],
+  "sub_kind": "Intel server and HEDT",
+  "depth": "common"
+ },
+ {
+  "name": "TR4",
+  "aliases": [
+   "Threadripper TR4",
+   "TR4 socket",
+   "Socket TR4"
+  ],
+  "sub_kind": "AMD server and workstation",
+  "depth": "common"
+ },
+ {
+  "name": "Socket A",
+  "aliases": [
+   "Socket 462",
+   "Socket462",
+   "Socket-A"
+  ],
+  "sub_kind": "AMD desktop",
+  "depth": "common"
+ },
+ {
+  "name": "Socket 478",
+  "aliases": [
+   "Socket478",
+   "Socket 478 Pentium 4"
+  ],
+  "sub_kind": "Intel Pentium 4 and Pentium III era",
+  "depth": "common"
+ },
+ {
+  "name": "AM3+",
+  "aliases": [
+   "AM3 plus",
+   "AM3+ socket",
+   "Socket AM3+"
+  ],
+  "sub_kind": "AMD desktop",
+  "depth": "common"
+ },
+ {
+  "name": "Socket 370",
+  "aliases": [
+   "Socket370",
+   "Socket 370 Pentium III"
+  ],
+  "sub_kind": "Intel Pentium 4 and Pentium III era",
+  "depth": "common"
+ },
+ {
+  "name": "LGA 1366",
+  "aliases": [
+   "LGA1366",
+   "Socket B",
+   "1366"
+  ],
+  "sub_kind": "Intel server and HEDT",
+  "depth": "common"
+ },
+ {
+  "name": "Super Socket 7",
+  "aliases": [
+   "Super Socket7",
+   "SS7",
+   "Super Socket 7 socket"
+  ],
+  "sub_kind": "Early x86",
+  "depth": "common"
+ },
+ {
+  "name": "LGA 1150",
+  "aliases": [
+   "LGA1150",
+   "Socket H3",
+   "1150"
+  ],
+  "sub_kind": "Intel desktop",
+  "depth": "mid"
+ },
+ {
+  "name": "LGA 2066",
+  "aliases": [
+   "LGA2066",
+   "Socket R4",
+   "2066"
+  ],
+  "sub_kind": "Intel server and HEDT",
+  "depth": "mid"
+ },
+ {
+  "name": "SP3",
+  "aliases": [
+   "Socket SP3",
+   "SP3 socket"
+  ],
+  "sub_kind": "AMD server and workstation",
+  "depth": "mid"
+ },
+ {
+  "name": "sTRX4",
+  "aliases": [
+   "sTRX4 socket",
+   "Socket sTRX4",
+   "STRX4"
+  ],
+  "sub_kind": "AMD server and workstation",
+  "depth": "mid"
+ },
+ {
+  "name": "FM2",
+  "aliases": [
+   "Socket FM2",
+   "FM2 socket"
+  ],
+  "sub_kind": "AMD desktop",
+  "depth": "mid"
+ },
+ {
+  "name": "Socket 423",
+  "aliases": [
+   "Socket423",
+   "Socket 423 Pentium 4"
+  ],
+  "sub_kind": "Intel Pentium 4 and Pentium III era",
+  "depth": "mid"
+ },
+ {
+  "name": "Socket 603",
+  "aliases": [
+   "Socket603",
+   "Socket 603 Xeon"
+  ],
+  "sub_kind": "Intel Pentium 4 and Pentium III era",
+  "depth": "mid"
+ },
+ {
+  "name": "Socket 4",
+  "aliases": [
+   "Socket4",
+   "Socket 4 486"
+  ],
+  "sub_kind": "Early x86",
+  "depth": "mid"
+ },
+ {
+  "name": "Socket 5",
+  "aliases": [
+   "Socket5",
+   "Socket 5 Pentium"
+  ],
+  "sub_kind": "Early x86",
+  "depth": "mid"
+ },
+ {
+  "name": "Socket J",
+  "aliases": [
+   "LGA 771",
+   "LGA771",
+   "Socket J LGA 771"
+  ],
+  "sub_kind": "Socket names used for other CPU families",
+  "depth": "mid"
+ },
+ {
+  "name": "Socket M",
+  "aliases": [
+   "Socket-M",
+   "socket M",
+   "mPGA478"
+  ],
+  "sub_kind": "Socket names used for other CPU families",
+  "depth": "mid"
+ },
+ {
+  "name": "Socket AM1",
+  "aliases": [
+   "AM1",
+   "AM1 socket"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "mid"
+ },
+ {
+  "name": "Socket FM1",
+  "aliases": [
+   "FM1",
+   "FM1 socket"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "mid"
+ },
+ {
+  "name": "Socket G1",
+  "aliases": [
+   "G1",
+   "G1 socket"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "mid"
+ },
+ {
+  "name": "rPGA988B",
+  "aliases": [
+   "Socket rPGA988B",
+   "988B",
+   "rPGA 988B"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "mid"
+ },
+ {
+  "name": "Socket 940",
+  "aliases": [
+   "Socket940",
+   "940"
+  ],
+  "sub_kind": "AMD server and workstation",
+  "depth": "mid"
+ },
+ {
+  "name": "Socket F",
+  "aliases": [
+   "Socket F 1207",
+   "Socket 1207",
+   "F socket"
+  ],
+  "sub_kind": "AMD server and workstation",
+  "depth": "mid"
+ },
+ {
+  "name": "LGA 1851",
+  "aliases": [
+   "LGA1851",
+   "1851",
+   "Socket 1851"
+  ],
+  "sub_kind": "Intel desktop",
+  "depth": "mid"
+ },
+ {
+  "name": "AM2+",
+  "aliases": [
+   "AM2 plus",
+   "AM2+ socket",
+   "Socket AM2+"
+  ],
+  "sub_kind": "AMD desktop",
+  "depth": "mid"
+ },
+ {
+  "name": "LGA 2011-3",
+  "aliases": [
+   "LGA2011-3",
+   "LGA 2011v3",
+   "2011-3",
+   "2011v3"
+  ],
+  "sub_kind": "Intel server and HEDT",
+  "depth": "mid"
+ },
+ {
+  "name": "Socket 771",
+  "aliases": [
+   "Socket771",
+   "Socket 771 Xeon"
+  ],
+  "sub_kind": "Intel Pentium 4 and Pentium III era",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket 604",
+  "aliases": [
+   "Socket604",
+   "Socket 604 Xeon"
+  ],
+  "sub_kind": "Intel Pentium 4 and Pentium III era",
+  "depth": "deep"
+ },
+ {
+  "name": "sWRX8",
+  "aliases": [
+   "sWRX8 socket",
+   "Socket sWRX8",
+   "WRX80 socket"
+  ],
+  "sub_kind": "AMD server and workstation",
+  "depth": "deep"
+ },
+ {
+  "name": "sTR5",
+  "aliases": [
+   "Socket sTR5",
+   "sTR5 socket",
+   "STR5"
+  ],
+  "sub_kind": "AMD server and workstation",
+  "depth": "deep"
+ },
+ {
+  "name": "LGA 3647",
+  "aliases": [
+   "LGA3647",
+   "Socket P",
+   "3647"
+  ],
+  "sub_kind": "Intel server and HEDT",
+  "depth": "deep"
+ },
+ {
+  "name": "LGA 4677",
+  "aliases": [
+   "LGA4677",
+   "Socket E",
+   "4677"
+  ],
+  "sub_kind": "Intel server and HEDT",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket G34",
+  "aliases": [
+   "G34",
+   "Socket G34 socket"
+  ],
+  "sub_kind": "AMD server and workstation",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket C32",
+  "aliases": [
+   "C32",
+   "Socket C32 socket"
+  ],
+  "sub_kind": "AMD server and workstation",
+  "depth": "deep"
+ },
+ {
+  "name": "SP5",
+  "aliases": [
+   "Socket SP5",
+   "SP5 socket"
+  ],
+  "sub_kind": "AMD server and workstation",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket 939",
+  "aliases": [
+   "Socket939",
+   "939"
+  ],
+  "sub_kind": "AMD desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket 754",
+  "aliases": [
+   "Socket754",
+   "754"
+  ],
+  "sub_kind": "AMD desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "LGA 1156",
+  "aliases": [
+   "LGA1156",
+   "Socket H",
+   "1156"
+  ],
+  "sub_kind": "Intel desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "LGA 1155",
+  "aliases": [
+   "LGA1155",
+   "Socket 1155",
+   "1155"
+  ],
+  "sub_kind": "Intel desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket 3",
+  "aliases": [
+   "Socket3",
+   "Socket 3 486"
+  ],
+  "sub_kind": "Early x86",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket 2",
+  "aliases": [
+   "Socket2",
+   "Socket 2 486"
+  ],
+  "sub_kind": "Early x86",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket 1",
+  "aliases": [
+   "Socket1",
+   "Socket 1 486"
+  ],
+  "sub_kind": "Early x86",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket 8",
+  "aliases": [
+   "Socket8",
+   "Socket 8 Pentium Pro"
+  ],
+  "sub_kind": "Early x86",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket G2",
+  "aliases": [
+   "G2",
+   "Socket G2 socket",
+   "rPGA989"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket S1",
+  "aliases": [
+   "S1",
+   "Socket S1 socket"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket FS1",
+  "aliases": [
+   "FS1",
+   "FS1 socket"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket P",
+  "aliases": [
+   "SocketP",
+   "Socket P mobile"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "deep"
+ },
+ {
+  "name": "FM2+",
+  "aliases": [
+   "Socket FM2+",
+   "FM2 plus",
+   "FM2+ socket"
+  ],
+  "sub_kind": "AMD desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "AM3",
+  "aliases": [
+   "Socket AM3",
+   "AM3 socket"
+  ],
+  "sub_kind": "AMD desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "Socket 479",
+  "aliases": [
+   "Socket479",
+   "479"
+  ],
+  "sub_kind": "Mobile and low-power",
+  "depth": "deep"
+ },
+ {
+  "name": "AM2",
+  "aliases": [
+   "Socket AM2",
+   "AM2 socket"
+  ],
+  "sub_kind": "AMD desktop",
+  "depth": "deep"
+ }
+]

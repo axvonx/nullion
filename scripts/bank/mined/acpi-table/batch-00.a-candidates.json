@@ -1,0 +1,230 @@
+{
+ "acpi-table": [
+  {
+   "name": "DSDT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "dsdt table",
+   "why": "main AML definition block"
+  },
+  {
+   "name": "FADT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "fixed ACPI hardware table"
+  },
+  {
+   "name": "MADT",
+   "aliases": [
+    "apic description table"
+   ],
+   "judge": "off-by-one",
+   "evidence": "apic description table",
+   "why": "interrupt controller table"
+  },
+  {
+   "name": "RSDT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "root system description table"
+  },
+  {
+   "name": "XSDT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "64-bit root system description table"
+  },
+  {
+   "name": "SSDT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ssdt table",
+   "why": "supplementary AML definition block"
+  },
+  {
+   "name": "SRAT",
+   "aliases": [
+    "resource affinity table"
+   ],
+   "judge": "npe",
+   "evidence": "srat table",
+   "why": "NUMA affinity table"
+  },
+  {
+   "name": "SLIT",
+   "aliases": [
+    "locality information table",
+    "distance information table"
+   ],
+   "judge": "leak",
+   "evidence": "slit table",
+   "why": "NUMA distance table"
+  },
+  {
+   "name": "MCFG",
+   "aliases": [
+    "mapped configuration table"
+   ],
+   "judge": "npe",
+   "evidence": "mcfg table",
+   "why": "PCIe config space base table"
+  },
+  {
+   "name": "DMAR",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dma remapping table",
+   "why": "Intel VT-d IOMMU table"
+  },
+  {
+   "name": "HPET",
+   "aliases": [
+    "event timer table"
+   ],
+   "judge": "npe",
+   "evidence": "event timer table",
+   "why": "high precision event timer table"
+  },
+  {
+   "name": "HEST",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "error source table",
+   "why": "hardware error source table"
+  },
+  {
+   "name": "BERT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "boot error record table"
+  },
+  {
+   "name": "GTDT",
+   "aliases": [
+    "timer description table"
+   ],
+   "judge": "race",
+   "evidence": "timer description table",
+   "why": "ARM generic timer table"
+  },
+  {
+   "name": "IORT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "ARM I/O remapping table"
+  },
+  {
+   "name": "TPM2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "TPM 2.0 interface table"
+  },
+  {
+   "name": "BGRT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "graphics resource table",
+   "why": "boot logo table"
+  },
+  {
+   "name": "SPCR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "console redirection table",
+   "why": "serial console table"
+  },
+  {
+   "name": "IVRS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "AMD-Vi IOMMU table"
+  },
+  {
+   "name": "PPTT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "processor topology table"
+  },
+  {
+   "name": "ERST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "record serialization table",
+   "why": "error record serialization table"
+  },
+  {
+   "name": "DBG2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "debug port table",
+   "why": "debug port table 2"
+  },
+  {
+   "name": "WAET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "windows ACPI emulated devices table"
+  },
+  {
+   "name": "MSDM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "data management table",
+   "why": "vendor software licensing data table"
+  },
+  {
+   "name": "CSRT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "ARM core resource table"
+  },
+  {
+   "name": "EINJ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "error injection table",
+   "why": "error injection table"
+  },
+  {
+   "name": "SLIC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "software licensing table",
+   "why": "OEM software licensing table"
+  },
+  {
+   "name": "BOOT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boot flag table",
+   "why": "simple boot flag table"
+  },
+  {
+   "name": "FACS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "firmware ACPI control structure with waking vector"
+  }
+ ],
+ "womm_candidates": [
+  "BGRT",
+  "SPCR",
+  "IVRS"
+ ],
+ "bitflip_candidates": [
+  "WAET",
+  "CSRT",
+  "DBG2"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "memory-consistency-model": [
+  {
+   "name": "Sequential consistency",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Java memory model",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Release consistency",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Processor consistency",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PRAM consistency",
+   "aliases": [
+    "Pipelined RAM consistency",
+    "Pipelined RAM",
+    "PRAM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Causal memory",
+   "aliases": [
+    "Causal consistency"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LLVM memory model",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vulkan memory model",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AMDGPU memory model",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPARC-V9 memory model",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

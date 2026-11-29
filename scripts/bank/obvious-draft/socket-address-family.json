@@ -1,0 +1,74 @@
+[
+ {
+  "name": "AF_INET",
+  "aliases": [
+   "IPv4",
+   "inet",
+   "PF_INET",
+   "Internet"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AF_INET6",
+  "aliases": [
+   "IPv6",
+   "inet6",
+   "PF_INET6"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AF_UNIX",
+  "aliases": [
+   "Unix domain",
+   "unix",
+   "AF_LOCAL",
+   "PF_UNIX"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AF_PACKET",
+  "aliases": [
+   "PF_PACKET",
+   "Linux packet"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AF_NETLINK",
+  "aliases": [
+   "netlink",
+   "PF_NETLINK",
+   "Linux netlink"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AF_ROUTE",
+  "aliases": [
+   "PF_ROUTE",
+   "routing socket"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AF_IPX",
+  "aliases": [
+   "PF_IPX",
+   "Novell IPX",
+   "IPX"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AF_X25",
+  "aliases": [
+   "PF_X25",
+   "X.25",
+   "X25"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "name": "802.11",
+  "aliases": [
+   "Wi-Fi",
+   "IEEE 802.11"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Energy-Efficient Ethernet",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "802.11n",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "802.15.6",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "802.1Q",
+  "aliases": [
+   "VLAN",
+   "VLAN tagging",
+   "dot1q"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "802.2",
+  "aliases": [
+   "Logical link control",
+   "LLC",
+   "IEEE 802.2"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "802.16m",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Audio Video Bridging",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "802.11ac",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "802.11d",
+  "aliases": [
+   "802.11d-2001"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "802.1aq",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "802.11y",
+  "aliases": [
+   "802.11y-2008"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Provider Backbone Bridge Traffic Engineering",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "802.11ay",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "802.3bz",
+  "aliases": [
+   "2.5GBASE-T",
+   "IEEE 802.3bz"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "802.1",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Gigabit Ethernet",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "802.11u",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "802.1p",
+  "aliases": [
+   "IEEE P802.1p"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "10BROAD36",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

@@ -1,0 +1,384 @@
+{
+ "id": "acpi-table",
+ "prompt": "Name an ACPI table",
+ "accepts": "a table defined by the ACPI specification, identified by its four-character signature.",
+ "answers": [
+  {
+   "name": "DSDT",
+   "aliases": [
+    "Differentiated System Description Table"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "MADT",
+   "aliases": [
+    "apic description table"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "FADT",
+   "aliases": [
+    "FACP"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "RSDT",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "XSDT",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "SPCR",
+   "aliases": [
+    "console redirection table",
+    "Serial Port Console Redirection Table"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "BGRT",
+   "aliases": [
+    "Boot Graphics Resource Table"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "SLIC",
+   "aliases": [
+    "software licensing table",
+    "Software Licensing Description Table"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "SSDT",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SRAT",
+   "aliases": [
+    "resource affinity table"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "MCFG",
+   "aliases": [
+    "mapped configuration table"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "DMAR",
+   "aliases": [
+    "dma remapping table"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "HPET",
+   "aliases": [
+    "event timer table"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "RSDP",
+   "aliases": [
+    "rsdp table"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "SLIT",
+   "aliases": [
+    "locality information table",
+    "distance information table",
+    "System Locality Information Table"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "PPTT",
+   "aliases": [
+    "properties topology table",
+    "Processor Properties Topology Table"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "IVRS",
+   "aliases": [
+    "I/O Virtualization Reporting Structure"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "FACS",
+   "aliases": [
+    "Firmware ACPI Control Structure"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ECDT",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "NFIT",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "HEST",
+   "aliases": [
+    "error source table",
+    "Hardware Error Source Table"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "BERT",
+   "aliases": [
+    "error record table"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "GTDT",
+   "aliases": [
+    "timer description table",
+    "Generic Timer Description Table"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "IORT",
+   "aliases": [
+    "I/O Remapping Table"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "TPM2",
+   "aliases": [
+    "TPM 2.0 table",
+    "Trusted Platform Module 2.0 table"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "HMAT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LPIT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PSDT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ERST",
+   "aliases": [
+    "record serialization table"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DBG2",
+   "aliases": [
+    "debug port table"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MSDM",
+   "aliases": [
+    "data management table"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "EINJ",
+   "aliases": [
+    "error injection table"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BOOT",
+   "aliases": [
+    "boot flag table"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "WAET",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CSRT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FPDT",
+   "aliases": [
+    "performance data table"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MAT",
+   "aliases": [
+    "memory attributes table"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PCCT",
+   "aliases": [
+    "communications channel table"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "RAS2",
+   "aliases": [
+    "ras2 feature table"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "RASF",
+   "aliases": [
+    "ras feature table"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MPST",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PBT",
+   "aliases": [
+    "platform binary table"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CEDT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "UEFI",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MSCT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PHAT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "WDAT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "VIOT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AGDI",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "APMT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MPAM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "RGRT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "AEST",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SDEV",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SPMI",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CPEP",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "WPBT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "VFCT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "WSMT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PDTT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PMTT",
+   "aliases": [
+    "memory topology table"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

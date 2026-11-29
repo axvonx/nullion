@@ -1,0 +1,98 @@
+{
+ "mcmc-sampling-algorithm": [
+  {
+   "name": "Metropolis-Hastings",
+   "aliases": [
+    "metropolis_hastings"
+   ],
+   "judge": "off-by-one",
+   "evidence": "metropolis_hastings",
+   "why": "the canonical Metropolis-family sampler that nearly every statistician names first"
+  },
+  {
+   "name": "Hamiltonian Monte Carlo",
+   "aliases": [
+    "hmc"
+   ],
+   "judge": "off-by-one",
+   "evidence": "hmc",
+   "why": "gradient-based flagship sampler known to most ML and stats programmers"
+  },
+  {
+   "name": "No-U-Turn Sampler",
+   "aliases": [
+    "nuts"
+   ],
+   "judge": "npe",
+   "evidence": "nuts",
+   "why": "adaptive HMC variant that Stan users and many others know by name"
+  },
+  {
+   "name": "random-walk Metropolis",
+   "aliases": [
+    "random_walk_metropolis"
+   ],
+   "judge": "leak",
+   "evidence": "random_walk_metropolis",
+   "why": "simplest Metropolis variant, known to systems and domain people"
+  },
+  {
+   "name": "replica exchange",
+   "aliases": [
+    "replica_exchange_mc"
+   ],
+   "judge": "race",
+   "evidence": "replica_exchange_mc",
+   "why": "tempering method that specialists in sampling codebases recognise"
+  },
+  {
+   "name": "slice sampling",
+   "aliases": [
+    "slice sampler"
+   ],
+   "judge": "npe",
+   "evidence": "slice_sampler_kernel",
+   "why": "auxiliary-variable sampler many working statisticians know"
+  },
+  {
+   "name": "Metropolis-adjusted Langevin algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Sampling techniques: Metropolis-adjusted Langevin algorithm",
+   "why": "gradient-informed Metropolis method known to domain people"
+  },
+  {
+   "name": "Preconditioned Crank–Nicolson algorithm",
+   "aliases": [
+    "Preconditioned Crank-Nicolson algorithm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Sampling (statistics): Preconditioned Crank–Nicolson algorithm",
+   "why": "function-space MCMC method known mainly to inverse-problem specialists"
+  },
+  {
+   "name": "Demon algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Sampling (statistics): Demon algorithm",
+   "why": "Creutz microcanonical demon sampler, deep statistical-physics internals"
+  },
+  {
+   "name": "expander walk sampling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Sampling (statistics): Expander walk sampling",
+   "why": "random-walk-on-expanders sampler that only theory-of-computing people use"
+  }
+ ],
+ "womm_candidates": [
+  "replica exchange",
+  "slice sampling",
+  "Metropolis-adjusted Langevin algorithm"
+ ],
+ "bitflip_candidates": [
+  "Demon algorithm",
+  "expander walk sampling",
+  "Preconditioned Crank–Nicolson algorithm"
+ ]
+}

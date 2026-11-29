@@ -1,0 +1,45 @@
+[
+ {
+  "name": "GitHub",
+  "aliases": [
+   "github.com"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GitLab",
+  "aliases": [
+   "gitlab.com"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Bitbucket",
+  "aliases": [
+   "bitbucket.org"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SourceForge",
+  "aliases": [
+   "sourceforge.net",
+   "Source Forge"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gitee",
+  "aliases": [
+   "gitee.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gitea",
+  "aliases": [
+   "gitea.io"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,52 @@
+{
+  "combinatorial-optimization-heuristic": [
+    {"name": "greedy algorithm", "aliases": [], "judge": "off-by-one", "evidence": "Greedy algorithm (Wikipedia Category:Combinatorial optimization)", "why": "named construction heuristic, in scope"},
+    {"name": "2-opt", "aliases": [], "judge": "off-by-one", "evidence": "2-opt (Wikipedia Category:Combinatorial optimization)", "why": "named routing local-search move, scope example"},
+    {"name": "3-opt", "aliases": [], "judge": "leak", "evidence": "3-opt (Wikipedia Category:Heuristic algorithms)", "why": "named routing local-search move"},
+    {"name": "hill climbing", "aliases": [], "judge": "off-by-one", "evidence": "Hill climbing (Wikipedia Category:Heuristic algorithms)", "why": "named local search"},
+    {"name": "simulated annealing", "aliases": [], "judge": "off-by-one", "evidence": "Simulated annealing (Wikipedia Category:Heuristic algorithms)", "why": "named simulated annealing family, scope example"},
+    {"name": "tabu search", "aliases": [], "judge": "npe", "evidence": "Tabu search (Wikipedia Category:Heuristic algorithms)", "why": "named tabu search family, scope example"},
+    {"name": "Lin–Kernighan heuristic", "aliases": [], "judge": "npe", "evidence": "Lin–Kernighan heuristic (Wikipedia Category:Combinatorial optimization)", "why": "named Lin-Kernighan family, scope example"},
+    {"name": "Kernighan–Lin algorithm", "aliases": ["Kernighan-Lin"], "judge": "heisenbug", "evidence": "Kernighan–Lin algorithm (Wikipedia Category:Heuristic algorithms)", "why": "graph partitioning member of the Lin-Kernighan family"},
+    {"name": "greedy randomized adaptive search procedure", "aliases": ["GRASP"], "judge": "npe", "evidence": "Greedy randomized adaptive search procedure (Wikipedia Category:Combinatorial optimization)", "why": "named multistart method, scope example"},
+    {"name": "nearest neighbour algorithm", "aliases": ["nearest neighbor algorithm"], "judge": "off-by-one", "evidence": "Nearest neighbour algorithm (Wikipedia Category:Heuristic algorithms)", "why": "named routing construction heuristic, scope example"},
+    {"name": "multi-fragment algorithm", "aliases": [], "judge": "race", "evidence": "Multi-fragment algorithm (Wikipedia Category:Combinatorial optimization)", "why": "named TSP construction heuristic"},
+    {"name": "variable neighborhood search", "aliases": ["variable neighbourhood search"], "judge": "leak", "evidence": "Variable neighborhood search (Wikipedia Category:Combinatorial optimization)", "why": "named multistart and perturbation method, scope example"},
+    {"name": "guided local search", "aliases": [], "judge": "heisenbug", "evidence": "Guided local search (Wikipedia Category:Heuristics)", "why": "named penalty-memory local search, scope example"},
+    {"name": "late acceptance hill climbing", "aliases": [], "judge": "race", "evidence": "Late acceptance hill climbing (Wikipedia Category:Heuristic algorithms)", "why": "named acceptance scheme, scope example"},
+    {"name": "cross-entropy method", "aliases": [], "judge": "heisenbug", "evidence": "Cross-entropy method (Wikipedia Category:Heuristics)", "why": "named evolutionary method, scope example"},
+    {"name": "local search", "aliases": [], "judge": "npe", "evidence": "Local search (optimization) (Wikipedia Category:Heuristic algorithms)", "why": "named kind of heuristic (bare generic name)"},
+    {"name": "random search", "aliases": [], "judge": "npe", "evidence": "Random search (Wikipedia Category:Heuristic algorithms)", "why": "named metaheuristic baseline (bare generic name)"},
+    {"name": "brain storm optimization algorithm", "aliases": [], "judge": "heisenbug", "evidence": "Brain storm optimization algorithm (Wikipedia Category:Heuristic algorithms)", "why": "named swarm metaheuristic"},
+    {"name": "consensus based optimization", "aliases": [], "judge": "heisenbug", "evidence": "Consensus based optimization (Wikipedia Category:Heuristic algorithms)", "why": "named metaheuristic"},
+    {"name": "social cognitive optimization", "aliases": [], "judge": "heisenbug", "evidence": "Social cognitive optimization (Wikipedia Category:Heuristics)", "why": "named swarm metaheuristic"},
+    {"name": "Luus–Jaakola", "aliases": [], "judge": "heisenbug", "evidence": "Luus–Jaakola (Wikipedia Category:Heuristics)", "why": "named random-search heuristic"},
+    {"name": "rider optimization algorithm", "aliases": [], "judge": "heisenbug", "evidence": "Rider optimization algorithm (Wikipedia Category:Heuristic algorithms)", "why": "named metaheuristic"},
+    {"name": "minimum population search", "aliases": [], "judge": "heisenbug", "evidence": "Minimum Population Search (Wikipedia Category:Heuristic algorithms)", "why": "named metaheuristic"},
+    {"name": "multi-swarm optimization", "aliases": [], "judge": "heisenbug", "evidence": "Multi-swarm optimization (Wikipedia Category:Heuristic algorithms)", "why": "named swarm method"},
+    {"name": "extremal optimization", "aliases": [], "judge": "heisenbug", "evidence": "Extremal optimization (Wikipedia Category:Heuristics)", "why": "named metaheuristic"},
+    {"name": "hyper-heuristic", "aliases": [], "judge": "heisenbug", "evidence": "Hyper-heuristic (Wikipedia Category:Heuristics)", "why": "named metaheuristic framework"},
+    {"name": "modified due-date scheduling heuristic", "aliases": [], "judge": "race", "evidence": "Modified due-date scheduling heuristic (Wikipedia Category:Combinatorial optimization)", "why": "named scheduling heuristic"},
+    {"name": "largest differencing method", "aliases": [], "judge": "race", "evidence": "Largest differencing method (Wikipedia Category:Combinatorial optimization)", "why": "named number-partitioning heuristic"},
+    {"name": "NSGA-II", "aliases": ["nsgaii"], "judge": "race", "evidence": "nsgaii (jMetal multiobjective dir names)", "why": "named evolutionary metaheuristic"},
+    {"name": "NSGA-III", "aliases": ["nsgaiii"], "judge": "heisenbug", "evidence": "nsgaiii (jMetal multiobjective dir names)", "why": "named evolutionary metaheuristic"},
+    {"name": "SPEA2", "aliases": ["spea2"], "judge": "heisenbug", "evidence": "spea2 (jMetal multiobjective dir names)", "why": "named evolutionary metaheuristic"},
+    {"name": "MOEA/D", "aliases": ["moead"], "judge": "heisenbug", "evidence": "moead (jMetal multiobjective dir names)", "why": "named decomposition metaheuristic"},
+    {"name": "PAES", "aliases": ["paes"], "judge": "heisenbug", "evidence": "paes (jMetal multiobjective dir names)", "why": "named evolutionary metaheuristic"},
+    {"name": "IBEA", "aliases": ["ibea"], "judge": "heisenbug", "evidence": "ibea (jMetal multiobjective dir names)", "why": "named indicator-based evolutionary metaheuristic"},
+    {"name": "SMPSO", "aliases": ["smpso"], "judge": "heisenbug", "evidence": "smpso (jMetal multiobjective dir names)", "why": "named swarm metaheuristic"},
+    {"name": "OMOPSO", "aliases": ["omopso"], "judge": "heisenbug", "evidence": "omopso (jMetal multiobjective dir names)", "why": "named swarm metaheuristic"},
+    {"name": "MOCell", "aliases": ["mocell"], "judge": "heisenbug", "evidence": "mocell (jMetal multiobjective dir names)", "why": "named cellular evolutionary metaheuristic"},
+    {"name": "PESA-II", "aliases": ["pesa2"], "judge": "heisenbug", "evidence": "pesa2 (jMetal multiobjective dir names)", "why": "named evolutionary metaheuristic"}
+  ],
+  "womm_candidates": [
+    {"name": "Lin–Kernighan heuristic", "aliases": [], "judge": "npe", "evidence": "Lin–Kernighan heuristic (Wikipedia Category:Combinatorial optimization)", "why": "the classic clever pick for routing"},
+    {"name": "tabu search", "aliases": [], "judge": "npe", "evidence": "Tabu search (Wikipedia Category:Heuristic algorithms)", "why": "the name everyone reaches for to sound clever"},
+    {"name": "variable neighborhood search", "aliases": ["variable neighbourhood search"], "judge": "leak", "evidence": "Variable neighborhood search (Wikipedia Category:Combinatorial optimization)", "why": "sounds specialist and is often named as the obscure pick"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Luus–Jaakola", "aliases": [], "judge": "heisenbug", "evidence": "Luus–Jaakola (Wikipedia Category:Heuristics)", "why": "a two-author random-search method almost nobody has met"},
+    {"name": "minimum population search", "aliases": [], "judge": "heisenbug", "evidence": "Minimum Population Search (Wikipedia Category:Heuristic algorithms)", "why": "a small, odd metaheuristic with a pleasing name"},
+    {"name": "rider optimization algorithm", "aliases": [], "judge": "heisenbug", "evidence": "Rider optimization algorithm (Wikipedia Category:Heuristic algorithms)", "why": "a niche metaheuristic that sounds like a joke and isn't"}
+  ]
+}

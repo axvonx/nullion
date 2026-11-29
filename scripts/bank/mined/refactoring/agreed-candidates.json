@@ -1,0 +1,26 @@
+{
+ "refactoring": [
+  {
+   "name": "Extract Method",
+   "aliases": [
+    "Extract Function"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Extract Variable",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Inline Variable",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Inline Function",
+   "aliases": [],
+   "judge": "off-by-one"
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "HNSW": {
+  "score": 2.79,
+  "confidence": 0.66
+ },
+ "IVF": {
+  "score": 1.87,
+  "confidence": 0.66
+ },
+ "Annoy": {
+  "score": 2.33,
+  "confidence": 0.64
+ },
+ "NSG": {
+  "score": 1.63,
+  "confidence": 0.6
+ },
+ "IVF-PQ": {
+  "score": 1.52,
+  "confidence": 0.58
+ },
+ "FAISS": {
+  "score": 2.86,
+  "confidence": 0.72
+ },
+ "vp-tree": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "ball tree": {
+  "score": 2.18,
+  "confidence": 0.68
+ },
+ "hnswlib": {
+  "score": 2.46,
+  "confidence": 0.61
+ },
+ "FLANN": {
+  "score": 2.2,
+  "confidence": 0.66
+ },
+ "KD-tree forest": {
+  "score": 1.97,
+  "confidence": 0.46
+ },
+ "OPQ": {
+  "score": 1.06,
+  "confidence": 0.47
+ },
+ "NMSLIB": {
+  "score": 1.74,
+  "confidence": 0.65
+ },
+ "Cross-polytope LSH": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Hierarchical k-means tree": {
+  "score": 1.46,
+  "confidence": 0.66
+ },
+ "Inverted multi-index": {
+  "score": 1.18,
+  "confidence": 0.66
+ },
+ "IVF-Flat": {
+  "score": 0.93,
+  "confidence": 0.69
+ },
+ "ScaNN": {
+  "score": 1.97,
+  "confidence": 0.66
+ },
+ "SimHash": {
+  "score": 1.68,
+  "confidence": 0.59
+ },
+ "NSW": {
+  "score": 2.43,
+  "confidence": 0.48
+ },
+ "Vamana": {
+  "score": 1.2,
+  "confidence": 0.41
+ },
+ "E2LSH": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "Multi-probe LSH": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "Anisotropic quantization": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "Random projection trees": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "HNSW+PQ": {
+  "score": 1.74,
+  "confidence": 0.52
+ },
+ "Composite quantization": {
+  "score": 0.96,
+  "confidence": 0.68
+ },
+ "LSH Forest": {
+  "score": 1.52,
+  "confidence": 0.58
+ },
+ "Puffinn": {
+  "score": 1.07,
+  "confidence": 0.44
+ },
+ "Kernelized LSH": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Iterative quantization": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "Priority search k-means tree": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Balanced box-decomposition tree": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Spill tree": {
+  "score": 1.03,
+  "confidence": 0.52
+ },
+ "CAGRA": {
+  "score": 1.02,
+  "confidence": 0.7
+ },
+ "KGraph": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "NGT": {
+  "score": 2.3,
+  "confidence": 0.56
+ },
+ "RaBitQ": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "spectral hashing": {
+  "score": 1.3,
+  "confidence": 0.71
+ },
+ "NN-Descent": {
+  "score": 1.31,
+  "confidence": 0.7
+ },
+ "DiskANN": {
+  "score": 1.59,
+  "confidence": 0.6
+ },
+ "SPANN": {
+  "score": 1.7,
+  "confidence": 0.48
+ },
+ "SPTAG": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "FANNG": {
+  "score": 1.49,
+  "confidence": 0.55
+ },
+ "FALCONN": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "FreshDiskANN": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "USearch": {
+  "score": 1.2,
+  "confidence": 0.71
+ },
+ "NeuralLSH": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Locally-adaptive vector quantization": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Bolt": {
+  "score": 1.94,
+  "confidence": 0.4
+ },
+ "Quick ADC": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "EFANNA": {
+  "score": 1.22,
+  "confidence": 0.65
+ },
+ "GGNN": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "SONG": {
+  "score": 1.81,
+  "confidence": 0.43
+ },
+ "NSSG": {
+  "score": 1.38,
+  "confidence": 0.56
+ },
+ "Starling": {
+  "score": 0.78,
+  "confidence": 0.64
+ },
+ "BLISS": {
+  "score": 0.75,
+  "confidence": 0.64
+ }
+}

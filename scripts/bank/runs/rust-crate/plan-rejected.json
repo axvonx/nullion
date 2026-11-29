@@ -1,14 +1,9 @@
 {
- "error": "gemini failed after 2 attempts: ValueError: expected an object with a 'rust-crate' list",
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py rust-crate` exited 1: Traceback (most recent call last):\n  File \"/Users/axvon/nullion/scripts/compare-passes.py\", line 101, in <module>\n    main()\n    ~~~~^^\n  File \"/Users/axvon/nullion/scripts/compare-passes.py\", line 53, in main\n    pa = load(pathlib.Path(f\"{stem}.a-candidates.json\"), tag)\n  File \"/Users/axvon/nullion/scripts/compare-passes.py\", line 32, in load\n    raise RuntimeError(f\"missing {path}: run both filter passes on every batch first\")\nRuntimeError: missing /Users/axvon/nullion/scripts/bank/mined/rust-crate/batch-01.a-table.a-candidates.json: run both filter passes on every batch first",
  "plan": {
   "listings": [
    {
     "repo": "bytecodealliance/wasm-tools",
-    "path": "crates",
-    "type": "dir"
-   },
-   {
-    "repo": "bevyengine/bevy",
     "path": "crates",
     "type": "dir"
    }
@@ -35,19 +30,10 @@
     "category": "dev-rust"
    }
   ],
-  "heads": [
-   "runtime",
-   "parser",
-   "crate"
-  ],
-  "trees": [
-   "src/rust"
-  ],
   "covers": {
    "async runtimes": [
     "pureos_landing/rust",
-    "ubuntu_27_04/universe/rust",
-    "src/rust"
+    "ubuntu_27_04/universe/rust"
    ],
    "serialization": [
     "pureos_landing/rust",
@@ -70,7 +56,8 @@
    ],
    "logging and tracing": [
     "pureos_landing/rust",
-    "ubuntu_27_04/universe/rust"
+    "ubuntu_27_04/universe/rust",
+    "mageia_cauldron/Development/Rust"
    ],
    "parallelism and concurrency": [
     "pureos_landing/rust",
@@ -83,15 +70,16 @@
    "parsing": [
     "pureos_landing/rust",
     "bytecodealliance/wasm-tools/crates",
-    "src/rust"
+    "mageia_cauldron/Development/Rust"
    ],
    "data structures and numerics": [
     "pureos_landing/rust",
-    "bevyengine/bevy/crates"
+    "mageia_cauldron/Development/Rust",
+    "ubuntu_27_04/universe/rust"
    ]
   },
   "context": [
-   "crate"
+   "Rust"
   ]
  }
 }

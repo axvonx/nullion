@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Apache Flink",
+  "aliases": [
+   "Flink",
+   "Apache Flink"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Apache Storm",
+  "aliases": [
+   "Storm",
+   "Apache Storm"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Kafka Streams",
+  "aliases": [
+   "Kafka Streams",
+   "KStreams"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Spark Structured Streaming",
+  "aliases": [
+   "Structured Streaming",
+   "Spark Streaming"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Apache Beam",
+  "aliases": [
+   "Beam",
+   "Apache Beam"
+  ],
+  "tier": "npe"
+ }
+]

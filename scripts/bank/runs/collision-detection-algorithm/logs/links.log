@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 22s, exit 0, prompt 1970 chars, stdout 433 chars
+[21:03:17] I wrote the file, but I couldn't run the validation command: this session has no shell tool. (I also made a stray call to a Docs tool, which was denied and did nothing.) By my count the file has 46 answer keys, one per answer in the batch, but that is unverified. Run the check yourself:
+
+`python3 -I -c "import json;d=json.load(open('design/links/proposed/collision-detection-algorithm.json'));print(len(d['answers']))"`
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py collision-detection-algorithm  [1s, exit 0]
+wikipedia 8/8
+16/46 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 2}
+2 links on other hosts left out → design/links/review.txt
+

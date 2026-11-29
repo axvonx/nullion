@@ -1,0 +1,21 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py logging-library sample  [0s, exit 0]
+logging-library: sampled 20 of 68 unconfirmed answers -> scripts/bank/mined/logging-library/sample.json
+
+--- haiku call, 24s, exit 0, prompt 6397 chars, stdout 3464 chars
+sible."},
+  "Horde_Log": {"member": true, "tier_ok": true, "why": "Real PHP logging component from the Horde framework. Specialist tier is plausible."},
+  "klog": {"member": true, "tier_ok": true, "why": "Real Go logging library used by Kubernetes (k8s.io/klog). Race condition fits Go specialists."},
+  "tslog": {"member": true, "tier_ok": true, "why": "Real TypeScript/JavaScript logging library on npm. Niche, so Heisenbug is plausible."},
+  "tracing": {"member": true, "tier_ok": true, "why": "Real Rust crate, named in the scope's Rust list (env_logger, fern, tracing). Its tier is plausible for Rust specialists."},
+  "plog": {"member": true, "tier_ok": true, "why": "Real C++ header-only logging library. The scope's own example tier is Heisenbug."},
+  "go-kit/log": {"member": true, "tier_ok": true, "why": "Real Go logging package (github.com/go-kit/log). Heisenbug fits deep Go-internals recall."},
+  "Log::LogLite": {"member": true, "tier_ok": true, "why": "Real Perl CPAN logging module. Heisenbug fits a niche Perl module."},
+  "slog": {"member": true, "tier_ok": true, "why": "Go's standard library structured logger (log/slog), named in the scope's Go list. Memory leak is plausible for Go-internals people."},
+  "spdlog": {"member": true, "tier_ok": true, "why": "Real C++ logging library, named in the scope's C and C++ list. Null pointer exception matches the scope's example tier. The alias 'spdlog C++' is a language-suffixed alias of the same name, not a separate entry."}
+}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py logging-library score  [0s, exit 0]
+logging-library: precision 95% (19/20), tier ok 19/20
+

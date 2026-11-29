@@ -1,0 +1,107 @@
+[
+ {
+  "name": "Bookshelf.js",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Tortoise ORM",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Castle ActiveRecord",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Odoo ORM",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Yii ActiveRecord",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "XORM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Entity Framework",
+  "aliases": [
+   "entity framework core",
+   "ef core"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Lucid",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Beego ORM",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GreenDAO",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TopLink",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Ent",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NHibernate",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ObjectBox",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Django ORM",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Doctrine",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Eloquent",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Storm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DataNucleus",
+  "aliases": [
+   "datanucleus-core"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Morphia",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

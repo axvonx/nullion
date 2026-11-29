@@ -1,0 +1,62 @@
+{
+  "state-management-library": [
+    {
+      "name": "MobX",
+      "aliases": [],
+      "judge": "off-by-one",
+      "evidence": "MobX",
+      "why": "observable store library named in the awesome-javascript list; a common Flux alternative"
+    },
+    {
+      "name": "TanStack Query",
+      "aliases": ["React Query", "Vue Query"],
+      "judge": "npe",
+      "evidence": "React Query; Vue Query",
+      "why": "server-state cache; the batch's React Query and Vue Query lines are the same library, Vue Query being the Vue binding"
+    },
+    {
+      "name": "SWR",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "SWR",
+      "why": "stale-while-revalidate server-state cache from Vercel, a named library in the list"
+    },
+    {
+      "name": "SWRV",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "SWRV",
+      "why": "separate Vue package implementing the SWR cache; distinct package, so its own entry"
+    },
+    {
+      "name": "Cycle.js",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "Cycle.js",
+      "why": "streams-based framework whose model of app state the scope lists as a state-machine kind"
+    },
+    {
+      "name": "Knockout.js",
+      "aliases": ["Knockout"],
+      "judge": "heisenbug",
+      "evidence": "knockout",
+      "why": "observables library for holding and updating view-model state; named in the list"
+    },
+    {
+      "name": "Backbone.js",
+      "aliases": ["Backbone"],
+      "judge": "leak",
+      "evidence": "backbone",
+      "why": "historical models and collections, which the scope counts as state management"
+    },
+    {
+      "name": "concent",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "concent",
+      "why": "React state management library, named in the list"
+    }
+  ],
+  "womm_candidates": ["Cycle.js", "Knockout.js", "Backbone.js"],
+  "bitflip_candidates": ["concent", "SWRV", "SWR"]
+}

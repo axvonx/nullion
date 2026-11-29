@@ -1,0 +1,49 @@
+{
+ "error": "mcmc-sampling-algorithm: only 3 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "plan": {
+  "heads": [
+   "sampler"
+  ],
+  "trees": [
+   "src/cpython"
+  ],
+  "wiki": [
+   "Category:Gibbs family",
+   "Category:Sampling (statistics)",
+   "Category:Sampling techniques"
+  ],
+  "covers": {
+   "Metropolis family": [
+    "Category:Sampling (statistics)",
+    "Category:Sampling techniques"
+   ],
+   "Gibbs family": [
+    "Category:Gibbs family",
+    "Category:Sampling (statistics)"
+   ],
+   "Gradient-based": [
+    "Category:Sampling (statistics)"
+   ],
+   "Slice and auxiliary-variable": [
+    "Category:Sampling (statistics)",
+    "Category:Sampling techniques"
+   ],
+   "Population and tempering": [
+    "Category:Sampling (statistics)"
+   ],
+   "Adaptive": [
+    "Category:Sampling (statistics)"
+   ],
+   "Physics and lattice": [
+    "Category:Sampling (statistics)",
+    "Category:Sampling techniques"
+   ],
+   "Trans-dimensional": [
+    "Category:Sampling (statistics)"
+   ]
+  },
+  "context": [
+   "Markov chain"
+  ]
+ }
+}

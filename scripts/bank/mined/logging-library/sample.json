@@ -1,0 +1,106 @@
+[
+ {
+  "name": "log4rs",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Log::Any",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "log",
+  "aliases": [
+   "log crate"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "vanessa_logger",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "quill",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "liblogging",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Semantic Logger",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "flexi_logger",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "log4c",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Monolog",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "loglevel",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Horde_Log",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "klog",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "tslog",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "tracing",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "plog",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "go-kit/log",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Log::LogLite",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "slog",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "spdlog",
+  "aliases": [
+   "spdlog C++"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

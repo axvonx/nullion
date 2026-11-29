@@ -1,0 +1,296 @@
+[
+ {
+  "name": "Jira",
+  "a": null,
+  "b": {
+   "name": "Jira",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "hosted commercial tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Debbugs",
+  "a": null,
+  "b": {
+   "name": "Debbugs",
+   "aliases": [
+    "Debian Bug Tracking System"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "email-driven Debian and GNU tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Flyspray",
+  "a": null,
+  "b": {
+   "name": "Flyspray",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "classic open-source web tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Request Tracker",
+  "a": null,
+  "b": {
+   "name": "Request Tracker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "long-running help-desk and bug tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Redmine",
+  "a": null,
+  "b": {
+   "name": "Redmine",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "classic open-source web tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "YouTrack",
+  "a": null,
+  "b": {
+   "name": "YouTrack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "hosted commercial tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Linear",
+  "a": null,
+  "b": {
+   "name": "Linear",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "hosted commercial tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pivotal Tracker",
+  "a": null,
+  "b": {
+   "name": "Pivotal Tracker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "hosted commercial story tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Launchpad Bugs",
+  "a": null,
+  "b": {
+   "name": "Launchpad Bugs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "project-run tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GitLab Issues",
+  "a": null,
+  "b": {
+   "name": "GitLab Issues",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "forge-integrated issue list"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gitea Issues",
+  "a": null,
+  "b": {
+   "name": "Gitea Issues",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "forge-integrated issue list"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bitbucket Issues",
+  "a": null,
+  "b": {
+   "name": "Bitbucket Issues",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "forge-integrated issue list"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Roundup",
+  "a": null,
+  "b": {
+   "name": "Roundup",
+   "aliases": [
+    "Roundup Issue Tracker"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Python classic email and web tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Savannah",
+  "a": null,
+  "b": {
+   "name": "Savannah",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "project-run tracker, GNU hosting"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Monorail",
+  "a": null,
+  "b": {
+   "name": "Monorail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Chromium's project tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Phabricator Maniphest",
+  "a": null,
+  "b": {
+   "name": "Phabricator Maniphest",
+   "aliases": [
+    "Maniphest"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Phabricator's task tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Eventum",
+  "a": null,
+  "b": {
+   "name": "Eventum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "historical open-source web tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Scarab",
+  "a": null,
+  "b": {
+   "name": "Scarab",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "historical Apache tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GNATS",
+  "a": null,
+  "b": {
+   "name": "GNATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "email-driven historical tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bugs Everywhere",
+  "a": null,
+  "b": {
+   "name": "Bugs Everywhere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "distributed file-based tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ditz",
+  "a": null,
+  "b": {
+   "name": "ditz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "file-based, Ruby, distributed tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TicGit",
+  "a": null,
+  "b": {
+   "name": "TicGit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "git-stored distributed tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Remedy",
+  "a": null,
+  "b": {
+   "name": "Remedy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "historical commercial ITSM tracker"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM ClearQuest",
+  "a": null,
+  "b": {
+   "name": "IBM ClearQuest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "historical commercial defect tracker"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "orm": [
+    {
+      "name": "Diesel",
+      "aliases": [],
+      "judge": "npe",
+      "evidence": "batch line 394: rust-diesel (Repology mageia_cauldron, Development/Rust)",
+      "why": "Rust ORM named Diesel, in the scope's Go and Rust ORM sub-kind; the package is the library itself. rust-diesel_derives and rust-diesel_table_macro_syntax are macro crates of it, not separate answers."
+    }
+  ],
+  "womm_candidates": [],
+  "bitflip_candidates": []
+}

@@ -1,162 +1,82 @@
-"""Turn the rust-crate batch into candidate JSON (membership per the scope spec).
-
-Every kept entry comes from a `rust-<name>` line in the batch; the name is the
-Debian package name with its `rust-` prefix and version suffix removed.
-"""
+"""Filter batch-01 mined names into rust-crate candidates (scope: Name a Rust crate)."""
 import json
 import re
+import sys
 
-BATCH = "/Users/axvon/nullion/scripts/bank/mined/rust-crate/batch-01.txt"
-OUT = "/Users/axvon/nullion/scripts/bank/mined/rust-crate/batch-01.a-candidates.json"
-ALIASES_OUT = "/Users/axvon/nullion/scripts/bank/mined/rust-crate/batch-01.a-aliases.json"
+batch, out_candidates, out_aliases = sys.argv[1], sys.argv[2], sys.argv[3]
 
-# Scope-spec examples and clear familiarity calls for the well-known crates.
-FAMOUS = {
-    "clap": "off-by-one",
-    "libc": "npe",
-    "crossbeam": "npe",
-    "axum": "npe",
-    "bincode": "npe",
-    "actix-web": "npe",
-    "async-trait": "npe",
-    "futures": "npe",
-    "anyhow": "leak",
-    "hyper": "leak",
-    "bytes": "leak",
-    "env_logger": "leak",
-    "chrono": "leak",
-    "bitflags": "leak",
-    "base64": "leak",
-    "bindgen": "leak",
-    "backtrace": "leak",
-    "ahash": "leak",
-    "http": "leak",
-    "lazy-static": "leak",
-    "itertools": "leak",
-    "hashbrown": "leak",
-    "hex": "leak",
-    "either": "leak",
-    "getrandom": "leak",
-    "indexmap": "leak",
-    "image": "leak",
-    "mdbook": "leak",
-    "cargo-mutants": "leak",
-    "crossbeam-epoch": "heisenbug",
-    "arrayvec": "heisenbug",
+# Familiarity tiers for the notable names; everything else is judged heisenbug.
+TIERS = {
+    "off-by-one": ["clap", "libc"],
+    "npe": ["actix-web", "axum", "bincode", "crossbeam", "rayon", "thiserror", "futures",
+            "chrono", "criterion", "lazy-static", "hashbrown", "itertools", "indexmap",
+            "indicatif", "dashmap", "base64", "tracing", "image", "bitflags", "hex"],
+    "leak": ["anyhow", "bytes", "env-logger", "hyper", "once-cell", "diesel", "flate2", "h2",
+             "http", "tokio-util", "async-trait", "byteorder", "getrandom", "memchr", "rustls",
+             "hyper-tls", "hyper-rustls", "http-body", "headers", "humantime", "cookie-store",
+             "curl", "cxx", "deadpool", "handlebars"],
+    "race": ["async-std", "smol", "nom", "petgraph", "parking-lot", "async-io", "async-channel",
+             "async-executor", "async-lock", "async-global-executor", "async-task",
+             "async-compression", "crossbeam-channel", "crossbeam-deque", "crossbeam-utils",
+             "crossbeam-queue", "ndarray", "fastrand", "heck", "itoa"],
+    "heisenbug": ["slab", "arrayvec", "roaring", "mio", "crossbeam-epoch", "smallvec", "bumpalo",
+                  "parking-lot-core", "framehop", "kvm-ioctls", "jemalloc-sys", "arc-swap", "fxhash"],
 }
+JUDGE = {name: tier for tier, names in TIERS.items() for name in names}
 
-# Mid-familiarity crates: specialists in the field know them.
-RACE = {
-    "oxigraph", "resvg", "aho-corasick", "ansi-term", "anstream", "arc-swap",
-    "argh", "arboard", "ashpd", "arbitrary", "approx", "atoi", "atomic-refcell",
-    "atomic-waker", "atty", "async-channel", "async-compression", "async-executor",
-    "async-fs", "async-global-executor", "async-io", "async-lock", "async-native-tls",
-    "async-net", "async-process", "async-recursion", "async-signal",
-    "async-std-resolver", "async-stream", "async-tar", "async-task", "async-tls",
-    "async-tungstenite", "async-zip", "asynchronous-codec", "askama", "axum-server",
-    "aya", "backoff", "backon", "bare-metal", "basic-toml", "bencher", "bgzip",
-    "bigdecimal", "bit-field", "bit-set", "bit-vec", "bitfield", "bitstream-io",
-    "bitvec", "blake2", "blake3", "blocking", "botan", "box-drawing",
-    "brotli-decompressor", "bs58", "bson", "bstr", "allocator-api2", "ammonia",
-    "annotate-snippets", "alsa", "argon2", "autocfg", "cc", "camino", "capnp",
-    "cast", "chardetng", "cfg-if", "clap-complete", "colored", "comfy-table",
-    "concurrent-queue", "console", "crossterm", "cssparser", "csv", "ctrlc", "curl",
-    "curve25519-dalek", "dashmap", "data-encoding", "deadpool", "dialoguer",
-    "diesel", "dirs", "directories", "dotenvy", "dyn-clone", "ed25519", "ecdsa",
-    "enum-dispatch", "enum-iterator", "enumflags2", "errno", "eyre", "color-eyre",
-    "euclid", "fastrand", "fern", "flate2", "flume", "fnv", "fixedbitset", "fontdb",
-    "font-kit", "freetype", "futures-util", "futures-lite", "gix", "git2", "gimli",
-    "glob", "globset", "goblin", "gtk4", "gstreamer", "glutin", "gl", "h2", "heapless",
-    "half", "handlebars", "heck", "hostname", "html5ever", "html2text", "humantime",
-    "indicatif", "inotify", "insta", "inquire", "io-uring", "is-terminal", "isahc",
-    "itoa", "jsonwebtoken", "k256", "lalrpop", "lexopt", "libloading", "liblzma",
-    "libsqlite3-sys", "nix", "nom", "notify", "ring", "sha2", "tracing",
-    "cargo-util", "cargo-platform",
-}
+# Rust's own toolchain (cargo and its own library crates, the compiler's builtins) and a doc package.
+DROP = {"cargo", "compiler-builtins", "cargo-test-macro", "cargo-util", "cargo-platform",
+        "cargo-util-schemas", "cargo-credential", "cargo-credential-libsecret", "gtk-rs-lgpl-docs"}
 
-# Names that are the cliché "I'm being clever" pick, and delightful deep cuts.
-WOMM = ["crossbeam", "arc-swap", "bumpalo"]
-BITFLIP = ["framehop", "ambient-authority", "cov-mark"]
+VERSION = re.compile(r"-\d+(\.\d+)*$")
+NAME = re.compile(r"[a-z0-9][a-z0-9_-]*")
 
-VERSION_SUFFIX = re.compile(r"-\d+(\.\d+)*$")
-EXCLUDE = {"cargo"}  # Rust's own toolchain, Out per the scope spec
-EXCLUDE_SUFFIX = ("-tests", "-docs")
-
-
-def canon(raw):
-    name = raw[len("rust-"):] if raw.startswith("rust-") else raw
-    return VERSION_SUFFIX.sub("", name)
-
-
-def key(name):
-    return name.lower().replace("_", "-")
-
-
-def judge(name):
-    if name in FAMOUS:
-        return FAMOUS[name]
-    if name in RACE:
-        return "race"
-    return "heisenbug"
-
-
-def main():
-    raws = []
-    with open(BATCH, encoding="utf-8") as f:
-        for line in f:
-            s = line.strip()
-            if not s or s.startswith("##"):
-                continue
-            raws.append(s.split()[-1])
-
-    kept = {}
-    freetype_aliases = []
-    for raw in raws:
-        name = canon(raw)
-        if name in EXCLUDE or name.endswith(EXCLUDE_SUFFIX) or name == "gtk-rs-lgpl-docs":
+kept = {}
+with open(batch, encoding="utf-8") as fh:
+    for raw in fh:
+        line = raw.strip()
+        if not line or line.startswith("#") or " " in line:
             continue
-        if name == "freetype-rs":
-            freetype_aliases.append("freetype-rs")
+        name = line[len("rust-"):] if line.startswith("rust-") else line
+        name = VERSION.sub("", name)  # Debian version suffixes: rust-clap-3, rust-gio-0.18
+        if name in DROP or not NAME.fullmatch(name) or name in kept:
             continue
-        k = key(name)
-        if k in kept:
-            continue
-        kept[k] = {
+        kept[name] = {
             "name": name,
             "aliases": [],
-            "judge": judge(name),
-            "evidence": raw,
-            "why": "published crate, named by its package name",
+            "judge": JUDGE.get(name, "heisenbug"),
+            "evidence": line,
+            "why": "published crate on crates.io",
         }
 
-    if "freetype" not in kept:
-        raise SystemExit("freetype-rs alias target freetype not in batch")
-    kept[key("freetype")]["aliases"].extend(freetype_aliases)
+entries = list(kept.values())
+by_name = {e["name"]: e for e in entries}
+for name in ("arc-swap", "arrayvec", "fxhash", "framehop", "kvm-ioctls", "jemalloc-sys"):
+    assert name in by_name, name
 
-    rust_crate = list(kept.values())
+data = {
+    "rust-crate": entries,
+    "womm_candidates": [
+        dict(by_name[n], why=w) for n, w in [
+            ("arrayvec", "fixed-capacity vectors everyone reaches for as obscure"),
+            ("fxhash", "a hasher people assume is exotic but is a plain crate"),
+            ("arc-swap", "atomic Arc swapping, the clever-sounding pick"),
+        ]
+    ],
+    "bitflip_candidates": [
+        dict(by_name[n], why=w) for n, w in [
+            ("framehop", "stack unwinding in a single crate"),
+            ("kvm-ioctls", "raw KVM ioctl wrappers"),
+            ("jemalloc-sys", "bindings to the jemalloc allocator"),
+        ]
+    ],
+}
 
-    def pick(names):
-        out = []
-        for n in names:
-            entry = kept.get(key(n))
-            if entry is None:
-                raise SystemExit(f"candidate {n!r} not kept")
-            out.append(entry)
-        return out
+with open(out_candidates, "w", encoding="utf-8") as fh:
+    json.dump(data, fh, ensure_ascii=False, indent=1)
+    fh.write("\n")
+with open(out_aliases, "w", encoding="utf-8") as fh:
+    json.dump({}, fh)
+    fh.write("\n")
 
-    result = {
-        "rust-crate": rust_crate,
-        "womm_candidates": pick(WOMM),
-        "bitflip_candidates": pick(BITFLIP),
-    }
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(result, f, indent=1, ensure_ascii=False)
-        f.write("\n")
-    with open(ALIASES_OUT, "w", encoding="utf-8") as f:
-        json.dump({}, f)
-        f.write("\n")
-    print(len(rust_crate))
-
-
-if __name__ == "__main__":
-    main()
+print(len(entries), file=sys.stderr)

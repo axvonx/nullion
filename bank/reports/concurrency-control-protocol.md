@@ -1,0 +1,154 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: transaction, concurrency control.
+
+## concurrency-control-protocol
+
+15 candidates; 2 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| optimistic concurrency control | 0 | 107 | 31 | 0.80 | npe | counts | off-by-one | — |
+| snapshot isolation | 0 | 23 | 39 | 0.80 | npe | counts | off-by-one | — |
+| multiversion concurrency control | 1 | 37 | 9 | 0.68 | npe | counts | off-by-one | — |
+| two-phase locking | 0 | 15 | 13 | 0.67 | npe | counts | off-by-one | — |
+| timestamp ordering | 0 | 17 | 5 | 0.58 | npe | counts | off-by-one | — |
+| Silo | 0 | 1 | 26 | 0.49 | womm | pin | npe | — |
+| commitment ordering | 2 | 4 | 5 | 0.42 | bitflip | pin | heisenbug | — |
+| TicToc | 0 | 2 | 3 | 0.31 | heisenbug | judge | heisenbug | — |
+| serializable snapshot isolation | 0 | 1 | 4 | 0.28 | npe | judge | npe | — |
+| Calvin | 0 | 1 | 1 | 0.17 | womm | pin | leak | — |
+| predicate locking | 0 | 1 | 0 | 0.09 | leak | judge | leak | — |
+| Thomas write rule | 0 | 0 | 1 | 0.08 | womm | pin | npe | — |
+| ERMIA | 0 | 0 | 1 | 0.08 | heisenbug | judge | heisenbug | — |
+| multiple granularity locking ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| locks with ordered sharing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## concurrency-control-protocol
+_Name a concurrency control protocol_
+
+Works on my machine:
+- [ ] Thomas write rule
+- [ ] Silo
+- [ ] Calvin
+- [ ] timestamp ordering
+- [ ] snapshot isolation
+- [ ] other: 
+
+Bit Flip:
+- [ ] commitment ordering
+- [ ] locks with ordered sharing
+- [ ] TicToc
+- [ ] multiple granularity locking
+- [ ] predicate locking
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 69 |
+| harvest | done | 4 |
+| filter | done | 55 |
+| compare | done | 0 |
+| escalate | done | 23 |
+| merge | done | 18 |
+| obvious | done | 27 |
+| recall | failed | 148 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 17/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-29 02:59 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/concurrency-control-protocol.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (commitment ordering; Thomas write rule, Silo, Calvin): the owner vets them
+- scripts/bank/obvious-draft/concurrency-control-protocol.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 15, pass B kept 9 of 339 harvested lines |
+| obvious coverage | PASS | 6/6 obvious answers accepted |
+| head recall | PASS | 58/59 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: Kung-Robinson optimistic concurrency control (design/recall/concurrency-control-protocol-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 25/61 answers have a verified link (41%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 17/20 with acceptable tier |
+| answer count | PASS | 61 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 1 | 1 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 9 | 9 |
+| Memory leak | 5 | 5 |
+| Race condition | 13 | 13 |
+| Heisenbug | 29 | 29 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 1.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## concurrency-control-protocol
+_Name a concurrency control protocol_
+
+Works on my machine:
+- [ ] Thomas write rule
+- [ ] Silo
+- [ ] Calvin
+- [ ] timestamp ordering
+- [ ] snapshot isolation
+- [ ] other: 
+
+Bit Flip:
+- [ ] commitment ordering
+- [ ] locks with ordered sharing
+- [ ] TicToc
+- [ ] multiple granularity locking
+- [ ] predicate locking
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 69 |
+| harvest | done | 4 |
+| filter | done | 55 |
+| compare | done | 0 |
+| escalate | done | 23 |
+| merge | done | 18 |
+| obvious | done | 27 |
+| recall | done | 15 |
+| dupes | done | 0 |
+| links | done | 28 |
+| precision | done | 26 |
+| report | running |  |

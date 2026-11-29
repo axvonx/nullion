@@ -32,10 +32,46 @@
    "finished": "2026-11-29T02:19:11+00:00"
   },
   "merge": {
-   "status": "failed",
-   "started": "2026-11-29T02:19:11+00:00",
+   "status": "done",
+   "started": "2026-11-29T02:33:57+00:00",
    "seconds": 1,
-   "error": "`npm run bank:index` exited 1: ns-Traub\" already appears at bank/data-graphics-algorithms/numerical-root-finding-method.md:11\n ❯ enforce src/core/enforce.ts:3:20\n      1| /** Invariant check. A violation is a bug: throw loudly, never limp on…\n      2| export function enforce(cond: unknown, msg: string): asserts cond {\n      3|   if (!cond) throw new Error(`invariant violated: ${msg}`);\n       |                    ^\n      4| }\n      5|\n ❯ claim src/data/bank-format.ts:122:5\n ❯ parseBankFile src/data/bank-format.ts:152:49\n ❯ src/data/bank-index.test.ts:12:46\n ❯ src/data/bank-index.test.ts:12:27\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯"
+   "finished": "2026-11-29T02:33:58+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-29T02:33:58+00:00",
+   "seconds": 21,
+   "finished": "2026-11-29T02:34:19+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-29T02:36:03+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T02:36:03+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-29T02:36:03+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T02:36:03+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-29T02:36:03+00:00",
+   "seconds": 28,
+   "finished": "2026-11-29T02:36:31+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-29T02:36:31+00:00",
+   "seconds": 23,
+   "finished": "2026-11-29T02:36:53+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-29T02:36:53+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T02:36:53+00:00"
   }
  },
  "gates": {
@@ -43,12 +79,41 @@
    "stage": "filter",
    "level": "pass",
    "detail": "pass A kept 3, pass B kept 2 of 1606 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "17/17 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/simd-extension-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "70/73 answers have a verified link (96%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "19/20 sampled answers are members (95%), 17/20 with acceptable tier"
   }
  },
  "warnings": [
   {
    "stage": "plan",
    "text": "scripts/bank/plans/simd-extension.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/simd-extension.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
   }
  ],
  "plan_origin": "llm-drafted",
@@ -72,5 +137,23 @@
    "XOP",
    "3DNow!"
   ]
- }
+ },
+ "merge": "54 tiered answers, 5 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "simd-extension: 16 aliases, 0 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 60,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/simd-extension-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "70/73 answers linked across 1 categories",
+  "dropped as broken: {}",
+  "0 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/simd-extension.md"
 }

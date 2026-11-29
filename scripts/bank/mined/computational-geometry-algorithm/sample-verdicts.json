@@ -1,0 +1,102 @@
+{
+ "Welzl's algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Welzl's randomized smallest enclosing circle/ball method; a named CG algorithm. No batch file was provided, so no evidence quote; judged from knowledge."
+ },
+ "Badouel intersection algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Badouel's ray-polygon intersection test (Graphics Gems, 1990). Scope-consistent, but the name is looser than the usual 'Badouel's ray-polygon intersection'; no batch evidence checked."
+ },
+ "Sutherland–Hodgman algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard polygon clipping algorithm; NPE tier matches the scope examples."
+ },
+ "V-Clip": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mirtich's V-Clip polyhedral collision detection (1998); deep collision-detection internals."
+ },
+ "Megiddo's prune and search": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Megiddo's prune-and-search technique for low-dimensional LP and related geometric problems; a named method in CG texts."
+ },
+ "Lin–Canny": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Lin–Canny closest-features algorithm for convex polytope distance; listed in the scope examples."
+ },
+ "Lee–Schachter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Lee and Schachter (1980) Delaunay triangulation algorithms; real and named in the literature."
+ },
+ "Reumann–Witkam": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real polyline simplification method (1974), used by GIS specialists. Heisenbug is for deep internals; race fits better."
+ },
+ "De Boor's algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard B-spline curve evaluation method; it is the B-spline counterpart of de Casteljau, which the scope lists. Leak suits CAGD/domain people."
+ },
+ "Delaunay tessellation field estimator": {
+  "member": true,
+  "tier_ok": false,
+  "why": "DTFE (Schaap and van de Weygaert, 2000) is a named Delaunay-based density method used in astrophysics papers. It is known to specialists rather than deep internals, so race fits better than heisenbug."
+ },
+ "Melkman's algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Melkman's online simple-polygon convex hull; listed in the scope sub-kinds with a heisenbug example."
+ },
+ "Ramer–Douglas–Peucker algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The most widely known polyline simplification method; off-by-one fits."
+ },
+ "Chew's first algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chew's first constrained Delaunay mesh-generation algorithm (1989); specialist mesh-generation knowledge, consistent with the scope's Chew's second example."
+ },
+ "Quickhull": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Widely known convex hull algorithm; off-by-one fits, and scope lists it there."
+ },
+ "Liang–Barsky algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard parametric line clipping algorithm; NPE tier matches the scope examples."
+ },
+ "Cohen–Sutherland algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The classic line-clipping algorithm; off-by-one fits."
+ },
+ "Incremental Delaunay insertion": {
+  "member": false,
+  "tier_ok": false,
+  "why": "A descriptive family phrase ('incremental insertion') rather than a name. Scope lists it as a sub-kind, but the named members (Bowyer–Watson, Lawson flip) are the answers. Tier would also be wrong for a generic approach. Conflicts with the scope list; the owner should rule."
+ },
+ "Lawson flip": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Lawson's edge-flip legalization step for Delaunay triangulation (1977); a named primitive in mesh generation. Leak suits domain people."
+ },
+ "Nievergelt–Preparata sweep": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Nievergelt and Preparata (1982) wrote a plane-sweep paper, but the name 'Nievergelt–Preparata sweep' is not a standard method name. Unsure it is used as a named kind; the sweep paradigm is covered by Bentley–Ottmann and Shamos–Hoey."
+ },
+ "Ruppert's refinement": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ruppert's Delaunay refinement mesh algorithm (1995); scope lists it under race, and specialist knowledge fits."
+ }
+}

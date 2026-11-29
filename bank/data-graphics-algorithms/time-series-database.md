@@ -2,11 +2,77 @@
 id: time-series-database · domain: data-graphics-algorithms · status: draft
 > Any named database or storage system designed primarily for timestamped measurements.
 
+## Off-by-one
+- InfluxDB | Influx (auto)
+- Prometheus | Prometheus (software) | Prometheus TSDB | prom (auto)
+
+## Works on my machine
+- RRDtool | rrd | Round Robin Database
+- Whisper
+- Gorilla
+
+## Null pointer exception
+- Graphite | Graphite (software) (auto)
+- OpenTSDB (auto)
+- VictoriaMetrics (auto)
+- Druid | Apache Druid (auto)
+- ClickHouse (auto)
+- Amazon Timestream | AWS Timestream | Timestream (auto)
+- TDengine | TAOS (auto)
+- TimescaleDB (auto)
+- Grafana Mimir (auto)
+
+## Memory leak
+- KairosDB (auto)
+- QuestDB (auto)
+- Azure Data Explorer (auto)
+- Apache IoTDB (auto)
+- GreptimeDB (auto)
+- GridDB (auto)
+- DolphinDB (auto)
+
+## Race condition
+- Riak TS (auto)
+- Warp 10 (auto)
+
+## Heisenbug
+- Beringei (auto)
+- Atlas (auto)
+- Gnocchi (auto)
+- Monarch (auto)
+- Cortex (auto)
+- Blueflood (auto)
+- PI System (auto)
+- Timely (auto)
+- pg_timeseries (auto)
+- SiriDB (auto)
+- CeresDB (auto)
+- openGemini (auto)
+- BTrDB (auto)
+- Chronix (auto)
+- TsFile (auto)
+- Ceres (auto)
+- Timestream for InfluxDB (auto)
+- Proficy Historian (auto)
+- PHD Historian (auto)
+- ModelarDB (auto)
+- Arctic (auto)
+- Canary Historian (auto)
+- DalmatinerDB (auto)
+- Cyanite (auto)
+- kdb+ (auto)
+- M3DB (auto)
+- Akumuli (auto)
+- InfluxDB IOx (auto)
+- Hawkular Metrics (auto)
+- TSM (auto)
+- FiloDB (auto)
+- Wonderware Historian (auto)
+- IRONdb (auto)
+- QuasarDB (auto)
+
+## Bit Flip
+- FAME | FAME (database)
+
 ## Inbox
-- InfluxDB (suggested: off-by-one)
-- Prometheus (suggested: off-by-one)
-- TimescaleDB (suggested: off-by-one)
-- Beringei (suggested: heisenbug)
-- Gorilla (suggested: heisenbug)
-- OpenTSDB (suggested: heisenbug)
-- Atlas (suggested: heisenbug)
+- Lindorm (suggested: heisenbug)

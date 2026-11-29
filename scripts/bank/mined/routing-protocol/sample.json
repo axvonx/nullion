@@ -1,0 +1,126 @@
+[
+ {
+  "name": "DSDV",
+  "aliases": [
+   "Destination-Sequenced Distance Vector routing",
+   "Destination-Sequenced Distance-Vector"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "RTMP",
+  "aliases": [
+   "Routing Table Maintenance Protocol"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RIP",
+  "aliases": [
+   "Routing Information Protocol",
+   "RIPv2"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "DSR",
+  "aliases": [
+   "Dynamic Source Routing"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "BGMP",
+  "aliases": [
+   "Border Gateway Multicast Protocol"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "On Demand Routing",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Multipath On-demand Routing",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LAR",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DYMO",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DVMRP",
+  "aliases": [
+   "Distance Vector Multicast Routing Protocol"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "EGP",
+  "aliases": [
+   "Exterior Gateway Protocol"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "EraMobile",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Scalable Source Routing",
+  "aliases": [
+   "SSR"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CGSR",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CBRP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NLSP",
+  "aliases": [
+   "NetWare Link Services Protocol"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "IGRP",
+  "aliases": [
+   "Interior Gateway Routing Protocol"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "TBRPF",
+  "aliases": [
+   "Topology dissemination based on reverse-path forwarding"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Augmented tree-based routing",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GEAR",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

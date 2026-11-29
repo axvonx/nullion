@@ -1,0 +1,166 @@
+{
+ "id": "javascript-engine",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T02:56:07+00:00",
+   "seconds": 26,
+   "finished": "2026-11-29T02:56:33+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T02:56:33+00:00",
+   "seconds": 1,
+   "finished": "2026-11-29T02:56:34+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T02:56:34+00:00",
+   "seconds": 60,
+   "finished": "2026-11-29T02:57:34+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T02:57:34+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T02:57:34+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T02:57:34+00:00",
+   "seconds": 20,
+   "finished": "2026-11-29T02:57:55+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-29T02:57:55+00:00",
+   "seconds": 10,
+   "finished": "2026-11-29T02:58:04+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-29T02:58:04+00:00",
+   "seconds": 12,
+   "finished": "2026-11-29T02:58:16+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-29T03:00:00+00:00",
+   "seconds": 5,
+   "finished": "2026-11-29T03:00:05+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-29T03:00:05+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T03:00:05+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-29T03:00:05+00:00",
+   "seconds": 22,
+   "finished": "2026-11-29T03:00:28+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-29T03:00:28+00:00",
+   "seconds": 20,
+   "finished": "2026-11-29T03:00:47+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-29T03:00:47+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T03:00:47+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 21, pass B kept 19 of 3574 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "6/6 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "41/41 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/javascript-engine-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "24/44 answers have a verified link (55%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 19/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/javascript-engine.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Nashorn; Rhino, JerryScript): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/javascript-engine.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 4,
+  "lines": 3574,
+  "summary": "javascript-engine: 3567 mined lines from 8 sources -> 4 batches in scripts/bank/mined/javascript-engine"
+ },
+ "filter": [
+  "batch-00.a: 0 kept",
+  "batch-00.b: 0 kept",
+  "batch-01.a: 1 kept",
+  "batch-01.b: 1 kept",
+  "batch-02.a: 11 kept",
+  "batch-02.b: 10 kept",
+  "batch-03.a: 9 kept",
+  "batch-03.b: 8 kept"
+ ],
+ "compare": "javascript-engine: 19 agreed, 2 disputed (10%) across 4 batches",
+ "escalate": "2 disputes -> 2 kept (2 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "Nashorn",
+  "womm": [
+   "Rhino",
+   "JerryScript"
+  ]
+ },
+ "merge": "12 tiered answers, 2 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "javascript-engine: 7 aliases, 1 new answers, 1 promoted from the Inbox",
+ "recall": {
+  "playable": 41,
+  "real": 41,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 1,
+  "report": "design/recall/javascript-engine-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "24/44 answers linked across 1 categories",
+  "dropped as broken: {}",
+  "7 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/javascript-engine.md"
+}

@@ -1,0 +1,102 @@
+{
+ "TR4": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AMD workstation socket listed in scope; npe example."
+ },
+ "Socket 7": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Early x86 socket listed in scope; npe example."
+ },
+ "Socket 1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Intel 486-era socket (169-pin PGA); obscure, so heisenbug fits."
+ },
+ "C32": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AMD Socket C32 listed in scope; heisenbug example."
+ },
+ "FS1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real AMD mobile socket (Socket FS1); obscure, so heisenbug fits."
+ },
+ "Socket 940": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AMD Socket 940 listed in scope; race example."
+ },
+ "LGA 2066": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel HEDT socket listed in scope; memory leak is a plausible tier for domain people."
+ },
+ "LGA 771": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Socket J (LGA 771) named in scope; race example."
+ },
+ "LGA 1567": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Not in the scope's sub-kinds, and I am not certain it is a documented socket."
+ },
+ "LGA 1155": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Intel desktop socket (Sandy/Ivy Bridge); well known enough for npe."
+ },
+ "FT3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real AMD mobile socket; obscure, so heisenbug fits."
+ },
+ "LGA 1700": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel desktop socket listed in scope; off-by-one example."
+ },
+ "LGA 1156": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Intel desktop socket (Lynnfield/Clarkdale); memory leak is a plausible tier."
+ },
+ "Intel Socket G3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Socket G3 is a real Intel mobile socket; the vendor prefix is a binding, not an alias. Heisenbug fits."
+ },
+ "AM1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AMD Socket AM1 listed in scope; memory leak is plausible."
+ },
+ "FT1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real AMD mobile socket; obscure, so race fits."
+ },
+ "FM2+": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Distinct AMD socket (like AM2+ and AM3+ in scope), not a punctuation alias of FM2; memory leak is plausible."
+ },
+ "Socket 3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real early Intel 486-era socket; obscure, so heisenbug fits."
+ },
+ "Socket 939": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real AMD Athlon 64 socket; memory leak is plausible for enthusiasts."
+ },
+ "Socket 5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real early Intel socket listed in scope; heisenbug is plausible for an obscure socket."
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "events": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Generic workqueue thread family, 'events/N' in 2.6-era ps output and the system_wq name in kernel/workqueue.c. A bare word, but it names a kind."
+ },
+ "nfsd": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In-kernel NFS server thread pool, shown as [nfsd] in ps and named in fs/nfsd. Common enough to fit npe."
+ },
+ "rcu_tasks_trace_kthread": {
+  "member": true,
+  "tier_ok": true,
+  "why": "RCU Tasks Trace grace-period kthread from kernel/rcu/tasks.h, a family-level name, not a per-CPU instance."
+ },
+ "dlm_recoverd": {
+  "member": true,
+  "tier_ok": true,
+  "why": "DLM recovery kthread created in fs/dlm/recover.c. Deep internals, so heisenbug fits."
+ },
+ "ksoftirqd": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Per-CPU softirq runner family, named in kernel/softirq.c and in ps. Off-by-one fits. The alias 'soft irq daemon' is a descriptive phrase, not a name attested in any source, so it should not be kept as an alias."
+ },
+ "btrfs-transaction": {
+  "member": true,
+  "tier_ok": true,
+  "why": "btrfs transaction kthread name from fs/btrfs/transaction.c, a family name. Race fits for specialists."
+ },
+ "kintegrityd": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Block-integrity workqueue thread from block/blk-integrity.c, in the scope's deferred-work list. Heisenbug fits."
+ },
+ "kdevtmpfs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "devtmpfs population kthread from drivers/base/devtmpfs.c, listed in scope. Memory leak tier matches the scope example."
+ },
+ "ext4lazyinit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ext4 lazy inode-table init thread from fs/ext4/super.c. Specialist knowledge, so race is plausible."
+ },
+ "kthrotld": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Block-throttling workqueue from block/blk-throttle.c, in the scope's filesystems/block list. Race matches the scope example."
+ },
+ "pdflush": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical 2.4/2.6 writeback daemon, named in scope and kernel history. Heisenbug fits. The alias 'pdflush daemon' is a descriptive phrase, not an attested name, so it should not be kept."
+ },
+ "kmpath_rdacd": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Device-mapper multipath RDAC handler workqueue from drivers/md/dm-rdac.c. Deep internals, so heisenbug fits."
+ },
+ "migration": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Per-CPU stopper family 'migration/N' from kernel/stop_machine.c, listed in scope. Null pointer exception matches the scope example. The alias 'migration thread' is descriptive, not an attested name."
+ },
+ "jfsCommit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "JFS journal commit kthread from fs/jfs/jfs_logmgr.c. Deep internals, so heisenbug fits."
+ },
+ "gfs2_logd": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GFS2 log daemon kthread from fs/gfs2/log.c. Deep internals, so heisenbug fits."
+ },
+ "kmirrord": {
+  "member": true,
+  "tier_ok": true,
+  "why": "dm-raid1 mirror workqueue from drivers/md/dm-raid1.c. Deep internals, so heisenbug fits."
+ },
+ "xfsaild": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XFS AIL push thread from fs/xfs/xfs_trans_ail.c, named by family with the per-filesystem suffix dropped. Race fits."
+ },
+ "ksmd": {
+  "member": true,
+  "tier_ok": true,
+  "why": "KSM page-merging thread from mm/ksm.c, listed in scope. Race matches the scope example."
+ },
+ "kdamond": {
+  "member": true,
+  "tier_ok": true,
+  "why": "DAMON monitoring thread family from mm/damon/core.c, in scope. The scope example puts it at race, but heisenbug is still within deep-internals plausibility."
+ },
+ "dlm_scand": {
+  "member": true,
+  "tier_ok": true,
+  "why": "DLM lock-scan kthread from fs/dlm/lock.c. Deep internals, so heisenbug fits."
+ }
+}

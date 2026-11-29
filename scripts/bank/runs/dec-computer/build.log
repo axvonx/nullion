@@ -1,0 +1,69 @@
+drafted scripts/bank/scopes/dec-computer.md (LLM draft: the owner vetoes)
+
+== pipeline dec-computer: scripts/bank/pipeline.py dec-computer
+[dec-computer] plan: running...
+[dec-computer] plan: done in 11s
+[dec-computer] harvest: running...
+[dec-computer] harvest: done in 10s
+[dec-computer] filter: running...
+  dec-computer: batch-00.b: 1 kept
+  dec-computer: batch-00.a: 8 kept
+[dec-computer] filter: done in 24s
+[dec-computer] compare: running...
+[dec-computer] compare: done in 0s
+[dec-computer] escalate: running...
+[dec-computer] escalate: done in 10s
+[dec-computer] merge: running...
+
+PIPELINE FAILED: dec-computer: only 8 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+!! dec-computer: its plan's sources failed at merge (dec-computer: only 8 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --fr); redrafting the plan once
+
+== pipeline dec-computer (new plan): scripts/bank/pipeline.py dec-computer --from plan --force
+[dec-computer] plan: running...
+[dec-computer] plan: done in 12s
+[dec-computer] harvest: running...
+[dec-computer] harvest: done in 12s
+[dec-computer] filter: running...
+  dec-computer: batch-00.b: 9 kept
+  dec-computer: batch-00.a: 21 kept
+[dec-computer] filter: done in 39s
+[dec-computer] compare: running...
+[dec-computer] compare: done in 0s
+[dec-computer] escalate: running...
+[dec-computer] escalate: done in 32s
+[dec-computer] merge: running...
+[dec-computer] merge: done in 7s
+[dec-computer] obvious: running...
+[dec-computer] obvious: done in 6s
+[dec-computer] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 22/59 real probe answers playable (37%); 0 Inbox-only, 37 added to the Inbox; misses: DECSYSTEM-20, PDP-11/70, PDP-8/E, PDP-9, PDP-4, PDP-15, PDP-6, PDP-5, PDP-11/20, PDP-11/03, VAX 8600, VAX 9000 ... (design/recall/dec-computer-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! dec-computer: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox dec-computer: scripts/bank/promote-inbox.py dec-computer
+dec-computer: 38 promoted
+38 Inbox lines promoted
+
+== pipeline dec-computer (from recall): scripts/bank/pipeline.py dec-computer --from recall
+[dec-computer] plan: done (skipped)
+[dec-computer] harvest: done (skipped)
+[dec-computer] filter: done (skipped)
+[dec-computer] compare: done (skipped)
+[dec-computer] escalate: done (skipped)
+[dec-computer] merge: done (skipped)
+[dec-computer] obvious: done (skipped)
+[dec-computer] recall: running...
+[dec-computer] recall: done in 0s
+[dec-computer] dupes: running...
+[dec-computer] dupes: done in 0s
+[dec-computer] links: running...
+[dec-computer] links: done in 15s
+[dec-computer] precision: running...
+[dec-computer] precision: done in 15s
+[dec-computer] report: running...
+[dec-computer] report: done in 0s
+[dec-computer] COMPLETE (still status: draft). Report: bank/reports/dec-computer.md
+[dec-computer] NEEDS A LOOK: duplicates: 1 likely duplicate pairs: 'PDP-8/S' duplicates 'PDP-8'
+[dec-computer] NEEDS A LOOK: scripts/bank/plans/dec-computer.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[dec-computer] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Jensen; PDP-10, PDP-7, PDP-1): the owner vets them
+[dec-computer] NEEDS A LOOK: scripts/bank/obvious-draft/dec-computer.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

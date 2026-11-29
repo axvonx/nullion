@@ -1,0 +1,24 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py orm /Users/axvon/nullion/scripts/bank/mined/orm/final.json /Users/axvon/nullion/scripts/bank/mined/orm/agreed /Users/axvon/nullion/scripts/bank/mined/orm/resolved  [0s, exit 0]
+note: EclipseLink: batches disagree (leak vs npe); keeping the shallower
+note: EclipseLink: batches disagree (npe vs leak); keeping the shallower
+orm: 13 new candidates -> /Users/axvon/nullion/scripts/bank/mined/orm/final.json; 0 aliases added to bank/languages-tools/orm.md
+
+--- haiku call, 8s, exit 0, prompt 3441 chars, stdout 78 chars
+[20:49:45] {"bitflip": "minidb", "womm": ["Diesel", "Peewee", "EclipseLink"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/orm/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+orm: filled 13 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  20:49:46
+   Duration  206ms (transform 55%, tests 24%, import 19%, worker 1%)
+
+

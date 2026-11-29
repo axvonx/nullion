@@ -1,0 +1,161 @@
+{
+ "id": "computing-benchmark",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T07:13:28+00:00",
+   "seconds": 32,
+   "finished": "2026-11-29T07:14:00+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T07:14:00+00:00",
+   "seconds": 15,
+   "finished": "2026-11-29T07:14:15+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T07:14:15+00:00",
+   "seconds": 154,
+   "finished": "2026-11-29T07:16:49+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T07:16:49+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:16:49+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T07:38:32+00:00",
+   "seconds": 37,
+   "finished": "2026-11-29T07:39:09+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-29T07:39:09+00:00",
+   "seconds": 7,
+   "finished": "2026-11-29T07:39:16+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-29T07:39:16+00:00",
+   "seconds": 18,
+   "finished": "2026-11-29T07:39:34+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-29T07:39:34+00:00",
+   "seconds": 48,
+   "finished": "2026-11-29T07:40:22+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-29T07:40:22+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:40:22+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-29T07:40:22+00:00",
+   "seconds": 41,
+   "finished": "2026-11-29T07:41:03+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-29T07:41:03+00:00",
+   "seconds": 20,
+   "finished": "2026-11-29T07:41:23+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-29T07:41:23+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:41:23+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 121, pass B kept 132 of 564 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "30/30 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "54/60 real probe answers playable (90%); 0 Inbox-only, 6 added to the Inbox; misses: SPEC SFS, Vellamo, Kraken, SunSpider, ILSVRC, SPEC MPI2007 (design/recall/computing-benchmark-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "76/159 answers have a verified link (48%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "19/20 sampled answers are members (95%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/computing-benchmark.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (HINT; Whetstone, Dhrystone, Livermore loops): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/computing-benchmark.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 564,
+  "summary": "computing-benchmark: 553 mined lines from 17 sources -> 1 batches in scripts/bank/mined/computing-benchmark"
+ },
+ "filter": [
+  "batch-00.a: 121 kept",
+  "batch-00.b: 132 kept"
+ ],
+ "compare": "computing-benchmark: 92 agreed, 68 disputed (42%) across 1 batches",
+ "escalate": "68 disputes -> 67 kept (1 low-confidence -> Inbox), 1 dropped",
+ "pins": {
+  "bitflip": "HINT",
+  "womm": [
+   "Whetstone",
+   "Dhrystone",
+   "Livermore loops"
+  ]
+ },
+ "merge": "156 tiered answers, 1 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "computing-benchmark: 36 aliases, 3 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 54,
+  "real": 60,
+  "inbox_only": 0,
+  "added": 6,
+  "not_members": 0,
+  "report": "design/recall/computing-benchmark-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "76/159 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 2, 'not https': 3, 'http 451': 1}",
+  "36 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/computing-benchmark.md"
+}

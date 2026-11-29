@@ -1,0 +1,178 @@
+[
+ {
+  "name": "Slab method",
+  "a": {
+   "name": "Slab method",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Slab method (line 648)",
+   "why": "ray and axis-aligned box intersection"
+  },
+  "b": {
+   "name": "Slab method",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Slab method",
+   "why": "ray-box intersection test"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Marching triangles",
+  "a": {
+   "name": "Marching triangles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Marching triangles (line 175)",
+   "why": "2D mesh generation by advancing triangles"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Farthest-first traversal",
+  "a": {
+   "name": "Farthest-first traversal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Farthest-first traversal (line 119)",
+   "why": "greedy k-center point selection"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Delaunay tessellation field estimator",
+  "a": {
+   "name": "Delaunay tessellation field estimator",
+   "aliases": [
+    "DTFE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Delaunay tessellation field estimator (line 111)",
+   "why": "density estimation over a Delaunay tessellation"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Velocity obstacle",
+  "a": {
+   "name": "Velocity obstacle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Velocity obstacle (line 255)",
+   "why": "collision avoidance region method in robotics"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cone algorithm",
+  "a": {
+   "name": "Cone algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cone algorithm (line 98)",
+   "why": "named method in the computational geometry list"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Prune and search",
+  "a": {
+   "name": "Prune and search",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prune and search (line 212)",
+   "why": "named geometric optimization technique"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Even–odd rule",
+  "a": null,
+  "b": {
+   "name": "Even–odd rule",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Even–odd rule",
+   "why": "crossing-count point test"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nonzero-rule",
+  "a": null,
+  "b": {
+   "name": "Nonzero-rule",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Nonzero-rule",
+   "why": "winding-count point test"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fan triangulation",
+  "a": null,
+  "b": {
+   "name": "Fan triangulation",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Fan triangulation",
+   "why": "polygon triangulation method"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Teknomo–Fernandez algorithm",
+  "a": null,
+  "b": {
+   "name": "Teknomo–Fernandez algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Teknomo–Fernandez algorithm",
+   "why": "shape skeleton method"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Geometric hashing",
+  "a": null,
+  "b": {
+   "name": "Geometric hashing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Geometric hashing",
+   "why": "point-set matching method"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Paden–Kahan subproblems",
+  "a": null,
+  "b": {
+   "name": "Paden–Kahan subproblems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Paden–Kahan subproblems",
+   "why": "robot kinematics subproblems"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Progressive-iterative approximation method",
+  "a": null,
+  "b": {
+   "name": "Progressive-iterative approximation method",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Progressive-iterative approximation method",
+   "why": "curve fitting by iteration"
+  },
+  "batch": "batch-00.txt"
+ }
+]

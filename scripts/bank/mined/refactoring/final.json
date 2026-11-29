@@ -1,0 +1,39 @@
+{
+ "refactoring": [
+  {
+   "name": "Extract Method",
+   "aliases": [
+    "Extract Function"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Extract Variable",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Inline Variable",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Inline Function",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Replace Nested Conditional with Guard Clauses",
+   "aliases": [
+    "Convert to Guarded Return"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Invert If",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low"
+  }
+ ]
+}

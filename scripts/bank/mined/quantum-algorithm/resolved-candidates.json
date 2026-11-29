@@ -1,0 +1,17 @@
+{
+  "quantum-algorithm": [
+    {
+      "name": "Quantum walk search",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named in the scope's Walks sub-kind ('quantum walk search'); evidence line 'Quantum walk search' in batch-00.txt. Specialist-only, so heisenbug rather than the leak pass's tier."
+    },
+    {
+      "name": "Continuous-time quantum walk",
+      "aliases": [],
+      "judge": "race",
+      "confidence": "low",
+      "why": "Evidence line 'Continuous-time quantum walk' in batch-00.txt; a named walk model with its own literature (Farhi-Gutmann), but the scope does not list it and it is closer to a computational model than an algorithm. Unsure: for the owner."
+    }
+  ]
+}

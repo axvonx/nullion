@@ -1,0 +1,179 @@
+{
+ "join-algorithm": [
+  {
+   "name": "hash join",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "nested-loop join",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "sort-merge join",
+   "aliases": [
+    "merge join"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "broadcast hash join",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "block nested-loop join",
+   "aliases": [
+    "blockwise nested loop join"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "shuffled hash join",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "piecewise merge join",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IEJoin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "broadcast nested-loop join",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "index nested-loop join",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Grace hash join",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "hybrid hash join",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "radix hash join",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "symmetric hash join",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "double pipelined hash join",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hash-merge join",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XJoin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ripple join",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bloom join",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "zig-zag join",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "leapfrog triejoin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "generic join",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NPRR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "free join",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yannakakis algorithm",
+   "aliases": [
+    "Yannakakis"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "band join",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "interval join",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "skew join",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "map-side join",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "reduce-side join",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "fragment-replicate join",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "progressive merge join",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "join-algorithm": [
+   "join"
+  ]
+ }
+}

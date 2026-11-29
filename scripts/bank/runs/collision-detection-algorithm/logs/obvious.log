@@ -1,0 +1,16 @@
+--- haiku call, 10s, exit 0, prompt 5238 chars, stdout 665 chars
+[20:58:37] ```json
+[
+  {"name": "bounding volume hierarchy", "aliases": ["BVH", "bvh tree", "bounding volume tree"], "tier": "off-by-one"},
+  {"name": "uniform grid", "aliases": ["spatial grid", "grid broad phase", "uniform spatial grid"], "tier": "npe"},
+  {"name": "spatial hash", "aliases": ["spatial hashing", "spatial hash grid", "hash grid"], "tier": "npe"},
+  {"name": "octree", "aliases": ["octree collision", "oct tree"], "tier": "npe"},
+  {"name": "k-d tree", "aliases": ["kd tree", "kd-tree", "k-dimensional tree"], "tier": "npe"},
+  {"name": "OBB tree", "aliases": ["oriented bounding box tree", "oriented bounding box hierarchy"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py collision-detection-algorithm  [0s, exit 0]
+collision-detection-algorithm: 10 aliases, 0 new answers, 0 promoted from the Inbox
+

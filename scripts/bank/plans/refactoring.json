@@ -1,0 +1,32 @@
+{
+ "listings": [
+  {
+   "repo": "rust-lang/rust-analyzer",
+   "path": "crates/ide-assists/src/handlers",
+   "type": "file"
+  }
+ ],
+ "covers": {
+  "catalogue refactorings": [
+   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+  ],
+  "class and member moves": [
+   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+  ],
+  "data and encapsulation": [
+   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+  ],
+  "naming": [
+   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+  ],
+  "conditionals and control flow": [
+   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+  ],
+  "migration patterns": [
+   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+  ],
+  "database refactorings": [
+   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+  ]
+ }
+}

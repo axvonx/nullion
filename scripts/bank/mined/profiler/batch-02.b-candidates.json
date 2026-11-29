@@ -1,0 +1,206 @@
+{
+ "profiler": [
+  {
+   "name": "perf",
+   "aliases": [
+    "Perf (Linux)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Profilers: Perf (Linux)",
+   "why": "Standard Linux CPU profiler"
+  },
+  {
+   "name": "gprof",
+   "aliases": [
+    "Gprof"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Profilers: Gprof",
+   "why": "Classic Unix profiler"
+  },
+  {
+   "name": "Intel VTune",
+   "aliases": [
+    "VTune"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Profilers: VTune",
+   "why": "Commercial Intel profiler"
+  },
+  {
+   "name": "Valgrind",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Profilers: Valgrind",
+   "why": "Memory and profiling suite"
+  },
+  {
+   "name": "VisualVM",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Profilers: VisualVM",
+   "why": "Java profiling tool"
+  },
+  {
+   "name": "JProfiler",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Profilers: JProfiler",
+   "why": "Java profiler product"
+  },
+  {
+   "name": "cProfile",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "src/cpython: cProfile",
+   "why": "Python built-in profiler"
+  },
+  {
+   "name": "OProfile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Profilers; kernel and llvm: OProfile",
+   "why": "Linux system-wide sampling profiler"
+  },
+  {
+   "name": "Instruments",
+   "aliases": [
+    "Instruments (software)"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Profilers: Instruments (software)",
+   "why": "macOS profiling tool"
+  },
+  {
+   "name": "Pin",
+   "aliases": [
+    "Pin (computer program)"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Profilers: Pin (computer program)",
+   "why": "Dynamic instrumentation tool"
+  },
+  {
+   "name": "DynamoRIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Profilers: DynamoRIO",
+   "why": "Binary instrumentation framework for profiling"
+  },
+  {
+   "name": "Firefox Profiler",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/cpython: firefox profiler",
+   "why": "Browser-based profile viewer"
+  },
+  {
+   "name": "Flame graph",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Profilers: Flame graph",
+   "why": "Named stack visualization technique"
+  },
+  {
+   "name": "AMD CodeAnalyst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Profilers: AMD CodeAnalyst",
+   "why": "Vendor profiler for AMD processors"
+  },
+  {
+   "name": "AQtime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Profilers: AQtime",
+   "why": "Windows profiler and memory checker"
+  },
+  {
+   "name": "Arm MAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Profilers: Arm MAP",
+   "why": "Arm HPC performance profiler"
+  },
+  {
+   "name": "Blackfire Profiler",
+   "aliases": [
+    "Blackfire"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Profilers: Blackfire Profiler",
+   "why": "PHP profiler"
+  },
+  {
+   "name": "PAPI",
+   "aliases": [
+    "Performance Application Programming Interface"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Profilers: Performance Application Programming Interface",
+   "why": "Hardware-counter access library"
+  },
+  {
+   "name": "Scalasca",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Profilers: Scalasca",
+   "why": "HPC parallel performance analyser"
+  },
+  {
+   "name": "VSTS Profiler",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Profilers: VSTS Profiler",
+   "why": "Visual Studio team profiler"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "DynamoRIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Profilers: DynamoRIO",
+   "why": "Clever-pick instrumentation framework"
+  },
+  {
+   "name": "Pin",
+   "aliases": [
+    "Pin (computer program)"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Profilers: Pin (computer program)",
+   "why": "Clever-pick instrumentation tool"
+  },
+  {
+   "name": "Scalasca",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Profilers: Scalasca",
+   "why": "Clever-pick HPC analyser"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "AQtime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Profilers: AQtime",
+   "why": "Delightfully obscure Windows profiler"
+  },
+  {
+   "name": "AMD CodeAnalyst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Profilers: AMD CodeAnalyst",
+   "why": "Delightfully obscure vendor profiler"
+  },
+  {
+   "name": "Arm MAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Profilers: Arm MAP",
+   "why": "Delightfully obscure HPC profiler"
+  }
+ ]
+}

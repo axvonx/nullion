@@ -1,0 +1,100 @@
+{
+ "storage-engine": [
+  {
+   "name": "InnoDB",
+   "aliases": [
+    "innobase"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MyISAM",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RocksDB",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Aria",
+   "aliases": [
+    "maria"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NDB Cluster",
+   "aliases": [
+    "ndb"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "TempTable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BLACKHOLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "ColumnStore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mroonga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "OQGRAPH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "MergeTree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MEMORY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PostgreSQL heap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MyRocks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Videx",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FederatedX",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "storage-engine": [
+   "storage engine",
+   "database"
+  ]
+ }
+}

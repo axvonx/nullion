@@ -1,0 +1,51 @@
+drafted scripts/bank/scopes/stream-processing-system.md (LLM draft: the owner vetoes)
+
+== pipeline stream-processing-system: scripts/bank/pipeline.py stream-processing-system
+[stream-processing-system] plan: running...
+[stream-processing-system] plan: done in 14s
+[stream-processing-system] harvest: running...
+[stream-processing-system] harvest: done in 3s
+[stream-processing-system] filter: running...
+  stream-processing-system: batch-00.a: 10 kept
+  stream-processing-system: batch-00.b: 3 kept
+[stream-processing-system] filter: done in 25s
+[stream-processing-system] compare: running...
+[stream-processing-system] compare: done in 0s
+[stream-processing-system] escalate: running...
+[stream-processing-system] escalate: done in 14s
+[stream-processing-system] merge: running...
+[stream-processing-system] merge: done in 6s
+[stream-processing-system] obvious: running...
+[stream-processing-system] obvious: done in 10s
+[stream-processing-system] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 12/60 real probe answers playable (20%); 0 Inbox-only, 48 added to the Inbox; misses: Google Cloud Dataflow, Lambda architecture, Kappa architecture, Watermarks, ksqlDB, Akka Streams, Esper, Apache Samza, Materialize, Amazon Managed Service for Apache Flink, Apache Heron, Apache Apex ... (design/recall/stream-processing-system-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! stream-processing-system: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox stream-processing-system: scripts/bank/promote-inbox.py stream-processing-system
+stream-processing-system: 51 promoted
+51 Inbox lines promoted
+
+== pipeline stream-processing-system (from recall): scripts/bank/pipeline.py stream-processing-system --from recall
+[stream-processing-system] plan: done (skipped)
+[stream-processing-system] harvest: done (skipped)
+[stream-processing-system] filter: done (skipped)
+[stream-processing-system] compare: done (skipped)
+[stream-processing-system] escalate: done (skipped)
+[stream-processing-system] merge: done (skipped)
+[stream-processing-system] obvious: done (skipped)
+[stream-processing-system] recall: running...
+[stream-processing-system] recall: done in 0s
+[stream-processing-system] dupes: running...
+[stream-processing-system] dupes: done in 0s
+[stream-processing-system] links: running...
+[stream-processing-system] links: done in 18s
+[stream-processing-system] precision: running...
+[stream-processing-system] precision: done in 36s
+[stream-processing-system] report: running...
+[stream-processing-system] report: done in 0s
+[stream-processing-system] COMPLETE (still status: draft). Report: bank/reports/stream-processing-system.md
+[stream-processing-system] NEEDS A LOOK: link coverage: 15/63 answers have a verified link (24%); prompt link yes
+[stream-processing-system] NEEDS A LOOK: scripts/bank/plans/stream-processing-system.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[stream-processing-system] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Gigascope; Naiad, Trill, Timely Dataflow): the owner vets them
+[stream-processing-system] NEEDS A LOOK: scripts/bank/obvious-draft/stream-processing-system.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

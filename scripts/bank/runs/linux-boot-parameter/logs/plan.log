@@ -1,0 +1,19 @@
+--- gemini via claude:claude-haiku-5-5 call, 23s, exit 0, prompt 15362 chars, stdout 16 chars
+[20:44:57] done
+
+
+!!! attempt 1 rejected: ValueError: wiki category 'Category:Linux kernel process schedulers' has 6 articles (needs 8; check the exact title on Wikipedia)
+--- gemini via claude:claude-haiku-5-5 call, 18s, exit 0, prompt 15582 chars, stdout 16 chars
+[20:45:16] done
+
+
+!!! attempt 2 rejected: ValueError: extract file src/linux/Documentation/admin-guide/kernel-parameters.txt does not exist under ~/nullion-corpora (and no sparse entry creates src/linux): use a file that exists, or add a sparse entry for it
+--- gemini via claude:claude-haiku-5-5 call, 16s, exit 0, prompt 15668 chars, stdout 16 chars
+[20:45:32] done
+
+
+!!! attempt 3 rejected: ValueError: extract file kernel/admin-guide/kernel-parameters.txt does not exist under ~/nullion-corpora (and no sparse entry creates kernel): use a file that exists, or add a sparse entry for it
+--- gemini via claude:claude-haiku-5-5 call, 20s, exit 0, prompt 15648 chars, stdout 16 chars
+[20:45:53] done
+
+

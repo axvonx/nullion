@@ -1,0 +1,16 @@
+{
+  "win32-api-function": [
+    {
+      "name": "AddDevice",
+      "aliases": [],
+      "judge": "leak",
+      "why": "documented WDK PnP AddDevice routine that drivers implement; in scope as a WDK kernel-mode routine, but only driver writers know it by name, so one tier below npe"
+    },
+    {
+      "name": "PoFxRegisterDevice",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "documented WDK power framework (Po*) routine for registering a device with the framework; deep driver internals"
+    }
+  ]
+}

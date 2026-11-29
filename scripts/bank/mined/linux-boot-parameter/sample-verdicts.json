@@ -1,0 +1,102 @@
+{
+ "rcu_nocbs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "rcu_nocbs= is a documented RCU boot parameter in kernel-parameters.txt; scope example puts it at npe."
+ },
+ "enforcing": {
+  "member": true,
+  "tier_ok": false,
+  "why": "enforcing= is a documented SELinux boot parameter, but enforcing=0 is widely cited in RHEL and distro docs, so npe fits better than leak. Its alias enforcing=0 includes a value, which the scope says to drop."
+ },
+ "nfsroot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "nfsroot= is documented under NFS in kernel-parameters.txt; netboot and NFS-root people would know it, which fits leak."
+ },
+ "ramdisk_size": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ramdisk_size= is documented in kernel-parameters.txt; it is niche initrd knowledge, so heisenbug is plausible."
+ },
+ "iommu": {
+  "member": true,
+  "tier_ok": true,
+  "why": "iommu= is a documented generic IOMMU parameter in kernel-parameters.txt; it is known mainly to passthrough and virtualisation people, so leak is plausible."
+ },
+ "processor.max_cstate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "processor.max_cstate= is a documented ACPI processor-module parameter, a module.param form in scope; deep power-management knowledge, so heisenbug fits."
+ },
+ "hibernate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "hibernate= is documented under PM in kernel-parameters.txt. Its tier is a stretch, but it is domain knowledge for laptop and power people, so leak is defensible."
+ },
+ "retbleed": {
+  "member": true,
+  "tier_ok": true,
+  "why": "retbleed= is a documented x86 mitigation parameter (scope lists it under mitigations); specialist knowledge, so heisenbug fits."
+ },
+ "tsc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "tsc= is documented in kernel-parameters.txt (unstable, reliable, nowatchdog); clock-internals knowledge, so heisenbug fits."
+ },
+ "amd_iommu": {
+  "member": true,
+  "tier_ok": true,
+  "why": "amd_iommu= is a documented AMD IOMMU parameter in kernel-parameters.txt; specialist device knowledge, so heisenbug fits."
+ },
+ "rcupdate.rcu_expedited": {
+  "member": true,
+  "tier_ok": true,
+  "why": "rcupdate.rcu_expedited= is a documented module.param form in kernel-parameters.txt; specialist RCU knowledge, so race fits."
+ },
+ "workqueue.watchdog_thresh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "workqueue.watchdog_thresh= is a documented module.param form in kernel-parameters.txt; deep kernel internals, so heisenbug fits."
+ },
+ "hardlockup_all_cpu_backtrace": {
+  "member": true,
+  "tier_ok": true,
+  "why": "hardlockup_all_cpu_backtrace= is documented in kernel-parameters.txt; deep debugging knowledge, so heisenbug fits."
+ },
+ "noxsave": {
+  "member": true,
+  "tier_ok": true,
+  "why": "noxsave is documented as an x86 parameter in kernel-parameters.txt; specialist CPU-state knowledge, so heisenbug fits."
+ },
+ "memmap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "memmap= is documented in kernel-parameters.txt; the scope's leak example matches."
+ },
+ "numa": {
+  "member": true,
+  "tier_ok": true,
+  "why": "numa= is documented in kernel-parameters.txt; npe matches the scope example. Its alias numa=off is a value, which the scope says to drop."
+ },
+ "movablecore": {
+  "member": true,
+  "tier_ok": true,
+  "why": "movablecore= is documented in kernel-parameters.txt; memory-hotplug and NUMA people know it, so leak fits."
+ },
+ "nosmap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "nosmap is documented as an x86 parameter in kernel-parameters.txt; very specialist knowledge, so heisenbug fits."
+ },
+ "l1tf": {
+  "member": true,
+  "tier_ok": false,
+  "why": "l1tf= is a documented L1TF mitigation parameter in kernel-parameters.txt. Race is for specialist concurrency-style knowledge; a mitigation keyword like this sits with retbleed (heisenbug) in the scope's own mitigation group."
+ },
+ "clocksource": {
+  "member": true,
+  "tier_ok": true,
+  "why": "clocksource= is documented in kernel-parameters.txt; the scope's race example matches."
+ }
+}

@@ -1,0 +1,928 @@
+## source: kernel (head nouns: table)
+   188  hash table
+   164  page table
+   136  ctl_table
+    86  nls_table
+    80  translation table
+    59  lookup table
+    56  following table
+    55  poll_table
+    51  nls_table table
+    51  struct nls_table table
+    49  acpi table
+    45  charset table
+    38  routing table
+    36  sg_init_table
+    35  unregister_net_sysctl_table
+    33  id_table
+    33  inode table
+    32  constant_table
+    32  descriptor table
+    32  partition table
+    27  return table
+    23  MODULE_DEVICE_TABLE
+    22  mapping table
+    21  symbol table
+    20  see table
+    18  unregister_sysctl_table
+    18  flow table
+    17  xt_table
+    16  ops table
+    16  into table
+    15  sg_table
+    15  configuration table
+    15  kernel page table
+    13  description table
+    13  attribute table
+    12  name_table
+    12  information table
+    12  up table
+    12  indirection table
+    12  file table
+    12  level page table
+    11  nf_flow_table
+    11  slot table
+    11  device table
+    11  exception table
+    11  index table
+    10  old table
+    10  rtm_table
+    10  filter table
+    10  sysctl table
+    10  fib table
+    10  file descriptor table
+    10  resource table
+    10  nfs4_slot_table
+    10  upcase table
+     9  local table
+     9  state table
+     9  sg_alloc_table
+     9  inode_table
+     9  remapping table
+     8  name table
+     8  fib6_table
+     8  above table
+     7  internal table
+     7  free_table
+     7  buffer table
+     7  entire table
+     7  route table
+     7  poll table
+     7  fib6_get_table
+     7  sg_free_table
+     7  forwarding table
+     7  data table
+     7  main table
+     7  ipt_do_table
+     7  RTA_TABLE
+     7  inet_addr_type_dev_table
+     7  arp table
+     7  new_table
+     7  header table
+     7  fd table
+     7  discovery table
+     7  cpu page table
+     7  pte page table
+     7  id table
+     7  below table
+     6  address table
+     6  fib_get_table
+     6  fib_table
+     6  flow_table
+     6  neigh_table
+     6  tracking table
+     6  timeout_table
+     6  specified table
+     6  trigger table
+     6  firmware table
+     6  l3mdev_fib_table
+     6  inet_addr_type_table
+     6  ipt_alloc_initial_table
+     6  ipt_register_table
+     6  ip6t_do_table
+     6  ip6t_register_table
+     6  ip6t_alloc_initial_table
+     6  pointer table
+     6  source table
+     6  interface table
+     6  system description table
+     6  acpi description table
+     6  port table
+     6  map table
+     6  decoding table
+     6  next table
+     6  swap_table
+     6  pte table
+     6  entry table
+     6  squashfs_read_table
+     6  match table
+     6  fc_slot_table
+     6  decode table
+     6  make_huffman_decode_table
+     6  ext4_inode_table
+     6  at table
+     6  string table
+     6  jump table
+     5  original table
+     5  NEIGH_ND_TABLE
+     5  NEIGH_ARP_TABLE
+     5  else table
+     5  id lookup table
+     5  neighbour table
+     5  int table
+     5  conntrack table
+     5  nat table
+     5  add table
+     5  ip table
+     5  connection tracking table
+     5  ip_vs_create_timeout_table
+     5  entry hash table
+     5  smaller table
+     5  fc_table
+     5  udp_table
+     5  next_table
+     5  of_match_table
+     5  sg table
+     5  indir table
+     5  action table
+     5  tce table
+     5  affinity table
+     5  length table
+     5  error source table
+     5  early discovery table
+     5  build table
+     5  device page table
+     5  pmd table
+     5  swap table
+     5  file_table
+     5  directory table
+     5  block table
+     5  group descriptor table
+     5  group table
+     5  model table
+     5  hardware table
+     5  quirk table
+     5  locality information table
+     4  __register_sysctl_table
+     4  destroy table
+     4  chain table
+     4  maximum table
+     4  ieee802154_llsec_table
+     4  TIPC_NLA_NAME_TABLE
+     4  ebt_do_table
+     4  ebt_unregister_table
+     4  ebt_table
+     4  ebt_register_table
+     4  mangle table
+     4  translate_table
+     4  replacing table
+     4  operations table
+     4  size table
+     4  root table
+     4  raw table
+     4  xt_register_table
+     4  xt_replace_table
+     4  transition table
+     4  ip_vs_init_hash_table
+     4  connection hash table
+     4  than table
+     4  current table
+     4  fib_rule_get_table
+     4  ip_frag_ecn_table
+     4  hash_table
+     4  conversion table
+     4  nd_table
+     4  free table
+     4  guest page table
+     4  vector table
+     4  msi-x table
+     4  huffman table
+     4  section header table
+     4  program header table
+     4  redirection table
+     4  look up table
+     4  timer description table
+     4  signatures table
+     4  common acpi table
+     4  resource affinity table
+     4  oem table
+     4  error injection table
+     4  device attribute table
+     4  record serialization table
+     4  record table
+     4  serialization table
+     4  graphics resource table
+     4  injection table
+     4  firmware interface table
+     4  channel table
+     4  extended page table
+     4  listed table
+     4  through page table
+     4  pmd page table
+     4  hugetlb_fault_mutex_table
+     4  free page table
+     4  user page table
+     4  clear page table
+     4  inode hash table
+     4  dcache hash table
+     4  mount table
+     4  xattr_id_table
+     4  second index table
+     4  save table
+     4  version table
+     4  nls table
+     4  bc_slot_table
+     4  bg_inode_table
+     4  decode_table
+     4  revoke table
+     4  static table
+     4  bad block table
+     4  inactive table
+     4  process table
+     4  graphics translation table
+     4  gpu page table
+     4  toc table
+     4  efi configuration table
+     4  iommu page table
+     4  loading table
+     4  memory attribute table
+     4  dmsetup table
+     4  gpiod_lookup_table
+     4  gpiod_add_lookup_table
+     4  described table
+     4  trans_table
+     4  cpufreq_frequency_table
+     4  freq_table
+     4  shadow page table
+     4  userspace page table
+     4  usage table
+     3  distributed_arp_table
+     3  full table
+     3  update table
+     3  dispatch table
+     3  right table
+     3  global table
+     3  case table
+     3  feature_table
+     3  into hash table
+     3  raw_dump_table
+     3  reference table
+     3  rps_tag_to_table
+     3  rps_sock_flow_table
+     3  u32 table
+     3  global flow table
+     3  neighbor table
+     3  connected table
+     3  initial_table
+     3  struct list_head table
+     3  list_head table
+     3  vlan table
+     3  assignment table
+     3  list table
+     3  rate table
+     3  make table
+     3  nft_table
+     3  CONFIG_NF_FLOW_TABLE
+     3  legacy raw table
+     3  xt_find_table
+     3  remove table
+     3  state transition table
+     3  timeout table
+     3  larger table
+     3  tmp_table
+     3  protocol table
+     3  empty table
+     3  operation table
+     3  mr_table
+     3  vif_table
+     3  skip_table
+     3  arp_table
+     3  xt_alloc_initial_table
+     3  user-supplied table
+     3  scan table
+     3  bss table
+     3  function table
+     3  pnet table
+     3  ETHTOOL_A_TUNNEL_UDP_TABLE
+     3  policy table
+     3  fib6_new_table
+     3  node table
+     3  allocate table
+     3  syscall table
+     3  o page table
+     3  weight table
+     3  quantization table
+     3  registered buffer table
+     3  device-mapper table
+     3  interrupt descriptor table
+     3  look-up table
+     3  additional acpi table
+     3  licensing table
+     3  distance information table
+     3  devices table
+     3  software licensing table
+     3  console redirection table
+     3  boot firmware table
+     3  data management table
+     3  characteristics table
+     3  error record table
+     3  management table
+     3  debug port table
+     3  dma remapping table
+     3  flag table
+     3  communications channel table
+     3  feature table
+     3  monitoring table
+     3  debug trigger table
+     3  apic description table
+     3  exception interface table
+     3  idle table
+     3  properties topology table
+     3  topology table
+     3  power idle table
+     3  page attribute table
+     3  nested page table
+     3  distance table
+     3  read table
+     3  level table
+     3  previous table
+     3  code table
+     3  bit table
+     3  bucket_table
+     3  concurrent hash table
+     3  encoding table
+     3  both table
+     3  ctl_table table
+     3  struct ctl_table table
+     3  cross page table
+     3  concurrent page table
+     3  pages table
+     3  extend table
+     3  leaf page table
+     3  keep table
+     3  migration page table
+     3  enable table
+     3  moving page table
+     3  ioctx_table
+     3  whose page table
+     3  bestfree table
+     3  sb_cp_table
+     3  key table
+     3  directory_table
+     3  directory index table
+     3  exports table
+     3  NFS4_MAX_SLOT_TABLE
+     3  fat table
+     3  group inode table
+     3  offset table
+     3  next hash table
+     3  INIT_INODE_TABLE
+     3  ext4_init_inode_table
+     3  lvb_table
+     3  definition table
+     3  DECODE_TABLE
+     3  huffman decode table
+     3  __ex_table
+     3  kallsyms_token_table
+     3  energy model table
+     3  cid table
+     3  command table
+     3  cpufreq table
+     3  gpuvm page table
+     3  register table
+     3  shown table
+     3  ssdt table
+     3  srat table
+     3  dsdt table
+     3  thermal table
+     3  udp port table
+     3  default table
+     3  defined table
+     3  software page table
+     3  driver_freq_table
+     3  dev_pm_opp_init_cpufreq_table
+     3  dev_pm_opp_free_cpufreq_table
+     3  system table
+     2  task table
+     2  bits table
+     2  originator table
+     2  flags table
+     2  local translation table
+     2  claim table
+     2  tt table
+     2  correct table
+     2  resulting table
+     2  BATADV_TT_FULL_TABLE
+     2  cache table
+     2  lock_table
+     2  unlock_table
+     2  get_table
+     2  NEIGH_LINK_TABLE
+     2  tipc_name_table
+     2  socket hash table
+     2  TIPC_CMD_SHOW_NAME_TABLE
+     2  tipc name table
+     2  ipv6 table
+     2  large table
+     2  rps_flow_table
+     2  fdb table
+     2  FRA_TABLE
+     2  kernel table
+     2  unsigned int table
+     2  vsock_bind_table
+     2  connected_table
+     2  vsock_connected_table
+     2  __vsock_in_bound_table
+     2  bound_table
+     2  bind hash table
+     2  bound table
+     2  DCB_ATTR_CEE_PEER_APP_TABLE
+     2  DCB_ATTR_IEEE_APP_TABLE
+     2  DCB_ATTR_DCB_APP_TRUST_TABLE
+     2  DCB_ATTR_DCB_REWR_TABLE
+     2  DCB_ATTR_CEE_APP_TABLE
+     2  bridge forwarding table
+     2  input_table
+     2  called table
+     2  replace table
+     2  mac802154_unlock_table
+     2  mac802154_get_table
+     2  mac802154_lock_table
+     2  dsa_tree_setup_routing_table
+     2  dpipe table
+     2  vlan filter table
+     2  mac filter table
+     2  netlink_table
+     2  nl_table
+     2  netlink table
+     2  flows table
+     2  qdisc_rate_table
+     2  operations lookup table
+     2  global hash table
+     2  direct table
+     2  qdisc_size_table
+     2  NFTA_TRACE_TABLE
+     2  maintain table
+     2  including mapping table
+     2  shrink table
+     2  entries table
+     2  NFNLA_CHAIN_TABLE
+     2  already table
+     2  instance_table
+     2  hlist_head table
+     2  struct hlist_head table
+     2  expectation table
+     2  netfilter flow table
+     2  unregister table
+     2  endif table
+     2  NFTA_SET_ELEM_LIST_TABLE
+     2  NFTA_SET_TABLE
+     2  NFTA_OBJ_TABLE
+     2  NFTA_RULE_TABLE
+     2  NFTA_FLOWTABLE_TABLE
+     2  NFTA_CHAIN_TABLE
+     2  around table
+     2  populate table
+     2  different table
+     2  nothing table
+     2  prevent table
+     2  into recent table
+     2  ip_vs_rht_same_table
+     2  walk table
+     2  recent table
+     2  bucket hash table
+     2  clean up table
+     2  vs_vars_table
+     2  based table
+     2  resizable hash table
+     2  config table
+     2  service hash table
+     2  check table
+     2  between table
+     2  service table
+     2  rule table
+     2  simple routing table
+     2  ackr_sack_table
+     2  set table
+     2  large hash table
+     2  mapping hash table
+     2  domain hash table
+     2  entire hash table
+     2  shared table
+     2  bitmap table
+     2  MRT_TABLE
+     2  mr table
+     2  mr_can_free_table
+     2  vif table
+     2  IPMRA_CREPORT_TABLE
+     2  protecting vif table
+     2  resilient table
+     2  NH_NOTIFIER_INFO_TYPE_RES_TABLE
+     2  udp hash table
+     2  fib_free_table
+     2  fib_new_table
+     2  fib_trie_table
+     2  protocol dispatch table
+     2  tunnel hash table
+     2  RTM_F_LOOKUP_TABLE
+     2  socket protocol table
+     2  translate_compat_table
+     2  arpt_do_table
+     2  arpt_register_table
+     2  arpt_alloc_initial_table
+     2  arpt_unregister_table
+     2  legacy nat table
+     2  enabling raw table
+     2  enable raw table
+     2  security table
+     2  security_table
+     2  acpi_match_table
+     2  RPCRDMA_MIN_SLOT_TABLE
+     2  DEVLINK_ATTR_DPIPE_TABLE
+     2  pipe table
+     2  smc-r pnet table
+     2  port hash table
+     2  maximum hash table
+     2  rss indirection table
+     2  default policy table
+     2  address hash table
+     2  fib6_dump_table
+     2  MRT6_TABLE
+     2  SEG6_IPTUNNEL_TABLE
+     2  SEG6_LOCAL_TABLE
+     2  specify table
+     2  SUPPORTS_RC_TABLE
+     2  path table
+     2  ProxyNodeTable
+     2  reserved table
+     2  stage-1 page table
+     2  msi-x vector table
+     2  iommu table
+     2  extended table
+     2  fixed table
+     2  st table
+     2  OPAL_READ_TABLE
+     2  entire_table
+     2  OPAL_WRITE_TABLE
+     2  opal_read_write_table
+     2  specify mroute table
+     2  mroute table
+     2  ac coefficient table
+     2  v4l2_hevc_pred_weight_table
+     2  inv_map_table
+     2  coefficient table
+     2  prediction weight table
+     2  pred_weight_table
+     2  define huffman table
+     2  define quantization table
+     2  range table
+     2  primitives table
+     2  char table
+     2  ascii conversion table
+     2  specification table
+     2  like table
+     2  io_uring buffer table
+     2  sparse buffer table
+     2  set page table
+     2  clear table
+     2  whether table
+     2  correction table
+     2  gamma table
+     2  ip chain table
+     2  jan-2000 named table
+     2  named table
+     2  value table
+     2  spec table
+     2  separate table
+     2  emulated devices table
+     2  alliance table
+     2  binary table
+     2  platform binary table
+     2  types table
+     2  management interface table
+     2  override table
+     2  platform alliance table
+     2  since table
+     2  polling table
+     2  measurement table
+     2  error polling table
+     2  boot flag table
+     2  resources table
+     2  timer table
+     2  performance data table
+     2  memory attributes table
+     2  event timer table
+     2  system characteristics table
+     2  attributes table
+     2  system resource table
+     2  host interface table
+     2  monitoring unit table
+     2  unit table
+     2  power state table
+     2  mapped configuration table
+     2  ras feature table
+     2  memory topology table
+     2  ras2 feature table
+     2  metrics table
+     2  HSMP_CLIENT_GET_METRICS_TABLE
+     2  telemetry table
+     2  metric table
+     2  hsmp_metric_table
+     2  memory map table
+     2  e820_table
+     2  sys_desc_table
+     2  requested table
+     2  last table
+     2  indexing table
+     2  kernel exception table
+     2  byte lookup table
+     2  ddebug table
+     2  __sg_free_table
+     2  chained sg table
+     2  mapped sg table
+     2  __sg_alloc_table
+     2  ro_table
+     2  setup_kmalloc_cache_index_table
+     2  walking page table
+     2  process page table
+     2  hugetlb page table
+     2  intermediate page table
+     2  down page table
+     2  lower page table
+     2  downgrading page table
+     2  synchronize page table
+     2  full page table
+     2  hashed page table
+     2  into page table
+     2  preallocated table
+     2  user-level page table
+     2  numa distance table
+     2  PageTable
+     2  pgd table
+     2  empty page table
+     2  create page table
+     2  architecture page table
+     2  allocate page table
+     2  tlb_remove_table
+     2  time table
+     2  next page table
+     2  up page table
+     2  method table
+     2  size hash table
+     2  xlog_check_buf_cancel_table
+     2  xlog_alloc_buf_cancel_table
+     2  xlog_free_buf_cancel_table
+     2  region table
+     2  bests table
+     2  leaf bests table
+     2  freespace table
+     2  copy table
+     2  offsets table
+     2  btrfs_free_stripe_hash_table
+     2  btrfs_alloc_stripe_hash_table
+     2  in_progress hash table
+     2  omfs_make_empty_table
+     2  extent table
+     2  code page table
+     2  uppercasing table
+     2  fragment index table
+     2  inode lookup table
+     2  xattr_table
+     2  inode_lookup_table
+     2  squashfs_read_xattr_id_table
+     2  squashfs_read_id_index_table
+     2  squashfs_read_inode_lookup_table
+     2  fragment lookup table
+     2  aggregate inode table
+     2  transaction table
+     2  backchannel slot table
+     2  page hash table
+     2  nfs41_wake_slot_table
+     2  nfs4_shutdown_slot_table
+     2  nfs4_setup_slot_table
+     2  simple hash table
+     2  delegation_hash_table
+     2  generated table
+     2  utf8_data_table
+     2  lprops table
+     2  match_table
+     2  exfat_free_upcase_table
+     2  load upcase table
+     2  exfat_create_upcase_table
+     2  default upcase table
+     2  load nls table
+     2  precode_decode_table
+     2  alignedcode_decode_table
+     2  lencode_decode_table
+     2  huffman decoding table
+     2  maincode_decode_table
+     2  builds table
+     2  uninitialized inode table
+     2  extending table
+     2  invalid inode table
+     2  jbd2_journal_init_revoke_table
+     2  j_revoke_table
+     2  jbd2_journal_switch_revoke_table
+     2  host table
+     2  mac partition table
+     2  destroy_lease_table
+     2  lookup_lease_in_table
+     2  ksmbd_file_table
+     2  ksmbd_init_global_file_table
+     2  ksmbd_free_global_file_table
+     2  preauth_sess_table
+     2  session file table
+     2  ksmbd_destroy_file_table
+     2  ksmbd_init_file_table
+     2  character table
+     2  const table
+     2  s_table
+     2  freeSpaceTable
+     2  sparingTable
+     2  UDF_PART_FLAG_UNALLOC_TABLE
+     2  unicode upcase table
+     2  hfsplus_compose_table
+     2  hfsplus_decompose_table
+     2  hfsplus_case_fold_table
+     2  decomposition table
+     2  em_perf_table
+     2  em table
+     2  em_table
+     2  __jump_table
+     2  name string table
+     2  exported symbol table
+     2  either table
+     2  slit table
+     2  metadata table
+     2  breakpoint table
+     2  kdb_register_table
+     2  partitions table
+     2  request table
+     2  actual table
+     2  check partition table
+     2  slice table
+     2  device partition table
+     2  cost table
+     2  power cost table
+     2  dev_id_table
+     2  pci_device_id table
+     2  mcfg table
+     2  through acpi table
+     2  bios table
+     2  address remapping table
+     2  lock-free hash table
+     2  simple table
+     2  system call table
+     2  call table
+     2  hash page table
+     2  interrupt routing table
+     2  secondary page table
+     2  off table
+     2  raw acpi table
+     2  ip routing table
+     2  hash indirection table
+     2  compatibility table
+     2  higher page table
+     2  example table
+     2  activated table
+     2  whose table
+     2  dm table
+     2  active table
+     2  remote controller table
+     2  controller table
+     2  bios acpi table
+     2  rss table
+     2  per-queue flow table
+     2  internal routing table
+     2  gid table
+     2  against table
+     2  pci id table
+     2  radix page table
+     2  scatter-gather table
+     2  prd table
+     2  switch table
+     2  e820 table
+     2  export table
+     2  about table
+     2  block translation table
+     2  programmable lookup table
+     2  frequency table
+     2  pending table
+     2  segment table
+     2  scoped page table
+     2  efi system table
+     2  normal page table
+     2  rsdp table
+     2  opp table
+     2  pud page table
+     2  apei table
+     2  device interface table
+     2  output remapping table
+     2  split page table
+     2  sensor usage table
+     2  kernel symbol table
+     2  keymap table
+     2  datasheet table
+     2  see datasheet table
+     2  of_default_bus_match_table
+     2  cpu0_opp_table
+     2  opp_table
+     2  audio-routing table
+## source: src/linux (head nouns: table)
+     5  routing table
+     5  descriptor table
+     3  translation table
+     3  arp table
+     3  see table
+     3  hash table
+     3  symbol table
+     3  flow table
+     3  chain table
+     2  file table
+     2  page table
+     2  pointer table
+     2  msi-x table
+     2  neighbour table
+     2  lookup table
+     2  fib table
+     2  mroute table
+     2  specify mroute table
+     2  name table
+     2  buffer table
+     2  range table
+     2  ascii conversion table
+     2  conversion table
+     2  primitives table
+     2  filter table
+     2  indirection table
+     2  destroy table
+     2  following table
+     2  correction table
+     2  ip chain table
+     2  jan-2000 named table
+     2  xt_table
+     2  named table
+     2  spec table
+## source: src/freebsd (head nouns: table)
+     6  page table
+     6  hash table
+     4  node table
+     3  following table
+     3  method table
+     3  fa table
+     3  routing table
+     2  kernel page table
+     2  key table
+     2  kernel routing table
+     2  central table
+     2  channel table
+     2  station table
+     2  kernel hash table
+     2  route table
+     2  device enumeration table
+     2  device table
+     2  enumeration table
+     2  firmware table
+## source: src/acpica (head nouns: table)
+    17  acpi table
+     5  data table
+     4  entire table
+     4  common acpi table
+     4  description table
+     4  resource table
+     4  signatures table
+     3  LoadTable
+     3  additional acpi table
+     3  information table
+     2  OutTable
+     2  interface table
+     2  licensing table
+     2  descriptor table
+     2  timer description table
+     2  translation table
+     2  action table
+     2  devices table
+     2  software licensing table
+     2  root table
+     2  incoming acpi table
+     2  dynamic table
+     2  length table
+     2  internal acpi table
+     2  error source table
+     2  data management table
+     2  remapping table
+     2  system characteristics table
+     2  main table
+     2  attribute table
+     2  source table
+     2  graphics resource table
+     2  device attribute table
+     2  management table
+     2  characteristics table
+     2  opcode table
+     2  AH_TABLE
+     2  info table
+     2  predefined name table
+     2  name table
+     2  configuration table
+     2  _ACPI_EFI_SYSTEM_TABLE

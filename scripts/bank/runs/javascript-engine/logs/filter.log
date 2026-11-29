@@ -1,0 +1,38 @@
+--- haiku call, 14s, exit 0, prompt 31098 chars, stdout 117 chars
+[20:56:48] {"candidates": {"javascript-engine": [], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 22s, exit 0, prompt 6523 chars, stdout 220 chars
+[20:56:56] 1
+
+I could not run the `python3 -I -c "import json;…"` validation because this session has no shell tool. I read both files back and they are well-formed JSON, but please run the check before relying on them.
+
+
+--- gemini via claude:claude-haiku-5-5 call, 23s, exit 0, prompt 6523 chars, stdout 13 chars
+[20:56:57] 0
+
+
+--- haiku call, 25s, exit 0, prompt 17165 chars, stdout 284 chars
+[20:56:58] {"candidates": {"javascript-engine": [{"name": "QuickJS", "aliases": [], "judge": "npe", "evidence": "Repology package pdfjs-quickjs (pdf.js QuickJS component)", "why": "Bellard's engine, named in pdf.js"}], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+
+
+--- haiku call, 23s, exit 0, prompt 11484 chars, stdout 1406 chars
+[20:57:21] {"candidates": {"javascript-engine": [{"name": "V8", "aliases": ["V8 JavaScript engine"], "judge": "off-by-one", "evidence": "V8 (JavaScript engine)", "why": "Chrome and Node.js engine"}, {"name": "SpiderMonkey", "aliases": [], "judge": "off-by-one", "evidence": "SpiderMonkey", "why": "Firefox engine, widely known"}, {"name": "Rhino", "aliases": ["Rhino JavaScript engine"], "judge": "npe", "evidence": "Rhino (JavaScript engine)", "why": "Mozilla's Java JavaScript engine"}, {"name": "Nashorn", "aliases": ["Nashorn JavaScript engine"], "judge": "leak", "evidence": "Nashorn (JavaScript engine)", "why": "JDK-embedded engine, 8 to 14"}, {"name": "Chakra", "aliases": ["Chakra JavaScript engine", "Chakra JScript engine"], "judge": "race", "evidence": "Chakra (JavaScript engine)", "why": "Edge and IE9+ engine, specialist-known"}, {"name": "JerryScript", "aliases": [], "judge": "leak", "evidence": "JerryScript", "why": "IoT embedded engine"}, {"name": "Espruino", "aliases": [], "judge": "leak", "evidence": "Espruino", "why": "Microcontroller JavaScript interpreter"}, {"name": "River Trail", "aliases": ["River Trail JavaScript engine"], "judge": "heisenbug", "evidence": "River Trail (JavaScript engine)", "why": "Mozilla parallel JS research engine"}], "womm_candidates": ["Rhino", "Nashorn", "Chakra"], "bitflip_candidates": ["River Trail", "Espruino", "JerryScript"]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 35s, exit 0, prompt 6523 chars, stdout 228 chars
+[20:57:23] 11
+
+I could not run the JSON validation check: this session has no shell tool. Both files were written by hand, so please run `python3 -I -c "import json;json.load(open('…'))"` on each before the pipeline reads them.
+
+
+--- gemini via claude:claude-haiku-5-5 call, 37s, exit 0, prompt 6523 chars, stdout 264 chars
+[20:57:34] 9
+
+I could not run the JSON validation (`python3 -I -c "import json;json.load(...)"`) because this session has no shell tool. I checked the two files by reading them back, and they look well-formed, but please run the validation before relying on them.
+
+
+--- haiku call, 38s, exit 0, prompt 28463 chars, stdout 1711 chars
+me": "SpiderMonkey", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia JavaScript engines: SpiderMonkey", "why": "Firefox's engine"}, {"name": "Nashorn", "aliases": [], "judge": "npe", "evidence": "Wikipedia JavaScript engines: Nashorn (JavaScript engine)", "why": "JDK-embedded engine, JDK 8 to 14"}, {"name": "Rhino", "aliases": [], "judge": "npe", "evidence": "Wikipedia JS engines: Rhino (JavaScript engine); repology rhino", "why": "Mozilla's Java engine"}, {"name": "JerryScript", "aliases": [], "judge": "leak", "evidence": "Wikipedia JavaScript engines: JerryScript", "why": "IoT-sized engine"}, {"name": "Espruino", "aliases": [], "judge": "leak", "evidence": "Wikipedia JavaScript engines: Espruino", "why": "Microcontroller JavaScript engine"}, {"name": "Chakra", "aliases": [], "judge": "race", "evidence": "Wikipedia JS engines: Chakra (JavaScript engine)", "why": "Microsoft Edge's engine"}, {"name": "JScript", "aliases": ["JScript .NET"], "judge": "leak", "evidence": "Wikipedia JS engines: JScript, JScript .NET", "why": "Windows Script Host and old IE"}, {"name": "QtScript", "aliases": [], "judge": "race", "evidence": "Wikipedia JavaScript engines: QtScript", "why": "Qt's embedded engine"}, {"name": "Tamarin", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia JS engines: Tamarin (software)", "why": "Mozilla's ECMAScript VM"}], "womm_candidates": ["Espruino", "JScript", "Nashorn"], "bitflip_candidates": ["Tamarin", "QtScript", "Chakra"]}, "aliases": {}}
+
+

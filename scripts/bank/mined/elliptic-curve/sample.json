@@ -1,0 +1,106 @@
+[
+ {
+  "name": "BN254",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "P-256",
+  "aliases": [
+   "secp256r1",
+   "prime256v1",
+   "NIST P256"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "secp192k1",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BLS24-317",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "sect571k1",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Baby Jubjub",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "M-221",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "sect283r1",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "FRP256v1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "sect113r2",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "brainpoolP512r1",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Curve25519",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "sect193r1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "sect239k1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "brainpoolP384t1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Curve41417",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "sect131r2",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "E-521",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MNT6-753",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "brainpoolP512t1",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

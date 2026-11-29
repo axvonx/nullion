@@ -1,0 +1,27 @@
+--- haiku call, 43s, exit 0, prompt 3634 chars, stdout 7804 chars
+anoLog", "aliases": ["nanolog", "NanoLog C++", "Stanford NanoLog"], "sub_kind": "C and C++", "depth": "deep"},
+{"name": "quill", "aliases": ["Quill", "quill C++", "odygrd quill"], "sub_kind": "C and C++", "depth": "deep"},
+{"name": "g3log", "aliases": ["G3log", "g3 log", "g3log C++"], "sub_kind": "C and C++", "depth": "deep"},
+{"name": "Easylogging++", "aliases": ["easylogging++", "easyloggingpp", "Easyloggingpp", "easylogging"], "sub_kind": "C and C++", "depth": "deep"},
+{"name": "zlog", "aliases": ["Zlog", "HardySimpson zlog", "zlog C"], "sub_kind": "C and C++", "depth": "deep"},
+{"name": "log4c", "aliases": ["Log4c", "log4c C", "log4c library"], "sub_kind": "C and C++", "depth": "deep"},
+{"name": "Microsoft.Extensions.Logging", "aliases": ["ILogger", "Microsoft Extensions Logging", "MEL", "Microsoft.Extensions.Logging.Abstractions", "ASP.NET Core logging"], "sub_kind": ".NET", "depth": "deep"},
+{"name": "lager", "aliases": ["Lager", "basho lager", "erlang lager", "lager Erlang"], "sub_kind": "Other languages", "depth": "deep"},
+{"name": "lualogging", "aliases": ["LuaLogging", "lua logging", "Lua logging", "lualogging Lua"], "sub_kind": "Other languages", "depth": "deep"},
+{"name": "scala-logging", "aliases": ["scala logging", "Scala Logging", "scalalogging", "wartremover scala-logging"], "sub_kind": "Other languages", "depth": "deep"},
+{"name": "Log::Any", "aliases": ["Log-Any", "Log Any", "log any perl", "Log::Any Perl"], "sub_kind": "Other languages", "depth": "deep"}
+]
+
+
+--- haiku call, 18s, exit 0, prompt 3996 chars, stdout 4175 chars
+er", "tier": "leak", "why": "A published Ruby logging library listed in the scope's other-languages sub-kind."}, {"guess": "Flogger", "member": true, "name": "Flogger", "tier": "race", "why": "Google's Java logging facade over several backends, a named design the scope counts."}, {"guess": "Eliot", "member": true, "name": "Eliot", "tier": "race", "why": "A published Python logging library listed in the scope's Python sub-kind."}, {"guess": "python-json-logger", "member": false, "name": "python-json-logger", "tier": "", "why": "It is a JSON formatter plugin for Python's standard logging module, so it covers an output format rather than being the logger itself."}, {"guess": "logr", "member": true, "name": "logr", "tier": "heisenbug", "why": "The go-logr/logr interface, a named Go logging facade used across Kubernetes codebases."}, {"guess": "go-kit log", "member": true, "name": "go-kit/log", "tier": "heisenbug", "why": "The go-kit/log package, a published Go structured logging library and interface."}, {"guess": "klog", "member": true, "name": "klog", "tier": "race", "why": "Kubernetes' Go logging library, forked from glog and published on GitHub."}, {"guess": "seelog", "member": true, "name": "seelog", "tier": "heisenbug", "why": "A published Go logging library (cihub/seelog) with its own docs and codebase."}, {"guess": "hclog", "member": true, "name": "hclog", "tier": "heisenbug", "why": "HashiCorp's go-hclog, a published Go logging library with its own codebase and docs."}]
+
+
+--- haiku call, 12s, exit 0, prompt 3903 chars, stdout 2440 chars
+, "tier": "heisenbug", "why": "A real low-latency asynchronous C++ logging library on GitHub (odygrd/quill)."},{"guess": "g3log", "member": true, "name": "g3log", "tier": "heisenbug", "why": "A real asynchronous C++ logger by KjellKod, with crash-signal handling."},{"guess": "Easylogging++", "member": true, "name": "Easylogging++", "tier": "race", "why": "A real single-header C++ logging library with a well-known GitHub project."},{"guess": "zlog", "member": true, "name": "zlog", "tier": "heisenbug", "why": "A real C logging library (HardySimpson/zlog) that the scope lists among its heisenbug examples."},{"guess": "log4c", "member": true, "name": "log4c", "tier": "heisenbug", "why": "A real C port of log4j, named in the scope's heisenbug examples."},{"guess": "Microsoft.Extensions.Logging", "member": true, "name": "Microsoft.Extensions.Logging", "tier": "leak", "why": "The real built-in .NET logging abstraction and framework, widely used in ASP.NET Core apps."},{"guess": "lager", "member": true, "name": "lager", "tier": "race", "why": "A real Erlang logging framework originally from Basho, used widely in the Erlang ecosystem."},{"guess": "lualogging", "member": true, "name": "LuaLogging", "tier": "heisenbug", "why": "A real Lua logging library (Keplerproject LuaLogging) with pluggable appenders."},{"guess": "scala-logging", "member": true, "name": "scala-logging", "tier": "race", "why": "A real Scala wrapper library over SLF4J from Lightbend, a logging facade with macros."}]
+
+
+--- haiku call, 7s, exit 0, prompt 3754 chars, stdout 326 chars
+[20:49:41] [{"guess": "python-json-logger", "member": true, "name": "python-json-logger", "tier": "heisenbug", "why": "A published Python package (PyPI and GitHub) that adds JSON output to the standard logging module; it is a named logging library, though its output is a format and it is not on the scope's sub-kind list."}]
+
+

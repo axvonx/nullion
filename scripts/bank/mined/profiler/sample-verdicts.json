@@ -1,0 +1,102 @@
+{
+ "Valgrind": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope In/examples; off-by-one tier matches."
+ },
+ "async-profiler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named Java sampling profiler; specialist tier is plausible."
+ },
+ "JProfiler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named Java profiler; well known to Java developers, so npe fits."
+ },
+ "heaptrack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope heap/allocation sub-kind; scope example places it at npe."
+ },
+ "SystemTap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope system/kernel sub-kind; scope example places it at leak."
+ },
+ "HP Caliper": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named HP profiler; deep-internals tier is plausible."
+ },
+ "Tracy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope tracing sub-kind; scope example places it at npe."
+ },
+ "Chrome DevTools profiler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope visualization sub-kind; widely known, so npe fits."
+ },
+ "cargo-flamegraph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Rust profiling tool built on flamegraph tooling; race-tier specialist fit."
+ },
+ "VTune": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel VTune named in scope CPU sampling; scope example places it at race."
+ },
+ "likwid": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope hardware-counter sub-kind; scope example places it at heisenbug."
+ },
+ "tprof": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AIX's tprof named in scope system sub-kind; scope example places it at heisenbug."
+ },
+ "Sun Studio Performance Analyzer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named Sun/Oracle profiler; specialist tier is plausible."
+ },
+ "DHAT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope heap sub-kind; scope example places it at heisenbug."
+ },
+ "Firefox Profiler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named profiler (Mozilla); web and browser developers know it, so npe fits."
+ },
+ "py-spy": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real named Python sampling profiler, but it is well known to Python developers and fits race better than heisenbug."
+ },
+ "Time Profiler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple's Time Profiler named in scope system sub-kind; specialist race tier fits."
+ },
+ "tcmalloc heap profiler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope heap sub-kind; memory-leak tier fits systems people."
+ },
+ "Hotspot": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Bare name is ambiguous with the JVM HotSpot, which is not a profiler; not in scope and not clearly a named profiler."
+ },
+ "perf": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real and in scope, but it is the most widely known profiler and belongs at off-by-one, not npe."
+ }
+}

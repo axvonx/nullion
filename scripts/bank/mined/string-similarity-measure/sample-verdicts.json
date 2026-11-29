@@ -1,0 +1,102 @@
+{
+ "Forbes coefficient": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 1907 binary similarity coefficient in the same family as Ochiai and Braun-Blanquet, which the scope lists or covers; obscure, so Heisenbug fits."
+ },
+ "Russell-Rao coefficient": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named binary similarity coefficient (scipy 'russellrao'), in the set-overlap family the scope covers; deep-cut tier fits."
+ },
+ "Jaro": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed sub-kind (character-prefix and sequence matching). 'Jaro distance' and 'Jaro similarity' are normalized forms of the same measure, so they are aliases."
+ },
+ "Needleman-Wunsch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed alignment score (global), and the scope's own npe example."
+ },
+ "Hamann coefficient": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 1961 binary similarity coefficient in the set-overlap family; obscure, so Heisenbug fits."
+ },
+ "Local alignment kernel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named sequence similarity kernel from Saigo et al. 2004; a score between two strings, with deep-internals tier."
+ },
+ "String subsequence kernel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named string kernel from Lodhi et al. 2002, a similarity over strings; specialist tier fits."
+ },
+ "Waterman-Eggert": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Names a procedure for enumerating suboptimal local alignments, not a similarity measure; the score it uses is Smith-Waterman."
+ },
+ "Ochiai coefficient": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed sub-kind (Ochiai coefficient) and the scope's own race example."
+ },
+ "Gotoh's algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed alignment score (Gotoh, affine gap penalties); 'Gotoh' is a short-name alias of it."
+ },
+ "Lowrance-Wagner distance": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 1975 edit-distance extension with transpositions (Lowrance & Wagner); a published measure, so deep-cut tier fits."
+ },
+ "Bray-Curtis dissimilarity": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named measure (scipy 'braycurtis') in the same overlap family as Dice and Kulczynski; specialist tier is plausible."
+ },
+ "Profile kernel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named sequence kernel for protein homology (Kuang et al. 2004), a similarity between strings; deep-internals tier fits."
+ },
+ "Normalized compression distance": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed sub-kind (compression). 'NCD' is 3 characters, so it passes the alias length rule."
+ },
+ "Longest common substring": {
+  "member": false,
+  "tier_ok": true,
+  "why": "A problem or length computation, not a named similarity measure; it is not in the scope's sub-kinds and the family name is not a member."
+ },
+ "Normalized information distance": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named compression-family distance (Li et al.) in the scope's compression sub-kind; deep-cut tier fits."
+ },
+ "Damerau-Levenshtein distance": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed sub-kind and real. The scope's own npe example puts it at Null pointer exception, not Memory leak. The aliases are punctuation and case forms of the same name."
+ },
+ "Jaro-Winkler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed sub-kind and the scope's own off-by-one example. The aliases differ only in dash and 'distance' suffix, so they are normalized forms."
+ },
+ "Braun-Blanquet coefficient": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 1932 ecological overlap coefficient in the set-overlap family; obscure, so Heisenbug fits."
+ },
+ "Kulczynski coefficient": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 1927 overlap coefficient in the set-overlap family (Kulczynski 1 and 2 forms); specialist tier fits."
+ }
+}

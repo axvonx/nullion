@@ -1,0 +1,175 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: join.
+
+## join-algorithm
+
+32 candidates; 11 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| hash join | 0 | 128 | 26 | 0.80 | npe | counts | off-by-one | — |
+| sort-merge join | 0 | 30 | 14 | 0.80 | npe | counts | off-by-one | — |
+| generic join ⚠ counts said npe | 0 | 18 | 9 | 0.74 | race | judge (override) | race | — |
+| nested-loop join | 0 | 11 | 12 | 0.72 | npe | counts | off-by-one | — |
+| interval join ⚠ counts said npe | 0 | 16 | 4 | 0.62 | race | judge (override) | race | — |
+| Yannakakis algorithm ⚠ counts said npe | 0 | 4 | 19 | 0.62 | heisenbug | judge (override) | heisenbug | — |
+| free join | 0 | 8 | 5 | 0.56 | heisenbug | judge | heisenbug | — |
+| index nested-loop join | 0 | 2 | 6 | 0.44 | off-by-one | judge | off-by-one | — |
+| hybrid hash join | 0 | 6 | 2 | 0.43 | npe | judge | npe | — |
+| skew join | 0 | 3 | 4 | 0.43 | npe | judge | npe | — |
+| map-side join | 0 | 4 | 3 | 0.42 | npe | judge | npe | — |
+| band join | 0 | 8 | 1 | 0.40 | leak | judge | leak | — |
+| Grace hash join | 0 | 4 | 1 | 0.32 | womm | pin | npe | — |
+| Bloom join | 0 | 2 | 2 | 0.31 | npe | judge | npe | — |
+| block nested-loop join | 0 | 1 | 3 | 0.30 | npe | judge | npe | — |
+| leapfrog triejoin | 0 | 1 | 2 | 0.26 | race | judge | race | — |
+| reduce-side join | 0 | 1 | 2 | 0.26 | npe | judge | npe | — |
+| XJoin | 0 | 2 | 1 | 0.25 | leak | judge | leak | — |
+| ripple join | 0 | 4 | 0 | 0.22 | leak | judge | leak | — |
+| hash-merge join | 0 | 2 | 0 | 0.15 | heisenbug | judge | heisenbug | — |
+| NPRR | 0 | 0 | 1 | 0.10 | race | judge | race | — |
+| progressive merge join | 0 | 1 | 0 | 0.09 | heisenbug | judge | heisenbug | — |
+| broadcast hash join ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| shuffled hash join ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| piecewise merge join ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| IEJoin | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| broadcast nested-loop join ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| radix hash join ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| symmetric hash join | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
+| double pipelined hash join ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zig-zag join ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| fragment-replicate join ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): generic join (counts said npe, now race), Yannakakis algorithm (counts said npe, now heisenbug), interval join (counts said npe, now race)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## join-algorithm
+_Name a join algorithm_
+
+Works on my machine:
+- [ ] piecewise merge join
+- [ ] broadcast nested loop join
+- [ ] block nested-loop join
+- [ ] Grace hash join
+- [ ] symmetric hash join
+- [ ] Yannakakis algorithm
+- [ ] other: 
+
+Bit Flip:
+- [ ] IEJoin
+- [ ] shuffled hash join
+- [ ] piecewise merge join
+- [ ] Free Join
+- [ ] delim join
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 27 |
+| harvest | done | 1 |
+| filter | done | 49 |
+| compare | done | 0 |
+| escalate | done | 52 |
+| merge | done | 13 |
+| obvious | done | 20 |
+| recall | failed | 169 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+17/20 sampled answers are members (85%); 16/20 also have an acceptable tier. Not members: broadcast nested-loop join (Reads as a plan-node name that just combines 'broadcast' and 'nested-loop join', so it names a generic method. Out by the scope's plan-node rule. Tier would be fine if it were kept.), Symmetric fragment-and-replicate join (I cannot confirm a named source for this exact phrase. It reads as a description of the fragment-and-replicate family, so keep it out unless a source is shown.), leapfrog triejoin (Only a case variant of 'Leapfrog triejoin', which is already an answer. Case-only differences are aliases, not new entries.).
+
+## Pipeline report
+
+Generated 2026-11-29 02:50 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm` exited 1: join-algorithm: below 90%; fix the source plan or the filter before approving**
+
+Needs a human look:
+- scripts/bank/plans/join-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (IEJoin; Grace hash join, symmetric hash join): the owner vets them
+- scripts/bank/obvious-draft/join-algorithm.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 9, pass B kept 33 of 632 harvested lines |
+| obvious coverage | PASS | 13/13 obvious answers accepted |
+| head recall | PASS | 50/53 real probe answers playable (94%); 0 Inbox-only, 3 added to the Inbox; misses: Partition-wise join, Parallel hash join, Colocate join (design/recall/join-algorithm-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 4/53 answers have a verified link (8%); prompt link yes |
+| precision | FAIL | precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm` exited 1: join-algorithm: below 90%; fix the source plan or the filter before approving |
+| answer count | PASS | 53 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 2 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 2 | 2 |
+| Works on my machine | 2 | 0 |
+| Null pointer exception | 9 | 9 |
+| Memory leak | 10 | 10 |
+| Race condition | 12 | 12 |
+| Heisenbug | 17 | 17 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 3.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## join-algorithm
+_Name a join algorithm_
+
+Works on my machine:
+- [ ] piecewise merge join
+- [ ] broadcast nested loop join
+- [ ] block nested-loop join
+- [ ] Grace hash join
+- [ ] symmetric hash join
+- [ ] Yannakakis algorithm
+- [ ] other: 
+
+Bit Flip:
+- [ ] IEJoin
+- [ ] shuffled hash join
+- [ ] piecewise merge join
+- [ ] Free Join
+- [ ] delim join
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 27 |
+| harvest | done | 1 |
+| filter | done | 49 |
+| compare | done | 0 |
+| escalate | done | 52 |
+| merge | done | 13 |
+| obvious | done | 20 |
+| recall | done | 23 |
+| dupes | done | 0 |
+| links | done | 17 |
+| precision | failed | 27 |
+| report | pending |  |

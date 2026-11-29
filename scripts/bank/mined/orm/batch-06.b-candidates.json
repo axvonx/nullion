@@ -1,0 +1,58 @@
+{
+ "orm": [
+  {
+   "name": "Hibernate",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "hibernate (Repology Development/Java)",
+   "why": "full JVM ORM, universally known"
+  },
+  {
+   "name": "EclipseLink",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "eclipselink (Repology Development/Java)",
+   "why": "JPA reference implementation, JVM ORM"
+  },
+  {
+   "name": "OpenJPA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "openjpa (Repology Development/Java)",
+   "why": "Apache JPA ORM, named in scope"
+  },
+  {
+   "name": "DataNucleus",
+   "aliases": [
+    "datanucleus-core"
+   ],
+   "judge": "leak",
+   "evidence": "datanucleus-core (Repology Development/Java)",
+   "why": "JDO/JPA ORM, core module alias"
+  },
+  {
+   "name": "TopLink",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "glassfish-toplink-essentials (Repology Development/Java)",
+   "why": "historical Oracle ORM, specialist knowledge"
+  },
+  {
+   "name": "Morphia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "morphia (Repology Development/Java)",
+   "why": "Java ODM for MongoDB, in scope"
+  }
+ ],
+ "womm_candidates": [
+  "DataNucleus",
+  "OpenJPA",
+  "TopLink"
+ ],
+ "bitflip_candidates": [
+  "Morphia",
+  "EclipseLink",
+  "DataNucleus"
+ ]
+}

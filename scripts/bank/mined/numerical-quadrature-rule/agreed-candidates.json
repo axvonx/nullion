@@ -1,0 +1,14 @@
+{
+ "numerical-quadrature-rule": [
+  {
+   "name": "trapezoidal rule",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "sparse-grid quadrature",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

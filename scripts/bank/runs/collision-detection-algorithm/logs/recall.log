@@ -1,0 +1,39 @@
+--- haiku call, 179s, exit 0, prompt 4120 chars, stdout 7512 chars
+"], "sub_kind": "Convex narrow phase", "depth": "deep"},
+{"name": "SWIFT", "aliases": ["SWIFT++", "multi-level Voronoi marching"], "sub_kind": "Feature-based tracking", "depth": "deep"},
+{"name": "CULLIDE", "aliases": [], "sub_kind": "Broad-phase partitioning", "depth": "deep"},
+{"name": "V-COLLIDE", "aliases": ["VCOLLIDE"], "sub_kind": "Sweep methods", "depth": "deep"},
+{"name": "DEEP", "aliases": ["DEEP algorithm"], "sub_kind": "Convex narrow phase", "depth": "deep"},
+{"name": "Linear octree", "aliases": [], "sub_kind": "Broad-phase partitioning", "depth": "deep"},
+{"name": "MX-CIF quadtree", "aliases": ["MX-CIF", "MX-CIF tree"], "sub_kind": "Broad-phase partitioning", "depth": "deep"},
+{"name": "Chipmunk BBTree", "aliases": ["cpBBTree", "Chipmunk2D BBTree"], "sub_kind": "Broad-phase partitioning", "depth": "deep"},
+{"name": "Tight-inclusion CCD", "aliases": ["tight inclusion", "tight-inclusion continuous collision detection"], "sub_kind": "Continuous collision detection", "depth": "deep"},
+{"name": "Chazelle–Dobkin", "aliases": ["Chazelle-Dobkin", "Chazelle and Dobkin convex intersection"], "sub_kind": "Convex narrow phase", "depth": "deep"},
+{"name": "Loose quadtree", "aliases": ["loose quad tree"], "sub_kind": "Broad-phase partitioning", "depth": "deep"},
+{"name": "Bintree", "aliases": ["binary tree partition"], "sub_kind": "Broad-phase partitioning", "depth": "deep"},
+{"name": "Segment tree", "aliases": [], "sub_kind": "Broad-phase partitioning", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 37s, exit 0, prompt 4649 chars, stdout 4934 chars
+res literature, used for moving-object contact queries."},
+{"guess": "Bounding volume test tree", "member": false, "name": "Bounding volume test tree", "tier": "", "why": "A generic description of a bounding volume hierarchy, not a named method."},
+{"guess": "Space-time bounds", "member": false, "name": "Space-time bounds", "tier": "", "why": "A descriptive phrase for swept bounds, not an established named method."},
+{"guess": "XenoCollide", "member": true, "name": "XenoCollide", "tier": "heisenbug", "why": "Eric Lengyel's named convex collision algorithm, a variant of the MPR portal approach."},
+{"guess": "SWIFT", "member": true, "name": "SWIFT", "tier": "heisenbug", "why": "A named proximity-query method for polyhedra (Ehmann and Lin's SWIFT)."},
+{"guess": "CULLIDE", "member": true, "name": "CULLIDE", "tier": "heisenbug", "why": "A named GPU-assisted interference detection method (Govindaraju et al., 2003)."},
+{"guess": "V-COLLIDE", "member": true, "name": "V-COLLIDE", "tier": "heisenbug", "why": "A named collision detection system from Hudson, Lin, Manocha et al. (1997)."},
+{"guess": "DEEP", "member": true, "name": "DEEP", "tier": "heisenbug", "why": "A named penetration-depth method for convex polytopes (Kim, Lin and Manocha, Dual-space Expansion for Estimating Penetration)."},
+{"guess": "Linear octree", "member": true, "name": "Linear octree", "tier": "heisenbug", "why": "A named linear encoding of the octree (Gargantini), used as a spatial index for overlap queries."}]
+
+
+--- haiku call, 18s, exit 0, prompt 4337 chars, stdout 1696 chars
+is named in the spatial-indexing literature and in GIS and collision codebases."}, {"guess": "Chipmunk BBTree", "member": true, "name": "Chipmunk BBTree", "tier": "heisenbug", "why": "Chipmunk2D's bounding-box tree (cpBBTree) is one of its named broad-phase spatial indexes, documented as a method in its own right."}, {"guess": "Tight-inclusion CCD", "member": true, "name": "Tight-Inclusion CCD", "tier": "race", "why": "Wang et al.'s Tight-Inclusion continuous collision detection (SIGGRAPH 2018) is named in the paper and in the ipc-sim codebase."}, {"guess": "Chazelle–Dobkin", "member": true, "name": "Chazelle–Dobkin", "tier": "heisenbug", "why": "Chazelle and Dobkin's convex-object intersection algorithm (JACM 1987) tests whether two convex polyhedra intersect, so it is a named contact-test method."}, {"guess": "Loose quadtree", "member": true, "name": "Loose quadtree", "tier": "race", "why": "Loose quadtrees and loose octrees (Ulrich, Game Programming Gems 2) are named broad-phase structures used in game collision code."}, {"guess": "Bintree", "member": false, "name": "Bintree", "tier": null, "why": "Bintree is a generic binary space-partitioning structure named for spatial indexing, not a named collision-detection method."}, {"guess": "Segment tree", "member": false, "name": "Segment tree", "tier": null, "why": "A segment tree answers 1D interval and stabbing queries; it is a general data structure, not a named method for detecting contact between geometric objects."}]
+```
+
+
+--- haiku call, 23s, exit 0, prompt 4323 chars, stdout 1443 chars
+[21:02:55] [{"guess": "Verlet list", "member": true, "name": "Verlet list", "tier": "leak", "why": "A neighbour-pair list from Verlet's molecular-dynamics work that finds particles within a cutoff, used as a broad phase in particle and DEM contact detection."}, {"guess": "Time of impact", "member": true, "name": "Time of impact", "tier": "race", "why": "The time-of-impact (TOI) solver for continuous collision detection, named in Box2D and the CCD literature, is in scope."}, {"guess": "Bounding volume test tree", "member": true, "name": "Bounding volume test tree", "tier": "heisenbug", "why": "BVTT is the dual-traversal structure over pairs of bounding-volume hierarchies, named in the collision-detection literature (Gottschalk and Ericson)."}, {"guess": "Space-time bounds", "member": false, "name": "Space-time bounds", "tier": null, "why": "A bounding volume over space and time is a shape, which the scope excludes as a bare bounding shape rather than a named method. I am not certain of this ruling."}, {"guess": "Bintree", "member": false, "name": "Bintree", "tier": null, "why": "A generic binary space partition that experts do not name as a collision-detection method, unlike the k-d tree or quadtree. I am not certain of this ruling."}, {"guess": "Segment tree", "member": false, "name": "Segment tree", "tier": null, "why": "An interval data structure for range queries that is not named as a collision-detection method."}]
+
+

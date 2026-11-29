@@ -1,0 +1,211 @@
+[
+ {
+  "name": "802.3",
+  "aliases": [
+   "Ethernet",
+   "IEEE 802.3"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "802.11",
+  "aliases": [
+   "Wi-Fi",
+   "WiFi",
+   "IEEE 802.11"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "802.1Q",
+  "aliases": [
+   "VLAN",
+   "VLAN tagging",
+   "dot1q"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Bluetooth",
+  "aliases": [
+   "802.15.1",
+   "IEEE 802.15.1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zigbee",
+  "aliases": [
+   "802.15.4",
+   "IEEE 802.15.4"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.1X",
+  "aliases": [
+   "dot1x",
+   "IEEE 802.1X"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.11ax",
+  "aliases": [
+   "Wi-Fi 6",
+   "IEEE 802.11ax"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.11be",
+  "aliases": [
+   "Wi-Fi 7",
+   "IEEE 802.11be"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.11g",
+  "aliases": [
+   "IEEE 802.11g"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.11i",
+  "aliases": [
+   "WPA2",
+   "IEEE 802.11i"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.1w",
+  "aliases": [
+   "RSTP",
+   "IEEE 802.1w"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.1AX",
+  "aliases": [
+   "LACP",
+   "link aggregation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.1AE",
+  "aliases": [
+   "MACsec",
+   "IEEE 802.1AE"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.1AB",
+  "aliases": [
+   "LLDP",
+   "IEEE 802.1AB"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.2",
+  "aliases": [
+   "LLC",
+   "IEEE 802.2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.16",
+  "aliases": [
+   "WiMAX",
+   "IEEE 802.16"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.4",
+  "aliases": [
+   "token bus",
+   "IEEE 802.4"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.5",
+  "aliases": [
+   "token ring",
+   "IEEE 802.5"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.17",
+  "aliases": [
+   "RPR",
+   "resilient packet ring"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.22",
+  "aliases": [
+   "white-space TV",
+   "IEEE 802.22"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.21",
+  "aliases": [
+   "MIH",
+   "IEEE 802.21"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.3ab",
+  "aliases": [
+   "1000BASE-T",
+   "IEEE 802.3ab"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.3ae",
+  "aliases": [
+   "10GbE",
+   "10 Gigabit Ethernet"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.3at",
+  "aliases": [
+   "PoE+",
+   "PoE plus"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.3bz",
+  "aliases": [
+   "2.5GBASE-T",
+   "IEEE 802.3bz"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "802.1ad",
+  "aliases": [
+   "Q-in-Q",
+   "IEEE 802.1ad"
+  ],
+  "tier": "npe"
+ }
+]

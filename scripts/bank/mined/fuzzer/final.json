@@ -1,0 +1,160 @@
+{
+ "fuzzer": [
+  {
+   "name": "AFL",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AFL++",
+   "aliases": [
+    "aflplusplus"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "libFuzzer",
+   "aliases": [
+    "llvm fuzzer"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "honggfuzz",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AFLFast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AFLSmart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Centipede",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Eclipser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EcoFuzz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FAFuzz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FairFuzz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gramatron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grimoire",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "HasteFuzz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LearnPerfFuzz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LibAFL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Manul",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MOpt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nautilus",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "NEUZZ",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "PAStis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TortoiseFuzz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Weizz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WingFuzz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pythia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "smtp-fuzz",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "snmp-fuzzer",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "fuzzer": [
+   "fuzz"
+  ]
+ }
+}

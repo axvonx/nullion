@@ -1,0 +1,529 @@
+[
+ {
+  "name": "greedy algorithm",
+  "aliases": [
+   "greedy",
+   "greedy heuristic"
+  ],
+  "sub_kind": "construction heuristics",
+  "depth": "common"
+ },
+ {
+  "name": "nearest neighbour heuristic",
+  "aliases": [
+   "nearest neighbour",
+   "nearest neighbor",
+   "NN heuristic",
+   "nearest neighbour algorithm"
+  ],
+  "sub_kind": "construction heuristics",
+  "depth": "common"
+ },
+ {
+  "name": "hill climbing",
+  "aliases": [
+   "hill-climbing",
+   "steepest ascent hill climbing"
+  ],
+  "sub_kind": "local search",
+  "depth": "common"
+ },
+ {
+  "name": "steepest descent",
+  "aliases": [
+   "steepest descent local search",
+   "best improvement"
+  ],
+  "sub_kind": "local search",
+  "depth": "common"
+ },
+ {
+  "name": "2-opt",
+  "aliases": [
+   "2opt",
+   "two-opt",
+   "2-opt heuristic"
+  ],
+  "sub_kind": "local search",
+  "depth": "common"
+ },
+ {
+  "name": "simulated annealing",
+  "aliases": [
+   "SA",
+   "annealing"
+  ],
+  "sub_kind": "simulated annealing family",
+  "depth": "common"
+ },
+ {
+  "name": "tabu search",
+  "aliases": [
+   "tabu"
+  ],
+  "sub_kind": "tabu search",
+  "depth": "common"
+ },
+ {
+  "name": "genetic algorithm",
+  "aliases": [
+   "GA",
+   "genetic algorithms"
+  ],
+  "sub_kind": "evolutionary",
+  "depth": "common"
+ },
+ {
+  "name": "ant colony optimization",
+  "aliases": [
+   "ACO",
+   "ant colony optimisation",
+   "ant colony"
+  ],
+  "sub_kind": "swarm and colony",
+  "depth": "common"
+ },
+ {
+  "name": "particle swarm optimization",
+  "aliases": [
+   "PSO",
+   "particle swarm optimisation",
+   "particle swarm"
+  ],
+  "sub_kind": "swarm and colony",
+  "depth": "common"
+ },
+ {
+  "name": "Lin-Kernighan heuristic",
+  "aliases": [
+   "Lin-Kernighan",
+   "LK",
+   "LK heuristic",
+   "Lin Kernighan"
+  ],
+  "sub_kind": "Lin-Kernighan family",
+  "depth": "common"
+ },
+ {
+  "name": "GRASP",
+  "aliases": [
+   "greedy randomized adaptive search procedure",
+   "greedy randomised adaptive search procedure"
+  ],
+  "sub_kind": "multistart and perturbation",
+  "depth": "common"
+ },
+ {
+  "name": "iterated local search",
+  "aliases": [
+   "ILS"
+  ],
+  "sub_kind": "multistart and perturbation",
+  "depth": "common"
+ },
+ {
+  "name": "variable neighbourhood search",
+  "aliases": [
+   "VNS",
+   "variable neighborhood search"
+  ],
+  "sub_kind": "multistart and perturbation",
+  "depth": "common"
+ },
+ {
+  "name": "beam search",
+  "aliases": [
+   "beam"
+  ],
+  "sub_kind": "construction heuristics",
+  "depth": "common"
+ },
+ {
+  "name": "cheapest insertion",
+  "aliases": [
+   "cheapest insertion heuristic"
+  ],
+  "sub_kind": "construction heuristics",
+  "depth": "mid"
+ },
+ {
+  "name": "Clarke-Wright savings algorithm",
+  "aliases": [
+   "Clarke-Wright",
+   "Clarke Wright savings",
+   "savings algorithm",
+   "savings heuristic"
+  ],
+  "sub_kind": "construction heuristics",
+  "depth": "mid"
+ },
+ {
+  "name": "Or-opt",
+  "aliases": [
+   "or-opt",
+   "Or opt"
+  ],
+  "sub_kind": "local search",
+  "depth": "mid"
+ },
+ {
+  "name": "stochastic hill climbing",
+  "aliases": [
+   "stochastic hill-climbing"
+  ],
+  "sub_kind": "local search",
+  "depth": "mid"
+ },
+ {
+  "name": "threshold accepting",
+  "aliases": [
+   "TA"
+  ],
+  "sub_kind": "simulated annealing family",
+  "depth": "mid"
+ },
+ {
+  "name": "record-to-record travel",
+  "aliases": [
+   "RRT",
+   "record to record travel"
+  ],
+  "sub_kind": "simulated annealing family",
+  "depth": "mid"
+ },
+ {
+  "name": "late acceptance hill climbing",
+  "aliases": [
+   "LAHC"
+  ],
+  "sub_kind": "simulated annealing family",
+  "depth": "mid"
+ },
+ {
+  "name": "reactive tabu search",
+  "aliases": [
+   "RTS"
+  ],
+  "sub_kind": "tabu search",
+  "depth": "mid"
+ },
+ {
+  "name": "guided local search",
+  "aliases": [
+   "GLS"
+  ],
+  "sub_kind": "tabu search",
+  "depth": "mid"
+ },
+ {
+  "name": "Kernighan-Lin",
+  "aliases": [
+   "Kernighan-Lin algorithm",
+   "KL algorithm",
+   "Kernighan Lin heuristic"
+  ],
+  "sub_kind": "Lin-Kernighan family",
+  "depth": "mid"
+ },
+ {
+  "name": "memetic algorithm",
+  "aliases": [
+   "MA",
+   "memetic"
+  ],
+  "sub_kind": "evolutionary",
+  "depth": "mid"
+ },
+ {
+  "name": "scatter search",
+  "aliases": [],
+  "sub_kind": "evolutionary",
+  "depth": "mid"
+ },
+ {
+  "name": "cross-entropy method",
+  "aliases": [
+   "CE method",
+   "cross entropy method"
+  ],
+  "sub_kind": "evolutionary",
+  "depth": "mid"
+ },
+ {
+  "name": "artificial bee colony",
+  "aliases": [
+   "ABC",
+   "artificial bee colony algorithm"
+  ],
+  "sub_kind": "swarm and colony",
+  "depth": "mid"
+ },
+ {
+  "name": "firefly algorithm",
+  "aliases": [
+   "firefly optimization",
+   "FA"
+  ],
+  "sub_kind": "swarm and colony",
+  "depth": "mid"
+ },
+ {
+  "name": "ruin and recreate",
+  "aliases": [
+   "ruin & recreate",
+   "R&R"
+  ],
+  "sub_kind": "multistart and perturbation",
+  "depth": "mid"
+ },
+ {
+  "name": "large neighbourhood search",
+  "aliases": [
+   "LNS",
+   "large neighborhood search"
+  ],
+  "sub_kind": "multistart and perturbation",
+  "depth": "mid"
+ },
+ {
+  "name": "Lin-Kernighan-Helsgaun",
+  "aliases": [
+   "LKH",
+   "LKH heuristic",
+   "Helsgaun",
+   "LKH-2",
+   "LKH-3"
+  ],
+  "sub_kind": "Lin-Kernighan family",
+  "depth": "mid"
+ },
+ {
+  "name": "ant system",
+  "aliases": [
+   "AS",
+   "Ant System"
+  ],
+  "sub_kind": "swarm and colony",
+  "depth": "mid"
+ },
+ {
+  "name": "iterated greedy",
+  "aliases": [
+   "iterated greedy algorithm",
+   "IG"
+  ],
+  "sub_kind": "multistart and perturbation",
+  "depth": "mid"
+ },
+ {
+  "name": "adaptive large neighbourhood search",
+  "aliases": [
+   "ALNS",
+   "adaptive large neighborhood search"
+  ],
+  "sub_kind": "multistart and perturbation",
+  "depth": "deep"
+ },
+ {
+  "name": "Fiduccia-Mattheyses",
+  "aliases": [
+   "FM algorithm",
+   "Fiduccia-Mattheyses heuristic",
+   "FM heuristic"
+  ],
+  "sub_kind": "Lin-Kernighan family",
+  "depth": "deep"
+ },
+ {
+  "name": "great deluge algorithm",
+  "aliases": [
+   "great deluge",
+   "GDA"
+  ],
+  "sub_kind": "simulated annealing family",
+  "depth": "deep"
+ },
+ {
+  "name": "noising method",
+  "aliases": [
+   "noising"
+  ],
+  "sub_kind": "simulated annealing family",
+  "depth": "deep"
+ },
+ {
+  "name": "MAX-MIN ant system",
+  "aliases": [
+   "MMAS",
+   "max-min ant system"
+  ],
+  "sub_kind": "swarm and colony",
+  "depth": "deep"
+ },
+ {
+  "name": "ant colony system",
+  "aliases": [
+   "ACS"
+  ],
+  "sub_kind": "swarm and colony",
+  "depth": "deep"
+ },
+ {
+  "name": "variable depth search",
+  "aliases": [
+   "VDS"
+  ],
+  "sub_kind": "Lin-Kernighan family",
+  "depth": "deep"
+ },
+ {
+  "name": "ejection chain",
+  "aliases": [
+   "ejection chains"
+  ],
+  "sub_kind": "tabu search",
+  "depth": "deep"
+ },
+ {
+  "name": "path relinking",
+  "aliases": [
+   "path re-linking"
+  ],
+  "sub_kind": "evolutionary",
+  "depth": "deep"
+ },
+ {
+  "name": "estimation of distribution algorithm",
+  "aliases": [
+   "EDA",
+   "estimation of distribution"
+  ],
+  "sub_kind": "evolutionary",
+  "depth": "deep"
+ },
+ {
+  "name": "population-based incremental learning",
+  "aliases": [
+   "PBIL"
+  ],
+  "sub_kind": "evolutionary",
+  "depth": "deep"
+ },
+ {
+  "name": "shuffled frog leaping algorithm",
+  "aliases": [
+   "SFLA",
+   "shuffled frog leaping"
+  ],
+  "sub_kind": "swarm and colony",
+  "depth": "deep"
+ },
+ {
+  "name": "imperialist competitive algorithm",
+  "aliases": [
+   "ICA"
+  ],
+  "sub_kind": "swarm and colony",
+  "depth": "deep"
+ },
+ {
+  "name": "bees algorithm",
+  "aliases": [
+   "Bees Algorithm"
+  ],
+  "sub_kind": "swarm and colony",
+  "depth": "deep"
+ },
+ {
+  "name": "rollout algorithm",
+  "aliases": [
+   "rollout",
+   "rollout heuristic"
+  ],
+  "sub_kind": "construction heuristics",
+  "depth": "deep"
+ },
+ {
+  "name": "pilot method",
+  "aliases": [
+   "pilot"
+  ],
+  "sub_kind": "construction heuristics",
+  "depth": "deep"
+ },
+ {
+  "name": "farthest insertion",
+  "aliases": [
+   "farthest insertion heuristic"
+  ],
+  "sub_kind": "construction heuristics",
+  "depth": "deep"
+ },
+ {
+  "name": "squeaky wheel optimization",
+  "aliases": [
+   "SWO"
+  ],
+  "sub_kind": "multistart and perturbation",
+  "depth": "deep"
+ },
+ {
+  "name": "WalkSAT",
+  "aliases": [
+   "walksat"
+  ],
+  "sub_kind": "local search",
+  "depth": "deep"
+ },
+ {
+  "name": "GSAT",
+  "aliases": [
+   "greedy SAT"
+  ],
+  "sub_kind": "local search",
+  "depth": "deep"
+ },
+ {
+  "name": "min-conflicts heuristic",
+  "aliases": [
+   "min-conflicts",
+   "min conflicts"
+  ],
+  "sub_kind": "local search",
+  "depth": "deep"
+ },
+ {
+  "name": "breakout method",
+  "aliases": [
+   "breakout local search",
+   "breakout"
+  ],
+  "sub_kind": "local search",
+  "depth": "deep"
+ },
+ {
+  "name": "extremal optimization",
+  "aliases": [
+   "EO",
+   "τ-EO"
+  ],
+  "sub_kind": "local search",
+  "depth": "deep"
+ },
+ {
+  "name": "demon algorithm",
+  "aliases": [
+   "demon"
+  ],
+  "sub_kind": "simulated annealing family",
+  "depth": "deep"
+ },
+ {
+  "name": "chemical reaction optimization",
+  "aliases": [
+   "CRO"
+  ],
+  "sub_kind": "evolutionary",
+  "depth": "deep"
+ }
+]

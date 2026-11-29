@@ -1,0 +1,22 @@
+--- gemini via claude:claude-haiku-5-5 call, 32s, exit 0, prompt 4167 chars, stdout 1411 chars
+[01:13:51] Kept 6, low 0, dropped 0.
+
+- **Kept (6):** Vuex (off-by-one), Recoil (npe), Nanostores (leak), Fulcro (heisenbug), Flux (npe, alias `vue-flux`), SWRV (heisenbug).
+- **Low (0):** none. Fulcro was the closest call; it is a Clojure full-stack library whose client-side database holds app state, which the scope covers.
+- **Dropped (0).**
+
+Vuex, Recoil and Nanostores have no batch-file line, only `memory (no source)`. The scope spec names all three, and the membership rule allows that evidence. Fulcro, Flux and SWRV each have a matching line in the batch files. I checked those lines before keeping them.
+
+Two calls you may want to check:
+- `vue-flux` is an alias of Flux, not its own entry, because it is a Vue binding of the Flux design.
+- SWRV is its own entry, not an alias of SWR. SWR is not among these six disputes, so if it is kept elsewhere the two need to be checked for duplicates.
+
+`resolved-aliases.json` is `{}`, since no existing bank answer gained an alias. The bank file is still `status: draft` with no tiered answers yet.
+
+I could not run the `python3 -I -c "import json..."` validation because Bash is disabled in this session. I wrote both files by hand, so please run that check on them before the pipeline reads them.
+
+Files written:
+- `scripts/bank/mined/state-management-library/resolved-candidates.json`
+- `scripts/bank/mined/state-management-library/resolved-aliases.json`
+
+

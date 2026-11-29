@@ -1,0 +1,265 @@
+## source: Repology slackbuilds category system (package names)
+system/xbattmon
+system/xbindkeys
+system/xboxdrv-linux
+system/xbrightness
+system/xcdroast
+system/xchm
+system/xdg-dbus-proxy
+system/xdg-desktop-portal-gnome
+system/xdg-desktop-portal-wlr
+system/xdg-ninja
+system/xdg-utils-cxx
+system/xdiskusage
+system/xen
+system/xen-nox
+system/xf86-video-qxl
+system/xfburn
+system/xfe
+system/xfile
+system/xfs_undelete
+system/xfsudo
+system/xiccd
+system/xidel
+system/xinput_calibrator
+system/xjobs
+system/xldconfig
+system/xnp2
+system/xonsh
+system/xorgxrdp
+system/xosd
+system/xosd-xft
+system/xosview
+system/xpipe
+system/xprintidle
+system/xrdp
+system/xrestop
+system/xsettingsd
+system/xssstate
+system/xstow
+system/xtrs
+system/xvfb-run
+system/xwiimote
+system/yaft
+system/yank
+system/yash
+system/yaze-ag
+system/yazi
+system/yeahconsole
+system/yelp
+system/yelp-tools
+system/yelp-xsl
+system/yepstat
+system/yq
+system/ytree
+system/yubico-piv-tool
+system/z
+system/zarfy
+system/zellij-bin
+system/zfs-auto-snapshot
+system/zim-tools
+system/znapzend
+system/zookeeper
+system/zopfli
+system/zoxide
+system/zpaq
+system/zramen
+system/zsh-completions
+system/zsh-syntax-highlighting
+system/zuluCrypt
+system/zutils
+system/zutty
+system/zzzfm
+## source: Wikipedia Category:Profilers (article titles)
+AMD CodeAnalyst
+AQtime
+Arm MAP
+Blackfire Profiler
+DynamoRIO
+Flame graph
+Gprof
+Hardware performance counter
+Instruments (software)
+Intel Parallel Studio
+JProfiler
+OProfile
+Perf (Linux)
+Performance Analyzer
+Performance Application Programming Interface
+Pin (computer program)
+Plumbr
+Profiling (computer programming)
+Scalasca
+The Portland Group
+VSTS Profiler
+VTune
+Valgrind
+VisualVM
+## source: kernel (head nouns: profiler, Profiler, profile, Profile)
+     8  platform profile
+     7  entry profile
+     7  maintainer entry profile
+     6  supported profile
+     5  btrfs_get_alloc_profile
+     5  u64 profile
+     5  blk_crypto_profile
+     5  performance profile
+     5  selected profile
+     5  platform_profile
+     4  ieee80211_mle_per_sta_profile
+     4  target profile
+     4  perf profile
+     4  crypto_profile
+     3  per-sta profile
+     3  sta profile
+     3  ETHTOOL_A_COALESCE_RX_PROFILE
+     3  set profile
+     3  ETHTOOL_A_COALESCE_TX_PROFILE
+     3  non-transmitted profile
+     3  rc profile
+     3  extended profile
+     3  ABS_PROFILE
+     3  power management profile
+     3  management profile
+     3  integrity profile
+     3  raid profile
+     3  btrfs_system_alloc_profile
+     3  data profile
+     3  different profile
+     3  CONFIG_FUNCTION_PROFILER
+     3  TP_FLAG_PROFILE
+     3  kprobe_profile
+     3  uprobe_profile
+     3  thermal profile
+     3  low profile
+     3  current profile
+     3  baseProfile
+     3  GCOV_PROFILE
+     3  OProfile
+     2  IFLA_PORT_PROFILE
+     2  cfg80211_merge_profile
+     2  nontransmitted bssid profile
+     2  bssid profile
+     2  BSS_SOURCE_STA_PROFILE
+     2  bss profile
+     2  valid bss profile
+     2  multi-bssid profile
+     2  fragment sta profile
+     2  dim profile
+     2  security profile
+     2  station profile
+     2  rc_profile
+     2  V4L2_CID_MPEG_VIDEO_VP8_PROFILE
+     2  vp9 profile
+     2  v4l2_mpeg_video_vp9_profile
+     2  V4L2_CID_MPEG_VIDEO_H264_PROFILE
+     2  V4L2_CID_MPEG_VIDEO_HEVC_PROFILE
+     2  v4l2_mpeg_video_mpeg2_profile
+     2  V4L2_CID_MPEG_VIDEO_VP9_PROFILE
+     2  v4l2_mpeg_video_h264_profile
+     2  v4l2_mpeg_video_vp8_profile
+     2  v4l2_mpeg_video_mpeg4_profile
+     2  v4l2_mpeg_video_hevc_profile
+     2  seq_profile
+     2  tv profile
+     2  digital tv profile
+     2  ABS_SND_PROFILE
+     2  efficiency profile
+     2  metadata profile
+     2  group profile
+     2  btrfs_data_alloc_profile
+     2  block group profile
+     2  btrfs_metadata_alloc_profile
+     2  dup profile
+     2  const u64 profile
+     2  raid6 profile
+     2  simple profile
+     2  reduced profile
+     2  available profile
+     2  handle profile
+     2  create_proc_profile
+     2  function profiler
+     2  crypto profile
+     2  subsystem profile
+     2  armv8-a architecture profile
+     2  architecture profile
+     2  credential profile
+     2  storage profile
+     2  ek credential profile
+     2  tpm profile
+     2  platform tpm profile
+     2  fan profile
+     2  another profile
+     2  power profile
+     2  active profile
+     2  multi-value profile
+     2  high profile
+     2  used profile
+     2  internal profile
+     2  mode profile
+     2  autofdo profile
+     2  spe profile
+     2  collect spe profile
+     2  CLANG_AUTOFDO_PROFILE
+     2  audio profile
+## source: src/linux (head nouns: profiler, Profiler, profile, Profile)
+     2  rc profile
+     2  rc_profile
+## source: src/freebsd (head nouns: profiler, Profiler, profile, Profile)
+## source: src/xnu (head nouns: profiler, Profiler, profile, Profile)
+## source: src/illumos-gate (head nouns: profiler, Profiler, profile, Profile)
+## source: src/cpython (head nouns: profiler, Profiler, profile, Profile)
+     5  deterministic profiler
+     5  cProfile
+     4  tracing profiler
+     4  sampling profiler
+     4  deterministic tracing profiler
+     4  statistical sampling profiler
+     4  python profiler
+     3  current profile
+     3  choosing profiler
+     3  statistical profiler
+     3  under profiler
+     3  formatting profile
+     2  firefox profiler
+     2  py profile
+     2  pure python profiler
+     2  _profile
+## source: src/llvm (head nouns: profiler, Profiler, profile, Profile)
+     7  void profile
+     4  generate profile
+     4  pgo profile
+     4  raw profile
+     4  generating profile
+     3  inline void profile
+     3  llvm_abi void profile
+     3  based profile
+     3  instrumentation profile
+     3  indexed profile
+     3  value profile
+     3  instrumentation-based profile
+     3  sample profile
+     3  sample-based profile
+     2  OProfile
+     2  return profile
+     2  static void profile
+     2  merge profile
+     2  binary profile
+     2  block sections profile
+     2  sections profile
+     2  show profile
+     2  temporal profile
+     2  memprof profile
+     2  context-sensitive profile
+     2  contains profile
+     2  github profile
+     2  based profiler
+     2  branch profile
+     2  memory profile
+     2  data profile
+     2  used profile
+     2  output profile
+     2  emit profile
+     2  callgraph profile
+## source: src/openjdk (head nouns: profiler, Profiler, profile, Profile)
+## source: src/rust (head nouns: profiler, Profiler, profile, Profile)

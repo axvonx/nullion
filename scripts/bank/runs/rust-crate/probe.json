@@ -1,0 +1,501 @@
+[
+ {
+  "name": "tokio",
+  "aliases": [
+   "Tokio"
+  ],
+  "sub_kind": "async runtimes",
+  "depth": "common"
+ },
+ {
+  "name": "serde",
+  "aliases": [
+   "Serde"
+  ],
+  "sub_kind": "serialization",
+  "depth": "common"
+ },
+ {
+  "name": "serde_json",
+  "aliases": [
+   "serde-json",
+   "serde json"
+  ],
+  "sub_kind": "serialization",
+  "depth": "common"
+ },
+ {
+  "name": "rand",
+  "aliases": [
+   "Rand"
+  ],
+  "sub_kind": "randomness",
+  "depth": "common"
+ },
+ {
+  "name": "clap",
+  "aliases": [
+   "Clap"
+  ],
+  "sub_kind": "command-line parsing",
+  "depth": "common"
+ },
+ {
+  "name": "reqwest",
+  "aliases": [
+   "Reqwest"
+  ],
+  "sub_kind": "web frameworks and HTTP",
+  "depth": "common"
+ },
+ {
+  "name": "axum",
+  "aliases": [
+   "Axum"
+  ],
+  "sub_kind": "web frameworks and HTTP",
+  "depth": "common"
+ },
+ {
+  "name": "anyhow",
+  "aliases": [
+   "Anyhow"
+  ],
+  "sub_kind": "errors",
+  "depth": "common"
+ },
+ {
+  "name": "thiserror",
+  "aliases": [
+   "Thiserror"
+  ],
+  "sub_kind": "errors",
+  "depth": "common"
+ },
+ {
+  "name": "log",
+  "aliases": [
+   "log crate"
+  ],
+  "sub_kind": "logging and tracing",
+  "depth": "common"
+ },
+ {
+  "name": "env_logger",
+  "aliases": [
+   "env-logger",
+   "envlogger"
+  ],
+  "sub_kind": "logging and tracing",
+  "depth": "common"
+ },
+ {
+  "name": "tracing",
+  "aliases": [
+   "Tracing"
+  ],
+  "sub_kind": "logging and tracing",
+  "depth": "common"
+ },
+ {
+  "name": "rayon",
+  "aliases": [
+   "Rayon"
+  ],
+  "sub_kind": "parallelism and concurrency",
+  "depth": "common"
+ },
+ {
+  "name": "actix-web",
+  "aliases": [
+   "actix",
+   "actix web",
+   "Actix Web"
+  ],
+  "sub_kind": "web frameworks and HTTP",
+  "depth": "common"
+ },
+ {
+  "name": "hyper",
+  "aliases": [
+   "Hyper"
+  ],
+  "sub_kind": "web frameworks and HTTP",
+  "depth": "common"
+ },
+ {
+  "name": "async-std",
+  "aliases": [
+   "async_std",
+   "async std"
+  ],
+  "sub_kind": "async runtimes",
+  "depth": "mid"
+ },
+ {
+  "name": "smol",
+  "aliases": [
+   "Smol"
+  ],
+  "sub_kind": "async runtimes",
+  "depth": "mid"
+ },
+ {
+  "name": "bincode",
+  "aliases": [
+   "Bincode"
+  ],
+  "sub_kind": "serialization",
+  "depth": "mid"
+ },
+ {
+  "name": "prost",
+  "aliases": [
+   "Prost"
+  ],
+  "sub_kind": "serialization",
+  "depth": "mid"
+ },
+ {
+  "name": "rocket",
+  "aliases": [
+   "Rocket"
+  ],
+  "sub_kind": "web frameworks and HTTP",
+  "depth": "mid"
+ },
+ {
+  "name": "structopt",
+  "aliases": [
+   "StructOpt"
+  ],
+  "sub_kind": "command-line parsing",
+  "depth": "mid"
+ },
+ {
+  "name": "argh",
+  "aliases": [
+   "Argh"
+  ],
+  "sub_kind": "command-line parsing",
+  "depth": "mid"
+ },
+ {
+  "name": "eyre",
+  "aliases": [
+   "Eyre"
+  ],
+  "sub_kind": "errors",
+  "depth": "mid"
+ },
+ {
+  "name": "crossbeam",
+  "aliases": [
+   "Crossbeam",
+   "crossbeam-channel"
+  ],
+  "sub_kind": "parallelism and concurrency",
+  "depth": "mid"
+ },
+ {
+  "name": "parking_lot",
+  "aliases": [
+   "parking-lot",
+   "parking lot"
+  ],
+  "sub_kind": "parallelism and concurrency",
+  "depth": "mid"
+ },
+ {
+  "name": "fastrand",
+  "aliases": [
+   "fast-rand",
+   "fastrand crate"
+  ],
+  "sub_kind": "randomness",
+  "depth": "mid"
+ },
+ {
+  "name": "nom",
+  "aliases": [
+   "Nom"
+  ],
+  "sub_kind": "parsing",
+  "depth": "mid"
+ },
+ {
+  "name": "pest",
+  "aliases": [
+   "Pest"
+  ],
+  "sub_kind": "parsing",
+  "depth": "mid"
+ },
+ {
+  "name": "petgraph",
+  "aliases": [
+   "Petgraph"
+  ],
+  "sub_kind": "data structures and numerics",
+  "depth": "mid"
+ },
+ {
+  "name": "ndarray",
+  "aliases": [
+   "ndarray crate"
+  ],
+  "sub_kind": "data structures and numerics",
+  "depth": "mid"
+ },
+ {
+  "name": "arrayvec",
+  "aliases": [
+   "array-vec",
+   "ArrayVec"
+  ],
+  "sub_kind": "data structures and numerics",
+  "depth": "mid"
+ },
+ {
+  "name": "slab",
+  "aliases": [
+   "Slab"
+  ],
+  "sub_kind": "data structures and numerics",
+  "depth": "mid"
+ },
+ {
+  "name": "tokio-util",
+  "aliases": [
+   "tokio_util"
+  ],
+  "sub_kind": "async runtimes",
+  "depth": "mid"
+ },
+ {
+  "name": "serde_derive",
+  "aliases": [
+   "serde-derive"
+  ],
+  "sub_kind": "serialization",
+  "depth": "mid"
+ },
+ {
+  "name": "chumsky",
+  "aliases": [
+   "Chumsky"
+  ],
+  "sub_kind": "parsing",
+  "depth": "mid"
+ },
+ {
+  "name": "mio",
+  "aliases": [
+   "Mio"
+  ],
+  "sub_kind": "async runtimes",
+  "depth": "deep"
+ },
+ {
+  "name": "crossbeam-epoch",
+  "aliases": [
+   "crossbeam_epoch",
+   "epoch-based reclamation crate"
+  ],
+  "sub_kind": "parallelism and concurrency",
+  "depth": "deep"
+ },
+ {
+  "name": "crossbeam-deque",
+  "aliases": [
+   "crossbeam_deque"
+  ],
+  "sub_kind": "parallelism and concurrency",
+  "depth": "deep"
+ },
+ {
+  "name": "futures",
+  "aliases": [
+   "futures-rs",
+   "futures crate"
+  ],
+  "sub_kind": "async runtimes",
+  "depth": "deep"
+ },
+ {
+  "name": "tokio-stream",
+  "aliases": [
+   "tokio_stream"
+  ],
+  "sub_kind": "async runtimes",
+  "depth": "deep"
+ },
+ {
+  "name": "smallvec",
+  "aliases": [
+   "small-vec",
+   "SmallVec"
+  ],
+  "sub_kind": "data structures and numerics",
+  "depth": "deep"
+ },
+ {
+  "name": "roaring",
+  "aliases": [
+   "roaring-rs",
+   "Roaring"
+  ],
+  "sub_kind": "data structures and numerics",
+  "depth": "deep"
+ },
+ {
+  "name": "indexmap",
+  "aliases": [
+   "index-map",
+   "IndexMap"
+  ],
+  "sub_kind": "data structures and numerics",
+  "depth": "deep"
+ },
+ {
+  "name": "hashbrown",
+  "aliases": [
+   "hash-brown"
+  ],
+  "sub_kind": "data structures and numerics",
+  "depth": "deep"
+ },
+ {
+  "name": "bitvec",
+  "aliases": [
+   "bit-vec",
+   "BitVec"
+  ],
+  "sub_kind": "data structures and numerics",
+  "depth": "deep"
+ },
+ {
+  "name": "nalgebra",
+  "aliases": [
+   "NAlgebra",
+   "na"
+  ],
+  "sub_kind": "data structures and numerics",
+  "depth": "deep"
+ },
+ {
+  "name": "num-bigint",
+  "aliases": [
+   "num_bigint",
+   "bigint"
+  ],
+  "sub_kind": "data structures and numerics",
+  "depth": "deep"
+ },
+ {
+  "name": "rustfft",
+  "aliases": [
+   "rust-fft",
+   "RustFFT"
+  ],
+  "sub_kind": "data structures and numerics",
+  "depth": "deep"
+ },
+ {
+  "name": "rand_chacha",
+  "aliases": [
+   "rand-chacha",
+   "chacha"
+  ],
+  "sub_kind": "randomness",
+  "depth": "deep"
+ },
+ {
+  "name": "getrandom",
+  "aliases": [
+   "get-random"
+  ],
+  "sub_kind": "randomness",
+  "depth": "deep"
+ },
+ {
+  "name": "tower",
+  "aliases": [
+   "Tower"
+  ],
+  "sub_kind": "web frameworks and HTTP",
+  "depth": "deep"
+ },
+ {
+  "name": "h2",
+  "aliases": [
+   "H2"
+  ],
+  "sub_kind": "web frameworks and HTTP",
+  "depth": "deep"
+ },
+ {
+  "name": "http",
+  "aliases": [
+   "http crate"
+  ],
+  "sub_kind": "web frameworks and HTTP",
+  "depth": "deep"
+ },
+ {
+  "name": "lalrpop",
+  "aliases": [
+   "LALRPOP"
+  ],
+  "sub_kind": "parsing",
+  "depth": "deep"
+ },
+ {
+  "name": "winnow",
+  "aliases": [
+   "Winnow"
+  ],
+  "sub_kind": "parsing",
+  "depth": "deep"
+ },
+ {
+  "name": "logos",
+  "aliases": [
+   "Logos"
+  ],
+  "sub_kind": "parsing",
+  "depth": "deep"
+ },
+ {
+  "name": "slog",
+  "aliases": [
+   "Slog"
+  ],
+  "sub_kind": "logging and tracing",
+  "depth": "deep"
+ },
+ {
+  "name": "flume",
+  "aliases": [
+   "Flume"
+  ],
+  "sub_kind": "parallelism and concurrency",
+  "depth": "deep"
+ },
+ {
+  "name": "postcard",
+  "aliases": [
+   "Postcard"
+  ],
+  "sub_kind": "serialization",
+  "depth": "deep"
+ },
+ {
+  "name": "ciborium",
+  "aliases": [
+   "Ciborium"
+  ],
+  "sub_kind": "serialization",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,25 @@
+--- haiku call, 40s, exit 0, prompt 3222 chars, stdout 7627 chars
+ee"], "sub_kind": "tree-based", "depth": "deep"},
+{"name": "Balanced box-decomposition tree", "aliases": ["BBD tree", "BBD-tree"], "sub_kind": "tree-based", "depth": "deep"},
+{"name": "Spill tree", "aliases": ["spilltree", "spill-tree"], "sub_kind": "tree-based", "depth": "deep"},
+{"name": "EFANNA", "aliases": ["efanna graph", "EFANNA graph index"], "sub_kind": "graph-based", "depth": "deep"},
+{"name": "GGNN", "aliases": ["GPU graph nearest neighbor", "GPU-accelerated graph nearest neighbor"], "sub_kind": "graph-based", "depth": "deep"},
+{"name": "CAGRA", "aliases": ["CUDA ANN graph", "cuVS CAGRA"], "sub_kind": "graph-based", "depth": "deep"},
+{"name": "SONG", "aliases": ["SONG GPU search", "SONG ANN"], "sub_kind": "graph-based", "depth": "deep"},
+{"name": "NSSG", "aliases": ["satellite system graph", "NSSG graph"], "sub_kind": "graph-based", "depth": "deep"},
+{"name": "Starling", "aliases": ["Starling disk index", "Starling ANN"], "sub_kind": "disk-resident", "depth": "deep"},
+{"name": "KGraph", "aliases": ["kgraph library", "KGraph NN-descent"], "sub_kind": "named libraries", "depth": "deep"},
+{"name": "NGT", "aliases": ["Neighborhood Graph and Tree", "Yahoo NGT"], "sub_kind": "named libraries", "depth": "deep"},
+{"name": "BLISS", "aliases": ["learned partitioning BLISS", "BLISS ANN"], "sub_kind": "research methods", "depth": "deep"},
+{"name": "Inverted multi-index", "aliases": ["IMI", "inverted multi index"], "sub_kind": "inverted file and partitioning", "depth": "deep"}
+]
+stderr: usage: 2438 in, 10096 out
+--- haiku call, 17s, exit 0, prompt 3666 chars, stdout 4292 chars
+cope."}, {"guess": "Random projection trees", "member": true, "name": "Random projection trees", "tier": "race", "why": "Dasgupta and Freund's RP trees, a published tree-based ANN method related to Annoy."}, {"guess": "Multi-index hashing", "member": false, "name": "Multi-index hashing", "tier": "", "why": "Norouzi et al.'s method returns exact k-NN in Hamming space, which scope excludes."}, {"guess": "HNSW+PQ", "member": true, "name": "HNSW+PQ", "tier": "race", "why": "Named composite design combining HNSW graph search with product quantization, listed in scope."}, {"guess": "Locally-adaptive vector quantization", "member": true, "name": "Locally-adaptive vector quantization", "tier": "heisenbug", "why": "Intel's LVQ, a published vector compression method used in graph-based ANN indexes."}, {"guess": "Composite quantization", "member": true, "name": "Composite quantization", "tier": "race", "why": "Zhang et al.'s published CQ method for approximate nearest neighbour search."}, {"guess": "Bolt", "member": true, "name": "Bolt", "tier": "heisenbug", "why": "Blalock and Guttag's fast vector compression method for approximate similarity search."}, {"guess": "Quick ADC", "member": true, "name": "Quick ADC", "tier": "heisenbug", "why": "SIMD-accelerated product quantization lookup method for fast approximate nearest neighbour search."}, {"guess": "LSH Forest", "member": true, "name": "LSH Forest", "tier": "race", "why": "Bawa et al.'s self-tuning LSH index for similarity search."}]
+stderr: usage: 2687 in, 3881 out
+--- haiku call, 12s, exit 0, prompt 3595 chars, stdout 3460 chars
+t al.'s GPU-accelerated graph-based nearest neighbour search method (2019)."}, {"guess": "CAGRA", "member": true, "name": "CAGRA", "tier": "race", "why": "NVIDIA's GPU-oriented graph index for approximate nearest neighbour search, published in 2023."}, {"guess": "SONG", "member": true, "name": "SONG", "tier": "heisenbug", "why": "Zhao et al.'s (2020) GPU-accelerated graph-based approximate nearest neighbour search system."}, {"guess": "NSSG", "member": true, "name": "NSSG", "tier": "heisenbug", "why": "Fu et al.'s Navigating Spreading-out Graph, a graph-based ANN index from 2019."}, {"guess": "Starling", "member": true, "name": "Starling", "tier": "heisenbug", "why": "A disk-resident graph-based ANN index published by Wang et al. (SIGMOD 2024)."}, {"guess": "KGraph", "member": true, "name": "KGraph", "tier": "race", "why": "Wei Dong's k-NN graph library, widely used for approximate nearest neighbour search."}, {"guess": "NGT", "member": true, "name": "NGT", "tier": "race", "why": "Yahoo Japan's Neighborhood Graph and Tree library for approximate nearest neighbour search."}, {"guess": "BLISS", "member": true, "name": "BLISS", "tier": "heisenbug", "why": "A learned space-partitioning method for approximate nearest neighbour search by Gupta et al. (2022)."}, {"guess": "Inverted multi-index", "member": true, "name": "Inverted multi-index", "tier": "leak", "why": "Babenko and Lempitsky's (2012) multi-index extension of the inverted file for approximate nearest neighbour search."}]
+stderr: usage: 2634 in, 2637 out
+--- haiku call, 4s, exit 0, prompt 3343 chars, stdout 224 chars
+[{"guess": "Multi-index hashing", "member": false, "name": "Multi-index hashing", "tier": "", "why": "Multi-index hashing (Norouzi et al., 2012) is an exact Hamming-space search method, which the scope puts out of bounds."}]
+stderr: usage: 2498 in, 443 out

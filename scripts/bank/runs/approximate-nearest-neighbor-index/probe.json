@@ -1,0 +1,549 @@
+[
+ {
+  "name": "HNSW",
+  "aliases": [
+   "Hierarchical Navigable Small World",
+   "Hierarchical NSW",
+   "hnsw graph"
+  ],
+  "sub_kind": "graph-based",
+  "depth": "common"
+ },
+ {
+  "name": "Annoy",
+  "aliases": [
+   "Approximate Nearest Neighbors Oh Yeah",
+   "annoy index",
+   "Spotify Annoy"
+  ],
+  "sub_kind": "tree-based",
+  "depth": "common"
+ },
+ {
+  "name": "LSH",
+  "aliases": [
+   "Locality-Sensitive Hashing",
+   "locality sensitive hashing",
+   "LSH index"
+  ],
+  "sub_kind": "hashing",
+  "depth": "common"
+ },
+ {
+  "name": "FAISS",
+  "aliases": [
+   "Facebook AI Similarity Search",
+   "faiss library"
+  ],
+  "sub_kind": "named libraries",
+  "depth": "common"
+ },
+ {
+  "name": "IVF",
+  "aliases": [
+   "inverted file index",
+   "IVF index",
+   "Inverted File"
+  ],
+  "sub_kind": "inverted file and partitioning",
+  "depth": "common"
+ },
+ {
+  "name": "Product quantization",
+  "aliases": [
+   "PQ",
+   "product quantisation"
+  ],
+  "sub_kind": "quantization",
+  "depth": "common"
+ },
+ {
+  "name": "DiskANN",
+  "aliases": [
+   "Disk ANN",
+   "Disk-based ANN"
+  ],
+  "sub_kind": "disk-resident",
+  "depth": "common"
+ },
+ {
+  "name": "hnswlib",
+  "aliases": [
+   "hnsw lib",
+   "hnswlib library"
+  ],
+  "sub_kind": "named libraries",
+  "depth": "common"
+ },
+ {
+  "name": "ScaNN",
+  "aliases": [
+   "Scalable Nearest Neighbors",
+   "Google ScaNN"
+  ],
+  "sub_kind": "named libraries",
+  "depth": "common"
+ },
+ {
+  "name": "NSG",
+  "aliases": [
+   "Navigating Spreading-out Graph",
+   "navigating spreading-out graph"
+  ],
+  "sub_kind": "graph-based",
+  "depth": "common"
+ },
+ {
+  "name": "IVF-PQ",
+  "aliases": [
+   "IVFPQ",
+   "IVF with product quantization"
+  ],
+  "sub_kind": "quantization",
+  "depth": "common"
+ },
+ {
+  "name": "FLANN",
+  "aliases": [
+   "Fast Library for Approximate Nearest Neighbors",
+   "randomized KD-trees FLANN"
+  ],
+  "sub_kind": "tree-based",
+  "depth": "common"
+ },
+ {
+  "name": "SimHash",
+  "aliases": [
+   "Sim Hash",
+   "charikar simhash"
+  ],
+  "sub_kind": "hashing",
+  "depth": "common"
+ },
+ {
+  "name": "NSW",
+  "aliases": [
+   "Navigable Small World",
+   "navigable small world graph"
+  ],
+  "sub_kind": "graph-based",
+  "depth": "common"
+ },
+ {
+  "name": "SPANN",
+  "aliases": [
+   "SPANN index",
+   "Microsoft SPANN"
+  ],
+  "sub_kind": "disk-resident",
+  "depth": "common"
+ },
+ {
+  "name": "Vamana",
+  "aliases": [
+   "Vamana graph",
+   "Vamana index"
+  ],
+  "sub_kind": "graph-based",
+  "depth": "mid"
+ },
+ {
+  "name": "SPTAG",
+  "aliases": [
+   "Space Partition Tree And Graph",
+   "Microsoft SPTAG"
+  ],
+  "sub_kind": "graph-based",
+  "depth": "mid"
+ },
+ {
+  "name": "FANNG",
+  "aliases": [
+   "Fast Approximate Nearest Neighbor Graph"
+  ],
+  "sub_kind": "graph-based",
+  "depth": "mid"
+ },
+ {
+  "name": "vp-tree",
+  "aliases": [
+   "VP-tree",
+   "vantage-point tree",
+   "vp tree"
+  ],
+  "sub_kind": "tree-based",
+  "depth": "mid"
+ },
+ {
+  "name": "KD-tree forest",
+  "aliases": [
+   "randomized KD-tree forest",
+   "randomised kd-tree forest"
+  ],
+  "sub_kind": "tree-based",
+  "depth": "mid"
+ },
+ {
+  "name": "E2LSH",
+  "aliases": [
+   "Exact Euclidean LSH",
+   "E2 LSH"
+  ],
+  "sub_kind": "hashing",
+  "depth": "mid"
+ },
+ {
+  "name": "Multi-probe LSH",
+  "aliases": [
+   "multiprobe LSH",
+   "multi-probe locality sensitive hashing"
+  ],
+  "sub_kind": "hashing",
+  "depth": "mid"
+ },
+ {
+  "name": "FALCONN",
+  "aliases": [
+   "FAst Lookups of Cosine and Other Nearest Neighbors",
+   "falconn library"
+  ],
+  "sub_kind": "hashing",
+  "depth": "mid"
+ },
+ {
+  "name": "IVF-Flat",
+  "aliases": [
+   "IVFFlat",
+   "IVF flat index"
+  ],
+  "sub_kind": "inverted file and partitioning",
+  "depth": "mid"
+ },
+ {
+  "name": "OPQ",
+  "aliases": [
+   "Optimized Product Quantization",
+   "optimised product quantization"
+  ],
+  "sub_kind": "quantization",
+  "depth": "mid"
+ },
+ {
+  "name": "Anisotropic quantization",
+  "aliases": [
+   "AVQ",
+   "ScaNN anisotropic quantization",
+   "anisotropic vector quantization"
+  ],
+  "sub_kind": "quantization",
+  "depth": "mid"
+ },
+ {
+  "name": "FreshDiskANN",
+  "aliases": [
+   "Fresh DiskANN",
+   "streaming DiskANN"
+  ],
+  "sub_kind": "disk-resident",
+  "depth": "mid"
+ },
+ {
+  "name": "NMSLIB",
+  "aliases": [
+   "Non-Metric Space Library",
+   "nmslib"
+  ],
+  "sub_kind": "named libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "USearch",
+  "aliases": [
+   "Unum USearch",
+   "u-search"
+  ],
+  "sub_kind": "named libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Ball tree",
+  "aliases": [
+   "ball-tree",
+   "BallTree"
+  ],
+  "sub_kind": "tree-based",
+  "depth": "mid"
+ },
+ {
+  "name": "NeuralLSH",
+  "aliases": [
+   "Neural LSH",
+   "neural locality sensitive hashing"
+  ],
+  "sub_kind": "research methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Random projection trees",
+  "aliases": [
+   "RP-trees",
+   "RPTree",
+   "RP trees"
+  ],
+  "sub_kind": "tree-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Multi-index hashing",
+  "aliases": [
+   "MIH",
+   "multi index hashing"
+  ],
+  "sub_kind": "hashing",
+  "depth": "mid"
+ },
+ {
+  "name": "Spectral hashing",
+  "aliases": [
+   "spectral hash",
+   "Weiss spectral hashing"
+  ],
+  "sub_kind": "hashing",
+  "depth": "mid"
+ },
+ {
+  "name": "HNSW+PQ",
+  "aliases": [
+   "HNSW-PQ",
+   "HNSWPQ",
+   "HNSW with product quantization"
+  ],
+  "sub_kind": "graph-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Locally-adaptive vector quantization",
+  "aliases": [
+   "LVQ",
+   "Intel LVQ"
+  ],
+  "sub_kind": "quantization",
+  "depth": "deep"
+ },
+ {
+  "name": "Additive quantization",
+  "aliases": [
+   "AQ",
+   "additive vector quantization"
+  ],
+  "sub_kind": "quantization",
+  "depth": "deep"
+ },
+ {
+  "name": "Composite quantization",
+  "aliases": [
+   "CQ",
+   "composite vector quantization"
+  ],
+  "sub_kind": "quantization",
+  "depth": "deep"
+ },
+ {
+  "name": "Bolt",
+  "aliases": [
+   "Bolt quantization",
+   "Blalock Bolt"
+  ],
+  "sub_kind": "quantization",
+  "depth": "deep"
+ },
+ {
+  "name": "Quick ADC",
+  "aliases": [
+   "QuickADC",
+   "quick asymmetric distance computation"
+  ],
+  "sub_kind": "quantization",
+  "depth": "deep"
+ },
+ {
+  "name": "RaBitQ",
+  "aliases": [
+   "Rabit Q",
+   "randomized bitwise quantization"
+  ],
+  "sub_kind": "quantization",
+  "depth": "deep"
+ },
+ {
+  "name": "LSH Forest",
+  "aliases": [
+   "LSHForest",
+   "locality sensitive hashing forest"
+  ],
+  "sub_kind": "hashing",
+  "depth": "deep"
+ },
+ {
+  "name": "Cross-polytope LSH",
+  "aliases": [
+   "cross-polytope hashing",
+   "cross polytope LSH"
+  ],
+  "sub_kind": "hashing",
+  "depth": "deep"
+ },
+ {
+  "name": "Puffinn",
+  "aliases": [
+   "PUFFINN",
+   "puffinn LSH library"
+  ],
+  "sub_kind": "hashing",
+  "depth": "deep"
+ },
+ {
+  "name": "Kernelized LSH",
+  "aliases": [
+   "KLSH",
+   "kernel locality sensitive hashing"
+  ],
+  "sub_kind": "hashing",
+  "depth": "deep"
+ },
+ {
+  "name": "Iterative quantization",
+  "aliases": [
+   "ITQ",
+   "iterative quantization hashing"
+  ],
+  "sub_kind": "hashing",
+  "depth": "deep"
+ },
+ {
+  "name": "Hierarchical k-means tree",
+  "aliases": [
+   "HKMT",
+   "hierarchical k-means tree index"
+  ],
+  "sub_kind": "tree-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Priority search k-means tree",
+  "aliases": [
+   "priority search k-means",
+   "k-means tree"
+  ],
+  "sub_kind": "tree-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Balanced box-decomposition tree",
+  "aliases": [
+   "BBD tree",
+   "BBD-tree"
+  ],
+  "sub_kind": "tree-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Spill tree",
+  "aliases": [
+   "spilltree",
+   "spill-tree"
+  ],
+  "sub_kind": "tree-based",
+  "depth": "deep"
+ },
+ {
+  "name": "EFANNA",
+  "aliases": [
+   "efanna graph",
+   "EFANNA graph index"
+  ],
+  "sub_kind": "graph-based",
+  "depth": "deep"
+ },
+ {
+  "name": "GGNN",
+  "aliases": [
+   "GPU graph nearest neighbor",
+   "GPU-accelerated graph nearest neighbor"
+  ],
+  "sub_kind": "graph-based",
+  "depth": "deep"
+ },
+ {
+  "name": "CAGRA",
+  "aliases": [
+   "CUDA ANN graph",
+   "cuVS CAGRA"
+  ],
+  "sub_kind": "graph-based",
+  "depth": "deep"
+ },
+ {
+  "name": "SONG",
+  "aliases": [
+   "SONG GPU search",
+   "SONG ANN"
+  ],
+  "sub_kind": "graph-based",
+  "depth": "deep"
+ },
+ {
+  "name": "NSSG",
+  "aliases": [
+   "satellite system graph",
+   "NSSG graph"
+  ],
+  "sub_kind": "graph-based",
+  "depth": "deep"
+ },
+ {
+  "name": "Starling",
+  "aliases": [
+   "Starling disk index",
+   "Starling ANN"
+  ],
+  "sub_kind": "disk-resident",
+  "depth": "deep"
+ },
+ {
+  "name": "KGraph",
+  "aliases": [
+   "kgraph library",
+   "KGraph NN-descent"
+  ],
+  "sub_kind": "named libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "NGT",
+  "aliases": [
+   "Neighborhood Graph and Tree",
+   "Yahoo NGT"
+  ],
+  "sub_kind": "named libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "BLISS",
+  "aliases": [
+   "learned partitioning BLISS",
+   "BLISS ANN"
+  ],
+  "sub_kind": "research methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Inverted multi-index",
+  "aliases": [
+   "IMI",
+   "inverted multi index"
+  ],
+  "sub_kind": "inverted file and partitioning",
+  "depth": "deep"
+ }
+]

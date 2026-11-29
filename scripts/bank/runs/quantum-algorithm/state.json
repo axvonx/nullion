@@ -1,0 +1,161 @@
+{
+ "id": "quantum-algorithm",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T03:04:15+00:00",
+   "seconds": 39,
+   "finished": "2026-11-29T03:04:54+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T03:04:54+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T03:04:54+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T03:04:54+00:00",
+   "seconds": 44,
+   "finished": "2026-11-29T03:05:37+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T03:05:37+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T03:05:37+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T03:05:37+00:00",
+   "seconds": 17,
+   "finished": "2026-11-29T03:05:54+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-29T03:05:54+00:00",
+   "seconds": 8,
+   "finished": "2026-11-29T03:06:03+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-29T03:06:03+00:00",
+   "seconds": 24,
+   "finished": "2026-11-29T03:06:26+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-29T07:12:00+00:00",
+   "seconds": 20,
+   "finished": "2026-11-29T07:12:19+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-29T07:12:19+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:12:19+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-29T07:12:19+00:00",
+   "seconds": 24,
+   "finished": "2026-11-29T07:12:43+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-29T07:12:43+00:00",
+   "seconds": 27,
+   "finished": "2026-11-29T07:13:10+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-29T07:13:10+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:13:10+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 16, pass B kept 15 of 33 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "7/7 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "57/58 real probe answers playable (98%); 1 Inbox-only, 0 added to the Inbox; misses: Hidden shift algorithm (design/recall/quantum-algorithm-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "20/60 answers have a verified link (33%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 18/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/quantum-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Aharonov–Jones–Landau algorithm; Quantum counting, Amplitude amplification, Quantum walk search): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/quantum-algorithm.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 33,
+  "summary": "quantum-algorithm: 32 mined lines from 1 sources -> 1 batches in scripts/bank/mined/quantum-algorithm"
+ },
+ "filter": [
+  "batch-00.a: 16 kept",
+  "batch-00.b: 15 kept"
+ ],
+ "compare": "quantum-algorithm: 14 agreed, 2 disputed (12%) across 1 batches",
+ "escalate": "2 disputes -> 2 kept (1 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "Aharonov–Jones–Landau algorithm",
+  "womm": [
+   "Quantum counting",
+   "Amplitude amplification",
+   "Quantum walk search"
+  ]
+ },
+ "merge": "15 tiered answers, 2 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "quantum-algorithm: 10 aliases, 1 new answers, 1 promoted from the Inbox",
+ "recall": {
+  "playable": 57,
+  "real": 58,
+  "inbox_only": 1,
+  "added": 0,
+  "not_members": 2,
+  "report": "design/recall/quantum-algorithm-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "20/60 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia missing': 1}",
+  "0 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/quantum-algorithm.md"
+}

@@ -1,0 +1,1284 @@
+## source: torvalds/linux/fs (dir names)
+9p
+adfs
+affs
+afs
+autofs
+befs
+btrfs
+cachefiles
+ceph
+coda
+configfs
+cramfs
+crypto
+debugfs
+devpts
+dlm
+ecryptfs
+efivarfs
+erofs
+exfat
+exportfs
+ext2
+ext4
+f2fs
+fat
+fuse
+gfs2
+hfs
+hfsplus
+hostfs
+hpfs
+hugetlbfs
+iomap
+isofs
+jbd2
+jffs2
+jfs
+kernfs
+lockd
+minix
+netfs
+nfs
+nfs_common
+nfsd
+nilfs2
+nls
+notify
+ntfs
+ntfs3
+ocfs2
+omfs
+openpromfs
+orangefs
+overlayfs
+proc
+pstore
+qnx4
+qnx6
+quota
+ramfs
+resctrl
+romfs
+smb
+squashfs
+sysfs
+tests
+tracefs
+ubifs
+udf
+ufs
+unicode
+vboxsf
+verity
+xfs
+zonefs
+## source: torvalds/linux/net (dir names)
+6lowpan
+802
+8021q
+9p
+atm
+batman-adv
+bluetooth
+bpf
+bridge
+can
+ceph
+core
+dcb
+devlink
+dns_resolver
+dsa
+ethernet
+ethtool
+handshake
+hsr
+ieee802154
+ife
+ipv4
+ipv6
+iucv
+kcm
+key
+l2tp
+l3mdev
+lapb
+llc
+mac80211
+mac802154
+mctp
+mpls
+mptcp
+ncsi
+netfilter
+netlabel
+netlink
+nfc
+nsh
+openvswitch
+packet
+phonet
+psample
+psp
+qrtr
+rds
+rfkill
+rxrpc
+sched
+sctp
+shaper
+smc
+strparser
+sunrpc
+switchdev
+tipc
+tls
+unix
+vmw_vsock
+wireless
+x25
+xdp
+xfrm
+## source: torvalds/linux/security (dir names)
+apparmor
+bpf
+integrity
+ipe
+keys
+landlock
+loadpin
+lockdown
+safesetid
+selinux
+smack
+tomoyo
+yama
+## source: torvalds/linux/mm (file names)
+Kconfig
+Makefile
+alloc_tag
+arch_numa
+backing-dev
+balloon
+bpf_memcontrol
+char-mem
+cma
+cma_debug
+cma_sysfs
+collapse
+compaction
+debug
+debug_page_alloc
+debug_page_ref
+debug_vm_pgtable
+dmapool
+dmapool_test
+early_ioremap
+execmem
+fadvise
+fail_page_alloc
+failslab
+filemap
+folio
+folio-compat
+gup
+gup_test
+highmem
+hmm
+huge_memory
+hugetlb
+hugetlb_cgroup
+hugetlb_cma
+hugetlb_internal
+hugetlb_sysctl
+hugetlb_sysfs
+hugetlb_vmemmap
+hwpoison-inject
+init-mm
+internal
+interval_tree
+ioremap
+khugepaged
+kmemleak
+ksm
+list_lru
+maccess
+madvise
+mapping_dirty_helpers
+memblock
+memcontrol
+memcontrol-v1
+memfd
+memfd_luo
+memory
+memory-failure
+memory-tiers
+memory_hotplug
+mempolicy
+mempool
+memremap
+memtest
+migrate
+migrate_device
+mincore
+mlock
+mm_init
+mm_slot
+mmap
+mmap_lock
+mmu_gather
+mmu_notifier
+mmzone
+mprotect
+mremap
+mseal
+msync
+nommu
+numa
+numa_emulation
+numa_memblks
+oom_kill
+page-writeback
+page_alloc
+page_counter
+page_ext
+page_frag_cache
+page_idle
+page_io
+page_isolation
+page_owner
+page_poison
+page_reporting
+page_table_check
+page_vma_mapped
+pagewalk
+percpu
+percpu-internal
+percpu-km
+percpu-stats
+percpu-vm
+pgalloc-track
+pgtable-generic
+process_vm_access
+ptdump
+readahead
+rmap
+rodata_test
+secretmem
+shmem
+shmem_quota
+show_mem
+shrinker
+shrinker_debug
+shuffle
+slab
+slab_common
+slub
+sparse
+sparse-vmemmap
+swap
+swap_state
+swap_table
+swapfile
+truncate
+usercopy
+userfaultfd
+util
+vma
+vma_exec
+vma_init
+vma_internal
+vmalloc
+vmpressure
+vmscan
+vmstat
+workingset
+zpdesc
+zsmalloc
+zswap
+## source: Wikipedia Category:Linux kernel (article titles)
+AMD Software
+AMDgpu (Linux kernel module)
+AQuoSA
+Advanced Linux Sound Architecture
+Amiga Fast File System
+Android (operating system)
+Anticipatory scheduling
+AppArmor
+Aufs
+Bcache
+Bcachefs
+Binfmt misc
+Bionic (software)
+BogoMips
+Boot folder
+Booting process of Linux
+Brain Fuck Scheduler
+Btrfs
+CDemu
+Caldera OpenLinux
+Can4linux
+Cgroups
+Chiron FS
+ChromeOS
+ChromiumOS
+Chroot
+Cloop
+Completely Fair Scheduler
+Completely fair queueing
+Compute Node Linux
+Configfs
+Configuration Menu Language
+Consistent Network Device Naming
+Cooperative Linux
+Copy Fail
+Cryptoloop
+DTrace
+Darl McBride
+Debugfs
+Devfsd
+Device driver
+Device file
+Devpts
+Dietlibc
+Direct Rendering Manager
+Dirty COW
+Dnotify
+Dprobes
+Dracut (software)
+Dynamic Kernel Module Support
+EROFS
+Earliest eligible virtual deadline first scheduling
+Embeddable Linux Kernel Subset
+EnhanceIO
+Epoll
+Evdev
+ExFAT
+Express Data Path
+Ext2
+Ext3
+Ext4
+Extended file system
+FAT filesystem and Linux
+FFADO
+File Allocation Table
+Filesystem in Userspace
+Flashcache
+Free and open-source graphics device driver
+Ftrace
+Funtouch OS
+Fusion-io NVMFS
+Futex
+Glibc
+Groklaw
+Gutenprint
+High Performance File System
+High memory
+HostAP
+IIO Framework
+INK (operating system)
+Initial ramdisk
+Inotify
+Io uring
+Ipchains
+Iptables
+JFS (file system)
+Journaling block device
+KGDB
+KSMBD
+Kdump (Linux)
+Kernel marker
+Kernel page-table isolation
+Kernel same-page merging
+Kernel-based Virtual Machine
+Kernfs (Linux)
+Kexec
+Klibc
+Kmscon
+L4Linux
+LXC
+Lguest
+LibATA
+Libhybris
+Libipq
+Linux DM Multipath
+Linux PAM
+Linux Security Modules
+Linux Standard Base
+Linux Test Project
+Linux console
+Linux framebuffer
+Linux kernel
+Linux kernel build system
+Linux kernel crypto API
+Linux kernel interfaces
+Linux kernel mailing list
+Linux kernel oops
+Linux kernel version history
+Linux namespaces
+Linux on Apple devices
+Linux-VServer
+Linux-libre
+Loadable kernel module
+Logical Volume Manager (Linux)
+Longene
+Loop device
+Lsmod
+MINIX file system
+MacVTap
+Magic SysRq key
+Memory Technology Device
+Menuconfig
+MkLinux
+Mm tree
+Modprobe
+Musl
+NILFS
+NOVA (filesystem)
+NTFS
+Native POSIX Thread Library
+Netfilter
+Netlink
+Network block device
+Network scheduler
+New API
+Newlib
+Next3
+Nftables
+Nouveau (software)
+O(1) scheduler
+O(n) scheduler
+OProfile
+OS-level virtualization
+Open Sound System
+OpenZFS
+OverlayFS
+PREEMPT RT
+Pamela Jones
+Perf (Linux)
+Printk
+Procfs
+RAM drive
+RSBAC
+RTAI
+RTLinux
+Raw device
+Red Hat, Inc. v. SCO Group, Inc.
+Reiser4
+ReiserFS
+Roku OS
+Romfs
+Run queue
+SCHED DEADLINE
+SCO Group
+SCO Group, Inc. v. DaimlerChrysler Corp.
+SCO Group, Inc. v. International Business Machines Corp.
+SCO Group, Inc. v. Novell, Inc.
+SCOsource
+SCO–Linux disputes
+SCO–SGI code dispute of 2003
+SCST
+SELinux
+SIMPL
+SLOB
+SLUB (software)
+Seccomp
+Seqlock
+Smack (software)
+SocketCAN
+Splice (system call)
+StegFS
+Swsusp
+Sysfs
+System.map
+SystemTap
+Systemd
+Systemd-boot
+TUN/TAP
+TUX web server
+The Linux Programming Interface
+TinyLinux
+Tmpfs
+Tomoyo Linux
+Transcendent memory
+Tux (mascot)
+Tux3
+UClibc
+UNIX System Laboratories, Inc. v. Berkeley Software Design, Inc.
+Udev
+UnionFS
+United Linux
+Unraid
+User-mode Linux
+VDSO
+Veritas File System
+Video4Linux
+Vmlinux
+X32 ABI
+XFS
+Xiafs
+Zram
+Zswap
+ΜClinux
+## source: Wikipedia Category:Linux kernel features (article titles)
+AQuoSA
+Advanced Linux Sound Architecture
+Alsamixer
+Anticipatory scheduling
+Aplay
+AppArmor
+Bcache
+Binfmt misc
+Cgroups
+Chroot
+Completely fair queueing
+DTrace
+Debugfs
+Device mapper
+Direct Rendering Infrastructure
+Direct Rendering Manager
+Dm-cache
+Dm-crypt
+Dnotify
+Epoll
+Evdev
+Express Data Path
+Filesystem in Userspace
+Free and open-source graphics device driver
+Ftrace
+Futex
+IIO Framework
+Inotify
+Io uring
+Ipchains
+Iptables
+Journaling block device
+KGraft
+Kdump (Linux)
+Kernel marker
+Kernel page-table isolation
+Kernel same-page merging
+Kernel-based Virtual Machine
+KernelCare
+Kernfs (Linux)
+Kexec
+Kpatch
+Ksplice
+LXC
+Lguest
+Libipq
+Linux DM Multipath
+Linux PAM
+Linux kernel crypto API
+Linux namespaces
+Linux-VServer
+Logical Volume Manager (Linux)
+Loop device
+Magic SysRq key
+Memory Technology Device
+Mesa (computer graphics)
+NOVA (filesystem)
+Netfilter
+Netlink
+Network block device
+Network scheduler
+New API
+Nftables
+Nouveau (software)
+OProfile
+OS-level virtualization
+Open Sound System
+OverlayFS
+Perf (Linux)
+Procfs
+RSBAC
+Raw device
+SELinux
+SIMPL
+Seccomp
+Smack (software)
+Softvol
+Splice (system call)
+Swsusp
+Sysfs
+SystemTap
+TUX web server
+Tmpfs
+Tomoyo Linux
+Transcendent memory
+Udev
+VDSO
+Video4Linux
+Zram
+Zswap
+## source: Wikipedia Category:Linux kernel-related software (article titles)
+Devfsd
+EnhanceIO
+Flashcache
+Kmscon
+Lsmod
+Modprobe
+SCST
+Systemd
+Systemd-boot
+## source: kernel (head nouns: filesystem, subsystem, tracer, sanitizer)
+    73  register_filesystem
+    71  kernel subsystem
+    65  unregister_filesystem
+    50  sync_filesystem
+    33  mounted filesystem
+    32  into filesystem
+    32  network filesystem
+    31  root filesystem
+    27  read filesystem
+    25  underlying filesystem
+    24  linux filesystem
+    23  pci subsystem
+    20  mount filesystem
+    19  up filesystem
+    18  management subsystem
+    17  entire filesystem
+    17  ext4 filesystem
+    17  virtual filesystem
+    16  input subsystem
+    16  most filesystem
+    16  mounting filesystem
+    15  within filesystem
+    15  v5 filesystem
+    15  function tracer
+    15  media subsystem
+    14  proc filesystem
+    14  read-only filesystem
+    13  minix filesystem
+    13  allow filesystem
+    13  zoned filesystem
+    13  driver subsystem
+    12  within subsystem
+    12  nfnetlink_subsystem
+    12  used filesystem
+    12  different filesystem
+    12  regular filesystem
+    12  local filesystem
+    12  o subsystem
+    12  struct tracer
+    11  existing filesystem
+    11  unix filesystem
+    11  xfs filesystem
+    11  mark filesystem
+    11  reflink filesystem
+    11  remounting filesystem
+    11  current_tracer
+    10  unmount filesystem
+    10  nfs filesystem
+    10  memory subsystem
+    10  but filesystem
+    10  down filesystem
+    10  debugfs filesystem
+    10  static struct tracer
+    10  register_tracer
+    10  graph tracer
+    10  cgroup filesystem
+    10  networking subsystem
+    10  scsi subsystem
+    10  drm subsystem
+     9  put_filesystem
+     9  unmounting filesystem
+     9  through filesystem
+     9  normal filesystem
+     9  event subsystem
+     9  memory management subsystem
+     9  linux kernel subsystem
+     9  different subsystem
+     9  audio subsystem
+     8  CONFIG_FUNCTION_GRAPH_TRACER
+     8  audit subsystem
+     8  freeze filesystem
+     8  another kernel subsystem
+     8  generic filesystem
+     8  device filesystem
+     8  create filesystem
+     8  case filesystem
+     8  pseudo filesystem
+     8  access filesystem
+     8  allows filesystem
+     8  v4 filesystem
+     8  make filesystem
+     8  corrupt filesystem
+     8  at filesystem
+     8  cgroup subsystem
+     8  function graph tracer
+     8  usb subsystem
+     7  large filesystem
+     7  about filesystem
+     7  ext3 filesystem
+     7  modify filesystem
+     7  against filesystem
+     7  check filesystem
+     7  based filesystem
+     7  another filesystem
+     7  read-write filesystem
+     7  live filesystem
+     7  register filesystem
+     7  individual filesystem
+     7  fuse filesystem
+     7  like filesystem
+     7  where filesystem
+     7  lower filesystem
+     7  how filesystem
+     7  afs filesystem
+     7  leave filesystem
+     7  CONFIG_FUNCTION_TRACER
+     7  osnoise tracer
+     7  remount filesystem
+     7  acpi subsystem
+     7  drivers subsystem
+     7  display subsystem
+     7  creating filesystem
+     6  ext2 filesystem
+     6  core subsystem
+     6  quota subsystem
+     6  hid subsystem
+     6  irq subsystem
+     6  frozen filesystem
+     6  backing filesystem
+     6  type filesystem
+     6  full filesystem
+     6  main filesystem
+     6  scan filesystem
+     6  across filesystem
+     6  original filesystem
+     6  current filesystem
+     6  hfs filesystem
+     6  write filesystem
+     6  ffs filesystem
+     6  amiga ffs filesystem
+     6  current tracer
+     6  latency tracer
+     6  many subsystem
+     6  rapidio subsystem
+     6  linux subsystem
+     6  sysfs filesystem
+     6  particular subsystem
+     6  v4l2 subsystem
+     6  antenna subsystem
+     6  omap display subsystem
+     5  cpu subsystem
+     5  bpf subsystem
+     5  led subsystem
+     5  shutdown filesystem
+     5  low-level filesystem
+     5  sync filesystem
+     5  protect filesystem
+     5  corrupted filesystem
+     5  block filesystem
+     5  direct filesystem
+     5  than filesystem
+     5  inside filesystem
+     5  prevent filesystem
+     5  host filesystem
+     5  readonly filesystem
+     5  blocks filesystem
+     5  remote filesystem
+     5  set subsystem
+     5  userspace filesystem
+     5  real filesystem
+     5  mock filesystem
+     5  configfs_register_subsystem
+     5  configfs_subsystem
+     5  configfs_unregister_subsystem
+     5  configfs filesystem
+     5  ntfs filesystem
+     5  fat filesystem
+     5  coda filesystem
+     5  latency_tracer
+     5  timerlat tracer
+     5  about subsystem
+     5  into subsystem
+     5  address sanitizer
+     5  kernel address sanitizer
+     5  most subsystem
+     5  are subsystem
+     5  hwmon subsystem
+     5  thermal subsystem
+     5  clock subsystem
+     5  i2c subsystem
+     5  gpio subsystem
+     4  exported filesystem
+     4  netlabel subsystem
+     4  nfc subsystem
+     4  crypto subsystem
+     4  set filesystem
+     4  since filesystem
+     4  acpica subsystem
+     4  in-memory filesystem
+     4  vm subsystem
+     4  means filesystem
+     4  various filesystem
+     4  io subsystem
+     4  get_filesystem
+     4  internal filesystem
+     4  whether filesystem
+     4  tell filesystem
+     4  ask filesystem
+     4  cluster filesystem
+     4  overall filesystem
+     4  during filesystem
+     4  metadir filesystem
+     4  transaction subsystem
+     4  are filesystem
+     4  touch filesystem
+     4  repair filesystem
+     4  online filesystem
+     4  potentially lengthy filesystem
+     4  lengthy filesystem
+     4  size filesystem
+     4  actual filesystem
+     4  btrfs filesystem
+     4  both filesystem
+     4  device subsystem
+     4  superblock filesystem
+     4  block-based filesystem
+     4  stacked filesystem
+     4  target filesystem
+     4  server filesystem
+     4  budgeting subsystem
+     4  convert filesystem
+     4  between filesystem
+     4  iso9660 filesystem
+     4  xiafs filesystem
+     4  general filesystem
+     4  simple ram filesystem
+     4  ram filesystem
+     4  configfs subsystem
+     4  jffs2_clear_xattr_subsystem
+     4  resctrl filesystem
+     4  stack tracer
+     4  hwlat tracer
+     4  example subsystem
+     4  tee subsystem
+     4  unless filesystem
+     4  graphics subsystem
+     4  few subsystem
+     4  but subsystem
+     4  power subsystem
+     4  sound subsystem
+     4  larger subsystem
+     4  linux input subsystem
+     4  timer subsystem
+     4  network subsystem
+     4  channel subsystem
+     4  at subsystem
+     4  libnvdimm subsystem
+     4  ram-based filesystem
+     4  many filesystem
+     4  mounts filesystem
+     4  accessing filesystem
+     3  squashfs filesystem
+     3  romfs filesystem
+     3  init_subsystem
+     3  pernet subsystem
+     3  external subsystem
+     3  global filesystem
+     3  reserved filesystem
+     3  NFSD_CMD_UNLOCK_FILESYSTEM
+     3  target subsystem
+     3  workqueue subsystem
+     3  test filesystem
+     3  memory filesystem
+     3  once filesystem
+     3  driver filesystem
+     3  KernelAddressSanitizer
+     3  asks filesystem
+     3  overlay filesystem
+     3  function filesystem
+     3  helper filesystem
+     3  simple filesystem
+     3  open filesystem
+     3  wrong filesystem
+     3  small filesystem
+     3  format filesystem
+     3  d filesystem
+     3  out filesystem
+     3  old filesystem
+     3  enabled filesystem
+     3  ensure filesystem
+     3  pre-metadir filesystem
+     3  risk filesystem
+     3  valid filesystem
+     3  cause filesystem
+     3  inodes filesystem
+     3  cached filesystem
+     3  msdos filesystem
+     3  devpts filesystem
+     3  space filesystem
+     3  outside filesystem
+     3  identify filesystem
+     3  data filesystem
+     3  drivers filesystem
+     3  f2fs filesystem
+     3  tracefs filesystem
+     3  extended filesystem
+     3  resize filesystem
+     3  on-disk filesystem
+     3  records filesystem
+     3  running filesystem
+     3  inconsistent filesystem
+     3  SMB2_O_INFO_FILESYSTEM
+     3  cifs filesystem
+     3  nativeFileSystem
+     3  udf filesystem
+     3  corrupting filesystem
+     3  ecryptfs filesystem
+     3  vfat filesystem
+     3  jffs2_build_xattr_subsystem
+     3  ocfs2 filesystem
+     3  kernel concurrency sanitizer
+     3  concurrency sanitizer
+     3  d_tracer
+     3  register_stat_tracer
+     3  wakeup tracer
+     3  irqsoff tracer
+     3  trace event subsystem
+     3  CONFIG_PREEMPT_TRACER
+     3  CONFIG_IRQSOFF_TRACER
+     3  event tracer
+     3  set tracer
+     3  freezer subsystem
+     3  list subsystem
+     3  supported filesystem
+     3  pstore filesystem
+     3  regulator subsystem
+     3  bus subsystem
+     3  nvme subsystem
+     3  pcmcia subsystem
+     3  various subsystem
+     3  certain filesystem
+     3  time management subsystem
+     3  ide subsystem
+     3  edac subsystem
+     3  controller subsystem
+     3  control subsystem
+     3  about media subsystem
+     3  linux media subsystem
+     3  optional filesystem
+     3  across subsystem
+     3  hte subsystem
+     3  cxl subsystem
+     3  entire subsystem
+     3  dvb subsystem
+     3  various kernel subsystem
+     3  writable filesystem
+     3  kernel filesystem
+     3  fwctl subsystem
+     3  types filesystem
+     3  traditional unix filesystem
+     3  vfs filesystem
+     2  cramfs filesystem
+     2  secondary subsystem
+     2  configure subsystem
+     2  net subsystem
+     2  invalid subsystem
+     2  security subsystem
+     2  populate filesystem
+     2  wireless subsystem
+     2  rfkill subsystem
+     2  bluetooth subsystem
+     2  l2tp subsystem
+     2  virtio filesystem
+     2  iommufd subsystem
+     2  isofs filesystem
+     2  FAN_MARK_FILESYSTEM
+     2  ms-dos filesystem
+     2  ima subsystem
+     2  handles filesystem
+     2  nvm subsystem
+     2  originating subsystem
+     2  via filesystem
+     2  swap subsystem
+     2  under filesystem
+     2  dirty filesystem
+     2  unlocks filesystem
+     2  namespace filesystem
+     2  thus filesystem
+     2  copy filesystem
+     2  pass into filesystem
+     2  mapping filesystem
+     2  protect against filesystem
+     2  block device filesystem
+     2  map filesystem
+     2  configured filesystem
+     2  stackable filesystem
+     2  major filesystem
+     2  fail filesystem
+     2  block based filesystem
+     2  library filesystem
+     2  posix-like filesystem
+     2  in-kernel filesystem
+     2  duplicate filesystem
+     2  add filesystem
+     2  dio_skip_holes filesystem
+     2  override filesystem
+     2  sharing filesystem
+     2  parse filesystem
+     2  used subsystem
+     2  change filesystem
+     2  rtgroups filesystem
+     2  ro filesystem
+     2  walk filesystem
+     2  were filesystem
+     2  non-crc filesystem
+     2  force filesystem
+     2  counter filesystem
+     2  export filesystem
+     2  point filesystem
+     2  keeping filesystem
+     2  enable filesystem
+     2  update filesystem
+     2  non-reflink filesystem
+     2  thaw filesystem
+     2  around filesystem
+     2  though filesystem
+     2  count filesystem
+     2  keeps filesystem
+     2  time filesystem
+     2  nfsd filesystem
+     2  stacking filesystem
+     2  non zoned filesystem
+     2  devices filesystem
+     2  mismatch filesystem
+     2  method filesystem
+     2  efficiency filesystem
+     2  additional filesystem
+     2  probe filesystem
+     2  adfs filesystem
+     2  match filesystem
+     2  non-block-based filesystem
+     2  encrypt filesystem
+     2  z_erofs_exit_subsystem
+     2  z_erofs_init_subsystem
+     2  plain filesystem
+     2  compressed read-only filesystem
+     2  journaled filesystem
+     2  qnx6 filesystem
+     2  casefold-capable filesystem
+     2  transactional filesystem
+     2  dbg_check_filesystem
+     2  detect filesystem
+     2  guarantees filesystem
+     2  due filesystem
+     2  ufs filesystem
+     2  gives filesystem
+     2  control filesystem
+     2  mode filesystem
+     2  exfat filesystem
+     2  second extended filesystem
+     2  windows subsystem
+     2  ntfs-based filesystem
+     2  gfs2 filesystem
+     2  aborting filesystem
+     2  sb filesystem
+     2  resized filesystem
+     2  destroy filesystem
+     2  extend filesystem
+     2  next filesystem
+     2  leaving filesystem
+     2  bit filesystem
+     2  multi-group mock filesystem
+     2  caches filesystem
+     2  expect filesystem
+     2  amiga filesystem
+     2  unknown filesystem
+     2  remove filesystem
+     2  nilfs filesystem
+     2  unsupported filesystem
+     2  upper filesystem
+     2  variable filesystem
+     2  efi variable filesystem
+     2  internet filesystem
+     2  common internet filesystem
+     2  affs filesystem
+     2  pin filesystem
+     2  to_configfs_subsystem
+     2  mounted ntfs filesystem
+     2  empty filesystem
+     2  fat-based filesystem
+     2  valid fat filesystem
+     2  jffs2_init_xattr_subsystem
+     2  updated filesystem
+     2  v1 filesystem
+     2  how virtual filesystem
+     2  posix-compliant read-write filesystem
+     2  initialise filesystem
+     2  unregister filesystem
+     2  hfs+ filesystem
+     2  notify tracer
+     2  accounting subsystem
+     2  event_trace_add_tracer
+     2  tracing_set_tracer
+     2  CONFIG_STACK_TRACER
+     2  based function tracer
+     2  next tracer
+     2  event_trace_del_tracer
+     2  ftrace subsystem
+     2  event_subsystem
+     2  nop tracer
+     2  CONFIG_BRANCH_TRACER
+     2  wakeup_rt tracer
+     2  into tracer
+     2  block tracer
+     2  since tracer
+     2  allow subsystem
+     2  timers tracer
+     2  cpuset cgroup filesystem
+     2  target cgroup subsystem
+     2  what subsystem
+     2  name subsystem
+     2  cpuset subsystem
+     2  where subsystem
+     2  individual subsystem
+     2  identify subsystem
+     2  available subsystem
+     2  tell subsystem
+     2  console subsystem
+     2  o filesystem
+     2  in-tree filesystem
+     2  lists subsystem
+     2  journal filesystem
+     2  binderfs filesystem
+     2  index subsystem
+     2  cgroup2 filesystem
+     2  contains filesystem
+     2  client subsystem
+     2  generic subsystem
+     2  dependent subsystem
+     2  area subsystem
+     2  port subsystem
+     2  function_graph tracer
+     2  disable tracer
+     2  another tracer
+     2  change subsystem
+     2  layer filesystem
+     2  sysfs virtual filesystem
+     2  sys filesystem
+     2  hugetlbfs filesystem
+     2  migration subsystem
+     2  raid subsystem
+     2  nfs root filesystem
+     2  special filesystem
+     2  nvmem subsystem
+     2  perf_events subsystem
+     2  how subsystem
+     2  cache filesystem
+     2  kernel tracer
+     2  find subsystem
+     2  hardware subsystem
+     2  power management subsystem
+     2  scaling subsystem
+     2  efivarfs filesystem
+     2  put filesystem
+     2  cryptographic subsystem
+     2  sysfs subsystem
+     2  registered subsystem
+     2  shared filesystem
+     2  advanced network filesystem
+     2  show filesystem
+     2  hugetlb subsystem
+     2  camera subsystem
+     2  wmi subsystem
+     2  events subsystem
+     2  brand subsystem
+     2  between subsystem
+     2  look across subsystem
+     2  linux scsi subsystem
+     2  spi subsystem
+     2  provided subsystem
+     2  linux nfc subsystem
+     2  dsa subsystem
+     2  following subsystem
+     2  logging subsystem
+     2  ethernet subsystem
+     2  switchid subsystem
+     2  grep switchid subsystem
+     2  placement filesystem
+     2  mtd subsystem
+     2  pin control subsystem
+     2  standard kernel subsystem
+     2  smbus subsystem
+     2  respective subsystem
+     2  ramfs filesystem
+     2  linux acpi subsystem
+     2  remote-proc subsystem
+     2  soundwire subsystem
+     2  kernel rapidio subsystem
+     2  linux rapidio subsystem
+     2  dax subsystem
+     2  modalias subsystem
+     2  existing kernel subsystem
+     2  phy subsystem
+     2  debug subsystem
+     2  well filesystem
+     2  linux usb subsystem
+     2  mac80211 subsystem
+     2  fpga subsystem
+     2  assume filesystem
+     2  usually filesystem
+     2  iio subsystem
+     2  many kernel subsystem
+     2  w1 subsystem
+     2  standard filesystem
+     2  linux pci subsystem
+     2  host subsystem
+     2  spi core subsystem
+     2  rcu subsystem
+     2  called channel subsystem
+     2  on-flash filesystem
+     2  queue management subsystem
+     2  virtual memory subsystem
+     2  damon subsystem
+     2  bpf filesystem
+     2  allows subsystem
+     2  interrupt subsystem
+     2  satellite antenna subsystem
+     2  undefined behavior sanitizer
+     2  UndefinedBehaviorSanitizer
+     2  behavior sanitizer
+     2  kernel thread sanitizer
+     2  thread sanitizer
+     2  _MemorySanitizer
+     2  MemorySanitizer
+     2  test subsystem
+     2  tmpfs filesystem
+     2  peci subsystem
+     2  via driver subsystem
+     2  il filesystem
+     2  however filesystem
+     2  linux virtual filesystem
+     2  slow filesystem
+     2  generate filesystem
+     2  provide filesystem
+     2  files filesystem
+     2  causes filesystem
+     2  also filesystem
+     2  are also filesystem
+     2  contain filesystem
+     2  native filesystem
+     2  above filesystem
+     2  support filesystem
+     2  hfsplus filesystem
+     2  name filesystem
+     2  modern filesystem
+     2  shrinking filesystem
+     2  represents filesystem
+     2  exporting filesystem
+     2  scratch filesystem
+     2  created filesystem
+     2  available filesystem
+     2  scanning filesystem
+     2  enables filesystem
+     2  walking filesystem
+     2  default filesystem
+     2  provide subsystem
+     2  affected subsystem
+## source: src/linux (head nouns: filesystem, subsystem, tracer, sanitizer)

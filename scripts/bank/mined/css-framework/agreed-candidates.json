@@ -1,0 +1,100 @@
+{
+ "css-framework": [
+  {
+   "name": "Bootstrap",
+   "aliases": [
+    "Twitter Bootstrap"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Tailwind CSS",
+   "aliases": [
+    "Tailwind"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bulma",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Foundation",
+   "aliases": [
+    "Zurb Foundation"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Blueprint CSS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Basscss",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Halfmoon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Primer CSS",
+   "aliases": [
+    "Primer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Carbon",
+   "aliases": [
+    "Carbon Design System"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bootcards",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bootflat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amaze UI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FrozenUI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "960 Grid System",
+   "aliases": [
+    "960gs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "1140",
+   "aliases": [
+    "1140 CSS Grid"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yet Another Multicolumn Layout",
+   "aliases": [
+    "YAML"
+   ],
+   "judge": "race"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+--- gemini via claude:claude-haiku-5-5 call, 32s, exit 0, prompt 7419 chars, stdout 268 chars
+[21:02:32] 10
+
+Not validated: I have no shell tool in this session, so I couldn't run the `python3 -I -c "import json;json.load(...)"` check. Both files are written and I checked their contents by reading them back. Please run the check before the pipeline uses them.
+
+
+--- haiku call, 37s, exit 0, prompt 11086 chars, stdout 3859 chars
+ature model"}, {"name": "PRAM", "aliases": ["PRAM consistency", "Pipelined RAM consistency"], "judge": "leak", "evidence": "PRAM consistency (Wikipedia title)", "why": "Classical literature model"}, {"name": "Causal consistency", "aliases": ["causal memory"], "judge": "leak", "evidence": "Causal consistency (Wikipedia title)", "why": "Classical literature model"}, {"name": "DRF-0", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "Data-race-free model from literature"}, {"name": "Weak ordering", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "Dubois classical model"}, {"name": "Slow memory", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "Hutto and Ahamad literature model"}, {"name": "RCpc", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "Release consistency variant, deep internals"}, {"name": "Entry consistency", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "Midway DSM model"}, {"name": "Scope consistency", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "TreadMarks DSM model"}, {"name": "Lazy release consistency", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "DSM model from literature"}], "womm_candidates": ["Processor consistency", "Slow memory", "PRAM"], "bitflip_candidates": ["Entry consistency", "Scope consistency", "Lazy release consistency"]}, "aliases": {}}
+
+

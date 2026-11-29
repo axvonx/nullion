@@ -1,0 +1,153 @@
+{
+ "cryptographic-hardness-assumption": [
+  {
+   "name": "Diffie-Hellman problem",
+   "aliases": [
+    "CDH",
+    "Computational Diffie-Hellman assumption"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: Diffie–Hellman problem",
+   "why": "CDH, the classic discrete-log assumption"
+  },
+  {
+   "name": "Discrete logarithm",
+   "aliases": [
+    "discrete logarithm assumption"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: Discrete logarithm",
+   "why": "foundational hardness assumption, widely known"
+  },
+  {
+   "name": "RSA problem",
+   "aliases": [
+    "RSA assumption"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: RSA problem",
+   "why": "core factoring-family problem"
+  },
+  {
+   "name": "Integer factorization",
+   "aliases": [
+    "factoring"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: Integer factorization",
+   "why": "basis of RSA-era security"
+  },
+  {
+   "name": "Decisional Diffie-Hellman",
+   "aliases": [
+    "DDH",
+    "Decisional Diffie–Hellman assumption"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia: Decisional Diffie–Hellman assumption",
+   "why": "standard decisional discrete-log assumption"
+  },
+  {
+   "name": "Short integer solution problem",
+   "aliases": [
+    "SIS",
+    "Short integer solution"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia: Short integer solution problem",
+   "why": "named lattice assumption, known to specialists"
+  },
+  {
+   "name": "Ring-LWE",
+   "aliases": [
+    "Ring learning with errors",
+    "RLWE"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: Ring learning with errors",
+   "why": "structured LWE variant, domain-known"
+  },
+  {
+   "name": "Decision Linear assumption",
+   "aliases": [
+    "DLIN",
+    "decisional linear"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: Decision Linear assumption",
+   "why": "pairing-era decisional assumption, specialist-known"
+  },
+  {
+   "name": "Strong RSA assumption",
+   "aliases": [
+    "Strong RSA"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: Strong RSA assumption",
+   "why": "RSA variant used in signature proofs"
+  },
+  {
+   "name": "Quadratic residuosity problem",
+   "aliases": [
+    "quadratic residuosity"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: Quadratic residuosity problem",
+   "why": "classic factoring-family problem, Goldwasser-Micali"
+  },
+  {
+   "name": "Decisional composite residuosity assumption",
+   "aliases": [
+    "DCR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Decisional composite residuosity assumption",
+   "why": "Paillier-underlying assumption, deep internals"
+  },
+  {
+   "name": "Higher residuosity problem",
+   "aliases": [
+    "higher residuosity"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Higher residuosity problem",
+   "why": "generalised residuosity, rarely named"
+  },
+  {
+   "name": "Phi-hiding assumption",
+   "aliases": [
+    "phi-hiding"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Phi-hiding assumption",
+   "why": "obscure RSA-modulus-order assumption"
+  },
+  {
+   "name": "Sub-group hiding",
+   "aliases": [
+    "subgroup decision assumption",
+    "subgroup hiding assumption"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Sub-group hiding",
+   "why": "composite-order pairing assumption, deep"
+  },
+  {
+   "name": "XDH assumption",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: XDH assumption",
+   "why": "pairing-group assumption, specialist-known"
+  }
+ ],
+ "womm_candidates": [
+  "Strong RSA assumption",
+  "Quadratic residuosity problem",
+  "XDH assumption"
+ ],
+ "bitflip_candidates": [
+  "Higher residuosity problem",
+  "Phi-hiding assumption",
+  "Sub-group hiding"
+ ]
+}

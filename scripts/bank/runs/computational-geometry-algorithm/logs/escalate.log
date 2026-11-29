@@ -1,0 +1,28 @@
+--- gemini via claude:claude-haiku-5-5 call, 49s, exit 0, prompt 5023 chars, stdout 1579 chars
+lidation from filter.md: this session has no shell tool. I read `resolved-candidates.json` back and the syntax looks valid, but it is unchecked. Also, I made a stray call to a Claude Docs tool that you did not ask for. It was denied and nothing was created.
+
+**Counts:** 12 kept, 2 dropped. Of the 12, 10 are high confidence and 2 are `"confidence": "low"` for the Inbox.
+
+**Kept, high confidence (10):**
+- Slab method (leak)
+- Marching triangles (heisenbug)
+- Farthest-first traversal (heisenbug)
+- Delaunay tessellation field estimator, alias DTFE (heisenbug)
+- Prune and search (heisenbug)
+- Even–odd rule (npe), a crossing-count point-in-polygon test
+- Nonzero-rule (leak), a winding-count point-in-polygon test
+- Fan triangulation (npe)
+- Geometric hashing (heisenbug)
+- Progressive-iterative approximation method (heisenbug)
+
+**Kept, low confidence, to the Inbox (2):**
+- Cone algorithm (heisenbug): the batch gives only the title, so I could not check what it computes.
+- Paden–Kahan subproblems (heisenbug): a set of sub-procedures rather than one method.
+
+**Dropped (2):**
+- Velocity obstacle: it names a region, not a method. The scope says objects named alone don't count.
+- Teknomo–Fernandez algorithm: a skeletonisation method for binary images, which is raster work and out of scope.
+
+**Other:** `resolved-aliases.json` is `{}`, since none of these names overlap an existing bank answer. The category is a fresh draft, so the womm and bitflip candidate lists are not part of this step.
+
+

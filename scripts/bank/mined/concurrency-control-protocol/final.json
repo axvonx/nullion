@@ -1,0 +1,101 @@
+{
+ "concurrency-control-protocol": [
+  {
+   "name": "two-phase locking",
+   "aliases": [
+    "2PL"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "optimistic concurrency control",
+   "aliases": [
+    "OCC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "multiversion concurrency control",
+   "aliases": [
+    "MVCC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "snapshot isolation",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "timestamp ordering",
+   "aliases": [
+    "timestamp-based concurrency control"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Thomas write rule",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "predicate locking",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "multiple granularity locking",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "commitment ordering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "serializable snapshot isolation",
+   "aliases": [
+    "SSI"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Silo",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Calvin",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "TicToc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "locks with ordered sharing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "ERMIA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "concurrency-control-protocol": [
+   "transaction",
+   "concurrency control"
+  ]
+ }
+}

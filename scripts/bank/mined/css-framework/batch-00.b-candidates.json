@@ -1,0 +1,179 @@
+{
+ "css-framework": [
+  {
+   "name": "Bootstrap",
+   "aliases": [
+    "Twitter Bootstrap"
+   ],
+   "judge": "off-by-one",
+   "evidence": "bootstrap; Bootstrap (front-end framework)",
+   "why": "famous component kit"
+  },
+  {
+   "name": "Tailwind CSS",
+   "aliases": [
+    "Tailwind"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Tailwind CSS (Wikipedia CSS frameworks)",
+   "why": "famous utility-first framework"
+  },
+  {
+   "name": "Bulma",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "bulma",
+   "why": "well-known flexbox component kit"
+  },
+  {
+   "name": "Foundation",
+   "aliases": [
+    "Zurb Foundation"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Foundation (framework)",
+   "why": "major responsive kit"
+  },
+  {
+   "name": "Primer CSS",
+   "aliases": [
+    "Primer"
+   ],
+   "judge": "leak",
+   "evidence": "Primer",
+   "why": "GitHub design-system CSS"
+  },
+  {
+   "name": "Amaze UI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "amazeui",
+   "why": "named component kit, specialist-known"
+  },
+  {
+   "name": "Halfmoon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Halfmoon",
+   "why": "small named kit"
+  },
+  {
+   "name": "Basscss",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "basscss",
+   "why": "named utility-class set"
+  },
+  {
+   "name": "Repaintless.css",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repaintless.css",
+   "why": "named animation stylesheet kit"
+  },
+  {
+   "name": "Backpack.css",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "backpack.css",
+   "why": "named small stylesheet kit"
+  },
+  {
+   "name": "Bootflat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bootflat",
+   "why": "named flat-UI Bootstrap-based kit"
+  },
+  {
+   "name": "Bootcards",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bootcards",
+   "why": "named mobile card framework"
+  },
+  {
+   "name": "Absurd",
+   "aliases": [
+    "Absurd Framework"
+   ],
+   "judge": "heisenbug",
+   "evidence": "absurd",
+   "why": "named CSS framework, deep cut"
+  },
+  {
+   "name": "Blueprint CSS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Blueprint (CSS framework)",
+   "why": "historical grid framework"
+  },
+  {
+   "name": "Carbon",
+   "aliases": [
+    "Carbon Design System"
+   ],
+   "judge": "race",
+   "evidence": "carbon-components",
+   "why": "IBM design-system stylesheets"
+  },
+  {
+   "name": "cascade-framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cascade-framework",
+   "why": "named framework, deep internals"
+  },
+  {
+   "name": "YAML",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "YAML (framework)",
+   "why": "multicolumn grid framework"
+  },
+  {
+   "name": "960 Grid System",
+   "aliases": [
+    "960gs"
+   ],
+   "judge": "race",
+   "evidence": "960gs",
+   "why": "historical grid system"
+  },
+  {
+   "name": "1140 CSS Grid",
+   "aliases": [
+    "1140"
+   ],
+   "judge": "heisenbug",
+   "evidence": "1140",
+   "why": "named small grid framework"
+  },
+  {
+   "name": "FrozenUI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FrozenUI",
+   "why": "named mobile UI toolkit"
+  },
+  {
+   "name": "Phonon",
+   "aliases": [
+    "PhononJs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PhononJs",
+   "why": "named mobile UI toolkit"
+  }
+ ],
+ "womm_candidates": [
+  "Basscss",
+  "Repaintless.css",
+  "Halfmoon"
+ ],
+ "bitflip_candidates": [
+  "Backpack.css",
+  "Bootcards",
+  "Phonon"
+ ]
+}

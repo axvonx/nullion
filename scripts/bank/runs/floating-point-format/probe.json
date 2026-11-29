@@ -1,0 +1,603 @@
+[
+ {
+  "name": "binary16",
+  "aliases": [
+   "half",
+   "half precision",
+   "half-precision",
+   "FP16",
+   "IEEE half"
+  ],
+  "sub_kind": "IEEE 754 binary formats",
+  "depth": "common"
+ },
+ {
+  "name": "binary32",
+  "aliases": [
+   "single",
+   "single precision",
+   "single-precision",
+   "FP32",
+   "IEEE single"
+  ],
+  "sub_kind": "IEEE 754 binary formats",
+  "depth": "common"
+ },
+ {
+  "name": "binary64",
+  "aliases": [
+   "double",
+   "double precision",
+   "double-precision",
+   "FP64",
+   "IEEE double"
+  ],
+  "sub_kind": "IEEE 754 binary formats",
+  "depth": "common"
+ },
+ {
+  "name": "binary128",
+  "aliases": [
+   "quad",
+   "quadruple precision",
+   "quad precision",
+   "FP128",
+   "IEEE quad"
+  ],
+  "sub_kind": "IEEE 754 binary formats",
+  "depth": "common"
+ },
+ {
+  "name": "bfloat16",
+  "aliases": [
+   "BF16",
+   "bf16",
+   "brain float",
+   "brain floating point"
+  ],
+  "sub_kind": "Reduced-precision ML formats",
+  "depth": "common"
+ },
+ {
+  "name": "x87 extended",
+  "aliases": [
+   "binary80",
+   "80-bit extended",
+   "80-bit double extended",
+   "x87 80-bit"
+  ],
+  "sub_kind": "IEEE 754 binary formats",
+  "depth": "common"
+ },
+ {
+  "name": "decimal32",
+  "aliases": [
+   "IEEE decimal32",
+   "decimal 32-bit"
+  ],
+  "sub_kind": "IEEE 754 decimal formats",
+  "depth": "common"
+ },
+ {
+  "name": "decimal64",
+  "aliases": [
+   "IEEE decimal64",
+   "decimal 64-bit"
+  ],
+  "sub_kind": "IEEE 754 decimal formats",
+  "depth": "common"
+ },
+ {
+  "name": "decimal128",
+  "aliases": [
+   "IEEE decimal128",
+   "decimal 128-bit"
+  ],
+  "sub_kind": "IEEE 754 decimal formats",
+  "depth": "common"
+ },
+ {
+  "name": "TensorFloat-32",
+  "aliases": [
+   "TF32",
+   "tf32"
+  ],
+  "sub_kind": "Reduced-precision ML formats",
+  "depth": "common"
+ },
+ {
+  "name": "FP8 E4M3",
+  "aliases": [
+   "E4M3",
+   "FP8-E4M3",
+   "FP8 e4m3"
+  ],
+  "sub_kind": "Reduced-precision ML formats",
+  "depth": "common"
+ },
+ {
+  "name": "FP8 E5M2",
+  "aliases": [
+   "E5M2",
+   "FP8-E5M2",
+   "FP8 e5m2"
+  ],
+  "sub_kind": "Reduced-precision ML formats",
+  "depth": "common"
+ },
+ {
+  "name": "posit",
+  "aliases": [
+   "posit number",
+   "posit format",
+   "unum posit",
+   "Posit"
+  ],
+  "sub_kind": "Posit and unum formats",
+  "depth": "common"
+ },
+ {
+  "name": "IBM hexadecimal floating point",
+  "aliases": [
+   "IBM HFP",
+   "HFP",
+   "hex float",
+   "System/360 floating point",
+   "hexadecimal floating point"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "common"
+ },
+ {
+  "name": "Cray floating point",
+  "aliases": [
+   "Cray-1 floating point",
+   "Cray float"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "common"
+ },
+ {
+  "name": "MXFP4",
+  "aliases": [
+   "MX FP4",
+   "OCP MXFP4",
+   "MXFP4 E2M1"
+  ],
+  "sub_kind": "Reduced-precision ML formats",
+  "depth": "mid"
+ },
+ {
+  "name": "MXFP6",
+  "aliases": [
+   "MX FP6",
+   "OCP MXFP6",
+   "MXFP6 E2M3",
+   "MXFP6 E3M2"
+  ],
+  "sub_kind": "Reduced-precision ML formats",
+  "depth": "mid"
+ },
+ {
+  "name": "MXFP8",
+  "aliases": [
+   "MX FP8",
+   "OCP MXFP8"
+  ],
+  "sub_kind": "Reduced-precision ML formats",
+  "depth": "mid"
+ },
+ {
+  "name": "Type III unum",
+  "aliases": [
+   "unum III",
+   "unum type 3",
+   "Gustafson unum",
+   "unums"
+  ],
+  "sub_kind": "Posit and unum formats",
+  "depth": "mid"
+ },
+ {
+  "name": "posit32",
+  "aliases": [
+   "posit32 es2",
+   "Gustafson posit32",
+   "32-bit posit"
+  ],
+  "sub_kind": "Posit and unum formats",
+  "depth": "mid"
+ },
+ {
+  "name": "posit16",
+  "aliases": [
+   "posit16 es1",
+   "Gustafson posit16",
+   "16-bit posit"
+  ],
+  "sub_kind": "Posit and unum formats",
+  "depth": "mid"
+ },
+ {
+  "name": "R11G11B10F",
+  "aliases": [
+   "R11G11B10_FLOAT",
+   "R11G11B10 float",
+   "packed float 11-11-10"
+  ],
+  "sub_kind": "Non-IEEE graphics and DSP formats",
+  "depth": "mid"
+ },
+ {
+  "name": "Radiance RGBE",
+  "aliases": [
+   "RGBE",
+   "Radiance HDR RGBE",
+   "RGBE shared exponent"
+  ],
+  "sub_kind": "Non-IEEE graphics and DSP formats",
+  "depth": "mid"
+ },
+ {
+  "name": "NVIDIA fp16 (CUDA headers)",
+  "aliases": [
+   "CUDA half",
+   "NVIDIA half",
+   "CUDA fp16"
+  ],
+  "sub_kind": "Non-IEEE graphics and DSP formats",
+  "depth": "mid"
+ },
+ {
+  "name": "ARM alternative half-precision",
+  "aliases": [
+   "ARM alt half",
+   "Arm alternative fp16",
+   "ARM alt fp16"
+  ],
+  "sub_kind": "Non-IEEE graphics and DSP formats",
+  "depth": "mid"
+ },
+ {
+  "name": "double-double",
+  "aliases": [
+   "double double",
+   "DD",
+   "double-double arithmetic"
+  ],
+  "sub_kind": "Extended and niche formats",
+  "depth": "mid"
+ },
+ {
+  "name": "IBM Decimal Floating Point",
+  "aliases": [
+   "IBM DFP",
+   "DFP",
+   "decimal floating point IBM"
+  ],
+  "sub_kind": "Decimal and scaled formats in libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Python decimal context",
+  "aliases": [
+   "Python decimal",
+   "decimal module",
+   "decimal.Decimal precision"
+  ],
+  "sub_kind": "Decimal and scaled formats in libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Java BigDecimal",
+  "aliases": [
+   "BigDecimal",
+   "java.math.BigDecimal"
+  ],
+  "sub_kind": "Decimal and scaled formats in libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Intel 8087 80-bit extended",
+  "aliases": [
+   "8087 extended",
+   "Intel 8087 extended",
+   "8087 80-bit"
+  ],
+  "sub_kind": "Extended and niche formats",
+  "depth": "mid"
+ },
+ {
+  "name": "Microsoft Binary Format",
+  "aliases": [
+   "MBF",
+   "Microsoft Binary Floating-Point",
+   "MBF single"
+  ],
+  "sub_kind": "Extended and niche formats",
+  "depth": "mid"
+ },
+ {
+  "name": "PDP-11 floating point",
+  "aliases": [
+   "PDP-11 float",
+   "DEC PDP-11 floating point"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "mid"
+ },
+ {
+  "name": "UNIVAC 1100 floating point",
+  "aliases": [
+   "UNIVAC 1100 float",
+   "Univac 1100 format"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "mid"
+ },
+ {
+  "name": "DLFloat16",
+  "aliases": [
+   "DLFloat",
+   "IBM DLFloat16",
+   "deep learning float 16"
+  ],
+  "sub_kind": "Reduced-precision ML formats",
+  "depth": "mid"
+ },
+ {
+  "name": "Motorola 68881 extended precision",
+  "aliases": [
+   "68881 extended",
+   "MC68881 extended",
+   "Motorola 80-bit extended"
+  ],
+  "sub_kind": "Extended and niche formats",
+  "depth": "mid"
+ },
+ {
+  "name": "VAX F_floating",
+  "aliases": [
+   "F_floating",
+   "VAX F float",
+   "VAX single"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "deep"
+ },
+ {
+  "name": "VAX G_floating",
+  "aliases": [
+   "G_floating",
+   "VAX G float",
+   "VAX double G"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "deep"
+ },
+ {
+  "name": "VAX D_floating",
+  "aliases": [
+   "D_floating",
+   "VAX D float",
+   "VAX double D"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "deep"
+ },
+ {
+  "name": "VAX H_floating",
+  "aliases": [
+   "H_floating",
+   "VAX H float",
+   "VAX quad H"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Burroughs B5000 format",
+  "aliases": [
+   "B5000 floating point",
+   "Burroughs B5000 float"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Zilog Z80 BCD-float",
+  "aliases": [
+   "Z80 BCD float",
+   "Zilog BCD float",
+   "Z80 BCD floating point"
+  ],
+  "sub_kind": "Extended and niche formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Unum type I",
+  "aliases": [
+   "unum I",
+   "unum type 1",
+   "Gustafson unum type I"
+  ],
+  "sub_kind": "Posit and unum formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Unum type II",
+  "aliases": [
+   "unum II",
+   "unum type 2",
+   "Gustafson unum type II"
+  ],
+  "sub_kind": "Posit and unum formats",
+  "depth": "deep"
+ },
+ {
+  "name": "posit8",
+  "aliases": [
+   "posit8 es0",
+   "8-bit posit",
+   "Gustafson posit8"
+  ],
+  "sub_kind": "Posit and unum formats",
+  "depth": "deep"
+ },
+ {
+  "name": "posit64",
+  "aliases": [
+   "posit64 es3",
+   "64-bit posit",
+   "Gustafson posit64"
+  ],
+  "sub_kind": "Posit and unum formats",
+  "depth": "deep"
+ },
+ {
+  "name": "NVFP4",
+  "aliases": [
+   "NVIDIA FP4",
+   "NV FP4",
+   "FP4 E2M1 NVIDIA"
+  ],
+  "sub_kind": "Reduced-precision ML formats",
+  "depth": "deep"
+ },
+ {
+  "name": "PowerPC double-double",
+  "aliases": [
+   "IBM long double PowerPC",
+   "PowerPC long double",
+   "IBM extended double"
+  ],
+  "sub_kind": "Extended and niche formats",
+  "depth": "deep"
+ },
+ {
+  "name": "IBM HFP extended",
+  "aliases": [
+   "IBM extended hex float",
+   "HFP extended",
+   "128-bit IBM hex float"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Turbo Pascal Real48",
+  "aliases": [
+   "Real48",
+   "Borland Real48",
+   "6-byte real"
+  ],
+  "sub_kind": "Extended and niche formats",
+  "depth": "deep"
+ },
+ {
+  "name": "fp24 (ATI R300)",
+  "aliases": [
+   "fp24",
+   "ATI fp24",
+   "R300 fp24"
+  ],
+  "sub_kind": "Non-IEEE graphics and DSP formats",
+  "depth": "deep"
+ },
+ {
+  "name": "binary256",
+  "aliases": [
+   "octuple precision",
+   "octuple",
+   "IEEE binary256"
+  ],
+  "sub_kind": "IEEE 754 binary formats",
+  "depth": "deep"
+ },
+ {
+  "name": "double-single",
+  "aliases": [
+   "double single",
+   "float-float",
+   "ds float"
+  ],
+  "sub_kind": "Extended and niche formats",
+  "depth": "deep"
+ },
+ {
+  "name": "MIL-STD-1750A floating point",
+  "aliases": [
+   "MIL-STD-1750A",
+   "1750A float",
+   "MIL-1750A format"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "deep"
+ },
+ {
+  "name": "quad-double",
+  "aliases": [
+   "quad double",
+   "QD",
+   "quad-double arithmetic"
+  ],
+  "sub_kind": "Extended and niche formats",
+  "depth": "deep"
+ },
+ {
+  "name": "CDC 6600 60-bit floating point",
+  "aliases": [
+   "CDC 6600 float",
+   "CDC 60-bit float",
+   "Control Data 60-bit float"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple SANE extended",
+  "aliases": [
+   "SANE extended",
+   "Apple 80-bit extended",
+   "SANE 80-bit"
+  ],
+  "sub_kind": "Extended and niche formats",
+  "depth": "deep"
+ },
+ {
+  "name": "PDP-10 floating point",
+  "aliases": [
+   "PDP-10 float",
+   "DEC PDP-10 format"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "deep"
+ },
+ {
+  "name": "IBM 7094 floating point",
+  "aliases": [
+   "7094 floating point",
+   "IBM 7094 float"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "deep"
+ },
+ {
+  "name": "UNIVAC 1108 floating point",
+  "aliases": [
+   "UNIVAC 1108 float",
+   "Univac 1108 format"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Burroughs B6700 floating point",
+  "aliases": [
+   "B6700 float",
+   "Burroughs B6700 format"
+  ],
+  "sub_kind": "Machine-specific binary formats",
+  "depth": "deep"
+ }
+]

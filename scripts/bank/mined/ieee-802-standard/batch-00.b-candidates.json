@@ -1,0 +1,594 @@
+{
+ "ieee-802-standard": [
+  {
+   "name": "802.3",
+   "aliases": [
+    "Ethernet"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IEEE 802.3; Ethernet (Wikipedia Category:IEEE 802)",
+   "why": "Ethernet standard, nearly universal"
+  },
+  {
+   "name": "802.11",
+   "aliases": [
+    "Wi-Fi"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IEEE 802.11; Wi-Fi (Wikipedia Category:IEEE 802)",
+   "why": "Wi-Fi standard, nearly universal"
+  },
+  {
+   "name": "802.1Q",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "IEEE 802.1Q (Wikipedia Category:IEEE 802)",
+   "why": "VLAN tagging standard"
+  },
+  {
+   "name": "802.1D",
+   "aliases": [
+    "STP",
+    "Spanning Tree Protocol"
+   ],
+   "judge": "npe",
+   "evidence": "IEEE 802.1D; Spanning Tree Protocol (Wikipedia Category:IEEE 802)",
+   "why": "Defines STP bridging"
+  },
+  {
+   "name": "802.1X",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IEEE 802.1X (Wikipedia Category:IEEE 802)",
+   "why": "Port-based network access control"
+  },
+  {
+   "name": "802.15.4",
+   "aliases": [
+    "Zigbee"
+   ],
+   "judge": "npe",
+   "evidence": "IEEE 802.15.4; Zigbee (Wikipedia Category:IEEE 802)",
+   "why": "Zigbee and Thread base"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "kernel head nouns include Bluetooth (src/linux)",
+   "why": "Wireless personal-area standard family"
+  },
+  {
+   "name": "802.1AE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.1AE (Wikipedia Category:IEEE 802)",
+   "why": "MACsec link-layer encryption"
+  },
+  {
+   "name": "802.1ad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.1ad (Wikipedia Category:IEEE 802)",
+   "why": "Provider bridging, Q-in-Q"
+  },
+  {
+   "name": "802.1ah",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.1ah (Wikipedia Category:IEEE 802)",
+   "why": "Provider backbone bridging"
+  },
+  {
+   "name": "802.1ag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.1ag (Wikipedia Category:IEEE 802)",
+   "why": "Connectivity fault management"
+  },
+  {
+   "name": "802.1aq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.1aq (Wikipedia Category:IEEE 802)",
+   "why": "Shortest path bridging"
+  },
+  {
+   "name": "802.1p",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE P802.1p (Wikipedia Category:IEEE 802)",
+   "why": "Priority tagging amendment"
+  },
+  {
+   "name": "Provider Backbone Bridge Traffic Engineering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Provider Backbone Bridge Traffic Engineering (Wikipedia Category:IEEE 802)",
+   "why": "PBB-TE traffic engineering amendment"
+  },
+  {
+   "name": "Multiple Spanning Tree Protocol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Multiple Spanning Tree Protocol (Wikipedia Category:IEEE standards)",
+   "why": "802.1s multiple spanning tree"
+  },
+  {
+   "name": "Link Layer Discovery Protocol",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Link Layer Discovery Protocol (Wikipedia Category:IEEE 802)",
+   "why": "LLDP, 802.1AB"
+  },
+  {
+   "name": "802.2",
+   "aliases": [
+    "Logical link control"
+   ],
+   "judge": "leak",
+   "evidence": "IEEE 802.2; Logical link control (Wikipedia Category:IEEE 802)",
+   "why": "LLC sublayer standard"
+  },
+  {
+   "name": "802.21",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.21 (Wikipedia Category:IEEE 802)",
+   "why": "Media-independent handover"
+  },
+  {
+   "name": "802.22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.22 (Wikipedia Category:IEEE 802)",
+   "why": "White-space TV networking"
+  },
+  {
+   "name": "802.20",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.20 (Wikipedia Category:IEEE 802)",
+   "why": "Mobile broadband wireless access"
+  },
+  {
+   "name": "802.19",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.19 (Wikipedia Category:IEEE 802)",
+   "why": "Coexistence standard"
+  },
+  {
+   "name": "802.16",
+   "aliases": [
+    "WiMAX"
+   ],
+   "judge": "race",
+   "evidence": "IEEE 802.16; WiMAX (Wikipedia Category:IEEE 802)",
+   "why": "Metro broadband, WiMAX base"
+  },
+  {
+   "name": "Resilient Packet Ring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Resilient Packet Ring (Wikipedia Category:IEEE 802)",
+   "why": "IEEE 802.17 ring standard"
+  },
+  {
+   "name": "Token Ring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Token Ring (Wikipedia Category:IEEE 802)",
+   "why": "Historical IEEE 802.5 standard"
+  },
+  {
+   "name": "Token bus network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Token bus network (Wikipedia Category:IEEE 802)",
+   "why": "Historical IEEE 802.4 standard"
+  },
+  {
+   "name": "802.9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.9 (Wikipedia Category:IEEE 802)",
+   "why": "Integrated services LAN, withdrawn"
+  },
+  {
+   "name": "802.10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.10 (Wikipedia Category:IEEE 802)",
+   "why": "Interoperable LAN security, withdrawn"
+  },
+  {
+   "name": "802.6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.6 (Wikipedia Category:IEEE 802)",
+   "why": "MAN standard, DQDB"
+  },
+  {
+   "name": "802.15.4a",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.15.4a (Wikipedia Category:IEEE 802)",
+   "why": "Alternate PHY ranging amendment"
+  },
+  {
+   "name": "802.15.6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.15.6 (Wikipedia Category:IEEE 802)",
+   "why": "Body area network standard"
+  },
+  {
+   "name": "100BaseVG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "100BaseVG (Wikipedia Category:IEEE 802)",
+   "why": "802.12 demand-priority Ethernet"
+  },
+  {
+   "name": "10BROAD36",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "10BROAD36 (Wikipedia Category:IEEE standards)",
+   "why": "Broadband Ethernet, historical"
+  },
+  {
+   "name": "10BASE2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "10BASE2 (Wikipedia Category:IEEE standards)",
+   "why": "Thin Ethernet, 802.3a"
+  },
+  {
+   "name": "10BASE5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "10BASE5 (Wikipedia Category:IEEE standards)",
+   "why": "Thick Ethernet, original 802.3"
+  },
+  {
+   "name": "Fast Ethernet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fast Ethernet (Wikipedia Category:IEEE standards)",
+   "why": "100 Mb/s, 802.3u"
+  },
+  {
+   "name": "Gigabit Ethernet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gigabit Ethernet (Wikipedia Category:IEEE standards)",
+   "why": "1 Gb/s, 802.3z and 802.3ab"
+  },
+  {
+   "name": "10 Gigabit Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "10 Gigabit Ethernet (Wikipedia Category:IEEE 802)",
+   "why": "10 Gb/s, 802.3ae"
+  },
+  {
+   "name": "100 Gigabit Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "100 Gigabit Ethernet (Wikipedia Category:IEEE 802)",
+   "why": "100 Gb/s Ethernet amendment"
+  },
+  {
+   "name": "25 Gigabit Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "25 Gigabit Ethernet (Wikipedia Category:IEEE 802)",
+   "why": "25 Gb/s Ethernet amendment"
+  },
+  {
+   "name": "Terabit Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Terabit Ethernet (Wikipedia Category:IEEE standards)",
+   "why": "1 Tb/s Ethernet amendment"
+  },
+  {
+   "name": "2.5GBASE-T and 5GBASE-T",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2.5GBASE-T and 5GBASE-T (Wikipedia Category:IEEE standards)",
+   "why": "802.3bz multi-gig Ethernet"
+  },
+  {
+   "name": "Energy-Efficient Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Energy-Efficient Ethernet (Wikipedia Category:IEEE 802)",
+   "why": "802.3az low-power idle"
+  },
+  {
+   "name": "Power over Ethernet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Power over Ethernet (Wikipedia Category:IEEE 802)",
+   "why": "802.3af/at/bt powered Ethernet"
+  },
+  {
+   "name": "BroadR-Reach",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BroadR-Reach (Wikipedia Category:IEEE standards)",
+   "why": "Automotive Ethernet, 802.3bw"
+  },
+  {
+   "name": "Ethernet in the first mile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ethernet in the first mile (Wikipedia Category:IEEE 802)",
+   "why": "802.3ah access Ethernet project"
+  },
+  {
+   "name": "10G-EPON",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "10G-EPON (Wikipedia Category:IEEE 802)",
+   "why": "802.3av 10G passive optical"
+  },
+  {
+   "name": "EPON Protocol over Coax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EPON Protocol over Coax (Wikipedia Category:IEEE 802)",
+   "why": "802.3bn EPoC coax access"
+  },
+  {
+   "name": "Audio Video Bridging",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Audio Video Bridging (Wikipedia Category:IEEE standards)",
+   "why": "AVB, 802.1BA time-sensitive audio"
+  },
+  {
+   "name": "Time-Sensitive Networking",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Time-Sensitive Networking (Wikipedia Category:IEEE standards)",
+   "why": "802.1 TSN standards family"
+  },
+  {
+   "name": "Stream Reservation Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stream Reservation Protocol (Wikipedia Category:IEEE 802)",
+   "why": "802.1Qat stream reservation"
+  },
+  {
+   "name": "Data center bridging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Data center bridging (Wikipedia Category:IEEE 802)",
+   "why": "802.1 DCB enhancements"
+  },
+  {
+   "name": "Inter-Access Point Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inter-Access Point Protocol (Wikipedia Category:IEEE 802)",
+   "why": "802.11f, withdrawn"
+  },
+  {
+   "name": "802.11a",
+   "aliases": [
+    "802.11a-1999"
+   ],
+   "judge": "npe",
+   "evidence": "IEEE 802.11a-1999 (Wikipedia Category:IEEE 802.11)",
+   "why": "5 GHz OFDM amendment"
+  },
+  {
+   "name": "802.11b",
+   "aliases": [
+    "802.11b-1999"
+   ],
+   "judge": "npe",
+   "evidence": "IEEE 802.11b-1999 (Wikipedia Category:IEEE 802.11)",
+   "why": "2.4 GHz DSSS amendment"
+  },
+  {
+   "name": "802.11c",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.11c (Wikipedia Category:IEEE 802.11)",
+   "why": "Bridge operation, now in 802.1D"
+  },
+  {
+   "name": "802.11d",
+   "aliases": [
+    "802.11d-2001"
+   ],
+   "judge": "race",
+   "evidence": "IEEE 802.11d-2001 (Wikipedia Category:IEEE 802.11)",
+   "why": "Country regulatory domain"
+  },
+  {
+   "name": "802.11e",
+   "aliases": [
+    "802.11e-2005"
+   ],
+   "judge": "leak",
+   "evidence": "IEEE 802.11e-2005 (Wikipedia Category:IEEE 802.11)",
+   "why": "QoS amendment, WMM"
+  },
+  {
+   "name": "802.11g",
+   "aliases": [
+    "802.11g-2003"
+   ],
+   "judge": "npe",
+   "evidence": "IEEE 802.11g-2003 (Wikipedia Category:IEEE 802.11)",
+   "why": "2.4 GHz OFDM amendment"
+  },
+  {
+   "name": "802.11h",
+   "aliases": [
+    "802.11h-2003"
+   ],
+   "judge": "race",
+   "evidence": "IEEE 802.11h-2003 (Wikipedia Category:IEEE 802.11)",
+   "why": "5 GHz DFS and power control"
+  },
+  {
+   "name": "802.11i",
+   "aliases": [
+    "802.11i-2004"
+   ],
+   "judge": "leak",
+   "evidence": "IEEE 802.11i-2004 (Wikipedia Category:IEEE 802.11)",
+   "why": "WPA2 security amendment"
+  },
+  {
+   "name": "802.11j",
+   "aliases": [
+    "802.11j-2004"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.11j-2004 (Wikipedia Category:IEEE 802.11)",
+   "why": "Japanese 4.9 GHz band"
+  },
+  {
+   "name": "802.11k",
+   "aliases": [
+    "802.11k-2008"
+   ],
+   "judge": "race",
+   "evidence": "IEEE 802.11k-2008 (Wikipedia Category:IEEE 802.11)",
+   "why": "Radio resource measurement"
+  },
+  {
+   "name": "802.11mc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.11mc (Wikipedia Category:IEEE 802.11)",
+   "why": "Maintenance revision"
+  },
+  {
+   "name": "802.11n",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IEEE 802.11n (Wikipedia Category:IEEE 802.11)",
+   "why": "MIMO amendment, widely known"
+  },
+  {
+   "name": "802.11p",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.11p (Wikipedia Category:IEEE 802.11)",
+   "why": "Vehicular WAVE"
+  },
+  {
+   "name": "802.11r",
+   "aliases": [
+    "802.11r-2008"
+   ],
+   "judge": "race",
+   "evidence": "IEEE 802.11r-2008 (Wikipedia Category:IEEE 802.11)",
+   "why": "Fast BSS transition roaming"
+  },
+  {
+   "name": "802.11s",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.11s (Wikipedia Category:IEEE 802.11)",
+   "why": "Wireless mesh networking"
+  },
+  {
+   "name": "802.11u",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.11u (Wikipedia Category:IEEE 802.11)",
+   "why": "Interworking with external networks"
+  },
+  {
+   "name": "802.11v",
+   "aliases": [
+    "802.11v-2011"
+   ],
+   "judge": "race",
+   "evidence": "IEEE 802.11v-2011 (Wikipedia Category:IEEE 802.11)",
+   "why": "Wireless network management"
+  },
+  {
+   "name": "802.11w",
+   "aliases": [
+    "802.11w-2009"
+   ],
+   "judge": "race",
+   "evidence": "IEEE 802.11w-2009 (Wikipedia Category:IEEE 802.11)",
+   "why": "Protected management frames"
+  },
+  {
+   "name": "802.11y",
+   "aliases": [
+    "802.11y-2008"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.11y-2008 (Wikipedia Category:IEEE 802.11)",
+   "why": "3650-3700 MHz licensed band"
+  },
+  {
+   "name": "802.11ac",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IEEE 802.11ac (Wikipedia Category:IEEE 802.11)",
+   "why": "VHT 5 GHz amendment"
+  },
+  {
+   "name": "802.11ad",
+   "aliases": [
+    "WiGig"
+   ],
+   "judge": "leak",
+   "evidence": "IEEE 802.11ad; WiGig (Wikipedia Category:IEEE standards)",
+   "why": "60 GHz directional amendment"
+  },
+  {
+   "name": "802.11af",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.11af (Wikipedia Category:IEEE 802.11)",
+   "why": "TV white-space Wi-Fi"
+  },
+  {
+   "name": "802.11ah",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.11ah (Wikipedia Category:IEEE 802.11)",
+   "why": "Sub-1 GHz long-range Wi-Fi"
+  },
+  {
+   "name": "802.11ai",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IEEE 802.11ai (Wikipedia Category:IEEE 802.11)",
+   "why": "Fast initial link setup"
+  },
+  {
+   "name": "802.11bb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.11bb (Wikipedia Category:IEEE 802.11)",
+   "why": "Light communication amendment"
+  }
+ ],
+ "womm_candidates": [
+  "Token Ring",
+  "Token bus network",
+  "Resilient Packet Ring"
+ ],
+ "bitflip_candidates": [
+  "10BROAD36",
+  "802.9",
+  "Inter-Access Point Protocol"
+ ]
+}

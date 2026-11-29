@@ -1,0 +1,82 @@
+{
+ "numerical-quadrature-rule": [
+  {
+   "name": "Gauss–Hermite quadrature",
+   "aliases": [
+    "Gauss-Hermite quadrature"
+   ],
+   "judge": "leak",
+   "why": "Named Gaussian rule for the Hermite weight; hyphen spelling merged as alias"
+  },
+  {
+   "name": "Gauss–Laguerre quadrature",
+   "aliases": [
+    "Gauss-Laguerre quadrature"
+   ],
+   "judge": "leak",
+   "why": "Named Gaussian rule for the Laguerre weight; hyphen spelling merged as alias"
+  },
+  {
+   "name": "Gauss–Jacobi quadrature",
+   "aliases": [
+    "Gauss-Jacobi quadrature"
+   ],
+   "judge": "race",
+   "why": "Named Gaussian rule for the Jacobi weight; specialist tier; hyphen spelling merged as alias"
+  },
+  {
+   "name": "Gauss–Kronrod",
+   "aliases": [
+    "Gauss-Kronrod"
+   ],
+   "judge": "race",
+   "why": "Named nested error-estimating rule (scope example); hyphen spelling merged as alias"
+  },
+  {
+   "name": "tanh–sinh quadrature",
+   "aliases": [
+    "tanh-sinh quadrature"
+   ],
+   "judge": "heisenbug",
+   "why": "Named double-exponential adaptive rule in scope; hyphen spelling merged as alias"
+  },
+  {
+   "name": "sinh–sinh quadrature",
+   "aliases": [
+    "sinh-sinh quadrature"
+   ],
+   "judge": "heisenbug",
+   "why": "Double-exponential rule for infinite ranges, named in Boost docs; hyphen spelling merged as alias"
+  },
+  {
+   "name": "exp–sinh quadrature",
+   "aliases": [
+    "exp-sinh quadrature"
+   ],
+   "judge": "heisenbug",
+   "why": "Double-exponential rule for half-infinite ranges, named in Boost docs; hyphen spelling merged as alias"
+  },
+  {
+   "name": "van den Bos quadrature",
+   "aliases": [
+    "van den Bos rule"
+   ],
+   "judge": "heisenbug",
+   "why": "Named published unit-square cubature rule, named in Boost docs; alternate wording merged as alias"
+  },
+  {
+   "name": "Gauss–Legendre quadrature",
+   "aliases": [
+    "Gauss-Legendre quadrature"
+   ],
+   "judge": "leak",
+   "why": "Standard Gaussian rule and scope example; batch evidence is only the gauss file prefix; hyphen spelling merged as alias"
+  },
+  {
+   "name": "Ooura Fourier integral quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named oscillatory-integrand scheme in Boost docs, fits the domain-specific sub-kind"
+  }
+ ]
+}

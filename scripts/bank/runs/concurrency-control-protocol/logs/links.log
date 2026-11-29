@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 27s, exit 0, prompt 1966 chars, stdout 234 chars
+[20:58:55] 61
+
+I couldn't run the validation command because I have no shell tool in this session. The 61 is my count of the answer keys I wrote, checked against the 61 answers in the batch file. Running the command would confirm it.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py concurrency-control-protocol  [1s, exit 0]
+wikipedia 8/8
+25/61 answers linked across 1 categories
+dropped as broken: {}
+1 links on other hosts left out → design/links/review.txt
+

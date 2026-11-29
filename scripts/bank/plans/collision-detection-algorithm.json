@@ -1,0 +1,89 @@
+{
+ "listings": [
+  {
+   "repo": "slembcke/Chipmunk2D",
+   "path": "src",
+   "type": "file"
+  },
+  {
+   "repo": "jrouwe/JoltPhysics",
+   "path": "Jolt/Geometry",
+   "type": "file"
+  },
+  {
+   "repo": "bulletphysics/bullet3",
+   "path": "src/BulletCollision/NarrowPhaseCollision",
+   "type": "file"
+  },
+  {
+   "repo": "flexible-collision-library/fcl",
+   "path": "include/fcl/broadphase",
+   "type": "file"
+  },
+  {
+   "repo": "danfis/libccd",
+   "path": "src",
+   "type": "file"
+  }
+ ],
+ "wiki": [
+  "Category:Collision"
+ ],
+ "heads": [
+  "sweep and prune",
+  "bounding volume hierarchy",
+  "spatial hash",
+  "AABB tree",
+  "time of impact",
+  "separating axis theorem"
+ ],
+ "trees": [
+  "kernel",
+  "src/llvm"
+ ],
+ "covers": {
+  "Broad-phase partitioning": [
+   "slembcke/Chipmunk2D/src",
+   "flexible-collision-library/fcl/include/fcl/broadphase",
+   "Category:Collision"
+  ],
+  "Sweep methods": [
+   "slembcke/Chipmunk2D/src",
+   "flexible-collision-library/fcl/include/fcl/broadphase",
+   "Category:Collision"
+  ],
+  "Convex narrow phase": [
+   "bulletphysics/bullet3/src/BulletCollision/NarrowPhaseCollision",
+   "jrouwe/JoltPhysics/Jolt/Geometry",
+   "danfis/libccd/src"
+  ],
+  "Separating-axis tests": [
+   "jrouwe/JoltPhysics/Jolt/Geometry",
+   "Category:Collision"
+  ],
+  "Feature-based tracking": [
+   "bulletphysics/bullet3/src/BulletCollision/NarrowPhaseCollision",
+   "Category:Collision"
+  ],
+  "Mesh and triangle tests": [
+   "jrouwe/JoltPhysics/Jolt/Geometry",
+   "bulletphysics/bullet3/src/BulletCollision/NarrowPhaseCollision",
+   "Category:Collision"
+  ],
+  "Continuous collision detection": [
+   "bulletphysics/bullet3/src/BulletCollision/NarrowPhaseCollision",
+   "slembcke/Chipmunk2D/src",
+   "Category:Collision"
+  ],
+  "Hierarchical polyhedral point location reused for contact tests": [
+   "flexible-collision-library/fcl/include/fcl/broadphase",
+   "Category:Collision"
+  ]
+ },
+ "context": [
+  "collision",
+  "intersection",
+  "overlap",
+  "convex"
+ ]
+}

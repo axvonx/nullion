@@ -1,0 +1,46 @@
+{
+ "texture-compression-format": [
+  {
+   "name": "ASTC",
+   "aliases": [
+    "Adaptive scalable texture compression"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ETC1",
+   "aliases": [
+    "Ericsson Texture Compression",
+    "ETC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PVRTC",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "S3TC",
+   "aliases": [
+    "S3 Texture Compression"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "3Dc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FXT1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S2TC",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

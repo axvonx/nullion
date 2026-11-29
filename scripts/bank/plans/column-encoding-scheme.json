@@ -1,0 +1,78 @@
+{
+ "listings": [
+  {
+   "repo": "duckdb/duckdb",
+   "path": "src/storage/compression",
+   "type": "file"
+  },
+  {
+   "repo": "ClickHouse/ClickHouse",
+   "path": "src/Compression",
+   "type": "file"
+  },
+  {
+   "repo": "apache/arrow",
+   "path": "cpp/src/parquet",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "encoding",
+  "packing"
+ ],
+ "trees": [
+  "kernel",
+  "src/postgres",
+  "src/llvm"
+ ],
+ "wiki": [
+  "Category:Encodings",
+  "Category:Frames of reference",
+  "Category:Floating point types"
+ ],
+ "covers": {
+  "dictionary": [
+   "duckdb/duckdb/src/storage/compression",
+   "apache/arrow/cpp/src/parquet",
+   "Category:Encodings"
+  ],
+  "run-length": [
+   "duckdb/duckdb/src/storage/compression",
+   "ClickHouse/ClickHouse/src/Compression",
+   "kernel"
+  ],
+  "delta": [
+   "ClickHouse/ClickHouse/src/Compression",
+   "duckdb/duckdb/src/storage/compression",
+   "src/postgres"
+  ],
+  "frame of reference": [
+   "Category:Frames of reference",
+   "duckdb/duckdb/src/storage/compression",
+   "apache/arrow/cpp/src/parquet"
+  ],
+  "bit packing": [
+   "duckdb/duckdb/src/storage/compression",
+   "apache/arrow/cpp/src/parquet",
+   "kernel"
+  ],
+  "floating point": [
+   "Category:Floating point types",
+   "ClickHouse/ClickHouse/src/Compression",
+   "duckdb/duckdb/src/storage/compression"
+  ],
+  "string": [
+   "duckdb/duckdb/src/storage/compression",
+   "src/postgres",
+   "apache/arrow/cpp/src/parquet"
+  ],
+  "integer byte codes": [
+   "apache/arrow/cpp/src/parquet",
+   "ClickHouse/ClickHouse/src/Compression",
+   "src/llvm"
+  ]
+ },
+ "context": [
+  "encoding"
+ ]
+}

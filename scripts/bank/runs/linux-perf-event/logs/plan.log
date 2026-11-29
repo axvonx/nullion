@@ -1,0 +1,18 @@
+--- gemini via claude:claude-haiku-5-5 call, 60s, exit 0, prompt 13515 chars, stdout 16 chars
+[21:00:44] done
+
+
+!!! attempt 1 rejected: ValueError: extract file src/linux/include/uapi/linux/perf_event.h does not exist under ~/nullion-corpora (and no sparse entry creates src/linux): use a file that exists, or add a sparse entry for it
+--- gemini via claude:claude-haiku-5-5 call, 15s, exit 0, prompt 13805 chars, stdout 16 chars
+[21:00:59] done
+
+
+--- gemini via claude:claude-haiku-5-5 call, 41s, exit 0, prompt 14545 chars, stdout 16 chars
+[21:02:35] done
+
+
+!!! attempt 1 rejected: ValueError: extract file src/linux/tools/perf/util/parse-events.c does not exist under ~/nullion-corpora (and no sparse entry creates src/linux): use a file that exists, or add a sparse entry for it
+--- gemini via claude:claude-haiku-5-5 call, 12s, exit 0, prompt 14834 chars, stdout 16 chars
+[21:02:47] done
+
+

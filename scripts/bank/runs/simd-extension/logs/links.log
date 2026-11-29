@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 27s, exit 0, prompt 1910 chars, stdout 154 chars
+[20:36:29] 73
+
+I had no shell tool here, so I did not run the validation command. I counted the 73 answers in the batch by hand and the file has 73 keys.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py simd-extension  [1s, exit 0]
+wikipedia 5/5
+70/73 answers linked across 1 categories
+dropped as broken: {}
+0 links on other hosts left out → design/links/review.txt
+

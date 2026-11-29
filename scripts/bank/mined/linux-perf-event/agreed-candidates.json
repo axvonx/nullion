@@ -1,0 +1,11 @@
+{
+ "linux-perf-event": [
+  {
+   "name": "sched:sched_switch",
+   "aliases": [
+    "sched_switch"
+   ],
+   "judge": "npe"
+  }
+ ]
+}

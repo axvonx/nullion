@@ -1,0 +1,57 @@
+{
+ "sparse": [
+  {
+   "repo": "torvalds/linux",
+   "dir": "linux-admin-guide",
+   "paths": [
+    "Documentation/admin-guide"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/linux-admin-guide",
+   "file": "Documentation/admin-guide/kernel-parameters.txt",
+   "regex": "^\\t([a-zA-Z][\\w.-]*)[=\\s]"
+  }
+ ],
+ "wiki": [
+  "Category:Linux kernel features"
+ ],
+ "covers": {
+  "root and init": [
+   "src/linux-admin-guide"
+  ],
+  "console and early output": [
+   "src/linux-admin-guide"
+  ],
+  "memory": [
+   "src/linux-admin-guide",
+   "Category:Linux kernel features"
+  ],
+  "CPUs and scheduling": [
+   "src/linux-admin-guide",
+   "Category:Linux kernel process schedulers"
+  ],
+  "security mitigations and hardening": [
+   "src/linux-admin-guide",
+   "Category:Linux kernel features"
+  ],
+  "security modules and audit": [
+   "src/linux-admin-guide",
+   "Category:Linux kernel features"
+  ],
+  "devices and buses": [
+   "src/linux-admin-guide",
+   "Category:Linux kernel features"
+  ],
+  "storage and filesystems": [
+   "src/linux-admin-guide",
+   "Category:Linux kernel features"
+  ]
+ },
+ "context": [
+  "kernel parameter",
+  "command line"
+ ]
+}

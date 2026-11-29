@@ -1,0 +1,128 @@
+{
+ "floating-point-format": [
+  {
+   "name": "binary32",
+   "aliases": [
+    "Single-precision floating-point format"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "binary64",
+   "aliases": [
+    "Double-precision floating-point format"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "binary16",
+   "aliases": [
+    "Half-precision floating-point format"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bfloat16",
+   "aliases": [
+    "Bfloat16 floating-point format"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TF32",
+   "aliases": [
+    "TensorFloat-32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "binary128",
+   "aliases": [
+    "Quadruple-precision floating-point format"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "binary256",
+   "aliases": [
+    "Octuple-precision floating-point format"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "decimal32",
+   "aliases": [
+    "Decimal32 floating-point format"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "decimal64",
+   "aliases": [
+    "Decimal64 floating-point format"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "decimal128",
+   "aliases": [
+    "Decimal128 floating-point format"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "x87 extended",
+   "aliases": [
+    "X87"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "IBM HFP",
+   "aliases": [
+    "IBM hexadecimal floating-point",
+    "Hexadecimal floating point"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Microsoft Binary Format",
+   "aliases": [
+    "MBF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unum",
+   "aliases": [
+    "Unum (number format)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "posit",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "VAX F_floating",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DLFloat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  }
+ ],
+ "_context": {
+  "floating-point-format": [
+   "floating point",
+   "float"
+  ]
+ }
+}

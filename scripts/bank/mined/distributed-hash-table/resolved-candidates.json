@@ -1,0 +1,48 @@
+{
+ "distributed-hash-table": [
+  {
+   "name": "Chord",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Canonical ring-based DHT"
+  },
+  {
+   "name": "Pastry",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Prefix-routing ring DHT"
+  },
+  {
+   "name": "Viceroy",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Butterfly-style hypercube overlay DHT"
+  },
+  {
+   "name": "Kelips",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Published affinity-group gossip DHT"
+  },
+  {
+   "name": "Symphony",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Published small-world ring overlay DHT"
+  },
+  {
+   "name": "RandomPartitioner",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Cassandra MD5 token-ring partitioner class; may be read as a config value"
+  },
+  {
+   "name": "Murmur3Partitioner",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Cassandra default hash-ring partitioner class; may be read as a config value"
+  }
+ ]
+}

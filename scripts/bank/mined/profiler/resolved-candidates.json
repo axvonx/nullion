@@ -1,0 +1,71 @@
+{
+ "profiler": [
+  {
+   "name": "memleak",
+   "aliases": [],
+   "judge": "leak",
+   "why": "bcc eBPF allocation-tracking leak profiler"
+  },
+  {
+   "name": "tcmalloc heap profiler",
+   "aliases": [],
+   "judge": "leak",
+   "why": "gperftools heap profiler built into tcmalloc; named in the heap sub-kind"
+  },
+  {
+   "name": "gperftools",
+   "aliases": [],
+   "judge": "leak",
+   "why": "CPU and heap profiler suite"
+  },
+  {
+   "name": "klockstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "kernel lock contention profiler; unsure whether it is a profiler or a tracer"
+  },
+  {
+   "name": "llcstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bcc hardware-counter LLC profiler"
+  },
+  {
+   "name": "VSTS Profiler",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Visual Studio Team System built-in profiler"
+  },
+  {
+   "name": "AQtime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows profiler and memory checker by AutomatedQA"
+  },
+  {
+   "name": "Blackfire Profiler",
+   "aliases": [
+    "Blackfire"
+   ],
+   "judge": "heisenbug",
+   "why": "PHP code profiler; not an APM request tracer"
+  },
+  {
+   "name": "DynamoRIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "instrumentation framework used for profiling; unsure it is primarily a profiler"
+  },
+  {
+   "name": "PAPI",
+   "aliases": [
+    "Performance Application Programming Interface"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "hardware-counter access library; unsure whether it counts as a profiler"
+  }
+ ]
+}

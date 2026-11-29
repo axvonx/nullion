@@ -1,0 +1,15 @@
+{
+ "womm_candidates": [
+  "Cash-Karp",
+  "Velocity Verlet",
+  "Symplectic Euler",
+  "Störmer-Verlet",
+  "Bulirsch-Stoer"
+ ],
+ "bitflip_candidates": [
+  "EIMEX",
+  "GLEE",
+  "Symplectic RKN SB3A",
+  "Symplectic Runge-Kutta-Nyström"
+ ]
+}

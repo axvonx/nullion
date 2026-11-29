@@ -1,0 +1,121 @@
+[
+ {
+  "name": "binary64",
+  "aliases": [
+   "Double-precision floating-point format",
+   "double",
+   "double precision",
+   "IEEE 754 double",
+   "IEEE double",
+   "fp64"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "MXFP8",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "VAX F_floating",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Apple SANE extended",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "quad-double",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VAX G_floating",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CDC 6600 60-bit floating point",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PDP-10 floating point",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "binary256",
+  "aliases": [
+   "Octuple-precision floating-point format"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "UNIVAC 1108 floating point",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Motorola 68881 extended precision",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "double-single",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Microsoft Binary Format",
+  "aliases": [
+   "MBF"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FP8 E5M2",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cray floating point",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Burroughs B5000 format",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "unum",
+  "aliases": [
+   "Unum (number format)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "FP24 (ATI R300)",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "posit8",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "bfloat16",
+  "aliases": [
+   "Bfloat16 floating-point format",
+   "bf16",
+   "brain float",
+   "brain floating point",
+   "brain float16"
+  ],
+  "tier": "Memory leak"
+ }
+]

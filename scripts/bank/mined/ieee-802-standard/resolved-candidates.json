@@ -1,0 +1,204 @@
+{
+ "ieee-802-standard": [
+  {
+   "name": "802.1",
+   "aliases": [],
+   "judge": "race",
+   "why": "base bridging and architecture standard of the 802.1 working group"
+  },
+  {
+   "name": "802.15",
+   "aliases": [],
+   "judge": "race",
+   "why": "wireless personal area network working group"
+  },
+  {
+   "name": "802.1aq",
+   "aliases": [],
+   "judge": "race",
+   "why": "shortest path bridging amendment"
+  },
+  {
+   "name": "802.1p",
+   "aliases": [
+    "IEEE P802.1p"
+   ],
+   "judge": "leak",
+   "why": "traffic class priority tagging amendment"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [],
+   "judge": "npe",
+   "why": "common name for 802.15.1"
+  },
+  {
+   "name": "Provider Backbone Bridge Traffic Engineering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PBB-TE 802.1Qay traffic engineering amendment"
+  },
+  {
+   "name": "Multiple Spanning Tree Protocol",
+   "aliases": [],
+   "judge": "race",
+   "why": "802.1s multiple spanning tree"
+  },
+  {
+   "name": "Link Layer Discovery Protocol",
+   "aliases": [],
+   "judge": "leak",
+   "why": "LLDP, 802.1AB"
+  },
+  {
+   "name": "Resilient Packet Ring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IEEE 802.17 ring standard"
+  },
+  {
+   "name": "Token Ring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "historical IEEE 802.5 standard"
+  },
+  {
+   "name": "Token bus network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "historical IEEE 802.4 standard"
+  },
+  {
+   "name": "100BaseVG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "802.12 demand-priority Ethernet"
+  },
+  {
+   "name": "10BROAD36",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "historical 802.3 broadband Ethernet"
+  },
+  {
+   "name": "10BASE2",
+   "aliases": [],
+   "judge": "leak",
+   "why": "thin Ethernet, 802.3a"
+  },
+  {
+   "name": "10BASE5",
+   "aliases": [],
+   "judge": "leak",
+   "why": "thick Ethernet, original 802.3"
+  },
+  {
+   "name": "Fast Ethernet",
+   "aliases": [],
+   "judge": "leak",
+   "why": "100 Mb/s Ethernet, 802.3u"
+  },
+  {
+   "name": "Gigabit Ethernet",
+   "aliases": [],
+   "judge": "leak",
+   "why": "1 Gb/s Ethernet, 802.3z and 802.3ab"
+  },
+  {
+   "name": "10 Gigabit Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "why": "10 Gb/s Ethernet, 802.3ae"
+  },
+  {
+   "name": "100 Gigabit Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "why": "100 Gb/s Ethernet amendment"
+  },
+  {
+   "name": "25 Gigabit Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "why": "25 Gb/s Ethernet amendment"
+  },
+  {
+   "name": "Terabit Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "why": "1 Tb/s Ethernet amendment"
+  },
+  {
+   "name": "2.5GBASE-T and 5GBASE-T",
+   "aliases": [],
+   "judge": "race",
+   "why": "802.3bz multi-gig Ethernet"
+  },
+  {
+   "name": "Energy-Efficient Ethernet",
+   "aliases": [],
+   "judge": "race",
+   "why": "802.3az low-power idle"
+  },
+  {
+   "name": "Power over Ethernet",
+   "aliases": [],
+   "judge": "npe",
+   "why": "802.3af/at/bt powered Ethernet"
+  },
+  {
+   "name": "BroadR-Reach",
+   "aliases": [],
+   "judge": "race",
+   "why": "automotive Ethernet, 802.3bw"
+  },
+  {
+   "name": "Ethernet in the first mile",
+   "aliases": [],
+   "judge": "race",
+   "why": "802.3ah access Ethernet"
+  },
+  {
+   "name": "10G-EPON",
+   "aliases": [],
+   "judge": "race",
+   "why": "802.3av 10G passive optical"
+  },
+  {
+   "name": "EPON Protocol over Coax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "802.3bn EPoC coax access"
+  },
+  {
+   "name": "Audio Video Bridging",
+   "aliases": [],
+   "judge": "race",
+   "why": "AVB, 802.1BA time-sensitive audio"
+  },
+  {
+   "name": "Time-Sensitive Networking",
+   "aliases": [],
+   "judge": "race",
+   "why": "802.1 TSN standards family"
+  },
+  {
+   "name": "Stream Reservation Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "802.1Qat stream reservation"
+  },
+  {
+   "name": "Data center bridging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "802.1 DCB enhancements"
+  },
+  {
+   "name": "Inter-Access Point Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "802.11f, withdrawn"
+  }
+ ]
+}

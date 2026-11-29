@@ -1,0 +1,47 @@
+{
+ "listings": [
+  {
+   "repo": "tensorflow/probability",
+   "path": "tensorflow_probability/python/mcmc",
+   "type": "file"
+  }
+ ],
+ "wiki": [
+  "Category:Gibbs family",
+  "Category:Sampling (statistics)",
+  "Category:Sampling techniques"
+ ],
+ "covers": {
+  "Metropolis family": [
+   "tensorflow/probability/tensorflow_probability/python/mcmc",
+   "Category:Sampling (statistics)"
+  ],
+  "Gibbs family": [
+   "Category:Gibbs family",
+   "tensorflow/probability/tensorflow_probability/python/mcmc"
+  ],
+  "Gradient-based": [
+   "tensorflow/probability/tensorflow_probability/python/mcmc"
+  ],
+  "Slice and auxiliary-variable": [
+   "tensorflow/probability/tensorflow_probability/python/mcmc",
+   "Category:Sampling techniques"
+  ],
+  "Population and tempering": [
+   "tensorflow/probability/tensorflow_probability/python/mcmc"
+  ],
+  "Adaptive": [
+   "tensorflow/probability/tensorflow_probability/python/mcmc"
+  ],
+  "Physics and lattice": [
+   "Category:Sampling techniques",
+   "Category:Sampling (statistics)"
+  ],
+  "Trans-dimensional": [
+   "tensorflow/probability/tensorflow_probability/python/mcmc"
+  ]
+ },
+ "context": [
+  "Markov chain"
+ ]
+}

@@ -1,0 +1,46 @@
+[
+ {
+  "name": "Java Data Objects",
+  "a": null,
+  "b": {
+   "name": "Java Data Objects",
+   "aliases": [
+    "JDO"
+   ],
+   "judge": "race",
+   "evidence": "libjdo-api-java (Debian JDO API package)",
+   "why": "object-persistence standard, deep Java cut"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "minidb",
+  "a": {
+   "name": "minidb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "python-minidb",
+   "why": "small SQLite3 object-relational mapper for Python"
+  },
+  "b": null,
+  "batch": "batch-08.txt"
+ },
+ {
+  "name": "Diesel",
+  "a": {
+   "name": "Diesel",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch line 394: rust-diesel (Repology mageia_cauldron, Development/Rust)",
+   "why": "Rust ORM named Diesel, in the scope's Go and Rust ORM sub-kind; the package is the library itself. rust-diesel_derives and rust-diesel_table_macro_syntax are macro crates of it, not separate answers."
+  },
+  "b": {
+   "name": "Diesel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-diesel",
+   "why": "Rust ORM; Inbox candidate, tier unverified"
+  },
+  "batch": "batch-10.txt"
+ }
+]

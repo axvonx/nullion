@@ -1,0 +1,152 @@
+{
+ "storage-engine": [
+  {
+   "name": "InnoDB",
+   "aliases": [
+    "innobase"
+   ],
+   "judge": "off-by-one",
+   "evidence": "innobase: mysql-server/storage dir",
+   "why": "MySQL's default engine"
+  },
+  {
+   "name": "RocksDB",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "rocksdb: MariaDB and Percona storage dirs",
+   "why": "standalone LSM engine, widely known"
+  },
+  {
+   "name": "MyISAM",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "myisam: mysql-server/storage dir",
+   "why": "classic MySQL engine"
+  },
+  {
+   "name": "MyRocks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rocksdb: MariaDB storage dir (MyRocks plugin)",
+   "why": "pluggable MySQL engine on RocksDB"
+  },
+  {
+   "name": "Blackhole",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "blackhole: mysql-server/storage dir",
+   "why": "MySQL engine that discards writes"
+  },
+  {
+   "name": "NDB Cluster",
+   "aliases": [
+    "ndb"
+   ],
+   "judge": "leak",
+   "evidence": "ndb: mysql-server/storage dir",
+   "why": "MySQL clustered engine, known to ops people"
+  },
+  {
+   "name": "TempTable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "temptable: mysql-server/storage dir",
+   "why": "MySQL 8 internal temp-table engine"
+  },
+  {
+   "name": "ColumnStore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "columnstore: MariaDB storage dir",
+   "why": "MariaDB columnar engine"
+  },
+  {
+   "name": "Maria",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "maria: MariaDB storage dir (Aria's old name)",
+   "why": "original name of the Aria engine"
+  },
+  {
+   "name": "Mroonga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mroonga: MariaDB storage dir",
+   "why": "Groonga-based full-text MariaDB engine"
+  },
+  {
+   "name": "OQGraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "oqgraph: MariaDB storage dir",
+   "why": "MariaDB graph engine"
+  },
+  {
+   "name": "Videx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "videx: MariaDB storage dir",
+   "why": "MariaDB engine, deep internals"
+  },
+  {
+   "name": "FederatedX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "federatedx: MariaDB storage dir",
+   "why": "MariaDB remote-table engine"
+  },
+  {
+   "name": "MergeTree",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MergeTree: ClickHouse src/Storages dir",
+   "why": "ClickHouse's main table engine family"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Blackhole",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "blackhole: mysql-server/storage dir",
+   "why": "sounds obscure, many reach for it"
+  },
+  {
+   "name": "TempTable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "temptable: mysql-server/storage dir",
+   "why": "sounds like an internal trick"
+  },
+  {
+   "name": "Mroonga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mroonga: MariaDB storage dir",
+   "why": "exotic-sounding engine name"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Maria",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "maria: MariaDB storage dir (Aria's old name)",
+   "why": "the engine's earlier name is a delightful reveal"
+  },
+  {
+   "name": "Videx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "videx: MariaDB storage dir",
+   "why": "obscure MariaDB engine few have heard of"
+  },
+  {
+   "name": "OQGraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "oqgraph: MariaDB storage dir",
+   "why": "graph engine hiding inside a SQL server"
+  }
+ ]
+}

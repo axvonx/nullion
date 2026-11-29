@@ -1,0 +1,67 @@
+{
+ "procedural-noise-function": [
+  {
+   "name": "Perlin noise",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Noise (graphics): Perlin noise",
+   "why": "canonical gradient noise"
+  },
+  {
+   "name": "Simplex noise",
+   "aliases": [
+    "Ashima simplex noise"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Noise (graphics): Simplex noise; ashima/webgl-noise/src",
+   "why": "simplex gradient noise family"
+  },
+  {
+   "name": "Value noise",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Noise (graphics): Value noise",
+   "why": "lattice value noise"
+  },
+  {
+   "name": "Worley noise",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Noise (graphics): Worley noise",
+   "why": "cellular noise family"
+  },
+  {
+   "name": "Gradient noise",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Noise (graphics): Gradient noise",
+   "why": "generic gradient noise family"
+  },
+  {
+   "name": "OpenSimplex noise",
+   "aliases": [
+    "OpenSimplex"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Noise (graphics): OpenSimplex noise",
+   "why": "open successor to simplex"
+  },
+  {
+   "name": "Wavelet noise",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Noise (graphics): Wavelet noise",
+   "why": "Cook and DeRose wavelet noise"
+  }
+ ],
+ "womm_candidates": [
+  "Value noise",
+  "Gradient noise",
+  "Simplex noise"
+ ],
+ "bitflip_candidates": [
+  "OpenSimplex noise",
+  "Wavelet noise",
+  "Worley noise"
+ ]
+}

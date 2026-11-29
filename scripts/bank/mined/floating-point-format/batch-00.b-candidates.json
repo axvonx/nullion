@@ -1,0 +1,158 @@
+{
+ "floating-point-format": [
+  {
+   "name": "decimal128",
+   "aliases": [
+    "Decimal128 floating-point format"
+   ],
+   "judge": "npe",
+   "evidence": "Decimal128 floating-point format",
+   "why": "IEEE 754 decimal interchange format"
+  },
+  {
+   "name": "decimal64",
+   "aliases": [
+    "Decimal64 floating-point format"
+   ],
+   "judge": "leak",
+   "evidence": "Decimal64 floating-point format",
+   "why": "IEEE 754 decimal interchange format"
+  },
+  {
+   "name": "decimal32",
+   "aliases": [
+    "Decimal32 floating-point format"
+   ],
+   "judge": "leak",
+   "evidence": "Decimal32 floating-point format",
+   "why": "IEEE 754 decimal interchange format"
+  },
+  {
+   "name": "binary64",
+   "aliases": [
+    "Double-precision floating-point format"
+   ],
+   "judge": "npe",
+   "evidence": "Double-precision floating-point format",
+   "why": "IEEE 754 binary interchange format"
+  },
+  {
+   "name": "binary32",
+   "aliases": [
+    "Single-precision floating-point format"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Single-precision floating-point format",
+   "why": "IEEE 754 binary interchange format"
+  },
+  {
+   "name": "binary16",
+   "aliases": [
+    "Half-precision floating-point format"
+   ],
+   "judge": "npe",
+   "evidence": "Half-precision floating-point format",
+   "why": "IEEE 754 binary interchange format"
+  },
+  {
+   "name": "binary128",
+   "aliases": [
+    "Quadruple-precision floating-point format"
+   ],
+   "judge": "leak",
+   "evidence": "Quadruple-precision floating-point format",
+   "why": "IEEE 754 binary interchange format"
+  },
+  {
+   "name": "Octuple-precision floating-point format",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Octuple-precision floating-point format",
+   "why": "IEEE 754 binary256 interchange format"
+  },
+  {
+   "name": "bfloat16",
+   "aliases": [
+    "Bfloat16 floating-point format"
+   ],
+   "judge": "npe",
+   "evidence": "Bfloat16 floating-point format",
+   "why": "ML reduced-precision format"
+  },
+  {
+   "name": "TF32",
+   "aliases": [
+    "TensorFloat-32"
+   ],
+   "judge": "leak",
+   "evidence": "TensorFloat-32",
+   "why": "NVIDIA ML tensor format"
+  },
+  {
+   "name": "unum",
+   "aliases": [
+    "Unum (number format)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Unum (number format)",
+   "why": "Gustafson's unum number format"
+  },
+  {
+   "name": "IBM hexadecimal floating point",
+   "aliases": [
+    "IBM hexadecimal floating-point",
+    "IBM HFP"
+   ],
+   "judge": "leak",
+   "evidence": "IBM hexadecimal floating-point",
+   "why": "System/360 hexadecimal format"
+  },
+  {
+   "name": "Microsoft Binary Format",
+   "aliases": [
+    "MBF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Binary Format",
+   "why": "Early Microsoft BASIC float format"
+  },
+  {
+   "name": "x87 extended",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "X87",
+   "why": "80-bit x87 extended format"
+  },
+  {
+   "name": "posit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Gustafson posit number format"
+  },
+  {
+   "name": "VAX F_floating",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "DEC VAX single-precision format"
+  },
+  {
+   "name": "DLFloat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "IBM 16-bit deep learning format"
+  }
+ ],
+ "womm_candidates": [
+  "posit",
+  "unum",
+  "IBM hexadecimal floating point"
+ ],
+ "bitflip_candidates": [
+  "Microsoft Binary Format",
+  "Octuple-precision floating-point format",
+  "DLFloat"
+ ]
+}

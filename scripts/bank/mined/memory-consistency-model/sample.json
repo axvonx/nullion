@@ -1,0 +1,123 @@
+[
+ {
+  "name": "C++11 memory model",
+  "aliases": [
+   "C11 memory model",
+   "C++ memory model",
+   "C/C++11 memory model"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Release consistency",
+  "aliases": [
+   "release consistency model",
+   "Gharachorloo release consistency"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "HRF (heterogeneous-race-free)",
+  "aliases": [
+   "HRF"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Itanium memory model",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LLVM memory model",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Lazy caching",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RISC-V RVWMO",
+  "aliases": [
+   "RVWMO",
+   "RISC-V memory model",
+   "RISC-V weak memory ordering"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Mixed consistency",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "x86-TSO",
+  "aliases": [
+   "Total store order",
+   "total store ordering",
+   "x86 total store ordering"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "DRF-1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SPARC-V9 memory model",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ARMv8",
+  "aliases": [
+   "ARM memory model",
+   "ARMv8 memory model",
+   "AArch64 memory model"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Vulkan memory model",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SPARC PSO",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SC-DRF",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Weak ordering",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RISC-V RVTSO",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HSA memory model",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "JavaScript memory model",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ARMv7 memory model",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

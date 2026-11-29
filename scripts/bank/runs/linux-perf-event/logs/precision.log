@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py linux-perf-event sample  [0s, exit 0]
+linux-perf-event: sampled 20 of 58 unconfirmed answers -> scripts/bank/mined/linux-perf-event/sample.json
+
+--- haiku call, 21s, exit 0, prompt 6655 chars, stdout 3625 chars
+; matches the scope's power/energy-pkg/ heisenbug example."}, "sched:sched_migrate_task": {"member": true, "tier_ok": true, "why": "Tracepoint in subsystem:event form; matches the scope's race example."}, "kmem:kmalloc": {"member": true, "tier_ok": true, "why": "Tracepoint in subsystem:event form that perf list shows for kmem; deep kernel internals, fits Heisenbug."}, "MEM_INST_RETIRED.ALL_LOADS": {"member": true, "tier_ok": true, "why": "Intel vendor PMU event name, documented in Intel's event listings. Uppercase here, but perf list prints it lowercase (mem_inst_retired.all_loads), so the bank may hold a case-only duplicate that should be merged. Heisenbug fits."}, "irq:irq_handler_entry": {"member": true, "tier_ok": true, "why": "Tracepoint in subsystem:event form that perf list shows; the bare irq_handler_entry alias is the same tracepoint. Fits Heisenbug."}, "L1-icache-load-misses": {"member": true, "tier_ok": true, "why": "Generic HW cache event listed by perf list; a systems-specialist name, so Memory leak is plausible."}, "power/energy-pkg/": {"member": true, "tier_ok": true, "why": "RAPL energy event perf list prints; matches the scope's heisenbug example."}, "LLC-store-misses": {"member": true, "tier_ok": true, "why": "Generic HW cache event listed by perf list; sibling of LLC-load-misses, fits Race condition."}, "power/energy-ram/": {"member": true, "tier_ok": true, "why": "RAPL energy event perf list prints; the same family as power/energy-pkg/, fits Heisenbug."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py linux-perf-event score  [0s, exit 0]
+linux-perf-event: precision 100% (20/20), tier ok 20/20
+

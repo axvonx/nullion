@@ -1,0 +1,102 @@
+{
+ "Widdershins": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists it as an API-spec renderer (OpenAPI to Markdown); the examples put it at Memory leak."
+ },
+ "Antora": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists it as a documentation-site builder that reads a docs source tree; the examples put it at Race condition."
+ },
+ "HeaderDoc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple's source-comment API reference generator for C and Objective-C headers; obscure enough for Race condition."
+ },
+ "Imagix 4D": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Commercial code-analysis tool that generates reference documentation from source; a deep cut, so Heisenbug fits."
+ },
+ "Swagger": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Counts as Swagger UI, an API-spec renderer in scope. The bare name is ambiguous with the spec format, which is Out, so the entry should resolve to the tool. Well known enough for Null pointer exception."
+ },
+ "kernel-doc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux kernel's source-comment API doc generator, named as such in kernel docs; specialist tier."
+ },
+ "Scaladoc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scala's source-comment API doc generator; known to Scala and JVM people, so Memory leak fits."
+ },
+ "pod2html": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Perl POD-to-documentation generator, a sibling of pod2man, which is in scope. It is a converter in form, so membership rests on the pod2man precedent."
+ },
+ "pydoc-markdown": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real Python docstring-to-Markdown generator. Comparable Python generators are placed at Null pointer exception (pdoc) or Memory leak (Epydoc); Heisenbug sits deeper than its peers."
+ },
+ "EDoc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Erlang's source-comment documentation generator; known to Erlang and systems people, so Memory leak fits."
+ },
+ "godoc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Go's documentation tool; the scope examples put it at Null pointer exception."
+ },
+ "RDoc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ruby's documentation generator; scope examples put it at Heisenbug."
+ },
+ "ronn": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Man-page generator listed in scope; the examples put it at Race condition."
+ },
+ "Sandcastle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft's .NET help generator, in scope as Sandcastle Help File Builder. The alias 'Sandcastle software' is a generic-noun phrasing and should be dropped. Leak is plausible for the .NET crowd."
+ },
+ "makeinfo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Texinfo's info-manual builder, named in scope; the examples put it at Heisenbug."
+ },
+ "DITA Open Toolkit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Toolkit that builds documentation output from a DITA source tree, which is In scope. The alias dita-ot is an abbreviation, so it stays. Specialist tier."
+ },
+ "Sphinx": {
+  "member": true,
+  "tier_ok": false,
+  "why": "In scope and a named documentation generator. The scope examples put Sphinx at Off-by-one (everyone names it), not Null pointer exception. Alias 'sphinx documentation generator' is a generic-noun phrasing and should be dropped; 'sphinx-doc' is fine."
+ },
+ "Noweb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Literate-programming tool whose weave step builds documentation from source; a deep cut, so Heisenbug fits."
+ },
+ "Docco": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Literate-style source documentation generator, a real named tool; specialist tier."
+ },
+ "pydoc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Python's built-in documentation tool; the scope examples put it at Null pointer exception."
+ }
+}

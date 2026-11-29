@@ -1,0 +1,56 @@
+{
+ "wiki": [
+  "Category:Parser generators"
+ ],
+ "heads": [
+  "parser generator",
+  "compiler-compiler",
+  "parser compiler"
+ ],
+ "trees": [
+  "kernel",
+  "src/bison",
+  "src/cpython",
+  "src/postgres",
+  "src/llvm"
+ ],
+ "covers": {
+  "LR and LALR generators": [
+   "Category:Parser generators",
+   "src/bison",
+   "src/postgres"
+  ],
+  "LL and recursive-descent generators": [
+   "Category:Parser generators",
+   "src/cpython"
+  ],
+  "Generators for Java and .NET": [
+   "Category:Parser generators",
+   "src/openjdk"
+  ],
+  "PEG generators": [
+   "Category:Parser generators",
+   "src/cpython"
+  ],
+  "General and GLR generators": [
+   "Category:Parser generators",
+   "src/llvm"
+  ],
+  "Editor and incremental generators": [
+   "Category:Parser generators",
+   "src/llvm"
+  ],
+  "Historical compiler-compilers": [
+   "Category:Parser generators",
+   "kernel"
+  ],
+  "Language-workbench generators": [
+   "Category:Parser generators",
+   "src/llvm"
+  ]
+ },
+ "context": [
+  "parser",
+  "grammar"
+ ]
+}

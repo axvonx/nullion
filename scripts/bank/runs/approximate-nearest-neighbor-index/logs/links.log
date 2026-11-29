@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 12s, exit 0, prompt 1990 chars, stdout 2240 chars
+rg/wiki/Ball_tree", "hnswlib": "https://github.com/nmslib/hnswlib", "FLANN": "https://github.com/flann-lib/flann", "KD-tree forest": null, "OPQ": null, "NMSLIB": "https://github.com/nmslib/nmslib", "Cross-polytope LSH": null, "Hierarchical k-means tree": null, "Inverted multi-index": null, "IVF-Flat": null, "ScaNN": "https://github.com/google-research/scann", "SimHash": "https://en.wikipedia.org/wiki/SimHash", "NSW": null, "Vamana": null, "E2LSH": null, "Multi-probe LSH": null, "Anisotropic quantization": null, "Random projection trees": null, "HNSW+PQ": null, "Composite quantization": null, "LSH Forest": null, "Puffinn": null, "Kernelized LSH": null, "Iterative quantization": null, "Priority search k-means tree": null, "Balanced box-decomposition tree": null, "Spill tree": null, "CAGRA": null, "KGraph": "https://github.com/aaalgo/kgraph", "NGT": "https://github.com/yahoojapan/NGT", "RaBitQ": "https://github.com/gaoj0017/RaBitQ", "spectral hashing": null, "NN-Descent": null, "DiskANN": "https://github.com/microsoft/DiskANN", "SPANN": null, "SPTAG": "https://github.com/microsoft/SPTAG", "FANNG": null, "FALCONN": "https://github.com/FALCONN-LIB/FALCONN", "FreshDiskANN": null, "USearch": "https://github.com/unum-cloud/usearch", "NeuralLSH": null, "Locally-adaptive vector quantization": null, "Bolt": null, "Quick ADC": null, "EFANNA": null, "GGNN": "https://github.com/cgtuebingen/ggnn", "SONG": null, "NSSG": null, "Starling": null, "BLISS": null, "additive quantization": null}}}}
+stderr: usage: 4788 in, 2914 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py approximate-nearest-neighbor-index  [3s, exit 0]
+wikipedia 6/6
+19/61 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 1, 'http 404': 1}
+1 links on other hosts left out → design/links/review.txt
+

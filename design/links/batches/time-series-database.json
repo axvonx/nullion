@@ -1,0 +1,317 @@
+{
+ "id": "time-series-database",
+ "prompt": "Name a time-series database",
+ "accepts": "Any named database or storage system designed primarily for timestamped measurements.",
+ "answers": [
+  {
+   "name": "InfluxDB",
+   "aliases": [
+    "Influx"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Prometheus",
+   "aliases": [
+    "Prometheus (software)",
+    "Prometheus TSDB",
+    "prom"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "TimescaleDB",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "kdb+",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "RRDtool",
+   "aliases": [
+    "rrd",
+    "Round Robin Database"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Whisper",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Gorilla",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Graphite",
+   "aliases": [
+    "Graphite (software)"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "QuestDB",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "OpenTSDB",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "VictoriaMetrics",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Druid",
+   "aliases": [
+    "Apache Druid"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "ClickHouse",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Amazon Timestream",
+   "aliases": [
+    "AWS Timestream",
+    "Timestream"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "TDengine",
+   "aliases": [
+    "TAOS"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "KairosDB",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "M3DB",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Azure Data Explorer",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Apache IoTDB",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Akumuli",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "InfluxDB IOx",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Riak TS",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Warp 10",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Hawkular Metrics",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "TSM",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "GreptimeDB",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "FiloDB",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "GridDB",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Wonderware Historian",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "IRONdb",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "QuasarDB",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "DolphinDB",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Beringei",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Atlas",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Gnocchi",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Monarch",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cortex",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Blueflood",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PI System",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Timely",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Grafana Mimir",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "pg_timeseries",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "SiriDB",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CeresDB",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "openGemini",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BTrDB",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Chronix",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "TsFile",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ceres",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Timestream for InfluxDB",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Proficy Historian",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "PHD Historian",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ModelarDB",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Arctic",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Canary Historian",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DalmatinerDB",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cyanite",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FAME",
+   "aliases": [
+    "FAME (database)"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

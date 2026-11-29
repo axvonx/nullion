@@ -1,0 +1,17 @@
+--- haiku call, 9s, exit 0, prompt 4286 chars, stdout 834 chars
+[20:42:05] [
+  {"name": "Bootstrap", "aliases": ["Bootstrap CSS", "Twitter Bootstrap", "Bootstrap 5"], "tier": "off-by-one"},
+  {"name": "Tailwind CSS", "aliases": ["Tailwind", "TailwindCSS"], "tier": "off-by-one"},
+  {"name": "Bulma", "aliases": ["Bulma CSS"], "tier": "off-by-one"},
+  {"name": "Foundation", "aliases": ["Foundation CSS", "ZURB Foundation", "Zurb Foundation"], "tier": "off-by-one"},
+  {"name": "Materialize", "aliases": ["Materialize CSS", "Materialize CSS framework"], "tier": "off-by-one"},
+  {"name": "Semantic UI", "aliases": ["SemanticUI", "Semantic"], "tier": "npe"},
+  {"name": "Pure", "aliases": ["Pure CSS", "PureCSS", "Pure.css"], "tier": "npe"},
+  {"name": "Skeleton", "aliases": ["Skeleton CSS", "Skeleton.css"], "tier": "npe"},
+  {"name": "UIkit", "aliases": ["UIkit 3", "UIkit CSS"], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py css-framework  [0s, exit 0]
+css-framework: 4 aliases, 5 new answers, 1 promoted from the Inbox
+

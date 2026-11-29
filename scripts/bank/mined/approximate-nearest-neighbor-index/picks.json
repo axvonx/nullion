@@ -1,0 +1,16 @@
+{
+ "womm_candidates": [
+  "LSH",
+  "product quantization",
+  "IVF",
+  "KD-tree",
+  "locality-sensitive hashing",
+  "RaBitQ"
+ ],
+ "bitflip_candidates": [
+  "RaBitQ",
+  "NN-Descent",
+  "spectral hashing",
+  "additive quantization"
+ ]
+}

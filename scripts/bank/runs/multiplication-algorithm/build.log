@@ -1,0 +1,33 @@
+drafted scripts/bank/scopes/multiplication-algorithm.md (LLM draft: the owner vetoes)
+
+== pipeline multiplication-algorithm: scripts/bank/pipeline.py multiplication-algorithm
+[multiplication-algorithm] plan: running...
+[multiplication-algorithm] plan: done in 27s
+[multiplication-algorithm] harvest: running...
+[multiplication-algorithm] harvest: done in 13s
+[multiplication-algorithm] filter: running...
+  multiplication-algorithm: batch-00.b: 0 kept
+  multiplication-algorithm: batch-00.a: 0 kept
+
+PIPELINE FAILED: GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 251 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest
+
+== pipeline multiplication-algorithm: scripts/bank/pipeline.py multiplication-algorithm
+[multiplication-algorithm] plan: done (skipped)
+[multiplication-algorithm] harvest: done (skipped)
+[multiplication-algorithm] filter: running...
+  multiplication-algorithm: batch-00.a: reused
+  multiplication-algorithm: batch-00.b: reused
+
+PIPELINE FAILED: GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 251 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest
+!! multiplication-algorithm: its plan's sources failed at filter (GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 251 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a l); redrafting the plan once
+
+== pipeline multiplication-algorithm (new plan): scripts/bank/pipeline.py multiplication-algorithm --from plan --force
+[multiplication-algorithm] plan: running...
+[multiplication-algorithm] plan: done in 25s
+[multiplication-algorithm] harvest: running...
+[multiplication-algorithm] harvest: done in 12s
+[multiplication-algorithm] filter: running...
+  multiplication-algorithm: batch-00.b: 0 kept
+  multiplication-algorithm: batch-00.a: 0 kept
+
+PIPELINE FAILED: GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 48 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest

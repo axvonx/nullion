@@ -1,0 +1,121 @@
+{
+ "logging-library": [
+  {
+   "name": "log4j",
+   "aliases": [
+    "Log4j 2"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Computer logging: \"Log4j\"",
+   "why": "Java logging framework, named by project"
+  },
+  {
+   "name": "SLF4J",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Computer logging: \"SLF4J\"",
+   "why": "Java facade over logging backends"
+  },
+  {
+   "name": "Apache Commons Logging",
+   "aliases": [
+    "commons-logging"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Computer logging: \"Apache Commons Logging\"",
+   "why": "Java logging facade, named in scope"
+  },
+  {
+   "name": "spdlog",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Repology epel_7 Development/Libraries: \"spdlog\"",
+   "why": "C++ logging library, named in scope"
+  },
+  {
+   "name": "Logbook",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Repology epel_7 Development/Libraries: \"python-logbook\"",
+   "why": "Python logging library by project name"
+  },
+  {
+   "name": "Twiggy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology epel_7 Development/Libraries: \"python-twiggy\"",
+   "why": "Python logging library by project name"
+  },
+  {
+   "name": "rlog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology epel_7 Development/Libraries: \"rlog\"",
+   "why": "C++ logging library by project name"
+  },
+  {
+   "name": "Vanessa logger",
+   "aliases": [
+    "vanessa_logger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Repology epel_7 Development/Libraries: \"vanessa_logger\"",
+   "why": "C logging library in vanessa_adt"
+  },
+  {
+   "name": "Python logging module",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/cpython: \"import logging\"",
+   "why": "standard Python logging module, named in scope"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "SLF4J",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Computer logging: \"SLF4J\"",
+   "why": "facade feels clever, widely used"
+  },
+  {
+   "name": "Twiggy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology epel_7 Development/Libraries: \"python-twiggy\"",
+   "why": "sounds obscure, actually a small Python library"
+  },
+  {
+   "name": "Logbook",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Repology epel_7 Development/Libraries: \"python-logbook\"",
+   "why": "plain-sounding pick that feels clever"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Vanessa logger",
+   "aliases": [
+    "vanessa_logger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Repology epel_7 Development/Libraries: \"vanessa_logger\"",
+   "why": "obscure C logger from a tiny ADT package"
+  },
+  {
+   "name": "rlog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology epel_7 Development/Libraries: \"rlog\"",
+   "why": "short, obscure C++ logger"
+  },
+  {
+   "name": "Twiggy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology epel_7 Development/Libraries: \"python-twiggy\"",
+   "why": "odd name, deep Python cut"
+  }
+ ]
+}

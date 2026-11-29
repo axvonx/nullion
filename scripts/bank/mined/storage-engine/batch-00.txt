@@ -1,0 +1,349 @@
+## source: mysql/mysql-server/storage (dir names)
+archive
+blackhole
+csv
+example
+federated
+heap
+innobase
+myisam
+myisammrg
+ndb
+perfschema
+secondary_engine_mock
+temptable
+## source: MariaDB/server/storage (dir names)
+archive
+blackhole
+columnstore
+connect
+csv
+duckdb
+example
+federated
+federatedx
+heap
+innobase
+maria
+mroonga
+myisam
+myisammrg
+oqgraph
+perfschema
+rocksdb
+sequence
+sphinx
+spider
+test_sql_discovery
+videx
+## source: facebook/mysql-8.0/storage (dir names)
+archive
+blackhole
+csv
+example
+federated
+heap
+innobase
+myisam
+myisammrg
+ndb
+perfschema
+temptable
+## source: percona/percona-server/storage (dir names)
+archive
+blackhole
+csv
+example
+federated
+heap
+innobase
+myisam
+myisammrg
+ndb
+perfschema
+rocksdb
+secondary_engine_mock
+temptable
+## source: postgres/postgres/src/backend/access (dir names)
+brin
+common
+gin
+gist
+hash
+heap
+index
+nbtree
+rmgrdesc
+sequence
+spgist
+table
+tablesample
+transam
+## source: ClickHouse/ClickHouse/src/Storages (dir names)
+ArrowFlight
+BigQuery
+Cache
+Distributed
+Elasticsearch
+FileLog
+Hive
+Kafka
+MaterializedView
+MergeTree
+MySQL
+NATS
+ObjectStorage
+ObjectStorageQueue
+PostgreSQL
+Pulsar
+RabbitMQ
+RocksDB
+Statistics
+Streaming
+System
+TimeSeries
+YTsaurus
+benchmarks
+examples
+fuzzers
+tests
+## source: Wikipedia Category:Data storage (article titles)
+3D optical data storage
+9-track tape
+AVCHD
+Ampex
+Analog recording
+Append-only
+Archival Disc
+Archival research
+Archive
+Atanasoff–Berry computer
+Audio Frequency Modulation
+BD-J
+Bioctl
+Bit cell
+Block (data storage)
+Blu-ray
+Broadcast Television Systems Inc.
+Broadcast automation
+Bubble memory
+Burney Collection of Newspapers
+CD Video
+CD-R
+CD-RW
+CD-i
+CDVD
+Capacitance Electronic Disc
+Card image
+Cartrivision
+Cauzin Softstrip
+Codex Digital
+Cold data
+Compact Video Cassette
+Compact disc
+Computer data storage
+Constant angular velocity
+Constant linear velocity
+Content format
+Content reference identifier
+Converged storage
+Copy-on-write
+D-1 (Sony)
+D-2 (video)
+D-3 (video)
+D-5 (Panasonic)
+D-VHS
+D6 HDTV VTR
+DIVX
+DNA digital data storage
+DV (video format)
+DVD
+DVD recorder
+DVD-RAM
+DVD-Video
+Dark data
+Data Storage Institute
+Data center management
+Data defined storage
+Data storage
+Datacomputer
+Degaussing
+Digital Tape Recording System
+Digital cassettes
+Digital-S
+Digital8
+Direct-attached storage
+Direct-to-disc recording
+DiscoVision
+Disk array
+Disk array controller
+Disk controller
+Disk quota
+Distributed block storage
+Double-density compact disc
+Drop-out compensator
+Drum memory
+DualDisc
+EIAJ-1
+Edge-notched card
+Editcam
+Eight-to-fourteen modulation
+Electronic Video Recording
+Electronic voice phenomenon
+Enhanced CD
+Enhanced Versatile Disc
+European Network of Official Authorities in Charge of Secret Police Files
+Everpure
+Fernseh
+Film stock
+Flash Core Module
+Flexplay
+Form (document)
+Forward Versatile Disc
+Game Boy Advance Video
+Guestbook
+HD-Rosetta
+HDCAM
+HDV
+Hard disk drive
+Harvard biphase
+Harvest now, decrypt later
+Hi8
+Hidden camera
+Hierarchical storage management
+High-Definition Versatile Disc
+Holographic data storage
+Hybrid disc
+Hyper CD-ROM
+IBM 7-track
+IBM 7302
+IBM FlashSystem
+IBM XIV Storage System
+IEEE Reynold B. Johnson Data Storage Device Technology Award
+IFrame (video format)
+ISO/IEC 7811
+ISO/IEC 7813
+ISO/IEC JTC 1/SC 23
+Image resolution
+In-situ processing
+Independent Reference Model
+Index card
+Interleaving (data)
+Iron(III) oxide
+Key Management Interoperability Protocol
+LS-R
+LV-ROM
+LaserDisc
+Laserfilm
+Limited Feedback Interaction
+Linear Tape-Open
+Lippmann plate
+Logical disk
+Logical volume management
+Loudness war
+M (videocassette format)
+MII (videocassette format)
+MOD and TOD
+Machine-readable medium and data
+Magnetic storage
+Magnetic-tape data storage
+Media Object Server
+Media preservation
+Memory access pattern
+Memory hierarchy
+MicroMV
+Microfilm reader
+Microform
+Microprinting
+MiniDVD
+MovieCD
+MultiLevel Recording
+Multipath I/O
+Murašû Archive
+NOS stereo technique
+Nearline storage
+Nitrocellulose
+ORTF stereo technique
+Object storage
+Optical disc drive
+Optical mark recognition
+Optical recording
+Optical storage
+P2 (storage media)
+PCM adaptor
+PXL2000
+Paper data storage
+Paper key
+Peep search
+Photographic film
+Portapak
+Precision Talent
+Punched tape
+Quantegy
+Quipu
+Qumulo
+Recording format
+Reference collection
+Ripping
+Rocking and rolling
+Rolling shutter
+Run-length limited
+SAF-TE
+SCSI Enclosure Services
+SelectaVision
+Single-instance storage
+Sky Q
+Slow fire
+Spatial application
+Stable storage
+Stacked Volumetric Optical Disc
+Standard RAID levels
+Storage Management Initiative – Specification
+Storage controller
+Storage efficiency
+Storage record
+Storage virtualization
+Stub file
+Studio recording
+Sudan Memory
+Super Density Disc
+Super Video CD
+Supercut
+Superformatting
+Superimposed code
+Symmetric Phase Recording
+TV-Anytime
+Tagged queuing
+Talkback (recording)
+Tape cartridge
+Tascam Digital Interface
+Television Electronic Disc
+Temporal resolution
+Thin provisioning
+TiVo
+Total Hi Def
+Track (moving medium)
+Ultra HD Blu-ray
+UltraRAM
+Universal Media Disc
+Universal credit card
+V-Cord
+Versatile Multilayer Disc
+Video CD
+Video Floppy
+Video High Density
+Video Single Disc
+Video camera
+Video server
+VideoNow
+Videodisc
+Vinum volume manager
+Volta Laboratory and Bureau
+Wall of Sound
+Warazan
+White Book (CD standard)
+Write Once Read Forever
+XDCAM
+ZX Microdrive
+## source: src/postgres (head nouns: storage engine, engine)
+     2  path engine

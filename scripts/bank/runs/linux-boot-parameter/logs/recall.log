@@ -1,0 +1,23 @@
+--- haiku call, 28s, exit 0, prompt 3775 chars, stdout 6140 chars
+d": "security mitigations and hardening", "depth": "deep"},
+{"name": "randomize_kstack_offset", "aliases": ["kstack offset"], "sub_kind": "security mitigations and hardening", "depth": "deep"},
+{"name": "slab_nomerge", "aliases": ["slab no merge"], "sub_kind": "security mitigations and hardening", "depth": "deep"},
+{"name": "enforcing", "aliases": ["selinux enforcing"], "sub_kind": "security modules and audit", "depth": "deep"},
+{"name": "security", "aliases": ["security="], "sub_kind": "security modules and audit", "depth": "deep"},
+{"name": "ima_policy", "aliases": ["ima policy"], "sub_kind": "security modules and audit", "depth": "deep"},
+{"name": "noapic", "aliases": ["no apic"], "sub_kind": "devices and buses", "depth": "deep"},
+{"name": "usbcore.autosuspend", "aliases": ["usbcore autosuspend"], "sub_kind": "devices and buses", "depth": "deep"},
+{"name": "init_on_free", "aliases": ["init on free"], "sub_kind": "security mitigations and hardening", "depth": "deep"},
+{"name": "slub_debug", "aliases": ["slub debug"], "sub_kind": "memory", "depth": "deep"},
+{"name": "nomodeset", "aliases": ["no modeset"], "sub_kind": "devices and buses", "depth": "deep"},
+{"name": "pcie_aspm", "aliases": ["pcie aspm"], "sub_kind": "devices and buses", "depth": "deep"},
+{"name": "page_alloc.shuffle", "aliases": ["page alloc shuffle"], "sub_kind": "memory", "depth": "deep"},
+{"name": "vsyscall", "aliases": ["vsyscall="], "sub_kind": "security mitigations and hardening", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 7s, exit 0, prompt 3903 chars, stdout 485 chars
+[20:50:36] [{"guess": "scsi_mod.scan", "member": true, "name": "scsi_mod.scan", "tier": "heisenbug", "why": "Documented in the kernel's kernel-parameters.txt as a SCSI core module parameter (sync, async or none) that is passed on the command line."}, {"guess": "slub_debug", "member": true, "name": "slub_debug", "tier": "race", "why": "Documented in the kernel's kernel-parameters.txt as a boot option that enables SLUB allocator debugging, with optional options and slab filters."}]
+
+

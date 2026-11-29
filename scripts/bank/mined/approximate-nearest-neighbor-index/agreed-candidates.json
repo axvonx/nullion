@@ -1,0 +1,60 @@
+{
+ "approximate-nearest-neighbor-index": [
+  {
+   "name": "HNSW",
+   "aliases": [
+    "Hierarchical Navigable Small World"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IVF",
+   "aliases": [
+    "inverted file"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LSH",
+   "aliases": [
+    "locality-sensitive hashing"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NSG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "product quantization",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IVF-PQ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IVF-Flat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RaBitQ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "spectral hashing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NN-Descent",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

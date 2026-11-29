@@ -1,0 +1,65 @@
+[
+ {
+  "name": "perf",
+  "aliases": [
+   "linux perf",
+   "perf tools"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "gprof",
+  "aliases": [
+   "GNU gprof",
+   "gnu profiler"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "cProfile",
+  "aliases": [
+   "cprofile",
+   "c profile"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Valgrind",
+  "aliases": [
+   "valgrind tools",
+   "valgrind suite"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "pprof",
+  "aliases": [
+   "go pprof",
+   "google pprof"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Java Flight Recorder",
+  "aliases": [
+   "JFR",
+   "jdk flight recorder"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Intel VTune",
+  "aliases": [
+   "VTune",
+   "Intel VTune Profiler"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DTrace",
+  "aliases": [
+   "Dynamic Tracing"
+  ],
+  "tier": "npe"
+ }
+]

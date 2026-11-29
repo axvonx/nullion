@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 15s, exit 0, prompt 1986 chars, stdout 3381 chars
+/Merkle%E2%80%93Hellman_knapsack_cryptosystem", "Decisional Bilinear Diffie-Hellman": null, "Hidden number problem": null, "Isomorphism of polynomials problem": null, "Quasi-cyclic syndrome decoding problem": null, "Gap closest vector problem": null, "Bounded distance decoding problem": null, "Unique shortest vector problem": null, "Shortest independent vectors problem": null, "Ideal shortest vector problem": null, "decisional composite residuosity": "https://en.wikipedia.org/wiki/Paillier_cryptosystem", "higher residuosity problem": null, "k-Linear assumption": null, "Hidden Field Equations Problem": null, "Diffie-Hellman Inversion Problem": null, "Gap Shortest Vector Problem": null, "Ring Short Integer Solution": null, "Module Short Integer Solution": null, "One-More RSA Inversion": null, "Decisional RSA Assumption": null, "Knowledge of Exponent Assumption": null, "Hyperelliptic Curve Discrete Logarithm Problem": null, "q-Diffie-Hellman exponent problem": null, "Bilinear Diffie-Hellman inversion": null, "Supersingular isogeny problem": "https://en.wikipedia.org/wiki/Supersingular_isogeny_key_exchange", "CSIDH group action problem": "https://en.wikipedia.org/wiki/CSIDH", "Computational supersingular isogeny problem": "https://en.wikipedia.org/wiki/Supersingular_isogeny_key_exchange", "Supersingular endomorphism ring problem": null, "Rank syndrome decoding problem": null, "Ring Learning Parity with Noise": null, "Ideal Learning With Errors": null, "Sub-group hiding": null}}}}
+stderr: usage: 5478 in, 3856 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py cryptographic-hardness-assumption  [0s, exit 0]
+wikipedia 18/18
+19/62 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 1}
+0 links on other hosts left out → design/links/review.txt
+

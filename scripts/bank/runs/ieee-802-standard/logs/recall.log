@@ -1,0 +1,21 @@
+--- haiku call, 33s, exit 0, prompt 3475 chars, stdout 6439 chars
+tching", "depth": "deep"},
+{"name": "802.11s", "aliases": ["mesh networking"], "sub_kind": "Wireless LAN", "depth": "deep"},
+{"name": "802.11p", "aliases": ["DSRC", "WAVE"], "sub_kind": "Wireless LAN", "depth": "deep"},
+{"name": "802.11u", "aliases": ["Hotspot 2.0", "HS2.0"], "sub_kind": "Wireless LAN", "depth": "deep"},
+{"name": "802.11v", "aliases": ["BSS transition"], "sub_kind": "Wireless LAN", "depth": "deep"},
+{"name": "802.11ay", "aliases": ["EDMG"], "sub_kind": "Wireless LAN", "depth": "deep"},
+{"name": "802.15.6", "aliases": ["BAN", "body area network"], "sub_kind": "Wireless personal area", "depth": "deep"},
+{"name": "802.16e", "aliases": ["mobile WiMAX"], "sub_kind": "Metropolitan and broadband", "depth": "deep"},
+{"name": "802.16m", "aliases": ["WiMAX 2"], "sub_kind": "Metropolitan and broadband", "depth": "deep"},
+{"name": "802.3ah", "aliases": ["EFM", "Ethernet in the First Mile"], "sub_kind": "Wired LAN", "depth": "deep"},
+{"name": "802.3an", "aliases": ["10GBASE-T"], "sub_kind": "Wired LAN", "depth": "deep"},
+{"name": "802.1Qaz", "aliases": ["ETS", "enhanced transmission selection"], "sub_kind": "Bridging and switching", "depth": "deep"},
+{"name": "802.3cg", "aliases": ["10BASE-T1L"], "sub_kind": "Wired LAN", "depth": "deep"},
+{"name": "802.1Qci", "aliases": ["per-stream filtering and policing"], "sub_kind": "Bridging and switching", "depth": "deep"},
+{"name": "802.1Qbu", "aliases": ["frame preemption"], "sub_kind": "Bridging and switching", "depth": "deep"}
+]
+stderr: usage: 2761 in, 8783 out
+--- haiku call, 11s, exit 0, prompt 3740 chars, stdout 2583 chars
+"Real IEEE 802.1 standard for generalized precision time synchronization (gPTP) in TSN."}, {"guess": "802.1Qbb", "member": true, "name": "802.1Qbb", "tier": "heisenbug", "why": "Real IEEE 802.1Q amendment defining priority-based flow control."}, {"guess": "802.11ay", "member": true, "name": "802.11ay", "tier": "heisenbug", "why": "Real IEEE 802.11 amendment for enhanced 60 GHz multi-gigabit operation."}, {"guess": "802.16e", "member": true, "name": "802.16e", "tier": "race", "why": "Real IEEE 802.16 amendment for mobile WiMAX."}, {"guess": "802.16m", "member": true, "name": "802.16m", "tier": "heisenbug", "why": "Real IEEE 802.16 amendment (WirelessMAN-Advanced) for IMT-Advanced systems."}, {"guess": "802.3an", "member": true, "name": "802.3an", "tier": "race", "why": "Real IEEE 802.3 amendment defining 10GBASE-T over twisted pair."}, {"guess": "802.1Qaz", "member": true, "name": "802.1Qaz", "tier": "heisenbug", "why": "Real IEEE 802.1Q amendment for Enhanced Transmission Selection and DCBX."}, {"guess": "802.3cg", "member": true, "name": "802.3cg", "tier": "heisenbug", "why": "Real IEEE 802.3 amendment for 10 Mb/s single-pair Ethernet for industrial and automotive use."}, {"guess": "802.1Qci", "member": true, "name": "802.1Qci", "tier": "heisenbug", "why": "Real IEEE 802.1Q amendment for per-stream filtering and policing in TSN."}, {"guess": "802.1Qbu", "member": true, "name": "802.1Qbu", "tier": "heisenbug", "why": "Real IEEE 802.1Q amendment for frame preemption in TSN."}]
+stderr: usage: 2942 in, 2524 out

@@ -1,0 +1,91 @@
+{
+ "numerical-quadrature-rule": [
+  {
+   "name": "trapezoidal rule",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "sparse-grid quadrature",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Gauss–Hermite quadrature",
+   "aliases": [
+    "Gauss-Hermite quadrature"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gauss–Laguerre quadrature",
+   "aliases": [
+    "Gauss-Laguerre quadrature"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gauss–Jacobi quadrature",
+   "aliases": [
+    "Gauss-Jacobi quadrature"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gauss–Kronrod",
+   "aliases": [
+    "Gauss-Kronrod"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "tanh–sinh quadrature",
+   "aliases": [
+    "tanh-sinh quadrature"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "sinh–sinh quadrature",
+   "aliases": [
+    "sinh-sinh quadrature"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "exp–sinh quadrature",
+   "aliases": [
+    "exp-sinh quadrature"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "van den Bos quadrature",
+   "aliases": [
+    "van den Bos rule"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "Gauss–Legendre quadrature",
+   "aliases": [
+    "Gauss-Legendre quadrature"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ooura Fourier integral quadrature",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "numerical-quadrature-rule": [
+   "quadrature"
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+[
+ {
+  "name": "syslog",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "gimli",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "vcpkg",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "portable-pty",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "regex-automata",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "lru-slab",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "mail-parser",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "libbpf-rs",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "calamine",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "v_htmlescape",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "globset",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "intrusive-collections",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "json5",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "base64",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "roaring",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "wasm-bindgen",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "matchit",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "stable_deref_trait",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "zmq",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "event-listener",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

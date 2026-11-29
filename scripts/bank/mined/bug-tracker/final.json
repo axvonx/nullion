@@ -1,0 +1,175 @@
+{
+ "bug-tracker": [
+  {
+   "name": "Bugzilla",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GitHub Issues",
+   "aliases": [
+    "GitHub issue tracker"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Trac",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mantis Bug Tracker",
+   "aliases": [
+    "Mantis",
+    "MantisBT"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Jira",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Debbugs",
+   "aliases": [
+    "Debian Bug Tracking System"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Flyspray",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Request Tracker",
+   "aliases": [
+    "RT"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Redmine",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "YouTrack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Linear",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Pivotal Tracker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Launchpad Bugs",
+   "aliases": [
+    "Launchpad"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GitLab Issues",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Gitea Issues",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bitbucket Issues",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Roundup",
+   "aliases": [
+    "Roundup Issue Tracker"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Savannah",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Monorail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Phabricator Maniphest",
+   "aliases": [
+    "Maniphest"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eventum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Scarab",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GNATS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bugs Everywhere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ditz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TicGit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Remedy",
+   "aliases": [
+    "BMC Remedy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM ClearQuest",
+   "aliases": [
+    "ClearQuest"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "bug-tracker": [
+   "bug",
+   "issue",
+   "tracker"
+  ]
+ }
+}

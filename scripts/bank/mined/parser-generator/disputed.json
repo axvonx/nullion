@@ -1,0 +1,66 @@
+[
+ {
+  "name": "Byacc",
+  "a": {
+   "name": "Byacc",
+   "aliases": [
+    "Berkeley Yacc"
+   ],
+   "judge": "race",
+   "evidence": "Berkeley Yacc",
+   "why": "separate yacc implementation, a named sub-kind"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "S/SL",
+  "a": {
+   "name": "S/SL",
+   "aliases": [
+    "S/SL programming language"
+   ],
+   "judge": "heisenbug",
+   "evidence": "S/SL programming language",
+   "why": "1960s string-based compiler-writing language"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SYNTAX",
+  "a": {
+   "name": "SYNTAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SYNTAX",
+   "why": "1960s compiler-compiler from the Cleary era"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Scannerless Boolean Parser",
+  "a": {
+   "name": "Scannerless Boolean Parser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scannerless Boolean Parser",
+   "why": "generator working on boolean grammars without a lexer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Spirit Parser Framework",
+  "a": {
+   "name": "Spirit Parser Framework",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spirit Parser Framework",
+   "why": "Boost Spirit grammar tools, named in scope"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

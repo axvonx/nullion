@@ -1,0 +1,626 @@
+## source: prometheus/prometheus/tsdb (dir names)
+agent
+chunkenc
+chunks
+compression
+docs
+encoding
+fileutil
+goversion
+index
+record
+testdata
+tombstones
+tsdbutil
+wlog
+## source: VictoriaMetrics/VictoriaMetrics/lib/storage (file names)
+block
+block_header
+block_header_test
+block_stream_merger
+block_stream_reader
+block_stream_reader_test
+block_stream_reader_timing_test
+block_stream_writer
+block_stream_writer_timing_test
+block_test
+date_metric_id_cache
+date_metric_id_cache_synctest_test
+date_metric_id_cache_test
+date_metric_id_cache_timing_test
+dedup
+dedup_test
+dedup_timing_test
+filenames
+index_db
+index_db_legacy
+index_db_legacy_test
+index_db_test
+index_db_timing_test
+inmemory_part
+inmemory_part_test
+inmemory_part_timing_test
+merge
+merge_test
+merge_timing_test
+metaindex_row
+metaindex_row_test
+metric_id_cache
+metric_id_cache_synctest_test
+metric_id_cache_test
+metric_id_cache_timing_test
+metric_name
+metric_name_search
+metric_name_test
+part
+part_header
+part_search
+part_search_test
+part_search_timing_test
+partition
+partition_search
+partition_search_test
+partition_test
+raw_block
+raw_row
+raw_row_test
+search
+search_synctest_test
+search_test
+search_timing_test
+storage
+storage_legacy
+storage_legacy_test
+storage_synctest_test
+storage_test
+storage_timing_test
+table
+table_search
+table_search_test
+table_search_timing_test
+table_test
+table_timing_test
+tag_filters
+tag_filters_test
+tag_filters_timing_test
+time
+time_test
+tsid
+tsid_test
+## source: ClickHouse/ClickHouse/src/Storages (dir names)
+ArrowFlight
+BigQuery
+Cache
+Distributed
+Elasticsearch
+FileLog
+Hive
+Kafka
+MaterializedView
+MergeTree
+MySQL
+NATS
+ObjectStorage
+ObjectStorageQueue
+PostgreSQL
+Pulsar
+RabbitMQ
+RocksDB
+Statistics
+Streaming
+System
+TimeSeries
+YTsaurus
+benchmarks
+examples
+fuzzers
+tests
+## source: oetiker/rrdtool-1.x/src (file names)
+Makefile
+compat-cloexec
+fnv
+get_ver
+gettext
+hash_32
+librrd
+librrd.pc
+mkstemp
+mutex
+optparse
+plbasename
+pngsize
+quicksort
+rrd
+rrd_cgi
+rrd_client
+rrd_config_bottom
+rrd_create
+rrd_daemon
+rrd_datalang
+rrd_diff
+rrd_dump
+rrd_error
+rrd_fetch
+rrd_fetch_cb
+rrd_fetch_libdbi
+rrd_first
+rrd_flushcached
+rrd_format
+rrd_gfx
+rrd_graph
+rrd_graph_helper
+rrd_hw
+rrd_hw_math
+rrd_hw_update
+rrd_i18n
+rrd_info
+rrd_is_thread_safe
+rrd_last
+rrd_lastupdate
+rrd_list
+rrd_modify
+rrd_nan_inf
+rrd_open
+rrd_parsetime
+rrd_rados
+rrd_resize
+rrd_restore
+rrd_rpncalc
+rrd_snprintf
+rrd_strtod
+rrd_thread_safe
+rrd_thread_safe_nt
+rrd_tool
+rrd_tune
+rrd_update
+rrd_utils
+rrd_version
+rrd_xport
+rrdupdate
+strftime
+unused
+win32comp
+## source: Wikipedia Category:Time series (article titles)
+ADF-GLS test
+Analysis of rhythmic variance
+Andrew C. Harvey
+Anomaly (natural sciences)
+Approximate entropy
+Arellano–Bond estimator
+Asymmetric cointegration
+Augmented Dickey–Fuller test
+Autocorrelation
+Autocorrelation technique
+Autocovariance
+Autoregressive conditional duration
+Autoregressive conditional heteroskedasticity
+Autoregressive fractionally integrated moving average
+Autoregressive model
+Autoregressive moving-average model
+BV4.1 (software)
+Bayesian structural time series
+Bayesian vector autoregression
+Bellman filter
+Berlin procedure
+Bispectrum
+Breusch–Godfrey test
+CARIACO Ocean Time Series Program
+CSSR algorithm
+Chain linking
+Chow test
+Christoph M. Schmidt
+Christopher A. Sims
+Clifford Hildreth
+Clive Granger
+Cochrane–Orcutt estimation
+Cointegration
+Convergent cross mapping
+Correlation function
+Correlogram
+CrateDB
+Cross-correlation matrix
+Cross-spectrum
+Cyclostationary process
+David Dickey
+David Forbes Hendry
+Decomposition of time series
+Deflator
+Demetra+
+Detrended fluctuation analysis
+Dickey–Fuller test
+Divisia index
+Donald Cochrane (economist)
+Durbin–Watson statistic
+Dynamic factor
+Dynamic mode decomposition
+Dynamic time warping
+EViews
+Economic data
+Electricity price forecasting
+Empirical orthogonal functions
+Epps effect
+Eric Ghysels
+Exponential smoothing
+FAME (database)
+First-hitting-time model
+Forecasting
+Fourier analysis
+Fractional Brownian motion
+Franklin M. Fisher
+General time- and transfer constant analysis
+Generalized least squares
+Granger causality
+Graphical time warping
+Graphite (software)
+Gretl
+Growth curve (statistics)
+Guy Orcutt
+Heart rate variability
+Helmut Lütkepohl
+Herman Wold
+Heteroskedasticity-consistent standard errors
+High frequency data
+Hildreth–Lu estimation
+Hjorth parameters
+Hodrick–Prescott filter
+Hurst exponent
+InfluxDB
+Innovation (signal processing)
+Interrupted time series
+JMP (statistical software)
+JMulTi
+James D. Hamilton
+James Durbin
+James H. Stock
+Jason Abrevaya
+Johansen test
+Journal of Time Series Analysis
+Jürgen Wolters
+KPSS test
+Kenneth F. Wallis
+Kernel (statistics)
+Kolmogorov–Zurbenko filter
+LIONsolver
+Lag operator
+Lag windowing
+Lawrence Klein
+Least-squares spectral analysis
+Linear trend estimation
+Ljung–Box test
+Logrank test
+Long-range dependence
+Long-tail traffic
+Lulu smoothing
+MATLAB
+Maple (software)
+Marc Nerlove
+Mark Thoma
+Mark Watson (economist)
+Matched filter
+Mathcad
+Maximum entropy spectral estimation
+Mean absolute error
+Mean absolute scaled error
+Measuring economic worth over time
+Microfit
+Moving average
+Moving average crossover
+Multidimensional panel data
+NCSS (statistical software)
+Newey–West estimator
+OSIsoft
+Orange (software)
+Order of integration
+Oscillator linewidth
+Panel analysis
+Panel data
+Partial autocorrelation function
+Partial correlation
+Paul Newbold
+Pentti Saikkonen
+Peter Phillips (economist)
+Peter Whittle (mathematician)
+Phase dispersion minimization
+Phylogenetic autocorrelation
+Plotly
+Political forecasting
+Portmanteau test
+Prais–Winsten estimation
+Prometheus (software)
+QuestDB
+RATS (software)
+RRDtool
+Random modulation
+Realized variance
+Recursive least squares filter
+Rescaled range
+Rising moving average
+Robert E. Hall
+Robert F. Engle
+SPSS
+Sample entropy
+Satellite image time series
+Seasonal adjustment
+Seasonal subseries plot
+Seasonally adjusted annual rate
+Secular variation
+Self-similar process
+Serena Ng
+Shazam (econometrics software)
+SigSpec
+Singular spectrum analysis
+Sinusoidal model
+Slepian function
+Smoothing
+Spectral density estimation
+Stata
+State observer
+Stationary distribution
+Stationary sequence
+Stationary subspace analysis
+Step detection
+Stochastic drift
+Structural break
+Superposed epoch analysis
+Søren Johansen
+TRAMO
+Thomas J. Sargent
+Time Warp Edit Distance
+Time reversibility
+Time series
+Time series database
+Time-series segmentation
+TimescaleDB
+Tisean
+Tjalling Koopmans
+Tracking signal
+Trend analysis
+Trend periodic nonstationary processes
+Trend-stationary process
+Turning point test
+Unevenly spaced time series
+Unit root
+Unit root test
+Variance decomposition of forecast errors
+Vector autoregression
+Walter Enders
+Wayne Fuller
+White noise
+Whittle likelihood
+Wold's theorem
+Wolfram Mathematica
+X-13ARIMA-SEATS
+Yoosoon Chang
+## source: Wikipedia Category:Multivariate time series (article titles)
+Bayesian vector autoregression
+British Household Panel Survey
+China Family Panel Studies
+Cross-National Equivalent File
+Cross-lagged panel model
+Cross-spectrum
+Dynamic time warping
+Epps effect
+Granger causality
+Graphical time warping
+Growth curve (statistics)
+Health Data Insight
+Household Finance and Consumption Survey (Ireland)
+Household, Income and Labour Dynamics in Australia Survey
+LISS panel
+LLMDB
+MarketPulse
+Multidimensional panel data
+Panel Study of Income Dynamics
+Panel analysis
+Panel data
+Partial likelihood methods for panel data
+Polish Panel Survey
+Singular spectrum analysis
+Socio-Economic Panel
+Stationary subspace analysis
+Structural break
+Superposed epoch analysis
+Survey of Income and Program Participation
+Survey on Household Income and Wealth
+Variance decomposition of forecast errors
+Vector autoregression
+## source: src/postgres (head nouns: database, storage engine)
+    68  current database
+    25  create database
+    24  within database
+    20  alter database
+    18  particular database
+    18  into database
+    16  pg_database
+    15  default database
+    12  than database
+    11  sql database
+    11  entire database
+    11  template database
+    11  created database
+    10  target database
+    10  relational database
+    10  existing database
+     9  access database
+     8  many database
+     8  individual database
+     7  across database
+     7  allows database
+     7  list database
+     7  different database
+     7  where database
+     7  restoring database
+     6  pg_stat_database
+     6  system database
+     6  initialize database
+     6  about database
+     6  creating database
+     6  change database
+     6  production database
+     6  remove database
+     5  object-relational database
+     5  managing database
+     5  at database
+     5  user database
+     5  since database
+     5  modify database
+     5  cause database
+     5  set database
+     5  dumped database
+     5  collection database
+     4  remote database
+     4  connect database
+     4  inside database
+     4  most database
+     4  privileges database
+     4  once database
+     4  large database
+     4  dump database
+     4  information about database
+     4  during database
+     4  subsequently created database
+     4  normal database
+     4  containing database
+     4  type database
+     4  start database
+     4  specifies database
+     4  restore database
+     4  original database
+     4  control database
+     3  postgresql database
+     3  local database
+     3  connected database
+     3  current_database
+     3  perform database
+     3  available database
+     3  outside database
+     3  monitoring database
+     3  another database
+     3  read-only database
+     3  query database
+     3  initialized database
+     3  source database
+     3  matching database
+     3  time zone database
+     3  zone database
+     3  active database
+     3  between database
+     3  role database
+     3  users database
+     3  caused database
+     3  are database
+     3  accessing database
+     3  newly created database
+     3  properties database
+     3  specify database
+     3  dropping database
+     3  causes database
+     3  test database
+     3  update database
+     3  main database
+     3  affect database
+     3  old database
+     3  what database
+     3  but database
+     3  starting database
+     3  damaged database
+     3  fresh database
+     3  empty database
+     3  subsequently-created database
+     3  associated database
+     3  specified database
+     3  lists database
+     3  clean database
+     3  analyze database
+     2  server database
+     2  switch database
+     2  establish database
+     2  select database
+     2  manipulate database
+     2  how many database
+     2  identify database
+     2  publisher database
+     2  creates database
+     2  complex database
+     2  write database
+     2  subsequent database
+     2  named database
+     2  object database
+     2  provide database
+     2  initial database
+     2  whether database
+     2  shared database
+     2  match database
+     2  populate database
+     2  enhance database
+     2  modifying database
+     2  functions database
+     2  usually database
+     2  originating database
+     2  unprivileged database
+     2  separate database
+     2  manages database
+     2  dropDatabase
+     2  alterDatabase
+     2  createDatabase
+     2  make database
+     2  ordinary database
+     2  standard system database
+     2  pristine database
+     2  copy database
+     2  additional database
+     2  whenever database
+     2  primary database
+     2  reports database
+     2  restores database
+     2  performed database
+     2  object-oriented database
+     2  locks database
+     2  running database
+     2  oid database
+     2  regression test database
+     2  severely damaged database
+     2  against database
+     2  concurrent database
+     2  been database
+     2  allowed database
+     2  provider database
+     2  my database
+     2  under database
+     2  down database
+     2  up database
+     2  tables database
+     2  matter database
+     2  execute database
+     2  either database
+     2  impact database
+     2  become database
+     2  live production database
+     2  reindex database
+     2  my_database
+     2  rebuild database
+     2  destination database
+     2  reconstruct database
+     2  mention database
+     2  truly empty database
+     2  exclude database
+     2  non-standard sql database
+     2  call database
+     2  override database
+     2  alter_database
+     2  wrong database
+     2  drop_database
+     2  create_database
+     2  dumping database
+## source: src/redis (head nouns: database, storage engine)
+     6  redis database
+     5  current database
+     4  loading database
+     3  specified database
+     2  flushed database
+     2  repldatabuf database
+     2  selected database
+     2  cron_dbs_per_call database
+     2  old database
+     2  save database
+     2  main database

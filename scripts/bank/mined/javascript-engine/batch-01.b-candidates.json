@@ -1,0 +1,13 @@
+{
+ "javascript-engine": [
+  {
+   "name": "QuickJS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Repology package pdfjs-quickjs (pdf.js QuickJS component)",
+   "why": "Bellard's engine, named in pdf.js"
+  }
+ ],
+ "womm_candidates": [],
+ "bitflip_candidates": []
+}

@@ -1,0 +1,72 @@
+[
+ {
+  "name": "PDP-11",
+  "aliases": [
+   "PDP11",
+   "PDP 11",
+   "pdp-11",
+   "Digital PDP-11"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PDP-8",
+  "aliases": [
+   "PDP8",
+   "PDP 8",
+   "pdp-8",
+   "Digital PDP-8"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "VAX",
+  "aliases": [
+   "VAX-11",
+   "VAX-11/780",
+   "VAX 11/780",
+   "Digital VAX"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PDP-10",
+  "aliases": [
+   "PDP10",
+   "PDP 10",
+   "pdp-10",
+   "DECsystem-10"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DECstation",
+  "aliases": [
+   "DECstation 3100",
+   "DEC station",
+   "DECstation 5000",
+   "DECStation"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PDP-1",
+  "aliases": [
+   "PDP1",
+   "PDP 1",
+   "pdp-1",
+   "Digital PDP-1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AlphaServer",
+  "aliases": [
+   "Alpha Server",
+   "DEC AlphaServer",
+   "Digital AlphaServer",
+   "alphaserver"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "name": "OrangeFS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OverlayFS",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Direct Rendering Manager",
+  "aliases": [
+   "DRM"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Ceph",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "exFAT",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AppArmor",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Bluetooth",
+  "aliases": [
+   "bluetooth stack",
+   "bluetooth support"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Yama",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "KCM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "memory hotplug",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "TUN/TAP",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "NILFS2",
+  "aliases": [
+   "NILFS"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Seccomp",
+  "aliases": [
+   "secure computing",
+   "seccomp-bpf"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Loadable kernel module",
+  "aliases": [
+   "modules",
+   "kernel modules",
+   "loadable modules",
+   "module support"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "SunRPC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "sysfs",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "mac80211",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "core scheduling",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "zonefs",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "XFS",
+  "aliases": [
+   "xfs filesystem",
+   "SGI XFS"
+  ],
+  "tier": "Memory leak"
+ }
+]

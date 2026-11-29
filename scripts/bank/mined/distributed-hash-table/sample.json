@@ -1,0 +1,108 @@
+[
+ {
+  "name": "CFS",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Ethereum discv4",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Kademlia",
+  "aliases": [
+   "Kad",
+   "Kademlia DHT"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Maglev hashing",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "BitTorrent Mainline DHT",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Coral",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Chord",
+  "aliases": [
+   "Chord DHT",
+   "Chord protocol"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Brunet",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Voldemort",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Tox DHT",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pastry's locality variant",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Bounded-load consistent hashing",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Murmur3Partitioner",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Accordion",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Overnet",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OceanStore",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Ethereum discv5",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OpenDHT",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Cycloid",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Chord successor list",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

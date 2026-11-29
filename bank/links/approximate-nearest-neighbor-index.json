@@ -1,0 +1,24 @@
+{
+ "prompt": "https://en.wikipedia.org/wiki/Nearest_neighbor_search",
+ "answers": {
+  "Annoy": "https://github.com/spotify/annoy",
+  "DiskANN": "https://github.com/microsoft/DiskANN",
+  "FAISS": "https://github.com/facebookresearch/faiss",
+  "FALCONN": "https://github.com/FALCONN-LIB/FALCONN",
+  "FLANN": "https://github.com/flann-lib/flann",
+  "GGNN": "https://github.com/cgtuebingen/ggnn",
+  "IVF": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
+  "KD-tree": "https://en.wikipedia.org/wiki/K-d_tree",
+  "KGraph": "https://github.com/aaalgo/kgraph",
+  "LSH": "https://en.wikipedia.org/wiki/Locality-sensitive_hashing",
+  "NGT": "https://github.com/yahoojapan/NGT",
+  "NMSLIB": "https://github.com/nmslib/nmslib",
+  "RaBitQ": "https://github.com/gaoj0017/RaBitQ",
+  "SPTAG": "https://github.com/microsoft/SPTAG",
+  "SimHash": "https://en.wikipedia.org/wiki/SimHash",
+  "USearch": "https://github.com/unum-cloud/usearch",
+  "ball tree": "https://en.wikipedia.org/wiki/Ball_tree",
+  "hnswlib": "https://github.com/nmslib/hnswlib",
+  "vp-tree": "https://en.wikipedia.org/wiki/Vantage-point_tree"
+ }
+}

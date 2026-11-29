@@ -1,0 +1,831 @@
+{
+ "computing-benchmark": [
+  {
+   "name": "LINPACK",
+   "aliases": [
+    "LINPACK benchmarks"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HPL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dhrystone",
+   "aliases": [
+    "Dhrystone benchmark"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "Whetstone",
+   "aliases": [
+    "Whetstone benchmark"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "CoreMark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STREAM",
+   "aliases": [
+    "STREAM benchmark"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Graph500",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SPEC CPU",
+   "aliases": [
+    "SPECint",
+    "SPECfp"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Geekbench",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TPC-C",
+   "aliases": [
+    "TPC-C benchmark"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TPC-W",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GLUE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SuperGLUE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MMLU",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HumanEval",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BIG-bench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MMMU",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Humanity's Last Exam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GPQA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TruthfulQA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IFEval",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BIG-Bench Hard",
+   "aliases": [
+    "BBH"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sysbench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "stress-ng",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prime95",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Phoronix Test Suite",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lmbench",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IOzone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bonnie++",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fio",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iperf",
+   "aliases": [
+    "iperf3"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "netperf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wrk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NAS Parallel Benchmarks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Unigine Superposition",
+   "aliases": [
+    "Superposition Benchmark"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unigine Heaven",
+   "aliases": [
+    "Heaven Benchmark"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PCMark",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AnTuTu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EEMBC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Super PI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SPECpower",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SPECvirt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HPC Challenge Benchmark",
+   "aliases": [
+    "HPC Challenge"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HPCG",
+   "aliases": [
+    "HPCG benchmark"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Livermore loops",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Iometer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NBench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Byte Sieve",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fhourstones",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Creative Computing Benchmark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Commercial Processing Workload",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transaction Processing over XML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HD Tach",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DiskSpd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Novabench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Y-cruncher",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VMmark",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "POPLmark challenge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PARSEC",
+   "aliases": [
+    "Princeton Application Repository for Shared-Memory Computers"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Khornerstone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tsung",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Web Polygraph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PostMark",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "filebench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dbench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ebizzy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fs_mark",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tiobench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hackbench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "interbench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "libmicro",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xbench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "stressapptest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vdbench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IOR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mdtest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GFXBench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clpeak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vkmark",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GpuTest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kdiskmark",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SMHasher",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NoSQLBench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "uperf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UnixBench",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CRUXEval",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LongBench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InfiniteBench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RULER",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C-Eval",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AGIEval",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LegalBench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "3DMark",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Server Efficiency Rating Tool",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows System Assessment Tool",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WorldBench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HINT",
+   "aliases": [
+    "Hierarchical INTegration"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Rugg/Feldman benchmarks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PerfKitBenchmarker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Webbench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FFSB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "blogbench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "llcbench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RAMspeed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pmbw",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Himeno benchmark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C-Ray",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GPMark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lzbench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CodeXGLUE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tinyBenchmarks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SCROLLS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMMLU",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EQ-Bench",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JSONSchemaBench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Putnam-AXIOM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LingOly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BABILong",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Metabench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MLPerf",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SciMark",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bonnie",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HammerDB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tinymembench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MemTest86",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Unigine Valley",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Unigine Tropics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unigine Sanctuary",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPECviewperf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cinebench",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "glmark2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vkpeak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Octane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JetStream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TPC-H",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TPC-DS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TPC-E",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pgbench",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "YCSB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ttcp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nuttcp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "siege",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "httperf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vegeta",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SPECweb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SPECjbb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MBPP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HellaSwag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MMLU-Pro",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MMLU-Redux",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Belebele",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QASMBench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DAWNBench",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LFR benchmark",
+   "aliases": [
+    "Lancichinetti-Fortunato-Radicchi benchmark",
+    "Lancichinetti–Fortunato–Radicchi benchmark"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "redis-benchmark",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "perftest",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_context": {
+  "computing-benchmark": [
+   "benchmark"
+  ]
+ }
+}

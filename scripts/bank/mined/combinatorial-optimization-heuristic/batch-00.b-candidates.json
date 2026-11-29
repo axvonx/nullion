@@ -1,0 +1,231 @@
+{
+ "combinatorial-optimization-heuristic": [
+  {
+   "name": "simulated annealing",
+   "judge": "off-by-one",
+   "evidence": "Heuristic algorithms: Simulated annealing",
+   "why": "named metaheuristic, nearly universal",
+   "aliases": []
+  },
+  {
+   "name": "tabu search",
+   "judge": "npe",
+   "evidence": "Heuristic algorithms: Tabu search",
+   "why": "named metaheuristic many know",
+   "aliases": []
+  },
+  {
+   "name": "GRASP",
+   "aliases": [
+    "greedy randomized adaptive search procedure"
+   ],
+   "judge": "npe",
+   "evidence": "Combinatorial optimization: Greedy randomized adaptive search procedure",
+   "why": "multistart metaheuristic, known to specialists"
+  },
+  {
+   "name": "Kernighan-Lin algorithm",
+   "aliases": [
+    "Kernighan-Lin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Combinatorial optimization: Kernighan–Lin algorithm",
+   "why": "graph partitioning heuristic, deep cut"
+  },
+  {
+   "name": "Lin-Kernighan heuristic",
+   "aliases": [
+    "Lin-Kernighan"
+   ],
+   "judge": "npe",
+   "evidence": "Heuristic algorithms: Lin–Kernighan heuristic",
+   "why": "famous TSP local search"
+  },
+  {
+   "name": "hill climbing",
+   "judge": "off-by-one",
+   "evidence": "Heuristic algorithms: Hill climbing",
+   "why": "basic local search, first thing named",
+   "aliases": []
+  },
+  {
+   "name": "2-opt",
+   "judge": "off-by-one",
+   "evidence": "Combinatorial optimization: 2-opt",
+   "why": "standard routing move, widely known",
+   "aliases": []
+  },
+  {
+   "name": "3-opt",
+   "judge": "leak",
+   "evidence": "Heuristic algorithms: 3-opt",
+   "why": "routing move, known to routing people",
+   "aliases": []
+  },
+  {
+   "name": "greedy algorithm",
+   "judge": "off-by-one",
+   "evidence": "Combinatorial optimization: Greedy algorithm",
+   "why": "construction rule everyone names first",
+   "aliases": []
+  },
+  {
+   "name": "nearest neighbour algorithm",
+   "aliases": [
+    "nearest neighbor algorithm"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Heuristic algorithms: Nearest neighbour algorithm",
+   "why": "classic TSP construction heuristic"
+  },
+  {
+   "name": "random search",
+   "judge": "off-by-one",
+   "evidence": "Heuristic algorithms: Random search",
+   "why": "baseline method most people know",
+   "aliases": []
+  },
+  {
+   "name": "local search",
+   "judge": "off-by-one",
+   "evidence": "Heuristic algorithms: Local search (optimization)",
+   "why": "generic method family, common name",
+   "aliases": []
+  },
+  {
+   "name": "late acceptance hill climbing",
+   "judge": "race",
+   "evidence": "Heuristic algorithms: Late acceptance hill climbing",
+   "why": "named variant, specialists know it",
+   "aliases": []
+  },
+  {
+   "name": "variable neighborhood search",
+   "aliases": [
+    "variable neighbourhood search"
+   ],
+   "judge": "leak",
+   "evidence": "Combinatorial optimization: Variable neighborhood search",
+   "why": "named metaheuristic, operations research staple"
+  },
+  {
+   "name": "guided local search",
+   "judge": "heisenbug",
+   "evidence": "Heuristics: Guided local search",
+   "why": "penalty-memory local search, deep internals",
+   "aliases": []
+  },
+  {
+   "name": "cross-entropy method",
+   "judge": "heisenbug",
+   "evidence": "Heuristics: Cross-entropy method",
+   "why": "sampling-based optimiser, specialist field",
+   "aliases": []
+  },
+  {
+   "name": "extremal optimization",
+   "judge": "race",
+   "evidence": "Heuristics: Extremal optimization",
+   "why": "named physics-inspired metaheuristic",
+   "aliases": []
+  },
+  {
+   "name": "hyper-heuristic",
+   "judge": "race",
+   "evidence": "Heuristics: Hyper-heuristic",
+   "why": "framework choosing heuristics, specialists know",
+   "aliases": []
+  },
+  {
+   "name": "brain storm optimization algorithm",
+   "judge": "heisenbug",
+   "evidence": "Heuristic algorithms: Brain storm optimization algorithm",
+   "why": "named swarm-style metaheuristic, obscure",
+   "aliases": []
+  },
+  {
+   "name": "social cognitive optimization",
+   "judge": "heisenbug",
+   "evidence": "Heuristics: Social cognitive optimization",
+   "why": "named metaheuristic, paper-level",
+   "aliases": []
+  },
+  {
+   "name": "Luus-Jaakola",
+   "judge": "heisenbug",
+   "evidence": "Heuristic algorithms: Luus–Jaakola",
+   "why": "random-search method, deep cut",
+   "aliases": []
+  },
+  {
+   "name": "multi-swarm optimization",
+   "judge": "heisenbug",
+   "evidence": "Heuristic algorithms: Multi-swarm optimization",
+   "why": "named swarm variant, deep cut",
+   "aliases": []
+  },
+  {
+   "name": "rider optimization algorithm",
+   "judge": "heisenbug",
+   "evidence": "Heuristic algorithms: Rider optimization algorithm",
+   "why": "named metaheuristic from papers",
+   "aliases": []
+  },
+  {
+   "name": "Minimum Population Search",
+   "judge": "heisenbug",
+   "evidence": "Heuristic algorithms: Minimum Population Search",
+   "why": "named metaheuristic, literature only",
+   "aliases": []
+  },
+  {
+   "name": "multi-fragment algorithm",
+   "judge": "race",
+   "evidence": "Combinatorial algorithms: Multi-fragment algorithm",
+   "why": "greedy-edge TSP construction heuristic",
+   "aliases": []
+  },
+  {
+   "name": "largest differencing method",
+   "judge": "race",
+   "evidence": "Combinatorial optimization: Largest differencing method",
+   "why": "Karmarkar-Karp partitioning heuristic",
+   "aliases": []
+  },
+  {
+   "name": "modified due-date scheduling heuristic",
+   "judge": "race",
+   "evidence": "Combinatorial optimization: Modified due-date scheduling heuristic",
+   "why": "named scheduling heuristic, specialist",
+   "aliases": []
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "extremal optimization",
+   "why": "sounds clever, widely reached for"
+  },
+  {
+   "name": "late acceptance hill climbing",
+   "why": "sounds clever, known to few"
+  },
+  {
+   "name": "brain storm optimization algorithm",
+   "why": "sounds clever, looks obscure"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "largest differencing method",
+   "why": "delightful, few have heard it"
+  },
+  {
+   "name": "Luus-Jaakola",
+   "why": "delightful name, deep cut"
+  },
+  {
+   "name": "social cognitive optimization",
+   "why": "delightful, plausible-sounding paper method"
+  }
+ ]
+}

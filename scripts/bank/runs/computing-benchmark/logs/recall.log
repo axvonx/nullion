@@ -1,0 +1,16 @@
+--- haiku call, 36s, exit 0, prompt 3329 chars, stdout 9242 chars
+"deep"},
+{"name": "SunSpider", "aliases": ["Sunspider", "SunSpider benchmark", "sunspider javascript benchmark", "SunSpider 1.0"], "sub_kind": "embedded and mobile", "depth": "deep"},
+{"name": "DAWNBench", "aliases": ["DAWN Bench", "dawnbench", "Stanford DAWNBench", "DAWN benchmark"], "sub_kind": "machine learning and AI", "depth": "deep"},
+{"name": "SuperGLUE", "aliases": ["Super GLUE", "superglue benchmark", "SuperGLUE NLP benchmark", "Super-GLUE"], "sub_kind": "machine learning and AI", "depth": "deep"},
+{"name": "ILSVRC", "aliases": ["ImageNet ILSVRC", "ImageNet Large Scale Visual Recognition Challenge", "ILSVRC 2012", "ImageNet challenge"], "sub_kind": "machine learning and AI", "depth": "deep"},
+{"name": "HPCG", "aliases": ["High Performance Conjugate Gradient", "HPCG benchmark", "hpcg", "HPCG Top500 benchmark"], "sub_kind": "quantum and HPC", "depth": "deep"},
+{"name": "Graph500", "aliases": ["Graph 500", "graph500 benchmark", "Graph500 BFS", "graph 500 benchmark"], "sub_kind": "quantum and HPC", "depth": "deep"},
+{"name": "HPCC", "aliases": ["HPC Challenge", "HPC Challenge benchmark", "HPCC benchmark", "hpcc suite"], "sub_kind": "quantum and HPC", "depth": "deep"},
+{"name": "SPEC MPI2007", "aliases": ["SPEC MPI", "SPECmpi2007", "SPEC MPI 2007", "specmpi"], "sub_kind": "quantum and HPC", "depth": "deep"},
+{"name": "QASMBench", "aliases": ["QASM Bench", "qasmbench", "QASMBench quantum benchmark", "QASM benchmark suite"], "sub_kind": "quantum and HPC", "depth": "deep"}
+]
+stderr: usage: 2577 in, 9582 out
+--- haiku call, 6s, exit 0, prompt 3494 chars, stdout 1097 chars
+[{"guess": "SPEC SFS", "member": true, "name": "SPEC SFS", "tier": "leak", "why": "SPEC's standard file-server benchmark suite (SFS 2014), used to measure NFS and SMB storage performance."}, {"guess": "Vellamo", "member": true, "name": "Vellamo", "tier": "race", "why": "Qualcomm's mobile browser and device benchmark suite for measuring Android performance."}, {"guess": "Kraken", "member": true, "name": "Kraken", "tier": "leak", "why": "Mozilla's JavaScript benchmark suite for measuring browser JavaScript engine performance."}, {"guess": "SunSpider", "member": true, "name": "SunSpider", "tier": "npe", "why": "WebKit's JavaScript benchmark suite, widely used to measure browser JavaScript speed."}, {"guess": "ILSVRC", "member": true, "name": "ILSVRC", "tier": "race", "why": "The ImageNet Large Scale Visual Recognition Challenge, a named machine-learning benchmark that the scope explicitly includes."}, {"guess": "SPEC MPI2007", "member": true, "name": "SPEC MPI2007", "tier": "heisenbug", "why": "SPEC's benchmark suite for measuring MPI parallel computing performance on HPC systems."}]
+stderr: usage: 2675 in, 1081 out

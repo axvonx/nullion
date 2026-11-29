@@ -1,0 +1,90 @@
+{
+ "elliptic-curve": [
+  {
+   "name": "secp256k1",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "P-256",
+   "aliases": [
+    "secp256r1"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Curve25519",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "P-384",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "BLS12-381",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Curve448",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BN254",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Grumpkin",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "FourQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "BLS12-377",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BLS24-315",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BLS24-317",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BW6-633",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "BW6-761",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stark curve",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  }
+ ],
+ "_context": {
+  "elliptic-curve": [
+   "elliptic"
+  ]
+ }
+}

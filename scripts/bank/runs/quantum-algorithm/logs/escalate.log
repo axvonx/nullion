@@ -1,0 +1,14 @@
+--- gemini via claude:claude-haiku-5-5 call, 17s, exit 0, prompt 4477 chars, stdout 1043 chars
+[21:05:54] Both files are written, but I couldn't run the JSON validation because Bash is disabled in this session. I checked the JSON by eye; it should parse, but please run `python3 -I -c "import json;json.load(open(...))"` on both files before the pipeline reads them.
+
+**Counts:** kept 1 (high confidence), low 1, dropped 0.
+
+**Decisions:**
+
+1. **Quantum walk search**: kept, judge `heisenbug`. The scope lists it by name under Walks and minimum finding, and the batch file has the evidence line. Pass a said `leak` and pass b said `heisenbug`. I went with `heisenbug` because it sits next to Szegedy's walk in the scope, and only specialists would name it.
+
+2. **Continuous-time quantum walk**: kept with `"confidence": "low"`, judge `race`. The batch has the evidence line, and it has its own literature (Farhi–Gutmann). But the scope doesn't list it, and it is closer to a computational model than an algorithm. That is a call for you, so it goes to the Inbox.
+
+`resolved-aliases.json` is `{}`, since neither pass proposed any aliases.
+
+

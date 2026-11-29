@@ -1,0 +1,108 @@
+[
+ {
+  "name": "node-store-misses",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "major-faults",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "mem-loads",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ex_ret_brn_misp",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "task-clock",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "dTLB-load-misses",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "uncore_imc/cas_count_write/",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "sched:sched_switch",
+  "aliases": [
+   "sched_switch"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "branch-misses",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "node-load-misses",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "stalled-cycles-frontend",
+  "aliases": [
+   "idle-cycles-frontend"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "power/energy-cores/",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "sched:sched_migrate_task",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "kmem:kmalloc",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MEM_INST_RETIRED.ALL_LOADS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "irq:irq_handler_entry",
+  "aliases": [
+   "irq_handler_entry"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "L1-icache-load-misses",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "power/energy-pkg/",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LLC-store-misses",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "power/energy-ram/",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

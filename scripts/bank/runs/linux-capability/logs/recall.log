@@ -1,0 +1,14 @@
+--- haiku call, 30s, exit 0, prompt 3980 chars, stdout 5630 chars
+y", "depth": "deep"},
+{"name": "CAP_MAC_ADMIN", "aliases": ["mac_admin", "cap_mac_admin", "MAC_ADMIN"], "sub_kind": "devices and kernel interfaces", "depth": "deep"},
+{"name": "CAP_CHECKPOINT_RESTORE", "aliases": ["checkpoint_restore", "cap_checkpoint_restore", "CHECKPOINT_RESTORE"], "sub_kind": "audit and observability", "depth": "deep"},
+{"name": "CAP_WAKE_ALARM", "aliases": ["wake_alarm", "cap_wake_alarm", "WAKE_ALARM"], "sub_kind": "resources and scheduling", "depth": "deep"},
+{"name": "CAP_SYS_TTY_CONFIG", "aliases": ["sys_tty_config", "cap_sys_tty_config", "SYS_TTY_CONFIG"], "sub_kind": "devices and kernel interfaces", "depth": "deep"},
+{"name": "CAP_MAC_OVERRIDE", "aliases": ["mac_override", "cap_mac_override", "MAC_OVERRIDE"], "sub_kind": "devices and kernel interfaces", "depth": "deep"},
+{"name": "CAP_BLOCK_SUSPEND", "aliases": ["block_suspend", "cap_block_suspend", "BLOCK_SUSPEND"], "sub_kind": "resources and scheduling", "depth": "deep"},
+{"name": "CAP_LINUX_IMMUTABLE", "aliases": ["linux_immutable", "cap_linux_immutable", "LINUX_IMMUTABLE"], "sub_kind": "file access", "depth": "deep"},
+{"name": "CAP_FSETID", "aliases": ["fsetid", "cap_fsetid", "FSETID"], "sub_kind": "file access", "depth": "deep"},
+{"name": "CAP_AUDIT_READ", "aliases": ["audit_read", "cap_audit_read", "AUDIT_READ"], "sub_kind": "audit and observability", "depth": "deep"},
+{"name": "CAP_IPC_OWNER", "aliases": ["ipc_owner", "cap_ipc_owner", "IPC_OWNER"], "sub_kind": "file access", "depth": "deep"}
+]
+stderr: usage: 3067 in, 8333 out

@@ -1,0 +1,228 @@
+{
+ "conflict-free-replicated-data-type": [
+  {
+   "name": "G-Counter",
+   "aliases": [
+    "grow-only counter"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "named counter design"
+  },
+  {
+   "name": "PN-Counter",
+   "aliases": [
+    "positive-negative counter"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "named counter design"
+  },
+  {
+   "name": "G-Set",
+   "aliases": [
+    "grow-only set"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named set design"
+  },
+  {
+   "name": "OR-Set",
+   "aliases": [
+    "Observed-remove set"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "named set design"
+  },
+  {
+   "name": "LWW-Register",
+   "aliases": [
+    "Last-writer-wins register"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "named register design"
+  },
+  {
+   "name": "2P-Set",
+   "aliases": [
+    "Two-phase set"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named set design"
+  },
+  {
+   "name": "LWW-Element-Set",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named set design"
+  },
+  {
+   "name": "MV-Register",
+   "aliases": [
+    "Multi-value register"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named register design"
+  },
+  {
+   "name": "RGA",
+   "aliases": [
+    "Replicated Growable Array"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named sequence design"
+  },
+  {
+   "name": "Logoot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named sequence design"
+  },
+  {
+   "name": "LSEQ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named sequence design"
+  },
+  {
+   "name": "Treedoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named sequence design"
+  },
+  {
+   "name": "Causal Tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named sequence design"
+  },
+  {
+   "name": "WOOT",
+   "aliases": [
+    "WithOut Operational Transformation"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named text design"
+  },
+  {
+   "name": "YATA",
+   "aliases": [
+    "Yet Another Transformation Approach"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named text design (Yjs)"
+  },
+  {
+   "name": "Peritext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named rich-text design"
+  },
+  {
+   "name": "JSON CRDT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named document design (Kleppmann)"
+  },
+  {
+   "name": "Riak DT map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named map design (Riak)"
+  },
+  {
+   "name": "Bounded counter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named counter design"
+  },
+  {
+   "name": "Kleppmann's replicated tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named tree design with moves"
+  },
+  {
+   "name": "CmRDT",
+   "aliases": [
+    "op-based CRDT"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named CRDT family"
+  },
+  {
+   "name": "CvRDT",
+   "aliases": [
+    "state-based CRDT"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named CRDT family"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Treedoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "obscure-sounding sequence design players reach for"
+  },
+  {
+   "name": "Logoot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "obscure-sounding sequence design players reach for"
+  },
+  {
+   "name": "Causal Tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "sounds niche, widely cited"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Kleppmann's replicated tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "deep, specialist tree design"
+  },
+  {
+   "name": "Bounded counter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "rare counter variant"
+  },
+  {
+   "name": "Riak DT map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "product-internal map type"
+  }
+ ]
+}

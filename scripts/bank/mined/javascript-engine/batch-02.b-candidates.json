@@ -1,0 +1,86 @@
+{
+ "javascript-engine": [
+  {
+   "name": "V8",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia JavaScript engines: V8 (JavaScript engine)",
+   "why": "Chrome and Node.js engine"
+  },
+  {
+   "name": "SpiderMonkey",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia JavaScript engines: SpiderMonkey",
+   "why": "Firefox's engine"
+  },
+  {
+   "name": "Nashorn",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia JavaScript engines: Nashorn (JavaScript engine)",
+   "why": "JDK-embedded engine, JDK 8 to 14"
+  },
+  {
+   "name": "Rhino",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia JS engines: Rhino (JavaScript engine); repology rhino",
+   "why": "Mozilla's Java engine"
+  },
+  {
+   "name": "JerryScript",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia JavaScript engines: JerryScript",
+   "why": "IoT-sized engine"
+  },
+  {
+   "name": "Espruino",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia JavaScript engines: Espruino",
+   "why": "Microcontroller JavaScript engine"
+  },
+  {
+   "name": "Chakra",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia JS engines: Chakra (JavaScript engine)",
+   "why": "Microsoft Edge's engine"
+  },
+  {
+   "name": "JScript",
+   "aliases": [
+    "JScript .NET"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia JS engines: JScript, JScript .NET",
+   "why": "Windows Script Host and old IE"
+  },
+  {
+   "name": "QtScript",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia JavaScript engines: QtScript",
+   "why": "Qt's embedded engine"
+  },
+  {
+   "name": "Tamarin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia JS engines: Tamarin (software)",
+   "why": "Mozilla's ECMAScript VM"
+  }
+ ],
+ "womm_candidates": [
+  "Espruino",
+  "JScript",
+  "Nashorn"
+ ],
+ "bitflip_candidates": [
+  "Tamarin",
+  "QtScript",
+  "Chakra"
+ ]
+}

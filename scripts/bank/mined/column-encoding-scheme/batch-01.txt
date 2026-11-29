@@ -1,0 +1,147 @@
+## source: kernel (head nouns: encoding, packing)
+    14  s_encoding
+    12  cbcr encoding
+    10  v4l2_ycbcr_encoding
+     8  hsv encoding
+     6  v4l2_hsv_encoding
+     6  size encoding
+     6  utf-8 encoding
+     5  different encoding
+     5  BTF_INT_ENCODING
+     5  page size encoding
+     5  type encoding
+     5  bit encoding
+     5  default packing
+     5  length encoding
+     5  btrfs_file_extent_other_encoding
+     5  character encoding
+     5  instruction encoding
+     4  ceph_start_encoding
+     4  supported encoding
+     4  set encoding
+     4  used encoding
+     4  video encoding
+     4  mpeg encoding
+     4  audio encoding
+     3  supports encoding
+     3  deprecated encoding
+     3  pixel encoding
+     3  EXT4_TUNE_FL_ENCODING
+     3  run length encoding
+     3  sb_has_strict_encoding
+     3  sb_has_encoding
+     3  match encoding
+     3  byte encoding
+     3  SD_ASYM_PACKING
+     3  color encoding
+     3  hexadecimal encoding
+     3  above encoding
+     3  mpeg audio encoding
+     3  following encoding
+     2  iphc encoding
+     2  tag encoding
+     2  handle encoding
+     2  reserved encoding
+     2  command encoding
+     2  btf encoding
+     2  V4L2_CID_MPEG_AUDIO_ENCODING
+     2  V4L2_CID_MPEG_VIDEO_ENCODING
+     2  v4l2_mpeg_audio_encoding
+     2  v4l2_mpeg_video_encoding
+     2  actual encoding
+     2  field encoding
+     2  change encoding
+     2  other_encoding
+     2  just encoding
+     2  compressor encoding
+     2  bch encoding
+     2  bitfield packing
+     2  generic bitfield packing
+     2  strict_encoding
+     2  error encoding
+     2  CEPHFS_FEATURE_REPLY_ENCODING
+     2  incompatible encoding
+     2  delta encoding
+     2  bitfield encoding
+     2  strict encoding
+     2  support encoding
+     2  inode encoding
+     2  ucs encoding
+     2  string encoding
+     2  watchpoint encoding
+     2  sched_smt_asym_packing
+     2  sd_asym_packing
+     2  COLOR_ENCODING
+     2  mpeg-2 video encoding
+     2  register encoding
+     2  provides encoding
+     2  instruction set encoding
+     2  indicate encoding
+     2  generic-radix-tree packing
+     2  default hsv encoding
+     2  another supported encoding
+     2  efficient packing
+     2  resume encoding
+     2  allow encoding
+     2  decoding encoding
+     2  mpeg video encoding
+     2  correct character encoding
+     2  colorspace encoding
+     2  represents encoding
+     2  between encoding
+## source: src/postgres (head nouns: encoding, packing)
+    18  database encoding
+    14  character set encoding
+    14  set encoding
+     8  server encoding
+     7  client encoding
+     7  character encoding
+     6  client_encoding
+     5  default encoding
+     5  multibyte encoding
+     4  utf-8 encoding
+     4  current client encoding
+     3  destination encoding
+     3  source encoding
+     3  server_encoding
+     3  current encoding
+     3  hex encoding
+     3  locale encoding
+     3  specified encoding
+     3  current database encoding
+     2  actual server encoding
+     2  different encoding
+     2  change encoding
+     2  supported encoding
+     2  data encoding
+     2  dest_encoding
+     2  desired dump encoding
+     2  dump encoding
+     2  dynamic_function dynamic_function_code encoding
+     2  dynamic_function_code encoding
+     2  content document encoding
+     2  document encoding
+## source: src/llvm (head nouns: encoding, packing)
+    10  instruction encoding
+     6  binary encoding
+     5  instead encoding
+     3  format encoding
+     3  specifies encoding
+     3  type encoding
+     2  avoid encoding
+     2  optimal encoding
+     2  force encoding
+     2  special encoding
+     2  base type encoding
+     2  integral encoding
+     2  know encoding
+     2  utf-8 encoding
+     2  defined integral encoding
+     2  smaller encoding
+     2  attribute encoding
+     2  longer instruction encoding
+     2  ir encoding
+     2  compact encoding
+     2  record encoding
+     2  DW_AT_encoding
+     2  DisableEncoding

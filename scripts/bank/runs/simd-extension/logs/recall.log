@@ -1,0 +1,31 @@
+--- haiku call, 88s, exit 0, prompt 2947 chars, stdout 6695 chars
+X-512 4VNNIW", "AVX5124VNNIW"], "sub_kind": "x86 vector extensions", "depth": "deep"},
+{"name": "IMCI", "aliases": ["Initial Many Core Instructions", "KNC IMCI"], "sub_kind": "x86 vector extensions", "depth": "deep"},
+{"name": "AVX10.2", "aliases": ["AVX-10.2"], "sub_kind": "x86 vector extensions", "depth": "deep"},
+{"name": "MDMX", "aliases": ["MIPS MDMX", "MIPS Digital Media Extension"], "sub_kind": "MIPS", "depth": "deep"},
+{"name": "LASX", "aliases": ["Loongson ASX", "256-bit LASX"], "sub_kind": "LoongArch", "depth": "deep"},
+{"name": "VIS2", "aliases": ["VIS 2", "VIS2.0", "Visual Instruction Set 2"], "sub_kind": "SPARC", "depth": "deep"},
+{"name": "VIS3", "aliases": ["VIS 3", "VIS3.0"], "sub_kind": "SPARC", "depth": "deep"},
+{"name": "SPE", "aliases": ["Signal Processing Engine", "PowerPC SPE"], "sub_kind": "Power", "depth": "deep"},
+{"name": "Zvkned", "aliases": ["Zvkned extension", "vector AES"], "sub_kind": "RISC-V", "depth": "deep"},
+{"name": "Zvkb", "aliases": ["Zvkb extension"], "sub_kind": "RISC-V", "depth": "deep"},
+{"name": "Zvksh", "aliases": ["Zvksh extension"], "sub_kind": "RISC-V", "depth": "deep"},
+{"name": "Zvknha", "aliases": ["Zvknha extension"], "sub_kind": "RISC-V", "depth": "deep"},
+{"name": "Zve64d", "aliases": ["Zve64d extension"], "sub_kind": "RISC-V", "depth": "deep"},
+{"name": "Zve32x", "aliases": ["Zve32x extension"], "sub_kind": "RISC-V", "depth": "deep"},
+{"name": "Zvbc", "aliases": ["Zvbc extension"], "sub_kind": "RISC-V", "depth": "deep"}
+]
+
+
+--- haiku call, 14s, exit 0, prompt 3163 chars, stdout 2555 chars
+of SPARC's Visual Instruction Set, named in Oracle and SPARC architecture documentation."},
+{"guess": "SPE", "member": true, "name": "SPE", "tier": "race", "why": "Freescale's Signal Processing Engine, the SIMD extension on e500 PowerPC cores."},
+{"guess": "Zvkned", "member": true, "name": "Zvkned", "tier": "heisenbug", "why": "RISC-V vector AES extension, a named subset of the V extension in the RISC-V crypto specs."},
+{"guess": "Zvkb", "member": true, "name": "Zvkb", "tier": "heisenbug", "why": "RISC-V vector cryptography bit-manipulation extension, a named subset of the V extension."},
+{"guess": "Zvksh", "member": true, "name": "Zvksh", "tier": "heisenbug", "why": "RISC-V vector SM3 secure-hash extension, a named subset of the V extension in the RISC-V crypto specs."},
+{"guess": "Zvknha", "member": true, "name": "Zvknha", "tier": "heisenbug", "why": "RISC-V vector SHA-256 extension, a named subset of the V extension in the RISC-V crypto specs."},
+{"guess": "Zve64d", "member": true, "name": "Zve64d", "tier": "heisenbug", "why": "RISC-V embedded vector extension with 64-bit elements and double-precision floating point, a named subset of V."},
+{"guess": "Zve32x", "member": true, "name": "Zve32x", "tier": "heisenbug", "why": "RISC-V embedded vector extension with 32-bit integer elements, a named subset of V."},
+{"guess": "Zvbc", "member": true, "name": "Zvbc", "tier": "heisenbug", "why": "RISC-V vector carry-less multiplication extension, a named subset of the V extension."}]
+
+

@@ -1,0 +1,102 @@
+{
+ "node-store-misses": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Generic HW cache event (NODE, WRITE, MISS) that perf list prints by this name; specialist-level, fits Race condition."
+ },
+ "major-faults": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Software event that perf list prints as major-faults (PERF_COUNT_SW_PAGE_FAULTS_MAJ); plausible NPE, less known than page-faults."
+ },
+ "mem-loads": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel PMU event perf list prints as mem-loads; matches the scope's race example."
+ },
+ "ex_ret_brn_misp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AMD PMU event name perf list shows for AMD cores (AMD PPR documents it); deep internals, fits Heisenbug."
+ },
+ "task-clock": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Software event listed by perf list; matches the scope's npe example."
+ },
+ "dTLB-load-misses": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Generic HW cache event listed by perf list; matches the scope's race example."
+ },
+ "uncore_imc/cas_count_write/": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Uncore IMC event as perf prints it; the PMU prefix is part of the event name, not a device-directory instance. Heisenbug fits, like the scope's cas_count_read example."
+ },
+ "sched:sched_switch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tracepoint in subsystem:event form, as perf and the kernel tracing docs name it. Widely used, so NPE is plausible. The bare sched_switch alias is a shortened form of the same tracepoint, so it is not a separate entry."
+ },
+ "branch-misses": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Generic hardware event listed by perf list; matches the scope's npe example."
+ },
+ "node-load-misses": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Generic HW cache event listed by perf list; sibling of node-store-misses, fits Race condition."
+ },
+ "stalled-cycles-frontend": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Generic hardware event that perf list prints; idle-cycles-frontend is perf's own documented alias. Fits NPE, like stalled-cycles-backend."
+ },
+ "power/energy-cores/": {
+  "member": true,
+  "tier_ok": true,
+  "why": "RAPL energy event perf list prints as a kernel PMU event; matches the scope's power/energy-pkg/ heisenbug example."
+ },
+ "sched:sched_migrate_task": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tracepoint in subsystem:event form; matches the scope's race example."
+ },
+ "kmem:kmalloc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tracepoint in subsystem:event form that perf list shows for kmem; deep kernel internals, fits Heisenbug."
+ },
+ "MEM_INST_RETIRED.ALL_LOADS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Intel vendor PMU event name, documented in Intel's event listings. Uppercase here, but perf list prints it lowercase (mem_inst_retired.all_loads), so the bank may hold a case-only duplicate that should be merged. Heisenbug fits."
+ },
+ "irq:irq_handler_entry": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tracepoint in subsystem:event form that perf list shows; the bare irq_handler_entry alias is the same tracepoint. Fits Heisenbug."
+ },
+ "L1-icache-load-misses": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Generic HW cache event listed by perf list; a systems-specialist name, so Memory leak is plausible."
+ },
+ "power/energy-pkg/": {
+  "member": true,
+  "tier_ok": true,
+  "why": "RAPL energy event perf list prints; matches the scope's heisenbug example."
+ },
+ "LLC-store-misses": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Generic HW cache event listed by perf list; sibling of LLC-load-misses, fits Race condition."
+ },
+ "power/energy-ram/": {
+  "member": true,
+  "tier_ok": true,
+  "why": "RAPL energy event perf list prints; the same family as power/energy-pkg/, fits Heisenbug."
+ }
+}

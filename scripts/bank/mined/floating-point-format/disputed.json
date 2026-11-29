@@ -1,0 +1,38 @@
+[
+ {
+  "name": "posit",
+  "a": null,
+  "b": {
+   "name": "posit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Gustafson posit number format"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VAX F_floating",
+  "a": null,
+  "b": {
+   "name": "VAX F_floating",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "DEC VAX single-precision format"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DLFloat",
+  "a": null,
+  "b": {
+   "name": "DLFloat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "IBM 16-bit deep learning format"
+  },
+  "batch": "batch-00.txt"
+ }
+]

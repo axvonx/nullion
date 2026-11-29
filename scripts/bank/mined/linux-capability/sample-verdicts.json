@@ -1,0 +1,102 @@
+{
+ "CAP_SYS_PTRACE": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real CAP_ name in capabilities(7) and in scope. Known mainly to debugging and container users, so npe fits better than off-by-one."
+ },
+ "CAP_WAKE_ALARM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Race tier matches the scope examples."
+ },
+ "CAP_CHECKPOINT_RESTORE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Heisenbug tier matches the scope examples."
+ },
+ "CAP_FOWNER": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Race tier matches the scope examples."
+ },
+ "CAP_SYS_TIME": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Leak tier matches the scope examples."
+ },
+ "CAP_IPC_LOCK": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Leak tier matches the scope examples."
+ },
+ "CAP_SYS_TTY_CONFIG": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real CAP_ name in capabilities(7). Few people know it, so leak fits better than npe."
+ },
+ "CAP_AUDIT_CONTROL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Leak tier suits audit and systems people."
+ },
+ "CAP_SETGID": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Off-by-one tier fits as the well-known pair of CAP_SETUID."
+ },
+ "CAP_FSETID": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Npe tier is plausible for kernel-aware users."
+ },
+ "CAP_IPC_OWNER": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Leak tier suits systems people."
+ },
+ "CAP_AUDIT_WRITE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Npe tier matches the scope examples."
+ },
+ "CAP_BLOCK_SUSPEND": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Leak tier matches the scope examples."
+ },
+ "CAP_SETUID": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Off-by-one tier is right for this top-tier identity capability."
+ },
+ "CAP_NET_BROADCAST": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Npe tier matches the scope examples."
+ },
+ "CAP_SYS_MODULE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Npe tier is plausible for widely known admin capabilities."
+ },
+ "CAP_LEASE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Leak tier matches the scope examples."
+ },
+ "CAP_LINUX_IMMUTABLE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Npe tier is plausible for file-attribute knowledge."
+ },
+ "CAP_NET_BIND_SERVICE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Off-by-one tier matches the scope examples."
+ },
+ "CAP_NET_ADMIN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real CAP_ name in capabilities(7). Off-by-one tier matches the scope examples."
+ }
+}

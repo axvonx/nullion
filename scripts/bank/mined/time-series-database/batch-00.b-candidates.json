@@ -1,0 +1,143 @@
+{
+ "time-series-database": [
+  {
+   "name": "InfluxDB",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Time series: InfluxDB",
+   "why": "Standalone engine, widely known"
+  },
+  {
+   "name": "Prometheus",
+   "aliases": [
+    "Prometheus (software)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Time series: Prometheus (software); prometheus tsdb dir",
+   "why": "Prometheus's TSDB, widely known"
+  },
+  {
+   "name": "TimescaleDB",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Time series: TimescaleDB",
+   "why": "PostgreSQL extension, widely known"
+  },
+  {
+   "name": "RRDtool",
+   "aliases": [
+    "rrd"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Time series: RRDtool; rrdtool src rrd",
+   "why": "Round-robin store, sysadmin staple"
+  },
+  {
+   "name": "kdb+",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Columnar analytic store, finance staple"
+  },
+  {
+   "name": "Graphite",
+   "aliases": [
+    "Graphite (software)"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Time series: Graphite (software)",
+   "why": "Project name for Whisper-backed store"
+  },
+  {
+   "name": "OpenTSDB",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "HBase-backed store, known to ops"
+  },
+  {
+   "name": "VictoriaMetrics",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "VictoriaMetrics/VictoriaMetrics/lib/storage (file names)",
+   "why": "Prometheus-compatible store, ops-known"
+  },
+  {
+   "name": "QuestDB",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Time series: QuestDB",
+   "why": "Standalone engine, moderately known"
+  },
+  {
+   "name": "Druid",
+   "aliases": [
+    "Apache Druid"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Analytic store, data engineers know it"
+  },
+  {
+   "name": "Whisper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Graphite's fixed-size store format"
+  },
+  {
+   "name": "Gorilla",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Facebook in-memory compression design"
+  },
+  {
+   "name": "ClickHouse",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ClickHouse/ClickHouse/src/Storages (dir names)",
+   "why": "Columnar analytic store, known to specialists"
+  },
+  {
+   "name": "Beringei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Facebook in-house TSDB, deep internals"
+  },
+  {
+   "name": "Atlas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Netflix in-house metrics store"
+  },
+  {
+   "name": "Gnocchi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "OpenStack metrics store, deep internals"
+  },
+  {
+   "name": "FAME (database)",
+   "aliases": [
+    "FAME"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Time series: FAME (database)",
+   "why": "Economic time-series database, niche"
+  }
+ ],
+ "womm_candidates": [
+  "Gorilla",
+  "Whisper",
+  "Atlas"
+ ],
+ "bitflip_candidates": [
+  "FAME (database)",
+  "Gnocchi",
+  "Beringei"
+ ]
+}

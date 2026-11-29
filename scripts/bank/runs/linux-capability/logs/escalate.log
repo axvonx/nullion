@@ -1,0 +1,3 @@
+--- gemini via claude:claude-haiku-5-5 call, 6s, exit 0, prompt 4438 chars, stdout 344 chars
+{"files": {"scripts/bank/mined/linux-capability/resolved-candidates.json": {"linux-capability": [{"name": "CAP_AUDIT_READ", "aliases": [], "judge": "heisenbug", "why": "Named kernel capability in capabilities(7); audit and observability sub-kind; deep internals familiarity"}]}, "scripts/bank/mined/linux-capability/resolved-aliases.json": {}}}
+stderr: usage: 5321 in, 943 out

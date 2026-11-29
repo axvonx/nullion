@@ -1,0 +1,564 @@
+[
+ {
+  "name": "Two-phase locking",
+  "aliases": [
+   "2PL",
+   "two phase locking",
+   "2 phase locking"
+  ],
+  "sub_kind": "Two-phase locking family",
+  "depth": "common"
+ },
+ {
+  "name": "Strict two-phase locking",
+  "aliases": [
+   "strict 2PL",
+   "S2PL",
+   "strict two phase locking"
+  ],
+  "sub_kind": "Two-phase locking family",
+  "depth": "common"
+ },
+ {
+  "name": "Rigorous two-phase locking",
+  "aliases": [
+   "rigorous 2PL",
+   "R2PL",
+   "rigorous two phase locking"
+  ],
+  "sub_kind": "Two-phase locking family",
+  "depth": "common"
+ },
+ {
+  "name": "Multiversion concurrency control",
+  "aliases": [
+   "MVCC",
+   "multi-version concurrency control"
+  ],
+  "sub_kind": "Multiversion protocols",
+  "depth": "common"
+ },
+ {
+  "name": "Snapshot isolation",
+  "aliases": [
+   "SI",
+   "snapshot isolation protocol"
+  ],
+  "sub_kind": "Multiversion protocols",
+  "depth": "common"
+ },
+ {
+  "name": "Serializable snapshot isolation",
+  "aliases": [
+   "SSI",
+   "PostgreSQL SSI",
+   "serializable SI"
+  ],
+  "sub_kind": "Multiversion protocols",
+  "depth": "common"
+ },
+ {
+  "name": "Optimistic concurrency control",
+  "aliases": [
+   "OCC",
+   "optimistic CC"
+  ],
+  "sub_kind": "Optimistic protocols",
+  "depth": "common"
+ },
+ {
+  "name": "Timestamp ordering",
+  "aliases": [
+   "TO",
+   "T/O",
+   "timestamp ordering protocol"
+  ],
+  "sub_kind": "Timestamp ordering",
+  "depth": "common"
+ },
+ {
+  "name": "Wait-die",
+  "aliases": [
+   "wait die",
+   "wait-die protocol"
+  ],
+  "sub_kind": "Deadlock-handling rules",
+  "depth": "common"
+ },
+ {
+  "name": "Wound-wait",
+  "aliases": [
+   "wound wait",
+   "wound-wait protocol"
+  ],
+  "sub_kind": "Deadlock-handling rules",
+  "depth": "common"
+ },
+ {
+  "name": "Predicate locking",
+  "aliases": [
+   "predicate lock",
+   "predicate locks"
+  ],
+  "sub_kind": "Predicate and key-range locking",
+  "depth": "common"
+ },
+ {
+  "name": "Next-key locking",
+  "aliases": [
+   "next-key lock",
+   "next key locking"
+  ],
+  "sub_kind": "Predicate and key-range locking",
+  "depth": "common"
+ },
+ {
+  "name": "Lock coupling",
+  "aliases": [
+   "lock crabbing",
+   "crabbing",
+   "latch coupling",
+   "latch crabbing"
+  ],
+  "sub_kind": "Tree and page latching",
+  "depth": "common"
+ },
+ {
+  "name": "Thomas write rule",
+  "aliases": [
+   "Thomas' write rule",
+   "Thomas write",
+   "TWR"
+  ],
+  "sub_kind": "Timestamp ordering",
+  "depth": "common"
+ },
+ {
+  "name": "Silo",
+  "aliases": [
+   "SILO",
+   "Silo OCC"
+  ],
+  "sub_kind": "Optimistic protocols",
+  "depth": "common"
+ },
+ {
+  "name": "Strong strict two-phase locking",
+  "aliases": [
+   "SS2PL",
+   "strong strict 2PL",
+   "strong strict two phase locking"
+  ],
+  "sub_kind": "Two-phase locking family",
+  "depth": "mid"
+ },
+ {
+  "name": "Conservative two-phase locking",
+  "aliases": [
+   "conservative 2PL",
+   "static 2PL",
+   "C2PL",
+   "preclaiming 2PL"
+  ],
+  "sub_kind": "Two-phase locking family",
+  "depth": "mid"
+ },
+ {
+  "name": "Basic timestamp ordering",
+  "aliases": [
+   "BTO",
+   "basic TO",
+   "basic T/O"
+  ],
+  "sub_kind": "Timestamp ordering",
+  "depth": "mid"
+ },
+ {
+  "name": "Multiversion timestamp ordering",
+  "aliases": [
+   "MVTO",
+   "multiversion TO",
+   "MVTSO"
+  ],
+  "sub_kind": "Timestamp ordering",
+  "depth": "mid"
+ },
+ {
+  "name": "Kung-Robinson optimistic concurrency control",
+  "aliases": [
+   "Kung Robinson OCC",
+   "KR OCC",
+   "Kung-Robinson OCC"
+  ],
+  "sub_kind": "Optimistic protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "Hekaton",
+  "aliases": [
+   "Hekaton MVCC",
+   "Hekaton optimistic MVCC",
+   "SQL Server In-Memory OLTP"
+  ],
+  "sub_kind": "Optimistic protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "Multiversion two-phase locking",
+  "aliases": [
+   "MV2PL",
+   "multi-version two-phase locking"
+  ],
+  "sub_kind": "Two-phase locking family",
+  "depth": "mid"
+ },
+ {
+  "name": "Mostly-optimistic concurrency control",
+  "aliases": [
+   "MOCC",
+   "mostly optimistic concurrency control"
+  ],
+  "sub_kind": "Optimistic protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "TicToc",
+  "aliases": [
+   "Tictoc",
+   "TicToc OCC"
+  ],
+  "sub_kind": "Optimistic protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "Bayer-Schkolnick B-tree locking",
+  "aliases": [
+   "Bayer-Schkolnick",
+   "Bayer Schkolnick locking",
+   "Bayer-Schkolnick protocol"
+  ],
+  "sub_kind": "Tree and page latching",
+  "depth": "mid"
+ },
+ {
+  "name": "Lehman-Yao B-link protocol",
+  "aliases": [
+   "Lehman-Yao",
+   "Lehman Yao",
+   "B-link protocol",
+   "B-link tree protocol",
+   "B-link"
+  ],
+  "sub_kind": "Tree and page latching",
+  "depth": "mid"
+ },
+ {
+  "name": "Optimistic lock coupling",
+  "aliases": [
+   "OLC",
+   "optimistic latch coupling"
+  ],
+  "sub_kind": "Tree and page latching",
+  "depth": "mid"
+ },
+ {
+  "name": "Silberschatz-Kedem tree locking",
+  "aliases": [
+   "Silberschatz Kedem tree locking",
+   "Kedem tree locking",
+   "tree locking protocol"
+  ],
+  "sub_kind": "Tree and page latching",
+  "depth": "mid"
+ },
+ {
+  "name": "Calvin",
+  "aliases": [
+   "Calvin deterministic database",
+   "Calvin DB"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "TL2",
+  "aliases": [
+   "Transactional Locking II",
+   "TL-2"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "NOrec",
+  "aliases": [
+   "no ownership records",
+   "NoRec"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "TinySTM",
+  "aliases": [
+   "Tiny STM",
+   "TinySTM protocol"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "Write snapshot isolation",
+  "aliases": [
+   "WSI",
+   "write-snapshot isolation"
+  ],
+  "sub_kind": "Multiversion protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "Two-version two-phase locking",
+  "aliases": [
+   "2V2PL",
+   "two-version 2PL",
+   "two version 2PL"
+  ],
+  "sub_kind": "Two-phase locking family",
+  "depth": "mid"
+ },
+ {
+  "name": "Cicada",
+  "aliases": [
+   "Cicada MVCC",
+   "Cicada concurrency control"
+  ],
+  "sub_kind": "Multiversion protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "SwissTM",
+  "aliases": [
+   "Swiss TM",
+   "SwissTM STM"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "Bohm",
+  "aliases": [
+   "BOHM",
+   "Bohm deterministic"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "Aria",
+  "aliases": [
+   "ARIA",
+   "Aria deterministic"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "QueCC",
+  "aliases": [
+   "queue-oriented concurrency control",
+   "queue oriented concurrency control"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "Sundial",
+  "aliases": [
+   "Sundial protocol",
+   "Sundial logical leases"
+  ],
+  "sub_kind": "Optimistic protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "ERMIA",
+  "aliases": [
+   "ERMIA SI",
+   "ERMIA MVCC"
+  ],
+  "sub_kind": "Multiversion protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "Serial Safety Net",
+  "aliases": [
+   "SSN",
+   "serial safety net protocol"
+  ],
+  "sub_kind": "Multiversion protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "Hyder",
+  "aliases": [
+   "Hyder MVCC",
+   "Hyder OCC"
+  ],
+  "sub_kind": "Multiversion protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "Generalized snapshot isolation",
+  "aliases": [
+   "GSI",
+   "generalised snapshot isolation"
+  ],
+  "sub_kind": "Multiversion protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "Parallel snapshot isolation",
+  "aliases": [
+   "PSI",
+   "parallel SI"
+  ],
+  "sub_kind": "Multiversion protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "Strong snapshot isolation",
+  "aliases": [
+   "strong SI",
+   "Strong SI"
+  ],
+  "sub_kind": "Multiversion protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "Conservative timestamp ordering",
+  "aliases": [
+   "conservative TO",
+   "conservative T/O"
+  ],
+  "sub_kind": "Timestamp ordering",
+  "depth": "deep"
+ },
+ {
+  "name": "Strict timestamp ordering",
+  "aliases": [
+   "strict TO",
+   "strict T/O"
+  ],
+  "sub_kind": "Timestamp ordering",
+  "depth": "deep"
+ },
+ {
+  "name": "Key-range locking",
+  "aliases": [
+   "key range locking",
+   "key-range lock"
+  ],
+  "sub_kind": "Predicate and key-range locking",
+  "depth": "deep"
+ },
+ {
+  "name": "ARIES/KVL",
+  "aliases": [
+   "ARIES KVL",
+   "key-value locking",
+   "ARIES key value locking"
+  ],
+  "sub_kind": "Predicate and key-range locking",
+  "depth": "deep"
+ },
+ {
+  "name": "Transactional boosting",
+  "aliases": [
+   "boosting",
+   "transaction boosting"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "DSTM",
+  "aliases": [
+   "Dynamic STM",
+   "dynamic software transactional memory"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "RingSTM",
+  "aliases": [
+   "Ring STM",
+   "RingSTM protocol"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "McRT-STM",
+  "aliases": [
+   "McRT STM",
+   "McRT"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "Bartok-STM",
+  "aliases": [
+   "Bartok STM",
+   "Bartok"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "TLRW",
+  "aliases": [
+   "TLRW STM",
+   "TLRW read-write lock STM"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "Transactional mutex lock",
+  "aliases": [
+   "TML",
+   "transactional mutex locking"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "Hybrid NOrec",
+  "aliases": [
+   "Hybrid NoRec",
+   "hybrid norec"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "TCC",
+  "aliases": [
+   "transactional coherence and consistency",
+   "Transactional Coherence and Consistency"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "LogTM",
+  "aliases": [
+   "LogTM HTM",
+   "log-based transactional memory"
+  ],
+  "sub_kind": "Deterministic and transactional-memory protocols",
+  "depth": "deep"
+ }
+]

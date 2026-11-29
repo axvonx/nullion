@@ -1,0 +1,109 @@
+{
+ "texture-compression-format": [
+  {
+   "name": "ASTC",
+   "aliases": [
+    "Adaptive scalable texture compression"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Adaptive scalable texture compression",
+   "why": "Khronos mobile block format; expansion line is an alias"
+  },
+  {
+   "name": "ETC1",
+   "aliases": [
+    "Ericsson Texture Compression"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ericsson Texture Compression",
+   "why": "Original Ericsson ETC format in the OpenGL ES family"
+  },
+  {
+   "name": "PVRTC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "PVRTC",
+   "why": "PowerVR block format named in Wikipedia's texture compression category"
+  },
+  {
+   "name": "S3TC",
+   "aliases": [
+    "S3 Texture Compression"
+   ],
+   "judge": "npe",
+   "evidence": "S3 Texture Compression",
+   "why": "Original S3 block family behind the OpenGL S3TC extensions"
+  },
+  {
+   "name": "3Dc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3Dc",
+   "why": "ATI normal-map block format, also in the Inbox"
+  },
+  {
+   "name": "FXT1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FXT1",
+   "why": "Obscure 3dfx-era block format named in Wikipedia"
+  },
+  {
+   "name": "S2TC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "S2TC",
+   "why": "Named S3TC variant from a research or vendor source"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "PVRTC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "PVRTC",
+   "why": "Players reach for it as an obscure mobile format, but it is widely known"
+  },
+  {
+   "name": "S3TC",
+   "aliases": [
+    "S3 Texture Compression"
+   ],
+   "judge": "npe",
+   "evidence": "S3 Texture Compression",
+   "why": "Feels like a deep cut, yet it underlies DXT1 and the GL extensions"
+  },
+  {
+   "name": "ETC1",
+   "aliases": [
+    "Ericsson Texture Compression"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ericsson Texture Compression",
+   "why": "The Ericsson name sounds exotic, but it is the baseline mobile format"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "3Dc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3Dc",
+   "why": "A lesser-known ATI format that delights specialists"
+  },
+  {
+   "name": "FXT1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FXT1",
+   "why": "A rare 3dfx texture format almost nobody remembers"
+  },
+  {
+   "name": "S2TC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "S2TC",
+   "why": "An obscure S3TC variant that is a delightful deep cut"
+  }
+ ]
+}

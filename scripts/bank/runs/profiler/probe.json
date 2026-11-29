@@ -1,0 +1,509 @@
+[
+ {
+  "name": "perf",
+  "aliases": [
+   "linux perf",
+   "perf tools"
+  ],
+  "sub_kind": "CPU sampling",
+  "depth": "common"
+ },
+ {
+  "name": "gprof",
+  "aliases": [
+   "GNU gprof"
+  ],
+  "sub_kind": "CPU sampling",
+  "depth": "common"
+ },
+ {
+  "name": "Valgrind",
+  "aliases": [
+   "valgrind"
+  ],
+  "sub_kind": "memory-error checking",
+  "depth": "common"
+ },
+ {
+  "name": "cProfile",
+  "aliases": [
+   "cprofile",
+   "c profile"
+  ],
+  "sub_kind": "language runtime",
+  "depth": "common"
+ },
+ {
+  "name": "pprof",
+  "aliases": [
+   "Go pprof",
+   "google pprof"
+  ],
+  "sub_kind": "language runtime",
+  "depth": "common"
+ },
+ {
+  "name": "Instruments",
+  "aliases": [
+   "Xcode Instruments"
+  ],
+  "sub_kind": "system and kernel-level",
+  "depth": "common"
+ },
+ {
+  "name": "DTrace",
+  "aliases": [
+   "dtrace",
+   "Dynamic Tracing"
+  ],
+  "sub_kind": "tracing and instrumenting",
+  "depth": "common"
+ },
+ {
+  "name": "Intel VTune",
+  "aliases": [
+   "VTune",
+   "VTune Profiler"
+  ],
+  "sub_kind": "CPU sampling",
+  "depth": "common"
+ },
+ {
+  "name": "KCachegrind",
+  "aliases": [
+   "kcachegrind"
+  ],
+  "sub_kind": "visualization and analysis",
+  "depth": "common"
+ },
+ {
+  "name": "FlameGraph",
+  "aliases": [
+   "flame graphs",
+   "flamegraph",
+   "flamegraph.pl"
+  ],
+  "sub_kind": "visualization and analysis",
+  "depth": "common"
+ },
+ {
+  "name": "speedscope",
+  "aliases": [
+   "speedscope.app"
+  ],
+  "sub_kind": "visualization and analysis",
+  "depth": "common"
+ },
+ {
+  "name": "Chrome DevTools profiler",
+  "aliases": [
+   "Chrome DevTools",
+   "devtools profiler"
+  ],
+  "sub_kind": "visualization and analysis",
+  "depth": "common"
+ },
+ {
+  "name": "massif",
+  "aliases": [
+   "Valgrind massif"
+  ],
+  "sub_kind": "heap and allocation",
+  "depth": "common"
+ },
+ {
+  "name": "AddressSanitizer",
+  "aliases": [
+   "ASan",
+   "asan"
+  ],
+  "sub_kind": "memory-error checking",
+  "depth": "common"
+ },
+ {
+  "name": "Tracy",
+  "aliases": [
+   "Tracy Profiler"
+  ],
+  "sub_kind": "tracing and instrumenting",
+  "depth": "common"
+ },
+ {
+  "name": "ftrace",
+  "aliases": [
+   "linux ftrace"
+  ],
+  "sub_kind": "tracing and instrumenting",
+  "depth": "mid"
+ },
+ {
+  "name": "bpftrace",
+  "aliases": [
+   "bpftrace profile"
+  ],
+  "sub_kind": "CPU sampling",
+  "depth": "mid"
+ },
+ {
+  "name": "OProfile",
+  "aliases": [
+   "oprofile"
+  ],
+  "sub_kind": "CPU sampling",
+  "depth": "mid"
+ },
+ {
+  "name": "likwid",
+  "aliases": [
+   "LIKWID"
+  ],
+  "sub_kind": "hardware-counter",
+  "depth": "mid"
+ },
+ {
+  "name": "Intel PCM",
+  "aliases": [
+   "PCM",
+   "Intel Performance Counter Monitor"
+  ],
+  "sub_kind": "hardware-counter",
+  "depth": "mid"
+ },
+ {
+  "name": "AMD uProf",
+  "aliases": [
+   "uProf",
+   "AMD uProf profiler"
+  ],
+  "sub_kind": "hardware-counter",
+  "depth": "mid"
+ },
+ {
+  "name": "heaptrack",
+  "aliases": [
+   "Heaptrack",
+   "KDE heaptrack"
+  ],
+  "sub_kind": "heap and allocation",
+  "depth": "mid"
+ },
+ {
+  "name": "jemalloc",
+  "aliases": [
+   "jemalloc heap profiling",
+   "jemalloc prof"
+  ],
+  "sub_kind": "heap and allocation",
+  "depth": "mid"
+ },
+ {
+  "name": "tcmalloc",
+  "aliases": [
+   "gperftools",
+   "TCMalloc heap profiler"
+  ],
+  "sub_kind": "heap and allocation",
+  "depth": "mid"
+ },
+ {
+  "name": "Electric Fence",
+  "aliases": [
+   "efence",
+   "ElectricFence"
+  ],
+  "sub_kind": "memory-error checking",
+  "depth": "mid"
+ },
+ {
+  "name": "Java Flight Recorder",
+  "aliases": [
+   "JFR"
+  ],
+  "sub_kind": "language runtime",
+  "depth": "mid"
+ },
+ {
+  "name": "py-spy",
+  "aliases": [
+   "pyspy"
+  ],
+  "sub_kind": "language runtime",
+  "depth": "mid"
+ },
+ {
+  "name": "Score-P",
+  "aliases": [
+   "scorep",
+   "Score-P tool"
+  ],
+  "sub_kind": "tracing and instrumenting",
+  "depth": "mid"
+ },
+ {
+  "name": "Intel Pin",
+  "aliases": [
+   "Pin",
+   "PIN tool"
+  ],
+  "sub_kind": "tracing and instrumenting",
+  "depth": "mid"
+ },
+ {
+  "name": "Sysprof",
+  "aliases": [
+   "sysprof"
+  ],
+  "sub_kind": "system and kernel-level",
+  "depth": "mid"
+ },
+ {
+  "name": "SystemTap",
+  "aliases": [
+   "systemtap",
+   "stap"
+  ],
+  "sub_kind": "system and kernel-level",
+  "depth": "mid"
+ },
+ {
+  "name": "Vampir",
+  "aliases": [
+   "Vampir trace viewer"
+  ],
+  "sub_kind": "visualization and analysis",
+  "depth": "mid"
+ },
+ {
+  "name": "cargo-flamegraph",
+  "aliases": [
+   "flamegraph crate",
+   "cargo flamegraph"
+  ],
+  "sub_kind": "language runtime",
+  "depth": "mid"
+ },
+ {
+  "name": "tprof",
+  "aliases": [
+   "AIX tprof"
+  ],
+  "sub_kind": "system and kernel-level",
+  "depth": "mid"
+ },
+ {
+  "name": "DHAT",
+  "aliases": [
+   "Dynamic Heap Analysis Tool",
+   "Valgrind DHAT"
+  ],
+  "sub_kind": "heap and allocation",
+  "depth": "mid"
+ },
+ {
+  "name": "memcheck",
+  "aliases": [
+   "Valgrind memcheck"
+  ],
+  "sub_kind": "memory-error checking",
+  "depth": "deep"
+ },
+ {
+  "name": "LeakSanitizer",
+  "aliases": [
+   "LSan"
+  ],
+  "sub_kind": "memory-error checking",
+  "depth": "deep"
+ },
+ {
+  "name": "callgrind",
+  "aliases": [
+   "Valgrind callgrind"
+  ],
+  "sub_kind": "tracing and instrumenting",
+  "depth": "deep"
+ },
+ {
+  "name": "cachegrind",
+  "aliases": [
+   "Valgrind cachegrind"
+  ],
+  "sub_kind": "hardware-counter",
+  "depth": "deep"
+ },
+ {
+  "name": "Time Profiler",
+  "aliases": [
+   "Apple's Time Profiler",
+   "Instruments Time Profiler"
+  ],
+  "sub_kind": "system and kernel-level",
+  "depth": "deep"
+ },
+ {
+  "name": "Shark",
+  "aliases": [
+   "Apple Shark"
+  ],
+  "sub_kind": "system and kernel-level",
+  "depth": "deep"
+ },
+ {
+  "name": "Quantify",
+  "aliases": [
+   "Rational Quantify"
+  ],
+  "sub_kind": "tracing and instrumenting",
+  "depth": "deep"
+ },
+ {
+  "name": "Purify",
+  "aliases": [
+   "Rational Purify"
+  ],
+  "sub_kind": "memory-error checking",
+  "depth": "deep"
+ },
+ {
+  "name": "Pixie",
+  "aliases": [
+   "MIPS pixie"
+  ],
+  "sub_kind": "tracing and instrumenting",
+  "depth": "deep"
+ },
+ {
+  "name": "prof",
+  "aliases": [
+   "UNIX prof"
+  ],
+  "sub_kind": "CPU sampling",
+  "depth": "deep"
+ },
+ {
+  "name": "Sun Studio Performance Analyzer",
+  "aliases": [
+   "Performance Analyzer",
+   "er_print"
+  ],
+  "sub_kind": "system and kernel-level",
+  "depth": "deep"
+ },
+ {
+  "name": "TAU",
+  "aliases": [
+   "TAU Performance System",
+   "Tuning and Analysis Utilities"
+  ],
+  "sub_kind": "tracing and instrumenting",
+  "depth": "deep"
+ },
+ {
+  "name": "HPCToolkit",
+  "aliases": [
+   "hpctoolkit",
+   "HPC Toolkit"
+  ],
+  "sub_kind": "CPU sampling",
+  "depth": "deep"
+ },
+ {
+  "name": "Scalasca",
+  "aliases": [
+   "scalasca"
+  ],
+  "sub_kind": "tracing and instrumenting",
+  "depth": "deep"
+ },
+ {
+  "name": "Paraver",
+  "aliases": [
+   "paraver trace viewer"
+  ],
+  "sub_kind": "visualization and analysis",
+  "depth": "deep"
+ },
+ {
+  "name": "Hotspot",
+  "aliases": [
+   "KDAB Hotspot",
+   "perf hotspot"
+  ],
+  "sub_kind": "visualization and analysis",
+  "depth": "deep"
+ },
+ {
+  "name": "mtrace",
+  "aliases": [
+   "glibc mtrace"
+  ],
+  "sub_kind": "heap and allocation",
+  "depth": "deep"
+ },
+ {
+  "name": "dmalloc",
+  "aliases": [
+   "Debug Malloc Library"
+  ],
+  "sub_kind": "memory-error checking",
+  "depth": "deep"
+ },
+ {
+  "name": "Mudflap",
+  "aliases": [
+   "GCC mudflap"
+  ],
+  "sub_kind": "memory-error checking",
+  "depth": "deep"
+ },
+ {
+  "name": "Insure++",
+  "aliases": [
+   "Insure",
+   "Parasoft Insure++"
+  ],
+  "sub_kind": "memory-error checking",
+  "depth": "deep"
+ },
+ {
+  "name": "gprof2dot",
+  "aliases": [
+   "gprof2dot.py"
+  ],
+  "sub_kind": "visualization and analysis",
+  "depth": "deep"
+ },
+ {
+  "name": "HP Caliper",
+  "aliases": [
+   "Caliper"
+  ],
+  "sub_kind": "tracing and instrumenting",
+  "depth": "deep"
+ },
+ {
+  "name": "memray",
+  "aliases": [
+   "Bloomberg memray"
+  ],
+  "sub_kind": "heap and allocation",
+  "depth": "deep"
+ },
+ {
+  "name": "line_profiler",
+  "aliases": [
+   "line profiler",
+   "kernprof"
+  ],
+  "sub_kind": "language runtime",
+  "depth": "deep"
+ },
+ {
+  "name": "Extrae",
+  "aliases": [
+   "BSC Extrae"
+  ],
+  "sub_kind": "tracing and instrumenting",
+  "depth": "deep"
+ }
+]

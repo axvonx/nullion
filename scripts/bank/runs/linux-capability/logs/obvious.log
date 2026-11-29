@@ -1,0 +1,20 @@
+--- haiku call, 12s, exit 0, prompt 5285 chars, stdout 1142 chars
+[
+  {"name": "CAP_SYS_ADMIN", "aliases": ["SYS_ADMIN", "sys_admin"], "tier": "off-by-one"},
+  {"name": "CAP_NET_ADMIN", "aliases": ["NET_ADMIN", "net_admin"], "tier": "off-by-one"},
+  {"name": "CAP_NET_BIND_SERVICE", "aliases": ["NET_BIND_SERVICE", "net_bind_service"], "tier": "off-by-one"},
+  {"name": "CAP_DAC_OVERRIDE", "aliases": ["DAC_OVERRIDE", "dac_override"], "tier": "off-by-one"},
+  {"name": "CAP_CHOWN", "aliases": ["CHOWN", "chown"], "tier": "off-by-one"},
+  {"name": "CAP_KILL", "aliases": ["KILL", "kill"], "tier": "off-by-one"},
+  {"name": "CAP_SETUID", "aliases": ["SETUID", "setuid"], "tier": "off-by-one"},
+  {"name": "CAP_NET_RAW", "aliases": ["NET_RAW", "net_raw"], "tier": "npe"},
+  {"name": "CAP_SYS_PTRACE", "aliases": ["SYS_PTRACE", "sys_ptrace"], "tier": "npe"},
+  {"name": "CAP_SYS_TIME", "aliases": ["SYS_TIME", "sys_time"], "tier": "npe"},
+  {"name": "CAP_SYS_NICE", "aliases": ["SYS_NICE", "sys_nice"], "tier": "npe"},
+  {"name": "CAP_SYS_RESOURCE", "aliases": ["SYS_RESOURCE", "sys_resource"], "tier": "npe"},
+  {"name": "CAP_DAC_READ_SEARCH", "aliases": ["DAC_READ_SEARCH", "dac_read_search"], "tier": "npe"}
+]
+stderr: usage: 3800 in, 2748 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py linux-capability  [0s, exit 0]
+linux-capability: 13 aliases, 0 new answers, 0 promoted from the Inbox
+

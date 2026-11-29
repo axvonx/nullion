@@ -1,0 +1,20 @@
+{
+  "arm-core": [
+    {"name": "Cortex-A710", "aliases": [], "judge": "race", "why": "DynamIQ big core; specialists in TF-A sources know it (cortex_a710)"},
+    {"name": "Cortex-A320", "aliases": [], "judge": "heisenbug", "why": "Recent little core, known mainly from TF-A internals (cortex_a320)"},
+    {"name": "Cortex-M35P", "aliases": [], "judge": "heisenbug", "why": "Secure M-class core variant, niche; CMSIS core_cm35p"},
+    {"name": "SC000", "aliases": ["SecurCore SC000"], "judge": "heisenbug", "why": "Arm SecurCore secure microcontroller core; CMSIS core_sc000"},
+    {"name": "SC300", "aliases": ["SecurCore SC300"], "judge": "heisenbug", "why": "Arm SecurCore secure microcontroller core; CMSIS core_sc300"},
+    {"name": "Cortex-A5", "aliases": [], "judge": "race", "why": "Small Cortex-A application core named in scope; no source line in batch (memory)"},
+    {"name": "Cortex-A9", "aliases": [], "judge": "npe", "why": "Early multicore Cortex-A application core; no source line in batch (memory)"},
+    {"name": "Cortex-R4", "aliases": [], "judge": "leak", "why": "Classic Cortex-R real-time core; no source line in batch (memory)"},
+    {"name": "Cortex-R5", "aliases": [], "judge": "leak", "why": "Cortex-R real-time core for safety controllers; no source line in batch (memory)"},
+    {"name": "Cortex-R52", "aliases": [], "judge": "npe", "why": "Automotive Cortex-R real-time core; scope example tier; no source line in batch (memory)"},
+    {"name": "ARM1", "aliases": [], "judge": "heisenbug", "why": "First ARM processor; scope example tier; no source line in batch (memory)"},
+    {"name": "ARM2", "aliases": [], "judge": "heisenbug", "why": "ARM1 successor core; scope example tier; no source line in batch (memory)"},
+    {"name": "ARM3", "aliases": [], "judge": "heisenbug", "why": "Early cached classic ARM core; named in scope sub-kinds (memory)"},
+    {"name": "ARM6", "aliases": [], "judge": "heisenbug", "why": "Early classic ARM core; scope example tier (memory)"},
+    {"name": "ARM1020", "aliases": [], "judge": "heisenbug", "why": "ARM10-family classic core; kernel file proc-arm1020 names the core"},
+    {"name": "Icestorm", "aliases": [], "judge": "heisenbug", "why": "Apple efficiency core, named with Firestorm in scope (memory)"}
+  ]
+}

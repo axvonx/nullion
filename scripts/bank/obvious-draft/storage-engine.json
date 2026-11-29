@@ -1,0 +1,74 @@
+[
+ {
+  "name": "InnoDB",
+  "aliases": [
+   "innodb",
+   "InnoDB engine",
+   "MySQL InnoDB"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MyISAM",
+  "aliases": [
+   "myisam",
+   "MyISAM engine",
+   "My ISAM"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LevelDB",
+  "aliases": [
+   "leveldb",
+   "Level DB",
+   "Google LevelDB"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RocksDB",
+  "aliases": [
+   "rocksdb",
+   "Rocks DB",
+   "Facebook RocksDB"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SQLite",
+  "aliases": [
+   "sqlite",
+   "SQLite3",
+   "sqlite3"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "WiredTiger",
+  "aliases": [
+   "wiredtiger",
+   "Wired Tiger",
+   "WT engine"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LMDB",
+  "aliases": [
+   "lmdb",
+   "Lightning Memory-Mapped Database",
+   "Lightning MDB"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Berkeley DB",
+  "aliases": [
+   "BerkeleyDB",
+   "Berkeley Database",
+   "BDB"
+  ],
+  "tier": "npe"
+ }
+]

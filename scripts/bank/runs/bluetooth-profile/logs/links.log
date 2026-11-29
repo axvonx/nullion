@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 10s, exit 0, prompt 1922 chars, stdout 1068 chars
+{"files": {"design/links/proposed/bluetooth-profile.json": {"id": "bluetooth-profile", "prompt": "https://en.wikipedia.org/wiki/Bluetooth_profile", "answers": {"A2DP": "https://en.wikipedia.org/wiki/Advanced_Audio_Distribution_Profile", "HFP": "https://en.wikipedia.org/wiki/Hands-free_profile", "PAN": null, "HID": "https://en.wikipedia.org/wiki/Human_interface_device", "SPP": null, "GMAP": null, "MCP": null, "MICP": null, "AVRCP": null, "HSP": null, "FTP": null, "OPP": null, "PBAP": null, "BIP": null, "SAP": null, "DUN": null, "MAP": null, "HOGP": null, "BPP": null, "HDP": null, "ANP": null, "BAP": null, "CCP": null, "TMAP": null, "VCP": null, "GAP": null, "CAP": null, "PBP": null, "HAP": null, "BLP": null, "CSCP": null, "RSCP": null, "LNP": null, "ScPP": null, "PLXP": null, "ESP": null, "CGMP": null, "HCRP": null, "VDP": null, "CTP": null, "ICP": null, "HRP": null, "HTP": null, "GLP": null, "TIP": null, "FMP": null, "PXP": null, "GAVDP": null, "LAP": null, "FAX": null, "SYNC": null, "GOEP": null, "DI": null, "WSP": null, "PASP": null, "CSIP": null}}}}
+stderr: usage: 4496 in, 2287 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py bluetooth-profile  [0s, exit 0]
+wikipedia 4/4
+2/56 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 1}
+0 links on other hosts left out → design/links/review.txt
+

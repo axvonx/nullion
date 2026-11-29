@@ -1,0 +1,111 @@
+[
+ {
+  "name": "Pulsar Functions",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Apache Gearpump",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SQLstream",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apache Beam",
+  "aliases": [
+   "Beam"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Misra–Gries heavy hitters algorithm",
+  "aliases": [
+   "Misra–Gries summary"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Bytewax",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "System S",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TelegraphCQ",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Apache Storm",
+  "aliases": [
+   "Storm"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "The Dataflow model",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Asynchronous barrier snapshotting",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SASE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Siddhi",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Google Photon",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Punctuations",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MillWheel",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Hazelcast Jet",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Pathway",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Spark Structured Streaming",
+  "aliases": [
+   "Structured Streaming",
+   "Spark Streaming"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Discretized Streams",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

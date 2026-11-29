@@ -1,0 +1,26 @@
+[
+ {
+  "name": "JScript .NET",
+  "a": {
+   "name": "JScript .NET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JScript .NET (Wikipedia Category:JavaScript engines, article titles)",
+   "why": "Compiled-to-.NET variant, deep Microsoft internals"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Tamarin",
+  "a": {
+   "name": "Tamarin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tamarin (software)",
+   "why": "Mozilla's ECMAScript VM project (from Adobe's ActionScript VM); borderline: the batch line names only the software title"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ }
+]

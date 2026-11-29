@@ -1,0 +1,18 @@
+--- gemini via claude:claude-haiku-5-5 call, 21s, exit 0, prompt 4100 chars, stdout 1182 chars
+[20:36:29] Kept 5, low 0, dropped 0.
+
+Both files are written:
+- `scripts/bank/mined/storage-engine/resolved-candidates.json`
+- `scripts/bank/mined/storage-engine/resolved-aliases.json` (`{}`)
+
+Decisions, checked against the evidence lines in `batch-00.txt`:
+
+- **MEMORY** (heisenbug): kept. The scope names it as the Memory (formerly Heap) engine. I left out the HEAP alias because bare "heap" is a data-structure word and would make a generic term score as an engine.
+- **PostgreSQL heap** (heisenbug): kept. The scope lists PostgreSQL's heap as a table access method, and its evidence is `postgres/src/backend/access`. Bare "heap" stays out as an alias for the same reason.
+- **MyRocks** (race): kept. It is a named pluggable MySQL engine in the scope, and the `rocksdb` storage dir in MariaDB is its plugin.
+- **Videx** (heisenbug): kept. It is a named engine in MariaDB's `videx` storage dir.
+- **FederatedX** (heisenbug): kept. It is a named MariaDB engine in the `federatedx` storage dir, separate from FEDERATED.
+
+I did not validate the JSON with the `python3 -I -c` command the filter prompt asks for. I checked the aliases file by reading it back, not the candidates file.
+
+

@@ -1,0 +1,69 @@
+{
+  "join-algorithm": [
+    {
+      "name": "hash join",
+      "aliases": ["HashJoin"],
+      "judge": "off-by-one",
+      "evidence": "physical_hash_join (duckdb/duckdb/src/execution/operator/join); HashJoin (apache/spark joins)",
+      "why": "classic family, named by DuckDB and Spark"
+    },
+    {
+      "name": "nested-loop join",
+      "aliases": [],
+      "judge": "off-by-one",
+      "evidence": "physical_nested_loop_join (duckdb/duckdb/src/execution/operator/join); \"nested-loop join\" (src/postgres, 7)",
+      "why": "classic nested-loop family; Postgres's name for it"
+    },
+    {
+      "name": "sort-merge join",
+      "aliases": ["merge join"],
+      "judge": "off-by-one",
+      "evidence": "SortMergeJoinExec (apache/spark joins); \"merge join\" (src/postgres, 11)",
+      "why": "classic sort-based family; Postgres calls it merge join"
+    },
+    {
+      "name": "broadcast hash join",
+      "aliases": [],
+      "judge": "off-by-one",
+      "evidence": "BroadcastHashJoinExec (apache/spark joins)",
+      "why": "Spark's named distributed hash join; scope example"
+    },
+    {
+      "name": "block nested-loop join",
+      "aliases": ["blockwise nested loop join"],
+      "judge": "npe",
+      "evidence": "physical_blockwise_nl_join (duckdb/duckdb/src/execution/operator/join)",
+      "why": "named nested-loop variant that batches the outer side; scope example"
+    },
+    {
+      "name": "shuffled hash join",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "ShuffledHashJoinExec (apache/spark joins)",
+      "why": "Spark's named partitioned hash join"
+    },
+    {
+      "name": "broadcast nested loop join",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "BroadcastNestedLoopJoinExec (apache/spark joins)",
+      "why": "Spark's named broadcast variant for non-equi joins"
+    },
+    {
+      "name": "piecewise merge join",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "physical_piecewise_merge_join (duckdb/duckdb/src/execution/operator/join)",
+      "why": "DuckDB's named merge method for inequality joins; deep internals"
+    },
+    {
+      "name": "IEJoin",
+      "aliases": [],
+      "judge": "heisenbug",
+      "evidence": "physical_iejoin (duckdb/duckdb/src/execution/operator/join)",
+      "why": "named inequality-join algorithm (Khayyat et al.) implemented in DuckDB; deep internals"
+    }
+  ],
+  "womm_candidates": ["piecewise merge join", "broadcast nested loop join", "block nested-loop join"],
+  "bitflip_candidates": ["IEJoin", "shuffled hash join", "piecewise merge join"]
+}

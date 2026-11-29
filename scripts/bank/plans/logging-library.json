@@ -1,0 +1,78 @@
+{
+ "repology": [
+  {
+   "repo": "opensuse_leap_15_6",
+   "category": "Development/Libraries/Java"
+  },
+  {
+   "repo": "opensuse_leap_15_6",
+   "category": "Development/Libraries/C and C++"
+  },
+  {
+   "repo": "opensuse_leap_15_5",
+   "category": "Development/Libraries/Python"
+  },
+  {
+   "repo": "epel_7",
+   "category": "Development/Libraries"
+  }
+ ],
+ "heads": [
+  "logger",
+  "logging",
+  "logging framework"
+ ],
+ "trees": [
+  "src/openjdk",
+  "src/cpython",
+  "src/abseil",
+  "src/folly",
+  "src/llvm",
+  "src/redis",
+  "src/postgres"
+ ],
+ "wiki": [
+  "Category:Logging",
+  "Category:Computer logging"
+ ],
+ "covers": {
+  "Java and JVM": [
+   "repology:opensuse_leap_15_6/Development/Libraries/Java",
+   "src/openjdk"
+  ],
+  "Facades and bridges": [
+   "Category:Logging",
+   "src/openjdk"
+  ],
+  "Python": [
+   "repology:opensuse_leap_15_5/Development/Libraries/Python",
+   "src/cpython"
+  ],
+  "Go": [
+   "Category:Logging"
+  ],
+  "Rust": [
+   "Category:Logging"
+  ],
+  "JavaScript and TypeScript": [
+   "Category:Logging"
+  ],
+  "C and C++": [
+   "repology:opensuse_leap_15_6/Development/Libraries/C and C++",
+   "src/abseil",
+   "src/folly"
+  ],
+  ".NET": [
+   "Category:Logging"
+  ],
+  "Other languages": [
+   "Category:Computer logging",
+   "Category:Logging",
+   "repology:epel_7/Development/Libraries"
+  ]
+ },
+ "context": [
+  "logging",
+  "logger"
+ ]
+}

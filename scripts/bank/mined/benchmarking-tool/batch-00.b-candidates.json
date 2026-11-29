@@ -1,0 +1,1054 @@
+{
+ "benchmarking-tool": [
+  {
+   "name": "fio",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "benchmarks/fio",
+   "why": "storage I/O tester everyone knows"
+  },
+  {
+   "name": "iperf",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "benchmarks/iperf",
+   "why": "network throughput tool everyone names"
+  },
+  {
+   "name": "hey",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "benchmarks/hey",
+   "why": "Go HTTP load generator"
+  },
+  {
+   "name": "wrk",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "benchmarks/wrk",
+   "why": "HTTP benchmark widely used"
+  },
+  {
+   "name": "siege",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "benchmarks/siege",
+   "why": "HTTP load tester"
+  },
+  {
+   "name": "k6",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "app-benchmarks/k6",
+   "why": "load testing tool"
+  },
+  {
+   "name": "Locust",
+   "aliases": [
+    "py-locust"
+   ],
+   "judge": "npe",
+   "evidence": "benchmarks/py-locust",
+   "why": "Python load generator"
+  },
+  {
+   "name": "Dhrystone",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Dhrystone; benchmarks/dhrystone",
+   "why": "classic CPU integer benchmark"
+  },
+  {
+   "name": "3DMark",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: 3DMark",
+   "why": "GPU benchmark suite"
+  },
+  {
+   "name": "hyperfine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/hyperfine",
+   "why": "command-line benchmarking tool"
+  },
+  {
+   "name": "vegeta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/vegeta",
+   "why": "HTTP load testing tool"
+  },
+  {
+   "name": "Whetstone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Whetstone (benchmark)",
+   "why": "classic floating-point benchmark"
+  },
+  {
+   "name": "LINPACK",
+   "aliases": [
+    "LINPACK benchmarks"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: LINPACK",
+   "why": "floating-point benchmark, HPC staple"
+  },
+  {
+   "name": "Geekbench",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Geekbench",
+   "why": "cross-platform CPU benchmark"
+  },
+  {
+   "name": "Super PI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Super PI",
+   "why": "overclocker's pi benchmark"
+  },
+  {
+   "name": "Phoronix Test Suite",
+   "aliases": [
+    "phoronix-test-suite"
+   ],
+   "judge": "leak",
+   "evidence": "benchmarks/phoronix-test-suite",
+   "why": "Linux test and benchmark framework"
+  },
+  {
+   "name": "stress-ng",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/stress-ng",
+   "why": "system stressor and benchmark"
+  },
+  {
+   "name": "sysbench",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/sysbench",
+   "why": "multi-purpose database and CPU benchmark"
+  },
+  {
+   "name": "UnixBench",
+   "aliases": [
+    "unixbench"
+   ],
+   "judge": "leak",
+   "evidence": "benchmarks/unixbench",
+   "why": "classic Unix system benchmark"
+  },
+  {
+   "name": "STREAM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/stream",
+   "why": "memory bandwidth benchmark"
+  },
+  {
+   "name": "netperf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/netperf",
+   "why": "network performance benchmark"
+  },
+  {
+   "name": "Bonnie++",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/bonnie++",
+   "why": "filesystem benchmark"
+  },
+  {
+   "name": "dbench",
+   "aliases": [
+    "dbench4"
+   ],
+   "judge": "leak",
+   "evidence": "benchmarks/dbench",
+   "why": "filesystem load benchmark"
+  },
+  {
+   "name": "Iometer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Iometer",
+   "why": "storage I/O benchmark"
+  },
+  {
+   "name": "AnTuTu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: AnTuTu",
+   "why": "mobile device benchmark"
+  },
+  {
+   "name": "PCMark",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: PCMark",
+   "why": "PC system benchmark suite"
+  },
+  {
+   "name": "Heaven Benchmark",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Heaven Benchmark",
+   "why": "Unigine GPU benchmark"
+  },
+  {
+   "name": "Superposition Benchmark",
+   "aliases": [
+    "unigine-superposition"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: Superposition Benchmark",
+   "why": "Unigine GPU benchmark"
+  },
+  {
+   "name": "SPEC CPU",
+   "aliases": [
+    "SPECint",
+    "SPECfp"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: SPECint; SPECfp",
+   "why": "standard CPU benchmark suite"
+  },
+  {
+   "name": "NBench",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/nbench",
+   "why": "BYTE magazine CPU benchmark"
+  },
+  {
+   "name": "filebench",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/filebench",
+   "why": "filesystem workload benchmark"
+  },
+  {
+   "name": "lmbench",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "benchmarks/lmbench",
+   "why": "classic Unix micro-benchmark suite"
+  },
+  {
+   "name": "YCSB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: YCSB",
+   "why": "key-value store benchmark"
+  },
+  {
+   "name": "redis-benchmark",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/redis: redis benchmark",
+   "why": "Redis's bundled benchmark tool"
+  },
+  {
+   "name": "Y-cruncher",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Y-cruncher",
+   "why": "pi computation and benchmark program"
+  },
+  {
+   "name": "CoreMark",
+   "aliases": [
+    "Coremark"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia: Coremark",
+   "why": "embedded CPU benchmark"
+  },
+  {
+   "name": "EEMBC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: EEMBC",
+   "why": "embedded benchmark consortium suites"
+  },
+  {
+   "name": "TPC-C",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: TPC-C",
+   "why": "OLTP database benchmark"
+  },
+  {
+   "name": "TPC-W",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: TPC-W",
+   "why": "web e-commerce benchmark"
+  },
+  {
+   "name": "HPC Challenge Benchmark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: HPC Challenge Benchmark",
+   "why": "HPC benchmark suite"
+  },
+  {
+   "name": "HPCG",
+   "aliases": [
+    "HPCG benchmark"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia: HPCG benchmark",
+   "why": "HPC conjugate gradient benchmark"
+  },
+  {
+   "name": "HPL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/hpl",
+   "why": "High-Performance Linpack"
+  },
+  {
+   "name": "NAS Parallel Benchmarks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: NAS Parallel Benchmarks",
+   "why": "NASA HPC benchmark set"
+  },
+  {
+   "name": "IMB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/imb",
+   "why": "Intel MPI Benchmarks"
+  },
+  {
+   "name": "PARSEC",
+   "aliases": [
+    "Princeton Application Repository for Shared-Memory Computers"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia: Princeton Application Repository for Shared-Memory Computers",
+   "why": "multicore program benchmark suite"
+  },
+  {
+   "name": "Graph500",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Graph500",
+   "why": "graph traversal benchmark"
+  },
+  {
+   "name": "SPECpower",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: SPECpower",
+   "why": "SPEC power efficiency benchmark"
+  },
+  {
+   "name": "SPECvirt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: SPECvirt",
+   "why": "SPEC virtualization benchmark"
+  },
+  {
+   "name": "SERT",
+   "aliases": [
+    "Server Efficiency Rating Tool"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia: Server Efficiency Rating Tool",
+   "why": "server power efficiency tool"
+  },
+  {
+   "name": "VMmark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: VMmark",
+   "why": "VMware virtualization benchmark"
+  },
+  {
+   "name": "WinSAT",
+   "aliases": [
+    "Windows System Assessment Tool"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Windows System Assessment Tool",
+   "why": "Windows built-in assessment tool"
+  },
+  {
+   "name": "Commercial Processing Workload",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Commercial Processing Workload",
+   "why": "IBM mainframe benchmark"
+  },
+  {
+   "name": "Byte Sieve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Byte Sieve",
+   "why": "BYTE magazine sieve benchmark"
+  },
+  {
+   "name": "Creative Computing Benchmark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Creative Computing Benchmark",
+   "why": "1980s microcomputer benchmark"
+  },
+  {
+   "name": "Khornerstone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Khornerstone",
+   "why": "obscure graphics benchmark"
+  },
+  {
+   "name": "Novabench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Novabench",
+   "why": "consumer hardware benchmark"
+  },
+  {
+   "name": "UserBenchmark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: UserBenchmark",
+   "why": "hardware benchmark site tool"
+  },
+  {
+   "name": "WorldBench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: WorldBench",
+   "why": "PC application benchmark"
+  },
+  {
+   "name": "Livermore loops",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Livermore loops",
+   "why": "Lawrence Livermore kernel benchmark"
+  },
+  {
+   "name": "HINT",
+   "aliases": [
+    "Hierarchical INTegration"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Hierarchical INTegration",
+   "why": "memory hierarchy benchmark"
+  },
+  {
+   "name": "PerfKitBenchmarker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: PerfKitBenchmarker",
+   "why": "cloud benchmarking framework"
+  },
+  {
+   "name": "Geekbench AI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-benchmarks/geekbench-ai",
+   "why": "machine learning benchmark"
+  },
+  {
+   "name": "Fhourstones",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Fhourstones",
+   "why": "connect-four solver benchmark"
+  },
+  {
+   "name": "TPoX",
+   "aliases": [
+    "Transaction Processing over XML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Transaction Processing over XML",
+   "why": "XML database benchmark"
+  },
+  {
+   "name": "The Computer Language Benchmarks Game",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: The Computer Language Benchmarks Game",
+   "why": "cross-language benchmark comparison"
+  },
+  {
+   "name": "Dumbbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/p5-Dumbbench",
+   "why": "Perl benchmarking tool"
+  },
+  {
+   "name": "apib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/apib",
+   "why": "HTTP benchmark tool"
+  },
+  {
+   "name": "autobench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/autobench",
+   "why": "httperf wrapper benchmark"
+  },
+  {
+   "name": "blogbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/blogbench",
+   "why": "filesystem I/O benchmark"
+  },
+  {
+   "name": "bombardier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/bombardier",
+   "why": "fast HTTP benchmark tool"
+  },
+  {
+   "name": "dkftpbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/dkftpbench",
+   "why": "FTP server benchmark"
+  },
+  {
+   "name": "ddosify",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/ddosify",
+   "why": "HTTP load testing tool"
+  },
+  {
+   "name": "flowgrind",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/flowgrind",
+   "why": "TCP flow measurement tool"
+  },
+  {
+   "name": "gtkperf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/gtkperf",
+   "why": "GTK toolkit benchmark"
+  },
+  {
+   "name": "glmark2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/glmark2",
+   "why": "OpenGL benchmark"
+  },
+  {
+   "name": "himenobench",
+   "aliases": [
+    "himeno"
+   ],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/himenobench",
+   "why": "Himeno stencil benchmark"
+  },
+  {
+   "name": "hipercontracer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/hipercontracer",
+   "why": "network performance benchmark"
+  },
+  {
+   "name": "httperf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/httperf",
+   "why": "HTTP server benchmark"
+  },
+  {
+   "name": "interbench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/interbench",
+   "why": "interactivity latency benchmark"
+  },
+  {
+   "name": "IOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/ior",
+   "why": "parallel I/O benchmark"
+  },
+  {
+   "name": "iorate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/iorate",
+   "why": "I/O rate benchmark"
+  },
+  {
+   "name": "IOzone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/iozone",
+   "why": "filesystem benchmark"
+  },
+  {
+   "name": "ipc-bench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/ipc-bench",
+   "why": "IPC mechanism benchmark"
+  },
+  {
+   "name": "iperf3",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "benchmarks/iperf3",
+   "why": "network throughput tool"
+  },
+  {
+   "name": "kdiskmark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/kdiskmark",
+   "why": "disk benchmark GUI"
+  },
+  {
+   "name": "libcelero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/libcelero",
+   "why": "C benchmarking library"
+  },
+  {
+   "name": "libmicro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/libmicro",
+   "why": "system call micro-benchmarks"
+  },
+  {
+   "name": "GpuTest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/linux-gputest",
+   "why": "GPU stress and benchmark tool"
+  },
+  {
+   "name": "Unigine Valley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/linux-unigine-valley",
+   "why": "Unigine GPU benchmark"
+  },
+  {
+   "name": "Unigine Tropics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/linux-unigine-tropics",
+   "why": "Unigine GPU benchmark"
+  },
+  {
+   "name": "Unigine Sanctuary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/linux-unigine-sanctuary",
+   "why": "Unigine GPU benchmark"
+  },
+  {
+   "name": "vdbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/linux-vdbench",
+   "why": "storage workload benchmark"
+  },
+  {
+   "name": "lzbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/lzbench",
+   "why": "compression benchmark"
+  },
+  {
+   "name": "mdtest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/mdtest",
+   "why": "metadata benchmark"
+  },
+  {
+   "name": "netio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/netio",
+   "why": "network throughput benchmark"
+  },
+  {
+   "name": "netperfmeter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/netperfmeter",
+   "why": "netperf-based meter"
+  },
+  {
+   "name": "nosqlbench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/nosqlbench",
+   "why": "NoSQL workload benchmark"
+  },
+  {
+   "name": "nttcp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/nttcp",
+   "why": "TCP throughput tool"
+  },
+  {
+   "name": "nuttcp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/nuttcp",
+   "why": "TCP throughput tool"
+  },
+  {
+   "name": "perftest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/perftest",
+   "why": "RDMA benchmark suite"
+  },
+  {
+   "name": "pipebench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/pipebench",
+   "why": "pipe throughput benchmark"
+  },
+  {
+   "name": "plow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/plow",
+   "why": "HTTP benchmark tool"
+  },
+  {
+   "name": "Web Polygraph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/polygraph",
+   "why": "proxy and cache benchmark"
+  },
+  {
+   "name": "postal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/postal",
+   "why": "mail server benchmark"
+  },
+  {
+   "name": "Postmark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/postmark",
+   "why": "small-file filesystem benchmark"
+  },
+  {
+   "name": "asv",
+   "aliases": [
+    "py-asv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/py-asv",
+   "why": "airspeed velocity benchmarking tool"
+  },
+  {
+   "name": "randomio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/randomio",
+   "why": "random I/O benchmark"
+  },
+  {
+   "name": "raidtest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/raidtest",
+   "why": "RAID benchmark"
+  },
+  {
+   "name": "benchmark-ips",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/rubygem-benchmark-ips",
+   "why": "Ruby iterations-per-second benchmark"
+  },
+  {
+   "name": "derailed_benchmarks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/rubygem-derailed_benchmarks",
+   "why": "Rails benchmarking tool"
+  },
+  {
+   "name": "SciMark",
+   "aliases": [
+    "scimark2",
+    "scimark4c"
+   ],
+   "judge": "race",
+   "evidence": "benchmarks/scimark2",
+   "why": "scientific computing benchmark"
+  },
+  {
+   "name": "sipp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/sipp",
+   "why": "SIP traffic generator"
+  },
+  {
+   "name": "SMHasher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/smhasher",
+   "why": "hash function speed and quality tester"
+  },
+  {
+   "name": "tcpblast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/tcpblast",
+   "why": "TCP load benchmark"
+  },
+  {
+   "name": "thrulay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/thrulay",
+   "why": "network throughput tool"
+  },
+  {
+   "name": "tinymembench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/tinymembench",
+   "why": "memory bandwidth benchmark"
+  },
+  {
+   "name": "tiobench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/tiobench",
+   "why": "threaded I/O benchmark"
+  },
+  {
+   "name": "Tsung",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Tsung",
+   "why": "distributed load testing tool"
+  },
+  {
+   "name": "ttcp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/ttcp",
+   "why": "classic TCP throughput tool"
+  },
+  {
+   "name": "uperf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/uperf",
+   "why": "network workload generator"
+  },
+  {
+   "name": "vkmark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "benchmarks/vkmark",
+   "why": "Vulkan benchmark"
+  },
+  {
+   "name": "vkoverhead",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/vkoverhead",
+   "why": "Vulkan overhead benchmark"
+  },
+  {
+   "name": "vkpeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/vkpeak",
+   "why": "Vulkan peak benchmark"
+  },
+  {
+   "name": "WebBench",
+   "aliases": [
+    "webbench"
+   ],
+   "judge": "race",
+   "evidence": "benchmarks/webbench",
+   "why": "web server benchmark"
+  },
+  {
+   "name": "clpeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/clpeak",
+   "why": "OpenCL peak benchmark"
+  },
+  {
+   "name": "ebizzy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opensuse System/Benchmark: ebizzy",
+   "why": "memory allocator benchmark"
+  },
+  {
+   "name": "FFSB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opensuse System/Benchmark: ffsb",
+   "why": "flexible filesystem benchmark"
+  },
+  {
+   "name": "fs_mark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse System/Benchmark: fs_mark",
+   "why": "filesystem stress benchmark"
+  },
+  {
+   "name": "hackbench",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse System/Benchmark: hackbench",
+   "why": "scheduler benchmark"
+  },
+  {
+   "name": "ioping",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opensuse System/Benchmark: ioping",
+   "why": "disk latency tool"
+  },
+  {
+   "name": "llcbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opensuse System/Benchmark: llcbench",
+   "why": "low-level characterization benchmarks"
+  },
+  {
+   "name": "speedtest-cli",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "opensuse System/Benchmark: speedtest-cli",
+   "why": "network speed test CLI"
+  },
+  {
+   "name": "xbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opensuse System/Benchmark: xbench",
+   "why": "X Window benchmark"
+  },
+  {
+   "name": "libc-bench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-benchmarks/libc-bench",
+   "why": "C library benchmark"
+  },
+  {
+   "name": "pmbw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-benchmarks/pmbw",
+   "why": "parallel memory bandwidth benchmark"
+  },
+  {
+   "name": "poop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-benchmarks/poop",
+   "why": "performance comparison tool"
+  },
+  {
+   "name": "ramspeed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-benchmarks/ramspeed",
+   "why": "memory speed benchmark"
+  },
+  {
+   "name": "ubench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "benchmarks/ubench",
+   "why": "micro benchmark tool"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Dhrystone",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Dhrystone; benchmarks/dhrystone",
+   "why": "famous cliché pick"
+  },
+  {
+   "name": "Whetstone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Whetstone (benchmark)",
+   "why": "pun-named, reached for as clever"
+  },
+  {
+   "name": "Livermore loops",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Livermore loops",
+   "why": "sounds obscure, widely cited"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Khornerstone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Khornerstone",
+   "why": "strange name, almost nobody knows it"
+  },
+  {
+   "name": "Byte Sieve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Byte Sieve",
+   "why": "magazine-era sieve benchmark, delightfully dusty"
+  },
+  {
+   "name": "Creative Computing Benchmark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Creative Computing Benchmark",
+   "why": "1980s magazine benchmark, deep cut"
+  }
+ ]
+}

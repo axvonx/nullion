@@ -1,113 +1,91 @@
 [
  {
   "name": "navigation mesh",
-  "a": null,
-  "b": {
+  "a": {
    "name": "navigation mesh",
    "aliases": [
     "navmesh"
    ],
    "judge": "npe",
-   "evidence": "DetourNavMesh (file name, Detour source)",
-   "why": "navmesh: scope sub-kind, Detour source"
+   "evidence": "DetourNavMesh (recastnavigation/recastnavigation/Detour/Include)",
+   "why": "core movement structure, named by Recast/Detour"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "finite state machine",
-  "a": null,
-  "b": {
-   "name": "finite state machine",
-   "aliases": [
-    "FSM"
-   ],
-   "judge": "off-by-one",
+  "name": "Rete",
+  "a": {
+   "name": "Rete",
+   "aliases": [],
+   "judge": "race",
    "evidence": "memory (no source)",
-   "why": "classic decision structure"
+   "why": "rule-matching network for production rule systems"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "behavior tree",
-  "a": null,
-  "b": {
-   "name": "behavior tree",
-   "aliases": [
-    "behaviour tree"
-   ],
-   "judge": "npe",
-   "evidence": "memory (no source)",
-   "why": "standard game-dev decision structure"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "utility AI",
-  "a": null,
-  "b": {
-   "name": "utility AI",
+  "name": "blackboard architecture",
+  "a": {
+   "name": "blackboard architecture",
    "aliases": [],
    "judge": "leak",
    "evidence": "memory (no source)",
-   "why": "named scoring-based decision approach"
+   "why": "shared knowledge store for cooperating AI modules"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "goal-oriented action planning",
-  "a": null,
-  "b": {
-   "name": "goal-oriented action planning",
-   "aliases": [
-    "GOAP"
-   ],
-   "judge": "npe",
+  "name": "potential fields",
+  "a": {
+   "name": "potential fields",
+   "aliases": [],
+   "judge": "race",
    "evidence": "memory (no source)",
-   "why": "named planning architecture"
+   "why": "steering by summed attractive and repulsive forces"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "hierarchical task network",
-  "a": null,
-  "b": {
-   "name": "hierarchical task network",
+  "name": "neuroevolution",
+  "a": {
+   "name": "neuroevolution",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "evolving neural network controllers with genetic methods"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "counterfactual regret minimisation",
+  "a": {
+   "name": "counterfactual regret minimisation",
    "aliases": [
-    "HTN",
-    "HTN planning"
+    "CFR"
    ],
    "judge": "race",
    "evidence": "memory (no source)",
-   "why": "named planning formalism"
+   "why": "regret-based equilibrium solver for imperfect-information games"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "flocking",
+  "name": "Recast/Detour",
   "a": null,
   "b": {
-   "name": "flocking",
+   "name": "Recast/Detour",
    "aliases": [
-    "boids",
-    "boids flocking"
-   ],
-   "judge": "off-by-one",
-   "evidence": "memory (no source)",
-   "why": "Reynolds boids steering"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Monte Carlo tree search",
-  "a": null,
-  "b": {
-   "name": "Monte Carlo tree search",
-   "aliases": [
-    "MCTS"
+    "Detour"
    ],
    "judge": "npe",
-   "evidence": "memory (no source)",
-   "why": "named search algorithm"
+   "evidence": "Detour/Include file names: DetourNavMesh, DetourNavMeshBuilder",
+   "why": "Scope-listed navmesh library; named tooling"
   },
   "batch": "batch-00.txt"
  }

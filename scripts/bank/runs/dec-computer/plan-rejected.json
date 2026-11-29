@@ -1,0 +1,68 @@
+{
+ "error": "dec-computer: only 8 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "plan": {
+  "heads": [
+   "PDP",
+   "VAX",
+   "DECstation",
+   "AlphaServer",
+   "AlphaStation",
+   "DECmate",
+   "Rainbow",
+   "Professional"
+  ],
+  "trees": [
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/xnu"
+  ],
+  "wiki": [
+   "Category:Digital Equipment Corporation"
+  ],
+  "covers": {
+   "18-bit minicomputers": [
+    "Category:Digital Equipment Corporation",
+    "src/linux",
+    "kernel"
+   ],
+   "12-bit minicomputers": [
+    "Category:Digital Equipment Corporation",
+    "src/linux",
+    "kernel"
+   ],
+   "16-bit PDP-11 family": [
+    "Category:Digital Equipment Corporation",
+    "src/linux",
+    "src/freebsd",
+    "kernel"
+   ],
+   "36-bit systems": [
+    "Category:Digital Equipment Corporation",
+    "src/linux",
+    "kernel"
+   ],
+   "32-bit VAX systems": [
+    "Category:Digital Equipment Corporation",
+    "src/linux",
+    "src/freebsd",
+    "kernel"
+   ],
+   "Workstations and desktops": [
+    "Category:Digital Equipment Corporation",
+    "src/linux",
+    "src/xnu"
+   ],
+   "64-bit Alpha systems": [
+    "Category:Digital Equipment Corporation",
+    "src/linux",
+    "src/freebsd"
+   ]
+  },
+  "context": [
+   "Digital Equipment",
+   "DEC",
+   "PDP"
+  ]
+ }
+}

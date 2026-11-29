@@ -1,0 +1,603 @@
+[
+ {
+  "name": "Graham scan",
+  "aliases": [
+   "Graham's scan",
+   "Graham",
+   "Graham scan convex hull"
+  ],
+  "sub_kind": "convex hulls",
+  "depth": "common"
+ },
+ {
+  "name": "Jarvis march",
+  "aliases": [
+   "gift wrapping",
+   "gift-wrapping algorithm",
+   "Jarvis's march"
+  ],
+  "sub_kind": "convex hulls",
+  "depth": "common"
+ },
+ {
+  "name": "Quickhull",
+  "aliases": [
+   "quick hull",
+   "QuickHull algorithm"
+  ],
+  "sub_kind": "convex hulls",
+  "depth": "common"
+ },
+ {
+  "name": "Andrew's monotone chain",
+  "aliases": [
+   "monotone chain",
+   "Andrew's algorithm",
+   "Andrew monotone chain"
+  ],
+  "sub_kind": "convex hulls",
+  "depth": "common"
+ },
+ {
+  "name": "Ear clipping",
+  "aliases": [
+   "ear-clipping",
+   "ear clipping triangulation",
+   "ear clipping method"
+  ],
+  "sub_kind": "triangulation and mesh refinement",
+  "depth": "common"
+ },
+ {
+  "name": "Bowyer–Watson",
+  "aliases": [
+   "Bowyer-Watson",
+   "Bowyer Watson",
+   "Bowyer-Watson algorithm"
+  ],
+  "sub_kind": "Voronoi and Delaunay construction",
+  "depth": "common"
+ },
+ {
+  "name": "Fortune's algorithm",
+  "aliases": [
+   "Fortune's sweepline",
+   "Fortune sweepline",
+   "Fortune's sweep line"
+  ],
+  "sub_kind": "Voronoi and Delaunay construction",
+  "depth": "common"
+ },
+ {
+  "name": "Bentley–Ottmann",
+  "aliases": [
+   "Bentley-Ottmann",
+   "Bentley Ottmann sweep",
+   "Bentley-Ottmann sweep line"
+  ],
+  "sub_kind": "sweep lines and intersection",
+  "depth": "common"
+ },
+ {
+  "name": "Cohen–Sutherland",
+  "aliases": [
+   "Cohen-Sutherland",
+   "Cohen Sutherland line clipping",
+   "Cohen-Sutherland clipping"
+  ],
+  "sub_kind": "clipping",
+  "depth": "common"
+ },
+ {
+  "name": "Liang–Barsky",
+  "aliases": [
+   "Liang-Barsky",
+   "Liang Barsky clipping",
+   "Liang-Barsky line clipping"
+  ],
+  "sub_kind": "clipping",
+  "depth": "common"
+ },
+ {
+  "name": "Sutherland–Hodgman",
+  "aliases": [
+   "Sutherland-Hodgman",
+   "Sutherland Hodgman polygon clipping",
+   "Sutherland-Hodgman clipping"
+  ],
+  "sub_kind": "clipping",
+  "depth": "common"
+ },
+ {
+  "name": "Welzl's algorithm",
+  "aliases": [
+   "Welzl",
+   "smallest enclosing circle",
+   "Welzl smallest enclosing circle"
+  ],
+  "sub_kind": "enclosing and extremal shapes",
+  "depth": "common"
+ },
+ {
+  "name": "Rotating calipers",
+  "aliases": [
+   "rotating callipers",
+   "rotating calipers diameter",
+   "Toussaint rotating calipers"
+  ],
+  "sub_kind": "enclosing and extremal shapes",
+  "depth": "common"
+ },
+ {
+  "name": "GJK",
+  "aliases": [
+   "Gilbert–Johnson–Keerthi",
+   "Gilbert-Johnson-Keerthi",
+   "GJK algorithm"
+  ],
+  "sub_kind": "distance and collision",
+  "depth": "common"
+ },
+ {
+  "name": "Douglas–Peucker",
+  "aliases": [
+   "Douglas-Peucker",
+   "Ramer–Douglas–Peucker",
+   "Ramer-Douglas-Peucker",
+   "RDP",
+   "Douglas Peucker algorithm"
+  ],
+  "sub_kind": "simplification and curves",
+  "depth": "common"
+ },
+ {
+  "name": "Visvalingam–Whyatt",
+  "aliases": [
+   "Visvalingam-Whyatt",
+   "Visvalingam",
+   "Visvalingam algorithm"
+  ],
+  "sub_kind": "simplification and curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Shamos–Hoey",
+  "aliases": [
+   "Shamos-Hoey",
+   "Shamos Hoey",
+   "Shamos-Hoey sweep"
+  ],
+  "sub_kind": "sweep lines and intersection",
+  "depth": "mid"
+ },
+ {
+  "name": "Cyrus–Beck",
+  "aliases": [
+   "Cyrus-Beck",
+   "Cyrus Beck clipping",
+   "Cyrus-Beck clipping"
+  ],
+  "sub_kind": "clipping",
+  "depth": "mid"
+ },
+ {
+  "name": "Weiler–Atherton",
+  "aliases": [
+   "Weiler-Atherton",
+   "Weiler Atherton clipping",
+   "Weiler-Atherton polygon clipping"
+  ],
+  "sub_kind": "clipping",
+  "depth": "mid"
+ },
+ {
+  "name": "Vatti clipping",
+  "aliases": [
+   "Vatti",
+   "Vatti polygon clipping",
+   "Vatti algorithm"
+  ],
+  "sub_kind": "clipping",
+  "depth": "mid"
+ },
+ {
+  "name": "EPA",
+  "aliases": [
+   "expanding polytope algorithm",
+   "Expanding Polytope Algorithm",
+   "EPA collision"
+  ],
+  "sub_kind": "distance and collision",
+  "depth": "mid"
+ },
+ {
+  "name": "Lin–Canny",
+  "aliases": [
+   "Lin-Canny",
+   "Lin Canny closest features",
+   "Lin-Canny closest feature"
+  ],
+  "sub_kind": "distance and collision",
+  "depth": "mid"
+ },
+ {
+  "name": "Lawson flip",
+  "aliases": [
+   "Lawson flipping",
+   "Lawson edge flip",
+   "edge flip"
+  ],
+  "sub_kind": "triangulation and mesh refinement",
+  "depth": "mid"
+ },
+ {
+  "name": "Hertel–Mehlhorn",
+  "aliases": [
+   "Hertel-Mehlhorn",
+   "Hertel Mehlhorn convex decomposition",
+   "Hertel-Mehlhorn algorithm"
+  ],
+  "sub_kind": "triangulation and mesh refinement",
+  "depth": "mid"
+ },
+ {
+  "name": "Ruppert's refinement",
+  "aliases": [
+   "Ruppert's algorithm",
+   "Ruppert refinement",
+   "Ruppert's Delaunay refinement"
+  ],
+  "sub_kind": "triangulation and mesh refinement",
+  "depth": "mid"
+ },
+ {
+  "name": "Chew's second algorithm",
+  "aliases": [
+   "Chew's second",
+   "Chew second algorithm",
+   "Chew's refinement"
+  ],
+  "sub_kind": "triangulation and mesh refinement",
+  "depth": "mid"
+ },
+ {
+  "name": "Seidel's trapezoidal decomposition",
+  "aliases": [
+   "Seidel's algorithm",
+   "trapezoidal decomposition",
+   "Seidel trapezoidal map"
+  ],
+  "sub_kind": "point location",
+  "depth": "mid"
+ },
+ {
+  "name": "Kirkpatrick's point location",
+  "aliases": [
+   "Kirkpatrick's hierarchy",
+   "Kirkpatrick point location",
+   "Kirkpatrick's planar point location"
+  ],
+  "sub_kind": "point location",
+  "depth": "mid"
+ },
+ {
+  "name": "Chan's algorithm",
+  "aliases": [
+   "Chan's output-sensitive hull",
+   "Chan's convex hull",
+   "Chan's output-sensitive algorithm"
+  ],
+  "sub_kind": "convex hulls",
+  "depth": "mid"
+ },
+ {
+  "name": "Melkman's algorithm",
+  "aliases": [
+   "Melkman's hull",
+   "Melkman convex hull",
+   "Melkman simple polygon hull"
+  ],
+  "sub_kind": "convex hulls",
+  "depth": "mid"
+ },
+ {
+  "name": "de Casteljau algorithm",
+  "aliases": [
+   "de Casteljau subdivision",
+   "de Casteljau",
+   "de Casteljau's algorithm"
+  ],
+  "sub_kind": "simplification and curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Guibas–Stolfi",
+  "aliases": [
+   "Guibas-Stolfi",
+   "Guibas Stolfi divide and conquer",
+   "Guibas-Stolfi Delaunay"
+  ],
+  "sub_kind": "Voronoi and Delaunay construction",
+  "depth": "mid"
+ },
+ {
+  "name": "Balaban's algorithm",
+  "aliases": [
+   "Balaban segment intersection",
+   "Balaban's segment intersection",
+   "Balaban"
+  ],
+  "sub_kind": "sweep lines and intersection",
+  "depth": "mid"
+ },
+ {
+  "name": "Winding number test",
+  "aliases": [
+   "winding number algorithm",
+   "point in polygon winding number",
+   "winding number point-in-polygon"
+  ],
+  "sub_kind": "point location",
+  "depth": "mid"
+ },
+ {
+  "name": "Seidel's linear programming",
+  "aliases": [
+   "Seidel's LP algorithm",
+   "Seidel linear programming",
+   "Seidel's randomized LP"
+  ],
+  "sub_kind": "enclosing and extremal shapes",
+  "depth": "mid"
+ },
+ {
+  "name": "Crossing number test",
+  "aliases": [
+   "crossing number algorithm",
+   "ray casting point in polygon",
+   "even-odd point in polygon test"
+  ],
+  "sub_kind": "point location",
+  "depth": "deep"
+ },
+ {
+  "name": "Incremental Delaunay insertion",
+  "aliases": [
+   "incremental Delaunay",
+   "Delaunay insertion",
+   "incremental Delaunay triangulation"
+  ],
+  "sub_kind": "Voronoi and Delaunay construction",
+  "depth": "deep"
+ },
+ {
+  "name": "Dobkin–Kirkpatrick hierarchy",
+  "aliases": [
+   "Dobkin-Kirkpatrick",
+   "Dobkin Kirkpatrick point location",
+   "Dobkin-Kirkpatrick hierarchy point location"
+  ],
+  "sub_kind": "point location",
+  "depth": "deep"
+ },
+ {
+  "name": "Preparata–Hong",
+  "aliases": [
+   "Preparata-Hong",
+   "Preparata Hong hull",
+   "Preparata-Hong convex hull"
+  ],
+  "sub_kind": "convex hulls",
+  "depth": "deep"
+ },
+ {
+  "name": "Eddy's algorithm",
+  "aliases": [
+   "Eddy",
+   "Eddy convex hull",
+   "Eddy's convex hull"
+  ],
+  "sub_kind": "convex hulls",
+  "depth": "deep"
+ },
+ {
+  "name": "Kirkpatrick–Seidel",
+  "aliases": [
+   "Kirkpatrick-Seidel",
+   "Kirkpatrick Seidel marriage before conquest",
+   "Kirkpatrick-Seidel ultimate convex hull"
+  ],
+  "sub_kind": "convex hulls",
+  "depth": "deep"
+ },
+ {
+  "name": "Akl–Toussaint heuristic",
+  "aliases": [
+   "Akl-Toussaint",
+   "Akl Toussaint filter",
+   "Akl-Toussaint heuristic hull"
+  ],
+  "sub_kind": "convex hulls",
+  "depth": "deep"
+ },
+ {
+  "name": "Overmars–van Leeuwen",
+  "aliases": [
+   "Overmars-van Leeuwen",
+   "Overmars van Leeuwen",
+   "Overmars-van Leeuwen dynamic hull"
+  ],
+  "sub_kind": "convex hulls",
+  "depth": "deep"
+ },
+ {
+  "name": "Sloan's algorithm",
+  "aliases": [
+   "Sloan algorithm",
+   "Sloan constrained Delaunay",
+   "Sloan's incremental Delaunay"
+  ],
+  "sub_kind": "Voronoi and Delaunay construction",
+  "depth": "deep"
+ },
+ {
+  "name": "Dwyer's algorithm",
+  "aliases": [
+   "Dwyer",
+   "Dwyer divide and conquer Delaunay",
+   "Dwyer's Delaunay"
+  ],
+  "sub_kind": "Voronoi and Delaunay construction",
+  "depth": "deep"
+ },
+ {
+  "name": "Chew's first algorithm",
+  "aliases": [
+   "Chew's first",
+   "Chew constrained Delaunay",
+   "Chew's constrained Delaunay"
+  ],
+  "sub_kind": "triangulation and mesh refinement",
+  "depth": "deep"
+ },
+ {
+  "name": "Lee–Schachter",
+  "aliases": [
+   "Lee-Schachter",
+   "Lee Schachter divide and conquer",
+   "Lee-Schachter Delaunay"
+  ],
+  "sub_kind": "Voronoi and Delaunay construction",
+  "depth": "deep"
+ },
+ {
+  "name": "Bykat's algorithm",
+  "aliases": [
+   "Bykat",
+   "Bykat convex hull",
+   "Bykat hull"
+  ],
+  "sub_kind": "convex hulls",
+  "depth": "deep"
+ },
+ {
+  "name": "Chazelle's triangulation",
+  "aliases": [
+   "Chazelle triangulation",
+   "Chazelle linear time triangulation",
+   "Chazelle's polygon triangulation"
+  ],
+  "sub_kind": "triangulation and mesh refinement",
+  "depth": "deep"
+ },
+ {
+  "name": "Garey–Johnson–Preparata–Tarjan triangulation",
+  "aliases": [
+   "GJPT triangulation",
+   "Garey-Johnson-Preparata-Tarjan",
+   "monotone polygon partitioning triangulation"
+  ],
+  "sub_kind": "triangulation and mesh refinement",
+  "depth": "deep"
+ },
+ {
+  "name": "Nievergelt–Preparata sweep",
+  "aliases": [
+   "Nievergelt-Preparata",
+   "Nievergelt Preparata plane sweep",
+   "Nievergelt-Preparata plane sweep"
+  ],
+  "sub_kind": "sweep lines and intersection",
+  "depth": "deep"
+ },
+ {
+  "name": "V-Clip",
+  "aliases": [
+   "V-Clip algorithm",
+   "Mirtich V-Clip",
+   "V-Clip closest features"
+  ],
+  "sub_kind": "distance and collision",
+  "depth": "deep"
+ },
+ {
+  "name": "Reumann–Witkam",
+  "aliases": [
+   "Reumann-Witkam",
+   "Reumann Witkam simplification",
+   "Reumann-Witkam line simplification"
+  ],
+  "sub_kind": "simplification and curves",
+  "depth": "deep"
+ },
+ {
+  "name": "Imai–Iri",
+  "aliases": [
+   "Imai-Iri",
+   "Imai Iri simplification",
+   "Imai-Iri optimal simplification"
+  ],
+  "sub_kind": "simplification and curves",
+  "depth": "deep"
+ },
+ {
+  "name": "Greiner–Hormann",
+  "aliases": [
+   "Greiner-Hormann",
+   "Greiner Hormann clipping",
+   "Greiner-Hormann polygon clipping"
+  ],
+  "sub_kind": "clipping",
+  "depth": "deep"
+ },
+ {
+  "name": "Martinez–Rueda",
+  "aliases": [
+   "Martinez-Rueda",
+   "Martinez Rueda boolean operations",
+   "Martinez-Rueda polygon boolean"
+  ],
+  "sub_kind": "clipping",
+  "depth": "deep"
+ },
+ {
+  "name": "Megiddo's prune and search",
+  "aliases": [
+   "Megiddo's linear programming",
+   "Megiddo prune and search",
+   "Megiddo's algorithm"
+  ],
+  "sub_kind": "enclosing and extremal shapes",
+  "depth": "deep"
+ },
+ {
+  "name": "Lang's algorithm",
+  "aliases": [
+   "Lang simplification",
+   "Lang's line simplification",
+   "Lang's simplification"
+  ],
+  "sub_kind": "simplification and curves",
+  "depth": "deep"
+ },
+ {
+  "name": "Minkowski sum collision test",
+  "aliases": [
+   "Minkowski sum collision",
+   "Minkowski difference collision",
+   "Minkowski sum test"
+  ],
+  "sub_kind": "distance and collision",
+  "depth": "deep"
+ },
+ {
+  "name": "Cox–de Boor algorithm",
+  "aliases": [
+   "Cox-de Boor",
+   "de Boor algorithm",
+   "Cox de Boor recursion"
+  ],
+  "sub_kind": "simplification and curves",
+  "depth": "deep"
+ }
+]

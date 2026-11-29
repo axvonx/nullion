@@ -1,0 +1,19 @@
+{
+ "refactoring": [
+  {
+   "name": "Replace Nested Conditional with Guard Clauses",
+   "aliases": [
+    "Convert to Guarded Return"
+   ],
+   "judge": "npe",
+   "why": "Fowler catalogue name in scope; IDE variant as alias"
+  },
+  {
+   "name": "Invert If",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "IDE menu refactoring name in scope; evidence is only a command ID"
+  }
+ ]
+}

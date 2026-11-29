@@ -1,0 +1,110 @@
+{
+ "approximate-nearest-neighbor-index": [
+  {
+   "name": "HNSW",
+   "aliases": [
+    "Hierarchical Navigable Small World"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IVF",
+   "aliases": [
+    "inverted file"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LSH",
+   "aliases": [
+    "locality-sensitive hashing"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "NSG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "product quantization",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "IVF-PQ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IVF-Flat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RaBitQ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "spectral hashing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NN-Descent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ScaNN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DiskANN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPANN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FAISS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "additive quantization",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "pin": "bitflip"
+  },
+  {
+   "name": "KD-tree",
+   "aliases": [],
+   "judge": "off-by-one",
+   "pin": "womm"
+  },
+  {
+   "name": "vp-tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ball tree",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ],
+ "_context": {
+  "approximate-nearest-neighbor-index": [
+   "nearest neighbor"
+  ]
+ }
+}

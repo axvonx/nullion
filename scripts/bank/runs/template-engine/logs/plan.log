@@ -1,0 +1,13 @@
+--- gemini via claude:claude-haiku-5-5 call, 16s, exit 0, prompt 12920 chars, stdout 16 chars
+[20:51:14] done
+
+
+--- gemini via claude:claude-haiku-5-5 call, 31s, exit 0, prompt 14184 chars, stdout 331 chars
+[20:51:57] done
+
+This plan is nearly the same as the one that failed (8 lines). I added `src/postgres` and `src/freebsd` to the covers and dropped the `listings` and `wiki` routes, because I couldn't verify any engine-name listing or Wikipedia title. Expect a thin harvest again unless someone supplies a real listing or registry.
+
+
+--- gemini via claude:claude-haiku-5-5 call, 19s, exit 0, prompt 14334 chars, stdout 1167 chars
+{"files": {"scripts/bank/runs/template-engine/plan.draft.json": {"wiki": ["Category:Template engines"], "heads": ["template engine", "templating engine", "template language", "templating language"], "trees": ["src/rust", "src/cpython", "src/openjdk", "src/llvm", "src/postgres", "kernel"], "extract": [{"tree": "src/awesome-javascript", "file": "README.md", "regex": "^\\s*[-*] \\[([^\\]]+)\\]\\("}], "covers": {"logic-less engines": ["Category:Template engines", "src/awesome-javascript", "src/cpython"], "full-featured server engines": ["Category:Template engines", "src/openjdk", "src/rust"], "embedded-code engines": ["Category:Template engines", "src/awesome-javascript", "src/cpython"], "indentation-based markup engines": ["Category:Template engines", "src/awesome-javascript"], "static-site and content engines": ["Category:Template engines", "src/awesome-javascript", "src/rust"], "JVM and enterprise engines": ["Category:Template engines", "src/openjdk"], "compiled-language engines": ["Category:Template engines", "src/rust", "src/llvm"], "classic Perl and older engines": ["Category:Template engines", "src/cpython", "kernel"]}, "context": ["template"]}}}
+stderr: usage: 7185 in, 3994 out

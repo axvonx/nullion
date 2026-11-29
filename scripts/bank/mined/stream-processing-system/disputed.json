@@ -1,0 +1,162 @@
+[
+ {
+  "name": "Apache Flink",
+  "a": {
+   "name": "Apache Flink",
+   "aliases": [
+    "Flink"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "widely used engine and a scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apache Storm",
+  "a": {
+   "name": "Apache Storm",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "early widely known engine and a scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kafka Streams",
+  "a": {
+   "name": "Kafka Streams",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "embedded stream library and a scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Naiad",
+  "a": {
+   "name": "Naiad",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Microsoft Research dataflow system and a scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MillWheel",
+  "a": {
+   "name": "MillWheel",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Google streaming system from a paper and a scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Trill",
+  "a": {
+   "name": "Trill",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Microsoft streaming analytics engine and a scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Timely Dataflow",
+  "a": {
+   "name": "Timely Dataflow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Rust dataflow system and a scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gigascope",
+  "a": {
+   "name": "Gigascope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "research stream database and a scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Medusa",
+  "a": {
+   "name": "Medusa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "research distributed stream system and a scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Borealis",
+  "a": {
+   "name": "Borealis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "research successor to Aurora and a scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Boyer–Moore majority vote algorithm",
+  "a": null,
+  "b": {
+   "name": "Boyer–Moore majority vote algorithm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Category:Streaming: \"Boyer–Moore majority vote algorithm\"",
+   "why": "named one-pass stream algorithm"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Misra–Gries heavy hitters algorithm",
+  "a": null,
+  "b": {
+   "name": "Misra–Gries heavy hitters algorithm",
+   "aliases": [
+    "Misra–Gries summary"
+   ],
+   "judge": "race",
+   "evidence": "Category:Streaming: \"Misra–Gries heavy hitters algorithm\"",
+   "why": "named stream summary primitive"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lossy Count Algorithm",
+  "a": null,
+  "b": {
+   "name": "Lossy Count Algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Category:Streaming: \"Lossy Count Algorithm\"",
+   "why": "deep streaming frequency primitive"
+  },
+  "batch": "batch-00.txt"
+ }
+]

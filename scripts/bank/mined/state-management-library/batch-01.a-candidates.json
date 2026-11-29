@@ -1,0 +1,16 @@
+{
+  "state-management-library": [
+    {"name": "Vuex", "aliases": [], "judge": "off-by-one", "evidence": "Vuex Quick Start Guide (batch line 756)", "why": "official Vue state store, named by its package"},
+    {"name": "Pinia", "aliases": [], "judge": "off-by-one", "evidence": "pinia (batch line 874); Pinia (line 451)", "why": "official Vue store, successor to Vuex"},
+    {"name": "MobX", "aliases": ["mobx-vue-lite"], "judge": "off-by-one", "evidence": "Mobx (batch line 397); mobx-vue-lite (line 863)", "why": "observable store; mobx-vue-lite is a Vue binding of it"},
+    {"name": "effector", "aliases": [], "judge": "leak", "evidence": "effector (batch line 808)", "why": "event-and-store state library"},
+    {"name": "Flux", "aliases": ["vue-flux"], "judge": "npe", "evidence": "vue-flux (batch line 1024)", "why": "Facebook's unidirectional store architecture; vue-flux is its Vue binding"},
+    {"name": "TanStack Query", "aliases": [], "judge": "npe", "evidence": "tanstack-query (batch line 904)", "why": "server-state cache, listed in scope"},
+    {"name": "Apollo Client", "aliases": [], "judge": "npe", "evidence": "vue-apollo (batch line 971)", "why": "GraphQL client with normalized state cache; vue-apollo is its Vue integration"},
+    {"name": "swrv", "aliases": [], "judge": "heisenbug", "evidence": "swrv (batch line 902)", "why": "Vue port of the SWR server-state cache"},
+    {"name": "XState", "aliases": [], "judge": "npe", "evidence": "pinia-xstate (batch line 878)", "why": "state-machine library; pinia-xstate bridges it to Pinia"},
+    {"name": "Knockout.js", "aliases": [], "judge": "heisenbug", "evidence": "Migrating from KnockoutJS to VueJS (batch line 392)", "why": "historical observable-based view-model library"}
+  ],
+  "womm_candidates": ["effector", "XState", "TanStack Query"],
+  "bitflip_candidates": ["swrv", "Knockout.js", "Flux"]
+}

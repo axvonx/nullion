@@ -1,0 +1,218 @@
+{
+ "InfluxDB": {
+  "score": 4.1,
+  "confidence": 0.69
+ },
+ "Prometheus": {
+  "score": 3.83,
+  "confidence": 0.72
+ },
+ "TimescaleDB": {
+  "score": 2.92,
+  "confidence": 0.72
+ },
+ "kdb+": {
+  "score": 1.84,
+  "confidence": 0.66
+ },
+ "Graphite": {
+  "score": 2.91,
+  "confidence": 0.68
+ },
+ "QuestDB": {
+  "score": 1.69,
+  "confidence": 0.64
+ },
+ "OpenTSDB": {
+  "score": 2.29,
+  "confidence": 0.68
+ },
+ "VictoriaMetrics": {
+  "score": 2.2,
+  "confidence": 0.69
+ },
+ "Druid": {
+  "score": 2.19,
+  "confidence": 0.69
+ },
+ "ClickHouse": {
+  "score": 2.48,
+  "confidence": 0.6
+ },
+ "Amazon Timestream": {
+  "score": 2.1,
+  "confidence": 0.68
+ },
+ "TDengine": {
+  "score": 1.82,
+  "confidence": 0.72
+ },
+ "KairosDB": {
+  "score": 1.53,
+  "confidence": 0.67
+ },
+ "M3DB": {
+  "score": 1.76,
+  "confidence": 0.58
+ },
+ "Azure Data Explorer": {
+  "score": 1.88,
+  "confidence": 0.52
+ },
+ "Apache IoTDB": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "Akumuli": {
+  "score": 0.7,
+  "confidence": 0.76
+ },
+ "InfluxDB IOx": {
+  "score": 1.58,
+  "confidence": 0.61
+ },
+ "Riak TS": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "Warp 10": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Hawkular Metrics": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "TSM": {
+  "score": 1.12,
+  "confidence": 0.48
+ },
+ "GreptimeDB": {
+  "score": 1.44,
+  "confidence": 0.72
+ },
+ "FiloDB": {
+  "score": 0.95,
+  "confidence": 0.78
+ },
+ "GridDB": {
+  "score": 1.12,
+  "confidence": 0.78
+ },
+ "Wonderware Historian": {
+  "score": 1.11,
+  "confidence": 0.72
+ },
+ "IRONdb": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "QuasarDB": {
+  "score": 0.83,
+  "confidence": 0.78
+ },
+ "DolphinDB": {
+  "score": 1.24,
+  "confidence": 0.76
+ },
+ "Beringei": {
+  "score": 1.15,
+  "confidence": 0.45
+ },
+ "Atlas": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Gnocchi": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Monarch": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Cortex": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "Blueflood": {
+  "score": 0.9,
+  "confidence": 0.71
+ },
+ "PI System": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "Timely": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Grafana Mimir": {
+  "score": 2.06,
+  "confidence": 0.67
+ },
+ "pg_timeseries": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "SiriDB": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "CeresDB": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "openGemini": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "BTrDB": {
+  "score": 1.39,
+  "confidence": 0.67
+ },
+ "Chronix": {
+  "score": 0.94,
+  "confidence": 0.73
+ },
+ "TsFile": {
+  "score": 0.94,
+  "confidence": 0.71
+ },
+ "Ceres": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "Timestream for InfluxDB": {
+  "score": 1.54,
+  "confidence": 0.58
+ },
+ "Proficy Historian": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "PHD Historian": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "ModelarDB": {
+  "score": 1.17,
+  "confidence": 0.7
+ },
+ "Arctic": {
+  "score": 1.33,
+  "confidence": 0.55
+ },
+ "Canary Historian": {
+  "score": 1.15,
+  "confidence": 0.58
+ },
+ "DalmatinerDB": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Cyanite": {
+  "score": 0.66,
+  "confidence": 0.68
+ }
+}

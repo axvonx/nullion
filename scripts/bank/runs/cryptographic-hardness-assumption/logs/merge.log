@@ -1,0 +1,21 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py cryptographic-hardness-assumption /Users/axvon/nullion/scripts/bank/mined/cryptographic-hardness-assumption/final.json /Users/axvon/nullion/scripts/bank/mined/cryptographic-hardness-assumption/agreed /Users/axvon/nullion/scripts/bank/mined/cryptographic-hardness-assumption/resolved  [0s, exit 0]
+cryptographic-hardness-assumption: 17 new candidates -> /Users/axvon/nullion/scripts/bank/mined/cryptographic-hardness-assumption/final.json; 0 aliases added to bank/data-graphics-algorithms/cryptographic-hardness-assumption.md
+
+--- haiku call, 5s, exit 0, prompt 4864 chars, stdout 100 chars
+{"bitflip": "Sub-group hiding", "womm": ["Ring-LWE", "Strong RSA", "quadratic residuosity problem"]}
+stderr: usage: 3162 in, 876 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/cryptographic-hardness-assumption/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+cryptographic-hardness-assumption: filled 17 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  01:40:46
+   Duration  232ms (transform 60%, tests 22%, import 16%, worker 1%)
+
+

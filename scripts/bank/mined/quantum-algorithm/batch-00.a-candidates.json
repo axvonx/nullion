@@ -1,0 +1,30 @@
+{
+  "quantum-algorithm": [
+    {"name": "Shor's algorithm", "aliases": ["Shor"], "judge": "off-by-one", "evidence": "Shor's algorithm", "why": "eponymous factoring algorithm, named in every textbook"},
+    {"name": "Grover's algorithm", "aliases": ["Grover"], "judge": "off-by-one", "evidence": "Grover's algorithm", "why": "eponymous search algorithm"},
+    {"name": "Quantum Fourier transform", "aliases": [], "judge": "off-by-one", "evidence": "Quantum Fourier transform", "why": "named subroutine used throughout quantum algorithms"},
+    {"name": "Deutsch–Jozsa algorithm", "aliases": ["Deutsch-Jozsa algorithm"], "judge": "npe", "evidence": "Deutsch–Jozsa algorithm", "why": "first oracle-query algorithm to beat classical query count"},
+    {"name": "Bernstein–Vazirani algorithm", "aliases": ["Bernstein-Vazirani algorithm"], "judge": "npe", "evidence": "Bernstein–Vazirani algorithm", "why": "oracle-query algorithm for hidden strings"},
+    {"name": "Quantum phase estimation", "aliases": ["Quantum phase estimation algorithm"], "judge": "npe", "evidence": "Quantum phase estimation algorithm", "why": "core subroutine of many quantum algorithms"},
+    {"name": "Simon's algorithm", "aliases": ["Simon's problem"], "judge": "leak", "evidence": "Simon's problem", "why": "named after the problem it solves; the problem name is an alias, not a separate entry"},
+    {"name": "HHL", "aliases": ["HHL algorithm"], "judge": "leak", "evidence": "HHL algorithm", "why": "quantum linear systems solver, Harrow–Hassidim–Lloyd"},
+    {"name": "Quantum walk search", "aliases": [], "judge": "leak", "evidence": "Quantum walk search", "why": "named search method built on quantum walks"},
+    {"name": "Quantum counting", "aliases": ["Quantum counting algorithm", "BHT algorithm"], "judge": "race", "evidence": "Quantum counting algorithm; BHT algorithm", "why": "Brassard–Høyer–Tapp counting by amplitude estimation; BHT is an abbreviation of its authors"},
+    {"name": "Amplitude amplification", "aliases": [], "judge": "race", "evidence": "Amplitude amplification", "why": "generalises Grover's search, named subroutine"},
+    {"name": "Continuous-time quantum walk", "aliases": [], "judge": "race", "evidence": "Continuous-time quantum walk", "why": "named quantum walk model with its own literature"},
+    {"name": "Quantum singular value transformation", "aliases": [], "judge": "race", "evidence": "Quantum singular value transformation", "why": "unifying linear-algebra framework for quantum algorithms"},
+    {"name": "VQE", "aliases": ["variational quantum eigensolver"], "judge": "race", "evidence": "Variational quantum eigensolver", "why": "named hybrid variational algorithm"},
+    {"name": "Quantum sort", "aliases": [], "judge": "heisenbug", "evidence": "Quantum sort", "why": "named quantum sorting algorithm, deep literature cut"},
+    {"name": "Aharonov–Jones–Landau algorithm", "aliases": [], "judge": "heisenbug", "evidence": "Aharonov–Jones–Landau algorithm", "why": "quantum algorithm for the Jones polynomial, named after its three authors"}
+  ],
+  "womm_candidates": [
+    {"name": "Quantum counting", "aliases": ["Quantum counting algorithm", "BHT algorithm"], "judge": "race", "evidence": "Quantum counting algorithm; BHT algorithm", "why": "sounds obscure but is a standard amplitude-estimation method"},
+    {"name": "Quantum walk search", "aliases": [], "judge": "leak", "evidence": "Quantum walk search", "why": "reads as an arcane pick, is a known walk-based search"},
+    {"name": "Amplitude amplification", "aliases": [], "judge": "race", "evidence": "Amplitude amplification", "why": "feels like a clever pick, is the generalisation of Grover's"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Aharonov–Jones–Landau algorithm", "aliases": [], "judge": "heisenbug", "evidence": "Aharonov–Jones–Landau algorithm", "why": "a quantum algorithm for a knot-theory invariant, a delightful surprise"},
+    {"name": "Quantum sort", "aliases": [], "judge": "heisenbug", "evidence": "Quantum sort", "why": "a quantum algorithm for sorting, unexpected and rare"},
+    {"name": "Continuous-time quantum walk", "aliases": [], "judge": "race", "evidence": "Continuous-time quantum walk", "why": "a rare model name with a clear meaning"}
+  ]
+}

@@ -1,0 +1,124 @@
+[
+ {
+  "name": "kdb+",
+  "a": null,
+  "b": {
+   "name": "kdb+",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Columnar analytic store, finance staple"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenTSDB",
+  "a": null,
+  "b": {
+   "name": "OpenTSDB",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "HBase-backed store, known to ops"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VictoriaMetrics",
+  "a": null,
+  "b": {
+   "name": "VictoriaMetrics",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "VictoriaMetrics/VictoriaMetrics/lib/storage (file names)",
+   "why": "Prometheus-compatible store, ops-known"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Druid",
+  "a": null,
+  "b": {
+   "name": "Druid",
+   "aliases": [
+    "Apache Druid"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Analytic store, data engineers know it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Whisper",
+  "a": null,
+  "b": {
+   "name": "Whisper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Graphite's fixed-size store format"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gorilla",
+  "a": null,
+  "b": {
+   "name": "Gorilla",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Facebook in-memory compression design"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ClickHouse",
+  "a": null,
+  "b": {
+   "name": "ClickHouse",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ClickHouse/ClickHouse/src/Storages (dir names)",
+   "why": "Columnar analytic store, known to specialists"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Beringei",
+  "a": null,
+  "b": {
+   "name": "Beringei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Facebook in-house TSDB, deep internals"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Atlas",
+  "a": null,
+  "b": {
+   "name": "Atlas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Netflix in-house metrics store"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gnocchi",
+  "a": null,
+  "b": {
+   "name": "Gnocchi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "OpenStack metrics store, deep internals"
+  },
+  "batch": "batch-00.txt"
+ }
+]

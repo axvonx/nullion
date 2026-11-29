@@ -1,0 +1,14 @@
+--- gemini via claude:claude-haiku-5-5 call, 25s, exit 0, prompt 1914 chars, stdout 587 chars
+[20:50:12] I wrote `design/links/proposed/logging-library.json` with a link or `null` for the prompt and each answer. I could not run the validation command: the Bash tool is disabled in this session. The file was written as valid JSON by hand, and I did not confirm that it parses or that the answer count matches the batch.
+
+Reply, as asked: I can't give the count, because the validation command did not run.
+
+Nothing here was checked against live URLs. Pages I'm less sure of are `null`: log4shib, Avalon LogKit, Twiggy, rlog, vanessa_logger, liblogging, osgi-service-log and log4c.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py logging-library  [6s, exit 0]
+wikipedia 2/2
+46/72 answers linked across 1 categories
+dropped as broken: {}
+18 links on other hosts left out → design/links/review.txt
+

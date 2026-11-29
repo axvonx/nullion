@@ -1,0 +1,78 @@
+drafted scripts/bank/scopes/ode-solver.md (LLM draft: the owner vetoes)
+
+== pipeline ode-solver: scripts/bank/pipeline.py ode-solver
+[ode-solver] plan: running...
+[ode-solver] plan: done in 35s
+[ode-solver] harvest: running...
+[ode-solver] harvest: done in 2s
+[ode-solver] filter: running...
+  ode-solver: batch-00.a: 0 kept
+  ode-solver: batch-01.a: 0 kept
+  ode-solver: batch-01.b: 0 kept
+  ode-solver: batch-02.a: 0 kept
+  ode-solver: batch-02.b: 0 kept
+  ode-solver: batch-00.b: 3 kept
+[ode-solver] filter: done in 17s
+[ode-solver] compare: running...
+[ode-solver] compare: done in 0s
+[ode-solver] escalate: running...
+[ode-solver] escalate: done in 12s
+[ode-solver] merge: running...
+
+PIPELINE FAILED: ode-solver: only 3 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+!! ode-solver: its plan's sources failed at merge (ode-solver: only 3 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from); redrafting the plan once
+
+== pipeline ode-solver (new plan): scripts/bank/pipeline.py ode-solver --from plan --force
+[ode-solver] plan: running...
+[ode-solver] plan: done in 32s
+[ode-solver] harvest: running...
+[ode-solver] harvest: done in 3s
+[ode-solver] filter: running...
+  ode-solver: batch-01.b: 0 kept
+  ode-solver: batch-01.a: 0 kept
+  ode-solver: batch-02.a: 0 kept
+  ode-solver: batch-02.b: 0 kept
+  ode-solver: batch-00.a: 33 kept
+  ode-solver: batch-00.b: 32 kept
+[ode-solver] filter: done in 49s
+[ode-solver] compare: running...
+[ode-solver] compare: done in 0s
+[ode-solver] escalate: running...
+[ode-solver] escalate: done in 39s
+[ode-solver] merge: running...
+[ode-solver] merge: done in 6s
+[ode-solver] obvious: running...
+[ode-solver] obvious: done in 10s
+[ode-solver] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 25/60 real probe answers playable (42%); 0 Inbox-only, 35 added to the Inbox; misses: Midpoint method, odeint, DifferentialEquations.jl, NDSolve, Maple dsolve, SymPy dsolve, Gear, bvp4c, Shooting method, dde23, DASSL, GSL odeiv2 ... (design/recall/ode-solver-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! ode-solver: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox ode-solver: scripts/bank/promote-inbox.py ode-solver
+ode-solver: 35 promoted
+35 Inbox lines promoted
+
+== pipeline ode-solver (from recall): scripts/bank/pipeline.py ode-solver --from recall
+[ode-solver] plan: done (skipped)
+[ode-solver] harvest: done (skipped)
+[ode-solver] filter: done (skipped)
+[ode-solver] compare: done (skipped)
+[ode-solver] escalate: done (skipped)
+[ode-solver] merge: done (skipped)
+[ode-solver] obvious: done (skipped)
+[ode-solver] recall: running...
+[ode-solver] recall: done in 0s
+[ode-solver] dupes: running...
+[ode-solver] dupes: done in 0s
+[ode-solver] links: running...
+[ode-solver] links: done in 19s
+[ode-solver] precision: running...
+[ode-solver] precision: done in 20s
+[ode-solver] report: running...
+[ode-solver] report: done in 0s
+[ode-solver] COMPLETE (still status: draft). Report: bank/reports/ode-solver.md
+[ode-solver] NEEDS A LOOK: duplicates: 1 likely duplicate pairs: 'ode23s' duplicates 'ode23'
+[ode-solver] NEEDS A LOOK: link coverage: 22/73 answers have a verified link (30%); prompt link yes
+[ode-solver] NEEDS A LOOK: scripts/bank/plans/ode-solver.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[ode-solver] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (EIMEX; Cash-Karp, Störmer-Verlet, Bulirsch-Stoer): the owner vets them
+[ode-solver] NEEDS A LOOK: scripts/bank/obvious-draft/ode-solver.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

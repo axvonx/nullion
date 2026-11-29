@@ -1,0 +1,13 @@
+--- gemini via claude:claude-haiku-5-5 call, 52s, exit 0, prompt 4595 chars, stdout 1784 chars
+ss `BroadcastNestedLoopJoinExec`, which scope Out excludes. It goes to the Inbox for a person.
+- **Dropped (1):** `delim join`. Its only evidence is DuckDB's `physical_delim_join` plan-node file, which scope Out excludes.
+
+The evidence check mostly failed. `batch-00.txt` contains none of the 24 other names. It holds only Spark and DuckDB class names, Wikipedia "Joining" titles, and Postgres "X join" phrases. I kept the rest under the `memory (no source)` rule in `filter.md`, because each is a named sub-kind or example in the owner's scope spec. That rule is the only thing supporting them, so the precision sample is the real check. If you want a strict "must appear in the batch" reading, the category would be nearly empty, and the batch file should be re-mined from the join papers and the Spark, Pig and Hadoop docs.
+
+Tiers follow the scope spec's examples where it gives them. For the five names it doesn't list, I chose: hybrid hash join npe, reduce-side join npe, interval join race, and the broadcast nested-loop join race (low). `Yannakakis algorithm` takes the alias `Yannakakis`. Lowercase follows the answer-key convention, with proper nouns (Grace, Bloom, XJoin, NPRR, Yannakakis) kept capitalised.
+
+`resolved-aliases.json` is `{}`, since the category has no existing answers.
+
+I could not run the `python3 -I` JSON validation, because this session has no shell tool. I checked both files by reading them and they look valid. Please run the validation once before the merge stage.
+
+

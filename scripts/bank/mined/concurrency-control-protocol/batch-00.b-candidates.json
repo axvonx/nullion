@@ -1,0 +1,117 @@
+{
+ "concurrency-control-protocol": [
+  {
+   "name": "two-phase locking",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Concurrency control: 'Two-phase locking'",
+   "why": "textbook protocol everyone names"
+  },
+  {
+   "name": "optimistic concurrency control",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: 'Optimistic concurrency control'",
+   "why": "named protocol, scope example"
+  },
+  {
+   "name": "multiversion concurrency control",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: 'Multiversion concurrency control'",
+   "why": "named multiversion scheme"
+  },
+  {
+   "name": "snapshot isolation",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: 'Snapshot isolation'",
+   "why": "named multiversion protocol"
+  },
+  {
+   "name": "timestamp ordering",
+   "aliases": [
+    "timestamp-based concurrency control"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: 'Timestamp-based concurrency control'",
+   "why": "basic timestamp protocol, scope example"
+  },
+  {
+   "name": "Thomas write rule",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'Thomas write rule'",
+   "why": "named variant of timestamp ordering"
+  },
+  {
+   "name": "predicate locking",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/postgres phrases: 'predicate locking' (3)",
+   "why": "named predicate protocol, scope sub-kind"
+  },
+  {
+   "name": "multiple granularity locking",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: 'Multiple granularity locking'",
+   "why": "intention-lock protocol, DB specialists"
+  },
+  {
+   "name": "commitment ordering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Commitment ordering'",
+   "why": "named ordering-based CC technique"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Thomas write rule",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'Thomas write rule'",
+   "why": "sounds obscure, widely taught"
+  },
+  {
+   "name": "timestamp ordering",
+   "aliases": [
+    "timestamp-based concurrency control"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: 'Timestamp-based concurrency control'",
+   "why": "sounds obscure, textbook staple"
+  },
+  {
+   "name": "snapshot isolation",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: 'Snapshot isolation'",
+   "why": "sounds clever, everyone's database uses it"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "commitment ordering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Commitment ordering'",
+   "why": "rare, precise, delightful to name"
+  },
+  {
+   "name": "multiple granularity locking",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: 'Multiple granularity locking'",
+   "why": "rare hierarchical lock protocol"
+  },
+  {
+   "name": "predicate locking",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/postgres phrases: 'predicate locking' (3)",
+   "why": "rare, classic Eswaran-era protocol"
+  }
+ ]
+}

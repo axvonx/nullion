@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py documentation-generator sample  [0s, exit 0]
+documentation-generator: sampled 20 of 65 unconfirmed answers -> scripts/bank/mined/documentation-generator/sample.json
+
+--- haiku call, 29s, exit 0, prompt 6689 chars, stdout 3603 chars
+senbug."}, "ronn": {"member": true, "tier_ok": true, "why": "Man-page generator listed in scope; the examples put it at Race condition."}, "Sandcastle": {"member": true, "tier_ok": true, "why": "Microsoft's .NET help generator, in scope as Sandcastle Help File Builder. The alias 'Sandcastle software' is a generic-noun phrasing and should be dropped. Leak is plausible for the .NET crowd."}, "makeinfo": {"member": true, "tier_ok": true, "why": "Texinfo's info-manual builder, named in scope; the examples put it at Heisenbug."}, "DITA Open Toolkit": {"member": true, "tier_ok": true, "why": "Toolkit that builds documentation output from a DITA source tree, which is In scope. The alias dita-ot is an abbreviation, so it stays. Specialist tier."}, "Sphinx": {"member": true, "tier_ok": false, "why": "In scope and a named documentation generator. The scope examples put Sphinx at Off-by-one (everyone names it), not Null pointer exception. Alias 'sphinx documentation generator' is a generic-noun phrasing and should be dropped; 'sphinx-doc' is fine."}, "Noweb": {"member": true, "tier_ok": true, "why": "Literate-programming tool whose weave step builds documentation from source; a deep cut, so Heisenbug fits."}, "Docco": {"member": true, "tier_ok": true, "why": "Literate-style source documentation generator, a real named tool; specialist tier."}, "pydoc": {"member": true, "tier_ok": true, "why": "Python's built-in documentation tool; the scope examples put it at Null pointer exception."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py documentation-generator score  [0s, exit 0]
+documentation-generator: precision 100% (20/20), tier ok 18/20
+

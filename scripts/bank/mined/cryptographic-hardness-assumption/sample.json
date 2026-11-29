@@ -1,0 +1,119 @@
+[
+ {
+  "name": "RSA problem",
+  "aliases": [
+   "RSA assumption",
+   "RSA inversion"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Supersingular endomorphism ring problem",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "q-Diffie-Hellman exponent problem",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Subset Sum Problem",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "integer factorization",
+  "aliases": [
+   "factoring",
+   "factorization",
+   "factoring problem"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Quasi-cyclic syndrome decoding problem",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Shortest Vector Problem",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Short Integer Solution",
+  "aliases": [
+   "Short integer solution problem",
+   "SIS"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Elliptic Curve Diffie-Hellman Problem",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Bilinear Diffie-Hellman",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Rank syndrome decoding problem",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "discrete logarithm",
+  "aliases": [
+   "discrete logarithm assumption",
+   "DLP",
+   "discrete log",
+   "discrete logarithm problem"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Ring Short Integer Solution",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "higher residuosity problem",
+  "aliases": [
+   "higher residuosity"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ideal Learning With Errors",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Module Short Integer Solution",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Syndrome Decoding Problem",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Ring Learning Parity with Noise",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "k-Linear assumption",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Computational supersingular isogeny problem",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

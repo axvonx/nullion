@@ -1,0 +1,131 @@
+{
+ "documentation-generator": [
+  {
+   "name": "Doxygen",
+   "aliases": [
+    "doxywizard"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Javadoc",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "JSDoc",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MkDocs",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sphinx",
+   "aliases": [
+    "sphinx documentation generator",
+    "Sphinx documentation generator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Haddock",
+   "aliases": [
+    "haddock software"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HeaderDoc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NDoc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Natural Docs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pdoc",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pydoc",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "phpDocumentor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RDoc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ROBODoc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sandcastle",
+   "aliases": [
+    "Sandcastle software",
+    "Sandcastle Help File Builder"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VBdocman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YARD",
+   "aliases": [
+    "YARD software"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "help2man",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "txt2man",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xmltoman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mandown",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scdoc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mdBook",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ]
+}

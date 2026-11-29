@@ -1,0 +1,241 @@
+{
+ "fuzzer": [
+  {
+   "name": "AFL",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "afl (fuzzbench fuzzer dir)",
+   "why": "classic coverage-guided fuzzer"
+  },
+  {
+   "name": "libFuzzer",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "libfuzzer (fuzzbench fuzzer dir)",
+   "why": "LLVM's coverage-guided engine"
+  },
+  {
+   "name": "honggfuzz",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "honggfuzz (fuzzbench fuzzer dir)",
+   "why": "well-known coverage-guided fuzzer"
+  },
+  {
+   "name": "AFL++",
+   "aliases": [
+    "aflplusplus"
+   ],
+   "judge": "npe",
+   "evidence": "aflplusplus (fuzzbench fuzzer dir)",
+   "why": "major AFL fork, widely used"
+  },
+  {
+   "name": "AFLFast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "aflfast (fuzzbench fuzzer dir)",
+   "why": "research AFL variant with power schedules"
+  },
+  {
+   "name": "AFLSmart",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "aflsmart (fuzzbench fuzzer dir)",
+   "why": "structure-aware AFL extension"
+  },
+  {
+   "name": "Centipede",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "centipede (fuzzbench fuzzer dir)",
+   "why": "Google's distributed fuzzing engine"
+  },
+  {
+   "name": "Eclipser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "eclipser (fuzzbench fuzzer dir)",
+   "why": "hybrid fuzzer from research"
+  },
+  {
+   "name": "EcoFuzz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ecofuzz (fuzzbench fuzzer dir)",
+   "why": "research fuzzer, adaptive seed scheduling"
+  },
+  {
+   "name": "FaFuzz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fafuzz (fuzzbench fuzzer dir)",
+   "why": "research fuzzer, deep internals"
+  },
+  {
+   "name": "FairFuzz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fairfuzz (fuzzbench fuzzer dir)",
+   "why": "research fuzzer targeting rare branches"
+  },
+  {
+   "name": "Gramatron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gramatron (fuzzbench fuzzer dir)",
+   "why": "grammar-aware research fuzzer"
+  },
+  {
+   "name": "Grimoire",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "grimoire (fuzzbench fuzzer dir)",
+   "why": "grammar-inferring research fuzzer"
+  },
+  {
+   "name": "HasteFuzz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hastefuzz (fuzzbench fuzzer dir)",
+   "why": "research fuzzer, deep internals"
+  },
+  {
+   "name": "LibAFL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "libafl (fuzzbench fuzzer dir)",
+   "why": "fuzzing framework, specialist use"
+  },
+  {
+   "name": "LearnPerfFuzz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "learnperffuzz (fuzzbench fuzzer dir)",
+   "why": "performance-fuzzing research system"
+  },
+  {
+   "name": "Manul",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "manul (fuzzbench fuzzer dir)",
+   "why": "obscure research fuzzer"
+  },
+  {
+   "name": "MOpt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mopt (fuzzbench fuzzer dir)",
+   "why": "AFL variant with mutation scheduling"
+  },
+  {
+   "name": "Nautilus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nautilus (fuzzbench fuzzer dir)",
+   "why": "grammar-based research fuzzer"
+  },
+  {
+   "name": "NEUZZ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "neuzz (fuzzbench fuzzer dir)",
+   "why": "neural-network-guided research fuzzer"
+  },
+  {
+   "name": "Pastis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pastis (fuzzbench fuzzer dir)",
+   "why": "research fuzzer, deep internals"
+  },
+  {
+   "name": "Pythia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pythia_bb (fuzzbench fuzzer dir)",
+   "why": "research fuzzer, basic-block guidance"
+  },
+  {
+   "name": "Weizz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "weizz_qemu (fuzzbench fuzzer dir)",
+   "why": "research fuzzer, deep internals"
+  },
+  {
+   "name": "WinGFuzz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wingfuzz (fuzzbench fuzzer dir)",
+   "why": "Windows GUI fuzzer, deep cut"
+  },
+  {
+   "name": "TortoiseFuzz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tortoisefuzz (fuzzbench fuzzer dir)",
+   "why": "research fuzzer, deep internals"
+  },
+  {
+   "name": "smtp-fuzz",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "app-fuzz/smtp-fuzz (repology)",
+   "why": "SMTP protocol fuzzer package"
+  },
+  {
+   "name": "snmp-fuzzer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "app-fuzz/snmp-fuzzer (repology)",
+   "why": "SNMP protocol fuzzer package"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Grimoire",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "grimoire (fuzzbench fuzzer dir)",
+   "why": "grammar-inferring fuzzer players reach for"
+  },
+  {
+   "name": "Nautilus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nautilus (fuzzbench fuzzer dir)",
+   "why": "grammar fuzzer that sounds obscure"
+  },
+  {
+   "name": "Centipede",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "centipede (fuzzbench fuzzer dir)",
+   "why": "Google engine that sounds niche"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "TortoiseFuzz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tortoisefuzz (fuzzbench fuzzer dir)",
+   "why": "delightfully odd research fuzzer name"
+  },
+  {
+   "name": "LearnPerfFuzz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "learnperffuzz (fuzzbench fuzzer dir)",
+   "why": "performance-fuzzing research system"
+  },
+  {
+   "name": "WinGFuzz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wingfuzz (fuzzbench fuzzer dir)",
+   "why": "Windows GUI fuzzer, rare cut"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "storage-engine",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T02:34:20+00:00",
+   "seconds": 44,
+   "finished": "2026-11-29T02:35:04+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T02:35:04+00:00",
+   "seconds": 3,
+   "finished": "2026-11-29T02:35:07+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T02:35:07+00:00",
+   "seconds": 61,
+   "finished": "2026-11-29T02:36:08+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T02:36:08+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T02:36:08+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T02:36:08+00:00",
+   "seconds": 21,
+   "finished": "2026-11-29T02:36:29+00:00"
+  },
+  "merge": {
+   "status": "done",
+   "started": "2026-11-29T02:36:29+00:00",
+   "seconds": 15,
+   "finished": "2026-11-29T02:36:44+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-29T02:36:44+00:00",
+   "seconds": 17,
+   "finished": "2026-11-29T02:37:01+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-29T02:38:33+00:00",
+   "seconds": 9,
+   "finished": "2026-11-29T02:38:42+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-29T02:38:42+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T02:38:42+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-29T02:38:42+00:00",
+   "seconds": 34,
+   "finished": "2026-11-29T02:39:15+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-29T02:39:15+00:00",
+   "seconds": 27,
+   "finished": "2026-11-29T02:39:42+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-29T02:39:42+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T02:39:42+00:00"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 13, pass B kept 14 of 349 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "8/8 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "58/59 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: ISAM (design/recall/storage-engine-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "pass",
+   "detail": "35/64 answers have a verified link (55%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "19/20 sampled answers are members (95%), 17/20 with acceptable tier"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/storage-engine.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (OQGRAPH; BLACKHOLE, Mroonga, NDB Cluster): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/storage-engine.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 349,
+  "summary": "storage-engine: 341 mined lines from 8 sources -> 1 batches in scripts/bank/mined/storage-engine"
+ },
+ "filter": [
+  "batch-00.a: 13 kept",
+  "batch-00.b: 14 kept"
+ ],
+ "compare": "storage-engine: 11 agreed, 5 disputed (31%) across 1 batches",
+ "escalate": "5 disputes -> 5 kept (0 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "OQGRAPH",
+  "womm": [
+   "BLACKHOLE",
+   "Mroonga",
+   "NDB Cluster"
+  ]
+ },
+ "merge": "16 tiered answers, 5 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "storage-engine: 4 aliases, 5 new answers, 3 promoted from the Inbox",
+ "recall": {
+  "playable": 58,
+  "real": 59,
+  "inbox_only": 0,
+  "added": 1,
+  "not_members": 1,
+  "report": "design/recall/storage-engine-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "35/64 answers linked across 1 categories",
+  "dropped as broken: {}",
+  "18 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/storage-engine.md"
+}

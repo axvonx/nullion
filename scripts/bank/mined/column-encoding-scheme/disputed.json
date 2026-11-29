@@ -1,0 +1,54 @@
+[
+ {
+  "name": "FFOR",
+  "a": {
+   "name": "FFOR",
+   "aliases": [
+    "fused frame of reference"
+   ],
+   "judge": "race",
+   "evidence": "FFOR (ClickHouse/ClickHouse/src/Compression, file names)",
+   "why": "fused frame-of-reference layout from the FastLanes line of work, a named kind"
+  },
+  "b": {
+   "name": "frame of reference",
+   "aliases": [
+    "FFOR"
+   ],
+   "judge": "off-by-one",
+   "evidence": "FFOR (ClickHouse codec file)",
+   "why": "named offset-from-minimum scheme"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FPC",
+  "a": {
+   "name": "FPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CompressionCodecFPC (ClickHouse/ClickHouse/src/Compression, file names)",
+   "why": "named floating-point predictor compression scheme"
+  },
+  "b": {
+   "name": "FPC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CompressionCodecFPC (ClickHouse)",
+   "why": "named double-precision predictor scheme"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pseudodecimal encoding",
+  "a": null,
+  "b": {
+   "name": "pseudodecimal encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "BtrBlocks float scheme"
+  },
+  "batch": "batch-00.txt"
+ }
+]

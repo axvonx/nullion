@@ -1,0 +1,557 @@
+{
+ "testing-technique": [
+  {
+   "name": "unit testing",
+   "aliases": [
+    "kernel unit testing"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: 'Unit testing'; kernel: 'kernel unit testing'",
+   "why": "Standard level everyone names"
+  },
+  {
+   "name": "integration testing",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: 'Integration testing'",
+   "why": "Core test level"
+  },
+  {
+   "name": "regression testing",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: 'Regression testing'",
+   "why": "Core test practice"
+  },
+  {
+   "name": "smoke testing",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: 'Smoke testing (software)'",
+   "why": "Common build-check term"
+  },
+  {
+   "name": "acceptance testing",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: 'Acceptance testing'",
+   "why": "Standard ISTQB level"
+  },
+  {
+   "name": "sanity testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Sanity check' (scope: sanity testing)",
+   "why": "Known to QA teams"
+  },
+  {
+   "name": "black-box testing",
+   "aliases": [
+    "black box testing"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'Black-box testing'",
+   "why": "Widely taught design method"
+  },
+  {
+   "name": "white-box testing",
+   "aliases": [
+    "white box testing"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'White-box testing'",
+   "why": "Known to developers, less by name"
+  },
+  {
+   "name": "gray-box testing",
+   "aliases": [
+    "grey-box testing"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Gray-box testing'",
+   "why": "Specialist hybrid term"
+  },
+  {
+   "name": "boundary value analysis",
+   "aliases": [
+    "Boundary-value analysis"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'Boundary-value analysis'",
+   "why": "Classic test-design technique"
+  },
+  {
+   "name": "equivalence partitioning",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'Equivalence partitioning'",
+   "why": "Classic ISTQB design technique"
+  },
+  {
+   "name": "decision table testing",
+   "aliases": [
+    "decision table"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'Decision table'",
+   "why": "Classic test-design technique"
+  },
+  {
+   "name": "pairwise testing",
+   "aliases": [
+    "all-pairs testing"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'All-pairs testing'",
+   "why": "Known combinatorial method"
+  },
+  {
+   "name": "classification tree method",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Classification Tree Method'",
+   "why": "Named design method, specialist use"
+  },
+  {
+   "name": "decision-to-decision path testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Decision-to-decision path'",
+   "why": "Deep coverage-path technique"
+  },
+  {
+   "name": "basis path testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Basis path testing'",
+   "why": "McCabe criterion, known to some"
+  },
+  {
+   "name": "elementary comparison testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Elementary comparison testing'",
+   "why": "Obscure coverage criterion"
+  },
+  {
+   "name": "modified condition/decision coverage",
+   "aliases": [
+    "MC/DC"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia: 'Modified condition/decision coverage'",
+   "why": "Safety-critical specialists know it"
+  },
+  {
+   "name": "fuzzing",
+   "aliases": [
+    "fuzz testing",
+    "coverage-guided fuzzing"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Fuzzing'; kernel: 'coverage-guided fuzzing'",
+   "why": "Well known to security folks"
+  },
+  {
+   "name": "concolic testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Concolic testing'",
+   "why": "Scope example; research-level"
+  },
+  {
+   "name": "random testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Random testing'",
+   "why": "Known generic approach"
+  },
+  {
+   "name": "monkey testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Monkey testing'",
+   "why": "Known informal approach"
+  },
+  {
+   "name": "mutation testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Mutation testing'",
+   "why": "Known to test-quality people"
+  },
+  {
+   "name": "fault injection",
+   "aliases": [
+    "error injection"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Fault injection'; kernel: 'error injection' (40)",
+   "why": "Scope example; deep internals"
+  },
+  {
+   "name": "bebugging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Bebugging'",
+   "why": "Obscure error-seeding practice"
+  },
+  {
+   "name": "torture testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kernel: 'torture testing' (4)",
+   "why": "Kernel RCU torture harness practice"
+  },
+  {
+   "name": "model-based testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Model-based testing'",
+   "why": "Known in standards circles"
+  },
+  {
+   "name": "metamorphic testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Metamorphic testing'",
+   "why": "Scope example; research-level"
+  },
+  {
+   "name": "differential testing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: 'Differential testing'",
+   "why": "Scope example; specialists know it"
+  },
+  {
+   "name": "data-driven testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Data-driven testing'",
+   "why": "Common QA automation term"
+  },
+  {
+   "name": "keyword-driven testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Keyword-driven testing'",
+   "why": "Common QA automation term"
+  },
+  {
+   "name": "X-machine testing",
+   "aliases": [
+    "Stream X-Machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Stream X-Machine', 'X-Machine Testing'",
+   "why": "Formal-methods niche"
+  },
+  {
+   "name": "test-driven development",
+   "aliases": [
+    "TDD"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'Test-driven development'",
+   "why": "Widely known practice"
+  },
+  {
+   "name": "acceptance test-driven development",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: 'Acceptance test-driven development'",
+   "why": "Agile specialists know it"
+  },
+  {
+   "name": "specification by example",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: 'Specification by example'",
+   "why": "Agile practice, specialist term"
+  },
+  {
+   "name": "shift-left testing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: 'Shift-left testing'",
+   "why": "Process term, specialist use"
+  },
+  {
+   "name": "chaos engineering",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: 'Chaos engineering'",
+   "why": "Scope example; SRE circles"
+  },
+  {
+   "name": "A/B testing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'A/B testing'",
+   "why": "Known product practice"
+  },
+  {
+   "name": "exploratory testing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'Exploratory testing'",
+   "why": "Common QA term"
+  },
+  {
+   "name": "ad hoc testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Ad hoc testing'",
+   "why": "ISTQB term, known to QA"
+  },
+  {
+   "name": "error guessing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Error guessing'",
+   "why": "ISTQB experience-based technique"
+  },
+  {
+   "name": "session-based testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Session-based testing'",
+   "why": "Known exploratory variant"
+  },
+  {
+   "name": "scenario testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Scenario testing'",
+   "why": "Known to QA practitioners"
+  },
+  {
+   "name": "negative testing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'Negative testing'",
+   "why": "Common QA term"
+  },
+  {
+   "name": "robustness testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Robustness testing'",
+   "why": "Known to systems people"
+  },
+  {
+   "name": "recovery testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Recovery testing'",
+   "why": "ISTQB non-functional type"
+  },
+  {
+   "name": "stress testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Stress testing (computing)'; kernel hits",
+   "why": "Known to performance people"
+  },
+  {
+   "name": "soak testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Soak testing'",
+   "why": "Scope example; ops people"
+  },
+  {
+   "name": "load testing",
+   "aliases": [
+    "software load testing"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Load testing', 'Software load testing'",
+   "why": "Known performance type"
+  },
+  {
+   "name": "performance testing",
+   "aliases": [
+    "software performance testing"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'Software performance testing'; kernel hits",
+   "why": "Common term, many know it"
+  },
+  {
+   "name": "scalability testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Scalability testing'",
+   "why": "Known performance type"
+  },
+  {
+   "name": "volume testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Volume testing'",
+   "why": "ISTQB performance type"
+  },
+  {
+   "name": "installation testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Installation testing'",
+   "why": "Known QA type"
+  },
+  {
+   "name": "portability testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Portability testing'",
+   "why": "ISTQB non-functional type"
+  },
+  {
+   "name": "compatibility testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Compatibility testing'",
+   "why": "Known QA type"
+  },
+  {
+   "name": "conformance testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Conformance testing'",
+   "why": "Standards-body practice"
+  },
+  {
+   "name": "interoperability testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "kernel: 'interoperability testing' (2)",
+   "why": "Known standards-based type"
+  },
+  {
+   "name": "usability testing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'Usability testing'",
+   "why": "Common UX practice"
+  },
+  {
+   "name": "functional testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Functional testing'",
+   "why": "Standard type, less by name"
+  },
+  {
+   "name": "system testing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'System testing'",
+   "why": "Common test level"
+  },
+  {
+   "name": "graphical user interface testing",
+   "aliases": [
+    "GUI testing"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Graphical user interface testing'",
+   "why": "Known QA type"
+  },
+  {
+   "name": "manual testing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: 'Manual testing'",
+   "why": "Common term"
+  },
+  {
+   "name": "risk-based testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Risk-based testing'",
+   "why": "Known planning approach"
+  },
+  {
+   "name": "pseudolocalization",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: 'Pseudolocalization'",
+   "why": "i18n specialists know it"
+  },
+  {
+   "name": "crowdsourced testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Crowdsourced testing'",
+   "why": "Known industry practice"
+  },
+  {
+   "name": "lazy systematic unit testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Lazy systematic unit testing'",
+   "why": "Research-level, obscure"
+  },
+  {
+   "name": "augmented reality-based testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Augmented reality-based testing'",
+   "why": "Niche, research-level"
+  },
+  {
+   "name": "operational acceptance testing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: 'Operational acceptance testing'",
+   "why": "ITIL-era specialist term"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "metamorphic testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Metamorphic testing'",
+   "why": "Players think it's obscure"
+  },
+  {
+   "name": "mutation testing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: 'Mutation testing'",
+   "why": "Feels clever, widely reached for"
+  },
+  {
+   "name": "concolic testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Concolic testing'",
+   "why": "Sounds obscure, a common pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "bebugging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Bebugging'",
+   "why": "Deliberately seeding bugs, delightfully odd"
+  },
+  {
+   "name": "elementary comparison testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Elementary comparison testing'",
+   "why": "Obscure criterion, deep cut"
+  },
+  {
+   "name": "lazy systematic unit testing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: 'Lazy systematic unit testing'",
+   "why": "Wonderfully paradoxical deep cut"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "linux-kernel-thread": [
+  {
+   "name": "khugepaged",
+   "aliases": [],
+   "judge": "off-by-one",
+   "pin": "womm"
+  },
+  {
+   "name": "watchdog",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "kswapd",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "kthreadd",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ksoftirqd",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "kworker",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "migration",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "rcu_preempt",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "kcompactd",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "kblockd",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "khungtaskd",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "oom_reaper",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kauditd",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "jbd2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kdevtmpfs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ksmd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kdamond",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kthrotld",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kcryptd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kjournald",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pdflush",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bdflush",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kupdated",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kintegrityd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kpsmoused",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "rcu_sched",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_context": {
+  "linux-kernel-thread": [
+   "kernel",
+   "Linux"
+  ]
+ }
+}

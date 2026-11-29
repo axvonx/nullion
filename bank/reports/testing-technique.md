@@ -1,0 +1,218 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: testing.
+
+## testing-technique
+
+83 candidates; 18 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| unit testing | 72 | 994 | 815 | 1.00 | off-by-one | counts | off-by-one | — |
+| stress testing ⚠ counts said off-by-one | 12 | 611 | 1458 | 0.94 | leak | judge (override) | leak | — |
+| regression testing | 18 | 956 | 303 | 0.93 | off-by-one | counts | off-by-one | — |
+| fuzzing | 11 | 479 | 707 | 0.91 | off-by-one | counts | npe | — |
+| performance testing | 14 | 620 | 392 | 0.91 | off-by-one | counts | npe | — |
+| integration testing | 23 | 487 | 153 | 0.87 | npe | counts | off-by-one | — |
+| functional testing | 7 | 659 | 194 | 0.83 | npe | counts | npe | — |
+| fault injection ⚠ counts said npe | 23 | 130 | 144 | 0.79 | heisenbug | judge (override) | heisenbug | — |
+| A/B testing | 1 | 246 | 1289 | 0.77 | npe | counts | npe | — |
+| random testing | 1 | 579 | 312 | 0.76 | npe | counts | leak | — |
+| system testing | 1 | 578 | 237 | 0.75 | npe | counts | npe | — |
+| mutation testing | 0 | 673 | 222 | 0.71 | womm | pin | leak | — |
+| penetration testing | 0 | 502 | 261 | 0.70 | npe | counts | npe | — |
+| robustness testing | 0 | 331 | 387 | 0.70 | npe | counts | leak | — |
+| model-based testing | 0 | 803 | 140 | 0.69 | npe | counts | leak | — |
+| metamorphic testing | 0 | 514 | 201 | 0.69 | womm | pin | heisenbug | — |
+| usability testing | 0 | 845 | 119 | 0.69 | npe | counts | npe | — |
+| load testing | 8 | 206 | 42 | 0.68 | npe | counts | npe | — |
+| acceptance testing | 1 | 259 | 85 | 0.64 | npe | counts | off-by-one | — |
+| manual testing | 7 | 37 | 129 | 0.64 | npe | counts | npe | — |
+| conformance testing | 0 | 504 | 83 | 0.63 | npe | counts | leak | — |
+| graphical user interface testing | 0 | 380 | 91 | 0.62 | npe | counts | npe | — |
+| test-driven development | 0 | 342 | 93 | 0.62 | npe | counts | npe | — |
+| scalability testing | 2 | 78 | 103 | 0.61 | npe | counts | leak | — |
+| black-box testing | 0 | 195 | 124 | 0.60 | npe | counts | npe | — |
+| dynamic testing | 0 | 223 | 105 | 0.60 | npe | counts | leak | — |
+| differential testing ⚠ counts said npe | 0 | 153 | 144 | 0.60 | race | judge (override) | race | — |
+| domain testing | 0 | 50 | 237 | 0.56 | leak | counts | leak | — |
+| interoperability testing | 2 | 126 | 15 | 0.52 | leak | counts | leak | — |
+| white-box testing | 2 | 58 | 33 | 0.52 | leak | counts | npe | — |
+| concolic testing | 0 | 136 | 26 | 0.49 | womm | pin | heisenbug | — |
+| documentation testing | 8 | 8 | 32 | 0.48 | leak | counts | leak | — |
+| exploratory testing | 0 | 83 | 34 | 0.48 | leak | counts | npe | — |
+| scenario testing | 0 | 28 | 86 | 0.47 | leak | counts | leak | — |
+| compatibility testing | 0 | 79 | 29 | 0.46 | leak | counts | leak | — |
+| pair testing | 0 | 10 | 137 | 0.44 | leak | counts | race | — |
+| all-pairs testing | 0 | 61 | 21 | 0.43 | leak | counts | npe | — |
+| crowdsourced testing | 0 | 79 | 11 | 0.41 | leak | counts | leak | — |
+| characterization test | 0 | 24 | 25 | 0.39 | leak | counts | leak | — |
+| smoke testing ⚠ counts said leak | 1 | 14 | 18 | 0.38 | off-by-one | judge (override) | off-by-one | — |
+| negative testing | 0 | 14 | 35 | 0.37 | leak | counts | npe | — |
+| risk-based testing | 0 | 44 | 6 | 0.34 | leak | counts | leak | — |
+| torture testing | 17 | 4 | 1 | 0.32 | race | counts | race | — |
+| decision table testing ⚠ counts said race | 0 | 21 | 8 | 0.31 | npe | judge (override) | npe | — |
+| data-driven testing | 0 | 23 | 7 | 0.31 | race | counts | leak | — |
+| loopback testing | 3 | 18 | 1 | 0.30 | race | counts | heisenbug | — |
+| boundary value analysis ⚠ counts said race | 0 | 9 | 14 | 0.30 | npe | judge (override) | npe | — |
+| recovery testing | 0 | 8 | 15 | 0.30 | race | counts | leak | — |
+| volume testing | 0 | 17 | 7 | 0.30 | race | counts | leak | — |
+| non-functional testing | 0 | 13 | 8 | 0.29 | race | counts | leak | — |
+| modified condition/decision coverage | 0 | 10 | 10 | 0.29 | race | counts | leak | — |
+| playtest | 0 | 3 | 26 | 0.28 | race | counts | leak | — |
+| ad hoc testing | 1 | 2 | 13 | 0.27 | race | counts | leak | — |
+| equivalence partitioning | 0 | 8 | 8 | 0.26 | npe | judge | npe | — |
+| chaos engineering | 0 | 6 | 10 | 0.26 | race | counts | race | — |
+| sanity testing | 2 | 3 | 4 | 0.25 | npe | judge | npe | — |
+| gray-box testing | 0 | 12 | 3 | 0.23 | race | counts | leak | — |
+| acceptance test-driven development | 0 | 14 | 2 | 0.23 | race | counts | leak | — |
+| portability testing | 1 | 6 | 2 | 0.22 | leak | judge | leak | — |
+| think aloud protocol | 0 | 8 | 3 | 0.21 | leak | judge | leak | — |
+| session-based testing ⚠ counts said heisenbug | 0 | 12 | 1 | 0.19 | leak | judge (override) | leak | — |
+| X-machine testing | 0 | 24 | 0 | 0.19 | bitflip | pin | heisenbug | — |
+| software reliability testing ⚠ counts said heisenbug | 0 | 20 | 0 | 0.18 | leak | judge (override) | leak | — |
+| installation testing | 0 | 2 | 5 | 0.17 | leak | judge | leak | — |
+| monkey testing | 0 | 5 | 2 | 0.17 | leak | judge | leak | — |
+| classification tree method | 0 | 7 | 1 | 0.16 | leak | judge | leak | — |
+| basis path testing | 0 | 4 | 2 | 0.16 | leak | judge | leak | — |
+| keyword-driven testing | 0 | 8 | 0 | 0.13 | leak | judge | leak | — |
+| soak testing | 1 | 1 | 1 | 0.13 | leak | judge | leak | — |
+| shift-left testing | 0 | 2 | 1 | 0.11 | leak | judge | leak | — |
+| continuous test-driven development | 0 | 3 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
+| specification by example | 0 | 2 | 0 | 0.07 | race | judge | race | — |
+| operational acceptance testing | 0 | 0 | 1 | 0.04 | leak | judge | leak | — |
+| lazy systematic unit testing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| decision-to-decision path testing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| elementary comparison testing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| bebugging ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| error guessing ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| pseudolocalization ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| augmented reality-based testing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| self-testing code ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| modularity-driven testing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| hierarchical integration testing ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): smoke testing (counts said leak, now off-by-one), boundary value analysis (counts said race, now npe), decision table testing (counts said race, now npe), differential testing (counts said npe, now race), fault injection (counts said npe, now heisenbug), session-based testing (counts said heisenbug, now leak), stress testing (counts said off-by-one, now leak), software reliability testing (counts said heisenbug, now leak)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## testing-technique
+_Name a software testing technique_
+
+Works on my machine:
+- [ ] metamorphic testing
+- [ ] concolic testing
+- [ ] chaos engineering
+- [ ] mutation testing
+- [ ] other: 
+
+Bit Flip:
+- [ ] bebugging
+- [ ] X-machine testing
+- [ ] elementary comparison testing
+- [ ] lazy systematic unit testing
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 24 |
+| harvest | done | 13 |
+| filter | done | 118 |
+| compare | done | 0 |
+| escalate | done | 53 |
+| merge | done | 9 |
+| obvious | done | 30 |
+| recall | failed | 63 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+18/20 sampled answers are members (90%); 11/20 also have an acceptable tier. Not members: continuous test-driven development (Reads as TDD run in a CI loop, a combination of a development method and a pipeline practice, not a distinct named method. If it is kept at all, it should not be a Heisenbug answer.), augmented reality-based testing (Unsure it is an established named method. In the literature the term mostly describes testing AR applications or using AR to support manual testing, which is a target domain rather than a technique. Niche, so Heisenbug would be a deep tier if it were kept.).
+
+## Pipeline report
+
+Generated 2026-11-29 02:43 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/testing-technique.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (X-machine testing; metamorphic testing, concolic testing, mutation testing): the owner vets them
+- scripts/bank/obvious-draft/testing-technique.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 85, pass B kept 68 of 705 harvested lines |
+| obvious coverage | PASS | 26/26 obvious answers accepted; skipped: exploratory testing (its names match 2 different answers) |
+| head recall | PASS | 59/60 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: Shadow testing (design/recall/testing-technique-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 52/110 answers have a verified link (47%); prompt link yes |
+| precision | PASS | 18/20 sampled answers are members (90%), 11/20 with acceptable tier |
+| answer count | PASS | 110 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 7 | 7 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 31 | 31 |
+| Memory leak | 32 | 32 |
+| Race condition | 21 | 21 |
+| Heisenbug | 15 | 15 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 1.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## testing-technique
+_Name a software testing technique_
+
+Works on my machine:
+- [ ] metamorphic testing
+- [ ] concolic testing
+- [ ] chaos engineering
+- [ ] mutation testing
+- [ ] other: 
+
+Bit Flip:
+- [ ] bebugging
+- [ ] X-machine testing
+- [ ] elementary comparison testing
+- [ ] lazy systematic unit testing
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 24 |
+| harvest | done | 13 |
+| filter | done | 118 |
+| compare | done | 0 |
+| escalate | done | 53 |
+| merge | done | 9 |
+| obvious | done | 30 |
+| recall | done | 7 |
+| dupes | done | 0 |
+| links | done | 30 |
+| precision | done | 38 |
+| report | running |  |

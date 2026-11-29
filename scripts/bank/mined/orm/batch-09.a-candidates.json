@@ -1,0 +1,13 @@
+{
+  "orm": [
+    {
+      "name": "PynamoDB",
+      "aliases": [],
+      "judge": "race",
+      "evidence": "python-pynamodb (Repology opensuse_leap_15_5, Development/Languages/Python package names)",
+      "why": "named Python ORM-style model layer for Amazon DynamoDB; known to specialists in AWS Python code"
+    }
+  ],
+  "womm_candidates": [],
+  "bitflip_candidates": []
+}

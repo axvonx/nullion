@@ -1,0 +1,45 @@
+--- haiku call, 113s, exit 0, prompt 4115 chars, stdout 7963 chars
+"HRF-direct", "aliases": ["HRF direct"], "sub_kind": "GPU and accelerator models", "depth": "deep"},
+{"name": "HRF-indirect", "aliases": ["HRF indirect"], "sub_kind": "GPU and accelerator models", "depth": "deep"},
+{"name": "RISC-V RVTSO", "aliases": ["RVTSO", "Ztso", "RISC-V Ztso"], "sub_kind": "hardware ISA models", "depth": "deep"},
+{"name": "LoongArch memory model", "aliases": ["LoongArch"], "sub_kind": "hardware ISA models", "depth": "deep"},
+{"name": "ARMv7 memory model", "aliases": ["Armv7"], "sub_kind": "hardware ISA models", "depth": "deep"},
+{"name": "SC-DRF", "aliases": ["sequential consistency for data-race-free programs"], "sub_kind": "data-race-free models", "depth": "deep"},
+{"name": "RC11", "aliases": ["RC11 memory model", "repaired C11"], "sub_kind": "language standards", "depth": "deep"},
+{"name": "IMM", "aliases": ["Intermediate Memory Model"], "sub_kind": "language standards", "depth": "deep"},
+{"name": "Promising semantics", "aliases": ["promising model", "Promising memory model"], "sub_kind": "language standards", "depth": "deep"},
+{"name": "OCaml memory model", "aliases": ["OCaml 5 memory model"], "sub_kind": "language standards", "depth": "deep"},
+{"name": "Location consistency", "aliases": ["location consistency model"], "sub_kind": "classical models from the literature", "depth": "deep"},
+{"name": "WebAssembly memory model", "aliases": ["Wasm memory model", "WebAssembly threads memory model"], "sub_kind": "language standards", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 23s, exit 0, prompt 4709 chars, stdout 4983 chars
+ation's heterogeneous system architecture defines a named memory model for accelerators."},
+{"guess": "Mixed consistency", "member": true, "name": "Mixed consistency", "tier": "heisenbug", "why": "Mixed consistency is a named model from Agrawal, Choy, Leong and Singh (1994)."},
+{"guess": "Original Java memory model", "member": true, "name": "Original Java memory model", "tier": "race", "why": "The pre-JSR-133 Java memory model is a named model, documented in the first Java Language Specification and critiqued by Manson and Pugh."},
+{"guess": "Release-acquire model", "member": true, "name": "Release-acquire model", "tier": "heisenbug", "why": "The release-acquire (RA) model is a named weak model in the C11 research literature."},
+{"guess": "Strong release-acquire", "member": false, "name": "Strong release-acquire", "tier": "", "why": "I can't confirm this is an established named model, so I'm not counting it."},
+{"guess": "Strict consistency", "member": true, "name": "Strict consistency", "tier": "heisenbug", "why": "Strict consistency is a named model in Tanenbaum's distributed systems literature."},
+{"guess": "HRF-direct", "member": true, "name": "HRF-direct", "tier": "heisenbug", "why": "HRF-direct is one of the two named heterogeneous-race-free GPU models from the HRF literature."},
+{"guess": "HRF-indirect", "member": true, "name": "HRF-indirect", "tier": "heisenbug", "why": "HRF-indirect is the other named heterogeneous-race-free GPU model from the HRF literature."}]
+```
+
+
+--- haiku call, 12s, exit 0, prompt 4390 chars, stdout 2173 chars
+true, "name": "SC-DRF", "tier": "heisenbug", "why": "SC-DRF names the guarantee that data-race-free programs behave sequentially consistently, a DRF guarantee in the language and literature."},
+{"guess": "RC11", "member": true, "name": "RC11", "tier": "heisenbug", "why": "RC11 (Repaired C11) is a named repair of the C11 memory model from Lahav et al. (PLDI 2017)."},
+{"guess": "IMM", "member": true, "name": "IMM", "tier": "heisenbug", "why": "IMM (Intermediate Memory Model) is a named model from Podkopaev, Lahav and Vafeiadis (POPL 2019) for compiling C11 to hardware."},
+{"guess": "Promising semantics", "member": true, "name": "Promising semantics", "tier": "heisenbug", "why": "Promising semantics is a named relaxed-memory model from Kang et al. (PLDI 2017) for C/C++ and ARMv8."},
+{"guess": "OCaml memory model", "member": true, "name": "OCaml memory model", "tier": "race", "why": "OCaml 5 documents its own memory model for multicore programs, with the design published by Dolan et al. (PLDI 2018)."},
+{"guess": "Location consistency", "member": true, "name": "Location consistency", "tier": "heisenbug", "why": "Location consistency is a named classical model from the literature (Gao and Sarkar, 2000) for multithreaded memory."},
+{"guess": "WebAssembly memory model", "member": true, "name": "WebAssembly memory model", "tier": "race", "why": "WebAssembly specifies a shared-memory ordering model for its threads feature, formalised in the literature (e.g. Watt et al., PLDI 2020)."}]
+
+
+--- haiku call, 9s, exit 0, prompt 4239 chars, stdout 309 chars
+[21:06:28] ```json
+[{"guess": "Strong release-acquire", "member": false, "name": "Strong release-acquire", "tier": null, "why": "Release-acquire is a real ordering pattern, but I can't confidently cite 'strong release-acquire' as a named model in a paper or standard, so I'm ruling it out when unsure."}]
+```
+
+

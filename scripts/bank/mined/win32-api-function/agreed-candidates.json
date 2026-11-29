@@ -1,0 +1,289 @@
+{
+ "win32-api-function": [
+  {
+   "name": "WaitForSingleObject",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CreateEvent",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CloseHandle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CreateThread",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CreateProcess",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SetEvent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ResetEvent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenEvent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DuplicateHandle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PulseEvent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RegisterWaitForSingleObject",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CreateBoundaryDescriptor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AddSIDToBoundaryDescriptor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DeleteBoundaryDescriptor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IoCreateDevice",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IoDeleteDevice",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IoAttachDevice",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IoDetachDevice",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IoOpenDeviceRegistryKey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IoOpenDeviceInterfaceRegistryKey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IoCreateNotificationEvent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IoCreateSynchronizationEvent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IoIs32bitProcess",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IoReportDetectedDevice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IoSetHardErrorOrVerifyDevice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IoWMIWriteEvent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WmiFireEvent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KeWaitForSingleObject",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeInitializeEvent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeSetEvent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeClearEvent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeDelayExecutionThread",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeWaitForMutexObject",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ObDereferenceObject",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ObReferenceObject",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ObReferenceObjectByHandle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ExAllocatePool",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ExFreePool",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PsCreateSystemThread",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PsGetCurrentProcess",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MmBuildMdlForNonPagedPool",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RtlCheckRegistryKey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZwOpenKey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZwCreateKey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZwEnumerateKey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZwCreateDirectoryObject",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZwSetValueKey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZwQueryValueKey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZwNotifyChangeKey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZwEnumerateTransactionObject",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZwEnumerateValueKey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZwOpenSymbolicLinkObject",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZwDeleteValueKey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZwQueryKey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZwDeleteKey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZwMakeTemporaryObject",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZwFlushKey",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

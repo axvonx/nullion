@@ -1,0 +1,45 @@
+drafted scripts/bank/scopes/join-algorithm.md (LLM draft: the owner vetoes)
+
+== pipeline join-algorithm: scripts/bank/pipeline.py join-algorithm
+[join-algorithm] plan: running...
+[join-algorithm] plan: done in 27s
+[join-algorithm] harvest: running...
+[join-algorithm] harvest: done in 1s
+[join-algorithm] filter: running...
+  join-algorithm: batch-00.a: 9 kept
+  join-algorithm: batch-00.b: 33 kept
+[join-algorithm] filter: done in 49s
+[join-algorithm] compare: running...
+[join-algorithm] compare: done in 0s
+[join-algorithm] escalate: running...
+[join-algorithm] escalate: done in 52s
+[join-algorithm] merge: running...
+[join-algorithm] merge: done in 13s
+[join-algorithm] obvious: running...
+[join-algorithm] obvious: done in 20s
+[join-algorithm] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 30/51 real probe answers playable (59%); 0 Inbox-only, 21 added to the Inbox; misses: Bucket map join, Simple hash join, Adaptive join, Batched key access join, Sort-merge-bucket join, Track join, MJoin, Groupjoin, Product join, Hybrid join, No-partitioning join, Massively parallel sort-merge join ... (design/recall/join-algorithm-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! join-algorithm: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox join-algorithm: scripts/bank/promote-inbox.py join-algorithm
+join-algorithm: 22 promoted
+22 Inbox lines promoted
+
+== pipeline join-algorithm (from recall): scripts/bank/pipeline.py join-algorithm --from recall
+[join-algorithm] plan: done (skipped)
+[join-algorithm] harvest: done (skipped)
+[join-algorithm] filter: done (skipped)
+[join-algorithm] compare: done (skipped)
+[join-algorithm] escalate: done (skipped)
+[join-algorithm] merge: done (skipped)
+[join-algorithm] obvious: done (skipped)
+[join-algorithm] recall: running...
+[join-algorithm] recall: done in 23s
+[join-algorithm] dupes: running...
+[join-algorithm] dupes: done in 0s
+[join-algorithm] links: running...
+[join-algorithm] links: done in 17s
+[join-algorithm] precision: running...
+
+PIPELINE FAILED: GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm` exited 1: join-algorithm: below 90%; fix the source plan or the filter before approving

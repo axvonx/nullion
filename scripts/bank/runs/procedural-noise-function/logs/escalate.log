@@ -1,0 +1,6 @@
+--- gemini via claude:claude-haiku-5-5 call, 7s, exit 0, prompt 4383 chars, stdout 416 chars
+{"files": {"scripts/bank/mined/procedural-noise-function/resolved-candidates.json": {"procedural-noise-function": [{"name": "OpenSimplex noise", "aliases": ["OpenSimplex"], "judge": "npe", "why": "Patent-free gradient noise successor to simplex noise; in scope as a named gradient-noise algorithm, matching the OpenSimplex2 example tier"}]}, "scripts/bank/mined/procedural-noise-function/resolved-aliases.json": {}}}
+stderr: usage: 5023 in, 810 out
+--- gemini via claude:claude-haiku-5-5 call, 5s, exit 0, prompt 4383 chars, stdout 508 chars
+{"files": {"scripts/bank/mined/procedural-noise-function/resolved-candidates.json": {"procedural-noise-function": [{"name": "Gabor noise", "aliases": [], "judge": "npe", "why": "Lagae et al. 2009 sparse-convolution noise named in the scope spec's In list and npe examples."}, {"name": "curl noise", "aliases": [], "judge": "npe", "why": "Divergence-free gradient-based noise named in the scope spec's sub-kinds and npe examples."}]}, "scripts/bank/mined/procedural-noise-function/resolved-aliases.json": {}}}
+stderr: usage: 5005 in, 802 out

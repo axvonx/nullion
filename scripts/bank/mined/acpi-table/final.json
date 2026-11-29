@@ -1,0 +1,256 @@
+{
+ "acpi-table": [
+  {
+   "name": "DSDT",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MADT",
+   "aliases": [
+    "apic description table"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SSDT",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SRAT",
+   "aliases": [
+    "resource affinity table"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SLIT",
+   "aliases": [
+    "locality information table",
+    "distance information table"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MCFG",
+   "aliases": [
+    "mapped configuration table"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DMAR",
+   "aliases": [
+    "dma remapping table"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "HPET",
+   "aliases": [
+    "event timer table"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "HEST",
+   "aliases": [
+    "error source table"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BERT",
+   "aliases": [
+    "error record table"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GTDT",
+   "aliases": [
+    "timer description table"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SPCR",
+   "aliases": [
+    "console redirection table"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "PPTT",
+   "aliases": [
+    "properties topology table"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ERST",
+   "aliases": [
+    "record serialization table"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DBG2",
+   "aliases": [
+    "debug port table"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSDM",
+   "aliases": [
+    "data management table"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EINJ",
+   "aliases": [
+    "error injection table"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BOOT",
+   "aliases": [
+    "boot flag table"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FADT",
+   "aliases": [
+    "FACP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RSDT",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "XSDT",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IORT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TPM2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BGRT",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "IVRS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "WAET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSRT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SLIC",
+   "aliases": [
+    "software licensing table"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "FACS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FPDT",
+   "aliases": [
+    "performance data table"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MAT",
+   "aliases": [
+    "memory attributes table"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PCCT",
+   "aliases": [
+    "communications channel table"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMTT",
+   "aliases": [
+    "memory topology table"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "RAS2",
+   "aliases": [
+    "ras2 feature table"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RASF",
+   "aliases": [
+    "ras feature table"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPST",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PBT",
+   "aliases": [
+    "platform binary table"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RSDP",
+   "aliases": [
+    "rsdp table"
+   ],
+   "judge": "npe"
+  }
+ ],
+ "_context": {
+  "acpi-table": [
+   "ACPI"
+  ]
+ }
+}

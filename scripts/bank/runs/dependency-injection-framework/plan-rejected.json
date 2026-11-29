@@ -1,0 +1,54 @@
+{
+ "error": "harvest produced 7 lines in 1 batches: the plan's sources are too thin",
+ "plan": {
+  "heads": [
+   "Injector",
+   "DI container",
+   "IoC container"
+  ],
+  "trees": [
+   "src/openjdk",
+   "src/cpython",
+   "src/llvm",
+   "src/win32",
+   "src/awesome-javascript"
+  ],
+  "extract": [
+   {
+    "tree": "src/awesome-javascript",
+    "file": "README.md",
+    "regex": "^\\* \\[([^\\]]+)\\].*[Ii]njection"
+   }
+  ],
+  "covers": {
+   "JVM containers": [
+    "src/openjdk"
+   ],
+   ".NET containers": [
+    "src/win32"
+   ],
+   "JavaScript and TypeScript": [
+    "src/awesome-javascript"
+   ],
+   "Python": [
+    "src/cpython"
+   ],
+   "PHP": [
+    "src/awesome-javascript"
+   ],
+   "Go": [
+    "src/rust"
+   ],
+   "C++": [
+    "src/llvm"
+   ],
+   "Ruby": [
+    "src/cpython"
+   ]
+  },
+  "context": [
+   "dependency injection",
+   "inversion of control"
+  ]
+ }
+}

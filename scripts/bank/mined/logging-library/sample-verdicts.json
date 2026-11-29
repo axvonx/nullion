@@ -1,0 +1,102 @@
+{
+ "log4rs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Rust logging framework (log4rs crate), configurable log4j-style; named kind used in Rust docs and crates.io."
+ },
+ "Log::Any": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Perl CPAN logging facade over several backends, which the scope counts as a facade; Perl-niche, so Memory leak is plausible."
+ },
+ "log": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The Rust log crate, a facade named in the scope's Facades list. Bare word is ambiguous with the concept of a log, but the crate is real and named exactly this."
+ },
+ "vanessa_logger": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Not confident this crate or package exists under this name. Strict rule: unsure means false."
+ },
+ "quill": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real low-latency C++ logging library (odygrd/quill). Heisenbug fits deep-internals-level recall."
+ },
+ "liblogging": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real C library from rsyslog's project providing a stdlog logging API. Counts as a library, not a syslog(3) call. Niche, so Heisenbug fits."
+ },
+ "Semantic Logger": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Ruby logging gem, named in the scope's Other languages list. Memory leak matches the scope's own example tier."
+ },
+ "flexi_logger": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Rust logging crate. Race condition is a reasonable specialist tier."
+ },
+ "log4c": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real C logging library, named in the scope's C and C++ list. Heisenbug matches the scope's example tier."
+ },
+ "Monolog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real PHP logging library, named in the scope's Other languages list. Null pointer exception matches the scope's example tier."
+ },
+ "loglevel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real JavaScript logging package on npm. The name also reads like a config term, but the package is a named library. Race condition is plausible."
+ },
+ "Horde_Log": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real PHP logging component from the Horde framework. Specialist tier is plausible."
+ },
+ "klog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Go logging library used by Kubernetes (k8s.io/klog). Race condition fits Go specialists."
+ },
+ "tslog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real TypeScript/JavaScript logging library on npm. Niche, so Heisenbug is plausible."
+ },
+ "tracing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Rust crate, named in the scope's Rust list (env_logger, fern, tracing). Its tier is plausible for Rust specialists."
+ },
+ "plog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real C++ header-only logging library. The scope's own example tier is Heisenbug."
+ },
+ "go-kit/log": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Go logging package (github.com/go-kit/log). Heisenbug fits deep Go-internals recall."
+ },
+ "Log::LogLite": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Perl CPAN logging module. Heisenbug fits a niche Perl module."
+ },
+ "slog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Go's standard library structured logger (log/slog), named in the scope's Go list. Memory leak is plausible for Go-internals people."
+ },
+ "spdlog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real C++ logging library, named in the scope's C and C++ list. Null pointer exception matches the scope's example tier. The alias 'spdlog C++' is a language-suffixed alias of the same name, not a separate entry."
+ }
+}

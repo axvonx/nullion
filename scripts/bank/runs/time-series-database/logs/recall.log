@@ -1,0 +1,26 @@
+--- haiku call, 93s, exit 0, prompt 3271 chars, stdout 6404 chars
+":"Ceres","aliases":["Graphite Ceres"],"sub_kind":"round-robin and fixed-size stores","depth":"deep"},
+{"name":"Timestream for InfluxDB","aliases":["Amazon Timestream for InfluxDB"],"sub_kind":"managed cloud services","depth":"deep"},
+{"name":"GridDB","aliases":["Grid DB"],"sub_kind":"standalone engines","depth":"deep"},
+{"name":"Wonderware Historian","aliases":["Wonderware","AVEVA Historian"],"sub_kind":"standalone engines","depth":"deep"},
+{"name":"Proficy Historian","aliases":["Proficy","GE Proficy"],"sub_kind":"standalone engines","depth":"deep"},
+{"name":"PHD Historian","aliases":["PHD","Honeywell PHD"],"sub_kind":"standalone engines","depth":"deep"},
+{"name":"ModelarDB","aliases":["Modelar DB"],"sub_kind":"in-house and project designs","depth":"deep"},
+{"name":"IRONdb","aliases":["Circonus IRONdb"],"sub_kind":"standalone engines","depth":"deep"},
+{"name":"Arctic","aliases":["Man Arctic","AHL Arctic"],"sub_kind":"in-house and project designs","depth":"deep"},
+{"name":"Canary Historian","aliases":["Canary"],"sub_kind":"standalone engines","depth":"deep"},
+{"name":"QuasarDB","aliases":["quasardb","Quasar DB"],"sub_kind":"standalone engines","depth":"deep"},
+{"name":"DalmatinerDB","aliases":["Dalmatiner DB"],"sub_kind":"round-robin and fixed-size stores","depth":"deep"},
+{"name":"Cyanite","aliases":["Cyanite Graphite"],"sub_kind":"wide-column and Hadoop-backed","depth":"deep"},
+{"name":"DolphinDB","aliases":["Dolphin DB"],"sub_kind":"columnar and analytic","depth":"deep"}
+]
+stderr: usage: 2462 in, 22627 out
+--- haiku call, 16s, exit 0, prompt 3660 chars, stdout 3871 chars
+Mimir", "member": true, "name": "Grafana Mimir", "tier": "heisenbug", "why": "Scalable long-term Prometheus time-series storage, a successor to Cortex."},{"guess": "pg_timeseries", "member": true, "name": "pg_timeseries", "tier": "heisenbug", "why": "PostgreSQL extension for time-series storage, within the relational-extension scope."},{"guess": "TSM", "member": true, "name": "TSM", "tier": "race", "why": "Time-Structured Merge tree, the core storage engine format of InfluxDB."},{"guess": "SiriDB", "member": true, "name": "SiriDB", "tier": "heisenbug", "why": "Open-source time-series database for high-volume measurements."},{"guess": "GreptimeDB", "member": true, "name": "GreptimeDB", "tier": "race", "why": "Open-source distributed time-series database."},{"guess": "CeresDB", "member": true, "name": "CeresDB", "tier": "heisenbug", "why": "Alibaba's open-source time-series database."},{"guess": "openGemini", "member": true, "name": "openGemini", "tier": "heisenbug", "why": "Huawei's open-source time-series database."},{"guess": "BTrDB", "member": true, "name": "BTrDB", "tier": "heisenbug", "why": "Berkeley Tree Database, a time-series store for high-rate sensor data."},{"guess": "Chimp", "member": false, "name": "Chimp", "tier": "", "why": "A floating-point compression algorithm, not a named storage design that is the core of a store."},{"guess": "Chronix", "member": true, "name": "Chronix", "tier": "heisenbug", "why": "Open-source time-series database built on Apache Solr."}]
+stderr: usage: 2697 in, 3738 out
+--- haiku call, 12s, exit 0, prompt 3587 chars, stdout 2672 chars
+tamped process data."}, {"guess": "PHD Historian", "member": true, "name": "PHD Historian", "tier": "heisenbug", "why": "Honeywell Process History Database, an industrial time-series historian."}, {"guess": "ModelarDB", "member": true, "name": "ModelarDB", "tier": "heisenbug", "why": "Aalborg University research time-series management system described in published papers."}, {"guess": "IRONdb", "member": true, "name": "IRONdb", "tier": "race", "why": "Circonus commercial time-series database for metrics storage."}, {"guess": "Arctic", "member": true, "name": "Arctic", "tier": "heisenbug", "why": "Man AHL open-source high-performance time-series store that runs on MongoDB."}, {"guess": "Canary Historian", "member": true, "name": "Canary Historian", "tier": "heisenbug", "why": "Canary Labs industrial historian that stores timestamped process data."}, {"guess": "QuasarDB", "member": true, "name": "QuasarDB", "tier": "race", "why": "Commercial time-series database focused on high-speed ingestion and queries."}, {"guess": "DalmatinerDB", "member": true, "name": "DalmatinerDB", "tier": "heisenbug", "why": "Open-source metric storage engine built for time-series data on ZFS."}, {"guess": "Cyanite", "member": true, "name": "Cyanite", "tier": "heisenbug", "why": "Graphite-compatible time-series store that uses Cassandra as its backend."}, {"guess": "DolphinDB", "member": true, "name": "DolphinDB", "tier": "race", "why": "Commercial analytics database optimized for time-series data."}]
+stderr: usage: 2639 in, 2512 out
+--- haiku call, 5s, exit 0, prompt 3388 chars, stdout 407 chars
+[{"guess": "Lindorm", "member": true, "name": "Lindorm", "tier": "heisenbug", "why": "Alibaba Cloud's multi-model wide-column store, with its Lindorm TSDB time-series engine, is a managed cloud service in scope."}, {"guess": "Chimp", "member": false, "name": "Chimp", "tier": "", "why": "Chimp is a floating-point compression scheme from a research paper, not a named store, and it isn't the core of one."}]
+stderr: usage: 2525 in, 824 out

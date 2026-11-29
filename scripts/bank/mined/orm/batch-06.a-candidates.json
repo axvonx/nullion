@@ -1,0 +1,12 @@
+{
+  "orm": [
+    {"name": "Hibernate", "aliases": [], "judge": "off-by-one", "evidence": "hibernate (Repology Development/Java)", "why": "the best-known Java ORM"},
+    {"name": "EclipseLink", "aliases": [], "judge": "leak", "evidence": "eclipselink (Repology Development/Java)", "why": "JPA reference ORM, successor to TopLink"},
+    {"name": "OpenJPA", "aliases": [], "judge": "leak", "evidence": "openjpa (Repology Development/Java)", "why": "Apache JPA ORM"},
+    {"name": "DataNucleus", "aliases": [], "judge": "leak", "evidence": "datanucleus-core, datanucleus-rdbms (Repology Development/Java)", "why": "JDO and JPA ORM with an RDBMS backend"},
+    {"name": "TopLink", "aliases": [], "judge": "leak", "evidence": "glassfish-toplink-essentials (Repology Development/Java)", "why": "Oracle's Java ORM, the ancestor of EclipseLink"},
+    {"name": "Morphia", "aliases": [], "judge": "race", "evidence": "morphia (Repology Development/Java)", "why": "Java ODM for MongoDB"}
+  ],
+  "womm_candidates": ["OpenJPA", "EclipseLink", "DataNucleus"],
+  "bitflip_candidates": ["Morphia", "TopLink", "DataNucleus"]
+}

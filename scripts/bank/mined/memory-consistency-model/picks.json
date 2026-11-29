@@ -1,0 +1,17 @@
+{
+ "womm_candidates": [
+  "Causal memory",
+  "Processor consistency",
+  "PRAM consistency",
+  "Slow memory",
+  "PRAM"
+ ],
+ "bitflip_candidates": [
+  "AMDGPU memory model",
+  "SPARC-V9 memory model",
+  "LLVM memory model",
+  "Entry consistency",
+  "Scope consistency",
+  "Lazy release consistency"
+ ]
+}

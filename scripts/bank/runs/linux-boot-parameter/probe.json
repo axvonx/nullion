@@ -1,0 +1,464 @@
+[
+ {
+  "name": "root",
+  "aliases": [
+   "root device"
+  ],
+  "sub_kind": "root and init",
+  "depth": "common"
+ },
+ {
+  "name": "init",
+  "aliases": [
+   "init="
+  ],
+  "sub_kind": "root and init",
+  "depth": "common"
+ },
+ {
+  "name": "console",
+  "aliases": [
+   "console="
+  ],
+  "sub_kind": "console and early output",
+  "depth": "common"
+ },
+ {
+  "name": "quiet",
+  "aliases": [],
+  "sub_kind": "console and early output",
+  "depth": "common"
+ },
+ {
+  "name": "loglevel",
+  "aliases": [
+   "log level"
+  ],
+  "sub_kind": "console and early output",
+  "depth": "common"
+ },
+ {
+  "name": "mitigations",
+  "aliases": [
+   "mitigations=off"
+  ],
+  "sub_kind": "security mitigations and hardening",
+  "depth": "common"
+ },
+ {
+  "name": "selinux",
+  "aliases": [
+   "SELinux"
+  ],
+  "sub_kind": "security modules and audit",
+  "depth": "common"
+ },
+ {
+  "name": "apparmor",
+  "aliases": [
+   "AppArmor"
+  ],
+  "sub_kind": "security modules and audit",
+  "depth": "common"
+ },
+ {
+  "name": "nosmt",
+  "aliases": [
+   "no smt"
+  ],
+  "sub_kind": "CPUs and scheduling",
+  "depth": "common"
+ },
+ {
+  "name": "maxcpus",
+  "aliases": [
+   "max cpus"
+  ],
+  "sub_kind": "CPUs and scheduling",
+  "depth": "common"
+ },
+ {
+  "name": "rootwait",
+  "aliases": [
+   "root wait"
+  ],
+  "sub_kind": "root and init",
+  "depth": "common"
+ },
+ {
+  "name": "acpi",
+  "aliases": [
+   "acpi=off"
+  ],
+  "sub_kind": "devices and buses",
+  "depth": "common"
+ },
+ {
+  "name": "intel_iommu",
+  "aliases": [
+   "intel iommu"
+  ],
+  "sub_kind": "devices and buses",
+  "depth": "common"
+ },
+ {
+  "name": "resume",
+  "aliases": [],
+  "sub_kind": "storage and filesystems",
+  "depth": "common"
+ },
+ {
+  "name": "mem",
+  "aliases": [
+   "mem="
+  ],
+  "sub_kind": "memory",
+  "depth": "common"
+ },
+ {
+  "name": "rootfstype",
+  "aliases": [
+   "root fstype"
+  ],
+  "sub_kind": "root and init",
+  "depth": "mid"
+ },
+ {
+  "name": "rdinit",
+  "aliases": [],
+  "sub_kind": "root and init",
+  "depth": "mid"
+ },
+ {
+  "name": "earlycon",
+  "aliases": [
+   "early console"
+  ],
+  "sub_kind": "console and early output",
+  "depth": "mid"
+ },
+ {
+  "name": "debug",
+  "aliases": [],
+  "sub_kind": "console and early output",
+  "depth": "mid"
+ },
+ {
+  "name": "transparent_hugepage",
+  "aliases": [
+   "transparent hugepage",
+   "THP"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "isolcpus",
+  "aliases": [
+   "isolated cpus"
+  ],
+  "sub_kind": "CPUs and scheduling",
+  "depth": "mid"
+ },
+ {
+  "name": "clocksource",
+  "aliases": [
+   "clock source"
+  ],
+  "sub_kind": "CPUs and scheduling",
+  "depth": "mid"
+ },
+ {
+  "name": "pti",
+  "aliases": [
+   "page table isolation",
+   "kpti"
+  ],
+  "sub_kind": "security mitigations and hardening",
+  "depth": "mid"
+ },
+ {
+  "name": "spectre_v2",
+  "aliases": [
+   "spectre v2"
+  ],
+  "sub_kind": "security mitigations and hardening",
+  "depth": "mid"
+ },
+ {
+  "name": "nokaslr",
+  "aliases": [
+   "kaslr off"
+  ],
+  "sub_kind": "security mitigations and hardening",
+  "depth": "mid"
+ },
+ {
+  "name": "audit",
+  "aliases": [],
+  "sub_kind": "security modules and audit",
+  "depth": "mid"
+ },
+ {
+  "name": "lockdown",
+  "aliases": [],
+  "sub_kind": "security modules and audit",
+  "depth": "mid"
+ },
+ {
+  "name": "iommu",
+  "aliases": [],
+  "sub_kind": "devices and buses",
+  "depth": "mid"
+ },
+ {
+  "name": "pci",
+  "aliases": [],
+  "sub_kind": "devices and buses",
+  "depth": "mid"
+ },
+ {
+  "name": "hpet",
+  "aliases": [
+   "HPET"
+  ],
+  "sub_kind": "devices and buses",
+  "depth": "mid"
+ },
+ {
+  "name": "noresume",
+  "aliases": [
+   "no resume"
+  ],
+  "sub_kind": "storage and filesystems",
+  "depth": "mid"
+ },
+ {
+  "name": "rootflags",
+  "aliases": [
+   "root flags"
+  ],
+  "sub_kind": "storage and filesystems",
+  "depth": "mid"
+ },
+ {
+  "name": "scsi_mod.scan",
+  "aliases": [
+   "scsi scan"
+  ],
+  "sub_kind": "storage and filesystems",
+  "depth": "mid"
+ },
+ {
+  "name": "numa",
+  "aliases": [],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "hugepagesz",
+  "aliases": [
+   "hugepage size"
+  ],
+  "sub_kind": "memory",
+  "depth": "mid"
+ },
+ {
+  "name": "rootdelay",
+  "aliases": [
+   "root delay"
+  ],
+  "sub_kind": "root and init",
+  "depth": "deep"
+ },
+ {
+  "name": "earlyprintk",
+  "aliases": [
+   "early printk"
+  ],
+  "sub_kind": "console and early output",
+  "depth": "deep"
+ },
+ {
+  "name": "ignore_loglevel",
+  "aliases": [
+   "ignore loglevel"
+  ],
+  "sub_kind": "console and early output",
+  "depth": "deep"
+ },
+ {
+  "name": "memmap",
+  "aliases": [
+   "mem map"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "memtest",
+  "aliases": [
+   "memtest="
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "movable_node",
+  "aliases": [
+   "movable node"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "nohz_full",
+  "aliases": [
+   "nohz full"
+  ],
+  "sub_kind": "CPUs and scheduling",
+  "depth": "deep"
+ },
+ {
+  "name": "rcu_nocbs",
+  "aliases": [
+   "rcu nocbs"
+  ],
+  "sub_kind": "CPUs and scheduling",
+  "depth": "deep"
+ },
+ {
+  "name": "idle",
+  "aliases": [
+   "idle="
+  ],
+  "sub_kind": "CPUs and scheduling",
+  "depth": "deep"
+ },
+ {
+  "name": "threadirqs",
+  "aliases": [
+   "thread irqs"
+  ],
+  "sub_kind": "CPUs and scheduling",
+  "depth": "deep"
+ },
+ {
+  "name": "retbleed",
+  "aliases": [],
+  "sub_kind": "security mitigations and hardening",
+  "depth": "deep"
+ },
+ {
+  "name": "init_on_alloc",
+  "aliases": [
+   "init on alloc"
+  ],
+  "sub_kind": "security mitigations and hardening",
+  "depth": "deep"
+ },
+ {
+  "name": "randomize_kstack_offset",
+  "aliases": [
+   "kstack offset"
+  ],
+  "sub_kind": "security mitigations and hardening",
+  "depth": "deep"
+ },
+ {
+  "name": "slab_nomerge",
+  "aliases": [
+   "slab no merge"
+  ],
+  "sub_kind": "security mitigations and hardening",
+  "depth": "deep"
+ },
+ {
+  "name": "enforcing",
+  "aliases": [
+   "selinux enforcing"
+  ],
+  "sub_kind": "security modules and audit",
+  "depth": "deep"
+ },
+ {
+  "name": "security",
+  "aliases": [
+   "security="
+  ],
+  "sub_kind": "security modules and audit",
+  "depth": "deep"
+ },
+ {
+  "name": "ima_policy",
+  "aliases": [
+   "ima policy"
+  ],
+  "sub_kind": "security modules and audit",
+  "depth": "deep"
+ },
+ {
+  "name": "noapic",
+  "aliases": [
+   "no apic"
+  ],
+  "sub_kind": "devices and buses",
+  "depth": "deep"
+ },
+ {
+  "name": "usbcore.autosuspend",
+  "aliases": [
+   "usbcore autosuspend"
+  ],
+  "sub_kind": "devices and buses",
+  "depth": "deep"
+ },
+ {
+  "name": "init_on_free",
+  "aliases": [
+   "init on free"
+  ],
+  "sub_kind": "security mitigations and hardening",
+  "depth": "deep"
+ },
+ {
+  "name": "slub_debug",
+  "aliases": [
+   "slub debug"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "nomodeset",
+  "aliases": [
+   "no modeset"
+  ],
+  "sub_kind": "devices and buses",
+  "depth": "deep"
+ },
+ {
+  "name": "pcie_aspm",
+  "aliases": [
+   "pcie aspm"
+  ],
+  "sub_kind": "devices and buses",
+  "depth": "deep"
+ },
+ {
+  "name": "page_alloc.shuffle",
+  "aliases": [
+   "page alloc shuffle"
+  ],
+  "sub_kind": "memory",
+  "depth": "deep"
+ },
+ {
+  "name": "vsyscall",
+  "aliases": [
+   "vsyscall="
+  ],
+  "sub_kind": "security mitigations and hardening",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,116 @@
+[
+ {
+  "name": "HumanEval",
+  "aliases": [
+   "HumanEval benchmark"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Unigine Tropics",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GpuTest",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TPC-DS",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "C-Eval",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SPECweb",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Unigine Sanctuary",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "llcbench",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BIG-bench",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "iperf",
+  "aliases": [
+   "iperf3"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "POPLmark challenge",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HammerDB",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Cinebench",
+  "aliases": [
+   "Cinebench R23"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "HD Tach",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Geekbench",
+  "aliases": [
+   "Geekbench 6"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "FFSB",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TPC-C",
+  "aliases": [
+   "TPC-C benchmark"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "NAS Parallel Benchmarks",
+  "aliases": [
+   "NPB",
+   "NAS benchmarks",
+   "NASA Parallel Benchmarks"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Rugg/Feldman benchmarks",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ttcp",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

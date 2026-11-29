@@ -1,0 +1,218 @@
+[
+ {
+  "name": "Gauss–Hermite quadrature",
+  "a": {
+   "name": "Gauss–Hermite quadrature",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "boostorg/math/include/boost/math/quadrature: gauss_hermite",
+   "why": "Gaussian rule for the Hermite weight"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gauss–Laguerre quadrature",
+  "a": {
+   "name": "Gauss–Laguerre quadrature",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "boostorg/math/include/boost/math/quadrature: gauss_laguerre",
+   "why": "Gaussian rule for the Laguerre weight"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gauss–Jacobi quadrature",
+  "a": {
+   "name": "Gauss–Jacobi quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boostorg/math/include/boost/math/quadrature: gauss_jacobi",
+   "why": "Gaussian rule for the Jacobi weight"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gauss–Kronrod",
+  "a": {
+   "name": "Gauss–Kronrod",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "boostorg/math/include/boost/math/quadrature: gauss_kronrod",
+   "why": "nested error-estimating rule used in QUADPACK-style adaptive schemes"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tanh–sinh quadrature",
+  "a": {
+   "name": "tanh–sinh quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boostorg/math/include/boost/math/quadrature: tanh_sinh",
+   "why": "double-exponential adaptive rule"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sinh–sinh quadrature",
+  "a": {
+   "name": "sinh–sinh quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boostorg/math/include/boost/math/quadrature: sinh_sinh",
+   "why": "double-exponential rule for infinite intervals"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "exp–sinh quadrature",
+  "a": {
+   "name": "exp–sinh quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boostorg/math/include/boost/math/quadrature: exp_sinh",
+   "why": "double-exponential rule for half-infinite intervals"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "van den Bos quadrature",
+  "a": {
+   "name": "van den Bos quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boostorg/math/include/boost/math/quadrature: van_den_bos_unit_square",
+   "why": "named rule for the unit square, after its author"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gauss-Legendre quadrature",
+  "a": null,
+  "b": {
+   "name": "Gauss-Legendre quadrature",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gauss (boostorg/math quadrature file names)",
+   "why": "standard Gaussian rule"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gauss-Hermite quadrature",
+  "a": null,
+  "b": {
+   "name": "Gauss-Hermite quadrature",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gauss_hermite (boostorg/math quadrature file names)",
+   "why": "named Gaussian rule for weight exp(-x^2)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gauss-Laguerre quadrature",
+  "a": null,
+  "b": {
+   "name": "Gauss-Laguerre quadrature",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gauss_laguerre (boostorg/math quadrature file names)",
+   "why": "named Gaussian rule for semi-infinite ranges"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gauss-Jacobi quadrature",
+  "a": null,
+  "b": {
+   "name": "Gauss-Jacobi quadrature",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gauss_jacobi (boostorg/math quadrature file names)",
+   "why": "specialist Gaussian rule, named in scope"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gauss-Kronrod",
+  "a": null,
+  "b": {
+   "name": "Gauss-Kronrod",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gauss_kronrod (boostorg/math quadrature file names)",
+   "why": "nested error-estimating rule, QUADPACK"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tanh-sinh quadrature",
+  "a": null,
+  "b": {
+   "name": "tanh-sinh quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tanh_sinh (boostorg/math quadrature file names)",
+   "why": "double-exponential rule, deep internals"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "exp-sinh quadrature",
+  "a": null,
+  "b": {
+   "name": "exp-sinh quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "exp_sinh (boostorg/math quadrature file names)",
+   "why": "Boost's exponential-sinh rule for half-infinite ranges"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sinh-sinh quadrature",
+  "a": null,
+  "b": {
+   "name": "sinh-sinh quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sinh_sinh (boostorg/math quadrature file names)",
+   "why": "Boost's sinh-sinh rule for infinite ranges"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ooura Fourier integral quadrature",
+  "a": null,
+  "b": {
+   "name": "Ooura Fourier integral quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ooura_fourier_integrals (boostorg/math quadrature file names)",
+   "why": "oscillatory integrand scheme, deep cut"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "van den Bos rule",
+  "a": null,
+  "b": {
+   "name": "van den Bos rule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "van_den_bos_unit_square (boostorg/math quadrature file names)",
+   "why": "published unit-square cubature table"
+  },
+  "batch": "batch-00.txt"
+ }
+]

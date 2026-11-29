@@ -1,0 +1,15 @@
+--- gemini via claude:claude-haiku-5-5 call, 44s, exit 0, prompt 4523 chars, stdout 1598 chars
+ on the evidence check:** none of the 15 names appears in `batch-00.txt`. Every dispute carries `memory (no source)`. I kept them on the filter prompt's no-source allowance, because the scope spec lists each one as In and the tiers match the scope's examples. Nothing here is source-backed, so the owner may want a sourced pass before these are played.
+
+- **Kept (14):** x86-TSO, C++11 memory model, ARMv8, RISC-V RVWMO, Linux kernel memory model, Go memory model, PTX memory model, OpenCL memory model, DRF-0, Weak ordering, Slow memory, Entry consistency, Scope consistency, Lazy release consistency.
+- **Low (1):** RCpc. It is a real named variant of release consistency, but the scope lists only release consistency itself. Whether it gets its own entry is the owner's call, so it goes to the Inbox.
+- **Dropped (0).**
+
+**Things to check:**
+- "Weak ordering" may duplicate the Wikipedia "Weak consistency" line in `batch-00.txt`. I kept it separate, but the owner should confirm they are not one entry.
+- Aliases I added: "RVWMO" for RISC-V RVWMO, "C++ memory model" for C++11 (the scope names it that way), and the "Total store order" and "C11 memory model" aliases from pass b.
+- `resolved-aliases.json` is `{}`, because the aliases sit inside the candidates.
+
+I could not run the JSON validation step. Bash is disabled in this session, so the files are checked by reading, not by `json.load`. Please run `python3 -I -c "import json;json.load(open(...))"` on both files before the merge stage.
+
+

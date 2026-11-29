@@ -1,0 +1,10 @@
+--- gemini via claude:claude-haiku-5-5 call, 42s, exit 0, prompt 7515 chars, stdout 154 chars
+[20:45:03] 9
+
+I couldn't run the `json.load` validation: this session has no shell tool. I checked both files by reading them, and they look well-formed.
+
+
+--- haiku call, 49s, exit 0, prompt 19638 chars, stdout 4918 chars
+}, {"name": "NPRR", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "scope example, Ngo et al."}, {"name": "Free Join", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "scope example, Wang, Willsey, Suciu"}, {"name": "Yannakakis algorithm", "aliases": ["Yannakakis"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "scope example, acyclic queries"}, {"name": "band join", "aliases": [], "judge": "leak", "evidence": "memory (no source)", "why": "scope example, DeWitt et al."}, {"name": "interval join", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "scope sub-kind, band and interval"}, {"name": "skew join", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "scope example, Pig"}, {"name": "map-side join", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "scope example, Hadoop"}, {"name": "reduce-side join", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "scope sub-kind, Hadoop"}, {"name": "fragment-replicate join", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "scope example, Pig"}, {"name": "progressive merge join", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "scope example, Dittrich et al."}], "womm_candidates": ["Grace hash join", "symmetric hash join", "Yannakakis algorithm"], "bitflip_candidates": ["IEJoin", "Free Join", "delim join"]}, "aliases": {}}
+
+

@@ -1,0 +1,200 @@
+[
+ {
+  "name": "LCOM",
+  "a": {
+   "name": "LCOM",
+   "aliases": [
+    "lack of cohesion of methods"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Chidamber-Kemerer cohesion metric, known to OO and design people"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Halstead volume",
+  "a": {
+   "name": "Halstead volume",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "files: \"halstead\"; Wikipedia: \"Halstead complexity measures\"",
+   "why": "Halstead's size measure, a classic named metric"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Henry-Kafura information flow",
+  "a": {
+   "name": "Henry-Kafura information flow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "information-flow complexity from 1981, deep literature only"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Martin's instability",
+  "a": {
+   "name": "Martin's instability",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Martin's I, a package-dependency measure"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cognitive complexity",
+  "a": {
+   "name": "cognitive complexity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "files: \"cognitive\"",
+   "why": "readability-focused complexity measure, specialist knowledge"
+  },
+  "b": {
+   "name": "Cognitive complexity",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cognitive (rust-code-analysis file name)",
+   "why": "SonarSource measure, widely used"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "number of methods",
+  "a": {
+   "name": "number of methods",
+   "aliases": [
+    "NOM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "files: \"nom\"",
+   "why": "rust-code-analysis per-class method count"
+  },
+  "b": {
+   "name": "NOM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "nom (rust-code-analysis file name)",
+   "why": "OO method-count metric"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "number of public methods",
+  "a": {
+   "name": "number of public methods",
+   "aliases": [
+    "NPM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "files: \"npm\"",
+   "why": "rust-code-analysis public-interface count"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "number of public attributes",
+  "a": {
+   "name": "number of public attributes",
+   "aliases": [
+    "NPA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "files: \"npa\"",
+   "why": "rust-code-analysis public-field count"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "function points",
+  "a": {
+   "name": "function points",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: \"Function point\"",
+   "why": "Albrecht's functional size measure, widely taught"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Simple Function Point",
+  "a": {
+   "name": "Simple Function Point",
+   "aliases": [
+    "SiFP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"The Simple Function Point method\"",
+   "why": "lightweight function point variant"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "essential complexity",
+  "a": {
+   "name": "essential complexity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"Essential complexity\"",
+   "why": "McCabe's unstructured-code measure"
+  },
+  "b": {
+   "name": "Essential complexity",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Essential complexity (wiki title)",
+   "why": "McCabe's unstructuredness measure"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Halstead complexity measures",
+  "a": null,
+  "b": {
+   "name": "Halstead complexity measures",
+   "aliases": [
+    "halstead"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Halstead complexity measures (wiki title); halstead (file name)",
+   "why": "Halstead family, volume included"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Function point",
+  "a": null,
+  "b": {
+   "name": "Function point",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Function point (wiki title)",
+   "why": "classic functional size measure"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Simple Function Point method",
+  "a": null,
+  "b": {
+   "name": "Simple Function Point method",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Simple Function Point method (wiki title)",
+   "why": "named functional size measure"
+  },
+  "batch": "batch-00.txt"
+ }
+]

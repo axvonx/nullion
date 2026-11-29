@@ -1,0 +1,102 @@
+{
+ "V-Clip": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mirtich's Voronoi-region clipping for convex polyhedra. Named in the scope's feature-based tracking sub-kind."
+ },
+ "Linear BVH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named GPU construction variant of the BVH (Lauterbach et al.). It is a distinct build method, not a binding of 'BVH', though its main use is ray tracing. Borderline on purpose; the owner may want it as an alias of BVH."
+ },
+ "Möller triangle–triangle intersection test": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope as a Mesh and triangle test sub-kind. The aliases differ only by dash or diacritics, which is fine."
+ },
+ "Shamos–Hoey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named sweep-line algorithm for detecting whether any segments intersect, a contact test between geometric objects. Specialist tier fits."
+ },
+ "Chazelle–Dobkin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named algorithm (Chazelle and Dobkin) for intersection of convex polyhedra, in the hierarchical point-location family the scope lists. Deep-internals tier fits."
+ },
+ "Kinetic AABB tree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named kinetic bounding-volume hierarchy for moving-object contact detection, from the kinetic data structure literature. I am fairly but not fully certain of the term, so it is worth one source check."
+ },
+ "Binary space partitioning": {
+  "member": false,
+  "tier_ok": false,
+  "why": "A general spatial partitioning tree whose purpose is partitioning and visibility, not collision detection. It is not in the scope's sub-kinds, and its tier would be wrong anyway."
+ },
+ "OBB tree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope as OBB-tree polygon-soup collision (RAPID's structure). The expansions in the aliases are fine. Memory-leak tier fits domain people."
+ },
+ "MX-CIF quadtree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kedem's named quadtree variant for storing rectangles and finding overlaps, a broad-phase structure within the scope's quadtree sub-kind. Deep-internals tier fits."
+ },
+ "XenoCollide": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named convex-collision algorithm, close to MPR, used in game physics code. Scope In covers names by author or project. Deep-internals tier fits."
+ },
+ "Bounding interval hierarchy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named hierarchy (Zachmann) for minimal collision detection, a bounding-volume structure with its own name. Specialist tier fits."
+ },
+ "quadtree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named broad-phase partitioning sub-kind in the scope. Null-pointer tier fits."
+ },
+ "SWIFT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named proximity-query system (Ehmann and Lin) for polyhedral models, a project name the scope accepts. Deep-internals tier fits."
+ },
+ "Lin–Canny": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named closest-features tracking method, in the scope's feature-based tracking sub-kind. The aliases differ only by punctuation. Deep-internals tier fits."
+ },
+ "interval tree": {
+  "member": false,
+  "tier_ok": false,
+  "why": "A general 1D stabbing and overlap data structure, not a named contact-detection method. Its purpose is generic interval querying, not geometric collision, and it is not in the scope's sub-kinds."
+ },
+ "GJK": {
+  "member": true,
+  "tier_ok": false,
+  "why": "A named convex narrow-phase method, in the scope's sub-kinds. The scope's own examples place it at off-by-one, the most-named tier, so Null pointer exception is too deep for something nearly everyone names first."
+ },
+ "Chung–Wang": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named polytope collision method by Chung and Wang (1996), a name-by-author method the scope accepts. Deep-internals tier fits."
+ },
+ "AABB tree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope as Box2D's dynamic tree and a broad-phase BVH variant. The aliases are expansions or abbreviations of the same structure. Null-pointer tier is plausible for a widely used structure. Note that the scope's example lists AABB tree at Memory leak, so the owner should reconcile the two."
+ },
+ "separating axis theorem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope as a separating-axis test sub-kind. SAT (3 letters, not a common English word) is an acceptable alias. Off-by-one tier matches the scope example."
+ },
+ "Linear octree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named octree representation (Gargantini's locational codes), a named implementation of the scope's octree sub-kind. Deep-internals tier fits."
+ }
+}

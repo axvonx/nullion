@@ -1,0 +1,14 @@
+{
+ "womm_candidates": [
+  "PulseEvent",
+  "RegisterWaitForSingleObject",
+  "DuplicateHandle"
+ ],
+ "bitflip_candidates": [
+  "MmBuildMdlForNonPagedPool",
+  "RtlCheckRegistryKey",
+  "IoSetHardErrorOrVerifyDevice",
+  "AddSIDToBoundaryDescriptor",
+  "IoIs32bitProcess"
+ ]
+}

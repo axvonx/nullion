@@ -1,0 +1,70 @@
+{
+ "listings": [
+  {
+   "repo": "prometheus/prometheus",
+   "path": "tsdb",
+   "type": "dir"
+  },
+  {
+   "repo": "VictoriaMetrics/VictoriaMetrics",
+   "path": "lib/storage",
+   "type": "file"
+  },
+  {
+   "repo": "ClickHouse/ClickHouse",
+   "path": "src/Storages",
+   "type": "dir"
+  },
+  {
+   "repo": "oetiker/rrdtool-1.x",
+   "path": "src",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "database",
+  "storage engine"
+ ],
+ "trees": [
+  "src/postgres",
+  "src/redis"
+ ],
+ "wiki": [
+  "Category:Time series",
+  "Category:Multivariate time series"
+ ],
+ "covers": {
+  "standalone engines": [
+   "ClickHouse/ClickHouse/src/Storages",
+   "VictoriaMetrics/VictoriaMetrics/lib/storage",
+   "Category:Time series"
+  ],
+  "relational extensions": [
+   "src/postgres",
+   "Category:Time series"
+  ],
+  "round-robin and fixed-size stores": [
+   "oetiker/rrdtool-1.x/src",
+   "Category:Time series"
+  ],
+  "wide-column and Hadoop-backed": [
+   "Category:Time series",
+   "src/redis"
+  ],
+  "columnar and analytic": [
+   "ClickHouse/ClickHouse/src/Storages",
+   "Category:Time series"
+  ],
+  "in-house and project designs": [
+   "prometheus/prometheus/tsdb",
+   "Category:Time series"
+  ],
+  "managed cloud services": [
+   "Category:Time series"
+  ]
+ },
+ "context": [
+  "time series",
+  "database"
+ ]
+}

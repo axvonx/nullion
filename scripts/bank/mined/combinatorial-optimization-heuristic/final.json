@@ -1,0 +1,217 @@
+{
+ "combinatorial-optimization-heuristic": [
+  {
+   "name": "greedy algorithm",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "2-opt",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "3-opt",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hill climbing",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "simulated annealing",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "tabu search",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Kernighan–Lin algorithm",
+   "aliases": [
+    "Kernighan-Lin",
+    "Kernighan-Lin algorithm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "greedy randomized adaptive search procedure",
+   "aliases": [
+    "GRASP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "nearest neighbour algorithm",
+   "aliases": [
+    "nearest neighbor algorithm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "multi-fragment algorithm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "variable neighborhood search",
+   "aliases": [
+    "variable neighbourhood search"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "guided local search",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "late acceptance hill climbing",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "cross-entropy method",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "local search",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "random search",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "brain storm optimization algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "social cognitive optimization",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rider optimization algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "minimum population search",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "multi-swarm optimization",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "extremal optimization",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hyper-heuristic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "modified due-date scheduling heuristic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "largest differencing method",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lin-Kernighan heuristic",
+   "aliases": [
+    "Lin-Kernighan"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "consensus based optimization",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Luus-Jaakola",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NSGA-II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NSGA-III",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPEA2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MOEA/D",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PAES",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBEA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMPSO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OMOPSO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MOCell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PESA-II",
+   "aliases": [
+    "pesa2"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "combinatorial-optimization-heuristic": [
+   "optimization",
+   "heuristic"
+  ]
+ }
+}

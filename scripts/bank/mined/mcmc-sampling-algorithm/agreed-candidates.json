@@ -1,0 +1,65 @@
+{
+ "mcmc-sampling-algorithm": [
+  {
+   "name": "Metropolis-Hastings",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Hamiltonian Monte Carlo",
+   "aliases": [
+    "hmc",
+    "HMC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "No-U-Turn Sampler",
+   "aliases": [
+    "nuts",
+    "NUTS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "random-walk Metropolis",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "replica exchange",
+   "aliases": [
+    "replica_exchange_mc",
+    "replica exchange MC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "slice sampling",
+   "aliases": [
+    "slice sampler"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Metropolis-adjusted Langevin algorithm",
+   "aliases": [
+    "MALA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Preconditioned Crank–Nicolson algorithm",
+   "aliases": [
+    "Preconditioned Crank-Nicolson algorithm",
+    "pCN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Demon algorithm",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

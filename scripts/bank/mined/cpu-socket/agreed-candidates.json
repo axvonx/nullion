@@ -1,0 +1,426 @@
+{
+ "cpu-socket": [
+  {
+   "name": "AM4",
+   "aliases": [
+    "Socket AM4"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AM5",
+   "aliases": [
+    "Socket AM5"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LGA 1700",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LGA 1151",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LGA 775",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LGA 1200",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LGA 1150",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LGA 1851",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LGA 1155",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LGA 2011",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LGA 2066",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LGA 3647",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LGA 4677",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LGA 1366",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LGA 771",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LGA 1248",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LGA 1356",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LGA 1567",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LGA 1954",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LGA 4189",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LGA 4710",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LGA 7529",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intel Socket G3",
+   "aliases": [
+    "Socket G3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AMD Socket G3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PAC418",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PAC611",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Socket 1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Socket 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Socket 3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Socket 6",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Socket 7",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Super Socket 7",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Socket 8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Socket 370",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Socket 423",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Socket 478",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Socket 479",
+   "aliases": [
+    "Socket M"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Socket 495",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Socket 603",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Socket 604",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Socket 754",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Socket 939",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Socket 940",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Socket 563",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Socket A",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AM1",
+   "aliases": [
+    "Socket AM1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AM2",
+   "aliases": [
+    "Socket AM2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AM2+",
+   "aliases": [
+    "Socket AM2+"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AM3",
+   "aliases": [
+    "Socket AM3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AM3+",
+   "aliases": [
+    "Socket AM3+"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FM1",
+   "aliases": [
+    "Socket FM1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FM2",
+   "aliases": [
+    "Socket FM2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FM2+",
+   "aliases": [
+    "Socket FM2+"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FT1",
+   "aliases": [
+    "Socket FT1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FT3",
+   "aliases": [
+    "Socket FT3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FP2",
+   "aliases": [
+    "Socket FP2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FP3",
+   "aliases": [
+    "Socket FP3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FS1",
+   "aliases": [
+    "Socket FS1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F",
+   "aliases": [
+    "Socket F"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "F+",
+   "aliases": [
+    "Socket F+"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "G1",
+   "aliases": [
+    "Socket G1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "G2",
+   "aliases": [
+    "Socket G2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "G34",
+   "aliases": [
+    "Socket G34"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C32",
+   "aliases": [
+    "Socket C32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SP3",
+   "aliases": [
+    "Socket SP3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SP5",
+   "aliases": [
+    "Socket SP5"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SP6",
+   "aliases": [
+    "Socket SP6"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TR4",
+   "aliases": [
+    "Socket TR4"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "sTRX4",
+   "aliases": [
+    "Socket sTRX4"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "sTR5",
+   "aliases": [
+    "Socket sTR5"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "sWRX8",
+   "aliases": [
+    "Socket sWRX8"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "P",
+   "aliases": [
+    "Socket P"
+   ],
+   "judge": "race"
+  }
+ ]
+}

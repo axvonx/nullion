@@ -1,0 +1,18 @@
+{
+  "javascript-engine": [
+    {
+      "name": "JScript .NET",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Microsoft's compiled JScript for .NET; a JScript variant that is not clearly its own engine, and the only evidence is a Wikipedia category title (batch-02 line 1323)"
+    },
+    {
+      "name": "Tamarin",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Mozilla's ECMAScript VM project, a historical engine in scope; the batch names only the bare software title (batch-03 line 1331), which is ambiguous, so it goes to the Inbox for a person"
+    }
+  ]
+}

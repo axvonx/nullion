@@ -1,0 +1,68 @@
+{
+ "listings": [
+  {
+   "repo": "google/fuzzbench",
+   "path": "fuzzers",
+   "type": "dir"
+  }
+ ],
+ "repology": [
+  {
+   "repo": "gentoo_ovl_pentoo",
+   "category": "app-fuzz"
+  }
+ ],
+ "heads": [
+  "fuzzer"
+ ],
+ "trees": [
+  "kernel",
+  "src/llvm",
+  "src/rust",
+  "src/linux",
+  "src/freebsd",
+  "src/cpython",
+  "src/openjdk"
+ ],
+ "covers": {
+  "coverage-guided": [
+   "google/fuzzbench/fuzzers",
+   "src/llvm",
+   "src/rust",
+   "gentoo_ovl_pentoo app-fuzz"
+  ],
+  "mutation-based": [
+   "google/fuzzbench/fuzzers",
+   "gentoo_ovl_pentoo app-fuzz"
+  ],
+  "grammar and generation": [
+   "gentoo_ovl_pentoo app-fuzz",
+   "src/llvm"
+  ],
+  "protocol and network": [
+   "gentoo_ovl_pentoo app-fuzz",
+   "src/freebsd"
+  ],
+  "kernel and system call": [
+   "src/linux",
+   "src/freebsd",
+   "gentoo_ovl_pentoo app-fuzz"
+  ],
+  "web and HTTP": [
+   "gentoo_ovl_pentoo app-fuzz"
+  ],
+  "language runtime": [
+   "src/openjdk",
+   "src/rust",
+   "src/cpython",
+   "gentoo_ovl_pentoo app-fuzz"
+  ],
+  "embedded and firmware": [
+   "gentoo_ovl_pentoo app-fuzz",
+   "src/linux"
+  ]
+ },
+ "context": [
+  "fuzz"
+ ]
+}

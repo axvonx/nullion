@@ -1,0 +1,85 @@
+{
+ "logging-library": [
+  {
+   "name": "log4cpp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "log4cpp (repology epel_7 Development/Libraries)",
+   "why": "C++ port of log4j"
+  },
+  {
+   "name": "Log::Log4perl",
+   "aliases": [
+    "Log4perl"
+   ],
+   "judge": "leak",
+   "evidence": "perl-Log-Log4perl",
+   "why": "Perl's log4j port"
+  },
+  {
+   "name": "Log::Any",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "perl-Log-Any",
+   "why": "Perl logging facade over adapters"
+  },
+  {
+   "name": "Log::Dispatch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "perl-Log-Dispatch",
+   "why": "Perl multi-output logging library"
+  },
+  {
+   "name": "Log::LogLite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "perl-Log-LogLite",
+   "why": "small Perl logging module"
+  },
+  {
+   "name": "Monolog",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "php-Monolog",
+   "why": "PHP's standard logging library"
+  },
+  {
+   "name": "PEAR Log",
+   "aliases": [
+    "PEAR::Log"
+   ],
+   "judge": "heisenbug",
+   "evidence": "php-pear-Log",
+   "why": "PEAR PHP logging package"
+  },
+  {
+   "name": "Horde_Log",
+   "aliases": [
+    "Horde Log"
+   ],
+   "judge": "race",
+   "evidence": "php-horde-Horde-Log",
+   "why": "Horde framework PHP logging library"
+  },
+  {
+   "name": "console_bridge",
+   "aliases": [
+    "console bridge"
+   ],
+   "judge": "heisenbug",
+   "evidence": "console-bridge",
+   "why": "ROS console logging library"
+  }
+ ],
+ "womm_candidates": [
+  "log4cpp",
+  "PEAR Log",
+  "Log::Any"
+ ],
+ "bitflip_candidates": [
+  "Log::LogLite",
+  "console_bridge",
+  "Horde_Log"
+ ]
+}

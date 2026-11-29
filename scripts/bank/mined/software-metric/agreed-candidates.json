@@ -1,0 +1,118 @@
+{
+ "software-metric": [
+  {
+   "name": "lines of code",
+   "aliases": [
+    "LOC",
+    "SLOC",
+    "source lines of code",
+    "Source lines of code",
+    "loc"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "cyclomatic complexity",
+   "aliases": [
+    "McCabe complexity",
+    "cyclomatic"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "code coverage",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Maintainability Index",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ABC software metric",
+   "aliases": [
+    "ABC metric",
+    "abc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "weighted methods per class",
+   "aliases": [
+    "WMC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "number of arguments",
+   "aliases": [
+    "NARGS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COSMIC functional size measurement",
+   "aliases": [
+    "COSMIC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "use case points",
+   "aliases": [
+    "UCP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Weighted Micro Function Points",
+   "aliases": [
+    "WMFP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MK II FPA",
+   "aliases": [
+    "Mark II function point analysis"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SNAP points",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "efferent coupling",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "domain-to-range ratio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DSQI",
+   "aliases": [
+    "design structure quality index"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Weissman score",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LCSAJ",
+   "aliases": [
+    "linear code sequence and jump",
+    "Linear code sequence and jump"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

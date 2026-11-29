@@ -1,0 +1,106 @@
+[
+ {
+  "name": "conservative timestamp ordering",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Bartok-STM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Wound-wait",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Cicada",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "multiple granularity locking",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Bayer-Schkolnick B-tree locking",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Silberschatz-Kedem tree locking",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TicToc",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Conservative two-phase locking",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ARIES/KVL",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "QueCC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Serial Safety Net",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "snapshot isolation",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "timestamp ordering",
+  "aliases": [
+   "timestamp-based concurrency control"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "BOHM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "multiversion concurrency control",
+  "aliases": [
+   "MVCC"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "transactional boosting",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LogTM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "key-range locking",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Write snapshot isolation",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

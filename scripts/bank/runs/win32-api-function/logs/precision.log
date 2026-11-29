@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py win32-api-function sample  [0s, exit 0]
+win32-api-function: sampled 20 of 115 unconfirmed answers -> scripts/bank/mined/win32-api-function/sample.json
+
+--- haiku call, 22s, exit 0, prompt 6729 chars, stdout 3659 chars
+Device routine is documented in the WDK, but it is a callback a driver implements for the PnP manager, not a function a caller invokes. It is not exported by any system DLL, so it sits outside the scope's 'exported function' membership. Owner call if they count documented callbacks."},"GetLastError": {"member": true, "tier_ok": true, "why": "Documented kernel32 function. Off-by-one fits; nearly every Windows programmer names it first."},"ExAllocatePool2": {"member": true, "tier_ok": false, "why": "Documented WDK pool allocator that driver developers use routinely. Heisenbug is too deep. Memory leak fits better, since pool leaks are its common failure."},"ZwQueryValueKey": {"member": true, "tier_ok": true, "why": "Documented WDK Zw* registry routine. Memory leak matches the sample's other Zw registry calls."},"ZwClose": {"member": true, "tier_ok": false, "why": "Documented WDK Zw* routine, named in the scope's examples. It is a basic handle-close call, so Heisenbug is too deep. Race condition or Memory leak fits better."},"ZwCreateKey": {"member": true, "tier_ok": true, "why": "Documented WDK Zw* registry routine. Memory leak is plausible and matches ZwOpenKey and ZwQueryValueKey."},"WSAIoctl": {"member": true, "tier_ok": true, "why": "Documented Winsock function. Its SIO_* control codes are niche, so Heisenbug is plausible."},"IoAttachDevice": {"member": true, "tier_ok": true, "why": "Documented WDK I/O manager routine. Specialist driver knowledge, so Race condition fits."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py win32-api-function score  [0s, exit 0]
+win32-api-function: precision 95% (19/20), tier ok 16/20
+

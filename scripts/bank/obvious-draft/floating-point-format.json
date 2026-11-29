@@ -1,0 +1,55 @@
+[
+ {
+  "name": "binary32",
+  "aliases": [
+   "single",
+   "single precision",
+   "IEEE 754 single",
+   "IEEE single",
+   "fp32"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "binary64",
+  "aliases": [
+   "double",
+   "double precision",
+   "IEEE 754 double",
+   "IEEE double",
+   "fp64"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "binary16",
+  "aliases": [
+   "half",
+   "half precision",
+   "IEEE half",
+   "IEEE 754 half",
+   "fp16"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "decimal128",
+  "aliases": [
+   "decimal 128",
+   "IEEE decimal128",
+   "IEEE 754 decimal128",
+   "dec128"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "bfloat16",
+  "aliases": [
+   "bf16",
+   "brain float",
+   "brain floating point",
+   "brain float16"
+  ],
+  "tier": "npe"
+ }
+]

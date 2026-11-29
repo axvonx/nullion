@@ -1,0 +1,34 @@
+--- haiku call, 13s, exit 0, prompt 5113 chars, stdout 1150 chars
+[21:06:15] ```json
+[
+  {"name": "Shor's algorithm", "aliases": ["Shor", "Shors algorithm", "Shor algorithm"], "tier": "off-by-one"},
+  {"name": "Grover's algorithm", "aliases": ["Grover", "Grovers algorithm", "Grover algorithm"], "tier": "off-by-one"},
+  {"name": "quantum Fourier transform", "aliases": ["QFT", "Quantum Fourier Transform"], "tier": "off-by-one"},
+  {"name": "quantum phase estimation", "aliases": ["QPE", "Quantum Phase Estimation"], "tier": "npe"},
+  {"name": "HHL", "aliases": ["HHL algorithm", "Harrow-Hassidim-Lloyd"], "tier": "npe"},
+  {"name": "Simon's algorithm", "aliases": ["Simons algorithm", "Simon algorithm"], "tier": "npe"},
+  {"name": "variational quantum eigensolver", "aliases": ["VQE"], "tier": "npe"},
+  {"name": "quantum approximate optimization algorithm", "aliases": ["QAOA"], "tier": "npe"},
+  {"name": "Deutsch-Jozsa algorithm", "aliases": ["Deutsch Jozsa", "Deutsch-Jozsa"], "tier": "npe"},
+  {"name": "Bernstein-Vazirani algorithm", "aliases": ["Bernstein Vazirani", "Bernstein-Vazirani"], "tier": "npe"},
+  {"name": "Deutsch's algorithm", "aliases": ["Deutsch algorithm", "Deutsch"], "tier": "npe"}
+]
+```
+
+
+!!! attempt 1 rejected: ValueError: expected a JSON list of 5 to 7 answer groups
+--- haiku call, 10s, exit 0, prompt 5260 chars, stdout 774 chars
+[21:06:26] [
+  {"name": "Shor's algorithm", "aliases": ["Shor", "Shor's", "Shor algorithm"], "tier": "off-by-one"},
+  {"name": "Grover's algorithm", "aliases": ["Grover", "Grover's", "Grover algorithm"], "tier": "off-by-one"},
+  {"name": "Quantum Fourier transform", "aliases": ["QFT", "quantum fourier transform"], "tier": "off-by-one"},
+  {"name": "Quantum phase estimation", "aliases": ["QPE", "phase estimation"], "tier": "npe"},
+  {"name": "Simon's algorithm", "aliases": ["Simon", "Simon's", "Simon algorithm"], "tier": "npe"},
+  {"name": "Variational quantum eigensolver", "aliases": ["VQE", "variational eigensolver"], "tier": "npe"},
+  {"name": "Quantum approximate optimization algorithm", "aliases": ["QAOA", "quantum approximate optimization"], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py quantum-algorithm  [0s, exit 0]
+quantum-algorithm: 10 aliases, 1 new answers, 1 promoted from the Inbox
+

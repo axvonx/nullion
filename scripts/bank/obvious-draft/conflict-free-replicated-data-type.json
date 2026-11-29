@@ -1,0 +1,87 @@
+[
+ {
+  "name": "G-Counter",
+  "aliases": [
+   "grow-only counter",
+   "g counter",
+   "GCounter design"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PN-Counter",
+  "aliases": [
+   "positive-negative counter",
+   "pn counter"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "counter",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "OR-Set",
+  "aliases": [
+   "observed-remove set",
+   "observed remove set"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "set",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "G-Set",
+  "aliases": [
+   "grow-only set",
+   "g set"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "2P-Set",
+  "aliases": [
+   "two-phase set",
+   "two phase set",
+   "2-phase set"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LWW-Element-Set",
+  "aliases": [
+   "lww element set",
+   "last-writer-wins element set"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LWW-Register",
+  "aliases": [
+   "last-writer-wins register",
+   "last writer wins register",
+   "lww register"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MV-Register",
+  "aliases": [
+   "multi-value register",
+   "multi value register",
+   "multivalue register"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RGA",
+  "aliases": [
+   "replicated growable array"
+  ],
+  "tier": "npe"
+ }
+]

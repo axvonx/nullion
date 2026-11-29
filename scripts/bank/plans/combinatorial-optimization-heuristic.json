@@ -1,0 +1,53 @@
+{
+ "listings": [
+  {
+   "repo": "jMetal/jMetal",
+   "path": "jmetal-algorithm/src/main/java/org/uma/jmetal/algorithm/multiobjective",
+   "type": "dir"
+  }
+ ],
+ "wiki": [
+  "Category:Combinatorial optimization",
+  "Category:Heuristics",
+  "Category:Heuristic algorithms",
+  "Category:Combinatorial algorithms"
+ ],
+ "covers": {
+  "construction heuristics": [
+   "Category:Heuristics",
+   "Category:Combinatorial optimization"
+  ],
+  "local search": [
+   "Category:Heuristics",
+   "Category:Combinatorial optimization"
+  ],
+  "Lin-Kernighan family": [
+   "Category:Combinatorial optimization",
+   "Category:Heuristics"
+  ],
+  "simulated annealing family": [
+   "Category:Heuristics",
+   "Category:Heuristic algorithms"
+  ],
+  "tabu search": [
+   "Category:Heuristics",
+   "Category:Combinatorial optimization"
+  ],
+  "evolutionary": [
+   "jMetal/jMetal/jmetal-algorithm/src/main/java/org/uma/jmetal/algorithm/multiobjective",
+   "Category:Heuristic algorithms"
+  ],
+  "swarm and colony": [
+   "Category:Heuristic algorithms",
+   "Category:Heuristics"
+  ],
+  "multistart and perturbation": [
+   "Category:Heuristic algorithms",
+   "Category:Combinatorial algorithms"
+  ]
+ },
+ "context": [
+  "optimization",
+  "heuristic"
+ ]
+}

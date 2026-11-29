@@ -1,0 +1,106 @@
+{
+ "parser-generator": [
+  {
+   "name": "ANTLR",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bison",
+   "aliases": [
+    "GNU Bison"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "yacc",
+   "aliases": [
+    "Berkeley Yacc"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Coco/R",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lemon",
+   "aliases": [
+    "Lemon parser generator"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "JavaCC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GOLD Parser",
+   "aliases": [
+    "GOLD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "JetPAG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "META II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OMeta",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PLY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SableCC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SDF",
+   "aliases": [
+    "Syntax Definition Formalism"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TMG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TREE-META",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tree-sitter",
+   "aliases": [
+    "Tree-sitter (parser generator)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Xtext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Compiler Description Language",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

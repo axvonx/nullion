@@ -1,0 +1,245 @@
+{
+ "software-metric": [
+  {
+   "name": "lines of code",
+   "aliases": [
+    "LOC",
+    "SLOC",
+    "source lines of code"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: \"Source lines of code\"; files: \"loc\"",
+   "why": "the basic size metric, named by every tool"
+  },
+  {
+   "name": "cyclomatic complexity",
+   "aliases": [
+    "McCabe complexity"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: \"Cyclomatic complexity\"; files: \"cyclomatic\"",
+   "why": "McCabe's path-count metric, standard in every linter"
+  },
+  {
+   "name": "code coverage",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: \"Code coverage\"",
+   "why": "the testing measure nearly everyone names first"
+  },
+  {
+   "name": "LCOM",
+   "aliases": [
+    "lack of cohesion of methods"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Chidamber-Kemerer cohesion metric, known to OO and design people"
+  },
+  {
+   "name": "Halstead volume",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "files: \"halstead\"; Wikipedia: \"Halstead complexity measures\"",
+   "why": "Halstead's size measure, a classic named metric"
+  },
+  {
+   "name": "Henry-Kafura information flow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "information-flow complexity from 1981, deep literature only"
+  },
+  {
+   "name": "Martin's instability",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Martin's I, a package-dependency measure"
+  },
+  {
+   "name": "Maintainability Index",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "files: \"mi\"",
+   "why": "composite maintainability score many tools report"
+  },
+  {
+   "name": "ABC software metric",
+   "aliases": [
+    "ABC metric",
+    "abc"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia: \"ABC Software Metric\"; files: \"abc\"",
+   "why": "assignments, branches, conditions count, known to specialists"
+  },
+  {
+   "name": "cognitive complexity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "files: \"cognitive\"",
+   "why": "readability-focused complexity measure, specialist knowledge"
+  },
+  {
+   "name": "weighted methods per class",
+   "aliases": [
+    "WMC"
+   ],
+   "judge": "leak",
+   "evidence": "files: \"wmc\"",
+   "why": "Chidamber-Kemerer class metric, known to design people"
+  },
+  {
+   "name": "number of methods",
+   "aliases": [
+    "NOM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "files: \"nom\"",
+   "why": "rust-code-analysis per-class method count"
+  },
+  {
+   "name": "number of public methods",
+   "aliases": [
+    "NPM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "files: \"npm\"",
+   "why": "rust-code-analysis public-interface count"
+  },
+  {
+   "name": "number of public attributes",
+   "aliases": [
+    "NPA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "files: \"npa\"",
+   "why": "rust-code-analysis public-field count"
+  },
+  {
+   "name": "number of arguments",
+   "aliases": [
+    "NARGS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "files: \"nargs\"",
+   "why": "rust-code-analysis function-arity count"
+  },
+  {
+   "name": "function points",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: \"Function point\"",
+   "why": "Albrecht's functional size measure, widely taught"
+  },
+  {
+   "name": "COSMIC functional size measurement",
+   "aliases": [
+    "COSMIC"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia: \"COSMIC functional size measurement\"",
+   "why": "ISO functional sizing standard, known to measurement specialists"
+  },
+  {
+   "name": "use case points",
+   "aliases": [
+    "UCP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"Use case points\"",
+   "why": "estimation measure from use-case models"
+  },
+  {
+   "name": "Weighted Micro Function Points",
+   "aliases": [
+    "WMFP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"Weighted Micro Function Points\"",
+   "why": "micro-function-point sizing variant"
+  },
+  {
+   "name": "Simple Function Point",
+   "aliases": [
+    "SiFP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"The Simple Function Point method\"",
+   "why": "lightweight function point variant"
+  },
+  {
+   "name": "MK II FPA",
+   "aliases": [
+    "Mark II function point analysis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"MK II FPA\"",
+   "why": "Symons' Mark II function point variant"
+  },
+  {
+   "name": "SNAP points",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"SNAP Points\"",
+   "why": "IFPUG non-functional sizing measure"
+  },
+  {
+   "name": "efferent coupling",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: \"Efferent coupling\"",
+   "why": "outgoing dependency count, known to specialists"
+  },
+  {
+   "name": "essential complexity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"Essential complexity\"",
+   "why": "McCabe's unstructured-code measure"
+  },
+  {
+   "name": "domain-to-range ratio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"Domain-to-range ratio\"",
+   "why": "function-complexity ratio from Fenton's family"
+  },
+  {
+   "name": "DSQI",
+   "aliases": [
+    "design structure quality index"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"DSQI\"",
+   "why": "design quality index from Berns' work"
+  },
+  {
+   "name": "Weissman score",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"Weissman score\"",
+   "why": "modularity measure, deep literature only"
+  },
+  {
+   "name": "LCSAJ",
+   "aliases": [
+    "linear code sequence and jump"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: \"Linear code sequence and jump\"",
+   "why": "path-coverage measure from testing literature"
+  }
+ ],
+ "womm_candidates": [
+  "Halstead volume",
+  "Henry-Kafura information flow",
+  "Maintainability Index"
+ ],
+ "bitflip_candidates": [
+  "LCSAJ",
+  "Weissman score",
+  "DSQI"
+ ]
+}

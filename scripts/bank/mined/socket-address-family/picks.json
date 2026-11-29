@@ -1,0 +1,15 @@
+{
+ "womm_candidates": [
+  "AF_NETLINK",
+  "AF_PACKET",
+  "AF_ALG",
+  "AF_XDP",
+  "AF_TIPC"
+ ],
+ "bitflip_candidates": [
+  "AF_IUCV",
+  "AF_QIPCRTR",
+  "AF_RXRPC",
+  "AF_AX25"
+ ]
+}

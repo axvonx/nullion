@@ -1,0 +1,301 @@
+{
+ "linux-capability": [
+  {
+   "name": "CAP_AUDIT_CONTROL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capability.h registry line: CAP_AUDIT_CONTROL",
+   "why": "kernel audit control privilege"
+  },
+  {
+   "name": "CAP_AUDIT_READ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capability.h registry line: CAP_AUDIT_READ",
+   "why": "kernel audit read privilege"
+  },
+  {
+   "name": "CAP_AUDIT_WRITE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "capability.h registry line: CAP_AUDIT_WRITE",
+   "why": "writes audit records to kernel log"
+  },
+  {
+   "name": "CAP_BLOCK_SUSPEND",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capability.h registry line: CAP_BLOCK_SUSPEND",
+   "why": "blocks system suspend via epoll"
+  },
+  {
+   "name": "CAP_BPF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "capability.h registry line: CAP_BPF",
+   "why": "eBPF program and map privilege"
+  },
+  {
+   "name": "CAP_CHECKPOINT_RESTORE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "capability.h registry line: CAP_CHECKPOINT_RESTORE",
+   "why": "checkpoint/restore privileged operations"
+  },
+  {
+   "name": "CAP_CHOWN",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "capability.h registry line: CAP_CHOWN",
+   "why": "change file ownership freely"
+  },
+  {
+   "name": "CAP_DAC_OVERRIDE",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "capability.h registry line: CAP_DAC_OVERRIDE",
+   "why": "bypass file permission checks"
+  },
+  {
+   "name": "CAP_DAC_READ_SEARCH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "capability.h registry line: CAP_DAC_READ_SEARCH",
+   "why": "bypass read and directory search checks"
+  },
+  {
+   "name": "CAP_FOWNER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "capability.h registry line: CAP_FOWNER",
+   "why": "bypass owner-only file operation checks"
+  },
+  {
+   "name": "CAP_FSETID",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capability.h registry line: CAP_FSETID",
+   "why": "keep setuid bits on modified files"
+  },
+  {
+   "name": "CAP_IPC_LOCK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capability.h registry line: CAP_IPC_LOCK",
+   "why": "lock memory beyond limits"
+  },
+  {
+   "name": "CAP_IPC_OWNER",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capability.h registry line: CAP_IPC_OWNER",
+   "why": "bypass System V IPC ownership checks"
+  },
+  {
+   "name": "CAP_KILL",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "capability.h registry line: CAP_KILL",
+   "why": "send signals to any process"
+  },
+  {
+   "name": "CAP_LEASE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capability.h registry line: CAP_LEASE",
+   "why": "take file leases on any file"
+  },
+  {
+   "name": "CAP_LINUX_IMMUTABLE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "capability.h registry line: CAP_LINUX_IMMUTABLE",
+   "why": "set immutable and append-only file flags"
+  },
+  {
+   "name": "CAP_MAC_ADMIN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capability.h registry line: CAP_MAC_ADMIN",
+   "why": "change mandatory access control policy"
+  },
+  {
+   "name": "CAP_MAC_OVERRIDE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "capability.h registry line: CAP_MAC_OVERRIDE",
+   "why": "override mandatory access control"
+  },
+  {
+   "name": "CAP_MKNOD",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "capability.h registry line: CAP_MKNOD",
+   "why": "create device special files"
+  },
+  {
+   "name": "CAP_NET_ADMIN",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "capability.h registry line: CAP_NET_ADMIN",
+   "why": "configure network interfaces and routing"
+  },
+  {
+   "name": "CAP_NET_BIND_SERVICE",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "capability.h registry line: CAP_NET_BIND_SERVICE",
+   "why": "bind sockets to privileged ports"
+  },
+  {
+   "name": "CAP_NET_BROADCAST",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "capability.h registry line: CAP_NET_BROADCAST",
+   "why": "make broadcast and multicast sockets"
+  },
+  {
+   "name": "CAP_NET_RAW",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "capability.h registry line: CAP_NET_RAW",
+   "why": "use raw and packet sockets"
+  },
+  {
+   "name": "CAP_PERFMON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "capability.h registry line: CAP_PERFMON",
+   "why": "perf and performance monitoring access"
+  },
+  {
+   "name": "CAP_SETFCAP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "capability.h registry line: CAP_SETFCAP",
+   "why": "set file capabilities on binaries"
+  },
+  {
+   "name": "CAP_SETGID",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "capability.h registry line: CAP_SETGID",
+   "why": "change process group IDs freely"
+  },
+  {
+   "name": "CAP_SETPCAP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "capability.h registry line: CAP_SETPCAP",
+   "why": "modify other processes' capability sets"
+  },
+  {
+   "name": "CAP_SETUID",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "capability.h registry line: CAP_SETUID",
+   "why": "change process user IDs freely"
+  },
+  {
+   "name": "CAP_SYSLOG",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "capability.h registry line: CAP_SYSLOG",
+   "why": "read kernel log and dmesg output"
+  },
+  {
+   "name": "CAP_SYS_ADMIN",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "capability.h registry line: CAP_SYS_ADMIN",
+   "why": "broad catch-all system administration"
+  },
+  {
+   "name": "CAP_SYS_BOOT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "capability.h registry line: CAP_SYS_BOOT",
+   "why": "reboot or load a new kernel"
+  },
+  {
+   "name": "CAP_SYS_CHROOT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "capability.h registry line: CAP_SYS_CHROOT",
+   "why": "call chroot to change root"
+  },
+  {
+   "name": "CAP_SYS_MODULE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "capability.h registry line: CAP_SYS_MODULE",
+   "why": "load and unload kernel modules"
+  },
+  {
+   "name": "CAP_SYS_NICE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "capability.h registry line: CAP_SYS_NICE",
+   "why": "raise scheduling priority and affinity"
+  },
+  {
+   "name": "CAP_SYS_PACCT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capability.h registry line: CAP_SYS_PACCT",
+   "why": "configure process accounting"
+  },
+  {
+   "name": "CAP_SYS_PTRACE",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "capability.h registry line: CAP_SYS_PTRACE",
+   "why": "trace and inspect arbitrary processes"
+  },
+  {
+   "name": "CAP_SYS_RAWIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "capability.h registry line: CAP_SYS_RAWIO",
+   "why": "raw port and device I/O access"
+  },
+  {
+   "name": "CAP_SYS_RESOURCE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "capability.h registry line: CAP_SYS_RESOURCE",
+   "why": "override resource limits"
+  },
+  {
+   "name": "CAP_SYS_TIME",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "capability.h registry line: CAP_SYS_TIME",
+   "why": "set the system clock"
+  },
+  {
+   "name": "CAP_SYS_TTY_CONFIG",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "capability.h registry line: CAP_SYS_TTY_CONFIG",
+   "why": "configure tty devices and vhangup"
+  },
+  {
+   "name": "CAP_WAKE_ALARM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "capability.h registry line: CAP_WAKE_ALARM",
+   "why": "set timers that wake the system"
+  }
+ ],
+ "womm_candidates": [
+  "CAP_BPF",
+  "CAP_PERFMON",
+  "CAP_CHECKPOINT_RESTORE"
+ ],
+ "bitflip_candidates": [
+  "CAP_LINUX_IMMUTABLE",
+  "CAP_SYS_TTY_CONFIG",
+  "CAP_SYS_PACCT"
+ ]
+}

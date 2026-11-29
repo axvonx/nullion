@@ -1,0 +1,242 @@
+{
+ "supercomputer-pre-2000": [
+  {
+   "name": "Cray-1",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cray X-MP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cray Y-MP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cray-2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cray-3",
+   "aliases": [
+    "Cray-3/SSS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cray C90",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cray J90",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cray T90",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cray SV1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cray T3D",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cray T3E",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tera MTA",
+   "aliases": [
+    "Cray MTA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CDC 6600",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CDC 7600",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CDC STAR-100",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ETA-10",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ILLIAC IV",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Connection Machine",
+   "aliases": [
+    "CM-2",
+    "CM-5",
+    "Connection Machine CM-2"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Goodyear MPP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intel Paragon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Intel iPSC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nCUBE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "J-Machine",
+   "aliases": [
+    "J–Machine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Burroughs Scientific Processor",
+   "aliases": [
+    "Burroughs BSP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BBN Butterfly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BESM-6",
+   "aliases": [
+    "BESM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ICL Distributed Array Processor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Finite Element Machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NYU Ultracomputer",
+   "aliases": [
+    "Ultracomputer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Numerical Wind Tunnel",
+   "aliases": [
+    "Fujitsu Numerical Wind Tunnel"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Fujitsu VP",
+   "aliases": [
+    "Fujitsu VP2000",
+    "Fujitsu VP-200"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HITAC S-810",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HITAC S-820",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PARAM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Anupam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APE100",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QCDPAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SUPRENUM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parallel Element Processing Ensemble",
+   "aliases": [
+    "PEPE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Teramac",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNIVAC LARC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Evans & Sutherland ES-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PS-2000",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

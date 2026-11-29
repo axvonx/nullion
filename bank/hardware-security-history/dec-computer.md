@@ -2,11 +2,70 @@
 id: dec-computer · domain: hardware-security-history · status: draft
 > a computer model made by Digital Equipment Corporation (DEC).
 
-## Inbox
-- PDP-11 (suggested: off-by-one)
-- VAX (suggested: off-by-one)
-- PDP-8 (suggested: off-by-one)
-- PDP-1 (suggested: heisenbug)
-- PDP-12 (suggested: heisenbug)
-- Rainbow 100 (suggested: heisenbug)
-- Professional 350 (suggested: heisenbug)
+## Off-by-one
+- PDP-11 | Digital PDP-11 (auto)
+- VAX | vax11 | VAX-11/780 | Digital VAX (auto)
+
+## Works on my machine
+- PDP-1 | Digital PDP-1
+- PDP-7
+- PDP-10 | DECsystem-10
+
+## Null pointer exception
+- DECstation | DECstation 3100 | DECstation 5000 (auto)
+- AlphaServer | DEC AlphaServer | Digital AlphaServer (auto)
+- PDP-11/70 (auto)
+- PDP-11/20 (auto)
+- PDP-8 | Digital PDP-8 (auto)
+- MicroVAX II | uvax2 (auto)
+- MicroVAX (auto)
+- PDP-8/E (auto)
+- PDP-8/I (auto)
+- VAX-11/750 (auto)
+- VAX 4000 (auto)
+- VAXstation (auto)
+- DECSYSTEM-20 (auto)
+- PDP-11/34 (auto)
+- PDP-11/40 (auto)
+- PDP-8/A (auto)
+- VAX 8800 (auto)
+- VAX 8200 (auto)
+
+## Heisenbug
+- MicroVAX 3100 | uvax3100 (auto)
+- PDP-4 (auto)
+- Professional 300 (auto)
+- Rainbow 100 (auto)
+- PDP-5 (auto)
+- DECmate | decmate2 (auto)
+- PDP-12 (auto)
+- Professional 350 | PRO-350 (auto)
+- DEC 3000 AXP | DEC 3000 (auto)
+- PDP-9 (auto)
+- VAX 9000 (auto)
+- PDP-8/L (auto)
+- AlphaServer 8400 (auto)
+- AlphaStation (auto)
+- LSI-11 (auto)
+- Multia (auto)
+- PDP-15 (auto)
+- PDP-6 (auto)
+- PDP-11/03 (auto)
+- VAX 8600 (auto)
+- PDP-11/45 (auto)
+- PDP-11/60 (auto)
+- PDP-11/23 (auto)
+- PDP-11/83 (auto)
+- PDP-8/S (auto)
+- VAX-11/730 (auto)
+- VAX 8650 (auto)
+- VAXstation 4000 (auto)
+- DECstation 5000/200 (auto)
+- DECstation 2100 (auto)
+- DEC 4000 AXP (auto)
+- DEC 7000 AXP (auto)
+- AlphaStation 600 (auto)
+- DEC 2000 AXP (auto)
+
+## Bit Flip
+- Jensen

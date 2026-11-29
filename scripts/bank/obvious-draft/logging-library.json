@@ -1,0 +1,86 @@
+[
+ {
+  "name": "log4j",
+  "aliases": [
+   "Log4j 2",
+   "log4j2",
+   "Apache Log4j",
+   "Apache log4j"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Python logging module",
+  "aliases": [
+   "logging module",
+   "python logging",
+   "logging"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Serilog",
+  "aliases": [
+   "serilog",
+   "Serilog for .NET"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "winston",
+  "aliases": [
+   "Winston logger",
+   "winston.js"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "logrus",
+  "aliases": [
+   "sirupsen/logrus",
+   "Logrus logger"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Logback",
+  "aliases": [
+   "logback",
+   "Logback Classic"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SLF4J",
+  "aliases": [
+   "slf4j",
+   "Simple Logging Facade for Java"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NLog",
+  "aliases": [
+   "nlog",
+   "NLog for .NET"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "zap",
+  "aliases": [
+   "uber zap",
+   "uber-go/zap",
+   "zap logger"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "spdlog",
+  "aliases": [
+   "spd log",
+   "spdlog C++"
+  ],
+  "tier": "npe"
+ }
+]

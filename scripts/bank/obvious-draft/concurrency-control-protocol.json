@@ -1,0 +1,46 @@
+[
+ {
+  "name": "two-phase locking",
+  "aliases": [
+   "2PL",
+   "two phase locking"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "multiversion concurrency control",
+  "aliases": [
+   "MVCC",
+   "multi-version concurrency control"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "optimistic concurrency control",
+  "aliases": [
+   "OCC",
+   "optimistic concurrency"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "snapshot isolation",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "strict two-phase locking",
+  "aliases": [
+   "strict 2PL",
+   "S2PL"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "serializable snapshot isolation",
+  "aliases": [
+   "SSI"
+  ],
+  "tier": "npe"
+ }
+]

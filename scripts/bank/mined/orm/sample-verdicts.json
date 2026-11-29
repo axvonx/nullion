@@ -1,0 +1,102 @@
+{
+ "Bookshelf.js": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named JavaScript ORM built on Knex; specialist-level familiarity fits Race condition."
+ },
+ "Tortoise ORM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named async Python ORM; specialist tier fits."
+ },
+ "Castle ActiveRecord": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Binds the generic Active Record pattern inside the Castle library, so it is an alias of Active Record, not its own entry."
+ },
+ "Odoo ORM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named ORM of the Odoo framework, parallel to Django ORM in the scope; specialist tier fits."
+ },
+ "Yii ActiveRecord": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Binds the generic Active Record pattern inside the Yii framework, so it is an alias of Active Record, not its own entry."
+ },
+ "XORM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Go ORM; the scope lists it as Heisenbug."
+ },
+ "Entity Framework": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Major named .NET ORM; Off-by-one is right. EF Core alias is a product-line name, acceptable."
+ },
+ "Lucid": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named ORM of the AdonisJS framework; deep-cut tier fits."
+ },
+ "Beego ORM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named ORM of the Beego framework, parallel to Django ORM; Race condition fits."
+ },
+ "GreenDAO": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Android SQLite ORM; specialist tier fits."
+ },
+ "TopLink": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Oracle ORM (lineage of EclipseLink); systems/enterprise knowledge fits Memory leak."
+ },
+ "Ent": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Go entity framework/ORM; Heisenbug fits."
+ },
+ "NHibernate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Well-known named .NET port of Hibernate; Null pointer exception fits."
+ },
+ "ObjectBox": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named mobile/embedded object store; Heisenbug fits the scope."
+ },
+ "Django ORM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named ORM of Django; Null pointer exception fits."
+ },
+ "Doctrine": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named PHP ORM, a mainstream name PHP developers know. The scope places it at Null pointer exception, not Heisenbug."
+ },
+ "Eloquent": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Laravel ORM; Null pointer exception fits."
+ },
+ "Storm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Python ORM from Canonical; Heisenbug fits."
+ },
+ "DataNucleus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named JVM ORM; Memory leak matches the scope. The datanucleus-core alias is a package name and should be dropped."
+ },
+ "Morphia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Java ODM for MongoDB; Race condition matches the scope."
+ }
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "name": "bed",
+  "a": {
+   "name": "bed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-fuzz/bed (Repology gentoo_ovl_pentoo)",
+   "why": "small dumb fuzzer packaged under app-fuzz"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pythia",
+  "a": null,
+  "b": {
+   "name": "Pythia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pythia_bb (fuzzbench fuzzer dir)",
+   "why": "research fuzzer, basic-block guidance"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "smtp-fuzz",
+  "a": null,
+  "b": {
+   "name": "smtp-fuzz",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "app-fuzz/smtp-fuzz (repology)",
+   "why": "SMTP protocol fuzzer package"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "snmp-fuzzer",
+  "a": null,
+  "b": {
+   "name": "snmp-fuzzer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "app-fuzz/snmp-fuzzer (repology)",
+   "why": "SNMP protocol fuzzer package"
+  },
+  "batch": "batch-00.txt"
+ }
+]

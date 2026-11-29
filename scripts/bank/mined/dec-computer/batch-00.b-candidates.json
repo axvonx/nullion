@@ -1,0 +1,89 @@
+{
+ "dec-computer": [
+  {
+   "name": "PDP-1",
+   "aliases": [
+    "pdp1"
+   ],
+   "judge": "npe",
+   "evidence": "mame/src/mame/dec file name: pdp1",
+   "why": "first DEC machine; Spacewar host"
+  },
+  {
+   "name": "PDP-7",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:DEC article title: PDP-7",
+   "why": "18-bit; early UNIX host"
+  },
+  {
+   "name": "PDP-11",
+   "aliases": [
+    "pdp11"
+   ],
+   "judge": "off-by-one",
+   "evidence": "mame/src/mame/dec file name: pdp11",
+   "why": "iconic 16-bit minicomputer family"
+  },
+  {
+   "name": "VAX",
+   "aliases": [
+    "vax11"
+   ],
+   "judge": "off-by-one",
+   "evidence": "mame/src/mame/dec file name: vax11",
+   "why": "32-bit DEC family; VAX-11 line"
+  },
+  {
+   "name": "Rainbow 100",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mame/src/mame/dec file name: rainbow",
+   "why": "dual-processor DEC PC"
+  },
+  {
+   "name": "DECmate",
+   "aliases": [
+    "decmate2"
+   ],
+   "judge": "leak",
+   "evidence": "mame/src/mame/dec file name: decmate2",
+   "why": "DEC word-processing desktop"
+  },
+  {
+   "name": "MicroVAX II",
+   "aliases": [
+    "uvax2"
+   ],
+   "judge": "leak",
+   "evidence": "mame/src/mame/dec file name: uvax2",
+   "why": "desktop VAX from the 1980s"
+  },
+  {
+   "name": "MicroVAX 3100",
+   "aliases": [
+    "uvax3100"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mame/src/mame/dec file name: uvax3100",
+   "why": "late MicroVAX; deep-internals obscurity"
+  },
+  {
+   "name": "Jensen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mame/src/mame/dec file name: jensen",
+   "why": "codename of DEC's early Alpha workstation"
+  }
+ ],
+ "womm_candidates": [
+  "PDP-1",
+  "PDP-7",
+  "VAX"
+ ],
+ "bitflip_candidates": [
+  "Jensen",
+  "MicroVAX 3100",
+  "DECmate"
+ ]
+}

@@ -1,0 +1,22 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py logging-library /Users/axvon/nullion/scripts/bank/mined/logging-library/final.json /Users/axvon/nullion/scripts/bank/mined/logging-library/agreed /Users/axvon/nullion/scripts/bank/mined/logging-library/resolved  [0s, exit 0]
+logging-library: 25 new candidates -> /Users/axvon/nullion/scripts/bank/mined/logging-library/final.json; 0 aliases added to bank/languages-tools/logging-library.md
+
+--- haiku call, 9s, exit 0, prompt 4349 chars, stdout 100 chars
+[20:48:02] {"bitflip": "console_bridge", "womm": ["Apache Commons Logging", "PEAR Log", "Logbook"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/logging-library/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+logging-library: filled 25 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  20:48:03
+   Duration  256ms (transform 68%, tests 16%, import 15%, worker 1%)
+
+

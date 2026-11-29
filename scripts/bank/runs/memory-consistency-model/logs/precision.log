@@ -1,0 +1,18 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py memory-consistency-model sample  [0s, exit 0]
+memory-consistency-model: sampled 20 of 57 unconfirmed answers -> scripts/bank/mined/memory-consistency-model/sample.json
+
+--- haiku call, 35s, exit 0, prompt 7317 chars, stdout 3783 chars
+el": {"member": true, "tier_ok": true, "why": "Listed in the scope's GPU sub-kinds (Vulkan and SPIR-V memory model). Specialist-level, so race fits."},
+"SPARC PSO": {"member": true, "tier_ok": true, "why": "Listed SPARC sub-kind (PSO). Obscure, so heisenbug fits."},
+"SC-DRF": {"member": true, "tier_ok": true, "why": "Named data-race-free guarantee (SC for DRF programs, Adve and Hill), which the scope covers as \"the DRF guarantee for a language or ISA\". Deep-internals tier, so heisenbug fits."},
+"Weak ordering": {"member": true, "tier_ok": true, "why": "Classical model named in the literature (Dubois, Scheurich, Briggs 1986) and listed in scope. Deep-internals tier, so heisenbug fits."},
+"RISC-V RVTSO": {"member": true, "tier_ok": true, "why": "Named RISC-V model (the Ztso extension's TSO). Specialist-level, so race fits."},
+"HSA memory model": {"member": true, "tier_ok": true, "why": "Named GPU/accelerator model from the HSA specification, in the scope's GPU category. Specialist-level, so race fits."},
+"JavaScript memory model": {"member": true, "tier_ok": true, "why": "Named language memory model (ECMAScript's Atomics and SharedArrayBuffer model, studied as the \"JavaScript memory model\"). Specialist-level, so race fits."},
+"ARMv7 memory model": {"member": true, "tier_ok": false, "why": "Distinct, named ARMv7 model (weaker than ARMv8's multi-copy-atomic model) in the literature. Memory leak overstates it: only specialists name it, so race or heisenbug fits better."}}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py memory-consistency-model score  [0s, exit 0]
+memory-consistency-model: precision 95% (19/20), tier ok 17/20
+

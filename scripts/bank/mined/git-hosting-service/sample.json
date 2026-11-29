@@ -1,0 +1,109 @@
+[
+ {
+  "name": "Unfuddle",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kallithea",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apache Allura",
+  "aliases": [
+   "Allura"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SourceHut",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GitLab EE",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Savannah",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gerrit",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Girocco",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GitHub Enterprise",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CollabNet TeamForge",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Perforce Helix TeamHub",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kiln",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Review Board",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Launchpad",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GitLab",
+  "aliases": [
+   "GitLab Inc.",
+   "gitlab.com"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SCM-Manager",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Phorge",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GitHub",
+  "aliases": [
+   "github.com"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "GitBucket",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ProjectLocker",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

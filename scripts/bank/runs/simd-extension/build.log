@@ -66,3 +66,44 @@ PIPELINE FAILED: `npm run bank:index` exited 1: ns-Traub" already appears at ban
  ❯ src/data/bank-index.test.ts:12:27
 
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+== pipeline simd-extension: scripts/bank/pipeline.py simd-extension
+[simd-extension] plan: done (skipped)
+[simd-extension] harvest: done (skipped)
+[simd-extension] filter: done (skipped)
+[simd-extension] compare: done (skipped)
+[simd-extension] escalate: done (skipped)
+[simd-extension] merge: running...
+[simd-extension] merge: done in 1s
+[simd-extension] obvious: running...
+[simd-extension] obvious: done in 21s
+[simd-extension] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 44/60 real probe answers playable (73%); 2 Inbox-only, 14 added to the Inbox; misses: SSE4a, AVX10.2, Zvbb, Zvfh, Enhanced 3DNow!, IMCI, VIS2, VIS3, SPE, Zvkned, Zvkb, Zvksh ... (design/recall/simd-extension-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! simd-extension: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox simd-extension: scripts/bank/promote-inbox.py simd-extension
+simd-extension: 19 promoted
+19 Inbox lines promoted
+
+== pipeline simd-extension (from recall): scripts/bank/pipeline.py simd-extension --from recall
+[simd-extension] plan: done (skipped)
+[simd-extension] harvest: done (skipped)
+[simd-extension] filter: done (skipped)
+[simd-extension] compare: done (skipped)
+[simd-extension] escalate: done (skipped)
+[simd-extension] merge: done (skipped)
+[simd-extension] obvious: done (skipped)
+[simd-extension] recall: running...
+[simd-extension] recall: done in 0s
+[simd-extension] dupes: running...
+[simd-extension] dupes: done in 0s
+[simd-extension] links: running...
+[simd-extension] links: done in 28s
+[simd-extension] precision: running...
+[simd-extension] precision: done in 23s
+[simd-extension] report: running...
+[simd-extension] report: done in 0s
+[simd-extension] COMPLETE (still status: draft). Report: bank/reports/simd-extension.md
+[simd-extension] NEEDS A LOOK: scripts/bank/plans/simd-extension.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[simd-extension] NEEDS A LOOK: scripts/bank/obvious-draft/simd-extension.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

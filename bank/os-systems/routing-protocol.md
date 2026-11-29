@@ -3,25 +3,27 @@ id: routing-protocol · domain: os-systems · status: draft
 > Any named protocol that exchanges routing information to build forwarding tables, wired, wireless, mesh or historic.
 
 ## Off-by-one
-- RIP | Routing Information Protocol (auto)
-- BGP | Border Gateway Protocol (auto)
-- IS-IS (auto)
-- EIGRP | Enhanced Interior Gateway Routing Protocol (auto)
+- RIP | Routing Information Protocol | RIPv2 (auto)
+- BGP | Border Gateway Protocol | BGP-4 (auto)
+- IS-IS | Intermediate System to Intermediate System (auto)
+- EIGRP | Enhanced Interior Gateway Routing Protocol | Enhanced IGRP (auto)
 
 ## Works on my machine
-- OLSR | Optimized Link State Routing Protocol
-- Babel | Babel (protocol) | Babel protocol
-- B.A.T.M.A.N. | BATMAN
+- OLSR | Optimized Link State Routing Protocol | Optimized Link State Routing
+- Babel | Babel (protocol) | Babel protocol | Babel routing protocol
+- B.A.T.M.A.N. | BATMAN | Better Approach To Mobile Adhoc Networking
 
 ## Null pointer exception
-- OSPF | Open Shortest Path First (auto)
+- OSPF | Open Shortest Path First | OSPFv2 (auto)
 - IGRP | Interior Gateway Routing Protocol (auto)
-- AODV | Ad hoc On-Demand Distance Vector Routing (auto)
-- DSDV | Destination-Sequenced Distance Vector routing (auto)
+- AODV | Ad hoc On-Demand Distance Vector Routing | Ad hoc On-demand Distance Vector (auto)
+- DSDV | Destination-Sequenced Distance Vector routing | Destination-Sequenced Distance-Vector (auto)
 - DSR | Dynamic Source Routing (auto)
-- RPL | IPv6 Routing Protocol for Low-Power and Lossy Networks (auto)
-- PIM-SM | PIM Sparse Mode (auto)
+- RPL | IPv6 Routing Protocol for Low-Power and Lossy Networks | Routing Protocol for Low-Power and Lossy Networks (auto)
+- PIM-SM | PIM Sparse Mode | Protocol Independent Multicast Sparse Mode (auto)
 - PIM | Protocol-Independent Multicast (auto)
+- RIPng | RIP next generation | RIP for IPv6 (auto)
+- MP-BGP | Multiprotocol BGP (auto)
 
 ## Memory leak
 - DVMRP | Distance Vector Multicast Routing Protocol (auto)
@@ -32,6 +34,8 @@ id: routing-protocol · domain: os-systems · status: draft
 - EGP | Exterior Gateway Protocol (auto)
 - MOSPF (auto)
 - IDRP | Inter-Domain Routing Protocol (auto)
+- OSPFv3 (auto)
+- PIM-DM (auto)
 
 ## Race condition
 - MSDP | Multicast Source Discovery Protocol (auto)
@@ -40,6 +44,9 @@ id: routing-protocol · domain: os-systems · status: draft
 - LEACH | Low-Energy Adaptive Clustering Hierarchy (auto)
 - RTMP | Routing Table Maintenance Protocol (auto)
 - Directed Diffusion (auto)
+- SRv6 (auto)
+- SR-MPLS (auto)
+- OLSRv2 (auto)
 
 ## Heisenbug
 - HSLS | Hazy Sighted Link State Routing Protocol (auto)
@@ -65,10 +72,25 @@ id: routing-protocol · domain: os-systems · status: draft
 - ZHLS-GF (auto)
 - DECnet Phase IV routing | DECnet Phase IV (auto)
 - IPX RIP (auto)
+- HWMP (auto)
+- Etch | Etch (protocol) (auto)
+- XNS RIP (auto)
+- AOMDV (auto)
+- AURP (auto)
+- ISO-IGRP (auto)
+- DCN Hello (auto)
+- IDPR (auto)
+- CBT (auto)
+- BIDIR-PIM (auto)
+- AODVv2 (auto)
+- LAR (auto)
+- CGSR (auto)
+- MAODV (auto)
+- GEAR (auto)
+- ZHLS (auto)
 
 ## Bit Flip
 - Collection Tree Protocol
 
 ## Inbox
-- HWMP (suggested: heisenbug)
-- Etch | Etch (protocol) (suggested: heisenbug)
+- PIM-SSM (suggested: race)

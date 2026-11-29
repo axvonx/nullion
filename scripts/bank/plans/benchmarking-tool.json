@@ -1,0 +1,93 @@
+{
+ "wiki": [
+  "Category:Benchmarks (computing)",
+  "Category:Supercomputer benchmarks"
+ ],
+ "repology": [
+  {
+   "repo": "freebsd",
+   "category": "benchmarks"
+  },
+  {
+   "repo": "opensuse_leap_15_5",
+   "category": "System/Benchmark"
+  },
+  {
+   "repo": "liguros_develop",
+   "category": "app-benchmarks"
+  }
+ ],
+ "heads": [
+  "benchmark",
+  "bench"
+ ],
+ "trees": [
+  "src/folly",
+  "src/abseil",
+  "src/rust",
+  "src/redis",
+  "src/llvm",
+  "src/postgres",
+  "src/freebsd",
+  "src/linux",
+  "src/openjdk",
+  "src/cpython",
+  "src/xnu"
+ ],
+ "covers": {
+  "micro-benchmark frameworks": [
+   "src/folly",
+   "src/abseil",
+   "src/rust",
+   "Category:Benchmarks (computing)"
+  ],
+  "load and HTTP generators": [
+   "src/redis",
+   "src/llvm",
+   "Category:Benchmarks (computing)"
+  ],
+  "database benchmarks": [
+   "src/postgres",
+   "src/redis",
+   "Category:Benchmarks (computing)"
+  ],
+  "CPU and system suites": [
+   "freebsd/benchmarks",
+   "opensuse_leap_15_5/System/Benchmark",
+   "src/freebsd",
+   "src/linux",
+   "src/llvm",
+   "Category:Benchmarks (computing)",
+   "Category:Supercomputer benchmarks"
+  ],
+  "memory and HPC": [
+   "Category:Supercomputer benchmarks",
+   "src/openjdk",
+   "src/linux"
+  ],
+  "storage": [
+   "src/linux",
+   "src/freebsd",
+   "Category:Benchmarks (computing)"
+  ],
+  "network throughput": [
+   "src/linux",
+   "src/freebsd",
+   "src/xnu"
+  ],
+  "browser and JavaScript suites": [
+   "Category:Benchmarks (computing)",
+   "src/cpython"
+  ],
+  "language and JVM suites": [
+   "src/openjdk",
+   "src/cpython",
+   "src/rust",
+   "Category:Benchmarks (computing)"
+  ]
+ },
+ "context": [
+  "benchmark",
+  "benchmarking"
+ ]
+}

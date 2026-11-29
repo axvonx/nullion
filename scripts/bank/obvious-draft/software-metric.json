@@ -1,0 +1,66 @@
+[
+ {
+  "name": "code churn",
+  "aliases": [
+   "churn",
+   "churn rate"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "mean time between failures",
+  "aliases": [
+   "MTBF",
+   "mean time between failure"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "availability",
+  "aliases": [
+   "uptime",
+   "system availability",
+   "nines"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "defect density",
+  "aliases": [
+   "defects per KLOC",
+   "defect rate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Maintainability Index",
+  "aliases": [
+   "maintainability index",
+   "MI score"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "cognitive complexity",
+  "aliases": [
+   "SonarSource cognitive complexity"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "story points",
+  "aliases": [
+   "story point",
+   "points"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DORA metrics",
+  "aliases": [
+   "DORA",
+   "DORA metric"
+  ],
+  "tier": "npe"
+ }
+]

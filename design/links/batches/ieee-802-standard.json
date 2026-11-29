@@ -1,0 +1,641 @@
+{
+ "id": "ieee-802-standard",
+ "prompt": "Name an IEEE 802 standard",
+ "accepts": "Any published IEEE 802 standard or amendment, identified by its 802.x number.",
+ "answers": [
+  {
+   "name": "802.11",
+   "aliases": [
+    "Wi-Fi",
+    "IEEE 802.11"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "802.1Q",
+   "aliases": [
+    "VLAN",
+    "VLAN tagging",
+    "dot1q"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "802.15.4",
+   "aliases": [
+    "Zigbee",
+    "IEEE 802.15.4"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "802.1X",
+   "aliases": [
+    "dot1x",
+    "IEEE 802.1X"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Token Ring",
+   "aliases": [
+    "802.5",
+    "IEEE 802.5"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "802.11a",
+   "aliases": [
+    "802.11a-1999"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.11ac",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.11ad",
+   "aliases": [
+    "WiGig"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.11b",
+   "aliases": [
+    "802.11b-1999"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.11e",
+   "aliases": [
+    "802.11e-2005"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.11n",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.11p",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.1D",
+   "aliases": [
+    "Spanning Tree Protocol",
+    "STP"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.3",
+   "aliases": [
+    "Ethernet",
+    "IEEE 802.3"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Power over Ethernet",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.11ax",
+   "aliases": [
+    "Wi-Fi 6",
+    "IEEE 802.11ax"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.11be",
+   "aliases": [
+    "Wi-Fi 7",
+    "IEEE 802.11be"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.1w",
+   "aliases": [
+    "RSTP",
+    "IEEE 802.1w"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.1AX",
+   "aliases": [
+    "LACP",
+    "link aggregation"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.1AB",
+   "aliases": [
+    "LLDP",
+    "IEEE 802.1AB"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.4",
+   "aliases": [
+    "token bus",
+    "IEEE 802.4"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.3ab",
+   "aliases": [
+    "1000BASE-T",
+    "IEEE 802.3ab"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.3at",
+   "aliases": [
+    "PoE+"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.3bz",
+   "aliases": [
+    "2.5GBASE-T",
+    "IEEE 802.3bz"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.3af",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "802.11ah",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "802.11ai",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "802.11g",
+   "aliases": [
+    "802.11g-2003",
+    "IEEE 802.11g"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "802.11h",
+   "aliases": [
+    "802.11h-2003"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "802.15.4a",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "802.15.6",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "802.1ad",
+   "aliases": [
+    "Q-in-Q",
+    "IEEE 802.1ad"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "802.2",
+   "aliases": [
+    "Logical link control",
+    "LLC",
+    "IEEE 802.2"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "802.21",
+   "aliases": [
+    "MIH",
+    "IEEE 802.21"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "802.1",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "802.1p",
+   "aliases": [
+    "IEEE P802.1p"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [
+    "802.15.1",
+    "IEEE 802.15.1"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Link Layer Discovery Protocol",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "10BASE2",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "10BASE5",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Fast Ethernet",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Gigabit Ethernet",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Time-Sensitive Networking",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "802.11af",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.11d",
+   "aliases": [
+    "802.11d-2001"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.11i",
+   "aliases": [
+    "802.11i-2004",
+    "WPA2",
+    "IEEE 802.11i"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.11k",
+   "aliases": [
+    "802.11k-2008"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.11mc",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.11r",
+   "aliases": [
+    "802.11r-2008"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.11s",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.11u",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.11v",
+   "aliases": [
+    "802.11v-2011"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.11w",
+   "aliases": [
+    "802.11w-2009"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.16",
+   "aliases": [
+    "WiMAX",
+    "IEEE 802.16"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.1AE",
+   "aliases": [
+    "MACsec",
+    "IEEE 802.1AE"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.1ag",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.1ah",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.20",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.15",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.1aq",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Multiple Spanning Tree Protocol",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "10 Gigabit Ethernet",
+   "aliases": [
+    "802.3ae",
+    "10GbE"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "100 Gigabit Ethernet",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "25 Gigabit Ethernet",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Terabit Ethernet",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "2.5GBASE-T and 5GBASE-T",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Energy-Efficient Ethernet",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "BroadR-Reach",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Ethernet in the first mile",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "10G-EPON",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Audio Video Bridging",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.3bt",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.15.3",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.1AS",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.16e",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.3an",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "802.10",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.11bb",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.11c",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.11j",
+   "aliases": [
+    "802.11j-2004"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.11y",
+   "aliases": [
+    "802.11y-2008"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.19",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.22",
+   "aliases": [
+    "white-space TV",
+    "IEEE 802.22"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.6",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Provider Backbone Bridge Traffic Engineering",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Resilient Packet Ring",
+   "aliases": [
+    "802.17",
+    "RPR"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Token bus network",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "100BaseVG",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "10BROAD36",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "EPON Protocol over Coax",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Stream Reservation Protocol",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Data center bridging",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Inter-Access Point Protocol",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.1CB",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.1AR",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.12",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.1Qbv",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.1Qbb",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.11ay",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.16m",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.1Qaz",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.3cg",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.1Qci",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.1Qbu",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "802.9",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

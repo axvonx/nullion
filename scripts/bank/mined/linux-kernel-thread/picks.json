@@ -1,0 +1,16 @@
+{
+ "womm_candidates": [
+  "watchdog",
+  "khugepaged",
+  "kthreadd",
+  "oom_reaper",
+  "kdamond"
+ ],
+ "bitflip_candidates": [
+  "khugepaged",
+  "watchdog",
+  "kpsmoused",
+  "kupdated",
+  "bdflush"
+ ]
+}

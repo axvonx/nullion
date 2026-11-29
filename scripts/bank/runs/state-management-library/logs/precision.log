@@ -1,0 +1,22 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py state-management-library sample  [0s, exit 0]
+state-management-library: sampled 20 of 57 unconfirmed answers -> scripts/bank/mined/state-management-library/sample.json
+
+--- haiku call, 15s, exit 0, prompt 6589 chars, stdout 2899 chars
+minimal hook store. Off-by-one matches the scope example."},
+  "Stencil Store": {"member": true, "tier_ok": true, "why": "Real @stencil/store state library for Stencil components. Niche, so Heisenbug fits."},
+  "TanStack Query": {"member": true, "tier_ok": true, "why": "Listed server-state cache sub-kind. Null pointer exception matches the scope example."},
+  "MobX State Tree": {"member": true, "tier_ok": true, "why": "Listed observable and proxy store. Memory leak matches the scope example."},
+  "Knockout.js": {"member": true, "tier_ok": true, "why": "Listed observables library. Heisenbug matches the scope example."},
+  "Apollo Client": {"member": true, "tier_ok": true, "why": "Listed server-state cache sub-kind. Null pointer exception matches the scope example."},
+  "Unstated Next": {"member": true, "tier_ok": true, "why": "Real React hook-based state library. Race condition is plausible for a specialist library."},
+  "Pinia": {"member": true, "tier_ok": true, "why": "Listed Vue framework-bound store. Off-by-one matches the scope example."},
+  "@cycle/state": {"member": true, "tier_ok": true, "why": "Listed Cycle.js state model package. Heisenbug matches the scope example."},
+  "Baobab": {"member": true, "tier_ok": true, "why": "Real immutable-tree state library. Niche, so Heisenbug is plausible."},
+  "Overmind": {"member": true, "tier_ok": true, "why": "Real state management library for React, Vue and Hyperapp. Race condition is plausible for a specialist library."}
+}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py state-management-library score  [0s, exit 0]
+state-management-library: precision 95% (19/20), tier ok 19/20
+

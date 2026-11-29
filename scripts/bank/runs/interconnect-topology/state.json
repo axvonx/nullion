@@ -1,0 +1,66 @@
+{
+ "id": "interconnect-topology",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T07:43:19+00:00",
+   "seconds": 33,
+   "finished": "2026-11-29T07:43:52+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T07:43:52+00:00",
+   "seconds": 17,
+   "finished": "2026-11-29T07:44:09+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T07:44:09+00:00",
+   "seconds": 17,
+   "finished": "2026-11-29T07:44:25+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T07:44:25+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:44:25+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T07:44:25+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:44:25+00:00"
+  },
+  "merge": {
+   "status": "failed",
+   "started": "2026-11-29T07:44:25+00:00",
+   "seconds": 0,
+   "error": "interconnect-topology: only 4 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 4, pass B kept 4 of 60 harvested lines"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/interconnect-topology.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 60,
+  "summary": "interconnect-topology: 57 mined lines from 8 sources -> 1 batches in scripts/bank/mined/interconnect-topology"
+ },
+ "filter": [
+  "batch-00.a: 4 kept",
+  "batch-00.b: 4 kept"
+ ],
+ "compare": "interconnect-topology: 4 agreed, 0 disputed (0%) across 1 batches",
+ "escalate": "no disputes"
+}

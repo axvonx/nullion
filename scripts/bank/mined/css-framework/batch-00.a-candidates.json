@@ -1,0 +1,32 @@
+{
+  "css-framework": [
+    {"name": "Bootstrap", "aliases": [], "judge": "off-by-one", "evidence": "bootstrap (cdnjs dir name); Bootstrap (front-end framework) (Wikipedia category list)", "why": "the canonical component kit"},
+    {"name": "Tailwind CSS", "aliases": ["Tailwind"], "judge": "off-by-one", "evidence": "Tailwind CSS (Wikipedia category list)", "why": "the canonical utility-first framework"},
+    {"name": "Bulma", "aliases": [], "judge": "off-by-one", "evidence": "bulma (cdnjs dir name)", "why": "flexbox component kit"},
+    {"name": "Foundation", "aliases": [], "judge": "off-by-one", "evidence": "Foundation (framework) (Wikipedia category list)", "why": "Zurb's responsive kit; the plugin-named angular-foundation lines are wrappers and were not used"},
+    {"name": "Blueprint CSS", "aliases": [], "judge": "race", "evidence": "Blueprint (CSS framework) (Wikipedia category list)", "why": "historical grid kit; 'blueprint' alone is also the React blueprintjs package, so only the full name is kept"},
+    {"name": "Basscss", "aliases": [], "judge": "race", "evidence": "basscss (cdnjs dir name)", "why": "utility-first kit"},
+    {"name": "Halfmoon", "aliases": [], "judge": "race", "evidence": "Halfmoon (cdnjs dir name)", "why": "small kit"},
+    {"name": "Primer CSS", "aliases": [], "judge": "leak", "evidence": "Primer (cdnjs dir name)", "why": "GitHub's design-system stylesheet"},
+    {"name": "Carbon", "aliases": [], "judge": "race", "evidence": "carbon-components (cdnjs dir name)", "why": "IBM's design-system stylesheet; the dir name is the package, so it is a weak source"},
+    {"name": "PatternFly", "aliases": [], "judge": "race", "evidence": "angular-patternfly (cdnjs dir name)", "why": "Red Hat design system; the source line is an Angular wrapper, so this rests on the design system's name"},
+    {"name": "Boosted", "aliases": [], "judge": "heisenbug", "evidence": "boosted (cdnjs dir name)", "why": "Bootstrap-based kit"},
+    {"name": "Bootcards", "aliases": [], "judge": "heisenbug", "evidence": "bootcards (cdnjs dir name)", "why": "mobile card UI kit on Bootstrap"},
+    {"name": "Bootflat", "aliases": [], "judge": "heisenbug", "evidence": "bootflat (cdnjs dir name)", "why": "flat UI kit on Bootstrap"},
+    {"name": "Amaze UI", "aliases": [], "judge": "race", "evidence": "amazeui (cdnjs dir name)", "why": "named front-end kit"},
+    {"name": "FrozenUI", "aliases": [], "judge": "heisenbug", "evidence": "FrozenUI (cdnjs dir name)", "why": "mobile UI kit"},
+    {"name": "960 Grid System", "aliases": ["960gs"], "judge": "heisenbug", "evidence": "960gs (cdnjs dir name)", "why": "historical grid system; 960gs is its directory name"},
+    {"name": "1140", "aliases": [], "judge": "heisenbug", "evidence": "1140 (cdnjs dir name)", "why": "named grid CSS framework, the bare number is its directory name"},
+    {"name": "Yet Another Multicolumn Layout", "aliases": ["YAML"], "judge": "heisenbug", "evidence": "YAML (framework) (Wikipedia category list)", "why": "CSS grid framework; the alias collides with the YAML data format, which the scope does not rule out"}
+  ],
+  "womm_candidates": [
+    {"name": "Basscss", "aliases": [], "judge": "race", "evidence": "basscss (cdnjs dir name)", "why": "sounds obscure; a clever-sounding utility kit"},
+    {"name": "Halfmoon", "aliases": [], "judge": "race", "evidence": "Halfmoon (cdnjs dir name)", "why": "a small kit that feels like a hidden gem"},
+    {"name": "Blueprint CSS", "aliases": [], "judge": "race", "evidence": "Blueprint (CSS framework) (Wikipedia category list)", "why": "old and sounds technical, so players reach for it as the clever pick"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Yet Another Multicolumn Layout", "aliases": ["YAML"], "judge": "heisenbug", "evidence": "YAML (framework) (Wikipedia category list)", "why": "a recursive-sounding acronym that collides with a data format"},
+    {"name": "1140", "aliases": [], "judge": "heisenbug", "evidence": "1140 (cdnjs dir name)", "why": "a bare number that is a grid framework"},
+    {"name": "FrozenUI", "aliases": [], "judge": "heisenbug", "evidence": "FrozenUI (cdnjs dir name)", "why": "an obscure mobile kit nobody names first"}
+  ]
+}

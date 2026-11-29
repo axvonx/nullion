@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 13s, exit 0, prompt 1942 chars, stdout 2680 chars
+kipedia.org/wiki/Pastry_(DHT)", "PAST": null, "OceanStore": "https://en.wikipedia.org/wiki/OceanStore", "RandomPartitioner": null, "Murmur3Partitioner": null, "Voldemort": "https://en.wikipedia.org/wiki/Project_Voldemort", "Chord finger tables": "https://en.wikipedia.org/wiki/Chord_(peer-to-peer)", "Kademlia k-buckets": "https://en.wikipedia.org/wiki/Kademlia", "Pastry leaf sets": "https://en.wikipedia.org/wiki/Pastry_(DHT)", "Jump consistent hashing": null, "Coral": "https://en.wikipedia.org/wiki/Coral_Content_Distribution_Network", "CoralCDN": "https://en.wikipedia.org/wiki/Coral_Content_Distribution_Network", "SkipNet": null, "Plaxton mesh": null, "Multi-probe consistent hashing": null, "Tox DHT": null, "Swarm Kademlia": null, "Ethereum discv4": "https://github.com/ethereum/devp2p/blob/master/discv4.md", "CFS": null, "S/Kademlia": null, "Overnet": null, "Chord successor list": "https://en.wikipedia.org/wiki/Chord_(peer-to-peer)", "Symphony": null, "Ethereum discv5": "https://github.com/ethereum/devp2p/blob/master/discv5/discv5.md", "Hyperswarm": "https://github.com/holepunchto/hyperswarm", "Freenet key routing": "https://en.wikipedia.org/wiki/Freenet", "Bamboo DHT": null, "Cycloid": null, "Scalaris": null, "Ketama hashing": null, "Pastry's locality variant": "https://en.wikipedia.org/wiki/Pastry_(DHT)", "DKS": null, "D2B": null, "Anchor hashing": null, "GNUnet R5N": null, "Brocade": null, "eCAN": null, "Accordion": null, "EpiChord": null, "Brunet": null, "Kelips": null}}}}
+stderr: usage: 4700 in, 3469 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py distributed-hash-table  [1s, exit 0]
+wikipedia 14/14
+23/59 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 3}
+1 links on other hosts left out → design/links/review.txt
+

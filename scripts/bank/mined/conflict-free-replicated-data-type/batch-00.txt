@@ -1,0 +1,400 @@
+## source: Wikipedia Category:Data types (article titles)
+4D vector
+Abstract data type
+Abstract graphical data type
+Address constant
+Advanced Scientific Data Format
+Algebraic data type
+Alternation (formal language theory)
+Anonymous function
+Anonymous type
+Any type
+Array (data type)
+Associative array
+Bit
+Boolean data type
+Bottom type
+Bounded pointer
+Boxing (computer programming)
+Byte
+C data types
+C string handling
+C++ string handling
+CNAME record
+Cardinal tree
+Character (computing)
+Character large object
+Character literal
+Complex data type
+Composite data type
+Concatenation
+Concatenation theory
+Connection string
+Cons
+Const
+Dangling pointer
+Data file
+Data structure alignment
+Data type
+Decimal data type
+Decimal32 floating-point format
+Decimal64 floating-point format
+Delimiter
+Docstring
+Empty string
+Enumerated type
+Far pointer
+First-class function
+Fixed-point arithmetic
+Flow-sensitive typing
+Format (Common Lisp)
+Function pointer
+Function type
+Generalized algebraic data type
+HRESULT
+Handle (computing)
+Here document
+ISO/IEC 11404
+Incompressible string
+Indirection
+Integer (computer science)
+Interface (object-oriented programming)
+Interning (computer science)
+Intersection type
+Interval arithmetic
+K-D-B-tree
+K-d tree
+Kind (type theory)
+LOC record
+Latent typing
+List (abstract data type)
+Long double
+MX record
+Maximal pair
+NAPTR record
+Null pointer
+Numerical tower
+Object (computer science)
+Opaque data type
+Opaque pointer
+Option type
+Ordinal data type
+Ordinal tree
+Partial word
+Passive data structure
+Physical address
+Pointer (computer programming)
+Pointer analysis
+Pointer jumping
+Pointer swizzling
+Polymorphism (computer science)
+Primitive data type
+Product type
+Query string
+Quotient type
+Rational data type
+Raw data
+Real data type
+Record (computer science)
+Recursive data type
+Reference (computer science)
+Run-time type information
+SOA record
+SRV record
+SSHFP record
+Secondary data
+Set (abstract data type)
+SigMF
+Signedness
+Smart pointer
+Soft reference
+String (computer science)
+String interning
+String interpolation
+String literal
+String operations
+Strings (Unix)
+Strongly typed identifier
+Substring
+Subtyping
+TKEY record
+TXT record
+Tagged pointer
+Tagged union
+Tree (abstract data type)
+Trimming (computer programming)
+Type aliasing
+Type class
+Type conversion
+Type family
+Type system
+Typing environment
+Typing rule
+URI record
+Union type
+Unit type
+Value type and reference type
+Varchar
+Variable (high-level programming language)
+Variable-length integer
+Variant type (COM)
+Void type
+Weak reference
+Weak symbol
+Word (computer architecture)
+## source: Wikipedia Category:Abstract data types (article titles)
+AF-heap
+Abstract data type
+Associative array
+Bucket queue
+Calendar queue
+Collection (abstract data type)
+Container (abstract data type)
+Double-ended priority queue
+Double-ended queue
+Graph (abstract data type)
+Iterator
+Kinetic priority queue
+Leftist tree
+List (abstract data type)
+Min-max heap
+Monotone priority queue
+Multimap
+Pagoda (data structure)
+Peek (data type operation)
+Pile (abstract data type)
+Priority queue
+Queue (abstract data type)
+Randomized meldable heap
+Retrieval Data Structure
+Set (abstract data type)
+Skew binomial heap
+Stack (abstract data type)
+Tree (abstract data type)
+U-form
+Van Emde Boas tree
+## source: Wikipedia Category:Composite data types (article titles)
+Algebraic data type
+Array (data type)
+Associative array
+Composite data type
+Cons
+Data structure alignment
+Generalized algebraic data type
+Intersection type
+List (abstract data type)
+Object (computer science)
+Passive data structure
+Product type
+Quotient type
+Record (computer science)
+Set (abstract data type)
+Union type
+## source: src/redis (head nouns: CRDT, counter, register, set, sequence)
+    25  we set
+    21  are set
+    20  sorted set
+    20  flag set
+    17  OBJ_SET
+    14  was set
+    13  atomicSet
+    13  bit set
+    11  config set
+    11  already set
+    10  just set
+     9  errno set
+     8  value set
+     8  field set
+     7  bits set
+     7  option set
+     7  flags set
+     7  failed set
+     6  also set
+     6  refcount set
+     6  PAUSE_ACTIONS_CLIENT_WRITE_SET
+     6  data set
+     6  order set
+     6  hash set
+     5  connTypeRegister
+     5  should set
+     5  function set
+     5  method set
+     5  empty set
+     5  compact integer set
+     5  unknown sorted set
+     5  unknown set
+     5  integer set
+     5  increment counter
+     5  been set
+     5  pointer set
+     5  character set
+     4  you set
+     4  command set
+     4  ll set
+     4  still set
+     4  argument set
+     4  but set
+     4  zbtreeSet
+     4  misses counter
+     4  always set
+     4  expire set
+     4  kvobjSet
+     4  decrement counter
+     4  via config set
+     4  later set
+     4  timeout set
+     4  arSet
+     4  length set
+     4  expiration set
+     4  limit set
+     4  used set
+     3  sentinel config set
+     3  slotRangeArraySet
+     3  REDISMODULE_REPLY_SET
+     3  RedisModule_DictSet
+     3  RedisModule_DigestEndSequence
+     3  RedisModule_HashSet
+     3  currently set
+     3  nothing set
+     3  lfu counter
+     3  reference counter
+     3  null set
+     3  createSparklineSequence
+     3  freeSparklineSequence
+     3  struct sequence
+     3  sentinel set
+     3  long counter
+     3  arMayPromoteToDenseForRangeSet
+     3  result set
+     3  element set
+     3  password set
+     3  modules register
+     3  were set
+     3  object set
+     3  logarithmic counter
+     3  hashTypeSet
+     3  since set
+     3  return counter
+     3  flags are set
+     3  duplicate set
+     3  return set
+     3  entire set
+     3  NOTIFY_SET
+     3  dirty counter
+     3  repl_id_is_set
+     3  key set
+     3  error set
+     2  common set
+     2  vector set
+     2  module set
+     2  i set
+     2  efficient sorted set
+     2  DictSet
+     2  HashSet
+     2  ReplyWithSet
+     2  RedisModule_ConfigSet
+     2  ListSet
+     2  REDISMODULE_NOTIFY_SET
+     2  DigestEndSequence
+     2  StringSet
+     2  ConfigSet
+     2  REDISMODULE_KEYTYPE_SET
+     2  maxmemory set
+     2  DefragCursorSet
+     2  registers set
+     2  resulting set
+     2  bit register
+     2  bit counter
+     2  string set
+     2  freeing set
+     2  was already set
+     2  existing set
+     2  flag was set
+     2  empty sorted set
+     2  among set
+     2  sha1 counter
+     2  hashtable-encoded set
+     2  simply set
+     2  SEEK_SET
+     2  loading set
+     2  FD_SET
+     2  callback set
+     2  represent sequence
+     2  against set
+     2  int counter
+     2  cluster set
+     2  fd_set
+     2  atomicFlagGetSet
+     2  index set
+     2  logical reads counter
+     2  being set
+     2  updates set
+     2  server-wide counter
+     2  part set
+     2  reads counter
+     2  incremented sequence
+     2  last set
+     2  byte set
+     2  are random-access sequence
+     2  random-access sequence
+     2  policy set
+     2  nSET
+     2  correctly set
+     2  config was set
+     2  PAUSE_ACTIONS_CLIENT_ALL_SET
+     2  caller set
+     2  zipmapSet
+     2  already been set
+     2  client set
+     2  did set
+     2  iterator set
+     2  should register
+     2  encoded set
+     2  sort set
+     2  least set
+     2  auxiliary set
+     2  eitem set
+     2  target set
+     2  create set
+     2  const eitem set
+     2  listpack encoded set
+     2  source set
+     2  old set
+     2  t_set
+     2  temporary set
+     2  next set
+     2  data was set
+     2  contain set
+     2  RDB_TYPE_SET
+     2  write_barrier set
+     2  replica-serve-stale-data set
+     2  possible set
+     2  attempt set
+     2  vencoding set
+     2  vll set
+     2  d set
+     2  check set
+     2  err set
+     2  previously set
+     2  once set
+     2  safe set
+     2  here set
+     2  node_cb set
+     2  ttl set
+     2  try_expand set
+     2  going set
+     2  optionally set
+     2  value was set
+     2  finally set
+     2  hashes set
+     2  ACL_CATEGORY_SET
+     2  command bit set
+     2  could set
+     2  here we set
+     2  size set
+     2  statistics counter
+     2  atomic counter
+     2  KEYSIZES_ROW_SET
+     2  unsigned long counter
+     2  over set
+     2  fields set

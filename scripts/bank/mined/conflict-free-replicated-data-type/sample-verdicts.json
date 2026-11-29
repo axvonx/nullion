@@ -1,0 +1,102 @@
+{
+ "Fugue": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named list/text CRDT from Weidner & Kleppmann (2023). Race fits the specialist sequence tier. Evidence not checked against the batch file."
+ },
+ "CvRDT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The state-based family name, which the scope admits when a source uses it as the kind. Race is a reasonable specialist tier. Evidence not checked against the batch file."
+ },
+ "Chronofold": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named sequence CRDT from Grishchenko (2018). Obscure, so heisenbug fits. Evidence not checked against the batch file."
+ },
+ "G-Set": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed sub-kind (grow-only set) and the scope's own npe example. Evidence not checked against the batch file."
+ },
+ "Riak DT map": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as a maps design, and the scope's own heisenbug example. Evidence not checked against the batch file."
+ },
+ "counter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bare kind name (a counter CRDT is a kind of CRDT), which the owner's rule keeps. Judgment call: it is not a specific design, so the owner may want it dropped. Off-by-one fits the most-named answer. Evidence not checked against the batch file."
+ },
+ "Bounded counter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed sub-kind and the scope's own heisenbug example (Balegas et al.). Evidence not checked against the batch file."
+ },
+ "LSEQ": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as a named sequence design and the scope's own leak example. Evidence not checked against the batch file."
+ },
+ "Logoot-Undo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Published Logoot variant (Weiss, Urso & Molli 2009). Scope admits named sub-designs even when they are variants. Heisenbug fits. Evidence not checked against the batch file."
+ },
+ "LogootSplit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Published Logoot variant (Molli et al.), a named sequence design. Leak fits the Logoot family tier. Evidence not checked against the batch file."
+ },
+ "YATA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope (the Yjs algorithm) and the scope's own race example. Alias is the paper's expansion, not a binding. Evidence not checked against the batch file."
+ },
+ "OR-Set": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope and the scope's own off-by-one example. Alias is the acronym's expansion of the same entry. Evidence not checked against the batch file."
+ },
+ "MV-Register": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope and the scope's own npe example. Alias is the expansion. Evidence not checked against the batch file."
+ },
+ "WOOT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope and the scope's own race example (Oster et al. 2006). Alias is the acronym's expansion. Evidence not checked against the batch file."
+ },
+ "JSON CRDT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope (Kleppmann and Biendonk) and the scope's own race example. Evidence not checked against the batch file."
+ },
+ "2P2P-Graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named graph CRDT in the Shapiro et al. (2011) survey. Scope covers graphs. Heisenbug fits. Evidence not checked against the batch file."
+ },
+ "Peritext": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as rich text and the scope's own race example. Evidence not checked against the batch file."
+ },
+ "RW-Set": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Remove-wins set design (Bieniusa et al. 2012 and related), a named set variant. Race is a reasonable specialist tier. I am fairly but not fully sure of the source. Evidence not checked against the batch file."
+ },
+ "LWW-Element-Set": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed sub-kind and the scope's own npe example. Alias is the expansion. Evidence not checked against the batch file."
+ },
+ "2P-Set": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed sub-kind and the scope's own npe example. The aliases are expansions and punctuation variants of the same entry, not separate entries. Evidence not checked against the batch file."
+ }
+}

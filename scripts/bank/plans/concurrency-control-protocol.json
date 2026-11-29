@@ -1,0 +1,94 @@
+{
+ "listings": [
+  {
+   "repo": "facebook/rocksdb",
+   "path": "utilities/transactions",
+   "type": "file"
+  },
+  {
+   "repo": "postgres/postgres",
+   "path": "src/backend/storage/lmgr",
+   "type": "file"
+  },
+  {
+   "repo": "postgres/postgres",
+   "path": "src/backend/access/nbtree",
+   "type": "file"
+  },
+  {
+   "repo": "postgres/postgres",
+   "path": "src/backend/access/heap",
+   "type": "file"
+  },
+  {
+   "repo": "cockroachdb/cockroach",
+   "path": "pkg/kv/kvserver/concurrency",
+   "type": "file"
+  },
+  {
+   "repo": "gcc-mirror/gcc",
+   "path": "libitm",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "protocol",
+  "concurrency control",
+  "timestamp ordering",
+  "locking"
+ ],
+ "trees": [
+  "src/postgres"
+ ],
+ "wiki": [
+  "Category:Concurrency control",
+  "Category:Concurrency control algorithms"
+ ],
+ "covers": {
+  "Two-phase locking family": [
+   "Category:Concurrency control algorithms",
+   "facebook/rocksdb/utilities/transactions",
+   "postgres/postgres/src/backend/storage/lmgr",
+   "src/postgres"
+  ],
+  "Tree and page latching": [
+   "postgres/postgres/src/backend/access/nbtree",
+   "Category:Concurrency control algorithms",
+   "src/postgres"
+  ],
+  "Deadlock-handling rules that define a protocol": [
+   "Category:Concurrency control",
+   "postgres/postgres/src/backend/storage/lmgr",
+   "cockroachdb/cockroach/pkg/kv/kvserver/concurrency"
+  ],
+  "Predicate and key-range locking": [
+   "postgres/postgres/src/backend/storage/lmgr",
+   "cockroachdb/cockroach/pkg/kv/kvserver/concurrency",
+   "src/postgres"
+  ],
+  "Timestamp ordering": [
+   "Category:Concurrency control",
+   "cockroachdb/cockroach/pkg/kv/kvserver/concurrency",
+   "src/postgres"
+  ],
+  "Optimistic protocols": [
+   "facebook/rocksdb/utilities/transactions",
+   "Category:Concurrency control algorithms",
+   "Category:Concurrency control"
+  ],
+  "Multiversion protocols": [
+   "postgres/postgres/src/backend/access/heap",
+   "facebook/rocksdb/utilities/transactions",
+   "Category:Concurrency control"
+  ],
+  "Deterministic and transactional-memory protocols": [
+   "gcc-mirror/gcc/libitm",
+   "Category:Concurrency control algorithms",
+   "Category:Concurrency control"
+  ]
+ },
+ "context": [
+  "transaction",
+  "concurrency control"
+ ]
+}

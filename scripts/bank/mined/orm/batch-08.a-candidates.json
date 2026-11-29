@@ -1,0 +1,18 @@
+{
+  "orm": [
+    {"name": "Peewee", "aliases": [], "judge": "npe", "evidence": "python-peewee", "why": "named Python micro-ORM in the scope examples"},
+    {"name": "MongoEngine", "aliases": ["mongoengine"], "judge": "race", "evidence": "python-mongoengine", "why": "Python ODM for MongoDB, a document-store object mapper"},
+    {"name": "Ming", "aliases": [], "judge": "heisenbug", "evidence": "python-Ming", "why": "Object-Document Mapper for MongoDB from the TurboGears stack"},
+    {"name": "minidb", "aliases": [], "judge": "heisenbug", "evidence": "python-minidb", "why": "small SQLite3 object-relational mapper for Python"}
+  ],
+  "womm_candidates": [
+    {"name": "Ming", "aliases": [], "judge": "heisenbug", "evidence": "python-Ming", "why": "obscure-sounding ODM that players reach for to look clever"},
+    {"name": "minidb", "aliases": [], "judge": "heisenbug", "evidence": "python-minidb", "why": "tiny SQLite mapper that looks like an insider pick"},
+    {"name": "MongoEngine", "aliases": ["mongoengine"], "judge": "race", "evidence": "python-mongoengine", "why": "ODM name that sounds niche but is widely used"}
+  ],
+  "bitflip_candidates": [
+    {"name": "minidb", "aliases": [], "judge": "heisenbug", "evidence": "python-minidb", "why": "a whole ORM in one small SQLite wrapper, a delightful deep cut"},
+    {"name": "Ming", "aliases": [], "judge": "heisenbug", "evidence": "python-Ming", "why": "a capitalised two-letter mapper almost nobody names"},
+    {"name": "MongoEngine", "aliases": ["mongoengine"], "judge": "race", "evidence": "python-mongoengine", "why": "a document-store mapper that surprises people as an ORM"}
+  ]
+}

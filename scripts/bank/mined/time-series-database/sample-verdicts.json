@@ -1,0 +1,102 @@
+{
+ "InfluxDB IOx": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named storage engine of InfluxDB 3.x; a project name for a real store, and a specialist-level tier fits."
+ },
+ "Ceres": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Graphite's Ceres time-series storage format and engine; a named store that specialists know."
+ },
+ "OpenTSDB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Explicit In example; the npe tier matches the spec."
+ },
+ "IRONdb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Circonus's time-series database; a real store, and a race tier fits specialists."
+ },
+ "Wonderware Historian": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Industrial time-series historian from Wonderware/AVEVA; a real named store with a specialist tier."
+ },
+ "PI System": {
+  "member": true,
+  "tier_ok": true,
+  "why": "OSIsoft/AVEVA PI System is the named suite whose core is the PI historian; a broader-stack project name, so it counts. Specialist tier fits."
+ },
+ "TimescaleDB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Explicit In example; the off-by-one tier matches the spec."
+ },
+ "Timely": {
+  "member": false,
+  "tier_ok": true,
+  "why": "No clear named time-series store called Timely; the known Timely (timely-dataflow) is a dataflow system. Too unsure to keep."
+ },
+ "QuestDB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Explicit In example; the npe tier matches the spec."
+ },
+ "Cortex": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Prometheus-compatible long-term storage project from the broader stack; spec lists it as a heisenbug example."
+ },
+ "KairosDB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Explicit In example (wide-column, on Cassandra); the leak tier matches the spec."
+ },
+ "TSM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Time-Structured Merge tree, InfluxDB's named storage format and core engine design; race tier is plausible."
+ },
+ "DalmatinerDB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real time-series database built on Riak; a specialist-level name."
+ },
+ "Arctic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Man AHL's pandas-backed time-series store on MongoDB; a real named store with a deep tier."
+ },
+ "Grafana Mimir": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Grafana's horizontally scalable Prometheus long-term store; it is the store, not the Grafana dashboard. Heisenbug tier fits."
+ },
+ "Atlas": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Netflix's in-memory time-series store; explicit In example with a heisenbug tier."
+ },
+ "TDengine": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Explicit In example and a real store, but the spec places it in the race tier, not npe, so the npe tier overrates it."
+ },
+ "Akumuli": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real time-series database; a specialist-level name with a race tier."
+ },
+ "GreptimeDB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real time-series and observability database; a race tier fits."
+ },
+ "Cyanite": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Graphite-compatible time-series store on Cassandra; a real named store with a deep tier."
+ }
+}

@@ -1,0 +1,292 @@
+[
+ {
+  "name": "kswapd",
+  "a": null,
+  "b": {
+   "name": "kswapd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "page reclaim thread, nearly everyone names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kthreadd",
+  "a": null,
+  "b": {
+   "name": "kthreadd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "parent of all kernel threads"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ksoftirqd",
+  "a": null,
+  "b": {
+   "name": "ksoftirqd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "per-CPU softirq runner"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kworker",
+  "a": null,
+  "b": {
+   "name": "kworker",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "'proceed kworker' and 'THE_OFFENDING_KWORKER' in kernel head-noun list",
+   "why": "generic workqueue workers"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "migration",
+  "a": null,
+  "b": {
+   "name": "migration",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "per-CPU stopper thread"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rcu_preempt",
+  "a": null,
+  "b": {
+   "name": "rcu_preempt",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "RCU grace-period thread"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kcompactd",
+  "a": null,
+  "b": {
+   "name": "kcompactd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "memory defragmentation thread"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kblockd",
+  "a": null,
+  "b": {
+   "name": "kblockd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "block-layer workqueue thread"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "khungtaskd",
+  "a": null,
+  "b": {
+   "name": "khungtaskd",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "hung-task detector thread"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "oom_reaper",
+  "a": null,
+  "b": {
+   "name": "oom_reaper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source); mm 'oom_kill' file nearby",
+   "why": "frees OOM victim memory"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kauditd",
+  "a": null,
+  "b": {
+   "name": "kauditd",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "audit event queue thread"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "jbd2",
+  "a": null,
+  "b": {
+   "name": "jbd2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "'torvalds/linux/fs/jbd2' source directory",
+   "why": "ext4 journal thread family"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kdevtmpfs",
+  "a": null,
+  "b": {
+   "name": "kdevtmpfs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "populates devtmpfs"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ksmd",
+  "a": null,
+  "b": {
+   "name": "ksmd",
+   "aliases": [
+    "ksm"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source); 'ksm' mm file name",
+   "why": "KSM page-merging thread"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kdamond",
+  "a": null,
+  "b": {
+   "name": "kdamond",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "DAMON monitoring thread"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kthrotld",
+  "a": null,
+  "b": {
+   "name": "kthrotld",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "block throttling workqueue"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kcryptd",
+  "a": null,
+  "b": {
+   "name": "kcryptd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "dm-crypt workqueue thread"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kjournald",
+  "a": null,
+  "b": {
+   "name": "kjournald",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "ext3 journal thread"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pdflush",
+  "a": null,
+  "b": {
+   "name": "pdflush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "2.4/2.6 writeback daemon"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bdflush",
+  "a": null,
+  "b": {
+   "name": "bdflush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "historical buffer flush daemon"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kupdated",
+  "a": null,
+  "b": {
+   "name": "kupdated",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "2.4 update daemon"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kintegrityd",
+  "a": null,
+  "b": {
+   "name": "kintegrityd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "integrity workqueue thread"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kpsmoused",
+  "a": null,
+  "b": {
+   "name": "kpsmoused",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "PS/2 mouse workqueue"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rcu_sched",
+  "a": null,
+  "b": {
+   "name": "rcu_sched",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "RCU grace-period thread"
+  },
+  "batch": "batch-00.txt"
+ }
+]

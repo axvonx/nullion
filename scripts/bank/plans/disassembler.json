@@ -1,0 +1,60 @@
+{
+ "listings": [
+  {
+   "repo": "capstone-engine/capstone",
+   "path": "arch",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "disassembler",
+  "decompiler"
+ ],
+ "trees": [
+  "src/llvm",
+  "src/nasm",
+  "src/cpython",
+  "src/openjdk",
+  "src/xnu",
+  "src/freebsd"
+ ],
+ "wiki": [
+  "Category:Disassemblers"
+ ],
+ "covers": {
+  "native disassemblers": [
+   "Category:Disassemblers",
+   "src/nasm",
+   "src/llvm"
+  ],
+  "disassembly engines": [
+   "capstone-engine/capstone/arch",
+   "src/llvm"
+  ],
+  "native decompilers": [
+   "Category:Disassemblers",
+   "src/llvm"
+  ],
+  "full reverse-engineering suites with decompilers": [
+   "Category:Disassemblers"
+  ],
+  "JVM bytecode": [
+   "Category:Disassemblers",
+   "src/openjdk"
+  ],
+  "Android Dalvik": [
+   "Category:Disassemblers"
+  ],
+  ".NET CIL": [
+   "Category:Disassemblers"
+  ],
+  "Python bytecode": [
+   "Category:Disassemblers",
+   "src/cpython"
+  ]
+ },
+ "context": [
+  "disassembler",
+  "decompiler"
+ ]
+}

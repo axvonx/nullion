@@ -1,0 +1,759 @@
+## source: torvalds/linux/crypto (file names)
+842
+Kconfig
+Makefile
+acompress
+adiantum
+aead
+aegis
+aegis-neon
+aegis128-core
+aegis128-neon
+aegis128-neon-inner
+aes
+af_alg
+ahash
+akcipher
+algapi
+algboss
+algif_aead
+algif_hash
+algif_rng
+algif_skcipher
+anubis
+api
+arc4
+aria_generic
+authenc
+authencesn
+blake2b
+blowfish_common
+blowfish_generic
+camellia_generic
+cast5_generic
+cast6_generic
+cast_common
+cbc
+ccm
+chacha
+chacha20poly1305
+cipher
+cmac
+compress
+crc32
+crc32c
+cryptd
+crypto_engine
+crypto_null
+crypto_user
+ctr
+cts
+deflate
+des_generic
+dh
+dh_helper
+drbg
+ecb
+ecc
+ecc_curve_defs
+ecdh
+ecdh_helper
+ecdsa
+ecdsa-p1363
+ecdsa-x962
+ecdsasignature
+echainiv
+ecrdsa
+ecrdsa_defs
+ecrdsa_params
+ecrdsa_pub_key
+essiv
+fips
+gcm
+geniv
+hash
+hctr2
+hmac
+internal
+jitterentropy
+jitterentropy-kcapi
+jitterentropy-testing
+kdf_sp800108
+khazad
+kpp
+krb5enc
+lrw
+lskcipher
+lz4
+lz4hc
+lzo
+lzo-rle
+md4
+md5
+mldsa
+pcrypt
+proc
+ripemd
+rmd160
+rng
+rsa
+rsa-pkcs1pad
+rsa_helper
+rsaprivkey
+rsapubkey
+rsassa-pkcs1
+scatterwalk
+scompress
+seed
+seqiv
+serpent_generic
+sha1
+sha256
+sha3
+sha512
+shash
+sig
+simd
+skcipher
+sm3
+sm4
+sm4_generic
+streebog_generic
+tcrypt
+tea
+testmgr
+twofish_common
+twofish_generic
+wp512
+xcbc
+xctr
+xts
+xxhash_generic
+zstd
+## source: openssl/openssl/crypto (dir names)
+aes
+aria
+ascon
+asn1
+async
+bf
+bio
+bn
+buffer
+camellia
+cast
+chacha
+cmac
+cmp
+cms
+comp
+conf
+crmf
+ct
+des
+dh
+dsa
+dso
+ec
+encode_decode
+err
+ess
+evp
+ffc
+hashtable
+hmac
+hpke
+http
+idea
+kdf
+lhash
+lms
+md2
+md4
+md5
+mdc2
+ml_dsa
+ml_kem
+modes
+objects
+ocsp
+pem
+perlasm
+pkcs12
+pkcs7
+poly1305
+property
+rand
+rbtree
+rc2
+rc4
+rc5
+ripemd
+rsa
+seed
+sha
+siphash
+slh_dsa
+sm2
+sm3
+sm4
+srp
+stack
+store
+thread
+ts
+txt_db
+ui
+whrlpool
+x509
+## source: Wikipedia Category:Computational hardness assumptions (article titles)
+1-vs-2 cycles problem
+Computational Diffie–Hellman assumption
+Computational hardness assumption
+Decision Linear assumption
+Decisional Diffie–Hellman assumption
+Decisional composite residuosity assumption
+Diffie–Hellman problem
+Discrete logarithm
+Discrete logarithm records
+Exponential time hypothesis
+Higher residuosity problem
+Integer factorization
+Lattice problem
+Logjam (computer security)
+Phi-hiding assumption
+Planted clique
+Quadratic residuosity problem
+RSA problem
+Ring learning with errors
+Security level
+Short integer solution problem
+Small set expansion hypothesis
+Strong RSA assumption
+Sub-group hiding
+Unique games conjecture
+XDH assumption
+## source: Wikipedia Category:Pairing-based cryptography (article titles)
+Attribute-based encryption
+BLS digital signature
+Boneh–Franklin scheme
+Decision Linear assumption
+Pairing
+Pairing-based cryptography
+Sakai–Kasahara scheme
+Sub-group hiding
+Tate pairing
+Weil pairing
+XDH assumption
+## source: Wikipedia Category:Elliptic curve cryptography (article titles)
+2018 Bitcoin bomb threats
+2020 Twitter account hijacking
+2025 Czech government Bitcoin scandal
+2026 Binance hack
+Andrew Lee (entrepreneur)
+Athena Bitcoin
+BTCPay Server
+Bitcoin
+Bitcoin City
+Bitcoin Law
+Bitcoin Satoshi Vision
+Bitcoin and politics
+Bitcoin buried in Newport landfill
+Bitcoin in El Salvador
+Bitcoin protocol
+Bitcoin scalability
+Bitkey
+Bitnation
+Bitstamp
+Blockchain
+Blockscale
+Boneh–Franklin scheme
+Canaan Creative
+Colored Coins
+Counterparty (platform)
+Cryptocurrencies in Puerto Rico
+Cryptocurrency ATM
+Cryptocurrency exchange
+Cryptoeconomics
+DNSCurve
+Decision Linear assumption
+Decisional Diffie–Hellman assumption
+Deep Web (film)
+Double-spending
+Doubling-oriented Doche–Icart–Kohel curve
+ECC patents
+Economics of bitcoin
+EdDSA
+Edwards curve
+El Zonte
+Electrum (software)
+Elliptic Curve Digital Signature Algorithm
+Elliptic-curve Diffie–Hellman
+Elliptic-curve cryptography
+Enhanced privacy ID
+Environmental impact of bitcoin
+FourQ
+Hessian form of an elliptic curve
+Hyperelliptic curve cryptography
+Investigation of 2025 Czech government Bitcoin scandal
+Jacobian curve
+KCDSA
+Kodak KashMiner
+Legality of cryptocurrency by country or territory
+Lightning Network
+Luke Dashjr
+Lyn Alden
+MQV
+Mempool.space
+MicroStrategy
+Montgomery curve
+Mt. Gox
+OpenTimestamps
+Pairing-based cryptography
+Pineapple Fund
+Puzzle friendliness
+Rain (cryptocurrency exchange)
+Regulation of cryptocurrency
+Sakai–Kasahara scheme
+Samourai Wallet
+Schoof's algorithm
+Schoof–Elkies–Atkin algorithm
+SegWit
+Sub-group hiding
+Supersingular isogeny graph
+Table of costs of operations in elliptic curves
+Tate pairing
+Texas Strategic Bitcoin Reserve
+The Bitcoin Standard
+Tripling-oriented Doche–Icart–Kohel curve
+Twisted Edwards curve
+Twisted Hessian curves
+Twists of elliptic curves
+U.S. Strategic Bitcoin Reserve
+United States v. Gratkowski
+Uvita (Costa Rica)
+Visible Embryo Project
+Wei Dai
+XDH assumption
+## source: Wikipedia Category:Lattice theory (article titles)
+0,1-simple lattice
+1-in-3-SAT
+AND gate
+Absorption law
+Alfred Horn
+Algebraic normal form
+Analysis of Boolean functions
+Antimatroid
+Balanced Boolean function
+Bent function
+Binary decision diagram
+Birkhoff's representation theorem
+Bitwise operation
+Bitwise ternary logic instruction
+Bjarni Jónsson
+Boole's expansion theorem
+Boolean algebra
+Boolean algebra (structure)
+Boolean algebras canonically defined
+Boolean conjunctive query
+Boolean data type
+Boolean differential calculus
+Boolean domain
+Boolean expression
+Boolean function
+Boolean matrix
+Boolean prime ideal theorem
+Boolean ring
+Boolean satisfiability algorithm heuristics
+Boolean satisfiability problem
+Boolean-valued
+Boolean-valued function
+Boolean-valued model
+Booleo
+Bounded lattice
+Canonical normal form
+Cantor algebra
+Chaff algorithm
+Charles Sanders Peirce
+Cohen algebra
+Collapsing algebra
+Complemented lattice
+Complete Boolean algebra
+Complete lattice
+Congruence lattice problem
+Consensus theorem
+Continuous geometry
+Correlation immunity
+Dana Scott
+Davis–Putnam algorithm
+De Morgan algebra
+De Morgan's laws
+Dedekind number
+Dedekind–MacNeille completion
+Derivative algebra (abstract algebra)
+DiVincenzo's criteria
+Distributive lattice
+Division lattice
+Dominance order
+Dual lattice
+Duality theory for distributive lattices
+Esakia duality
+Evasive Boolean function
+Field of sets
+Finite lattice representation problem
+Flat lattice
+Formal concept analysis
+Formula game
+Free Boolean algebra
+Free lattice
+Functional completeness
+Garrett Birkhoff
+Geometric lattice
+George Boole
+Henry Wallman
+Heyting algebra
+Hilary Priestley
+Holland's embedding theorem
+Implicant
+Implication graph
+Inclusion (Boolean algebra)
+Interior algebra
+Ivan Rival
+John R. Isbell
+John von Neumann
+Join and meet
+Jon Folkman
+Karnaugh map
+Lattice (order)
+Lattice Miner
+Lattice of stable matchings
+Lattice of subgroups
+Lattice-based access control
+Laws of Form
+Logic alphabet
+Logic optimization
+Logic redundancy
+Logical matrix
+Maharam algebra
+Majority function
+Map of lattices
+Maximal semilattice quotient
+Median algebra
+Median graph
+Metric lattice
+Minimal axioms for Boolean algebra
+Modal algebra
+Modular lattice
+Monadic Boolean algebra
+Morgan Ward
+OR gate
+Ockham algebra
+Parity function
+Petrick's method
+Philip M. Whitman
+Planar SAT
+Poretsky's law of forms
+Product term
+Propositional directed acyclic graph
+Propositional formula
+Propositional logic
+Pseudocomplement
+Quine–McCluskey algorithm
+Random algebra
+Read-once function
+Relation algebra
+Residuated Boolean algebra
+Residuated lattice
+Richard J. Wood
+Robbins algebra
+Robert P. Dilworth
+Rudolf Wille
+Rvachev function
+Semilattice
+Semimodular lattice
+Sikidy
+Skew lattice
+Slim lattice
+Spectral space
+Stone algebra
+Stone space
+Stone's representation theorem for Boolean algebras
+Strong set order
+Subsumption lattice
+Supermodular function
+Supersolvable lattice
+Suslin algebra
+Symmetric Boolean function
+Tamari lattice
+Thoralf Skolem
+Tolerance relation
+Tonnetz
+Topkis's theorem
+Total operating characteristic
+True quantified Boolean formula
+Truth table
+Two-element Boolean algebra
+Unate function
+Union (set theory)
+Union-closed sets conjecture
+Vector logic
+XOR gate
+XOR-SAT
+Young's lattice
+Young–Fibonacci lattice
+Zhegalkin algebra
+Øystein Ore
+Łukasiewicz–Moisil algebra
+Σ-algebra
+## source: kernel (head nouns: assumption, problem)
+    54  cause problem
+    35  solve problem
+    33  avoid problem
+    20  make assumption
+    19  fix problem
+    18  common problem
+    18  known problem
+    15  under assumption
+    13  solves problem
+    13  performance problem
+    13  about problem
+    12  another problem
+    12  causes problem
+    12  address problem
+    12  into problem
+    12  you problem
+    11  security problem
+    10  real problem
+    10  big problem
+    10  parameter problem
+    10  caused problem
+     9  report problem
+     9  are problem
+     9  causing problem
+     9  reproduce problem
+     8  around problem
+     8  similar problem
+     8  where problem
+     8  debug problem
+     7  potential problem
+     7  solving problem
+     7  kind problem
+     7  debugging problem
+     7  serious problem
+     7  describe problem
+     7  down problem
+     7  encounter problem
+     6  major problem
+     6  makes assumption
+     6  inversion problem
+     6  avoids problem
+     6  corruption problem
+     6  but problem
+     6  lead problem
+     6  run into problem
+     5  break assumption
+     5  compatibility problem
+     5  following problem
+     5  was problem
+     5  detect problem
+     5  locking problem
+     5  cause performance problem
+     5  having problem
+     5  local assumption
+     5  hardware problem
+     5  kernel problem
+     5  possible problem
+     5  driver problem
+     4  fixed problem
+     4  case problem
+     4  biggest problem
+     4  bigger problem
+     4  safe assumption
+     4  transmit problem
+     4  indicate problem
+     4  concurrency problem
+     4  related problem
+     4  could cause problem
+     4  above assumption
+     4  making assumption
+     4  there are problem
+     4  obvious problem
+     4  once problem
+     4  fundamental problem
+     4  also problem
+     4  describing problem
+     4  reporting problem
+     4  reported problem
+     4  bugs assumption
+     4  above problem
+     4  scalability problem
+     3  experience problem
+     3  size problem
+     3  implicit assumption
+     3  endian problem
+     3  valid assumption
+     3  aliasing problem
+     3  packet transmit problem
+     3  fatal problem
+     3  ordering problem
+     3  becomes problem
+     3  sure problem
+     3  egg problem
+     3  type problem
+     3  timing problem
+     3  creates problem
+     3  priority inversion problem
+     3  system problem
+     3  file system problem
+     3  detected problem
+     3  network problem
+     3  might cause problem
+     3  we problem
+     3  send problem
+     3  are having problem
+     3  well problem
+     3  theoretical problem
+     3  diagnose problem
+     3  find problem
+     3  presents problem
+     3  solved problem
+     3  internal problem
+     3  face problem
+     3  fixes problem
+     3  original problem
+     3  out problem
+     3  severe problem
+     3  introduced problem
+     3  mitigate problem
+     3  make problem
+     3  you encounter problem
+     3  got problem
+     3  strong assumption
+     3  many problem
+     2  you experience problem
+     2  synchronization problem
+     2  further problem
+     2  latency problem
+     2  special problem
+     2  fragmentation problem
+     2  overflow problem
+     2  basic assumption
+     2  different problem
+     2  icmp parameter problem
+     2  send parameter problem
+     2  would cause problem
+     2  due problem
+     2  worse problem
+     2  alignment assumption
+     2  basic problem
+     2  really problem
+     2  noticeable problem
+     2  trivial problem
+     2  freepage counting problem
+     2  counting problem
+     2  following assumption
+     2  up problem
+     2  locking assumption
+     2  contention problem
+     2  coherency problem
+     2  files problem
+     2  null files problem
+     2  uaf problem
+     2  rectify problem
+     2  free problem
+     2  interesting problem
+     2  encounters problem
+     2  data fork problem
+     2  fork problem
+     2  look problem
+     2  enospc problem
+     2  unexpected problem
+     2  over problem
+     2  minor problem
+     2  prevent application problem
+     2  application problem
+     2  access problem
+     2  there problem
+     2  routing problem
+     2  exposed problem
+     2  bad problem
+     2  both problem
+     2  rounding problem
+     2  unnecessary assumption
+     2  complex problem
+     2  couple problem
+     2  reduce problem
+     2  usually problem
+     2  second problem
+     2  identifying problem
+     2  but assumption
+     2  investigating problem
+     2  avoid build problem
+     2  linux kernel problem
+     2  avoid known problem
+     2  build problem
+     2  matches problem
+     2  though problem
+     2  troubleshoot problem
+     2  boot problem
+     2  firmware problem
+     2  file problem
+     2  shows problem
+     2  wrong assumption
+     2  various problem
+     2  most common problem
+     2  general problem
+     2  sometimes problem
+     2  become problem
+     2  main problem
+     2  introduces another problem
+     2  fixing problem
+     2  been problem
+     2  neutralize problem
+     2  obscure problem
+     2  indicates problem
+     2  resolve problem
+     2  fewer problem
+     2  scsi problem
+     2  source problem
+     2  sharing problem
+     2  most scsi problem
+     2  often causes problem
+     2  pci bus problem
+     2  scsi bus problem
+     2  bus problem
+     2  default problem
+     2  overall problem
+     2  makes problem
+     2  resolves problem
+     2  layer problem
+     2  eliminate problem
+     2  expect problem
+     2  cpu-hotplug problem
+     2  explain problem
+     2  spot problem
+     2  addressing problem
+     2  alleviate problem
+     2  my problem
+     2  arch problem
+     2  aba problem
+     2  immediate problem
+     2  sorts problem
+     2  huge problem
+     2  balancing problem
+     2  explaining problem
+     2  correct problem
+     2  false assumption
+     2  indicate temporary problem
+     2  temporary problem
+     2  translation problem
+     2  subtle problem
+     2  actual problem
+     2  additional problem
+## source: src/linux (head nouns: assumption, problem)
+## source: src/openjdk (head nouns: assumption, problem)
+     4  make assumption
+     3  cause problem
+     2  mesh assumption
+     2  creates problem
+     2  aba problem

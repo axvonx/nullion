@@ -1,0 +1,75 @@
+{
+ "error": "fft-algorithm: only 5 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "plan": {
+  "heads": [
+   "FFT",
+   "FFT algorithm",
+   "split-radix",
+   "radix-2",
+   "radix-4",
+   "Winograd",
+   "Rader"
+  ],
+  "trees": [
+   "src/llvm",
+   "src/linux",
+   "src/cpython",
+   "src/openjdk",
+   "kernel"
+  ],
+  "wiki": [
+   "Category:Number theoretic algorithms"
+  ],
+  "covers": {
+   "Cooley-Tukey": [
+    "src/llvm",
+    "src/linux",
+    "src/cpython",
+    "kernel"
+   ],
+   "radix-n families": [
+    "src/llvm",
+    "src/cpython",
+    "src/openjdk"
+   ],
+   "split-radix": [
+    "src/linux",
+    "src/llvm"
+   ],
+   "Bluestein": [
+    "src/llvm",
+    "src/cpython"
+   ],
+   "Rader": [
+    "src/llvm",
+    "src/cpython"
+   ],
+   "prime-factor": [
+    "src/llvm",
+    "src/linux"
+   ],
+   "Winograd": [
+    "src/llvm",
+    "src/linux",
+    "src/cpython"
+   ],
+   "Bruun and Goertzel": [
+    "src/linux",
+    "src/llvm"
+   ],
+   "number-theoretic": [
+    "Category:Number theoretic algorithms",
+    "src/llvm"
+   ],
+   "pruned and real-input": [
+    "src/linux",
+    "src/llvm",
+    "src/cpython"
+   ]
+  },
+  "context": [
+   "FFT",
+   "Fourier"
+  ]
+ }
+}

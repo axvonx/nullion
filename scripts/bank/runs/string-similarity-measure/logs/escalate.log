@@ -1,0 +1,18 @@
+--- gemini via claude:claude-haiku-5-5 call, 43s, exit 0, prompt 4528 chars, stdout 1824 chars
+commas. Please run the validation once on both files.
+
+Decisions:
+
+- **Merged pairs (one entry each):**
+  - OSA distance and Optimal string alignment distance became "Optimal string alignment distance", with aliases "OSA" and "OSA distance". Judge: race.
+  - Dice-Sørensen and Sorensen-Dice became "Sorensen-Dice coefficient", with aliases "Dice-Sørensen coefficient" and "Dice coefficient". Judge: npe.
+- **Batch-backed:** Lee distance (Wikipedia Similarity measures), kept as heisenbug. Its evidence line is present in `batch-00.txt`.
+- **Memory-only, kept:** Needleman-Wunsch, Smith-Waterman, Gotoh's algorithm, Monge-Elkan, Soft TF-IDF, Sift4, Bag distance, Ochiai coefficient, Editex, q-gram distance, Normalized compression distance (alias "NCD"), and Strike a Match. Each is a real, named measure that the scope spec lists under In or as a sub-kind. Their `why` fields say the evidence is memory and the spec lists them. The batch file has no source line for them, so the scope spec is the only backing. Please check this if you want a stricter source rule.
+- **Tiers:** I used the judge tiers from the scope spec's examples, except Lee distance (not in the examples) and OSA (race, since few programmers know it).
+- **Aliases file:** `{}`. The bank has no tiered answers yet, so there are no existing answers to attach aliases to.
+
+Files written:
+- `scripts/bank/mined/string-similarity-measure/resolved-candidates.json`
+- `scripts/bank/mined/string-similarity-measure/resolved-aliases.json`
+
+

@@ -1,0 +1,514 @@
+[
+ {
+  "name": "objdump",
+  "aliases": [
+   "GNU objdump"
+  ],
+  "sub_kind": "native disassemblers",
+  "depth": "common"
+ },
+ {
+  "name": "Ghidra",
+  "aliases": [
+   "NSA Ghidra",
+   "Ghidra decompiler"
+  ],
+  "sub_kind": "full reverse-engineering suites with decompilers",
+  "depth": "common"
+ },
+ {
+  "name": "IDA Pro",
+  "aliases": [
+   "IDA",
+   "IDA Pro Hex-Rays"
+  ],
+  "sub_kind": "native disassemblers",
+  "depth": "common"
+ },
+ {
+  "name": "Binary Ninja",
+  "aliases": [
+   "Binja",
+   "BinaryNinja"
+  ],
+  "sub_kind": "native disassemblers",
+  "depth": "common"
+ },
+ {
+  "name": "javap",
+  "aliases": [
+   "javap -c",
+   "Java class file disassembler"
+  ],
+  "sub_kind": "JVM bytecode",
+  "depth": "common"
+ },
+ {
+  "name": "jadx",
+  "aliases": [
+   "JADX",
+   "jadx-gui"
+  ],
+  "sub_kind": "Android Dalvik",
+  "depth": "common"
+ },
+ {
+  "name": "ILSpy",
+  "aliases": [
+   "ILSpy decompiler"
+  ],
+  "sub_kind": ".NET CIL",
+  "depth": "common"
+ },
+ {
+  "name": "dnSpy",
+  "aliases": [
+   "dnSpy.exe"
+  ],
+  "sub_kind": ".NET CIL",
+  "depth": "common"
+ },
+ {
+  "name": "JD-GUI",
+  "aliases": [
+   "JD GUI",
+   "Java Decompiler GUI"
+  ],
+  "sub_kind": "JVM bytecode",
+  "depth": "common"
+ },
+ {
+  "name": "Hex-Rays",
+  "aliases": [
+   "Hex-Rays decompiler",
+   "HexRays"
+  ],
+  "sub_kind": "native decompilers",
+  "depth": "common"
+ },
+ {
+  "name": "radare2",
+  "aliases": [
+   "r2",
+   "radare"
+  ],
+  "sub_kind": "native disassemblers",
+  "depth": "common"
+ },
+ {
+  "name": "Capstone",
+  "aliases": [
+   "capstone engine",
+   "Capstone disassembly framework"
+  ],
+  "sub_kind": "disassembly engines",
+  "depth": "common"
+ },
+ {
+  "name": "uncompyle6",
+  "aliases": [
+   "uncompyle"
+  ],
+  "sub_kind": "Python bytecode",
+  "depth": "common"
+ },
+ {
+  "name": "CFR",
+  "aliases": [
+   "CFR Java decompiler",
+   "Class File Reader"
+  ],
+  "sub_kind": "JVM bytecode",
+  "depth": "common"
+ },
+ {
+  "name": "baksmali",
+  "aliases": [
+   "baksmali disassembler"
+  ],
+  "sub_kind": "Android Dalvik",
+  "depth": "common"
+ },
+ {
+  "name": "ndisasm",
+  "aliases": [
+   "NASM ndisasm",
+   "ndisasm (NASM)"
+  ],
+  "sub_kind": "native disassemblers",
+  "depth": "mid"
+ },
+ {
+  "name": "Hopper",
+  "aliases": [
+   "Hopper Disassembler",
+   "Hopper v4"
+  ],
+  "sub_kind": "native disassemblers",
+  "depth": "mid"
+ },
+ {
+  "name": "rizin",
+  "aliases": [
+   "rizin disassembler"
+  ],
+  "sub_kind": "native disassemblers",
+  "depth": "mid"
+ },
+ {
+  "name": "LLVM MC",
+  "aliases": [
+   "llvm-mc",
+   "LLVM MC disassembler"
+  ],
+  "sub_kind": "disassembly engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Zydis",
+  "aliases": [
+   "Zydis disassembler library"
+  ],
+  "sub_kind": "disassembly engines",
+  "depth": "mid"
+ },
+ {
+  "name": "RetDec",
+  "aliases": [
+   "Retargetable Decompiler",
+   "retdec"
+  ],
+  "sub_kind": "native decompilers",
+  "depth": "mid"
+ },
+ {
+  "name": "Snowman",
+  "aliases": [
+   "Snowman decompiler"
+  ],
+  "sub_kind": "native decompilers",
+  "depth": "mid"
+ },
+ {
+  "name": "Procyon",
+  "aliases": [
+   "Procyon decompiler",
+   "procyon-decompiler"
+  ],
+  "sub_kind": "JVM bytecode",
+  "depth": "mid"
+ },
+ {
+  "name": "Fernflower",
+  "aliases": [
+   "FernFlower",
+   "IntelliJ Fernflower"
+  ],
+  "sub_kind": "JVM bytecode",
+  "depth": "mid"
+ },
+ {
+  "name": "dexdump",
+  "aliases": [
+   "dexdump tool",
+   "Android dexdump"
+  ],
+  "sub_kind": "Android Dalvik",
+  "depth": "mid"
+ },
+ {
+  "name": "ildasm",
+  "aliases": [
+   "IL Disassembler",
+   "ildasm.exe"
+  ],
+  "sub_kind": ".NET CIL",
+  "depth": "mid"
+ },
+ {
+  "name": "pycdas",
+  "aliases": [
+   "pycdas disassembler"
+  ],
+  "sub_kind": "Python bytecode",
+  "depth": "mid"
+ },
+ {
+  "name": "decompyle3",
+  "aliases": [
+   "decompyle3 decompiler"
+  ],
+  "sub_kind": "Python bytecode",
+  "depth": "mid"
+ },
+ {
+  "name": "pycdc",
+  "aliases": [
+   "pycdc decompiler",
+   "Python bytecode decompiler C++"
+  ],
+  "sub_kind": "Python bytecode",
+  "depth": "mid"
+ },
+ {
+  "name": "Boomerang",
+  "aliases": [
+   "Boomerang decompiler"
+  ],
+  "sub_kind": "native decompilers",
+  "depth": "mid"
+ },
+ {
+  "name": "r2ghidra",
+  "aliases": [
+   "r2ghidra plugin"
+  ],
+  "sub_kind": "native decompilers",
+  "depth": "mid"
+ },
+ {
+  "name": "JD-Core",
+  "aliases": [
+   "JD Core",
+   "jd-core"
+  ],
+  "sub_kind": "JVM bytecode",
+  "depth": "mid"
+ },
+ {
+  "name": "distorm",
+  "aliases": [
+   "diStorm",
+   "distorm3"
+  ],
+  "sub_kind": "disassembly engines",
+  "depth": "mid"
+ },
+ {
+  "name": "udis86",
+  "aliases": [
+   "udis86 disassembler",
+   "libudis86"
+  ],
+  "sub_kind": "disassembly engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Cutter",
+  "aliases": [
+   "Cutter GUI",
+   "radare2 Cutter"
+  ],
+  "sub_kind": "native disassemblers",
+  "depth": "mid"
+ },
+ {
+  "name": "Krakatau",
+  "aliases": [
+   "Krakatau disassembler"
+  ],
+  "sub_kind": "JVM bytecode",
+  "depth": "deep"
+ },
+ {
+  "name": "rellic",
+  "aliases": [
+   "rellic decompiler"
+  ],
+  "sub_kind": "native decompilers",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel XED",
+  "aliases": [
+   "XED",
+   "X86 Encoder Decoder",
+   "Intel X86 Encoder Decoder"
+  ],
+  "sub_kind": "disassembly engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Miasm",
+  "aliases": [
+   "Miasm framework"
+  ],
+  "sub_kind": "disassembly engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Reko",
+  "aliases": [
+   "Decompiler reko",
+   "reko decompiler"
+  ],
+  "sub_kind": "native decompilers",
+  "depth": "deep"
+ },
+ {
+  "name": "Androguard",
+  "aliases": [
+   "androguard"
+  ],
+  "sub_kind": "Android Dalvik",
+  "depth": "deep"
+ },
+ {
+  "name": "Reflector",
+  "aliases": [
+   "Red Gate Reflector",
+   ".NET Reflector"
+  ],
+  "sub_kind": ".NET CIL",
+  "depth": "deep"
+ },
+ {
+  "name": "dotPeek",
+  "aliases": [
+   "JetBrains dotPeek"
+  ],
+  "sub_kind": ".NET CIL",
+  "depth": "deep"
+ },
+ {
+  "name": "monodis",
+  "aliases": [
+   "Mono monodis"
+  ],
+  "sub_kind": ".NET CIL",
+  "depth": "deep"
+ },
+ {
+  "name": "uncompyle2",
+  "aliases": [
+   "uncompyle2 decompiler"
+  ],
+  "sub_kind": "Python bytecode",
+  "depth": "deep"
+ },
+ {
+  "name": "xdis",
+  "aliases": [
+   "xdis library",
+   "Python xdis"
+  ],
+  "sub_kind": "Python bytecode",
+  "depth": "deep"
+ },
+ {
+  "name": "Recaf",
+  "aliases": [
+   "Recaf decompiler"
+  ],
+  "sub_kind": "JVM bytecode",
+  "depth": "deep"
+ },
+ {
+  "name": "JBytecodeViewer",
+  "aliases": [
+   "Java Bytecode Viewer",
+   "JByteCodeViewer"
+  ],
+  "sub_kind": "JVM bytecode",
+  "depth": "deep"
+ },
+ {
+  "name": "WDasm",
+  "aliases": [
+   "WDASM",
+   "Windows disassembler WDasm"
+  ],
+  "sub_kind": "native disassemblers",
+  "depth": "deep"
+ },
+ {
+  "name": "Sourcer",
+  "aliases": [
+   "Sourcer disassembler"
+  ],
+  "sub_kind": "native disassemblers",
+  "depth": "deep"
+ },
+ {
+  "name": "da65",
+  "aliases": [
+   "cc65 da65"
+  ],
+  "sub_kind": "native disassemblers",
+  "depth": "deep"
+ },
+ {
+  "name": "JAD",
+  "aliases": [
+   "JAD decompiler",
+   "Java Decompiler JAD"
+  ],
+  "sub_kind": "JVM bytecode",
+  "depth": "deep"
+ },
+ {
+  "name": "DJ Java Decompiler",
+  "aliases": [
+   "DJ decompiler"
+  ],
+  "sub_kind": "JVM bytecode",
+  "depth": "deep"
+ },
+ {
+  "name": "JODE",
+  "aliases": [
+   "JODE decompiler"
+  ],
+  "sub_kind": "JVM bytecode",
+  "depth": "deep"
+ },
+ {
+  "name": "llvm-objdump",
+  "aliases": [
+   "LLVM objdump"
+  ],
+  "sub_kind": "native disassemblers",
+  "depth": "deep"
+ },
+ {
+  "name": "decompyle6",
+  "aliases": [
+   "decompyle6 decompiler"
+  ],
+  "sub_kind": "Python bytecode",
+  "depth": "deep"
+ },
+ {
+  "name": "iced-x86",
+  "aliases": [
+   "iced",
+   "iced x86 disassembler"
+  ],
+  "sub_kind": "disassembly engines",
+  "depth": "deep"
+ },
+ {
+  "name": "bddisasm",
+  "aliases": [
+   "Bitdefender disassembler"
+  ],
+  "sub_kind": "disassembly engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Vineflower",
+  "aliases": [
+   "vineflower decompiler"
+  ],
+  "sub_kind": "JVM bytecode",
+  "depth": "deep"
+ },
+ {
+  "name": "dissy",
+  "aliases": [
+   "Dissy GUI"
+  ],
+  "sub_kind": "native disassemblers",
+  "depth": "deep"
+ }
+]

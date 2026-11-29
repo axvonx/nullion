@@ -1,0 +1,25 @@
+{
+  "documentation-generator": [
+    {"name": "DITA Open Toolkit", "aliases": ["dita-ot"], "judge": "race", "confidence": "low", "why": "DITA publishing toolkit; builds docs from DITA source but is close to a format converter, so a person should rule"},
+    {"name": "DocFX", "aliases": [], "judge": "leak", "why": "Microsoft .NET documentation generator; scope sub-kind (memory, not in batch)"},
+    {"name": "Imagix 4D", "aliases": [], "judge": "heisenbug", "why": "C/C++ source analysis and documentation generator (Wikipedia documentation-generators category)"},
+    {"name": "TestDox", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "generates readable test documentation from test names; a report format as much as a doc generator"},
+    {"name": "Noweb", "aliases": [], "judge": "heisenbug", "why": "literate-programming tool that weaves documentation from source (Wikipedia documentation-generators category)"},
+    {"name": "Epydoc", "aliases": [], "judge": "leak", "why": "historical Python API documentation generator; scope example (memory, not in batch)"},
+    {"name": "gtk-doc", "aliases": [], "judge": "leak", "why": "GNOME C library documentation generator; scope sub-kind (memory, not in batch)"},
+    {"name": "Widdershins", "aliases": [], "judge": "leak", "why": "OpenAPI to Markdown reference generator; scope example (memory, not in batch)"},
+    {"name": "Redoc", "aliases": [], "judge": "leak", "why": "OpenAPI reference renderer; scope sub-kind (memory, not in batch)"},
+    {"name": "TypeDoc", "aliases": [], "judge": "npe", "why": "TypeScript API documentation generator; scope example (memory, not in batch)"},
+    {"name": "rustdoc", "aliases": [], "judge": "npe", "why": "Rust's built-in documentation generator; scope example (memory, not in batch)"},
+    {"name": "godoc", "aliases": [], "judge": "npe", "why": "Go's documentation generator; scope sub-kind (memory, not in batch)"},
+    {"name": "Docusaurus", "aliases": [], "judge": "npe", "why": "documentation-site builder; scope example (memory, not in batch)"},
+    {"name": "VitePress", "aliases": [], "judge": "npe", "why": "Vue documentation-site builder; scope sub-kind (memory, not in batch)"},
+    {"name": "Antora", "aliases": [], "judge": "race", "why": "documentation-site builder from AsciiDoc source trees; scope example (memory, not in batch)"},
+    {"name": "Docsify", "aliases": [], "judge": "race", "why": "documentation-site generator; scope example (memory, not in batch)"},
+    {"name": "pod2man", "aliases": [], "judge": "race", "why": "Perl man-page generator; scope example (memory, not in batch)"},
+    {"name": "ronn", "aliases": [], "judge": "race", "why": "Markdown man-page generator; scope example (memory, not in batch)"},
+    {"name": "DocBook XSL stylesheets", "aliases": [], "judge": "heisenbug", "why": "XSL stylesheets that build man pages and docs from DocBook source; scope sub-kind (memory, not in batch)"},
+    {"name": "makeinfo", "aliases": [], "judge": "heisenbug", "why": "Texinfo info-manual builder; scope example (memory, not in batch)"},
+    {"name": "pve-doc-generator", "aliases": [], "judge": "heisenbug", "confidence": "low", "why": "Proxmox's own API documentation generator (Repology package name); a project-internal tool, so a person should rule"}
+  ]
+}

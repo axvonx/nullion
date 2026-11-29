@@ -1,0 +1,21 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py acpi-table /Users/axvon/nullion/scripts/bank/mined/acpi-table/final.json /Users/axvon/nullion/scripts/bank/mined/acpi-table/agreed /Users/axvon/nullion/scripts/bank/mined/acpi-table/resolved  [0s, exit 0]
+acpi-table: 38 new candidates -> /Users/axvon/nullion/scripts/bank/mined/acpi-table/final.json; 0 aliases added to bank/hardware-security-history/acpi-table.md
+
+--- haiku call, 5s, exit 0, prompt 3559 chars, stdout 53 chars
+{"bitflip": "PMTT", "womm": ["BGRT", "SLIC", "SPCR"]}
+stderr: usage: 2882 in, 715 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/acpi-table/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+acpi-table: filled 38 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  01:55:31
+   Duration  181ms (transform 53%, tests 27%, import 18%, worker 1%)
+
+

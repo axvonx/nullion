@@ -1,0 +1,146 @@
+{
+ "profiler": [
+  {
+   "name": "perf",
+   "aliases": [
+    "Perf (Linux)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Perf (Linux)",
+   "why": "Linux's built-in sampling and counter profiler"
+  },
+  {
+   "name": "Gprof",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Gprof",
+   "why": "classic Unix call-graph profiler"
+  },
+  {
+   "name": "cProfile",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "cProfile",
+   "why": "CPython's built-in deterministic profiler module"
+  },
+  {
+   "name": "Valgrind",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Valgrind",
+   "why": "instrumentation suite whose tools profile and check memory"
+  },
+  {
+   "name": "Instruments",
+   "aliases": [
+    "Instruments (software)"
+   ],
+   "judge": "npe",
+   "evidence": "Instruments (software)",
+   "why": "macOS system-level profiling tool"
+  },
+  {
+   "name": "Flame graph",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Flame graph",
+   "why": "named visualization of sampled profiler stacks"
+  },
+  {
+   "name": "JProfiler",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JProfiler",
+   "why": "commercial Java profiler"
+  },
+  {
+   "name": "OProfile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OProfile",
+   "why": "Linux system-wide sampling profiler"
+  },
+  {
+   "name": "Pin",
+   "aliases": [
+    "Pin (computer program)"
+   ],
+   "judge": "race",
+   "evidence": "Pin (computer program)",
+   "why": "dynamic binary instrumentation tool used for profiling"
+  },
+  {
+   "name": "VTune",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VTune",
+   "why": "Intel's sampling and hardware-counter profiler"
+  },
+  {
+   "name": "VisualVM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "VisualVM",
+   "why": "Java profiling and monitoring GUI"
+  },
+  {
+   "name": "Scalasca",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scalasca",
+   "why": "HPC performance analysis toolset"
+  },
+  {
+   "name": "VSTS Profiler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VSTS Profiler",
+   "why": "Visual Studio Team System profiler"
+  },
+  {
+   "name": "AQtime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AQtime",
+   "why": "Windows profiler by AutomatedQA"
+  },
+  {
+   "name": "AMD CodeAnalyst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AMD CodeAnalyst",
+   "why": "AMD's x86 code profiler"
+  },
+  {
+   "name": "Arm MAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arm MAP",
+   "why": "Arm's parallel-code profiler"
+  },
+  {
+   "name": "Blackfire Profiler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blackfire Profiler",
+   "why": "PHP profiler"
+  },
+  {
+   "name": "Firefox Profiler",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "firefox profiler",
+   "why": "web-based profiler UI for sampled traces"
+  }
+ ],
+ "womm_candidates": [
+  "Pin",
+  "Scalasca",
+  "AQtime"
+ ],
+ "bitflip_candidates": [
+  "Arm MAP",
+  "VSTS Profiler",
+  "AMD CodeAnalyst"
+ ]
+}

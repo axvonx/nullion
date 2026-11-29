@@ -1,0 +1,56 @@
+[
+ {
+  "name": "A2DP",
+  "aliases": [
+   "Advanced Audio Distribution",
+   "Advanced Audio Distribution Profile",
+   "A2DP Profile"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "HFP",
+  "aliases": [
+   "Hands-Free",
+   "Hands-Free Profile",
+   "Hands Free Profile",
+   "HFP Profile"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "HID",
+  "aliases": [
+   "Human Interface Device",
+   "Human Interface Device Profile",
+   "HID Profile"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SPP",
+  "aliases": [
+   "Serial Port",
+   "Serial Port Profile",
+   "SPP Profile"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "HSP",
+  "aliases": [
+   "Headset Profile",
+   "HSP Profile"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FTP",
+  "aliases": [
+   "File Transfer",
+   "File Transfer Profile",
+   "FTP Profile"
+  ],
+  "tier": "npe"
+ }
+]

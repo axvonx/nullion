@@ -1,0 +1,29 @@
+{
+ "bug-tracker": [
+  {
+   "name": "Bugzilla",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GitHub Issues",
+   "aliases": [
+    "GitHub issue tracker"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Trac",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mantis Bug Tracker",
+   "aliases": [
+    "Mantis",
+    "MantisBT"
+   ],
+   "judge": "off-by-one"
+  }
+ ]
+}

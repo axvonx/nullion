@@ -1,0 +1,558 @@
+[
+ {
+  "name": "RIP",
+  "aliases": [
+   "Routing Information Protocol",
+   "rip"
+  ],
+  "sub_kind": "Interior gateway protocols",
+  "depth": "common"
+ },
+ {
+  "name": "RIPv2",
+  "aliases": [
+   "RIP v2",
+   "RIP-2",
+   "RIP version 2"
+  ],
+  "sub_kind": "Interior gateway protocols",
+  "depth": "common"
+ },
+ {
+  "name": "OSPF",
+  "aliases": [
+   "Open Shortest Path First",
+   "OSPFv2",
+   "OSPF v2"
+  ],
+  "sub_kind": "Interior gateway protocols",
+  "depth": "common"
+ },
+ {
+  "name": "OSPFv3",
+  "aliases": [
+   "OSPF v3",
+   "OSPF for IPv6"
+  ],
+  "sub_kind": "Interior gateway protocols",
+  "depth": "common"
+ },
+ {
+  "name": "IS-IS",
+  "aliases": [
+   "ISIS",
+   "Intermediate System to Intermediate System",
+   "IS IS"
+  ],
+  "sub_kind": "Interior gateway protocols",
+  "depth": "common"
+ },
+ {
+  "name": "EIGRP",
+  "aliases": [
+   "Enhanced Interior Gateway Routing Protocol",
+   "Enhanced IGRP",
+   "E-IGRP"
+  ],
+  "sub_kind": "Interior gateway protocols",
+  "depth": "common"
+ },
+ {
+  "name": "BGP",
+  "aliases": [
+   "Border Gateway Protocol"
+  ],
+  "sub_kind": "Exterior gateway protocols",
+  "depth": "common"
+ },
+ {
+  "name": "BGP-4",
+  "aliases": [
+   "BGP4",
+   "BGPv4",
+   "BGP version 4"
+  ],
+  "sub_kind": "Exterior gateway protocols",
+  "depth": "common"
+ },
+ {
+  "name": "MP-BGP",
+  "aliases": [
+   "Multiprotocol BGP",
+   "MP BGP",
+   "BGP-MP",
+   "Multiprotocol Extensions for BGP"
+  ],
+  "sub_kind": "Exterior gateway protocols",
+  "depth": "common"
+ },
+ {
+  "name": "PIM-SM",
+  "aliases": [
+   "Protocol Independent Multicast Sparse Mode",
+   "PIM sparse mode",
+   "PIM-Sparse Mode"
+  ],
+  "sub_kind": "Multicast routing",
+  "depth": "common"
+ },
+ {
+  "name": "AODV",
+  "aliases": [
+   "Ad hoc On-demand Distance Vector",
+   "Ad-hoc On-demand Distance Vector",
+   "Ad hoc On Demand Distance Vector"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "common"
+ },
+ {
+  "name": "OLSR",
+  "aliases": [
+   "Optimized Link State Routing",
+   "Optimised Link State Routing",
+   "OLSRv1"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "common"
+ },
+ {
+  "name": "B.A.T.M.A.N.",
+  "aliases": [
+   "BATMAN",
+   "batman-adv",
+   "BATMAN-adv",
+   "B.A.T.M.A.N. advanced",
+   "Better Approach To Mobile Ad-hoc Networking"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "common"
+ },
+ {
+  "name": "RPL",
+  "aliases": [
+   "IPv6 Routing Protocol for Low-Power and Lossy Networks",
+   "Routing Protocol for Low Power and Lossy Networks",
+   "Routing Protocol for Low-Power and Lossy Networks"
+  ],
+  "sub_kind": "Sensor and low-power networks",
+  "depth": "common"
+ },
+ {
+  "name": "SRv6",
+  "aliases": [
+   "Segment Routing over IPv6",
+   "SRv6 segment routing",
+   "Segment Routing v6"
+  ],
+  "sub_kind": "Segment routing architectures",
+  "depth": "common"
+ },
+ {
+  "name": "IGRP",
+  "aliases": [
+   "Interior Gateway Routing Protocol",
+   "Cisco IGRP"
+  ],
+  "sub_kind": "Interior gateway protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "RIPng",
+  "aliases": [
+   "RIP next generation",
+   "RIP for IPv6",
+   "RIPng for IPv6"
+  ],
+  "sub_kind": "Interior gateway protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "Babel",
+  "aliases": [
+   "Babel routing protocol",
+   "Babel Routing Protocol"
+  ],
+  "sub_kind": "Interior gateway protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "EGP",
+  "aliases": [
+   "Exterior Gateway Protocol",
+   "Exterior Gateway Protocol EGP"
+  ],
+  "sub_kind": "Exterior gateway protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "IDRP",
+  "aliases": [
+   "Inter-Domain Routing Protocol",
+   "ISO IDRP",
+   "ISO Inter-Domain Routing Protocol"
+  ],
+  "sub_kind": "Exterior gateway protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "PIM-DM",
+  "aliases": [
+   "Protocol Independent Multicast Dense Mode",
+   "PIM dense mode",
+   "PIM-Dense Mode"
+  ],
+  "sub_kind": "Multicast routing",
+  "depth": "mid"
+ },
+ {
+  "name": "MSDP",
+  "aliases": [
+   "Multicast Source Discovery Protocol"
+  ],
+  "sub_kind": "Multicast routing",
+  "depth": "mid"
+ },
+ {
+  "name": "DVMRP",
+  "aliases": [
+   "Distance Vector Multicast Routing Protocol"
+  ],
+  "sub_kind": "Multicast routing",
+  "depth": "mid"
+ },
+ {
+  "name": "MOSPF",
+  "aliases": [
+   "Multicast OSPF",
+   "Multicast Extensions to OSPF"
+  ],
+  "sub_kind": "Multicast routing",
+  "depth": "mid"
+ },
+ {
+  "name": "DSDV",
+  "aliases": [
+   "Destination-Sequenced Distance Vector",
+   "Destination Sequenced Distance Vector"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "mid"
+ },
+ {
+  "name": "DSR",
+  "aliases": [
+   "Dynamic Source Routing"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "mid"
+ },
+ {
+  "name": "ZRP",
+  "aliases": [
+   "Zone Routing Protocol"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "mid"
+ },
+ {
+  "name": "HWMP",
+  "aliases": [
+   "Hybrid Wireless Mesh Protocol",
+   "802.11s HWMP"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "mid"
+ },
+ {
+  "name": "TBRPF",
+  "aliases": [
+   "Topology Broadcast based on Reverse-Path Forwarding"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "mid"
+ },
+ {
+  "name": "Directed Diffusion",
+  "aliases": [
+   "directed diffusion"
+  ],
+  "sub_kind": "Sensor and low-power networks",
+  "depth": "mid"
+ },
+ {
+  "name": "LEACH",
+  "aliases": [
+   "Low-Energy Adaptive Clustering Hierarchy",
+   "Low Energy Adaptive Clustering Hierarchy"
+  ],
+  "sub_kind": "Sensor and low-power networks",
+  "depth": "mid"
+ },
+ {
+  "name": "IPX RIP",
+  "aliases": [
+   "Novell IPX RIP",
+   "IPX Routing Information Protocol",
+   "NetWare RIP"
+  ],
+  "sub_kind": "Legacy and vendor stacks",
+  "depth": "mid"
+ },
+ {
+  "name": "RTMP",
+  "aliases": [
+   "AppleTalk RTMP",
+   "Routing Table Maintenance Protocol",
+   "AppleTalk Routing Table Maintenance Protocol"
+  ],
+  "sub_kind": "Legacy and vendor stacks",
+  "depth": "mid"
+ },
+ {
+  "name": "NLSP",
+  "aliases": [
+   "NetWare Link Services Protocol",
+   "Novell NLSP"
+  ],
+  "sub_kind": "Legacy and vendor stacks",
+  "depth": "mid"
+ },
+ {
+  "name": "SR-MPLS",
+  "aliases": [
+   "Segment Routing MPLS",
+   "SR MPLS",
+   "Segment Routing over MPLS"
+  ],
+  "sub_kind": "Segment routing architectures",
+  "depth": "mid"
+ },
+ {
+  "name": "DECnet Phase IV routing",
+  "aliases": [
+   "DECnet Phase IV",
+   "DECnet IV routing",
+   "DNA routing",
+   "DECnet routing"
+  ],
+  "sub_kind": "Legacy and vendor stacks",
+  "depth": "deep"
+ },
+ {
+  "name": "XNS RIP",
+  "aliases": [
+   "Xerox Network Systems RIP",
+   "XNS Routing Information Protocol"
+  ],
+  "sub_kind": "Legacy and vendor stacks",
+  "depth": "deep"
+ },
+ {
+  "name": "BGMP",
+  "aliases": [
+   "Border Gateway Multicast Protocol"
+  ],
+  "sub_kind": "Multicast routing",
+  "depth": "deep"
+ },
+ {
+  "name": "HSLS",
+  "aliases": [
+   "Hazy Sighted Link State",
+   "Hazy-Sighted Link State"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "deep"
+ },
+ {
+  "name": "OLSRv2",
+  "aliases": [
+   "OLSR version 2",
+   "Optimized Link State Routing version 2",
+   "OLSR v2"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "deep"
+ },
+ {
+  "name": "AOMDV",
+  "aliases": [
+   "Ad hoc On-demand Multipath Distance Vector",
+   "AOMDV routing"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "deep"
+ },
+ {
+  "name": "AURP",
+  "aliases": [
+   "AppleTalk Update-based Routing Protocol",
+   "AppleTalk Update Routing Protocol"
+  ],
+  "sub_kind": "Legacy and vendor stacks",
+  "depth": "deep"
+ },
+ {
+  "name": "VRTP",
+  "aliases": [
+   "VINES Routing Table Protocol",
+   "Banyan VINES Routing Table Protocol",
+   "VINES RTP"
+  ],
+  "sub_kind": "Legacy and vendor stacks",
+  "depth": "deep"
+ },
+ {
+  "name": "ISO-IGRP",
+  "aliases": [
+   "ISO IGRP",
+   "ISO Interior Gateway Routing Protocol"
+  ],
+  "sub_kind": "Legacy and vendor stacks",
+  "depth": "deep"
+ },
+ {
+  "name": "DCN HELLO",
+  "aliases": [
+   "HELLO protocol",
+   "HELLO routing protocol",
+   "DCN Hello"
+  ],
+  "sub_kind": "Interior gateway protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "IDPR",
+  "aliases": [
+   "Inter-Domain Policy Routing",
+   "Inter-Domain Policy Routing Protocol"
+  ],
+  "sub_kind": "Exterior gateway protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "CBT",
+  "aliases": [
+   "Core Based Trees",
+   "Core-Based Trees"
+  ],
+  "sub_kind": "Multicast routing",
+  "depth": "deep"
+ },
+ {
+  "name": "BIDIR-PIM",
+  "aliases": [
+   "Bidirectional PIM",
+   "PIM bidir",
+   "Bidirectional Protocol Independent Multicast"
+  ],
+  "sub_kind": "Multicast routing",
+  "depth": "deep"
+ },
+ {
+  "name": "PIM-SSM",
+  "aliases": [
+   "Source-Specific Multicast PIM",
+   "PIM Source-Specific Multicast"
+  ],
+  "sub_kind": "Multicast routing",
+  "depth": "deep"
+ },
+ {
+  "name": "GPSR",
+  "aliases": [
+   "Greedy Perimeter Stateless Routing"
+  ],
+  "sub_kind": "Sensor and low-power networks",
+  "depth": "deep"
+ },
+ {
+  "name": "CTP",
+  "aliases": [
+   "Collection Tree Protocol"
+  ],
+  "sub_kind": "Sensor and low-power networks",
+  "depth": "deep"
+ },
+ {
+  "name": "AODVv2",
+  "aliases": [
+   "AODV version 2",
+   "AODV-bis",
+   "Dynamic MANET On-demand"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "deep"
+ },
+ {
+  "name": "LAR",
+  "aliases": [
+   "Location-Aided Routing",
+   "Location Aided Routing"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "deep"
+ },
+ {
+  "name": "FSR",
+  "aliases": [
+   "Fisheye State Routing",
+   "Fish-eye State Routing"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "deep"
+ },
+ {
+  "name": "CGSR",
+  "aliases": [
+   "Clusterhead Gateway Switch Routing"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "deep"
+ },
+ {
+  "name": "ODMRP",
+  "aliases": [
+   "On-Demand Multicast Routing Protocol",
+   "On Demand Multicast Routing Protocol"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "deep"
+ },
+ {
+  "name": "MAODV",
+  "aliases": [
+   "Multicast AODV",
+   "Multicast Ad hoc On-demand Distance Vector"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "deep"
+ },
+ {
+  "name": "GEAR",
+  "aliases": [
+   "Geographic and Energy Aware Routing"
+  ],
+  "sub_kind": "Sensor and low-power networks",
+  "depth": "deep"
+ },
+ {
+  "name": "ZHLS",
+  "aliases": [
+   "Zone-based Hierarchical Link State",
+   "Zone Based Hierarchical Link State"
+  ],
+  "sub_kind": "Ad hoc and mesh (MANET)",
+  "depth": "deep"
+ },
+ {
+  "name": "PNNI",
+  "aliases": [
+   "Private Network-Network Interface",
+   "ATM PNNI"
+  ],
+  "sub_kind": "Legacy and vendor stacks",
+  "depth": "deep"
+ }
+]

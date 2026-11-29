@@ -1,0 +1,102 @@
+{
+ "Wandzura–Xiao rules": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named triangle cubature rules from the literature; specialist depth fits heisenbug."
+ },
+ "Niederreiter–Xing sequence": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named quasi-Monte Carlo point sequence used as quadrature nodes, which the scope lists; deep-internals tier fits."
+ },
+ "Gauss–Chebyshev quadrature of the second kind": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Distinct Gauss rule for the weight sqrt(1−x²), not a mere variant of Gauss–Chebyshev; specialist tier fits."
+ },
+ "Gauss–Radau quadrature": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Gauss-type rule listed in scope; specialist tier fits."
+ },
+ "Bode's rule": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Alternate name for the 5-point Newton–Cotes rule (Boole's rule) in some texts; specialist tier fits."
+ },
+ "Gauss–Jacobi quadrature": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Gauss rule listed in scope; specialist tier fits."
+ },
+ "Lyness–Jespersen rules": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named symmetric cubature rules from the literature; deep-internals tier fits."
+ },
+ "Gauss–Laguerre quadrature": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Gauss rule listed in scope; a well-known rule, so npe tier fits."
+ },
+ "Boole's rule": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Newton–Cotes rule listed in scope; race tier is plausible for a less common Newton–Cotes rule."
+ },
+ "Gauss–Hermite quadrature": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Gauss rule listed in scope; npe tier fits."
+ },
+ "Gauss–Chebyshev quadrature": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Gauss rule listed in scope; leak tier is plausible for numerical-analysis specialists."
+ },
+ "Hammersley point set": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named QMC point set used as quadrature nodes, matching the scope's point-set examples; race tier fits."
+ },
+ "Filon quadrature": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Filon-type quadrature for oscillatory integrands, listed in scope; deep-internals tier fits."
+ },
+ "Simpson's rule": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Newton–Cotes rule listed in scope and a scope example of npe tier."
+ },
+ "Witherden–Vincent rules": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named symmetric cubature rules from the literature; deep-internals tier fits."
+ },
+ "Fejér quadrature": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Nested rule listed in scope; race tier is plausible."
+ },
+ "Filon–Clenshaw–Curtis quadrature": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named oscillatory-integral rule from the literature; deep-internals tier fits."
+ },
+ "Genz–Keister rule": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Rule named after a published table, listed in scope; heisenbug tier fits."
+ },
+ "sinh–sinh quadrature": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Double-exponential-type rule for infinite intervals, in the same family as tanh–sinh; heisenbug tier fits."
+ },
+ "Grundmann–Möller rules": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named simplex cubature rules from the literature; deep-internals tier fits."
+ }
+}

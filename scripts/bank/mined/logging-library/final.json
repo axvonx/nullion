@@ -1,0 +1,151 @@
+{
+ "logging-library": [
+  {
+   "name": "log4j",
+   "aliases": [
+    "log4j12",
+    "Log4j 2"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SLF4J",
+   "aliases": [
+    "Simple Logging Facade for Java"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "log4cplus",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "log4cxx",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "log4shib",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Avalon LogKit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JBoss LogManager",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Monolog",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Log::Log4perl",
+   "aliases": [
+    "Log4perl"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "log4cpp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Log::Dispatch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Log::Any",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Log::LogLite",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PEAR Log",
+   "aliases": [
+    "PEAR::Log"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Horde_Log",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "spdlog",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apache Commons Logging",
+   "aliases": [
+    "commons-logging"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Logbook",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Twiggy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rlog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vanessa_logger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "liblogging",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "osgi-service-log",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "console_bridge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Python logging module",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ],
+ "_context": {
+  "logging-library": [
+   "logging",
+   "logger"
+  ]
+ }
+}

@@ -1,0 +1,172 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: template.
+
+## template-engine
+
+31 candidates; 15 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Velocity | 0 | 3 | 48 | 0.80 | npe | counts | npe | — |
+| doT ⚠ counts said npe | 0 | 1 | 22 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| Jinja | 0 | 1 | 2 | 0.67 | off-by-one | judge | off-by-one | — |
+| Handlebars | 0 | 1 | 1 | 0.57 | off-by-one | judge | off-by-one | — |
+| Dust | 0 | 1 | 1 | 0.57 | heisenbug | judge | heisenbug | — |
+| Template Toolkit | 0 | 4 | 0 | 0.40 | race | judge | race | — |
+| xtemplate | 0 | 1 | 0 | 0.40 | heisenbug | judge | heisenbug | — |
+| eco | 0 | 0 | 4 | 0.40 | heisenbug | judge | heisenbug | — |
+| Mako | 0 | 0 | 2 | 0.27 | leak | judge | leak | — |
+| EJS | 0 | 0 | 2 | 0.27 | race | judge | race | — |
+| Haml | 0 | 0 | 2 | 0.27 | womm | pin | race | — |
+| swig | 0 | 0 | 2 | 0.27 | heisenbug | judge | heisenbug | — |
+| Mustache | 0 | 0 | 1 | 0.17 | off-by-one | judge | off-by-one | — |
+| Tera | 0 | 0 | 1 | 0.17 | leak | judge | leak | — |
+| Smarty | 0 | 0 | 0 | 0.00 | womm | pin | npe | — |
+| Genshi | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
+| Twig ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Thymeleaf ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Razor ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Pug ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Nunjucks ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cheetah ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Jakarta Server Pages ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Open Power Template ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Template Attribute Language ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| WebMacro | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| ERuby ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FreeMarker ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Hogan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| hmpl ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| marko ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): doT (counts said npe, now heisenbug)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## template-engine
+_Name a template engine_
+
+Works on my machine:
+- [ ] Pug
+- [ ] Haml
+- [ ] Genshi
+- [ ] Mustache
+- [ ] Handlebars
+- [ ] Smarty
+- [ ] other: 
+
+Bit Flip:
+- [ ] Template Attribute Language
+- [ ] Text Template Transformation Toolkit
+- [ ] Open Power Template
+- [ ] doT
+- [ ] WebMacro
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 19 |
+| harvest | done | 12 |
+| filter | done | 35 |
+| compare | done | 0 |
+| escalate | done | 12 |
+| merge | done | 5 |
+| obvious | done | 15 |
+| recall | failed | 59 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-29 07:42 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/template-engine.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (WebMacro; Genshi, Haml, Smarty): the owner vets them
+- scripts/bank/obvious-draft/template-engine.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 32, pass B kept 27 of 910 harvested lines |
+| obvious coverage | PASS | 10/10 obvious answers accepted |
+| head recall | PASS | 58/59 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: Tornado templates (design/recall/template-engine-probe.md) |
+| duplicates | WARN | 1 likely duplicate pairs: 'Erubis' duplicates 'Erubi' |
+| link coverage | WARN | 27/68 answers have a verified link (40%); prompt link no |
+| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
+| answer count | PASS | 68 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 4 | 4 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 7 | 7 |
+| Memory leak | 11 | 11 |
+| Race condition | 11 | 11 |
+| Heisenbug | 31 | 31 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 1.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## template-engine
+_Name a template engine_
+
+Works on my machine:
+- [ ] Pug
+- [ ] Haml
+- [ ] Genshi
+- [ ] Mustache
+- [ ] Handlebars
+- [ ] Smarty
+- [ ] other: 
+
+Bit Flip:
+- [ ] Template Attribute Language
+- [ ] Text Template Transformation Toolkit
+- [ ] Open Power Template
+- [ ] doT
+- [ ] WebMacro
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 19 |
+| harvest | done | 12 |
+| filter | done | 35 |
+| compare | done | 0 |
+| escalate | done | 12 |
+| merge | done | 5 |
+| obvious | done | 15 |
+| recall | done | 7 |
+| dupes | done | 0 |
+| links | done | 21 |
+| precision | done | 27 |
+| report | running |  |

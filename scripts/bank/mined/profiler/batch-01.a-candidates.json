@@ -1,0 +1,13 @@
+{
+ "profiler": [
+  {
+   "name": "Bootchart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "system/bootchart",
+   "why": "boot-time profiler that charts where startup time goes"
+  }
+ ],
+ "womm_candidates": [],
+ "bitflip_candidates": []
+}

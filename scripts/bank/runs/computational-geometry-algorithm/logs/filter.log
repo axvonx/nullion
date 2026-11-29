@@ -1,0 +1,10 @@
+--- haiku call, 86s, exit 0, prompt 38228 chars, stdout 6555 chars
+"aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Paden–Kahan subproblems", "why": "robot kinematics subproblems"}, {"name": "Progressive-iterative approximation method", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Progressive-iterative approximation method", "why": "curve fitting by iteration"}, {"name": "Greedy geometric spanner", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Greedy geometric spanner", "why": "greedy spanner construction"}], "womm_candidates": [{"name": "Chan's algorithm", "aliases": [], "judge": "race", "evidence": "Wikipedia Chan's algorithm; convex hull category", "why": "looks obscure, widely reached for"}, {"name": "Melkman's algorithm", "aliases": [], "judge": "heisenbug", "evidence": "ch_melkman (CGAL file)", "why": "sounds clever, common pick"}, {"name": "Akl–Toussaint heuristic", "aliases": [], "judge": "heisenbug", "evidence": "ch_akl_toussaint (CGAL file)", "why": "sounds clever, common pick"}], "bitflip_candidates": [{"name": "Bykat's algorithm", "aliases": [], "judge": "heisenbug", "evidence": "ch_bykat (CGAL file)", "why": "delightfully obscure author-named hull"}, {"name": "Eddy's algorithm", "aliases": [], "judge": "heisenbug", "evidence": "ch_eddy (CGAL file)", "why": "delightfully obscure author-named hull"}, {"name": "Teknomo–Fernandez algorithm", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Teknomo–Fernandez algorithm", "why": "delightfully obscure shape skeleton"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 103s, exit 0, prompt 7925 chars, stdout 161 chars
+[20:42:16] 34
+
+Not validated: I have no shell tool in this session, so the `json.load` check did not run. I checked the JSON by reading it, and it should parse.
+
+

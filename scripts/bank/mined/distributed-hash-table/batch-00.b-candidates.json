@@ -1,0 +1,84 @@
+{
+ "distributed-hash-table": [
+  {
+   "name": "Chord",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Canonical ring-based DHT."
+  },
+  {
+   "name": "Kademlia",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Hashing: Kademlia",
+   "why": "XOR-metric DHT, widely known."
+  },
+  {
+   "name": "Pastry",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Prefix-routing ring DHT."
+  },
+  {
+   "name": "Content-addressable network",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Hashing: Content-addressable network",
+   "why": "CAN coordinate-space DHT."
+  },
+  {
+   "name": "Consistent hashing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Hashing: Consistent hashing",
+   "why": "Named key-placement scheme, widely known."
+  },
+  {
+   "name": "Rendezvous hashing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Hashing: Rendezvous hashing",
+   "why": "Highest-random-weight consistent hashing."
+  },
+  {
+   "name": "Koorde",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Hashing: Koorde",
+   "why": "Degree-constant Chord-style overlay."
+  },
+  {
+   "name": "Viceroy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Butterfly-style hypercube overlay."
+  },
+  {
+   "name": "Kelips",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Affinity-group gossip DHT."
+  },
+  {
+   "name": "Symphony",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Small-world ring overlay."
+  }
+ ],
+ "womm_candidates": [
+  "Chord",
+  "Kademlia",
+  "Rendezvous hashing"
+ ],
+ "bitflip_candidates": [
+  "Kelips",
+  "Symphony",
+  "Koorde"
+ ]
+}

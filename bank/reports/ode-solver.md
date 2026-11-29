@@ -1,0 +1,172 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: ordinary differential equation, ODE.
+
+## ode-solver
+
+35 candidates; 13 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| BDF | 0 | 5 | 11 | 0.80 | npe | counts | leak | — |
+| RADAU ⚠ counts said npe | 0 | 4 | 19 | 0.80 | race | judge (override) | race | — |
+| Adams-Bashforth | 0 | 5 | 6 | 0.71 | off-by-one | judge | off-by-one | — |
+| Implicit Euler ⚠ counts said npe | 0 | 2 | 28 | 0.67 | race | judge (override) | race | — |
+| Dormand-Prince | 0 | 1 | 9 | 0.54 | off-by-one | judge | off-by-one | — |
+| Rosenbrock method | 0 | 1 | 3 | 0.40 | leak | judge | leak | — |
+| Adams-Bashforth-Moulton | 0 | 2 | 1 | 0.38 | leak | judge | leak | — |
+| Euler's method | 0 | 0 | 7 | 0.33 | off-by-one | judge | off-by-one | — |
+| IDA | 0 | 0 | 5 | 0.29 | race | judge | race | — |
+| CVODE | 0 | 2 | 0 | 0.27 | leak | judge | leak | — |
+| Adams-Moulton | 0 | 0 | 4 | 0.26 | race | judge | race | — |
+| ode45 | 0 | 0 | 4 | 0.26 | npe | judge | npe | — |
+| VODE | 0 | 0 | 4 | 0.26 | race | judge | race | — |
+| ode23 | 0 | 0 | 3 | 0.22 | race | judge | race | — |
+| ode15s | 0 | 0 | 3 | 0.22 | race | judge | race | — |
+| Rosenbrock-W | 0 | 0 | 3 | 0.22 | heisenbug | judge | heisenbug | — |
+| ode23s | 0 | 0 | 3 | 0.22 | heisenbug | judge | heisenbug | — |
+| Cash-Karp | 0 | 0 | 2 | 0.18 | womm | pin | race | — |
+| LSODA | 0 | 0 | 2 | 0.18 | leak | judge | leak | — |
+| Störmer-Verlet | 0 | 0 | 2 | 0.18 | womm | pin | npe | — |
+| Runge-Kutta 4 | 0 | 0 | 1 | 0.11 | off-by-one | judge | off-by-one | — |
+| Bulirsch-Stoer | 0 | 0 | 1 | 0.11 | womm | pin | leak | — |
+| Symplectic Euler | 0 | 0 | 1 | 0.11 | race | judge | race | — |
+| Runge-Kutta-Fehlberg 7(8) ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| DOP853 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ODEPACK ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ode15i ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ARKIMEX ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| EIMEX | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| GLEE ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| MIMEX ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Modified midpoint method ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Symplectic RKN SB3A ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ZVODE ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Symplectic Runge-Kutta-Nyström ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Implicit Euler (counts said npe, now race), RADAU (counts said npe, now race)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## ode-solver
+_Name an ODE solver_
+
+Works on my machine:
+- [ ] Cash-Karp
+- [ ] Velocity Verlet
+- [ ] Symplectic Euler
+- [ ] Störmer-Verlet
+- [ ] Bulirsch-Stoer
+- [ ] other: 
+
+Bit Flip:
+- [ ] EIMEX
+- [ ] GLEE
+- [ ] Symplectic RKN SB3A
+- [ ] Symplectic Runge-Kutta-Nyström
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 32 |
+| harvest | done | 3 |
+| filter | done | 49 |
+| compare | done | 0 |
+| escalate | done | 39 |
+| merge | done | 6 |
+| obvious | done | 10 |
+| recall | failed | 64 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-29 07:48 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/ode-solver.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (EIMEX; Cash-Karp, Störmer-Verlet, Bulirsch-Stoer): the owner vets them
+- scripts/bank/obvious-draft/ode-solver.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 33, pass B kept 32 of 1741 harvested lines |
+| obvious coverage | PASS | 11/11 obvious answers accepted |
+| head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/ode-solver-probe.md) |
+| duplicates | WARN | 1 likely duplicate pairs: 'ode23s' duplicates 'ode23' |
+| link coverage | WARN | 22/73 answers have a verified link (30%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
+| answer count | PASS | 73 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 4 | 4 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 10 | 10 |
+| Memory leak | 11 | 11 |
+| Race condition | 23 | 23 |
+| Heisenbug | 21 | 21 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 0.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## ode-solver
+_Name an ODE solver_
+
+Works on my machine:
+- [ ] Cash-Karp
+- [ ] Velocity Verlet
+- [ ] Symplectic Euler
+- [ ] Störmer-Verlet
+- [ ] Bulirsch-Stoer
+- [ ] other: 
+
+Bit Flip:
+- [ ] EIMEX
+- [ ] GLEE
+- [ ] Symplectic RKN SB3A
+- [ ] Symplectic Runge-Kutta-Nyström
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 32 |
+| harvest | done | 3 |
+| filter | done | 49 |
+| compare | done | 0 |
+| escalate | done | 39 |
+| merge | done | 6 |
+| obvious | done | 10 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | done | 19 |
+| precision | done | 20 |
+| report | running |  |

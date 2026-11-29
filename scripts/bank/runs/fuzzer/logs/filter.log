@@ -1,0 +1,10 @@
+--- haiku call, 35s, exit 0, prompt 9419 chars, stdout 4967 chars
+evidence": "wingfuzz (fuzzbench fuzzer dir)", "why": "Windows GUI fuzzer, deep cut"}, {"name": "TortoiseFuzz", "aliases": [], "judge": "heisenbug", "evidence": "tortoisefuzz (fuzzbench fuzzer dir)", "why": "research fuzzer, deep internals"}, {"name": "smtp-fuzz", "aliases": [], "judge": "leak", "evidence": "app-fuzz/smtp-fuzz (repology)", "why": "SMTP protocol fuzzer package"}, {"name": "snmp-fuzzer", "aliases": [], "judge": "leak", "evidence": "app-fuzz/snmp-fuzzer (repology)", "why": "SNMP protocol fuzzer package"}], "womm_candidates": [{"name": "Grimoire", "aliases": [], "judge": "race", "evidence": "grimoire (fuzzbench fuzzer dir)", "why": "grammar-inferring fuzzer players reach for"}, {"name": "Nautilus", "aliases": [], "judge": "race", "evidence": "nautilus (fuzzbench fuzzer dir)", "why": "grammar fuzzer that sounds obscure"}, {"name": "Centipede", "aliases": [], "judge": "race", "evidence": "centipede (fuzzbench fuzzer dir)", "why": "Google engine that sounds niche"}], "bitflip_candidates": [{"name": "TortoiseFuzz", "aliases": [], "judge": "heisenbug", "evidence": "tortoisefuzz (fuzzbench fuzzer dir)", "why": "delightfully odd research fuzzer name"}, {"name": "LearnPerfFuzz", "aliases": [], "judge": "heisenbug", "evidence": "learnperffuzz (fuzzbench fuzzer dir)", "why": "performance-fuzzing research system"}, {"name": "WinGFuzz", "aliases": [], "judge": "heisenbug", "evidence": "wingfuzz (fuzzbench fuzzer dir)", "why": "Windows GUI fuzzer, rare cut"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 45s, exit 0, prompt 6806 chars, stdout 157 chars
+[20:57:08] 24
+
+Note: I couldn't run the `json.load` validation, since this session has no shell tool. I checked the JSON by reading it, and it should parse.
+
+

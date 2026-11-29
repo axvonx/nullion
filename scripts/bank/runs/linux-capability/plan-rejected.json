@@ -1,0 +1,72 @@
+{
+ "error": "linux-capability: only 6 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "torvalds/linux",
+    "dir": "linux",
+    "paths": [
+     "include/uapi/linux"
+    ]
+   }
+  ],
+  "heads": [
+   "capability"
+  ],
+  "trees": [
+   "kernel",
+   "src/linux"
+  ],
+  "wiki": [
+   "Category:Capability systems",
+   "Category:Linux"
+  ],
+  "covers": {
+   "file access": [
+    "Category:Capability systems",
+    "Category:Linux",
+    "src/linux",
+    "kernel"
+   ],
+   "network": [
+    "Category:Capability systems",
+    "Category:Linux",
+    "src/linux",
+    "kernel"
+   ],
+   "process and identity": [
+    "Category:Capability systems",
+    "Category:Linux",
+    "src/linux",
+    "kernel"
+   ],
+   "system administration": [
+    "Category:Capability systems",
+    "Category:Linux",
+    "src/linux",
+    "kernel"
+   ],
+   "resources and scheduling": [
+    "Category:Capability systems",
+    "Category:Linux",
+    "src/linux",
+    "kernel"
+   ],
+   "devices and kernel interfaces": [
+    "Category:Capability systems",
+    "Category:Linux",
+    "src/linux",
+    "kernel"
+   ],
+   "audit and observability": [
+    "Category:Capability systems",
+    "Category:Linux",
+    "src/linux",
+    "kernel"
+   ]
+  },
+  "context": [
+   "Linux"
+  ]
+ }
+}

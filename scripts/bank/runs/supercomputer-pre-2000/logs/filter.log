@@ -1,0 +1,10 @@
+--- haiku call, 71s, exit 0, prompt 26332 chars, stdout 8748 chars
+ "QCDPAX (Category:Supercomputing)", "why": "Tsukuba lattice-QCD machine"}, {"name": "UNIVAC LARC", "aliases": [], "judge": "heisenbug", "evidence": "UNIVAC LARC (Category:Supercomputers)", "why": "1960 Livermore research machine"}, {"name": "S-1", "aliases": [], "judge": "heisenbug", "evidence": "S-1 (supercomputer) (Category:Supercomputing)", "why": "Livermore S-1 project, deep cut"}], "womm_candidates": [{"name": "ILLIAC IV", "aliases": [], "judge": "npe", "evidence": "ILLIAC IV (Category:Supercomputers)", "why": "feels obscure, widely known"}, {"name": "Goodyear MPP", "aliases": [], "judge": "heisenbug", "evidence": "Goodyear MPP (Category:Massively parallel computers)", "why": "sounds rare, reached for often"}, {"name": "Teramac", "aliases": [], "judge": "heisenbug", "evidence": "Teramac (Category:Massively parallel computers)", "why": "sounds deep, a clever-feeling pick"}], "bitflip_candidates": [{"name": "Parallel Element Processing Ensemble", "aliases": ["PEPE"], "judge": "heisenbug", "evidence": "Parallel Element Processing Ensemble (Category:Massively parallel)", "why": "delightful acronym, obscure machine"}, {"name": "Elbrus-3", "aliases": [], "judge": "race", "evidence": "Elbrus (computer) (Category:Supercomputing)", "why": "Soviet design, rarely named"}, {"name": "Finite Element Machine", "aliases": [], "judge": "heisenbug", "evidence": "Finite element machine (Category:Massively parallel computers)", "why": "plain-name NASA machine, deep cut"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 95s, exit 0, prompt 7234 chars, stdout 184 chars
+[20:51:29] 55
+
+Validation didn't run: this session has no shell tool, so I couldn't run the `json.load` check on either file. Both were written by hand and need that check before use.
+
+

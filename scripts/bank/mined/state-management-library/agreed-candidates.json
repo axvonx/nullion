@@ -1,0 +1,152 @@
+{
+ "state-management-library": [
+  {
+   "name": "Redux",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MobX",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Zustand",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Jotai",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "XState",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Effector",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SWR",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TanStack Query",
+   "aliases": [
+    "React Query"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apollo Client",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Relay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Vuex",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pinia",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MobX",
+   "aliases": [
+    "mobx-vue-lite"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "effector",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TanStack Query",
+   "aliases": [
+    "React Query"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apollo Client",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "swrv",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XState",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Knockout.js",
+   "aliases": [
+    "KnockoutJS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MobX",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TanStack Query",
+   "aliases": [
+    "React Query",
+    "Vue Query"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SWR",
+   "aliases": [
+    "SWRV"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Cycle.js",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Knockout.js",
+   "aliases": [
+    "Knockout",
+    "knockout"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Backbone.js",
+   "aliases": [
+    "Backbone"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "concent",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+[
+ {
+  "name": "iperf3",
+  "aliases": [
+   "iperf 3",
+   "iperf-3"
+  ],
+  "sub_kind": "network throughput",
+  "depth": "common"
+ },
+ {
+  "name": "wrk",
+  "aliases": [
+   "wrk2",
+   "wrk HTTP benchmark"
+  ],
+  "sub_kind": "load and HTTP generators",
+  "depth": "common"
+ },
+ {
+  "name": "pgbench",
+  "aliases": [
+   "pg_bench",
+   "PostgreSQL pgbench"
+  ],
+  "sub_kind": "database benchmarks",
+  "depth": "common"
+ },
+ {
+  "name": "fio",
+  "aliases": [
+   "flexible I/O tester",
+   "Flexible IO Tester"
+  ],
+  "sub_kind": "storage",
+  "depth": "common"
+ },
+ {
+  "name": "Google Benchmark",
+  "aliases": [
+   "google benchmark",
+   "gbenchmark",
+   "benchmark library"
+  ],
+  "sub_kind": "micro-benchmark frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "JMH",
+  "aliases": [
+   "Java Microbenchmark Harness",
+   "jmh benchmark"
+  ],
+  "sub_kind": "micro-benchmark frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "ApacheBench",
+  "aliases": [
+   "ab",
+   "Apache Bench",
+   "apache benchmark"
+  ],
+  "sub_kind": "load and HTTP generators",
+  "depth": "common"
+ },
+ {
+  "name": "JMeter",
+  "aliases": [
+   "Apache JMeter",
+   "jmeter tool"
+  ],
+  "sub_kind": "load and HTTP generators",
+  "depth": "common"
+ },
+ {
+  "name": "Locust",
+  "aliases": [
+   "locust.io",
+   "locustio"
+  ],
+  "sub_kind": "load and HTTP generators",
+  "depth": "common"
+ },
+ {
+  "name": "k6",
+  "aliases": [
+   "grafana k6",
+   "K6 load testing"
+  ],
+  "sub_kind": "load and HTTP generators",
+  "depth": "common"
+ },
+ {
+  "name": "Geekbench",
+  "aliases": [
+   "geek bench",
+   "Geekbench 6"
+  ],
+  "sub_kind": "CPU and system suites",
+  "depth": "common"
+ },
+ {
+  "name": "SPEC CPU",
+  "aliases": [
+   "SPEC CPU2017",
+   "SPECcpu",
+   "SPEC CPU 2006",
+   "SPEC CPU2006"
+  ],
+  "sub_kind": "CPU and system suites",
+  "depth": "common"
+ },
+ {
+  "name": "Speedometer",
+  "aliases": [
+   "Speedometer 3",
+   "speedometer benchmark"
+  ],
+  "sub_kind": "browser and JavaScript suites",
+  "depth": "common"
+ },
+ {
+  "name": "stress-ng",
+  "aliases": [
+   "stress ng",
+   "stressng"
+  ],
+  "sub_kind": "CPU and system suites",
+  "depth": "common"
+ },
+ {
+  "name": "Phoronix Test Suite",
+  "aliases": [
+   "PTS",
+   "phoronix",
+   "phoronix-test-suite"
+  ],
+  "sub_kind": "CPU and system suites",
+  "depth": "common"
+ },
+ {
+  "name": "criterion.rs",
+  "aliases": [
+   "criterion",
+   "Criterion Rust",
+   "criterion crate"
+  ],
+  "sub_kind": "micro-benchmark frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "BenchmarkDotNet",
+  "aliases": [
+   "Benchmark Dot Net",
+   "BDN"
+  ],
+  "sub_kind": "micro-benchmark frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "pytest-benchmark",
+  "aliases": [
+   "pytest benchmark",
+   "pytest_benchmark"
+  ],
+  "sub_kind": "micro-benchmark frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Benchmark.js",
+  "aliases": [
+   "benchmarkjs",
+   "Benchmark js"
+  ],
+  "sub_kind": "micro-benchmark frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "hey",
+  "aliases": [
+   "hey load generator",
+   "rakyll hey"
+  ],
+  "sub_kind": "load and HTTP generators",
+  "depth": "mid"
+ },
+ {
+  "name": "vegeta",
+  "aliases": [
+   "Vegeta load tester",
+   "vegeta attack"
+  ],
+  "sub_kind": "load and HTTP generators",
+  "depth": "mid"
+ },
+ {
+  "name": "siege",
+  "aliases": [
+   "Siege HTTP benchmark",
+   "JoeDog siege"
+  ],
+  "sub_kind": "load and HTTP generators",
+  "depth": "mid"
+ },
+ {
+  "name": "Gatling",
+  "aliases": [
+   "Gatling load testing",
+   "Gatling Scala"
+  ],
+  "sub_kind": "load and HTTP generators",
+  "depth": "mid"
+ },
+ {
+  "name": "sysbench",
+  "aliases": [
+   "sys bench",
+   "sysbench OLTP"
+  ],
+  "sub_kind": "database benchmarks",
+  "depth": "mid"
+ },
+ {
+  "name": "YCSB",
+  "aliases": [
+   "Yahoo Cloud Serving Benchmark",
+   "ycsb benchmark"
+  ],
+  "sub_kind": "database benchmarks",
+  "depth": "mid"
+ },
+ {
+  "name": "mysqlslap",
+  "aliases": [
+   "mysql slap",
+   "mysqlslap benchmark"
+  ],
+  "sub_kind": "database benchmarks",
+  "depth": "mid"
+ },
+ {
+  "name": "UnixBench",
+  "aliases": [
+   "Unix Bench",
+   "byte-unixbench",
+   "BYTE UnixBench"
+  ],
+  "sub_kind": "CPU and system suites",
+  "depth": "mid"
+ },
+ {
+  "name": "LINPACK",
+  "aliases": [
+   "Linpack",
+   "LINPACK benchmark"
+  ],
+  "sub_kind": "CPU and system suites",
+  "depth": "mid"
+ },
+ {
+  "name": "Dhrystone",
+  "aliases": [
+   "Dhrystone benchmark",
+   "dhrystone MIPS"
+  ],
+  "sub_kind": "CPU and system suites",
+  "depth": "mid"
+ },
+ {
+  "name": "HPL",
+  "aliases": [
+   "High-Performance Linpack",
+   "High Performance Linpack",
+   "HPL benchmark"
+  ],
+  "sub_kind": "memory and HPC",
+  "depth": "mid"
+ },
+ {
+  "name": "STREAM",
+  "aliases": [
+   "STREAM benchmark",
+   "McCalpin STREAM",
+   "stream memory benchmark"
+  ],
+  "sub_kind": "memory and HPC",
+  "depth": "mid"
+ },
+ {
+  "name": "bonnie++",
+  "aliases": [
+   "bonnie",
+   "Bonnie++ benchmark"
+  ],
+  "sub_kind": "storage",
+  "depth": "mid"
+ },
+ {
+  "name": "IOzone",
+  "aliases": [
+   "iozone",
+   "IO zone"
+  ],
+  "sub_kind": "storage",
+  "depth": "mid"
+ },
+ {
+  "name": "netperf",
+  "aliases": [
+   "net perf",
+   "netperf benchmark"
+  ],
+  "sub_kind": "network throughput",
+  "depth": "mid"
+ },
+ {
+  "name": "Octane",
+  "aliases": [
+   "Octane benchmark",
+   "Google Octane"
+  ],
+  "sub_kind": "browser and JavaScript suites",
+  "depth": "mid"
+ },
+ {
+  "name": "Whetstone",
+  "aliases": [
+   "Whetstone benchmark",
+   "Whetstone MIPS"
+  ],
+  "sub_kind": "CPU and system suites",
+  "depth": "deep"
+ },
+ {
+  "name": "lmbench",
+  "aliases": [
+   "LMbench",
+   "lmbench3"
+  ],
+  "sub_kind": "memory and HPC",
+  "depth": "deep"
+ },
+ {
+  "name": "HPCG",
+  "aliases": [
+   "High Performance Conjugate Gradient",
+   "HPCG benchmark"
+  ],
+  "sub_kind": "memory and HPC",
+  "depth": "deep"
+ },
+ {
+  "name": "NAS Parallel Benchmarks",
+  "aliases": [
+   "NPB",
+   "NAS benchmarks",
+   "NPB suite"
+  ],
+  "sub_kind": "memory and HPC",
+  "depth": "deep"
+ },
+ {
+  "name": "OSU micro-benchmarks",
+  "aliases": [
+   "OSU Micro-Benchmarks",
+   "OMB",
+   "osu benchmarks"
+  ],
+  "sub_kind": "memory and HPC",
+  "depth": "deep"
+ },
+ {
+  "name": "IOR",
+  "aliases": [
+   "IOR benchmark",
+   "ior parallel IO"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "mdtest",
+  "aliases": [
+   "md test",
+   "mdtest metadata benchmark"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Postmark",
+  "aliases": [
+   "PostMark",
+   "postmark benchmark"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "dbench",
+  "aliases": [
+   "DBENCH",
+   "dbench benchmark"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "iperf",
+  "aliases": [
+   "iperf2",
+   "iPerf"
+  ],
+  "sub_kind": "network throughput",
+  "depth": "deep"
+ },
+ {
+  "name": "ttcp",
+  "aliases": [
+   "TTCP",
+   "test TCP"
+  ],
+  "sub_kind": "network throughput",
+  "depth": "deep"
+ },
+ {
+  "name": "nuttcp",
+  "aliases": [
+   "nuttcp benchmark",
+   "nu ttcp"
+  ],
+  "sub_kind": "network throughput",
+  "depth": "deep"
+ },
+ {
+  "name": "HammerDB",
+  "aliases": [
+   "Hammer DB",
+   "hammerdb benchmark"
+  ],
+  "sub_kind": "database benchmarks",
+  "depth": "deep"
+ },
+ {
+  "name": "BenchBase",
+  "aliases": [
+   "Benchbase",
+   "OLTPBenchmark"
+  ],
+  "sub_kind": "database benchmarks",
+  "depth": "deep"
+ },
+ {
+  "name": "Tsung",
+  "aliases": [
+   "tsung load tester",
+   "Tsung load generator"
+  ],
+  "sub_kind": "load and HTTP generators",
+  "depth": "deep"
+ },
+ {
+  "name": "httperf",
+  "aliases": [
+   "HTTPerf",
+   "httperf benchmark"
+  ],
+  "sub_kind": "load and HTTP generators",
+  "depth": "deep"
+ },
+ {
+  "name": "JetStream",
+  "aliases": [
+   "JetStream 2",
+   "JetStream benchmark"
+  ],
+  "sub_kind": "browser and JavaScript suites",
+  "depth": "deep"
+ },
+ {
+  "name": "Kraken",
+  "aliases": [
+   "Kraken benchmark",
+   "Mozilla Kraken"
+  ],
+  "sub_kind": "browser and JavaScript suites",
+  "depth": "deep"
+ },
+ {
+  "name": "SunSpider",
+  "aliases": [
+   "Sun Spider",
+   "SunSpider benchmark"
+  ],
+  "sub_kind": "browser and JavaScript suites",
+  "depth": "deep"
+ },
+ {
+  "name": "Dromaeo",
+  "aliases": [
+   "Dromaeo DOM benchmark",
+   "dromaeo suite"
+  ],
+  "sub_kind": "browser and JavaScript suites",
+  "depth": "deep"
+ },
+ {
+  "name": "DaCapo",
+  "aliases": [
+   "DaCapo benchmark suite",
+   "dacapo JVM benchmark"
+  ],
+  "sub_kind": "language and JVM suites",
+  "depth": "deep"
+ },
+ {
+  "name": "Renaissance",
+  "aliases": [
+   "Renaissance benchmark suite",
+   "Renaissance JVM benchmarks"
+  ],
+  "sub_kind": "language and JVM suites",
+  "depth": "deep"
+ },
+ {
+  "name": "Rodinia",
+  "aliases": [
+   "Rodinia benchmark suite",
+   "Rodinia heterogeneous benchmarks"
+  ],
+  "sub_kind": "language and JVM suites",
+  "depth": "deep"
+ },
+ {
+  "name": "Java Grande",
+  "aliases": [
+   "Java Grande benchmark suite",
+   "JGF benchmarks"
+  ],
+  "sub_kind": "language and JVM suites",
+  "depth": "deep"
+ },
+ {
+  "name": "The Computer Language Benchmarks Game",
+  "aliases": [
+   "Benchmarks Game",
+   "benchmarksgame",
+   "Computer Language Benchmarks Game"
+  ],
+  "sub_kind": "language and JVM suites",
+  "depth": "deep"
+ }
+]

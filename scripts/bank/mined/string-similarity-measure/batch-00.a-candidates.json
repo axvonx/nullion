@@ -1,0 +1,28 @@
+{
+  "string-similarity-measure": [
+    {"name": "Levenshtein distance", "aliases": ["Levenshtein"], "judge": "off-by-one", "evidence": "rapidfuzz/RapidFuzz/src/rapidfuzz/distance: Levenshtein; Wikipedia Category:Similarity measures: Levenshtein distance", "why": "the canonical edit distance, named everywhere"},
+    {"name": "Damerau-Levenshtein distance", "aliases": ["Damerau–Levenshtein distance", "DamerauLevenshtein"], "judge": "npe", "evidence": "rapidfuzz/RapidFuzz/src/rapidfuzz/distance: DamerauLevenshtein; Wikipedia Category:Similarity measures: Damerau–Levenshtein distance", "why": "Levenshtein plus adjacent transposition; many programmers know it from spell checkers"},
+    {"name": "OSA distance", "aliases": [], "judge": "race", "evidence": "rapidfuzz/RapidFuzz/src/rapidfuzz/distance: OSA", "why": "optimal string alignment, a restricted Damerau variant that rapidfuzz ships as its own metric; specialists only"},
+    {"name": "Hamming distance", "aliases": ["Hamming"], "judge": "off-by-one", "evidence": "rapidfuzz/RapidFuzz/src/rapidfuzz/distance: Hamming; Wikipedia Category:Similarity measures: Hamming distance", "why": "the standard equal-length string distance, taught in every coding-theory course"},
+    {"name": "Indel distance", "aliases": ["Indel"], "judge": "race", "evidence": "rapidfuzz/RapidFuzz/src/rapidfuzz/distance: Indel", "why": "insertion-deletion distance, a real named metric in rapidfuzz; known to fuzzy-matching specialists"},
+    {"name": "Jaro", "aliases": [], "judge": "leak", "evidence": "rapidfuzz/RapidFuzz/src/rapidfuzz/distance: Jaro", "why": "the base similarity that Jaro-Winkler extends; known to record-linkage people"},
+    {"name": "Jaro-Winkler", "aliases": ["Jaro–Winkler distance", "JaroWinkler"], "judge": "off-by-one", "evidence": "rapidfuzz/RapidFuzz/src/rapidfuzz/distance: JaroWinkler; Wikipedia Category:Similarity measures: Jaro–Winkler distance", "why": "the name-matching standard; widely used in record linkage"},
+    {"name": "LCSseq", "aliases": [], "judge": "leak", "evidence": "rapidfuzz/RapidFuzz/src/rapidfuzz/distance: LCSseq", "why": "longest-common-subsequence distance, a real metric in rapidfuzz; deep for most players"},
+    {"name": "Overlap coefficient", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Similarity measures: Overlap coefficient", "why": "set-overlap measure from the Szymkiewicz–Simpson family; scope examples place it at leak"},
+    {"name": "Tversky index", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Similarity measures: Tversky index", "why": "asymmetric generalisation of Jaccard and Dice; a named published measure"},
+    {"name": "Cosine similarity", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Similarity measures: Cosine similarity", "why": "cosine over n-gram or TF-IDF vectors is the usual string-vector measure"},
+    {"name": "Dice-Sørensen coefficient", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Similarity measures: Dice-Sørensen coefficient", "why": "the bigram Dice measure used in text matching; many programmers know it"},
+    {"name": "Ratcliff/Obershelp", "aliases": ["Gestalt pattern matching"], "judge": "leak", "evidence": "Wikipedia Category:Similarity measures: Gestalt pattern matching", "why": "the measure behind Python's difflib; known to codebase people, not to most players"},
+    {"name": "Jaccard index", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Similarity measures: Jaccard index", "why": "set-overlap measure taught in most data courses"}
+  ],
+  "womm_candidates": [
+    {"name": "Ratcliff/Obershelp", "aliases": ["Gestalt pattern matching"], "judge": "leak", "evidence": "Wikipedia Category:Similarity measures: Gestalt pattern matching", "why": "players reach for it as the obscure pick, and it is one difflib call away"},
+    {"name": "Tversky index", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Similarity measures: Tversky index", "why": "sounds like a deep cut, but is a generalisation of Jaccard and Dice"},
+    {"name": "Overlap coefficient", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Similarity measures: Overlap coefficient", "why": "sounds like a clever stats term players think nobody else would name"}
+  ],
+  "bitflip_candidates": [
+    {"name": "LCSseq", "aliases": [], "judge": "leak", "evidence": "rapidfuzz/RapidFuzz/src/rapidfuzz/distance: LCSseq", "why": "a rapidfuzz-only metric that reads as a stray file name"},
+    {"name": "OSA distance", "aliases": [], "judge": "race", "evidence": "rapidfuzz/RapidFuzz/src/rapidfuzz/distance: OSA", "why": "a three-letter restricted edit distance that most people have never met"},
+    {"name": "Indel distance", "aliases": ["Indel"], "judge": "race", "evidence": "rapidfuzz/RapidFuzz/src/rapidfuzz/distance: Indel", "why": "the insertion-deletion distance, a clean and delightful cut"}
+  ]
+}

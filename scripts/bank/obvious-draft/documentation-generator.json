@@ -1,0 +1,95 @@
+[
+ {
+  "name": "Doxygen",
+  "aliases": [
+   "doxy"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Javadoc",
+  "aliases": [
+   "javadocs",
+   "java doc"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Sphinx",
+  "aliases": [
+   "sphinx-doc"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "JSDoc",
+  "aliases": [
+   "js doc",
+   "jsdocs"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MkDocs",
+  "aliases": [
+   "mk docs"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "phpDocumentor",
+  "aliases": [
+   "phpdoc",
+   "php documentor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TypeDoc",
+  "aliases": [
+   "type doc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "rustdoc",
+  "aliases": [
+   "rust doc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Docusaurus",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "VitePress",
+  "aliases": [
+   "vite press"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pdoc",
+  "aliases": [
+   "pdoc3"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "YARD",
+  "aliases": [
+   "yardoc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Swagger",
+  "aliases": [
+   "swagger ui",
+   "swagger-ui"
+  ],
+  "tier": "npe"
+ }
+]

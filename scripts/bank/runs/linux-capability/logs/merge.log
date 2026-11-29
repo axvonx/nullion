@@ -1,0 +1,24 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py linux-capability /Users/axvon/nullion/scripts/bank/mined/linux-capability/final.json /Users/axvon/nullion/scripts/bank/mined/linux-capability/agreed /Users/axvon/nullion/scripts/bank/mined/linux-capability/resolved  [0s, exit 0]
+linux-capability: 6 new candidates -> /Users/axvon/nullion/scripts/bank/mined/linux-capability/final.json; 0 aliases added to bank/os-systems/linux-capability.md
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py linux-capability /Users/axvon/nullion/scripts/bank/mined/linux-capability/final.json /Users/axvon/nullion/scripts/bank/mined/linux-capability/agreed /Users/axvon/nullion/scripts/bank/mined/linux-capability/resolved  [0s, exit 0]
+linux-capability: 41 new candidates -> /Users/axvon/nullion/scripts/bank/mined/linux-capability/final.json; 0 aliases added to bank/os-systems/linux-capability.md
+
+--- haiku call, 4s, exit 0, prompt 4764 chars, stdout 82 chars
+{"bitflip": "CAP_AUDIT_READ", "womm": ["CAP_SYS_RAWIO", "CAP_BPF", "CAP_PERFMON"]}
+stderr: usage: 3798 in, 412 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/linux-capability/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+linux-capability: filled 41 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  01:44:31
+   Duration  426ms (transform 65%, import 21%, tests 14%, worker 1%)
+
+

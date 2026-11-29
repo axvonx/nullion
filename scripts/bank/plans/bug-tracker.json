@@ -1,0 +1,76 @@
+{
+ "listings": [
+  {
+   "repo": "edgewall/trac",
+   "path": "trac",
+   "type": "dir"
+  },
+  {
+   "repo": "mantisbt/mantisbt",
+   "path": "core",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "tracker",
+  "Bugzilla",
+  "Jira",
+  "Mantis",
+  "Redmine",
+  "Trac",
+  "Debbugs",
+  "Roundup",
+  "Maniphest"
+ ],
+ "trees": [
+  "kernel",
+  "src/freebsd",
+  "src/cpython",
+  "src/llvm",
+  "src/rust",
+  "src/openjdk",
+  "src/postgres",
+  "src/systemd",
+  "src/xnu"
+ ],
+ "covers": {
+  "hosted commercial trackers": [
+   "src/openjdk",
+   "src/postgres",
+   "src/rust"
+  ],
+  "forge-integrated issue lists": [
+   "src/rust",
+   "src/systemd",
+   "src/llvm"
+  ],
+  "classic open-source web trackers": [
+   "edgewall/trac/trac",
+   "mantisbt/mantisbt/core",
+   "src/freebsd",
+   "src/cpython"
+  ],
+  "project-run trackers": [
+   "src/cpython",
+   "src/llvm",
+   "src/freebsd"
+  ],
+  "email-driven trackers": [
+   "kernel",
+   "src/freebsd"
+  ],
+  "distributed and file-based trackers": [
+   "src/llvm",
+   "src/postgres"
+  ],
+  "historical trackers": [
+   "src/xnu",
+   "kernel"
+  ]
+ },
+ "context": [
+  "bug",
+  "issue",
+  "tracker"
+ ]
+}

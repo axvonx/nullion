@@ -1,0 +1,531 @@
+[
+ {
+  "name": "MMX",
+  "aliases": [
+   "Intel MMX",
+   "MMX technology"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "SSE",
+  "aliases": [
+   "Streaming SIMD Extensions",
+   "SSE1"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "SSE2",
+  "aliases": [
+   "SSE-2",
+   "Streaming SIMD Extensions 2"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "SSE3",
+  "aliases": [
+   "Streaming SIMD Extensions 3",
+   "PNI",
+   "Prescott New Instructions"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "SSSE3",
+  "aliases": [
+   "Supplemental SSE3",
+   "SSE3S"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "SSE4.2",
+  "aliases": [
+   "SSE 4.2",
+   "SSE42"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "3DNow!",
+  "aliases": [
+   "3DNow",
+   "3D Now!"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "AVX",
+  "aliases": [
+   "Advanced Vector Extensions"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "AVX2",
+  "aliases": [
+   "AVX-2",
+   "Haswell New Instructions"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "AVX-512",
+  "aliases": [
+   "AVX512",
+   "AVX-512F",
+   "AVX512F"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "common"
+ },
+ {
+  "name": "NEON",
+  "aliases": [
+   "Advanced SIMD",
+   "Arm NEON"
+  ],
+  "sub_kind": "Arm",
+  "depth": "common"
+ },
+ {
+  "name": "SVE",
+  "aliases": [
+   "Scalable Vector Extension"
+  ],
+  "sub_kind": "Arm",
+  "depth": "common"
+ },
+ {
+  "name": "AltiVec",
+  "aliases": [
+   "VMX",
+   "Vector Media Extensions",
+   "Velocity Engine"
+  ],
+  "sub_kind": "Power",
+  "depth": "common"
+ },
+ {
+  "name": "VSX",
+  "aliases": [
+   "Vector Scalar Extension",
+   "Power VSX"
+  ],
+  "sub_kind": "Power",
+  "depth": "common"
+ },
+ {
+  "name": "RVV",
+  "aliases": [
+   "RISC-V Vector",
+   "V extension",
+   "RVV 1.0"
+  ],
+  "sub_kind": "RISC-V",
+  "depth": "common"
+ },
+ {
+  "name": "SSE4.1",
+  "aliases": [
+   "SSE 4.1",
+   "SSE41"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "Helium",
+  "aliases": [
+   "MVE",
+   "M-profile Vector Extension",
+   "Arm Helium"
+  ],
+  "sub_kind": "Arm",
+  "depth": "mid"
+ },
+ {
+  "name": "LSX",
+  "aliases": [
+   "Loongson SX",
+   "128-bit LSX"
+  ],
+  "sub_kind": "LoongArch",
+  "depth": "mid"
+ },
+ {
+  "name": "SVE2",
+  "aliases": [
+   "SVE 2"
+  ],
+  "sub_kind": "Arm",
+  "depth": "mid"
+ },
+ {
+  "name": "AVX10",
+  "aliases": [
+   "AVX-10",
+   "AVX10.1"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "AVX-VNNI",
+  "aliases": [
+   "AVX VNNI"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "AVX512-FP16",
+  "aliases": [
+   "AVX-512 FP16",
+   "AVX512FP16"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "AVX512-BF16",
+  "aliases": [
+   "AVX-512 BF16",
+   "AVX512BF16"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "AVX512-VNNI",
+  "aliases": [
+   "AVX-512 VNNI",
+   "AVX512_VNNI"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "AVX512-IFMA",
+  "aliases": [
+   "AVX-512 IFMA",
+   "AVX512IFMA"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "AVX512-VBMI",
+  "aliases": [
+   "AVX-512 VBMI",
+   "AVX512VBMI"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "AVX512-VBMI2",
+  "aliases": [
+   "AVX-512 VBMI2",
+   "AVX512VBMI2"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "AVX512-VPOPCNTDQ",
+  "aliases": [
+   "AVX-512 VPOPCNTDQ",
+   "AVX512VPOPCNTDQ"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "mid"
+ },
+ {
+  "name": "Zvbb",
+  "aliases": [
+   "Zvbb extension"
+  ],
+  "sub_kind": "RISC-V",
+  "depth": "mid"
+ },
+ {
+  "name": "Zvfh",
+  "aliases": [
+   "Zvfh extension"
+  ],
+  "sub_kind": "RISC-V",
+  "depth": "mid"
+ },
+ {
+  "name": "VIS",
+  "aliases": [
+   "Visual Instruction Set",
+   "VIS 1"
+  ],
+  "sub_kind": "SPARC",
+  "depth": "mid"
+ },
+ {
+  "name": "Hexagon HVX",
+  "aliases": [
+   "HVX",
+   "Hexagon Vector eXtensions",
+   "Qualcomm HVX"
+  ],
+  "sub_kind": "DSP and accelerator cores",
+  "depth": "mid"
+ },
+ {
+  "name": "MSA",
+  "aliases": [
+   "MIPS SIMD Architecture",
+   "MIPS MSA"
+  ],
+  "sub_kind": "MIPS",
+  "depth": "mid"
+ },
+ {
+  "name": "MMI",
+  "aliases": [
+   "Loongson MMI",
+   "Loongson-3 MMI"
+  ],
+  "sub_kind": "MIPS",
+  "depth": "mid"
+ },
+ {
+  "name": "XOP",
+  "aliases": [
+   "AMD XOP"
+  ],
+  "sub_kind": "DSP and accelerator cores",
+  "depth": "mid"
+ },
+ {
+  "name": "SSE4a",
+  "aliases": [
+   "SSE4A",
+   "AMD SSE4a"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "Enhanced 3DNow!",
+  "aliases": [
+   "E3DNow!",
+   "Enhanced 3DNow"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "AVX-VNNI-INT8",
+  "aliases": [
+   "AVX VNNI INT8"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "AVX-NE-CONVERT",
+  "aliases": [
+   "AVX NE CONVERT"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "AVX-VNNI-INT16",
+  "aliases": [
+   "AVX VNNI INT16"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "AVX-IFMA",
+  "aliases": [
+   "AVX IFMA"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "AVX512ER",
+  "aliases": [
+   "AVX-512ER",
+   "AVX-512 ER"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "AVX512PF",
+  "aliases": [
+   "AVX-512PF",
+   "AVX-512 PF"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "AVX512-BITALG",
+  "aliases": [
+   "AVX-512 BITALG",
+   "AVX512BITALG"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "AVX512-VP2INTERSECT",
+  "aliases": [
+   "AVX-512 VP2INTERSECT",
+   "AVX512VP2INTERSECT"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "AVX512-4VNNIW",
+  "aliases": [
+   "AVX-512 4VNNIW",
+   "AVX5124VNNIW"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "IMCI",
+  "aliases": [
+   "Initial Many Core Instructions",
+   "KNC IMCI"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "AVX10.2",
+  "aliases": [
+   "AVX-10.2"
+  ],
+  "sub_kind": "x86 vector extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "MDMX",
+  "aliases": [
+   "MIPS MDMX",
+   "MIPS Digital Media Extension"
+  ],
+  "sub_kind": "MIPS",
+  "depth": "deep"
+ },
+ {
+  "name": "LASX",
+  "aliases": [
+   "Loongson ASX",
+   "256-bit LASX"
+  ],
+  "sub_kind": "LoongArch",
+  "depth": "deep"
+ },
+ {
+  "name": "VIS2",
+  "aliases": [
+   "VIS 2",
+   "VIS2.0",
+   "Visual Instruction Set 2"
+  ],
+  "sub_kind": "SPARC",
+  "depth": "deep"
+ },
+ {
+  "name": "VIS3",
+  "aliases": [
+   "VIS 3",
+   "VIS3.0"
+  ],
+  "sub_kind": "SPARC",
+  "depth": "deep"
+ },
+ {
+  "name": "SPE",
+  "aliases": [
+   "Signal Processing Engine",
+   "PowerPC SPE"
+  ],
+  "sub_kind": "Power",
+  "depth": "deep"
+ },
+ {
+  "name": "Zvkned",
+  "aliases": [
+   "Zvkned extension",
+   "vector AES"
+  ],
+  "sub_kind": "RISC-V",
+  "depth": "deep"
+ },
+ {
+  "name": "Zvkb",
+  "aliases": [
+   "Zvkb extension"
+  ],
+  "sub_kind": "RISC-V",
+  "depth": "deep"
+ },
+ {
+  "name": "Zvksh",
+  "aliases": [
+   "Zvksh extension"
+  ],
+  "sub_kind": "RISC-V",
+  "depth": "deep"
+ },
+ {
+  "name": "Zvknha",
+  "aliases": [
+   "Zvknha extension"
+  ],
+  "sub_kind": "RISC-V",
+  "depth": "deep"
+ },
+ {
+  "name": "Zve64d",
+  "aliases": [
+   "Zve64d extension"
+  ],
+  "sub_kind": "RISC-V",
+  "depth": "deep"
+ },
+ {
+  "name": "Zve32x",
+  "aliases": [
+   "Zve32x extension"
+  ],
+  "sub_kind": "RISC-V",
+  "depth": "deep"
+ },
+ {
+  "name": "Zvbc",
+  "aliases": [
+   "Zvbc extension"
+  ],
+  "sub_kind": "RISC-V",
+  "depth": "deep"
+ }
+]

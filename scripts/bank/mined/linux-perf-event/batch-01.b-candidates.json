@@ -1,0 +1,242 @@
+{
+ "linux-perf-event": [
+  {
+   "name": "cycles",
+   "aliases": [
+    "cpu-cycles"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "generic hardware counter"
+  },
+  {
+   "name": "instructions",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "generic hardware counter"
+  },
+  {
+   "name": "page-faults",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "generic software event"
+  },
+  {
+   "name": "context-switches",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "generic software event"
+  },
+  {
+   "name": "cache-misses",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "generic cache event"
+  },
+  {
+   "name": "branch-misses",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "generic hardware counter"
+  },
+  {
+   "name": "cpu-migrations",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "generic software event"
+  },
+  {
+   "name": "task-clock",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "generic software event"
+  },
+  {
+   "name": "ref-cycles",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "generic hardware counter"
+  },
+  {
+   "name": "stalled-cycles-backend",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "generic hardware counter"
+  },
+  {
+   "name": "cache-references",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "generic cache event"
+  },
+  {
+   "name": "cpu-clock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "generic software event"
+  },
+  {
+   "name": "bus-cycles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "generic hardware counter"
+  },
+  {
+   "name": "L1-dcache-load-misses",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "hardware cache event"
+  },
+  {
+   "name": "dTLB-load-misses",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "hardware cache event"
+  },
+  {
+   "name": "LLC-load-misses",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "hardware cache event"
+  },
+  {
+   "name": "node-store-misses",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "NUMA node cache event"
+  },
+  {
+   "name": "mem-loads",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Intel memory sampling event"
+  },
+  {
+   "name": "alignment-faults",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "software event, rarely seen"
+  },
+  {
+   "name": "emulation-faults",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "software event, rarely seen"
+  },
+  {
+   "name": "bpf-output",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "software event for BPF output"
+  },
+  {
+   "name": "dummy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "placeholder software event"
+  },
+  {
+   "name": "cgroup-switches",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "software event counting cgroup switches"
+  },
+  {
+   "name": "sched:sched_switch",
+   "aliases": [
+    "sched_switch"
+   ],
+   "judge": "npe",
+   "evidence": "sched_switch trace event",
+   "why": "scheduler tracepoint"
+  },
+  {
+   "name": "sched:sched_migrate_task",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scheduler tracepoint"
+  },
+  {
+   "name": "block:block_rq_issue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "block layer tracepoint"
+  },
+  {
+   "name": "irq:irq_handler_entry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "interrupt tracepoint"
+  },
+  {
+   "name": "topdown-retiring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "derived topdown metric perf prints"
+  },
+  {
+   "name": "topdown-fe-bound",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "derived topdown metric perf prints"
+  },
+  {
+   "name": "power/energy-pkg/",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "RAPL energy PMU event"
+  },
+  {
+   "name": "uncore_imc/cas_count_read/",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "uncore memory controller event"
+  },
+  {
+   "name": "Intel MEM_LOAD_RETIRED.L3_MISS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "vendor PMU event name"
+  }
+ ],
+ "womm_candidates": [
+  "bpf-output",
+  "alignment-faults",
+  "cgroup-switches"
+ ],
+ "bitflip_candidates": [
+  "topdown-fe-bound",
+  "uncore_imc/cas_count_read/",
+  "power/energy-pkg/"
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "listings": [
+  {
+   "repo": "scipy/scipy",
+   "path": "scipy/integrate",
+   "type": "file"
+  },
+  {
+   "repo": "scipy/scipy",
+   "path": "scipy/integrate/_ivp",
+   "type": "file"
+  },
+  {
+   "repo": "headmyshoulder/odeint-v2",
+   "path": "include/boost/numeric/odeint/stepper",
+   "type": "file"
+  },
+  {
+   "repo": "gnu-octave/octave",
+   "path": "scripts/ode",
+   "type": "file"
+  },
+  {
+   "repo": "LLNL/sundials",
+   "path": "src/cvode",
+   "type": "file"
+  },
+  {
+   "repo": "LLNL/sundials",
+   "path": "src/ida",
+   "type": "file"
+  },
+  {
+   "repo": "petsc/petsc",
+   "path": "src/ts/impls",
+   "type": "dir"
+  }
+ ],
+ "repology": [
+  {
+   "repo": "epel_7",
+   "category": "Development/Libraries"
+  }
+ ],
+ "covers": {
+  "Classical one-step methods": [
+   "scipy/scipy/scipy/integrate/_ivp",
+   "headmyshoulder/odeint-v2/include/boost/numeric/odeint/stepper",
+   "gnu-octave/octave/scripts/ode",
+   "petsc/petsc/src/ts/impls"
+  ],
+  "Multistep methods": [
+   "headmyshoulder/odeint-v2/include/boost/numeric/odeint/stepper",
+   "LLNL/sundials/src/cvode",
+   "scipy/scipy/scipy/integrate/_ivp"
+  ],
+  "Stiff integrators": [
+   "scipy/scipy/scipy/integrate/_ivp",
+   "LLNL/sundials/src/cvode",
+   "LLNL/sundials/src/ida",
+   "petsc/petsc/src/ts/impls",
+   "headmyshoulder/odeint-v2/include/boost/numeric/odeint/stepper"
+  ],
+  "Extrapolation and symplectic methods": [
+   "headmyshoulder/odeint-v2/include/boost/numeric/odeint/stepper",
+   "petsc/petsc/src/ts/impls"
+  ],
+  "Boundary-value and collocation solvers": [
+   "scipy/scipy/scipy/integrate"
+  ],
+  "Delay and differential-algebraic solvers": [
+   "LLNL/sundials/src/ida",
+   "petsc/petsc/src/ts/impls"
+  ],
+  "Library and toolbox routines": [
+   "scipy/scipy/scipy/integrate/_ivp",
+   "gnu-octave/octave/scripts/ode",
+   "headmyshoulder/odeint-v2/include/boost/numeric/odeint/stepper",
+   "epel_7/Development/Libraries"
+  ],
+  "Symbolic and computer-algebra solvers": [
+   "scipy/scipy/scipy/integrate",
+   "gnu-octave/octave/scripts/ode"
+  ],
+  "Historical and early codes": [
+   "epel_7/Development/Libraries",
+   "LLNL/sundials/src/cvode",
+   "scipy/scipy/scipy/integrate"
+  ]
+ },
+ "context": [
+  "ordinary differential equation",
+  "ODE"
+ ]
+}

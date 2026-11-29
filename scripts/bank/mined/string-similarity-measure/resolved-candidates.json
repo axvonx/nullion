@@ -1,0 +1,94 @@
+{
+  "string-similarity-measure": [
+    {
+      "name": "Optimal string alignment distance",
+      "aliases": ["OSA", "OSA distance"],
+      "judge": "race",
+      "why": "restricted Damerau variant with its own name, shipped as its own metric by rapidfuzz (merges pass a's 'OSA distance' and pass b's full name into one entry)"
+    },
+    {
+      "name": "Sorensen-Dice coefficient",
+      "aliases": ["Dice-Sørensen coefficient", "Dice coefficient"],
+      "judge": "npe",
+      "why": "bigram-style set overlap; the Wikipedia Similarity measures article title (merges pass a's Dice-Sørensen and pass b's Sorensen-Dice into one entry)"
+    },
+    {
+      "name": "Lee distance",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named symbol-wise metric on strings over Z4, listed under Wikipedia Similarity measures; a coding-theory name few outside that field know"
+    },
+    {
+      "name": "Needleman-Wunsch",
+      "aliases": [],
+      "judge": "npe",
+      "why": "named global alignment score, listed in the scope spec; evidence is memory (no source) because no mined batch line names it"
+    },
+    {
+      "name": "Smith-Waterman",
+      "aliases": [],
+      "judge": "npe",
+      "why": "named local alignment score, listed in the scope spec; evidence is memory (no source) because no mined batch line names it"
+    },
+    {
+      "name": "Gotoh's algorithm",
+      "aliases": ["Gotoh"],
+      "judge": "race",
+      "why": "named affine-gap alignment score, listed in the scope spec; evidence is memory (no source) because no mined batch line names it"
+    },
+    {
+      "name": "Monge-Elkan",
+      "aliases": [],
+      "judge": "npe",
+      "why": "named hybrid token-level measure, listed in the scope spec; evidence is memory (no source) because no mined batch line names it"
+    },
+    {
+      "name": "Soft TF-IDF",
+      "aliases": [],
+      "judge": "race",
+      "why": "named TF-IDF variant with fuzzy token matching, listed in the scope spec; evidence is memory (no source)"
+    },
+    {
+      "name": "Sift4",
+      "aliases": [],
+      "judge": "race",
+      "why": "named fast approximate edit distance with its own name, listed in the scope spec; evidence is memory (no source)"
+    },
+    {
+      "name": "Bag distance",
+      "aliases": [],
+      "judge": "race",
+      "why": "named character-multiset distance, listed in the scope spec; evidence is memory (no source)"
+    },
+    {
+      "name": "Ochiai coefficient",
+      "aliases": [],
+      "judge": "race",
+      "why": "named set-overlap coefficient, listed in the scope spec; evidence is memory (no source)"
+    },
+    {
+      "name": "Editex",
+      "aliases": [],
+      "judge": "leak",
+      "why": "named letter-group edit-cost measure, listed as In in the scope spec; evidence is memory (no source)"
+    },
+    {
+      "name": "q-gram distance",
+      "aliases": [],
+      "judge": "leak",
+      "why": "named distance counting shared q-grams, listed in the scope spec; evidence is memory (no source). No alias: 'q-gram' alone names a family"
+    },
+    {
+      "name": "Normalized compression distance",
+      "aliases": ["NCD"],
+      "judge": "heisenbug",
+      "why": "named compressor-based distance, listed as In in the scope spec; evidence is memory (no source)"
+    },
+    {
+      "name": "Strike a Match",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Simon White's named bigram Dice measure, listed as In in the scope spec; evidence is memory (no source)"
+    }
+  ]
+}

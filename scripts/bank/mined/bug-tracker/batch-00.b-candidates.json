@@ -1,0 +1,261 @@
+{
+ "bug-tracker": [
+  {
+   "name": "Trac",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "## source: edgewall/trac/trac (header)",
+   "why": "classic web tracker, Python"
+  },
+  {
+   "name": "Jira",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "hosted commercial tracker"
+  },
+  {
+   "name": "Bugzilla",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "kernel bugzilla",
+   "why": "classic open-source web tracker"
+  },
+  {
+   "name": "Mantis Bug Tracker",
+   "aliases": [
+    "Mantis",
+    "MantisBT"
+   ],
+   "judge": "off-by-one",
+   "evidence": "## source: mantisbt/mantisbt/core (header)",
+   "why": "classic PHP web tracker"
+  },
+  {
+   "name": "GitHub Issues",
+   "aliases": [
+    "GitHub issue tracker"
+   ],
+   "judge": "off-by-one",
+   "evidence": "github issue tracker (cpython, llvm)",
+   "why": "forge-integrated issue list"
+  },
+  {
+   "name": "Debbugs",
+   "aliases": [
+    "Debian Bug Tracking System"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "email-driven Debian and GNU tracker"
+  },
+  {
+   "name": "Flyspray",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "classic open-source web tracker"
+  },
+  {
+   "name": "Request Tracker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "long-running help-desk and bug tracker"
+  },
+  {
+   "name": "Redmine",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "classic open-source web tracker"
+  },
+  {
+   "name": "YouTrack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "hosted commercial tracker"
+  },
+  {
+   "name": "Linear",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "hosted commercial tracker"
+  },
+  {
+   "name": "Pivotal Tracker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "hosted commercial story tracker"
+  },
+  {
+   "name": "Launchpad Bugs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "project-run tracker"
+  },
+  {
+   "name": "GitLab Issues",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "forge-integrated issue list"
+  },
+  {
+   "name": "Gitea Issues",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "forge-integrated issue list"
+  },
+  {
+   "name": "Bitbucket Issues",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "forge-integrated issue list"
+  },
+  {
+   "name": "Roundup",
+   "aliases": [
+    "Roundup Issue Tracker"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Python classic email and web tracker"
+  },
+  {
+   "name": "Savannah",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "project-run tracker, GNU hosting"
+  },
+  {
+   "name": "Monorail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Chromium's project tracker"
+  },
+  {
+   "name": "Phabricator Maniphest",
+   "aliases": [
+    "Maniphest"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Phabricator's task tracker"
+  },
+  {
+   "name": "Eventum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "historical open-source web tracker"
+  },
+  {
+   "name": "Scarab",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "historical Apache tracker"
+  },
+  {
+   "name": "GNATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "email-driven historical tracker"
+  },
+  {
+   "name": "Bugs Everywhere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "distributed file-based tracker"
+  },
+  {
+   "name": "ditz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "file-based, Ruby, distributed tracker"
+  },
+  {
+   "name": "TicGit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "git-stored distributed tracker"
+  },
+  {
+   "name": "Remedy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "historical commercial ITSM tracker"
+  },
+  {
+   "name": "IBM ClearQuest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "historical commercial defect tracker"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Flyspray",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "classic open-source web tracker"
+  },
+  {
+   "name": "Roundup",
+   "aliases": [
+    "Roundup Issue Tracker"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Python classic email and web tracker"
+  },
+  {
+   "name": "Debbugs",
+   "aliases": [
+    "Debian Bug Tracking System"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "email-driven Debian and GNU tracker"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "GNATS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "email-driven historical tracker"
+  },
+  {
+   "name": "Bugs Everywhere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "distributed file-based tracker"
+  },
+  {
+   "name": "TicGit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "git-stored distributed tracker"
+  }
+ ]
+}

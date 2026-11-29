@@ -69,3 +69,40 @@ PIPELINE FAILED: `npm run bank:index` exited 1: ns-Traub" already appears at ban
  ❯ src/data/bank-index.test.ts:12:27
 
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+== pipeline routing-protocol: scripts/bank/pipeline.py routing-protocol
+[routing-protocol] plan: done (skipped)
+[routing-protocol] harvest: done (skipped)
+[routing-protocol] filter: done (skipped)
+[routing-protocol] compare: done (skipped)
+[routing-protocol] escalate: done (skipped)
+[routing-protocol] merge: running...
+[routing-protocol] merge: done in 2s
+[routing-protocol] obvious: running...
+[routing-protocol] obvious: done in 23s
+[routing-protocol] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 38/58 real probe answers playable (66%); 1 Inbox-only, 19 added to the Inbox; misses: HWMP, OSPFv3, SRv6, PIM-DM, SR-MPLS, XNS RIP, OLSRv2, AOMDV, AURP, ISO-IGRP, DCN HELLO, IDPR ... (design/recall/routing-protocol-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! routing-protocol: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox routing-protocol: scripts/bank/promote-inbox.py routing-protocol
+routing-protocol: 21 promoted
+21 Inbox lines promoted
+
+== pipeline routing-protocol (from recall): scripts/bank/pipeline.py routing-protocol --from recall
+[routing-protocol] plan: done (skipped)
+[routing-protocol] harvest: done (skipped)
+[routing-protocol] filter: done (skipped)
+[routing-protocol] compare: done (skipped)
+[routing-protocol] escalate: done (skipped)
+[routing-protocol] merge: done (skipped)
+[routing-protocol] obvious: done (skipped)
+[routing-protocol] recall: running...
+[routing-protocol] recall: done in 9s
+[routing-protocol] dupes: running...
+[routing-protocol] dupes: done in 0s
+[routing-protocol] links: running...
+[routing-protocol] links: done in 29s
+[routing-protocol] precision: running...
+
+PIPELINE FAILED: GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py routing-protocol` exited 1: routing-protocol: below 90%; fix the source plan or the filter before approving

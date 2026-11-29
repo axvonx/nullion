@@ -1,0 +1,224 @@
+{
+ "id": "texture-compression-format",
+ "prompt": "Name a texture compression format",
+ "accepts": "Any named block or transcodable texture compression format used by GPUs or game engines.",
+ "answers": [
+  {
+   "name": "ASTC",
+   "aliases": [
+    "Adaptive scalable texture compression"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "DXT1",
+   "aliases": [
+    "BC1",
+    "S3TC DXT1",
+    "DXT"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "ETC2",
+   "aliases": [],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "ETC1",
+   "aliases": [
+    "Ericsson Texture Compression",
+    "ETC"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "PVRTC",
+   "aliases": [
+    "PowerVR Texture Compression"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "S3TC",
+   "aliases": [
+    "S3 Texture Compression"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "ATC",
+   "aliases": [
+    "ATITC",
+    "Adreno Texture Compression",
+    "ATI Texture Compression"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "DXT3",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "DXT5",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "BC3",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "BC7",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "EAC",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "BC4",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "BC5",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "BC6H",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "QTC",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "UASTC",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "3Dc",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Basis Universal",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "RGTC",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "LATC",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PVRTC2",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Crunch",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "RGBE",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "GNF",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "DXT2",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "DXT4",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "DXN",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ASTC HDR",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "VQ texture",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "CMPR",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "S2TC",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BasisLZ",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "RGB9E5",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "XMD",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "RGBM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "ETC1S",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Neural Texture Compression",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Morton-ordered block schemes",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FXT1",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

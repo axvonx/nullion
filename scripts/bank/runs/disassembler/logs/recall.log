@@ -1,0 +1,41 @@
+--- haiku call, 50s, exit 0, prompt 3388 chars, stdout 6717 chars
+f decompiler"], "sub_kind": "JVM bytecode", "depth": "deep"},
+{"name": "JBytecodeViewer", "aliases": ["Java Bytecode Viewer", "JByteCodeViewer"], "sub_kind": "JVM bytecode", "depth": "deep"},
+{"name": "WDasm", "aliases": ["WDASM", "Windows disassembler WDasm"], "sub_kind": "native disassemblers", "depth": "deep"},
+{"name": "Sourcer", "aliases": ["Sourcer disassembler"], "sub_kind": "native disassemblers", "depth": "deep"},
+{"name": "da65", "aliases": ["cc65 da65"], "sub_kind": "native disassemblers", "depth": "deep"},
+{"name": "JAD", "aliases": ["JAD decompiler", "Java Decompiler JAD"], "sub_kind": "JVM bytecode", "depth": "deep"},
+{"name": "DJ Java Decompiler", "aliases": ["DJ decompiler"], "sub_kind": "JVM bytecode", "depth": "deep"},
+{"name": "JODE", "aliases": ["JODE decompiler"], "sub_kind": "JVM bytecode", "depth": "deep"},
+{"name": "llvm-objdump", "aliases": ["LLVM objdump"], "sub_kind": "native disassemblers", "depth": "deep"},
+{"name": "decompyle6", "aliases": ["decompyle6 decompiler"], "sub_kind": "Python bytecode", "depth": "deep"},
+{"name": "iced-x86", "aliases": ["iced", "iced x86 disassembler"], "sub_kind": "disassembly engines", "depth": "deep"},
+{"name": "bddisasm", "aliases": ["Bitdefender disassembler"], "sub_kind": "disassembly engines", "depth": "deep"},
+{"name": "Vineflower", "aliases": ["vineflower decompiler"], "sub_kind": "JVM bytecode", "depth": "deep"},
+{"name": "dissy", "aliases": ["Dissy GUI"], "sub_kind": "native disassemblers", "depth": "deep"}
+]
+stderr: usage: 2582 in, 12147 out
+--- haiku call, 12s, exit 0, prompt 3729 chars, stdout 3869 chars
+NET CIL disassembler, listed in the scope spec's sub-kinds."},
+{"guess": "pycdas", "member": true, "name": "pycdas", "tier": "race", "why": "A Python bytecode disassembler, listed in the scope spec's sub-kinds."},
+{"guess": "decompyle3", "member": true, "name": "decompyle3", "tier": "race", "why": "A Python bytecode decompiler, named in the scope spec's examples."},
+{"guess": "pycdc", "member": true, "name": "pycdc", "tier": "race", "why": "A C++ Python bytecode decompiler, named in the scope spec's examples."},
+{"guess": "r2ghidra", "member": true, "name": "r2ghidra", "tier": "heisenbug", "why": "A radare2 plugin providing Ghidra's decompiler, listed in the scope spec's sub-kinds."},
+{"guess": "JD-Core", "member": true, "name": "JD-Core", "tier": "race", "why": "The Java decompiler engine of the Java Decompiler project, which the scope spec's In list covers via JD-GUI."},
+{"guess": "distorm", "member": true, "name": "diStorm", "tier": "heisenbug", "why": "A named x86/x64 disassembler library with its own codebase and docs."},
+{"guess": "udis86", "member": true, "name": "udis86", "tier": "heisenbug", "why": "A named x86 disassembler library with a public codebase."},
+{"guess": "Cutter", "member": true, "name": "Cutter", "tier": "race", "why": "The Qt GUI front end for radare2, which disassembles binaries."},
+{"guess": "Krakatau", "member": true, "name": "Krakatau", "tier": "heisenbug", "why": "A Java bytecode disassembler and decompiler, named in the scope spec's examples."}]
+stderr: usage: 2793 in, 2878 out
+--- haiku call, 16s, exit 0, prompt 3738 chars, stdout 3799 chars
+: true, "name": "Sourcer", "tier": "heisenbug", "why": "DOS-era disassembler from V Communications that generated reassemblable source listings."},
+{"guess": "da65", "member": true, "name": "da65", "tier": "heisenbug", "why": "6502 disassembler from the cc65 toolchain."},
+{"guess": "DJ Java Decompiler", "member": true, "name": "DJ Java Decompiler", "tier": "heisenbug", "why": "Long-standing GUI Java decompiler by Atanas Neshkov."},
+{"guess": "JODE", "member": true, "name": "JODE", "tier": "heisenbug", "why": "Early Java decompiler, documented in the Java decompiler literature."},
+{"guess": "llvm-objdump", "member": true, "name": "llvm-objdump", "tier": "heisenbug", "why": "LLVM's objdump equivalent, a standalone tool that disassembles object files."},
+{"guess": "decompyle6", "member": true, "name": "decompyle6", "tier": "race", "why": "Python bytecode decompiler that succeeds decompyle3 and supports newer Python versions."},
+{"guess": "iced-x86", "member": true, "name": "iced-x86", "tier": "heisenbug", "why": "Rust x86/x64 decoder, formatter and disassembly library."},
+{"guess": "bddisasm", "member": true, "name": "bddisasm", "tier": "heisenbug", "why": "Bitdefender's x86/x64 disassembler library."},
+{"guess": "Vineflower", "member": true, "name": "Vineflower", "tier": "heisenbug", "why": "Actively maintained Fernflower fork, a Java decompiler."},
+{"guess": "dissy", "member": true, "name": "dissy", "tier": "heisenbug", "why": "GUI front end for viewing objdump disassembly."}]
+stderr: usage: 2785 in, 3574 out

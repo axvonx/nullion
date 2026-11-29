@@ -1,0 +1,252 @@
+{
+ "template-engine": [
+  {
+   "name": "Jinja",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Jinja (template engine)",
+   "why": "full-featured Python engine most programmers know"
+  },
+  {
+   "name": "Handlebars",
+   "aliases": [
+    "handlebars.js"
+   ],
+   "judge": "off-by-one",
+   "evidence": "handlebars.js",
+   "why": "logic-less curly-brace engine, widely used in JavaScript"
+  },
+  {
+   "name": "Mustache",
+   "aliases": [
+    "mustache.js"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mustache (template system)",
+   "why": "logic-less engine that many developers recognise"
+  },
+  {
+   "name": "Tera",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Rust engine known to systems programmers"
+  },
+  {
+   "name": "Smarty",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Smarty (template engine)",
+   "why": "long-running PHP server engine"
+  },
+  {
+   "name": "Genshi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Genshi (templating language)",
+   "why": "Python XML-aware engine known to Trac-era developers"
+  },
+  {
+   "name": "Mako",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mako (template engine)",
+   "why": "Python embedded-code engine known to web-framework people"
+  },
+  {
+   "name": "Twig",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Twig (template engine)",
+   "why": "PHP engine used by Symfony"
+  },
+  {
+   "name": "Thymeleaf",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Thymeleaf",
+   "why": "JVM engine many Spring developers know"
+  },
+  {
+   "name": "Velocity",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apache Velocity",
+   "why": "long-standing Java engine"
+  },
+  {
+   "name": "Razor",
+   "aliases": [
+    "ASP.NET Razor"
+   ],
+   "judge": "npe",
+   "evidence": "ASP.NET Razor",
+   "why": "embedded-code syntax of ASP.NET"
+  },
+  {
+   "name": "EJS",
+   "aliases": [
+    "Embedded JavaScript"
+   ],
+   "judge": "race",
+   "evidence": "EJS; Embedded JavaScript",
+   "why": "embedded-code JavaScript engine"
+  },
+  {
+   "name": "Haml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Haml",
+   "why": "indentation-based Ruby markup engine"
+  },
+  {
+   "name": "Pug",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pug",
+   "why": "indentation-based engine formerly named Jade"
+  },
+  {
+   "name": "Nunjucks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nunjucks",
+   "why": "Jinja-style JavaScript engine"
+  },
+  {
+   "name": "Cheetah",
+   "aliases": [
+    "CheetahTemplate"
+   ],
+   "judge": "race",
+   "evidence": "CheetahTemplate",
+   "why": "historical Python engine"
+  },
+  {
+   "name": "FreeMarker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FreeMarker",
+   "why": "JVM engine known to Java web developers"
+  },
+  {
+   "name": "Jakarta Server Pages",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jakarta Server Pages",
+   "why": "Java server pages technology"
+  },
+  {
+   "name": "Template Toolkit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Template Toolkit",
+   "why": "classic Perl engine"
+  },
+  {
+   "name": "Open Power Template",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open Power Template",
+   "why": "obscure PHP engine"
+  },
+  {
+   "name": "Template Attribute Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Template Attribute Language",
+   "why": "Zope's XML attribute template language"
+  },
+  {
+   "name": "Text Template Transformation Toolkit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Text Template Transformation Toolkit",
+   "why": "Microsoft's T4 engine, known in .NET circles"
+  },
+  {
+   "name": "WebMacro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebMacro",
+   "why": "early Java template engine"
+  },
+  {
+   "name": "doT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "doT",
+   "why": "fast minimal JavaScript engine"
+  },
+  {
+   "name": "Dust",
+   "aliases": [
+    "dustjs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dustjs",
+   "why": "asynchronous JavaScript engine"
+  },
+  {
+   "name": "Hogan",
+   "aliases": [
+    "hogan.js"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hogan.js",
+   "why": "Mustache compiler from Twitter"
+  },
+  {
+   "name": "hmpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hmpl",
+   "why": "small Mustache-like JavaScript engine"
+  },
+  {
+   "name": "marko",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "marko",
+   "why": "streaming JavaScript engine from eBay"
+  },
+  {
+   "name": "swig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "swig",
+   "why": "Node.js engine with Django-like syntax"
+  },
+  {
+   "name": "xtemplate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xtemplate",
+   "why": "KISSY-era JavaScript engine"
+  },
+  {
+   "name": "eco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eco",
+   "why": "CoffeeScript embedded-template engine"
+  },
+  {
+   "name": "ERuby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ERuby",
+   "why": "eRuby ERB implementation"
+  }
+ ],
+ "womm_candidates": [
+  "Pug",
+  "Haml",
+  "Genshi"
+ ],
+ "bitflip_candidates": [
+  "Template Attribute Language",
+  "Text Template Transformation Toolkit",
+  "Open Power Template"
+ ]
+}

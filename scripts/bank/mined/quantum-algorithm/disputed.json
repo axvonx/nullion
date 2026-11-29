@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Quantum walk search",
+  "a": {
+   "name": "Quantum walk search",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Quantum walk search",
+   "why": "named search method built on quantum walks"
+  },
+  "b": {
+   "name": "Quantum walk search",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quantum walk search",
+   "why": "named walk-based search method"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Continuous-time quantum walk",
+  "a": {
+   "name": "Continuous-time quantum walk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Continuous-time quantum walk",
+   "why": "named quantum walk model with its own literature"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

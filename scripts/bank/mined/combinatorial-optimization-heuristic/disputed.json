@@ -1,0 +1,204 @@
+[
+ {
+  "name": "Lin–Kernighan heuristic",
+  "a": {
+   "name": "Lin–Kernighan heuristic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lin–Kernighan heuristic (Wikipedia Category:Combinatorial optimization)",
+   "why": "named Lin-Kernighan family, scope example"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "consensus based optimization",
+  "a": {
+   "name": "consensus based optimization",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Consensus based optimization (Wikipedia Category:Heuristic algorithms)",
+   "why": "named metaheuristic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Luus–Jaakola",
+  "a": {
+   "name": "Luus–Jaakola",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luus–Jaakola (Wikipedia Category:Heuristics)",
+   "why": "named random-search heuristic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NSGA-II",
+  "a": {
+   "name": "NSGA-II",
+   "aliases": [
+    "nsgaii"
+   ],
+   "judge": "race",
+   "evidence": "nsgaii (jMetal multiobjective dir names)",
+   "why": "named evolutionary metaheuristic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NSGA-III",
+  "a": {
+   "name": "NSGA-III",
+   "aliases": [
+    "nsgaiii"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nsgaiii (jMetal multiobjective dir names)",
+   "why": "named evolutionary metaheuristic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SPEA2",
+  "a": {
+   "name": "SPEA2",
+   "aliases": [
+    "spea2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "spea2 (jMetal multiobjective dir names)",
+   "why": "named evolutionary metaheuristic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MOEA/D",
+  "a": {
+   "name": "MOEA/D",
+   "aliases": [
+    "moead"
+   ],
+   "judge": "heisenbug",
+   "evidence": "moead (jMetal multiobjective dir names)",
+   "why": "named decomposition metaheuristic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PAES",
+  "a": {
+   "name": "PAES",
+   "aliases": [
+    "paes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "paes (jMetal multiobjective dir names)",
+   "why": "named evolutionary metaheuristic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBEA",
+  "a": {
+   "name": "IBEA",
+   "aliases": [
+    "ibea"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibea (jMetal multiobjective dir names)",
+   "why": "named indicator-based evolutionary metaheuristic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMPSO",
+  "a": {
+   "name": "SMPSO",
+   "aliases": [
+    "smpso"
+   ],
+   "judge": "heisenbug",
+   "evidence": "smpso (jMetal multiobjective dir names)",
+   "why": "named swarm metaheuristic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OMOPSO",
+  "a": {
+   "name": "OMOPSO",
+   "aliases": [
+    "omopso"
+   ],
+   "judge": "heisenbug",
+   "evidence": "omopso (jMetal multiobjective dir names)",
+   "why": "named swarm metaheuristic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MOCell",
+  "a": {
+   "name": "MOCell",
+   "aliases": [
+    "mocell"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mocell (jMetal multiobjective dir names)",
+   "why": "named cellular evolutionary metaheuristic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PESA-II",
+  "a": {
+   "name": "PESA-II",
+   "aliases": [
+    "pesa2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pesa2 (jMetal multiobjective dir names)",
+   "why": "named evolutionary metaheuristic"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lin-Kernighan heuristic",
+  "a": null,
+  "b": {
+   "name": "Lin-Kernighan heuristic",
+   "aliases": [
+    "Lin-Kernighan"
+   ],
+   "judge": "npe",
+   "evidence": "Heuristic algorithms: Lin–Kernighan heuristic",
+   "why": "famous TSP local search"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Luus-Jaakola",
+  "a": null,
+  "b": {
+   "name": "Luus-Jaakola",
+   "judge": "heisenbug",
+   "evidence": "Heuristic algorithms: Luus–Jaakola",
+   "why": "random-search method, deep cut",
+   "aliases": []
+  },
+  "batch": "batch-00.txt"
+ }
+]

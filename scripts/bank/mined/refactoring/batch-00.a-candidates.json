@@ -1,0 +1,44 @@
+{
+ "refactoring": [
+  {
+   "name": "Extract Method",
+   "aliases": [
+    "Extract Function"
+   ],
+   "judge": "off-by-one",
+   "evidence": "extract_function",
+   "why": "Fowler's catalogue name for pulling code into a new function; 2018 edition renames it Extract Function"
+  },
+  {
+   "name": "Extract Variable",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "extract_variable",
+   "why": "Catalogue refactoring that names an expression with a local variable"
+  },
+  {
+   "name": "Inline Variable",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "inline_local_variable",
+   "why": "Catalogue refactoring that replaces a variable with its expression"
+  },
+  {
+   "name": "Inline Function",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "inline_call",
+   "why": "Fowler 2018 catalogue refactoring that replaces a call with the function body"
+  }
+ ],
+ "womm_candidates": [
+  "Inline Function",
+  "Extract Variable",
+  "Inline Variable"
+ ],
+ "bitflip_candidates": [
+  "Inline Function",
+  "Extract Method",
+  "Extract Variable"
+ ]
+}

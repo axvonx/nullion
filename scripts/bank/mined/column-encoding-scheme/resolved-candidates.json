@@ -1,0 +1,22 @@
+{
+  "column-encoding-scheme": [
+    {
+      "name": "FFOR",
+      "aliases": ["fused frame of reference"],
+      "judge": "race",
+      "why": "Fused frame-of-reference layout from the FastLanes work (named in the batch as ClickHouse's FFOR codec file). It is a distinct named variant that decodes fused with unpacking, not a spelling of frame of reference, so it keeps its own entry; specialists know it, hence race."
+    },
+    {
+      "name": "FPC",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named floating-point predictor compression scheme (Burtscher and Ratanaworabhan), in the batch as ClickHouse's CompressionCodecFPC. Known mainly to HPC and floating-point compression researchers, so deep internals: heisenbug. Pass a and pass b agreed it is a member; they differed only on tier."
+    },
+    {
+      "name": "pseudodecimal encoding",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Floating-point scheme of BtrBlocks (Kuschewski et al.), which names it as a column encoding for doubles. Kept on the no-source allowance: it appears in no mined file, so evidence is memory (no source), and the precision sample should confirm it. Deep internals: heisenbug. Pass a dropped it, pass b kept it; I keep it."
+    }
+  ]
+}

@@ -1,3311 +1,1672 @@
 {
  "rust-crate": [
   {
-   "name": "oxigraph",
+   "name": "clap",
    "aliases": [],
-   "judge": "race",
-   "evidence": "rust-oxigraph in Repology rust list",
-   "why": "niche graph database crate"
+   "judge": "off-by-one",
+   "evidence": "rust-clap",
+   "why": "CLI parsing; nearly everyone names it"
   },
   {
-   "name": "resvg",
+   "name": "serde",
    "aliases": [],
-   "judge": "race",
-   "evidence": "rust-resvg in Repology rust list",
-   "why": "SVG renderer library"
+   "judge": "off-by-one",
+   "evidence": "bank Inbox; memory (no source)",
+   "why": "the serialization default"
   },
   {
-   "name": "rsass",
+   "name": "tokio",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-rsass in Repology rust list",
-   "why": "Sass compiler library"
+   "judge": "off-by-one",
+   "evidence": "bank Inbox; memory (no source)",
+   "why": "the async runtime everyone knows"
   },
   {
-   "name": "ab-glyph",
+   "name": "rand",
    "aliases": [],
-   "judge": "race",
-   "evidence": "rust-ab-glyph in Repology rust list",
-   "why": "font glyph library"
-  },
-  {
-   "name": "ab-glyph-rasterizer",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-ab-glyph-rasterizer in Repology rust list",
-   "why": "rasterizer internals"
-  },
-  {
-   "name": "abnf",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-abnf in Repology rust list",
-   "why": "ABNF grammar parser"
-  },
-  {
-   "name": "abnf-core",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-abnf-core in Repology rust list",
-   "why": "ABNF core rules"
-  },
-  {
-   "name": "abnf-to-pest",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-abnf-to-pest in Repology rust list",
-   "why": "ABNF to pest converter"
-  },
-  {
-   "name": "abscissa-derive",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-abscissa-derive in Repology rust list",
-   "why": "derive macros for abscissa"
-  },
-  {
-   "name": "actix-web",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "rust-actix-web in Repology rust list",
-   "why": "widely used web framework"
-  },
-  {
-   "name": "actix-rt",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-actix-rt in Repology rust list",
-   "why": "actix async runtime"
-  },
-  {
-   "name": "actix-http",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-actix-http in Repology rust list",
-   "why": "actix HTTP library"
-  },
-  {
-   "name": "actix-service",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-actix-service in Repology rust list",
-   "why": "actix service abstraction"
-  },
-  {
-   "name": "actix-codec",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-actix-codec in Repology rust list",
-   "why": "actix codec helpers"
-  },
-  {
-   "name": "actix-router",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-actix-router in Repology rust list",
-   "why": "actix router internals"
-  },
-  {
-   "name": "actix-server",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-actix-server in Repology rust list",
-   "why": "actix server internals"
-  },
-  {
-   "name": "adaptive-barrier",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-adaptive-barrier in Repology rust list",
-   "why": "niche barrier primitive"
-  },
-  {
-   "name": "adblock",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-adblock in Repology rust list",
-   "why": "ad-block filter engine"
-  },
-  {
-   "name": "addchain",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-addchain in Repology rust list",
-   "why": "addition chain generator"
-  },
-  {
-   "name": "addr2line",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-addr2line in Repology rust list",
-   "why": "debug info address lookup"
-  },
-  {
-   "name": "adler",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-adler in Repology rust list",
-   "why": "Adler-32 checksum"
-  },
-  {
-   "name": "advisory-lock",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-advisory-lock in Repology rust list",
-   "why": "niche file lock"
-  },
-  {
-   "name": "aead",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-aead in Repology rust list",
-   "why": "AEAD trait crate"
-  },
-  {
-   "name": "aes",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-aes in Repology rust list",
-   "why": "AES block cipher"
-  },
-  {
-   "name": "aes-gcm",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-aes-gcm in Repology rust list",
-   "why": "AES-GCM cipher"
-  },
-  {
-   "name": "ahash",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-ahash in Repology rust list",
-   "why": "fast hashing crate"
-  },
-  {
-   "name": "aho-corasick",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-aho-corasick in Repology rust list",
-   "why": "multi-pattern string search"
-  },
-  {
-   "name": "alacritty-terminal",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-alacritty-terminal in Repology rust list",
-   "why": "terminal emulator core"
-  },
-  {
-   "name": "aliasable",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-aliasable in Repology rust list",
-   "why": "aliasing pointer helpers"
-  },
-  {
-   "name": "alloc-no-stdlib",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-alloc-no-stdlib in Repology rust list",
-   "why": "no_std allocation helpers"
-  },
-  {
-   "name": "allocator-api2",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-allocator-api2 in Repology rust list",
-   "why": "allocator API backport"
-  },
-  {
-   "name": "alsa",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-alsa in Repology rust list",
-   "why": "ALSA audio bindings"
-  },
-  {
-   "name": "alsa-sys",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-alsa-sys in Repology rust list",
-   "why": "ALSA -sys bindings"
-  },
-  {
-   "name": "always-assert",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-always-assert in Repology rust list",
-   "why": "release-mode assert macros"
-  },
-  {
-   "name": "ammonia",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-ammonia in Repology rust list",
-   "why": "HTML sanitizer"
-  },
-  {
-   "name": "annotate-snippets",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-annotate-snippets in Repology rust list",
-   "why": "diagnostic snippet renderer"
-  },
-  {
-   "name": "ansi-term",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-ansi-term in Repology rust list",
-   "why": "terminal colour crate"
-  },
-  {
-   "name": "ansi-colours",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-ansi-colours in Repology rust list",
-   "why": "256-colour conversion"
-  },
-  {
-   "name": "ansi-escapes",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-ansi-escapes in Repology rust list",
-   "why": "ANSI escape sequences"
-  },
-  {
-   "name": "ansi-parser",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-ansi-parser in Repology rust list",
-   "why": "ANSI sequence parser"
-  },
-  {
-   "name": "anstream",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-anstream in Repology rust list",
-   "why": "colour-aware output streams"
-  },
-  {
-   "name": "anstyle",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-anstyle in Repology rust list",
-   "why": "ANSI style types"
-  },
-  {
-   "name": "anstyle-parse",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-anstyle-parse in Repology rust list",
-   "why": "ANSI parser state machine"
-  },
-  {
-   "name": "anstyle-query",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-anstyle-query in Repology rust list",
-   "why": "terminal capability queries"
-  },
-  {
-   "name": "anyhow",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-anyhow in Repology rust list",
-   "why": "error handling crate"
-  },
-  {
-   "name": "aom-sys",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-aom-sys in Repology rust list",
-   "why": "AV1 codec -sys bindings"
-  },
-  {
-   "name": "app-dirs2",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-app-dirs2 in Repology rust list",
-   "why": "platform app directories"
-  },
-  {
-   "name": "append-only-vec",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-append-only-vec in Repology rust list",
-   "why": "lock-free append vector"
-  },
-  {
-   "name": "approx",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-approx in Repology rust list",
-   "why": "approximate float comparison"
-  },
-  {
-   "name": "arboard",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-arboard in Repology rust list",
-   "why": "clipboard access crate"
-  },
-  {
-   "name": "arc-swap",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-arc-swap in Repology rust list",
-   "why": "atomic Arc swapping"
-  },
-  {
-   "name": "archery",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-archery in Repology rust list",
-   "why": "pointer abstraction crate"
-  },
-  {
-   "name": "argfile",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-argfile in Repology rust list",
-   "why": "argument file expansion"
-  },
-  {
-   "name": "argh",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-argh in Repology rust list",
-   "why": "derive-based CLI parsing"
-  },
-  {
-   "name": "argon2",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-argon2 in Repology rust list",
-   "why": "Argon2 password hashing"
-  },
-  {
-   "name": "array-init",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-array-init in Repology rust list",
-   "why": "array initialisation helper"
-  },
-  {
-   "name": "array-macro",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-array-macro in Repology rust list",
-   "why": "array construction macro"
-  },
-  {
-   "name": "arraydeque",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-arraydeque in Repology rust list",
-   "why": "fixed-capacity deque"
-  },
-  {
-   "name": "arrayref",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-arrayref in Repology rust list",
-   "why": "array reference helpers"
-  },
-  {
-   "name": "arrayvec",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-arrayvec in Repology rust list",
-   "why": "fixed-capacity vector"
-  },
-  {
-   "name": "ascii",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-ascii in Repology rust list",
-   "why": "ASCII string types"
-  },
-  {
-   "name": "ashpd",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-ashpd in Repology rust list",
-   "why": "XDG desktop portal client"
-  },
-  {
-   "name": "askama",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-askama in Repology rust list",
-   "why": "compile-time templates"
-  },
-  {
-   "name": "asn1-rs",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-asn1-rs in Repology rust list",
-   "why": "ASN.1 parsing"
-  },
-  {
-   "name": "assert_cmd",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-assert-cmd in Repology rust list",
-   "why": "CLI test assertions"
-  },
-  {
-   "name": "assert_fs",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-assert-fs in Repology rust list",
-   "why": "filesystem test fixtures"
-  },
-  {
-   "name": "assert-json-diff",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-assert-json-diff in Repology rust list",
-   "why": "JSON diff assertions"
-  },
-  {
-   "name": "async-broadcast",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-broadcast in Repology rust list",
-   "why": "async broadcast channel"
-  },
-  {
-   "name": "async-channel",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-channel in Repology rust list",
-   "why": "async channels"
-  },
-  {
-   "name": "async-compat",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-compat in Repology rust list",
-   "why": "runtime compatibility shim"
-  },
-  {
-   "name": "async-compression",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-compression in Repology rust list",
-   "why": "async compression streams"
-  },
-  {
-   "name": "async-executor",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-executor in Repology rust list",
-   "why": "small async executor"
-  },
-  {
-   "name": "async-fs",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-fs in Repology rust list",
-   "why": "async filesystem"
-  },
-  {
-   "name": "async-global-executor",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-global-executor in Repology rust list",
-   "why": "global async executor"
-  },
-  {
-   "name": "async-io",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-io in Repology rust list",
-   "why": "async I/O reactor"
-  },
-  {
-   "name": "async-lock",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-lock in Repology rust list",
-   "why": "async locks"
-  },
-  {
-   "name": "async-native-tls",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-native-tls in Repology rust list",
-   "why": "async native TLS"
-  },
-  {
-   "name": "async-process",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-process in Repology rust list",
-   "why": "async child processes"
-  },
-  {
-   "name": "async-recursion",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-recursion in Repology rust list",
-   "why": "recursive async fns macro"
-  },
-  {
-   "name": "async-std",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-std in Repology rust list",
-   "why": "async runtime"
-  },
-  {
-   "name": "async-stream",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-stream in Repology rust list",
-   "why": "stream generator macro"
-  },
-  {
-   "name": "async-task",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-task in Repology rust list",
-   "why": "async task primitive"
-  },
-  {
-   "name": "async-tls",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-async-tls in Repology rust list",
-   "why": "async TLS streams"
-  },
-  {
-   "name": "async-trait",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-async-trait in Repology rust list",
-   "why": "async traits macro"
-  },
-  {
-   "name": "async-tungstenite",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-async-tungstenite in Repology rust list",
-   "why": "async WebSocket crate"
-  },
-  {
-   "name": "asynchronous-codec",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-asynchronous-codec in Repology rust list",
-   "why": "async framed codecs"
-  },
-  {
-   "name": "atomic-refcell",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-atomic-refcell in Repology rust list",
-   "why": "atomic RefCell"
-  },
-  {
-   "name": "atomic-waker",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-atomic-waker in Repology rust list",
-   "why": "atomic waker cell"
-  },
-  {
-   "name": "atty",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-atty in Repology rust list",
-   "why": "TTY detection"
-  },
-  {
-   "name": "auto-impl",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-auto-impl in Repology rust list",
-   "why": "auto trait impl macro"
-  },
-  {
-   "name": "autocfg",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-autocfg in Repology rust list",
-   "why": "build-script cfg probing"
+   "judge": "off-by-one",
+   "evidence": "bank Inbox; memory (no source)",
+   "why": "the randomness default"
   },
   {
    "name": "axum",
    "aliases": [],
    "judge": "npe",
-   "evidence": "rust-axum in Repology rust list",
-   "why": "popular web framework"
-  },
-  {
-   "name": "axum-server",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-axum-server in Repology rust list",
-   "why": "axum TLS server helper"
-  },
-  {
-   "name": "aya",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-aya in Repology rust list",
-   "why": "eBPF library"
-  },
-  {
-   "name": "backoff",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-backoff in Repology rust list",
-   "why": "retry backoff"
-  },
-  {
-   "name": "backon",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-backon in Repology rust list",
-   "why": "retry with backoff"
-  },
-  {
-   "name": "bare-metal",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bare-metal in Repology rust list",
-   "why": "embedded primitives"
-  },
-  {
-   "name": "base64",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-base64 in Repology rust list",
-   "why": "base64 encoding"
-  },
-  {
-   "name": "base-x",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-base-x in Repology rust list",
-   "why": "arbitrary base encoding"
-  },
-  {
-   "name": "basic-toml",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-basic-toml in Repology rust list",
-   "why": "minimal TOML parser"
-  },
-  {
-   "name": "bcrypt",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bcrypt in Repology rust list",
-   "why": "bcrypt hashing"
-  },
-  {
-   "name": "bigdecimal",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bigdecimal in Repology rust list",
-   "why": "arbitrary-precision decimal"
-  },
-  {
-   "name": "bincode",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "rust-bincode in Repology rust list",
-   "why": "binary serialization"
-  },
-  {
-   "name": "bindgen",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bindgen in Repology rust list",
-   "why": "C binding generator"
-  },
-  {
-   "name": "bit-field",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bit-field in Repology rust list",
-   "why": "bit field access"
-  },
-  {
-   "name": "bit-set",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bit-set in Repology rust list",
-   "why": "bit set"
-  },
-  {
-   "name": "bit-vec",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bit-vec in Repology rust list",
-   "why": "bit vector"
-  },
-  {
-   "name": "bitfield",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bitfield in Repology rust list",
-   "why": "bitfield struct macro"
+   "evidence": "rust-axum",
+   "why": "web framework many know"
   },
   {
    "name": "bitflags",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-bitflags in Repology rust list",
-   "why": "bitflags macro"
+   "judge": "npe",
+   "evidence": "rust-bitflags",
+   "why": "widely used flag macros crate"
   },
   {
-   "name": "bitstream-io",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bitstream-io in Repology rust list",
-   "why": "bit-level I/O"
-  },
-  {
-   "name": "bitvec",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bitvec in Repology rust list",
-   "why": "bit-level vector"
-  },
-  {
-   "name": "bitvec-helpers",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-bitvec-helpers in Repology rust list",
-   "why": "bitvec helper functions"
-  },
-  {
-   "name": "blake2",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-blake2 in Repology rust list",
-   "why": "BLAKE2 hash"
-  },
-  {
-   "name": "blake3",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-blake3 in Repology rust list",
-   "why": "BLAKE3 hash"
-  },
-  {
-   "name": "block-buffer",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-block-buffer in Repology rust list",
-   "why": "block buffer for digests"
-  },
-  {
-   "name": "block-padding",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-block-padding in Repology rust list",
-   "why": "block padding schemes"
-  },
-  {
-   "name": "blocking",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-blocking in Repology rust list",
-   "why": "blocking adapter for async"
-  },
-  {
-   "name": "blowfish",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-blowfish in Repology rust list",
-   "why": "Blowfish cipher"
-  },
-  {
-   "name": "bs58",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-bs58 in Repology rust list",
-   "why": "Base58 encoding"
-  },
-  {
-   "name": "bson",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bson in Repology rust list",
-   "why": "BSON serialization"
-  },
-  {
-   "name": "bstr",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bstr in Repology rust list",
-   "why": "byte string utilities"
-  },
-  {
-   "name": "btoi",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-btoi in Repology rust list",
-   "why": "bytes to integer parsing"
-  },
-  {
-   "name": "build-time",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-build-time in Repology rust list",
-   "why": "build timestamp macro"
-  },
-  {
-   "name": "bumpalo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-bumpalo in Repology rust list",
-   "why": "bump allocator"
-  },
-  {
-   "name": "bytecheck",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bytecheck in Repology rust list",
-   "why": "byte validation for rkyv"
-  },
-  {
-   "name": "bytemuck",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bytemuck in Repology rust list",
-   "why": "safe byte casting"
-  },
-  {
-   "name": "byteorder",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-byteorder in Repology rust list",
-   "why": "endian-aware I/O"
-  },
-  {
-   "name": "bytes",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-bytes in Repology rust list",
-   "why": "byte buffer types"
-  },
-  {
-   "name": "bzip2",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-bzip2 in Repology rust list",
-   "why": "bzip2 compression"
-  },
-  {
-   "name": "cacache",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-cacache in Repology rust list",
-   "why": "content-addressed disk cache"
-  },
-  {
-   "name": "calloop",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-calloop in Repology rust list",
-   "why": "callback event loop"
-  },
-  {
-   "name": "camino",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-camino in Repology rust list",
-   "why": "UTF-8 paths"
-  },
-  {
-   "name": "capnp",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-capnp in Repology rust list",
-   "why": "Cap'n Proto runtime"
-  },
-  {
-   "name": "capnp-rpc",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-capnp-rpc in Repology rust list",
-   "why": "Cap'n Proto RPC"
-  },
-  {
-   "name": "capstone",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-capstone in Repology rust list",
-   "why": "disassembler bindings"
-  },
-  {
-   "name": "cargo-lock",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-cargo-lock in Repology rust list",
-   "why": "Cargo.lock parser library"
-  },
-  {
-   "name": "cargo-metadata",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-cargo-metadata in Repology rust list",
-   "why": "cargo metadata library"
-  },
-  {
-   "name": "cargo-platform",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-cargo-platform in Repology rust list",
-   "why": "cargo platform cfg parser"
-  },
-  {
-   "name": "cargo-util",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-cargo-util in Repology rust list",
-   "why": "cargo internal utilities"
-  },
-  {
-   "name": "cargo-util-schemas",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-cargo-util-schemas in Repology rust list",
-   "why": "cargo manifest schemas"
-  },
-  {
-   "name": "cargo-config2",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-cargo-config2 in Repology rust list",
-   "why": "cargo config loader"
-  },
-  {
-   "name": "cargo-credential",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-cargo-credential in Repology rust list",
-   "why": "cargo credential API"
-  },
-  {
-   "name": "cc",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-cc in Repology rust list",
-   "why": "C compiler driver for build scripts"
-  },
-  {
-   "name": "cexpr",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-cexpr in Repology rust list",
-   "why": "C expression parser"
-  },
-  {
-   "name": "cfb-mode",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-cfb-mode in Repology rust list",
-   "why": "CFB cipher mode"
-  },
-  {
-   "name": "cfg-if",
+   "name": "base64",
    "aliases": [],
    "judge": "npe",
-   "evidence": "rust-cfg-if in Repology rust list",
-   "why": "cfg conditional macro"
+   "evidence": "rust-base64",
+   "why": "common encoding crate"
   },
   {
-   "name": "cfg-expr",
+   "name": "hex",
    "aliases": [],
-   "judge": "race",
-   "evidence": "rust-cfg-expr in Repology rust list",
-   "why": "cfg expression evaluator"
+   "judge": "npe",
+   "evidence": "rust-hex",
+   "why": "common hex encoding crate"
   },
   {
-   "name": "cgmath",
+   "name": "libc",
    "aliases": [],
-   "judge": "race",
-   "evidence": "rust-cgmath in Repology rust list",
-   "why": "graphics math"
-  },
-  {
-   "name": "chacha20",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-chacha20 in Repology rust list",
-   "why": "ChaCha20 cipher"
-  },
-  {
-   "name": "chacha20poly1305",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-chacha20poly1305 in Repology rust list",
-   "why": "ChaCha20-Poly1305 AEAD"
+   "judge": "npe",
+   "evidence": "rust-libc",
+   "why": "FFI bindings most Rust devs use"
   },
   {
    "name": "chrono",
    "aliases": [],
    "judge": "npe",
-   "evidence": "rust-chrono in Repology rust list",
-   "why": "date and time library"
+   "evidence": "rust-chrono",
+   "why": "the date and time crate"
   },
   {
-   "name": "chrono-tz",
+   "name": "itertools",
    "aliases": [],
-   "judge": "race",
-   "evidence": "rust-chrono-tz in Repology rust list",
-   "why": "timezone data for chrono"
+   "judge": "npe",
+   "evidence": "rust-itertools",
+   "why": "iterator extensions most devs know"
   },
   {
-   "name": "chumsky",
+   "name": "criterion",
    "aliases": [],
-   "judge": "race",
-   "evidence": "rust-chumsky in Repology rust list",
-   "why": "parser combinator library"
-  },
-  {
-   "name": "ciborium",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-ciborium in Repology rust list",
-   "why": "CBOR serialization"
-  },
-  {
-   "name": "clang-sys",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-clang-sys in Repology rust list",
-   "why": "libclang bindings"
-  },
-  {
-   "name": "clap",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "rust-clap in Repology rust list",
-   "why": "command-line argument parser"
-  },
-  {
-   "name": "clap-complete",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-clap-complete in Repology rust list",
-   "why": "shell completions for clap"
-  },
-  {
-   "name": "clap-builder",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-clap-builder in Repology rust list",
-   "why": "clap builder internals"
-  },
-  {
-   "name": "clap-lex",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-clap-lex in Repology rust list",
-   "why": "clap lexer"
-  },
-  {
-   "name": "clap-verbosity-flag",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-clap-verbosity-flag in Repology rust list",
-   "why": "clap verbosity flag"
-  },
-  {
-   "name": "clipboard",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-clipboard in Repology rust list",
-   "why": "clipboard access"
-  },
-  {
-   "name": "close-fds",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-close-fds in Repology rust list",
-   "why": "close inherited file descriptors"
-  },
-  {
-   "name": "cmake",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-cmake in Repology rust list",
-   "why": "CMake build driver"
-  },
-  {
-   "name": "cobs",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-cobs in Repology rust list",
-   "why": "COBS framing"
-  },
-  {
-   "name": "codespan-reporting",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-codespan-reporting in Repology rust list",
-   "why": "diagnostic renderer"
-  },
-  {
-   "name": "color-eyre",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-color-eyre in Repology rust list",
-   "why": "coloured eyre reports"
-  },
-  {
-   "name": "colored",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-colored in Repology rust list",
-   "why": "terminal colouring"
-  },
-  {
-   "name": "combine",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-combine in Repology rust list",
-   "why": "parser combinators"
-  },
-  {
-   "name": "comfy-table",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-comfy-table in Repology rust list",
-   "why": "terminal tables"
-  },
-  {
-   "name": "compact-str",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-compact-str in Repology rust list",
-   "why": "inline small strings"
-  },
-  {
-   "name": "compiler-builtins",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-compiler-builtins in Repology rust list",
-   "why": "compiler runtime routines"
-  },
-  {
-   "name": "comrak",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-comrak in Repology rust list",
-   "why": "CommonMark with GFM"
-  },
-  {
-   "name": "concurrent-queue",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-concurrent-queue in Repology rust list",
-   "why": "concurrent queue"
-  },
-  {
-   "name": "config",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-config in Repology rust list",
-   "why": "layered configuration"
-  },
-  {
-   "name": "confy",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-confy in Repology rust list",
-   "why": "config file management"
-  },
-  {
-   "name": "console",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-console in Repology rust list",
-   "why": "terminal utilities"
-  },
-  {
-   "name": "const-format",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-const-format in Repology rust list",
-   "why": "const string formatting"
-  },
-  {
-   "name": "const-oid",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-const-oid in Repology rust list",
-   "why": "const OID types"
-  },
-  {
-   "name": "constant-time-eq",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-constant-time-eq in Repology rust list",
-   "why": "constant-time comparison"
-  },
-  {
-   "name": "convert-case",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-convert-case in Repology rust list",
-   "why": "identifier case conversion"
-  },
-  {
-   "name": "cookie",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-cookie in Repology rust list",
-   "why": "HTTP cookie parsing"
-  },
-  {
-   "name": "core-affinity",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-core-affinity in Repology rust list",
-   "why": "CPU affinity"
-  },
-  {
-   "name": "countme",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-countme in Repology rust list",
-   "why": "reference counting statistics"
-  },
-  {
-   "name": "cov-mark",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-cov-mark in Repology rust list",
-   "why": "coverage marker testing"
-  },
-  {
-   "name": "cpal",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-cpal in Repology rust list",
-   "why": "cross-platform audio I/O"
-  },
-  {
-   "name": "cpp",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-cpp in Repology rust list",
-   "why": "inline C++ in Rust"
-  },
-  {
-   "name": "cpufeatures",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-cpufeatures in Repology rust list",
-   "why": "CPU feature detection"
-  },
-  {
-   "name": "crc",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-crc in Repology rust list",
-   "why": "CRC checksums"
-  },
-  {
-   "name": "crc32fast",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-crc32fast in Repology rust list",
-   "why": "fast CRC32"
-  },
-  {
-   "name": "crc32c",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-crc32c in Repology rust list",
-   "why": "CRC32C checksum"
-  },
-  {
-   "name": "crc64",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-crc64 in Repology rust list",
-   "why": "CRC-64 checksum"
+   "judge": "npe",
+   "evidence": "rust-criterion",
+   "why": "the benchmarking crate"
   },
   {
    "name": "crossbeam",
    "aliases": [],
    "judge": "npe",
-   "evidence": "rust-crossbeam in Repology rust list",
-   "why": "concurrency toolkit"
+   "evidence": "rust-crossbeam",
+   "why": "concurrency toolkit; scope example npe"
   },
   {
-   "name": "crossbeam-channel",
+   "name": "bincode",
    "aliases": [],
-   "judge": "race",
-   "evidence": "rust-crossbeam-channel in Repology rust list",
-   "why": "multi-producer channels"
-  },
-  {
-   "name": "crossbeam-deque",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-crossbeam-deque in Repology rust list",
-   "why": "work-stealing deques"
-  },
-  {
-   "name": "crossbeam-epoch",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-crossbeam-epoch in Repology rust list",
-   "why": "epoch-based memory reclamation"
-  },
-  {
-   "name": "crossbeam-queue",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-crossbeam-queue in Repology rust list",
-   "why": "lock-free queues"
-  },
-  {
-   "name": "crossbeam-utils",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-crossbeam-utils in Repology rust list",
-   "why": "concurrency utilities"
-  },
-  {
-   "name": "crossterm",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-crossterm in Repology rust list",
-   "why": "cross-platform terminal"
-  },
-  {
-   "name": "crypto-bigint",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-crypto-bigint in Repology rust list",
-   "why": "constant-time bigints"
-  },
-  {
-   "name": "crypto-common",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-crypto-common in Repology rust list",
-   "why": "shared crypto traits"
-  },
-  {
-   "name": "crypto-mac",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-crypto-mac in Repology rust list",
-   "why": "MAC traits"
-  },
-  {
-   "name": "csv",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-csv in Repology rust list",
-   "why": "CSV reader and writer"
-  },
-  {
-   "name": "csv-core",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-csv-core in Repology rust list",
-   "why": "no-alloc CSV core"
-  },
-  {
-   "name": "ctor",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-ctor in Repology rust list",
-   "why": "constructor attribute"
-  },
-  {
-   "name": "ctr",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-ctr in Repology rust list",
-   "why": "CTR cipher mode"
-  },
-  {
-   "name": "ctrlc",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-ctrlc in Repology rust list",
-   "why": "Ctrl-C handler"
-  },
-  {
-   "name": "curl",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-curl in Repology rust list",
-   "why": "libcurl bindings"
-  },
-  {
-   "name": "curl-sys",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-curl-sys in Repology rust list",
-   "why": "libcurl -sys bindings"
-  },
-  {
-   "name": "cursive",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-cursive in Repology rust list",
-   "why": "TUI library"
-  },
-  {
-   "name": "cursive-table-view",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-cursive-table-view in Repology rust list",
-   "why": "cursive table widget"
-  },
-  {
-   "name": "curve25519-dalek",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-curve25519-dalek in Repology rust list",
-   "why": "Curve25519 arithmetic"
-  },
-  {
-   "name": "custom-error",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-custom-error in Repology rust list",
-   "why": "error type macro"
-  },
-  {
-   "name": "cxx",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-cxx in Repology rust list",
-   "why": "safe C++ interop"
-  },
-  {
-   "name": "cxx-build",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-cxx-build in Repology rust list",
-   "why": "cxx build helper"
-  },
-  {
-   "name": "czkawka-core",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-czkawka-core in Repology rust list",
-   "why": "duplicate file finder core"
-  },
-  {
-   "name": "daemonize",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-daemonize in Repology rust list",
-   "why": "daemonize a process"
-  },
-  {
-   "name": "darling",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-darling in Repology rust list",
-   "why": "derive macro argument parsing"
-  },
-  {
-   "name": "dashmap",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-dashmap in Repology rust list",
-   "why": "concurrent hash map"
-  },
-  {
-   "name": "data-encoding",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-data-encoding in Repology rust list",
-   "why": "base encodings"
-  },
-  {
-   "name": "data-url",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-data-url in Repology rust list",
-   "why": "data URL parser"
-  },
-  {
-   "name": "dateparser",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-dateparser in Repology rust list",
-   "why": "flexible date parsing"
-  },
-  {
-   "name": "dbus",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-dbus in Repology rust list",
-   "why": "D-Bus bindings"
-  },
-  {
-   "name": "dbus-tree",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-dbus-tree in Repology rust list",
-   "why": "D-Bus object tree"
-  },
-  {
-   "name": "deadpool",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-deadpool in Repology rust list",
-   "why": "async connection pool"
-  },
-  {
-   "name": "debbugs",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-debbugs in Repology rust list",
-   "why": "Debian bug tracker client"
-  },
-  {
-   "name": "debversion",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-debversion in Repology rust list",
-   "why": "Debian version parsing"
-  },
-  {
-   "name": "defer-drop",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-defer-drop in Repology rust list",
-   "why": "deferred drop helper"
-  },
-  {
-   "name": "defmt",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-defmt in Repology rust list",
-   "why": "embedded logging"
-  },
-  {
-   "name": "delegate",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-delegate in Repology rust list",
-   "why": "method delegation macro"
-  },
-  {
-   "name": "derivative",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-derivative in Repology rust list",
-   "why": "custom derive impls"
-  },
-  {
-   "name": "derive-builder",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-derive-builder in Repology rust list",
-   "why": "builder pattern derive"
-  },
-  {
-   "name": "derive-more",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-derive-more in Repology rust list",
-   "why": "extra derive impls"
-  },
-  {
-   "name": "derive-new",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-derive-new in Repology rust list",
-   "why": "constructor derive"
-  },
-  {
-   "name": "derive-getters",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-derive-getters in Repology rust list",
-   "why": "getter derive"
-  },
-  {
-   "name": "dhcproto",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-dhcproto in Repology rust list",
-   "why": "DHCP protocol codec"
-  },
-  {
-   "name": "dialoguer",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-dialoguer in Repology rust list",
-   "why": "interactive terminal prompts"
-  },
-  {
-   "name": "diesel",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-diesel in Repology rust list",
-   "why": "ORM and query builder"
-  },
-  {
-   "name": "digest",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-digest in Repology rust list",
-   "why": "digest traits"
-  },
-  {
-   "name": "directories",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-directories in Repology rust list",
-   "why": "platform directories"
-  },
-  {
-   "name": "dirs",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-dirs in Repology rust list",
-   "why": "platform directories"
-  },
-  {
-   "name": "dirs-next",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-dirs-next in Repology rust list",
-   "why": "dirs fork"
-  },
-  {
-   "name": "displaydoc",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-displaydoc in Repology rust list",
-   "why": "Display from doc comments"
-  },
-  {
-   "name": "dissimilar",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-dissimilar in Repology rust list",
-   "why": "text diff library"
-  },
-  {
-   "name": "dlv-list",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-dlv-list in Repology rust list",
-   "why": "indexed doubly linked list"
-  },
-  {
-   "name": "dns-parser",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-dns-parser in Repology rust list",
-   "why": "DNS packet parser"
-  },
-  {
-   "name": "doc-comment",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-doc-comment in Repology rust list",
-   "why": "doc-test macro"
-  },
-  {
-   "name": "docopt",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-docopt in Repology rust list",
-   "why": "docopt CLI parser"
-  },
-  {
-   "name": "document-features",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-document-features in Repology rust list",
-   "why": "feature docs extractor"
-  },
-  {
-   "name": "downcast-rs",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-downcast-rs in Repology rust list",
-   "why": "trait object downcasting"
-  },
-  {
-   "name": "dpi",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-dpi in Repology rust list",
-   "why": "DPI types"
-  },
-  {
-   "name": "drm",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-drm in Repology rust list",
-   "why": "Linux DRM bindings"
-  },
-  {
-   "name": "drm-fourcc",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-drm-fourcc in Repology rust list",
-   "why": "DRM pixel formats"
-  },
-  {
-   "name": "drop-bomb",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-drop-bomb in Repology rust list",
-   "why": "panic on forgotten drop"
-  },
-  {
-   "name": "dtoa",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-dtoa in Repology rust list",
-   "why": "float to string"
-  },
-  {
-   "name": "duct",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-duct in Repology rust list",
-   "why": "process pipelines"
-  },
-  {
-   "name": "dunce",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-dunce in Repology rust list",
-   "why": "Windows path canonicalization"
-  },
-  {
-   "name": "dyn-clone",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-dyn-clone in Repology rust list",
-   "why": "clone trait objects"
-  },
-  {
-   "name": "dyn-clonable",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-dyn-clonable in Repology rust list",
-   "why": "clonable trait objects"
-  },
-  {
-   "name": "easy-parallel",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-easy-parallel in Repology rust list",
-   "why": "parallel map helper"
-  },
-  {
-   "name": "ecdsa",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-ecdsa in Repology rust list",
-   "why": "ECDSA signatures"
-  },
-  {
-   "name": "ed25519-compact",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-ed25519-compact in Repology rust list",
-   "why": "compact Ed25519"
-  },
-  {
-   "name": "edit-distance",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-edit-distance in Repology rust list",
-   "why": "edit distance metrics"
-  },
-  {
-   "name": "educe",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-educe in Repology rust list",
-   "why": "extended derive"
-  },
-  {
-   "name": "either",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-either in Repology rust list",
-   "why": "either-or enum"
-  },
-  {
-   "name": "ego-tree",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-ego-tree in Repology rust list",
-   "why": "tree data structure"
-  },
-  {
-   "name": "elsa",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-elsa in Repology rust list",
-   "why": "append-only containers"
-  },
-  {
-   "name": "encoding-rs",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-encoding-rs in Repology rust list",
-   "why": "character encodings"
-  },
-  {
-   "name": "enum-dispatch",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-enum-dispatch in Repology rust list",
-   "why": "enum trait dispatch"
-  },
-  {
-   "name": "enum-iterator",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-enum-iterator in Repology rust list",
-   "why": "enum iteration"
-  },
-  {
-   "name": "enum-map",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-enum-map in Repology rust list",
-   "why": "enum-indexed arrays"
-  },
-  {
-   "name": "enumflags2",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-enumflags2 in Repology rust list",
-   "why": "typed bitflags"
-  },
-  {
-   "name": "enumn",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-enumn in Repology rust list",
-   "why": "enum from integer"
-  },
-  {
-   "name": "enumset",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-enumset in Repology rust list",
-   "why": "enum bitsets"
-  },
-  {
-   "name": "env_logger",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-env-logger in Repology rust list",
-   "why": "env-configured logger"
-  },
-  {
-   "name": "env-filter",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-env-filter in Repology rust list",
-   "why": "log filter parser"
-  },
-  {
-   "name": "erased-serde",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-erased-serde in Repology rust list",
-   "why": "type-erased serde"
-  },
-  {
-   "name": "errno",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-errno in Repology rust list",
-   "why": "errno access"
-  },
-  {
-   "name": "error-chain",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-error-chain in Repology rust list",
-   "why": "error chain macro"
-  },
-  {
-   "name": "etcetera",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-etcetera in Repology rust list",
-   "why": "config directory lookup"
-  },
-  {
-   "name": "etherparse",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-etherparse in Repology rust list",
-   "why": "packet header parser"
-  },
-  {
-   "name": "euclid",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-euclid in Repology rust list",
-   "why": "typed geometry"
-  },
-  {
-   "name": "eui48",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-eui48 in Repology rust list",
-   "why": "MAC address type"
-  },
-  {
-   "name": "event-listener",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-event-listener in Repology rust list",
-   "why": "event listener primitive"
-  },
-  {
-   "name": "exacl",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-exacl in Repology rust list",
-   "why": "POSIX ACL access"
-  },
-  {
-   "name": "expect-test",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-expect-test in Repology rust list",
-   "why": "snapshot testing"
-  },
-  {
-   "name": "expectrl",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-expectrl in Repology rust list",
-   "why": "expect-style process control"
-  },
-  {
-   "name": "exr",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-exr in Repology rust list",
-   "why": "OpenEXR images"
-  },
-  {
-   "name": "eyre",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-eyre in Repology rust list",
-   "why": "error reporting"
-  },
-  {
-   "name": "faccess",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-faccess in Repology rust list",
-   "why": "file access checks"
-  },
-  {
-   "name": "fallible-iterator",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-fallible-iterator in Repology rust list",
-   "why": "iterators with errors"
-  },
-  {
-   "name": "fancy-regex",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-fancy-regex in Repology rust list",
-   "why": "regex with backrefs"
-  },
-  {
-   "name": "faster-hex",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-faster-hex in Repology rust list",
-   "why": "fast hex encoding"
-  },
-  {
-   "name": "fasteval",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-fasteval in Repology rust list",
-   "why": "expression evaluator"
-  },
-  {
-   "name": "fastrand",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-fastrand in Repology rust list",
-   "why": "fast random numbers"
-  },
-  {
-   "name": "fern",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-fern in Repology rust list",
-   "why": "logging dispatcher"
-  },
-  {
-   "name": "fernet",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-fernet in Repology rust list",
-   "why": "Fernet tokens"
-  },
-  {
-   "name": "flagset",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-flagset in Repology rust list",
-   "why": "flag sets"
-  },
-  {
-   "name": "flate2",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-flate2 in Repology rust list",
-   "why": "DEFLATE and gzip"
-  },
-  {
-   "name": "flexi_logger",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-flexi-logger in Repology rust list",
-   "why": "flexible file logging"
-  },
-  {
-   "name": "float-cmp",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-float-cmp in Repology rust list",
-   "why": "float comparison"
-  },
-  {
-   "name": "float-ord",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-float-ord in Repology rust list",
-   "why": "total float ordering"
-  },
-  {
-   "name": "fluent",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-fluent in Repology rust list",
-   "why": "Fluent localisation"
-  },
-  {
-   "name": "flume",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-flume in Repology rust list",
-   "why": "MPMC channels"
-  },
-  {
-   "name": "fnv",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-fnv in Repology rust list",
-   "why": "FNV hasher"
-  },
-  {
-   "name": "foldhash",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-foldhash in Repology rust list",
-   "why": "fast hashing"
-  },
-  {
-   "name": "font-kit",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-font-kit in Repology rust list",
-   "why": "font loading"
-  },
-  {
-   "name": "fontdb",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-fontdb in Repology rust list",
-   "why": "font database"
-  },
-  {
-   "name": "foreign-types",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-foreign-types in Repology rust list",
-   "why": "FFI wrapper types"
-  },
-  {
-   "name": "fs-err",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-fs-err in Repology rust list",
-   "why": "fs errors with paths"
-  },
-  {
-   "name": "fs-extra",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-fs-extra in Repology rust list",
-   "why": "extended fs operations"
-  },
-  {
-   "name": "fs2",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-fs2 in Repology rust list",
-   "why": "file locks"
-  },
-  {
-   "name": "fst",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-fst in Repology rust list",
-   "why": "finite state sets"
+   "judge": "npe",
+   "evidence": "rust-bincode",
+   "why": "binary serialization crate"
   },
   {
    "name": "futures",
    "aliases": [],
    "judge": "npe",
-   "evidence": "rust-futures in Repology rust list",
-   "why": "async futures utilities"
+   "evidence": "rust-futures",
+   "why": "async primitives crate"
   },
   {
-   "name": "futures-lite",
+   "name": "cfg-if",
+   "aliases": [
+    "cfg_if"
+   ],
+   "judge": "npe",
+   "evidence": "rust-cfg-if",
+   "why": "conditional compilation macro crate"
+  },
+  {
+   "name": "actix-web",
+   "aliases": [
+    "actix_web"
+   ],
+   "judge": "npe",
+   "evidence": "rust-actix-web",
+   "why": "established web framework"
+  },
+  {
+   "name": "anyhow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-anyhow",
+   "why": "application error handling; scope example leak"
+  },
+  {
+   "name": "hyper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-hyper",
+   "why": "HTTP library; scope example leak"
+  },
+  {
+   "name": "bytes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-bytes",
+   "why": "byte buffer crate; scope example leak"
+  },
+  {
+   "name": "env_logger",
+   "aliases": [
+    "env-logger"
+   ],
+   "judge": "leak",
+   "evidence": "rust-env-logger",
+   "why": "logger; scope example leak"
+  },
+  {
+   "name": "lazy-static",
+   "aliases": [
+    "lazy_static"
+   ],
+   "judge": "leak",
+   "evidence": "rust-lazy-static",
+   "why": "old-school global statics crate"
+  },
+  {
+   "name": "hashbrown",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-hashbrown",
+   "why": "the hash map behind std"
+  },
+  {
+   "name": "eyre",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-eyre",
+   "why": "error reporting, anyhow fork"
+  },
+  {
+   "name": "http",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rust-http",
+   "why": "HTTP types crate"
+  },
+  {
+   "name": "async-trait",
+   "aliases": [
+    "async_trait"
+   ],
+   "judge": "leak",
+   "evidence": "rust-async-trait",
+   "why": "async trait macro crate"
+  },
+  {
+   "name": "csv",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-futures-lite in Repology rust list",
-   "why": "lightweight futures"
+   "evidence": "rust-csv",
+   "why": "CSV reader and writer"
   },
   {
-   "name": "futures-intrusive",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-futures-intrusive in Repology rust list",
-   "why": "intrusive async primitives"
-  },
-  {
-   "name": "futures-timer",
+   "name": "dashmap",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-futures-timer in Repology rust list",
-   "why": "async timers"
+   "evidence": "rust-dashmap",
+   "why": "concurrent hash map"
   },
   {
-   "name": "futures-util",
+   "name": "parking_lot",
+   "aliases": [
+    "parking-lot"
+   ],
+   "judge": "race",
+   "evidence": "bank Inbox; memory (no source)",
+   "why": "faster mutex crate; scope example race"
+  },
+  {
+   "name": "fastrand",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-futures-util in Repology rust list",
-   "why": "futures combinators"
-  },
-  {
-   "name": "fuzzy-matcher",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-fuzzy-matcher in Repology rust list",
-   "why": "fuzzy string matching"
-  },
-  {
-   "name": "fxhash",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-fxhash in Repology rust list",
-   "why": "Fx hasher"
-  },
-  {
-   "name": "gag",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-gag in Repology rust list",
-   "why": "redirect stdout"
-  },
-  {
-   "name": "gcd",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-gcd in Repology rust list",
-   "why": "greatest common divisor"
-  },
-  {
-   "name": "genawaiter",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-genawaiter in Repology rust list",
-   "why": "stable generators"
-  },
-  {
-   "name": "generic-array",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-generic-array in Repology rust list",
-   "why": "type-level array lengths"
-  },
-  {
-   "name": "geo-types",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-geo-types in Repology rust list",
-   "why": "geometric primitives"
-  },
-  {
-   "name": "geojson",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-geojson in Repology rust list",
-   "why": "GeoJSON types"
+   "evidence": "rust-fastrand",
+   "why": "small randomness crate"
   },
   {
    "name": "getrandom",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-getrandom in Repology rust list",
-   "why": "OS randomness"
+   "evidence": "rust-getrandom",
+   "why": "OS entropy interface crate"
+  },
+  {
+   "name": "indexmap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-indexmap",
+   "why": "insertion-ordered map"
+  },
+  {
+   "name": "ahash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-ahash",
+   "why": "fast hashing crate"
+  },
+  {
+   "name": "aho-corasick",
+   "aliases": [
+    "aho_corasick"
+   ],
+   "judge": "race",
+   "evidence": "rust-aho-corasick",
+   "why": "multi-pattern string matcher"
+  },
+  {
+   "name": "chumsky",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-chumsky",
+   "why": "parser combinator crate"
+  },
+  {
+   "name": "lalrpop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-lalrpop",
+   "why": "parser generator"
+  },
+  {
+   "name": "combine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-combine",
+   "why": "parser combinator library"
+  },
+  {
+   "name": "h2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-h2",
+   "why": "HTTP/2 implementation under hyper"
+  },
+  {
+   "name": "httparse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-httparse",
+   "why": "HTTP parser internals"
+  },
+  {
+   "name": "hyper-util",
+   "aliases": [
+    "hyper_util"
+   ],
+   "judge": "race",
+   "evidence": "rust-hyper-util",
+   "why": "hyper helper sub-crate"
+  },
+  {
+   "name": "hyper-rustls",
+   "aliases": [
+    "hyper_rustls"
+   ],
+   "judge": "race",
+   "evidence": "rust-hyper-rustls",
+   "why": "TLS connector for hyper"
+  },
+  {
+   "name": "hyper-tls",
+   "aliases": [
+    "hyper_tls"
+   ],
+   "judge": "race",
+   "evidence": "rust-hyper-tls",
+   "why": "native TLS connector for hyper"
+  },
+  {
+   "name": "http-body",
+   "aliases": [
+    "http_body"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-http-body",
+   "why": "HTTP body trait crate"
+  },
+  {
+   "name": "httpdate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-httpdate",
+   "why": "HTTP date formatting"
+  },
+  {
+   "name": "actix-rt",
+   "aliases": [
+    "actix_rt"
+   ],
+   "judge": "race",
+   "evidence": "rust-actix-rt",
+   "why": "actix runtime sub-crate"
+  },
+  {
+   "name": "actix-http",
+   "aliases": [
+    "actix_http"
+   ],
+   "judge": "race",
+   "evidence": "rust-actix-http",
+   "why": "actix HTTP sub-crate"
+  },
+  {
+   "name": "futures-util",
+   "aliases": [
+    "futures_util"
+   ],
+   "judge": "race",
+   "evidence": "rust-futures-util",
+   "why": "futures combinators sub-crate"
+  },
+  {
+   "name": "futures-lite",
+   "aliases": [
+    "futures_lite"
+   ],
+   "judge": "race",
+   "evidence": "rust-futures-lite",
+   "why": "minimal futures crate"
+  },
+  {
+   "name": "futures-intrusive",
+   "aliases": [
+    "futures_intrusive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-futures-intrusive",
+   "why": "intrusive async primitives"
+  },
+  {
+   "name": "async-io",
+   "aliases": [
+    "async_io"
+   ],
+   "judge": "race",
+   "evidence": "rust-async-io",
+   "why": "async I/O reactor"
+  },
+  {
+   "name": "async-lock",
+   "aliases": [
+    "async_lock"
+   ],
+   "judge": "race",
+   "evidence": "rust-async-lock",
+   "why": "async lock primitives"
+  },
+  {
+   "name": "async-task",
+   "aliases": [
+    "async_task"
+   ],
+   "judge": "race",
+   "evidence": "rust-async-task",
+   "why": "async task runtime core"
+  },
+  {
+   "name": "async-executor",
+   "aliases": [
+    "async_executor"
+   ],
+   "judge": "race",
+   "evidence": "rust-async-executor",
+   "why": "small async executor"
+  },
+  {
+   "name": "async-global-executor",
+   "aliases": [
+    "async_global_executor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-async-global-executor",
+   "why": "global executor wrapper"
+  },
+  {
+   "name": "async-tungstenite",
+   "aliases": [
+    "async_tungstenite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-async-tungstenite",
+   "why": "async WebSocket crate"
+  },
+  {
+   "name": "event-listener",
+   "aliases": [
+    "event_listener"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-event-listener",
+   "why": "async event notification"
+  },
+  {
+   "name": "concurrent-queue",
+   "aliases": [
+    "concurrent_queue"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-concurrent-queue",
+   "why": "lock-free queue internals"
+  },
+  {
+   "name": "flume",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-flume",
+   "why": "fast channel crate"
+  },
+  {
+   "name": "crossbeam-channel",
+   "aliases": [
+    "crossbeam_channel"
+   ],
+   "judge": "race",
+   "evidence": "rust-crossbeam-channel",
+   "why": "crossbeam channel sub-crate"
+  },
+  {
+   "name": "crossbeam-deque",
+   "aliases": [
+    "crossbeam_deque"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-crossbeam-deque",
+   "why": "work-stealing deque sub-crate"
+  },
+  {
+   "name": "crossbeam-epoch",
+   "aliases": [
+    "crossbeam_epoch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-crossbeam-epoch",
+   "why": "epoch-based reclamation; scope example"
+  },
+  {
+   "name": "crossbeam-queue",
+   "aliases": [
+    "crossbeam_queue"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-crossbeam-queue",
+   "why": "crossbeam queue sub-crate"
+  },
+  {
+   "name": "crossbeam-utils",
+   "aliases": [
+    "crossbeam_utils"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-crossbeam-utils",
+   "why": "crossbeam utilities sub-crate"
+  },
+  {
+   "name": "arc-swap",
+   "aliases": [
+    "arc_swap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-arc-swap",
+   "why": "atomic Arc swapping"
+  },
+  {
+   "name": "atomic-refcell",
+   "aliases": [
+    "atomic_refcell"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-atomic-refcell",
+   "why": "thread-safe RefCell"
+  },
+  {
+   "name": "atomic-polyfill",
+   "aliases": [
+    "atomic_polyfill"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-atomic-polyfill",
+   "why": "atomics for targets without them"
+  },
+  {
+   "name": "arrayvec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-arrayvec",
+   "why": "fixed-capacity vector; scope example"
+  },
+  {
+   "name": "bumpalo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-bumpalo",
+   "why": "bump allocator arena"
+  },
+  {
+   "name": "smallvec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bank Inbox; memory (no source)",
+   "why": "inline small-vector"
+  },
+  {
+   "name": "arraydeque",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-arraydeque",
+   "why": "fixed-capacity deque"
+  },
+  {
+   "name": "bk-tree",
+   "aliases": [
+    "bk_tree"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-bk-tree",
+   "why": "metric tree for fuzzy search"
+  },
+  {
+   "name": "la-arena",
+   "aliases": [
+    "la_arena"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-la-arena",
+   "why": "index-based arena"
+  },
+  {
+   "name": "dlv-list",
+   "aliases": [
+    "dlv_list"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-dlv-list",
+   "why": "doubly linked list by index"
+  },
+  {
+   "name": "intrusive-collections",
+   "aliases": [
+    "intrusive_collections"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-intrusive-collections",
+   "why": "intrusive linked structures"
+  },
+  {
+   "name": "hashlink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-hashlink",
+   "why": "insertion-ordered LRU map"
+  },
+  {
+   "name": "heapless",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-heapless",
+   "why": "no-alloc collections"
+  },
+  {
+   "name": "id-arena",
+   "aliases": [
+    "id_arena"
+   ],
+   "judge": "race",
+   "evidence": "rust-id-arena",
+   "why": "ID-indexed arena"
+  },
+  {
+   "name": "ego-tree",
+   "aliases": [
+    "ego_tree"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-ego-tree",
+   "why": "tree with node handles"
+  },
+  {
+   "name": "fst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-fst",
+   "why": "finite state transducer maps"
+  },
+  {
+   "name": "bit-vec",
+   "aliases": [
+    "bit_vec"
+   ],
+   "judge": "race",
+   "evidence": "rust-bit-vec",
+   "why": "bit vector crate"
+  },
+  {
+   "name": "bitvec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-bitvec",
+   "why": "bit-level vector crate"
+  },
+  {
+   "name": "bytecount",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-bytecount",
+   "why": "fast byte counting"
+  },
+  {
+   "name": "bstr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-bstr",
+   "why": "byte string utilities"
+  },
+  {
+   "name": "bytemuck",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-bytemuck",
+   "why": "safe byte casting"
+  },
+  {
+   "name": "byteorder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-byteorder",
+   "why": "endian read and write"
+  },
+  {
+   "name": "itoa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-itoa",
+   "why": "fast integer formatting"
+  },
+  {
+   "name": "dtoa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-dtoa",
+   "why": "fast float formatting"
+  },
+  {
+   "name": "blake3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-blake3",
+   "why": "BLAKE3 hash crate"
+  },
+  {
+   "name": "blake2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-blake2",
+   "why": "BLAKE2 hash crate"
+  },
+  {
+   "name": "digest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-digest",
+   "why": "RustCrypto digest traits"
+  },
+  {
+   "name": "aes-gcm",
+   "aliases": [
+    "aes_gcm"
+   ],
+   "judge": "race",
+   "evidence": "rust-aes-gcm",
+   "why": "AES-GCM AEAD crate"
+  },
+  {
+   "name": "chacha20poly1305",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-chacha20poly1305",
+   "why": "AEAD cipher crate"
+  },
+  {
+   "name": "ed25519",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-ed25519",
+   "why": "Ed25519 signature types"
+  },
+  {
+   "name": "k256",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-k256",
+   "why": "secp256k1 elliptic curve"
+  },
+  {
+   "name": "crypto-bigint",
+   "aliases": [
+    "crypto_bigint"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-crypto-bigint",
+   "why": "constant-time bignum"
+  },
+  {
+   "name": "c2-chacha",
+   "aliases": [
+    "c2_chacha"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-c2-chacha",
+   "why": "ChaCha RNG core"
+  },
+  {
+   "name": "data-encoding",
+   "aliases": [
+    "data_encoding"
+   ],
+   "judge": "race",
+   "evidence": "rust-data-encoding",
+   "why": "base encodings crate"
+  },
+  {
+   "name": "fancy-regex",
+   "aliases": [
+    "fancy_regex"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-fancy-regex",
+   "why": "regex with backtracking"
+  },
+  {
+   "name": "fuzzy-matcher",
+   "aliases": [
+    "fuzzy_matcher"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-fuzzy-matcher",
+   "why": "fuzzy string matching"
+  },
+  {
+   "name": "edit-distance",
+   "aliases": [
+    "edit_distance"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-edit-distance",
+   "why": "string edit distance"
+  },
+  {
+   "name": "levenshtein",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-levenshtein",
+   "why": "edit distance crate"
+  },
+  {
+   "name": "json5",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-json5",
+   "why": "JSON5 parser"
+  },
+  {
+   "name": "ciborium",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-ciborium",
+   "why": "CBOR serde crate"
+  },
+  {
+   "name": "capnp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-capnp",
+   "why": "Cap'n Proto runtime"
+  },
+  {
+   "name": "lexical-core",
+   "aliases": [
+    "lexical_core"
+   ],
+   "judge": "race",
+   "evidence": "rust-lexical-core",
+   "why": "fast number parsing"
+  },
+  {
+   "name": "humantime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-humantime",
+   "why": "human duration parsing"
+  },
+  {
+   "name": "chrono-tz",
+   "aliases": [
+    "chrono_tz"
+   ],
+   "judge": "race",
+   "evidence": "rust-chrono-tz",
+   "why": "timezone database for chrono"
+  },
+  {
+   "name": "jiff",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-jiff",
+   "why": "newer date and time crate"
+  },
+  {
+   "name": "dirs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-dirs",
+   "why": "platform directory paths"
+  },
+  {
+   "name": "directories",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-directories",
+   "why": "platform project directories"
+  },
+  {
+   "name": "globset",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-globset",
+   "why": "glob matching set"
+  },
+  {
+   "name": "inotify",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-inotify",
+   "why": "Linux file watching"
+  },
+  {
+   "name": "filetime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-filetime",
+   "why": "file timestamp access"
+  },
+  {
+   "name": "errno",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-errno",
+   "why": "portable errno access"
   },
   {
    "name": "getset",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-getset in Repology rust list",
-   "why": "getter and setter derive"
+   "judge": "race",
+   "evidence": "rust-getset",
+   "why": "getter and setter derives"
   },
   {
-   "name": "gettext-rs",
+   "name": "derive-more",
+   "aliases": [
+    "derive_more"
+   ],
+   "judge": "race",
+   "evidence": "rust-derive-more",
+   "why": "derive helpers crate"
+  },
+  {
+   "name": "derivative",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-gettext-rs in Repology rust list",
-   "why": "gettext bindings"
+   "evidence": "rust-derivative",
+   "why": "custom derive crate"
+  },
+  {
+   "name": "educe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-educe",
+   "why": "configurable derive crate"
+  },
+  {
+   "name": "enum-dispatch",
+   "aliases": [
+    "enum_dispatch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-enum-dispatch",
+   "why": "enum trait dispatch"
+  },
+  {
+   "name": "enumflags2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-enumflags2",
+   "why": "typed bitflags"
+  },
+  {
+   "name": "enumset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-enumset",
+   "why": "enum bitsets"
+  },
+  {
+   "name": "colored",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-colored",
+   "why": "terminal colour output"
+  },
+  {
+   "name": "indicatif",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-indicatif",
+   "why": "progress bars"
+  },
+  {
+   "name": "dialoguer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-dialoguer",
+   "why": "interactive terminal prompts"
+  },
+  {
+   "name": "crossterm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-crossterm",
+   "why": "cross-platform terminal control"
+  },
+  {
+   "name": "argh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-argh",
+   "why": "Google's argument parser"
+  },
+  {
+   "name": "argparse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-argparse",
+   "why": "argparse-style parser"
+  },
+  {
+   "name": "getopts",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-getopts",
+   "why": "getopt-style parser"
+  },
+  {
+   "name": "lexopt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-lexopt",
+   "why": "minimal argument lexer"
+  },
+  {
+   "name": "gumdrop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-gumdrop",
+   "why": "derive-based argument parser"
+  },
+  {
+   "name": "docopt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-docopt",
+   "why": "usage-string argument parser"
+  },
+  {
+   "name": "fern",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-fern",
+   "why": "configurable logging"
+  },
+  {
+   "name": "flexi-logger",
+   "aliases": [
+    "flexi_logger"
+   ],
+   "judge": "race",
+   "evidence": "rust-flexi-logger",
+   "why": "flexible logger"
+  },
+  {
+   "name": "human-panic",
+   "aliases": [
+    "human_panic"
+   ],
+   "judge": "race",
+   "evidence": "rust-human-panic",
+   "why": "friendly panic reports"
+  },
+  {
+   "name": "better-panic",
+   "aliases": [
+    "better_panic"
+   ],
+   "judge": "race",
+   "evidence": "rust-better-panic",
+   "why": "panic backtrace printer"
+  },
+  {
+   "name": "color-eyre",
+   "aliases": [
+    "color_eyre"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-color-eyre",
+   "why": "coloured eyre reports"
+  },
+  {
+   "name": "custom-error",
+   "aliases": [
+    "custom_error"
+   ],
+   "judge": "race",
+   "evidence": "rust-custom-error",
+   "why": "error enum derive"
+  },
+  {
+   "name": "error-chain",
+   "aliases": [
+    "error_chain"
+   ],
+   "judge": "race",
+   "evidence": "rust-error-chain",
+   "why": "older error chaining crate"
+  },
+  {
+   "name": "displaydoc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-displaydoc",
+   "why": "Display from doc comments"
+  },
+  {
+   "name": "libm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-libm",
+   "why": "pure-Rust math functions"
+  },
+  {
+   "name": "euclid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-euclid",
+   "why": "geometry types"
+  },
+  {
+   "name": "cgmath",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-cgmath",
+   "why": "graphics maths"
+  },
+  {
+   "name": "geo-types",
+   "aliases": [
+    "geo_types"
+   ],
+   "judge": "race",
+   "evidence": "rust-geo-types",
+   "why": "geometry primitives"
+  },
+  {
+   "name": "kurbo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-kurbo",
+   "why": "2D curve maths"
+  },
+  {
+   "name": "imagesize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-imagesize",
+   "why": "image dimension sniffing"
   },
   {
    "name": "gif",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-gif in Repology rust list",
+   "evidence": "rust-gif",
    "why": "GIF codec"
   },
   {
-   "name": "gimli",
+   "name": "resvg",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-gimli in Repology rust list",
-   "why": "DWARF reader"
+   "evidence": "rust-resvg",
+   "why": "SVG renderer"
+  },
+  {
+   "name": "cssparser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-cssparser",
+   "why": "CSS tokenizer used by Servo"
+  },
+  {
+   "name": "html5ever",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-html5ever",
+   "why": "HTML parser from Servo"
+  },
+  {
+   "name": "html2text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-html2text",
+   "why": "HTML to text conversion"
+  },
+  {
+   "name": "ammonia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-ammonia",
+   "why": "HTML sanitizer"
+  },
+  {
+   "name": "handlebars",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-handlebars",
+   "why": "Handlebars templates"
+  },
+  {
+   "name": "askama",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-askama",
+   "why": "compiled Jinja-style templates"
+  },
+  {
+   "name": "comrak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-comrak",
+   "why": "CommonMark renderer"
+  },
+  {
+   "name": "insta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-insta",
+   "why": "snapshot testing"
+  },
+  {
+   "name": "expect-test",
+   "aliases": [
+    "expect_test"
+   ],
+   "judge": "race",
+   "evidence": "rust-expect-test",
+   "why": "inline snapshot tests"
+  },
+  {
+   "name": "goldenfile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-goldenfile",
+   "why": "golden file testing"
+  },
+  {
+   "name": "iai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-iai",
+   "why": "instruction-count benchmarks"
+  },
+  {
+   "name": "jwalk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-jwalk",
+   "why": "parallel directory walk"
+  },
+  {
+   "name": "histogram",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-histogram",
+   "why": "histogram collection"
+  },
+  {
+   "name": "integer-sqrt",
+   "aliases": [
+    "integer_sqrt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-integer-sqrt",
+   "why": "integer square roots"
+  },
+  {
+   "name": "ipnet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-ipnet",
+   "why": "IP network types"
+  },
+  {
+   "name": "if-addrs",
+   "aliases": [
+    "if_addrs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-if-addrs",
+   "why": "network interface lookup"
+  },
+  {
+   "name": "hickory-resolver",
+   "aliases": [
+    "hickory_resolver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-hickory-resolver",
+   "why": "DNS resolver, ex trust-dns"
+  },
+  {
+   "name": "isahc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-isahc",
+   "why": "libcurl-based HTTP client"
+  },
+  {
+   "name": "curl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-curl",
+   "why": "libcurl bindings"
   },
   {
    "name": "git2",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-git2 in Repology rust list",
+   "evidence": "rust-git2",
    "why": "libgit2 bindings"
   },
   {
    "name": "gix",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-gix in Repology rust list",
-   "why": "pure-Rust git"
+   "evidence": "rust-gix",
+   "why": "pure-Rust git implementation"
   },
   {
-   "name": "gix-hash",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-gix-hash in Repology rust list",
-   "why": "gitoxide hashes"
-  },
-  {
-   "name": "gix-object",
-   "aliases": [],
+   "name": "libgit2-sys",
+   "aliases": [
+    "libgit2_sys"
+   ],
    "judge": "heisenbug",
-   "evidence": "rust-gix-object in Repology rust list",
-   "why": "gitoxide object model"
-  },
-  {
-   "name": "gix-pack",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-gix-pack in Repology rust list",
-   "why": "gitoxide packfiles"
-  },
-  {
-   "name": "gix-odb",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-gix-odb in Repology rust list",
-   "why": "gitoxide object database"
-  },
-  {
-   "name": "gix-diff",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-gix-diff in Repology rust list",
-   "why": "gitoxide diff"
-  },
-  {
-   "name": "gix-ref",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-gix-ref in Repology rust list",
-   "why": "gitoxide refs"
-  },
-  {
-   "name": "glob",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-glob in Repology rust list",
-   "why": "filename globbing"
-  },
-  {
-   "name": "globset",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-globset in Repology rust list",
-   "why": "glob sets"
-  },
-  {
-   "name": "globwalk",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-globwalk in Repology rust list",
-   "why": "glob directory walk"
-  },
-  {
-   "name": "gloo-timers",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-gloo-timers in Repology rust list",
-   "why": "WASM timers"
-  },
-  {
-   "name": "glutin",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-glutin in Repology rust list",
-   "why": "OpenGL context creation"
-  },
-  {
-   "name": "goblin",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-goblin in Repology rust list",
-   "why": "object file parser"
-  },
-  {
-   "name": "gperftools",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-gperftools in Repology rust list",
-   "why": "gperftools bindings"
+   "evidence": "rust-libgit2-sys",
+   "why": "raw libgit2 bindings"
   },
   {
    "name": "gpgme",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-gpgme in Repology rust list",
-   "why": "GPGME bindings"
+   "evidence": "rust-gpgme",
+   "why": "GnuPG bindings"
   },
   {
-   "name": "gpt",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-gpt in Repology rust list",
-   "why": "GPT partition tables"
-  },
-  {
-   "name": "greetd-ipc",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-greetd-ipc in Repology rust list",
-   "why": "greetd login IPC"
-  },
-  {
-   "name": "grep",
+   "name": "cpal",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-grep in Repology rust list",
-   "why": "grep library crates"
+   "evidence": "rust-cpal",
+   "why": "cross-platform audio I/O"
   },
   {
-   "name": "grep-regex",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-grep-regex in Repology rust list",
-   "why": "ripgrep regex matcher"
-  },
-  {
-   "name": "gzip-header",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-gzip-header in Repology rust list",
-   "why": "gzip header parser"
-  },
-  {
-   "name": "h2",
+   "name": "alsa",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-h2 in Repology rust list",
-   "why": "HTTP/2 implementation"
+   "evidence": "rust-alsa",
+   "why": "ALSA bindings"
   },
   {
-   "name": "h3",
-   "aliases": [],
+   "name": "evdev-rs",
+   "aliases": [
+    "evdev_rs"
+   ],
    "judge": "heisenbug",
-   "evidence": "rust-h3 in Repology rust list",
-   "why": "HTTP/3 implementation"
-  },
-  {
-   "name": "half",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-half in Repology rust list",
-   "why": "16-bit floats"
-  },
-  {
-   "name": "hamming",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-hamming in Repology rust list",
-   "why": "Hamming distance"
-  },
-  {
-   "name": "handlebars",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-handlebars in Repology rust list",
-   "why": "Handlebars templates"
-  },
-  {
-   "name": "harfbuzz-rs",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-harfbuzz-rs in Repology rust list",
-   "why": "HarfBuzz bindings"
-  },
-  {
-   "name": "hash32",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-hash32 in Repology rust list",
-   "why": "32-bit hashing"
-  },
-  {
-   "name": "hashbag",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-hashbag in Repology rust list",
-   "why": "multiset"
-  },
-  {
-   "name": "hashbrown",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-hashbrown in Repology rust list",
-   "why": "SwissTable hash map"
-  },
-  {
-   "name": "hashlink",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-hashlink in Repology rust list",
-   "why": "linked hash map"
-  },
-  {
-   "name": "heapless",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-heapless in Repology rust list",
-   "why": "no-alloc collections"
-  },
-  {
-   "name": "heapsize",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-heapsize in Repology rust list",
-   "why": "heap size estimates"
-  },
-  {
-   "name": "heck",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-heck in Repology rust list",
-   "why": "case conversion"
-  },
-  {
-   "name": "heed",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-heed in Repology rust list",
-   "why": "LMDB bindings"
-  },
-  {
-   "name": "hex",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "rust-hex in Repology rust list",
-   "why": "hex encoding"
-  },
-  {
-   "name": "hex-literal",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-hex-literal in Repology rust list",
-   "why": "hex literal macro"
-  },
-  {
-   "name": "hex-fmt",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-hex-fmt in Repology rust list",
-   "why": "hex formatting"
-  },
-  {
-   "name": "hexplay",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-hexplay in Repology rust list",
-   "why": "hex dump"
-  },
-  {
-   "name": "hickory-resolver",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-hickory-resolver in Repology rust list",
-   "why": "DNS resolver"
-  },
-  {
-   "name": "hickory-proto",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-hickory-proto in Repology rust list",
-   "why": "DNS protocol"
-  },
-  {
-   "name": "hkdf",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-hkdf in Repology rust list",
-   "why": "HKDF key derivation"
-  },
-  {
-   "name": "hmac",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-hmac in Repology rust list",
-   "why": "HMAC"
-  },
-  {
-   "name": "histo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-histo in Repology rust list",
-   "why": "histogram"
-  },
-  {
-   "name": "histogram",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-histogram in Repology rust list",
-   "why": "histogram"
-  },
-  {
-   "name": "home",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-home in Repology rust list",
-   "why": "home directory lookup"
-  },
-  {
-   "name": "hostname",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-hostname in Repology rust list",
-   "why": "hostname access"
-  },
-  {
-   "name": "html-escape",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-html-escape in Repology rust list",
-   "why": "HTML escaping"
-  },
-  {
-   "name": "html2text",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-html2text in Repology rust list",
-   "why": "HTML to text"
-  },
-  {
-   "name": "html5ever",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-html5ever in Repology rust list",
-   "why": "HTML5 parser"
-  },
-  {
-   "name": "http",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-http in Repology rust list",
-   "why": "HTTP types"
-  },
-  {
-   "name": "httparse",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-httparse in Repology rust list",
-   "why": "HTTP parser"
-  },
-  {
-   "name": "httpdate",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-httpdate in Repology rust list",
-   "why": "HTTP date format"
-  },
-  {
-   "name": "humantime",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-humantime in Repology rust list",
-   "why": "human-readable durations"
-  },
-  {
-   "name": "humansize",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-humansize in Repology rust list",
-   "why": "human-readable sizes"
-  },
-  {
-   "name": "hyper",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-hyper in Repology rust list",
-   "why": "HTTP library"
-  },
-  {
-   "name": "hyper-rustls",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-hyper-rustls in Repology rust list",
-   "why": "hyper with rustls"
-  },
-  {
-   "name": "hyper-timeout",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-hyper-timeout in Repology rust list",
-   "why": "hyper timeouts"
-  },
-  {
-   "name": "hyper-tls",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-hyper-tls in Repology rust list",
-   "why": "hyper with native TLS"
-  },
-  {
-   "name": "hyper-util",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-hyper-util in Repology rust list",
-   "why": "hyper utilities"
-  },
-  {
-   "name": "hyperlocal",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-hyperlocal in Repology rust list",
-   "why": "hyper over Unix sockets"
-  },
-  {
-   "name": "i18n-embed",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-i18n-embed in Repology rust list",
-   "why": "embedded translations"
-  },
-  {
-   "name": "iana-time-zone",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-iana-time-zone in Repology rust list",
-   "why": "system timezone"
-  },
-  {
-   "name": "id-arena",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-id-arena in Repology rust list",
-   "why": "ID-indexed arena"
-  },
-  {
-   "name": "idna",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-idna in Repology rust list",
-   "why": "IDNA domain handling"
-  },
-  {
-   "name": "if-addrs",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-if-addrs in Repology rust list",
-   "why": "network interface addresses"
-  },
-  {
-   "name": "ignore",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-ignore in Repology rust list",
-   "why": "gitignore-style walking"
-  },
-  {
-   "name": "image",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-image in Repology rust list",
-   "why": "image processing"
-  },
-  {
-   "name": "image-webp",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-image-webp in Repology rust list",
-   "why": "WebP codec"
-  },
-  {
-   "name": "imagesize",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-imagesize in Repology rust list",
-   "why": "image dimensions"
-  },
-  {
-   "name": "imap-codec",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-imap-codec in Repology rust list",
-   "why": "IMAP codec"
-  },
-  {
-   "name": "imara-diff",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-imara-diff in Repology rust list",
-   "why": "diff algorithms"
-  },
-  {
-   "name": "indexmap",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-indexmap in Repology rust list",
-   "why": "insertion-ordered map"
-  },
-  {
-   "name": "indicatif",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-indicatif in Repology rust list",
-   "why": "progress bars"
-  },
-  {
-   "name": "indoc",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-indoc in Repology rust list",
-   "why": "indented string literals"
-  },
-  {
-   "name": "inflate",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-inflate in Repology rust list",
-   "why": "DEFLATE decoder"
-  },
-  {
-   "name": "inotify",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-inotify in Repology rust list",
-   "why": "inotify bindings"
-  },
-  {
-   "name": "inout",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-inout in Repology rust list",
-   "why": "in-out buffers"
-  },
-  {
-   "name": "input-linux",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-input-linux in Repology rust list",
-   "why": "Linux input events"
-  },
-  {
-   "name": "inquire",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-inquire in Repology rust list",
-   "why": "interactive prompts"
-  },
-  {
-   "name": "insta",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-insta in Repology rust list",
-   "why": "snapshot testing"
-  },
-  {
-   "name": "intervaltree",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-intervaltree in Repology rust list",
-   "why": "interval tree"
-  },
-  {
-   "name": "intrusive-collections",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-intrusive-collections in Repology rust list",
-   "why": "intrusive collections"
-  },
-  {
-   "name": "inventory",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-inventory in Repology rust list",
-   "why": "link-time registration"
-  },
-  {
-   "name": "io-lifetimes",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-io-lifetimes in Repology rust list",
-   "why": "owned I/O handles"
-  },
-  {
-   "name": "io-uring",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-io-uring in Repology rust list",
-   "why": "io_uring bindings"
-  },
-  {
-   "name": "ipnet",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-ipnet in Repology rust list",
-   "why": "IP networks"
-  },
-  {
-   "name": "ipnetwork",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-ipnetwork in Repology rust list",
-   "why": "IP network types"
-  },
-  {
-   "name": "iptables",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-iptables in Repology rust list",
-   "why": "iptables bindings"
-  },
-  {
-   "name": "irc",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-irc in Repology rust list",
-   "why": "IRC client library"
-  },
-  {
-   "name": "is-terminal",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-is-terminal in Repology rust list",
-   "why": "TTY detection"
-  },
-  {
-   "name": "isahc",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-isahc in Repology rust list",
-   "why": "HTTP client on curl"
-  },
-  {
-   "name": "iso8601",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-iso8601 in Repology rust list",
-   "why": "ISO 8601 parsing"
-  },
-  {
-   "name": "itertools",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-itertools in Repology rust list",
-   "why": "iterator adaptors"
-  },
-  {
-   "name": "itoa",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-itoa in Repology rust list",
-   "why": "fast integer formatting"
-  },
-  {
-   "name": "itoap",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-itoap in Repology rust list",
-   "why": "integer formatting"
-  },
-  {
-   "name": "ivf",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-ivf in Repology rust list",
-   "why": "IVF video container"
-  },
-  {
-   "name": "jiff",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-jiff in Repology rust list",
-   "why": "date and time library"
-  },
-  {
-   "name": "jiter",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-jiter in Repology rust list",
-   "why": "JSON iterator"
-  },
-  {
-   "name": "jobserver",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-jobserver in Repology rust list",
-   "why": "make jobserver client"
-  },
-  {
-   "name": "jpeg-decoder",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-jpeg-decoder in Repology rust list",
-   "why": "JPEG decoder"
-  },
-  {
-   "name": "jpeg-encoder",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-jpeg-encoder in Repology rust list",
-   "why": "JPEG encoder"
-  },
-  {
-   "name": "js-sys",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-js-sys in Repology rust list",
-   "why": "JavaScript bindings for wasm"
-  },
-  {
-   "name": "json",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-json in Repology rust list",
-   "why": "JSON crate"
-  },
-  {
-   "name": "json5",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-json5 in Repology rust list",
-   "why": "JSON5 parser"
-  },
-  {
-   "name": "jsonwebtoken",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-jsonwebtoken in Repology rust list",
-   "why": "JSON Web Tokens"
-  },
-  {
-   "name": "jwalk",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-jwalk in Repology rust list",
-   "why": "parallel directory walk"
-  },
-  {
-   "name": "k256",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-k256 in Repology rust list",
-   "why": "secp256k1 curve"
-  },
-  {
-   "name": "kamadak-exif",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-kamadak-exif in Repology rust list",
-   "why": "EXIF reader"
-  },
-  {
-   "name": "kdl",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-kdl in Repology rust list",
-   "why": "KDL document language"
-  },
-  {
-   "name": "keccak",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-keccak in Repology rust list",
-   "why": "Keccak permutation"
-  },
-  {
-   "name": "kstring",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-kstring in Repology rust list",
-   "why": "key string type"
-  },
-  {
-   "name": "kurbo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-kurbo in Repology rust list",
-   "why": "2D curves"
-  },
-  {
-   "name": "kv-log-macro",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-kv-log-macro in Repology rust list",
-   "why": "key-value log macro"
-  },
-  {
-   "name": "la-arena",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-la-arena in Repology rust list",
-   "why": "index arena"
-  },
-  {
-   "name": "lalrpop",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-lalrpop in Repology rust list",
-   "why": "LR parser generator"
-  },
-  {
-   "name": "lazy-static",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "rust-lazy-static in Repology rust list",
-   "why": "lazy statics"
-  },
-  {
-   "name": "lazy-regex",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-lazy-regex in Repology rust list",
-   "why": "lazy regex macros"
-  },
-  {
-   "name": "lazycell",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-lazycell in Repology rust list",
-   "why": "lazy cell"
-  },
-  {
-   "name": "lcms2",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-lcms2 in Repology rust list",
-   "why": "colour management"
-  },
-  {
-   "name": "lev-distance",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-lev-distance in Repology rust list",
-   "why": "Levenshtein distance"
-  },
-  {
-   "name": "levenshtein",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-levenshtein in Repology rust list",
-   "why": "Levenshtein distance"
-  },
-  {
-   "name": "lexical-core",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-lexical-core in Repology rust list",
-   "why": "fast number parsing"
-  },
-  {
-   "name": "lexopt",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-lexopt in Repology rust list",
-   "why": "minimal argument parser"
-  },
-  {
-   "name": "libc",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "rust-libc in Repology rust list",
-   "why": "C library bindings"
+   "evidence": "rust-evdev-rs",
+   "why": "Linux input device bindings"
   },
   {
    "name": "libloading",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-libloading in Repology rust list",
+   "evidence": "rust-libloading",
    "why": "dynamic library loading"
   },
   {
-   "name": "liblzma",
-   "aliases": [],
+   "name": "io-uring",
+   "aliases": [
+    "io_uring"
+   ],
    "judge": "race",
-   "evidence": "rust-liblzma in Repology rust list",
-   "why": "xz bindings"
-  },
-  {
-   "name": "libm",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-libm in Repology rust list",
-   "why": "pure-Rust math"
-  },
-  {
-   "name": "libmount",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-libmount in Repology rust list",
-   "why": "mount bindings"
-  },
-  {
-   "name": "libsqlite3-sys",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "rust-libsqlite3-sys in Repology rust list",
-   "why": "SQLite -sys bindings"
-  },
-  {
-   "name": "libssh2-sys",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-libssh2-sys in Repology rust list",
-   "why": "libssh2 -sys bindings"
-  },
-  {
-   "name": "libgit2-sys",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-libgit2-sys in Repology rust list",
-   "why": "libgit2 -sys bindings"
-  },
-  {
-   "name": "libmimalloc-sys",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-libmimalloc-sys in Repology rust list",
-   "why": "mimalloc -sys bindings"
-  },
-  {
-   "name": "librocksdb-sys",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-librocksdb-sys in Repology rust list",
-   "why": "RocksDB -sys bindings"
+   "evidence": "rust-io-uring",
+   "why": "io_uring interface"
   },
   {
    "name": "libseccomp",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-libseccomp in Repology rust list",
-   "why": "seccomp bindings"
+   "judge": "race",
+   "evidence": "rust-libseccomp",
+   "why": "seccomp filter bindings"
   },
   {
-   "name": "libsystemd",
+   "name": "caps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-caps",
+   "why": "Linux capability handling"
+  },
+  {
+   "name": "exacl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-exacl",
+   "why": "POSIX and NFSv4 ACL access"
+  },
+  {
+   "name": "file-id",
+   "aliases": [
+    "file_id"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-file-id",
+   "why": "file identity lookup"
+  },
+  {
+   "name": "fs-err",
+   "aliases": [
+    "fs_err"
+   ],
+   "judge": "race",
+   "evidence": "rust-fs-err",
+   "why": "fs errors that name the path"
+  },
+  {
+   "name": "fs2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-fs2",
+   "why": "file locking extensions"
+  },
+  {
+   "name": "fd-lock",
+   "aliases": [
+    "fd_lock"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-fd-lock",
+   "why": "advisory file locks"
+  },
+  {
+   "name": "fsevent-sys",
+   "aliases": [
+    "fsevent_sys"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-fsevent-sys",
+   "why": "macOS FSEvents bindings"
+  },
+  {
+   "name": "dbus",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-libsystemd in Repology rust list",
-   "why": "systemd bindings"
+   "evidence": "rust-dbus",
+   "why": "D-Bus bindings"
   },
   {
-   "name": "libtest-mimic",
+   "name": "ashpd",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "rust-libtest-mimic in Repology rust list",
-   "why": "custom test harness"
+   "evidence": "rust-ashpd",
+   "why": "freedesktop portal client"
   },
   {
-   "name": "libflate",
+   "name": "freedesktop-icons",
+   "aliases": [
+    "freedesktop_icons"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-freedesktop-icons",
+   "why": "icon theme lookup"
+  },
+  {
+   "name": "fontdb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-fontdb",
+   "why": "font database"
+  },
+  {
+   "name": "font-kit",
+   "aliases": [
+    "font_kit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-font-kit",
+   "why": "system font loading"
+  },
+  {
+   "name": "freetype",
    "aliases": [],
    "judge": "race",
-   "evidence": "rust-libflate in Repology rust list",
-   "why": "DEFLATE and gzip"
+   "evidence": "rust-freetype",
+   "why": "FreeType bindings"
   },
   {
-   "name": "libp2p-identity",
-   "aliases": [],
+   "name": "harfbuzz-rs",
+   "aliases": [
+    "harfbuzz_rs"
+   ],
    "judge": "heisenbug",
-   "evidence": "rust-libp2p-identity in Repology rust list",
-   "why": "libp2p identities"
+   "evidence": "rust-harfbuzz-rs",
+   "why": "HarfBuzz shaping bindings"
   },
   {
-   "name": "libpulse-binding",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "rust-libpulse-binding in Repology rust list",
-   "why": "PulseAudio bindings"
+   "name": "cairo-rs",
+   "aliases": [
+    "cairo_rs"
+   ],
+   "judge": "race",
+   "evidence": "rust-cairo-rs",
+   "why": "Cairo bindings"
   },
   {
-   "name": "libraw-rs",
+   "name": "gtk4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-gtk4",
+   "why": "GTK 4 bindings"
+  },
+  {
+   "name": "glib",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-glib",
+   "why": "GLib bindings"
+  },
+  {
+   "name": "gstreamer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-gstreamer",
+   "why": "GStreamer bindings"
+  },
+  {
+   "name": "glutin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-glutin",
+   "why": "OpenGL context creation"
+  },
+  {
+   "name": "khronos-egl",
+   "aliases": [
+    "khronos_egl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-khronos-egl",
+   "why": "EGL bindings"
+  },
+  {
+   "name": "drm-fourcc",
+   "aliases": [
+    "drm_fourcc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-drm-fourcc",
+   "why": "DRM pixel format codes"
+  },
+  {
+   "name": "jpegxl-rs",
+   "aliases": [
+    "jpegxl_rs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-jpegxl-rs",
+   "why": "JPEG XL bindings"
+  },
+  {
+   "name": "libheif-rs",
+   "aliases": [
+    "libheif_rs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-libheif-rs",
+   "why": "HEIF bindings"
+  },
+  {
+   "name": "capstone",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "rust-libraw-rs in Repology rust list",
-   "why": "LibRaw bindings"
+   "evidence": "rust-capstone",
+   "why": "disassembler bindings"
+  },
+  {
+   "name": "goblin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-goblin",
+   "why": "object file parser"
+  },
+  {
+   "name": "gimli",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-gimli",
+   "why": "DWARF reader"
+  },
+  {
+   "name": "addr2line",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-addr2line",
+   "why": "DWARF address lookup"
+  },
+  {
+   "name": "framehop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-framehop",
+   "why": "stack unwinder"
+  },
+  {
+   "name": "backtrace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-backtrace",
+   "why": "backtrace capture"
+  },
+  {
+   "name": "findshlibs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-findshlibs",
+   "why": "loaded shared-library lookup"
+  },
+  {
+   "name": "cxx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-cxx",
+   "why": "safe C++ interop"
+  },
+  {
+   "name": "bindgen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rust-bindgen",
+   "why": "C header to Rust bindings"
+  },
+  {
+   "name": "clang-sys",
+   "aliases": [
+    "clang_sys"
+   ],
+   "judge": "race",
+   "evidence": "rust-clang-sys",
+   "why": "libclang bindings"
+  },
+  {
+   "name": "cexpr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-cexpr",
+   "why": "C expression parser"
+  },
+  {
+   "name": "libbpf-rs",
+   "aliases": [
+    "libbpf_rs"
+   ],
+   "judge": "race",
+   "evidence": "rust-libbpf-rs",
+   "why": "eBPF loader bindings"
+  },
+  {
+   "name": "aya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rust-aya",
+   "why": "pure-Rust eBPF library"
+  },
+  {
+   "name": "kvm-ioctls",
+   "aliases": [
+    "kvm_ioctls"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-kvm-ioctls",
+   "why": "KVM ioctl wrappers"
+  },
+  {
+   "name": "input-linux",
+   "aliases": [
+    "input_linux"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rust-input-linux",
+   "why": "Linux input event types"
   }
  ],
  "womm_candidates": [
-  "arrayvec",
-  "crossbeam-epoch",
-  "abnf"
+  "lazy-static",
+  "bumpalo",
+  "arrayvec"
  ],
  "bitflip_candidates": [
-  "rsass",
-  "abnf-to-pest",
-  "addchain"
+  "dlv-list",
+  "bk-tree",
+  "la-arena"
  ]
 }

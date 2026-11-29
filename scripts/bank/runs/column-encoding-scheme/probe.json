@@ -1,0 +1,442 @@
+[
+ {
+  "name": "Dictionary encoding",
+  "aliases": [
+   "dict encoding",
+   "dictionary compression"
+  ],
+  "sub_kind": "dictionary",
+  "depth": "common"
+ },
+ {
+  "name": "Run-length encoding",
+  "aliases": [
+   "RLE",
+   "run length encoding"
+  ],
+  "sub_kind": "run-length",
+  "depth": "common"
+ },
+ {
+  "name": "Delta encoding",
+  "aliases": [
+   "delta compression",
+   "delta coding"
+  ],
+  "sub_kind": "delta",
+  "depth": "common"
+ },
+ {
+  "name": "Delta-of-delta encoding",
+  "aliases": [
+   "delta-of-delta",
+   "delta of delta",
+   "DoD"
+  ],
+  "sub_kind": "delta",
+  "depth": "common"
+ },
+ {
+  "name": "Bit packing",
+  "aliases": [
+   "bitpacking",
+   "bit-packing"
+  ],
+  "sub_kind": "bit packing",
+  "depth": "common"
+ },
+ {
+  "name": "Frame of reference",
+  "aliases": [
+   "FOR",
+   "frame-of-reference"
+  ],
+  "sub_kind": "frame of reference",
+  "depth": "common"
+ },
+ {
+  "name": "Gorilla",
+  "aliases": [
+   "Gorilla encoding",
+   "Gorilla compression",
+   "Gorilla XOR"
+  ],
+  "sub_kind": "floating point",
+  "depth": "common"
+ },
+ {
+  "name": "Front coding",
+  "aliases": [
+   "front encoding",
+   "incremental encoding"
+  ],
+  "sub_kind": "string",
+  "depth": "common"
+ },
+ {
+  "name": "Variable-byte encoding",
+  "aliases": [
+   "VByte",
+   "variable byte encoding",
+   "varint"
+  ],
+  "sub_kind": "integer byte codes",
+  "depth": "common"
+ },
+ {
+  "name": "Byte stream split",
+  "aliases": [
+   "byte-stream split",
+   "BSS"
+  ],
+  "sub_kind": "floating point",
+  "depth": "common"
+ },
+ {
+  "name": "Delta-length byte array",
+  "aliases": [
+   "delta length byte array"
+  ],
+  "sub_kind": "string",
+  "depth": "common"
+ },
+ {
+  "name": "RLE/bit-packing hybrid",
+  "aliases": [
+   "RLE hybrid",
+   "hybrid RLE",
+   "RLE bit-packing hybrid"
+  ],
+  "sub_kind": "run-length",
+  "depth": "common"
+ },
+ {
+  "name": "Patched frame of reference",
+  "aliases": [
+   "PFOR",
+   "patched FOR"
+  ],
+  "sub_kind": "frame of reference",
+  "depth": "mid"
+ },
+ {
+  "name": "Simple-8b",
+  "aliases": [
+   "Simple8b",
+   "Simple 8b"
+  ],
+  "sub_kind": "frame of reference",
+  "depth": "mid"
+ },
+ {
+  "name": "Elias-Fano",
+  "aliases": [
+   "Elias Fano"
+  ],
+  "sub_kind": "bit packing",
+  "depth": "mid"
+ },
+ {
+  "name": "Bitshuffle",
+  "aliases": [
+   "bit shuffle"
+  ],
+  "sub_kind": "bit packing",
+  "depth": "mid"
+ },
+ {
+  "name": "FSST",
+  "aliases": [
+   "fast static symbol table"
+  ],
+  "sub_kind": "string",
+  "depth": "mid"
+ },
+ {
+  "name": "Chimp",
+  "aliases": [
+   "Chimp compression"
+  ],
+  "sub_kind": "floating point",
+  "depth": "mid"
+ },
+ {
+  "name": "ORC RLE v2",
+  "aliases": [
+   "RLE v2",
+   "RLE2"
+  ],
+  "sub_kind": "run-length",
+  "depth": "mid"
+ },
+ {
+  "name": "ORC RLE v1",
+  "aliases": [
+   "RLE v1",
+   "RLE1"
+  ],
+  "sub_kind": "run-length",
+  "depth": "mid"
+ },
+ {
+  "name": "Delta binary packed",
+  "aliases": [
+   "DBP",
+   "delta binary packing"
+  ],
+  "sub_kind": "delta",
+  "depth": "mid"
+ },
+ {
+  "name": "Delta byte array",
+  "aliases": [
+   "delta byte array encoding"
+  ],
+  "sub_kind": "string",
+  "depth": "mid"
+ },
+ {
+  "name": "Run-end encoding",
+  "aliases": [
+   "REE",
+   "run end encoding"
+  ],
+  "sub_kind": "run-length",
+  "depth": "mid"
+ },
+ {
+  "name": "Compressed delta range",
+  "aliases": [
+   "CDR"
+  ],
+  "sub_kind": "delta",
+  "depth": "mid"
+ },
+ {
+  "name": "Compressed common delta",
+  "aliases": [
+   "CCD",
+   "common delta"
+  ],
+  "sub_kind": "delta",
+  "depth": "mid"
+ },
+ {
+  "name": "Block dictionary",
+  "aliases": [
+   "block dict",
+   "Vertica block dictionary"
+  ],
+  "sub_kind": "dictionary",
+  "depth": "mid"
+ },
+ {
+  "name": "Stream VByte",
+  "aliases": [
+   "StreamVByte"
+  ],
+  "sub_kind": "integer byte codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Simple-9",
+  "aliases": [
+   "Simple9",
+   "Simple 9"
+  ],
+  "sub_kind": "bit packing",
+  "depth": "mid"
+ },
+ {
+  "name": "PForDelta",
+  "aliases": [
+   "PFOR-Delta",
+   "PFD"
+  ],
+  "sub_kind": "frame of reference",
+  "depth": "mid"
+ },
+ {
+  "name": "FastLanes",
+  "aliases": [
+   "FastLanes layout"
+  ],
+  "sub_kind": "bit packing",
+  "depth": "deep"
+ },
+ {
+  "name": "ALP",
+  "aliases": [
+   "Adaptive Lossless floating-Point"
+  ],
+  "sub_kind": "floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "ALP-RD",
+  "aliases": [
+   "ALP real doubles",
+   "ALP RD"
+  ],
+  "sub_kind": "floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "Sprintz",
+  "aliases": [],
+  "sub_kind": "delta",
+  "depth": "deep"
+ },
+ {
+  "name": "Pseudodecimal encoding",
+  "aliases": [
+   "PDE",
+   "pseudodecimal"
+  ],
+  "sub_kind": "floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "Patas",
+  "aliases": [],
+  "sub_kind": "floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "Chimp128",
+  "aliases": [
+   "Chimp 128"
+  ],
+  "sub_kind": "floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "Elf",
+  "aliases": [
+   "Elf float compression"
+  ],
+  "sub_kind": "floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "TSXor",
+  "aliases": [
+   "TSXor encoding"
+  ],
+  "sub_kind": "floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "FPC",
+  "aliases": [
+   "fast and efficient lossless floating-point compression"
+  ],
+  "sub_kind": "floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "Masked VByte",
+  "aliases": [
+   "MaskedVByte"
+  ],
+  "sub_kind": "integer byte codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Group varint",
+  "aliases": [
+   "group varint encoding",
+   "varint-GB"
+  ],
+  "sub_kind": "integer byte codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Varint-G8IU",
+  "aliases": [
+   "varint-G8IU"
+  ],
+  "sub_kind": "integer byte codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Varint-SU",
+  "aliases": [
+   "varint-SU"
+  ],
+  "sub_kind": "integer byte codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Rice coding",
+  "aliases": [
+   "Golomb-Rice",
+   "Rice codes"
+  ],
+  "sub_kind": "bit packing",
+  "depth": "deep"
+ },
+ {
+  "name": "Simple16",
+  "aliases": [
+   "Simple-16",
+   "Simple 16"
+  ],
+  "sub_kind": "bit packing",
+  "depth": "deep"
+ },
+ {
+  "name": "NewPFD",
+  "aliases": [
+   "New PFD",
+   "NewPFD encoding"
+  ],
+  "sub_kind": "frame of reference",
+  "depth": "deep"
+ },
+ {
+  "name": "OptPFD",
+  "aliases": [
+   "optimal PFD",
+   "OPT-PFD"
+  ],
+  "sub_kind": "frame of reference",
+  "depth": "deep"
+ },
+ {
+  "name": "FastPFOR",
+  "aliases": [
+   "SIMD-FastPFOR",
+   "Fast PFOR"
+  ],
+  "sub_kind": "frame of reference",
+  "depth": "deep"
+ },
+ {
+  "name": "SIMD-BP128",
+  "aliases": [
+   "BP128",
+   "SIMD BP128"
+  ],
+  "sub_kind": "bit packing",
+  "depth": "deep"
+ },
+ {
+  "name": "BitWeaving",
+  "aliases": [
+   "BitWeaving/V",
+   "bit-weaving"
+  ],
+  "sub_kind": "bit packing",
+  "depth": "deep"
+ },
+ {
+  "name": "FFOR",
+  "aliases": [
+   "fused frame of reference",
+   "Fused FOR"
+  ],
+  "sub_kind": "frame of reference",
+  "depth": "deep"
+ }
+]

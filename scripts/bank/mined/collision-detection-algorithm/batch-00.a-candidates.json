@@ -1,0 +1,26 @@
+{
+  "collision-detection-algorithm": [
+    {"name": "sweep and prune", "aliases": ["sort and sweep"], "judge": "off-by-one", "evidence": "broadphase_SaP (flexible-collision-library/fcl broadphase); cpSweep1D (slembcke/Chipmunk2D)", "why": "sort-and-sweep broad phase, a named method in FCL and Chipmunk"},
+    {"name": "spatial hash", "aliases": ["spatial hashing"], "judge": "race", "evidence": "cpSpaceHash (slembcke/Chipmunk2D); broadphase_spatialhash (fcl broadphase)", "why": "hashed-grid broad phase, named in two engines"},
+    {"name": "GJK", "aliases": ["Gilbert-Johnson-Keerthi"], "judge": "off-by-one", "evidence": "GJKClosestPoint (jrouwe/JoltPhysics Jolt/Geometry); btGjkEpa2, btGjkEpa3, btGjkPairDetector (bulletphysics/bullet3 NarrowPhaseCollision)", "why": "convex distance and intersection method"},
+    {"name": "expanding polytope algorithm", "aliases": ["EPA"], "judge": "npe", "evidence": "EPAPenetrationDepth (jrouwe/JoltPhysics Jolt/Geometry); btGjkEpaPenetrationDepthSolver (bullet3)", "why": "penetration depth companion to GJK"},
+    {"name": "separating axis theorem", "aliases": ["SAT"], "judge": "off-by-one", "evidence": "memory (no source)", "why": "named separating-axis test; the batch only lists it as a head noun"},
+    {"name": "Minkowski portal refinement", "aliases": ["MPR"], "judge": "leak", "evidence": "mpr (danfis/libccd/src); btMprPenetration (bullet3 NarrowPhaseCollision)", "why": "named convex penetration method in libccd"},
+    {"name": "AABB tree", "aliases": ["dynamic AABB tree", "BB tree"], "judge": "leak", "evidence": "broadphase_dynamic_AABB_tree (fcl broadphase); cpBBTree (slembcke/Chipmunk2D)", "why": "dynamic bounding-box tree broad phase, named in FCL and Chipmunk"},
+    {"name": "bounding volume hierarchy", "aliases": ["BVH"], "judge": "npe", "evidence": "memory (no source)", "why": "general tree broad phase; the batch only lists it as a head noun"},
+    {"name": "quadtree", "aliases": [], "judge": "off-by-one", "evidence": "memory (no source)", "why": "2D spatial partition named in scope; not mined"},
+    {"name": "octree", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "3D spatial partition named in scope; not mined"},
+    {"name": "k-d tree", "aliases": ["kd-tree"], "judge": "leak", "evidence": "memory (no source)", "why": "spatial partition named in scope; not mined"},
+    {"name": "uniform grid", "aliases": [], "judge": "npe", "evidence": "memory (no source)", "why": "grid broad phase named in scope; not mined"},
+    {"name": "Lin–Canny", "aliases": ["Lin-Canny closest features"], "judge": "heisenbug", "evidence": "memory (no source)", "why": "closest-feature tracking method named in scope; not mined"},
+    {"name": "V-Clip", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "Voronoi-region clipping method named in scope; not mined"},
+    {"name": "RAPID", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "OBB-tree polygon-soup collision method named in scope; not mined"},
+    {"name": "Möller triangle–triangle intersection test", "aliases": ["Moller triangle-triangle test"], "judge": "npe", "evidence": "memory (no source)", "why": "named triangle–triangle test; not mined"},
+    {"name": "conservative advancement", "aliases": [], "judge": "race", "evidence": "memory (no source)", "why": "named continuous collision method; the bullet3 convex-cast code implements it but does not name it"},
+    {"name": "swept AABB", "aliases": ["swept AABB test"], "judge": "leak", "evidence": "memory (no source)", "why": "named continuous collision method in scope"},
+    {"name": "Dobkin–Kirkpatrick hierarchy", "aliases": [], "judge": "heisenbug", "evidence": "memory (no source)", "why": "hierarchical polyhedral point location reused for contact tests, named in scope"},
+    {"name": "OBB tree", "aliases": ["oriented bounding box tree"], "judge": "race", "evidence": "memory (no source)", "why": "oriented-bounding-box tree named in scope; not mined"}
+  ],
+  "womm_candidates": ["octree", "spatial hash", "conservative advancement"],
+  "bitflip_candidates": ["V-Clip", "Dobkin–Kirkpatrick hierarchy", "Lin–Canny"]
+}

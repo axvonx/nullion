@@ -1,0 +1,31 @@
+--- gemini via claude:claude-haiku-5-5 call, 3s, exit 1, prompt 7163 chars, stdout 97 chars
+[21:09:16] You've hit your 5-hour limit · resets 1:10am (America/Chicago) · out of usage credits
+
+
+!!! attempt 1 failed: gemini exited 1: [21:09:16] You've hit your 5-hour limit · resets 1:10am (America/Chicago) · out of usage credits
+--- haiku call, 3s, exit 1, prompt 14826 chars, stdout 97 chars
+[21:09:16] You've hit your 5-hour limit · resets 1:10am (America/Chicago) · out of usage credits
+
+
+!!! attempt 1 failed: haiku exited 1: [21:09:16] You've hit your 5-hour limit · resets 1:10am (America/Chicago) · out of usage credits
+--- gemini via claude:claude-haiku-5-5 call, 3s, exit 1, prompt 7367 chars, stdout 97 chars
+[21:09:19] You've hit your 5-hour limit · resets 1:10am (America/Chicago) · out of usage credits
+
+
+!!! attempt 2 failed: gemini exited 1: [21:09:19] You've hit your 5-hour limit · resets 1:10am (America/Chicago) · out of usage credits
+--- haiku call, 3s, exit 1, prompt 15029 chars, stdout 97 chars
+[21:09:19] You've hit your 5-hour limit · resets 1:10am (America/Chicago) · out of usage credits
+
+
+!!! attempt 2 failed: haiku exited 1: [21:09:19] You've hit your 5-hour limit · resets 1:10am (America/Chicago) · out of usage credits
+--- haiku call, 114s, exit 0, prompt 14826 chars, stdout 18172 chars
+h","aliases":[],"judge":"heisenbug","evidence":"app-benchmarks/libc-bench","why":"C library benchmark"},{"name":"pmbw","aliases":[],"judge":"heisenbug","evidence":"app-benchmarks/pmbw","why":"parallel memory bandwidth benchmark"},{"name":"poop","aliases":[],"judge":"heisenbug","evidence":"app-benchmarks/poop","why":"performance comparison tool"},{"name":"ramspeed","aliases":[],"judge":"heisenbug","evidence":"app-benchmarks/ramspeed","why":"memory speed benchmark"},{"name":"ubench","aliases":[],"judge":"heisenbug","evidence":"benchmarks/ubench","why":"micro benchmark tool"}],"womm_candidates":[{"name":"Dhrystone","aliases":[],"judge":"npe","evidence":"Wikipedia: Dhrystone; benchmarks/dhrystone","why":"famous cliché pick"},{"name":"Whetstone","aliases":[],"judge":"leak","evidence":"Wikipedia: Whetstone (benchmark)","why":"pun-named, reached for as clever"},{"name":"Livermore loops","aliases":[],"judge":"heisenbug","evidence":"Wikipedia: Livermore loops","why":"sounds obscure, widely cited"}],"bitflip_candidates":[{"name":"Khornerstone","aliases":[],"judge":"heisenbug","evidence":"Wikipedia: Khornerstone","why":"strange name, almost nobody knows it"},{"name":"Byte Sieve","aliases":[],"judge":"heisenbug","evidence":"Wikipedia: Byte Sieve","why":"magazine-era sieve benchmark, delightfully dusty"},{"name":"Creative Computing Benchmark","aliases":[],"judge":"heisenbug","evidence":"Wikipedia: Creative Computing Benchmark","why":"1980s magazine benchmark, deep cut"}]},
+"aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 140s, exit 0, prompt 7163 chars, stdout 199 chars
+[01:14:19] 151
+
+The JSON is not validated: Bash is disabled in this session, so I could not run the `json.load` check on either file. Both files are written, and the candidates file has 151 entries.
+
+

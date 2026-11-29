@@ -1,0 +1,11 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm sample  [0s, exit 0]
+join-algorithm: sampled 20 of 50 unconfirmed answers -> scripts/bank/mined/join-algorithm/sample.json
+
+--- haiku call, 27s, exit 0, prompt 7193 chars, stdout 3474 chars
+oduct join": {"member": true, "tier_ok": true, "why": "Named join method in Teradata docs (a join with no usable equality key). Specialist tier fits."},"Massively parallel sort-merge join": {"member": true, "tier_ok": true, "why": "Named MPSM join (Albutiu, Kemper and Neumann, VLDB 2012). Deep-internals tier fits."},"Simple hash join": {"member": true, "tier_ok": true, "why": "Named Gamma-era variant (DeWitt et al.) next to Grace and hybrid hash join. Systems-person tier fits."},"XJoin": {"member": true, "tier_ok": true, "why": "Named adaptive join (Urhan and Franklin). Scope tier is leak."},"Symmetric fragment-and-replicate join": {"member": false, "tier_ok": true, "why": "I cannot confirm a named source for this exact phrase. It reads as a description of the fragment-and-replicate family, so keep it out unless a source is shown."},"Partition-based spatial-merge join": {"member": true, "tier_ok": true, "why": "Named PBSM join (Patel and DeWitt, 1996). Specialist tier fits."},"interval join": {"member": true, "tier_ok": true, "why": "Named interval join in streaming engines and the scope's band/interval family. Specialist tier fits."},"Groupjoin": {"member": true, "tier_ok": true, "why": "Named combined join and group-by operator (Moerkotte and Neumann, 2011). Deep-internals tier fits."},"leapfrog triejoin": {"member": false, "tier_ok": true, "why": "Only a case variant of 'Leapfrog triejoin', which is already an answer. Case-only differences are aliases, not new entries."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm score  [0s, exit 1]
+join-algorithm: precision 85% (17/20), tier ok 16/20
+join-algorithm: below 90%; fix the source plan or the filter before approving
+

@@ -1,0 +1,49 @@
+[
+ {
+  "name": "Hibernate",
+  "aliases": [
+   "hibernate orm",
+   "hibernate jpa"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SQLAlchemy",
+  "aliases": [
+   "sql alchemy",
+   "sqlalchemy orm"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ActiveRecord",
+  "aliases": [
+   "active record",
+   "rails activerecord"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Entity Framework",
+  "aliases": [
+   "entity framework core",
+   "ef core"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Sequelize",
+  "aliases": [
+   "sequelize orm"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Prisma",
+  "aliases": [
+   "prisma orm",
+   "prisma client"
+  ],
+  "tier": "npe"
+ }
+]

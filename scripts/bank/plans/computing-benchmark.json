@@ -1,0 +1,104 @@
+{
+ "listings": [
+  {
+   "repo": "EleutherAI/lm-evaluation-harness",
+   "path": "lm_eval/tasks",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "benchmark",
+  "benchmark suite"
+ ],
+ "trees": [
+  "kernel",
+  "src/postgres",
+  "src/redis",
+  "src/llvm",
+  "src/rust",
+  "src/freebsd",
+  "src/cpython",
+  "src/openjdk",
+  "src/folly",
+  "src/abseil"
+ ],
+ "repology": [
+  {
+   "repo": "freebsd",
+   "category": "benchmarks"
+  },
+  {
+   "repo": "opensuse_leap_15_5",
+   "category": "System/Benchmark"
+  },
+  {
+   "repo": "liguros_develop",
+   "category": "app-benchmarks"
+  },
+  {
+   "repo": "os4depot",
+   "category": "utility/benchmark"
+  }
+ ],
+ "wiki": [
+  "Category:Benchmarks (computing)",
+  "Category:Supercomputer benchmarks"
+ ],
+ "covers": {
+  "CPU and numeric": [
+   "Category:Benchmarks (computing)",
+   "freebsd/benchmarks",
+   "kernel",
+   "src/llvm"
+  ],
+  "memory and storage": [
+   "Category:Benchmarks (computing)",
+   "freebsd/benchmarks",
+   "opensuse_leap_15_5/System/Benchmark",
+   "src/freebsd"
+  ],
+  "stress and reliability": [
+   "Category:Benchmarks (computing)",
+   "freebsd/benchmarks",
+   "opensuse_leap_15_5/System/Benchmark"
+  ],
+  "graphics and rendering": [
+   "Category:Benchmarks (computing)",
+   "os4depot/utility/benchmark",
+   "src/llvm",
+   "src/rust"
+  ],
+  "databases and transactions": [
+   "Category:Benchmarks (computing)",
+   "freebsd/benchmarks",
+   "src/postgres",
+   "src/redis"
+  ],
+  "network and web": [
+   "Category:Benchmarks (computing)",
+   "freebsd/benchmarks",
+   "liguros_develop/app-benchmarks",
+   "src/freebsd"
+  ],
+  "embedded and mobile": [
+   "Category:Benchmarks (computing)",
+   "os4depot/utility/benchmark",
+   "src/llvm",
+   "src/cpython"
+  ],
+  "machine learning and AI": [
+   "EleutherAI/lm-evaluation-harness/lm_eval/tasks",
+   "Category:Benchmarks (computing)",
+   "src/cpython"
+  ],
+  "quantum and HPC": [
+   "Category:Supercomputer benchmarks",
+   "Category:Benchmarks (computing)",
+   "kernel",
+   "src/openjdk"
+  ]
+ },
+ "context": [
+  "benchmark"
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "approximate-nearest-neighbor-index": [
+  {
+   "name": "HNSW",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IndexHNSW (FAISS graph index class)",
+   "why": "graph index, widely known"
+  },
+  {
+   "name": "IVF",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IndexIVF (FAISS inverted-file index)",
+   "why": "inverted-file partitioning, widely known"
+  },
+  {
+   "name": "locality-sensitive hashing",
+   "aliases": [
+    "LSH"
+   ],
+   "judge": "leak",
+   "evidence": "IndexLSH",
+   "why": "classic hashing ANN method"
+  },
+  {
+   "name": "NSG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndexNSG",
+   "why": "graph-based ANN index"
+  },
+  {
+   "name": "product quantization",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IndexPQ",
+   "why": "quantization-based ANN method"
+  },
+  {
+   "name": "IVF-PQ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IndexIVFPQ",
+   "why": "named composite of IVF and PQ"
+  },
+  {
+   "name": "IVF-Flat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IndexIVFFlat",
+   "why": "named IVF variant with flat codes"
+  },
+  {
+   "name": "RaBitQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndexRaBitQ",
+   "why": "named randomized binary quantization method"
+  },
+  {
+   "name": "NN-Descent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndexNNDescent",
+   "why": "kNN graph construction behind index"
+  },
+  {
+   "name": "spectral hashing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndexIVFSpectralHash",
+   "why": "named spectral hashing method"
+  },
+  {
+   "name": "additive quantization",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndexAdditiveQuantizer",
+   "why": "named AQ quantization family"
+  },
+  {
+   "name": "KD-tree",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "head nouns: KD-tree, vp-tree, ball tree",
+   "why": "tree-based ANN, forests"
+  },
+  {
+   "name": "vp-tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "head nouns: KD-tree, vp-tree, ball tree",
+   "why": "metric-space tree method"
+  },
+  {
+   "name": "ball tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "head nouns: KD-tree, vp-tree, ball tree",
+   "why": "metric-space tree method"
+  }
+ ],
+ "womm_candidates": [
+  "KD-tree",
+  "locality-sensitive hashing",
+  "RaBitQ"
+ ],
+ "bitflip_candidates": [
+  "NN-Descent",
+  "spectral hashing",
+  "additive quantization"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "sparse": [
+  {
+   "repo": "enaqx/awesome-react",
+   "dir": "awesome-react",
+   "paths": [
+    "README.md"
+   ]
+  },
+  {
+   "repo": "vuejs/awesome-vue",
+   "dir": "awesome-vue",
+   "paths": [
+    "README.md"
+   ]
+  },
+  {
+   "repo": "sorrycc/awesome-javascript",
+   "dir": "awesome-javascript",
+   "paths": [
+    "README.md"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/awesome-react",
+   "file": "README.md",
+   "regex": "^\\s*[-*] \\[([^\\]]+)\\]"
+  },
+  {
+   "tree": "src/awesome-vue",
+   "file": "README.md",
+   "regex": "^\\s*[-*] \\[([^\\]]+)\\]"
+  },
+  {
+   "tree": "src/awesome-javascript",
+   "file": "README.md",
+   "regex": "^\\s*[-*] \\[([^\\]]+)\\]"
+  }
+ ],
+ "wiki": [
+  "Category:Finite-state machines"
+ ],
+ "covers": {
+  "Flux-style stores": [
+   "src/awesome-react",
+   "src/awesome-javascript"
+  ],
+  "Observable and proxy stores": [
+   "src/awesome-react",
+   "src/awesome-javascript"
+  ],
+  "Atomic and signal stores": [
+   "src/awesome-react",
+   "src/awesome-javascript"
+  ],
+  "Minimal hook stores": [
+   "src/awesome-react",
+   "src/awesome-javascript"
+  ],
+  "Framework-bound stores": [
+   "src/awesome-vue",
+   "src/awesome-react",
+   "src/awesome-javascript"
+  ],
+  "State machines": [
+   "Category:Finite-state machines",
+   "src/awesome-javascript"
+  ],
+  "Server-state caches": [
+   "src/awesome-react",
+   "src/awesome-javascript"
+  ],
+  "Historical": [
+   "src/awesome-javascript",
+   "src/awesome-vue"
+  ]
+ }
+}

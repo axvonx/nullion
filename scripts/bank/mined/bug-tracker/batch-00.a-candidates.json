@@ -1,0 +1,34 @@
+{
+  "bug-tracker": [
+    {
+      "name": "Bugzilla",
+      "aliases": [],
+      "judge": "off-by-one",
+      "evidence": "austin group bugzilla (src/rust); org bugzilla (src/kernel)",
+      "why": "named open-source web bug tracker; the batch lines name it as a system (the instance is the project's own, the system is Bugzilla)"
+    },
+    {
+      "name": "GitHub Issues",
+      "aliases": ["GitHub issue tracker"],
+      "judge": "off-by-one",
+      "evidence": "github issue tracker (src/cpython, 2; src/llvm, 2)",
+      "why": "forge-integrated issue list named as a system; the batch phrase is a plain alias of it"
+    },
+    {
+      "name": "Trac",
+      "aliases": [],
+      "judge": "off-by-one",
+      "evidence": "## source: edgewall/trac/trac (dir names): ticket, timeline, wiki, versioncontrol, admin",
+      "why": "classic open-source web tracker; the source tree is Trac itself, so its subsystem names confirm the system"
+    },
+    {
+      "name": "Mantis Bug Tracker",
+      "aliases": ["Mantis", "MantisBT"],
+      "judge": "off-by-one",
+      "evidence": "## source: mantisbt/mantisbt/core (file names): bug_api, bugnote_api, bug_revision_api, custom_field_api",
+      "why": "classic open-source web tracker; the source tree is MantisBT's core, and Mantis is the short form of its name"
+    }
+  ],
+  "womm_candidates": ["Trac", "Mantis Bug Tracker", "Bugzilla"],
+  "bitflip_candidates": ["Trac", "Mantis Bug Tracker", "Bugzilla"]
+}

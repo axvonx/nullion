@@ -1,0 +1,511 @@
+[
+ {
+  "name": "RSDP",
+  "aliases": [
+   "Root System Description Pointer",
+   "RSD PTR",
+   "RSD PTR table"
+  ],
+  "sub_kind": "root pointers",
+  "depth": "common"
+ },
+ {
+  "name": "RSDT",
+  "aliases": [
+   "Root System Description Table"
+  ],
+  "sub_kind": "root pointers",
+  "depth": "common"
+ },
+ {
+  "name": "XSDT",
+  "aliases": [
+   "Extended System Description Table"
+  ],
+  "sub_kind": "root pointers",
+  "depth": "common"
+ },
+ {
+  "name": "DSDT",
+  "aliases": [
+   "Differentiated System Description Table",
+   "Differentiated System Description"
+  ],
+  "sub_kind": "definition blocks",
+  "depth": "common"
+ },
+ {
+  "name": "SSDT",
+  "aliases": [
+   "Secondary System Description Table",
+   "Secondary System Description"
+  ],
+  "sub_kind": "definition blocks",
+  "depth": "common"
+ },
+ {
+  "name": "FADT",
+  "aliases": [
+   "FACP",
+   "Fixed ACPI Description Table"
+  ],
+  "sub_kind": "fixed hardware",
+  "depth": "common"
+ },
+ {
+  "name": "FACS",
+  "aliases": [
+   "Firmware ACPI Control Structure"
+  ],
+  "sub_kind": "fixed hardware",
+  "depth": "common"
+ },
+ {
+  "name": "MADT",
+  "aliases": [
+   "APIC",
+   "Multiple APIC Description Table"
+  ],
+  "sub_kind": "interrupts and topology",
+  "depth": "common"
+ },
+ {
+  "name": "SRAT",
+  "aliases": [
+   "System Resource Affinity Table",
+   "System Resource Affinity"
+  ],
+  "sub_kind": "interrupts and topology",
+  "depth": "common"
+ },
+ {
+  "name": "HPET",
+  "aliases": [
+   "High Precision Event Timer",
+   "High Precision Event Timer table"
+  ],
+  "sub_kind": "timers and buses",
+  "depth": "common"
+ },
+ {
+  "name": "MCFG",
+  "aliases": [
+   "PCI Express memory mapped configuration table",
+   "PCIe MCFG"
+  ],
+  "sub_kind": "timers and buses",
+  "depth": "common"
+ },
+ {
+  "name": "DMAR",
+  "aliases": [
+   "DMA Remapping table",
+   "DMA Remapping Reporting table",
+   "Intel VT-d DMAR"
+  ],
+  "sub_kind": "IOMMU",
+  "depth": "common"
+ },
+ {
+  "name": "BGRT",
+  "aliases": [
+   "Boot Graphics Resource Table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "common"
+ },
+ {
+  "name": "SPCR",
+  "aliases": [
+   "Serial Port Console Redirection Table",
+   "Serial Port Console Redirection"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "common"
+ },
+ {
+  "name": "TPM2",
+  "aliases": [
+   "TPM 2.0 table",
+   "Trusted Platform Module 2 table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "common"
+ },
+ {
+  "name": "IVRS",
+  "aliases": [
+   "I/O Virtualization Reporting Structure",
+   "AMD-Vi IVRS"
+  ],
+  "sub_kind": "IOMMU",
+  "depth": "mid"
+ },
+ {
+  "name": "SLIT",
+  "aliases": [
+   "System Locality Information Table",
+   "System Locality Distance Information Table"
+  ],
+  "sub_kind": "interrupts and topology",
+  "depth": "mid"
+ },
+ {
+  "name": "PPTT",
+  "aliases": [
+   "Processor Properties Topology Table",
+   "Processor Properties Topology"
+  ],
+  "sub_kind": "interrupts and topology",
+  "depth": "mid"
+ },
+ {
+  "name": "HEST",
+  "aliases": [
+   "Hardware Error Source Table"
+  ],
+  "sub_kind": "error reporting",
+  "depth": "mid"
+ },
+ {
+  "name": "BERT",
+  "aliases": [
+   "Boot Error Record Table"
+  ],
+  "sub_kind": "error reporting",
+  "depth": "mid"
+ },
+ {
+  "name": "ERST",
+  "aliases": [
+   "Error Record Serialization Table"
+  ],
+  "sub_kind": "error reporting",
+  "depth": "mid"
+ },
+ {
+  "name": "DBG2",
+  "aliases": [
+   "Debug Port Table 2",
+   "DBG2 table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "WAET",
+  "aliases": [
+   "Windows ACPI Emulated Devices Table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "BOOT",
+  "aliases": [
+   "BOOT table",
+   "Simple Boot Flag Table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "MSDM",
+  "aliases": [
+   "Microsoft Data Management Table",
+   "Microsoft Data Management"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "ECDT",
+  "aliases": [
+   "Embedded Controller Boot Resources Table",
+   "Embedded Controller Boot Resources"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "SLIC",
+  "aliases": [
+   "Software Licensing Description Table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "GTDT",
+  "aliases": [
+   "Generic Timer Description Table"
+  ],
+  "sub_kind": "ARM",
+  "depth": "mid"
+ },
+ {
+  "name": "IORT",
+  "aliases": [
+   "IO Remapping Table",
+   "I/O Remapping Table"
+  ],
+  "sub_kind": "ARM",
+  "depth": "mid"
+ },
+ {
+  "name": "CSRT",
+  "aliases": [
+   "Core System Resources Table",
+   "Core System Resource Table"
+  ],
+  "sub_kind": "ARM",
+  "depth": "mid"
+ },
+ {
+  "name": "HMAT",
+  "aliases": [
+   "Heterogeneous Memory Attribute Table"
+  ],
+  "sub_kind": "interrupts and topology",
+  "depth": "mid"
+ },
+ {
+  "name": "NFIT",
+  "aliases": [
+   "NVDIMM Firmware Interface Table",
+   "NVDIMM Firmware Interface"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "LPIT",
+  "aliases": [
+   "Low Power Idle Table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "PCCT",
+  "aliases": [
+   "Platform Communications Channel Table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "CEDT",
+  "aliases": [
+   "CXL Early Discovery Table"
+  ],
+  "sub_kind": "interrupts and topology",
+  "depth": "mid"
+ },
+ {
+  "name": "PSDT",
+  "aliases": [
+   "Persistent System Description Table"
+  ],
+  "sub_kind": "definition blocks",
+  "depth": "deep"
+ },
+ {
+  "name": "UEFI",
+  "aliases": [
+   "UEFI ACPI Data Table",
+   "UEFI table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "MSCT",
+  "aliases": [
+   "Maximum System Characteristic Table"
+  ],
+  "sub_kind": "interrupts and topology",
+  "depth": "deep"
+ },
+ {
+  "name": "PHAT",
+  "aliases": [
+   "Platform Health Assessment Table"
+  ],
+  "sub_kind": "error reporting",
+  "depth": "deep"
+ },
+ {
+  "name": "DBGP",
+  "aliases": [
+   "Debug Port Table",
+   "DbgP table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "WDAT",
+  "aliases": [
+   "Watchdog Action Table"
+  ],
+  "sub_kind": "timers and buses",
+  "depth": "deep"
+ },
+ {
+  "name": "WDRT",
+  "aliases": [
+   "Watchdog Resource Table"
+  ],
+  "sub_kind": "timers and buses",
+  "depth": "deep"
+ },
+ {
+  "name": "VIOT",
+  "aliases": [
+   "Virtual I/O Translation Table"
+  ],
+  "sub_kind": "IOMMU",
+  "depth": "deep"
+ },
+ {
+  "name": "AGDI",
+  "aliases": [
+   "ARM Generic Diagnostic Dump and Reset Interface Table"
+  ],
+  "sub_kind": "ARM",
+  "depth": "deep"
+ },
+ {
+  "name": "APMT",
+  "aliases": [
+   "Arm Performance Monitoring Unit Table",
+   "Arm PMU table"
+  ],
+  "sub_kind": "ARM",
+  "depth": "deep"
+ },
+ {
+  "name": "MPAM",
+  "aliases": [
+   "Memory Partitioning and Monitoring Table",
+   "Arm MPAM table"
+  ],
+  "sub_kind": "ARM",
+  "depth": "deep"
+ },
+ {
+  "name": "RGRT",
+  "aliases": [
+   "Regulatory Graphics Resource Table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "AEST",
+  "aliases": [
+   "Arm Error Source Table"
+  ],
+  "sub_kind": "error reporting",
+  "depth": "deep"
+ },
+ {
+  "name": "PMTT",
+  "aliases": [
+   "Platform Memory Topology Table"
+  ],
+  "sub_kind": "interrupts and topology",
+  "depth": "deep"
+ },
+ {
+  "name": "RASF",
+  "aliases": [
+   "RAS Feature Table"
+  ],
+  "sub_kind": "error reporting",
+  "depth": "deep"
+ },
+ {
+  "name": "MPST",
+  "aliases": [
+   "Memory Power State Table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "SDEV",
+  "aliases": [
+   "Secure Devices Table",
+   "Secure Devices"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "SPMI",
+  "aliases": [
+   "Server Platform Management Interface Table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "EINJ",
+  "aliases": [
+   "Error Injection Table"
+  ],
+  "sub_kind": "error reporting",
+  "depth": "deep"
+ },
+ {
+  "name": "CPEP",
+  "aliases": [
+   "Corrected Platform Error Polling Table"
+  ],
+  "sub_kind": "error reporting",
+  "depth": "deep"
+ },
+ {
+  "name": "FPDT",
+  "aliases": [
+   "Firmware Performance Data Table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "WPBT",
+  "aliases": [
+   "Windows Platform Binary Table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "VFCT",
+  "aliases": [
+   "VFCT table",
+   "VBIOS table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "WSMT",
+  "aliases": [
+   "Windows SMM Security Mitigations Table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "PDTT",
+  "aliases": [
+   "Platform Debug Trigger Table"
+  ],
+  "sub_kind": "platform and boot",
+  "depth": "deep"
+ }
+]

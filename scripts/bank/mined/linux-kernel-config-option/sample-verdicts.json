@@ -1,0 +1,102 @@
+{
+ "OrangeFS": {
+  "member": true,
+  "tier_ok": false,
+  "why": "CONFIG_ORANGEFS_FS is a real kernel filesystem driver named by project name. Heisenbug is too deep for a niche client filesystem; race fits better. No batch file was provided, so this is from kernel source knowledge, not a quoted line."
+ },
+ "OverlayFS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_OVERLAY_FS is a real filesystem named by project name. Race condition matches the sample rating."
+ },
+ "Direct Rendering Manager": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_DRM is the kernel's named graphics subsystem. DRM is an abbreviation alias, which the rule allows. Memory leak suits domain specialists. No batch file was provided."
+ },
+ "Ceph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_CEPH_FS is a named filesystem client by project name. Storage and systems people know it, so memory leak fits."
+ },
+ "exFAT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_EXFAT_FS is a real kernel filesystem by its common name. Memory leak is plausible for systems people."
+ },
+ "AppArmor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_SECURITY_APPARMOR is a named LSM by project name. The scope's own example places it at null pointer exception, which matches this tier."
+ },
+ "Bluetooth": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_BT is the Bluetooth stack, which the scope lists under networking. The aliases 'bluetooth stack' and 'bluetooth support' are phrasings of the same feature. Memory leak is plausible."
+ },
+ "Yama": {
+  "member": true,
+  "tier_ok": false,
+  "why": "CONFIG_SECURITY_YAMA is a real named LSM. It is not deep internals the way heisenbug implies; it is a ptrace-restriction LSM that domain people know, so memory leak or null pointer exception fits better."
+ },
+ "KCM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_AF_KCM is the Kernel Connection Multiplexor, a named networking feature. Heisenbug fits this deep, niche feature."
+ },
+ "memory hotplug": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_MEMORY_HOTPLUG is a named memory feature in the scope. Memory leak fits sysadmin and kernel knowledge."
+ },
+ "TUN/TAP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_TUN is the kernel's named TUN/TAP virtual network facility, a feature rather than one device model. Memory leak fits networking specialists."
+ },
+ "NILFS2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_NILFS2_FS is a real filesystem by project name. NILFS is an abbreviation alias. Race condition suits specialists."
+ },
+ "Seccomp": {
+  "member": true,
+  "tier_ok": false,
+  "why": "CONFIG_SECCOMP is a named feature, and 'secure computing' and 'seccomp-bpf' are its names. The scope's example puts seccomp at null pointer exception, not memory leak."
+ },
+ "Loadable kernel module": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_MODULES is the named loadable module support feature. The scope's example puts modules at off-by-one, which matches this tier. Aliases are plain phrasings of the same feature."
+ },
+ "SunRPC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_SUNRPC is the named Sun RPC protocol subsystem that NFS uses. Heisenbug suits this deep kernel internal."
+ },
+ "sysfs": {
+  "member": false,
+  "tier_ok": true,
+  "why": "CONFIG_SYSFS names the /sys interface, a runtime path the Out list excludes. It is always-on infrastructure rather than a feature a user switches. Tier is plausible if it were counted."
+ },
+ "mac80211": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_MAC80211 is the named Linux wireless softmac layer. It is a networking subsystem. Heisenbug suits the deep internals, and specialists know it."
+ },
+ "core scheduling": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_SCHED_CORE is a named scheduler feature. It is deep, niche kernel internals, so heisenbug fits."
+ },
+ "zonefs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_ZONEFS_FS is a real filesystem for zoned block devices, named by project name. It is niche, so heisenbug fits."
+ },
+ "XFS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CONFIG_XFS_FS is a real filesystem named by its common name. 'xfs filesystem' and 'SGI XFS' are plain phrasings of it. Memory leak suits systems people who know it."
+ }
+}

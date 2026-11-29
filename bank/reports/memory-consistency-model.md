@@ -1,0 +1,166 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: memory model, memory consistency, consistency model.
+
+## memory-consistency-model
+
+25 candidates; 10 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Causal memory | 0 | 8 | 22 | 0.80 | womm | pin | leak | — |
+| C++11 memory model | 0 | 21 | 21 | 0.79 | npe | counts | off-by-one | — |
+| Sequential consistency | 0 | 5 | 44 | 0.73 | npe | counts | off-by-one | — |
+| x86-TSO | 0 | 4 | 23 | 0.69 | npe | counts | off-by-one | — |
+| Java memory model | 0 | 25 | 5 | 0.63 | npe | counts | off-by-one | — |
+| ARMv8 | 2 | 1 | 9 | 0.42 | npe | judge | npe | — |
+| Release consistency | 0 | 2 | 4 | 0.41 | off-by-one | judge | off-by-one | — |
+| OpenCL memory model | 0 | 1 | 2 | 0.27 | leak | judge | leak | — |
+| Go memory model | 0 | 1 | 1 | 0.21 | npe | judge | npe | — |
+| Entry consistency | 0 | 2 | 0 | 0.20 | bitflip | pin | heisenbug | — |
+| Scope consistency | 0 | 1 | 0 | 0.13 | heisenbug | judge | heisenbug | — |
+| Lazy release consistency | 0 | 1 | 0 | 0.13 | heisenbug | judge | heisenbug | — |
+| Processor consistency | 0 | 0 | 1 | 0.09 | womm | pin | leak | — |
+| RISC-V RVWMO | 0 | 0 | 1 | 0.09 | npe | judge | npe | — |
+| PRAM consistency | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
+| LLVM memory model ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Vulkan memory model ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| AMDGPU memory model ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| SPARC-V9 memory model ⚠ no evidence | 2 | 0 | 0 | 0.00 | race | judge | race | — |
+| Linux kernel memory model ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| PTX memory model ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| DRF-0 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Weak ordering ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Slow memory ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| RCpc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## memory-consistency-model
+_Name a memory consistency model_
+
+Works on my machine:
+- [ ] Causal memory
+- [ ] Processor consistency
+- [ ] PRAM consistency
+- [ ] Slow memory
+- [ ] PRAM
+- [ ] other: 
+
+Bit Flip:
+- [ ] AMDGPU memory model
+- [ ] SPARC-V9 memory model
+- [ ] LLVM memory model
+- [ ] Entry consistency
+- [ ] Scope consistency
+- [ ] Lazy release consistency
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 43 |
+| harvest | done | 11 |
+| filter | done | 37 |
+| compare | done | 0 |
+| escalate | done | 44 |
+| merge | done | 9 |
+| obvious | done | 19 |
+| recall | failed | 148 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 17/20 also have an acceptable tier. Not members: SPARC-V9 memory model (The SPARC V9 spec's name for the umbrella over TSO, PSO and RMO, which are already separate entries. It names the family, not one model of its own, so it would double-score.).
+
+## Pipeline report
+
+Generated 2026-11-29 03:07 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/memory-consistency-model.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Entry consistency; Causal memory, Processor consistency, PRAM consistency): the owner vets them
+- scripts/bank/obvious-draft/memory-consistency-model.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 10, pass B kept 25 of 78 harvested lines |
+| obvious coverage | PASS | 11/11 obvious answers accepted |
+| head recall | PASS | 58/58 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/memory-consistency-model-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 23/61 answers have a verified link (38%); prompt link yes |
+| precision | PASS | 19/20 sampled answers are members (95%), 17/20 with acceptable tier |
+| answer count | PASS | 61 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 2 | 2 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 10 | 10 |
+| Memory leak | 5 | 5 |
+| Race condition | 16 | 16 |
+| Heisenbug | 24 | 24 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 0.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## memory-consistency-model
+_Name a memory consistency model_
+
+Works on my machine:
+- [ ] Causal memory
+- [ ] Processor consistency
+- [ ] PRAM consistency
+- [ ] Slow memory
+- [ ] PRAM
+- [ ] other: 
+
+Bit Flip:
+- [ ] AMDGPU memory model
+- [ ] SPARC-V9 memory model
+- [ ] LLVM memory model
+- [ ] Entry consistency
+- [ ] Scope consistency
+- [ ] Lazy release consistency
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 43 |
+| harvest | done | 11 |
+| filter | done | 37 |
+| compare | done | 0 |
+| escalate | done | 44 |
+| merge | done | 9 |
+| obvious | done | 19 |
+| recall | done | 9 |
+| dupes | done | 0 |
+| links | done | 23 |
+| precision | done | 35 |
+| report | running |  |

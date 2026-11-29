@@ -1,0 +1,39 @@
+{
+  "socket-address-family": [
+    {"name": "AF_UNIX", "aliases": ["Unix domain", "Unix domain socket"], "judge": "off-by-one", "evidence": "unix (net dir names); unix domain (kernel phrase, 15 hits)", "why": "the Unix domain family; the most common local family"},
+    {"name": "AF_INET", "aliases": ["IPv4"], "judge": "off-by-one", "evidence": "ipv4 (net dir names); af_inet family (kernel phrase, 3 hits)", "why": "the IPv4 socket family"},
+    {"name": "AF_INET6", "aliases": ["IPv6"], "judge": "off-by-one", "evidence": "ipv6 (net dir names; uapi file names)", "why": "the IPv6 socket family"},
+    {"name": "AF_PACKET", "aliases": ["packet family"], "judge": "off-by-one", "evidence": "packet (net dir names; uapi if_packet); packet family (kernel phrase, 2 hits)", "why": "Linux raw link-layer frames"},
+    {"name": "AF_NETLINK", "aliases": ["netlink", "netlink family"], "judge": "off-by-one", "evidence": "netlink (net dir names; uapi file names); netlink family (kernel phrase, 25 hits)", "why": "kernel-to-user netlink sockets"},
+    {"name": "AF_BLUETOOTH", "aliases": ["bluetooth"], "judge": "npe", "evidence": "bluetooth (net dir names)", "why": "Bluetooth sockets"},
+    {"name": "AF_CAN", "aliases": [], "judge": "npe", "evidence": "can (net dir names; uapi file names)", "why": "automotive CAN bus family"},
+    {"name": "AF_VSOCK", "aliases": ["vm_sockets"], "judge": "npe", "evidence": "vm_sockets (uapi file names)", "why": "host-to-guest virtio sockets"},
+    {"name": "AF_KEY", "aliases": ["pfkeyv2"], "judge": "npe", "evidence": "key (net dir names); pfkeyv2 (uapi file names)", "why": "IPsec key management sockets"},
+    {"name": "AF_X25", "aliases": ["x25"], "judge": "leak", "evidence": "x25 (net dir names; uapi file names)", "why": "X.25 packet networking family"},
+    {"name": "AF_APPLETALK", "aliases": ["atalk"], "judge": "leak", "evidence": "atalk (uapi file names)", "why": "AppleTalk family"},
+    {"name": "AF_AX25", "aliases": ["ax25"], "judge": "race", "evidence": "ax25 (uapi file names)", "why": "amateur radio AX.25 family"},
+    {"name": "AF_TIPC", "aliases": ["tipc"], "judge": "race", "evidence": "tipc (net dir names; uapi file names)", "why": "cluster inter-process communication"},
+    {"name": "AF_RDS", "aliases": ["rds", "Reliable Datagram Sockets"], "judge": "race", "evidence": "rds (net dir names; uapi file names); Reliable Datagram Sockets (Wikipedia Category:Network socket)", "why": "Oracle reliable datagram sockets"},
+    {"name": "AF_SMC", "aliases": ["smc"], "judge": "race", "evidence": "smc (net dir names; uapi file names)", "why": "shared memory communications family"},
+    {"name": "AF_ALG", "aliases": [], "judge": "race", "evidence": "af_alg (crypto file names)", "why": "kernel crypto API socket family"},
+    {"name": "AF_XDP", "aliases": ["xdp"], "judge": "race", "evidence": "xdp (net dir names; uapi file names)", "why": "zero-copy packet path family"},
+    {"name": "AF_IEEE802154", "aliases": ["ieee802154"], "judge": "race", "evidence": "ieee802154 (net dir names)", "why": "low-power radio family"},
+    {"name": "AF_NFC", "aliases": ["nfc"], "judge": "race", "evidence": "nfc (net dir names; uapi file names)", "why": "near-field communication family"},
+    {"name": "AF_RXRPC", "aliases": ["rxrpc"], "judge": "heisenbug", "evidence": "rxrpc (net dir names; uapi file names)", "why": "AFS-style RxRPC family"},
+    {"name": "AF_PHONET", "aliases": ["phonet"], "judge": "heisenbug", "evidence": "phonet (net dir names; uapi file names)", "why": "Nokia phone-modem Phonet family"},
+    {"name": "AF_MCTP", "aliases": ["mctp"], "judge": "heisenbug", "evidence": "mctp (net dir names; uapi file names)", "why": "management component transport family"},
+    {"name": "AF_QIPCRTR", "aliases": ["qrtr"], "judge": "heisenbug", "evidence": "qrtr (net dir names; uapi file names)", "why": "Qualcomm IPC router family"},
+    {"name": "AF_KCM", "aliases": ["kcm"], "judge": "heisenbug", "evidence": "kcm (net dir names; uapi file names)", "why": "kernel connection multiplexor family"},
+    {"name": "AF_IUCV", "aliases": ["iucv"], "judge": "heisenbug", "evidence": "iucv (net dir names)", "why": "z/VM inter-user communication vehicle family"}
+  ],
+  "womm_candidates": [
+    {"name": "AF_NETLINK", "aliases": ["netlink", "netlink family"], "judge": "off-by-one", "evidence": "netlink (net dir names; uapi file names); netlink family (kernel phrase, 25 hits)", "why": "the family players reach for to look clever, though everyone meets it"},
+    {"name": "AF_PACKET", "aliases": ["packet family"], "judge": "off-by-one", "evidence": "packet (net dir names; uapi if_packet); packet family (kernel phrase, 2 hits)", "why": "raw frames feel like insider knowledge"},
+    {"name": "AF_ALG", "aliases": [], "judge": "race", "evidence": "af_alg (crypto file names)", "why": "a kernel crypto socket that sounds like a deep cut"}
+  ],
+  "bitflip_candidates": [
+    {"name": "AF_IUCV", "aliases": ["iucv"], "judge": "heisenbug", "evidence": "iucv (net dir names)", "why": "a z/VM mainframe family few people have heard of"},
+    {"name": "AF_QIPCRTR", "aliases": ["qrtr"], "judge": "heisenbug", "evidence": "qrtr (net dir names; uapi file names)", "why": "a phone-SoC message router hiding behind a socket family"},
+    {"name": "AF_RXRPC", "aliases": ["rxrpc"], "judge": "heisenbug", "evidence": "rxrpc (net dir names; uapi file names)", "why": "the AFS-era RPC family, rarely named outside kernel code"}
+  ]
+}

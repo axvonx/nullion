@@ -1,0 +1,60 @@
+## source: kernel (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
+     8  phy_link_topology
+     8  cpu topology
+     7  tree topology
+     7  media pipeline topology
+     7  pipeline topology
+     6  bus topology
+     5  network topology
+     5  numa topology
+     5  media topology
+     4  scheduler topology
+     3  device topology
+     3  MEDIA_IOC_G_TOPOLOGY
+     3  properties topology
+     3  processor properties topology
+     3  internal topology
+     3  pcie topology
+     3  hardware topology
+     3  cache topology
+     2  workqueue_init_topology
+     2  full topology
+     2  tipc network topology
+     2  cluster topology
+     2  different interconnect
+     2  media_v2_topology
+     2  KVM_CAP_S390_CPU_TOPOLOGY
+     2  bridge topology
+     2  memory topology
+     2  platform memory topology
+     2  system topology
+     2  default topology
+     2  ring topology
+     2  set_sched_topology
+     2  node topology
+     2  io topology
+     2  scx_idle_update_selcpu_topology
+     2  example topology
+     2  mhi topology
+     2  star topology
+     2  fabric interconnect
+     2  media controller topology
+     2  controller topology
+     2  port topology
+     2  system interconnect
+     2  device internal topology
+     2  arch_topology
+     2  pci bus topology
+     2  processor topology
+     2  o topology
+     2  since topology
+## source: src/linux (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
+## source: src/llvm (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
+## source: src/freebsd (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
+     3  pp topology
+## source: src/xnu (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
+## source: src/illumos-gate (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
+## source: src/postgres (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
+## source: src/redis (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
+     4  cluster topology
+     2  current topology

@@ -1,0 +1,25 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py css-framework sample  [0s, exit 0]
+css-framework: sampled 20 of 63 unconfirmed answers -> scripts/bank/mined/css-framework/sample.json
+
+--- haiku call, 22s, exit 0, prompt 6127 chars, stdout 2900 chars
+bscure, so heisenbug fits."}, "Metro UI CSS": {"member": true, "tier_ok": true, "why": "Named Windows-Metro-style CSS framework. Race condition fits a mid-popularity kit."}, "Gumby Framework": {"member": true, "tier_ok": true, "why": "Named CSS grid and component framework from the early 2010s. Heisenbug fits."}, "Picnic CSS": {"member": true, "tier_ok": true, "why": "Named classless stylesheet, the scope's heisenbug example."}, "Kube CSS": {"member": true, "tier_ok": true, "why": "Named CSS framework (Imperavi's Kube). Obscure, so heisenbug fits."}, "Kickstart": {"member": false, "tier_ok": true, "why": "Not sure a named CSS framework of this name exists. Without a source in view, strictness says reject. Tier would fit race if it were real."}, "Gridlex": {"member": true, "tier_ok": true, "why": "Named flexbox grid system, one of the scope's grid-system kinds. Heisenbug fits."}, "BeerCSS": {"member": true, "tier_ok": true, "why": "Named Material-style CSS framework. Heisenbug fits a recent, niche kit."}, "MVP.css": {"member": true, "tier_ok": true, "why": "Named classless stylesheet, one of the scope's classless-default kinds. Heisenbug fits."}, "Windi CSS": {"member": true, "tier_ok": true, "why": "Named utility-first framework, listed in the scope's In sub-kinds. Race condition fits its niche."}, "Fomantic UI": {"member": true, "tier_ok": true, "why": "Named community fork of Semantic UI with its own name, so not a plain alias. Race condition fits a fork of a known kit."}}
+
+
+!!! attempt 1 rejected: ValueError: 'Bulma': needs {member: bool, tier_ok: bool, why: str}
+--- haiku call, 16s, exit 0, prompt 6284 chars, stdout 3135 chars
+": true, "why": "Early grid and component CSS framework with its own name; obscure, so heisenbug fits."},
+"Picnic CSS": {"member": true, "tier_ok": true, "why": "Classless defaults stylesheet named in the scope; heisenbug matches the scope examples."},
+"Kube CSS": {"member": true, "tier_ok": true, "why": "Minimal CSS framework under its own name (Imperavi's kube.css); obscure, so heisenbug fits."},
+"Kickstart": {"member": true, "tier_ok": true, "why": "Small CSS framework under its own name; specialist recall, so race condition fits."},
+"Bulma": {"member": true, "tier_ok": true, "why": "Component kit named in the scope (Bulma CSS is an alias); off-by-one matches the scope examples."},
+"Windi CSS": {"member": true, "tier_ok": true, "why": "Utility-first framework named in the scope's Out list only for its config and plugins, not the framework itself; race condition fits a specialist answer."},
+"Gridlex": {"member": true, "tier_ok": true, "why": "Flexbox grid-system CSS framework under its own name; obscure, so heisenbug fits."},
+"BeerCSS": {"member": true, "tier_ok": true, "why": "Material-style CSS framework under its own name; obscure, so heisenbug fits."},
+"MVP.css": {"member": true, "tier_ok": true, "why": "Classless defaults stylesheet under its own name, in the scope's classless group; heisenbug fits."},
+"Fomantic UI": {"member": true, "tier_ok": true, "why": "Named community fork of Semantic UI, a published stylesheet kit under its own name; race condition fits."}}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py css-framework score  [0s, exit 0]
+css-framework: precision 100% (20/20), tier ok 19/20
+

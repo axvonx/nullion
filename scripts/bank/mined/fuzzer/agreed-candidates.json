@@ -1,0 +1,128 @@
+{
+ "fuzzer": [
+  {
+   "name": "AFL",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AFL++",
+   "aliases": [
+    "aflplusplus"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "libFuzzer",
+   "aliases": [
+    "llvm fuzzer"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "honggfuzz",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AFLFast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AFLSmart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Centipede",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Eclipser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EcoFuzz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FAFuzz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FairFuzz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gramatron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grimoire",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HasteFuzz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LearnPerfFuzz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LibAFL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Manul",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MOpt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nautilus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NEUZZ",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PAStis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TortoiseFuzz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Weizz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WingFuzz",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

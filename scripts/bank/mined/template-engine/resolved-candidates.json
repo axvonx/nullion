@@ -1,0 +1,40 @@
+{
+ "template-engine": [
+  {
+   "name": "FreeMarker",
+   "aliases": [],
+   "judge": "leak",
+   "why": "JVM full-featured server template engine known to Java web developers"
+  },
+  {
+   "name": "T4",
+   "aliases": [
+    "Text Template Transformation Toolkit"
+   ],
+   "judge": "race",
+   "why": "Microsoft's .NET code-generation template engine, known in .NET circles"
+  },
+  {
+   "name": "Hogan",
+   "aliases": [
+    "Hogan.js"
+   ],
+   "judge": "heisenbug",
+   "why": "Twitter's Mustache compiler, a logic-less engine"
+  },
+  {
+   "name": "hmpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "small Mustache-like JavaScript template engine; unsure how notable it is"
+  },
+  {
+   "name": "marko",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "eBay's streaming HTML template language, but it also ships as a UI framework, which the Out rule on frontend component syntaxes may exclude"
+  }
+ ]
+}

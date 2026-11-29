@@ -1,0 +1,895 @@
+{
+ "id": "computing-benchmark",
+ "prompt": "Name a computing benchmark",
+ "accepts": "a named benchmark program or suite used to measure computer performance.",
+ "answers": [
+  {
+   "name": "SPEC CPU",
+   "aliases": [
+    "SPECint",
+    "SPECfp",
+    "SPEC CPU2017",
+    "SPEC CPU2006"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Geekbench",
+   "aliases": [
+    "Geekbench 6"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "TPC-C",
+   "aliases": [
+    "TPC-C benchmark"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "PassMark",
+   "aliases": [
+    "PassMark PerformanceTest",
+    "PerformanceTest"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "CrystalDiskMark",
+   "aliases": [
+    "CDM"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Dhrystone",
+   "aliases": [
+    "Dhrystone benchmark",
+    "Dhrystone MIPS"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Whetstone",
+   "aliases": [
+    "Whetstone benchmark",
+    "Curnow Whetstone"
+   ],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Livermore loops",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "LINPACK",
+   "aliases": [
+    "LINPACK benchmarks",
+    "linpack benchmark"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "STREAM",
+   "aliases": [
+    "STREAM benchmark",
+    "McCalpin STREAM"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "GLUE",
+   "aliases": [
+    "GLUE benchmark",
+    "General Language Understanding Evaluation"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "MMLU",
+   "aliases": [
+    "Massive Multitask Language Understanding",
+    "MMLU benchmark"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "iperf",
+   "aliases": [
+    "iperf3"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "PCMark",
+   "aliases": [
+    "PCMark 10",
+    "UL PCMark"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "MLPerf",
+   "aliases": [
+    "MLPerf Inference",
+    "MLPerf Training"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cinebench",
+   "aliases": [
+    "Cinebench R23"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "TPC-H",
+   "aliases": [
+    "tpc-h benchmark"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "pgbench",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Speedometer",
+   "aliases": [
+    "Speedometer 3",
+    "speedometer benchmark",
+    "WebKit Speedometer"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "HPL",
+   "aliases": [
+    "High Performance Linpack",
+    "HPL benchmark"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Graph500",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "TPC-W",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "SuperGLUE",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "MMMU",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "GPQA",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "TruthfulQA",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "IFEval",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Prime95",
+   "aliases": [
+    "Mersenne Prime95"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Phoronix Test Suite",
+   "aliases": [
+    "phoronix",
+    "PTS"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "lmbench",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "IOzone",
+   "aliases": [
+    "iozone benchmark"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bonnie++",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "fio",
+   "aliases": [
+    "Flexible I/O Tester",
+    "fio benchmark"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "AnTuTu",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Super PI",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "HPC Challenge Benchmark",
+   "aliases": [
+    "HPC Challenge"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "HPCG",
+   "aliases": [
+    "HPCG benchmark"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Iometer",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "PARSEC",
+   "aliases": [
+    "Princeton Application Repository for Shared-Memory Computers"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "xbench",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "UnixBench",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "LegalBench",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "CodeXGLUE",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bonnie",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "HammerDB",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "TPC-DS",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "YCSB",
+   "aliases": [
+    "Yahoo Cloud Serving Benchmark",
+    "ycsb benchmark"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "ttcp",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "MBPP",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "HellaSwag",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "MMLU-Pro",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "HumanEval",
+   "aliases": [
+    "HumanEval benchmark"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "BIG-bench",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Humanity's Last Exam",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Sysbench",
+   "aliases": [
+    "sysbench benchmark"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "netperf",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "wrk",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "NAS Parallel Benchmarks",
+   "aliases": [
+    "NPB",
+    "NAS benchmarks",
+    "NASA Parallel Benchmarks"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Unigine Heaven",
+   "aliases": [
+    "Heaven Benchmark"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "EEMBC",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SPECpower",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SPECvirt",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "NBench",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "DiskSpd",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Novabench",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Y-cruncher",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "VMmark",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "POPLmark challenge",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Tsung",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Web Polygraph",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PostMark",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "filebench",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "dbench",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "ebizzy",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "fs_mark",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "tiobench",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "hackbench",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "libmicro",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "stressapptest",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Vdbench",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "IOR",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "mdtest",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "GFXBench",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "clpeak",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "vkmark",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "kdiskmark",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SMHasher",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "NoSQLBench",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "uperf",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "AGIEval",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "3DMark",
+   "aliases": [
+    "3DMark Time Spy"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Server Efficiency Rating Tool",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "WorldBench",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "PerfKitBenchmarker",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "IMB",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "tinyBenchmarks",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SCROLLS",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "EQ-Bench",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "BABILong",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SciMark",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "MemTest86",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Unigine Valley",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SPECviewperf",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "glmark2",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Octane",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "JetStream",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "TPC-E",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "nuttcp",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "siege",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "httperf",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "vegeta",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SPECweb",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SPECjbb",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Belebele",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "QASMBench",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "redis-benchmark",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "perftest",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "CoreMark",
+   "aliases": [
+    "coremark benchmark",
+    "EEMBC CoreMark"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "BIG-Bench Hard",
+   "aliases": [
+    "BBH"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "stress-ng",
+   "aliases": [
+    "stress-ng benchmark"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Unigine Superposition",
+   "aliases": [
+    "Superposition Benchmark"
+   ],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Byte Sieve",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Fhourstones",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Creative Computing Benchmark",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Commercial Processing Workload",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Transaction Processing over XML",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "HD Tach",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Khornerstone",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "interbench",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "GpuTest",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CRUXEval",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "LongBench",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "InfiniteBench",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "RULER",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "C-Eval",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Windows System Assessment Tool",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Rugg/Feldman benchmarks",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Webbench",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "FFSB",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "blogbench",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "llcbench",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "RAMspeed",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "pmbw",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Himeno benchmark",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "C-Ray",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "GPMark",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "lzbench",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "CMMLU",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "JSONSchemaBench",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Putnam-AXIOM",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "LingOly",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Metabench",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "tinymembench",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Unigine Tropics",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Unigine Sanctuary",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "vkpeak",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "MMLU-Redux",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DAWNBench",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "HINT",
+   "aliases": [
+    "Hierarchical INTegration"
+   ],
+   "tier": "Bit Flip"
+  }
+ ]
+}

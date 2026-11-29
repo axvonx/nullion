@@ -1,0 +1,102 @@
+{
+ "mobx-keystone": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real MobX-based state tree library. Specialist, so Race condition is plausible."
+ },
+ "Pullstate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real small React store library. Niche, so Heisenbug fits."
+ },
+ "Valtio": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Proxy-based store, a listed sub-kind. Null pointer exception matches the scope example."
+ },
+ "Legend-State": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Observable store, a listed sub-kind. Memory leak matches the scope example."
+ },
+ "Ampersand.js": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Ampersand.js is a whole MVC toolkit. Its state package is ampersand-state, and the project name alone doesn't name the state library. Unsure, so not a member."
+ },
+ "Nanostores": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed atomic store sub-kind. Memory leak matches the scope example."
+ },
+ "Easy Peasy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed minimal hook store. Memory leak matches the scope example."
+ },
+ "Storeon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real tiny event-based store for React and Preact. Niche, so Race condition is plausible."
+ },
+ "NgRx": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed Angular framework-bound store. Null pointer exception matches the scope example."
+ },
+ "Zustand": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed minimal hook store. Off-by-one matches the scope example."
+ },
+ "Stencil Store": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real @stencil/store state library for Stencil components. Niche, so Heisenbug fits."
+ },
+ "TanStack Query": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed server-state cache sub-kind. Null pointer exception matches the scope example."
+ },
+ "MobX State Tree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed observable and proxy store. Memory leak matches the scope example."
+ },
+ "Knockout.js": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed observables library. Heisenbug matches the scope example."
+ },
+ "Apollo Client": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed server-state cache sub-kind. Null pointer exception matches the scope example."
+ },
+ "Unstated Next": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real React hook-based state library. Race condition is plausible for a specialist library."
+ },
+ "Pinia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed Vue framework-bound store. Off-by-one matches the scope example."
+ },
+ "@cycle/state": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed Cycle.js state model package. Heisenbug matches the scope example."
+ },
+ "Baobab": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real immutable-tree state library. Niche, so Heisenbug is plausible."
+ },
+ "Overmind": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real state management library for React, Vue and Hyperapp. Race condition is plausible for a specialist library."
+ }
+}

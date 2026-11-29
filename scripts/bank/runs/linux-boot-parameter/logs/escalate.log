@@ -1,0 +1,18 @@
+--- gemini via claude:claude-haiku-5-5 call, 61s, exit 0, prompt 4209 chars, stdout 1374 chars
+[20:49:06] Both files are written, but I couldn't validate them: Bash is disabled in this session, so the `python3 -I` JSON check didn't run.
+
+**Counts:** 76 kept, 0 low-confidence, 1 dropped.
+
+- **Dropped:** `kpti`. It is the historical name of `pti`, so it became an alias of `pti` instead of a second entry. The rule is that a rename is an alias, not a new answer.
+- **Kept with `confidence: low`:** none. I found no name I was genuinely unsure was a member, since every one is a documented boot keyword.
+- **Evidence check:** every disputed name appears in the `kernel-parameters.txt` registry lines of `batch-00.txt`, except `rcu_nocbs`. That one is a real, documented parameter missing from the registry, so I kept it with the "memory (no source)" note in its `why`.
+
+**Tier calls:** I took the scope's familiarity examples as the guide. Where the two passes disagreed, I went with the lower familiarity, since most of these are deep kernel switches. Most land at `heisenbug`. The `npe` entries are `nomodeset`, `panic`, `initrd`, `printk.time` and `rcu_nocbs`. The `race` entries are `nmi_watchdog` and `numa_balancing`.
+
+**Aliases file:** `{}`. The bank has no tiered answers yet, so there is nothing to attach aliases to.
+
+Files:
+- `scripts/bank/mined/linux-boot-parameter/resolved-candidates.json`
+- `scripts/bank/mined/linux-boot-parameter/resolved-aliases.json`
+
+

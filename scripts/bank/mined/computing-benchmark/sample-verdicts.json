@@ -1,0 +1,102 @@
+{
+ "HumanEval": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named ML code-generation benchmark listed in scope; race tier fits specialists."
+ },
+ "Unigine Tropics": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Unigine graphics benchmark demo; obscure enough for heisenbug."
+ },
+ "GpuTest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named GPU stress and benchmark tool (Geeks3D); heisenbug fits its niche."
+ },
+ "TPC-DS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named TPC database benchmark in scope; leak tier fits DB specialists."
+ },
+ "C-Eval": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named Chinese LLM benchmark in scope, but it is known to ML researchers, so heisenbug is too deep; race fits better."
+ },
+ "SPECweb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named SPEC web-server benchmark in scope; race fits specialists."
+ },
+ "Unigine Sanctuary": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Unigine graphics benchmark demo; heisenbug fits its obscurity."
+ },
+ "llcbench": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Low-Level Characterization Benchmarks suite (UTK); deep-internals tier fits."
+ },
+ "BIG-bench": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named ML task benchmark in scope; race fits specialists."
+ },
+ "iperf": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named network throughput benchmark tool in scope; npe fits widespread use."
+ },
+ "POPLmark challenge": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named benchmark challenge for proof-assistant metatheory; race fits PL specialists."
+ },
+ "HammerDB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named database benchmark in scope; leak fits systems and DB people."
+ },
+ "Cinebench": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Maxon rendering/CPU benchmark in scope; npe fits many users."
+ },
+ "HD Tach": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named legacy storage benchmark utility; obscure enough for heisenbug."
+ },
+ "Geekbench": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Primate Labs CPU benchmark listed in scope; off-by-one fits."
+ },
+ "FFSB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Flexible Filesystem Benchmark; niche, so heisenbug fits."
+ },
+ "TPC-C": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named TPC OLTP benchmark listed in scope; off-by-one fits."
+ },
+ "NAS Parallel Benchmarks": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named NASA HPC benchmark suite listed in scope; race fits specialists."
+ },
+ "Rugg/Feldman benchmarks": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Could not verify a named benchmark suite by this name in a source; strict rule applies."
+ },
+ "ttcp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named TCP throughput benchmark tool; leak tier fits systems people."
+ }
+}

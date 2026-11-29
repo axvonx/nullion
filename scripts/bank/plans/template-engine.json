@@ -1,0 +1,69 @@
+{
+ "wiki": [
+  "Category:Template engines"
+ ],
+ "heads": [
+  "template engine",
+  "templating engine",
+  "template language",
+  "templating language"
+ ],
+ "trees": [
+  "src/rust",
+  "src/cpython",
+  "src/openjdk",
+  "src/llvm",
+  "src/postgres",
+  "kernel"
+ ],
+ "extract": [
+  {
+   "tree": "src/awesome-javascript",
+   "file": "README.md",
+   "regex": "^\\s*[-*] \\[([^\\]]+)\\]\\("
+  }
+ ],
+ "covers": {
+  "logic-less engines": [
+   "Category:Template engines",
+   "src/awesome-javascript",
+   "src/cpython"
+  ],
+  "full-featured server engines": [
+   "Category:Template engines",
+   "src/openjdk",
+   "src/rust"
+  ],
+  "embedded-code engines": [
+   "Category:Template engines",
+   "src/awesome-javascript",
+   "src/cpython"
+  ],
+  "indentation-based markup engines": [
+   "Category:Template engines",
+   "src/awesome-javascript"
+  ],
+  "static-site and content engines": [
+   "Category:Template engines",
+   "src/awesome-javascript",
+   "src/rust"
+  ],
+  "JVM and enterprise engines": [
+   "Category:Template engines",
+   "src/openjdk"
+  ],
+  "compiled-language engines": [
+   "Category:Template engines",
+   "src/rust",
+   "src/llvm"
+  ],
+  "classic Perl and older engines": [
+   "Category:Template engines",
+   "src/cpython",
+   "kernel"
+  ]
+ },
+ "context": [
+  "template"
+ ]
+}

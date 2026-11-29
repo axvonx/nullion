@@ -1,0 +1,214 @@
+[
+ {
+  "name": "unit testing",
+  "aliases": [
+   "unit test",
+   "unit tests"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "integration testing",
+  "aliases": [
+   "integration test",
+   "integration tests"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "regression testing",
+  "aliases": [
+   "regression test",
+   "regression tests"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "smoke testing",
+  "aliases": [
+   "smoke test",
+   "smoke tests"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "black-box testing",
+  "aliases": [
+   "blackbox testing",
+   "black box testing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "test-driven development",
+  "aliases": [
+   "TDD",
+   "test driven development",
+   "test-first development"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "fuzzing",
+  "aliases": [
+   "fuzz testing",
+   "fuzzer testing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "penetration testing",
+  "aliases": [
+   "pentest",
+   "pen testing",
+   "pen test"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "end-to-end testing",
+  "aliases": [
+   "E2E testing",
+   "E2E",
+   "end to end testing"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "security testing",
+  "aliases": [
+   "security test",
+   "security assessment"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "white-box testing",
+  "aliases": [
+   "white box testing",
+   "glass box testing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mutation testing",
+  "aliases": [
+   "mutation analysis",
+   "mutation test"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "stress testing",
+  "aliases": [
+   "stress test",
+   "stress tests"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "exploratory testing",
+  "aliases": [
+   "exploratory test",
+   "session-based testing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "property-based testing",
+  "aliases": [
+   "property testing",
+   "PBT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "chaos engineering",
+  "aliases": [
+   "chaos testing",
+   "chaos experiments"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "fault injection",
+  "aliases": [
+   "fault injection testing",
+   "error injection"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "statement coverage",
+  "aliases": [
+   "line coverage",
+   "statement testing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "branch coverage",
+  "aliases": [
+   "decision coverage",
+   "branch testing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "beta testing",
+  "aliases": [
+   "beta test",
+   "beta tests"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "accessibility testing",
+  "aliases": [
+   "a11y testing",
+   "a11y"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "snapshot testing",
+  "aliases": [
+   "golden master testing",
+   "golden testing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "behaviour-driven development",
+  "aliases": [
+   "BDD",
+   "behavior-driven development",
+   "behaviour driven development"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "error guessing",
+  "aliases": [
+   "fault guessing",
+   "defect guessing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pairwise testing",
+  "aliases": [
+   "all-pairs testing",
+   "all pairs testing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "soak testing",
+  "aliases": [
+   "endurance testing",
+   "soak test"
+  ],
+  "tier": "npe"
+ }
+]

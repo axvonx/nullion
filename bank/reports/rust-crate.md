@@ -1,0 +1,1032 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: Rust.
+
+## rust-crate
+
+873 candidates; 770 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| time ⚠ counts said off-by-one | 3 | 15 | 249 | 0.88 | leak | judge (override) | leak | — |
+| fixed ⚠ counts said npe | 1 | 10 | 73 | 0.79 | heisenbug | judge (override) | heisenbug | — |
+| versions ⚠ counts said npe | 30 | 3 | 62 | 0.77 | race | judge (override) | race | — |
+| validator ⚠ counts said npe | 0 | 6 | 139 | 0.72 | race | judge (override) | race | — |
+| image | 0 | 40 | 33 | 0.69 | npe | counts | npe | — |
+| combine ⚠ counts said npe | 0 | 3 | 124 | 0.62 | race | judge (override) | race | — |
+| term ⚠ counts said npe | 1 | 3 | 47 | 0.58 | race | judge (override) | race | — |
+| futures | 2 | 2 | 48 | 0.56 | npe | counts | npe | — |
+| which | 10 | 0 | 319 | 0.54 | leak | counts | leak | — |
+| tracing | 2 | 2 | 33 | 0.53 | leak | counts | npe | — |
+| http | 70 | 0 | 53 | 0.52 | leak | counts | leak | — |
+| derivative | 0 | 2 | 61 | 0.52 | leak | counts | race | — |
+| log ⚠ counts said leak | 2 | 1 | 23 | 0.44 | off-by-one | judge (override) | off-by-one | — |
+| metrics | 0 | 1 | 38 | 0.41 | leak | counts | race | — |
+| bytes | 0 | 1 | 23 | 0.37 | leak | counts | leak | — |
+| wild | 0 | 3 | 4 | 0.36 | heisenbug | judge | heisenbug | — |
+| similar | 2 | 0 | 37 | 0.36 | leak | counts | race | — |
+| wide | 0 | 0 | 72 | 0.35 | leak | counts | race | — |
+| url ⚠ counts said race | 26 | 0 | 3 | 0.30 | npe | judge (override) | npe | — |
+| educe | 0 | 1 | 8 | 0.29 | heisenbug | judge | heisenbug | — |
+| tower | 0 | 3 | 1 | 0.29 | race | judge | race | — |
+| untrusted | 0 | 1 | 7 | 0.28 | heisenbug | judge | heisenbug | — |
+| colored | 0 | 1 | 6 | 0.27 | race | judge | race | — |
+| signature | 0 | 0 | 27 | 0.27 | race | counts | race | — |
+| cached | 0 | 0 | 20 | 0.25 | race | counts | race | — |
+| cipher | 0 | 2 | 1 | 0.24 | race | judge | race | — |
+| lock_api | 0 | 2 | 1 | 0.24 | race | judge | race | — |
+| test-case | 0 | 0 | 17 | 0.23 | race | counts | race | — |
+| want | 0 | 1 | 3 | 0.23 | race | judge | race | — |
+| paste | 0 | 0 | 15 | 0.22 | race | counts | race | — |
+| subtle | 0 | 0 | 14 | 0.22 | heisenbug | counts | race | — |
+| directories | 2 | 0 | 5 | 0.21 | race | judge | race | — |
+| hyper | 0 | 1 | 2 | 0.20 | leak | judge | leak | — |
+| bindgen ⚠ counts said heisenbug | 36 | 0 | 0 | 0.20 | npe | judge (override) | npe | — |
+| ring | 0 | 0 | 9 | 0.19 | race | judge | race | — |
+| openssl | 4 | 0 | 2 | 0.18 | leak | judge | leak | — |
+| clap | 0 | 1 | 1 | 0.17 | off-by-one | judge | off-by-one | — |
+| void | 0 | 1 | 1 | 0.17 | leak | judge | leak | — |
+| wast | 0 | 0 | 6 | 0.16 | race | judge | race | — |
+| regex | 0 | 0 | 6 | 0.16 | off-by-one | judge | off-by-one | — |
+| lexical | 0 | 0 | 6 | 0.16 | race | judge | race | — |
+| valuable | 0 | 0 | 6 | 0.16 | race | judge | race | — |
+| caps | 0 | 0 | 5 | 0.15 | heisenbug | judge | heisenbug | — |
+| numpy | 0 | 0 | 5 | 0.15 | race | judge | race | — |
+| criterion | 0 | 0 | 4 | 0.13 | npe | judge | npe | — |
+| pest | 0 | 0 | 4 | 0.13 | race | judge | race | — |
+| curl | 2 | 0 | 1 | 0.12 | leak | judge | leak | — |
+| heapless | 0 | 1 | 0 | 0.12 | race | judge | race | — |
+| nom | 0 | 1 | 0 | 0.12 | womm | pin | race | — |
+| nalgebra | 0 | 1 | 0 | 0.12 | npe | judge | npe | — |
+| tar | 6 | 0 | 0 | 0.11 | leak | judge | leak | — |
+| levenshtein | 0 | 0 | 3 | 0.11 | heisenbug | judge | heisenbug | — |
+| warp | 0 | 0 | 3 | 0.11 | leak | judge | leak | — |
+| yaml | 0 | 0 | 3 | 0.11 | race | judge | race | — |
+| aes | 0 | 0 | 3 | 0.11 | race | judge | race | — |
+| chacha20 | 0 | 0 | 3 | 0.11 | race | judge | race | — |
+| elliptic-curve | 0 | 0 | 3 | 0.11 | race | judge | race | — |
+| udev | 4 | 0 | 0 | 0.09 | race | judge | race | — |
+| axum | 0 | 0 | 2 | 0.09 | npe | judge | npe | — |
+| rayon | 0 | 0 | 2 | 0.09 | npe | judge | npe | — |
+| quote | 0 | 0 | 2 | 0.09 | npe | judge | npe | — |
+| selectors | 0 | 0 | 2 | 0.09 | race | judge | race | — |
+| toml | 0 | 0 | 2 | 0.09 | leak | judge | leak | — |
+| egg | 0 | 0 | 2 | 0.09 | heisenbug | judge | heisenbug | — |
+| replace-with | 0 | 0 | 2 | 0.09 | heisenbug | judge | heisenbug | — |
+| redis | 0 | 0 | 2 | 0.09 | npe | judge | npe | — |
+| loom | 0 | 0 | 2 | 0.09 | race | judge | race | — |
+| nix | 2 | 0 | 0 | 0.06 | leak | judge | leak | — |
+| xdg | 2 | 0 | 0 | 0.06 | race | judge | race | — |
+| wasm-smith | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| aho-corasick | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| aya | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| blake3 | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| capstone | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| csv | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| ed25519 | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| edit-distance | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| hashbrown | 0 | 0 | 1 | 0.06 | npe | judge | npe | — |
+| libc | 0 | 0 | 1 | 0.06 | off-by-one | judge | off-by-one | — |
+| tokio | 0 | 0 | 1 | 0.06 | off-by-one | judge | off-by-one | — |
+| petgraph | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| rustls | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| sha1 | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| sha2 | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| rocksdb | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| thread-local | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| volatile | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| zeroize | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| zip | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| zopfli | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| ratatui | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| scroll | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| semver | 0 | 0 | 1 | 0.06 | leak | judge | leak | — |
+| spin | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| stats_alloc | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| typeid | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| xml | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| curve25519-dalek | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| glow | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| hmac | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| icu | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| rsa | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| thread-priority | 0 | 0 | 1 | 0.06 | heisenbug | judge | heisenbug | — |
+| polling | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| prometheus | 0 | 0 | 1 | 0.06 | race | judge | race | — |
+| libbpf-rs | 1 | 0 | 0 | 0.04 | race | judge | race | — |
+| num | 1 | 0 | 0 | 0.04 | race | judge | race | — |
+| num-traits | 1 | 0 | 0 | 0.04 | race | judge | race | — |
+| unwinding | 1 | 0 | 0 | 0.04 | race | judge | race | — |
+| wasmparser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wasm-encoder ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wasmprinter ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wat ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wit-parser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wit-component ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wit-dylib ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wit-encoder ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wasm-mutate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wasm-compose ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wasm-metadata ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wasm-wave ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| resvg ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| actix-http ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| actix-rt ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| actix-web ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| addr2line ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| aes-gcm ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ahash ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| alsa ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ammonia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| anyhow ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| arc-swap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| argh ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| argparse ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| arraydeque ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| arrayvec | 0 | 0 | 0 | 0.00 | womm | pin | heisenbug | — |
+| ashpd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| askama ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| async-executor ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| async-global-executor ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| async-io ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| async-lock ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| async-task ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| async-trait ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| async-tungstenite ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| atomic-polyfill ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| atomic-refcell ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| backtrace ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| base64 ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| better-panic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| bincode ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| bit-vec ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| bitflags ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| bk-tree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| blake2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| bstr ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| bumpalo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| bytecount ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| bytemuck ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| byteorder ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| c2-chacha ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| cairo-rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| capnp ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| cexpr ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| cgmath ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| chacha20poly1305 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| chrono ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| chrono-tz ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| chumsky ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ciborium ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| clang-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| color-eyre ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| comrak ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| concurrent-queue ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| cpal ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| crossbeam ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| crossbeam-channel ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| crossbeam-deque ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| crossbeam-epoch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| crossbeam-queue ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| crossbeam-utils ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| crossterm ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| crypto-bigint ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| cssparser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| custom-error ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| cxx ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| data-encoding ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| dbus ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| derive-more ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| dialoguer ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| digest ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| dirs ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| displaydoc ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| dlv-list | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| docopt ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| drm-fourcc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| dtoa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ego-tree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| enum-dispatch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| enumflags2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| enumset ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| env-logger ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| errno ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| error-chain ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| euclid ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| evdev-rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| event-listener ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| exacl ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| expect-test ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| fancy-regex ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| fastrand ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| fd-lock ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| fern ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| file-id ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| filetime ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| findshlibs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| flexi-logger ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| flume ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| font-kit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| fontdb ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| framehop ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| freedesktop-icons ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| freetype ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| fs-err ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| fs2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| fsevent-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| fst ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| futures-intrusive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| futures-lite ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| futures-util ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| fuzzy-matcher ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| geo-types ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| getopts ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| getrandom ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| getset ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| gif ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| gimli ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| git2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| gix ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| glib ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| globset ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| glutin ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| goblin ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| goldenfile ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| gpgme ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| gstreamer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| gtk4 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| gumdrop ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| h2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| handlebars ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| harfbuzz-rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| hashlink ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| hex ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| hickory-resolver ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| histogram ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| html2text ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| html5ever ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| httparse ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| httpdate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| human-panic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| humantime ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| hyper-rustls ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| hyper-tls ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| hyper-util ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| iai ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| id-arena ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| if-addrs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| imagesize ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| inotify ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| input-linux ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| insta ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| integer-sqrt ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| intrusive-collections ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| io-uring ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ipnet ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| isahc ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| itertools ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| itoa ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| jiff ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| jpegxl-rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| json5 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| jwalk ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| k256 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| khronos-egl ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| kurbo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| kvm-ioctls ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| la-arena ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| lalrpop ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| lazy-static ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| lexical-core ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| lexopt ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| libgit2-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| libheif-rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| libloading ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| libm ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| libseccomp ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| serde ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| serde_json ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| serde-bytes ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| serde-cbor ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| serde-yaml ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| serde-with ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tokio-util ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| tokio-stream ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| tokio-postgres ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tokio-rustls ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tokio-tungstenite ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tokio-uring ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| rand ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| rand_chacha ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| rand_core ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| rand_xoshiro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| reqwest ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| regex-automata ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| log4rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tracing-subscriber ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| pretty-env-logger ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| rayon-core ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| parking_lot ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| parking-lot-core ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| thiserror ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| snafu ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| miette ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| pest_derive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| smallvec | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
+| roaring ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| slotmap ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| typed-arena ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tinyvec ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ordered-float ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| lru ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| linked-hash-map ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| num-bigint ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| num-cpus ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| memchr ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| memmap2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| mio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| signal-hook ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| socket2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| libudev-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| libz-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| openssl-probe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| native-tls ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| sha3 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| rustc-hash ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ryu ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| shlex ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tempfile ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| scopeguard ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| termcolor ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| termion ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| textwrap ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| unicode-width ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| unicode-segmentation ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| unicode-normalization ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| smol ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| smol-str ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| smartstring ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| uuid ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| quick-xml ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| prost ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| tower-http ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tiny-http ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| sqlx ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| proc-macro2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| once_cell ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| lz4-flex ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| lzma-rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| sysinfo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| procfs ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| pin-project ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| pin-project-lite ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tungstenite ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| notify ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tiny-keccak ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| mockall ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| proptest ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| trybuild ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| value-bag-serde1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| value-bag-sval2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| varbincode ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| varint ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| vcpkg ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| vec-collections ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| vec-map ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| vec-strings ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| vergen ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| version-compare ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| version-ranges ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| version-sync ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| versionize-derive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| vhost ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| vhost-user-backend ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| vid-dup-finder-lib ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| virtio-bindings ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| virtio-queue ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| vm-memory ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| vm-superio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| vmm-sys-util ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| voca-rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| vsock ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| vsort ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| vsprintf ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| vt100 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| vte ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| vtparse ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wadl ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wait-timeout ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| waker-fn ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wasm-bindgen ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| wasm-bindgen-backend ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wasm-bindgen-futures ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wasm-bindgen-macro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wasm-bindgen-macro-support ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wasm-bindgen-shared ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wasm-bindgen-test ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wasm-bindgen-test-macro ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wasmtime ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| wayland-backend ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wayland-client ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wayland-commons ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wayland-csd-frame ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wayland-cursor ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wayland-egl ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wayland-protocols ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wayland-protocols-misc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wayland-protocols-plasma ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wayland-protocols-wlr ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wayland-scanner ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wayland-server ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wayland-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| web-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| web-time ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| webbrowser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| webp ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| webpki ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| weezl ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wezterm-bidi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wezterm-blob-leases ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wezterm-color-types ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wezterm-dynamic ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wezterm-dynamic-derive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wezterm-input-types ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| whoami ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| widestring ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wildmatch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| winapi ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| winapi-build ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| winapi-util ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wincolor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| winit ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| winnow ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| winreg ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| winutil ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wio ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wl-clipboard-rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wmidi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wrapcenum-derive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| write-json ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| write16 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| writeable ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wu-diff ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wycheproof ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| wyz ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| x11 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| x11-clipboard ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| x11-dl ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| x11rb ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| x11rb-protocol ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| x509-parser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| xattr ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| xcb ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| xcursor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xdg-home ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xi-unicode ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xkb ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xkbcommon ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| xkbcommon-dl ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xkbcommon-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xkeysym ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xml-rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| xml5ever ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| xmlparser ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xmltree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xmlwriter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xor-name ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xshell-macros ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xterm-query ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xxhash-c-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xxhash-rust ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| xz ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xz2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| y4m ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| yaml-rust2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| yamux ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| yasna ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| yaxpeax-arch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| yaxpeax-arm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| yaxpeax-x86 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| yeslogic-fontconfig-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| yubico ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| z-base-32 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| z85 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zbar-rust ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zbus ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| zbus-macros ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zbus-names ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zerocopy ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| zerocopy-derive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zerofrom ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zerofrom-derive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zeroize-derive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zerovec-derive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zmq ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| zmq-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zoneinfo-compiled ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zstd ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| zstd-safe ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| zstd-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| zune-core ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zune-inflate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zune-jpeg ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zvariant ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| zvariant-derive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zvariant-utils ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zxcvbn ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tree-sitter ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| tree-sitter-c ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tree-sitter-lua ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tree-sitter-markdown ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tree-sitter-query ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tree-sitter-sdml ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tree-sitter-vim ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tree-sitter-vimdoc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| async-channel ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| async-std ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| clap_complete ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| clap_derive ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| clap_lex ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| diesel ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| eyre ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| futures-timer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| glob ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| indexmap ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| indicatif ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| nanorand ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| oorandom ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| pcg-mwc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| rand_distr ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| rand_pcg ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| rusqlite ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| rustfft ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| rustfix ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| rusticata-macros ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| rustix ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| rustls-native-certs ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| rustls-pemfile ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| rustls-pki-types ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| rustls-platform-verifier ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| rustls-webpki ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| rustversion ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ruzstd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| safe-transmute ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| safe_arch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| salsa20 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| same-file ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| sanitize-filename ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| scale-info ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| scan_fmt ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| scc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| scheduled-thread-pool ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| schemars ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| scoped-tls ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| scoped_threadpool ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| scrypt ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| seahash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| sec1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| self_cell ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| send_wrapper ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| sequoia-openpgp ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| serde-big-array ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| serde-json-core ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| serde-untagged ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| serde-value ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| serde-xml-rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| serde_bare ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| serde_core ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| serde_derive_internals ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| serde_ignored ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| serde_path_to_error ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| serde_repr ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| serde_spanned ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| serde_stacker ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| serde_urlencoded ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| serde_yaml_ng ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| servo_arc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| sha1_smol ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| sha1collisiondetection ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| sharded-slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| shell-words ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| shellexpand ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| signal-hook-registry ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| simba ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| simdutf8 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| similar-asserts ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| siphasher ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| sized-chunks ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| slog ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| smawk ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| snapbox ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| socketpair ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| speedate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| spin_on ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| spki ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| sprintf ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| sptr ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| stable_deref_trait ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| stacker ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| static_assertions ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| strength_reduce ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| strict-num ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| string_cache ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| stringprep ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| strip-ansi-escapes ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| strobe-rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| strsim ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| structopt ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| strum ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| supports-color ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| supports-hyperlinks ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| supports-unicode ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| syn ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| sync_wrapper ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| synstructure ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| syslog ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| system-deps ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tabwriter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tagptr ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| target-lexicon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| target-triple ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| temp-env ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tendril ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| term_size ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| terminal_size ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| termtree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| test-log ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| testing_logger ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| threadpool ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tiff ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| timeago ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tinystr ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tinytemplate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tokio-macros ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| tokio-native-tls ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tokio-openssl ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tokio-socks ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tokio-test ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| toml_datetime ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| toml_edit ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| toml_writer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tower-layer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tower-service ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tower-test ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tracing-appender ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tracing-chrome ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tracing-core ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tracing-error ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tracing-log ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tracing-serde ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tracing-test ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| treebitmap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| triomphe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| try-lock ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| trycmd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ttf-parser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tui-react ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| twofish ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| twox-hash ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| typenum ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| typetag ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| typewit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ufmt-write ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ulid ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| uluru ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| unarray ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| uncased ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| unicase ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| unicode-bidi ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| unicode-bom ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| unicode-linebreak ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| unicode-properties ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| unicode-truncate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| unicode-xid ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| unit-prefix ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| universal-hash ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| unsafe-libyaml ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| unscanny ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| urlencoding ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| userfaultfd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| userfaultfd-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| utf16_iter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| utf8-width ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| utf8_iter ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| utf8parse ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| uzers ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| v_frame ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| v_htmlescape ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| version_check ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| walkdir ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| webpki-roots ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| x25519-dalek ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| yaml-rust ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| yansi ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| yansi-term ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| yoke ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zlib-rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| actix ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| actix-files ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| actix-multipart ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| alloca ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| argh-complete ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ariadne ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| arraystring ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| askalono ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| assert2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| atomicwrites ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| aws-lc-rs ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| aws-lc-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| bb8 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| bip39 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| block-buffer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| blowfish ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| bpaf ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| calamine ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| cdb ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| clap-cargo ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| console-subscriber ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| daft ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| dtor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ecdsa ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ed25519-dalek ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ethnum ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| expectorate ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| fastbloom ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| garde ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| generic-array ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| glam ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| governor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| hdrhistogram ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| hexdump ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| hickory-net ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| hkdf ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| imago ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| jaq-core ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| jsonschema ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| juniper ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| junit-report ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| kanal ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ksni ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| lasso ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| libadwaita ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| linkme ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| lol-html ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| lru-slab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| mail-parser ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| maud ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| md-5 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| mmap-io ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| mockito ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| moka ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| mp4parse ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| murmur3 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| neli ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| nonzero-ext ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| nutype ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| object-store ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| oxipng ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| p256 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| pbkdf2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| pom ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| portable-pty ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| prefix-trie ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| puffin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| quanta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ratatui-widgets ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| rfd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| rouille ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| rrule ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| rstar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| russh ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| rust-i18n ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| secp256k1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| serde-ini ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| serde-inline-default ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| serde-json-path ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| serde-pickle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| serde-wasm-bindgen ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| simd-json ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| sqlparser ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ssh-key ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| string-interner ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| taffy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| textdistance ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tinyjson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tls-codec ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| to-shmem ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tokio-retry ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tokio-serial ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tower-lsp-server ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tracing-flame ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tui-textarea ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| unicode-display-width ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| utoipa ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| uuid-simd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| valgrind-requests ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| virtio-vsock ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| vm-fdt ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| vodozemac ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wasmi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wiggle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| x509-cert ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| xshell ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| yaml-serde ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| yazi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| zerotrie ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| tree-sitter-bash ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tree-sitter-cpp ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tree-sitter-go ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tree-sitter-java ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tree-sitter-json ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tree-sitter-yaml ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| cfg-if ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| dashmap ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| http-body ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| tonic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| oauth2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| openssl-sys ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| value-bag ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| unicode-ident ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| serde_derive ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| cbindgen ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| proc-macro-error ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| grass ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| lifeguard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| lockfree-object-pool ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| mimalloc ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| owo-colors ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| phf ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| pollster ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| r2d2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| ringbuf ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| simplelog ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| simd-adler32 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ssh2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| thin-vec ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| lz4 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| maplit ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| markup5ever ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| matchit ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| matrixmultiply ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| maxminddb ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| mime ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| minijinja ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| lofty ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| lsp-types ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| mac_address ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| vte-generate-state-changes ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Inflector ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wit-smith ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| mdbook ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| oxigraph ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| rsass ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): bindgen (counts said heisenbug, now npe), combine (counts said npe, now race), log (counts said leak, now off-by-one), url (counts said race, now npe), versions (counts said npe, now race), term (counts said npe, now race), time (counts said off-by-one, now leak), validator (counts said npe, now race), fixed (counts said npe, now heisenbug)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-11-29 07:41 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/rust-crate.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (dlv-list; nom, arrayvec, smallvec): the owner vets them
+- scripts/bank/obvious-draft/rust-crate.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 4600, pass B kept 1074 of 6072 harvested lines |
+| obvious coverage | PASS | 45/45 obvious answers accepted |
+| head recall | PASS | 58/60 real probe answers playable (97%); 0 Inbox-only, 2 added to the Inbox; misses: logos, postcard (design/recall/rust-crate-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 0/876 answers have a verified link (0%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 18/20 with acceptable tier |
+| answer count | PASS | 876 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 10 | 10 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 34 | 34 |
+| Memory leak | 77 | 77 |
+| Race condition | 360 | 360 |
+| Heisenbug | 391 | 391 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 3.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## rust-crate
+_Name a Rust crate_
+
+Works on my machine:
+- [ ] wasmparser
+- [ ] wasm-encoder
+- [ ] wit-parser
+- [ ] wasm-smith
+- [ ] wit-dylib
+- [ ] wasm-mutate
+- [ ] arrayvec
+- [ ] fxhash
+- [ ] arc-swap
+- [ ] lazy-static
+- [ ] bumpalo
+- [ ] petgraph
+- [ ] smallvec
+- [ ] parking_lot
+- [ ] nom
+- [ ] zerocopy
+- [ ] zeroize
+- [ ] wild
+- [ ] winnow
+- [ ] vte
+- [ ] fastrand
+- [ ] slab
+- [ ] scopeguard
+- [ ] tinyvec
+- [ ] lasso
+- [ ] moka
+- [ ] rustc-hash
+- [ ] syn
+- [ ] other: 
+
+Bit Flip:
+- [ ] wasm-smith
+- [ ] wit-smith
+- [ ] wasm-wave
+- [ ] wit-encoder
+- [ ] wasm-metadata
+- [ ] framehop
+- [ ] kvm-ioctls
+- [ ] jemalloc-sys
+- [ ] dlv-list
+- [ ] bk-tree
+- [ ] la-arena
+- [ ] roaring
+- [ ] slab
+- [ ] mio
+- [ ] lifeguard
+- [ ] lockfree-object-pool
+- [ ] wycheproof
+- [ ] vt100
+- [ ] wadl
+- [ ] z85
+- [ ] y4m
+- [ ] xor-name
+- [ ] ouroboros
+- [ ] fearless_simd
+- [ ] rpds
+- [ ] oorandom
+- [ ] pcg-mwc
+- [ ] rand_xoshiro
+- [ ] userfaultfd
+- [ ] strength_reduce
+- [ ] twofish
+- [ ] smawk
+- [ ] uluru
+- [ ] glidesort
+- [ ] jetscii
+- [ ] dmidecode
+- [ ] askalono
+- [ ] ksni
+- [ ] cdb
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 39 |
+| harvest | done | 1 |
+| filter | done | 969 |
+| compare | done | 0 |
+| escalate | done | 51 |
+| merge | done | 10 |
+| obvious | done | 13 |
+| recall | done | 27 |
+| dupes | done | 0 |
+| links | done | 68 |
+| precision | done | 14 |
+| report | running |  |

@@ -1,0 +1,152 @@
+## source: edgewall/trac/trac (dir names)
+admin
+db
+htdocs
+locale
+mimeview
+notification
+prefs
+search
+templates
+tests
+ticket
+timeline
+upgrades
+util
+versioncontrol
+web
+wiki
+## source: mantisbt/mantisbt/core (file names)
+Web
+access_api
+antispam_api
+api_token_api
+authentication_api
+billing_api
+bug_activity_api
+bug_api
+bug_group_action_api
+bug_revision_api
+bugnote_api
+category_api
+collapse_api
+columns_api
+compress_api
+config_api
+constant_inc
+crypto_api
+csv_api
+current_user_api
+custom_field_api
+custom_function_api
+database_api
+date_api
+datetimepicker_api
+dropzone_api
+email_api
+email_queue_api
+error_api
+event_api
+events_inc
+excel_api
+file_api
+filter_api
+filter_constants_inc
+filter_form_api
+form_api
+gpc_api
+graphviz_api
+helper_api
+history_api
+html_api
+http_api
+icon_api
+install_helper_functions_api
+json_api
+lang_api
+last_visited_api
+layout_api
+ldap_api
+logging_api
+mention_api
+news_api
+obsolete
+php_api
+plugin_api
+prepare_api
+print_api
+profile_api
+project_api
+project_hierarchy_api
+relationship_api
+relationship_graph_api
+rss_api
+session_api
+sponsorship_api
+string_api
+summary_api
+tag_api
+timeline_api
+tokens_api
+url_api
+user_api
+user_pref_api
+utility_api
+version_api
+wiki_api
+workflow_api
+## source: kernel (head nouns: tracker, Bugzilla, Jira, Mantis, Redmine, Trac, Debbugs, Roundup, Maniphest)
+    48  dev_tracker
+    18  netdevice_tracker
+    13  ns_tracker
+    11  bug tracker
+     8  kmalloc_size_roundup
+     6  netns_tracker
+     5  ocfs2_inode_unlock_tracker
+     5  ocfs2_inode_lock_tracker
+     4  return roundup
+     4  issue tracker
+     3  BATADV_TVLV_MCAST_TRACKER
+     3  multicast tracker
+     3  refcnt_tracker
+     3  ref_tracker
+     3  o bugzilla
+     2  batadv_tvlv_mcast_tracker
+     2  priv_dev_tracker
+     2  linkwatch_dev_tracker
+     2  netdev tracker
+     2  dev_registered_tracker
+     2  watchdog_dev_tracker
+     2  protocol tracker
+     2  fib_nh_dev_tracker
+     2  size roundup
+     2  object tracker
+     2  regression tracker
+     2  discussion bugzilla
+     2  kernel bugzilla
+     2  notare che bugzilla
+     2  che bugzilla
+     2  org bugzilla
+     2  private bug tracker
+## source: src/freebsd (head nouns: tracker, Bugzilla, Jira, Mantis, Redmine, Trac, Debbugs, Roundup, Maniphest)
+## source: src/cpython (head nouns: tracker, Bugzilla, Jira, Mantis, Redmine, Trac, Debbugs, Roundup, Maniphest)
+     4  issue tracker
+     2  github issue tracker
+     2  resource tracker
+## source: src/llvm (head nouns: tracker, Bugzilla, Jira, Mantis, Redmine, Trac, Debbugs, Roundup, Maniphest)
+     7  bug tracker
+     5  EpochTracker
+     4  issue tracker
+     2  AliasSetTracker
+     2  github issue tracker
+     2  ResourceTracker
+     2  createResourceTracker
+## source: src/rust (head nouns: tracker, Bugzilla, Jira, Mantis, Redmine, Trac, Debbugs, Roundup, Maniphest)
+     2  group bugzilla
+     2  library bugzilla
+     2  austin group bugzilla
+     2  c library bugzilla
+## source: src/openjdk (head nouns: tracker, Bugzilla, Jira, Mantis, Redmine, Trac, Debbugs, Roundup, Maniphest)
+## source: src/postgres (head nouns: tracker, Bugzilla, Jira, Mantis, Redmine, Trac, Debbugs, Roundup, Maniphest)
+## source: src/systemd (head nouns: tracker, Bugzilla, Jira, Mantis, Redmine, Trac, Debbugs, Roundup, Maniphest)
+## source: src/xnu (head nouns: tracker, Bugzilla, Jira, Mantis, Redmine, Trac, Debbugs, Roundup, Maniphest)

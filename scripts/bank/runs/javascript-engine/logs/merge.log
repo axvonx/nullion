@@ -1,0 +1,24 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py javascript-engine /Users/axvon/nullion/scripts/bank/mined/javascript-engine/final.json /Users/axvon/nullion/scripts/bank/mined/javascript-engine/agreed /Users/axvon/nullion/scripts/bank/mined/javascript-engine/resolved  [0s, exit 0]
+note: Nashorn: batches disagree (npe vs leak); keeping the shallower
+note: JScript: batches disagree (npe vs heisenbug); keeping the shallower
+javascript-engine: 12 new candidates -> /Users/axvon/nullion/scripts/bank/mined/javascript-engine/final.json; 0 aliases added to bank/languages-tools/javascript-engine.md
+
+--- haiku call, 9s, exit 0, prompt 3412 chars, stdout 68 chars
+[20:58:03] {"bitflip": "Nashorn", "womm": ["Rhino", "JerryScript"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/javascript-engine/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+javascript-engine: filled 12 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  20:58:04
+   Duration  249ms (transform 64%, tests 18%, import 16%, worker 1%)
+
+

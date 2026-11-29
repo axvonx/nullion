@@ -1,0 +1,22 @@
+{
+  "logging-library": [
+    {"name": "Monolog", "aliases": [], "judge": "npe", "evidence": "php-Monolog", "why": "PHP's standard logging library; named in the scope's Other languages list"},
+    {"name": "Log::Log4perl", "aliases": ["Log4perl"], "judge": "race", "evidence": "perl-Log-Log4perl", "why": "Perl's log4j port; a Perl specialist's name, in the scope's Perl list"},
+    {"name": "log4cpp", "aliases": [], "judge": "heisenbug", "evidence": "log4cpp", "why": "C++ port of log4j; a named library, unlike the log4cplus/log4cxx family"},
+    {"name": "Log::Dispatch", "aliases": [], "judge": "heisenbug", "evidence": "perl-Log-Dispatch", "why": "Perl's pluggable multi-output logging dispatcher; deep-cut Perl library"},
+    {"name": "Log::Any", "aliases": [], "judge": "race", "evidence": "perl-Log-Any", "why": "Perl's logging facade, the SLF4J-style design over several backends"},
+    {"name": "Log::LogLite", "aliases": [], "judge": "heisenbug", "evidence": "perl-Log-LogLite", "why": "small standalone Perl logging module; deep internals only"},
+    {"name": "PEAR Log", "aliases": [], "judge": "race", "evidence": "php-pear-Log", "why": "the PEAR Log package, once the common PHP logging library"},
+    {"name": "Horde_Log", "aliases": [], "judge": "heisenbug", "evidence": "php-horde-Horde-Log", "why": "logging component of the Horde PHP framework"}
+  ],
+  "womm_candidates": [
+    {"name": "PEAR Log", "aliases": [], "judge": "race", "evidence": "php-pear-Log", "why": "the clever pick: an old PEAR package most PHP programmers have never used"},
+    {"name": "Horde_Log", "aliases": [], "judge": "heisenbug", "evidence": "php-horde-Horde-Log", "why": "the clever pick: a logger buried inside a full PHP framework"},
+    {"name": "Log::LogLite", "aliases": [], "judge": "heisenbug", "evidence": "perl-Log-LogLite", "why": "the clever pick: a tiny Perl module that sounds like the obvious minimal choice"}
+  ],
+  "bitflip_candidates": [
+    {"name": "Log::Dispatch", "aliases": [], "judge": "heisenbug", "evidence": "perl-Log-Dispatch", "why": "a delightful Perl deep cut that dispatches each message to many outputs"},
+    {"name": "log4cpp", "aliases": [], "judge": "heisenbug", "evidence": "log4cpp", "why": "a C++ log4j port that most C++ programmers have never met"},
+    {"name": "Log::Any", "aliases": [], "judge": "race", "evidence": "perl-Log-Any", "why": "a Perl facade over logging backends, the design behind a delightful deep cut"}
+  ]
+}

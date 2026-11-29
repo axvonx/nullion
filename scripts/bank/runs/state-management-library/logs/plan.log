@@ -1,0 +1,14 @@
+--- gemini via claude:claude-haiku-5-5 call, 38s, exit 0, prompt 15650 chars, stdout 16 chars
+[21:07:36] done
+
+
+!!! attempt 1 rejected: ValueError: listing {'repo': 'effector/effector', 'path': 'packages', 'type': 'dir'} has only 5 entries: not a useful source
+--- gemini via claude:claude-haiku-5-5 call, 23s, exit 0, prompt 15865 chars, stdout 16 chars
+[21:08:00] done
+
+
+!!! attempt 2 rejected: ValueError: covers names no source for these scope sub-kinds: ['Flux-style stores', 'Observable and proxy stores', 'Atomic and signal stores', 'Minimal hook stores', 'Historical']. Add a source that lists them (a listing, a Wikipedia category, head nouns over a tree) and map it in covers
+--- gemini via claude:claude-haiku-5-5 call, 34s, exit 0, prompt 16029 chars, stdout 16 chars
+[21:08:34] done
+
+

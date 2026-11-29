@@ -1,0 +1,95 @@
+{
+  "memory-consistency-model": [
+    {
+      "name": "x86-TSO",
+      "aliases": ["Total store order"],
+      "judge": "off-by-one",
+      "why": "Named hardware ISA model in the scope's In list (x86-TSO); no batch line, kept on the no-source allowance"
+    },
+    {
+      "name": "C++11 memory model",
+      "aliases": ["C11 memory model", "C++ memory model"],
+      "judge": "off-by-one",
+      "why": "Language standard model, named in scope (C11 and C++11 as one model); no batch line, kept on the no-source allowance"
+    },
+    {
+      "name": "ARMv8",
+      "aliases": [],
+      "judge": "npe",
+      "why": "Arm ISA model in scope (ARMv8, ARMv9); no batch line, kept on the no-source allowance"
+    },
+    {
+      "name": "RISC-V RVWMO",
+      "aliases": ["RVWMO"],
+      "judge": "npe",
+      "why": "RISC-V ISA model in scope; RVWMO is its standard abbreviation; no batch line, kept on the no-source allowance"
+    },
+    {
+      "name": "Linux kernel memory model",
+      "aliases": ["LKMM"],
+      "judge": "npe",
+      "why": "Kernel model in scope, named in its docs; no batch line, kept on the no-source allowance"
+    },
+    {
+      "name": "Go memory model",
+      "aliases": [],
+      "judge": "npe",
+      "why": "Language memory model in scope; no batch line, kept on the no-source allowance"
+    },
+    {
+      "name": "PTX memory model",
+      "aliases": [],
+      "judge": "npe",
+      "why": "NVIDIA GPU model in scope; no batch line, kept on the no-source allowance"
+    },
+    {
+      "name": "OpenCL memory model",
+      "aliases": [],
+      "judge": "leak",
+      "why": "GPU API model in scope; no batch line, kept on the no-source allowance"
+    },
+    {
+      "name": "DRF-0",
+      "aliases": [],
+      "judge": "leak",
+      "why": "Data-race-free model in scope (DRF-0, DRF-1 family); no batch line, kept on the no-source allowance"
+    },
+    {
+      "name": "Weak ordering",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Classical model in scope (Dubois). May overlap Wikipedia's 'Weak consistency' line in batch-00; owner to check the two are not one entry"
+    },
+    {
+      "name": "Slow memory",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Classical model in scope (Hutto and Ahamad); no batch line, kept on the no-source allowance"
+    },
+    {
+      "name": "Entry consistency",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Software DSM model in scope (Midway); no batch line, kept on the no-source allowance"
+    },
+    {
+      "name": "Scope consistency",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Software DSM model in scope (TreadMarks); no batch line, kept on the no-source allowance"
+    },
+    {
+      "name": "Lazy release consistency",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Software DSM model in scope; no batch line, kept on the no-source allowance"
+    },
+    {
+      "name": "RCpc",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "A real named variant of release consistency (Arm's RCpc, LDAPR), but the scope lists only release consistency itself, not this variant, and it has no batch line. Whether it is its own entry or part of release consistency is a person's call"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py computational-geometry-algorithm /Users/axvon/nullion/scripts/bank/mined/computational-geometry-algorithm/final.json /Users/axvon/nullion/scripts/bank/mined/computational-geometry-algorithm/agreed /Users/axvon/nullion/scripts/bank/mined/computational-geometry-algorithm/resolved  [0s, exit 0]
+computational-geometry-algorithm: 39 new candidates -> /Users/axvon/nullion/scripts/bank/mined/computational-geometry-algorithm/final.json; 0 aliases added to bank/data-graphics-algorithms/computational-geometry-algorithm.md
+
+--- haiku call, 9s, exit 0, prompt 5765 chars, stdout 127 chars
+[20:43:14] {"bitflip": "Bykat's algorithm", "womm": ["Rotating calipers", "Visvalingam–Whyatt algorithm", "Chan's algorithm"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/computational-geometry-algorithm/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+computational-geometry-algorithm: filled 39 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  20:43:15
+   Duration  269ms (transform 68%, import 16%, tests 15%, worker 1%)
+
+

@@ -1,0 +1,169 @@
+{
+ "column-encoding-scheme": [
+  {
+   "name": "dictionary encoding",
+   "aliases": [
+    "dictionary_compression"
+   ],
+   "judge": "off-by-one",
+   "evidence": "dictionary_compression (duckdb file)",
+   "why": "named kind, nearly everyone knows"
+  },
+  {
+   "name": "run-length encoding",
+   "aliases": [
+    "rle"
+   ],
+   "judge": "off-by-one",
+   "evidence": "rle (duckdb file)",
+   "why": "classic named encoding"
+  },
+  {
+   "name": "bit-packing",
+   "aliases": [
+    "bitpacking"
+   ],
+   "judge": "off-by-one",
+   "evidence": "bitpacking (duckdb file)",
+   "why": "named bit layout, common"
+  },
+  {
+   "name": "FSST",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fsst (duckdb file)",
+   "why": "string symbol-table scheme"
+  },
+  {
+   "name": "ALP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CompressionCodecALP (ClickHouse)",
+   "why": "float scheme from research"
+  },
+  {
+   "name": "pseudodecimal encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "BtrBlocks float scheme"
+  },
+  {
+   "name": "frame of reference",
+   "aliases": [
+    "FFOR"
+   ],
+   "judge": "off-by-one",
+   "evidence": "FFOR (ClickHouse codec file)",
+   "why": "named offset-from-minimum scheme"
+  },
+  {
+   "name": "patched frame of reference",
+   "aliases": [
+    "PFor"
+   ],
+   "judge": "leak",
+   "evidence": "PFor (ClickHouse file)",
+   "why": "PFOR, named in literature"
+  },
+  {
+   "name": "delta encoding",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "CompressionCodecDelta (ClickHouse)",
+   "why": "named difference-from-predecessor scheme"
+  },
+  {
+   "name": "double delta encoding",
+   "aliases": [
+    "DoubleDelta"
+   ],
+   "judge": "leak",
+   "evidence": "CompressionCodecDoubleDelta (ClickHouse)",
+   "why": "delta-of-delta timestamp scheme"
+  },
+  {
+   "name": "Gorilla",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CompressionCodecGorilla (ClickHouse)",
+   "why": "Facebook float XOR scheme"
+  },
+  {
+   "name": "FPC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CompressionCodecFPC (ClickHouse)",
+   "why": "named double-precision predictor scheme"
+  },
+  {
+   "name": "Pco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CompressionCodecPco (ClickHouse)",
+   "why": "named numeric scheme, in scope"
+  },
+  {
+   "name": "T64",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CompressionCodecT64 (ClickHouse)",
+   "why": "named 64-bit transpose-packing scheme"
+  },
+  {
+   "name": "Patas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "patas (duckdb file)",
+   "why": "named DuckDB float scheme"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Gorilla",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CompressionCodecGorilla (ClickHouse)",
+   "why": "sounds obscure, widely reached for"
+  },
+  {
+   "name": "FSST",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fsst (duckdb file)",
+   "why": "sounds obscure, widely reached for"
+  },
+  {
+   "name": "patched frame of reference",
+   "aliases": [
+    "PFor"
+   ],
+   "judge": "leak",
+   "evidence": "PFor (ClickHouse file)",
+   "why": "sounds clever, well-known to specialists"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "Patas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "patas (duckdb file)",
+   "why": "obscure float scheme, delightful find"
+  },
+  {
+   "name": "T64",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CompressionCodecT64 (ClickHouse)",
+   "why": "short name, deep internals"
+  },
+  {
+   "name": "pseudodecimal encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "rare float scheme, memorable name"
+  }
+ ]
+}

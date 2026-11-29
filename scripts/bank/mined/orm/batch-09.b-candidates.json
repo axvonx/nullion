@@ -1,0 +1,15 @@
+{
+ "orm": [
+  {
+   "name": "PynamoDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "python-pynamodb (openSUSE Python package list)",
+   "why": "DynamoDB object mapper, niche"
+  }
+ ],
+ "womm_candidates": [],
+ "bitflip_candidates": [
+  "PynamoDB"
+ ]
+}

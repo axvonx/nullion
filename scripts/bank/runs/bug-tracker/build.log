@@ -1,0 +1,51 @@
+drafted scripts/bank/scopes/bug-tracker.md (LLM draft: the owner vetoes)
+
+== pipeline bug-tracker: scripts/bank/pipeline.py bug-tracker
+[bug-tracker] plan: running...
+[bug-tracker] plan: done in 27s
+[bug-tracker] harvest: running...
+[bug-tracker] harvest: done in 16s
+[bug-tracker] filter: running...
+  bug-tracker: batch-00.a: 4 kept
+  bug-tracker: batch-00.b: 28 kept
+[bug-tracker] filter: done in 37s
+[bug-tracker] compare: running...
+[bug-tracker] compare: done in 0s
+[bug-tracker] escalate: running...
+[bug-tracker] escalate: done in 30s
+[bug-tracker] merge: running...
+[bug-tracker] merge: done in 8s
+[bug-tracker] obvious: running...
+[bug-tracker] obvious: done in 24s
+[bug-tracker] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 28/59 real probe answers playable (47%); 1 Inbox-only, 30 added to the Inbox; misses: Request Tracker, Fossil ticket system, Lighthouse, Unfuddle, Assembla, Rational Team Concert, Codebase, Hansoft, git-bug, todo.sr.ht, Pagure, Forgejo issues ... (design/recall/bug-tracker-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! bug-tracker: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox bug-tracker: scripts/bank/promote-inbox.py bug-tracker
+bug-tracker: 31 promoted
+31 Inbox lines promoted
+
+== pipeline bug-tracker (from recall): scripts/bank/pipeline.py bug-tracker --from recall
+[bug-tracker] plan: done (skipped)
+[bug-tracker] harvest: done (skipped)
+[bug-tracker] filter: done (skipped)
+[bug-tracker] compare: done (skipped)
+[bug-tracker] escalate: done (skipped)
+[bug-tracker] merge: done (skipped)
+[bug-tracker] obvious: done (skipped)
+[bug-tracker] recall: running...
+[bug-tracker] recall: done in 8s
+[bug-tracker] dupes: running...
+[bug-tracker] dupes: done in 0s
+[bug-tracker] links: running...
+[bug-tracker] links: done in 24s
+[bug-tracker] precision: running...
+[bug-tracker] precision: done in 27s
+[bug-tracker] report: running...
+[bug-tracker] report: done in 0s
+[bug-tracker] COMPLETE (still status: draft). Report: bank/reports/bug-tracker.md
+[bug-tracker] NEEDS A LOOK: link coverage: 23/60 answers have a verified link (38%); prompt link yes
+[bug-tracker] NEEDS A LOOK: scripts/bank/plans/bug-tracker.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[bug-tracker] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (TicGit; Debbugs, Roundup, Flyspray): the owner vets them
+[bug-tracker] NEEDS A LOOK: scripts/bank/obvious-draft/bug-tracker.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

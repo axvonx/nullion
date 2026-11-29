@@ -1,0 +1,17 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py combinatorial-optimization-heuristic sample  [0s, exit 0]
+combinatorial-optimization-heuristic: sampled 20 of 78 unconfirmed answers -> scripts/bank/mined/combinatorial-optimization-heuristic/sample.json
+
+--- haiku call, 31s, exit 0, prompt 7265 chars, stdout 4111 chars
+velope-based Selection Algorithm II, Corne et al.); alias pesa2 is only a spelling variant."},
+"rollout algorithm": {"member": true, "tier_ok": true, "why": "Named approximate-DP improvement heuristic (Bertsekas, Tesauro) applied to combinatorial problems; Race condition fits specialists."},
+"estimation of distribution algorithm": {"member": true, "tier_ok": true, "why": "Named evolutionary family (Mühlenbein; UMDA, BOA) used on combinatorial problems; Heisenbug fits, close to the scope's cross-entropy method."},
+"Or-opt": {"member": true, "tier_ok": true, "why": "Named in scope as an Or-opt move for routing (In); the scope's own example puts it at Race condition."},
+"genetic algorithm": {"member": true, "tier_ok": false, "why": "Named in scope and in every codebase, so it counts. Off-by-one is the wrong tier: the scope's example puts it at NPE, and it is not the first heuristic most people name."},
+"multi-fragment algorithm": {"member": true, "tier_ok": true, "why": "Named greedy-edge construction heuristic for TSP (Bentley; Johnson & McGeoch) with its own name; Race condition fits, and it is less known than cheapest insertion."},
+"modified due-date scheduling heuristic": {"member": true, "tier_ok": true, "why": "Named scheduling dispatching heuristic (modified due date, Morton & Pentico); In scope as a heuristic named for the problem it solves. Race condition fits specialists. The long form is a descriptive spelling of the kind name, which is a possible alias issue."}}
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py combinatorial-optimization-heuristic score  [0s, exit 0]
+combinatorial-optimization-heuristic: precision 95% (19/20), tier ok 18/20
+

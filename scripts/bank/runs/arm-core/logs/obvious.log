@@ -1,0 +1,29 @@
+--- haiku call, 18s, exit 0, prompt 4579 chars, stdout 2038 chars
+r": "off-by-one"},
+  {"name": "Cortex-M7", "aliases": ["M7", "Cortex M7"], "tier": "npe"},
+  {"name": "Cortex-M0+", "aliases": ["M0+", "Cortex M0+"], "tier": "npe"},
+  {"name": "Cortex-A8", "aliases": ["Cortex A8"], "tier": "npe"},
+  {"name": "Cortex-A7", "aliases": ["Cortex A7"], "tier": "npe"},
+  {"name": "Cortex-A15", "aliases": ["A15", "Cortex A15"], "tier": "npe"},
+  {"name": "Cortex-A55", "aliases": ["A55", "Cortex A55"], "tier": "npe"},
+  {"name": "Cortex-A76", "aliases": ["A76", "Cortex A76"], "tier": "npe"},
+  {"name": "Cortex-A78", "aliases": ["A78", "Cortex A78"], "tier": "npe"},
+  {"name": "Cortex-R52", "aliases": ["R52", "Cortex R52"], "tier": "npe"},
+  {"name": "Cortex-R5", "aliases": ["Cortex R5"], "tier": "npe"},
+  {"name": "Cortex-R4", "aliases": ["Cortex R4"], "tier": "npe"},
+  {"name": "Cortex-X1", "aliases": ["X1", "Cortex X1"], "tier": "npe"},
+  {"name": "Neoverse N1", "aliases": ["Neoverse-N1"], "tier": "npe"},
+  {"name": "Neoverse V1", "aliases": ["Neoverse-V1"], "tier": "npe"},
+  {"name": "ARM7TDMI", "aliases": ["ARM7"], "tier": "npe"},
+  {"name": "ARM9TDMI", "aliases": ["ARM9"], "tier": "npe"},
+  {"name": "ARM1176JZF-S", "aliases": ["ARM1176", "ARM1176JZF"], "tier": "npe"},
+  {"name": "StrongARM", "aliases": ["Strong ARM"], "tier": "npe"},
+  {"name": "XScale", "aliases": ["X-Scale", "Intel XScale"], "tier": "npe"},
+  {"name": "Firestorm", "aliases": ["Apple Firestorm"], "tier": "npe"},
+  {"name": "Kryo", "aliases": ["Qualcomm Kryo"], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py arm-core  [0s, exit 0]
+arm-core: 17 aliases, 3 new answers, 0 promoted from the Inbox
+

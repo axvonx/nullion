@@ -1,0 +1,61 @@
+[
+ {
+  "name": "Shor's algorithm",
+  "aliases": [
+   "Shor",
+   "Shor's",
+   "Shor algorithm"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Grover's algorithm",
+  "aliases": [
+   "Grover",
+   "Grover's",
+   "Grover algorithm"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Quantum Fourier transform",
+  "aliases": [
+   "QFT",
+   "quantum fourier transform"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Quantum phase estimation",
+  "aliases": [
+   "QPE",
+   "phase estimation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Simon's algorithm",
+  "aliases": [
+   "Simon",
+   "Simon's",
+   "Simon algorithm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Variational quantum eigensolver",
+  "aliases": [
+   "VQE",
+   "variational eigensolver"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Quantum approximate optimization algorithm",
+  "aliases": [
+   "QAOA",
+   "quantum approximate optimization"
+  ],
+  "tier": "npe"
+ }
+]

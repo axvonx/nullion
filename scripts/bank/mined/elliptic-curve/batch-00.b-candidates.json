@@ -1,0 +1,181 @@
+{
+ "elliptic-curve": [
+  {
+   "name": "secp256k1",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "gnark-crypto/ecc dir: secp256k1",
+   "why": "Koblitz curve, Bitcoin and Ethereum"
+  },
+  {
+   "name": "P-256",
+   "aliases": [
+    "secp256r1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "gnark-crypto/ecc dir: secp256r1",
+   "why": "NIST prime curve, FIPS 186"
+  },
+  {
+   "name": "Curve25519",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Elliptic curves: Curve25519",
+   "why": "Montgomery curve, widely deployed"
+  },
+  {
+   "name": "P-384",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Elliptic curves: P-384",
+   "why": "NIST prime curve, FIPS 186"
+  },
+  {
+   "name": "Curve448",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Elliptic curves: Curve448",
+   "why": "Goldilocks curve, widely deployed"
+  },
+  {
+   "name": "BLS12-381",
+   "aliases": [
+    "bls12-381"
+   ],
+   "judge": "npe",
+   "evidence": "gnark-crypto/ecc dir: bls12-381",
+   "why": "pairing-friendly, widely deployed"
+  },
+  {
+   "name": "FourQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Elliptic curves: FourQ",
+   "why": "research curve, SafeCurves"
+  },
+  {
+   "name": "BN254",
+   "aliases": [
+    "bn254"
+   ],
+   "judge": "leak",
+   "evidence": "gnark-crypto/ecc dir: bn254",
+   "why": "pairing-friendly, ZK systems"
+  },
+  {
+   "name": "Grumpkin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gnark-crypto/ecc dir: grumpkin",
+   "why": "cycle partner of BN254"
+  },
+  {
+   "name": "STARK curve",
+   "aliases": [
+    "stark-curve"
+   ],
+   "judge": "leak",
+   "evidence": "gnark-crypto/ecc dir: stark-curve",
+   "why": "STARK-friendly curve, StarkNet"
+  },
+  {
+   "name": "BLS12-377",
+   "aliases": [
+    "bls12-377"
+   ],
+   "judge": "race",
+   "evidence": "gnark-crypto/ecc dir: bls12-377",
+   "why": "pairing-friendly, gnark-supported"
+  },
+  {
+   "name": "BLS24-315",
+   "aliases": [
+    "bls24-315"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gnark-crypto/ecc dir: bls24-315",
+   "why": "BLS24 pairing curve, gnark"
+  },
+  {
+   "name": "BLS24-317",
+   "aliases": [
+    "bls24-317"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gnark-crypto/ecc dir: bls24-317",
+   "why": "BLS24 pairing curve, gnark"
+  },
+  {
+   "name": "BW6-633",
+   "aliases": [
+    "bw6-633"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gnark-crypto/ecc dir: bw6-633",
+   "why": "BW6 pairing curve, gnark"
+  },
+  {
+   "name": "BW6-761",
+   "aliases": [
+    "bw6-761"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gnark-crypto/ecc dir: bw6-761",
+   "why": "BW6 pairing curve, gnark"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "Curve25519",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category:Elliptic curves: Curve25519",
+   "why": "feels obscure, is everywhere"
+  },
+  {
+   "name": "secp256k1",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "gnark-crypto/ecc dir: secp256k1",
+   "why": "feels obscure, is everywhere"
+  },
+  {
+   "name": "BN254",
+   "aliases": [
+    "bn254"
+   ],
+   "judge": "leak",
+   "evidence": "gnark-crypto/ecc dir: bn254",
+   "why": "feels obscure, is common in ZK"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "BW6-761",
+   "aliases": [
+    "bw6-761"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gnark-crypto/ecc dir: bw6-761",
+   "why": "rare pairing curve, delightful cut"
+  },
+  {
+   "name": "BLS24-317",
+   "aliases": [
+    "bls24-317"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gnark-crypto/ecc dir: bls24-317",
+   "why": "obscure BLS24 curve, delightful cut"
+  },
+  {
+   "name": "STARK curve",
+   "aliases": [
+    "stark-curve"
+   ],
+   "judge": "leak",
+   "evidence": "gnark-crypto/ecc dir: stark-curve",
+   "why": "STARK curve, quietly underrated"
+  }
+ ]
+}

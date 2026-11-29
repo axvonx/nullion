@@ -1,0 +1,76 @@
+[
+ {
+  "name": "serializable snapshot isolation",
+  "a": {
+   "name": "serializable snapshot isolation",
+   "aliases": [
+    "SSI"
+   ],
+   "judge": "npe",
+   "evidence": "postgres/postgres/src/backend/storage/lmgr (file names): README-SSI",
+   "why": "PostgreSQL's named implementation of SSI, documented in its own README"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "locks with ordered sharing",
+  "a": {
+   "name": "locks with ordered sharing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Concurrency control (article titles): Locks with ordered sharing",
+   "why": "database locking scheme with its own name; deep internals only"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Silo",
+  "a": {
+   "name": "Silo",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "OCC database protocol from the Silo paper; in the bank Inbox and scope examples"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Calvin",
+  "a": {
+   "name": "Calvin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "deterministic transaction protocol from the Calvin paper; in the bank Inbox and scope examples"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TicToc",
+  "a": {
+   "name": "TicToc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "data-driven timestamp OCC protocol from its paper; in the bank Inbox"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ERMIA",
+  "a": {
+   "name": "ERMIA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "MVCC/OCC protocol from its paper; in the bank Inbox"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

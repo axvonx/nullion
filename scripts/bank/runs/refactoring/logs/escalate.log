@@ -1,0 +1,3 @@
+--- gemini via claude:claude-haiku-5-5 call, 10s, exit 0, prompt 4014 chars, stdout 480 chars
+{"files": {"scripts/bank/mined/refactoring/resolved-candidates.json": {"refactoring": [{"name": "Replace Nested Conditional with Guard Clauses", "aliases": ["Convert to Guarded Return"], "judge": "npe", "why": "Fowler catalogue name in scope; IDE variant as alias"}, {"name": "Invert If", "aliases": [], "judge": "npe", "confidence": "low", "why": "IDE menu refactoring name in scope; evidence is only a command ID"}]}, "scripts/bank/mined/refactoring/resolved-aliases.json": {}}}
+stderr: usage: 4845 in, 1910 out

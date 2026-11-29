@@ -1,0 +1,40 @@
+{
+  "state-management-library": [
+    {
+      "name": "Vuex",
+      "aliases": [],
+      "judge": "off-by-one",
+      "why": "Vue's framework-bound store, named in the scope's sub-kinds and examples (evidence: memory, no source line; the owner's scope spec names it)"
+    },
+    {
+      "name": "Recoil",
+      "aliases": [],
+      "judge": "npe",
+      "why": "Meta's atomic store, named in the scope's examples (npe) and the bank Inbox (evidence: memory, no source line)"
+    },
+    {
+      "name": "Nanostores",
+      "aliases": [],
+      "judge": "leak",
+      "why": "atomic store, named in the scope's examples (leak) and the bank Inbox (evidence: memory, no source line)"
+    },
+    {
+      "name": "Fulcro",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Clojure/ClojureScript full-stack library whose client-side normalized database holds app state for components; a named library in the awesome-react registry (batch-00 line 124 'fulcro'). Deep internals, so heisenbug"
+    },
+    {
+      "name": "Flux",
+      "aliases": ["vue-flux"],
+      "judge": "npe",
+      "why": "Facebook's unidirectional store architecture, a named design the scope lists as a Flux-style store; vue-flux (batch-01 line 1024) is a Vue binding of it, so it is an alias, not a second entry"
+    },
+    {
+      "name": "SWRV",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Vue's separately packaged SWR server-state cache (batch-02 line 288 'SWRV'); the scope puts SWR-style caches in, and a named package is its own entry. Note: SWR itself is a separate candidate, so the two must not be merged here"
+    }
+  ]
+}

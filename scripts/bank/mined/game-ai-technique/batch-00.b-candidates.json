@@ -1,86 +1,15 @@
 {
  "game-ai-technique": [
   {
-   "name": "navigation mesh",
+   "name": "Recast/Detour",
    "aliases": [
-    "navmesh"
+    "Detour"
    ],
    "judge": "npe",
-   "evidence": "DetourNavMesh (file name, Detour source)",
-   "why": "navmesh: scope sub-kind, Detour source"
-  },
-  {
-   "name": "finite state machine",
-   "aliases": [
-    "FSM"
-   ],
-   "judge": "off-by-one",
-   "evidence": "memory (no source)",
-   "why": "classic decision structure"
-  },
-  {
-   "name": "behavior tree",
-   "aliases": [
-    "behaviour tree"
-   ],
-   "judge": "npe",
-   "evidence": "memory (no source)",
-   "why": "standard game-dev decision structure"
-  },
-  {
-   "name": "utility AI",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "memory (no source)",
-   "why": "named scoring-based decision approach"
-  },
-  {
-   "name": "goal-oriented action planning",
-   "aliases": [
-    "GOAP"
-   ],
-   "judge": "npe",
-   "evidence": "memory (no source)",
-   "why": "named planning architecture"
-  },
-  {
-   "name": "hierarchical task network",
-   "aliases": [
-    "HTN",
-    "HTN planning"
-   ],
-   "judge": "race",
-   "evidence": "memory (no source)",
-   "why": "named planning formalism"
-  },
-  {
-   "name": "flocking",
-   "aliases": [
-    "boids",
-    "boids flocking"
-   ],
-   "judge": "off-by-one",
-   "evidence": "memory (no source)",
-   "why": "Reynolds boids steering"
-  },
-  {
-   "name": "Monte Carlo tree search",
-   "aliases": [
-    "MCTS"
-   ],
-   "judge": "npe",
-   "evidence": "memory (no source)",
-   "why": "named search algorithm"
+   "evidence": "Detour/Include file names: DetourNavMesh, DetourNavMeshBuilder",
+   "why": "Scope-listed navmesh library; named tooling"
   }
  ],
- "womm_candidates": [
-  "utility AI",
-  "goal-oriented action planning",
-  "hierarchical task network"
- ],
- "bitflip_candidates": [
-  "flocking",
-  "hierarchical task network",
-  "goal-oriented action planning"
- ]
+ "womm_candidates": [],
+ "bitflip_candidates": []
 }

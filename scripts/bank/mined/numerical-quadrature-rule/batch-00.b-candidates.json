@@ -1,0 +1,98 @@
+{
+ "numerical-quadrature-rule": [
+  {
+   "name": "trapezoidal rule",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "trapezoidal (boostorg/math quadrature file names)",
+   "why": "Newton-Cotes rule everyone knows"
+  },
+  {
+   "name": "Gauss-Legendre quadrature",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gauss (boostorg/math quadrature file names)",
+   "why": "standard Gaussian rule"
+  },
+  {
+   "name": "Gauss-Hermite quadrature",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gauss_hermite (boostorg/math quadrature file names)",
+   "why": "named Gaussian rule for weight exp(-x^2)"
+  },
+  {
+   "name": "Gauss-Laguerre quadrature",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gauss_laguerre (boostorg/math quadrature file names)",
+   "why": "named Gaussian rule for semi-infinite ranges"
+  },
+  {
+   "name": "Gauss-Jacobi quadrature",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gauss_jacobi (boostorg/math quadrature file names)",
+   "why": "specialist Gaussian rule, named in scope"
+  },
+  {
+   "name": "Gauss-Kronrod",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gauss_kronrod (boostorg/math quadrature file names)",
+   "why": "nested error-estimating rule, QUADPACK"
+  },
+  {
+   "name": "tanh-sinh quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tanh_sinh (boostorg/math quadrature file names)",
+   "why": "double-exponential rule, deep internals"
+  },
+  {
+   "name": "exp-sinh quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "exp_sinh (boostorg/math quadrature file names)",
+   "why": "Boost's exponential-sinh rule for half-infinite ranges"
+  },
+  {
+   "name": "sinh-sinh quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sinh_sinh (boostorg/math quadrature file names)",
+   "why": "Boost's sinh-sinh rule for infinite ranges"
+  },
+  {
+   "name": "Ooura Fourier integral quadrature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ooura_fourier_integrals (boostorg/math quadrature file names)",
+   "why": "oscillatory integrand scheme, deep cut"
+  },
+  {
+   "name": "sparse grid quadrature",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sparse_grid (boostorg/math quadrature file names)",
+   "why": "Smolyak-style multidimensional rule"
+  },
+  {
+   "name": "van den Bos rule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "van_den_bos_unit_square (boostorg/math quadrature file names)",
+   "why": "published unit-square cubature table"
+  }
+ ],
+ "womm_candidates": [
+  "tanh-sinh quadrature",
+  "Ooura Fourier integral quadrature",
+  "sparse grid quadrature"
+ ],
+ "bitflip_candidates": [
+  "exp-sinh quadrature",
+  "sinh-sinh quadrature",
+  "van den Bos rule"
+ ]
+}

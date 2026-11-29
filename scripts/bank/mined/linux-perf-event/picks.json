@@ -1,0 +1,18 @@
+{
+ "womm_candidates": [
+  "sched:sched_switch",
+  "sched:sched_waking",
+  "kmem:kmalloc",
+  "bpf-output",
+  "alignment-faults",
+  "cgroup-switches"
+ ],
+ "bitflip_candidates": [
+  "kmem:kmalloc",
+  "sched:sched_waking",
+  "sched:sched_switch",
+  "topdown-fe-bound",
+  "uncore_imc/cas_count_read/",
+  "power/energy-pkg/"
+ ]
+}

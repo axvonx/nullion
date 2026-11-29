@@ -1,0 +1,157 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: storage engine, database.
+
+## storage-engine
+
+16 candidates; 5 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| InnoDB | 0 | 3 | 4 | 0.80 | off-by-one | judge | off-by-one | — |
+| RocksDB | 0 | 1 | 30 | 0.80 | npe | counts | off-by-one | — |
+| MEMORY ⚠ counts said npe | 2 | 768 | 1394 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| Aria | 0 | 1 | 3 | 0.74 | race | judge | race | — |
+| MyRocks | 0 | 1 | 2 | 0.67 | race | judge | race | — |
+| ColumnStore | 0 | 0 | 2 | 0.27 | race | judge | race | — |
+| MyISAM | 0 | 0 | 1 | 0.17 | off-by-one | judge | off-by-one | — |
+| BLACKHOLE | 0 | 0 | 1 | 0.17 | womm | pin | heisenbug | — |
+| Videx | 0 | 0 | 1 | 0.17 | heisenbug | judge | heisenbug | — |
+| NDB Cluster | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
+| TempTable ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Mroonga | 0 | 0 | 0 | 0.00 | womm | pin | heisenbug | — |
+| OQGRAPH | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| MergeTree ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| PostgreSQL heap ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| FederatedX ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): MEMORY (counts said npe, now heisenbug)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## storage-engine
+_Name a storage engine_
+
+Works on my machine:
+- [ ] BLACKHOLE
+- [ ] Mroonga
+- [ ] NDB Cluster
+- [ ] Blackhole
+- [ ] TempTable
+- [ ] other: 
+
+Bit Flip:
+- [ ] OQGRAPH
+- [ ] TempTable
+- [ ] PostgreSQL heap
+- [ ] Maria
+- [ ] Videx
+- [ ] OQGraph
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 44 |
+| harvest | done | 3 |
+| filter | done | 61 |
+| compare | done | 0 |
+| escalate | done | 21 |
+| merge | done | 15 |
+| obvious | done | 17 |
+| recall | failed | 90 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 17/20 also have an acceptable tier. Not members: CSV (Bare name is the CSV file format, which is Out. The MySQL CSV engine exists, but this answer does not name it. Heisenbug is also too deep for a name most people read as a format.).
+
+## Pipeline report
+
+Generated 2026-11-29 02:39 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/storage-engine.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (OQGRAPH; BLACKHOLE, Mroonga, NDB Cluster): the owner vets them
+- scripts/bank/obvious-draft/storage-engine.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 13, pass B kept 14 of 349 harvested lines |
+| obvious coverage | PASS | 8/8 obvious answers accepted |
+| head recall | PASS | 58/59 real probe answers playable (98%); 0 Inbox-only, 1 added to the Inbox; misses: ISAM (design/recall/storage-engine-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | PASS | 35/64 answers have a verified link (55%); prompt link yes |
+| precision | PASS | 19/20 sampled answers are members (95%), 17/20 with acceptable tier |
+| answer count | PASS | 64 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 4 | 4 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 4 | 4 |
+| Memory leak | 5 | 5 |
+| Race condition | 22 | 22 |
+| Heisenbug | 25 | 25 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 1.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## storage-engine
+_Name a storage engine_
+
+Works on my machine:
+- [ ] BLACKHOLE
+- [ ] Mroonga
+- [ ] NDB Cluster
+- [ ] Blackhole
+- [ ] TempTable
+- [ ] other: 
+
+Bit Flip:
+- [ ] OQGRAPH
+- [ ] TempTable
+- [ ] PostgreSQL heap
+- [ ] Maria
+- [ ] Videx
+- [ ] OQGraph
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 44 |
+| harvest | done | 3 |
+| filter | done | 61 |
+| compare | done | 0 |
+| escalate | done | 21 |
+| merge | done | 15 |
+| obvious | done | 17 |
+| recall | done | 9 |
+| dupes | done | 0 |
+| links | done | 34 |
+| precision | done | 27 |
+| report | running |  |

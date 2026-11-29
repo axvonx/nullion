@@ -1,0 +1,16 @@
+--- gemini via claude:claude-haiku-5-5 call, 23s, exit 0, prompt 5043 chars, stdout 1057 chars
+[20:54:59] Kept 4, low 2, dropped 0.
+
+- **Kept:** serializable snapshot isolation (SSI, npe), Silo (npe), Calvin (leak), TicToc (heisenbug). The scope names Silo, Calvin and SSI, and TicToc is a named optimistic protocol from its paper.
+- **Low (to the Inbox):** locks with ordered sharing (heisenbug) and ERMIA (heisenbug). Locks with ordered sharing rests only on a Wikipedia title, and the scope doesn't name it. ERMIA is mainly an engine name; its protocol is SSN on snapshot isolation.
+- **Dropped:** none. Pass b dropped all six.
+
+Silo, Calvin and TicToc have no line in the batch file. Their evidence is "memory (no source)", which the filter prompt allows only for names that are certain to be real.
+
+Files written:
+- `scripts/bank/mined/concurrency-control-protocol/resolved-candidates.json`
+- `scripts/bank/mined/concurrency-control-protocol/resolved-aliases.json` (`{}`)
+
+I could not run the `python3 -I` JSON check because Bash is disabled in this session. I checked the syntax by reading it, so please run the validation before the next stage.
+
+

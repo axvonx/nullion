@@ -1,0 +1,191 @@
+{
+ "linux-perf-event": [
+  {
+   "name": "sched:sched_switch",
+   "aliases": [
+    "sched_switch"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "sched:sched_waking",
+   "aliases": [
+    "sched_waking"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kmem:kmalloc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cycles",
+   "aliases": [
+    "cpu-cycles"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "instructions",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "page-faults",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "context-switches",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "cache-misses",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "branch-misses",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cpu-migrations",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "task-clock",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ref-cycles",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "stalled-cycles-backend",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cache-references",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cpu-clock",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bus-cycles",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "L1-dcache-load-misses",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dTLB-load-misses",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LLC-load-misses",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "node-store-misses",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mem-loads",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "alignment-faults",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "emulation-faults",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bpf-output",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "dummy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cgroup-switches",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "sched:sched_migrate_task",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "block:block_rq_issue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "irq:irq_handler_entry",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "topdown-retiring",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "topdown-fe-bound",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "power/energy-pkg/",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "uncore_imc/cas_count_read/",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "MEM_LOAD_RETIRED.L3_MISS",
+   "aliases": [
+    "Intel MEM_LOAD_RETIRED.L3_MISS"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "linux-perf-event": [
+   "perf"
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+[
+ {
+  "name": "frame of reference",
+  "aliases": [
+   "FOR"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "FPC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Bitshuffle",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "dictionary encoding",
+  "aliases": [
+   "dictionary compression",
+   "dictionary",
+   "dict encoding"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "run-length encoding",
+  "aliases": [
+   "RLE"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Pco",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Front coding",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "FastLanes",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ALP-RD",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Elias-Fano",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "FastPFOR",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Varint-SU",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Simple16",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Elf",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Rice coding",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TSXor",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "patched frame of reference",
+  "aliases": [
+   "PFOR"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Masked VByte",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Chimp128",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ORC RLE v1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

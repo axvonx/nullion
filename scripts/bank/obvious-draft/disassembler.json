@@ -1,0 +1,41 @@
+[
+ {
+  "name": "objdump",
+  "aliases": [
+   "GNU objdump",
+   "binutils objdump"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Ghidra",
+  "aliases": [
+   "NSA Ghidra",
+   "ghidra"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "IDA Pro",
+  "aliases": [
+   "IDA",
+   "Interactive Disassembler"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "javap",
+  "aliases": [
+   "Java Class File Disassembler"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "radare2",
+  "aliases": [
+   "r2",
+   "radare"
+  ],
+  "tier": "npe"
+ }
+]

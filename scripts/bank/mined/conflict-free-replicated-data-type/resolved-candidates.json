@@ -1,0 +1,26 @@
+{
+  "conflict-free-replicated-data-type": [
+    {"name": "G-Counter", "aliases": ["grow-only counter"], "judge": "off-by-one", "why": "named counter design (Shapiro et al. 2011); scope example off-by-one"},
+    {"name": "PN-Counter", "aliases": ["positive-negative counter"], "judge": "off-by-one", "why": "named counter design built from two G-Counters; scope example off-by-one"},
+    {"name": "G-Set", "aliases": ["grow-only set"], "judge": "npe", "why": "named set design; grow-only set is the base CRDT set"},
+    {"name": "OR-Set", "aliases": ["Observed-remove set"], "judge": "off-by-one", "why": "named set design (add wins); scope example off-by-one"},
+    {"name": "LWW-Register", "aliases": ["Last-writer-wins register"], "judge": "off-by-one", "why": "named register design; scope example off-by-one"},
+    {"name": "2P-Set", "aliases": ["Two-phase set"], "judge": "npe", "why": "named set design (removal final); scope example npe"},
+    {"name": "LWW-Element-Set", "aliases": [], "judge": "npe", "why": "named set design; scope example npe"},
+    {"name": "MV-Register", "aliases": ["Multi-value register"], "judge": "npe", "why": "named register design (keeps siblings); scope example npe"},
+    {"name": "RGA", "aliases": ["Replicated Growable Array"], "judge": "npe", "why": "named sequence design (Roh et al.); scope example npe"},
+    {"name": "Logoot", "aliases": [], "judge": "leak", "why": "named sequence design; scope example leak"},
+    {"name": "LSEQ", "aliases": [], "judge": "leak", "why": "named sub-design of the sequence family; scope example leak"},
+    {"name": "Treedoc", "aliases": [], "judge": "leak", "why": "named sequence design (Preguica et al.); scope example leak"},
+    {"name": "Causal Tree", "aliases": [], "judge": "leak", "why": "named sequence design; scope example leak"},
+    {"name": "WOOT", "aliases": ["WithOut Operational Transformation"], "judge": "race", "why": "named text design (Oster et al.); scope example race"},
+    {"name": "YATA", "aliases": ["Yet Another Transformation Approach"], "judge": "race", "why": "named text design used by Yjs; scope example race"},
+    {"name": "Peritext", "aliases": [], "judge": "race", "why": "named rich-text design; scope example race"},
+    {"name": "JSON CRDT", "aliases": [], "judge": "race", "why": "named document design (Kleppmann and Biendonk); scope example race"},
+    {"name": "Riak DT map", "aliases": [], "judge": "heisenbug", "why": "named map design (Riak data types); scope example heisenbug"},
+    {"name": "Bounded counter", "aliases": [], "judge": "heisenbug", "why": "named counter design for numeric invariants (Balegas et al.); scope example heisenbug"},
+    {"name": "Kleppmann's replicated tree", "aliases": [], "judge": "heisenbug", "why": "named tree design with move operations (Kleppmann et al.); scope example heisenbug"},
+    {"name": "CmRDT", "aliases": ["op-based CRDT"], "judge": "race", "why": "named CRDT family (operation-based); scope In"},
+    {"name": "CvRDT", "aliases": ["state-based CRDT"], "judge": "race", "why": "named CRDT family (state-based); scope In"}
+  ]
+}

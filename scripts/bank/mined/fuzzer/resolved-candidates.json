@@ -1,0 +1,31 @@
+{
+  "fuzzer": [
+    {
+      "name": "Pythia",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Research grey-box fuzzer with basic-block guidance; batch-00 has pythia_bb as its fuzzbench fuzzer directory (evidence: pythia_bb). Pass b kept it, pass a dropped it. A named research system, so it counts."
+    },
+    {
+      "name": "bed",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "Bed (Bruteforce Exploit Detector) is a real small dumb fuzzer, packaged as app-fuzz/bed (evidence line). Unsure because the bare word 'bed' is an ordinary English word and the batch line alone does not show it is the fuzzer; a person should confirm the name is worth an answer slot."
+    },
+    {
+      "name": "smtp-fuzz",
+      "aliases": [],
+      "judge": "leak",
+      "confidence": "low",
+      "why": "Protocol fuzzer package app-fuzz/smtp-fuzz (evidence line). Unsure: the name is a generic description ('SMTP fuzzer') of a tool rather than a name experts use for it, so it may fail the named-kind rule."
+    },
+    {
+      "name": "snmp-fuzzer",
+      "aliases": [],
+      "judge": "leak",
+      "confidence": "low",
+      "why": "Protocol fuzzer package app-fuzz/snmp-fuzzer (evidence line). Unsure for the same reason as smtp-fuzz: a descriptive name ('SNMP fuzzer') rather than a distinct project name."
+    }
+  ]
+}

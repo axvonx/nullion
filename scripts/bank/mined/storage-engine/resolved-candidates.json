@@ -1,0 +1,34 @@
+{
+  "storage-engine": [
+    {
+      "name": "MEMORY",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named MySQL in-memory engine (formerly HEAP); scope lists it as Memory (formerly Heap). The former name is left out as an alias because bare 'heap' is a data-structure word."
+    },
+    {
+      "name": "PostgreSQL heap",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "PostgreSQL's table access method named heap; scope sub-kind. Bare 'heap' is a data structure, so it is not an alias."
+    },
+    {
+      "name": "MyRocks",
+      "aliases": [],
+      "judge": "race",
+      "why": "Pluggable MySQL engine on RocksDB, named in scope sub-kinds; the rocksdb storage dir in MariaDB is its plugin."
+    },
+    {
+      "name": "Videx",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named engine shipped in MariaDB's storage dir (videx); a real engine known by its own name."
+    },
+    {
+      "name": "FederatedX",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "Named MariaDB remote-table engine (federatedx storage dir), distinct from FEDERATED."
+    }
+  ]
+}

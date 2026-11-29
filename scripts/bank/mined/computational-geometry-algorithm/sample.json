@@ -1,0 +1,122 @@
+[
+ {
+  "name": "Welzl's algorithm",
+  "aliases": [
+   "Welzl algorithm",
+   "Welzl's smallest enclosing circle"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Badouel intersection algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sutherland–Hodgman algorithm",
+  "aliases": [
+   "Sutherland–Hodgman polygon clipping"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "V-Clip",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Megiddo's prune and search",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lin–Canny",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lee–Schachter",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Reumann–Witkam",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "De Boor's algorithm",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Delaunay tessellation field estimator",
+  "aliases": [
+   "DTFE"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Melkman's algorithm",
+  "aliases": [
+   "Melkman's simple polygon hull"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ramer–Douglas–Peucker algorithm",
+  "aliases": [
+   "Douglas–Peucker",
+   "Douglas-Peucker algorithm",
+   "Ramer-Douglas-Peucker algorithm",
+   "Ramer-Douglas-Peucker"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Chew's first algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Quickhull",
+  "aliases": [
+   "QuickHull algorithm"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Liang–Barsky algorithm",
+  "aliases": [
+   "Liang Barsky"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Cohen–Sutherland algorithm",
+  "aliases": [
+   "Cohen Sutherland"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Incremental Delaunay insertion",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Lawson flip",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Nievergelt–Preparata sweep",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ruppert's refinement",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

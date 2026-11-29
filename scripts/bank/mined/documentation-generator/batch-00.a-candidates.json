@@ -1,0 +1,30 @@
+{
+  "documentation-generator": [
+    {"name": "Doxygen", "aliases": ["doxywizard"], "judge": "off-by-one", "evidence": "Wikipedia Category:Documentation generators: 'Doxygen'; opensuse Development/Tools/Doc Generators: 'doxygen', 'doxywizard'", "why": "source-comment API reference generator for C-family and other languages"},
+    {"name": "Javadoc", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Documentation generators: 'Javadoc'", "why": "Java API reference generator"},
+    {"name": "JSDoc", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Documentation generators: 'JSDoc'", "why": "JavaScript API reference generator"},
+    {"name": "MkDocs", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Documentation generators: 'MkDocs'", "why": "documentation-site builder from Markdown sources"},
+    {"name": "Sphinx", "aliases": ["sphinx documentation generator"], "judge": "off-by-one", "evidence": "Wikipedia Category:Documentation generators: 'Sphinx (documentation generator)'", "why": "documentation-site builder reading reST source trees"},
+    {"name": "Haddock", "aliases": ["haddock software"], "judge": "race", "evidence": "Wikipedia Category:Documentation generators: 'Haddock (software)'", "why": "Haskell API documentation generator, known to Haskell developers"},
+    {"name": "HeaderDoc", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Documentation generators: 'HeaderDoc'", "why": "Apple's header-comment documentation generator for C and Objective-C"},
+    {"name": "NDoc", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Documentation generators: 'NDoc'", "why": "historical .NET API documentation generator"},
+    {"name": "Natural Docs", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Documentation generators: 'Natural Docs'", "why": "multi-language comment-based documentation generator"},
+    {"name": "pdoc", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Documentation generators: 'Pdoc'", "why": "Python documentation generator from docstrings"},
+    {"name": "pydoc", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Documentation generators: 'Pydoc'", "why": "Python's built-in documentation generator"},
+    {"name": "phpDocumentor", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Documentation generators: 'PhpDocumentor'", "why": "PHP API documentation generator"},
+    {"name": "RDoc", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Documentation generators: 'RDoc'", "why": "Ruby's built-in documentation generator"},
+    {"name": "ROBODoc", "aliases": [], "judge": "race", "evidence": "Wikipedia Category:Documentation generators: 'ROBODoc'", "why": "historical header-comment generator for C, Pascal and others"},
+    {"name": "Sandcastle", "aliases": ["Sandcastle software"], "judge": "race", "evidence": "Wikipedia Category:Documentation generators: 'Sandcastle (software)'", "why": "Microsoft .NET documentation generator"},
+    {"name": "VBdocman", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia Category:Documentation generators: 'VBdocman'", "why": "Visual Basic documentation generator"},
+    {"name": "YARD", "aliases": ["YARD software"], "judge": "npe", "evidence": "Wikipedia Category:Documentation generators: 'YARD (software)'", "why": "Ruby API documentation generator"},
+    {"name": "help2man", "aliases": [], "judge": "npe", "evidence": "opensuse Development/Tools/Doc Generators: 'help2man'", "why": "man page generator from --help output"},
+    {"name": "txt2man", "aliases": [], "judge": "heisenbug", "evidence": "opensuse Development/Tools/Doc Generators: 'txt2man'", "why": "man page generator from plain text"},
+    {"name": "xmltoman", "aliases": [], "judge": "heisenbug", "evidence": "opensuse Development/Tools/Doc Generators: 'xmltoman'", "why": "man page generator from XML sources"},
+    {"name": "mandown", "aliases": [], "judge": "heisenbug", "evidence": "Repology alt_p11 and opensuse Development/Tools/Doc Generators: 'mandown'", "why": "man page generator from Markdown"},
+    {"name": "scdoc", "aliases": [], "judge": "race", "evidence": "opensuse Development/Tools/Doc Generators: 'scdoc'", "why": "small man page generator from its own markup"},
+    {"name": "mdBook", "aliases": ["mdbook"], "judge": "leak", "evidence": "Repology altsisyphus Development/Documentation: 'mdbook'", "why": "Rust book-style documentation site builder"},
+    {"name": "DITA Open Toolkit", "aliases": ["dita-ot"], "judge": "race", "evidence": "Repology altsisyphus Development/Documentation: 'dita-ot'", "why": "DITA publishing toolkit that builds documentation from DITA source"}
+  ],
+  "womm_candidates": ["Haddock", "Natural Docs", "ROBODoc"],
+  "bitflip_candidates": ["scdoc", "xmltoman", "VBdocman"]
+}

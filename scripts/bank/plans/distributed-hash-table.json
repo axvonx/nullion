@@ -1,0 +1,64 @@
+{
+ "listings": [
+  {
+   "repo": "apache/cassandra",
+   "path": "src/java/org/apache/cassandra/dht",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "consistent hashing",
+  "hash ring",
+  "overlay"
+ ],
+ "trees": [
+  "kernel",
+  "src/postgres",
+  "src/redis",
+  "src/cpython"
+ ],
+ "wiki": [
+  "Category:Hashing"
+ ],
+ "covers": {
+  "Ring-based DHTs": [
+   "Category:Hashing",
+   "apache/cassandra/src/java/org/apache/cassandra/dht",
+   "kernel"
+  ],
+  "Content-addressed and P2P networks": [
+   "Category:Hashing",
+   "kernel"
+  ],
+  "CAN-style and coordinate-space DHTs": [
+   "Category:Hashing",
+   "kernel"
+  ],
+  "Hypercube and skip-graph overlays": [
+   "Category:Hashing",
+   "kernel"
+  ],
+  "Distributed storage DHTs": [
+   "apache/cassandra/src/java/org/apache/cassandra/dht",
+   "Category:Hashing",
+   "src/redis"
+  ],
+  "Consistent-hashing primitives": [
+   "Category:Hashing",
+   "apache/cassandra/src/java/org/apache/cassandra/dht",
+   "src/postgres"
+  ],
+  "Membership and routing protocols used inside DHTs": [
+   "src/redis",
+   "kernel"
+  ],
+  "Named DHT systems and services": [
+   "Category:Hashing",
+   "kernel"
+  ]
+ },
+ "context": [
+  "hash",
+  "DHT"
+ ]
+}

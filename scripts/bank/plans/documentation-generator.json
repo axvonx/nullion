@@ -1,0 +1,91 @@
+{
+ "heads": [
+  "documentation generator",
+  "doc generator",
+  "docgen",
+  "doc builder"
+ ],
+ "trees": [
+  "kernel",
+  "src/rust",
+  "src/openjdk",
+  "src/cpython",
+  "src/llvm",
+  "src/systemd",
+  "src/freebsd",
+  "src/postgres",
+  "src/windows-driver-docs"
+ ],
+ "repology": [
+  {
+   "repo": "alt_p11",
+   "category": "Documentation"
+  },
+  {
+   "repo": "opensuse_leap_15_6",
+   "category": "Development/Tools/Doc Generators"
+  },
+  {
+   "repo": "altsisyphus",
+   "category": "Development/Documentation"
+  },
+  {
+   "repo": "opensuse_leap_15_5",
+   "category": "Documentation/Other"
+  }
+ ],
+ "wiki": [
+  "Category:Documentation generators",
+  "Category:Free documentation generators"
+ ],
+ "covers": {
+  "source-comment API references": [
+   "Category:Documentation generators",
+   "Category:Free documentation generators",
+   "src/rust",
+   "src/openjdk",
+   "alt_p11"
+  ],
+  "documentation-site builders": [
+   "Category:Free documentation generators",
+   "src/cpython",
+   "src/rust",
+   "opensuse_leap_15_6"
+  ],
+  "man-page generators": [
+   "src/freebsd",
+   "Category:Documentation generators",
+   "alt_p11"
+  ],
+  "info-manual builders": [
+   "Category:Free documentation generators",
+   "altsisyphus",
+   "opensuse_leap_15_5"
+  ],
+  "API-spec renderers": [
+   "Category:Documentation generators",
+   "alt_p11",
+   "opensuse_leap_15_6"
+  ],
+  "language-specific historical generators": [
+   "Category:Documentation generators",
+   "Category:Free documentation generators",
+   "src/cpython",
+   "src/openjdk"
+  ],
+  "C-library documentation": [
+   "src/llvm",
+   "src/systemd",
+   "Category:Free documentation generators",
+   "altsisyphus"
+  ],
+  "Microsoft and .NET generators": [
+   "src/windows-driver-docs",
+   "Category:Documentation generators",
+   "Category:Free documentation generators"
+  ]
+ },
+ "context": [
+  "documentation"
+ ]
+}

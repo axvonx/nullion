@@ -1,0 +1,63 @@
+drafted scripts/bank/scopes/git-hosting-service.md (LLM draft: the owner vetoes)
+
+== pipeline git-hosting-service: scripts/bank/pipeline.py git-hosting-service
+[git-hosting-service] plan: running...
+[git-hosting-service] plan: done in 15s
+[git-hosting-service] harvest: running...
+[git-hosting-service] harvest: done in 9s
+[git-hosting-service] filter: running...
+  git-hosting-service: batch-00.a: 13 kept
+  git-hosting-service: batch-00.b: 13 kept
+[git-hosting-service] filter: done in 28s
+[git-hosting-service] compare: running...
+[git-hosting-service] compare: done in 0s
+[git-hosting-service] escalate: running...
+[git-hosting-service] escalate: done in 0s
+[git-hosting-service] merge: running...
+[git-hosting-service] merge: done in 9s
+[git-hosting-service] obvious: running...
+[git-hosting-service] obvious: done in 22s
+[git-hosting-service] recall: running...
+
+PIPELINE FAILED: haiku failed after 2 attempts: ValueError: object for 'CollabNet TeamForge' missing or out of order
+!! git-hosting-service: recall failed (haiku failed after 2 attempts: ValueError: object for 'CollabNet TeamForge' missing or out of order); rerunning once as is
+
+== pipeline git-hosting-service (retry): scripts/bank/pipeline.py git-hosting-service
+[git-hosting-service] plan: done (skipped)
+[git-hosting-service] harvest: done (skipped)
+[git-hosting-service] filter: done (skipped)
+[git-hosting-service] compare: done (skipped)
+[git-hosting-service] escalate: done (skipped)
+[git-hosting-service] merge: done (skipped)
+[git-hosting-service] obvious: done (skipped)
+[git-hosting-service] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 12/57 real probe answers playable (21%); 2 Inbox-only, 43 added to the Inbox; misses: SourceHut, Savannah, GitHub Enterprise, Azure Repos, AWS CodeCommit, Google Code, Bitbucket Server, Gerrit, Gogs, GitLab CE, GitLab EE, Phabricator ... (design/recall/git-hosting-service-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! git-hosting-service: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox git-hosting-service: scripts/bank/promote-inbox.py git-hosting-service
+git-hosting-service: 45 promoted
+45 Inbox lines promoted
+
+== pipeline git-hosting-service (from recall): scripts/bank/pipeline.py git-hosting-service --from recall
+[git-hosting-service] plan: done (skipped)
+[git-hosting-service] harvest: done (skipped)
+[git-hosting-service] filter: done (skipped)
+[git-hosting-service] compare: done (skipped)
+[git-hosting-service] escalate: done (skipped)
+[git-hosting-service] merge: done (skipped)
+[git-hosting-service] obvious: done (skipped)
+[git-hosting-service] recall: running...
+[git-hosting-service] recall: done in 10s
+[git-hosting-service] dupes: running...
+[git-hosting-service] dupes: done in 0s
+[git-hosting-service] links: running...
+[git-hosting-service] links: done in 28s
+[git-hosting-service] precision: running...
+[git-hosting-service] precision: done in 23s
+[git-hosting-service] report: running...
+[git-hosting-service] report: done in 0s
+[git-hosting-service] COMPLETE (still status: draft). Report: bank/reports/git-hosting-service.md
+[git-hosting-service] NEEDS A LOOK: scripts/bank/plans/git-hosting-service.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[git-hosting-service] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (GForge; Gitorious, Gitee): the owner vets them
+[git-hosting-service] NEEDS A LOOK: scripts/bank/obvious-draft/git-hosting-service.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

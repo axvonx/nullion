@@ -1,0 +1,89 @@
+{
+ "mcmc-sampling-algorithm": [
+  {
+   "name": "Metropolis-Hastings",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TF mcmc file: metropolis_hastings",
+   "why": "Canonical Markov chain sampler."
+  },
+  {
+   "name": "Hamiltonian Monte Carlo",
+   "aliases": [
+    "HMC"
+   ],
+   "judge": "off-by-one",
+   "evidence": "TF mcmc file: hmc",
+   "why": "Gradient-based Markov chain sampler."
+  },
+  {
+   "name": "No-U-Turn Sampler",
+   "aliases": [
+    "NUTS"
+   ],
+   "judge": "npe",
+   "evidence": "TF mcmc file: nuts",
+   "why": "Adaptive HMC variant."
+  },
+  {
+   "name": "slice sampling",
+   "aliases": [
+    "slice sampler"
+   ],
+   "judge": "npe",
+   "evidence": "TF mcmc file: slice_sampler_kernel",
+   "why": "Auxiliary-variable sampler many know."
+  },
+  {
+   "name": "random-walk Metropolis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TF mcmc file: random_walk_metropolis",
+   "why": "Named Metropolis variant."
+  },
+  {
+   "name": "replica exchange",
+   "aliases": [
+    "replica exchange MC"
+   ],
+   "judge": "race",
+   "evidence": "TF mcmc file: replica_exchange_mc",
+   "why": "Tempering method; specialists know it."
+  },
+  {
+   "name": "Metropolis-adjusted Langevin algorithm",
+   "aliases": [
+    "MALA"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Sampling category: Metropolis-adjusted Langevin algorithm",
+   "why": "Gradient-based sampler; systems folks know."
+  },
+  {
+   "name": "Preconditioned Crank–Nicolson algorithm",
+   "aliases": [
+    "pCN"
+   ],
+   "judge": "race",
+   "evidence": "Wikipedia Sampling category: Preconditioned Crank–Nicolson algorithm",
+   "why": "Infinite-dimensional sampler; specialists know."
+  },
+  {
+   "name": "Demon algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Sampling category: Demon algorithm",
+   "why": "Physics microcanonical Markov sampler; deep cut."
+  }
+ ],
+ "womm_candidates": [
+  "Preconditioned Crank–Nicolson algorithm",
+  "Metropolis-adjusted Langevin algorithm",
+  "Demon algorithm"
+ ],
+ "bitflip_candidates": [
+  "replica exchange",
+  "random-walk Metropolis",
+  "slice sampling"
+ ]
+}

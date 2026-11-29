@@ -1,0 +1,102 @@
+{
+ "802.11": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core IEEE 802.11 WLAN standard; off-by-one tier fits."
+ },
+ "Energy-Efficient Ethernet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Common name of the IEEE 802.3az amendment; race tier is plausible."
+ },
+ "802.11n": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 802.11 amendment; npe tier fits."
+ },
+ "802.15.6": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real IEEE 802.15.6 body-area-network standard; specialist tier is plausible."
+ },
+ "802.1Q": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real VLAN tagging standard; off-by-one tier fits."
+ },
+ "802.2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real IEEE 802.2 LLC standard; leak tier fits."
+ },
+ "802.16m": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real WiMAX Release 2 amendment; deep tier is plausible."
+ },
+ "Audio Video Bridging": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Common name for the IEEE 802.1 AVB standards family; race tier is plausible."
+ },
+ "802.11ac": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 802.11 amendment; npe tier fits."
+ },
+ "802.11d": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 802.11 regulatory-domain amendment; race tier is plausible."
+ },
+ "802.1aq": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Shortest Path Bridging amendment; race tier is plausible."
+ },
+ "802.11y": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 2008 802.11 amendment; heisenbug tier is plausible."
+ },
+ "Provider Backbone Bridge Traffic Engineering": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Common name of IEEE 802.1Qay (PBB-TE); heisenbug tier is plausible."
+ },
+ "802.11ay": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 60 GHz 802.11 amendment; heisenbug tier is plausible."
+ },
+ "802.3bz": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real multi-gig amendment, but scope places it in the race tier, not npe."
+ },
+ "802.1": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Bare 802.1 names a working group, not a specific standard; existence as a standard is unclear."
+ },
+ "Gigabit Ethernet": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Common name for the 802.3z/802.3ab family; a memory-leak tier is too deep for a widely known name."
+ },
+ "802.11u": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real 2011 802.11 amendment (external network interworking); race tier is plausible."
+ },
+ "802.1p": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real priority-tagging standard listed as an alias; leak tier is plausible."
+ },
+ "10BROAD36": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real historical 802.3 broadband PHY name; heisenbug tier is plausible."
+ }
+}

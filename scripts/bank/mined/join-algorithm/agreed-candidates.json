@@ -1,0 +1,48 @@
+{
+ "join-algorithm": [
+  {
+   "name": "hash join",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "nested-loop join",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "sort-merge join",
+   "aliases": [
+    "merge join"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "broadcast hash join",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "block nested-loop join",
+   "aliases": [
+    "blockwise nested loop join"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "shuffled hash join",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "piecewise merge join",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IEJoin",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

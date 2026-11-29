@@ -1,0 +1,265 @@
+{
+ "acpi-table": [
+  {
+   "name": "DSDT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "dsdt table",
+   "why": "main AML namespace definition block"
+  },
+  {
+   "name": "MADT",
+   "aliases": [
+    "apic description table"
+   ],
+   "judge": "off-by-one",
+   "evidence": "apic description table",
+   "why": "interrupt controller topology table"
+  },
+  {
+   "name": "SSDT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ssdt table",
+   "why": "supplementary AML definition block"
+  },
+  {
+   "name": "SRAT",
+   "aliases": [
+    "resource affinity table"
+   ],
+   "judge": "npe",
+   "evidence": "srat table",
+   "why": "NUMA affinity table"
+  },
+  {
+   "name": "MCFG",
+   "aliases": [
+    "mapped configuration table"
+   ],
+   "judge": "npe",
+   "evidence": "mcfg table",
+   "why": "PCIe config space base table"
+  },
+  {
+   "name": "DMAR",
+   "aliases": [
+    "dma remapping table"
+   ],
+   "judge": "npe",
+   "evidence": "dma remapping table",
+   "why": "Intel VT-d IOMMU table"
+  },
+  {
+   "name": "HPET",
+   "aliases": [
+    "event timer table"
+   ],
+   "judge": "npe",
+   "evidence": "event timer table",
+   "why": "high precision event timer table"
+  },
+  {
+   "name": "BERT",
+   "aliases": [
+    "error record table"
+   ],
+   "judge": "race",
+   "evidence": "error record table",
+   "why": "boot error reporting table"
+  },
+  {
+   "name": "GTDT",
+   "aliases": [
+    "timer description table"
+   ],
+   "judge": "race",
+   "evidence": "timer description table",
+   "why": "ARM generic timer table"
+  },
+  {
+   "name": "HEST",
+   "aliases": [
+    "error source table"
+   ],
+   "judge": "race",
+   "evidence": "error source table",
+   "why": "hardware error source table"
+  },
+  {
+   "name": "ERST",
+   "aliases": [
+    "record serialization table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "record serialization table",
+   "why": "error record serialization table"
+  },
+  {
+   "name": "SLIT",
+   "aliases": [
+    "locality information table",
+    "distance information table"
+   ],
+   "judge": "leak",
+   "evidence": "locality information table",
+   "why": "NUMA distance table"
+  },
+  {
+   "name": "PPTT",
+   "aliases": [
+    "properties topology table"
+   ],
+   "judge": "leak",
+   "evidence": "properties topology table",
+   "why": "processor topology table"
+  },
+  {
+   "name": "SPCR",
+   "aliases": [
+    "console redirection table"
+   ],
+   "judge": "leak",
+   "evidence": "console redirection table",
+   "why": "serial console table"
+  },
+  {
+   "name": "DBG2",
+   "aliases": [
+    "debug port table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "debug port table",
+   "why": "debug port table, version 2"
+  },
+  {
+   "name": "MSDM",
+   "aliases": [
+    "data management table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "data management table",
+   "why": "vendor-defined data management table"
+  },
+  {
+   "name": "SLIC",
+   "aliases": [
+    "software licensing table",
+    "licensing table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "software licensing table",
+   "why": "OEM licensing table"
+  },
+  {
+   "name": "BOOT",
+   "aliases": [
+    "boot flag table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "boot flag table",
+   "why": "simple boot flag table"
+  },
+  {
+   "name": "FPDT",
+   "aliases": [
+    "performance data table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "performance data table",
+   "why": "firmware performance data table"
+  },
+  {
+   "name": "MAT",
+   "aliases": [
+    "memory attribute table",
+    "memory attributes table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory attribute table",
+   "why": "memory attributes table, ACPI 6 era"
+  },
+  {
+   "name": "PCCT",
+   "aliases": [
+    "communications channel table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "communications channel table",
+   "why": "platform communications channel table"
+  },
+  {
+   "name": "PMTT",
+   "aliases": [
+    "memory topology table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory topology table",
+   "why": "platform memory topology table"
+  },
+  {
+   "name": "RAS2",
+   "aliases": [
+    "ras2 feature table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ras2 feature table",
+   "why": "RAS2 feature table"
+  },
+  {
+   "name": "RASF",
+   "aliases": [
+    "ras feature table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ras feature table",
+   "why": "RAS feature table"
+  },
+  {
+   "name": "MPST",
+   "aliases": [
+    "power state table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "power state table",
+   "why": "memory power state table"
+  },
+  {
+   "name": "PBT",
+   "aliases": [
+    "platform binary table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "platform binary table",
+   "why": "platform binary table, ACPI 6 era"
+  },
+  {
+   "name": "RSDP",
+   "aliases": [
+    "rsdp table"
+   ],
+   "judge": "npe",
+   "evidence": "rsdp table",
+   "why": "root pointer entry point"
+  },
+  {
+   "name": "EINJ",
+   "aliases": [
+    "error injection table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "error injection table",
+   "why": "error injection table, ACPI 5 era"
+  }
+ ],
+ "womm_candidates": [
+  "SLIC",
+  "MSDM",
+  "PCCT"
+ ],
+ "bitflip_candidates": [
+  "PMTT",
+  "MPST",
+  "RASF"
+ ]
+}

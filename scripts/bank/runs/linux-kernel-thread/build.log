@@ -1,0 +1,68 @@
+drafted scripts/bank/scopes/linux-kernel-thread.md (LLM draft: the owner vetoes)
+
+== pipeline linux-kernel-thread: scripts/bank/pipeline.py linux-kernel-thread
+[linux-kernel-thread] plan: running...
+[linux-kernel-thread] plan: done in 34s
+[linux-kernel-thread] harvest: running...
+[linux-kernel-thread] harvest: done in 10s
+[linux-kernel-thread] filter: running...
+  linux-kernel-thread: batch-00.a: 6 kept
+  linux-kernel-thread: batch-00.b: 5 kept
+[linux-kernel-thread] filter: done in 70s
+[linux-kernel-thread] compare: running...
+[linux-kernel-thread] compare: done in 0s
+[linux-kernel-thread] escalate: running...
+[linux-kernel-thread] escalate: done in 16s
+[linux-kernel-thread] merge: running...
+
+PIPELINE FAILED: linux-kernel-thread: only 7 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+!! linux-kernel-thread: its plan's sources failed at merge (linux-kernel-thread: only 7 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun wi); redrafting the plan once
+
+== pipeline linux-kernel-thread (new plan): scripts/bank/pipeline.py linux-kernel-thread --from plan --force
+[linux-kernel-thread] plan: running...
+[linux-kernel-thread] plan: done in 51s
+[linux-kernel-thread] harvest: running...
+[linux-kernel-thread] harvest: done in 12s
+[linux-kernel-thread] filter: running...
+  linux-kernel-thread: batch-00.b: 26 kept
+  linux-kernel-thread: batch-00.a: 2 kept
+[linux-kernel-thread] filter: done in 66s
+[linux-kernel-thread] compare: running...
+[linux-kernel-thread] compare: done in 0s
+[linux-kernel-thread] escalate: running...
+[linux-kernel-thread] escalate: done in 32s
+[linux-kernel-thread] merge: running...
+[linux-kernel-thread] merge: done in 9s
+[linux-kernel-thread] obvious: running...
+[linux-kernel-thread] obvious: done in 25s
+[linux-kernel-thread] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 26/59 real probe answers playable (44%); 0 Inbox-only, 33 added to the Inbox; misses: kmemleak, cpuhp, idle_inject, khubd, xfsaild, kmpath_rdacd, ecryptfs-kthread, rcuog, rcuop, rcu_tasks_kthread, rcu_tasks_trace_kthread, rcu_tasks_rude_kthread ... (design/recall/linux-kernel-thread-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! linux-kernel-thread: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox linux-kernel-thread: scripts/bank/promote-inbox.py linux-kernel-thread
+linux-kernel-thread: 33 promoted
+33 Inbox lines promoted
+
+== pipeline linux-kernel-thread (from recall): scripts/bank/pipeline.py linux-kernel-thread --from recall
+[linux-kernel-thread] plan: done (skipped)
+[linux-kernel-thread] harvest: done (skipped)
+[linux-kernel-thread] filter: done (skipped)
+[linux-kernel-thread] compare: done (skipped)
+[linux-kernel-thread] escalate: done (skipped)
+[linux-kernel-thread] merge: done (skipped)
+[linux-kernel-thread] obvious: done (skipped)
+[linux-kernel-thread] recall: running...
+[linux-kernel-thread] recall: done in 8s
+[linux-kernel-thread] dupes: running...
+[linux-kernel-thread] dupes: done in 0s
+[linux-kernel-thread] links: running...
+[linux-kernel-thread] links: done in 27s
+[linux-kernel-thread] precision: running...
+[linux-kernel-thread] precision: done in 30s
+[linux-kernel-thread] report: running...
+[linux-kernel-thread] report: done in 0s
+[linux-kernel-thread] COMPLETE (still status: draft). Report: bank/reports/linux-kernel-thread.md
+[linux-kernel-thread] NEEDS A LOOK: scripts/bank/plans/linux-kernel-thread.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[linux-kernel-thread] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (kpsmoused; khugepaged, watchdog): the owner vets them
+[linux-kernel-thread] NEEDS A LOOK: scripts/bank/obvious-draft/linux-kernel-thread.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

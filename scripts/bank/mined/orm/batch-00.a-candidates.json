@@ -1,0 +1,27 @@
+{
+  "orm": [
+    {
+      "name": "Hibernate",
+      "aliases": [],
+      "judge": "off-by-one",
+      "evidence": "libhibernate3-java",
+      "why": "named ORM by its library name (Debian package for Hibernate 3); the obvious first answer"
+    },
+    {
+      "name": "OpenJPA",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "openjpa",
+      "why": "Apache JPA ORM, in the scope's JVM ORM examples"
+    },
+    {
+      "name": "EclipseLink",
+      "aliases": [],
+      "judge": "leak",
+      "evidence": "eclipselink",
+      "why": "Eclipse JPA ORM and the JPA reference implementation; the spec packages (eclipselink-jpa-2.1-spec, geronimo-jpa-2.0-spec) are not aliases"
+    }
+  ],
+  "womm_candidates": ["OpenJPA", "EclipseLink"],
+  "bitflip_candidates": ["OpenJPA", "EclipseLink"]
+}

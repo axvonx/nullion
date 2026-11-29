@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 24s, exit 0, prompt 1866 chars, stdout 277 chars
+[20:51:51] 63
+
+I couldn't run the validation command because this session has no shell tool. I counted the keys in the written file instead, and they match the 63 answers in the batch. The URLs weren't checked against the network, so the pipeline's link check is still to run.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py orm  [1s, exit 0]
+wikipedia 8/8
+17/63 answers linked across 1 categories
+dropped as broken: {}
+43 links on other hosts left out → design/links/review.txt
+

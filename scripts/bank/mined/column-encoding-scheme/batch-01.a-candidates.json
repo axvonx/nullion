@@ -1,0 +1,20 @@
+{
+  "column-encoding-scheme": [
+    {
+      "name": "run-length encoding",
+      "aliases": ["run length encoding"],
+      "judge": "off-by-one",
+      "evidence": "kernel: \"run length encoding\" (3 files)",
+      "why": "named run-length sub-kind; the hyphenated form is the same name, so the spaced phrase is an alias"
+    },
+    {
+      "name": "delta encoding",
+      "aliases": [],
+      "judge": "off-by-one",
+      "evidence": "kernel: \"delta encoding\" (2 files)",
+      "why": "named delta sub-kind of the scope spec; the kernel use is generic prose, so the scope's In list carries it"
+    }
+  ],
+  "womm_candidates": [],
+  "bitflip_candidates": []
+}

@@ -1,0 +1,102 @@
+{
+ "Waxeye": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real PEG parser generator. Batch line not checked: no file access in this session."
+ },
+ "SYNTAX": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Unsure a tool with this exact name exists; the bare uppercase word is generic and could be a prose fragment. Batch line not checked."
+ },
+ "yecc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Erlang's LALR parser generator, named in Erlang docs; specialist tier fits. Batch line not checked."
+ },
+ "Nearley": {
+  "member": true,
+  "tier_ok": true,
+  "why": "General Earley-based JavaScript parser generator; memory-leak tier matches the scope's example. Batch line not checked."
+ },
+ "Jay": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Java LALR parser generator, a Berkeley-yacc port; deep-internals tier fits. Batch line not checked."
+ },
+ "Eli": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Eli compiler construction system includes parser generation from grammars; deep tier fits. Borderline as a whole-system name. Batch line not checked."
+ },
+ "ocamlyacc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "OCaml's yacc-style LALR generator, named in the scope's sub-kinds; specialist tier fits. Batch line not checked."
+ },
+ "ANTLR": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real and in scope, but the scope examples put ANTLR at off-by-one (nearly everyone names it first), not npe. Alias 'ANTLR4' is a version name of the same entry, so it is an alias. Batch line not checked."
+ },
+ "Coco/R": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real LL(1) generator (Mössenböck), named in the scope; specialist tier fits. Batch line not checked."
+ },
+ "GOLD Parser": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real parser generator (Devin Cook's GOLD system); specialist tier fits. Alias 'GOLD' is a common English word and should be dropped. Batch line not checked."
+ },
+ "Rascal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Language workbench whose parser generation is named in the scope's In list; specialist tier fits. Batch line not checked."
+ },
+ "Spirit Parser Framework": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Boost.Spirit is a C++ parser-combinator library that builds parsers at compile time from expressions. The scope's Out list excludes parser combinators. The scope's 'Spirit's grammar tools' sub-kind conflicts with this and should be settled by the owner. Batch line not checked."
+ },
+ "PLY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Python Lex-Yacc; it generates LALR tables from grammar functions, and it is a known tool among Python developers. Memory-leak tier fits. Batch line not checked."
+ },
+ "Grammar-Kit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IntelliJ plugin that generates parsers from BNF-style grammars; deep-internals tier fits. Batch line not checked."
+ },
+ "Pegen": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CPython's PEG parser generator, used to build the Python parser; specialist tier fits. Batch line not checked."
+ },
+ "pigeon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Go PEG parser generator (mna/pigeon); obscure, deep tier fits. Batch line not checked."
+ },
+ "Pest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Rust PEG parser generator (pest.rs) via derive macro; specialist tier fits. Batch line not checked."
+ },
+ "TWS": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Cannot confirm a parser generator by this name exists; be strict and reject when unsure. Batch line not checked."
+ },
+ "Lemon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SQLite's LALR parser generator; npe tier matches the scope's example. Aliases 'Lemon parser generator' and 'Lemon parser' are phrasings of the same name. Batch line not checked."
+ },
+ "Scannerless Boolean Parser": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Names a parsing approach (scannerless parsing) more than a tool people call by this name; not confident it is a named generator kind. Batch line not checked."
+ }
+}

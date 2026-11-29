@@ -1,0 +1,16 @@
+--- haiku call, 12s, exit 0, prompt 4199 chars, stdout 558 chars
+[20:58:16] ```json
+[
+  {"name": "V8", "aliases": ["Google V8", "v8 engine"], "tier": "off-by-one"},
+  {"name": "SpiderMonkey", "aliases": ["Mozilla SpiderMonkey", "Spider Monkey"], "tier": "off-by-one"},
+  {"name": "JavaScriptCore", "aliases": ["JSCore", "JSC", "WebKit JavaScriptCore"], "tier": "off-by-one"},
+  {"name": "JScript", "aliases": ["Windows Script Host", "Microsoft JScript"], "tier": "npe"},
+  {"name": "QuickJS", "aliases": ["Quick JS", "QuickJS engine"], "tier": "npe"},
+  {"name": "Rhino", "aliases": ["Mozilla Rhino"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py javascript-engine  [0s, exit 0]
+javascript-engine: 7 aliases, 1 new answers, 1 promoted from the Inbox
+

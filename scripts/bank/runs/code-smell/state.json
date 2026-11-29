@@ -3,28 +3,28 @@
  "stages": {
   "plan": {
    "status": "done",
-   "started": "2026-11-28T21:17:55+00:00",
-   "seconds": 76,
-   "finished": "2026-11-28T21:19:11+00:00"
+   "started": "2026-11-29T07:38:32+00:00",
+   "seconds": 14,
+   "finished": "2026-11-29T07:38:46+00:00"
   },
   "harvest": {
    "status": "done",
-   "started": "2026-11-28T21:19:11+00:00",
-   "seconds": 13,
-   "finished": "2026-11-28T21:19:24+00:00"
+   "started": "2026-11-29T07:38:46+00:00",
+   "seconds": 14,
+   "finished": "2026-11-29T07:39:00+00:00"
   },
   "filter": {
    "status": "failed",
-   "started": "2026-11-28T21:19:24+00:00",
-   "seconds": 16,
-   "error": "GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 64 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest"
+   "started": "2026-11-29T07:39:00+00:00",
+   "seconds": 7,
+   "error": "GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 66 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
    "level": "fail",
-   "detail": "pass A kept 0, pass B kept 0 of 64 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest"
+   "detail": "pass A kept 0, pass B kept 0 of 66 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest"
   }
  },
  "warnings": [
@@ -36,8 +36,8 @@
  "plan_origin": "llm-drafted",
  "harvest": {
   "batches": 1,
-  "lines": 64,
-  "summary": "code-smell: 62 mined lines from 11 sources -> 1 batches in scripts/bank/mined/code-smell"
+  "lines": 66,
+  "summary": "code-smell: 64 mined lines from 13 sources -> 1 batches in scripts/bank/mined/code-smell"
  },
  "filter": [
   "batch-00.a: 0 kept",

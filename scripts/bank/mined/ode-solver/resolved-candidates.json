@@ -1,0 +1,50 @@
+{
+ "ode-solver": [
+  {
+   "name": "Modified midpoint method",
+   "aliases": [
+    "Modified midpoint"
+   ],
+   "judge": "heisenbug",
+   "why": "one-step extrapolation building block, named method used in Bulirsch-Stoer"
+  },
+  {
+   "name": "Störmer-Verlet",
+   "aliases": [
+    "Velocity Verlet"
+   ],
+   "judge": "npe",
+   "why": "named symplectic second-order integrator; velocity form is the same method"
+  },
+  {
+   "name": "Symplectic RKN SB3A",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named McLachlan symplectic Runge-Kutta-Nyström method"
+  },
+  {
+   "name": "VODE",
+   "aliases": [],
+   "judge": "race",
+   "why": "named variable-coefficient BDF/Adams Fortran code, listed in scope"
+  },
+  {
+   "name": "ode23s",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named modified Rosenbrock stiff routine in MATLAB/Octave ode suite"
+  },
+  {
+   "name": "ZVODE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named complex-valued variant of VODE"
+  },
+  {
+   "name": "Symplectic Runge-Kutta-Nyström",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named algorithm family of symplectic RKN methods"
+  }
+ ]
+}

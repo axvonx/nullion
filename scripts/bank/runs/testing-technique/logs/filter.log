@@ -1,0 +1,10 @@
+--- haiku call, 69s, exit 0, prompt 22856 chars, stdout 11722 chars
+ "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: 'Lazy systematic unit testing'", "why": "Research-level, obscure"}, {"name": "augmented reality-based testing", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: 'Augmented reality-based testing'", "why": "Niche, research-level"}, {"name": "operational acceptance testing", "aliases": [], "judge": "race", "evidence": "Wikipedia: 'Operational acceptance testing'", "why": "ITIL-era specialist term"}], "womm_candidates": [{"name": "metamorphic testing", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: 'Metamorphic testing'", "why": "Players think it's obscure"}, {"name": "mutation testing", "aliases": [], "judge": "leak", "evidence": "Wikipedia: 'Mutation testing'", "why": "Feels clever, widely reached for"}, {"name": "concolic testing", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: 'Concolic testing'", "why": "Sounds obscure, a common pick"}], "bitflip_candidates": [{"name": "bebugging", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: 'Bebugging'", "why": "Deliberately seeding bugs, delightfully odd"}, {"name": "elementary comparison testing", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: 'Elementary comparison testing'", "why": "Obscure criterion, deep cut"}, {"name": "lazy systematic unit testing", "aliases": [], "judge": "heisenbug", "evidence": "Wikipedia: 'Lazy systematic unit testing'", "why": "Wonderfully paradoxical deep cut"}]}, "aliases": {}}
+
+
+--- gemini via claude:claude-haiku-5-5 call, 118s, exit 0, prompt 7298 chars, stdout 250 chars
+[20:39:22] 85
+
+I could not run the JSON validation (`python3 -I -c "import json;…"`) because this session has no shell tool. Both files are written, but unvalidated. Please run the check on `batch-00.a-candidates.json` and `batch-00.a-aliases.json`.
+
+

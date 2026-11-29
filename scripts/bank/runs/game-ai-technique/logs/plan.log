@@ -34,3 +34,19 @@
 I replaced the rejected `Detour/Source` listing with `recastnavigation/recastnavigation` `Detour/Include` (type `file`). I could not check its entry count from here, since I have no shell or GitHub API access in this session. The other sources are unverified too, and several sub-kinds in `covers` lean on the broad `Category:AI software`.
 
 
+--- gemini via claude:claude-haiku-5-5 call, 40s, exit 0, prompt 16686 chars, stdout 16 chars
+[20:34:40] done
+
+
+!!! attempt 1 rejected: ValueError: listing {'repo': 'recastnavigation/recastnavigation', 'path': 'DetourCrowd/Include', 'type': 'file'} has only 6 entries: not a useful source
+--- gemini via claude:claude-haiku-5-5 call, 13s, exit 0, prompt 16929 chars, stdout 16 chars
+[20:34:55] done
+
+
+--- gemini via claude:claude-haiku-5-5 call, 25s, exit 0, prompt 16753 chars, stdout 1375 chars
+{"files": {"scripts/bank/runs/game-ai-technique/plan.draft.json": {"listings": [{"repo": "DLR-RM/stable-baselines3", "path": "stable_baselines3", "type": "dir"}, {"repo": "ray-project/ray", "path": "rllib/algorithms", "type": "dir"}, {"repo": "openai/baselines", "path": "baselines", "type": "dir"}, {"repo": "google-deepmind/open_spiel", "path": "open_spiel/python/algorithms", "type": "file"}, {"repo": "recastnavigation/recastnavigation", "path": "Detour/Include", "type": "file"}], "wiki": ["Category:AI software"], "covers": {"search and planning": ["google-deepmind/open_spiel/open_spiel/python/algorithms", "openai/baselines/baselines", "Category:AI software"], "decision structures": ["Category:AI software"], "steering and movement": ["recastnavigation/recastnavigation/Detour/Include", "Category:AI software"], "learning-based": ["DLR-RM/stable-baselines3/stable_baselines3", "ray-project/ray/rllib/algorithms", "openai/baselines/baselines", "Category:AI software"], "perception and memory": ["Category:AI software"], "procedural and scripted": ["Category:AI software"], "game-theory and opponent modelling": ["google-deepmind/open_spiel/open_spiel/python/algorithms", "Category:AI software"], "tooling and architecture": ["recastnavigation/recastnavigation/Detour/Include", "ray-project/ray/rllib/algorithms", "Category:AI software"]}, "context": ["game", "AI"]}}}
+stderr: usage: 8002 in, 5551 out
+!!! attempt 1 rejected: ValueError: listing {'repo': 'ray-project/ray', 'path': 'rllib/algorithms', 'type': 'dir'} does not resolve on GitHub: gh api repos/ray-project/ray/contents/rllib/algorithms --jq .[] | select(.type=="dir") | .name failed (1): gh: Not Found (HTTP 404)
+--- gemini via claude:claude-haiku-5-5 call, 7s, exit 0, prompt 17094 chars, stdout 763 chars
+{"files": {"scripts/bank/runs/game-ai-technique/plan.draft.json": {"listings": [{"repo": "recastnavigation/recastnavigation", "path": "Detour/Include", "type": "file"}], "wiki": ["Category:AI software"], "covers": {"search and planning": ["Category:AI software"], "decision structures": ["Category:AI software"], "steering and movement": ["recastnavigation/recastnavigation/Detour/Include", "Category:AI software"], "learning-based": ["Category:AI software"], "perception and memory": ["Category:AI software"], "procedural and scripted": ["Category:AI software"], "game-theory and opponent modelling": ["Category:AI software"], "tooling and architecture": ["recastnavigation/recastnavigation/Detour/Include", "Category:AI software"]}, "context": ["game", "AI"]}}}
+stderr: usage: 8167 in, 1091 out

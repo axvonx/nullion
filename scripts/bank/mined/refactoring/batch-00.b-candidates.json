@@ -1,0 +1,60 @@
+{
+ "refactoring": [
+  {
+   "name": "Extract Method",
+   "aliases": [
+    "Extract Function"
+   ],
+   "judge": "off-by-one",
+   "evidence": "extract_function (rust-analyzer ide-assists handler)",
+   "why": "Fowler's Extract Method/Function, same refactoring"
+  },
+  {
+   "name": "Extract Variable",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "extract_variable (rust-analyzer ide-assists handler)",
+   "why": "Fowler catalogue name, named in scope examples"
+  },
+  {
+   "name": "Inline Variable",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "inline_local_variable (rust-analyzer ide-assists handler)",
+   "why": "Fowler catalogue name, already in inbox"
+  },
+  {
+   "name": "Inline Function",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "inline_call (rust-analyzer ide-assists handler)",
+   "why": "Fowler 2018 catalogue name"
+  },
+  {
+   "name": "Replace Nested Conditional with Guard Clauses",
+   "aliases": [
+    "Convert to Guarded Return"
+   ],
+   "judge": "npe",
+   "evidence": "convert_to_guarded_return (rust-analyzer ide-assists handler)",
+   "why": "Fowler catalogue name; IDE variant alias"
+  },
+  {
+   "name": "Invert If",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "invert_if (rust-analyzer ide-assists handler)",
+   "why": "IDE menu refactoring name, established term"
+  }
+ ],
+ "womm_candidates": [
+  "Extract Variable",
+  "Inline Variable",
+  "Extract Method"
+ ],
+ "bitflip_candidates": [
+  "Invert If",
+  "Inline Function",
+  "Replace Nested Conditional with Guard Clauses"
+ ]
+}

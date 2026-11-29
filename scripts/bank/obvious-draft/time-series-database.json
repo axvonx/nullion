@@ -1,0 +1,44 @@
+[
+ {
+  "name": "InfluxDB",
+  "aliases": [
+   "Influx",
+   "Influx DB",
+   "Influxdb"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Prometheus",
+  "aliases": [
+   "Prometheus TSDB",
+   "prom"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RRDtool",
+  "aliases": [
+   "RRD",
+   "rrdtool",
+   "Round Robin Database"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Amazon Timestream",
+  "aliases": [
+   "AWS Timestream",
+   "Timestream"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TDengine",
+  "aliases": [
+   "TAOS",
+   "Tdengine"
+  ],
+  "tier": "npe"
+ }
+]

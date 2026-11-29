@@ -1,0 +1,163 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: collision, intersection, overlap, convex.
+
+## collision-detection-algorithm
+
+20 candidates; 5 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| AABB tree | 0 | 21 | 24 | 0.80 | npe | counts | npe | — |
+| octree | 0 | 17 | 40 | 0.80 | womm | pin | race | — |
+| RAPID ⚠ counts said npe | 0 | 42 | 781 | 0.80 | heisenbug | judge (override) | heisenbug | — |
+| quadtree | 0 | 11 | 20 | 0.72 | npe | counts | off-by-one | — |
+| GJK | 0 | 7 | 10 | 0.59 | npe | counts | off-by-one | — |
+| uniform grid | 0 | 2 | 20 | 0.53 | leak | counts | npe | — |
+| spatial hash | 0 | 6 | 6 | 0.51 | womm | pin | race | — |
+| interval tree | 0 | 4 | 6 | 0.46 | heisenbug | judge | heisenbug | — |
+| k-d tree | 0 | 1 | 8 | 0.37 | leak | judge | leak | — |
+| separating axis theorem | 0 | 1 | 4 | 0.30 | off-by-one | judge | off-by-one | — |
+| sweep and prune | 0 | 6 | 0 | 0.27 | off-by-one | judge | off-by-one | — |
+| OBB tree | 0 | 1 | 2 | 0.23 | leak | judge | leak | — |
+| conservative advancement | 0 | 1 | 1 | 0.18 | womm | pin | race | — |
+| V-Clip | 0 | 1 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| expanding polytope algorithm | 0 | 0 | 1 | 0.09 | npe | judge | npe | — |
+| Dobkin–Kirkpatrick hierarchy | 0 | 0 | 1 | 0.09 | bitflip | pin | heisenbug | — |
+| Minkowski portal refinement ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Lin–Canny ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| swept AABB ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Möller triangle–triangle intersection test ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): RAPID (counts said npe, now heisenbug)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## collision-detection-algorithm
+_Name a collision detection algorithm_
+
+Works on my machine:
+- [ ] octree
+- [ ] spatial hash
+- [ ] conservative advancement
+- [ ] Lin-Canny closest features
+- [ ] V-Clip
+- [ ] RAPID
+- [ ] other: 
+
+Bit Flip:
+- [ ] V-Clip
+- [ ] Dobkin–Kirkpatrick hierarchy
+- [ ] Lin–Canny
+- [ ] Dobkin-Kirkpatrick hierarchy
+- [ ] Minkowski portal refinement
+- [ ] Möller triangle-triangle intersection test
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 43 |
+| harvest | done | 15 |
+| filter | done | 66 |
+| compare | done | 0 |
+| escalate | done | 28 |
+| merge | done | 8 |
+| obvious | done | 10 |
+| recall | failed | 234 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+18/20 sampled answers are members (90%); 17/20 also have an acceptable tier. Not members: Binary space partitioning (A general spatial partitioning tree whose purpose is partitioning and visibility, not collision detection. It is not in the scope's sub-kinds, and its tier would be wrong anyway.), interval tree (A general 1D stabbing and overlap data structure, not a named contact-detection method. Its purpose is generic interval querying, not geometric collision, and it is not in the scope's sub-kinds.).
+
+## Pipeline report
+
+Generated 2026-11-29 03:03 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/collision-detection-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Dobkin–Kirkpatrick hierarchy; octree, spatial hash, conservative advancement): the owner vets them
+- scripts/bank/obvious-draft/collision-detection-algorithm.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 20, pass B kept 21 of 219 harvested lines |
+| obvious coverage | PASS | 6/6 obvious answers accepted |
+| head recall | PASS | 48/51 real probe answers playable (94%); 0 Inbox-only, 3 added to the Inbox; misses: Verlet list, Time of impact, Bounding volume test tree (design/recall/collision-detection-algorithm-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 16/46 answers have a verified link (35%); prompt link yes |
+| precision | PASS | 18/20 sampled answers are members (90%), 17/20 with acceptable tier |
+| answer count | PASS | 46 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 2 | 2 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 6 | 6 |
+| Memory leak | 6 | 6 |
+| Race condition | 8 | 8 |
+| Heisenbug | 20 | 20 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 3.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## collision-detection-algorithm
+_Name a collision detection algorithm_
+
+Works on my machine:
+- [ ] octree
+- [ ] spatial hash
+- [ ] conservative advancement
+- [ ] Lin-Canny closest features
+- [ ] V-Clip
+- [ ] RAPID
+- [ ] other: 
+
+Bit Flip:
+- [ ] V-Clip
+- [ ] Dobkin–Kirkpatrick hierarchy
+- [ ] Lin–Canny
+- [ ] Dobkin-Kirkpatrick hierarchy
+- [ ] Minkowski portal refinement
+- [ ] Möller triangle-triangle intersection test
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 43 |
+| harvest | done | 15 |
+| filter | done | 66 |
+| compare | done | 0 |
+| escalate | done | 28 |
+| merge | done | 8 |
+| obvious | done | 10 |
+| recall | done | 24 |
+| dupes | done | 0 |
+| links | done | 23 |
+| precision | done | 37 |
+| report | running |  |

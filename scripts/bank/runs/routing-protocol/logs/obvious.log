@@ -1,0 +1,24 @@
+--- haiku call, 23s, exit 0, prompt 4887 chars, stdout 1688 chars
+ier": "off-by-one"},
+  {"name": "BGP", "aliases": ["Border Gateway Protocol", "BGP-4"], "tier": "off-by-one"},
+  {"name": "IS-IS", "aliases": ["ISIS", "Intermediate System to Intermediate System"], "tier": "off-by-one"},
+  {"name": "EIGRP", "aliases": ["Enhanced Interior Gateway Routing Protocol", "Enhanced IGRP"], "tier": "off-by-one"},
+  {"name": "OLSR", "aliases": ["Optimized Link State Routing", "Optimized Link State Routing Protocol"], "tier": "npe"},
+  {"name": "Babel", "aliases": ["Babel routing protocol"], "tier": "npe"},
+  {"name": "AODV", "aliases": ["Ad hoc On-demand Distance Vector", "Ad-hoc On-demand Distance Vector"], "tier": "npe"},
+  {"name": "DSDV", "aliases": ["Destination-Sequenced Distance-Vector", "Destination Sequenced Distance Vector"], "tier": "npe"},
+  {"name": "DSR", "aliases": ["Dynamic Source Routing"], "tier": "npe"},
+  {"name": "RPL", "aliases": ["Routing Protocol for Low-Power and Lossy Networks"], "tier": "npe"},
+  {"name": "IGRP", "aliases": ["Interior Gateway Routing Protocol"], "tier": "npe"},
+  {"name": "PIM-SM", "aliases": ["PIM Sparse Mode", "Protocol Independent Multicast Sparse Mode"], "tier": "npe"},
+  {"name": "PIM", "aliases": ["Protocol Independent Multicast"], "tier": "npe"},
+  {"name": "BATMAN", "aliases": ["Better Approach To Mobile Adhoc Networking"], "tier": "npe"},
+  {"name": "RIPng", "aliases": ["RIP next generation", "RIP for IPv6"], "tier": "npe"},
+  {"name": "MP-BGP", "aliases": ["Multiprotocol BGP"], "tier": "npe"}
+]
+```
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py routing-protocol  [0s, exit 0]
+routing-protocol: 12 aliases, 2 new answers, 0 promoted from the Inbox
+

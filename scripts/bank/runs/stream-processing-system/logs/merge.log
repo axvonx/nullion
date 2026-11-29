@@ -1,0 +1,21 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py stream-processing-system /Users/axvon/nullion/scripts/bank/mined/stream-processing-system/final.json /Users/axvon/nullion/scripts/bank/mined/stream-processing-system/agreed /Users/axvon/nullion/scripts/bank/mined/stream-processing-system/resolved  [0s, exit 0]
+stream-processing-system: 13 new candidates -> /Users/axvon/nullion/scripts/bank/mined/stream-processing-system/final.json; 0 aliases added to bank/data-graphics-algorithms/stream-processing-system.md
+
+--- haiku call, 6s, exit 0, prompt 4062 chars, stdout 71 chars
+{"bitflip": "Gigascope", "womm": ["Naiad", "Trill", "Timely Dataflow"]}
+stderr: usage: 2822 in, 817 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/stream-processing-system/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+stream-processing-system: filled 13 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  01:47:53
+   Duration  210ms (transform 55%, tests 24%, import 20%, worker 1%)
+
+

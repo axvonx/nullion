@@ -12,3 +12,17 @@ Traceback (most recent call last):
     raise RuntimeError(f"missing {path}: run both filter passes on every batch first")
 RuntimeError: missing /Users/axvon/nullion/scripts/bank/mined/rust-crate/batch-01.a-table.a-candidates.json: run both filter passes on every batch first
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py rust-crate  [0s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/compare-passes.py", line 101, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/compare-passes.py", line 53, in main
+    pa = load(pathlib.Path(f"{stem}.a-candidates.json"), tag)
+  File "/Users/axvon/nullion/scripts/compare-passes.py", line 32, in load
+    raise RuntimeError(f"missing {path}: run both filter passes on every batch first")
+RuntimeError: missing /Users/axvon/nullion/scripts/bank/mined/rust-crate/batch-01.a-table.a-candidates.json: run both filter passes on every batch first
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py rust-crate  [0s, exit 0]
+rust-crate: 1002 agreed, 3647 disputed (78%) across 7 batches
+

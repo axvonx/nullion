@@ -3,46 +3,46 @@
  "stages": {
   "plan": {
    "status": "done",
-   "started": "2026-11-28T21:24:45+00:00",
-   "seconds": 66,
-   "finished": "2026-11-28T21:25:51+00:00"
+   "started": "2026-11-29T07:38:32+00:00",
+   "seconds": 34,
+   "finished": "2026-11-29T07:39:06+00:00"
   },
   "harvest": {
    "status": "done",
-   "started": "2026-11-28T21:25:51+00:00",
+   "started": "2026-11-29T07:39:06+00:00",
    "seconds": 0,
-   "finished": "2026-11-28T21:25:51+00:00"
+   "finished": "2026-11-29T07:39:06+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-11-28T21:25:51+00:00",
-   "seconds": 29,
-   "finished": "2026-11-28T21:26:21+00:00"
+   "started": "2026-11-29T07:39:06+00:00",
+   "seconds": 24,
+   "finished": "2026-11-29T07:39:30+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-11-28T21:26:21+00:00",
+   "started": "2026-11-29T07:39:30+00:00",
    "seconds": 0,
-   "finished": "2026-11-28T21:26:21+00:00"
+   "finished": "2026-11-29T07:39:30+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-11-28T21:26:21+00:00",
-   "seconds": 21,
-   "finished": "2026-11-28T21:26:42+00:00"
+   "started": "2026-11-29T07:39:30+00:00",
+   "seconds": 8,
+   "finished": "2026-11-29T07:39:38+00:00"
   },
   "merge": {
    "status": "failed",
-   "started": "2026-11-28T21:26:42+00:00",
+   "started": "2026-11-29T07:39:38+00:00",
    "seconds": 0,
-   "error": "game-ai-technique: only 8 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
+   "error": "game-ai-technique: only 7 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
    "level": "pass",
-   "detail": "pass A kept 0, pass B kept 8 of 156 harvested lines"
+   "detail": "pass A kept 6, pass B kept 1 of 156 harvested lines"
   }
  },
  "warnings": [
@@ -58,9 +58,9 @@
   "summary": "game-ai-technique: 154 mined lines from 2 sources -> 1 batches in scripts/bank/mined/game-ai-technique"
  },
  "filter": [
-  "batch-00.a: 0 kept",
-  "batch-00.b: 8 kept"
+  "batch-00.a: 6 kept",
+  "batch-00.b: 1 kept"
  ],
- "compare": "game-ai-technique: 0 agreed, 8 disputed (100%) across 1 batches",
- "escalate": "8 disputes -> 8 kept (0 low-confidence -> Inbox), 0 dropped"
+ "compare": "game-ai-technique: 0 agreed, 7 disputed (100%) across 1 batches",
+ "escalate": "7 disputes -> 7 kept (0 low-confidence -> Inbox), 0 dropped"
 }

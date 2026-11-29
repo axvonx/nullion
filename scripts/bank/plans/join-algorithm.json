@@ -1,0 +1,65 @@
+{
+ "listings": [
+  {
+   "repo": "duckdb/duckdb",
+   "path": "src/execution/operator/join",
+   "type": "file"
+  },
+  {
+   "repo": "apache/spark",
+   "path": "sql/core/src/main/scala/org/apache/spark/sql/execution/joins",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "join"
+ ],
+ "trees": [
+  "src/postgres"
+ ],
+ "wiki": [
+  "Category:Joining"
+ ],
+ "covers": {
+  "Nested-loop family": [
+   "src/postgres",
+   "duckdb/duckdb/src/execution/operator/join",
+   "Category:Joining"
+  ],
+  "Hash family": [
+   "src/postgres",
+   "duckdb/duckdb/src/execution/operator/join",
+   "Category:Joining"
+  ],
+  "Sort-based": [
+   "src/postgres",
+   "duckdb/duckdb/src/execution/operator/join",
+   "Category:Joining"
+  ],
+  "Distributed and MapReduce": [
+   "apache/spark/sql/core/src/main/scala/org/apache/spark/sql/execution/joins",
+   "Category:Joining"
+  ],
+  "Streaming and adaptive": [
+   "src/postgres",
+   "Category:Joining"
+  ],
+  "Bloom and filtering": [
+   "src/postgres",
+   "Category:Joining"
+  ],
+  "Multiway and worst-case optimal": [
+   "Category:Joining"
+  ],
+  "Acyclic queries": [
+   "Category:Joining"
+  ],
+  "Band and interval": [
+   "duckdb/duckdb/src/execution/operator/join",
+   "Category:Joining"
+  ]
+ },
+ "context": [
+  "join"
+ ]
+}

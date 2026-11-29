@@ -1,0 +1,269 @@
+[
+ {
+  "name": "LINPACK",
+  "aliases": [
+   "Linpack",
+   "linpack benchmark",
+   "LINPACK benchmark"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SPEC CPU",
+  "aliases": [
+   "SPEC CPU2017",
+   "SPECcpu",
+   "SPEC CPU 2017",
+   "SPEC CPU2006"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Geekbench",
+  "aliases": [
+   "Geekbench 6",
+   "geekbench6",
+   "Geek Bench"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "TPC-C",
+  "aliases": [
+   "TPCC",
+   "TPC C",
+   "tpc-c benchmark"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "TPC-H",
+  "aliases": [
+   "TPCH",
+   "TPC H",
+   "tpc-h benchmark"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pgbench",
+  "aliases": [
+   "pg bench",
+   "PgBench"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "STREAM",
+  "aliases": [
+   "STREAM benchmark",
+   "stream benchmark",
+   "McCalpin STREAM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GLUE",
+  "aliases": [
+   "GLUE benchmark",
+   "General Language Understanding Evaluation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MMLU",
+  "aliases": [
+   "Massive Multitask Language Understanding",
+   "MMLU benchmark"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "iperf",
+  "aliases": [
+   "iperf3",
+   "iPerf",
+   "IPerf3"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PCMark",
+  "aliases": [
+   "PCMark 10",
+   "PC Mark",
+   "UL PCMark"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MLPerf",
+  "aliases": [
+   "ML Perf",
+   "MLPerf Inference",
+   "MLPerf Training"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Cinebench",
+  "aliases": [
+   "Cinebench R23",
+   "Cine bench",
+   "CineBench"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "3DMark",
+  "aliases": [
+   "3D Mark",
+   "3DMark Time Spy",
+   "3dmark"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Prime95",
+  "aliases": [
+   "Prime 95",
+   "prime95",
+   "Mersenne Prime95"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PassMark",
+  "aliases": [
+   "PassMark PerformanceTest",
+   "Passmark",
+   "PerformanceTest"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CrystalDiskMark",
+  "aliases": [
+   "Crystal DiskMark",
+   "crystal disk mark",
+   "CDM"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Speedometer",
+  "aliases": [
+   "Speedometer 3",
+   "speedometer benchmark",
+   "WebKit Speedometer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dhrystone",
+  "aliases": [
+   "dhrystone benchmark",
+   "Dhrystone MIPS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Whetstone",
+  "aliases": [
+   "Whetstone benchmark",
+   "whetstone",
+   "Curnow Whetstone"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CoreMark",
+  "aliases": [
+   "Core Mark",
+   "coremark benchmark",
+   "EEMBC CoreMark"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "fio",
+  "aliases": [
+   "Flexible I/O Tester",
+   "flexible io tester",
+   "fio benchmark"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IOzone",
+  "aliases": [
+   "IOZone",
+   "iozone benchmark",
+   "IO zone"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Phoronix Test Suite",
+  "aliases": [
+   "phoronix",
+   "PTS",
+   "Phoronix"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sysbench",
+  "aliases": [
+   "sys bench",
+   "SysBench",
+   "sysbench benchmark"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "YCSB",
+  "aliases": [
+   "Yahoo Cloud Serving Benchmark",
+   "ycsb benchmark",
+   "Y C S B"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HumanEval",
+  "aliases": [
+   "Human Eval",
+   "human eval",
+   "HumanEval benchmark"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NAS Parallel Benchmarks",
+  "aliases": [
+   "NPB",
+   "NAS benchmarks",
+   "NASA Parallel Benchmarks"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HPL",
+  "aliases": [
+   "High Performance Linpack",
+   "HPL benchmark",
+   "High-Performance Linpack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "stress-ng",
+  "aliases": [
+   "stress ng",
+   "stressng",
+   "stress-ng benchmark"
+  ],
+  "tier": "npe"
+ }
+]

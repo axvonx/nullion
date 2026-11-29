@@ -1,0 +1,81 @@
+{
+ "state-management-library": [
+  {
+   "name": "Pinia",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Pinia",
+   "why": "Vue's official store"
+  },
+  {
+   "name": "Vuex",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Getting Started with Vuex: Managing State in Vue.js",
+   "why": "Vue's classic store"
+  },
+  {
+   "name": "MobX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Mobx",
+   "why": "observable store"
+  },
+  {
+   "name": "Effector",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "effector",
+   "why": "minimal event-driven store"
+  },
+  {
+   "name": "TanStack Query",
+   "aliases": [
+    "React Query"
+   ],
+   "judge": "npe",
+   "evidence": "tanstack-query",
+   "why": "server-state cache"
+  },
+  {
+   "name": "swrv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "swrv",
+   "why": "Vue port of SWR"
+  },
+  {
+   "name": "XState",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "pinia-xstate",
+   "why": "state machine library"
+  },
+  {
+   "name": "Knockout.js",
+   "aliases": [
+    "KnockoutJS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Migrating from KnockoutJS to VueJS",
+   "why": "historical observable library"
+  },
+  {
+   "name": "Apollo Client",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "vue-apollo",
+   "why": "GraphQL client cache"
+  }
+ ],
+ "womm_candidates": [
+  "Effector",
+  "XState",
+  "Knockout.js"
+ ],
+ "bitflip_candidates": [
+  "swrv",
+  "Apollo Client",
+  "Effector"
+ ]
+}

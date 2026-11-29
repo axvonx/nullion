@@ -1,0 +1,301 @@
+{
+ "linux-capability": [
+  {
+   "name": "CAP_AUDIT_CONTROL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_AUDIT_CONTROL",
+   "why": "audit subsystem control privilege"
+  },
+  {
+   "name": "CAP_AUDIT_READ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_AUDIT_READ",
+   "why": "reads audit netlink multicast records"
+  },
+  {
+   "name": "CAP_AUDIT_WRITE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_AUDIT_WRITE",
+   "why": "writes records to the kernel audit log"
+  },
+  {
+   "name": "CAP_BLOCK_SUSPEND",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_BLOCK_SUSPEND",
+   "why": "blocks system suspend via epoll wakeup sources"
+  },
+  {
+   "name": "CAP_BPF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_BPF",
+   "why": "loads and manages eBPF programs and maps"
+  },
+  {
+   "name": "CAP_CHECKPOINT_RESTORE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_CHECKPOINT_RESTORE",
+   "why": "checkpoint/restore of processes (CRIU)"
+  },
+  {
+   "name": "CAP_CHOWN",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_CHOWN",
+   "why": "changes file ownership arbitrarily"
+  },
+  {
+   "name": "CAP_DAC_OVERRIDE",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_DAC_OVERRIDE",
+   "why": "bypasses file read, write and execute permission checks"
+  },
+  {
+   "name": "CAP_DAC_READ_SEARCH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_DAC_READ_SEARCH",
+   "why": "bypasses read and directory search permission checks"
+  },
+  {
+   "name": "CAP_FOWNER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_FOWNER",
+   "why": "bypasses owner-only file operation checks"
+  },
+  {
+   "name": "CAP_FSETID",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_FSETID",
+   "why": "keeps set-user-ID and set-group-ID bits on modified files"
+  },
+  {
+   "name": "CAP_IPC_LOCK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_IPC_LOCK",
+   "why": "locks memory beyond RLIMIT_MEMLOCK"
+  },
+  {
+   "name": "CAP_IPC_OWNER",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_IPC_OWNER",
+   "why": "bypasses System V IPC ownership checks"
+  },
+  {
+   "name": "CAP_KILL",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_KILL",
+   "why": "sends signals to any process"
+  },
+  {
+   "name": "CAP_LEASE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_LEASE",
+   "why": "takes file leases on files not owned"
+  },
+  {
+   "name": "CAP_LINUX_IMMUTABLE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_LINUX_IMMUTABLE",
+   "why": "sets immutable and append-only file attributes"
+  },
+  {
+   "name": "CAP_MAC_ADMIN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_MAC_ADMIN",
+   "why": "changes mandatory access control configuration"
+  },
+  {
+   "name": "CAP_MAC_OVERRIDE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_MAC_OVERRIDE",
+   "why": "overrides mandatory access control policy"
+  },
+  {
+   "name": "CAP_MKNOD",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_MKNOD",
+   "why": "creates device special files"
+  },
+  {
+   "name": "CAP_NET_ADMIN",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_NET_ADMIN",
+   "why": "configures network interfaces, routes and firewalls"
+  },
+  {
+   "name": "CAP_NET_BIND_SERVICE",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_NET_BIND_SERVICE",
+   "why": "binds sockets to privileged ports below 1024"
+  },
+  {
+   "name": "CAP_NET_BROADCAST",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_NET_BROADCAST",
+   "why": "broadcasts and multicasts on sockets"
+  },
+  {
+   "name": "CAP_NET_RAW",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_NET_RAW",
+   "why": "opens raw and packet sockets"
+  },
+  {
+   "name": "CAP_PERFMON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_PERFMON",
+   "why": "performance monitoring and perf events"
+  },
+  {
+   "name": "CAP_SETFCAP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SETFCAP",
+   "why": "sets file capabilities on binaries"
+  },
+  {
+   "name": "CAP_SETGID",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SETGID",
+   "why": "manipulates process group IDs arbitrarily"
+  },
+  {
+   "name": "CAP_SETPCAP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SETPCAP",
+   "why": "modifies capability bounding and other sets"
+  },
+  {
+   "name": "CAP_SETUID",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SETUID",
+   "why": "changes process user IDs arbitrarily"
+  },
+  {
+   "name": "CAP_SYSLOG",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SYSLOG",
+   "why": "controls kernel log and kernel address visibility"
+  },
+  {
+   "name": "CAP_SYS_ADMIN",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SYS_ADMIN",
+   "why": "broad catch-all system administration privilege"
+  },
+  {
+   "name": "CAP_SYS_BOOT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SYS_BOOT",
+   "why": "reboots or kexec-loads a kernel"
+  },
+  {
+   "name": "CAP_SYS_CHROOT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SYS_CHROOT",
+   "why": "calls chroot()"
+  },
+  {
+   "name": "CAP_SYS_MODULE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SYS_MODULE",
+   "why": "loads and unloads kernel modules"
+  },
+  {
+   "name": "CAP_SYS_NICE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SYS_NICE",
+   "why": "raises process priority and sets scheduling policy"
+  },
+  {
+   "name": "CAP_SYS_PACCT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SYS_PACCT",
+   "why": "configures BSD process accounting"
+  },
+  {
+   "name": "CAP_SYS_PTRACE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SYS_PTRACE",
+   "why": "ptraces arbitrary processes"
+  },
+  {
+   "name": "CAP_SYS_RAWIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SYS_RAWIO",
+   "why": "raw I/O port and device access"
+  },
+  {
+   "name": "CAP_SYS_RESOURCE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SYS_RESOURCE",
+   "why": "overrides resource limits and reserved space"
+  },
+  {
+   "name": "CAP_SYS_TIME",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SYS_TIME",
+   "why": "sets the system clock"
+  },
+  {
+   "name": "CAP_SYS_TTY_CONFIG",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_SYS_TTY_CONFIG",
+   "why": "configures tty devices and virtual terminals"
+  },
+  {
+   "name": "CAP_WAKE_ALARM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "src/linux/include/uapi/linux/capability.h: CAP_WAKE_ALARM",
+   "why": "sets timers that wake the system from suspend"
+  }
+ ],
+ "womm_candidates": [
+  "CAP_SYS_RAWIO",
+  "CAP_BPF",
+  "CAP_PERFMON"
+ ],
+ "bitflip_candidates": [
+  "CAP_LINUX_IMMUTABLE",
+  "CAP_SYS_TTY_CONFIG",
+  "CAP_AUDIT_READ"
+ ]
+}

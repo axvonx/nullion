@@ -22,24 +22,57 @@ Your file tier and the scored tier differ by more than one (your file wins; wort
 
 In the bank file but not scored: 3dnow!, altivec, avx, avx-512, avx-ifma, avx-ne-convert, avx-vnni, avx-vnni-int16, avx-vnni-int8, avx10, avx2, avx512-4fmaps, avx512-4vnniw, avx512bf16, avx512bitalg, avx512bw, avx512cd, avx512dq, avx512er, avx512f, avx512fp16, avx512ifma, avx512pf, avx512vbmi, avx512vbmi2, avx512vl, avx512vnni, avx512vp2intersect, avx512vpopcntdq, extended mmx, helium, hvx, lasx, lsx, mdmx, mmi, mmx, msa, neon, rvv, sse, sse2, sse3, sse4.1, sse4.2, sse5, ssse3, sve, sve2, vis, vsx, vxe, xop, xtheadvector
 
+## simd-extension
+_Name a SIMD extension_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 21 |
+| harvest | done | 18 |
+| filter | done | 120 |
+| compare | done | 0 |
+| escalate | done | 27 |
+| merge | done | 1 |
+| obvious | done | 21 |
+| recall | failed | 103 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 17/20 also have an acceptable tier. Not members: SPE (Synergistic Processing Element is the name of Cell's core type, a processing element rather than an instruction-set extension. Processor and architecture names are out of scope.).
+
 ## Pipeline report
 
-Generated 2026-11-29 02:19 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage merge failed: `npm run bank:index` exited 1: ns-Traub" already appears at bank/data-graphics-algorithms/numerical-root-finding-method.md:11
- ❯ enforce src/core/enforce.ts:3:20
-      1| /** Invariant check. A violation is a bug: throw loudly, never limp on…
-      2| export function enforce(cond: unknown, msg: stri**
+Generated 2026-11-29 02:36 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/simd-extension.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- scripts/bank/obvious-draft/simd-extension.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
 
 ### Gates
 
 | gate | result | detail |
 |---|---|---|
 | filter kept | PASS | pass A kept 3, pass B kept 2 of 1606 harvested lines |
-| answer count | PASS | 54 tiered answers (roadmap admission test: at least 40) |
+| obvious coverage | PASS | 17/17 obvious answers accepted |
+| head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/simd-extension-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | PASS | 70/73 answers have a verified link (96%); prompt link yes |
+| precision | PASS | 19/20 sampled answers are members (95%), 17/20 with acceptable tier |
+| answer count | PASS | 73 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
 ### Tiers
@@ -50,11 +83,11 @@ Needs a human look:
 | Works on my machine | 3 | 0 |
 | Null pointer exception | 8 | 8 |
 | Memory leak | 4 | 4 |
-| Race condition | 15 | 15 |
-| Heisenbug | 19 | 19 |
+| Race condition | 18 | 18 |
+| Heisenbug | 35 | 35 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 5.
+Inbox (never accepted in play): 0.
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -81,10 +114,10 @@ Bit Flip:
 | filter | done | 120 |
 | compare | done | 0 |
 | escalate | done | 27 |
-| merge | failed | 1 |
-| obvious | pending |  |
-| recall | pending |  |
-| dupes | pending |  |
-| links | pending |  |
-| precision | pending |  |
-| report | pending |  |
+| merge | done | 1 |
+| obvious | done | 21 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | done | 28 |
+| precision | done | 23 |
+| report | running |  |

@@ -1,0 +1,47 @@
+--- haiku call, 34s, exit 0, prompt 4240 chars, stdout 7648 chars
+ny", "depth": "deep"},
+{"name": "imperialist competitive algorithm", "aliases": ["ICA"], "sub_kind": "swarm and colony", "depth": "deep"},
+{"name": "bees algorithm", "aliases": ["Bees Algorithm"], "sub_kind": "swarm and colony", "depth": "deep"},
+{"name": "rollout algorithm", "aliases": ["rollout", "rollout heuristic"], "sub_kind": "construction heuristics", "depth": "deep"},
+{"name": "pilot method", "aliases": ["pilot"], "sub_kind": "construction heuristics", "depth": "deep"},
+{"name": "farthest insertion", "aliases": ["farthest insertion heuristic"], "sub_kind": "construction heuristics", "depth": "deep"},
+{"name": "squeaky wheel optimization", "aliases": ["SWO"], "sub_kind": "multistart and perturbation", "depth": "deep"},
+{"name": "WalkSAT", "aliases": ["walksat"], "sub_kind": "local search", "depth": "deep"},
+{"name": "GSAT", "aliases": ["greedy SAT"], "sub_kind": "local search", "depth": "deep"},
+{"name": "min-conflicts heuristic", "aliases": ["min-conflicts", "min conflicts"], "sub_kind": "local search", "depth": "deep"},
+{"name": "breakout method", "aliases": ["breakout local search", "breakout"], "sub_kind": "local search", "depth": "deep"},
+{"name": "extremal optimization", "aliases": ["EO", "τ-EO"], "sub_kind": "local search", "depth": "deep"},
+{"name": "demon algorithm", "aliases": ["demon"], "sub_kind": "simulated annealing family", "depth": "deep"},
+{"name": "chemical reaction optimization", "aliases": ["CRO"], "sub_kind": "evolutionary", "depth": "deep"}
+]
+```
+
+
+--- haiku call, 25s, exit 0, prompt 4936 chars, stdout 5331 chars
+amed ant colony optimisation variant (Stutzle and Hoos) with bounded pheromone trails."},
+{"guess": "variable depth search", "member": true, "name": "variable depth search", "tier": "heisenbug", "why": "A named family of Lin-Kernighan-style local search with variable-length moves, in the scope's Lin-Kernighan family."},
+{"guess": "ejection chain", "member": true, "name": "ejection chain", "tier": "heisenbug", "why": "A named compound-move scheme (Glover) used as a method within tabu search and scatter search."},
+{"guess": "path relinking", "member": true, "name": "path relinking", "tier": "heisenbug", "why": "A named solution-combination method (Glover and Laguna) used as a metaheuristic in its own right and in scatter search."},
+{"guess": "estimation of distribution algorithm", "member": true, "name": "estimation of distribution algorithm", "tier": "heisenbug", "why": "A named family of evolutionary methods that learn a probabilistic model, close to the cross-entropy method the scope lists."},
+{"guess": "population-based incremental learning", "member": true, "name": "population-based incremental learning", "tier": "heisenbug", "why": "A named estimation-of-distribution method (Baluja, 1994) in the scope's evolutionary sub-kinds."},
+{"guess": "shuffled frog leaping algorithm", "member": true, "name": "shuffled frog leaping algorithm", "tier": "heisenbug", "why": "A named memetic metaheuristic (Eusuff and Lansey, 2003) combining local search with population shuffling."}]
+```
+
+
+--- haiku call, 17s, exit 0, prompt 4589 chars, stdout 2643 chars
+ember": true, "name": "squeaky wheel optimization", "tier": "heisenbug", "why": "Joslin and Clements's 1999 greedy-construction metaheuristic with prioritized re-sequencing."},
+{"guess": "WalkSAT", "member": true, "name": "WalkSAT", "tier": "race", "why": "Selman, Kautz and Cohen's 1994 stochastic local-search heuristic for SAT, a combinatorial problem; it is not an exact solver."},
+{"guess": "GSAT", "member": true, "name": "GSAT", "tier": "heisenbug", "why": "Selman, Levesque and Mitchell's 1992 greedy local-search heuristic for satisfiability."},
+{"guess": "min-conflicts heuristic", "member": true, "name": "min-conflicts heuristic", "tier": "race", "why": "Minton et al.'s heuristic repair method for constraint satisfaction, a standard local-search method in AI texts."},
+{"guess": "breakout method", "member": true, "name": "breakout method", "tier": "heisenbug", "why": "Morris's 1993 breakout local search for constraint satisfaction, which escapes local minima by weighting constraints."},
+{"guess": "demon algorithm", "member": false, "name": "demon algorithm", "tier": "womm", "why": "Creutz's 1983 microcanonical Monte Carlo sampling scheme from statistical physics; not a recognised combinatorial optimization heuristic, so unsure, so false."},
+{"guess": "chemical reaction optimization", "member": true, "name": "chemical reaction optimization", "tier": "heisenbug", "why": "Lam and Li's 2010 population metaheuristic (CRO), modelled on molecular collisions and reactions."}]
+```
+
+
+--- haiku call, 8s, exit 0, prompt 4357 chars, stdout 334 chars
+[20:42:26] ```json
+[{"guess": "demon algorithm", "member": false, "name": "demon algorithm", "tier": "womm", "why": "Creutz's demon algorithm (1983) is a real named method, but it was built to sample microcanonical physical systems, and I can't confirm it is called a combinatorial optimization heuristic in the scope's sense."}]
+```
+
+

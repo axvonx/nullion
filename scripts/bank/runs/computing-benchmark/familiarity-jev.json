@@ -1,0 +1,622 @@
+{
+ "SPEC CPU": {
+  "score": 3.28,
+  "confidence": 0.64
+ },
+ "Geekbench": {
+  "score": 3.99,
+  "confidence": 0.43
+ },
+ "TPC-C": {
+  "score": 2.77,
+  "confidence": 0.72
+ },
+ "PassMark": {
+  "score": 3.01,
+  "confidence": 0.59
+ },
+ "CrystalDiskMark": {
+  "score": 2.86,
+  "confidence": 0.64
+ },
+ "LINPACK": {
+  "score": 2.85,
+  "confidence": 0.63
+ },
+ "STREAM": {
+  "score": 2.85,
+  "confidence": 0.73
+ },
+ "GLUE": {
+  "score": 2.1,
+  "confidence": 0.62
+ },
+ "MMLU": {
+  "score": 2.18,
+  "confidence": 0.58
+ },
+ "iperf": {
+  "score": 2.5,
+  "confidence": 0.68
+ },
+ "PCMark": {
+  "score": 2.91,
+  "confidence": 0.66
+ },
+ "MLPerf": {
+  "score": 2.25,
+  "confidence": 0.64
+ },
+ "Cinebench": {
+  "score": 2.97,
+  "confidence": 0.65
+ },
+ "TPC-H": {
+  "score": 2.52,
+  "confidence": 0.66
+ },
+ "pgbench": {
+  "score": 1.65,
+  "confidence": 0.6
+ },
+ "Speedometer": {
+  "score": 2.26,
+  "confidence": 0.64
+ },
+ "HPL": {
+  "score": 2.48,
+  "confidence": 0.61
+ },
+ "Graph500": {
+  "score": 1.19,
+  "confidence": 0.66
+ },
+ "TPC-W": {
+  "score": 1.66,
+  "confidence": 0.56
+ },
+ "SuperGLUE": {
+  "score": 1.79,
+  "confidence": 0.55
+ },
+ "MMMU": {
+  "score": 1.03,
+  "confidence": 0.51
+ },
+ "GPQA": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "TruthfulQA": {
+  "score": 1.27,
+  "confidence": 0.62
+ },
+ "IFEval": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "Prime95": {
+  "score": 2.6,
+  "confidence": 0.6
+ },
+ "Phoronix Test Suite": {
+  "score": 1.94,
+  "confidence": 0.63
+ },
+ "lmbench": {
+  "score": 2.09,
+  "confidence": 0.51
+ },
+ "IOzone": {
+  "score": 2.37,
+  "confidence": 0.65
+ },
+ "Bonnie++": {
+  "score": 1.85,
+  "confidence": 0.42
+ },
+ "fio": {
+  "score": 2.47,
+  "confidence": 0.66
+ },
+ "AnTuTu": {
+  "score": 3.49,
+  "confidence": 0.47
+ },
+ "Super PI": {
+  "score": 2.73,
+  "confidence": 0.59
+ },
+ "HPC Challenge Benchmark": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "HPCG": {
+  "score": 1.44,
+  "confidence": 0.63
+ },
+ "Iometer": {
+  "score": 2.17,
+  "confidence": 0.54
+ },
+ "PARSEC": {
+  "score": 2.47,
+  "confidence": 0.57
+ },
+ "xbench": {
+  "score": 1.09,
+  "confidence": 0.5
+ },
+ "UnixBench": {
+  "score": 2.41,
+  "confidence": 0.62
+ },
+ "LegalBench": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "CodeXGLUE": {
+  "score": 1.17,
+  "confidence": 0.7
+ },
+ "Bonnie": {
+  "score": 1.34,
+  "confidence": 0.32
+ },
+ "HammerDB": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "TPC-DS": {
+  "score": 1.59,
+  "confidence": 0.59
+ },
+ "YCSB": {
+  "score": 1.83,
+  "confidence": 0.52
+ },
+ "ttcp": {
+  "score": 1.76,
+  "confidence": 0.48
+ },
+ "MBPP": {
+  "score": 1.5,
+  "confidence": 0.63
+ },
+ "HellaSwag": {
+  "score": 1.15,
+  "confidence": 0.64
+ },
+ "MMLU-Pro": {
+  "score": 1.32,
+  "confidence": 0.66
+ },
+ "HumanEval": {
+  "score": 1.82,
+  "confidence": 0.54
+ },
+ "BIG-bench": {
+  "score": 1.7,
+  "confidence": 0.52
+ },
+ "Humanity's Last Exam": {
+  "score": 1.2,
+  "confidence": 0.42
+ },
+ "Sysbench": {
+  "score": 2.52,
+  "confidence": 0.66
+ },
+ "netperf": {
+  "score": 2.13,
+  "confidence": 0.55
+ },
+ "wrk": {
+  "score": 2.17,
+  "confidence": 0.43
+ },
+ "NAS Parallel Benchmarks": {
+  "score": 1.63,
+  "confidence": 0.58
+ },
+ "Unigine Heaven": {
+  "score": 2.53,
+  "confidence": 0.6
+ },
+ "EEMBC": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "SPECpower": {
+  "score": 2.04,
+  "confidence": 0.47
+ },
+ "SPECvirt": {
+  "score": 1.47,
+  "confidence": 0.62
+ },
+ "NBench": {
+  "score": 1.42,
+  "confidence": 0.64
+ },
+ "DiskSpd": {
+  "score": 2.26,
+  "confidence": 0.6
+ },
+ "Novabench": {
+  "score": 1.91,
+  "confidence": 0.67
+ },
+ "Y-cruncher": {
+  "score": 1.63,
+  "confidence": 0.6
+ },
+ "VMmark": {
+  "score": 1.83,
+  "confidence": 0.52
+ },
+ "POPLmark challenge": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Tsung": {
+  "score": 1.19,
+  "confidence": 0.66
+ },
+ "Web Polygraph": {
+  "score": 1.27,
+  "confidence": 0.58
+ },
+ "PostMark": {
+  "score": 1.85,
+  "confidence": 0.47
+ },
+ "filebench": {
+  "score": 1.64,
+  "confidence": 0.54
+ },
+ "dbench": {
+  "score": 1.73,
+  "confidence": 0.54
+ },
+ "ebizzy": {
+  "score": 1.24,
+  "confidence": 0.39
+ },
+ "fs_mark": {
+  "score": 1.53,
+  "confidence": 0.54
+ },
+ "tiobench": {
+  "score": 1.88,
+  "confidence": 0.43
+ },
+ "hackbench": {
+  "score": 1.63,
+  "confidence": 0.57
+ },
+ "libmicro": {
+  "score": 0.78,
+  "confidence": 0.64
+ },
+ "stressapptest": {
+  "score": 1.27,
+  "confidence": 0.6
+ },
+ "Vdbench": {
+  "score": 2.1,
+  "confidence": 0.52
+ },
+ "IOR": {
+  "score": 1.61,
+  "confidence": 0.2
+ },
+ "mdtest": {
+  "score": 2.08,
+  "confidence": 0.5
+ },
+ "GFXBench": {
+  "score": 2.49,
+  "confidence": 0.62
+ },
+ "clpeak": {
+  "score": 1.54,
+  "confidence": 0.55
+ },
+ "vkmark": {
+  "score": 0.63,
+  "confidence": 0.66
+ },
+ "kdiskmark": {
+  "score": 2.08,
+  "confidence": 0.41
+ },
+ "SMHasher": {
+  "score": 0.93,
+  "confidence": 0.75
+ },
+ "NoSQLBench": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "uperf": {
+  "score": 2.02,
+  "confidence": 0.37
+ },
+ "AGIEval": {
+  "score": 1.18,
+  "confidence": 0.66
+ },
+ "3DMark": {
+  "score": 3.54,
+  "confidence": 0.53
+ },
+ "Server Efficiency Rating Tool": {
+  "score": 1.39,
+  "confidence": 0.63
+ },
+ "WorldBench": {
+  "score": 1.7,
+  "confidence": 0.5
+ },
+ "PerfKitBenchmarker": {
+  "score": 1.38,
+  "confidence": 0.66
+ },
+ "IMB": {
+  "score": 1.95,
+  "confidence": 0.02
+ },
+ "tinyBenchmarks": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "SCROLLS": {
+  "score": 1.44,
+  "confidence": 0.27
+ },
+ "EQ-Bench": {
+  "score": 1.08,
+  "confidence": 0.64
+ },
+ "BABILong": {
+  "score": 0.7,
+  "confidence": 0.68
+ },
+ "SciMark": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "MemTest86": {
+  "score": 2.27,
+  "confidence": 0.52
+ },
+ "Unigine Valley": {
+  "score": 2.1,
+  "confidence": 0.66
+ },
+ "SPECviewperf": {
+  "score": 1.82,
+  "confidence": 0.53
+ },
+ "glmark2": {
+  "score": 1.32,
+  "confidence": 0.71
+ },
+ "Octane": {
+  "score": 3.17,
+  "confidence": 0.51
+ },
+ "JetStream": {
+  "score": 2.53,
+  "confidence": 0.54
+ },
+ "TPC-E": {
+  "score": 1.81,
+  "confidence": 0.52
+ },
+ "nuttcp": {
+  "score": 1.99,
+  "confidence": 0.48
+ },
+ "siege": {
+  "score": 2.13,
+  "confidence": 0.3
+ },
+ "httperf": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "vegeta": {
+  "score": 1.67,
+  "confidence": 0.15
+ },
+ "SPECweb": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "SPECjbb": {
+  "score": 1.96,
+  "confidence": 0.46
+ },
+ "Belebele": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "QASMBench": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "redis-benchmark": {
+  "score": 2.17,
+  "confidence": 0.64
+ },
+ "perftest": {
+  "score": 1.36,
+  "confidence": 0.5
+ },
+ "CoreMark": {
+  "score": 1.79,
+  "confidence": 0.56
+ },
+ "BIG-Bench Hard": {
+  "score": 1.4,
+  "confidence": 0.64
+ },
+ "stress-ng": {
+  "score": 2.16,
+  "confidence": 0.53
+ },
+ "Unigine Superposition": {
+  "score": 2.34,
+  "confidence": 0.61
+ },
+ "Byte Sieve": {
+  "score": 1.51,
+  "confidence": 0.45
+ },
+ "Fhourstones": {
+  "score": 1.23,
+  "confidence": 0.4
+ },
+ "Creative Computing Benchmark": {
+  "score": 0.63,
+  "confidence": 0.72
+ },
+ "Commercial Processing Workload": {
+  "score": 1.39,
+  "confidence": 0.54
+ },
+ "Transaction Processing over XML": {
+  "score": 1.25,
+  "confidence": 0.41
+ },
+ "HD Tach": {
+  "score": 2.19,
+  "confidence": 0.51
+ },
+ "Khornerstone": {
+  "score": 1.72,
+  "confidence": 0.14
+ },
+ "interbench": {
+  "score": 1.08,
+  "confidence": 0.45
+ },
+ "GpuTest": {
+  "score": 1.3,
+  "confidence": 0.64
+ },
+ "CRUXEval": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "LongBench": {
+  "score": 1.08,
+  "confidence": 0.66
+ },
+ "InfiniteBench": {
+  "score": 1.0,
+  "confidence": 0.63
+ },
+ "RULER": {
+  "score": 1.32,
+  "confidence": 0.32
+ },
+ "C-Eval": {
+  "score": 1.28,
+  "confidence": 0.66
+ },
+ "Windows System Assessment Tool": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "Rugg/Feldman benchmarks": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Webbench": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "FFSB": {
+  "score": 2.06,
+  "confidence": 0.35
+ },
+ "blogbench": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "llcbench": {
+  "score": 1.34,
+  "confidence": 0.6
+ },
+ "RAMspeed": {
+  "score": 1.73,
+  "confidence": 0.44
+ },
+ "pmbw": {
+  "score": 2.11,
+  "confidence": 0.0
+ },
+ "Himeno benchmark": {
+  "score": 1.24,
+  "confidence": 0.6
+ },
+ "C-Ray": {
+  "score": 0.95,
+  "confidence": 0.5
+ },
+ "GPMark": {
+  "score": 1.14,
+  "confidence": 0.45
+ },
+ "lzbench": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "CMMLU": {
+  "score": 1.53,
+  "confidence": 0.57
+ },
+ "JSONSchemaBench": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Putnam-AXIOM": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "LingOly": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Metabench": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "tinymembench": {
+  "score": 1.25,
+  "confidence": 0.63
+ },
+ "Unigine Tropics": {
+  "score": 1.47,
+  "confidence": 0.62
+ },
+ "Unigine Sanctuary": {
+  "score": 1.85,
+  "confidence": 0.54
+ },
+ "vkpeak": {
+  "score": 0.88,
+  "confidence": 0.55
+ },
+ "MMLU-Redux": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "DAWNBench": {
+  "score": 1.26,
+  "confidence": 0.67
+ }
+}

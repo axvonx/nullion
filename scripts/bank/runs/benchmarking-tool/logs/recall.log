@@ -1,0 +1,19 @@
+--- haiku call, 27s, exit 0, prompt 3840 chars, stdout 7732 chars
+d": "load and HTTP generators", "depth": "deep"},
+{"name": "httperf", "aliases": ["HTTPerf", "httperf benchmark"], "sub_kind": "load and HTTP generators", "depth": "deep"},
+{"name": "JetStream", "aliases": ["JetStream 2", "JetStream benchmark"], "sub_kind": "browser and JavaScript suites", "depth": "deep"},
+{"name": "Kraken", "aliases": ["Kraken benchmark", "Mozilla Kraken"], "sub_kind": "browser and JavaScript suites", "depth": "deep"},
+{"name": "SunSpider", "aliases": ["Sun Spider", "SunSpider benchmark"], "sub_kind": "browser and JavaScript suites", "depth": "deep"},
+{"name": "Dromaeo", "aliases": ["Dromaeo DOM benchmark", "dromaeo suite"], "sub_kind": "browser and JavaScript suites", "depth": "deep"},
+{"name": "DaCapo", "aliases": ["DaCapo benchmark suite", "dacapo JVM benchmark"], "sub_kind": "language and JVM suites", "depth": "deep"},
+{"name": "Renaissance", "aliases": ["Renaissance benchmark suite", "Renaissance JVM benchmarks"], "sub_kind": "language and JVM suites", "depth": "deep"},
+{"name": "Rodinia", "aliases": ["Rodinia benchmark suite", "Rodinia heterogeneous benchmarks"], "sub_kind": "language and JVM suites", "depth": "deep"},
+{"name": "Java Grande", "aliases": ["Java Grande benchmark suite", "JGF benchmarks"], "sub_kind": "language and JVM suites", "depth": "deep"},
+{"name": "The Computer Language Benchmarks Game", "aliases": ["Benchmarks Game", "benchmarksgame", "Computer Language Benchmarks Game"], "sub_kind": "language and JVM suites", "depth": "deep"}
+]
+
+
+--- haiku call, 11s, exit 0, prompt 4073 chars, stdout 1933 chars
+er": "race", "why": "Ohio State's MPI and OpenSHMEM micro-benchmark suite, named in the scope's memory and HPC list."},{"guess": "BenchBase", "member": true, "name": "BenchBase", "tier": "race", "why": "CMU's open-source multi-DBMS benchmark framework, successor to OLTPBench, documented on GitHub."},{"guess": "Kraken", "member": true, "name": "Kraken", "tier": "leak", "why": "Mozilla's JavaScript benchmark suite, named in the scope's browser list."},{"guess": "SunSpider", "member": true, "name": "SunSpider", "tier": "npe", "why": "WebKit's JavaScript benchmark suite, widely used and named in the scope's browser list."},{"guess": "Dromaeo", "member": true, "name": "Dromaeo", "tier": "heisenbug", "why": "Mozilla's DOM and JavaScript benchmark suite, named in the scope's browser list."},{"guess": "DaCapo", "member": true, "name": "DaCapo", "tier": "leak", "why": "The DaCapo Java benchmark suite, a named JVM suite with its own papers and docs."},{"guess": "Renaissance", "member": true, "name": "Renaissance", "tier": "race", "why": "A JVM benchmark suite from academic research, named in the scope's language and JVM list."},{"guess": "Rodinia", "member": true, "name": "Rodinia", "tier": "race", "why": "A heterogeneous-computing benchmark suite from UVA, named in the scope's language and JVM list."},{"guess": "Java Grande", "member": true, "name": "Java Grande", "tier": "heisenbug", "why": "The Java Grande Forum benchmark suite for Java numerical performance, named in the scope."}]
+
+

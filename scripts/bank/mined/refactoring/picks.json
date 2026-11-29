@@ -1,0 +1,15 @@
+{
+ "womm_candidates": [
+  "Inline Function",
+  "Extract Variable",
+  "Inline Variable",
+  "Extract Method"
+ ],
+ "bitflip_candidates": [
+  "Inline Function",
+  "Extract Method",
+  "Extract Variable",
+  "Invert If",
+  "Replace Nested Conditional with Guard Clauses"
+ ]
+}

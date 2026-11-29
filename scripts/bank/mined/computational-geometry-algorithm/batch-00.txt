@@ -1,0 +1,1232 @@
+## source: bulletphysics/bullet3/src/BulletCollision/NarrowPhaseCollision (file names)
+btComputeGjkEpaPenetration
+btContinuousConvexCollision
+btConvexCast
+btConvexPenetrationDepthSolver
+btDiscreteCollisionDetectorInterface
+btGjkCollisionDescription
+btGjkConvexCast
+btGjkEpa2
+btGjkEpa3
+btGjkEpaPenetrationDepthSolver
+btGjkPairDetector
+btManifoldPoint
+btMinkowskiPenetrationDepthSolver
+btMprPenetration
+btPersistentManifold
+btPointCollector
+btPolyhedralContactClipping
+btRaycastCallback
+btSimplexSolverInterface
+btSubSimplexConvexCast
+btVoronoiSimplexSolver
+## source: CGAL/cgal/Convex_hull_2/include/CGAL (file names)
+Convex_hull_traits_adapter_2
+ch_akl_toussaint
+ch_bykat
+ch_eddy
+ch_graham_andrew
+ch_jarvis
+ch_melkman
+ch_selected_extreme_points_2
+convex_hull_2
+convex_hull_constructive_traits_2
+convex_hull_traits_2
+convexity_check_2
+segment_intersection_points_2
+## source: CGAL/cgal/Triangulation_2/include/CGAL (file names)
+Constrained_Delaunay_triangulation_2
+Constrained_Delaunay_triangulation_face_base_2
+Constrained_triangulation_2
+Constrained_triangulation_face_base_2
+Constrained_triangulation_plus_2
+Delaunay_mesh_face_base_2
+Delaunay_mesh_vertex_base_2
+Delaunay_triangulation_2
+Delaunay_triangulation_face_base_2
+Delaunay_triangulation_face_base_with_circumcenter_2
+Regular_triangulation_2
+Regular_triangulation_face_base_2
+Regular_triangulation_vertex_base_2
+Robust_weighted_circumcenter_filtered_traits_2
+Triangulation_2
+Triangulation_2_projection_traits_3
+Triangulation_2_to_lcc
+Triangulation_2_traits_3
+Triangulation_data_structure_using_list_2
+Triangulation_default_data_structure_2
+Triangulation_face_base_2
+Triangulation_face_base_with_id_2
+Triangulation_face_base_with_info_2
+Triangulation_hierarchy_2
+Triangulation_hierarchy_vertex_base_2
+Triangulation_vertex_base_2
+Triangulation_vertex_base_with_id_2
+Triangulation_vertex_base_with_info_2
+draw_constrained_triangulation_2
+draw_triangulation_2
+mark_domain_in_triangulation
+## source: Wikipedia Category:Computational geometry (article titles)
+3SUM
+Adaptive k-d tree
+Algorithmic Geometry
+Alpha shape
+Arrangement (space partition)
+Art Gallery Theorems and Algorithms
+Art gallery problem
+Badouel intersection algorithm
+Barrier resilience
+Bentley–Ottmann algorithm
+Beta skeleton
+Bin (computational geometry)
+Binary space partitioning
+Bitonic tour
+Boolean operations on polygons
+Bounding interval hierarchy
+Bounding sphere
+Bounding volume
+Bounding volume hierarchy
+Bowyer–Watson algorithm
+Bregman divergence
+CC system
+CGAL
+Centroidal Voronoi tessellation
+Closest pair of points problem
+Collision detection
+Computational Geometry (journal)
+Computational geometry
+Cone algorithm
+Conformal geometric algebra
+Convex cap
+Convex hull
+Convex layers
+Convex volume approximation
+Coreset
+Criss-cross algorithm
+Cross
+Cross section (geometry)
+Crossing number (graph theory)
+Cruciform
+DE-9IM
+Delaunay tessellation field estimator
+Delaunay triangulation
+Diameter (computational geometry)
+Difference bound matrix
+Discrete & Computational Geometry
+Doubly connected edge list
+Euclidean shortest path
+Fan triangulation
+Farthest-first traversal
+Fat object (geometry)
+Fieldtree
+Fixed-radius near neighbors
+Fortune's algorithm
+Fractional cascading
+Fréchet distance
+Function representation
+Geodesic grid
+Geometric Folding Algorithms
+Geometric and Topological Inference
+Geometric design
+Geometric hashing
+Geometric median
+Geometric modeling
+Geometric primitive
+Geometric separator
+Geometric spanner
+Geometry processing
+Gilbert–Johnson–Keerthi distance algorithm
+Gilbert–Pollak conjecture
+Gradient pattern analysis
+Greedy geometric spanner
+Hierarchical RBF
+Hierarchical triangular mesh
+Hopcroft's problem
+HyperFun
+International Journal of Computational Geometry and Applications
+Intersection (geometry)
+Intersection curve
+JTS Topology Suite
+Journal of Computational Geometry
+K-D-B-tree
+K-d tree
+Katchalski-Katzir algorithm
+Kinetic closest pair
+Kinetic diameter (data)
+Kinetic minimum box
+Kinetic smallest enclosing disk
+Kinetic width
+Klee's measure problem
+LP-type problem
+Largest empty rectangle
+Largest empty sphere
+Lightmap
+Line fitting
+Line-cylinder intersection
+Linear programming
+Line–line intersection
+Line–plane intersection
+Line–sphere intersection
+Link distance
+Lloyd's algorithm
+Local feature size
+M-tree
+Macbeath region
+Marching triangles
+Maxima of a point set
+Maximum disjoint set
+Mesh generation
+MeshInspector
+MeshLib
+Midpoint circle algorithm
+Minimum bounding box
+Minimum bounding box algorithms
+Minimum bounding rectangle
+Minimum-diameter spanning tree
+Minkowski Portal Refinement
+Minkowski addition
+Monotone polygon
+Multicover bifiltration
+Multiple line segment intersection
+Möller–Trumbore intersection algorithm
+Nearest neighbor search
+Nesting algorithm
+Numerical algebraic geometry
+PH-tree
+Paden–Kahan subproblems
+Planar straight-line graph
+Plane–plane intersection
+Point in polygon
+Point location
+Polygon covering
+Polygon partition
+Polygonalization
+Polyhedral terrain
+Polymake
+Potato peeling
+Power diagram
+Priority search tree
+Privacy-preserving computational geometry
+Progressive-iterative approximation method
+Proximity problems
+Prune and search
+Quadtree
+Ramer–Douglas–Peucker algorithm
+Random polytope
+Range query tree
+Range reporting
+Range searching
+Range tree
+Real RAM
+Rectangle packing
+Rectilinear Steiner tree
+Rectilinear minimum spanning tree
+Robust geometric computation
+Rotating calipers
+Semi-Yao graph
+Shoelace formula
+Simplicial depth
+Simultaneous localization and mapping
+Sliver polygon
+Smallest-circle problem
+Source unfolding
+Space partitioning
+Spatial database
+Sphere–cylinder intersection
+Star unfolding
+Star-shaped polygon
+Steiner point (computational geometry)
+Steiner tree problem
+Steinmetz solid
+Stencil jumping
+Straight skeleton
+Sum of radicals
+Surface-to-surface intersection problem
+Sweep line algorithm
+Symmetrization methods
+Symposium on Computational Geometry
+Theil–Sen estimator
+Theta graph
+Thrackle
+Topographic profile
+Triangulated irregular network
+Tukey depth
+Urquhart graph
+Velocity obstacle
+Vertex enumeration problem
+Visibility (geometry)
+Visibility graph
+Visibility polygon
+Visvalingam–Whyatt algorithm
+Viviani's curve
+Voronoi diagram
+Voronoi pole
+Watchman route problem
+Weighted Voronoi diagram
+Well-separated pair decomposition
+Wiener connector
+Yao graph
+Z-order curve
+Ε-net (computational geometry)
+## source: Wikipedia Category:Convex hull algorithms (article titles)
+Chan's algorithm
+Convex hull algorithms
+Convex hull of a simple polygon
+Dynamic convex hull
+Gift wrapping algorithm
+Graham scan
+Kinetic convex hull
+Kirkpatrick–Seidel algorithm
+Quickhull
+Visual hull
+## source: Wikipedia Category:Convex hulls (article titles)
+0/1-polytope
+Alpha shape
+Carathéodory's theorem (convex hull)
+Chan's algorithm
+Choquet theory
+Convex combination
+Convex hull
+Convex hull algorithms
+Convex hull of a simple polygon
+Convex layers
+Convex position
+Convexity in economics
+Dynamic convex hull
+Extreme point
+Extreme set
+Gift wrapping algorithm
+Graham scan
+Helly's theorem
+Kinetic convex hull
+Kirkpatrick–Seidel algorithm
+Krein–Milman theorem
+Local convex hull
+Non-convexity (economics)
+Orthogonal convex hull
+Potato peeling
+Quickhull
+Radon's theorem
+Relative convex hull
+Shapley–Folkman lemma
+Tverberg's theorem
+Visual hull
+## source: Wikipedia Category:Computer graphics algorithms (article titles)
+3D reconstruction from multiple images
+3D selfie
+Abel transform
+ActionShot
+Acutance
+Adaptive histogram equalization
+Akima spline
+Albert Bijaoui
+Alpha compositing
+Alpha to coverage
+Ambient occlusion
+Analog image processing
+Anisotropic diffusion
+Anti-aliasing
+Atkinson dithering
+B-spline
+Back-face culling
+Barnsley fern
+Beam tracing
+Beier–Neely morphing algorithm
+Biarc
+Bicubic interpolation
+Bilateral filter
+Binary image
+Bit blit
+Black balance
+Blend modes
+Blinn–Phong reflection model
+Boolean operations on polygons
+Boundary vector field
+Box blur
+Box spline
+Bresenham's line algorithm
+Bézier curve
+Caffe (software)
+Camera interface
+Canny edge detector
+Cantor set
+Catmull–Rom spline
+Centripetal Catmull–Rom spline
+Charge-coupled device
+Chirplet transform
+Cinematic rendering
+Circle Hough Transform
+Circular convolution
+Circular thresholding
+Clamp (function)
+Class activation mapping
+ClearType
+Clip coordinates
+Clipmap
+Clipping (computer graphics)
+Clone tool
+Closest point method
+Co-occurrence matrix
+Color
+Color balance
+Color image pipeline
+Color layout descriptor
+Color moments
+Color normalization
+Color quantization
+Color reproduction
+Color science
+Color space
+Color structure code
+Color vision
+Comparison gallery of image scaling algorithms
+Composite Bézier curve
+Computational geometry
+Computer vision
+Cone tracing
+Constrained Delaunay triangulation
+Contextual image classification
+Contrast-to-noise ratio
+Control point (mathematics)
+Convex hull
+Convolution
+Coons patch
+Cubic Hermite spline
+Curve (tonality)
+Curvelet
+Data cube
+De Boor's algorithm
+De Casteljau's algorithm
+Deblurring
+Deconvolution
+Decorrelation
+Deep Learning Anti-Aliasing
+Deep Learning Super Sampling
+Deep image compositing
+Deeplearning4j
+Deriche edge detector
+Diagnostically acceptable irreversible compression
+Diamond-square algorithm
+Differentiable imaging
+Differential geometry
+Digital differential analyzer (graphics algorithm)
+Digital image
+Digital image correlation and tracking
+Digital image processing
+Digital modeling and fabrication
+Direct Graphics Access
+Directional cubic convolution interpolation
+Discrete Laplace operator
+Discrete skeleton evolution
+Discrete spline interpolation
+Distance transform
+Distributed ray tracing
+Document layout analysis
+Document mosaicing
+Dragon curve
+Drizzle (image processing)
+Dynamic texture
+Easing function
+Edge detection
+Edge enhancement
+Edge-preserving smoothing
+Elongatedness
+Epitome (data processing)
+Error diffusion
+Even–odd rule
+Evolutionary image processing
+Exposure fusion
+Fast approximate anti-aliasing
+Fermi filter
+Fiducial marker
+Film emulation
+Flat-field correction
+Flood fill
+Floyd–Steinberg dithering
+Focus recovery based on the linear canonical transform
+Focus stacking
+Foveated imaging
+Foveated rendering
+Fractal canopy
+Framebuffer
+Free boundary condition
+Frei–Chen operator
+Gabor filter
+Gaussian blur
+Generalised Hough transform
+Genus (mathematics)
+Geometric and Topological Inference
+Geometric topology
+Geometry processing
+Gigamacro
+Global illumination
+Gouraud shading
+Gradient-domain image processing
+Graphical Models
+Grassfire transform
+Guard-band clipping
+Guided filter
+HDCI
+Halide (programming language)
+Heat kernel signature
+Hermite spline
+Hexagonal Efficient Coordinate System
+Hidden-line removal
+Hidden-surface determination
+Histogram equalization
+Histogram matching
+Homomorphic filtering
+Hqx (algorithm)
+Human visual system model
+I-spline
+IEEE Transactions on Image Processing
+Illumination (image)
+Image analogy
+Image color transfer
+Image derivative
+Image destriping
+Image editing
+Image foresting transform
+Image formation
+Image geometry correction
+Image gradient
+Image histogram
+Image moment
+Image quality
+Image rectification
+Image resolution
+Image restoration by artificial intelligence
+Image scaling
+Image stitching
+Image subtraction
+Image translation
+Image warping
+Image-based lighting
+Image-based meshing
+Imaging
+Imaging phantom
+Implicit Shape Model
+Implicit surface
+Inpainting
+Interpolation (computer graphics)
+Intrinsic dimension
+Irwin Sobel
+Iterative reconstruction
+Jaggies
+Kernel (image processing)
+Kernel-phase
+Kirsch operator
+Koch snowflake
+Kochanek–Bartels spline
+Kuwahara filter
+L-system
+LCD crosstalk
+Landweber iteration
+Laplacian smoothing
+Latent diffusion model
+Layers (digital image editing)
+Lenna
+Level set (data structures)
+Level-set method
+Lie algebroid
+Light scanning photomacrography
+Line clipping
+Line detection
+Line drawing algorithm
+Lucy–Hook coaddition method
+Luma (video)
+M-spline
+MClone
+Manifold
+Marching cubes
+Marching squares
+Marching tetrahedra
+Masking (art)
+Mathematical morphology
+Medical imaging
+Memory color effect
+Metropolis light transport
+Microscope image processing
+Minimum resolvable contrast
+Minkowski sausage
+Monotone cubic interpolation
+Morphological antialiasing
+Moving object detection
+Multi-focus image fusion
+Multi-scale approaches
+Multiple buffering
+Multiple satellite imaging
+Multisample anti-aliasing
+N-jet
+Negacyclic convolution
+Neighborhood operation
+Network Abstraction Layer
+Newell's algorithm
+Non-local means
+Non-separable wavelet
+Non-uniform rational B-spline
+Nonzero-rule
+Normalization (image processing)
+Object co-segmentation
+Objective vision
+Opponent process
+Optical granulometry
+Optical sorting
+Ordered dithering
+Oversampled binary image sensor
+Painter's algorithm
+Pair of pants (mathematics)
+Pandemonium architecture
+Parametric equation
+Path tracing
+Per-pixel lighting
+Perfect spline
+Phase congruency
+Phase stretch transform
+Phong reflection model
+Phong shading
+Photoanalysis
+Photon mapping
+Pixel
+Pixel aspect ratio
+Pixel binning
+Pixel shift
+Pixel-art scaling algorithm
+Point cloud
+Polygon mesh
+Polyharmonic spline
+Polynomial texture mapping
+Prewitt operator
+Principal geodesic analysis
+Progressive Graphics File
+Projection-slice theorem
+Pulse-coupled networks
+Pyramid (image processing)
+Quantum image processing
+ROAM
+Radar geo-warping
+Radiosity (computer graphics)
+Ramer–Douglas–Peucker algorithm
+Randomized Hough transform
+Ray casting
+Ray marching
+Ray tracing (graphics)
+Ray-traced ambient occlusion
+Reconstruction from projections
+Resel
+Resolution enhancement technology
+Reverse correlation technique
+Richardson–Lucy deconvolution
+Roberts cross
+Robinson compass mask
+Rutt/Etra Video Synthesizer
+SGI algorithm
+Saliency map
+Scale space
+Scale space implementation
+Scale-space axioms
+Scan line
+Scanline rendering
+Scene statistics
+Scene text
+Scientific Working Group – Imaging Technology
+Screen space ambient occlusion
+Screen space directional occlusion
+Seam carving
+Separable filter
+Shadow and highlight enhancement
+Shape analysis (digital geometry)
+Shape factor (image analysis and microscopy)
+Shearlet
+Shepp–Logan phantom
+Sierpiński curve
+Sierpiński triangle
+Signal transfer function
+Signal-to-noise ratio (imaging)
+Simulated fluorescence process algorithm
+Single particle analysis
+Slab method
+Smart data capture
+Smoothing
+Smoothing spline
+Smoothstep
+Softwarp
+Spatial anti-aliasing
+Spatiotemporal reservoir resampling
+Spectral shape analysis
+Spherical basis
+Spherical linear interpolation
+Spline (mathematics)
+Spline interpolation
+Spline wavelet
+Stairstep interpolation
+Standard test image
+Steerable filter
+Structural similarity
+Sub-pixel resolution
+Super-resolution imaging
+Super-resolution optical fluctuation imaging
+Supersampling
+Surface fairing
+T-spline
+Teknomo–Fernandez algorithm
+Teleradiology
+Template matching
+Temporal anti-aliasing
+Tensor operator
+The Cancer Imaging Archive
+Thin plate energy functional
+Thin plate spline
+Time delay and integration
+Topological skeleton
+Total variation denoising
+Transform, clipping, and lighting
+Triangle mesh
+Triggertrap
+Unimodal thresholding
+Unsharp masking
+Variation diminishing property
+Vicsek fractal
+Video Multimethod Assessment Fusion
+Video imprint (computer vision)
+Video super-resolution
+Video synopsis
+Vision transformer
+VisionMap A3 Digital Mapping System
+Visual computing
+Visual information fidelity
+VisualRank
+Visvalingam–Whyatt algorithm
+Volumetric path tracing
+Waifu2x
+Warnock algorithm
+Wrapping (graphics)
+Xiaolin Wu's line algorithm
+YaDICs
+## source: kernel (head nouns: algorithm, scan, march, hull, triangulation, sweep, clipping, decomposition, refinement, calipers, flip, simplification, subdivision, intersection)
+    32  we scan
+    25  nr_to_scan
+    25  hash algorithm
+    21  compression algorithm
+    18  during scan
+    18  control algorithm
+    15  following algorithm
+    13  scheduling algorithm
+    12  want scan
+    11  last scan
+    11  next scan
+    11  ubifs_scan
+    10  search algorithm
+    10  congestion control algorithm
+    10  function scan
+    10  filesystem scan
+     9  encryption algorithm
+     9  selection algorithm
+     9  full scan
+     9  cannot scan
+     9  inode scan
+     8  cipher algorithm
+     8  crypto algorithm
+     8  digest algorithm
+     7  hmac algorithm
+     7  compress_algorithm
+     6  routing algorithm
+     6  checksum algorithm
+     6  authentication algorithm
+     6  restart scan
+     6  allocation algorithm
+     6  should scan
+     6  linear scan
+     6  pages_to_scan
+     6  code scan
+     6  we cannot scan
+     6  default algorithm
+     6  internal algorithm
+     5  lookup algorithm
+     5  management algorithm
+     5  current scan
+     5  detection algorithm
+     5  previous scan
+     5  scheduled scan
+     5  background scan
+     5  hci_update_passive_scan
+     5  passive scan
+     5  active scan
+     5  above algorithm
+     5  abort scan
+     5  scaling algorithm
+     5  hash_algorithm
+     5  PAGEMAP_SCAN
+     5  supported algorithm
+     5  list scan
+     5  simple algorithm
+     5  what algorithm
+     5  end scan
+     5  kernel scan
+     5  used scan
+     5  find_vma_intersection
+     5  are algorithm
+     5  canonical decomposition
+     4  start scan
+     4  avoidance algorithm
+     4  auth algorithm
+     4  case scan
+     4  up scan
+     4  rate control algorithm
+     4  driver scan
+     4  digest_algorithm
+     4  V4L2_FBUF_CAP_LIST_CLIPPING
+     4  V4L2_FBUF_CAP_BITMAP_CLIPPING
+     4  where scan
+     4  horizontal flip
+     4  synchronous scan
+     4  lockless algorithm
+     4  skip scan
+     4  thread scan
+     4  kmemleak_no_scan
+     4  kmemleak scan
+     4  space scan
+     4  going scan
+     4  lengthy filesystem scan
+     4  called scan
+     4  compress algorithm
+     4  signing_algorithm
+     4  signing algorithm
+     4  GD_NEED_PART_SCAN
+     4  bus scan
+     4  page flip
+     4  implement algorithm
+     4  interrupt moderation algorithm
+     4  moderation algorithm
+     3  aead algorithm
+     3  abort_scan
+     3  main algorithm
+     3  start algorithm
+     3  slow start algorithm
+     3  different algorithm
+     3  found scan
+     3  cfg80211_scan
+     3  sched scan
+     3  update scan
+     3  hci_connect_le_scan
+     3  HCI_LE_SCAN
+     3  hci_update_scan
+     3  le scan
+     3  enable_advmon_interleave_scan
+     3  able scan
+     3  set scan
+     3  hw scan
+     3  hw_scan
+     3  NL80211_FEATURE_AP_SCAN
+     3  hardware scan
+     3  ieee80211_run_deferred_scan
+     3  complete scan
+     3  int flip
+     3  raster scan
+     3  force scan
+     3  time scan
+     3  different scan
+     3  MSC_SCAN
+     3  vertical flip
+     3  matching algorithm
+     3  pte scan
+     3  target scan
+     3  ksm_scan
+     3  top-down scan
+     3  type scan
+     3  determine scan
+     3  return scan
+     3  khugepaged scan
+     3  just scan
+     3  file scan
+     3  stop scan
+     3  xrep_findparent_scan
+     3  reclaim algorithm
+     3  parent pointer scan
+     3  pointer scan
+     3  full filesystem scan
+     3  directory scan
+     3  means scan
+     3  uuid_scan
+     3  device scan
+     3  now scan
+     3  z_erofs_shrink_scan
+     3  having scan
+     3  i_compress_algorithm
+     3  but algorithm
+     3  MB_OPTIMIZE_SCAN
+     3  mb_optimize_scan
+     3  second scan
+     3  s_mb_max_to_scan
+     3  mb_max_to_scan
+     3  mb_min_to_scan
+     3  bit flip
+     3  PASS_SCAN
+     3  CompressionAlgorithm
+     3  initial scan
+     3  fat_scan
+     3  osb_orphan_scan
+     3  decompression algorithm
+     3  insertion algorithm
+     3  force-quiescent-state scan
+     3  signature algorithm
+     3  key algorithm
+     3  set algorithm
+     3  certain algorithm
+     3  cryptographic algorithm
+     3  line scan
+     3  horizontal line scan
+     3  p-state selection algorithm
+     3  at intersection
+     3  daemon scan
+     3  following scan
+     3  based algorithm
+     3  scsi_scan
+     3  hashing algorithm
+     3  hardware algorithm
+     3  basic algorithm
+     3  structures algorithm
+     2  rc algorithm
+     2  selected algorithm
+     2  select algorithm
+     2  perform scan
+     2  rdev_abort_scan
+     2  mapping algorithm
+     2  IEEE802154_FILTERING_3_SCAN
+     2  queue management algorithm
+     2  queuing algorithm
+     2  filter algorithm
+     2  randomly scan
+     2  complicated algorithm
+     2  congestion algorithm
+     2  loss detection algorithm
+     2  update algorithm
+     2  RtoAlgorithm
+     2  other_parity_scan
+     2  distributed algorithm
+     2  stream scan
+     2  invalid algorithm
+     2  supports algorithm
+     2  about algorithm
+     2  direct scan
+     2  entry scan
+     2  parent scan
+     2  nl80211_send_sched_scan
+     2  __cfg80211_stop_sched_scan
+     2  default background scan
+     2  sends scan
+     2  NL80211_MULTICAST_GROUP_SCAN
+     2  NL80211_CMD_TRIGGER_SCAN
+     2  they scan
+     2  NL80211_CMD_START_SCHED_SCAN
+     2  NL80211_CMD_STOP_SCHED_SCAN
+     2  NL80211_CMD_GET_SCAN
+     2  NL80211_CMD_ABORT_SCAN
+     2  NL80211_SURVEY_INFO_TIME_SCAN
+     2  bssid scan
+     2  NL80211_REGDOM_TYPE_INTERSECTION
+     2  update passive scan
+     2  u8 scan
+     2  page scan
+     2  shared scan
+     2  handler scan
+     2  allowed scan
+     2  resume scan
+     2  once scan
+     2  since scan
+     2  tty_flip
+     2  sfr-cacc algorithm
+     2  nagle-like algorithm
+     2  delayed sack algorithm
+     2  sack algorithm
+     2  than scan
+     2  register algorithm
+     2  ieee80211_request_ibss_scan
+     2  based scan
+     2  trigger scan
+     2  ieee80211_request_scan
+     2  __ieee80211_start_scan
+     2  finish scan
+     2  internal scan
+     2  sched_scan
+     2  calculate scan
+     2  cancel scan
+     2  tree hash algorithm
+     2  detailed algorithm
+     2  V4L2_MPEG2_PIC_FLAG_ALT_SCAN
+     2  power scan
+     2  reporting scan
+     2  how scan
+     2  between scan
+     2  actively scan
+     2  stopping scan
+     2  make scan
+     2  extent scan
+     2  default scan
+     2  optional scan
+     2  data scan
+     2  returns intersection
+     2  VIDEO_PAN_SCAN
+     2  pan scan
+     2  various simplification
+     2  searching algorithm
+     2  deferred_split_scan
+     2  full_scan
+     2  we should scan
+     2  lru algorithm
+     2  left scan
+     2  advisor_min_pages_to_scan
+     2  smart_scan
+     2  pages scan
+     2  many scan
+     2  advisor_max_pages_to_scan
+     2  total_scan
+     2  lru scan
+     2  reclaim scan
+     2  original scan
+     2  force_scan
+     2  check intersection
+     2  later scan
+     2  readahead algorithm
+     2  numa_next_scan
+     2  both scan
+     2  memory scan
+     2  consecutive scan
+     2  we always scan
+     2  always scan
+     2  blockgc scan
+     2  binary search algorithm
+     2  eofblocks scan
+     2  processing algorithm
+     2  gc algorithm
+     2  cache scan
+     2  another scan
+     2  continue scan
+     2  maintain scan
+     2  advancing scan
+     2  live scan
+     2  struct xrep_bufscan scan
+     2  xrep_bufscan scan
+     2  out_scan
+     2  live filesystem scan
+     2  keep scan
+     2  could scan
+     2  safe scan
+     2  aborted scan
+     2  avoid scan
+     2  otherwise scan
+     2  down scan
+     2  tear down scan
+     2  buffer scan
+     2  free space scan
+     2  block allocation algorithm
+     2  record scan
+     2  int scan
+     2  btrfs_reclaim_sweep
+     2  us scan
+     2  btrfs dev scan
+     2  dev scan
+     2  successful scan
+     2  keep algorithm
+     2  since algorithm
+     2  ignore algorithm
+     2  cryptographic hash algorithm
+     2  nfs_access_cache_scan
+     2  done decomposition
+     2  algorithmic decomposition
+     2  hangul decomposition
+     2  trie scan
+     2  repeating scan
+     2  empty decomposition
+     2  ubifs_shrink_scan
+     2  process scan
+     2  ubifs_end_scan
+     2  dbg_scan
+     2  ubifs_start_scan
+     2  whether scan
+     2  properties scan
+     2  f2fs_shrink_scan
+     2  support algorithm
+     2  optimize_scan
+     2  shrinker_scan
+     2  s_mb_min_to_scan
+     2  again scan
+     2  orig_nr_to_scan
+     2  nilfs_sb_will_flip
+     2  dlm_rsb_scan
+     2  invalid signing algorithm
+     2  message digest algorithm
+     2  free-space scan
+     2  we flip
+     2  orphan scan
+     2  ocfs2_orphan_scan
+     2  legacy decomposition
+     2  ordering algorithm
+     2  resource_intersection
+     2  sequentially scan
+     2  nr_idle_scan
+     2  placement algorithm
+     2  task scan
+     2  higher scan
+     2  index flip
+     2  empty intersection
+     2  below algorithm
+     2  classic algorithm
+     2  counter flip
+     2  prefix match algorithm
+     2  match algorithm
+     2  tracking algorithm
+     2  BLK_OPEN_STRICT_SCAN
+     2  needed algorithm
+     2  parallel algorithm
+     2  kms_flip
+     2  power algorithm
+     2  lzo compression algorithm
+     2  cppc power algorithm
+     2  performance scaling algorithm
+     2  acpi scan
+     2  inverted scan
+     2  scanning algorithm
+     2  tuning algorithm
+     2  bitmap clipping
+     2  list clipping
+     2  also flip
+     2  reverse_scan
+     2  recovery algorithm
+     2  another algorithm
+     2  match scan
+     2  enumeration algorithm
+     2  into scan
+     2  enable clipping
+     2  various algorithm
+     2  polling algorithm
+     2  mitigation algorithm
+     2  rcu algorithm
+     2  cpu scan
+     2  straightforward algorithm
+     2  both algorithm
+     2  arbitrary scan
+     2  programmed clipping
+     2  previously programmed clipping
+     2  echo scan
+     2  tasks algorithm
+     2  g algorithm
+     2  media scan
+## source: src/llvm (head nouns: algorithm, scan, march, hull, triangulation, sweep, clipping, decomposition, refinement, calipers, flip, simplification, subdivision, intersection)
+     6  linear scan
+     3  hashing algorithm
+     2  hash algorithm
+     2  dfs algorithm
+     2  useful algorithm
+     2  minimization algorithm
+     2  DeltaAlgorithm
+     2  helpful algorithm
+     2  name helpful algorithm
+     2  union-find algorithm
+     2  construction algorithm
+     2  ssa construction algorithm
+     2  generation algorithm
+     2  code generation algorithm
+     2  mir2vec algorithm
+     2  ir2vec algorithm
+     2  gc algorithm
+     2  garbage collection algorithm
+     2  collection algorithm
+     2  allocation algorithm
+     2  selection algorithm
+     2  instruction selection algorithm
+## source: src/linux (head nouns: algorithm, scan, march, hull, triangulation, sweep, clipping, decomposition, refinement, calipers, flip, simplification, subdivision, intersection)
+## source: src/freebsd (head nouns: algorithm, scan, march, hull, triangulation, sweep, clipping, decomposition, refinement, calipers, flip, simplification, subdivision, intersection)
+    46  dd march
+     3  control algorithm
+     3  authentication algorithm
+     3  pp algorithm
+     2  compression algorithm
+     2  supported algorithm
+     2  encryption algorithm
+     2  acl evaluation algorithm
+     2  evaluation algorithm
+     2  IEEE80211_S_SCAN
+     2  congestion control algorithm
+     2  active scan
+     2  off-load scan
+     2  ieee80211_scan
+## source: src/cpython (head nouns: algorithm, scan, march, hull, triangulation, sweep, clipping, decomposition, refinement, calipers, flip, simplification, subdivision, intersection)
+     7  compression algorithm
+     6  hash algorithm
+     3  search algorithm
+     2  digest algorithm
+     2  secure hash algorithm
+     2  implement various algorithm
+     2  various algorithm
+     2  format algorithm
+     2  general hash algorithm
+     2  checksum algorithm
+     2  since algorithm
+## source: src/postgres (head nouns: algorithm, scan, march, hull, triangulation, sweep, clipping, decomposition, refinement, calipers, flip, simplification, subdivision, intersection)
+    33  index scan
+    19  sequential scan
+    16  table scan
+    14  index-only scan
+    10  seq scan
+     6  bitmap scan
+     6  bitmap index scan
+     5  parallel scan
+     5  bitmap heap scan
+     5  heap scan
+     4  end scan
+     4  b-tree index scan
+     4  skip scan
+     4  checksum algorithm
+     4  computes intersection
+     3  standard algorithm
+     3  resolution algorithm
+     3  foreign scan
+     3  cause scan
+     3  full-index scan
+     3  encryption algorithm
+     3  support ordered scan
+     3  support index-only scan
+     3  ordered scan
+     3  available algorithm
+     3  backward scan
+     3  parallel index scan
+     3  inner index scan
+     3  perform scan
+     3  compression algorithm
+     3  mentioning algorithm
+     2  simple sequential scan
+     2  types scan
+     2  tid range scan
+     2  range scan
+     2  tid scan
+     2  index_scan
+     2  parallel seq scan
+     2  simple scan
+     2  actual scan
+     2  whether scan
+     2  last scan
+     2  simple index scan
+     2  avoid scan
+     2  allows scan
+     2  current scan
+     2  used scan
+     2  parameterized scan
+     2  repeated index scan
+     2  but scan
+     2  ordinary index scan
+     2  support parallel scan
+     2  we scan
+     2  guide index scan
+     2  forward scan
+     2  different algorithm
+     2  supported algorithm
+     2  set intersection
+     2  parallel sequential scan
+     2  aggressive scan
+     2  plain sequential scan
+     2  hash algorithm
+     2  disable index scan
+     2  intersect intersection
+     2  integer intersect intersection
+     2  now scan

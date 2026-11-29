@@ -1,0 +1,25 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py linux-kernel-thread /Users/axvon/nullion/scripts/bank/mined/linux-kernel-thread/final.json /Users/axvon/nullion/scripts/bank/mined/linux-kernel-thread/agreed /Users/axvon/nullion/scripts/bank/mined/linux-kernel-thread/resolved  [0s, exit 0]
+linux-kernel-thread: 7 new candidates -> /Users/axvon/nullion/scripts/bank/mined/linux-kernel-thread/final.json; 0 aliases added to bank/os-systems/linux-kernel-thread.md
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py linux-kernel-thread /Users/axvon/nullion/scripts/bank/mined/linux-kernel-thread/final.json /Users/axvon/nullion/scripts/bank/mined/linux-kernel-thread/agreed /Users/axvon/nullion/scripts/bank/mined/linux-kernel-thread/resolved  [0s, exit 0]
+linux-kernel-thread: 26 new candidates -> /Users/axvon/nullion/scripts/bank/mined/linux-kernel-thread/final.json; 0 aliases added to bank/os-systems/linux-kernel-thread.md
+
+--- haiku call, 8s, exit 0, prompt 4206 chars, stdout 72 chars
+[21:03:05] {"bitflip": "kpsmoused", "womm": ["khugepaged", "watchdog"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/linux-kernel-thread/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+linux-kernel-thread: filled 26 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  21:03:06
+   Duration  220ms (transform 53%, tests 27%, import 19%, worker 1%)
+
+

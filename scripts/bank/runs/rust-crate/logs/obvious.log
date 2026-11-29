@@ -1,0 +1,27 @@
+--- haiku call, 13s, exit 0, prompt 4422 chars, stdout 3227 chars
+llvec", "aliases": ["small vec", "small_vec"], "tier": "npe"},
+  {"name": "indexmap", "aliases": ["index map", "index_map"], "tier": "npe"},
+  {"name": "dashmap", "aliases": ["dash map", "dash_map"], "tier": "npe"},
+  {"name": "memchr", "aliases": ["mem chr"], "tier": "npe"},
+  {"name": "walkdir", "aliases": ["walk dir", "walk_dir"], "tier": "npe"},
+  {"name": "strum", "aliases": ["strum crate"], "tier": "npe"},
+  {"name": "sha2", "aliases": ["sha-2", "sha 2"], "tier": "npe"},
+  {"name": "rustls", "aliases": ["rust tls"], "tier": "off-by-one"},
+  {"name": "openssl", "aliases": ["openssl crate"], "tier": "off-by-one"},
+  {"name": "ratatui", "aliases": ["rat tui"], "tier": "npe"},
+  {"name": "crossterm", "aliases": ["cross term"], "tier": "npe"},
+  {"name": "bevy", "aliases": ["bevy engine"], "tier": "off-by-one"},
+  {"name": "diesel", "aliases": ["diesel orm"], "tier": "npe"},
+  {"name": "rusqlite", "aliases": ["rusq lite", "rust sqlite"], "tier": "npe"},
+  {"name": "num-traits", "aliases": ["num_traits", "num traits"], "tier": "npe"},
+  {"name": "byteorder", "aliases": ["byte order", "byte_order"], "tier": "npe"},
+  {"name": "cfg-if", "aliases": ["cfg_if", "cfg if"], "tier": "npe"},
+  {"name": "syn", "aliases": ["syn crate"], "tier": "npe"},
+  {"name": "proc-macro2", "aliases": ["proc_macro2", "proc macro2"], "tier": "npe"},
+  {"name": "getrandom", "aliases": ["get random", "get_random"], "tier": "npe"},
+  {"name": "flate2", "aliases": ["flate 2", "flate-2"], "tier": "npe"}
+]
+stderr: usage: 2967 in, 3159 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py rust-crate  [0s, exit 0]
+rust-crate: 21 aliases, 4 new answers, 0 promoted from the Inbox
+

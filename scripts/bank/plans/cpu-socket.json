@@ -1,0 +1,57 @@
+{
+ "wiki": [
+  "Category:CPU sockets",
+  "Category:Intel CPU sockets",
+  "Category:AMD sockets",
+  "Category:AMD server sockets"
+ ],
+ "heads": [
+  "Socket"
+ ],
+ "trees": [
+  "src/linux",
+  "src/freebsd"
+ ],
+ "covers": {
+  "Intel desktop": [
+   "Category:Intel CPU sockets",
+   "Category:CPU sockets"
+  ],
+  "Intel server and HEDT": [
+   "Category:Intel CPU sockets",
+   "Category:CPU sockets"
+  ],
+  "Intel Pentium 4 and Pentium III era": [
+   "Category:Intel CPU sockets",
+   "Category:CPU sockets",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "AMD desktop": [
+   "Category:AMD sockets",
+   "Category:CPU sockets"
+  ],
+  "AMD server and workstation": [
+   "Category:AMD server sockets",
+   "Category:AMD sockets"
+  ],
+  "Early x86": [
+   "Category:CPU sockets",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "Socket names used for other CPU families, such as Socket J (LGA 771) or Socket M": [
+   "src/linux",
+   "src/freebsd"
+  ],
+  "Mobile and low-power": [
+   "Category:Intel CPU sockets",
+   "Category:AMD sockets",
+   "Category:CPU sockets"
+  ]
+ },
+ "context": [
+  "CPU",
+  "processor"
+ ]
+}

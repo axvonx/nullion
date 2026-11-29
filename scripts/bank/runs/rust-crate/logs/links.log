@@ -1,0 +1,16 @@
+--- gemini via claude:claude-haiku-5-5 call, 68s, exit 0, prompt 1894 chars, stdout 45055 chars
+s/virtio-vsock", "vm-fdt": "https://crates.io/crates/vm-fdt", "vodozemac": "https://crates.io/crates/vodozemac", "wasmi": "https://crates.io/crates/wasmi", "wiggle": "https://crates.io/crates/wiggle", "x509-cert": "https://crates.io/crates/x509-cert", "xshell": "https://crates.io/crates/xshell", "yaml-serde": "https://crates.io/crates/yaml-serde", "yazi": "https://crates.io/crates/yazi", "zerotrie": "https://crates.io/crates/zerotrie", "lifeguard": "https://crates.io/crates/lifeguard", "lockfree-object-pool": "https://crates.io/crates/lockfree-object-pool", "owo-colors": "https://crates.io/crates/owo-colors", "ringbuf": "https://crates.io/crates/ringbuf", "simplelog": "https://crates.io/crates/simplelog", "simd-adler32": "https://crates.io/crates/simd-adler32", "thin-vec": "https://crates.io/crates/thin-vec", "lz4": "https://crates.io/crates/lz4", "maplit": "https://crates.io/crates/maplit", "markup5ever": "https://crates.io/crates/markup5ever", "matrixmultiply": "https://crates.io/crates/matrixmultiply", "maxminddb": "https://crates.io/crates/maxminddb", "lofty": "https://crates.io/crates/lofty", "mac_address": "https://crates.io/crates/mac_address", "vte-generate-state-changes": "https://crates.io/crates/vte_generate_state_changes", "Inflector": "https://crates.io/crates/Inflector", "wit-smith": "https://crates.io/crates/wit-smith", "oxigraph": "https://crates.io/crates/oxigraph", "rsass": "https://crates.io/crates/rsass", "dlv-list": "https://crates.io/crates/dlv-list"}}}}
+stderr: usage: 37473 in, 22779 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py rust-crate  [0s, exit 0]
+docs 100/873
+docs 200/873
+docs 300/873
+docs 400/873
+docs 500/873
+docs 600/873
+docs 700/873
+docs 800/873
+0/876 answers linked across 1 categories
+dropped as broken: {}
+872 links on other hosts left out → design/links/review.txt
+

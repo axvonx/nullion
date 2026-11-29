@@ -1,0 +1,122 @@
+{
+ "state-management-library": [
+  {
+   "name": "Redux",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MobX",
+   "aliases": [
+    "mobx-vue-lite"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Zustand",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Jotai",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "XState",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Effector",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SWR",
+   "aliases": [
+    "SWRV"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TanStack Query",
+   "aliases": [
+    "React Query",
+    "Vue Query"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apollo Client",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Relay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Vuex",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pinia",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Knockout.js",
+   "aliases": [
+    "KnockoutJS",
+    "Knockout"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cycle.js",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Backbone.js",
+   "aliases": [
+    "Backbone"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "concent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Recoil",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Nanostores",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fulcro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flux",
+   "aliases": [
+    "vue-flux"
+   ],
+   "judge": "npe"
+  }
+ ]
+}

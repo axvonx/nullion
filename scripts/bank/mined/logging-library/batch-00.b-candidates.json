@@ -1,0 +1,115 @@
+{
+ "logging-library": [
+  {
+   "name": "log4j",
+   "aliases": [
+    "log4j12"
+   ],
+   "judge": "off-by-one",
+   "evidence": "log4j12 Repology Java package (Log4j 1.2)",
+   "why": "Java's best-known logging library"
+  },
+  {
+   "name": "SLF4J",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "slf4j Repology Java package",
+   "why": "logging facade over several backends"
+  },
+  {
+   "name": "log4cplus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "log4cplus Repology C and C++ package",
+   "why": "C++ port of log4j"
+  },
+  {
+   "name": "log4cxx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "log4cxx Repology C and C++ package",
+   "why": "Apache C++ logging library"
+  },
+  {
+   "name": "log4shib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "log4shib Repology C and C++ package",
+   "why": "Shibboleth fork of log4cpp"
+  },
+  {
+   "name": "liblogging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "liblogging Repology C and C++ package",
+   "why": "C library for program logging via syslog"
+  },
+  {
+   "name": "osgi-service-log",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "osgi-service-log Repology Java package",
+   "why": "OSGi Log Service API, a logging facade"
+  },
+  {
+   "name": "jboss-logmanager",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "jboss-logmanager Repology Java package",
+   "why": "JBoss's java.util.logging backend"
+  },
+  {
+   "name": "avalon-logkit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "avalon-logkit Repology Java package",
+   "why": "historical Apache Avalon logging toolkit"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "log4shib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "log4shib Repology C and C++ package",
+   "why": "Shibboleth fork of log4cpp"
+  },
+  {
+   "name": "liblogging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "liblogging Repology C and C++ package",
+   "why": "C library for program logging via syslog"
+  },
+  {
+   "name": "avalon-logkit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "avalon-logkit Repology Java package",
+   "why": "historical Apache Avalon logging toolkit"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "osgi-service-log",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "osgi-service-log Repology Java package",
+   "why": "OSGi Log Service API, a logging facade"
+  },
+  {
+   "name": "jboss-logmanager",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "jboss-logmanager Repology Java package",
+   "why": "JBoss's java.util.logging backend"
+  },
+  {
+   "name": "log4cxx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "log4cxx Repology C and C++ package",
+   "why": "Apache C++ logging library"
+  }
+ ]
+}

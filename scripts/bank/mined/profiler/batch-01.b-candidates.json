@@ -1,0 +1,13 @@
+{
+ "profiler": [
+  {
+   "name": "Bootchart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "system/bootchart (SlackBuilds package name)",
+   "why": "boot-time profiler, deep niche cut"
+  }
+ ],
+ "womm_candidates": [],
+ "bitflip_candidates": []
+}

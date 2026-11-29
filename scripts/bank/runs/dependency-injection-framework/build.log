@@ -1,0 +1,16 @@
+drafted scripts/bank/scopes/dependency-injection-framework.md (LLM draft: the owner vetoes)
+
+== pipeline dependency-injection-framework: scripts/bank/pipeline.py dependency-injection-framework
+[dependency-injection-framework] plan: running...
+[dependency-injection-framework] plan: done in 18s
+[dependency-injection-framework] harvest: running...
+
+PIPELINE FAILED: harvest produced 7 lines in 1 batches: the plan's sources are too thin
+!! dependency-injection-framework: its plan's sources failed at harvest (harvest produced 7 lines in 1 batches: the plan's sources are too thin); redrafting the plan once
+
+== pipeline dependency-injection-framework (new plan): scripts/bank/pipeline.py dependency-injection-framework --from plan --force
+[dependency-injection-framework] plan: running...
+[dependency-injection-framework] plan: done in 25s
+[dependency-injection-framework] harvest: running...
+
+PIPELINE FAILED: harvest produced 11 lines in 1 batches: the plan's sources are too thin

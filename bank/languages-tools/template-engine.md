@@ -2,11 +2,87 @@
 id: template-engine · domain: languages-tools · status: draft
 > Any named library that renders text or HTML by filling a template with data, in any programming language.
 
+## Off-by-one
+- Mustache | mustache.js | Mustache templates (auto)
+
+## Works on my machine
+- Smarty
+- Genshi
+- Haml
+
+## Null pointer exception
+- Twig | Twig templates | Twig PHP (auto)
+- Thymeleaf | Thymeleaf templates | Thymeleaf engine (auto)
+- Velocity | Apache Velocity | Velocity templates (auto)
+- Razor | ASP.NET Razor | Razor templates | Razor syntax (auto)
+- Go templates | Go template | golang templates (auto)
+- Django templates (auto)
+- Jinja | Jinja2 (auto)
+- Handlebars | handlebars.js | hbs (auto)
+- Liquid | Liquid templates | Shopify Liquid (auto)
+- Pug (auto)
+- EJS | Embedded JavaScript (auto)
+- Blade (auto)
+- Dust | dustjs (auto)
+- eco (auto)
+- ERuby | ERB | Embedded Ruby (auto)
+- Inja (auto)
+- Lustache (auto)
+
+## Memory leak
+- FreeMarker (auto)
+- Nunjucks (auto)
+- Template Toolkit | Text Template Transformation Toolkit | T4 (auto)
+- marko (auto)
+- StringTemplate (auto)
+- Hogan | Hogan.js (auto)
+- Text::Template (auto)
+
+## Race condition
+- MiniJinja (auto)
+- Jakarta Server Pages (auto)
+- Pystache (auto)
+- Jinjava (auto)
+- Latte (auto)
+- swig (auto)
+- xtemplate (auto)
+- ctemplate (auto)
+- Erubis (auto)
+- Quicktemplate (auto)
+- Selmer (auto)
+- Embperl (auto)
+
+## Heisenbug
+- Open Power Template (auto)
+- Template Attribute Language (auto)
+- doT (auto)
+- hmpl (auto)
+- Slim (auto)
+- Askama (auto)
+- Tenjin (auto)
+- Erubi (auto)
+- etlua (auto)
+- Pongo2 (auto)
+- Plush (auto)
+- Jet (auto)
+- Grantlee (auto)
+- Pebble (auto)
+- JTE (auto)
+- Eta (auto)
+- Twirl (auto)
+- Tera (auto)
+- Mako (auto)
+- EEx (auto)
+- Groovy templates (auto)
+- Closure Templates (auto)
+- HTML::Template (auto)
+- Cheetah | CheetahTemplate (auto)
+- Chameleon (auto)
+- Plates (auto)
+- Squirrelly (auto)
+
+## Bit Flip
+- WebMacro
+
 ## Inbox
-- Jinja (suggested: off-by-one)
-- Handlebars (suggested: off-by-one)
-- Mustache (suggested: off-by-one)
-- Tera (suggested: heisenbug)
-- Smarty (suggested: heisenbug)
-- Genshi (suggested: heisenbug)
-- Mako (suggested: heisenbug)
+- Tornado templates (suggested: race)

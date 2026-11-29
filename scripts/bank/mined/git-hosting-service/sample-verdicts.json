@@ -1,0 +1,102 @@
+{
+ "Unfuddle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hosted project-management service that served Git and Subversion repositories. Real and in scope as a hosted git service; Heisenbug fits its obscurity."
+ },
+ "Kallithea": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Self-hosted forge software for Mercurial and Git, named in scope under 'hosts that serve git among other VCSs'. Heisenbug suits a niche RhodeCode fork."
+ },
+ "Apache Allura": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Community forge software that hosts git repositories; scope lists it under community forges. Alias 'Allura' is a project-name abbreviation, not a generic word. Heisenbug matches the scope example."
+ },
+ "SourceHut": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Hosted git forge (sr.ht), explicitly named in scope. The scope example puts it at Null pointer exception, not Heisenbug."
+ },
+ "GitLab EE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Enterprise edition of GitLab, which scope names as 'GitLab CE/EE' forge software. It is an edition name, not an inflection, case or punctuation variant, so it is a separate entry. Memory leak is plausible for enterprise-side knowledge."
+ },
+ "Savannah": {
+  "member": true,
+  "tier_ok": false,
+  "why": "GNU Savannah, a community forge hosting git. The scope example puts it at Race condition, not Heisenbug."
+ },
+ "Gerrit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Git-based code-review host named in scope. Memory leak fits: it is known to systems and tooling people, and the scope example agrees."
+ },
+ "Girocco": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Git hosting software that powered repo.or.cz (memory, no source). Heisenbug fits a niche system."
+ },
+ "GitHub Enterprise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Self-hosted enterprise edition of GitHub, a named forge product. Memory leak fits: it is known mainly to enterprise and ops people."
+ },
+ "CollabNet TeamForge": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Enterprise ALM platform that hosted Git repositories (memory, no source). Heisenbug fits a niche enterprise product."
+ },
+ "Perforce Helix TeamHub": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Perforce's hosted Git and Mercurial service (memory, no source). Heisenbug fits a niche product."
+ },
+ "Kiln": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fog Creek's hosted Mercurial and Git service (memory, no source). Heisenbug fits a niche product."
+ },
+ "Review Board": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Code-review host that scope explicitly lists under code-review hosts, which overrides my reading that it stores no repositories. Race condition suits a developer-tool specialist's name."
+ },
+ "Launchpad": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Canonical's forge, which hosts Bazaar and Git repositories and is named in scope. Heisenbug matches the scope example."
+ },
+ "GitLab": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Hosted and self-hosted forge named in scope. 'GitLab Inc.' and 'gitlab.com' are valid aliases. The scope example puts GitLab at off-by-one, not Null pointer exception."
+ },
+ "SCM-Manager": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Self-hosted SCM server for Git, Mercurial and Subversion, so it serves git among other VCSs. Heisenbug suits a niche Java product."
+ },
+ "Phorge": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Community fork of Phabricator, named in scope's forge sub-kinds. Race condition is plausible for a niche fork of a leak-tier forge."
+ },
+ "GitHub": {
+  "member": true,
+  "tier_ok": false,
+  "why": "The best-known hosted git forge, named in scope. The scope example puts it at off-by-one, not Null pointer exception. Alias 'github.com' is a domain name, which is a valid alias."
+ },
+ "GitBucket": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Self-hosted Scala git platform with a GitHub-like UI (memory, no source). Heisenbug fits a niche project."
+ },
+ "ProjectLocker": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hosted project-management service that offered Subversion and Git repositories (memory, no source). Heisenbug fits a defunct niche service."
+ }
+}

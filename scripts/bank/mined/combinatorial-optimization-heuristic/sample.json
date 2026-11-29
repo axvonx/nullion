@@ -1,0 +1,113 @@
+[
+ {
+  "name": "MOEA/D",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "squeaky wheel optimization",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GSAT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Fiduccia-Mattheyses",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kernighan–Lin algorithm",
+  "aliases": [
+   "Kernighan-Lin",
+   "Kernighan-Lin algorithm",
+   "KL heuristic"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "extremal optimization",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "threshold accepting",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "3-opt",
+  "aliases": [
+   "3-opt heuristic",
+   "three-opt"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "path relinking",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "record-to-record travel",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "consensus based optimization",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MAX-MIN ant system",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "scatter search",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PESA-II",
+  "aliases": [
+   "pesa2"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "rollout algorithm",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "estimation of distribution algorithm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Or-opt",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "genetic algorithm",
+  "aliases": [
+   "genetic algorithms"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "multi-fragment algorithm",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "modified due-date scheduling heuristic",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

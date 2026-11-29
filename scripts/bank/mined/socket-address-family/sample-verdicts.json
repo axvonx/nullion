@@ -1,0 +1,102 @@
+{
+ "AF_NETBEUI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux socket.h defines AF_NETBEUI (13) as a reserved, now-dead family. Obscure, so Heisenbug fits."
+ },
+ "AF_ATMPVC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AF_ATMPVC (8) is a Linux socket.h family for ATM permanent virtual circuits. Deep-internals tier fits."
+ },
+ "AF_NETBIOS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Winsock ws2def.h defines AF_NETBIOS (17). Windows is in scope, and the tier fits."
+ },
+ "AF_PPPOX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux socket.h defines AF_PPPOX (24) for PPPoE sockets. Heisenbug fits."
+ },
+ "AF_IMPLINK": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The 4.4BSD socket.h defines AF_IMPLINK (3) for ARPANET IMP addresses. Heisenbug fits."
+ },
+ "AF_NETROM": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Linux socket.h defines AF_NETROM (6). The scope's own example puts it in leak, not heisenbug; it is a known packet-radio family for systems and domain people."
+ },
+ "AF_BLUETOOTH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux socket.h defines AF_BLUETOOTH (31). The Null pointer exception tier matches the scope example."
+ },
+ "AF_CAN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux socket.h defines AF_CAN (29) for automotive buses. The Null pointer exception tier matches the scope example."
+ },
+ "AF_KCM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux socket.h defines AF_KCM (41), the Kernel Connection Multiplexor. Heisenbug fits."
+ },
+ "AF_BTH": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Windows ws2bth.h binds the Bluetooth family to a different name. That is a plain API binding of AF_BLUETOOTH, so it is an alias, not a new entry."
+ },
+ "AF_UNIX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux and BSD socket.h define AF_UNIX (AF_LOCAL). Off-by-one is right for the most common local family."
+ },
+ "AF_DECnet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux socket.h defines AF_DECnet (12). Leak matches the scope example for legacy suites."
+ },
+ "AF_LAT": {
+  "member": false,
+  "tier_ok": true,
+  "why": "I cannot confirm that AF_LAT is defined in any Linux or BSD socket header, so I am not certain it exists. The tier would fit if it did."
+ },
+ "AF_HYLINK": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The 4.4BSD socket.h defines AF_HYLINK (15) for NSC Hyperchannel. Heisenbug fits."
+ },
+ "AF_CAIF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux socket.h defines AF_CAIF (37), the Ericsson modem-to-host family. Heisenbug fits."
+ },
+ "AF_KEY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux socket.h defines AF_KEY (15) for PF_KEYv2 IPsec key management. The Null pointer exception tier matches the scope example."
+ },
+ "AF_PUP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The BSD socket.h defines AF_PUP (4) for Xerox PUP protocols. Heisenbug fits."
+ },
+ "AF_MCTP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux socket.h defines AF_MCTP (45), the Management Component Transport Protocol family. Heisenbug fits."
+ },
+ "AF_ISDN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux socket.h defines AF_ISDN (34). Leak matches the scope example."
+ },
+ "AF_ASH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Linux socket.h defines AF_ASH (18) for the Ash protocol. Heisenbug fits."
+ }
+}

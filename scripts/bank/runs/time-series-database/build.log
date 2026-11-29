@@ -1,0 +1,51 @@
+drafted scripts/bank/scopes/time-series-database.md (LLM draft: the owner vetoes)
+
+== pipeline time-series-database: scripts/bank/pipeline.py time-series-database
+[time-series-database] plan: running...
+[time-series-database] plan: done in 17s
+[time-series-database] harvest: running...
+[time-series-database] harvest: done in 4s
+[time-series-database] filter: running...
+  time-series-database: batch-00.a: 7 kept
+  time-series-database: batch-00.b: 17 kept
+[time-series-database] filter: done in 35s
+[time-series-database] compare: running...
+[time-series-database] compare: done in 0s
+[time-series-database] escalate: running...
+[time-series-database] escalate: done in 8s
+[time-series-database] merge: running...
+[time-series-database] merge: done in 5s
+[time-series-database] obvious: running...
+[time-series-database] obvious: done in 7s
+[time-series-database] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 19/58 real probe answers playable (33%); 0 Inbox-only, 39 added to the Inbox; misses: Azure Data Explorer, KairosDB, Apache IoTDB, Monarch, Cortex, M3DB, Akumuli, InfluxDB IOx, Riak TS, Warp 10, Hawkular Metrics, Blueflood ... (design/recall/time-series-database-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! time-series-database: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox time-series-database: scripts/bank/promote-inbox.py time-series-database
+time-series-database: 39 promoted
+39 Inbox lines promoted
+
+== pipeline time-series-database (from recall): scripts/bank/pipeline.py time-series-database --from recall
+[time-series-database] plan: done (skipped)
+[time-series-database] harvest: done (skipped)
+[time-series-database] filter: done (skipped)
+[time-series-database] compare: done (skipped)
+[time-series-database] escalate: done (skipped)
+[time-series-database] merge: done (skipped)
+[time-series-database] obvious: done (skipped)
+[time-series-database] recall: running...
+[time-series-database] recall: done in 6s
+[time-series-database] dupes: running...
+[time-series-database] dupes: done in 0s
+[time-series-database] links: running...
+[time-series-database] links: done in 20s
+[time-series-database] precision: running...
+[time-series-database] precision: done in 17s
+[time-series-database] report: running...
+[time-series-database] report: done in 0s
+[time-series-database] COMPLETE (still status: draft). Report: bank/reports/time-series-database.md
+[time-series-database] NEEDS A LOOK: link coverage: 28/58 answers have a verified link (48%); prompt link yes
+[time-series-database] NEEDS A LOOK: scripts/bank/plans/time-series-database.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[time-series-database] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (FAME; RRDtool, Whisper, Gorilla): the owner vets them
+[time-series-database] NEEDS A LOOK: scripts/bank/obvious-draft/time-series-database.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

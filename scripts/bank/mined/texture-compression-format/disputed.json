@@ -1,0 +1,40 @@
+[
+ {
+  "name": "Basis Universal",
+  "a": null,
+  "b": {
+   "name": "Basis Universal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Supercompressed transcoding texture format"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ATC",
+  "a": null,
+  "b": {
+   "name": "ATC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "ATI/Adreno block texture format"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DXT1",
+  "a": null,
+  "b": {
+   "name": "DXT1",
+   "aliases": [
+    "BC1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Direct3D S3TC block format"
+  },
+  "batch": "batch-00.txt"
+ }
+]

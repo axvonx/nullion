@@ -1,0 +1,12 @@
+--- gemini via claude:claude-haiku-5-5 call, 29s, exit 0, prompt 1998 chars, stdout 299 chars
+[20:42:55] 82
+
+I couldn't run the validation command because Bash is disabled in this session. I counted by hand instead: the batch has 82 answers, and the proposed file has 82 keys in the same names and order. The JSON was written with the Write tool, not parsed, so the file is unchecked as JSON.
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py combinatorial-optimization-heuristic  [0s, exit 0]
+wikipedia 30/30
+30/82 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 1, 'not https': 1}
+0 links on other hosts left out → design/links/review.txt
+

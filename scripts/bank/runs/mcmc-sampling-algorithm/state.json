@@ -1,0 +1,66 @@
+{
+ "id": "mcmc-sampling-algorithm",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T07:52:35+00:00",
+   "seconds": 40,
+   "finished": "2026-11-29T07:53:15+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T07:53:15+00:00",
+   "seconds": 1,
+   "finished": "2026-11-29T07:53:15+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T07:53:15+00:00",
+   "seconds": 27,
+   "finished": "2026-11-29T07:53:42+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T07:53:42+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:53:42+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T07:53:42+00:00",
+   "seconds": 5,
+   "finished": "2026-11-29T07:53:48+00:00"
+  },
+  "merge": {
+   "status": "failed",
+   "started": "2026-11-29T07:53:48+00:00",
+   "seconds": 0,
+   "error": "mcmc-sampling-algorithm: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 10, pass B kept 9 of 203 harvested lines"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/mcmc-sampling-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 203,
+  "summary": "mcmc-sampling-algorithm: 199 mined lines from 4 sources -> 1 batches in scripts/bank/mined/mcmc-sampling-algorithm"
+ },
+ "filter": [
+  "batch-00.a: 10 kept",
+  "batch-00.b: 9 kept"
+ ],
+ "compare": "mcmc-sampling-algorithm: 9 agreed, 1 disputed (10%) across 1 batches",
+ "escalate": "1 disputes -> 0 kept (0 low-confidence -> Inbox), 1 dropped"
+}

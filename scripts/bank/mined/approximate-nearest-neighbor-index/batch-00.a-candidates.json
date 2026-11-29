@@ -1,0 +1,118 @@
+{
+ "approximate-nearest-neighbor-index": [
+  {
+   "name": "HNSW",
+   "aliases": [
+    "Hierarchical Navigable Small World"
+   ],
+   "judge": "npe",
+   "evidence": "IndexHNSW",
+   "why": "graph-based index named in its paper and in FAISS"
+  },
+  {
+   "name": "IVF",
+   "aliases": [
+    "inverted file"
+   ],
+   "judge": "npe",
+   "evidence": "IndexIVF",
+   "why": "inverted file partitioning, a standard ANN family"
+  },
+  {
+   "name": "LSH",
+   "aliases": [
+    "locality-sensitive hashing"
+   ],
+   "judge": "leak",
+   "evidence": "IndexLSH",
+   "why": "hashing-based ANN method known to systems people"
+  },
+  {
+   "name": "NSG",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IndexNSG",
+   "why": "navigating spreading-out graph, a named graph-based design"
+  },
+  {
+   "name": "ScaNN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Google's named ANN library and anisotropic quantization method"
+  },
+  {
+   "name": "DiskANN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "disk-resident graph index from Microsoft Research"
+  },
+  {
+   "name": "SPANN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "disk-resident inverted index with memory-resident centroids"
+  },
+  {
+   "name": "product quantization",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IndexPQ",
+   "why": "named quantization method used by ANN indexes"
+  },
+  {
+   "name": "IVF-PQ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IndexIVFPQ",
+   "why": "named composite of IVF and product quantization"
+  },
+  {
+   "name": "IVF-Flat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IndexIVFFlat",
+   "why": "named IVF variant storing uncompressed vectors"
+  },
+  {
+   "name": "RaBitQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndexRaBitQ",
+   "why": "named randomized binary quantization method for ANN"
+  },
+  {
+   "name": "spectral hashing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndexIVFSpectralHash",
+   "why": "named hashing method for approximate nearest neighbour search"
+  },
+  {
+   "name": "NN-Descent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndexNNDescent",
+   "why": "named kNN graph construction method used to build ANN graphs"
+  },
+  {
+   "name": "FAISS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "## source: facebookresearch/faiss/faiss (file names)",
+   "why": "named similarity search library"
+  }
+ ],
+ "womm_candidates": [
+  "LSH",
+  "product quantization",
+  "IVF"
+ ],
+ "bitflip_candidates": [
+  "RaBitQ",
+  "NN-Descent",
+  "spectral hashing"
+ ]
+}

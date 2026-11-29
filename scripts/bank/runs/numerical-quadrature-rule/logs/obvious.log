@@ -1,0 +1,13 @@
+--- haiku call, 6s, exit 0, prompt 5065 chars, stdout 946 chars
+[
+  {"name": "trapezoidal rule", "aliases": ["trapezoid rule", "trapezium rule", "trapezoidal", "trapezoid"], "tier": "off-by-one"},
+  {"name": "Gauss–Legendre quadrature", "aliases": ["Gauss-Legendre quadrature", "Gauss Legendre quadrature", "Gauss–Legendre", "Gauss-Legendre", "Legendre quadrature"], "tier": "off-by-one"},
+  {"name": "Gauss–Hermite quadrature", "aliases": ["Gauss-Hermite quadrature", "Gauss Hermite quadrature", "Gauss–Hermite", "Gauss-Hermite", "Hermite quadrature"], "tier": "off-by-one"},
+  {"name": "Gauss–Laguerre quadrature", "aliases": ["Gauss-Laguerre quadrature", "Gauss Laguerre quadrature", "Gauss–Laguerre", "Gauss-Laguerre", "Laguerre quadrature"], "tier": "off-by-one"},
+  {"name": "Simpson's rule", "aliases": ["Simpson rule", "Simpsons rule", "Simpson's", "Simpson quadrature"], "tier": "npe"},
+  {"name": "Romberg integration", "aliases": ["Romberg method", "Romberg quadrature", "Romberg"], "tier": "npe"}
+]
+stderr: usage: 3225 in, 1171 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py numerical-quadrature-rule  [0s, exit 0]
+numerical-quadrature-rule: 10 aliases, 2 new answers, 1 promoted from the Inbox
+

@@ -1,0 +1,112 @@
+[
+ {
+  "name": "Erubis",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Jinjava",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Go templates",
+  "aliases": [
+   "Go template",
+   "golang templates"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Mako",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Squirrelly",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cheetah",
+  "aliases": [
+   "CheetahTemplate"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Open Power Template",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Nunjucks",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Chameleon",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Grantlee",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "marko",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pug",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Plates",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Jinja",
+  "aliases": [
+   "Jinja2"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Blade",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pebble",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tera",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Askama",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ERuby",
+  "aliases": [
+   "ERB",
+   "Embedded Ruby"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Inja",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

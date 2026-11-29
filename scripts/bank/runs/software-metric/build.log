@@ -1,0 +1,71 @@
+drafted scripts/bank/scopes/software-metric.md (LLM draft: the owner vetoes)
+
+== pipeline software-metric: scripts/bank/pipeline.py software-metric
+[software-metric] plan: running...
+[software-metric] plan: done in 16s
+[software-metric] harvest: running...
+[software-metric] harvest: done in 14s
+[software-metric] filter: running...
+  software-metric: batch-00.a: 28 kept
+  software-metric: batch-00.b: 23 kept
+[software-metric] filter: done in 45s
+[software-metric] compare: running...
+[software-metric] compare: done in 0s
+[software-metric] escalate: running...
+[software-metric] escalate: done in 14s
+[software-metric] merge: running...
+
+PIPELINE FAILED: haiku failed after 2 attempts: ValueError: need {bitflip: <candidate name>, womm: [1-3 other candidate names]}
+!! software-metric: its plan's sources failed at merge (haiku failed after 2 attempts: ValueError: need {bitflip: <candidate name>, womm: [1-3 other candidate names]}); redrafting the plan once
+
+== pipeline software-metric (new plan): scripts/bank/pipeline.py software-metric --from plan --force
+[software-metric] plan: running...
+[software-metric] plan: done in 12s
+[software-metric] harvest: running...
+[software-metric] harvest: done in 16s
+[software-metric] filter: running...
+  software-metric: batch-01.a: 0 kept
+  software-metric: batch-01.b: 0 kept
+  software-metric: batch-00.b: 23 kept
+  software-metric: batch-00.a: 28 kept
+[software-metric] filter: done in 62s
+[software-metric] compare: running...
+[software-metric] compare: done in 0s
+[software-metric] escalate: running...
+[software-metric] escalate: done in 30s
+[software-metric] merge: running...
+[software-metric] merge: done in 7s
+[software-metric] obvious: running...
+[software-metric] obvious: done in 9s
+[software-metric] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 20/60 real probe answers playable (33%); 0 Inbox-only, 40 added to the Inbox; misses: Velocity, Branch coverage, Mean time to repair, Throughput, Deployment frequency, Lead time, Halstead difficulty, Fan-in, Coupling between objects, Depth of inheritance tree, Number of children, Response for a class ... (design/recall/software-metric-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! software-metric: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox software-metric: scripts/bank/promote-inbox.py software-metric
+software-metric: 43 promoted
+43 Inbox lines promoted
+
+== pipeline software-metric (from recall): scripts/bank/pipeline.py software-metric --from recall
+[software-metric] plan: done (skipped)
+[software-metric] harvest: done (skipped)
+[software-metric] filter: done (skipped)
+[software-metric] compare: done (skipped)
+[software-metric] escalate: done (skipped)
+[software-metric] merge: done (skipped)
+[software-metric] obvious: done (skipped)
+[software-metric] recall: running...
+[software-metric] recall: done in 0s
+[software-metric] dupes: running...
+[software-metric] dupes: done in 0s
+[software-metric] links: running...
+[software-metric] links: done in 16s
+[software-metric] precision: running...
+[software-metric] precision: done in 21s
+[software-metric] report: running...
+[software-metric] report: done in 0s
+[software-metric] COMPLETE (still status: draft). Report: bank/reports/software-metric.md
+[software-metric] NEEDS A LOOK: link coverage: 25/75 answers have a verified link (33%); prompt link yes
+[software-metric] NEEDS A LOOK: scripts/bank/plans/software-metric.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[software-metric] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (DSQI; Halstead volume, Henry-Kafura information flow, Maintainability Index): the owner vets them
+[software-metric] NEEDS A LOOK: scripts/bank/obvious-draft/software-metric.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

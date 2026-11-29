@@ -1,0 +1,4408 @@
+{
+ "rust-crate": [
+  {
+   "name": "wasmparser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wasm-encoder",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wasmprinter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wit-parser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wit-component",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wit-dylib",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wit-encoder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wasm-smith",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wasm-mutate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wasm-compose",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wasm-metadata",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wasm-wave",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "resvg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "actix-http",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "actix-rt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "actix-web",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "addr2line",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "aes-gcm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ahash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "aho-corasick",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "alsa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ammonia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "anyhow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "arc-swap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "argh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "argparse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "arraydeque",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "arrayvec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "ashpd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "askama",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "async-executor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "async-global-executor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "async-io",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "async-lock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "async-task",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "async-trait",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "async-tungstenite",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "atomic-polyfill",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "atomic-refcell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "axum",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "aya",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "backtrace",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "base64",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "better-panic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bincode",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bindgen",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bit-vec",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bitflags",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bk-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "blake2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "blake3",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bstr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bumpalo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bytecount",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bytemuck",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "byteorder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bytes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "c2-chacha",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cairo-rs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "capnp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "caps",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "capstone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cexpr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cgmath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "chacha20poly1305",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "chrono",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "chrono-tz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "chumsky",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ciborium",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clang-sys",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clap",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "color-eyre",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "colored",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "combine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "comrak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "concurrent-queue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cpal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "criterion",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "crossbeam",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "crossbeam-channel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crossbeam-deque",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crossbeam-epoch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crossbeam-queue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crossbeam-utils",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crossterm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto-bigint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cssparser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "csv",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "curl",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "custom-error",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cxx",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "data-encoding",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dbus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "derivative",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "derive-more",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dialoguer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "digest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "directories",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dirs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "displaydoc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dlv-list",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "docopt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "drm-fourcc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dtoa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ed25519",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "edit-distance",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "educe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ego-tree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "enum-dispatch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "enumflags2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "enumset",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "env-logger",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "errno",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "error-chain",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "euclid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "evdev-rs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "event-listener",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "exacl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "expect-test",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fancy-regex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fastrand",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fd-lock",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fern",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "file-id",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "filetime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "findshlibs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "flexi-logger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flume",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "font-kit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fontdb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "framehop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "freedesktop-icons",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "freetype",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fs-err",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fs2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fsevent-sys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fst",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "futures",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "futures-intrusive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "futures-lite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "futures-util",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fuzzy-matcher",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "geo-types",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "getopts",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "getrandom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "getset",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gif",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gimli",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "git2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "glib",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "globset",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "glutin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "goblin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "goldenfile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gpgme",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gstreamer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gtk4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gumdrop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "h2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "handlebars",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "harfbuzz-rs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hashbrown",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hashlink",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "heapless",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hex",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hickory-resolver",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "histogram",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "html2text",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "html5ever",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "http",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "httparse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "httpdate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "human-panic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "humantime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hyper",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hyper-rustls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hyper-tls",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hyper-util",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iai",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "id-arena",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "if-addrs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "imagesize",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inotify",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "input-linux",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "insta",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "integer-sqrt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "intrusive-collections",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "io-uring",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ipnet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "isahc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "itertools",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "itoa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jiff",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jpegxl-rs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "json5",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jwalk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "k256",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "khronos-egl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kurbo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kvm-ioctls",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "la-arena",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lalrpop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lazy-static",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "levenshtein",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lexical-core",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lexopt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "libbpf-rs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "libc",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "libgit2-sys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "libheif-rs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "libloading",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "libm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "libseccomp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "serde",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "serde_json",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "serde-bytes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "serde-cbor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "serde-yaml",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "serde-with",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tokio",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "tokio-util",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tokio-stream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tokio-postgres",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tokio-rustls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tokio-tungstenite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tokio-uring",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rand",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "rand_chacha",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rand_core",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rand_xoshiro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "reqwest",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "regex",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "regex-automata",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "log",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "log4rs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tracing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "tracing-subscriber",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pretty-env-logger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rayon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "rayon-core",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "parking_lot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "parking-lot-core",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "thiserror",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "snafu",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "miette",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nom",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "pest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pest_derive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "petgraph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "slab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "smallvec",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "roaring",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "slotmap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "typed-arena",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tinyvec",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ordered-float",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lru",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "linked-hash-map",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "num",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "num-bigint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "num-traits",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "num-cpus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "memchr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "memmap2",
+   "aliases": [
+    "memmap"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "signal-hook",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "socket2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "libudev-sys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "libz-sys",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "openssl",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "openssl-probe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "native-tls",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rustls",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ring",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sha1",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sha2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sha3",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rustc-hash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rocksdb",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ryu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "shlex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tempfile",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "scopeguard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "termcolor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "termion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "textwrap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "unicode-width",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "unicode-segmentation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "unicode-normalization",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "smol",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "smol-str",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "smartstring",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "url",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "uuid",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "quick-xml",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "prost",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tower",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tower-http",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tiny-http",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sqlx",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "proc-macro2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "quote",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "paste",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "once_cell",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "thread-local",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lz4-flex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lzma-rs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sysinfo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "procfs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pin-project",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pin-project-lite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tungstenite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "notify",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "subtle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tiny-keccak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mockall",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "proptest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "trybuild",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "value-bag-serde1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "value-bag-sval2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "varbincode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "varint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vcpkg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vec-collections",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vec-map",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vec-strings",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vergen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "version-compare",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "version-ranges",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "version-sync",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "versionize-derive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "versions",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vhost",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vhost-user-backend",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vid-dup-finder-lib",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "virtio-bindings",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "virtio-queue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vm-memory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vm-superio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vmm-sys-util",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "voca-rs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "void",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "volatile",
+   "aliases": [
+    "volatile-0.3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "vsock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vsort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vsprintf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vt100",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vte",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vtparse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wadl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wait-timeout",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "waker-fn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "want",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "warp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "wasm-bindgen",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "wasm-bindgen-backend",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wasm-bindgen-futures",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wasm-bindgen-macro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wasm-bindgen-macro-support",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wasm-bindgen-shared",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wasm-bindgen-test",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wasm-bindgen-test-macro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wasmtime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "wayland-backend",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wayland-client",
+   "aliases": [
+    "wayland-client-0.29"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "wayland-commons",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wayland-csd-frame",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wayland-cursor",
+   "aliases": [
+    "wayland-cursor-0.29"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "wayland-egl",
+   "aliases": [
+    "wayland-egl-0.29"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "wayland-protocols",
+   "aliases": [
+    "wayland-protocols-0.29"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "wayland-protocols-misc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wayland-protocols-plasma",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wayland-protocols-wlr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wayland-scanner",
+   "aliases": [
+    "wayland-scanner-0.29"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "wayland-server",
+   "aliases": [
+    "wayland-server-0.29"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "wayland-sys",
+   "aliases": [
+    "wayland-sys-0.29"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "web-sys",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "web-time",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "webbrowser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "webp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "webpki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "weezl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wezterm-bidi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wezterm-blob-leases",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wezterm-color-types",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wezterm-dynamic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wezterm-dynamic-derive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wezterm-input-types",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "which",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "whoami",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wide",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "widestring",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wild",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wildmatch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "winapi",
+   "aliases": [
+    "winapi-i686-pc-windows-gnu",
+    "winapi-x86-64-pc-windows-gnu"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "winapi-build",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "winapi-util",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wincolor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "winit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "winnow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "winreg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "winutil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wl-clipboard-rs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wmidi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wrapcenum-derive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "write-json",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "write16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "writeable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wu-diff",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wycheproof",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wyz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "x11",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "x11-clipboard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "x11-dl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "x11rb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "x11rb-protocol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "x509-parser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xattr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xcb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xcursor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xdg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xdg-home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xi-unicode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xkb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xkbcommon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xkbcommon-dl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xkbcommon-sys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xkeysym",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xml-rs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xml5ever",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xmlparser",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xmltree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xmlwriter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xor-name",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xshell-macros",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xterm-query",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xxhash-c-sys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xxhash-rust",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xz2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "y4m",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yaml",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "yaml-rust2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "yamux",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "yasna",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yaxpeax-arch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yaxpeax-arm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yaxpeax-x86",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yeslogic-fontconfig-sys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yubico",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "z-base-32",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "z85",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zbar-rust",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zbus",
+   "aliases": [
+    "zbus-1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "zbus-macros",
+   "aliases": [
+    "zbus-macros-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zbus-names",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zerocopy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zerocopy-derive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zerofrom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zerofrom-derive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zeroize",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "zeroize-derive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zerovec-derive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zip",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "zmq",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zmq-sys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zoneinfo-compiled",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zopfli",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zstd",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "zstd-safe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zstd-sys",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zune-core",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zune-inflate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zune-jpeg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zvariant",
+   "aliases": [
+    "zvariant-2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "zvariant-derive",
+   "aliases": [
+    "zvariant-derive-2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zvariant-utils",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zxcvbn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tree-sitter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tree-sitter-c",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tree-sitter-lua",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tree-sitter-markdown",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tree-sitter-query",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tree-sitter-sdml",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tree-sitter-vim",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tree-sitter-vimdoc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "async-channel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "async-std",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clap_complete",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "clap_derive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "clap_lex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "diesel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eyre",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "futures-timer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "glob",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "image",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "indexmap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "indicatif",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nanorand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oorandom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pcg-mwc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rand_distr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rand_pcg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ratatui",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rusqlite",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rustfft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rustfix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rusticata-macros",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rustix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rustls-native-certs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rustls-pemfile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rustls-pki-types",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rustls-platform-verifier",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rustls-webpki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rustversion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ruzstd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "safe-transmute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "safe_arch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "salsa20",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "same-file",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sanitize-filename",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "scale-info",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scan_fmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scheduled-thread-pool",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "schemars",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "scoped-tls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "scoped_threadpool",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scroll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scrypt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "seahash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sec1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "selectors",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "self_cell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "semver",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "send_wrapper",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sequoia-openpgp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "serde-big-array",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serde-json-core",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serde-untagged",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serde-value",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "serde-xml-rs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "serde_bare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serde_core",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serde_derive_internals",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serde_ignored",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serde_path_to_error",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "serde_repr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "serde_spanned",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serde_stacker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serde_urlencoded",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "serde_yaml_ng",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "servo_arc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sha1_smol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sha1collisiondetection",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sharded-slab",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "shell-words",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "shellexpand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "signal-hook-registry",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "signature",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "simba",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "simdutf8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "similar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "similar-asserts",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "siphasher",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sized-chunks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "slog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "smawk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "snapbox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "socketpair",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "speedate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "spin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "spin_on",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "spki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sprintf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sptr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "stable_deref_trait",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "stacker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "static_assertions",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "stats_alloc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strength_reduce",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strict-num",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "string_cache",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "stringprep",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strip-ansi-escapes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strobe-rs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strsim",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "structopt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "strum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "supports-color",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "supports-hyperlinks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "supports-unicode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "syn",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "sync_wrapper",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "synstructure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "syslog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "system-deps",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tabwriter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tagptr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "target-lexicon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "target-triple",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "temp-env",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tendril",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "term",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "term_size",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "terminal_size",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "termtree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "test-case",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "test-log",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "testing_logger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "threadpool",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tiff",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "time",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "timeago",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tinystr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tinytemplate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tokio-macros",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tokio-native-tls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tokio-openssl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tokio-socks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tokio-test",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "toml",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "toml_datetime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "toml_edit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "toml_writer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tower-layer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tower-service",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tower-test",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tracing-appender",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tracing-chrome",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tracing-core",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tracing-error",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tracing-log",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tracing-serde",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tracing-test",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "treebitmap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "triomphe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "try-lock",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trycmd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ttf-parser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tui-react",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "twofish",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "twox-hash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "typeid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "typenum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "typetag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "typewit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "udev",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ufmt-write",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ulid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "uluru",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unarray",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "uncased",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unicase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "unicode-bidi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "unicode-bom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unicode-linebreak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "unicode-properties",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unicode-truncate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unicode-xid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unit-prefix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "universal-hash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unsafe-libyaml",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unscanny",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "untrusted",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unwinding",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "urlencoding",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "userfaultfd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "userfaultfd-sys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "utf16_iter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "utf8-width",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "utf8_iter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "utf8parse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "uzers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "v_frame",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "v_htmlescape",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "validator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "version_check",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "walkdir",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "webpki-roots",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "x25519-dalek",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xml",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yaml-rust",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "yansi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "yansi-term",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "yoke",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zlib-rs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "actix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "actix-files",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "actix-multipart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "aes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "alloca",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "argh-complete",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ariadne",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "arraystring",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "askalono",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "assert2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "atomicwrites",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "aws-lc-rs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "aws-lc-sys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bb8",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bip39",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "block-buffer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "blowfish",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bpaf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cached",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "calamine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cdb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "chacha20",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cipher",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clap-cargo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "console-subscriber",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "curve25519-dalek",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "daft",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dtor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ecdsa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ed25519-dalek",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "egg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "elliptic-curve",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ethnum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "expectorate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fastbloom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fixed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "garde",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generic-array",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "glam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "glow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "governor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hdrhistogram",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hexdump",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hickory-net",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hkdf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hmac",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "icu",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "imago",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "jaq-core",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "jsonschema",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "juniper",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "junit-report",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kanal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ksni",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lasso",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lexical",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "libadwaita",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "linkme",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lol-html",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lru-slab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mail-parser",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "maud",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "md-5",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "metrics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mmap-io",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mockito",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "moka",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mp4parse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "murmur3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "neli",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nonzero-ext",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "numpy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nutype",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "object-store",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oxipng",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "p256",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pbkdf2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "portable-pty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "prefix-trie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "puffin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "quanta",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ratatui-widgets",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "replace-with",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rfd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rouille",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rrule",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rsa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rstar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "russh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rust-i18n",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "secp256k1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "serde-ini",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serde-inline-default",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serde-json-path",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serde-pickle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serde-wasm-bindgen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "simd-json",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sqlparser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ssh-key",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "string-interner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "taffy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "textdistance",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "thread-priority",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tinyjson",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tls-codec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "to-shmem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tokio-retry",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tokio-serial",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tower-lsp-server",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tracing-flame",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tui-textarea",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "unicode-display-width",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "utoipa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "uuid-simd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "valgrind-requests",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "virtio-vsock",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vm-fdt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vodozemac",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wasmi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wiggle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "x509-cert",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xshell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yaml-serde",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yazi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zerotrie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tree-sitter-bash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tree-sitter-cpp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tree-sitter-go",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tree-sitter-java",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tree-sitter-json",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tree-sitter-yaml",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cfg-if",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dashmap",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "http-body",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tonic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oauth2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "openssl-sys",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "value-bag",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "unicode-ident",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "serde_derive",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "nalgebra",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "redis",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cbindgen",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "proc-macro-error",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "grass",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lock_api",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lifeguard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lockfree-object-pool",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "polling",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mimalloc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "owo-colors",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "phf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pollster",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "prometheus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "r2d2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ringbuf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "simplelog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "simd-adler32",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ssh2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "thin-vec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "valuable",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lz4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "maplit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "markup5ever",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "matchit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "matrixmultiply",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "maxminddb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "minijinja",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lofty",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "loom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lsp-types",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mac_address",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vte-generate-state-changes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inflector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wit-smith",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mdbook",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oxigraph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rsass",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_context": {
+  "rust-crate": [
+   "Rust"
+  ]
+ }
+}

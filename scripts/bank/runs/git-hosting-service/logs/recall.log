@@ -1,0 +1,53 @@
+--- haiku call, 84s, exit 0, prompt 3446 chars, stdout 7955 chars
+com", "Project Locker"], "sub_kind": "hosted forges", "depth": "deep"},
+{"name": "Tuleap", "aliases": ["tuleap", "Enalean Tuleap"], "sub_kind": "self-hosted forge software", "depth": "deep"},
+{"name": "FusionForge", "aliases": ["fusionforge", "Fusion Forge"], "sub_kind": "self-hosted forge software", "depth": "deep"},
+{"name": "Perforce Git Fusion", "aliases": ["Git Fusion", "P4 Git Fusion"], "sub_kind": "git-only servers", "depth": "deep"},
+{"name": "Alioth", "aliases": ["alioth.debian.org", "Debian Alioth"], "sub_kind": "historical", "depth": "deep"},
+{"name": "Coding.net", "aliases": ["Coding", "CODING", "coding.net"], "sub_kind": "hosted forges", "depth": "deep"},
+{"name": "Codebase HQ", "aliases": ["Codebase", "codebasehq", "codebasehq.com"], "sub_kind": "hosts serving git among other VCSs", "depth": "deep"},
+{"name": "GitHub AE", "aliases": ["GitHub AE managed", "GitHub Advanced Enterprise"], "sub_kind": "cloud and enterprise", "depth": "deep"},
+{"name": "CollabNet TeamForge", "aliases": ["TeamForge", "CollabNet", "Digital.ai TeamForge"], "sub_kind": "cloud and enterprise", "depth": "deep"},
+{"name": "Crucible", "aliases": ["Atlassian Crucible", "FishEye Crucible"], "sub_kind": "code-review hosts", "depth": "deep"},
+{"name": "Upsource", "aliases": ["JetBrains Upsource", "upsource"], "sub_kind": "code-review hosts", "depth": "deep"},
+{"name": "Critic", "aliases": ["critic-review", "Opera Critic", "critic code review"], "sub_kind": "code-review hosts", "depth": "deep"}
+]
+
+
+--- haiku call, 20s, exit 0, prompt 3881 chars, stdout 4418 chars
+e", "why": "Hosted service for git and Subversion repository hosting with deployment tools."},{"guess": "Kallithea", "member": true, "name": "Kallithea", "tier": "heisenbug", "why": "Self-hosted repository management system serving git alongside Mercurial, listed in the scope."},{"guess": "GitBucket", "member": true, "name": "GitBucket", "tier": "heisenbug", "why": "Self-hosted Scala git platform that mimics GitHub's interface."},{"guess": "Azure DevOps Server", "member": true, "name": "Azure DevOps Server", "tier": "race", "why": "Microsoft's on-premises Azure DevOps product, which hosts git repositories."},{"guess": "Unfuddle", "member": true, "name": "Unfuddle", "tier": "heisenbug", "why": "Hosted project service that served git and Subversion repositories alongside its tracker."},{"guess": "Kiln", "member": true, "name": "Kiln", "tier": "heisenbug", "why": "Fog Creek's hosted service for Mercurial and git repositories with code review."},{"guess": "repo.or.cz", "member": true, "name": "repo.or.cz", "tier": "heisenbug", "why": "Community hosting site for git repositories, a named git host."},{"guess": "Gitosis", "member": true, "name": "Gitosis", "tier": "heisenbug", "why": "Early git-only server that manages repository access over SSH, listed in the scope's git-only servers."},{"guess": "git-daemon", "member": true, "name": "git-daemon", "tier": "race", "why": "Git's bundled server for serving repositories over the git protocol, listed in the scope's git-only servers."}]
+
+
+--- haiku call, 20s, exit 0, prompt 3834 chars, stdout 3815 chars
+roduct that serves Git clients from a Helix server, documented by Perforce."}, {"guess": "Alioth", "member": true, "name": "Alioth", "tier": "heisenbug", "why": "Debian's former Git and Subversion hosting service (alioth.debian.org), now retired."}, {"guess": "Coding.net", "member": true, "name": "Coding.net", "tier": "race", "why": "Tencent's Chinese Git hosting platform, documented on its site."}, {"guess": "Girocco", "member": true, "name": "Girocco", "tier": "heisenbug", "why": "Git hosting software behind repo.or.cz, documented in its project's own docs."}, {"guess": "Codebase HQ", "member": true, "name": "Codebase", "tier": "heisenbug", "why": "Hosted Git and Subversion repository service at codebasehq.com, documented on its site."}, {"guess": "GitHub AE", "member": true, "name": "GitHub AE", "tier": "heisenbug", "why": "GitHub's managed Enterprise offering that hosts Git repositories, documented by GitHub."}, {"guess": "Crucible", "member": false, "name": "Crucible", "tier": "", "why": "Atlassian's code review tool that reviews repositories hosted elsewhere, so it does not store or serve them."}, {"guess": "Upsource", "member": false, "name": "Upsource", "tier": "", "why": "JetBrains' code review and browsing tool over repositories it connects to, not a host I can confirm."}, {"guess": "Critic", "member": false, "name": "Critic", "tier": "", "why": "Code review system that works over Git repositories, and the bare word is too ambiguous to tell whether it is a host."}]
+
+
+!!! attempt 1 rejected: ValueError: object for 'Codebase HQ' missing or out of order
+--- haiku call, 18s, exit 0, prompt 3985 chars, stdout 3922 chars
+er": "heisenbug", "why": "Debian's historical FusionForge instance that hosted Git and other version control repositories for Debian projects."},{"guess": "Coding.net", "member": true, "name": "Coding.net", "tier": "race", "why": "Tencent's hosted service offering Git repository hosting, known mainly in China."},{"guess": "Codebase HQ", "member": true, "name": "Codebase", "tier": "heisenbug", "why": "Codebase, the hosted Git and Subversion repository service run by Codebase HQ at codebasehq.com."},{"guess": "GitHub AE", "member": true, "name": "GitHub AE", "tier": "race", "why": "GitHub's managed Enterprise deployment product that hosts Git repositories for customers."},{"guess": "Crucible", "member": false, "name": "Crucible", "tier": "", "why": "Atlassian's code-review tool that reviews changes in repositories hosted elsewhere, so it does not store or serve repositories itself."},{"guess": "CollabNet TeamForge", "member": true, "name": "CollabNet TeamForge", "tier": "heisenbug", "why": "Enterprise application lifecycle platform with built-in Git repository hosting."},{"guess": "Upsource", "member": true, "name": "Upsource", "tier": "race", "why": "JetBrains' code-review and repository-hosting server that served Git and Mercurial repositories."},{"guess": "Critic", "member": false, "name": "Critic", "tier": "", "why": "Opera's code-review system that runs on top of an existing Git repository rather than hosting repositories itself, and the name is too generic to be sure."}]
+
+
+!!! attempt 2 rejected: ValueError: object for 'CollabNet TeamForge' missing or out of order
+--- haiku call, 18s, exit 0, prompt 3881 chars, stdout 4001 chars
+ a web UI, also serving other VCSs."},
+{"guess": "Beanstalk", "member": true, "name": "Beanstalk", "tier": "race", "why": "Hosted service for git and Subversion repository hosting, now defunct."},
+{"guess": "Kallithea", "member": true, "name": "Kallithea", "tier": "heisenbug", "why": "Self-hosted repository management that serves git and Mercurial."},
+{"guess": "GitBucket", "member": true, "name": "GitBucket", "tier": "heisenbug", "why": "Self-hosted git platform written in Scala with a GitHub-like UI."},
+{"guess": "Azure DevOps Server", "member": true, "name": "Azure DevOps Server", "tier": "race", "why": "On-premises Azure DevOps (formerly Team Foundation Server), which hosts git repositories."},
+{"guess": "Unfuddle", "member": true, "name": "Unfuddle", "tier": "heisenbug", "why": "Hosted project tool that provided git and Subversion repository hosting."},
+{"guess": "Kiln", "member": true, "name": "Kiln", "tier": "heisenbug", "why": "Fog Creek's hosted service serving Mercurial and git repositories."},
+{"guess": "repo.or.cz", "member": true, "name": "repo.or.cz", "tier": "heisenbug", "why": "Public community hosting site for git repositories."},
+{"guess": "Gitosis", "member": true, "name": "Gitosis", "tier": "heisenbug", "why": "Git-only server that manages SSH access to repositories, with no web UI."},
+{"guess": "git-daemon", "member": true, "name": "git-daemon", "tier": "race", "why": "The git protocol server bundled with git, which serves repositories with no web UI."}]
+
+
+--- haiku call, 23s, exit 0, prompt 3834 chars, stdout 3408 chars
+lugins that serve Git repositories."},{"guess": "Perforce Git Fusion", "member": true, "name": "Perforce Git Fusion", "tier": "heisenbug", "why": "Perforce gateway that serves Perforce depots to Git clients over the network."},{"guess": "Alioth", "member": true, "name": "Alioth", "tier": "race", "why": "Debian's historical GForge-based forge that hosted Git repositories."},{"guess": "Coding.net", "member": true, "name": "Coding.net", "tier": "race", "why": "Chinese hosted Git service (Tencent's CODING)."},{"guess": "Codebase HQ", "member": true, "name": "Codebase", "tier": "heisenbug", "why": "Hosted service for Git and Subversion repositories."},{"guess": "GitHub AE", "member": true, "name": "GitHub AE", "tier": "heisenbug", "why": "GitHub's managed enterprise offering that hosts Git repositories."},{"guess": "CollabNet TeamForge", "member": true, "name": "CollabNet TeamForge", "tier": "heisenbug", "why": "ALM platform that hosts Subversion and Git repositories."},{"guess": "Crucible", "member": false, "name": "Crucible", "tier": "", "why": "Atlassian's review tool reads repositories hosted elsewhere and does not store or serve them."},{"guess": "Upsource", "member": false, "name": "Upsource", "tier": "", "why": "JetBrains' review and browsing tool reads repositories hosted elsewhere rather than serving them."},{"guess": "Critic", "member": false, "name": "Critic", "tier": "", "why": "Code review system that works on repositories hosted elsewhere and does not serve them."}]
+
+
+--- haiku call, 10s, exit 0, prompt 3576 chars, stdout 705 chars
+[20:48:14] ```json
+[{"guess": "Crucible", "member": false, "name": "Crucible", "tier": "", "why": "Atlassian's Crucible is a code-review tool that reviews code from repositories hosted elsewhere; it does not store or serve git repositories itself."}, {"guess": "Upsource", "member": true, "name": "Upsource", "tier": "heisenbug", "why": "JetBrains' self-hosted Upsource could host and serve Git and Mercurial repositories on its own server, alongside its code-review features."}, {"guess": "Critic", "member": false, "name": "Critic", "tier": "", "why": "Critic is a git code-review system that reads repositories from elsewhere, and the bare name is too ambiguous to count as a specific git host."}]
+```
+
+

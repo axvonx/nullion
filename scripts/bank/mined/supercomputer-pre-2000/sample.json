@@ -1,0 +1,104 @@
+[
+ {
+  "name": "ETA-10",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Parallel Element Processing Ensemble",
+  "aliases": [
+   "PEPE"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Fujitsu VPP500",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "FPS T Series",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IBM System/360 Model 91",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PS-2000",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Intel iPSC",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "NEC SX",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "QCDPAX",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cedar",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "KSR1",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MasPar MP-2",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cosmic Cube",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cray-1",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Elbrus-3",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cray SV1",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "NEC Cenju-3",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cray J90",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cray-2",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Loki",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

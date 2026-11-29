@@ -1,0 +1,200 @@
+{
+ "memory-consistency-model": [
+  {
+   "name": "Sequential consistency",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Sequential consistency (Wikipedia title)",
+   "why": "Lamport's classic model"
+  },
+  {
+   "name": "Release consistency",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Release consistency (Wikipedia title)",
+   "why": "Gharachorloo 1990 weak model"
+  },
+  {
+   "name": "Java memory model",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Java memory model (Wikipedia title)",
+   "why": "JSR-133 language standard"
+  },
+  {
+   "name": "x86-TSO",
+   "aliases": [
+    "Total store order"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Named CPU model, TSO variant"
+  },
+  {
+   "name": "C++11 memory model",
+   "aliases": [
+    "C11 memory model"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "Language standard model"
+  },
+  {
+   "name": "ARMv8",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Arm ISA memory model"
+  },
+  {
+   "name": "RISC-V RVWMO",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "RISC-V ISA memory model"
+  },
+  {
+   "name": "Linux kernel memory model",
+   "aliases": [
+    "LKMM"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Kernel model, named in docs"
+  },
+  {
+   "name": "Go memory model",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Language memory model"
+  },
+  {
+   "name": "PTX memory model",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "NVIDIA GPU memory model"
+  },
+  {
+   "name": "OpenCL memory model",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "GPU API memory model"
+  },
+  {
+   "name": "Vulkan memory model",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vulkan memory model (src/llvm)",
+   "why": "GPU API model, named in source"
+  },
+  {
+   "name": "LLVM memory model",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "llvm memory model (src/llvm)",
+   "why": "Compiler's own named model"
+  },
+  {
+   "name": "AMDGPU memory model",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "amdgpu memory model (src/llvm)",
+   "why": "GPU backend's named model"
+  },
+  {
+   "name": "SPARC-V9 memory model",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sparc-v9 memory model (kernel)",
+   "why": "SPARC spec's named model"
+  },
+  {
+   "name": "Processor consistency",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Processor consistency (Wikipedia title)",
+   "why": "Classical literature model"
+  },
+  {
+   "name": "PRAM",
+   "aliases": [
+    "PRAM consistency",
+    "Pipelined RAM consistency"
+   ],
+   "judge": "leak",
+   "evidence": "PRAM consistency (Wikipedia title)",
+   "why": "Classical literature model"
+  },
+  {
+   "name": "Causal consistency",
+   "aliases": [
+    "causal memory"
+   ],
+   "judge": "leak",
+   "evidence": "Causal consistency (Wikipedia title)",
+   "why": "Classical literature model"
+  },
+  {
+   "name": "DRF-0",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Data-race-free model from literature"
+  },
+  {
+   "name": "Weak ordering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Dubois classical model"
+  },
+  {
+   "name": "Slow memory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Hutto and Ahamad literature model"
+  },
+  {
+   "name": "RCpc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Release consistency variant, deep internals"
+  },
+  {
+   "name": "Entry consistency",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Midway DSM model"
+  },
+  {
+   "name": "Scope consistency",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "TreadMarks DSM model"
+  },
+  {
+   "name": "Lazy release consistency",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "DSM model from literature"
+  }
+ ],
+ "womm_candidates": [
+  "Processor consistency",
+  "Slow memory",
+  "PRAM"
+ ],
+ "bitflip_candidates": [
+  "Entry consistency",
+  "Scope consistency",
+  "Lazy release consistency"
+ ]
+}

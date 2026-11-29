@@ -1,0 +1,31 @@
+{
+ "distributed-hash-table": [
+  {
+   "name": "Kademlia",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Koorde",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Consistent hashing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Rendezvous hashing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Content-addressable network",
+   "aliases": [
+    "CAN"
+   ],
+   "judge": "off-by-one"
+  }
+ ]
+}

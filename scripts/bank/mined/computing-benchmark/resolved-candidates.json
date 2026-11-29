@@ -1,0 +1,412 @@
+{
+ "computing-benchmark": [
+  {
+   "name": "3DMark",
+   "aliases": [],
+   "judge": "race",
+   "why": "gaming GPU benchmark suite named in scope"
+  },
+  {
+   "name": "Server Efficiency Rating Tool",
+   "aliases": [],
+   "judge": "race",
+   "why": "SPEC power-and-performance benchmark program"
+  },
+  {
+   "name": "Windows System Assessment Tool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named built-in Windows scoring benchmark"
+  },
+  {
+   "name": "WorldBench",
+   "aliases": [],
+   "judge": "race",
+   "why": "PC WorldBench suite from Ziff Davis"
+  },
+  {
+   "name": "HINT",
+   "aliases": [
+    "Hierarchical INTegration"
+   ],
+   "judge": "heisenbug",
+   "why": "Gustafson's named precision-scaling benchmark"
+  },
+  {
+   "name": "Rugg/Feldman benchmarks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named early Pascal and Fortran benchmark set"
+  },
+  {
+   "name": "PerfKitBenchmarker",
+   "aliases": [],
+   "judge": "race",
+   "why": "named cloud benchmarking framework that runs benchmarks"
+  },
+  {
+   "name": "Webbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named old web server benchmark program"
+  },
+  {
+   "name": "FFSB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named flexible filesystem benchmark"
+  },
+  {
+   "name": "blogbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named filesystem stress benchmark"
+  },
+  {
+   "name": "llcbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named low-level cache and memory suite"
+  },
+  {
+   "name": "RAMspeed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named memory bandwidth benchmark"
+  },
+  {
+   "name": "pmbw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named parallel memory bandwidth benchmark"
+  },
+  {
+   "name": "IMB",
+   "aliases": [],
+   "judge": "race",
+   "why": "Intel MPI Benchmarks suite"
+  },
+  {
+   "name": "Himeno benchmark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named stencil benchmark from Himeno"
+  },
+  {
+   "name": "C-Ray",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named ray-tracing benchmark program"
+  },
+  {
+   "name": "GPMark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named GPU benchmark program"
+  },
+  {
+   "name": "lzbench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named compression benchmark program"
+  },
+  {
+   "name": "CodeXGLUE",
+   "aliases": [],
+   "judge": "race",
+   "why": "named code understanding benchmark collection"
+  },
+  {
+   "name": "tinyBenchmarks",
+   "aliases": [],
+   "judge": "race",
+   "why": "named compressed LLM evaluation benchmark"
+  },
+  {
+   "name": "SCROLLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named long-document reasoning benchmark"
+  },
+  {
+   "name": "CMMLU",
+   "aliases": [],
+   "judge": "race",
+   "why": "named Chinese MMLU-style model benchmark"
+  },
+  {
+   "name": "EQ-Bench",
+   "aliases": [],
+   "judge": "race",
+   "why": "named emotional intelligence benchmark for models"
+  },
+  {
+   "name": "JSONSchemaBench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named structured-output benchmark"
+  },
+  {
+   "name": "Putnam-AXIOM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named competition math benchmark for models"
+  },
+  {
+   "name": "LingOly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named linguistic-olympiad benchmark"
+  },
+  {
+   "name": "BABILong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named long-context reasoning benchmark"
+  },
+  {
+   "name": "Metabench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named sparse benchmark over other benchmarks"
+  },
+  {
+   "name": "MLPerf",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "scope example, ML benchmark suite"
+  },
+  {
+   "name": "SciMark",
+   "aliases": [],
+   "judge": "race",
+   "why": "named numerical kernel benchmark suite"
+  },
+  {
+   "name": "Bonnie",
+   "aliases": [],
+   "judge": "leak",
+   "why": "original named disk benchmark"
+  },
+  {
+   "name": "HammerDB",
+   "aliases": [],
+   "judge": "leak",
+   "why": "scope example, database benchmark"
+  },
+  {
+   "name": "tinymembench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named memory benchmark program"
+  },
+  {
+   "name": "MemTest86",
+   "aliases": [],
+   "judge": "race",
+   "why": "scope stress sub-kind, named memory test used as benchmark"
+  },
+  {
+   "name": "Unigine Valley",
+   "aliases": [],
+   "judge": "race",
+   "why": "named Unigine GPU benchmark"
+  },
+  {
+   "name": "Unigine Tropics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named Unigine GPU benchmark"
+  },
+  {
+   "name": "Unigine Sanctuary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named Unigine GPU benchmark"
+  },
+  {
+   "name": "SPECviewperf",
+   "aliases": [],
+   "judge": "race",
+   "why": "scope example, workstation graphics benchmark"
+  },
+  {
+   "name": "Cinebench",
+   "aliases": [],
+   "judge": "npe",
+   "why": "scope example, rendering benchmark"
+  },
+  {
+   "name": "glmark2",
+   "aliases": [],
+   "judge": "race",
+   "why": "named OpenGL benchmark"
+  },
+  {
+   "name": "vkpeak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named Vulkan peak benchmark program"
+  },
+  {
+   "name": "Octane",
+   "aliases": [],
+   "judge": "race",
+   "why": "scope embedded and mobile suite, JavaScript benchmark"
+  },
+  {
+   "name": "JetStream",
+   "aliases": [],
+   "judge": "race",
+   "why": "scope embedded and mobile suite, JavaScript benchmark"
+  },
+  {
+   "name": "TPC-H",
+   "aliases": [],
+   "judge": "leak",
+   "why": "scope sub-kind, decision support benchmark"
+  },
+  {
+   "name": "TPC-DS",
+   "aliases": [],
+   "judge": "race",
+   "why": "scope sub-kind, decision support benchmark"
+  },
+  {
+   "name": "TPC-E",
+   "aliases": [],
+   "judge": "race",
+   "why": "scope sub-kind, OLTP benchmark"
+  },
+  {
+   "name": "pgbench",
+   "aliases": [],
+   "judge": "npe",
+   "why": "scope example, PostgreSQL benchmark program"
+  },
+  {
+   "name": "YCSB",
+   "aliases": [],
+   "judge": "race",
+   "why": "scope example, key-value benchmark"
+  },
+  {
+   "name": "ttcp",
+   "aliases": [],
+   "judge": "leak",
+   "why": "classic named network benchmark"
+  },
+  {
+   "name": "nuttcp",
+   "aliases": [],
+   "judge": "race",
+   "why": "named network throughput benchmark"
+  },
+  {
+   "name": "siege",
+   "aliases": [],
+   "judge": "race",
+   "why": "named HTTP load benchmark program"
+  },
+  {
+   "name": "httperf",
+   "aliases": [],
+   "judge": "race",
+   "why": "named HTTP performance benchmark"
+  },
+  {
+   "name": "vegeta",
+   "aliases": [],
+   "judge": "race",
+   "why": "named HTTP load benchmark program"
+  },
+  {
+   "name": "SPECweb",
+   "aliases": [],
+   "judge": "race",
+   "why": "scope example, web server benchmark"
+  },
+  {
+   "name": "SPECjbb",
+   "aliases": [],
+   "judge": "race",
+   "why": "scope example, Java server benchmark"
+  },
+  {
+   "name": "SPECint",
+   "aliases": [],
+   "judge": "race",
+   "why": "named SPEC integer CPU benchmark suite"
+  },
+  {
+   "name": "SPECfp",
+   "aliases": [],
+   "judge": "race",
+   "why": "named SPEC floating-point CPU benchmark suite"
+  },
+  {
+   "name": "MBPP",
+   "aliases": [],
+   "judge": "race",
+   "why": "named Python code benchmark"
+  },
+  {
+   "name": "HellaSwag",
+   "aliases": [],
+   "judge": "race",
+   "why": "named commonsense model benchmark"
+  },
+  {
+   "name": "MMLU-Pro",
+   "aliases": [],
+   "judge": "race",
+   "why": "named harder MMLU model benchmark"
+  },
+  {
+   "name": "MMLU-Redux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named relabelled MMLU model benchmark"
+  },
+  {
+   "name": "Belebele",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named multilingual reading model benchmark"
+  },
+  {
+   "name": "QASMBench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scope example, quantum benchmark suite"
+  },
+  {
+   "name": "DAWNBench",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scope example, ML benchmark"
+  },
+  {
+   "name": "LFR benchmark",
+   "aliases": [
+    "Lancichinetti-Fortunato-Radicchi benchmark",
+    "Lancichinetti–Fortunato–Radicchi benchmark"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "named graph community-detection benchmark, borderline as a computing suite"
+  },
+  {
+   "name": "redis-benchmark",
+   "aliases": [],
+   "judge": "race",
+   "why": "named Redis benchmark program"
+  },
+  {
+   "name": "perftest",
+   "aliases": [],
+   "judge": "race",
+   "why": "named InfiniBand benchmark suite"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: optimization, heuristic.
+
+## combinatorial-optimization-heuristic
+
+38 candidates; 16 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| simulated annealing | 0 | 888 | 697 | 0.80 | npe | counts | off-by-one | — |
+| local search | 0 | 883 | 1116 | 0.80 | npe | counts | off-by-one | — |
+| NSGA-II ⚠ counts said npe | 0 | 322 | 329 | 0.69 | race | judge (override) | race | — |
+| greedy algorithm | 0 | 136 | 1229 | 0.69 | npe | counts | off-by-one | — |
+| random search | 0 | 174 | 465 | 0.68 | npe | counts | off-by-one | — |
+| tabu search | 0 | 384 | 151 | 0.66 | npe | counts | npe | — |
+| hyper-heuristic ⚠ counts said npe | 0 | 971 | 61 | 0.65 | race | judge (override) | race | — |
+| hill climbing | 0 | 85 | 156 | 0.57 | npe | counts | off-by-one | — |
+| MOEA/D ⚠ counts said leak | 0 | 127 | 78 | 0.55 | heisenbug | judge (override) | heisenbug | — |
+| variable neighborhood search | 0 | 125 | 56 | 0.53 | womm | pin | leak | — |
+| NSGA-III ⚠ counts said leak | 0 | 66 | 59 | 0.50 | heisenbug | judge (override) | heisenbug | — |
+| cross-entropy method ⚠ counts said leak | 0 | 40 | 88 | 0.49 | heisenbug | judge (override) | heisenbug | — |
+| extremal optimization | 0 | 137 | 23 | 0.48 | leak | counts | race | — |
+| consensus based optimization ⚠ counts said leak | 0 | 47 | 45 | 0.46 | heisenbug | judge (override) | heisenbug | — |
+| 2-opt ⚠ counts said leak | 0 | 32 | 51 | 0.45 | off-by-one | judge (override) | off-by-one | — |
+| nearest neighbour algorithm ⚠ counts said leak | 0 | 19 | 42 | 0.41 | off-by-one | judge (override) | off-by-one | — |
+| Lin-Kernighan heuristic | 0 | 19 | 27 | 0.38 | womm | pin | npe | — |
+| SPEA2 ⚠ counts said leak | 0 | 14 | 22 | 0.35 | heisenbug | judge (override) | heisenbug | — |
+| guided local search ⚠ counts said leak | 0 | 10 | 20 | 0.33 | heisenbug | judge (override) | heisenbug | — |
+| PAES ⚠ counts said leak | 0 | 9 | 22 | 0.33 | heisenbug | judge (override) | heisenbug | — |
+| brain storm optimization algorithm ⚠ counts said leak | 0 | 117 | 1 | 0.32 | heisenbug | judge (override) | heisenbug | — |
+| 3-opt | 0 | 7 | 13 | 0.28 | race | counts | leak | — |
+| Kernighan–Lin algorithm | 0 | 8 | 9 | 0.27 | heisenbug | judge | heisenbug | — |
+| greedy randomized adaptive search procedure ⚠ counts said race | 0 | 4 | 15 | 0.26 | npe | judge (override) | npe | — |
+| multi-swarm optimization | 0 | 34 | 1 | 0.25 | race | counts | heisenbug | — |
+| IBEA | 0 | 4 | 7 | 0.22 | heisenbug | judge | heisenbug | — |
+| late acceptance hill climbing | 0 | 6 | 2 | 0.18 | womm | pin | race | — |
+| rider optimization algorithm | 0 | 19 | 0 | 0.18 | bitflip | pin | heisenbug | — |
+| SMPSO | 0 | 4 | 1 | 0.14 | heisenbug | judge | heisenbug | — |
+| social cognitive optimization | 0 | 7 | 0 | 0.12 | heisenbug | judge | heisenbug | — |
+| minimum population search | 0 | 4 | 0 | 0.09 | heisenbug | judge | heisenbug | — |
+| MOCell | 0 | 1 | 1 | 0.08 | heisenbug | judge | heisenbug | — |
+| Luus-Jaakola | 0 | 3 | 0 | 0.08 | heisenbug | judge | heisenbug | — |
+| OMOPSO | 0 | 0 | 2 | 0.07 | heisenbug | judge | heisenbug | — |
+| largest differencing method | 0 | 0 | 1 | 0.04 | race | judge | race | — |
+| multi-fragment algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| modified due-date scheduling heuristic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| PESA-II ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): 2-opt (counts said leak, now off-by-one), greedy randomized adaptive search procedure (counts said race, now npe), nearest neighbour algorithm (counts said leak, now off-by-one), guided local search (counts said leak, now heisenbug), cross-entropy method (counts said leak, now heisenbug), brain storm optimization algorithm (counts said leak, now heisenbug), hyper-heuristic (counts said npe, now race), consensus based optimization (counts said leak, now heisenbug), NSGA-II (counts said npe, now race), NSGA-III (counts said leak, now heisenbug), SPEA2 (counts said leak, now heisenbug), MOEA/D (counts said leak, now heisenbug), PAES (counts said leak, now heisenbug)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## combinatorial-optimization-heuristic
+_Name a combinatorial optimization heuristic_
+
+Works on my machine:
+- [ ] Lin–Kernighan heuristic
+- [ ] tabu search
+- [ ] variable neighborhood search
+- [ ] extremal optimization
+- [ ] late acceptance hill climbing
+- [ ] brain storm optimization algorithm
+- [ ] other: 
+
+Bit Flip:
+- [ ] Luus–Jaakola
+- [ ] minimum population search
+- [ ] rider optimization algorithm
+- [ ] largest differencing method
+- [ ] Luus-Jaakola
+- [ ] social cognitive optimization
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 52 |
+| harvest | done | 0 |
+| filter | done | 81 |
+| compare | done | 0 |
+| escalate | done | 50 |
+| merge | done | 18 |
+| obvious | done | 24 |
+| recall | failed | 78 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: consensus based optimization (Real named method (Pinnau et al.), but its sources are continuous global optimisation; no combinatorial use established, so it fails the scope's combinatorial requirement.).
+
+## Pipeline report
+
+Generated 2026-11-29 02:43 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/combinatorial-optimization-heuristic.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (rider optimization algorithm; Lin-Kernighan heuristic, variable neighborhood search, late acceptance hill climbing): the owner vets them
+- scripts/bank/obvious-draft/combinatorial-optimization-heuristic.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 38, pass B kept 27 of 915 harvested lines |
+| obvious coverage | PASS | 12/12 obvious answers accepted |
+| head recall | PASS | 59/59 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/combinatorial-optimization-heuristic-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 30/82 answers have a verified link (37%); prompt link yes |
+| precision | PASS | 19/20 sampled answers are members (95%), 18/20 with acceptable tier |
+| answer count | PASS | 82 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 4 | 4 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 12 | 12 |
+| Memory leak | 3 | 3 |
+| Race condition | 18 | 18 |
+| Heisenbug | 41 | 41 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 0.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## combinatorial-optimization-heuristic
+_Name a combinatorial optimization heuristic_
+
+Works on my machine:
+- [ ] Lin–Kernighan heuristic
+- [ ] tabu search
+- [ ] variable neighborhood search
+- [ ] extremal optimization
+- [ ] late acceptance hill climbing
+- [ ] brain storm optimization algorithm
+- [ ] other: 
+
+Bit Flip:
+- [ ] Luus–Jaakola
+- [ ] minimum population search
+- [ ] rider optimization algorithm
+- [ ] largest differencing method
+- [ ] Luus-Jaakola
+- [ ] social cognitive optimization
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 52 |
+| harvest | done | 0 |
+| filter | done | 81 |
+| compare | done | 0 |
+| escalate | done | 50 |
+| merge | done | 18 |
+| obvious | done | 24 |
+| recall | done | 8 |
+| dupes | done | 0 |
+| links | done | 29 |
+| precision | done | 31 |
+| report | running |  |

@@ -1,0 +1,11 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py routing-protocol sample  [0s, exit 0]
+routing-protocol: sampled 20 of 72 unconfirmed answers -> scripts/bank/mined/routing-protocol/sample.json
+
+--- haiku call, 22s, exit 0, prompt 6946 chars, stdout 3653 chars
+exists, so false."}, "Scalable Source Routing": {"member": true, "tier_ok": true, "why": "A named ad hoc routing protocol (SSR, a virtual-ring scheme). It is a routing protocol, not a DHT lookup scheme, so the Out rule does not exclude it. Heisenbug is plausible for specialists."}, "CGSR": {"member": true, "tier_ok": true, "why": "Clusterhead Gateway Switch Routing, a named MANET protocol. Heisenbug is plausible for deep specialists."}, "CBRP": {"member": true, "tier_ok": true, "why": "Cluster Based Routing Protocol, a named MANET protocol. Heisenbug is plausible for specialists."}, "NLSP": {"member": true, "tier_ok": true, "why": "NetWare Link Services Protocol, the link-state protocol named in the scope. Race condition matches the scope example."}, "IGRP": {"member": true, "tier_ok": true, "why": "Cisco's Interior Gateway Routing Protocol, named in the scope. Null pointer exception matches the scope example."}, "TBRPF": {"member": true, "tier_ok": true, "why": "Topology Broadcast based on Reverse-Path Forwarding, a named MANET protocol (RFC 3684). Heisenbug is plausible."}, "Augmented tree-based routing": {"member": false, "tier_ok": true, "why": "A descriptive phrase for a family of tree-based schemes, which the Out list excludes as an algorithm or family. Not a proper protocol name I can confirm in a source."}, "GEAR": {"member": true, "tier_ok": true, "why": "Geographic and Energy Aware Routing, a named sensor-network protocol. Heisenbug is plausible for specialists."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py routing-protocol score  [0s, exit 1]
+routing-protocol: precision 85% (17/20), tier ok 16/20
+routing-protocol: below 90%; fix the source plan or the filter before approving
+

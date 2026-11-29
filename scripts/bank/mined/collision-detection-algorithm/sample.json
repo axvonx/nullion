@@ -1,0 +1,123 @@
+[
+ {
+  "name": "V-Clip",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Linear BVH",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Möller triangle–triangle intersection test",
+  "aliases": [
+   "Moller triangle-triangle test",
+   "Möller triangle-triangle intersection test"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Shamos–Hoey",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Chazelle–Dobkin",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kinetic AABB tree",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Binary space partitioning",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "OBB tree",
+  "aliases": [
+   "oriented bounding box tree",
+   "oriented bounding box hierarchy"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MX-CIF quadtree",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "XenoCollide",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Bounding interval hierarchy",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "quadtree",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SWIFT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lin–Canny",
+  "aliases": [
+   "Lin-Canny closest features",
+   "Lin-Canny"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "interval tree",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GJK",
+  "aliases": [
+   "Gilbert-Johnson-Keerthi"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Chung–Wang",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AABB tree",
+  "aliases": [
+   "dynamic AABB tree",
+   "BB tree",
+   "bounding volume hierarchy",
+   "BVH",
+   "bounding box tree",
+   "bvh tree",
+   "bounding volume tree"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "separating axis theorem",
+  "aliases": [
+   "SAT"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Linear octree",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

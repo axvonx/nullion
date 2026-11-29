@@ -1,0 +1,104 @@
+[
+ {
+  "name": "PAStis",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "P2IM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AFLFast",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Grammarinator",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FAFuzz",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "zzuf",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "smtp-fuzz",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Tlspuffin",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MOpt",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LearnPerfFuzz",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Atheris",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "EcoFuzz",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Manul",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WingFuzz",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FirmAFL",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gramatron",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "honggfuzz",
+  "aliases": [
+   "hongfuzz"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "SPIKE",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Kitty",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "kAFL",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

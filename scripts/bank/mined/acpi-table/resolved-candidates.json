@@ -1,0 +1,164 @@
+{
+ "acpi-table": [
+  {
+   "name": "FADT",
+   "aliases": [
+    "FACP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "fixed ACPI hardware table"
+  },
+  {
+   "name": "RSDT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "root system description table"
+  },
+  {
+   "name": "XSDT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "64-bit root system description table"
+  },
+  {
+   "name": "IORT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "ARM I/O remapping table"
+  },
+  {
+   "name": "TPM2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "TPM 2.0 interface table"
+  },
+  {
+   "name": "BGRT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "graphics resource table",
+   "why": "boot logo table"
+  },
+  {
+   "name": "IVRS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "AMD-Vi IOMMU table"
+  },
+  {
+   "name": "WAET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Windows ACPI emulated devices table"
+  },
+  {
+   "name": "CSRT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "ARM core resource table"
+  },
+  {
+   "name": "SLIC",
+   "aliases": [
+    "software licensing table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "software licensing table",
+   "why": "OEM licensing table"
+  },
+  {
+   "name": "FACS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "firmware ACPI control structure with waking vector"
+  },
+  {
+   "name": "FPDT",
+   "aliases": [
+    "performance data table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "performance data table",
+   "why": "firmware performance data table"
+  },
+  {
+   "name": "MAT",
+   "aliases": [
+    "memory attributes table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory attribute table",
+   "why": "memory attributes table, ACPI 6 era"
+  },
+  {
+   "name": "PCCT",
+   "aliases": [
+    "communications channel table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "communications channel table",
+   "why": "platform communications channel table"
+  },
+  {
+   "name": "PMTT",
+   "aliases": [
+    "memory topology table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory topology table",
+   "why": "platform memory topology table"
+  },
+  {
+   "name": "RAS2",
+   "aliases": [
+    "ras2 feature table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ras2 feature table",
+   "why": "RAS2 feature table"
+  },
+  {
+   "name": "RASF",
+   "aliases": [
+    "ras feature table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ras feature table",
+   "why": "RAS feature table"
+  },
+  {
+   "name": "MPST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "power state table",
+   "why": "memory power state table"
+  },
+  {
+   "name": "PBT",
+   "aliases": [
+    "platform binary table"
+   ],
+   "judge": "heisenbug",
+   "evidence": "platform binary table",
+   "why": "platform binary table, ACPI 6 era"
+  },
+  {
+   "name": "RSDP",
+   "aliases": [
+    "rsdp table"
+   ],
+   "judge": "npe",
+   "evidence": "rsdp table",
+   "why": "root pointer entry point"
+  }
+ ]
+}

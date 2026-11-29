@@ -1,0 +1,1192 @@
+## source: torvalds/linux/net (dir names)
+6lowpan
+802
+8021q
+9p
+atm
+batman-adv
+bluetooth
+bpf
+bridge
+can
+ceph
+core
+dcb
+devlink
+dns_resolver
+dsa
+ethernet
+ethtool
+handshake
+hsr
+ieee802154
+ife
+ipv4
+ipv6
+iucv
+kcm
+key
+l2tp
+l3mdev
+lapb
+llc
+mac80211
+mac802154
+mctp
+mpls
+mptcp
+ncsi
+netfilter
+netlabel
+netlink
+nfc
+nsh
+openvswitch
+packet
+phonet
+psample
+psp
+qrtr
+rds
+rfkill
+rxrpc
+sched
+sctp
+shaper
+smc
+strparser
+sunrpc
+switchdev
+tipc
+tls
+unix
+vmw_vsock
+wireless
+x25
+xdp
+xfrm
+## source: torvalds/linux/include/uapi/linux (file names)
+a.out
+acct
+acrn
+adb
+adfs_fs
+affs_hardblocks
+agpgart
+aio_abi
+alloc_tag
+am437x-vpfe
+amd-pmf
+amt
+apm_bios
+arcfb
+arm_sdei
+aspeed-lpc-ctrl
+aspeed-p2a-ctrl
+aspeed-video
+atalk
+atm
+atmapi
+atmbr2684
+atmdev
+atmioc
+atmppp
+atmsap
+audit
+auto_dev-ioctl
+auto_fs
+auto_fs4
+auxvec
+ax25
+batadv_packet
+batman_adv
+bcm933xx_hcs
+bfs_fs
+binfmts
+bits
+blk-crypto
+blkdev
+blkpg
+blktrace_api
+blkzoned
+bpf
+bpf_common
+bpf_perf_event
+bpqether
+bsg
+bt-bmc
+btf
+btrfs
+btrfs_tree
+can
+capability
+cciss_defs
+cciss_ioctl
+ccs
+cdrom
+cec
+cec-funcs
+cfm_bridge
+cgroupstats
+chio
+close_range
+cn_proc
+coda
+coff
+comedi
+connector
+const
+coredump
+coresight-stm
+counter
+cramfs_fs
+cryptouser
+cuda
+cxl_mem
+cyclades
+cycx_cfm
+dcbnl
+dccp
+dev_energymodel
+devlink
+dlm
+dlm_device
+dlm_plock
+dlmconstants
+dm-ioctl
+dm-log-userspace
+dma-buf
+dma-heap
+dns_resolver
+dpll
+dqblk_xfs
+drbd
+drbd_genl
+drbd_limits
+dw100
+edd
+elf
+elf-em
+elf-fdpic
+errno
+errqueue
+erspan
+ethtool
+ethtool_netlink
+ethtool_netlink_generated
+eventfd
+eventpoll
+exfat
+ext4
+f2fs
+fadvise
+falloc
+fanotify
+fb
+fcntl
+fd
+fdreg
+fib_rules
+fiemap
+filter
+firewire-cdev
+firewire-constants
+fou
+fpga-dfl
+fs
+fscrypt
+fsi
+fsl_hypervisor
+fsl_mc
+fsmap
+fsverity
+fuse
+futex
+gameport
+gen_stats
+genetlink
+gfs2_ondisk
+gpib
+gpib_ioctl
+gpio
+gsmmux
+gtp
+handshake
+hash_info
+hdlc
+hdreg
+hid
+hiddev
+hidraw
+hpet
+hsr_netlink
+hw_breakpoint
+hyperv
+i2c
+i2c-dev
+i2o-dev
+i8k
+icmp
+icmpv6
+idxd
+if
+if_addr
+if_addrlabel
+if_alg
+if_arcnet
+if_arp
+if_bonding
+if_bridge
+if_eql
+if_ether
+if_fc
+if_fddi
+if_hippi
+if_infiniband
+if_link
+if_ltalk
+if_macsec
+if_packet
+if_phonet
+if_plip
+if_ppp
+if_pppol2tp
+if_pppox
+if_slip
+if_team
+if_tun
+if_tunnel
+if_vlan
+if_x25
+if_xdp
+ife
+igmp
+ila
+in
+in6
+in_route
+inet_diag
+inotify
+input
+input-event-codes
+io_uring
+ioam6
+ioam6_genl
+ioam6_iptunnel
+ioctl
+iommufd
+ioprio
+ip
+ip6_tunnel
+ip_vs
+ipc
+ipmi
+ipmi_bmc
+ipmi_msgdefs
+ipmi_ssif_bmc
+ipsec
+ipv6
+ipv6_route
+irqnr
+iso_fs
+issei
+isst_if
+it6625
+ivtv
+ivtvfb
+jffs2
+joystick
+kcm
+kcmp
+kcov
+kd
+kdev_t
+kernel
+kernel-page-flags
+kexec
+keyboard
+keyctl
+kfd_ioctl
+kfd_sysfs
+kvm
+kvm_para
+l2tp
+landlock
+libc-compat
+limits
+lirc
+liveupdate
+llc
+loadpin
+lockd_netlink
+loop
+lp
+lsm
+lwtunnel
+magic
+major
+map_benchmark
+map_to_14segment
+map_to_7segment
+matroxfb
+max2175
+mctp
+mdio
+media
+media-bus-format
+mei
+mei_uuid
+membarrier
+memfd
+mempolicy
+mii
+minix_fs
+mman
+mmtimer
+module
+module_signature
+mount
+mpls
+mpls_iptunnel
+mptcp
+mptcp_pm
+mqueue
+mroute
+mroute6
+mrp_bridge
+msdos_fs
+msg
+mshv
+mtio
+nbd
+nbd-netlink
+ncsi
+ndctl
+neighbour
+net
+net_dropmon
+net_namespace
+net_shaper
+net_tstamp
+netconf
+netdev
+netdevice
+netfilter
+netfilter_arp
+netfilter_bridge
+netfilter_ipv4
+netfilter_ipv6
+netlink
+netlink_diag
+nexthop
+nfc
+nfs
+nfs2
+nfs3
+nfs4
+nfs4_mount
+nfs_fs
+nfs_idmap
+nfs_mount
+nfsacl
+nfsd_netlink
+nilfs2_api
+nilfs2_ondisk
+nitro_enclaves
+nl80211
+nl80211-vnd-intel
+npcm-video
+nsfs
+nsm
+ntfs
+ntsync
+nubus
+nvme_ioctl
+nvram
+omap3isp
+omapfb
+oom
+openat2
+openvswitch
+ovpn
+packet_diag
+papr_pdsm
+param
+parport
+patchkey
+pci
+pci_regs
+pcitest
+perf_event
+personality
+pfkeyv2
+pfrut
+pg
+phantom
+phonet
+pidfd
+pkt_cls
+pkt_sched
+pktcdvd
+pmu
+poll
+posix_acl
+posix_acl_xattr
+posix_types
+ppdev
+ppp-comp
+ppp-ioctl
+ppp_defs
+pps
+pps_gen
+pr
+prctl
+psample
+psci
+psp
+psp-dbc
+psp-sev
+psp-sfs
+ptp_clock
+ptrace
+pwm
+qemu_fw_cfg
+qnx4_fs
+qnxtypes
+qrtr
+quota
+radeonfb
+random
+rds
+reboot
+remoteproc_cdev
+resource
+rfkill
+rio_cm_cdev
+rio_mport_cdev
+rkisp1-config
+romfs_fs
+route
+rpl
+rpl_iptunnel
+rpmsg
+rpmsg_types
+rseq
+rtc
+rtnetlink
+rxrpc
+sched
+scif_ioctl
+screen_info
+sctp
+seccomp
+securebits
+sed-opal
+seg6
+seg6_genl
+seg6_hmac
+seg6_iptunnel
+seg6_local
+selinux_netlink
+sem
+serial
+serial_core
+serial_reg
+serio
+sev-guest
+shm
+signal
+signalfd
+smc
+smc_diag
+smiapp
+snmp
+sock_diag
+socket
+sockios
+sonet
+sonypi
+sound
+soundcard
+stat
+stddef
+stm
+string
+sunrpc_netlink
+suspend_ioctls
+swab
+switchtec_ioctl
+sync_file
+sysctl
+sysinfo
+target_core_user
+taskstats
+tcp
+tcp_metrics
+tdx-guest
+tee
+termios
+thermal
+thp7312
+time
+time_types
+timerfd
+times
+timex
+tiocl
+tipc
+tipc_config
+tipc_netlink
+tipc_sockets_diag
+tls
+toshiba
+tps6594_pfsm
+trace_mmap
+tty
+tty_flags
+typelimits
+types
+ublk_cmd
+udf_fs_i
+udmabuf
+udp
+uhid
+uinput
+uio
+uleds
+ultrasound
+um_timetravel
+un
+unistd
+unix_diag
+usbdevice_fs
+usbip
+user_events
+userfaultfd
+userio
+utime
+utsname
+uuid
+uvcvideo
+v4l2-common
+v4l2-controls
+v4l2-dv-timings
+v4l2-mediabus
+v4l2-subdev
+vbox_err
+vbox_vmmdev_types
+vboxguest
+vdpa
+vduse
+vesa
+veth
+vfio
+vfio_ccw
+vfio_zdev
+vhost
+vhost_types
+videodev2
+virtio_9p
+virtio_balloon
+virtio_blk
+virtio_bt
+virtio_can
+virtio_config
+virtio_console
+virtio_crypto
+virtio_fs
+virtio_gpio
+virtio_gpu
+virtio_i2c
+virtio_ids
+virtio_input
+virtio_iommu
+virtio_mem
+virtio_mmio
+virtio_net
+virtio_pci
+virtio_pcidev
+virtio_pmem
+virtio_ring
+virtio_rng
+virtio_rtc
+virtio_scmi
+virtio_scsi
+virtio_snd
+virtio_spi
+virtio_types
+virtio_vsock
+vm_sockets
+vm_sockets_diag
+vmclock-abi
+vmcore
+vsockmon
+vt
+vtpm_proxy
+wait
+watch_queue
+watchdog
+wireguard
+wireless
+wmi
+wwan
+x25
+xattr
+xdp_diag
+xfrm
+xilinx-v4l2-controls
+zorro
+zorro_ids
+## source: torvalds/linux/crypto (file names)
+842
+Kconfig
+Makefile
+acompress
+adiantum
+aead
+aegis
+aegis-neon
+aegis128-core
+aegis128-neon
+aegis128-neon-inner
+aes
+af_alg
+ahash
+akcipher
+algapi
+algboss
+algif_aead
+algif_hash
+algif_rng
+algif_skcipher
+anubis
+api
+arc4
+aria_generic
+authenc
+authencesn
+blake2b
+blowfish_common
+blowfish_generic
+camellia_generic
+cast5_generic
+cast6_generic
+cast_common
+cbc
+ccm
+chacha
+chacha20poly1305
+cipher
+cmac
+compress
+crc32
+crc32c
+cryptd
+crypto_engine
+crypto_null
+crypto_user
+ctr
+cts
+deflate
+des_generic
+dh
+dh_helper
+drbg
+ecb
+ecc
+ecc_curve_defs
+ecdh
+ecdh_helper
+ecdsa
+ecdsa-p1363
+ecdsa-x962
+ecdsasignature
+echainiv
+ecrdsa
+ecrdsa_defs
+ecrdsa_params
+ecrdsa_pub_key
+essiv
+fips
+gcm
+geniv
+hash
+hctr2
+hmac
+internal
+jitterentropy
+jitterentropy-kcapi
+jitterentropy-testing
+kdf_sp800108
+khazad
+kpp
+krb5enc
+lrw
+lskcipher
+lz4
+lz4hc
+lzo
+lzo-rle
+md4
+md5
+mldsa
+pcrypt
+proc
+ripemd
+rmd160
+rng
+rsa
+rsa-pkcs1pad
+rsa_helper
+rsaprivkey
+rsapubkey
+rsassa-pkcs1
+scatterwalk
+scompress
+seed
+seqiv
+serpent_generic
+sha1
+sha256
+sha3
+sha512
+shash
+sig
+simd
+skcipher
+sm3
+sm4
+sm4_generic
+streebog_generic
+tcrypt
+tea
+testmgr
+twofish_common
+twofish_generic
+wp512
+xcbc
+xctr
+xts
+xxhash_generic
+zstd
+## source: Wikipedia Category:Network socket (article titles)
+Berkeley sockets
+Circuit-level gateway
+Network socket
+RSocket
+Reliable Datagram Sockets
+Trumpet Winsock
+Unix domain socket
+WebSocket
+Winsock
+## source: kernel (head nouns: domain, family)
+    81  sk_family
+    79  sa_family
+    65  address family
+    64  sin_family
+    56  int family
+    46  sin6_family
+    43  genl_family
+    41  genl_register_family
+    40  ss_family
+    33  protocol family
+    31  net_proto_family
+    27  genl_unregister_family
+    25  netlink family
+    20  unsigned short family
+    20  short family
+    20  power domain
+    19  u8 family
+    17  unsigned int family
+    16  xt_family
+    15  sdiag_family
+    15  u16 family
+    15  unix domain
+    14  socket family
+    14  proximity domain
+    14  sched_domain
+    13  auth_domain
+    13  devlink_nl_family
+    13  irq domain
+    12  sched domain
+    11  generic netlink family
+    11  HK_TYPE_DOMAIN
+    11  root domain
+    10  can_family
+    10  tipc_genl_family
+    10  SOCK_DIAG_BY_FAMILY
+    10  irq_domain
+    10  scheduling domain
+     9  MODULE_ALIAS_GENL_FAMILY
+     9  rtm_family
+     9  rc_domain
+     9  pci domain
+     8  batadv_netlink_family
+     8  sun_family
+     8  clock domain
+     8  into domain
+     8  scheduler domain
+     8  amd family
+     7  soc family
+     7  ifa_family
+     7  time domain
+     7  default domain
+     7  lsm domain
+     7  l3 domain
+     7  smc_gen_nl_family
+     7  parent domain
+     7  trust domain
+     7  supported family
+     7  within domain
+     7  memory domain
+     7  for_each_domain
+     6  current domain
+     6  set domain
+     6  rtgen_family
+     6  fib_nh_gw_family
+     6  ndm_family
+     6  ifi_family
+     6  public domain
+     6  u_int8_t family
+     6  nfgen_family
+     6  new_family
+     6  smctp_family
+     6  srx_family
+     6  regulatory domain
+     6  landlock domain
+     6  numa domain
+     6  return domain
+     6  performance domain
+     6  root_domain
+     6  pm domain
+     6  chip family
+     6  target proximity domain
+     6  use_domain
+     5  protection domain
+     5  unsupported address family
+     5  rtvia_family
+     5  rt_gw_family
+     5  local domain
+     5  nhc_gw_family
+     5  const int family
+     5  rtnl_msg_family
+     5  sa_family_t family
+     5  broadcast domain
+     5  KEY_TYPE_NET_DOMAIN
+     5  old_family
+     5  nested domain
+     5  intel trust domain
+     5  different domain
+     5  xfs_refc_domain
+     5  cache domain
+     5  em_perf_domain
+     5  gpu family
+     5  adapter family
+     4  return family
+     4  svm_family
+     4  out domain
+     4  ncm_family
+     4  across domain
+     4  TIPC_NLA_BEARER_DOMAIN
+     4  nh_family
+     4  invalid domain
+     4  nl_family
+     4  encap_family
+     4  spn_family
+     4  tw_family
+     4  sunrpc_nl_family
+     4  up domain
+     4  l2tp_family
+     4  iommu domain
+     4  security domain
+     4  execution domain
+     4  xfs_refcount_check_domain
+     4  dns domain
+     4  null domain
+     4  find domain
+     4  rdt_ctrl_domain
+     4  interrupt domain
+     4  llc domain
+     4  child domain
+     4  cpu domain
+     4  cpu family
+     4  are domain
+     3  nl802154_family
+     3  invalid address family
+     3  between domain
+     3  monitor domain
+     3  u32 domain
+     3  disc_domain
+     3  netdev_nl_family
+     3  set family
+     3  sap_family
+     3  psp_nl_family
+     3  switch family
+     3  MPTCP_PM_ADDR_ATTR_FAMILY
+     3  tcm_family
+     3  genetlink family
+     3  particular domain
+     3  acceptable domain
+     3  invalid family
+     3  fc_gw_family
+     3  nis domain
+     3  idiag_family
+     3  sq_family
+     3  af_inet family
+     3  SUNRPC_A_IP_MAP_DOMAIN
+     3  remove domain
+     3  reg domain
+     3  world regulatory domain
+     3  current regulatory domain
+     3  u domain
+     3  sll_family
+     3  OVS_CT_LIMIT_FAMILY
+     3  OVS_METER_FAMILY
+     3  network family
+     3  bayer domain
+     3  proximity_domain
+     3  memory proximity domain
+     3  mem_cgroup_wb_domain
+     3  global domain
+     3  xfs_refc_domain domain
+     3  enum xfs_refc_domain domain
+     3  nii_domain
+     3  nfsd_nl_family
+     3  serverDomain
+     3  rdt_l3_mon_domain
+     3  dlm domain
+     3  join domain
+     3  exit domain
+     3  perf domain
+     3  em_dev_register_perf_domain
+     3  hierarchical domain
+     3  dl_add_task_root_domain
+     3  def_root_domain
+     3  custom domain
+     3  rebuild sched domain
+     3  srcu domain
+     3  support domain
+     3  separate domain
+     3  identify domain
+     3  coherency domain
+     3  trusted domain
+     3  product family
+     3  forwarding domain
+     3  flooding domain
+     3  dsc adapter family
+     3  stm32 mcu family
+     3  mcu family
+     2  async_schedule_domain
+     2  async_synchronize_cookie_domain
+     2  innova family
+     2  register netlink family
+     2  xen_domain
+     2  sx25_family
+     2  user_family
+     2  skc_family
+     2  SO_DOMAIN
+     2  rule family
+     2  ndtm_family
+     2  vdiag_family
+     2  dcb_family
+     2  vlan domain
+     2  missing domain
+     2  handshake_nl_family
+     2  unsupported socket family
+     2  ocelot family
+     2  bridging domain
+     2  ndiag_family
+     2  p family
+     2  MPTCP_ATTR_FAMILY
+     2  missing family
+     2  mptcp_genl_family
+     2  unknown address family
+     2  sxdp_family
+     2  xdiag_family
+     2  tca_family
+     2  TCA_CT_HELPER_FAMILY
+     2  NFNLA_CHAIN_FAMILY
+     2  NFTA_TPROXY_FAMILY
+     2  NFTA_NAT_FAMILY
+     2  IPSET_ATTR_FAMILY
+     2  ip_set_req_get_set_family
+     2  IPVS_DEST_ATTR_ADDR_FAMILY
+     2  mixed family
+     2  sadb_x_filter_family
+     2  transport address family
+     2  auth domain
+     2  phonet protocol family
+     2  through domain
+     2  frees domain
+     2  existing domain
+     2  removes lsm domain
+     2  netlink cipsov4 family
+     2  cipsov4 family
+     2  specified domain
+     2  add domain
+     2  net_shaper_nl_family
+     2  ip family
+     2  change family
+     2  seq_file_family
+     2  fib_nh_family
+     2  nhc_family
+     2  tcpm_family
+     2  udiag_family
+     2  custom regulatory domain
+     2  core regulatory domain
+     2  WLAN_EID_MOBILITY_DOMAIN
+     2  l2_family
+     2  socket address family
+     2  smc_ib_dealloc_protection_domain
+     2  smc_ib_create_protection_domain
+     2  diag_family
+     2  prefix_family
+     2  ifal_family
+     2  nduseropt_family
+     2  socket protocol family
+     2  packet family
+     2  ila_nl_family
+     2  pdiag_family
+     2  spkt_family
+     2  dp_ct_limit_genl_family
+     2  dp_vport_genl_family
+     2  OVS_FLOW_FAMILY
+     2  OVS_DATAPATH_FAMILY
+     2  dp_meter_genl_family
+     2  OVS_VPORT_FAMILY
+     2  OVS_PACKET_FAMILY
+     2  nd_family
+     2  AUDIT_LANDLOCK_DOMAIN
+     2  requests domain
+     2  iommu_domain
+     2  set regulatory domain
+     2  salg_family
+     2  pathname unix domain
+     2  created landlock domain
+     2  processor family
+     2  management domain
+     2  respective family
+     2  defines domain
+     2  mempolicy_in_oom_domain
+     2  global_wb_domain
+     2  wb_domain
+     2  prev_domain
+     2  path domain
+     2  unknown network family
+     2  lockd_nl_family
+     2  ksmbd_init_domain
+     2  cifs_genl_family
+     2  resctrl_offline_ctrl_domain
+     2  RESCTRL_MON_DOMAIN
+     2  ctrl domain
+     2  non-numeric domain
+     2  group domain
+     2  just domain
+     2  rdt domain
+     2  dlm_unregister_domain
+     2  dlm_register_domain
+     2  dlm_join_domain
+     2  called domain
+     2  registered domain
+     2  but domain
+     2  since domain
+     2  removed domain
+     2  certain domain
+     2  dev_energymodel_nl_family
+     2  em_dev_update_perf_domain
+     2  for_each_em_perf_domain
+     2  maximum domain
+     2  device domain
+     2  added domain
+     2  hierarchy irq domain
+     2  instantiated irq domain
+     2  CONFIG_IRQ_DOMAIN
+     2  base domain
+     2  sd_numa domain
+     2  rcu_dereference_sched_domain
+     2  perf_domain
+     2  higher domain
+     2  top domain
+     2  current sched domain
+     2  smt domain
+     2  many domain
+     2  resource domain
+     2  under domain
+     2  dma domain
+     2  pm_domain
+     2  voltage domain
+     2  another power domain
+     2  system call family
+     2  call family
+     2  what domain
+     2  msi irq domain
+     2  ampere gpu family
+     2  different clock domain
+     2  otherwise domain
+     2  free_domain
+     2  xen domain
+     2  valid domain
+     2  administrative domain
+     2  unix unix domain
+     2  internet domain
+     2  privilege domain
+     2  cipso domain
+     2  SubDomain
+     2  v3 family
+     2  e7-88xx v4 family
+     2  e5-24xx v3 family
+     2  bronze family
+     2  e7-88xx v3 family
+     2  e5-46xx v4 family
+     2  xeon bronze family
+     2  e5-46xx v3 family
+     2  v4 family
+     2  xeon d family
+     2  e5-16xx v3 family
+     2  e7-48xx v4 family
+     2  xeon silver family
+     2  e5-26xx v4 family
+     2  e7-48xx v3 family
+     2  d family
+     2  silver family
+     2  platinum family
+     2  gold family
+     2  e5-14xx v3 family
+     2  xeon gold family
+     2  e5-26xx v3 family
+     2  xeon platinum family
+     2  e5-16xx v4 family
+     2  chips family
+     2  than domain
+     2  returns pci domain
+     2  sym53c8xx family
+     2  netdev family
+     2  l2 domain
+     2  logical domain
+     2  separate broadcast domain
+     2  ethernet broadcast domain
+     2  ethernet adapter family
+     2  dev_pm_domain
+     2  device family
+     2  w1_family
+     2  unless domain
+     2  product_family
+     2  c domain
+     2  sphinx c domain
+     2  processors family
+     2  aic100 family
+     2  control domain
+     2  omap3 family
+     2  palmas family
+## source: src/linux (head nouns: domain, family)
+## source: src/freebsd (head nouns: domain, family)
+     7  nm family
+     3  fa domain
+     3  numa domain
+     3  specified domain
+     3  memory domain
+     2  public domain
+     2  int domain
+## source: src/xnu (head nouns: domain, family)
+## source: src/illumos-gate (head nouns: domain, family)
+## source: src/win32 (head nouns: domain, family)

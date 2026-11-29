@@ -1,0 +1,15 @@
+{
+  "javascript-engine": [
+    {"name": "V8", "aliases": [], "judge": "off-by-one", "evidence": "V8 (JavaScript engine)", "why": "Chrome, Edge and Node.js engine; the scope's own off-by-one example"},
+    {"name": "SpiderMonkey", "aliases": [], "judge": "off-by-one", "evidence": "SpiderMonkey", "why": "Firefox engine; the scope's own off-by-one example"},
+    {"name": "Rhino", "aliases": [], "judge": "npe", "evidence": "Rhino (JavaScript engine)", "why": "Mozilla's Java-hosted engine; the scope's npe example"},
+    {"name": "Nashorn", "aliases": [], "judge": "leak", "evidence": "Nashorn (JavaScript engine)", "why": "JDK-embedded engine (JDK 8 to 14); known to Java developers"},
+    {"name": "JerryScript", "aliases": [], "judge": "leak", "evidence": "JerryScript", "why": "IoT embedded engine; the scope's leak example"},
+    {"name": "Espruino", "aliases": [], "judge": "race", "evidence": "Espruino", "why": "JavaScript for microcontrollers; known mainly in embedded circles"},
+    {"name": "Chakra", "aliases": ["Chakra (JScript engine)"], "judge": "race", "evidence": "Chakra (JavaScript engine); Chakra (JScript engine)", "why": "Edge and IE9+ engine; both Wikipedia titles are the same engine, so one entry"},
+    {"name": "River Trail", "aliases": [], "judge": "heisenbug", "evidence": "River Trail (JavaScript engine)", "why": "Intel's parallel JavaScript engine extension for SpiderMonkey; deep internals only"},
+    {"name": "Tamarin", "aliases": [], "judge": "heisenbug", "evidence": "Tamarin (software)", "why": "Mozilla's ECMAScript VM project (from Adobe's ActionScript VM); borderline: the batch line names only the software title"}
+  ],
+  "womm_candidates": ["Nashorn", "Rhino", "JerryScript"],
+  "bitflip_candidates": ["River Trail", "Tamarin", "Espruino"]
+}

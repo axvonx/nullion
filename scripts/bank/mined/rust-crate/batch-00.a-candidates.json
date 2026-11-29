@@ -1,30 +1,29 @@
 {
   "rust-crate": [
-    {"name": "wasmparser", "aliases": [], "judge": "leak", "evidence": "wasmparser", "why": "the wasm binary parser crate that toolchains depend on"},
-    {"name": "wat", "aliases": [], "judge": "leak", "evidence": "wat", "why": "the WebAssembly text format parser crate"},
-    {"name": "wasm-encoder", "aliases": [], "judge": "race", "evidence": "wasm-encoder", "why": "the wasm binary encoder crate"},
-    {"name": "wasmprinter", "aliases": [], "judge": "race", "evidence": "wasmprinter", "why": "the wasm binary-to-text printer crate"},
-    {"name": "wast", "aliases": [], "judge": "race", "evidence": "wast", "why": "the wast test-script parser crate"},
-    {"name": "wasm-compose", "aliases": [], "judge": "race", "evidence": "wasm-compose", "why": "the component composition crate"},
-    {"name": "wit-parser", "aliases": [], "judge": "race", "evidence": "wit-parser", "why": "the WIT interface definition parser crate"},
-    {"name": "wit-component", "aliases": [], "judge": "heisenbug", "evidence": "wit-component", "why": "the component-model encoding crate"},
-    {"name": "wasm-smith", "aliases": [], "judge": "heisenbug", "evidence": "wasm-smith", "why": "the wasm module generator used for fuzzing"},
-    {"name": "wasm-metadata", "aliases": [], "judge": "heisenbug", "evidence": "wasm-metadata", "why": "the wasm producers and metadata section crate"},
-    {"name": "wasm-mutate", "aliases": [], "judge": "heisenbug", "evidence": "wasm-mutate", "why": "the wasm module mutation crate for fuzzing"},
-    {"name": "wasm-wave", "aliases": [], "judge": "heisenbug", "evidence": "wasm-wave", "why": "the WAVE value-encoding crate"},
-    {"name": "wasm-shrink", "aliases": [], "judge": "heisenbug", "evidence": "wasm-shrink", "why": "the wasm test-case reducer crate"},
-    {"name": "wit-encoder", "aliases": [], "judge": "heisenbug", "evidence": "wit-encoder", "why": "the WIT text encoder crate"},
-    {"name": "wit-dylib", "aliases": [], "judge": "heisenbug", "evidence": "wit-dylib", "why": "the dynamic-library WIT bindings crate"},
-    {"name": "wit-smith", "aliases": [], "judge": "heisenbug", "evidence": "wit-smith", "why": "the random WIT generator crate for testing"}
+    {"name": "wasmparser", "aliases": [], "judge": "race", "evidence": "wasm-tools/crates (dir names): wasmparser", "why": "the WebAssembly binary parser wasmtime and other runtimes depend on"},
+    {"name": "wasm-encoder", "aliases": [], "judge": "race", "evidence": "wasm-tools/crates (dir names): wasm-encoder", "why": "the crate that writes WebAssembly binary modules"},
+    {"name": "wasmprinter", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wasmprinter", "why": "prints a binary module back as WebAssembly text"},
+    {"name": "wat", "aliases": [], "judge": "race", "evidence": "wasm-tools/crates (dir names): wat", "why": "parses the WebAssembly text format to binary"},
+    {"name": "wast", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wast", "why": "parser for the WebAssembly spec test script format"},
+    {"name": "wit-parser", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wit-parser", "why": "parses WIT interface definition files"},
+    {"name": "wit-component", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wit-component", "why": "wraps core modules into WebAssembly components"},
+    {"name": "wit-dylib", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wit-dylib", "why": "generates dynamic-library bindings from WIT"},
+    {"name": "wit-encoder", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wit-encoder", "why": "writes WIT interface definition text"},
+    {"name": "wit-smith", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wit-smith", "why": "generates random valid WIT documents for fuzzing"},
+    {"name": "wasm-smith", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wasm-smith", "why": "generates random valid WebAssembly modules for fuzzing"},
+    {"name": "wasm-mutate", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wasm-mutate", "why": "semantics-preserving mutator for WebAssembly modules"},
+    {"name": "wasm-compose", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wasm-compose", "why": "composes WebAssembly components from several components"},
+    {"name": "wasm-metadata", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wasm-metadata", "why": "reads and writes producers and name metadata in modules"},
+    {"name": "wasm-wave", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wasm-wave", "why": "WebAssembly Value Encoding text format for component values"}
   ],
   "womm_candidates": [
-    {"name": "wat", "why": "the tiny text-format crate that sounds like a joke and looks like an obscure pick"},
-    {"name": "wast", "why": "a test-script crate that reads as deep internals to most people"},
-    {"name": "wasm-smith", "why": "a fuzzing generator that players reach for as the clever deep pick"}
+    {"name": "wasmparser", "aliases": [], "judge": "race", "evidence": "wasm-tools/crates (dir names): wasmparser", "why": "a clever-looking parser pick that everyone reaches for"},
+    {"name": "wasm-encoder", "aliases": [], "judge": "race", "evidence": "wasm-tools/crates (dir names): wasm-encoder", "why": "sounds obscure but is the usual wasm writer"},
+    {"name": "wit-parser", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wit-parser", "why": "the first thing a player types for WIT"}
   ],
   "bitflip_candidates": [
-    {"name": "wasm-wave", "why": "a value-encoding crate almost nobody has heard of, a delightful one-word deep cut"},
-    {"name": "wit-smith", "why": "a random WIT generator, a niche and surprising single answer"},
-    {"name": "wasm-shrink", "why": "a test-case reducer with a memorable name and a narrow audience"}
+    {"name": "wasm-smith", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wasm-smith", "why": "a crate that randomly writes valid programs to break other programs"},
+    {"name": "wit-smith", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wit-smith", "why": "the same idea for interface files"},
+    {"name": "wasm-wave", "aliases": [], "judge": "heisenbug", "evidence": "wasm-tools/crates (dir names): wasm-wave", "why": "a value-encoding crate almost nobody has heard of"}
   ]
 }

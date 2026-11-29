@@ -1,0 +1,449 @@
+{
+ "win32-api-function": [
+  {
+   "name": "WaitForSingleObject",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "10 WaitForSingleObject",
+   "why": "core Win32 wait call"
+  },
+  {
+   "name": "CreateEvent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "10 CreateEvent",
+   "why": "common Win32 synchronization call"
+  },
+  {
+   "name": "CloseHandle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "10 CloseHandle",
+   "why": "basic Win32 handle cleanup"
+  },
+  {
+   "name": "SetEvent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "7 SetEvent",
+   "why": "Win32 event signalling"
+  },
+  {
+   "name": "CreateThread",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "7 CreateThread",
+   "why": "basic Win32 thread creation"
+  },
+  {
+   "name": "OpenEvent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "5 OpenEvent",
+   "why": "Win32 named event open"
+  },
+  {
+   "name": "RegisterWaitForSingleObject",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "4 RegisterWaitForSingleObject",
+   "why": "thread-pool wait registration"
+  },
+  {
+   "name": "ResetEvent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "4 ResetEvent",
+   "why": "Win32 event reset"
+  },
+  {
+   "name": "DuplicateHandle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2 DuplicateHandle",
+   "why": "Win32 handle duplication across processes"
+  },
+  {
+   "name": "CreateProcess",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "2 CreateProcess",
+   "why": "core Win32 process creation"
+  },
+  {
+   "name": "PulseEvent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3 PulseEvent",
+   "why": "legacy Win32 event pulse"
+  },
+  {
+   "name": "CreateBoundaryDescriptor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3 CreateBoundaryDescriptor",
+   "why": "obscure Win32 boundary descriptor"
+  },
+  {
+   "name": "DeleteBoundaryDescriptor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2 DeleteBoundaryDescriptor",
+   "why": "obscure Win32 boundary descriptor"
+  },
+  {
+   "name": "AddSIDToBoundaryDescriptor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3 AddSIDToBoundaryDescriptor",
+   "why": "obscure Win32 boundary descriptor"
+  },
+  {
+   "name": "IoCreateDevice",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "21 IoCreateDevice",
+   "why": "WDK device object creation"
+  },
+  {
+   "name": "KeWaitForSingleObject",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "19 KeWaitForSingleObject",
+   "why": "WDK kernel dispatcher wait"
+  },
+  {
+   "name": "ObDereferenceObject",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "12 ObDereferenceObject",
+   "why": "WDK object reference release"
+  },
+  {
+   "name": "ObReferenceObject",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "8 ObReferenceObject",
+   "why": "WDK object reference acquire"
+  },
+  {
+   "name": "ObReferenceObjectByHandle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "8 ObReferenceObjectByHandle",
+   "why": "WDK handle to object reference"
+  },
+  {
+   "name": "PsCreateSystemThread",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "8 PsCreateSystemThread",
+   "why": "WDK system thread creation"
+  },
+  {
+   "name": "ExFreePool",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "8 ExFreePool",
+   "why": "WDK pool memory free"
+  },
+  {
+   "name": "ExAllocatePool",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "6 ExAllocatePool",
+   "why": "legacy WDK pool allocation"
+  },
+  {
+   "name": "ZwOpenKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "6 ZwOpenKey",
+   "why": "WDK registry key open"
+  },
+  {
+   "name": "ZwCreateKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "5 ZwCreateKey",
+   "why": "WDK registry key create"
+  },
+  {
+   "name": "ZwEnumerateKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "4 ZwEnumerateKey",
+   "why": "WDK registry subkey enumeration"
+  },
+  {
+   "name": "ZwCreateDirectoryObject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4 ZwCreateDirectoryObject",
+   "why": "WDK object directory creation"
+  },
+  {
+   "name": "KeInitializeEvent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "7 KeInitializeEvent",
+   "why": "WDK kernel event initialization"
+  },
+  {
+   "name": "KeSetEvent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "5 KeSetEvent",
+   "why": "WDK kernel event signalling"
+  },
+  {
+   "name": "KeClearEvent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3 KeClearEvent",
+   "why": "WDK kernel event reset"
+  },
+  {
+   "name": "KeDelayExecutionThread",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "4 KeDelayExecutionThread",
+   "why": "WDK kernel thread sleep"
+  },
+  {
+   "name": "IoDeleteDevice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "6 IoDeleteDevice",
+   "why": "WDK device object deletion"
+  },
+  {
+   "name": "IoAttachDevice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "4 IoAttachDevice",
+   "why": "WDK device stack attachment"
+  },
+  {
+   "name": "IoIs32bitProcess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4 IoIs32bitProcess",
+   "why": "WDK 32-bit process check"
+  },
+  {
+   "name": "IoOpenDeviceRegistryKey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3 IoOpenDeviceRegistryKey",
+   "why": "WDK device registry key open"
+  },
+  {
+   "name": "IoOpenDeviceInterfaceRegistryKey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3 IoOpenDeviceInterfaceRegistryKey",
+   "why": "WDK interface registry key open"
+  },
+  {
+   "name": "ZwSetValueKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3 ZwSetValueKey",
+   "why": "WDK registry value write"
+  },
+  {
+   "name": "ZwQueryValueKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3 ZwQueryValueKey",
+   "why": "WDK registry value read"
+  },
+  {
+   "name": "IoCreateNotificationEvent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3 IoCreateNotificationEvent",
+   "why": "WDK notification event creation"
+  },
+  {
+   "name": "IoCreateSynchronizationEvent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2 IoCreateSynchronizationEvent",
+   "why": "WDK synchronization event creation"
+  },
+  {
+   "name": "ZwNotifyChangeKey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2 ZwNotifyChangeKey",
+   "why": "WDK registry change notification"
+  },
+  {
+   "name": "ZwEnumerateTransactionObject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2 ZwEnumerateTransactionObject",
+   "why": "WDK transaction enumeration"
+  },
+  {
+   "name": "ZwEnumerateValueKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2 ZwEnumerateValueKey",
+   "why": "WDK registry value enumeration"
+  },
+  {
+   "name": "ZwOpenSymbolicLinkObject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2 ZwOpenSymbolicLinkObject",
+   "why": "WDK symbolic link open"
+  },
+  {
+   "name": "ZwDeleteValueKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2 ZwDeleteValueKey",
+   "why": "WDK registry value delete"
+  },
+  {
+   "name": "ZwQueryKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2 ZwQueryKey",
+   "why": "WDK registry key query"
+  },
+  {
+   "name": "ZwDeleteKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2 ZwDeleteKey",
+   "why": "WDK registry key delete"
+  },
+  {
+   "name": "ZwMakeTemporaryObject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2 ZwMakeTemporaryObject",
+   "why": "WDK object lifetime change"
+  },
+  {
+   "name": "ZwFlushKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2 ZwFlushKey",
+   "why": "WDK registry flush"
+  },
+  {
+   "name": "IoDetachDevice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3 IoDetachDevice",
+   "why": "WDK device stack detach"
+  },
+  {
+   "name": "PsGetCurrentProcess",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2 PsGetCurrentProcess",
+   "why": "WDK current process lookup"
+  },
+  {
+   "name": "IoReportDetectedDevice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2 IoReportDetectedDevice",
+   "why": "WDK detected device report"
+  },
+  {
+   "name": "IoSetHardErrorOrVerifyDevice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2 IoSetHardErrorOrVerifyDevice",
+   "why": "WDK hard error on device"
+  },
+  {
+   "name": "KeWaitForMutexObject",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3 KeWaitForMutexObject",
+   "why": "WDK legacy mutex wait"
+  },
+  {
+   "name": "WmiFireEvent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "6 WmiFireEvent",
+   "why": "WDK WMI event firing"
+  },
+  {
+   "name": "IoWMIWriteEvent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "8 IoWMIWriteEvent",
+   "why": "WDK WMI event write"
+  },
+  {
+   "name": "MmBuildMdlForNonPagedPool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2 MmBuildMdlForNonPagedPool",
+   "why": "WDK MDL for nonpaged pool"
+  },
+  {
+   "name": "RtlCheckRegistryKey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2 RtlCheckRegistryKey",
+   "why": "WDK registry key check"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "PulseEvent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3 PulseEvent",
+   "why": "deprecated event pulse players reach for"
+  },
+  {
+   "name": "RegisterWaitForSingleObject",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "4 RegisterWaitForSingleObject",
+   "why": "thread-pool wait sounds obscure but isn't"
+  },
+  {
+   "name": "DuplicateHandle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2 DuplicateHandle",
+   "why": "clever-sounding handle plumbing pick"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "AddSIDToBoundaryDescriptor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3 AddSIDToBoundaryDescriptor",
+   "why": "rare boundary descriptor call"
+  },
+  {
+   "name": "IoIs32bitProcess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4 IoIs32bitProcess",
+   "why": "quiet WDK bitness check"
+  },
+  {
+   "name": "MmBuildMdlForNonPagedPool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2 MmBuildMdlForNonPagedPool",
+   "why": "delightfully arcane memory descriptor call"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+[
+ {
+  "name": "Levenshtein distance",
+  "aliases": [
+   "Levenshtein",
+   "Levenshtein edit distance"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Jaccard index",
+  "aliases": [
+   "Jaccard",
+   "Jaccard similarity",
+   "Jaccard coefficient"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Jaro-Winkler",
+  "aliases": [
+   "Jaro Winkler",
+   "Jaro-Winkler distance"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Hamming distance",
+  "aliases": [
+   "Hamming"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Cosine similarity",
+  "aliases": [
+   "cosine",
+   "cosine distance"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Damerau-Levenshtein",
+  "aliases": [
+   "Damerau Levenshtein",
+   "Damerau-Levenshtein distance"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sorensen-Dice coefficient",
+  "aliases": [
+   "Sorensen-Dice",
+   "Sorensen Dice",
+   "Sørensen-Dice",
+   "Dice coefficient",
+   "Dice's coefficient"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Jaro",
+  "aliases": [
+   "Jaro distance",
+   "Jaro similarity"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ratcliff/Obershelp",
+  "aliases": [
+   "Ratcliff-Obershelp",
+   "Ratcliff Obershelp",
+   "gestalt pattern matching"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,1393 @@
+## source: mozilla/rust-code-analysis/src/metrics (file names)
+abc
+cognitive
+cyclomatic
+exit
+halstead
+loc
+mi
+mod
+nargs
+nom
+npa
+npm
+wmc
+## source: Wikipedia Category:Software metrics (article titles)
+ABC Software Metric
+Bauhaus Project (computing)
+COSMIC functional size measurement
+Cockburn Scale
+Code coverage
+Cohesion (computer science)
+Coupling (computer programming)
+Cppdepend
+Cyclomatic complexity
+DSQI
+Design predicates
+Domain-to-range ratio
+Duplicate code
+Efferent coupling
+Essential complexity
+Function point
+GQM
+GQM+Strategies
+Gcov
+Halstead complexity measures
+Imagix 4D
+JArchitect
+Libraries.io
+Linear code sequence and jump
+MK II FPA
+NDepend
+Open Hub
+Programming complexity
+Reuse metrics
+Ripple effect
+SNAP Points
+SQuORE
+Software Metrics Metamodel
+Software defect indicator
+Software map
+Software measurement
+Software metric
+Software package metrics
+Software parametric models
+Software visualization
+Source lines of code
+Sourcetrail
+Tcov
+The Simple Function Point method
+Understand (software)
+Use case points
+Weighted Micro Function Points
+Weissman score
+## source: kernel (head nouns: metric, complexity, coverage, density, index, churn, debt, latency, throughput, coupling, cohesion, instability)
+   183  int index
+    85  pgoff_t index
+    67  at index
+    61  long index
+    59  unsigned long index
+    55  return index
+    51  u32 index
+    49  unsigned int index
+    39  dev_get_by_index
+    37  __dev_get_by_index
+    37  low latency
+    32  page index
+    30  interface index
+    30  array index
+    25  device index
+    24  end_index
+    20  u64 index
+    20  directory index
+    19  start_index
+    19  tcf_index
+    19  current index
+    18  used index
+    18  last_index
+    18  reduce latency
+    17  block index
+    17  bit index
+    16  valid index
+    16  folio_next_index
+    14  entry index
+    14  debug_index
+    14  wakeup latency
+    13  tc_index
+    13  port index
+    13  next_index
+    12  queue index
+    12  slot index
+    12  high throughput
+    12  table index
+    12  name index
+    12  mc_index
+    12  max_latency
+    12  linear_page_index
+    12  dir index
+    11  page_index
+    11  last index
+    11  securityIndex
+    11  l3mdev_master_ifindex_by_index
+    11  next index
+    11  contains index
+    11  scheduling latency
+    11  lower latency
+    10  bucket index
+    10  key index
+    10  lowest index
+    10  else index
+    10  DEVLINK_ATTR_PORT_INDEX
+    10  wIndex
+    10  first_index
+    10  xa_index
+    10  test coverage
+    10  name_index
+     9  netdev_get_by_index
+     9  phc_index
+     9  up index
+     9  returns index
+     9  writeback_index
+     8  unsigned index
+     8  specified index
+     8  set index
+     8  security_index
+     8  port_index
+     8  channel index
+     8  le_conn_latency
+     8  higher throughput
+     8  cp_index
+     8  exit latency
+     8  buffer index
+     8  folio index
+     8  XFS_STATS_CALC_INDEX
+     8  old index
+     8  found index
+     8  btrfs_bg_flags_to_raid_index
+     8  dir_index
+     8  e_name_index
+     8  invalid index
+     8  parent index
+     8  reduced latency
+     8  begin at index
+     8  iio index
+     7  hash index
+     7  ifa_index
+     7  queue_index
+     7  dst_metric
+     7  ifi_index
+     7  u16 index
+     7  average latency
+     7  update index
+     7  start index
+     7  based index
+     7  group index
+     7  maximum index
+     7  read index
+     7  buf_index
+     7  check index
+     7  space index
+     7  second index
+     7  root index
+     7  LPROPS_INDEX
+     7  write index
+     7  timer latency
+     6  better throughput
+     6  new_index
+     6  smallest index
+     6  map_index
+     6  l3mdev_fib_table_by_index
+     6  uc_index
+     6  parameter index
+     6  target_index
+     6  conn_latency
+     6  target_metric
+     6  access latency
+     6  chipselect index
+     6  max_index
+     6  cache index
+     6  const pgoff_t index
+     6  readahead_index
+     6  extra complexity
+     6  code complexity
+     6  leaf index
+     6  d index
+     6  dirty index
+     6  additional complexity
+     6  HFS_NODE_INDEX
+     6  higher latency
+     6  interrupt latency
+     6  max latency
+     6  io latency
+     6  increase throughput
+     6  bandwidth latency
+     6  reducing latency
+     5  link throughput
+     5  IEEE802154_SCF_KEY_HW_INDEX
+     5  IEEE802154_SCF_KEY_SHORT_INDEX
+     5  u8 index
+     5  get_netdev_rx_queue_index
+     5  fib6_metric
+     5  rt_metric
+     5  rx_queue_index
+     5  chain_index
+     5  move index
+     5  ip_set_id_t index
+     5  minimum latency
+     5  free index
+     5  security parameter index
+     5  class index
+     5  bssid_index
+     5  ampdu_density
+     5  pad index
+     5  section index
+     5  starting index
+     5  offset index
+     5  highest index
+     5  write_index
+     5  size_t index
+     5  entry at index
+     5  find index
+     5  type index
+     5  extent index
+     5  record index
+     5  folio_index
+     5  const int index
+     5  ra_has_index
+     5  lookup index
+     5  empty index
+     5  previous index
+     5  into index
+     5  EXT4_FEATURE_COMPAT_DIR_INDEX
+     5  EXT4_INODE_INDEX
+     5  inodes index
+     5  high latency
+     5  addr_index
+     5  server_index
+     5  maximum latency
+     5  cpu_dma_latency
+     5  starts index
+     5  trace_probe_log_set_index
+     5  irq latency
+     5  hardware latency
+     5  overall throughput
+     5  impact throughput
+     5  transition latency
+     5  performance metric
+     5  pci latency
+     5  represents index
+     4  avoid complexity
+     4  r_start_latency
+     4  r_end_latency
+     4  policy index
+     4  u index
+     4  security index
+     4  inetdev_by_index
+     4  u32 metric
+     4  p index
+     4  fragment index
+     4  DEVLINK_ATTR_LINECARD_INDEX
+     4  rel_index
+     4  xarray index
+     4  DEVLINK_ATTR_INDEX
+     4  path_metric
+     4  SCTP_PR_INDEX
+     4  ETHTOOL_A_HEADER_DEV_INDEX
+     4  ETHTOOL_A_HEADER_PHY_INDEX
+     4  reset coverage
+     4  stored at index
+     4  link index
+     4  region index
+     4  relative index
+     4  input index
+     4  tuner index
+     4  virtqueue index
+     4  mapping index
+     4  where index
+     4  list index
+     4  transition_latency
+     4  kernel index
+     4  item_index
+     4  time complexity
+     4  _index
+     4  original index
+     4  linear_anon_page_index
+     4  hstate_index
+     4  cluster_index
+     4  added complexity
+     4  map index
+     4  free space index
+     4  inode index
+     4  value index
+     4  get_eb_folio_index
+     4  btrfs_inode_extref_index
+     4  btrfs_inode_ref_index
+     4  DIR_INDEX
+     4  stripe_index
+     4  id index
+     4  bad index
+     4  size index
+     4  make index
+     4  __ceph_caps_issued_mask_metric
+     4  subvolume metric
+     4  read latency
+     4  than index
+     4  ext4_has_feature_dir_index
+     4  ext4_set_feature_dir_index
+     4  orphan index
+     4  OVL_INDEX
+     4  rreq_debug_index
+     4  cifs_ses_get_chan_index
+     4  CIFS_INVAL_CHAN_INDEX
+     4  containing index
+     4  probe_index
+     4  out-of-bounds index
+     4  cpu latency
+     4  up latency
+     4  u64 latency
+     4  extra latency
+     4  bpf_loop_at_index
+     4  full coverage
+     4  about latency
+     4  very low latency
+     4  reduces latency
+     4  system timer latency
+     4  between latency
+     4  process_index
+     4  cpu index
+     4  real-time latency
+     4  system instability
+     4  lowest latency
+     4  testing coverage
+     4  line index
+     4  modulator index
+     3  if_index
+     3  current throughput
+     3  route metric
+     3  path throughput
+     3  u32 throughput
+     3  BATADV_ATTR_THROUGHPUT
+     3  expected_throughput
+     3  expected throughput
+     3  dev_attr_index
+     3  IEEE802154_SCF_KEY_INDEX
+     3  X25_MASK_THROUGHPUT
+     3  rx queue index
+     3  socket index
+     3  set metric
+     3  bucket_index
+     3  item index
+     3  pool_index
+     3  sb_index
+     3  NCSI_PACKAGE_INDEX
+     3  block_index
+     3  ip_vs_af_index
+     3  NET_SHAPER_A_METRIC
+     3  different metric
+     3  new_metric
+     3  NHA_RES_BUCKET_INDEX
+     3  ifIndex
+     3  IFLA_GRE_ERSPAN_INDEX
+     3  child index
+     3  are index
+     3  current_index
+     3  DEVLINK_RATE_TC_ATTR_INDEX
+     3  devlink_index
+     3  DEVLINK_ATTR_SB_TC_INDEX
+     3  DEVLINK_ATTR_SB_POOL_INDEX
+     3  DEVLINK_ATTR_SB_INDEX
+     3  this_arg_index
+     3  selection metric
+     3  default index
+     3  u16 latency
+     3  output latency
+     3  pkey_index
+     3  calculate index
+     3  ETHTOOL_A_STRING_INDEX
+     3  ETHTOOL_A_TSINFO_PHC_INDEX
+     3  ETHTOOL_A_BITSET_BIT_INDEX
+     3  string index
+     3  ETHTOOL_A_PHY_UPSTREAM_INDEX
+     3  ETHTOOL_A_PHY_INDEX
+     3  ETHTOOL_A_PHC_VCLOCKS_INDEX
+     3  ra_defrtr_metric
+     3  prev_index
+     3  rtmsg_metric
+     3  function index
+     3  level index
+     3  entire index
+     3  interrupt index
+     3  indicate index
+     3  card index
+     3  VIDIOC_G_ENC_INDEX
+     3  field_index
+     3  ent_zero_copy_buf_index
+     3  resource index
+     3  registered buffer index
+     3  end index
+     3  symbol index
+     3  simply index
+     3  worst-case latency
+     3  improve latency
+     3  DTV_SCRAMBLING_SEQUENCE_INDEX
+     3  exit_latency
+     3  write throughput
+     3  stores index
+     3  object index
+     3  length index
+     3  to_index
+     3  negative index
+     3  whose index
+     3  case index
+     3  mapping_align_index
+     3  page at index
+     3  NO_INTERLEAVE_INDEX
+     3  pte_index
+     3  fragmentation index
+     3  worth complexity
+     3  zone index
+     3  increment index
+     3  control latency
+     3  unused index
+     3  metadata index
+     3  position index
+     3  chunk index
+     3  bad latency
+     3  commit latency
+     3  index index
+     3  expected index
+     3  source leaf index
+     3  destination index
+     3  closest index
+     3  tree index
+     3  done_index
+     3  btrfs_prealloc_delayed_dir_index
+     3  delayed dir index
+     3  bytes index
+     3  increasing latency
+     3  adds latency
+     3  induce latency
+     3  data unit index
+     3  unit index
+     3  required index
+     3  reading index
+     3  skip index
+     3  b+-tree index
+     3  allocate index
+     3  ds_commit_index
+     3  store index
+     3  reset index
+     3  full index
+     3  dbg_is_chk_index
+     3  freeable index
+     3  ceph_client_metric
+     3  f2fs_target_device_index
+     3  cluster index
+     3  allocated index
+     3  journal index
+     3  htree index
+     3  EXT_FIRST_INDEX
+     3  creating index
+     3  completion latency
+     3  scheduler latency
+     3  create index
+     3  o index
+     3  upper index
+     3  failed index
+     3  FileIndex
+     3  chan_index
+     3  cache page index
+     3  attribute index
+     3  DEV_PM_QOS_RESUME_LATENCY
+     3  case latency
+     3  reduce complexity
+     3  tail_index
+     3  elfcorehdr_index
+     3  collect coverage
+     3  kallsyms_token_index
+     3  system wakeup latency
+     3  cpu_wakeup_latency
+     3  unique index
+     3  argument starts index
+     3  timer_latency
+     3  context latency
+     3  tracing_max_latency
+     3  maximize throughput
+     3  preserve_access_index
+     3  o throughput
+     3  resume latency
+     3  just index
+     3  via index
+     3  increased latency
+     3  high density
+     3  improve throughput
+     3  grace-period latency
+     3  maximum transition latency
+     3  state index
+     3  look index
+     3  command latency
+     3  maximum throughput
+     3  increase latency
+     3  packet latency
+     3  gpiod_get_index
+     3  content index
+     3  track metric
+     3  c index
+     3  aggregate throughput
+     3  output index
+     3  ffff8801f7001640 index
+     2  increase build coverage
+     2  build coverage
+     2  packet throughput
+     2  equal throughput
+     2  estimated throughput
+     2  counters index
+     2  than metric
+     2  IEEE802154_ATTR_DEV_INDEX
+     2  start at index
+     2  tgt_index
+     2  lse_index
+     2  vclock_index
+     2  srcu_index
+     2  ifr_metric
+     2  attr_index
+     2  read_index
+     2  ppp_channel_index
+     2  configuration index
+     2  p_pool_index
+     2  NCSI_CHANNEL_INDEX
+     2  TCA_DUALPI2_COUPLING
+     2  erspan option index
+     2  option index
+     2  TCA_ACT_INDEX
+     2  action index
+     2  requested index
+     2  tcfa_index
+     2  act_index
+     2  tcm_block_index
+     2  p_index
+     2  calc_index
+     2  carries index
+     2  TCA_GATE_ENTRY_INDEX
+     2  max throughput
+     2  TCA_TAPRIO_SCHED_ENTRY_INDEX
+     2  tc entry index
+     2  TCA_TAPRIO_TC_ENTRY_INDEX
+     2  TCA_MQPRIO_TC_ENTRY_INDEX
+     2  rule index
+     2  lookup complexity
+     2  hook_index
+     2  word index
+     2  NFTA_TUNNEL_KEY_ERSPAN_V1_INDEX
+     2  assume index
+     2  IPSET_ATTR_INDEX
+     2  specify metric
+     2  vif_index
+     2  int metric
+     2  fib_modify_prefix_metric
+     2  LWTUNNEL_IP_OPT_ERSPAN_INDEX
+     2  master device index
+     2  destination interface index
+     2  bridge port index
+     2  reordering metric
+     2  ICMP_EXT_ECHO_CTYPE_INDEX
+     2  tcp_low_latency
+     2  tcp_metric_index
+     2  get_index
+     2  bind_index
+     2  devlink_port_get_by_index
+     2  devlink_linecard_index
+     2  obj_index
+     2  DEVLINK_ATTR_DPIPE_ENTRY_INDEX
+     2  DEVLINK_ATTR_DPIPE_HEADER_INDEX
+     2  argument index
+     2  path selection metric
+     2  IW_ENCODE_INDEX
+     2  tx key index
+     2  IW_AUTH_INDEX
+     2  range_index
+     2  NL80211_WIPHY_RADIO_ATTR_INDEX
+     2  NL80211_MBSSID_CONFIG_ATTR_INDEX
+     2  NL80211_MPATH_INFO_METRIC
+     2  NL80211_PMKSA_CANDIDATE_INDEX
+     2  NL80211_ATTR_WIPHY_RADIO_INDEX
+     2  airtime_link_metric
+     2  nl80211_ext_feature_index
+     2  MPATH_INFO_METRIC
+     2  se index
+     2  NFC_ATTR_DEVICE_INDEX
+     2  NFC_ATTR_SE_INDEX
+     2  NFC_ATTR_TARGET_INDEX
+     2  le_rate_latency
+     2  controller index
+     2  MGMT_STATUS_INVALID_INDEX
+     2  unconfigured index
+     2  send index
+     2  transport latency
+     2  unconfigued index
+     2  send unconfigued index
+     2  p_latency
+     2  c_latency
+     2  input latency
+     2  sgid_index
+     2  IB_QP_PKEY_INDEX
+     2  following index
+     2  __SCTP_PR_INDEX
+     2  secondary index
+     2  HWTSTAMP_FLAG_BONDED_PHC_INDEX
+     2  phy_index
+     2  ring_index
+     2  PSAMPLE_ATTR_LATENCY
+     2  fc_metric
+     2  DEVCONF_RA_DEFRTR_METRIC
+     2  ifal_index
+     2  defrtr_usr_metric
+     2  mcs index
+     2  radio index
+     2  get_expected_throughput
+     2  sta_get_expected_throughput
+     2  IEEE80211_HT_AMPDU_PARM_DENSITY
+     2  ampdu density
+     2  ieee80211_bssid_index
+     2  ieee80211s_update_metric
+     2  degradation throughput
+     2  SO_RDS_MSG_RXPATH_LATENCY
+     2  RDS_CMSG_RXPATH_LATENCY
+     2  minimal complexity
+     2  correct index
+     2  pdi_index
+     2  pdmc_index
+     2  increase complexity
+     2  UTS_NS_INDEX
+     2  NET_NS_INDEX
+     2  USER_NS_INDEX
+     2  IPC_NS_INDEX
+     2  CGROUP_NS_INDEX
+     2  MNT_NS_INDEX
+     2  PID_NS_INDEX
+     2  sequence index
+     2  logical index
+     2  avail index
+     2  MEDIA_V2_PAD_HAS_INDEX
+     2  CEC_MSG_REQUEST_AUDIO_LATENCY
+     2  CEC_MSG_REPORT_VIDEO_LATENCY
+     2  CEC_MSG_REPORT_CURRENT_LATENCY
+     2  CEC_MSG_REPORT_AUDIO_LATENCY
+     2  CEC_MSG_REQUEST_VIDEO_LATENCY
+     2  CEC_MSG_REQUEST_CURRENT_LATENCY
+     2  COUNTER_EVENT_INDEX
+     2  indicates index
+     2  region_index
+     2  feature index
+     2  bar index
+     2  format index
+     2  provides index
+     2  quantizer index
+     2  coefficient table index
+     2  reference index
+     2  phc index
+     2  network interface index
+     2  tcp metric
+     2  vring index
+     2  range index
+     2  vq_index
+     2  v_index
+     2  KVM_CAP_HYPERV_VP_INDEX
+     2  file_index
+     2  fd index
+     2  path latency
+     2  power metric
+     2  ublk_shmem_zc_index
+     2  assigned buffer index
+     2  provides latency
+     2  MT_ST_DEF_DENSITY
+     2  dev_index
+     2  available index
+     2  locality latency
+     2  scoped latency
+     2  switch scoped latency
+     2  system locality latency
+     2  device scoped latency
+     2  firmware metric
+     2  later version metric
+     2  version metric
+     2  KVM_XEN_MSR_MIN_INDEX
+     2  KVM_XEN_MSR_MAX_INDEX
+     2  msr index
+     2  KVM_CPUID_FLAG_SIGNIFCANT_INDEX
+     2  QModelIndex
+     2  advance index
+     2  xa_dump_index
+     2  uuid_index
+     2  guid_index
+     2  different index
+     2  tag index
+     2  out index
+     2  page cache index
+     2  starting page index
+     2  overflow index
+     2  handle index
+     2  __kmalloc_index
+     2  size_index
+     2  pmd_index
+     2  __linear_anon_page_index
+     2  fragmentation_index
+     2  memblock_validate_numa_coverage
+     2  highest zone index
+     2  allocation latency
+     2  interleave index
+     2  writeback throughput
+     2  pagecache index
+     2  obj_to_index
+     2  write_latency
+     2  memory latency
+     2  read_latency
+     2  bits index
+     2  int latency
+     2  extfrag_index
+     2  enum damos_quota_goal_metric metric
+     2  damos_wmark_metric metric
+     2  damos_quota_goal_metric metric
+     2  damos_quota_goal_metric
+     2  damos_wmark_metric
+     2  enum damos_wmark_metric metric
+     2  ei_index
+     2  old_index
+     2  much complexity
+     2  too much complexity
+     2  internal index
+     2  major_to_index
+     2  increasing index
+     2  xfs_agnumber_t index
+     2  high index
+     2  cover index
+     2  low index
+     2  insertion index
+     2  stale index
+     2  target leaf index
+     2  adjust index
+     2  leaf entry index
+     2  source index
+     2  btree index
+     2  free entry index
+     2  llu index
+     2  uint32_t index
+     2  needed index
+     2  reverse mapping index
+     2  task_state_index
+     2  log_index
+     2  reverse index
+     2  moves index
+     2  discard_index
+     2  ref_index
+     2  bytes_index
+     2  stripe index
+     2  btrfs_set_inode_ref_index
+     2  btrfs_set_inode_index
+     2  fs index
+     2  cache_index
+     2  btrfs_readdir_delayed_dir_index
+     2  btrfs_delete_delayed_dir_index
+     2  BTRFS_DIR_START_INDEX
+     2  btrfs_should_delete_dir_index
+     2  add dir index
+     2  consecutive dir index
+     2  CONFIG_PRINTK_INDEX
+     2  tail index
+     2  pg_index
+     2  lots complexity
+     2  hash table index
+     2  buffer_index
+     2  also index
+     2  base_index
+     2  erofs_inode_chunk_index
+     2  meta_index
+     2  fragment_index
+     2  squashfs_dir_index
+     2  storing index
+     2  implements index
+     2  desired index
+     2  address index
+     2  base b+-tree index
+     2  uint index
+     2  returned index
+     2  validate index
+     2  s16 index
+     2  available entry index
+     2  DXD_INDEX
+     2  truncate index
+     2  data index
+     2  io throughput
+     2  sl_index
+     2  resizing churn
+     2  reduce resizing churn
+     2  contain index
+     2  wb_index
+     2  nfs4_fl_calc_ds_index
+     2  first_stripe_index
+     2  nfs4_fl_calc_j_index
+     2  LIndex
+     2  LVIndex
+     2  SIndex
+     2  TIndex
+     2  VIndex
+     2  compute index
+     2  writes index
+     2  since index
+     2  on-flash index
+     2  dbg_walk_index
+     2  ubifs index
+     2  removes index
+     2  point index
+     2  obsoleted index
+     2  overwriting index
+     2  layout index
+     2  collection index
+     2  min_index
+     2  size metric
+     2  ceph_metric
+     2  write latency
+     2  short index
+     2  BITMAP_OFFSET_SECTOR_INDEX
+     2  ntfs_index
+     2  another index
+     2  insert index
+     2  clusters index
+     2  go index
+     2  many index
+     2  how many index
+     2  intermediate index
+     2  like index
+     2  ext4_clear_feature_dir_index
+     2  higher index
+     2  split index
+     2  instead index
+     2  relative bit index
+     2  splitting index
+     2  associated index
+     2  disable inodes index
+     2  verify index
+     2  whiteout orphan index
+     2  cleanup orphan index
+     2  ovl_need_index
+     2  ovl_verify_index
+     2  directly index
+     2  ovl_lookup_index
+     2  CONFIG_OVERLAY_FS_INDEX
+     2  enable index
+     2  DialectIndex
+     2  IfIndex
+     2  subreq_debug_index
+     2  ntfs_delete_reparse_index
+     2  starting at index
+     2  maximum valid index
+     2  but complexity
+     2  setup index
+     2  LARGE_INDEX
+     2  sure index
+     2  describe index
+     2  ntfs_delete_object_id_index
+     2  particular index
+     2  static int index
+     2  trigger latency
+     2  add latency
+     2  rec at index
+     2  split_index
+     2  record at index
+     2  add index
+     2  disable coverage
+     2  kcov coverage
+     2  enable coverage
+     2  remote coverage
+     2  collecting coverage
+     2  header index
+     2  global cpu latency
+     2  both index
+     2  wait_index
+     2  saved_latency
+     2  report_latency
+     2  program index
+     2  printk_index
+     2  non-zero index
+     2  enum cpu_usage_stat index
+     2  cpu_usage_stat index
+     2  timing latency
+     2  large latency
+     2  application latency
+     2  provide latency
+     2  hurt application latency
+     2  demotion throughput
+     2  promotion throughput
+     2  effective latency
+     2  reduce throughput
+     2  flip index
+     2  memory access latency
+     2  srcu index
+     2  instruction index
+     2  frame index
+     2  blk_crypto_keyslot_index
+     2  calculated latency
+     2  tighter latency
+     2  paying debt
+     2  o latency
+     2  total latency
+     2  target latency
+     2  calculate latency
+     2  RQ_QOS_LATENCY
+     2  excessive latency
+     2  lowers throughput
+     2  low_latency
+     2  detrimental throughput
+     2  very high throughput
+     2  boosting throughput
+     2  device throughput
+     2  desired throughput
+     2  boosts throughput
+     2  guarantees throughput
+     2  lower throughput
+     2  maximum-possible throughput
+     2  main index
+     2  list latency
+     2  state latency
+     2  window index
+     2  memory window index
+     2  thread timer latency
+     2  thread latency
+     2  gpu index
+     2  technical debt
+     2  wakeup_latency
+     2  times latency
+     2  start latency
+     2  being index
+     2  trigger index
+     2  strict latency
+     2  increased throughput
+     2  potential latency
+     2  better coverage
+     2  rdma device index
+     2  rxe0 index
+     2  utilization metric
+     2  cpuinfo_transition_latency
+     2  idle state index
+     2  specify index
+     2  defines index
+     2  key performance metric
+     2  deduplication index
+     2  volume index
+     2  standard index
+     2  improves throughput
+     2  zero-based index
+     2  between index
+     2  observable latency
+     2  sensor index
+     2  improving latency
+     2  average command latency
+     2  transfers increases throughput
+     2  increases throughput
+     2  world_index
+     2  phy index
+     2  consumer index
+     2  producer index
+     2  maximizing throughput
+     2  devlink port index
+     2  system latency
+     2  adds extra latency
+     2  decreasing throughput
+     2  small packet latency
+     2  bulk throughput
+     2  performance latency
+     2  improve traffic throughput
+     2  traffic throughput
+     2  per-chip index
+     2  devm_gpiod_get_index
+     2  devm_of_phy_get_by_index
+     2  allows latency
+     2  multi_index
+     2  vcpu_index
+     2  gives index
+     2  integer index
+     2  tradeoff between latency
+     2  additional latency
+     2  field index
+     2  application index
+     2  slot content index
+     2  against index
+     2  setting index
+     2  reduces complexity
+     2  head_index
+     2  lwn kernel index
+     2  beginning at index
+     2  increase index
+     2  lowest invalid index
+     2  starting buffer index
+     2  menu index
+     2  where coverage
+     2  optimal throughput
+     2  also throughput
+     2  low noise density
+     2  noise density
+     2  hardware index
+     2  arm64_index
+     2  hugetlbpage_index
+     2  elf_hwcaps_index
+     2  amu_index
+     2  perf_index
+     2  filesystems_index
+     2  virtiofs_index
+     2  report metric
+     2  attribute name index
+     2  events metric
+## source: src/llvm (head nouns: metric, complexity, coverage, density, index, churn, debt, latency, throughput, coupling, cohesion, instability)
+     9  size_t index
+     8  returns index
+     8  return index
+     8  unsigned index
+     8  type index
+     7  at index
+     6  stream index
+     5  array index
+     5  getIndex
+     5  summary index
+     5  bit index
+     5  table index
+     4  invalid index
+     4  starting index
+     4  based index
+     4  current index
+     4  start index
+     4  frame index
+     4  additional complexity
+     4  SourceBasedCodeCoverage
+     4  size complexity
+     4  test coverage
+     4  specified index
+     3  loop index
+     3  findIndex
+     3  end index
+     3  up index
+     3  low latency
+     3  module summary index
+     3  decision coverage
+     3  name index
+     3  SanitizerCoverage
+     3  location coverage
+     3  second index
+     3  section index
+     3  flattened index
+     3  integer index
+     2  line coverage
+     2  LLVM_INDIVIDUAL_TEST_COVERAGE
+     2  LLVM_BUILD_INSTRUMENTED_COVERAGE
+     2  include index
+     2  bucket index
+     2  amortized complexity
+     2  OutputIndex
+     2  ptrdiff_t index
+     2  TypeAtIndex
+     2  compute index
+     2  c index
+     2  value index
+     2  valid index
+     2  InvalidIndex
+     2  space complexity
+     2  preorder index
+     2  vector index
+     2  constant pool index
+     2  pool index
+     2  full coverage
+     2  know index
+     2  symbol index
+     2  generates index
+     2  per-function coverage
+     2  operations index
+     2  storage bit index
+     2  provides index
+     2  entry index
+     2  arbitrary complexity
+     2  represents index
+     2  considerable additional complexity
+     2  zero-based index
+     2  source-based code coverage
+     2  good coverage
+     2  up coverage
+     2  module index
+     2  code complexity
+     2  FrameIndex
+     2  jump table index
+     2  i32 index
+     2  used index
+     2  combined summary index
+     2  buffer index
+     2  element index
+     2  instruction index
+     2  starting at index
+     2  gives index
+     2  argument index
+     2  SV_GroupIndex
+     2  byte index
+     2  let index
+     2  diagnostic name index
+     2  generate coverage
+     2  profile coverage
+     2  archive index
+     2  G_FRAME_INDEX
+     2  AddedComplexity
+     2  TypeIndex
+## source: src/cpython (head nouns: metric, complexity, coverage, density, index, churn, debt, latency, throughput, coupling, cohesion, instability)
+     6  return index
+     4  integer index
+     4  at index
+     3  package index
+     3  python package index
+     3  numeric index
+     2  accessed index
+     2  start index
+     2  def index
+     2  returns index
+     2  pos index
+     2  api index
+## source: src/postgres (head nouns: metric, complexity, coverage, density, index, churn, debt, latency, throughput, coupling, cohesion, instability)
+    38  create index
+    22  b-tree index
+    19  unique index
+    16  table index
+    14  gist index
+    13  gin index
+     8  create unique index
+     8  partial index
+     8  into index
+     8  different index
+     7  larger index
+     7  creating index
+     7  expression index
+     7  matching index
+     7  hash index
+     6  existing index
+     6  within index
+     6  pg_index
+     6  partitioned index
+     6  bitmap index
+     6  during index
+     5  support index
+     5  simple index
+     5  parent index
+     5  whether index
+     5  alter index
+     5  provides index
+     5  at index
+     5  but index
+     5  individual index
+     5  particular index
+     5  parallel index
+     5  entire index
+     5  brin index
+     5  since index
+     4  where index
+     4  int index
+     4  heap index
+     4  inverted index
+     4  pg_stat_progress_create_index
+     4  scanning index
+     4  btree index
+     4  key index
+     4  type index
+     4  about index
+     4  match index
+     4  remove index
+     4  scan index
+     4  regular index
+     4  once index
+     4  used index
+     4  starting index
+     3  generalized inverted index
+     3  search index
+     3  based index
+     3  range table index
+     3  rebuilding index
+     3  bottom-up index
+     3  might index
+     3  non-partial unique index
+     3  allow index
+     3  make index
+     3  removed index
+     3  separate index
+     3  character index
+     3  apply index
+     3  concurrent index
+     3  repeated index
+     3  stored index
+     3  up index
+     3  associated index
+     3  than index
+     3  standard index
+     3  network latency
+     3  inner index
+     3  summary index
+     3  transaction latency
+     3  underlying index
+     3  matches index
+     3  disable index
+     3  build index
+     3  specified index
+     3  reindex index
+     3  rebuild index
+     3  named index
+     3  equivalent index
+     2  sp-gist index
+     2  sequential index
+     2  assume index
+     2  complete coverage
+     2  full text index
+     2  text index
+     2  searching index
+     2  cover density
+     2  want index
+     2  building index
+     2  old index
+     2  perform index
+     2  fetched index
+     2  set index
+     2  deletes index
+     2  unique b-tree index
+     2  pg_depend_depender_index
+     2  pg_depend_reference_index
+     2  lossy index
+     2  across index
+     2  created index
+     2  cannot support index
+     2  put index
+     2  returning index
+     2  examples index
+     2  produces index
+     2  creates index
+     2  determined at index
+     2  extra complexity
+     2  identity index
+     2  connection latency
+     2  dead index
+     2  pg_cast_oid_index
+     2  target index
+     2  con_hash_index
+     2  see index
+     2  consider index
+     2  ordered index
+     2  store index
+     2  insert index
+     2  additional complexity
+     2  processing index
+     2  allows index
+     2  semantics index
+     2  true index
+     2  ordinary index
+     2  full index
+     2  making index
+     2  means index
+     2  columns index
+     2  additional index
+     2  update index
+     2  define index
+     2  declare index
+     2  available index
+     2  case index
+     2  needed index
+     2  multicolumn gist index
+     2  multicolumn gin index
+     2  guide index
+     2  partial unique index
+     2  through index
+     2  standard b-tree index
+     2  alterIndex
+     2  dropIndex
+     2  createIndex
+     2  catalog index
+     2  returns index
+     2  dropping index
+     2  Db_coverage
+     2  higher latency
+     2  pg_proc_proname_args_nsp_index
+     2  vacuuming index
+     2  pg_proc_oid_index
+     2  loading index
+     2  tuples index
+     2  r-tree index
+     2  add index
+     2  containing index
+     2  during initial index
+     2  initial index
+     2  invalid index
+     2  my_index
+     2  arbiter index
+     2  constraint index
+     2  pending index
+     2  create_index
+     2  non-concurrent index
+     2  marks index
+     2  alter_index
+     2  drop_index
+     2  array index
+     2  LockHashPartitionLockByIndex
+## source: src/redis (head nouns: metric, complexity, coverage, density, index, churn, debt, latency, throughput, coupling, cohesion, instability)
+    19  int index
+    13  long index
+    12  at index
+    10  mstime_t latency
+     7  time complexity
+     6  key_spec_index
+     6  bit index
+     5  zero-based index
+     4  table_index
+     4  listIndex
+     4  hotkeymetrics metric
+     4  kvstoreGetFairRandomDictIndex
+     4  element at index
+     4  compression_max_latency
+     4  KSPEC_BS_INDEX
+     4  unsigned int index
+     3  slot index
+     3  blocks_index
+     3  blessed-keys index
+     3  elements index
+     3  returns index
+     3  kvstoreGetNextNonEmptyDictIndex
+     3  kvstoreGetFirstNonEmptyDictIndex
+     3  clients_index
+     3  quicklistReplaceAtIndex
+     3  fwTreeFindIndex
+     3  cluster_require_full_coverage
+     3  current index
+     2  low latency
+     2  range index
+     2  range_index
+     2  bucket_index
+     2  bucket index
+     2  random index
+     2  advance index
+     2  REDISMODULE_KSPEC_BS_INDEX
+     2  byte index
+     2  specified zero-based index
+     2  blessed index
+     2  memory metric
+     2  ziplistIndex
+     2  argument index
+     2  intrinsic latency
+     2  max latency
+     2  uint64_t index
+     2  insert index
+     2  max index
+     2  next index
+     2  set index
+     2  invalid array index
+     2  array index
+     2  bit metric
+     2  per-stream metric
+     2  streamDistribMetric
+     2  per-group metric
+     2  kvstoreExpandShouldSkipDictIndex
+     2  dict index
+     2  kvstoreRandomShouldSkipDictIndex
+     2  kvstoreResizeShouldSkipDictIndex
+     2  kvstoreFindDictIndexByKeyIndex
+     2  size_t index
+     2  accessKeysShouldSkipDictIndex
+     2  negative index
+     2  measuring latency
+     2  constant index
+     2  invalid index
+     2  based index
+     2  long long index
+     2  edge index
+     2  matched edge index
+     2  inst_metric
+     2  sets metric
+     2  instantaneous metric
+     2  start index
+     2  specified index
+     2  argv index
+     2  hash index
+     2  member index
+     2  tree member index
+     2  __index
+     2  find index
+     2  we index
+     2  field_index
+     2  field index

@@ -1,0 +1,112 @@
+[
+ {
+  "name": "CAP_SYS_PTRACE",
+  "aliases": [
+   "SYS_PTRACE"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "CAP_WAKE_ALARM",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CAP_CHECKPOINT_RESTORE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CAP_FOWNER",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CAP_SYS_TIME",
+  "aliases": [
+   "SYS_TIME"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CAP_IPC_LOCK",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CAP_SYS_TTY_CONFIG",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CAP_AUDIT_CONTROL",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CAP_SETGID",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "CAP_FSETID",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CAP_IPC_OWNER",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CAP_AUDIT_WRITE",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CAP_BLOCK_SUSPEND",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CAP_SETUID",
+  "aliases": [
+   "SETUID"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "CAP_NET_BROADCAST",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CAP_SYS_MODULE",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CAP_LEASE",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CAP_LINUX_IMMUTABLE",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CAP_NET_BIND_SERVICE",
+  "aliases": [
+   "NET_BIND_SERVICE"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "CAP_NET_ADMIN",
+  "aliases": [
+   "NET_ADMIN"
+  ],
+  "tier": "Off-by-one"
+ }
+]

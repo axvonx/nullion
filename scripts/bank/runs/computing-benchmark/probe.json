@@ -1,0 +1,655 @@
+[
+ {
+  "name": "Geekbench",
+  "aliases": [
+   "geekbench 6",
+   "geekbench6",
+   "Geekbench 5",
+   "GB6"
+  ],
+  "sub_kind": "CPU and numeric",
+  "depth": "common"
+ },
+ {
+  "name": "LINPACK",
+  "aliases": [
+   "Linpack",
+   "linpack benchmark",
+   "LINPACK benchmark"
+  ],
+  "sub_kind": "CPU and numeric",
+  "depth": "common"
+ },
+ {
+  "name": "SPEC CPU",
+  "aliases": [
+   "SPEC CPU2017",
+   "SPECcpu",
+   "SPEC CPU 2006",
+   "spec cpu2006"
+  ],
+  "sub_kind": "CPU and numeric",
+  "depth": "common"
+ },
+ {
+  "name": "Cinebench",
+  "aliases": [
+   "cinebench r23",
+   "Cinebench R24",
+   "cine bench",
+   "CB R23"
+  ],
+  "sub_kind": "graphics and rendering",
+  "depth": "common"
+ },
+ {
+  "name": "3DMark",
+  "aliases": [
+   "3D Mark",
+   "3dmark",
+   "Futuremark 3DMark",
+   "Time Spy"
+  ],
+  "sub_kind": "graphics and rendering",
+  "depth": "common"
+ },
+ {
+  "name": "STREAM",
+  "aliases": [
+   "stream benchmark",
+   "STREAM benchmark",
+   "McCalpin STREAM"
+  ],
+  "sub_kind": "memory and storage",
+  "depth": "common"
+ },
+ {
+  "name": "Dhrystone",
+  "aliases": [
+   "dhrystone benchmark",
+   "Dhrystone MIPS",
+   "dhry"
+  ],
+  "sub_kind": "CPU and numeric",
+  "depth": "common"
+ },
+ {
+  "name": "Prime95",
+  "aliases": [
+   "prime 95",
+   "Prime95 torture test",
+   "mprime",
+   "GIMPS"
+  ],
+  "sub_kind": "stress and reliability",
+  "depth": "common"
+ },
+ {
+  "name": "MemTest86",
+  "aliases": [
+   "memtest86",
+   "Memtest86+",
+   "memtest",
+   "memtest86 plus"
+  ],
+  "sub_kind": "stress and reliability",
+  "depth": "common"
+ },
+ {
+  "name": "TPC-C",
+  "aliases": [
+   "TPCC",
+   "tpc c",
+   "TPC C benchmark",
+   "tpcc"
+  ],
+  "sub_kind": "databases and transactions",
+  "depth": "common"
+ },
+ {
+  "name": "pgbench",
+  "aliases": [
+   "pg bench",
+   "PgBench",
+   "postgres pgbench",
+   "pgbench tool"
+  ],
+  "sub_kind": "databases and transactions",
+  "depth": "common"
+ },
+ {
+  "name": "iperf",
+  "aliases": [
+   "iperf3",
+   "iPerf",
+   "iperf2",
+   "iperf 3"
+  ],
+  "sub_kind": "network and web",
+  "depth": "common"
+ },
+ {
+  "name": "MLPerf",
+  "aliases": [
+   "ML Perf",
+   "mlperf inference",
+   "MLCommons MLPerf",
+   "mlperf training"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "common"
+ },
+ {
+  "name": "MMLU",
+  "aliases": [
+   "Massive Multitask Language Understanding",
+   "mmlu benchmark",
+   "MMLU-Pro"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "common"
+ },
+ {
+  "name": "HumanEval",
+  "aliases": [
+   "human eval",
+   "OpenAI HumanEval",
+   "humaneval benchmark",
+   "HumanEval+"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "common"
+ },
+ {
+  "name": "Whetstone",
+  "aliases": [
+   "whetstone benchmark",
+   "Whetstone MFLOPS",
+   "Whets"
+  ],
+  "sub_kind": "CPU and numeric",
+  "depth": "mid"
+ },
+ {
+  "name": "CoreMark",
+  "aliases": [
+   "coremark",
+   "CoreMark benchmark",
+   "EEMBC CoreMark"
+  ],
+  "sub_kind": "embedded and mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "Octane",
+  "aliases": [
+   "Octane benchmark",
+   "JavaScript Octane",
+   "Google Octane",
+   "octane 2"
+  ],
+  "sub_kind": "embedded and mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "JetStream",
+  "aliases": [
+   "JetStream 2",
+   "JetStream benchmark",
+   "jetstream2",
+   "WebKit JetStream"
+  ],
+  "sub_kind": "embedded and mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "AnTuTu",
+  "aliases": [
+   "antutu",
+   "AnTuTu benchmark",
+   "Antutu Benchmark",
+   "AnTuTu 10"
+  ],
+  "sub_kind": "embedded and mobile",
+  "depth": "mid"
+ },
+ {
+  "name": "fio",
+  "aliases": [
+   "Flexible I/O Tester",
+   "fio benchmark",
+   "flexible io tester",
+   "fio tool"
+  ],
+  "sub_kind": "memory and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "IOzone",
+  "aliases": [
+   "iozone",
+   "IOZone",
+   "io zone",
+   "IOzone benchmark"
+  ],
+  "sub_kind": "memory and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "Phoronix Test Suite",
+  "aliases": [
+   "PTS",
+   "phoronix",
+   "phoronix-test-suite",
+   "Phoronix benchmark"
+  ],
+  "sub_kind": "memory and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "stress-ng",
+  "aliases": [
+   "stress ng",
+   "stressng",
+   "stress-ng tool",
+   "stress NG"
+  ],
+  "sub_kind": "stress and reliability",
+  "depth": "mid"
+ },
+ {
+  "name": "Unigine Superposition",
+  "aliases": [
+   "Superposition",
+   "superposition benchmark",
+   "Unigine Superposition benchmark",
+   "Superposition 4K"
+  ],
+  "sub_kind": "graphics and rendering",
+  "depth": "mid"
+ },
+ {
+  "name": "GFXBench",
+  "aliases": [
+   "GFX Bench",
+   "gfxbench",
+   "GFXBench 5",
+   "GFXBench benchmark"
+  ],
+  "sub_kind": "graphics and rendering",
+  "depth": "mid"
+ },
+ {
+  "name": "SPECviewperf",
+  "aliases": [
+   "SPEC Viewperf",
+   "viewperf",
+   "SPECviewperf 2020",
+   "SPEC ViewPerf"
+  ],
+  "sub_kind": "graphics and rendering",
+  "depth": "mid"
+ },
+ {
+  "name": "TPC-H",
+  "aliases": [
+   "TPCH",
+   "tpc h",
+   "TPC-H benchmark",
+   "tpch"
+  ],
+  "sub_kind": "databases and transactions",
+  "depth": "mid"
+ },
+ {
+  "name": "sysbench",
+  "aliases": [
+   "sys bench",
+   "sysbench tool",
+   "Peter Zaitsev sysbench",
+   "sysbench benchmark"
+  ],
+  "sub_kind": "databases and transactions",
+  "depth": "mid"
+ },
+ {
+  "name": "YCSB",
+  "aliases": [
+   "Yahoo Cloud Serving Benchmark",
+   "ycsb benchmark",
+   "ycsb tool",
+   "Yahoo YCSB"
+  ],
+  "sub_kind": "databases and transactions",
+  "depth": "mid"
+ },
+ {
+  "name": "netperf",
+  "aliases": [
+   "net perf",
+   "netperf benchmark",
+   "NetPerf",
+   "netperf tool"
+  ],
+  "sub_kind": "network and web",
+  "depth": "mid"
+ },
+ {
+  "name": "wrk",
+  "aliases": [
+   "wrk HTTP benchmark",
+   "wrk tool",
+   "wrk benchmark",
+   "wrk2"
+  ],
+  "sub_kind": "network and web",
+  "depth": "mid"
+ },
+ {
+  "name": "GLUE",
+  "aliases": [
+   "GLUE benchmark",
+   "General Language Understanding Evaluation",
+   "glue nlp benchmark"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "mid"
+ },
+ {
+  "name": "BIG-bench",
+  "aliases": [
+   "BIG bench",
+   "BigBench",
+   "big-bench",
+   "Beyond the Imitation Game benchmark"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "mid"
+ },
+ {
+  "name": "HPL",
+  "aliases": [
+   "High Performance Linpack",
+   "HPL benchmark",
+   "hpl linpack",
+   "High-Performance Linpack"
+  ],
+  "sub_kind": "quantum and HPC",
+  "depth": "mid"
+ },
+ {
+  "name": "NAS Parallel Benchmarks",
+  "aliases": [
+   "NPB",
+   "NAS PB",
+   "NAS benchmarks",
+   "NPB suite"
+  ],
+  "sub_kind": "CPU and numeric",
+  "depth": "deep"
+ },
+ {
+  "name": "Livermore Loops",
+  "aliases": [
+   "Lawrence Livermore Loops",
+   "livermore loops benchmark",
+   "LFK",
+   "Livermore kernels"
+  ],
+  "sub_kind": "CPU and numeric",
+  "depth": "deep"
+ },
+ {
+  "name": "lmbench",
+  "aliases": [
+   "lmbench3",
+   "LMbench",
+   "lmbench benchmark",
+   "McVoy lmbench"
+  ],
+  "sub_kind": "memory and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Bonnie++",
+  "aliases": [
+   "bonnie++",
+   "Bonnie plus plus",
+   "bonnie",
+   "Bonnie++ benchmark"
+  ],
+  "sub_kind": "memory and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "SPEC SFS",
+  "aliases": [
+   "SPECsfs2014",
+   "SPEC SFS 2014",
+   "SPECsfs",
+   "SFS2014"
+  ],
+  "sub_kind": "memory and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Iometer",
+  "aliases": [
+   "IOmeter",
+   "iometer benchmark",
+   "Iometer storage benchmark",
+   "IOMeter"
+  ],
+  "sub_kind": "memory and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "TPC-DS",
+  "aliases": [
+   "TPCDS",
+   "tpc ds",
+   "TPC-DS benchmark",
+   "tpcds"
+  ],
+  "sub_kind": "databases and transactions",
+  "depth": "deep"
+ },
+ {
+  "name": "TPC-E",
+  "aliases": [
+   "TPCE",
+   "tpc e",
+   "TPC-E benchmark",
+   "tpce"
+  ],
+  "sub_kind": "databases and transactions",
+  "depth": "deep"
+ },
+ {
+  "name": "HammerDB",
+  "aliases": [
+   "Hammer DB",
+   "hammerdb benchmark",
+   "HammerDB TPC-C",
+   "hammerdb tool"
+  ],
+  "sub_kind": "databases and transactions",
+  "depth": "deep"
+ },
+ {
+  "name": "SPECjbb",
+  "aliases": [
+   "SPEC jbb",
+   "SPECjbb2015",
+   "SPEC JBB",
+   "specjbb benchmark"
+  ],
+  "sub_kind": "network and web",
+  "depth": "deep"
+ },
+ {
+  "name": "SPECweb",
+  "aliases": [
+   "SPECweb2009",
+   "SPEC web",
+   "SPECweb2005",
+   "SPECweb benchmark"
+  ],
+  "sub_kind": "network and web",
+  "depth": "deep"
+ },
+ {
+  "name": "ttcp",
+  "aliases": [
+   "TTCP",
+   "ttcp benchmark",
+   "test TCP",
+   "ttcp tool"
+  ],
+  "sub_kind": "network and web",
+  "depth": "deep"
+ },
+ {
+  "name": "Unigine Heaven",
+  "aliases": [
+   "Heaven benchmark",
+   "Unigine Heaven Benchmark",
+   "heaven",
+   "Unigine Heaven 4.0"
+  ],
+  "sub_kind": "graphics and rendering",
+  "depth": "deep"
+ },
+ {
+  "name": "EEMBC",
+  "aliases": [
+   "EEMBC benchmark",
+   "EEMBC suite",
+   "Embedded Microprocessor Benchmark Consortium",
+   "EEMBC MultiBench"
+  ],
+  "sub_kind": "embedded and mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "Vellamo",
+  "aliases": [
+   "Vellamo benchmark",
+   "Vellamo 3",
+   "Qualcomm Vellamo",
+   "vellamo mobile benchmark"
+  ],
+  "sub_kind": "embedded and mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "Kraken",
+  "aliases": [
+   "Kraken benchmark",
+   "Mozilla Kraken",
+   "Kraken JavaScript benchmark",
+   "kraken.js"
+  ],
+  "sub_kind": "embedded and mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "SunSpider",
+  "aliases": [
+   "Sunspider",
+   "SunSpider benchmark",
+   "sunspider javascript benchmark",
+   "SunSpider 1.0"
+  ],
+  "sub_kind": "embedded and mobile",
+  "depth": "deep"
+ },
+ {
+  "name": "DAWNBench",
+  "aliases": [
+   "DAWN Bench",
+   "dawnbench",
+   "Stanford DAWNBench",
+   "DAWN benchmark"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "deep"
+ },
+ {
+  "name": "SuperGLUE",
+  "aliases": [
+   "Super GLUE",
+   "superglue benchmark",
+   "SuperGLUE NLP benchmark",
+   "Super-GLUE"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "deep"
+ },
+ {
+  "name": "ILSVRC",
+  "aliases": [
+   "ImageNet ILSVRC",
+   "ImageNet Large Scale Visual Recognition Challenge",
+   "ILSVRC 2012",
+   "ImageNet challenge"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "deep"
+ },
+ {
+  "name": "HPCG",
+  "aliases": [
+   "High Performance Conjugate Gradient",
+   "HPCG benchmark",
+   "hpcg",
+   "HPCG Top500 benchmark"
+  ],
+  "sub_kind": "quantum and HPC",
+  "depth": "deep"
+ },
+ {
+  "name": "Graph500",
+  "aliases": [
+   "Graph 500",
+   "graph500 benchmark",
+   "Graph500 BFS",
+   "graph 500 benchmark"
+  ],
+  "sub_kind": "quantum and HPC",
+  "depth": "deep"
+ },
+ {
+  "name": "HPCC",
+  "aliases": [
+   "HPC Challenge",
+   "HPC Challenge benchmark",
+   "HPCC benchmark",
+   "hpcc suite"
+  ],
+  "sub_kind": "quantum and HPC",
+  "depth": "deep"
+ },
+ {
+  "name": "SPEC MPI2007",
+  "aliases": [
+   "SPEC MPI",
+   "SPECmpi2007",
+   "SPEC MPI 2007",
+   "specmpi"
+  ],
+  "sub_kind": "quantum and HPC",
+  "depth": "deep"
+ },
+ {
+  "name": "QASMBench",
+  "aliases": [
+   "QASM Bench",
+   "qasmbench",
+   "QASMBench quantum benchmark",
+   "QASM benchmark suite"
+  ],
+  "sub_kind": "quantum and HPC",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,515 @@
+[
+ {
+  "name": "Cortex-A53",
+  "aliases": [
+   "A53",
+   "Cortex A53"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "common"
+ },
+ {
+  "name": "Cortex-A72",
+  "aliases": [
+   "A72",
+   "Cortex A72"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "common"
+ },
+ {
+  "name": "Cortex-A78",
+  "aliases": [
+   "A78",
+   "Cortex A78"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "common"
+ },
+ {
+  "name": "Cortex-A9",
+  "aliases": [
+   "A9",
+   "Cortex A9"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "common"
+ },
+ {
+  "name": "Cortex-A55",
+  "aliases": [
+   "A55",
+   "Cortex A55"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "common"
+ },
+ {
+  "name": "Cortex-A76",
+  "aliases": [
+   "A76",
+   "Cortex A76"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "common"
+ },
+ {
+  "name": "Cortex-A8",
+  "aliases": [
+   "A8",
+   "Cortex A8"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "common"
+ },
+ {
+  "name": "Cortex-M0",
+  "aliases": [
+   "M0",
+   "Cortex M0"
+  ],
+  "sub_kind": "Cortex-M microcontroller cores",
+  "depth": "common"
+ },
+ {
+  "name": "Cortex-M3",
+  "aliases": [
+   "M3",
+   "Cortex M3"
+  ],
+  "sub_kind": "Cortex-M microcontroller cores",
+  "depth": "common"
+ },
+ {
+  "name": "Cortex-M4",
+  "aliases": [
+   "M4",
+   "Cortex M4"
+  ],
+  "sub_kind": "Cortex-M microcontroller cores",
+  "depth": "common"
+ },
+ {
+  "name": "Cortex-M7",
+  "aliases": [
+   "M7",
+   "Cortex M7"
+  ],
+  "sub_kind": "Cortex-M microcontroller cores",
+  "depth": "common"
+ },
+ {
+  "name": "Cortex-R5",
+  "aliases": [
+   "R5",
+   "Cortex R5"
+  ],
+  "sub_kind": "Cortex-R real-time cores",
+  "depth": "common"
+ },
+ {
+  "name": "Cortex-X1",
+  "aliases": [
+   "X1",
+   "Cortex X1"
+  ],
+  "sub_kind": "Cortex-X performance cores",
+  "depth": "common"
+ },
+ {
+  "name": "ARM7TDMI",
+  "aliases": [
+   "ARM7",
+   "ARM7 TDMI"
+  ],
+  "sub_kind": "Classic ARM cores",
+  "depth": "common"
+ },
+ {
+  "name": "StrongARM",
+  "aliases": [
+   "Strong ARM"
+  ],
+  "sub_kind": "Early licensed ARM cores",
+  "depth": "common"
+ },
+ {
+  "name": "Cortex-A57",
+  "aliases": [
+   "A57",
+   "Cortex A57"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Cortex-A15",
+  "aliases": [
+   "A15",
+   "Cortex A15"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Cortex-A7",
+  "aliases": [
+   "A7",
+   "Cortex A7"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Cortex-A73",
+  "aliases": [
+   "A73",
+   "Cortex A73"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Cortex-A710",
+  "aliases": [
+   "A710",
+   "Cortex A710"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Cortex-A5",
+  "aliases": [
+   "A5",
+   "Cortex A5"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Cortex-X4",
+  "aliases": [
+   "X4",
+   "Cortex X4"
+  ],
+  "sub_kind": "Cortex-X performance cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Cortex-R52",
+  "aliases": [
+   "R52",
+   "Cortex R52"
+  ],
+  "sub_kind": "Cortex-R real-time cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Cortex-R4",
+  "aliases": [
+   "R4",
+   "Cortex R4"
+  ],
+  "sub_kind": "Cortex-R real-time cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Cortex-M33",
+  "aliases": [
+   "M33",
+   "Cortex M33"
+  ],
+  "sub_kind": "Cortex-M microcontroller cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Cortex-M55",
+  "aliases": [
+   "M55",
+   "Cortex M55"
+  ],
+  "sub_kind": "Cortex-M microcontroller cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Neoverse N1",
+  "aliases": [
+   "N1",
+   "Ampere N1"
+  ],
+  "sub_kind": "Neoverse server and infrastructure cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Neoverse N2",
+  "aliases": [
+   "N2"
+  ],
+  "sub_kind": "Neoverse server and infrastructure cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Neoverse V1",
+  "aliases": [
+   "V1"
+  ],
+  "sub_kind": "Neoverse server and infrastructure cores",
+  "depth": "mid"
+ },
+ {
+  "name": "ARM9TDMI",
+  "aliases": [
+   "ARM9",
+   "ARM9 TDMI"
+  ],
+  "sub_kind": "Classic ARM cores",
+  "depth": "mid"
+ },
+ {
+  "name": "ARM926EJ-S",
+  "aliases": [
+   "ARM926",
+   "ARM926EJS"
+  ],
+  "sub_kind": "Classic ARM cores",
+  "depth": "mid"
+ },
+ {
+  "name": "ARM1176JZF-S",
+  "aliases": [
+   "ARM1176",
+   "ARM11"
+  ],
+  "sub_kind": "Classic ARM cores",
+  "depth": "mid"
+ },
+ {
+  "name": "XScale",
+  "aliases": [
+   "X-Scale",
+   "Intel XScale"
+  ],
+  "sub_kind": "Early licensed ARM cores",
+  "depth": "mid"
+ },
+ {
+  "name": "Kryo",
+  "aliases": [
+   "Qualcomm Kryo"
+  ],
+  "sub_kind": "Custom ARM-architecture cores from licensees",
+  "depth": "mid"
+ },
+ {
+  "name": "Firestorm",
+  "aliases": [
+   "Apple Firestorm"
+  ],
+  "sub_kind": "Custom ARM-architecture cores from licensees",
+  "depth": "mid"
+ },
+ {
+  "name": "ARM1",
+  "aliases": [
+   "ARM 1"
+  ],
+  "sub_kind": "Classic ARM cores",
+  "depth": "deep"
+ },
+ {
+  "name": "ARM2",
+  "aliases": [
+   "ARM 2"
+  ],
+  "sub_kind": "Classic ARM cores",
+  "depth": "deep"
+ },
+ {
+  "name": "ARM3",
+  "aliases": [
+   "ARM 3"
+  ],
+  "sub_kind": "Classic ARM cores",
+  "depth": "deep"
+ },
+ {
+  "name": "ARM6",
+  "aliases": [
+   "ARM 6"
+  ],
+  "sub_kind": "Classic ARM cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Icestorm",
+  "aliases": [
+   "Apple Icestorm"
+  ],
+  "sub_kind": "Custom ARM-architecture cores from licensees",
+  "depth": "deep"
+ },
+ {
+  "name": "Carmel",
+  "aliases": [
+   "Nvidia Carmel"
+  ],
+  "sub_kind": "Custom ARM-architecture cores from licensees",
+  "depth": "deep"
+ },
+ {
+  "name": "Cortex-X2",
+  "aliases": [
+   "X2",
+   "Cortex X2"
+  ],
+  "sub_kind": "Cortex-X performance cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Cortex-X3",
+  "aliases": [
+   "X3",
+   "Cortex X3"
+  ],
+  "sub_kind": "Cortex-X performance cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Cortex-A520",
+  "aliases": [
+   "A520",
+   "Cortex A520"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Cortex-A510",
+  "aliases": [
+   "A510",
+   "Cortex A510"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Cortex-A32",
+  "aliases": [
+   "A32",
+   "Cortex A32"
+  ],
+  "sub_kind": "Cortex-A application cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Neoverse V2",
+  "aliases": [
+   "V2"
+  ],
+  "sub_kind": "Neoverse server and infrastructure cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Neoverse N3",
+  "aliases": [
+   "N3"
+  ],
+  "sub_kind": "Neoverse server and infrastructure cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Cortex-R7",
+  "aliases": [
+   "R7",
+   "Cortex R7"
+  ],
+  "sub_kind": "Cortex-R real-time cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Cortex-R8",
+  "aliases": [
+   "R8",
+   "Cortex R8"
+  ],
+  "sub_kind": "Cortex-R real-time cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Cortex-M1",
+  "aliases": [
+   "M1",
+   "Cortex M1"
+  ],
+  "sub_kind": "Cortex-M microcontroller cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Cortex-M23",
+  "aliases": [
+   "M23",
+   "Cortex M23"
+  ],
+  "sub_kind": "Cortex-M microcontroller cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Cortex-M85",
+  "aliases": [
+   "M85",
+   "Cortex M85"
+  ],
+  "sub_kind": "Cortex-M microcontroller cores",
+  "depth": "deep"
+ },
+ {
+  "name": "ARM1136JF-S",
+  "aliases": [
+   "ARM1136"
+  ],
+  "sub_kind": "Classic ARM cores",
+  "depth": "deep"
+ },
+ {
+  "name": "Denver",
+  "aliases": [
+   "Nvidia Denver"
+  ],
+  "sub_kind": "Custom ARM-architecture cores from licensees",
+  "depth": "deep"
+ },
+ {
+  "name": "Mongoose",
+  "aliases": [
+   "Exynos M1",
+   "Samsung Mongoose"
+  ],
+  "sub_kind": "Custom ARM-architecture cores from licensees",
+  "depth": "deep"
+ },
+ {
+  "name": "Swift",
+  "aliases": [
+   "Apple Swift"
+  ],
+  "sub_kind": "Custom ARM-architecture cores from licensees",
+  "depth": "deep"
+ },
+ {
+  "name": "Cyclone",
+  "aliases": [
+   "Apple Cyclone"
+  ],
+  "sub_kind": "Custom ARM-architecture cores from licensees",
+  "depth": "deep"
+ },
+ {
+  "name": "Monsoon",
+  "aliases": [
+   "Apple Monsoon"
+  ],
+  "sub_kind": "Custom ARM-architecture cores from licensees",
+  "depth": "deep"
+ }
+]

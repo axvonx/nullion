@@ -1,0 +1,102 @@
+{
+ "syslog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real crate for Unix syslog; niche enough for specialist tier."
+ },
+ "gimli": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real DWARF-reading crate used by backtrace and debugging tools; specialist tier fits."
+ },
+ "vcpkg": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real crate for locating native libraries via vcpkg; specialist tier fits."
+ },
+ "portable-pty": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real pseudo-terminal crate from the WezTerm ecosystem; specialist tier fits."
+ },
+ "regex-automata": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real crate underlying the regex engine; internals-level tier fits."
+ },
+ "lru-slab": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real crate from the quinn ecosystem; deep-internals tier fits."
+ },
+ "mail-parser": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real crate, but a niche mail parser is closer to specialist tier than deep internals."
+ },
+ "libbpf-rs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Rust bindings for libbpf; specialist tier fits."
+ },
+ "calamine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real spreadsheet-reading crate; specialist tier fits."
+ },
+ "v_htmlescape": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real but small HTML-escaping crate that many web developers encounter, so heisenbug is too deep."
+ },
+ "globset": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real glob-matching crate from BurntSushi/ripgrep; specialist tier fits."
+ },
+ "intrusive-collections": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real crate for intrusive data structures; deep-internals tier fits."
+ },
+ "json5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real JSON5 parser crate; specialist tier fits."
+ },
+ "base64": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real and widely used encoding crate; NPE tier fits many developers knowing it."
+ },
+ "roaring": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real roaring bitmap crate; deep-internals tier fits."
+ },
+ "wasm-bindgen": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real and widely used Rust/WebAssembly crate; NPE tier fits."
+ },
+ "matchit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real URL router crate used by axum; specialist tier fits."
+ },
+ "stable_deref_trait": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real crate that defines the StableDeref trait; specialist tier fits."
+ },
+ "zmq": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Rust ZeroMQ binding crate; specialist tier fits."
+ },
+ "event-listener": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real crate from smol-rs for event notification; specialist tier fits."
+ }
+}

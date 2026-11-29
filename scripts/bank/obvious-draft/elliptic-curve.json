@@ -1,0 +1,43 @@
+[
+ {
+  "name": "P-256",
+  "aliases": [
+   "secp256r1",
+   "prime256v1",
+   "NIST P256"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "secp256k1",
+  "aliases": [
+   "SECP256K1",
+   "sec p256k1"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Curve25519",
+  "aliases": [
+   "curve25519",
+   "Curve 25519"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "P-384",
+  "aliases": [
+   "secp384r1",
+   "NIST P384"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "P-521",
+  "aliases": [
+   "secp521r1",
+   "NIST P521"
+  ],
+  "tier": "npe"
+ }
+]

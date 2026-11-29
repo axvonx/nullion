@@ -1,0 +1,115 @@
+[
+ {
+  "name": "Forbes coefficient",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Russell-Rao coefficient",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Jaro",
+  "aliases": [
+   "Jaro distance",
+   "Jaro similarity"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Needleman-Wunsch",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Hamann coefficient",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Local alignment kernel",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "String subsequence kernel",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Waterman-Eggert",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ochiai coefficient",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Gotoh's algorithm",
+  "aliases": [
+   "Gotoh"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Lowrance-Wagner distance",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Bray-Curtis dissimilarity",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Profile kernel",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Normalized compression distance",
+  "aliases": [
+   "NCD"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Longest common substring",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Normalized information distance",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Damerau-Levenshtein distance",
+  "aliases": [
+   "Damerau–Levenshtein distance",
+   "DamerauLevenshtein"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Jaro-Winkler",
+  "aliases": [
+   "Jaro–Winkler distance",
+   "Jaro-Winkler distance"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Braun-Blanquet coefficient",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kulczynski coefficient",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

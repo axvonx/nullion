@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py socket-address-family sample  [0s, exit 0]
+socket-address-family: sampled 20 of 57 unconfirmed answers -> scripts/bank/mined/socket-address-family/sample.json
+
+--- haiku call, 27s, exit 0, prompt 6352 chars, stdout 3135 chars
+_UNIX": {"member": true, "tier_ok": true, "why": "Linux and BSD socket.h define AF_UNIX (AF_LOCAL). Off-by-one is right for the most common local family."},"AF_DECnet": {"member": true, "tier_ok": true, "why": "Linux socket.h defines AF_DECnet (12). Leak matches the scope example for legacy suites."},"AF_LAT": {"member": false, "tier_ok": true, "why": "I cannot confirm that AF_LAT is defined in any Linux or BSD socket header, so I am not certain it exists. The tier would fit if it did."},"AF_HYLINK": {"member": true, "tier_ok": true, "why": "The 4.4BSD socket.h defines AF_HYLINK (15) for NSC Hyperchannel. Heisenbug fits."},"AF_CAIF": {"member": true, "tier_ok": true, "why": "Linux socket.h defines AF_CAIF (37), the Ericsson modem-to-host family. Heisenbug fits."},"AF_KEY": {"member": true, "tier_ok": true, "why": "Linux socket.h defines AF_KEY (15) for PF_KEYv2 IPsec key management. The Null pointer exception tier matches the scope example."},"AF_PUP": {"member": true, "tier_ok": true, "why": "The BSD socket.h defines AF_PUP (4) for Xerox PUP protocols. Heisenbug fits."},"AF_MCTP": {"member": true, "tier_ok": true, "why": "Linux socket.h defines AF_MCTP (45), the Management Component Transport Protocol family. Heisenbug fits."},"AF_ISDN": {"member": true, "tier_ok": true, "why": "Linux socket.h defines AF_ISDN (34). Leak matches the scope example."},"AF_ASH": {"member": true, "tier_ok": true, "why": "Linux socket.h defines AF_ASH (18) for the Ash protocol. Heisenbug fits."}}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py socket-address-family score  [0s, exit 0]
+socket-address-family: precision 90% (18/20), tier ok 17/20
+

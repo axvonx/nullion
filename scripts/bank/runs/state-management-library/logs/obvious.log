@@ -1,0 +1,43 @@
+--- haiku call, 17s, exit 0, prompt 4768 chars, stdout 1270 chars
+[01:14:18] ```json
+[
+  {"name": "Redux", "aliases": ["Redux.js", "ReduxJS"], "tier": "off-by-one"},
+  {"name": "MobX", "aliases": ["MobX.js"], "tier": "off-by-one"},
+  {"name": "Zustand", "aliases": ["zustand.js"], "tier": "off-by-one"},
+  {"name": "Vuex", "aliases": ["vuex.js"], "tier": "off-by-one"},
+  {"name": "Pinia", "aliases": ["pinia.js"], "tier": "off-by-one"},
+  {"name": "Flux", "aliases": ["Facebook Flux"], "tier": "off-by-one"},
+  {"name": "Redux Toolkit", "aliases": ["RTK", "redux-toolkit"], "tier": "npe"},
+  {"name": "Effector", "aliases": ["effector.js"], "tier": "npe"},
+  {"name": "TanStack Query", "aliases": ["React Query", "react-query"], "tier": "npe"},
+  {"name": "Apollo Client", "aliases": ["Apollo", "Apollo GraphQL client"], "tier": "npe"},
+  {"name": "Recoil", "aliases": ["Recoil.js"], "tier": "npe"},
+  {"name": "Jotai", "aliases": ["jotai.js"], "tier": "npe"},
+  {"name": "NgRx", "aliases": ["@ngrx/store", "ngrx"], "tier": "npe"},
+  {"name": "XState", "aliases": ["xstate", "XState.js"], "tier": "npe"},
+  {"name": "SWR", "aliases": ["Vercel SWR", "swr.js"], "tier": "npe"},
+  {"name": "Valtio", "aliases": ["valtio.js"], "tier": "npe"},
+  {"name": "Elm Architecture", "aliases": ["The Elm Architecture", "TEA"], "tier": "npe"}
+]
+```
+
+
+!!! attempt 1 rejected: ValueError: expected a JSON list of 5 to 10 answer groups
+--- haiku call, 11s, exit 0, prompt 4916 chars, stdout 730 chars
+[01:14:29] [
+  {"name": "Redux", "aliases": ["Redux.js", "ReduxJS"], "tier": "off-by-one"},
+  {"name": "MobX", "aliases": ["mobx.js"], "tier": "off-by-one"},
+  {"name": "Zustand", "aliases": ["zustand.js"], "tier": "off-by-one"},
+  {"name": "Vuex", "aliases": ["Vuex.js"], "tier": "off-by-one"},
+  {"name": "Pinia", "aliases": ["Pinia.js"], "tier": "off-by-one"},
+  {"name": "Flux", "aliases": ["Facebook Flux"], "tier": "off-by-one"},
+  {"name": "TanStack Query", "aliases": ["React Query", "react-query", "Tanstack"], "tier": "off-by-one"},
+  {"name": "Recoil", "aliases": ["Recoil.js"], "tier": "npe"},
+  {"name": "Jotai", "aliases": ["jotai.js"], "tier": "npe"},
+  {"name": "NgRx", "aliases": ["ngrx store"], "tier": "npe"}
+]
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py state-management-library  [0s, exit 0]
+state-management-library: 9 aliases, 1 new answers, 0 promoted from the Inbox
+

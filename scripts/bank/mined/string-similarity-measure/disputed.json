@@ -1,0 +1,210 @@
+[
+ {
+  "name": "OSA distance",
+  "a": {
+   "name": "OSA distance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rapidfuzz/RapidFuzz/src/rapidfuzz/distance: OSA",
+   "why": "optimal string alignment, a restricted Damerau variant that rapidfuzz ships as its own metric; specialists only"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dice-Sørensen coefficient",
+  "a": {
+   "name": "Dice-Sørensen coefficient",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category:Similarity measures: Dice-Sørensen coefficient",
+   "why": "the bigram Dice measure used in text matching; many programmers know it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Optimal string alignment distance",
+  "a": null,
+  "b": {
+   "name": "Optimal string alignment distance",
+   "aliases": [
+    "OSA"
+   ],
+   "judge": "leak",
+   "evidence": "rapidfuzz distance OSA module",
+   "why": "restricted Damerau variant"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sorensen-Dice coefficient",
+  "a": null,
+  "b": {
+   "name": "Sorensen-Dice coefficient",
+   "aliases": [
+    "Dice coefficient"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Similarity measures: Dice-Sørensen coefficient",
+   "why": "bigram-style set overlap"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lee distance",
+  "a": null,
+  "b": {
+   "name": "Lee distance",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Similarity measures: Lee distance",
+   "why": "symbol-wise metric over Z4 strings"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Needleman-Wunsch",
+  "a": null,
+  "b": {
+   "name": "Needleman-Wunsch",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "global alignment score"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Smith-Waterman",
+  "a": null,
+  "b": {
+   "name": "Smith-Waterman",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "local alignment score"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gotoh's affine-gap alignment",
+  "a": null,
+  "b": {
+   "name": "Gotoh's affine-gap alignment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "affine gap alignment"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Monge-Elkan",
+  "a": null,
+  "b": {
+   "name": "Monge-Elkan",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "hybrid token-level measure"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Soft TF-IDF",
+  "a": null,
+  "b": {
+   "name": "Soft TF-IDF",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "TF-IDF with fuzzy token matching"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sift4",
+  "a": null,
+  "b": {
+   "name": "Sift4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "fast approximate edit distance"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bag distance",
+  "a": null,
+  "b": {
+   "name": "Bag distance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "character multiset difference"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ochiai coefficient",
+  "a": null,
+  "b": {
+   "name": "Ochiai coefficient",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "cosine-style set overlap"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Editex",
+  "a": null,
+  "b": {
+   "name": "Editex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "letter-group edit costs"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "q-gram distance",
+  "a": null,
+  "b": {
+   "name": "q-gram distance",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "counts shared q-grams"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Normalized compression distance",
+  "a": null,
+  "b": {
+   "name": "Normalized compression distance",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "compressor-based similarity"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Strike a Match",
+  "a": null,
+  "b": {
+   "name": "Strike a Match",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Simon White's bigram Dice"
+  },
+  "batch": "batch-00.txt"
+ }
+]

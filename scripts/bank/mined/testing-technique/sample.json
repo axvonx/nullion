@@ -1,0 +1,118 @@
+[
+ {
+  "name": "think aloud protocol",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "non-functional testing",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "monkey testing",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "security testing",
+  "aliases": [
+   "security test",
+   "security assessment"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Condition coverage",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "compatibility testing",
+  "aliases": [
+   "cross-browser testing"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "integration testing",
+  "aliases": [
+   "system integration testing",
+   "integration test",
+   "integration tests"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "negative testing",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "graphical user interface testing",
+  "aliases": [
+   "GUI testing"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "basis path testing",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "white-box testing",
+  "aliases": [
+   "glass box testing"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "continuous test-driven development",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "torture testing",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "model-based testing",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "augmented reality-based testing",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "black-box testing",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "random testing",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "end-to-end testing",
+  "aliases": [
+   "E2E testing",
+   "E2E"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "pair testing",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Change impact analysis",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

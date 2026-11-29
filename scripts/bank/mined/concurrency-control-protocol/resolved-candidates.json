@@ -1,0 +1,42 @@
+{
+  "concurrency-control-protocol": [
+    {
+      "name": "serializable snapshot isolation",
+      "aliases": ["SSI"],
+      "judge": "npe",
+      "why": "PostgreSQL's named implementation of SSI, documented in its own lmgr README (README-SSI); the scope lists SSI as PostgreSQL implements it"
+    },
+    {
+      "name": "Silo",
+      "aliases": [],
+      "judge": "npe",
+      "why": "named OCC database protocol from the Silo paper; the scope lists it under optimistic protocols (memory, no source line in the batch)"
+    },
+    {
+      "name": "Calvin",
+      "aliases": [],
+      "judge": "leak",
+      "why": "named deterministic transaction protocol from the Calvin paper; the scope lists it under deterministic protocols (memory, no source line in the batch)"
+    },
+    {
+      "name": "TicToc",
+      "aliases": [],
+      "judge": "heisenbug",
+      "why": "named data-driven timestamp OCC protocol from its paper; a named optimistic protocol, so in scope (memory, no source line in the batch)"
+    },
+    {
+      "name": "locks with ordered sharing",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "a Wikipedia concurrency-control article title and plausibly a named transaction locking protocol, but the batch gives only the title and the scope does not name it, so a person should confirm the membership"
+    },
+    {
+      "name": "ERMIA",
+      "aliases": [],
+      "judge": "heisenbug",
+      "confidence": "low",
+      "why": "named MVCC/OCC system from its paper, but the name is mainly the engine's; its protocol is SSN on snapshot isolation. Project names count only when that is how people say it, and the batch has no source line, so a person should decide"
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+## source: duckdb/duckdb/src/execution/operator/join (file names)
+CMakeLists
+join_filter_pushdown
+outer_join_marker
+physical_asof_join
+physical_blockwise_nl_join
+physical_comparison_join
+physical_cross_product
+physical_delim_join
+physical_hash_join
+physical_iejoin
+physical_join
+physical_left_delim_join
+physical_nested_loop_join
+physical_piecewise_merge_join
+physical_positional_join
+physical_range_join
+physical_recursive_cte_key_join
+physical_right_delim_join
+## source: apache/spark/sql/core/src/main/scala/org/apache/spark/sql/execution/joins (file names)
+BaseJoinExec
+BroadcastHashJoinExec
+BroadcastNestedLoopJoinExec
+BroadcastRangeJoinExec
+CartesianProductExec
+ChoosePerPartitionRuntimeFilters
+ExternalLookupJoinEvaluatorFactory
+ExternalLookupJoinExec
+ExternalLookupJoinStrategy
+HashJoin
+HashedRelation
+JoinCodegenSupport
+RangeRelation
+ShuffledHashJoinExec
+ShuffledJoin
+SortMergeAsOfJoinExec
+SortMergeJoinEvaluatorFactory
+SortMergeJoinExec
+StreamedSideJoinCondition
+## source: Wikipedia Category:Joining (article titles)
+10-Methacryloyloxydecyl dihydrogen phosphate
+3-ring release system
+AFm phases
+AFt phases
+API Standard 682
+Accelerated testing of adhesives
+Accumulative roll bonding
+Acetylene
+Acicular ferrite
+Adhesion promoter
+Adhesive
+Adhesive bonding
+Adhesive bonding in structural steel applications
+Adhesive bonding of semiconductor wafers
+Adhesive remover
+Ador Welding
+Aerolite (adhesive)
+Afwillite
+Air carbon arc cutting
+Alite
+Alkali–aggregate reaction
+Alkali–carbonate reaction
+Alkali–silica reaction
+Aluminium joining
+Amorphous brazing foil
+Anabond
+Anchor channel
+Anchor plate
+Angle bracket (fastener)
+Animal glue
+Anodic bonding
+Antoing cement kiln
+Araldite
+Arthropod adhesion
+Autogenous welding
+Bayonet mount
+Belite
+Binder (material)
+Binder clip
+Bioadhesive
+Bioadhesives inspired by gastropods
+Biogenic sulfide corrosion
+Birch bark tar
+Birdsmouth joint
+Biscuit joiner
+Blu Tack
+Bolt snap
+Bonded seal
+Bone cement
+Book clasp
+Box joint
+Brass fastener
+Brazing
+Bread clip
+Breech-lock
+Bridgman seal
+Bridle joint
+Brooch
+Brucite
+Bulldog clip
+Bungee cord
+Butt joint
+Butt welding
+Butterfly clutch
+Butterfly joint
+CNC riveting
+Cable grommet
+Cable tie
+Calcium aluminate cements
+Calcium aluminates
+Calcium aluminoferrite
+Calcium oxide
+Calcium silicate hydrate
+Canada balsam
+Captive fastener
+Carabiner
+Cement
+Cement Heads
+Cement Incident
+Cement board
+Cement chemist notation
+Cement clinker
+Cement kiln
+Cement mill
+Cement tile
+Cementing equipment
+Chain sinnet
+Charles Cadwell
+Chlormayenite
+Chunaru
+Circle cotter
+Circlip
+Clag (glue)
+Cleco (fastener)
+Clevis fastener
+Clinching
+Closure (container)
+Clothespin
+Coil zipper
+Cold metal transfer
+Cold welding
+ColdHeat
+Compression seal fitting
+Concrete degradation
+Construction adhesive
+Controlled low strength material
+Coping (joinery)
+Copydex
+Cotter (pin)
+Crimp (joining)
+Crochet
+CuSil
+CuproBraze
+Cyanoacrylate
+DSP coupling
+Dado (joinery)
+Dentine bonding agents
+Diachylon
+Diaphragm seal
+Diffusion bonding
+Direct bonding
+Dissimilar friction stir welding
+Dodecacalcium hepta-aluminate
+Domino joiner
+Donkey-hide gelatin
+Dopping cement
+Double margin doors
+Dovetail joint
+Dowel
+Dowelmax
+Drawing pin
+Dry gas seal
+Dry glue
+Dry mortar production line
+Durability of reinforced concrete structures
+Dye penetrant inspection
+Dzus fastener
+EN 206+A2
+Eco-cement
+Edge jointing
+Edmund key
+Electric resistance welding
+Electrically conductive adhesive
+Electromagnetic door holder
+Electron-beam welding
+Electrospark deposition
+Elmer's Products
+Embedment
+End-face mechanical seal
+Energetically modified cement
+Engineering and Fastener Trade Union
+Epoxy
+Epoxy putty
+Equivalent carbon content
+Eskimo bowline
+Eternit
+Ettringite
+European Federation for Welding, Joining and Cutting
+Eutectic bonding
+Exothermic welding
+Explosion welding
+Eyelid glue
+Face frame
+Face seal
+Fastener
+Fatigue of welded joints
+Faux bois
+Faying
+Faying surface
+Ferrocement
+Ferrofluidic seal
+Fevicol
+Fibre cement
+Fibrin glue
+Filler metal
+Fillet weld
+Film cement
+Finger joint
+Fisherman's knot
+Flash welding
+Flashback arrestor
+Flip-top
+Flux (metallurgy)
+Forge welding
+Forming gas
+Formvar
+Friction hydro pillar processing
+Friction stir spot welding
+Friction stud welding
+Friction welding
+Friedel's salt
+Fugitive glue
+Furan resin
+Fusion welding
+Gas burner
+Gasket
+Gender of connectors and fasteners
+Geopolymer
+German smear
+Glass frit bonding
+Glass-ceramic-to-metal seals
+Glass-to-metal seal
+Glue dots
+Glue stick
+Glue-size
+Glycerol ester of wood rosin
+Good luck knot
+Gorilla Glue
+Goulac
+Granulation (jewellery)
+Graver Tank & Manufacturing Co. v. Linde Air Products Co.
+Gripfid
+Gripple
+Grommet
+Groove (joinery)
+Ground granulated blast-furnace slag
+Grout
+Gudgeon
+Gum arabic
+Gyrolite
+HMG Heat and Waterproof Adhesive
+Hairpin
+Hairpin clip
+Halved joint
+Hardfacing
+Head gasket
+Heat-affected zone
+Helping hand (tool)
+Henry Young Darracott Scott
+Heraklas
+Hermetic seal
+High-frequency impact treatment
+Hose clamp
+Hose coupling
+Hot-melt adhesive
+Hutchinson Patent Stopper
+Hydrodynamic seal
+Hydrogrossular
+Hydrophobic light-activated adhesive
+Hydrostatic seal
+Hyperbaric welding
+IR welding
+Impact glue
+Implant induction welding of thermoplastics
+Implant resistance welding
+Induction brazing
+Induction welding
+Industrial radiography
+Inflatable seal
+Insect pins
+International Guild of Knot Tyers
+Isobutyl cyanoacrylate
+J-B Weld
+Jasic Technology Co., Ltd.
+Jennite
+Joggle (architecture)
+Joinery
+Joining technology
+Junker test
+Kalmyk loop
+Knot
+Knotted stitch
+Korean knots
+Labyrinth seal
+Lap joint
+Lapp knot
+Laser beam welding
+Laser guided and stabilized arc welding
+Laser welding of polymers
+Laser-hybrid welding
+Latch
+Latch seal
+Lawyers bodkin
+Lead burning
+Lid
+Lime mortar
+Limestone Calcined Clay Cement
+Linchpin
+Linear vibration welding
+Liquid metal
+Liquid optically clear adhesive
+Lobster clasp
+Lockring
+Loctite
+Loss on ignition
+Louis Vicat
+Lute (material)
+MAPP gas
+MS Carolinian
+Magnetic particle inspection
+Magnetic pulse welding
+Magnus hitch
+Mason's miter
+Mechanical alloying
+Mechanical joint
+Metakaolin
+Metaklett
+Metal stitching
+Metal zipper
+Methylacetylene-propadiene gas
+Microwave welding
+Milliput
+Miter joint
+Monocalcium aluminate
+Mooring hitch
+Mortar (masonry)
+Mortar joint
+Mortise and tenon
+Mucilage
+Mucoadhesion
+Mudcrete
+Muselet
+NOREM
+Nail (fastener)
+Nano-suction technology
+Natural rubber
+Non-shrink grout
+Nuki (joinery)
+Offset figure-eight bend
+Orbital welding
+Ortman key
+Otto Bihler Maschinenfabrik
+Oxy–fuel welding and cutting
+PJ1 TrackBite
+Panot
+Paper clip
+Paraloid B-72
+Pattern welding
+Pawl
+Percussion welding
+Perkins Paste
+Phoenician joint
+Photopolymer
+Pidilite Industries
+Pin
+Pintle
+Piston ring
+Plasma-activated bonding
+Plastic joining
+Plasticizer
+Ply-split braiding
+Pocket-hole joinery
+Poldo tackle
+Polybenzoxazine
+Polyurethane
+Polyurethane dispersion
+Polyvinyl acetate
+Portland cement
+Portlandite
+Positive locking device
+Post weld heat treatment
+Postage stamp gum
+Pozzolan
+Pozzolana
+Pozzolanic activity
+Pratley Putty
+Pressure-sensitive adhesive
+Pritt
+Process window index
+Propane torch
+Pull-off bottle cap
+Pyrotechnic fastener
+Quick connect fitting
+Quipu
+R-clip
+R.S. Blome Granitoid Pavement in Grand Forks
+Rabbet
+Rabbit-skin glue
+Radio-frequency welding
+Rawmill
+Reactive bonding
+Reactive multi-layer foil
+Redux (adhesive)
+Refrigerator magnet
+Release liner
+Removable glue
+Resorcinol glue
+Retaining ring
+Rice glue
+Rice hull
+Rivet
+Robot welding
+Roll bonding
+Romag Fasteners, Inc. v. Fossil, Inc.
+Roman cement
+Rosendale cement
+Rotary friction welding
+Rubber band
+Rubber cement
+SKF
+Safety wire
+Salt-concrete
+San Diego Jam knot
+Sandcrete
+Scarf joint
+Schlegel International
+School paste
+Sciaky, Inc.
+Scoubidou
+Seal (mechanical)
+Sealant
+Seam sealant
+Seccotine (adhesive)
+Seizing
+Self-adhesive stamp
+Self-sealing suction cup
+Sensors for arc welding
+Shackle
+Shelf support
+Shielding gas
+Shock mount
+Shoe Goo
+Shot welding
+Silicate mineral paint
+Silicone
+Silyl modified polymers
+Slab hut
+Slip knot
+Snap-fit
+Snyder Estate Natural Cement Historic District
+Sodium silicate
+Sodium tetrafluoroborate
+Soil cement
+SolidOx
+Solvent bonding
+Sorel cement
+Speed glue
+Spiral welding
+Spirit gum
+Splice joint
+Spline joint
+Split pin
+Spot welding
+Spring pin
+Spring plunger
+Squeeze flow
+Staking (manufacturing)
+Staple (fastener)
+Stapler
+Sticky mat
+Sticky rice mortar
+Stitch and glue
+Stopper (plug)
+String
+Stuffing box
+Suction cup
+Superplastic forming and diffusion bonding
+Superplasticizer
+Surface activated bonding
+Surgical staple
+Swaged sleeve
+Swivel
+Symbols and conventions used in welding documentation
+Tacharanite
+TachoSil
+Tack strip
+Tackifier
+Tailored blank
+Taper pin
+Tensionless hitch
+Terry clip
+Testing of advanced thermoplastic composite welds
+Thaumasite
+The Ashley Book of Knots
+Thermal adhesive
+Thermal integrity profiling
+Thermal lance
+Thermal paste
+Thermal profiling
+Thermite
+Thermocompression bonding
+Thick bed mortar
+Thinset
+Thomas Sturge
+Thread-locking compound
+Tie (engineering)
+Tie down hardware
+Tin-silver-copper
+Tiocem
+Titanium adhesive bonding
+Tobermorite
+Toenailing
+Tolerance ring
+Tongue and groove
+Trammel hook
+Transient liquid phase diffusion bonding
+Treasury tag
+Tricalcium aluminate
+Truss uplift
+Twine
+Twist tie
+UHU
+Ultrasonic impact treatment
+Ultrasonic testing
+Ultrasonic welding
+Ultrasonic welding of thermoplastics
+Undercut (welding)
+Upset welding
+Velcro
+Versatackle knot
+Vicat softening point
+WKT (sealant)
+Wafer bond characterization
+Wafer bonding
+Wall plug
+Wallpaper paste
+Warazan
+Water reducer
+Water slide decal
+Water–cement ratio
+Weasand clip
+Web frame
+Web lashing assembly
+Wedding cord
+Weld access hole
+Weld pool
+Weld purging
+Weld quality assurance
+Weld tests for friction welding
+Weld-On
+Weldability
+Welded sculpture
+Welder
+Welder certification
+Welding
+Welding Procedure Specification
+Welding defect
+Welding inspection
+Welding joint
+Welding of advanced thermoplastic composites
+Welding table
+Wheatpaste
+White Portland cement
+Whitetopping
+Wiper seal
+Wire bonding
+X-ray welding
+Xonotlite
+Ye'elimite
+Zipper
+## source: src/postgres (head nouns: join)
+    11  merge join
+     9  inner join
+     9  outer join
+     8  left join
+     7  nested-loop join
+     4  possible join
+     4  particular join
+     4  left outer join
+     4  full outer join
+     4  cross join
+     3  loop join
+     3  entire join
+     3  control join
+     3  scan join
+     3  set join
+     3  restriction join
+     3  trying join
+     3  simple join
+     3  c left join
+     3  full join
+     3  right join
+     3  right outer join
+     3  pg_statistic_ext join
+     2  planner join
+     2  kind join
+     2  numbers join
+     2  best join
+     2  constrains join
+     2  partitionwise join
+     2  enable_partitionwise_join
+     2  constrain join
+     2  are join
+     2  note join
+     2  both join
+     2  local join
+     2  perform join
+     2  doing join
+     2  through join
+     2  b join
+     2  plan join
+     2  qualified join
+     2  used join
+     2  queries join
+     2  m left join
+     2  w1 join
+     2  t1 cross join
+     2  self join
+     2  involves join
+     2  explicit join
+     2  d join
+     2  into join

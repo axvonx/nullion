@@ -1,0 +1,312 @@
+[
+ {
+  "name": "root",
+  "aliases": [
+   "root="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "quiet",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "init",
+  "aliases": [
+   "init="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "console",
+  "aliases": [
+   "console="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "selinux",
+  "aliases": [
+   "selinux="
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "debug",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "mitigations",
+  "aliases": [
+   "mitigations=off"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nomodeset",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "acpi",
+  "aliases": [
+   "acpi=off"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "loglevel",
+  "aliases": [
+   "loglevel="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ro",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "rw",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "apparmor",
+  "aliases": [
+   "apparmor="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "lockdown",
+  "aliases": [
+   "lockdown="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "security",
+  "aliases": [
+   "security="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "audit",
+  "aliases": [
+   "audit=1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "enforcing",
+  "aliases": [
+   "enforcing=0"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nosmt",
+  "aliases": [
+   "nosmt=force"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "maxcpus",
+  "aliases": [
+   "maxcpus="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "isolcpus",
+  "aliases": [
+   "isolcpus="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nohz_full",
+  "aliases": [
+   "nohz_full="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "rcu_nocbs",
+  "aliases": [
+   "rcu_nocbs="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "transparent_hugepage",
+  "aliases": [
+   "transparent_hugepage="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "hugepages",
+  "aliases": [
+   "hugepages="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "hugepagesz",
+  "aliases": [
+   "hugepagesz="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "numa",
+  "aliases": [
+   "numa=off"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mem",
+  "aliases": [
+   "mem="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "crashkernel",
+  "aliases": [
+   "crashkernel="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "earlycon",
+  "aliases": [
+   "earlycon="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "earlyprintk",
+  "aliases": [
+   "earlyprintk="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nokaslr",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "pti",
+  "aliases": [
+   "nopti",
+   "pti=off"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "spectre_v2",
+  "aliases": [
+   "spectre_v2="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "intel_iommu",
+  "aliases": [
+   "intel_iommu="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "iommu",
+  "aliases": [
+   "iommu="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "noapic",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "pci",
+  "aliases": [
+   "pci="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "resume",
+  "aliases": [
+   "resume="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "rootwait",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "rootfstype",
+  "aliases": [
+   "rootfstype="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ipv6.disable",
+  "aliases": [
+   "ipv6.disable=1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "modprobe.blacklist",
+  "aliases": [
+   "modprobe.blacklist="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "elevator",
+  "aliases": [
+   "elevator="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "noexec",
+  "aliases": [
+   "noexec="
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nowatchdog",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "ignore_loglevel",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "printk.time",
+  "aliases": [
+   "printk.time=1"
+  ],
+  "tier": "npe"
+ }
+]

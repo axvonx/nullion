@@ -25,3 +25,59 @@ PIPELINE FAILED: gemini failed after 4 attempts: ValueError: listing {'repo': 'r
 [game-ai-technique] merge: running...
 
 PIPELINE FAILED: game-ai-technique: only 8 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+
+== pipeline game-ai-technique: scripts/bank/pipeline.py game-ai-technique
+[game-ai-technique] plan: done (skipped)
+[game-ai-technique] harvest: done (skipped)
+[game-ai-technique] filter: done (skipped)
+[game-ai-technique] compare: done (skipped)
+[game-ai-technique] escalate: done (skipped)
+[game-ai-technique] merge: running...
+
+PIPELINE FAILED: game-ai-technique: only 8 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+!! game-ai-technique: its plan's sources failed at merge (game-ai-technique: only 8 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with); redrafting the plan once
+
+== pipeline game-ai-technique (new plan): scripts/bank/pipeline.py game-ai-technique --from plan --force
+[game-ai-technique] plan: running...
+[game-ai-technique] plan: done in 57s
+[game-ai-technique] harvest: running...
+[game-ai-technique] harvest: done in 0s
+[game-ai-technique] filter: running...
+  game-ai-technique: batch-00.a: 1 kept
+  game-ai-technique: batch-00.b: 6 kept
+[game-ai-technique] filter: done in 30s
+[game-ai-technique] compare: running...
+[game-ai-technique] compare: done in 0s
+[game-ai-technique] escalate: running...
+[game-ai-technique] escalate: done in 28s
+[game-ai-technique] merge: running...
+
+PIPELINE FAILED: game-ai-technique: only 6 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+
+== pipeline game-ai-technique: scripts/bank/pipeline.py game-ai-technique
+[game-ai-technique] plan: done (skipped)
+[game-ai-technique] harvest: done (skipped)
+[game-ai-technique] filter: done (skipped)
+[game-ai-technique] compare: done (skipped)
+[game-ai-technique] escalate: done (skipped)
+[game-ai-technique] merge: running...
+
+PIPELINE FAILED: game-ai-technique: only 6 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+!! game-ai-technique: its plan's sources failed at merge (game-ai-technique: only 6 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with); redrafting the plan once
+
+== pipeline game-ai-technique (new plan): scripts/bank/pipeline.py game-ai-technique --from plan --force
+[game-ai-technique] plan: running...
+[game-ai-technique] plan: done in 34s
+[game-ai-technique] harvest: running...
+[game-ai-technique] harvest: done in 0s
+[game-ai-technique] filter: running...
+  game-ai-technique: batch-00.b: 1 kept
+  game-ai-technique: batch-00.a: 6 kept
+[game-ai-technique] filter: done in 24s
+[game-ai-technique] compare: running...
+[game-ai-technique] compare: done in 0s
+[game-ai-technique] escalate: running...
+[game-ai-technique] escalate: done in 8s
+[game-ai-technique] merge: running...
+
+PIPELINE FAILED: game-ai-technique: only 7 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest

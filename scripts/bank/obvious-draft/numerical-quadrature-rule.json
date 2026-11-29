@@ -1,0 +1,64 @@
+[
+ {
+  "name": "trapezoidal rule",
+  "aliases": [
+   "trapezoid rule",
+   "trapezium rule",
+   "trapezoidal",
+   "trapezoid"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Gauss–Legendre quadrature",
+  "aliases": [
+   "Gauss-Legendre quadrature",
+   "Gauss Legendre quadrature",
+   "Gauss–Legendre",
+   "Gauss-Legendre",
+   "Legendre quadrature"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Gauss–Hermite quadrature",
+  "aliases": [
+   "Gauss-Hermite quadrature",
+   "Gauss Hermite quadrature",
+   "Gauss–Hermite",
+   "Gauss-Hermite",
+   "Hermite quadrature"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Gauss–Laguerre quadrature",
+  "aliases": [
+   "Gauss-Laguerre quadrature",
+   "Gauss Laguerre quadrature",
+   "Gauss–Laguerre",
+   "Gauss-Laguerre",
+   "Laguerre quadrature"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Simpson's rule",
+  "aliases": [
+   "Simpson rule",
+   "Simpsons rule",
+   "Simpson's",
+   "Simpson quadrature"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Romberg integration",
+  "aliases": [
+   "Romberg method",
+   "Romberg quadrature",
+   "Romberg"
+  ],
+  "tier": "npe"
+ }
+]

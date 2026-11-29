@@ -1,0 +1,77 @@
+{
+ "distributed-hash-table": [
+  {
+   "name": "Kademlia",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Koorde",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Consistent hashing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Rendezvous hashing",
+   "aliases": [],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Content-addressable network",
+   "aliases": [
+    "CAN"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Chord",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pastry",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Viceroy",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Kelips",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Symphony",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RandomPartitioner",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Murmur3Partitioner",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_context": {
+  "distributed-hash-table": [
+   "hash",
+   "DHT"
+  ]
+ }
+}

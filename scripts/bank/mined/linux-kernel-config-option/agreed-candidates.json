@@ -1,0 +1,597 @@
+{
+ "linux-kernel-config-option": [
+  {
+   "name": "swap",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "zswap",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "zram",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "KSM",
+   "aliases": [
+    "Kernel same-page merging"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "userfaultfd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kmemleak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CMA",
+   "aliases": [
+    "Contiguous memory allocator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kernel page-table isolation",
+   "aliases": [
+    "KPTI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Transcendent memory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "secretmem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ext2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ext3",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ext4",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Btrfs",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "XFS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OverlayFS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FUSE",
+   "aliases": [
+    "Filesystem in Userspace"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "NFS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "NFSD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CIFS",
+   "aliases": [
+    "smb"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "KSMBD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AFS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cramfs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Coda",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "configfs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "debugfs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "devpts",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "efivarfs",
+   "aliases": [
+    "efi variable filesystem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EROFS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "exFAT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "F2FS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FAT",
+   "aliases": [
+    "File Allocation Table",
+    "vfat",
+    "msdos"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "HFS+",
+   "aliases": [
+    "hfsplus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HPFS",
+   "aliases": [
+    "High Performance File System"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISO 9660",
+   "aliases": [
+    "isofs"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "JFFS2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JFS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MINIX",
+   "aliases": [
+    "MINIX file system"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NILFS2",
+   "aliases": [
+    "NILFS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NTFS",
+   "aliases": [
+    "ntfs3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OCFS2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "procfs",
+   "aliases": [
+    "proc filesystem"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "pstore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QNX6",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ramfs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "romfs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SquashFS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sysfs",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "tracefs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tmpfs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UBIFS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fs-verity",
+   "aliases": [
+    "verity"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "9P",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amiga Fast File System",
+   "aliases": [
+    "affs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bcachefs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ReiserFS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Journaling block device",
+   "aliases": [
+    "JBD2",
+    "jbd2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inotify",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Epoll",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Futex",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "io_uring",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bcache",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PREEMPT RT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Anticipatory scheduling",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cgroups",
+   "aliases": [
+    "Control groups"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Linux namespaces",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Seccomp",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Binfmt misc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kexec",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Kdump",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Loadable kernel module",
+   "aliases": [
+    "modules"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Initial ramdisk",
+   "aliases": [
+    "initramfs"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "KGDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Magic SysRq key",
+   "aliases": [
+    "SysRq"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ftrace",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KASAN",
+   "aliases": [
+    "kernel address sanitizer",
+    "KernelAddressSanitizer",
+    "Kernel address sanitizer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UBSAN",
+   "aliases": [
+    "undefined behavior sanitizer",
+    "UndefinedBehaviorSanitizer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KCSAN",
+   "aliases": [
+    "kernel concurrency sanitizer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Direct Rendering Manager",
+   "aliases": [
+    "DRM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Video4Linux",
+   "aliases": [
+    "V4L"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Device mapper",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dm-crypt",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ALSA",
+   "aliases": [
+    "Advanced Linux Sound Architecture"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Linux kernel crypto API",
+   "aliases": [
+    "crypto"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "KVM",
+   "aliases": [
+    "Kernel-based Virtual Machine"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Lguest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Netfilter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nftables",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Netlink",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Network scheduler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "IPv4",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IPv6",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "XDP",
+   "aliases": [
+    "Express Data Path"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TUN/TAP",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AppArmor",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SELinux",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Smack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TOMOYO",
+   "aliases": [
+    "Tomoyo Linux"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yama",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LoadPin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SafeSetID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lockdown",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Landlock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IPE",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

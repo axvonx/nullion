@@ -1,0 +1,51 @@
+drafted scripts/bank/scopes/elliptic-curve.md (LLM draft: the owner vetoes)
+
+== pipeline elliptic-curve: scripts/bank/pipeline.py elliptic-curve
+[elliptic-curve] plan: running...
+[elliptic-curve] plan: done in 22s
+[elliptic-curve] harvest: running...
+[elliptic-curve] harvest: done in 1s
+[elliptic-curve] filter: running...
+  elliptic-curve: batch-00.b: 15 kept
+  elliptic-curve: batch-00.a: 15 kept
+[elliptic-curve] filter: done in 36s
+[elliptic-curve] compare: running...
+[elliptic-curve] compare: done in 0s
+[elliptic-curve] escalate: running...
+[elliptic-curve] escalate: done in 0s
+[elliptic-curve] merge: running...
+[elliptic-curve] merge: done in 5s
+[elliptic-curve] obvious: running...
+[elliptic-curve] obvious: done in 7s
+[elliptic-curve] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 11/60 real probe answers playable (18%); 1 Inbox-only, 48 added to the Inbox; misses: Curve41417, P-192, P-224, brainpoolP256r1, sect163k1, sect283k1, sect233r1, Jubjub, Curve1174, E-521, M-221, brainpoolP384r1 ... (design/recall/elliptic-curve-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! elliptic-curve: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox elliptic-curve: scripts/bank/promote-inbox.py elliptic-curve
+elliptic-curve: 52 promoted
+52 Inbox lines promoted
+
+== pipeline elliptic-curve (from recall): scripts/bank/pipeline.py elliptic-curve --from recall
+[elliptic-curve] plan: done (skipped)
+[elliptic-curve] harvest: done (skipped)
+[elliptic-curve] filter: done (skipped)
+[elliptic-curve] compare: done (skipped)
+[elliptic-curve] escalate: done (skipped)
+[elliptic-curve] merge: done (skipped)
+[elliptic-curve] obvious: done (skipped)
+[elliptic-curve] recall: running...
+[elliptic-curve] recall: done in 0s
+[elliptic-curve] dupes: running...
+[elliptic-curve] dupes: done in 0s
+[elliptic-curve] links: running...
+[elliptic-curve] links: done in 21s
+[elliptic-curve] precision: running...
+[elliptic-curve] precision: done in 15s
+[elliptic-curve] report: running...
+[elliptic-curve] report: done in 0s
+[elliptic-curve] COMPLETE (still status: draft). Report: bank/reports/elliptic-curve.md
+[elliptic-curve] NEEDS A LOOK: link coverage: 15/68 answers have a verified link (22%); prompt link yes
+[elliptic-curve] NEEDS A LOOK: scripts/bank/plans/elliptic-curve.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[elliptic-curve] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (BW6-633; Grumpkin, FourQ, Stark curve): the owner vets them
+[elliptic-curve] NEEDS A LOOK: scripts/bank/obvious-draft/elliptic-curve.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

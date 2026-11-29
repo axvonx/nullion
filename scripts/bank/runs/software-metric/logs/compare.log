@@ -1,0 +1,6 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py software-metric  [0s, exit 0]
+software-metric: 20 agreed, 10 disputed (33%) across 1 batches
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/compare-passes.py software-metric  [0s, exit 0]
+software-metric: 17 agreed, 14 disputed (45%) across 2 batches
+

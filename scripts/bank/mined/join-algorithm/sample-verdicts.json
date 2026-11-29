@@ -1,0 +1,102 @@
+{
+ "hash join": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named kind in every DB internals text; the scope puts it at off-by-one, so npe is too deep."
+ },
+ "Shuffle replicate nested loop join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Spark join strategy (SHUFFLE_REPLICATE_NL hint, shuffle-and-replicate nested loop). Specialist-level tier fits."
+ },
+ "Track join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named distributed join method from Polychroniou, Raghavan and Ross (SIGMOD 2014). Deep-internals tier fits."
+ },
+ "hybrid hash join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Grace/hybrid variant in DB texts and Gamma-era papers. HHJ alias is 3 letters and not a common word. npe is a reasonable tier."
+ },
+ "reduce-side join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Hadoop/MapReduce join pattern. Repartition join is a known alias. 'reducer-side' is a near-inflection of the same name, so it should be dropped, not kept as an alias. npe is reasonable."
+ },
+ "broadcast nested-loop join": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Reads as a plan-node name that just combines 'broadcast' and 'nested-loop join', so it names a generic method. Out by the scope's plan-node rule. Tier would be fine if it were kept."
+ },
+ "band join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named interval/band join from DeWitt et al. Scope tier is leak."
+ },
+ "Spatial hash join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named spatial join method (Lo and Ravishankar, 'Spatial hash-joins', SIGMOD 1996). Specialist tier fits."
+ },
+ "progressive merge join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named method from Dittrich et al. Scope tier is heisenbug."
+ },
+ "Bucket map join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Hive join optimisation in the Hive docs. Users of the system know it, so leak or npe is plausible."
+ },
+ "Bucket shuffle join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named join strategy in Apache Doris/StarRocks docs. Deep-internals tier fits."
+ },
+ "Product join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named join method in Teradata docs (a join with no usable equality key). Specialist tier fits."
+ },
+ "Massively parallel sort-merge join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named MPSM join (Albutiu, Kemper and Neumann, VLDB 2012). Deep-internals tier fits."
+ },
+ "Simple hash join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Gamma-era variant (DeWitt et al.) next to Grace and hybrid hash join. Systems-person tier fits."
+ },
+ "XJoin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named adaptive join (Urhan and Franklin). Scope tier is leak."
+ },
+ "Symmetric fragment-and-replicate join": {
+  "member": false,
+  "tier_ok": true,
+  "why": "I cannot confirm a named source for this exact phrase. It reads as a description of the fragment-and-replicate family, so keep it out unless a source is shown."
+ },
+ "Partition-based spatial-merge join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named PBSM join (Patel and DeWitt, 1996). Specialist tier fits."
+ },
+ "interval join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named interval join in streaming engines and the scope's band/interval family. Specialist tier fits."
+ },
+ "Groupjoin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named combined join and group-by operator (Moerkotte and Neumann, 2011). Deep-internals tier fits."
+ },
+ "leapfrog triejoin": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Only a case variant of 'Leapfrog triejoin', which is already an answer. Case-only differences are aliases, not new entries."
+ }
+}

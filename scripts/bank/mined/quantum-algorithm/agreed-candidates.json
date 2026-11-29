@@ -1,0 +1,98 @@
+{
+ "quantum-algorithm": [
+  {
+   "name": "Shor's algorithm",
+   "aliases": [
+    "Shor"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Grover's algorithm",
+   "aliases": [
+    "Grover"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Quantum Fourier transform",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Deutsch–Jozsa algorithm",
+   "aliases": [
+    "Deutsch-Jozsa algorithm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Bernstein–Vazirani algorithm",
+   "aliases": [
+    "Bernstein-Vazirani algorithm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Quantum phase estimation",
+   "aliases": [
+    "Quantum phase estimation algorithm",
+    "QPE"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Simon's algorithm",
+   "aliases": [
+    "Simon's problem"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HHL",
+   "aliases": [
+    "HHL algorithm",
+    "Harrow–Hassidim–Lloyd algorithm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Quantum counting",
+   "aliases": [
+    "Quantum counting algorithm",
+    "BHT algorithm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amplitude amplification",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quantum singular value transformation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VQE",
+   "aliases": [
+    "variational quantum eigensolver",
+    "Variational quantum eigensolver"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Quantum sort",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aharonov–Jones–Landau algorithm",
+   "aliases": [
+    "AJL algorithm"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

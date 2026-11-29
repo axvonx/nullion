@@ -1,0 +1,13 @@
+{
+ "orm": [
+  {
+   "name": "Diesel",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rust-diesel package name in Repology rust listing",
+   "why": "major Rust ORM, named in scope"
+  }
+ ],
+ "womm_candidates": [],
+ "bitflip_candidates": []
+}

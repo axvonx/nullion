@@ -1,0 +1,110 @@
+[
+ {
+  "name": "Waxeye",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SYNTAX",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "yecc",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Nearley",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Jay",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Eli",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ocamlyacc",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ANTLR",
+  "aliases": [
+   "ANTLR4",
+   "ANother Tool for Language Recognition"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Coco/R",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GOLD Parser",
+  "aliases": [
+   "GOLD"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Rascal",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Spirit Parser Framework",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PLY",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Grammar-Kit",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Pegen",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "pigeon",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Pest",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TWS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lemon",
+  "aliases": [
+   "Lemon parser generator",
+   "Lemon parser"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Scannerless Boolean Parser",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

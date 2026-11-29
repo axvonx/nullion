@@ -1,0 +1,115 @@
+[
+ {
+  "name": "Remedy",
+  "aliases": [
+   "BMC Remedy"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Bugs Everywhere",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mantis Bug Tracker",
+  "aliases": [
+   "Mantis",
+   "MantisBT"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "GNATS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lighthouse",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "codebeamer",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Codebase",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "git-bug",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SourceForge trackers",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Tuleap",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Rational Team Concert",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "YouTrack",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Bitbucket Issues",
+  "aliases": [
+   "Bitbucket"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Azure Boards",
+  "aliases": [
+   "Azure DevOps",
+   "Azure DevOps Boards",
+   "VSTS"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "IBM ClearQuest",
+  "aliases": [
+   "ClearQuest"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Rally",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Trac",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "BugNet",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FogBugz",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Forgejo issues",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

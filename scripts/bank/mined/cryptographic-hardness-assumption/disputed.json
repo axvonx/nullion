@@ -1,0 +1,30 @@
+[
+ {
+  "name": "Learning With Errors",
+  "a": {
+   "name": "Learning With Errors",
+   "aliases": [
+    "LWE"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "the standard lattice hardness assumption"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Learning Parity with Noise",
+  "a": {
+   "name": "Learning Parity with Noise",
+   "aliases": [
+    "LPN"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "standard code-based noisy parity assumption"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

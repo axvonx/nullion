@@ -1,0 +1,25 @@
+{
+ "floating-point-format": [
+  {
+   "name": "posit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Gustafson posit format, named in the scope's In list and leak examples"
+  },
+  {
+   "name": "VAX F_floating",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "DEC VAX single-precision hardware format, named in the scope's In list and leak examples"
+  },
+  {
+   "name": "DLFloat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "IBM 16-bit deep learning floating-point format with its own published bit layout"
+  }
+ ]
+}

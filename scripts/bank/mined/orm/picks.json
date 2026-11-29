@@ -1,0 +1,27 @@
+{
+ "womm_candidates": [
+  "OpenJPA",
+  "EclipseLink",
+  "Java Data Objects",
+  "DataNucleus",
+  "TopLink",
+  "Ming",
+  "minidb",
+  "MongoEngine",
+  "Peewee",
+  "Diesel"
+ ],
+ "bitflip_candidates": [
+  "OpenJPA",
+  "EclipseLink",
+  "Java Data Objects",
+  "Morphia",
+  "TopLink",
+  "DataNucleus",
+  "minidb",
+  "Ming",
+  "MongoEngine",
+  "Peewee",
+  "PynamoDB"
+ ]
+}

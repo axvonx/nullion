@@ -1,0 +1,117 @@
+[
+ {
+  "name": "NPA",
+  "aliases": [
+   "number of public attributes"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NOC",
+  "aliases": [
+   "Number of children"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DORA metrics",
+  "aliases": [
+   "DORA",
+   "DORA metric"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "DIT",
+  "aliases": [
+   "Depth of inheritance tree"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Coupling Factor",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "function points",
+  "aliases": [
+   "function point"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Information flow complexity",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Failure intensity",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Attribute Hiding Factor",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Path coverage",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "domain-to-range ratio",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Design complexity",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LCOM",
+  "aliases": [
+   "lack of cohesion of methods"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "LCSAJ",
+  "aliases": [
+   "linear code sequence and jump"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apdex",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Fan-in",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Deployment frequency",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Mean time to detect",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SNAP points",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mutation score",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ }
+]

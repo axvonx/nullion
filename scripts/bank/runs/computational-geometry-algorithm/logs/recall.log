@@ -1,0 +1,32 @@
+--- haiku call, 44s, exit 0, prompt 4542 chars, stdout 10547 chars
+t features"], "sub_kind": "distance and collision", "depth": "deep"},
+{"name": "Reumann–Witkam", "aliases": ["Reumann-Witkam", "Reumann Witkam simplification", "Reumann-Witkam line simplification"], "sub_kind": "simplification and curves", "depth": "deep"},
+{"name": "Imai–Iri", "aliases": ["Imai-Iri", "Imai Iri simplification", "Imai-Iri optimal simplification"], "sub_kind": "simplification and curves", "depth": "deep"},
+{"name": "Greiner–Hormann", "aliases": ["Greiner-Hormann", "Greiner Hormann clipping", "Greiner-Hormann polygon clipping"], "sub_kind": "clipping", "depth": "deep"},
+{"name": "Martinez–Rueda", "aliases": ["Martinez-Rueda", "Martinez Rueda boolean operations", "Martinez-Rueda polygon boolean"], "sub_kind": "clipping", "depth": "deep"},
+{"name": "Megiddo's prune and search", "aliases": ["Megiddo's linear programming", "Megiddo prune and search", "Megiddo's algorithm"], "sub_kind": "enclosing and extremal shapes", "depth": "deep"},
+{"name": "Lang's algorithm", "aliases": ["Lang simplification", "Lang's line simplification", "Lang's simplification"], "sub_kind": "simplification and curves", "depth": "deep"},
+{"name": "Minkowski sum collision test", "aliases": ["Minkowski sum collision", "Minkowski difference collision", "Minkowski sum test"], "sub_kind": "distance and collision", "depth": "deep"},
+{"name": "Cox–de Boor algorithm", "aliases": ["Cox-de Boor", "de Boor algorithm", "Cox de Boor recursion"], "sub_kind": "simplification and curves", "depth": "deep"}
+]
+
+
+--- haiku call, 38s, exit 0, prompt 5224 chars, stdout 5170 chars
+uer convex hull method."}, {"guess": "Overmars–van Leeuwen", "member": true, "name": "Overmars–van Leeuwen", "tier": "heisenbug", "why": "Overmars and van Leeuwen's method for dynamically maintaining maxima and convex hulls."}, {"guess": "Sloan's algorithm", "member": false, "name": "Sloan's algorithm", "tier": "", "why": "Sloan's method orders sparse matrices to reduce bandwidth; it is not a geometry algorithm."}, {"guess": "Dwyer's algorithm", "member": true, "name": "Dwyer's algorithm", "tier": "heisenbug", "why": "Dwyer's 1987 divide-and-conquer Delaunay triangulation; the bare name also fits graph layout, so only the geometric one counts."}, {"guess": "Chew's first algorithm", "member": true, "name": "Chew's first algorithm", "tier": "heisenbug", "why": "Chew's 1989 first guaranteed-quality triangular mesh algorithm."}, {"guess": "Lee–Schachter", "member": true, "name": "Lee–Schachter", "tier": "heisenbug", "why": "Lee and Schachter's 1980 divide-and-conquer Delaunay triangulation algorithm."}, {"guess": "Garey–Johnson–Preparata–Tarjan triangulation", "member": true, "name": "Garey–Johnson–Preparata–Tarjan triangulation", "tier": "heisenbug", "why": "The 1978 O(n log n) polygon triangulation by monotone partitioning from Garey, Johnson, Preparata and Tarjan."}, {"guess": "Nievergelt–Preparata sweep", "member": true, "name": "Nievergelt–Preparata sweep", "tier": "heisenbug", "why": "Nievergelt and Preparata's 1982 plane-sweep method for intersecting geometric figures."}]
+
+
+--- haiku call, 17s, exit 0, prompt 4816 chars, stdout 1921 chars
+guess": "Imai–Iri", "member": true, "name": "Imai–Iri", "tier": "heisenbug", "why": "Imai and Iri's optimal polygonal approximation (tube-based line simplification), published in the 1980s."},
+{"guess": "Greiner–Hormann", "member": true, "name": "Greiner–Hormann", "tier": "race", "why": "Greiner and Hormann's 1998 polygon clipping algorithm, implemented in many GIS and CAD libraries."},
+{"guess": "Martinez–Rueda", "member": true, "name": "Martinez–Rueda", "tier": "heisenbug", "why": "Martinez, Rueda and Feito's sweep-based polygon boolean operation algorithm (2009)."},
+{"guess": "Megiddo's prune and search", "member": true, "name": "Megiddo's prune and search", "tier": "heisenbug", "why": "Megiddo's prune-and-search method for linear programming in fixed dimension, used for planar geometric problems such as the 2-center."},
+{"guess": "Lang's algorithm", "member": false, "name": "Lang's algorithm", "tier": "", "why": "I cannot cite a geometric method by this name in a codebase, paper or reference, so I am not sure it exists."},
+{"guess": "Minkowski sum collision test", "member": true, "name": "Minkowski sum collision test", "tier": "race", "why": "Named in the scope as a Minkowski-sum collision test family, used in game physics and robotics."},
+{"guess": "Cox–de Boor algorithm", "member": true, "name": "Cox–de Boor algorithm", "tier": "race", "why": "The Cox–de Boor recurrence for evaluating B-spline basis functions, a named curve method in CAGD and graphics libraries."}]
+```
+
+
+--- haiku call, 7s, exit 0, prompt 4680 chars, stdout 449 chars
+[20:45:22] [{"guess": "Sloan's algorithm", "member": false, "name": "Sloan's algorithm", "tier": null, "why": "Sloan's algorithm orders the nodes of a sparse-matrix graph to reduce bandwidth and profile; it doesn't compute with points, segments or polygons."}, {"guess": "Lang's algorithm", "member": false, "name": "Lang's algorithm", "tier": null, "why": "I can't cite a named geometry method by this name, so I'm unsure of it and rule it out."}]
+
+

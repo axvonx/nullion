@@ -1,0 +1,115 @@
+[
+ {
+  "name": "mobx-keystone",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pullstate",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Valtio",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Legend-State",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Ampersand.js",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Nanostores",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Easy Peasy",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Storeon",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "NgRx",
+  "aliases": [
+   "ngrx store"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Zustand",
+  "aliases": [
+   "zustand.js"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Stencil Store",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TanStack Query",
+  "aliases": [
+   "React Query",
+   "Vue Query",
+   "Tanstack"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "MobX State Tree",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Knockout.js",
+  "aliases": [
+   "KnockoutJS",
+   "Knockout"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apollo Client",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Unstated Next",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pinia",
+  "aliases": [
+   "Pinia.js"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "@cycle/state",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Baobab",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Overmind",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

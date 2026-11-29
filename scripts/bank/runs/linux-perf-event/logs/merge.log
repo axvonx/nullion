@@ -1,0 +1,25 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py linux-perf-event /Users/axvon/nullion/scripts/bank/mined/linux-perf-event/final.json /Users/axvon/nullion/scripts/bank/mined/linux-perf-event/agreed /Users/axvon/nullion/scripts/bank/mined/linux-perf-event/resolved  [0s, exit 0]
+linux-perf-event: 3 new candidates -> /Users/axvon/nullion/scripts/bank/mined/linux-perf-event/final.json; 0 aliases added to bank/os-systems/linux-perf-event.md
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py linux-perf-event /Users/axvon/nullion/scripts/bank/mined/linux-perf-event/final.json /Users/axvon/nullion/scripts/bank/mined/linux-perf-event/agreed /Users/axvon/nullion/scripts/bank/mined/linux-perf-event/resolved  [0s, exit 0]
+linux-perf-event: 34 new candidates -> /Users/axvon/nullion/scripts/bank/mined/linux-perf-event/final.json; 0 aliases added to bank/os-systems/linux-perf-event.md
+
+--- haiku call, 7s, exit 0, prompt 4455 chars, stdout 116 chars
+[21:04:42] {"bitflip": "uncore_imc/cas_count_read/", "womm": ["bpf-output", "alignment-faults", "cgroup-switches"]}
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/linux-perf-event/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+linux-perf-event: filled 34 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  21:04:43
+   Duration  192ms (transform 55%, tests 25%, import 19%, worker 1%)
+
+

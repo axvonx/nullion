@@ -1,0 +1,100 @@
+{
+ "bluetooth-profile": [
+  {
+   "name": "A2DP",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "a2dp",
+   "why": "Advanced Audio Distribution Profile, the core audio streaming profile"
+  },
+  {
+   "name": "HFP",
+   "aliases": [
+    "hfp-hf"
+   ],
+   "judge": "off-by-one",
+   "evidence": "hfp-hf",
+   "why": "Hands-Free Profile, the standard car and headset call profile"
+  },
+  {
+   "name": "AVRCP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "avrcp",
+   "why": "Audio/Video Remote Control Profile, the standard media-control profile"
+  },
+  {
+   "name": "PAN",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Personal area network",
+   "why": "Personal Area Networking profile, the standard network-access profile"
+  },
+  {
+   "name": "BAP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bap",
+   "why": "Basic Audio Profile, the LE Audio base profile"
+  },
+  {
+   "name": "CCP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ccp",
+   "why": "Call Control Profile, the LE Audio telephony profile"
+  },
+  {
+   "name": "CSIP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "csip",
+   "why": "Coordinated Set Identification Profile, the LE Audio grouping profile"
+  },
+  {
+   "name": "GMAP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmap",
+   "why": "Gaming Audio Profile, a low-latency LE Audio profile"
+  },
+  {
+   "name": "MCP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mcp",
+   "why": "Media Control Profile, the LE Audio playback-control profile"
+  },
+  {
+   "name": "MICP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "micp",
+   "why": "Microphone Control Profile, the LE Audio mic-control profile"
+  },
+  {
+   "name": "TMAP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tmap",
+   "why": "Telephony and Media Audio Profile, the LE Audio combined profile"
+  },
+  {
+   "name": "VCP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vcp",
+   "why": "Volume Control Profile, the LE Audio volume-control profile"
+  }
+ ],
+ "womm_candidates": [
+  "GMAP",
+  "MICP",
+  "MCP"
+ ],
+ "bitflip_candidates": [
+  "CSIP",
+  "TMAP",
+  "BAP"
+ ]
+}

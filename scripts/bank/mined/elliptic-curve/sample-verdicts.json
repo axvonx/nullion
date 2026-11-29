@@ -1,0 +1,102 @@
+{
+ "BN254": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Pairing-friendly curve named in scope; leak tier matches the spec example."
+ },
+ "P-256": {
+  "member": true,
+  "tier_ok": false,
+  "why": "NIST prime curve in scope, but the spec places it at off-by-one, not npe."
+ },
+ "secp192k1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SEC 2 standard curve, named in scope; specialist race tier is plausible."
+ },
+ "BLS24-317": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Pairing-friendly BLS24 curve from the pairing literature; deep heisenbug tier is plausible."
+ },
+ "sect571k1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SEC 2 binary Koblitz curve (NIST K-571); leak tier is plausible."
+ },
+ "Baby Jubjub": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SNARK-friendly curve listed in scope; race tier matches the spec example."
+ },
+ "M-221": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Montgomery curve listed in scope; race tier matches the spec example."
+ },
+ "sect283r1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SEC 2 binary curve named in scope; race tier is plausible."
+ },
+ "FRP256v1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Published ANSSI curve in scope; deep heisenbug tier is plausible."
+ },
+ "sect113r2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SEC 2 binary curve named in scope; heisenbug tier is plausible."
+ },
+ "brainpoolP512r1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Brainpool curve from RFC 5639 named in scope; race tier is plausible."
+ },
+ "Curve25519": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named curve family in scope; off-by-one tier matches the spec example."
+ },
+ "sect193r1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SEC 2 binary curve named in scope; heisenbug tier is plausible."
+ },
+ "sect239k1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SEC 2 binary Koblitz curve named in scope; heisenbug tier is plausible."
+ },
+ "brainpoolP384t1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Brainpool curve from RFC 5639 named in scope; heisenbug tier is plausible."
+ },
+ "Curve41417": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Research curve listed in scope; heisenbug tier matches the spec example."
+ },
+ "sect131r2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SEC 2 binary curve named in scope; heisenbug tier is plausible."
+ },
+ "E-521": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Edwards curve listed in scope; race tier is plausible."
+ },
+ "MNT6-753": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Pairing-friendly curve from the MNT family, companion to MNT4-753; race tier is plausible."
+ },
+ "brainpoolP512t1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Brainpool curve listed in scope (RFC 5639); race tier is plausible."
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "Quantum eigenvalue transformation of unitary matrices": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named algorithm (QETU, Lin & Tong 2019); the sampled string is the paper's full title, so the abbreviation is its alias. Specialist tier."
+ },
+ "Amplitude estimation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core named subroutine in Brassard–Høyer–Mosca–Tapp; scope In-list. Specialist-to-domain tier fits."
+ },
+ "Deutsch–Jozsa algorithm": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named algorithm in scope. Scope examples place it at npe; memory leak is too deep for a standard intro-course algorithm."
+ },
+ "Dürr–Høyer algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named minimum-finding algorithm in scope; scope example places it at leak."
+ },
+ "Variational quantum imaginary time evolution": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named variational method in scope (VarQITE, Yuan et al.). Deep-internals tier fits."
+ },
+ "Variational quantum deflation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named variational algorithm (VQD, Higgott et al.). Deep-internals tier fits."
+ },
+ "Quantum signal processing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named method (QSP, Low & Chuang) that underlies QSVT; a method in scope. Deep-internals tier fits."
+ },
+ "Shor's discrete logarithm algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope names Shor's discrete logarithm variant as a sub-kind. Distinct algorithm, not an alias of Shor's factoring. Domain-level tier fits."
+ },
+ "Quantum singular value transformation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named framework (QSVT) in scope's linear-algebra sub-kind. Specialist tier fits."
+ },
+ "Childs–Kothari–Somma algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named linear-systems algorithm (CKS 2017) in scope. Deep-internals tier fits."
+ },
+ "Quantum principal component analysis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named method (qPCA, Lloyd et al. 2013) used as a proper name in the literature. Borderline descriptive phrasing, but the specialist tier fits."
+ },
+ "Qubitization": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named technique (Low & Chuang) used as a simulation method. Deep-internals tier fits."
+ },
+ "Deutsch's algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named first quantum algorithm (Deutsch 1985) in scope's oracle-query sub-kind. Null-pointer tier fits."
+ },
+ "Variational quantum state diagonalization": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named variational algorithm (VQSD, Larose et al.) in scope. Deep-internals tier fits."
+ },
+ "Jordan's gradient algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named after Stephen Jordan (2005), used in the literature as a proper name for gradient estimation. Specialist tier fits."
+ },
+ "Maximum likelihood amplitude estimation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named amplitude-estimation variant (MLAE, Suzuki et al.) in scope. Specialist tier fits."
+ },
+ "BBHT algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named search algorithm (Boyer–Brassard–Høyer–Tapp) for an unknown number of solutions, in scope. Specialist tier fits."
+ },
+ "Regev's factoring algorithm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named factoring algorithm (Regev 2023) in scope's factoring sub-kind. Deep-internals tier fits."
+ },
+ "Grover's algorithm": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named algorithm in scope; alias 'Grover' is a surname, not a generic word. Scope example places it off-by-one, and npe under-tiers the most widely known quantum search algorithm."
+ },
+ "Iterative phase estimation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named variant (Kitaev's iterative phase estimation) in scope's phase-estimation sub-kind, distinct from QPE. Specialist tier fits."
+ }
+}

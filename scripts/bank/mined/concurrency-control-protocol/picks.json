@@ -1,0 +1,16 @@
+{
+ "womm_candidates": [
+  "Thomas write rule",
+  "Silo",
+  "Calvin",
+  "timestamp ordering",
+  "snapshot isolation"
+ ],
+ "bitflip_candidates": [
+  "commitment ordering",
+  "locks with ordered sharing",
+  "TicToc",
+  "multiple granularity locking",
+  "predicate locking"
+ ]
+}

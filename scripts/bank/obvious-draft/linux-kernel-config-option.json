@@ -1,0 +1,250 @@
+[
+ {
+  "name": "ext4",
+  "aliases": [
+   "ext4 filesystem",
+   "ext4fs",
+   "fourth extended filesystem"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "swap",
+  "aliases": [
+   "swap space",
+   "swap partition"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "IPv6",
+  "aliases": [
+   "IP version 6",
+   "ipv6 support"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "IPv4",
+  "aliases": [
+   "IP version 4",
+   "ipv4 support"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KVM",
+  "aliases": [
+   "kernel-based virtual machine",
+   "kernel virtual machine"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "cgroups",
+  "aliases": [
+   "control groups",
+   "cgroup",
+   "cgroup v2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Loadable kernel module",
+  "aliases": [
+   "modules",
+   "kernel modules",
+   "loadable modules",
+   "module support"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "USB",
+  "aliases": [
+   "usb support",
+   "universal serial bus"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Bluetooth",
+  "aliases": [
+   "bluetooth stack",
+   "bluetooth support"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SELinux",
+  "aliases": [
+   "Security-Enhanced Linux",
+   "security enhanced linux"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AppArmor",
+  "aliases": [
+   "App Armor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ACPI",
+  "aliases": [
+   "advanced configuration and power interface",
+   "ACPI support"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Linux namespaces",
+  "aliases": [
+   "namespaces",
+   "kernel namespaces"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FUSE",
+  "aliases": [
+   "filesystem in userspace",
+   "userspace filesystem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "zswap",
+  "aliases": [
+   "compressed swap cache",
+   "compressed swap"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ALSA",
+  "aliases": [
+   "advanced linux sound architecture",
+   "sound architecture"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Btrfs",
+  "aliases": [
+   "B-tree filesystem",
+   "btrfs filesystem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "XFS",
+  "aliases": [
+   "xfs filesystem",
+   "SGI XFS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Netfilter",
+  "aliases": [
+   "netfilter framework",
+   "net filter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WireGuard",
+  "aliases": [
+   "wireguard vpn",
+   "wireguard support"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "seccomp",
+  "aliases": [
+   "secure computing",
+   "seccomp-bpf"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KASLR",
+  "aliases": [
+   "kernel address space layout randomization",
+   "address space layout randomization",
+   "kernel ASLR"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "transparent huge pages",
+  "aliases": [
+   "transparent hugepages",
+   "THP",
+   "transparent huge page"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KSM",
+  "aliases": [
+   "kernel samepage merging",
+   "kernel same-page merging"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "zram",
+  "aliases": [
+   "compressed RAM block device",
+   "zram device"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Hibernation",
+  "aliases": [
+   "suspend to disk",
+   "hibernate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Xen",
+  "aliases": [
+   "xen hypervisor",
+   "xen guest support"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VirtIO",
+  "aliases": [
+   "virtio drivers",
+   "virtual I/O"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ftrace",
+  "aliases": [
+   "function tracer",
+   "function tracing",
+   "kernel tracer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PREEMPT_RT",
+  "aliases": [
+   "real-time kernel",
+   "PREEMPT RT",
+   "realtime kernel",
+   "RT kernel"
+  ],
+  "tier": "npe"
+ }
+]

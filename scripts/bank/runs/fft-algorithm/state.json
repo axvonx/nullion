@@ -1,0 +1,66 @@
+{
+ "id": "fft-algorithm",
+ "stages": {
+  "plan": {
+   "status": "done",
+   "started": "2026-11-29T07:51:19+00:00",
+   "seconds": 32,
+   "finished": "2026-11-29T07:51:51+00:00"
+  },
+  "harvest": {
+   "status": "done",
+   "started": "2026-11-29T07:51:51+00:00",
+   "seconds": 13,
+   "finished": "2026-11-29T07:52:04+00:00"
+  },
+  "filter": {
+   "status": "done",
+   "started": "2026-11-29T07:52:04+00:00",
+   "seconds": 19,
+   "finished": "2026-11-29T07:52:23+00:00"
+  },
+  "compare": {
+   "status": "done",
+   "started": "2026-11-29T07:52:23+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T07:52:23+00:00"
+  },
+  "escalate": {
+   "status": "done",
+   "started": "2026-11-29T07:52:23+00:00",
+   "seconds": 9,
+   "finished": "2026-11-29T07:52:32+00:00"
+  },
+  "merge": {
+   "status": "failed",
+   "started": "2026-11-29T07:52:32+00:00",
+   "seconds": 0,
+   "error": "fft-algorithm: only 7 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
+  }
+ },
+ "gates": {
+  "filter kept": {
+   "stage": "filter",
+   "level": "pass",
+   "detail": "pass A kept 7, pass B kept 0 of 141 harvested lines"
+  }
+ },
+ "warnings": [
+  {
+   "stage": "plan",
+   "text": "scripts/bank/plans/fft-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  }
+ ],
+ "plan_origin": "llm-drafted",
+ "harvest": {
+  "batches": 1,
+  "lines": 141,
+  "summary": "fft-algorithm: 138 mined lines from 8 sources -> 1 batches in scripts/bank/mined/fft-algorithm"
+ },
+ "filter": [
+  "batch-00.a: 7 kept",
+  "batch-00.b: 0 kept"
+ ],
+ "compare": "fft-algorithm: 0 agreed, 7 disputed (100%) across 1 batches",
+ "escalate": "7 disputes -> 7 kept (0 low-confidence -> Inbox), 0 dropped"
+}

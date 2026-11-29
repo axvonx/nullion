@@ -1,0 +1,319 @@
+{
+ "id": "distributed-hash-table",
+ "prompt": "Name a distributed hash table",
+ "accepts": "Any named DHT protocol or overlay design from peer-to-peer research or deployed systems.",
+ "answers": [
+  {
+   "name": "Content-addressable network",
+   "aliases": [
+    "CAN"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Pastry",
+   "aliases": [
+    "Pastry DHT",
+    "FreePastry"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Dynamo",
+   "aliases": [
+    "Amazon Dynamo",
+    "Dynamo paper"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Koorde",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Rendezvous hashing",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Kademlia",
+   "aliases": [
+    "Kad",
+    "Kademlia DHT"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Consistent hashing",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Chord",
+   "aliases": [
+    "Chord DHT",
+    "Chord protocol"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Viceroy",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Tapestry",
+   "aliases": [
+    "Tapestry DHT",
+    "OceanStore Tapestry"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cassandra token ring",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Skip Graphs",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "BitTorrent Mainline DHT",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "IPFS Kademlia DHT",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Riak",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Maglev hashing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "OpenDHT",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Bounded-load consistent hashing",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Pastry routing table",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "PAST",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "OceanStore",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "RandomPartitioner",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Murmur3Partitioner",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Voldemort",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Chord finger tables",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Kademlia k-buckets",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Pastry leaf sets",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Jump consistent hashing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Coral",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "CoralCDN",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "SkipNet",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Plaxton mesh",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Multi-probe consistent hashing",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Tox DHT",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Swarm Kademlia",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Ethereum discv4",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "CFS",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "S/Kademlia",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Overnet",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Chord successor list",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Symphony",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ethereum discv5",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Hyperswarm",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Freenet key routing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Bamboo DHT",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Cycloid",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Scalaris",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ketama hashing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Pastry's locality variant",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "DKS",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "D2B",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Anchor hashing",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "GNUnet R5N",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Brocade",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "eCAN",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Accordion",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "EpiChord",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Brunet",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Kelips",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

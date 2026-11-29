@@ -1,0 +1,102 @@
+{
+ "Nova": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Nova is a named Rust JavaScript engine (trynova/nova). Not checked against the batch file; from memory, so no source line quoted."
+ },
+ "Jurassic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Jurassic is a named JavaScript engine for .NET. Not checked against the batch file; from memory."
+ },
+ "Duktape": {
+  "member": true,
+  "tier_ok": false,
+  "why": "A named embeddable engine, but the scope gives it as the leak example, not heisenbug. Not checked against the batch file; from memory."
+ },
+ "QuickJS-NG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named fork of QuickJS with its own project name, not a punctuation variant. Deep-cut heisenbug is plausible. Not checked against the batch file; from memory."
+ },
+ "LibJS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The named JavaScript engine in SerenityOS and Ladybird. Not checked against the batch file; from memory."
+ },
+ "JScript9": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The name of the JScript engine in IE9 and later, used in Microsoft's own history. Race condition fits a specialist name. Not checked against the batch file; from memory."
+ },
+ "Goja": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named Go JavaScript engine, and the scope's heisenbug example. Not checked against the batch file; from memory."
+ },
+ "V7": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cesanta's named embedded JavaScript engine. Heisenbug fits a niche embedded engine. Not checked against the batch file; from memory."
+ },
+ "MuJS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Artifex's named embedded JavaScript interpreter. Heisenbug fits. Not checked against the batch file; from memory."
+ },
+ "JS-Interpreter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Neil Fraser's named JavaScript-in-JavaScript interpreter. Heisenbug fits. Not checked against the batch file; from memory."
+ },
+ "NiL.JS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named .NET JavaScript engine. Heisenbug fits. Not checked against the batch file; from memory."
+ },
+ "Elk": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cesanta's named embeddable JavaScript engine. Heisenbug fits. Not checked against the batch file; from memory, moderately confident."
+ },
+ "QtScript": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Qt's named JavaScript engine (Qt 4 and 5). Race condition is a plausible specialist tier. Not checked against the batch file; from memory."
+ },
+ "mJS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cesanta's named embedded JavaScript engine. Heisenbug fits. Not checked against the batch file; from memory."
+ },
+ "Kiesel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope's reference and research list (Linus Groh's spec-based engine). Heisenbug fits. Not checked against the batch file."
+ },
+ "njs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NGINX's named JavaScript engine. Heisenbug fits a deep-internals name. Not checked against the batch file; from memory."
+ },
+ "TIScript": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Terra Informatica's named scripting engine used in Sciter. Heisenbug fits. Not checked against the batch file; from memory, moderately confident."
+ },
+ "KJS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The named Konqueror engine, and the scope's memory-leak example. Not checked against the batch file; from memory."
+ },
+ "Chakra": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft's named engine (Edge and IE9+), in the scope's Chakra/ChakraCore race family. The aliases are phrasings the matcher handles, but '(JScript engine)' differs only by punctuation and should be dropped. Not checked against the batch file; from memory."
+ },
+ "Carakan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Opera's named engine, and the scope's race example. Not checked against the batch file; from memory."
+ }
+}

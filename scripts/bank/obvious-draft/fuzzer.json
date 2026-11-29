@@ -1,0 +1,74 @@
+[
+ {
+  "name": "AFL",
+  "aliases": [
+   "afl-fuzz",
+   "American Fuzzy Lop"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AFL++",
+  "aliases": [
+   "AFLplusplus",
+   "AFL plus plus"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "libFuzzer",
+  "aliases": [
+   "LLVM libFuzzer",
+   "libfuzzer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "honggfuzz",
+  "aliases": [
+   "Honggfuzz",
+   "hongfuzz"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "syzkaller",
+  "aliases": [
+   "Syzkaller",
+   "syzkaller fuzzer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Radamsa",
+  "aliases": [
+   "radamsa fuzzer",
+   "Radamsa fuzzer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "wfuzz",
+  "aliases": [
+   "Wfuzz",
+   "wfuzz fuzzer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "cargo-fuzz",
+  "aliases": [
+   "cargo fuzz",
+   "cargo-fuzz tool"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Peach",
+  "aliases": [
+   "Peach Fuzzer",
+   "Peach fuzzer"
+  ],
+  "tier": "npe"
+ }
+]

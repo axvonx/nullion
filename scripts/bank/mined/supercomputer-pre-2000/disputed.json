@@ -1,0 +1,198 @@
+[
+ {
+  "name": "Cray-3/SSS",
+  "a": {
+   "name": "Cray-3/SSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cray-3/SSS",
+   "why": "Seymour Cray's last, separate superscalar project"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cray-4",
+  "a": {
+   "name": "Cray-4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cray-4",
+   "why": "Cray Computer Corporation prototype that never shipped"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cydra-5",
+  "a": {
+   "name": "Cydra-5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cydra-5",
+   "why": "Cydrome VLIW minisupercomputer"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Elbrus",
+  "a": {
+   "name": "Elbrus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Elbrus (computer)",
+   "why": "Soviet supercomputer family"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iWarp",
+  "a": {
+   "name": "iWarp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IWarp",
+   "why": "Intel and CMU systolic MPP"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WARP",
+  "a": {
+   "name": "WARP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WARP (systolic array)",
+   "why": "CMU systolic array machine"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Edinburgh Concurrent Supercomputer",
+  "a": {
+   "name": "Edinburgh Concurrent Supercomputer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Edinburgh Concurrent Supercomputer",
+   "why": "Edinburgh transputer-based machine"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NEC SX",
+  "a": {
+   "name": "NEC SX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NEC SX",
+   "why": "NEC's vector supercomputer series"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HITAC S-3000",
+  "a": {
+   "name": "HITAC S-3000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HITAC S-3000",
+   "why": "Hitachi supercomputer series"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Galaxy",
+  "a": {
+   "name": "Galaxy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Galaxy (supercomputer series)",
+   "why": "Chinese supercomputer series from the 1980s"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Heterogeneous Element Processor",
+  "a": {
+   "name": "Heterogeneous Element Processor",
+   "aliases": [
+    "HEP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Heterogeneous Element Processor",
+   "why": "Denelcor HEP multithreaded machine"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TI Advanced Scientific Computer",
+  "a": {
+   "name": "TI Advanced Scientific Computer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TI Advanced Scientific Computer",
+   "why": "Texas Instruments vector machine of the 1970s"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NEC SX-6",
+  "a": null,
+  "b": {
+   "name": "NEC SX-6",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NEC SX-6 (Category:Supercomputers)",
+   "why": "named NEC vector model, 1998"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MasPar",
+  "a": null,
+  "b": {
+   "name": "MasPar",
+   "aliases": [
+    "MasPar MP-1"
+   ],
+   "judge": "race",
+   "evidence": "MasPar (Category:Massively parallel computers)",
+   "why": "named in scope examples"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Elbrus-3",
+  "a": null,
+  "b": {
+   "name": "Elbrus-3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Elbrus (computer) (Category:Supercomputing)",
+   "why": "named in scope examples"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "S-1",
+  "a": null,
+  "b": {
+   "name": "S-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "S-1 (supercomputer) (Category:Supercomputing)",
+   "why": "Livermore S-1 project, deep cut"
+  },
+  "batch": "batch-00.txt"
+ }
+]

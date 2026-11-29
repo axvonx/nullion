@@ -1,0 +1,188 @@
+{
+ "collision-detection-algorithm": [
+  {
+   "name": "bounding volume hierarchy",
+   "aliases": [
+    "BVH",
+    "bounding box tree",
+    "BB tree"
+   ],
+   "judge": "npe",
+   "evidence": "cpBBTree (Chipmunk)",
+   "why": "named broad-phase tree"
+  },
+  {
+   "name": "spatial hash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "broadphase_spatialhash (FCL)",
+   "why": "named broad-phase grid method"
+  },
+  {
+   "name": "sweep and prune",
+   "aliases": [
+    "sort and sweep",
+    "SaP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "broadphase_SaP (FCL)",
+   "why": "named sweep method"
+  },
+  {
+   "name": "AABB tree",
+   "aliases": [
+    "dynamic AABB tree"
+   ],
+   "judge": "leak",
+   "evidence": "broadphase_dynamic_AABB_tree (FCL)",
+   "why": "named dynamic broad-phase tree"
+  },
+  {
+   "name": "interval tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "broadphase_interval_tree (FCL)",
+   "why": "1D overlap structure used in FCL"
+  },
+  {
+   "name": "expanding polytope algorithm",
+   "aliases": [
+    "EPA"
+   ],
+   "judge": "npe",
+   "evidence": "EPAPenetrationDepth (Jolt)",
+   "why": "named penetration-depth method"
+  },
+  {
+   "name": "GJK",
+   "aliases": [
+    "Gilbert-Johnson-Keerthi"
+   ],
+   "judge": "off-by-one",
+   "evidence": "GJKClosestPoint (Jolt)",
+   "why": "named convex distance method"
+  },
+  {
+   "name": "Minkowski portal refinement",
+   "aliases": [
+    "MPR"
+   ],
+   "judge": "leak",
+   "evidence": "danfis/libccd/src: mpr",
+   "why": "named convex contact method"
+  },
+  {
+   "name": "separating axis theorem",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "named convex overlap test family"
+  },
+  {
+   "name": "Lin-Canny closest features",
+   "aliases": [
+    "Lin-Canny"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named feature-tracking method"
+  },
+  {
+   "name": "V-Clip",
+   "aliases": [
+    "VClip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named Voronoi-region clipping method"
+  },
+  {
+   "name": "RAPID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named polygon-soup OBB-tree method"
+  },
+  {
+   "name": "quadtree",
+   "aliases": [
+    "quad tree"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "named 2D partition structure"
+  },
+  {
+   "name": "uniform grid",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named broad-phase partition method"
+  },
+  {
+   "name": "octree",
+   "aliases": [
+    "oct tree"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "named 3D partition structure"
+  },
+  {
+   "name": "k-d tree",
+   "aliases": [
+    "kd tree"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named space-partition structure"
+  },
+  {
+   "name": "swept AABB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named continuous-collision method"
+  },
+  {
+   "name": "conservative advancement",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "btContinuousConvexCollision (Bullet)",
+   "why": "named continuous-collision method"
+  },
+  {
+   "name": "Möller triangle-triangle intersection test",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "named triangle-pair test"
+  },
+  {
+   "name": "OBB tree",
+   "aliases": [
+    "oriented bounding box tree"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "named oriented-box hierarchy"
+  },
+  {
+   "name": "Dobkin-Kirkpatrick hierarchy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "named polyhedral hierarchy method"
+  }
+ ],
+ "womm_candidates": [
+  "Lin-Canny closest features",
+  "V-Clip",
+  "RAPID"
+ ],
+ "bitflip_candidates": [
+  "Dobkin-Kirkpatrick hierarchy",
+  "Minkowski portal refinement",
+  "Möller triangle-triangle intersection test"
+ ]
+}

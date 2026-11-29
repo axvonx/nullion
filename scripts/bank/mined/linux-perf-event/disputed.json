@@ -1,0 +1,404 @@
+[
+ {
+  "name": "sched:sched_waking",
+  "a": {
+   "name": "sched:sched_waking",
+   "aliases": [
+    "sched_waking"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sched_waking event (2)",
+   "why": "scheduler wakeup tracepoint, known mainly to kernel scheduler people"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "kmem:kmalloc",
+  "a": {
+   "name": "kmem:kmalloc",
+   "aliases": [
+    "kmalloc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kmalloc event (3)",
+   "why": "kmem allocation tracepoint in include/trace/events/kmem.h; the batch line is weak support, the tracepoint itself is real"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "cycles",
+  "a": null,
+  "b": {
+   "name": "cycles",
+   "aliases": [
+    "cpu-cycles"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "generic hardware counter"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "instructions",
+  "a": null,
+  "b": {
+   "name": "instructions",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "generic hardware counter"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "page-faults",
+  "a": null,
+  "b": {
+   "name": "page-faults",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "generic software event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "context-switches",
+  "a": null,
+  "b": {
+   "name": "context-switches",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "generic software event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "cache-misses",
+  "a": null,
+  "b": {
+   "name": "cache-misses",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)",
+   "why": "generic cache event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "branch-misses",
+  "a": null,
+  "b": {
+   "name": "branch-misses",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "generic hardware counter"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "cpu-migrations",
+  "a": null,
+  "b": {
+   "name": "cpu-migrations",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "generic software event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "task-clock",
+  "a": null,
+  "b": {
+   "name": "task-clock",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "generic software event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ref-cycles",
+  "a": null,
+  "b": {
+   "name": "ref-cycles",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "generic hardware counter"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "stalled-cycles-backend",
+  "a": null,
+  "b": {
+   "name": "stalled-cycles-backend",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "generic hardware counter"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "cache-references",
+  "a": null,
+  "b": {
+   "name": "cache-references",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "generic cache event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "cpu-clock",
+  "a": null,
+  "b": {
+   "name": "cpu-clock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "generic software event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "bus-cycles",
+  "a": null,
+  "b": {
+   "name": "bus-cycles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "generic hardware counter"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "L1-dcache-load-misses",
+  "a": null,
+  "b": {
+   "name": "L1-dcache-load-misses",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "hardware cache event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "dTLB-load-misses",
+  "a": null,
+  "b": {
+   "name": "dTLB-load-misses",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "hardware cache event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LLC-load-misses",
+  "a": null,
+  "b": {
+   "name": "LLC-load-misses",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "hardware cache event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "node-store-misses",
+  "a": null,
+  "b": {
+   "name": "node-store-misses",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "NUMA node cache event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "mem-loads",
+  "a": null,
+  "b": {
+   "name": "mem-loads",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Intel memory sampling event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "alignment-faults",
+  "a": null,
+  "b": {
+   "name": "alignment-faults",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "software event, rarely seen"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "emulation-faults",
+  "a": null,
+  "b": {
+   "name": "emulation-faults",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "software event, rarely seen"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "bpf-output",
+  "a": null,
+  "b": {
+   "name": "bpf-output",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "software event for BPF output"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "dummy",
+  "a": null,
+  "b": {
+   "name": "dummy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "placeholder software event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "cgroup-switches",
+  "a": null,
+  "b": {
+   "name": "cgroup-switches",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "software event counting cgroup switches"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "sched:sched_migrate_task",
+  "a": null,
+  "b": {
+   "name": "sched:sched_migrate_task",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "scheduler tracepoint"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "block:block_rq_issue",
+  "a": null,
+  "b": {
+   "name": "block:block_rq_issue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "block layer tracepoint"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "irq:irq_handler_entry",
+  "a": null,
+  "b": {
+   "name": "irq:irq_handler_entry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "interrupt tracepoint"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "topdown-retiring",
+  "a": null,
+  "b": {
+   "name": "topdown-retiring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "derived topdown metric perf prints"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "topdown-fe-bound",
+  "a": null,
+  "b": {
+   "name": "topdown-fe-bound",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "derived topdown metric perf prints"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "power/energy-pkg/",
+  "a": null,
+  "b": {
+   "name": "power/energy-pkg/",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "RAPL energy PMU event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "uncore_imc/cas_count_read/",
+  "a": null,
+  "b": {
+   "name": "uncore_imc/cas_count_read/",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "uncore memory controller event"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Intel MEM_LOAD_RETIRED.L3_MISS",
+  "a": null,
+  "b": {
+   "name": "Intel MEM_LOAD_RETIRED.L3_MISS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "vendor PMU event name"
+  },
+  "batch": "batch-01.txt"
+ }
+]

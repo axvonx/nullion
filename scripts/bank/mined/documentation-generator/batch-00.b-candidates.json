@@ -1,0 +1,319 @@
+{
+ "documentation-generator": [
+  {
+   "name": "Doxygen",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Repology Doc Generators: doxygen; Wikipedia list",
+   "why": "C/C++ API reference standard"
+  },
+  {
+   "name": "Javadoc",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category: Documentation generators",
+   "why": "Java's standard API reference tool"
+  },
+  {
+   "name": "JSDoc",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category: Free documentation generators",
+   "why": "JavaScript API reference generator"
+  },
+  {
+   "name": "MkDocs",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Category: Documentation generators",
+   "why": "Common documentation-site builder"
+  },
+  {
+   "name": "Sphinx",
+   "aliases": [
+    "Sphinx documentation generator"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: Sphinx (documentation generator)",
+   "why": "Python docs standard; scope example"
+  },
+  {
+   "name": "Haddock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Haddock (software)",
+   "why": "Haskell's standard doc generator"
+  },
+  {
+   "name": "Natural Docs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category: Documentation generators",
+   "why": "Multi-language; scope example leak"
+  },
+  {
+   "name": "DocFX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Microsoft .NET doc generator; scope sub-kind"
+  },
+  {
+   "name": "pdoc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia: Pdoc",
+   "why": "Python API doc generator; scope example npe"
+  },
+  {
+   "name": "phpDocumentor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: PhpDocumentor",
+   "why": "PHP doc generator; scope example heisenbug"
+  },
+  {
+   "name": "Pydoc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Category: Documentation generators",
+   "why": "Python's built-in doc tool"
+  },
+  {
+   "name": "RDoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category: Documentation generators",
+   "why": "Ruby's doc generator; scope example heisenbug"
+  },
+  {
+   "name": "ROBODoc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category: Free documentation generators",
+   "why": "Historical multi-language generator; scope race"
+  },
+  {
+   "name": "NDoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category: Free documentation generators",
+   "why": "Historical .NET generator; scope sub-kind"
+  },
+  {
+   "name": "YARD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: YARD (software)",
+   "why": "Ruby doc generator; scope sub-kind"
+  },
+  {
+   "name": "Sandcastle",
+   "aliases": [
+    "Sandcastle Help File Builder"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia: Sandcastle (software)",
+   "why": "Microsoft help generator; scope sub-kind"
+  },
+  {
+   "name": "HeaderDoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category: Documentation generators",
+   "why": "Apple's historical header-comment generator"
+  },
+  {
+   "name": "Imagix 4D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category: Documentation generators",
+   "why": "C/C++ source analysis and doc generator"
+  },
+  {
+   "name": "VBdocman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category: Documentation generators",
+   "why": "Visual Basic doc generator"
+  },
+  {
+   "name": "TestDox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category: Documentation generators",
+   "why": "Generates docs from test names"
+  },
+  {
+   "name": "Noweb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category: Documentation generators",
+   "why": "Literate programming documentation tool"
+  },
+  {
+   "name": "Epydoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Historical Python generator; scope example"
+  },
+  {
+   "name": "gtk-doc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "GNOME C library docs; scope sub-kind"
+  },
+  {
+   "name": "Widdershins",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "OpenAPI to Markdown; scope example"
+  },
+  {
+   "name": "Redoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "OpenAPI reference renderer; scope sub-kind"
+  },
+  {
+   "name": "TypeDoc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "TypeScript doc generator; scope example"
+  },
+  {
+   "name": "rustdoc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Rust's built-in doc tool; scope example"
+  },
+  {
+   "name": "godoc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Go's doc tool; scope sub-kind"
+  },
+  {
+   "name": "Docusaurus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Documentation-site builder; scope example"
+  },
+  {
+   "name": "VitePress",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "Vue documentation-site builder; scope sub-kind"
+  },
+  {
+   "name": "Antora",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Documentation-site builder; scope example"
+  },
+  {
+   "name": "Docsify",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Documentation-site builder; scope example"
+  },
+  {
+   "name": "pod2man",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Perl man-page generator; scope example"
+  },
+  {
+   "name": "ronn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Markdown man-page generator; scope example"
+  },
+  {
+   "name": "DocBook XSL stylesheets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Man-page output via XSL; scope sub-kind"
+  },
+  {
+   "name": "makeinfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Texinfo info-manual builder; scope example"
+  },
+  {
+   "name": "help2man",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Repology Doc Generators: help2man; Wikipedia list",
+   "why": "Man pages from --help output"
+  },
+  {
+   "name": "txt2man",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology Doc Generators: txt2man",
+   "why": "Man-page generator; scope example"
+  },
+  {
+   "name": "scdoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology Doc Generators: scdoc",
+   "why": "Man-page generator, like txt2man"
+  },
+  {
+   "name": "xmltoman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology Doc Generators: xmltoman",
+   "why": "XML-to-man-page generator, like txt2man"
+  },
+  {
+   "name": "mandown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology Doc Generators: mandown",
+   "why": "Markdown-to-man-page generator"
+  },
+  {
+   "name": "mdBook",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Repology Development/Documentation: mdbook",
+   "why": "Rust book-style doc builder; scope example"
+  },
+  {
+   "name": "pve-doc-generator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Repology Documentation/Other: pve-doc-generator",
+   "why": "Proxmox's own API doc generator"
+  }
+ ],
+ "womm_candidates": [
+  "Noweb",
+  "ROBODoc",
+  "Natural Docs"
+ ],
+ "bitflip_candidates": [
+  "Imagix 4D",
+  "VBdocman",
+  "TestDox"
+ ]
+}

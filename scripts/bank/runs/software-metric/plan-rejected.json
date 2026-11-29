@@ -1,0 +1,93 @@
+{
+ "error": "haiku failed after 2 attempts: ValueError: need {bitflip: <candidate name>, womm: [1-3 other candidate names]}",
+ "plan": {
+  "listings": [
+   {
+    "repo": "mozilla/rust-code-analysis",
+    "path": "src/metrics",
+    "type": "file"
+   }
+  ],
+  "heads": [
+   "complexity",
+   "coverage",
+   "coupling",
+   "cohesion",
+   "metric",
+   "density",
+   "latency",
+   "churn",
+   "debt",
+   "velocity"
+  ],
+  "trees": [
+   "kernel",
+   "src/linux",
+   "src/llvm",
+   "src/cpython",
+   "src/postgres",
+   "src/rust"
+  ],
+  "wiki": [
+   "Category:Software metrics",
+   "Category:Metrics",
+   "Category:Estimation methods"
+  ],
+  "covers": {
+   "size": [
+    "Category:Software metrics",
+    "mozilla/rust-code-analysis/src/metrics",
+    "src/cpython",
+    "src/linux"
+   ],
+   "complexity": [
+    "Category:Software metrics",
+    "mozilla/rust-code-analysis/src/metrics",
+    "src/llvm",
+    "kernel"
+   ],
+   "coupling and cohesion": [
+    "Category:Software metrics",
+    "mozilla/rust-code-analysis/src/metrics",
+    "src/llvm"
+   ],
+   "object-oriented": [
+    "Category:Software metrics",
+    "mozilla/rust-code-analysis/src/metrics",
+    "src/cpython"
+   ],
+   "quality and defects": [
+    "Category:Software metrics",
+    "Category:Metrics",
+    "src/linux"
+   ],
+   "testing and coverage": [
+    "Category:Software metrics",
+    "src/llvm",
+    "src/rust"
+   ],
+   "performance and reliability": [
+    "Category:Software metrics",
+    "src/redis",
+    "src/postgres"
+   ],
+   "delivery and process": [
+    "Category:Software metrics",
+    "src/rust",
+    "kernel"
+   ],
+   "duplication and debt": [
+    "Category:Software metrics",
+    "src/linux"
+   ],
+   "estimation": [
+    "Category:Estimation methods",
+    "Category:Software metrics",
+    "kernel"
+   ]
+  },
+  "context": [
+   "metric"
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "Multi-probe LSH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named multi-probe variant of LSH in scope (hashing sub-kind)."
+ },
+ "spectral hashing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Published binary-hashing ANN method (Weiss et al. 2008); niche, so deep-internals tier fits."
+ },
+ "FLANN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named ANN library, listed in scope as FLANN randomized KD-trees; known mainly to domain users."
+ },
+ "Random projection trees": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Published tree-based ANN structure (Dasgupta and Freund 2008); specialist tier fits."
+ },
+ "FAISS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named library in scope; widely known to domain users."
+ },
+ "Iterative quantization": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Published hashing method for ANN search (Gong and Lazebnik); specialist tier fits."
+ },
+ "Quick ADC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named PQ fast-scan method from the ANN literature; deep-internals tier fits."
+ },
+ "KD-tree forest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tree-based sub-kind in scope (KD-tree forests); plain KD-tree is out but forests are in."
+ },
+ "hnswlib": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named library in scope; domain-user tier fits."
+ },
+ "GGNN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Published GPU graph-based ANN method (Groh et al. 2019); niche, deep-internals tier fits."
+ },
+ "HNSW": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core graph-based design in scope; the sample tier matches the scope example."
+ },
+ "SONG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named GPU ANN search method from the literature; deep-internals tier fits."
+ },
+ "E2LSH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named LSH algorithm in scope (hashing sub-kind); specialist tier fits."
+ },
+ "Kernelized LSH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Published kernelised LSH method (Kulis and Grauman 2009); specialist tier fits."
+ },
+ "Inverted multi-index": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Published inverted-file partitioning design (Babenko and Lempitsky 2012) in scope."
+ },
+ "NSSG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Published graph-based ANN method (Navigating Spreading-out Graph); deep-internals tier fits."
+ },
+ "Balanced box-decomposition tree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named approximate-NN tree structure (Arya et al. 1998); specialist tier fits."
+ },
+ "Locally-adaptive vector quantization": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named quantization method (LVQ, Aguerrebere et al. 2023); deep-internals tier fits."
+ },
+ "ScaNN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named library in scope; specialist tier fits."
+ },
+ "Spill tree": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named approximate-NN tree structure (Liu, Moore and Gray 2004); specialist tier fits."
+ }
+}

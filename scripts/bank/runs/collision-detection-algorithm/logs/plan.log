@@ -1,0 +1,23 @@
+--- gemini via claude:claude-haiku-5-5 call, 51s, exit 0, prompt 13119 chars, stdout 16 chars
+[20:52:59] done
+
+
+!!! attempt 1 rejected: ValueError: wiki category 'Category:Algorithms' has 2439 articles: too broad (at most 1500; "Windows software" lists every program for Windows): pick a narrower one
+--- gemini via claude:claude-haiku-5-5 call, 30s, exit 0, prompt 13374 chars, stdout 16 chars
+[20:53:30] done
+
+
+!!! attempt 2 rejected: ValueError: listing {'repo': 'erincatto/box2d', 'path': 'src/collision', 'type': 'file'} does not resolve on GitHub: gh api repos/erincatto/box2d/contents/src/collision --jq .[] | select(.type=="file") | .name failed (1): gh: Not Found (HTTP 404)
+--- gemini via claude:claude-haiku-5-5 call, 31s, exit 0, prompt 13456 chars, stdout 16 chars
+[20:54:02] done
+
+
+!!! attempt 3 rejected: ValueError: wiki category 'Category:Algorithms' has 2439 articles: too broad (at most 1500; "Windows software" lists every program for Windows): pick a narrower one
+--- gemini via claude:claude-haiku-5-5 call, 31s, exit 0, prompt 13374 chars, stdout 16 chars
+[20:54:34] done
+
+
+--- gemini via claude:claude-haiku-5-5 call, 40s, exit 0, prompt 15551 chars, stdout 16 chars
+[20:56:27] done
+
+

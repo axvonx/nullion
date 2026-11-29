@@ -1,0 +1,278 @@
+{
+ "Euler's method": {
+  "score": 4.15,
+  "confidence": 0.44
+ },
+ "Runge-Kutta 4": {
+  "score": 3.83,
+  "confidence": 0.45
+ },
+ "Adams-Bashforth": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "Dormand-Prince": {
+  "score": 2.13,
+  "confidence": 0.66
+ },
+ "BDF": {
+  "score": 1.54,
+  "confidence": 0.66
+ },
+ "ode45": {
+  "score": 3.12,
+  "confidence": 0.56
+ },
+ "solve_ivp": {
+  "score": 2.34,
+  "confidence": 0.65
+ },
+ "Heun's method": {
+  "score": 2.01,
+  "confidence": 0.69
+ },
+ "RKF45": {
+  "score": 2.21,
+  "confidence": 0.64
+ },
+ "Midpoint method": {
+  "score": 2.24,
+  "confidence": 0.68
+ },
+ "odeint": {
+  "score": 2.11,
+  "confidence": 0.68
+ },
+ "bvp4c": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "DASSL": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "LSODE": {
+  "score": 1.15,
+  "confidence": 0.71
+ },
+ "Rosenbrock method": {
+  "score": 1.25,
+  "confidence": 0.72
+ },
+ "Adams-Bashforth-Moulton": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "LSODA": {
+  "score": 1.43,
+  "confidence": 0.69
+ },
+ "CVODE": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "DifferentialEquations.jl": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "NDSolve": {
+  "score": 2.19,
+  "confidence": 0.66
+ },
+ "Maple dsolve": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "Shooting method": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "Gragg-Bulirsch-Stoer": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "scipy.integrate.solve_bvp": {
+  "score": 1.15,
+  "confidence": 0.74
+ },
+ "DSolve": {
+  "score": 2.02,
+  "confidence": 0.64
+ },
+ "Adams-Moulton": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "Implicit Euler": {
+  "score": 2.09,
+  "confidence": 0.66
+ },
+ "Symplectic Euler": {
+  "score": 1.32,
+  "confidence": 0.72
+ },
+ "RADAU": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "DOP853": {
+  "score": 1.31,
+  "confidence": 0.67
+ },
+ "ODEPACK": {
+  "score": 1.41,
+  "confidence": 0.69
+ },
+ "IDA": {
+  "score": 1.23,
+  "confidence": 0.67
+ },
+ "ode23": {
+  "score": 2.39,
+  "confidence": 0.63
+ },
+ "ode15s": {
+  "score": 2.24,
+  "confidence": 0.64
+ },
+ "ARKIMEX": {
+  "score": 0.84,
+  "confidence": 0.59
+ },
+ "VODE": {
+  "score": 1.13,
+  "confidence": 0.74
+ },
+ "SymPy dsolve": {
+  "score": 1.64,
+  "confidence": 0.63
+ },
+ "Gear": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "dde23": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "GSL odeiv2": {
+  "score": 0.82,
+  "confidence": 0.75
+ },
+ "Boost.Odeint": {
+  "score": 0.96,
+  "confidence": 0.79
+ },
+ "Bogacki-Shampine": {
+  "score": 1.48,
+  "confidence": 0.62
+ },
+ "Radau IIA": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "Yoshida method": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "COLNEW": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "Lobatto IIIA": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "OrdinaryDiffEq.jl": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "SUNDIALS ARKODE": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Runge-Kutta-Fehlberg 7(8)": {
+  "score": 0.98,
+  "confidence": 0.73
+ },
+ "ode15i": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "GLEE": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Rosenbrock-W": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "MIMEX": {
+  "score": 1.35,
+  "confidence": 0.54
+ },
+ "Modified midpoint method": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "Symplectic RKN SB3A": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "ode23s": {
+  "score": 1.42,
+  "confidence": 0.67
+ },
+ "ZVODE": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "Symplectic Runge-Kutta-Nyström": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "Maxima ode2": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "EPISODE": {
+  "score": 1.1,
+  "confidence": 0.44
+ },
+ "DIFSUB": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "Gill's method": {
+  "score": 0.65,
+  "confidence": 0.73
+ },
+ "Milne's method": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "RODAS": {
+  "score": 0.85,
+  "confidence": 0.69
+ },
+ "SEULEX": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "Forest-Ruth": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "RADAR5": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "DASPK": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "DDASSL": {
+  "score": 0.58,
+  "confidence": 0.72
+ }
+}

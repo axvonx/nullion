@@ -1,0 +1,112 @@
+[
+ {
+  "name": "Valgrind",
+  "aliases": [
+   "valgrind tools",
+   "valgrind suite"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "async-profiler",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "JProfiler",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "heaptrack",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SystemTap",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "HP Caliper",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tracy",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Chrome DevTools profiler",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "cargo-flamegraph",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VTune",
+  "aliases": [
+   "Intel VTune",
+   "Intel VTune Profiler"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "likwid",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "tprof",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sun Studio Performance Analyzer",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DHAT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Firefox Profiler",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "py-spy",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Time Profiler",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "tcmalloc heap profiler",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Hotspot",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "perf",
+  "aliases": [
+   "Perf (Linux)",
+   "linux perf",
+   "perf tools"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

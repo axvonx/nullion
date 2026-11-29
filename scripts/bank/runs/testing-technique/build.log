@@ -1,0 +1,51 @@
+drafted scripts/bank/scopes/testing-technique.md (LLM draft: the owner vetoes)
+
+== pipeline testing-technique: scripts/bank/pipeline.py testing-technique
+[testing-technique] plan: running...
+[testing-technique] plan: done in 24s
+[testing-technique] harvest: running...
+[testing-technique] harvest: done in 13s
+[testing-technique] filter: running...
+  testing-technique: batch-00.b: 68 kept
+  testing-technique: batch-00.a: 85 kept
+[testing-technique] filter: done in 118s
+[testing-technique] compare: running...
+[testing-technique] compare: done in 0s
+[testing-technique] escalate: running...
+[testing-technique] escalate: done in 53s
+[testing-technique] merge: running...
+[testing-technique] merge: done in 9s
+[testing-technique] obvious: running...
+[testing-technique] obvious: done in 30s
+[testing-technique] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 42/59 real probe answers playable (71%); 0 Inbox-only, 17 added to the Inbox; misses: State transition testing, Path coverage, Change impact analysis, Spike testing, Canary testing, Condition coverage, Data-flow testing, Symbolic execution, Adaptive random testing, Approval testing, Contract testing, Model checking ... (design/recall/testing-technique-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! testing-technique: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox testing-technique: scripts/bank/promote-inbox.py testing-technique
+testing-technique: 22 promoted
+22 Inbox lines promoted
+
+== pipeline testing-technique (from recall): scripts/bank/pipeline.py testing-technique --from recall
+[testing-technique] plan: done (skipped)
+[testing-technique] harvest: done (skipped)
+[testing-technique] filter: done (skipped)
+[testing-technique] compare: done (skipped)
+[testing-technique] escalate: done (skipped)
+[testing-technique] merge: done (skipped)
+[testing-technique] obvious: done (skipped)
+[testing-technique] recall: running...
+[testing-technique] recall: done in 7s
+[testing-technique] dupes: running...
+[testing-technique] dupes: done in 0s
+[testing-technique] links: running...
+[testing-technique] links: done in 30s
+[testing-technique] precision: running...
+[testing-technique] precision: done in 38s
+[testing-technique] report: running...
+[testing-technique] report: done in 0s
+[testing-technique] COMPLETE (still status: draft). Report: bank/reports/testing-technique.md
+[testing-technique] NEEDS A LOOK: link coverage: 52/110 answers have a verified link (47%); prompt link yes
+[testing-technique] NEEDS A LOOK: scripts/bank/plans/testing-technique.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[testing-technique] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (X-machine testing; metamorphic testing, concolic testing, mutation testing): the owner vets them
+[testing-technique] NEEDS A LOOK: scripts/bank/obvious-draft/testing-technique.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

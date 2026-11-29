@@ -1,0 +1,156 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: stream processing.
+
+## stream-processing-system
+
+13 candidates; 3 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Apache Flink | 0 | 4 | 31 | 0.80 | npe | counts | off-by-one | — |
+| Kafka Streams | 0 | 5 | 12 | 0.80 | npe | counts | off-by-one | — |
+| Apache Storm | 0 | 1 | 19 | 0.57 | npe | counts | off-by-one | — |
+| Borealis | 0 | 7 | 0 | 0.40 | leak | judge | leak | — |
+| MillWheel | 0 | 1 | 1 | 0.28 | npe | judge | npe | — |
+| Medusa | 0 | 1 | 0 | 0.17 | heisenbug | judge | heisenbug | — |
+| Timely Dataflow | 0 | 0 | 2 | 0.17 | womm | pin | leak | — |
+| Trill | 0 | 0 | 1 | 0.11 | womm | pin | race | — |
+| Naiad | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
+| Gigascope | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| Boyer–Moore majority vote algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Misra–Gries heavy hitters algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Lossy Count Algorithm ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## stream-processing-system
+_Name a stream processing system_
+
+Works on my machine:
+- [ ] Naiad
+- [ ] Trill
+- [ ] Timely Dataflow
+- [ ] Boyer–Moore majority vote algorithm
+- [ ] Misra–Gries heavy hitters algorithm
+- [ ] Lossy Count Algorithm
+- [ ] other: 
+
+Bit Flip:
+- [ ] Gigascope
+- [ ] Medusa
+- [ ] Borealis
+- [ ] Boyer–Moore majority vote algorithm
+- [ ] Misra–Gries heavy hitters algorithm
+- [ ] Lossy Count Algorithm
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 14 |
+| harvest | done | 3 |
+| filter | done | 25 |
+| compare | done | 0 |
+| escalate | done | 14 |
+| merge | done | 6 |
+| obvious | done | 10 |
+| recall | failed | 72 |
+| dupes | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 17/20 also have an acceptable tier. Not members: Misra–Gries heavy hitters algorithm (A streaming algorithm, not a named system, framework or primitive in the scope's In list; out of category under strict reading.).
+
+## Pipeline report
+
+Generated 2026-11-29 07:50 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/stream-processing-system.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Gigascope; Naiad, Trill, Timely Dataflow): the owner vets them
+- scripts/bank/obvious-draft/stream-processing-system.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 10, pass B kept 3 of 551 harvested lines |
+| obvious coverage | PASS | 5/5 obvious answers accepted |
+| head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/stream-processing-system-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 15/63 answers have a verified link (24%); prompt link yes |
+| precision | PASS | 19/20 sampled answers are members (95%), 17/20 with acceptable tier |
+| answer count | PASS | 63 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 1 | 1 |
+| Works on my machine | 3 | 0 |
+| Null pointer exception | 11 | 11 |
+| Memory leak | 7 | 7 |
+| Race condition | 15 | 15 |
+| Heisenbug | 25 | 25 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 0.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## stream-processing-system
+_Name a stream processing system_
+
+Works on my machine:
+- [ ] Naiad
+- [ ] Trill
+- [ ] Timely Dataflow
+- [ ] Boyer–Moore majority vote algorithm
+- [ ] Misra–Gries heavy hitters algorithm
+- [ ] Lossy Count Algorithm
+- [ ] other: 
+
+Bit Flip:
+- [ ] Gigascope
+- [ ] Medusa
+- [ ] Borealis
+- [ ] Boyer–Moore majority vote algorithm
+- [ ] Misra–Gries heavy hitters algorithm
+- [ ] Lossy Count Algorithm
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 14 |
+| harvest | done | 3 |
+| filter | done | 25 |
+| compare | done | 0 |
+| escalate | done | 14 |
+| merge | done | 6 |
+| obvious | done | 10 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | done | 18 |
+| precision | done | 36 |
+| report | running |  |

@@ -1,0 +1,213 @@
+{
+ "string-similarity-measure": [
+  {
+   "name": "Levenshtein distance",
+   "aliases": [
+    "Levenshtein"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Similarity measures: Levenshtein distance",
+   "why": "classic edit distance"
+  },
+  {
+   "name": "Hamming distance",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Similarity measures: Hamming distance",
+   "why": "equal-length strings"
+  },
+  {
+   "name": "Jaro-Winkler",
+   "aliases": [
+    "Jaro-Winkler distance"
+   ],
+   "judge": "off-by-one",
+   "evidence": "rapidfuzz JaroWinkler module; Wikipedia Jaro–Winkler distance",
+   "why": "prefix-weighted Jaro"
+  },
+  {
+   "name": "Jaro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rapidfuzz distance Jaro module",
+   "why": "base of Jaro-Winkler"
+  },
+  {
+   "name": "Jaccard index",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Similarity measures: Jaccard index",
+   "why": "set overlap"
+  },
+  {
+   "name": "Cosine similarity",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia Similarity measures: Cosine similarity",
+   "why": "vector similarity over n-grams"
+  },
+  {
+   "name": "Damerau-Levenshtein distance",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wikipedia Similarity measures; rapidfuzz DamerauLevenshtein module",
+   "why": "adds transpositions"
+  },
+  {
+   "name": "Optimal string alignment distance",
+   "aliases": [
+    "OSA"
+   ],
+   "judge": "leak",
+   "evidence": "rapidfuzz distance OSA module",
+   "why": "restricted Damerau variant"
+  },
+  {
+   "name": "Indel distance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rapidfuzz distance Indel module",
+   "why": "insert and delete only"
+  },
+  {
+   "name": "LCSseq",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rapidfuzz distance LCSseq module",
+   "why": "longest common subsequence metric"
+  },
+  {
+   "name": "Sorensen-Dice coefficient",
+   "aliases": [
+    "Dice coefficient"
+   ],
+   "judge": "npe",
+   "evidence": "Wikipedia Similarity measures: Dice-Sørensen coefficient",
+   "why": "bigram-style set overlap"
+  },
+  {
+   "name": "Tversky index",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Similarity measures: Tversky index",
+   "why": "asymmetric set overlap"
+  },
+  {
+   "name": "Overlap coefficient",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Similarity measures: Overlap coefficient",
+   "why": "min-normalised set overlap"
+  },
+  {
+   "name": "Ratcliff/Obershelp",
+   "aliases": [
+    "Gestalt pattern matching"
+   ],
+   "judge": "leak",
+   "evidence": "Wikipedia Similarity measures: Gestalt pattern matching",
+   "why": "difflib SequenceMatcher measure"
+  },
+  {
+   "name": "Lee distance",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Similarity measures: Lee distance",
+   "why": "symbol-wise metric over Z4 strings"
+  },
+  {
+   "name": "Needleman-Wunsch",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "global alignment score"
+  },
+  {
+   "name": "Smith-Waterman",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "local alignment score"
+  },
+  {
+   "name": "Gotoh's affine-gap alignment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "affine gap alignment"
+  },
+  {
+   "name": "Monge-Elkan",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "hybrid token-level measure"
+  },
+  {
+   "name": "Soft TF-IDF",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "TF-IDF with fuzzy token matching"
+  },
+  {
+   "name": "Sift4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "fast approximate edit distance"
+  },
+  {
+   "name": "Bag distance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "character multiset difference"
+  },
+  {
+   "name": "Ochiai coefficient",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "cosine-style set overlap"
+  },
+  {
+   "name": "Editex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "letter-group edit costs"
+  },
+  {
+   "name": "q-gram distance",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "counts shared q-grams"
+  },
+  {
+   "name": "Normalized compression distance",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "compressor-based similarity"
+  },
+  {
+   "name": "Strike a Match",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)",
+   "why": "Simon White's bigram Dice"
+  }
+ ],
+ "womm_candidates": [
+  "Sift4",
+  "Editex",
+  "Monge-Elkan"
+ ],
+ "bitflip_candidates": [
+  "Normalized compression distance",
+  "Strike a Match",
+  "Lee distance"
+ ]
+}

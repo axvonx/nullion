@@ -1,0 +1,219 @@
+{
+ "template-engine": [
+  {
+   "name": "Jinja",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Jinja (template engine)",
+   "why": "Widely known Python engine"
+  },
+  {
+   "name": "Handlebars",
+   "aliases": [
+    "handlebars.js"
+   ],
+   "judge": "off-by-one",
+   "evidence": "handlebars.js",
+   "why": "Common logic-less JS engine"
+  },
+  {
+   "name": "Mustache",
+   "aliases": [
+    "mustache.js"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mustache (template system)",
+   "why": "Classic logic-less engine"
+  },
+  {
+   "name": "Smarty",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Smarty (template engine)",
+   "why": "Known PHP engine"
+  },
+  {
+   "name": "Twig",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Twig (template engine)",
+   "why": "Known PHP engine"
+  },
+  {
+   "name": "Thymeleaf",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Thymeleaf",
+   "why": "Known Java engine"
+  },
+  {
+   "name": "Velocity",
+   "aliases": [
+    "Apache Velocity"
+   ],
+   "judge": "npe",
+   "evidence": "Apache Velocity",
+   "why": "Known Java engine"
+  },
+  {
+   "name": "Jakarta Server Pages",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Jakarta Server Pages",
+   "why": "Standard Java server page technology"
+  },
+  {
+   "name": "Razor",
+   "aliases": [
+    "ASP.NET Razor"
+   ],
+   "judge": "npe",
+   "evidence": "ASP.NET Razor",
+   "why": "Known .NET template language"
+  },
+  {
+   "name": "Genshi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Genshi (templating language)",
+   "why": "Named Python engine, less common"
+  },
+  {
+   "name": "Mako",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mako (template engine)",
+   "why": "Named Python engine, less common"
+  },
+  {
+   "name": "Pug",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pug",
+   "why": "Indentation-based JS engine, formerly Jade"
+  },
+  {
+   "name": "Tera",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Rust engine, Inbox suggestion"
+  },
+  {
+   "name": "Haml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Haml",
+   "why": "Indentation-based Ruby engine"
+  },
+  {
+   "name": "EJS",
+   "aliases": [
+    "Embedded JavaScript"
+   ],
+   "judge": "race",
+   "evidence": "EJS",
+   "why": "Embedded-code JS engine"
+  },
+  {
+   "name": "Nunjucks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nunjucks",
+   "why": "Jinja-style JS engine"
+  },
+  {
+   "name": "Cheetah",
+   "aliases": [
+    "CheetahTemplate"
+   ],
+   "judge": "race",
+   "evidence": "CheetahTemplate",
+   "why": "Historical Python engine"
+  },
+  {
+   "name": "Template Toolkit",
+   "aliases": [
+    "Text Template Transformation Toolkit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Template Toolkit",
+   "why": "Classic Perl engine"
+  },
+  {
+   "name": "Open Power Template",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open Power Template",
+   "why": "Obscure PHP engine"
+  },
+  {
+   "name": "WebMacro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WebMacro",
+   "why": "Obscure Java engine"
+  },
+  {
+   "name": "Template Attribute Language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Template Attribute Language",
+   "why": "Named Zope template language"
+  },
+  {
+   "name": "ERuby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ERuby",
+   "why": "Early embedded-Ruby engine"
+  },
+  {
+   "name": "Dust",
+   "aliases": [
+    "dustjs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dustjs",
+   "why": "Obscure async JS engine"
+  },
+  {
+   "name": "doT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "doT",
+   "why": "Fast obscure JS engine"
+  },
+  {
+   "name": "Swig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "swig",
+   "why": "Obscure Node engine"
+  },
+  {
+   "name": "Eco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eco",
+   "why": "Obscure CoffeeScript engine"
+  },
+  {
+   "name": "XTemplate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xtemplate",
+   "why": "Obscure JS engine"
+  }
+ ],
+ "womm_candidates": [
+  "Mustache",
+  "Handlebars",
+  "Smarty"
+ ],
+ "bitflip_candidates": [
+  "doT",
+  "Open Power Template",
+  "WebMacro"
+ ]
+}

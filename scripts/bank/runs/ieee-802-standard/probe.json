@@ -1,0 +1,515 @@
+[
+ {
+  "name": "802.3",
+  "aliases": [
+   "Ethernet",
+   "IEEE 802.3"
+  ],
+  "sub_kind": "Wired LAN",
+  "depth": "common"
+ },
+ {
+  "name": "802.11",
+  "aliases": [
+   "Wi-Fi",
+   "WiFi",
+   "IEEE 802.11"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "common"
+ },
+ {
+  "name": "802.1Q",
+  "aliases": [
+   "VLAN",
+   "VLAN tagging",
+   "dot1q"
+  ],
+  "sub_kind": "Bridging and switching",
+  "depth": "common"
+ },
+ {
+  "name": "802.1D",
+  "aliases": [
+   "STP",
+   "Spanning Tree",
+   "Spanning Tree Protocol"
+  ],
+  "sub_kind": "Bridging and switching",
+  "depth": "common"
+ },
+ {
+  "name": "802.15.1",
+  "aliases": [
+   "Bluetooth",
+   "BT"
+  ],
+  "sub_kind": "Wireless personal area",
+  "depth": "common"
+ },
+ {
+  "name": "802.11ax",
+  "aliases": [
+   "Wi-Fi 6"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "common"
+ },
+ {
+  "name": "802.11be",
+  "aliases": [
+   "Wi-Fi 7"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "common"
+ },
+ {
+  "name": "802.1X",
+  "aliases": [
+   "port-based NAC",
+   "dot1x"
+  ],
+  "sub_kind": "Access control and security",
+  "depth": "common"
+ },
+ {
+  "name": "802.16",
+  "aliases": [
+   "WiMAX"
+  ],
+  "sub_kind": "Metropolitan and broadband",
+  "depth": "common"
+ },
+ {
+  "name": "802.15.4",
+  "aliases": [
+   "Zigbee"
+  ],
+  "sub_kind": "Wireless personal area",
+  "depth": "common"
+ },
+ {
+  "name": "802.11ac",
+  "aliases": [
+   "Wi-Fi 5"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "common"
+ },
+ {
+  "name": "802.11n",
+  "aliases": [
+   "Wi-Fi 4"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "common"
+ },
+ {
+  "name": "802.2",
+  "aliases": [
+   "LLC",
+   "Logical Link Control"
+  ],
+  "sub_kind": "Logical link and framework",
+  "depth": "common"
+ },
+ {
+  "name": "802.11g",
+  "aliases": [],
+  "sub_kind": "Wireless LAN",
+  "depth": "common"
+ },
+ {
+  "name": "802.3ab",
+  "aliases": [
+   "Gigabit Ethernet",
+   "1000BASE-T"
+  ],
+  "sub_kind": "Wired LAN",
+  "depth": "common"
+ },
+ {
+  "name": "802.3ae",
+  "aliases": [
+   "10GbE",
+   "10 Gigabit Ethernet"
+  ],
+  "sub_kind": "Wired LAN",
+  "depth": "mid"
+ },
+ {
+  "name": "802.3bz",
+  "aliases": [
+   "multi-gig",
+   "2.5GBASE-T"
+  ],
+  "sub_kind": "Wired LAN",
+  "depth": "mid"
+ },
+ {
+  "name": "802.3bt",
+  "aliases": [
+   "PoE++"
+  ],
+  "sub_kind": "Wired LAN",
+  "depth": "mid"
+ },
+ {
+  "name": "802.3at",
+  "aliases": [
+   "PoE+"
+  ],
+  "sub_kind": "Wired LAN",
+  "depth": "mid"
+ },
+ {
+  "name": "802.3af",
+  "aliases": [
+   "PoE"
+  ],
+  "sub_kind": "Wired LAN",
+  "depth": "mid"
+ },
+ {
+  "name": "802.1AX",
+  "aliases": [
+   "link aggregation",
+   "LAG",
+   "LACP",
+   "802.3ad"
+  ],
+  "sub_kind": "Bridging and switching",
+  "depth": "mid"
+ },
+ {
+  "name": "802.1w",
+  "aliases": [
+   "RSTP",
+   "Rapid Spanning Tree"
+  ],
+  "sub_kind": "Bridging and switching",
+  "depth": "mid"
+ },
+ {
+  "name": "802.1AB",
+  "aliases": [
+   "LLDP"
+  ],
+  "sub_kind": "Logical link and framework",
+  "depth": "mid"
+ },
+ {
+  "name": "802.11i",
+  "aliases": [
+   "WPA2"
+  ],
+  "sub_kind": "Access control and security",
+  "depth": "mid"
+ },
+ {
+  "name": "802.1AE",
+  "aliases": [
+   "MACsec"
+  ],
+  "sub_kind": "Access control and security",
+  "depth": "mid"
+ },
+ {
+  "name": "802.11r",
+  "aliases": [
+   "fast roaming",
+   "FT"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "mid"
+ },
+ {
+  "name": "802.11k",
+  "aliases": [
+   "radio resource management"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "mid"
+ },
+ {
+  "name": "802.11ad",
+  "aliases": [
+   "WiGig"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "mid"
+ },
+ {
+  "name": "802.11ah",
+  "aliases": [
+   "HaLow"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "mid"
+ },
+ {
+  "name": "802.15.3",
+  "aliases": [
+   "high-rate WPAN"
+  ],
+  "sub_kind": "Wireless personal area",
+  "depth": "mid"
+ },
+ {
+  "name": "802.20",
+  "aliases": [
+   "MBWA",
+   "Mobile Broadband Wireless Access"
+  ],
+  "sub_kind": "Metropolitan and broadband",
+  "depth": "mid"
+ },
+ {
+  "name": "802.21",
+  "aliases": [
+   "MIH",
+   "media independent handover"
+  ],
+  "sub_kind": "Coexistence and emerging",
+  "depth": "mid"
+ },
+ {
+  "name": "802.1AR",
+  "aliases": [
+   "IDevID"
+  ],
+  "sub_kind": "Logical link and framework",
+  "depth": "mid"
+ },
+ {
+  "name": "802.11e",
+  "aliases": [
+   "WMM",
+   "QoS"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "mid"
+ },
+ {
+  "name": "802.11w",
+  "aliases": [
+   "PMF",
+   "protected management frames"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "mid"
+ },
+ {
+  "name": "802.4",
+  "aliases": [
+   "token bus"
+  ],
+  "sub_kind": "Wired LAN",
+  "depth": "deep"
+ },
+ {
+  "name": "802.5",
+  "aliases": [
+   "token ring"
+  ],
+  "sub_kind": "Wired LAN",
+  "depth": "deep"
+ },
+ {
+  "name": "802.12",
+  "aliases": [
+   "demand priority",
+   "100VG-AnyLAN"
+  ],
+  "sub_kind": "Wired LAN",
+  "depth": "deep"
+ },
+ {
+  "name": "802.17",
+  "aliases": [
+   "RPR",
+   "resilient packet ring"
+  ],
+  "sub_kind": "Metropolitan and broadband",
+  "depth": "deep"
+ },
+ {
+  "name": "802.22",
+  "aliases": [
+   "WRAN",
+   "white-space TV"
+  ],
+  "sub_kind": "Coexistence and emerging",
+  "depth": "deep"
+ },
+ {
+  "name": "802.19",
+  "aliases": [
+   "coexistence TAG"
+  ],
+  "sub_kind": "Coexistence and emerging",
+  "depth": "deep"
+ },
+ {
+  "name": "802.1Qbv",
+  "aliases": [
+   "time-aware shaper",
+   "TSN scheduling"
+  ],
+  "sub_kind": "Bridging and switching",
+  "depth": "deep"
+ },
+ {
+  "name": "802.1AS",
+  "aliases": [
+   "gPTP",
+   "generalized precision time protocol"
+  ],
+  "sub_kind": "Bridging and switching",
+  "depth": "deep"
+ },
+ {
+  "name": "802.1Qbb",
+  "aliases": [
+   "priority flow control",
+   "PFC"
+  ],
+  "sub_kind": "Bridging and switching",
+  "depth": "deep"
+ },
+ {
+  "name": "802.1CB",
+  "aliases": [
+   "FRER",
+   "frame replication and elimination"
+  ],
+  "sub_kind": "Bridging and switching",
+  "depth": "deep"
+ },
+ {
+  "name": "802.1ag",
+  "aliases": [
+   "CFM",
+   "connectivity fault management"
+  ],
+  "sub_kind": "Bridging and switching",
+  "depth": "deep"
+ },
+ {
+  "name": "802.11s",
+  "aliases": [
+   "mesh networking"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "deep"
+ },
+ {
+  "name": "802.11p",
+  "aliases": [
+   "DSRC",
+   "WAVE"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "deep"
+ },
+ {
+  "name": "802.11u",
+  "aliases": [
+   "Hotspot 2.0",
+   "HS2.0"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "deep"
+ },
+ {
+  "name": "802.11v",
+  "aliases": [
+   "BSS transition"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "deep"
+ },
+ {
+  "name": "802.11ay",
+  "aliases": [
+   "EDMG"
+  ],
+  "sub_kind": "Wireless LAN",
+  "depth": "deep"
+ },
+ {
+  "name": "802.15.6",
+  "aliases": [
+   "BAN",
+   "body area network"
+  ],
+  "sub_kind": "Wireless personal area",
+  "depth": "deep"
+ },
+ {
+  "name": "802.16e",
+  "aliases": [
+   "mobile WiMAX"
+  ],
+  "sub_kind": "Metropolitan and broadband",
+  "depth": "deep"
+ },
+ {
+  "name": "802.16m",
+  "aliases": [
+   "WiMAX 2"
+  ],
+  "sub_kind": "Metropolitan and broadband",
+  "depth": "deep"
+ },
+ {
+  "name": "802.3ah",
+  "aliases": [
+   "EFM",
+   "Ethernet in the First Mile"
+  ],
+  "sub_kind": "Wired LAN",
+  "depth": "deep"
+ },
+ {
+  "name": "802.3an",
+  "aliases": [
+   "10GBASE-T"
+  ],
+  "sub_kind": "Wired LAN",
+  "depth": "deep"
+ },
+ {
+  "name": "802.1Qaz",
+  "aliases": [
+   "ETS",
+   "enhanced transmission selection"
+  ],
+  "sub_kind": "Bridging and switching",
+  "depth": "deep"
+ },
+ {
+  "name": "802.3cg",
+  "aliases": [
+   "10BASE-T1L"
+  ],
+  "sub_kind": "Wired LAN",
+  "depth": "deep"
+ },
+ {
+  "name": "802.1Qci",
+  "aliases": [
+   "per-stream filtering and policing"
+  ],
+  "sub_kind": "Bridging and switching",
+  "depth": "deep"
+ },
+ {
+  "name": "802.1Qbu",
+  "aliases": [
+   "frame preemption"
+  ],
+  "sub_kind": "Bridging and switching",
+  "depth": "deep"
+ }
+]

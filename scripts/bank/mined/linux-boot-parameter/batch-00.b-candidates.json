@@ -1,0 +1,638 @@
+{
+ "linux-boot-parameter": [
+  {
+   "name": "root",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "batch registry line: root",
+   "why": "first boot parameter most know"
+  },
+  {
+   "name": "quiet",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "batch registry line: quiet",
+   "why": "everyone's first kernel option"
+  },
+  {
+   "name": "init",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "batch registry line: init",
+   "why": "names the first userspace program"
+  },
+  {
+   "name": "console",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "batch registry line: console",
+   "why": "well-known output option"
+  },
+  {
+   "name": "selinux",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "batch registry line: selinux",
+   "why": "widely known security module switch"
+  },
+  {
+   "name": "debug",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: debug",
+   "why": "common debugging switch"
+  },
+  {
+   "name": "ro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: ro",
+   "why": "mounts root read-only"
+  },
+  {
+   "name": "rw",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: rw",
+   "why": "mounts root read-write"
+  },
+  {
+   "name": "earlycon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: earlycon",
+   "why": "early console for boot debugging"
+  },
+  {
+   "name": "loglevel",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: loglevel",
+   "why": "sets console message verbosity"
+  },
+  {
+   "name": "mitigations",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: mitigations",
+   "why": "CPU vulnerability mitigation switch"
+  },
+  {
+   "name": "transparent_hugepage",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: transparent_hugepage",
+   "why": "THP control on the command line"
+  },
+  {
+   "name": "nohz_full",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: nohz_full",
+   "why": "tickless CPUs for latency work"
+  },
+  {
+   "name": "rcu_nocbs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)",
+   "why": "offloads RCU callbacks from CPUs"
+  },
+  {
+   "name": "apparmor",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: apparmor",
+   "why": "enables the AppArmor LSM"
+  },
+  {
+   "name": "acpi",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: acpi",
+   "why": "acpi=off is a classic boot fix"
+  },
+  {
+   "name": "pti",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: pti",
+   "why": "page-table isolation switch"
+  },
+  {
+   "name": "nomodeset",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: nomodeset",
+   "why": "disables kernel mode setting, common fix"
+  },
+  {
+   "name": "printk.time",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "batch registry line: printk.time",
+   "why": "timestamps kernel log messages"
+  },
+  {
+   "name": "rootwait",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: rootwait",
+   "why": "waits for root device to appear"
+  },
+  {
+   "name": "rootfstype",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: rootfstype",
+   "why": "names the root filesystem type"
+  },
+  {
+   "name": "rdinit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: rdinit",
+   "why": "sets the initramfs init program"
+  },
+  {
+   "name": "earlyprintk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: earlyprintk",
+   "why": "older early output option"
+  },
+  {
+   "name": "ignore_loglevel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: ignore_loglevel",
+   "why": "prints all kernel messages to console"
+  },
+  {
+   "name": "mem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: mem",
+   "why": "caps usable physical memory"
+  },
+  {
+   "name": "memmap",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: memmap",
+   "why": "reserves or overrides memory ranges"
+  },
+  {
+   "name": "numa",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: numa",
+   "why": "NUMA policy switch at boot"
+  },
+  {
+   "name": "hugepagesz",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: hugepagesz",
+   "why": "sets hugepage size at boot"
+  },
+  {
+   "name": "hugepages",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: hugepages",
+   "why": "reserves hugepages at boot"
+  },
+  {
+   "name": "movablecore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: movablecore",
+   "why": "reserves movable memory zone"
+  },
+  {
+   "name": "crashkernel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: crashkernel",
+   "why": "reserves memory for kdump"
+  },
+  {
+   "name": "idle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: idle",
+   "why": "overrides CPU idle behaviour"
+  },
+  {
+   "name": "nohz",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: nohz",
+   "why": "controls tickless idle"
+  },
+  {
+   "name": "pci",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: pci",
+   "why": "PCI bus configuration switches"
+  },
+  {
+   "name": "intel_iommu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: intel_iommu",
+   "why": "enables or disables Intel IOMMU"
+  },
+  {
+   "name": "iommu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: iommu",
+   "why": "general IOMMU policy switch"
+  },
+  {
+   "name": "init_on_alloc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: init_on_alloc",
+   "why": "zeroes allocations for hardening"
+  },
+  {
+   "name": "init_on_free",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: init_on_free",
+   "why": "zeroes freed memory for hardening"
+  },
+  {
+   "name": "ima_policy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: ima_policy",
+   "why": "selects IMA measurement policy"
+  },
+  {
+   "name": "lockdown",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: lockdown",
+   "why": "kernel lockdown mode switch"
+  },
+  {
+   "name": "audit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: audit",
+   "why": "enables kernel audit subsystem at boot"
+  },
+  {
+   "name": "security",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: security",
+   "why": "selects security modules at boot"
+  },
+  {
+   "name": "lsm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: lsm",
+   "why": "orders linux security modules"
+  },
+  {
+   "name": "enforcing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: enforcing",
+   "why": "SELinux enforcing mode at boot"
+  },
+  {
+   "name": "spectre_v2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: spectre_v2",
+   "why": "Spectre v2 mitigation selector"
+  },
+  {
+   "name": "kmemleak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: kmemleak",
+   "why": "enables kernel memory leak detector"
+  },
+  {
+   "name": "oops",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: oops",
+   "why": "sets behaviour on kernel oops"
+  },
+  {
+   "name": "tsc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: tsc",
+   "why": "TSC clock source behaviour switch"
+  },
+  {
+   "name": "cgroup_disable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: cgroup_disable",
+   "why": "disables named cgroup controllers"
+  },
+  {
+   "name": "ftrace",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: ftrace",
+   "why": "enables tracing at boot"
+  },
+  {
+   "name": "usbcore.autosuspend",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: usbcore.autosuspend",
+   "why": "USB autosuspend delay parameter"
+  },
+  {
+   "name": "kvm.nx_huge_pages",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: kvm.nx_huge_pages",
+   "why": "KVM huge page mitigation module parameter"
+  },
+  {
+   "name": "maxcpus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: maxcpus",
+   "why": "limits CPUs brought online at boot"
+  },
+  {
+   "name": "nosmt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: nosmt",
+   "why": "disables SMT hyperthreading"
+  },
+  {
+   "name": "clocksource",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: clocksource",
+   "why": "selects the kernel clocksource"
+  },
+  {
+   "name": "threadirqs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: threadirqs",
+   "why": "forces IRQ handlers into threads"
+  },
+  {
+   "name": "rootdelay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: rootdelay",
+   "why": "delays before mounting root"
+  },
+  {
+   "name": "isolcpus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: isolcpus",
+   "why": "isolates CPUs from the scheduler"
+  },
+  {
+   "name": "nokaslr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: nokaslr",
+   "why": "disables kernel address randomisation"
+  },
+  {
+   "name": "randomize_kstack_offset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: randomize_kstack_offset",
+   "why": "per-syscall kernel stack randomisation"
+  },
+  {
+   "name": "slab_nomerge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: slab_nomerge",
+   "why": "stops slab cache merging"
+  },
+  {
+   "name": "noapic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: noapic",
+   "why": "disables the IO-APIC"
+  },
+  {
+   "name": "hpet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: hpet",
+   "why": "controls the HPET timer"
+  },
+  {
+   "name": "memtest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: memtest",
+   "why": "boot-time memory pattern test"
+  },
+  {
+   "name": "noirqdebug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: noirqdebug",
+   "why": "disables spurious IRQ detection"
+  },
+  {
+   "name": "page_poison",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: page_poison",
+   "why": "poisons freed pages to catch misuse"
+  },
+  {
+   "name": "debug_pagealloc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: debug_pagealloc",
+   "why": "unmaps freed pages to catch use-after-free"
+  },
+  {
+   "name": "dma_debug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: dma_debug",
+   "why": "tracks DMA mapping misuse"
+  },
+  {
+   "name": "irqpoll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: irqpoll",
+   "why": "polls IRQs to work around broken hardware"
+  },
+  {
+   "name": "tsx_async_abort",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: tsx_async_abort",
+   "why": "TSX async abort mitigation control"
+  },
+  {
+   "name": "retbleed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: retbleed",
+   "why": "return-branch speculation mitigation"
+  },
+  {
+   "name": "kpti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: kpti",
+   "why": "historical page-table isolation switch"
+  },
+  {
+   "name": "vsyscall",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: vsyscall",
+   "why": "legacy vsyscall page control"
+  },
+  {
+   "name": "l1tf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: l1tf",
+   "why": "L1TF mitigation control"
+  },
+  {
+   "name": "mds",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: mds",
+   "why": "MDS mitigation control"
+  },
+  {
+   "name": "srbds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: srbds",
+   "why": "SRBDS mitigation control"
+  },
+  {
+   "name": "movable_node",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: movable_node",
+   "why": "hotpluggable memory as movable nodes"
+  },
+  {
+   "name": "numa_balancing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: numa_balancing",
+   "why": "automatic NUMA page migration switch"
+  },
+  {
+   "name": "lapic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: lapic",
+   "why": "local APIC behaviour switch"
+  },
+  {
+   "name": "rcupdate.rcu_expedited",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: rcupdate.rcu_expedited",
+   "why": "forces expedited RCU grace periods"
+  },
+  {
+   "name": "rcu_nocb_poll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: rcu_nocb_poll",
+   "why": "polls RCU no-callback CPUs"
+  },
+  {
+   "name": "pcie_aspm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: pcie_aspm",
+   "why": "PCIe active state power management"
+  },
+  {
+   "name": "nowatchdog",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "batch registry line: nowatchdog",
+   "why": "disables the lockup watchdogs"
+  },
+  {
+   "name": "psi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: psi",
+   "why": "enables pressure stall information"
+  }
+ ],
+ "womm_candidates": [
+  {
+   "name": "nosmt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: nosmt",
+   "why": "feels obscure, widely known in ops"
+  },
+  {
+   "name": "threadirqs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "batch registry line: threadirqs",
+   "why": "feels obscure, known to RT people"
+  },
+  {
+   "name": "slab_nomerge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: slab_nomerge",
+   "why": "feels obscure, kernel hardening folk know it"
+  }
+ ],
+ "bitflip_candidates": [
+  {
+   "name": "memtest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: memtest",
+   "why": "a boot parameter that hunts bit flips"
+  },
+  {
+   "name": "randomize_kstack_offset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: randomize_kstack_offset",
+   "why": "long name, deep hardening cut"
+  },
+  {
+   "name": "noapic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "batch registry line: noapic",
+   "why": "delightfully arcane interrupt controller switch"
+  }
+ ]
+}

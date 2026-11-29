@@ -1,0 +1,41 @@
+{
+ "css-framework": [
+  {
+   "name": "PatternFly",
+   "aliases": [],
+   "judge": "race",
+   "why": "Red Hat design-system CSS that ships as a usable stylesheet under its own name (scope: design-system CSS). Evidence is only the angular-patternfly wrapper dir, so the name rests on the design system itself."
+  },
+  {
+   "name": "Boosted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Bootstrap-based kit with its own name and project, not a plain binding of Bootstrap."
+  },
+  {
+   "name": "Repaintless.css",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Named stylesheet library, but it is an animation-only kit rather than a layout or component framework, and the scope's In/Out rulings don't settle that. Left for a person."
+  },
+  {
+   "name": "Backpack.css",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named small stylesheet kit (scope: minimal and small kits)."
+  },
+  {
+   "name": "Absurd",
+   "aliases": ["Absurd Framework"],
+   "judge": "heisenbug",
+   "why": "Named CSS framework, deep cut; 'Absurd Framework' is the project's long name."
+  },
+  {
+   "name": "Phonon",
+   "aliases": ["PhononJs"],
+   "judge": "heisenbug",
+   "why": "Named mobile UI toolkit that styles pages with its own stylesheet (scope: toolkit with its own name). PhononJs is the same project's package name."
+  }
+ ]
+}

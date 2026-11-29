@@ -1,0 +1,51 @@
+drafted scripts/bank/scopes/conflict-free-replicated-data-type.md (LLM draft: the owner vetoes)
+
+== pipeline conflict-free-replicated-data-type: scripts/bank/pipeline.py conflict-free-replicated-data-type
+[conflict-free-replicated-data-type] plan: running...
+[conflict-free-replicated-data-type] plan: done in 13s
+[conflict-free-replicated-data-type] harvest: running...
+[conflict-free-replicated-data-type] harvest: done in 1s
+[conflict-free-replicated-data-type] filter: running...
+  conflict-free-replicated-data-type: batch-00.a: 0 kept
+  conflict-free-replicated-data-type: batch-00.b: 22 kept
+[conflict-free-replicated-data-type] filter: done in 30s
+[conflict-free-replicated-data-type] compare: running...
+[conflict-free-replicated-data-type] compare: done in 0s
+[conflict-free-replicated-data-type] escalate: running...
+[conflict-free-replicated-data-type] escalate: done in 36s
+[conflict-free-replicated-data-type] merge: running...
+[conflict-free-replicated-data-type] merge: done in 15s
+[conflict-free-replicated-data-type] obvious: running...
+[conflict-free-replicated-data-type] obvious: done in 22s
+[conflict-free-replicated-data-type] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 20/28 real probe answers playable (71%); 0 Inbox-only, 8 added to the Inbox; misses: ORSWOT, RW-Set, Chronofold, Fugue, Logoot-Undo, LogootSplit, 2P2P-Graph, PN-Set (design/recall/conflict-free-replicated-data-type-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! conflict-free-replicated-data-type: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox conflict-free-replicated-data-type: scripts/bank/promote-inbox.py conflict-free-replicated-data-type
+conflict-free-replicated-data-type: 8 promoted
+8 Inbox lines promoted
+
+== pipeline conflict-free-replicated-data-type (from recall): scripts/bank/pipeline.py conflict-free-replicated-data-type --from recall
+[conflict-free-replicated-data-type] plan: done (skipped)
+[conflict-free-replicated-data-type] harvest: done (skipped)
+[conflict-free-replicated-data-type] filter: done (skipped)
+[conflict-free-replicated-data-type] compare: done (skipped)
+[conflict-free-replicated-data-type] escalate: done (skipped)
+[conflict-free-replicated-data-type] merge: done (skipped)
+[conflict-free-replicated-data-type] obvious: done (skipped)
+[conflict-free-replicated-data-type] recall: running...
+[conflict-free-replicated-data-type] recall: done in 16s
+[conflict-free-replicated-data-type] dupes: running...
+[conflict-free-replicated-data-type] dupes: done in 0s
+[conflict-free-replicated-data-type] links: running...
+[conflict-free-replicated-data-type] links: done in 15s
+[conflict-free-replicated-data-type] precision: running...
+[conflict-free-replicated-data-type] precision: done in 27s
+[conflict-free-replicated-data-type] report: running...
+[conflict-free-replicated-data-type] report: done in 0s
+[conflict-free-replicated-data-type] COMPLETE (still status: draft). Report: bank/reports/conflict-free-replicated-data-type.md
+[conflict-free-replicated-data-type] NEEDS A LOOK: link coverage: 13/32 answers have a verified link (41%); prompt link yes
+[conflict-free-replicated-data-type] NEEDS A LOOK: scripts/bank/plans/conflict-free-replicated-data-type.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+[conflict-free-replicated-data-type] NEEDS A LOOK: Bit Flip / Works on my machine PINNED BY AN LLM (Kleppmann's replicated tree; Treedoc, Logoot, Causal Tree): the owner vets them
+[conflict-free-replicated-data-type] NEEDS A LOOK: scripts/bank/obvious-draft/conflict-free-replicated-data-type.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)

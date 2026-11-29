@@ -1,0 +1,386 @@
+{
+ "arm-core": [
+  {
+   "name": "Cortex-A35",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cortex-A53",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cortex-A55",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cortex-A57",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cortex-A65",
+   "aliases": [
+    "Cortex-A65AE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cortex-A715",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cortex-A72",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cortex-A720",
+   "aliases": [
+    "Cortex-A720AE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cortex-A725",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cortex-A73",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cortex-A75",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cortex-A76",
+   "aliases": [
+    "Cortex-A76AE"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Cortex-A77",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cortex-A78",
+   "aliases": [
+    "Cortex-A78AE"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Cortex-A78C",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cortex-A510",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cortex-A520",
+   "aliases": [
+    "Cortex-A520AE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cortex-X1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cortex-X2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cortex-X3",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cortex-X4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cortex-X925",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cortex-M0",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cortex-M0+",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cortex-M1",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cortex-M3",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cortex-M4",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cortex-M7",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cortex-M23",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cortex-M33",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cortex-M55",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cortex-M85",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Neoverse E1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neoverse N1",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Neoverse N2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neoverse N3",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neoverse V1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neoverse V2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neoverse V3",
+   "aliases": [
+    "Neoverse V3AE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "C1-Nano",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C1-Pro",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "C1-Premium",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "C1-Ultra",
+   "aliases": [
+    "Arm C1-Ultra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "C2-Ultra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARM7TDMI",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ARM9TDMI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ARM920T",
+   "aliases": [
+    "ARM920"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARM926EJ-S",
+   "aliases": [
+    "ARM926"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ARM946E-S",
+   "aliases": [
+    "ARM946"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARM720T",
+   "aliases": [
+    "ARM720"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARM740T",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARM922T",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARM925T",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARM940T",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARM1020E",
+   "aliases": [
+    "ARM1020"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARM1022E",
+   "aliases": [
+    "ARM1022"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARM1026EJ-S",
+   "aliases": [
+    "ARM1026"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARM1136JF-S",
+   "aliases": [
+    "ARM1136"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARM1176JZF-S",
+   "aliases": [
+    "ARM1176"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "StrongARM",
+   "aliases": [
+    "SA-110",
+    "SA-1100"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "XScale",
+   "aliases": [
+    "XSC3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Feroceon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FA526",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mohawk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Firestorm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kryo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Carmel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Denver",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STAR-MC1",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

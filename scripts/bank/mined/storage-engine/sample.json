@@ -1,0 +1,109 @@
+[
+ {
+  "name": "PostgreSQL heap",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SkimpyStash",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Neo4j native store",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Bitcask",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ColumnStore",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CSV",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tokyo Cabinet",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TempTable",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Berkeley DB",
+  "aliases": [
+   "Berkeley Database",
+   "BDB"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Spider",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HyperLevelDB",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gorilla",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "WiredTiger",
+  "aliases": [
+   "WT engine"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "MEMORY",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Badger",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Titan",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "XtraDB",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LevelDB",
+  "aliases": [
+   "Google LevelDB"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Citus columnar",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PBXT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

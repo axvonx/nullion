@@ -1,0 +1,122 @@
+[
+ {
+  "name": "AF_NETBEUI",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AF_ATMPVC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AF_NETBIOS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AF_PPPOX",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AF_IMPLINK",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AF_NETROM",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AF_BLUETOOTH",
+  "aliases": [
+   "bluetooth",
+   "PF_BLUETOOTH"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "AF_CAN",
+  "aliases": [
+   "PF_CAN"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "AF_KCM",
+  "aliases": [
+   "kcm",
+   "PF_KCM"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AF_BTH",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AF_UNIX",
+  "aliases": [
+   "Unix domain",
+   "Unix domain socket",
+   "AF_LOCAL",
+   "PF_UNIX",
+   "unix"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "AF_DECnet",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AF_LAT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AF_HYLINK",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AF_CAIF",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AF_KEY",
+  "aliases": [
+   "pfkeyv2",
+   "PF_KEY"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "AF_PUP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AF_MCTP",
+  "aliases": [
+   "mctp",
+   "PF_MCTP"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AF_ISDN",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AF_ASH",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]
