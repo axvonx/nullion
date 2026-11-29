@@ -760,12 +760,13 @@ def check_obvious(d, n_answers: int | None = None) -> list[dict]:
 def stage_obvious(run: Run) -> None:
     path = next((d / f"{run.cid}.json" for d in (OBVIOUS, OBVIOUS_DRAFT) if (d / f"{run.cid}.json").exists()),
                 OBVIOUS_DRAFT / f"{run.cid}.json")
+    b = parse_bank(run.bank)
+    n_answers = sum(len(v) for h, v in b["tiers"].items() if h != "Inbox")
     if path.exists():
-        check_obvious(json.loads(path.read_text()))
+        # The same bounds it was drafted under (a small category's list is short), not the big-category default.
+        check_obvious(json.loads(path.read_text()), n_answers)
         run.state["obvious_origin"] = "existing"
     else:
-        b = parse_bank(run.bank)
-        n_answers = sum(len(v) for h, v in b["tiers"].items() if h != "Inbox")
         _, target, _ = obvious_bounds(n_answers)
         example = (OBVIOUS / "git-subcommand.json").read_text()[:900]
         have = ", ".join(a["name"] for t in ("Off-by-one", "Null pointer exception") for a in b["tiers"].get(t, [])[:25])
