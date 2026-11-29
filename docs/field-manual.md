@@ -117,7 +117,7 @@ The approved `writing/manual/**/*.md` entries (names, blurbs, notes) are scaffol
   - `design/naming/run-cull.sh` (hydrogen-low) and `scripts/naming-apply-cull.py` marked 163 entities for deletion
     (`by: "cull"`; `--undo` reverses them).
   - The world keeps them as unnamed scenery until replacement art restores each layer to 20 prop types. Then they
-    leave the world. Details are in `CLAUDE.md` under Deferred decisions.
+    leave the world. Details are in `docs/decisions.md`.
 - **Concurrent edits.** The server merges saves entity by entity, and the newer `updatedAt` wins, so a script and an
   open page never overwrite each other.
 

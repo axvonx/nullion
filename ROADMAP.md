@@ -8,7 +8,7 @@ Updated 2026-11-27.
 
 - **GUI, world and code: far ahead of content.** Title, reveal, tier reactions, console forms, sound, favicon done. 29 + 2 layers (one module each in `src/layers/`), 588 prop types at 20+ per layer, all following `docs/art-style.md`. Endless is released (offered on the end card after the daily; hearts, saved runs, a personal best); True Endless is debug-only. The refactor of 2026-11-27 left one module per layer, per mode, per entity.
 - **Answer bank: thin.** 45 approved categories (2026-11-27) and 148 drafts, 7 of them pipeline-complete and waiting for review (REVIEW.md). With 7 prompts a day, the 45 repeat about every 6 days.
-- **Answer matching: fixed 2026-11-27** (phrasings, four-letter swaps, sure corrections; `CLAUDE.md`). Guesses outside the bank: a debug-only Wikipedia check is being evaluated (`src/game/outside-check.ts`).
+- **Answer matching: fixed 2026-11-27** (phrasings, four-letter swaps, sure corrections; `docs/answer-bank.md`). Guesses outside the bank: a debug-only Wikipedia check is being evaluated (`src/game/outside-check.ts`).
 - **Field Manual: built, mostly unwritten.** The binder ships; 38 approved pages, 347 LLM-drafted pages (debug only) from the naming desk, about 220 new entities still unnamed there.
 - **Recall is measurable now:** `scripts/bank/recall.py` (Wikipedia categories as references, members judged) and the missed-guesses log (`scripts/bank/misses.py`) feed the Inbox. The database showed the gap: 13+ well-known systems missing from a two-listing plan.
 - **Content is the bottleneck**, then matching. Further art passes have little value until there are enough questions to play the world through.
@@ -37,7 +37,7 @@ The user's time is the scarce resource, so per category the only manual work sho
    - Tier by absolute cut-offs on the normalized score instead of fixed shares of the list. Shares depend on what's in the list: mining hundreds of obscure candidates would push spinlock deeper still.
    - Calibrate the cut-offs on the two pilot categories plus one new category, then freeze them.
    - Split the generated data per category (`src/data/generated/<id>.json`) and fetch only the day's 7 files. A static import of every category won't scale past a few dozen.
-1. **Category bank. Format and drafts done 2026-11-26:** Markdown bank (`bank/`, format in `CLAUDE.md`), with 186 draft prompts from 4 Haiku agents after removing 22 cross-domain duplicates. Their example answers are unverified. Next: harvest candidates per draft and run the admission test below.
+1. **Category bank. Format and drafts done 2026-11-26:** Markdown bank (`bank/`, format in `docs/answer-bank.md`), with 186 draft prompts from 4 Haiku agents after removing 22 cross-domain duplicates. Their example answers are unverified. Next: harvest candidates per draft and run the admission test below.
    - Original plan:
    - Draft about 250 candidate prompts across systems, languages, architecture, networking, databases, graphics and game engines, security and computing history. Theoretical CS gets a lighter weight.
    - Admit a category automatically only when its harvest (stage 2) yields:
@@ -132,7 +132,7 @@ The user's time is the scarce resource, so per category the only manual work sho
 
 ## Milestone 3: after launch
 
-- **Other players' answers:** a dropdown per backtrace row, which needs a backend for answer counts. Pinned in `CLAUDE.md`.
+- **Other players' answers:** a dropdown per backtrace row, which needs a backend for answer counts. Pinned in `docs/decisions.md`.
 - **Custom recorded sound:** un-ignore `sounds/` when real assets arrive.
 
 ## GUI loose ends (small, carried over from the Antigravity session)

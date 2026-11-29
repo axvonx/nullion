@@ -3,7 +3,7 @@
 Written 2026-11-27 after a consistency review. The v4 art was made over many sessions by different agents, and the
 only rule they all shared was the palette snap. Contact sheets of the review: `python3 -I scripts/art-sheet.py <layer>
 …` (it writes PNGs from `design/naming/sprites/`). These rules apply to every new or redrawn sprite. Existing sprites
-are brought in line as part of the world cull (`CLAUDE.md`, World cull), not before, so nothing about to be deleted
+are brought in line as part of the world cull (`docs/decisions.md`, World cull), not before, so nothing about to be deleted
 gets redrawn.
 
 ## What already works (keep it)

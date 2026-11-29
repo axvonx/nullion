@@ -731,7 +731,7 @@ Keep bond, toner, slate, stamp red, and blue pencil untouched. Add stepped downw
 
 ## 10. Future Extension Slots (Long-Term Scalability)
 
-Everything pinned in `CLAUDE.md` plugs cleanly into this architecture without inventing new styles:
+Everything pinned in `docs/decisions.md` plugs cleanly into this architecture without inventing new styles:
 
 | Future Feature | Attachment Point | UI Pattern | Signature Animation |
 |---|---|---|---|
