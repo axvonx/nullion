@@ -458,6 +458,18 @@ ${REVEAL_HTML}`;
     window.addEventListener('touchend', endTouchScroll, { passive: true });
     window.addEventListener('touchcancel', endTouchScroll, { passive: true });
     window.addEventListener('keydown', (ev) => {
+      if (!this.root.isConnected) return;
+      if (ev.key === 'Enter' && !ev.defaultPrevented && !ev.metaKey && !ev.ctrlKey && !ev.altKey && this.reveal.isOpen && !this.hasOpenOverlay()) {
+        // Default Enter to "Unwind further" when nothing else is focused (e.g., after clicking the canvas/background).
+        const active = document.activeElement;
+        const nothingElseFocused =
+          !active || active === document.body || active === document.documentElement || active === this.root || active === this.canvas;
+        if (nothingElseFocused) {
+          ev.preventDefault();
+          this.reveal.unwind(now());
+          return;
+        }
+      }
       if (!this.scrollMode || ev.target instanceof HTMLInputElement || ev.target instanceof HTMLSelectElement) return;
       const rules = rulesFor(this.game?.mode ?? 'daily');
       if (ev.key === 'Home') {

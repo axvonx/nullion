@@ -1301,4 +1301,37 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       vi.useRealTimers();
     }
   });
+
+  it('defaults Enter to Unwind further when reveal is deselected, but does not hijack Enter when another control is focused or an overlay is open', () => {
+    const h = setup();
+    h.toAnswering();
+    h.submit(h.answerFor());
+    expect(h.revealUp()).toBe(true);
+
+    // Focus another control (Field Manual book button): Enter must NOT unwind.
+    const book = h.$<HTMLButtonElement>('[data-el="hudBook"]');
+    book.focus();
+    expect(document.activeElement).toBe(book);
+    window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', cancelable: true }));
+    h.step();
+    expect(h.revealUp()).toBe(true);
+    expect(h.round()).toBe(0);
+
+    // Open the Field Manual binder and blur focus: Enter must NOT unwind behind the binder.
+    h.hud.openManual();
+    (document.activeElement as HTMLElement | null)?.blur();
+    window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', cancelable: true }));
+    h.step();
+    expect(h.revealUp()).toBe(true);
+    expect(h.round()).toBe(0);
+    document.querySelector<HTMLButtonElement>('[data-bd="close"]')?.click();
+
+    // Deselect everything (simulate clicking the canvas/background -> document.body focused): Enter unwinds by default!
+    (document.activeElement as HTMLElement | null)?.blur();
+    expect(document.activeElement).toBe(document.body);
+    window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', cancelable: true }));
+    h.step();
+    expect(h.revealUp()).toBe(false);
+    expect(h.round()).toBe(1);
+  });
 });
