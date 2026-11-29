@@ -3,47 +3,25 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: dra
 > Any named measure of similarity or distance between two strings, including alignment scores.
 
 ## Off-by-one
-- Jaro-Winkler | Jaro–Winkler distance | Jaro-Winkler distance (auto)
-- Jaccard index | Jaccard | Jaccard similarity | Jaccard coefficient (auto)
+- Levenshtein distance | Levenshtein | Levenshtein edit distance (auto)
 
 ## Works on my machine
-- Tversky index
 - Ratcliff/Obershelp | Gestalt pattern matching
-- Monge-Elkan
 
 ## Null pointer exception
-- Levenshtein distance | Levenshtein | Levenshtein edit distance (auto)
 - Hamming distance | Hamming (auto)
 - Cosine similarity | cosine | cosine distance (auto)
-- Needleman-Wunsch (auto)
-- Smith-Waterman (auto)
-
-## Memory leak
+- Jaro-Winkler | Jaro–Winkler distance | Jaro-Winkler distance (auto)
+- Jaccard index | Jaccard | Jaccard similarity | Jaccard coefficient (auto)
 - Damerau-Levenshtein distance | Damerau–Levenshtein distance | DamerauLevenshtein (auto)
-- Indel distance | Indel (auto)
 - Jaro | Jaro distance | Jaro similarity (auto)
 - LCSseq | Longest common subsequence | LCS (auto)
-- Overlap coefficient | Szymkiewicz-Simpson coefficient (auto)
 - Sorensen-Dice coefficient | Dice-Sørensen coefficient | Dice coefficient | Sorensen-Dice | Sørensen-Dice | Dice's coefficient (auto)
 - Editex (auto)
-- q-gram distance (auto)
-- Longest common substring (auto)
 
 ## Race condition
-- Optimal string alignment distance | OSA | OSA distance (auto)
-- Gotoh's algorithm | Gotoh (auto)
-- Soft TF-IDF (auto)
-- Sift4 (auto)
-- Bag distance (auto)
-- Ochiai coefficient | Ochiai-Barkman coefficient (auto)
-- Kulczynski coefficient (auto)
-- Bray-Curtis dissimilarity | Bray-Curtis distance (auto)
-- Soft cosine measure (auto)
-- strcmp95 (auto)
-- Spectrum kernel (auto)
-- String subsequence kernel (auto)
-- Greedy string tiling (auto)
-- Simple matching coefficient | SMC (auto)
+- Needleman-Wunsch (auto)
+- Smith-Waterman (auto)
 
 ## Heisenbug
 - Lee distance (auto)
@@ -71,6 +49,26 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: dra
 - Hamann coefficient (auto)
 - Forbes coefficient (auto)
 - Waterman-Smith-Beyer (auto)
+- Tversky index (auto)
+- Monge-Elkan (auto)
+- Indel distance | Indel (auto)
+- Overlap coefficient | Szymkiewicz-Simpson coefficient (auto)
+- q-gram distance (auto)
+- Longest common substring (auto)
+- Optimal string alignment distance | OSA | OSA distance (auto)
+- Gotoh's algorithm | Gotoh (auto)
+- Soft TF-IDF (auto)
+- Sift4 (auto)
+- Bag distance (auto)
+- Ochiai coefficient | Ochiai-Barkman coefficient (auto)
+- Kulczynski coefficient (auto)
+- Bray-Curtis dissimilarity | Bray-Curtis distance (auto)
+- Soft cosine measure (auto)
+- strcmp95 (auto)
+- Spectrum kernel (auto)
+- String subsequence kernel (auto)
+- Greedy string tiling (auto)
+- Simple matching coefficient | SMC (auto)
 
 ## Bit Flip
 - Strike a Match

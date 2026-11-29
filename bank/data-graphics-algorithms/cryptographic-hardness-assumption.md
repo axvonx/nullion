@@ -6,8 +6,6 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 - integer factorization | factoring | factorization | factoring problem (auto)
 
 ## Works on my machine
-- Ring-LWE | Ring learning with errors | RLWE
-- Strong RSA | Strong RSA assumption
 - quadratic residuosity problem | quadratic residuosity
 
 ## Null pointer exception
@@ -72,6 +70,8 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 - Unique shortest vector problem | uSVP (auto)
 - Shortest independent vectors problem | SIVP (auto)
 - Ideal shortest vector problem | Ideal-SVP (auto)
+- Ring-LWE | Ring learning with errors | RLWE (auto)
+- Strong RSA | Strong RSA assumption (auto)
 
 ## Bit Flip
 - Sub-group hiding | subgroup decision assumption | subgroup hiding assumption

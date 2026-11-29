@@ -8,8 +8,6 @@ id: test-framework · domain: languages-tools · status: draft
 
 ## Works on my machine
 - Hedgehog
-- easytest
-- nanospec
 
 ## Null pointer exception
 - MSTest | Visual Studio Unit Testing (auto)
@@ -65,6 +63,7 @@ id: test-framework · domain: languages-tools · status: draft
 - Kyua (auto)
 - ShellSpec (auto)
 - DejaGnu (auto)
+- Linux Test Project | LTP (auto)
 
 ## Heisenbug
 - LeanCheck (auto)
@@ -88,9 +87,10 @@ id: test-framework · domain: languages-tools · status: draft
 - KUnit | Kernel Unit Testing Framework | Linux KUnit (auto)
 - fast-check (auto)
 - kselftest | Linux Kernel Selftests (auto)
-- Linux Test Project | LTP (auto)
 - ATF | Automated Testing Framework (auto)
 - Protractor (auto)
+- easytest (auto)
+- nanospec (auto)
 
 ## Bit Flip
 - HTF

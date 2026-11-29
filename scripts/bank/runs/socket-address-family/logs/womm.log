@@ -1,0 +1,3 @@
+--- haiku call, 3s, exit 0, prompt 1926 chars, stdout 178 chars
+{"womm": ["AF_ALG"], "why": "It is a famous oddity: the Linux kernel's crypto API is exposed through ordinary socket() calls, so you can hash or encrypt by talking to a socket."}
+stderr: usage: 2198 in, 480 out

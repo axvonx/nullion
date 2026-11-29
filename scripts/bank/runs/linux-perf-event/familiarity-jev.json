@@ -1,0 +1,242 @@
+{
+ "page-faults": {
+  "score": 3.01,
+  "confidence": 0.72
+ },
+ "context-switches": {
+  "score": 3.06,
+  "confidence": 0.67
+ },
+ "cache-misses": {
+  "score": 3.33,
+  "confidence": 0.66
+ },
+ "sched:sched_switch": {
+  "score": 2.3,
+  "confidence": 0.57
+ },
+ "cycles": {
+  "score": 3.38,
+  "confidence": 0.66
+ },
+ "instructions": {
+  "score": 3.33,
+  "confidence": 0.62
+ },
+ "branch-misses": {
+  "score": 3.14,
+  "confidence": 0.74
+ },
+ "cpu-migrations": {
+  "score": 2.19,
+  "confidence": 0.53
+ },
+ "task-clock": {
+  "score": 2.64,
+  "confidence": 0.64
+ },
+ "ref-cycles": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "stalled-cycles-backend": {
+  "score": 1.5,
+  "confidence": 0.58
+ },
+ "branch-instructions": {
+  "score": 3.02,
+  "confidence": 0.68
+ },
+ "minor-faults": {
+  "score": 2.34,
+  "confidence": 0.56
+ },
+ "major-faults": {
+  "score": 2.26,
+  "confidence": 0.51
+ },
+ "L1-dcache-loads": {
+  "score": 2.11,
+  "confidence": 0.51
+ },
+ "stalled-cycles-frontend": {
+  "score": 1.61,
+  "confidence": 0.55
+ },
+ "sched:sched_wakeup": {
+  "score": 2.04,
+  "confidence": 0.47
+ },
+ "LLC-loads": {
+  "score": 1.83,
+  "confidence": 0.49
+ },
+ "IPC": {
+  "score": 2.79,
+  "confidence": 0.66
+ },
+ "alignment-faults": {
+  "score": 1.2,
+  "confidence": 0.62
+ },
+ "bpf-output": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "cgroup-switches": {
+  "score": 1.19,
+  "confidence": 0.63
+ },
+ "cache-references": {
+  "score": 2.7,
+  "confidence": 0.72
+ },
+ "emulation-faults": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "L1-icache-load-misses": {
+  "score": 1.79,
+  "confidence": 0.51
+ },
+ "syscalls:sys_enter_openat": {
+  "score": 1.71,
+  "confidence": 0.52
+ },
+ "dTLB-load-misses": {
+  "score": 1.92,
+  "confidence": 0.47
+ },
+ "LLC-load-misses": {
+  "score": 2.32,
+  "confidence": 0.58
+ },
+ "node-store-misses": {
+  "score": 1.26,
+  "confidence": 0.39
+ },
+ "mem-loads": {
+  "score": 1.92,
+  "confidence": 0.37
+ },
+ "sched:sched_migrate_task": {
+  "score": 1.21,
+  "confidence": 0.66
+ },
+ "iTLB-load-misses": {
+  "score": 1.71,
+  "confidence": 0.55
+ },
+ "LLC-stores": {
+  "score": 1.11,
+  "confidence": 0.64
+ },
+ "node-loads": {
+  "score": 1.47,
+  "confidence": 0.49
+ },
+ "node-load-misses": {
+  "score": 1.12,
+  "confidence": 0.48
+ },
+ "LLC-store-misses": {
+  "score": 1.6,
+  "confidence": 0.57
+ },
+ "dTLB-store-misses": {
+  "score": 1.54,
+  "confidence": 0.57
+ },
+ "sched:sched_waking": {
+  "score": 1.98,
+  "confidence": 0.45
+ },
+ "kmem:kmalloc": {
+  "score": 1.65,
+  "confidence": 0.52
+ },
+ "cpu-clock": {
+  "score": 2.8,
+  "confidence": 0.68
+ },
+ "bus-cycles": {
+  "score": 1.66,
+  "confidence": 0.52
+ },
+ "L1-dcache-load-misses": {
+  "score": 1.96,
+  "confidence": 0.46
+ },
+ "block:block_rq_issue": {
+  "score": 1.44,
+  "confidence": 0.56
+ },
+ "irq:irq_handler_entry": {
+  "score": 1.34,
+  "confidence": 0.59
+ },
+ "topdown-retiring": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "topdown-fe-bound": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "power/energy-pkg/": {
+  "score": 0.97,
+  "confidence": 0.53
+ },
+ "MEM_LOAD_RETIRED.L3_MISS": {
+  "score": 1.57,
+  "confidence": 0.55
+ },
+ "topdown-bad-spec": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "topdown-be-bound": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "power/energy-cores/": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "power/energy-ram/": {
+  "score": 0.97,
+  "confidence": 0.53
+ },
+ "uncore_imc/cas_count_write/": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "MEM_INST_RETIRED.ALL_LOADS": {
+  "score": 1.42,
+  "confidence": 0.58
+ },
+ "ex_ret_instr": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "ex_ret_brn_misp": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "armv8_pmuv3/inst_retired/": {
+  "score": 1.15,
+  "confidence": 0.61
+ },
+ "armv8_pmuv3/l1d_cache_refill/": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "LONGEST_LAT_CACHE.MISS": {
+  "score": 1.07,
+  "confidence": 0.62
+ },
+ "tlb:tlb_flush": {
+  "score": 0.91,
+  "confidence": 0.54
+ }
+}

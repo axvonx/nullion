@@ -8,8 +8,6 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: draf
 
 ## Works on my machine
 - Naiad
-- Trill
-- Timely Dataflow
 
 ## Null pointer exception
 - Apache Storm | Storm (auto)
@@ -37,11 +35,11 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: draf
 - Boyer–Moore majority vote algorithm | Boyer-Moore voting algorithm (auto)
 - Medusa (auto)
 - Faust (auto)
+- IBM InfoSphere Streams | InfoSphere Streams | IBM Streams (auto)
 
 ## Heisenbug
 - Lossy Count Algorithm | Lossy Counting (auto)
 - Asynchronous barrier snapshotting | ABS (auto)
-- IBM InfoSphere Streams | InfoSphere Streams | IBM Streams (auto)
 - Apache Gearpump | Gearpump (auto)
 - Bytewax (auto)
 - Wallaroo (auto)
@@ -75,6 +73,8 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: draf
 - S4 | Simple Scalable Streaming System (auto)
 - Discretized Streams | D-Streams (auto)
 - Apache Flink Stateful Functions | StateFun | Stateful Functions (auto)
+- Trill (auto)
+- Timely Dataflow (auto)
 
 ## Bit Flip
 - Gigascope

@@ -10,9 +10,7 @@ id: domain-specific-language · domain: languages-tools · status: draft
 - SQL | PL/SQL | T-SQL | MySQL | PostgreSQL | N1QL | GoogleSQL | SQL Anywhere | plsql | postgres | msql | sqlhana | sqloracle | sqlinformix | SQL:1999 | SQL:2003 | SQL:2006 | SQL:2008 | SQL:2011 | SQL:2016 | SQL:2023 | SQL-92 | PL/pgSQL | Transact-SQL | SQL PL | SQL/PSM | SQLf | Structured Query Language (auto)
 
 ## Works on my machine
-- Esterel
-- Starlark | Bazel Starlark | bzl
-- Dhall
+- PostScript | postscr
 
 ## Null pointer exception
 - GraphQL | GraphQL query language (auto)
@@ -30,7 +28,6 @@ id: domain-specific-language · domain: languages-tools · status: draft
 - Ansible | Ansible playbooks | Ansible YAML (auto)
 - PlantUML | PlantUML syntax (auto)
 - Make | GNU Make | make language (auto)
-- PostScript | postscr (auto)
 - Verilog | Verilog-AMS | Verilog-A | Verilog HDL (auto)
 - VHDL | VHDL-AMS | VHSIC Hardware Description Language (auto)
 - Gnuplot (auto)
@@ -135,6 +132,8 @@ id: domain-specific-language · domain: languages-tools · status: draft
 - Net.Data (auto)
 - XBase (auto)
 - AutoIt (auto)
+- Starlark | Bazel Starlark | bzl (auto)
+- Dhall (auto)
 
 ## Race condition
 - Kconfig (auto)
@@ -347,6 +346,7 @@ id: domain-specific-language · domain: languages-tools · status: draft
 - Abbreviated Test Language for All Systems (auto)
 - DOORS Extension Language | DXL (auto)
 - SVG path syntax (auto)
+- Esterel (auto)
 
 ## Bit Flip
 - GNU poke

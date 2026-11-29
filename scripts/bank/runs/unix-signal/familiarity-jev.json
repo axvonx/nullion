@@ -1,0 +1,218 @@
+{
+ "SIGHUP": {
+  "score": 4.26,
+  "confidence": 0.54
+ },
+ "SIGINT": {
+  "score": 5.01,
+  "confidence": 0.66
+ },
+ "SIGSEGV": {
+  "score": 5.2,
+  "confidence": 0.66
+ },
+ "SIGTERM": {
+  "score": 4.89,
+  "confidence": 0.69
+ },
+ "SIGILL": {
+  "score": 2.52,
+  "confidence": 0.6
+ },
+ "SIGKILL": {
+  "score": 5.07,
+  "confidence": 0.65
+ },
+ "SIGABRT": {
+  "score": 3.56,
+  "confidence": 0.24
+ },
+ "SIGALRM": {
+  "score": 3.56,
+  "confidence": 0.5
+ },
+ "SIGCHLD": {
+  "score": 2.94,
+  "confidence": 0.65
+ },
+ "SIGFPE": {
+  "score": 2.88,
+  "confidence": 0.58
+ },
+ "SIGTSTP": {
+  "score": 2.32,
+  "confidence": 0.6
+ },
+ "SIGWINCH": {
+  "score": 2.21,
+  "confidence": 0.64
+ },
+ "SIGQUIT": {
+  "score": 3.09,
+  "confidence": 0.6
+ },
+ "SIGUSR1": {
+  "score": 2.92,
+  "confidence": 0.56
+ },
+ "SIGUSR2": {
+  "score": 2.03,
+  "confidence": 0.64
+ },
+ "SIGPIPE": {
+  "score": 3.69,
+  "confidence": 0.47
+ },
+ "SIGEMT": {
+  "score": 0.87,
+  "confidence": 0.68
+ },
+ "SIGSTKFLT": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "SIGBUS": {
+  "score": 2.67,
+  "confidence": 0.6
+ },
+ "SIGCONT": {
+  "score": 2.13,
+  "confidence": 0.64
+ },
+ "SIGIO": {
+  "score": 1.38,
+  "confidence": 0.66
+ },
+ "SIGPROF": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "SIGSTOP": {
+  "score": 3.36,
+  "confidence": 0.54
+ },
+ "SIGSYS": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "SIGTRAP": {
+  "score": 2.67,
+  "confidence": 0.53
+ },
+ "SIGURG": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "SIGVTALRM": {
+  "score": 1.74,
+  "confidence": 0.55
+ },
+ "SIGXCPU": {
+  "score": 1.52,
+  "confidence": 0.66
+ },
+ "SIGXFSZ": {
+  "score": 0.92,
+  "confidence": 0.71
+ },
+ "SIGTTIN": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "SIGTTOU": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "SIGLOST": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "SIGPWR": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "SIGRTMAX": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ "SIGRTMIN": {
+  "score": 1.21,
+  "confidence": 0.7
+ },
+ "SIGDANGER": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "SIGVIRT": {
+  "score": 0.99,
+  "confidence": 0.68
+ },
+ "SIGMSG": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "SIGSAK": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "SIGLIBRT": {
+  "score": 2.6,
+  "confidence": 0.17
+ },
+ "SIGTHR": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "SIGWAITING": {
+  "score": 0.33,
+  "confidence": 0.87
+ },
+ "SIGCANCEL": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "SIGJVM1": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "SIGJVM2": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "SIGFREEZE": {
+  "score": 0.63,
+  "confidence": 0.66
+ },
+ "SIGTHAW": {
+  "score": 0.44,
+  "confidence": 0.81
+ },
+ "SIGMIGRATE": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "SIGPRE": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "SIGSOUND": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "SIGRETRACT": {
+  "score": 0.14,
+  "confidence": 0.92
+ },
+ "SIGCPUFAIL": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "SIGKAP": {
+  "score": 1.19,
+  "confidence": 0.37
+ },
+ "SIGGRANT": {
+  "score": 0.38,
+  "confidence": 0.83
+ }
+}

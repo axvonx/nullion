@@ -1,0 +1,238 @@
+{
+ "Release consistency": {
+  "score": 1.97,
+  "confidence": 0.47
+ },
+ "Linearizability": {
+  "score": 3.21,
+  "confidence": 0.74
+ },
+ "Sequential consistency": {
+  "score": 3.79,
+  "confidence": 0.67
+ },
+ "Java memory model": {
+  "score": 3.35,
+  "confidence": 0.64
+ },
+ "x86-TSO": {
+  "score": 2.7,
+  "confidence": 0.7
+ },
+ "C++11 memory model": {
+  "score": 2.97,
+  "confidence": 0.68
+ },
+ "ARMv8": {
+  "score": 2.09,
+  "confidence": 0.48
+ },
+ "RISC-V RVWMO": {
+  "score": 1.09,
+  "confidence": 0.72
+ },
+ "Linux kernel memory model": {
+  "score": 1.45,
+  "confidence": 0.64
+ },
+ "Go memory model": {
+  "score": 2.76,
+  "confidence": 0.62
+ },
+ "PTX memory model": {
+  "score": 1.3,
+  "confidence": 0.73
+ },
+ "IBM POWER memory model": {
+  "score": 1.8,
+  "confidence": 0.53
+ },
+ "Processor consistency": {
+  "score": 2.29,
+  "confidence": 0.59
+ },
+ "PRAM consistency": {
+  "score": 1.47,
+  "confidence": 0.65
+ },
+ "Causal memory": {
+  "score": 2.66,
+  "confidence": 0.72
+ },
+ "OpenCL memory model": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "DRF-0": {
+  "score": 1.18,
+  "confidence": 0.61
+ },
+ "SPARC TSO": {
+  "score": 2.15,
+  "confidence": 0.52
+ },
+ "C# memory model": {
+  "score": 1.99,
+  "confidence": 0.47
+ },
+ "ARMv7 memory model": {
+  "score": 1.5,
+  "confidence": 0.6
+ },
+ "LLVM memory model": {
+  "score": 1.37,
+  "confidence": 0.66
+ },
+ "Vulkan memory model": {
+  "score": 1.81,
+  "confidence": 0.53
+ },
+ "SPARC-V9 memory model": {
+  "score": 1.09,
+  "confidence": 0.68
+ },
+ "ARMv9 memory model": {
+  "score": 1.23,
+  "confidence": 0.66
+ },
+ "JavaScript memory model": {
+  "score": 2.05,
+  "confidence": 0.44
+ },
+ "Itanium memory model": {
+  "score": 1.39,
+  "confidence": 0.64
+ },
+ "Alpha memory model": {
+  "score": 1.81,
+  "confidence": 0.51
+ },
+ "SPIR-V memory model": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "HRF (heterogeneous-race-free)": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "SPARC RMO": {
+  "score": 1.45,
+  "confidence": 0.65
+ },
+ "HSA memory model": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Original Java memory model": {
+  "score": 1.7,
+  "confidence": 0.52
+ },
+ "RISC-V RVTSO": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "LoongArch memory model": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "OCaml memory model": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "WebAssembly memory model": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "AMDGPU memory model": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Weak ordering": {
+  "score": 2.53,
+  "confidence": 0.65
+ },
+ "Scope consistency": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "Lazy release consistency": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "RCpc": {
+  "score": 1.51,
+  "confidence": 0.58
+ },
+ "DRF-1": {
+  "score": 1.54,
+  "confidence": 0.55
+ },
+ "SPARC PSO": {
+  "score": 1.29,
+  "confidence": 0.66
+ },
+ "Lazy caching": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "Eager release consistency": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Home-based lazy release consistency": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Automatic update release consistency": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "Hybrid consistency": {
+  "score": 1.52,
+  "confidence": 0.6
+ },
+ "RCsc": {
+  "score": 1.79,
+  "confidence": 0.45
+ },
+ "Mixed consistency": {
+  "score": 1.35,
+  "confidence": 0.63
+ },
+ "Release-acquire model": {
+  "score": 2.57,
+  "confidence": 0.68
+ },
+ "Strict consistency": {
+  "score": 3.42,
+  "confidence": 0.6
+ },
+ "HRF-direct": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "HRF-indirect": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SC-DRF": {
+  "score": 1.14,
+  "confidence": 0.61
+ },
+ "RC11": {
+  "score": 2.05,
+  "confidence": 0.6
+ },
+ "IMM": {
+  "score": 1.19,
+  "confidence": 0.64
+ },
+ "Promising semantics": {
+  "score": 1.01,
+  "confidence": 0.65
+ },
+ "Location consistency": {
+  "score": 1.0,
+  "confidence": 0.53
+ }
+}

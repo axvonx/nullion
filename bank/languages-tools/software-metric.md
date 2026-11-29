@@ -7,9 +7,7 @@ id: software-metric · domain: languages-tools · status: draft
 - code coverage | test coverage (auto)
 
 ## Works on my machine
-- Maintainability Index | MI score
 - Halstead volume
-- Henry-Kafura information flow
 
 ## Null pointer exception
 - cyclomatic complexity | McCabe complexity | cyclomatic | cyclomatic number (auto)
@@ -46,6 +44,7 @@ id: software-metric · domain: languages-tools · status: draft
 - NPM | number of public methods (auto)
 - Design complexity (auto)
 - Cohesion Among Methods of Class | CAMC (auto)
+- Maintainability Index | MI score (auto)
 
 ## Race condition
 - Apdex | Application Performance Index (auto)
@@ -85,6 +84,7 @@ id: software-metric · domain: languages-tools · status: draft
 - MC/DC coverage (auto)
 - Failure intensity (auto)
 - Feature Points (auto)
+- Henry-Kafura information flow (auto)
 
 ## Bit Flip
 - DSQI | design structure quality index

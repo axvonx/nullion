@@ -4,71 +4,58 @@ id: home-computer-1980s · domain: hardware-security-history · status: draft
 
 ## Off-by-one
 - Commodore 64 | c64 | CBM 64 (auto)
-- ZX Spectrum | Sinclair ZX Spectrum | Sinclair Spectrum | Spectrum | Speccy | ZX Spectrum 48K (auto)
 - Apple II | apple2 | Apple ][ | Apple IIe | Apple II Plus (auto)
-- BBC Micro | bbc | bbcb | BBC Model B | Acorn BBC | Acorn BBC Micro (auto)
-- Atari 800 | Atari 800XL (auto)
-- Amiga 500 | A500 | Amiga A500 (auto)
 
 ## Works on my machine
-- Enterprise 64
 - Jupiter Ace
 
 ## Null pointer exception
 - VIC-20 | vic10 | Commodore VIC-20 (auto)
-- Sharp X1 (auto)
 - Apple Macintosh 128K | mac128 | Mac 128K | Macintosh 128K | Macintosh | Apple Macintosh (auto)
 - Commodore 128 | C128 | CBM 128 (auto)
-- Dragon 32 | Dragon 32K | Dragon Data 32 (auto)
-- Oric-1 | Oric (auto)
 - Sinclair ZX81 | ZX81 (auto)
 - Tandy 1000 | Tandy 1000 EX | Tandy 1000 HX (auto)
 - Amiga | Commodore Amiga (auto)
 - TRS-80 Model III | TRS-80 Model 3 | Model III | TRS-80 III (auto)
-
-## Memory leak
+- ZX Spectrum | Sinclair ZX Spectrum | Sinclair Spectrum | Spectrum | Speccy | ZX Spectrum 48K (auto)
+- BBC Micro | bbc | bbcb | BBC Model B | Acorn BBC | Acorn BBC Micro (auto)
+- Atari 800 | Atari 800XL (auto)
+- Amiga 500 | A500 | Amiga A500 (auto)
 - Commodore PET | CBM PET | PET 2001 (auto)
 - Atari ST | Atari 520ST | Atari 1040ST | Atari STe | 520ST (auto)
-- Apple I | apple1 (auto)
 - Atari 400 (auto)
 - Sinclair ZX80 | ZX80 (auto)
 - Amstrad CPC | CPC 464 | CPC 6128 | Amstrad CPC464 | CPC (auto)
-- Sord M5 (auto)
-- Mattel Aquarius (auto)
-- Kaypro II | Kaypro 2 (auto)
 - TRS-80 Model I | TRS-80 Model 1 (auto)
 - IBM PCjr | PCjr (auto)
 - TI-99/4A | Texas Instruments TI-99/4A | TI-99 (auto)
+- Apple IIgs | apple2gs | IIgs | 2GS (auto)
+- TRS-80 Color Computer | CoCo | Color Computer | TRS-80 CoCo | Tandy CoCo (auto)
+- Amiga 1000 | A1000 (auto)
+
+## Memory leak
+- Apple I | apple1 (auto)
 - MSX | MSX2 | MSX computer (auto)
 - Altair 8800 (auto)
 
 ## Race condition
-- Commodore Plus/4 | plus4 (auto)
-- Acorn Electron | Electron (auto)
-- Acorn Atom (auto)
 - Timex Sinclair 1000 | TS1000 (auto)
-- NEC PC-6001 | pc6001 (auto)
-- NEC PC-8801 | pc8801 (auto)
-- Apple IIgs | apple2gs | IIgs | 2GS (auto)
-- TRS-80 Color Computer | CoCo | Color Computer | TRS-80 CoCo | Tandy CoCo (auto)
-- Commodore 16 | C16 | Commodore 16 computer (auto)
-- Fujitsu FM-7 | FM7 (auto)
 - Coleco Adam (auto)
-- BBC Master | Master 128 (auto)
-
-## Heisenbug
+- Dragon 32 | Dragon 32K | Dragon Data 32 (auto)
+- Kaypro II | Kaypro 2 (auto)
 - Acorn Archimedes | aa310 | A310 (auto)
 - Sinclair QL (auto)
+- Sharp X68000 | x68k | X68000 (auto)
+- Osborne 1 | Osborne I (auto)
+
+## Heisenbug
 - Sharp MZ-700 | mz700 (auto)
 - Sharp MZ-2500 | mz2500 (auto)
-- Sharp X68000 | x68k | X68000 (auto)
 - Pravetz 8 (auto)
 - Cambridge Z88 | z88 (auto)
 - NEC PC-88VA | pc88va (auto)
 - Sharp MZ-2000 | mz2000 (auto)
-- Osborne 1 | Osborne I (auto)
 - Sega SC-3000 | SC3000 (auto)
-- Amiga 1000 | A1000 (auto)
 - TK-2000 (auto)
 - KIM-1 | Commodore KIM-1 (auto)
 - Agat (auto)
@@ -81,6 +68,19 @@ id: home-computer-1980s · domain: hardware-security-history · status: draft
 - Sony HB-F1 | HB-F1 (auto)
 - Philips VG-8020 | VG-8020 (auto)
 - Yamaha CX5M | CX5M (auto)
+- Sharp X1 (auto)
+- Oric-1 | Oric (auto)
+- Enterprise 64 (auto)
+- Sord M5 (auto)
+- Mattel Aquarius (auto)
+- Commodore Plus/4 | plus4 (auto)
+- Acorn Electron | Electron (auto)
+- Acorn Atom (auto)
+- NEC PC-6001 | pc6001 (auto)
+- NEC PC-8801 | pc8801 (auto)
+- Commodore 16 | C16 | Commodore 16 computer (auto)
+- Fujitsu FM-7 | FM7 (auto)
+- BBC Master | Master 128 (auto)
 
 ## Bit Flip
 - Elwro 800 Junior | elwro800

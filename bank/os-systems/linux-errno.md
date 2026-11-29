@@ -7,9 +7,7 @@ id: linux-errno · domain: os-systems · status: draft
 - ECONNREFUSED (auto)
 
 ## Works on my machine
-- EILSEQ
-- ENOTRECOVERABLE
-- EOVERFLOW
+- ENOTTY
 
 ## Null pointer exception
 - E2BIG (auto)
@@ -115,7 +113,6 @@ id: linux-errno · domain: os-systems · status: draft
 - EMLINK (auto)
 - ENFILE (auto)
 - ENOEXEC (auto)
-- ENOTTY (auto)
 - ENXIO (auto)
 - ESPIPE (auto)
 - ETXTBSY (auto)
@@ -160,6 +157,9 @@ id: linux-errno · domain: os-systems · status: draft
 - ERESTARTSYS (auto)
 - ESERVERFAULT (auto)
 - ETOOSMALL (auto)
+- EILSEQ (auto)
+- ENOTRECOVERABLE (auto)
+- EOVERFLOW (auto)
 
 ## Bit Flip
 - ERECALLCONFLICT

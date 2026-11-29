@@ -7,9 +7,7 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: draft
 - Turing | NVIDIA Turing | Turing architecture (auto)
 
 ## Works on my machine
-- TeraScale
 - Larrabee
-- Kelvin
 
 ## Null pointer exception
 - RDNA 2 (auto)
@@ -84,6 +82,8 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: draft
 - RSX | Reality Synthesizer (auto)
 - Xenos (auto)
 - Volcanic Islands (auto)
+- TeraScale (auto)
+- Kelvin (auto)
 
 ## Bit Flip
 - Rankine

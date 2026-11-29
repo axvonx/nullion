@@ -7,8 +7,6 @@ id: acpi-table · domain: hardware-security-history · status: draft
 - SSDT | Secondary System Description Table (auto)
 
 ## Works on my machine
-- SPCR | console redirection table | Serial Port Console Redirection Table
-- BGRT | Boot Graphics Resource Table
 - SLIC | software licensing table | Software Licensing Description Table
 
 ## Null pointer exception
@@ -71,6 +69,8 @@ id: acpi-table · domain: hardware-security-history · status: draft
 - HMAT | Heterogeneous Memory Attribute Table (auto)
 - LPIT | Low Power Idle Table (auto)
 - PSDT | Persistent System Description Table (auto)
+- SPCR | console redirection table | Serial Port Console Redirection Table (auto)
+- BGRT | Boot Graphics Resource Table (auto)
 
 ## Bit Flip
 - PMTT | memory topology table

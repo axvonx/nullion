@@ -1,0 +1,310 @@
+{
+ "make": {
+  "score": 4.84,
+  "confidence": 0.7
+ },
+ "CMake": {
+  "score": 3.73,
+  "confidence": 0.59
+ },
+ "Maven": {
+  "score": 4.56,
+  "confidence": 0.72
+ },
+ "Gradle": {
+  "score": 4.12,
+  "confidence": 0.54
+ },
+ "Ant": {
+  "score": 2.82,
+  "confidence": 0.51
+ },
+ "Autoconf": {
+  "score": 2.0,
+  "confidence": 0.64
+ },
+ "Libtool": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "Bazel": {
+  "score": 2.3,
+  "confidence": 0.71
+ },
+ "Ninja": {
+  "score": 2.65,
+  "confidence": 0.69
+ },
+ "Meson": {
+  "score": 1.98,
+  "confidence": 0.72
+ },
+ "SCons": {
+  "score": 1.45,
+  "confidence": 0.71
+ },
+ "node-gyp": {
+  "score": 1.56,
+  "confidence": 0.68
+ },
+ "Rake": {
+  "score": 2.52,
+  "confidence": 0.66
+ },
+ "Gulp": {
+  "score": 3.11,
+  "confidence": 0.41
+ },
+ "Grunt": {
+  "score": 3.1,
+  "confidence": 0.41
+ },
+ "webpack": {
+  "score": 4.16,
+  "confidence": 0.52
+ },
+ "Rollup": {
+  "score": 2.12,
+  "confidence": 0.72
+ },
+ "esbuild": {
+  "score": 2.39,
+  "confidence": 0.67
+ },
+ "sbt": {
+  "score": 1.94,
+  "confidence": 0.72
+ },
+ "MSBuild": {
+  "score": 2.68,
+  "confidence": 0.57
+ },
+ "Cargo": {
+  "score": 3.16,
+  "confidence": 0.39
+ },
+ "Vite": {
+  "score": 3.44,
+  "confidence": 0.27
+ },
+ "Waf": {
+  "score": 1.05,
+  "confidence": 0.8
+ },
+ "Automake": {
+  "score": 1.75,
+  "confidence": 0.6
+ },
+ "bmake": {
+  "score": 1.19,
+  "confidence": 0.72
+ },
+ "Kbuild": {
+  "score": 1.57,
+  "confidence": 0.55
+ },
+ "xcodebuild": {
+  "score": 1.75,
+  "confidence": 0.72
+ },
+ "Buck": {
+  "score": 1.93,
+  "confidence": 0.71
+ },
+ "Pants": {
+  "score": 1.53,
+  "confidence": 0.61
+ },
+ "BuildStream": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "GYP": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "Premake": {
+  "score": 1.2,
+  "confidence": 0.78
+ },
+ "Rebar3": {
+  "score": 1.28,
+  "confidence": 0.77
+ },
+ "Leiningen": {
+  "score": 1.7,
+  "confidence": 0.72
+ },
+ "NAnt": {
+  "score": 1.28,
+  "confidence": 0.78
+ },
+ "GN": {
+  "score": 2.75,
+  "confidence": 0.56
+ },
+ "muon": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "xmake": {
+  "score": 1.15,
+  "confidence": 0.78
+ },
+ "Boost.Build": {
+  "score": 0.77,
+  "confidence": 0.78
+ },
+ "Qbs": {
+  "score": 0.72,
+  "confidence": 0.78
+ },
+ "Rolldown": {
+  "score": 1.17,
+  "confidence": 0.71
+ },
+ "Mage": {
+  "score": 1.53,
+  "confidence": 0.45
+ },
+ "Rebar": {
+  "score": 1.27,
+  "confidence": 0.78
+ },
+ "EasyBuild": {
+  "score": 1.21,
+  "confidence": 0.65
+ },
+ "Just": {
+  "score": 1.24,
+  "confidence": 0.74
+ },
+ "qmake": {
+  "score": 1.68,
+  "confidence": 0.7
+ },
+ "Stack": {
+  "score": 1.6,
+  "confidence": 0.68
+ },
+ "Dune": {
+  "score": 1.76,
+  "confidence": 0.67
+ },
+ "Mix": {
+  "score": 1.96,
+  "confidence": 0.64
+ },
+ "Parcel": {
+  "score": 2.11,
+  "confidence": 0.74
+ },
+ "Turborepo": {
+  "score": 2.19,
+  "confidence": 0.74
+ },
+ "Nx": {
+  "score": 1.85,
+  "confidence": 0.74
+ },
+ "NMAKE": {
+  "score": 2.1,
+  "confidence": 0.66
+ },
+ "remake": {
+  "score": 1.5,
+  "confidence": 0.61
+ },
+ "Bam": {
+  "score": 1.99,
+  "confidence": 0.44
+ },
+ "Imake": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "Justbuild": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "mk-configure": {
+  "score": 1.15,
+  "confidence": 0.42
+ },
+ "samurai": {
+  "score": 0.56,
+  "confidence": 0.75
+ },
+ "pmake": {
+  "score": 1.4,
+  "confidence": 0.64
+ },
+ "pdpmake": {
+  "score": 1.29,
+  "confidence": 0.38
+ },
+ "FoBiS": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "cargo-make": {
+  "score": 1.12,
+  "confidence": 0.79
+ },
+ "kas": {
+  "score": 0.87,
+  "confidence": 0.6
+ },
+ "Tup": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "Shake": {
+  "score": 1.06,
+  "confidence": 0.75
+ },
+ "Jam": {
+  "score": 0.82,
+  "confidence": 0.78
+ },
+ "Buck2": {
+  "score": 1.19,
+  "confidence": 0.75
+ },
+ "Please": {
+  "score": 2.23,
+  "confidence": 0.0
+ },
+ "Buildr": {
+  "score": 1.03,
+  "confidence": 0.83
+ },
+ "Mill": {
+  "score": 1.6,
+  "confidence": 0.64
+ },
+ "Boot": {
+  "score": 2.5,
+  "confidence": 0.04
+ },
+ "Cabal": {
+  "score": 1.6,
+  "confidence": 0.68
+ },
+ "Cons": {
+  "score": 2.22,
+  "confidence": 0.18
+ },
+ "mk": {
+  "score": 3.75,
+  "confidence": 0.31
+ },
+ "OMake": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "dmake": {
+  "score": 1.6,
+  "confidence": 0.48
+ }
+}

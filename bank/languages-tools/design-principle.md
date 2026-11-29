@@ -10,11 +10,10 @@ id: design-principle · domain: languages-tools · status: draft
 - Form follows function (auto)
 - Occam's razor | Ockham's razor (auto)
 - Fail-fast (auto)
+- Information hiding (auto)
 
 ## Works on my machine
-- Conway's law | Conway law
-- Progressive enhancement
-- Information hiding
+- Worse is better
 
 ## Null pointer exception
 - Convention over configuration | Convention over code | CoC (auto)
@@ -47,14 +46,13 @@ id: design-principle · domain: languages-tools · status: draft
 - Conceptual integrity (auto)
 - Tell, don't ask (auto)
 - Orthogonality | Orthogonality principle (auto)
+- Conway's law | Conway law (auto)
+- Progressive enhancement (auto)
 
 ## Memory leak
 - Amdahl's law (auto)
 - Kerckhoffs's principle | Kerckhoffs's law (auto)
 - Brooks's law (auto)
-
-## Race condition
-- Worse is better (auto)
 
 ## Heisenbug
 - Hollywood principle | Don't call us, we'll call you (auto)

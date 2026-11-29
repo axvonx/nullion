@@ -3,20 +3,16 @@ id: unix-signal · domain: os-systems · status: draft
 > Any signal name defined in signal.h or signal(7) on a Unix-like system, including platform-specific and real-time signals.
 
 ## Off-by-one
-- SIGHUP | HUP | hangup (auto)
 - SIGINT | INT (auto)
 - SIGSEGV | SEGV | segmentation fault (auto)
 - SIGTERM | TERM (auto)
-- SIGILL | ILL | illegal instruction (auto)
-
-## Works on my machine
-- SIGEMT | EMT
-- SIGINFO
-- SIGSTKFLT | STKFLT
-
-## Null pointer exception
 - SIGKILL | KILL (auto)
 - SIGABRT | ABRT | SIGIOT | IOT (auto)
+
+## Works on my machine
+- SIGINFO
+
+## Null pointer exception
 - SIGALRM | ALRM (auto)
 - SIGCHLD | CHLD | SIGCLD | CLD (auto)
 - SIGFPE | FPE | floating point exception (auto)
@@ -26,34 +22,17 @@ id: unix-signal · domain: os-systems · status: draft
 - SIGUSR1 | USR1 (auto)
 - SIGUSR2 | USR2 (auto)
 - SIGPIPE | broken pipe | PIPE (auto)
-
-## Memory leak
+- SIGHUP | HUP | hangup (auto)
+- SIGILL | ILL | illegal instruction (auto)
 - SIGBUS | BUS | bus error (auto)
 - SIGCONT | CONT (auto)
-- SIGIO | SIGPOLL (auto)
-- SIGPROF | PROF (auto)
 - SIGSTOP | STOP (auto)
-- SIGSYS | SIGUNUSED | SYS | bad system call (auto)
 - SIGTRAP | TRAP | trace trap (auto)
-- SIGURG | URG (auto)
-- SIGVTALRM | VTALRM | virtual alarm (auto)
-- SIGXCPU | XCPU (auto)
-- SIGXFSZ | XFSZ (auto)
-- SIGTTIN | TTIN (auto)
-- SIGTTOU | TTOU (auto)
 
 ## Race condition
-- SIGLOST (auto)
-- SIGPWR | PWR | power failure (auto)
-- SIGRTMAX | RTMAX (auto)
-- SIGRTMIN | RTMIN (auto)
-- SIGDANGER (auto)
-- SIGVIRT | VIRT (auto)
-- SIGMSG | MSG (auto)
-- SIGSAK | secure attention key (auto)
+- SIGLIBRT | LIBRT (auto)
 
 ## Heisenbug
-- SIGLIBRT | LIBRT (auto)
 - SIGTHR | THR (auto)
 - SIGWAITING (auto)
 - SIGCANCEL (auto)
@@ -68,6 +47,25 @@ id: unix-signal · domain: os-systems · status: draft
 - SIGCPUFAIL | CPUFAIL (auto)
 - SIGKAP | KAP (auto)
 - SIGGRANT (auto)
+- SIGEMT | EMT (auto)
+- SIGSTKFLT | STKFLT (auto)
+- SIGIO | SIGPOLL (auto)
+- SIGPROF | PROF (auto)
+- SIGSYS | SIGUNUSED | SYS | bad system call (auto)
+- SIGURG | URG (auto)
+- SIGVTALRM | VTALRM | virtual alarm (auto)
+- SIGXCPU | XCPU (auto)
+- SIGXFSZ | XFSZ (auto)
+- SIGTTIN | TTIN (auto)
+- SIGTTOU | TTOU (auto)
+- SIGLOST (auto)
+- SIGPWR | PWR | power failure (auto)
+- SIGRTMAX | RTMAX (auto)
+- SIGRTMIN | RTMIN (auto)
+- SIGDANGER (auto)
+- SIGVIRT | VIRT (auto)
+- SIGMSG | MSG (auto)
+- SIGSAK | secure attention key (auto)
 
 ## Bit Flip
 - SIGLWP | LWP

@@ -1,0 +1,198 @@
+{
+ "run-length encoding": {
+  "score": 3.54,
+  "confidence": 0.18
+ },
+ "bit packing": {
+  "score": 3.13,
+  "confidence": 0.57
+ },
+ "dictionary encoding": {
+  "score": 3.16,
+  "confidence": 0.74
+ },
+ "delta encoding": {
+  "score": 2.86,
+  "confidence": 0.6
+ },
+ "frame of reference": {
+  "score": 0.98,
+  "confidence": 0.53
+ },
+ "Front coding": {
+  "score": 1.33,
+  "confidence": 0.7
+ },
+ "Byte stream split": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "Delta-length byte array": {
+  "score": 1.77,
+  "confidence": 0.5
+ },
+ "Simple-8b": {
+  "score": 1.57,
+  "confidence": 0.59
+ },
+ "FSST": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "patched frame of reference": {
+  "score": 0.72,
+  "confidence": 0.71
+ },
+ "double delta encoding": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "Variable-byte encoding": {
+  "score": 2.36,
+  "confidence": 0.61
+ },
+ "RLE/bit-packing hybrid": {
+  "score": 1.61,
+  "confidence": 0.52
+ },
+ "Elias-Fano": {
+  "score": 1.15,
+  "confidence": 0.66
+ },
+ "Bitshuffle": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "Chimp": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "Run-end encoding": {
+  "score": 1.84,
+  "confidence": 0.55
+ },
+ "ALP": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "Pco": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "FFOR": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Delta-of-delta encoding": {
+  "score": 1.65,
+  "confidence": 0.57
+ },
+ "ORC RLE v2": {
+  "score": 0.96,
+  "confidence": 0.68
+ },
+ "Delta binary packed": {
+  "score": 1.43,
+  "confidence": 0.62
+ },
+ "Delta byte array": {
+  "score": 1.93,
+  "confidence": 0.46
+ },
+ "PForDelta": {
+  "score": 1.5,
+  "confidence": 0.65
+ },
+ "FastLanes": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Sprintz": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "FastPFOR": {
+  "score": 1.08,
+  "confidence": 0.69
+ },
+ "T64": {
+  "score": 1.92,
+  "confidence": 0.4
+ },
+ "Patas": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "FPC": {
+  "score": 1.17,
+  "confidence": 0.43
+ },
+ "ORC RLE v1": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "Stream VByte": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "Simple-9": {
+  "score": 1.56,
+  "confidence": 0.58
+ },
+ "ALP-RD": {
+  "score": 1.1,
+  "confidence": 0.45
+ },
+ "Chimp128": {
+  "score": 0.78,
+  "confidence": 0.63
+ },
+ "Elf": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "TSXor": {
+  "score": 1.03,
+  "confidence": 0.45
+ },
+ "Masked VByte": {
+  "score": 1.22,
+  "confidence": 0.66
+ },
+ "Group varint": {
+  "score": 1.77,
+  "confidence": 0.51
+ },
+ "Varint-G8IU": {
+  "score": 1.09,
+  "confidence": 0.45
+ },
+ "Varint-SU": {
+  "score": 1.49,
+  "confidence": 0.26
+ },
+ "Rice coding": {
+  "score": 1.45,
+  "confidence": 0.69
+ },
+ "Simple16": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "NewPFD": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "OptPFD": {
+  "score": 0.97,
+  "confidence": 0.5
+ },
+ "SIMD-BP128": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "BitWeaving": {
+  "score": 0.97,
+  "confidence": 0.64
+ }
+}

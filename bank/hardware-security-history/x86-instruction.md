@@ -12,8 +12,6 @@ id: x86-instruction · domain: hardware-security-history · status: draft
 
 ## Works on my machine
 - VZEROUPPER
-- WBINVD
-- XLAT | XLATB
 
 ## Null pointer exception
 - MOVD (auto)
@@ -57,6 +55,7 @@ id: x86-instruction · domain: hardware-security-history · status: draft
 ## Race condition
 - SYSENTER (auto)
 - CLFLUSH (auto)
+- POPCNT | popcount | population count (auto)
 
 ## Heisenbug
 - ADDSUBPD (auto)
@@ -826,7 +825,6 @@ id: x86-instruction · domain: hardware-security-history · status: draft
 - MOVUPS (auto)
 - PAND (auto)
 - PANDN (auto)
-- POPCNT | popcount | population count (auto)
 - POR (auto)
 - PXOR (auto)
 - XORPD (auto)
@@ -1508,6 +1506,8 @@ id: x86-instruction · domain: hardware-security-history · status: draft
 - FST (auto)
 - AAA (auto)
 - RSM (auto)
+- WBINVD (auto)
+- XLAT | XLATB (auto)
 
 ## Bit Flip
 - XSUSLDTRK

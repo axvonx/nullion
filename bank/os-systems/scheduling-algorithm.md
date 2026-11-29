@@ -9,8 +9,6 @@ id: scheduling-algorithm · domain: os-systems · status: draft
 
 ## Works on my machine
 - Lottery scheduling | lottery | ticket scheduling
-- Work stealing | work-stealing scheduler
-- Elevator algorithm | SCAN | elevator
 
 ## Null pointer exception
 - Shortest remaining time first | Shortest remaining time | SRTF | shortest remaining time next | preemptive SJF (auto)
@@ -32,6 +30,8 @@ id: scheduling-algorithm · domain: os-systems · status: draft
 - LOOK | LOOK algorithm | LOOK scheduling (auto)
 - Deadline scheduler | mq-deadline | deadline-iosched (auto)
 - Priority queueing | sch_prio | prio (auto)
+- Work stealing | work-stealing scheduler (auto)
+- Elevator algorithm | SCAN | elevator (auto)
 
 ## Memory leak
 

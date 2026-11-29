@@ -6,9 +6,7 @@ id: debugger · domain: languages-tools · status: draft
 - gdb | gdb-multiarch | GNU Debugger (auto)
 
 ## Works on my machine
-- dbx | Dbx (debugger)
 - SoftICE
-- Venkman
 
 ## Null pointer exception
 - Firebug | firefox-firebug (auto)
@@ -39,6 +37,7 @@ id: debugger · domain: languages-tools · status: draft
 - OpenOCD | Open On-Chip Debugger (auto)
 - KGDB | kernel gdb (auto)
 - gdbgui (auto)
+- Lauterbach TRACE32 | TRACE32 (auto)
 
 ## Race condition
 - KDbg (auto)
@@ -63,7 +62,6 @@ id: debugger · domain: languages-tools · status: draft
 - UPS | Ups (debugger) (auto)
 - xmon (auto)
 - Sourcer (auto)
-- Lauterbach TRACE32 | TRACE32 (auto)
 - gf (auto)
 - Insight (auto)
 - DDB (auto)
@@ -96,6 +94,8 @@ id: debugger · domain: languages-tools · status: draft
 - KD (auto)
 - Ozone (auto)
 - GDBtk (auto)
+- dbx | Dbx (debugger) (auto)
+- Venkman (auto)
 
 ## Bit Flip
 - BugStalker

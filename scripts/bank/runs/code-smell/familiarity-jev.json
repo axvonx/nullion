@@ -1,0 +1,358 @@
+{
+ "Dead Code": {
+  "score": 5.44,
+  "confidence": 0.64
+ },
+ "Long Method": {
+  "score": 5.07,
+  "confidence": 0.64
+ },
+ "Spaghetti Code": {
+  "score": 5.8,
+  "confidence": 0.73
+ },
+ "Duplicated Code": {
+  "score": 6.04,
+  "confidence": 0.72
+ },
+ "Large Class": {
+  "score": 4.63,
+  "confidence": 0.6
+ },
+ "Long Parameter List": {
+  "score": 4.5,
+  "confidence": 0.56
+ },
+ "Magic Number": {
+  "score": 5.41,
+  "confidence": 0.65
+ },
+ "Message Chains": {
+  "score": 3.11,
+  "confidence": 0.38
+ },
+ "Middle Man": {
+  "score": 3.13,
+  "confidence": 0.38
+ },
+ "Mutable Data": {
+  "score": 3.47,
+  "confidence": 0.17
+ },
+ "Refused Bequest": {
+  "score": 2.28,
+  "confidence": 0.64
+ },
+ "Lazy Class": {
+  "score": 2.18,
+  "confidence": 0.6
+ },
+ "Callback Hell": {
+  "score": 4.59,
+  "confidence": 0.66
+ },
+ "Lava Flow": {
+  "score": 1.05,
+  "confidence": 0.45
+ },
+ "Magic String": {
+  "score": 3.71,
+  "confidence": 0.24
+ },
+ "Big Ball of Mud": {
+  "score": 3.01,
+  "confidence": 0.37
+ },
+ "Switch Statements": {
+  "score": 3.73,
+  "confidence": 0.26
+ },
+ "Copy-Paste Programming": {
+  "score": 4.84,
+  "confidence": 0.45
+ },
+ "Yo-yo Problem": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Poltergeist": {
+  "score": 2.4,
+  "confidence": 0.45
+ },
+ "Boat Anchor": {
+  "score": 1.07,
+  "confidence": 0.6
+ },
+ "Data Clumps": {
+  "score": 2.88,
+  "confidence": 0.47
+ },
+ "Feature Envy": {
+  "score": 2.95,
+  "confidence": 0.45
+ },
+ "Global Data": {
+  "score": 4.41,
+  "confidence": 0.44
+ },
+ "Primitive Obsession": {
+  "score": 2.83,
+  "confidence": 0.48
+ },
+ "Speculative Generality": {
+  "score": 1.96,
+  "confidence": 0.62
+ },
+ "Temporary Field": {
+  "score": 2.34,
+  "confidence": 0.53
+ },
+ "Interface Bloat": {
+  "score": 3.0,
+  "confidence": 0.44
+ },
+ "Constant Interface": {
+  "score": 2.15,
+  "confidence": 0.56
+ },
+ "Sequential Coupling": {
+  "score": 1.87,
+  "confidence": 0.5
+ },
+ "Error Hiding": {
+  "score": 3.1,
+  "confidence": 0.28
+ },
+ "Analysis Paralysis": {
+  "score": 1.5,
+  "confidence": 0.62
+ },
+ "Uncommunicative Name": {
+  "score": 4.13,
+  "confidence": 0.35
+ },
+ "Divergent Change": {
+  "score": 2.82,
+  "confidence": 0.46
+ },
+ "Shotgun Surgery": {
+  "score": 2.91,
+  "confidence": 0.46
+ },
+ "Parallel Inheritance Hierarchies": {
+  "score": 2.18,
+  "confidence": 0.6
+ },
+ "Inner-platform Effect": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "Object Orgy": {
+  "score": 1.26,
+  "confidence": 0.6
+ },
+ "Mock Trainwreck": {
+  "score": 0.59,
+  "confidence": 0.69
+ },
+ "Anemic Domain Model": {
+  "score": 2.93,
+  "confidence": 0.45
+ },
+ "Magic Pushbutton": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "Stovepipe System": {
+  "score": 1.88,
+  "confidence": 0.5
+ },
+ "Flag Argument": {
+  "score": 3.6,
+  "confidence": 0.24
+ },
+ "Golden Hammer": {
+  "score": 2.04,
+  "confidence": 0.41
+ },
+ "Fragile Test": {
+  "score": 3.36,
+  "confidence": 0.26
+ },
+ "Base Class Depends on Subclass": {
+  "score": 2.88,
+  "confidence": 0.4
+ },
+ "Boolean Blindness": {
+  "score": 1.11,
+  "confidence": 0.72
+ },
+ "Hidden Dependencies": {
+  "score": 3.47,
+  "confidence": 0.17
+ },
+ "Type Embedded in Name": {
+  "score": 2.96,
+  "confidence": 0.35
+ },
+ "Inconsistent Names": {
+  "score": 3.62,
+  "confidence": 0.09
+ },
+ "Alternative Classes with Different Interfaces": {
+  "score": 1.91,
+  "confidence": 0.44
+ },
+ "Incomplete Library Class": {
+  "score": 1.68,
+  "confidence": 0.45
+ },
+ "Action at a Distance": {
+  "score": 2.29,
+  "confidence": 0.56
+ },
+ "Call Super": {
+  "score": 2.36,
+  "confidence": 0.26
+ },
+ "Abstraction Inversion": {
+  "score": 1.63,
+  "confidence": 0.6
+ },
+ "Continuous Obsolescence": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "Assertion Roulette": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "Conditional Test Logic": {
+  "score": 2.75,
+  "confidence": 0.29
+ },
+ "Obscure Test": {
+  "score": 2.1,
+  "confidence": 0.36
+ },
+ "Erratic Test": {
+  "score": 3.5,
+  "confidence": 0.2
+ },
+ "Test Code Duplication": {
+  "score": 2.68,
+  "confidence": 0.45
+ },
+ "Buggy Tests": {
+  "score": 2.34,
+  "confidence": 0.28
+ },
+ "Developers Not Writing Tests": {
+  "score": 3.35,
+  "confidence": 0.13
+ },
+ "Frequent Debugging": {
+  "score": 1.46,
+  "confidence": 0.67
+ },
+ "Hard-to-Test Code": {
+  "score": 3.76,
+  "confidence": 0.26
+ },
+ "Manual Intervention": {
+  "score": 1.33,
+  "confidence": 0.59
+ },
+ "Slow Tests": {
+  "score": 2.71,
+  "confidence": 0.38
+ },
+ "Test Logic in Production": {
+  "score": 2.35,
+  "confidence": 0.26
+ },
+ "Binary Operator in Name": {
+  "score": 1.02,
+  "confidence": 0.61
+ },
+ "Dubious Abstraction": {
+  "score": 2.49,
+  "confidence": 0.38
+ },
+ "Fallacious Comment": {
+  "score": 1.2,
+  "confidence": 0.62
+ },
+ "Fallacious Method Name": {
+  "score": 2.17,
+  "confidence": 0.27
+ },
+ "Inappropriate Static": {
+  "score": 3.01,
+  "confidence": 0.32
+ },
+ "Indecent Exposure": {
+  "score": 1.16,
+  "confidence": 0.42
+ },
+ "Insider Trading": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Tramp Data": {
+  "score": 1.62,
+  "confidence": 0.49
+ },
+ "High Test Maintenance Cost": {
+  "score": 1.78,
+  "confidence": 0.43
+ },
+ "Conditional Complexity": {
+  "score": 2.87,
+  "confidence": 0.34
+ },
+ "Combinatorial Explosion": {
+  "score": 1.65,
+  "confidence": 0.54
+ },
+ "Complicated Boolean Expression": {
+  "score": 3.74,
+  "confidence": 0.24
+ },
+ "Complicated Regex Expression": {
+  "score": 2.92,
+  "confidence": 0.31
+ },
+ "Fate over Action": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Imperative Loops": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "Obscured Intent": {
+  "score": 2.35,
+  "confidence": 0.4
+ },
+ "Oddball Solution": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Required Setup or Teardown Code": {
+  "score": 2.17,
+  "confidence": 0.31
+ },
+ "Status Variable": {
+  "score": 2.76,
+  "confidence": 0.45
+ },
+ "Vertical Separation": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "What Comment": {
+  "score": 1.88,
+  "confidence": 0.24
+ }
+}

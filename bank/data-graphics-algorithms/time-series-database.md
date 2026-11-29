@@ -8,8 +8,6 @@ id: time-series-database · domain: data-graphics-algorithms · status: draft
 
 ## Works on my machine
 - RRDtool | rrd | Round Robin Database
-- Whisper
-- Gorilla
 
 ## Null pointer exception
 - Graphite | Graphite (software) (auto)
@@ -70,6 +68,8 @@ id: time-series-database · domain: data-graphics-algorithms · status: draft
 - Wonderware Historian | AVEVA Historian (auto)
 - IRONdb | Circonus IRONdb (auto)
 - QuasarDB (auto)
+- Whisper (auto)
+- Gorilla (auto)
 
 ## Bit Flip
 - FAME | FAME (database)

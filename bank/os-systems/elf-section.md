@@ -8,8 +8,6 @@ id: elf-section · domain: os-systems · status: draft
 
 ## Works on my machine
 - .rodata | rodata | read-only data
-- .debug_info | debug_info
-- .BTF | btf
 
 ## Null pointer exception
 - .symtab | symbol table (auto)
@@ -26,6 +24,7 @@ id: elf-section · domain: os-systems · status: draft
 - .got.plt (auto)
 - .dynstr (auto)
 - .hash (auto)
+- .debug_info | debug_info (auto)
 
 ## Memory leak
 - __param (auto)
@@ -82,6 +81,7 @@ id: elf-section · domain: os-systems · status: draft
 - .gcc_except_table (auto)
 - .note.ABI-tag (auto)
 - .gnu_debuglink (auto)
+- .BTF | btf (auto)
 
 ## Bit Flip
 - .deplibs

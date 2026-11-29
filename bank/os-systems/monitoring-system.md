@@ -8,8 +8,6 @@ id: monitoring-system · domain: os-systems · status: draft
 
 ## Works on my machine
 - Munin | Munin Monitoring
-- Monit | M/Monit
-- Riemann
 
 ## Null pointer exception
 - Icinga | icinga2 | Icinga Web 2 (auto)
@@ -53,6 +51,9 @@ id: monitoring-system · domain: os-systems · status: draft
 - Zenoss (auto)
 - Hyperic | Hyperic HQ (auto)
 - Hawkular (auto)
+- Monit | M/Monit (auto)
+- Riemann (auto)
+- Healthchecks.io | Healthchecks (auto)
 
 ## Race condition
 - Observium (auto)
@@ -75,7 +76,6 @@ id: monitoring-system · domain: os-systems · status: draft
 - Xymon | Hobbit (auto)
 - Pandora FMS (auto)
 - Honeycomb (auto)
-- Healthchecks.io | Healthchecks (auto)
 - IBM Tivoli Monitoring | Tivoli Monitoring | ITM (auto)
 - HP OpenView | OpenView | HPOV (auto)
 - Nimsoft | CA UIM (auto)

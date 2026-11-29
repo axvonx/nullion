@@ -7,9 +7,7 @@ id: bluetooth-profile · domain: hardware-security-history · status: draft
 - FTP | File Transfer | File Transfer Profile | FTP Profile (auto)
 
 ## Works on my machine
-- GMAP
-- MCP
-- MICP
+- DUN | Dial-up Networking | Dial-up Networking Profile
 
 ## Null pointer exception
 - AVRCP | Audio/Video Remote Control Profile (auto)
@@ -18,7 +16,6 @@ id: bluetooth-profile · domain: hardware-security-history · status: draft
 - HFP | hfp-hf | Hands-Free | Hands-Free Profile | HFP Profile (auto)
 - PAN | Personal Area Networking | Personal Area Networking Profile (auto)
 - SPP | Serial Port | Serial Port Profile | SPP Profile (auto)
-- DUN | Dial-up Networking | Dial-up Networking Profile (auto)
 - GAP | Generic Access Profile | Generic Access (auto)
 
 ## Memory leak
@@ -68,6 +65,9 @@ id: bluetooth-profile · domain: hardware-security-history · status: draft
 - PLXP | Pulse Oximeter Profile (auto)
 - ESP | Environmental Sensing Profile (auto)
 - CGMP | Continuous Glucose Monitoring Profile (auto)
+- GMAP (auto)
+- MCP (auto)
+- MICP (auto)
 
 ## Bit Flip
 - CSIP

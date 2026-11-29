@@ -6,7 +6,6 @@ id: penetration-testing-tool · domain: hardware-security-history · status: dra
 - Nmap | Network Mapper (auto)
 
 ## Works on my machine
-- Impacket
 - ZMap
 
 ## Null pointer exception
@@ -47,6 +46,7 @@ id: penetration-testing-tool · domain: hardware-security-history · status: dra
 - BloodHound (auto)
 - Responder (auto)
 - Gophish (auto)
+- Impacket (auto)
 
 ## Memory leak
 - American Fuzzy Lop | AFL (auto)

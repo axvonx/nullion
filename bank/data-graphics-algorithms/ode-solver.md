@@ -7,8 +7,6 @@ id: ode-solver · domain: data-graphics-algorithms · status: draft
 - Runge-Kutta 4 | RK4 | Runge-Kutta | classical Runge-Kutta (auto)
 
 ## Works on my machine
-- Cash-Karp
-- Bulirsch-Stoer
 - Störmer-Verlet | Velocity Verlet | Verlet | leapfrog
 
 ## Null pointer exception
@@ -83,6 +81,8 @@ id: ode-solver · domain: data-graphics-algorithms · status: draft
 - Lobatto IIIA (auto)
 - OrdinaryDiffEq.jl | OrdinaryDiffEq (auto)
 - SUNDIALS ARKODE | ARKODE (auto)
+- Cash-Karp (auto)
+- Bulirsch-Stoer (auto)
 
 ## Bit Flip
 - EIMEX

@@ -138,5 +138,13 @@
  "LR-regular parsing": {
   "score": 1.62,
   "confidence": 0.54
+ },
+ "Earley parser": {
+  "score": 1.92,
+  "confidence": 0.67
+ },
+ "Packrat parser": {
+  "score": 1.6,
+  "confidence": 0.66
  }
 }

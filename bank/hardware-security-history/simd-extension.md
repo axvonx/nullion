@@ -3,51 +3,32 @@ id: simd-extension · domain: hardware-security-history · status: draft
 > a named SIMD instruction set extension for a processor architecture.
 
 ## Off-by-one
-- MMX | Multimedia Acceleration eXtensions | multimedia extension | MMX instruction set | MMX technology | Intel MMX (auto)
-- AltiVec | VMX | Velocity Engine (auto)
-- NEON | Arm NEON | advanced simd extension | Advanced SIMD | AdvSIMD (auto)
-- SVE | scalable vector extension | arm sve (auto)
+- SSE | Streaming SIMD Extensions | SSE1 (auto)
+- AVX | Advanced Vector Extensions | AVX1 (auto)
 
 ## Works on my machine
 - 3DNow! | 3DNow | 3DNow technology
-- XOP | XOP instruction set
-- MDMX
 
 ## Null pointer exception
-- SSE | Streaming SIMD Extensions | SSE1 (auto)
 - SSE2 | Streaming SIMD Extensions 2 (auto)
-- AVX | Advanced Vector Extensions | AVX1 (auto)
 - AVX2 | Advanced Vector Extensions 2 (auto)
 - AVX-512 | Advanced Vector Extensions 512 (auto)
-- VSX | Vector Scalar Extension (auto)
-- MSA | MIPS MSA | MIPS SIMD Architecture (auto)
-- VIS | Visual Instruction Set | SPARC VIS (auto)
-
-## Memory leak
+- MMX | Multimedia Acceleration eXtensions | multimedia extension | MMX instruction set | MMX technology | Intel MMX (auto)
+- NEON | Arm NEON | advanced simd extension | Advanced SIMD | AdvSIMD (auto)
 - SSE3 | Streaming SIMD Extensions 3 | Prescott New Instructions | PNI (auto)
 - SSE4.1 | Streaming SIMD Extensions 4.1 (auto)
-- RVV | RISC-V vector extension | V extension (auto)
-- Helium | MVE | M-Profile Vector Extension (auto)
-
-## Race condition
 - SSSE3 | Supplemental SSE3 | Supplemental Streaming SIMD Extensions 3 (auto)
 - SSE4.2 | Streaming SIMD Extensions 4.2 (auto)
-- AVX10 | AVX10.1 (auto)
-- AVX-VNNI (auto)
-- AVX512BW (auto)
-- AVX512DQ (auto)
-- AVX512VL (auto)
-- AVX512CD (auto)
-- AVX512VNNI (auto)
-- AVX512BF16 (auto)
-- AVX512FP16 (auto)
-- MMI | Loongson MMI (auto)
-- LASX (auto)
+- AVX512F (auto)
+
+## Memory leak
+- AltiVec | VMX | Velocity Engine (auto)
+
+## Race condition
 - HVX | Hexagon HVX (auto)
-- SVE2 (auto)
-- AVX10.2 (auto)
-- Enhanced 3DNow! | 3DNow+ (auto)
-- SPE | Signal Processing Engine | PowerPC SPE (auto)
+- VSX | Vector Scalar Extension (auto)
+- VXE (auto)
+- IMCI | Initial Many Core Instructions (auto)
 
 ## Heisenbug
 - SSE5 (auto)
@@ -63,8 +44,6 @@ id: simd-extension · domain: hardware-security-history · status: draft
 - AVX512BITALG (auto)
 - AVX512VP2INTERSECT (auto)
 - LSX | loongson simd extension (auto)
-- VXE (auto)
-- AVX512F (auto)
 - AVX512-4FMAPS (auto)
 - AVX512-4VNNIW (auto)
 - AVX-NE-CONVERT (auto)
@@ -75,7 +54,6 @@ id: simd-extension · domain: hardware-security-history · status: draft
 - AVX512-BMM (auto)
 - Zvbb | Vector Basic Bit-manipulation (auto)
 - Zvfh (auto)
-- IMCI | Initial Many Core Instructions (auto)
 - VIS 2.0 | VIS2 (auto)
 - VIS 3.0 | VIS3 (auto)
 - Zvkned (auto)
@@ -85,6 +63,28 @@ id: simd-extension · domain: hardware-security-history · status: draft
 - Zve64d (auto)
 - Zve32x (auto)
 - Zvbc (auto)
+- SVE | scalable vector extension | arm sve (auto)
+- MSA | MIPS MSA | MIPS SIMD Architecture (auto)
+- VIS | Visual Instruction Set | SPARC VIS (auto)
+- XOP | XOP instruction set (auto)
+- MDMX (auto)
+- RVV | RISC-V vector extension | V extension (auto)
+- Helium | MVE | M-Profile Vector Extension (auto)
+- AVX10 | AVX10.1 (auto)
+- AVX-VNNI (auto)
+- AVX512BW (auto)
+- AVX512DQ (auto)
+- AVX512VL (auto)
+- AVX512CD (auto)
+- AVX512VNNI (auto)
+- AVX512BF16 (auto)
+- AVX512FP16 (auto)
+- MMI | Loongson MMI (auto)
+- LASX (auto)
+- SVE2 (auto)
+- AVX10.2 (auto)
+- Enhanced 3DNow! | 3DNow+ (auto)
+- SPE | Signal Processing Engine | PowerPC SPE (auto)
 
 ## Bit Flip
 - Extended MMX

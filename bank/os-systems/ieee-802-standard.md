@@ -6,8 +6,6 @@ id: ieee-802-standard · domain: os-systems · status: draft
 - 802.11 | Wi-Fi | IEEE 802.11 (auto)
 
 ## Works on my machine
-- 802.15.4 | Zigbee | IEEE 802.15.4
-- 802.1X | dot1x | IEEE 802.1X
 - Token Ring | 802.5 | IEEE 802.5
 
 ## Null pointer exception
@@ -31,12 +29,14 @@ id: ieee-802-standard · domain: os-systems · status: draft
 - 802.11i | 802.11i-2004 | WPA2 | IEEE 802.11i (auto)
 - 802.15 (auto)
 - 10 Gigabit Ethernet | 802.3ae | 10GbE (auto)
+- 802.1X | dot1x | IEEE 802.1X (auto)
 
 ## Memory leak
 - 802.1 (auto)
 - 802.1AX | LACP | link aggregation | 802.3ad (auto)
 - 802.16 | WiMAX | IEEE 802.16 (auto)
 - 802.1AS | gPTP (auto)
+- 802.15.4 | Zigbee | IEEE 802.15.4 (auto)
 
 ## Race condition
 - 100 Gigabit Ethernet | 100GbE | 802.3ba (auto)

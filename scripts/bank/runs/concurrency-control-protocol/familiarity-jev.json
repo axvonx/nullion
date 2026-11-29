@@ -1,0 +1,238 @@
+{
+ "Basic timestamp ordering": {
+  "score": 2.19,
+  "confidence": 0.62
+ },
+ "two-phase locking": {
+  "score": 3.83,
+  "confidence": 0.68
+ },
+ "optimistic concurrency control": {
+  "score": 3.27,
+  "confidence": 0.7
+ },
+ "multiversion concurrency control": {
+  "score": 3.36,
+  "confidence": 0.68
+ },
+ "snapshot isolation": {
+  "score": 3.02,
+  "confidence": 0.76
+ },
+ "timestamp ordering": {
+  "score": 3.18,
+  "confidence": 0.69
+ },
+ "serializable snapshot isolation": {
+  "score": 1.75,
+  "confidence": 0.55
+ },
+ "strict two-phase locking": {
+  "score": 3.19,
+  "confidence": 0.66
+ },
+ "Wait-die": {
+  "score": 2.12,
+  "confidence": 0.53
+ },
+ "Wound-wait": {
+  "score": 1.78,
+  "confidence": 0.54
+ },
+ "Silo": {
+  "score": 1.75,
+  "confidence": 0.45
+ },
+ "Calvin": {
+  "score": 2.92,
+  "confidence": 0.4
+ },
+ "predicate locking": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "Next-key locking": {
+  "score": 1.8,
+  "confidence": 0.63
+ },
+ "Lock coupling": {
+  "score": 1.47,
+  "confidence": 0.6
+ },
+ "TL2": {
+  "score": 0.88,
+  "confidence": 0.67
+ },
+ "NOrec": {
+  "score": 0.4,
+  "confidence": 0.78
+ },
+ "multiple granularity locking": {
+  "score": 1.7,
+  "confidence": 0.57
+ },
+ "Rigorous two-phase locking": {
+  "score": 2.79,
+  "confidence": 0.58
+ },
+ "Conservative two-phase locking": {
+  "score": 1.95,
+  "confidence": 0.6
+ },
+ "Multiversion timestamp ordering": {
+  "score": 2.04,
+  "confidence": 0.66
+ },
+ "Hekaton": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "Multiversion two-phase locking": {
+  "score": 1.78,
+  "confidence": 0.54
+ },
+ "Lehman-Yao B-link protocol": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "TinySTM": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "SwissTM": {
+  "score": 1.07,
+  "confidence": 0.44
+ },
+ "generalized snapshot isolation": {
+  "score": 0.95,
+  "confidence": 0.68
+ },
+ "conservative timestamp ordering": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ "key-range locking": {
+  "score": 2.09,
+  "confidence": 0.63
+ },
+ "DSTM": {
+  "score": 1.27,
+  "confidence": 0.66
+ },
+ "TicToc": {
+  "score": 1.53,
+  "confidence": 0.55
+ },
+ "locks with ordered sharing": {
+  "score": 2.22,
+  "confidence": 0.18
+ },
+ "ERMIA": {
+  "score": 1.65,
+  "confidence": 0.2
+ },
+ "Strong strict two-phase locking": {
+  "score": 1.4,
+  "confidence": 0.62
+ },
+ "Mostly-optimistic concurrency control": {
+  "score": 1.27,
+  "confidence": 0.64
+ },
+ "Bayer-Schkolnick B-tree locking": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Optimistic lock coupling": {
+  "score": 1.1,
+  "confidence": 0.67
+ },
+ "Silberschatz-Kedem tree locking": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Write snapshot isolation": {
+  "score": 0.99,
+  "confidence": 0.67
+ },
+ "Two-version two-phase locking": {
+  "score": 1.37,
+  "confidence": 0.61
+ },
+ "Cicada": {
+  "score": 0.34,
+  "confidence": 0.86
+ },
+ "BOHM": {
+  "score": 1.03,
+  "confidence": 0.46
+ },
+ "Aria": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "QueCC": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Sundial": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Serial Safety Net": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "parallel snapshot isolation": {
+  "score": 1.65,
+  "confidence": 0.56
+ },
+ "strong snapshot isolation": {
+  "score": 2.12,
+  "confidence": 0.49
+ },
+ "strict timestamp ordering": {
+  "score": 2.03,
+  "confidence": 0.64
+ },
+ "ARIES/KVL": {
+  "score": 1.33,
+  "confidence": 0.56
+ },
+ "transactional boosting": {
+  "score": 0.75,
+  "confidence": 0.7
+ },
+ "RingSTM": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "McRT-STM": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "Bartok-STM": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "TLRW": {
+  "score": 2.6,
+  "confidence": 0.53
+ },
+ "transactional mutex lock": {
+  "score": 1.06,
+  "confidence": 0.68
+ },
+ "Hybrid NOrec": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "TCC": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "LogTM": {
+  "score": 1.1,
+  "confidence": 0.66
+ }
+}

@@ -7,8 +7,6 @@ id: web-server · domain: languages-tools · status: draft
 - Apache httpd | apache24 | Apache | Apache HTTP Server | apache2 | httpd (auto)
 
 ## Works on my machine
-- Mongoose | Cesanta Mongoose | Mongoose Web Server
-- Cherokee | Cherokee Web Server
 - Monkey HTTP Server | Monkey HTTPd
 
 ## Null pointer exception
@@ -39,6 +37,9 @@ id: web-server · domain: languages-tools · status: draft
 - miniserve (auto)
 - Jigsaw | W3C Jigsaw (auto)
 - HTTP.sys (auto)
+- Mongoose | Cesanta Mongoose | Mongoose Web Server (auto)
+- Cherokee | Cherokee Web Server (auto)
+- O'Reilly WebSite | WebSite (auto)
 
 ## Race condition
 - CivetWeb (auto)
@@ -75,7 +76,6 @@ id: web-server · domain: languages-tools · status: draft
 - NetPresenz (auto)
 - ShimmerCat (auto)
 - Cowboy (auto)
-- O'Reilly WebSite | WebSite (auto)
 - Lwan (auto)
 - GoAhead WebServer | GoAhead (auto)
 - Appweb (auto)

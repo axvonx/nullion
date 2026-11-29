@@ -4,43 +4,15 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: draft
 
 ## Off-by-one
 - run-length encoding | RLE (auto)
-- bit packing | bit packed (auto)
+- dictionary encoding | dictionary compression | dictionary | dict encoding (auto)
 
 ## Works on my machine
-- FSST | Fast Static Symbol Table
 - Gorilla
 
 ## Null pointer exception
-- dictionary encoding | dictionary compression | dictionary | dict encoding (auto)
 - delta encoding | delta | delta coding | delta compression (auto)
-- frame of reference | FOR (auto)
-- Front coding | incremental encoding (auto)
-- Byte stream split (auto)
-- Delta-length byte array (auto)
-- Simple-8b (auto)
-
-## Memory leak
-- patched frame of reference | PFOR (auto)
-- double delta encoding | DoubleDelta (auto)
+- bit packing | bit packed (auto)
 - Variable-byte encoding | VByte (auto)
-- RLE/bit-packing hybrid (auto)
-- Elias-Fano (auto)
-- Bitshuffle (auto)
-- Chimp (auto)
-- Run-end encoding (auto)
-
-## Race condition
-- ALP | Adaptive Lossless floating-Point (auto)
-- Pco | pcodec (auto)
-- FFOR | fused frame of reference (auto)
-- Delta-of-delta encoding (auto)
-- ORC RLE v2 (auto)
-- Delta binary packed (auto)
-- Delta byte array (auto)
-- PForDelta (auto)
-- FastLanes (auto)
-- Sprintz (auto)
-- FastPFOR (auto)
 
 ## Heisenbug
 - T64 (auto)
@@ -63,6 +35,30 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: draft
 - OptPFD (auto)
 - SIMD-BP128 | BP128 (auto)
 - BitWeaving (auto)
+- frame of reference | FOR (auto)
+- Front coding | incremental encoding (auto)
+- Byte stream split (auto)
+- Delta-length byte array (auto)
+- Simple-8b (auto)
+- FSST | Fast Static Symbol Table (auto)
+- patched frame of reference | PFOR (auto)
+- double delta encoding | DoubleDelta (auto)
+- RLE/bit-packing hybrid (auto)
+- Elias-Fano (auto)
+- Bitshuffle (auto)
+- Chimp (auto)
+- Run-end encoding (auto)
+- ALP | Adaptive Lossless floating-Point (auto)
+- Pco | pcodec (auto)
+- FFOR | fused frame of reference (auto)
+- Delta-of-delta encoding (auto)
+- ORC RLE v2 (auto)
+- Delta binary packed (auto)
+- Delta byte array (auto)
+- PForDelta (auto)
+- FastLanes (auto)
+- Sprintz (auto)
+- FastPFOR (auto)
 
 ## Bit Flip
 - pseudodecimal encoding

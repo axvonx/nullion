@@ -10,9 +10,7 @@ id: rust-crate · domain: languages-tools · status: draft
 - chrono (auto)
 
 ## Works on my machine
-- arrayvec
 - nom | nom parser
-- smallvec
 
 ## Null pointer exception
 - actix-web (auto)
@@ -214,6 +212,8 @@ id: rust-crate · domain: languages-tools · status: draft
 - simplelog (auto)
 - lz4 (auto)
 - Inflector (auto)
+- arrayvec (auto)
+- smallvec (auto)
 
 ## Memory leak
 - handlebars (auto)
@@ -273,6 +273,7 @@ id: rust-crate · domain: languages-tools · status: draft
 - rrule (auto)
 - thread-priority (auto)
 - mac_address (auto)
+- gix | gitoxide (auto)
 
 ## Race condition
 - resvg (auto)
@@ -713,7 +714,6 @@ id: rust-crate · domain: languages-tools · status: draft
 - geo-types (auto)
 - getset (auto)
 - gimli (auto)
-- gix | gitoxide (auto)
 - globset (auto)
 - goblin (auto)
 - histogram (auto)

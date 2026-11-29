@@ -8,8 +8,6 @@ id: terminal-emulator · domain: languages-tools · status: draft
 
 ## Works on my machine
 - st | suckless st | simple terminal
-- cool-retro-term | Cool Retro Term app
-- Ghostty | Ghostty terminal
 
 ## Null pointer exception
 - Guake | Guake terminal (auto)
@@ -37,9 +35,12 @@ id: terminal-emulator · domain: languages-tools · status: draft
 - Cmder (auto)
 - Tabby | Terminus | Tabby terminal (auto)
 - rxvt-unicode | urxvt (auto)
+- cool-retro-term | Cool Retro Term app (auto)
+- Ghostty | Ghostty terminal (auto)
 
 ## Memory leak
 - Console2 (auto)
+- Blackbox Terminal | Blackbox (auto)
 
 ## Race condition
 - Yakuake | Yakuake terminal (auto)
@@ -68,7 +69,6 @@ id: terminal-emulator · domain: languages-tools · status: draft
 - pw3270 (auto)
 - suite3270 (auto)
 - RUMBA (auto)
-- Blackbox Terminal | Blackbox (auto)
 - yeahconsole (auto)
 - GTKTerm (auto)
 - HyperACCESS (auto)

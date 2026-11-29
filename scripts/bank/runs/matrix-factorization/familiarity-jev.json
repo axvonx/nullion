@@ -1,0 +1,210 @@
+{
+ "LU decomposition": {
+  "score": 3.57,
+  "confidence": 0.5
+ },
+ "Cholesky decomposition": {
+  "score": 2.98,
+  "confidence": 0.6
+ },
+ "QR decomposition": {
+  "score": 3.32,
+  "confidence": 0.52
+ },
+ "singular value decomposition": {
+  "score": 3.88,
+  "confidence": 0.38
+ },
+ "eigendecomposition": {
+  "score": 3.12,
+  "confidence": 0.41
+ },
+ "non-negative matrix factorization": {
+  "score": 2.08,
+  "confidence": 0.73
+ },
+ "Hessenberg reduction": {
+  "score": 1.08,
+  "confidence": 0.74
+ },
+ "LDL decomposition": {
+  "score": 1.77,
+  "confidence": 0.68
+ },
+ "probabilistic matrix factorization": {
+  "score": 1.67,
+  "confidence": 0.64
+ },
+ "SVD++": {
+  "score": 1.29,
+  "confidence": 0.66
+ },
+ "Crout decomposition": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "Bunch–Kaufman factorization": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "polar decomposition": {
+  "score": 1.47,
+  "confidence": 0.69
+ },
+ "Schur decomposition": {
+  "score": 1.48,
+  "confidence": 0.7
+ },
+ "truncated SVD": {
+  "score": 2.76,
+  "confidence": 0.46
+ },
+ "rank-revealing QR": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "generalized singular value decomposition": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "CUR decomposition": {
+  "score": 0.66,
+  "confidence": 0.72
+ },
+ "interpolative decomposition": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "rank factorization": {
+  "score": 1.22,
+  "confidence": 0.72
+ },
+ "dynamic mode decomposition": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Tridiagonal reduction": {
+  "score": 1.15,
+  "confidence": 0.73
+ },
+ "alternating least squares": {
+  "score": 1.79,
+  "confidence": 0.55
+ },
+ "Doolittle decomposition": {
+  "score": 1.75,
+  "confidence": 0.56
+ },
+ "complete orthogonal decomposition": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "bidiagonal reduction": {
+  "score": 1.05,
+  "confidence": 0.73
+ },
+ "BiasSVD": {
+  "score": 1.07,
+  "confidence": 0.66
+ },
+ "Lanczos decomposition": {
+  "score": 1.29,
+  "confidence": 0.71
+ },
+ "LQ decomposition": {
+  "score": 1.66,
+  "confidence": 0.61
+ },
+ "Incomplete LU factorization (ILU)": {
+  "score": 1.75,
+  "confidence": 0.57
+ },
+ "Hessenberg-triangular reduction": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "Takagi factorization": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Funk SVD": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "RQ decomposition": {
+  "score": 1.4,
+  "confidence": 0.7
+ },
+ "QL decomposition": {
+  "score": 1.19,
+  "confidence": 0.74
+ },
+ "two-dimensional singular-value decomposition": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Birkhoff factorization": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "Arnoldi decomposition": {
+  "score": 1.07,
+  "confidence": 0.76
+ },
+ "Bunch–Parlett factorization": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Aasen factorization": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Parlett–Reid factorization": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "UTV decomposition": {
+  "score": 1.02,
+  "confidence": 0.7
+ },
+ "Weyr canonical form": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Lanczos bidiagonalization": {
+  "score": 0.84,
+  "confidence": 0.72
+ },
+ "Bayesian probabilistic matrix factorization": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "Semi-NMF": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "Convex NMF": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "Hierarchical alternating least squares (HALS)": {
+  "score": 0.66,
+  "confidence": 0.72
+ },
+ "Orthogonal NMF": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "Modified Cholesky decomposition": {
+  "score": 1.32,
+  "confidence": 0.71
+ },
+ "Incomplete Cholesky factorization (IC)": {
+  "score": 1.49,
+  "confidence": 0.66
+ },
+ "Rank-revealing LU factorization": {
+  "score": 0.93,
+  "confidence": 0.72
+ }
+}

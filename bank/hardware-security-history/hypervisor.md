@@ -3,54 +3,37 @@ id: hypervisor · domain: hardware-security-history · status: draft
 > a named hypervisor or virtual machine monitor software.
 
 ## Off-by-one
-- KVM | Kernel-based Virtual Machine | Kernel Virtual Machine | Linux KVM (auto)
-- Xen | Xen Project | Xen hypervisor (auto)
 - VirtualBox | vbox | Oracle VirtualBox | Oracle VM VirtualBox (auto)
-- VMware ESXi | ESX | ESXi | VMware ESX | vSphere ESXi | VMware vSphere Hypervisor (auto)
-- Hyper-V | Microsoft Hyper-V (auto)
-- QEMU | Quick Emulator (auto)
 
 ## Works on my machine
 - bhyve | FreeBSD bhyve
-- Xvisor
 
 ## Null pointer exception
-- Firecracker | AWS Firecracker | Firecracker VMM (auto)
 - Parallels Desktop | Parallels | Parallels Desktop for Mac (auto)
-- Windows Virtual PC | Virtual PC | Microsoft Virtual PC (auto)
 - VMware Workstation | VMware Workstation Pro | Workstation Pro (auto)
 - VMware Player | Workstation Player | VMware Workstation Player (auto)
 - VMware Fusion | Fusion | VMware Fusion Pro (auto)
-- Microsoft Virtual Server | Virtual Server | MS Virtual Server (auto)
 - Citrix XenServer | XenServer | Citrix Hypervisor (auto)
-- XCP-ng (auto)
-- Oracle VM Server | Oracle VM | OVM Server | OVM (auto)
-- z/VM | IBM z/VM (auto)
+- KVM | Kernel-based Virtual Machine | Kernel Virtual Machine | Linux KVM (auto)
+- Xen | Xen Project | Xen hypervisor (auto)
+- VMware ESXi | ESX | ESXi | VMware ESX | vSphere ESXi | VMware vSphere Hypervisor (auto)
+- Hyper-V | Microsoft Hyper-V (auto)
+- QEMU | Quick Emulator (auto)
+- VMware ESX Server (auto)
+- Parallels Workstation (auto)
+- VMware Server (auto)
 
 ## Memory leak
-- ACRN | Project ACRN (auto)
-- Jailhouse (auto)
-- NVMM | NetBSD Virtual Machine Monitor (auto)
-- Hafnium (auto)
-- Cloud Hypervisor (auto)
-- AWS Nitro hypervisor | AWS Nitro | Nitro | Nitro Hypervisor (auto)
-- VMware ESX Server (auto)
-- PowerVM | IBM PowerVM | Advanced Power Virtualization (auto)
-- Parallels Workstation (auto)
+- Windows Virtual PC | Virtual PC | Microsoft Virtual PC (auto)
+- Microsoft Virtual Server | Virtual Server | MS Virtual Server (auto)
+- Oracle VM Server | Oracle VM | OVM Server | OVM (auto)
+- HAXM | Hardware Accelerated Execution Manager (auto)
+- QNX Hypervisor (auto)
 
 ## Race condition
-- pKVM (auto)
-- HAXM | Hardware Accelerated Execution Manager (auto)
-- Bareflank (auto)
-- VM/370 (auto)
-- PikeOS (auto)
-- crosvm | ChromeOS Virtual Machine Monitor (auto)
 - Nutanix AHV | AHV | Acropolis Hypervisor (auto)
-- VMware Server (auto)
-- Virtual Iron (auto)
-- xhyve (auto)
-- QNX Hypervisor (auto)
-- VM/ESA | IBM VM/ESA (auto)
+- Firecracker | AWS Firecracker | Firecracker VMM (auto)
+- XCP-ng (auto)
 
 ## Heisenbug
 - CP-67 (auto)
@@ -73,6 +56,23 @@ id: hypervisor · domain: hardware-security-history · status: draft
 - CP-40 (auto)
 - Logical Domains | LDoms (auto)
 - HP Integrity VM | HPVM | Integrity VM (auto)
+- z/VM | IBM z/VM (auto)
+- Xvisor (auto)
+- ACRN | Project ACRN (auto)
+- Jailhouse (auto)
+- NVMM | NetBSD Virtual Machine Monitor (auto)
+- Hafnium (auto)
+- Cloud Hypervisor (auto)
+- AWS Nitro hypervisor | AWS Nitro | Nitro | Nitro Hypervisor (auto)
+- PowerVM | IBM PowerVM | Advanced Power Virtualization (auto)
+- pKVM (auto)
+- Bareflank (auto)
+- VM/370 (auto)
+- PikeOS (auto)
+- crosvm | ChromeOS Virtual Machine Monitor (auto)
+- Virtual Iron (auto)
+- xhyve (auto)
+- VM/ESA | IBM VM/ESA (auto)
 
 ## Bit Flip
 - Denali

@@ -2,45 +2,17 @@
 id: quantum-algorithm · domain: data-graphics-algorithms · status: draft
 > Any named algorithm designed to run on a quantum computer, from the literature.
 
-## Works on my machine
-- Quantum counting | Quantum counting algorithm | BHT algorithm
-- Amplitude amplification
-- Quantum walk search
-
-## Null pointer exception
+## Off-by-one
 - Shor's algorithm | Shor | Shor's | Shor algorithm | Shor's factoring algorithm (auto)
 - Grover's algorithm | Grover | Grover's | Grover algorithm | Grover's search algorithm (auto)
+
+## Works on my machine
+- Quantum sort
+
+## Null pointer exception
 - Quantum Fourier transform | QFT (auto)
-- Quantum phase estimation | Quantum phase estimation algorithm | QPE | phase estimation (auto)
-- Simon's algorithm | Simon's problem | Simon | Simon's | Simon algorithm (auto)
-- HHL | HHL algorithm | Harrow–Hassidim–Lloyd algorithm (auto)
-- Quantum approximate optimization algorithm | QAOA | quantum approximate optimization (auto)
-- Deutsch's algorithm (auto)
-
-## Memory leak
-- Deutsch–Jozsa algorithm | Deutsch-Jozsa algorithm | Deutsch–Jozsa (auto)
-- Bernstein–Vazirani algorithm | Bernstein-Vazirani algorithm | Bernstein–Vazirani | BV algorithm (auto)
-- Amplitude estimation | QAE | Quantum amplitude estimation (auto)
-- Shor's discrete logarithm algorithm (auto)
-- Quantum linear systems algorithm | QLSA (auto)
-- Dürr–Høyer algorithm | Dürr–Høyer minimum finding | Durr–Hoyer algorithm | Durr–Hoyer minimum finding (auto)
-
-## Race condition
-- Quantum singular value transformation | QSVT (auto)
-- VQE | variational quantum eigensolver | variational eigensolver (auto)
-- Continuous-time quantum walk | CTQW (auto)
-- Quantum period finding (auto)
-- Iterative phase estimation | IPE (auto)
-- Trotter-based simulation | Trotterization (auto)
-- BBHT algorithm | Boyer–Brassard–Høyer–Tapp algorithm | Boyer–Brassard–Hoyer–Tapp algorithm (auto)
-- Iterative amplitude estimation | IAE (auto)
-- Maximum likelihood amplitude estimation | MLAE (auto)
-- Quantum principal component analysis | QPCA (auto)
-- Jordan's gradient algorithm | Jordan's gradient estimation (auto)
-- Linear combination of unitaries | LCU (auto)
 
 ## Heisenbug
-- Quantum sort (auto)
 - Ambainis element distinctness algorithm (auto)
 - Childs–Goldstone spatial search (auto)
 - Magniez–Santha–Szegedy algorithm (auto)
@@ -70,6 +42,32 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: draft
 - Fixed-point amplitude amplification | Fixed-point quantum search (auto)
 - Variational quantum thermalizer | VQT (auto)
 - Childs–Kothari–Somma algorithm | CKS algorithm (auto)
+- Quantum phase estimation | Quantum phase estimation algorithm | QPE | phase estimation (auto)
+- Simon's algorithm | Simon's problem | Simon | Simon's | Simon algorithm (auto)
+- HHL | HHL algorithm | Harrow–Hassidim–Lloyd algorithm (auto)
+- Quantum approximate optimization algorithm | QAOA | quantum approximate optimization (auto)
+- Deutsch's algorithm (auto)
+- Quantum counting | Quantum counting algorithm | BHT algorithm (auto)
+- Amplitude amplification (auto)
+- Quantum walk search (auto)
+- Deutsch–Jozsa algorithm | Deutsch-Jozsa algorithm | Deutsch–Jozsa (auto)
+- Bernstein–Vazirani algorithm | Bernstein-Vazirani algorithm | Bernstein–Vazirani | BV algorithm (auto)
+- Amplitude estimation | QAE | Quantum amplitude estimation (auto)
+- Shor's discrete logarithm algorithm (auto)
+- Quantum linear systems algorithm | QLSA (auto)
+- Dürr–Høyer algorithm | Dürr–Høyer minimum finding | Durr–Hoyer algorithm | Durr–Hoyer minimum finding (auto)
+- Quantum singular value transformation | QSVT (auto)
+- VQE | variational quantum eigensolver | variational eigensolver (auto)
+- Continuous-time quantum walk | CTQW (auto)
+- Quantum period finding (auto)
+- Iterative phase estimation | IPE (auto)
+- Trotter-based simulation | Trotterization (auto)
+- BBHT algorithm | Boyer–Brassard–Høyer–Tapp algorithm | Boyer–Brassard–Hoyer–Tapp algorithm (auto)
+- Iterative amplitude estimation | IAE (auto)
+- Maximum likelihood amplitude estimation | MLAE (auto)
+- Quantum principal component analysis | QPCA (auto)
+- Jordan's gradient algorithm | Jordan's gradient estimation (auto)
+- Linear combination of unitaries | LCU (auto)
 
 ## Bit Flip
 - Aharonov–Jones–Landau algorithm | AJL algorithm

@@ -3,13 +3,11 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 > Any named index or algorithm for approximate nearest neighbor search over vectors, from papers or libraries.
 
 ## Off-by-one
-- HNSW | Hierarchical Navigable Small World | hierarchical navigable small world graph | hnsw index (auto)
 - FAISS | Facebook AI Similarity Search | faiss library (auto)
+- KD-tree (auto)
 
 ## Works on my machine
 - LSH | locality-sensitive hashing
-- product quantization
-- KD-tree
 
 ## Null pointer exception
 - Annoy | Approximate Nearest Neighbors Oh Yeah | spotify annoy (auto)
@@ -18,6 +16,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - FLANN | Fast Library for Approximate Nearest Neighbors (auto)
 - NSW | Navigable Small World (auto)
 - NGT | Neighborhood Graph and Tree (auto)
+- HNSW | Hierarchical Navigable Small World | hierarchical navigable small world graph | hnsw index (auto)
 
 ## Memory leak
 - SPTAG | Space Partition Tree And Graph (auto)
@@ -73,6 +72,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - Spill tree (auto)
 - CAGRA (auto)
 - KGraph (auto)
+- product quantization (auto)
 
 ## Bit Flip
 - additive quantization

@@ -246,5 +246,13 @@
  "Jump-diffusion MCMC": {
   "score": 0.36,
   "confidence": 0.83
+ },
+ "reversible-jump MCMC": {
+  "score": 0.9,
+  "confidence": 0.79
+ },
+ "Wang-Landau algorithm": {
+  "score": 0.82,
+  "confidence": 0.76
  }
 }

@@ -1,0 +1,1791 @@
+{
+ "acpi-table": {
+  "applied": true,
+  "before": [
+   "SPCR",
+   "BGRT",
+   "SLIC"
+  ],
+  "status": "draft",
+  "why": "SLIC is the table with the famous story: the Windows OEM-activation hack that copied a vendor's SLIC table into a BIOS and got retold for years.",
+  "womm": [
+   "SLIC"
+  ]
+ },
+ "apple-macintosh-model": {
+  "applied": true,
+  "before": [
+   "Macintosh SE/30",
+   "Macintosh Color Classic",
+   "Macintosh 512Ke"
+  ],
+  "status": "draft",
+  "why": "The SE/30 is the cult classic that enthusiasts still revere decades later, with a fanbase and retold lore that the other two candidates don't match.",
+  "womm": [
+   "Macintosh SE/30"
+  ]
+ },
+ "approximate-nearest-neighbor-index": {
+  "applied": true,
+  "before": [
+   "LSH",
+   "product quantization",
+   "KD-tree"
+  ],
+  "status": "draft",
+  "why": "It inverts the usual hashing goal by deliberately making similar items collide, which is the classic clever trick people name-drop to sound smart about nearest-neighbour search.",
+  "womm": [
+   "LSH"
+  ]
+ },
+ "architectural-pattern": {
+  "applied": true,
+  "before": [
+   "Blackboard",
+   "Hexagonal architecture"
+  ],
+  "status": "draft",
+  "why": "Its 1970s Hearsay-II origin, with independent expert modules collaborating through a shared workspace like people at a blackboard, is a story AI and architecture people retell, which makes it a cult oddity rather than a mainstream name.",
+  "womm": [
+   "Blackboard"
+  ]
+ },
+ "arm-core": {
+  "applied": true,
+  "before": [
+   "ARM1176JZF-S",
+   "StrongARM",
+   "XScale"
+  ],
+  "status": "draft",
+  "why": "StrongARM is the cult-favourite core, a DEC design that powered Apple's Newton and early PDAs, and its name is a quirky pun people like to retell.",
+  "womm": [
+   "StrongARM"
+  ]
+ },
+ "benchmarking-tool": {
+  "applied": true,
+  "before": [
+   "Dhrystone",
+   "hyperfine",
+   "poop"
+  ],
+  "status": "draft",
+  "why": "A synthetic CPU benchmark from 1984 whose MIPS rating is a famous in-joke, 'Meaningless Indicator of Performance', so it's the one a show-off cites to sound knowledgeable.",
+  "womm": [
+   "Dhrystone"
+  ]
+ },
+ "bluetooth-profile": {
+  "applied": true,
+  "before": [
+   "GMAP",
+   "MCP",
+   "MICP"
+  ],
+  "status": "draft",
+  "why": "Dial-Up Networking is a Bluetooth profile that exists to carry a 1990s dial-up modem connection over a wireless link, a famous anachronism that show-offs love to cite.",
+  "womm": [
+   "DUN"
+  ]
+ },
+ "bootloader": {
+  "applied": true,
+  "before": [
+   "Petitboot",
+   "barebox",
+   "Clover"
+  ],
+  "status": "draft",
+  "why": "Clover is the famous Hackintosh bootloader that enthusiasts swap in to run macOS on PC hardware, a well-known oddity and in-joke in the tinkering community.",
+  "womm": [
+   "Clover"
+  ]
+ },
+ "bug": {
+  "applied": false,
+  "before": [
+   "heisenbug",
+   "bit flip",
+   "Y2K"
+  ],
+  "status": "approved",
+  "why": "Coined as a pun on the Heisenberg uncertainty principle, it is the famous bug that vanishes when observed, and it is on the owner's pick list.",
+  "womm": [
+   "heisenbug"
+  ]
+ },
+ "bug-tracker": {
+  "applied": true,
+  "before": [
+   "Debbugs",
+   "Flyspray",
+   "Roundup"
+  ],
+  "status": "draft",
+  "why": "Debbugs is famously driven entirely by email commands sent to control@ addresses, a quirky, retold part of Debian's history.",
+  "womm": [
+   "Debbugs"
+  ]
+ },
+ "build-tool": {
+  "applied": true,
+  "before": [
+   "Waf",
+   "redo"
+  ],
+  "status": "draft",
+  "why": "Daniel J. Bernstein's proposed build system is a cult-famous oddity, notable for its minimal design and long-unfinished status, which makes it the show-off answer over Waf.",
+  "womm": [
+   "redo"
+  ]
+ },
+ "bus-standard": {
+  "applied": true,
+  "before": [
+   "Greybus",
+   "NuBus",
+   "VMEbus"
+  ],
+  "status": "draft",
+  "why": "NuBus is the Macintosh-era bus that retro-computing enthusiasts love to name-drop, a cult-classic piece of Apple lore.",
+  "womm": [
+   "NuBus"
+  ]
+ },
+ "cache-replacement-policy": {
+  "applied": true,
+  "before": [
+   "ARC",
+   "W-TinyLFU",
+   "LIRS"
+  ],
+  "status": "draft",
+  "why": "ARC is the famous self-tuning policy, the one people cite to sound knowledgeable, and it is best known from IBM's patent and ZFS's cache.",
+  "womm": [
+   "ARC"
+  ]
+ },
+ "ci-service": {
+  "applied": true,
+  "before": [
+   "CruiseControl",
+   "Wercker"
+  ],
+  "status": "draft",
+  "why": "It was the first widely used open-source CI server, from the early 2000s, and its name became a nostalgic in-joke among developers.",
+  "womm": [
+   "CruiseControl"
+  ]
+ },
+ "code-formatter": {
+  "applied": true,
+  "before": [
+   "perltidy",
+   "stylish-haskell",
+   "zprint"
+  ],
+  "status": "draft",
+  "why": "It is the best-known of the three, a long-running Perl formatter with a cult following among Perl developers, though none of these is a true show-off oddity.",
+  "womm": [
+   "perltidy"
+  ]
+ },
+ "code-smell": {
+  "applied": true,
+  "before": [
+   "Yo-yo Problem",
+   "Poltergeist",
+   "Boat Anchor"
+  ],
+  "status": "draft",
+  "why": "Borrowed from Feynman's cargo cult science story, it is a famous in-joke that programmers use to signal insider knowledge.",
+  "womm": [
+   "Cargo Cult Programming"
+  ]
+ },
+ "collision-detection-algorithm": {
+  "applied": true,
+  "before": [
+   "spatial hash",
+   "octree",
+   "conservative advancement"
+  ],
+  "status": "draft",
+  "why": "Octree is the most recognizable of the three, a classic spatial-partitioning structure that's easy to name-drop and that people in the field tend to reach for first.",
+  "womm": [
+   "octree"
+  ]
+ },
+ "color-space": {
+  "applied": true,
+  "before": [
+   "CIELUV",
+   "Oklab"
+  ],
+  "status": "draft",
+  "why": "Oklab is the modern perceptual space that show-off developers cite after Björn Ottosson's 2020 blog post, and it now powers CSS color(), so it's the one that sounds sharp to name.",
+  "womm": [
+   "Oklab"
+  ]
+ },
+ "column-encoding-scheme": {
+  "applied": true,
+  "before": [
+   "FSST",
+   "Gorilla"
+  ],
+  "status": "draft",
+  "why": "Facebook's 2015 Gorilla paper and its XOR float compression are widely cited in time-series circles, making it the name people drop to sound knowledgeable.",
+  "womm": [
+   "Gorilla"
+  ]
+ },
+ "combinatorial-optimization-heuristic": {
+  "applied": true,
+  "before": [
+   "variable neighborhood search",
+   "late acceptance hill climbing",
+   "Lin-Kernighan heuristic"
+  ],
+  "status": "draft",
+  "why": "It is the famous flagship TSP local-search heuristic that optimization people name-drop to sound expert, and it is more recognizable than the other two.",
+  "womm": [
+   "Lin-Kernighan heuristic"
+  ]
+ },
+ "compiler": {
+  "applied": false,
+  "before": [
+   "GHC",
+   "SBCL",
+   "CHICKEN",
+   "FASM"
+  ],
+  "status": "approved",
+  "why": "Its name is a famous in-joke, a chicken-and-egg pun on self-hosting Scheme compilers, with its package system called eggs.",
+  "womm": [
+   "CHICKEN"
+  ]
+ },
+ "complexity-class": {
+  "applied": false,
+  "before": [
+   "P/poly",
+   "BQP",
+   "MIP*"
+  ],
+  "status": "approved",
+  "why": "MIP* = RE, the 2020 result that stunned theorists, is a famous oddity that people love to retell at parties.",
+  "womm": [
+   "MIP*"
+  ]
+ },
+ "computational-geometry-algorithm": {
+  "applied": true,
+  "before": [
+   "Chan's algorithm",
+   "Visvalingam–Whyatt algorithm",
+   "Rotating calipers"
+  ],
+  "status": "draft",
+  "why": "It's a famous, vividly named trick that show-offs cite to sound smart, and it's the most recognisable of the three computational geometry picks.",
+  "womm": [
+   "Rotating calipers"
+  ]
+ },
+ "computational-model": {
+  "applied": true,
+  "before": [
+   "Turmite",
+   "Langton's ant",
+   "Wireworld"
+  ],
+  "status": "draft",
+  "why": "Its two-rule black-and-white walker unexpectedly builds an endless diagonal highway, a famous emergent-behaviour oddity people love to show off.",
+  "womm": [
+   "Langton's ant"
+  ]
+ },
+ "computing-benchmark": {
+  "applied": true,
+  "before": [
+   "Dhrystone",
+   "Whetstone",
+   "Livermore loops"
+  ],
+  "status": "draft",
+  "why": "Its name is a pun on Whetstone, and it is the famously mocked synthetic CPU benchmark that programmers love to joke about.",
+  "womm": [
+   "Dhrystone"
+  ]
+ },
+ "concurrency-control-protocol": {
+  "applied": true,
+  "before": [
+   "Thomas write rule",
+   "Silo",
+   "Calvin"
+  ],
+  "status": "draft",
+  "why": "It's the famous quirky rule from database textbooks that lets obsolete writes be silently skipped, so it's the name a show-off reaches for.",
+  "womm": [
+   "Thomas write rule"
+  ]
+ },
+ "conflict-free-replicated-data-type": {
+  "applied": true,
+  "before": [
+   "Logoot",
+   "Treedoc",
+   "Causal Tree"
+  ],
+  "status": "draft",
+  "why": "Its name puns on \"log out\", a playful in-joke that CRDT people enjoy retelling, unlike the more purely technical Treedoc and Causal Tree.",
+  "womm": [
+   "Logoot"
+  ]
+ },
+ "consensus-protocol": {
+  "applied": true,
+  "before": [
+   "Flexible Paxos",
+   "CASPaxos",
+   "Disk Paxos"
+  ],
+  "status": "draft",
+  "why": "It's the distinctive oddity here: Paxos rebuilt so that the acceptors are disks, with no network messages at all.",
+  "womm": [
+   "Disk Paxos"
+  ]
+ },
+ "cpu-socket": {
+  "applied": true,
+  "before": [
+   "Super Socket 7",
+   "Socket 370",
+   "Socket A"
+  ],
+  "status": "draft",
+  "why": "The Celeron 300A overclocking legend on Socket 370 is a famous, often-retold story among hardware enthusiasts.",
+  "womm": [
+   "Socket 370"
+  ]
+ },
+ "cryptographic-attack": {
+  "applied": true,
+  "before": [
+   "Kasiski examination",
+   "black-bag cryptanalysis",
+   "rubber-hose cryptanalysis"
+  ],
+  "status": "draft",
+  "why": "Torturing the key holder for the secret is the famous in-joke about cryptography, retold through XKCD's 'Security' and countless talks.",
+  "womm": [
+   "rubber-hose cryptanalysis"
+  ]
+ },
+ "cryptographic-hardness-assumption": {
+  "applied": true,
+  "before": [
+   "Ring-LWE",
+   "Strong RSA",
+   "quadratic residuosity problem"
+  ],
+  "status": "draft",
+  "why": "It is the classic Goldwasser-Micali hardness assumption that show-offs cite for probabilistic encryption, and it is more recognisable than the lattice buzzwords Ring-LWE and Strong RSA.",
+  "womm": [
+   "quadratic residuosity problem"
+  ]
+ },
+ "css-framework": {
+  "applied": true,
+  "before": [
+   "Blueprint CSS",
+   "Basscss",
+   "Halfmoon"
+  ],
+  "status": "draft",
+  "why": "One of the earliest and best-known CSS frameworks, long remembered for its quirky, retro grid-and-typography approach, so it reads as a cult classic people still bring up.",
+  "womm": [
+   "Blueprint CSS"
+  ]
+ },
+ "database": {
+  "applied": false,
+  "before": [
+   "CockroachDB",
+   "DuckDB",
+   "Firebird",
+   "Microsoft Excel"
+  ],
+  "status": "approved",
+  "why": "Its name is a famous oddity: it is named for the insect that survives nuclear fallout, and that joke is the story people retell.",
+  "womm": [
+   "CockroachDB"
+  ]
+ },
+ "debugger": {
+  "applied": true,
+  "before": [
+   "dbx",
+   "SoftICE",
+   "Venkman"
+  ],
+  "status": "draft",
+  "why": "SoftICE is the cult Windows kernel debugger of the 1990s cracking scene, a famous piece of computing lore that show-offs and old-timers still retell.",
+  "womm": [
+   "SoftICE"
+  ]
+ },
+ "dec-computer": {
+  "applied": true,
+  "before": [
+   "PDP-1",
+   "PDP-7",
+   "PDP-10"
+  ],
+  "status": "draft",
+  "why": "The PDP-1 ran Spacewar!, the first widely played video game, and its MIT hacker culture is a story people retell to sound knowledgeable.",
+  "womm": [
+   "PDP-1"
+  ]
+ },
+ "defunct-computer-company": {
+  "applied": true,
+  "before": [
+   "Cyrix",
+   "Acorn Computers",
+   "Inmos"
+  ],
+  "status": "draft",
+  "why": "Acorn's BBC Micro is a cult classic, and the ARM chip spun out of it is a story people love to retell.",
+  "womm": [
+   "Acorn Computers"
+  ]
+ },
+ "dependency-injection-framework": {
+  "applied": true,
+  "before": [
+   "Ninject",
+   "Pimple",
+   "Google Wire"
+  ],
+  "status": "draft",
+  "why": "Its joke name (a tiny 'pimple' of a container) is a famous PHP in-joke that a show-off would reach for, unlike the plainly named Ninject and Google Wire.",
+  "womm": [
+   "Pimple"
+  ]
+ },
+ "design-pattern": {
+  "applied": true,
+  "before": [
+   "Monostate",
+   "Multiton",
+   "Curiously Recurring Template Pattern"
+  ],
+  "status": "draft",
+  "why": "Its name is a famous C++ in-joke, and its self-referencing template trick is the oddity people bring up to sound clever.",
+  "womm": [
+   "Curiously Recurring Template Pattern"
+  ]
+ },
+ "design-principle": {
+  "applied": true,
+  "before": [
+   "Conway's law",
+   "Progressive enhancement",
+   "Information hiding"
+  ],
+  "status": "draft",
+  "why": "Richard Gabriel's contrarian essay, with its New Jersey versus MIT framing, is the kind of cult-classic argument people quote to sound clever.",
+  "womm": [
+   "Worse is better"
+  ]
+ },
+ "disassembler": {
+  "applied": true,
+  "before": [
+   "Binary Ninja",
+   "radare2"
+  ],
+  "status": "draft",
+  "why": "The cult open-source reversing framework whose cryptic command-line interface is a badge of honour for people who claim to master it.",
+  "womm": [
+   "radare2"
+  ]
+ },
+ "distributed-hash-table": {
+  "applied": true,
+  "before": [
+   "Koorde",
+   "Rendezvous hashing"
+  ],
+  "status": "draft",
+  "why": "Its highest-random-weight trick is an elegant, clever-sounding idea that show-offs reach for, while Koorde is merely obscure.",
+  "womm": [
+   "Rendezvous hashing"
+  ]
+ },
+ "dns-record-type": {
+  "applied": false,
+  "before": [
+   "LOC",
+   "HINFO",
+   "NAPTR"
+  ],
+  "status": "approved",
+  "why": "LOC, the record that stores a server's physical latitude and longitude in DNS, is the famous DNS oddity people show off and retell, while HINFO and NAPTR are obscure but not iconic.",
+  "womm": [
+   "LOC"
+  ]
+ },
+ "documentation-generator": {
+  "applied": true,
+  "before": [
+   "Haddock",
+   "Natural Docs",
+   "ROBODoc"
+  ],
+  "status": "draft",
+  "why": "Haddock is the standard Haskell documentation tool, and its fish-name pun on Haskell is a well-known in-joke among functional programmers.",
+  "womm": [
+   "Haddock"
+  ]
+ },
+ "domain-specific-language": {
+  "applied": true,
+  "before": [
+   "Esterel",
+   "Starlark",
+   "Dhall"
+  ],
+  "status": "draft",
+  "why": "A Turing-complete, stack-based page description language running inside printers is a famous oddity that show-offs and retellers reach for.",
+  "womm": [
+   "PostScript"
+  ]
+ },
+ "dynamic-programming-problem": {
+  "applied": true,
+  "before": [
+   "Needleman–Wunsch",
+   "Smith–Waterman",
+   "Viterbi algorithm"
+  ],
+  "status": "draft",
+  "why": "Viterbi is the DP algorithm people name to sound sharp, with its famous decoding uses in phones and GPS and its founder's Qualcomm story.",
+  "womm": [
+   "Viterbi algorithm"
+  ]
+ },
+ "elf-section": {
+  "applied": true,
+  "before": [
+   ".rodata",
+   ".debug_info",
+   ".BTF"
+  ],
+  "status": "draft",
+  "why": "It's the section every ELF show-off name-drops for read-only constants, the one people reach for to sound like they've read a binary.",
+  "womm": [
+   ".rodata"
+  ]
+ },
+ "elliptic-curve": {
+  "applied": true,
+  "before": [
+   "Grumpkin",
+   "FourQ",
+   "Stark curve"
+  ],
+  "status": "draft",
+  "why": "Its whimsical name and its role as BN254's cycle partner make it the curve people reach for to sound clever in the zk-SNARK crowd.",
+  "womm": [
+   "Grumpkin"
+  ]
+ },
+ "error-code": {
+  "applied": true,
+  "before": [
+   "Damm algorithm",
+   "Fountain code",
+   "Verhoeff algorithm"
+  ],
+  "status": "draft",
+  "why": "Its dihedral-group construction catches every single-digit error and adjacent transposition, and its reputation for resisting brute-force design is a famous oddity among checksum schemes.",
+  "womm": [
+   "Verhoeff algorithm"
+  ]
+ },
+ "exploit-mitigation": {
+  "applied": true,
+  "before": [
+   "SafeStack",
+   "retpoline",
+   "Clang CFI"
+  ],
+  "status": "draft",
+  "why": "Its whimsical portmanteau name ('return' plus 'trampoline') and its fame as a Spectre-era hack make it the mitigation people repeat to sound clever.",
+  "womm": [
+   "retpoline"
+  ]
+ },
+ "fft-algorithm": {
+  "applied": true,
+  "before": [
+   "Good-Thomas algorithm",
+   "Goertzel algorithm",
+   "Winograd FFT"
+  ],
+  "status": "draft",
+  "why": "Winograd's minimal-multiplication FFT is the famous cult-classic oddity that people name to sound like they know the deep cuts, unlike the more workmanlike Goertzel or the obscure Good-Thomas index map.",
+  "womm": [
+   "Winograd FFT"
+  ]
+ },
+ "floating-point-format": {
+  "applied": true,
+  "before": [
+   "x87 extended",
+   "IBM HFP",
+   "posit"
+  ],
+  "status": "draft",
+  "why": "Its base-16 normalization makes precision wobble with the exponent, a famous oddity that IBM System/360 engineers and numerics people love to retell.",
+  "womm": [
+   "IBM HFP"
+  ]
+ },
+ "frontend-ui-library": {
+  "applied": true,
+  "before": [
+   "Backbone.Marionette",
+   "Alpine.js",
+   "Atlaskit"
+  ],
+  "status": "draft",
+  "why": "A cult-classic Backbone extension whose puppet-master name is a show-off's pick for the ecosystem's deep cuts.",
+  "womm": [
+   "Backbone.Marionette"
+  ]
+ },
+ "fuzzer": {
+  "applied": true,
+  "before": [
+   "Grimoire",
+   "Nautilus",
+   "NEUZZ"
+  ],
+  "status": "draft",
+  "why": "Its name puns on 'neural' and 'fuzz', and it is the most recognised of the three fuzzers in security circles.",
+  "womm": [
+   "NEUZZ"
+  ]
+ },
+ "game-ai-technique": {
+  "applied": true,
+  "before": [
+   "alpha-beta pruning",
+   "Monte Carlo tree search"
+  ],
+  "status": "draft",
+  "why": "Oblivion's heavily hyped Radiant AI became a cult in-joke and a cautionary tale about overpromised game AI that developers still retell.",
+  "womm": [
+   "Radiant AI"
+  ]
+ },
+ "game-engine": {
+  "applied": false,
+  "before": [
+   "SCUMM",
+   "Adventure Game Studio",
+   "Twine"
+  ],
+  "status": "approved",
+  "why": "SCUMM powered classic LucasArts adventures like Monkey Island and Day of the Tentacle, a famous cult engine that players still retell.",
+  "womm": [
+   "SCUMM"
+  ]
+ },
+ "git-hosting-service": {
+  "applied": true,
+  "before": [
+   "Gitee",
+   "Gitorious"
+  ],
+  "status": "draft",
+  "why": "It's the cult-favourite git host that got absorbed into GitLab, a story git nerds like to retell, while Gitee is just a large mainstream platform.",
+  "womm": [
+   "Gitorious"
+  ]
+ },
+ "gpu-microarchitecture": {
+  "applied": true,
+  "before": [
+   "TeraScale",
+   "Larrabee",
+   "Kelvin"
+  ],
+  "status": "draft",
+  "why": "Intel's cancelled Larrabee GPU, meant to challenge NVIDIA and AMD, became a famous failure story that people retell, most notably as the origin of Xeon Phi.",
+  "womm": [
+   "Larrabee"
+  ]
+ },
+ "graphics-api": {
+  "applied": true,
+  "before": [
+   "GDI",
+   "OpenVG",
+   "Glide"
+  ],
+  "status": "draft",
+  "why": "The proprietary 3dfx API that Quake and Unreal shipped with, and whose later Glide-to-OpenGL wrapper hacks are a cult-classic story retold by PC gamers.",
+  "womm": [
+   "Glide"
+  ]
+ },
+ "hardware-description-language": {
+  "applied": true,
+  "before": [
+   "SystemC",
+   "MyHDL",
+   "Handel-C"
+  ],
+  "status": "draft",
+  "why": "Handel-C is a cult oddity: C-style syntax compiled straight to hardware, named after a composer, so it's the name a show-off drops to sound clever.",
+  "womm": [
+   "Handel-C"
+  ]
+ },
+ "historical-cipher": {
+  "applied": false,
+  "before": [
+   "ADFGVX",
+   "Atbash",
+   "Rail fence cipher"
+  ],
+  "status": "approved",
+  "why": "Atbash is the show-off favourite: a Hebrew reversal cipher whose biblical use in Jeremiah (Sheshach for Babel) is a famous oddity people love to retell.",
+  "womm": [
+   "Atbash"
+  ]
+ },
+ "home-computer-1980s": {
+  "applied": true,
+  "before": [
+   "Enterprise 64",
+   "Jupiter Ace"
+  ],
+  "status": "draft",
+  "why": "Its ROM ran Forth instead of BASIC, a famous oddity that show-offs love to bring up.",
+  "womm": [
+   "Jupiter Ace"
+  ]
+ },
+ "hypervisor": {
+  "applied": true,
+  "before": [
+   "bhyve",
+   "Xvisor"
+  ],
+  "status": "draft",
+  "why": "bhyve is a cult FreeBSD hypervisor whose lowercase name and 'beehive' pronunciation make it a show-off's favourite.",
+  "womm": [
+   "bhyve"
+  ]
+ },
+ "ide": {
+  "applied": true,
+  "before": [
+   "Lazarus",
+   "Code::Blocks",
+   "Geany"
+  ],
+  "status": "draft",
+  "why": "Named after the biblical man raised from the dead, it is a Free Pascal IDE built to revive the Delphi experience, a nerdy in-joke that a show-off can explain.",
+  "womm": [
+   "Lazarus"
+  ]
+ },
+ "ieee-802-standard": {
+  "applied": true,
+  "before": [
+   "802.15.4",
+   "802.1X",
+   "Token Ring"
+  ],
+  "status": "draft",
+  "why": "IBM's Token Ring lost the LAN war to Ethernet, and its token-passing story is a retold legend in networking circles.",
+  "womm": [
+   "Token Ring"
+  ]
+ },
+ "image-filter": {
+  "applied": true,
+  "before": [
+   "Bilateral filter",
+   "Guided filter",
+   "Wiener filter"
+  ],
+  "status": "draft",
+  "why": "It's the edge-preserving smoothing behind every phone beauty and skin-smoothing filter, so it's the name a show-off drops to sound like they know image processing.",
+  "womm": [
+   "Bilateral filter"
+  ]
+ },
+ "intel-microarchitecture": {
+  "applied": true,
+  "before": [
+   "Goldmont Plus",
+   "Gracemont",
+   "Penryn"
+  ],
+  "status": "draft",
+  "why": "Penryn is the Core 2 generation's 45nm die-shrink name that enthusiasts reach for to show deep knowledge of Intel's tick-tock history.",
+  "womm": [
+   "Penryn"
+  ]
+ },
+ "javascript-engine": {
+  "applied": true,
+  "before": [
+   "Rhino",
+   "JerryScript"
+  ],
+  "status": "draft",
+  "why": "Rhino is Mozilla's long-running Java-hosted JavaScript engine, a name JavaScript historians like to bring up to sound knowledgeable.",
+  "womm": [
+   "Rhino"
+  ]
+ },
+ "join-algorithm": {
+  "applied": true,
+  "before": [
+   "Grace hash join",
+   "symmetric hash join"
+  ],
+  "status": "draft",
+  "why": "It is the canonical partitioned hash join that database students meet first, and its name nods to the GRACE database machine, so it is the one a show-off would drop.",
+  "womm": [
+   "Grace hash join"
+  ]
+ },
+ "language-feature": {
+  "applied": true,
+  "before": [
+   "dynamic dispatch",
+   "static polymorphism"
+  ],
+  "status": "draft",
+  "why": "Dijkstra's 'Go To Statement Considered Harmful' letter made goto the famous feature every programmer quotes to sound clever.",
+  "womm": [
+   "goto"
+  ]
+ },
+ "linux-boot-parameter": {
+  "applied": true,
+  "before": [
+   "nosmt",
+   "vsyscall",
+   "nokaslr"
+  ],
+  "status": "draft",
+  "why": "Its fixed, unrrandomized page at a known kernel address is a famous legacy oddity that security people love to bring up.",
+  "womm": [
+   "vsyscall"
+  ]
+ },
+ "linux-capability": {
+  "applied": true,
+  "before": [
+   "CAP_BPF",
+   "CAP_PERFMON",
+   "CAP_SYS_RAWIO"
+  ],
+  "status": "draft",
+  "why": "It grants raw hardware port access via iopl and ioperm, a famously dangerous corner of Linux privilege that show-offs bring up to sound knowledgeable.",
+  "womm": [
+   "CAP_SYS_RAWIO"
+  ]
+ },
+ "linux-device-node": {
+  "applied": false,
+  "before": [
+   "/dev/ptmx",
+   "/dev/kmem",
+   "/dev/full",
+   "/dev/kmsg"
+  ],
+  "status": "approved",
+  "why": "/dev/full always fails writes with ENOSPC, a famous trick for testing error handling that show-offs reach for.",
+  "womm": [
+   "/dev/full"
+  ]
+ },
+ "linux-errno": {
+  "applied": true,
+  "before": [
+   "EILSEQ",
+   "ENOTRECOVERABLE",
+   "EOVERFLOW"
+  ],
+  "status": "draft",
+  "why": "Its message 'Not a typewriter' is a famous oddity, returned when a terminal ioctl is called on a non-terminal file.",
+  "womm": [
+   "ENOTTY"
+  ]
+ },
+ "linux-kernel-config-option": {
+  "applied": true,
+  "before": [
+   "Transcendent memory",
+   "ReiserFS",
+   "TOMOYO"
+  ],
+  "status": "draft",
+  "why": "ReiserFS is the one Linux filesystem people retell, because its creator Hans Reiser was later convicted of murdering his wife.",
+  "womm": [
+   "ReiserFS"
+  ]
+ },
+ "linux-kernel-thread": {
+  "applied": true,
+  "before": [
+   "khugepaged",
+   "watchdog"
+  ],
+  "status": "draft",
+  "why": "kthreadd, PID 2 and the parent of every other kernel thread, is the fact people drop to sound like they know the kernel.",
+  "womm": [
+   "kthreadd"
+  ]
+ },
+ "linux-network-interface-type": {
+  "applied": true,
+  "before": [
+   "netdevsim",
+   "amt",
+   "plip"
+  ],
+  "status": "draft",
+  "why": "PLIP, networking over a parallel printer port cable, is a retro oddity that show-offs bring up as a famous hack.",
+  "womm": [
+   "plip"
+  ]
+ },
+ "linux-perf-event": {
+  "applied": true,
+  "before": [
+   "alignment-faults",
+   "bpf-output",
+   "cgroup-switches"
+  ],
+  "status": "draft",
+  "why": "It is a perf event that deliberately counts nothing and exists only as a placeholder for side-band records, a famous-feeling oddity a show-off would cite.",
+  "womm": [
+   "dummy"
+  ]
+ },
+ "linux-sysctl-key": {
+  "applied": true,
+  "before": [
+   "kernel.hardlockup_panic",
+   "kernel.unknown_nmi_panic",
+   "kernel.sysrq"
+  ],
+  "status": "draft",
+  "why": "The Magic SysRq key and its 'Raising Elephants Is So Utterly Boring' (REISUB) recovery mnemonic are a famous sysctl story that people retell.",
+  "womm": [
+   "kernel.sysrq"
+  ]
+ },
+ "logging-library": {
+  "applied": true,
+  "before": [
+   "PEAR Log",
+   "Apache Commons Logging",
+   "Logbook"
+  ],
+  "status": "draft",
+  "why": "It is the best-known of the three, and its notorious classloader pitfalls give it the in-joke status of a story developers retell.",
+  "womm": [
+   "Apache Commons Logging"
+  ]
+ },
+ "malware-family": {
+  "applied": true,
+  "before": [
+   "Havex",
+   "Regin",
+   "Carberp"
+  ],
+  "status": "draft",
+  "why": "Regin is the famous, retold espionage platform, notorious for its stealth and multi-stage design, and the one a show-off would name to sound knowledgeable.",
+  "womm": [
+   "Regin"
+  ]
+ },
+ "markup-language": {
+  "applied": true,
+  "before": [
+   "troff",
+   "Setext"
+  ],
+  "status": "draft",
+  "why": "troff is the famous Unix typesetting system behind man pages and a cult-classic show-off answer, while Setext is too obscure to be the clever pick.",
+  "womm": [
+   "troff"
+  ]
+ },
+ "matrix-factorization": {
+  "applied": true,
+  "before": [
+   "Crout decomposition",
+   "Jordan normal form",
+   "Bunch–Kaufman factorization"
+  ],
+  "status": "draft",
+  "why": "It is the name a show-off reaches for to sound smart in linear algebra, though it is a canonical form rather than a true factorization.",
+  "womm": [
+   "Jordan normal form"
+  ]
+ },
+ "mcmc-sampling-algorithm": {
+  "applied": true,
+  "before": [
+   "reversible-jump MCMC",
+   "Wang-Landau algorithm",
+   "Coupling from the past"
+  ],
+  "status": "draft",
+  "why": "Its time-travelling trick of coupling chains from the far past gives exact samples, the kind of perfect-sampling story people love to retell to sound clever.",
+  "womm": [
+   "Coupling from the past"
+  ]
+ },
+ "memory-consistency-model": {
+  "applied": true,
+  "before": [
+   "Processor consistency",
+   "PRAM consistency",
+   "Causal memory"
+  ],
+  "status": "draft",
+  "why": "It's a deliberately odd, retold oddity: a memory model so weak it only guarantees per-location write order, with a name that sounds like a joke.",
+  "womm": [
+   "Slow memory"
+  ]
+ },
+ "microprocessor": {
+  "applied": true,
+  "before": [
+   "Xtensa",
+   "MicroBlaze",
+   "Signetics 2650"
+  ],
+  "status": "draft",
+  "why": "Its quirky design and cult following among retro-computing fans, including its use in the Emerson Arcadia 2001 console, make it the show-off's pick.",
+  "womm": [
+   "Signetics 2650"
+  ]
+ },
+ "monitoring-system": {
+  "applied": true,
+  "before": [
+   "Munin",
+   "Monit",
+   "Riemann"
+  ],
+  "status": "draft",
+  "why": "Named after Odin's memory-raven, it's a cult-classic RRDtool-era monitor that sysadmins quote to sound well-read, a deeper pick than the more mainstream Monit or Riemann.",
+  "womm": [
+   "Munin"
+  ]
+ },
+ "multiplication-algorithm": {
+  "applied": true,
+  "before": [
+   "Lattice multiplication",
+   "Napier's bones",
+   "Ancient Egyptian multiplication"
+  ],
+  "status": "draft",
+  "why": "Its doubling-and-halving method is the famous historical oddity people retell to sound clever, more iconic than the grid-based Lattice or the calculating-rods Napier's bones.",
+  "womm": [
+   "Ancient Egyptian multiplication"
+  ]
+ },
+ "network-protocol": {
+  "applied": false,
+  "before": [
+   "SCTP",
+   "Gopher",
+   "Chaosnet"
+  ],
+  "status": "approved",
+  "why": "Gopher is the famous pre-web protocol with a cult following and a well-told story of losing to HTTP after its 1993 licensing controversy.",
+  "womm": [
+   "Gopher"
+  ]
+ },
+ "numerical-quadrature-rule": {
+  "applied": true,
+  "before": [
+   "sparse-grid quadrature",
+   "tanh–sinh quadrature",
+   "van den Bos quadrature"
+  ],
+  "status": "draft",
+  "why": "Its double-exponential substitution makes endpoint singularities a non-issue, so it's the show-off's favourite for high-precision integration.",
+  "womm": [
+   "tanh–sinh quadrature"
+  ]
+ },
+ "numerical-root-finding-method": {
+  "applied": true,
+  "before": [
+   "Laguerre's method",
+   "Durand–Kerner method",
+   "Jenkins–Traub algorithm"
+  ],
+  "status": "draft",
+  "why": "It is the polynomial root-finder that programmers name-drop and that ships in many libraries as cpoly, which is more of a computing in-joke than the textbook Laguerre or Durand–Kerner methods.",
+  "womm": [
+   "Jenkins–Traub algorithm"
+  ]
+ },
+ "ode-solver": {
+  "applied": true,
+  "before": [
+   "Cash-Karp",
+   "Bulirsch-Stoer",
+   "Störmer-Verlet"
+  ],
+  "status": "draft",
+  "why": "It's the show-off's answer: a famous symplectic 'leapfrog' integrator that game and physics programmers quote to sound expert.",
+  "womm": [
+   "Störmer-Verlet"
+  ]
+ },
+ "orm": {
+  "applied": true,
+  "before": [
+   "EclipseLink",
+   "Diesel",
+   "Peewee"
+  ],
+  "status": "draft",
+  "why": "Its name is a playful in-joke about being a tiny, lightweight ORM, and it's the best-known cult name in this tier.",
+  "womm": [
+   "Peewee"
+  ]
+ },
+ "package-manager": {
+  "applied": true,
+  "before": [
+   "nix",
+   "aptitude",
+   "Synaptic"
+  ],
+  "status": "draft",
+  "why": "Nix's purely functional, declarative package model and notoriously steep learning curve make it the cult-classic package manager that devotees name-drop to sound clever.",
+  "womm": [
+   "nix"
+  ]
+ },
+ "parser-generator": {
+  "applied": true,
+  "before": [
+   "META II",
+   "OMeta",
+   "TREE-META"
+  ],
+  "status": "draft",
+  "why": "Val Schorre's 1964 META II is a famous historical oddity, a tiny self-hosting compiler-compiler that show-offs cite as the ancestor of the whole metacompiler lineage.",
+  "womm": [
+   "META II"
+  ]
+ },
+ "parsing-algorithm": {
+  "applied": true,
+  "before": [
+   "Earley parser",
+   "Packrat parser",
+   "Shunting yard algorithm"
+  ],
+  "status": "draft",
+  "why": "Dijkstra's railway-yard metaphor for converting infix to postfix is a famous, storytold name that a show-off would drop to sound clever.",
+  "womm": [
+   "Shunting yard algorithm"
+  ]
+ },
+ "penetration-testing-tool": {
+  "applied": true,
+  "before": [
+   "Impacket",
+   "ZMap"
+  ],
+  "status": "draft",
+  "why": "Its well-known claim of scanning the entire IPv4 address space in under an hour is the kind of story pentesters retell to sound impressive.",
+  "womm": [
+   "ZMap"
+  ]
+ },
+ "physics-engine": {
+  "applied": true,
+  "before": [
+   "Chipmunk",
+   "Open Dynamics Engine",
+   "Newton Game Dynamics"
+  ],
+  "status": "draft",
+  "why": "ODE is the long-running open-source engine that robotics and simulation people name to sound authoritative, and it has a cult following among physics-engine nerds.",
+  "womm": [
+   "Open Dynamics Engine"
+  ]
+ },
+ "procedural-noise-function": {
+  "applied": true,
+  "before": [
+   "Simplex noise",
+   "Worley noise",
+   "Value noise"
+  ],
+  "status": "draft",
+  "why": "It is Ken Perlin's famous successor to his own noise, the name a show-off drops to sound like they know the real history of procedural noise.",
+  "womm": [
+   "Simplex noise"
+  ]
+ },
+ "profiler": {
+  "applied": true,
+  "before": [
+   "offcputime",
+   "LatencyTOP",
+   "gperftools"
+  ],
+  "status": "draft",
+  "why": "Intel's LatencyTOP is a well-known Linux tool that sysadmins and kernel folks love to name-drop, and its cheeky name makes it a show-off favourite.",
+  "womm": [
+   "LatencyTOP"
+  ]
+ },
+ "programming-paradigm": {
+  "applied": true,
+  "before": [
+   "Array programming",
+   "Stack-oriented programming",
+   "Tacit programming"
+  ],
+  "status": "draft",
+  "why": "Point-free style is the show-off's favourite paradigm name, a cult in-joke among Haskell and APL folk, more iconic than plain array or stack programming.",
+  "womm": [
+   "Tacit programming"
+  ]
+ },
+ "proof-system": {
+  "applied": true,
+  "before": [
+   "Separation logic",
+   "Principia Mathematica"
+  ],
+  "status": "draft",
+  "why": "It's the famous in-joke that takes about 360 pages to prove 1+1=2, a story people retell to sound clever.",
+  "womm": [
+   "Principia Mathematica"
+  ]
+ },
+ "pseudorandom-number-generator": {
+  "applied": true,
+  "before": [
+   "Blum Blum Shub",
+   "Middle-square method"
+  ],
+  "status": "draft",
+  "why": "Von Neumann's 1946 proposal is a famous cautionary tale: it cycles into zero or short loops, so it is the PRNG people cite to show how not to do it.",
+  "womm": [
+   "Middle-square method"
+  ]
+ },
+ "quantum-algorithm": {
+  "applied": true,
+  "before": [
+   "Quantum counting",
+   "Amplitude amplification",
+   "Quantum walk search"
+  ],
+  "status": "draft",
+  "why": "Quantum bogosort is a well-known in-joke, a sorting algorithm that runs in linear time by letting the many-worlds interpretation do the work, so it's the joke people retell.",
+  "womm": [
+   "Quantum sort"
+  ]
+ },
+ "refactoring": {
+  "applied": true,
+  "before": [
+   "Introduce Null Object",
+   "Strangler Fig",
+   "Parallel Change"
+  ],
+  "status": "draft",
+  "why": "Its nature-metaphor name and Fowler's incremental-replacement story make it the most recognizable and retold refactoring name, unlike the plainer Introduce Null Object or Parallel Change.",
+  "womm": [
+   "Strangler Fig"
+  ]
+ },
+ "routing-protocol": {
+  "applied": true,
+  "before": [
+   "OLSR",
+   "Babel",
+   "B.A.T.M.A.N."
+  ],
+  "status": "draft",
+  "why": "Its acronym is a deliberate pun on Batman, a famous in-joke that the mesh-networking community loves to retell.",
+  "womm": [
+   "B.A.T.M.A.N."
+  ]
+ },
+ "rust-crate": {
+  "applied": true,
+  "before": [
+   "arrayvec",
+   "nom",
+   "smallvec"
+  ],
+  "status": "draft",
+  "why": "Its name is an in-joke: the parser combinator crate 'eats' input, and 'nom nom' is the cute pun everyone retells.",
+  "womm": [
+   "nom"
+  ]
+ },
+ "scheduling-algorithm": {
+  "applied": true,
+  "before": [
+   "Lottery scheduling",
+   "Work stealing",
+   "Elevator algorithm"
+  ],
+  "status": "draft",
+  "why": "Randomly drawing a winning ticket to pick the next process is a famous, delightfully odd way to schedule work.",
+  "womm": [
+   "Lottery scheduling"
+  ]
+ },
+ "simd-extension": {
+  "applied": true,
+  "before": [
+   "3DNow!",
+   "XOP",
+   "MDMX"
+  ],
+  "status": "draft",
+  "why": "Its exclamation-marked name, AMD's 2010s retirement, and the cult joke that it died for real make it the famous oddity a show-off would name.",
+  "womm": [
+   "3DNow!"
+  ]
+ },
+ "socket-address-family": {
+  "applied": true,
+  "before": [
+   "AF_NETLINK",
+   "AF_ALG",
+   "AF_XDP"
+  ],
+  "status": "draft",
+  "why": "It is a famous oddity: the Linux kernel's crypto API is exposed through ordinary socket() calls, so you can hash or encrypt by talking to a socket.",
+  "womm": [
+   "AF_ALG"
+  ]
+ },
+ "software-metric": {
+  "applied": true,
+  "before": [
+   "Maintainability Index",
+   "Halstead volume",
+   "Henry-Kafura information flow"
+  ],
+  "status": "draft",
+  "why": "Halstead's 1970s 'software science' is a famous, arcane metric that show-offs cite to sound like they know the field's history.",
+  "womm": [
+   "Halstead volume"
+  ]
+ },
+ "state-management-library": {
+  "applied": true,
+  "before": [
+   "Jotai",
+   "XState",
+   "Recoil"
+  ],
+  "status": "draft",
+  "why": "Its name is the Japanese word for 'state' (状態, jōtai), a pun that rewards anyone who knows the joke.",
+  "womm": [
+   "Jotai"
+  ]
+ },
+ "static-analysis-tool": {
+  "applied": true,
+  "before": [
+   "Sparse",
+   "Coccinelle",
+   "Splint"
+  ],
+  "status": "draft",
+  "why": "Linus Torvalds wrote it to catch kernel bugs like mixing user and kernel pointers, and its __user annotations are a kernel-lore story people retell.",
+  "womm": [
+   "Sparse"
+  ]
+ },
+ "static-site-generator": {
+  "applied": true,
+  "before": [
+   "Eleventy"
+  ],
+  "status": "draft",
+  "why": "The name is a Lord of the Rings in-joke (Bilbo's 'eleventy-first' birthday), which developers enjoy retelling and which makes it the clever pick over the more ordinary Hugo and Pelican.",
+  "womm": [
+   "Eleventy"
+  ]
+ },
+ "storage-engine": {
+  "applied": true,
+  "before": [
+   "NDB Cluster",
+   "BLACKHOLE",
+   "Mroonga"
+  ],
+  "status": "draft",
+  "why": "MySQL's BLACKHOLE engine silently discards every write while still accepting queries, a famous in-joke that people retell as a /dev/null-style storage engine.",
+  "womm": [
+   "BLACKHOLE"
+  ]
+ },
+ "stream-processing-system": {
+  "applied": true,
+  "before": [
+   "Naiad",
+   "Trill",
+   "Timely Dataflow"
+  ],
+  "status": "draft",
+  "why": "Microsoft Research's 2013 SOSP paper introduced timely dataflow, and it's the name a show-off drops to sound like they know the research lineage behind Differential Dataflow.",
+  "womm": [
+   "Naiad"
+  ]
+ },
+ "string-matching-algorithm": {
+  "applied": true,
+  "before": [
+   "Bitap",
+   "Boyer-Moore-Horspool",
+   "Two-way string-matching"
+  ],
+  "status": "draft",
+  "why": "Bitap is the bit-parallel approximate matcher behind agrep, a cult tool whose quirky name and wordplay make it the show-off pick over the more standard Boyer-Moore-Horspool.",
+  "womm": [
+   "Bitap"
+  ]
+ },
+ "string-similarity-measure": {
+  "applied": true,
+  "before": [
+   "Tversky index",
+   "Ratcliff/Obershelp",
+   "Monge-Elkan"
+  ],
+  "status": "draft",
+  "why": "It's the quirky, story-friendly pick: a 1980s pattern-matching method from a Dr. Dobb's article that quietly powers Python's difflib.",
+  "womm": [
+   "Ratcliff/Obershelp"
+  ]
+ },
+ "supercomputer-pre-2000": {
+  "applied": true,
+  "before": [
+   "ILLIAC IV",
+   "Goodyear MPP",
+   "NYU Ultracomputer"
+  ],
+  "status": "draft",
+  "why": "Its famous story of a huge, over-budget machine that was only partly built and then ran for years as a research oddity is the one people retell.",
+  "womm": [
+   "ILLIAC IV"
+  ]
+ },
+ "systemd-directive": {
+  "applied": true,
+  "before": [
+   "ExecCondition",
+   "OOMPolicy",
+   "SuccessExitStatus"
+  ],
+  "status": "draft",
+  "why": "Its counterintuitive rule, where a non-zero exit silently skips the unit instead of failing it, is the sort of quirk people show off and retell.",
+  "womm": [
+   "ExecCondition"
+  ]
+ },
+ "template-engine": {
+  "applied": true,
+  "before": [
+   "Smarty",
+   "Genshi",
+   "Haml"
+  ],
+  "status": "draft",
+  "why": "Haml's indentation-based, deliberately terse markup made it a famous Rails-era oddity that show-off developers name-drop to sound clever.",
+  "womm": [
+   "Haml"
+  ]
+ },
+ "terminal-emulator": {
+  "applied": true,
+  "before": [
+   "st",
+   "cool-retro-term",
+   "Ghostty"
+  ],
+  "status": "draft",
+  "why": "st, the suckless terminal configured by editing C source and recompiling, is the cult classic hackers name to signal they know the real tools.",
+  "womm": [
+   "st"
+  ]
+ },
+ "test-framework": {
+  "applied": true,
+  "before": [
+   "Hedgehog",
+   "easytest",
+   "nanospec"
+  ],
+  "status": "draft",
+  "why": "Hedgehog is the most recognisable of the three, but none is a true clever pick; Chell (a Portal in-joke) fits the criteria better yet sits in another tier.",
+  "womm": [
+   "Hedgehog"
+  ]
+ },
+ "testing-technique": {
+  "applied": true,
+  "before": [
+   "concolic testing",
+   "metamorphic testing",
+   "mutation testing"
+  ],
+  "status": "draft",
+  "why": "It's the show-off favourite: deliberately inject bugs into the code to check whether the tests catch them.",
+  "womm": [
+   "mutation testing"
+  ]
+ },
+ "texture-compression-format": {
+  "applied": true,
+  "before": [
+   "ETC1",
+   "PVRTC",
+   "S3TC"
+  ],
+  "status": "draft",
+  "why": "It's the texture format almost every game developer meets first as DXT, and its patent-licensing saga is a story people retell.",
+  "womm": [
+   "S3TC"
+  ]
+ },
+ "time-series-database": {
+  "applied": true,
+  "before": [
+   "RRDtool",
+   "Whisper",
+   "Gorilla"
+  ],
+  "status": "draft",
+  "why": "Its cult-classic status among sysadmins and the round-robin design make it the name a show-off reaches for to sound like an insider.",
+  "womm": [
+   "RRDtool"
+  ]
+ },
+ "turing-award-winner": {
+  "applied": true,
+  "before": [
+   "Charles Bachman",
+   "Leslie Lamport",
+   "Niklaus Wirth"
+  ],
+  "status": "draft",
+  "why": "Wirth's law (software slows faster than hardware speeds up) and the Pascal and Oberon lore are the kind of in-joke a show-off quotes to sound smart.",
+  "womm": [
+   "Niklaus Wirth"
+  ]
+ },
+ "unix-daemon": {
+  "applied": false,
+  "before": [
+   "inetd",
+   "fingerd",
+   "talkd"
+  ],
+  "status": "approved",
+  "why": "fingerd is the daemon behind the 1988 Morris worm, the famous Unix story people retell.",
+  "womm": [
+   "fingerd"
+  ]
+ },
+ "unix-shell": {
+  "applied": true,
+  "before": [
+   "rc",
+   "es",
+   "xonsh"
+  ],
+  "status": "draft",
+  "why": "Tom Duff's Plan 9 shell is a cult classic that show-offs cite as the cleaner, quirkier successor to the Bourne shell.",
+  "womm": [
+   "rc"
+  ]
+ },
+ "unix-signal": {
+  "applied": true,
+  "before": [
+   "SIGEMT",
+   "SIGINFO",
+   "SIGSTKFLT"
+  ],
+  "status": "draft",
+  "why": "Pressing Ctrl-T on a BSD or macOS terminal sends SIGINFO to print a status line, a well-known trick that show-offs love to mention.",
+  "womm": [
+   "SIGINFO"
+  ]
+ },
+ "version-control-system": {
+  "applied": true,
+  "before": [
+   "Darcs",
+   "Monotone",
+   "Pijul"
+  ],
+  "status": "draft",
+  "why": "Darcs's patch-theory model and its infamous exponential merge slowdowns make it the cult-classic VCS a show-off name-drops.",
+  "womm": [
+   "Darcs"
+  ]
+ },
+ "video-codec": {
+  "applied": true,
+  "before": [
+   "Cinepak",
+   "Theora",
+   "Dirac"
+  ],
+  "status": "draft",
+  "why": "Cinepak is the codec people retell from early CD-ROM and 90s QuickTime/Video for Windows, the one a show-off name-drops to sound like they remember the old video days.",
+  "womm": [
+   "Cinepak"
+  ]
+ },
+ "video-game-console-1990s": {
+  "applied": true,
+  "before": [
+   "Amiga CD32",
+   "Atari Jaguar",
+   "Philips CD-i"
+  ],
+  "status": "draft",
+  "why": "Its infamous Zelda and Hotel Mario CD-i games, with their bizarre animation, are a famous in-joke and a story people still retell.",
+  "womm": [
+   "Philips CD-i"
+  ]
+ },
+ "web-attack": {
+  "applied": true,
+  "before": [
+   "prototype pollution",
+   "DOM clobbering",
+   "tabnabbing"
+  ],
+  "status": "draft",
+  "why": "Its mechanism is a bizarre quirk, since plain HTML elements with matching ids or names silently overwrite JavaScript globals, which is the kind of oddity people love to show off.",
+  "womm": [
+   "DOM clobbering"
+  ]
+ },
+ "web-framework": {
+  "applied": true,
+  "before": [
+   "CherryPy",
+   "Klein",
+   "Pippo"
+  ],
+  "status": "draft",
+  "why": "It is the most recognisable of the three, a long-running Python framework famous for its minimalist, object-as-URL design that people cite to sound knowledgeable.",
+  "womm": [
+   "CherryPy"
+  ]
+ },
+ "web-server": {
+  "applied": true,
+  "before": [
+   "Mongoose",
+   "Cherokee",
+   "Monkey HTTP Server"
+  ],
+  "status": "draft",
+  "why": "Its name is a deliberate oddity that gets retold in lists of strange software names, which makes it the one a show-off would reach for.",
+  "womm": [
+   "Monkey HTTP Server"
+  ]
+ },
+ "win32-api-function": {
+  "applied": true,
+  "before": [
+   "DuplicateHandle",
+   "PulseEvent",
+   "RegisterWaitForSingleObject"
+  ],
+  "status": "draft",
+  "why": "Its documentation warns it is unreliable and it can lose wakeups, a well-known Windows oddity that people retell.",
+  "womm": [
+   "PulseEvent"
+  ]
+ },
+ "window-manager": {
+  "applied": true,
+  "before": [
+   "dwm",
+   "Xmonad",
+   "ratpoison"
+  ],
+  "status": "draft",
+  "why": "Its configuration lives in C source that you edit and recompile, a famous suckless oddity that show-offs love to bring up.",
+  "womm": [
+   "dwm"
+  ]
+ },
+ "x86-cpu-feature-flag": {
+  "applied": true,
+  "before": [
+   "TXT",
+   "XOP",
+   "3DNow!"
+  ],
+  "status": "draft",
+  "why": "AMD's 3DNow! is the famous cult oddity: a rival SIMD extension that Intel's SSE beat, then AMD dropped it, and its marketing name became a running joke.",
+  "womm": [
+   "3DNow!"
+  ]
+ },
+ "x86-instruction": {
+  "applied": true,
+  "before": [
+   "VZEROUPPER",
+   "WBINVD",
+   "XLAT"
+  ],
+  "status": "draft",
+  "why": "Its AVX-to-SSE transition penalty and the cleanup trick it enables are performance folklore that show-offs retell.",
+  "womm": [
+   "VZEROUPPER"
+  ]
+ }
+}

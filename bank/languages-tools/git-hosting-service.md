@@ -3,73 +3,73 @@ id: git-hosting-service · domain: languages-tools · status: draft
 > Any named service or self-hosted platform that hosts git repositories, current or historical, such as SourceForge.
 
 ## Off-by-one
-- Bitbucket | bitbucket.org (auto)
-- Codeberg (auto)
+- GitHub | github.com (auto)
+- GitLab | GitLab Inc. | gitlab.com (auto)
 
 ## Works on my machine
-- Gitee | gitee.com
 - Gitorious
 
 ## Null pointer exception
-- GitHub | github.com (auto)
-- GitLab | GitLab Inc. | gitlab.com (auto)
-- Forgejo (auto)
 - Gitea | gitea.io (auto)
 - Gogs (auto)
 - GitLab CE (auto)
-
-## Memory leak
+- Bitbucket | bitbucket.org (auto)
 - SourceForge | sourceforge.net (auto)
 - GitHub Enterprise | GHE | GHES (auto)
+- Azure Repos (auto)
+
+## Memory leak
 - AWS CodeCommit | CodeCommit (auto)
 - Bitbucket Server (auto)
 - Gerrit | Gerrit Code Review (auto)
 - GitLab EE (auto)
 - Phabricator | Phab (auto)
 - Gitolite (auto)
-
-## Race condition
-- Azure Repos (auto)
+- Forgejo (auto)
 - Google Code | Google Project Hosting | code.google.com (auto)
-- Pagure (auto)
 - Assembla (auto)
-- Google Cloud Source Repositories | Cloud Source Repositories (auto)
-- Beanstalk | beanstalkapp.com (auto)
 - Azure DevOps Server | TFS | Team Foundation Server (auto)
 - git-daemon (auto)
-- OneDev (auto)
-- Phorge (auto)
 - Review Board (auto)
-- JetBrains Space (auto)
 - CodePlex (auto)
-- Alioth | alioth.debian.org (auto)
-- Coding.net (auto)
-
-## Heisenbug
 - Launchpad | launchpad.net (auto)
 - Tuleap (auto)
+- Gitblit (auto)
+- Unfuddle (auto)
+- Gitosis (auto)
+- RhodeCode (auto)
+- SCM-Manager (auto)
+- Codebase | Codebase HQ (auto)
+
+## Race condition
+- Codeberg (auto)
+- Kallithea (auto)
+- GitBucket (auto)
+- ProjectLocker (auto)
+
+## Heisenbug
 - Apache Allura | Allura (auto)
 - SourceHut | sr.ht (auto)
 - Savannah | savannah.gnu.org (auto)
 - Radicle (auto)
-- Gitblit (auto)
-- Kallithea (auto)
-- GitBucket (auto)
-- Unfuddle (auto)
 - Kiln | Fog Creek Kiln (auto)
 - repo.or.cz (auto)
-- Gitosis (auto)
 - Soft Serve (auto)
 - Girocco (auto)
-- RhodeCode (auto)
 - Perforce Helix TeamHub | TeamHub | Helix TeamHub (auto)
-- SCM-Manager (auto)
-- ProjectLocker (auto)
 - FusionForge (auto)
 - Perforce Git Fusion | Git Fusion (auto)
-- Codebase | Codebase HQ (auto)
 - GitHub AE | GHAE (auto)
 - CollabNet TeamForge | TeamForge (auto)
+- Gitee | gitee.com (auto)
+- Pagure (auto)
+- Google Cloud Source Repositories | Cloud Source Repositories (auto)
+- Beanstalk | beanstalkapp.com (auto)
+- OneDev (auto)
+- Phorge (auto)
+- JetBrains Space (auto)
+- Alioth | alioth.debian.org (auto)
+- Coding.net (auto)
 
 ## Bit Flip
 - GForge

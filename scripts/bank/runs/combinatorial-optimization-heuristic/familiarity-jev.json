@@ -1,0 +1,322 @@
+{
+ "2-opt": {
+  "score": 2.23,
+  "confidence": 0.7
+ },
+ "nearest neighbour algorithm": {
+  "score": 3.55,
+  "confidence": 0.52
+ },
+ "genetic algorithm": {
+  "score": 3.88,
+  "confidence": 0.42
+ },
+ "ant colony optimization": {
+  "score": 2.41,
+  "confidence": 0.67
+ },
+ "greedy algorithm": {
+  "score": 5.6,
+  "confidence": 0.7
+ },
+ "hill climbing": {
+  "score": 4.35,
+  "confidence": 0.55
+ },
+ "simulated annealing": {
+  "score": 3.88,
+  "confidence": 0.4
+ },
+ "tabu search": {
+  "score": 2.38,
+  "confidence": 0.67
+ },
+ "greedy randomized adaptive search procedure": {
+  "score": 1.18,
+  "confidence": 0.76
+ },
+ "local search": {
+  "score": 3.33,
+  "confidence": 0.53
+ },
+ "random search": {
+  "score": 2.77,
+  "confidence": 0.42
+ },
+ "particle swarm optimization": {
+  "score": 2.33,
+  "confidence": 0.71
+ },
+ "iterated local search": {
+  "score": 1.61,
+  "confidence": 0.66
+ },
+ "memetic algorithm": {
+  "score": 1.28,
+  "confidence": 0.76
+ },
+ "steepest descent": {
+  "score": 2.55,
+  "confidence": 0.54
+ },
+ "beam search": {
+  "score": 2.58,
+  "confidence": 0.61
+ },
+ "variable neighborhood search": {
+  "score": 1.25,
+  "confidence": 0.73
+ },
+ "late acceptance hill climbing": {
+  "score": 0.91,
+  "confidence": 0.77
+ },
+ "extremal optimization": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "cheapest insertion": {
+  "score": 1.93,
+  "confidence": 0.68
+ },
+ "Clarke-Wright savings algorithm": {
+  "score": 1.75,
+  "confidence": 0.55
+ },
+ "3-opt": {
+  "score": 1.79,
+  "confidence": 0.66
+ },
+ "multi-fragment algorithm": {
+  "score": 1.15,
+  "confidence": 0.75
+ },
+ "multi-swarm optimization": {
+  "score": 0.9,
+  "confidence": 0.82
+ },
+ "hyper-heuristic": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "modified due-date scheduling heuristic": {
+  "score": 0.93,
+  "confidence": 0.68
+ },
+ "largest differencing method": {
+  "score": 0.75,
+  "confidence": 0.75
+ },
+ "NSGA-II": {
+  "score": 1.2,
+  "confidence": 0.78
+ },
+ "Or-opt": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "stochastic hill climbing": {
+  "score": 2.56,
+  "confidence": 0.61
+ },
+ "threshold accepting": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "record-to-record travel": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "ruin and recreate": {
+  "score": 1.19,
+  "confidence": 0.74
+ },
+ "large neighbourhood search": {
+  "score": 1.76,
+  "confidence": 0.68
+ },
+ "imperialist competitive algorithm": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "rollout algorithm": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "farthest insertion": {
+  "score": 1.83,
+  "confidence": 0.66
+ },
+ "WalkSAT": {
+  "score": 1.61,
+  "confidence": 0.66
+ },
+ "min-conflicts heuristic": {
+  "score": 1.96,
+  "confidence": 0.68
+ },
+ "Kernighan–Lin algorithm": {
+  "score": 1.65,
+  "confidence": 0.63
+ },
+ "guided local search": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "cross-entropy method": {
+  "score": 1.54,
+  "confidence": 0.69
+ },
+ "brain storm optimization algorithm": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "social cognitive optimization": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "minimum population search": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "consensus based optimization": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "Luus-Jaakola": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "NSGA-III": {
+  "score": 0.62,
+  "confidence": 0.73
+ },
+ "SPEA2": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "MOEA/D": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "PAES": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "IBEA": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "SMPSO": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "OMOPSO": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "MOCell": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "PESA-II": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "LKH": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "reactive tabu search": {
+  "score": 0.8,
+  "confidence": 0.77
+ },
+ "scatter search": {
+  "score": 1.17,
+  "confidence": 0.78
+ },
+ "artificial bee colony": {
+  "score": 1.37,
+  "confidence": 0.74
+ },
+ "firefly algorithm": {
+  "score": 1.02,
+  "confidence": 0.82
+ },
+ "ant system": {
+  "score": 2.07,
+  "confidence": 0.67
+ },
+ "iterated greedy": {
+  "score": 1.26,
+  "confidence": 0.74
+ },
+ "adaptive large neighbourhood search": {
+  "score": 1.18,
+  "confidence": 0.75
+ },
+ "Fiduccia-Mattheyses": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "great deluge algorithm": {
+  "score": 0.62,
+  "confidence": 0.73
+ },
+ "noising method": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "MAX-MIN ant system": {
+  "score": 1.08,
+  "confidence": 0.74
+ },
+ "variable depth search": {
+  "score": 1.17,
+  "confidence": 0.68
+ },
+ "ejection chain": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "path relinking": {
+  "score": 0.84,
+  "confidence": 0.78
+ },
+ "estimation of distribution algorithm": {
+  "score": 1.02,
+  "confidence": 0.8
+ },
+ "population-based incremental learning": {
+  "score": 0.68,
+  "confidence": 0.75
+ },
+ "shuffled frog leaping algorithm": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Bees algorithm": {
+  "score": 0.97,
+  "confidence": 0.79
+ },
+ "pilot method": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "squeaky wheel optimization": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "GSAT": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "breakout method": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "chemical reaction optimization": {
+  "score": 0.75,
+  "confidence": 0.77
+ }
+}

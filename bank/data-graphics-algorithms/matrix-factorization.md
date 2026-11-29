@@ -2,45 +2,22 @@
 id: matrix-factorization · domain: data-graphics-algorithms · status: draft
 > Any named decomposition that writes a matrix as a product of structured matrices, from numerical linear algebra.
 
+## Off-by-one
+- LU decomposition | LU factorization | Block LU decomposition | block LU factorization | LU factorisation | lower-upper decomposition (auto)
+- singular value decomposition | SVD | singular value factorization (auto)
+
 ## Works on my machine
-- Crout decomposition | Crout matrix decomposition | Crout factorization
 - Jordan normal form | Jordan canonical form
-- Bunch–Kaufman factorization | Bunch-Kaufman decomposition
 
 ## Null pointer exception
-- LU decomposition | LU factorization | Block LU decomposition | block LU factorization | LU factorisation | lower-upper decomposition (auto)
 - Cholesky decomposition | Cholesky factorization | Cholesky factorisation (auto)
 - QR decomposition | QR factorization | QR factorisation (auto)
-- singular value decomposition | SVD | singular value factorization (auto)
 - eigendecomposition | Eigendecomposition of a matrix | eigenvalue decomposition | diagonalization | spectral decomposition (auto)
 - non-negative matrix factorization | NMF (auto)
-- Hessenberg reduction | Hessenberg decomposition (auto)
-- LDL decomposition | LDL factorization | LDL^T factorization | LDLT factorization | LDLT decomposition (auto)
-- probabilistic matrix factorization | PMF (auto)
-- SVD++ | svdplusplus | SVDpp (auto)
-
-## Memory leak
-- polar decomposition | polar factorization (auto)
-- Schur decomposition | Schur factorization | Schur form (auto)
 - truncated SVD | truncated singular value decomposition | randomized SVD | block Krylov SVD (auto)
-- rank-revealing QR | RRQR | RRQR factorization | rank-revealing QR decomposition (auto)
-- generalized singular value decomposition | GSVD (auto)
-- CUR decomposition | CUR matrix approximation | CUR factorization (auto)
-- interpolative decomposition (auto)
-- rank factorization (auto)
-- dynamic mode decomposition | DMD (auto)
-- Tridiagonal reduction | tridiagonalization (auto)
 
 ## Race condition
-- alternating least squares | ALS (auto)
-- Doolittle decomposition | Doolittle factorization (auto)
-- complete orthogonal decomposition | COD | complete orthogonal factorization (auto)
-- bidiagonal reduction | bidiagonalization (auto)
-- BiasSVD (auto)
-- Lanczos decomposition | Lanczos factorization (auto)
-- LQ decomposition (auto)
-- Incomplete LU factorization (ILU) | Incomplete LU factorization (auto)
-- Hessenberg-triangular reduction (auto)
+- polar decomposition | polar factorization (auto)
 
 ## Heisenbug
 - Takagi factorization | Takagi decomposition (auto)
@@ -64,6 +41,29 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: draft
 - Modified Cholesky decomposition (auto)
 - Incomplete Cholesky factorization (IC) | Incomplete Cholesky factorization (auto)
 - Rank-revealing LU factorization (auto)
+- Hessenberg reduction | Hessenberg decomposition (auto)
+- LDL decomposition | LDL factorization | LDL^T factorization | LDLT factorization | LDLT decomposition (auto)
+- probabilistic matrix factorization | PMF (auto)
+- SVD++ | svdplusplus | SVDpp (auto)
+- Crout decomposition | Crout matrix decomposition | Crout factorization (auto)
+- Bunch–Kaufman factorization | Bunch-Kaufman decomposition (auto)
+- Schur decomposition | Schur factorization | Schur form (auto)
+- rank-revealing QR | RRQR | RRQR factorization | rank-revealing QR decomposition (auto)
+- generalized singular value decomposition | GSVD (auto)
+- CUR decomposition | CUR matrix approximation | CUR factorization (auto)
+- interpolative decomposition (auto)
+- rank factorization (auto)
+- dynamic mode decomposition | DMD (auto)
+- Tridiagonal reduction | tridiagonalization (auto)
+- alternating least squares | ALS (auto)
+- Doolittle decomposition | Doolittle factorization (auto)
+- complete orthogonal decomposition | COD | complete orthogonal factorization (auto)
+- bidiagonal reduction | bidiagonalization (auto)
+- BiasSVD (auto)
+- Lanczos decomposition | Lanczos factorization (auto)
+- LQ decomposition (auto)
+- Incomplete LU factorization (ILU) | Incomplete LU factorization (auto)
+- Hessenberg-triangular reduction (auto)
 
 ## Bit Flip
 - CS decomposition | cosine-sine decomposition | CS factorization

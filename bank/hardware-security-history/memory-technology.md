@@ -13,10 +13,11 @@ id: memory-technology · domain: hardware-security-history · status: draft
 - cache memory | CPU cache | processor cache (auto)
 
 ## Works on my machine
-- persistent memory
 - core memory | magnetic core memory | magnetic core
+- NVRAM | non-volatile RAM
 
 ## Null pointer exception
+- persistent memory | non-volatile memory
 - VRAM | video RAM | vram memory | video memory (auto)
 - NAND flash | NAND | NAND flash memory (auto)
 - SRAM | static RAM | static random access memory (auto)
@@ -30,7 +31,6 @@ id: memory-technology · domain: hardware-security-history · status: draft
 - floppy disk | floppy | floppy drive | diskette (auto)
 - CD-ROM | compact disc read-only memory | compact disc (auto)
 - DVD | digital versatile disc | DVD-ROM | digital video disc (auto)
-- NVRAM | non-volatile RAM (auto)
 - SD card | Secure Digital | SD memory card (auto)
 - USB flash drive | thumb drive | USB stick | pen drive (auto)
 - DDR4 | DDR4 SDRAM | ddr4 memory | DDR4 RAM (auto)

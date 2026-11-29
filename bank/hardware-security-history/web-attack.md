@@ -4,16 +4,13 @@ id: web-attack · domain: hardware-security-history · status: draft
 
 ## Off-by-one
 - cross-site request forgery | CSRF | XSRF | session riding | one-click attack (auto)
-- clickjacking | UI redressing (auto)
-
-## Works on my machine
-- prototype pollution | proto pollution | prototype pollution attack
-- DOM clobbering
-- tabnabbing | reverse tabnabbing
-
-## Null pointer exception
 - cross-site scripting | XSS | XSS injection (auto)
 - SQL injection | SQLi | SQL inject | SQL injection attack (auto)
+
+## Works on my machine
+- DOM clobbering
+
+## Null pointer exception
 - path traversal | directory traversal | dot-dot-slash (auto)
 - command injection | OS command injection | shell injection (auto)
 - open redirect | unvalidated redirect (auto)
@@ -22,60 +19,34 @@ id: web-attack · domain: hardware-security-history · status: draft
 - local file inclusion | LFI | file inclusion | file inclusion vulnerability (auto)
 - insecure deserialization | deserialization of untrusted data (auto)
 - insecure direct object reference | IDOR | insecure direct object references (auto)
-- CRLF injection | carriage return line feed injection (auto)
 - session hijacking | session hijack | session hijacking attack (auto)
 - session fixation | session fixation attack (auto)
 - Reflected XSS (auto)
 - Stored XSS (auto)
 - Blind SQL injection (auto)
-- HTTP response splitting (auto)
 - Web cache poisoning | cache poisoning (auto)
-
-## Memory leak
+- clickjacking | UI redressing (auto)
 - server-side template injection | SSTI (auto)
-- LDAP injection (auto)
 - NoSQL injection | NoSQLi | NoSQL inject (auto)
-- XPath injection (auto)
-- mass assignment | autobinding (auto)
 - Password spraying (auto)
-- Cookie tossing (auto)
-- PHP object injection | PHP deserialization (auto)
 - Remote file inclusion | RFI (auto)
-
-## Race condition
-- GraphQL injection (auto)
-- HTTP parameter pollution | HPP (auto)
-- HTTP request smuggling | request smuggling | HTTP smuggling (auto)
-- DNS rebinding (auto)
-- web cache deception | cache deception (auto)
-- XS-Leaks | XS-Leak | cross-site leaks (auto)
 - credential stuffing | cred stuffing | credential stuffing attack (auto)
 - DOM-based XSS | DOM XSS | DOM-based cross-site scripting (auto)
-- client-side path traversal | CSPT (auto)
-- CSS injection (auto)
-- CSV injection | formula injection (auto)
-- subdomain takeover (auto)
-- server-side include injection | SSI injection (auto)
-- Zip slip (auto)
 - XSS worm (auto)
 - Blind XSS (auto)
-- Time-based blind SQL injection (auto)
-- UNION-based SQL injection (auto)
 - Error-based SQL injection (auto)
-- Second-order SQL injection (auto)
 - Login CSRF (auto)
-- Blind SSRF (auto)
-- HTTP/2 request smuggling (auto)
-- Drag-and-drop clickjacking (auto)
-- Server-side JavaScript injection | SSJI (auto)
-- Cross-site script inclusion | XSSI (auto)
-- JSON hijacking (auto)
-- Cross-site WebSocket hijacking | CSWSH (auto)
+- Slowloris (auto)
+
+## Memory leak
+- mass assignment | autobinding (auto)
+
+## Race condition
+- DNS rebinding (auto)
 
 ## Heisenbug
 - XSLT injection (auto)
 - dangling markup injection | dangling markup (auto)
-- Slowloris (auto)
 - LaTeX injection (auto)
 - Host header injection | host header poisoning (auto)
 - Web cache poisoning denial of service | CPDoS (auto)
@@ -88,6 +59,35 @@ id: web-attack · domain: hardware-security-history · status: draft
 - Response queue poisoning (auto)
 - Likejacking (auto)
 - Session puzzling | session variable overloading (auto)
+- CRLF injection | carriage return line feed injection (auto)
+- HTTP response splitting (auto)
+- prototype pollution | proto pollution | prototype pollution attack (auto)
+- tabnabbing | reverse tabnabbing (auto)
+- LDAP injection (auto)
+- XPath injection (auto)
+- Cookie tossing (auto)
+- PHP object injection | PHP deserialization (auto)
+- GraphQL injection (auto)
+- HTTP parameter pollution | HPP (auto)
+- HTTP request smuggling | request smuggling | HTTP smuggling (auto)
+- web cache deception | cache deception (auto)
+- XS-Leaks | XS-Leak | cross-site leaks (auto)
+- client-side path traversal | CSPT (auto)
+- CSS injection (auto)
+- CSV injection | formula injection (auto)
+- subdomain takeover (auto)
+- server-side include injection | SSI injection (auto)
+- Zip slip (auto)
+- Time-based blind SQL injection (auto)
+- UNION-based SQL injection (auto)
+- Second-order SQL injection (auto)
+- Blind SSRF (auto)
+- HTTP/2 request smuggling (auto)
+- Drag-and-drop clickjacking (auto)
+- Server-side JavaScript injection | SSJI (auto)
+- Cross-site script inclusion | XSSI (auto)
+- JSON hijacking (auto)
+- Cross-site WebSocket hijacking | CSWSH (auto)
 
 ## Bit Flip
 - ORM leak

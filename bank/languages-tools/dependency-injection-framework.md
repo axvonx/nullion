@@ -6,9 +6,7 @@ id: dependency-injection-framework · domain: languages-tools · status: draft
 - Spring Framework | Spring | Spring DI (auto)
 
 ## Works on my machine
-- Ninject | Ninject DI
 - Pimple
-- Google Wire | wire
 
 ## Null pointer exception
 - Microsoft.Extensions.DependencyInjection | MS.DI | Microsoft DI | .NET DI (auto)
@@ -43,6 +41,10 @@ id: dependency-injection-framework · domain: languages-tools · status: draft
 - Scaldi (auto)
 - katana (auto)
 - metro (auto)
+- Ninject | Ninject DI (auto)
+- Google Wire | wire (auto)
+- Castle MicroKernel | MicroKernel (auto)
+- laminas-servicemanager | Zend ServiceManager (auto)
 
 ## Race condition
 - Boost.DI (auto)
@@ -77,13 +79,11 @@ id: dependency-injection-framework · domain: languages-tools · status: draft
 - Jodd Petite (auto)
 - Pinject (auto)
 - Hypodermic (auto)
-- Castle MicroKernel | MicroKernel (auto)
 - Bottle.js (auto)
 - Aurelia DI (auto)
 - laminas-di | Zend DI (auto)
 - samber/do (auto)
 - facebookgo/inject (auto)
-- laminas-servicemanager | Zend ServiceManager (auto)
 - Typhoon (auto)
 - kotlin-inject (auto)
 - Ray.Di (auto)

@@ -1,0 +1,306 @@
+{
+ "Graham scan": {
+  "score": 3.38,
+  "confidence": 0.5
+ },
+ "Quickhull": {
+  "score": 1.74,
+  "confidence": 0.7
+ },
+ "Ramer–Douglas–Peucker algorithm": {
+  "score": 1.66,
+  "confidence": 0.62
+ },
+ "Cohen–Sutherland algorithm": {
+  "score": 2.12,
+  "confidence": 0.64
+ },
+ "Andrew's monotone chain": {
+  "score": 1.33,
+  "confidence": 0.73
+ },
+ "Gift wrapping algorithm": {
+  "score": 2.26,
+  "confidence": 0.7
+ },
+ "Bowyer–Watson algorithm": {
+  "score": 0.95,
+  "confidence": 0.8
+ },
+ "Sweep line algorithm": {
+  "score": 3.34,
+  "confidence": 0.32
+ },
+ "Möller–Trumbore intersection algorithm": {
+  "score": 1.41,
+  "confidence": 0.67
+ },
+ "De Casteljau's algorithm": {
+  "score": 1.0,
+  "confidence": 0.8
+ },
+ "Even–odd rule": {
+  "score": 2.35,
+  "confidence": 0.55
+ },
+ "Fan triangulation": {
+  "score": 1.37,
+  "confidence": 0.72
+ },
+ "Ear clipping": {
+  "score": 1.59,
+  "confidence": 0.68
+ },
+ "Liang–Barsky algorithm": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "Sutherland–Hodgman algorithm": {
+  "score": 1.66,
+  "confidence": 0.64
+ },
+ "Welzl's algorithm": {
+  "score": 1.21,
+  "confidence": 0.79
+ },
+ "Chan's algorithm": {
+  "score": 1.0,
+  "confidence": 0.8
+ },
+ "Visvalingam–Whyatt algorithm": {
+  "score": 0.7,
+  "confidence": 0.77
+ },
+ "Fortune's algorithm": {
+  "score": 1.73,
+  "confidence": 0.6
+ },
+ "Gilbert–Johnson–Keerthi distance algorithm": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "Lloyd's algorithm": {
+  "score": 1.62,
+  "confidence": 0.64
+ },
+ "Laplacian smoothing": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "De Boor's algorithm": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Slab method": {
+  "score": 1.33,
+  "confidence": 0.69
+ },
+ "Nonzero-rule": {
+  "score": 1.64,
+  "confidence": 0.58
+ },
+ "Lawson flip": {
+  "score": 0.93,
+  "confidence": 0.78
+ },
+ "Kirkpatrick–Seidel algorithm": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Bentley–Ottmann algorithm": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "Expanding polytope algorithm": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "Minkowski Portal Refinement": {
+  "score": 0.79,
+  "confidence": 0.75
+ },
+ "Cyrus–Beck": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "Weiler–Atherton": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "Hertel–Mehlhorn": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "Ruppert's refinement": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "Seidel's trapezoidal decomposition": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Guibas–Stolfi": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Balaban's segment intersection": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Winding number test": {
+  "score": 2.02,
+  "confidence": 0.68
+ },
+ "Seidel's linear programming": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Crossing number test": {
+  "score": 2.63,
+  "confidence": 0.55
+ },
+ "Incremental Delaunay insertion": {
+  "score": 1.38,
+  "confidence": 0.72
+ },
+ "Greiner–Hormann": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Minkowski sum collision test": {
+  "score": 1.27,
+  "confidence": 0.76
+ },
+ "Cox–de Boor algorithm": {
+  "score": 0.64,
+  "confidence": 0.74
+ },
+ "Melkman's algorithm": {
+  "score": 0.64,
+  "confidence": 0.76
+ },
+ "Akl–Toussaint heuristic": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "Eddy's algorithm": {
+  "score": 0.48,
+  "confidence": 0.74
+ },
+ "Badouel intersection algorithm": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Greedy geometric spanner": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Marching triangles": {
+  "score": 1.15,
+  "confidence": 0.66
+ },
+ "Farthest-first traversal": {
+  "score": 1.2,
+  "confidence": 0.77
+ },
+ "Delaunay tessellation field estimator": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Prune and search": {
+  "score": 1.17,
+  "confidence": 0.69
+ },
+ "Geometric hashing": {
+  "score": 1.06,
+  "confidence": 0.8
+ },
+ "Progressive-iterative approximation method": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Shamos-Hoey": {
+  "score": 0.64,
+  "confidence": 0.74
+ },
+ "Chazelle's triangulation": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Cone algorithm": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "Paden–Kahan subproblems": {
+  "score": 0.15,
+  "confidence": 0.95
+ },
+ "Vatti clipping": {
+  "score": 0.76,
+  "confidence": 0.75
+ },
+ "Lin–Canny": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "Chew's second algorithm": {
+  "score": 0.23,
+  "confidence": 0.91
+ },
+ "Kirkpatrick's hierarchy": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Dobkin–Kirkpatrick hierarchy": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Preparata–Hong": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Overmars–van Leeuwen": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Dwyer's algorithm": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Chew's first algorithm": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Lee–Schachter": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Garey–Johnson–Preparata–Tarjan triangulation": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Nievergelt–Preparata sweep": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "V-Clip": {
+  "score": 0.81,
+  "confidence": 0.71
+ },
+ "Reumann–Witkam": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Imai–Iri": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Martinez–Rueda": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Megiddo's prune and search": {
+  "score": 0.55,
+  "confidence": 0.74
+ }
+}

@@ -1,0 +1,562 @@
+{
+ "Black": {
+  "score": 4.22,
+  "confidence": 0.55
+ },
+ "Prettier": {
+  "score": 5.14,
+  "confidence": 0.76
+ },
+ "gofmt": {
+  "score": 3.52,
+  "confidence": 0.24
+ },
+ "rustfmt": {
+  "score": 2.63,
+  "confidence": 0.59
+ },
+ "clang-format": {
+  "score": 3.35,
+  "confidence": 0.56
+ },
+ "astyle": {
+  "score": 2.3,
+  "confidence": 0.66
+ },
+ "uncrustify": {
+  "score": 1.84,
+  "confidence": 0.63
+ },
+ "yapf": {
+  "score": 2.13,
+  "confidence": 0.7
+ },
+ "scalafmt": {
+  "score": 1.9,
+  "confidence": 0.72
+ },
+ "autopep8": {
+  "score": 2.38,
+  "confidence": 0.66
+ },
+ "gofumpt": {
+  "score": 1.83,
+  "confidence": 0.67
+ },
+ "goimports": {
+  "score": 1.7,
+  "confidence": 0.62
+ },
+ "google-java-format": {
+  "score": 2.38,
+  "confidence": 0.63
+ },
+ "Biome": {
+  "score": 1.75,
+  "confidence": 0.7
+ },
+ "GNU indent": {
+  "score": 2.65,
+  "confidence": 0.55
+ },
+ "ktlint": {
+  "score": 1.78,
+  "confidence": 0.7
+ },
+ "stylish-haskell": {
+  "score": 0.75,
+  "confidence": 0.78
+ },
+ "zprint": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "ocamlformat": {
+  "score": 1.24,
+  "confidence": 0.78
+ },
+ "fprettify": {
+  "score": 2.15,
+  "confidence": 0.21
+ },
+ "dprint": {
+  "score": 1.43,
+  "confidence": 0.71
+ },
+ "sqlfluff": {
+  "score": 1.4,
+  "confidence": 0.74
+ },
+ "elm-format": {
+  "score": 1.28,
+  "confidence": 0.78
+ },
+ "shfmt": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "stylua": {
+  "score": 1.54,
+  "confidence": 0.7
+ },
+ "ktfmt": {
+  "score": 1.77,
+  "confidence": 0.71
+ },
+ "csharpier": {
+  "score": 1.76,
+  "confidence": 0.69
+ },
+ "js-beautify": {
+  "score": 3.32,
+  "confidence": 0.29
+ },
+ "swift-format": {
+  "score": 1.39,
+  "confidence": 0.76
+ },
+ "php-cs-fixer": {
+  "score": 2.1,
+  "confidence": 0.7
+ },
+ "latexindent": {
+  "score": 0.91,
+  "confidence": 0.82
+ },
+ "Laravel Pint": {
+  "score": 1.7,
+  "confidence": 0.68
+ },
+ "Spotless": {
+  "score": 1.94,
+  "confidence": 0.7
+ },
+ "pg_format": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "buildifier": {
+  "score": 1.53,
+  "confidence": 0.68
+ },
+ "cmake-format": {
+  "score": 1.01,
+  "confidence": 0.8
+ },
+ "nixpkgs-fmt": {
+  "score": 0.71,
+  "confidence": 0.73
+ },
+ "qmlformat": {
+  "score": 0.75,
+  "confidence": 0.8
+ },
+ "verible": {
+  "score": 1.16,
+  "confidence": 0.75
+ },
+ "nimpretty": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "oxfmt": {
+  "score": 2.38,
+  "confidence": 0.25
+ },
+ "djlint": {
+  "score": 1.31,
+  "confidence": 0.76
+ },
+ "docformatter": {
+  "score": 1.62,
+  "confidence": 0.66
+ },
+ "fish_indent": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "palantir-java-format": {
+  "score": 1.47,
+  "confidence": 0.66
+ },
+ "cabal-fmt": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "ormolu": {
+  "score": 1.3,
+  "confidence": 0.76
+ },
+ "fourmolu": {
+  "score": 1.25,
+  "confidence": 0.76
+ },
+ "hindent": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "nixfmt": {
+  "score": 0.99,
+  "confidence": 0.75
+ },
+ "alejandra": {
+  "score": 1.35,
+  "confidence": 0.62
+ },
+ "gdformat": {
+  "score": 1.63,
+  "confidence": 0.57
+ },
+ "fantomas": {
+  "score": 1.64,
+  "confidence": 0.64
+ },
+ "ocp-indent": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "asmfmt": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "bpfmt": {
+  "score": 2.24,
+  "confidence": 0.49
+ },
+ "bean-format": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "blade-formatter": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "cbfmt": {
+  "score": 0.77,
+  "confidence": 0.65
+ },
+ "dfmt": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "djangofmt": {
+  "score": 0.72,
+  "confidence": 0.7
+ },
+ "dockerfmt": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "docstrfmt": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "easy-coding-standard": {
+  "score": 0.9,
+  "confidence": 0.71
+ },
+ "efmt": {
+  "score": 1.06,
+  "confidence": 0.47
+ },
+ "erb-format": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "erlfmt": {
+  "score": 1.18,
+  "confidence": 0.72
+ },
+ "findent": {
+  "score": 2.41,
+  "confidence": 0.23
+ },
+ "fixjson": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "fnlfmt": {
+  "score": 1.22,
+  "confidence": 0.56
+ },
+ "ghokin": {
+  "score": 1.78,
+  "confidence": 0.4
+ },
+ "gluon_fmt": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "golines": {
+  "score": 2.69,
+  "confidence": 0.5
+ },
+ "hledger-fmt": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "htmlbeautifier": {
+  "score": 1.72,
+  "confidence": 0.62
+ },
+ "hurlfmt": {
+  "score": 0.89,
+  "confidence": 0.76
+ },
+ "janet-format": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "jsonnetfmt": {
+  "score": 1.21,
+  "confidence": 0.73
+ },
+ "kdlfmt": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "kulala-fmt": {
+  "score": 0.9,
+  "confidence": 0.53
+ },
+ "leptosfmt": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "liquidsoap-prettier": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "markdownfmt": {
+  "score": 1.3,
+  "confidence": 0.71
+ },
+ "mdsf": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "mdslw": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "nginxfmt": {
+  "score": 0.96,
+  "confidence": 0.64
+ },
+ "nph": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "nufmt": {
+  "score": 1.45,
+  "confidence": 0.53
+ },
+ "odinfmt": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "openapi-format": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "panache": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "pasfmt": {
+  "score": 0.98,
+  "confidence": 0.73
+ },
+ "pretty-php": {
+  "score": 1.07,
+  "confidence": 0.76
+ },
+ "prettypst": {
+  "score": 1.35,
+  "confidence": 0.34
+ },
+ "typstfmt": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "typstyle": {
+  "score": 2.67,
+  "confidence": 0.48
+ },
+ "purs-tidy": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "pyink": {
+  "score": 2.38,
+  "confidence": 0.5
+ },
+ "pyproject-fmt": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "racketfmt": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "reformat-gherkin": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "rstfmt": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "rubyfmt": {
+  "score": 1.01,
+  "confidence": 0.62
+ },
+ "rufo": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "runic": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "sleek": {
+  "score": 0.84,
+  "confidence": 0.56
+ },
+ "smlfmt": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "snakefmt": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "sql-formatter": {
+  "score": 2.02,
+  "confidence": 0.63
+ },
+ "sqlfmt": {
+  "score": 1.48,
+  "confidence": 0.72
+ },
+ "standard-clj": {
+  "score": 0.74,
+  "confidence": 0.75
+ },
+ "styler": {
+  "score": 2.47,
+  "confidence": 0.48
+ },
+ "syntax_tree": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "taplo": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "tclfmt": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "tex-fmt": {
+  "score": 0.64,
+  "confidence": 0.71
+ },
+ "tombi": {
+  "score": 1.29,
+  "confidence": 0.55
+ },
+ "ufmt": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "xmlformatter": {
+  "score": 1.48,
+  "confidence": 0.66
+ },
+ "yamlfix": {
+  "score": 1.07,
+  "confidence": 0.8
+ },
+ "yamlfmt": {
+  "score": 1.33,
+  "confidence": 0.73
+ },
+ "yew-fmt": {
+  "score": 2.38,
+  "confidence": 0.44
+ },
+ "cljstyle": {
+  "score": 0.83,
+  "confidence": 0.8
+ },
+ "gersemi": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "cljfmt": {
+  "score": 0.96,
+  "confidence": 0.82
+ },
+ "mdformat": {
+  "score": 1.51,
+  "confidence": 0.72
+ },
+ "lua-format": {
+  "score": 0.77,
+  "confidence": 0.78
+ },
+ "beautysh": {
+  "score": 1.94,
+  "confidence": 0.38
+ },
+ "bibtex-tidy": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "treefmt": {
+  "score": 1.36,
+  "confidence": 0.74
+ },
+ "twig-cs-fixer": {
+  "score": 0.81,
+  "confidence": 0.77
+ },
+ "darker": {
+  "score": 1.87,
+  "confidence": 0.64
+ },
+ "gdscript-formatter": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "air": {
+  "score": 2.97,
+  "confidence": 0.18
+ },
+ "bsfmt": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "caramel_fmt": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "crlfmt": {
+  "score": 1.26,
+  "confidence": 0.64
+ },
+ "imba_fmt": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "luafmt": {
+  "score": 1.04,
+  "confidence": 0.8
+ },
+ "xmlformat": {
+  "score": 0.91,
+  "confidence": 0.56
+ }
+}

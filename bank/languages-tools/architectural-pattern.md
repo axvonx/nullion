@@ -14,7 +14,6 @@ id: architectural-pattern · domain: languages-tools · status: draft
 
 ## Works on my machine
 - Blackboard | Blackboard system
-- Hexagonal architecture | Ports and adapters | hexagonal | ports & adapters
 
 ## Null pointer exception
 - Model–view–presenter | MVP (auto)
@@ -47,9 +46,11 @@ id: architectural-pattern · domain: languages-tools · status: draft
 - Entity–control–boundary | ECB (auto)
 - Shared-nothing architecture (auto)
 - Presentation-Domain-Data Layering (auto)
+- Hexagonal architecture | Ports and adapters | hexagonal | ports & adapters (auto)
 
 ## Memory leak
 - Passive view | Passive View pattern (auto)
+- Hierarchical model-view-controller | HMVC (auto)
 
 ## Race condition
 - Model-View-Intent | MVI (auto)
@@ -73,7 +74,6 @@ id: architectural-pattern · domain: languages-tools · status: draft
 - Staged event-driven architecture | SEDA (auto)
 - Broker topology (auto)
 - Kappa architecture (auto)
-- Hierarchical model-view-controller | HMVC (auto)
 - Document-view architecture (auto)
 - Vertical slice architecture (auto)
 - Event-carried state transfer (auto)

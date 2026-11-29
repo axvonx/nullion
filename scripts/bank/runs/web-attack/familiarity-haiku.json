@@ -1,0 +1,17 @@
+{
+ "clickjacking": {
+  "score": 3.0
+ },
+ "path traversal": {
+  "score": 3.0
+ },
+ "DOM-based XSS": {
+  "score": 2.0
+ },
+ "UNION-based SQL injection": {
+  "score": 1.0
+ },
+ "CRIME": {
+  "score": 0.0
+ }
+}

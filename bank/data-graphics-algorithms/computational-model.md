@@ -6,9 +6,7 @@ id: computational-model · domain: data-graphics-algorithms · status: draft
 - Turing machine | Turing machines | TM model (auto)
 
 ## Works on my machine
-- Turmite
 - Langton's ant
-- Wireworld
 
 ## Null pointer exception
 - finite automaton | finite-state machine | deterministic finite automaton | finite automata | finite state automaton | FSM | DFA | deterministic finite automata (auto)
@@ -197,6 +195,8 @@ id: computational-model · domain: data-graphics-algorithms · status: draft
 - Communicating finite-state machines (auto)
 - Threshold circuit (auto)
 - McCulloch-Pitts neuron | MCP neuron (auto)
+- Turmite (auto)
+- Wireworld (auto)
 
 ## Bit Flip
 - Wang B-machine

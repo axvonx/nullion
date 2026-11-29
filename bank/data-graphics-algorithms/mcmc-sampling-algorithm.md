@@ -7,8 +7,6 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: draft
 - Metropolis-Hastings | Metropolis–Hastings algorithm | MH | MH sampler (auto)
 
 ## Works on my machine
-- reversible-jump MCMC | RJMCMC | reversible-jump Markov chain Monte Carlo
-- Wang-Landau algorithm | Wang and Landau algorithm | Wang-Landau
 - Coupling from the past | CFTP
 
 ## Null pointer exception
@@ -76,6 +74,8 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: draft
 - Metropolis-coupled MCMC | MC3 (auto)
 - Stochastic gradient Hamiltonian Monte Carlo | SGHMC (auto)
 - Robust adaptive Metropolis (auto)
+- reversible-jump MCMC | RJMCMC | reversible-jump Markov chain Monte Carlo (auto)
+- Wang-Landau algorithm | Wang and Landau algorithm | Wang-Landau (auto)
 
 ## Bit Flip
 - preconditioned Crank–Nicolson algorithm | pCN

@@ -8,8 +8,6 @@ id: computing-benchmark · domain: hardware-security-history · status: draft
 
 ## Works on my machine
 - Dhrystone | Dhrystone benchmark | Dhrystone MIPS
-- Whetstone | Whetstone benchmark | Curnow Whetstone
-- Livermore loops
 
 ## Null pointer exception
 - LINPACK | LINPACK benchmarks | linpack benchmark (auto)
@@ -59,12 +57,14 @@ id: computing-benchmark · domain: hardware-security-history · status: draft
 - stress-ng | stress-ng benchmark (auto)
 - Unigine Superposition | Superposition Benchmark (auto)
 - HD Tach (auto)
+- Whetstone | Whetstone benchmark | Curnow Whetstone (auto)
 
 ## Memory leak
 - YCSB | Yahoo Cloud Serving Benchmark | ycsb benchmark (auto)
 - Tsung (auto)
 - httperf (auto)
 - C-Ray (auto)
+- HPC Challenge Benchmark | HPC Challenge | HPCC (auto)
 
 ## Race condition
 - glmark2 (auto)
@@ -118,7 +118,6 @@ id: computing-benchmark · domain: hardware-security-history · status: draft
 - GPQA | Graduate-Level Google-Proof Q&A (auto)
 - TruthfulQA (auto)
 - IFEval | Instruction-Following Evaluation (auto)
-- HPC Challenge Benchmark | HPC Challenge | HPCC (auto)
 - HPCG | HPCG benchmark | High Performance Conjugate Gradient (auto)
 - xbench (auto)
 - LegalBench (auto)
@@ -171,6 +170,7 @@ id: computing-benchmark · domain: hardware-security-history · status: draft
 - Belebele (auto)
 - QASMBench (auto)
 - perftest (auto)
+- Livermore loops (auto)
 
 ## Bit Flip
 - HINT | Hierarchical INTegration

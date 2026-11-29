@@ -1,0 +1,342 @@
+{
+ "Cray-1": {
+  "score": 3.89,
+  "confidence": 0.48
+ },
+ "CDC 6600": {
+  "score": 2.33,
+  "confidence": 0.52
+ },
+ "Connection Machine": {
+  "score": 2.87,
+  "confidence": 0.57
+ },
+ "Cray Y-MP": {
+  "score": 2.47,
+  "confidence": 0.55
+ },
+ "CDC 7600": {
+  "score": 2.11,
+  "confidence": 0.54
+ },
+ "Intel Paragon": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "Numerical Wind Tunnel": {
+  "score": 1.04,
+  "confidence": 0.66
+ },
+ "Beowulf": {
+  "score": 2.08,
+  "confidence": 0.36
+ },
+ "IBM SP2": {
+  "score": 2.11,
+  "confidence": 0.62
+ },
+ "MasPar MP-1": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "Hitachi SR2201": {
+  "score": 1.11,
+  "confidence": 0.71
+ },
+ "NEC SX-4": {
+  "score": 1.29,
+  "confidence": 0.67
+ },
+ "Intel ASCI Red": {
+  "score": 2.35,
+  "confidence": 0.54
+ },
+ "Goodyear MPP": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "NYU Ultracomputer": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "Cray X-MP": {
+  "score": 2.58,
+  "confidence": 0.58
+ },
+ "Cray C90": {
+  "score": 2.61,
+  "confidence": 0.56
+ },
+ "Cray T3D": {
+  "score": 2.23,
+  "confidence": 0.59
+ },
+ "Cray T3E": {
+  "score": 2.38,
+  "confidence": 0.58
+ },
+ "NEC SX": {
+  "score": 1.72,
+  "confidence": 0.57
+ },
+ "Cray-2": {
+  "score": 2.83,
+  "confidence": 0.57
+ },
+ "Cray-3": {
+  "score": 1.31,
+  "confidence": 0.68
+ },
+ "Cray J90": {
+  "score": 2.29,
+  "confidence": 0.59
+ },
+ "Cray T90": {
+  "score": 2.35,
+  "confidence": 0.54
+ },
+ "Cray SV1": {
+  "score": 2.18,
+  "confidence": 0.6
+ },
+ "CDC STAR-100": {
+  "score": 1.4,
+  "confidence": 0.67
+ },
+ "Intel iPSC": {
+  "score": 1.7,
+  "confidence": 0.57
+ },
+ "nCUBE": {
+  "score": 1.56,
+  "confidence": 0.63
+ },
+ "Burroughs Scientific Processor": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "BBN Butterfly": {
+  "score": 1.67,
+  "confidence": 0.57
+ },
+ "BESM-6": {
+  "score": 1.0,
+  "confidence": 0.73
+ },
+ "Fujitsu VP": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "PARAM": {
+  "score": 1.77,
+  "confidence": 0.56
+ },
+ "UNIVAC LARC": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "Elbrus": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "TI Advanced Scientific Computer": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "Elbrus-3": {
+  "score": 0.55,
+  "confidence": 0.75
+ },
+ "NEC SX-6": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "IBM System/360 Model 91": {
+  "score": 0.75,
+  "confidence": 0.65
+ },
+ "Hitachi SR8000": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ "Hitachi S-3800": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Fujitsu VPP500": {
+  "score": 1.25,
+  "confidence": 0.67
+ },
+ "NEC SX-3": {
+  "score": 1.23,
+  "confidence": 0.69
+ },
+ "Elbrus-1": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "Elbrus-2": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Intel Touchstone Delta": {
+  "score": 1.52,
+  "confidence": 0.59
+ },
+ "Fujitsu AP1000": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "MasPar MP-2": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "CDC Cyber 205": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "TI ASC": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "NEC SX-2": {
+  "score": 1.41,
+  "confidence": 0.66
+ },
+ "KSR1": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "Tera MTA": {
+  "score": 0.96,
+  "confidence": 0.68
+ },
+ "ETA-10": {
+  "score": 0.64,
+  "confidence": 0.67
+ },
+ "J-Machine": {
+  "score": 1.07,
+  "confidence": 0.64
+ },
+ "ICL Distributed Array Processor": {
+  "score": 0.87,
+  "confidence": 0.7
+ },
+ "Finite Element Machine": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "HITAC S-810": {
+  "score": 0.79,
+  "confidence": 0.71
+ },
+ "HITAC S-820": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "Anupam": {
+  "score": 1.04,
+  "confidence": 0.49
+ },
+ "APE100": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "QCDPAX": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "SUPRENUM": {
+  "score": 1.61,
+  "confidence": 0.56
+ },
+ "Parallel Element Processing Ensemble": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Teramac": {
+  "score": 1.16,
+  "confidence": 0.69
+ },
+ "Evans & Sutherland ES-1": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "PS-2000": {
+  "score": 0.73,
+  "confidence": 0.62
+ },
+ "Cydra-5": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "iWarp": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "WARP": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Edinburgh Concurrent Supercomputer": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "HITAC S-3000": {
+  "score": 0.79,
+  "confidence": 0.71
+ },
+ "Galaxy": {
+  "score": 0.84,
+  "confidence": 0.59
+ },
+ "S-1": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "Cray-4": {
+  "score": 1.95,
+  "confidence": 0.44
+ },
+ "Cosmic Cube": {
+  "score": 1.1,
+  "confidence": 0.65
+ },
+ "Berkeley NOW": {
+  "score": 1.51,
+  "confidence": 0.56
+ },
+ "Avalon": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "Cedar": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "Meiko CS-2": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "Stone SouperComputer": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "Loki": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Parsytec GC": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "NEC Cenju-3": {
+  "score": 1.0,
+  "confidence": 0.69
+ },
+ "FPS T Series": {
+  "score": 1.12,
+  "confidence": 0.64
+ }
+}

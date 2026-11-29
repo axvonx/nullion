@@ -8,8 +8,6 @@ id: cache-replacement-policy · domain: os-systems · status: draft
 
 ## Works on my machine
 - ARC | Adaptive Replacement Cache | adaptive replacement
-- W-TinyLFU | Window TinyLFU
-- LIRS | Low Inter-reference Recency Set
 
 ## Null pointer exception
 - MRU | Most Recently Used (auto)
@@ -68,6 +66,8 @@ id: cache-replacement-policy · domain: os-systems · status: draft
 - RRIP | Re-Reference Interval Prediction (auto)
 - DIP | Dynamic Insertion Policy (auto)
 - SIZE (auto)
+- W-TinyLFU | Window TinyLFU (auto)
+- LIRS | Low Inter-reference Recency Set (auto)
 
 ## Bit Flip
 - LeCaR

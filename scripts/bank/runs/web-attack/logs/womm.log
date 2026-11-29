@@ -1,0 +1,3 @@
+--- haiku call, 5s, exit 0, prompt 2898 chars, stdout 217 chars
+{"womm": ["DOM clobbering"], "why": "Its mechanism is a bizarre quirk, since plain HTML elements with matching ids or names silently overwrite JavaScript globals, which is the kind of oddity people love to show off."}
+stderr: usage: 2306 in, 737 out

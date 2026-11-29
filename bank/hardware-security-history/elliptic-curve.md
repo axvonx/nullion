@@ -8,8 +8,6 @@ id: elliptic-curve · domain: hardware-security-history · status: draft
 
 ## Works on my machine
 - Grumpkin
-- FourQ
-- Stark curve
 
 ## Null pointer exception
 - secp256k1 | K-256 (auto)
@@ -78,6 +76,8 @@ id: elliptic-curve · domain: hardware-security-history · status: draft
 - sect163r2 (auto)
 - brainpoolP224r1 (auto)
 - brainpoolP512r1 (auto)
+- FourQ (auto)
+- Stark curve (auto)
 
 ## Bit Flip
 - BW6-633

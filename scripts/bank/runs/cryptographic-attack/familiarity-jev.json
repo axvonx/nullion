@@ -1,0 +1,402 @@
+{
+ "frequency analysis": {
+  "score": 3.48,
+  "confidence": 0.22
+ },
+ "birthday attack": {
+  "score": 3.84,
+  "confidence": 0.38
+ },
+ "rainbow table": {
+  "score": 3.61,
+  "confidence": 0.52
+ },
+ "side-channel attack": {
+  "score": 2.6,
+  "confidence": 0.6
+ },
+ "Timing attack": {
+  "score": 3.26,
+  "confidence": 0.6
+ },
+ "man-in-the-middle": {
+  "score": 5.48,
+  "confidence": 0.7
+ },
+ "brute force": {
+  "score": 5.92,
+  "confidence": 0.8
+ },
+ "dictionary attack": {
+  "score": 4.89,
+  "confidence": 0.67
+ },
+ "known-plaintext attack": {
+  "score": 3.22,
+  "confidence": 0.54
+ },
+ "length extension attack": {
+  "score": 2.54,
+  "confidence": 0.62
+ },
+ "collision attack": {
+  "score": 3.88,
+  "confidence": 0.39
+ },
+ "padding oracle attack": {
+  "score": 2.65,
+  "confidence": 0.57
+ },
+ "linear cryptanalysis": {
+  "score": 1.66,
+  "confidence": 0.62
+ },
+ "differential cryptanalysis": {
+  "score": 2.47,
+  "confidence": 0.62
+ },
+ "chosen-ciphertext attack": {
+  "score": 2.63,
+  "confidence": 0.58
+ },
+ "BREACH": {
+  "score": 2.41,
+  "confidence": 0.6
+ },
+ "cold boot attack": {
+  "score": 2.26,
+  "confidence": 0.64
+ },
+ "chosen-plaintext attack": {
+  "score": 3.03,
+  "confidence": 0.6
+ },
+ "fault attack": {
+  "score": 1.75,
+  "confidence": 0.66
+ },
+ "evil maid attack": {
+  "score": 1.99,
+  "confidence": 0.64
+ },
+ "Kasiski examination": {
+  "score": 1.24,
+  "confidence": 0.75
+ },
+ "black-bag cryptanalysis": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "ciphertext-only attack": {
+  "score": 2.82,
+  "confidence": 0.47
+ },
+ "meet-in-the-middle attack": {
+  "score": 2.85,
+  "confidence": 0.5
+ },
+ "oracle attack": {
+  "score": 2.25,
+  "confidence": 0.61
+ },
+ "CRIME": {
+  "score": 2.21,
+  "confidence": 0.56
+ },
+ "Coppersmith's attack": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "downgrade attack": {
+  "score": 2.85,
+  "confidence": 0.5
+ },
+ "slide attack": {
+  "score": 0.96,
+  "confidence": 0.78
+ },
+ "boomerang attack": {
+  "score": 1.07,
+  "confidence": 0.76
+ },
+ "preimage attack": {
+  "score": 2.61,
+  "confidence": 0.58
+ },
+ "differential fault analysis": {
+  "score": 0.8,
+  "confidence": 0.76
+ },
+ "BEAST": {
+  "score": 2.22,
+  "confidence": 0.59
+ },
+ "Pollard's rho": {
+  "score": 1.68,
+  "confidence": 0.59
+ },
+ "partial-matching meet-in-the-middle attack": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "power analysis": {
+  "score": 1.59,
+  "confidence": 0.67
+ },
+ "FREAK": {
+  "score": 2.01,
+  "confidence": 0.47
+ },
+ "DROWN attack": {
+  "score": 2.17,
+  "confidence": 0.63
+ },
+ "Terrapin attack": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "Lucky Thirteen attack": {
+  "score": 1.27,
+  "confidence": 0.69
+ },
+ "Fluhrer, Mantin and Shamir attack": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "interpolation attack": {
+  "score": 0.89,
+  "confidence": 0.75
+ },
+ "rotational cryptanalysis": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "rebound attack": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "differential-linear attack": {
+  "score": 0.93,
+  "confidence": 0.75
+ },
+ "random number generator attack": {
+  "score": 2.24,
+  "confidence": 0.53
+ },
+ "acoustic cryptanalysis": {
+  "score": 0.96,
+  "confidence": 0.77
+ },
+ "correlation attack": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "Truncated differential cryptanalysis": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "Wiener's attack": {
+  "score": 1.14,
+  "confidence": 0.73
+ },
+ "Cache attack": {
+  "score": 1.71,
+  "confidence": 0.61
+ },
+ "Spectre": {
+  "score": 3.88,
+  "confidence": 0.38
+ },
+ "bit-flipping attack": {
+  "score": 2.63,
+  "confidence": 0.56
+ },
+ "POODLE": {
+  "score": 2.93,
+  "confidence": 0.56
+ },
+ "Meltdown": {
+  "score": 3.6,
+  "confidence": 0.5
+ },
+ "Rowhammer": {
+  "score": 2.29,
+  "confidence": 0.61
+ },
+ "Sweet32": {
+  "score": 1.41,
+  "confidence": 0.69
+ },
+ "Index calculus": {
+  "score": 1.1,
+  "confidence": 0.75
+ },
+ "Logjam": {
+  "score": 2.2,
+  "confidence": 0.62
+ },
+ "Flush+Reload": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "Prime+Probe": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "Electromagnetic analysis": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "Pohlig-Hellman attack": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "Hertzbleed": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "3-subset meet-in-the-middle attack": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "small subgroup confinement attack": {
+  "score": 1.29,
+  "confidence": 0.73
+ },
+ "related-key attack": {
+  "score": 1.62,
+  "confidence": 0.64
+ },
+ "biclique attack": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "impossible differential cryptanalysis": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "integral cryptanalysis": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "higher-order differential cryptanalysis": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "partitioning cryptanalysis": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "mod n cryptanalysis": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "known-key distinguishing attack": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "cube attack": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "Time/memory/data tradeoff attack": {
+  "score": 1.3,
+  "confidence": 0.69
+ },
+ "Unknown key-share attack": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "XSL attack": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Turingery": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Davies attack": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "gardening (cryptanalysis)": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "MDS attack": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "TAA attack": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "BHI attack": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "VMSCAPE attack": {
+  "score": 0.96,
+  "confidence": 0.54
+ },
+ "Bleichenbacher's attack": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "pre-play attack": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "Chosen-prefix collision attack": {
+  "score": 1.1,
+  "confidence": 0.73
+ },
+ "Invalid curve attack": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "Hellman time-memory tradeoff": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "Pollard's kangaroo": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "Joux multicollision attack": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Bellcore attack": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "Håstad's broadcast attack": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "Common modulus attack": {
+  "score": 1.28,
+  "confidence": 0.74
+ },
+ "Evict+Time": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "Franklin-Reiter related message attack": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Boneh-Durfee attack": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Yoyo attack": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Piret-Quisquater attack": {
+  "score": 0.2,
+  "confidence": 0.92
+ }
+}

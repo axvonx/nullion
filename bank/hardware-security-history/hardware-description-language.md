@@ -7,8 +7,6 @@ id: hardware-description-language · domain: hardware-security-history · status
 - VHDL | VHDL-2008 | VHDL-93 | VHSIC Hardware Description Language | VHDL-87 | VHDL-2002 | VHDL-2019 (auto)
 
 ## Works on my machine
-- SystemC
-- MyHDL
 - Handel-C
 
 ## Null pointer exception
@@ -17,6 +15,8 @@ id: hardware-description-language · domain: hardware-security-history · status
 ## Memory leak
 - HILO | HILO HDL (auto)
 - Hydra (auto)
+- SystemC (auto)
+- MyHDL (auto)
 
 ## Race condition
 - Bluespec | Bluespec BH | BSV | Bluespec SV (auto)

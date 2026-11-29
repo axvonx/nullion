@@ -6,8 +6,6 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: draft
 - Hyper-threading | SMT | Simultaneous Multithreading | Hyper-Threading Technology (auto)
 
 ## Works on my machine
-- TXT | Trusted Execution Technology
-- XOP | XOP instruction set
 - 3DNow!
 
 ## Null pointer exception
@@ -47,6 +45,8 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: draft
 
 ## Memory leak
 - ADX | Intel ADX | Multi-Precision Add-Carry Instruction Extensions (auto)
+- TXT | Trusted Execution Technology (auto)
+- XOP | XOP instruction set (auto)
 
 ## Race condition
 - EPT | Extended Page Tables | Intel EPT (auto)

@@ -7,7 +7,6 @@ id: proof-system · domain: data-graphics-algorithms · status: draft
 - Hoare logic | Hoare triples | Hoare calculus | Floyd-Hoare logic (auto)
 
 ## Works on my machine
-- Separation logic | Reynolds separation logic | Concurrent separation logic
 - Principia Mathematica
 
 ## Null pointer exception
@@ -95,6 +94,7 @@ id: proof-system · domain: data-graphics-algorithms · status: draft
 - Extensional type theory | ETT (auto)
 - Rely-guarantee logic (auto)
 - Extended Frege system (auto)
+- Separation logic | Reynolds separation logic | Concurrent separation logic (auto)
 
 ## Bit Flip
 - Cirquent calculus

@@ -3,42 +3,24 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: dr
 > Any named block or transcodable texture compression format used by GPUs or game engines.
 
 ## Off-by-one
-- ASTC | Adaptive scalable texture compression (auto)
 - DXT1 | BC1 | S3TC DXT1 | DXT (auto)
-- ETC2 (auto)
+- DXT5 (auto)
 
 ## Works on my machine
-- ETC1 | Ericsson Texture Compression | ETC
-- PVRTC | PowerVR Texture Compression
 - S3TC | S3 Texture Compression
 
 ## Null pointer exception
-- ATC | ATITC | Adreno Texture Compression | ATI Texture Compression (auto)
-- DXT3 | BC2 (auto)
-- DXT5 (auto)
 - BC3 (auto)
 - BC7 (auto)
-- EAC (auto)
+- ETC1 | Ericsson Texture Compression | ETC (auto)
+- ASTC | Adaptive scalable texture compression (auto)
 
 ## Memory leak
-- BC4 | ATI1N | LATC1 (auto)
-- BC5 | ATI2N (auto)
-- BC6H (auto)
-- QTC (auto)
-- UASTC (auto)
+- PVRTC | PowerVR Texture Compression (auto)
 
 ## Race condition
-- 3Dc (auto)
 - Basis Universal | BasisU (auto)
-- RGTC (auto)
-- LATC (auto)
-- Crunch (auto)
-- RGBE (auto)
-- GNF (auto)
-- DXT2 (auto)
-- DXT4 (auto)
-- DXN (auto)
-- CMPR (auto)
+- Morton-ordered block schemes (auto)
 
 ## Heisenbug
 - S2TC (auto)
@@ -48,7 +30,25 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: dr
 - RGBM (auto)
 - ETC1S (auto)
 - Neural Texture Compression | NTC (auto)
-- Morton-ordered block schemes (auto)
+- ETC2 (auto)
+- ATC | ATITC | Adreno Texture Compression | ATI Texture Compression (auto)
+- DXT3 | BC2 (auto)
+- EAC (auto)
+- BC4 | ATI1N | LATC1 (auto)
+- BC5 | ATI2N (auto)
+- BC6H (auto)
+- QTC (auto)
+- UASTC (auto)
+- 3Dc (auto)
+- RGTC (auto)
+- LATC (auto)
+- Crunch (auto)
+- RGBE (auto)
+- GNF (auto)
+- DXT2 (auto)
+- DXT4 (auto)
+- DXN (auto)
+- CMPR (auto)
 
 ## Bit Flip
 - FXT1

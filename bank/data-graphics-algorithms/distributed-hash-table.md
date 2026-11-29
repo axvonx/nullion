@@ -7,7 +7,6 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: draft
 - Chord | Chord DHT | Chord protocol (auto)
 
 ## Works on my machine
-- Koorde
 - Rendezvous hashing
 
 ## Null pointer exception
@@ -25,6 +24,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: draft
 - Cassandra token ring (auto)
 - OpenDHT (auto)
 - Hyperswarm (auto)
+- Maglev hashing | Maglev (auto)
 
 ## Heisenbug
 - Symphony (auto)
@@ -49,7 +49,6 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: draft
 - Viceroy (auto)
 - Tapestry | Tapestry DHT | OceanStore Tapestry (auto)
 - Skip Graphs (auto)
-- Maglev hashing | Maglev (auto)
 - Bounded-load consistent hashing (auto)
 - Pastry routing table (auto)
 - PAST (auto)
@@ -71,6 +70,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: draft
 - CFS | Cooperative File System (auto)
 - Overnet (auto)
 - Chord successor list (auto)
+- Koorde (auto)
 
 ## Bit Flip
 - Kelips

@@ -7,7 +7,6 @@ id: disassembler · domain: hardware-security-history · status: draft
 - IDA Pro | IDA | Interactive Disassembler (auto)
 
 ## Works on my machine
-- Binary Ninja
 - radare2 | r2 | radare
 
 ## Null pointer exception
@@ -26,6 +25,7 @@ id: disassembler · domain: hardware-security-history · status: draft
 - dotPeek | JetBrains dotPeek (auto)
 - Hopper | Hopper Disassembler (auto)
 - udis86 (auto)
+- Binary Ninja (auto)
 
 ## Memory leak
 - RetDec | Retargetable Decompiler (auto)
@@ -44,6 +44,7 @@ id: disassembler · domain: hardware-security-history · status: draft
 - Krakatau (auto)
 - bddisasm (auto)
 - Vineflower (auto)
+- Cutter | Cutter RE (auto)
 
 ## Heisenbug
 - Boomerang (auto)
@@ -70,7 +71,6 @@ id: disassembler · domain: hardware-security-history · status: draft
 - dexdump (auto)
 - pycdas (auto)
 - JD-Core (auto)
-- Cutter | Cutter RE (auto)
 - rellic (auto)
 - decompyle6 (auto)
 

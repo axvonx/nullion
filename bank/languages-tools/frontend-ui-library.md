@@ -11,8 +11,6 @@ id: frontend-ui-library · domain: languages-tools · status: draft
 
 ## Works on my machine
 - Backbone.Marionette | Marionette.js | Marionette
-- Alpine.js | Alpine
-- Atlaskit
 
 ## Null pointer exception
 - AngularJS | Angular.js | Angular | Angular 2 | Angular 17 | Angular 1 | AngularJS 1 (auto)
@@ -64,32 +62,34 @@ id: frontend-ui-library · domain: languages-tools · status: draft
 - Pure.css (auto)
 - Sencha Touch (auto)
 - Ractive.js | Ractive (auto)
+- Alpine.js | Alpine (auto)
+- Atlaskit (auto)
+- Mithril | Mithril.js (auto)
+- Riot | Riot.js (auto)
+- Stencil | Stencil.js (auto)
+- Ember | Ember.js (auto)
+- Knockout | Knockout.js (auto)
+- Dojo Toolkit | Dojo (auto)
+- Stimulus | Stimulus.js (auto)
+- Recoil | Recoil.js (auto)
 
 ## Race condition
 - Hyperapp (auto)
+- Inferno | Inferno.js (auto)
+- Emotion | Emotion.js (auto)
 
 ## Heisenbug
 - Angular Gridster (auto)
 - Awesomplete (auto)
 - CHUI (auto)
-- Mithril | Mithril.js (auto)
-- Riot | Riot.js (auto)
-- Inferno | Inferno.js (auto)
 - Lit (auto)
 - YUI | Yahoo UI (auto)
-- Stencil | Stencil.js (auto)
 - Shoelace | Web Awesome (auto)
-- Ember | Ember.js (auto)
-- Knockout | Knockout.js (auto)
 - Preact | Preact.js (auto)
 - Remix (auto)
-- Dojo Toolkit | Dojo (auto)
 - Chosen | Chosen.js (auto)
-- Stimulus | Stimulus.js (auto)
-- Emotion | Emotion.js (auto)
 - Astro (auto)
 - Polymer (auto)
-- Recoil | Recoil.js (auto)
 
 ## Bit Flip
 - ChocolateChip-JS

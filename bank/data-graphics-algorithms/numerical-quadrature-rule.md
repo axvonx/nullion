@@ -6,9 +6,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: dra
 - trapezoidal rule | trapezoid rule | trapezium rule | trapezoidal | trapezoid (auto)
 
 ## Works on my machine
-- sparse-grid quadrature
 - tanh–sinh quadrature | tanh-sinh quadrature
-- van den Bos quadrature | van den Bos rule
 
 ## Null pointer exception
 - Gauss–Legendre quadrature | Gauss-Legendre quadrature | Gauss–Legendre | Legendre quadrature (auto)
@@ -74,6 +72,8 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: dra
 - Gauss–Gegenbauer quadrature | Gegenbauer quadrature (auto)
 - Gauss–Chebyshev quadrature of the second kind (auto)
 - Fejér's second rule (auto)
+- sparse-grid quadrature (auto)
+- van den Bos quadrature | van den Bos rule (auto)
 
 ## Bit Flip
 - exp–sinh quadrature | exp-sinh quadrature

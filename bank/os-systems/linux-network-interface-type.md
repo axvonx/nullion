@@ -7,8 +7,6 @@ id: linux-network-interface-type · domain: os-systems · status: draft
 - loopback | loopback interface | local loopback (auto)
 
 ## Works on my machine
-- netdevsim
-- amt
 - plip
 
 ## Null pointer exception
@@ -80,6 +78,8 @@ id: linux-network-interface-type · domain: os-systems · status: draft
 - ERSPAN | encapsulated remote switched port analyzer (auto)
 - AX.25 (auto)
 - Frame relay (auto)
+- netdevsim (auto)
+- amt (auto)
 
 ## Bit Flip
 - eql

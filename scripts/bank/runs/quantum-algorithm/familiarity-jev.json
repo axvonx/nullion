@@ -1,0 +1,234 @@
+{
+ "Shor's algorithm": {
+  "score": 3.95,
+  "confidence": 0.34
+ },
+ "Grover's algorithm": {
+  "score": 3.71,
+  "confidence": 0.28
+ },
+ "Quantum Fourier transform": {
+  "score": 2.09,
+  "confidence": 0.64
+ },
+ "Quantum phase estimation": {
+  "score": 1.78,
+  "confidence": 0.63
+ },
+ "Simon's algorithm": {
+  "score": 1.66,
+  "confidence": 0.62
+ },
+ "HHL": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "Quantum approximate optimization algorithm": {
+  "score": 1.36,
+  "confidence": 0.72
+ },
+ "Deutsch's algorithm": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "Quantum counting": {
+  "score": 1.0,
+  "confidence": 0.79
+ },
+ "Amplitude amplification": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "Quantum walk search": {
+  "score": 1.01,
+  "confidence": 0.78
+ },
+ "Deutsch–Jozsa algorithm": {
+  "score": 1.75,
+  "confidence": 0.65
+ },
+ "Bernstein–Vazirani algorithm": {
+  "score": 1.02,
+  "confidence": 0.79
+ },
+ "Amplitude estimation": {
+  "score": 1.39,
+  "confidence": 0.72
+ },
+ "Shor's discrete logarithm algorithm": {
+  "score": 1.74,
+  "confidence": 0.57
+ },
+ "Quantum linear systems algorithm": {
+  "score": 0.85,
+  "confidence": 0.77
+ },
+ "Dürr–Høyer algorithm": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Quantum singular value transformation": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "VQE": {
+  "score": 1.42,
+  "confidence": 0.69
+ },
+ "Continuous-time quantum walk": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "Quantum period finding": {
+  "score": 1.52,
+  "confidence": 0.64
+ },
+ "Iterative phase estimation": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "Trotter-based simulation": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "BBHT algorithm": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Iterative amplitude estimation": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "Maximum likelihood amplitude estimation": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Quantum principal component analysis": {
+  "score": 0.71,
+  "confidence": 0.76
+ },
+ "Jordan's gradient algorithm": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Linear combination of unitaries": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Ambainis element distinctness algorithm": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Childs–Goldstone spatial search": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "Magniez–Santha–Szegedy algorithm": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "Variational quantum factoring": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Variational quantum imaginary time evolution": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "ADAPT-VQE": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Subspace-search VQE": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "Krylov quantum diagonalization": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "Quantum mean estimation": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "Oblivious amplitude amplification": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Quantum Metropolis sampling": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Kuperberg's algorithm": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "Regev's factoring algorithm": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Ekerå–Håstad algorithm": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Rodeo algorithm": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Robust phase estimation": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "Grover adaptive search": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "Szegedy quantum walk": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "qDRIFT": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Qubitization": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "Variational quantum deflation": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Variational quantum state diagonalization": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Variational quantum linear solver": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Quantum eigenvalue transformation of unitary matrices": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "Quantum signal processing": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Quantum backtracking": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Fixed-point amplitude amplification": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Variational quantum thermalizer": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Childs–Kothari–Somma algorithm": {
+  "score": 0.23,
+  "confidence": 0.89
+ }
+}

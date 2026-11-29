@@ -15,8 +15,6 @@ id: design-pattern · domain: languages-tools · status: draft
 - Observer | Observer pattern | Observer design pattern (auto)
 
 ## Works on my machine
-- Monostate
-- Multiton
 - Curiously Recurring Template Pattern | CRTP
 
 ## Null pointer exception
@@ -90,6 +88,8 @@ id: design-pattern · domain: languages-tools · status: draft
 - View Helper (auto)
 - Double Dispatch (auto)
 - Presentation Model (auto)
+- Multiton (auto)
+- Thread-Specific Storage | Thread-Local Storage (auto)
 
 ## Race condition
 - Identity Map (auto)
@@ -98,6 +98,7 @@ id: design-pattern · domain: languages-tools · status: draft
 - Model-View-Intent | MVI (auto)
 - Naked Objects (auto)
 - Write-Ahead Log | WAL (auto)
+- Monostate (auto)
 
 ## Heisenbug
 - Factory Kit (auto)
@@ -134,7 +135,6 @@ id: design-pattern · domain: languages-tools · status: draft
 - Subclass Sandbox (auto)
 - Table Module (auto)
 - Template View (auto)
-- Thread-Specific Storage | Thread-Local Storage (auto)
 - Tolerant Reader (auto)
 - Type Object (auto)
 - Abstract Document (auto)

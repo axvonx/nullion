@@ -7,15 +7,14 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: dra
 
 ## Works on my machine
 - Simplex noise | simplex | Ken Perlin simplex | webgl-noise | Ashima simplex noise
-- Worley noise | worley | Voronoi noise | voronoi | Steven Worley noise
-- Value noise | value | lattice value noise
 
 ## Null pointer exception
 - OpenSimplex | OpenSimplex noise (auto)
 - fBm | fractal Brownian motion | fractal noise | fBm noise | fractional Brownian motion (auto)
 - cellular noise | cellular | Cell Noise (auto)
 - Gradient noise (auto)
-- Gabor noise | Gabor | Lagae Gabor noise (auto)
+- Worley noise | worley | Voronoi noise | voronoi | Steven Worley noise (auto)
+- Value noise | value | lattice value noise (auto)
 
 ## Heisenbug
 - OpenSimplex2S (auto)
@@ -31,6 +30,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: dra
 - Hybrid multifractal (auto)
 - Blender Original (auto)
 - Multifractal (auto)
+- Gabor noise | Gabor | Lagae Gabor noise (auto)
 
 ## Bit Flip
 - psrdnoise | psrdnoise2D

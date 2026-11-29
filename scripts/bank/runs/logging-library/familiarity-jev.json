@@ -1,0 +1,282 @@
+{
+ "log4j": {
+  "score": 4.41,
+  "confidence": 0.64
+ },
+ "Serilog": {
+  "score": 2.24,
+  "confidence": 0.72
+ },
+ "winston": {
+  "score": 3.32,
+  "confidence": 0.57
+ },
+ "logrus": {
+  "score": 2.49,
+  "confidence": 0.66
+ },
+ "Monolog": {
+  "score": 2.48,
+  "confidence": 0.65
+ },
+ "spdlog": {
+  "score": 2.24,
+  "confidence": 0.7
+ },
+ "Python logging module": {
+  "score": 4.61,
+  "confidence": 0.59
+ },
+ "Logback": {
+  "score": 3.3,
+  "confidence": 0.59
+ },
+ "NLog": {
+  "score": 2.32,
+  "confidence": 0.69
+ },
+ "zap": {
+  "score": 2.82,
+  "confidence": 0.62
+ },
+ "java.util.logging": {
+  "score": 2.79,
+  "confidence": 0.49
+ },
+ "PEAR Log": {
+  "score": 0.97,
+  "confidence": 0.78
+ },
+ "Logbook": {
+  "score": 1.29,
+  "confidence": 0.66
+ },
+ "SLF4J": {
+  "score": 3.5,
+  "confidence": 0.53
+ },
+ "log4cplus": {
+  "score": 1.24,
+  "confidence": 0.76
+ },
+ "Log::Log4perl": {
+  "score": 1.65,
+  "confidence": 0.62
+ },
+ "Log::Any": {
+  "score": 0.98,
+  "confidence": 0.73
+ },
+ "pino": {
+  "score": 2.61,
+  "confidence": 0.6
+ },
+ "log": {
+  "score": 3.02,
+  "confidence": 0.38
+ },
+ "structlog": {
+  "score": 1.62,
+  "confidence": 0.66
+ },
+ "slog": {
+  "score": 2.17,
+  "confidence": 0.35
+ },
+ "tracing": {
+  "score": 1.24,
+  "confidence": 0.64
+ },
+ "fern": {
+  "score": 1.81,
+  "confidence": 0.34
+ },
+ "Semantic Logger": {
+  "score": 1.26,
+  "confidence": 0.76
+ },
+ "Microsoft.Extensions.Logging": {
+  "score": 2.62,
+  "confidence": 0.57
+ },
+ "JBoss LogManager": {
+  "score": 1.28,
+  "confidence": 0.74
+ },
+ "Log::Dispatch": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "Horde_Log": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "log4net": {
+  "score": 2.72,
+  "confidence": 0.57
+ },
+ "tinylog": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "zerolog": {
+  "score": 2.02,
+  "confidence": 0.7
+ },
+ "env_logger": {
+  "score": 1.97,
+  "confidence": 0.48
+ },
+ "log4js": {
+  "score": 2.39,
+  "confidence": 0.64
+ },
+ "Boost.Log": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "Flogger": {
+  "score": 1.17,
+  "confidence": 0.66
+ },
+ "Eliot": {
+  "score": 2.92,
+  "confidence": 0.0
+ },
+ "klog": {
+  "score": 1.56,
+  "confidence": 0.46
+ },
+ "flexi_logger": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "log4rs": {
+  "score": 1.75,
+  "confidence": 0.51
+ },
+ "loglevel": {
+  "score": 2.0,
+  "confidence": 0.43
+ },
+ "consola": {
+  "score": 2.54,
+  "confidence": 0.46
+ },
+ "Easylogging++": {
+  "score": 1.26,
+  "confidence": 0.76
+ },
+ "lager": {
+  "score": 2.06,
+  "confidence": 0.24
+ },
+ "scala-logging": {
+  "score": 1.38,
+  "confidence": 0.74
+ },
+ "log4cxx": {
+  "score": 1.98,
+  "confidence": 0.48
+ },
+ "log4shib": {
+  "score": 1.42,
+  "confidence": 0.27
+ },
+ "Avalon LogKit": {
+  "score": 0.84,
+  "confidence": 0.59
+ },
+ "log4cpp": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "Log::LogLite": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "Twiggy": {
+  "score": 0.73,
+  "confidence": 0.63
+ },
+ "rlog": {
+  "score": 1.47,
+  "confidence": 0.5
+ },
+ "vanessa_logger": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "liblogging": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "loguru": {
+  "score": 2.04,
+  "confidence": 0.73
+ },
+ "glog": {
+  "score": 2.41,
+  "confidence": 0.6
+ },
+ "Bunyan": {
+  "score": 2.14,
+  "confidence": 0.72
+ },
+ "osgi-service-log": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "tslog": {
+  "score": 1.18,
+  "confidence": 0.76
+ },
+ "plog": {
+  "score": 1.0,
+  "confidence": 0.66
+ },
+ "Log4r": {
+  "score": 1.15,
+  "confidence": 0.68
+ },
+ "logr": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "go-kit/log": {
+  "score": 1.68,
+  "confidence": 0.62
+ },
+ "seelog": {
+  "score": 1.27,
+  "confidence": 0.76
+ },
+ "hclog": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "NanoLog": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "quill": {
+  "score": 1.43,
+  "confidence": 0.56
+ },
+ "g3log": {
+  "score": 1.22,
+  "confidence": 0.76
+ },
+ "zlog": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "log4c": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "LuaLogging": {
+  "score": 0.71,
+  "confidence": 0.76
+ }
+}

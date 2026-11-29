@@ -3,79 +3,51 @@ id: cryptographic-attack · domain: hardware-security-history · status: draft
 > a named attack that breaks or weakens a cryptographic algorithm, protocol or implementation.
 
 ## Off-by-one
-- frequency analysis | letter frequency analysis | frequency attack (auto)
-- birthday attack | birthday paradox attack | birthday paradox (auto)
-- rainbow table | rainbow tables | rainbow table attack (auto)
-- side-channel attack | side-channel analysis | SCA (auto)
-- Timing attack | timing side-channel attack (auto)
 - man-in-the-middle | MITM (auto)
+- brute force | brute-force attack | exhaustive key search (auto)
+- dictionary attack | wordlist attack | password dictionary attack (auto)
 
 ## Works on my machine
-- Kasiski examination
-- black-bag cryptanalysis
 - rubber-hose cryptanalysis
 
 ## Null pointer exception
-- brute force | brute-force attack | exhaustive key search (auto)
-- dictionary attack | wordlist attack | password dictionary attack (auto)
 - known-plaintext attack | known plaintext (auto)
 - length extension attack | hash length extension attack | length extension (auto)
 - collision attack | hash collision attack | collision attacks (auto)
 - padding oracle attack | padding oracle | padding oracle attacks (auto)
-- linear cryptanalysis | linear attack | linear cryptanalysis attack (auto)
 - differential cryptanalysis | differential attack | differential cryptanalysis attack (auto)
 - chosen-ciphertext attack | chosen ciphertext (auto)
 - BREACH | BREACH attack (auto)
 - cold boot attack | cold boot (auto)
 - chosen-plaintext attack | chosen plaintext (auto)
-- fault attack | fault injection attack | fault injection (auto)
-- evil maid attack | evil maid (auto)
-
-## Memory leak
+- frequency analysis | letter frequency analysis | frequency attack (auto)
+- birthday attack | birthday paradox attack | birthday paradox (auto)
+- rainbow table | rainbow tables | rainbow table attack (auto)
+- side-channel attack | side-channel analysis | SCA (auto)
+- Timing attack | timing side-channel attack (auto)
 - ciphertext-only attack | ciphertext-only (auto)
 - meet-in-the-middle attack | meet-in-the-middle (auto)
 - oracle attack (auto)
 - CRIME (auto)
-- Coppersmith's attack (auto)
 - downgrade attack | protocol downgrade attack | protocol downgrade (auto)
-- slide attack | sliding attack (auto)
-- boomerang attack (auto)
 - preimage attack (auto)
-- differential fault analysis | DFA (auto)
 - BEAST (auto)
-- Pollard's rho (auto)
-
-## Race condition
-- partial-matching meet-in-the-middle attack (auto)
-- power analysis | differential power analysis | simple power analysis | DPA (auto)
 - FREAK (auto)
 - DROWN attack | DROWN (auto)
-- Terrapin attack (auto)
-- Lucky Thirteen attack | Lucky Thirteen (auto)
-- Fluhrer, Mantin and Shamir attack | FMS attack (auto)
-- interpolation attack (auto)
-- rotational cryptanalysis (auto)
-- rebound attack (auto)
-- differential-linear attack (auto)
 - random number generator attack (auto)
-- acoustic cryptanalysis (auto)
-- correlation attack (auto)
-- Truncated differential cryptanalysis (auto)
-- Wiener's attack | Wiener attack (auto)
-- Cache attack (auto)
 - Spectre | Spectre attack (auto)
 - bit-flipping attack (auto)
 - POODLE | POODLE attack (auto)
 - Meltdown | Meltdown attack (auto)
 - Rowhammer (auto)
-- Sweet32 (auto)
-- Index calculus (auto)
 - Logjam (auto)
-- Flush+Reload | Flush and Reload (auto)
-- Prime+Probe | Prime and Probe (auto)
-- Electromagnetic analysis | EM analysis | EMA (auto)
-- Pohlig-Hellman attack (auto)
-- Hertzbleed (auto)
+
+## Memory leak
+- power analysis | differential power analysis | simple power analysis | DPA (auto)
+
+## Race condition
+- evil maid attack | evil maid (auto)
+- Pollard's rho (auto)
 
 ## Heisenbug
 - 3-subset meet-in-the-middle attack (auto)
@@ -114,6 +86,34 @@ id: cryptographic-attack · domain: hardware-security-history · status: draft
 - Boneh-Durfee attack (auto)
 - Yoyo attack (auto)
 - Piret-Quisquater attack (auto)
+- linear cryptanalysis | linear attack | linear cryptanalysis attack (auto)
+- fault attack | fault injection attack | fault injection (auto)
+- Kasiski examination (auto)
+- black-bag cryptanalysis (auto)
+- Coppersmith's attack (auto)
+- slide attack | sliding attack (auto)
+- boomerang attack (auto)
+- differential fault analysis | DFA (auto)
+- partial-matching meet-in-the-middle attack (auto)
+- Terrapin attack (auto)
+- Lucky Thirteen attack | Lucky Thirteen (auto)
+- Fluhrer, Mantin and Shamir attack | FMS attack (auto)
+- interpolation attack (auto)
+- rotational cryptanalysis (auto)
+- rebound attack (auto)
+- differential-linear attack (auto)
+- acoustic cryptanalysis (auto)
+- correlation attack (auto)
+- Truncated differential cryptanalysis (auto)
+- Wiener's attack | Wiener attack (auto)
+- Cache attack (auto)
+- Sweet32 (auto)
+- Index calculus (auto)
+- Flush+Reload | Flush and Reload (auto)
+- Prime+Probe | Prime and Probe (auto)
+- Electromagnetic analysis | EM analysis | EMA (auto)
+- Pohlig-Hellman attack (auto)
+- Hertzbleed (auto)
 
 ## Bit Flip
 - Bar mitzvah attack

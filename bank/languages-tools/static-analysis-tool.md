@@ -8,8 +8,6 @@ id: static-analysis-tool · domain: languages-tools · status: draft
 
 ## Works on my machine
 - Sparse
-- Coccinelle
-- Splint
 
 ## Null pointer exception
 - PMD | PMD Source Code Analyzer (auto)
@@ -75,6 +73,9 @@ id: static-analysis-tool · domain: languages-tools · status: draft
 - C Bounded Model Checker | CBMC (auto)
 - CppDepend (auto)
 - Ikos (auto)
+- Coccinelle (auto)
+- Splint (auto)
+- kondo | clj-kondo (auto)
 
 ## Heisenbug
 - Astrée | Astree (auto)
@@ -101,7 +102,6 @@ id: static-analysis-tool · domain: languages-tools · status: draft
 - JArchitect (auto)
 - guarddog (auto)
 - EmmyLua Analyzer | EmmyLua (auto)
-- kondo | clj-kondo (auto)
 - deptry (auto)
 - Saturn (auto)
 - Zoncolan | Facebook Zoncolan (auto)

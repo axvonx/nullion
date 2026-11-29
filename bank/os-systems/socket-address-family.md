@@ -5,40 +5,27 @@ id: socket-address-family · domain: os-systems · status: draft
 ## Off-by-one
 - AF_UNIX | Unix domain | Unix domain socket | AF_LOCAL | PF_UNIX | unix (auto)
 - AF_INET | IPv4 | PF_INET | inet | Internet (auto)
-- AF_INET6 | IPv6 | PF_INET6 | inet6 (auto)
 
 ## Works on my machine
-- AF_NETLINK | netlink | netlink family | PF_NETLINK | Linux netlink
 - AF_ALG | PF_ALG
-- AF_XDP | xdp | PF_XDP
 
 ## Null pointer exception
-- AF_PACKET | packet family | PF_PACKET | Linux packet (auto)
-- AF_BLUETOOTH | bluetooth | PF_BLUETOOTH (auto)
-- AF_CAN | PF_CAN | SocketCAN (auto)
-- AF_VSOCK | vm_sockets | PF_VSOCK | vsock (auto)
-- AF_KEY | pfkeyv2 | PF_KEY (auto)
-- AF_ROUTE | PF_ROUTE | routing socket (auto)
-- AF_IPX | PF_IPX | Novell IPX | IPX (auto)
-- AF_LINK | PF_LINK (auto)
+- AF_INET6 | IPv6 | PF_INET6 | inet6 (auto)
+- AF_OSI | PF_OSI (auto)
 
 ## Memory leak
-- AF_X25 | x25 | PF_X25 (auto)
-- AF_APPLETALK | atalk | PF_APPLETALK (auto)
-- AF_DECnet | PF_DECnet | DECnet (auto)
-- AF_ISDN | PF_ISDN (auto)
-- AF_SNA | SNA | PF_SNA (auto)
+- AF_BLUETOOTH | bluetooth | PF_BLUETOOTH (auto)
+- AF_CAN | PF_CAN | SocketCAN (auto)
+- AF_NETLINK | netlink | netlink family | PF_NETLINK | Linux netlink (auto)
+- AF_NFC | nfc | PF_NFC | Near Field Communication (auto)
+- AF_NETBIOS | NetBIOS (auto)
 
 ## Race condition
-- AF_AX25 | ax25 | PF_AX25 (auto)
-- AF_TIPC | tipc | PF_TIPC | Transparent Inter-Process Communication (auto)
-- AF_RDS | rds | Reliable Datagram Sockets | PF_RDS (auto)
-- AF_SMC | smc | PF_SMC | Shared Memory Communications (auto)
 - AF_IEEE802154 | ieee802154 | PF_IEEE802154 | 802.15.4 (auto)
-- AF_NFC | nfc | PF_NFC | Near Field Communication (auto)
 - AF_IRDA | IrDA | PF_IRDA (auto)
-- AF_HYPERV | Hyper-V sockets (auto)
-- AF_CCITT | CCITT (auto)
+- AF_PPPOX | PF_PPPOX | PPPoX (auto)
+- AF_ATM | PF_ATM (auto)
+- AF_NETGRAPH | PF_NETGRAPH | Netgraph (auto)
 
 ## Heisenbug
 - AF_RXRPC | rxrpc | PF_RXRPC (auto)
@@ -49,7 +36,6 @@ id: socket-address-family · domain: os-systems · status: draft
 - AF_NETROM | NET/ROM | PF_NETROM (auto)
 - AF_ROSE | PF_ROSE (auto)
 - AF_ECONET | PF_ECONET | Econet (auto)
-- AF_PPPOX | PF_PPPOX | PPPoX (auto)
 - AF_CAIF | PF_CAIF (auto)
 - AF_NETBEUI | NetBEUI (auto)
 - AF_WANPIPE | PF_WANPIPE (auto)
@@ -57,22 +43,36 @@ id: socket-address-family · domain: os-systems · status: draft
 - AF_NDRV | PF_NDRV (auto)
 - AF_SYSTEM | PF_SYSTEM (auto)
 - AF_BTH (auto)
-- AF_NETBIOS | NetBIOS (auto)
 - AF_ATMPVC | PF_ATMPVC | ATM PVC (auto)
 - AF_ATMSVC | PF_ATMSVC | ATM SVC (auto)
-- AF_ATM | PF_ATM (auto)
 - AF_NATM | PF_NATM | Native ATM (auto)
 - AF_ECMA (auto)
 - AF_PUP | PF_PUP (auto)
 - AF_NS | PF_NS | XNS (auto)
-- AF_OSI | PF_OSI (auto)
 - AF_HYLINK | PF_HYLINK (auto)
 - AF_IMPLINK | PF_IMPLINK (auto)
 - AF_LAT | PF_LAT | Local Area Transport (auto)
 - AF_DLI | PF_DLI (auto)
 - AF_CHAOS | PF_CHAOS | CHAOSnet (auto)
-- AF_NETGRAPH | PF_NETGRAPH | Netgraph (auto)
 - AF_ASH (auto)
+- AF_PACKET | packet family | PF_PACKET | Linux packet (auto)
+- AF_VSOCK | vm_sockets | PF_VSOCK | vsock (auto)
+- AF_KEY | pfkeyv2 | PF_KEY (auto)
+- AF_ROUTE | PF_ROUTE | routing socket (auto)
+- AF_IPX | PF_IPX | Novell IPX | IPX (auto)
+- AF_LINK | PF_LINK (auto)
+- AF_XDP | xdp | PF_XDP (auto)
+- AF_X25 | x25 | PF_X25 (auto)
+- AF_APPLETALK | atalk | PF_APPLETALK (auto)
+- AF_DECnet | PF_DECnet | DECnet (auto)
+- AF_ISDN | PF_ISDN (auto)
+- AF_SNA | SNA | PF_SNA (auto)
+- AF_AX25 | ax25 | PF_AX25 (auto)
+- AF_TIPC | tipc | PF_TIPC | Transparent Inter-Process Communication (auto)
+- AF_RDS | rds | Reliable Datagram Sockets | PF_RDS (auto)
+- AF_SMC | smc | PF_SMC | Shared Memory Communications (auto)
+- AF_HYPERV | Hyper-V sockets (auto)
+- AF_CCITT | CCITT (auto)
 
 ## Bit Flip
 - AF_QIPCRTR | qrtr | PF_QIPCRTR

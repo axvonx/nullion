@@ -7,8 +7,6 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: draft
 - Recursive descent parser | recursive descent | recursive descent parsing | descent parsing (auto)
 
 ## Works on my machine
-- Earley parser | Earley | Earley parsing | Earley algorithm
-- Packrat parser | packrat parsing
 - Shunting yard algorithm | shunting-yard
 
 ## Null pointer exception
@@ -25,6 +23,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: draft
 
 ## Race condition
 - Marpa | Marpa parser | Marpa algorithm (auto)
+- Earley parser | Earley | Earley parsing | Earley algorithm (auto)
 
 ## Heisenbug
 - Tail recursive parser (auto)
@@ -49,6 +48,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: draft
 - Kasami's algorithm (auto)
 - Parsing with derivatives | Derivative parsing | Brzozowski derivative parsing (auto)
 - IELR(1) parsing | IELR | IELR(1) parser | Inadequacy elimination LR (auto)
+- Packrat parser | packrat parsing (auto)
 
 ## Bit Flip
 - GLL parser | GLL parsing

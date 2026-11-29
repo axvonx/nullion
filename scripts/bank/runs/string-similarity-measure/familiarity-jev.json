@@ -1,0 +1,230 @@
+{
+ "Jaro-Winkler": {
+  "score": 2.29,
+  "confidence": 0.7
+ },
+ "Jaccard index": {
+  "score": 3.19,
+  "confidence": 0.56
+ },
+ "Levenshtein distance": {
+  "score": 4.86,
+  "confidence": 0.69
+ },
+ "Hamming distance": {
+  "score": 3.93,
+  "confidence": 0.42
+ },
+ "Cosine similarity": {
+  "score": 4.01,
+  "confidence": 0.44
+ },
+ "Needleman-Wunsch": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "Smith-Waterman": {
+  "score": 1.44,
+  "confidence": 0.69
+ },
+ "Tversky index": {
+  "score": 1.26,
+  "confidence": 0.74
+ },
+ "Monge-Elkan": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "Damerau-Levenshtein distance": {
+  "score": 2.58,
+  "confidence": 0.59
+ },
+ "Indel distance": {
+  "score": 1.56,
+  "confidence": 0.63
+ },
+ "Jaro": {
+  "score": 2.28,
+  "confidence": 0.7
+ },
+ "LCSseq": {
+  "score": 3.26,
+  "confidence": 0.32
+ },
+ "Overlap coefficient": {
+  "score": 1.32,
+  "confidence": 0.74
+ },
+ "Sorensen-Dice coefficient": {
+  "score": 2.47,
+  "confidence": 0.63
+ },
+ "Editex": {
+  "score": 2.66,
+  "confidence": 0.4
+ },
+ "q-gram distance": {
+  "score": 1.4,
+  "confidence": 0.72
+ },
+ "Longest common substring": {
+  "score": 3.13,
+  "confidence": 0.39
+ },
+ "Optimal string alignment distance": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "Gotoh's algorithm": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "Soft TF-IDF": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "Sift4": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "Bag distance": {
+  "score": 1.12,
+  "confidence": 0.75
+ },
+ "Ochiai coefficient": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "Kulczynski coefficient": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "Bray-Curtis dissimilarity": {
+  "score": 1.0,
+  "confidence": 0.75
+ },
+ "Soft cosine measure": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "strcmp95": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "Spectrum kernel": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "String subsequence kernel": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Greedy string tiling": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Simple matching coefficient": {
+  "score": 1.57,
+  "confidence": 0.66
+ },
+ "Lee distance": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "Normalized compression distance": {
+  "score": 0.96,
+  "confidence": 0.8
+ },
+ "Gotoh's affine-gap alignment": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Braun-Blanquet coefficient": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Ruzicka similarity": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Normalized information distance": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "Sokal-Sneath coefficient": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Mismatch kernel": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Local alignment kernel": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "Lowrance-Wagner distance": {
+  "score": 1.73,
+  "confidence": 0.45
+ },
+ "Compression-based dissimilarity measure": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Lempel-Ziv Jaccard distance": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Kondrak n-gram similarity": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "Shapira-Storer edit distance with moves": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "Waterman-Eggert": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "Profile kernel": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "Chapman mean length": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Chapman length deviation": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "Mongeau-Sankoff distance": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Weighted degree kernel": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "Russell-Rao coefficient": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Sokal-Michener coefficient": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "Hamann coefficient": {
+  "score": 1.59,
+  "confidence": 0.45
+ },
+ "Forbes coefficient": {
+  "score": 0.9,
+  "confidence": 0.67
+ },
+ "Waterman-Smith-Beyer": {
+  "score": 0.93,
+  "confidence": 0.68
+ }
+}

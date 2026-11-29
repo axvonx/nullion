@@ -7,9 +7,7 @@ id: defunct-computer-company · domain: hardware-security-history · status: dra
 - Atari Corporation | Atari | Atari Corp (auto)
 
 ## Works on my machine
-- Cyrix | Cyrix Corporation
 - Acorn Computers | Acorn | Acorn Computer
-- Inmos
 
 ## Null pointer exception
 - 3Com | 3Com Corporation | 3Com Corp (auto)
@@ -33,6 +31,7 @@ id: defunct-computer-company · domain: hardware-security-history · status: dra
 - Hayes Microcomputer Products | Hayes | Hayes Microcomputer (auto)
 - 3dfx Interactive | 3dfx (auto)
 - Ad Lib (auto)
+- Cyrix | Cyrix Corporation (auto)
 
 ## Memory leak
 - Adaptec (auto)
@@ -533,6 +532,7 @@ id: defunct-computer-company · domain: hardware-security-history · status: dra
 - SynOptics (auto)
 - Wellfleet Communications | Wellfleet (auto)
 - Xsigo Systems | Xsigo (auto)
+- Inmos (auto)
 
 ## Bit Flip
 - Foonly

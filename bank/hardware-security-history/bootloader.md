@@ -6,8 +6,6 @@ id: bootloader · domain: hardware-security-history · status: draft
 - GRUB | grub2 | GNU GRUB | Grand Unified Bootloader (auto)
 
 ## Works on my machine
-- Petitboot
-- barebox
 - Clover
 
 ## Null pointer exception
@@ -31,6 +29,7 @@ id: bootloader · domain: hardware-security-history · status: draft
 - Limine | Limine Bootloader (auto)
 - OpenCore (auto)
 - m1n1 (auto)
+- barebox (auto)
 
 ## Heisenbug
 - rEFInd (auto)
@@ -74,6 +73,7 @@ id: bootloader · domain: hardware-security-history · status: draft
 - U-Boot SPL | Secondary Program Loader | SPL (auto)
 - MCUboot (auto)
 - iBoot (auto)
+- Petitboot (auto)
 
 ## Bit Flip
 - PALO

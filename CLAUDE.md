@@ -37,7 +37,7 @@ The owner's open review queue (content approvals, naming, writing, feel checks) 
   | Heisenbug | 8 |
   | Bit Flip | 13 |
 
-  - Works on my machine mirrors krillion's "Too Clever": the "obscure" pick everyone reaches for.
+  - Works on my machine mirrors krillion's "Too Clever": the "obscure" pick everyone reaches for (TempleOS, ENOTTY), not just a mid-depth name. One per question; a second only when two are equally iconic; never three (`WOMM_RULE` in `scripts/bank/pipeline.py`).
   - Bit Flip is exactly one hand-picked answer per question. Data loading enforces this.
 - **Layers** (in `src/core/layers.ts`):
   - Thresholds: Application 0, Runtime 3, Libraries 6, OS userspace 10, Kernel 15 (syscall boundary), Drivers 22, Firmware 31, Ring −1 42, Ring −2 58, Ring −3 91. Rebalanced 2026-11-26 after a player-profile simulation showed the old ones kept typical players above the syscall and made the rings near-unreachable.

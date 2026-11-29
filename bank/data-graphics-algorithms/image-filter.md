@@ -9,8 +9,6 @@ id: image-filter · domain: data-graphics-algorithms · status: draft
 
 ## Works on my machine
 - Bilateral filter
-- Guided filter
-- Wiener filter
 
 ## Null pointer exception
 - Gaussian blur | Gaussian filter | Gaussian smoothing | Gaussian blurring (auto)
@@ -42,6 +40,7 @@ id: image-filter · domain: data-graphics-algorithms · status: draft
 - Laplacian of Gaussian (auto)
 - Floyd-Steinberg | Floyd-Steinberg dithering (auto)
 - Bayer ordered dithering | Bayer dithering (auto)
+- Wiener filter (auto)
 
 ## Heisenbug
 - BlurPool (auto)
@@ -77,6 +76,7 @@ id: image-filter · domain: data-graphics-algorithms · status: draft
 - xBR (auto)
 - Stucki | Stucki dithering (auto)
 - Burkes dithering | Burkes (auto)
+- Guided filter (auto)
 
 ## Bit Flip
 - StackBlur

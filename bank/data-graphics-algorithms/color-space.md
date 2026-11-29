@@ -9,7 +9,6 @@ id: color-space · domain: data-graphics-algorithms · status: draft
 - Grayscale | Greyscale | Gray | Grey (auto)
 
 ## Works on my machine
-- CIELUV | CIE L*u*v* | Luv
 - Oklab | Oklab color space
 
 ## Null pointer exception
@@ -29,6 +28,7 @@ id: color-space · domain: data-graphics-algorithms · status: draft
 - Rec. 2020 | BT.2020 | ITU-R BT.2020 | itur_bt_2020 (auto)
 - Rec. 709 | BT.709 | ITU-R BT.709 | itur_bt_709 (auto)
 - YPbPr | YPrPb (auto)
+- CIELUV | CIE L*u*v* | Luv (auto)
 
 ## Heisenbug
 - Best RGB (auto)

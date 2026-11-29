@@ -7,9 +7,7 @@ id: profiler · domain: languages-tools · status: draft
 - Valgrind | valgrind tools | valgrind suite (auto)
 
 ## Works on my machine
-- offcputime
 - LatencyTOP
-- gperftools
 
 ## Null pointer exception
 - perf | Perf (Linux) | linux perf | perf tools (auto)
@@ -41,6 +39,7 @@ id: profiler · domain: languages-tools · status: draft
 - py-spy (auto)
 - async-profiler | asprof (auto)
 - Hotspot (auto)
+- gperftools (auto)
 
 ## Memory leak
 - SystemTap (auto)
@@ -90,6 +89,7 @@ id: profiler · domain: languages-tools · status: draft
 - Scalasca (auto)
 - Score-P (auto)
 - TAU | TAU Performance System (auto)
+- offcputime (auto)
 
 ## Bit Flip
 - AMD CodeAnalyst

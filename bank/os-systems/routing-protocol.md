@@ -4,49 +4,21 @@ id: routing-protocol · domain: os-systems · status: draft
 
 ## Off-by-one
 - RIP | Routing Information Protocol | RIPv2 (auto)
-- BGP | Border Gateway Protocol | BGP-4 (auto)
-- IS-IS | Intermediate System to Intermediate System (auto)
-- EIGRP | Enhanced Interior Gateway Routing Protocol | Enhanced IGRP (auto)
+- OSPF | Open Shortest Path First | OSPFv2 (auto)
 
 ## Works on my machine
-- OLSR | Optimized Link State Routing Protocol | Optimized Link State Routing
-- Babel | Babel (protocol) | Babel protocol | Babel routing protocol
 - B.A.T.M.A.N. | BATMAN | Better Approach To Mobile Adhoc Networking
 
 ## Null pointer exception
-- OSPF | Open Shortest Path First | OSPFv2 (auto)
-- IGRP | Interior Gateway Routing Protocol (auto)
-- AODV | Ad hoc On-Demand Distance Vector Routing | Ad hoc On-demand Distance Vector (auto)
-- DSDV | Destination-Sequenced Distance Vector routing | Destination-Sequenced Distance-Vector (auto)
-- DSR | Dynamic Source Routing (auto)
-- RPL | IPv6 Routing Protocol for Low-Power and Lossy Networks | Routing Protocol for Low-Power and Lossy Networks (auto)
-- PIM-SM | PIM Sparse Mode | Protocol Independent Multicast Sparse Mode (auto)
-- PIM | Protocol-Independent Multicast (auto)
-- RIPng | RIP next generation | RIP for IPv6 (auto)
-- MP-BGP | Multiprotocol BGP (auto)
+- BGP | Border Gateway Protocol | BGP-4 (auto)
+- IS-IS | Intermediate System to Intermediate System (auto)
+- EIGRP | Enhanced Interior Gateway Routing Protocol | Enhanced IGRP (auto)
+- OSPFv3 (auto)
 
 ## Memory leak
-- DVMRP | Distance Vector Multicast Routing Protocol (auto)
-- ZRP | Zone Routing Protocol (auto)
-- TORA | Temporally ordered routing algorithm (auto)
 - DYMO (auto)
-- GPSR | Greedy Perimeter Stateless Routing | Greedy Perimeter Stateless Routing in Wireless Networks (auto)
-- EGP | Exterior Gateway Protocol (auto)
-- MOSPF (auto)
-- IDRP | Inter-Domain Routing Protocol (auto)
-- OSPFv3 (auto)
-- PIM-DM (auto)
-
-## Race condition
-- MSDP | Multicast Source Discovery Protocol (auto)
-- PNNI | Private Network-to-Network Interface (auto)
-- NLSP | NetWare Link Services Protocol (auto)
-- LEACH | Low-Energy Adaptive Clustering Hierarchy (auto)
+- Babel | Babel (protocol) | Babel protocol | Babel routing protocol (auto)
 - RTMP | Routing Table Maintenance Protocol (auto)
-- Directed Diffusion (auto)
-- SRv6 | Segment Routing over IPv6 (auto)
-- SR-MPLS | Segment Routing over MPLS (auto)
-- OLSRv2 (auto)
 
 ## Heisenbug
 - HSLS | Hazy Sighted Link State Routing Protocol (auto)
@@ -88,6 +60,32 @@ id: routing-protocol · domain: os-systems · status: draft
 - MAODV (auto)
 - GEAR (auto)
 - ZHLS (auto)
+- IGRP | Interior Gateway Routing Protocol (auto)
+- AODV | Ad hoc On-Demand Distance Vector Routing | Ad hoc On-demand Distance Vector (auto)
+- DSDV | Destination-Sequenced Distance Vector routing | Destination-Sequenced Distance-Vector (auto)
+- DSR | Dynamic Source Routing (auto)
+- RPL | IPv6 Routing Protocol for Low-Power and Lossy Networks | Routing Protocol for Low-Power and Lossy Networks (auto)
+- PIM-SM | PIM Sparse Mode | Protocol Independent Multicast Sparse Mode (auto)
+- PIM | Protocol-Independent Multicast (auto)
+- RIPng | RIP next generation | RIP for IPv6 (auto)
+- MP-BGP | Multiprotocol BGP (auto)
+- OLSR | Optimized Link State Routing Protocol | Optimized Link State Routing (auto)
+- DVMRP | Distance Vector Multicast Routing Protocol (auto)
+- ZRP | Zone Routing Protocol (auto)
+- TORA | Temporally ordered routing algorithm (auto)
+- GPSR | Greedy Perimeter Stateless Routing | Greedy Perimeter Stateless Routing in Wireless Networks (auto)
+- EGP | Exterior Gateway Protocol (auto)
+- MOSPF (auto)
+- IDRP | Inter-Domain Routing Protocol (auto)
+- PIM-DM (auto)
+- MSDP | Multicast Source Discovery Protocol (auto)
+- PNNI | Private Network-to-Network Interface (auto)
+- NLSP | NetWare Link Services Protocol (auto)
+- LEACH | Low-Energy Adaptive Clustering Hierarchy (auto)
+- Directed Diffusion (auto)
+- SRv6 | Segment Routing over IPv6 (auto)
+- SR-MPLS | Segment Routing over MPLS (auto)
+- OLSRv2 (auto)
 
 ## Bit Flip
 - Collection Tree Protocol

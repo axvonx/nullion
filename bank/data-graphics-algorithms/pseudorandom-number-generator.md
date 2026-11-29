@@ -7,7 +7,6 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - Linear congruential generator | JDKRandom | LCG | linear congruential (auto)
 
 ## Works on my machine
-- Blum Blum Shub | BBS
 - Middle-square method | middle square | von Neumann middle-square
 
 ## Null pointer exception
@@ -86,6 +85,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - HMAC_DRBG (auto)
 - xorwow (auto)
 - Salsa20 (auto)
+- Blum Blum Shub | BBS (auto)
 
 ## Bit Flip
 - Self-shrinking generator

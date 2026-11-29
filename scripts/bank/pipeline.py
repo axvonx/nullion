@@ -655,8 +655,20 @@ def stage_escalate(run: Run) -> None:
 
 # ---------------------------------------------------------------- stage: merge (+ score + index)
 
+# Works on my machine is the "clever" pick (krillion's Too Clever), owner ruling 2026-11-29: one per question, a second
+# only when two are equally iconic, never three. The examples are the owner's own approved picks.
+WOMM_RULE = """Works on my machine = THE clever pick: the answer a show-off reaches for to sound smart, a famous oddity,
+in-joke, cult classic or story people retell. It is not just a mid-depth or second-tier name: being somewhat
+obscure is not enough (EOVERFLOW is not a clever errno; ENOTTY, "Not a typewriter", is). The owner's picks:
+TempleOS and Plan 9 (operating system), bogosort and sleep sort (sorting algorithm), 418 I'm a teapot (HTTP status
+code), Brainfuck (programming language), WTFPL (software license), `this` (Python module), yes (Unix command),
+/dev/full (Linux device node), rerere (git subcommand), RCU (lock), heisenbug (bug), Dymaxion map (map projection),
+SCUMM (game engine), futex (system call). Choose ONE; a second only when two are equally iconic. Never three."""
+WOMM_MAX = 2
+
+
 def choose_pins(run: Run, data: dict) -> None:
-    """Fresh draft: pick exactly one Bit Flip and 1-3 Works on my machine from the two passes' proposals (a Haiku
+    """Fresh draft: pick exactly one Bit Flip and 1-2 Works on my machine (WOMM_RULE) from the two passes' proposals (a Haiku
     judgement, flagged for the owner). The shortlists stay in the report either way."""
     picks = json.loads((run.mined / "picks.json").read_text()) if (run.mined / "picks.json").exists() else {}
     names = {e["name"] for e in data[run.cid]}
@@ -664,17 +676,17 @@ def choose_pins(run: Run, data: dict) -> None:
     prompt = f"""Prompt of a computing-trivia category: "{b['prompt']}". Accepted: {b['accepts'] or 'every named kind'}.
 Two reviewers proposed rarity picks among these accepted answers.
   Bit Flip = the one answer that is truly exotic yet real and verifiable: nearly nobody would type it, one per question.
-  Works on my machine = the obscure-looking pick that everyone reaches for as a clever answer (a known second-tier name).
+{WOMM_RULE}
 Proposed Bit Flip: {picks.get('bitflip_candidates', [])}
 Proposed Works on my machine: {picks.get('womm_candidates', [])}
 All candidate names: {sorted(names)}
-Choose exactly ONE bitflip and 1 to 3 womm, all spelled exactly as in the candidate names, no overlap.{scope_block(run.cid)}
+Choose exactly ONE bitflip and 1 (at most 2) womm, all spelled exactly as in the candidate names, no overlap.{scope_block(run.cid)}
 Reply with ONLY JSON: {{"bitflip": "<name>", "womm": ["<name>", ...]}}"""
 
     def validate(o):
         if not (isinstance(o, dict) and o.get("bitflip") in names and isinstance(o.get("womm"), list)
-                and 1 <= len(o["womm"]) <= 3 and all(w in names and w != o["bitflip"] for w in o["womm"])):
-            raise ValueError("need {bitflip: <candidate name>, womm: [1-3 other candidate names]}")
+                and 1 <= len(o["womm"]) <= WOMM_MAX and all(w in names and w != o["bitflip"] for w in o["womm"])):
+            raise ValueError(f"need {{bitflip: <candidate name>, womm: [1-{WOMM_MAX} other candidate names]}}")
 
     o = llm.call("haiku", prompt, validate, log=run.log("merge"))
     for e in data[run.cid]:

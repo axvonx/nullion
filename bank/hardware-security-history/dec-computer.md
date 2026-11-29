@@ -8,8 +8,6 @@ id: dec-computer · domain: hardware-security-history · status: draft
 
 ## Works on my machine
 - PDP-1 | Digital PDP-1
-- PDP-7
-- PDP-10 | DECsystem-10
 
 ## Null pointer exception
 - DECstation | DECstation 3100 | DECstation 5000 (auto)
@@ -30,6 +28,8 @@ id: dec-computer · domain: hardware-security-history · status: draft
 - PDP-8/A (auto)
 - VAX 8800 (auto)
 - VAX 8200 (auto)
+- PDP-7 (auto)
+- PDP-10 | DECsystem-10 (auto)
 
 ## Heisenbug
 - MicroVAX 3100 | uvax3100 (auto)

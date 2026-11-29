@@ -1,0 +1,298 @@
+{
+ "RIP": {
+  "score": 3.13,
+  "confidence": 0.67
+ },
+ "BGP": {
+  "score": 3.13,
+  "confidence": 0.68
+ },
+ "IS-IS": {
+  "score": 2.11,
+  "confidence": 0.66
+ },
+ "EIGRP": {
+  "score": 2.41,
+  "confidence": 0.62
+ },
+ "OSPF": {
+  "score": 3.26,
+  "confidence": 0.7
+ },
+ "IGRP": {
+  "score": 1.45,
+  "confidence": 0.7
+ },
+ "AODV": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "DSDV": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "DSR": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "RPL": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "PIM-SM": {
+  "score": 1.08,
+  "confidence": 0.73
+ },
+ "PIM": {
+  "score": 1.28,
+  "confidence": 0.7
+ },
+ "RIPng": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "MP-BGP": {
+  "score": 1.41,
+  "confidence": 0.66
+ },
+ "OLSR": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "Babel": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "DVMRP": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "ZRP": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "TORA": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "DYMO": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "GPSR": {
+  "score": 0.77,
+  "confidence": 0.75
+ },
+ "EGP": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "MOSPF": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "IDRP": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "OSPFv3": {
+  "score": 2.02,
+  "confidence": 0.64
+ },
+ "PIM-DM": {
+  "score": 0.89,
+  "confidence": 0.7
+ },
+ "MSDP": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "PNNI": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "NLSP": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "LEACH": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "RTMP": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "Directed Diffusion": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "SRv6": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "SR-MPLS": {
+  "score": 1.48,
+  "confidence": 0.62
+ },
+ "OLSRv2": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "HSLS": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "BGMP": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Abiding Geocast": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Associativity-based routing": {
+  "score": 0.44,
+  "confidence": 0.81
+ },
+ "Augmented tree-based routing": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "CBRP": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "DREAM": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "DSRFLOW": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "EraMobile": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "ExOR": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Fisheye State Routing": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "Narada": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "ODMRP": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "On Demand Routing": {
+  "score": 1.71,
+  "confidence": 0.46
+ },
+ "Order One Network Protocol": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Multipath On-demand Routing": {
+  "score": 0.94,
+  "confidence": 0.56
+ },
+ "Scalable Source Routing": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "TBRPF": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Vehicular Reactive Routing": {
+  "score": 0.52,
+  "confidence": 0.73
+ },
+ "Wireless Routing Protocol": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "ZHLS-GF": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "DECnet Phase IV routing": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "IPX RIP": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "HWMP": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "Etch": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "XNS RIP": {
+  "score": 1.11,
+  "confidence": 0.6
+ },
+ "AOMDV": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "AURP": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "ISO-IGRP": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "DCN Hello": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "IDPR": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "CBT": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "BIDIR-PIM": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "AODVv2": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "LAR": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "CGSR": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "MAODV": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "GEAR": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "ZHLS": {
+  "score": 0.56,
+  "confidence": 0.73
+ }
+}

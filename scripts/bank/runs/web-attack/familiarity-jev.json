@@ -1,0 +1,298 @@
+{
+ "cross-site request forgery": {
+  "score": 4.47,
+  "confidence": 0.56
+ },
+ "clickjacking": {
+  "score": 3.3,
+  "confidence": 0.32
+ },
+ "cross-site scripting": {
+  "score": 5.57,
+  "confidence": 0.74
+ },
+ "SQL injection": {
+  "score": 5.97,
+  "confidence": 0.82
+ },
+ "path traversal": {
+  "score": 3.81,
+  "confidence": 0.36
+ },
+ "command injection": {
+  "score": 4.08,
+  "confidence": 0.4
+ },
+ "open redirect": {
+  "score": 2.56,
+  "confidence": 0.59
+ },
+ "XML external entity injection": {
+  "score": 2.49,
+  "confidence": 0.59
+ },
+ "server-side request forgery": {
+  "score": 2.9,
+  "confidence": 0.48
+ },
+ "local file inclusion": {
+  "score": 2.69,
+  "confidence": 0.5
+ },
+ "insecure deserialization": {
+  "score": 2.26,
+  "confidence": 0.65
+ },
+ "insecure direct object reference": {
+  "score": 2.71,
+  "confidence": 0.48
+ },
+ "CRLF injection": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "session hijacking": {
+  "score": 4.21,
+  "confidence": 0.48
+ },
+ "session fixation": {
+  "score": 2.65,
+  "confidence": 0.57
+ },
+ "Reflected XSS": {
+  "score": 4.16,
+  "confidence": 0.5
+ },
+ "Stored XSS": {
+  "score": 4.1,
+  "confidence": 0.46
+ },
+ "Blind SQL injection": {
+  "score": 2.91,
+  "confidence": 0.44
+ },
+ "HTTP response splitting": {
+  "score": 0.95,
+  "confidence": 0.79
+ },
+ "Web cache poisoning": {
+  "score": 2.55,
+  "confidence": 0.59
+ },
+ "prototype pollution": {
+  "score": 1.66,
+  "confidence": 0.64
+ },
+ "tabnabbing": {
+  "score": 1.5,
+  "confidence": 0.7
+ },
+ "server-side template injection": {
+  "score": 2.2,
+  "confidence": 0.68
+ },
+ "LDAP injection": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "NoSQL injection": {
+  "score": 2.34,
+  "confidence": 0.62
+ },
+ "XPath injection": {
+  "score": 1.54,
+  "confidence": 0.67
+ },
+ "mass assignment": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "Password spraying": {
+  "score": 2.81,
+  "confidence": 0.48
+ },
+ "Cookie tossing": {
+  "score": 0.84,
+  "confidence": 0.56
+ },
+ "PHP object injection": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "Remote file inclusion": {
+  "score": 2.5,
+  "confidence": 0.55
+ },
+ "GraphQL injection": {
+  "score": 1.26,
+  "confidence": 0.75
+ },
+ "HTTP parameter pollution": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "HTTP request smuggling": {
+  "score": 1.42,
+  "confidence": 0.71
+ },
+ "DNS rebinding": {
+  "score": 1.52,
+  "confidence": 0.68
+ },
+ "web cache deception": {
+  "score": 1.13,
+  "confidence": 0.78
+ },
+ "XS-Leaks": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "credential stuffing": {
+  "score": 3.55,
+  "confidence": 0.47
+ },
+ "DOM-based XSS": {
+  "score": 3.39,
+  "confidence": 0.26
+ },
+ "client-side path traversal": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "CSS injection": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "CSV injection": {
+  "score": 1.31,
+  "confidence": 0.78
+ },
+ "subdomain takeover": {
+  "score": 1.78,
+  "confidence": 0.68
+ },
+ "server-side include injection": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "Zip slip": {
+  "score": 1.4,
+  "confidence": 0.72
+ },
+ "XSS worm": {
+  "score": 2.59,
+  "confidence": 0.41
+ },
+ "Blind XSS": {
+  "score": 2.0,
+  "confidence": 0.66
+ },
+ "Time-based blind SQL injection": {
+  "score": 1.93,
+  "confidence": 0.64
+ },
+ "UNION-based SQL injection": {
+  "score": 3.78,
+  "confidence": 0.34
+ },
+ "Error-based SQL injection": {
+  "score": 2.18,
+  "confidence": 0.57
+ },
+ "Second-order SQL injection": {
+  "score": 1.67,
+  "confidence": 0.57
+ },
+ "Login CSRF": {
+  "score": 2.54,
+  "confidence": 0.45
+ },
+ "Blind SSRF": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "HTTP/2 request smuggling": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Drag-and-drop clickjacking": {
+  "score": 0.95,
+  "confidence": 0.63
+ },
+ "Server-side JavaScript injection": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "Cross-site script inclusion": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "JSON hijacking": {
+  "score": 1.06,
+  "confidence": 0.78
+ },
+ "Cross-site WebSocket hijacking": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "XSLT injection": {
+  "score": 0.72,
+  "confidence": 0.76
+ },
+ "dangling markup injection": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Slowloris": {
+  "score": 2.21,
+  "confidence": 0.63
+ },
+ "LaTeX injection": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "Host header injection": {
+  "score": 1.85,
+  "confidence": 0.7
+ },
+ "Web cache poisoning denial of service": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "Mutation XSS": {
+  "score": 0.71,
+  "confidence": 0.75
+ },
+ "XS-Search": {
+  "score": 1.18,
+  "confidence": 0.43
+ },
+ "BREACH": {
+  "score": 1.65,
+  "confidence": 0.59
+ },
+ "CRIME": {
+  "score": 1.26,
+  "confidence": 0.36
+ },
+ "BEAST": {
+  "score": 1.04,
+  "confidence": 0.65
+ },
+ "Client-side desync": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Response queue poisoning": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Likejacking": {
+  "score": 1.19,
+  "confidence": 0.72
+ },
+ "Session puzzling": {
+  "score": 0.53,
+  "confidence": 0.75
+ }
+}

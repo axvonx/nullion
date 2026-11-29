@@ -1,0 +1,230 @@
+{
+ "kswapd": {
+  "score": 2.71,
+  "confidence": 0.7
+ },
+ "ksoftirqd": {
+  "score": 2.45,
+  "confidence": 0.66
+ },
+ "kworker": {
+  "score": 3.19,
+  "confidence": 0.74
+ },
+ "migration": {
+  "score": 1.78,
+  "confidence": 0.53
+ },
+ "rcu_preempt": {
+  "score": 1.27,
+  "confidence": 0.61
+ },
+ "kcompactd": {
+  "score": 1.61,
+  "confidence": 0.6
+ },
+ "kblockd": {
+  "score": 1.97,
+  "confidence": 0.43
+ },
+ "nfsd": {
+  "score": 2.42,
+  "confidence": 0.62
+ },
+ "khugepaged": {
+  "score": 1.3,
+  "confidence": 0.64
+ },
+ "watchdog": {
+  "score": 2.96,
+  "confidence": 0.57
+ },
+ "khungtaskd": {
+  "score": 2.0,
+  "confidence": 0.4
+ },
+ "oom_reaper": {
+  "score": 1.5,
+  "confidence": 0.62
+ },
+ "kauditd": {
+  "score": 2.04,
+  "confidence": 0.4
+ },
+ "jbd2": {
+  "score": 1.55,
+  "confidence": 0.59
+ },
+ "kdevtmpfs": {
+  "score": 1.34,
+  "confidence": 0.62
+ },
+ "ksmd": {
+  "score": 1.29,
+  "confidence": 0.69
+ },
+ "kthrotld": {
+  "score": 1.29,
+  "confidence": 0.64
+ },
+ "kcryptd": {
+  "score": 1.85,
+  "confidence": 0.52
+ },
+ "kjournald": {
+  "score": 2.43,
+  "confidence": 0.64
+ },
+ "rcu_sched": {
+  "score": 1.42,
+  "confidence": 0.62
+ },
+ "kmemleak": {
+  "score": 1.29,
+  "confidence": 0.64
+ },
+ "khubd": {
+  "score": 1.81,
+  "confidence": 0.44
+ },
+ "xfsaild": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "rcuog": {
+  "score": 1.0,
+  "confidence": 0.64
+ },
+ "rcuop": {
+  "score": 1.48,
+  "confidence": 0.59
+ },
+ "rcu_tasks_kthread": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "ext4lazyinit": {
+  "score": 1.52,
+  "confidence": 0.6
+ },
+ "btrfs-cleaner": {
+  "score": 1.23,
+  "confidence": 0.67
+ },
+ "btrfs-transaction": {
+  "score": 1.2,
+  "confidence": 0.68
+ },
+ "lockd": {
+  "score": 1.17,
+  "confidence": 0.65
+ },
+ "kcopyd": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "kdamond": {
+  "score": 1.39,
+  "confidence": 0.3
+ },
+ "pdflush": {
+  "score": 2.06,
+  "confidence": 0.45
+ },
+ "bdflush": {
+  "score": 1.8,
+  "confidence": 0.5
+ },
+ "kupdated": {
+  "score": 1.7,
+  "confidence": 0.5
+ },
+ "kintegrityd": {
+  "score": 1.28,
+  "confidence": 0.66
+ },
+ "cpuhp": {
+  "score": 1.29,
+  "confidence": 0.64
+ },
+ "idle_inject": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "kmpath_rdacd": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "ecryptfs-kthread": {
+  "score": 0.92,
+  "confidence": 0.66
+ },
+ "rcu_tasks_trace_kthread": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "rcu_tasks_rude_kthread": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "jfsIO": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "jfsCommit": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "gfs2_logd": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "gfs2_quotad": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "xfslogd": {
+  "score": 1.73,
+  "confidence": 0.54
+ },
+ "xfsdatad": {
+  "score": 1.69,
+  "confidence": 0.53
+ },
+ "xfsconvertd": {
+  "score": 1.5,
+  "confidence": 0.58
+ },
+ "kmirrord": {
+  "score": 1.11,
+  "confidence": 0.44
+ },
+ "kmpathd": {
+  "score": 0.82,
+  "confidence": 0.59
+ },
+ "aio": {
+  "score": 1.75,
+  "confidence": 0.52
+ },
+ "events": {
+  "score": 2.41,
+  "confidence": 0.38
+ },
+ "kacpid": {
+  "score": 1.48,
+  "confidence": 0.6
+ },
+ "khelper": {
+  "score": 1.38,
+  "confidence": 0.59
+ },
+ "dlm_scand": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "dlm_recoverd": {
+  "score": 0.55,
+  "confidence": 0.73
+ }
+}

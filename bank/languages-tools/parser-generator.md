@@ -8,43 +8,34 @@ id: parser-generator · domain: languages-tools · status: draft
 
 ## Works on my machine
 - META II
-- OMeta
-- TREE-META
 
 ## Null pointer exception
 - ANTLR | ANTLR4 | ANother Tool for Language Recognition (auto)
-- Lemon | Lemon parser generator | Lemon parser (auto)
 - tree-sitter | Tree-sitter (parser generator) (auto)
 - PEG.js (auto)
-- Happy (auto)
-
-## Memory leak
 - JavaCC | Java Compiler Compiler (auto)
 - PLY | Python Lex-Yacc (auto)
+- Jay (auto)
+- Lrama (auto)
+
+## Memory leak
 - Lark | Lark parser (auto)
 - Nearley (auto)
+- GOLD Parser | GOLD (auto)
+- Xtext (auto)
+- Jison (auto)
+- ocamlyacc (auto)
+- FsYacc (auto)
+- Grako (auto)
+- TatSu (auto)
+- Grammar-Kit (auto)
+- BNFC | BNF Converter (auto)
 
 ## Race condition
 - Coco/R (auto)
-- GOLD Parser | GOLD (auto)
 - SableCC (auto)
-- Xtext (auto)
-- Pest (auto)
-- Jison (auto)
-- Peggy (auto)
-- ocamlyacc (auto)
-- CUP | Java CUP (auto)
-- Racc (auto)
-- SLY | Sly Lex-Yacc (auto)
 - LALRPOP (auto)
-- goyacc (auto)
 - yecc (auto)
-- FsYacc (auto)
-- Yapps | Yet Another Python Parser System (auto)
-- Grako (auto)
-- TatSu (auto)
-- Pegen (auto)
-- Rascal (auto)
 
 ## Heisenbug
 - JetPAG (auto)
@@ -56,11 +47,8 @@ id: parser-generator · domain: languages-tools · status: draft
 - SYNTAX (auto)
 - grmtools (auto)
 - Parse::Yapp (auto)
-- Grammar-Kit (auto)
 - pigeon (auto)
-- Jay (auto)
 - BYACC/J (auto)
-- BNFC | BNF Converter (auto)
 - LLgen (auto)
 - PCCTS | Purdue Compiler Construction Tool Set (auto)
 - Grammatica (auto)
@@ -70,10 +58,22 @@ id: parser-generator · domain: languages-tools · status: draft
 - Waxeye (auto)
 - Elkhound (auto)
 - Dypgen (auto)
-- Lrama (auto)
 - gocc | Go Compiler Compiler (auto)
 - Ayacc (auto)
 - Eyapp (auto)
+- Lemon | Lemon parser generator | Lemon parser (auto)
+- Happy (auto)
+- OMeta (auto)
+- TREE-META (auto)
+- Pest (auto)
+- Peggy (auto)
+- CUP | Java CUP (auto)
+- Racc (auto)
+- SLY | Sly Lex-Yacc (auto)
+- goyacc (auto)
+- Yapps | Yet Another Python Parser System (auto)
+- Pegen (auto)
+- Rascal (auto)
 
 ## Bit Flip
 - S/SL | S/SL programming language

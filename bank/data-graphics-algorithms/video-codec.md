@@ -7,8 +7,6 @@ id: video-codec · domain: data-graphics-algorithms · status: draft
 
 ## Works on my machine
 - Cinepak | CVID
-- Theora | libtheoraenc | Ogg Theora
-- Dirac | Dirac Pro
 
 ## Null pointer exception
 - AV1 | AOMedia Video 1 | libaom | libdav1d | dav1d | librav1e | libsvtav1 | AV01 | libaom-av1 | SVT-AV1 | rav1e (auto)
@@ -27,6 +25,8 @@ id: video-codec · domain: data-graphics-algorithms · status: draft
 - VVC | H.266 | Versatile Video Coding | h266 | libvvenc | MPEG-I Part 3 | ITU-T H.266 | vvdec | VVenC (auto)
 - DFA (auto)
 - AGM | AmuseGraphics Movie (auto)
+- Theora | libtheoraenc | Ogg Theora (auto)
+- Lagarith | LAGS (auto)
 
 ## Race condition
 - DV | Digital Video | DV25 (auto)
@@ -95,7 +95,6 @@ id: video-codec · domain: data-graphics-algorithms · status: draft
 - FFV1 | FFmpeg Video 1 | FF Video 1 (auto)
 - H.263 | intelh263 | ituh263 | ITU-T H.263 (auto)
 - Huffyuv | HFYU (auto)
-- Lagarith | LAGS (auto)
 - CineForm | CineForm HD | CFHD (auto)
 - Daala (auto)
 - Apple Intermediate Codec | AIC (auto)
@@ -122,6 +121,7 @@ id: video-codec · domain: data-graphics-algorithms · status: draft
 - AVS2 | davs2 | libxavs2 (auto)
 - Mimic (auto)
 - Argo (auto)
+- Dirac | Dirac Pro (auto)
 
 ## Bit Flip
 - Escape 130

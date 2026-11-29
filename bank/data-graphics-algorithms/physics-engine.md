@@ -7,9 +7,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: draft
 - PhysX | NVIDIA PhysX | AGEIA PhysX | PhysX SDK (auto)
 
 ## Works on my machine
-- Chipmunk | Chipmunk2D | Chipmunk Physics
 - Open Dynamics Engine | ODE
-- Newton Game Dynamics
 
 ## Null pointer exception
 - Bullet | Bullet Physics | Bullet3 | Bullet Physics SDK | Bullet Physics Library (auto)
@@ -28,12 +26,14 @@ id: physics-engine · domain: data-graphics-algorithms · status: draft
 - Ammo.js (auto)
 - Dojo (auto)
 - PhysicsJS (auto)
+- Project Chrono | Chrono (auto)
 
 ## Race condition
 - Euphoria | NaturalMotion Euphoria (auto)
 - NVIDIA Flex (auto)
 - Simbody (auto)
 - JBullet (auto)
+- Chipmunk | Chipmunk2D | Chipmunk Physics (auto)
 
 ## Heisenbug
 - Meqon (auto)
@@ -57,7 +57,6 @@ id: physics-engine · domain: data-graphics-algorithms · status: draft
 - DART | Dynamic Animation and Robotics Toolkit (auto)
 - Karma | Karma Physics (auto)
 - AGX Dynamics | AGX | Algoryx AGX (auto)
-- Project Chrono | Chrono (auto)
 - Vortex | CM Labs Vortex (auto)
 - Simulation Open Framework Architecture (auto)
 - Endorphin | NaturalMotion Endorphin (auto)
@@ -74,6 +73,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: draft
 - RaiSim (auto)
 - Jitter Physics (auto)
 - Box2D Lite (auto)
+- Newton Game Dynamics (auto)
 
 ## Bit Flip
 - Digital Molecular Matter

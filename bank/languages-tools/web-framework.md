@@ -10,8 +10,6 @@ id: web-framework · domain: languages-tools · status: draft
 
 ## Works on my machine
 - CherryPy
-- Klein
-- Pippo
 
 ## Null pointer exception
 - Backbone.js | backbone | backbone_marionette | backbone_require | typescript-backbone | Marionette | Backbone.Marionette (auto)
@@ -84,6 +82,7 @@ id: web-framework · domain: languages-tools · status: draft
 - Light-4j | light-java (auto)
 - Litestar (auto)
 - Mithril (auto)
+- Lit | LitElement (auto)
 
 ## Race condition
 - Knockback.js | knockback (auto)
@@ -132,12 +131,13 @@ id: web-framework · domain: languages-tools · status: draft
 - Aurelia (auto)
 - Polymer (auto)
 - Jersey | Eclipse Jersey (auto)
-- Lit | LitElement (auto)
 - Tornado (auto)
 - Eve (auto)
 - Blade (auto)
 - Reagent (auto)
 - Falcon (auto)
+- Klein (auto)
+- Pippo (auto)
 
 ## Bit Flip
 - Binding.scala | binding-scala

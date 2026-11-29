@@ -9,8 +9,6 @@ id: programming-paradigm · domain: languages-tools · status: draft
 - Imperative programming | imperative (auto)
 
 ## Works on my machine
-- Array programming | Array-oriented | array language
-- Stack-oriented programming
 - Tacit programming
 
 ## Null pointer exception
@@ -42,6 +40,7 @@ id: programming-paradigm · domain: languages-tools · status: draft
 - Inductive logic programming | ILP (auto)
 - generative programming (auto)
 - reversible programming | reversible computing (auto)
+- Stack-oriented programming (auto)
 
 ## Heisenbug
 - Concurrent constraint logic programming (auto)
@@ -95,6 +94,7 @@ id: programming-paradigm · domain: languages-tools · status: draft
 - Linda coordination model (auto)
 - Abductive logic programming (auto)
 - Membrane computing (auto)
+- Array programming | Array-oriented | array language (auto)
 
 ## Bit Flip
 - Choreographic programming

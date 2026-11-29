@@ -8,8 +8,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: draft
 - decision tree | decision trees (auto)
 
 ## Works on my machine
-- alpha-beta pruning | alpha-beta | Alpha–beta pruning | αβ pruning | AB pruning
-- Monte Carlo tree search | MCTS
+- Radiant AI
 
 ## Null pointer exception
 - minimax | min-max (auto)
@@ -33,18 +32,22 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: draft
 - Hierarchical Pathfinding A* | HPA* (auto)
 - sense-think-act loop (auto)
 - dynamic difficulty adjustment | DDA (auto)
+- alpha-beta pruning | alpha-beta | Alpha–beta pruning | αβ pruning | AB pruning (auto)
+- Monte Carlo tree search | MCTS (auto)
 
 ## Memory leak
 - negamax (auto)
 - bitboard (auto)
 - Rete | Rete algorithm (auto)
 - Nash equilibrium solver (auto)
+- Recast/Detour | Recast Navigation (auto)
 
 ## Race condition
 - PettingZoo (auto)
 - endgame tablebase | tablebase (auto)
 - Proximal Policy Optimization | proximal policy optimisation | PPO (auto)
 - CMA-ES | Covariance Matrix Adaptation Evolution Strategy (auto)
+- Deep Deterministic Policy Gradient | DDPG (auto)
 
 ## Heisenbug
 - B* (auto)
@@ -59,7 +62,6 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: draft
 - CFR+ (auto)
 - Monte Carlo counterfactual regret minimisation | MCCFR (auto)
 - Soft Actor-Critic (auto)
-- Deep Deterministic Policy Gradient | DDPG (auto)
 - Lazy Theta* (auto)
 - drama manager (auto)
 - 0x88 board representation | 0x88 (auto)
@@ -84,12 +86,10 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: draft
 - aspiration window | aspiration search (auto)
 - NNUE | efficiently updatable neural network (auto)
 - Zobrist hashing | Zobrist keys (auto)
-- Radiant AI (auto)
 - potential fields (auto)
 - utility curves (auto)
 - behaviour cloning (auto)
 - Unity ML-Agents | ML-Agents (auto)
-- Recast/Detour | Recast Navigation (auto)
 - counterfactual regret minimisation | CFR (auto)
 - Bayesian opponent modelling (auto)
 - evolution strategies (auto)

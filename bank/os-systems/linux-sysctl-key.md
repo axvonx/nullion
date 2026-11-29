@@ -7,8 +7,6 @@ id: linux-sysctl-key · domain: os-systems · status: draft
 - vm.swappiness | vm_swappiness | /proc/sys/vm/swappiness | swappiness (auto)
 
 ## Works on my machine
-- kernel.hardlockup_panic | /proc/sys/kernel/hardlockup_panic
-- kernel.unknown_nmi_panic | /proc/sys/kernel/unknown_nmi_panic
 - kernel.sysrq | /proc/sys/kernel/sysrq
 
 ## Null pointer exception
@@ -90,6 +88,8 @@ id: linux-sysctl-key · domain: os-systems · status: draft
 - kernel.nmi_watchdog | nmi_watchdog (auto)
 - net.ipv4.tcp_mtu_probing (auto)
 - net.core.bpf_jit_enable | bpf_jit_enable (auto)
+- kernel.hardlockup_panic | /proc/sys/kernel/hardlockup_panic (auto)
+- kernel.unknown_nmi_panic | /proc/sys/kernel/unknown_nmi_panic (auto)
 
 ## Bit Flip
 - net.ipv4.vs.sync_qlen_max | /proc/sys/net/ipv4/vs/sync_qlen_max

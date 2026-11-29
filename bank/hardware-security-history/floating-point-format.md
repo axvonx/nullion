@@ -6,9 +6,7 @@ id: floating-point-format · domain: hardware-security-history · status: draft
 - binary64 | Double-precision floating-point format | double | double precision | IEEE 754 double | IEEE double | fp64 | IEEE 754 binary64 (auto)
 
 ## Works on my machine
-- x87 extended | X87
 - IBM HFP | IBM hexadecimal floating-point | Hexadecimal floating point
-- posit
 
 ## Null pointer exception
 - binary32 | Single-precision floating-point format | single | single precision | IEEE 754 single | IEEE single | fp32 | IEEE 754 binary32 (auto)
@@ -71,6 +69,8 @@ id: floating-point-format · domain: hardware-security-history · status: draft
 - IBM HFP extended (auto)
 - double-single | float-float (auto)
 - quad-double (auto)
+- x87 extended | X87 (auto)
+- posit (auto)
 
 ## Bit Flip
 - DLFloat

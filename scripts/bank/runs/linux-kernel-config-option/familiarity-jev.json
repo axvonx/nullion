@@ -1,0 +1,910 @@
+{
+ "ext4": {
+  "score": 3.52,
+  "confidence": 0.43
+ },
+ "FUSE": {
+  "score": 3.28,
+  "confidence": 0.64
+ },
+ "Loadable kernel module": {
+  "score": 3.3,
+  "confidence": 0.48
+ },
+ "IPv4": {
+  "score": 3.29,
+  "confidence": 0.52
+ },
+ "USB": {
+  "score": 3.83,
+  "confidence": 0.52
+ },
+ "CONFIG_SMP": {
+  "score": 3.18,
+  "confidence": 0.68
+ },
+ "CONFIG_MODULES": {
+  "score": 3.4,
+  "confidence": 0.66
+ },
+ "CONFIG_PRINTK": {
+  "score": 2.54,
+  "confidence": 0.61
+ },
+ "swap": {
+  "score": 2.52,
+  "confidence": 0.3
+ },
+ "zswap": {
+  "score": 2.15,
+  "confidence": 0.66
+ },
+ "ext2": {
+  "score": 3.11,
+  "confidence": 0.6
+ },
+ "ext3": {
+  "score": 2.91,
+  "confidence": 0.58
+ },
+ "ISO 9660": {
+  "score": 2.81,
+  "confidence": 0.57
+ },
+ "procfs": {
+  "score": 3.36,
+  "confidence": 0.64
+ },
+ "sysfs": {
+  "score": 2.5,
+  "confidence": 0.49
+ },
+ "cgroups": {
+  "score": 3.28,
+  "confidence": 0.66
+ },
+ "Linux namespaces": {
+  "score": 2.63,
+  "confidence": 0.5
+ },
+ "Kexec": {
+  "score": 2.14,
+  "confidence": 0.52
+ },
+ "Initial ramdisk": {
+  "score": 3.07,
+  "confidence": 0.64
+ },
+ "ALSA": {
+  "score": 3.12,
+  "confidence": 0.54
+ },
+ "KVM": {
+  "score": 3.49,
+  "confidence": 0.62
+ },
+ "IPv6": {
+  "score": 3.61,
+  "confidence": 0.55
+ },
+ "AppArmor": {
+  "score": 2.42,
+  "confidence": 0.6
+ },
+ "NUMA": {
+  "score": 2.9,
+  "confidence": 0.7
+ },
+ "audit": {
+  "score": 2.53,
+  "confidence": 0.66
+ },
+ "ACPI": {
+  "score": 3.45,
+  "confidence": 0.62
+ },
+ "BPF": {
+  "score": 2.95,
+  "confidence": 0.65
+ },
+ "WireGuard": {
+  "score": 2.94,
+  "confidence": 0.62
+ },
+ "KASLR": {
+  "score": 3.21,
+  "confidence": 0.71
+ },
+ "Hibernation": {
+  "score": 2.35,
+  "confidence": 0.5
+ },
+ "Xen": {
+  "score": 2.31,
+  "confidence": 0.57
+ },
+ "VirtIO": {
+  "score": 2.89,
+  "confidence": 0.67
+ },
+ "suspend": {
+  "score": 2.15,
+  "confidence": 0.38
+ },
+ "Transcendent memory": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "TOMOYO": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "zram": {
+  "score": 2.63,
+  "confidence": 0.68
+ },
+ "Kernel page-table isolation": {
+  "score": 2.48,
+  "confidence": 0.59
+ },
+ "Btrfs": {
+  "score": 2.85,
+  "confidence": 0.65
+ },
+ "XFS": {
+  "score": 2.91,
+  "confidence": 0.62
+ },
+ "NFS": {
+  "score": 3.35,
+  "confidence": 0.62
+ },
+ "AFS": {
+  "score": 1.46,
+  "confidence": 0.62
+ },
+ "configfs": {
+  "score": 1.69,
+  "confidence": 0.56
+ },
+ "debugfs": {
+  "score": 2.58,
+  "confidence": 0.6
+ },
+ "exFAT": {
+  "score": 2.28,
+  "confidence": 0.57
+ },
+ "FAT": {
+  "score": 3.19,
+  "confidence": 0.54
+ },
+ "SquashFS": {
+  "score": 2.27,
+  "confidence": 0.53
+ },
+ "tmpfs": {
+  "score": 2.94,
+  "confidence": 0.5
+ },
+ "Inotify": {
+  "score": 2.65,
+  "confidence": 0.55
+ },
+ "Epoll": {
+  "score": 2.27,
+  "confidence": 0.27
+ },
+ "PREEMPT RT": {
+  "score": 2.81,
+  "confidence": 0.61
+ },
+ "Seccomp": {
+  "score": 3.05,
+  "confidence": 0.71
+ },
+ "Magic SysRq key": {
+  "score": 2.95,
+  "confidence": 0.72
+ },
+ "Ftrace": {
+  "score": 2.27,
+  "confidence": 0.53
+ },
+ "Direct Rendering Manager": {
+  "score": 2.47,
+  "confidence": 0.56
+ },
+ "Device mapper": {
+  "score": 2.38,
+  "confidence": 0.56
+ },
+ "Dm-crypt": {
+  "score": 2.78,
+  "confidence": 0.58
+ },
+ "Linux kernel crypto API": {
+  "score": 2.22,
+  "confidence": 0.52
+ },
+ "Netfilter": {
+  "score": 2.71,
+  "confidence": 0.6
+ },
+ "Bluetooth": {
+  "score": 3.14,
+  "confidence": 0.57
+ },
+ "XDP": {
+  "score": 1.7,
+  "confidence": 0.55
+ },
+ "TUN/TAP": {
+  "score": 2.37,
+  "confidence": 0.6
+ },
+ "SELinux": {
+  "score": 3.06,
+  "confidence": 0.62
+ },
+ "memory hotplug": {
+  "score": 1.8,
+  "confidence": 0.52
+ },
+ "High memory": {
+  "score": 2.21,
+  "confidence": 0.5
+ },
+ "Ceph": {
+  "score": 1.52,
+  "confidence": 0.58
+ },
+ "autofs": {
+  "score": 2.41,
+  "confidence": 0.57
+ },
+ "hugetlbfs": {
+  "score": 1.76,
+  "confidence": 0.54
+ },
+ "UDF": {
+  "score": 1.61,
+  "confidence": 0.59
+ },
+ "Completely fair queueing": {
+  "score": 2.0,
+  "confidence": 0.43
+ },
+ "cpuset": {
+  "score": 1.8,
+  "confidence": 0.53
+ },
+ "Loop device": {
+  "score": 2.83,
+  "confidence": 0.64
+ },
+ "RAM drive": {
+  "score": 2.44,
+  "confidence": 0.5
+ },
+ "bridge": {
+  "score": 2.58,
+  "confidence": 0.64
+ },
+ "SCTP": {
+  "score": 1.65,
+  "confidence": 0.6
+ },
+ "MPLS": {
+  "score": 1.47,
+  "confidence": 0.63
+ },
+ "Linux Security Modules": {
+  "score": 2.43,
+  "confidence": 0.54
+ },
+ "Transparent huge pages": {
+  "score": 2.57,
+  "confidence": 0.66
+ },
+ "user namespaces": {
+  "score": 2.78,
+  "confidence": 0.69
+ },
+ "cpufreq": {
+  "score": 2.56,
+  "confidence": 0.67
+ },
+ "PID namespaces": {
+  "score": 2.36,
+  "confidence": 0.59
+ },
+ "KSM": {
+  "score": 1.65,
+  "confidence": 0.57
+ },
+ "CMA": {
+  "score": 1.39,
+  "confidence": 0.66
+ },
+ "OverlayFS": {
+  "score": 2.57,
+  "confidence": 0.62
+ },
+ "CIFS": {
+  "score": 2.7,
+  "confidence": 0.65
+ },
+ "Coda": {
+  "score": 0.98,
+  "confidence": 0.49
+ },
+ "devpts": {
+  "score": 2.12,
+  "confidence": 0.48
+ },
+ "F2FS": {
+  "score": 2.15,
+  "confidence": 0.64
+ },
+ "JFFS2": {
+  "score": 1.87,
+  "confidence": 0.51
+ },
+ "MINIX": {
+  "score": 2.35,
+  "confidence": 0.48
+ },
+ "NILFS2": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "NTFS": {
+  "score": 2.5,
+  "confidence": 0.55
+ },
+ "Bcachefs": {
+  "score": 1.54,
+  "confidence": 0.61
+ },
+ "Futex": {
+  "score": 1.93,
+  "confidence": 0.41
+ },
+ "io_uring": {
+  "score": 2.4,
+  "confidence": 0.59
+ },
+ "Bcache": {
+  "score": 1.74,
+  "confidence": 0.57
+ },
+ "Video4Linux": {
+  "score": 2.36,
+  "confidence": 0.55
+ },
+ "nftables": {
+  "score": 2.49,
+  "confidence": 0.61
+ },
+ "Lockdown": {
+  "score": 1.74,
+  "confidence": 0.58
+ },
+ "Landlock": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ "SLUB": {
+  "score": 2.48,
+  "confidence": 0.59
+ },
+ "quota": {
+  "score": 2.53,
+  "confidence": 0.57
+ },
+ "NLS": {
+  "score": 2.01,
+  "confidence": 0.44
+ },
+ "perf events": {
+  "score": 2.42,
+  "confidence": 0.54
+ },
+ "function tracer": {
+  "score": 1.67,
+  "confidence": 0.55
+ },
+ "NUMA balancing": {
+  "score": 1.59,
+  "confidence": 0.6
+ },
+ "kprobes": {
+  "score": 1.84,
+  "confidence": 0.53
+ },
+ "memory compaction": {
+  "score": 1.53,
+  "confidence": 0.6
+ },
+ "checkpoint/restore": {
+  "score": 0.97,
+  "confidence": 0.69
+ },
+ "userfaultfd": {
+  "score": 1.15,
+  "confidence": 0.69
+ },
+ "kmemleak": {
+  "score": 1.85,
+  "confidence": 0.52
+ },
+ "secretmem": {
+  "score": 1.02,
+  "confidence": 0.67
+ },
+ "NFSD": {
+  "score": 2.03,
+  "confidence": 0.48
+ },
+ "KSMBD": {
+  "score": 1.52,
+  "confidence": 0.63
+ },
+ "cramfs": {
+  "score": 1.49,
+  "confidence": 0.65
+ },
+ "efivarfs": {
+  "score": 1.38,
+  "confidence": 0.66
+ },
+ "EROFS": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "HFS+": {
+  "score": 1.39,
+  "confidence": 0.65
+ },
+ "HPFS": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "JFS": {
+  "score": 2.16,
+  "confidence": 0.62
+ },
+ "OCFS2": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "pstore": {
+  "score": 1.4,
+  "confidence": 0.66
+ },
+ "QNX6": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "ramfs": {
+  "score": 2.43,
+  "confidence": 0.55
+ },
+ "romfs": {
+  "score": 1.69,
+  "confidence": 0.59
+ },
+ "tracefs": {
+  "score": 1.81,
+  "confidence": 0.5
+ },
+ "UBIFS": {
+  "score": 1.38,
+  "confidence": 0.67
+ },
+ "fs-verity": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "9P": {
+  "score": 1.29,
+  "confidence": 0.66
+ },
+ "Amiga Fast File System": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Journaling block device": {
+  "score": 1.96,
+  "confidence": 0.46
+ },
+ "Binfmt misc": {
+  "score": 1.76,
+  "confidence": 0.5
+ },
+ "Kdump": {
+  "score": 2.5,
+  "confidence": 0.64
+ },
+ "KGDB": {
+  "score": 1.98,
+  "confidence": 0.46
+ },
+ "KASAN": {
+  "score": 2.08,
+  "confidence": 0.62
+ },
+ "UBSAN": {
+  "score": 2.11,
+  "confidence": 0.6
+ },
+ "KCSAN": {
+  "score": 1.08,
+  "confidence": 0.73
+ },
+ "Lguest": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "Netlink": {
+  "score": 2.07,
+  "confidence": 0.44
+ },
+ "Network scheduler": {
+  "score": 1.91,
+  "confidence": 0.43
+ },
+ "Smack": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "Yama": {
+  "score": 1.71,
+  "confidence": 0.4
+ },
+ "LoadPin": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "SafeSetID": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "IPE": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "memtest": {
+  "score": 1.71,
+  "confidence": 0.44
+ },
+ "SLOB": {
+  "score": 1.17,
+  "confidence": 0.64
+ },
+ "Memory Technology Device": {
+  "score": 1.72,
+  "confidence": 0.53
+ },
+ "zsmalloc": {
+  "score": 1.01,
+  "confidence": 0.69
+ },
+ "befs": {
+  "score": 0.83,
+  "confidence": 0.57
+ },
+ "cachefiles": {
+  "score": 1.16,
+  "confidence": 0.67
+ },
+ "eCryptfs": {
+  "score": 1.71,
+  "confidence": 0.58
+ },
+ "HFS": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "OMFS": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "OpenPROMFS": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "OrangeFS": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "QNX4": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "UFS": {
+  "score": 1.78,
+  "confidence": 0.4
+ },
+ "vboxsf": {
+  "score": 1.35,
+  "confidence": 0.62
+ },
+ "zonefs": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "resctrl": {
+  "score": 1.05,
+  "confidence": 0.68
+ },
+ "ADFS": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Xiafs": {
+  "score": 1.47,
+  "confidence": 0.28
+ },
+ "NOVA": {
+  "score": 0.78,
+  "confidence": 0.59
+ },
+ "Dnotify": {
+  "score": 0.96,
+  "confidence": 0.69
+ },
+ "freezer": {
+  "score": 1.4,
+  "confidence": 0.58
+ },
+ "OProfile": {
+  "score": 1.58,
+  "confidence": 0.6
+ },
+ "function graph tracer": {
+  "score": 1.09,
+  "confidence": 0.66
+ },
+ "irqsoff tracer": {
+  "score": 1.07,
+  "confidence": 0.64
+ },
+ "wakeup tracer": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "osnoise tracer": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "hwlat tracer": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "timerlat tracer": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ "stack tracer": {
+  "score": 1.72,
+  "confidence": 0.52
+ },
+ "Kernel marker": {
+  "score": 0.88,
+  "confidence": 0.53
+ },
+ "TUX web server": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Evdev": {
+  "score": 2.91,
+  "confidence": 0.56
+ },
+ "IIO Framework": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "libATA": {
+  "score": 1.86,
+  "confidence": 0.51
+ },
+ "Network block device": {
+  "score": 1.74,
+  "confidence": 0.59
+ },
+ "Dm-cache": {
+  "score": 1.54,
+  "confidence": 0.6
+ },
+ "Linux DM Multipath": {
+  "score": 1.88,
+  "confidence": 0.5
+ },
+ "Raw device": {
+  "score": 1.5,
+  "confidence": 0.51
+ },
+ "Linux framebuffer": {
+  "score": 2.26,
+  "confidence": 0.52
+ },
+ "Open Sound System": {
+  "score": 1.82,
+  "confidence": 0.52
+ },
+ "IMA": {
+  "score": 1.48,
+  "confidence": 0.65
+ },
+ "User-mode Linux": {
+  "score": 2.31,
+  "confidence": 0.54
+ },
+ "802.1Q VLAN": {
+  "score": 2.67,
+  "confidence": 0.64
+ },
+ "MPTCP": {
+  "score": 1.89,
+  "confidence": 0.5
+ },
+ "TIPC": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "RDS": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "RxRPC": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "SMC": {
+  "score": 0.79,
+  "confidence": 0.68
+ },
+ "XFRM": {
+  "score": 1.65,
+  "confidence": 0.57
+ },
+ "KCM": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "TLS": {
+  "score": 2.08,
+  "confidence": 0.6
+ },
+ "MCTP": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "DSA": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "switchdev": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "mac80211": {
+  "score": 1.9,
+  "confidence": 0.5
+ },
+ "rfkill": {
+  "score": 1.98,
+  "confidence": 0.48
+ },
+ "X.25": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "LAPB": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "IEEE 802.15.4": {
+  "score": 1.01,
+  "confidence": 0.7
+ },
+ "ATM": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "6LoWPAN": {
+  "score": 1.03,
+  "confidence": 0.71
+ },
+ "batman-adv": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "Phonet": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "NFC": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "SunRPC": {
+  "score": 1.42,
+  "confidence": 0.64
+ },
+ "Open vSwitch": {
+  "score": 1.59,
+  "confidence": 0.54
+ },
+ "NetLabel": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "SocketCAN": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "GFS2": {
+  "score": 1.55,
+  "confidence": 0.62
+ },
+ "CONFIG_PREEMPT_RT": {
+  "score": 2.31,
+  "confidence": 0.57
+ },
+ "CONFIG_KASAN": {
+  "score": 1.76,
+  "confidence": 0.54
+ },
+ "CONFIG_LOCKDEP": {
+  "score": 1.9,
+  "confidence": 0.47
+ },
+ "CONFIG_TRANSPARENT_HUGEPAGE": {
+  "score": 2.1,
+  "confidence": 0.5
+ },
+ "Swsusp": {
+  "score": 1.77,
+  "confidence": 0.54
+ },
+ "block tracer": {
+  "score": 1.36,
+  "confidence": 0.64
+ },
+ "autogroups": {
+  "score": 1.21,
+  "confidence": 0.66
+ },
+ "lockdep": {
+  "score": 1.88,
+  "confidence": 0.5
+ },
+ "KCOV": {
+  "score": 1.25,
+  "confidence": 0.71
+ },
+ "KFENCE": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "DAMON": {
+  "score": 0.81,
+  "confidence": 0.71
+ },
+ "core scheduling": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "energy-aware scheduling": {
+  "score": 1.7,
+  "confidence": 0.57
+ },
+ "dynamic debug": {
+  "score": 1.55,
+  "confidence": 0.62
+ }
+}

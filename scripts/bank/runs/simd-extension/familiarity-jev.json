@@ -1,0 +1,286 @@
+{
+ "MMX": {
+  "score": 3.07,
+  "confidence": 0.58
+ },
+ "AltiVec": {
+  "score": 1.87,
+  "confidence": 0.69
+ },
+ "NEON": {
+  "score": 3.08,
+  "confidence": 0.7
+ },
+ "SVE": {
+  "score": 1.73,
+  "confidence": 0.6
+ },
+ "SSE": {
+  "score": 4.29,
+  "confidence": 0.64
+ },
+ "SSE2": {
+  "score": 4.04,
+  "confidence": 0.64
+ },
+ "AVX": {
+  "score": 4.13,
+  "confidence": 0.65
+ },
+ "AVX2": {
+  "score": 3.6,
+  "confidence": 0.62
+ },
+ "AVX-512": {
+  "score": 3.31,
+  "confidence": 0.64
+ },
+ "VSX": {
+  "score": 1.16,
+  "confidence": 0.75
+ },
+ "MSA": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "VIS": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "XOP": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "MDMX": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "SSE3": {
+  "score": 2.82,
+  "confidence": 0.59
+ },
+ "SSE4.1": {
+  "score": 3.08,
+  "confidence": 0.64
+ },
+ "RVV": {
+  "score": 1.45,
+  "confidence": 0.69
+ },
+ "Helium": {
+  "score": 0.77,
+  "confidence": 0.75
+ },
+ "SSSE3": {
+  "score": 2.22,
+  "confidence": 0.64
+ },
+ "SSE4.2": {
+  "score": 2.99,
+  "confidence": 0.63
+ },
+ "AVX10": {
+  "score": 1.01,
+  "confidence": 0.7
+ },
+ "AVX-VNNI": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "AVX512BW": {
+  "score": 1.46,
+  "confidence": 0.65
+ },
+ "AVX512DQ": {
+  "score": 1.12,
+  "confidence": 0.7
+ },
+ "AVX512VL": {
+  "score": 1.5,
+  "confidence": 0.63
+ },
+ "AVX512CD": {
+  "score": 1.14,
+  "confidence": 0.68
+ },
+ "AVX512VNNI": {
+  "score": 0.74,
+  "confidence": 0.71
+ },
+ "AVX512BF16": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "AVX512FP16": {
+  "score": 0.82,
+  "confidence": 0.71
+ },
+ "MMI": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "LASX": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "HVX": {
+  "score": 0.69,
+  "confidence": 0.76
+ },
+ "SVE2": {
+  "score": 1.33,
+  "confidence": 0.72
+ },
+ "AVX10.2": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Enhanced 3DNow!": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ "SPE": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "SSE5": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "AVX-VNNI-INT8": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "AVX-VNNI-INT16": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "AVX-IFMA": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "AVX512ER": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "AVX512PF": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "AVX512IFMA": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "AVX512VBMI": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "AVX512VBMI2": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "AVX512VPOPCNTDQ": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "AVX512BITALG": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "AVX512VP2INTERSECT": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "LSX": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "VXE": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "AVX512F": {
+  "score": 2.14,
+  "confidence": 0.58
+ },
+ "AVX512-4FMAPS": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "AVX512-4VNNIW": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "AVX-NE-CONVERT": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "XTheadVector": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "SSE4A": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "I8MM": {
+  "score": 0.68,
+  "confidence": 0.65
+ },
+ "F16C": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "AVX512-BMM": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "Zvbb": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Zvfh": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "IMCI": {
+  "score": 0.82,
+  "confidence": 0.57
+ },
+ "VIS 2.0": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "VIS 3.0": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Zvkned": {
+  "score": 0.58,
+  "confidence": 0.68
+ },
+ "Zvkb": {
+  "score": 0.36,
+  "confidence": 0.81
+ },
+ "Zvksh": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Zvknha": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Zve64d": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Zve32x": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Zvbc": {
+  "score": 0.26,
+  "confidence": 0.88
+ }
+}

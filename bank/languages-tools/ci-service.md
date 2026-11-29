@@ -8,7 +8,6 @@ id: ci-service · domain: languages-tools · status: draft
 
 ## Works on my machine
 - CruiseControl
-- Wercker
 
 ## Null pointer exception
 - Travis CI | Travis (auto)
@@ -40,17 +39,18 @@ id: ci-service · domain: languages-tools · status: draft
 - GoCD | Go Continuous Delivery (auto)
 - Visual Studio App Center | App Center (auto)
 - Hydra (auto)
+- Wercker (auto)
 
 ## Race condition
 - buddybuild (auto)
 - QuickBuild (auto)
+- Zuul | Zuul CI (auto)
 
 ## Heisenbug
 - Apache Continuum (auto)
 - Probo (auto)
 - Vexor (auto)
 - Concourse | Concourse CI (auto)
-- Zuul | Zuul CI (auto)
 - Gitea Actions (auto)
 - Strider CI (auto)
 - Agola (auto)

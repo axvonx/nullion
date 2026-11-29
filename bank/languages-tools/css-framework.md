@@ -5,48 +5,36 @@ id: css-framework · domain: languages-tools · status: draft
 ## Off-by-one
 - Bootstrap | Twitter Bootstrap | Bootstrap CSS | Bootstrap 5 (auto)
 - Tailwind CSS | Tailwind (auto)
-- Bulma | Bulma CSS (auto)
-- Foundation | Zurb Foundation | Foundation CSS (auto)
-- Materialize | Materialize CSS | Materialize CSS framework (auto)
 
 ## Works on my machine
 - Blueprint CSS
-- Basscss
-- Halfmoon
 
 ## Null pointer exception
-- Semantic UI | Semantic (auto)
-- Pure | Pure CSS (auto)
-- Skeleton | Skeleton CSS (auto)
-- UIkit | UIkit 3 | UIkit CSS (auto)
-- Material Design Lite | MDL (auto)
+- Bulma | Bulma CSS (auto)
+- Foundation | Zurb Foundation | Foundation CSS (auto)
+- Materialize | Materialize CSS | Materialize CSS framework (auto)
+- Bootstrap Material Design (auto)
+- Kickstart (auto)
 
 ## Memory leak
-- Primer CSS | Primer (auto)
-- Tachyons (auto)
-- Lightning Design System | SLDS | Salesforce Lightning Design System (auto)
-- Spectrum CSS | Adobe Spectrum CSS (auto)
-- GOV.UK Frontend (auto)
-- Bootstrap Material Design (auto)
-
-## Race condition
+- Semantic UI | Semantic (auto)
+- Pure | Pure CSS (auto)
+- UIkit | UIkit 3 | UIkit CSS (auto)
+- Material Design Lite | MDL (auto)
 - Carbon | Carbon Design System | IBM Carbon (auto)
-- Amaze UI | AMUI (auto)
 - 960 Grid System | 960gs (auto)
-- PatternFly (auto)
-- Mini.css (auto)
-- Chota (auto)
-- Windi CSS (auto)
 - Fomantic UI | Fomantic (auto)
 - Metro UI CSS | Metro UI (auto)
-- Kickstart (auto)
-- Tabler | Tabler UI (auto)
 - Flexboxgrid (auto)
-- Compass (auto)
-- YUI CSS | Yahoo UI CSS (auto)
-- Vanilla Framework (auto)
-- Pico CSS (auto)
-- nes.css (auto)
+- Phonon | PhononJs (auto)
+- Spectre.css | Spectre (auto)
+- Susy (auto)
+- Gumby Framework (auto)
+
+## Race condition
+- PatternFly (auto)
+- Windi CSS (auto)
+- Sakura | Sakura CSS (auto)
 
 ## Heisenbug
 - Bootcards (auto)
@@ -56,19 +44,14 @@ id: css-framework · domain: languages-tools · status: draft
 - Boosted (auto)
 - Backpack.css (auto)
 - Absurd | Absurd Framework (auto)
-- Phonon | PhononJs (auto)
 - Milligram | Milligram CSS (auto)
 - Water.css (auto)
-- Spectre.css | Spectre (auto)
 - Repaintless.css | Repaintless (auto)
-- Sakura | Sakura CSS (auto)
 - Ink (auto)
 - Photon | Photon UI (auto)
 - Simple.css (auto)
 - Gridlex (auto)
-- Susy (auto)
 - Neat | Bourbon Neat (auto)
-- Gumby Framework (auto)
 - Less Framework (auto)
 - Unsemantic (auto)
 - MVP.css (auto)
@@ -79,6 +62,23 @@ id: css-framework · domain: languages-tools · status: draft
 - Picnic CSS (auto)
 - Oat (auto)
 - BeerCSS (auto)
+- Skeleton | Skeleton CSS (auto)
+- Basscss (auto)
+- Halfmoon (auto)
+- Primer CSS | Primer (auto)
+- Tachyons (auto)
+- Lightning Design System | SLDS | Salesforce Lightning Design System (auto)
+- Spectrum CSS | Adobe Spectrum CSS (auto)
+- GOV.UK Frontend (auto)
+- Amaze UI | AMUI (auto)
+- Mini.css (auto)
+- Chota (auto)
+- Tabler | Tabler UI (auto)
+- Compass (auto)
+- YUI CSS | Yahoo UI CSS (auto)
+- Vanilla Framework (auto)
+- Pico CSS (auto)
+- nes.css (auto)
 
 ## Bit Flip
 - Yet Another Multicolumn Layout | YAML

@@ -1,0 +1,278 @@
+{
+ "Inline Variable": {
+  "score": 4.17,
+  "confidence": 0.46
+ },
+ "Rename Variable": {
+  "score": 5.91,
+  "confidence": 0.69
+ },
+ "Rename Method": {
+  "score": 5.09,
+  "confidence": 0.49
+ },
+ "Extract Method": {
+  "score": 5.13,
+  "confidence": 0.66
+ },
+ "Extract Variable": {
+  "score": 4.91,
+  "confidence": 0.62
+ },
+ "Move Method": {
+  "score": 4.18,
+  "confidence": 0.49
+ },
+ "Inline Method": {
+  "score": 4.49,
+  "confidence": 0.54
+ },
+ "Extract Class": {
+  "score": 3.92,
+  "confidence": 0.41
+ },
+ "Remove Dead Code": {
+  "score": 5.49,
+  "confidence": 0.61
+ },
+ "Replace Nested Conditional with Guard Clauses": {
+  "score": 4.15,
+  "confidence": 0.46
+ },
+ "Replace Conditional with Polymorphism": {
+  "score": 3.34,
+  "confidence": 0.29
+ },
+ "Introduce Null Object": {
+  "score": 2.12,
+  "confidence": 0.66
+ },
+ "Parallel Change": {
+  "score": 1.65,
+  "confidence": 0.6
+ },
+ "Rename Field": {
+  "score": 4.91,
+  "confidence": 0.55
+ },
+ "Encapsulate Field": {
+  "score": 3.42,
+  "confidence": 0.25
+ },
+ "Introduce Assertion": {
+  "score": 2.23,
+  "confidence": 0.55
+ },
+ "Extract Superclass": {
+  "score": 3.31,
+  "confidence": 0.31
+ },
+ "Hide Delegate": {
+  "score": 1.82,
+  "confidence": 0.64
+ },
+ "Inline Class": {
+  "score": 2.46,
+  "confidence": 0.58
+ },
+ "Pull Up Field": {
+  "score": 2.63,
+  "confidence": 0.53
+ },
+ "Pull Up Method": {
+  "score": 3.42,
+  "confidence": 0.26
+ },
+ "Push Down Field": {
+  "score": 2.47,
+  "confidence": 0.58
+ },
+ "Push Down Method": {
+  "score": 3.21,
+  "confidence": 0.32
+ },
+ "Move Field": {
+  "score": 3.2,
+  "confidence": 0.36
+ },
+ "Collapse Hierarchy": {
+  "score": 2.79,
+  "confidence": 0.52
+ },
+ "Remove Middle Man": {
+  "score": 3.57,
+  "confidence": 0.22
+ },
+ "Replace Temp with Query": {
+  "score": 2.3,
+  "confidence": 0.58
+ },
+ "Replace Error Code with Exception": {
+  "score": 3.22,
+  "confidence": 0.32
+ },
+ "Replace Magic Literal": {
+  "score": 4.53,
+  "confidence": 0.54
+ },
+ "Replace Primitive with Object": {
+  "score": 2.9,
+  "confidence": 0.48
+ },
+ "Replace Inheritance with Delegation": {
+  "score": 2.56,
+  "confidence": 0.57
+ },
+ "Consolidate Conditional Expression": {
+  "score": 2.68,
+  "confidence": 0.49
+ },
+ "Split Variable": {
+  "score": 3.47,
+  "confidence": 0.21
+ },
+ "Substitute Algorithm": {
+  "score": 2.03,
+  "confidence": 0.34
+ },
+ "Introduce Parameter Object": {
+  "score": 2.68,
+  "confidence": 0.52
+ },
+ "Split Table": {
+  "score": 2.28,
+  "confidence": 0.42
+ },
+ "Extract Interface": {
+  "score": 3.89,
+  "confidence": 0.38
+ },
+ "Encapsulate Record": {
+  "score": 2.23,
+  "confidence": 0.58
+ },
+ "Encapsulate Collection": {
+  "score": 2.66,
+  "confidence": 0.52
+ },
+ "Pull Up Constructor Body": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "Combine Functions into Class": {
+  "score": 2.06,
+  "confidence": 0.42
+ },
+ "Combine Functions into Transform": {
+  "score": 1.45,
+  "confidence": 0.55
+ },
+ "Remove Subclass": {
+  "score": 1.85,
+  "confidence": 0.64
+ },
+ "Remove Setting Method": {
+  "score": 2.76,
+  "confidence": 0.45
+ },
+ "Remove Flag Argument": {
+  "score": 3.32,
+  "confidence": 0.3
+ },
+ "Replace Parameter with Query": {
+  "score": 2.35,
+  "confidence": 0.6
+ },
+ "Replace Query with Parameter": {
+  "score": 1.7,
+  "confidence": 0.54
+ },
+ "Replace Derived Variable with Query": {
+  "score": 1.94,
+  "confidence": 0.58
+ },
+ "Replace Constructor with Factory Function": {
+  "score": 2.6,
+  "confidence": 0.52
+ },
+ "Replace Control Flag with Break": {
+  "score": 2.37,
+  "confidence": 0.51
+ },
+ "Replace Exception with Precheck": {
+  "score": 1.61,
+  "confidence": 0.58
+ },
+ "Replace Function with Command": {
+  "score": 1.93,
+  "confidence": 0.66
+ },
+ "Replace Command with Function": {
+  "score": 2.17,
+  "confidence": 0.58
+ },
+ "Replace Inline Code with Function Call": {
+  "score": 3.77,
+  "confidence": 0.26
+ },
+ "Replace Subclass with Delegate": {
+  "score": 1.8,
+  "confidence": 0.55
+ },
+ "Replace Type Code with Subclasses": {
+  "score": 3.14,
+  "confidence": 0.36
+ },
+ "Return Modified Value": {
+  "score": 0.96,
+  "confidence": 0.54
+ },
+ "Separate Query from Modifier": {
+  "score": 2.14,
+  "confidence": 0.6
+ },
+ "Slide Statements": {
+  "score": 1.3,
+  "confidence": 0.61
+ },
+ "Split Phase": {
+  "score": 1.21,
+  "confidence": 0.43
+ },
+ "Change Reference to Value": {
+  "score": 1.82,
+  "confidence": 0.48
+ },
+ "Change Value to Reference": {
+  "score": 2.1,
+  "confidence": 0.35
+ },
+ "Move Statements into Function": {
+  "score": 3.48,
+  "confidence": 0.13
+ },
+ "Move Statements to Callers": {
+  "score": 1.85,
+  "confidence": 0.42
+ },
+ "Branch by Abstraction": {
+  "score": 1.52,
+  "confidence": 0.66
+ },
+ "Replace Loop with Pipeline": {
+  "score": 1.38,
+  "confidence": 0.66
+ },
+ "Decompose Conditional": {
+  "score": 3.22,
+  "confidence": 0.32
+ },
+ "Split Loop": {
+  "score": 2.11,
+  "confidence": 0.55
+ },
+ "Parameterize Function": {
+  "score": 3.33,
+  "confidence": 0.26
+ }
+}

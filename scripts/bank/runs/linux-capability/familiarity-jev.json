@@ -146,5 +146,13 @@
  "CAP_MAC_OVERRIDE": {
   "score": 1.03,
   "confidence": 0.66
+ },
+ "CAP_BPF": {
+  "score": 1.71,
+  "confidence": 0.54
+ },
+ "CAP_PERFMON": {
+  "score": 1.24,
+  "confidence": 0.64
  }
 }

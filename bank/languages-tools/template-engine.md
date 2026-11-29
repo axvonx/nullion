@@ -6,8 +6,6 @@ id: template-engine · domain: languages-tools · status: draft
 - Mustache | mustache.js | Mustache templates (auto)
 
 ## Works on my machine
-- Smarty
-- Genshi
 - Haml
 
 ## Null pointer exception
@@ -28,6 +26,7 @@ id: template-engine · domain: languages-tools · status: draft
 - ERuby | ERB | Embedded Ruby (auto)
 - Inja (auto)
 - Lustache (auto)
+- Smarty (auto)
 
 ## Memory leak
 - FreeMarker | FTL (auto)
@@ -37,6 +36,8 @@ id: template-engine · domain: languages-tools · status: draft
 - StringTemplate (auto)
 - Hogan | Hogan.js (auto)
 - Text::Template (auto)
+- Genshi (auto)
+- Closure Templates | Google Closure Templates (auto)
 
 ## Race condition
 - MiniJinja (auto)
@@ -74,7 +75,6 @@ id: template-engine · domain: languages-tools · status: draft
 - Mako (auto)
 - EEx | Embedded Elixir (auto)
 - Groovy templates (auto)
-- Closure Templates | Google Closure Templates (auto)
 - HTML::Template (auto)
 - Cheetah | CheetahTemplate (auto)
 - Chameleon (auto)

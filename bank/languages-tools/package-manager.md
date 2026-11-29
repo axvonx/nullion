@@ -8,8 +8,6 @@ id: package-manager · domain: languages-tools · status: draft
 
 ## Works on my machine
 - nix | Nix package manager
-- aptitude
-- Synaptic
 
 ## Null pointer exception
 - Composer | PHP Composer (auto)
@@ -41,6 +39,7 @@ id: package-manager · domain: languages-tools · status: draft
 - mamba (auto)
 - Conan (auto)
 - Hex (auto)
+- aptitude (auto)
 
 ## Memory leak
 - Spack (auto)
@@ -80,6 +79,7 @@ id: package-manager · domain: languages-tools · status: draft
 - DUB (auto)
 - Scoop (auto)
 - Fink (auto)
+- Synaptic (auto)
 
 ## Bit Flip
 - akku

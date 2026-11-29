@@ -9,9 +9,7 @@ id: bus-standard · domain: hardware-security-history · status: draft
 - VGA | Video Graphics Array | D-Sub 15 (auto)
 
 ## Works on my machine
-- Greybus
 - NuBus | Apple NuBus
-- VMEbus | VME | VERSAmodule Eurocard bus
 
 ## Null pointer exception
 - I2C | I²C | IIC | I2C bus | Inter-Integrated Circuit (auto)
@@ -95,6 +93,8 @@ id: bus-standard · domain: hardware-security-history · status: draft
 - AHB | AMBA AHB | Advanced High-performance Bus (auto)
 - SDIO (auto)
 - AMBA | Advanced Microcontroller Bus Architecture (auto)
+- Greybus (auto)
+- VMEbus | VME | VERSAmodule Eurocard bus (auto)
 
 ## Bit Flip
 - IPMB

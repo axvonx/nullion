@@ -8,8 +8,6 @@ id: video-game-console-1990s · domain: hardware-security-history · status: dra
 - PlayStation | PS1 | PSX | Sony PlayStation | Sony PlayStation 1 (auto)
 
 ## Works on my machine
-- Amiga CD32 | CD32 | Commodore CD32
-- Atari Jaguar | Jaguar
 - Philips CD-i | CD-i
 
 ## Null pointer exception
@@ -17,13 +15,13 @@ id: video-game-console-1990s · domain: hardware-security-history · status: dra
 - Game Boy Color | GBC | Nintendo Game Boy Color (auto)
 - Dreamcast | Sega Dreamcast (auto)
 - Game Gear | Sega Game Gear (auto)
-- Casio Loopy | Loopy (auto)
 
 ## Memory leak
 - Virtual Boy | vboy | Nintendo Virtual Boy (auto)
 - TurboDuo | PC Engine Duo | NEC TurboDuo (auto)
 - Bandai Pippin | Apple Pippin | Pippin (auto)
 - WonderSwan | Bandai WonderSwan (auto)
+- Atari Jaguar | Jaguar (auto)
 
 ## Race condition
 - FM Towns Marty | Marty | FM Towns (auto)
@@ -31,6 +29,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: dra
 - Sega Pico | Pico (auto)
 - Neo Geo Pocket | Neo Geo Pocket Color | NGPC | NGP (auto)
 - PC-FX | NEC PC-FX (auto)
+- Amiga CD32 | CD32 | Commodore CD32 (auto)
 
 ## Heisenbug
 - Bandai Playdia | Playdia (auto)
@@ -40,6 +39,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: dra
 - Neo Geo CD (auto)
 - Sega Nomad | Nomad (auto)
 - Amstrad GX4000 | GX4000 (auto)
+- Casio Loopy | Loopy (auto)
 
 ## Bit Flip
 - Super A'Can | Funtech Super A'Can

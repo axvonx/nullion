@@ -7,8 +7,6 @@ id: linux-capability · domain: os-systems · status: draft
 - CAP_SYS_ADMIN | SYS_ADMIN (auto)
 
 ## Works on my machine
-- CAP_BPF
-- CAP_PERFMON
 - CAP_SYS_RAWIO
 
 ## Null pointer exception
@@ -23,16 +21,18 @@ id: linux-capability · domain: os-systems · status: draft
 - CAP_SYS_PTRACE | SYS_PTRACE (auto)
 - CAP_SYS_NICE | SYS_NICE (auto)
 
+## Memory leak
+- CAP_MKNOD | MKNOD (auto)
+- CAP_SYSLOG | SYSLOG (auto)
+
 ## Heisenbug
 - CAP_CHECKPOINT_RESTORE | CHECKPOINT_RESTORE (auto)
 - CAP_MAC_OVERRIDE | MAC_OVERRIDE (auto)
 - CAP_AUDIT_WRITE | AUDIT_WRITE (auto)
 - CAP_FSETID | FSETID (auto)
 - CAP_LINUX_IMMUTABLE | LINUX_IMMUTABLE (auto)
-- CAP_MKNOD | MKNOD (auto)
 - CAP_NET_BROADCAST | NET_BROADCAST (auto)
 - CAP_SETFCAP | SETFCAP (auto)
-- CAP_SYSLOG | SYSLOG (auto)
 - CAP_SYS_BOOT | SYS_BOOT (auto)
 - CAP_SYS_CHROOT | SYS_CHROOT (auto)
 - CAP_SYS_MODULE | SYS_MODULE (auto)
@@ -49,6 +49,8 @@ id: linux-capability · domain: os-systems · status: draft
 - CAP_FOWNER | FOWNER (auto)
 - CAP_SYS_RESOURCE | SYS_RESOURCE (auto)
 - CAP_WAKE_ALARM | WAKE_ALARM (auto)
+- CAP_BPF (auto)
+- CAP_PERFMON (auto)
 
 ## Bit Flip
 - CAP_AUDIT_READ

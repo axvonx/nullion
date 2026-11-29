@@ -1,0 +1,238 @@
+{
+ "AF_UNIX": {
+  "score": 3.16,
+  "confidence": 0.63
+ },
+ "AF_INET": {
+  "score": 4.06,
+  "confidence": 0.6
+ },
+ "AF_INET6": {
+  "score": 3.01,
+  "confidence": 0.6
+ },
+ "AF_PACKET": {
+  "score": 1.43,
+  "confidence": 0.62
+ },
+ "AF_BLUETOOTH": {
+  "score": 0.77,
+  "confidence": 0.68
+ },
+ "AF_CAN": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "AF_VSOCK": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "AF_KEY": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "AF_ROUTE": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "AF_IPX": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "AF_LINK": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "AF_NETLINK": {
+  "score": 1.15,
+  "confidence": 0.64
+ },
+ "AF_XDP": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "AF_X25": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "AF_APPLETALK": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "AF_DECnet": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "AF_ISDN": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "AF_SNA": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "AF_AX25": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "AF_TIPC": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "AF_RDS": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "AF_SMC": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "AF_IEEE802154": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "AF_NFC": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "AF_IRDA": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "AF_HYPERV": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "AF_CCITT": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "AF_RXRPC": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "AF_PHONET": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "AF_MCTP": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "AF_KCM": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "AF_IUCV": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "AF_NETROM": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "AF_ROSE": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "AF_ECONET": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "AF_PPPOX": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "AF_CAIF": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "AF_NETBEUI": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "AF_WANPIPE": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "AF_LLC": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "AF_NDRV": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "AF_SYSTEM": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "AF_BTH": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "AF_NETBIOS": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "AF_ATMPVC": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "AF_ATMSVC": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "AF_ATM": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "AF_NATM": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "AF_ECMA": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "AF_PUP": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "AF_NS": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "AF_OSI": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "AF_HYLINK": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "AF_IMPLINK": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "AF_LAT": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "AF_DLI": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "AF_CHAOS": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "AF_NETGRAPH": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "AF_ASH": {
+  "score": 0.19,
+  "confidence": 0.91
+ }
+}

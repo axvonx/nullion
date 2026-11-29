@@ -29,8 +29,7 @@ id: language-feature · domain: languages-tools · status: draft
 - const | constants | final (auto)
 
 ## Works on my machine
-- dynamic dispatch
-- static polymorphism
+- goto | goto statement
 
 ## Null pointer exception
 - list comprehension | list comprehensions (auto)
@@ -55,8 +54,11 @@ id: language-feature · domain: languages-tools · status: draft
 - assertion | assert | assertions (auto)
 - async await | async | await (auto)
 - tuple | tuples (auto)
-- goto | goto statement (auto)
 - function-like macro (auto)
+- dynamic dispatch (auto)
+
+## Memory leak
+- static polymorphism (auto)
 
 ## Heisenbug
 - derive macro | custom derive (auto)

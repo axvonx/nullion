@@ -7,8 +7,6 @@ id: version-control-system · domain: languages-tools · status: draft
 
 ## Works on my machine
 - Darcs
-- Monotone | Monotone (software)
-- Pijul
 
 ## Null pointer exception
 - CVS | Concurrent Versions System (auto)
@@ -26,6 +24,8 @@ id: version-control-system · domain: languages-tools · status: draft
 - SourceGear Vault (auto)
 - AccuRev | AccuRev SCM (auto)
 - SCCS | Source Code Control System (auto)
+- Distributed Concurrent Versions System | DCVS (auto)
+- Sapling | Sapling SCM (auto)
 
 ## Race condition
 - Surround SCM (auto)
@@ -46,7 +46,6 @@ id: version-control-system · domain: languages-tools · status: draft
 - Piper (auto)
 - PTC Integrity (auto)
 - Rational Synergy | IBM Rational Synergy | Telelogic Synergy (auto)
-- Distributed Concurrent Versions System | DCVS (auto)
 - Code Co-op (auto)
 - Veracity (auto)
 - Aegis (auto)
@@ -67,8 +66,9 @@ id: version-control-system · domain: languages-tools · status: draft
 - Bazaar | GNU Bazaar | Breezy | bzr | Bazaar VCS (auto)
 - RCS | Revision Control System | GNU RCS (auto)
 - Dimensions CM | Serena Dimensions CM | Serena Dimensions (auto)
-- Sapling | Sapling SCM (auto)
 - MKS Source Integrity | Source Integrity (auto)
+- Monotone | Monotone (software) (auto)
+- Pijul (auto)
 
 ## Bit Flip
 - Vesta | Vesta (software configuration management)

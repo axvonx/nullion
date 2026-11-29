@@ -7,8 +7,6 @@ id: intel-microarchitecture · domain: hardware-security-history · status: draf
 - Skylake | SKL (auto)
 
 ## Works on my machine
-- Goldmont Plus
-- Gracemont
 - Penryn
 
 ## Null pointer exception
@@ -77,6 +75,8 @@ id: intel-microarchitecture · domain: hardware-security-history · status: draf
 - McKinley (auto)
 - Merom (auto)
 - Redwood Cove (auto)
+- Goldmont Plus (auto)
+- Gracemont (auto)
 
 ## Bit Flip
 - Larrabee

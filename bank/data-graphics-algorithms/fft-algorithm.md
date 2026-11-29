@@ -7,8 +7,6 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: draft
 - decimation-in-time FFT | DIT FFT (auto)
 
 ## Works on my machine
-- Good-Thomas algorithm | Prime-factor FFT algorithm | prime-factor FFT | Good-Thomas | Good-Thomas FFT | prime-factor algorithm
-- Goertzel algorithm
 - Winograd FFT | Winograd | Winograd Fourier transform algorithm | WFTA
 
 ## Null pointer exception
@@ -19,6 +17,7 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: draft
 
 ## Race condition
 - Schönhage-Strassen transform (auto)
+- Goertzel algorithm (auto)
 
 ## Heisenbug
 - Bailey's FFT algorithm | four-step FFT (auto)
@@ -69,6 +68,7 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: draft
 - radix-2^2 FFT (auto)
 - chirp transform algorithm (auto)
 - radix-4 Stockham FFT (auto)
+- Good-Thomas algorithm | Prime-factor FFT algorithm | prime-factor FFT | Good-Thomas | Good-Thomas FFT | prime-factor algorithm (auto)
 
 ## Bit Flip
 - Cyclotomic fast Fourier transform

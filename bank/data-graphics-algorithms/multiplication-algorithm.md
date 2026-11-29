@@ -6,8 +6,6 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: draf
 - long multiplication | column multiplication | grade-school multiplication (auto)
 
 ## Works on my machine
-- Lattice multiplication | Grid method multiplication
-- Napier's bones
 - Ancient Egyptian multiplication
 
 ## Null pointer exception
@@ -25,6 +23,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: draf
 - Montgomery multiplication (auto)
 - Schönhage–Strassen algorithm | Schönhage-Strassen algorithm (auto)
 - CORDIC-based multiplication | CORDIC multiplication (auto)
+- Napier's bones (auto)
 
 ## Heisenbug
 - Comba multiplication | Comba method (auto)
@@ -73,6 +72,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: draf
 - Interleaved modular multiplication (auto)
 - Canonical signed digit multiplication | CSD multiplication (auto)
 - Modified Baugh–Wooley (auto)
+- Lattice multiplication | Grid method multiplication (auto)
 
 ## Bit Flip
 - Genaille–Lucas rulers

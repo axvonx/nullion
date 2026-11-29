@@ -1,0 +1,342 @@
+{
+ "Cortex-M4": {
+  "score": 3.02,
+  "confidence": 0.67
+ },
+ "Cortex-A53": {
+  "score": 2.84,
+  "confidence": 0.63
+ },
+ "Cortex-A55": {
+  "score": 2.29,
+  "confidence": 0.52
+ },
+ "Cortex-A57": {
+  "score": 2.2,
+  "confidence": 0.58
+ },
+ "Cortex-A72": {
+  "score": 2.85,
+  "confidence": 0.62
+ },
+ "Cortex-A76": {
+  "score": 2.54,
+  "confidence": 0.6
+ },
+ "Cortex-A78": {
+  "score": 2.57,
+  "confidence": 0.6
+ },
+ "Cortex-M0": {
+  "score": 2.64,
+  "confidence": 0.65
+ },
+ "Cortex-M0+": {
+  "score": 2.34,
+  "confidence": 0.56
+ },
+ "Cortex-M3": {
+  "score": 3.03,
+  "confidence": 0.7
+ },
+ "Cortex-M7": {
+  "score": 2.81,
+  "confidence": 0.66
+ },
+ "Neoverse N1": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "ARM7TDMI": {
+  "score": 2.63,
+  "confidence": 0.53
+ },
+ "Cortex-A9": {
+  "score": 2.65,
+  "confidence": 0.66
+ },
+ "Cortex-R52": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "Cortex-A8": {
+  "score": 2.71,
+  "confidence": 0.59
+ },
+ "Cortex-A7": {
+  "score": 2.62,
+  "confidence": 0.62
+ },
+ "Cortex-A15": {
+  "score": 2.7,
+  "confidence": 0.6
+ },
+ "ARM1176JZF-S": {
+  "score": 1.14,
+  "confidence": 0.66
+ },
+ "XScale": {
+  "score": 1.67,
+  "confidence": 0.59
+ },
+ "Cortex-A35": {
+  "score": 2.01,
+  "confidence": 0.6
+ },
+ "Cortex-A65": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "Cortex-A720": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "Cortex-A73": {
+  "score": 2.57,
+  "confidence": 0.6
+ },
+ "Cortex-A75": {
+  "score": 2.28,
+  "confidence": 0.57
+ },
+ "Cortex-A77": {
+  "score": 2.62,
+  "confidence": 0.62
+ },
+ "Cortex-A78C": {
+  "score": 1.45,
+  "confidence": 0.62
+ },
+ "Cortex-M1": {
+  "score": 1.71,
+  "confidence": 0.55
+ },
+ "Cortex-M23": {
+  "score": 1.9,
+  "confidence": 0.5
+ },
+ "Cortex-M33": {
+  "score": 2.77,
+  "confidence": 0.68
+ },
+ "Cortex-M55": {
+  "score": 1.3,
+  "confidence": 0.68
+ },
+ "Cortex-M85": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "ARM9TDMI": {
+  "score": 2.28,
+  "confidence": 0.58
+ },
+ "ARM926EJ-S": {
+  "score": 1.56,
+  "confidence": 0.6
+ },
+ "Cortex-R4": {
+  "score": 1.61,
+  "confidence": 0.59
+ },
+ "Cortex-R5": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "Cortex-A715": {
+  "score": 1.78,
+  "confidence": 0.52
+ },
+ "Cortex-A725": {
+  "score": 1.42,
+  "confidence": 0.59
+ },
+ "Cortex-A510": {
+  "score": 1.77,
+  "confidence": 0.52
+ },
+ "Cortex-A520": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "Cortex-X1": {
+  "score": 2.49,
+  "confidence": 0.56
+ },
+ "Cortex-X2": {
+  "score": 2.24,
+  "confidence": 0.57
+ },
+ "Cortex-X3": {
+  "score": 1.72,
+  "confidence": 0.55
+ },
+ "Cortex-X4": {
+  "score": 1.96,
+  "confidence": 0.47
+ },
+ "Cortex-X925": {
+  "score": 1.61,
+  "confidence": 0.55
+ },
+ "Neoverse E1": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "Neoverse N2": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "Neoverse N3": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "Neoverse V1": {
+  "score": 1.26,
+  "confidence": 0.68
+ },
+ "Neoverse V2": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "Neoverse V3": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "C1-Pro": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "C1-Premium": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "C1-Ultra": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Firestorm": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Kryo": {
+  "score": 1.68,
+  "confidence": 0.53
+ },
+ "Denver": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Cortex-A710": {
+  "score": 1.84,
+  "confidence": 0.5
+ },
+ "Cortex-A5": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "C1-Nano": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "C2-Ultra": {
+  "score": 0.75,
+  "confidence": 0.65
+ },
+ "ARM920T": {
+  "score": 1.86,
+  "confidence": 0.5
+ },
+ "ARM946E-S": {
+  "score": 1.04,
+  "confidence": 0.69
+ },
+ "ARM720T": {
+  "score": 1.23,
+  "confidence": 0.66
+ },
+ "ARM740T": {
+  "score": 1.15,
+  "confidence": 0.68
+ },
+ "ARM922T": {
+  "score": 1.52,
+  "confidence": 0.6
+ },
+ "ARM925T": {
+  "score": 1.5,
+  "confidence": 0.62
+ },
+ "ARM940T": {
+  "score": 1.02,
+  "confidence": 0.7
+ },
+ "ARM1020E": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "ARM1022E": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "ARM1026EJ-S": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "ARM1136JF-S": {
+  "score": 1.13,
+  "confidence": 0.66
+ },
+ "Feroceon": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "Mohawk": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "Carmel": {
+  "score": 1.1,
+  "confidence": 0.6
+ },
+ "STAR-MC1": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Cortex-A320": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "Cortex-M35P": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "SC000": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "SC300": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "ARM1": {
+  "score": 1.0,
+  "confidence": 0.64
+ },
+ "ARM2": {
+  "score": 1.39,
+  "confidence": 0.64
+ },
+ "ARM3": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "ARM6": {
+  "score": 1.46,
+  "confidence": 0.28
+ },
+ "Icestorm": {
+  "score": 1.02,
+  "confidence": 0.5
+ }
+}

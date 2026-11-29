@@ -7,8 +7,6 @@ id: microprocessor · domain: hardware-security-history · status: draft
 - 80386 | Intel 80386 | 386 | i386 (auto)
 
 ## Works on my machine
-- Xtensa | Tensilica Xtensa
-- MicroBlaze | Xilinx MicroBlaze
 - Signetics 2650 | 2650
 
 ## Null pointer exception
@@ -30,6 +28,8 @@ id: microprocessor · domain: hardware-security-history · status: draft
 
 ## Memory leak
 - Stanford MIPS (auto)
+- Xtensa | Tensilica Xtensa (auto)
+- MicroBlaze | Xilinx MicroBlaze (auto)
 
 ## Race condition
 - 65816 | 65C816 (auto)

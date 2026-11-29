@@ -3,50 +3,30 @@ id: linux-kernel-thread · domain: os-systems · status: draft
 > Any named kernel thread that appears as a kernel process in the Linux kernel source or in ps output.
 
 ## Off-by-one
-- kswapd | swap daemon (auto)
-- kthreadd | kthread daemon (auto)
-- ksoftirqd | soft irq daemon (auto)
 - kworker | kernel worker (auto)
+- watchdog (auto)
 
 ## Works on my machine
-- khugepaged | huge page daemon
-- watchdog
+- kthreadd | kthread daemon
 
 ## Null pointer exception
-- migration | migration thread (auto)
-- rcu_preempt (auto)
-- kcompactd (auto)
-- kblockd (auto)
 - nfsd (auto)
+- kswapd | swap daemon (auto)
+- ksoftirqd | soft irq daemon (auto)
+- khungtaskd (auto)
+- kauditd (auto)
+- kjournald (auto)
+- pdflush | pdflush daemon (auto)
 
 ## Memory leak
-- khungtaskd (auto)
-- oom_reaper (auto)
-- kauditd (auto)
-- jbd2 | journaling block device 2 (auto)
-- kdevtmpfs (auto)
+- ext4lazyinit (auto)
+- events (auto)
 
 ## Race condition
-- ksmd | ksm daemon (auto)
-- kthrotld (auto)
-- kcryptd (auto)
-- kjournald (auto)
-- rcu_sched (auto)
-- kmemleak (auto)
-- khubd (auto)
-- xfsaild | xfs ail thread (auto)
-- rcuog (auto)
-- rcuop (auto)
-- rcu_tasks_kthread (auto)
-- ext4lazyinit (auto)
-- btrfs-cleaner (auto)
-- btrfs-transaction (auto)
-- lockd (auto)
-- kcopyd (auto)
+- oom_reaper (auto)
 
 ## Heisenbug
 - kdamond (auto)
-- pdflush | pdflush daemon (auto)
 - bdflush | buffer dirty flush (auto)
 - kupdated | update daemon (auto)
 - kintegrityd (auto)
@@ -66,11 +46,31 @@ id: linux-kernel-thread · domain: os-systems · status: draft
 - kmirrord (auto)
 - kmpathd (auto)
 - aio | asynchronous io (auto)
-- events (auto)
 - kacpid | acpi daemon (auto)
 - khelper | kernel helper (auto)
 - dlm_scand (auto)
 - dlm_recoverd (auto)
+- migration | migration thread (auto)
+- rcu_preempt (auto)
+- kcompactd (auto)
+- kblockd (auto)
+- khugepaged | huge page daemon (auto)
+- jbd2 | journaling block device 2 (auto)
+- kdevtmpfs (auto)
+- ksmd | ksm daemon (auto)
+- kthrotld (auto)
+- kcryptd (auto)
+- rcu_sched (auto)
+- kmemleak (auto)
+- khubd (auto)
+- xfsaild | xfs ail thread (auto)
+- rcuog (auto)
+- rcuop (auto)
+- rcu_tasks_kthread (auto)
+- btrfs-cleaner (auto)
+- btrfs-transaction (auto)
+- lockd (auto)
+- kcopyd (auto)
 
 ## Bit Flip
 - kpsmoused

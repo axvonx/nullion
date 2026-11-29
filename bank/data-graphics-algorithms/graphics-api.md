@@ -8,8 +8,6 @@ id: graphics-api · domain: data-graphics-algorithms · status: draft
 - OpenGL ES | GLES | OpenGL ES 2.0 | GLES2 | opengles2 | OpenGL for Embedded Systems | OGLES (auto)
 
 ## Works on my machine
-- GDI | Windows GDI
-- OpenVG | OVG
 - Glide | 3dfx Glide | Glide API
 
 ## Null pointer exception
@@ -18,6 +16,7 @@ id: graphics-api · domain: data-graphics-algorithms · status: draft
 - Vulkan | Khronos Vulkan | Vulkan API (auto)
 - WebGL | WebGL 2 (auto)
 - OpenCL | Open Computing Language | OCL (auto)
+- GDI | Windows GDI (auto)
 
 ## Memory leak
 - WebGPU | wgpu | WebGPU API (auto)
@@ -31,6 +30,7 @@ id: graphics-api · domain: data-graphics-algorithms · status: draft
 
 ## Race condition
 - SDL_gpu | SDL3 GPU (auto)
+- OpenVG | OVG (auto)
 
 ## Heisenbug
 - GX2 | Wii U GX2 | Nintendo GX2 (auto)
