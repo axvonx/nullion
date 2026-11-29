@@ -229,6 +229,71 @@ export function mountQuipDrawer(quips: DynamicQuipsController, hooks: DebugHooks
       </details>`;
   };
 
+  const formatReport = (): string => {
+    const list = quips.history();
+    const g = hooks.game();
+    const mode = g.mode === 'daily' ? 'Daily' : g.mode === 'endless' ? 'Endless' : 'True Endless';
+    const lines: string[] = [
+      `# Nullion Quip Inspector (${mode} · Puzzle #${g.puzzle} · Depth ${g.depth} · ${list.length} round${list.length === 1 ? '' : 's'})`,
+    ];
+    if (list.length === 0) {
+      lines.push('', 'No rounds recorded yet.');
+      return lines.join('\n');
+    }
+
+    const latest = list[list.length - 1]!;
+    const latestRound = g.rounds[latest.roundIdx];
+    const latestAns = latestRound?.locked ? `${latestRound.locked.entry.name} (+${latestRound.locked.pushed})` : 'No answer (+0)';
+    lines.push(
+      '',
+      `## Latest Round (R${latest.roundIdx + 1})`,
+      `- **Answer**: ${latestAns} · **${tierLabel(latest.tier)}** · Layer: ${latest.debug.layer}`,
+      `- **Selected**: [${KIND_LABELS[latest.kind]}] **${keyLabel(latest.chosenKey)}** (conf ${pct(latest.confidence)})`,
+      `- **Quip**: "${latest.quip}" (${latest.charLen}/60)`,
+      `- **Why**: ${latest.debug.reason}`,
+      '',
+      '### Dimensions',
+      ...latest.debug.dimensions.map(
+        (dim) =>
+          `- **${dim.dimension}** -> ${keyLabel(dim.pole)}: ${pct(dim.confidence)} (${dim.status}${dim.reason ? `: ${dim.reason}` : ''}) — ${dim.detail}`,
+      ),
+      '',
+      '### Candidate Lottery',
+      ...latest.debug.lottery.map(
+        (c) =>
+          `- ${c.won ? '[WINNER] ' : ''}${keyLabel(c.key)} (${KIND_LABELS[c.kind]}): conf ${c.kind === 'neutral' ? '—' : pct(c.confidence)}, 12-rd uses ${c.recentUses}x (${c.usageMultiplier.toFixed(2)}), score ${c.weight.toFixed(2)}, odds ${pct(c.winChance)}`,
+      ),
+    );
+    if (latest.debug.filtered.length > 0) {
+      lines.push(
+        '',
+        '### Filtered / Blocked',
+        ...latest.debug.filtered.map((f) => `- ${keyLabel(f.key)} (${pct(f.confidence)}): ${f.reason}`),
+      );
+    }
+
+    const t = latest.debug.telemetry;
+    lines.push(
+      '',
+      '### Latest Telemetry',
+      `- Time: ${t.answerSec}s / ${t.timerSec}s (${t.timePct}%) · First key: ${t.ttfkSec}s (${t.keystrokes} keys)`,
+      `- Rejects: ${t.semanticRejects}${t.hintProbe ? ' (hint probe)' : ''} · Significant fuzzy: ${t.significantFuzzy ? 'Yes' : 'No'} (run: ${t.totalSignificantFuzzy}) · Duplicates: ${t.duplicateAttempts}`,
+      `- Deleted better: ${t.deletedBetterTier ? 'Yes' : 'No'} · Tab away: ${t.tabAwaySec}s · Paste: ${t.pasted ? 'Yes' : 'No'}`,
+      `- Prev reveal: ${t.propClicksPrevReveal} props, ${t.hideTogglesPrevReveal} veils · One-off budget: ${t.oneOffBudget}`,
+      '',
+      '### Run History',
+      ...list.map((d) => {
+        const rr = g.rounds[d.roundIdx];
+        const ans = rr?.locked ? rr.locked.entry.name : 'timeout';
+        const dt = d.debug.telemetry;
+        return `- R${d.roundIdx + 1} (${ans} · ${tierLabel(d.tier)} · ${dt.answerSec}s/${dt.timerSec}s · rej:${dt.semanticRejects}${dt.significantFuzzy ? ' · fuzzy' : ''}): [${KIND_LABELS[d.kind]}] ${keyLabel(d.chosenKey)} -> "${d.quip}"`;
+      }),
+    );
+    return lines.join('\n');
+  };
+
+  let copiedTimer = 0;
+
   const render = () => {
     const on = quips.isEnabled();
     const d = quips.lastDecision();
@@ -252,6 +317,7 @@ export function mountQuipDrawer(quips: DynamicQuipsController, hooks: DebugHooks
       <header class="dbg-q-head">
         <div class="dbg-q-title">Quip Inspector</div>
         <div class="dbg-q-actions">
+          <button type="button" data-action="copy"${quips.history().length === 0 ? ' disabled' : ''}>Copy</button>
           <button type="button" data-action="toggle">${on ? 'On' : 'Off'}</button>
           <button type="button" data-action="reset">Reset</button>
           <button type="button" data-action="hide" aria-label="Hide Quip Inspector">Hide ▾</button>
@@ -259,6 +325,17 @@ export function mountQuipDrawer(quips: DynamicQuipsController, hooks: DebugHooks
       </header>
       <div class="dbg-q-body">${bodyHtml}</div>`;
 
+    const copyBtn = drawer.querySelector<HTMLButtonElement>('[data-action="copy"]');
+    copyBtn?.addEventListener('click', () => {
+      const report = formatReport();
+      void navigator.clipboard.writeText(report).then(() => {
+        clearTimeout(copiedTimer);
+        copyBtn.textContent = 'Copied';
+        copiedTimer = window.setTimeout(() => {
+          copyBtn.textContent = 'Copy';
+        }, 1400);
+      });
+    });
     drawer.querySelector('[data-action="toggle"]')?.addEventListener('click', () => quips.setEnabled(!quips.isEnabled()));
     drawer.querySelector('[data-action="reset"]')?.addEventListener('click', () => quips.reset());
     drawer.querySelector('[data-action="hide"]')?.addEventListener('click', () => setOpen(false));
