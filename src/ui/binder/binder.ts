@@ -16,6 +16,7 @@ import { V4_LIBRARIES } from '../../render/v4/libraries';
 import { drawTopicProp, TOPIC_PROPS } from '../../render/v4/topics';
 import { GLYPH_H, GLYPH_W, SPACE_W, WATERMARK_GLYPHS, lineWidth } from '../../render/v4/watermark';
 import { CELL_H, CELL_W, GLYPHS, WORDMARK_OUTLINE, drawGlyph, layoutWord } from '../wordmark';
+import { text } from '../../text';
 import { sqSep } from '../dom';
 import { toCss } from '../ui-scale';
 
@@ -504,24 +505,24 @@ export class FieldManualBinder {
         return this.titleLeaf(folio, side);
       case 'intro':
         return this.frame('INTRO(7)', folio, side, [
-          ...this.sec('NAME', 'intro — how to read this manual'),
-          ...this.sec('DESCRIPTION', 'Each chapter is one layer of the stack. A chapter stays sealed until your cursor has reached its layer.'),
-          ...this.sec('', 'Log what you see by clicking it while you dive. Each page is stamped with the day you first saw it.'),
-          ...this.sec('RARITY', 'Common things are there every day. Uncommon: about one day in two. Rare: one in five. Mythic: one in fourteen. Everyone’s stack holds the same things on a given day.'),
-          ...this.sec('SEE ALSO', 'The index, at the back.'),
+          ...this.sec('NAME', text('binder.intro.name')),
+          ...this.sec('DESCRIPTION', text('binder.intro.description')),
+          ...this.sec('', text('binder.intro.logging')),
+          ...this.sec('RARITY', text('binder.intro.rarity')),
+          ...this.sec('SEE ALSO', text('binder.intro.see-also')),
         ]);
       case 'contents':
         return this.contentsLeaf(folio, side);
       case 'notes':
-        return this.frame('NOTES', folio, side, [el('p', 'bd-pencil bd-pencil-block', 'the deeper it goes, the stranger the wildlife.')]);
+        return this.frame('NOTES', folio, side, [el('p', 'bd-pencil bd-pencil-block', text('binder.notes.pencilled'))]);
       case 'divider':
         return this.dividerLeaf(l.chapter, folio);
       case 'chapter-list':
         return this.chapterListLeaf(l.chapter, folio, side);
       case 'sealed':
         return this.frame(`CHAPTER ${l.chapter.no}`, folio, side, [
-          el('p', 'bd-blank', 'The pages of this chapter are sealed.'),
-          el('p', 'bd-blank-sub', `Reach ${l.chapter.name} to open them.`),
+          el('p', 'bd-blank', text('binder.sealed.heading')),
+          el('p', 'bd-blank-sub', text('binder.sealed.reach', { layer: l.chapter.name })),
         ]);
       case 'plate':
         return this.plateLeaf(l.entry, folio, side);
@@ -636,7 +637,7 @@ export class FieldManualBinder {
     const t = el('div', 'bd-titlepage');
     t.append(this.titleWordmark(), el('div', 'bd-t-sub', 'Field Manual'));
     const n = manualStore.foundCount();
-    if (n) t.append(el('div', 'bd-pencil bd-pencil-block', `${n} logged so far`));
+    if (n) t.append(el('div', 'bd-pencil bd-pencil-block', text('binder.title.logged-count', { count: n })));
     return this.frame('', folio, side, [t]);
   }
 
@@ -662,13 +663,13 @@ export class FieldManualBinder {
     idx.append(el('span', 'bd-ct-n', ''), el('span', 'bd-ct-name bd-it', 'Index'), el('span', 'bd-ct-p', 'I-1'));
     idx.addEventListener('click', () => this.go(this.book.length - 1));
     table.append(idx);
-    return this.frame('CONTENTS', folio, side, [table, el('div', 'bd-gloss', 'Boxes are the entries filed in each chapter; filled ones are logged.')]);
+    return this.frame('CONTENTS', folio, side, [table, el('div', 'bd-gloss', text('binder.contents.gloss'))]);
   }
 
   private dividerLeaf(c: Chapter, folio: string): Node[] {
     const open = manualStore.hasReached(c.layer);
     const d = el('div', `bd-divider${open ? '' : ' sealed'} tint-${Number(c.no) % 3}`);
-    d.append(el('div', 'bd-div-num', c.no), el('div', 'bd-div-name', c.name), el('div', 'bd-div-sub', open ? LAYER_ART[c.layer].blurb : 'Sealed until you reach this layer.'));
+    d.append(el('div', 'bd-div-num', c.no), el('div', 'bd-div-name', c.name), el('div', 'bd-div-sub', open ? LAYER_ART[c.layer].blurb : text('binder.divider.sealed')));
     if (!open) d.append(el('div', 'bd-seal', 'SEALED'));
     d.append(el('div', 'bd-div-folio', folio));
     return [d];
@@ -697,7 +698,7 @@ export class FieldManualBinder {
       });
       list.append(row);
     }
-    if (!c.entries.length && !c.stubs.length) list.append(el('p', 'bd-blank-sub', 'Nothing is filed here yet.'));
+    if (!c.entries.length && !c.stubs.length) list.append(el('p', 'bd-blank-sub', text('binder.chapter.empty')));
     return this.frame(`CHAPTER ${c.no}`, folio, side, [el('div', 'bd-ms', 'IN THIS CHAPTER'), list]);
   }
 
@@ -726,7 +727,7 @@ export class FieldManualBinder {
     const mount = el('div', 'bd-mount');
     mount.append(plateCanvas(s, 260, 170, 'sprite', this.live));
     const cap = el('div', 'bd-figcap');
-    cap.append(el('b', '', `Figure ${folio}${letter(ds.indexOf(s))}.`), ` ${e.name} as observed in ${LAYER_NAME.get(s.layer)}.`);
+    cap.append(el('b', '', `Figure ${folio}${letter(ds.indexOf(s))}.`), ` ${text('binder.plate.caption', { name: e.name, layer: LAYER_NAME.get(s.layer) ?? s.layer })}`);
     const strip = el('div', 'bd-figrow');
     ds.forEach((x, i) => {
       const seen = manualStore.hasLayer(e.id, x.layer);
@@ -747,7 +748,7 @@ export class FieldManualBinder {
     const meta = MANUAL_RARITIES[e.rarity];
     const rate = formatRate(shownRate(e, s));
     const rar = el('div', 'bd-pencil bd-rarity');
-    rar.append(el('span', `bd-hl hl-${e.rarity}`, meta.label.toLowerCase()), sqSep(), rate ? `${rate} of days` : 'comes with its questions');
+    rar.append(el('span', `bd-hl hl-${e.rarity}`, meta.label.toLowerCase()), sqSep(), rate ? text('binder.plate.rate-days', { rate }) : text('binder.plate.rate-questions'));
     return this.frame(tag, folio, side, [mount, cap, strip, rar]);
   }
 
@@ -856,7 +857,7 @@ export class FieldManualBinder {
     if (!manualStore.isFound(e.id)) {
       // The rumour is hand-written per entry (docs/field-manual.md); an entry without one just shows the blank page.
       return this.frame('???', folio, side, [
-        el('p', 'bd-blank', 'This page intentionally left blank.'),
+        el('p', 'bd-blank', text('binder.text.blank')),
         e.rumour ? el('p', 'bd-pencil bd-pencil-block', e.rumour) : null,
       ].filter((n): n is HTMLParagraphElement => n !== null));
     }
@@ -902,7 +903,7 @@ export class FieldManualBinder {
       stamp.style.setProperty('--st-r', `${sr}deg`);
       foot.append(stamp);
       if (st.prompt) {
-        const found = el('div', 'bd-pencil bd-found', `found during “${st.prompt.toLowerCase()}” ✓`);
+        const found = el('div', 'bd-pencil bd-found', text('binder.text.found-during', { prompt: st.prompt.toLowerCase() }));
         const fx = Math.round((hash01(`${key}|fx`) - 0.5) * 14);
         const fr = (-1.6 + hash01(`${key}|fr`) * 2.8).toFixed(1);
         found.style.setProperty('--fd-x', `${fx}px`);
@@ -989,7 +990,7 @@ export class FieldManualBinder {
     body.push(table);
     if (half === 0 && !entries.length) {
       const anyFound = bookChapters().some((c) => c.entries.some((e) => manualStore.isFound(e.id)));
-      body.push(el('p', 'bd-blank-sub', anyFound ? 'No entry matches.' : 'Nothing logged yet. Click what you see while you dive.'));
+      body.push(el('p', 'bd-blank-sub', anyFound ? text('binder.index.no-match') : text('binder.index.empty')));
     }
     return this.frame('INDEX', folio, side, body);
   }

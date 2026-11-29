@@ -1,0 +1,141 @@
+# Field Manual Binder
+
+The Field Manual binder’s framing copy: intro page, pencil notes, sealed-chapter messages, captions, and empty states.
+
+## binder.intro.name
+where: Field Manual intro page, under NAME
+when: reading the intro page of the Field Manual
+status: draft
+
+intro — how to read this manual
+
+## binder.intro.description
+where: Field Manual intro page, first paragraph under DESCRIPTION
+when: reading the intro page of the Field Manual
+status: draft
+
+Each chapter is one layer of the stack. A chapter stays sealed until your cursor has reached its layer.
+
+## binder.intro.logging
+where: Field Manual intro page, second paragraph under DESCRIPTION
+when: reading the intro page of the Field Manual
+status: draft
+
+Log what you see by clicking it while you dive. Each page is stamped with the day you first saw it.
+
+## binder.intro.rarity
+where: Field Manual intro page, under RARITY
+when: reading the intro page of the Field Manual
+status: draft
+
+Common things are there every day. Uncommon: about one day in two. Rare: one in five. Mythic: one in fourteen. Everyone’s stack holds the same things on a given day.
+
+## binder.intro.see-also
+where: Field Manual intro page, under SEE ALSO
+when: reading the intro page of the Field Manual
+status: draft
+
+The index, at the back.
+
+## binder.notes.pencilled
+where: Field Manual notes page opposite Contents, in pencil handwriting
+when: reading the front-matter spread of the Field Manual
+status: draft
+
+the deeper it goes, the stranger the wildlife.
+
+## binder.sealed.heading
+where: Field Manual sealed chapter spread, main line
+when: opening a chapter whose layer the player has not reached yet
+status: draft
+
+The pages of this chapter are sealed.
+
+## binder.sealed.reach
+where: Field Manual sealed chapter spread, sub-line under the heading
+when: opening a chapter whose layer the player has not reached yet
+vars: {layer}
+status: draft
+
+Reach {layer} to open them.
+
+## binder.title.logged-count
+where: Field Manual title page, pencilled count under the title
+when: the player has logged at least one entry
+vars: {count}
+status: draft
+
+{count} logged so far
+
+## binder.contents.gloss
+where: Field Manual Contents page, footnote under the chapter list
+when: viewing the table of contents
+status: draft
+
+Boxes are the entries filed in each chapter; filled ones are logged.
+
+## binder.divider.sealed
+where: Field Manual chapter divider page, subtitle under the chapter name
+when: the chapter’s layer has not been reached yet
+status: draft
+
+Sealed until you reach this layer.
+
+## binder.chapter.empty
+where: Field Manual chapter listing page
+when: a chapter has no entries or cross-reference stubs yet
+status: draft
+
+Nothing is filed here yet.
+
+## binder.plate.caption
+where: Field Manual entry plate page, caption text after "Figure 1-3a."
+when: viewing a logged entry’s illustration plate
+vars: {name}, {layer}
+status: draft
+
+{name} as observed in {layer}.
+
+## binder.plate.rate-days
+where: Field Manual entry plate page, pencilled rarity line after the rarity highlight
+when: viewing a logged entry with a daily sighting rate
+vars: {rate}
+status: draft
+
+{rate} of days
+
+## binder.plate.rate-questions
+where: Field Manual entry plate page, pencilled rarity line after the rarity highlight
+when: viewing a logged topic-bound prop that appears with its questions
+status: draft
+
+comes with its questions
+
+## binder.text.blank
+where: Field Manual entry text page
+when: viewing an entry that has not been logged yet
+status: draft
+
+This page intentionally left blank.
+
+## binder.text.found-during
+where: Field Manual entry text page, pencilled note beside the date stamp
+when: the entry was logged during a specific prompt
+vars: {prompt}
+status: draft
+
+found during “{prompt}” ✓
+
+## binder.index.no-match
+where: Field Manual Index page
+when: the search query matches no logged entries
+status: draft
+
+No entry matches.
+
+## binder.index.empty
+where: Field Manual Index page
+when: the player has not logged any entries yet
+status: draft
+
+Nothing logged yet. Click what you see while you dive.
