@@ -673,9 +673,11 @@ describe('end card', () => {
     let now = 0;
     endless.start(now);
     h.hud.update(now, 0);
-    const hearts = () => [...h.mount.querySelectorAll<HTMLElement>('.bar-mid .hearts .heart')];
+    const hearts = () => [...h.mount.querySelectorAll<HTMLElement>('.bar-right .hearts .heart')];
     expect(hearts().map((f) => f.dataset.alive)).toEqual(['true', 'true', 'true']);
     expect(hearts().every((f) => f.querySelector('svg.heart-svg') !== null)).toBe(true);
+    // Hearts chip sits in the top-right bar immediately to the left of the `?` How-to-play key.
+    expect(h.$('[data-el="hearts"]').nextElementSibling).toBe(h.$('[data-el="helpBtn"]'));
 
     // The watchdog takes every heart
     for (let s = 1; s <= 3; s++) {

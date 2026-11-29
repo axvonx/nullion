@@ -146,8 +146,8 @@ export class Hud {
       <canvas class="scene" aria-label="Your cursor descending through the software stack"></canvas>
       <header class="bar" data-el="bar">
         <span class="bar-left" data-el="barLeft"><button type="button" class="hud-book float" data-el="hudBook" aria-label="Field Manual"><span class="hud-book-badge" data-el="hudBookBadge" hidden></span></button></span>
-        <span class="bar-mid"><span class="chip slots float" data-el="slots" aria-label="Round scores"></span><span class="chip hearts float" data-el="hearts" hidden></span></span>
-        <span class="bar-right" data-el="barRight"><select class="chip endless-select float" data-el="endlessSelect" hidden aria-label="Endless mode" title="Switch Daily / Endless / True Endless (debug)"><option value="off">Endless: Off</option><option value="endless">Endless: On</option><option value="true-endless">True Endless</option></select><button type="button" class="ui-key ui-key--icon help-btn float" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
+        <span class="bar-mid"><span class="chip slots float" data-el="slots" aria-label="Round scores"></span></span>
+        <span class="bar-right" data-el="barRight"><select class="chip endless-select float" data-el="endlessSelect" hidden aria-label="Endless mode" title="Switch Daily / Endless / True Endless (debug)"><option value="off">Endless: Off</option><option value="endless">Endless: On</option><option value="true-endless">True Endless</option></select><span class="chip hearts float" data-el="hearts" hidden></span><button type="button" class="ui-key ui-key--icon help-btn float" data-el="helpBtn" aria-label="How to play" aria-haspopup="dialog" aria-expanded="false" aria-controls="title-how">?</button></span>
       </header>
       <div class="notice" data-el="notice" role="alert" hidden><span data-el="noticeText"></span><button type="button" class="ui-key ui-key--icon notice-close" data-el="noticeClose" aria-label="Dismiss">×</button></div>
       <nav class="chip te-nav float" data-el="teNav" hidden aria-label="True Endless realms"></nav>
