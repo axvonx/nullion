@@ -659,6 +659,27 @@ Reply with ONLY JSON: {{"bitflip": "<name>", "womm": ["<name>", ...]}}"""
     run.warn("merge", f"Bit Flip / Works on my machine PINNED BY AN LLM ({o['bitflip']}; {', '.join(o['womm'])}): the owner vets them")
 
 
+def drop_promoted_inbox(path: pathlib.Path) -> list[str]:
+    """Remove Inbox lines a tier now accepts (same normalized name or alias): a draft seeded with Inbox suggestions
+    ("Jenkins-Traub") that the merge then tiers ("Jenkins–Traub algorithm | Jenkins-Traub") would otherwise hold the
+    answer twice, which the bank loader rejects. Returns the dropped lines."""
+    misses_mod = load_module("misses", HERE / "misses.py")
+    text = path.read_text()
+    head, sep, inbox = text.partition("\n## Inbox")
+    if not sep:
+        return []
+    tiered = misses_mod.known_keys(head)
+    keep, dropped = [], []
+    for line in inbox.split("\n"):
+        if line.startswith("- ") and misses_mod.known_keys(line) & tiered:
+            dropped.append(line[2:])
+            continue
+        keep.append(line)
+    if dropped:
+        path.write_text(head + sep + "\n".join(keep))
+    return dropped
+
+
 def stage_merge(run: Run) -> None:
     final = run.mined / "final.json"
     with global_lock("bank"):
@@ -679,6 +700,9 @@ def stage_merge(run: Run) -> None:
                 choose_pins(run, data)
                 write_json(final, data)
         py(run, "merge", "score-candidates.py", str(final), str(CORPORA))
+        dropped = drop_promoted_inbox(run.bank)
+        if dropped:
+            run.state["inbox_dropped"] = dropped
         sh(run, "merge", ["npm", "run", "bank:index"], timeout=600)
     b = parse_bank(run.bank)
     n = answers_total(b)

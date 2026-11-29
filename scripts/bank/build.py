@@ -349,8 +349,10 @@ def do_drafts(ids: list[str], jobs: int, limit: int | None) -> None:
             res = "ok"
         except (StepFailed, RuntimeError, ValueError, SystemExit) as e:
             res = f"FAILED: {e}"
-            tail = "".join(f.read_text(errors="replace")[-20000:] for f in (log.parent / "logs").glob("*.log")) if (log.parent / "logs").exists() else ""
-            if any(m in tail for m in QUOTA_MARKERS):
+            # Only the final failure counts: a log also holds quota messages a category already waited out
+            # (matrix-factorization, 2026-11-28, then failed on something else and stopped the whole batch).
+            last = log.read_text(errors="replace").rsplit("PIPELINE FAILED", 1)[-1][:2000] if log.exists() else ""
+            if any(m in str(e) or m in last for m in QUOTA_MARKERS):
                 quota.set()
                 res += " (LLM QUOTA EXHAUSTED: the rest of the batch is not run)"
         with lock:
