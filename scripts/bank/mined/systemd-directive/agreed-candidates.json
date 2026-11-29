@@ -1,1268 +1,961 @@
 {
  "systemd-directive": [
   {
-   "name": "AcceptFileDescriptors",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AccuracySec",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ActivatingConcurrencyMax",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "After",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Alias",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "AllowIsolate",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Also",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "AssertACPower",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertArchitecture",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "AssertCPUFeature",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertCPUPressure",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertCapability",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertControlGroupController",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertCredential",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertDirectoryNotEmpty",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "AssertEnvironment",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "AssertFileIsExecutable",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "AssertFileNotEmpty",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "AssertFraction",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertHost",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertIOPressure",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertKernelCommandLine",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "AssertKernelModuleLoaded",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "AssertKernelVersion",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "AssertMachineTag",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertMemoryPressure",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertNeedsUpdate",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertOSRelease",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertPathExists",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "AssertPathIsDirectory",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "AssertPathIsEncrypted",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertPathIsReadWrite",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertPathIsSocket",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertPathIsSymbolicLink",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertSecurity",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertVersion",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AssertVirtualization",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Backlog",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Before",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "BindIPv6Only",
+   "name": "IPCNamespacePath",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "BindTo",
+   "name": "NetworkNamespacePath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Personality",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PrivateIPC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PrivateNetwork",
    "aliases": [],
    "judge": "npe"
   },
   {
-   "name": "BindToDevice",
+   "name": "ImportCredential",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "BindsTo",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Broadcast",
+   "name": "AppArmorProfile",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "BusPolicy",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "CollectMode",
+   "name": "AllowedCPUs",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "ConcurrencyHardMax",
+   "name": "AllowedMemoryNodes",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "ConcurrencySoftMax",
+   "name": "BPFDelegateAttachments",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "ConditionACPower",
+   "name": "BPFDelegateCommands",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "ConditionArchitecture",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ConditionCPUFeature",
+   "name": "BPFDelegateMaps",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "ConditionCPUPressure",
+   "name": "BPFDelegatePrograms",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "ConditionCapability",
+   "name": "BPFProgram",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "ConditionControlGroupController",
+   "name": "BindLogSockets",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "ConditionCredential",
+   "name": "BindNetworkInterface",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "ConditionDirectoryNotEmpty",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ConditionEnvironment",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ConditionFileIsExecutable",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ConditionFileNotEmpty",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ConditionFirmware",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionFraction",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionHost",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionIOPressure",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionKernelCommandLine",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ConditionKernelModuleLoaded",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ConditionKernelVersion",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ConditionMachineTag",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionMemoryPressure",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionNeedsUpdate",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionOSRelease",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionPathExists",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "ConditionPathIsDirectory",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ConditionPathIsEncrypted",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionPathIsReadWrite",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionPathIsSocket",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionPathIsSymbolicLink",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionSecurity",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionVersion",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ConditionVirtualization",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Conflicts",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "DefaultDependencies",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "DeferAcceptSec",
+   "name": "BindReadOnlyPaths",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "DeferReactivation",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "DeferTrigger",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "DeferTriggerMaxSec",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Description",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "DirectoryMode",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "DirectoryNotEmpty",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Documentation",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "ExecCondition",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ExecReload",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "ExecReloadPost",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "ExecStart",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "ExecStartPost",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "ExecStartPre",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "ExecStop",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "ExecStopPost",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "ExecStopPre",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "ExitType",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "ExtraOptions",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FailureAction",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "FailureActionExitStatus",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FileDescriptorName",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "FileDescriptorStoreMax",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "FileDescriptorStorePreserve",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FixedRandomDelay",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "FlushPending",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ForceUnmount",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "FreeBind",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "GuessMainPID",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "IPTOS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "IPTTL",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "IgnoreOnIsolate",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "IgnoreOnSnapshot",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "JobRunningTimeoutSec",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "JobTimeoutAction",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "JobTimeoutRebootArgument",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "JobTimeoutSec",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "JoinsNamespaceOf",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "KeepAlive",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "KeepAliveIntervalSec",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "KeepAliveProbes",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "KeepAliveTimeSec",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LUOSession",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "LazyUnmount",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "ListenDatagram",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "ListenFIFO",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "ListenMessageQueue",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ListenNetlink",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ListenSequentialPacket",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ListenSpecial",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ListenStream",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "ListenUSBFunction",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MakeDirectory",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Mark",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "MaxConnections",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "MaxConnectionsPerSource",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "MessageQueueMaxMessages",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MessageQueueMessageSize",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NoDelay",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "NonBlocking",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NotifyAccess",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "OOMPolicy",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "OnActiveSec",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "OnBootSec",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "OnCalendar",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "OnClockChange",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OnFailure",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "OnFailureJobMode",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OnSuccess",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "OnSuccessJobMode",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OnTimezoneChange",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "OnUnitActiveSec",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "OnUnitInactiveSec",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "OpenFile",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Options",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "PIDFile",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "PartOf",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "PassCredentials",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "PassFileDescriptorsToExec",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "PassPIDFD",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "PassPacketInfo",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "PassSecurity",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "PathChanged",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "PathExists",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "PathModified",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "PermissionsStartOnly",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Persistent",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "PipeSize",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "PollLimitBurst",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "PollLimitIntervalSec",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Priority",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "PropagatesReloadTo",
+   "name": "BlockIOAccounting",
    "aliases": [
-    "PropagateReloadTo"
+    "IOAccounting"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CPUAccounting",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CPUAffinity",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CPUPressureThresholdSec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPUPressureWatch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CPUSchedulingPolicy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CPUSchedulingPriority",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CPUSchedulingResetOnFork",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CPUSetPartition",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CacheDirectory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CacheDirectoryAccounting",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CacheDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CacheDirectoryQuota",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ConfigurationDirectory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConfigurationDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CoredumpFilter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CoredumpReceive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DelegateNamespaces",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DelegateSubgroup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DeviceAllow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DevicePolicy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DisableControllers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ExecPaths",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ExecSearchPath",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ExtensionDirectories",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ExtensionImage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ExtensionImagePolicy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ExtensionImages",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FinalKillSignal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IODeviceWeight",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IOPressureThresholdSec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IOPressureWatch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IOSchedulingClass",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IOSchedulingPriority",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IOUringFilter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IPAccounting",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IPAddressAllow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IPEgressFilterPath",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IPIngressFilterPath",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IgnoreSIGPIPE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InaccessiblePaths",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "KillSignal",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LimitAS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitCORE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitCPU",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitDATA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitFSIZE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitLOCKS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitMEMLOCK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitMSGQUEUE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitNICE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitNPROC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitRSS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitRTPRIO",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitRTTIME",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitSIGPENDING",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LimitSTACK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LoadCredential",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LoadCredentialEncrypted",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LogExtraFields",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LogFilterPatterns",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LogNamespace",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LogRateLimitBurst",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LogRateLimitIntervalSec",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LogsDirectory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LogsDirectoryAccounting",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LogsDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LogsDirectoryQuota",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ManagedOOMMemoryPressure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ManagedOOMMemoryPressureDurationSec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ManagedOOMMemoryPressureLimit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MaxLevelStore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MemoryAccounting",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MemoryHigh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MemoryKSM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MemoryLow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MemoryMin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MemoryPressureThresholdSec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MemoryPressureWatch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MemorySwapMax",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MemoryTHP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MemoryZSwapMax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MemoryZSwapWriteback",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MountAPIVFS",
+   "aliases": [
+    "MountAPIVPS"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "PropagatesStopTo",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "RandomizedDelaySec",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "RandomizedOffsetSec",
+   "name": "MountFlags",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "ReadWriteOnly",
+   "name": "MountImage",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "RebootArgument",
+   "name": "MountImagePolicy",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "ReceiveBuffer",
+   "name": "MountImages",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NFTSet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NUMAMask",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "RefreshOnReload",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "RefuseManualStart",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "RefuseManualStop",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ReloadPropagatedFrom",
-   "aliases": [
-    "PropagateReloadFrom"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ReloadSignal",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "RemainAfterExit",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "RemoveOnStop",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "RequiredBy",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Requires",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "RequiresMountsFor",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Requisite",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Restart",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "RestartForceExitStatus",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "RestartMaxDelaySec",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "RestartMode",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "RestartRandomizedDelaySec",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "RestartSec",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "RestartSteps",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "ReusePort",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "RootDirectoryStartOnly",
+   "name": "NUMAPolicy",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "RuntimeMaxSec",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "RuntimeRandomizedExtraSec",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SELinuxContextFromNet",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SendBuffer",
+   "name": "NoExecPaths",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Service",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "SloppyOptions",
+   "name": "OOMRules",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "SmackLabel",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SmackLabelIPIn",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SmackLabelIPOut",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SocketGroup",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "SocketMode",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "SocketProtocol",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SocketUser",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Sockets",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "StartLimitAction",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "StartLimitIntervalSec",
-   "aliases": [
-    "StartLimitInterval"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "StopPropagatedFrom",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "StopWhenUnneeded",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "SuccessAction",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "SuccessActionExitStatus",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SuccessExitStatus",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "SurviveFinalKillSignal",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SysVStartPriority",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TCPCongestion",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Tags",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TimeoutAbortSec",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "TimeoutIdleSec",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "TimeoutSec",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "TimeoutStartFailureMode",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TimeoutStartSec",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "TimeoutStopFailureMode",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TimeoutStopSec",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Timestamping",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Transparent",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TriggerLimitBurst",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "TriggerLimitIntervalSec",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Type",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "USBFunctionDescriptors",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "USBFunctionStrings",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Unit",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "UpheldBy",
+   "name": "PAMName",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Upholds",
+   "name": "PassEnvironment",
    "aliases": [],
-   "judge": "leak"
+   "judge": "race"
   },
   {
-   "name": "WakeSystem",
+   "name": "PrivateBPF",
    "aliases": [],
-   "judge": "leak"
+   "judge": "race"
   },
   {
-   "name": "WantedBy",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Wants",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "WantsMountsFor",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "WatchdogSec",
+   "name": "PrivateDevices",
    "aliases": [],
    "judge": "npe"
   },
   {
-   "name": "What",
+   "name": "PrivateMounts",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PrivatePIDs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PrivateUsers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ProcSubset",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ProtectClock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ProtectControlGroups",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ProtectHostname",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ProtectKernelLogs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ProtectKernelModules",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RateLimitBurst",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RateLimitIntervalSec",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ReadOnlyPaths",
    "aliases": [],
    "judge": "npe"
   },
   {
-   "name": "Where",
+   "name": "RestartKillSignal",
    "aliases": [],
-   "judge": "npe"
+   "judge": "race"
   },
   {
-   "name": "Writable",
+   "name": "RestrictAddressFamilies",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RestrictFileSystems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RestrictNetworkInterfaces",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "XAttrAccept",
+   "name": "RestrictRealtime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RestrictSUIDSGID",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RootDirectoryFileDescriptor",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "XAttrEntryPoint",
+   "name": "RootEphemeral",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "XAttrListen",
+   "name": "RootHash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RootHashSignature",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RootImage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RootImageOptions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RootImagePolicy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RootMStack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RootVerity",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RuntimeDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RuntimeDirectoryPreserve",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SELinuxContext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SecureBits",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SendSIGHUP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SendSIGKILL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SetCredential",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SetCredentialEncrypted",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SetLoginEnvironment",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SmackProcessLabel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StandardError",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StandardInput",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StandardInputData",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StandardInputText",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StartupAllowedCPUs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StartupAllowedMemoryNodes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StartupCPUWeight",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StartupIOWeight",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StartupMemoryHigh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StartupMemoryLow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StartupMemoryMax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StartupMemorySwapMax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StartupMemoryZSwapMax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StateDirectory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StateDirectoryAccounting",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StateDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StateDirectoryQuota",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SyslogFacility",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SyslogLevel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SyslogLevelPrefix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SystemCallArchitectures",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SystemCallErrorNumber",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SystemCallLog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TTYColumns",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TTYPath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TTYReset",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TTYRows",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TTYVHangup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TTYVTDisallocate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TasksAccounting",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TemporaryFileSystem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TimerSlackNSec",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UMask",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UnsetEnvironment",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UserNamespacePath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UtmpIdentifier",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UtmpMode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WatchdogSignal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SocketBindAllow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SocketBindDeny",
    "aliases": [],
    "judge": "heisenbug"
   }

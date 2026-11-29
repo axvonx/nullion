@@ -1,102 +1,102 @@
 {
- "BusPolicy": {
+ "OnFailureIsolate": {
   "member": true,
   "tier_ok": true,
-  "why": "Unit-file key for service sandboxing (systemd.exec); evidence: load-fragment-gperf registry line."
+  "why": "Real unit-file key from load-fragment-gperf registry; obscure legacy key, so Heisenbug fits."
  },
- "WatchdogSec": {
+ "Environment": {
   "member": true,
   "tier_ok": true,
-  "why": "Service watchdog key in systemd.service; evidence: load-fragment-gperf registry line."
+  "why": "Environment= is a named service-execution directive in the scope's sub-kinds. Its batch evidence cites only AssertEnvironment and ConditionEnvironment, but the scope lists it directly. Null pointer exception fits since many systemd users know it."
  },
- "ConditionMemory": {
+ "FreeBind": {
   "member": true,
   "tier_ok": true,
-  "why": "Condition key in systemd.unit; evidence: load-fragment-gperf registry line."
+  "why": "Real socket directive (FreeBind=) in systemd.socket.xml and the gperf registry; Heisenbug fits."
  },
- "TriggerLimitIntervalSec": {
+ "Upholds": {
   "member": true,
   "tier_ok": true,
-  "why": "Trigger-rate key for path/socket units; evidence: load-fragment-gperf registry line."
+  "why": "Real unit dependency directive in systemd.unit.xml and the gperf registry; Heisenbug fits."
  },
- "ActivatingConcurrencyMax": {
+ "AssertGroup": {
   "member": true,
   "tier_ok": true,
-  "why": "Unit-file key named in the registry; evidence: load-fragment-gperf registry line."
+  "why": "Real Assert* condition key in systemd.unit.xml and the gperf registry; Heisenbug fits."
  },
- "ConditionFraction": {
+ "ExecStopPost": {
   "member": true,
-  "tier_ok": true,
-  "why": "Condition key named in the registry; evidence: load-fragment-gperf registry line."
+  "tier_ok": false,
+  "why": "Real service directive in systemd.unit.xml and the gperf registry. It is a common service-execution key, so Heisenbug is too deep; Null pointer exception fits better."
  },
- "ConditionKernelModuleLoaded": {
+ "ConditionControlGroupController": {
   "member": true,
   "tier_ok": true,
-  "why": "Condition key in systemd.unit; evidence: load-fragment-gperf registry line."
+  "why": "Real Condition* key in systemd.unit.xml and the gperf registry; Heisenbug fits."
  },
- "StopWhenUnneeded": {
+ "MessageQueueMaxMessages": {
   "member": true,
   "tier_ok": true,
-  "why": "Dependency-lifecycle key in systemd.unit; evidence: load-fragment-gperf registry line."
+  "why": "Real socket directive in systemd.socket.xml and the gperf registry; Heisenbug fits."
  },
- "ProtectKernelTunables": {
+ "OpenFile": {
   "member": true,
   "tier_ok": true,
-  "why": "Real systemd.exec sandboxing key; no source line was supplied, so this rests on memory (no source), which is certain."
- },
- "RestartPreventExitStatus": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Restart-control key in systemd.service; evidence: load-fragment-gperf registry line."
+  "why": "Real service directive (OpenFile=) in systemd.service.xml and the gperf registry; Heisenbug fits."
  },
  "PassCredentials": {
   "member": true,
   "tier_ok": true,
-  "why": "Socket unit key in systemd.socket; evidence: load-fragment-gperf registry line."
+  "why": "Real socket directive in systemd.socket.xml and the gperf registry; Heisenbug fits."
  },
- "AccuracySec": {
+ "SocketProtocol": {
   "member": true,
   "tier_ok": true,
-  "why": "Timer unit key in systemd.timer; evidence: load-fragment-gperf registry line."
+  "why": "Real socket directive in systemd.socket.xml and the gperf registry; Heisenbug fits."
  },
- "What": {
+ "AssertFraction": {
   "member": true,
   "tier_ok": true,
-  "why": "Mount unit key What= in systemd.mount; evidence: load-fragment-gperf registry line."
+  "why": "Real Assert* key in systemd.unit.xml and the gperf registry; Heisenbug fits."
  },
- "ConditionCPUFeature": {
+ "WorkingDirectory": {
   "member": true,
   "tier_ok": true,
-  "why": "Condition key in systemd.unit; evidence: load-fragment-gperf registry line."
+  "why": "Named explicitly in the scope's service-execution sub-kinds (systemd.exec.xml evidence); Null pointer exception fits."
  },
- "Also": {
+ "IPAddressDeny": {
   "member": true,
   "tier_ok": true,
-  "why": "Install-section key Also=; evidence: load-fragment-gperf registry line."
+  "why": "Real resource-control key in systemd.resource-control.xml and listed in the scope's heisenbug examples; tier matches."
  },
- "AssertOSRelease": {
+ "OnSuccess": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real unit directive (OnSuccess=, OnSuccessJobMode=) per the gperf registry. It is much less widely known than OnFailure, so Null pointer exception overstates it; Heisenbug fits better."
+ },
+ "RemainAfterElapse": {
   "member": true,
   "tier_ok": true,
-  "why": "Assertion key in systemd.unit; evidence: load-fragment-gperf registry line."
+  "why": "Real timer directive in systemd.timer.xml and the gperf registry; Heisenbug fits."
  },
- "TimeoutStopFailureMode": {
+ "StopWhenUnneeded": {
   "member": true,
   "tier_ok": true,
-  "why": "Service key in systemd.service; evidence: load-fragment-gperf registry line."
+  "why": "Real unit directive in systemd.unit.xml and the gperf registry; Heisenbug fits."
  },
- "Tags": {
+ "SocketUser": {
   "member": true,
   "tier_ok": true,
-  "why": "Unit-file key named in the registry; evidence: load-fragment-gperf registry line (Wikipedia 'Tag' is only a namesake)."
+  "why": "Real socket directive in systemd.socket.xml and the gperf registry; Heisenbug fits."
  },
- "ExecStopPre": {
+ "Unit": {
   "member": true,
   "tier_ok": true,
-  "why": "Service execution key in systemd.service; evidence: load-fragment-gperf registry line."
+  "why": "Unit= is a real key in systemd.timer, socket and path sections (memory, no source). The batch evidence cites only OnUnitActiveSec and OnUnitInactiveSec, which do not name Unit=. Null pointer exception fits since many systemd users know it."
  },
- "SloppyOptions": {
+ "RequiresMountsFor": {
   "member": true,
   "tier_ok": true,
-  "why": "Mount unit key in systemd.mount; evidence: load-fragment-gperf registry line."
+  "why": "Real unit directive in systemd.unit.xml and the gperf registry; Heisenbug fits."
  }
 }

@@ -12,3 +12,8 @@ docs 200/290
 dropped as broken: {}
 290 links on other hosts left out → design/links/review.txt
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py systemd-directive  [0s, exit 0]
+0/312 answers linked across 1 categories
+dropped as broken: {}
+290 links on other hosts left out → design/links/review.txt
+

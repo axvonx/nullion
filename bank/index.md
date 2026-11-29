@@ -107,7 +107,7 @@
 | web-attack | Name a web attack | hardware-security-history | draft | 76 | 74 | 0 |
 | win32-api-function | Name a Windows API function | hardware-security-history | draft | 119 | 117 | 0 |
 | x86-cpu-feature-flag | Name an x86 CPU feature flag | hardware-security-history | draft | 75 | 74 | 0 |
-| x86-instruction | Name an x86 instruction | hardware-security-history | draft | 1496 | 1495 | 153 |
+| x86-instruction | Name an x86 instruction | hardware-security-history | draft | 1045 | 1044 | 152 |
 | architectural-pattern | Name an architectural pattern | languages-tools | draft | 68 | 67 | 0 |
 | benchmarking-tool | Name a benchmarking tool | languages-tools | draft | 178 | 176 | 0 |
 | bug | Name a type of bug | languages-tools | approved | 109 | 83 | 0 |
@@ -192,7 +192,7 @@
 | routing-protocol | Name a routing protocol | os-systems | draft | 76 | 74 | 1 |
 | scheduling-algorithm | Name a scheduling algorithm | os-systems | draft | 100 | 98 | 33 |
 | socket-address-family | Name a socket address family | os-systems | draft | 61 | 60 | 0 |
-| systemd-directive | Name a systemd unit directive | os-systems | draft | 312 | 311 | 0 |
+| systemd-directive | Name a systemd unit directive | os-systems | draft | 312 | 311 | 200 |
 | tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 31 | 29 | 0 |
 | tls-extension | Name a TLS extension | os-systems | draft | 0 | 0 | 7 |
 | unix-command | Name a Unix command | os-systems | approved | 419 | 417 | 0 |

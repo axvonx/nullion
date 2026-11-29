@@ -1,290 +1,1459 @@
 {
-"systemd-directive": [
-{"name": "Accept", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: Accept", "why": "socket unit key"},
-{"name": "AcceptFileDescriptors", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AcceptFileDescriptors", "why": "socket unit key"},
-{"name": "AccuracySec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AccuracySec", "why": "timer unit key"},
-{"name": "ActivatingConcurrencyMax", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ActivatingConcurrencyMax", "why": "unit key"},
-{"name": "After", "aliases": [], "judge": "off-by-one", "evidence": "load-fragment-gperf registry: After", "why": "ordering dependency"},
-{"name": "Alias", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: Alias", "why": "Install section key"},
-{"name": "AllowIsolate", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AllowIsolate", "why": "target unit key"},
-{"name": "Also", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: Also", "why": "Install section key"},
-{"name": "AssertACPower", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertACPower", "why": "assertion key"},
-{"name": "AssertArchitecture", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AssertArchitecture", "why": "assertion key"},
-{"name": "AssertCPUFeature", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertCPUFeature", "why": "assertion key"},
-{"name": "AssertCPUPressure", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertCPUPressure", "why": "assertion key"},
-{"name": "AssertCPUs", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertCPUs", "why": "assertion key"},
-{"name": "AssertCapability", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertCapability", "why": "assertion key"},
-{"name": "AssertControlGroupController", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertControlGroupController", "why": "assertion key"},
-{"name": "AssertCredential", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertCredential", "why": "assertion key"},
-{"name": "AssertDirectoryNotEmpty", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AssertDirectoryNotEmpty", "why": "assertion key"},
-{"name": "AssertEnvironment", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AssertEnvironment", "why": "assertion key"},
-{"name": "AssertFileIsExecutable", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AssertFileIsExecutable", "why": "assertion key"},
-{"name": "AssertFileNotEmpty", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AssertFileNotEmpty", "why": "assertion key"},
-{"name": "AssertFirstBoot", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertFirstBoot", "why": "assertion key"},
-{"name": "AssertFraction", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertFraction", "why": "assertion key"},
-{"name": "AssertGroup", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertGroup", "why": "assertion key"},
-{"name": "AssertHost", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertHost", "why": "assertion key"},
-{"name": "AssertIOPressure", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertIOPressure", "why": "assertion key"},
-{"name": "AssertKernelCommandLine", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AssertKernelCommandLine", "why": "assertion key"},
-{"name": "AssertKernelModuleLoaded", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AssertKernelModuleLoaded", "why": "assertion key"},
-{"name": "AssertKernelVersion", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AssertKernelVersion", "why": "assertion key"},
-{"name": "AssertMachineTag", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertMachineTag", "why": "assertion key"},
-{"name": "AssertMemory", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertMemory", "why": "assertion key"},
-{"name": "AssertMemoryPressure", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertMemoryPressure", "why": "assertion key"},
-{"name": "AssertNeedsUpdate", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertNeedsUpdate", "why": "assertion key"},
-{"name": "AssertOSRelease", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertOSRelease", "why": "assertion key"},
-{"name": "AssertPathExists", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AssertPathExists", "why": "assertion key"},
-{"name": "AssertPathExistsGlob", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AssertPathExistsGlob", "why": "assertion key"},
-{"name": "AssertPathIsDirectory", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AssertPathIsDirectory", "why": "assertion key"},
-{"name": "AssertPathIsEncrypted", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertPathIsEncrypted", "why": "assertion key"},
-{"name": "AssertPathIsMountPoint", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertPathIsMountPoint", "why": "assertion key"},
-{"name": "AssertPathIsReadWrite", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertPathIsReadWrite", "why": "assertion key"},
-{"name": "AssertPathIsSocket", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertPathIsSocket", "why": "assertion key"},
-{"name": "AssertPathIsSymbolicLink", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertPathIsSymbolicLink", "why": "assertion key"},
-{"name": "AssertSecurity", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertSecurity", "why": "assertion key"},
-{"name": "AssertUser", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertUser", "why": "assertion key"},
-{"name": "AssertVersion", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: AssertVersion", "why": "assertion key"},
-{"name": "AssertVirtualization", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: AssertVirtualization", "why": "assertion key"},
-{"name": "Backlog", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: Backlog", "why": "socket unit key"},
-{"name": "Before", "aliases": [], "judge": "off-by-one", "evidence": "load-fragment-gperf registry: Before", "why": "ordering dependency"},
-{"name": "BindIPv6Only", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: BindIPv6Only", "why": "socket unit key"},
-{"name": "BindTo", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: BindTo", "why": "dependency key"},
-{"name": "BindToDevice", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: BindToDevice", "why": "socket unit key"},
-{"name": "BindsTo", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: BindsTo", "why": "dependency key"},
-{"name": "Broadcast", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: Broadcast", "why": "socket unit key"},
-{"name": "BusName", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: BusName", "why": "D-Bus activation key"},
-{"name": "BusPolicy", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: BusPolicy", "why": "bus socket key"},
-{"name": "CollectMode", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: CollectMode", "why": "unit key"},
-{"name": "ConcurrencyHardMax", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConcurrencyHardMax", "why": "unit key"},
-{"name": "ConcurrencySoftMax", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConcurrencySoftMax", "why": "unit key"},
-{"name": "ConditionACPower", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionACPower", "why": "condition key"},
-{"name": "ConditionArchitecture", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ConditionArchitecture", "why": "condition key"},
-{"name": "ConditionCPUFeature", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionCPUFeature", "why": "condition key"},
-{"name": "ConditionCPUPressure", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionCPUPressure", "why": "condition key"},
-{"name": "ConditionCPUs", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionCPUs", "why": "condition key"},
-{"name": "ConditionCapability", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionCapability", "why": "condition key"},
-{"name": "ConditionControlGroupController", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionControlGroupController", "why": "condition key"},
-{"name": "ConditionCredential", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionCredential", "why": "condition key"},
-{"name": "ConditionDirectoryNotEmpty", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ConditionDirectoryNotEmpty", "why": "condition key"},
-{"name": "ConditionEnvironment", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ConditionEnvironment", "why": "condition key"},
-{"name": "ConditionFileIsExecutable", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ConditionFileIsExecutable", "why": "condition key"},
-{"name": "ConditionFileNotEmpty", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ConditionFileNotEmpty", "why": "condition key"},
-{"name": "ConditionFirmware", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionFirmware", "why": "condition key"},
-{"name": "ConditionFirstBoot", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionFirstBoot", "why": "condition key"},
-{"name": "ConditionFraction", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionFraction", "why": "condition key"},
-{"name": "ConditionGroup", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionGroup", "why": "condition key"},
-{"name": "ConditionHost", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionHost", "why": "condition key"},
-{"name": "ConditionIOPressure", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionIOPressure", "why": "condition key"},
-{"name": "ConditionKernelCommandLine", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ConditionKernelCommandLine", "why": "condition key"},
-{"name": "ConditionKernelModuleLoaded", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ConditionKernelModuleLoaded", "why": "condition key"},
-{"name": "ConditionKernelVersion", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ConditionKernelVersion", "why": "condition key"},
-{"name": "ConditionMachineTag", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionMachineTag", "why": "condition key"},
-{"name": "ConditionMemory", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionMemory", "why": "condition key"},
-{"name": "ConditionMemoryPressure", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionMemoryPressure", "why": "condition key"},
-{"name": "ConditionNeedsUpdate", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionNeedsUpdate", "why": "condition key"},
-{"name": "ConditionOSRelease", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionOSRelease", "why": "condition key"},
-{"name": "ConditionPathExists", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: ConditionPathExists", "why": "condition key"},
-{"name": "ConditionPathExistsGlob", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ConditionPathExistsGlob", "why": "condition key"},
-{"name": "ConditionPathIsDirectory", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ConditionPathIsDirectory", "why": "condition key"},
-{"name": "ConditionPathIsEncrypted", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionPathIsEncrypted", "why": "condition key"},
-{"name": "ConditionPathIsMountPoint", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionPathIsMountPoint", "why": "condition key"},
-{"name": "ConditionPathIsReadWrite", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionPathIsReadWrite", "why": "condition key"},
-{"name": "ConditionPathIsSocket", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionPathIsSocket", "why": "condition key"},
-{"name": "ConditionPathIsSymbolicLink", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionPathIsSymbolicLink", "why": "condition key"},
-{"name": "ConditionSecurity", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionSecurity", "why": "condition key"},
-{"name": "ConditionUser", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionUser", "why": "condition key"},
-{"name": "ConditionVersion", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ConditionVersion", "why": "condition key"},
-{"name": "ConditionVirtualization", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ConditionVirtualization", "why": "condition key"},
-{"name": "Conflicts", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: Conflicts", "why": "dependency key"},
-{"name": "DefaultDependencies", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: DefaultDependencies", "why": "unit key"},
-{"name": "DefaultInstance", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: DefaultInstance", "why": "template unit key"},
-{"name": "DeferAcceptSec", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: DeferAcceptSec", "why": "socket unit key"},
-{"name": "DeferReactivation", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: DeferReactivation", "why": "path or timer unit key"},
-{"name": "DeferTrigger", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: DeferTrigger", "why": "path unit key"},
-{"name": "DeferTriggerMaxSec", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: DeferTriggerMaxSec", "why": "path unit key"},
-{"name": "Description", "aliases": [], "judge": "off-by-one", "evidence": "load-fragment-gperf registry: Description", "why": "unit key"},
-{"name": "DirectoryMode", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: DirectoryMode", "why": "socket unit key"},
-{"name": "DirectoryNotEmpty", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: DirectoryNotEmpty", "why": "path unit key"},
-{"name": "Documentation", "aliases": [], "judge": "off-by-one", "evidence": "load-fragment-gperf registry: Documentation", "why": "unit key"},
-{"name": "ExecCondition", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ExecCondition", "why": "service execution key"},
-{"name": "ExecReload", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: ExecReload", "why": "service execution key"},
-{"name": "ExecReloadPost", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ExecReloadPost", "why": "service execution key"},
-{"name": "ExecStart", "aliases": [], "judge": "off-by-one", "evidence": "load-fragment-gperf registry: ExecStart", "why": "service execution key"},
-{"name": "ExecStartPost", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ExecStartPost", "why": "service execution key"},
-{"name": "ExecStartPre", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: ExecStartPre", "why": "service execution key"},
-{"name": "ExecStop", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: ExecStop", "why": "service execution key"},
-{"name": "ExecStopPost", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ExecStopPost", "why": "service execution key"},
-{"name": "ExecStopPre", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ExecStopPre", "why": "service execution key"},
-{"name": "ExitType", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ExitType", "why": "service exit key"},
-{"name": "ExtraOptions", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ExtraOptions", "why": "mount or socket key"},
-{"name": "FailureAction", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: FailureAction", "why": "unit key"},
-{"name": "FailureActionExitStatus", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: FailureActionExitStatus", "why": "unit key"},
-{"name": "FileDescriptorName", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: FileDescriptorName", "why": "socket or service key"},
-{"name": "FileDescriptorStoreMax", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: FileDescriptorStoreMax", "why": "service key"},
-{"name": "FileDescriptorStorePreserve", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: FileDescriptorStorePreserve", "why": "service key"},
-{"name": "FixedRandomDelay", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: FixedRandomDelay", "why": "timer key"},
-{"name": "FlushPending", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: FlushPending", "why": "mount key"},
-{"name": "ForceUnmount", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ForceUnmount", "why": "mount key"},
-{"name": "FreeBind", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: FreeBind", "why": "socket key"},
-{"name": "GuessMainPID", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: GuessMainPID", "why": "service key"},
-{"name": "IPTOS", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: IPTOS", "why": "socket key"},
-{"name": "IPTTL", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: IPTTL", "why": "socket key"},
-{"name": "IgnoreOnIsolate", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: IgnoreOnIsolate", "why": "unit key"},
-{"name": "IgnoreOnSnapshot", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: IgnoreOnSnapshot", "why": "unit key"},
-{"name": "JobRunningTimeoutSec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: JobRunningTimeoutSec", "why": "unit key"},
-{"name": "JobTimeoutAction", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: JobTimeoutAction", "why": "unit key"},
-{"name": "JobTimeoutRebootArgument", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: JobTimeoutRebootArgument", "why": "unit key"},
-{"name": "JobTimeoutSec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: JobTimeoutSec", "why": "unit key"},
-{"name": "JoinsNamespaceOf", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: JoinsNamespaceOf", "why": "service key"},
-{"name": "KeepAlive", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: KeepAlive", "why": "socket key"},
-{"name": "KeepAliveIntervalSec", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: KeepAliveIntervalSec", "why": "socket key"},
-{"name": "KeepAliveProbes", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: KeepAliveProbes", "why": "socket key"},
-{"name": "KeepAliveTimeSec", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: KeepAliveTimeSec", "why": "socket key"},
-{"name": "LUOSession", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: LUOSession", "why": "unit key"},
-{"name": "LazyUnmount", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: LazyUnmount", "why": "mount key"},
-{"name": "ListenDatagram", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ListenDatagram", "why": "socket key"},
-{"name": "ListenFIFO", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ListenFIFO", "why": "socket key"},
-{"name": "ListenMessageQueue", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ListenMessageQueue", "why": "socket key"},
-{"name": "ListenNetlink", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ListenNetlink", "why": "socket key"},
-{"name": "ListenSequentialPacket", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ListenSequentialPacket", "why": "socket key"},
-{"name": "ListenSpecial", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ListenSpecial", "why": "socket key"},
-{"name": "ListenStream", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: ListenStream", "why": "socket key"},
-{"name": "ListenUSBFunction", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ListenUSBFunction", "why": "socket key"},
-{"name": "MakeDirectory", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: MakeDirectory", "why": "socket or path key"},
-{"name": "Mark", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: Mark", "why": "socket key"},
-{"name": "MaxConnections", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: MaxConnections", "why": "socket key"},
-{"name": "MaxConnectionsPerSource", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: MaxConnectionsPerSource", "why": "socket key"},
-{"name": "MessageQueueMaxMessages", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: MessageQueueMaxMessages", "why": "socket key"},
-{"name": "MessageQueueMessageSize", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: MessageQueueMessageSize", "why": "socket key"},
-{"name": "NoDelay", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: NoDelay", "why": "socket key"},
-{"name": "NonBlocking", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: NonBlocking", "why": "socket key"},
-{"name": "NotifyAccess", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: NotifyAccess", "why": "service key"},
-{"name": "OOMPolicy", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: OOMPolicy", "why": "service key"},
-{"name": "OnActiveSec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: OnActiveSec", "why": "timer key"},
-{"name": "OnBootSec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: OnBootSec", "why": "timer key"},
-{"name": "OnCalendar", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: OnCalendar", "why": "timer key"},
-{"name": "OnClockChange", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: OnClockChange", "why": "timer key"},
-{"name": "OnFailure", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: OnFailure", "why": "unit key"},
-{"name": "OnFailureJobMode", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: OnFailureJobMode", "why": "unit key"},
-{"name": "OnStartupSec", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: OnStartupSec", "why": "timer key"},
-{"name": "OnSuccess", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: OnSuccess", "why": "unit key"},
-{"name": "OnSuccessJobMode", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: OnSuccessJobMode", "why": "unit key"},
-{"name": "OnTimezoneChange", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: OnTimezoneChange", "why": "timer key"},
-{"name": "OnUnitActiveSec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: OnUnitActiveSec", "why": "timer key"},
-{"name": "OnUnitInactiveSec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: OnUnitInactiveSec", "why": "timer key"},
-{"name": "OpenFile", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: OpenFile", "why": "service key"},
-{"name": "Options", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: Options", "why": "mount key"},
-{"name": "PIDFile", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: PIDFile", "why": "service key"},
-{"name": "PartOf", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: PartOf", "why": "dependency key"},
-{"name": "PassCredentials", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: PassCredentials", "why": "socket key"},
-{"name": "PassFileDescriptorsToExec", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: PassFileDescriptorsToExec", "why": "socket key"},
-{"name": "PassPIDFD", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: PassPIDFD", "why": "socket key"},
-{"name": "PassPacketInfo", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: PassPacketInfo", "why": "socket key"},
-{"name": "PassSecurity", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: PassSecurity", "why": "socket key"},
-{"name": "PathChanged", "aliases": [], "judge": "race", "evidence": "load-fragment-gperf registry: PathChanged", "why": "path key"},
-{"name": "PathExists", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: PathExists", "why": "path key"},
-{"name": "PathExistsGlob", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: PathExistsGlob", "why": "path key"},
-{"name": "PathModified", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: PathModified", "why": "path key"},
-{"name": "PermissionsStartOnly", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: PermissionsStartOnly", "why": "service key"},
-{"name": "Persistent", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: Persistent", "why": "timer key"},
-{"name": "PipeSize", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: PipeSize", "why": "socket key"},
-{"name": "PollLimitBurst", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: PollLimitBurst", "why": "path key"},
-{"name": "PollLimitIntervalSec", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: PollLimitIntervalSec", "why": "path key"},
-{"name": "Priority", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: Priority", "why": "socket key"},
-{"name": "PropagatesReloadTo", "aliases": ["PropagateReloadTo"], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: PropagatesReloadTo; PropagateReloadTo", "why": "unit key"},
-{"name": "PropagatesStopTo", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: PropagatesStopTo", "why": "unit key"},
-{"name": "RandomizedDelaySec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: RandomizedDelaySec", "why": "timer key"},
-{"name": "RandomizedOffsetSec", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: RandomizedOffsetSec", "why": "timer key"},
-{"name": "ReadWriteOnly", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ReadWriteOnly", "why": "socket or path key"},
-{"name": "RebootArgument", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: RebootArgument", "why": "unit key"},
-{"name": "ReceiveBuffer", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ReceiveBuffer", "why": "socket key"},
-{"name": "RefreshOnReload", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: RefreshOnReload", "why": "mount key"},
-{"name": "RefuseManualStart", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: RefuseManualStart", "why": "unit key"},
-{"name": "RefuseManualStop", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: RefuseManualStop", "why": "unit key"},
-{"name": "ReloadPropagatedFrom", "aliases": ["PropagateReloadFrom"], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: ReloadPropagatedFrom; PropagateReloadFrom", "why": "unit key"},
-{"name": "ReloadSignal", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ReloadSignal", "why": "service key"},
-{"name": "RemainAfterElapse", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: RemainAfterElapse", "why": "timer key"},
-{"name": "RemainAfterExit", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: RemainAfterExit", "why": "service key"},
-{"name": "RemoveOnStop", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: RemoveOnStop", "why": "socket key"},
-{"name": "RequiredBy", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: RequiredBy", "why": "Install section key"},
-{"name": "Requires", "aliases": [], "judge": "off-by-one", "evidence": "load-fragment-gperf registry: Requires", "why": "dependency key"},
-{"name": "RequiresMountsFor", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: RequiresMountsFor", "why": "dependency key"},
-{"name": "Requisite", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: Requisite", "why": "dependency key"},
-{"name": "Restart", "aliases": [], "judge": "off-by-one", "evidence": "load-fragment-gperf registry: Restart", "why": "restart key"},
-{"name": "RestartForceExitStatus", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: RestartForceExitStatus", "why": "restart key"},
-{"name": "RestartMaxDelaySec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: RestartMaxDelaySec", "why": "restart key"},
-{"name": "RestartMode", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: RestartMode", "why": "restart key"},
-{"name": "RestartPreventExitStatus", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: RestartPreventExitStatus", "why": "restart key"},
-{"name": "RestartRandomizedDelaySec", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: RestartRandomizedDelaySec", "why": "restart key"},
-{"name": "RestartSec", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: RestartSec", "why": "restart key"},
-{"name": "RestartSteps", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: RestartSteps", "why": "restart key"},
-{"name": "ReusePort", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ReusePort", "why": "socket key"},
-{"name": "RootDirectoryStartOnly", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: RootDirectoryStartOnly", "why": "service key"},
-{"name": "RuntimeMaxSec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: RuntimeMaxSec", "why": "service key"},
-{"name": "RuntimeRandomizedExtraSec", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: RuntimeRandomizedExtraSec", "why": "service key"},
-{"name": "SELinuxContextFromNet", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SELinuxContextFromNet", "why": "socket key"},
-{"name": "SendBuffer", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SendBuffer", "why": "socket key"},
-{"name": "Service", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: Service", "why": "socket key Service="},
-{"name": "SloppyOptions", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SloppyOptions", "why": "mount key"},
-{"name": "SmackLabel", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SmackLabel", "why": "socket key"},
-{"name": "SmackLabelIPIn", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SmackLabelIPIn", "why": "socket key"},
-{"name": "SmackLabelIPOut", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SmackLabelIPOut", "why": "socket key"},
-{"name": "SocketGroup", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: SocketGroup", "why": "socket key"},
-{"name": "SocketMode", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: SocketMode", "why": "socket key"},
-{"name": "SocketProtocol", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SocketProtocol", "why": "socket key"},
-{"name": "SocketUser", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: SocketUser", "why": "socket key"},
-{"name": "Sockets", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: Sockets", "why": "unit key"},
-{"name": "SourcePath", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SourcePath", "why": "unit key"},
-{"name": "StartLimitAction", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: StartLimitAction", "why": "unit key"},
-{"name": "StartLimitBurst", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: StartLimitBurst", "why": "unit key"},
-{"name": "StartLimitIntervalSec", "aliases": ["StartLimitInterval"], "judge": "race", "evidence": "load-fragment-gperf registry: StartLimitIntervalSec; StartLimitInterval", "why": "unit key with legacy name"},
-{"name": "StopPropagatedFrom", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: StopPropagatedFrom", "why": "unit key"},
-{"name": "StopWhenUnneeded", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: StopWhenUnneeded", "why": "unit key"},
-{"name": "SuccessAction", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: SuccessAction", "why": "unit key"},
-{"name": "SuccessActionExitStatus", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SuccessActionExitStatus", "why": "unit key"},
-{"name": "SuccessExitStatus", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: SuccessExitStatus", "why": "service key"},
-{"name": "SurviveFinalKillSignal", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SurviveFinalKillSignal", "why": "service key"},
-{"name": "Symlinks", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: Symlinks", "why": "device or socket key"},
-{"name": "SysVStartPriority", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SysVStartPriority", "why": "unit key"},
-{"name": "TCPCongestion", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: TCPCongestion", "why": "socket key"},
-{"name": "Tags", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: Tags", "why": "unit key"},
-{"name": "TimeoutAbortSec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: TimeoutAbortSec", "why": "service key"},
-{"name": "TimeoutIdleSec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: TimeoutIdleSec", "why": "service key"},
-{"name": "TimeoutSec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: TimeoutSec", "why": "service key"},
-{"name": "TimeoutStartFailureMode", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: TimeoutStartFailureMode", "why": "service key"},
-{"name": "TimeoutStartSec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: TimeoutStartSec", "why": "service key"},
-{"name": "TimeoutStopFailureMode", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: TimeoutStopFailureMode", "why": "service key"},
-{"name": "TimeoutStopSec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: TimeoutStopSec", "why": "service key"},
-{"name": "Timestamping", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: Timestamping", "why": "socket key"},
-{"name": "Transparent", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: Transparent", "why": "socket key"},
-{"name": "TriggerLimitBurst", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: TriggerLimitBurst", "why": "path key"},
-{"name": "TriggerLimitIntervalSec", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: TriggerLimitIntervalSec", "why": "path key"},
-{"name": "Type", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: Type", "why": "service key"},
-{"name": "USBFunctionDescriptors", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: USBFunctionDescriptors", "why": "socket key"},
-{"name": "USBFunctionStrings", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: USBFunctionStrings", "why": "socket key"},
-{"name": "Unit", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: Unit", "why": "timer or socket key Unit="},
-{"name": "UpheldBy", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: UpheldBy", "why": "unit key"},
-{"name": "Upholds", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: Upholds", "why": "unit key"},
-{"name": "WakeSystem", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: WakeSystem", "why": "timer key"},
-{"name": "WantedBy", "aliases": [], "judge": "off-by-one", "evidence": "load-fragment-gperf registry: WantedBy", "why": "Install section key"},
-{"name": "Wants", "aliases": [], "judge": "off-by-one", "evidence": "load-fragment-gperf registry: Wants", "why": "dependency key"},
-{"name": "WantsMountsFor", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: WantsMountsFor", "why": "dependency key"},
-{"name": "WatchdogSec", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: WatchdogSec", "why": "service key"},
-{"name": "What", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: What", "why": "mount key"},
-{"name": "Where", "aliases": [], "judge": "npe", "evidence": "load-fragment-gperf registry: Where", "why": "mount key"},
-{"name": "Writable", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: Writable", "why": "socket key"},
-{"name": "XAttrAccept", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: XAttrAccept", "why": "path key"},
-{"name": "XAttrEntryPoint", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: XAttrEntryPoint", "why": "path key"},
-{"name": "XAttrListen", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: XAttrListen", "why": "path key"}
-],
-"womm_candidates": [
-{"name": "ReusePort", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ReusePort", "why": "sounds like a deep socket trick everyone reaches for"},
-{"name": "OOMPolicy", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: OOMPolicy", "why": "sounds like kernel OOM internals everyone reaches for"},
-{"name": "ExecCondition", "aliases": [], "judge": "leak", "evidence": "load-fragment-gperf registry: ExecCondition", "why": "sounds like a clever execution hook everyone reaches for"}
-],
-"bitflip_candidates": [
-{"name": "SloppyOptions", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SloppyOptions", "why": "a mount key that sounds like a joke and is real"},
-{"name": "SELinuxContextFromNet", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SELinuxContextFromNet", "why": "a socket key that pulls a security label off the wire"},
-{"name": "SysVStartPriority", "aliases": [], "judge": "heisenbug", "evidence": "load-fragment-gperf registry: SysVStartPriority", "why": "a legacy init-script ordering key nobody remembers"}
-]
+ "systemd-directive": [
+  {
+   "name": "BoundBy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.unit.xml: BoundBy",
+   "why": "reverse of BindsTo=, unit dependency key"
+  },
+  {
+   "name": "ConflictedBy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.unit.xml: ConflictedBy",
+   "why": "reverse of Conflicts="
+  },
+  {
+   "name": "ConsistsOf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.unit.xml: ConsistsOf",
+   "why": "unit dependency key"
+  },
+  {
+   "name": "IPCNamespacePath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.unit.xml: IPCNamespacePath",
+   "why": "namespace-joining exec key"
+  },
+  {
+   "name": "NetworkNamespacePath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.unit.xml: NetworkNamespacePath",
+   "why": "namespace-joining exec key"
+  },
+  {
+   "name": "Personality",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.unit.xml: Personality",
+   "why": "exec personality key"
+  },
+  {
+   "name": "PrivateIPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.unit.xml: PrivateIPC",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "PrivateNetwork",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "systemd.unit.xml: PrivateNetwork",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "RequisiteOf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.unit.xml: RequisiteOf",
+   "why": "reverse of Requisite="
+  },
+  {
+   "name": "TriggeredBy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.unit.xml: TriggeredBy",
+   "why": "socket/timer trigger key"
+  },
+  {
+   "name": "Triggers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.unit.xml: Triggers",
+   "why": "reverse of TriggeredBy="
+  },
+  {
+   "name": "ImportCredential",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.unit.xml: ImportCredential",
+   "why": "credential exec key"
+  },
+  {
+   "name": "AppArmorProfile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: AppArmorProfile",
+   "why": "exec confinement key"
+  },
+  {
+   "name": "AllowedCPUs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.resource-control.xml: AllowedCPUs",
+   "why": "cpuset resource key"
+  },
+  {
+   "name": "AllowedMemoryNodes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: AllowedMemoryNodes",
+   "why": "NUMA resource key"
+  },
+  {
+   "name": "BPFDelegateAttachments",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: BPFDelegateAttachments",
+   "why": "BPF delegation key"
+  },
+  {
+   "name": "BPFDelegateCommands",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: BPFDelegateCommands",
+   "why": "BPF delegation key"
+  },
+  {
+   "name": "BPFDelegateMaps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: BPFDelegateMaps",
+   "why": "BPF delegation key"
+  },
+  {
+   "name": "BPFDelegatePrograms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: BPFDelegatePrograms",
+   "why": "BPF delegation key"
+  },
+  {
+   "name": "BPFProgram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: BPFProgram",
+   "why": "BPF attach resource key"
+  },
+  {
+   "name": "BindLogSockets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: BindLogSockets",
+   "why": "exec logging key"
+  },
+  {
+   "name": "BindNetworkInterface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: BindNetworkInterface",
+   "why": "socket binding resource key"
+  },
+  {
+   "name": "BindReadOnlyPaths",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: BindReadOnlyPaths",
+   "why": "exec mount-namespace key"
+  },
+  {
+   "name": "BlockIOAccounting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.resource-control.xml: BlockIOAccounting",
+   "why": "legacy accounting key"
+  },
+  {
+   "name": "CPUAccounting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.resource-control.xml: CPUAccounting",
+   "why": "resource accounting key"
+  },
+  {
+   "name": "CPUAffinity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: CPUAffinity",
+   "why": "exec CPU key"
+  },
+  {
+   "name": "CPUPressureThresholdSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: CPUPressureThresholdSec",
+   "why": "pressure resource key"
+  },
+  {
+   "name": "CPUPressureWatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: CPUPressureWatch",
+   "why": "pressure resource key"
+  },
+  {
+   "name": "CPUQuotaPeriodSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: CPUQuotaPeriodSec",
+   "why": "CPU quota resource key"
+  },
+  {
+   "name": "CPUSchedulingPolicy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: CPUSchedulingPolicy",
+   "why": "exec scheduler key"
+  },
+  {
+   "name": "CPUSchedulingPriority",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: CPUSchedulingPriority",
+   "why": "exec scheduler key"
+  },
+  {
+   "name": "CPUSchedulingResetOnFork",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: CPUSchedulingResetOnFork",
+   "why": "exec scheduler key"
+  },
+  {
+   "name": "CPUSetPartition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: CPUSetPartition",
+   "why": "cpuset resource key"
+  },
+  {
+   "name": "CacheDirectory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: CacheDirectory",
+   "why": "exec directory key"
+  },
+  {
+   "name": "CacheDirectoryAccounting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: CacheDirectoryAccounting",
+   "why": "exec directory key"
+  },
+  {
+   "name": "CacheDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: CacheDirectoryMode",
+   "why": "exec directory key"
+  },
+  {
+   "name": "CacheDirectoryQuota",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: CacheDirectoryQuota",
+   "why": "exec directory key"
+  },
+  {
+   "name": "ConfigurationDirectory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: ConfigurationDirectory",
+   "why": "exec directory key"
+  },
+  {
+   "name": "ConfigurationDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: ConfigurationDirectoryMode",
+   "why": "exec directory key"
+  },
+  {
+   "name": "CoredumpFilter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: CoredumpFilter",
+   "why": "exec coredump key"
+  },
+  {
+   "name": "CoredumpReceive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: CoredumpReceive",
+   "why": "coredump resource key"
+  },
+  {
+   "name": "DelegateNamespaces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: DelegateNamespaces",
+   "why": "delegation key"
+  },
+  {
+   "name": "DelegateSubgroup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: DelegateSubgroup",
+   "why": "delegation key"
+  },
+  {
+   "name": "DeviceAllow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: DeviceAllow",
+   "why": "device-cgroup key"
+  },
+  {
+   "name": "DevicePolicy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.service.xml: DevicePolicy",
+   "why": "device-cgroup key"
+  },
+  {
+   "name": "DisableControllers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: DisableControllers",
+   "why": "cgroup controller key"
+  },
+  {
+   "name": "ExecPaths",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: ExecPaths",
+   "why": "exec path key"
+  },
+  {
+   "name": "ExecSearchPath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: ExecSearchPath",
+   "why": "exec path key"
+  },
+  {
+   "name": "ExtensionDirectories",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: ExtensionDirectories",
+   "why": "extension key"
+  },
+  {
+   "name": "ExtensionImage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: ExtensionImage",
+   "why": "extension key"
+  },
+  {
+   "name": "ExtensionImagePolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: ExtensionImagePolicy",
+   "why": "extension key"
+  },
+  {
+   "name": "ExtensionImages",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: ExtensionImages",
+   "why": "extension key"
+  },
+  {
+   "name": "FinalKillSignal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.kill.xml: FinalKillSignal",
+   "why": "kill-sequence key"
+  },
+  {
+   "name": "IOAccounting",
+   "aliases": [
+    "BlockIOAccounting"
+   ],
+   "judge": "race",
+   "evidence": "systemd.resource-control.xml: IOAccounting",
+   "why": "IO accounting key"
+  },
+  {
+   "name": "IODeviceWeight",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.resource-control.xml: IODeviceWeight",
+   "why": "IO weight key"
+  },
+  {
+   "name": "IOPressureThresholdSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: IOPressureThresholdSec",
+   "why": "pressure resource key"
+  },
+  {
+   "name": "IOPressureWatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: IOPressureWatch",
+   "why": "pressure resource key"
+  },
+  {
+   "name": "IOSchedulingClass",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: IOSchedulingClass",
+   "why": "exec IO scheduler key"
+  },
+  {
+   "name": "IOSchedulingPriority",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: IOSchedulingPriority",
+   "why": "exec IO scheduler key"
+  },
+  {
+   "name": "IOUringFilter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: IOUringFilter",
+   "why": "io_uring exec key"
+  },
+  {
+   "name": "IPAccounting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.resource-control.xml: IPAccounting",
+   "why": "IP accounting key"
+  },
+  {
+   "name": "IPAddressAllow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: IPAddressAllow",
+   "why": "IP filter key"
+  },
+  {
+   "name": "IPEgressFilterPath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: IPEgressFilterPath",
+   "why": "BPF IP filter key"
+  },
+  {
+   "name": "IPIngressFilterPath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: IPIngressFilterPath",
+   "why": "BPF IP filter key"
+  },
+  {
+   "name": "IgnoreSIGPIPE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: IgnoreSIGPIPE",
+   "why": "exec signal key"
+  },
+  {
+   "name": "InaccessiblePaths",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: InaccessiblePaths",
+   "why": "exec mount-namespace key"
+  },
+  {
+   "name": "KillSignal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.kill.xml: KillSignal",
+   "why": "kill-sequence key"
+  },
+  {
+   "name": "LimitAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LimitAS",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitCORE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.service.xml: LimitCORE",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitCPU",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.service.xml: LimitCPU",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitDATA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LimitDATA",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitFSIZE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: LimitFSIZE",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitLOCKS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LimitLOCKS",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitMEMLOCK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: LimitMEMLOCK",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitMSGQUEUE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LimitMSGQUEUE",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitNICE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LimitNICE",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitNOFILE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.service.xml: LimitNOFILE",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitNPROC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: LimitNPROC",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitRSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LimitRSS",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitRTPRIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LimitRTPRIO",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitRTTIME",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LimitRTTIME",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitSIGPENDING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LimitSIGPENDING",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LimitSTACK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: LimitSTACK",
+   "why": "rlimit key"
+  },
+  {
+   "name": "LoadCredential",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.service.xml: LoadCredential",
+   "why": "credential key"
+  },
+  {
+   "name": "LoadCredentialEncrypted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LoadCredentialEncrypted",
+   "why": "credential key"
+  },
+  {
+   "name": "LogExtraFields",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LogExtraFields",
+   "why": "journal output key"
+  },
+  {
+   "name": "LogFilterPatterns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LogFilterPatterns",
+   "why": "journal output key"
+  },
+  {
+   "name": "LogNamespace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LogNamespace",
+   "why": "journal namespace key"
+  },
+  {
+   "name": "LogRateLimitBurst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LogRateLimitBurst",
+   "why": "journal rate-limit key"
+  },
+  {
+   "name": "LogRateLimitIntervalSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LogRateLimitIntervalSec",
+   "why": "journal rate-limit key"
+  },
+  {
+   "name": "LogsDirectory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: LogsDirectory",
+   "why": "exec directory key"
+  },
+  {
+   "name": "LogsDirectoryAccounting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LogsDirectoryAccounting",
+   "why": "exec directory key"
+  },
+  {
+   "name": "LogsDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LogsDirectoryMode",
+   "why": "exec directory key"
+  },
+  {
+   "name": "LogsDirectoryQuota",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: LogsDirectoryQuota",
+   "why": "exec directory key"
+  },
+  {
+   "name": "ManagedOOMMemoryPressure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: ManagedOOMMemoryPressure",
+   "why": "systemd-oomd key"
+  },
+  {
+   "name": "ManagedOOMMemoryPressureDurationSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: ManagedOOMMemoryPressureDurationSec",
+   "why": "systemd-oomd key"
+  },
+  {
+   "name": "ManagedOOMMemoryPressureLimit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: ManagedOOMMemoryPressureLimit",
+   "why": "systemd-oomd key"
+  },
+  {
+   "name": "MaxLevelStore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: MaxLevelStore",
+   "why": "journal output key"
+  },
+  {
+   "name": "MemoryAccounting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.resource-control.xml: MemoryAccounting",
+   "why": "memory accounting key"
+  },
+  {
+   "name": "MemoryHigh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.resource-control.xml: MemoryHigh",
+   "why": "memory throttle key"
+  },
+  {
+   "name": "MemoryKSM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: MemoryKSM",
+   "why": "KSM exec key"
+  },
+  {
+   "name": "MemoryLow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.resource-control.xml: MemoryLow",
+   "why": "memory protection key"
+  },
+  {
+   "name": "MemoryMin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.resource-control.xml: MemoryMin",
+   "why": "memory protection key"
+  },
+  {
+   "name": "MemoryPressureThresholdSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: MemoryPressureThresholdSec",
+   "why": "pressure resource key"
+  },
+  {
+   "name": "MemoryPressureWatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: MemoryPressureWatch",
+   "why": "pressure resource key"
+  },
+  {
+   "name": "MemorySwapMax",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.resource-control.xml: MemorySwapMax",
+   "why": "swap resource key"
+  },
+  {
+   "name": "MemoryTHP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: MemoryTHP",
+   "why": "transparent hugepage key"
+  },
+  {
+   "name": "MemoryZSwapMax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: MemoryZSwapMax",
+   "why": "zswap resource key"
+  },
+  {
+   "name": "MemoryZSwapWriteback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: MemoryZSwapWriteback",
+   "why": "zswap resource key"
+  },
+  {
+   "name": "MountAPIVFS",
+   "aliases": [
+    "MountAPIVPS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: MountAPIVFS",
+   "why": "API filesystem exec key"
+  },
+  {
+   "name": "MountFlags",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: MountFlags",
+   "why": "mount-namespace key"
+  },
+  {
+   "name": "MountImage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: MountImage",
+   "why": "mount-image key"
+  },
+  {
+   "name": "MountImagePolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: MountImagePolicy",
+   "why": "mount-image key"
+  },
+  {
+   "name": "MountImages",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: MountImages",
+   "why": "mount-image key"
+  },
+  {
+   "name": "NFTSet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: NFTSet",
+   "why": "nftables resource key"
+  },
+  {
+   "name": "NUMAMask",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: NUMAMask",
+   "why": "NUMA exec key"
+  },
+  {
+   "name": "NUMAPolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: NUMAPolicy",
+   "why": "NUMA exec key"
+  },
+  {
+   "name": "Nice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: Nice",
+   "why": "scheduling nice exec key"
+  },
+  {
+   "name": "NoExecPaths",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: NoExecPaths",
+   "why": "exec path key"
+  },
+  {
+   "name": "OOMRules",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: OOMRules",
+   "why": "OOM resource key"
+  },
+  {
+   "name": "PAMName",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: PAMName",
+   "why": "PAM exec key"
+  },
+  {
+   "name": "PassEnvironment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: PassEnvironment",
+   "why": "environment exec key"
+  },
+  {
+   "name": "PrivateBPF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: PrivateBPF",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "PrivateDevices",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "systemd.service.xml: PrivateDevices",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "PrivateMounts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: PrivateMounts",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "PrivatePIDs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: PrivatePIDs",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "PrivateUsers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: PrivateUsers",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "ProcSubset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: ProcSubset",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "ProtectClock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: ProtectClock",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "ProtectControlGroups",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: ProtectControlGroups",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "ProtectHostname",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: ProtectHostname",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "ProtectKernelLogs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: ProtectKernelLogs",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "ProtectKernelModules",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: ProtectKernelModules",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "RateLimitBurst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: RateLimitBurst",
+   "why": "rate-limit exec key"
+  },
+  {
+   "name": "RateLimitIntervalSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: RateLimitIntervalSec",
+   "why": "rate-limit exec key"
+  },
+  {
+   "name": "ReadOnlyPaths",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "systemd.exec.xml: ReadOnlyPaths",
+   "why": "exec mount-namespace key"
+  },
+  {
+   "name": "RemoveIPC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: RemoveIPC",
+   "why": "IPC cleanup exec key"
+  },
+  {
+   "name": "RestartKillSignal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.kill.xml: RestartKillSignal",
+   "why": "kill-sequence key"
+  },
+  {
+   "name": "RestrictAddressFamilies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: RestrictAddressFamilies",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "RestrictFileSystems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: RestrictFileSystems",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "RestrictNetworkInterfaces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: RestrictNetworkInterfaces",
+   "why": "network resource key"
+  },
+  {
+   "name": "RestrictRealtime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: RestrictRealtime",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "RestrictSUIDSGID",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: RestrictSUIDSGID",
+   "why": "exec sandbox key"
+  },
+  {
+   "name": "RootDirectory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.service.xml: RootDirectory",
+   "why": "exec root key"
+  },
+  {
+   "name": "RootDirectoryFileDescriptor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: RootDirectoryFileDescriptor",
+   "why": "exec root key"
+  },
+  {
+   "name": "RootEphemeral",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: RootEphemeral",
+   "why": "exec root key"
+  },
+  {
+   "name": "RootHash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: RootHash",
+   "why": "dm-verity root key"
+  },
+  {
+   "name": "RootHashSignature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: RootHashSignature",
+   "why": "dm-verity root key"
+  },
+  {
+   "name": "RootImage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: RootImage",
+   "why": "exec root-image key"
+  },
+  {
+   "name": "RootImageOptions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: RootImageOptions",
+   "why": "exec root-image key"
+  },
+  {
+   "name": "RootImagePolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: RootImagePolicy",
+   "why": "exec root-image key"
+  },
+  {
+   "name": "RootMStack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: RootMStack",
+   "why": "exec root key"
+  },
+  {
+   "name": "RootVerity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: RootVerity",
+   "why": "dm-verity root key"
+  },
+  {
+   "name": "RuntimeDirectory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.service.xml: RuntimeDirectory",
+   "why": "exec directory key"
+  },
+  {
+   "name": "RuntimeDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: RuntimeDirectoryMode",
+   "why": "exec directory key"
+  },
+  {
+   "name": "RuntimeDirectoryPreserve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: RuntimeDirectoryPreserve",
+   "why": "exec directory key"
+  },
+  {
+   "name": "SELinuxContext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: SELinuxContext",
+   "why": "SELinux exec key"
+  },
+  {
+   "name": "SecureBits",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: SecureBits",
+   "why": "capability exec key"
+  },
+  {
+   "name": "SendSIGHUP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.kill.xml: SendSIGHUP",
+   "why": "kill-sequence key"
+  },
+  {
+   "name": "SendSIGKILL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.kill.xml: SendSIGKILL",
+   "why": "kill-sequence key"
+  },
+  {
+   "name": "SetCredential",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: SetCredential",
+   "why": "credential key"
+  },
+  {
+   "name": "SetCredentialEncrypted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: SetCredentialEncrypted",
+   "why": "credential key"
+  },
+  {
+   "name": "SetLoginEnvironment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: SetLoginEnvironment",
+   "why": "login exec key"
+  },
+  {
+   "name": "SmackProcessLabel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: SmackProcessLabel",
+   "why": "Smack exec key"
+  },
+  {
+   "name": "StandardError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: StandardError",
+   "why": "output exec key"
+  },
+  {
+   "name": "StandardInput",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: StandardInput",
+   "why": "input exec key"
+  },
+  {
+   "name": "StandardInputData",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: StandardInputData",
+   "why": "input exec key"
+  },
+  {
+   "name": "StandardInputText",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: StandardInputText",
+   "why": "input exec key"
+  },
+  {
+   "name": "StartupAllowedCPUs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: StartupAllowedCPUs",
+   "why": "startup resource key"
+  },
+  {
+   "name": "StartupAllowedMemoryNodes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: StartupAllowedMemoryNodes",
+   "why": "startup resource key"
+  },
+  {
+   "name": "StartupCPUWeight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: StartupCPUWeight",
+   "why": "startup resource key"
+  },
+  {
+   "name": "StartupIOWeight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: StartupIOWeight",
+   "why": "startup resource key"
+  },
+  {
+   "name": "StartupMemoryHigh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: StartupMemoryHigh",
+   "why": "startup resource key"
+  },
+  {
+   "name": "StartupMemoryLow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: StartupMemoryLow",
+   "why": "startup resource key"
+  },
+  {
+   "name": "StartupMemoryMax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: StartupMemoryMax",
+   "why": "startup resource key"
+  },
+  {
+   "name": "StartupMemorySwapMax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: StartupMemorySwapMax",
+   "why": "startup resource key"
+  },
+  {
+   "name": "StartupMemoryZSwapMax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: StartupMemoryZSwapMax",
+   "why": "startup resource key"
+  },
+  {
+   "name": "StateDirectory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: StateDirectory",
+   "why": "exec directory key"
+  },
+  {
+   "name": "StateDirectoryAccounting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: StateDirectoryAccounting",
+   "why": "exec directory key"
+  },
+  {
+   "name": "StateDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: StateDirectoryMode",
+   "why": "exec directory key"
+  },
+  {
+   "name": "StateDirectoryQuota",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: StateDirectoryQuota",
+   "why": "exec directory key"
+  },
+  {
+   "name": "SupplementaryGroups",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.service.xml: SupplementaryGroups",
+   "why": "exec user key"
+  },
+  {
+   "name": "SyslogFacility",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: SyslogFacility",
+   "why": "syslog exec key"
+  },
+  {
+   "name": "SyslogLevel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: SyslogLevel",
+   "why": "syslog exec key"
+  },
+  {
+   "name": "SyslogLevelPrefix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: SyslogLevelPrefix",
+   "why": "syslog exec key"
+  },
+  {
+   "name": "SystemCallArchitectures",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: SystemCallArchitectures",
+   "why": "seccomp exec key"
+  },
+  {
+   "name": "SystemCallErrorNumber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: SystemCallErrorNumber",
+   "why": "seccomp exec key"
+  },
+  {
+   "name": "SystemCallLog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: SystemCallLog",
+   "why": "seccomp exec key"
+  },
+  {
+   "name": "TTYColumns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: TTYColumns",
+   "why": "TTY exec key"
+  },
+  {
+   "name": "TTYPath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: TTYPath",
+   "why": "TTY exec key"
+  },
+  {
+   "name": "TTYReset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: TTYReset",
+   "why": "TTY exec key"
+  },
+  {
+   "name": "TTYRows",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: TTYRows",
+   "why": "TTY exec key"
+  },
+  {
+   "name": "TTYVHangup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: TTYVHangup",
+   "why": "TTY exec key"
+  },
+  {
+   "name": "TTYVTDisallocate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: TTYVTDisallocate",
+   "why": "TTY exec key"
+  },
+  {
+   "name": "TasksAccounting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.resource-control.xml: TasksAccounting",
+   "why": "task accounting key"
+  },
+  {
+   "name": "TemporaryFileSystem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: TemporaryFileSystem",
+   "why": "exec mount-namespace key"
+  },
+  {
+   "name": "TimeoutCleanSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: TimeoutCleanSec",
+   "why": "cleanup timeout key"
+  },
+  {
+   "name": "TimerSlackNSec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.timer.xml: TimerSlackNSec",
+   "why": "timer slack key"
+  },
+  {
+   "name": "UMask",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: UMask",
+   "why": "exec umask key"
+  },
+  {
+   "name": "UnsetEnvironment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml: UnsetEnvironment",
+   "why": "environment exec key"
+  },
+  {
+   "name": "UserNamespacePath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: UserNamespacePath",
+   "why": "namespace-joining exec key"
+  },
+  {
+   "name": "UtmpIdentifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: UtmpIdentifier",
+   "why": "utmp exec key"
+  },
+  {
+   "name": "UtmpMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml: UtmpMode",
+   "why": "utmp exec key"
+  },
+  {
+   "name": "WatchdogSignal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.kill.xml: WatchdogSignal",
+   "why": "watchdog kill key"
+  },
+  {
+   "name": "SocketBindAllow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: SocketBindAllow",
+   "why": "socket bind filter key"
+  },
+  {
+   "name": "SocketBindDeny",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml: SocketBindDeny",
+   "why": "socket bind filter key"
+  },
+  {
+   "name": "SELinuxContextFromNet_socket_placeholder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.socket.xml: SELinuxContext",
+   "why": "placeholder, remove"
+  }
+ ],
+ "womm_candidates": [],
+ "bitflip_candidates": []
 }

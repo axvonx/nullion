@@ -1,18 +1,9 @@
 {
- "sparse": [
-  {
-   "repo": "netwide-assembler/nasm",
-   "dir": "nasm",
-   "paths": [
-    "x86/insns.dat"
-   ]
-  }
- ],
  "extract": [
   {
-   "tree": "src/nasm",
-   "file": "x86/insns.dat",
-   "regex": "^([A-Z][A-Z0-9]+)\\s+"
+   "tree": "refs",
+   "file": "x86-sdm-index.tsv",
+   "regex": "^[^\\t]+\\t([^\\t]+)\\t"
   }
  ],
  "context": [

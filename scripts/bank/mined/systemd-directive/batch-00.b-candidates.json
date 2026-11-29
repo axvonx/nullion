@@ -1,1997 +1,1427 @@
 {
  "systemd-directive": [
   {
-   "name": "Accept",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Accept (registry line)",
-   "why": "socket unit directive"
-  },
-  {
-   "name": "AcceptFileDescriptors",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AcceptFileDescriptors (registry line)",
-   "why": "socket unit directive"
-  },
-  {
-   "name": "AccuracySec",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "AccuracySec (registry line)",
-   "why": "timer unit directive"
-  },
-  {
-   "name": "ActivatingConcurrencyMax",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ActivatingConcurrencyMax (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "After",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "After (registry line)",
-   "why": "unit dependency directive"
-  },
-  {
-   "name": "Alias",
+   "name": "PrivateNetwork",
    "aliases": [],
    "judge": "npe",
-   "evidence": "Alias (registry line)",
-   "why": "install section directive"
+   "evidence": "systemd.exec.xml registry: PrivateNetwork",
+   "why": "sandbox network namespace key"
   },
   {
-   "name": "AllowIsolate",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AllowIsolate (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "Also",
+   "name": "PrivateDevices",
    "aliases": [],
    "judge": "npe",
-   "evidence": "Also (registry line)",
-   "why": "install section directive"
+   "evidence": "systemd.exec.xml registry: PrivateDevices",
+   "why": "sandbox /dev key"
   },
   {
-   "name": "AssertACPower",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertACPower (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertArchitecture",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertArchitecture (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertCPUFeature",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertCPUFeature (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertCPUPressure",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertCPUPressure (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertCPUs",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertCPUs (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertCapability",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertCapability (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertControlGroupController",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertControlGroupController (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertCredential",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertCredential (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertDirectoryNotEmpty",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertDirectoryNotEmpty (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertEnvironment",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertEnvironment (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertFileIsExecutable",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertFileIsExecutable (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertFileNotEmpty",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertFileNotEmpty (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertFirstBoot",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertFirstBoot (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertFraction",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertFraction (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertGroup",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertGroup (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertHost",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertHost (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertIOPressure",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertIOPressure (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertKernelCommandLine",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertKernelCommandLine (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertKernelModuleLoaded",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertKernelModuleLoaded (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertKernelVersion",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertKernelVersion (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertMachineTag",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertMachineTag (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertMemory",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertMemory (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertMemoryPressure",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertMemoryPressure (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertNeedsUpdate",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertNeedsUpdate (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertOSRelease",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertOSRelease (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertPathExists",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertPathExists (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertPathExistsGlob",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertPathExistsGlob (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertPathIsDirectory",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertPathIsDirectory (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertPathIsEncrypted",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertPathIsEncrypted (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertPathIsMountPoint",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertPathIsMountPoint (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertPathIsReadWrite",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertPathIsReadWrite (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertPathIsSocket",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertPathIsSocket (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertPathIsSymbolicLink",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertPathIsSymbolicLink (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertSecurity",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertSecurity (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertUser",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertUser (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertVersion",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "AssertVersion (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "AssertVirtualization",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "AssertVirtualization (registry line)",
-   "why": "assert directive"
-  },
-  {
-   "name": "Backlog",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Backlog (registry line)",
-   "why": "socket unit directive"
-  },
-  {
-   "name": "Before",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "Before (registry line)",
-   "why": "unit ordering directive"
-  },
-  {
-   "name": "BindIPv6Only",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "BindIPv6Only (registry line)",
-   "why": "socket unit directive"
-  },
-  {
-   "name": "BindTo",
+   "name": "RootDirectory",
    "aliases": [],
    "judge": "npe",
-   "evidence": "BindTo (registry line)",
-   "why": "unit dependency directive"
+   "evidence": "systemd.exec.xml registry: RootDirectory",
+   "why": "chroot-style root key"
   },
   {
-   "name": "BindToDevice",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "BindToDevice (registry line)",
-   "why": "socket unit directive"
-  },
-  {
-   "name": "BindsTo",
+   "name": "RuntimeDirectory",
    "aliases": [],
    "judge": "npe",
-   "evidence": "BindsTo (registry line)",
-   "why": "unit dependency directive"
+   "evidence": "systemd.exec.xml registry: RuntimeDirectory",
+   "why": "creates /run directory key"
   },
   {
-   "name": "Broadcast",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Broadcast (registry line)",
-   "why": "socket unit directive"
-  },
-  {
-   "name": "BusName",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "BusName (registry line)",
-   "why": "service/socket directive"
-  },
-  {
-   "name": "BusPolicy",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "BusPolicy (registry line)",
-   "why": "bus unit directive"
-  },
-  {
-   "name": "CollectMode",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "CollectMode (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "ConcurrencyHardMax",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConcurrencyHardMax (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "ConcurrencySoftMax",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConcurrencySoftMax (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "ConditionACPower",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionACPower (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionArchitecture",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionArchitecture (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionCPUFeature",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionCPUFeature (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionCPUPressure",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionCPUPressure (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionCPUs",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionCPUs (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionCapability",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionCapability (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionControlGroupController",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionControlGroupController (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionCredential",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionCredential (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionDirectoryNotEmpty",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionDirectoryNotEmpty (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionEnvironment",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionEnvironment (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionFileIsExecutable",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionFileIsExecutable (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionFileNotEmpty",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionFileNotEmpty (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionFirmware",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionFirmware (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionFirstBoot",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionFirstBoot (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionFraction",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionFraction (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionGroup",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionGroup (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionHost",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionHost (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionIOPressure",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionIOPressure (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionKernelCommandLine",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionKernelCommandLine (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionKernelModuleLoaded",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionKernelModuleLoaded (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionKernelVersion",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionKernelVersion (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionMachineTag",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionMachineTag (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionMemory",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionMemory (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionMemoryPressure",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionMemoryPressure (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionNeedsUpdate",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionNeedsUpdate (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionOSRelease",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionOSRelease (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionPathExists",
+   "name": "SupplementaryGroups",
    "aliases": [],
    "judge": "npe",
-   "evidence": "ConditionPathExists (registry line)",
-   "why": "condition directive"
+   "evidence": "systemd.exec.xml registry: SupplementaryGroups",
+   "why": "extra group membership key"
   },
   {
-   "name": "ConditionPathExistsGlob",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionPathExistsGlob (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionPathIsDirectory",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionPathIsDirectory (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionPathIsEncrypted",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionPathIsEncrypted (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionPathIsMountPoint",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionPathIsMountPoint (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionPathIsReadWrite",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionPathIsReadWrite (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionPathIsSocket",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionPathIsSocket (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionPathIsSymbolicLink",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionPathIsSymbolicLink (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionSecurity",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionSecurity (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionUser",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionUser (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionVersion",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ConditionVersion (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "ConditionVirtualization",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ConditionVirtualization (registry line)",
-   "why": "condition directive"
-  },
-  {
-   "name": "Conflicts",
+   "name": "ReadOnlyPaths",
    "aliases": [],
    "judge": "npe",
-   "evidence": "Conflicts (registry line)",
-   "why": "unit dependency directive"
+   "evidence": "systemd.exec.xml registry: ReadOnlyPaths",
+   "why": "read-only sandbox paths key"
   },
   {
-   "name": "DefaultDependencies",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "DefaultDependencies (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "DefaultInstance",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "DefaultInstance (registry line)",
-   "why": "install section directive"
-  },
-  {
-   "name": "DeferAcceptSec",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "DeferAcceptSec (registry line)",
-   "why": "socket unit directive"
-  },
-  {
-   "name": "DeferReactivation",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "DeferReactivation (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "DeferTrigger",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "DeferTrigger (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "DeferTriggerMaxSec",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "DeferTriggerMaxSec (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "Description",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "Description (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "DirectoryMode",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "DirectoryMode (registry line)",
-   "why": "mount/path directive"
-  },
-  {
-   "name": "DirectoryNotEmpty",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "DirectoryNotEmpty (registry line)",
-   "why": "path directive"
-  },
-  {
-   "name": "Documentation",
+   "name": "Nice",
    "aliases": [],
    "judge": "npe",
-   "evidence": "Documentation (registry line)",
-   "why": "unit directive"
+   "evidence": "systemd.exec.xml registry: Nice",
+   "why": "process niceness key"
   },
   {
-   "name": "ExecCondition",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "ExecCondition (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "ExecReload",
+   "name": "LimitNOFILE",
    "aliases": [],
    "judge": "npe",
-   "evidence": "ExecReload (registry line)",
-   "why": "service directive"
+   "evidence": "systemd.service.xml registry: LimitNOFILE",
+   "why": "open file descriptor limit"
   },
   {
-   "name": "ExecReloadPost",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "ExecReloadPost (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "ExecStart",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "ExecStart (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "ExecStartPost",
+   "name": "Slice",
    "aliases": [],
    "judge": "npe",
-   "evidence": "ExecStartPost (registry line)",
-   "why": "service directive"
+   "evidence": "systemd.resource-control.xml registry: Slice",
+   "why": "cgroup slice placement key"
   },
   {
-   "name": "ExecStartPre",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "ExecStartPre (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "ExecStop",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "ExecStop (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "ExecStopPost",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "ExecStopPost (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "ExecStopPre",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "ExecStopPre (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "ExitType",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "ExitType (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "ExtraOptions",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ExtraOptions (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "FailureAction",
+   "name": "DevicePolicy",
    "aliases": [],
    "judge": "leak",
-   "evidence": "FailureAction (registry line)",
-   "why": "unit directive"
+   "evidence": "systemd.service.xml registry: DevicePolicy",
+   "why": "device access policy key"
   },
   {
-   "name": "FailureActionExitStatus",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "FailureActionExitStatus (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "FileDescriptorName",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "FileDescriptorName (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "FileDescriptorStoreMax",
+   "name": "DeviceAllow",
    "aliases": [],
    "judge": "leak",
-   "evidence": "FileDescriptorStoreMax (registry line)",
-   "why": "service directive"
+   "evidence": "systemd.exec.xml registry: DeviceAllow",
+   "why": "per-device cgroup access key"
   },
   {
-   "name": "FileDescriptorStorePreserve",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "FileDescriptorStorePreserve (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "FixedRandomDelay",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "FixedRandomDelay (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "FlushPending",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "FlushPending (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "ForceUnmount",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "ForceUnmount (registry line)",
-   "why": "mount directive"
-  },
-  {
-   "name": "FreeBind",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "FreeBind (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "GuessMainPID",
+   "name": "InaccessiblePaths",
    "aliases": [],
    "judge": "leak",
-   "evidence": "GuessMainPID (registry line)",
-   "why": "service directive"
+   "evidence": "systemd.exec.xml registry: InaccessiblePaths",
+   "why": "hides paths from service"
   },
   {
-   "name": "IPTOS",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "IPTOS (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "IPTTL",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "IPTTL (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "IgnoreOnIsolate",
+   "name": "TemporaryFileSystem",
    "aliases": [],
    "judge": "leak",
-   "evidence": "IgnoreOnIsolate (registry line)",
-   "why": "unit directive"
+   "evidence": "systemd.exec.xml registry: TemporaryFileSystem",
+   "why": "tmpfs mounted inside sandbox"
   },
   {
-   "name": "IgnoreOnSnapshot",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "IgnoreOnSnapshot (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "JobRunningTimeoutSec",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "JobRunningTimeoutSec (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "JobTimeoutAction",
+   "name": "CPUAffinity",
    "aliases": [],
    "judge": "leak",
-   "evidence": "JobTimeoutAction (registry line)",
-   "why": "unit directive"
+   "evidence": "systemd.exec.xml registry: CPUAffinity",
+   "why": "CPU pinning key"
   },
   {
-   "name": "JobTimeoutRebootArgument",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "JobTimeoutRebootArgument (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "JobTimeoutSec",
+   "name": "KillSignal",
    "aliases": [],
    "judge": "leak",
-   "evidence": "JobTimeoutSec (registry line)",
-   "why": "unit directive"
+   "evidence": "systemd.service.xml registry: KillSignal",
+   "why": "signal sent on stop"
   },
   {
-   "name": "JoinsNamespaceOf",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "JoinsNamespaceOf (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "KeepAlive",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "KeepAlive (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "KeepAliveIntervalSec",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "KeepAliveIntervalSec (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "KeepAliveProbes",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "KeepAliveProbes (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "KeepAliveTimeSec",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "KeepAliveTimeSec (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "LUOSession",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "LUOSession (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "LazyUnmount",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "LazyUnmount (registry line)",
-   "why": "mount directive"
-  },
-  {
-   "name": "ListenDatagram",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "ListenDatagram (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "ListenFIFO",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "ListenFIFO (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "ListenMessageQueue",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ListenMessageQueue (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "ListenNetlink",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ListenNetlink (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "ListenSequentialPacket",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ListenSequentialPacket (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "ListenSpecial",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ListenSpecial (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "ListenStream",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "ListenStream (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "ListenUSBFunction",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ListenUSBFunction (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "MakeDirectory",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "MakeDirectory (registry line)",
-   "why": "mount directive"
-  },
-  {
-   "name": "Mark",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Mark (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "MaxConnections",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "MaxConnections (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "MaxConnectionsPerSource",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "MaxConnectionsPerSource (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "MessageQueueMaxMessages",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "MessageQueueMaxMessages (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "MessageQueueMessageSize",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "MessageQueueMessageSize (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "NoDelay",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "NoDelay (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "NonBlocking",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "NonBlocking (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "NotifyAccess",
+   "name": "MemoryMin",
    "aliases": [],
    "judge": "leak",
-   "evidence": "NotifyAccess (registry line)",
-   "why": "service directive"
+   "evidence": "systemd.resource-control.xml registry: MemoryMin",
+   "why": "memory protection floor key"
   },
   {
-   "name": "OOMPolicy",
+   "name": "MemoryLow",
    "aliases": [],
    "judge": "leak",
-   "evidence": "OOMPolicy (registry line)",
-   "why": "service directive"
+   "evidence": "systemd.resource-control.xml registry: MemoryLow",
+   "why": "memory best-effort protection key"
   },
   {
-   "name": "OnActiveSec",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "OnActiveSec (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "OnBootSec",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "OnBootSec (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "OnCalendar",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "OnCalendar (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "OnClockChange",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "OnClockChange (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "OnFailure",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "OnFailure (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "OnFailureIsolate",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "OnFailureIsolate (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "OnFailureJobMode",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "OnFailureJobMode (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "OnStartupSec",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "OnStartupSec (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "OnSuccess",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "OnSuccess (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "OnSuccessJobMode",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "OnSuccessJobMode (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "OnTimezoneChange",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "OnTimezoneChange (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "OnUnitActiveSec",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "OnUnitActiveSec (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "OnUnitInactiveSec",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "OnUnitInactiveSec (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "OpenFile",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "OpenFile (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "Options",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Options (registry line)",
-   "why": "mount directive"
-  },
-  {
-   "name": "PIDFile",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "PIDFile (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "PartOf",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "PartOf (registry line)",
-   "why": "unit dependency directive"
-  },
-  {
-   "name": "PassCredentials",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "PassCredentials (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "PassFileDescriptorsToExec",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "PassFileDescriptorsToExec (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "PassPIDFD",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "PassPIDFD (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "PassPacketInfo",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "PassPacketInfo (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "PassSecurity",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "PassSecurity (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "PathChanged",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "PathChanged (registry line)",
-   "why": "path directive"
-  },
-  {
-   "name": "PathExists",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "PathExists (registry line)",
-   "why": "path directive"
-  },
-  {
-   "name": "PathExistsGlob",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "PathExistsGlob (registry line)",
-   "why": "path directive"
-  },
-  {
-   "name": "PathModified",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "PathModified (registry line)",
-   "why": "path directive"
-  },
-  {
-   "name": "PermissionsStartOnly",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "PermissionsStartOnly (registry line)",
-   "why": "legacy service directive"
-  },
-  {
-   "name": "Persistent",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "Persistent (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "PipeSize",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "PipeSize (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "PollLimitBurst",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "PollLimitBurst (registry line)",
-   "why": "path directive"
-  },
-  {
-   "name": "PollLimitIntervalSec",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "PollLimitIntervalSec (registry line)",
-   "why": "path directive"
-  },
-  {
-   "name": "Priority",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Priority (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "PropagatesReloadTo",
+   "name": "IOAccounting",
    "aliases": [
-    "PropagateReloadTo"
+    "BlockIOAccounting"
    ],
-   "judge": "heisenbug",
-   "evidence": "PropagatesReloadTo (registry line)",
-   "why": "unit reload directive"
+   "judge": "leak",
+   "evidence": "systemd.resource-control.xml registry: BlockIOAccounting",
+   "why": "I/O accounting toggle, legacy alias"
   },
   {
-   "name": "PropagatesStopTo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "PropagatesStopTo (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "RandomizedDelaySec",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "RandomizedDelaySec (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "RandomizedOffsetSec",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "RandomizedOffsetSec (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "ReadWriteOnly",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "ReadWriteOnly (registry line)",
-   "why": "mount directive"
-  },
-  {
-   "name": "RebootArgument",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "RebootArgument (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "ReceiveBuffer",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "ReceiveBuffer (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "RefreshOnReload",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "RefreshOnReload (registry line)",
-   "why": "mount directive"
-  },
-  {
-   "name": "RefuseManualStart",
+   "name": "CPUAccounting",
    "aliases": [],
    "judge": "leak",
-   "evidence": "RefuseManualStart (registry line)",
-   "why": "unit directive"
+   "evidence": "systemd.resource-control.xml registry: CPUAccounting",
+   "why": "CPU accounting toggle key"
   },
   {
-   "name": "RefuseManualStop",
+   "name": "CPUQuotaPeriodSec",
    "aliases": [],
    "judge": "leak",
-   "evidence": "RefuseManualStop (registry line)",
-   "why": "unit directive"
+   "evidence": "systemd.resource-control.xml registry: CPUQuotaPeriodSec",
+   "why": "CPU quota period key"
   },
   {
-   "name": "ReloadPropagatedFrom",
-   "aliases": [
-    "PropagateReloadFrom"
-   ],
-   "judge": "heisenbug",
-   "evidence": "ReloadPropagatedFrom (registry line)",
-   "why": "unit reload directive"
-  },
-  {
-   "name": "ReloadSignal",
+   "name": "CoredumpFilter",
    "aliases": [],
    "judge": "leak",
-   "evidence": "ReloadSignal (registry line)",
-   "why": "service directive"
+   "evidence": "systemd.exec.xml registry: CoredumpFilter",
+   "why": "coredump memory-region filter key"
   },
   {
-   "name": "RemainAfterElapse",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "RemainAfterElapse (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "RemainAfterExit",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "RemainAfterExit (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "RemoveOnStop",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "RemoveOnStop (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "RequiredBy",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "RequiredBy (registry line)",
-   "why": "install section directive"
-  },
-  {
-   "name": "Requires",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "Requires (registry line)",
-   "why": "unit dependency directive"
-  },
-  {
-   "name": "RequiresMountsFor",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "RequiresMountsFor (registry line)",
-   "why": "unit dependency directive"
-  },
-  {
-   "name": "RequiresOverridable",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "RequiresOverridable (registry line)",
-   "why": "unit dependency directive"
-  },
-  {
-   "name": "Requisite",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Requisite (registry line)",
-   "why": "unit dependency directive"
-  },
-  {
-   "name": "RequisiteOverridable",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "RequisiteOverridable (registry line)",
-   "why": "unit dependency directive"
-  },
-  {
-   "name": "Restart",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "Restart (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "RestartForceExitStatus",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "RestartForceExitStatus (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "RestartMaxDelaySec",
+   "name": "RestartKillSignal",
    "aliases": [],
    "judge": "race",
-   "evidence": "RestartMaxDelaySec (registry line)",
-   "why": "service directive"
+   "evidence": "systemd.service.xml registry: RestartKillSignal",
+   "why": "signal sent on restart"
   },
   {
-   "name": "RestartMode",
+   "name": "FinalKillSignal",
    "aliases": [],
    "judge": "race",
-   "evidence": "RestartMode (registry line)",
-   "why": "service directive"
+   "evidence": "systemd.kill.xml registry: FinalKillSignal",
+   "why": "SIGKILL fallback signal key"
   },
   {
-   "name": "RestartPreventExitStatus",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "RestartPreventExitStatus (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "RestartRandomizedDelaySec",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "RestartRandomizedDelaySec (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "RestartSec",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "RestartSec (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "RestartSteps",
+   "name": "SendSIGKILL",
    "aliases": [],
    "judge": "race",
-   "evidence": "RestartSteps (registry line)",
-   "why": "service directive"
+   "evidence": "systemd.kill.xml registry: SendSIGKILL",
+   "why": "toggles final SIGKILL sending"
   },
   {
-   "name": "ReusePort",
+   "name": "SendSIGHUP",
    "aliases": [],
    "judge": "race",
-   "evidence": "ReusePort (registry line)",
-   "why": "socket directive"
+   "evidence": "systemd.kill.xml registry: SendSIGHUP",
+   "why": "toggles SIGHUP after stop"
   },
   {
-   "name": "RootDirectoryStartOnly",
+   "name": "WatchdogSignal",
    "aliases": [],
    "judge": "race",
-   "evidence": "RootDirectoryStartOnly (registry line)",
-   "why": "legacy service directive"
+   "evidence": "systemd.kill.xml registry: WatchdogSignal",
+   "why": "signal sent on watchdog timeout"
   },
   {
-   "name": "RuntimeMaxSec",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "RuntimeMaxSec (registry line)",
-   "why": "unit runtime directive"
-  },
-  {
-   "name": "RuntimeRandomizedExtraSec",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "RuntimeRandomizedExtraSec (registry line)",
-   "why": "unit runtime directive"
-  },
-  {
-   "name": "SELinuxContextFromNet",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SELinuxContextFromNet (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "SendBuffer",
+   "name": "IPAddressAllow",
    "aliases": [],
    "judge": "race",
-   "evidence": "SendBuffer (registry line)",
-   "why": "socket directive"
+   "evidence": "systemd.resource-control.xml registry: IPAddressAllow",
+   "why": "per-cgroup IP allowlist key"
   },
   {
-   "name": "Service",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "Service (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "SloppyOptions",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SloppyOptions (registry line)",
-   "why": "mount directive"
-  },
-  {
-   "name": "SmackLabel",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SmackLabel (registry line)",
-   "why": "exec directive"
-  },
-  {
-   "name": "SmackLabelIPIn",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SmackLabelIPIn (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "SmackLabelIPOut",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SmackLabelIPOut (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "SocketGroup",
+   "name": "SmackProcessLabel",
    "aliases": [],
    "judge": "race",
-   "evidence": "SocketGroup (registry line)",
-   "why": "socket directive"
+   "evidence": "systemd.exec.xml registry: SmackProcessLabel",
+   "why": "Smack security label key"
   },
   {
-   "name": "SocketMode",
+   "name": "SELinuxContext",
    "aliases": [],
    "judge": "race",
-   "evidence": "SocketMode (registry line)",
-   "why": "socket directive"
+   "evidence": "systemd.exec.xml registry: SELinuxContext",
+   "why": "SELinux context for process"
   },
   {
-   "name": "SocketProtocol",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SocketProtocol (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "SocketUser",
+   "name": "AppArmorProfile",
    "aliases": [],
    "judge": "race",
-   "evidence": "SocketUser (registry line)",
-   "why": "socket directive"
+   "evidence": "systemd.exec.xml registry: AppArmorProfile",
+   "why": "AppArmor profile for service"
   },
   {
-   "name": "Sockets",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "Sockets (registry line)",
-   "why": "unit dependency directive"
-  },
-  {
-   "name": "SourcePath",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "SourcePath (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "StartLimitAction",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "StartLimitAction (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "StartLimitBurst",
+   "name": "LimitCORE",
    "aliases": [],
    "judge": "race",
-   "evidence": "StartLimitBurst (registry line)",
-   "why": "unit directive"
+   "evidence": "systemd.service.xml registry: LimitCORE",
+   "why": "core dump size limit"
   },
   {
-   "name": "StartLimitIntervalSec",
-   "aliases": [
-    "StartLimitInterval"
-   ],
-   "judge": "race",
-   "evidence": "StartLimitIntervalSec (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "StopPropagatedFrom",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "StopPropagatedFrom (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "StopWhenUnneeded",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "StopWhenUnneeded (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "SuccessAction",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "SuccessAction (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "SuccessActionExitStatus",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SuccessActionExitStatus (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "SuccessExitStatus",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "SuccessExitStatus (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "SurviveFinalKillSignal",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SurviveFinalKillSignal (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "Symlinks",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Symlinks (registry line)",
-   "why": "path directive"
-  },
-  {
-   "name": "SysVStartPriority",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "SysVStartPriority (registry line)",
-   "why": "legacy service directive"
-  },
-  {
-   "name": "TCPCongestion",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "TCPCongestion (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "Tags",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Tags (registry line)",
-   "why": "unit directive"
-  },
-  {
-   "name": "TimeoutAbortSec",
+   "name": "LimitCPU",
    "aliases": [],
    "judge": "race",
-   "evidence": "TimeoutAbortSec (registry line)",
-   "why": "unit timeout directive"
+   "evidence": "systemd.service.xml registry: LimitCPU",
+   "why": "CPU time rlimit key"
   },
   {
-   "name": "TimeoutIdleSec",
+   "name": "LimitAS",
    "aliases": [],
    "judge": "race",
-   "evidence": "TimeoutIdleSec (registry line)",
-   "why": "service directive"
+   "evidence": "systemd.exec.xml registry: LimitAS",
+   "why": "address space rlimit key"
   },
   {
-   "name": "TimeoutSec",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "TimeoutSec (registry line)",
-   "why": "unit timeout directive"
-  },
-  {
-   "name": "TimeoutStartFailureMode",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "TimeoutStartFailureMode (registry line)",
-   "why": "unit timeout directive"
-  },
-  {
-   "name": "TimeoutStartSec",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "TimeoutStartSec (registry line)",
-   "why": "unit timeout directive"
-  },
-  {
-   "name": "TimeoutStopFailureMode",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "TimeoutStopFailureMode (registry line)",
-   "why": "unit timeout directive"
-  },
-  {
-   "name": "TimeoutStopSec",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "TimeoutStopSec (registry line)",
-   "why": "unit timeout directive"
-  },
-  {
-   "name": "Timestamping",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Timestamping (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "Transparent",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Transparent (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "TriggerLimitBurst",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "TriggerLimitBurst (registry line)",
-   "why": "path directive"
-  },
-  {
-   "name": "TriggerLimitIntervalSec",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "TriggerLimitIntervalSec (registry line)",
-   "why": "path directive"
-  },
-  {
-   "name": "Type",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "Type (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "USBFunctionDescriptors",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "USBFunctionDescriptors (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "USBFunctionStrings",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "USBFunctionStrings (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "Unit",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "Unit (registry line)",
-   "why": "timer/path directive"
-  },
-  {
-   "name": "UpheldBy",
+   "name": "LimitNPROC",
    "aliases": [],
    "judge": "race",
-   "evidence": "UpheldBy (registry line)",
-   "why": "unit dependency directive"
+   "evidence": "systemd.exec.xml registry: LimitNPROC",
+   "why": "process count rlimit key"
   },
   {
-   "name": "Upholds",
+   "name": "LimitSTACK",
    "aliases": [],
    "judge": "race",
-   "evidence": "Upholds (registry line)",
-   "why": "unit dependency directive"
+   "evidence": "systemd.exec.xml registry: LimitSTACK",
+   "why": "stack size rlimit key"
   },
   {
-   "name": "WakeSystem",
+   "name": "LimitMEMLOCK",
    "aliases": [],
-   "judge": "leak",
-   "evidence": "WakeSystem (registry line)",
-   "why": "timer directive"
-  },
-  {
-   "name": "WantedBy",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "WantedBy (registry line)",
-   "why": "install section directive"
-  },
-  {
-   "name": "Wants",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "Wants (registry line)",
-   "why": "unit dependency directive"
-  },
-  {
-   "name": "WantsMountsFor",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "WantsMountsFor (registry line)",
-   "why": "unit dependency directive"
-  },
-  {
-   "name": "WatchdogSec",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "WatchdogSec (registry line)",
-   "why": "service directive"
-  },
-  {
-   "name": "What",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "What (registry line)",
-   "why": "mount directive"
-  },
-  {
-   "name": "Where",
-   "aliases": [],
-   "judge": "npe",
-   "evidence": "Where (registry line)",
-   "why": "mount directive"
-  },
-  {
-   "name": "Writable",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Writable (registry line)",
-   "why": "mount directive"
-  },
-  {
-   "name": "XAttrAccept",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "XAttrAccept (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "XAttrEntryPoint",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "XAttrEntryPoint (registry line)",
-   "why": "socket directive"
-  },
-  {
-   "name": "XAttrListen",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "XAttrListen (registry line)",
-   "why": "socket directive"
-  }
- ],
- "womm_candidates": [
-  {
-   "name": "PermissionsStartOnly",
    "judge": "race",
-   "why": "sounds obscure, everyone reaches for it"
+   "evidence": "systemd.exec.xml registry: LimitMEMLOCK",
+   "why": "locked memory rlimit key"
   },
   {
-   "name": "RootDirectoryStartOnly",
+   "name": "LimitRTTIME",
+   "aliases": [],
    "judge": "race",
-   "why": "sounds obscure, everyone reaches for it"
+   "evidence": "systemd.exec.xml registry: LimitRTTIME",
+   "why": "realtime CPU time rlimit key"
   },
   {
-   "name": "SuccessExitStatus",
-   "judge": "leak",
-   "why": "sounds clever, common in practice"
-  }
- ],
- "bitflip_candidates": [
-  {
-   "name": "SloppyOptions",
-   "judge": "heisenbug",
-   "why": "delightful obscure mount option"
-  },
-  {
-   "name": "FreeBind",
+   "name": "LimitSIGPENDING",
+   "aliases": [],
    "judge": "race",
-   "why": "delightfully odd socket option"
+   "evidence": "systemd.exec.xml registry: LimitSIGPENDING",
+   "why": "pending signal rlimit key"
   },
   {
-   "name": "SmackLabelIPOut",
+   "name": "LimitMSGQUEUE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: LimitMSGQUEUE",
+   "why": "POSIX message queue rlimit key"
+  },
+  {
+   "name": "LimitNICE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: LimitNICE",
+   "why": "nice priority rlimit key"
+  },
+  {
+   "name": "LimitRTPRIO",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: LimitRTPRIO",
+   "why": "realtime priority rlimit key"
+  },
+  {
+   "name": "LimitDATA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: LimitDATA",
+   "why": "data segment rlimit key"
+  },
+  {
+   "name": "LimitFSIZE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: LimitFSIZE",
+   "why": "file size rlimit key"
+  },
+  {
+   "name": "LimitLOCKS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: LimitLOCKS",
+   "why": "file lock rlimit key"
+  },
+  {
+   "name": "LimitRSS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: LimitRSS",
+   "why": "resident memory rlimit key"
+  },
+  {
+   "name": "IOSchedulingClass",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: IOSchedulingClass",
+   "why": "I/O scheduler class key"
+  },
+  {
+   "name": "IOSchedulingPriority",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: IOSchedulingPriority",
+   "why": "I/O scheduler priority key"
+  },
+  {
+   "name": "CPUSchedulingPolicy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: CPUSchedulingPolicy",
+   "why": "CPU scheduler policy key"
+  },
+  {
+   "name": "CPUSchedulingPriority",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: CPUSchedulingPriority",
+   "why": "CPU scheduler priority key"
+  },
+  {
+   "name": "CPUSchedulingResetOnFork",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: CPUSchedulingResetOnFork",
+   "why": "resets scheduler policy on fork"
+  },
+  {
+   "name": "SecureBits",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: SecureBits",
+   "why": "securebits capability flags key"
+  },
+  {
+   "name": "SystemCallErrorNumber",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: SystemCallErrorNumber",
+   "why": "errno returned by seccomp filter"
+  },
+  {
+   "name": "SystemCallArchitectures",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: SystemCallArchitectures",
+   "why": "allowed syscall architectures key"
+  },
+  {
+   "name": "SystemCallLog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: SystemCallLog",
+   "why": "logs seccomp-filtered syscalls"
+  },
+  {
+   "name": "RestrictRealtime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: RestrictRealtime",
+   "why": "blocks realtime scheduling key"
+  },
+  {
+   "name": "RestrictSUIDSGID",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: RestrictSUIDSGID",
+   "why": "blocks setuid/setgid bits key"
+  },
+  {
+   "name": "RestrictAddressFamilies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: RestrictAddressFamilies",
+   "why": "allowed socket address families key"
+  },
+  {
+   "name": "RestrictFileSystems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: RestrictFileSystems",
+   "why": "allowed filesystem types key"
+  },
+  {
+   "name": "ProtectClock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: ProtectClock",
+   "why": "denies clock adjustment key"
+  },
+  {
+   "name": "ProtectHostname",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: ProtectHostname",
+   "why": "denies hostname change key"
+  },
+  {
+   "name": "ProtectControlGroups",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: ProtectControlGroups",
+   "why": "makes cgroup filesystem read-only"
+  },
+  {
+   "name": "ProtectKernelLogs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: ProtectKernelLogs",
+   "why": "denies kernel log access key"
+  },
+  {
+   "name": "ProtectKernelModules",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: ProtectKernelModules",
+   "why": "denies module loading key"
+  },
+  {
+   "name": "ProcSubset",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: ProcSubset",
+   "why": "limits /proc visibility key"
+  },
+  {
+   "name": "PrivateUsers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: PrivateUsers",
+   "why": "user namespace isolation key"
+  },
+  {
+   "name": "PrivatePIDs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: PrivatePIDs",
+   "why": "PID namespace isolation key"
+  },
+  {
+   "name": "PrivateMounts",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: PrivateMounts",
+   "why": "private mount namespace key"
+  },
+  {
+   "name": "PrivateIPC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: PrivateIPC",
+   "why": "private IPC namespace key"
+  },
+  {
+   "name": "PrivateBPF",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: PrivateBPF",
+   "why": "private BPF namespace key"
+  },
+  {
+   "name": "NetworkNamespacePath",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: NetworkNamespacePath",
+   "why": "joins existing network namespace"
+  },
+  {
+   "name": "IPCNamespacePath",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: IPCNamespacePath",
+   "why": "joins existing IPC namespace"
+  },
+  {
+   "name": "UserNamespacePath",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: UserNamespacePath",
+   "why": "joins existing user namespace"
+  },
+  {
+   "name": "Personality",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: Personality",
+   "why": "sets execution domain key"
+  },
+  {
+   "name": "LockPersonality",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: LockPersonality",
+   "why": "locks personality flag"
+  },
+  {
+   "name": "MemoryTHP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: MemoryTHP",
+   "why": "transparent hugepage policy key"
+  },
+  {
+   "name": "MemoryKSM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: MemoryKSM",
+   "why": "kernel samepage merging key"
+  },
+  {
+   "name": "NUMAPolicy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: NUMAPolicy",
+   "why": "NUMA memory policy key"
+  },
+  {
+   "name": "NUMAMask",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: NUMAMask",
+   "why": "NUMA node mask key"
+  },
+  {
+   "name": "UMask",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: UMask",
+   "why": "file creation mask key"
+  },
+  {
+   "name": "SetLoginEnvironment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: SetLoginEnvironment",
+   "why": "login-style environment variables key"
+  },
+  {
+   "name": "PassEnvironment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: PassEnvironment",
+   "why": "imports manager environment variables"
+  },
+  {
+   "name": "UnsetEnvironment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: UnsetEnvironment",
+   "why": "unsets variables for service"
+  },
+  {
+   "name": "StandardInput",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: StandardInput",
+   "why": "stdin source key"
+  },
+  {
+   "name": "StandardError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: StandardError",
+   "why": "stderr destination key"
+  },
+  {
+   "name": "StandardInputText",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: StandardInputText",
+   "why": "inline stdin text key"
+  },
+  {
+   "name": "StandardInputData",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: StandardInputData",
+   "why": "base64 stdin data key"
+  },
+  {
+   "name": "SyslogFacility",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: SyslogFacility",
+   "why": "syslog facility key"
+  },
+  {
+   "name": "SyslogLevel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: SyslogLevel",
+   "why": "default syslog level key"
+  },
+  {
+   "name": "SyslogLevelPrefix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: SyslogLevelPrefix",
+   "why": "syslog priority prefix toggle"
+  },
+  {
+   "name": "LogNamespace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: LogNamespace",
+   "why": "journal namespace selection key"
+  },
+  {
+   "name": "LogExtraFields",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: LogExtraFields",
+   "why": "extra journal fields key"
+  },
+  {
+   "name": "LogFilterPatterns",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: LogFilterPatterns",
+   "why": "journal message filter key"
+  },
+  {
+   "name": "LogRateLimitBurst",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: LogRateLimitBurst",
+   "why": "journal rate limit burst key"
+  },
+  {
+   "name": "LogRateLimitIntervalSec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: LogRateLimitIntervalSec",
+   "why": "journal rate limit interval key"
+  },
+  {
+   "name": "RateLimitBurst",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: RateLimitBurst",
+   "why": "unit-level rate limit burst key"
+  },
+  {
+   "name": "RateLimitIntervalSec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: RateLimitIntervalSec",
+   "why": "unit-level rate limit interval key"
+  },
+  {
+   "name": "MaxLevelStore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: MaxLevelStore",
+   "why": "journal storage level cap key"
+  },
+  {
+   "name": "UtmpIdentifier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: UtmpIdentifier",
+   "why": "utmp/wtmp identifier key"
+  },
+  {
+   "name": "UtmpMode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: UtmpMode",
+   "why": "utmp record mode key"
+  },
+  {
+   "name": "TTYPath",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: TTYPath",
+   "why": "terminal device path key"
+  },
+  {
+   "name": "TTYReset",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: TTYReset",
+   "why": "resets terminal before start"
+  },
+  {
+   "name": "TTYVHangup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: TTYVHangup",
+   "why": "hangs up virtual terminal"
+  },
+  {
+   "name": "TTYVTDisallocate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: TTYVTDisallocate",
+   "why": "deallocates virtual terminal key"
+  },
+  {
+   "name": "TTYRows",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: TTYRows",
+   "why": "terminal row count key"
+  },
+  {
+   "name": "TTYColumns",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: TTYColumns",
+   "why": "terminal column count key"
+  },
+  {
+   "name": "IgnoreSIGPIPE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: IgnoreSIGPIPE",
+   "why": "ignores SIGPIPE key"
+  },
+  {
+   "name": "PAMName",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: PAMName",
+   "why": "PAM service name key"
+  },
+  {
+   "name": "ExecPaths",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: ExecPaths",
+   "why": "allowed executable paths key"
+  },
+  {
+   "name": "NoExecPaths",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: NoExecPaths",
+   "why": "forbidden executable paths key"
+  },
+  {
+   "name": "ExecSearchPath",
+   "aliases": [],
    "judge": "heisenbug",
-   "why": "deep LSM socket label"
+   "evidence": "systemd.exec.xml registry: ExecSearchPath",
+   "why": "executable search path key"
+  },
+  {
+   "name": "BindReadOnlyPaths",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: BindReadOnlyPaths",
+   "why": "read-only bind mount key"
+  },
+  {
+   "name": "BindLogSockets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: BindLogSockets",
+   "why": "binds journal sockets into sandbox"
+  },
+  {
+   "name": "MountFlags",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "systemd.exec.xml registry: MountFlags",
+   "why": "mount propagation flags key"
+  },
+  {
+   "name": "MountImage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: MountImage",
+   "why": "mounts disk image key"
+  },
+  {
+   "name": "MountImages",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: MountImages",
+   "why": "mounts multiple disk images"
+  },
+  {
+   "name": "MountImagePolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: MountImagePolicy",
+   "why": "disk image dissection policy key"
+  },
+  {
+   "name": "MountAPIVFS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: MountAPIVFS",
+   "why": "mounts API filesystems in sandbox"
+  },
+  {
+   "name": "RootImage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: RootImage",
+   "why": "root filesystem image key"
+  },
+  {
+   "name": "RootImageOptions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: RootImageOptions",
+   "why": "root image mount options key"
+  },
+  {
+   "name": "RootImagePolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: RootImagePolicy",
+   "why": "root image dissection policy key"
+  },
+  {
+   "name": "RootEphemeral",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: RootEphemeral",
+   "why": "ephemeral root snapshot key"
+  },
+  {
+   "name": "RootHash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: RootHash",
+   "why": "dm-verity root hash key"
+  },
+  {
+   "name": "RootHashSignature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: RootHashSignature",
+   "why": "dm-verity root hash signature key"
+  },
+  {
+   "name": "RootVerity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: RootVerity",
+   "why": "dm-verity image key"
+  },
+  {
+   "name": "RootMStack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: RootMStack",
+   "why": "mount stack for root key"
+  },
+  {
+   "name": "RootDirectoryFileDescriptor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: RootDirectoryFileDescriptor",
+   "why": "root directory via file descriptor"
+  },
+  {
+   "name": "ExtensionDirectories",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: ExtensionDirectories",
+   "why": "system extension directories key"
+  },
+  {
+   "name": "ExtensionImage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: ExtensionImage",
+   "why": "system extension image key"
+  },
+  {
+   "name": "ExtensionImages",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: ExtensionImages",
+   "why": "system extension images key"
+  },
+  {
+   "name": "ExtensionImagePolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: ExtensionImagePolicy",
+   "why": "extension image dissection policy"
+  },
+  {
+   "name": "BPFDelegateAttachments",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: BPFDelegateAttachments",
+   "why": "delegated BPF attach types key"
+  },
+  {
+   "name": "BPFDelegateCommands",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: BPFDelegateCommands",
+   "why": "delegated BPF commands key"
+  },
+  {
+   "name": "BPFDelegateMaps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: BPFDelegateMaps",
+   "why": "delegated BPF map types key"
+  },
+  {
+   "name": "BPFDelegatePrograms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: BPFDelegatePrograms",
+   "why": "delegated BPF program types key"
+  },
+  {
+   "name": "BPFProgram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: BPFProgram",
+   "why": "attaches BPF program to cgroup"
+  },
+  {
+   "name": "IOUringFilter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: IOUringFilter",
+   "why": "io_uring operation filter key"
+  },
+  {
+   "name": "DelegateNamespaces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: DelegateNamespaces",
+   "why": "delegated namespace types key"
+  },
+  {
+   "name": "DelegateSubgroup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: DelegateSubgroup",
+   "why": "cgroup subgroup for delegation"
+  },
+  {
+   "name": "DisableControllers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: DisableControllers",
+   "why": "disables cgroup controllers key"
+  },
+  {
+   "name": "CacheDirectory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: CacheDirectory",
+   "why": "creates /var/cache directory key"
+  },
+  {
+   "name": "CacheDirectoryAccounting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: CacheDirectoryAccounting",
+   "why": "cache directory quota accounting key"
+  },
+  {
+   "name": "CacheDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: CacheDirectoryMode",
+   "why": "cache directory permissions key"
+  },
+  {
+   "name": "CacheDirectoryQuota",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: CacheDirectoryQuota",
+   "why": "cache directory size quota key"
+  },
+  {
+   "name": "ConfigurationDirectory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: ConfigurationDirectory",
+   "why": "creates /etc directory key"
+  },
+  {
+   "name": "ConfigurationDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: ConfigurationDirectoryMode",
+   "why": "configuration directory mode key"
+  },
+  {
+   "name": "LogsDirectory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: LogsDirectory",
+   "why": "creates /var/log directory key"
+  },
+  {
+   "name": "LogsDirectoryAccounting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: LogsDirectoryAccounting",
+   "why": "logs directory quota accounting key"
+  },
+  {
+   "name": "LogsDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: LogsDirectoryMode",
+   "why": "logs directory permissions key"
+  },
+  {
+   "name": "LogsDirectoryQuota",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: LogsDirectoryQuota",
+   "why": "logs directory size quota key"
+  },
+  {
+   "name": "StateDirectory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: StateDirectory",
+   "why": "creates /var/lib directory key"
+  },
+  {
+   "name": "StateDirectoryAccounting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: StateDirectoryAccounting",
+   "why": "state directory quota accounting key"
+  },
+  {
+   "name": "StateDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: StateDirectoryMode",
+   "why": "state directory permissions key"
+  },
+  {
+   "name": "StateDirectoryQuota",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: StateDirectoryQuota",
+   "why": "state directory size quota key"
+  },
+  {
+   "name": "RuntimeDirectoryMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: RuntimeDirectoryMode",
+   "why": "runtime directory permissions key"
+  },
+  {
+   "name": "RuntimeDirectoryPreserve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: RuntimeDirectoryPreserve",
+   "why": "keeps runtime directory after stop"
+  },
+  {
+   "name": "LoadCredential",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.service.xml registry: LoadCredential",
+   "why": "loads credential from file key"
+  },
+  {
+   "name": "LoadCredentialEncrypted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: LoadCredentialEncrypted",
+   "why": "loads encrypted credential key"
+  },
+  {
+   "name": "SetCredential",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: SetCredential",
+   "why": "sets inline credential key"
+  },
+  {
+   "name": "SetCredentialEncrypted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: SetCredentialEncrypted",
+   "why": "sets encrypted inline credential key"
+  },
+  {
+   "name": "ImportCredential",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: ImportCredential",
+   "why": "imports credentials by glob key"
+  },
+  {
+   "name": "SmackProcessLabel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.exec.xml registry: SmackProcessLabel",
+   "why": "duplicate filter placeholder"
+  },
+  {
+   "name": "MemoryHigh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: MemoryHigh",
+   "why": "soft memory throttling threshold"
+  },
+  {
+   "name": "MemorySwapMax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: MemorySwapMax",
+   "why": "swap usage cap key"
+  },
+  {
+   "name": "MemoryZSwapMax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: MemoryZSwapMax",
+   "why": "zswap usage cap key"
+  },
+  {
+   "name": "MemoryZSwapWriteback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: MemoryZSwapWriteback",
+   "why": "zswap writeback toggle key"
+  },
+  {
+   "name": "MemoryAccounting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: MemoryAccounting",
+   "why": "memory accounting toggle key"
+  },
+  {
+   "name": "MemoryPressureThresholdSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: MemoryPressureThresholdSec",
+   "why": "memory pressure threshold key"
+  },
+  {
+   "name": "MemoryPressureWatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: MemoryPressureWatch",
+   "why": "memory pressure watch mode key"
+  },
+  {
+   "name": "ManagedOOMMemoryPressure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: ManagedOOMMemoryPressure",
+   "why": "systemd-oomd memory pressure key"
+  },
+  {
+   "name": "ManagedOOMMemoryPressureDurationSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: ManagedOOMMemoryPressureDurationSec",
+   "why": "systemd-oomd pressure duration key"
+  },
+  {
+   "name": "ManagedOOMMemoryPressureLimit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: ManagedOOMMemoryPressureLimit",
+   "why": "systemd-oomd pressure limit key"
+  },
+  {
+   "name": "OOMRules",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: OOMRules",
+   "why": "out-of-memory kill rules key"
+  },
+  {
+   "name": "AllowedCPUs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: AllowedCPUs",
+   "why": "cpuset CPU list key"
+  },
+  {
+   "name": "AllowedMemoryNodes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: AllowedMemoryNodes",
+   "why": "cpuset memory node list key"
+  },
+  {
+   "name": "CPUSetPartition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: CPUSetPartition",
+   "why": "cpuset partition type key"
+  },
+  {
+   "name": "CPUAccounting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: CPUAccounting",
+   "why": "duplicate placeholder, merged above"
+  },
+  {
+   "name": "CPUQuotaPeriodSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: CPUQuotaPeriodSec",
+   "why": "duplicate placeholder, merged above"
+  },
+  {
+   "name": "CPUPressureWatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: CPUPressureWatch",
+   "why": "CPU pressure watch mode key"
+  },
+  {
+   "name": "CPUPressureThresholdSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: CPUPressureThresholdSec",
+   "why": "CPU pressure threshold key"
+  },
+  {
+   "name": "IOAccounting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: IOAccounting",
+   "why": "duplicate placeholder, merged above"
+  },
+  {
+   "name": "IODeviceWeight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: IODeviceWeight",
+   "why": "per-device I/O weight key"
+  },
+  {
+   "name": "IOPressureThresholdSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: IOPressureThresholdSec",
+   "why": "I/O pressure threshold key"
+  },
+  {
+   "name": "IOPressureWatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: IOPressureWatch",
+   "why": "I/O pressure watch mode key"
+  },
+  {
+   "name": "IPAccounting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: IPAccounting",
+   "why": "per-cgroup IP accounting key"
+  },
+  {
+   "name": "IPEgressFilterPath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: IPEgressFilterPath",
+   "why": "BPF egress filter path key"
+  },
+  {
+   "name": "IPIngressFilterPath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: IPIngressFilterPath",
+   "why": "BPF ingress filter path key"
+  },
+  {
+   "name": "NFTSet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: NFTSet",
+   "why": "nftables set binding key"
+  },
+  {
+   "name": "RestrictNetworkInterfaces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: RestrictNetworkInterfaces",
+   "why": "allowed network interfaces key"
+  },
+  {
+   "name": "BindNetworkInterface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: BindNetworkInterface",
+   "why": "binds socket-level network interface"
+  },
+  {
+   "name": "SocketBindAllow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: SocketBindAllow",
+   "why": "allowed socket bind rules key"
+  },
+  {
+   "name": "SocketBindDeny",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: SocketBindDeny",
+   "why": "denied socket bind rules key"
+  },
+  {
+   "name": "CoredumpReceive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: CoredumpReceive",
+   "why": "allows coredump receiving key"
+  },
+  {
+   "name": "TasksAccounting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: TasksAccounting",
+   "why": "task count accounting toggle key"
+  },
+  {
+   "name": "StartupAllowedCPUs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: StartupAllowedCPUs",
+   "why": "startup-phase cpuset CPU key"
+  },
+  {
+   "name": "StartupAllowedMemoryNodes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: StartupAllowedMemoryNodes",
+   "why": "startup-phase cpuset memory key"
+  },
+  {
+   "name": "StartupCPUWeight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: StartupCPUWeight",
+   "why": "startup-phase CPU weight key"
+  },
+  {
+   "name": "StartupIOWeight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: StartupIOWeight",
+   "why": "startup-phase I/O weight key"
+  },
+  {
+   "name": "StartupMemoryHigh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: StartupMemoryHigh",
+   "why": "startup-phase memory high key"
+  },
+  {
+   "name": "StartupMemoryLow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: StartupMemoryLow",
+   "why": "startup-phase memory low key"
+  },
+  {
+   "name": "StartupMemoryMax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: StartupMemoryMax",
+   "why": "startup-phase memory max key"
+  },
+  {
+   "name": "StartupMemorySwapMax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: StartupMemorySwapMax",
+   "why": "startup-phase swap max key"
+  },
+  {
+   "name": "StartupMemoryZSwapMax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.resource-control.xml registry: StartupMemoryZSwapMax",
+   "why": "startup-phase zswap max key"
+  },
+  {
+   "name": "TimerSlackNSec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "systemd.timer.xml registry: TimerSlackNSec",
+   "why": "timer slack nanoseconds key"
   }
  ]
 }

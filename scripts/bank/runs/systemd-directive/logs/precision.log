@@ -25,3 +25,12 @@ stderr: usage: 5160 in, 3315 out
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py systemd-directive score  [0s, exit 0]
 systemd-directive: precision 100% (20/20), tier ok 20/20
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py systemd-directive sample  [0s, exit 0]
+systemd-directive: sampled 20 of 311 unconfirmed answers -> scripts/bank/mined/systemd-directive/sample.json
+
+--- haiku call, 15s, exit 0, prompt 11533 chars, stdout 3529 chars
+Heisenbug fits."}, "WorkingDirectory": {"member": true, "tier_ok": true, "why": "Named explicitly in the scope's service-execution sub-kinds (systemd.exec.xml evidence); Null pointer exception fits."}, "IPAddressDeny": {"member": true, "tier_ok": true, "why": "Real resource-control key in systemd.resource-control.xml and listed in the scope's heisenbug examples; tier matches."}, "OnSuccess": {"member": true, "tier_ok": false, "why": "Real unit directive (OnSuccess=, OnSuccessJobMode=) per the gperf registry. It is much less widely known than OnFailure, so Null pointer exception overstates it; Heisenbug fits better."}, "RemainAfterElapse": {"member": true, "tier_ok": true, "why": "Real timer directive in systemd.timer.xml and the gperf registry; Heisenbug fits."}, "StopWhenUnneeded": {"member": true, "tier_ok": true, "why": "Real unit directive in systemd.unit.xml and the gperf registry; Heisenbug fits."}, "SocketUser": {"member": true, "tier_ok": true, "why": "Real socket directive in systemd.socket.xml and the gperf registry; Heisenbug fits."}, "Unit": {"member": true, "tier_ok": true, "why": "Unit= is a real key in systemd.timer, socket and path sections (memory, no source). The batch evidence cites only OnUnitActiveSec and OnUnitInactiveSec, which do not name Unit=. Null pointer exception fits since many systemd users know it."}, "RequiresMountsFor": {"member": true, "tier_ok": true, "why": "Real unit directive in systemd.unit.xml and the gperf registry; Heisenbug fits."}}
+stderr: usage: 5881 in, 3511 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py systemd-directive score  [0s, exit 0]
+systemd-directive: precision 100% (20/20), tier ok 18/20
+
