@@ -37,6 +37,8 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - OProfile (auto)
 - javathreads (auto)
 - wakeup (auto)
+- function
+- function_graph
 
 ## Race condition
 - javaflow (auto)
@@ -47,6 +49,11 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - blktrace (auto)
 - uftrace (auto)
 - LTTng-UST (auto)
+- mmiotrace
+- osnoise | osnoise-tracer
+- timerlat | timerlat-tracer
+- hwlat | hwlat_detector
+- irqsoff
 
 ## Heisenbug
 - biolatpcts (auto)
@@ -196,30 +203,23 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - boot-time tracing | boottime-trace (auto)
 - fprobe | fprobetrace (auto)
 - user_events (auto)
-- hwlat | hwlat_detector (auto)
-- osnoise | osnoise-tracer (auto)
-- irqsoff (auto)
 - preemptoff (auto)
-- preemptirqsoff (auto)
-- wakeup_dl (auto)
 - wakeup_rt (auto)
-- branch | branch tracer (auto)
 - reset-trace (auto)
 - reset-ftrace (auto)
 - loads (auto)
 - profile (auto)
 - deadlock (auto)
-- function (auto)
-- function_graph (auto)
 - Intel Trace Hub | intel_th (auto)
-- mmiotrace (auto)
-- timerlat | timerlat-tracer (auto)
 - blk (auto)
 - Trace Compass (auto)
 - Intel PT (auto)
 - CoreSight (auto)
 - rtla (auto)
 - kretprobes (auto)
+- wakeup_dl
+- preemptirqsoff
+- branch | branch tracer
 
 ## Bit Flip
 - criticalstat
