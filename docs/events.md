@@ -1,7 +1,20 @@
-# Event days: entities and screen effects (draft spec, 2026-11-29; not built)
+# Event days: entities and screen effects (pilot built 2026-11-29: Cyber Monday)
 
 The owner's idea: on an event day or month the world itself marks it. Application is a blue sky so planes can fly
 banners there; deeper layers get the event's own entities; a few screen effects sell it. Cyber Monday is the pilot.
+
+## Built (pilot)
+
+- `src/render/v4/events.ts`: `setActiveEvents` (main.ts sets today's day events, or `?event=<key>` previews one in
+  any build), `BANNERS`, `EVENT_PROPS` by layer, and `withEvents`, which composes with the Field Manual rarity gate:
+  an event prop is absent unless its event is on, then required. Event props join their layer's library after
+  borrowing (`LayerSpec.events`), so no layer copies them and an ordinary day's world is byte-identical (checked by
+  fingerprinting 90 worlds before and after). `events.test.ts` checks absent/required at three widths.
+- Application: `skyBanner` tows the event's banner across the sky, over the props.
+- Cyber Monday props: Application gets an error-badge cart, a `503` window and a spinning wait cursor; OS userspace
+  gets a server rack on fire (animated flames, a glow, smoke; frozen under reduced motion) and a dead rack with one
+  red LED blinking.
+- Not yet: screen effects (title glitch, fake toast, background hitch) and props for other events.
 
 ## Where the data comes from
 

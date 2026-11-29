@@ -2,6 +2,7 @@ import { ALL_LAYER_IDS, type LayerId } from '../../core/layers';
 import { LAYER_ART } from '../../layers';
 import { buildLibraries, type LayerSpec } from './library';
 import type { Library } from './place';
+import { eventDefs } from './events';
 import type { TopicTag } from './topics';
 
 /**
@@ -12,7 +13,7 @@ import type { TopicTag } from './topics';
 const specs = {} as Record<LayerId, LayerSpec>;
 export const LAYER_TOPIC_TAGS = {} as Record<LayerId, readonly TopicTag[]>;
 for (const id of ALL_LAYER_IDS) {
-  specs[id] = LAYER_ART[id].library;
+  specs[id] = { ...LAYER_ART[id].library, events: eventDefs(id) };
   LAYER_TOPIC_TAGS[id] = LAYER_ART[id].topicTags;
 }
 

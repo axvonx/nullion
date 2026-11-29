@@ -24,6 +24,21 @@ import { startFavicon } from './ui/favicon';
 import { rowsOf } from './ui/end-card';
 import { Hud } from './ui/hud';
 import { READ_MS } from './game/game';
+import themesText from '../bank/themes.md?raw';
+import { eventsOn, parseThemes } from './data/schedule';
+import { setActiveEvents } from './render/v4/events';
+
+// Event days (docs/events.md): today's day observances from bank/themes.md put their props and banner in the world.
+// `?event=cyber-monday` previews one (comma-separated for several; `?event=` for none) in every build: it changes no
+// saved state, only what the world looks like.
+{
+  const param = new URLSearchParams(location.search).get('event');
+  setActiveEvents(
+    param !== null
+      ? param.split(',').filter(Boolean)
+      : eventsOn(parseThemes(themesText), new Date()).filter((e) => e.kind === 'day').map((e) => e.event),
+  );
+}
 
 /**
  * Dev server and `npm run build:debug` include the 🐞 menu; `npm run build` strips it. Kept as a local constant

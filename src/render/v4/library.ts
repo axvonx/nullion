@@ -34,6 +34,9 @@ export interface LayerSpec {
   borrow?: Borrow;
   /** How far above the band bottom the floor line is. Required exactly when an own entity has `floor: true`. */
   floorOffset?: number;
+  /** Event-day props (v4/events.ts), appended after borrowing so no other layer copies them; gated off unless their
+   * event is active. */
+  events?: readonly EntityDef[];
 }
 
 /**
@@ -61,6 +64,10 @@ export function buildLibraries(specs: Record<LayerId, LayerSpec>, layerTags: Rec
         const { floor: _floor, ...rest } = d;
         near.push(tagged({ ...rest, id: `${prefix}-${d.id}` }));
       }
+    }
+    for (const d of spec.events ?? []) {
+      enforce(!d.floor, `v4: event prop ${d.id} in ${id} cannot stand on a floor`);
+      near.push(tagged(d));
     }
     checkLibrary(`v4 ${id}`, near, MIN_NEAR_TYPES);
     const anchors = spec.anchors.map(tagged);

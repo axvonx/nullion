@@ -1,5 +1,6 @@
 /** Layer `application`: The apps you click, tap and type into. */
-import { SEAM_H, glow, hash, prows, vgrad } from '../render/art-common';
+import { FONT, SEAM_H, glow, hash, prows, vgrad } from '../render/art-common';
+import { BANNERS, activeEvents } from '../render/v4/events';
 import { MotionType } from '../render/motion';
 import { ent, type EntityDef, type Pen } from '../render/v4/kit';
 import { R, TAU, disc, fill, frame, line, mod, rect } from './shared/draw-kit';
@@ -387,6 +388,31 @@ const ANCHORS: EntityDef[] = [
   }),
 ];
 
+/** A small plane towing a cloth banner left to right; loops off-screen. */
+function skyBanner(ctx: CanvasRenderingContext2D, W: number, y: number, T: number, msg: string): void {
+  ctx.font = FONT;
+  const tw = Math.ceil(ctx.measureText(msg).width);
+  const bw = tw + 8;
+  const span = W + bw + 60;
+  const px = R(mod(T * 9, span) - bw - 30); // the plane's nose
+  y = R(y);
+  // Banner: cloth with a light ripple, a tow line to the tail.
+  const bx = px - 22 - bw;
+  const wave = (i: number) => R(Math.sin(T * 3 + i * 0.6) * 1);
+  for (let i = 0; i < bw; i += 4) fill(ctx, bx + i, y - 4 + wave(i), Math.min(4, bw - i), 9, i % 8 ? '#fff6e8' : '#ffeedd');
+  fill(ctx, bx, y - 4 + wave(0), 1, 9, '#c27c1c');
+  ctx.fillStyle = '#d0605e';
+  ctx.fillText(msg, bx + 4, y + 3);
+  line(ctx, bx + bw, y, px - 14, y - 1, '#55607a');
+  // Plane: fuselage, wing, tail, a spinning prop.
+  fill(ctx, px - 14, y - 3, 13, 4, '#e8eef8');
+  fill(ctx, px - 14, y - 1, 13, 1, '#b8c4dc');
+  fill(ctx, px - 9, y - 1, 6, 2, '#5b8ee6');
+  fill(ctx, px - 15, y - 6, 3, 4, '#5b8ee6');
+  fill(ctx, px - 1, y - 2, 1, 2, '#55607a');
+  fill(ctx, px, y - 3 + (Math.floor(T * 20) % 2) * 3, 1, 2, '#9aa3b8');
+}
+
 export const application: LayerArt = {
   family: 'application',
   wiki: 'https://en.wikipedia.org/wiki/Application_software',
@@ -441,6 +467,11 @@ export const application: LayerArt = {
       fill(ctx, x + 1, y + 3, w - 2, 1, '#c8d6f0');
     });
     entities();
+    // Event days (docs/events.md): a plane tows the event's banner across the sky, in front of the props so it reads.
+    for (const [k, ev] of activeEvents().entries()) {
+      const msg = BANNERS[ev];
+      if (msg) skyBanner(ctx, b.w, sy + 34 + k * 22, T + k * 37, msg);
+    }
     // The dock: the floor of the layer.
     const dy = R(b.bottom - 14);
     const dw = Math.min(b.w - 24, 110);

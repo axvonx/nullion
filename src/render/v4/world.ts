@@ -2,6 +2,7 @@ import { enforce } from '../../core/enforce';
 import { type StackMode } from '../../core/layers';
 import { layersFor } from '../../core/modes';
 import { gateFor } from '../../game/rarity';
+import { withEvents } from './events';
 import { LAYER_ART } from '../../layers';
 import { V4_LIBRARIES } from './libraries';
 import { placeBand, type LayerPlacement, type PlaceGeom, type Rect } from './place';
@@ -27,6 +28,8 @@ export interface WorldSpecV4 {
   panelLanes: readonly (readonly [number, number])[];
   /** A debug-only x-lane (the demo rail): entities there are dropped after placement, so the rest stays identical. */
   hideLane?: readonly [number, number];
+  /** Active event keys (bank/themes.md, v4/events.ts): their props are placed, other events' props never are. */
+  events?: readonly string[];
 }
 
 /**
@@ -48,6 +51,7 @@ export function specKey(spec: WorldSpecV4): string {
     spec.cursorLane.join(','),
     spec.panelLanes.map((l) => l.join(',')).join(';'),
     spec.hideLane?.join(',') ?? '',
+    (spec.events ?? []).join(','),
     spec.bands.map((b) => `${b.top},${b.bottom},${b.keepOut.map((k) => `${k.x}.${k.y}.${k.w}.${k.h}`).join('/')}`).join(';'),
   ].join('|');
 }
@@ -59,7 +63,7 @@ function buildGeom(spec: WorldSpecV4): PlaceGeom {
     W: spec.W,
     densityScale: densityForWidth(spec.W),
     // Field Manual rarity: which gated props are in the world for this seed (the puzzle in Daily, the run in Endless).
-    gate: gateFor(spec.seed),
+    gate: withEvents(gateFor(spec.seed), spec.events ?? []),
     cursorLane: spec.cursorLane,
     panelLanes: spec.panelLanes,
     bands: spec.bands.map((b, i) => {

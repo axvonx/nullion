@@ -24,6 +24,7 @@ import type { TitleGlitchEvent } from '../ui/title-logo';
 import { sound } from '../audio/sound';
 import { toCss, uiZoom } from '../ui/ui-scale';
 import { text } from '../text';
+import { activeEvents } from './v4/events';
 
 export { pixelScale } from './cursor-geom';
 
@@ -570,7 +571,7 @@ export class Scene {
     const W = this.W;
     const vw = window.innerWidth;
     const vh = window.innerHeight;
-    const key = `${this.stackMode}|${this.worldSeed}|${this.scatterSeed}|${W}|${vw}|${vh}|${this.uiReserveRightCss}`;
+    const key = `${this.stackMode}|${this.worldSeed}|${this.scatterSeed}|${W}|${vw}|${vh}|${this.uiReserveRightCss}|${activeEvents().join(',')}`;
     if (this.cachedWorldSpec && key === this.cachedWorldSpecKey) return this.cachedWorldSpec;
     const scale = pixelScale(vw, vh);
     const cx = Math.round(W / 2);
@@ -582,6 +583,7 @@ export class Scene {
       mode: this.stackMode,
       seed: this.worldSeed,
       scatterSeed: this.scatterSeed,
+      events: activeEvents(),
       W,
       bands: stack.map((_, i) => ({
         // The first band reaches far above anything the camera shows, and the last far below: clamp both to view.
