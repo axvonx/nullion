@@ -1,0 +1,102 @@
+{
+ "facebookgo/inject": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Go DI library (github.com/facebookgo/inject) that I'm confident exists; memory (no source). Obscure, so heisenbug is plausible."
+ },
+ "di-wise": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'di-wise - Lightweight and flexible dependency injection library for JavaScript and TypeScript'. Niche, so heisenbug is plausible."
+ },
+ "Reflex": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'Reflex - Minimal dependency injection framework for Unity'. A named project, not a generic word; niche tier plausible."
+ },
+ "autumn": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'autumn - Dependency Injection framework for OneScript'. Named DI framework in scope for any language; niche tier plausible."
+ },
+ "Scaldi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'scaldi - Lightweight Scala Dependency Injection Library'. Named Scala DI library; niche tier plausible."
+ },
+ "redi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'redi - A dependency injection library for TypeScript & JavaScript'. Named project; niche tier plausible."
+ },
+ "lightsaber": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'lightsaber - Compile time dependency injection framework for JVM languages'. Named Kotlin-focused DI framework; niche tier plausible."
+ },
+ "AppleGuice": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'AppleGuice - Effortless dependency injection framework for Objective-C'. Named, Guice-style DI framework; niche tier plausible."
+ },
+ "grafter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'grafter - Grafter is a library to configure and wire Scala applications'. Named DI/wiring library; niche tier plausible."
+ },
+ "kink": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'kink - Dependency injection container made for Python'. Named project; the name is not a banned short alias."
+ },
+ "godi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in awesome-dependency-injection: 'godi'. Named Go DI library; niche tier plausible."
+ },
+ "componego": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in awesome-dependency-injection: 'componego'. Named Go DI/component library; niche tier plausible."
+ },
+ "GoLobby Container": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'GoLobby/Container' (Go DI container). The 'golobby/container' alias differs only by case and punctuation, so it is not a separate entry."
+ },
+ "injection-js": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'injection-js - Dependency injection library for JavaScript and TypeScript... extraction of Angular's ReflectiveInjector'. Named library; race tier fits a specialist audience."
+ },
+ "typescript-ioc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'typescript-ioc - A Lightweight annotation-based dependency injection container for typescript'. Named project; niche tier plausible."
+ },
+ "Typhoon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'typhoon - Powerful dependency injection for Objective-C'. Named DI framework; niche tier plausible."
+ },
+ "laminas-servicemanager": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line: 'laminas-servicemanager - Factory-Driven Dependency Injection Container'. Named PHP container package; niche tier plausible."
+ },
+ "Ichor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source lines in both DI lists: 'Ichor - C++20 Microservice Bootstrapping Framework'. It is a named, DI-centred framework, not an unnamed web-framework feature; niche tier plausible."
+ },
+ "laminas-di": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Memory (no source): the Laminas DI container/autowiring package, which I'm fairly confident exists. Distinct from laminas-servicemanager. Niche tier plausible."
+ },
+ "HiveMind": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Memory (no source): Apache HiveMind, a historical Java IoC/service container from the Tapestry ecosystem, which I'm fairly confident existed. Deep historical niche, so heisenbug is plausible."
+ }
+}

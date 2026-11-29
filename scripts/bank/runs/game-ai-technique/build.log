@@ -81,3 +81,41 @@ PIPELINE FAILED: game-ai-technique: only 6 candidates survived the filter and es
 [game-ai-technique] merge: running...
 
 PIPELINE FAILED: game-ai-technique: only 7 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+
+== pipeline game-ai-technique: scripts/bank/pipeline.py game-ai-technique
+[game-ai-technique] plan: done (skipped)
+[game-ai-technique] harvest: done (skipped)
+[game-ai-technique] filter: done (skipped)
+[game-ai-technique] compare: done (skipped)
+[game-ai-technique] escalate: done (skipped)
+[game-ai-technique] merge: done (skipped)
+[game-ai-technique] obvious: done (skipped)
+[game-ai-technique] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 17/60 real probe answers playable (28%); 43 Inbox-only, 0 added to the Inbox; misses: decision trees, steering behaviours, hierarchical task network, hierarchical state machine, Rete, potential fields, flow fields, influence maps, blackboard architecture, sense-think-act loop, AI Director, dynamic difficulty adjustment ... (design/recall/game-ai-technique-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! game-ai-technique: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox game-ai-technique: scripts/bank/promote-inbox.py game-ai-technique
+game-ai-technique: 48 promoted
+48 Inbox lines promoted
+
+== pipeline game-ai-technique (from recall): scripts/bank/pipeline.py game-ai-technique --from recall
+[game-ai-technique] plan: done (skipped)
+[game-ai-technique] harvest: done (skipped)
+[game-ai-technique] filter: done (skipped)
+[game-ai-technique] compare: done (skipped)
+[game-ai-technique] escalate: done (skipped)
+[game-ai-technique] merge: done (skipped)
+[game-ai-technique] obvious: done (skipped)
+[game-ai-technique] recall: running...
+[game-ai-technique] recall: done in 0s
+[game-ai-technique] dupes: running...
+[game-ai-technique] dupes: done in 0s
+[game-ai-technique] links: running...
+[game-ai-technique] links: done in 24s
+[game-ai-technique] precision: running...
+[game-ai-technique] precision: done in 30s
+[game-ai-technique] report: running...
+[game-ai-technique] report: done in 0s
+[game-ai-technique] COMPLETE (still status: draft). Report: bank/reports/game-ai-technique.md
+[game-ai-technique] NEEDS A LOOK: scripts/bank/plans/game-ai-technique.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)

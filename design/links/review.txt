@@ -265,6 +265,20 @@ debugger · gdbserver · https://sourceware.org/gdb/current/onlinedocs/gdb.html/
 debugger · mdb · https://illumos.org/man/1/mdb
 debugger · rr · https://rr-project.org/
 debugger · x64dbg · https://x64dbg.com/
+dependency-injection-framework · Angular injector · https://angular.dev/guide/di
+dependency-injection-framework · Apache Avalon · https://avalon.apache.org/
+dependency-injection-framework · Apache OpenWebBeans · https://openwebbeans.apache.org/
+dependency-injection-framework · Aurelia DI · https://aurelia.io/
+dependency-injection-framework · Avaje Inject · https://avaje.io/inject/
+dependency-injection-framework · Jodd Petite · https://jodd.org/
+dependency-injection-framework · Koin · https://insert-koin.io/
+dependency-injection-framework · Micronaut · https://micronaut.io/
+dependency-injection-framework · NestJS injector · https://docs.nestjs.com/providers
+dependency-injection-framework · PHP-DI · https://php-di.org/
+dependency-injection-framework · Pico Container · https://picocontainer.com/
+dependency-injection-framework · Quarkus ArC · https://quarkus.io/guides/cdi-reference
+dependency-injection-framework · Simple Injector · https://simpleinjector.org/
+dependency-injection-framework · Symfony DI · https://symfony.com/doc/current/components/dependency_injection.html
 design-pattern · API Gateway · https://microservices.io/patterns/apigateway.html
 design-pattern · Collection Pipeline · https://martinfowler.com/articles/collection-pipeline/
 design-pattern · Command Query Responsibility Segregation · https://martinfowler.com/bliki/CQRS.html
@@ -480,6 +494,7 @@ frontend-ui-library · shadcn/ui · https://ui.shadcn.com/
 frontend-ui-library · styled-components · https://styled-components.com/
 fuzzer · Radamsa · https://gitlab.com/akihe/radamsa
 fuzzer · libFuzzer · https://llvm.org/docs/LibFuzzer.html
+game-ai-technique · 0x88 board representation · https://www.chessprogramming.org/0x88
 game-engine · Bevy · https://bevyengine.org/
 game-engine · LÖVE · https://love2d.org/
 garbage-collection-algorithm · Epsilon GC · https://openjdk.org/jeps/318
@@ -805,6 +820,10 @@ physics-engine · Simulation Open Framework Architecture · https://www.sofa-fra
 physics-engine · Unity Physics · https://docs.unity3d.com/Packages/com.unity.physics@latest
 physics-engine · dyn4j · https://dyn4j.org/
 post-quantum-signature-scheme · Falcon · https://falcon-sign.info/
+procedural-noise-function · Inigo Quilez derivative noise · https://iquilezles.org/articles/morenoise/
+procedural-noise-function · Inigo Quilez gradient noise · https://iquilezles.org/articles/gradientnoise/
+procedural-noise-function · Iterated domain warping · https://iquilezles.org/articles/warp/
+procedural-noise-function · domain warping · https://iquilezles.org/articles/warp/
 profiler · AMD uProf · https://www.amd.com/en/developer/uprof.html
 profiler · AQtime · https://www.smartbear.com/aqtime/
 profiler · Arm MAP · https://www.arm.com/products/development-tools/server-and-hpc/forge/map
@@ -845,6 +864,73 @@ pseudorandom-number-generator · xoshiro256** · https://prng.di.unimi.it/
 pseudorandom-number-generator · xoshiro256+ · https://prng.di.unimi.it/
 pseudorandom-number-generator · xoshiro256++ · https://prng.di.unimi.it/
 pseudorandom-number-generator · xoshiro512** · https://prng.di.unimi.it/
+refactoring · Branch by Abstraction · https://martinfowler.com/bliki/BranchByAbstraction.html
+refactoring · Change Reference to Value · https://refactoring.com/catalog/changeReferenceToValue.html
+refactoring · Change Value to Reference · https://refactoring.com/catalog/changeValueToReference.html
+refactoring · Collapse Hierarchy · https://refactoring.com/catalog/collapseHierarchy.html
+refactoring · Combine Functions into Class · https://refactoring.com/catalog/combineFunctionsIntoClass.html
+refactoring · Combine Functions into Transform · https://refactoring.com/catalog/combineFunctionsIntoTransform.html
+refactoring · Consolidate Conditional Expression · https://refactoring.com/catalog/consolidateConditionalExpression.html
+refactoring · Decompose Conditional · https://refactoring.com/catalog/decomposeConditional.html
+refactoring · Encapsulate Collection · https://refactoring.com/catalog/encapsulateCollection.html
+refactoring · Encapsulate Field · https://refactoring.com/catalog/encapsulateVariable.html
+refactoring · Encapsulate Record · https://refactoring.com/catalog/encapsulateRecord.html
+refactoring · Extract Class · https://refactoring.com/catalog/extractClass.html
+refactoring · Extract Interface · https://refactoring.com/catalog/extractInterface.html
+refactoring · Extract Method · https://refactoring.com/catalog/extractFunction.html
+refactoring · Extract Superclass · https://refactoring.com/catalog/extractSuperclass.html
+refactoring · Extract Variable · https://refactoring.com/catalog/extractVariable.html
+refactoring · Hide Delegate · https://refactoring.com/catalog/hideDelegate.html
+refactoring · Inline Class · https://refactoring.com/catalog/inlineClass.html
+refactoring · Inline Method · https://refactoring.com/catalog/inlineFunction.html
+refactoring · Inline Variable · https://refactoring.com/catalog/inlineVariable.html
+refactoring · Introduce Assertion · https://refactoring.com/catalog/introduceAssertion.html
+refactoring · Introduce Parameter Object · https://refactoring.com/catalog/introduceParameterObject.html
+refactoring · Move Field · https://refactoring.com/catalog/moveField.html
+refactoring · Move Method · https://refactoring.com/catalog/moveFunction.html
+refactoring · Move Statements into Function · https://refactoring.com/catalog/moveStatementsIntoFunction.html
+refactoring · Move Statements to Callers · https://refactoring.com/catalog/moveStatementsToCallers.html
+refactoring · Parallel Change · https://martinfowler.com/bliki/ParallelChange.html
+refactoring · Parameterize Function · https://refactoring.com/catalog/parameterizeFunction.html
+refactoring · Preserve Whole Object · https://refactoring.com/catalog/preserveWholeObject.html
+refactoring · Pull Up Constructor Body · https://refactoring.com/catalog/pullUpConstructorBody.html
+refactoring · Pull Up Field · https://refactoring.com/catalog/pullUpField.html
+refactoring · Pull Up Method · https://refactoring.com/catalog/pullUpMethod.html
+refactoring · Push Down Field · https://refactoring.com/catalog/pushDownField.html
+refactoring · Push Down Method · https://refactoring.com/catalog/pushDownMethod.html
+refactoring · Remove Flag Argument · https://refactoring.com/catalog/removeFlagArgument.html
+refactoring · Remove Middle Man · https://refactoring.com/catalog/removeMiddleMan.html
+refactoring · Remove Setting Method · https://refactoring.com/catalog/removeSettingMethod.html
+refactoring · Remove Subclass · https://refactoring.com/catalog/removeSubclass.html
+refactoring · Rename Field · https://refactoring.com/catalog/renameField.html
+refactoring · Rename Method · https://refactoring.com/catalog/changeFunctionDeclaration.html
+refactoring · Rename Variable · https://refactoring.com/catalog/renameVariable.html
+refactoring · Replace Command with Function · https://refactoring.com/catalog/replaceCommandWithFunction.html
+refactoring · Replace Conditional with Polymorphism · https://refactoring.com/catalog/replaceConditionalWithPolymorphism.html
+refactoring · Replace Constructor with Factory Function · https://refactoring.com/catalog/replaceConstructorWithFactoryFunction.html
+refactoring · Replace Control Flag with Break · https://refactoring.com/catalog/replaceControlFlagWithBreak.html
+refactoring · Replace Derived Variable with Query · https://refactoring.com/catalog/replaceDerivedVariableWithQuery.html
+refactoring · Replace Error Code with Exception · https://refactoring.com/catalog/replaceErrorCodeWithException.html
+refactoring · Replace Exception with Precheck · https://refactoring.com/catalog/replaceExceptionWithPrecheck.html
+refactoring · Replace Function with Command · https://refactoring.com/catalog/replaceFunctionWithCommand.html
+refactoring · Replace Inheritance with Delegation · https://refactoring.com/catalog/replaceInheritanceWithDelegation.html
+refactoring · Replace Inline Code with Function Call · https://refactoring.com/catalog/replaceInlineCodeWithFunctionCall.html
+refactoring · Replace Loop with Pipeline · https://refactoring.com/catalog/replaceLoopWithPipeline.html
+refactoring · Replace Nested Conditional with Guard Clauses · https://refactoring.com/catalog/replaceNestedConditionalWithGuardClauses.html
+refactoring · Replace Parameter with Query · https://refactoring.com/catalog/replaceParameterWithQuery.html
+refactoring · Replace Primitive with Object · https://refactoring.com/catalog/replacePrimitiveWithObject.html
+refactoring · Replace Query with Parameter · https://refactoring.com/catalog/replaceQueryWithParameter.html
+refactoring · Replace Subclass with Delegate · https://refactoring.com/catalog/replaceSubclassWithDelegate.html
+refactoring · Replace Temp with Query · https://refactoring.com/catalog/replaceTempWithQuery.html
+refactoring · Replace Type Code with Subclasses · https://refactoring.com/catalog/replaceTypeCodeWithSubclasses.html
+refactoring · Return Modified Value · https://refactoring.com/catalog/returnModifiedValue.html
+refactoring · Separate Query from Modifier · https://refactoring.com/catalog/separateQueryFromModifier.html
+refactoring · Slide Statements · https://refactoring.com/catalog/slideStatements.html
+refactoring · Split Loop · https://refactoring.com/catalog/splitLoop.html
+refactoring · Split Phase · https://refactoring.com/catalog/splitPhase.html
+refactoring · Split Table · https://refactoring.com/catalog/splitTable.html
+refactoring · Split Variable · https://refactoring.com/catalog/splitVariable.html
+refactoring · Substitute Algorithm · https://refactoring.com/catalog/substituteAlgorithm.html
 rust-crate · Inflector · https://crates.io/crates/Inflector
 rust-crate · actix · https://crates.io/crates/actix
 rust-crate · actix-files · https://crates.io/crates/actix-files

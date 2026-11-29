@@ -1,27 +1,103 @@
 [
  {
-  "name": "Replace Nested Conditional with Guard Clauses",
-  "a": null,
+  "name": "Introduce Parameter Object",
+  "a": {
+   "name": "Introduce Parameter Object",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Introduce Parameter Object",
+   "why": "Known data-clump refactoring"
+  },
   "b": {
-   "name": "Replace Nested Conditional with Guard Clauses",
-   "aliases": [
-    "Convert to Guarded Return"
-   ],
-   "judge": "npe",
-   "evidence": "convert_to_guarded_return (rust-analyzer ide-assists handler)",
-   "why": "Fowler catalogue name; IDE variant alias"
+   "name": "Introduce Parameter Object",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Introduce Parameter Object; inbox",
+   "why": "catalogue name, deep internals"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Invert If",
+  "name": "Parameterize Method",
+  "a": {
+   "name": "Parameterize Method",
+   "aliases": [
+    "Parameterize Function"
+   ],
+   "judge": "leak",
+   "evidence": "Parameterize Function (also: Parameterize Method)",
+   "why": "Catalogue refactoring"
+  },
+  "b": {
+   "name": "Parameterize Function",
+   "aliases": [
+    "Parameterize Method"
+   ],
+   "judge": "heisenbug",
+   "evidence": "registry: Parameterize Function (also: Parameterize Method)",
+   "why": "catalogue name, deep internals"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Split Table",
   "a": null,
   "b": {
-   "name": "Invert If",
+   "name": "Split Table",
    "aliases": [],
-   "judge": "npe",
-   "evidence": "invert_if (rust-analyzer ide-assists handler)",
-   "why": "IDE menu refactoring name, established term"
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Ambler and Sadalage database refactoring"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Strangler Fig",
+  "a": null,
+  "b": {
+   "name": "Strangler Fig",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Fowler migration pattern, specialists know"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Branch by Abstraction",
+  "a": null,
+  "b": {
+   "name": "Branch by Abstraction",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Hammant migration pattern, specialists know"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Parallel Change",
+  "a": null,
+  "b": {
+   "name": "Parallel Change",
+   "aliases": [
+    "Expand and Contract"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "migration pattern, specialists know"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Extract Interface",
+  "a": null,
+  "b": {
+   "name": "Extract Interface",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "IDE menu refactoring name"
   },
   "batch": "batch-00.txt"
  }

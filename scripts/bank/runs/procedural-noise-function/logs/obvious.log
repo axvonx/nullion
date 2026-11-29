@@ -1,0 +1,16 @@
+--- haiku call, 6s, exit 0, prompt 4990 chars, stdout 628 chars
+[
+  {"name": "Perlin noise", "aliases": ["Perlin", "classic Perlin", "improved Perlin"], "tier": "off-by-one"},
+  {"name": "Simplex noise", "aliases": ["simplex", "simplex noise", "Ken Perlin simplex"], "tier": "off-by-one"},
+  {"name": "Worley noise", "aliases": ["Worley", "Worley noise", "Steven Worley noise"], "tier": "off-by-one"},
+  {"name": "value noise", "aliases": ["value", "lattice value noise"], "tier": "off-by-one"},
+  {"name": "fBm", "aliases": ["fractal Brownian motion", "fractal noise", "fBm noise"], "tier": "off-by-one"},
+  {"name": "Gabor noise", "aliases": ["Gabor", "Lagae Gabor noise"], "tier": "npe"}
+]
+stderr: usage: 3198 in, 993 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py procedural-noise-function  [0s, exit 0]
+procedural-noise-function: 7 aliases, 1 new answers, 1 promoted from the Inbox
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py procedural-noise-function  [0s, exit 0]
+procedural-noise-function: 0 aliases, 0 new answers, 0 promoted from the Inbox
+

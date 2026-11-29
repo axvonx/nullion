@@ -1,0 +1,586 @@
+{
+ "Autofac": {
+  "score": 2.27,
+  "confidence": 0.71
+ },
+ "Dagger": {
+  "score": 2.84,
+  "confidence": 0.64
+ },
+ "Guice": {
+  "score": 2.88,
+  "confidence": 0.64
+ },
+ "Spring Framework": {
+  "score": 4.85,
+  "confidence": 0.78
+ },
+ "InversifyJS": {
+  "score": 1.74,
+  "confidence": 0.72
+ },
+ "Microsoft.Extensions.DependencyInjection": {
+  "score": 2.91,
+  "confidence": 0.48
+ },
+ "Castle Windsor": {
+  "score": 2.12,
+  "confidence": 0.7
+ },
+ "Unity": {
+  "score": 2.45,
+  "confidence": 0.64
+ },
+ "Weld": {
+  "score": 1.84,
+  "confidence": 0.69
+ },
+ "Micronaut": {
+  "score": 1.52,
+  "confidence": 0.7
+ },
+ "tsyringe": {
+  "score": 1.23,
+  "confidence": 0.78
+ },
+ "Boost.DI": {
+  "score": 0.64,
+  "confidence": 0.76
+ },
+ "dry-auto_inject": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "TypeDI": {
+  "score": 1.23,
+  "confidence": 0.79
+ },
+ "Kangaru": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Lamar": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "Spring.Net": {
+  "score": 1.64,
+  "confidence": 0.65
+ },
+ "Angular injector": {
+  "score": 1.85,
+  "confidence": 0.54
+ },
+ "NestJS injector": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "HK2": {
+  "score": 1.17,
+  "confidence": 0.78
+ },
+ "DryIoc": {
+  "score": 1.65,
+  "confidence": 0.7
+ },
+ "LightInject": {
+  "score": 0.84,
+  "confidence": 0.8
+ },
+ "Uber fx": {
+  "score": 1.77,
+  "confidence": 0.68
+ },
+ "Governator": {
+  "score": 1.01,
+  "confidence": 0.52
+ },
+ "VS MEF": {
+  "score": 1.5,
+  "confidence": 0.72
+ },
+ "Quarkus ArC": {
+  "score": 1.25,
+  "confidence": 0.78
+ },
+ "dependency-injector": {
+  "score": 1.73,
+  "confidence": 0.54
+ },
+ "injector": {
+  "score": 1.24,
+  "confidence": 0.6
+ },
+ "lagom": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Google Fruit": {
+  "score": 2.64,
+  "confidence": 0.41
+ },
+ "StructureMap": {
+  "score": 1.56,
+  "confidence": 0.68
+ },
+ "injection-js": {
+  "score": 2.17,
+  "confidence": 0.55
+ },
+ "Swinject": {
+  "score": 1.02,
+  "confidence": 0.82
+ },
+ "VContainer": {
+  "score": 0.91,
+  "confidence": 0.8
+ },
+ "Uber dig": {
+  "score": 1.32,
+  "confidence": 0.35
+ },
+ "Symfony DI": {
+  "score": 2.23,
+  "confidence": 0.7
+ },
+ "PHP-DI": {
+  "score": 1.25,
+  "confidence": 0.8
+ },
+ "Simple Injector": {
+  "score": 1.6,
+  "confidence": 0.68
+ },
+ "Aura.Di": {
+  "score": 0.68,
+  "confidence": 0.77
+ },
+ "Avaje Inject": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Disco": {
+  "score": 1.1,
+  "confidence": 0.45
+ },
+ "Stashbox": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Dimension-DI": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Go-Spring": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "GoLobby Container": {
+  "score": 0.8,
+  "confidence": 0.76
+ },
+ "componego": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "dingo": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "go-beans": {
+  "score": 1.25,
+  "confidence": 0.36
+ },
+ "gocontainer": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "godi": {
+  "score": 1.22,
+  "confidence": 0.58
+ },
+ "gontainer": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "nject": {
+  "score": 2.4,
+  "confidence": 0.19
+ },
+ "Pico Container": {
+  "score": 0.79,
+  "confidence": 0.8
+ },
+ "Koin": {
+  "score": 1.75,
+  "confidence": 0.74
+ },
+ "Acclimate": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Ichor": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "punq": {
+  "score": 1.22,
+  "confidence": 0.68
+ },
+ "dry-container": {
+  "score": 1.26,
+  "confidence": 0.68
+ },
+ "Awilix": {
+  "score": 0.95,
+  "confidence": 0.8
+ },
+ "HiveMind": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Apache OpenWebBeans": {
+  "score": 0.8,
+  "confidence": 0.78
+ },
+ "Apache Avalon": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "JBoss Seam": {
+  "score": 1.07,
+  "confidence": 0.78
+ },
+ "Jodd Petite": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "MacWire": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "Scaldi": {
+  "score": 0.63,
+  "confidence": 0.75
+ },
+ "Pinject": {
+  "score": 1.41,
+  "confidence": 0.7
+ },
+ "Hypodermic": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Castle MicroKernel": {
+  "score": 1.48,
+  "confidence": 0.7
+ },
+ "Bottle.js": {
+  "score": 0.98,
+  "confidence": 0.7
+ },
+ "Aurelia DI": {
+  "score": 0.9,
+  "confidence": 0.81
+ },
+ "laminas-di": {
+  "score": 0.79,
+  "confidence": 0.79
+ },
+ "samber/do": {
+  "score": 1.11,
+  "confidence": 0.64
+ },
+ "facebookgo/inject": {
+  "score": 1.34,
+  "confidence": 0.72
+ },
+ "laminas-servicemanager": {
+  "score": 1.13,
+  "confidence": 0.8
+ },
+ "Typhoon": {
+  "score": 0.82,
+  "confidence": 0.61
+ },
+ "kotlin-inject": {
+  "score": 1.38,
+  "confidence": 0.74
+ },
+ "Ray.Di": {
+  "score": 1.6,
+  "confidence": 0.52
+ },
+ "FastDepends": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "Reflex": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "AutoDI": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "AutoInject": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "AppleGuice": {
+  "score": 1.39,
+  "confidence": 0.27
+ },
+ "CarbonGraph": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "Cleanse": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "DIKit": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "DITranquillity": {
+  "score": 0.48,
+  "confidence": 0.79
+ },
+ "FieryCrucible": {
+  "score": 0.16,
+  "confidence": 0.95
+ },
+ "SwiftDI": {
+  "score": 0.63,
+  "confidence": 0.76
+ },
+ "SafeDI": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "sword": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "Pure.DI": {
+  "score": 0.67,
+  "confidence": 0.76
+ },
+ "UniDi": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "syrinj": {
+  "score": 1.15,
+  "confidence": 0.43
+ },
+ "MicroResolver": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Deli": {
+  "score": 1.43,
+  "confidence": 0.26
+ },
+ "PopKorn": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Grace": {
+  "score": 1.74,
+  "confidence": 0.5
+ },
+ "IOC-golang": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "kod": {
+  "score": 1.31,
+  "confidence": 0.34
+ },
+ "go-argmapper": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "gone": {
+  "score": 2.52,
+  "confidence": 0.1
+ },
+ "kessoku": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "autumn": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "container-ioc": {
+  "score": 1.09,
+  "confidence": 0.46
+ },
+ "di-wise": {
+  "score": 1.26,
+  "confidence": 0.36
+ },
+ "diod": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "dioma": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "brandi": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "needle-di": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "obsidian": {
+  "score": 0.55,
+  "confidence": 0.76
+ },
+ "iti": {
+  "score": 1.5,
+  "confidence": 0.48
+ },
+ "redi": {
+  "score": 0.97,
+  "confidence": 0.5
+ },
+ "rodi": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "that-depends": {
+  "score": 1.45,
+  "confidence": 0.29
+ },
+ "typescript-ioc": {
+  "score": 0.87,
+  "confidence": 0.81
+ },
+ "ulfberht": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "whetstone": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "yatagan": {
+  "score": 0.22,
+  "confidence": 0.88
+ },
+ "jab": {
+  "score": 1.06,
+  "confidence": 0.5
+ },
+ "kink": {
+  "score": 1.84,
+  "confidence": 0.38
+ },
+ "kiwi": {
+  "score": 1.04,
+  "confidence": 0.64
+ },
+ "inject.dart": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "injectable": {
+  "score": 1.01,
+  "confidence": 0.49
+ },
+ "dishka": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "ditox": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "diwire": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "python-injection": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "node-dependency-injection": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "react-ioc": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "rewire": {
+  "score": 1.23,
+  "confidence": 0.76
+ },
+ "swift-dependencies": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "kapsule": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "katana": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "lightsaber": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "magnet": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "metro": {
+  "score": 1.17,
+  "confidence": 0.58
+ },
+ "injekt": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "didi": {
+  "score": 1.57,
+  "confidence": 0.54
+ },
+ "toothpick": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "Transfuse": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "wireup": {
+  "score": 1.1,
+  "confidence": 0.57
+ },
+ "react-magnetic-di": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "modulation": {
+  "score": 0.25,
+  "confidence": 0.87
+ },
+ "Factory": {
+  "score": 1.75,
+  "confidence": 0.53
+ },
+ "grafter": {
+  "score": 0.42,
+  "confidence": 0.81
+ }
+}

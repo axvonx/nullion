@@ -9,40 +9,95 @@
   },
   "harvest": {
    "status": "done",
-   "started": "2026-11-29T07:43:52+00:00",
-   "seconds": 17,
-   "finished": "2026-11-29T07:44:09+00:00"
+   "started": "2026-11-29T15:46:26+00:00",
+   "seconds": 1,
+   "finished": "2026-11-29T15:46:27+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-11-29T07:44:09+00:00",
-   "seconds": 17,
-   "finished": "2026-11-29T07:44:25+00:00"
+   "started": "2026-11-29T15:46:27+00:00",
+   "seconds": 26,
+   "finished": "2026-11-29T15:46:53+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-11-29T07:44:25+00:00",
+   "started": "2026-11-29T15:46:53+00:00",
    "seconds": 0,
-   "finished": "2026-11-29T07:44:25+00:00"
+   "finished": "2026-11-29T15:46:53+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-11-29T07:44:25+00:00",
-   "seconds": 0,
-   "finished": "2026-11-29T07:44:25+00:00"
+   "started": "2026-11-29T15:46:53+00:00",
+   "seconds": 9,
+   "finished": "2026-11-29T15:47:02+00:00"
   },
   "merge": {
-   "status": "failed",
-   "started": "2026-11-29T07:44:25+00:00",
+   "status": "done",
+   "started": "2026-11-29T15:47:02+00:00",
+   "seconds": 1,
+   "finished": "2026-11-29T15:47:03+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-29T15:47:03+00:00",
    "seconds": 0,
-   "error": "interconnect-topology: only 4 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
+   "finished": "2026-11-29T15:47:03+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-29T15:50:53+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T15:50:53+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-29T15:50:53+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T15:50:53+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-29T15:50:53+00:00",
+   "seconds": 14,
+   "finished": "2026-11-29T15:51:07+00:00"
+  },
+  "precision": {
+   "status": "failed",
+   "started": "2026-11-29T15:51:07+00:00",
+   "seconds": 31,
+   "error": "GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py interconnect-topology` exited 1: interconnect-topology: below 90%; fix the source plan or the filter before approving"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
    "level": "pass",
-   "detail": "pass A kept 4, pass B kept 4 of 60 harvested lines"
+   "detail": "pass A kept 1, pass B kept 1 of 125 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "8/8 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "59/59 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/interconnect-topology-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "25/70 answers have a verified link (36%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "fail",
+   "detail": "precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py interconnect-topology` exited 1: interconnect-topology: below 90%; fix the source plan or the filter before approving"
   }
  },
  "warnings": [
@@ -54,13 +109,38 @@
  "plan_origin": "llm-drafted",
  "harvest": {
   "batches": 1,
-  "lines": 60,
-  "summary": "interconnect-topology: 57 mined lines from 8 sources -> 1 batches in scripts/bank/mined/interconnect-topology"
+  "lines": 125,
+  "summary": "interconnect-topology: 122 mined lines from 3 sources -> 1 batches in scripts/bank/mined/interconnect-topology"
  },
  "filter": [
-  "batch-00.a: 4 kept",
-  "batch-00.b: 4 kept"
+  "batch-00.a: 1 kept",
+  "batch-00.b: 1 kept"
  ],
- "compare": "interconnect-topology: 4 agreed, 0 disputed (0%) across 1 batches",
- "escalate": "no disputes"
+ "compare": "interconnect-topology: 0 agreed, 2 disputed (100%) across 1 batches",
+ "escalate": "2 disputes -> 2 kept (1 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "hypertree",
+  "womm": [
+   "token ring",
+   "dragonfly",
+   "Clos"
+  ]
+ },
+ "merge": "26 tiered answers, 44 in the Inbox",
+ "obvious_origin": "existing",
+ "obvious": "interconnect-topology: 0 aliases, 0 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 59,
+  "real": 59,
+  "inbox_only": 0,
+  "added": 0,
+  "not_members": 0,
+  "report": "design/recall/interconnect-topology-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "25/70 answers linked across 1 categories",
+  "dropped as broken: {'wikipedia disambiguation': 1}",
+  "0 links on other hosts left out → design/links/review.txt"
+ ]
 }

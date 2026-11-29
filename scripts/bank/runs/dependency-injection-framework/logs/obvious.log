@@ -1,0 +1,21 @@
+--- haiku call, 9s, exit 0, prompt 4334 chars, stdout 875 chars
+[
+  {"name": "Spring Framework", "aliases": ["Spring", "Spring DI"], "tier": "off-by-one"},
+  {"name": "Google Guice", "aliases": ["Guice"], "tier": "off-by-one"},
+  {"name": "Dagger", "aliases": ["Dagger 2"], "tier": "off-by-one"},
+  {"name": "Autofac", "aliases": ["Autofac DI"], "tier": "off-by-one"},
+  {"name": "Microsoft.Extensions.DependencyInjection", "aliases": ["Microsoft DI", "MS DI", ".NET DI"], "tier": "off-by-one"},
+  {"name": "InversifyJS", "aliases": ["Inversify"], "tier": "off-by-one"},
+  {"name": "Ninject", "aliases": ["Ninject DI"], "tier": "npe"},
+  {"name": "Castle Windsor", "aliases": ["Windsor", "Castle Windsor Container"], "tier": "npe"},
+  {"name": "Unity", "aliases": ["Unity Container"], "tier": "npe"},
+  {"name": "Weld", "aliases": ["JBoss Weld"], "tier": "npe"},
+  {"name": "Micronaut", "aliases": ["Micronaut Framework"], "tier": "npe"}
+]
+stderr: usage: 2919 in, 2090 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py dependency-injection-framework  [0s, exit 0]
+dependency-injection-framework: 4 aliases, 6 new answers, 1 promoted from the Inbox
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py dependency-injection-framework  [0s, exit 0]
+dependency-injection-framework: 0 aliases, 0 new answers, 0 promoted from the Inbox
+

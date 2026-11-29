@@ -1,0 +1,102 @@
+{
+ "Proximal Policy Optimization": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named RL algorithm (Wikipedia article); the alias is a spelling variant. Evidence is memory plus Wikipedia, which is enough for existence."
+ },
+ "expectiminimax": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Wikipedia Category:Game artificial intelligence: Expectiminimax. Minimax variant for chance games; leak tier fits."
+ },
+ "Bayesian opponent modelling": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Opponent modelling with Bayesian updates is a named sub-kind in the scope spec. Term used in poker-AI literature. Specialist (race) tier fits."
+ },
+ "utility AI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Wikipedia Category:Game artificial intelligence: Utility system. Scope example lists it as leak."
+ },
+ "SMA*": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source lines in both Game AI and Path planning categories. Niche memory-bounded search; heisenbug fits."
+ },
+ "Deep Deterministic Policy Gradient": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named deep RL algorithm (Lillicrap et al.). Memory only, but well-established. Specialist tier fits."
+ },
+ "potential fields": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Steering technique in scope spec; scope example lists it as race. Wikipedia article on artificial potential fields exists."
+ },
+ "HTN planning": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Abbreviated form of hierarchical task network planning, a named scope technique with a Wikipedia article. Its tier should match 'hierarchical task network', which the scope example lists as race, not heisenbug."
+ },
+ "scripted sequences": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as a sub-kind in the scope spec (procedural and scripted). Widely known game-dev term; npe tier fits."
+ },
+ "NNUE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Game AI category: Efficiently updatable neural network. Named evaluation technique; race tier fits."
+ },
+ "Soft Actor-Critic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named deep RL algorithm (Haarnoja et al.). Memory only, but established. Deep-internals heisenbug tier fits."
+ },
+ "OpenAI Gym-style environments": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the scope spec's tooling sub-kind. Memory only; generic-sounding but spec-listed, so kept. Specialist tier fits."
+ },
+ "Rete": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope spec lists Rete as a variant in decision structures, and its own example puts it at race. Wikipedia disambiguation confirms the algorithm."
+ },
+ "deep Q-network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named deep RL technique (Mnih et al. 2015). Memory only, but well-known in the field. Leak tier fits."
+ },
+ "principal variation search": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Game AI category: Principal variation search. Aliases PVS and NegaScout are valid alias names."
+ },
+ "endgame tablebase": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Game AI category: Endgame tablebase. Named kind of precomputed data, not a product. Alias 'tablebase' is a valid shortened form."
+ },
+ "CMA-ES": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named evolution-strategy algorithm (Hansen), used for training game agents. Wikipedia article exists; heisenbug fits."
+ },
+ "probabilistic roadmap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Path planning category: Probabilistic roadmap. PRM alias is a valid abbreviation."
+ },
+ "any-angle path planning": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Path planning category: Any-angle path planning. Named family of path-planning methods used in games. Leak tier fits."
+ },
+ "wavefront expansion": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in both Game AI and Path planning categories: Wavefront expansion algorithm. Niche grid-search method; heisenbug tier is plausible."
+ }
+}

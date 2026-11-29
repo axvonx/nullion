@@ -1,32 +1,46 @@
 {
  "listings": [
   {
-   "repo": "rust-lang/rust-analyzer",
-   "path": "crates/ide-assists/src/handlers",
+   "repo": "python-rope/rope",
+   "path": "rope/refactor",
    "type": "file"
+  }
+ ],
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "fowler-refactorings.txt",
+   "regex": "^(.+)$"
   }
  ],
  "covers": {
   "catalogue refactorings": [
-   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+   "refs/fowler-refactorings.txt",
+   "python-rope/rope/rope/refactor"
   ],
   "class and member moves": [
-   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+   "refs/fowler-refactorings.txt",
+   "python-rope/rope/rope/refactor"
   ],
   "data and encapsulation": [
-   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+   "refs/fowler-refactorings.txt",
+   "python-rope/rope/rope/refactor"
   ],
   "naming": [
-   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+   "refs/fowler-refactorings.txt",
+   "python-rope/rope/rope/refactor"
   ],
   "conditionals and control flow": [
-   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+   "refs/fowler-refactorings.txt",
+   "python-rope/rope/rope/refactor"
   ],
   "migration patterns": [
-   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+   "refs/fowler-refactorings.txt",
+   "python-rope/rope/rope/refactor"
   ],
   "database refactorings": [
-   "rust-lang/rust-analyzer/crates/ide-assists/src/handlers"
+   "refs/fowler-refactorings.txt",
+   "python-rope/rope/rope/refactor"
   ]
  }
 }

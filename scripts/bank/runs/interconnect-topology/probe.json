@@ -1,0 +1,514 @@
+[
+ {
+  "name": "bus",
+  "aliases": [
+   "shared bus",
+   "system bus"
+  ],
+  "sub_kind": "shared medium",
+  "depth": "common"
+ },
+ {
+  "name": "token ring",
+  "aliases": [
+   "token-ring",
+   "IBM token ring"
+  ],
+  "sub_kind": "shared medium",
+  "depth": "common"
+ },
+ {
+  "name": "ring",
+  "aliases": [
+   "ring network",
+   "ring topology"
+  ],
+  "sub_kind": "rings",
+  "depth": "common"
+ },
+ {
+  "name": "star",
+  "aliases": [
+   "star topology",
+   "star network"
+  ],
+  "sub_kind": "trees and hierarchies",
+  "depth": "common"
+ },
+ {
+  "name": "tree",
+  "aliases": [
+   "tree topology",
+   "tree network"
+  ],
+  "sub_kind": "trees and hierarchies",
+  "depth": "common"
+ },
+ {
+  "name": "mesh",
+  "aliases": [
+   "2D mesh",
+   "mesh network"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "common"
+ },
+ {
+  "name": "torus",
+  "aliases": [
+   "2D torus",
+   "torus network"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "common"
+ },
+ {
+  "name": "hypercube",
+  "aliases": [
+   "binary hypercube",
+   "n-cube"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "common"
+ },
+ {
+  "name": "crossbar",
+  "aliases": [
+   "crossbar switch",
+   "xbar"
+  ],
+  "sub_kind": "fully connected",
+  "depth": "common"
+ },
+ {
+  "name": "fat tree",
+  "aliases": [
+   "fat-tree",
+   "fattree"
+  ],
+  "sub_kind": "trees and hierarchies",
+  "depth": "common"
+ },
+ {
+  "name": "butterfly",
+  "aliases": [
+   "butterfly network",
+   "k-ary butterfly"
+  ],
+  "sub_kind": "multistage indirect",
+  "depth": "common"
+ },
+ {
+  "name": "full mesh",
+  "aliases": [
+   "fullmesh",
+   "full-mesh"
+  ],
+  "sub_kind": "fully connected",
+  "depth": "common"
+ },
+ {
+  "name": "complete graph",
+  "aliases": [
+   "K_n",
+   "complete network"
+  ],
+  "sub_kind": "fully connected",
+  "depth": "common"
+ },
+ {
+  "name": "Clos network",
+  "aliases": [
+   "Clos",
+   "Clos topology"
+  ],
+  "sub_kind": "multistage indirect",
+  "depth": "common"
+ },
+ {
+  "name": "dragonfly",
+  "aliases": [
+   "dragonfly network",
+   "dragonfly topology"
+  ],
+  "sub_kind": "group-based high-radix",
+  "depth": "common"
+ },
+ {
+  "name": "unidirectional ring",
+  "aliases": [
+   "unidirectional ring network",
+   "one-way ring"
+  ],
+  "sub_kind": "rings",
+  "depth": "mid"
+ },
+ {
+  "name": "bidirectional ring",
+  "aliases": [
+   "bidirectional ring network",
+   "two-way ring"
+  ],
+  "sub_kind": "rings",
+  "depth": "mid"
+ },
+ {
+  "name": "chordal ring",
+  "aliases": [
+   "chordal ring network"
+  ],
+  "sub_kind": "rings",
+  "depth": "mid"
+ },
+ {
+  "name": "Intel ring-stop interconnect",
+  "aliases": [
+   "ring stop",
+   "ring-stop",
+   "ring bus"
+  ],
+  "sub_kind": "rings",
+  "depth": "mid"
+ },
+ {
+  "name": "coaxial Ethernet bus",
+  "aliases": [
+   "10BASE2 bus",
+   "thinnet bus"
+  ],
+  "sub_kind": "shared medium",
+  "depth": "mid"
+ },
+ {
+  "name": "folded torus",
+  "aliases": [
+   "folded 2D torus"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "mid"
+ },
+ {
+  "name": "k-ary n-cube",
+  "aliases": [
+   "k-ary n-cubes",
+   "kary ncube"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "mid"
+ },
+ {
+  "name": "cube-connected cycles",
+  "aliases": [
+   "CCC",
+   "cube connected cycles"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "mid"
+ },
+ {
+  "name": "Omega network",
+  "aliases": [
+   "Omega",
+   "omega"
+  ],
+  "sub_kind": "multistage indirect",
+  "depth": "mid"
+ },
+ {
+  "name": "banyan network",
+  "aliases": [
+   "banyan",
+   "Banyan"
+  ],
+  "sub_kind": "multistage indirect",
+  "depth": "mid"
+ },
+ {
+  "name": "Benes network",
+  "aliases": [
+   "Benes",
+   "Beneš network"
+  ],
+  "sub_kind": "multistage indirect",
+  "depth": "mid"
+ },
+ {
+  "name": "hypertree",
+  "aliases": [
+   "hyper-tree"
+  ],
+  "sub_kind": "trees and hierarchies",
+  "depth": "mid"
+ },
+ {
+  "name": "mesh-of-trees",
+  "aliases": [
+   "MoT",
+   "mesh of trees"
+  ],
+  "sub_kind": "trees and hierarchies",
+  "depth": "mid"
+ },
+ {
+  "name": "de Bruijn graph",
+  "aliases": [
+   "de Bruijn network",
+   "de Bruijn"
+  ],
+  "sub_kind": "graph families used as networks",
+  "depth": "mid"
+ },
+ {
+  "name": "Kautz graph",
+  "aliases": [
+   "Kautz network"
+  ],
+  "sub_kind": "graph families used as networks",
+  "depth": "mid"
+ },
+ {
+  "name": "generalized hypercube",
+  "aliases": [
+   "GHC",
+   "generalized hypercube network"
+  ],
+  "sub_kind": "graph families used as networks",
+  "depth": "mid"
+ },
+ {
+  "name": "flattened butterfly",
+  "aliases": [
+   "flattened-butterfly",
+   "FBfly"
+  ],
+  "sub_kind": "group-based high-radix",
+  "depth": "mid"
+ },
+ {
+  "name": "HyperX",
+  "aliases": [
+   "HyperX topology"
+  ],
+  "sub_kind": "group-based high-radix",
+  "depth": "mid"
+ },
+ {
+  "name": "Slim Fly",
+  "aliases": [
+   "slimfly",
+   "Slim Fly network"
+  ],
+  "sub_kind": "group-based high-radix",
+  "depth": "mid"
+ },
+ {
+  "name": "dragonfly+",
+  "aliases": [
+   "dragonfly plus",
+   "Dragonfly+"
+  ],
+  "sub_kind": "group-based high-radix",
+  "depth": "mid"
+ },
+ {
+  "name": "delta network",
+  "aliases": [
+   "delta",
+   "Delta network"
+  ],
+  "sub_kind": "multistage indirect",
+  "depth": "deep"
+ },
+ {
+  "name": "baseline network",
+  "aliases": [
+   "baseline",
+   "baseline multistage network"
+  ],
+  "sub_kind": "multistage indirect",
+  "depth": "deep"
+ },
+ {
+  "name": "shuffle-exchange network",
+  "aliases": [
+   "shuffle exchange",
+   "perfect shuffle network"
+  ],
+  "sub_kind": "multistage indirect",
+  "depth": "deep"
+ },
+ {
+  "name": "gamma network",
+  "aliases": [
+   "gamma",
+   "Gamma network"
+  ],
+  "sub_kind": "multistage indirect",
+  "depth": "deep"
+ },
+ {
+  "name": "k-ary n-tree",
+  "aliases": [
+   "kary ntree",
+   "k-ary n-trees"
+  ],
+  "sub_kind": "trees and hierarchies",
+  "depth": "deep"
+ },
+ {
+  "name": "XGFT",
+  "aliases": [
+   "extended generalized fat tree"
+  ],
+  "sub_kind": "trees and hierarchies",
+  "depth": "deep"
+ },
+ {
+  "name": "generalized fat tree",
+  "aliases": [
+   "GFT"
+  ],
+  "sub_kind": "trees and hierarchies",
+  "depth": "deep"
+ },
+ {
+  "name": "tree of meshes",
+  "aliases": [
+   "tree-of-meshes"
+  ],
+  "sub_kind": "trees and hierarchies",
+  "depth": "deep"
+ },
+ {
+  "name": "hierarchical ring",
+  "aliases": [
+   "hierarchical ring network"
+  ],
+  "sub_kind": "rings",
+  "depth": "deep"
+ },
+ {
+  "name": "Spidergon",
+  "aliases": [
+   "Spidergon NoC",
+   "Spidergon topology"
+  ],
+  "sub_kind": "rings",
+  "depth": "deep"
+ },
+ {
+  "name": "hypermesh",
+  "aliases": [
+   "hyper-mesh"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "deep"
+ },
+ {
+  "name": "twisted torus",
+  "aliases": [
+   "twisted torus network"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "deep"
+ },
+ {
+  "name": "hexagonal mesh",
+  "aliases": [
+   "hex mesh"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "deep"
+ },
+ {
+  "name": "hierarchical cubic network",
+  "aliases": [
+   "HCN"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "deep"
+ },
+ {
+  "name": "crossed cube",
+  "aliases": [
+   "crossed cubes"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "deep"
+ },
+ {
+  "name": "Möbius cube",
+  "aliases": [
+   "Mobius cube"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "deep"
+ },
+ {
+  "name": "folded hypercube",
+  "aliases": [
+   "folded cube"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "deep"
+ },
+ {
+  "name": "extended hypercube",
+  "aliases": [
+   "extended cube"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "deep"
+ },
+ {
+  "name": "recursive diagonal torus",
+  "aliases": [
+   "RDT"
+  ],
+  "sub_kind": "grids and cubes",
+  "depth": "deep"
+ },
+ {
+  "name": "star graph",
+  "aliases": [
+   "star graph network",
+   "Akers star graph"
+  ],
+  "sub_kind": "graph families used as networks",
+  "depth": "deep"
+ },
+ {
+  "name": "pancake graph",
+  "aliases": [
+   "pancake network"
+  ],
+  "sub_kind": "graph families used as networks",
+  "depth": "deep"
+ },
+ {
+  "name": "bubble-sort graph",
+  "aliases": [
+   "bubble-sort network",
+   "bubblesort graph"
+  ],
+  "sub_kind": "graph families used as networks",
+  "depth": "deep"
+ },
+ {
+  "name": "biswapped network",
+  "aliases": [
+   "BSN"
+  ],
+  "sub_kind": "graph families used as networks",
+  "depth": "deep"
+ },
+ {
+  "name": "hyper-de Bruijn",
+  "aliases": [
+   "hyper-de Bruijn network",
+   "HdB"
+  ],
+  "sub_kind": "graph families used as networks",
+  "depth": "deep"
+ }
+]

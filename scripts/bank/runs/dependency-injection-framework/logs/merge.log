@@ -1,0 +1,47 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py dependency-injection-framework /Users/axvon/nullion/scripts/bank/mined/dependency-injection-framework/final.json /Users/axvon/nullion/scripts/bank/mined/dependency-injection-framework/agreed /Users/axvon/nullion/scripts/bank/mined/dependency-injection-framework/resolved  [0s, exit 0]
+dependency-injection-framework: 37 new candidates -> /Users/axvon/nullion/scripts/bank/mined/dependency-injection-framework/final.json; 0 aliases added to bank/languages-tools/dependency-injection-framework.md
+
+--- haiku call, 5s, exit 0, prompt 3809 chars, stdout 66 chars
+{"bitflip": "Auryn", "womm": ["Pimple", "Ninject", "Google Wire"]}
+stderr: usage: 2783 in, 796 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/dependency-injection-framework/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+dependency-injection-framework: filled 37 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  09:41:50
+   Duration  212ms (transform 63%, tests 20%, import 15%, worker 1%)
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py dependency-injection-framework /Users/axvon/nullion/scripts/bank/mined/dependency-injection-framework/final.json /Users/axvon/nullion/scripts/bank/mined/dependency-injection-framework/agreed /Users/axvon/nullion/scripts/bank/mined/dependency-injection-framework/resolved  [0s, exit 0]
+dependency-injection-framework: 88 new candidates -> /Users/axvon/nullion/scripts/bank/mined/dependency-injection-framework/final.json; 1 aliases added to bank/languages-tools/dependency-injection-framework.md
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/dependency-injection-framework/final.json /Users/axvon/nullion-corpora  [1s, exit 0]
+dependency-injection-framework: 74 new candidates to the Inbox
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [0s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  09:48:15
+   Duration  183ms (transform 53%, tests 27%, import 19%, worker 1%)
+
+

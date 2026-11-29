@@ -1,3 +1,20 @@
 --- gemini via claude:claude-haiku-5-5 call, 10s, exit 0, prompt 4014 chars, stdout 480 chars
 {"files": {"scripts/bank/mined/refactoring/resolved-candidates.json": {"refactoring": [{"name": "Replace Nested Conditional with Guard Clauses", "aliases": ["Convert to Guarded Return"], "judge": "npe", "why": "Fowler catalogue name in scope; IDE variant as alias"}, {"name": "Invert If", "aliases": [], "judge": "npe", "confidence": "low", "why": "IDE menu refactoring name in scope; evidence is only a command ID"}]}, "scripts/bank/mined/refactoring/resolved-aliases.json": {}}}
 stderr: usage: 4845 in, 1910 out
+--- gemini call, 5s, exit 3, prompt 4015 chars, stdout 0 chars
+
+stderr: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"e9201996-d4f2-4e59-8fc5-2abf0d1c4549-4-2008"}
+
+!!! attempt 1 failed: gemini exited 3: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"e9201996-d4f2-4e59-8fc5-2abf0d1c4549-4-2008"}
+--- gemini call, 3s, exit 3, prompt 4426 chars, stdout 0 chars
+
+stderr: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"580edf24-9b73-43c9-85f4-569169ef2c30-1-2008"}
+
+!!! attempt 2 failed: gemini exited 3: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"580edf24-9b73-43c9-85f4-569169ef2c30-1-2008"}
+--- gemini via claude:claude-haiku-5-5 call, 9s, exit 0, prompt 4014 chars, stdout 1100 chars
+{"files": {"scripts/bank/mined/refactoring/resolved-candidates.json": {"refactoring": [{"name": "Introduce Parameter Object", "aliases": [], "judge": "leak", "why": "Fowler catalogue refactoring for data clumps, known to systems people"}, {"name": "Parameterize Function", "aliases": ["Parameterize Method"], "judge": "heisenbug", "why": "Fowler catalogue refactoring; 2018 name with 1999 name as alias, deep internals"}, {"name": "Split Table", "aliases": [], "judge": "leak", "why": "Ambler and Sadalage database refactoring"}, {"name": "Strangler Fig", "aliases": [], "judge": "race", "why": "Fowler migration pattern, specialists know"}, {"name": "Branch by Abstraction", "aliases": [], "judge": "race", "why": "Hammant migration pattern, specialists know"}, {"name": "Parallel Change", "aliases": ["Expand and Contract"], "judge": "race", "why": "Expand and contract migration pattern, specialists know"}, {"name": "Extract Interface", "aliases": [], "judge": "leak", "why": "Fowler catalogue refactoring and common IDE menu name"}]}, "scripts/bank/mined/refactoring/resolved-aliases.json": {}}}
+stderr: usage: 5584 in, 1751 out

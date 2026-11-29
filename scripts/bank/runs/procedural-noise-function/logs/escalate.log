@@ -4,3 +4,11 @@ stderr: usage: 5023 in, 810 out
 --- gemini via claude:claude-haiku-5-5 call, 5s, exit 0, prompt 4383 chars, stdout 508 chars
 {"files": {"scripts/bank/mined/procedural-noise-function/resolved-candidates.json": {"procedural-noise-function": [{"name": "Gabor noise", "aliases": [], "judge": "npe", "why": "Lagae et al. 2009 sparse-convolution noise named in the scope spec's In list and npe examples."}, {"name": "curl noise", "aliases": [], "judge": "npe", "why": "Divergence-free gradient-based noise named in the scope spec's sub-kinds and npe examples."}]}, "scripts/bank/mined/procedural-noise-function/resolved-aliases.json": {}}}
 stderr: usage: 5005 in, 802 out
+--- gemini call, 26s, exit 0, prompt 4384 chars, stdout 438 chars
+Resolved all 11 disputes in [disputed.json](file:///Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/disputed.json) and wrote [resolved-candidates.json](file:///Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/resolved-candidates.json) and [resolved-aliases.json](file:///Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/resolved-aliases.json):
+
+- **kept:** 9
+- **low:** 2
+- **dropped:** 0
+
+

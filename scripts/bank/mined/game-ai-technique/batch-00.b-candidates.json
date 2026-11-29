@@ -1,15 +1,39 @@
 {
  "game-ai-technique": [
   {
+   "name": "Behavior selection algorithm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Game artificial intelligence: Behavior selection algorithm",
+   "why": "Maes-style action selection; deep literature term"
+  },
+  {
+   "name": "0x88",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia Category:Game artificial intelligence: 0x88",
+   "why": "Named chess board representation; deep internals"
+  },
+  {
+   "name": "Move ordering",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia Category:Game artificial intelligence: Move ordering",
+   "why": "Named search-pruning heuristic; systems people know"
+  },
+  {
+   "name": "Any-angle path planning",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Path planning: Any-angle path planning",
+   "why": "Named pathfinding family; specialist term"
+  },
+  {
    "name": "Recast/Detour",
-   "aliases": [
-    "Detour"
-   ],
-   "judge": "npe",
-   "evidence": "Detour/Include file names: DetourNavMesh, DetourNavMeshBuilder",
-   "why": "Scope-listed navmesh library; named tooling"
+   "aliases": [],
+   "judge": "race",
+   "evidence": "recastnavigation/recastnavigation/Detour/Include (file names)",
+   "why": "Named navmesh library; engine feature name"
   }
- ],
- "womm_candidates": [],
- "bitflip_candidates": []
+ ]
 }

@@ -10,7 +10,8 @@ Every output is validated by a caller-supplied function (raises ValueError with 
 wrong). On a failure the call is retried ONCE with that message appended to the prompt, then LLMError is raised.
 Nothing about the user or their machine is added to a prompt: callers pass category data and repo-relative paths.
 
-The "gemini" role (filter pass A, plan, escalate, links) can run on Claude instead: NULLION_A_BACKEND=claude. It
+The "gemini" role (filter pass A, plan, escalate, links) runs on Claude Haiku by default (NULLION_A_BACKEND=claude,
+the same defaults build.py uses); NULLION_A_BACKEND=agy puts it back on Gemini. On Claude it
 runs LEAN (no tools): every repo file the prompt names is pasted into the prompt, and the model replies with the JSON
 of each file it was told to write ({"files": {"<path>": <json>}}), which we write.
 
@@ -34,9 +35,9 @@ from typing import Any, Callable
 
 REPO = pathlib.Path(__file__).resolve().parent.parent.parent
 GEMINI_MODEL = os.environ.get("NULLION_GEMINI_MODEL", "gemini-4-hydrogen-low")
-HAIKU_MODEL = os.environ.get("NULLION_HAIKU_MODEL", "haiku")
-A_BACKEND = os.environ.get("NULLION_A_BACKEND", "agy")
-A_MODEL = os.environ.get("NULLION_A_MODEL", "sonnet")
+HAIKU_MODEL = os.environ.get("NULLION_HAIKU_MODEL", "claude-haiku-5-5")
+A_BACKEND = os.environ.get("NULLION_A_BACKEND", "claude")  # agy (Gemini) is out of credits since 2026-11-28
+A_MODEL = os.environ.get("NULLION_A_MODEL", "claude-haiku-5-5")
 if A_BACKEND not in ("agy", "claude"):
     raise SystemExit(f"NULLION_A_BACKEND must be agy or claude, got {A_BACKEND!r}")
 TIMEOUT = int(os.environ.get("NULLION_LLM_TIMEOUT", "1800"))

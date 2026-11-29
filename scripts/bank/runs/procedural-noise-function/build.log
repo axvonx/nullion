@@ -62,3 +62,85 @@ PIPELINE FAILED: procedural-noise-function: only 9 candidates survived the filte
 [procedural-noise-function] merge: running...
 
 PIPELINE FAILED: procedural-noise-function: only 7 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+
+== pipeline procedural-noise-function: scripts/bank/pipeline.py procedural-noise-function
+[procedural-noise-function] plan: done (skipped)
+[procedural-noise-function] harvest: done (skipped)
+[procedural-noise-function] filter: running...
+  procedural-noise-function: batch-00.a: reused
+  procedural-noise-function: batch-00.b: reused
+[procedural-noise-function] filter: done in 0s
+[procedural-noise-function] compare: running...
+[procedural-noise-function] compare: done in 0s
+[procedural-noise-function] escalate: running...
+[procedural-noise-function] escalate: done in 0s
+[procedural-noise-function] merge: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json` exited 1: Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/score-candidates.py", line 273, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/score-candidates.py", line 171, in main
+    ref[t] = vs[min(NORM_RANK, len(vs) - 1)]
+             ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+!! procedural-noise-function: its plan's sources failed at merge (`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/procedural-noise-funct); redrafting the plan once
+
+== pipeline procedural-noise-function (new plan): scripts/bank/pipeline.py procedural-noise-function --from plan --force
+[procedural-noise-function] plan: running...
+[procedural-noise-function] plan: done in 14s
+[procedural-noise-function] harvest: running...
+[procedural-noise-function] harvest: done in 9s
+[procedural-noise-function] filter: running...
+  procedural-noise-function: batch-00.b: 0 kept
+  procedural-noise-function: batch-00.a: 0 kept
+[procedural-noise-function] filter: done in 7s
+[procedural-noise-function] compare: running...
+[procedural-noise-function] compare: done in 0s
+[procedural-noise-function] escalate: running...
+[procedural-noise-function] escalate: done in 0s
+[procedural-noise-function] merge: running...
+
+PIPELINE FAILED: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json` exited 1: Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/score-candidates.py", line 273, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/score-candidates.py", line 171, in main
+    ref[t] = vs[min(NORM_RANK, len(vs) - 1)]
+             ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+
+== pipeline procedural-noise-function: scripts/bank/pipeline.py procedural-noise-function
+[procedural-noise-function] plan: done (skipped)
+[procedural-noise-function] harvest: done (skipped)
+[procedural-noise-function] filter: done (skipped)
+[procedural-noise-function] compare: done (skipped)
+[procedural-noise-function] escalate: done (skipped)
+[procedural-noise-function] merge: done (skipped)
+[procedural-noise-function] obvious: done (skipped)
+[procedural-noise-function] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 19/42 real probe answers playable (45%); 23 Inbox-only, 0 added to the Inbox; misses: Worley F1 noise, Worley F2 noise, Worley F2-F1 noise, Spot noise, Sparse convolution noise, Hybrid multifractal, Jenkins hash noise, PCG hash noise, Permutation-table hash noise, Curl noise, Flow noise, Ashima simplex noise ... (design/recall/procedural-noise-function-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! procedural-noise-function: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox procedural-noise-function: scripts/bank/promote-inbox.py procedural-noise-function
+procedural-noise-function: 25 promoted
+25 Inbox lines promoted
+
+== pipeline procedural-noise-function (from recall): scripts/bank/pipeline.py procedural-noise-function --from recall
+[procedural-noise-function] plan: done (skipped)
+[procedural-noise-function] harvest: done (skipped)
+[procedural-noise-function] filter: done (skipped)
+[procedural-noise-function] compare: done (skipped)
+[procedural-noise-function] escalate: done (skipped)
+[procedural-noise-function] merge: done (skipped)
+[procedural-noise-function] obvious: done (skipped)
+[procedural-noise-function] recall: running...
+[procedural-noise-function] recall: done in 6s
+[procedural-noise-function] dupes: running...
+[procedural-noise-function] dupes: done in 0s
+[procedural-noise-function] links: running...
+[procedural-noise-function] links: done in 13s
+[procedural-noise-function] precision: running...
+
+PIPELINE FAILED: GATE FAILED: precision: precision 80% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py procedural-noise-function` exited 1: procedural-noise-function: below 90%; fix the source plan or the filter before approving

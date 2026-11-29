@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "name": "Switched mesh",
+  "a": {
+   "name": "Switched mesh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Network topology (article titles): \"Switched mesh\"",
+   "why": "named switch-fabric mesh topology with its own article in the topology category"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "qtree",
+  "a": null,
+  "b": {
+   "name": "qtree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "booksim/booksim2/src/networks (file names): qtree",
+   "why": "quadtree network, booksim internals only"
+  },
+  "batch": "batch-00.txt"
+ }
+]

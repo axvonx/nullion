@@ -1,44 +1,528 @@
 {
  "refactoring": [
   {
+   "name": "Rename Method",
+   "aliases": [
+    "Change Function Declaration",
+    "Change Signature",
+    "Rename Function",
+    "Add Parameter",
+    "Remove Parameter"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Change Function Declaration (also: Add Parameter, Change Signature, Remove Parameter, Rename Function, Rename Method)",
+   "why": "1999 name; IDE-menu term"
+  },
+  {
    "name": "Extract Method",
    "aliases": [
     "Extract Function"
    ],
    "judge": "off-by-one",
-   "evidence": "extract_function",
-   "why": "Fowler's catalogue name for pulling code into a new function; 2018 edition renames it Extract Function"
-  },
-  {
-   "name": "Extract Variable",
-   "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "extract_variable",
-   "why": "Catalogue refactoring that names an expression with a local variable"
+   "evidence": "Extract Function (also: Extract Method)",
+   "why": "Top-tier catalogue refactoring"
   },
   {
    "name": "Inline Variable",
-   "aliases": [],
+   "aliases": [
+    "Inline Temp"
+   ],
    "judge": "off-by-one",
-   "evidence": "inline_local_variable",
-   "why": "Catalogue refactoring that replaces a variable with its expression"
+   "evidence": "Inline Variable (also: Inline Temp)",
+   "why": "Catalogue refactoring named in scope examples"
   },
   {
-   "name": "Inline Function",
+   "name": "Extract Variable",
+   "aliases": [
+    "Introduce Explaining Variable"
+   ],
+   "judge": "npe",
+   "evidence": "Extract Variable (also: Introduce Explaining Variable)",
+   "why": "Common catalogue refactoring"
+  },
+  {
+   "name": "Move Method",
+   "aliases": [
+    "Move Function"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Move Function (also: Move Method)",
+   "why": "IDE-menu term"
+  },
+  {
+   "name": "Inline Method",
+   "aliases": [
+    "Inline Function"
+   ],
+   "judge": "npe",
+   "evidence": "Inline Function (also: Inline Method)",
+   "why": "Known inverse of Extract Method"
+  },
+  {
+   "name": "Rename Variable",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Rename Variable",
+   "why": "Catalogue naming refactoring"
+  },
+  {
+   "name": "Rename Field",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rename Field",
+   "why": "Catalogue naming refactoring"
+  },
+  {
+   "name": "Encapsulate Field",
+   "aliases": [
+    "Encapsulate Variable",
+    "Self-Encapsulate Field"
+   ],
+   "judge": "leak",
+   "evidence": "Encapsulate Variable (also: Encapsulate Field, Self-Encapsulate Field)",
+   "why": "Scope example; systems people know it"
+  },
+  {
+   "name": "Encapsulate Record",
+   "aliases": [
+    "Replace Record with Data Class"
+   ],
+   "judge": "race",
+   "evidence": "Encapsulate Record (also: Replace Record with Data Class)",
+   "why": "2018 catalogue name"
+  },
+  {
+   "name": "Encapsulate Collection",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Encapsulate Collection",
+   "why": "Catalogue data refactoring"
+  },
+  {
+   "name": "Introduce Null Object",
+   "aliases": [
+    "Introduce Special Case"
+   ],
+   "judge": "npe",
+   "evidence": "Introduce Special Case (also: Introduce Null Object)",
+   "why": "Scope npe example"
+  },
+  {
+   "name": "Introduce Parameter Object",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Introduce Parameter Object",
+   "why": "Known data-clump refactoring"
+  },
+  {
+   "name": "Introduce Assertion",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Introduce Assertion",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Extract Class",
    "aliases": [],
    "judge": "npe",
-   "evidence": "inline_call",
-   "why": "Fowler 2018 catalogue refactoring that replaces a call with the function body"
+   "evidence": "Extract Class",
+   "why": "Common class-move refactoring"
+  },
+  {
+   "name": "Extract Superclass",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Extract Superclass",
+   "why": "Scope class-move example"
+  },
+  {
+   "name": "Hide Delegate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hide Delegate",
+   "why": "Catalogue encapsulation refactoring"
+  },
+  {
+   "name": "Inline Class",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inline Class",
+   "why": "Catalogue class-move refactoring"
+  },
+  {
+   "name": "Parameterize Method",
+   "aliases": [
+    "Parameterize Function"
+   ],
+   "judge": "leak",
+   "evidence": "Parameterize Function (also: Parameterize Method)",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Pull Up Field",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pull Up Field",
+   "why": "Scope class-move example"
+  },
+  {
+   "name": "Pull Up Method",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pull Up Method",
+   "why": "Catalogue class-move refactoring"
+  },
+  {
+   "name": "Pull Up Constructor Body",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pull Up Constructor Body",
+   "why": "Catalogue class-move refactoring"
+  },
+  {
+   "name": "Push Down Field",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Push Down Field",
+   "why": "Catalogue class-move refactoring"
+  },
+  {
+   "name": "Push Down Method",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Push Down Method",
+   "why": "Scope class-move example"
+  },
+  {
+   "name": "Move Field",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Move Field",
+   "why": "Catalogue class-move refactoring"
+  },
+  {
+   "name": "Collapse Hierarchy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Collapse Hierarchy",
+   "why": "Catalogue hierarchy refactoring"
+  },
+  {
+   "name": "Combine Functions into Class",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Combine Functions into Class",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Combine Functions into Transform",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Combine Functions into Transform",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Remove Subclass",
+   "aliases": [
+    "Replace Subclass with Fields"
+   ],
+   "judge": "race",
+   "evidence": "Remove Subclass (also: Replace Subclass with Fields)",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Remove Setting Method",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove Setting Method",
+   "why": "Catalogue encapsulation refactoring"
+  },
+  {
+   "name": "Remove Middle Man",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove Middle Man",
+   "why": "Catalogue delegation refactoring"
+  },
+  {
+   "name": "Remove Dead Code",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Remove Dead Code",
+   "why": "Widely used term"
+  },
+  {
+   "name": "Remove Flag Argument",
+   "aliases": [
+    "Replace Parameter with Explicit Methods"
+   ],
+   "judge": "race",
+   "evidence": "Remove Flag Argument (also: Replace Parameter with / Explicit Methods)",
+   "why": "Catalogue refactoring; 1999 alias"
+  },
+  {
+   "name": "Replace Parameter with Query",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Replace Parameter with Query (also: Replace Parameter with",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Replace Query with Parameter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Replace Query with Parameter",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Replace Derived Variable with Query",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Replace Derived Variable with Query",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Replace Temp with Query",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Replace Temp with Query",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Replace Constructor with Factory Function",
+   "aliases": [
+    "Replace Constructor with Factory Method"
+   ],
+   "judge": "race",
+   "evidence": "Replace Constructor with Factory Function (also: Replace Constructor with / Factory Method)",
+   "why": "Catalogue refactoring; 1999 alias"
+  },
+  {
+   "name": "Replace Control Flag with Break",
+   "aliases": [
+    "Remove Control Flag"
+   ],
+   "judge": "race",
+   "evidence": "Replace Control Flag with Break (also: Remove Control Flag)",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Replace Error Code with Exception",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Replace Error Code with Exception",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Replace Exception with Precheck",
+   "aliases": [
+    "Replace Exception with Test"
+   ],
+   "judge": "race",
+   "evidence": "Replace Exception with Precheck (also: Replace Exception with Test)",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Replace Function with Command",
+   "aliases": [
+    "Replace Method with Method Object"
+   ],
+   "judge": "race",
+   "evidence": "Replace Function with Command (also: Replace Method with Method / Object)",
+   "why": "Catalogue refactoring; 1999 name"
+  },
+  {
+   "name": "Replace Command with Function",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Replace Command with Function",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Replace Inline Code with Function Call",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Replace Inline Code with Function Call",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Replace Loop with Pipeline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Replace Loop with Pipeline",
+   "why": "Scope heisenbug example"
+  },
+  {
+   "name": "Replace Magic Literal",
+   "aliases": [
+    "Replace Magic Number with Symbolic Constant"
+   ],
+   "judge": "leak",
+   "evidence": "Replace Magic Literal (also: Replace Magic Number / with Symbolic Constant)",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Replace Nested Conditional with Guard Clauses",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Replace Nested Conditional with Guard Clauses",
+   "why": "Scope npe example"
+  },
+  {
+   "name": "Replace Conditional with Polymorphism",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Replace Conditional with Polymorphism",
+   "why": "Scope npe example"
+  },
+  {
+   "name": "Replace Primitive with Object",
+   "aliases": [
+    "Replace Data Value with Object",
+    "Replace Type Code with Class"
+   ],
+   "judge": "leak",
+   "evidence": "Replace Primitive with Object (also: Replace Data Value with / Object, Replace Type Code with Class)",
+   "why": "Scope data refactoring"
+  },
+  {
+   "name": "Replace Inheritance with Delegation",
+   "aliases": [
+    "Replace Superclass with Delegate"
+   ],
+   "judge": "leak",
+   "evidence": "Replace Superclass with Delegate (also: Replace Inheritance with / Delegation)",
+   "why": "Scope leak example"
+  },
+  {
+   "name": "Replace Subclass with Delegate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Replace Subclass with Delegate",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Replace Type Code with Subclasses",
+   "aliases": [
+    "Extract Subclass",
+    "Replace Type Code with State/Strategy"
+   ],
+   "judge": "race",
+   "evidence": "Replace Type Code with Subclasses (also: Extract Subclass, Replace Type Code with State/Strategy)",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Return Modified Value",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Return Modified Value",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Separate Query from Modifier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Separate Query from Modifier",
+   "why": "Inbox item; catalogue refactoring"
+  },
+  {
+   "name": "Slide Statements",
+   "aliases": [
+    "Consolidate Duplicate Conditional Fragments"
+   ],
+   "judge": "race",
+   "evidence": "Slide Statements (also: Consolidate / Duplicate Conditional Fragments)",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Consolidate Conditional Expression",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Consolidate Conditional Expression",
+   "why": "Catalogue conditional refactoring"
+  },
+  {
+   "name": "Decompose Conditional",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Decompose Conditional",
+   "why": "Scope heisenbug example"
+  },
+  {
+   "name": "Split Loop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Split Loop",
+   "why": "Scope heisenbug example"
+  },
+  {
+   "name": "Split Phase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Split Phase",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Split Variable",
+   "aliases": [
+    "Remove Assignments to Parameters",
+    "Split Temp"
+   ],
+   "judge": "race",
+   "evidence": "Split Variable (also: Remove Assignments to Parameters, Split Temp)",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Substitute Algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Substitute Algorithm",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Preserve Whole Object",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Preserve Whole Object",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Change Reference to Value",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Change Reference to Value",
+   "why": "Catalogue data refactoring"
+  },
+  {
+   "name": "Change Value to Reference",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Change Value to Reference",
+   "why": "Catalogue data refactoring"
+  },
+  {
+   "name": "Move Statements into Function",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Move Statements into Function",
+   "why": "Catalogue refactoring"
+  },
+  {
+   "name": "Move Statements to Callers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Move Statements to Callers",
+   "why": "Catalogue refactoring"
   }
  ],
  "womm_candidates": [
-  "Inline Function",
-  "Extract Variable",
-  "Inline Variable"
+  "Introduce Null Object",
+  "Replace Magic Literal",
+  "Remove Flag Argument"
  ],
  "bitflip_candidates": [
-  "Inline Function",
-  "Extract Method",
-  "Extract Variable"
+  "Split Phase",
+  "Slide Statements",
+  "Return Modified Value"
  ]
 }

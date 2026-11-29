@@ -1,11 +1,361 @@
+## source: refs/awesome-dependency-injection.txt (registry lines)
+Acclimate
+Apache DeltaSpike
+Aura.Di
+Auryn
+Autofac
+Avaje Inject
+Container
+Dagger
+Dimension-DI
+Disco
+DryIoc
+Go-Spring
+GoLobby/Container
+Governator
+Guice
+HK2
+HnH/di
+Ichor
+Kangaru
+Lamar
+LightInject
+Microsoft.Extensions.DependencyInjection
+Ninject
+PHP-DI
+Pimple
+Scrutor
+Simple Injector
+Spring.Net
+Stashbox
+Symfony DI
+VS MEF
+alice
+autowire
+boot-go
+componego
+cosban/di
+dig
+dingo
+do
+floatdrop/di
+fx
+go-beans
+gocontainer
+godi
+goioc/di
+gontainer
+gontainer/gontainer
+kinit
+kod
+linker
+nject
+ore
+parsley
+vessel
+wire
+yama
+⬆ back to top
 ## source: src/awesome-javascript/README.md (registry lines)
 Suites
-## source: src/awesome-javascript (head nouns: DI container, IoC container, Injector, dependency injection framework)
-## source: src/awesome-react (head nouns: DI container, IoC container, Injector, dependency injection framework)
-## source: src/awesome-vue (head nouns: DI container, IoC container, Injector, dependency injection framework)
-## source: src/openjdk (head nouns: DI container, IoC container, Injector, dependency injection framework)
-## source: src/cpython (head nouns: DI container, IoC container, Injector, dependency injection framework)
-## source: src/rust (head nouns: DI container, IoC container, Injector, dependency injection framework)
-## source: src/llvm (head nouns: DI container, IoC container, Injector, dependency injection framework)
-## source: src/folly (head nouns: DI container, IoC container, Injector, dependency injection framework)
-## source: src/abseil (head nouns: DI container, IoC container, Injector, dependency injection framework)
+## source: refs/github-topic-dependency-injection.txt (registry lines)
+ARouter - 💪 A framework for assisting in the renovation of Android componentization (帮助 Android App 进行组件化改造的路由框架)
+AppState - 🧠 Effortless State Management and Dependency Injection for Swift 6 Applications
+AppleGuice - Effortless dependency injection framework for Objective-C
+Asena - IoC web framework for Bun with Spring Boot-style component discovery and field-based dependency injection: decorator-driven controllers, services, middleware and WebSockets, on pluggable HTTP adapters.
+Aura.Di - Dependency Injection System
+AutoDI - Dependency injection made simple.
+AutoInject - Reflection-free node-based dependency injection for C# Godot scripts, including utilities for automatic node-binding, additional lifecycle hooks, and .net-inspired notification callbacks.
+AutoRegisterInject - C# Source Generator to automatically register dependencies in Microsoft Dependency Injection Service Collection
+Autofac - An addictive .NET IoC container
+Autofac.Annotation - DI容器,依赖注入,AOP,动态代理等用注解来load autofac 摆脱代码或者xml配置和java的spring的注解注入一样的体验
+Autofac.Extensions.DependencyInjection - Autofac implementation of the interfaces in Microsoft.Extensions.DependencyInjection.Abstractions, the .NET Core dependency injection abstraction.
+Autofac.Extras.Quartz - Autofac integration for Quartz.Net
+AvengersChat - 💙 Android sample Avengers chat application using Stream Chat SDK based on MVVM (ViewModel, Coroutines, Room, Hilt, Repository) architecture.
+Blog.Core - 💖 ASP.NET Core 8.0 全家桶教程，前后端分离后端接口，vue教程姊妹篇，官方文档：
+CarbonGraph - A Swift dependency injection / lookup framework for iOS
+Cleanse - Lightweight Swift Dependency Injection Framework
+ContextServiceExtension - :jack_o_lantern: [DEPRECATED] Allows to declare and use contexts services in scenario scoped container.
+Covid19-Notifier-IN - A sample Android App which notifies about COVID19 cases in 🇮🇳India after every 1 hour.
+DIKit - Dependency Injection Framework for Swift, inspired by KOIN.
+DITranquillity - Dependency injection for iOS (Swift)
+Dagger2 - Kotlin Dagger2 example project
+Dagger2-MVP-Sample - Android Sample to explain Dagger 2 and MVP in android applications.
+Danet - The most mature backend framework for Deno. Create awesome HTTP and WebSocket server as well as KVQueue workers !
+Deli - Deli is an easy-to-use Dependency Injection(DI).
+Device.Net - A C# cross platform connected device framework
+DryIoc - DryIoc is fast, small, full-featured IoC Container for .NET
+Factory - A modern approach to Container-Based Dependency Injection for Swift and SwiftUI.
+FastDepends - FastDepends - FastAPI Dependency Injection system extracted from FastAPI and cleared of all HTTP logic. Async and sync modes are both supported.
+FieryCrucible - A minimalist type safe Swift dependency injection library
+FluentValidation.Blazor - Fluent Validation-powered Blazor component for validating standard <EditForm> :milky_way: :white_check_mark:
+GoRouter - A routing framework to assist Android componentization (帮助 Android App 进行组件化改造的路由框架),Gradle插件支持8.0+,模块Application生命周期
+Grace - Grace is a feature rich dependency injection container  library
+HarryPotter - 🧙🏻 Sample HarryPotter application based on MVVM architecture (ViewModel, LiveData, Repository, Coroutines, Koin or Dagger-Hilt, Compose)
+IOC-golang - 一款服务于 Go 开发者的依赖注入框架，方便搭建任何 Go 应用。 A Golang depenedency injection framework, helps developers to build any go application.
+Ichor - C++20 Microservice Bootstrapping Framework
+Imagine - An simple image gallery app utilizing Unsplash API to showcase modern Android development architecture (MVVM + Kotlin + Retrofit2 + Hilt + Coroutines + Kotlin Flow + mockK + Espresso + Junit)
+Injectio - Source generator that helps register attribute marked services in the dependency injection ServiceCollection
+Instant-Weather - An Android weather application implemented using the MVVM pattern, Retrofit2, Dagger Hilt, LiveData, ViewModel, Coroutines, Room, Navigation Components, Data Binding and some other libraries from the Android Jetpack.
+InversifyJS - Powerful and lightweight inversion of control container. Moved to https://github.com/inversify/monorepo
+Invoker - Generic and extensible callable invoker
+Kotlin-MVVM-Architecture - Android Architecture Design Patterns using Kotlin, MVVM, Hilt, LiveData, Room, MediatorLiveData, NetworkBoundResources, Retrofit, AndroidX, ViewModels, Dependency Injection using Dagger2, Repository pattern.
+MarvelHeroes - ❤️ A sample Marvel heroes application based on MVVM (ViewModel, Coroutines, Room, Repository, Koin)  architecture.
+Maui.Plugins.PageResolver - A simple and lightweight page resolver for use in .NET MAUI projects
+Medicine - A set of source generators and utilities for writing fast, simple and robust code in Unity.
+MicroResolver - Extremely Fast Dependency Injection Library.
+Movies-Kotlin-Kata - Katas for practice Kotlin( Coroutines, dataclasses, delegate properties...)  Clean Architecture and best practices in Android(DI, Dagger, MVP, Espresso) implemented by Jorge Sánchez (Xurxodev)
+MultipleAppModules - An example how to use multiple application modules in one android project
+MyMovies - A Flutter app which shows a list of popular movies.
+MyNotes - 📝 A demo todo/notes app which demonstrates the use of MVVM architecture with Test-cases, Navigation Component Library, Room Database, LiveData, Coroutines, Datastore etc.
+NYTimes-iOS - 🗽 NY Times is an Minimal News 🗞 iOS app 📱 built to describe the use of SwiftSoup and CoreData with SwiftUI🔥
+Navigathena - Screen navigation framework for .NET and Unity.
+Notify - 📝 Notify is a simple note application build to demonstrate the use of clean MVVM Architecture with Jetpack Compose and Material-3 guidelines along with some Modern Android development tools.
+NotyKT - 📒 NotyKT is a complete 💎Kotlin-stack (Backend + Android) 📱 application built to demonstrate the use of Modern development tools with best practices implementation🦸.
+Opulence - A simple, secure, and scalable PHP application framework
+PHP-DI - The dependency injection container for humans
+PLoop - Prototype Lua object-oriented program system and frameworks.
+Pimple - A small PHP dependency injection container
+PopKorn - DI can be simple. Forget about modules and components. Just use it!
+PreferenceRoom - :truck: Android processing library for managing  SharedPreferences persistence efficiently and structurally.
+Prism.Avalonia - Prism Avalonia UI framework. Super charge your cross-platform apps with IoC, navigation, and more! Sponsored by Suess Labs. Prism is based on Microsoft patterns and practices.
+ProfessionalCSharp7 - Code samples for the book Professional C# 7 and .NET Core 2.0 (with updates for 2.1), Wrox Press
+Pure - Pure DI in Swift
+Pure.DI - Pure DI for .NET
+QuickLib - Quick development library (AutoMapper, LinQ, IOC Dependency Injection, MemoryCache, Scheduled tasks, Json and Yml Config and Options pattern, Serializers, etc) with crossplatform support for Delphi/Firemonkey (Windows,Linux,OSX/IOS/Android) and freepascal (Windows/Linux).
+Quotes-app - Tinder for your positive thoughts.
+Ray.Di - A dependency injection framework for PHP
+Reflex - Minimal dependency injection framework for Unity
+RxGithub - An example of MVVM using RxSwift and Swinject (DI)
+SafeDI - Compile-time-safe dependency injection for Swift without the boilerplate
+Scrutor - Assembly scanning and decoration extensions for Microsoft.Extensions.DependencyInjection
+SecurePropertyStorage - Helps you define secure storages for your properties using Swift property wrappers.
+Senparc.CO2NET - Base Common Library, support for.NET Framework &.NET Core
+ServiceContainerExtension - :radio: Allows to declare own services inside Behat container without writing an extension.
+ServiceScan.SourceGenerator - Assembly scanning source generator for Microsoft.Extensions.DependencyInjection
+SimpleInjector - An easy, flexible, and fast Dependency Injection library that promotes best practice to steer developers towards the pit of success.
+Solitaire - Solitaire card game made in Unity using MVP, dependency injection, reactive and asynchronous programming.
+Swift-MVVMC-Demo - Sample iOS application in Swift presenting MVVM-C architecture
+SwiftDI - SwiftDI the new way to use your dependency in Swift 5.1
+Swinject - Dependency injection framework for Swift with iOS/macOS/Linux
+SwinjectAutoregistration - Swinject extension to automatically register your services
+SwinjectMVVMExample - An example to use Swinject in MVVM architecture with ReactiveCococa
+SwinjectStoryboard - Swinject extension for automatic dependency injection via Storyboard
+TVToday - iOS TV Shows app with TMDb Api. Async-await, MVVM + Coordinator. Modular Architecture. Swift Package Manager
+UniDi - Dependency Injection for Unity
+UnityStarter - Production-ready modular Unity framework: UE-inspired Gameplay Ability System, zero-GC core, HybridCLR hot-update, Luban config pipeline, data-driven build & atlas workflows. DI-friendly, deterministic, cross-platform, CI-ready. 生产级模块化 Unity 框架：类虚幻引擎 GAS 玩法能力系统 · 零 GC 核心 · HybridCLR 热更新 · Luban 配置管线 · 数据驱动构建与图集工作流。DI 友好 · 确定性构建 · 跨平台 · CI 就绪。
+UpcomingMovies - Movies app written in Swift 5 using the TMDb API and demonstrating Clean Architecture, Dependency Injection, MVVM and Coordinators.
+VContainer - The extra fast, minimum code size, GC-free DI (Dependency Injection) library running on Unity Game Engine.
+VitalRouter - A fast, zero-allocation, in-memory messaging library. Declarative async pipeline with source generator for Unity and .NET.
+WPPlugin - Boilerplate for WordPress plugin using autoload, coding standard, webpack, PHP/JS tests, etc.
+ZIKRouter - Interface-oriented router for discovering modules, and injecting dependencies with protocol in Objective-C and Swift.
+abidria-api
+activej - ActiveJ is an alternative Java platform built from the ground up. ActiveJ redefines core, web and high-load programming in Java, providing simplicity, maximum performance and scalability
+agentframework - An elegant & efficient TypeScript metaprogramming API to build software agents
+airframe - Essential Building Blocks for Scala
+android-clean-architecture - Showcasing a Clean Architecture approach from our Android applications framework!
+android-dagger2-example - This project implements the dagger 2 in android for dependency injection
+angular-awesome-list - Список ресурсов по Angular на русском
+ape-volo-admin - 🚀 Ape-Volo-Admin — 基于 .NET 10、Vue 3、TypeScript 与 SqlSugar 的企业级后台开发框架，集成身份认证、RBAC 授权与数据权限，开箱即用，让开发更专注于业务。
+aphiria - A simple, extensible REST API framework for PHP
+apk-dependency-graph - Android class dependency visualizer. This tool helps to visualize the current state of the project.
+aspnetcore.ntier - .NET Core N-Tier architecture Web Api sample project.
+autumn - Dependency Injection framework for OneScript
+avaje-inject - Dependency injection via source code generation
+awesome-dependency-injection-in-python - A curated list of awesome things related to dependency inversion / dependency injection in Python. (Contributions welcomed).
+awesome-typescript-examples - ✨ Awesome TypeScript Examples with complete show cases of how to take advantage of the language potential.
+awilix - Extremely powerful Inversion of Control (IoC) container for Node.JS
+awilix-express - Awilix helpers/middleware for Express
+awilix-koa - Awilix helpers/middleware for Koa 2
+bootique - Bootique is a minimally opinionated platform for modern runnable Java apps.
+bottlejs - A powerful dependency injection micro container for JavaScript applications
+brandi - The dependency injection container powered by TypeScript.
+bunja - State Lifetime Manager
+bunshi - Molecule pattern for jotai, valtio, zustand, nanostores, xstate, react and vue
+cgp - Context-Generic Programming (CGP): a language extension for Rust, with pluggable trait implementations at compile-time.
+clean-structured-project - Clean structured ASP.NET Core web project, follows the Clean Architecture principles, SOLID design principles, and implements the Dependency Injection, Repository, and Unit of Work design pattern, and utilizes Entity Framework Core for data access.
+coldbox-platform - A modern, fluent and conventions based HMVC framework for BoxLang and CFML
+container - A lightweight yet powerful IoC dependency injection container for the Go programming language
+container - Small but powerful dependency injection container
+container-ioc - Inversion of Control  container & Dependency Injection for Javascript and Node.js apps powered by Typescript.
+cpp-effects - Effect handlers in C++
+dagger-android-injection - Sample project explains Dependency Injection in Android using dagger-android framework.
+daggraph - Dagger dependency graph generator for Android Developers
+datakernel - Alternative Java platform, built from the ground up - with its own async I/O core and DI. Ultra high-performance, simple and minimalistic - redefines server-side programming, web-development and highload!
+declex - DecleX - Declarative Framework for Android, easier and faster coding.
+deepkit - modular high-performance TypeScript framework
+dext - Dext - Modern Full Stack Framework for Delphi
+di - C++14 Dependency Injection library
+di - Dependency injection container in go (golang)
+di - PSR-11 compatible DI container and injector
+di - Simple and yet powerful Dependency Injection for Go
+di - 一个简易版本的Go依赖注入实现
+di - 💎 Flexible, compiled and full-featured Dependency Injection Container with perfectly usable autowiring and support for all new PHP 8 features.
+di - 🛠 A full-featured dependency injection container for go programming language.
+di-singleton - Type-safe dependency injection singleton wrapper with lazy init and generic constructor support
+di-wise - 🧙‍♀️ Lightweight and flexible dependency injection library for JavaScript and TypeScript, w/wo ECMAScript decorators.
+didi - Dependency Injection for JavaScript
+dig - A reflection based dependency injection toolkit for Go.
+dingo - Generated dependency injection containers in go (golang)
+dingo - Go Dependency Injection Framework
+dingo - 🐺 Easy, fast and type-safe dependency injection for Go.
+dinoloop - Rest API framework built on top of expressjs powered by Typescript.
+diod - A very opinionated inversion of control (IoC) container and dependency injector for Typescript, Node.js or browser apps.
+dioma - Elegant dependency injection container for vanilla JavaScript and TypeScript
+disco - PSR-11 compatible Dependency Injection Container for PHP.
+dishka - Cute dependency injection (DI) framework for Python with agreeable API and everything you need
+ditox - Dependency injection for modular web applications
+diwire - 🔌 Extremely fast, type-safe dependency injection for Python with auto-wiring, scopes, async factories, and zero deps!
+droidparts
+dry-auto_inject - Container-agnostic constructor injection mixin
+dry-system - Application framework with state management and built-in dependency injection support
+effect - Build production-ready applications in TypeScript
+esim - 微服务应用框架
+fastapi-class - provides a class-based View decorator to help reduce the amount of boilerplate necessary when developing related routes. ✨🚀
+fastapi-clean-example - Practical Clean Architecture backend example built with FastAPI. No stateful globals (DI), low coupling (DIP), tactical DDD, CQRS, proper UoW usage. REST API, per-route error handling, session-based auth, contextual RBAC. Bundled with extensive docs and modern tooling
+fastapi-injectable - A seamless solution for using FastAPI's dependency injection system outside of route handlers, enabling painless reuse of dependencies in CLI tools, background tasks, and other non-HTTP contexts.
+fastify-decorators - Set of Typescript decorators to build Fastify server with controllers, services and hooks
+flamego - The modular Go framework for composable systems
+flamingo - Flamingo Framework and Core Library. Flamingo is a go based framework to build pluggable applications. Focus is on clean architecture, maintainability and operation readiness.
+flask_restapi_clean_architecture - A Clean Architecture Practice with Flask REST API
+flutter_boilerplate - A boilerplate project created in flutter using Bloc, Retrofit and gen code packages
+flutter_boilerplate_project - A boilerplate project created in flutter using MobX and Provider.
+foal - Full-featured Node.js framework 🚀
+frint - Modular JavaScript framework for building scalable and reactive applications
+fx - A dependency injection based application framework for Go.
+getx - Open screens/snackbars/dialogs/bottomSheets without context, manage states and inject dependencies easily with Get.
+go-argmapper - A runtime dependency-injection library for Go that supports automatically chaining conversion functions to reach desired input and output types.
+go-clean-template - Clean Architecture template for Golang services
+go-coffeeshop - ☕ A practical event-driven microservices demo built with Golang. Nomad, Consul Connect, Vault, and Terraform for deployment
+go-echo-templ-htmx - Go/Echo+Templ+Htmx: Full stack application using Golang's Echo framework & Templ templating language with user session management + CRUD to a SQLite database (To Do List) and HTMX in the frontend
+go-project-sample - Introduce the best practice experience of Go project with a complete project example.通过一个完整的项目示例介绍Go语言项目的最佳实践经验.
+go-spring - 🔥 [released] 基于 IoC 的 IDLs-First 的 Go 后端一站式开发框架 ( All-in-One Development Framework on IoC and IDLs-First for Go ) 🚀
+go-vertical-slice-template - A Golang boilerplate template, based on Vertical Slice Architecture and CQRS pattern with using Echo, Gorm, Zap, Viper, Go-MediatR for CQRS and Dig for Dependency Injection.
+go-web - A Golang framework for build microservices.
+gone - 🚀 Gone - A Lightweight Dependency Injection Framework for Go | Tag-based Auto Injection | Supports Config Center/Lifecycle Management | Provides Rich Ecosystem Components and Scaffolding Tool
+gongular - A different approach to Go web frameworks
+gontainer - Simple but powerful dependency injection container for Go projects!
+grafter - Grafter is a library to configure and wire Scala applications
+graphql-modules - Enterprise Grade Tooling For Your GraphQL Server
+hiboot - hiboot is a high performance web and cli application framework with dependency injection support
+hll-wp-therouter-android - A framework for assisting in the renovation of Android componentization(帮助 App 进行组件化改造的动态路由框架)
+hll-wp-therouter-ios - A framework for assisting in the renovation of iOS componentization
+holu - Holu is a Node.js-based web framework designed for building highly extensible and fast applications. Has official modules for REST and tRPC.
+hyperf - 🚀 A coroutine framework that focuses on hyperspeed and flexibility. Building microservice or middleware with ease.
+iOSSampleApp - Sample iOS app demonstrating Coordinators, Dependency Injection, MVVM, Binding
+iQuePhoto - Android Image Editor Application.
+inject.dart - Compile-time dependency injection for Dart and Flutter
+injectable - Python Dependency Injection for Humans™
+injection-js - Dependency injection library for JavaScript and TypeScript in 5.1K. It is an extraction of the Angular's ReflectiveInjector which means that it's well designed, feature complete, fast, reliable and well tested.
+injector - Python dependency injection framework, inspired by Guice
+injekt - Next-gen Dependency Injection for Kotlin (WIP)
+inversify-express-example - The official express + inversify+ inversify-express-utils examples
+inversify-express-utils - Some utilities for the development of Express application with InversifyJS
+inversify-react - Components and decorators to connect react with inversify.
+ioc - :unicorn: lightweight (<1kb) inversion of control javascript library for dependency injection written in typescript
+iris - The fastest HTTP/2 Go Web Framework. New, modern and easy to learn. Fast development with Code you control. Unbeatable cost-performance ratio :rocket:
+iti - ~1kB Dependency Injection Library for Typescript and React with a unique support of async flow
+izumi - Productivity-oriented collection of lightweight fancy stuff for Scala toolchain
+jab - C# Source Generator based dependency injection container implementation.
+java-spring-best-practices - A repository dedicated to showcasing best practices in Java and Spring through concise code snippets.
+joist - A small (~2kb) library to help with the creation of web components and web component based applications
+jsonargparse - Minimal effort CLIs derived from type hints and parse from command line, config files and environment variables
+kangaru - 🦘 A dependency injection container for C++11, C++14 and later
+kapsule - Minimalist Kotlin dependency injection
+katana - Lightweight, minimalistic dependency injection library for Kotlin & Android
+keelith - A production-oriented Go framework for distributed applications with explicit lifecycle, transport, governance, observability, and contract-first tooling.
+kessoku - Next-generation google/wire with parallel dependency injection for Go
+kink - Dependency injection container made for Python
+kiwi - A simple compile-time dependency injection library for Dart and Flutter
+kod - A generics based dependency injection application framework for Go, supporting aspect oriented programming based on interceptors
+koin - Koin - pragmatic dependency injection for Kotlin & Kotlin Multiplatform. Koin DSL or Koin Annotations (JSR-330), compile safe with the Koin Compiler Plugin.
+koin-annotations - Koin Annotations KSP processor (koin-ksp-compiler), deprecated. Koin Annotations now ship with Koin and are compiled by the Koin Compiler Plugin.
+koin-samples - KOIN - a concise and pragmatic dependency injection framework for Kotlin -- #Samples
+kotlin-inject - Dependency injection lib for kotlin
+kotlin-inject-anvil - Extensions for the kotlin-inject dependency injection framework
+lagom - 📦 Autowiring dependency injection container for python 3
+laminas-servicemanager - Factory-Driven Dependency Injection Container
+last_fm - A simple app to demonstrate a testable, maintainable, and scalable architecture for flutter. flutter_bloc, get_it, hive, and REST API are some of the tech stacks used in this project.
+lightsaber - Compile time dependency injection framework for JVM languages. Especially for Kotlin.
+lld-parking-lot - Repository for low level design solution of parking lot
+lodjs - JavaScript模块加载器，基于AMD。迄今为止，对AMD理解最好的实现。
+loom-sdk - The Enterprise Runtime Orchestrator for Node.js. A deterministic runtime foundation for building scalable, event-driven microservices. Enforces explicit dependency injection, managed lifecycles, and architectural primitives (Event-driven Architecture, Long-Run Apps, Serverless Functions, Api Rest Architecture) for professional Node.js ecosystems.
+loopback-next - LoopBack makes it easy to build modern API applications that require complex integrations.
+macwire - Zero-cost, compile-time, type-safe dependency injection library.
+magnet - Dependency injection library for modular Android applications
+mandarinets - Mandarine.TS is a typescript, decorator-driven framework that allows you to create server-side applications. Mandarine.TS provides a range of built-in solutions such as Dependency Injection, Components, ORM and more. Under its umbrella, Mandarine.TS has 4 modules: Core, Data, Security and MVC, these modules will offer you the requirements to build a Mandarine-powered application.
+metro - A multiplatform, compile-time dependency injection framework for Kotlin
+modulation - Modulation - explicit dependency management for Ruby
+momentum - MVC pattern for flutter. Works as state management, dependency injection and service locator.
+monorepo - A powerful and lightweight inversion of control container for JavaScript & Node.js apps powered by TypeScript.
+mortar - Mortar is a GO framework/library for building gRPC (and REST) web services.
+needle-di - A lightweight, type-safe Dependency Injection (DI) library for JavaScript and TypeScript projects
+nestjs-stripe - Provides an injectable Stripe client to nestjs modules
+no-framework-tutorial - A small tutorial to show how to create a PHP application without a framework.
+node-dependency-injection - The NodeDependencyInjection component allows you to standarize and centralize the way objects are constructed in your application.
+node-express-modular-architecture - 🚀 A modular folder structure for developing highly scalable and maintainable  APIs in nodejs using express.
+nodejs-api-showcase - A Node.js App Architecture showcase  heavily influenced by the Clean Architecture and Hexagonal Architecture, using MongoDB.
+nodejs-boilerplate - Clean Architecture for node.js projects (Typescript + Express + TypeORM + Typedi)
+nodejs-repository-pattern-and-ioc - WIP: 🛠 This is a boilerplate for Node.JS, Express.JS, and MongoDB based web application that takes advantage of repository pattern and dependency injection.
+obsidian - Dependency injection library for TypeScript and React applications
+py-clean-arch - A Python implementation of Clean Architecture, inspired by Uncle Bob's book
+python-dependency-injector - Dependency injection framework for Python
+python-injection - Dead-simple dependency injection framework for Python.
+react-ioc - Hierarchical Dependency Injection with new React 16 Context API
+react-magnetic-di - Dependency injection and replacement for Javascript and React components/hooks
+react-native-clean-architecture - 🧅 A React Native scaffold with a clean architecture that is easy to understand.
+reactant - A framework for building React applications
+redi - 💉 A dependency injection library for TypeScript & JavaScript, along with a binding for React.
+repluggable - Pluggable micro frontends in React+Redux apps
+reto - Flexible and efficient React Store with hooks.
+rewire - Dependency injection for Elixir. Zero code changes required.
+rewiremock - The right way to mock dependencies in Node.js or webpack environment.
+rodi - Implementation of dependency injection for Python 3
+rutis - A plugin runtime for software that iterates on itself — the substrate where agents write, swap and hot-reload their own plugins in Rust, TypeScript, Python and Go, across processes and machines.
+sactive-web - :rocket: A dependency injection web framework for Node.js.
+scabbard - 🗡 A tool to visualize Dagger 2 dependency graphs
+scaldi - Lightweight Scala Dependency Injection Library
+service-pattern-go - Simple clean Go REST API architecture with dependency injection and mocking example, following SOLID principles.
+solid-services - Solid.js library adding a services layer for global shared state.
+solidbook - Book about the SOLID principles and object-oriented software design.
+spine - A production-ready Go web framework built for speed, simplicity, and enterprise scale.
+stampit - OOP is better with stamps: Composable object factories.
+stashbox - A lightweight, fast, and portable dependency injection framework for .NET-based solutions.
+states_rebuilder - a simple yet powerful state management technique for Flutter
+svcs - A Flexible Service Locator for Python.
+swift-dependencies - A dependency management library inspired by SwiftUI's "environment."
+swift-dependencies-additions - More dependencies for `swift-dependencies`
+swiftui-atom-properties - ⚛️ Atomic approach state management and dependency injection for SwiftUI
+sword - 🗡️ A compile time dependency injection library for Swift
+syrinj - Simpler dependency injection for Unity3D
+testdeck - Object oriented testing
+that-depends - Simple, typed dependency-injection framework for Python
+today-infrastructure - :sparkles: A Java library for applications software infrastructure
+tokamak - Web framework for Zig that leverages dependency injection for clean, modular application development.
+toothpick - A scope tree based Dependency Injection (DI) library for Java / Kotlin / Android.
+transfuse - :syringe: Transfuse - A Dependency Injection and Integration framework for Google Android
+ts-mock-imports - Intuitive mocking library for Typescript class imports
+tsed - :triangular_ruler:  Ts.ED is a Node.js and TypeScript framework on top of Express to write your application with TypeScript (or ES6). It provides a lot of decorators and guideline to make your code more readable and less error-prone. ⭐️ Star to support our work!
+tst-reflect - Advanced TypeScript runtime reflection system
+tsyringe - Lightweight dependency injection container for JavaScript/TypeScript
+typedi - Simple yet powerful dependency injection tool for JavaScript and TypeScript.
+typescript-ioc - A Lightweight annotation-based dependency injection container for typescript.
+typhoon - Powerful dependency injection for Objective-C ✨✨ (https://github.com/appsquickly/pilgrim is the pure Swift successor to Typhoon!!)✨✨
+typhoon-example - An example application built with Typhoon dependency injection framework.
+uicomponents - A small front-end framework for Unity's UIToolkit powered by code generation.
+ulfberht - 🗡️ A small but powerful & opinionated DI library. Written in Kotlin, and powered by annotation processing.
+unit - A unit testing framework for TypeScript backends working with inversion of control and dependency injection
+unity - This repository contains all relevant information about Unity Container suit
+vanilla-di-manifesto - We love DI, but we don't use any DI libraries. Why?
+vue3-oop - 使用类和依赖注入写vue组件
+web-api-project - Explore a meticulously crafted ASP.NET Core Web API, featuring Security Identity, JWT, Unit Testing, and API Versioning. This repository embodies best coding practices, delivering a clean, efficient, and scalable solution.
+whetstone - Whetstone is a dependency injection framework for Android that greatly simplifies working with Dagger 2 using all the powers of Anvil
+wire - Compile-time Dependency Injection for Go
+wire - Maintained Google Wire fork for compile-time dependency injection in Go, with generation caching, watch mode, and go tool support.
+wireup - Type-driven dependency injection for Python. Fail-fast validation, lifetimes, native integrations for FastAPI, Flask, Django, and more.
+xaml-code-experiences - A collection of the experiences I have collected during days of Xamarin and Wpf, while following the MVVM design pattern.
+yatagan - Dependency Injection framework based on Google's Dagger2 API, optimized for fast builds and for managing large graphs with optional dependencies
+yokai - Simple, modular, and observable Go framework for backend applications.
+youtube-projects - These are project resources for the live YouTube lectures. Includes dependency injection, git internals, code reviews and the system design contest.
+yoyogo - 🦄🌈 YoyoGo is a simple, light and fast , dependency injection based micro-service framework written in Go. Support Nacos ,Consoul ,Etcd ,Eureka ,kubernetes.
+zedux - :zap: A Molecular State Engine for React

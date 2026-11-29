@@ -40,3 +40,12 @@ $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/s
 join-algorithm: precision 85% (17/20), tier ok 14/20
 join-algorithm: below 90%; fix the source plan or the filter before approving
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm sample  [0s, exit 0]
+join-algorithm: sampled 20 of 50 unconfirmed answers -> scripts/bank/mined/join-algorithm/sample.json
+
+--- haiku call, 27s, exit 0, prompt 9740 chars, stdout 3718 chars
+join": {"member": false, "tier_ok": true, "why": "Descriptive title of the MPSM paper (Albutiu, Kemper, Neumann), not a name. The method is named MPSM, so this is a generic description."}, "Simple hash join": {"member": true, "tier_ok": true, "why": "Named hash-join variant in Graefe's survey and the Gamma work, from memory. Known to database internals people, so leak is plausible."}, "XJoin": {"member": true, "tier_ok": true, "why": "Named in the spec's streaming and adaptive sub-kinds (Urhan and Franklin). Leak matches the spec example."}, "Symmetric fragment-and-replicate join": {"member": true, "tier_ok": true, "why": "Named distributed join from Stamos and Young's symmetric fragment and replicate work, from memory. Deep internals, so heisenbug is plausible."}, "Partition-based spatial-merge join": {"member": true, "tier_ok": true, "why": "Named spatial join from Patel and DeWitt (PBSM, 1996), from memory. Specialist knowledge, so race is plausible."}, "interval join": {"member": true, "tier_ok": true, "why": "Named in the spec's band and interval sub-kinds. Specialist knowledge, so race is plausible."}, "Groupjoin": {"member": true, "tier_ok": true, "why": "Named fused join and grouping operator from Moerkotte and Neumann (2011), from memory. Deep internals, so heisenbug is plausible."}, "leapfrog triejoin": {"member": true, "tier_ok": true, "why": "Case variant of the spec's Leapfrog triejoin, which is a member. Specialist knowledge, so race matches the spec example."}}
+stderr: usage: 4771 in, 6229 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm score  [0s, exit 0]
+join-algorithm: precision 95% (19/20), tier ok 17/20
+

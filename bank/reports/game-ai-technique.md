@@ -1,20 +1,32 @@
 # Scoring report
 
-No scoring report was written for game-ai-technique.
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+## game-ai-technique
+
+5 candidates; 2 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| behavior selection algorithm | 0 | 3 | 0 | 0.40 | race | judge | race | — |
+| any-angle path planning | 0 | 26 | 6 | 0.40 | leak | counts | race | — |
+| move ordering | 0 | 13 | 4 | 0.40 | leak | counts | leak | — |
+| 0x88 board representation ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Recast/Detour ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: a*, alpha-beta pruning, aspiration window, b*, behaviour tree, benson's algorithm, bitboard, contraction hierarchies, dijkstra's algorithm, endgame tablebase, expectiminimax, finite state machine, flocking, floyd-warshall algorithm, gaddag, goal-oriented action planning, ida*, jump point search, killer heuristic, late move reductions, minimax, monte carlo tree search, navmesh, negamax, nnue, null-move heuristic, principal variation search, probabilistic roadmap, proof-number search, q-learning, quiescence search, rapidly exploring random tree, reinforcement learning, sma*, theta*, transposition table, utility ai, wavefront expansion, zobrist hashing
 
 ## game-ai-technique
 _Name a game AI technique_
 
 Works on my machine:
-- [ ] utility AI
-- [ ] goal-oriented action planning
-- [ ] hierarchical task network
 - [ ] other: 
 
 Bit Flip:
-- [ ] flocking
-- [ ] hierarchical task network
-- [ ] goal-oriented action planning
 - [ ] other: 
 
 ```
@@ -23,14 +35,14 @@ Bit Flip:
 
 | stage | status | seconds |
 |---|---|---|
-| plan | done | 66 |
-| harvest | done | 0 |
-| filter | done | 29 |
+| plan | done | 34 |
+| harvest | done | 1 |
+| filter | done | 44 |
 | compare | done | 0 |
-| escalate | done | 21 |
-| merge | failed | 0 |
-| obvious | pending |  |
-| recall | pending |  |
+| escalate | done | 0 |
+| merge | done | 1 |
+| obvious | done | 0 |
+| recall | failed | 4 |
 | dupes | pending |  |
 | links | pending |  |
 | precision | pending |  |
@@ -40,15 +52,9 @@ Bit Flip:
 _Name a game AI technique_
 
 Works on my machine:
-- [ ] utility AI
-- [ ] goal-oriented action planning
-- [ ] hierarchical task network
 - [ ] other: 
 
 Bit Flip:
-- [ ] flocking
-- [ ] hierarchical task network
-- [ ] goal-oriented action planning
 - [ ] other: 
 
 ```
@@ -57,92 +63,26 @@ Bit Flip:
 
 | stage | status | seconds |
 |---|---|---|
-| plan | done | 66 |
-| harvest | done | 0 |
-| filter | done | 29 |
+| plan | done | 34 |
+| harvest | done | 1 |
+| filter | done | 44 |
 | compare | done | 0 |
-| escalate | done | 21 |
-| merge | failed | 2 |
-| obvious | pending |  |
-| recall | pending |  |
+| escalate | done | 0 |
+| merge | done | 1 |
+| obvious | done | 0 |
+| recall | failed | 0 |
 | dupes | pending |  |
 | links | pending |  |
 | precision | pending |  |
 | report | pending |  |
 
-## game-ai-technique
-_Name a game AI technique_
+## Precision sample
 
-Works on my machine:
-- [ ] GOAP
-- [ ] Monte Carlo tree search
-- [ ] utility AI
-- [ ] other: 
-
-Bit Flip:
-- [ ] Detour
-- [ ] Rete
-- [ ] counterfactual regret minimisation
-- [ ] other: 
-
-```
-
-### Stage timings
-
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 57 |
-| harvest | done | 0 |
-| filter | done | 30 |
-| compare | done | 0 |
-| escalate | done | 28 |
-| merge | failed | 0 |
-| obvious | pending |  |
-| recall | pending |  |
-| dupes | pending |  |
-| links | pending |  |
-| precision | pending |  |
-| report | pending |  |
-
-## game-ai-technique
-_Name a game AI technique_
-
-Works on my machine:
-- [ ] GOAP
-- [ ] Monte Carlo tree search
-- [ ] utility AI
-- [ ] other: 
-
-Bit Flip:
-- [ ] Detour
-- [ ] Rete
-- [ ] counterfactual regret minimisation
-- [ ] other: 
-
-```
-
-### Stage timings
-
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 57 |
-| harvest | done | 0 |
-| filter | done | 30 |
-| compare | done | 0 |
-| escalate | done | 28 |
-| merge | failed | 0 |
-| obvious | pending |  |
-| recall | pending |  |
-| dupes | pending |  |
-| links | pending |  |
-| precision | pending |  |
-| report | pending |  |
+20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-11-29 07:39 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage merge failed: game-ai-technique: only 7 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest**
+Generated 2026-11-29 15:51 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/game-ai-technique.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -151,23 +91,28 @@ Needs a human look:
 
 | gate | result | detail |
 |---|---|---|
-| filter kept | PASS | pass A kept 6, pass B kept 1 of 156 harvested lines |
-| answer count | WARN | 0 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | WARN | 0 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+| filter kept | PASS | pass A kept 5, pass B kept 5 of 239 harvested lines |
+| obvious coverage | PASS | 11/11 obvious answers accepted |
+| head recall | PASS | 60/60 real probe answers playable (100%); 0 Inbox-only, 0 added to the Inbox; misses:  (design/recall/game-ai-technique-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | PASS | 49/87 answers have a verified link (56%); prompt link yes |
+| precision | PASS | 20/20 sampled answers are members (100%), 19/20 with acceptable tier |
+| answer count | PASS | 87 tiered answers (roadmap admission test: at least 40) |
+| picks (owner) | PASS | 1 Bit Flip, 2 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 0 | 0 |
-| Works on my machine | 0 | 0 |
-| Null pointer exception | 0 | 0 |
-| Memory leak | 0 | 0 |
-| Race condition | 0 | 0 |
-| Heisenbug | 0 | 0 |
-| Bit Flip | 0 | 0 |
+| Off-by-one | 7 | 7 |
+| Works on my machine | 2 | 0 |
+| Null pointer exception | 11 | 11 |
+| Memory leak | 18 | 18 |
+| Race condition | 28 | 28 |
+| Heisenbug | 20 | 20 |
+| Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 7.
+Inbox (never accepted in play): 0.
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -178,15 +123,9 @@ Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose
 _Name a game AI technique_
 
 Works on my machine:
-- [ ] Rete
-- [ ] blackboard architecture
-- [ ] potential fields
 - [ ] other: 
 
 Bit Flip:
-- [ ] counterfactual regret minimisation
-- [ ] neuroevolution
-- [ ] navigation mesh
 - [ ] other: 
 
 ```
@@ -196,14 +135,14 @@ Bit Flip:
 | stage | status | seconds |
 |---|---|---|
 | plan | done | 34 |
-| harvest | done | 0 |
-| filter | done | 24 |
+| harvest | done | 1 |
+| filter | done | 44 |
 | compare | done | 0 |
-| escalate | done | 8 |
-| merge | failed | 0 |
-| obvious | pending |  |
-| recall | pending |  |
-| dupes | pending |  |
-| links | pending |  |
-| precision | pending |  |
-| report | pending |  |
+| escalate | done | 0 |
+| merge | done | 1 |
+| obvious | done | 0 |
+| recall | done | 0 |
+| dupes | done | 0 |
+| links | done | 24 |
+| precision | done | 30 |
+| report | running |  |

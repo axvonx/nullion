@@ -41,3 +41,16 @@ The batch file does not contain GOAP, MCTS, utility AI, CFR or Rete, so their ev
 --- gemini via claude:claude-haiku-5-5 call, 8s, exit 0, prompt 4501 chars, stdout 1062 chars
 {"files": {"scripts/bank/mined/game-ai-technique/resolved-candidates.json": {"game-ai-technique": [{"name": "navigation mesh", "aliases": ["navmesh"], "judge": "npe", "why": "core movement structure, named by Recast/Detour"}, {"name": "Rete", "aliases": [], "judge": "race", "why": "rule-matching network for production rule systems"}, {"name": "blackboard architecture", "aliases": [], "judge": "leak", "why": "shared knowledge store for cooperating AI modules"}, {"name": "potential fields", "aliases": [], "judge": "race", "why": "steering by summed attractive and repulsive forces"}, {"name": "neuroevolution", "aliases": [], "judge": "leak", "why": "evolving neural network controllers with genetic methods"}, {"name": "counterfactual regret minimisation", "aliases": ["CFR"], "judge": "race", "why": "regret-based equilibrium solver for imperfect-information games"}, {"name": "Recast/Detour", "aliases": ["Detour"], "judge": "npe", "why": "Scope-listed navmesh library; named tooling"}]}, "scripts/bank/mined/game-ai-technique/resolved-aliases.json": {}}}
 stderr: usage: 5609 in, 1683 out
+--- gemini call, 3s, exit 3, prompt 4502 chars, stdout 0 chars
+
+stderr: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"595d42a3-e90f-4319-b158-aad0199a09ee-1-2008"}
+
+!!! attempt 1 failed: gemini exited 3: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"595d42a3-e90f-4319-b158-aad0199a09ee-1-2008"}
+--- gemini call, 20s, exit 0, prompt 4913 chars, stdout 270 chars
+kept: 7, low: 1, dropped: 2
+
+Wrote [resolved-candidates.json](file:///Users/axvon/nullion/scripts/bank/mined/game-ai-technique/resolved-candidates.json) and [resolved-aliases.json](file:///Users/axvon/nullion/scripts/bank/mined/game-ai-technique/resolved-aliases.json).
+
+

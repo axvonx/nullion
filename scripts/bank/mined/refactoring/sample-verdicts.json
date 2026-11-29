@@ -1,0 +1,102 @@
+{
+ "Remove Middle Man": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name; source line 'Remove Middle Man' in refs/fowler-refactorings.txt. Leak tier fits a specialist-known refactoring."
+ },
+ "Pull Up Field": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name; source line 'Pull Up Field'. Leak tier is plausible."
+ },
+ "Hide Delegate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name; source line 'Hide Delegate'. Leak tier is plausible."
+ },
+ "Replace Type Code with Subclasses": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name; source line 'Replace Type Code with Subclasses'. Race tier fits a specialist name."
+ },
+ "Replace Inheritance with Delegation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name; source line 'Replace Superclass with Delegate (also: Replace Inheritance with'. Leak tier is plausible."
+ },
+ "Replace Primitive with Object": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name listed in scope sub-kinds; source line 'Replace Primitive with Object (also: Replace Data Value with'. Leak tier is plausible."
+ },
+ "Extract Interface": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Memory (no source): named refactoring in Fowler's 1999 catalogue; no source line in the batch. Leak tier is plausible."
+ },
+ "Rename Variable": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named IDE refactoring in scope In list; source line 'Rename Variable'. Off-by-one tier fits."
+ },
+ "Extract Superclass": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name; source line 'Extract Superclass'. Leak tier is plausible."
+ },
+ "Replace Constructor with Factory Function": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name; source line 'Replace Constructor with Factory Function (also: Replace Constructor with'. Race tier fits."
+ },
+ "Inline Variable": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name and IDE menu term; source line 'Inline Variable (also: Inline Temp)'. Off-by-one tier fits."
+ },
+ "Replace Error Code with Exception": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name; source line 'Replace Error Code with Exception'. Leak tier is plausible."
+ },
+ "Replace Temp with Query": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name; source line 'Replace Temp with Query'. Leak tier is plausible."
+ },
+ "Remove Subclass": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler 2018 catalogue name; source line 'Remove Subclass (also: Replace Subclass with Fields)'. Race tier fits a specialist name."
+ },
+ "Pull Up Constructor Body": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name; source line 'Pull Up Constructor Body'. Race tier fits."
+ },
+ "Separate Query from Modifier": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name; source line 'Separate Query from Modifier'. Race tier is a little high but acceptable for a specialist name."
+ },
+ "Rename Field": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Fowler catalogue name; source line 'Rename Field'. Too common and obvious for the leak tier; closer to off-by-one."
+ },
+ "Extract Class": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Fowler catalogue name; source line 'Extract Class'. One of the most widely known refactorings, so npe tier is too hard."
+ },
+ "Move Statements into Function": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler 2018 catalogue name; source line 'Move Statements into Function'. Race tier fits."
+ },
+ "Replace Nested Conditional with Guard Clauses": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fowler catalogue name; source line 'Replace Nested Conditional with Guard Clauses'. Listed as an npe example in scope; tier fits."
+ }
+}

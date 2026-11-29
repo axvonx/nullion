@@ -1,50 +1,13 @@
 {
  "interconnect-topology": [
   {
-   "name": "bus",
-   "aliases": [
-    "bus topology"
-   ],
-   "judge": "off-by-one",
-   "evidence": "source: kernel: 6 bus topology",
-   "why": "shared-medium topology named in the scope's In list"
-  },
-  {
-   "name": "ring",
-   "aliases": [
-    "ring topology"
-   ],
-   "judge": "off-by-one",
-   "evidence": "source: kernel: 2 ring topology",
-   "why": "ring rung of the scope's sub-kinds"
-  },
-  {
-   "name": "star",
-   "aliases": [
-    "star topology"
-   ],
-   "judge": "off-by-one",
-   "evidence": "source: kernel: 2 star topology",
-   "why": "tree/hierarchy sub-kind named in the scope's In list"
-  },
-  {
-   "name": "tree",
-   "aliases": [
-    "tree topology"
-   ],
-   "judge": "off-by-one",
-   "evidence": "source: kernel: 7 tree topology",
-   "why": "generic tree family, listed in the scope's examples"
+   "name": "Switched mesh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia Category:Network topology (article titles): \"Switched mesh\"",
+   "why": "named switch-fabric mesh topology with its own article in the topology category"
   }
  ],
- "womm_candidates": [
-  "ring",
-  "star",
-  "bus"
- ],
- "bitflip_candidates": [
-  "tree",
-  "bus",
-  "star"
- ]
+ "womm_candidates": [],
+ "bitflip_candidates": []
 }

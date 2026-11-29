@@ -1,0 +1,27 @@
+--- haiku call, 37s, exit 0, prompt 3973 chars, stdout 7420 chars
+liases": ["jaywalking"], "sub_kind": "Domain smells", "depth": "deep"},
+{"name": "Poltergeist", "aliases": ["Poltergeists"], "sub_kind": "Folk and anti-pattern smells", "depth": "deep"},
+{"name": "Big Ball of Mud", "aliases": ["BBoM", "Big Ball of Mud"], "sub_kind": "Folk and anti-pattern smells", "depth": "deep"},
+{"name": "Input Kluge", "aliases": ["input kluge"], "sub_kind": "Folk and anti-pattern smells", "depth": "deep"},
+{"name": "Jumble", "aliases": ["jumble"], "sub_kind": "Folk and anti-pattern smells", "depth": "deep"},
+{"name": "Continuous Obsolescence", "aliases": ["continuous obsolescence"], "sub_kind": "Folk and anti-pattern smells", "depth": "deep"},
+{"name": "Ravioli Code", "aliases": ["ravioli code"], "sub_kind": "Folk and anti-pattern smells", "depth": "deep"},
+{"name": "Lasagna Code", "aliases": ["lasagna code"], "sub_kind": "Folk and anti-pattern smells", "depth": "deep"},
+{"name": "Anemic Domain Model", "aliases": ["Anemic Model", "anemic domain model"], "sub_kind": "Folk and anti-pattern smells", "depth": "deep"},
+{"name": "Inner-Platform Effect", "aliases": ["Inner Platform Effect", "inner-platform effect"], "sub_kind": "Folk and anti-pattern smells", "depth": "deep"},
+{"name": "Reinvent the Wheel", "aliases": ["Reinventing the Wheel", "reinvent the wheel"], "sub_kind": "Folk and anti-pattern smells", "depth": "deep"},
+{"name": "Hard Code", "aliases": ["Hardcode", "hard code", "Hard-Coding"], "sub_kind": "Folk and anti-pattern smells", "depth": "deep"}
+]
+stderr: usage: 2729 in, 9981 out
+--- haiku call, 14s, exit 0, prompt 4515 chars, stdout 3890 chars
+heisenbug", "why": "A named SQL anti-pattern in Karwin's SQL Antipatterns."}, {"guess": "Index Shotgun", "member": true, "name": "Index Shotgun", "tier": "heisenbug", "why": "A named SQL anti-pattern in Karwin's SQL Antipatterns."}, {"guess": "Fear of the Unknown", "member": true, "name": "Fear of the Unknown", "tier": "heisenbug", "why": "A named SQL anti-pattern in Karwin's SQL Antipatterns."}, {"guess": "Ambiguous Groups", "member": true, "name": "Ambiguous Groups", "tier": "heisenbug", "why": "A named SQL anti-pattern in Karwin's SQL Antipatterns."}, {"guess": "Implicit Columns", "member": true, "name": "Implicit Columns", "tier": "heisenbug", "why": "A named SQL anti-pattern in Karwin's SQL Antipatterns."}, {"guess": "Metadata Tribbles", "member": true, "name": "Metadata Tribbles", "tier": "heisenbug", "why": "A named SQL anti-pattern in Karwin's SQL Antipatterns."}, {"guess": "Jaywalking", "member": true, "name": "Jaywalking", "tier": "heisenbug", "why": "A named SQL anti-pattern in Karwin's SQL Antipatterns."}, {"guess": "Big Ball of Mud", "member": true, "name": "Big Ball of Mud", "tier": "npe", "why": "A named anti-pattern in the AntiPatterns book and widely used folk term."}, {"guess": "Input Kluge", "member": true, "name": "Input Kluge", "tier": "heisenbug", "why": "A named developer anti-pattern in the AntiPatterns book."}, {"guess": "Jumble", "member": false, "name": "Jumble", "tier": "", "why": "Not a smell I can confirm as a named code smell or anti-pattern."}]
+stderr: usage: 3008 in, 3455 out
+--- haiku call, 8s, exit 0, prompt 4135 chars, stdout 921 chars
+[{"guess": "Ravioli Code", "member": true, "name": "Ravioli Code", "tier": "leak", "why": "A folk smell for code split into many small, loosely organised classes that are hard to follow, named alongside Lasagna Code in the Wikipedia spaghetti code article."}, {"guess": "Lasagna Code", "member": true, "name": "Lasagna Code", "tier": "leak", "why": "A folk smell for code with too many tightly stacked layers that each must be traversed, named in the Wikipedia spaghetti code article."}, {"guess": "Reinvent the Wheel", "member": true, "name": "Reinvent the Wheel", "tier": "npe", "why": "A named anti-pattern in the AntiPatterns literature and the Wikipedia anti-pattern list, meaning rewriting existing solved functionality."}, {"guess": "Hard Code", "member": true, "name": "Hard Code", "tier": "npe", "why": "A named anti-pattern on the Wikipedia list for embedding configuration or values directly in source code."}]
+stderr: usage: 2816 in, 1469 out
+--- haiku call, 3s, exit 0, prompt 4081 chars, stdout 211 chars
+[{"guess": "Jumble", "member": false, "name": "Jumble", "tier": null, "why": "Jumble is not a named code smell in Fowler and Beck's catalogue, the AntiPatterns books, the Wikipedia list, or common folk usage."}]
+stderr: usage: 2785 in, 241 out
+--- haiku call, 3s, exit 0, prompt 4081 chars, stdout 198 chars
+[{"guess": "Jumble", "member": false, "name": "Jumble", "tier": null, "why": "I don't know of Jumble as a named code smell in Fowler and Beck, the AntiPatterns books, or any published smell list."}]
+stderr: usage: 2785 in, 309 out

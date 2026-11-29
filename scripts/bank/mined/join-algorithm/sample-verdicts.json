@@ -2,101 +2,101 @@
  "hash join": {
   "member": true,
   "tier_ok": false,
-  "why": "Named in the scope's hash family and has a Wikipedia article. Scope example puts it at off-by-one, not npe."
+  "why": "Named in DuckDB and Spark sources and on Wikipedia. Textbook name that nearly everyone gives first, so off-by-one, not npe."
  },
  "Shuffle replicate nested loop join": {
   "member": true,
   "tier_ok": false,
-  "why": "Spark's shuffle-replicate nested-loop strategy (SHUFFLE_REPLICATE_NL) is a named engine method, recalled from memory with no source line. Spark-specialist knowledge fits race, not heisenbug."
+  "why": "Spark's shuffle-and-replicate nested loop join (SHUFFLE_REPLICATE_NL hint) is a named engine method, from memory with no source line. Spark-specific, so race fits better than heisenbug."
  },
  "Track join": {
   "member": true,
   "tier_ok": true,
-  "why": "Named in the Track join paper (Polychroniou et al., 2014) on distributed joins with minimal network traffic. Deep-internals tier fits."
+  "why": "Named distributed join from the Polychroniou, Raghavan and Ross SIGMOD 2014 paper, from memory. Research-level, so heisenbug is plausible."
  },
  "hybrid hash join": {
   "member": true,
   "tier_ok": true,
-  "why": "Named in the scope's hash family as a separate variant (DeWitt-era textbook name). npe fits. HHJ is only its abbreviation."
+  "why": "Named hash-family variant in the spec's sub-kinds. Well taught in database internals, so npe is plausible."
  },
  "reduce-side join": {
   "member": true,
   "tier_ok": true,
-  "why": "Named in the scope's distributed/MapReduce list (Hadoop docs). npe matches the map-side join example."
+  "why": "Named Hadoop join in the spec's sub-kinds. Widely known in MapReduce circles, so npe is plausible."
  },
  "broadcast nested-loop join": {
-  "member": false,
+  "member": true,
   "tier_ok": true,
-  "why": "The only source line is Spark's BroadcastNestedLoopJoinExec, a plan-node class name, which the scope's Out list excludes."
+  "why": "Spark's BroadcastNestedLoopJoinExec in the joins source directory. Engine-specialist knowledge, so race is plausible."
  },
  "band join": {
   "member": true,
   "tier_ok": true,
-  "why": "Named in the scope's band and interval family (DeWitt et al.). Leak matches the scope's example tier."
+  "why": "Named in the spec's band and interval sub-kinds (DeWitt et al.). Leak tier matches the spec example."
  },
  "Spatial hash join": {
   "member": true,
   "tier_ok": true,
-  "why": "Spatial hash-join is a named spatial join method from the literature (Lo and Ravishankar, 1996), recalled from memory with no source. Specialist tier fits."
+  "why": "Named spatial join method from Lo and Ravishankar's Spatial Hash-Joins (SIGMOD 1996), from memory. Specialist knowledge, so race is plausible."
  },
  "progressive merge join": {
   "member": true,
   "tier_ok": true,
-  "why": "Named in the scope's sort-based family (Dittrich et al.). Heisenbug matches the scope's example tier."
+  "why": "Named sort-based join in the spec (Dittrich et al.). Heisenbug matches the spec example."
  },
  "Bucket map join": {
   "member": true,
   "tier_ok": true,
-  "why": "Hive's named bucketed variant of the map-side join, recalled from Hive docs with no source. Leak is a reasonable tier for a systems-specialist name."
+  "why": "Named Hive join method (bucketed map join), from memory. Systems-person knowledge, so leak is plausible."
  },
  "Bucket shuffle join": {
   "member": true,
-  "tier_ok": false,
-  "why": "Named distributed join in the Doris/StarRocks docs, recalled from memory with no source. Engine-specialist knowledge fits race or leak better than heisenbug."
+  "tier_ok": true,
+  "why": "Named Apache Doris join method, from memory. Deep engine internals, so heisenbug is plausible."
  },
  "Product join": {
   "member": true,
   "tier_ok": true,
-  "why": "Teradata's named join execution method (a nested-loop-style product join), recalled from memory with no source. Race fits a specialist name."
+  "why": "Named Teradata join method, from memory. Specialist knowledge, so race is plausible."
  },
  "Massively parallel sort-merge join": {
-  "member": true,
-  "tier_ok": true,
-  "why": "Named in the MPSM paper (Albutiu, Kemper and Neumann, VLDB 2012) as a sort-based parallel join. Deep-internals tier fits."
- },
- "Simple hash join": {
   "member": false,
   "tier_ok": true,
-  "why": "A generic qualifier on hash join with no separate named method in any source, so it reads as a description rather than a name."
+  "why": "Descriptive title of the MPSM paper (Albutiu, Kemper, Neumann), not a name. The method is named MPSM, so this is a generic description."
+ },
+ "Simple hash join": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named hash-join variant in Graefe's survey and the Gamma work, from memory. Known to database internals people, so leak is plausible."
  },
  "XJoin": {
   "member": true,
   "tier_ok": true,
-  "why": "Named in the scope's streaming/adaptive family (Urhan and Franklin). Leak matches the scope's example tier."
+  "why": "Named in the spec's streaming and adaptive sub-kinds (Urhan and Franklin). Leak matches the spec example."
  },
  "Symmetric fragment-and-replicate join": {
   "member": true,
   "tier_ok": true,
-  "why": "Named in the Stamos and Young symmetric fragment-and-replicate paper (1993), recalled from memory with no source. Deep-research tier fits."
+  "why": "Named distributed join from Stamos and Young's symmetric fragment and replicate work, from memory. Deep internals, so heisenbug is plausible."
  },
  "Partition-based spatial-merge join": {
   "member": true,
   "tier_ok": true,
-  "why": "PBSM is named in Patel and DeWitt's 1996 paper as a spatial join method. Specialist tier fits."
+  "why": "Named spatial join from Patel and DeWitt (PBSM, 1996), from memory. Specialist knowledge, so race is plausible."
  },
  "interval join": {
   "member": true,
   "tier_ok": true,
-  "why": "Named in the scope's band and interval family. Specialist tier is plausible."
+  "why": "Named in the spec's band and interval sub-kinds. Specialist knowledge, so race is plausible."
  },
  "Groupjoin": {
   "member": true,
   "tier_ok": true,
-  "why": "Named in Moerkotte and Neumann's 2011 paper as a combined join and group-by operator. Deep-internals tier fits."
+  "why": "Named fused join and grouping operator from Moerkotte and Neumann (2011), from memory. Deep internals, so heisenbug is plausible."
  },
  "leapfrog triejoin": {
-  "member": false,
+  "member": true,
   "tier_ok": true,
-  "why": "Differs from the scope's 'Leapfrog triejoin' only by case, so it is an alias of that entry, not a new entry."
+  "why": "Case variant of the spec's Leapfrog triejoin, which is a member. Specialist knowledge, so race matches the spec example."
  }
 }

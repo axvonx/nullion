@@ -9,58 +9,153 @@
   },
   "harvest": {
    "status": "done",
-   "started": "2026-11-29T07:47:13+00:00",
+   "started": "2026-11-29T15:46:26+00:00",
    "seconds": 1,
-   "finished": "2026-11-29T07:47:14+00:00"
+   "finished": "2026-11-29T15:46:26+00:00"
   },
   "filter": {
    "status": "done",
-   "started": "2026-11-29T07:47:14+00:00",
-   "seconds": 22,
-   "finished": "2026-11-29T07:47:36+00:00"
+   "started": "2026-11-29T15:46:26+00:00",
+   "seconds": 70,
+   "finished": "2026-11-29T15:47:37+00:00"
   },
   "compare": {
    "status": "done",
-   "started": "2026-11-29T07:47:36+00:00",
+   "started": "2026-11-29T15:47:37+00:00",
    "seconds": 0,
-   "finished": "2026-11-29T07:47:36+00:00"
+   "finished": "2026-11-29T15:47:37+00:00"
   },
   "escalate": {
    "status": "done",
-   "started": "2026-11-29T07:47:36+00:00",
-   "seconds": 10,
-   "finished": "2026-11-29T07:47:46+00:00"
+   "started": "2026-11-29T15:47:37+00:00",
+   "seconds": 9,
+   "finished": "2026-11-29T15:47:45+00:00"
   },
   "merge": {
-   "status": "failed",
-   "started": "2026-11-29T07:47:46+00:00",
+   "status": "done",
+   "started": "2026-11-29T15:47:45+00:00",
+   "seconds": 6,
+   "finished": "2026-11-29T15:47:52+00:00"
+  },
+  "obvious": {
+   "status": "done",
+   "started": "2026-11-29T15:47:52+00:00",
+   "seconds": 12,
+   "finished": "2026-11-29T15:48:03+00:00"
+  },
+  "recall": {
+   "status": "done",
+   "started": "2026-11-29T15:48:03+00:00",
+   "seconds": 46,
+   "finished": "2026-11-29T15:48:50+00:00"
+  },
+  "dupes": {
+   "status": "done",
+   "started": "2026-11-29T15:48:50+00:00",
    "seconds": 0,
-   "error": "refactoring: only 6 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest"
+   "finished": "2026-11-29T15:48:50+00:00"
+  },
+  "links": {
+   "status": "done",
+   "started": "2026-11-29T15:48:50+00:00",
+   "seconds": 29,
+   "finished": "2026-11-29T15:49:18+00:00"
+  },
+  "precision": {
+   "status": "done",
+   "started": "2026-11-29T15:49:18+00:00",
+   "seconds": 17,
+   "finished": "2026-11-29T15:49:35+00:00"
+  },
+  "report": {
+   "status": "done",
+   "started": "2026-11-29T15:49:35+00:00",
+   "seconds": 0,
+   "finished": "2026-11-29T15:49:35+00:00"
   }
  },
  "gates": {
   "filter kept": {
    "stage": "filter",
    "level": "pass",
-   "detail": "pass A kept 4, pass B kept 6 of 135 harvested lines"
+   "detail": "pass A kept 66, pass B kept 71 of 98 harvested lines"
+  },
+  "obvious coverage": {
+   "stage": "obvious",
+   "level": "pass",
+   "detail": "23/23 obvious answers accepted"
+  },
+  "head recall": {
+   "stage": "recall",
+   "level": "pass",
+   "detail": "49/57 real probe answers playable (86%); 0 Inbox-only, 8 added to the Inbox; misses: Rename Column, Introduce Surrogate Key, Form Template Method, Move Column, Replace Column with Table, Encapsulate Table with View, Introduce Foreign Key, Drop Column (design/recall/refactoring-probe.md)"
+  },
+  "duplicates": {
+   "stage": "dupes",
+   "level": "pass",
+   "detail": "0 likely duplicate pairs"
+  },
+  "link coverage": {
+   "stage": "links",
+   "level": "warn",
+   "detail": "4/71 answers have a verified link (6%); prompt link yes"
+  },
+  "precision": {
+   "stage": "precision",
+   "level": "pass",
+   "detail": "20/20 sampled answers are members (100%), 18/20 with acceptable tier"
   }
  },
  "warnings": [
   {
    "stage": "plan",
    "text": "scripts/bank/plans/refactoring.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)"
+  },
+  {
+   "stage": "merge",
+   "text": "Bit Flip / Works on my machine PINNED BY AN LLM (Preserve Whole Object; Introduce Null Object, Strangler Fig, Parallel Change): the owner vets them"
+  },
+  {
+   "stage": "obvious",
+   "text": "scripts/bank/obvious-draft/refactoring.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)"
   }
  ],
  "plan_origin": "llm-drafted",
  "harvest": {
   "batches": 1,
-  "lines": 135,
-  "summary": "refactoring: 134 mined lines from 1 sources -> 1 batches in scripts/bank/mined/refactoring"
+  "lines": 98,
+  "summary": "refactoring: 96 mined lines from 2 sources -> 1 batches in scripts/bank/mined/refactoring"
  },
  "filter": [
-  "batch-00.a: 4 kept",
-  "batch-00.b: 6 kept"
+  "batch-00.a: 66 kept",
+  "batch-00.b: 71 kept"
  ],
- "compare": "refactoring: 4 agreed, 2 disputed (33%) across 1 batches",
- "escalate": "2 disputes -> 2 kept (1 low-confidence -> Inbox), 0 dropped"
+ "compare": "refactoring: 64 agreed, 7 disputed (10%) across 1 batches",
+ "escalate": "7 disputes -> 7 kept (0 low-confidence -> Inbox), 0 dropped",
+ "pins": {
+  "bitflip": "Preserve Whole Object",
+  "womm": [
+   "Introduce Null Object",
+   "Strangler Fig",
+   "Parallel Change"
+  ]
+ },
+ "merge": "71 tiered answers, 0 in the Inbox",
+ "obvious_origin": "llm-drafted",
+ "obvious": "refactoring: 36 aliases, 0 new answers, 0 promoted from the Inbox",
+ "recall": {
+  "playable": 49,
+  "real": 57,
+  "inbox_only": 0,
+  "added": 8,
+  "not_members": 2,
+  "report": "design/recall/refactoring-probe.md"
+ },
+ "dupes": [],
+ "links": [
+  "4/71 answers linked across 1 categories",
+  "dropped as broken: {}",
+  "67 links on other hosts left out → design/links/review.txt"
+ ],
+ "report": "bank/reports/refactoring.md"
 }

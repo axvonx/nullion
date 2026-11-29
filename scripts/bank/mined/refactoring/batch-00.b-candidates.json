@@ -1,60 +1,592 @@
 {
  "refactoring": [
   {
+   "name": "Change Function Declaration",
+   "aliases": [
+    "Add Parameter",
+    "Change Signature",
+    "Remove Parameter",
+    "Rename Function",
+    "Rename Method"
+   ],
+   "judge": "off-by-one",
+   "evidence": "registry: Change Function Declaration (also: Add Parameter...)",
+   "why": "common rename and signature change"
+  },
+  {
    "name": "Extract Method",
    "aliases": [
     "Extract Function"
    ],
    "judge": "off-by-one",
-   "evidence": "extract_function (rust-analyzer ide-assists handler)",
-   "why": "Fowler's Extract Method/Function, same refactoring"
+   "evidence": "registry: Extract Function (also: Extract Method)",
+   "why": "universal first refactoring"
   },
   {
    "name": "Extract Variable",
-   "aliases": [],
+   "aliases": [
+    "Introduce Explaining Variable"
+   ],
    "judge": "off-by-one",
-   "evidence": "extract_variable (rust-analyzer ide-assists handler)",
-   "why": "Fowler catalogue name, named in scope examples"
+   "evidence": "registry: Extract Variable (also: Introduce Explaining Variable)",
+   "why": "everyday IDE refactoring"
   },
   {
    "name": "Inline Variable",
+   "aliases": [
+    "Inline Temp"
+   ],
+   "judge": "off-by-one",
+   "evidence": "registry: Inline Variable (also: Inline Temp)",
+   "why": "everyday IDE refactoring"
+  },
+  {
+   "name": "Rename Variable",
    "aliases": [],
    "judge": "off-by-one",
-   "evidence": "inline_local_variable (rust-analyzer ide-assists handler)",
-   "why": "Fowler catalogue name, already in inbox"
+   "evidence": "registry: Rename Variable",
+   "why": "everyday IDE refactoring"
+  },
+  {
+   "name": "Change Reference to Value",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Change Reference to Value",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Change Value to Reference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Change Value to Reference",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Collapse Hierarchy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Collapse Hierarchy",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Combine Functions into Class",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Combine Functions into Class",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Combine Functions into Transform",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Combine Functions into Transform",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Consolidate Conditional Expression",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Consolidate Conditional Expression",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Decompose Conditional",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Decompose Conditional; scope example",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Encapsulate Collection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Encapsulate Collection",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Encapsulate Field",
+   "aliases": [
+    "Encapsulate Variable",
+    "Self-Encapsulate Field"
+   ],
+   "judge": "leak",
+   "evidence": "registry: Encapsulate Variable (also: Encapsulate Field...)",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Encapsulate Record",
+   "aliases": [
+    "Replace Record with Data Class"
+   ],
+   "judge": "heisenbug",
+   "evidence": "registry: Encapsulate Record (also: Replace Record with Data Class)",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Extract Class",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Extract Class",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Extract Superclass",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Extract Superclass",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Hide Delegate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Hide Delegate",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Inline Class",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Inline Class",
+   "why": "known to domain people"
   },
   {
    "name": "Inline Function",
+   "aliases": [
+    "Inline Method"
+   ],
+   "judge": "leak",
+   "evidence": "registry: Inline Function (also: Inline Method)",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Introduce Assertion",
    "aliases": [],
-   "judge": "off-by-one",
-   "evidence": "inline_call (rust-analyzer ide-assists handler)",
-   "why": "Fowler 2018 catalogue name"
+   "judge": "leak",
+   "evidence": "registry: Introduce Assertion",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Introduce Parameter Object",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Introduce Parameter Object; inbox",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Introduce Null Object",
+   "aliases": [
+    "Introduce Special Case"
+   ],
+   "judge": "npe",
+   "evidence": "registry: Introduce Special Case (also: Introduce Null Object)",
+   "why": "null-handling refactoring many know"
+  },
+  {
+   "name": "Move Field",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Move Field",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Move Method",
+   "aliases": [
+    "Move Function"
+   ],
+   "judge": "npe",
+   "evidence": "registry: Move Function (also: Move Method)",
+   "why": "class-move refactoring many know"
+  },
+  {
+   "name": "Move Statements into Function",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Move Statements into Function",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Move Statements to Callers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Move Statements to Callers",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Parameterize Function",
+   "aliases": [
+    "Parameterize Method"
+   ],
+   "judge": "heisenbug",
+   "evidence": "registry: Parameterize Function (also: Parameterize Method)",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Preserve Whole Object",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Preserve Whole Object",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Pull Up Constructor Body",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Pull Up Constructor Body",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Pull Up Field",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Pull Up Field",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Pull Up Method",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Pull Up Method",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Push Down Field",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Push Down Field",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Push Down Method",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Push Down Method",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Remove Dead Code",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Remove Dead Code",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Remove Flag Argument",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Remove Flag Argument (also: Replace Parameter with",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Remove Middle Man",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Remove Middle Man",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Remove Setting Method",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Remove Setting Method",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Remove Subclass",
+   "aliases": [
+    "Replace Subclass with Fields"
+   ],
+   "judge": "heisenbug",
+   "evidence": "registry: Remove Subclass (also: Replace Subclass with Fields)",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Rename Field",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Rename Field",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Replace Command with Function",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Replace Command with Function",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Replace Conditional with Polymorphism",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "registry: Replace Conditional with Polymorphism; scope example",
+   "why": "widely taught conditional refactoring"
+  },
+  {
+   "name": "Replace Constructor with Factory Function",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Replace Constructor with Factory Function",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Replace Control Flag with Break",
+   "aliases": [
+    "Remove Control Flag"
+   ],
+   "judge": "heisenbug",
+   "evidence": "registry: Replace Control Flag with Break (also: Remove Control Flag)",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Replace Derived Variable with Query",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Replace Derived Variable with Query",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Replace Error Code with Exception",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Replace Error Code with Exception",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Replace Exception with Precheck",
+   "aliases": [
+    "Replace Exception with Test"
+   ],
+   "judge": "heisenbug",
+   "evidence": "registry: Replace Exception with Precheck (also: Replace Exception with Test)",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Replace Function with Command",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Replace Function with Command (also: Replace Method...)",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Replace Inline Code with Function Call",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Replace Inline Code with Function Call",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Replace Loop with Pipeline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Replace Loop with Pipeline; scope example",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Replace Magic Literal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Replace Magic Literal (also: Replace Magic Number",
+   "why": "known to domain people"
   },
   {
    "name": "Replace Nested Conditional with Guard Clauses",
-   "aliases": [
-    "Convert to Guarded Return"
-   ],
-   "judge": "npe",
-   "evidence": "convert_to_guarded_return (rust-analyzer ide-assists handler)",
-   "why": "Fowler catalogue name; IDE variant alias"
-  },
-  {
-   "name": "Invert If",
    "aliases": [],
    "judge": "npe",
-   "evidence": "invert_if (rust-analyzer ide-assists handler)",
-   "why": "IDE menu refactoring name, established term"
+   "evidence": "registry: Replace Nested Conditional with Guard Clauses",
+   "why": "widely taught conditional refactoring"
+  },
+  {
+   "name": "Replace Parameter with Query",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Replace Parameter with Query (also: Replace Parameter with",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Replace Primitive with Object",
+   "aliases": [
+    "Replace Data Value with Object",
+    "Replace Type Code with Class"
+   ],
+   "judge": "leak",
+   "evidence": "registry: Replace Primitive with Object (also: Replace Data Value with",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Replace Query with Parameter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Replace Query with Parameter",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Replace Subclass with Delegate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Replace Subclass with Delegate",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Replace Inheritance with Delegation",
+   "aliases": [
+    "Replace Superclass with Delegate"
+   ],
+   "judge": "leak",
+   "evidence": "registry: Replace Superclass with Delegate (also: Replace Inheritance...)",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Replace Temp with Query",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Replace Temp with Query",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Replace Type Code with Subclasses",
+   "aliases": [
+    "Replace Type Code with State/Strategy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "registry: Replace Type Code with Subclasses (also: ...State/Strategy)",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Return Modified Value",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Return Modified Value",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Separate Query from Modifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Separate Query from Modifier; inbox",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Slide Statements",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Slide Statements (also: Consolidate",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Split Loop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Split Loop; scope example",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Split Phase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Split Phase",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Split Variable",
+   "aliases": [
+    "Split Temp",
+    "Remove Assignments to Parameters"
+   ],
+   "judge": "heisenbug",
+   "evidence": "registry: Split Variable (also: Remove Assignments to Parameters...)",
+   "why": "catalogue name, deep internals"
+  },
+  {
+   "name": "Substitute Algorithm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "registry: Substitute Algorithm",
+   "why": "known to domain people"
+  },
+  {
+   "name": "Split Table",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "Ambler and Sadalage database refactoring"
+  },
+  {
+   "name": "Strangler Fig",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Fowler migration pattern, specialists know"
+  },
+  {
+   "name": "Branch by Abstraction",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "Hammant migration pattern, specialists know"
+  },
+  {
+   "name": "Parallel Change",
+   "aliases": [
+    "Expand and Contract"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "migration pattern, specialists know"
+  },
+  {
+   "name": "Extract Interface",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)",
+   "why": "IDE menu refactoring name"
   }
  ],
  "womm_candidates": [
-  "Extract Variable",
-  "Inline Variable",
-  "Extract Method"
+  {
+   "name": "Strangler Fig",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "feels obscure, is famous"
+  },
+  {
+   "name": "Branch by Abstraction",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "feels obscure, is famous"
+  },
+  {
+   "name": "Parallel Change",
+   "aliases": [
+    "Expand and Contract"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)",
+   "why": "feels obscure, is famous"
+  }
  ],
  "bitflip_candidates": [
-  "Invert If",
-  "Inline Function",
-  "Replace Nested Conditional with Guard Clauses"
+  {
+   "name": "Split Phase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Split Phase",
+   "why": "delightful deep cut"
+  },
+  {
+   "name": "Preserve Whole Object",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Preserve Whole Object",
+   "why": "delightful deep cut"
+  },
+  {
+   "name": "Change Value to Reference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "registry: Change Value to Reference",
+   "why": "delightful deep cut"
+  }
  ]
 }

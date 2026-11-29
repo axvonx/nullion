@@ -1,0 +1,18 @@
+--- haiku call, 36s, exit 0, prompt 3647 chars, stdout 7908 chars
+: ["self encapsulate field"], "sub_kind": "data and encapsulation", "depth": "deep"},
+{"name": "Change Reference to Value", "aliases": ["change reference to value"], "sub_kind": "data and encapsulation", "depth": "deep"},
+{"name": "Preserve Whole Object", "aliases": ["preserve whole object"], "sub_kind": "data and encapsulation", "depth": "deep"},
+{"name": "Collapse Hierarchy", "aliases": ["collapse hierarchy"], "sub_kind": "class and member moves", "depth": "deep"},
+{"name": "Form Template Method", "aliases": ["form template method"], "sub_kind": "class and member moves", "depth": "deep"},
+{"name": "Replace Subclass with Delegate", "aliases": ["replace subclass with delegate"], "sub_kind": "class and member moves", "depth": "deep"},
+{"name": "Extract Interface", "aliases": ["extract interface"], "sub_kind": "class and member moves", "depth": "deep"},
+{"name": "Move Column", "aliases": ["move column"], "sub_kind": "database refactorings", "depth": "deep"},
+{"name": "Replace Column with Table", "aliases": ["replace column with table"], "sub_kind": "database refactorings", "depth": "deep"},
+{"name": "Encapsulate Table with View", "aliases": ["encapsulate table with view", "Encapsulate Table"], "sub_kind": "database refactorings", "depth": "deep"},
+{"name": "Introduce Foreign Key", "aliases": ["introduce foreign key"], "sub_kind": "database refactorings", "depth": "deep"},
+{"name": "Drop Column", "aliases": ["drop column"], "sub_kind": "database refactorings", "depth": "deep"}
+]
+stderr: usage: 2547 in, 10190 out
+--- haiku call, 10s, exit 0, prompt 3960 chars, stdout 1692 chars
+", "member": true, "name": "Introduce Surrogate Key", "tier": "leak", "why": "Named database refactoring in Ambler and Sadalage's catalogue."}, {"guess": "Add Column", "member": false, "name": "Add Column", "tier": "", "why": "Plain schema change with no established refactoring name in the catalogues."}, {"guess": "Abstract Common Factors", "member": false, "name": "Abstract Common Factors", "tier": "", "why": "Not a named refactoring in Fowler's catalogue or Opdyke's thesis."}, {"guess": "Form Template Method", "member": true, "name": "Form Template Method", "tier": "leak", "why": "Named refactoring in Fowler's 1999 Refactoring catalogue."}, {"guess": "Move Column", "member": true, "name": "Move Column", "tier": "race", "why": "Named database refactoring in Ambler and Sadalage's catalogue."}, {"guess": "Replace Column with Table", "member": true, "name": "Replace Column with Table", "tier": "race", "why": "Named database refactoring in Ambler and Sadalage's catalogue."}, {"guess": "Encapsulate Table with View", "member": true, "name": "Encapsulate Table with View", "tier": "race", "why": "Named database refactoring in Ambler and Sadalage's catalogue."}, {"guess": "Introduce Foreign Key", "member": true, "name": "Introduce Foreign Key", "tier": "leak", "why": "Named database refactoring in Ambler and Sadalage's catalogue."}, {"guess": "Drop Column", "member": true, "name": "Drop Column", "tier": "race", "why": "Named database refactoring in Ambler and Sadalage's catalogue."}]
+stderr: usage: 2689 in, 2284 out

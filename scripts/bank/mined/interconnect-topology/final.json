@@ -1,38 +1,15 @@
 {
  "interconnect-topology": [
   {
-   "name": "bus",
-   "aliases": [
-    "bus topology"
-   ],
-   "judge": "off-by-one"
+   "name": "Switched mesh",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
   },
   {
-   "name": "ring",
-   "aliases": [
-    "ring topology"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "star",
-   "aliases": [
-    "star topology"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "tree",
-   "aliases": [
-    "tree topology"
-   ],
-   "judge": "off-by-one"
+   "name": "qtree",
+   "aliases": [],
+   "judge": "heisenbug"
   }
- ],
- "_context": {
-  "interconnect-topology": [
-   "interconnect",
-   "topology"
-  ]
- }
+ ]
 }

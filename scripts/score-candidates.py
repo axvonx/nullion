@@ -140,6 +140,8 @@ def main() -> None:
         context = cands.get("_context", {}).get(tag, [])
         if context:
             report += [f"Counts only rows that also mention: {', '.join(context)}.", ""]
+        if not entries:
+            raise RuntimeError(f"{tag}: no candidates to score (the filter and escalation kept nothing)")
         names = [e["name"].lower() for e in entries]
         dupes = {n for n in names if names.count(n) > 1}
         if dupes:

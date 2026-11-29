@@ -25,7 +25,7 @@
 | distributed-hash-table | Name a distributed hash table | data-graphics-algorithms | draft | 59 | 56 | 1 |
 | dynamic-programming-problem | Name a dynamic programming problem | data-graphics-algorithms | draft | 60 | 56 | 2 |
 | fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | draft | 57 | 53 | 0 |
-| game-ai-technique | Name a game AI technique | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| game-ai-technique | Name a game AI technique | data-graphics-algorithms | draft | 87 | 84 | 0 |
 | game-engine | Name a game engine | data-graphics-algorithms | approved | 64 | 60 | 0 |
 | gradient-based-optimizer | Name a gradient-based optimizer | data-graphics-algorithms | approved | 58 | 56 | 0 |
 | graph-algorithm | Name a graph algorithm | data-graphics-algorithms | approved | 56 | 54 | 0 |
@@ -44,7 +44,7 @@
 | ode-solver | Name an ODE solver | data-graphics-algorithms | draft | 73 | 69 | 0 |
 | parsing-algorithm | Name a parsing algorithm | data-graphics-algorithms | draft | 39 | 35 | 0 |
 | physics-engine | Name a physics engine | data-graphics-algorithms | draft | 62 | 58 | 3 |
-| procedural-noise-function | Name a procedural noise function | data-graphics-algorithms | draft | 0 | 0 | 7 |
+| procedural-noise-function | Name a procedural noise function | data-graphics-algorithms | draft | 44 | 40 | 0 |
 | proof-system | Name a proof system | data-graphics-algorithms | draft | 83 | 80 | 0 |
 | pseudorandom-number-generator | Name a pseudorandom number generator | data-graphics-algorithms | draft | 76 | 73 | 0 |
 | quantum-algorithm | Name a quantum algorithm | data-graphics-algorithms | draft | 60 | 56 | 1 |
@@ -86,7 +86,7 @@
 | hypervisor | Name a hypervisor | hardware-security-history | draft | 61 | 58 | 0 |
 | instruction-set-architecture | Name an instruction set architecture | hardware-security-history | approved | 61 | 59 | 0 |
 | intel-microarchitecture | Name an Intel microarchitecture | hardware-security-history | draft | 65 | 61 | 0 |
-| interconnect-topology | Name an interconnect topology | hardware-security-history | draft | 0 | 0 | 7 |
+| interconnect-topology | Name an interconnect topology | hardware-security-history | draft | 70 | 66 | 0 |
 | key-derivation-function | Name a key derivation function | hardware-security-history | draft | 0 | 0 | 7 |
 | logic-gate | Name a logic gate | hardware-security-history | draft | 0 | 0 | 7 |
 | malware-family | Name a malware family | hardware-security-history | draft | 710 | 706 | 28 |
@@ -114,12 +114,12 @@
 | build-tool | Name a build tool | languages-tools | draft | 79 | 76 | 0 |
 | ci-service | Name a continuous integration service | languages-tools | draft | 61 | 58 | 1 |
 | code-formatter | Name a code formatter | languages-tools | draft | 142 | 138 | 10 |
-| code-smell | Name a code smell | languages-tools | draft | 0 | 0 | 7 |
+| code-smell | Name a code smell | languages-tools | draft | 76 | 72 | 0 |
 | compiler | Name a compiler | languages-tools | approved | 70 | 65 | 0 |
 | compiler-optimization | Name a compiler optimization | languages-tools | approved | 90 | 88 | 0 |
 | css-framework | Name a CSS framework | languages-tools | draft | 67 | 63 | 3 |
 | debugger | Name a debugger | languages-tools | draft | 84 | 80 | 0 |
-| dependency-injection-framework | Name a dependency injection framework | languages-tools | draft | 0 | 0 | 7 |
+| dependency-injection-framework | Name a dependency injection framework | languages-tools | draft | 150 | 146 | 0 |
 | design-pattern | Name a design pattern | languages-tools | draft | 144 | 140 | 2 |
 | design-principle | Name a software design principle | languages-tools | draft | 70 | 66 | 0 |
 | documentation-generator | Name a documentation generator | languages-tools | draft | 69 | 65 | 1 |
@@ -140,7 +140,7 @@
 | programming-language | Name a programming language | languages-tools | approved | 1875 | 1854 | 0 |
 | programming-paradigm | Name a programming paradigm | languages-tools | draft | 83 | 79 | 0 |
 | python-stdlib-module | Name a Python standard library module | languages-tools | approved | 267 | 265 | 0 |
-| refactoring | Name a refactoring | languages-tools | draft | 0 | 0 | 7 |
+| refactoring | Name a refactoring | languages-tools | draft | 71 | 67 | 8 |
 | rust-crate | Name a Rust crate | languages-tools | draft | 876 | 872 | 3 |
 | software-license | Name a software license | languages-tools | approved | 432 | 430 | 0 |
 | software-metric | Name a software metric | languages-tools | draft | 75 | 71 | 0 |

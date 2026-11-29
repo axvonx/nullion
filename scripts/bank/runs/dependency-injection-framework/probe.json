@@ -1,0 +1,487 @@
+[
+ {
+  "name": "Spring Framework",
+  "aliases": [
+   "Spring",
+   "Spring DI",
+   "Spring IoC"
+  ],
+  "sub_kind": "JVM containers",
+  "depth": "common"
+ },
+ {
+  "name": "Google Guice",
+  "aliases": [
+   "Guice"
+  ],
+  "sub_kind": "JVM containers",
+  "depth": "common"
+ },
+ {
+  "name": "Dagger",
+  "aliases": [
+   "Dagger 2",
+   "Dagger2"
+  ],
+  "sub_kind": "JVM containers",
+  "depth": "common"
+ },
+ {
+  "name": "Autofac",
+  "aliases": [],
+  "sub_kind": ".NET containers",
+  "depth": "common"
+ },
+ {
+  "name": "Ninject",
+  "aliases": [
+   "NInject"
+  ],
+  "sub_kind": ".NET containers",
+  "depth": "common"
+ },
+ {
+  "name": "Unity",
+  "aliases": [
+   "Unity Container",
+   "Microsoft Unity"
+  ],
+  "sub_kind": ".NET containers",
+  "depth": "common"
+ },
+ {
+  "name": "InversifyJS",
+  "aliases": [
+   "Inversify",
+   "inversify"
+  ],
+  "sub_kind": "JavaScript and TypeScript",
+  "depth": "common"
+ },
+ {
+  "name": "tsyringe",
+  "aliases": [
+   "TSyringe"
+  ],
+  "sub_kind": "JavaScript and TypeScript",
+  "depth": "common"
+ },
+ {
+  "name": "Angular injector",
+  "aliases": [
+   "Angular DI",
+   "Angular dependency injection"
+  ],
+  "sub_kind": "JavaScript and TypeScript",
+  "depth": "common"
+ },
+ {
+  "name": "NestJS injector",
+  "aliases": [
+   "NestJS",
+   "Nest DI"
+  ],
+  "sub_kind": "JavaScript and TypeScript",
+  "depth": "common"
+ },
+ {
+  "name": "Microsoft.Extensions.DependencyInjection",
+  "aliases": [
+   "MS DI",
+   "Microsoft DI",
+   "Microsoft.Extensions.DI"
+  ],
+  "sub_kind": ".NET containers",
+  "depth": "common"
+ },
+ {
+  "name": "Symfony DependencyInjection",
+  "aliases": [
+   "Symfony DI"
+  ],
+  "sub_kind": "PHP",
+  "depth": "common"
+ },
+ {
+  "name": "PHP-DI",
+  "aliases": [
+   "PHPDI",
+   "php-di"
+  ],
+  "sub_kind": "PHP",
+  "depth": "common"
+ },
+ {
+  "name": "Google Wire",
+  "aliases": [
+   "Wire",
+   "wire"
+  ],
+  "sub_kind": "Go",
+  "depth": "common"
+ },
+ {
+  "name": "Micronaut",
+  "aliases": [],
+  "sub_kind": "JVM containers",
+  "depth": "common"
+ },
+ {
+  "name": "Quarkus ArC",
+  "aliases": [
+   "ArC",
+   "Quarkus CDI"
+  ],
+  "sub_kind": "JVM containers",
+  "depth": "mid"
+ },
+ {
+  "name": "Weld",
+  "aliases": [
+   "JBoss Weld",
+   "CDI Weld"
+  ],
+  "sub_kind": "JVM containers",
+  "depth": "mid"
+ },
+ {
+  "name": "HK2",
+  "aliases": [
+   "Hk2",
+   "Hundred-Kilobyte Kernel"
+  ],
+  "sub_kind": "JVM containers",
+  "depth": "mid"
+ },
+ {
+  "name": "PicoContainer",
+  "aliases": [
+   "Pico",
+   "Pico Container"
+  ],
+  "sub_kind": "JVM containers",
+  "depth": "mid"
+ },
+ {
+  "name": "Castle Windsor",
+  "aliases": [
+   "Windsor"
+  ],
+  "sub_kind": ".NET containers",
+  "depth": "mid"
+ },
+ {
+  "name": "SimpleInjector",
+  "aliases": [
+   "Simple Injector"
+  ],
+  "sub_kind": ".NET containers",
+  "depth": "mid"
+ },
+ {
+  "name": "Lamar",
+  "aliases": [],
+  "sub_kind": ".NET containers",
+  "depth": "mid"
+ },
+ {
+  "name": "dependency-injector",
+  "aliases": [
+   "python-dependency-injector",
+   "dependency_injector"
+  ],
+  "sub_kind": "Python",
+  "depth": "mid"
+ },
+ {
+  "name": "injector",
+  "aliases": [
+   "Injector"
+  ],
+  "sub_kind": "Python",
+  "depth": "mid"
+ },
+ {
+  "name": "punq",
+  "aliases": [],
+  "sub_kind": "Python",
+  "depth": "mid"
+ },
+ {
+  "name": "lagom",
+  "aliases": [],
+  "sub_kind": "Python",
+  "depth": "mid"
+ },
+ {
+  "name": "Pimple",
+  "aliases": [
+   "Pimple DI"
+  ],
+  "sub_kind": "PHP",
+  "depth": "mid"
+ },
+ {
+  "name": "Uber dig",
+  "aliases": [
+   "dig"
+  ],
+  "sub_kind": "Go",
+  "depth": "mid"
+ },
+ {
+  "name": "Uber fx",
+  "aliases": [
+   "fx",
+   "go.uber.org/fx"
+  ],
+  "sub_kind": "Go",
+  "depth": "mid"
+ },
+ {
+  "name": "Boost.DI",
+  "aliases": [
+   "boost::di",
+   "Boost DI"
+  ],
+  "sub_kind": "C++",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Fruit",
+  "aliases": [
+   "Fruit"
+  ],
+  "sub_kind": "C++",
+  "depth": "mid"
+ },
+ {
+  "name": "Kangaru",
+  "aliases": [],
+  "sub_kind": "C++",
+  "depth": "mid"
+ },
+ {
+  "name": "dry-container",
+  "aliases": [
+   "dry container"
+  ],
+  "sub_kind": "Ruby",
+  "depth": "mid"
+ },
+ {
+  "name": "dry-auto_inject",
+  "aliases": [
+   "dry-auto-inject",
+   "dry auto_inject"
+  ],
+  "sub_kind": "Ruby",
+  "depth": "mid"
+ },
+ {
+  "name": "Awilix",
+  "aliases": [],
+  "sub_kind": "JavaScript and TypeScript",
+  "depth": "mid"
+ },
+ {
+  "name": "HiveMind",
+  "aliases": [
+   "Apache Tapestry IoC",
+   "Tapestry IoC"
+  ],
+  "sub_kind": "JVM containers",
+  "depth": "deep"
+ },
+ {
+  "name": "Apache OpenWebBeans",
+  "aliases": [
+   "OpenWebBeans",
+   "OWB"
+  ],
+  "sub_kind": "JVM containers",
+  "depth": "deep"
+ },
+ {
+  "name": "Apache Avalon",
+  "aliases": [
+   "Avalon"
+  ],
+  "sub_kind": "JVM containers",
+  "depth": "deep"
+ },
+ {
+  "name": "JBoss Seam",
+  "aliases": [
+   "Seam"
+  ],
+  "sub_kind": "JVM containers",
+  "depth": "deep"
+ },
+ {
+  "name": "Jodd Petite",
+  "aliases": [
+   "Petite",
+   "Jodd"
+  ],
+  "sub_kind": "JVM containers",
+  "depth": "deep"
+ },
+ {
+  "name": "MacWire",
+  "aliases": [],
+  "sub_kind": "JVM containers",
+  "depth": "deep"
+ },
+ {
+  "name": "Scaldi",
+  "aliases": [],
+  "sub_kind": "JVM containers",
+  "depth": "deep"
+ },
+ {
+  "name": "Pinject",
+  "aliases": [
+   "pinject"
+  ],
+  "sub_kind": "Python",
+  "depth": "deep"
+ },
+ {
+  "name": "Hypodermic",
+  "aliases": [],
+  "sub_kind": "C++",
+  "depth": "deep"
+ },
+ {
+  "name": "StructureMap",
+  "aliases": [
+   "Structuremap"
+  ],
+  "sub_kind": ".NET containers",
+  "depth": "deep"
+ },
+ {
+  "name": "Spring.NET",
+  "aliases": [
+   "Spring .NET",
+   "Spring.Net"
+  ],
+  "sub_kind": ".NET containers",
+  "depth": "deep"
+ },
+ {
+  "name": "DryIoc",
+  "aliases": [
+   "Dry IoC"
+  ],
+  "sub_kind": ".NET containers",
+  "depth": "deep"
+ },
+ {
+  "name": "LightInject",
+  "aliases": [
+   "Light Inject"
+  ],
+  "sub_kind": ".NET containers",
+  "depth": "deep"
+ },
+ {
+  "name": "Grace",
+  "aliases": [
+   "Grace DI"
+  ],
+  "sub_kind": ".NET containers",
+  "depth": "deep"
+ },
+ {
+  "name": "Stashbox",
+  "aliases": [],
+  "sub_kind": ".NET containers",
+  "depth": "deep"
+ },
+ {
+  "name": "Castle MicroKernel",
+  "aliases": [
+   "MicroKernel",
+   "Castle Kernel"
+  ],
+  "sub_kind": ".NET containers",
+  "depth": "deep"
+ },
+ {
+  "name": "TypeDI",
+  "aliases": [
+   "typedi"
+  ],
+  "sub_kind": "JavaScript and TypeScript",
+  "depth": "deep"
+ },
+ {
+  "name": "injection-js",
+  "aliases": [
+   "injection.js"
+  ],
+  "sub_kind": "JavaScript and TypeScript",
+  "depth": "deep"
+ },
+ {
+  "name": "Bottle.js",
+  "aliases": [
+   "Bottle",
+   "bottlejs"
+  ],
+  "sub_kind": "JavaScript and TypeScript",
+  "depth": "deep"
+ },
+ {
+  "name": "Aurelia DI",
+  "aliases": [
+   "aurelia-dependency-injection",
+   "Aurelia dependency injection"
+  ],
+  "sub_kind": "JavaScript and TypeScript",
+  "depth": "deep"
+ },
+ {
+  "name": "Auryn",
+  "aliases": [],
+  "sub_kind": "PHP",
+  "depth": "deep"
+ },
+ {
+  "name": "Aura.Di",
+  "aliases": [
+   "Aura DI"
+  ],
+  "sub_kind": "PHP",
+  "depth": "deep"
+ },
+ {
+  "name": "laminas-di",
+  "aliases": [
+   "Laminas DI",
+   "zend-di",
+   "Zend DI"
+  ],
+  "sub_kind": "PHP",
+  "depth": "deep"
+ },
+ {
+  "name": "samber/do",
+  "aliases": [
+   "do",
+   "samber do"
+  ],
+  "sub_kind": "Go",
+  "depth": "deep"
+ },
+ {
+  "name": "facebookgo/inject",
+  "aliases": [
+   "inject"
+  ],
+  "sub_kind": "Go",
+  "depth": "deep"
+ }
+]

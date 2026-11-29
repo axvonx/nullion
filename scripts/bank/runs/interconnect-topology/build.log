@@ -34,3 +34,38 @@ PIPELINE FAILED: interconnect-topology: only 4 candidates survived the filter an
 [interconnect-topology] merge: running...
 
 PIPELINE FAILED: interconnect-topology: only 4 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest
+
+== pipeline interconnect-topology: scripts/bank/pipeline.py interconnect-topology
+[interconnect-topology] plan: done (skipped)
+[interconnect-topology] harvest: done (skipped)
+[interconnect-topology] filter: done (skipped)
+[interconnect-topology] compare: done (skipped)
+[interconnect-topology] escalate: done (skipped)
+[interconnect-topology] merge: done (skipped)
+[interconnect-topology] obvious: done (skipped)
+[interconnect-topology] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 18/59 real probe answers playable (31%); 41 Inbox-only, 0 added to the Inbox; misses: full mesh, complete graph, unidirectional ring, bidirectional ring, chordal ring, Intel ring-stop interconnect, coaxial Ethernet bus, folded torus, Omega network, banyan network, Benes network, mesh-of-trees ... (design/recall/interconnect-topology-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! interconnect-topology: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox interconnect-topology: scripts/bank/promote-inbox.py interconnect-topology
+interconnect-topology: 44 promoted
+44 Inbox lines promoted
+
+== pipeline interconnect-topology (from recall): scripts/bank/pipeline.py interconnect-topology --from recall
+[interconnect-topology] plan: done (skipped)
+[interconnect-topology] harvest: done (skipped)
+[interconnect-topology] filter: done (skipped)
+[interconnect-topology] compare: done (skipped)
+[interconnect-topology] escalate: done (skipped)
+[interconnect-topology] merge: done (skipped)
+[interconnect-topology] obvious: done (skipped)
+[interconnect-topology] recall: running...
+[interconnect-topology] recall: done in 0s
+[interconnect-topology] dupes: running...
+[interconnect-topology] dupes: done in 0s
+[interconnect-topology] links: running...
+[interconnect-topology] links: done in 14s
+[interconnect-topology] precision: running...
+
+PIPELINE FAILED: GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py interconnect-topology` exited 1: interconnect-topology: below 90%; fix the source plan or the filter before approving

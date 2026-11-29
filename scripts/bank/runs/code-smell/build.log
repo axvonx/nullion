@@ -48,3 +48,38 @@ PIPELINE FAILED: GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 64 ha
   code-smell: batch-00.a: 0 kept
 
 PIPELINE FAILED: GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 66 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest
+
+== pipeline code-smell: scripts/bank/pipeline.py code-smell
+[code-smell] plan: done (skipped)
+[code-smell] harvest: done (skipped)
+[code-smell] filter: done (skipped)
+[code-smell] compare: done (skipped)
+[code-smell] escalate: done (skipped)
+[code-smell] merge: done (skipped)
+[code-smell] obvious: done (skipped)
+[code-smell] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 31/59 real probe answers playable (53%); 28 Inbox-only, 0 added to the Inbox; misses: Data Class, Comments as Deodorant, Inappropriate Intimacy, Golden Hammer, Assertion Roulette, Eager Test, Mystery Guest, Spaghetti Query, General Fixture, Conditional Test Logic, Obscure Test, Erratic Test ... (design/recall/code-smell-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! code-smell: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox code-smell: scripts/bank/promote-inbox.py code-smell
+code-smell: 28 promoted
+28 Inbox lines promoted
+
+== pipeline code-smell (from recall): scripts/bank/pipeline.py code-smell --from recall
+[code-smell] plan: done (skipped)
+[code-smell] harvest: done (skipped)
+[code-smell] filter: done (skipped)
+[code-smell] compare: done (skipped)
+[code-smell] escalate: done (skipped)
+[code-smell] merge: done (skipped)
+[code-smell] obvious: done (skipped)
+[code-smell] recall: running...
+[code-smell] recall: done in 3s
+[code-smell] dupes: running...
+[code-smell] dupes: done in 0s
+[code-smell] links: running...
+[code-smell] links: done in 16s
+[code-smell] precision: running...
+
+PIPELINE FAILED: GATE FAILED: precision: precision 70% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py code-smell` exited 1: code-smell: below 90%; fix the source plan or the filter before approving

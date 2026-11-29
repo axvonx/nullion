@@ -1,50 +1,11 @@
 {
  "interconnect-topology": [
   {
-   "name": "bus",
-   "aliases": [
-    "bus topology"
-   ],
-   "judge": "off-by-one",
-   "evidence": "bus topology",
-   "why": "shared medium, historical LAN layout"
-  },
-  {
-   "name": "ring",
-   "aliases": [
-    "ring topology"
-   ],
-   "judge": "off-by-one",
-   "evidence": "ring topology",
-   "why": "ring sub-kind, nearly universal"
-  },
-  {
-   "name": "star",
-   "aliases": [
-    "star topology"
-   ],
-   "judge": "off-by-one",
-   "evidence": "star topology",
-   "why": "hierarchy sub-kind, historical LAN"
-  },
-  {
-   "name": "tree",
-   "aliases": [
-    "tree topology"
-   ],
-   "judge": "off-by-one",
-   "evidence": "tree topology",
-   "why": "bare kind, trees and hierarchies"
+   "name": "qtree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "booksim/booksim2/src/networks (file names): qtree",
+   "why": "quadtree network, booksim internals only"
   }
- ],
- "womm_candidates": [
-  "ring",
-  "star",
-  "bus"
- ],
- "bitflip_candidates": [
-  "tree",
-  "bus",
-  "star"
  ]
 }

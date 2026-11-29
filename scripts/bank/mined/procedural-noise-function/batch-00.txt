@@ -1,18 +1,35 @@
+## source: qknight/libnoise/src/noise/module (file names)
+abs
+add
+billow
+blend
+cache
+checkerboard
+clamp
+const
+curve
+cylinders
+displace
+exponent
+invert
+max
+min
+module
+modulebase
+multiply
+perlin
+power
+ridgedmulti
+rotatepoint
+scalebias
+scalepoint
+select
+spheres
+terrace
+translatepoint
+turbulence
+voronoi
 ## source: ashima/webgl-noise/src (file names)
-README
-cellular2D
-cellular2x2
-cellular2x2x2
-cellular3D
-classicnoise2D
-classicnoise3D
-classicnoise4D
-noise2D
-noise3D
-noise3Dgrad
-noise4D
-psrdnoise2D
-## source: stegu/webgl-noise/src (file names)
 README
 cellular2D
 cellular2x2
@@ -43,358 +60,20 @@ Video quality
 Wavelet noise
 Weierstrass–Mandelbrot function
 Worley noise
-## source: Wikipedia Category:Noise (article titles)
-A-weighting
-Aircraft noise pollution
-Ambient noise level
-Artificial noise
-Association of Noise Consultants
-Automatic track warning system
-Awaaz Foundation
-Baby rattle
-Background noise
-Bioacoustics
-Breach of the peace
-Brownian noise
-Bruitparif
-Bullroarer
-Clackers
-Comfort noise
-Commercial Advertisement Loudness Mitigation Act
-Communication noise
-Community Noise Equivalent Level
-Cosmic noise
-Couesnophone
-Crackling noise
-Cranford Agreement
-Cymbal-banging monkey toy
-Day-night average sound level
-Day–evening–night noise level
-Denden-daiko
-EPNdB
-Electromagnetically induced acoustic noise
-Engine braking
-Environmental Noise Directive
-Environmental noise
-Eunuch flute
-Flat weighting
-Grager
-Groan tube
-Health effects from noise
-Hit Stix
-ITU-R 468 noise weighting
-International Noise Awareness Day
-International Quiet Ocean Experiment
-Jack-in-the-box
-Jibba Jabber
-John Stewart (campaigner)
-Kazoo
-Line source
-Lombard effect
-Loud music
-Loudest band
-Loudspeakers in mosques
-Mains hum
-Moo box
-Murder of Jordan Davis
-Muzzle flash
-MyNoise
-Noise
-Noise & Health
-Noise (spectral phenomenon)
-Noise Abatement Society
-Noise Control Act
-Noise Free America
-Noise barrier
-Noise control
-Noise curve
-Noise demonstration
-Noise dosimeter
-Noise in music
-Noise map
-Noise measurement
-Noise pollution
-Noise print
-Noise regulation
-Noise weighting
-Noise-induced hearing loss
-Noisemaker
-Noisy data
-Nose whistle
-Ocarina
-Occupational noise
-One Square Inch of Silence
-Otamatone
-Paper Jamz
-Paper popper
-Party horn
-Pellet drum
-Phonophobia
-Pixiphone
-Quiet PC
-Quota Count system
-Rainstick
-Rijke tube
-Roadway noise
-Rumble (noise)
-Safe-in-Sound Award
-Silent disco
-Slide whistle
-Sound annoyance
-Sound baffle
-Sound energy
-Sound level meter
-Sounds of New York City
-Speckle (interference)
-Squeaky hinge
-Squeaky toy
-Stylophone
-Tape hiss
-Thattai (instrument)
-The Hum
-The Mosquito
-Thunder
-Tintamarre
-Toy Symphony
-Toy piano
-Toychestra
-Traffic noise
-Train noise
-Vuvuzela
-Weighting curve
-Whirly tube
-Whistle
-Working Environment (Air Pollution, Noise and Vibration) Convention, 1977
-Xutuli
-Zuffolo
-## source: Wikipedia Category:Noise music (article titles)
-5 Dollar Pony Rides
-Academy maniacs
-Ad Noiseam
-Adam Yahiye Gadahn
-Alec Empire
-Aleksandr Lebedev-Frontov
-Alien8 Recordings
-Amphetamine Reptile Records
-Andy Morin
-Anenzephalia
-Angel Marcloid
-Antonio Russolo
-Anya Phillips
-Astral Spirits Records
-Atrax Morgue
-Atypeek Music
-Aube (musician)
-Bad Habit (Steve Lacy song)
-Bad Sector
-Balaclava Records
-Balut (song)
-Bananafish Magazine
-Bang! Records
-Beach Life-in-Death
-Bettina Köster
-Blixa Bargeld
-Bruce Russell (musician)
-C.O.M.A.
-CEvin Key
-Carry On (XXXTentacion song)
-Cat Hope
-Cedrik Fermont
-Chicago no wave
-Chop Shop (musician)
-Christian Marclay
-Christmas Saves the Year
-Chunk (collective)
-Cisfinitum
-Cloud rap
-Colab
-Cold Meat Industry
-Cold Spring (label)
-Come Organisation
-Comedy Minus One
-Crack Fierce
-Cui Jian
-DJ Speedsick
-Danger music
-Death Bed (Coffee for Your Head)
-Doorman (song)
-Double Fantasy (song)
-Echoes of Silence (song)
-Ecstacy (song)
-Eibon Records
-Em Essex
-Emil Beaulieau
-Eric Mitchell (filmmaker)
-Essence Music
-Ethan Kath
-Everybody Dies in Their Nightmares
-Extreme Records
-Fabrica Records
-Fan Death Records
-Final Reward
-Fourth Dimension Records
-Fragment Factory
-Francisco López (musician)
-Freedom From
-Future Starts Slow
-Get You the Moon
-Glitch (music)
-Gordon Stevenson
-Government Alpha
-Hanson Records
-Harsh noise
-Henry Cowell
-Here Always
-Hermann Nitsch
-Homestead Records
-Hypnagogic pop
-Internet rap
-Intonarumori
-Intransitive Recordings
-Intuitive American Esoteric
-Japanoise
-Jean-Louis Costes
-Jimmy De Sana
-John Hegre
-John Murphy (musician)
-Justice Yeldham
-KK Null
-Keiji Haino
-Kick III
-Kitty Play Records
-Kommissar Hjuler
-Lasse Marhaug
-Legion Records
-Lego White Noise
-Lo-fi music
-Load Records
-Lofi hip-hop
-Look at Me!
-Luigi Russolo
-Lung Leg
-Macronympha
-Mama Baer
-Maschinenfest
-Maso Yamazaki
-Maurizio Bianchi
-Mikroton Recordings
-Monde Bruits
-NUX Organization
-Nervous Young Inhumans
-Neurot Recordings
-New York/New Wave
-Nexsound
-Nihilist Records
-No Shade in the Shadow of the Cross
-No wave
-No wave cinema
-Noise Fest
-Noise music
-Noise pop
-Noise rock
-Noisefest
-Nordvargr
-Nowhere2go
-Nuclear Seasons
-OKS Recordings of North America
-Old Europa Cafe
-On the Street
-Or Records
-Ortiz Morales
-Outsider house
-PTP (artist collective)
-Paul Hegarty (musician)
-Peter Andersson (musician)
-Pharmafabrik
-Pigfuck
-Post-no wave
-Post-noise
-Power electronics (music genre)
-Power noise
-Psychomania Records
-Puce Mary
-Punk rap
-RRRecords
-Rainy Days (song)
-Rapt (song)
-Ray Brassier
-Relative Pitch Records
-Releasing Eskimo
-Rotorelief
-Ryoji Ikeda
-Sanctuary (Joji song)
-Satanath Records
-Senad Hadžimusić
-Shitgaze
-Sic (experimental musician)
-Sick Room Records
-Skin Graft Records
-Slacker rock
-Sol Rezza
-Soleilmoon Recordings
-Sonic Protest
-Steelwork Maschine
-Sympathy for the Record Industry
-Szkieve
-Tesco Organisation
-The Ballad of Sexual Dependency
-The Real Estate Show
-The Schoolhouse
-The Times Square Show
-Tier 3 (nightclub)
-Tim Hecker
-Trensmat Records
-Trepaneringsritualen
-Tripticks Tapes
-Tristan Tzara
-Tumult Records
-Tzadik Records
-Vivienne Dick
-Vomir
-Wharton Tiers
-Wild Rags
-Wolf Vostell
-XS: The Opera Opus
-Yeah Right (Joji song)
-You've Passed/Where You'll Find Me Now
-Zbigniew Karkowski
-Zev Asher
-## source: kernel (head nouns: noise)
-     9  HK_TYPE_KERNEL_NOISE
-     8  system noise
-     6  operating system noise
-     5  reduce noise
-     5  low noise
-     4  signal noise
-     4  runtime noise
-     3  level noise
-     3  irq_noise
-     3  max noise
-     3  hardware-related noise
-     3  click noise
-     2  NL80211_SURVEY_INFO_NOISE
-     2  used noise
-     2  adds noise
-     2  just noise
-     2  total noise
-     2  handle noise
-     2  thread noise
-     2  sources noise
-     2  cpu noise
-     2  period runtime noise
-     2  quantify hardware-related noise
-     2  maximum noise
-     2  hw noise
-     2  hardware noise
-     2  aval max noise
-     2  considered noise
-     2  thread_noise
-     2  kernel noise
-     2  image noise
-     2  amount noise
-     2  fan noise
-     2  excessive noise
-## source: src/llvm (head nouns: noise)
-## source: src/rust (head nouns: noise)
-## source: src/linux (head nouns: noise)
-     2  used noise
+## source: refs/fastnoiselite.h (registry lines)
+CELLULAR
+DOMAIN_WARP_INDEPENDENT
+DOMAIN_WARP_PROGRESSIVE
+EUCLIDEAN
+EUCLIDEANSQ
+FBM
+HYBRID
+MANHATTAN
+NONE
+OPENSIMPLEX2
+OPENSIMPLEX2S
+PERLIN
+PINGPONG
+RIDGED
+VALUE
+VALUE_CUBIC

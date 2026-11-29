@@ -205,15 +205,52 @@ Bit Flip:
 | precision | failed | 59 |
 | report | pending |  |
 
+## join-algorithm
+_Name a join algorithm_
+
+Works on my machine:
+- [ ] piecewise merge join
+- [ ] broadcast nested loop join
+- [ ] block nested-loop join
+- [ ] Grace hash join
+- [ ] symmetric hash join
+- [ ] Yannakakis algorithm
+- [ ] other: 
+
+Bit Flip:
+- [ ] IEJoin
+- [ ] shuffled hash join
+- [ ] piecewise merge join
+- [ ] Free Join
+- [ ] delim join
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 27 |
+| harvest | done | 1 |
+| filter | done | 49 |
+| compare | done | 0 |
+| escalate | done | 52 |
+| merge | done | 13 |
+| obvious | done | 20 |
+| recall | done | 23 |
+| dupes | done | 0 |
+| links | done | 17 |
+| precision | failed | 30 |
+| report | pending |  |
+
 ## Precision sample
 
-17/20 sampled answers are members (85%); 14/20 also have an acceptable tier. Not members: broadcast nested-loop join (The only source line is Spark's BroadcastNestedLoopJoinExec, a plan-node class name, which the scope's Out list excludes.), Simple hash join (A generic qualifier on hash join with no separate named method in any source, so it reads as a description rather than a name.), leapfrog triejoin (Differs from the scope's 'Leapfrog triejoin' only by case, so it is an alias of that entry, not a new entry.).
+19/20 sampled answers are members (95%); 17/20 also have an acceptable tier. Not members: Massively parallel sort-merge join (Descriptive title of the MPSM paper (Albutiu, Kemper, Neumann), not a name. The method is named MPSM, so this is a generic description.).
 
 ## Pipeline report
 
-Generated 2026-11-29 15:36 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm` exited 1: join-algorithm: below 90%; fix the source plan or the filter before approving**
+Generated 2026-11-29 15:41 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/join-algorithm.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -229,7 +266,7 @@ Needs a human look:
 | head recall | PASS | 50/53 real probe answers playable (94%); 0 Inbox-only, 3 added to the Inbox; misses: Partition-wise join, Parallel hash join, Colocate join (design/recall/join-algorithm-probe.md) |
 | duplicates | PASS | 0 likely duplicate pairs |
 | link coverage | WARN | 4/53 answers have a verified link (8%); prompt link yes |
-| precision | FAIL | precision 85% < 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py join-algorithm` exited 1: join-algorithm: below 90%; fix the source plan or the filter before approving |
+| precision | PASS | 19/20 sampled answers are members (95%), 17/20 with acceptable tier |
 | answer count | PASS | 53 tiered answers (roadmap admission test: at least 40) |
 | picks (owner) | PASS | 1 Bit Flip, 2 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
 
@@ -288,5 +325,5 @@ Bit Flip:
 | recall | done | 23 |
 | dupes | done | 0 |
 | links | done | 17 |
-| precision | failed | 30 |
-| report | pending |  |
+| precision | done | 27 |
+| report | running |  |

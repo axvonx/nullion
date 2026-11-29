@@ -1,0 +1,119 @@
+[
+ {
+  "name": "Proximal Policy Optimization",
+  "aliases": [
+   "proximal policy optimisation"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "expectiminimax",
+  "aliases": [
+   "expectiminimax algorithm"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Bayesian opponent modelling",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "utility AI",
+  "aliases": [
+   "utility system"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SMA*",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Deep Deterministic Policy Gradient",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "potential fields",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HTN planning",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "scripted sequences",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "NNUE",
+  "aliases": [
+   "efficiently updatable neural network"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Soft Actor-Critic",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OpenAI Gym-style environments",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Rete",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "deep Q-network",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "principal variation search",
+  "aliases": [
+   "PVS",
+   "NegaScout"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "endgame tablebase",
+  "aliases": [
+   "tablebase"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CMA-ES",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "probabilistic roadmap",
+  "aliases": [
+   "PRM"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "any-angle path planning",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "wavefront expansion",
+  "aliases": [
+   "wavefront expansion algorithm"
+  ],
+  "tier": "Heisenbug"
+ }
+]

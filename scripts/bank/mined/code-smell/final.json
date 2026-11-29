@@ -1,0 +1,244 @@
+{
+ "code-smell": [
+  {
+   "name": "Alternative Classes with Different Interfaces",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Clumps",
+   "aliases": [
+    "data-clump"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Dead Code",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Divergent Change",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Duplicated Code",
+   "aliases": [
+    "duplicate code"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Feature Envy",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Global Data",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Incomplete Library Class",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Large Class",
+   "aliases": [
+    "God Class",
+    "God object"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Long Method",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Long Parameter List",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Magic Number",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Message Chains",
+   "aliases": [
+    "message-chain"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Middle Man",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Mutable Data",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Primitive Obsession",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Refused Bequest",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Shotgun Surgery",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Speculative Generality",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Temporary Field",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Parallel Inheritance Hierarchies",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lazy Class",
+   "aliases": [
+    "lazy element"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Callback Hell",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Spaghetti Code",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lava Flow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Yo-yo Problem",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Action at a Distance",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inner-platform Effect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Interface Bloat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Constant Interface",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Poltergeist",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Sequential Coupling",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Object Orgy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mock Trainwreck",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Anemic Domain Model",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Magic String",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Magic Pushbutton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Call Super",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stovepipe System",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Database-as-IPC",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Error Hiding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Abstraction Inversion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Continuous Obsolescence",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flag Argument",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Boat Anchor",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  }
+ ]
+}

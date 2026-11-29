@@ -1,0 +1,116 @@
+[
+ {
+  "name": "Dead Code",
+  "aliases": [
+   "unused code",
+   "unreachable code"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Duplicated Code",
+  "aliases": [
+   "duplicate code",
+   "code duplication"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Long Method",
+  "aliases": [
+   "long function",
+   "giant method"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Spaghetti Code",
+  "aliases": [
+   "spaghetti"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "God Class",
+  "aliases": [
+   "God Object",
+   "Large Class",
+   "Blob"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Magic Number",
+  "aliases": [
+   "magic numbers",
+   "hardcoded number"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Feature Envy",
+  "aliases": [
+   "envy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Shotgun Surgery",
+  "aliases": [
+   "shotgun"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Primitive Obsession",
+  "aliases": [
+   "primitive obsession smell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Data Clumps",
+  "aliases": [
+   "data clump"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Speculative Generality",
+  "aliases": [
+   "speculative generality smell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Switch Statements",
+  "aliases": [
+   "switch statement",
+   "switch smell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cargo Cult Programming",
+  "aliases": [
+   "cargo cult",
+   "cargo cult code"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Divergent Change",
+  "aliases": [
+   "divergent"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Copy-Paste Programming",
+  "aliases": [
+   "copy paste programming",
+   "copy-paste"
+  ],
+  "tier": "npe"
+ }
+]

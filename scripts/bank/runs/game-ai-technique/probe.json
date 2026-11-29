@@ -1,0 +1,601 @@
+[
+ {
+  "name": "minimax",
+  "aliases": [
+   "minimax search",
+   "minimax algorithm"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "common"
+ },
+ {
+  "name": "alpha-beta pruning",
+  "aliases": [
+   "alpha beta",
+   "alpha-beta",
+   "alphabeta",
+   "alpha beta pruning"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "common"
+ },
+ {
+  "name": "A*",
+  "aliases": [
+   "A star",
+   "A-star",
+   "AStar",
+   "A* pathfinding",
+   "A* search"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "common"
+ },
+ {
+  "name": "Monte Carlo tree search",
+  "aliases": [
+   "MCTS",
+   "Monte Carlo tree search algorithm"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "common"
+ },
+ {
+  "name": "Dijkstra's algorithm",
+  "aliases": [
+   "Dijkstra",
+   "Dijkstra algorithm",
+   "Dijkstra's shortest path"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "common"
+ },
+ {
+  "name": "GOAP",
+  "aliases": [
+   "goal-oriented action planning",
+   "goal oriented action planning",
+   "GOAP planner"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "common"
+ },
+ {
+  "name": "behaviour trees",
+  "aliases": [
+   "behavior trees",
+   "behaviour tree",
+   "behavior tree",
+   "BT",
+   "BTs"
+  ],
+  "sub_kind": "decision structures",
+  "depth": "common"
+ },
+ {
+  "name": "finite state machine",
+  "aliases": [
+   "FSM",
+   "finite-state machine",
+   "state machine",
+   "FSMs"
+  ],
+  "sub_kind": "decision structures",
+  "depth": "common"
+ },
+ {
+  "name": "utility AI",
+  "aliases": [
+   "utility-based AI",
+   "utility based AI",
+   "utility system",
+   "utility AI system"
+  ],
+  "sub_kind": "decision structures",
+  "depth": "common"
+ },
+ {
+  "name": "decision trees",
+  "aliases": [
+   "decision tree",
+   "decision tree AI"
+  ],
+  "sub_kind": "decision structures",
+  "depth": "common"
+ },
+ {
+  "name": "flocking",
+  "aliases": [
+   "boids",
+   "boid flocking",
+   "flocking behaviour",
+   "flocking behavior"
+  ],
+  "sub_kind": "steering and movement",
+  "depth": "common"
+ },
+ {
+  "name": "steering behaviours",
+  "aliases": [
+   "steering behaviors",
+   "steering behaviour",
+   "steering behavior",
+   "Reynolds steering"
+  ],
+  "sub_kind": "steering and movement",
+  "depth": "common"
+ },
+ {
+  "name": "navigation mesh",
+  "aliases": [
+   "navmesh",
+   "nav mesh",
+   "NavMesh"
+  ],
+  "sub_kind": "steering and movement",
+  "depth": "common"
+ },
+ {
+  "name": "Q-learning",
+  "aliases": [
+   "Q learning",
+   "QLearning",
+   "Q-learn"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "common"
+ },
+ {
+  "name": "reinforcement learning",
+  "aliases": [
+   "RL",
+   "reinforcement-learning"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "common"
+ },
+ {
+  "name": "hierarchical task network",
+  "aliases": [
+   "HTN",
+   "HTN planning",
+   "HTN planner"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "mid"
+ },
+ {
+  "name": "hierarchical state machine",
+  "aliases": [
+   "HFSM",
+   "hierarchical FSM",
+   "hierarchical finite state machine"
+  ],
+  "sub_kind": "decision structures",
+  "depth": "mid"
+ },
+ {
+  "name": "Rete",
+  "aliases": [
+   "Rete algorithm",
+   "Rete network",
+   "Rete-style rule system"
+  ],
+  "sub_kind": "decision structures",
+  "depth": "mid"
+ },
+ {
+  "name": "potential fields",
+  "aliases": [
+   "potential field",
+   "artificial potential fields",
+   "potential field navigation"
+  ],
+  "sub_kind": "steering and movement",
+  "depth": "mid"
+ },
+ {
+  "name": "flow fields",
+  "aliases": [
+   "flow field",
+   "flowfield",
+   "flow field pathfinding"
+  ],
+  "sub_kind": "steering and movement",
+  "depth": "mid"
+ },
+ {
+  "name": "influence maps",
+  "aliases": [
+   "influence map",
+   "influence mapping"
+  ],
+  "sub_kind": "perception and memory",
+  "depth": "mid"
+ },
+ {
+  "name": "blackboard architecture",
+  "aliases": [
+   "blackboard",
+   "blackboard system",
+   "blackboard AI"
+  ],
+  "sub_kind": "perception and memory",
+  "depth": "mid"
+ },
+ {
+  "name": "sense-think-act loop",
+  "aliases": [
+   "sense think act",
+   "sense-think-act",
+   "sense plan act",
+   "sense-plan-act"
+  ],
+  "sub_kind": "perception and memory",
+  "depth": "mid"
+ },
+ {
+  "name": "AI Director",
+  "aliases": [
+   "director AI",
+   "AI director",
+   "Director AI system"
+  ],
+  "sub_kind": "procedural and scripted",
+  "depth": "mid"
+ },
+ {
+  "name": "dynamic difficulty adjustment",
+  "aliases": [
+   "DDA",
+   "dynamic difficulty",
+   "adaptive difficulty"
+  ],
+  "sub_kind": "procedural and scripted",
+  "depth": "mid"
+ },
+ {
+  "name": "scripted sequences",
+  "aliases": [
+   "scripted sequence",
+   "scripted events",
+   "scripting"
+  ],
+  "sub_kind": "procedural and scripted",
+  "depth": "mid"
+ },
+ {
+  "name": "utility curves",
+  "aliases": [
+   "utility curve",
+   "response curves",
+   "response curve"
+  ],
+  "sub_kind": "procedural and scripted",
+  "depth": "mid"
+ },
+ {
+  "name": "imitation learning",
+  "aliases": [
+   "learning from demonstration",
+   "imitation-learning"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "mid"
+ },
+ {
+  "name": "behaviour cloning",
+  "aliases": [
+   "behavior cloning",
+   "behavioral cloning",
+   "behavioural cloning"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "mid"
+ },
+ {
+  "name": "self-play",
+  "aliases": [
+   "self play",
+   "selfplay"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "mid"
+ },
+ {
+  "name": "neuroevolution",
+  "aliases": [
+   "neuro-evolution",
+   "neural evolution",
+   "NEAT"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "mid"
+ },
+ {
+  "name": "Behavior Designer",
+  "aliases": [
+   "Behaviour Designer",
+   "Behavior Designer Unity"
+  ],
+  "sub_kind": "tooling and architecture",
+  "depth": "mid"
+ },
+ {
+  "name": "Unity ML-Agents",
+  "aliases": [
+   "ML-Agents",
+   "ML Agents",
+   "MLAgents",
+   "Unity ML Agents"
+  ],
+  "sub_kind": "tooling and architecture",
+  "depth": "mid"
+ },
+ {
+  "name": "Environment Query System",
+  "aliases": [
+   "EQS",
+   "Unreal EQS",
+   "Unreal Environment Query System"
+  ],
+  "sub_kind": "tooling and architecture",
+  "depth": "mid"
+ },
+ {
+  "name": "Recast/Detour",
+  "aliases": [
+   "Recast and Detour",
+   "Recast Detour",
+   "Recast navmesh",
+   "Detour"
+  ],
+  "sub_kind": "tooling and architecture",
+  "depth": "mid"
+ },
+ {
+  "name": "counterfactual regret minimisation",
+  "aliases": [
+   "CFR",
+   "counterfactual regret minimization",
+   "counterfactual regret"
+  ],
+  "sub_kind": "game-theory and opponent modelling",
+  "depth": "deep"
+ },
+ {
+  "name": "CFR+",
+  "aliases": [
+   "CFR plus",
+   "CFRplus",
+   "counterfactual regret minimisation plus"
+  ],
+  "sub_kind": "game-theory and opponent modelling",
+  "depth": "deep"
+ },
+ {
+  "name": "Monte Carlo counterfactual regret minimisation",
+  "aliases": [
+   "MCCFR",
+   "Monte Carlo CFR",
+   "MC-CFR"
+  ],
+  "sub_kind": "game-theory and opponent modelling",
+  "depth": "deep"
+ },
+ {
+  "name": "Nash equilibrium solver",
+  "aliases": [
+   "Nash equilibrium",
+   "Nash solver",
+   "Nash equilibrium computation"
+  ],
+  "sub_kind": "game-theory and opponent modelling",
+  "depth": "deep"
+ },
+ {
+  "name": "Bayesian opponent modelling",
+  "aliases": [
+   "Bayesian opponent modeling",
+   "opponent modelling with Bayesian updates",
+   "opponent modeling",
+   "opponent modelling"
+  ],
+  "sub_kind": "game-theory and opponent modelling",
+  "depth": "deep"
+ },
+ {
+  "name": "AlphaZero-style training",
+  "aliases": [
+   "AlphaZero",
+   "AlphaZero training",
+   "AlphaZero self-play"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "deep"
+ },
+ {
+  "name": "deep Q-network",
+  "aliases": [
+   "DQN",
+   "Deep Q-learning",
+   "deep Q learning"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "deep"
+ },
+ {
+  "name": "proximal policy optimisation",
+  "aliases": [
+   "PPO",
+   "proximal policy optimization"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "deep"
+ },
+ {
+  "name": "soft actor-critic",
+  "aliases": [
+   "SAC",
+   "soft actor critic"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "deep"
+ },
+ {
+  "name": "deep deterministic policy gradient",
+  "aliases": [
+   "DDPG",
+   "deep deterministic policy gradients"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "deep"
+ },
+ {
+  "name": "CMA-ES",
+  "aliases": [
+   "covariance matrix adaptation evolution strategy",
+   "CMA ES",
+   "CMAES"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "deep"
+ },
+ {
+  "name": "evolution strategies",
+  "aliases": [
+   "evolution strategy",
+   "ES",
+   "OpenAI evolution strategies"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "deep"
+ },
+ {
+  "name": "hierarchical reinforcement learning",
+  "aliases": [
+   "HRL",
+   "hierarchical RL",
+   "hierarchical reinforcement learning options"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "deep"
+ },
+ {
+  "name": "SARSA",
+  "aliases": [
+   "state-action-reward-state-action",
+   "SARSA learning"
+  ],
+  "sub_kind": "learning-based",
+  "depth": "deep"
+ },
+ {
+  "name": "iterative deepening A*",
+  "aliases": [
+   "IDA*",
+   "IDA star",
+   "IDA"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "deep"
+ },
+ {
+  "name": "jump point search",
+  "aliases": [
+   "JPS",
+   "JPS+"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "deep"
+ },
+ {
+  "name": "Theta*",
+  "aliases": [
+   "Theta star",
+   "any-angle A*",
+   "Theta"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "deep"
+ },
+ {
+  "name": "Lazy Theta*",
+  "aliases": [
+   "lazy Theta star",
+   "Lazy Theta",
+   "Lazy-Theta*"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "deep"
+ },
+ {
+  "name": "hierarchical pathfinding A*",
+  "aliases": [
+   "HPA*",
+   "HPA star",
+   "hierarchical A*"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "deep"
+ },
+ {
+  "name": "upper confidence bounds for trees",
+  "aliases": [
+   "UCT",
+   "UCB for trees",
+   "UCT search"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "deep"
+ },
+ {
+  "name": "rapidly-exploring random tree",
+  "aliases": [
+   "RRT",
+   "RRT*",
+   "rapidly exploring random tree"
+  ],
+  "sub_kind": "search and planning",
+  "depth": "deep"
+ },
+ {
+  "name": "subsumption architecture",
+  "aliases": [
+   "subsumption",
+   "Brooks subsumption",
+   "subsumption AI"
+  ],
+  "sub_kind": "decision structures",
+  "depth": "deep"
+ },
+ {
+  "name": "drama manager",
+  "aliases": [
+   "drama management",
+   "drama manager AI"
+  ],
+  "sub_kind": "procedural and scripted",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenAI Gym-style environments",
+  "aliases": [
+   "Gym environments",
+   "OpenAI Gym",
+   "Gymnasium",
+   "gym"
+  ],
+  "sub_kind": "tooling and architecture",
+  "depth": "deep"
+ },
+ {
+  "name": "PettingZoo",
+  "aliases": [
+   "Petting Zoo",
+   "PettingZoo multi-agent environments"
+  ],
+  "sub_kind": "tooling and architecture",
+  "depth": "deep"
+ }
+]

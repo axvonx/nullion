@@ -1,0 +1,120 @@
+[
+ {
+  "name": "Omega network",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Crossed cube",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "cube-connected cycles",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "switched fabric",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Benes",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "hypercube",
+  "aliases": [
+   "hypercube internetwork topology",
+   "n-cube"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "mesh",
+  "aliases": [
+   "mesh network",
+   "mesh networking",
+   "2D mesh",
+   "mesh topology"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "fat tree",
+  "aliases": [
+   "fat tree topology"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Cambridge Ring",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hierarchical ring",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "point-to-point",
+  "aliases": [
+   "Pt2Pt"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Mesh-of-trees",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Dragonfly+",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "point-to-multipoint",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "arbitrated loop",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "grid",
+  "aliases": [
+   "grid network"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Bubble-sort graph",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Recursive diagonal torus",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Biswapped network",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "bus",
+  "aliases": [
+   "bus network",
+   "bus topology",
+   "shared bus"
+  ],
+  "tier": "Off-by-one"
+ }
+]

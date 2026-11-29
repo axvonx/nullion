@@ -1,5 +1,336 @@
 {
- "code-smell": [],
- "womm_candidates": [],
- "bitflip_candidates": []
+ "code-smell": [
+  {
+   "name": "Alternative Classes with Different Interfaces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "alternative-classes-with-different-interfaces",
+   "why": "Fowler catalogue smell (couplers/OO abusers)"
+  },
+  {
+   "name": "Data Clumps",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "data-clump",
+   "why": "Fowler bloater"
+  },
+  {
+   "name": "Dead Code",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "dead-code",
+   "why": "Fowler dispensable"
+  },
+  {
+   "name": "Divergent Change",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "divergent-change",
+   "why": "Fowler change preventer"
+  },
+  {
+   "name": "Duplicated Code",
+   "aliases": [
+    "duplicate code"
+   ],
+   "judge": "off-by-one",
+   "evidence": "duplicated-code; Inbox: duplicate code",
+   "why": "Fowler dispensable, most widely known smell"
+  },
+  {
+   "name": "Feature Envy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "feature-envy",
+   "why": "Fowler coupler"
+  },
+  {
+   "name": "Flag Argument",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "flag-argument",
+   "why": "named smell in Clean Code tradition"
+  },
+  {
+   "name": "Global Data",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "global-data",
+   "why": "named smell in Refactoring catalogue"
+  },
+  {
+   "name": "Incomplete Library Class",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "incomplete-library-class",
+   "why": "Fowler coupler"
+  },
+  {
+   "name": "Large Class",
+   "aliases": [
+    "God Class",
+    "God object"
+   ],
+   "judge": "npe",
+   "evidence": "large-class; Wikipedia Category:Anti-patterns: God object",
+   "why": "Fowler bloater, God Class is the common name"
+  },
+  {
+   "name": "Long Method",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "long-method; Inbox: long method",
+   "why": "Fowler bloater"
+  },
+  {
+   "name": "Long Parameter List",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "long-parameter-list",
+   "why": "Fowler bloater"
+  },
+  {
+   "name": "Magic Number",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "magic-number; Wikipedia: Magic number (programming)",
+   "why": "named smell and anti-pattern, widely known"
+  },
+  {
+   "name": "Message Chains",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "message-chain",
+   "why": "Fowler coupler"
+  },
+  {
+   "name": "Middle Man",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "middle-man",
+   "why": "Fowler coupler"
+  },
+  {
+   "name": "Mutable Data",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mutable-data",
+   "why": "named smell in Refactoring catalogue"
+  },
+  {
+   "name": "Primitive Obsession",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "primitive-obsession",
+   "why": "Fowler bloater"
+  },
+  {
+   "name": "Refused Bequest",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "refused-bequest; Inbox: Refused bequest",
+   "why": "Fowler OO abuser"
+  },
+  {
+   "name": "Shotgun Surgery",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "shotgun-surgery; Wikipedia: Shotgun surgery",
+   "why": "Fowler change preventer"
+  },
+  {
+   "name": "Speculative Generality",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "speculative-generality",
+   "why": "Fowler dispensable"
+  },
+  {
+   "name": "Temporary Field",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "temporary-field",
+   "why": "Fowler OO abuser"
+  },
+  {
+   "name": "Parallel Inheritance Hierarchies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "parallel-inheritance-hierarchies",
+   "why": "Fowler change preventer"
+  },
+  {
+   "name": "Lazy Class",
+   "aliases": [
+    "lazy element"
+   ],
+   "judge": "npe",
+   "evidence": "lazy-element",
+   "why": "Fowler dispensable"
+  },
+  {
+   "name": "Callback Hell",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "callback-hell",
+   "why": "folk smell, widely named in JavaScript talk"
+  },
+  {
+   "name": "Spaghetti Code",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wikipedia: Spaghetti code",
+   "why": "folk smell, universally named"
+  },
+  {
+   "name": "Lava Flow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Lava flow (programming); Inbox: Lava flow",
+   "why": "named anti-pattern, known to maintainers"
+  },
+  {
+   "name": "Boat Anchor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Boat anchor (metaphor); Inbox: Boat anchor",
+   "why": "named anti-pattern, deep cut"
+  },
+  {
+   "name": "Yo-yo Problem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Yo-yo problem; Inbox: Yo-yo problem",
+   "why": "named anti-pattern, inheritance smell"
+  },
+  {
+   "name": "Action at a Distance",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Action at a distance (computer programming)",
+   "why": "named folk smell, deep internals"
+  },
+  {
+   "name": "Inner-platform Effect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Inner-platform effect",
+   "why": "named anti-pattern, specialist knowledge"
+  },
+  {
+   "name": "Interface Bloat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Interface bloat",
+   "why": "named anti-pattern"
+  },
+  {
+   "name": "Constant Interface",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Constant interface",
+   "why": "named anti-pattern"
+  },
+  {
+   "name": "Poltergeist",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Poltergeist (computer programming)",
+   "why": "named AntiPatterns class smell"
+  },
+  {
+   "name": "Sequential Coupling",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Sequential coupling",
+   "why": "named coupling smell"
+  },
+  {
+   "name": "Object Orgy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Object orgy",
+   "why": "named AntiPatterns smell"
+  },
+  {
+   "name": "Mock Trainwreck",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Mock trainwreck",
+   "why": "named test smell"
+  },
+  {
+   "name": "Anemic Domain Model",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Anemic domain model",
+   "why": "named anti-pattern (Fowler)"
+  },
+  {
+   "name": "Magic String",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Magic string",
+   "why": "named smell, sibling of Magic Number"
+  },
+  {
+   "name": "Magic Pushbutton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Magic pushbutton",
+   "why": "named AntiPatterns smell"
+  },
+  {
+   "name": "Call Super",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Call super",
+   "why": "named anti-pattern, deep cut"
+  },
+  {
+   "name": "Stovepipe System",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Stovepipe system",
+   "why": "named AntiPatterns smell"
+  },
+  {
+   "name": "Database-as-IPC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wikipedia: Database-as-IPC",
+   "why": "named database smell"
+  },
+  {
+   "name": "Error Hiding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wikipedia: Error hiding",
+   "why": "named anti-pattern"
+  },
+  {
+   "name": "Abstraction Inversion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Abstraction inversion",
+   "why": "named anti-pattern, deep cut"
+  },
+  {
+   "name": "Continuous Obsolescence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Continuous obsolescence",
+   "why": "named AntiPatterns smell, deep cut"
+  }
+ ],
+ "womm_candidates": [
+  "Boat Anchor",
+  "Yo-yo Problem",
+  "Lava Flow"
+ ],
+ "bitflip_candidates": [
+  "Inner-platform Effect",
+  "Abstraction Inversion",
+  "Mock Trainwreck"
+ ]
 }

@@ -1,0 +1,54 @@
+{
+ "dependency-injection-framework": [
+  {
+   "name": "Koin",
+   "aliases": [],
+   "judge": "npe",
+   "why": "widely used Kotlin DI container"
+  },
+  {
+   "name": "toothpick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named scope-tree DI library for Java and Android"
+  },
+  {
+   "name": "Transfuse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named Android DI framework"
+  },
+  {
+   "name": "wireup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named Python DI library"
+  },
+  {
+   "name": "react-magnetic-di",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named React DI library"
+  },
+  {
+   "name": "modulation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ruby DI library, but the name is a common word and the scope fit is uncertain"
+  },
+  {
+   "name": "Factory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named Swift and SwiftUI DI container"
+  },
+  {
+   "name": "grafter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Scala wiring library, but unclear whether it is a DI framework"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Flag Argument",
+  "a": {
+   "name": "Flag Argument",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "flag-argument",
+   "why": "named smell in Clean Code tradition"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Boat Anchor",
+  "a": {
+   "name": "Boat Anchor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wikipedia: Boat anchor (metaphor); Inbox: Boat anchor",
+   "why": "named anti-pattern, deep cut"
+  },
+  "b": {
+   "name": "Boat Anchor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Boat anchor (metaphor)",
+   "why": "Named anti-pattern, unused-code metaphor"
+  },
+  "batch": "batch-00.txt"
+ }
+]

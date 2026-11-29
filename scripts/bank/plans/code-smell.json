@@ -1,81 +1,42 @@
 {
- "heads": [
-  "code smell",
-  "test smell",
-  "database smell",
-  "SQL smell",
-  "CSS smell",
-  "anti-pattern",
-  "antipattern"
- ],
- "trees": [
-  "kernel",
-  "src/linux",
-  "src/llvm",
-  "src/cpython",
-  "src/rust",
-  "src/openjdk",
-  "src/postgres",
-  "src/redis",
-  "src/folly",
-  "src/abseil",
-  "src/xnu"
+ "listings": [
+  {
+   "repo": "Luzkan/smells",
+   "path": "content/smells",
+   "type": "file"
+  }
  ],
  "wiki": [
-  "Category:Dispensers",
-  "Category:Couplers"
+  "Category:Anti-patterns"
  ],
  "covers": {
   "Bloaters": [
-   "kernel",
-   "src/linux",
-   "src/llvm",
-   "src/cpython",
-   "src/rust"
+   "Luzkan/smells/content/smells",
+   "Category:Anti-patterns"
   ],
   "Object-orientation abusers": [
-   "src/openjdk",
-   "src/cpython",
-   "src/llvm",
-   "src/folly"
+   "Luzkan/smells/content/smells",
+   "Category:Anti-patterns"
   ],
   "Change preventers": [
-   "kernel",
-   "src/llvm",
-   "src/rust",
-   "src/abseil"
+   "Luzkan/smells/content/smells",
+   "Category:Anti-patterns"
   ],
   "Dispensables": [
-   "kernel",
-   "src/cpython",
-   "src/llvm",
-   "src/postgres",
-   "Category:Dispensers"
+   "Luzkan/smells/content/smells",
+   "Category:Anti-patterns"
   ],
   "Couplers": [
-   "src/folly",
-   "src/abseil",
-   "src/rust",
-   "src/openjdk",
-   "Category:Couplers"
+   "Luzkan/smells/content/smells",
+   "Category:Anti-patterns"
   ],
   "Folk and anti-pattern smells": [
-   "kernel",
-   "src/xnu",
-   "src/postgres",
-   "src/redis",
-   "src/cpython",
-   "src/openjdk"
+   "Luzkan/smells/content/smells",
+   "Category:Anti-patterns"
   ],
   "Domain smells that experts name": [
-   "src/postgres",
-   "src/redis",
-   "src/rust",
-   "src/cpython"
+   "Luzkan/smells/content/smells",
+   "Category:Anti-patterns"
   ]
- },
- "context": [
-  "smell",
-  "code"
- ]
+ }
 }

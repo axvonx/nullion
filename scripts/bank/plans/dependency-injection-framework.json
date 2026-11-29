@@ -1,59 +1,53 @@
 {
- "heads": [
-  "DI container",
-  "IoC container",
-  "Injector",
-  "dependency injection framework"
- ],
- "trees": [
-  "src/awesome-javascript",
-  "src/awesome-react",
-  "src/awesome-vue",
-  "src/openjdk",
-  "src/cpython",
-  "src/rust",
-  "src/llvm",
-  "src/folly",
-  "src/abseil"
- ],
  "extract": [
+  {
+   "tree": "refs",
+   "file": "awesome-dependency-injection.txt",
+   "regex": "^\\S+\\t(.+)$"
+  },
   {
    "tree": "src/awesome-javascript",
    "file": "README.md",
    "regex": "^\\* \\[([^\\]]+)\\].*[Ii]njection"
+  },
+  {
+   "tree": "refs",
+   "file": "github-topic-dependency-injection.txt",
+   "regex": "^[^/]+/([^\\t]+)\\t\\d+\\t(.*)$"
   }
  ],
  "covers": {
   "JVM containers": [
-   "src/openjdk",
-   "src/awesome-javascript"
+   "refs/awesome-dependency-injection.txt",
+   "refs/github-topic-dependency-injection.txt"
   ],
   ".NET containers": [
-   "src/awesome-javascript"
+   "refs/awesome-dependency-injection.txt",
+   "refs/github-topic-dependency-injection.txt"
   ],
   "JavaScript and TypeScript": [
-   "src/awesome-javascript",
-   "src/awesome-react",
-   "src/awesome-vue"
+   "src/awesome-javascript/README.md",
+   "refs/github-topic-dependency-injection.txt"
   ],
   "Python": [
-   "src/cpython",
-   "src/awesome-javascript"
+   "refs/awesome-dependency-injection.txt",
+   "refs/github-topic-dependency-injection.txt"
   ],
   "PHP": [
-   "src/awesome-javascript"
+   "refs/awesome-dependency-injection.txt",
+   "refs/github-topic-dependency-injection.txt"
   ],
   "Go": [
-   "src/rust",
-   "src/awesome-javascript"
+   "refs/awesome-dependency-injection.txt",
+   "refs/github-topic-dependency-injection.txt"
   ],
   "C++": [
-   "src/llvm",
-   "src/folly",
-   "src/abseil"
+   "refs/awesome-dependency-injection.txt",
+   "refs/github-topic-dependency-injection.txt"
   ],
   "Ruby": [
-   "src/awesome-javascript"
+   "refs/awesome-dependency-injection.txt",
+   "refs/github-topic-dependency-injection.txt"
   ]
  },
  "context": [

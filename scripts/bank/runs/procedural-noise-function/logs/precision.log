@@ -1,0 +1,10 @@
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py procedural-noise-function sample  [0s, exit 0]
+procedural-noise-function: sampled 20 of 40 unconfirmed answers -> scripts/bank/mined/procedural-noise-function/sample.json
+
+--- haiku call, 35s, exit 0, prompt 10398 chars, stdout 4428 chars
+"tier_ok": true, "why": "Named libnoise fractal noise module (libnoise source file 'billow'), comparable to the in-scope ridged/turbulence variants; race fits specialists."}, "PCG hash noise": {"member": true, "tier_ok": true, "why": "Scope sub-kind names PCG-based hash when used as the named noise; memory-only evidence, but a real hash-based noise kind. Heisenbug fits deep internals."}, "ridged multifractal": {"member": true, "tier_ok": true, "why": "Named fractal variant in scope; libnoise source 'ridgedmulti' and FastNoise registry 'RIDGED'. Memory leak matches the example tier."}, "Weierstrass–Mandelbrot function": {"member": true, "tier_ok": true, "why": "Wikipedia Category:Noise (graphics) lists it and the article exists; a fractal function used as noise. Heisenbug is plausible for mathematics/graphics specialists."}, "Worley noise (F2-F1)": {"member": false, "tier_ok": false, "why": "F2-F1 is a distance-mode variant of Worley noise (one kind in scope), so it duplicates Worley noise. Race is not the right tier for Worley."}, "value cubic noise": {"member": true, "tier_ok": true, "why": "FastNoise registry line VALUE_CUBIC names a cubic-interpolated value noise, which is within the value-noise sub-kind. Race fits specialists."}, "ping-pong noise": {"member": true, "tier_ok": true, "why": "FastNoise registry line PINGPONG names a named fractal sum variant, in scope like ridged multifractal; memory leak matches the ridged example tier. Wikipedia namesake mismatch noted."}}
+stderr: usage: 5141 in, 7915 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py procedural-noise-function score  [0s, exit 1]
+procedural-noise-function: precision 80% (16/20), tier ok 15/20
+procedural-noise-function: below 90%; fix the source plan or the filter before approving
+

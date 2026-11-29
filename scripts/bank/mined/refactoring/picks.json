@@ -1,15 +1,17 @@
 {
  "womm_candidates": [
-  "Inline Function",
-  "Extract Variable",
-  "Inline Variable",
-  "Extract Method"
+  "Introduce Null Object",
+  "Replace Magic Literal",
+  "Remove Flag Argument",
+  "Strangler Fig",
+  "Branch by Abstraction",
+  "Parallel Change"
  ],
  "bitflip_candidates": [
-  "Inline Function",
-  "Extract Method",
-  "Extract Variable",
-  "Invert If",
-  "Replace Nested Conditional with Guard Clauses"
+  "Split Phase",
+  "Slide Statements",
+  "Return Modified Value",
+  "Preserve Whole Object",
+  "Change Value to Reference"
  ]
 }

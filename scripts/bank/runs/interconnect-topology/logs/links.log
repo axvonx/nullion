@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 14s, exit 0, prompt 1938 chars, stdout 2867 chars
+network": "https://en.wikipedia.org/wiki/Omega_network", "de Bruijn graph": "https://en.wikipedia.org/wiki/De_Bruijn_graph", "Twisted torus": null, "Star graph": "https://en.wikipedia.org/wiki/Star_graph", "Switched mesh": null, "cube-connected cycles": "https://en.wikipedia.org/wiki/Cube-connected_cycles", "Fibonacci cube": "https://en.wikipedia.org/wiki/Fibonacci_cube", "concentrated mesh": null, "k-ary n-cube": null, "arbitrated loop": "https://en.wikipedia.org/wiki/Fibre_Channel", "shuffle-exchange network": null, "Bidirectional ring": null, "Chordal ring": null, "Intel ring-stop interconnect": null, "Kautz graph": null, "HyperX": null, "Slim Fly": null, "Hierarchical ring": null, "Spidergon": null, "Hexagonal mesh": null, "Crossed cube": null, "Folded hypercube": null, "Cambridge Ring": "https://en.wikipedia.org/wiki/Cambridge_Ring", "Benes": "https://en.wikipedia.org/wiki/Beneš_network", "Kautz": null, "Banyan network": "https://en.wikipedia.org/wiki/Banyan_network", "Mesh-of-trees": null, "Generalized hypercube": null, "Dragonfly+": null, "Delta network": null, "Baseline network": null, "Gamma network": null, "k-ary n-tree": null, "XGFT": null, "Generalized fat tree": null, "Tree of meshes": null, "Hypermesh": null, "Hierarchical cubic network": null, "Möbius cube": null, "Extended hypercube": null, "Recursive diagonal torus": null, "Pancake graph": null, "Bubble-sort graph": null, "Biswapped network": null, "Hyper-de Bruijn": null, "qtree": null, "hypertree": null}}}}
+stderr: usage: 5296 in, 3780 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py interconnect-topology  [0s, exit 0]
+wikipedia 24/24
+25/70 answers linked across 1 categories
+dropped as broken: {'wikipedia disambiguation': 1}
+0 links on other hosts left out → design/links/review.txt
+

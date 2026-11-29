@@ -1,0 +1,589 @@
+{
+ "dependency-injection-framework": [
+  {
+   "name": "Acclimate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acclimate",
+   "why": "Named DI registry entry"
+  },
+  {
+   "name": "Ichor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ichor - C++20 Microservice Bootstrapping Framework",
+   "why": "C++ DI bootstrapping framework"
+  },
+  {
+   "name": "Koin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "koin - pragmatic dependency injection for Kotlin & Kotlin Multiplatform",
+   "why": "Kotlin DI framework"
+  },
+  {
+   "name": "tsyringe",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "tsyringe - Lightweight dependency injection container for JavaScript/TypeScript",
+   "why": "Lightweight TypeScript DI container"
+  },
+  {
+   "name": "dependency-injector",
+   "aliases": [
+    "python-dependency-injector"
+   ],
+   "judge": "race",
+   "evidence": "python-dependency-injector - Dependency injection framework for Python",
+   "why": "Python DI framework"
+  },
+  {
+   "name": "injector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "injector - Python dependency injection framework, inspired by Guice",
+   "why": "Guice-inspired Python DI framework"
+  },
+  {
+   "name": "lagom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lagom - Autowiring dependency injection container for python 3",
+   "why": "Autowiring Python DI container"
+  },
+  {
+   "name": "dry-auto_inject",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dry-auto_inject - Container-agnostic constructor injection mixin",
+   "why": "Ruby constructor injection mixin"
+  },
+  {
+   "name": "Awilix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "awilix - Extremely powerful Inversion of Control (IoC) container for Node.JS",
+   "why": "Node.js IoC container"
+  },
+  {
+   "name": "MacWire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "macwire - Zero-cost, compile-time, type-safe dependency injection library",
+   "why": "Compile-time DI library"
+  },
+  {
+   "name": "Scaldi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "scaldi - Lightweight Scala Dependency Injection Library",
+   "why": "Scala DI library"
+  },
+  {
+   "name": "TypeDI",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "typedi - Simple yet powerful dependency injection tool for JavaScript and TypeScript",
+   "why": "TypeScript DI tool"
+  },
+  {
+   "name": "injection-js",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "injection-js - Dependency injection library for JavaScript and TypeScript",
+   "why": "Angular-derived JS injector"
+  },
+  {
+   "name": "Bottle.js",
+   "aliases": [
+    "bottlejs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bottlejs - A powerful dependency injection micro container for JavaScript applications",
+   "why": "JavaScript DI micro container"
+  },
+  {
+   "name": "laminas-servicemanager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "laminas-servicemanager - Factory-Driven Dependency Injection Container",
+   "why": "PHP DI container"
+  },
+  {
+   "name": "AppleGuice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AppleGuice - Effortless dependency injection framework for Objective-C",
+   "why": "Objective-C DI framework"
+  },
+  {
+   "name": "AutoDI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AutoDI - Dependency injection made simple.",
+   "why": "Simple DI library"
+  },
+  {
+   "name": "AutoInject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AutoInject - Reflection-free node-based dependency injection for C# Godot scripts",
+   "why": "Godot C# DI library"
+  },
+  {
+   "name": "CarbonGraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CarbonGraph - A Swift dependency injection / lookup framework for iOS",
+   "why": "Swift iOS DI framework"
+  },
+  {
+   "name": "Cleanse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cleanse - Lightweight Swift Dependency Injection Framework",
+   "why": "Swift DI framework"
+  },
+  {
+   "name": "DIKit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DIKit - Dependency Injection Framework for Swift, inspired by KOIN",
+   "why": "Swift DI framework"
+  },
+  {
+   "name": "DITranquillity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DITranquillity - Dependency injection for iOS (Swift)",
+   "why": "Swift iOS DI library"
+  },
+  {
+   "name": "Deli",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deli - Deli is an easy-to-use Dependency Injection(DI).",
+   "why": "Easy-to-use DI library"
+  },
+  {
+   "name": "Factory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Factory - A modern approach to Container-Based Dependency Injection for Swift and SwiftUI.",
+   "why": "SwiftUI DI container"
+  },
+  {
+   "name": "FastDepends",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FastDepends - FastAPI Dependency Injection system extracted from FastAPI",
+   "why": "Standalone FastAPI-derived DI"
+  },
+  {
+   "name": "FieryCrucible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FieryCrucible - A minimalist type safe Swift dependency injection library",
+   "why": "Minimal Swift DI library"
+  },
+  {
+   "name": "Grace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grace - Grace is a feature rich dependency injection container library",
+   "why": "Feature-rich DI container library"
+  },
+  {
+   "name": "IOC-golang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IOC-golang - A Golang depenedency injection framework",
+   "why": "Go DI framework"
+  },
+  {
+   "name": "MicroResolver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MicroResolver - Extremely Fast Dependency Injection Library.",
+   "why": "Fast DI library"
+  },
+  {
+   "name": "PopKorn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PopKorn - DI can be simple. Forget about modules and components.",
+   "why": "Simple DI library"
+  },
+  {
+   "name": "Pure.DI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pure.DI - Pure DI for .NET",
+   "why": ".NET source-generated DI"
+  },
+  {
+   "name": "Ray.Di",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ray.Di - A dependency injection framework for PHP",
+   "why": "PHP DI framework"
+  },
+  {
+   "name": "Reflex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reflex - Minimal dependency injection framework for Unity",
+   "why": "Minimal Unity DI framework"
+  },
+  {
+   "name": "SafeDI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SafeDI - Compile-time-safe dependency injection for Swift without the boilerplate",
+   "why": "Compile-time-safe Swift DI"
+  },
+  {
+   "name": "SwiftDI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SwiftDI - SwiftDI the new way to use your dependency in Swift 5.1",
+   "why": "Swift DI library"
+  },
+  {
+   "name": "Swinject",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Swinject - Dependency injection framework for Swift with iOS/macOS/Linux",
+   "why": "Popular Swift DI framework"
+  },
+  {
+   "name": "UniDi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UniDi - Dependency Injection for Unity",
+   "why": "Unity DI library"
+  },
+  {
+   "name": "VContainer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VContainer - The extra fast, minimum code size, GC-free DI",
+   "why": "Unity GC-free DI library"
+  },
+  {
+   "name": "autumn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "autumn - Dependency Injection framework for OneScript",
+   "why": "OneScript DI framework"
+  },
+  {
+   "name": "brandi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "brandi - The dependency injection container powered by TypeScript.",
+   "why": "TypeScript DI container"
+  },
+  {
+   "name": "container-ioc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "container-ioc - Inversion of Control container & Dependency Injection for Javascript",
+   "why": "JavaScript IoC container"
+  },
+  {
+   "name": "di-wise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "di-wise - Lightweight and flexible dependency injection library for JavaScript and TypeScript",
+   "why": "JS/TS DI library"
+  },
+  {
+   "name": "didi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "didi - Dependency Injection for JavaScript",
+   "why": "JavaScript DI library"
+  },
+  {
+   "name": "diod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "diod - A very opinionated inversion of control (IoC) container and dependency injector for Typescript",
+   "why": "Opinionated TypeScript IoC container"
+  },
+  {
+   "name": "dioma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dioma - Elegant dependency injection container for vanilla JavaScript and TypeScript",
+   "why": "JS/TS DI container"
+  },
+  {
+   "name": "dishka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dishka - Cute dependency injection (DI) framework for Python",
+   "why": "Python DI framework"
+  },
+  {
+   "name": "ditox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ditox - Dependency injection for modular web applications",
+   "why": "Modular web DI library"
+  },
+  {
+   "name": "diwire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "diwire - Extremely fast, type-safe dependency injection for Python",
+   "why": "Python DI library"
+  },
+  {
+   "name": "go-argmapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "go-argmapper - A runtime dependency-injection library for Go",
+   "why": "Go runtime DI library"
+  },
+  {
+   "name": "gone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gone - A Lightweight Dependency Injection Framework for Go",
+   "why": "Go DI framework"
+  },
+  {
+   "name": "grafter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "grafter - Grafter is a library to configure and wire Scala applications",
+   "why": "Scala wiring library"
+  },
+  {
+   "name": "inject.dart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "inject.dart - Compile-time dependency injection for Dart and Flutter",
+   "why": "Dart compile-time DI"
+  },
+  {
+   "name": "injectable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "injectable - Python Dependency Injection for Humans",
+   "why": "Python DI library"
+  },
+  {
+   "name": "injekt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "injekt - Next-gen Dependency Injection for Kotlin (WIP)",
+   "why": "Kotlin DI library"
+  },
+  {
+   "name": "iti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iti - ~1kB Dependency Injection Library for Typescript and React",
+   "why": "TypeScript/React DI library"
+  },
+  {
+   "name": "jab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "jab - C# Source Generator based dependency injection container implementation.",
+   "why": "C# source-generated DI container"
+  },
+  {
+   "name": "kapsule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kapsule - Minimalist Kotlin dependency injection",
+   "why": "Minimal Kotlin DI"
+  },
+  {
+   "name": "katana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "katana - Lightweight, minimalistic dependency injection library for Kotlin & Android",
+   "why": "Kotlin Android DI library"
+  },
+  {
+   "name": "kessoku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kessoku - Next-generation google/wire with parallel dependency injection for Go",
+   "why": "Go DI, wire successor"
+  },
+  {
+   "name": "kink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kink - Dependency injection container made for Python",
+   "why": "Python DI container"
+  },
+  {
+   "name": "kiwi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kiwi - A simple compile-time dependency injection library for Dart and Flutter",
+   "why": "Dart compile-time DI"
+  },
+  {
+   "name": "kod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kod - A generics based dependency injection application framework for Go",
+   "why": "Go generics DI framework"
+  },
+  {
+   "name": "kotlin-inject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kotlin-inject - Dependency injection lib for kotlin",
+   "why": "Kotlin DI library"
+  },
+  {
+   "name": "lightsaber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lightsaber - Compile time dependency injection framework for JVM languages",
+   "why": "JVM compile-time DI framework"
+  },
+  {
+   "name": "magnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "magnet - Dependency injection library for modular Android applications",
+   "why": "Android modular DI library"
+  },
+  {
+   "name": "metro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "metro - A multiplatform, compile-time dependency injection framework for Kotlin",
+   "why": "Kotlin compile-time DI framework"
+  },
+  {
+   "name": "needle-di",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "needle-di - A lightweight, type-safe Dependency Injection (DI) library",
+   "why": "TypeScript DI library"
+  },
+  {
+   "name": "node-dependency-injection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "node-dependency-injection - The NodeDependencyInjection component",
+   "why": "Node.js DI component"
+  },
+  {
+   "name": "obsidian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "obsidian - Dependency injection library for TypeScript and React applications",
+   "why": "TypeScript/React DI library"
+  },
+  {
+   "name": "python-injection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "python-injection - Dead-simple dependency injection framework for Python.",
+   "why": "Python DI framework"
+  },
+  {
+   "name": "react-ioc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "react-ioc - Hierarchical Dependency Injection with new React 16 Context API",
+   "why": "React hierarchical DI"
+  },
+  {
+   "name": "redi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "redi - A dependency injection library for TypeScript & JavaScript",
+   "why": "TS/JS DI library"
+  },
+  {
+   "name": "rewire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rewire - Dependency injection for Elixir. Zero code changes required.",
+   "why": "Elixir DI library"
+  },
+  {
+   "name": "rodi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rodi - Implementation of dependency injection for Python 3",
+   "why": "Python DI implementation"
+  },
+  {
+   "name": "swift-dependencies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "swift-dependencies - A dependency management library inspired by SwiftUI's",
+   "why": "Swift DI inspired by SwiftUI"
+  },
+  {
+   "name": "sword",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sword - A compile time dependency injection library for Swift",
+   "why": "Swift compile-time DI"
+  },
+  {
+   "name": "syrinj",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "syrinj - Simpler dependency injection for Unity3D",
+   "why": "Unity3D DI library"
+  },
+  {
+   "name": "that-depends",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "that-depends - Simple, typed dependency-injection framework for Python",
+   "why": "Python typed DI framework"
+  },
+  {
+   "name": "typescript-ioc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "typescript-ioc - A Lightweight annotation-based dependency injection container for typescript.",
+   "why": "TypeScript annotation DI container"
+  },
+  {
+   "name": "typhoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "typhoon - Powerful dependency injection for Objective-C",
+   "why": "Objective-C DI framework"
+  },
+  {
+   "name": "ulfberht",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ulfberht - A small but powerful & opinionated DI library. Written in Kotlin",
+   "why": "Kotlin annotation-processed DI"
+  },
+  {
+   "name": "whetstone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "whetstone - Whetstone is a dependency injection framework for Android",
+   "why": "Android DI over Dagger"
+  },
+  {
+   "name": "yatagan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "yatagan - Dependency Injection framework based on Google's Dagger2 API",
+   "why": "Dagger2-API compatible DI"
+  }
+ ]
+}

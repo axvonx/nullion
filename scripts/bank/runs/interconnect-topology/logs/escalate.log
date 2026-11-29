@@ -1,0 +1,11 @@
+--- gemini call, 20s, exit 0, prompt 3833 chars, stdout 303 chars
+Resolved all 9 disputes in [resolved-candidates.json](file:///Users/axvon/nullion/scripts/bank/mined/interconnect-topology/resolved-candidates.json) and [resolved-aliases.json](file:///Users/axvon/nullion/scripts/bank/mined/interconnect-topology/resolved-aliases.json):
+
+- kept: 9
+- low: 0
+- dropped: 0
+
+
+--- gemini via claude:claude-haiku-5-5 call, 9s, exit 0, prompt 3833 chars, stdout 547 chars
+{"files": {"scripts/bank/mined/interconnect-topology/resolved-candidates.json": {"interconnect-topology": [{"name": "Switched mesh", "aliases": [], "judge": "race", "confidence": "low", "why": "named switch-fabric mesh topology with its own topology-category article; close to a modifier of mesh, so a person should confirm"}, {"name": "qtree", "aliases": [], "judge": "heisenbug", "why": "quadtree network topology named in booksim's networks source, deep internals only"}]}, "scripts/bank/mined/interconnect-topology/resolved-aliases.json": {}}}
+stderr: usage: 4777 in, 1595 out

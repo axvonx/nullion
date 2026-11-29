@@ -1,0 +1,102 @@
+{
+ "Omega network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Multistage indirect network; Wikipedia article 'Omega network' exists. Leak tier matches the scope examples."
+ },
+ "Crossed cube": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named hypercube variant from the literature (Efe, 1991). Kept from memory, not from a source line. Race tier fits specialists."
+ },
+ "cube-connected cycles": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line in Category:Network topology and Wikipedia article 'Cube-connected cycles'. Race tier matches the scope examples."
+ },
+ "switched fabric": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Generic term for a switch-based interconnect, a description rather than a named wiring pattern. It appears in Category:Network topology, but the Out rule on generic descriptions applies."
+ },
+ "Benes": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Multistage Benes network; Wikipedia article 'Beneš' exists. Scope examples place Benes in the Memory leak tier, not Heisenbug."
+ },
+ "hypercube": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line 'Hypercube internetwork topology' in Category:Network topology; Wikipedia 'Hypercube'. Off-by-one tier is not used here, but the Null pointer exception tier matches the scope examples."
+ },
+ "mesh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source lines CustomMesh and MeshDirCorners_XY in gem5 configs, and Wikipedia 'Mesh'. Off-by-one tier matches the scope examples."
+ },
+ "fat tree": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Source line 'Fat tree' in Category:Network topology; Wikipedia 'Fat tree' exists. Scope examples place fat tree in the Null pointer exception tier, not Memory leak."
+ },
+ "Cambridge Ring": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Source line 'Cambridge Ring (computer network)' in Category:Network topology; a historical ring LAN layout. Heisenbug is too deep for a historical LAN that specialists know; Race fits better."
+ },
+ "Hierarchical ring": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named network-on-chip and NUMA ring variant from the literature; kept from memory. Race tier fits specialists."
+ },
+ "point-to-point": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Source line Pt2Pt in gem5 configs (abbreviation of the same name) and 'Point-to-point (telecommunications)' in Category:Network topology. It is a named two-node topology that most people know, so Null pointer exception is too deep; Off-by-one fits better."
+ },
+ "Mesh-of-trees": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named mesh-of-trees network (Leighton); kept from memory. Heisenbug tier matches the scope examples."
+ },
+ "Dragonfly+": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named dragonfly variant listed in the scope's In list and examples; the source line 'dragonfly' in booksim networks supports the family. Heisenbug matches the scope examples."
+ },
+ "point-to-multipoint": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Source line 'Point-to-multipoint communication' exists, but it names a generic one-to-many communication pattern, not a named topology. Leak tier is plausible for telecom people."
+ },
+ "arbitrated loop": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line 'Arbitrated loop' in Category:Network topology and Wikipedia article 'Arbitrated loop'; a named loop topology (Fibre Channel AL). Race tier fits specialists."
+ },
+ "grid": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Source line 'Grid network' exists, but grid is a synonym of mesh, which is already kept, so it is a duplicate. Off-by-one tier is plausible."
+ },
+ "Bubble-sort graph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named graph family used as an interconnection network in the literature; kept from memory. Heisenbug fits deep-internals specialists."
+ },
+ "Recursive diagonal torus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named torus variant from interconnection-network literature; kept from memory. Heisenbug fits deep specialists."
+ },
+ "Biswapped network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named interconnection network from the literature (biswapped networks); kept from memory. Heisenbug fits deep specialists."
+ },
+ "bus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line 'Bus network' in Category:Network topology and Wikipedia 'Bus'. Off-by-one matches the scope examples."
+ }
+}

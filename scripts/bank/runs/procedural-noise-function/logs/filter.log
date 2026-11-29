@@ -16,3 +16,28 @@ stderr: usage: 7917 in, 3739 out
 --- haiku call, 17s, exit 0, prompt 15439 chars, stdout 2408 chars
 echnique, less widely known"}, {"name": "OpenSimplex noise", "aliases": ["OpenSimplex"], "judge": "npe", "evidence": "Wikipedia Category:Noise (graphics): OpenSimplex noise", "why": "Patent-free successor to simplex noise"}, {"name": "Wavelet noise", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Noise (graphics): Wavelet noise", "why": "Named wavelet noise, Cook and DeRose technique"}], "womm_candidates": [{"name": "Value noise", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Noise (graphics): Value noise", "why": "Feels obscure, but is common"}, {"name": "Gradient noise", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Noise (graphics): Gradient noise", "why": "Sounds clever, is generic"}, {"name": "OpenSimplex noise", "aliases": ["OpenSimplex"], "judge": "npe", "evidence": "Wikipedia Category:Noise (graphics): OpenSimplex noise", "why": "Popular cliché pick for noise"}], "bitflip_candidates": [{"name": "Wavelet noise", "aliases": [], "judge": "npe", "evidence": "Wikipedia Category:Noise (graphics): Wavelet noise", "why": "Delightful deep cut, Cook and DeRose"}, {"name": "Gradient noise", "aliases": [], "judge": "leak", "evidence": "Wikipedia Category:Noise (graphics): Gradient noise", "why": "Deep cut, rarely named precisely"}, {"name": "Worley noise", "aliases": [], "judge": "off-by-one", "evidence": "Wikipedia Category:Noise (graphics): Worley noise", "why": "Cellular noise, delightfully distinctive name"}]}, "aliases": {}}
 stderr: usage: 7944 in, 3908 out
+--- gemini call, 29s, exit 0, prompt 7293 chars, stdout 3 chars
+21
+
+
+--- haiku call, 38s, exit 0, prompt 9535 chars, stdout 1604 chars
+one","evidence":"Wikipedia: Perlin noise; libnoise perlin module","why":"classic gradient noise"},{"name":"Simplex noise","aliases":[],"judge":"off-by-one","evidence":"Wikipedia Category:Noise: Simplex noise","why":"simplex-grid gradient noise"},{"name":"Worley noise","aliases":["Voronoi noise"],"judge":"off-by-one","evidence":"Wikipedia: Worley noise; libnoise voronoi module","why":"cellular distance noise"},{"name":"Value noise","aliases":[],"judge":"off-by-one","evidence":"Wikipedia: Value noise","why":"interpolated lattice values"},{"name":"Gradient noise","aliases":[],"judge":"leak","evidence":"Wikipedia: Gradient noise","why":"gradient-based alternative family"},{"name":"OpenSimplex","aliases":["OpenSimplex noise"],"judge":"leak","evidence":"Wikipedia: OpenSimplex noise","why":"patent-free simplex successor"},{"name":"Wavelet noise","aliases":[],"judge":"npe","evidence":"Wikipedia: Wavelet noise","why":"Cook and DeRose 2005"},{"name":"turbulence","aliases":[],"judge":"leak","evidence":"libnoise module turbulence","why":"sum-of-octaves fractal variant"},{"name":"ridged multifractal","aliases":["RidgedMulti"],"judge":"leak","evidence":"libnoise module ridgedmulti","why":"ridged fractal sum technique"},{"name":"billow","aliases":[],"judge":"heisenbug","evidence":"libnoise module billow","why":"libnoise billow fractal variant"}],"womm_candidates":["Worley noise","Value noise","Gradient noise"],"bitflip_candidates":["billow","turbulence","ridged multifractal"]},"aliases":{}}
+stderr: usage: 5051 in, 9117 out
+--- haiku call, 11s, exit 0, prompt 10370 chars, stdout 113 chars
+{"candidates": {"procedural-noise-function": [], "womm_candidates": [], "bitflip_candidates": []}, "aliases": {}}
+stderr: usage: 5440 in, 2147 out
+--- gemini via claude:claude-haiku-5-5 call, 12s, exit 0, prompt 7293 chars, stdout 197 chars
+{"files": {"scripts/bank/mined/procedural-noise-function/batch-00.a-candidates.json": {"procedural-noise-function": []}, "scripts/bank/mined/procedural-noise-function/batch-00.a-aliases.json": {}}}
+stderr: usage: 5413 in, 2302 out
+--- haiku call, 6s, exit 0, prompt 10712 chars, stdout 64 chars
+{"candidates": {"procedural-noise-function": []}, "aliases": {}}
+stderr: usage: 5480 in, 1093 out
+--- gemini via claude:claude-haiku-5-5 call, 7s, exit 0, prompt 7293 chars, stdout 246 chars
+{"files": {"scripts/bank/mined/procedural-noise-function/batch-00.a-candidates.json": {"procedural-noise-function": [], "womm_candidates": [], "bitflip_candidates": []}, "scripts/bank/mined/procedural-noise-function/batch-00.a-aliases.json": {}}}
+stderr: usage: 5453 in, 1266 out
+--- gemini via claude:claude-haiku-5-5 call, 11s, exit 0, prompt 7293 chars, stdout 197 chars
+{"files": {"scripts/bank/mined/procedural-noise-function/batch-00.a-candidates.json": {"procedural-noise-function": []}, "scripts/bank/mined/procedural-noise-function/batch-00.a-aliases.json": {}}}
+stderr: usage: 5413 in, 2237 out
+--- haiku call, 17s, exit 0, prompt 10370 chars, stdout 96 chars
+{"candidates": {"procedural-noise-function": []}, "aliases": {"Simplex noise": ["webgl-noise"]}}
+stderr: usage: 5440 in, 3769 out

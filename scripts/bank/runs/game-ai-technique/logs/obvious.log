@@ -1,0 +1,21 @@
+--- haiku call, 9s, exit 0, prompt 5091 chars, stdout 1208 chars
+[
+  {"name": "A*", "aliases": ["A star", "A-star", "AStar", "A* search", "A* pathfinding"], "tier": "off-by-one"},
+  {"name": "minimax", "aliases": ["min-max", "MiniMax", "min max"], "tier": "off-by-one"},
+  {"name": "behaviour tree", "aliases": ["behavior tree", "behaviour trees", "behavior trees", "BT"], "tier": "off-by-one"},
+  {"name": "finite state machine", "aliases": ["FSM", "finite-state machine", "finite state automaton"], "tier": "off-by-one"},
+  {"name": "reinforcement learning", "aliases": ["RL", "reinforcement-learning"], "tier": "off-by-one"},
+  {"name": "Q-learning", "aliases": ["Q learning", "QLearning", "Q-Learning"], "tier": "off-by-one"},
+  {"name": "flocking", "aliases": ["boids", "boid", "Boids flocking"], "tier": "off-by-one"},
+  {"name": "Monte Carlo tree search", "aliases": ["MCTS", "Monte-Carlo tree search", "Monte Carlo Tree Search"], "tier": "npe"},
+  {"name": "goal-oriented action planning", "aliases": ["GOAP", "goal oriented action planning"], "tier": "npe"},
+  {"name": "navmesh", "aliases": ["navigation mesh", "nav mesh", "NavMesh"], "tier": "npe"},
+  {"name": "Dijkstra's algorithm", "aliases": ["Dijkstra algorithm", "Dijkstra", "Dijkstra's"], "tier": "npe"}
+]
+stderr: usage: 3140 in, 1825 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py game-ai-technique  [0s, exit 0]
+game-ai-technique: 4 aliases, 7 new answers, 4 promoted from the Inbox
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py game-ai-technique  [0s, exit 0]
+game-ai-technique: 0 aliases, 0 new answers, 0 promoted from the Inbox
+

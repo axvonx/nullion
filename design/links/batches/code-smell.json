@@ -1,0 +1,429 @@
+{
+ "id": "code-smell",
+ "prompt": "Name a code smell",
+ "accepts": "Any named symptom of poor code structure from Fowler and Beck's catalogue or a published anti-pattern or smell list.",
+ "answers": [
+  {
+   "name": "Dead Code",
+   "aliases": [
+    "unused code",
+    "unreachable code"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Long Method",
+   "aliases": [
+    "long function",
+    "giant method"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Spaghetti Code",
+   "aliases": [
+    "spaghetti"
+   ],
+   "tier": "Off-by-one"
+  },
+  {
+   "name": "Yo-yo Problem",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Poltergeist",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Boat Anchor",
+   "aliases": [],
+   "tier": "Works on my machine"
+  },
+  {
+   "name": "Duplicated Code",
+   "aliases": [
+    "duplicate code",
+    "code duplication"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Large Class",
+   "aliases": [
+    "God Class",
+    "God object",
+    "Blob"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Long Parameter List",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Magic Number",
+   "aliases": [
+    "magic numbers",
+    "hardcoded number"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Message Chains",
+   "aliases": [
+    "message-chain"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Middle Man",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Mutable Data",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Refused Bequest",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Lazy Class",
+   "aliases": [
+    "lazy element"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Callback Hell",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Lava Flow",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Magic String",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Switch Statements",
+   "aliases": [
+    "switch statement",
+    "switch smell"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Cargo Cult Programming",
+   "aliases": [
+    "cargo cult",
+    "cargo cult code"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Copy-Paste Programming",
+   "aliases": [
+    "copy-paste"
+   ],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Big Ball of Mud",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Reinvent the Wheel",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Hard Code",
+   "aliases": [],
+   "tier": "Null pointer exception"
+  },
+  {
+   "name": "Data Clumps",
+   "aliases": [
+    "data-clump"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Feature Envy",
+   "aliases": [
+    "envy"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Global Data",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Primitive Obsession",
+   "aliases": [
+    "primitive obsession smell"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Speculative Generality",
+   "aliases": [
+    "speculative generality smell"
+   ],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Temporary Field",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Interface Bloat",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Constant Interface",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Sequential Coupling",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Error Hiding",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Data Class",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Inappropriate Intimacy",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Ravioli Code",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Lasagna Code",
+   "aliases": [],
+   "tier": "Memory leak"
+  },
+  {
+   "name": "Divergent Change",
+   "aliases": [
+    "divergent"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Shotgun Surgery",
+   "aliases": [
+    "shotgun"
+   ],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Parallel Inheritance Hierarchies",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Inner-platform Effect",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Object Orgy",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Mock Trainwreck",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Anemic Domain Model",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Magic Pushbutton",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Stovepipe System",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Flag Argument",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Golden Hammer",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Spaghetti Query",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Fragile Test",
+   "aliases": [],
+   "tier": "Race condition"
+  },
+  {
+   "name": "Alternative Classes with Different Interfaces",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Incomplete Library Class",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Action at a Distance",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Call Super",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Abstraction Inversion",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Continuous Obsolescence",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Comments as Deodorant",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Assertion Roulette",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Eager Test",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Mystery Guest",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "General Fixture",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Conditional Test Logic",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Obscure Test",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Erratic Test",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Test Code Duplication",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Sensitive Equality",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Naive Trees",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Index Shotgun",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Fear of the Unknown",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Ambiguous Groups",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Implicit Columns",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Metadata Tribbles",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Jaywalking",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Input Kluge",
+   "aliases": [],
+   "tier": "Heisenbug"
+  },
+  {
+   "name": "Database-as-IPC",
+   "aliases": [],
+   "tier": "Bit Flip"
+  }
+ ]
+}

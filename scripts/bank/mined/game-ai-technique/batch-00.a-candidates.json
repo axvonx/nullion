@@ -1,60 +1,45 @@
 {
  "game-ai-technique": [
   {
-   "name": "navigation mesh",
+   "name": "0x88 board representation",
    "aliases": [
-    "navmesh"
+    "0x88"
    ],
-   "judge": "npe",
-   "evidence": "DetourNavMesh (recastnavigation/recastnavigation/Detour/Include)",
-   "why": "core movement structure, named by Recast/Detour"
+   "judge": "heisenbug",
+   "evidence": "0x88 (Wikipedia Category:Game artificial intelligence)",
+   "why": "named chess board data structure used in engine move generation"
   },
   {
-   "name": "Rete",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "memory (no source)",
-   "why": "rule-matching network for production rule systems"
-  },
-  {
-   "name": "blackboard architecture",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "memory (no source)",
-   "why": "shared knowledge store for cooperating AI modules"
-  },
-  {
-   "name": "potential fields",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "memory (no source)",
-   "why": "steering by summed attractive and repulsive forces"
-  },
-  {
-   "name": "neuroevolution",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "memory (no source)",
-   "why": "evolving neural network controllers with genetic methods"
-  },
-  {
-   "name": "counterfactual regret minimisation",
+   "name": "behavior selection algorithm",
    "aliases": [
-    "CFR"
+    "behaviour selection algorithm"
    ],
    "judge": "race",
-   "evidence": "memory (no source)",
-   "why": "regret-based equilibrium solver for imperfect-information games"
+   "evidence": "Behavior selection algorithm (Wikipedia Category:Game artificial intelligence)",
+   "why": "named action-selection architecture from game AI literature"
+  },
+  {
+   "name": "any-angle path planning",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Any-angle path planning (Wikipedia Category:Path planning)",
+   "why": "named family of path planners (Theta*, Lazy Theta*)"
+  },
+  {
+   "name": "move ordering",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Move ordering (Wikipedia Category:Game artificial intelligence)",
+   "why": "named alpha-beta search enhancement known to search specialists"
+  },
+  {
+   "name": "Recast/Detour",
+   "aliases": [
+    "Recast navigation"
+   ],
+   "judge": "race",
+   "evidence": "recastnavigation/recastnavigation/Detour/Include (file names); DetourNavMeshQuery",
+   "why": "named navmesh generation and query middleware, listed in scope In"
   }
- ],
- "womm_candidates": [
-  "Rete",
-  "blackboard architecture",
-  "potential fields"
- ],
- "bitflip_candidates": [
-  "counterfactual regret minimisation",
-  "neuroevolution",
-  "navigation mesh"
  ]
 }

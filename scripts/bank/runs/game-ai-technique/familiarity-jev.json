@@ -1,0 +1,338 @@
+{
+ "A*": {
+  "score": 4.65,
+  "confidence": 0.66
+ },
+ "behaviour tree": {
+  "score": 3.65,
+  "confidence": 0.57
+ },
+ "finite state machine": {
+  "score": 4.88,
+  "confidence": 0.66
+ },
+ "reinforcement learning": {
+  "score": 3.96,
+  "confidence": 0.42
+ },
+ "Q-learning": {
+  "score": 2.78,
+  "confidence": 0.66
+ },
+ "flocking": {
+  "score": 2.96,
+  "confidence": 0.62
+ },
+ "decision tree": {
+  "score": 3.89,
+  "confidence": 0.38
+ },
+ "minimax": {
+  "score": 4.3,
+  "confidence": 0.55
+ },
+ "Dijkstra's algorithm": {
+  "score": 4.13,
+  "confidence": 0.4
+ },
+ "IDA*": {
+  "score": 2.33,
+  "confidence": 0.58
+ },
+ "goal-oriented action planning": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ "navmesh": {
+  "score": 3.1,
+  "confidence": 0.62
+ },
+ "steering behaviours": {
+  "score": 2.61,
+  "confidence": 0.63
+ },
+ "hierarchical state machine": {
+  "score": 2.52,
+  "confidence": 0.6
+ },
+ "scripted sequences": {
+  "score": 3.37,
+  "confidence": 0.26
+ },
+ "imitation learning": {
+  "score": 1.97,
+  "confidence": 0.67
+ },
+ "self-play": {
+  "score": 3.17,
+  "confidence": 0.58
+ },
+ "AlphaZero-style training": {
+  "score": 2.32,
+  "confidence": 0.59
+ },
+ "utility AI": {
+  "score": 2.46,
+  "confidence": 0.66
+ },
+ "negamax": {
+  "score": 1.95,
+  "confidence": 0.66
+ },
+ "expectiminimax": {
+  "score": 1.87,
+  "confidence": 0.64
+ },
+ "quiescence search": {
+  "score": 0.93,
+  "confidence": 0.71
+ },
+ "principal variation search": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "probabilistic roadmap": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "rapidly exploring random tree": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "Floyd-Warshall algorithm": {
+  "score": 2.33,
+  "confidence": 0.46
+ },
+ "bitboard": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "endgame tablebase": {
+  "score": 1.61,
+  "confidence": 0.6
+ },
+ "contraction hierarchies": {
+  "score": 0.87,
+  "confidence": 0.68
+ },
+ "influence maps": {
+  "score": 2.22,
+  "confidence": 0.7
+ },
+ "blackboard architecture": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "neuroevolution": {
+  "score": 1.74,
+  "confidence": 0.68
+ },
+ "deep Q-network": {
+  "score": 2.62,
+  "confidence": 0.64
+ },
+ "Proximal Policy Optimization": {
+  "score": 1.56,
+  "confidence": 0.62
+ },
+ "any-angle path planning": {
+  "score": 1.81,
+  "confidence": 0.62
+ },
+ "move ordering": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ "transposition table": {
+  "score": 1.55,
+  "confidence": 0.65
+ },
+ "jump point search": {
+  "score": 1.36,
+  "confidence": 0.71
+ },
+ "Theta*": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "killer heuristic": {
+  "score": 0.97,
+  "confidence": 0.7
+ },
+ "null-move heuristic": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "late move reductions": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "aspiration window": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "NNUE": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "Zobrist hashing": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "Radiant AI": {
+  "score": 1.02,
+  "confidence": 0.73
+ },
+ "Rete": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "potential fields": {
+  "score": 1.84,
+  "confidence": 0.66
+ },
+ "AI Director": {
+  "score": 2.15,
+  "confidence": 0.68
+ },
+ "utility curves": {
+  "score": 1.64,
+  "confidence": 0.6
+ },
+ "behaviour cloning": {
+  "score": 1.69,
+  "confidence": 0.68
+ },
+ "Unity ML-Agents": {
+  "score": 1.72,
+  "confidence": 0.6
+ },
+ "Recast/Detour": {
+  "score": 1.8,
+  "confidence": 0.62
+ },
+ "counterfactual regret minimisation": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "Bayesian opponent modelling": {
+  "score": 0.98,
+  "confidence": 0.79
+ },
+ "evolution strategies": {
+  "score": 1.62,
+  "confidence": 0.67
+ },
+ "hierarchical reinforcement learning": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "SARSA": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "Hierarchical Pathfinding A*": {
+  "score": 2.15,
+  "confidence": 0.62
+ },
+ "Upper Confidence Bounds for Trees": {
+  "score": 1.65,
+  "confidence": 0.64
+ },
+ "subsumption architecture": {
+  "score": 1.52,
+  "confidence": 0.64
+ },
+ "OpenAI Gym-style environments": {
+  "score": 1.53,
+  "confidence": 0.6
+ },
+ "behavior selection algorithm": {
+  "score": 1.79,
+  "confidence": 0.54
+ },
+ "PettingZoo": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "B*": {
+  "score": 1.53,
+  "confidence": 0.48
+ },
+ "SMA*": {
+  "score": 1.07,
+  "confidence": 0.72
+ },
+ "wavefront expansion": {
+  "score": 1.49,
+  "confidence": 0.68
+ },
+ "Benson's algorithm": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "GADDAG": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "HTN planning": {
+  "score": 1.26,
+  "confidence": 0.73
+ },
+ "flow fields": {
+  "score": 1.48,
+  "confidence": 0.7
+ },
+ "sense-think-act loop": {
+  "score": 2.75,
+  "confidence": 0.48
+ },
+ "dynamic difficulty adjustment": {
+  "score": 3.15,
+  "confidence": 0.62
+ },
+ "Behavior Designer": {
+  "score": 1.43,
+  "confidence": 0.64
+ },
+ "Environment Query System": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "CFR+": {
+  "score": 0.76,
+  "confidence": 0.71
+ },
+ "Monte Carlo counterfactual regret minimisation": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Nash equilibrium solver": {
+  "score": 1.24,
+  "confidence": 0.74
+ },
+ "Soft Actor-Critic": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "Deep Deterministic Policy Gradient": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "CMA-ES": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Lazy Theta*": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "drama manager": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "0x88 board representation": {
+  "score": 0.76,
+  "confidence": 0.71
+ }
+}

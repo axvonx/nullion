@@ -1,0 +1,20 @@
+--- haiku call, 12s, exit 0, prompt 4854 chars, stdout 2594 chars
+ard clause", "early return"], "tier": "npe"},
+  {"name": "Replace Conditional with Polymorphism", "aliases": ["polymorphism", "replace conditional with polymorphism"], "tier": "npe"},
+  {"name": "Introduce Null Object", "aliases": ["null object", "null object pattern"], "tier": "npe"},
+  {"name": "Encapsulate Field", "aliases": ["self encapsulate field", "encapsulate variable", "self encapsulation"], "tier": "npe"},
+  {"name": "Replace Temp with Query", "aliases": ["temp to query", "replace temp with query"], "tier": "npe"},
+  {"name": "Decompose Conditional", "aliases": ["extract conditional", "decompose condition"], "tier": "npe"},
+  {"name": "Replace Magic Number with Symbolic Constant", "aliases": ["magic number", "extract constant", "replace magic number"], "tier": "npe"},
+  {"name": "Pull Up Method", "aliases": ["pull up", "pullup method"], "tier": "npe"},
+  {"name": "Push Down Method", "aliases": ["push down", "pushdown method"], "tier": "npe"},
+  {"name": "Extract Superclass", "aliases": ["extract base class", "extract parent class"], "tier": "npe"},
+  {"name": "Extract Interface", "aliases": ["extract iface", "extract interface refactoring"], "tier": "npe"},
+  {"name": "Introduce Parameter Object", "aliases": ["parameter object", "param object"], "tier": "npe"},
+  {"name": "Strangler Fig", "aliases": ["strangler fig pattern", "strangler pattern"], "tier": "npe"},
+  {"name": "Branch by Abstraction", "aliases": ["branch by abstraction pattern", "bba"], "tier": "npe"}
+]
+stderr: usage: 3095 in, 2817 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/apply-obvious.py refactoring  [0s, exit 0]
+refactoring: 36 aliases, 0 new answers, 0 promoted from the Inbox
+

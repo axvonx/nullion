@@ -7,3 +7,82 @@ procedural-noise-function: 9 new candidates -> /Users/axvon/nullion/scripts/bank
 $ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py procedural-noise-function /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/agreed /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/resolved  [0s, exit 0]
 procedural-noise-function: 7 new candidates -> /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json; 0 aliases added to bank/data-graphics-algorithms/procedural-noise-function.md
 
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py procedural-noise-function /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/agreed /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/resolved  [0s, exit 0]
+note: Worley noise: batches disagree (off-by-one vs race); keeping the shallower
+procedural-noise-function: 20 new candidates -> /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json; 0 aliases added to bank/data-graphics-algorithms/procedural-noise-function.md
+
+--- haiku call, 7s, exit 0, prompt 4373 chars, stdout 82 chars
+{"bitflip": "psrdnoise", "womm": ["Simplex noise", "Worley noise", "Value noise"]}
+stderr: usage: 2961 in, 1137 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json /Users/axvon/nullion-corpora  [0s, exit 0]
+procedural-noise-function: filled 20 answers
+then: npm run bank:index && npm test
+
+$ npm run bank:index  [1s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  09:44:40
+   Duration  240ms (transform 59%, tests 23%, import 17%, worker 1%)
+
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py procedural-noise-function /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/agreed /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/resolved  [0s, exit 0]
+procedural-noise-function: 0 new candidates -> /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json; 0 aliases added to bank/data-graphics-algorithms/procedural-noise-function.md
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json /Users/axvon/nullion-corpora  [0s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/score-candidates.py", line 273, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/score-candidates.py", line 171, in main
+    ref[t] = vs[min(NORM_RANK, len(vs) - 1)]
+             ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py procedural-noise-function /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/agreed /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/resolved  [0s, exit 0]
+procedural-noise-function: 0 new candidates -> /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json; 0 aliases added to bank/data-graphics-algorithms/procedural-noise-function.md
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json /Users/axvon/nullion-corpora  [0s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/score-candidates.py", line 273, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/score-candidates.py", line 171, in main
+    ref[t] = vs[min(NORM_RANK, len(vs) - 1)]
+             ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/merge-mined.py procedural-noise-function /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/agreed /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/resolved  [0s, exit 0]
+procedural-noise-function: 0 new candidates -> /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json; 1 aliases added to bank/data-graphics-algorithms/procedural-noise-function.md
+
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json /Users/axvon/nullion-corpora  [0s, exit 1]
+Traceback (most recent call last):
+  File "/Users/axvon/nullion/scripts/score-candidates.py", line 275, in <module>
+    main()
+    ~~~~^^
+  File "/Users/axvon/nullion/scripts/score-candidates.py", line 144, in main
+    raise RuntimeError(f"{tag}: no candidates to score (the filter and escalation kept nothing)")
+RuntimeError: procedural-noise-function: no candidates to score (the filter and escalation kept nothing)
+
+$ npm run bank:index  [1s, exit 0]
+
+> nullion@0.3.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  09:54:16
+   Duration  226ms (transform 62%, tests 23%, import 14%, worker 1%)
+
+

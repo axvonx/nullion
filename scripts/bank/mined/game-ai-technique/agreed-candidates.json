@@ -1,3 +1,35 @@
 {
- "game-ai-technique": []
+ "game-ai-technique": [
+  {
+   "name": "0x88 board representation",
+   "aliases": [
+    "0x88"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "behavior selection algorithm",
+   "aliases": [
+    "behaviour selection algorithm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "any-angle path planning",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "move ordering",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Recast/Detour",
+   "aliases": [
+    "Recast navigation"
+   ],
+   "judge": "race"
+  }
+ ]
 }

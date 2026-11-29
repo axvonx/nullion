@@ -1,0 +1,83 @@
+[
+ {
+  "name": "Spring Framework",
+  "aliases": [
+   "Spring",
+   "Spring DI"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Google Guice",
+  "aliases": [
+   "Guice"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Dagger",
+  "aliases": [
+   "Dagger 2"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Autofac",
+  "aliases": [
+   "Autofac DI"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Microsoft.Extensions.DependencyInjection",
+  "aliases": [
+   "Microsoft DI",
+   "MS DI",
+   ".NET DI"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "InversifyJS",
+  "aliases": [
+   "Inversify"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Ninject",
+  "aliases": [
+   "Ninject DI"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Castle Windsor",
+  "aliases": [
+   "Windsor",
+   "Castle Windsor Container"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Unity",
+  "aliases": [
+   "Unity Container"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Weld",
+  "aliases": [
+   "JBoss Weld"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Micronaut",
+  "aliases": [
+   "Micronaut Framework"
+  ],
+  "tier": "npe"
+ }
+]

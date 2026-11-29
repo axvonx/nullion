@@ -1,60 +1,125 @@
-## source: kernel (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
-     8  phy_link_topology
-     8  cpu topology
-     7  tree topology
-     7  media pipeline topology
-     7  pipeline topology
-     6  bus topology
-     5  network topology
-     5  numa topology
-     5  media topology
-     4  scheduler topology
-     3  device topology
-     3  MEDIA_IOC_G_TOPOLOGY
-     3  properties topology
-     3  processor properties topology
-     3  internal topology
-     3  pcie topology
-     3  hardware topology
-     3  cache topology
-     2  workqueue_init_topology
-     2  full topology
-     2  tipc network topology
-     2  cluster topology
-     2  different interconnect
-     2  media_v2_topology
-     2  KVM_CAP_S390_CPU_TOPOLOGY
-     2  bridge topology
-     2  memory topology
-     2  platform memory topology
-     2  system topology
-     2  default topology
-     2  ring topology
-     2  set_sched_topology
-     2  node topology
-     2  io topology
-     2  scx_idle_update_selcpu_topology
-     2  example topology
-     2  mhi topology
-     2  star topology
-     2  fabric interconnect
-     2  media controller topology
-     2  controller topology
-     2  port topology
-     2  system interconnect
-     2  device internal topology
-     2  arch_topology
-     2  pci bus topology
-     2  processor topology
-     2  o topology
-     2  since topology
-## source: src/linux (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
-## source: src/llvm (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
-## source: src/freebsd (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
-     3  pp topology
-## source: src/xnu (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
-## source: src/illumos-gate (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
-## source: src/postgres (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
-## source: src/redis (head nouns: topology, interconnect, network topology, fat tree, hypercube, torus, crossbar, Clos network, Benes network, butterfly network, Omega network, banyan network, de Bruijn graph, Kautz graph, dragonfly)
-     4  cluster topology
-     2  current topology
+## source: booksim/booksim2/src/networks (file names)
+anynet
+cmesh
+dragonfly
+fattree
+flatfly_onchip
+fly
+kncube
+network
+qtree
+tree4
+## source: gem5/gem5/configs/topologies (file names)
+BaseTopology
+Cluster
+Crossbar
+CrossbarGarnet
+CustomMesh
+MeshDirCorners_XY
+Mesh_XY
+Mesh_westfirst
+Pt2Pt
+__init__
+## source: Wikipedia Category:Network topology (article titles)
+AMPRNet
+Amazon Sidewalk
+Anja Feldmann
+Arbitrated loop
+B.A.T.M.A.N.
+Babel (protocol)
+BitChat
+Bluetooth mesh networking
+Briar (software)
+Bridgefy
+Broadcast storm
+Broadcast, unknown-unicast and multicast traffic
+Broadcasting (networking)
+Bus network
+Butterfly network
+CBRP
+Cambridge Ring (computer network)
+Cannon's algorithm
+Cjdns
+Clos network
+Cloud-native network function
+Commotion Wireless
+Connection-oriented Ethernet
+Cube-connected cycles
+Cybiko
+Eero (wireless networking brand)
+Ethernet consist network
+Ethernet train backbone
+Evolution of a random network
+Fast automatic restoration
+Fat tree
+Feeder line (network)
+Fibonacci cube
+FireChat
+Firetide
+Freifunk
+GUN (graph database)
+Grid network
+Guifi.net
+Hyperconnectivity
+Hypercube internetwork topology
+Hypertree network
+IEEE 802.1aq
+IQRF
+Insteon
+InterSwitch Trunk
+Layered system
+Limited availability
+MENTOR routing algorithm
+Mesh networking
+MeshBox
+MeshCore
+Meshtastic
+Metro Ethernet
+Multi-link trunking
+Multiple Spanning Tree Protocol
+NYC Mesh
+NearLink
+Netsukuku
+Network topology
+Optical mesh network
+P2PRIV
+Point-to-multipoint communication
+Point-to-point (telecommunications)
+QFabric
+Qualcomm Wi-Fi SON
+Radia Perlman
+Red Hook Wi-Fi
+Ring network
+Ring protection
+Scalable Source Routing
+Secure Scuttlebutt
+Serval Project
+Shared mesh
+Shared risk resource group
+Shuffle-exchange network
+South African wireless community networks
+Spanning Tree Protocol
+Sparse network
+Star network
+Switched fabric
+Switched mesh
+Switching loop
+Szymanski's conjecture
+Tailscale
+TerraNet AB
+Tinc (protocol)
+Token Ring
+Topology control
+Topology of the World Wide Web
+Topology table
+Tp-Link Deco
+Tree network
+Veniam
+Village Telco
+Virtual Cluster Switching
+Virtual Link Aggregation Control Protocol
+Virtual Link Trunking
+Wireless mesh network
+Yggdrasil (network)
+Z-Wave
+Zigbee

@@ -14,3 +14,42 @@ PIPELINE FAILED: harvest produced 7 lines in 1 batches: the plan's sources are t
 [dependency-injection-framework] harvest: running...
 
 PIPELINE FAILED: harvest produced 11 lines in 1 batches: the plan's sources are too thin
+
+== pipeline dependency-injection-framework: scripts/bank/pipeline.py dependency-injection-framework
+[dependency-injection-framework] plan: done (skipped)
+[dependency-injection-framework] harvest: done (skipped)
+[dependency-injection-framework] filter: done (skipped)
+[dependency-injection-framework] compare: done (skipped)
+[dependency-injection-framework] escalate: done (skipped)
+[dependency-injection-framework] merge: done (skipped)
+[dependency-injection-framework] obvious: done (skipped)
+[dependency-injection-framework] recall: running...
+
+PIPELINE FAILED: GATE FAILED: head recall: 27/60 real probe answers playable (45%); 33 Inbox-only, 0 added to the Inbox; misses: tsyringe, Angular injector, NestJS injector, Quarkus ArC, PicoContainer, dependency-injector, injector, punq, lagom, Boost.DI, Google Fruit, dry-container ... (design/recall/dependency-injection-framework-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall
+!! dependency-injection-framework: head recall below the gate; promoting its Inbox and rechecking once
+
+== promote inbox dependency-injection-framework: scripts/bank/promote-inbox.py dependency-injection-framework
+dependency-injection-framework: 110 promoted
+110 Inbox lines promoted
+
+== pipeline dependency-injection-framework (from recall): scripts/bank/pipeline.py dependency-injection-framework --from recall
+[dependency-injection-framework] plan: done (skipped)
+[dependency-injection-framework] harvest: done (skipped)
+[dependency-injection-framework] filter: done (skipped)
+[dependency-injection-framework] compare: done (skipped)
+[dependency-injection-framework] escalate: done (skipped)
+[dependency-injection-framework] merge: done (skipped)
+[dependency-injection-framework] obvious: done (skipped)
+[dependency-injection-framework] recall: running...
+[dependency-injection-framework] recall: done in 0s
+[dependency-injection-framework] dupes: running...
+[dependency-injection-framework] dupes: done in 0s
+[dependency-injection-framework] links: running...
+[dependency-injection-framework] links: done in 35s
+[dependency-injection-framework] precision: running...
+[dependency-injection-framework] precision: done in 23s
+[dependency-injection-framework] report: running...
+[dependency-injection-framework] report: done in 0s
+[dependency-injection-framework] COMPLETE (still status: draft). Report: bank/reports/dependency-injection-framework.md
+[dependency-injection-framework] NEEDS A LOOK: link coverage: 57/150 answers have a verified link (38%); prompt link yes
+[dependency-injection-framework] NEEDS A LOOK: scripts/bank/plans/dependency-injection-framework.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)

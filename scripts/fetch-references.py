@@ -34,6 +34,14 @@ Git sources are shallow clones (depth 1), kept up to date by `git pull` only whe
   linguist      GitHub Linguist languages.yml (names, aliases, types, extensions).              ~0.1 MB
   dads          NIST DADS term index (terms.html, termsType.html: two throttled requests) + dads-terms.tsv
                 (term, entry URL, type).                                                         ~0.3 MB
+  fowler        refactoring.com/catalog (Fowler's catalogue, both editions) + fowler-refactorings.txt: one
+                refactoring per line, with the catalogue's other names ("Change Function Declaration (also: Add
+                Parameter, Rename Method)").                                                    ~0.1 MB
+  awesome-di    the dependency-injection sections of awesome-java, -dotnet, -go and -php, and awesome-cpp lines
+                that mention it, as awesome-dependency-injection.txt: "<list>\t<project>" per line.  ~0.6 MB
+  gh-topic-di   the 300 most-starred GitHub repos tagged dependency-injection (any language), via `gh api`, as
+                github-topic-dependency-injection.txt: "<owner/repo>\t<stars>\t<description>" per line.
+  fastnoiselite Auburn/FastNoiseLite's C header (its noise, fractal and cellular enums name the functions).
   wikipedia-lists  MediaWiki action=parse (links + wikitext) for the List of / Comparison of pages in WP_LISTS,
                 saved as wikipedia-lists/<title>.json. Sequential, 1 req/s, maxlag=5.            ~15 MB
 Wikidata classes live in fetch-corpora.py's `wikidata` source, not here.
@@ -148,6 +156,70 @@ def posix() -> None:
     if len(names) < 100:
         raise RuntimeError(f"posix: only {len(names)} utilities parsed from {url} (layout changed?)")
     write_derived(REFS / "posix-utilities.txt", "\n".join(html.unescape(n).strip() for n in names) + "\n", url, f"{len(names)} utilities")
+
+
+def fowler() -> None:
+    url = "https://refactoring.com/catalog/"
+    src = REFS / "fowler-refactoring-catalog.html"
+    fc.download(url, src)
+    rows = []
+    for name, rest in re.findall(r"<h2 class = 'name'>([^<]+)</h2>(.*?)</div>", src.read_text(errors="replace"), re.S):
+        also = re.search(r"<p>([^<]+)</p>", rest)
+        alts = [html.unescape(a).strip() for a in also.group(1).split("\u2022")] if also else []
+        rows.append(html.unescape(name).strip() + (f" (also: {', '.join(alts)})" if alts else ""))
+    if len(rows) < 50:
+        raise RuntimeError(f"fowler: only {len(rows)} refactorings parsed from {url} (layout changed?)")
+    write_derived(REFS / "fowler-refactorings.txt", "\n".join(rows) + "\n", url, f"{len(rows)} refactorings")
+
+
+# (README, start of the dependency-injection section, end of it). Sections end at the next heading or <details>.
+AWESOME_DI = [("akullpp/awesome-java", r'<details id="dependency-injection">', r"</details>"),
+              ("quozd/awesome-dotnet", r"^## IoC\s*$", r"^#"),
+              ("avelino/awesome-go", r"^### Dependency Injection\s*$", r"^#"),
+              ("ziadoz/awesome-php", r"^### Dependency Injection\s*$", r"^#")]
+ITEM = re.compile(r"^\s*(?:[-*]|>)\s*\**\[([^\]]+)\]\(")
+
+
+def awesome_di() -> None:
+    out = []
+    for repo, start, end in AWESOME_DI + [("fffaraz/awesome-cpp", None, None)]:
+        dest = REFS / "awesome" / f"{repo.replace('/', '-')}.md"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        fc.download(f"https://raw.githubusercontent.com/{repo}/HEAD/README.md", dest)
+        lines, got = dest.read_text(errors="replace").splitlines(), []
+        if start is None:  # no DI section: the list's lines that say what they are
+            got = [m.group(1) for line in lines if re.search(r"dependency injection|IoC container", line, re.I)
+                   for m in [ITEM.match(line)] if m]
+        else:
+            at = next((i for i, line in enumerate(lines) if re.search(start, line)), None)
+            if at is None:
+                raise RuntimeError(f"awesome-di: no section {start!r} in {repo} (layout changed?)")
+            for line in lines[at + 1:]:
+                if re.search(end, line):
+                    break
+                m = ITEM.match(line)
+                if m:
+                    got.append(m.group(1))
+        if not got:
+            raise RuntimeError(f"awesome-di: nothing parsed from {repo}")
+        out += [f"{repo.split('/')[1]}\t{g.strip()}" for g in got]
+    write_derived(REFS / "awesome-dependency-injection.txt", "\n".join(out) + "\n",
+                  "https://github.com/" + ", ".join(r for r, _, _ in AWESOME_DI), f"{len(out)} projects")
+
+
+def gh_topic(topic: str, pages: int = 3) -> None:
+    rows = []
+    for pg in range(1, pages + 1):
+        q = f"search/repositories?q=topic:{topic}&sort=stars&order=desc&per_page=100&page={pg}"
+        out = subprocess.run(["gh", "api", q, "--jq", '.items[] | [.full_name, (.stargazers_count|tostring), '
+                              '((.description // "")|gsub("[\\t\\n]"; " "))] | join("\\t")'],
+                             check=True, capture_output=True, text=True).stdout
+        rows += out.splitlines()
+        time.sleep(2)  # search API: 30 requests a minute
+    if len(rows) < 100:
+        raise RuntimeError(f"gh-topic {topic}: only {len(rows)} repos")
+    write_derived(REFS / f"github-topic-{topic}.txt", "\n".join(rows) + "\n",
+                  f"https://github.com/topics/{topic}", f"{len(rows)} repos by stars")
 
 
 def man_pages() -> None:
@@ -281,6 +353,11 @@ SOURCES = {
                                     REFS / "linguist-languages.yml"),
     "dads": dads,
     "wikipedia-lists": wikipedia_lists,
+    "fowler": fowler,
+    "awesome-di": awesome_di,
+    "gh-topic-di": lambda: gh_topic("dependency-injection"),
+    "fastnoiselite": lambda: fc.download("https://raw.githubusercontent.com/Auburn/FastNoiseLite/master/C/FastNoiseLite.h",
+                                         REFS / "fastnoiselite.h"),
     "riscv-opcodes": lambda: git("riscv-opcodes", "https://github.com/riscv/riscv-opcodes"),
     "tldr": lambda: git("tldr", "https://github.com/tldr-pages/tldr"),
     "libmagic": lambda: git("libmagic", "https://github.com/file/file"),

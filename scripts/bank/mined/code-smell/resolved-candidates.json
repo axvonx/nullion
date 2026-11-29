@@ -1,0 +1,16 @@
+{
+ "code-smell": [
+  {
+   "name": "Flag Argument",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named smell in the Clean Code function-smell tradition; programmers use the name in talk and writing"
+  },
+  {
+   "name": "Boat Anchor",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named anti-pattern in the scope's Folk and anti-pattern list; unused-code metaphor"
+  }
+ ]
+}

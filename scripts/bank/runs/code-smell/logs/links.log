@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 16s, exit 0, prompt 1894 chars, stdout 2674 chars
+, "Primitive Obsession": null, "Speculative Generality": null, "Temporary Field": null, "Interface Bloat": null, "Constant Interface": null, "Sequential Coupling": null, "Error Hiding": null, "Data Class": null, "Inappropriate Intimacy": null, "Ravioli Code": null, "Lasagna Code": null, "Divergent Change": null, "Shotgun Surgery": null, "Parallel Inheritance Hierarchies": null, "Inner-platform Effect": "https://en.wikipedia.org/wiki/Inner-platform_effect", "Object Orgy": null, "Mock Trainwreck": null, "Anemic Domain Model": null, "Magic Pushbutton": null, "Stovepipe System": "https://en.wikipedia.org/wiki/Stovepipe_system", "Flag Argument": null, "Golden Hammer": "https://en.wikipedia.org/wiki/Golden_hammer", "Spaghetti Query": null, "Fragile Test": null, "Alternative Classes with Different Interfaces": null, "Incomplete Library Class": null, "Action at a Distance": null, "Call Super": null, "Abstraction Inversion": "https://en.wikipedia.org/wiki/Abstraction_inversion", "Continuous Obsolescence": null, "Comments as Deodorant": null, "Assertion Roulette": null, "Eager Test": null, "Mystery Guest": null, "General Fixture": null, "Conditional Test Logic": null, "Obscure Test": null, "Erratic Test": null, "Test Code Duplication": null, "Sensitive Equality": null, "Naive Trees": null, "Index Shotgun": null, "Fear of the Unknown": null, "Ambiguous Groups": null, "Implicit Columns": null, "Metadata Tribbles": null, "Jaywalking": null, "Input Kluge": null, "Database-as-IPC": null}}}}
+stderr: usage: 5602 in, 4370 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py code-smell  [0s, exit 0]
+wikipedia 12/12
+11/76 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 2}
+0 links on other hosts left out → design/links/review.txt
+

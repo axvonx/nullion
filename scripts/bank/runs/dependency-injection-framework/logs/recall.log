@@ -1,0 +1,24 @@
+--- haiku call, 46s, exit 0, prompt 3291 chars, stdout 6056 chars
+ring .NET", "Spring.Net"], "sub_kind": ".NET containers", "depth": "deep"},
+{"name": "DryIoc", "aliases": ["Dry IoC"], "sub_kind": ".NET containers", "depth": "deep"},
+{"name": "LightInject", "aliases": ["Light Inject"], "sub_kind": ".NET containers", "depth": "deep"},
+{"name": "Grace", "aliases": ["Grace DI"], "sub_kind": ".NET containers", "depth": "deep"},
+{"name": "Stashbox", "aliases": [], "sub_kind": ".NET containers", "depth": "deep"},
+{"name": "Castle MicroKernel", "aliases": ["MicroKernel", "Castle Kernel"], "sub_kind": ".NET containers", "depth": "deep"},
+{"name": "TypeDI", "aliases": ["typedi"], "sub_kind": "JavaScript and TypeScript", "depth": "deep"},
+{"name": "injection-js", "aliases": ["injection.js"], "sub_kind": "JavaScript and TypeScript", "depth": "deep"},
+{"name": "Bottle.js", "aliases": ["Bottle", "bottlejs"], "sub_kind": "JavaScript and TypeScript", "depth": "deep"},
+{"name": "Aurelia DI", "aliases": ["aurelia-dependency-injection", "Aurelia dependency injection"], "sub_kind": "JavaScript and TypeScript", "depth": "deep"},
+{"name": "Auryn", "aliases": [], "sub_kind": "PHP", "depth": "deep"},
+{"name": "Aura.Di", "aliases": ["Aura DI"], "sub_kind": "PHP", "depth": "deep"},
+{"name": "laminas-di", "aliases": ["Laminas DI", "zend-di", "Zend DI"], "sub_kind": "PHP", "depth": "deep"},
+{"name": "samber/do", "aliases": ["do", "samber do"], "sub_kind": "Go", "depth": "deep"},
+{"name": "facebookgo/inject", "aliases": ["inject"], "sub_kind": "Go", "depth": "deep"}
+]
+stderr: usage: 2431 in, 11409 out
+--- haiku call, 16s, exit 0, prompt 3731 chars, stdout 3789 chars
+he Avalon", "member": true, "name": "Apache Avalon", "tier": "heisenbug", "why": "Historical Java component container with dependency injection from the Avalon project."}, {"guess": "JBoss Seam", "member": true, "name": "JBoss Seam", "tier": "heisenbug", "why": "Historical Java EE framework with contextual component dependency injection."}, {"guess": "Jodd Petite", "member": true, "name": "Jodd Petite", "tier": "heisenbug", "why": "Lightweight IoC container within the Jodd Java toolkit."}, {"guess": "MacWire", "member": true, "name": "MacWire", "tier": "heisenbug", "why": "Scala compile-time DI library by Adam Warski."}, {"guess": "Scaldi", "member": true, "name": "Scaldi", "tier": "heisenbug", "why": "Scala DI library with a type-safe binding DSL."}, {"guess": "Pinject", "member": true, "name": "Pinject", "tier": "heisenbug", "why": "Google's Python DI library for Java-style injection."}, {"guess": "Hypodermic", "member": true, "name": "Hypodermic", "tier": "heisenbug", "why": "Lightweight .NET dependency injection container."}, {"guess": "StructureMap", "member": true, "name": "StructureMap", "tier": "race", "why": "Long-standing .NET IoC/DI container by Jeremy Miller."}, {"guess": "Grace", "member": false, "name": "Grace", "tier": "", "why": "Unsure whether a named DI framework by this name exists."}, {"guess": "Castle MicroKernel", "member": true, "name": "Castle MicroKernel", "tier": "heisenbug", "why": "The IoC kernel of the Castle Project, underlying Castle Windsor."}]
+stderr: usage: 2669 in, 3680 out
+--- haiku call, 7s, exit 0, prompt 3484 chars, stdout 1301 chars
+[{"guess": "TypeDI", "member": true, "name": "TypeDI", "tier": "npe", "why": "A TypeScript/JavaScript DI container from the typestack project, comparable to tsyringe in popularity."}, {"guess": "injection-js", "member": true, "name": "injection-js", "tier": "race", "why": "A standalone extraction of Angular's dependency injector, published as its own npm package."}, {"guess": "Bottle.js", "member": true, "name": "Bottle.js", "tier": "heisenbug", "why": "A JavaScript micro-framework that describes itself as a dependency injection container."}, {"guess": "Aurelia DI", "member": true, "name": "Aurelia DI", "tier": "heisenbug", "why": "The dependency injection container within the Aurelia framework, published as aurelia-dependency-injection."}, {"guess": "laminas-di", "member": true, "name": "laminas-di", "tier": "heisenbug", "why": "The PHP dependency injection container package from the Laminas project, successor to Zend Framework."}, {"guess": "samber/do", "member": true, "name": "samber/do", "tier": "heisenbug", "why": "A Go dependency injection library on GitHub that uses generics."}, {"guess": "facebookgo/inject", "member": true, "name": "facebookgo/inject", "tier": "heisenbug", "why": "An early Go reflection-based dependency injection library originally released by Facebook."}]
+stderr: usage: 2534 in, 1188 out

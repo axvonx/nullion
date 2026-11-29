@@ -1,0 +1,9 @@
+--- gemini via claude:claude-haiku-5-5 call, 23s, exit 0, prompt 1922 chars, stdout 5029 chars
+ical reinforcement learning": "https://en.wikipedia.org/wiki/Hierarchical_reinforcement_learning", "SARSA": "https://en.wikipedia.org/wiki/State%E2%80%93action%E2%80%93reward%E2%80%93state%E2%80%93action", "Hierarchical Pathfinding A*": null, "Upper Confidence Bounds for Trees": "https://en.wikipedia.org/wiki/Monte_Carlo_tree_search", "subsumption architecture": "https://en.wikipedia.org/wiki/Subsumption_architecture", "OpenAI Gym-style environments": "https://github.com/openai/gym", "behavior selection algorithm": null, "PettingZoo": "https://github.com/Farama-Foundation/PettingZoo", "B*": "https://en.wikipedia.org/wiki/B*", "SMA*": "https://en.wikipedia.org/wiki/SMA*", "wavefront expansion": null, "Benson's algorithm": null, "GADDAG": null, "HTN planning": "https://en.wikipedia.org/wiki/Hierarchical_task_network", "flow fields": null, "sense-think-act loop": null, "dynamic difficulty adjustment": "https://en.wikipedia.org/wiki/Dynamic_game_difficulty_balancing", "Behavior Designer": null, "Environment Query System": null, "CFR+": null, "Monte Carlo counterfactual regret minimisation": null, "Nash equilibrium solver": "https://en.wikipedia.org/wiki/Nash_equilibrium", "Soft Actor-Critic": null, "Deep Deterministic Policy Gradient": null, "CMA-ES": "https://en.wikipedia.org/wiki/CMA-ES", "Lazy Theta*": null, "drama manager": null, "0x88 board representation": "https://www.chessprogramming.org/0x88", "proof-number search": "https://en.wikipedia.org/wiki/Proof-number_search"}}}}
+stderr: usage: 6293 in, 6923 out
+$ /opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/verify-links.py game-ai-technique  [1s, exit 0]
+wikipedia 39/39
+49/87 answers linked across 1 categories
+dropped as broken: {'wikipedia missing': 3}
+1 links on other hosts left out → design/links/review.txt
+

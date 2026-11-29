@@ -1,0 +1,54 @@
+[
+ {
+  "name": "Perlin noise",
+  "aliases": [
+   "Perlin",
+   "classic Perlin",
+   "improved Perlin"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Simplex noise",
+  "aliases": [
+   "simplex",
+   "simplex noise",
+   "Ken Perlin simplex"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Worley noise",
+  "aliases": [
+   "Worley",
+   "Worley noise",
+   "Steven Worley noise"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "value noise",
+  "aliases": [
+   "value",
+   "lattice value noise"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "fBm",
+  "aliases": [
+   "fractal Brownian motion",
+   "fractal noise",
+   "fBm noise"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Gabor noise",
+  "aliases": [
+   "Gabor",
+   "Lagae Gabor noise"
+  ],
+  "tier": "npe"
+ }
+]

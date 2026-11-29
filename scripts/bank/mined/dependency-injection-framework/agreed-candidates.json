@@ -1,0 +1,408 @@
+{
+ "dependency-injection-framework": [
+  {
+   "name": "Acclimate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ichor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tsyringe",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TypeDI",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "injection-js",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Awilix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bottle.js",
+   "aliases": [
+    "bottlejs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dependency-injector",
+   "aliases": [
+    "python-dependency-injector"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "injector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lagom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MacWire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scaldi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dry-auto_inject",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "laminas-servicemanager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Swinject",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VContainer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Typhoon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kotlin-inject",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ray.Di",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FastDepends",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reflex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AutoDI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AutoInject",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AppleGuice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CarbonGraph",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cleanse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DIKit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DITranquillity",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FieryCrucible",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SwiftDI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SafeDI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sword",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pure.DI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UniDi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "syrinj",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MicroResolver",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deli",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PopKorn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IOC-golang",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kod",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go-argmapper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kessoku",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "autumn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "container-ioc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "di-wise",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "diod",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dioma",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "brandi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "needle-di",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "obsidian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iti",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "redi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rodi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "that-depends",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "typescript-ioc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ulfberht",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "whetstone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yatagan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "jab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kink",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kiwi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inject.dart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "injectable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dishka",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ditox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "diwire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "python-injection",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "node-dependency-injection",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "react-ioc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rewire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "swift-dependencies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kapsule",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "katana",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lightsaber",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "magnet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "metro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "injekt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "didi",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

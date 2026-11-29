@@ -1,0 +1,134 @@
+[
+ {
+  "name": "Simplex noise (Gustavson)",
+  "aliases": [
+   "Gustavson simplex noise"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Gaussian random field",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Fourier-synthesis noise",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Inigo Quilez derivative noise",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Diamond-square algorithm",
+  "aliases": [
+   "diamond-square"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "domain warping",
+  "aliases": [
+   "domain-warped noise"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "turbulence",
+  "aliases": [
+   "turbulence noise"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Spectral noise synthesis",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "cellular noise",
+  "aliases": [
+   "cellular"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Lévy noise",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OpenSimplex",
+  "aliases": [
+   "OpenSimplex noise"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "fBm",
+  "aliases": [
+   "fractal Brownian motion",
+   "fractal noise",
+   "fBm noise"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Worley noise (F1)",
+  "aliases": [
+   "Worley F1 noise"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "billow noise",
+  "aliases": [
+   "billow"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PCG hash noise",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ridged multifractal",
+  "aliases": [
+   "ridged",
+   "ridged noise",
+   "RidgedMulti"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Weierstrass–Mandelbrot function",
+  "aliases": [
+   "Weierstrass-Mandelbrot"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Worley noise (F2-F1)",
+  "aliases": [
+   "Worley F2-F1 noise"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "value cubic noise",
+  "aliases": [
+   "value cubic"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ping-pong noise",
+  "aliases": [
+   "pingpong"
+  ],
+  "tier": "Memory leak"
+ }
+]

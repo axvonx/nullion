@@ -603,10 +603,17 @@ def stage_filter(run: Run) -> None:
             for s in ("a", "b")}
     # Both passes keeping nothing means the sources never name this kind of thing (design-principle, 2026-11-27,
     # mined 161 "...rule" phrases from code trees): stop here, not three stages later at an empty pin choice.
-    run.gate("filter", "filter kept", "fail" if not any(kept.values()) else "pass",
-             f"pass A kept {kept['a']}, pass B kept {kept['b']} of {run.state['harvest']['lines']} harvested lines"
-             + ("" if any(kept.values()) else ": the plan's sources don't name this kind of thing; write a plan"
-                " that points at a list of them (listings or extract), then rerun with --from harvest"))
+    # A rerun over a bank that already holds the sources' answers keeps nothing new (the filter skips names already in
+    # a tier section): that is not a bad plan.
+    have = answers_total(parse_bank(run.bank))
+    detail = f"pass A kept {kept['a']}, pass B kept {kept['b']} of {run.state['harvest']['lines']} harvested lines"
+    if any(kept.values()):
+        run.gate("filter", "filter kept", "pass", detail)
+    elif have:
+        run.gate("filter", "filter kept", "warn", f"{detail}: nothing new beyond the {have} answers already in the bank")
+    else:
+        run.gate("filter", "filter kept", "fail", f"{detail}: the plan's sources don't name this kind of thing; write a "
+                 "plan that points at a list of them (listings or extract), then rerun with --from harvest")
 
 
 # ---------------------------------------------------------------- stage: compare / escalate
@@ -718,7 +725,10 @@ def stage_merge(run: Run) -> None:
                                         f"fix the plan, then rerun with --from harvest")
                 choose_pins(run, data)
                 write_json(final, data)
-        py(run, "merge", "score-candidates.py", str(final), str(CORPORA))
+        if data.get(run.cid):
+            py(run, "merge", "score-candidates.py", str(final), str(CORPORA))
+        else:  # a rerun that found nothing beyond what the bank holds (the filter-kept gate warned): nothing to score
+            run.warn("merge", "no new candidates to merge: later stages check the answers already in the bank")
         dropped = drop_promoted_inbox(run.bank)
         if dropped:
             run.state["inbox_dropped"] = dropped
@@ -1100,7 +1110,9 @@ race = specialists; heisenbug = deep internals only)?
 Existence comes from the evidence under each answer, not from memory: a source line naming it in a source that lists
 this category, or a Wikipedia article about it, shows it exists, so never answer false only because you cannot recall it.
 Still say false when it is out of scope, an alias, version or spelling variant of another answer, a duplicate, not a
-kind of what the prompt asks for, a generic description rather than a name, or a prose fragment. An answer kept
+kind of what the prompt asks for, a generic description rather than a name, or a prose fragment. The scope spec's
+examples are illustrations, not bank entries: an answer that is one of them (in any letter case) is a member, not a
+duplicate. An answer kept
 from memory with no article about it: judge from what you know, and say false when unsure it exists. Mention the
 evidence you relied on in "why".
 

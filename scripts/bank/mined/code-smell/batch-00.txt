@@ -1,66 +1,90 @@
-## source: Wikipedia Category:Dispensers (article titles)
-ATM
-ATM Industry Association
-ATM SafetyPIN software
-ATM burglaries using explosives
-ATM card
-ATM controller
-ATM looting
-ATM usage fees
-Barclays Bank, Enfield
-Cashline
-Cryptocurrency ATM
-Diebold 10xx
-Global ATM Alliance
-Goldsikka ATM
-IBM banking equipment
-ION Satellite Carrier
-Label dispenser
-Lebanese loop
-Media dispenser
-Paper-towel dispenser
-Phantom withdrawal
-Pill dispenser
-Powder measure
-Remote dispensing
-Satellite dispenser
-Security of automated teller machines
-Shokken
-Soap dispenser
-Talking ATM
-Tape dispenser
-Tillie the All-Time Teller
-Toothpaste pump dispenser
-Triton Systems
-Vending machine
-Water dispenser
-White-label ATM
-Wine dispenser
-## source: Wikipedia Category:Couplers (article titles)
-Balance lever coupling
-Buffers and chain coupler
-C-AKv coupler
-Double switching
-Drawbar (haulage)
-Dual coupling
-Janney coupler
-Miller platform
-Norwegian coupling
-Railway coupling
-Railway coupling by country
-Railway coupling conversion
-SA3 coupler
-Scharfenberg coupler
-Southern Railway Co. v. United States
-Tightlock coupling
-## source: kernel (head nouns: code smell, test smell, database smell, SQL smell, CSS smell, anti-pattern, antipattern)
-## source: src/linux (head nouns: code smell, test smell, database smell, SQL smell, CSS smell, anti-pattern, antipattern)
-## source: src/llvm (head nouns: code smell, test smell, database smell, SQL smell, CSS smell, anti-pattern, antipattern)
-## source: src/cpython (head nouns: code smell, test smell, database smell, SQL smell, CSS smell, anti-pattern, antipattern)
-## source: src/rust (head nouns: code smell, test smell, database smell, SQL smell, CSS smell, anti-pattern, antipattern)
-## source: src/openjdk (head nouns: code smell, test smell, database smell, SQL smell, CSS smell, anti-pattern, antipattern)
-## source: src/postgres (head nouns: code smell, test smell, database smell, SQL smell, CSS smell, anti-pattern, antipattern)
-## source: src/redis (head nouns: code smell, test smell, database smell, SQL smell, CSS smell, anti-pattern, antipattern)
-## source: src/folly (head nouns: code smell, test smell, database smell, SQL smell, CSS smell, anti-pattern, antipattern)
-## source: src/abseil (head nouns: code smell, test smell, database smell, SQL smell, CSS smell, anti-pattern, antipattern)
-## source: src/xnu (head nouns: code smell, test smell, database smell, SQL smell, CSS smell, anti-pattern, antipattern)
+## source: Luzkan/smells/content/smells (file names)
+afraid-to-fail
+alternative-classes-with-different-interfaces
+base-class-depends-on-subclass
+binary-operator-in-name
+boolean-blindness
+callback-hell
+clever-code
+combinatorial-explosion
+complicated-boolean-expression
+complicated-regex-expression
+conditional-complexity
+data-clump
+dead-code
+divergent-change
+dubious-abstraction
+duplicated-code
+fallacious-comment
+fallacious-method-name
+fate-over-action
+feature-envy
+flag-argument
+global-data
+hidden-dependencies
+imperative-loops
+inappropriate-static
+incomplete-library-class
+inconsistent-names
+inconsistent-style
+indecent-exposure
+insider-trading
+large-class
+lazy-element
+long-method
+long-parameter-list
+magic-number
+message-chain
+middle-man
+mutable-data
+null-check
+obscured-intent
+oddball-solution
+parallel-inheritance-hierarchies
+primitive-obsession
+refused-bequest
+required-setup-or-teardown-code
+shotgun-surgery
+side-effects
+special-case
+speculative-generality
+status-variable
+temporary-field
+tramp-data
+type-embedded-in-name
+uncommunicative-name
+vertical-separation
+what-comment
+## source: Wikipedia Category:Anti-patterns (article titles)
+Abstraction inversion
+Action at a distance (computer programming)
+Analysis paralysis
+Anemic domain model
+Anti-pattern
+Boat anchor (metaphor)
+Busy waiting
+Call super
+Constant interface
+Continuous obsolescence
+Dark pattern
+Database-as-IPC
+Error hiding
+God object
+Hard coding
+Inner-platform effect
+Interface bloat
+Lava flow (programming)
+Law of the instrument
+Magic number (programming)
+Magic pushbutton
+Magic string
+Mock trainwreck
+Object orgy
+Poltergeist (computer programming)
+Sequential coupling
+Shotgun surgery
+Singleton pattern
+Spaghetti code
+Stovepipe system
+Tester-driven development
+Yo-yo problem

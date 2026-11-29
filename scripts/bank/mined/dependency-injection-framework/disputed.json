@@ -1,0 +1,104 @@
+[
+ {
+  "name": "Koin",
+  "a": {
+   "name": "Koin",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "koin - Koin - pragmatic dependency injection for Kotlin & Kotlin Multiplatform",
+   "why": "widely known Kotlin DI container"
+  },
+  "b": {
+   "name": "Koin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "koin - pragmatic dependency injection for Kotlin & Kotlin Multiplatform",
+   "why": "Kotlin DI framework"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "toothpick",
+  "a": {
+   "name": "toothpick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "toothpick - A scope tree based Dependency Injection (DI) library for Java / Kotlin / Android.",
+   "why": "named scope-tree DI library"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Transfuse",
+  "a": {
+   "name": "Transfuse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "transfuse - :syringe: Transfuse - A Dependency Injection and Integration framework for Google Android",
+   "why": "named Android DI framework"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "wireup",
+  "a": {
+   "name": "wireup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wireup - Type-driven dependency injection for Python.",
+   "why": "named Python DI library"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "react-magnetic-di",
+  "a": {
+   "name": "react-magnetic-di",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "react-magnetic-di - Dependency injection and replacement for Javascript and React components/hooks",
+   "why": "named React DI library"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "modulation",
+  "a": {
+   "name": "modulation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "modulation - Modulation - explicit dependency management for Ruby",
+   "why": "named Ruby DI library"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Factory",
+  "a": null,
+  "b": {
+   "name": "Factory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Factory - A modern approach to Container-Based Dependency Injection for Swift and SwiftUI.",
+   "why": "SwiftUI DI container"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "grafter",
+  "a": null,
+  "b": {
+   "name": "grafter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "grafter - Grafter is a library to configure and wire Scala applications",
+   "why": "Scala wiring library"
+  },
+  "batch": "batch-00.txt"
+ }
+]

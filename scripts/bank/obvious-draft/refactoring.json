@@ -1,0 +1,193 @@
+[
+ {
+  "name": "Extract Method",
+  "aliases": [
+   "extract function",
+   "extract method",
+   "Extract Function"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Inline Variable",
+  "aliases": [
+   "inline var",
+   "inline temp",
+   "Inline Temp"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Rename Variable",
+  "aliases": [
+   "rename var",
+   "rename a variable"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Rename Method",
+  "aliases": [
+   "rename function",
+   "rename fn",
+   "Change Function Declaration"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Extract Variable",
+  "aliases": [
+   "extract var",
+   "introduce explaining variable",
+   "Introduce Explaining Variable"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Move Method",
+  "aliases": [
+   "move function",
+   "move fn"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Inline Method",
+  "aliases": [
+   "inline function",
+   "inline fn"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Extract Class",
+  "aliases": [
+   "extract object",
+   "split class"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Remove Dead Code",
+  "aliases": [
+   "dead code removal",
+   "delete dead code"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Replace Nested Conditional with Guard Clauses",
+  "aliases": [
+   "guard clauses",
+   "guard clause",
+   "early return"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Replace Conditional with Polymorphism",
+  "aliases": [
+   "polymorphism",
+   "replace conditional with polymorphism"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Introduce Null Object",
+  "aliases": [
+   "null object",
+   "null object pattern"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Encapsulate Field",
+  "aliases": [
+   "self encapsulate field",
+   "encapsulate variable",
+   "self encapsulation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Replace Temp with Query",
+  "aliases": [
+   "temp to query",
+   "replace temp with query"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Decompose Conditional",
+  "aliases": [
+   "extract conditional",
+   "decompose condition"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Replace Magic Number with Symbolic Constant",
+  "aliases": [
+   "magic number",
+   "extract constant",
+   "replace magic number"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Pull Up Method",
+  "aliases": [
+   "pull up",
+   "pullup method"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Push Down Method",
+  "aliases": [
+   "push down",
+   "pushdown method"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Extract Superclass",
+  "aliases": [
+   "extract base class",
+   "extract parent class"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Extract Interface",
+  "aliases": [
+   "extract iface",
+   "extract interface refactoring"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Introduce Parameter Object",
+  "aliases": [
+   "parameter object",
+   "param object"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Strangler Fig",
+  "aliases": [
+   "strangler fig pattern",
+   "strangler pattern"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Branch by Abstraction",
+  "aliases": [
+   "branch by abstraction pattern",
+   "bba"
+  ],
+  "tier": "npe"
+ }
+]

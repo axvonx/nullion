@@ -1,6 +1,17 @@
 {
  "refactoring": [
   {
+   "name": "Rename Method",
+   "aliases": [
+    "Change Function Declaration",
+    "Change Signature",
+    "Rename Function",
+    "Add Parameter",
+    "Remove Parameter"
+   ],
+   "judge": "off-by-one"
+  },
+  {
    "name": "Extract Method",
    "aliases": [
     "Extract Function"
@@ -8,19 +19,356 @@
    "judge": "off-by-one"
   },
   {
-   "name": "Extract Variable",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
    "name": "Inline Variable",
+   "aliases": [
+    "Inline Temp"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Extract Variable",
+   "aliases": [
+    "Introduce Explaining Variable"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Move Method",
+   "aliases": [
+    "Move Function"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Inline Method",
+   "aliases": [
+    "Inline Function"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Rename Variable",
    "aliases": [],
    "judge": "off-by-one"
   },
   {
-   "name": "Inline Function",
+   "name": "Rename Field",
    "aliases": [],
-   "judge": "off-by-one"
+   "judge": "leak"
+  },
+  {
+   "name": "Encapsulate Field",
+   "aliases": [
+    "Encapsulate Variable",
+    "Self-Encapsulate Field"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Encapsulate Record",
+   "aliases": [
+    "Replace Record with Data Class"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Encapsulate Collection",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Introduce Null Object",
+   "aliases": [
+    "Introduce Special Case"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Introduce Assertion",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Extract Class",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Extract Superclass",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hide Delegate",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Inline Class",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pull Up Field",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pull Up Method",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pull Up Constructor Body",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Push Down Field",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Push Down Method",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Move Field",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Collapse Hierarchy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Combine Functions into Class",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Combine Functions into Transform",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remove Subclass",
+   "aliases": [
+    "Replace Subclass with Fields"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Remove Setting Method",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remove Middle Man",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Remove Dead Code",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Remove Flag Argument",
+   "aliases": [
+    "Replace Parameter with Explicit Methods"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Replace Parameter with Query",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Replace Query with Parameter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Replace Derived Variable with Query",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Replace Temp with Query",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Replace Constructor with Factory Function",
+   "aliases": [
+    "Replace Constructor with Factory Method"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Replace Control Flag with Break",
+   "aliases": [
+    "Remove Control Flag"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Replace Error Code with Exception",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Replace Exception with Precheck",
+   "aliases": [
+    "Replace Exception with Test"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Replace Function with Command",
+   "aliases": [
+    "Replace Method with Method Object"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Replace Command with Function",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Replace Inline Code with Function Call",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Replace Loop with Pipeline",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Replace Magic Literal",
+   "aliases": [
+    "Replace Magic Number with Symbolic Constant"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Replace Nested Conditional with Guard Clauses",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Replace Conditional with Polymorphism",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Replace Primitive with Object",
+   "aliases": [
+    "Replace Data Value with Object",
+    "Replace Type Code with Class"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Replace Inheritance with Delegation",
+   "aliases": [
+    "Replace Superclass with Delegate"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Replace Subclass with Delegate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Replace Type Code with Subclasses",
+   "aliases": [
+    "Extract Subclass",
+    "Replace Type Code with State/Strategy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Return Modified Value",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Separate Query from Modifier",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Slide Statements",
+   "aliases": [
+    "Consolidate Duplicate Conditional Fragments"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Consolidate Conditional Expression",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Decompose Conditional",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Split Loop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Split Phase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Split Variable",
+   "aliases": [
+    "Remove Assignments to Parameters",
+    "Split Temp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Substitute Algorithm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Preserve Whole Object",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Change Reference to Value",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Change Value to Reference",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Move Statements into Function",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Move Statements to Callers",
+   "aliases": [],
+   "judge": "race"
   }
  ]
 }

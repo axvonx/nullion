@@ -1,0 +1,135 @@
+[
+ {
+  "name": "Remove Middle Man",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Pull Up Field",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Hide Delegate",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Replace Type Code with Subclasses",
+  "aliases": [
+   "Extract Subclass",
+   "Replace Type Code with State/Strategy"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Replace Inheritance with Delegation",
+  "aliases": [
+   "Replace Superclass with Delegate"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Replace Primitive with Object",
+  "aliases": [
+   "Replace Data Value with Object",
+   "Replace Type Code with Class"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Extract Interface",
+  "aliases": [
+   "extract iface",
+   "extract interface refactoring"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Rename Variable",
+  "aliases": [
+   "rename var",
+   "rename a variable"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Extract Superclass",
+  "aliases": [
+   "extract base class",
+   "extract parent class"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Replace Constructor with Factory Function",
+  "aliases": [
+   "Replace Constructor with Factory Method"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Inline Variable",
+  "aliases": [
+   "Inline Temp",
+   "inline var"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Replace Error Code with Exception",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Replace Temp with Query",
+  "aliases": [
+   "temp to query"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Remove Subclass",
+  "aliases": [
+   "Replace Subclass with Fields"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pull Up Constructor Body",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Separate Query from Modifier",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Rename Field",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Extract Class",
+  "aliases": [
+   "extract object",
+   "split class"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Move Statements into Function",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Replace Nested Conditional with Guard Clauses",
+  "aliases": [
+   "guard clauses",
+   "guard clause",
+   "early return"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

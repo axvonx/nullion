@@ -1,72 +1,59 @@
 {
- "heads": [
-  "topology",
-  "interconnect",
-  "network topology",
-  "fat tree",
-  "hypercube",
-  "torus",
-  "crossbar",
-  "Clos network",
-  "Benes network",
-  "butterfly network",
-  "Omega network",
-  "banyan network",
-  "de Bruijn graph",
-  "Kautz graph",
-  "dragonfly"
+ "listings": [
+  {
+   "repo": "booksim/booksim2",
+   "path": "src/networks",
+   "type": "file"
+  },
+  {
+   "repo": "gem5/gem5",
+   "path": "configs/topologies",
+   "type": "file"
+  }
  ],
- "trees": [
-  "kernel",
-  "src/linux",
-  "src/llvm",
-  "src/freebsd",
-  "src/xnu",
-  "src/illumos-gate",
-  "src/postgres",
-  "src/redis"
+ "wiki": [
+  "Category:Network topology"
  ],
  "covers": {
   "shared medium": [
-   "kernel",
-   "src/linux",
-   "src/freebsd"
+   "Category:Network topology",
+   "booksim/booksim2/src/networks",
+   "gem5/gem5/configs/topologies"
   ],
   "rings": [
-   "src/linux",
-   "src/llvm",
-   "kernel"
+   "Category:Network topology",
+   "booksim/booksim2/src/networks",
+   "gem5/gem5/configs/topologies"
   ],
   "grids and cubes": [
-   "src/llvm",
-   "src/linux",
-   "kernel"
+   "Category:Network topology",
+   "booksim/booksim2/src/networks",
+   "gem5/gem5/configs/topologies"
   ],
   "multistage indirect": [
-   "src/llvm",
-   "src/linux",
-   "src/freebsd"
+   "Category:Network topology",
+   "booksim/booksim2/src/networks",
+   "gem5/gem5/configs/topologies"
   ],
   "trees and hierarchies": [
-   "src/linux",
-   "src/xnu",
-   "kernel"
+   "Category:Network topology",
+   "booksim/booksim2/src/networks",
+   "gem5/gem5/configs/topologies"
   ],
   "fully connected": [
-   "src/llvm",
-   "src/linux"
+   "Category:Network topology",
+   "booksim/booksim2/src/networks",
+   "gem5/gem5/configs/topologies"
   ],
   "group-based high-radix": [
-   "src/llvm",
-   "kernel"
+   "Category:Network topology",
+   "booksim/booksim2/src/networks",
+   "gem5/gem5/configs/topologies"
   ],
   "graph families used as networks": [
-   "src/llvm",
-   "src/linux"
+   "Category:Network topology",
+   "booksim/booksim2/src/networks",
+   "gem5/gem5/configs/topologies"
   ]
- },
- "context": [
-  "interconnect",
-  "topology"
- ]
+ }
 }

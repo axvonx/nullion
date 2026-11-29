@@ -1,4 +1,8 @@
 {
+ "wiki": [
+  "Category:Game artificial intelligence",
+  "Category:Path planning"
+ ],
  "listings": [
   {
    "repo": "recastnavigation/recastnavigation",
@@ -6,39 +10,38 @@
    "type": "file"
   }
  ],
- "wiki": [
-  "Category:AI software"
- ],
  "covers": {
   "search and planning": [
-   "Category:AI software"
+   "Category:Game artificial intelligence",
+   "Category:Path planning"
   ],
   "decision structures": [
-   "Category:AI software"
+   "Category:Game artificial intelligence",
+   "Category:Path planning"
   ],
   "steering and movement": [
-   "recastnavigation/recastnavigation/Detour/Include",
-   "Category:AI software"
+   "Category:Game artificial intelligence",
+   "Category:Path planning"
   ],
   "learning-based": [
-   "Category:AI software"
+   "Category:Game artificial intelligence",
+   "Category:Path planning"
   ],
   "perception and memory": [
-   "Category:AI software"
+   "Category:Game artificial intelligence",
+   "Category:Path planning"
   ],
   "procedural and scripted": [
-   "Category:AI software"
+   "Category:Game artificial intelligence",
+   "Category:Path planning"
   ],
   "game-theory and opponent modelling": [
-   "Category:AI software"
+   "Category:Game artificial intelligence",
+   "Category:Path planning"
   ],
   "tooling and architecture": [
-   "recastnavigation/recastnavigation/Detour/Include",
-   "Category:AI software"
+   "Category:Game artificial intelligence",
+   "Category:Path planning"
   ]
- },
- "context": [
-  "game",
-  "AI"
- ]
+ }
 }

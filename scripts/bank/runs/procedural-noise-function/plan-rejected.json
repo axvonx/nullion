@@ -1,73 +1,83 @@
 {
- "error": "procedural-noise-function: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/procedural-noise-function/final.json` exited 1: Traceback (most recent call last):\n  File \"/Users/axvon/nullion/scripts/score-candidates.py\", line 273, in <module>\n    main()\n    ~~~~^^\n  File \"/Users/axvon/nullion/scripts/score-candidates.py\", line 171, in main\n    ref[t] = vs[min(NORM_RANK, len(vs) - 1)]\n             ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: list index out of range",
  "plan": {
   "listings": [
+   {
+    "repo": "qknight/libnoise",
+    "path": "src/noise/module",
+    "type": "file"
+   },
    {
     "repo": "ashima/webgl-noise",
     "path": "src",
     "type": "file"
    }
   ],
-  "heads": [
-   "noise function",
-   "noise"
-  ],
-  "trees": [
-   "kernel",
-   "src/llvm",
-   "src/rust",
-   "src/linux"
+  "extract": [
+   {
+    "tree": "refs",
+    "file": "fastnoiselite.h",
+    "regex": "^\\s+FNL_(?:NOISE|FRACTAL|CELLULAR_DISTANCE)_(\\w+),?$"
+   }
   ],
   "wiki": [
-   "Category:Noise (graphics)",
-   "Category:Noise"
+   "Category:Noise (graphics)"
   ],
   "covers": {
    "gradient noise": [
     "Category:Noise (graphics)",
-    "ashima/webgl-noise/src",
-    "src/llvm"
+    "qknight/libnoise/src/noise/module",
+    "refs/fastnoiselite.h",
+    "ashima/webgl-noise/src"
    ],
    "value noise": [
     "Category:Noise (graphics)",
-    "ashima/webgl-noise/src",
-    "kernel"
+    "qknight/libnoise/src/noise/module",
+    "refs/fastnoiselite.h",
+    "ashima/webgl-noise/src"
    ],
    "cellular noise": [
     "Category:Noise (graphics)",
+    "qknight/libnoise/src/noise/module",
+    "refs/fastnoiselite.h",
     "ashima/webgl-noise/src"
    ],
    "wavelet and sparse-convolution noise": [
     "Category:Noise (graphics)",
-    "kernel",
-    "src/rust"
+    "qknight/libnoise/src/noise/module",
+    "refs/fastnoiselite.h",
+    "ashima/webgl-noise/src"
    ],
    "fractal and sum variants": [
     "Category:Noise (graphics)",
-    "ashima/webgl-noise/src",
-    "src/llvm"
+    "qknight/libnoise/src/noise/module",
+    "refs/fastnoiselite.h",
+    "ashima/webgl-noise/src"
    ],
    "hash and lattice primitives": [
     "Category:Noise (graphics)",
-    "src/rust",
-    "src/llvm"
+    "qknight/libnoise/src/noise/module",
+    "refs/fastnoiselite.h",
+    "ashima/webgl-noise/src"
    ],
    "gradient-based alternatives": [
     "Category:Noise (graphics)",
+    "qknight/libnoise/src/noise/module",
+    "refs/fastnoiselite.h",
     "ashima/webgl-noise/src"
    ],
    "procedural texture noise in shading": [
-    "ashima/webgl-noise/src",
-    "Category:Noise (graphics)"
+    "Category:Noise (graphics)",
+    "qknight/libnoise/src/noise/module",
+    "refs/fastnoiselite.h",
+    "ashima/webgl-noise/src"
    ],
    "spectral and random-field noise": [
-    "Category:Noise",
-    "src/rust",
-    "kernel"
+    "Category:Noise (graphics)",
+    "qknight/libnoise/src/noise/module",
+    "refs/fastnoiselite.h",
+    "ashima/webgl-noise/src"
    ]
-  },
-  "context": [
-   "noise"
-  ]
+  }
  }
 }

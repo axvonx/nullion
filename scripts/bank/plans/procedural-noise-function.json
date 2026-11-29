@@ -1,83 +1,80 @@
 {
  "listings": [
   {
-   "repo": "ashima/webgl-noise",
-   "path": "src",
+   "repo": "qknight/libnoise",
+   "path": "src/noise/module",
    "type": "file"
   },
   {
-   "repo": "stegu/webgl-noise",
+   "repo": "ashima/webgl-noise",
    "path": "src",
    "type": "file"
   }
  ],
- "heads": [
-  "noise"
- ],
- "trees": [
-  "kernel",
-  "src/llvm",
-  "src/rust",
-  "src/linux"
+ "extract": [
+  {
+   "tree": "refs",
+   "file": "fastnoiselite.h",
+   "regex": "^\\s+FNL_(?:NOISE|FRACTAL|CELLULAR_DISTANCE)_(\\w+),?$"
+  }
  ],
  "wiki": [
-  "Category:Noise (graphics)",
-  "Category:Noise",
-  "Category:Noise music"
+  "Category:Noise (graphics)"
  ],
  "covers": {
   "gradient noise": [
    "Category:Noise (graphics)",
-   "ashima/webgl-noise/src",
-   "stegu/webgl-noise/src",
-   "src/llvm"
+   "qknight/libnoise/src/noise/module",
+   "refs/fastnoiselite.h",
+   "ashima/webgl-noise/src"
   ],
   "value noise": [
    "Category:Noise (graphics)",
-   "Category:Noise",
-   "kernel",
-   "src/llvm"
+   "qknight/libnoise/src/noise/module",
+   "refs/fastnoiselite.h",
+   "ashima/webgl-noise/src"
   ],
   "cellular noise": [
    "Category:Noise (graphics)",
-   "stegu/webgl-noise/src",
-   "src/llvm"
+   "qknight/libnoise/src/noise/module",
+   "refs/fastnoiselite.h",
+   "ashima/webgl-noise/src"
   ],
   "wavelet and sparse-convolution noise": [
    "Category:Noise (graphics)",
-   "Category:Noise",
-   "kernel",
-   "src/rust"
+   "qknight/libnoise/src/noise/module",
+   "refs/fastnoiselite.h",
+   "ashima/webgl-noise/src"
   ],
   "fractal and sum variants": [
    "Category:Noise (graphics)",
-   "ashima/webgl-noise/src",
-   "stegu/webgl-noise/src",
-   "src/llvm"
+   "qknight/libnoise/src/noise/module",
+   "refs/fastnoiselite.h",
+   "ashima/webgl-noise/src"
   ],
   "hash and lattice primitives": [
    "Category:Noise (graphics)",
-   "src/rust",
-   "src/llvm"
+   "qknight/libnoise/src/noise/module",
+   "refs/fastnoiselite.h",
+   "ashima/webgl-noise/src"
   ],
   "gradient-based alternatives": [
    "Category:Noise (graphics)",
-   "ashima/webgl-noise/src",
-   "stegu/webgl-noise/src"
+   "qknight/libnoise/src/noise/module",
+   "refs/fastnoiselite.h",
+   "ashima/webgl-noise/src"
   ],
   "procedural texture noise in shading": [
-   "ashima/webgl-noise/src",
-   "stegu/webgl-noise/src",
-   "Category:Noise (graphics)"
+   "Category:Noise (graphics)",
+   "qknight/libnoise/src/noise/module",
+   "refs/fastnoiselite.h",
+   "ashima/webgl-noise/src"
   ],
   "spectral and random-field noise": [
-   "Category:Noise",
-   "src/rust",
-   "kernel",
-   "src/linux"
+   "Category:Noise (graphics)",
+   "qknight/libnoise/src/noise/module",
+   "refs/fastnoiselite.h",
+   "ashima/webgl-noise/src"
   ]
- },
- "context": [
-  "noise"
- ]
+ }
 }

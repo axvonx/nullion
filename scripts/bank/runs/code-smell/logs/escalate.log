@@ -1,0 +1,3 @@
+--- gemini via claude:claude-haiku-5-5 call, 8s, exit 0, prompt 4349 chars, stdout 466 chars
+{"files": {"scripts/bank/mined/code-smell/resolved-candidates.json": {"code-smell": [{"name": "Flag Argument", "aliases": [], "judge": "leak", "why": "named smell in the Clean Code function-smell tradition; programmers use the name in talk and writing"}, {"name": "Boat Anchor", "aliases": [], "judge": "leak", "why": "named anti-pattern in the scope's Folk and anti-pattern list; unused-code metaphor"}]}, "scripts/bank/mined/code-smell/resolved-aliases.json": {}}}
+stderr: usage: 5062 in, 1440 out

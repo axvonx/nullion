@@ -1,3 +1,17 @@
 {
- "interconnect-topology": []
+ "interconnect-topology": [
+  {
+   "name": "Switched mesh",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "named switch-fabric mesh topology with its own topology-category article; close to a modifier of mesh, so a person should confirm"
+  },
+  {
+   "name": "qtree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "quadtree network topology named in booksim's networks source, deep internals only"
+  }
+ ]
 }
