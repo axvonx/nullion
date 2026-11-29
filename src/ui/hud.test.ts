@@ -1101,4 +1101,34 @@ describe('end card answer sheet', () => {
     h.toggle.click();
     expect(h.panel.textContent).not.toMatch(/\(auto\)|unconfirmed/i);
   });
+
+  it('does not leave .console.morph paused and clipped when Endless WOMM crosses a form boundary', () => {
+    const h = setup();
+    const endless = new Game(SET, 7, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless', seed: 13 });
+    h.hud.setGame(endless, '2026-11-26');
+    let now = 0;
+    endless.start(now);
+    now += READ_MS + 1;
+    endless.tick(now);
+    // Start in Application (gui, depth 160 in Endless) so crossing into Bytecode (repl, depth 190) changes console form.
+    h.hud.update(now, 160);
+    const consoleEl = h.$('.console');
+    expect(consoleEl.dataset.form).toBe('gui');
+
+    // Simulate WOMM's forced scroll while frozen/hung crossing into Bytecode (depth 198 -> form 'repl').
+    h.scene.fx.freeze = true;
+    h.scene.fx.hang = true;
+    h.hud.update(now + 16, 198);
+    expect(consoleEl.dataset.form).toBe('repl');
+    expect(consoleEl.classList.contains('morph')).toBe(false);
+
+    // Even if .morph had been added right before freeze, opening the reveal clears it before showing Unwind further.
+    consoleEl.classList.add('morph');
+    const womm = SET.entries(endless.current()!.question.id).find((e) => e.tier === 'womm') ?? SET.entries(endless.current()!.question.id)[0]!;
+    h.$<HTMLInputElement>('#guess').value = womm.name;
+    h.$<HTMLFormElement>('form').dispatchEvent(new Event('submit', { cancelable: true }));
+    h.hud.update(now + 32, endless.depth);
+    expect(h.mount.classList.contains('unwinding')).toBe(true);
+    expect(consoleEl.classList.contains('morph')).toBe(false);
+  });
 });

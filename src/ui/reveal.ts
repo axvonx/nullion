@@ -287,7 +287,8 @@ export class Reveal {
     this.open = true;
     clearTimeout(this.fadeTimer);
     // The console's entry box becomes the "Unwind further" button. Enter or Space presses it; it never closes by
-    // itself in play.
+    // itself in play. Clear any paused `.morph` animation so its 0% clip-path can never hide the CTA.
+    this.root.querySelector('.console')?.classList.remove('morph');
     this.root.classList.add('unwinding');
     this.nextBtn.focus({ preventScroll: true });
     this.showReachedLayers(kind);

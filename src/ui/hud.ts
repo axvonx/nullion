@@ -1028,7 +1028,12 @@ ${REVEAL_HTML}`;
     this.form = form;
     this.els.console!.dataset.form = form;
     this.promptKey = '';
-    if (!first) replay(this.els.console!, 'morph');
+    // While the world is frozen/hung (WOMM's forced scroll), CSS pauses `.float` animations — starting `.morph`
+    // then would freeze `.console` at its 0% `clip-path: inset(0 0 100% 0)` keyframe and hide "Unwind further".
+    if (!first) {
+      if (this.scene?.fx.freeze || this.scene?.fx.hang) this.els.console!.classList.remove('morph');
+      else replay(this.els.console!, 'morph');
+    }
     if (this.demo) this.showPrompt(this.demoPrompt, Infinity);
   }
 
