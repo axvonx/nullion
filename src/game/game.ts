@@ -292,8 +292,8 @@ export class Game {
       return { kind: 'rejected', guess: trimmed };
     }
     if (r.locked?.entry === res.entry || r.extra.includes(res.entry)) return { kind: 'duplicate', entry: res.entry };
-    // Anything but the canonical name exactly as written (an alias, another spelling, any typo) is shown corrected
-    // and waits for Enter, whatever the preference. Checked on the raw guess: leading spaces and case count.
+    // Anything but the canonical name as written (case-insensitive; aliases, other spellings, leading spaces, or typos)
+    // is shown corrected and waits for Enter, whatever the preference.
     if (isNonCanonical(guess, res)) return { kind: 'suggestion', entry: res.entry, guess: trimmed };
     if (!r.locked) {
       const pushed = this.lock(r, res.entry, res.corrected, trimmed);

@@ -152,11 +152,10 @@ describe('game loop', () => {
       });
     }
 
-    it('only the canonical name exactly as written submits at once (trailing spaces aside)', () => {
+    it('only the canonical name as written (case-insensitive, trailing spaces aside) submits at once', () => {
       const { g, now, r } = atLockRound('confirm');
-      expect(g.submit('READ-WRITE LOCK', now).kind).toBe('suggestion');
       expect(g.submit(' read-write lock', now).kind).toBe('suggestion');
-      expect(g.submit('read-write lock  ', now).kind).toBe('accepted');
+      expect(g.submit('READ-WRITE LOCK  ', now).kind).toBe('accepted');
       expect(r.locked!.entry.name).toBe('read-write lock');
     });
 

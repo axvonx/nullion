@@ -4,7 +4,7 @@ import { layerAt } from './modes';
 import { LAYER_ART } from '../layers';
 import { snapColor } from '../render/palettes';
 import { TIERS } from './tiers';
-import { CategoryIndex, isNonCanonical, normalize } from './match';
+import { CategoryIndex, isNonCanonical, isSignificantFuzzyMatch, normalize } from './match';
 import { bankTestSet } from '../test-support/bank-set';
 import { pickForDay, puzzleNumber, parseLocalDate, msUntilNextDay, formatCountdown } from './day';
 
@@ -63,7 +63,7 @@ describe('matching', () => {
     expect(normalize('  Schrödin-Bug! ')).toBe('schrodinbug');
   });
 
-  it('isNonCanonical: only the entry name exactly as written (trailing spaces aside) is canonical', () => {
+  it('isNonCanonical: entry name as written (case-insensitive, trailing spaces aside) is canonical', () => {
     const accepted = (i: CategoryIndex, g: string) => {
       const r = i.check(g);
       if (r.kind !== 'accepted') throw new Error(`${g} rejected`);
@@ -71,14 +71,35 @@ describe('matching', () => {
     };
     expect(isNonCanonical('spinlock', accepted(idx, 'spinlock'))).toBe(false);
     expect(isNonCanonical('spinlock  ', accepted(idx, 'spinlock  '))).toBe(false);
-    for (const g of ['SpinLock', ' spinlock', 'Spin Lock', 'spin-lock', 'spinlok']) {
+    expect(isNonCanonical('SpinLock', accepted(idx, 'SpinLock'))).toBe(false);
+    for (const g of [' spinlock', 'Spin Lock', 'spin-lock', 'spinlok']) {
       expect(isNonCanonical(g, accepted(idx, g)), g).toBe(true);
     }
+    const pod = new CategoryIndex([{ name: 'Pod', tier: 'off-by-one', keys: ['pod'] }]);
+    expect(isNonCanonical('pod', accepted(pod, 'pod'))).toBe(false);
     const reno = new CategoryIndex([{ name: 'NewReno', tier: 'npe', keys: ['newreno', 'reno'] }]);
     expect(isNonCanonical('new reno', accepted(reno, 'new reno'))).toBe(true);
-    expect(isNonCanonical('newreno', accepted(reno, 'newreno'))).toBe(true);
+    expect(isNonCanonical('newreno', accepted(reno, 'newreno'))).toBe(false);
     expect(isNonCanonical('reno', accepted(reno, 'reno'))).toBe(true);
     expect(isNonCanonical('NewReno', accepted(reno, 'NewReno'))).toBe(false);
+  });
+
+  it('isSignificantFuzzyMatch: ignores case, aliases, and minor long-word slips; flags egregious rescues', () => {
+    const podEntry = { name: 'Pod', tier: 'off-by-one' as const, keys: ['pod'] };
+    expect(isSignificantFuzzyMatch('pod', { kind: 'accepted', entry: podEntry, corrected: false })).toBe(false);
+
+    const sroaEntry = { name: 'scalar replacement of aggregates', tier: 'leak' as const, keys: ['scalarreplacementofaggregates', 'sroa'] };
+    expect(isSignificantFuzzyMatch('sroa', { kind: 'accepted', entry: sroaEntry, corrected: false })).toBe(false);
+
+    const fissile = { name: 'fissile lock', tier: 'bitflip' as const, keys: ['fissilelock'] };
+    expect(isSignificantFuzzyMatch('fisile lock', { kind: 'accepted', entry: fissile, corrected: true })).toBe(false);
+    expect(isSignificantFuzzyMatch('fisile lok', { kind: 'accepted', entry: fissile, corrected: true })).toBe(true);
+
+    const ext4 = { name: 'ext4', tier: 'npe' as const, keys: ['ext4'] };
+    expect(isSignificantFuzzyMatch('etx4', { kind: 'accepted', entry: ext4, corrected: true })).toBe(true);
+
+    const ufs = { name: 'UFS', tier: 'leak' as const, keys: ['ufs', 'ufs2', 'ffs', 'unixfilesystem'] };
+    expect(isSignificantFuzzyMatch('IFS', { kind: 'accepted', entry: ufs, corrected: true })).toBe(true);
   });
 
 

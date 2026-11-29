@@ -1,3 +1,4 @@
+import { isSignificantFuzzyMatch } from '../core/match';
 import { layerAt, layerIndexAt, layersFor } from '../core/modes';
 import type { TierId } from '../core/tiers';
 import { browserStorage } from '../game/daily-save';
@@ -979,6 +980,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   let maxDraftRank = 0;
   let prevDraft = '';
   let typoConfirmations = 0;
+  let significantFuzzySaved = false;
   let duplicateAttempts = 0;
   let shortRejectTimes: number[] = [];
   let hintProbe = false;
@@ -995,6 +997,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     maxDraftRank = 0;
     prevDraft = '';
     typoConfirmations = 0;
+    significantFuzzySaved = false;
     duplicateAttempts = 0;
     shortRejectTimes = [];
     hintProbe = false;
@@ -1075,7 +1078,6 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
       const cur = g.current();
       const val = input.value.trim();
       if (!cur || !val) return;
-      if (input.classList.contains('corrected')) typoConfirmations += 1;
       const chk = g.set.check(cur.question.id, val);
       if (chk.kind === 'rejected') {
         if (val.length <= 3) {
@@ -1087,6 +1089,9 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
         }
       } else if (cur.locked?.entry === chk.entry || cur.extra.includes(chk.entry)) {
         duplicateAttempts += 1;
+      } else if (isSignificantFuzzyMatch(val, chk)) {
+        typoConfirmations += 1;
+        significantFuzzySaved = true;
       }
     },
     true,
@@ -1157,6 +1162,10 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     const passedPersonalBest = g.mode === 'endless' && prevBestDepth < Infinity && prevDepth <= prevBestDepth && g.depth > prevBestDepth;
     const meta = roundIdx === 0 ? readCrossSessionMeta(g.puzzle) : { dailyStreak: 0, returnGapDays: 0 };
     const finalRank = TIER_RANK[kind];
+    const buzzerSignificant = Boolean(
+      r.locked?.corrected &&
+        isSignificantFuzzyMatch(r.locked.guess, { kind: 'accepted', entry: r.locked.entry, corrected: true }),
+    );
 
     const dec = stepQuipEngine(state, {
       roundIdx,
@@ -1166,7 +1175,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
       timerSec,
       semanticRejects: r.rejected.length,
       typoConfirmations,
-      autocorrectSaved: Boolean(r.locked?.corrected),
+      autocorrectSaved: significantFuzzySaved || buzzerSignificant,
       hintProbe,
       duplicateAttempts,
       keystrokes: trackedRound === roundIdx ? keystrokes : kind === 'timeout' ? 0 : 8,

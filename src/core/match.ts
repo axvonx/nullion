@@ -56,10 +56,36 @@ export const SURE_CORRECTION_LEN = 7;
  * A guess that is the name after normalizing, or a typo of the name itself, is not.
  */
 export function isNonCanonical(guess: string, res: Extract<CheckResult, { kind: 'accepted' }>): boolean {
-  // Canonical means the entry's name exactly as written: same case, no leading spaces (trailing ones are fine).
+  // Canonical means the entry's name as written, case-insensitive, with no leading spaces (trailing spaces are fine).
   // Anything else the matcher accepts (an alias, another spelling, a typo) is shown corrected and waits for Enter.
   void res.corrected;
-  return guess.replace(/\s+$/, '') !== res.entry.name;
+  return guess.replace(/\s+$/, '').toLowerCase() !== res.entry.name.toLowerCase();
+}
+
+/**
+ * True when an accepted guess required significant fuzzy correction (never case, punctuation, phrasing, an exact alias,
+ * or a minor single-character slip on a long name): multi-edit rescues, high relative edit distance (>= 20% of the
+ * matched key), or a wrong leading character.
+ */
+export function isSignificantFuzzyMatch(guess: string, res: Extract<CheckResult, { kind: 'accepted' }>): boolean {
+  if (!res.corrected) return false;
+  const norm = normalize(guess);
+  if (!norm) return false;
+  let bestDist = Infinity;
+  let bestKey = normalize(res.entry.name);
+  const keys = res.entry.keys.length > 0 ? res.entry.keys : [bestKey];
+  for (const k of keys) {
+    const d = editDistance(norm, k);
+    if (d < bestDist) {
+      bestDist = d;
+      bestKey = k;
+    }
+  }
+  if (!Number.isFinite(bestDist) || bestDist <= 0) return false;
+  const baseLen = Math.max(norm.length, bestKey.length, 1);
+  const ratio = bestDist / baseLen;
+  const leadingMismatch = norm[0] !== bestKey[0];
+  return bestDist >= 2 || ratio >= 0.2 || leadingMismatch;
 }
 
 /** "Name a type of lock" → "lock": what kind of thing the prompt asks for. Other phrasings are kept whole. */
