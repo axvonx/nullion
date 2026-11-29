@@ -223,6 +223,7 @@ export class FieldManualBinder {
   private live = new Set<() => void>();
   private raf = 0;
   private unsub: () => void;
+  private returnFocusTo: HTMLElement | null = null;
 
   constructor(mount: HTMLElement) {
     const wrap = el('div', 'bd-backdrop');
@@ -345,7 +346,14 @@ export class FieldManualBinder {
     cancelAnimationFrame(this.raf);
   }
 
+  get isOpen(): boolean {
+    return !this.el.hidden;
+  }
+
   open(entryId?: string) {
+    if (this.el.hidden) {
+      this.returnFocusTo = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    }
     this.el.hidden = false;
     this.book = buildBook((l) => !manualStore.hasReached(l));
     let at = 0;
@@ -362,15 +370,23 @@ export class FieldManualBinder {
     this.at = at;
     this.render();
     this.sheet.scrollTop = 0;
+    // Move focus into the binder so Enter/Space cannot fire controls (like Unwind further) behind it.
+    this.el.querySelector<HTMLElement>('[data-bd="close"]')?.focus({ preventScroll: true });
     if (!reducedMotion()) this.play('bd-opening', 360);
     this.loop();
   }
 
   close() {
+    if (this.el.hidden) return;
     this.el.hidden = true;
     this.freshWet.clear();
     this.thunked.clear();
     cancelAnimationFrame(this.raf);
+    const target = this.returnFocusTo;
+    this.returnFocusTo = null;
+    if (target && target.isConnected && !target.closest('[hidden]') && !(target instanceof HTMLInputElement && target.disabled)) {
+      target.focus({ preventScroll: true });
+    }
   }
 
   /** Rebuild the book (sealing can change while open) and keep the same page. */

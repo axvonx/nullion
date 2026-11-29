@@ -137,6 +137,7 @@ export class Hud {
   watchdogOverride: ((now: number) => number) | undefined;
   formOverride: FormId | undefined;
   quipProvider: ((round: number, r: Round, kind: TierId | 'timeout') => string | undefined) | undefined;
+  onPropCollect: (() => void) | undefined;
 
   constructor(mount: HTMLElement) {
     this.mountEl = mount;
@@ -213,6 +214,7 @@ ${REVEAL_HTML}`;
       isDemo: () => this.demo,
       isScrollMode: () => this.scrollMode,
       clock: () => this.clock(),
+      canFocus: () => !this.hasOpenOverlay(),
       quipProvider: (round, r, kind) => this.quipProvider?.(round, r, kind),
     });
     this.card = new EndCard($(mount, '[data-el="result"]'), {
@@ -325,6 +327,14 @@ ${REVEAL_HTML}`;
   /** True when the console shows its prompt content (play mode, or a debug demo in scroll mode). */
   get showsPrompt() {
     return !this.scrollMode || this.demo;
+  }
+
+  get isRevealOpen() {
+    return this.reveal.isOpen;
+  }
+
+  private hasOpenOverlay(): boolean {
+    return this.binder.isOpen || this.howModal.isOpen() || this.root.querySelector('.ui-modal-backdrop:not([hidden])') !== null;
   }
 
   bind(scene: Scene, now: () => number) {
@@ -481,6 +491,7 @@ ${REVEAL_HTML}`;
    * - When idle/exploring (stowed Reveal, End Card, Title, Scroll mode), swing the binder open to the new entry.
    */
   private onPropSnapLanded(entryId: string) {
+    this.onPropCollect?.();
     const book = this.els.hudBook;
     if (book && !reducedMotion()) {
       book.classList.remove('is-catching');
@@ -551,12 +562,15 @@ ${REVEAL_HTML}`;
     this.game = g;
     this.historyPage = 'latest';
     this.restoreDraft(g);
+    // Match input disabled state to the incoming game's phase immediately so a restored buzzer draft isn't dropped on mode switch.
+    this.input.disabled = g.phase.kind !== 'answering';
     // The watchdog submits whatever is typed when it fires (Game.tick).
     g.draft = () => (this.input.disabled ? '' : this.input.value);
     this.els.notice!.hidden = true;
     this.endDemo();
-    this.barked = -1;
-    this.buzzed = -1;
+    // A restored `between` round already barked/buzzed before reload; skip re-firing those side effects.
+    this.barked = g.phase.kind === 'between' ? g.phase.round : -1;
+    this.buzzed = g.phase.kind === 'between' ? g.phase.round : -1;
     this.lastReadSec = -1;
     this.lastLowSec = -1;
     this.slotsSig = '';
@@ -971,7 +985,7 @@ ${REVEAL_HTML}`;
       }
       if (r!.timedOut && this.barked !== p.round) {
         this.barked = p.round;
-        this.bark();
+        this.barkFx();
       }
       // The round waits on the reveal's button. Open the reveal once the dive has landed (or at once for a timeout);
       // opening it here rather than from the dive's callback means an interrupted dive can't strand the round.
@@ -1057,10 +1071,14 @@ ${REVEAL_HTML}`;
     setText(this.els.secs!, low ? `${lowSecs}s` : '');
   }
 
-  /** Timeout: the watchdog barks: the card jolts and flashes red (only the flash, under reduced motion). */
-  bark() {
+  private barkFx() {
     replay(this.els.console!, 'bark');
     sound.bark();
+  }
+
+  /** Timeout: the watchdog barks: the card jolts and flashes red (only the flash, under reduced motion). */
+  bark() {
+    this.barkFx();
     this.reveal.showTimeout();
   }
 

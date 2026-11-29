@@ -6,6 +6,8 @@ import { TIERS, TIER_IDS } from '../core/tiers';
 import { bankTestSet, bankTestTerms, TEST_QUESTIONS } from '../test-support/bank-set';
 import { ANSWER_MS } from '../core/modes';
 import { Game, READ_MS } from '../game/game';
+import { mountDynamicQuips } from '../game/quip-engine';
+import { storageKey } from '../keys';
 import { looks } from '../looks';
 import { prefs } from '../prefs';
 import type { Scene } from '../render/scene';
@@ -1130,5 +1132,171 @@ describe('end card answer sheet', () => {
     h.hud.update(now + 32, endless.depth);
     expect(h.mount.classList.contains('unwinding')).toBe(true);
     expect(consoleEl.classList.contains('morph')).toBe(false);
+  });
+});
+
+describe('UI focus, watchdog & quip telemetry regressions', () => {
+  it('moves focus into the Field Manual binder on open so Enter cannot unwind behind it, and guards watchdog focus behind open binder', () => {
+    const h = setup();
+    h.toAnswering();
+    h.submit(h.answerFor());
+    expect(h.revealUp()).toBe(true);
+    expect(document.activeElement?.classList.contains('rv-next')).toBe(true);
+
+    // Opening the binder moves focus off rvNext into the binder's close button.
+    h.hud.openManual();
+    expect(document.activeElement?.getAttribute('data-bd')).toBe('close');
+    document.querySelector<HTMLButtonElement>('[data-bd="close"]')?.click();
+    expect(document.activeElement?.classList.contains('rv-next')).toBe(true);
+
+    // Start round 1, open the binder while answering, and let watchdog expire: focus must stay inside the binder.
+    h.unwind();
+    h.toAnswering();
+    h.hud.openManual();
+    expect(document.activeElement?.getAttribute('data-bd')).toBe('close');
+    h.timeOut();
+    expect(h.revealUp()).toBe(true);
+    expect(document.activeElement?.getAttribute('data-bd')).toBe('close');
+    document.querySelector<HTMLButtonElement>('[data-bd="close"]')?.click();
+  });
+
+  it('calls quipProvider once on watchdog timeout while keeping direct hud.bark() opening the timeout reveal', () => {
+    const h = setup();
+    const provider = vi.fn(() => 'Watchdog test quip.');
+    h.hud.quipProvider = provider;
+    h.toAnswering();
+    h.timeOut();
+    expect(provider).toHaveBeenCalledTimes(1);
+    expect(h.$('[data-el="rvLine"]').textContent).toBe('Watchdog test quip.');
+
+    // Direct hud.bark() (used by debug rail) still opens the timeout reveal.
+    h.unwind();
+    h.hud.bark();
+    expect(h.revealUp()).toBe(true);
+    expect(h.$('[data-el="rvName"]').textContent).toBe('Time’s up');
+  });
+
+  it('preserves a restored buzzer draft when Hud.setGame switches from a finished game into an answering game', () => {
+    const h = setup();
+    // Put HUD into a disabled-input state (`between`).
+    h.toAnswering();
+    h.submit(h.answerFor());
+    expect(h.$<HTMLInputElement>('#guess').disabled).toBe(true);
+
+    // Build a second game currently in `answering`, persist a valid draft for it, and switch via setGame().
+    const g2 = new Game(SET, 7, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless', seed: 19 });
+    let t = 0;
+    g2.start(t);
+    t += READ_MS + 1;
+    g2.tick(t);
+    expect(g2.phase.kind).toBe('answering');
+    const ans = SET.entries(g2.current()!.question.id)[0]!.name;
+    const key = `${g2.mode}:${g2.seed}:0:${g2.current()!.question.id}`;
+    localStorage.setItem(storageKey('draft'), JSON.stringify({ k: key, v: ans }));
+
+    h.hud.setGame(g2, '2026-11-26');
+    // Immediately tick past deadline before hud.update() runs (same order as main.ts): draft must be submitted!
+    g2.tick(t + g2.answerMs + 10);
+    expect(g2.current()!.locked?.entry.name).toBe(ans);
+    expect(g2.current()!.buzzer?.accepted).toBe(true);
+  });
+
+  it('stamps answerSec at submit (not after dive), resets scratchpad across idle timeouts, catches Backspace deleted-better, and records 0 hearts', () => {
+    vi.useFakeTimers();
+    try {
+      localStorage.clear();
+      const baseTime = new Date('2026-11-28T12:00:00Z').getTime();
+      vi.setSystemTime(baseTime);
+
+      document.body.innerHTML = '<div id="app"></div>';
+      const mount = document.getElementById('app')!;
+      const hud = new Hud(mount);
+      const scene = new FakeScene();
+      let now = baseTime;
+      hud.bind(scene as unknown as Scene, () => now);
+      let activeGame = new Game(SET, 1, { timer: true, unlimited: false, autocorrect: 'confirm', mode: 'endless', seed: 23 });
+      hud.setGame(activeGame, '2026-11-28');
+      const quips = mountDynamicQuips({ hud, game: () => activeGame });
+
+      const advanceClock = (ms: number) => {
+        now += ms;
+        vi.setSystemTime(now);
+        activeGame.tick(now);
+        hud.update(now, scene.displayDepth, now);
+      };
+
+      activeGame.start(now);
+      advanceClock(READ_MS + 1);
+      advanceClock(16);
+
+      // Round 0: paste an answer so pasted=true in round 0 scratchpad, then verify it doesn't leak into round 1 timeout.
+      const input = mount.querySelector<HTMLInputElement>('#guess')!;
+      const form = mount.querySelector<HTMLFormElement>('form')!;
+      const r0Entry = SET.entries(activeGame.current()!.question.id)[0]!;
+      input.value = r0Entry.name;
+      input.dispatchEvent(new Event('paste'));
+      form.dispatchEvent(new Event('submit', { cancelable: true }));
+      advanceClock(16);
+      expect(quips.lastDecision()!.debug.telemetry.pasted).toBe(true);
+      mount.querySelector<HTMLButtonElement>('.rv-next')!.click();
+      advanceClock(16);
+
+      // Round 1: idle timeout (no input events) -> pasted MUST be false (scratchpad reset!).
+      advanceClock(READ_MS + 1);
+      advanceClock(activeGame.answerMs + 10);
+      expect(quips.lastDecision()!.debug.telemetry.pasted).toBe(false);
+      expect(quips.lastDecision()!.debug.telemetry.heartsBefore).toBe(3);
+      expect(quips.lastDecision()!.debug.telemetry.heartsAfter).toBe(2);
+      mount.querySelector<HTMLButtonElement>('.rv-next')!.click();
+      advanceClock(16);
+
+      // Round 2: submit a rare answer in 1.0s, hold diving=true for 5.8s -> answerSec stays <= 2s!
+      advanceClock(READ_MS + 1);
+      advanceClock(900);
+      const rare = SET.entries(activeGame.current()!.question.id).find((e) => e.tier === 'bitflip' || e.tier === 'heisenbug' || e.tier === 'race')!;
+      scene.diving = true;
+      input.value = rare.name;
+      input.dispatchEvent(new KeyboardEvent('keydown', { key: 'a' }));
+      input.dispatchEvent(new Event('input'));
+      form.dispatchEvent(new Event('submit', { cancelable: true }));
+      advanceClock(5800);
+      scene.diving = false;
+      advanceClock(16);
+      expect(quips.lastDecision()!.debug.telemetry.answerSec).toBeLessThanOrEqual(2);
+      mount.querySelector<HTMLButtonElement>('.rv-next')!.click();
+      advanceClock(16);
+
+      // Round 3: type a rare answer, backspace it one char at a time, submit a common answer -> deletedBetterTier=true!
+      advanceClock(READ_MS + 1);
+      advanceClock(500);
+      const q3Entries = SET.entries(activeGame.current()!.question.id);
+      const q3Rare = q3Entries.find((e) => e.tier === 'bitflip' || e.tier === 'heisenbug' || e.tier === 'race')!;
+      const q3Common = q3Entries.find((e) => e.tier === 'off-by-one' || e.tier === 'womm' || e.tier === 'npe')!;
+      input.value = q3Rare.name;
+      input.dispatchEvent(new Event('input'));
+      for (let i = q3Rare.name.length - 1; i >= 0; i--) {
+        input.value = q3Rare.name.slice(0, i);
+        input.dispatchEvent(new Event('input'));
+      }
+      input.value = q3Common.name;
+      input.dispatchEvent(new Event('input'));
+      form.dispatchEvent(new Event('submit', { cancelable: true }));
+      advanceClock(16);
+      expect(quips.lastDecision()!.debug.telemetry.deletedBetterTier).toBe(true);
+      mount.querySelector<HTMLButtonElement>('.rv-next')!.click();
+      advanceClock(16);
+
+      // Lose remaining hearts down to 0 -> heartsAfter must be 0 (not coerced to 3!).
+      while (activeGame.hearts > 0) {
+        advanceClock(READ_MS + 1);
+        advanceClock(activeGame.answerMs + 10);
+        if (activeGame.hearts === 0) break;
+        mount.querySelector<HTMLButtonElement>('.rv-next')!.click();
+        advanceClock(16);
+      }
+      expect(quips.lastDecision()!.debug.telemetry.heartsAfter).toBe(0);
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });

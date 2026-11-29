@@ -64,6 +64,8 @@ export interface RevealHost {
   isScrollMode(): boolean;
   /** The game clock (ms). */
   clock(): number;
+  /** False while a modal or the Field Manual binder is open above the reveal, so reveal never steals focus behind it. */
+  canFocus?: () => boolean;
   /** Optional reveal line override for a round (returns undefined to fall back to the default tier pool). */
   quipProvider?: (round: number, r: Round, kind: TierId | 'timeout') => string | undefined;
 }
@@ -145,7 +147,9 @@ export class Reveal {
     this.shown = round;
     const lk = r.locked;
     if (lk) {
-      const custom = lk.entry.note ?? this.host.quipProvider?.(round, r, lk.entry.tier);
+      // Always step quipProvider so run telemetry stays in sync even when the bank entry has its own note.
+      const dynamic = this.host.quipProvider?.(round, r, lk.entry.tier);
+      const custom = lk.entry.note ?? dynamic;
       this.showTier(lk.entry.tier, lk.entry.name, lk.pushed, custom);
     } else {
       this.showTimeout(this.host.quipProvider?.(round, r, 'timeout'));
@@ -290,7 +294,7 @@ export class Reveal {
     // itself in play. Clear any paused `.morph` animation so its 0% clip-path can never hide the CTA.
     this.root.querySelector('.console')?.classList.remove('morph');
     this.root.classList.add('unwinding');
-    this.nextBtn.focus({ preventScroll: true });
+    if (this.host.canFocus?.() ?? true) this.nextBtn.focus({ preventScroll: true });
     this.showReachedLayers(kind);
   }
 

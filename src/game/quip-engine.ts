@@ -7,7 +7,6 @@ import type { Hud } from '../ui/hud';
 import { browserStorage } from './daily-save';
 import { loadBest } from './endless-save';
 import type { Game, Round } from './game';
-import { manualStore } from './manual';
 
 export type QuipTier = TierId | 'timeout';
 export type QuipMode = 'daily' | 'endless';
@@ -1097,7 +1096,16 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
 
 const DEBUG_LOG = import.meta.env.DEV || import.meta.env.VITE_DEBUG === '1';
 const TOGGLE_KEY = storageKey('quips.enabled');
-const RUN_STATE_KEY = storageKey('quips.run');
+const RUN_STATE_KEY_DAILY = storageKey('quips.run.daily');
+const RUN_STATE_KEY_ENDLESS = storageKey('quips.run.endless');
+
+function runStateKeyFor(g: Game): string {
+  return g.mode === 'daily' ? RUN_STATE_KEY_DAILY : RUN_STATE_KEY_ENDLESS;
+}
+
+function heartsOf(g: Game): number {
+  return g.mode === 'endless' ? g.hearts : 3;
+}
 
 export interface SerializedQuipRunState extends Omit<QuipRunState, 'usedLines' | 'oneOffsFired' | 'milestonesFired'> {
   usedLines: string[];
@@ -1178,6 +1186,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   // Per-round live telemetry scratchpad
   let trackedRound = -1;
   let roundStartMs = 0;
+  let answerCommittedMs: number | null = null;
   let firstKeyMs: number | null = null;
   let keystrokes = 0;
   let pasted = false;
@@ -1185,7 +1194,6 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   let hiddenAtMs: number | null = null;
   let typedBeforeAwayFrac = 0;
   let maxDraftRank = 0;
-  let prevDraft = '';
   let typoConfirmations = 0;
   let significantFuzzySaved = false;
   let duplicateAttempts = 0;
@@ -1196,6 +1204,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     trackedRound = roundIdx;
     roundStartMs =
       g && g.phase.kind === 'answering' && g.phase.until !== null ? g.phase.until - g.answerMs : Date.now();
+    answerCommittedMs = null;
     firstKeyMs = null;
     keystrokes = 0;
     pasted = false;
@@ -1203,7 +1212,6 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     hiddenAtMs = null;
     typedBeforeAwayFrac = 0;
     maxDraftRank = 0;
-    prevDraft = '';
     typoConfirmations = 0;
     significantFuzzySaved = false;
     duplicateAttempts = 0;
@@ -1211,9 +1219,13 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     hintProbe = false;
   };
 
-  const clearPersistedRun = () => {
+  const clearPersistedRun = (g?: Game) => {
     try {
-      localStorage.removeItem(RUN_STATE_KEY);
+      if (g) localStorage.removeItem(runStateKeyFor(g));
+      else {
+        localStorage.removeItem(RUN_STATE_KEY_DAILY);
+        localStorage.removeItem(RUN_STATE_KEY_ENDLESS);
+      }
     } catch {
       /* ignore storage errors */
     }
@@ -1230,7 +1242,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
         prevDepth,
         prevBestDepth: Number.isFinite(prevBestDepth) ? prevBestDepth : null,
       };
-      localStorage.setItem(RUN_STATE_KEY, JSON.stringify(payload));
+      localStorage.setItem(runStateKeyFor(g), JSON.stringify(payload));
     } catch {
       /* ignore storage errors */
     }
@@ -1238,7 +1250,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
 
   const loadPersistedRun = (g: Game): boolean => {
     try {
-      const raw = localStorage.getItem(RUN_STATE_KEY);
+      const raw = localStorage.getItem(runStateKeyFor(g));
       if (!raw) return false;
       const parsed = JSON.parse(raw) as Partial<PersistedQuipRun>;
       if (parsed.v !== 2 || parsed.runKey !== runKeyFor(g) || !parsed.state || !Array.isArray(parsed.history)) {
@@ -1247,13 +1259,13 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
       const completed = completedRoundsCount(g);
       // A restarted run has 0 completed rounds (or fewer than the saved history): start clean.
       if (completed === 0 || parsed.history.length > completed) {
-        clearPersistedRun();
+        clearPersistedRun(g);
         return false;
       }
       state = deserializeRunState(parsed.state);
       historyList = parsed.history;
       lastDec = historyList.length > 0 ? historyList[historyList.length - 1]! : null;
-      prevHearts = typeof parsed.prevHearts === 'number' ? parsed.prevHearts : g.hearts || 3;
+      prevHearts = typeof parsed.prevHearts === 'number' ? parsed.prevHearts : heartsOf(g);
       prevDepth = typeof parsed.prevDepth === 'number' ? parsed.prevDepth : g.depth;
       prevBestDepth = typeof parsed.prevBestDepth === 'number' ? parsed.prevBestDepth : Infinity;
       return true;
@@ -1272,12 +1284,15 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
       state = createRunState(mode, g.seed || g.puzzle);
       lastDec = null;
       historyList = [];
-      prevHearts = g.hearts || 3;
-      prevDepth = g.depth;
+      const completed = completedRoundsCount(g);
+      // If Round 0 already timed out before ensureRun ran, start from the run's initial hearts/depth so that loss is recorded.
+      prevHearts = completed <= 1 ? (g.mode === 'endless' ? (g.rules.hearts?.max ?? 3) : 3) : heartsOf(g);
+      prevDepth = completed <= 1 ? 0 : g.depth;
       const best = loadBest(browserStorage());
       prevBestDepth = best.kind === 'best' ? best.best.depth : Infinity;
     }
     resetRoundScratch(-1, g);
+    emit();
   };
 
   const input = hooks.hud.root.querySelector<HTMLInputElement>('#guess');
@@ -1296,6 +1311,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
 
   input?.addEventListener('keydown', (ev) => {
     if (!enabled) return;
+    if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
     const g = syncRound();
     if (g.phase.kind !== 'answering') return;
     if (ev.key.length === 1 || ev.key === 'Backspace') {
@@ -1309,14 +1325,13 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     const g = syncRound();
     if (g.phase.kind !== 'answering') return;
     const cur = g.current();
-    const val = input.value;
-    if (prevDraft.length >= 4 && val.length <= prevDraft.length - 3 && cur) {
-      const chk = g.set.check(cur.question.id, prevDraft.trim());
-      if (chk.kind === 'accepted') {
+    const val = input.value.trim();
+    if (val.length >= 4 && cur) {
+      const chk = g.set.check(cur.question.id, val);
+      if (chk.kind === 'accepted' && cur.locked?.entry !== chk.entry && !cur.extra.includes(chk.entry)) {
         maxDraftRank = Math.max(maxDraftRank, TIER_RANK[chk.entry.tier]);
       }
     }
-    prevDraft = val;
   });
 
   input?.addEventListener('paste', () => {
@@ -1348,9 +1363,15 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
         }
       } else if (cur.locked?.entry === chk.entry || cur.extra.includes(chk.entry)) {
         duplicateAttempts += 1;
-      } else if (isSignificantFuzzyMatch(val, chk)) {
-        typoConfirmations += 1;
-        significantFuzzySaved = true;
+      } else {
+        if (isSignificantFuzzyMatch(val, chk)) {
+          typoConfirmations += 1;
+          significantFuzzySaved = true;
+        }
+        // Stamp submission time before the dive animation runs (skip when the submit only shows a typo suggestion).
+        if (chk.sure || !chk.corrected || input.classList.contains('corrected')) {
+          answerCommittedMs = Date.now();
+        }
       }
     },
     true,
@@ -1359,8 +1380,8 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   document.addEventListener('visibilitychange', () => {
     if (!enabled) return;
     const g = syncRound();
-    if (g.phase.kind !== 'answering') return;
     if (document.visibilityState === 'hidden') {
+      if (g.phase.kind !== 'answering') return;
       hiddenAtMs = Date.now();
       const len = input?.value.trim().length ?? 0;
       typedBeforeAwayFrac = len >= 4 ? 0.6 : len / 8;
@@ -1376,11 +1397,9 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
   rvShow?.addEventListener('click', () => {
     if (enabled) prevRevealHideToggles += 1;
   });
-  manualStore.subscribe(() => {
-    if (!enabled) return;
-    const g = hooks.game();
-    if (g.phase.kind === 'between') prevRevealPropClicks += 1;
-  });
+  hooks.hud.onPropCollect = () => {
+    if (enabled && hooks.hud.isRevealOpen) prevRevealPropClicks += 1;
+  };
 
   const provideQuip = (roundIdx: number, r: Round, kind: QuipTier): string | undefined => {
     if (!enabled) return undefined;
@@ -1394,20 +1413,26 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     }
 
     const now = Date.now();
+    if (hiddenAtMs !== null) {
+      tabAwaySec += (now - hiddenAtMs) / 1000;
+      hiddenAtMs = null;
+    }
+    const sameRound = trackedRound === roundIdx;
     const timerSec = Math.max(1, g.answerMs / 1000);
+    const endMs = answerCommittedMs ?? now;
     const answerSec =
-      trackedRound === roundIdx && roundStartMs > 0
-        ? clamp((now - roundStartMs) / 1000, 0.2, timerSec)
-        : kind === 'timeout'
-          ? timerSec
+      kind === 'timeout' || r.buzzer?.accepted
+        ? timerSec
+        : sameRound && roundStartMs > 0
+          ? clamp((endMs - roundStartMs) / 1000, 0.2, timerSec)
           : timerSec * 0.4;
     const ttfkSec =
-      trackedRound === roundIdx && firstKeyMs !== null && roundStartMs > 0
+      sameRound && firstKeyMs !== null && roundStartMs > 0
         ? clamp((firstKeyMs - roundStartMs) / 1000, 0, answerSec)
         : answerSec;
 
     const layer = layerAt(g.depth, g.mode).name;
-    const heartsAfter = g.hearts || 3;
+    const heartsAfter = heartsOf(g);
     const heartsBefore = prevHearts;
 
     let crossedMilestone: 'ring-2' | 'uarch' | 'landauer' | null = null;
@@ -1438,17 +1463,17 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
       answerSec,
       timerSec,
       semanticRejects: r.rejected.length,
-      typoConfirmations,
-      autocorrectSaved: significantFuzzySaved || buzzerSignificant,
-      hintProbe,
-      duplicateAttempts,
-      keystrokes: trackedRound === roundIdx ? keystrokes : kind === 'timeout' ? 0 : 8,
+      typoConfirmations: sameRound ? typoConfirmations : 0,
+      autocorrectSaved: (sameRound && significantFuzzySaved) || buzzerSignificant,
+      hintProbe: sameRound && hintProbe,
+      duplicateAttempts: sameRound ? duplicateAttempts : 0,
+      keystrokes: sameRound ? keystrokes : kind === 'timeout' ? 0 : 8,
       ttfkSec,
       watchdogCommitted: Boolean(r.buzzer?.accepted),
-      deletedBetterTier: maxDraftRank > finalRank && finalRank > 0,
-      tabAwaySec,
-      typedBeforeAwayFrac,
-      pasted,
+      deletedBetterTier: sameRound && maxDraftRank > finalRank && finalRank > 0,
+      tabAwaySec: sameRound ? tabAwaySec : 0,
+      typedBeforeAwayFrac: sameRound ? typedBeforeAwayFrac : 0,
+      pasted: sameRound && pasted,
       propClicksPrevReveal: prevRevealPropClicks,
       hideTogglesPrevReveal: prevRevealHideToggles,
       heartsBefore,
@@ -1463,6 +1488,7 @@ export function mountDynamicQuips(hooks: { hud: Hud; game(): Game }): DynamicQui
     prevDepth = g.depth;
     prevRevealPropClicks = 0;
     prevRevealHideToggles = 0;
+    resetRoundScratch(-1);
     savePersistedRun(g);
     if (DEBUG_LOG) {
       console.info(`[quips] R${roundIdx + 1} (${kind}) [${dec.kind}] ${dec.chosenKey} c=${dec.confidence} -> "${dec.quip}"`);
