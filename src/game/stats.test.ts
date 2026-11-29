@@ -6,7 +6,7 @@ import { DEBUG_KEY_PREFIX, storageKey } from '../keys';
 import { canPersistDaily, dailyKey, type SaveStorage } from './daily-save';
 import { READ_MS, Game } from './game';
 import { buildShareText, deliverShare, glyphLine, siteUrl } from './share';
-import { InvalidStatsError, computeStats, finishDaily, statsKey, type DayResult } from './stats';
+import { InvalidStatsError, computeStats, finishDaily, readStats, statsKey, type DayResult } from './stats';
 import { TIERS } from '../core/tiers';
 
 const set = await bankTestSet();
@@ -212,5 +212,31 @@ describe('share text', () => {
     expect(await deliverShare('t', { share: async () => { throw new DOMException('x', 'AbortError'); } })).toBe('cancelled');
     expect(await deliverShare('t', {})).toBe('failed');
     expect(await deliverShare('t', { clipboard: { writeText: async () => { throw new Error(); } } })).toBe('failed');
+  });
+});
+
+describe('readStats', () => {
+  const day = (d: DayResult['t']): DayResult => ({ d: d.reduce((s, t) => s + (t ? TIERS[t].frames : 0), 0), t: d });
+  it('returns the records and aggregates without writing', () => {
+    const s = new MemStorage();
+    const days = { '10': day(['womm', 'npe', null, 'leak', 'race', 'off-by-one', 'bitflip']), '11': day(Array(PROMPTS_PER_DAY).fill('npe')) };
+    s.setItem(statsKey(), JSON.stringify({ v: 1, days }));
+    const before = s.getItem(statsKey());
+    const r = readStats(s, 11);
+    expect(r.kind).toBe('ok');
+    if (r.kind !== 'ok') return;
+    expect(Object.keys(r.days)).toEqual(['10', '11']);
+    expect(r.stats.played).toBe(2);
+    expect(r.stats.streak).toBe(2);
+    expect(s.getItem(statsKey())).toBe(before);
+  });
+  it('reports a corrupt record without removing it, and treats absence as none', () => {
+    const s = new MemStorage();
+    expect(readStats(s, 1).kind).toBe('none');
+    expect(readStats(null, 1).kind).toBe('none');
+    s.setItem(statsKey(), '{nope');
+    const r = readStats(s, 1);
+    expect(r.kind).toBe('invalid');
+    expect(s.getItem(statsKey())).toBe('{nope');
   });
 });

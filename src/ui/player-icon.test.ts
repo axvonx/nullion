@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { CursorForm } from '../render/cursor-geom';
-import { iconLayout, ICON_H, ICON_W } from './player-icon';
+import { HATS, iconLayout, ICON_H, ICON_W, type HatId } from './player-icon';
 
 const FORMS: CursorForm[] = ['arrow', 'ibeam', 'block', 'underscore', 'bioscell', 'bit'];
 
@@ -9,7 +9,9 @@ describe('player icon layout', () => {
     for (const form of FORMS)
       for (const bit of [0, 1] as const)
         for (const breathe of [0, 1] as const)
-          for (const morph of [undefined, 0, 0.125, 0.25, 0.5, 0.75, 0.875]) expect(() => iconLayout({ form, bit, breathe, morph })).not.toThrow();
+          for (const morph of [undefined, 0, 0.125, 0.25, 0.5, 0.75, 0.875])
+            for (const hat of [undefined, ...(Object.keys(HATS) as HatId[])])
+              expect(() => iconLayout({ form, bit, breathe, morph, ...(hat ? { hat } : {}) })).not.toThrow();
   });
 
   it('bumps the brackets outward mid-morph and throws six sparkles', () => {

@@ -147,3 +147,29 @@ export function finishDaily(storage: SaveStorage | null, game: Game, key: string
   }
   return { kind: 'ok', stats: computeStats(file.days, game.puzzle), ...(reset !== undefined ? { reset } : {}) };
 }
+
+export type StatsRead =
+  /** Storage is unavailable or holds no record yet (expected conditions). */
+  | { kind: 'none' }
+  | { kind: 'ok'; days: Record<string, DayResult>; stats: Stats }
+  /** The stored record is unreadable. Read-only callers report it and leave cleanup to `finishDaily`. */
+  | { kind: 'invalid'; reason: string };
+
+/** Read the per-day records and their aggregates without writing anything (the player menu's view). */
+export function readStats(storage: SaveStorage | null, today: number, key: string = statsKey()): StatsRead {
+  if (!storage) return { kind: 'none' };
+  let raw: string | null;
+  try {
+    raw = storage.getItem(key);
+  } catch {
+    return { kind: 'none' }; // a throwing getItem: storage trouble, an expected condition
+  }
+  if (raw === null) return { kind: 'none' };
+  try {
+    const file = parse(raw);
+    return { kind: 'ok', days: file.days, stats: computeStats(file.days, today) };
+  } catch (e) {
+    if (e instanceof InvalidStatsError) return { kind: 'invalid', reason: e.message };
+    throw e;
+  }
+}

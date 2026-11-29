@@ -8,7 +8,13 @@ import type { Scene } from '../render/scene';
 import type { Hud } from '../ui/hud';
 import { settings } from '../settings';
 import './menu.css';
-import { mountPlayerIcon } from '../ui/player-icon';
+import { puzzleNumber } from '../core/day';
+import { browserStorage } from '../game/daily-save';
+import { loadBest } from '../game/endless-save';
+import { readStats } from '../game/stats';
+import { DEFAULT_BRACKET, mountPlayerIcon, type Cosmetics } from '../ui/player-icon';
+import { PlayerMenu, type PlayerProfile } from '../ui/player-menu';
+import { sampleExtras, sampleProfile } from './player-sample';
 import { enforce } from '../core/enforce';
 import { mountQuipDrawer } from './quip-drawer';
 import { mountRail } from './rail';
@@ -42,7 +48,29 @@ export function mountDebugMenu(h: DebugHooks) {
   // Player icon prototype (debug-only until the player menu exists): copies the scene's cursor into the dock.
   const dock = document.querySelector<HTMLElement>('[data-el="barLeft"]');
   enforce(dock, 'debug: no top-left dock to mount the player icon in');
-  mountPlayerIcon(dock, () => h.scene.cursorLook());
+  const icon = mountPlayerIcon(dock, () => h.scene.cursorLook());
+  let cosmetics: Cosmetics = { bracket: DEFAULT_BRACKET };
+  const realProfile = (today: number): PlayerProfile => {
+    const storage = browserStorage();
+    const best = loadBest(storage);
+    return {
+      today,
+      daily: readStats(storage, today),
+      endlessBest: best.kind === 'best' ? best.best : null,
+      ...(best.kind === 'invalid' ? { endlessNote: `Your Endless best couldn't be read and was removed: ${best.reason}` } : {}),
+      ...sampleExtras(today),
+    };
+  };
+  const menu = new PlayerMenu(document.body, {
+    load: (src) => (src === 'sample' ? sampleProfile(puzzleNumber(new Date())) : realProfile(puzzleNumber(new Date()))),
+    cosmetics: () => cosmetics,
+    equip: (c) => {
+      cosmetics = c;
+      icon.setCosmetics(c);
+    },
+    onUnread: (n) => icon.setBadge(n),
+  });
+  icon.button.addEventListener('click', () => menu.toggle(icon.button));
   const { quips } = h;
   mountQuipDrawer(quips, h);
 

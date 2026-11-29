@@ -23,8 +23,18 @@ const MORPH_MS = 240;
 /** Bracket colour. A future cosmetic slot (owner, 2026-11-29); amber like the scene until then. */
 export const DEFAULT_BRACKET = '#ffb000';
 
+/** Cosmetic hats (debug prototype art). 'k' outline, then one letter per colour in HAT_INK; ' ' is empty. */
+export const HATS = {
+  santa: ['    kWk', '   kRRk', '  kRRRk', ' kRRRRk', 'kWWWWWk', ' kkkkk '],
+  party: ['  Y  ', ' kCk ', ' kPk ', 'kCPCk', 'kPCPk', ' kkk '],
+} as const;
+export type HatId = keyof typeof HATS;
+const HAT_INK: Record<string, string> = { k: '#000000', W: '#ffffff', R: '#e0303a', Y: '#ffe25a', C: '#5fd3e0', P: '#ff6ad5' };
+
 export interface IconState {
   form: CursorForm;
+  /** Worn cosmetic, drawn sitting on the glyph's top. */
+  hat?: HatId;
   bit: 0 | 1;
   /** 0 or 1: the mark's breathing step. */
   breathe: 0 | 1;
@@ -48,6 +58,7 @@ export interface IconLayout {
   edges: Rect[];
   backing: Rect;
   sparkles: { x: number; y: number }[];
+  hat?: { rows: readonly string[]; x: number; y: number };
 }
 
 function spriteFor(form: CursorForm, bit: 0 | 1): Sprite {
@@ -90,12 +101,23 @@ export function iconLayout(s: IconState): IconLayout {
     }
   }
 
-  const layout: IconLayout = { sprite, sx, sy, arms, edges, backing: { x: cx - rx, y: cy - ry, w: rx * 2, h: ry * 2 }, sparkles };
+  let hat: IconLayout['hat'];
+  if (s.hat) {
+    const rows = HATS[s.hat];
+    const top = sprite.rows[0]!;
+    const first = top.search(/\S/);
+    const last = top.length - 1 - [...top].reverse().join('').search(/\S/);
+    const mid = sx + Math.floor((first + last) / 2);
+    hat = { rows, x: mid - Math.floor(rows[0]!.length / 2), y: sy - rows.length + 1 };
+  }
+
+  const layout: IconLayout = { sprite, sx, sy, arms, edges, backing: { x: cx - rx, y: cy - ry, w: rx * 2, h: ry * 2 }, sparkles, ...(hat ? { hat } : {}) };
   const inside = (x: number, y: number, w = 1, h = 1) => x >= 0 && y >= 0 && x + w <= ICON_W && y + h <= ICON_H;
   enforce(inside(sx, sy, sprite.w, sprite.h), `player icon: ${s.form} sprite falls off the canvas`);
   enforce(sy >= cy - ry + 1 && sy + sprite.h <= cy + ry - 1, `player icon: ${s.form} sprite overlaps its brackets`);
   enforce(edges.every((r) => inside(r.x, r.y, r.w, r.h)), 'player icon: brackets fall off the canvas');
   enforce(sparkles.every((p) => inside(p.x, p.y)), 'player icon: morph sparkles fall off the canvas');
+  if (hat) enforce(inside(hat.x, hat.y, hat.rows[0]!.length, hat.rows.length), `player icon: ${s.hat} hat falls off the canvas on ${s.form}`);
   return layout;
 }
 
@@ -119,15 +141,37 @@ export function drawPlayerIcon(cx: CanvasRenderingContext2D, s: IconState, brack
   cx.fillStyle = accent;
   for (const a of l.arms) cx.fillRect(a.x, a.y, a.w, a.h);
   for (const p of l.sparkles) cx.fillRect(p.x, p.y, 1, 1);
+  if (l.hat)
+    l.hat.rows.forEach((row, r) =>
+      [...row].forEach((ch, c) => {
+        if (ch === ' ') return;
+        const ink = HAT_INK[ch];
+        enforce(ink, `player icon: hat colour '${ch}' has no ink`);
+        cx.fillStyle = ink;
+        cx.fillRect(l.hat!.x + c, l.hat!.y + r, 1, 1);
+      }),
+    );
 }
 
 export type CursorLook = () => { form: CursorForm; morphStart: number; bit: 0 | 1 } | undefined;
 
+export interface Cosmetics {
+  hat?: HatId;
+  bracket: string;
+}
+
+export interface PlayerIconHandle {
+  button: HTMLButtonElement;
+  /** Unread count on the icon (0 hides it), like the book's badge. */
+  setBadge(n: number): void;
+  setCosmetics(c: Cosmetics): void;
+}
+
 /**
  * Mount the icon at the end of the top-left dock and keep it in step with `look` (the scene's cursor). Redraws only
- * when what it shows changes. Returns the button so a caller can wire the player menu to it.
+ * when what it shows changes.
  */
-export function mountPlayerIcon(dock: HTMLElement, look: CursorLook): HTMLButtonElement {
+export function mountPlayerIcon(dock: HTMLElement, look: CursorLook): PlayerIconHandle {
   const btn = document.createElement('button');
   btn.type = 'button';
   btn.className = 'hud-player float';
@@ -137,11 +181,15 @@ export function mountPlayerIcon(dock: HTMLElement, look: CursorLook): HTMLButton
   canvas.height = ICON_H;
   canvas.className = 'hud-player-cv';
   canvas.setAttribute('aria-hidden', 'true');
-  btn.append(canvas);
+  const badge = document.createElement('span');
+  badge.className = 'hud-book-badge hud-player-badge';
+  badge.hidden = true;
+  btn.append(canvas, badge);
   dock.append(btn);
   const cx = canvas.getContext('2d');
   enforce(cx, 'player icon: no 2d context');
 
+  let cosmetics: Cosmetics = { bracket: DEFAULT_BRACKET };
   let last = '';
   const tick = (now: number) => {
     requestAnimationFrame(tick);
@@ -151,12 +199,29 @@ export function mountPlayerIcon(dock: HTMLElement, look: CursorLook): HTMLButton
     const rel = now - cur.morphStart;
     const morph = !still && rel >= 0 && rel < MORPH_MS ? rel / MORPH_MS : undefined;
     const breathe: 0 | 1 = still ? 0 : Math.sin(now / 420) > 0 ? 1 : 0;
-    const s: IconState = { form: cur.form, bit: cur.bit, breathe, morph: morph === undefined ? undefined : Math.floor(morph * 8) / 8 };
-    const key = `${s.form}|${s.bit}|${s.breathe}|${s.morph}`;
+    const s: IconState = {
+      form: cur.form,
+      bit: cur.bit,
+      breathe,
+      morph: morph === undefined ? undefined : Math.floor(morph * 8) / 8,
+      ...(cosmetics.hat ? { hat: cosmetics.hat } : {}),
+    };
+    const key = `${s.form}|${s.bit}|${s.breathe}|${s.morph}|${s.hat}|${cosmetics.bracket}`;
     if (key === last) return;
     last = key;
-    drawPlayerIcon(cx, s);
+    drawPlayerIcon(cx, s, cosmetics.bracket);
   };
   requestAnimationFrame(tick);
-  return btn;
+  return {
+    button: btn,
+    setBadge(n) {
+      enforce(Number.isInteger(n) && n >= 0, `player icon: bad badge count ${n}`);
+      badge.hidden = n === 0;
+      badge.textContent = String(n);
+      btn.setAttribute('aria-label', n > 0 ? `You (${n} new)` : 'You');
+    },
+    setCosmetics(c) {
+      cosmetics = c;
+    },
+  };
 }
