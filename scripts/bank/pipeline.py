@@ -499,7 +499,7 @@ Write ONLY the plan JSON to the file {out.relative_to(REPO)}. Reply with only "d
 
 # ---------------------------------------------------------------- stage: harvest
 
-DERIVED = ("*.a-*.json", "*.b-*.json", "agreed-*.json", "disputed.json", "resolved-*.json", "picks.json", "final.json",
+DERIVED = ("*.in.txt", "*.a-*.json", "*.b-*.json", "agreed-*.json", "disputed.json", "resolved-*.json", "picks.json", "final.json",
            "sample*.json")
 
 
@@ -525,59 +525,105 @@ def stage_harvest(run: Run, force: bool) -> None:
 
 # ---------------------------------------------------------------- stage: filter
 
-def filter_prompt(run: Run, batch: pathlib.Path, side: str, mode: str) -> str:
+FRESH_PICKS = """
+This category has no tiered answers yet, so also propose:
+- "womm_candidates": 3 kept names that are the cliché "I'm being clever" pick. That's the one many players
+  reach for, thinking it's obscure: TempleOS for operating systems, RCU for locks, ReiserFS for filesystems.
+  It is not merely a mid-tier name;
+- "bitflip_candidates": 3 kept names that would make the most delightful single deep cut.
+"""
+LEADING_COUNT = re.compile(r"^\s*\d+\s+")
+
+
+def filter_input(run: Run, batch: pathlib.Path) -> tuple[pathlib.Path, list[tuple[str, str]], int]:
+    """Write batch-NN.in.txt: the batch minus lines whose whole text (or the phrase after a file count) is already a
+    tier key, so the filter never needs the bank. Returns the file, its (source heading, line) pairs, and how many
+    lines were pruned."""
+    misses = load_module("misses", HERE / "misses.py")  # norm = the game's normalize
+    tier_keys = {misses.norm(n) for e in sum(parse_bank(run.bank)["tiers"].values(), []) for n in [e["name"], *e["aliases"]]}
+    out, lines, pruned, head = [], [], 0, "?"
+    for line in batch.read_text().splitlines():
+        if line.startswith("## "):
+            out.append(line)
+            head = line.removeprefix("## source:").strip()
+            continue
+        s = line.strip()
+        if not s:
+            continue
+        if misses.norm(s) in tier_keys or misses.norm(LEADING_COUNT.sub("", s)) in tier_keys:
+            pruned += 1
+            continue
+        lines.append((head, s))
+        out.append(s)
+    f = batch.with_name(f"{batch.stem}.in.txt")
+    f.write_text("\n".join(out) + "\n")
+    return f, lines, pruned
+
+
+def filter_prompt(run: Run, batch_in: pathlib.Path, side: str, mode: str) -> str:
     template = (PROMPTS / "filter.md").read_text().split("\n---\n", 1)[1]
     b = parse_bank(run.bank)
-    prefix = (run.mined / f"{batch.stem}.{side}").relative_to(REPO)
+    fresh = not any(b["tiers"].values())
+    prefix = (run.mined / f"{batch_in.name.removesuffix('.in.txt')}.{side}").relative_to(REPO)
     text = (template.replace("{PROMPT}", b["prompt"]).replace("{ID}", run.cid)
-            .replace("{BATCH_FILE}", str(batch.relative_to(REPO))).replace("{BANK_FILE}", str(run.bank.relative_to(REPO)))
-            .replace("OUT_PREFIX", str(prefix)))
+            .replace("{ACCEPTS}", b["accepts"] or "any named kind of it")
+            .replace("{BATCH_FILE}", str(batch_in.relative_to(REPO))).replace("OUT_PREFIX", str(prefix))
+            .replace("{FRESH}", FRESH_PICKS if fresh else "")
+            .replace("{FRESH_KEYS}", ', "womm_candidates": [...], "bitflip_candidates": [...]' if fresh else ""))
     text += scope_block(run.cid)
     if mode == "gemini":
         return text
     return f"""{text}
 
-OUTPUT OVERRIDE (supersedes the last paragraph above): you have no file tools. The contents of both input files follow.
-Do not write files. Reply with ONLY one JSON object, no prose, no code fence:
-{{"candidates": <exactly what {prefix}-candidates.json would contain>, "aliases": <exactly what {prefix}-aliases.json would contain>}}
-Keep it compact: "evidence" at most 12 words, "why" at most 6 words.
+OUTPUT OVERRIDE (supersedes the last paragraph above): you have no file tools. The batch file's contents follow.
+Do not write files. Reply with ONLY the JSON object {prefix}-candidates.json would contain, no prose, no code fence.
+Keep "why" at most 6 words.
 
-===== BATCH_FILE {batch.relative_to(REPO)} =====
-{batch.read_text()}
-===== BANK_FILE {run.bank.relative_to(REPO)} =====
-{run.bank.read_text()}
-"""
+===== BATCH_FILE {batch_in.relative_to(REPO)} =====
+{batch_in.read_text()}"""
+
+
+def source_of(lines: list[tuple[str, str]], names: list[str]) -> str | None:
+    """The first batch line naming the entry, as "<line> (<source>)": a line containing one of its names as whole
+    words, else a line that is itself whole words of a name ("oracle" for Oracle Database, "sublime" for Sublime Text)."""
+    keys = set().union(*(_norm(x) for x in names))
+    for want in (lambda nl: any(k in nl for k in keys), lambda nl: any(nl.strip() and nl in k for k in keys)):
+        for h, l in lines:
+            if any(want(nl) for nl in _norm(LEADING_COUNT.sub("", l))):
+                return f"{l} ({h})"
+    return None
+
+
+def resolve_sources(d, cid: str, lines: list[tuple[str, str]]) -> dict:
+    """Check the filter's reply and turn each entry's "src" flag into "evidence" (the shape compare, escalate and
+    precision read): the batch line a script finds for it, "memory (no source)", or, when the model says it came
+    from the batch but no line names it, a marked unverified claim."""
+    check_candidates(d, cid)
+    for c in d[cid]:
+        src = c.pop("src", None)
+        if not isinstance(src, bool):
+            raise ValueError(f"{c['name']!r}: needs \"src\": true (from a batch line) or false (kept from memory)")
+        c["evidence"] = ("memory (no source)" if not src else
+                         source_of(lines, [c["name"], *c["aliases"]]) or "unverified: the filter says batch, no line names it")
+    return d
 
 
 def filter_task(run: Run, batch: pathlib.Path, side: str) -> str:
     cand = run.mined / f"{batch.stem}.{side}-candidates.json"
-    ali = run.mined / f"{batch.stem}.{side}-aliases.json"
+    ali = run.mined / f"{batch.stem}.{side}-aliases.json"  # always {} now: existing answers are merge-mined's and samename's job
     both_ok = lambda: valid_file(cand, lambda d: check_candidates(d, run.cid)) and valid_file(ali, check_aliases)  # noqa: E731
     if both_ok():
         return f"{batch.stem}.{side}: reused"
+    batch_in, lines, pruned = filter_input(run, batch)
     log = run.log("filter")
-    if side == "a":  # Gemini writes both files itself
-        ali.unlink(missing_ok=True)
-
-        def validate(obj):
-            check_candidates(obj, run.cid)
-            if not ali.exists():
-                raise ValueError(f"{ali.relative_to(REPO)} was not written")
-            check_aliases(json.loads(ali.read_text()))
-
-        llm.call("gemini", filter_prompt(run, batch, "a", "gemini"), validate, out_path=cand, log=log, also_out=[ali])
-    else:  # Haiku prints one object; we write both files
-        def validate(obj):
-            if not isinstance(obj, dict) or "candidates" not in obj or "aliases" not in obj:
-                raise ValueError('reply must be {"candidates": ..., "aliases": ...}')
-            check_candidates(obj["candidates"], run.cid)
-            check_aliases(obj["aliases"])
-
-        obj = llm.call("haiku", filter_prompt(run, batch, "b", "haiku"), validate, log=log)
-        write_json(cand, obj["candidates"])
-        write_json(ali, obj["aliases"])
-    n = len(json.loads(cand.read_text())[run.cid])
-    return f"{batch.stem}.{side}: {n} kept"
+    validate = lambda obj: resolve_sources(obj, run.cid, lines)  # noqa: E731
+    if side == "a":  # Gemini writes the file itself
+        obj = llm.call("gemini", filter_prompt(run, batch_in, "a", "gemini"), validate, out_path=cand, log=log)
+    else:  # Haiku prints the object
+        obj = llm.call("haiku", filter_prompt(run, batch_in, "b", "haiku"), validate, log=log)
+    write_json(cand, obj)
+    write_json(ali, {})
+    return f"{batch.stem}.{side}: {len(obj[run.cid])} kept" + (f" ({pruned} batch lines already in the bank)" if pruned else "")
 
 
 def stage_filter(run: Run) -> None:
