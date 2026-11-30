@@ -577,7 +577,6 @@ def filter_prompt(run: Run, batch_in: pathlib.Path, side: str, mode: str) -> str
 
 OUTPUT OVERRIDE (supersedes the last paragraph above): you have no file tools. The batch file's contents follow.
 Do not write files. Reply with ONLY the JSON object {prefix}-candidates.json would contain, no prose, no code fence.
-Keep "why" at most 6 words.
 
 ===== BATCH_FILE {batch_in.relative_to(REPO)} =====
 {batch_in.read_text()}"""

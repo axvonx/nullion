@@ -50,5 +50,5 @@ Familiarity tier (how many working programmers would know this name, not how oft
 Never use womm or bitflip here.
 {FRESH}
 Write OUT_PREFIX-candidates.json:
-{"{ID}": [{"name": "...", "aliases": ["..."], "judge": "off-by-one|npe|leak|race|heisenbug", "src": true, "why": "short clause"}]{FRESH_KEYS}}
+{"{ID}": [{"name": "...", "aliases": ["..."], "judge": "off-by-one|npe|leak|race|heisenbug", "src": true}]{FRESH_KEYS}}
 Validate it with python3 -I -c "import json;json.load(open('PATH'))". Reply with only the kept count.
