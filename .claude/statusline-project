@@ -2,27 +2,59 @@
 """nullion's two lines for the Claude Code status line (~/.claude/bin/statusline.py runs it from the repo root, with
 STATUSLINE_COLS = the columns it may use). Reads scripts/bank/runs/<id>/state.json (204 files in ~40 ms).
 
-Line 1  the builds: each category's name and its pipeline as one coloured letter per stage, running ones first, then
-        the most recently touched (last hour); "+N" when they do not fit.
-Line 2  totals for the last 12 hours (running, gate, failed, stale, built), how long ago anything changed, and the
-        letter legend when it fits (/statusbar-help explains it too).
-Colours: green done, bold yellow running, red failed, dark yellow interrupted, grey not reached.
+Line 1  the builds, running first, then the rest of the last hour, "+N" when they do not fit. Each is its short name
+        drawn as a progress bar (a green background fills it from the left; the name stays readable throughout),
+        then the current stage in 4 letters coloured by its state, a status icon and that stage's elapsed time.
+        Progress is EXPECTED TIME, not stage count: each stage weighs its median duration over every finished
+        build (aliases ~160 s, compare ~0 s), so the fill moves steadily instead of stalling and jumping.
+Line 2  totals for the last 12 hours (running, gate, failed, stale, built) and how long ago anything changed.
 A "running" stage whose state has not changed for 30 minutes belongs to a dead process: stale, not running.
 """
 import json
 import os
 import pathlib
 import re
+import statistics
 import time
 import unicodedata
+from datetime import datetime
 
 STAGES = ["plan", "harvest", "filter", "compare", "escalate", "merge", "aliases", "recall", "links", "precision",
           "search", "report"]
-LETTER = dict(zip(STAGES, "PHFCEMARLVSO"))  # precision = V (verify), report = O (output): P and R were taken
+ABBR = {"plan": "plan", "harvest": "harv", "filter": "filt", "compare": "comp", "escalate": "escl", "merge": "merg",
+        "aliases": "alia", "recall": "rcll", "links": "link", "precision": "prec", "search": "srch", "report": "rept"}
+# Hand-picked short names where the rule below reads badly. Everything else: the rule, then a cut with "…".
+SHORT = {"neural-network-architecture": "nn-arch", "hispanic-latino-computing-pioneer": "latino-pion",
+         "aapi-computing-pioneer": "aapi-pion", "black-computing-pioneer": "black-pion",
+         "lgbtq-person-in-computing": "lgbtq-pion", "woman-in-computing": "women", "mobile-operating-system": "mobile-os",
+         "approximate-nearest-neighbor-index": "ann-index", "tcp-congestion-control-algorithm": "tcp-cc",
+         "non-cryptographic-hash-function": "noncrypto-hash", "cryptographic-hash-function": "crypto-hash",
+         "post-quantum-signature-scheme": "pq-sig", "kubernetes-resource-kind": "k8s-kind",
+         "lossless-compression-algorithm": "lossless", "instruction-set-architecture": "isa",
+         "keyboard-layout": "kbd-layout", "software-failure": "sw-failure", "instant-messenger": "messenger",
+         "timekeeping-bug": "time-bug", "windows-version": "windows", "file-sharing": "file-share",
+         "video-game-console": "console", "top-level-domain": "tld", "image-file-format": "image-fmt",
+         "removable-storage": "removable", "display-technology": "display", "assistive-technology": "assistive",
+         "social-network": "social", "search-engine": "search-eng", "traffic-takedown": "hug-of-death",
+         "garbage-collection-algorithm": "gc", "cache-replacement-policy": "cache-policy", "linux-system-call": "syscall",
+         "programming-language": "language", "operating-system": "os", "python-stdlib-module": "py-stdlib",
+         "unix-command": "unix-cmd", "unix-daemon": "daemon", "git-subcommand": "git-cmd", "data-structure": "data-struct",
+         "linux-device-node": "dev-node", "linux-tracing-tool": "tracing", "software-license": "license",
+         "network-protocol": "net-proto", "compiler-optimization": "compiler-opt", "complexity-class": "complexity",
+         "memory-allocator": "allocator", "gradient-based-optimizer": "optimizer", "clustering-algorithm": "clustering",
+         "graph-algorithm": "graph-algo", "sorting-algorithm": "sorting", "cpu-side-channel-attack": "side-channel",
+         "historical-cipher": "hist-cipher", "dns-record-type": "dns-record", "http-status-code": "http-status",
+         "riscv-extension": "riscv-ext", "3d-model-file-format": "3d-model", "shading-technique": "shading",
+         "serialization-format": "serial-fmt", "spreadsheet-function": "spreadsheet"}
+DROP = {"algorithm", "function", "type", "computing", "format", "scheme", "kind", "file", "of", "in", "a", "the"}
+MAXLEN = 12
 RECENT, SHOWN, STALE = 12 * 3600, 3600, 30 * 60
 I_BANK, I_RUN, I_GATE, I_FAIL, I_OK, I_STALE, I_AGE = "\U000f01bc", "", "", "", "", "", ""
 RST = "\033[0m"
-COLOR = {"done": "32", "running": "1;33", "failed": "31", "interrupted": "33", None: "90"}
+FILL = "\033[48;5;28;38;5;231m"  # green background, bright white text: the done part of the name
+EMPTY = "\033[38;5;250m"         # the part still to go: plain light grey text, no background
+STATE = {"running": ("1;33", I_RUN), "gate": ("33", I_GATE), "failed": ("31", I_FAIL), "stale": ("90", I_STALE),
+         "built": ("32", I_OK), "partial": ("90", I_STALE)}
 ANSI = re.compile(r"\033\[[0-9;]*m")
 
 
@@ -38,53 +70,99 @@ def ago(sec):
     return f"{int(sec)}s" if sec < 60 else f"{int(sec // 60)}m" if sec < 3600 else f"{int(sec // 3600)}h"
 
 
-def bar(stages):
-    return "".join(c(COLOR.get((stages.get(s) or {}).get("status"), "90"), LETTER[s]) for s in STAGES)
+def clock(sec):
+    sec = int(sec)
+    return f"{sec // 60}:{sec % 60:02d}" if sec < 3600 else f"{sec // 3600}h{sec % 3600 // 60:02d}"
+
+
+def short(cid):
+    if cid in SHORT:
+        return SHORT[cid]
+    words = [w for w in cid.split("-") if w not in DROP] or cid.split("-")
+    s = "-".join(words)
+    if len(s) > MAXLEN and len(words) > 1:  # initials of the leading words: dynamic-programming-problem -> dp-problem
+        s = "".join(w[0] for w in words[:-1]) + "-" + words[-1]
+    return s if len(s) <= MAXLEN else s[:MAXLEN - 1] + "…"
+
+
+def started(v):
+    try:
+        return datetime.fromisoformat(v["started"]).timestamp()
+    except (KeyError, ValueError, TypeError):
+        return None
+
+
+def name_bar(name, frac):
+    n = max(0, min(len(name), round(frac * len(name))))
+    return f"{FILL}{name[:n]}{RST}{EMPTY}{name[n:]}{RST}"
 
 
 now = time.time()
 cols = int(os.environ.get("STATUSLINE_COLS") or 0) or 160
-cats = []  # (kind, age, cid, stages)
+states = []
 for p in pathlib.Path("scripts/bank/runs").glob("*/state.json"):
-    age = now - p.stat().st_mtime
+    st = json.loads(p.read_text())
+    states.append((p.parent.name, now - p.stat().st_mtime, st))
+
+# Expected seconds per stage: the median over every finished build (at least 1 s, so no stage weighs nothing).
+durs = {s: [] for s in STAGES}
+for _, _, st in states:
+    for s, v in st.get("stages", {}).items():
+        if s in durs and v.get("status") == "done" and isinstance(v.get("seconds"), (int, float)):
+            durs[s].append(v["seconds"])
+weight = {s: max(1.0, statistics.median(durs[s])) if durs[s] else 30.0 for s in STAGES}
+total_w = sum(weight.values())
+
+cats = []
+for cid, age, st in states:
     if age > RECENT:
         continue
-    st = json.loads(p.read_text())
     stages = st.get("stages", {})
-    if any(v.get("status") == "running" for v in stages.values()):
+    run_s = next((s for s in STAGES if (stages.get(s) or {}).get("status") == "running"), None)
+    bad_s = next((s for s in STAGES if (stages.get(s) or {}).get("status") in ("failed", "interrupted")), None)
+    if run_s:
         kind = "running" if age < STALE else "stale"
-    elif any(v.get("status") in ("failed", "interrupted") for v in stages.values()):
+    elif bad_s:
         kind = "gate" if any(g.get("level") == "fail" for g in st.get("gates", {}).values()) else "failed"
     elif (stages.get("report") or {}).get("status") == "done":
         kind = "built"
     else:
         kind = "partial"
-    cats.append((kind, age, p.parent.name, stages))
+    cur = run_s or bad_s
+    done_w = sum(weight[s] for s in STAGES if (stages.get(s) or {}).get("status") == "done")
+    t0 = started(stages.get(cur) or {}) if cur else None
+    if kind == "running" and t0:  # the running stage counts up to its expected length, never past it
+        done_w += min(weight[cur], now - t0) * 0.95
+    frac = 1.0 if kind == "built" else done_w / total_w
+    cats.append({"cid": cid, "kind": kind, "age": age, "cur": cur, "frac": frac,
+                 "elapsed": (now - t0) if (kind == "running" and t0) else None})
 
 if cats:
-    shown = sorted((x for x in cats if x[0] == "running" or x[1] < SHOWN), key=lambda x: (x[0] != "running", x[1]))
+    shown = sorted((x for x in cats if x["kind"] == "running" or x["age"] < SHOWN),
+                   key=lambda x: (x["kind"] != "running", x["age"]))
     items, used = [], 0
-    for kind, age, cid, stages in shown:
-        item = (c("33", I_RUN + " ") if kind == "running" else "") + f"{cid} {bar(stages)}"
-        if used + width(item) + 2 > cols - 6:
+    for x in shown:
+        code, icon = STATE[x["kind"]]
+        item = name_bar(short(x["cid"]), x["frac"])
+        if x["kind"] == "built":
+            item = c(code, icon) + " " + item
+        else:
+            item += " " + c(code, (ABBR.get(x["cur"]) or "----") + " " + icon)
+            if x["elapsed"] is not None:
+                item += " " + c("90", clock(x["elapsed"]))
+        if used + width(item) + 3 > cols - 6:
             items.append(c("90", f"+{len(shown) - len(items)}"))
             break
         items.append(item)
-        used += width(item) + 2
-    line1 = "  ".join(items) if items else c("90", "no builds in the last hour")
+        used += width(item) + 3
+    line1 = "   ".join(items) if items else c("90", "no builds in the last hour")
 
-    n = {k: sum(1 for x in cats if x[0] == k) for k in ("running", "gate", "failed", "stale", "built")}
     bits = [c("1;36", f"{I_BANK} bank")]
-    for k, icon, code in (("running", I_RUN, "33"), ("gate", I_GATE, "33"), ("failed", I_FAIL, "31"),
-                          ("stale", I_STALE, "90"), ("built", I_OK, "32")):
-        if n[k]:
-            bits.append(c(code, f"{icon} {n[k]} {k}"))
-    bits.append(c("90", f"{I_AGE} {ago(min(x[1] for x in cats))}"))
-    line2 = "  ".join(bits)
-    legend = c("90", " ".join(f"{LETTER[s]} {s}" for s in STAGES))
-    if width(line2) + width(legend) + 3 <= cols:
-        line2 += "   " + legend
-    else:
-        line2 += "   " + c("90", "/statusbar-help")
+    for k in ("running", "gate", "failed", "stale", "built"):
+        n = sum(1 for x in cats if x["kind"] == k)
+        if n:
+            code, icon = STATE[k]
+            bits.append(c(code, f"{icon} {n} {k}"))
+    bits.append(c("90", f"{I_AGE} {ago(min(x['age'] for x in cats))}"))
     print(line1)
-    print(line2)
+    print("  ".join(bits))

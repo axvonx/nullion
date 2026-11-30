@@ -3,10 +3,11 @@ description: Explain nullion's status line (the category-build lines under the C
 ---
 Reply with exactly this legend (no other text, no tool calls):
 
-**Line 2: builds.** Each category's name, then its pipeline as one letter per stage. Running builds come first, then those touched in the last hour; `+N` when more don't fit.
-`P` plan · `H` harvest · `F` filter · `C` compare · `E` escalate · `M` merge · `A` aliases · `R` recall · `L` links · `V` precision (verify) · `S` search · `O` report (output)
-Colours: **green** done · **bold yellow** running · **red** failed · **dark yellow** interrupted · **grey** not reached.
+**Line 2: builds.** Running builds first, then the rest of the last hour; `+N` when more don't fit. Each one:
+- its **short name as a progress bar**: a green background fills it from the left as the build advances. Progress is expected time (each stage weighs its median duration over all past builds), not a stage count, so it moves steadily.
+- the **current stage** in 4 letters: `plan` `harv`est `filt`er `comp`are `escl`ate `merg`e `alia`ses `rcll` recall `link`s `prec`ision `srch` search `rept` report, coloured by state: **bold yellow** running, **yellow** stopped at a quality gate, **red** failed, **grey** stale (no change for 30 min: its process died).
+- a **status icon** and, while running, the stage's **elapsed time**. A finished build shows ✓ and a full green name.
 
-**Line 3: totals for the last 12 hours.** running, `gate` (stopped by a quality gate: recall, precision...), `failed` (an error), `stale` (a "running" stage untouched for 30 min: its process died), `built`, then how long ago anything changed.
+**Line 3: totals for the last 12 hours.** running, gate, failed, stale, built, and how long ago anything changed.
 
-Source: `.claude/statusline-project` reads `scripts/bank/runs/<id>/state.json`.
+Short names are hand-picked in `.claude/statusline-project` (SHORT), else generic words are dropped and long ones become initials (dynamic-programming-problem → dp-problem). The status line refreshes every 2 s (`statusLine.refreshInterval`); an idle Claude Code may still repaint only on input (a known issue), but every timer is computed from the recorded start time, so it is right whenever it repaints.
